@@ -19,6 +19,17 @@ test "$(git branch --show-current)" = main
 git pull --rebase --autostash
 python3 "$root/tools/sync_corpus.py" --bot "$HOME/.local/bin/telegram-archive-bot" \
   --config "$cfg/config.toml" --watch-keys "$cfg/radar-watch-keys.txt" --output "$checkout"
+replay_dir=$(mktemp -d "$(dirname -- "$checkout")/replay.XXXXXXXX")
+trap 'rm -rf -- "$replay_dir"' EXIT
+if (cd -- "$root" && timeout 120s python3 -m tools.replay_timeline \
+    --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
+    --watch-keys "$cfg/radar-watch-keys.txt" --output "$replay_dir"); then
+  mkdir -p -- range-observations
+  cp -- "$replay_dir/"* range-observations/
+  git add -- range-observations
+else
+  printf '%s\n' "Timeline observation refresh failed; retaining the last successful index" >&2
+fi
 git add -- catalog.json
 if [ -d corpus ]; then
   git add -- corpus
