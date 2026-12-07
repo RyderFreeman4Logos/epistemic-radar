@@ -57,6 +57,7 @@ def time_evidence(value):
 
 
 def selected_snapshot(export, manifest_id, day, window_ids):
+    window_ids = set(window_ids)
     manifest = export["manifest"]
     if (export["manifest_id"], export["contract"], manifest["local_date"],
             manifest["timezone"], manifest["window_id"]) != (

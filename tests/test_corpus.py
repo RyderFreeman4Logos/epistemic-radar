@@ -48,7 +48,7 @@ class CorpusTest(unittest.TestCase):
         export = {"manifest": manifest, "manifest_id": manifest_id, "contract": CONTRACT,
                   "documents": [root, account, document({"entries": [entry, invisible]})],
                   "sources": {"4" * 64: {"body": body, "metadata": {}}}}
-        return export, manifest_id, "2026-11-27", {window}
+        return export, manifest_id, "2026-11-27", {window: "partial"}.keys()
 
     def test_scope_revision_and_unknown_repost_time(self):
         summary, entries = selected_snapshot(*self.fixture())
@@ -62,11 +62,11 @@ class CorpusTest(unittest.TestCase):
 
     def test_rejects_changed_root_or_body(self):
         args = self.fixture()
-        wrong = copy.deepcopy(args)
+        wrong = (copy.deepcopy(args[0]), *args[1:])
         wrong[0]["documents"][0]["content"] += " "
         with self.assertRaisesRegex(ValueError, "document digest"):
             selected_snapshot(*wrong)
-        wrong = copy.deepcopy(args)
+        wrong = (copy.deepcopy(args[0]), *args[1:])
         wrong[0]["sources"]["4" * 64]["body"] += " changed"
         with self.assertRaisesRegex(ValueError, "body digest"):
             selected_snapshot(*wrong)
