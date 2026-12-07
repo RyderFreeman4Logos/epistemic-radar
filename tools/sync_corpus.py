@@ -268,21 +268,31 @@ def write_json(path, value, *, immutable=False):
     temp.replace(path)
 
 
-def catalog_windows(archive, days, keys, now):
+def catalog_inputs(archive, days, keys, now):
     windows = {day: {} for day in days}
-    # shortcut: reads the RC5 window schema until the producer has a read-only status endpoint.
+    heads = {}
+    # shortcut: reads the RC5 index schema until the producer has read-only metadata endpoints.
     query = f"""
         SELECT id,local_date,state,utc_start,utc_end FROM daily_windows
         WHERE timezone=? AND local_date BETWEEN ? AND ?
           AND json_extract(manifest,'$.watch.key') IN ({','.join('?' * len(keys))})
     """
     uri = archive.resolve().as_uri() + "?mode=ro"
+    bounds = [TIMEZONE, days[0], days[-1]]
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
-        for identity, day, state, start, end in db.execute(query, [TIMEZONE, days[0], days[-1], *keys]):
+        db.execute("BEGIN")
+        for identity, day, state, start, end in db.execute(query, [*bounds, *keys]):
             state = "planned" if state == "open_current_day" and not start <= now < end else state
             windows[day][checked_id(identity)] = state
-    return windows
+        for day, identity in db.execute("""
+            SELECT local_date,manifest_id FROM reader_heads
+            WHERE window_id IS NULL AND timezone=? AND local_date BETWEEN ? AND ?
+        """, bounds):
+            if day in heads:
+                raise ValueError("multiple combined DA09 heads for one day")
+            heads[day] = checked_id(identity)
+    return windows, heads
 
 
 def run(args):
@@ -299,7 +309,7 @@ def run(args):
     days = [(START + timedelta(days=i)).isoformat() for i in range((today - START).days + 1)]
     with args.config.open("rb") as config:
         archive = Path(tomllib.load(config)["state_dir"]).expanduser() / "archive.sqlite"
-    windows = catalog_windows(archive, days, sorted(keys), int(now.timestamp()))
+    windows, heads = catalog_inputs(archive, days, sorted(keys), int(now.timestamp()))
 
     catalog_path = args.output / "catalog.json"
     old_catalog = json.loads(catalog_path.read_text()) if catalog_path.exists() else {}
@@ -307,10 +317,6 @@ def run(args):
     catalog = []
     failures = 0
     for day in reversed(days):
-        scopes = read_producer(prefix, "reader-list", "--date", day, "--timezone", TIMEZONE, "--limit", "1000")
-        heads = [head for head in scopes if head["window_id"] is None]
-        if len(heads) > 1:
-            raise ValueError("multiple combined DA09 heads for one day")
         row = {
             "date": day,
             "open_day": day == today.isoformat(),
@@ -318,8 +324,8 @@ def run(args):
             "admitted_windows": len(windows[day]),
             "planner_states": dict(Counter(windows[day].values())),
         }
-        if heads:
-            identity = checked_id(heads[0]["manifest_id"])
+        if day in heads:
+            identity = heads[day]
             approval = digest(json.dumps(sorted(windows[day])).encode())[:16]
             rel = Path("corpus", day, f"{identity}.{approval}", "manifest.json")
             try:

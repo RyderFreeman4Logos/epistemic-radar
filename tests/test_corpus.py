@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from tools.sync_corpus import (
-    CONTRACT, TIMEZONE, catalog_windows, digest, program_links, read_cli, read_producer, selected_snapshot,
+    CONTRACT, TIMEZONE, catalog_inputs, digest, program_links, read_cli, read_producer, selected_snapshot,
 )
 
 
@@ -96,7 +96,7 @@ class CorpusTest(unittest.TestCase):
                 self.assertEqual(read_producer(["bot"], "daily-status"), expected)
         self.assertEqual(calls.call_count, 2)
 
-    def test_catalog_windows_match_scope_and_closed_day_state(self):
+    def test_catalog_inputs_match_scope_and_closed_day_state(self):
         with TemporaryDirectory() as tmp:
             archive = Path(tmp) / "archive.sqlite"
             db = sqlite3.connect(archive)
@@ -108,11 +108,18 @@ class CorpusTest(unittest.TestCase):
                 ("3" * 64, "2026-11-27", "partial", 10, 20, "UTC", allow),
                 ("4" * 64, "2026-11-27", "partial", 10, 20, TIMEZONE, '{"watch":{"key":"other"}}'),
             ])
+            db.execute("CREATE TABLE reader_heads (window_id,local_date,timezone,manifest_id)")
+            db.executemany("INSERT INTO reader_heads VALUES(?,?,?,?)", [
+                (None, "2026-11-27", TIMEZONE, "5" * 64),
+                ("1" * 64, "2026-11-27", TIMEZONE, "6" * 64),
+                (None, "2026-11-27", "UTC", "7" * 64),
+            ])
             db.commit()
             db.close()
-            self.assertEqual(catalog_windows(archive, ["2026-11-27", "2026-11-28"], ["approved"], 22),
-                             {"2026-11-27": {"1" * 64: "planned"},
-                              "2026-11-28": {"2" * 64: "open_current_day"}})
+            windows, heads = catalog_inputs(archive, ["2026-11-27", "2026-11-28"], ["approved"], 22)
+            self.assertEqual(windows, {"2026-11-27": {"1" * 64: "planned"},
+                                       "2026-11-28": {"2" * 64: "open_current_day"}})
+            self.assertEqual(heads, {"2026-11-27": "5" * 64})
 
     def test_program_links_keep_stable_ids_and_unknown_availability(self):
         links = program_links("""
