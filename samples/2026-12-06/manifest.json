@@ -13,30 +13,36 @@
   "activity_pages": [
     "samples/2026-12-06/activities-0001.json",
     "samples/2026-12-06/activities-0002.json",
-    "samples/2026-12-06/activities-0003.json"
+    "samples/2026-12-06/activities-0003.json",
+    "samples/2026-12-06/activities-0004.json"
   ],
   "corpus_status": "provisional",
   "coverage": {
-    "activity_count": 45,
-    "context_omissions": 94,
-    "indexed_observations": 45,
+    "activity_count": 53,
+    "context_omissions": 101,
+    "indexed_observations": 53,
     "notion_verified_activities": 0,
     "observation_dispositions": {
-      "captured": 6,
-      "partial": 39
+      "captured": 7,
+      "partial": 46
     },
     "pending_activity_count": 0,
-    "sources_with_local_revision": 110,
+    "sources_with_local_revision": 126,
     "window_states": {
       "partial": 1
     },
     "windows_in_manifest": 1
   },
   "local_date": "2026-12-06",
-  "manifest_id": "572bb094f488915cec7ac501c5cdcfac08d5d1225ee8c149879871a1664a9012",
+  "manifest_id": "6c8d9dc56a2d4008c10745adba9e86618cc800f3d25dccf76211e55a6b013d55",
+  "previous_snapshot": {
+    "activity_count": 45,
+    "commit": "31a41e88946533e35fc90ef56e1016e99f390e36",
+    "manifest_id": "572bb094f488915cec7ac501c5cdcfac08d5d1225ee8c149879871a1664a9012"
+  },
   "producer_contract": "daily-reader-v1",
-  "producer_record_id": "2d18971f629ba09ab03a35d8bbc53daebe0eb0602eb66c68adeaf414cf172ea3",
-  "producer_root_sha256": "6ceac647093b32eb2afa6957e2a631763e9cc7e12f849715a70a31dfc5a0e7ae",
+  "producer_record_id": "82f8319363a690fc1c395c2413da575dec20acf2f5e79e7cd75f94462d82f328",
+  "producer_root_sha256": "2f3ecd041bba6b3a3a206224b2382274ae31705b460b46e8eda8d22f8c27ede8",
   "producer_source_commit": "a171678088ebc3a46bb1e0d08a35bef854167f28",
   "scope_label": "isolated live provider smoke run, one approved account",
   "sop": {
