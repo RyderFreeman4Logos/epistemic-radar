@@ -23,7 +23,14 @@ cfg="$HOME/.config/telegram-archive-bot/config.toml"
 To pause and resume the single collector, use
 `systemctl --user stop telegram-archive-bot.service` and
 `systemctl --user start telegram-archive-bot.service`. Verify the service's
-`MainPID` and the commands above after restarting. Read the producer's
+`MainPID` and its `service_started` journal event, then run the commands
+above. The deployed RC5 process runs SQLite and retained-object checks in
+its startup doctor. The publication lock can block status and export commands
+until this finishes. On the December 6 restore, a separate full verification
+of the restored store took about 108 minutes and checked 679,483 retained
+objects. Check the live process and its I/O before retrying startup.
+
+Read the producer's
 [recovery procedure](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/recovery.md)
 before opening a restored state or clearing a recovery hold. Only the set
 of day plans for Los Angeles is backfilled. Use bounded inclusive ranges
