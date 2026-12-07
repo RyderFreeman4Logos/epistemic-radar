@@ -1,8 +1,11 @@
 import copy
 import json
+import subprocess
+import sys
 import unittest
+from unittest.mock import patch
 
-from tools.sync_corpus import CONTRACT, TIMEZONE, digest, selected_snapshot
+from tools.sync_corpus import CONTRACT, TIMEZONE, digest, read_cli, selected_snapshot
 
 
 class CorpusTest(unittest.TestCase):
@@ -70,6 +73,14 @@ class CorpusTest(unittest.TestCase):
         wrong[0]["sources"]["4" * 64]["body"] += " changed"
         with self.assertRaisesRegex(ValueError, "body digest"):
             selected_snapshot(*wrong)
+
+    def test_cli_cannot_publish_failed_or_oversized_output(self):
+        command = [sys.executable, "-c"]
+        with self.assertRaises(subprocess.CalledProcessError):
+            read_cli(command, "print('{}'); raise SystemExit(1)")
+        with patch("tools.sync_corpus.MAX_EXPORT", 12):
+            with self.assertRaisesRegex(ValueError, "byte budget"):
+                read_cli(command, "print(' ' * 1000)")
 
 
 if __name__ == "__main__":

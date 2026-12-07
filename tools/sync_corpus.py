@@ -6,9 +6,12 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
+import selectors
 import subprocess
+import time
 from zoneinfo import ZoneInfo
 
 CONTRACT = "daily-reader-v1"
@@ -26,11 +29,30 @@ def digest(data):
 
 
 def read_cli(prefix, *args):
-    # The installed producer enforces reader.export_bytes before publishing stdout.
-    result = subprocess.run([*prefix, *args], capture_output=True, timeout=180, check=True)
-    if len(result.stdout) > MAX_EXPORT:
-        raise ValueError("producer export exceeds byte budget")
-    return json.loads(result.stdout)
+    command = [*prefix, *args]
+    deadline = time.monotonic() + 180
+    data = bytearray()
+    with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as child:
+        try:
+            with selectors.DefaultSelector() as ready:
+                ready.register(child.stdout, selectors.EVENT_READ)
+                while True:
+                    remaining = deadline - time.monotonic()
+                    if remaining <= 0 or not ready.select(remaining):
+                        raise subprocess.TimeoutExpired(command, 180)
+                    block = os.read(child.stdout.fileno(), min(65536, MAX_EXPORT + 1 - len(data)))
+                    if not block:
+                        break
+                    data.extend(block)
+                    if len(data) > MAX_EXPORT:
+                        raise ValueError("producer export exceeds byte budget")
+            code = child.wait(timeout=max(0, deadline - time.monotonic()))
+            if code:
+                raise subprocess.CalledProcessError(code, command)
+        except BaseException:
+            child.kill()
+            raise
+    return json.loads(data)
 
 
 def checked_id(value):
