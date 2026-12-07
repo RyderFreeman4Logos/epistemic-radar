@@ -57,6 +57,16 @@ def read_cli(prefix, *args, raw=False):
     return data if raw else json.loads(data)
 
 
+def read_producer(prefix, *args, raw=False):
+    # RC5 opens the live store under the same publication lock as the collector.
+    for delay in (1, 3):
+        try:
+            return read_cli(prefix, *args, raw=raw)
+        except subprocess.CalledProcessError:
+            time.sleep(delay)
+    return read_cli(prefix, *args, raw=raw)
+
+
 def checked_id(value):
     if not isinstance(value, str) or not ID.fullmatch(value):
         raise ValueError("invalid DA09 identifier")
@@ -269,7 +279,7 @@ def run(args):
     windows = {d: {} for d in days}
     after = []
     while True:
-        batch = read_cli(prefix, "daily-status", "--limit", "1000", *after)["windows"]
+        batch = read_producer(prefix, "daily-status", "--limit", "1000", *after)["windows"]
         for window in batch:
             day = window["local_date"]
             if day in windows and window["timezone"] == TIMEZONE and window["watch"]["key"] in keys:
@@ -284,7 +294,7 @@ def run(args):
     catalog = []
     failures = 0
     for day in reversed(days):
-        scopes = read_cli(prefix, "reader-list", "--date", day, "--timezone", TIMEZONE, "--limit", "1000")
+        scopes = read_producer(prefix, "reader-list", "--date", day, "--timezone", TIMEZONE, "--limit", "1000")
         heads = [head for head in scopes if head["window_id"] is None]
         if len(heads) > 1:
             raise ValueError("multiple combined DA09 heads for one day")
@@ -301,7 +311,7 @@ def run(args):
             rel = Path("corpus", day, f"{identity}.{approval}", "manifest.json")
             try:
                 if not (args.output / rel).exists():
-                    export = read_cli(prefix, "reader-export", identity, raw=True)
+                    export = read_producer(prefix, "reader-export", identity, raw=True)
                     summary, entries = selected_snapshot(
                         json.loads(export), identity, day, windows[day].keys())
                     summary["producer_export_sha256"] = digest(export)
@@ -346,7 +356,10 @@ def main():
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--watch-keys", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    run(parser.parse_args())
+    try:
+        run(parser.parse_args())
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+        raise SystemExit(f"DA09 synchronization failed ({type(error).__name__})") from None
 
 
 if __name__ == "__main__":

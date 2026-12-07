@@ -5,7 +5,9 @@ import sys
 import unittest
 from unittest.mock import patch
 
-from tools.sync_corpus import CONTRACT, TIMEZONE, digest, program_links, read_cli, selected_snapshot
+from tools.sync_corpus import (
+    CONTRACT, TIMEZONE, digest, program_links, read_cli, read_producer, selected_snapshot,
+)
 
 
 class CorpusTest(unittest.TestCase):
@@ -82,6 +84,14 @@ class CorpusTest(unittest.TestCase):
         with patch("tools.sync_corpus.MAX_EXPORT", 12):
             with self.assertRaisesRegex(ValueError, "byte budget"):
                 read_cli(command, "print(' ' * 1000)")
+
+    def test_producer_recovers_from_one_failed_read(self):
+        expected = {"windows": []}
+        failed = subprocess.CalledProcessError(1, ["daily-status"])
+        with patch("tools.sync_corpus.read_cli", side_effect=[failed, expected]) as calls:
+            with patch("tools.sync_corpus.time.sleep"):
+                self.assertEqual(read_producer(["bot"], "daily-status"), expected)
+        self.assertEqual(calls.call_count, 2)
 
     def test_program_links_keep_stable_ids_and_unknown_availability(self):
         links = program_links("""
