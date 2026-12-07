@@ -1,0 +1,242 @@
+#!/usr/bin/env python3
+"""Read one pinned Epistemic Radar day without loading it into the agent context."""
+
+import argparse
+from collections import defaultdict
+from datetime import date, datetime, timedelta
+import json
+import os
+from pathlib import Path, PurePosixPath
+import re
+import subprocess
+import sys
+from zoneinfo import ZoneInfo
+
+from sync_corpus import TIMEZONE, checked_id, digest, read_cli
+
+HOME = Path.home()
+STATE = Path(os.environ.get("XDG_STATE_HOME", HOME / ".local/state")) / "epistemic-radar"
+CONFIG = Path(os.environ.get("XDG_CONFIG_HOME", HOME / ".config")) / "telegram-archive-bot/config.toml"
+GIT_ID = re.compile(r"[0-9a-f]{40}")
+
+
+def day_of(value, today):
+    if value == "today":
+        return today.isoformat()
+    if value == "yesterday":
+        return (today - timedelta(days=1)).isoformat()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        raise ValueError("use today, yesterday or YYYY-MM-DD")
+    return date.fromisoformat(value).isoformat()
+
+
+def git_head(work):
+    result = subprocess.run(["git", "-C", str(work), "rev-parse", "--verify", "HEAD"],
+                            check=True, capture_output=True, text=True, timeout=15)
+    return result.stdout.strip()
+
+
+def read_file(work, ref, path):
+    path = PurePosixPath(path)
+    if not GIT_ID.fullmatch(ref) or path.is_absolute() or ".." in path.parts:
+        raise ValueError("invalid Git snapshot reference")
+    return read_cli(["git", "-C", str(work), "show"], f"{ref}:{path}")
+
+
+def day_slice(work, ref, day, sample):
+    catalog = read_file(work, ref, "catalog.json") if not sample else None
+    row = {"date": day, "separate_trial": True} if sample else next(
+        (row for row in catalog["days"] if row["date"] == day),
+        {"date": day, "gap": "date_not_in_catalog"},
+    )
+    path = f"samples/{day}/manifest.json" if sample else row.get("manifest_path")
+    if not path:
+        return row, None
+    manifest = read_file(work, ref, path)
+    if manifest["local_date"] != day or manifest["timezone"] != TIMEZONE:
+        raise ValueError("manifest does not match the requested date and timezone")
+    return row, manifest
+
+
+def page_of(rows, offset, limit):
+    end = min(offset + limit, len(rows))
+    return {"total": len(rows), "next_offset": end if end < len(rows) else None,
+            "items": rows[offset:end]}
+
+
+def rows_for(work, ref, manifest):
+    return [row for path in manifest["activity_pages"] for row in read_file(work, ref, path)]
+
+
+def pinned_export(args, manifest):
+    binary = HOME / ".local/bin/telegram-archive-bot"
+    mid = checked_id(manifest["manifest_id"])
+    export = read_cli([str(binary), "--config", str(args.config)], "reader-export", mid)
+    if export.get("manifest_id") != mid or not any(
+            row["id"] == manifest["producer_record_id"]
+            and digest(row["content"].encode()) == manifest["producer_root_sha256"]
+            for row in export["documents"]):
+        raise ValueError("local export does not match the published manifest")
+    return export["sources"]
+
+
+def revision_text(source, available):
+    revision = source["revision_id"]
+    if not revision:
+        return None
+    if revision not in available:
+        raise ValueError("selected revision is missing from the local DA09 export")
+    body = available[revision]["body"]
+    if digest(body.encode()) != source["text_sha256"]:
+        raise ValueError("local source text does not match the pinned revision")
+    return body
+
+
+def episode_rows(rows):
+    candidates = {}
+    for row in rows:
+        for source in row["sources"]:
+            for program in source.get("program_candidates", []):
+                item = candidates.setdefault(program["key"], {**program, "evidence": []})
+                if program["kind"] in {"clip", "livestream"}:
+                    item["kind"] = program["kind"]
+                evidence = {"activity_id": row["activity_id"], "source_id": source["source_id"],
+                            "revision_id": source["revision_id"], "source_urls": source["urls"]}
+                if evidence not in item["evidence"]:
+                    item["evidence"].append(evidence)
+    return [candidates[key] for key in sorted(candidates)]
+
+
+def search_rows(rows, query, texts):
+    terms = query.casefold().split()
+    if not terms:
+        return rows
+    matches = []
+    for row in rows:
+        indexed = [row["kind"], row["disposition"], row["activity_id"]]
+        hit_sources = []
+        for source in row["sources"]:
+            indexed.extend(source["urls"])
+            indexed.extend(p["url"] for p in source.get("program_candidates", []))
+            body = revision_text(source, texts) if texts is not None else None
+            if body and any(term in body.casefold() for term in terms):
+                hit_sources.append({"source_id": source["source_id"], "revision_id": source["revision_id"]})
+                indexed.append(body)
+        haystack = "\n".join(indexed).casefold()
+        if all(term in haystack for term in terms):
+            matches.append({"activity_id": row["activity_id"], "observation_id": row["observation_id"],
+                            "kind": row["kind"], "disposition": row["disposition"],
+                            "activity_time": row["activity_time"], "source_time": row["source_time"],
+                            "matching_revisions": hit_sources,
+                            "urls": sorted({url for source in row["sources"] for url in source["urls"]})})
+    return matches
+
+
+def changes(old, new):
+    prior = defaultdict(list)
+    latest = defaultdict(list)
+    for row in old:
+        prior[row["activity_id"]].append(row)
+    for row in new:
+        latest[row["activity_id"]].append(row)
+    result = []
+    for key, variants in latest.items():
+        if prior.get(key) == variants:
+            continue
+        row = max(variants, key=lambda entry: (entry["retrieved_at"], entry["observation_id"]))
+        result.append({
+            "change": "discovered" if key not in prior else "evidence_changed",
+            "activity_id": key,
+            "observation_ids": [entry["observation_id"] for entry in variants],
+            "kind": row["kind"],
+            "activity_time": row["activity_time"],
+            "source_time": row["source_time"],
+        })
+    result.extend({"change": "absent_from_new_snapshot", "activity_id": key}
+                  for key in sorted(prior.keys() - latest.keys()))
+    return result
+
+
+def run(args):
+    day = day_of(args.date, datetime.now(ZoneInfo(TIMEZONE)).date())
+    ref = args.ref or git_head(args.checkout)
+    row, manifest = day_slice(args.checkout, ref, day, args.sample)
+    result = {"commit": ref, "date": day, "timezone": TIMEZONE, "catalog": row}
+    if manifest is None:
+        return result
+    result.update({key: manifest[key] for key in (
+        "manifest_id", "producer_record_id", "producer_root_sha256", "coverage")})
+    if args.command == "overview":
+        result["activity_pages"] = len(manifest["activity_pages"])
+        return result
+    rows = rows_for(args.checkout, ref, manifest)
+    if args.command == "inspect":
+        key = checked_id(args.activity_id)
+        selected = [row for row in rows if row["activity_id"] == key]
+        if not selected:
+            raise ValueError("activity is outside the selected day")
+        if args.revision:
+            revision = checked_id(args.revision)
+            source = next((src for row in selected for src in row["sources"]
+                           if src["revision_id"] == revision), None)
+            if source is None:
+                raise ValueError("revision is outside the selected activity")
+            body = revision_text(source, pinned_export(args, manifest))
+            end = min(args.offset + args.chars, len(body))
+            result["body"] = body[args.offset:end]
+            result["body_chars"] = len(body)
+            result["next_offset"] = end if end < len(body) else None
+            result["source"] = source
+        else:
+            result["activity"] = page_of(selected, args.offset, args.limit)
+        return result
+    if args.command == "search":
+        texts = pinned_export(args, manifest) if args.text else None
+        items = search_rows(rows, args.query, texts)
+    elif args.command == "episodes":
+        items = episode_rows(rows)
+    else:
+        _, previous = day_slice(args.checkout, args.since, day, args.sample)
+        if previous is None:
+            raise ValueError("the earlier commit has no selected manifest")
+        result["previous_manifest_id"] = previous["manifest_id"]
+        result["previous_commit"] = args.since
+        items = changes(rows_for(args.checkout, args.since, previous), rows)
+    result.update(page_of(items, args.offset, args.limit))
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--checkout", type=Path, default=STATE / "publish")
+    parser.add_argument("--ref", help="exact Git commit from an earlier response")
+    parser.add_argument("--date", default="today", help="today, yesterday or YYYY-MM-DD")
+    parser.add_argument("--sample", action="store_true", help="read the separate live trial snapshot")
+    parser.add_argument("--config", type=Path, default=CONFIG, help="local producer for exact text")
+    parser.add_argument("--offset", type=int, default=0)
+    parser.add_argument("--limit", type=int, default=12)
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("overview")
+    search = commands.add_parser("search")
+    search.add_argument("query")
+    search.add_argument("--text", action="store_true", help="search selected local revision bodies")
+    inspect = commands.add_parser("inspect")
+    inspect.add_argument("activity_id")
+    inspect.add_argument("--revision", help="read the exact pinned local source body")
+    inspect.add_argument("--chars", type=int, default=4000)
+    commands.add_parser("episodes")
+    compare = commands.add_parser("changes")
+    compare.add_argument("--since", required=True, help="prior exact Git commit for the same day")
+    args = parser.parse_args()
+    if args.offset < 0 or not 1 <= args.limit <= 50 or not 1 <= getattr(args, "chars", 4000) <= 12000:
+        parser.error("offset must be nonnegative, limit 1–50 and chars 1–12000")
+    try:
+        print(json.dumps(run(args), ensure_ascii=False, indent=2))
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+        print(f"Radar read failed ({type(error).__name__}). Check the pinned commit and local producer.", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
