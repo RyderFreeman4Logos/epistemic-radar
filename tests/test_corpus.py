@@ -5,7 +5,7 @@ import sys
 import unittest
 from unittest.mock import patch
 
-from tools.sync_corpus import CONTRACT, TIMEZONE, digest, read_cli, selected_snapshot
+from tools.sync_corpus import CONTRACT, TIMEZONE, digest, program_links, read_cli, selected_snapshot
 
 
 class CorpusTest(unittest.TestCase):
@@ -81,6 +81,21 @@ class CorpusTest(unittest.TestCase):
         with patch("tools.sync_corpus.MAX_EXPORT", 12):
             with self.assertRaisesRegex(ValueError, "byte budget"):
                 read_cli(command, "print(' ' * 1000)")
+
+    def test_program_links_keep_stable_ids_and_unknown_availability(self):
+        links = program_links("""
+            https://youtu.be/ABCDEFGHIJK?t=9
+            https://www.youtube.com/watch?v=ABCDEFGHIJK&utm_source=post
+            https://www.youtube.com/live/ZYXWVUTSRQP
+            https://www.youtube.com/shorts/LMNOPQRSTUV
+            https://podcasts.apple.com/us/podcast/example/id1234?i=9876
+            https://user@www.youtube.com/watch?v=KKKKKKKKKKK
+            https://www.youtube.com/channel/ABCDEFGHIJK
+        """)
+        self.assertEqual(len(links), 4)
+        self.assertTrue(all(row["availability"] == "unverified" for row in links))
+        self.assertEqual({row["kind"] for row in links}, {"clip", "livestream", "episode", "video"})
+        self.assertEqual(links[0]["url"], "https://podcasts.apple.com/us/podcast/id1234?i=9876")
 
 
 if __name__ == "__main__":

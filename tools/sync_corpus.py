@@ -12,6 +12,7 @@ import re
 import selectors
 import subprocess
 import time
+from urllib.parse import parse_qs, urlsplit
 from zoneinfo import ZoneInfo
 
 CONTRACT = "daily-reader-v1"
@@ -22,6 +23,7 @@ MAX_EXPORT = 100_000_000
 ID = re.compile(r"[0-9a-f]{64}")
 REASON = re.compile(r"[a-z][a-z0-9_]{0,79}")
 POST = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/[\w]{1,20}/status/([0-9]{1,30})(?:[/?#].*)?", re.ASCII | re.I)
+URL = re.compile(r'https?://[^\s<>"\]\)]+', re.I)
 
 
 def digest(data):
@@ -64,6 +66,50 @@ def checked_id(value):
 def post_links(urls):
     return sorted({f"https://x.com/i/status/{match[1]}" for url in urls
                    if (match := POST.fullmatch(url))})
+
+
+def program_links(body):
+    candidates = {}
+    for raw in URL.findall(body):
+        try:
+            url = urlsplit(raw.rstrip(".,，。"))
+            host = (url.hostname or "").removeprefix("www.")
+            if url.username is not None or url.port is not None:
+                continue
+        except ValueError:
+            continue
+        parts = url.path.strip("/").split("/")
+        query = parse_qs(url.query)
+        key = ""
+        canonical = ""
+        kind = ""
+        if host == "youtu.be" or host in {"youtube.com", "m.youtube.com"}:
+            video = ""
+            kind = "video"
+            if host == "youtu.be" and len(parts) == 1:
+                video = parts[0]
+            elif parts == ["watch"]:
+                video = query.get("v", [""])[0]
+            elif len(parts) == 2 and parts[0] in {"live", "shorts"}:
+                kind = "clip" if parts[0] == "shorts" else "livestream"
+                video = parts[1]
+            if re.fullmatch(r"[A-Za-z0-9_-]{11}", video):
+                key, canonical = f"youtube:{video}", f"https://www.youtube.com/watch?v={video}"
+        elif host in {"x.com", "twitter.com"} and len(parts) == 3 and parts[:2] == ["i", "spaces"]:
+            if re.fullmatch(r"[A-Za-z0-9]{8,30}", parts[2]):
+                key, canonical, kind = f"x-space:{parts[2]}", f"https://x.com/i/spaces/{parts[2]}", "space"
+        elif host == "open.spotify.com" and len(parts) == 2 and parts[0] == "episode":
+            if re.fullmatch(r"[A-Za-z0-9]{8,30}", parts[1]):
+                key, canonical, kind = f"spotify:{parts[1]}", f"https://open.spotify.com/episode/{parts[1]}", "episode"
+        elif host == "podcasts.apple.com" and re.fullmatch(r"/[a-z]{2}/podcast/(?:[^/]+/)?id[0-9]+", url.path):
+            episode = query.get("i", [""])[0]
+            if re.fullmatch(r"[0-9]{1,20}", episode):
+                show_id = parts[-1]
+                key, canonical, kind = f"apple:{episode}", f"https://podcasts.apple.com/{parts[0]}/podcast/{show_id}?i={episode}", "episode"
+        if key and (key not in candidates or kind in {"clip", "livestream"}):
+            candidates[key] = {"key": key, "url": canonical, "kind": kind,
+                               "availability": "unverified"}
+    return [candidates[key] for key in sorted(candidates)]
 
 
 def reason(value):
@@ -128,11 +174,13 @@ def selected_snapshot(export, manifest_id, day, window_ids):
         sources = []
         for source in entry["sources"]:
             revision = source["revision_id"]
+            programs = []
             if revision is not None:
                 checked_id(revision)
                 body = export["sources"][revision]["body"]
                 if digest(body.encode()) != source["text_sha256"]:
                     raise ValueError("DA09 body digest mismatch")
+                programs = program_links(body)
             sources.append({
                 "source_id": checked_id(source["source_id"]),
                 "revision_id": revision,
@@ -143,6 +191,7 @@ def selected_snapshot(export, manifest_id, day, window_ids):
                 "urls": post_links(source["original_urls"]),
                 "body_in_repository": False,
                 "body_availability": "local_revision" if revision else "producer_missing",
+                **({"program_candidates": programs} if programs else {}),
             })
         index.append({
             "activity_id": activity,
