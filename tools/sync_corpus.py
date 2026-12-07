@@ -68,15 +68,19 @@ def selected_snapshot(export, manifest_id, day, window_ids):
     for record in export["documents"]:
         original = record["content"].encode()
         sha = digest(original)
-        if record["id"] != sha:
+        record_id = checked_id(record["id"])
+        # Older RC5 records are body-addressed; newer builds bind the complete record.
+        unsigned = json.dumps({**record, "id": ""}, ensure_ascii=False,
+                              separators=(",", ":")).encode()
+        if record_id not in (sha, digest(unsigned)):
             raise ValueError("DA09 document digest mismatch")
-        document_id = digest(json.dumps([1, "daily_manifest", sha],
+        document_id = digest(json.dumps([1, "daily_manifest", record_id],
                                         separators=(",", ":")).encode())
         document = json.loads(original)
         if document["contract"] != CONTRACT:
             raise ValueError("unknown DA09 document contract")
         if document_id == manifest_id and document == manifest:
-            root = sha
+            root = (record_id, sha)
         if document.get("window_id") in window_ids:
             accounts[document["window_id"]] = document
         for entry in document.get("entries", []):
@@ -145,7 +149,8 @@ def selected_snapshot(export, manifest_id, day, window_ids):
     }
     summary = {
         "manifest_id": manifest_id,
-        "producer_root_sha256": root,
+        "producer_record_id": root[0],
+        "producer_root_sha256": root[1],
         "producer_contract": CONTRACT,
         "local_date": day,
         "timezone": TIMEZONE,
@@ -232,11 +237,13 @@ def run(args):
                     write_json(args.output / rel, summary, immutable=True)
                 saved = json.loads((args.output / rel).read_text())
                 row.update(manifest_path=rel.as_posix(), manifest_id=identity,
+                           producer_record_id=saved["producer_record_id"],
                            producer_root_sha256=saved["producer_root_sha256"], coverage=saved["coverage"])
             except (ValueError, KeyError, subprocess.SubprocessError) as error:
                 failures += 1
                 old = previous.get(day, {})
-                for field in ("manifest_path", "manifest_id", "producer_root_sha256", "coverage"):
+                for field in ("manifest_path", "manifest_id", "producer_record_id",
+                              "producer_root_sha256", "coverage"):
                     if field in old:
                         row[field] = old[field]
                 row.update(pending_head=identity, gap=f"export_{type(error).__name__}")
