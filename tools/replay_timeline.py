@@ -8,7 +8,10 @@ import sqlite3
 import stat
 from zoneinfo import ZoneInfo
 
-from tools.sync_corpus import ID, START, TIMEZONE, digest, write_json
+if __package__:
+    from .sync_corpus import ID, START, TIMEZONE, digest, write_json
+else:
+    from sync_corpus import ID, START, TIMEZONE, digest, write_json
 
 
 END = date(2026, 12, 6)

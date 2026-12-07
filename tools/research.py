@@ -10,9 +10,15 @@ from pathlib import Path, PurePosixPath
 import re
 import subprocess
 import sys
+import tomllib
 from zoneinfo import ZoneInfo
 
-from sync_corpus import TIMEZONE, checked_id, digest, read_cli
+if __package__:
+    from .replay_timeline import load_page, record
+    from .sync_corpus import TIMEZONE, checked_id, digest, read_cli
+else:
+    from replay_timeline import load_page, record
+    from sync_corpus import TIMEZONE, checked_id, digest, read_cli
 
 HOME = Path.home()
 STATE = Path(os.environ.get("XDG_STATE_HOME", HOME / ".local/state")) / "epistemic-radar"
@@ -36,11 +42,11 @@ def git_head(work):
     return result.stdout.strip()
 
 
-def read_file(work, ref, path):
+def read_file(work, ref, path, *, raw=False):
     path = PurePosixPath(path)
     if not GIT_ID.fullmatch(ref) or path.is_absolute() or ".." in path.parts:
         raise ValueError("invalid Git snapshot reference")
-    return read_cli(["git", "-C", str(work), "show"], f"{ref}:{path}")
+    return read_cli(["git", "-C", str(work), "show"], f"{ref}:{path}", raw=raw)
 
 
 def day_slice(work, ref, day, sample):
@@ -157,9 +163,70 @@ def changes(old, new):
     return result
 
 
+def timeline_text(blobs, row, day, chars, pages):
+    page_hash = checked_id(row["raw_page_sha256"])
+    if page_hash not in pages:
+        try:
+            size = (blobs / page_hash).lstat().st_size
+            pages[page_hash] = load_page(blobs, page_hash, size)
+        except FileNotFoundError:
+            pages[page_hash] = None
+    page = pages[page_hash]
+    if page is None:
+        return {**row, "text_status": "local_page_missing"}
+    index = row["raw_row"]
+    if type(index) is not int or not 0 <= index < len(page):
+        raise ValueError("timeline row reference is outside its page")
+    item = page[index]
+    if record(item, row["x_account_id"], page_hash, index) != (day, row):
+        raise ValueError("timeline row does not match its retained page")
+    plain = item.get("raw_text")
+    body = plain.get("text") if isinstance(plain, dict) else None
+    field = "raw_text.text"
+    if not isinstance(body, str) or not body.strip():
+        body, field = item.get("text"), "text"
+    if not isinstance(body, str) or not body.strip():
+        return {**row, "text_status": "source_text_unavailable"}
+    return {**row, "text_status": "provider_snapshot", "text_field": field,
+            "text": body[:chars], "text_chars": len(body), "text_sha256": digest(body.encode()),
+            "text_truncated": len(body) > chars, "has_article": bool(item.get("article"))}
+
+
+def timeline_slice(args, ref, day):
+    catalog = read_file(args.checkout, ref, "range-observations/catalog.json")
+    if catalog["schema"] != "radar-timeline-observations-v1" or catalog["timezone"] != TIMEZONE:
+        raise ValueError("invalid timeline catalog")
+    entry = next((entry for entry in catalog["days"] if entry["date"] == day), None)
+    result = {"commit": ref, "date": day, "timezone": TIMEZONE, "coverage": catalog["coverage"],
+              "accounts_with_verified_pages": catalog["accounts_with_verified_pages"],
+              "target_accounts": catalog["target_accounts"]}
+    if entry is None:
+        return {**result, "gap": "date_not_in_timeline_index"}
+    path = f"{day}.jsonl"
+    if entry["path"] != path:
+        raise ValueError("timeline catalog path does not match the date")
+    raw = read_file(args.checkout, ref, f"range-observations/{path}", raw=True)
+    if digest(raw) != entry["sha256"]:
+        raise ValueError("timeline index hash mismatch")
+    rows = [json.loads(line) for line in raw.splitlines()]
+    if len(rows) != entry["rows"]:
+        raise ValueError("timeline index row count mismatch")
+    result.update(page_of(rows, args.offset, args.limit))
+    if args.text:
+        with args.config.open("rb") as config:
+            blobs = Path(tomllib.load(config)["state_dir"]).expanduser() / "blobs"
+        pages = {}
+        result["items"] = [timeline_text(blobs, row, day, args.chars, pages) for row in result["items"]]
+    return result
+
+
 def run(args):
     day = day_of(args.date, datetime.now(ZoneInfo(TIMEZONE)).date())
     ref = args.ref or git_head(args.checkout)
+    if args.command == "timeline":
+        if args.sample:
+            raise ValueError("the live trial does not contain the timeline index")
+        return timeline_slice(args, ref, day)
     row, manifest = day_slice(args.checkout, ref, day, args.sample)
     result = {"commit": ref, "date": day, "timezone": TIMEZONE, "catalog": row}
     if manifest is None:
@@ -227,6 +294,9 @@ def main():
     inspect.add_argument("--revision", help="read the exact pinned local source body")
     inspect.add_argument("--chars", type=int, default=4000)
     commands.add_parser("episodes")
+    timeline = commands.add_parser("timeline", help="read the early timeline index")
+    timeline.add_argument("--text", action="store_true", help="read text from the retained local response")
+    timeline.add_argument("--chars", type=int, default=2400)
     compare = commands.add_parser("changes")
     compare.add_argument("--since", required=True, help="prior exact Git commit for the same day")
     args = parser.parse_args()
