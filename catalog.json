@@ -308,8 +308,9 @@
       "manifest_path": "corpus/2026-11-28/ee9ae8e56942d098b207438ea075681fa24848b026be24eab301f2688db03b45.cf12229457ba5778/manifest.json",
       "open_day": false,
       "planner_states": {
-        "blocked": 86,
-        "partial": 48,
+        "blocked": 59,
+        "collecting": 1,
+        "partial": 74,
         "planned": 2
       },
       "producer_record_id": "d1694fc8bd2a0a81ab90fd2af1d204f86cbed03cd612b74eda1ee95021b84d2f",
@@ -352,7 +353,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-07T20:54:12+00:00",
+  "last_catalog_change_at": "2026-12-07T21:09:33+00:00",
   "producer_runtime": {
     "binary_sha256": "013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119",
     "version": "telegram-archive-bot 0.1.0-rc.5"
