@@ -1,9 +1,9 @@
 # Operations
 
 The canonical writer is the existing `telegram-archive-bot.service` user unit.
-Its SQLite database and CAS move and restore together. The read-only Radar
-publisher uses the installed bot's `daily-status`, `reader-list` and
-`reader-export` commands. It writes to a separate private Git checkout.
+Its SQLite database and CAS move and restore together. The Radar publisher reads scoped window status from a read-only SQLite
+connection. It uses the installed bot's `reader-list` and `reader-export`
+commands for archive evidence. It writes to a separate private Git checkout.
 
 ## Collection
 

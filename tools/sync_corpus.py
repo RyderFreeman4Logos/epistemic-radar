@@ -3,6 +3,7 @@
 
 import argparse
 from collections import Counter
+from contextlib import closing
 from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
@@ -10,8 +11,10 @@ import os
 from pathlib import Path
 import re
 import selectors
+import sqlite3
 import subprocess
 import time
+import tomllib
 from urllib.parse import parse_qs, urlsplit
 from zoneinfo import ZoneInfo
 
@@ -265,6 +268,23 @@ def write_json(path, value, *, immutable=False):
     temp.replace(path)
 
 
+def catalog_windows(archive, days, keys, now):
+    windows = {day: {} for day in days}
+    # shortcut: reads the RC5 window schema until the producer has a read-only status endpoint.
+    query = f"""
+        SELECT id,local_date,state,utc_start,utc_end FROM daily_windows
+        WHERE timezone=? AND local_date BETWEEN ? AND ?
+          AND json_extract(manifest,'$.watch.key') IN ({','.join('?' * len(keys))})
+    """
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
+        db.execute("PRAGMA query_only=ON")
+        for identity, day, state, start, end in db.execute(query, [TIMEZONE, days[0], days[-1], *keys]):
+            state = "planned" if state == "open_current_day" and not start <= now < end else state
+            windows[day][checked_id(identity)] = state
+    return windows
+
+
 def run(args):
     prefix = [str(args.bot), "--config", str(args.config)]
     with args.bot.open("rb") as installed:
@@ -274,19 +294,12 @@ def run(args):
     keys = set(args.watch_keys.read_text().splitlines())
     if not keys or "" in keys:
         raise ValueError("missing approved watch keys")
-    today = datetime.now(ZoneInfo(TIMEZONE)).date()
+    now = datetime.now(ZoneInfo(TIMEZONE))
+    today = now.date()
     days = [(START + timedelta(days=i)).isoformat() for i in range((today - START).days + 1)]
-    windows = {d: {} for d in days}
-    after = []
-    while True:
-        batch = read_producer(prefix, "daily-status", "--limit", "1000", *after)["windows"]
-        for window in batch:
-            day = window["local_date"]
-            if day in windows and window["timezone"] == TIMEZONE and window["watch"]["key"] in keys:
-                windows[day][checked_id(window["id"])] = window["state"]
-        if len(batch) < 1000:
-            break
-        after = ["--after", checked_id(batch[-1]["id"])]
+    with args.config.open("rb") as config:
+        archive = Path(tomllib.load(config)["state_dir"]).expanduser() / "archive.sqlite"
+    windows = catalog_windows(archive, days, sorted(keys), int(now.timestamp()))
 
     catalog_path = args.output / "catalog.json"
     old_catalog = json.loads(catalog_path.read_text()) if catalog_path.exists() else {}
@@ -358,7 +371,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     try:
         run(parser.parse_args())
-    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+    except (OSError, ValueError, KeyError, sqlite3.Error, subprocess.SubprocessError) as error:
         raise SystemExit(f"DA09 synchronization failed ({type(error).__name__})") from None
 
 
