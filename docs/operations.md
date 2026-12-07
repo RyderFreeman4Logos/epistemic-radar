@@ -46,3 +46,11 @@ only DA09 closures for the approved window and writes outside `archive-v1/`.
 See [F16 projection](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/git-projection.md)
 and [DA09 handoffs](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/reader-handoffs.md).
 Report failed exports as gaps and keep the last readable head where possible.
+
+Catalogs record the installed executable's version, SHA-256 and last catalog
+change. A no-change run leaves the Git catalog intact. The recovery audit tied
+binary SHA-256
+`013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119`
+to producer source commit `a171678088ebc3a46bb1e0d08a35bef854167f28`.
+Its DA09 publication key, record ID and portable root-body SHA-256
+are distinct fields. Keep all three when citing one snapshot.

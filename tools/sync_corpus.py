@@ -3,7 +3,7 @@
 
 import argparse
 from collections import Counter
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -257,6 +257,10 @@ def write_json(path, value, *, immutable=False):
 
 def run(args):
     prefix = [str(args.bot), "--config", str(args.config)]
+    with args.bot.open("rb") as installed:
+        binary_sha256 = hashlib.file_digest(installed, "sha256").hexdigest()
+    version = subprocess.run([str(args.bot), "--version"], capture_output=True,
+                             timeout=10, check=True, text=True).stdout.strip()
     keys = set(args.watch_keys.read_text().splitlines())
     if not keys or "" in keys:
         raise ValueError("missing approved watch keys")
@@ -275,9 +279,8 @@ def run(args):
         after = ["--after", checked_id(batch[-1]["id"])]
 
     catalog_path = args.output / "catalog.json"
-    previous = {}
-    if catalog_path.exists():
-        previous = {row["date"]: row for row in json.loads(catalog_path.read_text())["days"]}
+    old_catalog = json.loads(catalog_path.read_text()) if catalog_path.exists() else {}
+    previous = {row["date"]: row for row in old_catalog.get("days", [])}
     catalog = []
     failures = 0
     for day in reversed(days):
@@ -322,8 +325,15 @@ def run(args):
         else:
             row["gap"] = "combined_manifest_pending"
         catalog.append(row)
-    write_json(catalog_path, {"schema": "radar-links-v1", "timezone": TIMEZONE,
-                              "start": START.isoformat(), "days": catalog})
+    current = {"schema": "radar-links-v1", "timezone": TIMEZONE, "start": START.isoformat(),
+               "producer_runtime": {"binary_sha256": binary_sha256, "version": version},
+               "days": catalog}
+    old_timestamp = old_catalog.pop("last_catalog_change_at", None)
+    current["last_catalog_change_at"] = (
+        old_timestamp if current == old_catalog and old_timestamp else
+        datetime.now(timezone.utc).isoformat(timespec="seconds")
+    )
+    write_json(catalog_path, current)
     print(f"{len(catalog)} dates, {sum('manifest_id' in row for row in catalog)} readable, "
           f"{failures} export errors")
 
