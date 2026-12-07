@@ -76,6 +76,7 @@ class CorpusTest(unittest.TestCase):
 
     def test_cli_cannot_publish_failed_or_oversized_output(self):
         command = [sys.executable, "-c"]
+        self.assertEqual(read_cli(command, "print(' {} ')", raw=True), b" {} \n")
         with self.assertRaises(subprocess.CalledProcessError):
             read_cli(command, "print('{}'); raise SystemExit(1)")
         with patch("tools.sync_corpus.MAX_EXPORT", 12):

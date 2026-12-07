@@ -54,3 +54,5 @@ binary SHA-256
 to producer source commit `a171678088ebc3a46bb1e0d08a35bef854167f28`.
 Its DA09 publication key, record ID and portable root-body SHA-256
 are distinct fields. Keep all three when citing one snapshot.
+Production manifests also record the SHA-256 of the original portable export
+bytes. This records the local input without retaining a second copy of it.

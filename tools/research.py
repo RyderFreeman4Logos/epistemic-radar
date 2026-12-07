@@ -166,6 +166,8 @@ def run(args):
         return result
     result.update({key: manifest[key] for key in (
         "manifest_id", "producer_record_id", "producer_root_sha256", "coverage")})
+    if "producer_export_sha256" in manifest:
+        result["producer_export_sha256"] = manifest["producer_export_sha256"]
     if args.command == "overview":
         result["activity_pages"] = len(manifest["activity_pages"])
         return result

@@ -30,7 +30,7 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def read_cli(prefix, *args):
+def read_cli(prefix, *args, raw=False):
     command = [*prefix, *args]
     deadline = time.monotonic() + 180
     data = bytearray()
@@ -54,7 +54,7 @@ def read_cli(prefix, *args):
         except BaseException:
             child.kill()
             raise
-    return json.loads(data)
+    return data if raw else json.loads(data)
 
 
 def checked_id(value):
@@ -301,8 +301,10 @@ def run(args):
             rel = Path("corpus", day, f"{identity}.{approval}", "manifest.json")
             try:
                 if not (args.output / rel).exists():
-                    export = read_cli(prefix, "reader-export", identity)
-                    summary, entries = selected_snapshot(export, identity, day, windows[day].keys())
+                    export = read_cli(prefix, "reader-export", identity, raw=True)
+                    summary, entries = selected_snapshot(
+                        json.loads(export), identity, day, windows[day].keys())
+                    summary["producer_export_sha256"] = digest(export)
                     pages = []
                     for i in range(0, len(entries), PAGE_SIZE):
                         page = rel.with_name(f"activities-{1 + i // PAGE_SIZE:04}.json")
