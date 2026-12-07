@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Publish a scoped, links-only view of the producer's immutable DA09 exports."""
+
+import argparse
+from collections import Counter
+from datetime import date, datetime, timedelta
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+from zoneinfo import ZoneInfo
+
+CONTRACT = "daily-reader-v1"
+TIMEZONE = "America/Los_Angeles"
+START = date(2026, 11, 27)
+PAGE_SIZE = 16
+MAX_EXPORT = 100_000_000
+ID = re.compile(r"[0-9a-f]{64}")
+REASON = re.compile(r"[a-z][a-z0-9_]{0,79}")
+POST = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/[\w]{1,20}/status/([0-9]{1,30})(?:[/?#].*)?", re.ASCII | re.I)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def read_cli(prefix, *args):
+    # The installed producer enforces reader.export_bytes before publishing stdout.
+    result = subprocess.run([*prefix, *args], capture_output=True, timeout=180, check=True)
+    if len(result.stdout) > MAX_EXPORT:
+        raise ValueError("producer export exceeds byte budget")
+    return json.loads(result.stdout)
+
+
+def checked_id(value):
+    if not isinstance(value, str) or not ID.fullmatch(value):
+        raise ValueError("invalid DA09 identifier")
+    return value
+
+
+def post_links(urls):
+    return sorted({f"https://x.com/i/status/{match[1]}" for url in urls
+                   if (match := POST.fullmatch(url))})
+
+
+def reason(value):
+    return value if isinstance(value, str) and REASON.fullmatch(value) else None
+
+
+def time_evidence(value):
+    result = {"certainty": value["certainty"]}
+    for field in ("timestamp", "earliest", "latest"):
+        if field in value:
+            result[field] = value[field]["seconds"]
+    return result
+
+
+def selected_snapshot(export, manifest_id, day, window_ids):
+    manifest = export["manifest"]
+    if (export["manifest_id"], export["contract"], manifest["local_date"],
+            manifest["timezone"], manifest["window_id"]) != (
+            manifest_id, CONTRACT, day, TIMEZONE, None):
+        raise ValueError("unexpected producer export scope")
+    root = None
+    accounts = {}
+    entries = {}
+    for record in export["documents"]:
+        original = record["content"].encode()
+        sha = digest(original)
+        if record["id"] != sha:
+            raise ValueError("DA09 document digest mismatch")
+        document_id = digest(json.dumps([1, "daily_manifest", sha],
+                                        separators=(",", ":")).encode())
+        document = json.loads(original)
+        if document["contract"] != CONTRACT:
+            raise ValueError("unknown DA09 document contract")
+        if document_id == manifest_id and document == manifest:
+            root = sha
+        if document.get("window_id") in window_ids:
+            accounts[document["window_id"]] = document
+        for entry in document.get("entries", []):
+            if not window_ids.intersection(entry["window_ids"]):
+                continue
+            identity = checked_id(entry["activity_id"]), checked_id(entry["observation_id"])
+            if identity in entries and entries[identity] != entry:
+                # The same observation can occur in multiple account pages.
+                if {**entries[identity], "window_ids": []} != {**entry, "window_ids": []}:
+                    raise ValueError("conflicting DA09 observation")
+                entry = {**entry, "window_ids": sorted(set(entries[identity]["window_ids"] + entry["window_ids"]))}
+            entries[identity] = entry
+    if root is None:
+        raise ValueError("missing DA09 root document")
+
+    represented = [w for w in manifest["windows"] if w["window_id"] in window_ids]
+    if {w["window_id"] for w in represented} != accounts.keys():
+        raise ValueError("account manifest closure mismatch")
+    index = []
+    for (activity, observation), entry in sorted(entries.items()):
+        observed = entry["observation"]
+        sources = []
+        for source in entry["sources"]:
+            revision = source["revision_id"]
+            if revision is not None:
+                checked_id(revision)
+                body = export["sources"][revision]["body"]
+                if digest(body.encode()) != source["text_sha256"]:
+                    raise ValueError("DA09 body digest mismatch")
+            sources.append({
+                "source_id": checked_id(source["source_id"]),
+                "revision_id": revision,
+                "text_sha256": source["text_sha256"],
+                "role": source["role"],
+                "capture_status": source["capture_status"],
+                "missing_reason": reason(source["missing_reason"]),
+                "urls": post_links(source["original_urls"]),
+                "body_in_repository": False,
+                "body_availability": "local_revision" if revision else "producer_missing",
+            })
+        index.append({
+            "activity_id": activity,
+            "observation_id": observation,
+            "kind": observed["activity"]["kind"],
+            "activity_time": time_evidence(observed["activity_time"]),
+            "source_time": time_evidence(observed["source_time"]),
+            "retrieved_at": observed["retrieved_at"],
+            "window_ids": sorted(window_ids.intersection(entry["window_ids"])),
+            "disposition": entry["disposition"],
+            "sources": sources,
+            "context_omission_count": len(entry["context_omissions"]),
+        })
+
+    states = Counter(w["state"] for w in represented)
+    coverage = {
+        "windows_in_manifest": len(represented),
+        "window_states": dict(states),
+        "activity_count": len({entry["activity_id"] for entry in index}),
+        "indexed_observations": len(index),
+        "observation_dispositions": dict(Counter(e["disposition"] for e in index)),
+        "sources_with_local_revision": len({s["revision_id"] for e in index
+                                            for s in e["sources"] if s["revision_id"]}),
+        "context_omissions": sum(e["context_omission_count"] for e in index),
+        "pending_activity_count": sum(a["pending_activity_count"] for a in accounts.values()),
+        "notion_verified_activities": sum(a["published_activity_count"] for a in accounts.values()),
+    }
+    summary = {
+        "manifest_id": manifest_id,
+        "producer_root_sha256": root,
+        "producer_contract": CONTRACT,
+        "local_date": day,
+        "timezone": TIMEZONE,
+        "utc_start": manifest["utc_start"],
+        "utc_end": manifest["utc_end"],
+        "sop": {k: manifest["sop"][k] for k in ("id", "version")},
+        "coverage": coverage,
+        "account_windows": [
+            {"window_id": w["window_id"], "state": w["state"], "reason": reason(w["reason"]),
+             "body_complete": accounts[w["window_id"]]["body_complete"],
+             "admission_complete": accounts[w["window_id"]]["admission_complete"],
+             "collection_complete": accounts[w["window_id"]]["collection_complete"],
+             "notion_publication_verified": accounts[w["window_id"]]["publication_verified"]}
+            for w in represented
+        ],
+    }
+    return summary, index
+
+
+def write_json(path, value, *, immutable=False):
+    data = (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
+    if path.exists():
+        if path.read_bytes() == data:
+            return
+        if immutable:
+            raise ValueError(f"immutable corpus snapshot changed: {path.name}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(".next")
+    temp.write_bytes(data)
+    temp.replace(path)
+
+
+def run(args):
+    prefix = [str(args.bot), "--config", str(args.config)]
+    keys = set(args.watch_keys.read_text().splitlines())
+    if not keys or "" in keys:
+        raise ValueError("missing approved watch keys")
+    today = datetime.now(ZoneInfo(TIMEZONE)).date()
+    days = [(START + timedelta(days=i)).isoformat() for i in range((today - START).days + 1)]
+    windows = {d: {} for d in days}
+    after = []
+    while True:
+        batch = read_cli(prefix, "daily-status", "--limit", "1000", *after)["windows"]
+        for window in batch:
+            day = window["local_date"]
+            if day in windows and window["timezone"] == TIMEZONE and window["watch"]["key"] in keys:
+                windows[day][checked_id(window["id"])] = window["state"]
+        if len(batch) < 1000:
+            break
+        after = ["--after", checked_id(batch[-1]["id"])]
+
+    catalog_path = args.output / "catalog.json"
+    previous = {}
+    if catalog_path.exists():
+        previous = {row["date"]: row for row in json.loads(catalog_path.read_text())["days"]}
+    catalog = []
+    failures = 0
+    for day in reversed(days):
+        scopes = read_cli(prefix, "reader-list", "--date", day, "--timezone", TIMEZONE, "--limit", "1000")
+        heads = [head for head in scopes if head["window_id"] is None]
+        if len(heads) > 1:
+            raise ValueError("multiple combined DA09 heads for one day")
+        row = {
+            "date": day,
+            "open_day": day == today.isoformat(),
+            "target_windows": len(keys),
+            "admitted_windows": len(windows[day]),
+            "planner_states": dict(Counter(windows[day].values())),
+        }
+        if heads:
+            identity = checked_id(heads[0]["manifest_id"])
+            approval = digest(json.dumps(sorted(windows[day])).encode())[:16]
+            rel = Path("corpus", day, f"{identity}.{approval}", "manifest.json")
+            try:
+                if not (args.output / rel).exists():
+                    export = read_cli(prefix, "reader-export", identity)
+                    summary, entries = selected_snapshot(export, identity, day, windows[day].keys())
+                    pages = []
+                    for i in range(0, len(entries), PAGE_SIZE):
+                        page = rel.with_name(f"activities-{1 + i // PAGE_SIZE:04}.json")
+                        write_json(args.output / page, entries[i:i + PAGE_SIZE], immutable=True)
+                        pages.append(page.as_posix())
+                    summary["activity_pages"] = pages
+                    write_json(args.output / rel, summary, immutable=True)
+                saved = json.loads((args.output / rel).read_text())
+                row.update(manifest_path=rel.as_posix(), manifest_id=identity,
+                           producer_root_sha256=saved["producer_root_sha256"], coverage=saved["coverage"])
+            except (ValueError, KeyError, subprocess.SubprocessError) as error:
+                failures += 1
+                old = previous.get(day, {})
+                for field in ("manifest_path", "manifest_id", "producer_root_sha256", "coverage"):
+                    if field in old:
+                        row[field] = old[field]
+                row.update(pending_head=identity, gap=f"export_{type(error).__name__}")
+        else:
+            row["gap"] = "combined_manifest_pending"
+        catalog.append(row)
+    write_json(catalog_path, {"schema": "radar-links-v1", "timezone": TIMEZONE,
+                              "start": START.isoformat(), "days": catalog})
+    print(f"{len(catalog)} dates, {sum('manifest_id' in row for row in catalog)} readable, "
+          f"{failures} export errors")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bot", type=Path, required=True)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--watch-keys", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    run(parser.parse_args())
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,48 @@
+# Operations
+
+The canonical writer is the existing `telegram-archive-bot.service` user unit.
+Its SQLite database and CAS move and restore together. The read-only Radar
+publisher uses the installed bot's `daily-status`, `reader-list` and
+`reader-export` commands. It writes to a separate private Git checkout.
+
+## Collection
+
+Use the same configuration as the existing service. Inspect status without
+sending messages or modifying provider jobs.
+
+```sh
+bot="$HOME/.local/bin/telegram-archive-bot"
+cfg="$HOME/.config/telegram-archive-bot/config.toml"
+"$bot" --config "$cfg" recovery-status
+"$bot" --config "$cfg" daily-status --limit 20
+"$bot" --config "$cfg" daily-capture-status
+"$bot" --config "$cfg" reader-status
+"$bot" --config "$cfg" failure-report-status --limit 20
+```
+
+To pause and resume the single collector, use
+`systemctl --user stop telegram-archive-bot.service` and
+`systemctl --user start telegram-archive-bot.service`. Verify the service's
+`MainPID` and the commands above after restarting. Read the producer's
+[recovery procedure](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/recovery.md)
+before opening a restored state or clearing a recovery hold. Only the set
+of day plans for Los Angeles is backfilled. Use bounded inclusive ranges
+starting 2026-11-27. Dry-run every range, then repeat the command without
+`--dry-run` when ready. Local operator receipts can include watch identifiers.
+
+## GitHub updates
+
+`tools/publish-corpus.sh` checks that the destination is private and uses a
+separate checkout in `~/.local/state/epistemic-radar/publish`. It reads the
+selected watch keys from the mode-0600 file
+`~/.config/telegram-archive-bot/radar-watch-keys.txt`. Review changes to that
+file before broadening remote scope. A live systemd publisher can be checked
+with `systemctl --user status epistemic-radar-corpus.timer` and
+`journalctl --user -u epistemic-radar-corpus.service`.
+
+The producer's F16 semantic projector emits all eligible archive events for
+its bound database, including data outside this archive's scope. Radar uses
+only DA09 closures for the approved window and writes outside `archive-v1/`.
+See [F16 projection](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/git-projection.md)
+and [DA09 handoffs](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/reader-handoffs.md).
+Report failed exports as gaps and keep the last readable head where possible.
