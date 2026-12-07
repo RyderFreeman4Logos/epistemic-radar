@@ -9,7 +9,7 @@ import time
 import tomllib
 
 from tools.replay_timeline import END
-from tools.sync_corpus import START, TIMEZONE, checked_id
+from tools.sync_corpus import START, TIMEZONE, checked_id, digest
 
 BATCH_SIZE = 8
 RETRY_BASE = {
@@ -47,7 +47,7 @@ def candidates(archive, keys):
                coalesce(json_extract(a.evidence,'$.reason'),
                         CASE WHEN a.state='interrupted' THEN 'interrupted' END),
                json_extract(a.evidence,'$.outcome.http_status'),
-               json_extract(a.evidence,'$.outcome.retry_after_seconds')
+               json_extract(a.evidence,'$.outcome.retry_after_seconds'),a.generation
         FROM daily_windows w JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts
         JOIN daily_watch_bindings b ON b.account_id=w.account_id
            AND b.watch_key=json_extract(w.manifest,'$.watch.key')
@@ -59,7 +59,19 @@ def candidates(archive, keys):
     """
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
-        return db.execute(query, [TIMEZONE, START.isoformat(), END.isoformat(), *keys]).fetchall()
+        rows = db.execute(query, [TIMEZONE, START.isoformat(), END.isoformat(), *keys]).fetchall()
+        result = []
+        for identity, attempts, due, finished, reason, status, retry_after, generation in rows:
+            if reason is None:
+                # RC5 stores collector exceptions in the matching failure event.
+                event = digest(f"timeline:{identity}:{attempts}:{generation}:finish:Internal:Failed".encode())
+                if db.execute(
+                    "SELECT 1 FROM failure_events WHERE event_id=? AND observed_at=? AND outcome='failed'",
+                    (event, finished),
+                ).fetchone():
+                    reason = "collection_state_or_storage_error"
+            result.append((identity, attempts, due, finished, reason, status, retry_after))
+        return result
 
 
 def requeue(bot, config, identity):
