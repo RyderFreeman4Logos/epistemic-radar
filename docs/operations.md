@@ -37,6 +37,27 @@ of day plans for Los Angeles is backfilled. Use bounded inclusive ranges
 starting 2026-11-27. Dry-run every range, then repeat the command without
 `--dry-run` when ready. Local operator receipts can include watch identifiers.
 
+## Backfill retries
+
+`epistemic-radar-backfill-retry.timer` checks every 15 minutes for recoverable
+failures in the November 27–December 6 Los Angeles range after the collector
+exhausts its own retry budget. Each run can requeue up to eight windows from
+the approved watch list through the collector's `daily-retry` command. The
+collector retains the cursor, attempts, and pages and remains the only
+process that fetches timelines.
+
+The initial delay ranges from 30 minutes for transient transport and server
+errors to six hours for timeline availability errors. The delay grows with
+retries up to 24 hours. A later provider `Retry-After` or native due time takes
+precedence. Eligible failures can be retried in later runs without a fixed
+round limit. Access denials and unresolved coverage evidence remain visible
+as gaps. A recovery hold pauses queueing.
+
+Check the schedule with
+`systemctl --user status epistemic-radar-backfill-retry.timer` and read the
+latest queue counts with
+`journalctl --user -u epistemic-radar-backfill-retry.service`.
+
 ## GitHub updates
 
 `tools/publish-corpus.sh` checks that the destination is private and uses a

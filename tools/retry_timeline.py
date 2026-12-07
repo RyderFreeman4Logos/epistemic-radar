@@ -1,0 +1,120 @@
+"""Requeue recoverable exhausted backfill windows through the producer CLI."""
+import argparse
+from collections import Counter
+from contextlib import closing
+from pathlib import Path
+import sqlite3
+import subprocess
+import time
+import tomllib
+
+from tools.replay_timeline import END
+from tools.sync_corpus import START, TIMEZONE, checked_id
+
+BATCH_SIZE = 8
+RETRY_BASE = {
+    "account_lookup_transport": 30 * 60,
+    "timeline_transport": 30 * 60,
+    "collection_state_or_storage_error": 30 * 60,
+    "interrupted": 30 * 60,
+    "provider_unavailable": 30 * 60,
+    "invalid_timeline_page": 60 * 60,
+    "provider_invalid_json": 60 * 60,
+    "cursor_or_coverage_gap": 60 * 60,
+    "cursor_stalled": 60 * 60,
+    "rate_limited": 2 * 60 * 60,
+    "timeline_capability_unavailable": 6 * 60 * 60,
+}
+
+
+def retry_at(reason, status, finished, next_attempt, retry_after, attempts, native_budget):
+    if reason == "provider_http_failure":
+        delay = 30 * 60 if status in (408, 425, 500, 502, 503, 504) else None
+    else:
+        delay = RETRY_BASE.get(reason)
+    if delay is None:
+        return None
+    completed_cycles = max(0, (attempts - 1) // native_budget)
+    backoff = min(24 * 60 * 60, delay * 2 ** min(completed_cycles, 6))
+    return max(next_attempt, finished + max(backoff, retry_after or 0))
+
+
+def candidates(archive, keys):
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    # shortcut: queries the RC5 retry evidence until a read-only producer endpoint exposes it.
+    query = f"""
+        SELECT w.id,w.attempts,w.next_attempt_at,a.finished_at,
+               coalesce(json_extract(a.evidence,'$.reason'),
+                        CASE WHEN a.state='interrupted' THEN 'interrupted' END),
+               json_extract(a.evidence,'$.outcome.http_status'),
+               json_extract(a.evidence,'$.outcome.retry_after_seconds')
+        FROM daily_windows w JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts
+        JOIN daily_watch_bindings b ON b.account_id=w.account_id
+           AND b.watch_key=json_extract(w.manifest,'$.watch.key')
+        WHERE w.timezone=? AND w.local_date BETWEEN ? AND ? AND b.enabled=1
+          AND w.state='failed' AND w.reason IN ('attempt_budget_exhausted','postclose_head_exhausted')
+          AND a.started_at>=w.utc_end AND a.finished_at IS NOT NULL
+          AND b.watch_key IN ({','.join('?' * len(keys))})
+          AND NOT EXISTS (SELECT 1 FROM operational_holds)
+    """
+    with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
+        db.execute("PRAGMA query_only=ON")
+        return db.execute(query, [TIMEZONE, START.isoformat(), END.isoformat(), *keys]).fetchall()
+
+
+def requeue(bot, config, identity):
+    try:
+        result = subprocess.run([str(bot), "--config", str(config), "daily-retry", identity],
+                                capture_output=True, timeout=30, check=False)
+    except subprocess.TimeoutExpired:
+        return "unconfirmed"
+    if result.returncode == 0:
+        return "accepted"
+    if b"database is locked" in result.stderr.lower():
+        return "sqlite_busy"
+    return "rejected"
+
+
+def run(args):
+    with args.config.open("rb") as config_file:
+        config = tomllib.load(config_file)
+    daily = config.get("daily", {})
+    if not daily.get("enabled") or daily.get("provider", {}).get("kind", "disabled") == "disabled":
+        print("Retry queue idle because daily collection is disabled")
+        return
+    archive = Path(config["state_dir"]).expanduser() / "archive.sqlite"
+    native_budget = daily.get("max_attempts", 3)
+    keys = sorted(set(args.watch_keys.read_text().splitlines()))
+    if not keys or "" in keys or type(native_budget) is not int or native_budget < 1:
+        raise ValueError("missing approved scope or invalid native retry budget")
+    now = int(time.time())
+    ready = []
+    waiting = Counter()
+    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, keys):
+        at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
+        if at is not None and at <= now:
+            ready.append((at, checked_id(identity), reason))
+        else:
+            waiting["cooldown" if at is not None else "other_gap"] += 1
+    results = Counter()
+    for _, identity, reason in sorted(ready)[:BATCH_SIZE]:
+        outcome = "preview" if args.dry_run else requeue(args.bot, args.config, identity)
+        results[outcome, reason] += 1
+    print(f"Radar retry queue: ready={len(ready)} cooldown={waiting['cooldown']} "
+          f"other_gap={waiting['other_gap']} results={dict(results)}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bot", type=Path, required=True)
+    parser.add_argument("--config", type=Path, required=True)
+    parser.add_argument("--watch-keys", type=Path, required=True)
+    parser.add_argument("--dry-run", action="store_true")
+    try:
+        run(parser.parse_args())
+    except (OSError, ValueError, KeyError, sqlite3.Error) as error:
+        raise SystemExit(f"Radar retry queue failed ({type(error).__name__})") from None
+
+
+if __name__ == "__main__":
+    main()

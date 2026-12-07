@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for recoverable Epistemic Radar backfill gaps
+
+[Timer]
+OnStartupSec=5min
+OnUnitInactiveSec=15min
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target
