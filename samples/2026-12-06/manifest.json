@@ -1,0 +1,49 @@
+{
+  "account_windows": [
+    {
+      "admission_complete": true,
+      "body_complete": false,
+      "collection_complete": false,
+      "notion_publication_verified": false,
+      "reason": "page_budget_checkpoint",
+      "state": "partial",
+      "window_id": "a74232dc3a7c85398945807520cd84f314aa41fcbd2cdb6e0493d972f6961a51"
+    }
+  ],
+  "activity_pages": [
+    "samples/2026-12-06/activities-0001.json",
+    "samples/2026-12-06/activities-0002.json",
+    "samples/2026-12-06/activities-0003.json"
+  ],
+  "corpus_status": "provisional",
+  "coverage": {
+    "activity_count": 45,
+    "context_omissions": 94,
+    "indexed_observations": 45,
+    "notion_verified_activities": 0,
+    "observation_dispositions": {
+      "captured": 6,
+      "partial": 39
+    },
+    "pending_activity_count": 0,
+    "sources_with_local_revision": 110,
+    "window_states": {
+      "partial": 1
+    },
+    "windows_in_manifest": 1
+  },
+  "local_date": "2026-12-06",
+  "manifest_id": "572bb094f488915cec7ac501c5cdcfac08d5d1225ee8c149879871a1664a9012",
+  "producer_contract": "daily-reader-v1",
+  "producer_record_id": "2d18971f629ba09ab03a35d8bbc53daebe0eb0602eb66c68adeaf414cf172ea3",
+  "producer_root_sha256": "6ceac647093b32eb2afa6957e2a631763e9cc7e12f849715a70a31dfc5a0e7ae",
+  "producer_source_commit": "a171678088ebc3a46bb1e0d08a35bef854167f28",
+  "scope_label": "isolated live provider smoke run, one approved account",
+  "sop": {
+    "id": "x-daily-briefing-v1",
+    "version": "1.0.0"
+  },
+  "timezone": "America/Los_Angeles",
+  "utc_end": 1796630400,
+  "utc_start": 1796544000
+}

@@ -1,13 +1,13 @@
 # Epistemic Radar
 
-私有研究工作区。使用 [Telegram Archive Bot](https://github.com/RyderFreeman4Logos/telegram-archive-bot) 已有的采集、F16 Git 投影和 DA09 日语料。优先让 GitHub 连接器读到近期可用语料，再完善对话检索。
+私有研究工作区。使用 [Telegram Archive Bot](https://github.com/RyderFreeman4Logos/telegram-archive-bot) 的现有采集器和 DA09 日语料，按洛杉矶本地日期回补 2026-11-27 起的 136 个指定账户。
 
-## 归档状态
+## 阅读归档
 
-当前是项目初始化。近期语料和日期索引尚未导入。目标从 2026-11-27 00:00 America/Los_Angeles 起，覆盖完整的 136 个账户清单，随采集逐步补齐。任何日期的覆盖结论以实际语料和每日覆盖记录为准。
+- [生产日期目录](catalog.json)由恢复后的采集器生成。目录记录目标窗口、已入队窗口、各日期最新 manifest 和覆盖缺口。
+- [2026-12-06 试采快照](samples/2026-12-06/manifest.json)有一个指定账户的 45 条实际活动，其中 6 条标为 captured、39 条为 partial。这是隔离试采的暂定数据。
+- 每个 manifest 链接到分页活动。活动记录含原帖链接、观察版本、原帖时间与活动时间、引文与其他上下文引用。local_revision 表示本机存有精确版本。GitHub 保留允许回查的链接与元数据，阅读原帖或本机 DA09 导出才能核对正文。
 
-进度见 [Issues](../../issues)。需求与边界见 [Notion 规格](https://app.notion.com/p/42f17b41f58c81fe885ec68fc45d092a)。
+可以让使用 GitHub 连接器的 Agent 读取日期目录和相应 manifest，按事件汇总关键进展、独立证据、主要反方论证和值得深入的节目，并逐项引用原帖和标出缺口。
 
-## 仓库约定
-
-`archive-v1/` 归生产者投影管理。读者先查日期索引与覆盖状态，再按 manifest、activity、source/revision 的引用读取证据。采集缺口、正文缺口、发布状态和实际阅读进度分别记录。未核实可导出的正文只列允许的链接、元数据和缺口原因。
+进度见 [Issues](../../issues)。运维见 [恢复、暂停和同步](docs/operations.md)。[Notion 规格](https://app.notion.com/p/42f17b41f58c81fe885ec68fc45d092a)
