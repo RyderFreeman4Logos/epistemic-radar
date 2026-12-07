@@ -17,8 +17,17 @@ cd -- "$checkout"
 test "$(git remote get-url origin)" = "https://github.com/$repo.git"
 test "$(git branch --show-current)" = main
 git pull --rebase --autostash
-python3 "$root/tools/sync_corpus.py" --bot "$HOME/.local/bin/telegram-archive-bot" \
-  --config "$cfg/config.toml" --watch-keys "$cfg/radar-watch-keys.txt" --output "$checkout"
+sync_failed=0
+if python3 "$root/tools/sync_corpus.py" --bot "$HOME/.local/bin/telegram-archive-bot" \
+    --config "$cfg/config.toml" --watch-keys "$cfg/radar-watch-keys.txt" --output "$checkout"; then
+  git add -- catalog.json
+  if [ -d corpus ]; then
+    git add -- corpus
+  fi
+else
+  printf '%s\n' "DA09 refresh failed; retaining the last successfully published catalog" >&2
+  sync_failed=1
+fi
 replay_dir=$(mktemp -d "$(dirname -- "$checkout")/replay.XXXXXXXX")
 trap 'rm -rf -- "$replay_dir"' EXIT
 if (cd -- "$root" && timeout 120s python3 -m tools.replay_timeline \
@@ -29,10 +38,7 @@ if (cd -- "$root" && timeout 120s python3 -m tools.replay_timeline \
   git add -- range-observations
 else
   printf '%s\n' "Timeline observation refresh failed; retaining the last successful index" >&2
-fi
-git add -- catalog.json
-if [ -d corpus ]; then
-  git add -- corpus
+  sync_failed=1
 fi
 if ! git diff --cached --quiet; then
   git diff --cached --check
@@ -42,3 +48,4 @@ if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
   git push origin HEAD:refs/heads/main
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+exit "$sync_failed"
