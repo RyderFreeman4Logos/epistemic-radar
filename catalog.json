@@ -261,31 +261,32 @@
       "admitted_windows": 136,
       "coverage": {
         "activity_count": 104,
-        "context_omissions": 22,
+        "context_omissions": 49,
         "indexed_observations": 104,
         "notion_verified_activities": 0,
         "observation_dispositions": {
-          "captured": 25,
-          "partial": 18,
-          "pending": 61
+          "captured": 31,
+          "partial": 27,
+          "pending": 46
         },
         "pending_activity_count": 0,
-        "sources_with_local_revision": 87,
+        "sources_with_local_revision": 115,
         "window_states": {
           "blocked": 136
         },
         "windows_in_manifest": 136
       },
       "date": "2026-11-29",
-      "manifest_id": "91707df008832de29fd2749af93e0f44e207227504a68d06ed5dc93816fc3890",
-      "manifest_path": "corpus/2026-11-29/91707df008832de29fd2749af93e0f44e207227504a68d06ed5dc93816fc3890.a682652d63897d3f/manifest.json",
+      "manifest_id": "f0dfe52d480864ebf6a77e7d4958f609fa6bb4d77f49a22e1ba46ab2377c94da",
+      "manifest_path": "corpus/2026-11-29/f0dfe52d480864ebf6a77e7d4958f609fa6bb4d77f49a22e1ba46ab2377c94da.a682652d63897d3f/manifest.json",
       "open_day": false,
       "planner_states": {
-        "blocked": 99,
-        "partial": 37
+        "blocked": 71,
+        "collecting": 1,
+        "partial": 64
       },
-      "producer_record_id": "9836d523665454cae3a47527dbaf5ae52d9ee1651347921e86fc6ccdc01efa36",
-      "producer_root_sha256": "f49d4cbdeacc3c4a7c1bf16da0f0705d114641ccc363764d0840ed24b389f07b",
+      "producer_record_id": "421429f0fd4bc8f6732599545727bb2720b3e01d0eeb05bb19f766015c4d477e",
+      "producer_root_sha256": "5612a9ecfa7f309d2ce9e1929ca17d1ad37ae83e97c01caba5e84e4a3cd95eec",
       "target_windows": 136
     },
     {
@@ -315,9 +316,8 @@
       "open_day": false,
       "planner_states": {
         "blocked": 26,
-        "failed": 2,
         "partial": 105,
-        "planned": 3
+        "planned": 5
       },
       "producer_record_id": "d1694fc8bd2a0a81ab90fd2af1d204f86cbed03cd612b74eda1ee95021b84d2f",
       "producer_root_sha256": "f2642b6aea1cd777388bc7fcbe4565f71fd72cc3c0b067b9e31b07f0a9d8a47e",
@@ -359,7 +359,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-07T21:56:47+00:00",
+  "last_catalog_change_at": "2026-12-07T22:12:14+00:00",
   "producer_runtime": {
     "binary_sha256": "013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119",
     "version": "telegram-archive-bot 0.1.0-rc.5"
