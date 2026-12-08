@@ -177478,6 +177478,15 @@
 
 **Reposted by** @_lyraaaa_, @tszzl · repost time unknown
 
+## [@zoink · 2026-12-08T09:34:00+00:00](<https://x.com/i/status/2130234430153523488>)
+
+<!-- radar-post {"author":{"handle":"zoink","id":"9445792","name":"Dylan Field"},"kind":"repost","post_id":"2130234430153523488","post_url":"https://x.com/i/status/2130234430153523488","posted_at":"2026-12-08T09:34:00+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Similar to the Commodities Clause of the 1906 Hepburn Act, frontier labs should not be allowed unrestricted access to unreleased models.
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@jankulveit · 2026-12-08T09:56:13+00:00](<https://x.com/i/status/2130240019579170845>)
 
 <!-- radar-post {"author":{"handle":"jankulveit","id":"2803227620","name":"Jan Kulveit"},"kind":"repost","post_id":"2130240019579170845","post_url":"https://x.com/i/status/2130240019579170845","posted_at":"2026-12-08T09:56:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"quote","post_id":"2130192200059552003","post_url":"https://x.com/i/status/2130192200059552003","posted_at":"2026-12-08T06:46:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130084143375782077"},"quotes":"https://x.com/i/status/2130192200059552003","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
