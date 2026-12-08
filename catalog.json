@@ -25,7 +25,9 @@
       "manifest_path": "corpus/2026-12-07/7440f63a0041453bc48c9c5f3adceb4e3e783da51971c84fc06bdb42d0aea0b2.2963615bfef62896/manifest.json",
       "open_day": true,
       "planner_states": {
-        "blocked": 21,
+        "blocked": 18,
+        "collecting": 1,
+        "failed": 2,
         "partial": 115
       },
       "producer_record_id": "36b1efcc6b55eec60b3425156ecab6d89b6240d07c79ed6bcb7b3640f2bc4dd9",
@@ -91,8 +93,9 @@
       "open_day": false,
       "planner_states": {
         "blocked": 23,
-        "failed": 2,
-        "partial": 111
+        "failed": 1,
+        "partial": 111,
+        "planned": 1
       },
       "producer_record_id": "d9a77cbd38e9c754bb20c29c8dee1c5f38c878066e868787005ded55c61755ad",
       "producer_root_sha256": "0ff7f105b10648bc7d45d46f9e8ab1d8f70d77542782734af48c69711a88a0f5",
@@ -206,33 +209,33 @@
     {
       "admitted_windows": 136,
       "coverage": {
-        "activity_count": 6653,
-        "context_omissions": 4583,
-        "indexed_observations": 6653,
+        "activity_count": 6932,
+        "context_omissions": 4906,
+        "indexed_observations": 6932,
         "notion_verified_activities": 0,
         "observation_dispositions": {
-          "captured": 1159,
-          "partial": 2620,
-          "pending": 2874
+          "captured": 1300,
+          "partial": 2831,
+          "pending": 2801
         },
         "pending_activity_count": 0,
-        "sources_with_local_revision": 6904,
+        "sources_with_local_revision": 7419,
         "window_states": {
-          "blocked": 28,
-          "partial": 108
+          "blocked": 25,
+          "partial": 111
         },
         "windows_in_manifest": 136
       },
       "date": "2026-12-01",
-      "manifest_id": "49889fbd3776bab38041677c9c147f06ab0595f9397bb1e660bb43bc366aa399",
-      "manifest_path": "corpus/2026-12-01/49889fbd3776bab38041677c9c147f06ab0595f9397bb1e660bb43bc366aa399.a8b8a0a13a4d4cff/manifest.json",
+      "manifest_id": "294e826b9a43f50c2a8457b84a77f8531b6af173de905c40cf3d0dbf2bcf3fb7",
+      "manifest_path": "corpus/2026-12-01/294e826b9a43f50c2a8457b84a77f8531b6af173de905c40cf3d0dbf2bcf3fb7.a8b8a0a13a4d4cff/manifest.json",
       "open_day": false,
       "planner_states": {
         "blocked": 25,
         "partial": 111
       },
-      "producer_record_id": "239a7869610a3fe1728ddc9d8412943005b248feb4c0fb5aa58224d72cb016f6",
-      "producer_root_sha256": "5444758fcec815af930e9a9bab01b15694efb6b9138c8d9923048cf027a6468a",
+      "producer_record_id": "5706cf64262e2cf0bda4109c281dab7b60c7ffeb6dad178a5b0fbd3f5dec6edf",
+      "producer_root_sha256": "5a5708c6c5940c12ffed214ba21ad5eee4f2eb08e5c9b40940fb3f42d8742c10",
       "target_windows": 136
     },
     {
@@ -273,16 +276,16 @@
       "admitted_windows": 136,
       "coverage": {
         "activity_count": 4007,
-        "context_omissions": 3433,
+        "context_omissions": 3661,
         "indexed_observations": 4007,
         "notion_verified_activities": 0,
         "observation_dispositions": {
-          "captured": 896,
-          "partial": 2010,
-          "pending": 1101
+          "captured": 1006,
+          "partial": 2188,
+          "pending": 813
         },
         "pending_activity_count": 0,
-        "sources_with_local_revision": 5288,
+        "sources_with_local_revision": 5667,
         "window_states": {
           "blocked": 20,
           "partial": 114,
@@ -291,16 +294,16 @@
         "windows_in_manifest": 136
       },
       "date": "2026-11-29",
-      "manifest_id": "0a3f2e56552d8d12ac50c63e902c78d6772d262a9783e2c0af95e28981be0b17",
-      "manifest_path": "corpus/2026-11-29/0a3f2e56552d8d12ac50c63e902c78d6772d262a9783e2c0af95e28981be0b17.a682652d63897d3f/manifest.json",
+      "manifest_id": "f82fa48032b3b71e5125242aad4e8da4fa0641be38be39d38ee66a63623ded16",
+      "manifest_path": "corpus/2026-11-29/f82fa48032b3b71e5125242aad4e8da4fa0641be38be39d38ee66a63623ded16.a682652d63897d3f/manifest.json",
       "open_day": false,
       "planner_states": {
         "blocked": 20,
         "partial": 114,
         "planned": 2
       },
-      "producer_record_id": "7ea15ad47850e7e27963569b667e207d382801316f4af0a71214ea8f26c48ef9",
-      "producer_root_sha256": "347ea1646247976d9e51d1403246f331eee3f0964c58ae5deeb095593064d407",
+      "producer_record_id": "79d04baf011c3755d94415ee865ecab617aaa1236de47f418039edabb20e28ef",
+      "producer_root_sha256": "b90f90bbb05893d525b17dff7a56189c8edbbb7e1cf1a403bab7b751a320bc8d",
       "target_windows": 136
     },
     {
@@ -372,7 +375,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-08T05:25:42+00:00",
+  "last_catalog_change_at": "2026-12-08T05:41:27+00:00",
   "producer_runtime": {
     "binary_sha256": "013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119",
     "version": "telegram-archive-bot 0.1.0-rc.5"
