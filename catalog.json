@@ -35,17 +35,17 @@
     {
       "admitted_windows": 136,
       "coverage": {
-        "activity_count": 4308,
-        "context_omissions": 3366,
-        "indexed_observations": 4308,
+        "activity_count": 4309,
+        "context_omissions": 3495,
+        "indexed_observations": 4309,
         "notion_verified_activities": 0,
         "observation_dispositions": {
-          "captured": 864,
-          "partial": 1970,
-          "pending": 1474
+          "captured": 912,
+          "partial": 2054,
+          "pending": 1343
         },
         "pending_activity_count": 0,
-        "sources_with_local_revision": 5250,
+        "sources_with_local_revision": 5403,
         "window_states": {
           "blocked": 20,
           "partial": 116
@@ -53,16 +53,16 @@
         "windows_in_manifest": 136
       },
       "date": "2026-12-06",
-      "manifest_id": "d178122b350705fa7066117876e3a2c1642168157391950b5844b23722865c99",
-      "manifest_path": "corpus/2026-12-06/d178122b350705fa7066117876e3a2c1642168157391950b5844b23722865c99.346c2ab3cae6f234/manifest.json",
+      "manifest_id": "eaa1c1883f72a2de050afce181dcb99554cad80055cbc403d5fa2e5340fbfad3",
+      "manifest_path": "corpus/2026-12-06/eaa1c1883f72a2de050afce181dcb99554cad80055cbc403d5fa2e5340fbfad3.346c2ab3cae6f234/manifest.json",
       "open_day": false,
       "planner_states": {
         "blocked": 24,
-        "collecting": 1,
+        "failed": 1,
         "partial": 111
       },
-      "producer_record_id": "6152b9ed79a32f76066641193611cec924878cca69805a5f412c088cb154ac27",
-      "producer_root_sha256": "41693aef750b8a38368ccbcc3547b670542502cacaa34b5101bf2234596bde5f",
+      "producer_record_id": "94094d72413c3c16a1fd5dff9f1105e5201561092879086b8ec90cc2351dc9d2",
+      "producer_root_sha256": "7a6c122c623c64daf70e206796887b0cbed685ddd45d5bbc6f659bdba4e606e4",
       "target_windows": 136
     },
     {
@@ -372,7 +372,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-08T05:10:07+00:00",
+  "last_catalog_change_at": "2026-12-08T05:25:42+00:00",
   "producer_runtime": {
     "binary_sha256": "013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119",
     "version": "telegram-archive-bot 0.1.0-rc.5"
