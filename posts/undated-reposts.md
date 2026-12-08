@@ -177940,6 +177940,32 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@HudsonInstitute · 2026-12-08T17:27:00+00:00](<https://x.com/i/status/2130353464354197611>)
+
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","link_card":{"title":"Five fallacies about America's 'China hawks'","url":"https://www.washingtontimes.com/news/2026/dec/7/five-fallacies-americas-china-hawks/?utm_campaign=twt_app&utm_medium=twt_app_link&utm_source=twt_app"},"links":["https://t.co/JCfeJZCdN7","https://www.washingtontimes.com/news/2026/dec/7/five-fallacies-americas-china-hawks/?utm_campaign=twt_app&utm_medium=twt_app_link&utm_source=twt_app"],"post_id":"2130353464354197611","post_url":"https://x.com/i/status/2130353464354197611","posted_at":"2026-12-08T17:27:00+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+
+<!-- radar-text text -->
+> There are five common misconceptions about America's so-called China hawks, @milesyu10 argues.
+>
+> 1. China hawks represent an extremist fringe
+> 2. Commercial accommodation is inherently more rational than national security vigilance
+> 3. American hawkishness causes Chinese aggression
+> 4. A stronger American posture makes war inevitable
+> 5. Opposition to the CCP constitutes hostility toward China
+>
+> In fact, most so-called China hawks are China's genuine friends, Yu writes. Their adversary is the Chinese Communist Party.
+>
+> Read in @WashTimes: https://t.co/JCfeJZCdN7
+
+**Reposted by** @milesyu10 · repost time unknown
+
+**Five fallacies about America's 'China hawks'**
+
+<!-- radar-text link_card.description -->
+> Few phrases in American foreign policy discourse are as intellectually dishonest or politically expedient as the term "China hawk."
+
+**Links** · <https://t.co/JCfeJZCdN7> · <https://www.washingtontimes.com/news/2026/dec/7/five-fallacies-americas-china-hawks/?utm_campaign=twt_app&amp;utm_medium=twt_app_link&amp;utm_source=twt_app>
+
 ## [@tristanharris · 2026-12-08T17:30:12+00:00](<https://x.com/i/status/2130354269954228497>)
 
 <!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2130354269954228497","post_url":"https://x.com/i/status/2130354269954228497","posted_at":"2026-12-08T17:30:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129979201973584274","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
