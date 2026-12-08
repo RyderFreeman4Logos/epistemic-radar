@@ -22517,6 +22517,21 @@
 
 **Reposted by** @nullchinchilla · repost time unknown
 
+## [@latinizedlogos · 2025-08-07T06:21:31+00:00](<https://x.com/i/status/1953340709261467880>)
+
+<!-- radar-post {"author":{"handle":"latinizedlogos","id":"1869137269098962944","name":"☦︎ antiochian andy 🚩📚🍃"},"kind":"repost","post_id":"1953340709261467880","post_url":"https://x.com/i/status/1953340709261467880","posted_at":"2025-08-07T06:21:31+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+
+<!-- radar-text text -->
+> Evolution is real.
+>
+> The earth is billions of years old.&#32;
+>
+> We share a common ancestor with primates.
+>
+> Supratemporal Fall is real.
+
+**Reposted by** @nullchinchilla · repost time unknown
+
 ## [@Rafa_Schwinger · 2025-08-08T06:11:47+00:00](<https://x.com/i/status/1953700650031747209>)
 
 <!-- radar-post {"author":{"handle":"Rafa_Schwinger","id":"1867988988","name":"Rafa Schwinger 🇻🇦"},"kind":"repost","post_id":"1953700650031747209","post_url":"https://x.com/i/status/1953700650031747209","posted_at":"2025-08-08T06:11:47+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -177524,12 +177539,12 @@
 
 ## [@zoink · 2026-12-08T09:34:00+00:00](<https://x.com/i/status/2130234430153523488>)
 
-<!-- radar-post {"author":{"handle":"zoink","id":"9445792","name":"Dylan Field"},"kind":"repost","post_id":"2130234430153523488","post_url":"https://x.com/i/status/2130234430153523488","posted_at":"2026-12-08T09:34:00+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"zoink","id":"9445792","name":"Dylan Field"},"kind":"repost","post_id":"2130234430153523488","post_url":"https://x.com/i/status/2130234430153523488","posted_at":"2026-12-08T09:34:00+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > Similar to the Commodities Clause of the 1906 Hepburn Act, frontier labs should not be allowed unrestricted access to unreleased models.
 
-**Reposted by** @willdepue · repost time unknown
+**Reposted by** @_NathanCalvin, @willdepue · repost time unknown
 
 ## [@jankulveit · 2026-12-08T09:56:13+00:00](<https://x.com/i/status/2130240019579170845>)
 
@@ -178067,6 +178082,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZB-qZ1aAAISZjP.jpg>
 
+## [@GoogleMagenta · 2026-12-08T16:54:51+00:00](<https://x.com/i/status/2130345374305165401>)
+
+<!-- radar-post {"author":{"handle":"GoogleMagenta","id":"937145602877673472","name":"Google Magenta Project"},"kind":"repost","media":[{"duration":58.233,"format":"video/mp4","height":774,"id":"2130345344584355840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130345344584355840/vid/avc1/1920x774/A8hZPSOEjwz_oaiV.mp4","width":1920}],"post_id":"2130345374305165401","post_url":"https://x.com/i/status/2130345374305165401","posted_at":"2026-12-08T16:54:51+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> But how does MRT3 actually play in time without a metronome? We did a mechanistic interpretability study and found it internally learns two built-in clocks (tracking both input and output), oscillating in time with the music on two orthogonal planes in its activation space.&#32;
+>
+> In this example, the model (drums) plays along with a piano that speeds up. It stays tightly in sync, and the clock tracking the output cuts BPM in half when the model starts playing with a half-time feel.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130345344584355840/vid/avc1/1920x774/A8hZPSOEjwz_oaiV.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg>
+
 ## [@summeryue0 · 2026-12-08T17:21:17+00:00](<https://x.com/i/status/2130352023522672642>)
 
 <!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -178081,6 +178109,17 @@
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
 **Reposted by** @EvanHub · repost time unknown
+
+## [@devanshpandey · 2026-12-08T17:25:15+00:00](<https://x.com/i/status/2130353023507714319>)
+
+<!-- radar-post {"author":{"handle":"devanshpandey","id":"1244770092556025857","name":"devansh"},"kind":"repost","post_id":"2130353023507714319","post_url":"https://x.com/i/status/2130353023507714319","posted_at":"2026-12-08T17:25:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130099425804792035","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> as a "frontier developer" w.r.t AB1, these bills need to be passed (ideally with 180+ day delays before a new model can be used for AI R&amp;amp;D). for context, my friends inc. at OAI/Ant are buying canned food and water in case of imminent cyber-catastrophe. we must move with haste.
+
+**Quote** · <https://x.com/i/status/2130099425804792035>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@tristanharris · 2026-12-08T17:26:08+00:00](<https://x.com/i/status/2130353247126970865>)
 
@@ -178173,6 +178212,37 @@
 
 **Media** · <https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png>
 
+## [@ChanaMessinger · 2026-12-08T18:46:16+00:00](<https://x.com/i/status/2130373413974000057>)
+
+<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://t.co/NFg09wecFr"],"media":[{"duration":1491.754,"format":"video/mp4","height":720,"id":"2130372607765778432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130372607765778432/img/SKqEzRsGRaD7-pfq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130372607765778432/vid/avc1/1280x720/1Q8boo1Hw4VtQTSb.mp4","width":1280}],"post_id":"2130373413974000057","post_url":"https://x.com/i/status/2130373413974000057","posted_at":"2026-12-08T18:46:16+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> It's common to compare what's happening in AI with the Manhattan Project and the nuclear race.
+>
+> Joseph Rotblat walked away when his reasons for joining no longer held.
+>
+> We want AI lab employees to know about Rotblat's story, and to figure out the right thing to do.
+>
+> New video: https://t.co/NFg09wecFr
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/NFg09wecFr>
+
+**Media** · <https://video.twimg.com/amplify_video/2130372607765778432/vid/avc1/1280x720/1Q8boo1Hw4VtQTSb.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130372607765778432/img/SKqEzRsGRaD7-pfq.jpg>
+
+## [@psst_org · 2026-12-08T18:53:29+00:00](<https://x.com/i/status/2130375226198540458>)
+
+<!-- radar-post {"author":{"handle":"psst_org","id":"1844451018496790528","name":"Psst.org"},"kind":"repost","links":["https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1","https://t.co/j3AQH7ZfOp"],"post_id":"2130375226198540458","post_url":"https://x.com/i/status/2130375226198540458","posted_at":"2026-12-08T18:53:29+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Among the many strengths of AB1 (The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act) just filed by Assemblymember Bauer-Kahan: greater protections for whistleblowers. The proposed legislation would bring more people under its protections and increase the channels they can use for protected disclosures, including to embedded evaluators. Companies would also be forbidden from requiring prior approval of disclosures. These welcome changes would help keep Californians — and everyone — safe.
+> https://t.co/j3AQH7ZfOp
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1> · <https://t.co/j3AQH7ZfOp>
+
 ## [@JeffLadish · 2026-12-08T19:01:06+00:00](<https://x.com/i/status/2130377143268130844>)
 
 <!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2130377143268130844","post_url":"https://x.com/i/status/2130377143268130844","posted_at":"2026-12-08T19:01:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129780817027379486","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -178213,6 +178283,17 @@
 
 **Reposted by** @deredleritt3r · repost time unknown
 
+## [@shashj · 2026-12-08T19:43:57+00:00](<https://x.com/i/status/2130387928245231851>)
+
+<!-- radar-post {"author":{"handle":"shashj","id":"17175213","name":"Shashank Joshi"},"kind":"repost","post_id":"2130387928245231851","post_url":"https://x.com/i/status/2130387928245231851","posted_at":"2026-12-08T19:43:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130312843899682858","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> “Substituting AI agents for human officials could substantially displace our constitutional system’s traditional mechanisms for keeping executive action within the bounds of the law and for allocating authority among the branches. Those mechanisms depend on executive officials’ disposition to comply with the law, follow professional norms, respect congressional prerogatives, and comply with judicial orders … AI agents need not possess any solicitude for law, norms, Congress, or courts: they can be entirely unconstrained…”
+
+**Quote** · <https://x.com/i/status/2130312843899682858>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@Marcus_J_W · 2026-12-08T20:31:53+00:00](<https://x.com/i/status/2130399992393458108>)
 
 <!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":1100,"id":"2130386379142266880","type":"photo","url":"https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg","width":1276}],"post_id":"2130399992393458108","post_url":"https://x.com/i/status/2130399992393458108","posted_at":"2026-12-08T20:31:53+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -178229,7 +178310,7 @@
 
 ## [@MicahCarroll · 2026-12-08T21:05:29+00:00](<https://x.com/i/status/2130408447179112654>)
 
-<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2130408447179112654","post_url":"https://x.com/i/status/2130408447179112654","posted_at":"2026-12-08T21:05:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2130408447179112654","post_url":"https://x.com/i/status/2130408447179112654","posted_at":"2026-12-08T21:05:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > In my opinion this is one of the most consequential misalignments we have observed so far
@@ -178238,7 +178319,7 @@
 
 **Quote** · <https://x.com/i/status/2130399992393458108>
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
