@@ -177054,6 +177054,21 @@
 
 **Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/EuheFImTPy>
 
+## [@summeryue0 · 2026-12-08T17:21:17+00:00](<https://x.com/i/status/2130352023522672642>)
+
+<!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> Super glad to see CA taking this on, and thank you to Rebecca Bauer-Kahan and @SenJoshBecker for leading it.&#32;
+>
+> Having worked on safety at several frontier labs, I believe that AI is capable of posing tremendous risks if it is not developed carefully. I'm particularly excited about requiring embedded third-party evaluators, emergency shutdown plans, and frontier visibility reports from frontier labs, as well as ensuring that frontier labs report safety incidents in a timely manner.
+>
+> But I don't believe the industry can regulate itself. Even well-intentioned labs face so much competitive pressure that voluntary commitments end up bending amid the race dynamic. I wish these attempts had happened earlier given the trajectory of AI progress, and hope that @CAgovernor @XavierBecerra and the CA legislature will fast-track this.
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @EvanHub · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
