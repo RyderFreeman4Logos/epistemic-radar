@@ -177797,6 +177797,39 @@
 
 **Links** · <https://github.com/mondaychen/tidybot> · <https://t.co/kmeQYfmOsr>
 
+## [@cskun1989 · 2026-12-08T16:09:02+00:00](<https://x.com/i/status/2130333843559514286>)
+
+<!-- radar-post {"author":{"handle":"cskun1989","id":"876321004120936448","name":"David Tsai/蔡慎坤"},"kind":"repost","media":[{"height":1536,"id":"2130333834264858625","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdRaUAE0404.jpg","width":2048},{"height":1536,"id":"2130333834197762048","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdBagAAFtrk.jpg","width":2048},{"height":1536,"id":"2130333834201927680","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdCaEAASGuc.jpg","width":2048},{"height":1536,"id":"2130333834218795008","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdGbcAAtw-W.jpg","width":2048},{"height":1536,"id":"2130333834235543552","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdKbAAAw9Gh.jpg","width":2048},{"height":1536,"id":"2130333834210430976","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdEb0AAY4Zd.jpg","width":2048},{"height":1536,"id":"2130333834210406400","type":"photo","url":"https://pbs.twimg.com/media/HZB3VdEbcAA4jgo.jpg","width":2048}],"post_id":"2130333843559514286","post_url":"https://x.com/i/status/2130333843559514286","posted_at":"2026-12-08T16:09:02+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 在中文政治学界，吴国光先生很难被归类。论资历，他是八十年代中共改革黄金期最核心的“体制内大脑”之一——三十出头就进了中共十三大报告起草组，摸过中南海权力运作的真实脉搏；论归宿，1988年赴美深造、翌年因六四风波滞留海外，很快成为西方学院派里最懂中国政治肌理的观察者。曾经身处风暴眼，后来跳出三界外。这种罕见的双重视角，让他写起中国政治来既没有纯学院派那种隔靴搔痒的“书斋气”，也没有一般流亡者或时评人常有的情绪化“怨妇气”。
+>
+> 海外研究中国政治的学者不少，但很容易走两个极端：要么死抠官方文本和公开数据，把中南海的权力博弈解读成按部就班的“制度化接班”；要么沉迷于小道消息和宫廷秘闻，把严肃的政治分析写成茶余饭后的地摊演义。
+>
+> 吴国光先生的过人之处，在于他拿现代政治学的精密工具，去解剖当年自己亲手参与过的权力黑箱。早年在赵紫阳智囊团队、执笔十三大政治体制改革部分的经历，让他对中共的“文件政治”、“会议政治”有着骨子里的直觉。出国后在普林斯顿大学师从名家，他没把早年的资历当成吃老本的资本，而是转化成了理论建构的富矿。
+>
+> 无论是早期剖析《人民日报》评论员文章的运作门道，还是后来研究中共党代会的“剧场政治”，他都戳破了一个残酷的现实：在威权体制下，表面上的“制度化”与“合规程序”，很多时候只是最高权力用来粉饰合法性、操控局势的剧场道具。当年西方学界普遍对中国抱有“经济发展必然带来民主化”的浪漫幻想，吴国光这种穿透表象的冷峻，在当时显得格外刺耳，也格外特立独行。
+>
+> 过去三十多年，海外关于“中国崩溃论”和“中国模式论”的钟摆来回晃荡，无数专家在一次次误判里折戟沉沙。吴国光先生之所以被公认有前瞻性，恰恰因为他从不随波逐流，始终保持着一种近乎残酷的清醒。
+>
+> 早在二十一世纪初，国内外舆论还在为“胡温新政”或中国入世后的“和平演变”欢呼时，吴国光先生就指出中国改革的“瘸腿”本质——只改经济、不改政治的权贵资本主义，非但不会自然长出民主宪政，反而会催生出更贪婪、更固化的利益集团，把和平转型的路彻底堵死。
+>
+> 习近平新时代从“经济发展”全面转向“政权安全”，毛泽东时代的个人崇拜又借尸还魂，吴国光先生早年对个人集权回潮、数字化极权以及中美结构性对抗的预判，几乎在十几年间一一应验。这种前瞻性不是靠算命，而是源于他对中共制度的笃定：只要一个体制在根本上拒绝分权制衡，权力的自我膨胀和向原教旨回归，几乎是逃不掉的宿命。
+>
+> 除了写大部头的英文专著，吴国光先生还是高产且笔锋犀利的公共知识分子。在《当代中国研究》主编任上，以及各大媒体的专栏和访谈里，他从来没放弃过对中国现实的介入和抨击。
+>
+> 更难得的是，他把“学者”和“公民”这两个角色分得很清，又融合得很好。写学术论文时，他讲究价值中立、论证克制；面对时代的不公与倒退时，他笔下又带着深沉的家国情怀与道义担当。
+>
+> 1988年去国至今，整整三十八年。当年的青年才俊如今已是满头霜雪。同时代的人里，有的选择沉默自保，有的被岁月磨平了棱角，甚至有人掉头向权力献媚。吴国光先生却一直守在那里，既没因为身在海外而对故国冷漠疏离，也没因为高压而放弃对宪政民主的执着。
+>
+> 历史有时候很荒诞。三十多年前，吴国光在十三大报告里写下“党政分开”的蓝图时，大概怎么也想不到，自己一生中最黄金的学术岁月，竟要在太平洋彼岸，以解剖这套体制的僵化与异化为业。
+>
+> 换个角度想，这何尝不是另一种更深沉的“在场”？当墙内的公共空间日渐逼仄、真话被层层屏蔽时，吴国光先生用他兼具红墙记忆与全球视野的文字，为这个时代的中文世界留下一份清醒的档案，也为未来中国真正的转型，提前备好了思想的火种。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZB3VdRaUAE0404.jpg> · <https://pbs.twimg.com/media/HZB3VdBagAAFtrk.jpg> · <https://pbs.twimg.com/media/HZB3VdCaEAASGuc.jpg> · <https://pbs.twimg.com/media/HZB3VdGbcAAtw-W.jpg> · <https://pbs.twimg.com/media/HZB3VdKbAAAw9Gh.jpg> · <https://pbs.twimg.com/media/HZB3VdEb0AAY4Zd.jpg> · <https://pbs.twimg.com/media/HZB3VdEbcAA4jgo.jpg>
+
 ## [@TomLatkowski · 2026-12-08T16:28:57+00:00](<https://x.com/i/status/2130338855144546697>)
 
 <!-- radar-post {"author":{"handle":"TomLatkowski","id":"1185671176158236673","name":"Tom Latkowski"},"kind":"repost","post_id":"2130338855144546697","post_url":"https://x.com/i/status/2130338855144546697","posted_at":"2026-12-08T16:28:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130334586580160748","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
