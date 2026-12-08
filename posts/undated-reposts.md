@@ -7171,7 +7171,7 @@
 
 ## [@CRN · 2023-12-21T14:01:03+00:00](<https://x.com/i/status/1737835576097919162>)
 
-<!-- radar-post {"author":{"handle":"CRN","id":"19238948","name":"CRN"},"kind":"repost","links":["https://bit.ly/3RrPuRU","https://t.co/YGXpaJSEgy"],"post_id":"1737835576097919162","post_url":"https://x.com/i/status/1737835576097919162","posted_at":"2023-12-21T14:01:03+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"CRN","id":"19238948","name":"CRN"},"kind":"repost","link_card":{"title":"The 10 Hottest Semiconductor Startups Of 2023","url":"https://bit.ly/3RrPuRU"},"links":["https://bit.ly/3RrPuRU","https://t.co/YGXpaJSEgy"],"post_id":"1737835576097919162","post_url":"https://x.com/i/status/1737835576097919162","posted_at":"2023-12-21T14:01:03+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > Here are @DylanOnChips’ picks for the 10 hottest semiconductor startups of 2023: https://t.co/YGXpaJSEgy
@@ -7179,6 +7179,11 @@
 > @AmpereComputing, @AsteraLabs, @AyarLabs, @CelestialAIinc, @cerebras, @dMatrix_AI, @EdgeQ_inc, @LightmatterCo, @SiMa_Inc and @tenstorrent.
 
 **Reposted by** @tenstorrent · repost time unknown
+
+**The 10 Hottest Semiconductor Startups Of 2023**
+
+<!-- radar-text link_card.description -->
+> Ampere Computing, Cerebras Systems and Tenstorrent are among CRN’s 10 hottest semiconductor startups of 2023.
 
 **Links** · <https://bit.ly/3RrPuRU> · <https://t.co/YGXpaJSEgy>
 
@@ -11747,13 +11752,18 @@
 
 ## [@huizhong_wu · 2024-09-06T03:17:07+00:00](<https://x.com/i/status/1831894370221768863>)
 
-<!-- radar-post {"author":{"handle":"huizhong_wu","id":"787507760","name":"Huizhong Wu"},"kind":"repost","links":["https://apnews.com/article/linda-sun-chinese-influence-new-york-328b9d2862dac908a827f18f106e258e","https://t.co/LC1qbgBPgQ"],"post_id":"1831894370221768863","post_url":"https://x.com/i/status/1831894370221768863","posted_at":"2024-09-06T03:17:07+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"huizhong_wu","id":"787507760","name":"Huizhong Wu"},"kind":"repost","link_card":{"title":"Why is Beijing interested in a mid-level government aide in New York State?","url":"https://apnews.com/article/linda-sun-chinese-influence-new-york-328b9d2862dac908a827f18f106e258e"},"links":["https://apnews.com/article/linda-sun-chinese-influence-new-york-328b9d2862dac908a827f18f106e258e","https://t.co/LC1qbgBPgQ"],"post_id":"1831894370221768863","post_url":"https://x.com/i/status/1831894370221768863","posted_at":"2024-09-06T03:17:07+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > One of the pernicious things about the Linda Sun case, is how she acted as a community liaison for the NY governor's office -- claiming to represent the Asian American voice. The Chinese gov't has shown its ability to co-opt U.S. domestic issues&#32;
 > https://t.co/LC1qbgBPgQ
 
 **Reposted by** @ccjanetang · repost time unknown
+
+**Why is Beijing interested in a mid-level government aide in New York State?**
+
+<!-- radar-text link_card.description -->
+> The decision by New York prosecutors to charge a former aide to the New York governor this week with acting as an illegal agent for the Chinese government has raised concerns about China’s efforts to...
 
 **Links** · <https://apnews.com/article/linda-sun-chinese-influence-new-york-328b9d2862dac908a827f18f106e258e> · <https://t.co/LC1qbgBPgQ>
 
@@ -16641,7 +16651,7 @@
 
 ## [@www87930100 · 2025-03-02T00:45:29+00:00](<https://x.com/i/status/1895998862365774181>)
 
-<!-- radar-post {"author":{"handle":"www87930100","id":"1287319449352036352","name":"www"},"kind":"repost","post_id":"1895998862365774181","post_url":"https://x.com/i/status/1895998862365774181","posted_at":"2025-03-02T00:45:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CausMoney","id":"1305905708018348032","name":"加美财经caus.com"},"kind":"original","links":["https://caus.com/all-articles/membership/410641/","https://t.co/jy3uNXB2xg"],"post_id":"1857975277277618349","post_url":"https://x.com/i/status/1857975277277618349","posted_at":"2024-11-17T02:33:20+00:00"},"quotes":"https://x.com/i/status/1857975277277618349","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"www87930100","id":"1287319449352036352","name":"www"},"kind":"repost","post_id":"1895998862365774181","post_url":"https://x.com/i/status/1895998862365774181","posted_at":"2025-03-02T00:45:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CausMoney","id":"1305905708018348032","name":"加美财经caus.com"},"kind":"original","link_card":{"title":"外交事务：人类即将进入人口减少时代，对各国和全球政治与经济将产生哪些重大影响？","url":"https://t.co/zH2jPsjOwt"},"links":["https://caus.com/all-articles/membership/410641/","https://t.co/jy3uNXB2xg","https://t.co/zH2jPsjOwt"],"post_id":"1857975277277618349","post_url":"https://x.com/i/status/1857975277277618349","posted_at":"2024-11-17T02:33:20+00:00"},"quotes":"https://x.com/i/status/1857975277277618349","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 全世界范围都一直在降生育率，又不是一天两天了。
@@ -16669,7 +16679,12 @@
 >
 > 快速审视全球情况，呈现出令人吃惊的画面。
 
-**Links** · <https://caus.com/all-articles/membership/410641/> · <https://t.co/jy3uNXB2xg>
+**外交事务：人类即将进入人口减少时代，对各国和全球政治与经济将产生哪些重大影响？**
+
+<!-- radar-text quote_post.link_card.description -->
+> 尼古拉斯·埃伯施塔特是美国企业研究所亨利·温特政治经济学讲席教授，他在外交事务上的文章详细探讨了全球进入人口减少时代所带来的影响。 尽管目前很少有人注意到，但人类即将进入历史的新纪元，可以称之为“人口减少时代”。 这是自14世纪黑死病以来，全球人口首次将出现下降。然而，与上一次由跳蚤传播的致命疾病引发的人口崩
+
+**Links** · <https://caus.com/all-articles/membership/410641/> · <https://t.co/jy3uNXB2xg> · <https://t.co/zH2jPsjOwt>
 
 ## [@JimMillward · 2025-03-02T23:00:03+00:00](<https://x.com/i/status/1896334717500457089>)
 
@@ -176628,6 +176643,17 @@
 > 2030 according to the median person on here: ai will be no bigger than +2% to gdp
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@AbsurdistBanana · 2026-12-08T03:56:50+00:00](<https://x.com/i/status/2130149576908886433>)
+
+<!-- radar-post {"author":{"handle":"AbsurdistBanana","id":"1845794709475852289","name":"Vibherpunk"},"kind":"repost","post_id":"2130149576908886433","post_url":"https://x.com/i/status/2130149576908886433","posted_at":"2026-12-08T03:56:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130051273294815581","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> I second this. Building with @getinfinitary is like taking a road trip in a FSD Tesla.
+
+**Quote** · <https://x.com/i/status/2130051273294815581>
+
+**Reposted by** @kunchenguid · repost time unknown
 
 ## [@antoniayly · 2026-12-08T05:23:21+00:00](<https://x.com/i/status/2130171350132400217>)
 
