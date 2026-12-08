@@ -178308,6 +178308,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg>
 
+## [@justinwangx · 2026-12-08T20:44:38+00:00](<https://x.com/i/status/2130403198741762430>)
+
+<!-- radar-post {"author":{"handle":"justinwangx","id":"1416097217052618752","name":"Justin"},"kind":"repost","post_id":"2130403198741762430","post_url":"https://x.com/i/status/2130403198741762430","posted_at":"2026-12-08T20:44:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danielgross","id":"38190583","name":"Daniel Gross"},"kind":"quote","links":["https://openkernelchallenge.dev/","https://t.co/oItArGroDn","https://t.co/yfHyjtGVK3"],"media":[{"height":886,"id":"2130365927770517505","type":"photo","url":"https://pbs.twimg.com/media/HZCUhi5bcAElYcI.jpg","width":1324}],"post_id":"2130366477861892450","post_url":"https://x.com/i/status/2130366477861892450","posted_at":"2026-12-08T18:18:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113351902402613558"},"quotes":"https://x.com/i/status/2130366477861892450","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> congrats to everyone who participated and to the winners who will take home the $100k in prizes!
+>
+> was cool seeing all of the optimizations that people made across the full stack. and even better that some of these have already been upstreamed to sglang.
+>
+> a few highlights in 🧵
+
+**Quote** · <https://x.com/i/status/2130366477861892450>
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Quoted post** · @danielgross
+
+<!-- radar-text quote_post.text -->
+> The challenge is complete. Muse Spark Open is 3x faster (and 4x higher throughput) on H200. Congratulations to the winners! https://t.co/oItArGroDn https://t.co/yfHyjtGVK3
+
+**Quote** · <https://x.com/i/status/2113351902402613558>
+
+**Links** · <https://openkernelchallenge.dev/> · <https://t.co/oItArGroDn> · <https://t.co/yfHyjtGVK3>
+
+**Media** · <https://pbs.twimg.com/media/HZCUhi5bcAElYcI.jpg>
+
 ## [@MicahCarroll · 2026-12-08T21:05:29+00:00](<https://x.com/i/status/2130408447179112654>)
 
 <!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2130408447179112654","post_url":"https://x.com/i/status/2130408447179112654","posted_at":"2026-12-08T21:05:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
