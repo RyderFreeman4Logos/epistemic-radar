@@ -23933,6 +23933,25 @@
 
 **Media** · <https://pbs.twimg.com/media/G0mGYORbIAEkRhF.jpg>
 
+## [@TheZvi · 2025-09-12T15:25:14+00:00](<https://x.com/i/status/1966523503974268933>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"1966522561501569024","modified_at":"1970-01-01T00:00:00.000Z","title":"Book Review: If Anyone Builds It, Everyone Dies"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/x0R4VcIkUy"],"post_id":"1966523503974268933","post_url":"https://x.com/i/status/1966523503974268933","posted_at":"2025-09-12T15:25:14+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/x0R4VcIkUy
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/x0R4VcIkUy>
+
+**Article** · Book Review: If Anyone Builds It, Everyone Dies
+
+<!-- radar-text article.preview_text -->
+> Where ‘it’ is superintelligence, an AI smarter and more capable than humans.
+> And where ‘everyone dies’ means that everyone dies.
+> No, seriously. They’re not kidding. They mean this very literally.
+> To
+
 ## [@Kenntnis22 · 2025-09-12T22:00:38+00:00](<https://x.com/i/status/1966623009466106063>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/lnml5tMUGH"],"media":[{"height":749,"id":"1966623004290347008","type":"photo","url":"https://pbs.twimg.com/media/G0rZM-nWcAALCvQ.jpg","width":750}],"post_id":"1966623009466106063","post_url":"https://x.com/i/status/1966623009466106063","posted_at":"2025-09-12T22:00:38+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -24217,6 +24236,15 @@
 
 **Media** · <https://pbs.twimg.com/media/G1ApY1WaEAAlSxv.jpg>
 
+## [@robertlasagna1 · 2025-09-17T01:38:12+00:00](<https://x.com/i/status/1968127314547576856>)
+
+<!-- radar-post {"author":{"handle":"robertlasagna1","id":"1415317224529793028","name":"garfieldbot"},"kind":"repost","post_id":"1968127314547576856","post_url":"https://x.com/i/status/1968127314547576856","posted_at":"2025-09-17T01:38:12+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> You don't get a prize for being ahead of the curve. When in 5 years soneone tells you word for word what you told them 5 years ago, they won't even remember you ever saying it. You were strange then and you are strange now with your new silly beliefs. You can make peace with that. You can't expect someone five years behind you to be providing the reconciliation. He was always poorer than you, it's foolish to expect that he will pay you in the excess he doesn't possess, and what caused the five year difference in the first place
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
 ## [@CSMFHT · 2025-09-17T11:00:28+00:00](<https://x.com/i/status/1968268813452886523>)
 
 <!-- radar-post {"author":{"handle":"CSMFHT","id":"1230431996163178497","name":"Classical Studies Memes"},"kind":"repost","links":["https://t.co/DMAgQYtABU"],"media":[{"height":504,"id":"1968268810894323712","type":"photo","url":"https://pbs.twimg.com/media/G1CyDh_WMAAB78C.jpg","width":952}],"post_id":"1968268813452886523","post_url":"https://x.com/i/status/1968268813452886523","posted_at":"2025-09-17T11:00:28+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -24229,6 +24257,144 @@
 **Links** · <https://t.co/DMAgQYtABU>
 
 **Media** · <https://pbs.twimg.com/media/G1CyDh_WMAAB78C.jpg>
+
+## [@antonioregalado · 2025-09-17T15:17:42+00:00](<https://x.com/i/status/1968333548651532369>)
+
+<!-- radar-post {"author":{"handle":"antonioregalado","id":"23085502","name":"Antonio Regalado"},"kind":"repost","links":["https://t.co/3guk2dsR8T"],"media":[{"duration":0,"format":"video/mp4","height":398,"id":"1968333541118283776","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/G1Ds7U3XkAAoCta.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/G1Ds7U3XkAAoCta.mp4","width":498}],"post_id":"1968333548651532369","post_url":"https://x.com/i/status/1968333548651532369","posted_at":"2025-09-17T15:17:42+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> AI-designed viruses are here....and they're already killing bacteria.&#32;
+>
+> Expanding brain moment for me as researchers in California get an A.I. to give them the code for weird, but fully-operational, bacteriophage.&#32;
+>
+> story in the link👇 https://t.co/3guk2dsR8T
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/3guk2dsR8T>
+
+**Media** · <https://video.twimg.com/tweet_video/G1Ds7U3XkAAoCta.mp4> · <https://pbs.twimg.com/tweet_video_thumb/G1Ds7U3XkAAoCta.jpg>
+
+## [@robbysoave · 2025-09-17T17:19:22+00:00](<https://x.com/i/status/1968364168475722142>)
+
+<!-- radar-post {"author":{"handle":"robbysoave","id":"155581583","name":"Robby Soave"},"kind":"repost","post_id":"1968364168475722142","post_url":"https://x.com/i/status/1968364168475722142","posted_at":"2025-09-17T17:19:22+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I know many progressives think there isn't a principle the right will stick to, but the entire movement—Ted Cruz, Tucker Carlson, Matt Walsh, and on and on—listened to Pam Bondi's hate speech comment and immediately replied "Fuck no."
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@patio11 · 2025-09-17T18:48:08+00:00](<https://x.com/i/status/1968386505791127922>)
+
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"1968386505791127922","post_url":"https://x.com/i/status/1968386505791127922","posted_at":"2025-09-17T18:48:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nejatian","id":"64721011","name":"Kaz Nejatian"},"kind":"original","post_id":"1968303543145902128","post_url":"https://x.com/i/status/1968303543145902128","posted_at":"2025-09-17T13:18:28+00:00"},"quotes":"https://x.com/i/status/1968303543145902128","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> “Writing is thinking” was once a nostrum but then we made machines which write and thinking just popped out by accident.
+
+**Quote** · <https://x.com/i/status/1968303543145902128>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @nejatian
+
+<!-- radar-text quote_post.text -->
+> Having someone write for you is like having someone think for you.&#32;
+>
+> Writing *is* thinking. You can’t separate the tasks.
+
+## [@RuxandraTeslo · 2025-09-17T23:02:16+00:00](<https://x.com/i/status/1968450459393237316>)
+
+<!-- radar-post {"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"repost","post_id":"1968450459393237316","post_url":"https://x.com/i/status/1968450459393237316","posted_at":"2025-09-17T23:02:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shelbynewsad","id":"2847639880","name":"Dr. Shelby"},"kind":"original","post_id":"1968361454358380806","post_url":"https://x.com/i/status/1968361454358380806","posted_at":"2025-09-17T17:08:35+00:00"},"quotes":"https://x.com/i/status/1968361454358380806","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Also no full GMP for Phase I. Imo US should just literally copy the Phase I playbook from Australia.
+
+**Quote** · <https://x.com/i/status/1968361454358380806>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @shelbynewsad
+
+<!-- radar-text quote_post.text -->
+> when people talk about Australia for clinical trials, most discourse is round the 40%+ rebates.&#32;
+>
+> BUT, what I haven't heard discussed is that they don't require IND packages in some cases. (eg. new insulin format, or new EPO analogues for anemia).&#32;
+>
+> drugs going through this path only need CMC and and ethics approval.
+
+## [@patio11 · 2025-09-18T00:55:41+00:00](<https://x.com/i/status/1968479001036640763>)
+
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"1968479001036640763","post_url":"https://x.com/i/status/1968479001036640763","posted_at":"2025-09-18T00:55:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"original","links":["https://ruxandrabio.substack.com/p/for-clinical-trial-reform-we-need","https://t.co/eIYEmFLRLE"],"post_id":"1968473329100099855","post_url":"https://x.com/i/status/1968473329100099855","posted_at":"2025-09-18T00:33:08+00:00"},"quotes":"https://x.com/i/status/1968473329100099855","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> A good argument about non-political professional courage, which is *also* an argument why those of us who have even moderate influence or position can give early career professionals an immense boost at almost trivial cost, by advancing them a tiny portion of their future self.
+
+**Quote** · <https://x.com/i/status/1968473329100099855>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @RuxandraTeslo
+
+<!-- radar-text quote_post.text -->
+> @patrickc This made me write my frustrations about how it's so hard to extract this info from people in an "official way":
+> https://t.co/eIYEmFLRLE
+
+**Links** · <https://ruxandrabio.substack.com/p/for-clinical-trial-reform-we-need> · <https://t.co/eIYEmFLRLE>
+
+## [@robbensinger · 2025-09-18T01:01:32+00:00](<https://x.com/i/status/1968480473761595462>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"1968480473761595462","post_url":"https://x.com/i/status/1968480473761595462","posted_at":"2025-09-18T01:01:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"1a3orn","id":"1244991707239919617","name":"1a3orn"},"kind":"original","links":["https://t.co/CFbeQp45s9"],"media":[{"height":1218,"id":"1968090499710889984","type":"photo","url":"https://pbs.twimg.com/media/G1AP4dEWsAAn33E.jpg","width":1390}],"post_id":"1968091242392367375","post_url":"https://x.com/i/status/1968091242392367375","posted_at":"2025-09-16T23:14:52+00:00"},"quotes":"https://x.com/i/status/1968091242392367375","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is a good tweet, and we've deleted this list and added a note about it to the Errata page. If you see more stuff that seems wrong to you (whether it's simple factual errors, or deeper things you think we're getting substantively wrong), please complain about them / tag me.
+
+**Quote** · <https://x.com/i/status/1968091242392367375>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @1a3orn
+
+<!-- radar-text quote_post.text -->
+> When an AI pessimist gives you a list of "psychologically alien" LLM behaviors, in like 8/10 cases
+>
+> you're about to get a list of deeply human things, rooted in our collective psyche, and well-testified to by literature, religion, and psychology. https://t.co/CFbeQp45s9
+
+**Links** · <https://t.co/CFbeQp45s9>
+
+**Media** · <https://pbs.twimg.com/media/G1AP4dEWsAAn33E.jpg>
+
+## [@ArmandDoma · 2025-09-18T02:00:17+00:00](<https://x.com/i/status/1968495257902788796>)
+
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"1968495257902788796","post_url":"https://x.com/i/status/1968495257902788796","posted_at":"2025-09-18T02:00:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheFIREorg","id":"17839988","name":"FIRE"},"kind":"original","post_id":"1968450270683070607","post_url":"https://x.com/i/status/1968450270683070607","posted_at":"2025-09-17T23:01:31+00:00"},"quotes":"https://x.com/i/status/1968450270683070607","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> FIRE, unlike the ACLU, has consistently held the line in defense of freedom of speech, whether the attacks on it come from the left or the right. Good for them
+
+**Quote** · <https://x.com/i/status/1968450270683070607>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @TheFIREorg
+
+<!-- radar-text quote_post.text -->
+> BREAKING UPDATE: The government pressured ABC — and ABC caved. The timing of ABC's decision, on the heels of the FCC chairman’s pledge to the network to “do this the easy way or the hard way,” tells the whole story. Another media outlet withered under government pressure, ensuring that the administration will continue to extort and exact retribution on broadcasters and publishers who criticize it.
+>
+> We cannot be a country where late night talk show hosts serve at the pleasure of the president. But until institutions grow a backbone and learn to resist government pressure, that is the country we are.
+
+## [@robbensinger · 2025-09-18T03:04:50+00:00](<https://x.com/i/status/1968511503759524144>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/Av5S5oBYtL"],"media":[{"height":903,"id":"1968510902786994176","type":"photo","url":"https://pbs.twimg.com/media/G1GOPIkaMAAWJ4J.jpg","width":2335}],"post_id":"1968511503759524144","post_url":"https://x.com/i/status/1968511503759524144","posted_at":"2025-09-18T03:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Comically long thread of incredibly random people recommending "If Anyone Builds It, Everyone Dies"
+>
+> starting with Yoshua Bengio, the most cited living scientist and one of the inventors of deep learning https://t.co/Av5S5oBYtL
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/Av5S5oBYtL>
+
+**Media** · <https://pbs.twimg.com/media/G1GOPIkaMAAWJ4J.jpg>
 
 ## [@yoyobewild · 2025-09-18T04:00:25+00:00](<https://x.com/i/status/1968525491335578088>)
 
@@ -24279,6 +24445,15 @@
 > To fight against AI regulation, VC firm Andreessen Horowitz, AI billionaire Greg Brockman, and others recently started a &amp;gt;$100 million super PAC, one of the largest operating PACs in the US.
 
 **Reposted by** @KatjaGrace · repost time unknown
+
+## [@KelseyTuoc · 2025-09-19T21:10:07+00:00](<https://x.com/i/status/1969147012856615158>)
+
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"1969147012856615158","post_url":"https://x.com/i/status/1969147012856615158","posted_at":"2025-09-19T21:10:07+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> have been teaching the kids the Bill of Rights in civics class through a game where I try to play moves (some legal, some illegal) to become a tyrant and they can stop me if they can identify which bit of the Constitution prohibits that
+
+**Reposted by** @ESYudkowsky · repost time unknown
 
 ## [@benshandebiao · 2025-09-20T03:47:16+00:00](<https://x.com/i/status/1969246958708502689>)
 
@@ -24372,6 +24547,22 @@
 > Global leaders — and not just autocrats — are lining up to learn about Beijing’s policing tactics and surveillance state
 
 **Links** · <https://t.co/GOGvMAzDYw> · <https://www.ft.com/content/5c42a94c-a37d-436d-8d40-1da5ad26a6fd>
+
+## [@davidmanheim · 2025-09-21T15:10:49+00:00](<https://x.com/i/status/1969781366985298081>)
+
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"1969781366985298081","post_url":"https://x.com/i/status/1969781366985298081","posted_at":"2025-09-21T15:10:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"original","post_id":"1969778449746207006","post_url":"https://x.com/i/status/1969778449746207006","posted_at":"2025-09-21T14:59:13+00:00"},"quotes":"https://x.com/i/status/1969778449746207006","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> In case people didn't already know that some people working at AI labs, actively developing AI would prefer a multilateral end to AGI development, rather than continuing to build it, due to the risk of global catastrophe or extinction:
+
+**Quote** · <https://x.com/i/status/1969778449746207006>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @EvanHub
+
+<!-- radar-text quote_post.text -->
+> @So8res Certainly, I think it would be better if nobody was building AGI. I don't expect that to happen, though.
 
 ## [@ClassicalTheis · 2025-09-21T23:19:59+00:00](<https://x.com/i/status/1969904472416772207>)
 
