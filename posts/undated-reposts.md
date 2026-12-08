@@ -11432,7 +11432,7 @@
 
 ## [@mikepompeo · 2024-09-05T15:27:37+00:00](<https://x.com/i/status/1831715819132211231>)
 
-<!-- radar-post {"author":{"handle":"mikepompeo","id":"1163992520252153857","name":"Mike Pompeo"},"kind":"repost","links":["https://nypost.com/2024/09/04/opinion/white-house-put-blinders-on-as-china-infiltrated-our-government/","https://t.co/u2qKnPfIgN"],"post_id":"1831715819132211231","post_url":"https://x.com/i/status/1831715819132211231","posted_at":"2024-09-05T15:27:37+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"mikepompeo","id":"1163992520252153857","name":"Mike Pompeo"},"kind":"repost","link_card":{"title":"White House put blinders on as China infiltrated our government","url":"https://nypost.com/2024/09/04/opinion/white-house-put-blinders-on-as-china-infiltrated-our-government/"},"links":["https://nypost.com/2024/09/04/opinion/white-house-put-blinders-on-as-china-infiltrated-our-government/","https://t.co/u2qKnPfIgN"],"post_id":"1831715819132211231","post_url":"https://x.com/i/status/1831715819132211231","posted_at":"2024-09-05T15:27:37+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > I warned all governors years ago when I was Secretary of State that this very thing was happening.&#32;
@@ -11441,6 +11441,11 @@
 > https://t.co/u2qKnPfIgN
 
 **Reposted by** @milesyu10 · repost time unknown
+
+**White House put blinders on as China infiltrated our government**
+
+<!-- radar-text link_card.description -->
+> Linda Sun, an aide who had served in the offices of both Gov. Kathy Hochul and Andrew Cuomo, was charged with acting as an agent of the Chinese Communist Party.
 
 **Links** · <https://nypost.com/2024/09/04/opinion/white-house-put-blinders-on-as-china-infiltrated-our-government/> · <https://t.co/u2qKnPfIgN>
 
@@ -54227,7 +54232,7 @@
 
 ## [@V_brigade_Eric · 2026-06-14T00:18:50+00:00](<https://x.com/i/status/2065952065617367387>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2065952065617367387","post_url":"https://x.com/i/status/2065952065617367387","posted_at":"2026-06-14T00:18:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheEconomist","id":"5988062","name":"The Economist"},"kind":"original","links":["https://t.co/r0UEGOQSJ7","https://www.economist.com/china/2026/06/11/in-china-ride-hailing-work-is-a-last-resort-for-rural-labourers?taid=6a2cf6943ef24f0001894302&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"],"post_id":"2065680585880727787","post_url":"https://x.com/i/status/2065680585880727787","posted_at":"2026-06-13T06:20:04+00:00"},"quotes":"https://x.com/i/status/2065680585880727787","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2065952065617367387","post_url":"https://x.com/i/status/2065952065617367387","posted_at":"2026-06-14T00:18:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheEconomist","id":"5988062","name":"The Economist"},"kind":"original","link_card":{"title":"In China ride-hailing work is a last resort for rural labourers","url":"https://www.economist.com/china/2026/06/11/in-china-ride-hailing-work-is-a-last-resort-for-rural-labourers?taid=6a2cf6943ef24f0001894302&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://t.co/r0UEGOQSJ7","https://www.economist.com/china/2026/06/11/in-china-ride-hailing-work-is-a-last-resort-for-rural-labourers?taid=6a2cf6943ef24f0001894302&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"],"post_id":"2065680585880727787","post_url":"https://x.com/i/status/2065680585880727787","posted_at":"2026-06-13T06:20:04+00:00"},"quotes":"https://x.com/i/status/2065680585880727787","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 党国的就业市场已摇摇欲坠。
@@ -54244,6 +54249,11 @@
 
 <!-- radar-text quote_post.text -->
 > Ride-hailing is a top fallback for people in China who lose their jobs. But the industry is reaching its limits https://t.co/r0UEGOQSJ7
+
+**In China ride-hailing work is a last resort for rural labourers**
+
+<!-- radar-text quote_post.link_card.description -->
+> But now Shenzhen says it has too many of them
 
 **Links** · <https://t.co/r0UEGOQSJ7> · <https://www.economist.com/china/2026/06/11/in-china-ride-hailing-work-is-a-last-resort-for-rural-labourers?taid=6a2cf6943ef24f0001894302&amp;utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter>
 
@@ -119240,6 +119250,42 @@
 
 **Links** · <https://politi.co/3WybUqR> · <https://t.co/2dd7RMQKP6>
 
+## [@0xWhiteMage · 2026-11-09T14:55:53+00:00](<https://x.com/i/status/2119806186946199715>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","post_id":"2119806186946199715","post_url":"https://x.com/i/status/2119806186946199715","posted_at":"2026-11-09T14:55:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"original","links":["http://github.com/0xBakeer/TandemLLM/blob/v0.15.3/docs/caches.md#live-conversations-on-the-nvme","https://t.co/e8drEUjMLS"],"media":[{"height":1152,"id":"2119790038535802880","type":"photo","url":"https://pbs.twimg.com/media/HWsBzxVWkAAqm6h.jpg","width":2048}],"post_id":"2119790043598356525","post_url":"https://x.com/i/status/2119790043598356525","posted_at":"2026-11-09T13:51:44+00:00"},"quotes":"https://x.com/i/status/2119790043598356525","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> An absolute pleasure to be a part of this team. Building @TandemLLM and pushing it to its absolute potential!
+>
+> My PRs that went up:
+> &amp;gt; RTX40 Series Kernels
+> &amp;gt; All GGUFs and EXL3s supported
+>
+> More incoming for RTX users with Tandem! Let's accelerate local AI together.
+
+**Quote** · <https://x.com/i/status/2119790043598356525>
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Quoted post** · @0xBakeer
+
+<!-- radar-text quote_post.text -->
+> @TandemLLM 0.15.3 is out and 11x FASTER.
+>
+> Using qwen3.8 flash next, you can run 5 chats in parallel in the same dgx spark, everyone is above 200k context.
+>
+> when memory ran short, a long chat used to get cancelled or had to read its whole context again. now an idle chat is written to the nvme before its pages go. when it comes back, the rows are read in from disk and only the new tokens get prefilled.
+>
+> on one dgx spark with flash-next 3.05: five chats of 221k to 225k tokens, kv pool has room for four. a turn on each chat took 32 to 68 s with the spill on, 659 to 894 s with it off.
+>
+> also in this release, from contributors on github: @AgentSparko (long-context prefill, drafting past 32k, http fixes), @0xWhiteMage (ada kernels, every gguf quant type on NemotronH), salmanarshad321 (engine context in usage), @devopsfortunato (slot count on every weight card). Thank you.
+>
+> https://t.co/e8drEUjMLS
+
+**Links** · <http://github.com/0xBakeer/TandemLLM/blob/v0.15.3/docs/caches.md#live-conversations-on-the-nvme> · <https://t.co/e8drEUjMLS>
+
+**Media** · <https://pbs.twimg.com/media/HWsBzxVWkAAqm6h.jpg>
+
 ## [@vasuman · 2026-11-09T16:13:41+00:00](<https://x.com/i/status/2119825766120886685>)
 
 <!-- radar-post {"author":{"handle":"vasuman","id":"1268982340090355712","name":"vas"},"kind":"repost","post_id":"2119825766120886685","post_url":"https://x.com/i/status/2119825766120886685","posted_at":"2026-11-09T16:13:41+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
@@ -119308,6 +119354,19 @@
 **Links** · <https://t.co/boThTFWTHG> · <https://youtu.be/48pxVdmkMIE?t=1046>
 
 **Media** · <https://video.twimg.com/amplify_video/2119802498152112128/vid/avc1/1080x1080/KnOt0UYIsbSbSoZW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2119802498152112128/img/xcw1UXyuTejeHHD4.jpg> · <https://www.youtube.com/embed/48pxVdmkMIE> · <https://img.youtube.com/vi/48pxVdmkMIE>
+
+## [@_weilix · 2026-11-09T17:01:00+00:00](<https://x.com/i/status/2119837671946400165>)
+
+<!-- radar-post {"author":{"handle":"_weilix","id":"1725843351491039233","name":"Weili Xu applying 27FA PhD"},"kind":"repost","media":[{"duration":32.832,"format":"video/mp4","height":1920,"id":"2119832017605107715","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119832017605107715/img/jcn5D6cd0nSb0yPo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119832017605107715/vid/avc1/1080x1920/U3BborIw9qJXzUb3.mp4","width":1080}],"post_id":"2119837671946400165","post_url":"https://x.com/i/status/2119837671946400165","posted_at":"2026-11-09T17:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Introducing FlashState ⚡: an inference system that flexibly manages the prefix cache of hybrid LLMs, designed for agentic workloads.
+>
+> On GLM 5.3 Flash, FlashState more than doubles vLLM's throughput and provider profit, while cutting latency by 3.7× and user cost by 2.5×.
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2119832017605107715/vid/avc1/1080x1920/U3BborIw9qJXzUb3.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2119832017605107715/img/jcn5D6cd0nSb0yPo.jpg>
 
 ## [@waitbutwhy · 2026-11-09T17:14:19+00:00](<https://x.com/i/status/2119841023686008895>)
 
@@ -120783,6 +120842,23 @@
 **Links** · <https://t.co/w1KhQgiVhS> · <https://www.alphaxiv.org/abs/2611.08156>
 
 **Media** · <https://pbs.twimg.com/media/HWv5tEuagAAG9-L.jpg>
+
+## [@0xBakeer · 2026-11-10T07:57:09+00:00](<https://x.com/i/status/2120063197289852981>)
+
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","links":["https://t.co/nttDWT7e0u"],"media":[{"height":1036,"id":"2120063191963049984","type":"photo","url":"https://pbs.twimg.com/media/HWv6PZJWoAAZVwl.jpg","width":1320}],"post_id":"2120063197289852981","post_url":"https://x.com/i/status/2120063197289852981","posted_at":"2026-11-10T07:57:09+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> I don't know what more we need.
+>
+> Local AI works on my desk: a single DGX Spark running Qwen Flash with @TandemLLM, and in one day about 95% of my conversations were cached.
+>
+> Smart caching is all you need to make it run this well. https://t.co/nttDWT7e0u
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://t.co/nttDWT7e0u>
+
+**Media** · <https://pbs.twimg.com/media/HWv6PZJWoAAZVwl.jpg>
 
 ## [@witcheer · 2026-11-10T09:01:00+00:00](<https://x.com/i/status/2120079264745660564>)
 
@@ -122511,14 +122587,14 @@
 
 ## [@SamJWasserman · 2026-11-11T06:48:31+00:00](<https://x.com/i/status/2120408310197416142>)
 
-<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","media":[{"duration":87.017,"format":"video/mp4","height":720,"id":"2120407967833214976","thumbnail_url":"https://pbs.twimg.com/media/HW00K8EaEAAfVLf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120407967833214976/vid/avc1/1280x720/IYNqa0XlSkeZCZsw.mp4","width":1280}],"post_id":"2120408310197416142","post_url":"https://x.com/i/status/2120408310197416142","posted_at":"2026-11-11T06:48:31+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","media":[{"duration":87.017,"format":"video/mp4","height":720,"id":"2120407967833214976","thumbnail_url":"https://pbs.twimg.com/media/HW00K8EaEAAfVLf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120407967833214976/vid/avc1/1280x720/IYNqa0XlSkeZCZsw.mp4","width":1280}],"post_id":"2120408310197416142","post_url":"https://x.com/i/status/2120408310197416142","posted_at":"2026-11-11T06:48:31+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Imagination Studio... The Hermes Plugin:&#32;
 >
 > Our all in one local open source creative studio for images,movies,music,voice,motion graphics, sfx + more is Now Available with direct Hermes integration via Hermes Plugin. Our official submission to the Hermes Agent Plugin Hackathon. @u1tra_instinct and me!
 
-**Reposted by** @mr_r0b0t · repost time unknown
+**Reposted by** @AgentSparko, @mr_r0b0t · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2120407967833214976/vid/avc1/1280x720/IYNqa0XlSkeZCZsw.mp4> · <https://pbs.twimg.com/media/HW00K8EaEAAfVLf.jpg>
 
@@ -176418,6 +176494,27 @@
 **Links** · <https://t.co/PQmDH6vFNC>
 
 **Media** · <https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg>
+
+## [@monday_chen · 2026-12-08T16:08:02+00:00](<https://x.com/i/status/2130333593134039160>)
+
+<!-- radar-post {"author":{"handle":"monday_chen","id":"55776299","name":"monday | 和你走到 Sunday"},"kind":"repost","link_card":{"title":"GitHub - mondaychen/tidybot: CLI that helps an AI agent sort, rename, and find files in a messy...","url":"https://github.com/mondaychen/tidybot"},"links":["https://github.com/mondaychen/tidybot","https://t.co/kmeQYfmOsr"],"post_id":"2130333593134039160","post_url":"https://x.com/i/status/2130333593134039160","posted_at":"2026-12-08T16:08:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129991330462122316","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 推一下我做的小工具：为 agent 设计的文件夹整理器。
+> 如果你想让你的 agent 长期帮你维护你的“下载”“桌面”文件夹的话，tidybot 可以做到安全、稳定、省token，还能帮你建立索引方便找回。
+> 再也不怕 agent 误删文件啦！
+> npm i -g tidybot https://t.co/kmeQYfmOsr
+
+**Quote** · <https://x.com/i/status/2129991330462122316>
+
+**Reposted by** @dotey · repost time unknown
+
+**GitHub - mondaychen/tidybot: CLI that helps an AI agent sort, rename, and find files in a messy...**
+
+<!-- radar-text link_card.description -->
+> CLI that helps an AI agent sort, rename, and find files in a messy directory, with a reviewable plan and full undo - mondaychen/tidybot
+
+**Links** · <https://github.com/mondaychen/tidybot> · <https://t.co/kmeQYfmOsr>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
