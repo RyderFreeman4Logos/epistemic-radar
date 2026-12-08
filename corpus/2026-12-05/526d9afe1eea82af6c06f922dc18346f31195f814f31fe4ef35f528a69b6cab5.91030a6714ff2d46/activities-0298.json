@@ -1,0 +1,867 @@
+[
+  {
+    "activity_id": "b504ba33f640debe7ee8332362af43b9c6f30d375658cccb01443706cefd5fbf",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 3,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "41da7ae6c2395e6c2abbca7b9a213ea8d5a30bfd98bd28178c3be5d250362112",
+    "retrieved_at": 1794913604,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1794857078
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "84dad3408669c9c835e9b1e67708c42ee2bf6c5e5c58dca9bd41ac8262933b31",
+        "role": "activity_source",
+        "source_id": "6ff5e178c4c298fa984194be3a8b654b991517c682c6d4c24724f80f8188d7d5",
+        "text_sha256": "a3ead9203983ab5c28f6fd673dbf46f381f5c698e1074f90c445825e9f6c697e",
+        "urls": [
+          "https://x.com/i/status/2122410534993826226"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "ff4b1a0fc1fb692d7476f0bb86a942770d83e234a88631254f5ae4e7ae00270c",
+        "role": "context_only",
+        "source_id": "32487e2116550823da3f02f8117c0c24cb95af71e8c94cf531690c3871e3cee7",
+        "text_sha256": "bbd4cc5fe016521537c7dce1494e4fd28b0221c14df73f07480d4fd0829b735c",
+        "urls": [
+          "https://x.com/i/status/2122387318149709898"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "2ef9fe5dc6edda25493bcfe187f302951171ea37b3adf39a9bc9199be0163f74",
+        "role": "context_only",
+        "source_id": "22ee804d5be114c18a8980b3b3306012554ead2f699b13233219d07604444b0b",
+        "text_sha256": "5025d9356c68d85a258bd8157ecac7d60fc77fcaa3db4c4c763f49bd09534e7d",
+        "urls": [
+          "https://x.com/i/status/2122359123857830174"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "2bb3d656237f267ff792512c7f5c689b518f26fd9fc4b1db66941c8a3a9a6b34",
+        "role": "context_only",
+        "source_id": "07cc61df897924e83af19bb4534c5abe6ead20860a563e770e207bb3ab1aa8e8",
+        "text_sha256": "dfe3d3f7d24f3d3dd039c4bb8425519830601014e8715cfb0479c133f50d5589",
+        "urls": [
+          "https://x.com/i/status/2122359120951149023"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "2ed2f38441da61484844cc8c5caee2205a6b877bd3b9f6481f74ee58c5f55716",
+        "role": "context_only",
+        "source_id": "c43fd5387952de753cf6b542f34d3a052d48bc0bb661db5f8b55c9256ce3c37d",
+        "text_sha256": "4978e907995024462c1e6a98aaaafe498717140959b6c7c638470ca171c43bf7",
+        "urls": [
+          "https://x.com/i/status/2122359116903731595"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "a257290ff40181e123b796868f5344cd59133ab8bc9750c8c2f8ec637682e4c5",
+        "role": "context_only",
+        "source_id": "57fc05c9bacd0f0f0d2c4acea74f0a2099411b892817975ccff45b91c95af3ae",
+        "text_sha256": "44812c40ce0289be4b760ee00b35ca6f2f70b42483b132d6d2961d5c55e64653",
+        "urls": [
+          "https://x.com/i/status/2122359112600338659"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "289957db0d0c15f844db1afe79b1b2eb740398c3f7e83d08c1662461619ae929",
+        "role": "context_only",
+        "source_id": "b767ce4da37b91b8c4d25a70334ba018b091aaf58189de56d00a5aa5275a4759",
+        "text_sha256": "dc10ae1499f3f2f8832ae8121f0f8d1d34119110925c84b34444b83e151e3603",
+        "urls": [
+          "https://x.com/i/status/2122359108066304415"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "eb90bc1adfc59a17a47656d6eaf8036973d84e5242d574989429f58a4f87bd50",
+        "role": "context_only",
+        "source_id": "ab3997cdf099ecd0717af176ee3cfee84be2faf3e21c3a06139e0a5a02bb93f0",
+        "text_sha256": "cf15149b2d5ac1a1dd4169dc5136da1ceab91282a8b0dd54ed769dd5d55a33a1",
+        "urls": []
+      }
+    ],
+    "window_ids": [
+      "4c483736756b9adc05b49633e817b9cb73c9ae605a125f126985aa9c4d2aac73"
+    ]
+  },
+  {
+    "activity_id": "b50aaa2d0396b33eec06810866871bef86c8d65bf504a20322c8dee0d9224650",
+    "activity_time": {
+      "certainty": "instant",
+      "timestamp": 1796535986
+    },
+    "context_omission_count": 0,
+    "disposition": "pending",
+    "kind": "reply",
+    "observation_id": "b3491bfa83ba6195daa7f036b4737a61e934a260b40337490b4fe6b310cf8ff9",
+    "retrieved_at": 1796661798,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1796535986
+    },
+    "sources": [
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "activity_source",
+        "source_id": "923e8ccb7696a5fd1d766a637ab9d395c80a324324237ce8b93abd5eafaab871",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/2129452382761443817"
+        ]
+      },
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "context_only",
+        "source_id": "6b723fc1cefb463c83056bf6cefd13aa5c41b11329a097c2c8031de7675980e2",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/2127808659514409021"
+        ]
+      },
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "unfetched_stub",
+        "revision_id": null,
+        "role": "context_only",
+        "source_id": "38dadf6b79c8c8a084205a9f459ffe45548ae945fbbc04d9ab44003a5c0995df",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/2129437807718654187"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "8b99abb166655993987bab8691257842520d696d5cd158872d7215b71e9f2412",
+        "role": "context_only",
+        "source_id": "cc0ea2faa88a1fb2d320b189c453e0cd9e1543e20ac0a47dcdf1dcf82e00a500",
+        "text_sha256": "ee7d57c7f652b29ba059ebb90ecb11a616fe06666f542202b3b45622343df5e1",
+        "urls": [
+          "https://x.com/i/status/2116142449512898656"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "e4fa29ebc580aefe9bca8ca69a4ff5bbe71cd90f68be37d23827c03eea55139c",
+        "role": "context_only",
+        "source_id": "fa486b01ea1181090d3c9ead6a390475dcf6c6c6cd761bdccca8933840ae3130",
+        "text_sha256": "49ddff0bd9622fbcee26a53622c632181be5b5deb80c86a935600f1baa93bc14",
+        "urls": [
+          "https://x.com/i/status/2116085328905900404"
+        ]
+      }
+    ],
+    "window_ids": [
+      "9aeafcbe80c7836c60bf9fa5c411e7b7afb501138b28b2fa11a312066b57d78c"
+    ]
+  },
+  {
+    "activity_id": "b50aefd14757b4958258f6d1f1f7101b31e621a16b0efced3fee295f261b638c",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 0,
+    "disposition": "captured",
+    "kind": "repost",
+    "observation_id": "0884442cfed988350ff556ce04184d4b7958897a457be11fff1876212dfc3836",
+    "retrieved_at": 1796662042,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1763530290
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "82092298cda76fda91b1dc0c1de49cde7f5c17cea4175644eb9a0c3cef8bb134",
+        "role": "activity_source",
+        "source_id": "18573ae5e9dac3f6ae2931888818c29a5763ad0eb1773c9a4742e3c7ef6d2a10",
+        "text_sha256": "bedc3729a79de2cab08d2de9ddb4ca994a60992c7d966e0a41ed7daa930fa6c7",
+        "urls": [
+          "https://x.com/i/status/1991016463172579504"
+        ]
+      }
+    ],
+    "window_ids": [
+      "594878310858abf0b58b2ee721895ac33965e4f221179609b2dd2942f46b431c"
+    ]
+  },
+  {
+    "activity_id": "b5158a40170b5e2d1bacdabac682bdb624bbc0c3d9569e01eade7222724c2ac5",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "d8f78b81d447bce4836e57be38a79165deec1d26411748e826d27cce0a4a38a5",
+    "retrieved_at": 1796691800,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1795834141
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "e967620e0f8887feee01cdd759f7fa1ad4346ad3818fb284fd2d94acfb59ff13",
+        "role": "activity_source",
+        "source_id": "9f32c1f2c01515358e4339824aef9d03ad4977597a525baeae60198d79fa21db",
+        "text_sha256": "cdb2a9aaedd64c44138142a1f698ef8552c68b6871d78de46315725c9867440c",
+        "urls": [
+          "https://x.com/i/status/2126508631780925890"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "9a676860d3f6b5dcc97dd239ef7e9ece1edba1f30eb84c92e7e9fc53a8f9d881",
+        "role": "context_only",
+        "source_id": "169a4818c37499fc96fc922690abcf0ce942347a3e497729877a673845cdabcb",
+        "text_sha256": "70a37135d2bf74896a94a90260f6af7c3bdfdba0940b53a3967cbbe7e7092926",
+        "urls": [
+          "https://x.com/i/status/2126495816412254208"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "d4f6870958cb198d392648f9dd9f66619deeb967ae0be1281690e87141a1ac02",
+        "role": "context_only",
+        "source_id": "7218d1ed9fa7744c9058acbdfb8bc283132b3bd476a487656745c3237e0c33a3",
+        "text_sha256": "f1e7874f49834463a56e02aaf386959d057fc0e094603b373a2edbbf10ac45ac",
+        "urls": [
+          "https://x.com/i/status/2126493683705086000"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "0be21cbca028fe7594458a4c575cc1828d4301943b75a56a51d5e513d135c95d",
+        "role": "context_only",
+        "source_id": "3625e0e35743d12a778ad5bba5b7ab9f442337e115c22624bb4382a592a7c968",
+        "text_sha256": "1cdb9f86be6f5ae87f0fbbece294732183458a6ca81a9516a27c911e721e93df",
+        "urls": [
+          "https://x.com/i/status/2126266280001090032"
+        ]
+      }
+    ],
+    "window_ids": [
+      "962823873f2b0767a18f8cdc4399a08b0e89002b70fe7cd876c01a1baa7cacbf"
+    ]
+  },
+  {
+    "activity_id": "b51fa680051e355bd3de81014c387ee66ec20b8ca9aa532835f74788eabef314",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 0,
+    "disposition": "pending",
+    "kind": "repost",
+    "observation_id": "850a889245f106ca952ff495c290277cb5fe3ccd54e7ab0c5d62b5df8289b5cf",
+    "retrieved_at": 1796702789,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1780055221
+    },
+    "sources": [
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "activity_source",
+        "source_id": "a77d168fa252c1de05b90161b94322b57771309eb61efec7c3ab35289264d98b",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/2060327047512097021"
+        ]
+      }
+    ],
+    "window_ids": [
+      "556ef572a3c01a19ae6dfbb1d51268ad96b610bf86d991446249730674ea9eaa"
+    ]
+  },
+  {
+    "activity_id": "b5237dc1ad7802225890601593fce8df607df4109e59e367e378251e9e067845",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 0,
+    "disposition": "pending",
+    "kind": "repost",
+    "observation_id": "784e31c3754f92a1a974811e69edc3188967496181dcc269d4ecb61cc106a5d1",
+    "retrieved_at": 1796703850,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1736509929
+    },
+    "sources": [
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "activity_source",
+        "source_id": "58a1347f62d12df9704e7e457128cdd9e26c6a2bd0da1436721dad274e82cd70",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/1877684851803066380"
+        ]
+      }
+    ],
+    "window_ids": [
+      "9f4f58c3c4732c09cf47c14af2c8f16affea8f6d7851cc35d52cd5faae44f617"
+    ]
+  },
+  {
+    "activity_id": "b52c2dd52a62c8fcd7368168f5a51b46eee53544bd3ee53948cf21dabb59ec25",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "467814d70de30686e560bfcbef8f9ed1942fbef5d0d3951ebdd46e1e276e8ea5",
+    "retrieved_at": 1795300744,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1792436891
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "7734200754a98e13239dd739f5e17effde004328eb2b16fa39b7f75316a4002f",
+        "role": "activity_source",
+        "source_id": "b76be4ecbca184757b39ccc65a8e3700962570fdcf7a5677b4b0a42a6dc7c31e",
+        "text_sha256": "6ba6ca2ad20f0c80c056208661e2d9575ad60988336efb58b2d85102d39a1ea8",
+        "urls": [
+          "https://x.com/i/status/2112259535012528556"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "program_candidates": [
+          {
+            "availability": "unverified",
+            "key": "youtube:87DyyMV0kCY",
+            "kind": "video",
+            "url": "https://www.youtube.com/watch?v=87DyyMV0kCY"
+          }
+        ],
+        "revision_id": "a3496b411dbd0fec3085e4e280f34fbaebc6a1362cf3903ac3411d65581c630e",
+        "role": "context_only",
+        "source_id": "03be4d19221bcbc2873fb9865c3615be27da98cd82b6b697fddc4d3bf96e49fe",
+        "text_sha256": "d5834310181eb693951194e77452750e719bef0f105d5e4cd8825f92a9278ddb",
+        "urls": []
+      }
+    ],
+    "window_ids": [
+      "ac222b0ed8bdec1102978189926032388246165768a080f98a69832860cdc3ab"
+    ]
+  },
+  {
+    "activity_id": "b5326845e3637863d33b235d415b27a2d02fd07e3a82a6d649906067988075e1",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "196c1b0100d951fdb5843b2dfaeab6660e7034097d970c0a04f6e277c25845c8",
+    "retrieved_at": 1796637232,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1796480761
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "d89e418ca4371f12bf4295d5d92c331458d155ae3584a16d18f65db9a8c707b8",
+        "role": "activity_source",
+        "source_id": "da09b71db8c0cae8b3abfb741710cce68b6b4abe4bf844677d0bbe35acd36ad6",
+        "text_sha256": "20aec22471e09d4b635d5dad8b51ac1cead04b629b518005bfcb68b2e697e8c8",
+        "urls": [
+          "https://x.com/i/status/2129220754923278436"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "fca02760f6720ec000db4ae7f935bf394430c9901bb7a7ede92498b301916701",
+        "role": "context_only",
+        "source_id": "b53653557880bc4b8d95a509973ba7681c14ce986892c2022e926c9ebfa20324",
+        "text_sha256": "68a0f03a401e7ded8ae57fa0aee739082386ec2a2052f3230591c85de1370365",
+        "urls": []
+      }
+    ],
+    "window_ids": [
+      "57049660f049f320ab15eb9333076ec7ad8deb52359fbcfb395f1383aded1cfe"
+    ]
+  },
+  {
+    "activity_id": "b53a6ed22bda9ab3e49886a9fcacca56233dccc7fe88157a76cc2fa5c3ada7e9",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "39a7fc3b718a1d512372986e70f61915f55b80a909d517f0389876f30a4d3c52",
+    "retrieved_at": 1796662041,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1770329452
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "e3d498b5283d542dba8cefe857acc9f41c35e4117f58095a1decf53c0ebbc896",
+        "role": "activity_source",
+        "source_id": "157282dbb0354ae984e1912044dcec739532e4bac66847320fffeb318b479745",
+        "text_sha256": "0604d54815092a1474146275ab12982037fe3b8337fde2b983f6cf644d890d73",
+        "urls": [
+          "https://x.com/i/status/2019534214249799986"
+        ]
+      }
+    ],
+    "window_ids": [
+      "594878310858abf0b58b2ee721895ac33965e4f221179609b2dd2942f46b431c"
+    ]
+  },
+  {
+    "activity_id": "b540f00b6feb1a82ebe575f97684b760ffc660fae636c599db45c637a900fa30",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 0,
+    "disposition": "pending",
+    "kind": "repost",
+    "observation_id": "5c87b502157ec5d299bc284c0569c2b60618272d6c699848f61eb1c57cac3fb8",
+    "retrieved_at": 1796703319,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1743700108
+    },
+    "sources": [
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "activity_source",
+        "source_id": "bd1d9166312404f27d8bcb5fe88e37d6a6bfe0e0013ac31a530838408d9049fd",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/1907842650436173877"
+        ]
+      }
+    ],
+    "window_ids": [
+      "790759a312d529d359401238e2ba7abebf2c93e625eb119f41c905ae641c1625"
+    ]
+  },
+  {
+    "activity_id": "b543265b674e665399ff8be8b3a9a0c1778196d0d49e703f120abdbff3ab3f7d",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "a20ef769a0d327089b05517d9a0ab3aeee83e47f86673b7efdb7dee7f1ec59c6",
+    "retrieved_at": 1796693166,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1790283641
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "1a6456f41941556a8fb8a0f0343879a8a00fb3e602f830c03a5ca3e7d8f0bd7b",
+        "role": "activity_source",
+        "source_id": "b5a60773105f609e3089787d301acfae7660ad7d0e12b2a09a12104efd8e76c1",
+        "text_sha256": "2338c1e5af4c822e866793c50916456c38f9666f68b4a2d7ed0c492949e4018d",
+        "urls": [
+          "https://x.com/i/status/2103228150796984804"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "56f2c9073df36c6e103481cbcf20d4b538492b8ab006803bfb73bf8efc473405",
+        "role": "context_only",
+        "source_id": "87feda68f8ed9abbae70ad4562242ec1d8a49ad8acfda48262d7b8f77f34f021",
+        "text_sha256": "4e3adc4f84c2c5b113755a284f342a2afd7248ab58d4e4e1ce36578a8321bffa",
+        "urls": [
+          "https://x.com/i/status/2103201450948251658"
+        ]
+      }
+    ],
+    "window_ids": [
+      "962823873f2b0767a18f8cdc4399a08b0e89002b70fe7cd876c01a1baa7cacbf"
+    ]
+  },
+  {
+    "activity_id": "b552ef6b5dfa4d8214006c4685305e02d5181bab94bab4431540dc459f750f84",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "1f43b4a7a323fed7ec0cae7568f0ee9f579ebc35b1006dbfce20c38cd8aca10a",
+    "retrieved_at": 1796702976,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1796227205
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "57cb72ea20236fb68d03ed553d58a84ee48207794352eab77dff8cb2106bfaa6",
+        "role": "activity_source",
+        "source_id": "8a6b6bb98c77158b76ef63ae0a911b90067fd6c801c2b5b351a29326afe74ca3",
+        "text_sha256": "e130bf307fcc8e9ec9fa25ca0da1786cb5cbc852ff214c1a3eecdc99a6145acd",
+        "urls": [
+          "https://x.com/i/status/2128157263903019251"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "5a12fe8756d224a0d0015c61d169c2ae4eea9115fa55a63c34fcdd07a82a59ff",
+        "role": "context_only",
+        "source_id": "a012edb27d3ec84f5c0c610953713797b9fe32fbc383aedf1727bfe0650846aa",
+        "text_sha256": "f19eb724570b461338b94a7e03f25592579b5a85489a589a048ed1f07712e983",
+        "urls": [
+          "https://x.com/i/status/2127816396247564410"
+        ]
+      }
+    ],
+    "window_ids": [
+      "25c215e0627aba8037825ac5617584da12946ceb499bf2d1cef3e3f3973f63ca"
+    ]
+  },
+  {
+    "activity_id": "b55c52bb795f39ee76f7fe82857321ed130ae5a2f7d01d5d8d82c5dbbcd41483",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 0,
+    "disposition": "pending",
+    "kind": "repost",
+    "observation_id": "9f1fda1f5eb08a56565702c8f2221ed7cd9f6d71817cc9ab7a48daa06fa56471",
+    "retrieved_at": 1796704677,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1773693123
+    },
+    "sources": [
+      {
+        "body_availability": "producer_missing",
+        "body_in_repository": false,
+        "capture_status": "missing",
+        "missing_reason": "missing",
+        "revision_id": null,
+        "role": "activity_source",
+        "source_id": "fbfda184c81db3e1b2030edbff24079ea4fa780dcc268a033d6d85cf3885439b",
+        "text_sha256": null,
+        "urls": [
+          "https://x.com/i/status/2033642471696019628"
+        ]
+      }
+    ],
+    "window_ids": [
+      "d7b30923cca4879bcdb6976cb8592cb9e075c1c10dc2b5e980004c55489d5259"
+    ]
+  },
+  {
+    "activity_id": "b564f99767877b127acd73cdf0217968ca75af7546bcbc6ff0060d14553f1960",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "c33fdcc7811768445d23c0839da4497bafc49bfbdf92da22bbe1bf0ef6750425",
+    "retrieved_at": 1795054705,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1795024979
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "5a63b60c4efd44533250a79ed001edbe9d3e2d1fa7d5f5277a48e898aa2cebd6",
+        "role": "activity_source",
+        "source_id": "070c288e08cd81cb4528dbcabbdb06ca3884f7a268f9e3b8edbe6409adfd9f1b",
+        "text_sha256": "4c3457019b347cecd46d5b221cc25ac50e2ec8b9aeb8a76b4e02de468b7c61f7",
+        "urls": [
+          "https://x.com/i/status/2123114760141254677"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "47c9778927853c07469ebf3c5621165ea876aaaaf054540adceda4ae322b1575",
+        "role": "context_only",
+        "source_id": "a79e0dca9080500914055c7164a0a104a37c9e8749f40e6dc085e96c8057a20b",
+        "text_sha256": "9d3bded8b470d67808ca56cbce64676286a56bb1f653b77f8d72a5dcb689715b",
+        "urls": [
+          "https://x.com/i/status/2123112668831563907"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "a0da0592f8ea0406176412a4e7689214da49ee7a782d582ba9c91fb3816eb69b",
+        "role": "context_only",
+        "source_id": "652bce47e5b66a1e6757049ad17c422064661772a3c8849b656d9338c223111e",
+        "text_sha256": "a0beed999011b099d46517b37e79717bdbe2f8dd6a41d47c3ed858986cb249e1",
+        "urls": [
+          "https://x.com/i/status/2123114211949568103"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "c63ecd1df54c1ba737ccaad1928ce6698f88be6a1ea1eb9e1f92af8ae1ee52dc",
+        "role": "context_only",
+        "source_id": "1f57b8e682fb5fa9e9d4fb963e088b1e05acce349cad7630a5a1a41488709a30",
+        "text_sha256": "3e3c534bf05e329773c52733be6c70252ad5397e5035f675c70ed2ab1019aaed",
+        "urls": []
+      }
+    ],
+    "window_ids": [
+      "4c483736756b9adc05b49633e817b9cb73c9ae605a125f126985aa9c4d2aac73"
+    ]
+  },
+  {
+    "activity_id": "b56b6586a86bbee493cc2fb88ffc36d4b76bd79069d4ed5538e1fe34e20c1d22",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 1,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "7c6252b4aacdbda7b1ccad30e5677227c0f5ae2e4abf18334138bde467492852",
+    "retrieved_at": 1796670746,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1796400002
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "98555bc74bff1f44aef58fa6fb1a46cfcb1792e7d9de184a2eee21b50e540f27",
+        "role": "activity_source",
+        "source_id": "fb6b7bf80544a15d2e02086678ab6b5a0ff1f93f845c711da14929d2105dab97",
+        "text_sha256": "44355ce8ae06c4691ee6da22619fbd787f913803f935c00e8bf848d5b3c4b077",
+        "urls": [
+          "https://x.com/i/status/2128882027047096693"
+        ]
+      }
+    ],
+    "window_ids": [
+      "fe0ae47fa45135e5189f71226b66646a58c182f275e705aa06ce167cb50af28c"
+    ]
+  },
+  {
+    "activity_id": "b56c9a6995b34296b41f3ff20c9acb30d63712a02fdc674efc755b9c96a87551",
+    "activity_time": {
+      "certainty": "unknown"
+    },
+    "context_omission_count": 2,
+    "disposition": "partial",
+    "kind": "repost",
+    "observation_id": "76f1ea118ae12ed1c5a822dcc479b6d5ac243a80d1afd7ae69b43ec32ade2fb4",
+    "retrieved_at": 1796636705,
+    "source_time": {
+      "certainty": "instant",
+      "timestamp": 1796596089
+    },
+    "sources": [
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "84e8c4037f5afec38cb697138fb4444826659186c7525a4a306a7c4a077835f6",
+        "role": "activity_source",
+        "source_id": "97002b13c744d6cfdb4ccec44158fe71be7a2c3e6931e2db49cb88e9018ac72d",
+        "text_sha256": "cb60dd4adbab81d0f63f89b74a3c71a570a19fa6a863aee71fd601ce29286268",
+        "urls": [
+          "https://x.com/i/status/2129704475405488223"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "8151ab9ca358baac26fa9b5c5321e41ac79ae41f9cd10273ce0cebbb956b12c9",
+        "role": "context_only",
+        "source_id": "a9cefcd512e363bbef0b08cc999ec4cd15d838d45bce8a458705d3698e240abc",
+        "text_sha256": "314135215d55e51e1c1b7e6734b3f873a1ae087ccab991aa282ed5bbc7b1b037",
+        "urls": [
+          "https://x.com/i/status/2129694722918900210"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "2d1c244dbbe30446bb11850f743410acdf76309a82e01a355ff2e3adf442342f",
+        "role": "context_only",
+        "source_id": "108014506655ef5abc9381853b202fd270e519ec8a3b7136e972c76de571886c",
+        "text_sha256": "cb398baae7648580834040e557cdc1bb5078812df6f5b06b2bb1c64bacbccc72",
+        "urls": [
+          "https://x.com/i/status/2129630448490025127"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "157701f1e27b1adf3eae8d8d1bdcb33ad6637b33663fabb1a96414e9f6e46884",
+        "role": "context_only",
+        "source_id": "47479f1083c65f3a06a402ba577ab02f09f58a0620687ee68d20e5488ab4a39d",
+        "text_sha256": "9b18b060adce19bf8cdd987f53ba4f6a28fd8f556285a3b71fa343aad7cb4229",
+        "urls": [
+          "https://x.com/i/status/2129602430677455212"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "7c03e600e13fa65a479c6bc1f61e43d5492a759580cd1ed02ac28fea3d41667f",
+        "role": "context_only",
+        "source_id": "c6fd9c243519cf7f7790628bffe181c726f6398e38274dbacbf86943ecfd30c0",
+        "text_sha256": "fbb0f7054d9e28fbf597e8c795d6ce8cab7c754e51c88f1fcedb3b1972148f06",
+        "urls": [
+          "https://x.com/i/status/2129580316679406049"
+        ]
+      },
+      {
+        "body_availability": "local_revision",
+        "body_in_repository": false,
+        "capture_status": "complete",
+        "missing_reason": null,
+        "revision_id": "f176baad62a86f4a0d88d60e539e9b1c8e91ebf90e9bd8da2737d2c2b08be29a",
+        "role": "context_only",
+        "source_id": "351d986ab30ea165d8b7f866b513b1d95fe8750f84b2c5b6c0f42e36ba1ba568",
+        "text_sha256": "6c950a1c092c678a91320066bbdf6e588a58de298d81254a68fcfab537c31ff4",
+        "urls": []
+      }
+    ],
+    "window_ids": [
+      "25c215e0627aba8037825ac5617584da12946ceb499bf2d1cef3e3f3973f63ca"
+    ]
+  }
+]
