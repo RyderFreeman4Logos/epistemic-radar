@@ -2,12 +2,14 @@
 import argparse
 from collections import Counter
 from contextlib import closing
-from datetime import date
+from datetime import date, datetime
+import json
 from pathlib import Path
 import sqlite3
 import subprocess
 import time
 import tomllib
+from zoneinfo import ZoneInfo
 
 from tools.sync_corpus import START, TIMEZONE, checked_id, digest
 
@@ -40,10 +42,11 @@ def retry_at(reason, status, finished, next_attempt, retry_after, attempts, nati
     return max(next_attempt, finished + max(backoff, retry_after or 0))
 
 
-def candidates(archive, keys):
+def candidates(archive, keys, extra_keys, now):
     uri = archive.resolve().as_uri() + "?mode=ro"
+    today = datetime.fromtimestamp(now, ZoneInfo(TIMEZONE)).date().isoformat()
     # shortcut: queries the RC5 retry evidence until a read-only producer endpoint exposes it.
-    query = f"""
+    query = """
         SELECT w.id,w.attempts,w.next_attempt_at,a.finished_at,
                coalesce(json_extract(a.evidence,'$.reason'),
                         CASE WHEN a.state='interrupted' THEN 'interrupted' END),
@@ -54,13 +57,15 @@ def candidates(archive, keys):
            AND b.watch_key=json_extract(w.manifest,'$.watch.key')
         WHERE w.timezone=? AND w.local_date BETWEEN ? AND ? AND b.enabled=1
           AND w.state='failed' AND w.reason IN ('attempt_budget_exhausted','postclose_head_exhausted')
-          AND a.started_at>=w.utc_end AND a.finished_at IS NOT NULL
-          AND b.watch_key IN ({','.join('?' * len(keys))})
+          AND (w.utc_end>? OR a.started_at>=w.utc_end) AND a.finished_at IS NOT NULL
+          AND (b.watch_key IN (SELECT value FROM json_each(?))
+               OR (w.local_date>? AND b.watch_key IN (SELECT value FROM json_each(?))))
           AND NOT EXISTS (SELECT 1 FROM operational_holds)
     """
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
-        rows = db.execute(query, [TIMEZONE, START.isoformat(), BACKFILL_END.isoformat(), *keys]).fetchall()
+        rows = db.execute(query, [TIMEZONE, START.isoformat(), today, now, json.dumps(keys),
+                                  BACKFILL_END.isoformat(), json.dumps(extra_keys)]).fetchall()
         result = []
         for identity, attempts, due, finished, reason, status, retry_after, generation in rows:
             if reason is None:
@@ -98,12 +103,14 @@ def run(args):
     archive = Path(config["state_dir"]).expanduser() / "archive.sqlite"
     native_budget = daily.get("max_attempts", 3)
     keys = sorted(set(args.watch_keys.read_text().splitlines()))
-    if not keys or "" in keys or type(native_budget) is not int or native_budget < 1:
+    extra_watch_keys = args.watch_keys.with_name("radar-extra-watch-keys.txt")
+    extra_keys = sorted(set(extra_watch_keys.read_text().splitlines())) if extra_watch_keys.is_file() else []
+    if not keys or "" in keys or "" in extra_keys or type(native_budget) is not int or native_budget < 1:
         raise ValueError("missing approved scope or invalid native retry budget")
     now = int(time.time())
     ready = []
     waiting = Counter()
-    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, keys):
+    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, keys, extra_keys, now):
         at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
         if at is not None and at <= now:
             ready.append((at, checked_id(identity), reason))

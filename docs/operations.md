@@ -40,7 +40,7 @@ starting 2026-11-27. Dry-run every range, then repeat the command without
 ## Backfill retries
 
 `epistemic-radar-backfill-retry.timer` checks every 15 minutes for recoverable
-failures in the November 27–December 6 Los Angeles range after the collector
+failures from November 27 through the current Los Angeles day after the collector
 exhausts its own retry budget. Each run can requeue up to eight windows from
 the approved watch list through the collector's `daily-retry` command. The
 collector retains the cursor, attempts, and pages and remains the only
@@ -52,6 +52,8 @@ retries up to 24 hours. A later provider `Retry-After` or native due time takes
 precedence. Eligible failures can be retried in later runs without a fixed
 round limit. Access denials and unresolved coverage evidence remain visible
 as gaps. A recovery hold pauses queueing.
+For closed dates, the retry service requires an existing post-close attempt.
+The collector schedules the first post-close pass and validates its coverage.
 
 Check the schedule with
 `systemctl --user status epistemic-radar-backfill-retry.timer` and read the
@@ -67,7 +69,8 @@ retry state and DA09 working snapshots stay with the producer.
 
 The publish scope combines `radar-watch-keys.txt` with the optional
 `radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. The
-backfill retry service uses the original watch list for the fixed ten-day scope.
+backfill retry service uses the original watch list through December 6 and
+includes the supplemental list for existing windows on later dates.
 Both files use mode 0600. Check the current unit with
 `systemctl --user status epistemic-radar-corpus.timer` and
 `journalctl --user -u epistemic-radar-corpus.service`.
