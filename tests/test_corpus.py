@@ -5,11 +5,13 @@ import sqlite3
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+import tomllib
 import unittest
 from unittest.mock import patch
 
 from tools.sync_corpus import (
-    CONTRACT, TIMEZONE, catalog_inputs, digest, program_links, read_cli, read_producer, selected_snapshot,
+    CONTRACT, MAX_EXPORT, TIMEZONE, catalog_inputs, digest, program_links, read_cli, read_producer,
+    reader_export, selected_snapshot,
 )
 
 
@@ -95,6 +97,33 @@ class CorpusTest(unittest.TestCase):
             with patch("tools.sync_corpus.time.sleep"):
                 self.assertEqual(read_producer(["bot"], "daily-status"), expected)
         self.assertEqual(calls.call_count, 2)
+
+    def test_reader_export_raises_only_the_default_bound_in_a_private_copy(self):
+        with TemporaryDirectory() as tmp:
+            config = Path(tmp) / "config.toml"
+            original = 'state_dir = "."\n[reader] # reader settings\nenabled = true\n'
+            config.write_text(original)
+            paths = []
+
+            def inspect(prefix, *command, raw):
+                path = Path(prefix[2])
+                paths.append(path)
+                self.assertEqual(command, ("reader-export", "head"))
+                self.assertTrue(raw)
+                parsed = tomllib.loads(path.read_text())
+                if path != config:
+                    self.assertEqual(path.stat().st_mode & 0o777, 0o600)
+                return parsed
+
+            with patch("tools.sync_corpus.read_producer", side_effect=inspect):
+                self.assertEqual(reader_export("bot", config, "head", raw=True),
+                                 {"state_dir": ".", "reader": {"enabled": True, "export_bytes": MAX_EXPORT}})
+                self.assertFalse(paths[0].exists())
+                self.assertEqual(config.read_text(), original)
+                config.write_text(original + "export_bytes = 100000000\n")
+                self.assertEqual(reader_export("bot", config, "head", raw=True)["reader"]["export_bytes"],
+                                 100_000_000)
+                self.assertEqual(paths[-1], config)
 
     def test_catalog_inputs_match_scope_and_closed_day_state(self):
         with TemporaryDirectory() as tmp:

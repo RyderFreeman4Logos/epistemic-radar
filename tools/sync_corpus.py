@@ -13,6 +13,7 @@ import re
 import selectors
 import sqlite3
 import subprocess
+from tempfile import NamedTemporaryFile
 import time
 import tomllib
 from urllib.parse import parse_qs, urlsplit
@@ -22,7 +23,7 @@ CONTRACT = "daily-reader-v1"
 TIMEZONE = "America/Los_Angeles"
 START = date(2026, 11, 27)
 PAGE_SIZE = 16
-MAX_EXPORT = 100_000_000
+MAX_EXPORT = 200_000_000
 ID = re.compile(r"[0-9a-f]{64}")
 REASON = re.compile(r"[a-z][a-z0-9_]{0,79}")
 POST = re.compile(r"https?://(?:www\.)?(?:x|twitter)\.com/[\w]{1,20}/status/([0-9]{1,30})(?:[/?#].*)?", re.ASCII | re.I)
@@ -68,6 +69,30 @@ def read_producer(prefix, *args, raw=False):
         except subprocess.CalledProcessError:
             time.sleep(delay)
     return read_cli(prefix, *args, raw=raw)
+
+
+def reader_export(bot, config, identity, *, raw=False):
+    original = config.read_text(encoding="utf-8")
+    parsed = tomllib.loads(original)
+    if "export_bytes" in parsed.get("reader", {}):
+        return read_producer([str(bot), "--config", str(config)], "reader-export", identity, raw=raw)
+    setting = f"export_bytes = {MAX_EXPORT}\n"
+    if "reader" in parsed:
+        # shortcut: preserve the producer bound for inline or dotted reader tables.
+        updated, edits = re.subn(r"(?m)^([ \t]*\[reader\][ \t]*(?:#[^\n]*)?)\n",
+                                lambda match: match[0] + setting, original, count=1)
+        if not edits:
+            return read_producer([str(bot), "--config", str(config)], "reader-export", identity, raw=raw)
+    else:
+        updated = original + "\n[reader]\n" + setting
+    parsed.setdefault("reader", {})["export_bytes"] = MAX_EXPORT
+    if tomllib.loads(updated) != parsed:
+        raise ValueError("export override changed producer configuration")
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=config.parent,
+                            prefix=".radar-export-", suffix=".toml") as copy:
+        copy.write(updated)
+        copy.flush()
+        return read_producer([str(bot), "--config", copy.name], "reader-export", identity, raw=raw)
 
 
 def checked_id(value):
@@ -296,7 +321,6 @@ def catalog_inputs(archive, days, keys, now):
 
 
 def run(args):
-    prefix = [str(args.bot), "--config", str(args.config)]
     with args.bot.open("rb") as installed:
         binary_sha256 = hashlib.file_digest(installed, "sha256").hexdigest()
     version = subprocess.run([str(args.bot), "--version"], capture_output=True,
@@ -330,7 +354,7 @@ def run(args):
             rel = Path("corpus", day, f"{identity}.{approval}", "manifest.json")
             try:
                 if not (args.output / rel).exists():
-                    export = read_producer(prefix, "reader-export", identity, raw=True)
+                    export = reader_export(args.bot, args.config, identity, raw=True)
                     summary, entries = selected_snapshot(
                         json.loads(export), identity, day, windows[day].keys())
                     summary["producer_export_sha256"] = digest(export)

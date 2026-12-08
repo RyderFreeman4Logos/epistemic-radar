@@ -60,6 +60,10 @@ latest queue counts with
 
 ## GitHub updates
 
+Radar caps each DA09 read at 200 million bytes. When the producer uses its
+default reader limit, Radar sets that cap in a private temporary copy of the
+configuration for the export command. An explicit producer limit still applies.
+
 `tools/publish-corpus.sh` checks that the destination is private and uses a
 separate checkout in `~/.local/state/epistemic-radar/publish`. It reads the
 selected watch keys from the mode-0600 file

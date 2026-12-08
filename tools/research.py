@@ -15,10 +15,10 @@ from zoneinfo import ZoneInfo
 
 if __package__:
     from .replay_timeline import load_page, record
-    from .sync_corpus import TIMEZONE, checked_id, digest, read_cli
+    from .sync_corpus import TIMEZONE, checked_id, digest, read_cli, reader_export
 else:
     from replay_timeline import load_page, record
-    from sync_corpus import TIMEZONE, checked_id, digest, read_cli
+    from sync_corpus import TIMEZONE, checked_id, digest, read_cli, reader_export
 
 HOME = Path.home()
 STATE = Path(os.environ.get("XDG_STATE_HOME", HOME / ".local/state")) / "epistemic-radar"
@@ -77,7 +77,7 @@ def rows_for(work, ref, manifest):
 def pinned_export(args, manifest):
     binary = HOME / ".local/bin/telegram-archive-bot"
     mid = checked_id(manifest["manifest_id"])
-    export = read_cli([str(binary), "--config", str(args.config)], "reader-export", mid)
+    export = reader_export(binary, args.config, mid)
     if export.get("manifest_id") != mid or not any(
             row["id"] == manifest["producer_record_id"]
             and digest(row["content"].encode()) == manifest["producer_root_sha256"]
