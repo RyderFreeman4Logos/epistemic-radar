@@ -5446,6 +5446,18 @@
 
 **Reposted by** @nullchinchilla · repost time unknown
 
+## [@TTP_updates · 2023-08-31T14:46:18+00:00](<https://x.com/i/status/1697259522514166174>)
+
+<!-- radar-post {"author":{"handle":"TTP_updates","id":"4894323374","name":"Tech Transparency Project"},"kind":"repost","links":["https://t.co/hMlhzBMbdL","https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy"],"post_id":"1697259522514166174","post_url":"https://x.com/i/status/1697259522514166174","posted_at":"2023-08-31T14:46:18+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> NEW: As they fight against antitrust scrutiny and tech regulation, Amazon and Google are getting help from Robert Bork Jr., a conservative operative and son of President Reagan’s rejected Supreme Court nominee.
+> https://t.co/hMlhzBMbdL
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/hMlhzBMbdL> · <https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy>
+
 ## [@KPMithrandir · 2023-09-06T01:30:47+00:00](<https://x.com/i/status/1699233652985471084>)
 
 <!-- radar-post {"author":{"handle":"KPMithrandir","id":"1674786849859194881","name":"Random Guy"},"kind":"repost","post_id":"1699233652985471084","post_url":"https://x.com/i/status/1699233652985471084","posted_at":"2023-09-06T01:30:47+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -5516,6 +5528,19 @@
 
 **Reposted by** @nullchinchilla · repost time unknown
 
+## [@accountabletech · 2023-09-19T01:18:38+00:00](<https://x.com/i/status/1703941638349832374>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://accountabletech.org/media/aadc-ruling/","https://t.co/4tY9vnXfjb","https://t.co/K2RtxOviWc"],"media":[{"height":800,"id":"1703941357717377024","type":"photo","url":"https://pbs.twimg.com/media/F6WdoxDXUAAMbEe.png","width":700},{"height":800,"id":"1703941357713190912","type":"photo","url":"https://pbs.twimg.com/media/F6WdoxCXcAA3PT5.png","width":700}],"post_id":"1703941638349832374","post_url":"https://x.com/i/status/1703941638349832374","posted_at":"2023-09-19T01:18:38+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> RELEASE: Civil society groups, legal scholars and youth advocates condemn ruling to block the California Age-Appropriate Design Code. https://t.co/4tY9vnXfjb https://t.co/K2RtxOviWc
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://accountabletech.org/media/aadc-ruling/> · <https://t.co/4tY9vnXfjb> · <https://t.co/K2RtxOviWc>
+
+**Media** · <https://pbs.twimg.com/media/F6WdoxDXUAAMbEe.png> · <https://pbs.twimg.com/media/F6WdoxCXcAA3PT5.png>
+
 ## [@JohnWFarrell · 2023-09-21T23:59:14+00:00](<https://x.com/i/status/1705008820102029587>)
 
 <!-- radar-post {"author":{"handle":"JohnWFarrell","id":"20988060","name":"John W. Farrell"},"kind":"repost","post_id":"1705008820102029587","post_url":"https://x.com/i/status/1705008820102029587","posted_at":"2023-09-21T23:59:14+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -5550,6 +5575,21 @@
 **Links** · <https://lu.ma/hinton-li-livestream-2023> · <https://t.co/acEmlI20WT> · <https://t.co/dapcuTqolN>
 
 **Media** · <https://pbs.twimg.com/media/F6pLEtxbMAAl2wf.png>
+
+## [@accountabletech · 2023-09-27T17:02:48+00:00](<https://x.com/i/status/1707078344917843982>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://accountabletech.org/research/democracy-by-design/","https://t.co/aWBXAUxOFz","https://t.co/gBiF19jn5J"],"media":[{"height":1080,"id":"1707077718532128768","type":"photo","url":"https://pbs.twimg.com/media/F7DCI_kXgAA55O2.jpg","width":1920}],"post_id":"1707078344917843982","post_url":"https://x.com/i/status/1707078344917843982","posted_at":"2023-09-27T17:02:48+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> With 50+ countries set to hold elections in 2024, online platforms must proactively protect democracy.
+>
+> We’re unveiling a #DemocracyByDesign framework, a set of interventions rooted in platforms’ own product design and policies. 🧵https://t.co/aWBXAUxOFz https://t.co/gBiF19jn5J
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://accountabletech.org/research/democracy-by-design/> · <https://t.co/aWBXAUxOFz> · <https://t.co/gBiF19jn5J>
+
+**Media** · <https://pbs.twimg.com/media/F7DCI_kXgAA55O2.jpg>
 
 ## [@DrScotMSullivan · 2023-09-28T16:46:16+00:00](<https://x.com/i/status/1707436574768570391>)
 
@@ -6029,6 +6069,17 @@
 
 **Media** · <https://pbs.twimg.com/media/F8bJkLVawAAegAW.jpg>
 
+## [@viaCristiano · 2023-10-24T16:04:54+00:00](<https://x.com/i/status/1716848247476527189>)
+
+<!-- radar-post {"author":{"handle":"viaCristiano","id":"31016872","name":"Cristiano Lima-Strong"},"kind":"repost","links":["https://t.co/oyawgz3A70","https://www.washingtonpost.com/technology/2023/10/24/meta-lawsuit-facebook-instagram-children-mental-health/"],"post_id":"1716848247476527189","post_url":"https://x.com/i/status/1716848247476527189","posted_at":"2023-10-24T16:04:54+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> 🚨 BREAKING: 41 states and D.C. sue Meta alleging it knowingly developed addictive &amp;amp; manipulate features that harm kids on Instagram and Facebook https://t.co/oyawgz3A70 w/ @NaomiNixWrites
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/oyawgz3A70> · <https://www.washingtonpost.com/technology/2023/10/24/meta-lawsuit-facebook-instagram-children-mental-health/>
+
 ## [@risc_v · 2023-10-27T15:03:01+00:00](<https://x.com/i/status/1717919837182165124>)
 
 <!-- radar-post {"author":{"handle":"risc_v","id":"2694452875","name":"RISC-V International"},"kind":"repost","links":["https://hubs.la/Q026R8Fb0","https://t.co/JQmxWV9Dn6","https://t.co/jakh6w4ZrH"],"media":[{"height":427,"id":"1717919835722506240","type":"photo","url":"https://pbs.twimg.com/media/F9dG_RjWYAAP57m.png","width":640}],"post_id":"1717919837182165124","post_url":"https://x.com/i/status/1717919837182165124","posted_at":"2023-10-27T15:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
@@ -6106,6 +6157,21 @@
 
 **Links** · <https://radical.vc/underwriting-responsible-ai-venture-capital-needs-a-framework-for-ai-investing/> · <https://t.co/6vLDmpUymy>
 
+## [@accountabletech · 2023-11-03T15:52:53+00:00](<https://x.com/i/status/1720469101989011791>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://kidscodecoalition.org/2023/11/age-appropriate-design-code-coalition-issues-statement-on-new-meta-whistleblower-claims-exposing-metas-decision-to-bury-internal-research-exposing-scope-of-harms-to-youth/","https://t.co/KiEypcz0x8","https://t.co/rm9LT26ugk"],"media":[{"height":800,"id":"1720468617249136640","type":"photo","url":"https://pbs.twimg.com/media/F-BVF4pXoAAGlaZ.png","width":700},{"height":800,"id":"1720468617257431040","type":"photo","url":"https://pbs.twimg.com/media/F-BVF4rWMAA03QZ.png","width":700}],"post_id":"1720469101989011791","post_url":"https://x.com/i/status/1720469101989011791","posted_at":"2023-11-03T15:52:53+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Release from the Kids Code Coalition:
+>
+> “These revelations provide further evidence of what far too many kids, parents, educators, and health professionals already know: tech companies have been aware of the harms they knowingly bring to their young users." https://t.co/KiEypcz0x8 https://t.co/rm9LT26ugk
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://kidscodecoalition.org/2023/11/age-appropriate-design-code-coalition-issues-statement-on-new-meta-whistleblower-claims-exposing-metas-decision-to-bury-internal-research-exposing-scope-of-harms-to-youth/> · <https://t.co/KiEypcz0x8> · <https://t.co/rm9LT26ugk>
+
+**Media** · <https://pbs.twimg.com/media/F-BVF4pXoAAGlaZ.png> · <https://pbs.twimg.com/media/F-BVF4rWMAA03QZ.png>
+
 ## [@stuhlmueller · 2023-11-03T16:55:40+00:00](<https://x.com/i/status/1720484904595812716>)
 
 <!-- radar-post {"author":{"handle":"stuhlmueller","id":"15329197","name":"Andreas Stuhlmüller"},"kind":"repost","links":["https://t.co/OUN4Dy989M","https://t.co/l9C7zN2bqN","https://worldspiritsockpuppet.com/2023/11/03/the-other-side-of-the-tidal-wave.html"],"media":[{"height":922,"id":"1720483780409094146","type":"photo","url":"https://pbs.twimg.com/media/F-Bi4f0a8AIITv8.png","width":1224}],"post_id":"1720484904595812716","post_url":"https://x.com/i/status/1720484904595812716","posted_at":"2023-11-03T16:55:40+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -6153,6 +6219,18 @@
 **Reposted by** @nullchinchilla · repost time unknown
 
 **Links** · <https://earendil.network/en/> · <https://t.co/tXMVbGnoRr>
+
+## [@accountabletech · 2023-11-06T17:21:31+00:00](<https://x.com/i/status/1721578571477455129>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://t.co/j8O9RgAnx9","https://www.judiciary.senate.gov/committee-activity/hearings/social-media-and-the-teen-mental-health-crisis"],"post_id":"1721578571477455129","post_url":"https://x.com/i/status/1721578571477455129","posted_at":"2023-11-06T17:21:31+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> TOMORROW: Former Meta employee Arturo Bejar will testify before the Senate Judiciary Committee on his internal team's research into Instagram's harms to kids and teens.
+> https://t.co/j8O9RgAnx9
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/j8O9RgAnx9> · <https://www.judiciary.senate.gov/committee-activity/hearings/social-media-and-the-teen-mental-health-crisis>
 
 ## [@SydneyDaddy1 · 2023-11-07T06:12:42+00:00](<https://x.com/i/status/1721772647846142160>)
 
@@ -6381,6 +6459,35 @@
 **Links** · <https://t.co/ORL3xXKGxx>
 
 **Media** · <https://video.twimg.com/ext_tw_video/1727638189530087425/pu/vid/avc1/1108x720/lMP93cY2mhw61_aZ.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1727638189530087425/pu/img/taJ6guHRuRn6Y_i8.jpg>
+
+## [@ZachMRausch · 2023-11-28T16:26:37+00:00](<https://x.com/i/status/1729537290114924558>)
+
+<!-- radar-post {"author":{"handle":"ZachMRausch","id":"1300205608772268034","name":"Zach Rausch"},"kind":"repost","links":["https://jonathanhaidt.substack.com/p/solving-the-social-dilemma","https://t.co/iD082ReoLB","https://t.co/saa0i5R4dc"],"media":[{"height":900,"id":"1729537274474278913","type":"photo","url":"https://pbs.twimg.com/media/GACM_NbWMAEBSur.jpg","width":1600}],"post_id":"1729537290114924558","post_url":"https://x.com/i/status/1729537290114924558","posted_at":"2023-11-28T16:26:37+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Factories in the early 20th century faced a collective action problem, risking safety for competitive advantage. Today, social media companies face a similar dilemma. @JonHaidt @HumaneTech_ &amp;amp; I propose solutions the collective action traps we face today
+> https://t.co/saa0i5R4dc https://t.co/iD082ReoLB
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://jonathanhaidt.substack.com/p/solving-the-social-dilemma> · <https://t.co/iD082ReoLB> · <https://t.co/saa0i5R4dc>
+
+**Media** · <https://pbs.twimg.com/media/GACM_NbWMAEBSur.jpg>
+
+## [@JonHaidt · 2023-11-28T17:47:01+00:00](<https://x.com/i/status/1729557521709314175>)
+
+<!-- radar-post {"author":{"handle":"JonHaidt","id":"106204123","name":"Jonathan Haidt"},"kind":"repost","links":["https://jonathanhaidt.substack.com/p/solving-the-social-dilemma","https://t.co/igteZd7yds"],"media":[{"height":496,"id":"1729557335738109952","type":"photo","url":"https://pbs.twimg.com/media/GACfO7dXUAAIDgU.png","width":810}],"post_id":"1729557521709314175","post_url":"https://x.com/i/status/1729557521709314175","posted_at":"2023-11-28T17:47:01+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Reforming social media is hard in a post-Babel world. That's why we teamed up with the Center for Humane Technology to create a review doc about the laws and policies being proposed around the world. At After Babel. Let's break out of collective action problems.&#32;
+>
+> https://t.co/igteZd7yds
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://jonathanhaidt.substack.com/p/solving-the-social-dilemma> · <https://t.co/igteZd7yds>
+
+**Media** · <https://pbs.twimg.com/media/GACfO7dXUAAIDgU.png>
 
 ## [@ohyishi · 2023-11-29T09:16:43+00:00](<https://x.com/i/status/1729791489981505777>)
 
@@ -7075,6 +7182,19 @@
 
 **Links** · <https://bit.ly/3RrPuRU> · <https://t.co/YGXpaJSEgy>
 
+## [@accountabletech · 2023-12-22T18:54:03+00:00](<https://x.com/i/status/1738271699613720913>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://accountabletech.org/statements/broad-group-of-advocates-and-experts-file-amicus-briefs-countering-big-techs-attack-on-landmark-california-law-protecting-kids-online/","https://t.co/tjjsS30DnC","https://t.co/yqGPv6PD1z"],"media":[{"height":1617,"id":"1738271693322235904","type":"photo","url":"https://pbs.twimg.com/media/GB-U5TOWsAAh0b7.jpg","width":1170}],"post_id":"1738271699613720913","post_url":"https://x.com/i/status/1738271699613720913","posted_at":"2023-12-22T18:54:03+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Broad Group of Advocates and Experts File Amicus Briefs Countering Big Tech’s Attack on Landmark California Law Protecting Kids Online https://t.co/tjjsS30DnC https://t.co/yqGPv6PD1z
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://accountabletech.org/statements/broad-group-of-advocates-and-experts-file-amicus-briefs-countering-big-techs-attack-on-landmark-california-law-protecting-kids-online/> · <https://t.co/tjjsS30DnC> · <https://t.co/yqGPv6PD1z>
+
+**Media** · <https://pbs.twimg.com/media/GB-U5TOWsAAh0b7.jpg>
+
 ## [@Suyutong · 2023-12-22T23:52:50+00:00](<https://x.com/i/status/1738346891794849884>)
 
 <!-- radar-post {"author":{"handle":"Suyutong","id":"46327296","name":"Suyutong"},"kind":"repost","media":[{"height":2048,"id":"1738342693355274240","type":"photo","url":"https://pbs.twimg.com/media/GB_VeC9WQAAnQqQ.jpg","width":970}],"post_id":"1738346891794849884","post_url":"https://x.com/i/status/1738346891794849884","posted_at":"2023-12-22T23:52:50+00:00","repost_time":null,"reposted_by":[{"handle":"ruanxiaohu32309","id":"1673495261035876353","name":"编程随想阮晓寰关注组"}]} -->
@@ -7635,6 +7755,24 @@
 
 **Reposted by** @Hel_EWJims · repost time unknown
 
+## [@LaurieSegall · 2024-01-25T20:05:35+00:00](<https://x.com/i/status/1750610888673894878>)
+
+<!-- radar-post {"author":{"handle":"LaurieSegall","id":"18350619","name":"Laurie Segall"},"kind":"repost","post_id":"1750610888673894878","post_url":"https://x.com/i/status/1750610888673894878","posted_at":"2024-01-25T20:05:35+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Every person should be horrified by what's happening to @taylorswift13. AI generated sexually explicit images are the future of harassment, not just against celebrities but against women, girls, &amp;amp; children. The laws haven't caught up. Dozens of sites (that are legal) do this.
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+## [@LaurieSegall · 2024-01-25T20:10:06+00:00](<https://x.com/i/status/1750612026370441564>)
+
+<!-- radar-post {"author":{"handle":"LaurieSegall","id":"18350619","name":"Laurie Segall"},"kind":"repost","post_id":"1750612026370441564","post_url":"https://x.com/i/status/1750612026370441564","posted_at":"2024-01-25T20:10:06+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> I've covered tech for 15 yrs &amp;amp; what's shocking is the (non) reaction I get telling people the biggest threats of AI isn't just misinformation, it's deepfake porn. @taylorswift13 moves lawmakers &amp;amp; creates culture. I hate that this happened but wonder if people will pay attention
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
 ## [@Hel_EWJims · 2024-01-25T20:35:32+00:00](<https://x.com/i/status/1750618426748621091>)
 
 <!-- radar-post {"author":{"handle":"Hel_EWJims","id":"3273217387","name":"白豆沙"},"kind":"repost","post_id":"1750618426748621091","post_url":"https://x.com/i/status/1750618426748621091","posted_at":"2024-01-25T20:35:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Roberts59064781","id":"911950449238007808","name":"Roberts"},"kind":"quote","post_id":"1750582111071797540","post_url":"https://x.com/i/status/1750582111071797540","posted_at":"2024-01-25T18:11:14+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1750231949652951351"},"quotes":"https://x.com/i/status/1750582111071797540","repost_time":null,"reposted_by":[{"handle":"DouSha_01","id":"1022544687985356800","name":"白豆沙 • 储备號 •"}]} -->
@@ -7725,6 +7863,23 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/1752287096566337536/pu/vid/avc1/720x1280/i0eWEUXmrzepBnLy.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1752287096566337536/pu/img/PRsgp3ii-ILturkR.jpg>
 
+## [@AdrienneLaF · 2024-01-30T12:08:29+00:00](<https://x.com/i/status/1752302764196061563>)
+
+<!-- radar-post {"author":{"handle":"AdrienneLaF","id":"5548952","name":"Adrienne LaFrance"},"kind":"repost","link_card":{"title":"The Rise of Techno-authoritarianism","url":"https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"},"links":["https://t.co/MjE6nDka85","https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"],"post_id":"1752302764196061563","post_url":"https://x.com/i/status/1752302764196061563","posted_at":"2024-01-30T12:08:29+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> In recent years, this ideology has only grown stronger, more self-righteous, more delusional, and—in the face of rising criticism—more aggrieved. We would all do well to pay much closer attention to it:
+> https://t.co/MjE6nDka85 (3/3)
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**The Rise of Techno-authoritarianism**
+
+<!-- radar-text link_card.description -->
+> Silicon Valley has its own ascendant political ideology. It’s past time we call it what it is.
+
+**Links** · <https://t.co/MjE6nDka85> · <https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/>
+
 ## [@Suyutong · 2024-01-31T06:54:17+00:00](<https://x.com/i/status/1752586079293653281>)
 
 <!-- radar-post {"author":{"handle":"Suyutong","id":"46327296","name":"Suyutong"},"kind":"repost","media":[{"height":688,"id":"1752586045122650112","type":"photo","url":"https://pbs.twimg.com/media/GFJvuPHXoAAeC_H.jpg","width":1020},{"height":600,"id":"1752586045143539712","type":"photo","url":"https://pbs.twimg.com/media/GFJvuPMWYAAAXhl.jpg","width":450},{"height":3508,"id":"1752586045143523328","type":"photo","url":"https://pbs.twimg.com/media/GFJvuPMWIAApRbF.jpg","width":2480}],"post_id":"1752586079293653281","post_url":"https://x.com/i/status/1752586079293653281","posted_at":"2024-01-31T06:54:17+00:00","repost_time":null,"reposted_by":[{"handle":"ruanxiaohu32309","id":"1673495261035876353","name":"编程随想阮晓寰关注组"}]} -->
@@ -7741,6 +7896,18 @@
 **Reposted by** @ruanxiaohu32309 · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/GFJvuPHXoAAeC_H.jpg> · <https://pbs.twimg.com/media/GFJvuPMWYAAAXhl.jpg> · <https://pbs.twimg.com/media/GFJvuPMWIAApRbF.jpg>
+
+## [@JulieScelfo · 2024-02-01T18:04:11+00:00](<https://x.com/i/status/1753117052766720268>)
+
+<!-- radar-post {"author":{"handle":"JulieScelfo","id":"33786851","name":"Julie Scelfo"},"kind":"repost","links":["http://tinyurl.com/ZuckApology","https://t.co/zk21tgmlhq"],"post_id":"1753117052766720268","post_url":"https://x.com/i/status/1753117052766720268","posted_at":"2024-02-01T18:04:11+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> It’s unlikely Mr. Zuckerberg knows who I am. But I found it rather ironic that, while issuing his apology, at one point he looked directly into my eyes. I’ve been writing about the role of social media in the youth mental health crisis since at least 2015!
+> https://t.co/zk21tgmlhq
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <http://tinyurl.com/ZuckApology> · <https://t.co/zk21tgmlhq>
 
 ## [@redeemed_zoomer · 2024-02-02T18:16:31+00:00](<https://x.com/i/status/1753482544082030752>)
 
@@ -7850,6 +8017,21 @@
 **Quote** · <https://x.com/i/status/1735345104439918886>
 
 **Reposted by** @leopoldasch · repost time unknown
+
+## [@accountabletech · 2024-02-07T19:27:31+00:00](<https://x.com/i/status/1755312353585824036>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://t.co/JnzkBam42p"],"media":[{"duration":126.948,"format":"video/mp4","height":1920,"id":"1755308436181393409","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1755308436181393409/pu/img/qb8XKpTCCTg8PCxI.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1755308436181393409/pu/vid/avc1/720x1280/jJbYONoK80ND94Jl.mp4","width":1080}],"post_id":"1755312353585824036","post_url":"https://x.com/i/status/1755312353585824036","posted_at":"2024-02-07T19:27:31+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Great to see Vermont lawmakers introduce the #VTKidsCode.
+>
+> The Kids Code is a consumer protection bill that would require online products reasonably likely to be accessed by kids to be age-appropriate with privacy by design and default, designed with kids’ best interests. https://t.co/JnzkBam42p
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/JnzkBam42p>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1755308436181393409/pu/vid/avc1/720x1280/jJbYONoK80ND94Jl.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1755308436181393409/pu/img/qb8XKpTCCTg8PCxI.jpg>
 
 ## [@GephOfficial · 2024-02-09T02:09:07+00:00](<https://x.com/i/status/1755775807132233742>)
 
@@ -8072,6 +8254,23 @@
 **Links** · <https://bit.ly/3uJJCfs> · <https://t.co/0Dv18VG0Un> · <https://t.co/gy8pXkyEWz>
 
 **Media** · <https://pbs.twimg.com/media/GHEJs5YWIAA2nSF.jpg>
+
+## [@Metis65 · 2024-02-25T22:58:12+00:00](<https://x.com/i/status/1761888354617225637>)
+
+<!-- radar-post {"author":{"handle":"Metis65","id":"1199005902486945792","name":"Ken Broad"},"kind":"repost","links":["https://t.co/2U4uDEiU6i","https://t.co/Pma5XSZfZs","https://www.commonwealthclub.org/events/2024-04-01/jonathan-haidt-tristan-harris-anxious-generation-and-epidemic-childhood-mental"],"media":[{"height":1613,"id":"1761888350594883584","type":"photo","url":"https://pbs.twimg.com/media/GHN8HrcbYAAcJzQ.jpg","width":1231}],"post_id":"1761888354617225637","post_url":"https://x.com/i/status/1761888354617225637","posted_at":"2024-02-25T22:58:12+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> @StealthQE4 @arthurbrooks is 💯🎯&#32;
+>
+>  @JonHaidt ‘s new book, “The Anxious Generation,” documents the damage.  Join me in welcoming Jon in conversation with @HumaneTech_ ‘s @tristanharris at The Commonwealth Club on April 1st at 5:30 PDT.  Remote Registration  👇👇👇
+>
+> https://t.co/2U4uDEiU6i https://t.co/Pma5XSZfZs
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/2U4uDEiU6i> · <https://t.co/Pma5XSZfZs> · <https://www.commonwealthclub.org/events/2024-04-01/jonathan-haidt-tristan-harris-anxious-generation-and-epidemic-childhood-mental>
+
+**Media** · <https://pbs.twimg.com/media/GHN8HrcbYAAcJzQ.jpg>
 
 ## [@melproject_org · 2024-02-26T17:16:33+00:00](<https://x.com/i/status/1762164762610172267>)
 
@@ -8503,6 +8702,19 @@
 **Reposted by** @dotey · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/GIG9lLfW0AAixgO.jpg>
+
+## [@LaurieSegall · 2024-03-09T01:41:21+00:00](<https://x.com/i/status/1766278068002299975>)
+
+<!-- radar-post {"author":{"handle":"LaurieSegall","id":"18350619","name":"Laurie Segall"},"kind":"repost","links":["https://t.co/yunTjXAUyR"],"media":[{"duration":310.685,"format":"video/mp4","height":1280,"id":"1766273912051052545","thumbnail_url":"https://pbs.twimg.com/media/GIMSa_2WEAAduk2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1766273912051052545/vid/avc1/720x1280/X7sSALMgZv_3Qfx4.mp4","width":720}],"post_id":"1766278068002299975","post_url":"https://x.com/i/status/1766278068002299975","posted_at":"2024-03-09T01:41:21+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> This is the crazy story of how AI created created a world where I was in a deepfake relationship with Mark Zuckerberg (upsetting, I know) &amp;amp; what that says about the future of AI &amp;amp; disinformation. @HumaneTech_ did this demo for educational purposes. This was insane. @mostlyhuman https://t.co/yunTjXAUyR
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/yunTjXAUyR>
+
+**Media** · <https://video.twimg.com/amplify_video/1766273912051052545/vid/avc1/720x1280/X7sSALMgZv_3Qfx4.mp4> · <https://pbs.twimg.com/media/GIMSa_2WEAAduk2.jpg>
 
 ## [@ErikVoorhees · 2024-03-11T00:09:55+00:00](<https://x.com/i/status/1766979831592604063>)
 
@@ -9412,6 +9624,19 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/1791580207276564480/pu/vid/avc1/720x720/D3i_POumW9a7hdBp.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1791580207276564480/pu/img/d81OfFz-ebHQlXgB.jpg>
 
+## [@accountabletech · 2024-05-20T17:18:39+00:00](<https://x.com/i/status/1792605870825586705>)
+
+<!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://t.co/69eYgLnZ0q","https://t.co/IyTg3APkcR","https://vermontkidscode.com/2024/05/kids-online-safety-advocates-urge-governor-scott-to-sign-landmark-vermont-kids-code-legislation/"],"media":[{"height":1790,"id":"1792605734871425025","type":"photo","url":"https://pbs.twimg.com/media/GOCdaxFW4AEUjQG.jpg","width":1380},{"height":1788,"id":"1792605734875607040","type":"photo","url":"https://pbs.twimg.com/media/GOCdaxGWsAA4F6A.jpg","width":1386}],"post_id":"1792605870825586705","post_url":"https://x.com/i/status/1792605870825586705","posted_at":"2024-05-20T17:18:39+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> NEW LETTER: More than a dozen organizations urge @GovPhilScott to sign H.121 and the #VTKidsCode into law after the unanimous passage of this legislation earlier this month. https://t.co/IyTg3APkcR https://t.co/69eYgLnZ0q
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/69eYgLnZ0q> · <https://t.co/IyTg3APkcR> · <https://vermontkidscode.com/2024/05/kids-online-safety-advocates-urge-governor-scott-to-sign-landmark-vermont-kids-code-legislation/>
+
+**Media** · <https://pbs.twimg.com/media/GOCdaxFW4AEUjQG.jpg> · <https://pbs.twimg.com/media/GOCdaxGWsAA4F6A.jpg>
+
 ## [@TRHLofficial · 2024-05-20T19:17:33+00:00](<https://x.com/i/status/1792635792176590853>)
 
 <!-- radar-post {"author":{"handle":"TRHLofficial","id":"37190937","name":"The Redheaded libertarian"},"kind":"repost","media":[{"height":582,"id":"1792635788368154624","type":"photo","url":"https://pbs.twimg.com/media/GOC4wHFWEAAaVUm.jpg","width":526}],"post_id":"1792635792176590853","post_url":"https://x.com/i/status/1792635792176590853","posted_at":"2024-05-20T19:17:33+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -9518,6 +9743,25 @@
 
 **Reposted by** @nullchinchilla · repost time unknown
 
+## [@AIforGood · 2024-05-30T08:12:34+00:00](<https://x.com/i/status/1796092324297986149>)
+
+<!-- radar-post {"author":{"handle":"AIforGood","id":"1135098471793549317","name":"AI for Good 🇺🇳 #AIforGood"},"kind":"repost","links":["https://t.co/QA2ZAbYuCz"],"media":[{"height":768,"id":"1796092303347417088","type":"photo","url":"https://pbs.twimg.com/media/GO0AbwzWAAAh5az.jpg","width":1024},{"height":768,"id":"1796092306551914496","type":"photo","url":"https://pbs.twimg.com/media/GO0Ab8vWwAAV1Fd.jpg","width":1024}],"post_id":"1796092324297986149","post_url":"https://x.com/i/status/1796092324297986149","posted_at":"2024-05-30T08:12:34+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> 📣Happening now at the @ITU #AIforGood Global Summit 2024
+>
+> 🎤The #AI dilemma
+> 🗣️ @tristanharris, Co-Founder &amp;amp; Executive Director, @HumaneTech_
+> 🇺🇳 #SDG9
+>
+> 📍Center Stage, @CICG_Geneva https://t.co/QA2ZAbYuCz
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/QA2ZAbYuCz>
+
+**Media** · <https://pbs.twimg.com/media/GO0AbwzWAAAh5az.jpg> · <https://pbs.twimg.com/media/GO0Ab8vWwAAV1Fd.jpg>
+
 ## [@ohlennart · 2024-05-30T19:54:00+00:00](<https://x.com/i/status/1796268844996243591>)
 
 <!-- radar-post {"author":{"handle":"ohlennart","id":"1151681226","name":"Lennart Heim"},"kind":"repost","link_card":{"title":"How AI Labs Can Safeguard Model Weights","url":"https://www.rand.org/pubs/research_reports/RRA2849-1.html"},"links":["https://t.co/8FwfHjG3Ot","https://www.rand.org/pubs/research_reports/RRA2849-1.html"],"post_id":"1796268844996243591","post_url":"https://x.com/i/status/1796268844996243591","posted_at":"2024-05-30T19:54:00+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
@@ -9535,6 +9779,21 @@
 > As frontier artificial intelligence models become more capable, protecting them from theft and misuse will become more important. What can be done to protect model weights—the learnable parameters...
 
 **Links** · <https://t.co/8FwfHjG3Ot> · <https://www.rand.org/pubs/research_reports/RRA2849-1.html>
+
+## [@NetSmartz · 2024-06-01T16:00:19+00:00](<https://x.com/i/status/1796934811275218955>)
+
+<!-- radar-post {"author":{"handle":"NetSmartz","id":"365617235","name":"NetSmartz"},"kind":"repost","links":["http://missingkids.org/netsmartz/intothecloud","https://t.co/Vfesg9UgGQ","https://t.co/zOP8FsY13r"],"media":[{"height":600,"id":"1796934790186225664","type":"photo","url":"https://pbs.twimg.com/media/GO_-q82XUAAnTxZ.jpg","width":1200}],"post_id":"1796934811275218955","post_url":"https://x.com/i/status/1796934811275218955","posted_at":"2024-06-01T16:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> Join us in celebrating #InternetSafetyMonth with an adventure into the digital world! Dive into seasons 1 &amp;amp; 2 of Into the Cloud, NCMEC’s online safety program designed for children aged 10 and under.&#32;
+>
+> Let's empower our kids to navigate the web safely: https://t.co/zOP8FsY13r https://t.co/Vfesg9UgGQ
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <http://missingkids.org/netsmartz/intothecloud> · <https://t.co/Vfesg9UgGQ> · <https://t.co/zOP8FsY13r>
+
+**Media** · <https://pbs.twimg.com/media/GO_-q82XUAAnTxZ.jpg>
 
 ## [@ibab · 2024-06-03T03:52:54+00:00](<https://x.com/i/status/1797476530383450115>)
 
@@ -9704,6 +9963,19 @@
 
 **Media** · <https://pbs.twimg.com/media/GPfV_Y-aIAEl7Ob.png>
 
+## [@_WeAreMAMA · 2024-06-07T18:42:33+00:00](<https://x.com/i/status/1799149967610880039>)
+
+<!-- radar-post {"author":{"handle":"_WeAreMAMA","id":"1436053146900516874","name":"Mothers Against Media Addiction"},"kind":"repost","links":["https://t.co/GpeCM41LM6"],"media":[{"duration":53.626,"format":"video/mp4","height":602,"id":"1799149466307506176","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1799149466307506176/pu/img/aufjtom84eXubZ3O.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1799149466307506176/pu/vid/avc1/886x602/ff6WnYCSwDrWjnuH.mp4","width":886}],"post_id":"1799149967610880039","post_url":"https://x.com/i/status/1799149967610880039","posted_at":"2024-06-07T18:42:33+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> MAMA founder @JulieScelfo speaks with @foxandfriends about the dangers of social media and suggests some strategies parents can use to help keep their kids safe online. #KidsBeforeTech https://t.co/GpeCM41LM6
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/GpeCM41LM6>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1799149466307506176/pu/vid/avc1/886x602/ff6WnYCSwDrWjnuH.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1799149466307506176/pu/img/aufjtom84eXubZ3O.jpg>
+
 ## [@dragodimitrov · 2024-06-09T19:24:11+00:00](<https://x.com/i/status/1799885219534881085>)
 
 <!-- radar-post {"author":{"handle":"dragodimitrov","id":"1121513242390618112","name":"DRAGO"},"kind":"repost","links":["https://t.co/q8DZK2ljcs"],"media":[{"height":920,"id":"1799589458276483072","type":"photo","url":"https://pbs.twimg.com/media/GPltE-IbgAARTxZ.jpg","width":1632}],"post_id":"1799885219534881085","post_url":"https://x.com/i/status/1799885219534881085","posted_at":"2024-06-09T19:24:11+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -9815,6 +10087,19 @@
 **Links** · <https://t.co/uBRrz3rNHh>
 
 **Media** · <https://pbs.twimg.com/media/GP6sHj7XkAAZPOM.jpg>
+
+## [@fairplayforkids · 2024-06-13T14:05:02+00:00](<https://x.com/i/status/1801254455901401280>)
+
+<!-- radar-post {"author":{"handle":"fairplayforkids","id":"30001583","name":"Fairplay"},"kind":"repost","links":["https://t.co/IkcacZ0wEn"],"media":[{"duration":30.03,"format":"video/mp4","height":1080,"id":"1801253980120502273","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1801253980120502273/pu/img/yFItvRn9SOdD25I1.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1801253980120502273/pu/vid/avc1/1280x720/nzjVd4IFMaJPJKIj.mp4","width":1920}],"post_id":"1801254455901401280","post_url":"https://x.com/i/status/1801254455901401280","posted_at":"2024-06-13T14:05:02+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+
+<!-- radar-text text -->
+> MUST WATCH: This incredibly powerful #FathersDay ad featuring @parents4sos member Todd Minor calling on Senator Schumer to bring the Kids Online Safety Act to a vote is running in New York RIGHT NOW! #PassKOSA https://t.co/IkcacZ0wEn
+
+**Reposted by** @HumaneTech_ · repost time unknown
+
+**Links** · <https://t.co/IkcacZ0wEn>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1801253980120502273/pu/vid/avc1/1280x720/nzjVd4IFMaJPJKIj.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1801253980120502273/pu/img/yFItvRn9SOdD25I1.jpg>
 
 ## [@cccalum · 2024-06-13T14:22:08+00:00](<https://x.com/i/status/1801258757172703460>)
 
