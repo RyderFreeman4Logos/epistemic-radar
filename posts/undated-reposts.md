@@ -2429,6 +2429,19 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/1596511046482763778/pu/vid/544x960/xgnV-DkhgxJtPXBL.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1596511046482763778/pu/img/8MpM5mRaYjH-ALHs.jpg>
 
+## [@Pandazhq · 2022-11-26T15:54:11+00:00](<https://x.com/i/status/1596532781583986688>)
+
+<!-- radar-post {"author":{"handle":"Pandazhq","id":"830696826273624064","name":"左手墨迹"},"kind":"repost","links":["https://t.co/LB1wkuRrCD"],"media":[{"duration":50.12,"format":"video/mp4","height":720,"id":"1596532663174807552","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1596532663174807552/pu/img/zUczdmISWz9V8E-P.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1596532663174807552/pu/vid/1280x720/ESij5jKyr-Mu2mwj.mp4","width":1280}],"post_id":"1596532781583986688","post_url":"https://x.com/i/status/1596532781583986688","posted_at":"2022-11-26T15:54:11+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
+
+<!-- radar-text text -->
+> 勇敢不是不害怕，而是即使颤栗依然负重前行。南传学生好样的！ https://t.co/LB1wkuRrCD
+
+**Reposted by** @Jessica58342094 · repost time unknown
+
+**Links** · <https://t.co/LB1wkuRrCD>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1596532663174807552/pu/vid/1280x720/ESij5jKyr-Mu2mwj.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1596532663174807552/pu/img/zUczdmISWz9V8E-P.jpg>
+
 ## [@Mewky8552 · 2022-11-26T16:13:48+00:00](<https://x.com/i/status/1596537715360669699>)
 
 <!-- radar-post {"author":{"handle":"Mewky8552","id":"1245110521478688771","name":"珍泽&阿虎💙💛🏳️‍🌈"},"kind":"repost","links":["https://t.co/9yyY700joq"],"media":[{"height":1361,"id":"1596537710067556354","type":"photo","url":"https://pbs.twimg.com/media/FigKlqcXoAIeB5F.jpg","width":1080},{"height":2048,"id":"1596537710054981637","type":"photo","url":"https://pbs.twimg.com/media/FigKlqZXwAUQIEe.jpg","width":1034},{"height":491,"id":"1596537710067449856","type":"photo","url":"https://pbs.twimg.com/media/FigKlqcWAAAvkOM.jpg","width":981},{"height":464,"id":"1596537710063374347","type":"photo","url":"https://pbs.twimg.com/media/FigKlqbX0AsmVW8.jpg","width":1242}],"post_id":"1596537715360669699","post_url":"https://x.com/i/status/1596537715360669699","posted_at":"2022-11-26T16:13:48+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -29719,7 +29732,7 @@
 
 ## [@JChengWSJ · 2025-12-13T02:01:00+00:00](<https://x.com/i/status/1999660796041912506>)
 
-<!-- radar-post {"author":{"handle":"JChengWSJ","id":"382788364","name":"Jonathan Cheng"},"kind":"repost","links":["https://t.co/NNPnzxFVab","https://www.wsj.com/world/china/ice-holding-chinese-man-who-documented-uyghur-camps-a4702045"],"post_id":"1999660796041912506","post_url":"https://x.com/i/status/1999660796041912506","posted_at":"2025-12-13T02:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"JChengWSJ","id":"382788364","name":"Jonathan Cheng"},"kind":"repost","link_card":{"title":"ICE Holding Chinese Man Who Documented Uyghur Camps","url":"https://www.wsj.com/world/china/ice-holding-chinese-man-who-documented-uyghur-camps-a4702045"},"links":["https://t.co/NNPnzxFVab","https://www.wsj.com/world/china/ice-holding-chinese-man-who-documented-uyghur-camps-a4702045"],"post_id":"1999660796041912506","post_url":"https://x.com/i/status/1999660796041912506","posted_at":"2025-12-13T02:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > ICE Holding Chinese Man Who Documented Uyghur Camps—Congressman and activists warn of risks to citizen-journalist if returned to China
@@ -29728,6 +29741,11 @@
 > https://t.co/NNPnzxFVab
 
 **Reposted by** @ccjanetang · repost time unknown
+
+**ICE Holding Chinese Man Who Documented Uyghur Camps**
+
+<!-- radar-text link_card.description -->
+> Heng Guan is awaiting an immigration hearing on Monday that could lead to his removal from the U.S. and ultimately land him back in China, according to his lawyer and a New York-based activist group.
 
 **Links** · <https://t.co/NNPnzxFVab> · <https://www.wsj.com/world/china/ice-holding-chinese-man-who-documented-uyghur-camps-a4702045>
 
