@@ -1,26 +1,13 @@
-# 推文索引
+# 推文归档
 
-[目录](../range-observations/catalog.json)从 2026-11-27 更新至当天，日期按洛杉矶时区计算。JSON Lines 每行记录原帖链接、账户 ID、发布时间、类型、原始响应 SHA-256 和从零开始的响应行号。回复和引用也保留对应的原帖链接。
-
-生产采集器在尝试旧日期时会从账户时间线顶部往下翻页，因此已保存的页面也含后续日期的帖子。先行索引只使用指定账户的 HTTP 200 页面，重新验证原始响应字节哈希，并按发帖账户和发布时间归档。可读到帖子的日期仍可能有缺口。转发的发生时间未由来源提供，单列在 `undated-reposts.jsonl`，同一账户指向同一原帖只保留一条观察。
-
-Agent 可固定 Git 提交，从目录按行范围分批读 JSON Lines，按原帖链接和[生产 DA09](../catalog.json)去重。按日期做统计时只计入可定日的行。可用本机命令读原始时间线响应中的文字，也可通过原帖或本机 DA09 精确版本核对。每份数据用各自的覆盖范围和证据，先行索引不能作为日级采集完成的凭据。
-
-发布器每 15 分钟独立尝试同步日清单和先行索引。某份索引刷新失败时，保留它上一次成功发布的版本，并继续发布另一份索引的成功更新。
-
-在本机仓库根目录分批读取正文。后续批次用响应中的 `next_offset`，并以 `--ref` 固定首次结果的 `commit`。
+[目录](../posts/catalog.json)从 2026-11-27 更新至当天。文件名按洛杉矶当地日期，记录里的时间使用 UTC。每个 `YYYY-MM-DD.jsonl` 都是 UTF-8，一行一条推文。字段包含原帖 ID 和 URL、公开作者、发布时间、类型、可取得的全长正文、链接及媒体引用。引用的正文和可解析的回复关系随记录提供。来源只提供引用或回复链接时，可按链接回查。媒体保存原始链接。
 
 ```sh
-python3 tools/research.py --date 2026-12-06 --limit 20 timeline --text
+rg -n -i --fixed-strings '想找的文字' posts/2026-12-*.jsonl
+rg -n --fixed-strings 'https://x.com/i/status/123456789' posts/
+python3 tools/research.py --date yesterday --limit 8 search '想找的文字'
 ```
 
-每条结果验证原始页 SHA-256 和发帖账户，并给出文本长度、哈希、截断状态和文章标记。保留的文本是来源当时返回的快照。X 长文或附件可能需要另查。
+目录的 `sha256` 和 `rows` 可用于核对各日期文件。转发记录保留转发者和可确认的原帖时间，未知的转发时间为 `null`。`undated-reposts.jsonl` 收录无法并入日期文件的转发原帖。按日期统计发帖时使用日期文件。已收录条数代表从保留的成功时间线响应中读出的记录，窗口的完整性继续由采集器核验。
 
-可以在本机仓库根目录重新生成索引。
-
-```sh
-python3 -m tools.replay_timeline \
-  --archive "$HOME/.local/state/telegram-archive-bot/archive.sqlite" \
-  --watch-keys "$HOME/.config/telegram-archive-bot/radar-watch-keys.txt" \
-  --output range-observations
-```
+从 2026-11-27 至 12-06 的十天任务仍以原 136 个账号为准。之后新增的账号进入日常发布范围。以前发布的 DA09 版本和试采快照可以在原 Git 提交读取。

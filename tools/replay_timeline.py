@@ -1,22 +1,29 @@
 """Index dated posts already present in the producer's verified timeline pages."""
 import argparse
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
+import ipaddress
 import json
+import math
 from pathlib import Path
 import re
 import sqlite3
 import stat
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 if __package__:
-    from .sync_corpus import ID, START, TIMEZONE, digest, write_json
+    from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
 else:
-    from sync_corpus import ID, START, TIMEZONE, digest, write_json
+    from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
 
 
 ZONE = ZoneInfo(TIMEZONE)
 POST_ID = re.compile(r"[0-9]{1,30}")
+HOST_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", re.I)
+LOCAL_DOMAINS = {"alt", "example", "home", "internal", "invalid", "lan", "local", "localhost", "onion", "test"}
 MAX_PAGE_BYTES = 8 * 1024 * 1024
+POSTS_SCHEMA = "radar-posts-v1"
 
 
 def numeric_id(value):
@@ -95,15 +102,236 @@ def load_page(blobs, page_hash, size):
     return page["results"]
 
 
-def write_rows(path, rows):
-    data = "".join(json.dumps(row, sort_keys=True, separators=(",", ":")) + "\n" for row in rows)
+def obj(value):
+    return value if isinstance(value, dict) else {}
+
+
+def array(value):
+    return value if isinstance(value, list) else []
+
+
+def source_text(value):
+    return value if isinstance(value, str) and value.strip() else None
+
+
+def post_url(post_id):
+    return f"https://x.com/i/status/{post_id}"
+
+
+def link_id(value, field):
+    if numeric_id(value.get(field)):
+        return value[field]
+    url = source_text(value.get("url"))
+    match = POST.fullmatch(url) if url else None
+    return match[1] if match else None
+
+
+@lru_cache(maxsize=4096)
+def public_host(host):
+    if "%" in host:
+        return False
+    try:
+        address = ipaddress.ip_address(host)
+    except ValueError:
+        labels = host.rstrip(".").encode("idna").decode("ascii").split(".")
+        suffix = labels[-1].lower()
+        return (len(labels) > 1 and not suffix[0:1].isdigit() and suffix not in LOCAL_DOMAINS
+                and labels[-2:] != ["home", "arpa"] and all(HOST_LABEL.fullmatch(label) for label in labels))
+    return address.is_global and not address.is_multicast and not address.is_reserved
+
+
+def public_url(value, *, media=False):
+    if not source_text(value) or any(char == "\\" or char.isspace() or ord(char) < 32 for char in value):
+        return None
+    try:
+        parsed = urlsplit(value)
+        if (parsed.scheme in ("http", "https") and parsed.hostname and parsed.username is None
+                and public_host(parsed.hostname)):
+            return parsed._replace(query="", fragment="").geturl() if media else value
+    except (UnicodeError, ValueError):
+        pass
+    return None
+
+
+def profile(value):
+    selected = {"id": value["id"]} if numeric_id(value.get("id")) else {}
+    for field, renamed in (("screen_name", "handle"), ("name", "name")):
+        if text := source_text(value.get(field)):
+            selected[renamed] = text
+    return selected
+
+
+def public_media(value):
+    media = {}
+    for field in ("url", "thumbnail_url"):
+        if url := public_url(value.get(field), media=True):
+            media[field] = url
+    if not media:
+        return None
+    for field, renamed in (("type", "type"), ("id", "id"), ("format", "format"), ("altText", "alt_text")):
+        if text := source_text(value.get(field)):
+            media[renamed] = text
+    for field in ("width", "height", "duration"):
+        number = value.get(field)
+        if type(number) in (int, float) and 0 <= number < math.inf:
+            media[field] = number
+    return media
+
+
+def public_article(value):
+    article = {field: value[field] for field in ("id", "title", "preview_text", "created_at", "modified_at")
+               if source_text(value.get(field))}
+    content = obj(value.get("content"))
+    paragraphs = [text for block in array(content.get("blocks")) if (text := source_text(obj(block).get("text")))]
+    links = []
+    for entity in array(content.get("entityMap")):
+        entry = obj(obj(entity).get("value"))
+        data = obj(entry.get("data"))
+        if entry.get("type") == "MARKDOWN" and (markdown := source_text(data.get("markdown"))):
+            paragraphs.append(markdown)
+        if entry.get("type") == "LINK" and (url := public_url(data.get("url"))):
+            links.append(url)
+    if paragraphs:
+        article["text"] = "\n\n".join(paragraphs)
+    if links:
+        article["links"] = sorted(set(links))
+    media = [obj(value.get("cover_media")), *array(value.get("media_entities"))]
+    if media := [item for raw in media if (item := public_media(obj(raw)))]:
+        article["media"] = media
+    return article
+
+
+def compact_post(row, identity):
+    plain = obj(row.get("raw_text"))
+    body = source_text(plain.get("text")) or source_text(row.get("text"))
+    stamp = row.get("created_timestamp")
+    posted = datetime.fromtimestamp(stamp, timezone.utc).isoformat() if type(stamp) is int and 0 <= stamp < 4_102_444_800 else None
+    result = {"post_id": identity, "post_url": post_url(identity), "author": profile(obj(row.get("author"))),
+              "posted_at": posted, "kind": "original", "text": body}
+    reply = link_id(obj(row.get("replying_to")), "status")
+    if reply and reply != identity:
+        result.update(kind="reply", reply_to=post_url(reply))
+    quote = link_id(obj(row.get("quote")), "id")
+    if quote and quote != identity:
+        result["quotes"] = post_url(quote)
+        if not reply:
+            result["kind"] = "quote"
+    thread = row.get("conversation_id")
+    if numeric_id(thread) and thread != identity:
+        result["thread_root"] = post_url(thread)
+    card = obj(row.get("card"))
+    links = {url for raw in URL.findall(body or "") if (url := public_url(raw.rstrip(".,，。")))}
+    for facet in array(plain.get("facets")):
+        facet = obj(facet)
+        if facet.get("type") == "url":
+            if url := public_url(facet.get("replacement")) or public_url(facet.get("original")):
+                links.add(url)
+    if url := public_url(card.get("url")):
+        links.add(url)
+        result["link_card"] = {"url": url}
+        for field in ("title", "description"):
+            if text := source_text(card.get(field)):
+                result["link_card"][field] = text
+    if links:
+        result["links"] = sorted(links)
+    source_media = obj(row.get("media"))
+    raw_media = array(source_media.get("all")) or [*array(source_media.get("photos")), *array(source_media.get("videos"))]
+    if media := [item for raw in [*raw_media, source_media.get("external")] if (item := public_media(obj(raw)))]:
+        result["media"] = media
+    if article := public_article(obj(row.get("article"))):
+        result["article"] = article
+    return result
+
+
+def detail_rank(value):
+    text = len(value.get("text", "")) if isinstance(value, dict) else 0
+    return text, len(value), json.dumps(value, sort_keys=True)
+
+
+def merge_post(previous, selected):
+    if previous is None or previous == selected:
+        return selected
+    previous["text"] = max((previous["text"], selected["text"]), key=lambda text: (len(text or ""), text or ""))
+    for field in ("author", "article", "media", "link_card"):
+        if field not in previous and field in selected:
+            previous[field] = selected[field]
+        elif field in previous and field in selected and previous[field] != selected[field]:
+            previous[field] = max(previous[field], selected[field], key=detail_rank)
+    for field in ("posted_at", "reply_to", "quotes", "thread_root"):
+        if field in selected and selected[field] is not None:
+            previous[field] = min(previous.get(field) or selected[field], selected[field])
+    if "links" in selected:
+        previous["links"] = sorted(set(previous.get("links", ())) | set(selected["links"]))
+    previous["kind"] = "reply" if "reply_to" in previous else "quote" if "quotes" in previous else "original"
+    return previous
+
+
+def collect_post(row, posts, protected):
+    seen = set()
+    while identity := link_id(row, "id"):
+        if identity in seen:
+            break
+        seen.add(identity)
+        if obj(row.get("author")).get("protected") is True:
+            protected.add(identity)
+            break
+        if identity not in protected:
+            posts[identity] = merge_post(posts.get(identity), compact_post(row, identity))
+        row = obj(row.get("quote"))
+
+
+def contextual_post(post, posts, canonical, embedded):
+    result = post.copy()
+    for link, state in (("reply_to", "reply_context"), ("thread_root", "thread_context"), ("quotes", "quote_context")):
+        if link not in result:
+            continue
+        identity = result[link].rsplit("/", 1)[-1]
+        target = posts.get(identity)
+        if target is None or not any(target.get(field) for field in ("text", "article", "media")):
+            result[state] = "link_only"
+        elif identity in canonical:
+            result[state] = "archived"
+        elif identity in embedded and link == "quotes":
+            result[state] = "inline_elsewhere"
+        elif link == "quotes":
+            embedded.add(identity)
+            result[state] = "inline"
+            result["quote_post"] = contextual_post(target, posts, canonical, embedded)
+        else:
+            result[state] = "link_only"
+    return result
+
+
+def compact_rows(days, posts, dated, reposts, protected):
+    for identity in protected:
+        posts.pop(identity, None)
+    canonical = (dated.keys() | reposts.keys()) & posts.keys()
+    embedded = set()
+    undated = []
+    for identity in sorted(canonical, key=lambda key: (dated.get(key, ("", ""))[1] or "~", post_url(key))):
+        post = contextual_post(posts[identity], posts, canonical, embedded)
+        if identity in reposts:
+            post["reposted_by"] = [info for _, info in sorted(reposts[identity].items())]
+            post["repost_time"] = None
+        if identity in dated:
+            day, post["posted_at"] = dated[identity]
+            days[day][identity] = post
+        else:
+            post["kind"] = "repost"
+            undated.append(post)
+    return undated
+
+
+def write_rows(path, rows, *, ascii_only=True):
+    data = "".join(json.dumps(row, sort_keys=True, ensure_ascii=ascii_only, separators=(",", ":")) + "\n"
+                   for row in rows).encode("utf-8", errors="backslashreplace")
     temporary = path.with_suffix(".next")
-    temporary.write_text(data, encoding="utf-8")
+    temporary.write_bytes(data)
     temporary.replace(path)
-    return {"path": path.name, "rows": len(rows), "sha256": digest(data.encode())}
+    return {"path": path.name, "rows": len(rows), "sha256": digest(data)}
 
 
-def run(archive, watch_keys, output):
+def run(archive, watch_keys, output, *, compact=False):
     keys = set(watch_keys.read_text().splitlines())
     if not keys or "" in keys:
         raise ValueError("missing approved watch keys")
@@ -113,6 +341,7 @@ def run(archive, watch_keys, output):
     # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
     days = {(START + timedelta(days=i)).isoformat(): {} for i in range((today - START).days + 1)}
     reposts = {}
+    posts, dated, protected = {}, {}, set()
     accounts = set()
     excluded = 0
     for actor, page_hash, size in pages:
@@ -132,31 +361,47 @@ def run(archive, watch_keys, output):
             day, item = parsed
             if day is not None and day not in days:
                 continue
-            by_id = reposts if day is None else days[day]
-            by_id.setdefault((actor, item["post_url"]), item)
+            if compact:
+                identity = row["id"]
+                collect_post(row, posts, protected)
+                if day is None:
+                    identity_fields = profile(row["reposted_by"])
+                    actors = reposts.setdefault(identity, {})
+                    previous = actors.get(actor)
+                    if previous is None or (len(identity_fields), sorted(identity_fields.items())) > (len(previous), sorted(previous.items())):
+                        actors[actor] = identity_fields
+                else:
+                    observation = day, item["posted_at"]
+                    dated[identity] = min(observation, dated.get(identity, observation))
+            else:
+                by_id = reposts if day is None else days[day]
+                by_id.setdefault((actor, item["post_url"]), item)
 
     if not accounts:
         raise ValueError("no approved, verified timeline pages")
+    if compact and excluded:
+        raise ValueError(f"cannot refresh compact archive with {excluded} unreadable timeline pages")
+    undated = compact_rows(days, posts, dated, reposts, protected) if compact else [reposts[key] for key in sorted(reposts)]
     output.mkdir(parents=True, exist_ok=True)
     catalog = {
-        "schema": "radar-timeline-observations-v1",
+        "schema": POSTS_SCHEMA if compact else "radar-timeline-observations-v1",
         "timezone": TIMEZONE,
         "target_accounts": len(keys),
         "accounts_with_verified_pages": len(accounts),
-        "verified_account_pages": len(pages) - excluded,
-        "excluded_account_pages": excluded,
         "coverage": "partial",
         "days": [
             {"date": day, **write_rows(output / f"{day}.jsonl", sorted(
-                items.values(), key=lambda item: (item["posted_at"], item["post_url"])))}
+                items.values(), key=lambda item: (item["posted_at"], item["post_url"])), ascii_only=not compact)}
             for day, items in days.items()
         ],
-        "undated_reposts": write_rows(output / "undated-reposts.jsonl",
-                                     [reposts[key] for key in sorted(reposts)]),
+        "undated_reposts": write_rows(output / "undated-reposts.jsonl", undated, ascii_only=not compact),
     }
+    if not compact:
+        catalog.update(verified_account_pages=len(pages) - excluded, excluded_account_pages=excluded)
     write_json(output / "catalog.json", catalog)
+    undated_label = "records" if compact else "observations"
     print(f"{sum(day['rows'] for day in catalog['days'])} dated posts, "
-          f"{len(reposts)} undated repost observations, {len(accounts)}/{len(keys)} accounts")
+          f"{len(undated)} undated repost {undated_label}, {len(accounts)}/{len(keys)} accounts")
 
 
 if __name__ == "__main__":
@@ -164,5 +409,6 @@ if __name__ == "__main__":
     parser.add_argument("--archive", type=Path, required=True)
     parser.add_argument("--watch-keys", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--compact", action="store_true", help="write searchable public post JSONL")
     args = parser.parse_args()
-    run(args.archive, args.watch_keys, args.output)
+    run(args.archive, args.watch_keys, args.output, compact=args.compact)

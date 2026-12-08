@@ -15,10 +15,10 @@ from zoneinfo import ZoneInfo
 
 if __package__:
     from .replay_timeline import load_page, record
-    from .sync_corpus import TIMEZONE, checked_id, digest, read_cli, reader_export
+    from .sync_corpus import TIMEZONE, checked_id, digest, program_links, read_cli, reader_export
 else:
     from replay_timeline import load_page, record
-    from sync_corpus import TIMEZONE, checked_id, digest, read_cli, reader_export
+    from sync_corpus import TIMEZONE, checked_id, digest, program_links, read_cli, reader_export
 
 HOME = Path.home()
 STATE = Path(os.environ.get("XDG_STATE_HOME", HOME / ".local/state")) / "epistemic-radar"
@@ -192,9 +192,11 @@ def timeline_text(blobs, row, day, chars, pages):
             "text_truncated": len(body) > chars, "has_article": bool(item.get("article"))}
 
 
-def timeline_slice(args, ref, day):
-    catalog = read_file(args.checkout, ref, "range-observations/catalog.json")
-    if catalog["schema"] != "radar-timeline-observations-v1" or catalog["timezone"] != TIMEZONE:
+def timeline_slice(args, ref, day, compact=None):
+    folder = "posts" if compact is not None else "range-observations"
+    catalog = compact if compact is not None else read_file(args.checkout, ref, f"{folder}/catalog.json")
+    schema = "radar-posts-v1" if compact is not None else "radar-timeline-observations-v1"
+    if catalog["schema"] != schema or catalog["timezone"] != TIMEZONE:
         raise ValueError("invalid timeline catalog")
     entry = next((entry for entry in catalog["days"] if entry["date"] == day), None)
     result = {"commit": ref, "date": day, "timezone": TIMEZONE, "coverage": catalog["coverage"],
@@ -205,13 +207,38 @@ def timeline_slice(args, ref, day):
     path = f"{day}.jsonl"
     if entry["path"] != path:
         raise ValueError("timeline catalog path does not match the date")
-    raw = read_file(args.checkout, ref, f"range-observations/{path}", raw=True)
+    raw = read_file(args.checkout, ref, f"{folder}/{path}", raw=True)
     if digest(raw) != entry["sha256"]:
         raise ValueError("timeline index hash mismatch")
     rows = [json.loads(line) for line in raw.splitlines()]
     if len(rows) != entry["rows"]:
         raise ValueError("timeline index row count mismatch")
+    if args.command == "overview":
+        return {**result, "day": entry}
+    if args.command == "inspect":
+        if args.revision is not None:
+            raise ValueError("source revisions require the original DA09 commit")
+        rows = [row for row in rows if args.activity_id in (row["post_id"], row["post_url"])]
+        if not rows:
+            raise ValueError("post ID or URL is outside the selected day")
+    if args.command == "episodes":
+        candidates = {}
+        for row in rows:
+            for program in program_links("\n".join(row.get("links", []))):
+                item = candidates.setdefault(program["key"], {**program, "post_urls": []})
+                item["post_urls"].append(row["post_url"])
+        rows = [candidates[key] for key in sorted(candidates)]
+    if args.command == "search":
+        terms = args.query.casefold().split()
+        searchable = [(row, json.dumps(row, ensure_ascii=False).casefold()) for row in rows]
+        rows = [row for row, text in searchable if all(term in text for term in terms)]
     result.update(page_of(rows, args.offset, args.limit))
+    if compact is not None:
+        if args.command == "timeline" and args.text:
+            for row in result["items"]:
+                if isinstance(text := row.get("text"), str) and len(text) > args.chars:
+                    row.update(text=text[:args.chars], text_chars=len(text), text_truncated=True)
+        return result
     if args.text:
         with args.config.open("rb") as config:
             blobs = Path(tomllib.load(config)["state_dir"]).expanduser() / "blobs"
@@ -223,6 +250,15 @@ def timeline_slice(args, ref, day):
 def run(args):
     day = day_of(args.date, datetime.now(ZoneInfo(TIMEZONE)).date())
     ref = args.ref or git_head(args.checkout)
+    if not args.sample:
+        try:
+            compact = read_file(args.checkout, ref, "posts/catalog.json")
+        except subprocess.CalledProcessError:
+            compact = None
+        if compact is not None:
+            if args.command != "changes":
+                return timeline_slice(args, ref, day, compact)
+            raise ValueError("use git diff for compact posts or pass the earlier DA09 commit")
     if args.command == "timeline":
         if args.sample:
             raise ValueError("the live trial does not contain the timeline index")
@@ -290,7 +326,7 @@ def main():
     search.add_argument("query")
     search.add_argument("--text", action="store_true", help="search selected local revision bodies")
     inspect = commands.add_parser("inspect")
-    inspect.add_argument("activity_id")
+    inspect.add_argument("activity_id", help="post ID or URL, or a pinned DA09 activity ID")
     inspect.add_argument("--revision", help="read the exact pinned local source body")
     inspect.add_argument("--chars", type=int, default=4000)
     commands.add_parser("episodes")

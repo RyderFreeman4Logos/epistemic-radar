@@ -1,29 +1,23 @@
 # Research with the archive
 
-Use the [daily-research skill](../skills/daily-research/SKILL.md) or start from
-[`catalog.json`](../catalog.json) in the private GitHub connector. Pin the
-commit, date, manifest ID and producer root hash at the start of a discussion.
-Use the same commit for follow-ups. Git history retains earlier snapshots.
-
-On the publisher host, run these commands from the Radar checkout.
+Start from [`posts/catalog.json`](../posts/catalog.json) in the private GitHub
+connector. Pin the commit, date, and file hash at the start of the discussion.
+Use the same commit for follow-ups and cite the post URLs. Resolve dates in
+America/Los_Angeles. To search available text locally:
 
 ```sh
-python3 tools/research.py --date yesterday overview
-python3 tools/research.py --date yesterday --limit 8 search 'topic' --text
-python3 tools/research.py --date yesterday --ref "$PIN" --limit 8 --offset 8 search 'topic' --text
-python3 tools/research.py --date yesterday --ref "$PIN" inspect "$ACTIVITY_ID"
-python3 tools/research.py --date yesterday --ref "$PIN" inspect "$ACTIVITY_ID" --revision "$REVISION_ID"
-python3 tools/research.py --date yesterday episodes
-python3 tools/research.py --date yesterday changes --since "$PREVIOUS_PIN"
+rg -n -i --fixed-strings 'topic' posts/
+python3 tools/research.py --date yesterday --limit 8 search 'topic'
+python3 tools/research.py --date yesterday --ref "$PIN" --limit 8 --offset 8 timeline
+python3 tools/research.py --date yesterday --ref "$PIN" inspect "$POST_ID"
+python3 tools/research.py --date yesterday --ref "$PIN" episodes
 ```
 
-The reader uses the publisher checkout and accepts an alternative with
-`--checkout`. Use `--sample --date 2026-12-06` with the source checkout
-to read the separate live trial. Search uses metadata by default. Search with
-`--text` and inspect with `--revision` also use the local DA09 producer and
-confirm its hashes against the selected Git snapshot. An inspect result
-contains its exact source reference, body length and next offset.
-Select a context revision in the same way as the focal revision.
+Compare compact records with `git diff OLD_COMMIT NEW_COMMIT -- posts/DATE.jsonl`.
+For DA09 revision inspection and `changes`, pass the original `--ref`.
+See [an example](first-production-reading.md) for an earlier pinned snapshot.
+To read the trial on 2026-12-06, combine `--sample` with a commit that has the
+trial files.
 
 Program links carry their triggering activity and revision. Examine the
 linked source for duration, creator, schedule and whether it is an entire

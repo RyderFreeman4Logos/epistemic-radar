@@ -17,35 +17,24 @@ cd -- "$checkout"
 test "$(git remote get-url origin)" = "https://github.com/$repo.git"
 test "$(git branch --show-current)" = main
 git pull --rebase --autostash
-sync_failed=0
-if python3 "$root/tools/sync_corpus.py" --bot "$HOME/.local/bin/telegram-archive-bot" \
-    --config "$cfg/config.toml" --watch-keys "$cfg/radar-watch-keys.txt" --output "$checkout"; then
-  git add -- catalog.json
-  if [ -d corpus ]; then
-    git add -- corpus
-  fi
-else
-  printf '%s\n' "DA09 refresh failed; retaining the last successfully published catalog" >&2
-  sync_failed=1
-fi
 replay_dir=$(mktemp -d "$(dirname -- "$checkout")/replay.XXXXXXXX")
 trap 'rm -rf -- "$replay_dir"' EXIT
-if (cd -- "$root" && timeout 120s python3 -m tools.replay_timeline \
-    --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
-    --watch-keys "$cfg/radar-watch-keys.txt" --output "$replay_dir"); then
-  mkdir -p -- range-observations
-  cp -- "$replay_dir/"* range-observations/
-  git add -- range-observations
-else
-  printf '%s\n' "Timeline observation refresh failed; retaining the last successful index" >&2
-  sync_failed=1
+cat -- "$cfg/radar-watch-keys.txt" > "$replay_dir/keys"
+if [ -f "$cfg/radar-extra-watch-keys.txt" ]; then
+  cat -- "$cfg/radar-extra-watch-keys.txt" >> "$replay_dir/keys"
 fi
+(cd -- "$root" && timeout 240s python3 -m tools.replay_timeline --compact \
+    --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
+    --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
+mkdir -p -- posts
+cp -- "$replay_dir/posts/"* posts/
+git add -- posts
+git rm -qr --ignore-unmatch -- catalog.json corpus range-observations samples
 if ! git diff --cached --quiet; then
   git diff --cached --check
-  git commit -m "Sync scoped DA09 links and coverage"
+  git commit -m "Publish searchable timeline archive"
 fi
 if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
   git push origin HEAD:refs/heads/main
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
-exit "$sync_failed"

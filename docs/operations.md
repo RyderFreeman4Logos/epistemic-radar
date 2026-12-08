@@ -1,9 +1,9 @@
 # Operations
 
 The canonical writer is the existing `telegram-archive-bot.service` user unit.
-Its SQLite database and CAS move and restore together. The Radar publisher reads scoped window status and the daily manifest IDs in
-one read-only SQLite transaction. It uses the installed bot's `reader-export`
-command to verify and publish archive evidence. It writes to a separate private Git checkout.
+Its SQLite database and CAS move and restore together. The publisher reads
+successful timeline pages in a read-only SQLite transaction, verifies the
+retained responses, and writes searchable post records to a private Git checkout.
 
 ## Collection
 
@@ -60,31 +60,19 @@ latest queue counts with
 
 ## GitHub updates
 
-Radar caps each DA09 read at 200 million bytes. When the producer uses its
-default reader limit, Radar sets that cap in a private temporary copy of the
-configuration for the export command. An explicit producer limit still applies.
+`tools/publish-corpus.sh` verifies that the destination is private and publishes
+one file per date under `posts/`, plus a small catalog and undated reposts.
+The publisher checkout is `~/.local/state/epistemic-radar/publish`. Raw responses,
+retry state and DA09 working snapshots stay with the producer.
 
-`tools/publish-corpus.sh` checks that the destination is private and uses a
-separate checkout in `~/.local/state/epistemic-radar/publish`. It reads the
-selected watch keys from the mode-0600 file
-`~/.config/telegram-archive-bot/radar-watch-keys.txt`. Review changes to that
-file before broadening remote scope. A live systemd publisher can be checked
-with `systemctl --user status epistemic-radar-corpus.timer` and
+The publish scope combines `radar-watch-keys.txt` with the optional
+`radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. The
+backfill retry service uses the original watch list for the fixed ten-day scope.
+Both files use mode 0600. Check the current unit with
+`systemctl --user status epistemic-radar-corpus.timer` and
 `journalctl --user -u epistemic-radar-corpus.service`.
 
-The producer's F16 semantic projector emits all eligible archive events for
-its bound database, including data outside this archive's scope. Radar uses
-only DA09 closures for the approved window and writes outside `archive-v1/`.
-See [F16 projection](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/git-projection.md)
-and [DA09 handoffs](https://github.com/RyderFreeman4Logos/telegram-archive-bot/blob/main/docs/reader-handoffs.md).
-Report failed exports as gaps and keep the last readable head where possible.
-
-Catalogs record the installed executable's version, SHA-256 and last catalog
-change. A no-change run leaves the Git catalog intact. The recovery audit tied
-binary SHA-256
-`013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119`
-to producer source commit `a171678088ebc3a46bb1e0d08a35bef854167f28`.
-Its DA09 publication key, record ID and portable root-body SHA-256
-are distinct fields. Keep all three when citing one snapshot.
-Production manifests also record the SHA-256 of the original portable export
-bytes. This records the local input without retaining a second copy of it.
+Exports are prepared in a temporary directory. If the export fails, the
+publisher keeps the previously committed files. Earlier DA09 reports remain
+readable at their pinned Git commits. Historical DA09 data remains in Git
+history after the switch to `posts/`.

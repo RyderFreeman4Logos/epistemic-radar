@@ -6,6 +6,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 import tomllib
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -13,9 +14,26 @@ from tools.sync_corpus import (
     CONTRACT, MAX_EXPORT, TIMEZONE, catalog_inputs, digest, program_links, read_cli, read_producer,
     reader_export, selected_snapshot,
 )
+from tools.research import timeline_slice
 
 
 class CorpusTest(unittest.TestCase):
+    def test_compact_search_reads_published_unicode_context_without_local_producer(self):
+        day = "2026-12-08"
+        post = {"post_id": "123", "text": "正文", "quote": {"text": "引用上下文"}}
+        data = (json.dumps(post, ensure_ascii=False) + "\n").encode()
+        catalog = {"schema": "radar-posts-v1", "timezone": TIMEZONE, "coverage": "partial",
+                   "accounts_with_verified_pages": 1, "target_accounts": 1,
+                   "days": [{"date": day, "path": f"{day}.jsonl", "rows": 1, "sha256": digest(data)}]}
+        args = SimpleNamespace(checkout=Path("unused"), command="search", query="引用上下文", offset=0, limit=1)
+        with patch("tools.research.read_file", return_value=data) as read:
+            result = timeline_slice(args, "a" * 40, day, catalog)
+            self.assertEqual(result["items"], [post])
+            read.assert_called_once_with(args.checkout, "a" * 40, f"posts/{day}.jsonl", raw=True)
+        with patch("tools.research.read_file", return_value=data + b"\n"):
+            with self.assertRaisesRegex(ValueError, "hash mismatch"):
+                timeline_slice(args, "a" * 40, day, catalog)
+
     def fixture(self):
         window = "a" * 64
         other = "b" * 64
