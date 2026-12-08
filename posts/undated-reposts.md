@@ -129156,6 +129156,17 @@
 
 **Media** · <https://pbs.twimg.com/media/HXHe52JXkAAf6wR.jpg>
 
+## [@boazbaraktcs · 2026-11-15T04:27:34+00:00](<https://x.com/i/status/2121822391965827152>)
+
+<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2121822391965827152","post_url":"https://x.com/i/status/2121822391965827152","posted_at":"2026-11-15T04:27:34+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> @hilbertspaess has had tons of impact by quitting and speaking his mind without leaking any confidential information. Few people that were not convinced already will change their mind if they knew the units of the y axis.&#32;
+>
+> But any step that can contribute to loss of internal trust in people that work on safety  could have extremely negative consequences.
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@neurometax · 2026-11-15T05:51:35+00:00](<https://x.com/i/status/2121843537339900140>)
 
 <!-- radar-post {"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"repost","media":[{"duration":213,"format":"video/mp4","height":941,"id":"2121843237451374592","thumbnail_url":"https://pbs.twimg.com/media/HXJNXZ8aQAAZg0x.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121843237451374592/vid/avc1/1920x1080/UrYrOLVa_HHsC7YY.mp4","width":1672},{"height":810,"id":"2121843447569207296","type":"photo","url":"https://pbs.twimg.com/media/HXJNX6FaUAAsGUd.jpg","width":1920},{"height":810,"id":"2121843451084042240","type":"photo","url":"https://pbs.twimg.com/media/HXJNYHLacAAgTcL.jpg","width":1920},{"duration":30,"format":"video/mp4","height":1080,"id":"2121843455748182017","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121843455748182017/img/zB1X3J03g-GEx9uQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121843455748182017/vid/avc1/1920x1080/_B8pvJ048dWeSdL_.mp4","width":1920}],"post_id":"2121843537339900140","post_url":"https://x.com/i/status/2121843537339900140","posted_at":"2026-11-15T05:51:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"original","media":[{"duration":71.458,"format":"video/mp4","height":941,"id":"2121774255415373824","thumbnail_url":"https://pbs.twimg.com/media/HXIOiIXa4AAuvh3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121774255415373824/vid/avc1/1920x1080/WlDjXN3YtK1P3-eo.mp4","width":1672}],"post_id":"2121774363594850341","post_url":"https://x.com/i/status/2121774363594850341","posted_at":"2026-11-15T01:16:43+00:00"},"quotes":"https://x.com/i/status/2121774363594850341","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -130388,7 +130399,7 @@
 
 ## [@eccentric1ty · 2026-11-16T00:57:16+00:00](<https://x.com/i/status/2122131857693405391>)
 
-<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2122131857693405391","post_url":"https://x.com/i/status/2122131857693405391","posted_at":"2026-11-16T00:57:16+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2122131857693405391","post_url":"https://x.com/i/status/2122131857693405391","posted_at":"2026-11-16T00:57:16+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > I think it's pretty likely that in 6 months there will be rogue AIs running around on the internet, appropriating whatever compute they can hack into or pay for (with stolen money or by renting out their own labor to assist with illegal activities) in order to run more copies.
@@ -130405,7 +130416,7 @@
 >
 > I want frontier labs to focus on this threat when designing control measures, treat frontier AIs as untrusted when using them to do engineering work on inference and oversight systems, and commit to disclosing incidents of rogue internal deployments. More importantly (but perhaps less tractably), we urgently need to reduce race pressure to prevent AI companies from recklessly automating all of their infrastructure, and/or making dangerous calls in the event they discover RIDs they can't afford to robustly root out without sacrificing competitiveness.
 
-**Reposted by** @willdepue · repost time unknown
+**Reposted by** @tszzl, @willdepue · repost time unknown
 
 ## [@_NathanCalvin · 2026-11-16T01:16:09+00:00](<https://x.com/i/status/2122136606962573551>)
 
@@ -176216,6 +176227,15 @@
 
 **Reposted by** @evilcos · repost time unknown
 
+## [@BlackRainLabs · 2026-12-08T06:18:04+00:00](<https://x.com/i/status/2130185121798013297>)
+
+<!-- radar-post {"author":{"handle":"BlackRainLabs","id":"2026403360723841026","name":"Black Rain Labs"},"kind":"repost","post_id":"2130185121798013297","post_url":"https://x.com/i/status/2130185121798013297","posted_at":"2026-12-08T06:18:04+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> That github is cringe. Let alone.. who uses a github for a smear campaign?! You piss off a bunch of 15 year olds? 😂 Hell.. even most of todays 15 year olds would think thats cringe. Once you got in the mix with these people less of your post come up on my feed. Keep dropping that fire tech/AI shit and let those clowns run themselves into the ground.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@tsvibt · 2026-12-08T06:41:55+00:00](<https://x.com/i/status/2130191125382418683>)
 
 <!-- radar-post {"author":{"handle":"tsvibt","id":"1598843369911767040","name":"tsvibt"},"kind":"repost","links":["https://t.co/f3KHVwPIw5"],"media":[{"duration":28.528,"format":"video/mp4","height":1080,"id":"2130190745927827456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130190745927827456/img/WhfGg5kiq8QOI-w6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130190745927827456/vid/avc1/1280x720/EZ7MUStZDsJvxZ7_.mp4","width":1920}],"post_id":"2130191125382418683","post_url":"https://x.com/i/status/2130191125382418683","posted_at":"2026-12-08T06:41:55+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -176495,6 +176515,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg>
 
+## [@gabu3d_pl · 2026-12-08T15:35:33+00:00](<https://x.com/i/status/2130325416095470032>)
+
+<!-- radar-post {"author":{"handle":"gabu3d_pl","id":"2248718098","name":"Gabu"},"kind":"repost","links":["https://t.co/Xq1a4cNhLy"],"media":[{"height":321,"id":"2130325256162197504","type":"photo","url":"https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg","width":922}],"post_id":"2130325416095470032","post_url":"https://x.com/i/status/2130325416095470032","posted_at":"2026-12-08T15:35:33+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy This + dox = 🚔🚔🚔 https://t.co/Xq1a4cNhLy
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/Xq1a4cNhLy>
+
+**Media** · <https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg>
+
 ## [@monday_chen · 2026-12-08T16:08:02+00:00](<https://x.com/i/status/2130333593134039160>)
 
 <!-- radar-post {"author":{"handle":"monday_chen","id":"55776299","name":"monday | 和你走到 Sunday"},"kind":"repost","link_card":{"title":"GitHub - mondaychen/tidybot: CLI that helps an AI agent sort, rename, and find files in a messy...","url":"https://github.com/mondaychen/tidybot"},"links":["https://github.com/mondaychen/tidybot","https://t.co/kmeQYfmOsr"],"post_id":"2130333593134039160","post_url":"https://x.com/i/status/2130333593134039160","posted_at":"2026-12-08T16:08:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129991330462122316","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -176515,6 +176548,35 @@
 > CLI that helps an AI agent sort, rename, and find files in a messy directory, with a reviewable plan and full undo - mondaychen/tidybot
 
 **Links** · <https://github.com/mondaychen/tidybot> · <https://t.co/kmeQYfmOsr>
+
+## [@tmaiaroto · 2026-12-08T16:37:59+00:00](<https://x.com/i/status/2130341127446462654>)
+
+<!-- radar-post {"author":{"handle":"tmaiaroto","id":"56448819","name":"Tom"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/EuheFImTPy"],"post_id":"2130341127446462654","post_url":"https://x.com/i/status/2130341127446462654","posted_at":"2026-12-08T16:37:59+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Ok, @Blackwellboy - my DeepSWE 1.1 bench finished overnight (11h 41min running time, concurrency of 4). It came out 56.3% on high thinking. This compares to the baseline of 61.8% on xhigh and Cyber Frost FP8 on high thinking of 62.5%.
+>
+> Of note: none of these measures are apples to apples. I should have used xhigh thinking for starters. Second, they are all different levels of quantization.
+>
+> That's ok for me personally because I wanted to see the trade offs here. Qwen4 35B Blackwell Edition is significantly faster on a single DGX Spark.
+>
+> Cyber Frost FP8: 55-65 tok/s
+> Blackwell Edition: 145-175 tok/s
+>
+> So the trade off (potential trade off, this is just one benchmark suite that has a 3-5% margin of error and several other flaws) is speed vs  intelligence. Though again, for "high" thinking level and nearly triple the speed, the coding benchmark score here is fantastic!
+>
+> I'll need to simply use it in real-world projects to get an actual sense for it. I only use DeepSWE 1.1 because it's what Qwen (and many others) has published stats for and it allows me to roughly compare things relatively speaking. Difficult decision here! I'm probably leaning towards the speed, but only if the coding works out in real-world usage.
+>
+> https://t.co/EuheFImTPy
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...**
+
+<!-- radar-text link_card.description -->
+> Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2) - private preview - Blackwellboy/qwen4-be-spark
+
+**Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/EuheFImTPy>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
