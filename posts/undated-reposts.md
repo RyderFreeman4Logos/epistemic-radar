@@ -171058,6 +171058,51 @@
 
 **Media** · <https://pbs.twimg.com/media/HYw46ChW0AAS-Nj.jpg>
 
+## [@ViC305 · 2026-12-05T11:00:00+00:00](<https://x.com/i/status/2129168909995507954>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1124,"id":"2129113641719103488","type":"photo","url":"https://pbs.twimg.com/media/HYwhk50bAAABZ3E.jpg","width":2048}],"post_id":"2129168909995507954","post_url":"https://x.com/i/status/2129168909995507954","posted_at":"2026-12-05T11:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 🚀 Qwen4-35B-A3B | SAGE-EXL3 OUTPERFORMS EXLR8, TENSORFOLD TFQ &amp; UNSLOTH GGUF.
+> After 28 hours of quantization and optimization, with over $200 spent on compute, I’m pleased to announce two of the highest-fidelity quantizations of Qwen4-35B-A3B available on Hugging Face.
+>
+> I took the liberty of extending the comparison chart from my friends at KindlingAI to include my latest SAGE-EXL3 results.
+>
+> 🟢 SAGE-EXL3 4.65 bpw
+> • KL: 0.0290
+> • Top-1: 93.70%
+> • GPU footprint: 21.81 GiB
+>
+> 🟢 SAGE-EXL3 3.27 bpw
+> • KL: 0.0581
+> • Top-1: 91.06%
+> • GPU footprint: 16.16 GiB
+>
+> Both report higher fidelity than every competing quantization featured in the comparison.
+>
+> Even more impressive, the 4.65 bpw reports:
+>
+> • 52.6% lower KL than flagship EXLR8
+> • 54.8% lower KL than flagship TensorFold TFQ
+> • 61.5% lower KL than Unsloth Q4_K_XL
+> • 45.9% lower KL than official FP8
+>
+> Even my compact 3.27 bpw quant reports lower KL than all three competing flagship quants.
+>
+> This is precisely what I’ve been working toward with SAGE: pushing the boundaries of how much model intelligence we can preserve on consumer hardware.
+>
+> Less VRAM. Higher fidelity. Fewer compromises.
+>
+> These were quantized using a new stealth engine that @mr_r0b0t and I have been working on tirelessly in the last 2 months together that should be released in the coming weeks as the fastest inference engine available for Grace-Blackwell and all RTX GPUs.&#32;
+>
+> Both quants and the inference recipe using exllamav3 are now publicly available.
+>
+> @QwenDevs @Alibaba_Qwen @QwenAIFans @NVIDIAAI
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HYwhk50bAAABZ3E.jpg>
+
 ## [@atomtanstudio · 2026-12-05T11:16:51+00:00](<https://x.com/i/status/2129173148457410730>)
 
 <!-- radar-post {"author":{"handle":"atomtanstudio","id":"2005169758245892096","name":"Rich · Atom Tan Studio"},"kind":"repost","post_id":"2129173148457410730","post_url":"https://x.com/i/status/2129173148457410730","posted_at":"2026-12-05T11:16:51+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -172031,7 +172076,7 @@
 
 ## [@ViC305 · 2026-12-05T23:13:55+00:00](<https://x.com/i/status/2129353602909294838>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":42.12,"format":"video/mp4","height":1288,"id":"2129353543664721921","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129353543664721921/img/PBbGqEBE0rC5mdR6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129353543664721921/vid/avc1/1626x1288/ZaNo5_10-AOoi5k5.mp4","width":1626},{"height":1280,"id":"2129353543622754304","type":"photo","url":"https://pbs.twimg.com/media/HYz7xCDagAA4kWn.jpg","width":2048}],"post_id":"2129353602909294838","post_url":"https://x.com/i/status/2129353602909294838","posted_at":"2026-12-05T23:13:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"original","media":[{"height":1124,"id":"2129113641719103488","type":"photo","url":"https://pbs.twimg.com/media/HYwhk50bAAABZ3E.jpg","width":2048}],"post_id":"2129168909995507954","post_url":"https://x.com/i/status/2129168909995507954","posted_at":"2026-12-05T11:00:00+00:00"},"quotes":"https://x.com/i/status/2129168909995507954","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":42.12,"format":"video/mp4","height":1288,"id":"2129353543664721921","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129353543664721921/img/PBbGqEBE0rC5mdR6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129353543664721921/vid/avc1/1626x1288/ZaNo5_10-AOoi5k5.mp4","width":1626},{"height":1280,"id":"2129353543622754304","type":"photo","url":"https://pbs.twimg.com/media/HYz7xCDagAA4kWn.jpg","width":2048}],"post_id":"2129353602909294838","post_url":"https://x.com/i/status/2129353602909294838","posted_at":"2026-12-05T23:13:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129168909995507954","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > 🚨 516 tok/s on a single 4090. My Qwen4-35B-A3B 3.27bpw SAGE-EXL3 quant just built a full 1,683-line web app from scratch in 33 seconds!! 🚀
@@ -172062,47 +172107,6 @@
 **Reposted by** @mr_r0b0t · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2129353543664721921/vid/avc1/1626x1288/ZaNo5_10-AOoi5k5.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2129353543664721921/img/PBbGqEBE0rC5mdR6.jpg> · <https://pbs.twimg.com/media/HYz7xCDagAA4kWn.jpg>
-
-**Quoted post** · @ViC305
-
-<!-- radar-text quote_post.text -->
-> 🚀 Qwen4-35B-A3B | SAGE-EXL3 OUTPERFORMS EXLR8, TENSORFOLD TFQ &amp; UNSLOTH GGUF.
-> After 28 hours of quantization and optimization, with over $200 spent on compute, I’m pleased to announce two of the highest-fidelity quantizations of Qwen4-35B-A3B available on Hugging Face.
->
-> I took the liberty of extending the comparison chart from my friends at KindlingAI to include my latest SAGE-EXL3 results.
->
-> 🟢 SAGE-EXL3 4.65 bpw
-> • KL: 0.0290
-> • Top-1: 93.70%
-> • GPU footprint: 21.81 GiB
->
-> 🟢 SAGE-EXL3 3.27 bpw
-> • KL: 0.0581
-> • Top-1: 91.06%
-> • GPU footprint: 16.16 GiB
->
-> Both report higher fidelity than every competing quantization featured in the comparison.
->
-> Even more impressive, the 4.65 bpw reports:
->
-> • 52.6% lower KL than flagship EXLR8
-> • 54.8% lower KL than flagship TensorFold TFQ
-> • 61.5% lower KL than Unsloth Q4_K_XL
-> • 45.9% lower KL than official FP8
->
-> Even my compact 3.27 bpw quant reports lower KL than all three competing flagship quants.
->
-> This is precisely what I’ve been working toward with SAGE: pushing the boundaries of how much model intelligence we can preserve on consumer hardware.
->
-> Less VRAM. Higher fidelity. Fewer compromises.
->
-> These were quantized using a new stealth engine that @mr_r0b0t and I have been working on tirelessly in the last 2 months together that should be released in the coming weeks as the fastest inference engine available for Grace-Blackwell and all RTX GPUs.&#32;
->
-> Both quants and the inference recipe using exllamav3 are now publicly available.
->
-> @QwenDevs @Alibaba_Qwen @QwenAIFans @NVIDIAAI
-
-**Media** · <https://pbs.twimg.com/media/HYwhk50bAAABZ3E.jpg>
 
 ## [@eric_ho · 2026-12-05T23:20:01+00:00](<https://x.com/i/status/2129355141426069572>)
 
@@ -174512,6 +174516,35 @@
 **Links** · <https://t.co/lvytzfEBUD>
 
 **Media** · <https://video.twimg.com/amplify_video/2118891613523202048/vid/avc1/1920x1080/kVpaoTtIPg1KE8N4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2118891613523202048/img/NAWhJU29kxSDGMr-.jpg>
+
+## [@VesperaResearch · 2026-12-07T04:35:07+00:00](<https://x.com/i/status/2129796823904624761>)
+
+<!-- radar-post {"author":{"handle":"VesperaResearch","id":"2056204196504825856","name":"Vespera"},"kind":"repost","media":[{"height":841,"id":"2129796804069793792","type":"photo","url":"https://pbs.twimg.com/media/HY6O6L5XoAA0uNT.jpg","width":1320},{"duration":18.708,"format":"video/mp4","height":1024,"id":"2129796804124278785","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129796804124278785/img/bEGOImW1APRR_IuM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129796804124278785/vid/avc1/1280x1024/DlZg0emHmVx0qtFu.mp4","width":1280}],"post_id":"2129796823904624761","post_url":"https://x.com/i/status/2129796823904624761","posted_at":"2026-12-07T04:35:07+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> What if….you pull the last cable in a 100,000 site chain? and one site loses contact with 99,999 others?…. Pull the cable in the middle and 2.5 billion pairs lose contact.
+>
+> I wanted to see if a local 35B model could write the code that tells a network team which cable it’s looking at.
+>
+> Try it with six sites on paper. Draw six dots in a line. Cross out the middle link. Each of the three dots on the left loses its route to three on the right. That’s 3 × 3 = 9 pairs. Scale it to 50,000 sites on either side and the 2.5 billion starts to make sense.
+>
+> I gave @Blackfrost_AI’s Cyber-Frost 35B FP8 a job on my ASUS Ascent GX10. Given a map of sites and two-way links, write Python to score the damage from losing each cable. I recorded the Qwen4-based model writing its answer live on one NVIDIA GB10.
+>
+> I liked one small decision in its code. It tracks each physical cable separately. If two offices have two cables between them, losing one leaves the other. A tool that merges those cables on the map could tell you the branch is offline while everyone there is still working.
+>
+> Then I ran the unedited Python on my workstation. An independent checker took out each link and counted the lost pairs. The code matched it on 1,288/1,288 networks, including all 1,024 ways to wire five labeled sites with at most one link per pair. On the big chain, it got all 99,999 link impacts right.
+>
+> Watch the counter while the Python scrolls. It counts tokens, the little pieces of text the model produces. The two-second readings ranged from 132 to 227 tok/s during the code. Across all 14,577 output tokens, including thinking, the full run averaged 104.07 tok/s. One stream on TensorFold 1.3.8, with Frost’s DFlash2 drafting tokens for the 35B to verify.
+>
+> Credit to @Blackfrost_AI for the model and drafter, and @ViC305 and @mr_r0b0t for the evaluation ideas.
+>
+> You get one extra cable. Where would you put it so all 100,000 sites can still reach each other after any single link breaks?
+>
+> minus40ju / @vesperaresearch
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HY6O6L5XoAA0uNT.jpg> · <https://video.twimg.com/amplify_video/2129796804124278785/vid/avc1/1280x1024/DlZg0emHmVx0qtFu.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2129796804124278785/img/bEGOImW1APRR_IuM.jpg>
 
 ## [@adamghaida · 2026-12-07T04:48:09+00:00](<https://x.com/i/status/2129800107147034833>)
 
@@ -176969,6 +177002,17 @@
 
 **Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
+## [@Blackfrost_AI · 2026-12-08T00:29:45+00:00](<https://x.com/i/status/2130097463013130329>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","post_id":"2130097463013130329","post_url":"https://x.com/i/status/2130097463013130329","posted_at":"2026-12-08T00:29:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129819140911513806","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> That magic.  Im porting the collection over right now
+
+**Quote** · <https://x.com/i/status/2129819140911513806>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
 ## [@NeelNanda5 · 2026-12-08T00:37:33+00:00](<https://x.com/i/status/2130099425804792035>)
 
 <!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2130099425804792035","post_url":"https://x.com/i/status/2130099425804792035","posted_at":"2026-12-08T00:37:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -177658,6 +177702,67 @@
 
 **Links** · <https://t.co/5Gq48pwk9B> · <https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&amp;s=46>
 
+## [@ViC305 · 2026-12-08T14:00:02+00:00](<https://x.com/i/status/2130301380065960030>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1146,"id":"2130237533674188800","type":"photo","url":"https://pbs.twimg.com/media/HZAfwBnasAAOYSp.jpg","width":2048},{"height":889,"id":"2130218537713352704","type":"photo","url":"https://pbs.twimg.com/media/HZAOeUJbQAAuX57.png","width":755}],"post_id":"2130301380065960030","post_url":"https://x.com/i/status/2130301380065960030","posted_at":"2026-12-08T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Up to 503 tok/s on a SINGLE RTX 4090 (24GB), with native MTP now delivering 90.3% of DFlash2's average speed without an external draft model!!
+>
+> I did a speed analysis on the new MTP improvements to Qwen4-35B-A3B so you didn't have to. I also put it head-to-head against DFlash2.&#32;
+>
+> AVERAGE DECODE SPEED
+>
+> • No Speculation: 187.6 tok/s
+> • OLD MTP: 282.9 tok/s (1.51×)
+> • NEW MTP: 340.6 tok/s (1.82×)
+> • DFlash2: 377.1 tok/s (2.01×)
+>
+> NEW MTP vs DFLASH2
+> Coding:
+> • MTP: 346.6 tok/s
+> • DFlash2: 502.8 tok/s
+> Math &amp; Reasoning:
+> • MTP: 427.6 tok/s
+> • DFlash2: 439.3 tok/s
+>
+> Technical Prose:
+> • MTP: 279.0 tok/s
+> • DFlash2: 271.0 tok/s
+>
+> All tested using my SAGE 3.27bpw quant, my stealth engine and a 16K context window.
+>
+> Here's where it gets interesting.
+>
+> @Alibaba_Qwen's updated MTP heads actually scored slightly LOWER on offline single-step prediction accuracy, yet delivered up to 34% faster decoding in my dedicated old vs. new MTP benchmark.
+>
+> → ~66% more accepted draft tokens per verification step.
+> → Stronger multi-step draft stability.
+> → 464 MiB less peak VRAM than DFlash2.
+> → No external draft model required.
+> → 100% character-for-character identical greedy outputs across all tested configurations and prompts.
+>
+> I surgically replaced the MTP weights and verified that all 59,835 non-MTP tensors in the rewritten shard remained bit-for-bit identical.
+> Which one should you use?
+>
+> • Coding: DFlash2 is the clear winner.
+> • Math &amp; Reasoning: Native MTP is nearly as fast.
+> • Technical Prose: Native MTP takes the lead.
+> • Memory Efficiency &amp; Simplicity: Native MTP.
+>
+> Higher single-step prediction accuracy doesn't necessarily translate to better speculative decoding performance.
+> My updated quant is already LIVE on Hugging Face:
+>
+> vcruz305/Qwen4-35B-A3B-SAGE-REXL3-3.27bpw
+>
+> My 3.89, 4.65 and 5.64bpw quants will be receiving the same MTP improvements shortly, with Cyber-Frost-35B next in line for testing.
+>
+> Link in the replies 👇🏼
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZAfwBnasAAOYSp.jpg> · <https://pbs.twimg.com/media/HZAOeUJbQAAuX57.png>
+
 ## [@mustafasuleyman · 2026-12-08T14:02:59+00:00](<https://x.com/i/status/2130302120595181945>)
 
 <!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130293578072993792","modified_at":"1970-01-01T00:00:00.000Z","title":"Governments must now define the safe frontier of AI development"},"author":{"handle":"mustafasuleyman","id":"2314443930","name":"Mustafa Suleyman"},"kind":"repost","links":["https://t.co/Ma8J7BR16t","https://x.com/i/article/2130293578072993792"],"post_id":"2130302120595181945","post_url":"https://x.com/i/status/2130302120595181945","posted_at":"2026-12-08T14:02:59+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -177699,6 +177804,45 @@
 **Links** · <https://t.co/dLiEyvCPrH>
 
 **Media** · <https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg> · <https://pbs.twimg.com/media/HZBdm2jWYAA8X-3.png>
+
+## [@BradSmi · 2026-12-08T14:18:48+00:00](<https://x.com/i/status/2130306102617309485>)
+
+<!-- radar-post {"author":{"handle":"BradSmi","id":"14505546","name":"Brad Smith"},"kind":"repost","media":[{"height":2250,"id":"2130306066944770048","type":"photo","url":"https://pbs.twimg.com/media/HZBeFL8aQAAVv8o.png","width":4000}],"post_id":"2130306102617309485","post_url":"https://x.com/i/status/2130306102617309485","posted_at":"2026-12-08T14:18:48+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> The race to make AI more powerful is moving at full speed, but our ability to keep it safe isn't keeping pace. As bad actors find new ways to misuse AI and increasingly capable systems test the limits of human control, society is struggling to keep up. We must do better.
+>
+> Today, @Microsoft is proposing five steps for a bolder approach to AI safety, including stronger laws, government testing, and greater accountability across the technology industry. We cannot afford to wait for something to go terribly wrong before we act.
+>
+> AI safety can't wait.
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZBeFL8aQAAVv8o.png>
+
+## [@satyanadella · 2026-12-08T14:29:53+00:00](<https://x.com/i/status/2130308889682063790>)
+
+<!-- radar-post {"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","link_card":{"title":"AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog","url":"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},"links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/DPCB1dTIDT"],"post_id":"2130308889682063790","post_url":"https://x.com/i/status/2130308889682063790","posted_at":"2026-12-08T14:29:53+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it:
+>
+> • Place legal limits on the development and use of the most dangerous AI capabilities
+> • Adopt safety regulation, including government evaluations, for advanced frontier models
+> • Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models
+> • Build societal resilience and effective response capabilities for AI incidents
+> • Strengthen international collaboration.&#32;
+>
+> Read more details from @BradSmi here: https://t.co/DPCB1dTIDT
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog**
+
+<!-- radar-text link_card.description -->
+> AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities...
+
+**Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/DPCB1dTIDT>
 
 ## [@WaffoPancake · 2026-12-08T14:39:38+00:00](<https://x.com/i/status/2130311343282758143>)
 
@@ -177802,6 +177946,17 @@
 **Reposted by** @_NathanCalvin · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2130328405833093120/vid/avc1/1080x1920/zI-LL_Gs9nbnfCA4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130328405833093120/img/2UN1u11o_UX_rukH.jpg>
+
+## [@elonmusk · 2026-12-08T16:01:43+00:00](<https://x.com/i/status/2130332001689292905>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2130332001689292905","post_url":"https://x.com/i/status/2130332001689292905","posted_at":"2026-12-08T16:01:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety
+
+**Quote** · <https://x.com/i/status/2130317957096149020>
+
+**Reposted by** @EthanJPerez · repost time unknown
 
 ## [@monday_chen · 2026-12-08T16:08:02+00:00](<https://x.com/i/status/2130333593134039160>)
 
@@ -178046,6 +178201,44 @@
 > AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities...
 
 **Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/d2fc1BrTIi>
+
+## [@jdlichtman · 2026-12-08T19:30:38+00:00](<https://x.com/i/status/2130384579118924182>)
+
+<!-- radar-post {"author":{"handle":"jdlichtman","id":"1816541221848051712","name":"Jared Duker Lichtman"},"kind":"repost","post_id":"2130384579118924182","post_url":"https://x.com/i/status/2130384579118924182","posted_at":"2026-12-08T19:30:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130227886078689765","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+
+<!-- radar-text text -->
+> You may not like it, but this is what the singularity looks like
+
+**Quote** · <https://x.com/i/status/2130227886078689765>
+
+**Reposted by** @deredleritt3r · repost time unknown
+
+## [@Marcus_J_W · 2026-12-08T20:31:53+00:00](<https://x.com/i/status/2130399992393458108>)
+
+<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":1100,"id":"2130386379142266880","type":"photo","url":"https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg","width":1276}],"post_id":"2130399992393458108","post_url":"https://x.com/i/status/2130399992393458108","posted_at":"2026-12-08T20:31:53+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:
+> - The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.
+> - After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.
+> - On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg>
+
+## [@MicahCarroll · 2026-12-08T21:05:29+00:00](<https://x.com/i/status/2130408447179112654>)
+
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","post_id":"2130408447179112654","post_url":"https://x.com/i/status/2130408447179112654","posted_at":"2026-12-08T21:05:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> In my opinion this is one of the most consequential misalignments we have observed so far
+>
+> All instances of update-aware reasoning we've found seem aligned, but the fact that models have this capability could enables models to develop more sophisticated misalignments in the future
+
+**Quote** · <https://x.com/i/status/2130399992393458108>
+
+**Reposted by** @EthanJPerez · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
