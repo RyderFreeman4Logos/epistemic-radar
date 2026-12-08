@@ -89,8 +89,9 @@
       "manifest_path": "corpus/2026-12-05/d3f408392076d245c015b75afe76fa310fc6e3f4121fcda9f9acb9d4dca7f2e2.91030a6714ff2d46/manifest.json",
       "open_day": false,
       "planner_states": {
-        "blocked": 19,
-        "partial": 117
+        "blocked": 20,
+        "collecting": 1,
+        "partial": 115
       },
       "producer_record_id": "b25404326e54a7ea24cca772c4f9ac88b1a986717c2723c8d32988f2730453d9",
       "producer_root_sha256": "3d6e41c6bdba92bed2328f4390c59d52493c5a2dcc864471c186fb73032552fa",
@@ -123,10 +124,10 @@
       "manifest_path": "corpus/2026-12-04/457d2dd61ceb0cd825eb93998cce8f1e6adf974e3c0be2c22fcec21b1ebc2ee3.a4202735527b550a/manifest.json",
       "open_day": false,
       "planner_states": {
-        "blocked": 20,
-        "collecting": 1,
+        "blocked": 22,
         "complete": 1,
-        "partial": 112,
+        "failed": 1,
+        "partial": 110,
         "planned": 2
       },
       "producer_record_id": "e16ac7473a9823f3370560302b60adc7f80f9671febadcffd188be2a8bc884d8",
@@ -159,8 +160,8 @@
       "open_day": false,
       "planner_states": {
         "blocked": 25,
-        "failed": 1,
-        "partial": 110
+        "partial": 110,
+        "planned": 1
       },
       "producer_record_id": "c42aeeb044ce85a8096fec209ee21d5be4b10cf5f49934aec37e73c9fe0c195c",
       "producer_root_sha256": "3faeeaafc45377a177f32013901e6fec626e74bc65720526567411b4d1bb23f7",
@@ -368,7 +369,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-08T03:20:45+00:00",
+  "last_catalog_change_at": "2026-12-08T03:36:15+00:00",
   "producer_runtime": {
     "binary_sha256": "013ed04c3022c61ac65358209a5988c2e4d4585ce9971c254624cec49b524119",
     "version": "telegram-archive-bot 0.1.0-rc.5"
