@@ -136813,10 +136813,12 @@
 
 ## [@uzpg_ · 2026-11-18T20:25:34+00:00](<https://x.com/i/status/2123150644299395112>)
 
-<!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","link_card":{"title":"Measuring alignment eval tells","url":"https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells"},"links":["https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells","https://t.co/kIrpfZVGWC"],"post_id":"2123150644299395112","post_url":"https://x.com/i/status/2123150644299395112","posted_at":"2026-11-18T20:25:34+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","link_card":{"title":"Measuring alignment eval tells","url":"https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells"},"links":["https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells","https://t.co/kIrpfZVGWC"],"post_id":"2123150644299395112","post_url":"https://x.com/i/status/2123150644299395112","posted_at":"2026-11-18T20:25:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123150642286104720","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Check out the full notes post here https://t.co/kIrpfZVGWC
+
+**Reply to** · <https://x.com/i/status/2123150642286104720>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -138462,7 +138464,7 @@
 
 ## [@So8res · 2026-11-19T14:16:00+00:00](<https://x.com/i/status/2123420025759388138>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2123415550554521600","modified_at":"1970-01-01T00:00:00.000Z","title":"Anthropic is not living up to its ideals"},"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","links":["https://t.co/JddeLiVPYR","https://x.com/i/article/2123415550554521600"],"post_id":"2123420025759388138","post_url":"https://x.com/i/status/2123420025759388138","posted_at":"2026-11-19T14:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-19T14:15:59.000Z","id":"2123415550554521600","modified_at":"2026-11-19T22:18:03.000Z","title":"Anthropic is not living up to its ideals"},"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","links":["https://t.co/JddeLiVPYR","https://x.com/i/article/2123415550554521600"],"post_id":"2123420025759388138","post_url":"https://x.com/i/status/2123420025759388138","posted_at":"2026-11-19T14:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Here's my "Anthropic comms is slimy; here's what it would look like if they were actually trying to do the right thing by their own lights" article in the twitter-native format, for those who prefer it. https://t.co/JddeLiVPYR
@@ -139286,10 +139288,12 @@
 
 ## [@StiberAdam · 2026-11-19T21:19:47+00:00](<https://x.com/i/status/2123526677146087897>)
 
-<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber"},"kind":"repost","post_id":"2123526677146087897","post_url":"https://x.com/i/status/2123526677146087897","posted_at":"2026-11-19T21:19:47+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber"},"kind":"repost","post_id":"2123526677146087897","post_url":"https://x.com/i/status/2123526677146087897","posted_at":"2026-11-19T21:19:47+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123420025759388138","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @So8res Huh ok yeah this gets me pretty well off of the fence of “but is it possible they’re just over a barrel and doing their best with it all?” into the “nope, they’re power-drunk as fuck, at least at the leadership level” woods
+
+**Reply to** · <https://x.com/i/status/2123420025759388138>
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
 
@@ -140687,10 +140691,12 @@
 
 ## [@verglasz · 2026-11-20T15:49:54+00:00](<https://x.com/i/status/2123806046749921383>)
 
-<!-- radar-post {"author":{"handle":"verglasz","id":"202680760","name":"Valerio Lomanto"},"kind":"repost","post_id":"2123806046749921383","post_url":"https://x.com/i/status/2123806046749921383","posted_at":"2026-11-20T15:49:54+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"verglasz","id":"202680760","name":"Valerio Lomanto"},"kind":"repost","post_id":"2123806046749921383","post_url":"https://x.com/i/status/2123806046749921383","posted_at":"2026-11-20T15:49:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123794243839746476","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @ZachWeiner The best possible time to freak out is quite a bit in the past. The next best possible time is now.
+
+**Reply to** · <https://x.com/i/status/2123794243839746476>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -141120,7 +141126,7 @@
 
 ## [@So8res · 2026-11-20T19:07:20+00:00](<https://x.com/i/status/2123855731141284160>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2123855731141284160","post_url":"https://x.com/i/status/2123855731141284160","posted_at":"2026-11-20T19:07:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"original","post_id":"1628901882440851456","post_url":"https://x.com/i/status/1628901882440851456","posted_at":"2023-02-23T23:37:26+00:00"},"quotes":"https://x.com/i/status/1628901882440851456","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2123855731141284160","post_url":"https://x.com/i/status/2123855731141284160","posted_at":"2026-11-20T19:07:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"reply","post_id":"1628901882440851456","post_url":"https://x.com/i/status/1628901882440851456","posted_at":"2023-02-23T23:37:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1628901144037666816"},"quotes":"https://x.com/i/status/1628901882440851456","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > in before people claim we thought this level of AI would have killed us already
@@ -141133,6 +141139,8 @@
 
 <!-- radar-text quote_post.text -->
 > @NathanB60857242 That one's really tough.  I'd bet you can do a machine-verifiable proof of the Riemann Hypothesis without it being true-AGI (so near 0 chance).  Guessing where the middle of the log-odds range lies, in other disciplines?  Seems really hard.
+
+**Reply to** · <https://x.com/i/status/1628901144037666816>
 
 ## [@Bayesian0_0 · 2026-11-20T19:14:37+00:00](<https://x.com/i/status/2123857565390156243>)
 
@@ -175698,7 +175706,7 @@
 
 ## [@JakeMendel99 · 2026-12-07T19:43:33+00:00](<https://x.com/i/status/2130025439028772906>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2130025439028772906","post_url":"https://x.com/i/status/2130025439028772906","posted_at":"2026-12-07T19:43:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130014712893251614","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2130025439028772906","post_url":"https://x.com/i/status/2130025439028772906","posted_at":"2026-12-07T19:43:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130014712893251614","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Most of the time, when politicians try and learn about what's going on inside the AI industry, they talk to people on the global affairs teams. GA people are much less close to AI progress than the researchers, and they don't have as radical views about AI's trajectory or as serious concerns about its risks as the AI researchers in their company. It's no surprise that politicians don't come away from those conversations without a good understanding of the danger and urgency of our situation.
@@ -175711,7 +175719,7 @@
 
 **Quote** · <https://x.com/i/status/2130014712893251614>
 
-**Reposted by** @allTheYud, @_NathanCalvin, @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud, @_NathanCalvin, @GarrisonLovely · repost time unknown
 
 ## [@goldman · 2026-12-07T19:53:38+00:00](<https://x.com/i/status/2130027977086034160>)
 
@@ -175837,7 +175845,7 @@
 
 ## [@CharlieBull0ck · 2026-12-07T20:24:56+00:00](<https://x.com/i/status/2130035854697726050>)
 
-<!-- radar-post {"author":{"handle":"CharlieBull0ck","id":"1861120766080884736","name":"Charlie Bullock"},"kind":"repost","post_id":"2130035854697726050","post_url":"https://x.com/i/status/2130035854697726050","posted_at":"2026-12-07T20:24:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129813875638100084","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"CharlieBull0ck","id":"1861120766080884736","name":"Charlie Bullock"},"kind":"repost","post_id":"2130035854697726050","post_url":"https://x.com/i/status/2130035854697726050","posted_at":"2026-12-07T20:24:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129813875638100084","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > I am not going to dunk on Dario here in a way that would get a lot of engagement, and am instead going to write a long, boring, truth-seeking essay responding to him in a detailed way. I'm taking this approach because I think that it is good and admirable for a CEO in Dario's position to engage in this kind of detailed, public, truth-seeking discussion of policy.&#32;
@@ -175866,7 +175874,7 @@
 
 **Quote** · <https://x.com/i/status/2129813875638100084>
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @DKokotajlo · repost time unknown
 
 ## [@ONagel33303 · 2026-12-07T20:25:35+00:00](<https://x.com/i/status/2130036016081973559>)
 
@@ -176082,6 +176090,21 @@
 **Links** · <https://arxiv.org/abs/2612.07908> · <https://t.co/fwgobYEOuw> · <https://t.co/l6HXDGpwE5>
 
 **Media** · <https://pbs.twimg.com/media/HY97Wu6aEAAraet.jpg> · <https://pbs.twimg.com/media/HY97XBrbsAAKvkS.jpg> · <https://pbs.twimg.com/media/HY97XRvbUAAXHSr.jpg> · <https://pbs.twimg.com/media/HY97XdEbUAAHIpI.jpg>
+
+## [@EpochAIResearch · 2026-12-07T21:53:33+00:00](<https://x.com/i/status/2130058155665334578>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","media":[{"height":1500,"id":"2130058152720928768","type":"photo","url":"https://pbs.twimg.com/media/HY98mrfbEAADM_3.png","width":1200}],"post_id":"2130058155665334578","post_url":"https://x.com/i/status/2130058155665334578","posted_at":"2026-12-07T21:53:33+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Earlier AI models barely improved with practice on our board game benchmark. Gemini 4 Carbon gains 80% as much as people do.
+>
+> After 8 practice games on EBR-bench, Carbon completes 7 more of 21 objectives. Gemini 4 Neon and Fable 5.2 gain about half as much.
+>
+> The difference is in their notes: earlier models filled them with minutiae, while these three keep useful notes and revise them.
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HY98mrfbEAADM_3.png>
 
 ## [@ScarlettCa78818 · 2026-12-07T21:57:42+00:00](<https://x.com/i/status/2130059197966618936>)
 
