@@ -1,14 +1,15 @@
 {
   "days": [
     {
-      "admitted_windows": 34,
+      "admitted_windows": 60,
       "date": "2026-12-08",
       "gap": "combined_manifest_pending",
       "open_day": true,
       "planner_states": {
-        "blocked": 5,
-        "open_current_day": 6,
-        "partial": 23
+        "blocked": 11,
+        "failed": 1,
+        "open_current_day": 2,
+        "partial": 46
       },
       "target_windows": 136
     },
@@ -346,7 +347,8 @@
       "manifest_path": "corpus/2026-11-28/5f8667bb3b56620d7115d13a74b5a7e9ebbdc9898c60fa706bc51d9d3948570f.cf12229457ba5778/manifest.json",
       "open_day": false,
       "planner_states": {
-        "blocked": 27,
+        "blocked": 26,
+        "failed": 1,
         "partial": 106,
         "planned": 3
       },
@@ -390,7 +392,7 @@
       "target_windows": 136
     }
   ],
-  "last_catalog_change_at": "2026-12-08T11:41:36+00:00",
+  "last_catalog_change_at": "2026-12-08T11:57:21+00:00",
   "producer_runtime": {
     "binary_sha256": "e57bb8de0ab85863874ba42ca8192e45e3ce6009a99114d2a812860784399f38",
     "version": "telegram-archive-bot 0.1.0-rc.5"
