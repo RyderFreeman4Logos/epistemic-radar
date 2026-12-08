@@ -37445,7 +37445,7 @@
 
 ## [@hecubian_devil · 2026-02-21T17:27:42+00:00](<https://x.com/i/status/2025261158421463187>)
 
-<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2025261158421463187","post_url":"https://x.com/i/status/2025261158421463187","posted_at":"2026-02-21T17:27:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AricToler","id":"2519044628","name":"Aric Toler"},"kind":"original","links":["https://t.co/eNUgUJi7lm","https://t.co/yPp22hl9Vr","https://www.wsj.com/us-news/law/openai-employees-raised-alarms-about-canada-shooting-suspect-months-ago-b585df62"],"media":[{"height":1112,"id":"2024976235974045696","type":"photo","url":"https://pbs.twimg.com/media/HBopKGfXMAA29nQ.jpg","width":1258}],"post_id":"2024976260749820067","post_url":"https://x.com/i/status/2024976260749820067","posted_at":"2026-02-20T22:35:37+00:00"},"quotes":"https://x.com/i/status/2024976260749820067","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2025261158421463187","post_url":"https://x.com/i/status/2025261158421463187","posted_at":"2026-02-21T17:27:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2024976260749820067","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Btw this is how the Sam Altman Panopticon gets legitimized. Once you have a thing that collects information on everyone, the totally natural response is “why didn’t you use this to prevent harm?”
@@ -37459,17 +37459,6 @@
 **Quote** · <https://x.com/i/status/2024976260749820067>
 
 **Reposted by** @nullchinchilla · repost time unknown
-
-**Quoted post** · @AricToler
-
-<!-- radar-text quote_post.text -->
-> This is absolutely nuts. The British Columbia school shooter's ChatGPT messages weren't just flagged by the automated system, but **a dozen OpenAI employees reviewed and debated them**
->
-> https://t.co/yPp22hl9Vr https://t.co/eNUgUJi7lm
-
-**Links** · <https://t.co/eNUgUJi7lm> · <https://t.co/yPp22hl9Vr> · <https://www.wsj.com/us-news/law/openai-employees-raised-alarms-about-canada-shooting-suspect-months-ago-b585df62>
-
-**Media** · <https://pbs.twimg.com/media/HBopKGfXMAA29nQ.jpg>
 
 ## [@ajeya_cotra · 2026-02-21T19:21:59+00:00](<https://x.com/i/status/2025289917442687179>)
 
@@ -176865,6 +176854,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2057071433713594368/vid/avc1/1808x1080/sU3mcf_i4FVVYba4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2057071433713594368/img/1U2Bl3dCjfVnJNFh.jpg>
 
+## [@AdrienLE · 2026-12-08T05:49:28+00:00](<https://x.com/i/status/2130177923676287306>)
+
+<!-- radar-post {"author":{"handle":"AdrienLE","id":"35724743","name":"Adrien Ecoffet"},"kind":"repost","post_id":"2130177923676287306","post_url":"https://x.com/i/status/2130177923676287306","posted_at":"2026-12-08T05:49:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> There's a lot of urgency and the current state is deeply insufficient, so it's great to have much stronger proposals on the table!
+>
+> (I haven't dug into the detail yet and it's quite possible I'll have some qualms, but we need the status quo improved like yesterday)
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@elonmusk · 2026-12-08T05:52:35+00:00](<https://x.com/i/status/2130178708506132830>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2130178708506132830","post_url":"https://x.com/i/status/2130178708506132830","posted_at":"2026-12-08T05:52:35+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -176883,6 +176885,19 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@PatrickGatess · 2026-12-08T06:19:53+00:00](<https://x.com/i/status/2130185580491288817>)
+
+<!-- radar-post {"author":{"handle":"PatrickGatess","id":"872618410496098305","name":"Patrick Gates"},"kind":"repost","media":[{"duration":46.179,"format":"video/mp4","height":720,"id":"2130185522182004736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130185522182004736/img/z5vScinxbCPoo8Js.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130185522182004736/vid/avc1/1280x720/vbUrvH8aFkF7pdVY.mp4","width":1280}],"post_id":"2130185580491288817","post_url":"https://x.com/i/status/2130185580491288817","posted_at":"2026-12-08T06:19:53+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Very thrilled to see @SenJoshBecker introduce the Keep Human Control of AI Act to provide visibility into frontier AI development and ensure the pace of AI progress is one that ensures humans stay in control and the public is safe.
+>
+> I appreciated Sen Becker's shout out of the key role AI researchers in helping the public and policymakers understand the stakes. To my friends at the AI companies: watch the clip I attached. Your voice carries heavy weight; it's time to use it. DM me and Im happy to help.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130185522182004736/vid/avc1/1280x720/vbUrvH8aFkF7pdVY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130185522182004736/img/z5vScinxbCPoo8Js.jpg>
+
 ## [@tsvibt · 2026-12-08T06:41:55+00:00](<https://x.com/i/status/2130191125382418683>)
 
 <!-- radar-post {"author":{"handle":"tsvibt","id":"1598843369911767040","name":"tsvibt"},"kind":"repost","links":["https://t.co/f3KHVwPIw5"],"media":[{"duration":28.528,"format":"video/mp4","height":1080,"id":"2130190745927827456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130190745927827456/img/WhfGg5kiq8QOI-w6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130190745927827456/vid/avc1/1280x720/EZ7MUStZDsJvxZ7_.mp4","width":1920}],"post_id":"2130191125382418683","post_url":"https://x.com/i/status/2130191125382418683","posted_at":"2026-12-08T06:41:55+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -176896,6 +176911,19 @@
 **Links** · <https://t.co/f3KHVwPIw5>
 
 **Media** · <https://video.twimg.com/amplify_video/2130190745927827456/vid/avc1/1280x720/EZ7MUStZDsJvxZ7_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130190745927827456/img/WhfGg5kiq8QOI-w6.jpg>
+
+## [@kliu128 · 2026-12-08T06:43:43+00:00](<https://x.com/i/status/2130191577331151181>)
+
+<!-- radar-post {"author":{"handle":"kliu128","id":"761262431075172352","name":"Kevin Liu"},"kind":"repost","post_id":"2130191577331151181","post_url":"https://x.com/i/status/2130191577331151181","posted_at":"2026-12-08T06:43:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Overall, I support these bills to pace the frontier of AI development. We need real regulation for AI safety, transparency around RSI, and more. There are a lot of details to be worked out, but these bills do a good job of fulfilling what leaders at frontier AI companies and 1300+ employees have asked for.
+>
+> Very grateful to @SenJoshBecker and Rebecca Bauer-Kahan for pushing these forward.
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@aprilchen01 · 2026-12-08T07:07:31+00:00](<https://x.com/i/status/2130197566168223815>)
 
@@ -176987,14 +177015,25 @@
 
 **Media** · <https://pbs.twimg.com/media/HZAQ9aQboAAE-Jv.png>
 
+## [@ShakeelHashim · 2026-12-08T08:48:50+00:00](<https://x.com/i/status/2130223063543562432>)
+
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2130223063543562432","post_url":"https://x.com/i/status/2130223063543562432","posted_at":"2026-12-08T08:48:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130025439028772906","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> "One elected official recently told me after speaking to AI researchers directly for the first time that the difference between talking to the researchers directly and the global affairs team was 'like night and day'."
+
+**Quote** · <https://x.com/i/status/2130025439028772906>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@lilpump · 2026-12-08T09:08:00+00:00](<https://x.com/i/status/2130227886078689765>)
 
-<!-- radar-post {"author":{"handle":"lilpump","id":"770949865169883136","name":"Lil Pump"},"kind":"repost","post_id":"2130227886078689765","post_url":"https://x.com/i/status/2130227886078689765","posted_at":"2026-12-08T09:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"lilpump","id":"770949865169883136","name":"Lil Pump"},"kind":"repost","post_id":"2130227886078689765","post_url":"https://x.com/i/status/2130227886078689765","posted_at":"2026-12-08T09:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > When I said "my lean cost more than your rent," I was of course referring to Lean the formal verification programming language. It has been instrumental in my understanding of cryptography.
 
-**Reposted by** @tszzl · repost time unknown
+**Reposted by** @_lyraaaa_, @tszzl · repost time unknown
 
 ## [@jankulveit · 2026-12-08T09:56:13+00:00](<https://x.com/i/status/2130240019579170845>)
 
@@ -177148,6 +177187,25 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg>
 
+## [@RepCasar · 2026-12-08T13:35:36+00:00](<https://x.com/i/status/2130295229089763613>)
+
+<!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","links":["https://t.co/5Gq48pwk9B","https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&s=46"],"post_id":"2130295229089763613","post_url":"https://x.com/i/status/2130295229089763613","posted_at":"2026-12-08T13:35:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Good.
+>
+> Congress must act on AI, but there is no time to waste. I’m glad to see states stepping up.
+>
+> This is an emergency situation. Anyone with the power to act should do so.&#32;
+>
+>   https://t.co/5Gq48pwk9B
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/5Gq48pwk9B> · <https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&amp;s=46>
+
 ## [@AndrewCurran_ · 2026-12-08T14:13:05+00:00](<https://x.com/i/status/2130304662565957895>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/qIvB4trSop"],"media":[{"height":461,"id":"2130304659982372864","type":"photo","url":"https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg","width":998}],"post_id":"2130304662565957895","post_url":"https://x.com/i/status/2130304662565957895","posted_at":"2026-12-08T14:13:05+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -177160,6 +177218,19 @@
 **Links** · <https://t.co/qIvB4trSop>
 
 **Media** · <https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg>
+
+## [@demishassabis · 2026-12-08T14:17:08+00:00](<https://x.com/i/status/2130305683853906053>)
+
+<!-- radar-post {"author":{"handle":"demishassabis","id":"1482581556","name":"Demis Hassabis"},"kind":"repost","links":["https://t.co/dLiEyvCPrH"],"media":[{"height":3057,"id":"2130305492513656833","type":"photo","url":"https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg","width":4096},{"height":1676,"id":"2130305545806438400","type":"photo","url":"https://pbs.twimg.com/media/HZBdm2jWYAA8X-3.png","width":1200}],"post_id":"2130305683853906053","post_url":"https://x.com/i/status/2130305683853906053","posted_at":"2026-12-08T14:17:08+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Thank you to His Majesty the King for outlining a very thoughtful set of AI Principles, and for the opportunity to speak about the incredible opportunity we have with AI and why we need human oversight and control of this technology including RSI. Here’s what I shared: https://t.co/dLiEyvCPrH
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/dLiEyvCPrH>
+
+**Media** · <https://pbs.twimg.com/media/HZBdjwBXEAEBmwH.jpg> · <https://pbs.twimg.com/media/HZBdm2jWYAA8X-3.png>
 
 ## [@WaffoPancake · 2026-12-08T14:39:38+00:00](<https://x.com/i/status/2130311343282758143>)
 
@@ -177231,6 +177302,39 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg>
 
+## [@codytfenwick · 2026-12-08T15:44:50+00:00](<https://x.com/i/status/2130327753258127425>)
+
+<!-- radar-post {"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"repost","links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/JJRRV7RAsR","https://t.co/tCmicp2FwA"],"media":[{"height":880,"id":"2130327652292497408","type":"photo","url":"https://pbs.twimg.com/media/HZBxtnoWEAAKFVi.jpg","width":2366}],"post_id":"2130327753258127425","post_url":"https://x.com/i/status/2130327753258127425","posted_at":"2026-12-08T15:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Microsoft President Brad Smith put out an excellent blog post today endorsing a bunch of great ideas in AI safety and policy — including banning uncontrolled RSI:
+> https://t.co/tCmicp2FwA https://t.co/JJRRV7RAsR
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/JJRRV7RAsR> · <https://t.co/tCmicp2FwA>
+
+**Media** · <https://pbs.twimg.com/media/HZBxtnoWEAAKFVi.jpg>
+
+## [@MTSmkts · 2026-12-08T15:48:43+00:00](<https://x.com/i/status/2130328730530992434>)
+
+<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":60.018,"format":"video/mp4","height":1920,"id":"2130328405833093120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130328405833093120/img/2UN1u11o_UX_rukH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130328405833093120/vid/avc1/1080x1920/zI-LL_Gs9nbnfCA4.mp4","width":1080}],"post_id":"2130328730530992434","post_url":"https://x.com/i/status/2130328730530992434","posted_at":"2026-12-08T15:48:43+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> SITUATION DETECTED:
+>
+> Barack Obama reveals Elon Musk and Sam Altman both warned him about AI a decade ago: "this is not a ruse"
+>
+> "And he is very earnest, and this is in 2015, that AGI's coming, and if we don't do something now, it's gonna destroy humanity. And he was sincere about it.
+>
+> "And the first time I met Sam Altman, post-presidency, 2016, OpenAI had just started, and he was explaining how, if we don't do something about this, this is gonna be out of control.
+>
+> "And the first time I met Dario... I say all that because the people who are at the forefront of AI, whatever other disagreements you may have with them, this is not a ruse."
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130328405833093120/vid/avc1/1080x1920/zI-LL_Gs9nbnfCA4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130328405833093120/img/2UN1u11o_UX_rukH.jpg>
+
 ## [@monday_chen · 2026-12-08T16:08:02+00:00](<https://x.com/i/status/2130333593134039160>)
 
 <!-- radar-post {"author":{"handle":"monday_chen","id":"55776299","name":"monday | 和你走到 Sunday"},"kind":"repost","link_card":{"title":"GitHub - mondaychen/tidybot: CLI that helps an AI agent sort, rename, and find files in a messy...","url":"https://github.com/mondaychen/tidybot"},"links":["https://github.com/mondaychen/tidybot","https://t.co/kmeQYfmOsr"],"post_id":"2130333593134039160","post_url":"https://x.com/i/status/2130333593134039160","posted_at":"2026-12-08T16:08:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129991330462122316","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -177251,6 +177355,73 @@
 > CLI that helps an AI agent sort, rename, and find files in a messy directory, with a reviewable plan and full undo - mondaychen/tidybot
 
 **Links** · <https://github.com/mondaychen/tidybot> · <https://t.co/kmeQYfmOsr>
+
+## [@robertwiblin · 2026-12-08T16:11:59+00:00](<https://x.com/i/status/2130334586580160748>)
+
+<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27","https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1","https://t.co/ICPuQUygrs","https://t.co/gkAuttIdlF","https://t.co/jQpWLbKtM6","https://t.co/r0AItmEwIQ","https://x.com/JakeMendel99/status/2130025439028772906","https://x.com/gavinlweinberg/status/2130096762077782163"],"media":[{"duration":165.5,"format":"video/mp4","height":1080,"id":"2130331416768491521","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130331416768491521/vid/avc1/1250x1080/rTt_nhviw7cabyd0.mp4","width":1250}],"post_id":"2130334586580160748","post_url":"https://x.com/i/status/2130334586580160748","posted_at":"2026-12-08T16:11:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> California is cracking down on AI building AI without human control.
+>
+> SB27 would:
+>
+> 1. limit compute going to AI R&amp;D
+> 2. require delays before new models can self-improve
+> 3. let both speed dials to be turned up + down
+>
+> Support is v broad including the state AG (unusual).
+>
+> LFG. To help:
+>
+> 1. If you work in or around an AI company and want to brief lawmakers on the threat and how it can be best addressed, reach out to Gavin Weinberg (ex-Anthropic, newly at Encode) or Jake Mendel:
+>
+> https://t.co/jQpWLbKtM6
+>
+> https://t.co/gkAuttIdlF
+>
+> 2. If you're a Californian please reach out to your elected representatives by phone or in person, try to speak with them as directly as possible, impressing on them how essential these rules are and advocating for them to, if anything, be strengthened.
+>
+> 3. Otherwise, please do what you can to inform Californians, company staff, and people who can provide high-quality coverage, such as journalists.
+>
+> ———
+>
+> What exactly does the bill do?
+>
+> For the few biggest labs it would:
+>
+> 1. require monthly public reports on how they use their compute and how much AI is speeding up their own R&amp;D.
+> 2. cap the share of their compute that goes to R&amp;D.
+> 3. make them wait before using a newly trained model to help build the next one.
+> 4. give the Office of Emergency Services (OES) power to tighten all of this every three months.
+>
+> Full text is here if you want to ask your AI about it: https://t.co/ICPuQUygrs
+>
+> ———
+>
+> Note there's another nice complementary bill, the ASSURE Act (AB1) which focuses on everything other than pacing the frontier. I'll discuss that in another post. AB1 bill text is here: https://t.co/r0AItmEwIQ
+>
+> ———
+>
+> FYI @EncodeAction @AGRobBonta @Thomas_Woodside @_NathanCalvin @SnehaRevanur @CASpeakerRivas @XavierBecerra @SenJoshBecker
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27> · <https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1> · <https://t.co/ICPuQUygrs> · <https://t.co/gkAuttIdlF> · <https://t.co/jQpWLbKtM6> · <https://t.co/r0AItmEwIQ> · <https://x.com/JakeMendel99/status/2130025439028772906> · <https://x.com/gavinlweinberg/status/2130096762077782163>
+
+**Media** · <https://video.twimg.com/amplify_video/2130331416768491521/vid/avc1/1250x1080/rTt_nhviw7cabyd0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg>
+
+## [@TomLatkowski · 2026-12-08T16:28:57+00:00](<https://x.com/i/status/2130338855144546697>)
+
+<!-- radar-post {"author":{"handle":"TomLatkowski","id":"1185671176158236673","name":"Tom Latkowski"},"kind":"repost","post_id":"2130338855144546697","post_url":"https://x.com/i/status/2130338855144546697","posted_at":"2026-12-08T16:28:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130334586580160748","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> So glad to see these bills introduced. If you’re in California, call your officials and ask for a slow down on AI development!
+
+**Quote** · <https://x.com/i/status/2130334586580160748>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@tmaiaroto · 2026-12-08T16:37:59+00:00](<https://x.com/i/status/2130341127446462654>)
 
@@ -177295,6 +177466,61 @@
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
 **Reposted by** @EvanHub · repost time unknown
+
+## [@tristanharris · 2026-12-08T17:26:08+00:00](<https://x.com/i/status/2130353247126970865>)
+
+<!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2130353247126970865","post_url":"https://x.com/i/status/2130353247126970865","posted_at":"2026-12-08T17:26:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130334586580160748","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We at @HumaneTech_ support this! Our quote from the press release:
+>
+> "Handing off AI research and development to AI itself is a one-way door to loss of human control. Senator Becker’s bill gives California the power to do what AI companies’ own employees have demanded – to slow this down. We applaud Governor Newsom, Governor-elect Becerra, and Senator Becker for their global leadership on this issue, and deeply hope this passes quickly before time runs out.”
+
+**Quote** · <https://x.com/i/status/2130334586580160748>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@tristanharris · 2026-12-08T17:30:12+00:00](<https://x.com/i/status/2130354269954228497>)
+
+<!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2130354269954228497","post_url":"https://x.com/i/status/2130354269954228497","posted_at":"2026-12-08T17:30:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129979201973584274","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Listen to the chief scientist of OpenAI Jakub Pahcuki (@merettm) on the near-term dangers of RSI spiraling into a loss of control.
+>
+> There is growing consensus from almost all the labs, employees, and scientists to put guardrails ahead of this dangerous process.
+
+**Quote** · <https://x.com/i/status/2129979201973584274>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@JeffLadish · 2026-12-08T19:01:06+00:00](<https://x.com/i/status/2130377143268130844>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2130377143268130844","post_url":"https://x.com/i/status/2130377143268130844","posted_at":"2026-12-08T19:01:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129780817027379486","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Anthropic could make an international agreement more likely! What investments/commitments is Anthropic willing to make on verification? Would be great to see Anthropic commit to $1B+ toward fueling verification efforts, pilots, etc. @DarioAmodei @catherineols @jackclarkSF
+
+**Quote** · <https://x.com/i/status/2129780817027379486>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@Turn_Trout · 2026-12-08T19:02:25+00:00](<https://x.com/i/status/2130377474533990529>)
+
+<!-- radar-post {"author":{"handle":"Turn_Trout","id":"1466176799960797186","name":"Alex Turner"},"kind":"repost","link_card":{"title":"AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog","url":"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},"links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/d2fc1BrTIi"],"post_id":"2130377474533990529","post_url":"https://x.com/i/status/2130377474533990529","posted_at":"2026-12-08T19:02:25+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I really like this post by @Microsoft. I'd have expected a narrow piece oriented around direct financial interests. But it's holistic + floats compute limits on the private sector.&#32;
+>
+> https://t.co/d2fc1BrTIi
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog**
+
+<!-- radar-text link_card.description -->
+> AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities...
+
+**Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/d2fc1BrTIi>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
