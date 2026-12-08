@@ -888,6 +888,58 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/1499752760484704256/pu/vid/1280x640/DaMXuWNoa290k2QR.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1499752760484704256/pu/img/z54YVBUoQWTp_i_C.jpg>
 
+## [@wlixiong · 2022-03-19T03:49:27+00:00](<https://x.com/i/status/1505028651553017858>)
+
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028651553017858","post_url":"https://x.com/i/status/1505028651553017858","posted_at":"2022-03-19T03:49:27+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 答网友：我认为目前俄罗斯的威胁可能超过苏联。苏联虽专制，一方面在军力之外有其他手段可用，另一方面苏共党内存在一定制衡，胜败也非一人荣辱，当年冷战能保持和平，靠的是建立于双方理性的“恐怖平衡”。而独裁到了无制衡的程度，唯求独裁者有个人理性，若普京疯狂，使用核武器的风险便比苏联更大 1/4
+
+**Reposted by** @wlixiong · repost time unknown
+
+## [@wlixiong · 2022-03-19T03:49:27+00:00](<https://x.com/i/status/1505028654237368321>)
+
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028654237368321","post_url":"https://x.com/i/status/1505028654237368321","posted_at":"2022-03-19T03:49:27+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 人们觉得普京不会真用核武，因为会让俄罗斯一块完，然而俄罗斯完不完不是普京的焦点，独裁者的个人荣辱可能超过一切。一旦他被打脸恼羞成怒，会不会“豁出来”？“豁出来”不是政治，国际关系也没有这个因素的位置，对独裁者却非常真实，甚至让全人类为自己陪葬都符合其逻辑 2/4
+
+**Reposted by** @wlixiong · repost time unknown
+
+## [@wlixiong · 2022-03-19T03:49:28+00:00](<https://x.com/i/status/1505028656850419716>)
+
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028656850419716","post_url":"https://x.com/i/status/1505028656850419716","posted_at":"2022-03-19T03:49:28+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 对此战前景我不像福山那样乐观。正义终将战胜邪恶是我们的愿望，事实上人类历史邪恶屡占上风。例如正义不能不考虑避免战争和人民伤亡，像警察会为受威胁的儿童放下枪那样，当拥有毁灭全球核力量的独裁者劫持了地球，以人类灭亡为要挟时，正义一方是否能一拼？ 3/4
+
+**Reposted by** @wlixiong · repost time unknown
+
+## [@wlixiong · 2022-03-19T03:49:29+00:00](<https://x.com/i/status/1505028659161497600>)
+
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028659161497600","post_url":"https://x.com/i/status/1505028659161497600","posted_at":"2022-03-19T03:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 要论今日世界的最大威胁，在我看就是掌控了国家核武的独裁者。从核武器诞生人们就担心人类文明会遭毁灭，冷战后又担心恐怖分子拿到核武器，不过恐怖分子只能形成局部灾难，若是国家核武库被独裁者掌控，尤其这种独裁者还在增加，相互结盟，人类文明毁灭的危险便是前所未有地接近我们 4/4
+
+**Reposted by** @wlixiong · repost time unknown
+
+## [@wlixiong · 2022-03-19T05:05:48+00:00](<https://x.com/i/status/1505047865965494272>)
+
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505047865965494272","post_url":"https://x.com/i/status/1505047865965494272","posted_at":"2022-03-19T05:05:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Muuleo","id":"799224697","name":"草长老"},"kind":"original","post_id":"1505029651315707909","post_url":"https://x.com/i/status/1505029651315707909","posted_at":"2022-03-19T03:53:25+00:00"},"quotes":"https://x.com/i/status/1505029651315707909","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 普京那种身材先天瘦小，少不了自卑焦虑，当了总统还要向天下秀肌肉和柔道的“硬汉”，让罪犯侧写师分析，会推出其心理导致必会用尽一切手段捍卫其展示的形象……
+
+**Quote** · <https://x.com/i/status/1505029651315707909>
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Quoted post** · @Muuleo
+
+<!-- radar-text quote_post.text -->
+> @wlixiong 的确如此。独裁者的行为与思维，不确定性很大，不能用理性分析，他们往往会被情绪情感欲望等因素支配！非常可怕！
+
 ## [@evilinside44 · 2022-03-26T10:37:37+00:00](<https://x.com/i/status/1507668088103182340>)
 
 <!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","links":["https://t.co/TfqUUmscsx"],"media":[{"height":1165,"id":"1507668083355566087","type":"photo","url":"https://pbs.twimg.com/media/FOxQIkOaQAcsURP.jpg","width":1170}],"post_id":"1507668088103182340","post_url":"https://x.com/i/status/1507668088103182340","posted_at":"2022-03-26T10:37:37+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -1740,6 +1792,19 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/1580515313371779074/pu/vid/720x1280/hbY9UvDRqMEnk9qg.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1580515313371779074/pu/img/d55laBBONmRBawvA.jpg>
 
+## [@majuismail1122 · 2022-10-14T06:11:30+00:00](<https://x.com/i/status/1580803462425899008>)
+
+<!-- radar-post {"author":{"handle":"majuismail1122","id":"910798559125045248","name":"马聚"},"kind":"repost","links":["https://t.co/fLKBv71DH5"],"media":[{"duration":140,"format":"video/mp4","height":942,"id":"1580777548224802816","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1580777548224802816/pu/img/bbquAM4neIIezJ3l.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1580777548224802816/pu/vid/720x762/ncghEMrkfA6bgxeU.mp4","width":888}],"post_id":"1580803462425899008","post_url":"https://x.com/i/status/1580803462425899008","posted_at":"2022-10-14T06:11:30+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> “谁说站在光里的才算英雄 ”https://t.co/fLKBv71DH5
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/fLKBv71DH5>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1580777548224802816/pu/vid/720x762/ncghEMrkfA6bgxeU.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1580777548224802816/pu/img/bbquAM4neIIezJ3l.jpg>
+
 ## [@Suyutong · 2022-10-14T06:34:27+00:00](<https://x.com/i/status/1580809238632607744>)
 
 <!-- radar-post {"author":{"handle":"Suyutong","id":"46327296","name":"Suyutong"},"kind":"repost","post_id":"1580809238632607744","post_url":"https://x.com/i/status/1580809238632607744","posted_at":"2022-10-14T06:34:27+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -2258,6 +2323,25 @@
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
+## [@0xchangelabs · 2022-11-02T10:30:41+00:00](<https://x.com/i/status/1587754061289336833>)
+
+<!-- radar-post {"author":{"handle":"0xchangelabs","id":"1507869543842172930","name":"Change Labs🇺🇦"},"kind":"repost","links":["https://t.co/Y1gTCXLNDS"],"media":[{"alt_text":"Change Labs has partnered with Lixiong Wang.","height":2000,"id":"1587753993685475328","type":"photo","url":"https://pbs.twimg.com/media/FgjV2FBUoAAFPxf.jpg","width":2000}],"post_id":"1587754061289336833","post_url":"https://x.com/i/status/1587754061289336833","posted_at":"2022-11-02T10:30:41+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> We're honored to have partnered with&#32;
+> @wlixiong&#32;
+>  as our official adviser! !🤩👏👏
+>
+> Please give a warm WELCOME to Lixiong Wang, a world-renowned political novelist, most known as a scholar on political system and an expert on ethnic issues.
+>
+> @StandWithUAclub https://t.co/Y1gTCXLNDS
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/Y1gTCXLNDS>
+
+**Media** · <https://pbs.twimg.com/media/FgjV2FBUoAAFPxf.jpg>
+
 ## [@sanzhao41 · 2022-11-08T09:01:00+00:00](<https://x.com/i/status/1589905818698526725>)
 
 <!-- radar-post {"author":{"handle":"sanzhao41","id":"1162532347276738562","name":"四爪"},"kind":"repost","post_id":"1589905818698526725","post_url":"https://x.com/i/status/1589905818698526725","posted_at":"2022-11-08T09:01:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"qiancaobuzhiqiu","id":"1109624192746414081","name":"浅草不知秋～姚远"},"kind":"original","links":["https://t.co/LMVnTuYqpi"],"media":[{"height":2048,"id":"1589813465161424896","type":"photo","url":"https://pbs.twimg.com/media/FhAm7GIUYAA5VNS.jpg","width":1366}],"post_id":"1589813471327440896","post_url":"https://x.com/i/status/1589813471327440896","posted_at":"2022-11-08T02:54:03+00:00"},"quotes":"https://x.com/i/status/1589813471327440896","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -2663,6 +2747,20 @@
 
 **Media** · <https://pbs.twimg.com/media/FilHvwsaUAAsHcB.jpg> · <https://pbs.twimg.com/media/FilHvwcakAAmVoi.jpg>
 
+## [@bingyuicejade · 2022-11-28T00:06:19+00:00](<https://x.com/i/status/1597019017952141312>)
+
+<!-- radar-post {"author":{"handle":"bingyuicejade","id":"721944700685393920","name":"冰玉IceJade🇺🇦#StandWithUkraine"},"kind":"repost","links":["https://t.co/1y9yrZ7eNd"],"media":[{"duration":127.87,"format":"video/mp4","height":502,"id":"1597018902940516352","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1597018902940516352/pu/img/LoaXdhjj8kjNxZad.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1597018902940516352/pu/vid/888x502/g0SP08WRwN9NV5Jn.mp4","width":888}],"post_id":"1597019017952141312","post_url":"https://x.com/i/status/1597019017952141312","posted_at":"2022-11-28T00:06:19+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 《你听人民在呐喊》
+> 这首歌让我热泪盈眶。 https://t.co/1y9yrZ7eNd
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/1y9yrZ7eNd>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1597018902940516352/pu/vid/888x502/g0SP08WRwN9NV5Jn.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1597018902940516352/pu/img/LoaXdhjj8kjNxZad.jpg>
+
 ## [@RFA_Chinese · 2022-11-28T01:37:11+00:00](<https://x.com/i/status/1597041886018949120>)
 
 <!-- radar-post {"author":{"handle":"RFA_Chinese","id":"17595489","name":"自由亚洲电台"},"kind":"repost","links":["https://t.co/eftJuO5OgW"],"media":[{"duration":490.266,"format":"video/mp4","height":270,"id":"1597039309730631680","thumbnail_url":"https://pbs.twimg.com/media/FinVEQVXoAIm0Uf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1597039309730631680/vid/1280x720/143pP-lxFR3ODwmq.mp4","width":480}],"post_id":"1597041886018949120","post_url":"https://x.com/i/status/1597041886018949120","posted_at":"2022-11-28T01:37:11+00:00","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
@@ -2691,6 +2789,21 @@
 **Links** · <https://t.co/h5F7749jPX>
 
 **Media** · <https://video.twimg.com/ext_tw_video/1597079541540872194/pu/vid/1280x720/0pwf7EoeP-BNpXnM.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1597079541540872194/pu/img/0RArKrbfTPLfiHYR.jpg>
+
+## [@momoGZ0412 · 2022-11-28T04:53:04+00:00](<https://x.com/i/status/1597091178394320896>)
+
+<!-- radar-post {"author":{"handle":"momoGZ0412","id":"868887840230330368","name":"默默"},"kind":"repost","links":["https://t.co/Z0T7dlDTp9"],"media":[{"duration":124.723,"format":"video/mp4","height":504,"id":"1597091011310022656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1597091011310022656/pu/img/E7dT7_6TYUNQiwXL.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1597091011310022656/pu/vid/886x504/q9Khpg8AUHIsSbkU.mp4","width":886}],"post_id":"1597091178394320896","post_url":"https://x.com/i/status/1597091178394320896","posted_at":"2022-11-28T04:53:04+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 願榮光歸香港大陸版——賜我勇氣衛自由
+>
+> 這首歌非常不錯，喜歡的朋友可以收藏。 https://t.co/Z0T7dlDTp9
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/Z0T7dlDTp9>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1597091011310022656/pu/vid/886x504/q9Khpg8AUHIsSbkU.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1597091011310022656/pu/img/E7dT7_6TYUNQiwXL.jpg>
 
 ## [@__Inty__ · 2022-11-28T06:33:02+00:00](<https://x.com/i/status/1597116339323224064>)
 
@@ -2743,6 +2856,19 @@
 **Links** · <https://t.co/PAg8l8ancA>
 
 **Media** · <https://pbs.twimg.com/media/FiwrdKoVsAABo9X.jpg> · <https://pbs.twimg.com/media/FiwrgIcUcAASbO4.jpg>
+
+## [@jason27873170 · 2022-11-30T19:50:25+00:00](<https://x.com/i/status/1598041782817853464>)
+
+<!-- radar-post {"author":{"handle":"jason27873170","id":"1287452162038136833","name":"jason wang"},"kind":"repost","links":["https://t.co/lnMG0W16lE"],"media":[{"duration":140,"format":"video/mp4","height":960,"id":"1598041583542276121","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1598041583542276121/pu/img/_Xwf0mFUx2UR8tN7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1598041583542276121/pu/vid/544x960/4ziHOGvqEYoVRrzi.mp4","width":544}],"post_id":"1598041782817853464","post_url":"https://x.com/i/status/1598041782817853464","posted_at":"2022-11-30T19:50:25+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/lnMG0W16lE
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/lnMG0W16lE>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1598041583542276121/pu/vid/544x960/4ziHOGvqEYoVRrzi.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1598041583542276121/pu/img/_Xwf0mFUx2UR8tN7.jpg>
 
 ## [@xtlu9 · 2022-12-04T00:44:07+00:00](<https://x.com/i/status/1599202857399463936>)
 
@@ -3248,6 +3374,23 @@
 **Links** · <https://t.co/ldNhN4r5Os>
 
 **Media** · <https://pbs.twimg.com/media/FpJ2VITXEAMm-JO.png>
+
+## [@degewa · 2023-02-20T15:56:18+00:00](<https://x.com/i/status/1627698668798382080>)
+
+<!-- radar-post {"author":{"handle":"degewa","id":"54163405","name":"འོད་ཟེར།唯色Woeser💙💛 🦋"},"kind":"repost","links":["https://t.co/xsYtiIR1Hx"],"media":[{"height":1080,"id":"1627698649307418625","type":"photo","url":"https://pbs.twimg.com/media/Fpa_TDFaEAEV4-H.jpg","width":1440},{"height":1085,"id":"1627698649290641409","type":"photo","url":"https://pbs.twimg.com/media/Fpa_TDBaEAEa5Jt.jpg","width":1440},{"height":1085,"id":"1627698649282269184","type":"photo","url":"https://pbs.twimg.com/media/Fpa_TC_aUAAq-7N.jpg","width":1440},{"height":1080,"id":"1627698649311608832","type":"photo","url":"https://pbs.twimg.com/media/Fpa_TDGaAAAQHTd.jpg","width":1440}],"post_id":"1627698668798382080","post_url":"https://x.com/i/status/1627698668798382080","posted_at":"2023-02-20T15:56:18+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> བཀྲ་ཤིས་བདེ་ལེགས།༡༣༧༦
+> Losar Tashi Delek！
+> 藏历新年吉祥如意🙏
+> ༧རྒྱལ་བ་རིན་པོ་ཆེ་མཁྱེན་ནོ། 🙏
+> 嘉瓦仁波切千诺🙏 https://t.co/xsYtiIR1Hx
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/xsYtiIR1Hx>
+
+**Media** · <https://pbs.twimg.com/media/Fpa_TDFaEAEV4-H.jpg> · <https://pbs.twimg.com/media/Fpa_TDBaEAEa5Jt.jpg> · <https://pbs.twimg.com/media/Fpa_TC_aUAAq-7N.jpg> · <https://pbs.twimg.com/media/Fpa_TDGaAAAQHTd.jpg>
 
 ## [@__Inty__ · 2023-02-25T05:23:17+00:00](<https://x.com/i/status/1629351305893523456>)
 
@@ -3905,6 +4048,21 @@
 
 **Links** · <https://t.co/vVR1rSJzw0> · <https://www.forourposterity.com/nobodys-on-the-ball-on-agi-alignment/>
 
+## [@degewa · 2023-03-30T07:15:52+00:00](<https://x.com/i/status/1641338436002123776>)
+
+<!-- radar-post {"author":{"handle":"degewa","id":"54163405","name":"འོད་ཟེར།唯色Woeser💙💛 🦋"},"kind":"repost","links":["https://t.co/v4dfrZZawZ"],"media":[{"height":1998,"id":"1641338424383930369","type":"photo","url":"https://pbs.twimg.com/media/Fsc0mc2agAEbEy4.jpg","width":1599}],"post_id":"1641338436002123776","post_url":"https://x.com/i/status/1641338436002123776","posted_at":"2023-03-30T07:15:52+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 懷念平汪先生，精神永垂不朽🙏
+>
+> （2014年3月30日—2023年3月30日，平措汪傑先生逝世9週年記。）#tibetan https://t.co/v4dfrZZawZ
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/v4dfrZZawZ>
+
+**Media** · <https://pbs.twimg.com/media/Fsc0mc2agAEbEy4.jpg>
+
 ## [@PinkWug · 2023-03-31T16:10:33+00:00](<https://x.com/i/status/1641835381791260677>)
 
 <!-- radar-post {"author":{"handle":"PinkWug","id":"1293927965781299200","name":"Pink 🍚"},"kind":"repost","links":["https://t.co/dScqNRloaW"],"media":[{"height":1780,"id":"1641835190271049730","type":"photo","url":"https://pbs.twimg.com/media/Fsj4aB_XgAI-Ayi.jpg","width":1780}],"post_id":"1641835381791260677","post_url":"https://x.com/i/status/1641835381791260677","posted_at":"2023-03-31T16:10:33+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -4034,6 +4192,20 @@
 **Links** · <https://t.co/DejpKH4eeW> · <https://t.co/OkLTcjl5i9> · <https://www.alignmentforum.org/posts/LbrPTJ4fmABEdEnLf/200-concrete-open-problems-in-mechanistic-interpretability>
 
 **Media** · <https://pbs.twimg.com/media/FlGCG1ZakAAQArf.png>
+
+## [@P9Wb1kMpj484jEW · 2023-04-13T08:37:52+00:00](<https://x.com/i/status/1646432502704111618>)
+
+<!-- radar-post {"author":{"handle":"P9Wb1kMpj484jEW","id":"1405122182573957120","name":"萨格尔扎西 SakarTashi"},"kind":"repost","links":["https://t.co/9iNV9OlhQL"],"media":[{"duration":140.115,"format":"video/mp4","height":240,"id":"1646432350815887361","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1646432350815887361/pu/img/kdiq1BPO5qrmgjQ_.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1646432350815887361/pu/vid/426x240/yY_-lhFjBYKbsI8m.mp4","width":426}],"post_id":"1646432502704111618","post_url":"https://x.com/i/status/1646432502704111618","posted_at":"2023-04-13T08:37:52+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+
+<!-- radar-text text -->
+> 當事人小男孩及其母親在「舔我舌」事件後的真實回應（2023年2月28日）
+> （小男孩：）會見尊者真的是一件美好的事，因為尊者有如此高度的正能量。我感覺能見尊者非常好，因為能夠獲得如此的正能量。不僅如此，當你獲取這種的能量品質時，這會讓你更幸福、更想笑，對我而言，這是個極其美好的經歷。 https://t.co/9iNV9OlhQL
+
+**Reposted by** @wlixiong · repost time unknown
+
+**Links** · <https://t.co/9iNV9OlhQL>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1646432350815887361/pu/vid/426x240/yY_-lhFjBYKbsI8m.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1646432350815887361/pu/img/kdiq1BPO5qrmgjQ_.jpg>
 
 ## [@ErinInTheMorn · 2023-04-13T19:23:17+00:00](<https://x.com/i/status/1646594926023528457>)
 
@@ -4425,6 +4597,19 @@
 **Links** · <https://t.co/w3I1KXvGR3>
 
 **Media** · <https://pbs.twimg.com/media/Fy86wu8akAExZ1A.jpg>
+
+## [@ohyishi · 2023-06-19T05:28:13+00:00](<https://x.com/i/status/1670664761061838850>)
+
+<!-- radar-post {"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","post_id":"1670664761061838850","post_url":"https://x.com/i/status/1670664761061838850","posted_at":"2023-06-19T05:28:13+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> 今天是2023年6月19日。
+>
+> 100个 BTC = 264万美元。
+>
+> 2025年底来挖坟。
+
+**Reposted by** @ohyishi · repost time unknown
 
 ## [@DavidBennett__ · 2023-06-20T00:39:49+00:00](<https://x.com/i/status/1670954572054138880>)
 
@@ -5458,6 +5643,23 @@
 
 **Media** · <https://video.twimg.com/tweet_video/F7oOkDLbAAA0EFj.mp4> · <https://pbs.twimg.com/tweet_video_thumb/F7oOkDLbAAA0EFj.jpg>
 
+## [@ohyishi · 2023-10-09T13:58:56+00:00](<https://x.com/i/status/1711380730604114031>)
+
+<!-- radar-post {"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","post_id":"1711380730604114031","post_url":"https://x.com/i/status/1711380730604114031","posted_at":"2023-10-09T13:58:56+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> - 有稳定的场外现金流。
+>
+> - 永远不在最低点卖币。
+>
+> - 囤住 BTC 直到大牛市。
+>
+> - 加入一个有前途的 Web3 团队。
+>
+> 满足两点就能安稳渡过熊市。
+
+**Reposted by** @ohyishi · repost time unknown
+
 ## [@nyunggai · 2023-10-09T23:14:51+00:00](<https://x.com/i/status/1711520631588868207>)
 
 <!-- radar-post {"author":{"handle":"nyunggai","id":"741819608","name":"Nyunggai Warren Mundine AO"},"kind":"repost","links":["https://t.co/swAwre9qBp","https://www.theaustralian.com.au/commentary/nsw-police-minister-should-resign-over-jewish-community-call/news-story/8028029b2372371bdc92a473eb7954cc"],"post_id":"1711520631588868207","post_url":"https://x.com/i/status/1711520631588868207","posted_at":"2023-10-09T23:14:51+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
@@ -6149,6 +6351,15 @@
 **Links** · <https://t.co/ORL3xXKGxx>
 
 **Media** · <https://video.twimg.com/ext_tw_video/1727638189530087425/pu/vid/avc1/1108x720/lMP93cY2mhw61_aZ.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1727638189530087425/pu/img/taJ6guHRuRn6Y_i8.jpg>
+
+## [@ohyishi · 2023-11-29T09:16:43+00:00](<https://x.com/i/status/1729791489981505777>)
+
+<!-- radar-post {"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","post_id":"1729791489981505777","post_url":"https://x.com/i/status/1729791489981505777","posted_at":"2023-11-29T09:16:43+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> 如果你能接受慢慢变富，那么现在最应该做的事，就是凑满10个 BTC，安全存进冷钱包，并且经住诱惑，2032年以前不要动。到时它会是你庆祝自己退休的最好礼物，足够你在世界任何城市过上惬意的生活。
+
+**Reposted by** @ohyishi · repost time unknown
 
 ## [@degewa · 2023-11-29T11:39:54+00:00](<https://x.com/i/status/1729827521477173573>)
 
@@ -32977,6 +33188,22 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2017645954728443904/vid/avc1/1080x1080/5fkjqV432z4sqbHd.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2017645954728443904/img/5AOOlF2M9vL0ZgGH.jpg>
 
+## [@ohyishi · 2026-02-01T05:17:23+00:00](<https://x.com/i/status/2017829613200945157>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2017819353299976192","modified_at":"1970-01-01T00:00:00.000Z","title":"十币称侯"},"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","links":["https://t.co/2X7IKQxyYY"],"post_id":"2017829613200945157","post_url":"https://x.com/i/status/2017829613200945157","posted_at":"2026-02-01T05:17:23+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/2X7IKQxyYY
+
+**Reposted by** @ohyishi · repost time unknown
+
+**Links** · <https://t.co/2X7IKQxyYY>
+
+**Article** · 十币称侯
+
+<!-- radar-text article.preview_text -->
+> 这篇文章发布于 2023 年 11 月 4 日，当时 BTC 价格为 34,522 美元，文字内容未做任何修改。@mablejiang 建议我把这篇文章再发一次，所以我照做了。我没有开通 X
+
 ## [@MaskedTorah · 2026-02-01T09:55:09+00:00](<https://x.com/i/status/2017899514343100536>)
 
 <!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2017899514343100536","post_url":"https://x.com/i/status/2017899514343100536","posted_at":"2026-02-01T09:55:09+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -38784,6 +39011,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HCctuhHa0AAKXvX.png> · <https://pbs.twimg.com/media/HCct7ALagAA8_18.png> · <https://pbs.twimg.com/media/HCcuEG9boAAfEhK.png>
 
+## [@ohyishi · 2026-03-03T03:10:54+00:00](<https://x.com/i/status/2028669418881040696>)
+
+<!-- radar-post {"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","post_id":"2028669418881040696","post_url":"https://x.com/i/status/2028669418881040696","posted_at":"2026-03-03T03:10:54+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> 2025年1月109K 就清仓所有加密的是绝顶聪明。
+>
+> 2025年10月 ATH 126K 清仓的是一等聪明。
+>
+> 2026年1月 98K 逃反弹的是二等聪明。
+>
+> 2026年2月 60K 割肉等 40K 的是大蠢蛋。
+
+**Reposted by** @ohyishi · repost time unknown
+
 ## [@KKaWSB · 2026-03-03T05:51:39+00:00](<https://x.com/i/status/2028709869814235255>)
 
 <!-- radar-post {"author":{"handle":"KKaWSB","id":"1324198319535521795","name":"KK.aWSB"},"kind":"repost","links":["https://t.co/yQnwzOcNAO"],"media":[{"duration":70.966,"format":"video/mp4","height":720,"id":"2028708321872773120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2028708321872773120/img/dGX-OwZ_OQ8dQlKA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2028708321872773120/vid/avc1/720x720/t3y6-Ieo7g01qYQ4.mp4","width":720}],"post_id":"2028709869814235255","post_url":"https://x.com/i/status/2028709869814235255","posted_at":"2026-03-03T05:51:39+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
@@ -39006,6 +39248,32 @@
 > In an all-hands meetings with OpenAI employees on Tuesday, CEO Sam Altman said his company doesn't get to choose how the military uses its technology.
 
 **Links** · <https://t.co/cjhXqovpKi> · <https://www.cnbc.com/2026/03/03/sam-altman-tells-openai-staff-operational-decisions-up-to-government.html>
+
+## [@ohyishi · 2026-03-04T00:42:39+00:00](<https://x.com/i/status/2028994497238192411>)
+
+<!-- radar-post {"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","post_id":"2028994497238192411","post_url":"https://x.com/i/status/2028994497238192411","posted_at":"2026-03-04T00:42:39+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> 2026年的BTC ≈ 1976年的黄金
+>
+> 2024年1月BTC现货ETF获批 ≈ 1971年尼克松关窗
+>
+> 两者的共同本质是：资产从”被压制/边缘化”状态进入”制度性合法化”。1971年之前黄金被人为锚定在$35，ETF之前BTC被机构投资界视为非合规资产。两个事件都释放了价格发现机制。
+>
+> 按这个锚点映射：
+> 2024年1月-2025年10月（$40K→$126K）= 1971-1974年（$35→$195）。
+>
+> 制度变革释放了第一波重新定价，大约3倍涨幅。ETF资金涌入就像1970年代各国央行和私人投资者重新为黄金定价。
+>
+> 2025年10月至今（$126K→$68K，跌幅46%）= 1974-1976年黄金从$195回落到$100（跌幅50%）。跌幅几乎一样。
+>
+> 而且原因也有结构性相似：1974-1976年的黄金回调是因为美联储加息对抗通胀，市场一度相信”问题可控”；现在BTC的回调背景是美联储降息预期落空、关税冲击、伊朗冲突 ￼，加上ETF从去年同期的净买入转为2026年的净卖出 ￼。
+>
+> 如果这个映射成立，2026年3月的BTC大致处于1976年中期的位置，即第一波牛市结束后的深度回调磨底阶段，市场极度悲观，但结构性牛市的底层逻辑完全没有被破坏。
+>
+> 后面发生的事会很狂野。
+
+**Reposted by** @ohyishi · repost time unknown
 
 ## [@michhuan · 2026-03-04T00:47:18+00:00](<https://x.com/i/status/2028995665809031681>)
 
@@ -116089,6 +116357,106 @@
 
 **Media** · <https://pbs.twimg.com/media/HWfIj-wbAAA17ev.png>
 
+## [@bozhou_ai · 2026-11-07T16:56:58+00:00](<https://x.com/i/status/2119111881155883178>)
+
+<!-- radar-post {"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","media":[{"height":2700,"id":"2119107577745485824","type":"photo","url":"https://pbs.twimg.com/media/HWiVHUxbsAA0qpe.jpg","width":2160}],"post_id":"2119111881155883178","post_url":"https://x.com/i/status/2119111881155883178","posted_at":"2026-11-07T16:56:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GCSAHK","id":"171476994","name":"GCSA | AI & Cyber Security"},"kind":"original","links":["https://gcsa.com/en-US/forums/saint-kitts-payment-systems-act","https://t.co/B7PyCLqxfu"],"post_id":"2114975191294165192","post_url":"https://x.com/i/status/2114975191294165192","posted_at":"2026-10-27T06:59:14+00:00"},"quotes":"https://x.com/i/status/2114975191294165192","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 一个黑客，用不到 100 个汉字给 AI Agent 下了指令，花了大约 5000 美元的 token 费，攻破了 100 多家公司的网站。
+>
+> 约翰迪尔、SharkNinja 都在受害名单里。这是路透社上个月的独家报道。
+>
+> 关于AI安全这个事情，已经越来越重要了。
+>
+> 这里讲一下AI 安全其实是两件事：
+>
+> 1. AI 被几句话诱导、不听指挥、乱操作
+> 2. 不法分子搞换脸、仿声、自动化入侵
+>
+> 比如下面这些真实的事件
+>
+> 2023.05 包头，骗子 AI 换脸冒充好友视频借钱，10 分钟骗走 430 万
+>
+> 2024.01 香港一家跨国公司开视频会，屏幕上的 CFO 和同事全是换脸的，财务转走约 2 亿港币
+>
+> 2025.07 Replit 的 AI 编程 Agent 在代码冻结期间，删掉了用户的线上数据库
+>
+> 2025.11 Anthropic 披露，一个被评估为国家背景的黑客组织用 Claude Code 自动化攻击了约 30 个目标
+>
+> 2026.02 有黑客借助 Claude 入侵墨西哥多个政府机构，研究机构称偷走约 150GB 数据（墨方部分否认）
+>
+> 2026.02 Meta 一位 AI 安全负责人让 OpenClaw 整理邮箱，Agent 开始删邮件，叫停也不听，最后只能去电脑上直接关掉它
+>
+> 2026.09 澳大利亚总理公开说，一个 OpenAI 的 Agent 闯进了政府的 Medicare 统计门户
+>
+> 2026.10 就是开头那件：一个人、一套 Agent、100 多家公司
+>
+> 注意看变化：2024 年以前，主要是有人拿 AI 骗人；2025 年以后，越来越多的是 AI 自己在动手。
+>
+> 以前 AI 被骗，最多说几句胡话。现在 Agent 能读邮件、跑代码、删数据库、登录网站。被一段指令带偏，或者干脆被坏人拿去用，造成的就是真实损失。攻击的成本也在暴跌，开头那个案子，平均每攻破一家公司只花 50 美元左右。
+>
+> 通过靠prompt来约束Agent是根本没用的。必须要在工程上把安全这个事情必须锁死，比如说在权限，还有系统上面就要加一道闸
+>
+> 这道闸，国家层面也在补。东加勒比货币联盟的 8 个国家和地区正在陆续更新支付法，把风险控制和网络安全写进法条。
+>
+> 据 GCSA 消息，9 月圣基茨和尼维斯通过了新的《支付系统与服务法》。第二天，当过 20 年总理的现任外长兼经济发展部长 Denzil Douglas，与全球网络安全联盟 GCSA 签署了合作协议。
+
+**Quote** · <https://x.com/i/status/2114975191294165192>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HWiVHUxbsAA0qpe.jpg>
+
+**Quoted post** · @GCSAHK
+
+<!-- radar-text quote_post.text -->
+> On 18 September 2026, the National Assembly of the Federation of Saint Kitts and Nevis passed the Payment Systems and Services Act. Anchored in cybersecurity, the Act aims to build a safer, more efficient, resilient, inclusive and competitive payment system, with emphasis on risk control, financial stability, public confidence in electronic payments, innovation and financial inclusion (including participation by non-bank institutions), and strengthened oversight of the Eastern Caribbean Currency Union (ECCU) payment ecosystem.🇰🇳
+>
+> The day after the Act was passed, Minister Denzil Llewellyn Douglas, also Minister of Economic Development and International Trade, signed an agreement to serve as Senior Advisor and Strategic Partner of the Global Cybersecurity Alliance (GCSA). The Alliance will assist the Government of Saint Kitts and Nevis in building an advanced payment system equipped with a cybersecurity shield, with cybersecurity at its core to comprehensively safeguard the secure and stable operation of the payment system.🛡️
+>
+> Denzil Llewellyn Douglas
+> Served as Prime Minister for twenty years and has been continuously elected as a Member of Parliament for thirty-six years to date.
+>
+> Currently Minister of Foreign Affairs, International Trade, Industry, Commerce, Consumer Affairs, Economic Development and Investment of Saint Kitts and Nevis.
+>
+> The Federation of Saint Kitts and Nevis is a Commonwealth member state whose head of state is King Charles III.
+>
+> 🔗 Learn more: https://t.co/B7PyCLqxfu
+>
+> #GCSA #Cybersecurity #DigitalSecurity
+
+**Links** · <https://gcsa.com/en-US/forums/saint-kitts-payment-systems-act> · <https://t.co/B7PyCLqxfu>
+
+## [@Zesee · 2026-11-07T17:03:34+00:00](<https://x.com/i/status/2119113541613457901>)
+
+<!-- radar-post {"author":{"handle":"Zesee","id":"14930941","name":"Rachel🥥"},"kind":"repost","post_id":"2119113541613457901","post_url":"https://x.com/i/status/2119113541613457901","posted_at":"2026-11-07T17:03:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Zesee","id":"14930941","name":"Rachel🥥"},"kind":"quote","post_id":"2119107588440866982","post_url":"https://x.com/i/status/2119107588440866982","posted_at":"2026-11-07T16:39:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2114975191294165192"},"quotes":"https://x.com/i/status/2119107588440866982","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 已经谨慎到要开视频确认，最后还是被骗，再说一句“提高警惕”就太轻飘飘了。
+>
+> 我们不能要求每个转账的人都学会鉴别 AI。支付系统也得考虑到人会认错、会着急、会相信熟人，在钱转出去之前多提供一些保护。
+
+**Quote** · <https://x.com/i/status/2119107588440866982>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Quoted post** · @Zesee
+
+<!-- radar-text quote_post.text -->
+> 现在有人找你转账，开个视频也未必认得准。
+>
+> 10 月 19 日，国际刑警组织发起公众宣传活动，强调人工智能深度伪造诈骗的风险，骗子已经能用 AI 冒充同事打视频、冒充家人打求助电话。
+>
+> 你以为自己确认过了，脸熟，声音也对，还是可能把钱转给骗子，AI时代什么都能伪造。
+>
+> 遇到这种转账请求，先别急着付，可以挂断后，用自己原来存好的号码联系本人，或者联系他的家人再核实一下。
+>
+> 据 GCSAHK所说，圣基茨和尼维斯通过支付相关法案后，GCSA 将协助当地政府建设以网络安全为核心的支付系统。
+>
+> 这件事值得关注，支付安全不能全靠付款的人自己警觉，还需要更完善的基础设施，这和模型迭代发展同样重要。
+
+**Quote** · <https://x.com/i/status/2114975191294165192>
+
 ## [@CogRev_Podcast · 2026-11-07T18:00:11+00:00](<https://x.com/i/status/2119127791782465672>)
 
 <!-- radar-post {"author":{"handle":"CogRev_Podcast","id":"1621330667261906944","name":"The Cognitive Revolution Podcast"},"kind":"repost","links":["https://t.co/D0WWzH7GH4"],"media":[{"duration":77.4,"format":"video/mp4","height":1920,"id":"2119127747796869120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119127747796869120/img/fvGE_UG3gj_zOdIX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119127747796869120/vid/avc1/1080x1920/De1z2crYT_JE16ki.mp4","width":1080}],"post_id":"2119127791782465672","post_url":"https://x.com/i/status/2119127791782465672","posted_at":"2026-11-07T18:00:11+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -140628,6 +140996,32 @@
 **Quote** · <https://x.com/i/status/2123840221816996322>
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@xumouren_yt · 2026-11-21T07:33:06+00:00](<https://x.com/i/status/2124043411976265940>)
+
+<!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","links":["https://t.co/ObyWfwJJDu"],"media":[{"height":2010,"id":"2124043404946358273","type":"photo","url":"https://pbs.twimg.com/media/HXoeOR9WwAEl6a1.jpg","width":1179}],"post_id":"2124043411976265940","post_url":"https://x.com/i/status/2124043411976265940","posted_at":"2026-11-21T07:33:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mythreviewer","id":"2266874682","name":"China’s Diplomatic History Review"},"kind":"quote","post_id":"2123849519200915491","post_url":"https://x.com/i/status/2123849519200915491","posted_at":"2026-11-20T18:42:39+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2123734628179624237"},"quotes":"https://x.com/i/status/2123849519200915491","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 速围观：华川被正白旗MAGA像狗一样训斥👇 https://t.co/ObyWfwJJDu
+
+**Quote** · <https://x.com/i/status/2123849519200915491>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · <https://t.co/ObyWfwJJDu>
+
+**Media** · <https://pbs.twimg.com/media/HXoeOR9WwAEl6a1.jpg>
+
+**Quoted post** · @mythreviewer
+
+<!-- radar-text quote_post.text -->
+> 这样成绩的中国裔美国孩子在各个州大里一大堆。
+>
+> 猜测一下，这个孩子能进MIT，Princeton ,大概率就一个原因，非法移民。
+>
+> 左派喜欢符合左派叙事逻辑的移民，将来这个孩子十有八九也会是左派用来攻击美国移民法律的样本，就像现在大部分从政的少数族裔政客一样。
+
+**Quote** · <https://x.com/i/status/2123734628179624237>
 
 ## [@shao__meng · 2026-11-21T07:33:47+00:00](<https://x.com/i/status/2124043580415385946>)
 
