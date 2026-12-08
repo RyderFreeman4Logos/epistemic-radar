@@ -5,11 +5,40 @@ from tempfile import TemporaryDirectory
 import unittest
 from zoneinfo import ZoneInfo
 
-from tools.retry_timeline import candidates, retry_at
+from tools.retry_timeline import candidates, open_fx_cycles, retry_at
 from tools.sync_corpus import digest
 
 
 class RetryTimelineTest(unittest.TestCase):
+    def test_open_fx_repair_skips_closed_fenced_unapproved_and_future_windows(self):
+        evidence = ('{"provider":"fx-twitter-v2","reason":"cursor_or_coverage_gap",'
+                    '"outcome":{"http_status":200,"request_cursor":"loop"},"scan":{"gaps":["cursor_cycle"]}}')
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with sqlite3.connect(archive) as db:
+                db.executescript("""
+                    CREATE TABLE daily_windows (id,account_id,attempts,next_attempt_at,manifest,
+                        timezone,utc_start,utc_end,state,reason,cursor);
+                    CREATE TABLE daily_attempts (window_id,attempt,cursor,evidence);
+                    CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
+                    CREATE TABLE operational_holds (name);
+                    INSERT INTO daily_watch_bindings VALUES ('a','approved',1), ('b','other',1);
+                """)
+                for identity, account, key, due, end, state in (
+                        ("good", "a", "approved", 20, 40, "blocked"),
+                        ("closed", "a", "approved", 20, 29, "blocked"),
+                        ("fenced", "a", "approved", 20, 40, "collecting"),
+                        ("future", "a", "approved", 35, 40, "blocked"),
+                        ("foreign", "b", "other", 20, 40, "blocked")):
+                    db.execute("INSERT INTO daily_windows VALUES(?,?,3,?,?,'America/Los_Angeles',10,?,?,"
+                               "'cursor_or_coverage_gap','loop')",
+                               (identity, account, due, '{"watch":{"key":"' + key + '"}}', end, state))
+                    db.execute("INSERT INTO daily_attempts VALUES(?,3,'loop',?)", (identity, evidence))
+            self.assertEqual(open_fx_cycles(archive, ["approved"], 30), ["good"])
+            with sqlite3.connect(archive) as db:
+                db.execute("INSERT INTO operational_holds VALUES('restore')")
+            self.assertEqual(open_fx_cycles(archive, ["approved"], 30), [])
+
     def test_transient_waits_for_both_cooldowns_and_keeps_retrying(self):
         self.assertEqual(retry_at("provider_http_failure", 500, 100, 0, None, 3, 3), 1900)
         self.assertEqual(retry_at("provider_http_failure", 500, 100, 4000, None, 3, 3), 4000)

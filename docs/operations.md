@@ -55,6 +55,12 @@ as gaps. A recovery hold pauses queueing.
 For closed dates, the retry service requires an existing post-close attempt.
 The collector schedules the first post-close pass and validates its coverage.
 
+If `telegram-archive-bot-fx-repair` is installed beside the producer binary,
+the same timer can recover open-day Fx windows stuck on an empty page that
+repeats the request cursor. The maintenance command validates the retained
+response and cooldown before resetting the cursor to the homepage. It shares
+the existing retry batch and leaves the collector running.
+
 Check the schedule with
 `systemctl --user status epistemic-radar-backfill-retry.timer` and read the
 latest queue counts with

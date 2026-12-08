@@ -80,9 +80,31 @@ def candidates(archive, keys, extra_keys, now):
         return result
 
 
-def requeue(bot, config, identity):
+def open_fx_cycles(archive, keys, now):
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
+        return [identity for (identity,) in db.execute("""
+            SELECT w.id FROM daily_windows w
+            JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts AND a.cursor=w.cursor
+            JOIN daily_watch_bindings b ON b.account_id=w.account_id AND b.watch_key=json_extract(w.manifest,'$.watch.key')
+            WHERE w.timezone=? AND w.utc_start<=? AND ?<w.utc_end AND w.next_attempt_at<=?
+              AND b.enabled=1 AND b.watch_key IN (SELECT value FROM json_each(?))
+              AND ((w.state='blocked' AND w.reason='cursor_or_coverage_gap')
+                OR (w.state='failed' AND w.reason='attempt_budget_exhausted')
+                OR (w.state='open_current_day' AND w.reason='operator_retry'))
+              AND json_extract(a.evidence,'$.provider')='fx-twitter-v2'
+              AND json_extract(a.evidence,'$.reason')='cursor_or_coverage_gap'
+              AND json_extract(a.evidence,'$.outcome.http_status')=200
+              AND json_type(a.evidence,'$.outcome.request_cursor')='text'
+              AND 'cursor_cycle' IN (SELECT value FROM json_each(a.evidence,'$.scan.gaps'))
+              AND NOT EXISTS (SELECT 1 FROM operational_holds)
+            ORDER BY w.next_attempt_at,w.id
+        """, [TIMEZONE, now, now, now, json.dumps(keys)])]
+
+
+def requeue(bot, config, identity, *options):
     try:
-        result = subprocess.run([str(bot), "--config", str(config), "daily-retry", identity],
+        result = subprocess.run([str(bot), "--config", str(config), "daily-retry", identity, *options],
                                 capture_output=True, timeout=30, check=False)
     except subprocess.TimeoutExpired:
         return "unconfirmed"
@@ -108,19 +130,30 @@ def run(args):
     if not keys or "" in keys or "" in extra_keys or type(native_budget) is not int or native_budget < 1:
         raise ValueError("missing approved scope or invalid native retry budget")
     now = int(time.time())
+    repair_bot = args.bot.with_name("telegram-archive-bot-fx-repair")
+    cycles = open_fx_cycles(archive, sorted(set(keys + extra_keys)), now) if repair_bot.is_file() else []
+    cycle_ids = set(cycles)
     ready = []
     waiting = Counter()
     for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, keys, extra_keys, now):
+        if identity in cycle_ids:
+            continue
         at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
         if at is not None and at <= now:
             ready.append((at, checked_id(identity), reason))
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
     results = Counter()
-    for _, identity, reason in sorted(ready)[:BATCH_SIZE]:
+    # Keep at least half the batch for ordinary backfill when both queues are busy.
+    repairs = cycles[:max(BATCH_SIZE // 2, BATCH_SIZE - len(ready))]
+    for identity in repairs:
+        outcome = "preview" if args.dry_run else requeue(
+            repair_bot, args.config, checked_id(identity), "--refresh-open-fx-empty-cursor")
+        results[outcome, "open_fx_cursor_cycle"] += 1
+    for _, identity, reason in sorted(ready)[:BATCH_SIZE - len(repairs)]:
         outcome = "preview" if args.dry_run else requeue(args.bot, args.config, identity)
         results[outcome, reason] += 1
-    print(f"Radar retry queue: ready={len(ready)} cooldown={waiting['cooldown']} "
+    print(f"Radar retry queue: ready={len(ready)} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
           f"other_gap={waiting['other_gap']} results={dict(results)}")
 
 
