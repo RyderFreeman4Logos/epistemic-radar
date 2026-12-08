@@ -1,14 +1,38 @@
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
+from tools import replay_timeline
 from tools.replay_timeline import digest, load_page, record
 from tools.research import timeline_text
 
 
 class TimelineReplayTest(unittest.TestCase):
+    def test_replay_advances_with_los_angeles_day(self):
+        today = datetime(2026, 12, 8, 7, 59, tzinfo=timezone.utc)
+        rows = [
+            {"id": str(i), "author": {"id": "456"}, "text": "body",
+             "created_timestamp": int(datetime(2026, 12, 8, hour, tzinfo=timezone.utc).timestamp())}
+            for i, hour in enumerate((7, 8), 1)
+        ]
+        with TemporaryDirectory() as tmp, patch.object(replay_timeline, "datetime", wraps=datetime) as clock, \
+                patch.object(replay_timeline, "read_pages", return_value=[("456", "a" * 64, 1)]) as read, \
+                patch.object(replay_timeline, "load_page", return_value=rows):
+            clock.now.side_effect = lambda zone: today.astimezone(zone)
+            folder = Path(tmp)
+            keys = folder / "watch-keys.txt"
+            keys.write_text("approved-key\n")
+            replay_timeline.run(folder / "archive.sqlite", keys, folder / "index")
+            read.assert_called_once_with(folder / "archive.sqlite", ["approved-key"], date(2026, 12, 7))
+            index = json.loads((folder / "index/catalog.json").read_text())
+            self.assertEqual(index["days"][-1]["date"], "2026-12-07")
+            self.assertEqual(index["days"][-1]["rows"], 1)
+            self.assertEqual(timeline_text(folder, json.loads((folder / "index/2026-12-07.jsonl").read_text()),
+                                           "2026-12-07", 20, {"a" * 64: rows})["text"], "body")
+
     def test_local_day_owner_repost_and_content(self):
         row = {"id": "123", "author": {"id": "456"}, "text": "body",
                "created_timestamp": int(datetime(2026, 11, 28, 0, tzinfo=timezone.utc).timestamp())}

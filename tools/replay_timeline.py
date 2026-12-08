@@ -1,6 +1,6 @@
 """Index dated posts already present in the producer's verified timeline pages."""
 import argparse
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import re
@@ -14,7 +14,6 @@ else:
     from sync_corpus import ID, START, TIMEZONE, digest, write_json
 
 
-END = date(2026, 12, 6)
 ZONE = ZoneInfo(TIMEZONE)
 POST_ID = re.compile(r"[0-9]{1,30}")
 MAX_PAGE_BYTES = 8 * 1024 * 1024
@@ -46,7 +45,7 @@ def record(row, actor, page_hash, index):
         return None
     posted = datetime.fromtimestamp(stamp, timezone.utc)
     day = posted.astimezone(ZONE).date()
-    if not START <= day <= END:
+    if day < START:
         return None
     item.update(kind="original", posted_at=posted.isoformat())
     reply = row.get("replying_to")
@@ -60,7 +59,7 @@ def record(row, actor, page_hash, index):
     return day.isoformat(), item
 
 
-def read_pages(archive, keys):
+def read_pages(archive, keys, end):
     sql = f"""
         SELECT DISTINCT coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')),
             json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes')
@@ -75,7 +74,7 @@ def read_pages(archive, keys):
     """
     with sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5) as db:
         db.execute("PRAGMA query_only=ON")
-        return db.execute(sql, [TIMEZONE, START.isoformat(), END.isoformat(), *keys]).fetchall()
+        return db.execute(sql, [TIMEZONE, START.isoformat(), end.isoformat(), *keys]).fetchall()
 
 
 def load_page(blobs, page_hash, size):
@@ -109,8 +108,10 @@ def run(archive, watch_keys, output):
     if not keys or "" in keys:
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
-    pages = read_pages(archive, sorted(keys))
-    days = {(START + timedelta(days=i)).isoformat(): {} for i in range((END - START).days + 1)}
+    today = datetime.now(ZONE).date()
+    pages = read_pages(archive, sorted(keys), today)
+    # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
+    days = {(START + timedelta(days=i)).isoformat(): {} for i in range((today - START).days + 1)}
     reposts = {}
     accounts = set()
     excluded = 0
@@ -129,6 +130,8 @@ def run(archive, watch_keys, output):
             if parsed is None:
                 continue
             day, item = parsed
+            if day is not None and day not in days:
+                continue
             by_id = reposts if day is None else days[day]
             by_id.setdefault((actor, item["post_url"]), item)
 

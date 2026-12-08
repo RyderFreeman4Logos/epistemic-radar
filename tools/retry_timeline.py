@@ -2,15 +2,16 @@
 import argparse
 from collections import Counter
 from contextlib import closing
+from datetime import date
 from pathlib import Path
 import sqlite3
 import subprocess
 import time
 import tomllib
 
-from tools.replay_timeline import END
 from tools.sync_corpus import START, TIMEZONE, checked_id, digest
 
+BACKFILL_END = date(2026, 12, 6)
 BATCH_SIZE = 8
 RETRY_BASE = {
     "account_lookup_transport": 30 * 60,
@@ -59,7 +60,7 @@ def candidates(archive, keys):
     """
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
-        rows = db.execute(query, [TIMEZONE, START.isoformat(), END.isoformat(), *keys]).fetchall()
+        rows = db.execute(query, [TIMEZONE, START.isoformat(), BACKFILL_END.isoformat(), *keys]).fetchall()
         result = []
         for identity, attempts, due, finished, reason, status, retry_after, generation in rows:
             if reason is None:
