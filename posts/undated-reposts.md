@@ -93466,12 +93466,12 @@
 
 ## [@tszzl · 2026-10-13T00:53:37+00:00](<https://x.com/i/status/2109809751563641177>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2109809751563641177","post_url":"https://x.com/i/status/2109809751563641177","posted_at":"2026-10-13T00:53:37+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2109809751563641177","post_url":"https://x.com/i/status/2109809751563641177","posted_at":"2026-10-13T00:53:37+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > the researchers at all the labs would tell you in private and sometimes in public that alignment has not been solved. if this is true, then racing into RSI is a folly that is unprecedented in world history. we will need to significantly slow the frontier of research very soon
 
-**Reposted by** @eli_lifland, @hilbertspaess · repost time unknown
+**Reposted by** @eli_lifland, @hilbertspaess, @TheZvi · repost time unknown
 
 ## [@22HomoPoliticus · 2026-10-13T01:40:00+00:00](<https://x.com/i/status/2109821421925118225>)
 
@@ -113157,6 +113157,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HWSs7OVbEAAZWZ2.jpg>
 
+## [@james_y_zou · 2026-11-04T17:41:22+00:00](<https://x.com/i/status/2118035890111189390>)
+
+<!-- radar-post {"author":{"handle":"james_y_zou","id":"762359343656361984","name":"James Zou"},"kind":"repost","links":["https://t.co/iKlJUktXwc","https://t.co/xzpb087Jfq","https://www.nature.com/articles/d41586-026-03270-1"],"media":[{"height":1474,"id":"2118034640833527808","type":"photo","url":"https://pbs.twimg.com/media/HWTFSLTawAAwpC-.jpg","width":1080}],"post_id":"2118035890111189390","post_url":"https://x.com/i/status/2118035890111189390","posted_at":"2026-11-04T17:41:22+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> AI agents enter the wet lab.
+>
+> In new @Nature N&amp;amp;V article, I discuss recent advances in agents running automated labs and ideas on how to make these systems more reliable. https://t.co/iKlJUktXwc https://t.co/xzpb087Jfq
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/iKlJUktXwc> · <https://t.co/xzpb087Jfq> · <https://www.nature.com/articles/d41586-026-03270-1>
+
+**Media** · <https://pbs.twimg.com/media/HWTFSLTawAAwpC-.jpg>
+
 ## [@kathrynw5 · 2026-11-04T17:41:30+00:00](<https://x.com/i/status/2118035925548585386>)
 
 <!-- radar-post {"author":{"handle":"kathrynw5","id":"21786220","name":"Kathryn Watson"},"kind":"repost","post_id":"2118035925548585386","post_url":"https://x.com/i/status/2118035925548585386","posted_at":"2026-11-04T17:41:30+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -113690,6 +113705,32 @@
 **Quote** · <https://x.com/i/status/2118093146483810386>
 
 **Reposted by** @robertwiblin · repost time unknown
+
+## [@TaNGSoFT · 2026-11-05T01:44:37+00:00](<https://x.com/i/status/2118157507797623105>)
+
+<!-- radar-post {"author":{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"},"kind":"repost","post_id":"2118157507797623105","post_url":"https://x.com/i/status/2118157507797623105","posted_at":"2026-11-05T01:44:37+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2118151242790907904","modified_at":"1970-01-01T00:00:00.000Z","title":"Harness到底是怎么回事？"},"author":{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"},"kind":"original","links":["https://t.co/z8RzX7gyTS","https://x.com/i/article/2118151242790907904"],"post_id":"2118152363945157098","post_url":"https://x.com/i/status/2118152363945157098","posted_at":"2026-11-05T01:24:11+00:00"},"quotes":"https://x.com/i/status/2118152363945157098","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 1亿年薪将姚顺雨揽入麾下，腾讯赚了；
+> 但腾讯的社交IM和游戏广告属性，没有AGI基因，姚顺雨只能吃ReACT的老本，亏了！
+
+**Quote** · <https://x.com/i/status/2118152363945157098>
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Quoted post** · @TaNGSoFT
+
+<!-- radar-text quote_post.text -->
+> https://t.co/z8RzX7gyTS
+
+**Links** · <https://t.co/z8RzX7gyTS> · <https://x.com/i/article/2118151242790907904>
+
+**Article** · Harness到底是怎么回事？
+
+<!-- radar-text quote_post.article.preview_text -->
+> Harness Internalization：从外部语用脚手架到内部行动模型
+> 过去几年，大语言模型（LLM）的演进历程中潜伏着一条容易被忽略的主线。
+> 最初，我们通过 Prompt 告诉模型应该如何回答；后来，我们教模型通过
 
 ## [@ElliotChen · 2026-11-05T02:49:59+00:00](<https://x.com/i/status/2118173955228160486>)
 
