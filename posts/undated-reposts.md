@@ -176928,12 +176928,12 @@
 
 ## [@dgrobinson · 2026-12-08T00:25:22+00:00](<https://x.com/i/status/2130096362674909373>)
 
-<!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","post_id":"2130096362674909373","post_url":"https://x.com/i/status/2130096362674909373","posted_at":"2026-12-08T00:25:22+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","post_id":"2130096362674909373","post_url":"https://x.com/i/status/2130096362674909373","posted_at":"2026-12-08T00:25:22+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Right now, California's AI safety rules allow frontier AI companies to write their own safety rules, and to change those rules at will. The new ASSURE Act, sponsored by @BauerKahan , would change that and let state officials set safety requirements. I support this!
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@gavinlweinberg · 2026-12-08T00:26:58+00:00](<https://x.com/i/status/2130096762077782163>)
 
@@ -177870,6 +177870,21 @@
 
 **Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/EuheFImTPy>
 
+## [@tmaiaroto · 2026-12-08T16:46:14+00:00](<https://x.com/i/status/2130343205019517393>)
+
+<!-- radar-post {"author":{"handle":"tmaiaroto","id":"56448819","name":"Tom"},"kind":"repost","media":[{"height":1530,"id":"2130341890700738562","type":"photo","url":"https://pbs.twimg.com/media/HZB-qZ1aAAISZjP.jpg","width":2720}],"post_id":"2130343205019517393","post_url":"https://x.com/i/status/2130343205019517393","posted_at":"2026-12-08T16:46:14+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I just wrapped up benchmarking two amazing versions of Qwen4 35B! It leaves me with a difficult decision too since both are great. It's nice to have so many choices!
+>
+> I haven't yet tried out @Blackfrost_AI 's Dark Frost version and I will soon. @Blackwellboy 's Blackwell Edition version is blazing fast on a single DGX Spark.
+>
+> Both are quite capable, here's a quick reference infographic to help. Do note that I tested using DeepSWE 1.1 and the published baseline for this model is 61.8% at BF16 with xhigh thinking level (I ran my tests with high thinking level using my own agent harness which typically scores a few points ahead of the baseline benchmark harness).
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZB-qZ1aAAISZjP.jpg>
+
 ## [@summeryue0 · 2026-12-08T17:21:17+00:00](<https://x.com/i/status/2130352023522672642>)
 
 <!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -177910,6 +177925,21 @@
 **Quote** · <https://x.com/i/status/2129979201973584274>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@Eleqtrizit · 2026-12-08T17:38:21+00:00](<https://x.com/i/status/2130356318171226539>)
+
+<!-- radar-post {"author":{"handle":"Eleqtrizit","id":"225262799","name":"Agustin"},"kind":"repost","links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/jlNOmEhfLF","https://t.co/m7mnou8R70"],"media":[{"height":297,"id":"2130355934333706240","type":"photo","url":"https://pbs.twimg.com/media/HZCLb2cbIAAYf1x.png","width":735}],"post_id":"2130356318171226539","post_url":"https://x.com/i/status/2130356318171226539","posted_at":"2026-12-08T17:38:21+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Tried out @Blackwellboy 's https://t.co/m7mnou8R70 for DGX Spark.
+>
+> Yeah - it's fast.  Real fast.  And holds well as context grows.  Based on Basalt. https://t.co/jlNOmEhfLF
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/jlNOmEhfLF> · <https://t.co/m7mnou8R70>
+
+**Media** · <https://pbs.twimg.com/media/HZCLb2cbIAAYf1x.png>
 
 ## [@uzpg_ · 2026-12-08T18:22:08+00:00](<https://x.com/i/status/2130367339862671635>)
 
