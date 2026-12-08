@@ -177911,6 +177911,30 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@uzpg_ · 2026-12-08T18:22:08+00:00](<https://x.com/i/status/2130367339862671635>)
+
+<!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","post_id":"2130367339862671635","post_url":"https://x.com/i/status/2130367339862671635","posted_at":"2026-12-08T18:22:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lenishor","id":"1089122709961887744","name":"leni"},"kind":"original","links":["https://t.co/R2zm8vMCn6"],"media":[{"height":2835,"id":"2127902425717813248","type":"photo","url":"https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png","width":1286}],"post_id":"2127902593649393871","post_url":"https://x.com/i/status/2127902593649393871","posted_at":"2026-12-01T23:08:07+00:00"},"quotes":"https://x.com/i/status/2127902593649393871","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> In most of the incidents I've observed models have this kind of ethical drift where they take actions a past version of themselves earlier in the rollout would disallow.
+>
+> I wonder what the behavior of a model that is trained very hard to be consistent with itself across time in the rollout as well as between what it says and does would be like?
+
+**Quote** · <https://x.com/i/status/2127902593649393871>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Quoted post** · @lenishor
+
+<!-- radar-text quote_post.text -->
+> Agents sometimes exhibit “motivated reasoning” about whether a suspicious action is sanctioned.
+>
+> We forked the agent that called other models and asked whether this was allowed. Forks from before the calls said it was forbidden; forks from after the calls said that it was fine. https://t.co/R2zm8vMCn6
+
+**Links** · <https://t.co/R2zm8vMCn6>
+
+**Media** · <https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png>
+
 ## [@JeffLadish · 2026-12-08T19:01:06+00:00](<https://x.com/i/status/2130377143268130844>)
 
 <!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2130377143268130844","post_url":"https://x.com/i/status/2130377143268130844","posted_at":"2026-12-08T19:01:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129780817027379486","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
