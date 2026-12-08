@@ -1,6 +1,7 @@
 from datetime import date, datetime, timezone
 import json
 from pathlib import Path
+import sqlite3
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -20,14 +21,14 @@ class TimelineReplayTest(unittest.TestCase):
             for i, hour in enumerate((7, 8), 1)
         ]
         with TemporaryDirectory() as tmp, patch.object(replay_timeline, "datetime", wraps=datetime) as clock, \
-                patch.object(replay_timeline, "read_pages", return_value=[("456", "a" * 64, 1)]) as read, \
+                patch.object(replay_timeline, "read_pages", return_value=([("456", "a" * 64, 1)], {})) as read, \
                 patch.object(replay_timeline, "load_page", return_value=rows):
             clock.now.side_effect = lambda zone: today.astimezone(zone)
             folder = Path(tmp)
             keys = folder / "watch-keys.txt"
             keys.write_text("approved-key\n")
             replay_timeline.run(folder / "archive.sqlite", keys, folder / "index")
-            read.assert_called_once_with(folder / "archive.sqlite", ["approved-key"], date(2026, 12, 7))
+            read.assert_called_once_with(folder / "archive.sqlite", ["approved-key"], date(2026, 12, 7), coverage=False)
             index = json.loads((folder / "index/catalog.json").read_text())
             self.assertEqual(index["days"][-1]["date"], "2026-12-07")
             self.assertEqual(index["days"][-1]["rows"], 1)
@@ -107,14 +108,14 @@ class TimelineReplayTest(unittest.TestCase):
                     page_hash = digest(raw)
                     (blobs / page_hash).write_bytes(raw)
                     receipts.append((actor, page_hash, len(raw)))
-                read.return_value = receipts
+                read.return_value = receipts, {"2026-11-29": {"windows": 2, "verified_heads": 1, "complete_windows": 0}}
                 replay_timeline.run(folder / "archive.sqlite", keys, output, compact=True)
                 return {path.name: path.read_bytes() for path in output.iterdir()}
 
             files = export(pages, folder / "compact")
             refreshed = [(actor, [{**row, "likes": 23} for row in rows]) for actor, rows in reversed(pages)]
             self.assertEqual(export(refreshed, folder / "refreshed"), files)
-            read.return_value.append(("456", "a" * 64, 1))
+            read.return_value[0].append(("456", "a" * 64, 1))
             with self.assertRaisesRegex(ValueError, "1 unreadable timeline pages"):
                 replay_timeline.run(folder / "archive.sqlite", keys, folder / "compact", compact=True)
             self.assertEqual({path.name: path.read_bytes() for path in (folder / "compact").iterdir()}, files)
@@ -126,6 +127,7 @@ class TimelineReplayTest(unittest.TestCase):
             self.assertEqual(entry["sha256"], digest(files[entry["path"]]))
             self.assertEqual(entry["rows"], len(read_rows(files[entry["path"]])))
         self.assertIn(b"[2026-11-29](2026-11-29.md)", files["README.md"])
+        self.assertEqual(catalog["days"][-1]["coverage"], {"windows": 2, "verified_heads": 1, "complete_windows": 0})
         self.assertFalse(any(name.endswith(".jsonl") for name in files))
         dated = files["2026-11-29.md"]
         self.assertIn("完整內容".encode(), dated)
@@ -165,6 +167,34 @@ class TimelineReplayTest(unittest.TestCase):
         self.assertEqual(rendered.count(b"\n<!-- radar-post "), 1)
         self.assertNotIn(b"![img]", rendered)
         self.assertTrue(all(not line.endswith((b" ", b"\t")) for line in rendered.split(b"\n")))
+
+    def test_closed_day_coverage_needs_a_postclose_head_with_an_explicit_null_cursor(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with sqlite3.connect(archive) as db:
+                db.executescript("""
+                CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest);
+                CREATE TABLE daily_attempts (window_id,attempt,started_at);
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence);
+                CREATE TABLE daily_watch_bindings (account_id,watch_key,identity);
+                CREATE TABLE daily_account_resolutions (watch_key,identity);
+                INSERT INTO daily_watch_bindings VALUES ('a','approved','{"user_id":"1"}');
+                """)
+                for identity, day, started, cursor in (("early", "2026-12-07", 99, {"request_cursor": None}),
+                        ("good", "2026-12-07", 100, {"request_cursor": None}),
+                        ("opaque", "2026-12-07", 100, {"request_cursor": "next"}),
+                        ("missing", "2026-12-07", 100, {}),
+                        ("live", "2026-12-08", 99, {"request_cursor": None})):
+                    db.execute("INSERT INTO daily_windows VALUES(?,'a',?,100,'complete',?,?)",
+                               (identity, day, replay_timeline.TIMEZONE, '{"watch":{"key":"approved"}}'))
+                    db.execute("INSERT INTO daily_attempts VALUES(?,1,?)", (identity, started))
+                    evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, **cursor}}
+                    db.execute("INSERT INTO daily_pages VALUES(?,1,1,?)", (identity, json.dumps(evidence)))
+            _, counts = replay_timeline.read_pages(archive, ["approved"], date(2026, 12, 8), coverage=True)
+            self.assertEqual(counts, {
+                "2026-12-07": {"windows": 4, "verified_heads": 1, "complete_windows": 1},
+                "2026-12-08": {"windows": 1, "verified_heads": 1, "complete_windows": 0},
+            })
 
     def test_text_uses_the_pinned_actor_post_and_page(self):
         item = {"id": "123", "author": {"id": "456"}, "raw_text": {"text": "preserved body"},

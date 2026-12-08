@@ -67,8 +67,29 @@ def record(row, actor, page_hash, index):
     return day.isoformat(), item
 
 
-def read_pages(archive, keys, end):
-    sql = f"""
+def read_pages(archive, keys, end, *, coverage=False):
+    scope = """
+        WITH windows AS MATERIALIZED (
+            SELECT w.id,w.local_date,w.utc_end,w.state FROM daily_windows w
+            JOIN daily_watch_bindings b ON b.account_id=w.account_id
+                AND b.watch_key=json_extract(w.manifest,'$.watch.key')
+            WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
+                AND b.watch_key IN (SELECT value FROM json_each(?))
+        ), heads AS (
+            SELECT w.id,max(a.started_at) AS last FROM windows w
+            JOIN daily_pages p ON p.window_id=w.id
+            JOIN daily_attempts a ON a.window_id=p.window_id AND a.attempt=p.attempt
+            WHERE p.page=1 AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+                AND json_extract(p.evidence,'$.page.http_status')=200
+                AND json_type(p.evidence,'$.page.request_cursor')='null'
+            GROUP BY w.id
+        )
+        SELECT w.local_date,count(*),
+            sum(h.last IS NOT NULL AND (w.local_date=? OR h.last>=w.utc_end)),
+            sum(w.state='complete' AND h.last IS NOT NULL AND h.last>=w.utc_end)
+        FROM windows w LEFT JOIN heads h ON h.id=w.id GROUP BY w.local_date
+    """
+    sql = """
         SELECT DISTINCT coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')),
             json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes')
         FROM daily_pages p JOIN daily_windows w ON w.id=p.window_id
@@ -77,12 +98,17 @@ def read_pages(archive, keys, end):
         WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
           AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
           AND json_extract(p.evidence,'$.page.http_status')=200
-          AND b.watch_key IN ({','.join('?' * len(keys))})
+          AND b.watch_key IN (SELECT value FROM json_each(?))
         ORDER BY 1,2
     """
     with sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5) as db:
         db.execute("PRAGMA query_only=ON")
-        return db.execute(sql, [TIMEZONE, START.isoformat(), end.isoformat(), *keys]).fetchall()
+        db.execute("BEGIN")
+        args = [TIMEZONE, START.isoformat(), end.isoformat(), json.dumps(keys)]
+        pages = db.execute(sql, args).fetchall()
+        counts = {day: {"windows": windows, "verified_heads": heads, "complete_windows": complete}
+                  for day, windows, heads, complete in db.execute(scope, [*args, end.isoformat()])} if coverage else {}
+        return pages, counts
 
 
 def load_page(blobs, page_hash, size):
@@ -340,7 +366,7 @@ def run(archive, watch_keys, output, *, compact=False):
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
     today = datetime.now(ZONE).date()
-    pages = read_pages(archive, sorted(keys), today)
+    pages, coverage = read_pages(archive, sorted(keys), today, coverage=compact)
     # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
     days = {(START + timedelta(days=i)).isoformat(): {} for i in range((today - START).days + 1)}
     reposts = {}
@@ -400,11 +426,18 @@ def run(archive, watch_keys, output, *, compact=False):
         "undated_reposts": write_rows(output, "undated-reposts", undated, compact=compact),
     }
     if compact:
-        days_index = "".join(f"- [{entry['date']}]({entry['path']}) · {entry['rows']} 条\n"
-                             for entry in reversed(catalog["days"]))
+        for entry in catalog["days"]:
+            entry["coverage"] = coverage.get(entry["date"], {"windows": 0, "verified_heads": 0, "complete_windows": 0})
+        lines = ["| 日期 | 入库推文 | 成功首页 / 已登记账号 | 已核验完整 |", "| --- | ---: | ---: | ---: |"]
+        for entry in reversed(catalog["days"]):
+            count = entry["coverage"]
+            lines.append(f"| [{entry['date']}]({entry['path']}) | {entry['rows']} | "
+                         f"{count['verified_heads']} / {count['windows']} | {count['complete_windows']} |")
+        days_index = "\n".join(lines)
         (output / "README.md").write_text(
-            "# 推文目录\n\n按洛杉矶日期归档。推文标题里的时间使用 UTC。\n\n"
-            f"{days_index}\n[转发时间未知](undated-reposts.md) · {len(undated)} 条\n",
+            "# 推文目录\n\n按洛杉矶日期归档。推文标题里的时间使用 UTC。"
+            "过去日期的首页须在日终后取回。当天显示已取回的首页，完整性在日终后核验。\n\n"
+            f"{days_index}\n\n[转发时间未知](undated-reposts.md) · {len(undated)} 条\n",
             encoding="utf-8",
         )
     else:
