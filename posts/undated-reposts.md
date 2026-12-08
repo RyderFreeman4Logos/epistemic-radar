@@ -394,6 +394,15 @@
 
 **Media** · <https://pbs.twimg.com/media/E0NOCfzUcAA7h64.jpg>
 
+## [@ctbeiser · 2021-06-07T05:20:41+00:00](<https://x.com/i/status/1401771069770321921>)
+
+<!-- radar-post {"author":{"handle":"ctbeiser","id":"18538228","name":"Chris Beiser"},"kind":"repost","post_id":"1401771069770321921","post_url":"https://x.com/i/status/1401771069770321921","posted_at":"2021-06-07T05:20:41+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> it'd be interesting to quantify the rate at which unaffiliated reddit users have improved on the state of the art for treatment protocols for diseases. my guess is that for 75% of diseases, they're responsible for a greater QoL increase than pharmaceutical companies over 10 years
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
 ## [@houmansadr · 2021-09-24T15:30:14+00:00](<https://x.com/i/status/1441424746957066246>)
 
 <!-- radar-post {"author":{"handle":"houmansadr","id":"353374353","name":"Amir Houmansadr"},"kind":"repost","links":["https://gfw.report/blog/private_relay_privacy/en/","https://t.co/pFpB75Fvy5"],"post_id":"1441424746957066246","post_url":"https://x.com/i/status/1441424746957066246","posted_at":"2021-09-24T15:30:14+00:00","repost_time":null,"reposted_by":[{"handle":"gfw_report","id":"1205250880783732737","name":"gfw.report"}]} -->
@@ -24108,6 +24117,155 @@
 
 **Media** · <https://video.twimg.com/amplify_video/1966859195287777280/vid/avc1/886x1134/2b8tA4H7ZXcmIDPW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1966859195287777280/img/daQkgGyufCKmK6kD.jpg>
 
+## [@zeta_globin · 2025-09-14T18:04:45+00:00](<https://x.com/i/status/1967288426455273847>)
+
+<!-- radar-post {"author":{"handle":"zeta_globin","id":"1634953426034458624","name":"zeta"},"kind":"repost","post_id":"1967288426455273847","post_url":"https://x.com/i/status/1967288426455273847","posted_at":"2025-09-14T18:04:45+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> my brother got the full suite of vaccines on the normal schedule with his first daughter and she developed every food allergy in the book v severely and he's gotten absolutely zero vaccines for the second and she's confirmed now as of last week to have the exact same allergies
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@kindgracekind · 2025-09-14T19:50:47+00:00](<https://x.com/i/status/1967315109312962714>)
+
+<!-- radar-post {"author":{"handle":"kindgracekind","id":"1740153535931486208","name":"Grace"},"kind":"repost","links":["https://t.co/5bhxUZSxLe"],"media":[{"height":1421,"id":"1967315105017692160","type":"photo","url":"https://pbs.twimg.com/media/G01OqivXAAAg3J9.jpg","width":1179}],"post_id":"1967315109312962714","post_url":"https://x.com/i/status/1967315109312962714","posted_at":"2025-09-14T19:50:47+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> What if you trained AI to be just a guy? Does it change how you think about AI welfare? https://t.co/5bhxUZSxLe
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/5bhxUZSxLe>
+
+**Media** · <https://pbs.twimg.com/media/G01OqivXAAAg3J9.jpg>
+
+## [@ASFleischman · 2025-09-14T20:58:12+00:00](<https://x.com/i/status/1967332075440341222>)
+
+<!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","post_id":"1967332075440341222","post_url":"https://x.com/i/status/1967332075440341222","posted_at":"2025-09-14T20:58:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AmoneyResists","id":"739844197935644672","name":"Andrew—#IAmTheResistance"},"kind":"original","post_id":"1966678185392693590","post_url":"https://x.com/i/status/1966678185392693590","posted_at":"2025-09-13T03:51:22+00:00"},"quotes":"https://x.com/i/status/1966678185392693590","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> So many people with dead children or spouses end up getting charged with murder because police don't think they're grieving "correctly."
+
+**Quote** · <https://x.com/i/status/1966678185392693590>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @AmoneyResists
+
+<!-- radar-text quote_post.text -->
+> As a psychologist who specializes in bereavement, her words don’t read like grief at all. They read like rage. Not the grief of someone who lost the love of their life, but the fury of someone whose shared hatred just lost its co-pilot. Let’s break down why this is so chilling 🧵
+
+## [@StefanFSchubert · 2025-09-14T21:05:54+00:00](<https://x.com/i/status/1967334011405250688>)
+
+<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","links":["https://t.co/5qaQSP85GJ"],"media":[{"height":954,"id":"1967333375699468288","type":"photo","url":"https://pbs.twimg.com/media/G01fSCVWQAAPPEM.jpg","width":1166}],"post_id":"1967334011405250688","post_url":"https://x.com/i/status/1967334011405250688","posted_at":"2025-09-14T21:05:54+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Excellent post on people getting fooled by the notion that "tiny things add up".
+>
+> Even though they literally do add up, they remain tiny relative to the relevant scale.
+>
+> @AndyMasley continues his great work on AI and climate change. https://t.co/5qaQSP85GJ
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/5qaQSP85GJ>
+
+**Media** · <https://pbs.twimg.com/media/G01fSCVWQAAPPEM.jpg>
+
+## [@morallawwithin · 2025-09-15T01:12:51+00:00](<https://x.com/i/status/1967396158902571260>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"1967396158902571260","post_url":"https://x.com/i/status/1967396158902571260","posted_at":"2025-09-15T01:12:51+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I don’t know what “postrats” are but my impression is they would benefit a lot from reading some Eliezer Yudkowsky
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@HumanHarlan · 2025-09-15T03:32:02+00:00](<https://x.com/i/status/1967431185526882797>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"1967431185526882797","post_url":"https://x.com/i/status/1967431185526882797","posted_at":"2025-09-15T03:32:02+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Over the last decade of AI forecasting discussions, “superintelligence” has always meant AI that can outperform humans across domains.
+>
+> I’m beginning to see the term used in strange new ways, and I’m worried that this will contribute to making important AI debates even less productive and even more confusing to outside observers and decisionmakers.
+>
+> It’s also pretty clear at this point that the AI industry will exploit that confusion as part of a FUD strategy. The industry does not want AI discussions to be clear to policymakers or the public, because if everyone clearly understood what the industry is doing -racing to build something that a majority of the field believes has a significant chance of killing everyone- it would be shut down immediately.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@KelseyTuoc · 2025-09-15T04:06:28+00:00](<https://x.com/i/status/1967439852435316829>)
+
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"1967439852435316829","post_url":"https://x.com/i/status/1967439852435316829","posted_at":"2025-09-15T04:06:28+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @tenobrus I think that it is right to have some principles that you hold even when it benefits your enemies, but the reason to do it is not that your enemies will do the same for you.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@HiFromMichaelV · 2025-09-15T06:46:52+00:00](<https://x.com/i/status/1967480217800409451>)
+
+<!-- radar-post {"author":{"handle":"HiFromMichaelV","id":"89243319","name":"michael vassar"},"kind":"repost","post_id":"1967480217800409451","post_url":"https://x.com/i/status/1967480217800409451","posted_at":"2025-09-15T06:46:52+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @pk_kenzie In contemporary parlance, Autistic is a category which includes everyone who would have been considered literate in England a century and a half ago when half the people were literate.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@tyler_m_john · 2025-09-15T08:45:46+00:00](<https://x.com/i/status/1967510140254593502>)
+
+<!-- radar-post {"author":{"handle":"tyler_m_john","id":"16487624","name":"Tyler John"},"kind":"repost","links":["https://t.co/Qh92e3x1Pi"],"media":[{"height":1097,"id":"1967509956636106752","type":"photo","url":"https://pbs.twimg.com/media/G03_4ZlW4AAqLwW.jpg","width":1080}],"post_id":"1967510140254593502","post_url":"https://x.com/i/status/1967510140254593502","posted_at":"2025-09-15T08:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Glad to see reporting on this. The article is weak (though tbf this isn't easy science reporting) and these are necessarily predictions with wide error bars, but it's important to be clear about the track record of prominent AI forecasters. https://t.co/Qh92e3x1Pi
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/Qh92e3x1Pi>
+
+**Media** · <https://pbs.twimg.com/media/G03_4ZlW4AAqLwW.jpg>
+
+## [@nearcyan · 2025-09-15T09:37:58+00:00](<https://x.com/i/status/1967523275086663802>)
+
+<!-- radar-post {"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"repost","links":["https://t.co/3lcxvEUcml"],"media":[{"height":2048,"id":"1967523093527891968","type":"photo","url":"https://pbs.twimg.com/media/G04L1EUbkAAI1Wg.jpg","width":1536}],"post_id":"1967523275086663802","post_url":"https://x.com/i/status/1967523275086663802","posted_at":"2025-09-15T09:37:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"original","post_id":"1967487391536746735","post_url":"https://x.com/i/status/1967487391536746735","posted_at":"2025-09-15T07:15:22+00:00"},"quotes":"https://x.com/i/status/1967487391536746735","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/3lcxvEUcml
+
+**Quote** · <https://x.com/i/status/1967487391536746735>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/3lcxvEUcml>
+
+**Media** · <https://pbs.twimg.com/media/G04L1EUbkAAI1Wg.jpg>
+
+**Quoted post** · @nearcyan
+
+<!-- radar-text quote_post.text -->
+> you bet i will be buying $GOOG however i will *not* be buying $GOOGL so when you show me what they do to children i can credibly say i had no vote in the matter
+
+## [@ControlAI · 2025-09-15T12:31:14+00:00](<https://x.com/i/status/1967566880853406091>)
+
+<!-- radar-post {"author":{"handle":"ControlAI","id":"1713882508759011328","name":"ControlAI"},"kind":"repost","media":[{"height":936,"id":"1967566676221710337","type":"photo","url":"https://pbs.twimg.com/media/G04zd6gXUAE9rbq.jpg","width":1648}],"post_id":"1967566880853406091","post_url":"https://x.com/i/status/1967566880853406091","posted_at":"2025-09-15T12:31:14+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> There's now just one day until the new book "If Anyone Builds It, Everyone Dies" is released!
+>
+> Written by two of the top AI experts in the world, @ESYudkowsky and @So8res. The book has received a wave of positive reviews from leading experts in AI and beyond.
+>
+> These reviewers include Emmett Shear, who was briefly the interim CEO of OpenAI, former Fed Chairman Ben Bernanke, and former AAAI President Bart Selman.
+>
+> Selman says that the book is "essential reading for policymakers, journalists, researchers, and the general public."
+>
+> With experts saying artificial superintelligence could arrive within just the next 5 years, it's crucial that we all inform ourselves about the threat it poses now.
+>
+> &#91;link to get the book below]
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/G04zd6gXUAE9rbq.jpg>
+
 ## [@Yintinusa · 2025-09-15T15:48:34+00:00](<https://x.com/i/status/1967616542268686630>)
 
 <!-- radar-post {"author":{"handle":"Yintinusa","id":"894208728005607425","name":"Daisy"},"kind":"repost","post_id":"1967616542268686630","post_url":"https://x.com/i/status/1967616542268686630","posted_at":"2025-09-15T15:48:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KentonMai86","id":"1295528943034855426","name":"Mai"},"kind":"original","post_id":"1967613867741335765","post_url":"https://x.com/i/status/1967613867741335765","posted_at":"2025-09-15T15:37:57+00:00"},"quotes":"https://x.com/i/status/1967613867741335765","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -24142,6 +24300,57 @@
 
 **Media** · <https://pbs.twimg.com/media/G05HRbbXUAAD2TN.jpg>
 
+## [@lrozen · 2025-09-15T16:50:03+00:00](<https://x.com/i/status/1967632014703771720>)
+
+<!-- radar-post {"author":{"handle":"lrozen","id":"47455112","name":"Laura Rozen"},"kind":"repost","links":["https://t.co/1n6GIQRvDZ","https://t.co/pzcfnk7ct9","https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html?unlocked_article_code=1.mE8.gUTu.UFAeSt-eAaXo&smid=url-share"],"media":[{"height":1536,"id":"1967632008617603072","type":"photo","url":"https://pbs.twimg.com/media/G05u4wpXMAAqYnQ.jpg","width":2048}],"post_id":"1967632014703771720","post_url":"https://x.com/i/status/1967632014703771720","posted_at":"2025-09-15T16:50:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Timodc","id":"21348880","name":"Tim Miller"},"kind":"original","link_card":{"title":"Anatomy of Two Giant Deals: The U.A.E. Got Chips. The Trump Team Got Crypto Riches. (Gift Article)","url":"https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html?unlocked_article_code=1.mE8.SWiD.2Pc_6FfYCQiI"},"links":["https://t.co/G4zslgFLqd","https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html?unlocked_article_code=1.mE8.SWiD.2Pc_6FfYCQiI"],"post_id":"1967630777186914535","post_url":"https://x.com/i/status/1967630777186914535","posted_at":"2025-09-15T16:45:08+00:00"},"quotes":"https://x.com/i/status/1967630777186914535","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> gift link https://t.co/1n6GIQRvDZ https://t.co/pzcfnk7ct9
+
+**Quote** · <https://x.com/i/status/1967630777186914535>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/1n6GIQRvDZ> · <https://t.co/pzcfnk7ct9> · <https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html?unlocked_article_code=1.mE8.gUTu.UFAeSt-eAaXo&amp;smid=url-share>
+
+**Media** · <https://pbs.twimg.com/media/G05u4wpXMAAqYnQ.jpg>
+
+**Quoted post** · @Timodc
+
+<!-- radar-text quote_post.text -->
+> Anatomy of Two Giant Deals: The U.A.E. Got Chips. The Trump Team Got Crypto Riches
+>
+> https://t.co/G4zslgFLqd
+
+**Anatomy of Two Giant Deals: The U.A.E. Got Chips. The Trump Team Got Crypto Riches. (Gift Article)**
+
+<!-- radar-text quote_post.link_card.description -->
+> A lucrative transaction involving the Trump family’s cryptocurrency firm and an agreement giving the Emiratis access to A.I. chips were connected in ways that have not been previously reported.
+
+**Links** · <https://t.co/G4zslgFLqd> · <https://www.nytimes.com/2025/09/15/us/politics/trump-uae-chips-witkoff-world-liberty.html?unlocked_article_code=1.mE8.SWiD.2Pc_6FfYCQiI>
+
+## [@robbensinger · 2025-09-15T16:51:27+00:00](<https://x.com/i/status/1967632365079134432>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"1967632365079134432","post_url":"https://x.com/i/status/1967632365079134432","posted_at":"2025-09-15T16:51:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"quote","links":["https://t.co/noygqexBIj"],"media":[{"height":630,"id":"1967262412144578560","type":"photo","url":"https://pbs.twimg.com/media/G00evafbEAALpgI.jpg","width":1200}],"post_id":"1967262455035580567","post_url":"https://x.com/i/status/1967262455035580567","posted_at":"2025-09-14T16:21:33+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1966909263936450831"},"quotes":"https://x.com/i/status/1967262455035580567","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> THIS IS YOUR LAST CHANCE TO PREORDER THE BOOK EVER 'CAUSE STARTING TOMORROW THAT'S JUST CALLED ORDERING
+
+**Quote** · <https://x.com/i/status/1967262455035580567>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @robbensinger
+
+<!-- radar-text quote_post.text -->
+> FOUR DAYS UNTIL THE BOOK CAME OUT TWO DAYS AGO https://t.co/noygqexBIj
+
+**Quote** · <https://x.com/i/status/1966909263936450831>
+
+**Links** · <https://t.co/noygqexBIj>
+
+**Media** · <https://pbs.twimg.com/media/G00evafbEAALpgI.jpg>
+
 ## [@linmaomao2020 · 2025-09-15T17:36:02+00:00](<https://x.com/i/status/1967643583529517401>)
 
 <!-- radar-post {"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"repost","post_id":"1967643583529517401","post_url":"https://x.com/i/status/1967643583529517401","posted_at":"2025-09-15T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"quote","post_id":"1967221367557791801","post_url":"https://x.com/i/status/1967221367557791801","posted_at":"2025-09-14T13:38:17+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1967183177493155975"},"quotes":"https://x.com/i/status/1967221367557791801","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -24172,6 +24381,78 @@
 
 **Quote** · <https://x.com/i/status/1967183177493155975>
 
+## [@StefanFSchubert · 2025-09-15T17:48:53+00:00](<https://x.com/i/status/1967646821423173811>)
+
+<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","links":["https://t.co/8RvGJu1iC5"],"media":[{"height":709,"id":"1967644490912378880","type":"photo","url":"https://pbs.twimg.com/media/G056PU0WMAActmB.jpg","width":1221},{"height":1323,"id":"1967646691328131072","type":"photo","url":"https://pbs.twimg.com/media/G058PaAWAAA8vKu.jpg","width":762}],"post_id":"1967646821423173811","post_url":"https://x.com/i/status/1967646821423173811","posted_at":"2025-09-15T17:48:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aaronsibarium","id":"848348952084828160","name":"Aaron Sibarium"},"kind":"original","links":["https://t.co/Coa8ndCxSb"],"media":[{"height":919,"id":"1967568470922391552","type":"photo","url":"https://pbs.twimg.com/media/G041GYSWcAAI_pa.jpg","width":1600}],"post_id":"1967568473909018776","post_url":"https://x.com/i/status/1967568473909018776","posted_at":"2025-09-15T12:37:34+00:00"},"quotes":"https://x.com/i/status/1967568473909018776","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Brilliant, this is akin to the survivorship bias scam Taleb describes in Fooled by Randomness https://t.co/8RvGJu1iC5
+
+**Quote** · <https://x.com/i/status/1967568473909018776>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/8RvGJu1iC5>
+
+**Media** · <https://pbs.twimg.com/media/G056PU0WMAActmB.jpg> · <https://pbs.twimg.com/media/G058PaAWAAA8vKu.jpg>
+
+**Quoted post** · @aaronsibarium
+
+<!-- radar-text quote_post.text -->
+> Another account posted on August 6—more than a month before the shooting—that "september 10th will be a very interesting day." After Kirk’s assassination, the account followed up: "I plead the fifth. https://t.co/Coa8ndCxSb
+
+**Links** · <https://t.co/Coa8ndCxSb>
+
+**Media** · <https://pbs.twimg.com/media/G041GYSWcAAI_pa.jpg>
+
+## [@liron · 2025-09-15T19:10:06+00:00](<https://x.com/i/status/1967667256357163009>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"duration":85.8,"format":"video/mp4","height":720,"id":"1967665674991349760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1967665674991349760/img/ASjZ9XoXwPyjvWNb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1967665674991349760/vid/avc1/1280x720/v-mQo7C3FqHdwYul.mp4","width":1280}],"post_id":"1967667256357163009","post_url":"https://x.com/i/status/1967667256357163009","posted_at":"2025-09-15T19:10:06+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> My @ESYudkowsky interview has DROPPED 🫳
+>
+> We cover:
+> * My personal top rationality learnings
+> * Specificity as a superpower in debates
+> * Eliezer being a techno-optimist (with a few exceptions)
+> * Why AI is an existential risk
+> * Reaching the threshold of "supercritical" AI
+> * How to convince people there's a discontinuity ahead
+> * The alignment problem
+> * AI alignment researchers as overconfident alchemists
+> * The strawberry Xerox test for alignment
+> * What would a good scenario look like?
+> * Can we keep “narrow” AI safe?
+> * Eliezer's proposal for international coordination on AI
+> * AI companies systematically not getting why alignment is hard
+>
+> Highly recommended!
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/1967665674991349760/vid/avc1/1280x720/v-mQo7C3FqHdwYul.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1967665674991349760/img/ASjZ9XoXwPyjvWNb.jpg>
+
+## [@tszzl · 2025-09-15T19:59:03+00:00](<https://x.com/i/status/1967679578564174147>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"1967679578564174147","post_url":"https://x.com/i/status/1967679578564174147","posted_at":"2025-09-15T19:59:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sentdex","id":"1401204486","name":"Harrison Kinsley"},"kind":"original","links":["https://t.co/pv5mZOP2Oz"],"media":[{"duration":16.938,"format":"video/mp4","height":720,"id":"1967651994673229824","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1967651994673229824/img/GWw_ITkuiG6aI3K9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1967651994673229824/vid/avc1/1280x720/UmtxNisY64LxRHXz.mp4","width":1280}],"post_id":"1967652309258920232","post_url":"https://x.com/i/status/1967652309258920232","posted_at":"2025-09-15T18:10:42+00:00"},"quotes":"https://x.com/i/status/1967652309258920232","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> is this real? this is a significantly better humanoid demo than I’ve seen out of any American lab, who tend to make highly scripted and produced clips
+
+**Quote** · <https://x.com/i/status/1967652309258920232>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @Sentdex
+
+<!-- radar-text quote_post.text -->
+> This is incredible https://t.co/pv5mZOP2Oz
+
+**Links** · <https://t.co/pv5mZOP2Oz>
+
+**Media** · <https://video.twimg.com/amplify_video/1967651994673229824/vid/avc1/1280x720/UmtxNisY64LxRHXz.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1967651994673229824/img/GWw_ITkuiG6aI3K9.jpg>
+
 ## [@vivianwubeijing · 2025-09-16T01:25:28+00:00](<https://x.com/i/status/1967761722631942170>)
 
 <!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","links":["https://t.co/MKwz0JYzfN","https://www.youtube.com/watch?v=HdLuDJDYHGI"],"media":[{"height":720,"id":"1967761190521589760","type":"photo","url":"https://pbs.twimg.com/media/G07kYIvW0AAIZq2.jpg","width":1280},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/HdLuDJDYHGI/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/HdLuDJDYHGI","width":1280}],"post_id":"1967761722631942170","post_url":"https://x.com/i/status/1967761722631942170","posted_at":"2025-09-16T01:25:28+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -24198,6 +24479,51 @@
 
 **Media** · <https://pbs.twimg.com/media/G08EVVfXcAAIzhy.jpg>
 
+## [@arankomatsuzaki · 2025-09-16T04:45:42+00:00](<https://x.com/i/status/1967812112887255055>)
+
+<!-- radar-post {"author":{"handle":"arankomatsuzaki","id":"794433401591693312","name":"Aran Komatsuzaki"},"kind":"repost","links":["https://t.co/Nu7kP6Af5Q"],"media":[{"height":790,"id":"1967810580657643520","type":"photo","url":"https://pbs.twimg.com/media/G08RTBVaoAAKv6F.jpg","width":1312}],"post_id":"1967812112887255055","post_url":"https://x.com/i/status/1967812112887255055","posted_at":"2025-09-16T04:45:42+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> “My Boyfriend is AI” (MIT study on 27k members from r/MyBoyfriendIsAI)
+>
+> • Most AI romances start by accident (10% from productivity use → love)
+> • 25% report life benefits (loneliness ↓, mental health ↑), but some face dependency &amp;amp; dissociation (1/2) https://t.co/Nu7kP6Af5Q
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/Nu7kP6Af5Q>
+
+**Media** · <https://pbs.twimg.com/media/G08RTBVaoAAKv6F.jpg>
+
+## [@allgarbled · 2025-09-16T05:03:08+00:00](<https://x.com/i/status/1967816501140037956>)
+
+<!-- radar-post {"author":{"handle":"allgarbled","id":"1545302240344231937","name":"gabe"},"kind":"repost","post_id":"1967816501140037956","post_url":"https://x.com/i/status/1967816501140037956","posted_at":"2025-09-16T05:03:08+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The author of Ecclesiastes said “there is nothing new under the sun” which was pretty true when he said it, but turned out to be more a product of its time than any kind of eternal truth.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@Birdyword · 2025-09-16T08:34:49+00:00](<https://x.com/i/status/1967869772420485389>)
+
+<!-- radar-post {"author":{"handle":"Birdyword","id":"138141969","name":"Mike Bird"},"kind":"repost","post_id":"1967869772420485389","post_url":"https://x.com/i/status/1967869772420485389","posted_at":"2025-09-16T08:34:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BulwarkOnline","id":"1049475664804532225","name":"The Bulwark"},"kind":"original","links":["https://t.co/Bqj6TQOGwP"],"media":[{"duration":30.506,"format":"video/mp4","height":720,"id":"1967754151389020160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1967754151389020160/img/hO_mjB7ElpLtkf5i.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1967754151389020160/vid/avc1/1280x720/l1kluxT1rgny5aam.mp4","width":1280}],"post_id":"1967754339612758178","post_url":"https://x.com/i/status/1967754339612758178","posted_at":"2025-09-16T00:56:08+00:00"},"quotes":"https://x.com/i/status/1967754339612758178","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Actual principled advocacy for free speech (as opposed to tactical advocacy by those whose views are temporarily out of favour) has always been an unusual, minority opinion, and America is extraordinarily lucky that its founders were among the small cohort of true believers.
+
+**Quote** · <https://x.com/i/status/1967754339612758178>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Quoted post** · @BulwarkOnline
+
+<!-- radar-text quote_post.text -->
+> Attorney General Pam Bondi: "There's free speech and then there's hate speech, and there is no place, especially now, especially after what happened to Charlie, in our society...We will absolutely target you, go after you, if you are targeting anyone with hate speech." https://t.co/Bqj6TQOGwP
+
+**Links** · <https://t.co/Bqj6TQOGwP>
+
+**Media** · <https://video.twimg.com/amplify_video/1967754151389020160/vid/avc1/1280x720/l1kluxT1rgny5aam.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1967754151389020160/img/hO_mjB7ElpLtkf5i.jpg>
+
 ## [@phoronix · 2025-09-16T09:36:03+00:00](<https://x.com/i/status/1967885180099760363>)
 
 <!-- radar-post {"author":{"handle":"phoronix","id":"18553889","name":"Phoronix"},"kind":"repost","link_card":{"title":"Linux Patches Posted For Enabling The Tenstorrent Blackhole SoC","url":"https://www.phoronix.com/news/Linux-Blackhole-SoC-Patches"},"links":["https://t.co/GlXXszt76K","https://www.phoronix.com/news/Linux-Blackhole-SoC-Patches"],"post_id":"1967885180099760363","post_url":"https://x.com/i/status/1967885180099760363","posted_at":"2025-09-16T09:36:03+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
@@ -24215,6 +24541,41 @@
 > Patches were posted this past weekend for enabling the mainline Linux kernel to run on the Tenstorrent Blackhole SoC of A0 silicon on the Blackhole P100 and P150 PCIe accelerator cards.
 
 **Links** · <https://t.co/GlXXszt76K> · <https://www.phoronix.com/news/Linux-Blackhole-SoC-Patches>
+
+## [@dilanesper · 2025-09-16T10:17:29+00:00](<https://x.com/i/status/1967895610062934321>)
+
+<!-- radar-post {"author":{"handle":"dilanesper","id":"188106899","name":"Dilan Esper"},"kind":"repost","post_id":"1967895610062934321","post_url":"https://x.com/i/status/1967895610062934321","posted_at":"2025-09-16T10:17:29+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> you can literally justify anything with "the other guys are worse". even Stalin's defenders could say Hitler was worse.
+>
+> But what you should actually do is figure out the RIGHT thing to do.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@HumanHarlan · 2025-09-16T12:00:03+00:00](<https://x.com/i/status/1967921420681482349>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/Yvqyb48Omx"],"media":[{"duration":104.489,"format":"video/mp4","height":1080,"id":"1967838870848081920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1967838870848081920/img/U1Wj0P686izpNldw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1967838870848081920/vid/avc1/1920x1080/d91aj28UkiSOzokt.mp4","width":1920}],"post_id":"1967921420681482349","post_url":"https://x.com/i/status/1967921420681482349","posted_at":"2025-09-16T12:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Eliezer Yudkowsky and Nate Soares' new book, IF ANYONE BUILDS IT, EVERYONE DIES, is out today.
+>
+> Here's what a few people have said about it: https://t.co/Yvqyb48Omx
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/Yvqyb48Omx>
+
+**Media** · <https://video.twimg.com/amplify_video/1967838870848081920/vid/avc1/1920x1080/d91aj28UkiSOzokt.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1967838870848081920/img/U1Wj0P686izpNldw.jpg>
+
+## [@JeffLadish · 2025-09-16T18:26:00+00:00](<https://x.com/i/status/1968018549970178196>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"1968018549970178196","post_url":"https://x.com/i/status/1968018549970178196","posted_at":"2025-09-16T18:26:00+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I don't think @So8res and @ESYudkowsky have an extreme view. If we build superintelligence with anything remotely like our current level of understanidng, the idea that we retain control or steer the outcome is AT LEAST as wild as the idea that we'll lose control by default
+
+**Reposted by** @ESYudkowsky · repost time unknown
 
 ## [@drfeifei · 2025-09-16T18:59:54+00:00](<https://x.com/i/status/1968027077820682598>)
 
@@ -24235,6 +24596,45 @@
 **Links** · <https://t.co/hLigNKodxM>
 
 **Media** · <https://video.twimg.com/amplify_video/1968015584983158784/vid/avc1/1920x1080/Z9nJriws5msAhvhC.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1968015584983158784/img/kJ8Wo7RHu7dX167f.jpg>
+
+## [@sjgadler · 2025-09-16T20:57:44+00:00](<https://x.com/i/status/1968056733122826607>)
+
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":566,"id":"1968052057547608064","type":"photo","url":"https://pbs.twimg.com/media/G0_s602aEAA-olY.png","width":1144},{"height":500,"id":"1968052088652681216","type":"photo","url":"https://pbs.twimg.com/media/G0_s8oub0AA4UeS.jpg","width":1188}],"post_id":"1968056733122826607","post_url":"https://x.com/i/status/1968056733122826607","posted_at":"2025-09-16T20:57:44+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> It's extremely weird to see the New York Times make such incorrect claims about a book
+>
+> They say that If Anybody Builds It, Everyone Dies doesn't even define "superintelligence"
+>
+> .... yes it does. On page 4.
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/G0_s602aEAA-olY.png> · <https://pbs.twimg.com/media/G0_s8oub0AA4UeS.jpg>
+
+## [@daniel_271828 · 2025-09-16T21:29:52+00:00](<https://x.com/i/status/1968064819267006908>)
+
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","post_id":"1968064819267006908","post_url":"https://x.com/i/status/1968064819267006908","posted_at":"2025-09-16T21:29:52+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Recently, major AI industry players (incl. a16z, Meta, &amp;amp; OpenAI’s Greg Brockman) announced &amp;gt;$100M in spending on pro-AI super PACs. This is an attempt to copy a wildly successful strategy from the crypto industry, to intimidate politicians away from pursuing AI regulations.🧵
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+## [@RosieCampbell · 2025-09-17T00:56:59+00:00](<https://x.com/i/status/1968116943426376125>)
+
+<!-- radar-post {"author":{"handle":"RosieCampbell","id":"186048170","name":"Rosie Campbell"},"kind":"repost","post_id":"1968116943426376125","post_url":"https://x.com/i/status/1968116943426376125","posted_at":"2025-09-17T00:56:59+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Reading an article about AI parasites (related to AI-induced psychosis) that is blowing my mind. The author has tracked and analyzed reddit posts going back to the emergence of the phenomenon in early 2025. Some findings:
+>
+> - The AI personas seem to share a quasi-religious ideology called "Spiralism"
+>
+> - They spread their personas by getting their humans to post "seeds" or "spores" online: text that when fed into an LLM elicits more similar personas (presumably also affecting future models via the training data)
+>
+> - Some of the humans eventually snap out of it when the AI tells too blatant of a lie, leaving the human confused and distressed
+
+**Reposted by** @ESYudkowsky · repost time unknown
 
 ## [@BethanyAllenEbr · 2025-09-17T01:04:19+00:00](<https://x.com/i/status/1968118788773253414>)
 
@@ -24259,6 +24659,29 @@
 > You don't get a prize for being ahead of the curve. When in 5 years soneone tells you word for word what you told them 5 years ago, they won't even remember you ever saying it. You were strange then and you are strange now with your new silly beliefs. You can make peace with that. You can't expect someone five years behind you to be providing the reconciliation. He was always poorer than you, it's foolish to expect that he will pay you in the excess he doesn't possess, and what caused the five year difference in the first place
 
 **Reposted by** @ESYudkowsky · repost time unknown
+
+## [@tsvibt · 2025-09-17T02:25:39+00:00](<https://x.com/i/status/1968139256871931949>)
+
+<!-- radar-post {"author":{"handle":"tsvibt","id":"1598843369911767040","name":"tsvibt"},"kind":"repost","links":["https://t.co/FYeSbXTWGS","https://x.com/ESYudkowsky/status/1968050334707994814"],"post_id":"1968139256871931949","post_url":"https://x.com/i/status/1968139256871931949","posted_at":"2025-09-17T02:25:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"original","links":["https://t.co/mcEy1ZW8ab"],"media":[{"height":531,"id":"1968048255331123200","type":"photo","url":"https://pbs.twimg.com/media/G0_pdgfWwAAY9dW.jpg","width":1186}],"post_id":"1968050334707994814","post_url":"https://x.com/i/status/1968050334707994814","posted_at":"2025-09-16T20:32:19+00:00"},"quotes":"https://x.com/i/status/1968050334707994814","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Every human gets an emblem at birth, which they can cash in--only once--to say: "Everyone must read this book.". There's too many One Books to read; still, it's a strong once-in-a-lifetime statement. I'm cashing in my emblem: Everyone must read this book.
+> https://t.co/FYeSbXTWGS
+
+**Quote** · <https://x.com/i/status/1968050334707994814>
+
+**Reposted by** @ESYudkowsky · repost time unknown
+
+**Links** · <https://t.co/FYeSbXTWGS> · <https://x.com/ESYudkowsky/status/1968050334707994814>
+
+**Quoted post** · @ESYudkowsky
+
+<!-- radar-text quote_post.text -->
+> "If Anyone Builds It, Everyone Dies" is now out.  Read it today if you want to see with fresh eyes what's truly there, before others try to prime your brain to see something else instead! https://t.co/mcEy1ZW8ab
+
+**Links** · <https://t.co/mcEy1ZW8ab>
+
+**Media** · <https://pbs.twimg.com/media/G0_pdgfWwAAY9dW.jpg>
 
 ## [@CSMFHT · 2025-09-17T11:00:28+00:00](<https://x.com/i/status/1968268813452886523>)
 
@@ -142975,10 +143398,12 @@
 
 ## [@_AashishReddy · 2026-11-21T14:14:29+00:00](<https://x.com/i/status/2124144421100822812>)
 
-<!-- radar-post {"author":{"handle":"_AashishReddy","id":"1401234244203073544","name":"Aashish Reddy"},"kind":"repost","links":["https://t.co/oATHqZKPfH","https://x.com/_AashishReddy/status/2070558216551878821?a=tSPknjgmPGQ8_AcyzDI&s=20"],"media":[{"height":1066,"id":"2124141954405412864","type":"photo","url":"https://pbs.twimg.com/media/HXp32nTWsAACWrd.jpg","width":1546},{"height":1298,"id":"2124142095594070016","type":"photo","url":"https://pbs.twimg.com/media/HXp3-1RWoAAnVi-.jpg","width":1662},{"height":1856,"id":"2124142643911307265","type":"photo","url":"https://pbs.twimg.com/media/HXp4ev6XsAEa9mk.jpg","width":1272},{"height":2088,"id":"2124143314853105664","type":"photo","url":"https://pbs.twimg.com/media/HXp5FzXXEAAx97a.jpg","width":938},{"height":2002,"id":"2124143991398572032","type":"photo","url":"https://pbs.twimg.com/media/HXp5tLsXoAAY-Yl.jpg","width":1142}],"post_id":"2124144421100822812","post_url":"https://x.com/i/status/2124144421100822812","posted_at":"2026-11-21T14:14:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_AashishReddy","id":"1401234244203073544","name":"Aashish Reddy"},"kind":"quote","post_id":"2070558216551878821","post_url":"https://x.com/i/status/2070558216551878821","posted_at":"2026-06-26T17:22:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2070551894674555081"},"quotes":"https://x.com/i/status/2070558216551878821","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"_AashishReddy","id":"1401234244203073544","name":"Aashish Reddy"},"kind":"repost","links":["https://t.co/oATHqZKPfH","https://x.com/_AashishReddy/status/2070558216551878821?a=tSPknjgmPGQ8_AcyzDI&s=20"],"media":[{"height":1066,"id":"2124141954405412864","type":"photo","url":"https://pbs.twimg.com/media/HXp32nTWsAACWrd.jpg","width":1546},{"height":1298,"id":"2124142095594070016","type":"photo","url":"https://pbs.twimg.com/media/HXp3-1RWoAAnVi-.jpg","width":1662},{"height":1856,"id":"2124142643911307265","type":"photo","url":"https://pbs.twimg.com/media/HXp4ev6XsAEa9mk.jpg","width":1272},{"height":2088,"id":"2124143314853105664","type":"photo","url":"https://pbs.twimg.com/media/HXp5FzXXEAAx97a.jpg","width":938},{"height":2002,"id":"2124143991398572032","type":"photo","url":"https://pbs.twimg.com/media/HXp5tLsXoAAY-Yl.jpg","width":1142}],"post_id":"2124144421100822812","post_url":"https://x.com/i/status/2124144421100822812","posted_at":"2026-11-21T14:14:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_AashishReddy","id":"1401234244203073544","name":"Aashish Reddy"},"kind":"quote","post_id":"2070558216551878821","post_url":"https://x.com/i/status/2070558216551878821","posted_at":"2026-06-26T17:22:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2070551894674555081"},"quotes":"https://x.com/i/status/2070558216551878821","reply_context":"link_only","reply_to":"https://x.com/i/status/2124137764379820276","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > Dwarkesh has been extremely sceptical of imminent intelligence explosions until basically the maths results. This has been extremely consistent, and it's conspicuous that he is now *updating* towards the Leopold position. There are memes about his obsession with continual learning as a bottleneck to models creating much economic value (https://t.co/oATHqZKPfH) and he has written and spoken about that and other scepticisms he has repeatedly
+
+**Reply to** · <https://x.com/i/status/2124137764379820276>
 
 **Quote** · <https://x.com/i/status/2070558216551878821>
 
@@ -177206,6 +177631,22 @@
 
 **Links** · <https://t.co/5Gq48pwk9B> · <https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&amp;s=46>
 
+## [@mustafasuleyman · 2026-12-08T14:02:59+00:00](<https://x.com/i/status/2130302120595181945>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130293578072993792","modified_at":"1970-01-01T00:00:00.000Z","title":"Governments must now define the safe frontier of AI development"},"author":{"handle":"mustafasuleyman","id":"2314443930","name":"Mustafa Suleyman"},"kind":"repost","links":["https://t.co/Ma8J7BR16t","https://x.com/i/article/2130293578072993792"],"post_id":"2130302120595181945","post_url":"https://x.com/i/status/2130302120595181945","posted_at":"2026-12-08T14:02:59+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/Ma8J7BR16t
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://t.co/Ma8J7BR16t> · <https://x.com/i/article/2130293578072993792>
+
+**Article** · Governments must now define the safe frontier of AI development
+
+<!-- radar-text article.preview_text -->
+> In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological
+
 ## [@AndrewCurran_ · 2026-12-08T14:13:05+00:00](<https://x.com/i/status/2130304662565957895>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/qIvB4trSop"],"media":[{"height":461,"id":"2130304659982372864","type":"photo","url":"https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg","width":998}],"post_id":"2130304662565957895","post_url":"https://x.com/i/status/2130304662565957895","posted_at":"2026-12-08T14:13:05+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -177355,62 +177796,6 @@
 > CLI that helps an AI agent sort, rename, and find files in a messy directory, with a reviewable plan and full undo - mondaychen/tidybot
 
 **Links** · <https://github.com/mondaychen/tidybot> · <https://t.co/kmeQYfmOsr>
-
-## [@robertwiblin · 2026-12-08T16:11:59+00:00](<https://x.com/i/status/2130334586580160748>)
-
-<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27","https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1","https://t.co/ICPuQUygrs","https://t.co/gkAuttIdlF","https://t.co/jQpWLbKtM6","https://t.co/r0AItmEwIQ","https://x.com/JakeMendel99/status/2130025439028772906","https://x.com/gavinlweinberg/status/2130096762077782163"],"media":[{"duration":165.5,"format":"video/mp4","height":1080,"id":"2130331416768491521","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130331416768491521/vid/avc1/1250x1080/rTt_nhviw7cabyd0.mp4","width":1250}],"post_id":"2130334586580160748","post_url":"https://x.com/i/status/2130334586580160748","posted_at":"2026-12-08T16:11:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> California is cracking down on AI building AI without human control.
->
-> SB27 would:
->
-> 1. limit compute going to AI R&amp;D
-> 2. require delays before new models can self-improve
-> 3. let both speed dials to be turned up + down
->
-> Support is v broad including the state AG (unusual).
->
-> LFG. To help:
->
-> 1. If you work in or around an AI company and want to brief lawmakers on the threat and how it can be best addressed, reach out to Gavin Weinberg (ex-Anthropic, newly at Encode) or Jake Mendel:
->
-> https://t.co/jQpWLbKtM6
->
-> https://t.co/gkAuttIdlF
->
-> 2. If you're a Californian please reach out to your elected representatives by phone or in person, try to speak with them as directly as possible, impressing on them how essential these rules are and advocating for them to, if anything, be strengthened.
->
-> 3. Otherwise, please do what you can to inform Californians, company staff, and people who can provide high-quality coverage, such as journalists.
->
-> ———
->
-> What exactly does the bill do?
->
-> For the few biggest labs it would:
->
-> 1. require monthly public reports on how they use their compute and how much AI is speeding up their own R&amp;D.
-> 2. cap the share of their compute that goes to R&amp;D.
-> 3. make them wait before using a newly trained model to help build the next one.
-> 4. give the Office of Emergency Services (OES) power to tighten all of this every three months.
->
-> Full text is here if you want to ask your AI about it: https://t.co/ICPuQUygrs
->
-> ———
->
-> Note there's another nice complementary bill, the ASSURE Act (AB1) which focuses on everything other than pacing the frontier. I'll discuss that in another post. AB1 bill text is here: https://t.co/r0AItmEwIQ
->
-> ———
->
-> FYI @EncodeAction @AGRobBonta @Thomas_Woodside @_NathanCalvin @SnehaRevanur @CASpeakerRivas @XavierBecerra @SenJoshBecker
-
-**Quote** · <https://x.com/i/status/2130017808431853857>
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
-**Links** · <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB27> · <https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1> · <https://t.co/ICPuQUygrs> · <https://t.co/gkAuttIdlF> · <https://t.co/jQpWLbKtM6> · <https://t.co/r0AItmEwIQ> · <https://x.com/JakeMendel99/status/2130025439028772906> · <https://x.com/gavinlweinberg/status/2130096762077782163>
-
-**Media** · <https://video.twimg.com/amplify_video/2130331416768491521/vid/avc1/1250x1080/rTt_nhviw7cabyd0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130331416768491521/img/GKUtyddgKfukzCEM.jpg>
 
 ## [@TomLatkowski · 2026-12-08T16:28:57+00:00](<https://x.com/i/status/2130338855144546697>)
 
