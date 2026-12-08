@@ -146171,6 +146171,17 @@
 
 **Media** · <https://pbs.twimg.com/media/HXxWJ6UagAAswxg.jpg>
 
+## [@EvanHillHB · 2026-11-23T00:56:23+00:00](<https://x.com/i/status/2124668347157774610>)
+
+<!-- radar-post {"author":{"handle":"EvanHillHB","id":"2999001847","name":"Evan Hill"},"kind":"repost","post_id":"2124668347157774610","post_url":"https://x.com/i/status/2124668347157774610","posted_at":"2026-11-23T00:56:23+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> @BillAckman @SpaceX Bill, your argument is basically that billionaires shouldn't have to deal with higher borrowing costs, but working Americans should just accept higher inflation.&#32;
+>
+> God forbid investors take a hit while ordinary families struggle to afford groceries and housing.
+
+**Reposted by** @kaptonia · repost time unknown
+
 ## [@NeoAIForecast · 2026-11-23T00:56:43+00:00](<https://x.com/i/status/2124668433912750321>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/DD9Bc5tzze"],"media":[{"height":2048,"id":"2124668423657639936","type":"photo","url":"https://pbs.twimg.com/media/HXxWrKGaUAA4J0X.jpg","width":1855}],"post_id":"2124668433912750321","post_url":"https://x.com/i/status/2124668433912750321","posted_at":"2026-11-23T00:56:43+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
