@@ -28,6 +28,7 @@ fi
     --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
 mkdir -p -- posts
 cp -- "$replay_dir/posts/"* posts/
+git rm -q --ignore-unmatch -- 'posts/*.jsonl'
 git add -- posts
 git rm -qr --ignore-unmatch -- catalog.json corpus range-observations samples
 if ! git diff --cached --quiet; then

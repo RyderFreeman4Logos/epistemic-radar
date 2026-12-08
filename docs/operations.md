@@ -61,7 +61,7 @@ latest queue counts with
 ## GitHub updates
 
 `tools/publish-corpus.sh` verifies that the destination is private and publishes
-one file per date under `posts/`, plus a small catalog and undated reposts.
+one Markdown file per date under `posts/`, plus a date index, a small JSON catalog, and undated reposts.
 The publisher checkout is `~/.local/state/epistemic-radar/publish`. Raw responses,
 retry state and DA09 working snapshots stay with the producer.
 

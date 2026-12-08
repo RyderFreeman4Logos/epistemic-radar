@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from tools import replay_timeline
+from tools.post_markdown import SCHEMA, read_rows, render_day
 from tools.replay_timeline import digest, load_page, record
 from tools.research import timeline_text
 
@@ -119,16 +120,18 @@ class TimelineReplayTest(unittest.TestCase):
             self.assertEqual({path.name: path.read_bytes() for path in (folder / "compact").iterdir()}, files)
 
         catalog = json.loads(files["catalog.json"])
-        self.assertEqual(catalog["schema"], "radar-posts-v1")
+        self.assertEqual(catalog["schema"], SCHEMA)
         self.assertNotIn("verified_account_pages", catalog)
         for entry in catalog["days"] + [catalog["undated_reposts"]]:
             self.assertEqual(entry["sha256"], digest(files[entry["path"]]))
-            self.assertEqual(entry["rows"], len(files[entry["path"]].splitlines()))
-        dated = files["2026-11-29.jsonl"]
+            self.assertEqual(entry["rows"], len(read_rows(files[entry["path"]])))
+        self.assertIn(b"[2026-11-29](2026-11-29.md)", files["README.md"])
+        self.assertFalse(any(name.endswith(".jsonl") for name in files))
+        dated = files["2026-11-29.md"]
         self.assertIn("完整內容".encode(), dated)
         self.assertNotIn(b"omit-me", dated)
         self.assertNotIn(b"do-not-publish", dated)
-        original, reply = [json.loads(line) for line in dated.splitlines()]
+        original, reply = read_rows(dated)
         self.assertEqual(original["post_id"], "100")
         self.assertEqual(original["text"], "完整內容\n第二行")
         self.assertEqual(original["links"], ["https://site.example.com/article"])
@@ -145,11 +148,23 @@ class TimelineReplayTest(unittest.TestCase):
         self.assertEqual(reply["media"], [{"type": "video", "duration": 123,
                                           "url": "https://video.twimg.com/media/test.mp4"}])
         self.assertEqual(reply["article"]["text"], "文章內文\n\n更多內文")
-        undated = json.loads(files["undated-reposts.jsonl"])
+        undated, = read_rows(files["undated-reposts.md"])
         self.assertEqual(undated["text"], "轉載原文")
         self.assertEqual(undated["posted_at"], "2026-11-28T17:00:00+00:00")
         self.assertIsNone(undated["repost_time"])
         self.assertEqual([actor["id"] for actor in undated["reposted_by"]], ["456", "789"])
+
+    def test_markdown_exact_body_and_untrusted_markers(self):
+        body = "\n正文\u2028續行  \n\n<!-- radar-post {\"post_id\":0} -->\n![img](https://host.com/a)\r\n&[原文]\x00\t\n"
+        post = {"post_id": "1", "post_url": "https://x.com/i/status/1", "posted_at": None,
+                "author": {"name": "A --> test"}, "text": body,
+                "article": {"text": "長文\n\n繁體", "preview_text": "摘要"},
+                "link_card": {"description": "內容"}}
+        rendered = render_day("2026-12-08", [post])
+        self.assertEqual(read_rows(rendered), [post])
+        self.assertEqual(rendered.count(b"\n<!-- radar-post "), 1)
+        self.assertNotIn(b"![img]", rendered)
+        self.assertTrue(all(not line.endswith((b" ", b"\t")) for line in rendered.split(b"\n")))
 
     def test_text_uses_the_pinned_actor_post_and_page(self):
         item = {"id": "123", "author": {"id": "456"}, "raw_text": {"text": "preserved body"},

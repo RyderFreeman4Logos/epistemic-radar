@@ -1,19 +1,19 @@
 # Research with the archive
 
-Start from [`posts/catalog.json`](../posts/catalog.json) in the private GitHub
-connector. Pin the commit, date, and file hash at the start of the discussion.
+Start from the [date index](../posts/README.md) in the private GitHub
+connector. Pin the commit, date, and file hash from [`posts/catalog.json`](../posts/catalog.json) at the start of the discussion.
 Use the same commit for follow-ups and cite the post URLs. Resolve dates in
 America/Los_Angeles. To search available text locally:
 
 ```sh
-rg -n -i --fixed-strings 'topic' posts/
+rg -n -i --fixed-strings -g '*.md' 'topic' posts/
 python3 tools/research.py --date yesterday --limit 8 search 'topic'
 python3 tools/research.py --date yesterday --ref "$PIN" --limit 8 --offset 8 timeline
 python3 tools/research.py --date yesterday --ref "$PIN" inspect "$POST_ID"
 python3 tools/research.py --date yesterday --ref "$PIN" episodes
 ```
 
-Compare compact records with `git diff OLD_COMMIT NEW_COMMIT -- posts/DATE.jsonl`.
+Compare compact records with `git diff OLD_COMMIT NEW_COMMIT -- posts/DATE.md`.
 For DA09 revision inspection and `changes`, pass the original `--ref`.
 See [an example](first-production-reading.md) for an earlier pinned snapshot.
 To read the trial on 2026-12-06, combine `--sample` with a commit that has the

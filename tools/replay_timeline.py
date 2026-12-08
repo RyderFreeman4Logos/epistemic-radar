@@ -13,8 +13,10 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 if __package__:
+    from .post_markdown import SCHEMA, render_day
     from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
 else:
+    from post_markdown import SCHEMA, render_day
     from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
 
 
@@ -23,7 +25,6 @@ POST_ID = re.compile(r"[0-9]{1,30}")
 HOST_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?", re.I)
 LOCAL_DOMAINS = {"alt", "example", "home", "internal", "invalid", "lan", "local", "localhost", "onion", "test"}
 MAX_PAGE_BYTES = 8 * 1024 * 1024
-POSTS_SCHEMA = "radar-posts-v1"
 
 
 def numeric_id(value):
@@ -322,9 +323,11 @@ def compact_rows(days, posts, dated, reposts, protected):
     return undated
 
 
-def write_rows(path, rows, *, ascii_only=True):
-    data = "".join(json.dumps(row, sort_keys=True, ensure_ascii=ascii_only, separators=(",", ":")) + "\n"
-                   for row in rows).encode("utf-8", errors="backslashreplace")
+def write_rows(output, title, rows, *, compact):
+    path = output / f"{title}.{'md' if compact else 'jsonl'}"
+    data = render_day(title, rows) if compact else "".join(
+        json.dumps(row, sort_keys=True, separators=(",", ":")) + "\n" for row in rows
+    ).encode("utf-8")
     temporary = path.with_suffix(".next")
     temporary.write_bytes(data)
     temporary.replace(path)
@@ -384,19 +387,27 @@ def run(archive, watch_keys, output, *, compact=False):
     undated = compact_rows(days, posts, dated, reposts, protected) if compact else [reposts[key] for key in sorted(reposts)]
     output.mkdir(parents=True, exist_ok=True)
     catalog = {
-        "schema": POSTS_SCHEMA if compact else "radar-timeline-observations-v1",
+        "schema": SCHEMA if compact else "radar-timeline-observations-v1",
         "timezone": TIMEZONE,
         "target_accounts": len(keys),
         "accounts_with_verified_pages": len(accounts),
         "coverage": "partial",
         "days": [
-            {"date": day, **write_rows(output / f"{day}.jsonl", sorted(
-                items.values(), key=lambda item: (item["posted_at"], item["post_url"])), ascii_only=not compact)}
+            {"date": day, **write_rows(output, day, sorted(
+                items.values(), key=lambda item: (item["posted_at"], item["post_url"])), compact=compact)}
             for day, items in days.items()
         ],
-        "undated_reposts": write_rows(output / "undated-reposts.jsonl", undated, ascii_only=not compact),
+        "undated_reposts": write_rows(output, "undated-reposts", undated, compact=compact),
     }
-    if not compact:
+    if compact:
+        days_index = "".join(f"- [{entry['date']}]({entry['path']}) · {entry['rows']} 条\n"
+                             for entry in reversed(catalog["days"]))
+        (output / "README.md").write_text(
+            "# 推文目录\n\n按洛杉矶日期归档。推文标题里的时间使用 UTC。\n\n"
+            f"{days_index}\n[转发时间未知](undated-reposts.md) · {len(undated)} 条\n",
+            encoding="utf-8",
+        )
+    else:
         catalog.update(verified_account_pages=len(pages) - excluded, excluded_account_pages=excluded)
     write_json(output / "catalog.json", catalog)
     undated_label = "records" if compact else "observations"
@@ -409,6 +420,6 @@ if __name__ == "__main__":
     parser.add_argument("--archive", type=Path, required=True)
     parser.add_argument("--watch-keys", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--compact", action="store_true", help="write searchable public post JSONL")
+    parser.add_argument("--compact", action="store_true", help="write searchable Markdown for public posts")
     args = parser.parse_args()
     run(args.archive, args.watch_keys, args.output, compact=args.compact)

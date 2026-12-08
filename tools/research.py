@@ -14,9 +14,11 @@ import tomllib
 from zoneinfo import ZoneInfo
 
 if __package__:
+    from .post_markdown import SCHEMA, read_rows
     from .replay_timeline import load_page, record
     from .sync_corpus import TIMEZONE, checked_id, digest, program_links, read_cli, reader_export
 else:
+    from post_markdown import SCHEMA, read_rows
     from replay_timeline import load_page, record
     from sync_corpus import TIMEZONE, checked_id, digest, program_links, read_cli, reader_export
 
@@ -195,8 +197,8 @@ def timeline_text(blobs, row, day, chars, pages):
 def timeline_slice(args, ref, day, compact=None):
     folder = "posts" if compact is not None else "range-observations"
     catalog = compact if compact is not None else read_file(args.checkout, ref, f"{folder}/catalog.json")
-    schema = "radar-posts-v1" if compact is not None else "radar-timeline-observations-v1"
-    if catalog["schema"] != schema or catalog["timezone"] != TIMEZONE:
+    schemas = (SCHEMA, "radar-posts-v1") if compact is not None else ("radar-timeline-observations-v1",)
+    if catalog["schema"] not in schemas or catalog["timezone"] != TIMEZONE:
         raise ValueError("invalid timeline catalog")
     entry = next((entry for entry in catalog["days"] if entry["date"] == day), None)
     result = {"commit": ref, "date": day, "timezone": TIMEZONE, "coverage": catalog["coverage"],
@@ -204,13 +206,14 @@ def timeline_slice(args, ref, day, compact=None):
               "target_accounts": catalog["target_accounts"]}
     if entry is None:
         return {**result, "gap": "date_not_in_timeline_index"}
-    path = f"{day}.jsonl"
+    markdown = catalog["schema"] == SCHEMA
+    path = f"{day}.{'md' if markdown else 'jsonl'}"
     if entry["path"] != path:
         raise ValueError("timeline catalog path does not match the date")
     raw = read_file(args.checkout, ref, f"{folder}/{path}", raw=True)
     if digest(raw) != entry["sha256"]:
         raise ValueError("timeline index hash mismatch")
-    rows = [json.loads(line) for line in raw.splitlines()]
+    rows = read_rows(raw) if markdown else [json.loads(line) for line in raw.splitlines()]
     if len(rows) != entry["rows"]:
         raise ValueError("timeline index row count mismatch")
     if args.command == "overview":
