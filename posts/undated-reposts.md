@@ -106738,6 +106738,46 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2115576918296928256/vid/avc1/3840x2160/XqZ-MGeOEqOxRlON.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2115576918296928256/img/morX8fRI9g_-J_wY.jpg>
 
+## [@pratikg · 2026-10-28T23:20:04+00:00](<https://x.com/i/status/2115584411567866147>)
+
+<!-- radar-post {"author":{"handle":"pratikg","id":"20376668","name":"Pratik Gandhi"},"kind":"repost","media":[{"height":2000,"id":"2115583286466781184","type":"photo","url":"https://pbs.twimg.com/media/HVwPykqbIAAio-1.jpg","width":1600}],"post_id":"2115584411567866147","post_url":"https://x.com/i/status/2115584411567866147","posted_at":"2026-10-28T23:20:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pratikg","id":"20376668","name":"Pratik Gandhi"},"kind":"original","media":[{"height":1540,"id":"2115512391790444544","type":"photo","url":"https://pbs.twimg.com/media/HVvPT9abQAAOD2k.jpg","width":2302}],"post_id":"2115513109859471566","post_url":"https://x.com/i/status/2115513109859471566","posted_at":"2026-10-28T18:36:44+00:00"},"quotes":"https://x.com/i/status/2115513109859471566","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Should you buy a 512GB Mac Studio for Local AI? I ran the numbers before ordering one.
+>
+> 1) On token price alone, renting wins. At DeepSeek V4.1 Flash API rates, the Mac needs years of 24/7 output to pay for itself.
+>
+> 2) Price per token is the wrong way to judge it, though. In expensive housing markets, renting is cheaper month to month than owning, and people still buy for control and because a home holds value. The same logic applies to this machine.
+>
+> 3) It holds value. The 512GB M3 Ultra now resells for about twice what it cost new, because memory got scarce. If mine resells for even half, the real cost halves.
+>
+> 4) Nobody can take it away. API models get swapped, rate limited and refused mid-task. In June, access to two frontier models was cut off for almost three weeks. Weights on my desk stay put.
+>
+> 5) Zero-cost tokens change what you build. When every call costs nothing, agents can run all day and you can experiment freely. MacStories ran local agents 24/7 for 99 days at zero token cost.
+>
+> 6) It runs the big ones. DeepSeek V4.1 Flash (552B) and GLM-5.3 (744B) don’t fit in 256GB. In 512GB, each loads into one memory pool.
+>
+> So if you’d use it a few hours a week, rent. If you’d run it all day the moment it was free, buy.
+>
+> Go Local AI!
+
+**Quote** · <https://x.com/i/status/2115513109859471566>
+
+**Reposted by** @jun_song · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HVwPykqbIAAio-1.jpg>
+
+**Quoted post** · @pratikg
+
+<!-- radar-text quote_post.text -->
+> Alright! Just ordered the M5 Ultra Mac Studio 512GB!
+>
+> ~$37K CAD with taxes 🇨🇦
+>
+> Pickup December 17th
+
+**Media** · <https://pbs.twimg.com/media/HVvPT9abQAAOD2k.jpg>
+
 ## [@V_brigade_Eric · 2026-10-29T00:08:45+00:00](<https://x.com/i/status/2115596664052519212>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/APt8dnv9g6"],"media":[{"duration":43.233,"format":"video/mp4","height":1580,"id":"2115596591411380224","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115596591411380224/img/g2Mlsx1_4h18p0KH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115596591411380224/vid/avc1/1080x1580/YIEa0cYuH4rSLCr7.mp4","width":1080}],"post_id":"2115596664052519212","post_url":"https://x.com/i/status/2115596664052519212","posted_at":"2026-10-29T00:08:45+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -142772,6 +142812,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HXmw7jXaIAAe95x.jpg> · <https://pbs.twimg.com/media/HXmw7jVa4AA_dkP.jpg>
 
+## [@CNLiberalism · 2026-11-21T11:59:30+00:00](<https://x.com/i/status/2124110453366305256>)
+
+<!-- radar-post {"author":{"handle":"CNLiberalism","id":"865004396681207809","name":"New Liberals"},"kind":"repost","links":["https://t.co/5OKfQAy2bM"],"media":[{"height":1222,"id":"2124110444369416192","type":"photo","url":"https://pbs.twimg.com/media/HXpbMfRWEAAXVn_.jpg","width":1287}],"post_id":"2124110453366305256","post_url":"https://x.com/i/status/2124110453366305256","posted_at":"2026-11-21T11:59:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"marcjoffe","id":"18560905","name":"Marc Joffe"},"kind":"original","links":["https://t.co/VIWIQ0ZZqA"],"media":[{"height":183,"id":"2123615754100920320","type":"photo","url":"https://pbs.twimg.com/media/HXiZRuab0AAYGFz.png","width":1057}],"post_id":"2123615789706305651","post_url":"https://x.com/i/status/2123615789706305651","posted_at":"2026-11-20T03:13:53+00:00"},"quotes":"https://x.com/i/status/2123615789706305651","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/5OKfQAy2bM
+
+**Quote** · <https://x.com/i/status/2123615789706305651>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/5OKfQAy2bM>
+
+**Media** · <https://pbs.twimg.com/media/HXpbMfRWEAAXVn_.jpg>
+
+**Quoted post** · @marcjoffe
+
+<!-- radar-text quote_post.text -->
+> Today's Anthropic IPO will likely take care of California's $2 billion budget gap.
+>
+> Source: Claude https://t.co/VIWIQ0ZZqA
+
+**Links** · <https://t.co/VIWIQ0ZZqA>
+
+**Media** · <https://pbs.twimg.com/media/HXiZRuab0AAYGFz.png>
+
 ## [@shao__meng · 2026-11-21T12:31:14+00:00](<https://x.com/i/status/2124118436947034470>)
 
 <!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://openai.com/index/combatting-adversarial-distillation/","https://t.co/vkP4QzPDUD"],"media":[{"height":2400,"id":"2124118424737689600","type":"photo","url":"https://pbs.twimg.com/media/HXpidAdaMAAie2m.jpg","width":2400}],"post_id":"2124118436947034470","post_url":"https://x.com/i/status/2124118436947034470","posted_at":"2026-11-21T12:31:14+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -143622,6 +143688,26 @@
 **Reposted by** @AgentSparko · repost time unknown
 
 **Media** · <https://video.twimg.com/tweet_video/HXsA_LzXYAEtrgh.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HXsA_LzXYAEtrgh.jpg>
+
+## [@Nowooski · 2026-11-22T00:08:06+00:00](<https://x.com/i/status/2124293810499006631>)
+
+<!-- radar-post {"author":{"handle":"Nowooski","id":"20651841","name":"Wally Nowinski"},"kind":"repost","post_id":"2124293810499006631","post_url":"https://x.com/i/status/2124293810499006631","posted_at":"2026-11-22T00:08:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidsawyer1","id":"56293622","name":"David Sawyer"},"kind":"original","links":["https://t.co/XoAk5ycmCK"],"media":[{"height":600,"id":"2124266689244311552","type":"photo","url":"https://pbs.twimg.com/media/HXrpTIyaMAAn5eX.jpg","width":850}],"post_id":"2124266692004168096","post_url":"https://x.com/i/status/2124266692004168096","posted_at":"2026-11-21T22:20:20+00:00"},"quotes":"https://x.com/i/status/2124266692004168096","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Massive achievement that gets very little acknowledgment.
+
+**Quote** · <https://x.com/i/status/2124266692004168096>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @davidsawyer1
+
+<!-- radar-text quote_post.text -->
+> It’s still crazy to me that US carbon emissions per capita are the same today as they were in 1912. https://t.co/XoAk5ycmCK
+
+**Links** · <https://t.co/XoAk5ycmCK>
+
+**Media** · <https://pbs.twimg.com/media/HXrpTIyaMAAn5eX.jpg>
 
 ## [@shao__meng · 2026-11-22T00:53:44+00:00](<https://x.com/i/status/2124305296185303464>)
 
@@ -145027,14 +145113,14 @@
 
 ## [@ajeya_cotra · 2026-11-22T18:21:33+00:00](<https://x.com/i/status/2124568984343441794>)
 
-<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2124568984343441794","post_url":"https://x.com/i/status/2124568984343441794","posted_at":"2026-11-22T18:21:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124549218995949967","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2124568984343441794","post_url":"https://x.com/i/status/2124568984343441794","posted_at":"2026-11-22T18:21:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124549218995949967","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I'm very glad OpenAI took the step of publishing this information, and I hope other companies follow suit: perplexity is a natural metric to track and create limits around in many potential pacing regimes.
 
 **Quote** · <https://x.com/i/status/2124549218995949967>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 ## [@maggieNYT · 2026-11-22T18:27:13+00:00](<https://x.com/i/status/2124570413246337113>)
 
@@ -145836,6 +145922,31 @@
 > Text Generation model with 565B parameters. Download, explore files and run it on Hugging Face.
 
 **Links** · <https://arxiv.org/abs/2610.26825> · <https://huggingface.co/MemTensor/MemT-1.0-Pro> · <https://t.co/6nBlJ7fsvc> · <https://t.co/Qq7IOmFsQi>
+
+## [@AlecStapp · 2026-11-22T23:50:49+00:00](<https://x.com/i/status/2124651848007082160>)
+
+<!-- radar-post {"author":{"handle":"AlecStapp","id":"48111864","name":"Alec Stapp"},"kind":"repost","media":[{"height":914,"id":"2124649078466166785","type":"photo","url":"https://pbs.twimg.com/media/HXxFFHpWQAEWaLE.jpg","width":730},{"height":1365,"id":"2124649123173261313","type":"photo","url":"https://pbs.twimg.com/media/HXxFHuMWYAEHJNF.jpg","width":2048}],"post_id":"2124651848007082160","post_url":"https://x.com/i/status/2124651848007082160","posted_at":"2026-11-22T23:50:49+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 243 million gallons of untreated sewage spilled into the Potomac because repairs to the sewer pipe were delayed by permitting.
+>
+> The timeline shows why Congress needs to pass BAAJA:
+>
+> - 2018: DC Water asks the National Park Service to fast-track repairs (with a categorical exclusion under NEPA)
+>
+> - 2021: NPS rejects the request for a catex and decides that a full Environmental Assessment is needed
+>
+> - 2022: DC Water starts the environmental review process
+>
+> - 2026: The pipe collapses while repair work is still waiting for the permit
+>
+> Once the pipe broke, the emergency repairs took only 2 months to complete.
+>
+> BAAJA would exempt repair work on existing infrastructure from NEPA so this doesn't happen again.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HXxFFHpWQAEWaLE.jpg> · <https://pbs.twimg.com/media/HXxFHuMWYAEHJNF.jpg>
 
 ## [@Russwarne · 2026-11-23T00:02:00+00:00](<https://x.com/i/status/2124654662729257329>)
 
@@ -176985,6 +177096,20 @@
 
 **Links** · <https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844> · <https://t.co/fVG4RObli1> · <https://t.co/ht568LhOxk> · <https://www.misteye.io>
 
+## [@davidmanheim · 2026-12-08T11:19:34+00:00](<https://x.com/i/status/2130260996505944462>)
+
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","links":["https://t.co/cLsIauDsN1","https://x.com/KelseyTuoc/status/2130107248286548021"],"post_id":"2130260996505944462","post_url":"https://x.com/i/status/2130260996505944462","posted_at":"2026-12-08T11:19:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130107248286548021","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @KelseyTuoc @sethbannon And given that it was largely a factual dispute, people should now probably stop trusting the predictions of these VCs about which risks AI poses, and when, quite so much.
+> https://t.co/cLsIauDsN1
+
+**Quote** · <https://x.com/i/status/2130107248286548021>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/cLsIauDsN1> · <https://x.com/KelseyTuoc/status/2130107248286548021>
+
 ## [@carlquintanilla · 2026-12-08T13:04:52+00:00](<https://x.com/i/status/2130287497020104853>)
 
 <!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/TugBLVL7ry","https://t.co/z6OrunPJuY"],"media":[{"height":961,"id":"2130287493459144704","type":"photo","url":"https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg","width":1091}],"post_id":"2130287497020104853","post_url":"https://x.com/i/status/2130287497020104853","posted_at":"2026-12-08T13:04:52+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -177012,6 +177137,48 @@
 **Links** · <https://t.co/qIvB4trSop>
 
 **Media** · <https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg>
+
+## [@WaffoPancake · 2026-12-08T14:39:38+00:00](<https://x.com/i/status/2130311343282758143>)
+
+<!-- radar-post {"author":{"handle":"WaffoPancake","id":"2026193155243315200","name":"Waffo Pancake"},"kind":"repost","links":["http://waffo.ai","https://t.co/cIeKxnrDS9"],"media":[{"height":1448,"id":"2130309807139905536","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5Qa4AAIFn-.jpg","width":1086},{"height":1448,"id":"2130309807219539968","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5jaAAAT0Et.jpg","width":1086},{"height":1448,"id":"2130309807148281856","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5SasAAc1Jg.jpg","width":1086},{"height":1448,"id":"2130309807160909824","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5VbYAAtn2R.jpg","width":1086},{"height":1448,"id":"2130309807144046592","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5RaEAAevRI.jpg","width":1086},{"height":1448,"id":"2130309807160889344","type":"photo","url":"https://pbs.twimg.com/media/HZBhe5VbEAAI4cU.jpg","width":1086}],"post_id":"2130311343282758143","post_url":"https://x.com/i/status/2130311343282758143","posted_at":"2026-12-08T14:39:38+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> Waffo Pancake 11 月changelog来了 🥞
+> 挑了几点对独立开发者/初创团队最关心的更新👇
+>
+> 💰 多卖一点
+> 🅰️ 支付宝全量开放：不用报名，店铺审核通过就自动开通。国内用户可以用余额或绑定的银行卡直接付款，单笔最高 ¥30 万，退款不收手续费、实时到账
+>
+> 🌏 商品描述自动翻译 13 种语言：只写一遍，用户用什么语言打开收银台，就看到什么语言
+>
+> 🧪 新版收银台内测招募中：填信息、选支付方式、付款合成一页，步骤更少，中途流失也更少
+>
+> 🏦 收钱更顺
+> 🏢 支持提现到公司账户：美国、新加坡、中国香港、中国大陆的公司账户都能提。个人入驻的账户也可以转成公司主体，从副业到公司不用换平台
+>
+> 💸 可以同时提交多笔提现，不用等上一笔到账
+>
+> 🛡️ 风险看得见
+> 📋 客诉和拒付放在一个页面处理：哪些要处理、哪些 24 小时内到期、近 30 天的客诉率和拒付率，一页都能看到
+>
+> 🧭 每个订阅、每笔交易都有完整时间线：续费、扣款失败、取消原因按时间排好
+>
+> 🔐 敏感操作（比如提现）要二次验证，验证完自动接着做，已填的内容不会丢
+>
+> ⚡ 开发更快
+> ⌨️ 官方 CLI 上线：npm i -g @waffo/pancake-cli，你和你的 AI Coding Agent 都能直接在终端里管店铺、商品、优惠券和 Webhook
+>
+> 🪄 粘贴产品网址就能生成店铺，自动识别品牌风格，还会生成最多 10 个商品草稿
+>
+> 🔁 迁移工具新增支持 Dodo Payments 和 Lemon Squeezy，加上原来的 Stripe 和 Creem，一共 4 个平台
+>
+> 你只管做产品，收款交给我们 🥞 https://t.co/cIeKxnrDS9
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://waffo.ai> · <https://t.co/cIeKxnrDS9>
+
+**Media** · <https://pbs.twimg.com/media/HZBhe5Qa4AAIFn-.jpg> · <https://pbs.twimg.com/media/HZBhe5jaAAAT0Et.jpg> · <https://pbs.twimg.com/media/HZBhe5SasAAc1Jg.jpg> · <https://pbs.twimg.com/media/HZBhe5VbYAAtn2R.jpg> · <https://pbs.twimg.com/media/HZBhe5RaEAAevRI.jpg> · <https://pbs.twimg.com/media/HZBhe5VbEAAI4cU.jpg>
 
 ## [@ezraklein · 2026-12-08T15:05:55+00:00](<https://x.com/i/status/2130317957096149020>)
 
