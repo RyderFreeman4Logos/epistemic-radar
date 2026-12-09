@@ -179670,6 +179670,23 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4> · <https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg>
 
+## [@bozhou_ai · 2026-12-09T13:06:21+00:00](<https://x.com/i/status/2130650258594254944>)
+
+<!-- radar-post {"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["https://ipqc.cc/claude","https://t.co/B187LN2lB0","https://t.co/P33jsVzrNx"],"media":[{"height":2464,"id":"2130649495813939201","type":"photo","url":"https://pbs.twimg.com/media/HZGWbYLa4AEb1Sn.jpg","width":2826}],"post_id":"2130650258594254944","post_url":"https://x.com/i/status/2130650258594254944","posted_at":"2026-12-09T13:06:21+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 我觉得 Claude 对 IP 我觉得是有个基本线的，如果已经完成 kyc 的，只要检测达到个七八十分就可以了，我的这个已经支撑了快三个月了，还活着
+>
+> 大家也可以来测试一下自己的 ip，看看质量如何
+>
+> https://t.co/B187LN2lB0 https://t.co/P33jsVzrNx
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://ipqc.cc/claude> · <https://t.co/B187LN2lB0> · <https://t.co/P33jsVzrNx>
+
+**Media** · <https://pbs.twimg.com/media/HZGWbYLa4AEb1Sn.jpg>
+
 ## [@LeahLibresco · 2026-12-09T13:14:08+00:00](<https://x.com/i/status/2130652214506967411>)
 
 <!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","post_id":"2130652214506967411","post_url":"https://x.com/i/status/2130652214506967411","posted_at":"2026-12-09T13:14:08+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
