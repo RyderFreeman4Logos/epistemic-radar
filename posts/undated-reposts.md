@@ -179068,6 +179068,38 @@
 
 **Links** · <https://t.co/QSUvUPYgXo> · <https://techgov.intelligence.org/blog/sub-existential-ai-harms-we-might-see-in-the-next-year>
 
+## [@AbdulElSayed · 2026-12-08T23:43:24+00:00](<https://x.com/i/status/2130448188314468517>)
+
+<!-- radar-post {"author":{"handle":"AbdulElSayed","id":"35516339","name":"Dr. Abdul El-Sayed"},"kind":"repost","link_card":{"title":"AI Under Control","url":"https://abdulforsenate.com/2026/10/ai-under-control/"},"links":["https://abdulforsenate.com/2026/10/ai-under-control/","https://t.co/UBmjjJi72K"],"post_id":"2130448188314468517","post_url":"https://x.com/i/status/2130448188314468517","posted_at":"2026-12-08T23:43:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CNBC","id":"20402945","name":"CNBC"},"kind":"original","link_card":{"title":"Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation","url":"https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html?taid=6b17f2ff1808a30001e43723&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter"},"links":["https://t.co/TFO33PXldh","https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html?taid=6b17f2ff1808a30001e43723&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter"],"post_id":"2130273046363574714","post_url":"https://x.com/i/status/2130273046363574714","posted_at":"2026-12-08T12:07:27+00:00"},"quotes":"https://x.com/i/status/2130273046363574714","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is an existential threat to humanity. The time for words has long passed and the time for action is right now. Congress has to step up.&#32;
+>
+> We need to get AI Under Control. Read my plan here: https://t.co/UBmjjJi72K
+
+**Quote** · <https://x.com/i/status/2130273046363574714>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**AI Under Control**
+
+<!-- radar-text link_card.description -->
+> Get the latest news about Abdul El-Sayed campaign for US Senate.
+
+**Links** · <https://abdulforsenate.com/2026/10/ai-under-control/> · <https://t.co/UBmjjJi72K>
+
+**Quoted post** · @CNBC
+
+<!-- radar-text quote_post.text -->
+> Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation https://t.co/TFO33PXldh
+
+**Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation**
+
+<!-- radar-text quote_post.link_card.description -->
+> Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.
+
+**Links** · <https://t.co/TFO33PXldh> · <https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html?taid=6b17f2ff1808a30001e43723&amp;utm_campaign=trueanthem&amp;utm_content=main&amp;utm_medium=social&amp;utm_source=twitter>
+
 ## [@AnalysisOp · 2026-12-08T23:55:25+00:00](<https://x.com/i/status/2130451210222321751>)
 
 <!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
