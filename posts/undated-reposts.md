@@ -179449,6 +179449,17 @@
 
 **Reposted by** @V_brigade_Eric · repost time unknown
 
+## [@morallawwithin · 2026-12-09T07:44:17+00:00](<https://x.com/i/status/2130569205309432185>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2130569205309432185","post_url":"https://x.com/i/status/2130569205309432185","posted_at":"2026-12-09T07:44:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130373413974000057","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Really fantastic video. I’m scared. Whatever is to be said in favor of relatively safety-conscious AI labs, the fact remains that it seems most likely that, if they affect my life, it’ll be because they built the thing that kills me. That fact isn’t dispositive, I’m in principle sympathetic to the idea that making ASI as safely as you can before others do a worse job is fine. But still, when the most likely noticeable effect of your work on my life is that it kills me, you need really really strong evidence to stay on that course.
+
+**Quote** · <https://x.com/i/status/2130373413974000057>
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@dealignai · 2026-12-09T07:53:29+00:00](<https://x.com/i/status/2130571522268156092>)
 
 <!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","post_id":"2130571522268156092","post_url":"https://x.com/i/status/2130571522268156092","posted_at":"2026-12-09T07:53:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ronaldmannak","id":"14305290","name":"Ronald Mannak"},"kind":"original","media":[{"height":1536,"id":"2130538422834237440","type":"photo","url":"https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg","width":2048},{"height":1536,"id":"2130538422825885696","type":"photo","url":"https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg","width":2048}],"post_id":"2130540617612869864","post_url":"https://x.com/i/status/2130540617612869864","posted_at":"2026-12-09T05:50:41+00:00"},"quotes":"https://x.com/i/status/2130540617612869864","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
