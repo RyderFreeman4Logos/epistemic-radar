@@ -178017,7 +178017,7 @@
 
 ## [@RepCasar · 2026-12-08T13:35:36+00:00](<https://x.com/i/status/2130295229089763613>)
 
-<!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","links":["https://t.co/5Gq48pwk9B","https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&s=46"],"post_id":"2130295229089763613","post_url":"https://x.com/i/status/2130295229089763613","posted_at":"2026-12-08T13:35:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","links":["https://t.co/5Gq48pwk9B","https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&s=46"],"post_id":"2130295229089763613","post_url":"https://x.com/i/status/2130295229089763613","posted_at":"2026-12-08T13:35:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Good.
@@ -178030,7 +178030,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/5Gq48pwk9B> · <https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&amp;s=46>
 
@@ -178180,7 +178180,7 @@
 
 ## [@satyanadella · 2026-12-08T14:29:53+00:00](<https://x.com/i/status/2130308889682063790>)
 
-<!-- radar-post {"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","link_card":{"title":"AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog","url":"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},"links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/DPCB1dTIDT"],"post_id":"2130308889682063790","post_url":"https://x.com/i/status/2130308889682063790","posted_at":"2026-12-08T14:29:53+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","link_card":{"title":"AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog","url":"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},"links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/DPCB1dTIDT"],"post_id":"2130308889682063790","post_url":"https://x.com/i/status/2130308889682063790","posted_at":"2026-12-08T14:29:53+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it:
@@ -178193,7 +178193,7 @@
 >
 > Read more details from @BradSmi here: https://t.co/DPCB1dTIDT
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @robertwiblin, @EthanJPerez · repost time unknown
 
 **AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog**
 
@@ -179110,7 +179110,7 @@
 
 ## [@ben_j_todd · 2026-12-08T23:05:00+00:00](<https://x.com/i/status/2130438526068260896>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Tasks that were supposed to be "unverifiable" so AI wouldn't improve at them.
@@ -179119,7 +179119,7 @@
 >
 > LMCA is a benchmark of over a thousand conceptual arguments in decision theory, philosophy and AI safety created by the non-profit Redwood Research. Experts and AI are asked to score each argument, then the results are compared. It's on track to match expert performance in 2028.
 
-**Reposted by** @eli_lifland, @robbensinger · repost time unknown
+**Reposted by** @eli_lifland, @robbensinger, @robertwiblin · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg>
 
@@ -179258,7 +179258,7 @@
 
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > SB 27—the Keeping Humans in Control of AI Act—would pace the frontier of AI development by limiting the amount of compute developers can use for recursive self-improvement.
@@ -179267,7 +179267,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @KelseyTuoc, @EvanHub, @_NathanCalvin, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @EvanHub, @_NathanCalvin, @robertwiblin, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/AHVQ2qlSFU>
 
