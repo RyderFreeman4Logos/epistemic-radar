@@ -2725,7 +2725,7 @@
 
 ## [@ntmnatsumin · 2022-11-27T13:53:21+00:00](<https://x.com/i/status/1596864759047278593>)
 
-<!-- radar-post {"author":{"handle":"ntmnatsumin","id":"61170133","name":"ナツミ"},"kind":"repost","post_id":"1596864759047278593","post_url":"https://x.com/i/status/1596864759047278593","posted_at":"2022-11-27T13:53:21+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1596862079004463104","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"ntmnatsumin","id":"61170133","name":"ナツミ"},"kind":"repost","post_id":"1596864759047278593","post_url":"https://x.com/i/status/1596864759047278593","posted_at":"2022-11-27T13:53:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GFWfrog","id":"1239457591417171973","name":"墙国蛙哈哈🐸"},"kind":"original","links":["https://t.co/f16T3WB01T"],"media":[{"duration":30.695,"format":"video/mp4","height":1280,"id":"1596862004827983876","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1596862004827983876/pu/img/wQztMFq2BK6c21oY.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1596862004827983876/pu/vid/720x1280/w6B8TwM4yhx-7L8F.mp4","width":720}],"post_id":"1596862079004463104","post_url":"https://x.com/i/status/1596862079004463104","posted_at":"2022-11-27T13:42:42+00:00"},"quotes":"https://x.com/i/status/1596862079004463104","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 哇⋯
@@ -2733,6 +2733,18 @@
 **Quote** · <https://x.com/i/status/1596862079004463104>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Quoted post** · @GFWfrog
+
+<!-- radar-text quote_post.text -->
+> 2022年的上海，再次出现了一个螳臂当车的歹徒
+>
+> #TankMan2022&#32;
+> #TankManInShanghai https://t.co/f16T3WB01T
+
+**Links** · <https://t.co/f16T3WB01T>
+
+**Media** · <https://video.twimg.com/ext_tw_video/1596862004827983876/pu/vid/720x1280/w6B8TwM4yhx-7L8F.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/1596862004827983876/pu/img/wQztMFq2BK6c21oY.jpg>
 
 ## [@evilinside44 · 2022-11-27T14:14:15+00:00](<https://x.com/i/status/1596870018536701952>)
 
@@ -2965,10 +2977,12 @@
 
 ## [@Hijackpot7 · 2022-12-09T09:35:49+00:00](<https://x.com/i/status/1601148602109530112>)
 
-<!-- radar-post {"author":{"handle":"Hijackpot7","id":"1540630832468992001","name":"下課"},"kind":"repost","post_id":"1601148602109530112","post_url":"https://x.com/i/status/1601148602109530112","posted_at":"2022-12-09T09:35:49+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Hijackpot7","id":"1540630832468992001","name":"下課"},"kind":"repost","post_id":"1601148602109530112","post_url":"https://x.com/i/status/1601148602109530112","posted_at":"2022-12-09T09:35:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1601082192511180801","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @jike_collection b组用处真的很多，治口腔溃疡，治脱发掉发，还一定程度上治抑郁，缓解焦虑，而且它虽说一天最多吃的有指定剂量，但是我之前生病时医生告诉我你多吃点没关系，我就一把一把的吃，除了尿黄没别的副作用，反而E吃多了会头晕得洗胃……
+
+**Reply to** · <https://x.com/i/status/1601082192511180801>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
