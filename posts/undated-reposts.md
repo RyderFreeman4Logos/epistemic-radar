@@ -175734,6 +175734,34 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@w01fe · 2026-12-07T16:35:55+00:00](<https://x.com/i/status/2129978219168477372>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","link_card":{"title":"OpenAI’s chief scientist: “We must establish a stopping point”","url":"https://t.co/eH59TIbPpu"},"links":["https://t.co/eH59TIbPpu","https://t.co/yWLTBCWIL0","https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"],"post_id":"2129978219168477372","post_url":"https://x.com/i/status/2129978219168477372","posted_at":"2026-12-07T16:35:55+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Some quotes from @merettm (OpenAI's Chief Scientist) in a recent interview on recent progress, and what it means for RSI and pacing https://t.co/yWLTBCWIL0&#32;
+>
+> “I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model ... produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate”
+>
+> "This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.”
+>
+> “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.”
+>
+> “I think the approach we need to take is to not train things that we cannot control.”
+>
+> “We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.”
+>
+> Thanks Jakub!
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**OpenAI’s chief scientist: “We must establish a stopping point”**
+
+<!-- radar-text link_card.description -->
+> A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.
+
+**Links** · <https://t.co/eH59TIbPpu> · <https://t.co/yWLTBCWIL0> · <https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/>
+
 ## [@albrgr · 2026-12-07T16:45:51+00:00](<https://x.com/i/status/2129980722178109750>)
 
 <!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","links":["https://t.co/WEYZkXtc6v","https://x.com/coeff_giving/status/2129944671984201885"],"post_id":"2129980722178109750","post_url":"https://x.com/i/status/2129980722178109750","posted_at":"2026-12-07T16:45:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"coeff_giving","id":"2480758555","name":"Coefficient Giving"},"kind":"original","links":["https://coefficientgiving.org/funds/generic-drug-repurposing/?utm_partner=cg&utm_medium=organic-social&utm_source=twitter.com&utm_campaign=gdr-fund-2026","https://coefficientgiving.org/research/announcing-the-generic-drug-repurposing-fund/","https://t.co/BveEWvn8jK","https://t.co/xiZgijNY2a"],"media":[{"height":2215,"id":"2129944664333791233","type":"photo","url":"https://pbs.twimg.com/media/HY8VYyTasAEU7y7.jpg","width":4724}],"post_id":"2129944671984201885","post_url":"https://x.com/i/status/2129944671984201885","posted_at":"2026-12-07T14:22:36+00:00"},"quotes":"https://x.com/i/status/2129944671984201885","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -179605,6 +179633,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HZGAyYfbUAA-AFS.png>
 
+## [@LeahLibresco · 2026-12-09T13:14:08+00:00](<https://x.com/i/status/2130652214506967411>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","post_id":"2130652214506967411","post_url":"https://x.com/i/status/2130652214506967411","posted_at":"2026-12-09T13:14:08+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> HAPPY SMALLPOX ERADICATION DAY!
+>
+> (the Global Commission for the Certification of Smallpox Eradication published their report on December 9th 1979)
+>
+> We've made a lot of creatures extinct by accident.
+> We should do a few on purpose.
+>
+> 👀 👉 🦟
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@Winnerhyper · 2026-12-09T14:00:30+00:00](<https://x.com/i/status/2130663882574225414>)
 
 <!-- radar-post {"author":{"handle":"Winnerhyper","id":"1821786286979682304","name":"邱紹祐 憲政實踐家"},"kind":"repost","media":[{"height":1402,"id":"2130663878702874625","type":"photo","url":"https://pbs.twimg.com/media/HZGjgknXQAEs6dp.jpg","width":1122}],"post_id":"2130663882574225414","post_url":"https://x.com/i/status/2130663882574225414","posted_at":"2026-12-09T14:00:30+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -179646,6 +179690,37 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZGjgknXQAEs6dp.jpg>
+
+## [@AlexanderMcCoy4 · 2026-12-09T14:01:28+00:00](<https://x.com/i/status/2130664129652306279>)
+
+<!-- radar-post {"author":{"handle":"AlexanderMcCoy4","id":"956779022","name":"Alexander McCoy"},"kind":"repost","link_card":{"title":"China says it backs global framework for AI safety","url":"https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety"},"links":["https://t.co/DU5B3sIz30","https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety"],"post_id":"2130664129652306279","post_url":"https://x.com/i/status/2130664129652306279","posted_at":"2026-12-09T14:01:28+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> *** China says it backs global framework for AI safety***
+>
+> “We must accurately gauge the appropriate level of regulation and governance and promptly improve measures to prevent it from getting out of control," ministry spokeswoman Mao Ning told a news briefing, when asked about Amodei's comments.
+>
+> "We advocate for the creation of a global governance framework based on broad consensus, working together to ensure that AI remains safe, reliable and under control," she said.
+>
+> https://t.co/DU5B3sIz30
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**China says it backs global framework for AI safety**
+
+<!-- radar-text link_card.description -->
+> Beijing has said it agrees with calls to make sure artificial intelligence remains safe and under control, following Anthropic CEO Dario Amodei’s call for a global pause or slowdown involving China.
+
+**Links** · <https://t.co/DU5B3sIz30> · <https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety>
+
+## [@Thomas_Woodside · 2026-12-09T14:47:57+00:00](<https://x.com/i/status/2130675827583144336>)
+
+<!-- radar-post {"author":{"handle":"Thomas_Woodside","id":"2584689248","name":"Thomas Woodside 🫜"},"kind":"repost","post_id":"2130675827583144336","post_url":"https://x.com/i/status/2130675827583144336","posted_at":"2026-12-09T14:47:57+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Applications are currently open for four important AI safety relevant positions in the New York Attorney General’s Office. I think these could be very impactful roles if you're NYC based or open to moving!🧵
+
+**Reposted by** @TheZvi · repost time unknown
 
 ## [@cskun1989 · 2026-12-09T14:49:56+00:00](<https://x.com/i/status/2130676324054487160>)
 
