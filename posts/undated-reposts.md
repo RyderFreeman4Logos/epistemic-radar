@@ -178268,6 +178268,21 @@
 <!-- radar-text article.preview_text -->
 > 本文译自 Addy Osmani（@addyosmani）于 2026 年 12 月 8 日发布于 X 的长文 Good writing, with or without an agent（原文链接）。
 
+## [@HarryStoltz1 · 2026-12-08T15:21:43+00:00](<https://x.com/i/status/2130321935351308768>)
+
+<!-- radar-post {"author":{"handle":"HarryStoltz1","id":"727955767567884289","name":"Harry Stoltz"},"kind":"repost","links":["https://archive.mpim-bonn.mpg.de/id/eprint/3822/1/preprint_2008_63.pdf","https://t.co/Z7uknJRW5f","https://t.co/fsSx84yc8p"],"media":[{"height":382,"id":"2130321469557084160","type":"photo","url":"https://pbs.twimg.com/media/HZBsFvJWkAAf4yR.png","width":1464}],"post_id":"2130321935351308768","post_url":"https://x.com/i/status/2130321935351308768","posted_at":"2026-12-08T15:21:43+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Apropos of nothing, it might be a good time to catch up on some F1
+>
+> https://t.co/Z7uknJRW5f https://t.co/fsSx84yc8p
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://archive.mpim-bonn.mpg.de/id/eprint/3822/1/preprint_2008_63.pdf> · <https://t.co/Z7uknJRW5f> · <https://t.co/fsSx84yc8p>
+
+**Media** · <https://pbs.twimg.com/media/HZBsFvJWkAAf4yR.png>
+
 ## [@gabu3d_pl · 2026-12-08T15:35:33+00:00](<https://x.com/i/status/2130325416095470032>)
 
 <!-- radar-post {"author":{"handle":"gabu3d_pl","id":"2248718098","name":"Gabu"},"kind":"repost","links":["https://t.co/Xq1a4cNhLy"],"media":[{"height":321,"id":"2130325256162197504","type":"photo","url":"https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg","width":922}],"post_id":"2130325416095470032","post_url":"https://x.com/i/status/2130325416095470032","posted_at":"2026-12-08T15:35:33+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -179024,7 +179039,7 @@
 
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > SB 27—the Keeping Humans in Control of AI Act—would pace the frontier of AI development by limiting the amount of compute developers can use for recursive self-improvement.
@@ -179033,7 +179048,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @KelseyTuoc, @EvanHub, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @EvanHub, @_NathanCalvin, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/AHVQ2qlSFU>
 
