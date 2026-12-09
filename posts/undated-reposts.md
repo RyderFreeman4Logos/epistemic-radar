@@ -177648,6 +177648,15 @@
 
 **Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
+## [@summerAI_O · 2026-12-08T08:49:13+00:00](<https://x.com/i/status/2130223160624865575>)
+
+<!-- radar-post {"author":{"handle":"summerAI_O","id":"1716717936675864576","name":"summer"},"kind":"repost","post_id":"2130223160624865575","post_url":"https://x.com/i/status/2130223160624865575","posted_at":"2026-12-08T08:49:13+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> tokenをpixelにするとGTX1660superで80ktoken/sで学習できるで
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@lilpump · 2026-12-08T09:08:00+00:00](<https://x.com/i/status/2130227886078689765>)
 
 <!-- radar-post {"author":{"handle":"lilpump","id":"770949865169883136","name":"Lil Pump"},"kind":"repost","post_id":"2130227886078689765","post_url":"https://x.com/i/status/2130227886078689765","posted_at":"2026-12-08T09:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -177846,6 +177855,19 @@
 **Links** · <https://t.co/GzS8BW5wlL>
 
 **Media** · <https://video.twimg.com/amplify_video/2130283186949173249/vid/avc1/1080x1440/cbb0stIKYxFSsaiU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130283186949173249/img/trSUoRIMEV3aPoyb.jpg>
+
+## [@WeightSpaceLabs · 2026-12-08T13:00:02+00:00](<https://x.com/i/status/2130286280332505465>)
+
+<!-- radar-post {"author":{"handle":"WeightSpaceLabs","id":"2086497513167589376","name":"Weight Space Labs"},"kind":"repost","links":["http://weightspacelabs.ai/theta","https://t.co/4ql4Xf4OBH"],"media":[{"duration":75,"format":"video/mp4","height":1080,"id":"2130272626006265857","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130272626006265857/img/KsZauB8BhQlDonW-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130272626006265857/vid/avc1/1080x1080/WLNB7JAbTAhqgyxL.mp4","width":1080}],"post_id":"2130286280332505465","post_url":"https://x.com/i/status/2130286280332505465","posted_at":"2026-12-08T13:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 1/ Today we release Theta, the first foundation model of neural networks. It reads and writes neural network weights. Trained on 50,000 Hugging Face models, it maps any network into one latent space to embed, refine and optimize it. Theta model sizes are 200M / 1B / 3B. https://t.co/4ql4Xf4OBH
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <http://weightspacelabs.ai/theta> · <https://t.co/4ql4Xf4OBH>
+
+**Media** · <https://video.twimg.com/amplify_video/2130272626006265857/vid/avc1/1080x1080/WLNB7JAbTAhqgyxL.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130272626006265857/img/KsZauB8BhQlDonW-.jpg>
 
 ## [@carlquintanilla · 2026-12-08T13:04:52+00:00](<https://x.com/i/status/2130287497020104853>)
 
@@ -178074,6 +178096,20 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBhe5Qa4AAIFn-.jpg> · <https://pbs.twimg.com/media/HZBhe5jaAAAT0Et.jpg> · <https://pbs.twimg.com/media/HZBhe5SasAAc1Jg.jpg> · <https://pbs.twimg.com/media/HZBhe5VbYAAtn2R.jpg> · <https://pbs.twimg.com/media/HZBhe5RaEAAevRI.jpg> · <https://pbs.twimg.com/media/HZBhe5VbEAAI4cU.jpg>
 
+## [@micahgallen · 2026-12-08T15:00:02+00:00](<https://x.com/i/status/2130316480596095157>)
+
+<!-- radar-post {"author":{"handle":"micahgallen","id":"881650677797330944","name":"Micah G. Allen"},"kind":"repost","links":["https://doi.org/10.1162/IMAG.a.1467","https://t.co/bSbFd9bHp2"],"media":[{"height":853,"id":"2130316477530030080","type":"photo","url":"https://pbs.twimg.com/media/HZBnjKZWwAA81tl.png","width":1200}],"post_id":"2130316480596095157","post_url":"https://x.com/i/status/2130316480596095157","posted_at":"2026-12-08T15:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Physiological and behavioral signals predict subsequent brain activity more strongly than the reverse, revealing a directional asymmetry in brain,body coupling. This predictive hierarchy remains stable whether subjects are at rest or actively listening to a story, suggesting that cognitive engagement does not fundamentally reconfigure these endogenous dynamics.
+> https://t.co/bSbFd9bHp2
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://doi.org/10.1162/IMAG.a.1467> · <https://t.co/bSbFd9bHp2>
+
+**Media** · <https://pbs.twimg.com/media/HZBnjKZWwAA81tl.png>
+
 ## [@ezraklein · 2026-12-08T15:05:55+00:00](<https://x.com/i/status/2130317957096149020>)
 
 <!-- radar-post {"author":{"handle":"ezraklein","id":"18622869","name":"Ezra Klein"},"kind":"repost","links":["https://t.co/PQmDH6vFNC"],"media":[{"duration":145.562,"format":"video/mp4","height":1920,"id":"2130317879379640320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4","width":1080}],"post_id":"2130317957096149020","post_url":"https://x.com/i/status/2130317957096149020","posted_at":"2026-12-08T15:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -178088,6 +178124,22 @@
 **Links** · <https://t.co/PQmDH6vFNC>
 
 **Media** · <https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg>
+
+## [@PandaTalk8 · 2026-12-08T15:07:40+00:00](<https://x.com/i/status/2130318398865166637>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130318234813607939","modified_at":"1970-01-01T00:00:00.000Z","title":"无论有没有 AI Agent，好文章都长什么样"},"author":{"handle":"PandaTalk8","id":"885086674828578816","name":"Mr Panda"},"kind":"repost","links":["https://t.co/kvIjSlFUHU","https://x.com/i/article/2130318234813607939"],"post_id":"2130318398865166637","post_url":"https://x.com/i/status/2130318398865166637","posted_at":"2026-12-08T15:07:40+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 翻译了 @addyosmani 的新文章《无论有没有 AI Agent，好文章都长什么样》：好文章必须有用、清晰、且属于你——而只有最后一点，是模型永远够不到的。 https://t.co/kvIjSlFUHU
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/kvIjSlFUHU> · <https://x.com/i/article/2130318234813607939>
+
+**Article** · 无论有没有 AI Agent，好文章都长什么样
+
+<!-- radar-text article.preview_text -->
+> 本文译自 Addy Osmani（@addyosmani）于 2026 年 12 月 8 日发布于 X 的长文 Good writing, with or without an agent（原文链接）。
 
 ## [@gabu3d_pl · 2026-12-08T15:35:33+00:00](<https://x.com/i/status/2130325416095470032>)
 
@@ -178616,6 +178668,25 @@
 **Quote** · <https://x.com/i/status/2130399992393458108>
 
 **Reposted by** @tszzl · repost time unknown
+
+## [@ben_j_todd · 2026-12-08T22:41:45+00:00](<https://x.com/i/status/2130432672292122705>)
+
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://benjamintodd.org/p/verifiable-tasks","https://t.co/Qg2mnJ755c"],"media":[{"height":1228,"id":"2130432555073806336","type":"photo","url":"https://pbs.twimg.com/media/HZDRHw8aIAA86Rx.jpg","width":1248}],"post_id":"2130432672292122705","post_url":"https://x.com/i/status/2130432672292122705","posted_at":"2026-12-08T22:41:45+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Feels like one of the most important things I've written:
+>
+> The most common argument I hear against imminent superintelligence is that AI is only improving at "verifiable" tasks like maths and coding.
+>
+> This seems pretty badly wrong. I gathered all the evidence in one place:&#32;&#32;
+>
+> https://t.co/Qg2mnJ755c
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://benjamintodd.org/p/verifiable-tasks> · <https://t.co/Qg2mnJ755c>
+
+**Media** · <https://pbs.twimg.com/media/HZDRHw8aIAA86Rx.jpg>
 
 ## [@w01fe · 2026-12-08T23:02:03+00:00](<https://x.com/i/status/2130437782791413998>)
 
