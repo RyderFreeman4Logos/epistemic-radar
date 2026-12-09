@@ -174788,7 +174788,7 @@
 
 ## [@Kenntnis22 · 2026-12-07T05:00:00+00:00](<https://x.com/i/status/2129803089381097699>)
 
-<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2129803089381097699","post_url":"https://x.com/i/status/2129803089381097699","posted_at":"2026-12-07T05:00:00+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2010742786430021632","modified_at":"1970-01-01T00:00:00.000Z","title":"How to fix your entire life in 1 day"},"author":{"handle":"thedankoe","id":"256523056","name":"DAN KOE"},"kind":"original","links":["https://t.co/7l7Jef99QZ"],"post_id":"2010751592346030461","post_url":"https://x.com/i/status/2010751592346030461","posted_at":"2026-01-12T16:31:52+00:00"},"quotes":"https://x.com/i/status/2010751592346030461","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2129803089381097699","post_url":"https://x.com/i/status/2129803089381097699","posted_at":"2026-12-07T05:00:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2010751592346030461","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 你指望一天修好自己的人生❓超3亿流量爆文粗制滥造成功学鬼话
@@ -174822,19 +174822,6 @@
 **Quote** · <https://x.com/i/status/2010751592346030461>
 
 **Reposted by** @22HomoPoliticus · repost time unknown
-
-**Quoted post** · @thedankoe
-
-<!-- radar-text quote_post.text -->
-> https://t.co/7l7Jef99QZ
-
-**Links** · <https://t.co/7l7Jef99QZ>
-
-**Article** · How to fix your entire life in 1 day
-
-<!-- radar-text quote_post.article.preview_text -->
-> If you're anything like me, you think new years resolutions are stupid.
-> Because most people go about changing their lives in the completely wrong way. They create these resolutions because everyone
 
 ## [@RJDAIGOGO · 2026-12-07T05:02:06+00:00](<https://x.com/i/status/2129803616915787971>)
 
@@ -178854,7 +178841,7 @@
 
 ## [@cuellar_mfc · 2026-12-08T23:30:56+00:00](<https://x.com/i/status/2130445052577210640>)
 
-<!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","post_id":"2130445052577210640","post_url":"https://x.com/i/status/2130445052577210640","posted_at":"2026-12-08T23:30:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"}]} -->
+<!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","post_id":"2130445052577210640","post_url":"https://x.com/i/status/2130445052577210640","posted_at":"2026-12-08T23:30:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"}]} -->
 
 <!-- radar-text text -->
 > My home state of California has long led on AI safety. Like Dario, I’m glad to see legislators taking up this work with serious ambition and urgency to raise the bar on safety for the industry, and I commend them and the CA Attorney General for their leadership on this issue. We’re still getting into the details, but Dario lays out some of what we like in these bills.&#32;
@@ -178863,7 +178850,7 @@
 
 **Quote** · <https://x.com/i/status/2130409054237298715>
 
-**Reposted by** @DarioAmodei · repost time unknown
+**Reposted by** @EvanHub, @DarioAmodei · repost time unknown
 
 ## [@aaronscher · 2026-12-08T23:39:35+00:00](<https://x.com/i/status/2130447229122912757>)
 
@@ -178911,7 +178898,7 @@
 
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > SB 27—the Keeping Humans in Control of AI Act—would pace the frontier of AI development by limiting the amount of compute developers can use for recursive self-improvement.
@@ -178920,7 +178907,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @EvanHub · repost time unknown
 
 **Links** · <https://t.co/AHVQ2qlSFU>
 
