@@ -179754,6 +179754,30 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg> · <https://www.youtube.com/embed/NQP5o3XYWg4> · <https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg>
 
+## [@w01fe · 2026-12-09T16:26:17+00:00](<https://x.com/i/status/2130700571103617189>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2130700571103617189","post_url":"https://x.com/i/status/2130700571103617189","posted_at":"2026-12-09T16:26:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DarrielleFairTV","id":"1677424728124866562","name":"Darrielle Fair"},"kind":"original","media":[{"duration":70.987,"format":"video/mp4","height":1080,"id":"2130398845460959232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4","width":1920}],"post_id":"2130399371640619043","post_url":"https://x.com/i/status/2130399371640619043","posted_at":"2026-12-08T20:29:25+00:00"},"quotes":"https://x.com/i/status/2130399371640619043","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> It is critically important that we don’t let the perfect be the enemy of the good and get this bill (and AB1) passed and into effect in a small number of months.  We don’t have time to wait for the normal legislative process (2028 or 2029?!) let alone to nitpick and wait around for a “better” solution.
+
+**Quote** · <https://x.com/i/status/2130399371640619043>
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Quoted post** · @DarrielleFairTV
+
+<!-- radar-text quote_post.text -->
+> UPDATE: Yesterday, several state lawmakers introduced measures to regulate and increase governmental oversight of AI.
+>
+> Joined by CA Attorney General @AGRobBonta, Senator @JoshBeckerSV introduced a bill to establish limits on self-improving AI and computing resources geared towards its development.
+>
+> The bill also authorizes CalOES to intervene when AI advancements threaten human safety and control.
+>
+> Sen. Becker on the timeline their hoping to get it passed:
+
+**Media** · <https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
