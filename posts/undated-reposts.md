@@ -151932,6 +151932,34 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@6monthsAgoInAI · 2026-11-25T01:24:00+00:00](<https://x.com/i/status/2125400073521774710>)
+
+<!-- radar-post {"author":{"handle":"6monthsAgoInAI","id":"2100157240325931008","name":"6 Months Ago In AI"},"kind":"repost","links":["https://t.co/JgpOsLUeRS","https://x.com/ns123abc/status/2058705608564457733"],"post_id":"2125400073521774710","post_url":"https://x.com/i/status/2125400073521774710","posted_at":"2026-11-25T01:24:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"original","links":["https://t.co/n8WJBoy18p"],"media":[{"duration":21.03,"format":"video/mp4","height":1156,"id":"2058704932841168897","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2058704932841168897/img/FplHqbCLwQNVWya1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2058704932841168897/vid/avc1/2112x1156/5MV3g5_U_e9uTOrA.mp4","width":2112}],"post_id":"2058705608564457733","post_url":"https://x.com/i/status/2058705608564457733","posted_at":"2026-05-25T00:24:00+00:00"},"quotes":"https://x.com/i/status/2058705608564457733","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> 25 May 2026: Demis Hassabis says that solving Erdős problems isn't "true invention", and we are nowhere near AGI.
+>
+> https://t.co/JgpOsLUeRS
+
+**Quote** · <https://x.com/i/status/2058705608564457733>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/JgpOsLUeRS> · <https://x.com/ns123abc/status/2058705608564457733>
+
+**Quoted post** · @ns123abc
+
+<!-- radar-text quote_post.text -->
+> 🚨 Google DeepMind CEO Sir Demis Hassabis:
+>
+> “Today’s systems, are nowhere near &#91;AGI]. Doesn’t matter how many Erdős problems you solve… I think it’s far, far from what a true invention or someone like a Ramanujan would have been able to do”
+>
+> it’s over for the Erdős hype https://t.co/n8WJBoy18p
+
+**Links** · <https://t.co/n8WJBoy18p>
+
+**Media** · <https://video.twimg.com/amplify_video/2058704932841168897/vid/avc1/2112x1156/5MV3g5_U_e9uTOrA.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2058704932841168897/img/FplHqbCLwQNVWya1.jpg>
+
 ## [@shao__meng · 2026-11-25T01:28:42+00:00](<https://x.com/i/status/2125401258962166145>)
 
 <!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://safeguards.anthropic.com/2026/siren/","https://t.co/6FOcatJtKt"],"media":[{"height":2400,"id":"2125401238078722048","type":"photo","url":"https://pbs.twimg.com/media/HX7xKkjbkAAChid.jpg","width":2400}],"post_id":"2125401258962166145","post_url":"https://x.com/i/status/2125401258962166145","posted_at":"2026-11-25T01:28:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2125341904644763678","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -177955,6 +177983,32 @@
 
 **Links** · <https://t.co/5Gq48pwk9B> · <https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&amp;s=46>
 
+## [@deanwball · 2026-12-08T13:54:58+00:00](<https://x.com/i/status/2130300103269519708>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","links":["https://t.co/A2XCubLAqr"],"media":[{"height":630,"id":"2130300089805811712","type":"photo","url":"https://pbs.twimg.com/media/HZBYpRXbsAANDPq.jpg","width":1200}],"post_id":"2130300103269519708","post_url":"https://x.com/i/status/2130300103269519708","posted_at":"2026-12-08T13:54:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NASA","id":"11348282","name":"NASA"},"kind":"original","links":["https://t.co/eQh0qneSlW","https://t.co/i3R23NIXEv","https://www.nasa.gov/RomanFirstImages/"],"media":[{"alt_text":"A Roman image of the Carina Nebula Complex reveals a celestial scene covered in patches of primary colors. It’s blanketed by millions of stars, giving the background a sandpapery appearance. Most of the stars are little pinpoints, but a handful are quite large, appearing as colorful sparklers. Their hues range from cool-toned blue and frosty white to coppery orange and fiery scarlet, and each has 12 diffraction spikes extending outward, making them resemble cosmic sea urchins. Just upper left of center, a bulbous bluish sphere looks like a cosmic chasm. All around it, tendrils of dust and gas twist and clump together. Along the upper right, there’s a long, tenuous trail of smoky blue that looks like glowing vapors. Across the middle on either side of the large opening, dense dust knots together to create rusty red streaks. \nCredit: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo ","height":1350,"id":"2130035762536050688","type":"photo","url":"https://pbs.twimg.com/media/HY9oPZjW8AA6ZJJ.jpg","width":1080},{"alt_text":"Millions of tiny, mustard-hued stars cover a faded charcoal colored background. Zooming in reveals even more miniscule white dots, which are mostly very distant stars, packed between spiky tangerine stars, like holes pinpricked in the heavens. Panning around reveals several points of interest. Nebulous splotches glow more brightly than their surroundings, and several balls of tightly bound stars appear like celestial snow globes or glitter bombs. In the upper right, a faint S-shape has a vaporous violet glow. Another glowing purple structure looks like an arc below that.\nCredit: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)","height":1350,"id":"2130034353698713600","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZOXMAAfqak.jpg","width":1080},{"alt_text":"A turquoise circle, which is a star, on a dark blue field. A thin white circle surrounds the turquoise one, highlighting it. Both the turquoise and the background blue show visible pixels. The turquoise circle is not uniformly bright. It is divided into six sections, like a pie. The top right section, from about 12 to 2 o'clock, is the brightest. Some of the individual pixels are so bright that they're almost seafoam. Pixels of light radiate out from this section. Moving clockwise, each section is dimmer than the previous one, depicting stages of Roman's coronagraph blocking the star's light. By the fourth section, from about 6 to 8 o'clock, the bright turquoise is almost gone, with most pixels a light or medium blue. By the final section, from about 10 to 12 o'clock, the entire section is dimmed to the dark blue of the sky behind it.\nCredit: NASA, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL)","height":1350,"id":"2130034353778413568","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZhXUAANtVm.jpg","width":1080},{"alt_text":"Galaxies Fornax A and NGC 1317 appear as a wonky pair of bright eyes or spectral swirls looming large on a black background speckled with stars resembling glowing, faded rainbow confetti. The smaller one at left, 1317, looks like a CD, very circular with a bright point in the middle and faded swirls around it. Fornax A, at right, looks like an enlarged and slightly distorted version of the smaller one. The two are wrapped in a gauzy haze that looks like smoke; zooming in reveals this fog is made up of many individual stars. It encircles the larger galaxy in concentric shells. The pair of galaxies is surrounded by thousands of tiny background stars and hundreds of thousands of splotches that are more distant galaxies. \nCredit: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)","height":1350,"id":"2130034353728057344","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZVW8AA6nia.jpg","width":1080},{"alt_text":"Galaxy cluster Abell 3128 contains a black background riddled with hundreds of thousands of colorful galaxies appearing as small, fuzzy blobs. They’re seen at all different angles and appear like Christmas lights on a dark night. The image has a cool-toned pastel color palette, with galaxies in bubblegum pink, lavender, icy blue, and peachy orange. Zooming in and panning around reveals several standouts. Some large spiral galaxies appear like ghostly swirly lollipops, while the most distant are just ruby pinpoints. Oddballs among the mix include a jellyfish galaxy with streaks of light emanating from one side like so many tentacles. Some galaxies are surrounded by smears — a warping effect created by gravitational lensing. Several large, gauzy foreground galaxies seem opalescent and translucent; they’re polka dotted with more distant galaxies that are visible through them. \nCredit: NASA, STScI, Caltech/IPAC, NASA Goddard","height":1350,"id":"2130034353694552064","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZNXsAAwvwo.jpg","width":1080},{"alt_text":"Millions of tiny pinpoints of white light fill the background of this Roman image of the center of our galaxy, turning the black sky the color of blue jeans. The sheer number of stars gives the impression someone spilled a container of fine glitter, making the image appear hazy like a faded vintage photograph. A large wispy, brown band of dust that is the Milky Way spans the lower half of the image. This region appears smoky with darker sections branching off like tree limbs. The band is dotted with tiny stars, like elsewhere in the image, plus a couple dozen larger stars that appear like white and blue gemstones. Zooming into an area left of center in this band reveals a fiery orange region: the heart of our galaxy. The orange fades with distance from this region to specks that resemble embers from a disturbed campfire. \nCredit: NASA, STScI, Caltech/IPAC, NASA Goddard","height":1350,"id":"2130034353740632064","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZYW0AAkxIU.jpg","width":1080},{"alt_text":"The Orion Nebula has a mystical appearance with thousands of tiny stars speckling swirling clouds of gas and dust. Most stars have warm, amber tones, and a handful of large ones are icy blue. The brightest are studded with 12 skinny spikes, like children’s drawings of the Sun. A large, bright opening in the center, where dust is much thinner, looks like a wide-open mouth. A shiny, white, pearl-like orb near the top lights up this structure in softly glowing blue and purplish red. Up close, this region looks like an ethereal Renaissance painting, with gently billowing clouds dotted with many tiny orange dots — stars visible through the dust. Around the edges there’s a greenish haze, like lingering toxic fumes. A smaller opening in the upper right corners bounded by dust, creating a bowl shape. In the bowl, a purplish oval shape offers a window through the dust, revealing more distant stars. \nCredit: NASA, STScI, Caltech/IPAC, NASA Goddard","height":1350,"id":"2130034353744814080","type":"photo","url":"https://pbs.twimg.com/media/HY9m9ZZWoAAuLox.jpg","width":1080}],"post_id":"2130037478379663637","post_url":"https://x.com/i/status/2130037478379663637","posted_at":"2026-12-07T20:31:23+00:00"},"quotes":"https://x.com/i/status/2130037478379663637","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> this nineteen-thousand square light-year painting was brought to you by the people of the united states of america https://t.co/A2XCubLAqr
+
+**Quote** · <https://x.com/i/status/2130037478379663637>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/A2XCubLAqr>
+
+**Media** · <https://pbs.twimg.com/media/HZBYpRXbsAANDPq.jpg>
+
+**Quoted post** · @NASA
+
+<!-- radar-text quote_post.text -->
+> Seven images. Hundreds of thousands of light-years in view. Take it all in.
+>
+> This is our first look at @NASARoman's view of the cosmos. Dive in further: https://t.co/i3R23NIXEv https://t.co/eQh0qneSlW
+
+**Links** · <https://t.co/eQh0qneSlW> · <https://t.co/i3R23NIXEv> · <https://www.nasa.gov/RomanFirstImages/>
+
+**Media** · <https://pbs.twimg.com/media/HY9oPZjW8AA6ZJJ.jpg> · <https://pbs.twimg.com/media/HY9m9ZOXMAAfqak.jpg> · <https://pbs.twimg.com/media/HY9m9ZhXUAANtVm.jpg> · <https://pbs.twimg.com/media/HY9m9ZVW8AA6nia.jpg> · <https://pbs.twimg.com/media/HY9m9ZNXsAAwvwo.jpg> · <https://pbs.twimg.com/media/HY9m9ZYW0AAkxIU.jpg> · <https://pbs.twimg.com/media/HY9m9ZZWoAAuLox.jpg>
+
 ## [@ViC305 · 2026-12-08T14:00:02+00:00](<https://x.com/i/status/2130301380065960030>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1146,"id":"2130237533674188800","type":"photo","url":"https://pbs.twimg.com/media/HZAfwBnasAAOYSp.jpg","width":2048},{"height":889,"id":"2130218537713352704","type":"photo","url":"https://pbs.twimg.com/media/HZAOeUJbQAAuX57.png","width":755}],"post_id":"2130301380065960030","post_url":"https://x.com/i/status/2130301380065960030","posted_at":"2026-12-08T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -178138,6 +178192,36 @@
 **Links** · <http://waffo.ai> · <https://t.co/cIeKxnrDS9>
 
 **Media** · <https://pbs.twimg.com/media/HZBhe5Qa4AAIFn-.jpg> · <https://pbs.twimg.com/media/HZBhe5jaAAAT0Et.jpg> · <https://pbs.twimg.com/media/HZBhe5SasAAc1Jg.jpg> · <https://pbs.twimg.com/media/HZBhe5VbYAAtn2R.jpg> · <https://pbs.twimg.com/media/HZBhe5RaEAAevRI.jpg> · <https://pbs.twimg.com/media/HZBhe5VbEAAI4cU.jpg>
+
+## [@MTSmkts · 2026-12-08T14:50:00+00:00](<https://x.com/i/status/2130313953058177213>)
+
+<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":34.568,"format":"video/mp4","height":1080,"id":"2130307899608236032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130307899608236032/img/egSxGm96vSDf9EnU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130307899608236032/vid/avc1/1920x1080/ugPZLQ3HZB_Pp2-W.mp4","width":1920}],"post_id":"2130313953058177213","post_url":"https://x.com/i/status/2130313953058177213","posted_at":"2026-12-08T14:50:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"quote","media":[{"duration":30.965,"format":"video/mp4","height":1080,"id":"2130306828366139392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130306828366139392/img/RV8we4aTAA0DRfs1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130306828366139392/vid/avc1/1920x1080/nZQndlUcUhOscv2f.mp4","width":1920}],"post_id":"2130306879574155596","post_url":"https://x.com/i/status/2130306879574155596","posted_at":"2026-12-08T14:21:53+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130276363542385078"},"quotes":"https://x.com/i/status/2130306879574155596","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> SITUATION UPDATE: Microsoft President Brad Smith says a “carton of milk” has more safety requirements than the most powerful AI model on the planet
+>
+> "I think what has changed right now is two things. The technology has advanced faster than safety, and we've gone through a period of time where it's as if everybody had an allergy to the word law or regulation.
+>
+> "Even though today, whether it's a carton of milk or the electrical lamp that you might buy at Walmart this weekend, there are more safety requirements for those aspects of everyday life than the most powerful AI model on the planet. This just doesn't make sense."
+
+**Quote** · <https://x.com/i/status/2130306879574155596>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130307899608236032/vid/avc1/1920x1080/ugPZLQ3HZB_Pp2-W.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130307899608236032/img/egSxGm96vSDf9EnU.jpg>
+
+**Quoted post** · @MTSmkts
+
+<!-- radar-text quote_post.text -->
+> SITUATION UPDATE: Microsoft President Brad Smith says the most advanced AI may belong in a national lab by 2029 or 2030, not at Microsoft, AWS or Anthropic
+>
+> "As the technologies advance, as they're made safe, then they're commercialized. This is true for aerospace as well. We may need this approach for some of the next advances in AI.
+>
+> "If we think about what AI may look like in 2029 or 2030, maybe that compute should be in a national lab rather than at a company like Microsoft or AWS or Anthropic and the like. This is the conversation we need to have on an urgent basis."
+
+**Quote** · <https://x.com/i/status/2130276363542385078>
+
+**Media** · <https://video.twimg.com/amplify_video/2130306828366139392/vid/avc1/1920x1080/nZQndlUcUhOscv2f.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130306828366139392/img/RV8we4aTAA0DRfs1.jpg>
 
 ## [@micahgallen · 2026-12-08T15:00:02+00:00](<https://x.com/i/status/2130316480596095157>)
 
@@ -178602,6 +178686,29 @@
 
 **Media** · <https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg>
 
+## [@vitrupo · 2026-12-08T20:32:07+00:00](<https://x.com/i/status/2130400048689328403>)
+
+<!-- radar-post {"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"repost","links":["https://t.co/0dXPup4ga0","https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s"],"media":[{"duration":66.9,"format":"video/mp4","height":720,"id":"2130400022395318272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MsZmV9wzEZ8","width":1280}],"post_id":"2130400048689328403","post_url":"https://x.com/i/status/2130400048689328403","posted_at":"2026-12-08T20:32:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Satya Nadella says AI models should be banned if their chain of thought uses neuralese, a code humans can't read.
+>
+> "All of it has to be logged and it has to be tamper-proof. So that means it has to be fully inspectable by other models and by maybe non-LLM models."
+>
+> "We now know that the models will try to hide from you what they're trying to really get done."
+>
+> "So we will have to build a system that allows us to separate out the authority from intelligence and have essentially auditability."
+>
+> Source: NYT https://t.co/0dXPup4ga0
+
+**Quote** · <https://x.com/i/status/2130308889682063790>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/0dXPup4ga0> · <https://www.youtube.com/watch?v=MsZmV9wzEZ8&amp;t=721s>
+
+**Media** · <https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg> · <https://www.youtube.com/embed/MsZmV9wzEZ8> · <https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg>
+
 ## [@justinwangx · 2026-12-08T20:44:38+00:00](<https://x.com/i/status/2130403198741762430>)
 
 <!-- radar-post {"author":{"handle":"justinwangx","id":"1416097217052618752","name":"Justin"},"kind":"repost","post_id":"2130403198741762430","post_url":"https://x.com/i/status/2130403198741762430","posted_at":"2026-12-08T20:44:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danielgross","id":"38190583","name":"Daniel Gross"},"kind":"quote","links":["https://openkernelchallenge.dev/","https://t.co/oItArGroDn","https://t.co/yfHyjtGVK3"],"media":[{"height":886,"id":"2130365927770517505","type":"photo","url":"https://pbs.twimg.com/media/HZCUhi5bcAElYcI.jpg","width":1324}],"post_id":"2130366477861892450","post_url":"https://x.com/i/status/2130366477861892450","posted_at":"2026-12-08T18:18:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113351902402613558"},"quotes":"https://x.com/i/status/2130366477861892450","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -178896,9 +179003,28 @@
 
 **Media** · <https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg>
 
+## [@AGRobBonta · 2026-12-09T00:16:58+00:00](<https://x.com/i/status/2130456634573115549>)
+
+<!-- radar-post {"author":{"handle":"AGRobBonta","id":"1004065528871247872","name":"Rob Bonta"},"kind":"repost","link_card":{"title":"California AG, state senator, introduce bill to strengthen AI guardrails, enact \"speed limits\"","url":"https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/"},"links":["https://t.co/XUt9Uz1JFr","https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/"],"post_id":"2130456634573115549","post_url":"https://x.com/i/status/2130456634573115549","posted_at":"2026-12-09T00:16:58+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> California is a leader in both innovation and the responsible regulation of emerging technology.
+>
+> As AI continues to rapidly evolve, we're providing a blueprint to protect our people.
+> https://t.co/XUt9Uz1JFr
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**California AG, state senator, introduce bill to strengthen AI guardrails, enact "speed limits"**
+
+<!-- radar-text link_card.description -->
+> California is taking aim at the rapid development of artificial intelligence with the attorney general and state senator introducing a bill to slow down advancements and better manage the risks of AI.
+
+**Links** · <https://t.co/XUt9Uz1JFr> · <https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/>
+
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > SB 27—the Keeping Humans in Control of AI Act—would pace the frontier of AI development by limiting the amount of compute developers can use for recursive self-improvement.
@@ -178907,11 +179033,26 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @KelseyTuoc, @EvanHub · repost time unknown
+**Reposted by** @KelseyTuoc, @EvanHub, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/AHVQ2qlSFU>
 
 **Media** · <https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg>
+
+## [@davidshor · 2026-12-09T00:29:25+00:00](<https://x.com/i/status/2130459769785745652>)
+
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/mFY4SgYSnW"],"media":[{"height":1013,"id":"2130459764492578816","type":"photo","url":"https://pbs.twimg.com/media/HZDp3j7XsAAKQga.jpg","width":1800}],"post_id":"2130459769785745652","post_url":"https://x.com/i/status/2130459769785745652","posted_at":"2026-12-09T00:29:25+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Key provisions of the ASSURE Act are also broadly popular.&#32;
+>
+> Voters are not excited about unregulated AI! https://t.co/mFY4SgYSnW
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/mFY4SgYSnW>
+
+**Media** · <https://pbs.twimg.com/media/HZDp3j7XsAAKQga.jpg>
 
 ## [@Finding8964 · 2026-12-09T01:08:58+00:00](<https://x.com/i/status/2130469722881933771>)
 
@@ -178939,18 +179080,29 @@
 
 ## [@_a9lim · 2026-12-09T01:48:19+00:00](<https://x.com/i/status/2130479622987165725>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/x6fxbB6W28"],"media":[{"duration":46.8,"format":"video/mp4","height":1080,"id":"2130479595095011328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4","width":1920}],"post_id":"2130479622987165725","post_url":"https://x.com/i/status/2130479622987165725","posted_at":"2026-12-09T01:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/x6fxbB6W28"],"media":[{"duration":46.8,"format":"video/mp4","height":1080,"id":"2130479595095011328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4","width":1920}],"post_id":"2130479622987165725","post_url":"https://x.com/i/status/2130479622987165725","posted_at":"2026-12-09T01:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > gated attention is already clean
 >
 > @treetowntree and i found that the OV circuits of gated attention have been just as interpretable as MLPs are, all along. full writeup coming soon. https://t.co/x6fxbB6W28
 
-**Reposted by** @_lyraaaa_ · repost time unknown
+**Reposted by** @_lyraaaa_, @tszzl · repost time unknown
 
 **Links** · <https://t.co/x6fxbB6W28>
 
 **Media** · <https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg>
+
+## [@nabeelqu · 2026-12-09T01:49:52+00:00](<https://x.com/i/status/2130480015070654887>)
+
+<!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","post_id":"2130480015070654887","post_url":"https://x.com/i/status/2130480015070654887","posted_at":"2026-12-09T01:49:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130080183470411888","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> The strange tragedy of this achievement, on par with the annus mirabilis of Einstein, is that the sheer volume of miracles is mostly numbing and even exhausting when it should be exhilarating. We’ve already run out of mental capacity to absorb how crazy this is
+
+**Quote** · <https://x.com/i/status/2130080183470411888>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@app_sail · 2026-12-09T02:06:31+00:00](<https://x.com/i/status/2130484202906993117>)
 
@@ -179022,6 +179174,17 @@
 **Links** · <https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control> · <https://t.co/1TAK1VTRgm> · <https://t.co/fM8PjZ0riZ>
 
 **Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
+
+## [@willdepue · 2026-12-09T04:31:33+00:00](<https://x.com/i/status/2130520702839308713>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2130520702839308713","post_url":"https://x.com/i/status/2130520702839308713","posted_at":"2026-12-09T04:31:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2125400073521774710","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> wow insane how wrong this feels now
+
+**Quote** · <https://x.com/i/status/2125400073521774710>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
