@@ -179737,6 +179737,23 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130675053541134336/vid/avc1/1920x1080/wCs5WBasrVU5fO6m.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130675053541134336/img/ZcZ9lP25IOj5WSAo.jpg>
 
+## [@ModelScope2022 · 2026-12-09T15:01:04+00:00](<https://x.com/i/status/2130679126105444787>)
+
+<!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/UKKIbbJhZU","https://youtu.be/NQP5o3XYWg4"],"media":[{"duration":498.114,"format":"video/mp4","height":1080,"id":"2130654619202367488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/NQP5o3XYWg4","width":1280}],"post_id":"2130679126105444787","post_url":"https://x.com/i/status/2130679126105444787","posted_at":"2026-12-09T15:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> How did you get into open source? 12 developers tell their stories, show what they're building, and share their hopes and best wishes for the open-source community.
+>
+> A big thank-you to the developers featured in ModelScope's global developer spotlight: @ivanfioravanti @AtlasInference @divagr1925 @jun_song @shuenrui @tks @malikwas1f @KyleHessling1 @yousefrol, @VoyagerXxxxX, Jackrong, and Xu Lin!
+>
+> 🎬 YouTube：https://t.co/UKKIbbJhZU
+
+**Reposted by** @jun_song · repost time unknown
+
+**Links** · <https://t.co/UKKIbbJhZU> · <https://youtu.be/NQP5o3XYWg4>
+
+**Media** · <https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg> · <https://www.youtube.com/embed/NQP5o3XYWg4> · <https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
