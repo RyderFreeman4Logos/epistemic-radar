@@ -5470,13 +5470,18 @@
 
 ## [@TTP_updates · 2023-08-31T14:46:18+00:00](<https://x.com/i/status/1697259522514166174>)
 
-<!-- radar-post {"author":{"handle":"TTP_updates","id":"4894323374","name":"Tech Transparency Project"},"kind":"repost","links":["https://t.co/hMlhzBMbdL","https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy"],"post_id":"1697259522514166174","post_url":"https://x.com/i/status/1697259522514166174","posted_at":"2023-08-31T14:46:18+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+<!-- radar-post {"author":{"handle":"TTP_updates","id":"4894323374","name":"Tech Transparency Project"},"kind":"repost","link_card":{"title":"TTP - Under Antitrust Pressure, Amazon Taps Bork Legacy","url":"https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy"},"links":["https://t.co/hMlhzBMbdL","https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy"],"post_id":"1697259522514166174","post_url":"https://x.com/i/status/1697259522514166174","posted_at":"2023-08-31T14:46:18+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
 
 <!-- radar-text text -->
 > NEW: As they fight against antitrust scrutiny and tech regulation, Amazon and Google are getting help from Robert Bork Jr., a conservative operative and son of President Reagan’s rejected Supreme Court nominee.
 > https://t.co/hMlhzBMbdL
 
 **Reposted by** @HumaneTech_ · repost time unknown
+
+**TTP - Under Antitrust Pressure, Amazon Taps Bork Legacy**
+
+<!-- radar-text link_card.description -->
+> A group headed by the son of the Supreme Court nominee has become a key line of defense for Big Tech in Washington.
 
 **Links** · <https://t.co/hMlhzBMbdL> · <https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy>
 
