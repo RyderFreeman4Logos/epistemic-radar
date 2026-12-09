@@ -176600,7 +176600,7 @@
 
 ## [@DanielBiss · 2026-12-07T21:42:51+00:00](<https://x.com/i/status/2130055462808633838>)
 
-<!-- radar-post {"author":{"handle":"DanielBiss","id":"7912512","name":"Daniel Biss"},"kind":"repost","post_id":"2130055462808633838","post_url":"https://x.com/i/status/2130055462808633838","posted_at":"2026-12-07T21:42:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130010968424157291","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"DanielBiss","id":"7912512","name":"Daniel Biss"},"kind":"repost","post_id":"2130055462808633838","post_url":"https://x.com/i/status/2130055462808633838","posted_at":"2026-12-07T21:42:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130010968424157291","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > We are in an emergency. AI needs to be reined in immediately, and the idea that the companies will do it themselves is absurd.&#32;
@@ -176609,7 +176609,7 @@
 
 **Quote** · <https://x.com/i/status/2130010968424157291>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@fly51fly · 2026-12-07T21:48:10+00:00](<https://x.com/i/status/2130056801743958510>)
 
@@ -176773,6 +176773,17 @@
 **Quote** · <https://x.com/i/status/2130035854697726050>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@ZyWang25 · 2026-12-07T23:01:19+00:00](<https://x.com/i/status/2130075210481389607>)
+
+<!-- radar-post {"author":{"handle":"ZyWang25","id":"1345192272971898880","name":"Ziyue Wang"},"kind":"repost","post_id":"2130075210481389607","post_url":"https://x.com/i/status/2130075210481389607","posted_at":"2026-12-07T23:01:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> I work on AI misuse safeguards, and voluntary lab commitments aren't enough. @BauerKahan's ASSURE Act (AB 1) and @SenJoshBecker's Keeping Human Control of AI Act give CA a speedometer and a brake. @CAgovernor @XavierBecerra let's pass them in 2027, not 2028. (Views my own)
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@mattyglesias · 2026-12-07T23:06:55+00:00](<https://x.com/i/status/2130076617208889769>)
 
@@ -177471,7 +177482,7 @@
 
 ## [@kliu128 · 2026-12-08T06:43:43+00:00](<https://x.com/i/status/2130191577331151181>)
 
-<!-- radar-post {"author":{"handle":"kliu128","id":"761262431075172352","name":"Kevin Liu"},"kind":"repost","post_id":"2130191577331151181","post_url":"https://x.com/i/status/2130191577331151181","posted_at":"2026-12-08T06:43:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"kliu128","id":"761262431075172352","name":"Kevin Liu"},"kind":"repost","post_id":"2130191577331151181","post_url":"https://x.com/i/status/2130191577331151181","posted_at":"2026-12-08T06:43:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Overall, I support these bills to pace the frontier of AI development. We need real regulation for AI safety, transparency around RSI, and more. There are a lot of details to be worked out, but these bills do a good job of fulfilling what leaders at frontier AI companies and 1300+ employees have asked for.
@@ -177480,7 +177491,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@aprilchen01 · 2026-12-08T07:07:31+00:00](<https://x.com/i/status/2130197566168223815>)
 
@@ -178410,6 +178421,42 @@
 **Quote** · <https://x.com/i/status/2130399992393458108>
 
 **Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
+
+## [@ScottLeimroth · 2026-12-08T21:27:49+00:00](<https://x.com/i/status/2130414068964155780>)
+
+<!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2130414068964155780","post_url":"https://x.com/i/status/2130414068964155780","posted_at":"2026-12-08T21:27:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tensorfold_dev","id":"2109723776074006528","name":"TensorFold"},"kind":"original","link_card":{"title":"GitHub - ashhart/BlackwellBoy: Behind the Lies","url":"https://github.com/ashhart/BlackwellBoy"},"links":["https://github.com/ashhart/BlackwellBoy","https://t.co/caCMpdLnIG"],"post_id":"2130328092702908533","post_url":"https://x.com/i/status/2130328092702908533","posted_at":"2026-12-08T15:46:11+00:00"},"quotes":"https://x.com/i/status/2130328092702908533","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> How crazy do you have to be to make a github about someone? About as crazy as @ashxhart @MiaAI_lab @zuri_1557 or whoever the person is behind these local AI bot scams. People will do anything for money and if you mess with that they get upset. @Blackwellboy pointed out the inconsistencies and now they're trying to dox him and have gone so far as to create a private github. Theyre doing everything besides addressing the inconsistencies and issues raised. Clearly he hit a nerve and their hip pocket. @elonmusk @Safety @github is this sort of harassment ok by you?
+
+**Quote** · <https://x.com/i/status/2130328092702908533>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Quoted post** · @tensorfold_dev
+
+<!-- radar-text quote_post.text -->
+> Convenient crop.
+>
+> You blocked me from replying and cut out both ends of that DM.
+>
+> Right above it, you were joking about dropping N-word bombs and making AI videos of kicking babies, and right below it, I explicitly clarified there was zero threat.
+>
+> I simply asked ChatGPT to find a good spot serving food you like (hardly OSINT) so we could meet in public and walk through every donation receipt after you refused a livestream.
+>
+> You’ve been shouting "BOT ACCOUNT" at anyone who disagrees with you since 2021. It must go back to your crypto Ponzi days as @SlimTradeyBaby. Making things up and not having the guts to back it up is sad behaviour.
+>
+> Since you want to talk about professionalism to AMD and NVIDIA, here is your own verifiable public record:
+> https://t.co/caCMpdLnIG
+>
+> I'm done engaging with this and you. Going back to shipping TensorFold. 🫶🏼
+
+**GitHub - ashhart/BlackwellBoy: Behind the Lies**
+
+<!-- radar-text quote_post.link_card.description -->
+> Behind the Lies. Contribute to ashhart/BlackwellBoy development by creating an account on GitHub.
+
+**Links** · <https://github.com/ashhart/BlackwellBoy> · <https://t.co/caCMpdLnIG>
 
 ## [@china_epoch · 2026-12-08T21:36:00+00:00](<https://x.com/i/status/2130416125582422294>)
 
