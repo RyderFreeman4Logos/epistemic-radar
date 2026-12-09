@@ -165746,7 +165746,7 @@
 
 ## [@Nenlyonis · 2026-12-02T12:04:55+00:00](<https://x.com/i/status/2128098081317200345>)
 
-<!-- radar-post {"author":{"handle":"Nenlyonis","id":"1680487477","name":"Nenly"},"kind":"repost","post_id":"2128098081317200345","post_url":"https://x.com/i/status/2128098081317200345","posted_at":"2026-12-02T12:04:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kurorosage","id":"1482116616632602627","name":"Joe - work work"},"kind":"original","post_id":"2127380905748472257","post_url":"https://x.com/i/status/2127380905748472257","posted_at":"2026-11-30T12:35:07+00:00"},"quotes":"https://x.com/i/status/2127380905748472257","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"Nenlyonis","id":"1680487477","name":"Nenly"},"kind":"repost","post_id":"2128098081317200345","post_url":"https://x.com/i/status/2128098081317200345","posted_at":"2026-12-02T12:04:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kurorosage","id":"1482116616632602627","name":"Jose - work work"},"kind":"original","post_id":"2127380905748472257","post_url":"https://x.com/i/status/2127380905748472257","posted_at":"2026-11-30T12:35:07+00:00"},"quotes":"https://x.com/i/status/2127380905748472257","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > “任何人都能在几个小时内用 AI 做出一个“看起来”像精品游戏的东西，但一旦你开始真正玩这个游戏，就会发现它有多空洞、多粗糙，而当你开始逐一处理每个需要改进的地方时，这种认识才会真正击中你。”
@@ -179570,6 +179570,71 @@
 > 这一次，我们需要被听见。
 
 **Reposted by** @V_brigade_Eric · repost time unknown
+
+## [@anion_ex · 2026-12-09T06:05:47+00:00](<https://x.com/i/status/2130544415945216059>)
+
+<!-- radar-post {"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"repost","links":["https://t.co/4YtwiRd5wu","https://t.co/qUIC2rWhSi","https://x.com/anion_ex/status/2130382480750637242","https://x.com/rikard_io/status/2130413584966365362"],"media":[{"duration":60.4,"format":"video/mp4","height":1080,"id":"2130543085709111296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130543085709111296/img/eSbrId9HgEU2kbPj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1920x1080/fFPH8FgxBK6vG-ki.mp4","width":1920}],"post_id":"2130544415945216059","post_url":"https://x.com/i/status/2130544415945216059","posted_at":"2026-12-09T06:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"quote","link_card":{"title":"Image Generators are Generalist Vision Learners","url":"https://arxiv.org/abs/2604.20329"},"links":["https://arxiv.org/abs/2604.20329","https://t.co/aKhZtUAAsh","https://t.co/oSO2DPph5r","https://x.com/songyoupeng/status/2130352899301728466"],"post_id":"2130382480750637242","post_url":"https://x.com/i/status/2130382480750637242","posted_at":"2026-12-08T19:22:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130352899301728466"},"quotes":"https://x.com/i/status/2130382480750637242","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 什么叫 Nano Banana 3 可以直接编辑音频？？
+>
+> 我刚用 Nano Banana 3 这个生图模型试了一下，给它一张人声的频谱图，让它完成下面三个任务：
+>
+> 1. 去除录音中的白噪音
+> 2. 加入鸟鸣
+> 3. 删除一个词，前后自然衔接
+>
+> 居然全部完成了，还完成得很好🤯
+>
+> 全部用自然语言提的要求。没有任何额外训练。没有专用音频编辑模型。
+>
+> 我昨晚还提到，这个模型非常强大，"延续了 Vision Banana 工作的思路，拥有零样本做各种各样的视觉任务，例如分割、检测这类cv任务的能力"。现在看来，还是大大低估了它。
+>
+> 这是不仅仅要干掉整个视觉任务领域，还准备顺手干掉所有能把数据转换成图片来处理的领域🤯。如果声音的频谱图能编辑，那脑电图、地震波图、雷达信号图……等等呢
+>
+> 难道，只要能画成图，以后就能直接用图像生成模型来理解和编辑了？我觉得这真的太疯狂了
+>
+> source: https://t.co/4YtwiRd5wu
+>
+> https://t.co/qUIC2rWhSi
+
+**Quote** · <https://x.com/i/status/2130382480750637242>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/4YtwiRd5wu> · <https://t.co/qUIC2rWhSi> · <https://x.com/anion_ex/status/2130382480750637242> · <https://x.com/rikard_io/status/2130413584966365362>
+
+**Media** · <https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1920x1080/fFPH8FgxBK6vG-ki.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130543085709111296/img/eSbrId9HgEU2kbPj.jpg>
+
+**Quoted post** · @anion_ex
+
+<!-- radar-text quote_post.text -->
+> 正如文本生成逐渐统一了 NLP，图像生成或许也正在统一 Computer Vision。
+>
+> 4 月的时候我关注到 Google DeepMind 发布的一篇很有意思的论文《Image Generators are Generalist Vision Learners》，揭示了一个现象：图像生成模型本身就蕴含着强大的视觉感知能力。
+>
+> 研究团队通过少量视觉任务数据对 Nano Banana Pro 进行微调，将图像分割、深度估计、表面法线估计等视觉感知任务统一为 RGB 图像生成任务，得到了 Vision Banana。
+>
+> 在多个零样本视觉任务中，其表现甚至超越了 SAM 3、Depth Anything 等专用模型，同时保留了原本的生图能力。
+>
+> 一个模型，通过自然语言，就能完成各种视觉任务。
+>
+> 当时就想着，下一代 Nano Banana 会不会直接融入这项研究成果，从图像生成模型进一步走向通用视觉模型，同时这些能力也有望反哺图像生成，增强模型对二维结构和三维空间关系的理解。
+>
+> 而今天，Google 正式将 Vision Banana 的视觉感知能力集成到了 Nano Banana 3 中，并进一步扩展了能力边界。或许，这次 Nano Banana 3 在空间理解、图像编辑等方面的诸多亮点，背后也有这项研究不小的功劳？
+>
+> 论文：https://t.co/aKhZtUAAsh
+>
+> https://t.co/oSO2DPph5r
+
+**Quote** · <https://x.com/i/status/2130352899301728466>
+
+**Image Generators are Generalist Vision Learners**
+
+<!-- radar-text quote_post.link_card.description -->
+> Recent works show that image and video generators exhibit zero-shot visual understanding behaviors, in a way reminiscent of how LLMs develop emergent capabilities of language understanding and...
+
+**Links** · <https://arxiv.org/abs/2604.20329> · <https://t.co/aKhZtUAAsh> · <https://t.co/oSO2DPph5r> · <https://x.com/songyoupeng/status/2130352899301728466>
 
 ## [@gavinlweinberg · 2026-12-09T06:31:22+00:00](<https://x.com/i/status/2130550857871905141>)
 
