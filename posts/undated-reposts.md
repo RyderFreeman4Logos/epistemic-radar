@@ -177903,14 +177903,14 @@
 
 ## [@ezraklein · 2026-12-08T15:05:55+00:00](<https://x.com/i/status/2130317957096149020>)
 
-<!-- radar-post {"author":{"handle":"ezraklein","id":"18622869","name":"Ezra Klein"},"kind":"repost","links":["https://t.co/PQmDH6vFNC"],"media":[{"duration":145.562,"format":"video/mp4","height":1920,"id":"2130317879379640320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4","width":1080}],"post_id":"2130317957096149020","post_url":"https://x.com/i/status/2130317957096149020","posted_at":"2026-12-08T15:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"ezraklein","id":"18622869","name":"Ezra Klein"},"kind":"repost","links":["https://t.co/PQmDH6vFNC"],"media":[{"duration":145.562,"format":"video/mp4","height":1920,"id":"2130317879379640320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130317879379640320/img/66vnE3HVqeLgOfUk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130317879379640320/vid/avc1/1080x1920/4eRiKFkG_VxeKSRA.mp4","width":1080}],"post_id":"2130317957096149020","post_url":"https://x.com/i/status/2130317957096149020","posted_at":"2026-12-08T15:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Obama recalls his 2015 meeting with Elon Musk on A.I.&#32;
 >
 > Full episode out tomorrow wherever you get your podcasts... https://t.co/PQmDH6vFNC
 
-**Reposted by** @robertwiblin · repost time unknown
+**Reposted by** @DKokotajlo, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/PQmDH6vFNC>
 
