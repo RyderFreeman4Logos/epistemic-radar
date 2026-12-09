@@ -48583,7 +48583,7 @@
 
 ## [@PoliticalKiwi · 2026-05-08T02:06:09+00:00](<https://x.com/i/status/2052570722577629621>)
 
-<!-- radar-post {"author":{"handle":"PoliticalKiwi","id":"953042315802628097","name":"Jesse🔸⏹️"},"kind":"repost","links":["https://t.co/joY4VlpsC2"],"media":[{"height":1700,"id":"2052569889697873920","type":"photo","url":"https://pbs.twimg.com/media/HHwxcJAawAAydfu.jpg","width":2400}],"post_id":"2052570722577629621","post_url":"https://x.com/i/status/2052570722577629621","posted_at":"2026-05-08T02:06:09+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"PoliticalKiwi","id":"953042315802628097","name":"PoliticalKiwi"},"kind":"repost","links":["https://t.co/joY4VlpsC2"],"media":[{"height":1700,"id":"2052569889697873920","type":"photo","url":"https://pbs.twimg.com/media/HHwxcJAawAAydfu.jpg","width":2400}],"post_id":"2052570722577629621","post_url":"https://x.com/i/status/2052570722577629621","posted_at":"2026-05-08T02:06:09+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
 
 <!-- radar-text text -->
 > At its current exponential growth, Anthropic's annualized revenue will hit 100% of global GDP in early 2028.&#32;
