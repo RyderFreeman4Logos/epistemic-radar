@@ -34419,6 +34419,19 @@
 >
 > Any time you hear somebody talking about the "monomaniacal" paperclip maximizer scenario, they have failed to understand what the problem was supposed to be; failed at imagining alien minds as entities in their own right rather than mutated humans; and failed at understanding how to work with simplified models that give the same results as complicated models.
 
+## [@willdepue · 2026-01-30T03:21:12+00:00](<https://x.com/i/status/2017075595931471992>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["https://t.co/8Kz1GyTRyR"],"media":[{"height":378,"id":"2017075592848703488","type":"photo","url":"https://pbs.twimg.com/media/G_4XkJTbgAAhShO.jpg","width":1290}],"post_id":"2017075595931471992","post_url":"https://x.com/i/status/2017075595931471992","posted_at":"2026-01-30T03:21:12+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> the key to greatness in the 21st century is just this https://t.co/8Kz1GyTRyR
+
+**Reposted by** @willdepue · repost time unknown
+
+**Links** · <https://t.co/8Kz1GyTRyR>
+
+**Media** · <https://pbs.twimg.com/media/G_4XkJTbgAAhShO.jpg>
+
 ## [@ControlAI · 2026-01-30T12:25:43+00:00](<https://x.com/i/status/2017212631187124467>)
 
 <!-- radar-post {"author":{"handle":"ControlAI","id":"1713882508759011328","name":"ControlAI"},"kind":"repost","media":[{"duration":231.26,"format":"video/mp4","height":720,"id":"2017212347098497024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2017212347098497024/img/hqKPiKTQttL5uP3E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2017212347098497024/vid/avc1/1280x720/RWHDg6jUp_2-ACO5.mp4","width":1280}],"post_id":"2017212631187124467","post_url":"https://x.com/i/status/2017212631187124467","posted_at":"2026-01-30T12:25:43+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -178418,6 +178431,19 @@
 **Quote** · <https://x.com/i/status/2130399992393458108>
 
 **Reposted by** @tszzl · repost time unknown
+
+## [@cuellar_mfc · 2026-12-08T23:30:56+00:00](<https://x.com/i/status/2130445052577210640>)
+
+<!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","post_id":"2130445052577210640","post_url":"https://x.com/i/status/2130445052577210640","posted_at":"2026-12-08T23:30:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"}]} -->
+
+<!-- radar-text text -->
+> My home state of California has long led on AI safety. Like Dario, I’m glad to see legislators taking up this work with serious ambition and urgency to raise the bar on safety for the industry, and I commend them and the CA Attorney General for their leadership on this issue. We’re still getting into the details, but Dario lays out some of what we like in these bills.&#32;
+>
+> While we continue to advocate at the federal level for a strong national AI safety bill to help ensure this technology develops safely, this won’t stop our work in the states, especially in California. We’re ready to help get this right.
+
+**Quote** · <https://x.com/i/status/2130409054237298715>
+
+**Reposted by** @DarioAmodei · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
