@@ -144739,7 +144739,7 @@
 
 ## [@huqinyiyayuguan · 2026-11-22T04:39:28+00:00](<https://x.com/i/status/2124362100541968578>)
 
-<!-- radar-post {"author":{"handle":"huqinyiyayuguan","id":"1731283456985059328","name":"Regen"},"kind":"repost","links":["https://t.co/pbe1yG65ao"],"media":[{"height":1834,"id":"2124361694059417600","type":"photo","url":"https://pbs.twimg.com/media/HXs_tJTb0AAzHdy.jpg","width":2926}],"post_id":"2124362100541968578","post_url":"https://x.com/i/status/2124362100541968578","posted_at":"2026-11-22T04:39:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dotey","id":"3178231","name":"宝玉"},"kind":"original","link_card":{"title":"GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved...","url":"https://github.com/JimLiu/open-artifact"},"links":["https://github.com/JimLiu/open-artifact","https://t.co/2HHUBj0KPV"],"post_id":"2124262468973138212","post_url":"https://x.com/i/status/2124262468973138212","posted_at":"2026-11-21T22:03:34+00:00"},"quotes":"https://x.com/i/status/2124262468973138212","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"huqinyiyayuguan","id":"1731283456985059328","name":"Regen"},"kind":"repost","links":["https://t.co/pbe1yG65ao"],"media":[{"height":1834,"id":"2124361694059417600","type":"photo","url":"https://pbs.twimg.com/media/HXs_tJTb0AAzHdy.jpg","width":2926}],"post_id":"2124362100541968578","post_url":"https://x.com/i/status/2124362100541968578","posted_at":"2026-11-22T04:39:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dotey","id":"3178231","name":"宝玉"},"kind":"reply","link_card":{"title":"GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved...","url":"https://github.com/JimLiu/open-artifact"},"links":["https://github.com/JimLiu/open-artifact","https://t.co/2HHUBj0KPV"],"post_id":"2124262468973138212","post_url":"https://x.com/i/status/2124262468973138212","posted_at":"2026-11-21T22:03:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124122596312801491"},"quotes":"https://x.com/i/status/2124262468973138212","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 用起来了！Claude Code 客户端接第三方 api，使用 Claude Design，产品人员的福音 👍
@@ -144758,6 +144758,8 @@
 
 <!-- radar-text quote_post.text -->
 > @ZeroZ_JQ 如果你想在 Claude Code 之外用，可以试试 https://t.co/2HHUBj0KPV
+
+**Reply to** · <https://x.com/i/status/2124122596312801491>
 
 **GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved...**
 
