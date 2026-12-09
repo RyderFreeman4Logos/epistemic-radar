@@ -179175,17 +179175,6 @@
 
 **Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
 
-## [@willdepue · 2026-12-09T04:31:33+00:00](<https://x.com/i/status/2130520702839308713>)
-
-<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2130520702839308713","post_url":"https://x.com/i/status/2130520702839308713","posted_at":"2026-12-09T04:31:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2125400073521774710","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> wow insane how wrong this feels now
-
-**Quote** · <https://x.com/i/status/2125400073521774710>
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
