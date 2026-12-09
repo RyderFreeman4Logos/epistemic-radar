@@ -179190,6 +179190,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
 
+## [@jesseengel · 2026-12-09T04:51:33+00:00](<https://x.com/i/status/2130525738457833697>)
+
+<!-- radar-post {"author":{"handle":"jesseengel","id":"35826432","name":"Jesse Engel"},"kind":"repost","links":["https://t.co/lCGPcDk8wJ"],"media":[{"height":2460,"id":"2130525703871574016","type":"photo","url":"https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg","width":2340}],"post_id":"2130525738457833697","post_url":"https://x.com/i/status/2130525738457833697","posted_at":"2026-12-09T04:51:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> For fun, some other cool emergent phenomena, many other musical concepts also show up in low-dimensional subspaces.
+>
+> For instance, if you look at how the model embeds individual chords, there's a specific plane where they line up pretty clearly organized in the circle of fifths. https://t.co/lCGPcDk8wJ
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/lCGPcDk8wJ>
+
+**Media** · <https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
