@@ -177667,6 +177667,37 @@
 
 **Media** · <https://pbs.twimg.com/media/HZArBt8a8AAbEYW.jpg>
 
+## [@ProfBuehlerMIT · 2026-12-08T10:42:07+00:00](<https://x.com/i/status/2130251572093276311>)
+
+<!-- radar-post {"author":{"handle":"ProfBuehlerMIT","id":"2915980918","name":"Markus J. Buehler"},"kind":"repost","media":[{"duration":138.655,"format":"video/mp4","height":1080,"id":"2130246425158004736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130246425158004736/img/_7mwYLIorqu79fwH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130246425158004736/vid/avc1/1920x1080/VKOmJtzDbGKNKKaj.mp4","width":1920}],"post_id":"2130251572093276311","post_url":"https://x.com/i/status/2130251572093276311","posted_at":"2026-12-08T10:42:07+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A new research breakthrough in my lab at MIT: we built an AI that turns scientific discovery into a LEGO game. It brings the transition from open-ended AI reasoning to formal, Lean-checked mathematical reasoning into the physical sciences and engineering, opening up a new scaling dimension for scientific AI. Led by my graduate student @leemmarom, we show how AI uses Lean and category theory to construct, compose, and formally verify physical mechanisms at scale. Each building block is a defined, measurable concept, and now the AI can construct complex new ideas, theories, frameworks and designs that are guaranteed to be sound. This combinatorial exploration brings forth a new language for AI to reason in and discover ideas beyond what is known or has been seen. Starting with just 32 mechanisms from the scientific literature, our framework generated nearly 60,000 novel chains of physical laws with machine-checked mathematical guarantees on their domains of validity, without additional proof search.
+>
+> When we formalize entire fields of science in this manner we can compress billions of years of evolution into weeks or less and discover new science, new designs and new theories about nature. That's because beyond the intelligence of the AI model itself, what scales is the space of physically meaningful mechanisms it can construct, the knowledge it can build upon, and the scientific questions it can explore. Every formalized mechanism expands the combinatorial space of future discoveries, and every proof becomes a reusable building block for reasoning about complex physical but verifiable systems. As our library grew from 8 to 32 mechanisms, a fourfold increase in individual law proofs enabled a 27-fold increase in formally certified two-mechanism chains. The space of verifiable compositions grows far faster than the underlying library of physical knowledge.
+>
+> The scale is staggering: at this rate, formalizing the 2,225 papers in our corpora would yield more than 100 million certified two-mechanism chains, and a library of 10,000 mechanisms would yield billions.
+>
+> This points toward a fundamentally new scaling paradigm for AI in science, biology, and engineering: one in which we can draw upon billions of years of biological evolution and explore, within months, vast spaces of physical architectures, mechanisms, and functionalities that nature itself may never have explored.
+>
+> Broader impacts
+>
+> This dramatically changes AI-driven scientific discovery: rather than reasoning about connections between scientific concepts through language or analogy alone, AI can operate on the mathematical structure of the underlying physics.
+>
+> Our framework, FormalGen, translates published scientific mechanisms into compositional mathematical representations. Each mechanism becomes a diagram of physical laws describing how processes interact across scales. Each law specifies its inputs, outputs, and the conditions under which it holds. Category theory provides a mathematical language for assembling these laws into increasingly complex systems, while Lean verifies the mathematical consequences of their interactions.
+>
+> AI agents use genetic operators to explore this vast space of possible physical architectures. They can add or replace laws, transfer mechanisms between seemingly unrelated systems, or propose new coupling laws. They can work backward from a desired macroscopic behavior or forward to discover what entirely new compositions of physical laws predict.
+>
+> Example application
+>
+> Consider a sunflower bending toward light and the hierarchical architecture that gives bamboo its rigidity. Could the very act of bending make a stem harder to bend? The agents proposed a never-before-seen mechanism in which light-induced bending drives the reorientation of reinforcing fibers toward the stem’s axis, increasing its flexural rigidity. The formalized model predicted a 2.46-fold increase in rigidity, and finite-element simulations conducted by the agents yielded a factor of 2.45 between the two prescribed fiber orientations.
+>
+> We are beginning to turn the scientific literature into a vast, interconnected library of composable physical mechanisms, mathematical proofs, and testable predictions. In other words, what is discovered in one investigation becomes a building block for the next. This provides a mathematical foundation for cumulative scientific discovery at scale. We're incredibly excited to explore this with the community.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130246425158004736/vid/avc1/1920x1080/VKOmJtzDbGKNKKaj.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130246425158004736/img/_7mwYLIorqu79fwH.jpg>
+
 ## [@AIEngineering_ · 2026-12-08T10:42:33+00:00](<https://x.com/i/status/2130251680285442539>)
 
 <!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":797,"id":"2130250494052327424","type":"photo","url":"https://pbs.twimg.com/media/HZAriayW4AAvcPG.png","width":585}],"post_id":"2130251680285442539","post_url":"https://x.com/i/status/2130251680285442539","posted_at":"2026-12-08T10:42:33+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -178289,7 +178320,7 @@
 
 ## [@ChanaMessinger · 2026-12-08T18:46:16+00:00](<https://x.com/i/status/2130373413974000057>)
 
-<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://t.co/NFg09wecFr"],"media":[{"duration":1491.754,"format":"video/mp4","height":720,"id":"2130372607765778432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130372607765778432/img/SKqEzRsGRaD7-pfq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130372607765778432/vid/avc1/1280x720/1Q8boo1Hw4VtQTSb.mp4","width":1280}],"post_id":"2130373413974000057","post_url":"https://x.com/i/status/2130373413974000057","posted_at":"2026-12-08T18:46:16+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://t.co/NFg09wecFr"],"media":[{"duration":1491.754,"format":"video/mp4","height":720,"id":"2130372607765778432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130372607765778432/img/SKqEzRsGRaD7-pfq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130372607765778432/vid/avc1/1280x720/1Q8boo1Hw4VtQTSb.mp4","width":1280}],"post_id":"2130373413974000057","post_url":"https://x.com/i/status/2130373413974000057","posted_at":"2026-12-08T18:46:16+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > It's common to compare what's happening in AI with the Manhattan Project and the nuclear race.
@@ -178300,7 +178331,7 @@
 >
 > New video: https://t.co/NFg09wecFr
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/NFg09wecFr>
 
@@ -178422,6 +178453,41 @@
 
 **Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
 
+## [@ElliotC1 · 2026-12-08T21:13:12+00:00](<https://x.com/i/status/2130410390991622207>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1894,"id":"2130410385224425473","type":"photo","url":"https://pbs.twimg.com/media/HZC89T0a4AECo18.jpg","width":2403}],"post_id":"2130410390991622207","post_url":"https://x.com/i/status/2130410390991622207","posted_at":"2026-12-08T21:13:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"quote","media":[{"height":1079,"id":"2130103102758076416","type":"photo","url":"https://pbs.twimg.com/media/HY-lfHbaQAAHUcf.jpg","width":1643},{"height":900,"id":"2130103107682193408","type":"photo","url":"https://pbs.twimg.com/media/HY-lfZxaUAAaT6o.jpg","width":1600}],"post_id":"2130103111176106232","post_url":"https://x.com/i/status/2130103111176106232","posted_at":"2026-12-08T00:52:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129663984551014623"},"quotes":"https://x.com/i/status/2130103111176106232","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 16 hunger striking at Anthropic. Lucy the pit bull says hi!
+>
+> @iampod came all the way from Canada to join the hunger strike.
+>
+> Today is a good day. I look forward to when the rest of my fellow people become aware of what these AI companies are doing.
+>
+> Health updates:
+>  • I've started becoming lightheaded even when sitting without any exertion
+>  • A deep fatigue has set in; my muscles are perpetually sore and it feels like I've taken a muscle relaxant
+>  • I see my primary care physician tomorrow and will be getting full-spectrum tests from this point on
+>
+> Most likely, I will need to spend more than half of my time laying down going forward. I'll post my labs as I get them.
+
+**Quote** · <https://x.com/i/status/2130103111176106232>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZC89T0a4AECo18.jpg>
+
+**Quoted post** · @ElliotC1
+
+<!-- radar-text quote_post.text -->
+> Day 15 hunger striking, today at the California state legislature. This was a great event, and it gives me quite a lot of hope to see how California lawmakers are treating RSI.
+>
+> However, until and unless all domestic AI architectural self-improvement is fully and indefinitely halted, I will not end my strike.
+
+**Quote** · <https://x.com/i/status/2129663984551014623>
+
+**Media** · <https://pbs.twimg.com/media/HY-lfHbaQAAHUcf.jpg> · <https://pbs.twimg.com/media/HY-lfZxaUAAaT6o.jpg>
+
 ## [@ScottLeimroth · 2026-12-08T21:27:49+00:00](<https://x.com/i/status/2130414068964155780>)
 
 <!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2130414068964155780","post_url":"https://x.com/i/status/2130414068964155780","posted_at":"2026-12-08T21:27:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tensorfold_dev","id":"2109723776074006528","name":"TensorFold"},"kind":"original","link_card":{"title":"GitHub - ashhart/BlackwellBoy: Behind the Lies","url":"https://github.com/ashhart/BlackwellBoy"},"links":["https://github.com/ashhart/BlackwellBoy","https://t.co/caCMpdLnIG"],"post_id":"2130328092702908533","post_url":"https://x.com/i/status/2130328092702908533","posted_at":"2026-12-08T15:46:11+00:00"},"quotes":"https://x.com/i/status/2130328092702908533","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -178484,6 +178550,21 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@ben_j_todd · 2026-12-08T23:05:00+00:00](<https://x.com/i/status/2130438526068260896>)
+
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Tasks that were supposed to be "unverifiable" so AI wouldn't improve at them.
+>
+> 1. Conceptual philosophical reasoning
+>
+> LMCA is a benchmark of over a thousand conceptual arguments in decision theory, philosophy and AI safety created by the non-profit Redwood Research. Experts and AI are asked to score each argument, then the results are compared. It's on track to match expert performance in 2028.
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg>
+
 ## [@cuellar_mfc · 2026-12-08T23:30:56+00:00](<https://x.com/i/status/2130445052577210640>)
 
 <!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","post_id":"2130445052577210640","post_url":"https://x.com/i/status/2130445052577210640","posted_at":"2026-12-08T23:30:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"}]} -->
@@ -178496,6 +178577,18 @@
 **Quote** · <https://x.com/i/status/2130409054237298715>
 
 **Reposted by** @DarioAmodei · repost time unknown
+
+## [@aaronscher · 2026-12-08T23:39:35+00:00](<https://x.com/i/status/2130447229122912757>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","links":["https://t.co/QSUvUPYgXo","https://techgov.intelligence.org/blog/sub-existential-ai-harms-we-might-see-in-the-next-year"],"post_id":"2130447229122912757","post_url":"https://x.com/i/status/2130447229122912757","posted_at":"2026-12-08T23:39:35+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I think AI could disrupt society in the next 12 months. This is not most people's prediction—they implicitly think "nothing ever happens," that life will continue as normal. I fear they're wrong.
+> I wrote about some harms we might see soon: https://t.co/QSUvUPYgXo
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/QSUvUPYgXo> · <https://techgov.intelligence.org/blog/sub-existential-ai-harms-we-might-see-in-the-next-year>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
