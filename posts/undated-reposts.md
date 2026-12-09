@@ -179424,6 +179424,31 @@
 
 **Media** · <https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg>
 
+## [@Aryaccl · 2026-12-09T05:13:12+00:00](<https://x.com/i/status/2130531183775601057>)
+
+<!-- radar-post {"author":{"handle":"Aryaccl","id":"1481264506613690369","name":"Arya Li"},"kind":"repost","post_id":"2130531183775601057","post_url":"https://x.com/i/status/2130531183775601057","posted_at":"2026-12-09T05:13:12+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 来纽约这么多年，这是我第一次真切地感受到，作为华人，我们正站在一个很特殊的时刻。
+>
+> 今晚跟一个美国白人朋友聊梁杰才的事。他问我：你不觉得这件事有点被利用了吗？那三个孩子可能并不是专门要找一个华人下手，那天晚上换成任何一个看起来好欺负的人，可能都会遭殃。结果现在变成了亚裔和黑人两个群体之间的对立。
+>
+> 我跟他说，我其实不在乎凶手是什么肤色。就算凶手是华裔，我也一样会站出来。因为我感受到的，是华人、亚裔被长期忽视之后的一次爆发。
+>
+> 别的不说，最开始的报道只写了"一名中国厨师下班后遭到攻击"，被谁攻击、为什么，几乎没有下文。一个最懂网感、做过那么多出圈 campaign 的纽约市市长，事发一周后才第一次发帖。要不是那么多人在下面留言，我真不确定他会不会发。
+>
+> 我们华人温顺、不闹事、努力工作、努力生活，难道就因为这样，发生在我们身上的悲剧，就可以被睁一只眼闭一只眼吗？
+>
+> 对比有些群体，大家提起来都格外小心，生怕一句话就被扣上种族歧视的帽子。那我们呢？为什么从来没有人对我们有这样的顾忌？这才是同样的事情不断发生的原因。
+>
+> 我也不想看到有人借这件事煽动对黑人的仇恨。不管什么肤色、什么背景、什么国家、什么性别，都有好人也有坏人，不能一竿子打死一群人。
+>
+> 但"别被利用、别挑动对立"，不应该成为让亚裔再一次安静下来的理由。
+>
+> 这一次，我们需要被听见。
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
 ## [@dealignai · 2026-12-09T07:53:29+00:00](<https://x.com/i/status/2130571522268156092>)
 
 <!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","post_id":"2130571522268156092","post_url":"https://x.com/i/status/2130571522268156092","posted_at":"2026-12-09T07:53:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ronaldmannak","id":"14305290","name":"Ronald Mannak"},"kind":"original","media":[{"height":1536,"id":"2130538422834237440","type":"photo","url":"https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg","width":2048},{"height":1536,"id":"2130538422825885696","type":"photo","url":"https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg","width":2048}],"post_id":"2130540617612869864","post_url":"https://x.com/i/status/2130540617612869864","posted_at":"2026-12-09T05:50:41+00:00"},"quotes":"https://x.com/i/status/2130540617612869864","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
