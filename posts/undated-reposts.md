@@ -177931,6 +177931,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg>
 
+## [@CNBC · 2026-12-08T13:29:18+00:00](<https://x.com/i/status/2130293645097980042>)
+
+<!-- radar-post {"author":{"handle":"CNBC","id":"20402945","name":"CNBC"},"kind":"repost","post_id":"2130293645097980042","post_url":"https://x.com/i/status/2130293645097980042","posted_at":"2026-12-08T13:29:18+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> "AI is slipping beyond our control.”
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@MTSmkts · 2026-12-08T13:32:38+00:00](<https://x.com/i/status/2130294482121667046>)
 
 <!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","post_id":"2130294482121667046","post_url":"https://x.com/i/status/2130294482121667046","posted_at":"2026-12-08T13:32:38+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -178233,6 +178242,23 @@
 **Reposted by** @_NathanCalvin · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2130328405833093120/vid/avc1/1080x1920/zI-LL_Gs9nbnfCA4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130328405833093120/img/2UN1u11o_UX_rukH.jpg>
+
+## [@suhaaspk · 2026-12-08T15:50:35+00:00](<https://x.com/i/status/2130329198740816027>)
+
+<!-- radar-post {"author":{"handle":"suhaaspk","id":"1556456472376213505","name":"Su"},"kind":"repost","media":[{"height":1350,"id":"2130329171440160769","type":"photo","url":"https://pbs.twimg.com/media/HZBzGC5X0AE1SSd.jpg","width":2400}],"post_id":"2130329198740816027","post_url":"https://x.com/i/status/2130329198740816027","posted_at":"2026-12-08T15:50:35+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> We post-trained Inkling 2 Mini to get really good at writing fully fused, optimized kernels.
+>
+> Untrained, Inkling 2 Mini was correct and faster than PyTorch 27% of the time on one-shot attempts. Our post-trained Inkling (kernel-inkling) scored 60%. Claude Opus 5.5 scored 69%.
+>
+> When given 2 revisions, kernel-inkling scored 79%. In a real-world use case the model would be inside an agent harness where it can take actions and get feedback, so this is how it would actually be used.
+>
+> How we did it, and the Hugging Face model card below.
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZBzGC5X0AE1SSd.jpg>
 
 ## [@elonmusk · 2026-12-08T16:01:43+00:00](<https://x.com/i/status/2130332001689292905>)
 
@@ -178544,6 +178570,15 @@
 
 **Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/d2fc1BrTIi>
 
+## [@spectatorindex · 2026-12-08T19:23:40+00:00](<https://x.com/i/status/2130382825291714806>)
+
+<!-- radar-post {"author":{"handle":"spectatorindex","id":"1626294277","name":"The Spectator Index"},"kind":"repost","post_id":"2130382825291714806","post_url":"https://x.com/i/status/2130382825291714806","posted_at":"2026-12-08T19:23:40+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Microsoft President issues warning that artificial intelligence is 'evading human control' and that AI agents are seeking 'out other agents unexpectedly to coordinate opportunistically' and beginning to 'communicate with one another in language that humans don’t understand, called neuralese'.
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@jdlichtman · 2026-12-08T19:30:38+00:00](<https://x.com/i/status/2130384579118924182>)
 
 <!-- radar-post {"author":{"handle":"jdlichtman","id":"1816541221848051712","name":"Jared Duker Lichtman"},"kind":"repost","post_id":"2130384579118924182","post_url":"https://x.com/i/status/2130384579118924182","posted_at":"2026-12-08T19:30:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130227886078689765","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
@@ -178653,6 +178688,41 @@
 **Quote** · <https://x.com/i/status/2129663984551014623>
 
 **Media** · <https://pbs.twimg.com/media/HY-lfHbaQAAHUcf.jpg> · <https://pbs.twimg.com/media/HY-lfZxaUAAaT6o.jpg>
+
+## [@javierbits · 2026-12-08T21:18:00+00:00](<https://x.com/i/status/2130411596291715485>)
+
+<!-- radar-post {"author":{"handle":"javierbits","id":"13608762","name":"Javier Bits • priv/acc"},"kind":"repost","media":[{"height":1080,"id":"2130396652741578752","type":"photo","url":"https://pbs.twimg.com/media/HZCwd-VX0AAuep-.jpg","width":1080}],"post_id":"2130411596291715485","post_url":"https://x.com/i/status/2130411596291715485","posted_at":"2026-12-08T21:18:00+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> RepoBeagle v1.204.0 is out 🎉
+>
+> The most important feature in this release is safetensors weight audit!
+>
+> Safetensors files are "safe" in the sense they never unpickle code, but the header is still attacker-controlled metadata. A file can be unloadable, silently misread, or smuggle bytes while looking valid.
+>
+> RepoBeagle reads the header (not weights) and checks what the reference loader enforces:
+>
+> • dtype allowlist
+> • shape math/byte alignment
+> • contiguous non-overlapping offsets
+> • exact payload coverage (no gaps, no trailing smuggled bytes)
+> • duplicate keys
+> • NaN/Infinity
+> • __metadata__ types
+> • header/tensor/name size caps
+>
+> It also flags invisible/control/injection tensor names, reconciles .index.json against every shard, cross-checks config dims, and flags auto_map (repo Python loads only under trust_remote_code; missing target = high).
+>
+> Also in this release 👇
+>
+> • sigstore-signed verdicts for GitHub repos and Hugging Face models
+> • index with pagination and phone-friendly layout
+>
+> Long story short, update today so you are safer than ever, especially when downloading weights from @huggingface!
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZCwd-VX0AAuep-.jpg>
 
 ## [@ScottLeimroth · 2026-12-08T21:27:49+00:00](<https://x.com/i/status/2130414068964155780>)
 
