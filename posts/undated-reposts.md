@@ -143028,6 +143028,29 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@fahad_s_ali · 2026-11-21T06:12:48+00:00](<https://x.com/i/status/2124023200741003744>)
+
+<!-- radar-post {"author":{"handle":"fahad_s_ali","id":"2112318187551522816","name":"Fahad Ali"},"kind":"repost","post_id":"2124023200741003744","post_url":"https://x.com/i/status/2124023200741003744","posted_at":"2026-11-21T06:12:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheLancet","id":"27013292","name":"The Lancet"},"kind":"original","link_card":{"title":"Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed...","url":"http://spkl.io/60177jReH"},"links":["http://spkl.io/60177jReH","https://t.co/FGhhiqp96W"],"post_id":"2123702892989133225","post_url":"https://x.com/i/status/2123702892989133225","posted_at":"2026-11-20T09:00:00+00:00"},"quotes":"https://x.com/i/status/2123702892989133225","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The results of this falsified case report have been used to deny codeine to breastfeeding mothers (eg. with tears, post-caesarean, other post-operative pain) for some 20 years, on the spurious basis that a newborn was fatally poisoned with morphine via breastmilk.
+
+**Quote** · <https://x.com/i/status/2123702892989133225>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @TheLancet
+
+<!-- radar-text quote_post.text -->
+> The Lancet is retracting a 2006 Case Report by Koren et al, following the outcome of a formal investigation. The investigation found that important results from the infant’s toxicology reports were omitted from the paper, including the infant’s blood codeine and acetaminophen levels, and the finding that codeine was present in the baby's stomach contents. The report concluded that these omissions amounted to falsification. Read more: https://t.co/FGhhiqp96W
+
+**Retraction: Pharmacogenetics of morphine poisoning in a breastfed neonate of a codeine-prescribed...**
+
+<!-- radar-text quote_post.link_card.description -->
+> On Feb 3, 2026, The Lancet published an Expression of Concern1 for a 2006 Case Report by Gideon Koren and colleagues,2 having received new allegations of falsification of toxicological data, author...
+
+**Links** · <http://spkl.io/60177jReH> · <https://t.co/FGhhiqp96W>
+
 ## [@provisionalidea · 2026-11-21T06:42:24+00:00](<https://x.com/i/status/2124030650470523286>)
 
 <!-- radar-post {"author":{"handle":"provisionalidea","id":"2900768928","name":"James Rosen-Birch ⚖️🕊️"},"kind":"repost","post_id":"2124030650470523286","post_url":"https://x.com/i/status/2124030650470523286","posted_at":"2026-11-21T06:42:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2123993115631784022","post_url":"https://x.com/i/status/2123993115631784022","posted_at":"2026-11-21T04:13:15+00:00"},"quotes":"https://x.com/i/status/2123993115631784022","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
