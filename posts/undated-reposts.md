@@ -179985,7 +179985,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720574414663727>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
 
 <!-- radar-text text -->
 > HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?
@@ -180008,7 +180008,7 @@
 >
 > Before making this decision, I spent months thinking through the bigger picture. In the spirit of “writing is thinking”, I spell out my thoughts here: https://t.co/vKgKMKmZhW — summary below.
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @matthewktromp · repost time unknown
 
 **Make AI go well**
 
@@ -180214,6 +180214,77 @@
 **Links** · <https://t.co/0I3qh4gsB5> · <https://t.co/xXTxiajr02> · <https://www.wired.com/story/the-ai-slowdown-is-an-antitrust-mess/>
 
 **Media** · <https://pbs.twimg.com/media/HZH8oNzXwAA8qez.png>
+
+## [@DrNHJ · 2026-12-09T21:25:12+00:00](<https://x.com/i/status/2130775796080070717>)
+
+<!-- radar-post {"author":{"handle":"DrNHJ","id":"108274765","name":"루팡"},"kind":"repost","post_id":"2130775796080070717","post_url":"https://x.com/i/status/2130775796080070717","posted_at":"2026-12-09T21:25:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wallstengine","id":"1508426880860704771","name":"Wall St Engine"},"kind":"original","media":[{"height":236,"id":"2130773972371243008","type":"photo","url":"https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg","width":420}],"post_id":"2130773975194009993","post_url":"https://x.com/i/status/2130773975194009993","posted_at":"2026-12-09T21:17:58+00:00"},"quotes":"https://x.com/i/status/2130773975194009993","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 브로드컴( $AVGO) 2026회계연도 4분기 실적 (시간외 +1.7%)
+>
+> 매출: 354억 달러 (예상 348.8억 달러), YoY +97%&#32;
+>
+> 조정 EPS: 3.91달러 (예상 3.81달러), YoY +100%&#32;
+>
+> AI 반도체 매출: 223억 달러, YoY +245%
+>
+> 1분기 가이던스:&#32;
+>
+> 매출: 약 387억 달러 (예상 372.1억 달러), YoY +100%
+>
+>  AI 반도체 매출: 260억 달러
+>
+>  Non-GAAP 영업이익: 예상 매출의 약 66%
+>
+> 사업부문별 순매출:&#32;
+>
+> 반도체 솔루션: 265억 달러, YoY +140%
+>
+>  인프라 소프트웨어: 89억 달러, YoY +28%
+>
+> 기타 4분기 주요 지표:&#32;
+>
+> Non-GAAP 영업이익: 236억 달러 (예상 230.3억 달러), YoY +98%
+>
+>  잉여현금흐름(FCF): 133억 달러 (예상 157.6억 달러)
+>
+> 주주환원:
+>
+>  분기 배당금: 주당 0.72달러, QoQ +11%&#32;
+>
+> 자사주 매입: 최대 200억 달러 규모 승인
+
+**Quote** · <https://x.com/i/status/2130773975194009993>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Quoted post** · @wallstengine
+
+<!-- radar-text quote_post.text -->
+> BROADCOM $AVGO Q4’26 EARNINGS HIGHLIGHTS
+>
+> 🔹 Revenue: $35.4B (Est. $34.88B) 🟢; +97% YoY
+> 🔹 Adj. EPS: $3.91 (Est. $3.81) 🟢; +100% YoY
+> 🔹 AI Semiconductor Revenue: $22.3B; +245% YoY
+>
+> Q1 Guide:
+> 🔹 Revenue: ~$38.7B (Est. $37.21B) 🟢; +100% YoY
+> 🔹 AI Semiconductor Revenue: $26.0B
+> 🔹 Non-GAAP Oper Income: ~66% of projected revenue
+>
+> Segment Net Revenue:
+> 🔹 Semiconductor Solutions: $26.5B; +140% YoY
+> 🔹 Infrastructure Software: $8.9B; +28% YoY
+>
+> Other Q4 Metrics:
+> 🔹 Non-GAAP Oper Income: $23.6B (Est. $23.03B) 🟢; +98% YoY
+> 🔹 Free Cash Flow: $13.3B (Est. $15.76B) 🔴
+>
+> Capital Return:
+> 🔹 Quarterly Dividend: $0.72/share; +11% QoQ
+> 🔹 Share Repurchases: authorized up to $20B
+
+**Media** · <https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
