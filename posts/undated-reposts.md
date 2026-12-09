@@ -179908,6 +179908,40 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720574414663727>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?
+>
+> I’ve been in ML research for a decade and co-founded Magic, an AI lab working to automate AI R&amp;D. We recently pretrained models over 10x more efficiently than the best open base models. In response, we received a VC offer at a $10B headline valuation.
+>
+> At the same time, I was shocked by HuggingFace and spent Sep &amp; Oct trying to understand just how hard alignment is. We’re nowhere near solving it.
+>
+> So, my cofounder and I decided to pivot the company to focus on technical alignment research and stop chasing the frontier. While regulation would have helped us (and others) catch up, it’d be hypocritical to call for others to pause and then exploit that.
+>
+> Instead, we’ll use our experience designing and scaling ML systems to
+> - accelerate research towards robust alignment,
+> - scale existing safety work in partnership with others (incl. @ApolloResearch),
+> - productize the outputs of this research, and
+> - develop technical standards for pacing.
+>
+> We want small teams pursuing independent research agendas on shared, high-quality infra. We’re calling this effort Longrun (@LongrunOrg), and @DKokotajlo is joining our Board.
+>
+> Every major lab acknowledges they don’t have a robust solution to alignment. Nobody can offer assurance of avoiding a “HuggingFace 2.0”. Clearly, we should not carelessly race into this. The CA bills are a great start, but we need an international pause now.
+>
+> Before making this decision, I spent months thinking through the bigger picture. In the spirit of “writing is thinking”, I spell out my thoughts here: https://t.co/vKgKMKmZhW — summary below.
+
+**Reposted by** @eli_lifland · repost time unknown
+
+**Make AI go well**
+
+<!-- radar-text link_card.description -->
+> It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
+
+**Links** · <http://ericsteinberger.org/ai-go-well> · <https://t.co/vKgKMKmZhW>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
