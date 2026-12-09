@@ -139834,7 +139834,7 @@
 
 ## [@StiberAdam · 2026-11-19T21:19:47+00:00](<https://x.com/i/status/2123526677146087897>)
 
-<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber"},"kind":"repost","post_id":"2123526677146087897","post_url":"https://x.com/i/status/2123526677146087897","posted_at":"2026-11-19T21:19:47+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123420025759388138","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","post_id":"2123526677146087897","post_url":"https://x.com/i/status/2123526677146087897","posted_at":"2026-11-19T21:19:47+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123420025759388138","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @So8res Huh ok yeah this gets me pretty well off of the fence of “but is it possible they’re just over a barrel and doing their best with it all?” into the “nope, they’re power-drunk as fuck, at least at the leadership level” woods
@@ -179602,6 +179602,63 @@
 **Reposted by** @shao__meng · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZGAyYfbUAA-AFS.png>
+
+## [@Winnerhyper · 2026-12-09T14:00:30+00:00](<https://x.com/i/status/2130663882574225414>)
+
+<!-- radar-post {"author":{"handle":"Winnerhyper","id":"1821786286979682304","name":"邱紹祐 憲政實踐家"},"kind":"repost","media":[{"height":1402,"id":"2130663878702874625","type":"photo","url":"https://pbs.twimg.com/media/HZGjgknXQAEs6dp.jpg","width":1122}],"post_id":"2130663882574225414","post_url":"https://x.com/i/status/2130663882574225414","posted_at":"2026-12-09T14:00:30+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 解釋原文，不得增刪匿飾！
+>
+> 解釋憲法，不等於修改憲法。
+>
+> 什麼叫作解釋？
+>
+> 解釋，是將原本文字所代表的意義說明清楚。
+>
+> 如果原本沒有的文字，可以透過解釋將它增加；原本存在的文字，可以透過解釋將它刪除、隱匿或增飾。
+>
+> 那麼，這究竟叫作解釋，還是修改？
+>
+> 《花崗岩原則》所主張的憲法解釋判準，就是不得在原本的文字之外，進行增、刪、匿、飾。
+>
+> 憲法的作用之一，是規範國家各機關的權力與義務。
+>
+> 如果掌握憲法解釋權的人，可以透過解釋改變憲法原本所規範的權力與義務，那麼，憲法又如何有效約束國家權力？
+>
+> 解釋者也必須受到憲法的約束。
+>
+> 否則，解釋權豈不是變相成為修憲權？
+>
+> 我們不能因為贊同某一次憲法解釋的結果，就容許憲法原文被增加或減少；也不能因為反對某一次解釋的結果，才開始要求遵守憲法原文。
+>
+> 不論執政者是誰，不論解釋者是誰，都應接受相同的判斷標準。
+>
+> 這就是花崗岩原則所堅守的精神。
+>
+> 解釋原文，不得增、刪、匿、飾。
+>
+> ——邱紹祐《花崗岩原則》
+> #花崗岩原則 #邱紹祐
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZGjgknXQAEs6dp.jpg>
+
+## [@cskun1989 · 2026-12-09T14:49:56+00:00](<https://x.com/i/status/2130676324054487160>)
+
+<!-- radar-post {"author":{"handle":"cskun1989","id":"876321004120936448","name":"David Tsai/蔡慎坤"},"kind":"repost","links":["https://t.co/WYhCZwtXvm"],"media":[{"duration":1789.446,"format":"video/mp4","height":1080,"id":"2130675053541134336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130675053541134336/img/ZcZ9lP25IOj5WSAo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130675053541134336/vid/avc1/1920x1080/wCs5WBasrVU5fO6m.mp4","width":1920}],"post_id":"2130676324054487160","post_url":"https://x.com/i/status/2130676324054487160","posted_at":"2026-12-09T14:49:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130333843559514286","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 分享吴国光先生最新演讲。民间立宪与中国政治转型。 https://t.co/WYhCZwtXvm
+
+**Quote** · <https://x.com/i/status/2130333843559514286>
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/WYhCZwtXvm>
+
+**Media** · <https://video.twimg.com/amplify_video/2130675053541134336/vid/avc1/1920x1080/wCs5WBasrVU5fO6m.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130675053541134336/img/ZcZ9lP25IOj5WSAo.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
