@@ -30133,6 +30133,21 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2001295359008530433/vid/avc1/2880x1800/pO9jiZFIZ6U9Yaas.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2001295359008530433/img/DaHPRZlGoN-5xW0Q.jpg>
 
+## [@HomelandGOP · 2025-12-17T17:57:02+00:00](<https://x.com/i/status/2001350943527538920>)
+
+<!-- radar-post {"author":{"handle":"HomelandGOP","id":"239964567","name":"House Homeland GOP"},"kind":"repost","links":["https://t.co/1lz8fAIzFG"],"media":[{"duration":125.437,"format":"video/mp4","height":1080,"id":"2001348429486673920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2001348429486673920/img/i5BxsyG3b-m0zRVe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2001348429486673920/vid/avc1/1920x1080/hpOIqwG9eR5DNAWg.mp4","width":1920}],"post_id":"2001350943527538920","post_url":"https://x.com/i/status/2001350943527538920","posted_at":"2025-12-17T17:57:02+00:00","repost_time":null,"reposted_by":[{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"}]} -->
+
+<!-- radar-text text -->
+> "Sophisticated actors will attempt to use AI models to enable cyberattacks at an unprecedented scale."
+>
+> @AnthropicAI’s Dr. Logan Graham shares the path forward in response to the September cyber espionage attack likely conducted by a Chinese Communist Party sponsored actor: https://t.co/1lz8fAIzFG
+
+**Reposted by** @AnthropicAI · repost time unknown
+
+**Links** · <https://t.co/1lz8fAIzFG>
+
+**Media** · <https://video.twimg.com/amplify_video/2001348429486673920/vid/avc1/1920x1080/hpOIqwG9eR5DNAWg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2001348429486673920/img/i5BxsyG3b-m0zRVe.jpg>
+
 ## [@ArtificialAnlys · 2025-12-17T20:27:10+00:00](<https://x.com/i/status/2001388724987527353>)
 
 <!-- radar-post {"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"repost","media":[{"height":1434,"id":"2001386349879013376","type":"photo","url":"https://pbs.twimg.com/media/G8ZaSArasAAzQxp.jpg","width":2616}],"post_id":"2001388724987527353","post_url":"https://x.com/i/status/2001388724987527353","posted_at":"2025-12-17T20:27:10+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceXSI","id":"1661523610111193088","name":"SpaceX Super Intelligence"}]} -->
