@@ -177902,12 +177902,12 @@
 
 ## [@AndrewCurran_ · 2026-12-08T14:13:05+00:00](<https://x.com/i/status/2130304662565957895>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/qIvB4trSop"],"media":[{"height":461,"id":"2130304659982372864","type":"photo","url":"https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg","width":998}],"post_id":"2130304662565957895","post_url":"https://x.com/i/status/2130304662565957895","posted_at":"2026-12-08T14:13:05+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/qIvB4trSop"],"media":[{"height":461,"id":"2130304659982372864","type":"photo","url":"https://pbs.twimg.com/media/HZBczSmb0AA2H8y.jpg","width":998}],"post_id":"2130304662565957895","post_url":"https://x.com/i/status/2130304662565957895","posted_at":"2026-12-08T14:13:05+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Microsoft President Brad Smith has made an unusually strong statement where he says AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and are beginning to communicate with one another in language that humans don't understand. https://t.co/qIvB4trSop
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/qIvB4trSop>
 
