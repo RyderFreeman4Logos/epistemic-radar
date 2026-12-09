@@ -93705,6 +93705,31 @@
 
 **Media** · <https://pbs.twimg.com/media/HUXV9b9WQAAJc8g.jpg>
 
+## [@ben_j_todd · 2026-10-11T21:41:24+00:00](<https://x.com/i/status/2109398987769778343>)
+
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":1234,"id":"2109395933322432512","type":"photo","url":"https://pbs.twimg.com/media/HUYUbOBWUAAiifj.jpg","width":1552}],"post_id":"2109398987769778343","post_url":"https://x.com/i/status/2109398987769778343","posted_at":"2026-10-11T21:41:24+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Another one in the tradition of embarrassingly bad critiques of effective altruism by philosophers:
+>
+> 1. The solution to AI risk is to "use good judgement"
+>
+> 2. GiveWell hasn't actually saved hundreds of thousands of lives because e.g. bandits killed 2 people who received a GiveDirectly transfer
+>
+> 3. Rather than using numbers we should "use common sense" about what helps
+>
+> 4. Improving farm standards for shrimp is obviously dumb, no argument needed
+>
+> 5. GiveWell also hasn't saved lives because there isn't a peer reviewed paper about it
+>
+> 6. METR has close ties to Anthropic, illustrating bad judgement by EAs. But who's going to do this work otherwise?
+>
+> 7. The best ways to do good are things like going into local politics or mentoring a neighbours kid, again no argument needed (despite readers living in the world's richest places)
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HUYUbOBWUAAiifj.jpg>
+
 ## [@22HomoPoliticus · 2026-10-11T23:04:20+00:00](<https://x.com/i/status/2109419858563661872>)
 
 <!-- radar-post {"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://t.co/dGEQV9BAYz","https://www.foreignaffairs.com/china/next-global-economic-crisis-made-china-michael-froman"],"media":[{"height":848,"id":"2109417913090215936","type":"photo","url":"https://pbs.twimg.com/media/HUYoanCWkAAqJSQ.jpg","width":916}],"post_id":"2109419858563661872","post_url":"https://x.com/i/status/2109419858563661872","posted_at":"2026-10-11T23:04:20+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -94138,6 +94163,26 @@
 **Links** · <https://fortune.com/2026/10/12/openai-whistleblowers-ai-safety-keep-firing-sam-altman/?abc123> · <https://t.co/L25rx00p4i> · <https://t.co/gNzhGsCtlD>
 
 **Media** · <https://pbs.twimg.com/media/HUca4H0XkAE7HGD.jpg>
+
+## [@ben_j_todd · 2026-10-12T17:53:48+00:00](<https://x.com/i/status/2109704100350730350>)
+
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","post_id":"2109704100350730350","post_url":"https://x.com/i/status/2109704100350730350","posted_at":"2026-10-12T17:53:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"socialcapital","id":"381264102","name":"Social Capital"},"kind":"original","links":["https://t.co/O1aSIqj2Bi"],"media":[{"height":2160,"id":"2108996489448218624","type":"photo","url":"https://pbs.twimg.com/media/HUSpIhobYAAz04b.png","width":2160}],"post_id":"2108996493021778304","post_url":"https://x.com/i/status/2108996493021778304","posted_at":"2026-10-10T19:02:01+00:00"},"quotes":"https://x.com/i/status/2108996493021778304","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Good illustration of the value of R&amp;amp;D. If AI can find just 1-2 blockbuster drugs, that'll dwarf revenue from coding agents.
+
+**Quote** · <https://x.com/i/status/2108996493021778304>
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Quoted post** · @socialcapital
+
+<!-- radar-text quote_post.text -->
+> In 2025, the two biggest GLP-1 drugs generated ~2x the combined revenue of OpenAI and Anthropic. https://t.co/O1aSIqj2Bi
+
+**Links** · <https://t.co/O1aSIqj2Bi>
+
+**Media** · <https://pbs.twimg.com/media/HUSpIhobYAAz04b.png>
 
 ## [@ChanaMessinger · 2026-10-12T18:27:11+00:00](<https://x.com/i/status/2109712502120706357>)
 
