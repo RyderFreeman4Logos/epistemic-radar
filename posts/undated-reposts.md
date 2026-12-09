@@ -15828,7 +15828,7 @@
 
 ## [@Nature · 2025-02-11T09:40:35+00:00](<https://x.com/i/status/1889248157067804919>)
 
-<!-- radar-post {"author":{"handle":"Nature","id":"15862891","name":"nature"},"kind":"repost","links":["https://go.nature.com/41cmwvz","https://t.co/hRpLIefUJh"],"post_id":"1889248157067804919","post_url":"https://x.com/i/status/1889248157067804919","posted_at":"2025-02-11T09:40:35+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"Nature","id":"15862891","name":"nature"},"kind":"repost","link_card":{"title":"A man was destined for early Alzheimer’s — these genes might explain his escape","url":"https://go.nature.com/41cmwvz"},"links":["https://go.nature.com/41cmwvz","https://t.co/hRpLIefUJh"],"post_id":"1889248157067804919","post_url":"https://x.com/i/status/1889248157067804919","posted_at":"2025-02-11T09:40:35+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > A man who seemed genetically destined to develop Alzheimer’s disease while still young has reached his mid-70s without any cognitive decline ― in only the third recorded case of such resistance to the disease
@@ -15836,6 +15836,11 @@
 > https://t.co/hRpLIefUJh
 
 **Reposted by** @ChenggangXu2024 · repost time unknown
+
+**A man was destined for early Alzheimer’s — these genes might explain his escape**
+
+<!-- radar-text link_card.description -->
+> Nature - Scientists identify nine genetic variants that could have helped a man to avoid dementia for at least two decades longer than expected.
 
 **Links** · <https://go.nature.com/41cmwvz> · <https://t.co/hRpLIefUJh>
 
@@ -179418,6 +179423,30 @@
 **Links** · <https://t.co/lCGPcDk8wJ>
 
 **Media** · <https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg>
+
+## [@dealignai · 2026-12-09T07:53:29+00:00](<https://x.com/i/status/2130571522268156092>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","post_id":"2130571522268156092","post_url":"https://x.com/i/status/2130571522268156092","posted_at":"2026-12-09T07:53:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ronaldmannak","id":"14305290","name":"Ronald Mannak"},"kind":"original","media":[{"height":1536,"id":"2130538422834237440","type":"photo","url":"https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg","width":2048},{"height":1536,"id":"2130538422825885696","type":"photo","url":"https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg","width":2048}],"post_id":"2130540617612869864","post_url":"https://x.com/i/status/2130540617612869864","posted_at":"2026-12-09T05:50:41+00:00"},"quotes":"https://x.com/i/status/2130540617612869864","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Thankful to @tpae for being what I consider my mentor on how to even navigate/view the SF tech world, and other leaders like @ronaldmannak and the people at @PresidioBitcoin for giving me an oppurtunity to have a voice, even if its small, in the developing AI and sovereignty world.
+
+**Quote** · <https://x.com/i/status/2130540617612869864>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Quoted post** · @ronaldmannak
+
+<!-- radar-text quote_post.text -->
+> That’s a wrap for our December AiOS meetup! Two fantastic technical talks:
+>
+> @tomgreenwald and @anderslie took us under the hood of @usemagnitude, diving into the intricacies of streaming model weights from SSDs (and no, it doesn’t wear out the SSD, it’s read-only!).
+>
+> @dealignai explored the technology and ethics of uncensoring LLMs through abliteration, identifying and modifying refusal mechanisms rather than fine-tuning. Interestingly, this can also improve benchmark scores. Did you his abliterated models have been downloaded over 12 million times? 🤯
+>
+> Huge thanks to @convex for hosting us and @minimax for providing free credits to our attendees!
+
+**Media** · <https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg> · <https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
