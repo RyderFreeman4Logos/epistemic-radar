@@ -179538,6 +179538,68 @@
 
 **Media** · <https://pbs.twimg.com/media/HZD5OpTasAArh2g.jpg>
 
+## [@pitdesi · 2026-12-09T02:43:43+00:00](<https://x.com/i/status/2130493567944585532>)
+
+<!-- radar-post {"author":{"handle":"pitdesi","id":"6228302","name":"Sheel Mohnot"},"kind":"repost","link_card":{"title":"Petition to Support the End Kidney Deaths Act (H.R. 2687)","url":"https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform"},"links":["https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform","https://t.co/EQ4VlU2yVF"],"post_id":"2130493567944585532","post_url":"https://x.com/i/status/2130493567944585532","posted_at":"2026-12-09T02:43:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"quote","link_card":{"title":"The End Kidney Deaths Act","url":"https://www.worksinprogress.news/p/the-end-kidney-deaths-act#:~:text=There%20is%20evidence,up%20to%20%2410%2C000"},"links":["https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform","https://t.co/Ai5yE2HoX0","https://t.co/e0FwzVGfEZ","https://t.co/lSaGnId6bi","https://t.co/tA0YYbx2Vx","https://www.kidneyregistry.com/for-donors/am-i-qualified-to-donate-a-kidney/","https://www.statecraft.pub/p/how-to-stop-losing-17500-kidneys","https://www.worksinprogress.news/p/the-end-kidney-deaths-act#:~:text=There%20is%20evidence,up%20to%20%2410%2C000"],"post_id":"2130443133729255723","post_url":"https://x.com/i/status/2130443133729255723","posted_at":"2026-12-08T23:23:19+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1865773401916465602"},"quotes":"https://x.com/i/status/2130443133729255723","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> We should pay people for their kidneys!&#32;
+>
+> There’s a bipartisan bill in Congress that would do just that, currently sitting in committee.
+>
+> When I heard this I had to fact-check multiple times, but it's true: We spend ~1% (&gt;$52B) of the ENTIRE US federal budget caring for Americans with kidney failure.
+>
+> When both kidneys fail, patients are put on dialysis, which costs &gt;$105k per year, ties people to machines, and only ~4 in 10 Americans who start long-term dialysis are alive five years later.&#32;
+>
+> There are currently ~550k people on dialysis in the US.
+>
+> Meanwhile, a kidney from a living donor lasts ~15 years on average. And if you get one early enough, you can skip dialysis entirely. We've got 90,000 Americans waiting for a kidney, and only ~300–400 people a year donate one to a stranger... which makes sense when you think about the ask: surgery, take weeks off work, maybe pay for travel and childcare, all for someone you’ve never met.&#32;
+>
+> The End Kidney Deaths Act would give those donors a $10k refundable tax credit each year for 5 years. $50k total. Personally I’d pay them more, but a 10-year pilot to see how many more people would donate seems like a pretty good experiment.
+>
+> It should end up saving a lot of taxpayer money, but of course that isn't the main reason to do this: for patients eligible for a transplant, getting a kidney instead of staying on dialysis adds ~7 years of life on average.
+>
+> I’d love to see Congress give this a vote. If you would too, sign up here: https://t.co/EQ4VlU2yVF
+
+**Quote** · <https://x.com/i/status/2130443133729255723>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Petition to Support the End Kidney Deaths Act (H.R. 2687)**
+
+<!-- radar-text link_card.description -->
+> Every day, 25 Americans die while waiting for a kidney transplant. These lives will be saved by the passage of the End Kidney Deaths Act. This bipartisan legislation offers a refundable tax credit of...
+
+**Links** · <https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform> · <https://t.co/EQ4VlU2yVF>
+
+**Quoted post** · @albrgr
+
+<!-- radar-text quote_post.text -->
+> Fifteen years ago today, I donated a kidney to a stranger.
+>
+> Two years ago I wrote a thread on how it went, and it's still right: the surgery was fine, recovery was quick, my kidney kicked off a chain that reached six recipients, and the immediate recipient still emails me around this time every year (which is always a highlight of my holiday season). These days, the most notable kidney-related event of my year is usually this anniversary.
+>
+> So this year I want to talk about something else: why so few people donate, and the one bill I think would actually change that.
+>
+> I've never thought everyone should go donate a kidney. (That would be way too many kidneys!) But I do think it's a very reasonable thing for an ordinary person to consider, and that nobody should end up worse off for doing it. Right now only ~300-400 Americans a year give a kidney to a stranger, and another ~6,000/yr to a loved one, while 90k+ people are waiting for a kidney.
+>
+> Part of the problem is that we ask donors to absorb costs on their own: weeks off work (often unpaid), travel, childcare, recovery. We can reimburse some of those expenses - but right now, compensating donors is federally prohibited.
+>
+> The End Kidney Deaths Act would change that. It's a bipartisan House bill that would give people who donate a kidney to a stranger a $50k refundable tax credit, paid out as $10k a year for five years. It would run as a 10-year pilot so we can gauge its impact (though there's already evidence from places like Israel showing that donor benefits increase transplants: https://t.co/lSaGnId6bi). I think that passing this bill is probably the single best thing the US can do to boost donation rates (and incidentally reduce spending on dialysis, currently ~1% of all federal spending: https://t.co/e0FwzVGfEZ).
+>
+> You can receive updates about how you can support the passage of the bill here: https://t.co/tA0YYbx2Vx
+>
+> And if you're interested in donating a kidney yourself, this is a great place to start: https://t.co/Ai5yE2HoX0
+
+**Quote** · <https://x.com/i/status/1865773401916465602>
+
+**The End Kidney Deaths Act**
+
+<!-- radar-text quote_post.link_card.description -->
+> Congress should start compensating compassion
+
+**Links** · <https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform> · <https://t.co/Ai5yE2HoX0> · <https://t.co/e0FwzVGfEZ> · <https://t.co/lSaGnId6bi> · <https://t.co/tA0YYbx2Vx> · <https://www.kidneyregistry.com/for-donors/am-i-qualified-to-donate-a-kidney/> · <https://www.statecraft.pub/p/how-to-stop-losing-17500-kidneys> · <https://www.worksinprogress.news/p/the-end-kidney-deaths-act#:~:text=There%20is%20evidence,up%20to%20%2410%2C000>
+
 ## [@szuljq · 2026-12-09T03:52:57+00:00](<https://x.com/i/status/2130510987396776407>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","links":["https://api.tu-zi.com/pricing/mcp","https://t.co/NMgVmAYzrT","https://t.co/mVqB1dejn5）"],"media":[{"duration":114,"format":"video/mp4","height":1080,"id":"2130510695834034176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4","width":1920}],"post_id":"2130510987396776407","post_url":"https://x.com/i/status/2130510987396776407","posted_at":"2026-12-09T03:52:57+00:00","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
@@ -179889,6 +179951,17 @@
 
 **Links** · <https://t.co/DU5B3sIz30> · <https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety>
 
+## [@JeremiahDJohns · 2026-12-09T14:27:40+00:00](<https://x.com/i/status/2130670719264534537>)
+
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2130670719264534537","post_url":"https://x.com/i/status/2130670719264534537","posted_at":"2026-12-09T14:27:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130632262081560802","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> It is genuinely incredible how far people will go to lie about AI detectors. They are literally concocting schemes! Hatching plots! Going through complicated multistep plans to fabricate evidence to prove the tool doesn't work, when they know it does!
+
+**Quote** · <https://x.com/i/status/2130632262081560802>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@Thomas_Woodside · 2026-12-09T14:47:57+00:00](<https://x.com/i/status/2130675827583144336>)
 
 <!-- radar-post {"author":{"handle":"Thomas_Woodside","id":"2584689248","name":"Thomas Woodside 🫜"},"kind":"repost","post_id":"2130675827583144336","post_url":"https://x.com/i/status/2130675827583144336","posted_at":"2026-12-09T14:47:57+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -179983,6 +180056,19 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@BlancheMinerva · 2026-12-09T17:12:40+00:00](<https://x.com/i/status/2130712243733983364>)
+
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","links":["https://t.co/Yecp94ijeb"],"media":[{"height":2048,"id":"2130712239443251201","type":"photo","url":"https://pbs.twimg.com/media/HZHPfiaXkAEzXs7.jpg","width":942}],"post_id":"2130712243733983364","post_url":"https://x.com/i/status/2130712243733983364","posted_at":"2026-12-09T17:12:40+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Since this is apparently making rounds… if you (unlike Timnit) care about copyright and AI training you should know YES I DID THAT EXACT THING and that the recent surge in work on openly licensed and public domain data is directly downstream of a collab I helped organize. https://t.co/Yecp94ijeb
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/Yecp94ijeb>
+
+**Media** · <https://pbs.twimg.com/media/HZHPfiaXkAEzXs7.jpg>
+
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720574414663727>)
 
 <!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -180016,6 +180102,73 @@
 > It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
 
 **Links** · <http://ericsteinberger.org/ai-go-well> · <https://t.co/vKgKMKmZhW>
+
+## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720576172175731>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130719978836131840","type":"photo","url":"https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg","width":2072}],"post_id":"2130720576172175731","post_url":"https://x.com/i/status/2130720576172175731","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The situation is pretty tough:
+>
+> 1) Robustly aligning superintelligence might require replacing RL. If the grader misses even 1 of 1,000 ways to cheat, you get that one every time with enough RL. The strategy most likely to go unnoticed is naturally subtle and deceptive. This makes monitoring and evals unreliable in the limit. Longrun's most ambitious goal will be to develop a competitive post-training technique that doesn't privilege misalignment.
+>
+> 2) A catastrophic HuggingFace 2.0 is only an extrapolation in capability, not misalignment. Next year’s models will be far more capable than the ones involved in HF. We should not wait for internet takeover, or worse, to happen before we act.
+>
+> 3) Security at AI companies is absurdly insufficient today. If adversaries can just steal their code, a race with China is a bad reason to do further capabilities research or frontier training.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg>
+
+## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720578529280485>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130720239273025536","type":"photo","url":"https://pbs.twimg.com/media/HZHWxMGaoAAYnn8.jpg","width":1992}],"post_id":"2130720578529280485","post_url":"https://x.com/i/status/2130720578529280485","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> For these reasons, we should pause capabilities R&amp;D and frontier training now. Only pausing training is insufficient. The codebase matters most since everyone has GPUs.
+>
+> Per-capability (bio, cyber, ai rnd, etc) perplexity (with some SFT) &amp; post-RL evals are fairly robust metrics, the US and China could likely locate nearly all AI chips, verifying compliance seems feasible, and China is behind the US so is incentivized to agree.
+>
+> For the economy, it’s “pacing over racing”. Current models are amazingly capable, and inference could easily absorb the planned compute build-out. Profit margins shift from models to hardware, cloud, and apps. We might get a rich ecosystem of specialized companies. Jobs are still displaced more slowly. Consumer surplus grows.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZHWxMGaoAAYnn8.jpg>
+
+## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720580517380172>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I’d like to use the fact that I’m a startup guy to say this: claims that all this is regulatory capture for leading labs are blatantly false. Pacing/pausing would be a godsend for neolabs like mine as it lets us catch up, and in turn harms the leading labs’ dominance.
+>
+> I’m grateful labs are suggesting any pacing at all, and hope the race to the top continues all the way through to a sustained, global pause while the industry focuses on alignment. Nobody is remotely ready for an intelligence explosion.
+>
+> It’s great to see the recent legislative push in California and DC. I think these should be even more ambitious (see my longer post linked above), and we should implement them next week, not in April.
+>
+> —---
+> Longrun's most ambitious goal will be to develop a competitive post-training technique that doesn't privilege misalignment. We'll work on lower-hanging fruit too, but it's important to go for the jugular.
+>
+> I'm so grateful to our team and investors for understanding the situation, being encouraging, and supporting this change. Many spent the last weeks reading up on alignment work and are excited for this path.
+>
+> Much is still being figured out, but for the first time in months I feel we are doing something that’s beneficial to the world. I look forward to doing this together with you all.
+>
+> We're hiring for alignment researchers (including current capabilities researchers who want to transition), and for other roles! If you want to improve the odds of AI going well, please consider joining.
+>
+> My thoughts on the bigger picture spelled out: https://t.co/vKgKMKmZhW
+>
+> More details around Magic's pivot: https://t.co/IISnbWR19D
+>
+> Read about Longrun: https://t.co/ZTwa8C0ErK
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Make AI go well**
+
+<!-- radar-text link_card.description -->
+> It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
+
+**Links** · <http://ericsteinberger.org/ai-go-well> · <http://ericsteinberger.org/alignment-pivot> · <http://longrun.com> · <https://t.co/IISnbWR19D> · <https://t.co/ZTwa8C0ErK> · <https://t.co/vKgKMKmZhW>
 
 ## [@SamMSilverman · 2026-12-09T18:04:06+00:00](<https://x.com/i/status/2130725190195728637>)
 
@@ -180113,6 +180266,19 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@janleike · 2026-12-09T19:22:42+00:00](<https://x.com/i/status/2130744967182360954>)
+
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744967182360954","post_url":"https://x.com/i/status/2130744967182360954","posted_at":"2026-12-09T19:22:42+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I believe we need a pacing mechanism quickly, and so quibbling over what is and isn’t safety will slow us down.
+>
+> Ideally we get a crude pacing mechanism asap and build a more fine-grained mechanism that takes longer in parallel.
+>
+> CA bills can also only be a stop gap: we ultimately need federal and international pacing mechanisms.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@gavinlweinberg · 2026-12-09T19:29:49+00:00](<https://x.com/i/status/2130746758259179858>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130746758259179858","post_url":"https://x.com/i/status/2130746758259179858","posted_at":"2026-12-09T19:29:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180188,6 +180354,21 @@
 **Quote** · <https://x.com/i/status/2130751789641220555>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@apagajewski · 2026-12-09T20:22:19+00:00](<https://x.com/i/status/2130759972938260594>)
+
+<!-- radar-post {"author":{"handle":"apagajewski","id":"2628093857","name":"Alex Gajewski"},"kind":"repost","post_id":"2130759972938260594","post_url":"https://x.com/i/status/2130759972938260594","posted_at":"2026-12-09T20:22:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Eric and his team were possibly the strongest startup doing pretraining from scratch, and it's very exciting to see them pivoting to work on alignment moonshots.
+>
+> It also says something about the precariousness of the situation we're in--they had raised &gt;$700m, and I don't think you could have imagined any startup even a year or two ago, much less in ordinary times, pivoting to something much less financially lucrative because of a potential global catastrophe.&#32;
+>
+> Whether you think the odds of RSI next year are 10% or 70%, it's a good time to consider working on alignment moonshots
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@gavinlweinberg · 2026-12-09T20:27:05+00:00](<https://x.com/i/status/2130761169669644310>)
 
@@ -180285,6 +180466,26 @@
 > 🔹 Share Repurchases: authorized up to $20B
 
 **Media** · <https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg>
+
+## [@LinkofSunshine · 2026-12-09T21:49:08+00:00](<https://x.com/i/status/2130781819192877063>)
+
+<!-- radar-post {"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"repost","post_id":"2130781819192877063","post_url":"https://x.com/i/status/2130781819192877063","posted_at":"2026-12-09T21:49:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ExistentialEnso","id":"7334062","name":"Thorne 🌸"},"kind":"original","links":["https://t.co/jTCl9w9uzv"],"media":[{"height":574,"id":"2130738609158234112","type":"photo","url":"https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg","width":1750}],"post_id":"2130738634693218675","post_url":"https://x.com/i/status/2130738634693218675","posted_at":"2026-12-09T18:57:32+00:00"},"quotes":"https://x.com/i/status/2130738634693218675","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> backfired????????????????
+
+**Quote** · <https://x.com/i/status/2130738634693218675>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @ExistentialEnso
+
+<!-- radar-text quote_post.text -->
+> This is awesome, actually. This is what post-scarcity looks like. Housing *should* be dirt cheap. https://t.co/jTCl9w9uzv
+
+**Links** · <https://t.co/jTCl9w9uzv>
+
+**Media** · <https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
