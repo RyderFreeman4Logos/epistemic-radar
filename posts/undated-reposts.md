@@ -179555,6 +179555,25 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg>
 
+## [@realRick_AUS · 2026-12-09T03:57:59+00:00](<https://x.com/i/status/2130512254835863666>)
+
+<!-- radar-post {"author":{"handle":"realRick_AUS","id":"636864314","name":"BroBro🇦🇺🏇🏻"},"kind":"repost","links":["https://t.co/AudlxCMb2p"],"media":[{"duration":72.64,"format":"video/mp4","height":1920,"id":"2130497017160073216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130497017160073216/img/AYg15XqfUfh0FuXH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130497017160073216/vid/avc1/1080x1920/wcfu-OsPw-UeA7-C.mp4","width":1080}],"post_id":"2130512254835863666","post_url":"https://x.com/i/status/2130512254835863666","posted_at":"2026-12-09T03:57:59+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> She’s saying and doing the right things so far&#32;
+>
+> Side note,&#32;
+>
+> Jess Wilson, along with one nation, have the sovereign power to dismiss the Melbourne City Council if both houses pass a specific Act of Parliament to do so
+>
+>  https://t.co/AudlxCMb2p
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/AudlxCMb2p>
+
+**Media** · <https://video.twimg.com/amplify_video/2130497017160073216/vid/avc1/1080x1920/wcfu-OsPw-UeA7-C.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130497017160073216/img/AYg15XqfUfh0FuXH.jpg>
+
 ## [@TruthFairy131 · 2026-12-09T04:48:02+00:00](<https://x.com/i/status/2130524851312243171>)
 
 <!-- radar-post {"author":{"handle":"TruthFairy131","id":"796939233185255425","name":"Lozzy B 🇦🇺𝕏"},"kind":"repost","links":["https://t.co/4rabRCHp5w"],"media":[{"duration":63.622,"format":"video/mp4","height":852,"id":"2130514156701061120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130514156701061120/img/bWaV0oiOyPDrSQvk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130514156701061120/vid/avc1/480x852/UO8zPURXVU8RSnXE.mp4","width":480}],"post_id":"2130524851312243171","post_url":"https://x.com/i/status/2130524851312243171","posted_at":"2026-12-09T04:48:02+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -179935,6 +179954,24 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg>
 
+## [@scharmueller · 2026-12-09T16:33:22+00:00](<https://x.com/i/status/2130702355582664802>)
+
+<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Razumasu There is this great Repo made by @Blackwellboy that speeds it up big time. Well worth a look:&#32;
+>
+> https://t.co/Idq6CLQXPm
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...**
+
+<!-- radar-text link_card.description -->
+> Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2) - private preview - Blackwellboy/qwen4-be-spark
+
+**Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/Idq6CLQXPm>
+
 ## [@davidaxelrod · 2026-12-09T16:55:59+00:00](<https://x.com/i/status/2130708046968160423>)
 
 <!-- radar-post {"author":{"handle":"davidaxelrod","id":"244655353","name":"David Axelrod"},"kind":"repost","post_id":"2130708046968160423","post_url":"https://x.com/i/status/2130708046968160423","posted_at":"2026-12-09T16:55:59+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180028,6 +180065,43 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@FeiXue02543396 · 2026-12-09T18:50:51+00:00](<https://x.com/i/status/2130736951536099382>)
+
+<!-- radar-post {"author":{"handle":"FeiXue02543396","id":"1345027462548377601","name":"We Bear Bears"},"kind":"repost","post_id":"2130736951536099382","post_url":"https://x.com/i/status/2130736951536099382","posted_at":"2026-12-09T18:50:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130640362670612543","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 2022年纽约Fulton  Street地铁案被打男子是越南裔，非中国人。警方确认从未收到性侵报案，无受害者出面、无指控、无定罪。当事人坚决否认。用未证实个案污蔑全体“中国移民是吸毒成瘾的变态”，毫无事实依据，是赤裸裸的种族主义概括，必须严肃反对。事实胜于偏见与仇恨。
+>
+> 只能对Banks说，shame on you!
+
+**Quote** · <https://x.com/i/status/2130640362670612543>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@Kenntnis22 · 2026-12-09T19:08:27+00:00](<https://x.com/i/status/2130741381354107137>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2130741381354107137","post_url":"https://x.com/i/status/2130741381354107137","posted_at":"2026-12-09T19:08:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130640362670612543","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 请大家接力举报这个账号及帖子，它涉嫌造谣、污蔑和丑化华裔群体，这是赤裸裸的种族主义❗️
+>
+> 以下是网友的事实核查：
+>
+> 2022年纽约Fulton  Street地铁案被打男子是越南裔，非中国人。警方确认从未收到性侵报案，无受害者出面、无指控、无定罪。当事人坚决否认。用未证实个案污蔑全体“中国移民是吸毒成瘾的变态”，毫无事实依据，是赤裸裸的种族主义概括，必须严肃反对。事实胜于偏见与仇恨。
+
+**Quote** · <https://x.com/i/status/2130640362670612543>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@willdepue · 2026-12-09T19:10:24+00:00](<https://x.com/i/status/2130741873002324061>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2130741873002324061","post_url":"https://x.com/i/status/2130741873002324061","posted_at":"2026-12-09T19:10:24+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> RT @joshuawolk: The mission of Skydex is to make sure citizen scientists have guidance on how to vet and share findings. That requires the…
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@janleike · 2026-12-09T19:22:40+00:00](<https://x.com/i/status/2130744961117421727>)
 
 <!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744961117421727","post_url":"https://x.com/i/status/2130744961117421727","posted_at":"2026-12-09T19:22:40+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180051,6 +180125,19 @@
 **Quote** · <https://x.com/i/status/2130720574414663727>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@Kenntnis22 · 2026-12-09T19:54:44+00:00](<https://x.com/i/status/2130753029393752070>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/C98BK6bcFt"],"media":[{"height":2466,"id":"2130752649368600576","type":"photo","url":"https://pbs.twimg.com/media/HZH0PtHWgAA9Wny.jpg","width":1086},{"height":776,"id":"2130752682180640768","type":"photo","url":"https://pbs.twimg.com/media/HZH0RnWWgAABplh.png","width":652}],"post_id":"2130753029393752070","post_url":"https://x.com/i/status/2130753029393752070","posted_at":"2026-12-09T19:54:44+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> Azealia Banks是种族歧视惯犯了，全靠种族歧视言论博流量，这表子活得真特么失败❗ https://t.co/C98BK6bcFt
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/C98BK6bcFt>
+
+**Media** · <https://pbs.twimg.com/media/HZH0PtHWgAA9Wny.jpg> · <https://pbs.twimg.com/media/HZH0RnWWgAABplh.png>
 
 ## [@tristanharris · 2026-12-09T19:57:13+00:00](<https://x.com/i/status/2130753653510427075>)
 
