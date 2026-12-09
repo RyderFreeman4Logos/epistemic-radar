@@ -172442,7 +172442,7 @@
 
 ## [@AnaHawrylu97708 · 2026-12-06T01:05:47+00:00](<https://x.com/i/status/2129381755945636338>)
 
-<!-- radar-post {"author":{"handle":"AnaHawrylu97708","id":"1681141070720270337","name":"Ana Hawryluk ⏸️⏹️"},"kind":"repost","links":["https://t.co/VYef2tsnK9"],"media":[{"height":1412,"id":"2129381731136413696","type":"photo","url":"https://pbs.twimg.com/media/HY0VZwuXoAA78GU.jpg","width":1186}],"post_id":"2129381755945636338","post_url":"https://x.com/i/status/2129381755945636338","posted_at":"2026-12-06T01:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnaHawrylu97708","id":"1681141070720270337","name":"Ana Hawryluk ⏸️⏹️"},"kind":"original","post_id":"2129243178436022510","post_url":"https://x.com/i/status/2129243178436022510","posted_at":"2026-12-05T15:55:07+00:00"},"quotes":"https://x.com/i/status/2129243178436022510","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"AnaHawrylu97708","id":"1681141070720270337","name":"Ana Hawryluk ⏸️⏹️"},"kind":"repost","links":["https://t.co/VYef2tsnK9"],"media":[{"height":1412,"id":"2129381731136413696","type":"photo","url":"https://pbs.twimg.com/media/HY0VZwuXoAA78GU.jpg","width":1186}],"post_id":"2129381755945636338","post_url":"https://x.com/i/status/2129381755945636338","posted_at":"2026-12-06T01:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnaHawrylu97708","id":"1681141070720270337","name":"Ana Hawryluk ⏸️⏹️"},"kind":"reply","post_id":"2129243178436022510","post_url":"https://x.com/i/status/2129243178436022510","posted_at":"2026-12-05T15:55:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129231250636378513"},"quotes":"https://x.com/i/status/2129243178436022510","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > ok lol https://t.co/VYef2tsnK9
@@ -172459,6 +172459,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Alex_Fox2040 this mindset is going to get literally every human on earth killed!
+
+**Reply to** · <https://x.com/i/status/2129231250636378513>
 
 ## [@rikkarth · 2026-12-06T01:24:29+00:00](<https://x.com/i/status/2129386461476643024>)
 
@@ -173974,7 +173976,7 @@
 
 ## [@daniel_271828 · 2026-12-07T00:13:17+00:00](<https://x.com/i/status/2129730934605763009>)
 
-<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","links":["https://t.co/KfihpljYq7"],"media":[{"height":1107,"id":"2129730927999819776","type":"photo","url":"https://pbs.twimg.com/media/HY5S_saXoAApQ0N.jpg","width":1320},{"height":1942,"id":"2129730927970467840","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sTXwAANYwm.jpg","width":1320},{"height":2048,"id":"2129730927974621184","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUXIAAGI23.jpg","width":1203},{"height":591,"id":"2129730927974559744","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUWMAAm5dm.jpg","width":1320},{"height":1081,"id":"2129730927982972928","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sWWkAAm8j8.jpg","width":1320},{"height":947,"id":"2129730927999827968","type":"photo","url":"https://pbs.twimg.com/media/HY5S_saXwAA9Mn_.jpg","width":1320},{"height":801,"id":"2129730927974559745","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUWMAElnZY.jpg","width":1320},{"height":1415,"id":"2129730928008163328","type":"photo","url":"https://pbs.twimg.com/media/HY5S_scW8AAulR9.jpg","width":1320},{"height":599,"id":"2129730927966191617","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sSWgAE5Udo.jpg","width":1320}],"post_id":"2129730934605763009","post_url":"https://x.com/i/status/2129730934605763009","posted_at":"2026-12-07T00:13:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"original","post_id":"2129340287189418026","post_url":"https://x.com/i/status/2129340287189418026","posted_at":"2026-12-05T22:21:00+00:00"},"quotes":"https://x.com/i/status/2129340287189418026","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","links":["https://t.co/KfihpljYq7"],"media":[{"height":1107,"id":"2129730927999819776","type":"photo","url":"https://pbs.twimg.com/media/HY5S_saXoAApQ0N.jpg","width":1320},{"height":1942,"id":"2129730927970467840","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sTXwAANYwm.jpg","width":1320},{"height":2048,"id":"2129730927974621184","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUXIAAGI23.jpg","width":1203},{"height":591,"id":"2129730927974559744","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUWMAAm5dm.jpg","width":1320},{"height":1081,"id":"2129730927982972928","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sWWkAAm8j8.jpg","width":1320},{"height":947,"id":"2129730927999827968","type":"photo","url":"https://pbs.twimg.com/media/HY5S_saXwAA9Mn_.jpg","width":1320},{"height":801,"id":"2129730927974559745","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sUWMAElnZY.jpg","width":1320},{"height":1415,"id":"2129730928008163328","type":"photo","url":"https://pbs.twimg.com/media/HY5S_scW8AAulR9.jpg","width":1320},{"height":599,"id":"2129730927966191617","type":"photo","url":"https://pbs.twimg.com/media/HY5S_sSWgAE5Udo.jpg","width":1320}],"post_id":"2129730934605763009","post_url":"https://x.com/i/status/2129730934605763009","posted_at":"2026-12-07T00:13:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"reply","post_id":"2129340287189418026","post_url":"https://x.com/i/status/2129340287189418026","posted_at":"2026-12-05T22:21:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129300694415139215"},"quotes":"https://x.com/i/status/2129340287189418026","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I mean… https://t.co/KfihpljYq7
@@ -173992,6 +173994,8 @@
 <!-- radar-text quote_post.text -->
 > @sidereal111 @Noahpinion Give me one example where you think I was wrong.
 > I'll tell you how you totally misunderstood what I said.
+
+**Reply to** · <https://x.com/i/status/2129300694415139215>
 
 ## [@VenelinVidenov · 2026-12-07T00:18:00+00:00](<https://x.com/i/status/2129732120134242569>)
 
@@ -175866,11 +175870,13 @@
 
 ## [@AndrewCurran_ · 2026-12-07T17:22:53+00:00](<https://x.com/i/status/2129990038666813444>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/Ma3cXncl9S","https://t.co/o50n6YRnh5","https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"],"media":[{"height":814,"id":"2129990030001352704","type":"photo","url":"https://pbs.twimg.com/media/HY8-palasAABw18.jpg","width":1080},{"height":554,"id":"2129990032803151872","type":"photo","url":"https://pbs.twimg.com/media/HY8-plBawAAZmm2.jpg","width":1080},{"height":873,"id":"2129990035693039616","type":"photo","url":"https://pbs.twimg.com/media/HY8-pvya8AAS93b.jpg","width":1080}],"post_id":"2129990038666813444","post_url":"https://x.com/i/status/2129990038666813444","posted_at":"2026-12-07T17:22:53+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/Ma3cXncl9S","https://t.co/o50n6YRnh5","https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"],"media":[{"height":814,"id":"2129990030001352704","type":"photo","url":"https://pbs.twimg.com/media/HY8-palasAABw18.jpg","width":1080},{"height":554,"id":"2129990032803151872","type":"photo","url":"https://pbs.twimg.com/media/HY8-plBawAAZmm2.jpg","width":1080},{"height":873,"id":"2129990035693039616","type":"photo","url":"https://pbs.twimg.com/media/HY8-pvya8AAS93b.jpg","width":1080}],"post_id":"2129990038666813444","post_url":"https://x.com/i/status/2129990038666813444","posted_at":"2026-12-07T17:22:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129987030855942390","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > CBS: 'Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week'
 > https://t.co/Ma3cXncl9S https://t.co/o50n6YRnh5
+
+**Reply to** · <https://x.com/i/status/2129987030855942390>
 
 **Reposted by** @allTheYud · repost time unknown
 
