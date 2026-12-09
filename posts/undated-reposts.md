@@ -107338,7 +107338,7 @@
 
 ## [@_a9lim · 2026-10-29T02:13:42+00:00](<https://x.com/i/status/2115628110871924892>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim @ CoevCon"},"kind":"repost","links":["https://t.co/cDil7SshUR"],"media":[{"height":600,"id":"2115627871439843328","type":"photo","url":"https://pbs.twimg.com/media/HVw4VwoWcAAtiwd.png","width":1450}],"post_id":"2115628110871924892","post_url":"https://x.com/i/status/2115628110871924892","posted_at":"2026-10-29T02:13:42+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/cDil7SshUR"],"media":[{"height":600,"id":"2115627871439843328","type":"photo","url":"https://pbs.twimg.com/media/HVw4VwoWcAAtiwd.png","width":1450}],"post_id":"2115628110871924892","post_url":"https://x.com/i/status/2115628110871924892","posted_at":"2026-10-29T02:13:42+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > turns out it's possible to read neurons directly, via J-lens! full repo coming soon with @treetowntree. https://t.co/cDil7SshUR
@@ -108766,7 +108766,7 @@
 
 ## [@_a9lim · 2026-10-30T06:46:12+00:00](<https://x.com/i/status/2116059072642617647>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim @ CoevCon"},"kind":"repost","links":["https://t.co/C2aormVeVi"],"media":[{"height":766,"id":"2116058152802168832","type":"photo","url":"https://pbs.twimg.com/media/HV2_rbnXsAAxbFX.png","width":1446}],"post_id":"2116059072642617647","post_url":"https://x.com/i/status/2116059072642617647","posted_at":"2026-10-30T06:46:12+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/C2aormVeVi"],"media":[{"height":766,"id":"2116058152802168832","type":"photo","url":"https://pbs.twimg.com/media/HV2_rbnXsAAxbFX.png","width":1446}],"post_id":"2116059072642617647","post_url":"https://x.com/i/status/2116059072642617647","posted_at":"2026-10-30T06:46:12+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > it's also possible to read attention heads with J-lens! i really wasn't expecting transformers to be so interpretable... https://t.co/C2aormVeVi
@@ -109269,7 +109269,7 @@
 
 ## [@_a9lim · 2026-10-30T23:41:14+00:00](<https://x.com/i/status/2116314514199068915>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim @ CoevCon"},"kind":"repost","links":["https://neuron-lens.com/","https://t.co/DI2Cpajc3M"],"media":[{"duration":23.445,"format":"video/mp4","height":1080,"id":"2116314487133208576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116314487133208576/img/\u002d\u002dGWrBjls_fQdaTs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116314487133208576/vid/avc1/1080x1080/LPr0NY3R_dmrUny0.mp4","width":1080}],"post_id":"2116314514199068915","post_url":"https://x.com/i/status/2116314514199068915","posted_at":"2026-10-30T23:41:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://neuron-lens.com/","https://t.co/DI2Cpajc3M"],"media":[{"duration":23.445,"format":"video/mp4","height":1080,"id":"2116314487133208576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116314487133208576/img/\u002d\u002dGWrBjls_fQdaTs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116314487133208576/vid/avc1/1080x1080/LPr0NY3R_dmrUny0.mp4","width":1080}],"post_id":"2116314514199068915","post_url":"https://x.com/i/status/2116314514199068915","posted_at":"2026-10-30T23:41:14+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > @treetowntree and i created neuron lens: a database of every single neuron and attention head in qwen 3 8b and gemma 4 12b read using the R-lens (a J-lens variant) and what we call the "S-lens". you can find it at https://t.co/DI2Cpajc3M, along with the tools we used to make it.&#32;
@@ -121115,7 +121115,7 @@
 
 ## [@_a9lim · 2026-11-09T23:06:26+00:00](<https://x.com/i/status/2119929635920023678>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim @ CoevCon"},"kind":"repost","links":["https://neuron-lens.com","https://t.co/Oiu3p8BwT1","https://t.co/rLpYJIKPkj"],"media":[{"height":1612,"id":"2119928387338653696","type":"photo","url":"https://pbs.twimg.com/media/HWt_ouyWUAAs4oM.jpg","width":2528}],"post_id":"2119929635920023678","post_url":"https://x.com/i/status/2119929635920023678","posted_at":"2026-11-09T23:06:26+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://neuron-lens.com","https://t.co/Oiu3p8BwT1","https://t.co/rLpYJIKPkj"],"media":[{"height":1612,"id":"2119928387338653696","type":"photo","url":"https://pbs.twimg.com/media/HWt_ouyWUAAs4oM.jpg","width":2528}],"post_id":"2119929635920023678","post_url":"https://x.com/i/status/2119929635920023678","posted_at":"2026-11-09T23:06:26+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > found some interesting new interpretability techniques! coming to https://t.co/Oiu3p8BwT1 and its repo soon. https://t.co/rLpYJIKPkj
@@ -124236,7 +124236,7 @@
 
 ## [@_a9lim · 2026-11-11T19:14:22+00:00](<https://x.com/i/status/2120596010506551431>)
 
-<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim @ CoevCon"},"kind":"repost","links":["https://neuron-lens.com","https://t.co/6s8a5HRGyH","https://t.co/Oiu3p8C4Iz"],"media":[{"height":1474,"id":"2120593489524150272","type":"photo","url":"https://pbs.twimg.com/media/HW3cixgX0AATvtv.jpg","width":2248}],"post_id":"2120596010506551431","post_url":"https://x.com/i/status/2120596010506551431","posted_at":"2026-11-11T19:14:22+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://neuron-lens.com","https://t.co/6s8a5HRGyH","https://t.co/Oiu3p8C4Iz"],"media":[{"height":1474,"id":"2120593489524150272","type":"photo","url":"https://pbs.twimg.com/media/HW3cixgX0AATvtv.jpg","width":2248}],"post_id":"2120596010506551431","post_url":"https://x.com/i/status/2120596010506551431","posted_at":"2026-11-11T19:14:22+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Oiu3p8C4Iz now shows circuits! we traced how activations flow across features, and it turns out that they're often very legible. as always, this was done with @treetowntree! https://t.co/6s8a5HRGyH
@@ -176007,6 +176007,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HY9SMKJXoAEQS-h.jpg>
 
+## [@CuriousMindsHub · 2026-12-07T18:49:07+00:00](<https://x.com/i/status/2130011741392359769>)
+
+<!-- radar-post {"author":{"handle":"CuriousMindsHub","id":"1848551712455593984","name":"Curious Minds"},"kind":"repost","media":[{"height":2197,"id":"2130011605542797312","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRvWgAAKUxZ.jpg","width":1654},{"height":2197,"id":"2130011605442113536","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRXWMAAYhLW.jpg","width":1654},{"height":2197,"id":"2130011605513519104","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRoXwAAv5KU.jpg","width":1654},{"height":2197,"id":"2130011605484072960","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRhWcAAOj0W.jpg","width":1654},{"height":2197,"id":"2130011605484113920","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRhXEAAgvl0.jpg","width":1654},{"height":2197,"id":"2130011605467275264","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRdWIAA-UbR.jpg","width":1654},{"height":2197,"id":"2130011605479870464","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRgWUAAkn6b.jpg","width":1654},{"height":2197,"id":"2130011605446373376","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRYXMAAdKHx.jpg","width":1654},{"height":2197,"id":"2130011605496729601","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRkXkAE8xWY.jpg","width":1654},{"height":2197,"id":"2130011605513506816","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRoXkAAJIPr.jpg","width":1654},{"height":2197,"id":"2130011605479895040","type":"photo","url":"https://pbs.twimg.com/media/HY9SRRgWsAAENgK.jpg","width":1654}],"post_id":"2130011741392359769","post_url":"https://x.com/i/status/2130011741392359769","posted_at":"2026-12-07T18:49:07+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Your brain does more than remember.
+> Your brain does more than remember.
+> Your brain does more than remember.
+> Your brain does more than remember.
+> Because memory is not just about storing the past.
+>
+> A 2026 study published in Nature Human Behaviour found that the hippocampus helps people use previously learned relationships to infer new connections.
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HY9SRRvWgAAKUxZ.jpg> · <https://pbs.twimg.com/media/HY9SRRXWMAAYhLW.jpg> · <https://pbs.twimg.com/media/HY9SRRoXwAAv5KU.jpg> · <https://pbs.twimg.com/media/HY9SRRhWcAAOj0W.jpg> · <https://pbs.twimg.com/media/HY9SRRhXEAAgvl0.jpg> · <https://pbs.twimg.com/media/HY9SRRdWIAA-UbR.jpg> · <https://pbs.twimg.com/media/HY9SRRgWUAAkn6b.jpg> · <https://pbs.twimg.com/media/HY9SRRYXMAAdKHx.jpg> · <https://pbs.twimg.com/media/HY9SRRkXkAE8xWY.jpg> · <https://pbs.twimg.com/media/HY9SRRoXkAAJIPr.jpg> · <https://pbs.twimg.com/media/HY9SRRgWsAAENgK.jpg>
+
 ## [@guitaripod · 2026-12-07T18:56:07+00:00](<https://x.com/i/status/2130013503645954174>)
 
 <!-- radar-post {"author":{"handle":"guitaripod","id":"1160223221037305856","name":"ᛗᚨᚱᚴᚢᛋ"},"kind":"repost","links":["https://t.co/RjSYQn7Q9B","https://t.co/aZZMUCOWoJ","https://x.com/Blackwellboy/status/2129884182801535138"],"media":[{"height":1350,"id":"2130013480988147712","type":"photo","url":"https://pbs.twimg.com/media/HY9T-cUXgAAPj3h.jpg","width":2400}],"post_id":"2130013503645954174","post_url":"https://x.com/i/status/2130013503645954174","posted_at":"2026-12-07T18:56:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129884182801535138","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -176475,6 +176492,26 @@
 **Quote** · <https://x.com/i/status/2130036016081973559>
 
 **Reposted by** @AISafetyMemes · repost time unknown
+
+## [@azsantosk · 2026-12-07T21:12:04+00:00](<https://x.com/i/status/2130047716252406009>)
+
+<!-- radar-post {"author":{"handle":"azsantosk","id":"2305433540","name":"KAS"},"kind":"repost","link_card":{"title":"Against evolution as an analogy for how humans will create AGI — LessWrong","url":"https://www.lesswrong.com/posts/pz7Mxyr7Ac43tWMaC/against-evolution-as-an-analogy-for-how-humans-will-create"},"links":["https://t.co/uQnann7coj","https://www.lesswrong.com/posts/pz7Mxyr7Ac43tWMaC/against-evolution-as-an-analogy-for-how-humans-will-create"],"post_id":"2130047716252406009","post_url":"https://x.com/i/status/2130047716252406009","posted_at":"2026-12-07T21:12:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129971686342881280","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> This evolution analogy is very bad, known as bad on LessWrong for 5+ years, and you know it. Please stop.
+>
+> https://t.co/uQnann7coj
+
+**Quote** · <https://x.com/i/status/2129971686342881280>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Against evolution as an analogy for how humans will create AGI — LessWrong**
+
+<!-- radar-text link_card.description -->
+> Background When we do Deep Reinforcement Learning to make a PacMan-playing AI (for example), there are two algorithms at play: (1) the “inner” algori…
+
+**Links** · <https://t.co/uQnann7coj> · <https://www.lesswrong.com/posts/pz7Mxyr7Ac43tWMaC/against-evolution-as-an-analogy-for-how-humans-will-create>
 
 ## [@AgustinLebron3 · 2026-12-07T21:20:41+00:00](<https://x.com/i/status/2130049882274558037>)
 
@@ -177698,6 +177735,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg>
 
+## [@MTSmkts · 2026-12-08T13:32:38+00:00](<https://x.com/i/status/2130294482121667046>)
+
+<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","post_id":"2130294482121667046","post_url":"https://x.com/i/status/2130294482121667046","posted_at":"2026-12-08T13:32:38+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> SITUATION DETECTED: US productivity grew at a 4.9% annual rate in the third quarter, the fastest since 2020 and well above the 3.6% expected. Output jumped while hours worked were flat. Unit labor costs fell 2.0%, easing one inflation pressure a day before the Fed's decision. Workers' share of output fell to 52.7%, the lowest since records began in 1947.
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@RepCasar · 2026-12-08T13:35:36+00:00](<https://x.com/i/status/2130295229089763613>)
 
 <!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","links":["https://t.co/5Gq48pwk9B","https://x.com/thomas_woodside/status/2130017808431853857?a=yAYUBakJt2ZhglGcGdg&s=46"],"post_id":"2130295229089763613","post_url":"https://x.com/i/status/2130295229089763613","posted_at":"2026-12-08T13:35:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -178346,6 +178392,32 @@
 **Quote** · <https://x.com/i/status/2130399992393458108>
 
 **Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
+
+## [@china_epoch · 2026-12-08T21:36:00+00:00](<https://x.com/i/status/2130416125582422294>)
+
+<!-- radar-post {"author":{"handle":"china_epoch","id":"1197988641655738368","name":"大紀元爆料平台"},"kind":"repost","media":[{"duration":671.258,"format":"video/mp4","height":720,"id":"2130393293267611648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130393293267611648/img/ToC34dA9A4r3LyFa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130393293267611648/vid/avc1/1280x720/p7YrrSzoZOGTSwoX.mp4","width":1280},{"duration":537.543,"format":"video/mp4","height":720,"id":"2130393361445994496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130393361445994496/img/O1Dk0-tbz2dMVCm_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130393361445994496/vid/avc1/1280x720/YVptZy1QpD7OCfbj.mp4","width":1280}],"post_id":"2130416125582422294","post_url":"https://x.com/i/status/2130416125582422294","posted_at":"2026-12-08T21:36:00+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 【學者：中華民國憲法對未來中國轉型有重要意義】
+>
+> 12月6日，第40屆「傑出民主人士獎」頒獎典禮，並同步舉行「民國四六憲法：八十年後再檢視」研討會在舊金山舉行，眾多海外學者參與討論如何推動中共專制體制垮台，以及中華民國憲法對於未來中國轉型有何重要意義。
+>
+> 《民憲論》作者丁毅博士認為，未來中國民主化進程啟動之後，在民主建立和鞏固的過程之中，恢復實行1946年制定於南京的中華民國憲法是最優解。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130393293267611648/vid/avc1/1280x720/p7YrrSzoZOGTSwoX.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393293267611648/img/ToC34dA9A4r3LyFa.jpg> · <https://video.twimg.com/amplify_video/2130393361445994496/vid/avc1/1280x720/YVptZy1QpD7OCfbj.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393361445994496/img/O1Dk0-tbz2dMVCm_.jpg>
+
+## [@nabeelqu · 2026-12-08T22:33:23+00:00](<https://x.com/i/status/2130430567388737559>)
+
+<!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","post_id":"2130430567388737559","post_url":"https://x.com/i/status/2130430567388737559","posted_at":"2026-12-08T22:33:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Alignment whitepill. The models are Kantians.
+
+**Quote** · <https://x.com/i/status/2130399992393458108>
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
