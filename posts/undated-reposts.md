@@ -178244,6 +178244,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBhe5Qa4AAIFn-.jpg> · <https://pbs.twimg.com/media/HZBhe5jaAAAT0Et.jpg> · <https://pbs.twimg.com/media/HZBhe5SasAAc1Jg.jpg> · <https://pbs.twimg.com/media/HZBhe5VbYAAtn2R.jpg> · <https://pbs.twimg.com/media/HZBhe5RaEAAevRI.jpg> · <https://pbs.twimg.com/media/HZBhe5VbEAAI4cU.jpg>
 
+## [@justinsuntron · 2026-12-08T14:44:31+00:00](<https://x.com/i/status/2130312571580489901>)
+
+<!-- radar-post {"author":{"handle":"justinsuntron","id":"902839045356744704","name":"H.E. Justin Sun 👨‍🚀 🌞"},"kind":"repost","media":[{"height":2700,"id":"2130312192667095040","type":"photo","url":"https://pbs.twimg.com/media/HZBjpwCbEAAkAQQ.jpg","width":2160},{"height":1698,"id":"2130312417272041472","type":"photo","url":"https://pbs.twimg.com/media/HZBj20wakAA2Rnu.jpg","width":1196}],"post_id":"2130312571580489901","post_url":"https://x.com/i/status/2130312571580489901","posted_at":"2026-12-08T14:44:31+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> Eleven hours a day, Jacky Liang Jie Cai stood at a stove in a Brooklyn kitchen so that the people he loved would never go hungry. After one of those shifts, on the train back from work, he was attacked. He did not survive.
+>
+> He leaves a wife, a 75-year-old mother and an 11-year-old son. No amount of money can fill his place at their table. I've given $150,000 to his family's GoFundMe (listed as YUCHEN SUN), so that they will not have to face the hardest days alone.
+>
+> To the more than 100,000 people who have given before me: thank you for turning grief into something his family can hold on to.
+>
+> Rest in peace, Jacky.
+
+**Reposted by** @wquguru · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZBjpwCbEAAkAQQ.jpg> · <https://pbs.twimg.com/media/HZBj20wakAA2Rnu.jpg>
+
 ## [@MTSmkts · 2026-12-08T14:50:00+00:00](<https://x.com/i/status/2130313953058177213>)
 
 <!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":34.568,"format":"video/mp4","height":1080,"id":"2130307899608236032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130307899608236032/img/egSxGm96vSDf9EnU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130307899608236032/vid/avc1/1920x1080/ugPZLQ3HZB_Pp2-W.mp4","width":1920}],"post_id":"2130313953058177213","post_url":"https://x.com/i/status/2130313953058177213","posted_at":"2026-12-08T14:50:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"quote","media":[{"duration":30.965,"format":"video/mp4","height":1080,"id":"2130306828366139392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130306828366139392/img/RV8we4aTAA0DRfs1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130306828366139392/vid/avc1/1920x1080/nZQndlUcUhOscv2f.mp4","width":1920}],"post_id":"2130306879574155596","post_url":"https://x.com/i/status/2130306879574155596","posted_at":"2026-12-08T14:21:53+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130276363542385078"},"quotes":"https://x.com/i/status/2130306879574155596","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -179046,6 +179063,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130393293267611648/vid/avc1/1280x720/p7YrrSzoZOGTSwoX.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393293267611648/img/ToC34dA9A4r3LyFa.jpg> · <https://video.twimg.com/amplify_video/2130393361445994496/vid/avc1/1280x720/YVptZy1QpD7OCfbj.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393361445994496/img/O1Dk0-tbz2dMVCm_.jpg>
 
+## [@HJB_News__ · 2026-12-08T21:47:41+00:00](<https://x.com/i/status/2130419067458826646>)
+
+<!-- radar-post {"author":{"handle":"HJB_News__","id":"1736048885619974144","name":"HJB News"},"kind":"repost","links":["https://t.co/2g2vEmDgUo"],"media":[{"height":1115,"id":"2130419060865155072","type":"photo","url":"https://pbs.twimg.com/media/HZDE2TGWwAAWmuU.jpg","width":1290}],"post_id":"2130419067458826646","post_url":"https://x.com/i/status/2130419067458826646","posted_at":"2026-12-08T21:47:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Lewis Hamilton is now the official clown of Formula One. https://t.co/2g2vEmDgUo
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/2g2vEmDgUo>
+
+**Media** · <https://pbs.twimg.com/media/HZDE2TGWwAAWmuU.jpg>
+
 ## [@nabeelqu · 2026-12-08T22:33:23+00:00](<https://x.com/i/status/2130430567388737559>)
 
 <!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","post_id":"2130430567388737559","post_url":"https://x.com/i/status/2130430567388737559","posted_at":"2026-12-08T22:33:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130399992393458108","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -179408,6 +179438,20 @@
 **Links** · <https://api.tu-zi.com/pricing/mcp> · <https://t.co/NMgVmAYzrT> · <https://t.co/mVqB1dejn5）>
 
 **Media** · <https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg>
+
+## [@TruthFairy131 · 2026-12-09T04:48:02+00:00](<https://x.com/i/status/2130524851312243171>)
+
+<!-- radar-post {"author":{"handle":"TruthFairy131","id":"796939233185255425","name":"Lozzy B 🇦🇺𝕏"},"kind":"repost","links":["https://t.co/4rabRCHp5w"],"media":[{"duration":63.622,"format":"video/mp4","height":852,"id":"2130514156701061120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130514156701061120/img/bWaV0oiOyPDrSQvk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130514156701061120/vid/avc1/480x852/UO8zPURXVU8RSnXE.mp4","width":480}],"post_id":"2130524851312243171","post_url":"https://x.com/i/status/2130524851312243171","posted_at":"2026-12-09T04:48:02+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Aussies opting out of having Woolworths scan their faces with new facial recognition software &amp;amp; steal their biometric data.
+>  https://t.co/4rabRCHp5w
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/4rabRCHp5w>
+
+**Media** · <https://video.twimg.com/amplify_video/2130514156701061120/vid/avc1/480x852/UO8zPURXVU8RSnXE.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130514156701061120/img/bWaV0oiOyPDrSQvk.jpg>
 
 ## [@jesseengel · 2026-12-09T04:51:33+00:00](<https://x.com/i/status/2130525738457833697>)
 
