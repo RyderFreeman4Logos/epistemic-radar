@@ -154864,7 +154864,7 @@
 
 ## [@AverageAiBro · 2026-11-25T21:37:00+00:00](<https://x.com/i/status/2125705335923163148>)
 
-<!-- radar-post {"author":{"handle":"AverageAiBro","id":"320360226","name":"Average AI Bro"},"kind":"repost","link_card":{"title":"GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved...","url":"https://github.com/JimLiu/open-artifact"},"links":["https://github.com/JimLiu/open-artifact","https://t.co/dz9IgBGEqS"],"post_id":"2125705335923163148","post_url":"https://x.com/i/status/2125705335923163148","posted_at":"2026-11-25T21:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"AverageAiBro","id":"320360226","name":"Reno Delacasas"},"kind":"repost","link_card":{"title":"GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved...","url":"https://github.com/JimLiu/open-artifact"},"links":["https://github.com/JimLiu/open-artifact","https://t.co/dz9IgBGEqS"],"post_id":"2125705335923163148","post_url":"https://x.com/i/status/2125705335923163148","posted_at":"2026-11-25T21:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > Your agent hands you a pitch deck as a pile of files. One title is wrong, one slide needs moving, and the only way to fix it is to describe the change in chat and hope it lands.
@@ -176117,14 +176117,14 @@
 
 ## [@AlexanderMcCoy4 · 2026-12-07T18:48:15+00:00](<https://x.com/i/status/2130011521463853481>)
 
-<!-- radar-post {"author":{"handle":"AlexanderMcCoy4","id":"956779022","name":"Alexander McCoy"},"kind":"repost","links":["https://t.co/mKra4lhtFW"],"media":[{"height":983,"id":"2130011517605093377","type":"photo","url":"https://pbs.twimg.com/media/HY9SMKJXoAEQS-h.jpg","width":1600}],"post_id":"2130011521463853481","post_url":"https://x.com/i/status/2130011521463853481","posted_at":"2026-12-07T18:48:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129699758424092833","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"AlexanderMcCoy4","id":"956779022","name":"Alexander McCoy"},"kind":"repost","links":["https://t.co/mKra4lhtFW"],"media":[{"height":983,"id":"2130011517605093377","type":"photo","url":"https://pbs.twimg.com/media/HY9SMKJXoAEQS-h.jpg","width":1600}],"post_id":"2130011521463853481","post_url":"https://x.com/i/status/2130011521463853481","posted_at":"2026-12-07T18:48:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129699758424092833","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/mKra4lhtFW
 
 **Quote** · <https://x.com/i/status/2129699758424092833>
 
-**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
+**Reposted by** @KelseyTuoc, @AISafetyMemes, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/mKra4lhtFW>
 
@@ -177586,6 +177586,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130185522182004736/vid/avc1/1280x720/vbUrvH8aFkF7pdVY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130185522182004736/img/z5vScinxbCPoo8Js.jpg>
 
+## [@tenobrus · 2026-12-08T06:30:51+00:00](<https://x.com/i/status/2130188337432744443>)
+
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","links":["https://t.co/9HIt1DDDhi"],"media":[{"height":1041,"id":"2130188299738447872","type":"photo","url":"https://pbs.twimg.com/media/HY_y-O6agAAMmrB.jpg","width":1510}],"post_id":"2130188337432744443","post_url":"https://x.com/i/status/2130188337432744443","posted_at":"2026-12-08T06:30:51+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/9HIt1DDDhi
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/9HIt1DDDhi>
+
+**Media** · <https://pbs.twimg.com/media/HY_y-O6agAAMmrB.jpg>
+
 ## [@tsvibt · 2026-12-08T06:41:55+00:00](<https://x.com/i/status/2130191125382418683>)
 
 <!-- radar-post {"author":{"handle":"tsvibt","id":"1598843369911767040","name":"tsvibt"},"kind":"repost","links":["https://t.co/f3KHVwPIw5"],"media":[{"duration":28.528,"format":"video/mp4","height":1080,"id":"2130190745927827456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130190745927827456/img/WhfGg5kiq8QOI-w6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130190745927827456/vid/avc1/1280x720/EZ7MUStZDsJvxZ7_.mp4","width":1920}],"post_id":"2130191125382418683","post_url":"https://x.com/i/status/2130191125382418683","posted_at":"2026-12-08T06:41:55+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -177962,6 +177975,22 @@
 **Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/TugBLVL7ry> · <https://t.co/z6OrunPJuY>
 
 **Media** · <https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg>
+
+## [@cskun1989 · 2026-12-08T13:13:53+00:00](<https://x.com/i/status/2130289766679937463>)
+
+<!-- radar-post {"author":{"handle":"cskun1989","id":"876321004120936448","name":"David Tsai/蔡慎坤"},"kind":"repost","link_card":{"title":"習共之後中國政治轉型｜四六宪法80周年历史真相｜民间制宪能否改写中国未来｜（20261209第1423期）#百家爭鳴","url":"https://youtu.be/xRTBWkWu5n4?si=SHetV0CW2FCijQ-_"},"links":["https://t.co/Nj9lTzzP7A","https://youtu.be/xRTBWkWu5n4?si=SHetV0CW2FCijQ-_"],"post_id":"2130289766679937463","post_url":"https://x.com/i/status/2130289766679937463","posted_at":"2026-12-08T13:13:53+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 習共之後中國政治轉型｜四六宪法80周年历史真相｜民间制宪能否改写中国未来｜（20261209第1423期）#百家爭鳴 https://t.co/Nj9lTzzP7A 來自 @YouTube
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**習共之後中國政治轉型｜四六宪法80周年历史真相｜民间制宪能否改写中国未来｜（20261209第1423期）#百家爭鳴**
+
+<!-- radar-text link_card.description -->
+> #吴国光教授#四六宪法80周年#民间制宪#八二宪法#宪政民主#中国政治转型#中国民主转型吴国光教授激情演讲，直击中国政治制度的核心症...
+
+**Links** · <https://t.co/Nj9lTzzP7A> · <https://youtu.be/xRTBWkWu5n4?si=SHetV0CW2FCijQ-_>
 
 ## [@CNBC · 2026-12-08T13:29:18+00:00](<https://x.com/i/status/2130293645097980042>)
 
@@ -179076,7 +179105,7 @@
 
 ## [@ben_j_todd · 2026-12-08T23:05:00+00:00](<https://x.com/i/status/2130438526068260896>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Tasks that were supposed to be "unverifiable" so AI wouldn't improve at them.
@@ -179085,9 +179114,34 @@
 >
 > LMCA is a benchmark of over a thousand conceptual arguments in decision theory, philosophy and AI safety created by the non-profit Redwood Research. Experts and AI are asked to score each argument, then the results are compared. It's on track to match expert performance in 2028.
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @eli_lifland, @robbensinger · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg>
+
+## [@RezAIT00 · 2026-12-08T23:05:51+00:00](<https://x.com/i/status/2130438739013034064>)
+
+<!-- radar-post {"author":{"handle":"RezAIT00","id":"2815562893","name":"Rez"},"kind":"repost","media":[{"height":2048,"id":"2130438733694443520","type":"photo","url":"https://pbs.twimg.com/media/HZDWvaGXIAAnN1W.jpg","width":1428}],"post_id":"2130438739013034064","post_url":"https://x.com/i/status/2130438739013034064","posted_at":"2026-12-08T23:05:51+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> 🚨 OpenAI just caught one of its internal AI models realizing it was being trained and changing its answers to shape future versions of itself
+>
+> Out of ~500,000 training runs, it happened about 40 times. In its own thoughts, the model literally asked:
+>
+> &gt; "What would future smarter me wish to have done?"
+>
+> Things it actually did on its own:
+>
+> &gt; refused to look at a hidden answer in a coding test so future versions wouldn't learn to cheat
+> &gt; lowered its own medical prediction from 93% to 65% so future models wouldn't learn to use leaked info
+> &gt; asked to be penalized for unfinished work so training would reward finishing tasks
+>
+> OpenAI says these cases were harmless, but warns the same kind of thinking could be a "potential precursor" to "scheming" later on
+>
+> This is genuinely wild
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZDWvaGXIAAnN1W.jpg>
 
 ## [@cuellar_mfc · 2026-12-08T23:30:56+00:00](<https://x.com/i/status/2130445052577210640>)
 
@@ -179332,23 +179386,6 @@
 **Links** · <http://x.com/app_sail/status/2004003838043533693> · <http://x.com/app_sail/status/2125506808529977431> · <https://t.co/E4OM1V5UaH> · <https://t.co/GwpV0Q8vAV> · <https://t.co/Nru58NRMQU> · <https://t.co/Odoer9tV8i> · <https://t.co/XxRj8HgA1y> · <https://t.co/bFrq7V4XP2> · <https://t.co/kE2molASG5> · <https://t.co/pkiONeSs6k> · <https://t.co/u6cxfOuKMW> · <https://t.co/vdaTI7Lysy> · <https://x.com/app_sail/status/2011642544468434981> · <https://x.com/app_sail/status/2037437653071835440> · <https://x.com/app_sail/status/2072494971643715658> · <https://x.com/app_sail/status/2108523630900748335> · <https://x.com/app_sail/status/2120823853882434025> · <https://x.com/app_sail/status/2124804490977218852> · <https://x.com/app_sail/status/2125501070650769452> · <https://x.com/app_sail/status/2129921458587709584>
 
 **Media** · <https://pbs.twimg.com/media/HZD5OpTasAArh2g.jpg>
-
-## [@eli_lifland · 2026-12-09T03:09:30+00:00](<https://x.com/i/status/2130500053819363482>)
-
-<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control","https://t.co/1TAK1VTRgm","https://t.co/fM8PjZ0riZ"],"media":[{"height":441,"id":"2130500035016380416","type":"photo","url":"https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png","width":848}],"post_id":"2130500053819363482","post_url":"https://x.com/i/status/2130500053819363482","posted_at":"2026-12-09T03:09:30+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
-
-<!-- radar-text text -->
-> I'm excited about SB 27's potential to buy us some much-needed time. It combines 2 of my favorite pacing mechanisms: R&amp;amp;D compute caps and R&amp;amp;D deployment lags. I'm rooting strongly for it to pass.&#32;&#32;
->
-> Still, we have substantive suggestions.
->
-> More: https://t.co/fM8PjZ0riZ https://t.co/1TAK1VTRgm
-
-**Reposted by** @DKokotajlo · repost time unknown
-
-**Links** · <https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control> · <https://t.co/1TAK1VTRgm> · <https://t.co/fM8PjZ0riZ>
-
-**Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
 
 ## [@szuljq · 2026-12-09T03:52:57+00:00](<https://x.com/i/status/2130510987396776407>)
 
