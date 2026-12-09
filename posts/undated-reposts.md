@@ -130307,12 +130307,14 @@
 
 ## [@HumanHarlan · 2026-11-15T06:54:20+00:00](<https://x.com/i/status/2121859325622620206>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2121859325622620206","post_url":"https://x.com/i/status/2121859325622620206","posted_at":"2026-11-15T06:54:20+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2121859325622620206","post_url":"https://x.com/i/status/2121859325622620206","posted_at":"2026-11-15T06:54:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121569170869698807","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I’m not sure where people get the idea that Anthropic is the AI company that constantly talks  publicly about human extinction. They actually talk about that very rarely, and downplay it when they do.
 >
 > For example, the words “human extinction” have appeared in an official OpenAI statement before, but they have never appeared in any official Anthropic statement ever.
+
+**Reply to** · <https://x.com/i/status/2121569170869698807>
 
 **Reposted by** @allTheYud, @So8res · repost time unknown
 
