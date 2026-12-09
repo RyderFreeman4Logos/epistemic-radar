@@ -165514,7 +165514,7 @@
 
 ## [@MirrorPolitics · 2026-12-02T08:51:25+00:00](<https://x.com/i/status/2128049384357261766>)
 
-<!-- radar-post {"author":{"handle":"MirrorPolitics","id":"130138925","name":"Mirror Politics"},"kind":"repost","link_card":{"title":"I’m incredibly worried AI could kill us all, says minister in charge of AI","url":"https://www.mirror.co.uk/news/politics/ai-risk-humans-extinction-narayan-37935734"},"links":["https://t.co/QkaXh8AgA7","https://www.mirror.co.uk/news/politics/ai-risk-humans-extinction-narayan-37935734"],"post_id":"2128049384357261766","post_url":"https://x.com/i/status/2128049384357261766","posted_at":"2026-12-02T08:51:25+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"MirrorPolitics","id":"130138925","name":"Mirror Politics"},"kind":"repost","link_card":{"title":"Minister admits he’s ‘incredibly worried’ about claims AI could kill us all","url":"https://www.mirror.co.uk/news/politics/ai-risk-humans-extinction-narayan-37935734"},"links":["https://t.co/QkaXh8AgA7","https://www.mirror.co.uk/news/politics/ai-risk-humans-extinction-narayan-37935734"],"post_id":"2128049384357261766","post_url":"https://x.com/i/status/2128049384357261766","posted_at":"2026-12-02T08:51:25+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > I’m incredibly worried AI could kill us all, says minister in charge of AI
@@ -165522,7 +165522,7 @@
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
-**I’m incredibly worried AI could kill us all, says minister in charge of AI**
+**Minister admits he’s ‘incredibly worried’ about claims AI could kill us all**
 
 <!-- radar-text link_card.description -->
 > Kanishka Narayan shared concerns over the 'imminent risks' of AI, but claimed developing it in Britain could reduce concerns, while also vowing humans would also have control of it
@@ -178865,7 +178865,7 @@
 
 ## [@vitrupo · 2026-12-08T20:32:07+00:00](<https://x.com/i/status/2130400048689328403>)
 
-<!-- radar-post {"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"repost","links":["https://t.co/0dXPup4ga0","https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s"],"media":[{"duration":66.9,"format":"video/mp4","height":720,"id":"2130400022395318272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MsZmV9wzEZ8","width":1280}],"post_id":"2130400048689328403","post_url":"https://x.com/i/status/2130400048689328403","posted_at":"2026-12-08T20:32:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"repost","links":["https://t.co/0dXPup4ga0","https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s"],"media":[{"duration":66.9,"format":"video/mp4","height":720,"id":"2130400022395318272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MsZmV9wzEZ8","width":1280}],"post_id":"2130400048689328403","post_url":"https://x.com/i/status/2130400048689328403","posted_at":"2026-12-08T20:32:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Satya Nadella says AI models should be banned if their chain of thought uses neuralese, a code humans can't read.
@@ -178880,7 +178880,7 @@
 
 **Quote** · <https://x.com/i/status/2130308889682063790>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/0dXPup4ga0> · <https://www.youtube.com/watch?v=MsZmV9wzEZ8&amp;t=721s>
 
