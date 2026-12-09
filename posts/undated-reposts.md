@@ -178700,7 +178700,7 @@
 
 ## [@summeryue0 · 2026-12-08T17:21:17+00:00](<https://x.com/i/status/2130352023522672642>)
 
-<!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Super glad to see CA taking this on, and thank you to Rebecca Bauer-Kahan and @SenJoshBecker for leading it.&#32;
@@ -178711,7 +178711,7 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @EvanHub, @EthanJPerez · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin, @EthanJPerez · repost time unknown
 
 ## [@devanshpandey · 2026-12-08T17:25:15+00:00](<https://x.com/i/status/2130353023507714319>)
 
@@ -179262,6 +179262,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZDWvaGXIAAnN1W.jpg>
 
+## [@Zheschool · 2026-12-08T23:26:22+00:00](<https://x.com/i/status/2130443902800871929>)
+
+<!-- radar-post {"author":{"handle":"Zheschool","id":"1020077749","name":"Nathan Beacom"},"kind":"repost","post_id":"2130443902800871929","post_url":"https://x.com/i/status/2130443902800871929","posted_at":"2026-12-08T23:26:22+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Today is my last day at Anthropologie. There are many good people there but I am convinced that the things we were building are a danger to humanity. I'm calling for a pause on low rise jeans, lacey tops, and leather belts.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@cuellar_mfc · 2026-12-08T23:30:56+00:00](<https://x.com/i/status/2130445052577210640>)
 
 <!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","post_id":"2130445052577210640","post_url":"https://x.com/i/status/2130445052577210640","posted_at":"2026-12-08T23:30:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"}]} -->
@@ -179350,6 +179359,29 @@
 > $WDC closed at $295.53, down 1.1% on the day.
 
 **Media** · <https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg>
+
+## [@ONagel33303 · 2026-12-09T00:03:01+00:00](<https://x.com/i/status/2130453125509370006>)
+
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":169.903,"format":"video/mp4","height":1080,"id":"2130453089522184193","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130453089522184193/img/ZeT7coe_9buZAzXz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130453089522184193/vid/avc1/1920x1080/8NFqEDSkLG3Tk9_C.mp4","width":1920}],"post_id":"2130453125509370006","post_url":"https://x.com/i/status/2130453125509370006","posted_at":"2026-12-09T00:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Powerful!
+>
+> Steven Adler (@sjgadler) worked at OpenAI for 4 years, only to quit after losing trust in the company and calling the AGI race "a very risky gamble."
+>
+> Now he's at the California State Capitol, endorsing a policy to slow the pace of AI development:
+>
+> "I am so deeply worried about the stakes and how developers have shown that they aren't going to tackle it on their own.
+>
+> "But with this bill, we can achieve a safer pace of AI development together."
+>
+> The Keeping Human Control of AI Act was introduced by CA Sen. Josh Becker.&#32;
+>
+> It sets limits on RSI, grants the state authority to slow labs down, and mandates independent auditing.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130453089522184193/vid/avc1/1920x1080/8NFqEDSkLG3Tk9_C.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130453089522184193/img/ZeT7coe_9buZAzXz.jpg>
 
 ## [@AGRobBonta · 2026-12-09T00:16:58+00:00](<https://x.com/i/status/2130456634573115549>)
 
@@ -179840,12 +179872,12 @@
 
 ## [@Thomas_Woodside · 2026-12-09T14:47:57+00:00](<https://x.com/i/status/2130675827583144336>)
 
-<!-- radar-post {"author":{"handle":"Thomas_Woodside","id":"2584689248","name":"Thomas Woodside 🫜"},"kind":"repost","post_id":"2130675827583144336","post_url":"https://x.com/i/status/2130675827583144336","posted_at":"2026-12-09T14:47:57+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"Thomas_Woodside","id":"2584689248","name":"Thomas Woodside 🫜"},"kind":"repost","post_id":"2130675827583144336","post_url":"https://x.com/i/status/2130675827583144336","posted_at":"2026-12-09T14:47:57+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > Applications are currently open for four important AI safety relevant positions in the New York Attorney General’s Office. I think these could be very impactful roles if you're NYC based or open to moving!🧵
 
-**Reposted by** @TheZvi · repost time unknown
+**Reposted by** @_NathanCalvin, @TheZvi · repost time unknown
 
 ## [@cskun1989 · 2026-12-09T14:49:56+00:00](<https://x.com/i/status/2130676324054487160>)
 
@@ -179947,6 +179979,154 @@
 > It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
 
 **Links** · <http://ericsteinberger.org/ai-go-well> · <https://t.co/vKgKMKmZhW>
+
+## [@SamMSilverman · 2026-12-09T18:04:06+00:00](<https://x.com/i/status/2130725190195728637>)
+
+<!-- radar-post {"author":{"handle":"SamMSilverman","id":"1935799562716803072","name":"Sam Silverman"},"kind":"repost","post_id":"2130725190195728637","post_url":"https://x.com/i/status/2130725190195728637","posted_at":"2026-12-09T18:04:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"escapehatchpod","id":"1265647518844510208","name":"Escape Hatch"},"kind":"original","links":["https://t.co/s7vjD6N7uZ"],"media":[{"duration":53,"format":"video/mp4","height":1920,"id":"2130709871288836096","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2130709871288836096/pu/img/UT0Jiv7kbcBlXOE2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2130709871288836096/pu/vid/avc1/720x1280/TXWEBgbClOVYQLnG.mp4","width":1080}],"post_id":"2130709898102981095","post_url":"https://x.com/i/status/2130709898102981095","posted_at":"2026-12-09T17:03:21+00:00"},"quotes":"https://x.com/i/status/2130709898102981095","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Sacks and co’s AI bet was that they could advance the least popular policy platform in history due to their closeness with the least popular POTUS in history.&#32;
+>
+> As they lash out and blame the left for the obvious backlash, notice how few Republicans run to their defense.
+
+**Quote** · <https://x.com/i/status/2130709898102981095>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @escapehatchpod
+
+<!-- radar-text quote_post.text -->
+> Jason explains why nobody in Washington is listening to David Sacks on AI anymore. https://t.co/s7vjD6N7uZ
+
+**Links** · <https://t.co/s7vjD6N7uZ>
+
+**Media** · <https://video.twimg.com/ext_tw_video/2130709871288836096/pu/vid/avc1/720x1280/TXWEBgbClOVYQLnG.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/2130709871288836096/pu/img/UT0Jiv7kbcBlXOE2.jpg>
+
+## [@ohabryka · 2026-12-09T18:18:17+00:00](<https://x.com/i/status/2130728758789406765>)
+
+<!-- radar-post {"author":{"handle":"ohabryka","id":"450679540","name":"Oliver Habryka"},"kind":"repost","post_id":"2130728758789406765","post_url":"https://x.com/i/status/2130728758789406765","posted_at":"2026-12-09T18:18:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> When I first saw this I was worried that this was going to be one of those “pivot to safety flavored RL” announcements.
+>
+> But no, Eric seems to actually be taking the problem seriously, and the linked post is quite good. Thank you so much Eric!
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@WeinbaumJonah · 2026-12-09T18:43:26+00:00](<https://x.com/i/status/2130735087000092752>)
+
+<!-- radar-post {"author":{"handle":"WeinbaumJonah","id":"1668435841788571648","name":"Jonah Weinbaum"},"kind":"repost","post_id":"2130735087000092752","post_url":"https://x.com/i/status/2130735087000092752","posted_at":"2026-12-09T18:43:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> When I first got into AI a few years ago, I kept hearing about Magic, this mysterious neolab, and wondering what they were building. Today they're pivoting away from capabilities to alignment, and walking away from a $10B round to do it.
+>
+> I'm really proud of Eric for not just acknowledging, but acting on the risks he sees, despite the cost and despite it being uncool. Extremely based and virtuous 🫡
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@janleike · 2026-12-09T19:22:40+00:00](<https://x.com/i/status/2130744961117421727>)
+
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744961117421727","post_url":"https://x.com/i/status/2130744961117421727","posted_at":"2026-12-09T19:22:40+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I’m really excited about a bunch of the new AI bills in CA, especially SB 27 (Becker).
+>
+> Now is a good time to pace the frontier, otherwise I worry AI progress will disrupt society faster than it can adapt &amp;amp; respond. We also need time to get safety, security, and alignment right.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@gavinlweinberg · 2026-12-09T19:29:49+00:00](<https://x.com/i/status/2130746758259179858>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130746758259179858","post_url":"https://x.com/i/status/2130746758259179858","posted_at":"2026-12-09T19:29:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> When an AI expert passes up running a $10B AI company to pivot to ambitious safety work because they think we're desperately off course, listen.
+>
+> The AI industry is dominated by actors who claim they're trapped in a race to recursive self-improvement. This is proof they're wrong; I'm thrilled to see the courage of Eric's convictions lead him to a different path. He's making a costly sacrifice and saying no to racing to superintelligence. Thank you.
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@tristanharris · 2026-12-09T19:57:13+00:00](<https://x.com/i/status/2130753653510427075>)
+
+<!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2130753653510427075","post_url":"https://x.com/i/status/2130753653510427075","posted_at":"2026-12-09T19:57:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130727938689482871","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Turning down a $10b valuation offer to instead focus on preventing  the AI intelligence explosion (dangerous uncontrolled recursive self improvement) based on raw evidence that we can’t control the AIs we’re building — that’s making the harder, righter choice!
+>
+> Super laudable!! 👏👏👏
+
+**Quote** · <https://x.com/i/status/2130727938689482871>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@SnehaRevanur · 2026-12-09T20:00:28+00:00](<https://x.com/i/status/2130754471190057107>)
+
+<!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","post_id":"2130754471190057107","post_url":"https://x.com/i/status/2130754471190057107","posted_at":"2026-12-09T20:00:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> If the labs are serious about preventing a catastrophe and keeping the momentum going from recent disclosures, I hope their legal teams are leaping into motion to account for these new signals from FTC Chair Andrew Ferguson + work through any real or perceived blockers: "The antitrust laws are not supposed to promote all outputs of everything. We're supposed to promote outputs of products that are fit and useful for human use and consumption."
+
+**Quote** · <https://x.com/i/status/2130751789641220555>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@ChrisPainterYup · 2026-12-09T20:01:23+00:00](<https://x.com/i/status/2130754705387389386>)
+
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/XjMSVfIST4"],"media":[{"height":1764,"id":"2130752626585464832","type":"photo","url":"https://pbs.twimg.com/media/HZH0OYPbcAA0S0a.jpg","width":2558},{"height":2048,"id":"2130753497369055233","type":"photo","url":"https://pbs.twimg.com/media/HZH1BEKakAEjXWI.jpg","width":1135}],"post_id":"2130754705387389386","post_url":"https://x.com/i/status/2130754705387389386","posted_at":"2026-12-09T20:01:23+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> It can feel like "everything is already about AI", but its really not. So much real estate on the frontpage of major newspapers does not yet relate to AI.&#32;
+>
+> Compare NYTimes today and an example day during the height of COVID. Everything can still be much more about AI than it is https://t.co/XjMSVfIST4
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/XjMSVfIST4>
+
+**Media** · <https://pbs.twimg.com/media/HZH0OYPbcAA0S0a.jpg> · <https://pbs.twimg.com/media/HZH1BEKakAEjXWI.jpg>
+
+## [@benjaminmmurphy · 2026-12-09T20:21:08+00:00](<https://x.com/i/status/2130759675847250321>)
+
+<!-- radar-post {"author":{"handle":"benjaminmmurphy","id":"113150922","name":"Ben Murphy"},"kind":"repost","post_id":"2130759675847250321","post_url":"https://x.com/i/status/2130759675847250321","posted_at":"2026-12-09T20:21:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I've thought for a while that antitrust concerns around sharing information on safety or security were likely overblown, and to the extent that labs were avoiding action on that basis, showed an undue fear of litigation that was unlikely to succeed. Yes, discovery can be expensive—but it shouldn't stop critical collaboration on blocking distillation, improving control and safeguard practices, and sharing information regarding model misuse.
+
+**Quote** · <https://x.com/i/status/2130751789641220555>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@gavinlweinberg · 2026-12-09T20:27:05+00:00](<https://x.com/i/status/2130761169669644310>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130761169669644310","post_url":"https://x.com/i/status/2130761169669644310","posted_at":"2026-12-09T20:27:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> "It seems really silly to me if we have a catastrophe because AI companies are willing to take risks around aggressive interpretations of copyright law to make their models better but are completely unwilling to follow the FTC Chair's advice to collaborate on harmful output restrictions in an antitrust compliant way."
+
+**Quote** · <https://x.com/i/status/2130751789641220555>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@tenuous · 2026-12-09T20:33:34+00:00](<https://x.com/i/status/2130762804215042298>)
+
+<!-- radar-post {"author":{"handle":"tenuous","id":"733806510","name":"maddy varner"},"kind":"repost","links":["https://t.co/0I3qh4gsB5","https://t.co/xXTxiajr02","https://www.wired.com/story/the-ai-slowdown-is-an-antitrust-mess/"],"media":[{"height":459,"id":"2130761866553049088","type":"photo","url":"https://pbs.twimg.com/media/HZH8oNzXwAA8qez.png","width":578}],"post_id":"2130762804215042298","post_url":"https://x.com/i/status/2130762804215042298","posted_at":"2026-12-09T20:33:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> As @WIRED covered in September, antitrust laws do not inherently mean you have to build unsafe products as quickly as possible and companies should never, ever, try to develop safety standards. In fact, quite the opposite! https://t.co/0I3qh4gsB5 https://t.co/xXTxiajr02
+
+**Quote** · <https://x.com/i/status/2130751789641220555>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/0I3qh4gsB5> · <https://t.co/xXTxiajr02> · <https://www.wired.com/story/the-ai-slowdown-is-an-antitrust-mess/>
+
+**Media** · <https://pbs.twimg.com/media/HZH8oNzXwAA8qez.png>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
