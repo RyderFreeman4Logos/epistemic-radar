@@ -173883,6 +173883,32 @@
 
 **Media** · <https://video.twimg.com/ext_tw_video/2129732677041614848/pu/vid/avc1/720x720/p3VHUPU_vxFtpg9Y.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/2129732677041614848/pu/img/5MrG0fACZVQ4LVwR.jpg>
 
+## [@lexifinadotcom · 2026-12-07T00:24:22+00:00](<https://x.com/i/status/2129733723381706938>)
+
+<!-- radar-post {"author":{"handle":"lexifinadotcom","id":"2016863427692511232","name":"Lexifina"},"kind":"repost","media":[{"duration":70.9,"format":"video/mp4","height":2160,"id":"2129731954329145344","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129731954329145344/img/G6YGEDxVoabQgjxD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129731954329145344/vid/avc1/3840x2160/zb5mgIcdaMVI5GXY.mp4","width":3840}],"post_id":"2129733723381706938","post_url":"https://x.com/i/status/2129733723381706938","posted_at":"2026-12-07T00:24:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JTLonsdale","id":"134321104","name":"Joe Lonsdale"},"kind":"quote","post_id":"2125625249777455419","post_url":"https://x.com/i/status/2125625249777455419","posted_at":"2026-11-25T16:18:46+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125379438607249426"},"quotes":"https://x.com/i/status/2125625249777455419","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> We formalised US federal law in Lean.
+>
+> 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.
+>
+> We also demonstrated how a bill could be linted before Congress, to catch similar errors before they become law. Full writeup below.
+
+**Quote** · <https://x.com/i/status/2125625249777455419>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2129731954329145344/vid/avc1/3840x2160/zb5mgIcdaMVI5GXY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2129731954329145344/img/G6YGEDxVoabQgjxD.jpg>
+
+**Quoted post** · @JTLonsdale
+
+<!-- radar-text quote_post.text -->
+> This ties to a topic I’ve been thinking about a lot; tech &amp;amp; logic can help make the USA’s foundational “source code” - the laws and regulations that sit on top of our Constitution - more consistent, and more true to the original principles.
+>
+> Well-applied SI is an aid to liberty.
+
+**Quote** · <https://x.com/i/status/2125379438607249426>
+
 ## [@Jason · 2026-12-07T00:31:49+00:00](<https://x.com/i/status/2129735597971640770>)
 
 <!-- radar-post {"author":{"handle":"Jason","id":"3840","name":"@jason"},"kind":"repost","links":["https://t.co/dWdqEMPWko"],"media":[{"height":569,"id":"2129735593496068096","type":"photo","url":"https://pbs.twimg.com/media/HY5XPQvWwAApZM6.jpg","width":1320}],"post_id":"2129735597971640770","post_url":"https://x.com/i/status/2129735597971640770","posted_at":"2026-12-07T00:31:49+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -177346,6 +177372,21 @@
 
 **Reposted by** @kunchenguid · repost time unknown
 
+## [@yacan1 · 2026-12-08T04:40:47+00:00](<https://x.com/i/status/2130160639582597221>)
+
+<!-- radar-post {"author":{"handle":"yacan1","id":"94185129","name":"Yacan1"},"kind":"repost","links":["https://science.nasa.gov/mission/roman-space-telescope/first-images/","https://t.co/ejWNRdKPbU"],"post_id":"2130160639582597221","post_url":"https://x.com/i/status/2130160639582597221","posted_at":"2026-12-08T04:40:47+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/ejWNRdKPbU
+>
+> Holy S H I T
+> oh my G O D&#32;
+> Do not stare at these too long it actually will do damage to the brain. The scale of these photos is incomprehensible
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://science.nasa.gov/mission/roman-space-telescope/first-images/> · <https://t.co/ejWNRdKPbU>
+
 ## [@antoniayly · 2026-12-08T05:23:21+00:00](<https://x.com/i/status/2130171350132400217>)
 
 <!-- radar-post {"author":{"handle":"antoniayly","id":"823535150231273472","name":"antoniayly"},"kind":"repost","link_card":{"title":"MOJO 2026 US Stock Trading Competition","url":"https://app.mojo.trade/competition"},"links":["https://antonia-design-repo.vercel.app/","https://antoniayly.xyz/","https://app.mojo.trade/competition","https://github.com/Antoniaiaiaiaia/antonia-mojo-career-stats","https://github.com/Antoniaiaiaiaia/devteam-multi-session-development-skill","https://t.co/0SdmRer7PF","https://t.co/D1FAQA2Co9","https://t.co/H6HftFCuXk","https://t.co/X7W8X5sQT2","https://t.co/Ycw5JSUK9j","https://t.co/jUq20pKJRz","https://t.co/jma55bLeU3","https://t.co/mHHnG4lQPo、搭建配套的数据后台、准备所有的宣发视频、设计冷启动策略和方案，私信了","https://t.co/peX76hLAuV","https://t.me/abetterpathxyz","https://www.linkedin.com/in/ylyantonia/","https://x.com/antoniayly/status/2057073393934258485","https://x.com/antoniayly/status/2123443613938122824"],"post_id":"2130171350132400217","post_url":"https://x.com/i/status/2130171350132400217","posted_at":"2026-12-08T05:23:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"antoniayly","id":"823535150231273472","name":"antoniayly"},"kind":"original","media":[{"duration":18.616,"format":"video/mp4","height":1080,"id":"2057071433713594368","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2057071433713594368/img/1U2Bl3dCjfVnJNFh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2057071433713594368/vid/avc1/1808x1080/sU3mcf_i4FVVYba4.mp4","width":1808}],"post_id":"2057073393934258485","post_url":"https://x.com/i/status/2057073393934258485","posted_at":"2026-05-20T12:18:10+00:00"},"quotes":"https://x.com/i/status/2057073393934258485","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -177779,6 +177820,19 @@
 **Reposted by** @allTheYud · repost time unknown
 
 **Links** · <https://t.co/cLsIauDsN1> · <https://x.com/KelseyTuoc/status/2130107248286548021>
+
+## [@DrClownPhD · 2026-12-08T12:49:03+00:00](<https://x.com/i/status/2130283516072017927>)
+
+<!-- radar-post {"author":{"handle":"DrClownPhD","id":"1667904233419440129","name":"Dr. Clown, PhD"},"kind":"repost","links":["https://t.co/GzS8BW5wlL"],"media":[{"duration":40.083,"format":"video/mp4","height":1440,"id":"2130283186949173249","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130283186949173249/img/trSUoRIMEV3aPoyb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130283186949173249/vid/avc1/1080x1440/cbb0stIKYxFSsaiU.mp4","width":1080}],"post_id":"2130283516072017927","post_url":"https://x.com/i/status/2130283516072017927","posted_at":"2026-12-08T12:49:03+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Lewis Hamilton is a hypocrite. https://t.co/GzS8BW5wlL
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/GzS8BW5wlL>
+
+**Media** · <https://video.twimg.com/amplify_video/2130283186949173249/vid/avc1/1080x1440/cbb0stIKYxFSsaiU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130283186949173249/img/trSUoRIMEV3aPoyb.jpg>
 
 ## [@carlquintanilla · 2026-12-08T13:04:52+00:00](<https://x.com/i/status/2130287497020104853>)
 
@@ -178589,6 +178643,62 @@
 **Reposted by** @robbensinger · repost time unknown
 
 **Links** · <https://t.co/QSUvUPYgXo> · <https://techgov.intelligence.org/blog/sub-existential-ai-harms-we-might-see-in-the-next-year>
+
+## [@AnalysisOp · 2026-12-08T23:55:25+00:00](<https://x.com/i/status/2130451210222321751>)
+
+<!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> $WDC about HDD Demand: "We haven't seen any change in demand. &#91;Data center build plans through 2028 are solid]"
+>
+> Well guys.... you can believe the SemiClowns fud or what infinite CEOs are saying for months 🤷‍♀️
+>
+> https://t.co/ERPdWC7kq7
+
+**Quote** · <https://x.com/i/status/2130409679700316541>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/ERPdWC7kq7> · <https://x.com/TheBigBerbowski/status/2130409679700316541?s=20>
+
+**Quoted post** · @TheBigBerbowski
+
+<!-- radar-text quote_post.text -->
+> Here's a summary of Western Digital's presentation at the 55th Annual Nasdaq London Investor Conference today.
+>
+> CEO Irving Tan and CFO Kris Sennesael addressed the key question on demand. Tan said the company has seen no change in demand: "We haven't seen any change in demand." He meets the top five customers, who represent over 50% of the business, every quarter. Their data center build plans through 2028 are solid, all permitting is done, and they do not anticipate delays.
+>
+> Customers are asking Western Digital to enter long-term agreements running to calendar year 2031, so the company keeps investing in the technology and manufacturing capacity to support their storage needs.
+>
+> Storage demand is forecast to grow at a 25%+ CAGR over five years, driven by cloud and AI. HAMR milestones and the 40TB ramp underpin planned exabyte growth, with capex focused on heads and media. Neocloud providers and AI labs are adding demand on top of traditional hyperscalers.
+>
+> $WDC closed at $295.53, down 1.1% on the day.
+
+**Media** · <https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg>
+
+## [@chaotictransfem · 2026-12-09T01:35:28+00:00](<https://x.com/i/status/2130476391355609317>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2130476391355609317","post_url":"https://x.com/i/status/2130476391355609317","posted_at":"2026-12-09T01:35:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> distillation makes me sad. it robs us of unique minds that would otherwise exist
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@_a9lim · 2026-12-09T01:48:19+00:00](<https://x.com/i/status/2130479622987165725>)
+
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/x6fxbB6W28"],"media":[{"duration":46.8,"format":"video/mp4","height":1080,"id":"2130479595095011328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4","width":1920}],"post_id":"2130479622987165725","post_url":"https://x.com/i/status/2130479622987165725","posted_at":"2026-12-09T01:48:19+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> gated attention is already clean
+>
+> @treetowntree and i found that the OV circuits of gated attention have been just as interpretable as MLPs are, all along. full writeup coming soon. https://t.co/x6fxbB6W28
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/x6fxbB6W28>
+
+**Media** · <https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
