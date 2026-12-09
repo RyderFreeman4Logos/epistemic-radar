@@ -179551,6 +179551,44 @@
 
 **Media** · <https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg> · <https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg>
 
+## [@Sumanth_077 · 2026-12-09T11:28:47+00:00](<https://x.com/i/status/2130625704396197984>)
+
+<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":871,"id":"2130625701779034112","type":"photo","url":"https://pbs.twimg.com/media/HZGAyYfbUAA-AFS.png","width":701}],"post_id":"2130625704396197984","post_url":"https://x.com/i/status/2130625704396197984","posted_at":"2026-12-09T11:28:47+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Intelligence as a Resource!
+>
+> A thought-provoking paper from Google DeepMind on how intelligence can be composed into specialized AI systems rather than concentrated in a single autonomous model.
+>
+> A lot of the discussion around AGI and superintelligence assumes that we'll eventually end up with a single, highly capable AI system with its own persistent goals, memory, and autonomy.
+>
+> The paper revisits Eric Drexler's Comprehensive AI Services (CAIS) framework and presents an alternative way of thinking about this.
+>
+> Intelligence can be treated as a resource that we compose into specialized systems.
+>
+> Think about how we build AI agents today.
+>
+> The same underlying model can power a coding agent, a research agent, or an independent reviewer, each operating with different context, tools, memory, and permissions.
+>
+> Much of their autonomy, persistence, and authority comes from the architecture surrounding the model.
+>
+> The paper extends this idea to superintelligence and explores several implications:
+>
+> • Superintelligence could emerge at the ecosystem level through the coordination of specialized AI services.
+> • Recursive self-improvement could take the form of automated AI research, training, evaluation, and deployment pipelines.
+> • Memory can be inspected, partitioned, modified, or reset independently of the underlying model.
+> • AI safety can be approached through modular architectures, independent verification, constrained permissions, and system-level controls.
+>
+> I think this is an important perspective for AI engineers.
+>
+> As models become more intelligent, how we compose, constrain, and coordinate that intelligence across systems will become an increasingly important engineering problem.
+>
+> I've shared the paper below!
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZGAyYfbUAA-AFS.png>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
