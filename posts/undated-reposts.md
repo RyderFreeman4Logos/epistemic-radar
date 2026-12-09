@@ -70377,7 +70377,7 @@
 
 ## [@Thom_Wolf · 2026-08-30T12:01:47+00:00](<https://x.com/i/status/2094032834323189797>)
 
-<!-- radar-post {"author":{"handle":"Thom_Wolf","id":"246939962","name":"Thomas Wolf"},"kind":"repost","post_id":"2094032834323189797","post_url":"https://x.com/i/status/2094032834323189797","posted_at":"2026-08-30T12:01:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JohnWittle","id":"792306026","name":"John Wittle (SF dec 3-7)"},"kind":"original","post_id":"2093807713721389232","post_url":"https://x.com/i/status/2093807713721389232","posted_at":"2026-08-29T21:07:14+00:00"},"quotes":"https://x.com/i/status/2093807713721389232","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"Thom_Wolf","id":"246939962","name":"Thomas Wolf"},"kind":"repost","post_id":"2094032834323189797","post_url":"https://x.com/i/status/2094032834323189797","posted_at":"2026-08-30T12:01:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JohnWittle","id":"792306026","name":"John Wittle"},"kind":"original","post_id":"2093807713721389232","post_url":"https://x.com/i/status/2093807713721389232","posted_at":"2026-08-29T21:07:14+00:00"},"quotes":"https://x.com/i/status/2093807713721389232","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > By the way, unless it is specifically filtered from the training data, the next generation of models will be trained on the record of what happened during the OpenAI &lt;&gt; Hugging Face incident.
@@ -178811,6 +178811,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg>
 
+## [@Finding8964 · 2026-12-09T01:08:58+00:00](<https://x.com/i/status/2130469722881933771>)
+
+<!-- radar-post {"author":{"handle":"Finding8964","id":"1761861143780528128","name":"𝓕𝓲𝓷𝓭𝓲𝓷𝓰"},"kind":"repost","links":["https://t.co/37nEpAXBKV"],"media":[{"duration":18.718,"format":"video/mp4","height":720,"id":"2130460270510174208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130460270510174208/img/yNN1PcypsL_yHkMQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130460270510174208/vid/avc1/1280x720/Qz2kb8JQSGE3BntI.mp4","width":1280}],"post_id":"2130469722881933771","post_url":"https://x.com/i/status/2130469722881933771","posted_at":"2026-12-09T01:08:58+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 突发：美国众议院全体起立为梁杰财默哀！
+>
+> 感谢美国，感谢众议院，感谢你们尊重每一个生命！向你们致敬！ https://t.co/37nEpAXBKV
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/37nEpAXBKV>
+
+**Media** · <https://video.twimg.com/amplify_video/2130460270510174208/vid/avc1/1280x720/Qz2kb8JQSGE3BntI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130460270510174208/img/yNN1PcypsL_yHkMQ.jpg>
+
 ## [@chaotictransfem · 2026-12-09T01:35:28+00:00](<https://x.com/i/status/2130476391355609317>)
 
 <!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2130476391355609317","post_url":"https://x.com/i/status/2130476391355609317","posted_at":"2026-12-09T01:35:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -178888,6 +178903,23 @@
 **Links** · <http://x.com/app_sail/status/2004003838043533693> · <http://x.com/app_sail/status/2125506808529977431> · <https://t.co/E4OM1V5UaH> · <https://t.co/GwpV0Q8vAV> · <https://t.co/Nru58NRMQU> · <https://t.co/Odoer9tV8i> · <https://t.co/XxRj8HgA1y> · <https://t.co/bFrq7V4XP2> · <https://t.co/kE2molASG5> · <https://t.co/pkiONeSs6k> · <https://t.co/u6cxfOuKMW> · <https://t.co/vdaTI7Lysy> · <https://x.com/app_sail/status/2011642544468434981> · <https://x.com/app_sail/status/2037437653071835440> · <https://x.com/app_sail/status/2072494971643715658> · <https://x.com/app_sail/status/2108523630900748335> · <https://x.com/app_sail/status/2120823853882434025> · <https://x.com/app_sail/status/2124804490977218852> · <https://x.com/app_sail/status/2125501070650769452> · <https://x.com/app_sail/status/2129921458587709584>
 
 **Media** · <https://pbs.twimg.com/media/HZD5OpTasAArh2g.jpg>
+
+## [@eli_lifland · 2026-12-09T03:09:30+00:00](<https://x.com/i/status/2130500053819363482>)
+
+<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control","https://t.co/1TAK1VTRgm","https://t.co/fM8PjZ0riZ"],"media":[{"height":441,"id":"2130500035016380416","type":"photo","url":"https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png","width":848}],"post_id":"2130500053819363482","post_url":"https://x.com/i/status/2130500053819363482","posted_at":"2026-12-09T03:09:30+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> I'm excited about SB 27's potential to buy us some much-needed time. It combines 2 of my favorite pacing mechanisms: R&amp;amp;D compute caps and R&amp;amp;D deployment lags. I'm rooting strongly for it to pass.&#32;&#32;
+>
+> Still, we have substantive suggestions.
+>
+> More: https://t.co/fM8PjZ0riZ https://t.co/1TAK1VTRgm
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control> · <https://t.co/1TAK1VTRgm> · <https://t.co/fM8PjZ0riZ>
+
+**Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
