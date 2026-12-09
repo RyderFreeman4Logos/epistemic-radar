@@ -136746,7 +136746,7 @@
 **Hy4 Flash Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter**
 
 <!-- radar-text link_card.description -->
-> Drop-in Hy4 Flash Abliterated / Uncensored API for any OpenAI SDK — 1M context — $0.07 / $0.28 per 1M tokens, p50 3487ms via OrcaRouter. Zero markup. Zero…
+> Drop-in Hy4 Flash Abliterated / Uncensored API for any OpenAI SDK — 1M context — $0.07 / $0.28 per 1M tokens, p50 3509ms via OrcaRouter. Zero markup. Zero…
 
 **Links** · <https://t.co/6mAKUqB9v1> · <https://www.orcarouter.ai/models/orca/orcacyber-hy4-flash>
 
@@ -178007,6 +178007,17 @@
 
 **Links** · <https://t.co/cLsIauDsN1> · <https://x.com/KelseyTuoc/status/2130107248286548021>
 
+## [@alexaronson · 2026-12-08T12:36:11+00:00](<https://x.com/i/status/2130280278321234278>)
+
+<!-- radar-post {"author":{"handle":"alexaronson","id":"61854365","name":"Alex Aronson"},"kind":"repost","post_id":"2130280278321234278","post_url":"https://x.com/i/status/2130280278321234278","posted_at":"2026-12-08T12:36:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> This is why federal preemption of state AI frontier model regulation is a nonstarter. States are laboratories of democracy where (real) bipartisan consensus can emerge to serve as the vanguard for effective national policy.
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@DrClownPhD · 2026-12-08T12:49:03+00:00](<https://x.com/i/status/2130283516072017927>)
 
 <!-- radar-post {"author":{"handle":"DrClownPhD","id":"1667904233419440129","name":"Dr. Clown, PhD"},"kind":"repost","links":["https://t.co/GzS8BW5wlL"],"media":[{"duration":40.083,"format":"video/mp4","height":1440,"id":"2130283186949173249","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130283186949173249/img/trSUoRIMEV3aPoyb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130283186949173249/vid/avc1/1080x1440/cbb0stIKYxFSsaiU.mp4","width":1080}],"post_id":"2130283516072017927","post_url":"https://x.com/i/status/2130283516072017927","posted_at":"2026-12-08T12:49:03+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -179560,6 +179571,19 @@
 
 **Reposted by** @V_brigade_Eric · repost time unknown
 
+## [@gavinlweinberg · 2026-12-09T06:31:22+00:00](<https://x.com/i/status/2130550857871905141>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130550857871905141","post_url":"https://x.com/i/status/2130550857871905141","posted_at":"2026-12-09T06:31:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130437782791413998","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Banger tweet from Jason! The most important thing is that there's some meaningful pacing that happens soon.&#32;
+>
+> No option is perfect. We need multiple options to pace that are operationally and technically ready to go. Then, we need to combine that with state capacity and independent experts to find the right balance at any given time as the risk profile and AI research process change.
+
+**Quote** · <https://x.com/i/status/2130437782791413998>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@morallawwithin · 2026-12-09T07:44:17+00:00](<https://x.com/i/status/2130569205309432185>)
 
 <!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2130569205309432185","post_url":"https://x.com/i/status/2130569205309432185","posted_at":"2026-12-09T07:44:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130373413974000057","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -179632,6 +179656,19 @@
 **Reposted by** @shao__meng · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZGAyYfbUAA-AFS.png>
+
+## [@AC360 · 2026-12-09T12:57:08+00:00](<https://x.com/i/status/2130647935683620868>)
+
+<!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/dEegSKZf2O"],"media":[{"duration":96.533,"format":"video/mp4","height":720,"id":"2130647908701667328","thumbnail_url":"https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4","width":1280}],"post_id":"2130647935683620868","post_url":"https://x.com/i/status/2130647935683620868","posted_at":"2026-12-09T12:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Microsoft's president Brad Smith has issued an urgent plea for bipartisan legislation to rein in AI before control of the technology slips out of human hands. "We're... right at the danger red zone," says Tristan Harris, co-founder of the Center for Humane Technology. https://t.co/dEegSKZf2O
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/dEegSKZf2O>
+
+**Media** · <https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4> · <https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg>
 
 ## [@LeahLibresco · 2026-12-09T13:14:08+00:00](<https://x.com/i/status/2130652214506967411>)
 
@@ -179756,14 +179793,14 @@
 
 ## [@w01fe · 2026-12-09T16:26:17+00:00](<https://x.com/i/status/2130700571103617189>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2130700571103617189","post_url":"https://x.com/i/status/2130700571103617189","posted_at":"2026-12-09T16:26:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DarrielleFairTV","id":"1677424728124866562","name":"Darrielle Fair"},"kind":"original","media":[{"duration":70.987,"format":"video/mp4","height":1080,"id":"2130398845460959232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4","width":1920}],"post_id":"2130399371640619043","post_url":"https://x.com/i/status/2130399371640619043","posted_at":"2026-12-08T20:29:25+00:00"},"quotes":"https://x.com/i/status/2130399371640619043","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2130700571103617189","post_url":"https://x.com/i/status/2130700571103617189","posted_at":"2026-12-09T16:26:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DarrielleFairTV","id":"1677424728124866562","name":"Darrielle Fair"},"kind":"original","media":[{"duration":70.987,"format":"video/mp4","height":1080,"id":"2130398845460959232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4","width":1920}],"post_id":"2130399371640619043","post_url":"https://x.com/i/status/2130399371640619043","posted_at":"2026-12-08T20:29:25+00:00"},"quotes":"https://x.com/i/status/2130399371640619043","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > It is critically important that we don’t let the perfect be the enemy of the good and get this bill (and AB1) passed and into effect in a small number of months.  We don’t have time to wait for the normal legislative process (2028 or 2029?!) let alone to nitpick and wait around for a “better” solution.
 
 **Quote** · <https://x.com/i/status/2130399371640619043>
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 **Quoted post** · @DarrielleFairTV
 
@@ -179777,6 +179814,17 @@
 > Sen. Becker on the timeline their hoping to get it passed:
 
 **Media** · <https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg>
+
+## [@davidaxelrod · 2026-12-09T16:55:59+00:00](<https://x.com/i/status/2130708046968160423>)
+
+<!-- radar-post {"author":{"handle":"davidaxelrod","id":"244655353","name":"David Axelrod"},"kind":"repost","post_id":"2130708046968160423","post_url":"https://x.com/i/status/2130708046968160423","posted_at":"2026-12-09T16:55:59+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Even the brazen Tech Bros who just months ago scoffed at suggestions that unbridled, unregulated  AI development could soon threaten mankind are now alarmed by the path their Frankenstein monsters are taking.&#32;
+> Time is running out for  guardrails to prevent a catastrophe.
+> Will our leaders rise to this challenge in time?
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
