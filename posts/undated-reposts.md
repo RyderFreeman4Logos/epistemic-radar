@@ -86387,13 +86387,15 @@
 
 ## [@geoffreyirving · 2026-09-29T16:31:30+00:00](<https://x.com/i/status/2104972344741834963>)
 
-<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2104972344741834963","post_url":"https://x.com/i/status/2104972344741834963","posted_at":"2026-09-29T16:31:30+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2104972344741834963","post_url":"https://x.com/i/status/2104972344741834963","posted_at":"2026-09-29T16:31:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104972343118594490","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I was at an event with a frontier AI lab executive recently where they said (paraphrased)
 >
 > 1. In a few months, the AIs will be better than humans at all domains of science.
 > 2. But now is the wrong time to slow down, maybe in a couple months.
+
+**Reply to** · <https://x.com/i/status/2104972343118594490>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
@@ -178654,6 +178656,50 @@
 
 **Media** · <https://pbs.twimg.com/media/HZCLb2cbIAAYf1x.png>
 
+## [@Frenchie_ · 2026-12-08T18:15:06+00:00](<https://x.com/i/status/2130365569606328664>)
+
+<!-- radar-post {"author":{"handle":"Frenchie_","id":"746932803095400452","name":"Frenchie"},"kind":"repost","post_id":"2130365569606328664","post_url":"https://x.com/i/status/2130365569606328664","posted_at":"2026-12-08T18:15:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"iamfabian","id":"37878230","name":"Fabian Aboumoussa"},"kind":"quote","post_id":"2130345113482109121","post_url":"https://x.com/i/status/2130345113482109121","posted_at":"2026-12-08T16:53:49+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130309300950278380"},"quotes":"https://x.com/i/status/2130345113482109121","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Donc la un des meilleurs analyste action au monde poste ça gratuitement
+>
+> Ok
+
+**Quote** · <https://x.com/i/status/2130345113482109121>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Quoted post** · @iamfabian
+
+<!-- radar-text quote_post.text -->
+> I hold nothing against any of the FinX accounts or their style of reporting (still not a fan of all caps), but I personally believe that recycling what are largely marketing announcements without providing key industry context creates unnecessary FUD. Once one major account picks up the news, dozens of others recycle it and before you know it there is an avalanche of FUD contributing to single-stock selloffs based on largely unsubstantiated speculation.
+>
+> A few points worth contextualizing regarding today’s $MRVL announcement and its implications for $CRDO.
+>
+> Marvell has been working with Amphenol $APH and Molex on AECs since 2022, including on 1.6T AECs since 2024. The competitive dynamic is not new, but while Marvell is now offering complete cable solutions through its manufacturing partners, I would also offer context or question the economics and gross margins per cable compared to a vertically integrated player like Credo. Also let us not forget that they have QA issues (1.6T DSP recent example), but that's all fair and normal for a tech company making complex hardware imho.
+>
+> Marvell’s standard 1.6T AEC reach is 6 meters with the advertised 9 meters requiring its optional Active Link Extension technology. Credo has also improved the reach of its 1.6T AECs to 6 meters since my October tweet and are potentially working on a similar solution. Furthermore, Marvell’s cables are currently sampling with general availability expected in Q1 2027. Sampling, qualification and volume deployment are three very different things and they are still behind Credo for 1.6T as per my latest checks.
+>
+> As I mentioned back in October, everyone wants a piece of Credo’s AEC business, whether it’s Marvell, Astera Labs $ALAB or MaxLinear $MXL. Hyperscalers and neoclouds want to multisource and the rapidly growing AEC market provides enough incentive for more players to enter.
+>
+> Credo remains the dominant supplier of 800G AECs, and experts in the industry still expect them to lead the 1.6T volume ramp. Their vertically integrated business model  alongside their execution track record, established customer relationships and ~68% company-wide non-GAAP gross margin give them considerable competitive and pricing flexibility.
+>
+> More importantly, based on our latest channel checks, no hyperscaler has placed AEC orders with competing suppliers at volumes sufficient to displace Credo as their primary supplier.&#32;
+>
+> Hyperscalers wanting to multisource should not be confused with Credo losing its position as their main supplier.&#32;
+>
+> I fully expect competition to intensify and Credo to gradually concede some market share as hyperscalers diversify their supply chains. But in a rapidly growing market, you can lose market share and still grow your revenues substantially. Not every dollar of revenue generated by a competitor comes at Credo’s expense.
+>
+> We should also keep in mind that AECs are not the only technology competing for sub-10-meter interconnects. ALCs and, eventually, microLED-based interconnects (still tbd) could also address parts of that market.
+>
+> As for Edgewater’s recent hyperscaler channel checks, I still don’t think one quarter changes the broader AEC market outlook. Who knows, perhaps Credo’s management wanted to manage expectations for the coming quarters, especially given how quickly conflicting and unsubstantiated rumors of capex cuts have been circulating lately with little to no concrete information to back them&#32;
+>
+> Credo will be presenting at the Barclays Global Technology Conference tomorrow where I hope management will address some of these concerns and dispel some of the recent FUD.
+>
+> Everyone wants a piece of a rapidly growing market in which Credo has established a commanding lead. That should hardly come as a surprise to anyone following this industry closely.
+
+**Quote** · <https://x.com/i/status/2130309300950278380>
+
 ## [@uzpg_ · 2026-12-08T18:22:08+00:00](<https://x.com/i/status/2130367339862671635>)
 
 <!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","post_id":"2130367339862671635","post_url":"https://x.com/i/status/2130367339862671635","posted_at":"2026-12-08T18:22:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lenishor","id":"1089122709961887744","name":"leni"},"kind":"original","links":["https://t.co/R2zm8vMCn6"],"media":[{"height":2835,"id":"2127902425717813248","type":"photo","url":"https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png","width":1286}],"post_id":"2127902593649393871","post_url":"https://x.com/i/status/2127902593649393871","posted_at":"2026-12-01T23:08:07+00:00"},"quotes":"https://x.com/i/status/2127902593649393871","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -179303,6 +179349,23 @@
 **Links** · <https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control> · <https://t.co/1TAK1VTRgm> · <https://t.co/fM8PjZ0riZ>
 
 **Media** · <https://pbs.twimg.com/media/HZEOfnUb0AAI6Jl.png>
+
+## [@szuljq · 2026-12-09T03:52:57+00:00](<https://x.com/i/status/2130510987396776407>)
+
+<!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","links":["https://api.tu-zi.com/pricing/mcp","https://t.co/NMgVmAYzrT","https://t.co/mVqB1dejn5）"],"media":[{"duration":114,"format":"video/mp4","height":1080,"id":"2130510695834034176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4","width":1920}],"post_id":"2130510987396776407","post_url":"https://x.com/i/status/2130510987396776407","posted_at":"2026-12-09T03:52:57+00:00","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
+
+<!-- radar-text text -->
+> 🐰 兔子 MCP 上线啦！
+>
+> 连接 兔子MCP 后，即可在对话中查询余额、生成图片、复用 API 令牌、查阅接入文档与接入指南等。
+>
+> 接入方式：兔子 API 网站 → 模型广场 → MCP 接入指南 链接（https://t.co/mVqB1dejn5） @tuzi_ai https://t.co/NMgVmAYzrT
+
+**Reposted by** @tuzi_ai · repost time unknown
+
+**Links** · <https://api.tu-zi.com/pricing/mcp> · <https://t.co/NMgVmAYzrT> · <https://t.co/mVqB1dejn5）>
+
+**Media** · <https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg>
 
 ## [@jesseengel · 2026-12-09T04:51:33+00:00](<https://x.com/i/status/2130525738457833697>)
 
