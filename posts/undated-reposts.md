@@ -174823,7 +174823,7 @@
 
 ## [@w01fe · 2026-12-07T05:32:40+00:00](<https://x.com/i/status/2129811306547130516>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/0C9KZgQ8dJ","https://www.youtube.com/watch?v=oXqDllZfe5g"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/oXqDllZfe5g/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/oXqDllZfe5g","width":1280}],"post_id":"2129811306547130516","post_url":"https://x.com/i/status/2129811306547130516","posted_at":"2026-12-07T05:32:40+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/0C9KZgQ8dJ","https://www.youtube.com/watch?v=oXqDllZfe5g"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/oXqDllZfe5g/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/oXqDllZfe5g","width":1280}],"post_id":"2129811306547130516","post_url":"https://x.com/i/status/2129811306547130516","posted_at":"2026-12-07T05:32:40+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I was pretty shocked (in a good way) by the things Ben Horowitz said about RSI, pacing and why he's no longer a pure accelerationist in his conversation with Sam Altman today on the a16z podcast (https://t.co/0C9KZgQ8dJ):
@@ -174840,7 +174840,7 @@
 >
 > On Demis: "He was saying we kind of invented &#91;RSI] and then we backed off of it because there was so much good stuff you could get without going down that path."
 
-**Reposted by** @DKokotajlo, @_NathanCalvin, @robertwiblin, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @DKokotajlo, @_NathanCalvin, @robertwiblin, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/0C9KZgQ8dJ> · <https://www.youtube.com/watch?v=oXqDllZfe5g>
 
@@ -177575,6 +177575,19 @@
 
 **Links** · <http://SlowMist.AI> · <https://polygonscan.com/tx/0x815a363ba0bf95cbce1634dd5b7e611e26696d2b6ed5ba92d19e2bde8c79d116> · <https://t.co/Mz5jOnx997> · <https://t.co/mIKzstLKac>
 
+## [@AndrewCurran_ · 2026-12-08T07:45:51+00:00](<https://x.com/i/status/2130207214120169839>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":824,"id":"2130207211444170752","type":"photo","url":"https://pbs.twimg.com/media/HZAELCga8AA0tk0.jpg","width":1080}],"post_id":"2130207214120169839","post_url":"https://x.com/i/status/2130207214120169839","posted_at":"2026-12-08T07:45:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130083151565537504","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Some new details from the NYT: it was ECC. You don't need quantum. (I took a lot of heat for saying this at the time) Anthropic found it in October, and OpenAI discovered something very similar in November. At that point the NSA asked both of them to stop working on research of this nature. The Washington Sun reported back in September that the NSA surprised members of Congress by reporting in classified briefings that they had already spent billions of dollars on tokens this year using frontier models. This work is funded by classified portions of the federal national security budget, so the exact amount that has been spent is unknown. So, even if they asked the labs to stop working on this, it's a safe bet the NSA is continuing this work themselves using Mythos and Astra through Project Glasswing and Project Daybreak.
+
+**Quote** · <https://x.com/i/status/2130083151565537504>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZAELCga8AA0tk0.jpg>
+
 ## [@coldniko · 2026-12-08T08:29:38+00:00](<https://x.com/i/status/2130218230912544931>)
 
 <!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.29","https://t.co/SiidEqSdcb","https://t.co/WQfv6MHKqX"],"media":[{"height":3072,"id":"2130217027625259008","type":"photo","url":"https://pbs.twimg.com/media/HZANGaoXkAAC0tW.jpg","width":2304}],"post_id":"2130218230912544931","post_url":"https://x.com/i/status/2130218230912544931","posted_at":"2026-12-08T08:29:38+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -177626,14 +177639,14 @@
 
 ## [@ShakeelHashim · 2026-12-08T08:48:50+00:00](<https://x.com/i/status/2130223063543562432>)
 
-<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2130223063543562432","post_url":"https://x.com/i/status/2130223063543562432","posted_at":"2026-12-08T08:48:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130025439028772906","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2130223063543562432","post_url":"https://x.com/i/status/2130223063543562432","posted_at":"2026-12-08T08:48:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130025439028772906","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > "One elected official recently told me after speaking to AI researchers directly for the first time that the difference between talking to the researchers directly and the global affairs team was 'like night and day'."
 
 **Quote** · <https://x.com/i/status/2130025439028772906>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 ## [@lilpump · 2026-12-08T09:08:00+00:00](<https://x.com/i/status/2130227886078689765>)
 
@@ -177836,14 +177849,14 @@
 
 ## [@carlquintanilla · 2026-12-08T13:04:52+00:00](<https://x.com/i/status/2130287497020104853>)
 
-<!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/TugBLVL7ry","https://t.co/z6OrunPJuY"],"media":[{"height":961,"id":"2130287493459144704","type":"photo","url":"https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg","width":1091}],"post_id":"2130287497020104853","post_url":"https://x.com/i/status/2130287497020104853","posted_at":"2026-12-08T13:04:52+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/","https://t.co/TugBLVL7ry","https://t.co/z6OrunPJuY"],"media":[{"height":961,"id":"2130287493459144704","type":"photo","url":"https://pbs.twimg.com/media/HZBNMEUW8AADIs5.jpg","width":1091}],"post_id":"2130287497020104853","post_url":"https://x.com/i/status/2130287497020104853","posted_at":"2026-12-08T13:04:52+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > MICROSOFT PREZ: “.. AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese.” 👀&#32;
 >
 > https://t.co/TugBLVL7ry https://t.co/z6OrunPJuY
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 **Links** · <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/> · <https://t.co/TugBLVL7ry> · <https://t.co/z6OrunPJuY>
 
@@ -178257,7 +178270,7 @@
 
 ## [@summeryue0 · 2026-12-08T17:21:17+00:00](<https://x.com/i/status/2130352023522672642>)
 
-<!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"summeryue0","id":"2726658913","name":"Summer Yue"},"kind":"repost","post_id":"2130352023522672642","post_url":"https://x.com/i/status/2130352023522672642","posted_at":"2026-12-08T17:21:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Super glad to see CA taking this on, and thank you to Rebecca Bauer-Kahan and @SenJoshBecker for leading it.&#32;
@@ -178268,18 +178281,18 @@
 
 **Quote** · <https://x.com/i/status/2130017808431853857>
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @EthanJPerez · repost time unknown
 
 ## [@devanshpandey · 2026-12-08T17:25:15+00:00](<https://x.com/i/status/2130353023507714319>)
 
-<!-- radar-post {"author":{"handle":"devanshpandey","id":"1244770092556025857","name":"devansh"},"kind":"repost","post_id":"2130353023507714319","post_url":"https://x.com/i/status/2130353023507714319","posted_at":"2026-12-08T17:25:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130099425804792035","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"devanshpandey","id":"1244770092556025857","name":"devansh"},"kind":"repost","post_id":"2130353023507714319","post_url":"https://x.com/i/status/2130353023507714319","posted_at":"2026-12-08T17:25:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130099425804792035","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > as a "frontier developer" w.r.t AB1, these bills need to be passed (ideally with 180+ day delays before a new model can be used for AI R&amp;amp;D). for context, my friends inc. at OAI/Ant are buying canned food and water in case of imminent cyber-catastrophe. we must move with haste.
 
 **Quote** · <https://x.com/i/status/2130099425804792035>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 ## [@tristanharris · 2026-12-08T17:26:08+00:00](<https://x.com/i/status/2130353247126970865>)
 
@@ -178604,6 +178617,38 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@w01fe · 2026-12-08T23:02:03+00:00](<https://x.com/i/status/2130437782791413998>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2130437782791413998","post_url":"https://x.com/i/status/2130437782791413998","posted_at":"2026-12-08T23:02:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> It’s tantalizing to try to find the One True AI Pacing Proposal, and to spend a lot of time poking holes in everyone else’s proposals. But I think the truth is that all of the proposals have holes and negative externalities.
+>
+> And I think we might be systematically undervaluing some of the proposals by evaluating them in isolation.
+>
+> There are a bunch of fairly different threat models motivating AI pacing proposals, including:
+>
+>  • An AI discovers a vastly better learning algorithm and we get a huge discontinuous jump in capabilities
+>  • We just get really good at automating the things AI researchers do today, and progress speeds up to the point where humans can no longer keep up with what’s happening or understand why it’s safe
+>  • Even given plenty of time, we can’t actually establish that the risk of catastrophe from some particular action is sufficiently small
+>  • We build up a large algorithmic overhang and get an unsafe jump in capabilities if a pacing agreement falls apart
+>  • Other actors who aren’t subject to the same restrictions overtake us
+>  • …
+>
+> Suppose I come up with a proposal that does a pretty good job of addressing 4 out of 5 of these threat models, and you come up with a proposal that only really addresses one in a targeted way.
+>
+> Depending on what other proposals are on the table, yours might be much more valuable than mine!
+>
+> Even if my proposal can address all 5 threat models, it might be that most of its negative externalities come from setting the thresholds aggressively enough to address the 5th.
+>
+> In which case we might be much better off just doing both, with much more relaxed thresholds on mine.
+>
+> I suspect there’s quite a bit of this going on, and that what we ultimately want is a portfolio of pacing proposals (like a tax code).
+>
+> This might be a bit dissatisfying from an intellectual point of view, but I think it’s likely to lead to a much more robust system with fewer negative externalities than trying to pick a single pacing proposal and set the thresholds aggressively enough to actually address all the threat models.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@ben_j_todd · 2026-12-08T23:05:00+00:00](<https://x.com/i/status/2130438526068260896>)
 
 <!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","media":[{"height":764,"id":"2130433624977887233","type":"photo","url":"https://pbs.twimg.com/media/HZDSGCpa0AEKWeP.jpg","width":1316}],"post_id":"2130438526068260896","post_url":"https://x.com/i/status/2130438526068260896","posted_at":"2026-12-08T23:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -178675,6 +178720,23 @@
 > $WDC closed at $295.53, down 1.1% on the day.
 
 **Media** · <https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg>
+
+## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
+
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> SB 27—the Keeping Humans in Control of AI Act—would pace the frontier of AI development by limiting the amount of compute developers can use for recursive self-improvement.
+>
+> Our polling finds that this is broadly popular with California voters! https://t.co/AHVQ2qlSFU
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/AHVQ2qlSFU>
+
+**Media** · <https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg>
 
 ## [@chaotictransfem · 2026-12-09T01:35:28+00:00](<https://x.com/i/status/2130476391355609317>)
 
