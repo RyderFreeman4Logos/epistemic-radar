@@ -168582,7 +168582,7 @@
 
 ## [@StiberAdam · 2026-12-03T22:02:35+00:00](<https://x.com/i/status/2128610876420940192>)
 
-<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber"},"kind":"repost","link_card":{"title":"Deep Deceptiveness — LessWrong","url":"https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"},"links":["https://t.co/Uiv0dDNWzV","https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"],"post_id":"2128610876420940192","post_url":"https://x.com/i/status/2128610876420940192","posted_at":"2026-12-03T22:02:35+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","link_card":{"title":"Deep Deceptiveness — LessWrong","url":"https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"},"links":["https://t.co/Uiv0dDNWzV","https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"],"post_id":"2128610876420940192","post_url":"https://x.com/i/status/2128610876420940192","posted_at":"2026-12-03T22:02:35+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > As far as are the labs doing it intentionally. Will go with “it is a fact about the strategic landscape that if they muddy the waters a lot and derail people with things that are close enough to what matters to not seem like derails, they get to keep building it.”
