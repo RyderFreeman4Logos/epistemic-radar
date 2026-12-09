@@ -178835,6 +178835,60 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130479595095011328/vid/avc1/1920x1080/sNOSb512cuy3TD_6.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130479595095011328/img/m5Rx6TComLdiaFGO.jpg>
 
+## [@app_sail · 2026-12-09T02:06:31+00:00](<https://x.com/i/status/2130484202906993117>)
+
+<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","links":["http://x.com/app_sail/status/2004003838043533693","http://x.com/app_sail/status/2125506808529977431","https://t.co/E4OM1V5UaH","https://t.co/GwpV0Q8vAV","https://t.co/Nru58NRMQU","https://t.co/Odoer9tV8i","https://t.co/XxRj8HgA1y","https://t.co/bFrq7V4XP2","https://t.co/kE2molASG5","https://t.co/pkiONeSs6k","https://t.co/u6cxfOuKMW","https://t.co/vdaTI7Lysy","https://x.com/app_sail/status/2011642544468434981","https://x.com/app_sail/status/2037437653071835440","https://x.com/app_sail/status/2072494971643715658","https://x.com/app_sail/status/2108523630900748335","https://x.com/app_sail/status/2120823853882434025","https://x.com/app_sail/status/2124804490977218852","https://x.com/app_sail/status/2125501070650769452","https://x.com/app_sail/status/2129921458587709584"],"media":[{"height":992,"id":"2130476653747023872","type":"photo","url":"https://pbs.twimg.com/media/HZD5OpTasAArh2g.jpg","width":590}],"post_id":"2130484202906993117","post_url":"https://x.com/i/status/2130484202906993117","posted_at":"2026-12-09T02:06:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2124804490977218852","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 此文必火
+>
+> 近千万阅读量的围绕  Claude 防封、注册、订阅支付、VPS / 云主机、Grok bot、Tailscale、Orca 系列教程汇总整理，分享给想用 Claude 的中国人！建议转发收藏，肯定用得上
+>
+> 一、支付订阅
+>
+> 订阅 Claude / ChatGPT / Gemini 的 100 种支付方法（58.5 万阅读）
+> https://t.co/u6cxfOuKMW
+>
+> 招商万事达卡 秒绑 Apple Pay + 美区礼品卡（134.3 万阅读）
+> https://t.co/bFrq7V4XP2
+>
+> 苹果礼品卡最好的方式是在苹果官网购买，而不是支付宝
+> https://t.co/Odoer9tV8i
+>
+> 二、核心防封 &amp; 长期方案
+>
+> Claude Code 最新防封号完全指南（2026.7）（169.1 万阅读）
+> https://t.co/E4OM1V5UaH
+>
+> Grok Bot + Orca + Tailscale 打造 7×24 Claude Code 云主机（72.4 万阅读）
+> https://t.co/Nru58NRMQU
+>
+> Anthropic 新政后，中国人如何使用上 Claude Code？【VPS 版】（38 万阅读）
+> https://t.co/pkiONeSs6k
+>
+> 三、配套工具
+> 美国手机号 RedPocket 办理/激活/续费全流程（119.7 万阅读）
+> https://t.co/GwpV0Q8vAV
+>
+> 专门为 Claude Code 精选 VPS  https://t.co/kE2molASG5
+>
+> 美区 Apple ID 注册（最简单 苹果官网注册）46.8 万阅读 https://t.co/XxRj8HgA1y
+>
+> Mac mini for Claude 高端线路https://t.co/vdaTI7Lysy
+>
+> 欢迎想使用 Claude 的朋友一起进群交流 ！目前已经有很多群友用上 Claude 了。
+> 如果你的企业团队有相关需求，请私聊我
+>
+> 预告，我正在整理一套轻量 使用 Claude 的解决方案，敬请期待 ！
+
+**Quote** · <https://x.com/i/status/2124804490977218852>
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <http://x.com/app_sail/status/2004003838043533693> · <http://x.com/app_sail/status/2125506808529977431> · <https://t.co/E4OM1V5UaH> · <https://t.co/GwpV0Q8vAV> · <https://t.co/Nru58NRMQU> · <https://t.co/Odoer9tV8i> · <https://t.co/XxRj8HgA1y> · <https://t.co/bFrq7V4XP2> · <https://t.co/kE2molASG5> · <https://t.co/pkiONeSs6k> · <https://t.co/u6cxfOuKMW> · <https://t.co/vdaTI7Lysy> · <https://x.com/app_sail/status/2011642544468434981> · <https://x.com/app_sail/status/2037437653071835440> · <https://x.com/app_sail/status/2072494971643715658> · <https://x.com/app_sail/status/2108523630900748335> · <https://x.com/app_sail/status/2120823853882434025> · <https://x.com/app_sail/status/2124804490977218852> · <https://x.com/app_sail/status/2125501070650769452> · <https://x.com/app_sail/status/2129921458587709584>
+
+**Media** · <https://pbs.twimg.com/media/HZD5OpTasAArh2g.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
