@@ -166138,7 +166138,7 @@
 **Donate to Help LIANG jiecai's Family After the Brutal Brooklyn Subway, organized by Jiming Wu**
 
 <!-- radar-text link_card.description -->
-> Help Jacky ( liang, jie Cai) Fight for His Life — A Hardworking … Jiming Wu needs your support for Help LIANG jiecai's Family After the Brutal Brooklyn Subway
+> Justice for Jacky (Liang Jie Cai) — Honor His Life and Support H… Jiming Wu needs your support for Help LIANG jiecai's Family After the Brutal Brooklyn Subway
 
 **Links** · <https://t.co/ylTUPK0TKa> · <https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway/cl/d?utm_campaign=pd_ss_icons&amp;utm_content=amp30-treatment-3-social&amp;utm_medium=customer&amp;utm_source=copy_link&amp;lang=en_GB&amp;attribution_id=sl%3A3a71e8f1-9506-4889-a876-8e86ee9e37c7&amp;ts=1796240233>
 
@@ -176480,6 +176480,19 @@
 
 **Links** · <https://luma.com/k2ctgk4e> · <https://t.co/HVlxXTHZZE>
 
+## [@rottingsteiner · 2026-12-07T19:57:53+00:00](<https://x.com/i/status/2130029048109891890>)
+
+<!-- radar-post {"author":{"handle":"rottingsteiner","id":"2094825126470758400","name":"Mλrp;othesis ⚢☭"},"kind":"repost","links":["https://t.co/0rnvvkbliN"],"media":[{"height":489,"id":"2130029036751802368","type":"photo","url":"https://pbs.twimg.com/media/HY9iH6Db0AANTL_.jpg","width":736},{"height":911,"id":"2130029039486418944","type":"photo","url":"https://pbs.twimg.com/media/HY9iIEPawAAZcfj.jpg","width":736},{"height":920,"id":"2130029042644746240","type":"photo","url":"https://pbs.twimg.com/media/HY9iIQAbAAAu4H1.jpg","width":736},{"height":894,"id":"2130029045421314048","type":"photo","url":"https://pbs.twimg.com/media/HY9iIaWaEAANx2f.jpg","width":736}],"post_id":"2130029048109891890","post_url":"https://x.com/i/status/2130029048109891890","posted_at":"2026-12-07T19:57:53+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> sorry but the winter time commie block photos are genuinely so beautiful to me I do not care that so many people find them "ugly" or "depressing". the little lights in the apartments makes my heart feel warm. https://t.co/0rnvvkbliN
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/0rnvvkbliN>
+
+**Media** · <https://pbs.twimg.com/media/HY9iH6Db0AANTL_.jpg> · <https://pbs.twimg.com/media/HY9iIEPawAAZcfj.jpg> · <https://pbs.twimg.com/media/HY9iIQAbAAAu4H1.jpg> · <https://pbs.twimg.com/media/HY9iIaWaEAANx2f.jpg>
+
 ## [@wikiwayne · 2026-12-07T20:02:00+00:00](<https://x.com/i/status/2130030082303693216>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","links":["https://t.co/culA3hDcAK"],"media":[{"duration":42.016,"format":"video/mp4","height":720,"id":"2129914399708065792","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129914399708065792/img/BDPYgebonjNRVq2I.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129914399708065792/vid/avc1/1280x720/b4Vr21-sqi3toQbq.mp4","width":1280}],"post_id":"2130030082303693216","post_url":"https://x.com/i/status/2130030082303693216","posted_at":"2026-12-07T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -179449,6 +179462,22 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130460270510174208/vid/avc1/1280x720/Qz2kb8JQSGE3BntI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130460270510174208/img/yNN1PcypsL_yHkMQ.jpg>
 
+## [@StiberAdam · 2026-12-09T01:24:10+00:00](<https://x.com/i/status/2130473546891796782>)
+
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","post_id":"2130473546891796782","post_url":"https://x.com/i/status/2130473546891796782","posted_at":"2026-12-09T01:24:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheInsiderPaper","id":"1247223374717296647","name":"Insider Paper"},"kind":"original","post_id":"2130203406119936455","post_url":"https://x.com/i/status/2130203406119936455","posted_at":"2026-12-08T07:30:43+00:00"},"quotes":"https://x.com/i/status/2130203406119936455","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I was assured this would never happen
+
+**Quote** · <https://x.com/i/status/2130203406119936455>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Quoted post** · @TheInsiderPaper
+
+<!-- radar-text quote_post.text -->
+> JUST IN - China says it supports global AI regulation to ensure safety
+
 ## [@chaotictransfem · 2026-12-09T01:35:28+00:00](<https://x.com/i/status/2130476391355609317>)
 
 <!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2130476391355609317","post_url":"https://x.com/i/status/2130476391355609317","posted_at":"2026-12-09T01:35:28+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -179635,6 +179664,21 @@
 **Links** · <https://t.co/AudlxCMb2p>
 
 **Media** · <https://video.twimg.com/amplify_video/2130497017160073216/vid/avc1/1080x1920/wcfu-OsPw-UeA7-C.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130497017160073216/img/AYg15XqfUfh0FuXH.jpg>
+
+## [@calebwatney · 2026-12-09T04:05:28+00:00](<https://x.com/i/status/2130514141118906733>)
+
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","links":["https://t.co/zvjenpSRjn"],"media":[{"height":993,"id":"2130510569111179264","type":"photo","url":"https://pbs.twimg.com/media/HZEYEx4WUAAmFcA.jpg","width":1170},{"height":1626,"id":"2130510593689812993","type":"photo","url":"https://pbs.twimg.com/media/HZEYGNcWgAE6PaT.png","width":1920},{"height":1299,"id":"2130510624316612608","type":"photo","url":"https://pbs.twimg.com/media/HZEYH_iWYAAIOZV.jpg","width":1560},{"height":1272,"id":"2130510658965770240","type":"photo","url":"https://pbs.twimg.com/media/HZEYKAnWkAANxPR.jpg","width":1500}],"post_id":"2130514141118906733","post_url":"https://x.com/i/status/2130514141118906733","posted_at":"2026-12-09T04:05:28+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> The vibes are a-changing
+>
+> Things said in the last few weeks by the president of Microsoft, Meta's chief AI officer, a cofounder of a16z, and Elon https://t.co/zvjenpSRjn
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/zvjenpSRjn>
+
+**Media** · <https://pbs.twimg.com/media/HZEYEx4WUAAmFcA.jpg> · <https://pbs.twimg.com/media/HZEYGNcWgAE6PaT.png> · <https://pbs.twimg.com/media/HZEYH_iWYAAIOZV.jpg> · <https://pbs.twimg.com/media/HZEYKAnWkAANxPR.jpg>
 
 ## [@TruthFairy131 · 2026-12-09T04:48:02+00:00](<https://x.com/i/status/2130524851312243171>)
 
@@ -179843,12 +179887,12 @@
 
 ## [@AC360 · 2026-12-09T12:57:08+00:00](<https://x.com/i/status/2130647935683620868>)
 
-<!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/dEegSKZf2O"],"media":[{"duration":96.533,"format":"video/mp4","height":720,"id":"2130647908701667328","thumbnail_url":"https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4","width":1280}],"post_id":"2130647935683620868","post_url":"https://x.com/i/status/2130647935683620868","posted_at":"2026-12-09T12:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/dEegSKZf2O"],"media":[{"duration":96.533,"format":"video/mp4","height":720,"id":"2130647908701667328","thumbnail_url":"https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4","width":1280}],"post_id":"2130647935683620868","post_url":"https://x.com/i/status/2130647935683620868","posted_at":"2026-12-09T12:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Microsoft's president Brad Smith has issued an urgent plea for bipartisan legislation to rein in AI before control of the technology slips out of human hands. "We're... right at the danger red zone," says Tristan Harris, co-founder of the Center for Humane Technology. https://t.co/dEegSKZf2O
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/dEegSKZf2O>
 
@@ -180045,6 +180089,19 @@
 
 **Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/Idq6CLQXPm>
 
+## [@NatPurser · 2026-12-09T16:37:17+00:00](<https://x.com/i/status/2130703338513584366>)
+
+<!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2130703338513584366","post_url":"https://x.com/i/status/2130703338513584366","posted_at":"2026-12-09T16:37:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> listened to the whole podcast and man.
+>
+> we’ve got barack obama out here talking about the importance of embedded continuous AI oversight, and preventing full RSI … we are really going to do this thing.
+
+**Quote** · <https://x.com/i/status/2130317957096149020>
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@davidaxelrod · 2026-12-09T16:55:59+00:00](<https://x.com/i/status/2130708046968160423>)
 
 <!-- radar-post {"author":{"handle":"davidaxelrod","id":"244655353","name":"David Axelrod"},"kind":"repost","post_id":"2130708046968160423","post_url":"https://x.com/i/status/2130708046968160423","posted_at":"2026-12-09T16:55:59+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180055,6 +180112,21 @@
 > Will our leaders rise to this challenge in time?
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@tombibbys · 2026-12-09T17:07:07+00:00](<https://x.com/i/status/2130710848905580637>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","post_id":"2130710848905580637","post_url":"https://x.com/i/status/2130710848905580637","posted_at":"2026-12-09T17:07:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130321928883740871","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> We're all in this together.&#32;
+>
+> I don't want my family to die. Ben Horowitz doesn't want his family to die.
+>
+> None of us stand to benefit from the current trajectory of AI development.
+
+**Quote** · <https://x.com/i/status/2130321928883740871>
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@BlancheMinerva · 2026-12-09T17:12:40+00:00](<https://x.com/i/status/2130712243733983364>)
 
@@ -180071,7 +180143,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720574414663727>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?
@@ -180094,7 +180166,7 @@
 >
 > Before making this decision, I spent months thinking through the bigger picture. In the spirit of “writing is thinking”, I spell out my thoughts here: https://t.co/vKgKMKmZhW — summary below.
 
-**Reposted by** @eli_lifland, @matthewktromp · repost time unknown
+**Reposted by** @eli_lifland, @matthewktromp, @robbensinger, @EthanJPerez · repost time unknown
 
 **Make AI go well**
 
@@ -180105,7 +180177,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720576172175731>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130719978836131840","type":"photo","url":"https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg","width":2072}],"post_id":"2130720576172175731","post_url":"https://x.com/i/status/2130720576172175731","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130719978836131840","type":"photo","url":"https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg","width":2072}],"post_id":"2130720576172175731","post_url":"https://x.com/i/status/2130720576172175731","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > The situation is pretty tough:
@@ -180116,7 +180188,7 @@
 >
 > 3) Security at AI companies is absurdly insufficient today. If adversaries can just steal their code, a race with China is a bad reason to do further capabilities research or frontier training.
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @dwarkesh_sp · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg>
 
@@ -180137,7 +180209,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720580517380172>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I’d like to use the fact that I’m a startup guy to say this: claims that all this is regulatory capture for leading labs are blatantly false. Pacing/pausing would be a godsend for neolabs like mine as it lets us catch up, and in turn harms the leading labs’ dominance.
@@ -180161,7 +180233,7 @@
 >
 > Read about Longrun: https://t.co/ZTwa8C0ErK
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
 
 **Make AI go well**
 
@@ -180169,6 +180241,21 @@
 > It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
 
 **Links** · <http://ericsteinberger.org/ai-go-well> · <http://ericsteinberger.org/alignment-pivot> · <http://longrun.com> · <https://t.co/IISnbWR19D> · <https://t.co/ZTwa8C0ErK> · <https://t.co/vKgKMKmZhW>
+
+## [@ChanaMessinger · 2026-12-09T17:56:00+00:00](<https://x.com/i/status/2130723148588880314>)
+
+<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://t.co/jwGhj02xrS"],"media":[{"duration":1491.754,"format":"video/mp4","height":720,"id":"2130391067388440576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130391067388440576/img/kUD_tDmJJd6qGN7m.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130391067388440576/vid/avc1/1280x720/EVkVDQLksspAtYD0.mp4","width":1280}],"post_id":"2130723148588880314","post_url":"https://x.com/i/status/2130723148588880314","posted_at":"2026-12-09T17:56:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130036016081973559","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> If AI is like nuclear weapons, maybe we should learn from the lessons of the past https://t.co/jwGhj02xrS
+
+**Quote** · <https://x.com/i/status/2130036016081973559>
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/jwGhj02xrS>
+
+**Media** · <https://video.twimg.com/amplify_video/2130391067388440576/vid/avc1/1280x720/EVkVDQLksspAtYD0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130391067388440576/img/kUD_tDmJJd6qGN7m.jpg>
 
 ## [@SamMSilverman · 2026-12-09T18:04:06+00:00](<https://x.com/i/status/2130725190195728637>)
 
@@ -180191,6 +180278,21 @@
 **Links** · <https://t.co/s7vjD6N7uZ>
 
 **Media** · <https://video.twimg.com/ext_tw_video/2130709871288836096/pu/vid/avc1/720x1280/TXWEBgbClOVYQLnG.mp4> · <https://pbs.twimg.com/ext_tw_video_thumb/2130709871288836096/pu/img/UT0Jiv7kbcBlXOE2.jpg>
+
+## [@michaeljswalker · 2026-12-09T18:13:09+00:00](<https://x.com/i/status/2130727467069350119>)
+
+<!-- radar-post {"author":{"handle":"michaeljswalker","id":"2721106954","name":"Michael Walker"},"kind":"repost","media":[{"duration":68.47,"format":"video/mp4","height":1080,"id":"2130727048951816192","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130727048951816192/img/zwpXXPeYZ1vlRRA6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130727048951816192/vid/avc1/1920x1080/5P4YdsoRRcfwK9Ii.mp4","width":1920}],"post_id":"2130727467069350119","post_url":"https://x.com/i/status/2130727467069350119","posted_at":"2026-12-09T18:13:09+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> “The people in the companies I talk to sound scared. They look scared. It’s like talking to people in the situation room during the Cuban Missile Crisis”
+>
+> “This could happen in 2027. I think we are close to an end-game."
+>
+> Stuart Russell is not a blogger who's read too much science fiction, or a tech CEO with an interest in selling a product. He's a professor at Berkeley, who's worked on Artificial Intelligence for over 50 years and wrote the leading AI textbook.
+
+**Reposted by** @robbensinger, @GarrisonLovely · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130727048951816192/vid/avc1/1920x1080/5P4YdsoRRcfwK9Ii.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130727048951816192/img/zwpXXPeYZ1vlRRA6.jpg>
 
 ## [@ohabryka · 2026-12-09T18:18:17+00:00](<https://x.com/i/status/2130728758789406765>)
 
@@ -180292,6 +180394,21 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@gtOSnz · 2026-12-09T19:45:21+00:00](<https://x.com/i/status/2130750667111444581>)
+
+<!-- radar-post {"author":{"handle":"gtOSnz","id":"2059207479263948800","name":"Gareth Tipene"},"kind":"repost","media":[{"height":589,"id":"2130750660408967168","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg","width":1077},{"height":1350,"id":"2130750660400513024","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg","width":1080}],"post_id":"2130750667111444581","post_url":"https://x.com/i/status/2130750667111444581","posted_at":"2026-12-09T19:45:21+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> I’ve been using Infinitary to run my project crews for two full days so far and it’s been great.&#32;
+>
+> I talk to Zex (my ChatGPT Dot), and it hands work to First Mate.&#32;
+>
+> We built a relay that shows what Zex sent and First Mate’s matched replies in an Infinitary pane. I can follow the handoff without copying messages between apps.
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg> · <https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg>
+
 ## [@Kenntnis22 · 2026-12-09T19:54:44+00:00](<https://x.com/i/status/2130753029393752070>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/C98BK6bcFt"],"media":[{"height":2466,"id":"2130752649368600576","type":"photo","url":"https://pbs.twimg.com/media/HZH0PtHWgAA9Wny.jpg","width":1086},{"height":776,"id":"2130752682180640768","type":"photo","url":"https://pbs.twimg.com/media/HZH0RnWWgAABplh.png","width":652}],"post_id":"2130753029393752070","post_url":"https://x.com/i/status/2130753029393752070","posted_at":"2026-12-09T19:54:44+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -180328,6 +180445,23 @@
 **Quote** · <https://x.com/i/status/2130751789641220555>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@ArthurConmy · 2026-12-09T20:00:57+00:00](<https://x.com/i/status/2130754593768488964>)
+
+<!-- radar-post {"author":{"handle":"ArthurConmy","id":"1422331230620639233","name":"Arthur Conmy"},"kind":"repost","links":["https://t.co/tv5zAToQQx"],"media":[{"height":1351,"id":"2130746247355187200","type":"photo","url":"https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg","width":2048}],"post_id":"2130754593768488964","post_url":"https://x.com/i/status/2130754593768488964","posted_at":"2026-12-09T20:00:57+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> New Anthropic Alignment Science Blog post!
+>
+> Pretraining data can play a large role in misalignment
+>
+> E.g. "spontaneous misalignment" refers to where models produce misaligned outputs unrelated to anything in the prompt. Filtering pretraining data helps, but it's only a partial fix https://t.co/tv5zAToQQx
+
+**Reposted by** @mooncat_is, @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/tv5zAToQQx>
+
+**Media** · <https://pbs.twimg.com/media/HZHubDwaQAAyndU.jpg>
 
 ## [@ChrisPainterYup · 2026-12-09T20:01:23+00:00](<https://x.com/i/status/2130754705387389386>)
 
@@ -180395,6 +180529,21 @@
 **Links** · <https://t.co/0I3qh4gsB5> · <https://t.co/xXTxiajr02> · <https://www.wired.com/story/the-ai-slowdown-is-an-antitrust-mess/>
 
 **Media** · <https://pbs.twimg.com/media/HZH8oNzXwAA8qez.png>
+
+## [@odercnat · 2026-12-09T21:23:46+00:00](<https://x.com/i/status/2130775435038392533>)
+
+<!-- radar-post {"author":{"handle":"odercnat","id":"1393297643728744455","name":"felipe"},"kind":"repost","links":["https://t.co/xZ1EJPHzgb"],"media":[{"height":390,"id":"2130775431074676736","type":"photo","url":"https://pbs.twimg.com/media/HZII9xlWAAAmoV2.jpg","width":1170}],"post_id":"2130775435038392533","post_url":"https://x.com/i/status/2130775435038392533","posted_at":"2026-12-09T21:23:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130766059947036994","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/xZ1EJPHzgb
+
+**Quote** · <https://x.com/i/status/2130766059947036994>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/xZ1EJPHzgb>
+
+**Media** · <https://pbs.twimg.com/media/HZII9xlWAAAmoV2.jpg>
 
 ## [@DrNHJ · 2026-12-09T21:25:12+00:00](<https://x.com/i/status/2130775796080070717>)
 
@@ -180486,6 +180635,24 @@
 **Links** · <https://t.co/jTCl9w9uzv>
 
 **Media** · <https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg>
+
+## [@AnthropicAI · 2026-12-09T22:24:49+00:00](<https://x.com/i/status/2130790798488994004>)
+
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Pretraining Data Can Play a Large Role in Misalignment","url":"https://alignment.anthropic.com/2026/pretraining-misalignment/"},"links":["https://alignment.anthropic.com/2026/pretraining-misalignment/","https://t.co/HEF3DmeJiT"],"post_id":"2130790798488994004","post_url":"https://x.com/i/status/2130790798488994004","posted_at":"2026-12-09T22:24:49+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment.&#32;
+>
+> We recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Pretraining Data Can Play a Large Role in Misalignment**
+
+<!-- radar-text link_card.description -->
+> We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.
+
+**Links** · <https://alignment.anthropic.com/2026/pretraining-misalignment/> · <https://t.co/HEF3DmeJiT>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
