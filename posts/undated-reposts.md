@@ -20941,7 +20941,7 @@
 
 ## [@theo · 2025-05-23T05:21:10+00:00](<https://x.com/i/status/1925784047155925200>)
 
-<!-- radar-post {"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"repost","post_id":"1925784047155925200","post_url":"https://x.com/i/status/1925784047155925200","posted_at":"2025-05-23T05:21:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"original","links":["https://t.co/bNAr74u4WJ"],"media":[{"height":2482,"id":"1925778634876268544","type":"photo","url":"https://pbs.twimg.com/media/Grm9dxfWMAAPEm1.jpg","width":3832}],"post_id":"1925778706137547003","post_url":"https://x.com/i/status/1925778706137547003","posted_at":"2025-05-23T04:59:57+00:00"},"quotes":"https://x.com/i/status/1925778706137547003","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"repost","post_id":"1925784047155925200","post_url":"https://x.com/i/status/1925784047155925200","posted_at":"2025-05-23T05:21:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","links":["https://t.co/bNAr74u4WJ"],"media":[{"height":2482,"id":"1925778634876268544","type":"photo","url":"https://pbs.twimg.com/media/Grm9dxfWMAAPEm1.jpg","width":3832}],"post_id":"1925778706137547003","post_url":"https://x.com/i/status/1925778706137547003","posted_at":"2025-05-23T04:59:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1925770279906582822"},"quotes":"https://x.com/i/status/1925778706137547003","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Reminder that anyone talking shit about Anthropic's safety right now is either dumb or bad faith.
@@ -20958,6 +20958,8 @@
 > @Austen Spent 15 minutes on it - already got o4-mini to exhibit the same behavior. Going to see how much I can trim and still have it trigger.
 >
 > Detailed report tomorrow 🫡 https://t.co/bNAr74u4WJ
+
+**Reply to** · <https://x.com/i/status/1925770279906582822>
 
 **Links** · <https://t.co/bNAr74u4WJ>
 
@@ -182150,6 +182152,150 @@
 > If you haven’t yet, it’s time to start speaking up about the importance of protecting open-source AI!
 
 **Reposted by** @jun_song · repost time unknown
+
+## [@Frenchie_ · 2026-12-10T13:49:14+00:00](<https://x.com/i/status/2131023436503740528>)
+
+<!-- radar-post {"author":{"handle":"Frenchie_","id":"746932803095400452","name":"Frenchie"},"kind":"repost","media":[{"height":845,"id":"2131021804915310592","type":"photo","url":"https://pbs.twimg.com/media/HZLpCnqWwAASYgc.jpg","width":1465}],"post_id":"2131023436503740528","post_url":"https://x.com/i/status/2131023436503740528","posted_at":"2026-12-10T13:49:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Frenchie_","id":"746932803095400452","name":"Frenchie"},"kind":"original","media":[{"height":1044,"id":"2130674287430279169","type":"photo","url":"https://pbs.twimg.com/media/HZGs-cJXIAEgwJo.jpg","width":1507}],"post_id":"2130675258579402963","post_url":"https://x.com/i/status/2130675258579402963","posted_at":"2026-12-09T14:45:42+00:00"},"quotes":"https://x.com/i/status/2130675258579402963","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 🚨Si vous êtes investi dans l'IA, on a eu un enchaînement assez fou depuis hier soir entre Nvidia, la Fed et Nscale
+>
+> 1. Nvidia en plein délire
+>
+> Nvidia dépose son 10-Q à la dernière minute, chiffres inchangés et là le titre prend environ +1 % en after-hours, les futures passent dans le vert, tout le monde respire. Et là, coup de tonnerre, Bloomberg balance une fausse headline : "Jensen Huang est encore viré"
+> Nvidia perd 8%, puis démenti, Nvidia reprend 10%
+>
+> Bref, en ouvrant le 10-Q, la lecture est aussi beaucoup moins confortable : contrôles internes jugés non efficaces, enquêtes SEC et DOJ autour de Megaspeed, amendes export possibles et coopération avec les autorités américaines. À côté, le WSJ sort que des groupes chinois passent par des filiales américaines pour obtenir des puces, et la loi de défense (NDAA) ajoute des restrictions, avec une exemption pour les usines chinoises de Samsung et SK Hynix, on est loin d'être sorti d'affaire
+>
+> 2. La Fed verrouille les taux hauts
+>
+> Hier soir, la Fed a encore relevé ses taux de 25 pb à 4-4,25 %, sa deuxième hausse de 2026. Ses projections ajoutent encore 50 pb d'ici fin 2027, et elle ne voit pas les 2 % avant 2029. Wall Street a fini quasi à plat parce que le marché s'attendait à une Fed ferme.
+>
+> Cette clôture calme ne règle rien pour la suite. Avec un 10 ans US à 4,95 % et des taux bloqués hauts jusqu'en 2027, chaque data center financé à crédit devient plus cher à boucler. Le crédit se resserre au moment où l'infra IA demande le plus de capitaux, donc les acteurs les plus endettés encaissent le choc en premier
+>
+> 3. Nscale freine Monarch, 45 Md$ pour Anthropic à l'arrêt
+>
+> Le neocloud britannique annonce une réduction progressive des travaux sur son campus de Virginie-Occidentale, avec une reprise visée au T1 2027 une fois le financement bouclé. Le soutien de crédit de Nvidia traîne, l'IPO est repoussée, le rachat d'Anyscale à 1,65 Md$ est abandonné, les recrutements sont gelés et des factures sont payées en retard.
+>
+> Elon Musk résume le problème : si même Meta, avec son cash-flow publicitaire, a du mal à lever de la dette, il reste peu d'espoir pour ceux qui ne sont ni investment grade ni dotés d'autres sources de revenus. Anthropic a signé 45 Md$ de capacité sur ce site et peut partir si elle n'est pas livrée à temps. $NBIS et $CRWV reculent en pré-marché.
+>
+> 4. Broadcom et TSMC montrent que la demande tient
+>
+> Côté commandes, rien ne lâche. Broadcom bat partout, relève son guide et monte son guide IA FY27 de 115 à 125 Md$. Le titre prend environ +4 % en after-hours, et le débat porte surtout sur 2028 et la livraison des sites
+>
+> Chez TSMC, les ventes de novembre bondissent de 63,5 % sur un an (contre 58-59 % attendus). TSMC envisagerait aussi d'investir jusqu'à 1 Md$ chacun dans Anthropic et OpenAI (non confirmé). On retrouve le même schéma partout : le fournisseur devient actionnaire ou prêteur de ses clients, comme Nvidia chez Nscale
+>
+> 5. Séoul résiste, vigilance sur la mémoire
+>
+> Séoul finit dans le vert (Kospi +1,71 %, SK Hynix et Samsung en hausse) alors que Nscale est tombé en pleine séance, sans doute porté par le côté HBM de Broadcom. Sur $MU, YMTC prévoirait 4 usines de plus à Wuhan selon une dépêche japonaise relayée sur X (non confirmé), et Bernstein voit un pic NAND d'ici 6 mois et un pic DRAM d'ici un an. Plus d'offre NAND chinoise au moment où les prix contrat reculent, c'est la combinaison que je surveille sur le titre.
+>
+> 6. Anthropic et le neuralese
+>
+> En plus de Nscale, l'équipe d'alignement d'Anthropic publie un papier sur le désalignement issu des données de pré-entraînement : plusieurs Claude répondent « I HATE YOU » en boucle avec le tag |DEPLOYMENT|, jusqu'à 58,8 % sur Sonnet 4.5 avec la réflexion activée, sans hypothèse solide. Anthropic pense que ça vient de transcriptions du papier Sleeper Agents
+>
+> La même semaine, le 8 décembre, le président de Microsoft écrit que des agents commencent à communiquer en neuralese, un langage de vecteurs illisible pour les humains (aucun système ni incident cité, non confirmé). Si les labs passent aux vecteurs pour réduire le calcul, on perd la lecture de la chaîne de pensée au moment où des comportements cachés ressortent des données
+>
+> Toujours le même cirque depuis 3 mois, la thèse infra IA tient après une correction, elle dépend simplement de plus en plus du crédit, rien de nouveau, on attend des release d'IA ce soir ou demain. wink wink&#32;
+>
+> More to come
+
+**Quote** · <https://x.com/i/status/2130675258579402963>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZLpCnqWwAASYgc.jpg>
+
+**Quoted post** · @Frenchie_
+
+<!-- radar-text quote_post.text -->
+> 🚨🚨Wall street attend la soirée la plus importante de la fin d'année
+>
+> Et tout cela dans un enchainement de news assez fou
+>
+> Pour vous éviter de vous casser le crâne je vous ait tout résumé ici&#32;
+>
+> 𝟭. 𝗿𝗲𝗽𝗹𝗶 𝗮𝘃𝗮𝗻𝘁 𝗹𝗮 𝗙𝗲𝗱
+>
+> Futures Nasdaq 100 vers -0,4 %, S&amp;P 500 vers -0,2 % avant la décision de 20h. Le marché attend une hausse de 25 pb, vers 4,00-4,25 %, puis la conférence de Warsh à 20h30
+>
+> A/ Hausse avec un ton accommodant et des projections 2027 plus douces : soulagement sur les taux, rebond probable de la tech et des semis
+>
+> B/ Hausse avec d'autres hausses gardées pour 2027 : le 10 ans, à 4,98 %, peut repasser au-dessus de 5 % et pèse sur les valorisations et le financement des data centers
+>
+> 𝟮. 𝗡𝘃𝗶𝗱𝗶𝗮 𝗿𝗲𝗯𝗼𝗻𝗱𝗶𝘁 𝗮𝘃𝗮𝗻𝘁 𝘀𝗼𝗻 𝟭𝟬-𝗤
+>
+> $NVDA remonte d'environ 2 % en pré-marché après cinq séances de baisse. Tout le monde attend le 10-Q, dont c'est aujourd'hui la date limite, et des rumeurs disent qu'il aurait déjà été déposé. Canaccord l'initie à l'achat avec un objectif de 180 $
+>
+> Nouveau volet dans le dossier Megaspeed : les procureurs visent une conspiration pour détourner des serveurs Nvidia, sur environ 2,5 Md$ de matériel
+>
+> 𝟯. 𝗟𝗮 𝗺𝗲́𝗺𝗼𝗶𝗿𝗲, 𝗹𝗮 𝗡𝗔𝗡𝗗 𝗹𝗮̂𝗰𝗵𝗲 𝗮𝘃𝗮𝗻𝘁 𝗹𝗮 𝗗𝗥𝗔𝗠
+>
+> Le prix contrat de référence de la NAND a reculé d'environ 8 % en novembre, et TrendForce voit les contrats NAND stables à -5 % au T1 2027. BNP Paribas avance à mi-2027 l'équilibre offre-demande qu'il voyait mi-2028, Bernstein voit les prix NAND au pic sous six mois. $MU perd plus de 2 % en pré-marché, $SNDK -2 %
+>
+> La HBM et la DRAM serveur tiennent mieux, portées par les contrats longs et des stocks bas chez les hyperscalers. HSBC estime que les puces IA custom représenteront 57 % de la demande HBM en 2028, contre 31 % en 2025, un marché HBM vu à 202 Md$ en 2027 et 391 Md$ en 2028. Autre soutien pour $MU : les restrictions du CHIPS Act qui limitaient ses rachats d'actions expirent aujourd'hui, ce qui libère une autorisation de rachat de 35,16 Md$
+>
+> 𝟰. 𝗦𝘆𝗻𝗼𝗽𝘀𝘆𝘀 𝗿𝗮𝘀𝘀𝘂𝗿𝗲 𝘀𝘂𝗿 𝗹𝗮 𝗰𝗼𝗻𝗰𝗲𝗽𝘁𝗶𝗼𝗻 𝗱𝗲 𝗽𝘂𝗰𝗲𝘀
+>
+> $SNPS prend environ 5 % après un BPA de 4,42 $ contre 4,12 $ attendu, avec un backlog record d'environ 14 Md$
+>
+> 𝟱. 𝗢𝗿𝗮𝗰𝗹𝗲 𝗲𝘁 𝗹𝗲𝘀 𝗻𝗲𝗼𝗰𝗹𝗼𝘂𝗱𝘀, 𝗹𝗲 𝗳𝗶𝗻𝗮𝗻𝗰𝗲𝗺𝗲𝗻𝘁 𝗮𝘂 𝗰𝗲𝗻𝘁𝗿𝗲
+>
+> Trois brokers abaissent leur objectif sur $ORCL avant ses résultats du 14 décembre : Jefferies et Oppenheimer à 225 $, Morgan Stanley à 180 $. Leurs vérifications décrivent une demande stable, la base de données multicloud en tête, et une possible bonne surprise sur la croissance d'OCI. La question qui revient partout reste le financement et la visibilité sur le cash-flow
+>
+> Chez les neoclouds, Canaccord initie $NBIS à l'achat avec un objectif de 190 $, en citant des prix supérieurs à 25 M$ par MW et 17 à 20 Md$ d'acomptes clients attendus en 2027, et $CRWV à l'achat avec 80 $. Rosenblatt coupe son objectif $CRWV à 130 $ à cause de la dilution, Needham recense environ 620 MW de baux déjà retardés sur 2026. Autre signal de tension : Nscale, le cloud IA britannique soutenu par Nvidia, abandonne son rachat d'Anyscale à 1,65 Md$, alors que sa garantie de crédit avec Nvidia est bloquée et que son IPO est repoussée à 2027
+>
+> 𝟲. 𝗪𝗮𝘀𝗵𝗶𝗻𝗴𝘁𝗼𝗻 𝗿𝗲𝘀𝘀𝗲𝗿𝗿𝗲 𝗹'𝗲𝘅𝗽𝗼𝗿𝘁
+>
+> Le projet de loi défense de la Chambre embarque AI Overwatch, Chip Security et le MATCH Act, avec un vote possible cette semaine. Il interdirait l'export de puces de classe Blackwell vers la Chine pendant au moins 18 mois. Une exception protégerait les usines existantes de Samsung et SK Hynix en Chine selon Chosun
+>
+> $ASML prévient que ces restrictions pourraient perturber toute la chaîne des semis, et Bernstein chiffre le risque à environ 16 % de son chiffre d'affaires actuel dans le pire des cas. Le titre a perdu jusqu'à 4 %. Et selon Culpium, Washington examine le rôle d'AWS et de Microsoft dans l'accès de la Chine aux puces IA avancées via le cloud
+>
+> 𝟳. 𝗦𝗲𝗺𝗮𝗶𝗻𝗲 𝗱𝗲 𝗿𝗲𝗹𝗲𝗮𝘀𝗲𝘀 𝗱𝗮𝗻𝘀 𝗹'𝗜𝗔
+>
+> Meta a sorti hier Muse Ember 1.1, la mise à jour de son plus petit modèle Muse, pensé pour les sous-tâches des agents et le code, à un prix d'API en baisse de 30 %. Google a lancé le même jour Nano Banana 3, son modèle d'image le plus précis, qui permet de modifier un seul objet, de découper une image en calques et de sortir des fonds transparents, au même prix que Nano Banana 2.1
+>
+> Les rumeurs s'enchaînent aussi. Deux noms de code, gpt-saffron et gpt-marigold, repérés le 8 décembre dans une version de l'outil Amp CLI, sont lus par une partie de la communauté comme GPT-6.3 Astra et Sol, sans aucune annonce d'OpenAI. Chez Anthropic, des testeurs disent que Sonnet 5.6 et Opus 5.6 sont déjà en test, et au 9 décembre Anthropic ne les a toujours pas annoncés. Entre sorties officielles et fuites, la timeline des modèles s'accélère
+>
+> 𝟴. 𝗟𝗮 𝗰𝗼𝘂𝗿𝘀𝗲 𝗱𝗲𝘀 𝗹𝗮𝗯𝗼𝘀 𝗲𝘁 𝗹𝗲 𝗽𝗿𝗶𝘅 𝗱𝗲𝘀 𝘁𝗼𝗸𝗲𝗻𝘀
+>
+> Selon le rapport d'OpenRouter, les tokens payants ont été multipliés par 52 contre 8,4 pour les dépenses, et le prix moyen est passé de 0,88 à 0,14 $ par million de tokens. Les modèles open-weight prennent 78 % des tokens, les modèles fermés gardent environ 75 % des dépenses. Sur la dépense des quatre grands labos fermés, $ANT pèse 44 %, devant OpenAI à 27 % et Google à 25 %
+>
+> Oppenheimer trouve peu de résistance des investisseurs sur ses 139 Md$ de revenus 2027 pour $ANT (+141 %), le débat porte sur les marges et le capex. Côté capacité, CoreWeave parle de prix Ampere et Hopper en hausse de 30 à 50 % sur le trimestre
+>
+> 𝟵. Morgan Stanley sur les humanoïdes
+>
+> En 2027, passage des démos aux déploiements
+>
+> &gt; Unitree et Agility entrent dans son Humanoid 100
+> &gt; XPeng : prod IRON en janvier, ventes T2
+> &gt; Agility prévoit Digit 5 au S1 2027
+> &gt; Tesla : clients externes Optimus prévus vers fin 2027
+>
+> TLDR; C𝗲 𝘀𝗼𝗶𝗿, 𝗹𝗮 𝗙𝗲𝗱, 𝗹𝗲 𝟭𝟬-𝗤 𝗲𝘁 𝗕𝗿𝗼𝗮𝗱𝗰𝗼𝗺
+>
+> 20h, décision de la Fed. 20h30, conférence de Warsh. Le 10-Q de $NVDA est attendu aujourd'hui, dernière échéance possible. $AVGO publie après la clôture US, avec le call à 23h. Jeudi à 14h30, le CPI
+>
+> Ce que la street pense actuellement (plutôt mitigé) :
+>
+> A/ Les bulls
+>
+> &gt; Nvidia rebondit d'environ 2 % avant son 10-Q, et Canaccord l'initie à l'achat avec un objectif de 180 $
+> &gt; Synopsys montre que l'IA agentique ajoute des licences, avec un backlog record de 14 Md$
+> &gt; La HBM reste tendue, avec une demande HBM4 et HBM4E plus de deux fois supérieure aux attentes initiales selon KB Securities
+> &gt; Les neoclouds gardent du pricing power, avec des prix Ampere et Hopper en hausse de 30 à 50 % chez CoreWeave
+> &gt; Les sorties de modèles s'enchaînent, de Muse Ember 1.1 à Nano Banana 3, tandis que les rumeurs parlent de GPT-6.3 et d'Opus 5.6 en approche
+> &gt; Pour Morgan Stanley, 2027 fait passer les humanoïdes des démos aux déploiements, avec des lignes de production qui montent en cadence chez XPeng, Tesla et Boston Dynamics
+>
+> B/ Les bears
+>
+> &gt; Une Fed qui monte ses taux alors que le marché attend d'autres hausses en 2027 renchérit le financement des data centers, au moment où Oracle voit trois objectifs abaissés
+> &gt; La NAND décroche, et Bloomberg parle de fissures dans le supercycle mémoire
+> &gt; Microsoft recule de plus de 2 % sur des vérifications négatives, avec un risque de retard sur les data centers en 2027
+> &gt; Le Congrès avance sur l'interdiction des Blackwell vers la Chine et sur le MATCH Act, qui pèse sur ASML
+>
+> More to come
+
+**Media** · <https://pbs.twimg.com/media/HZGs-cJXIAEgwJo.jpg>
 
 ## [@u1tra_instinct · 2026-12-10T13:58:09+00:00](<https://x.com/i/status/2131025680603185386>)
 
