@@ -111,6 +111,10 @@ def read_pages(archive, keys, end, *, coverage=False):
     """
     with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
+        if coverage:
+            # Keep the original publisher budget for the WAL reader even on slow blob scans.
+            deadline = monotonic() + 240
+            db.set_progress_handler(lambda: monotonic() >= deadline, 10_000)
         db.execute("BEGIN")
         args = [TIMEZONE, START.isoformat(), end.isoformat(), json.dumps(keys)]
         pages = db.execute(sql, args).fetchall()
