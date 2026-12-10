@@ -181297,6 +181297,28 @@
 
 **Reposted by** @PalmerLuckey · repost time unknown
 
+## [@beffjezos · 2026-12-10T02:13:03+00:00](<https://x.com/i/status/2130848234495250857>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff (e/acc)"},"kind":"repost","post_id":"2130848234495250857","post_url":"https://x.com/i/status/2130848234495250857","posted_at":"2026-12-10T02:13:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edels0n","id":"1268295052993998851","name":"Ed Elson"},"kind":"original","links":["https://t.co/zFLGBOUcWS"],"media":[{"height":1058,"id":"2130700657468362752","type":"photo","url":"https://pbs.twimg.com/media/HZHE9YMX0AAl-9A.png","width":1310}],"post_id":"2130700699302514887","post_url":"https://x.com/i/status/2130700699302514887","posted_at":"2026-12-09T16:26:47+00:00"},"quotes":"https://x.com/i/status/2130700699302514887","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Why are all the anti-open source psyops intensifying?&#32;
+>
+> Here's why:
+
+**Quote** · <https://x.com/i/status/2130700699302514887>
+
+**Reposted by** @jun_song · repost time unknown
+
+**Quoted post** · @edels0n
+
+<!-- radar-text quote_post.text -->
+> Probably nothing https://t.co/zFLGBOUcWS
+
+**Links** · <https://t.co/zFLGBOUcWS>
+
+**Media** · <https://pbs.twimg.com/media/HZHE9YMX0AAl-9A.png>
+
 ## [@ChengLeifreedom · 2026-12-10T02:17:18+00:00](<https://x.com/i/status/2130849307893088640>)
 
 <!-- radar-post {"author":{"handle":"ChengLeifreedom","id":"1760586244978016256","name":"Lei Cheng"},"kind":"repost","post_id":"2130849307893088640","post_url":"https://x.com/i/status/2130849307893088640","posted_at":"2026-12-10T02:17:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"News24Aust","id":"16834659","name":"News24 Australia"},"kind":"original","link_card":{"title":"Chilling question remains after Sydney accountant who allegedly spied for China arrested in major...","url":"https://news24.com.au/opinion/how-deep-does-it-go-one-chilling-question-remains-after-sydney-accountant-accused-of-spying-for-china-in-historic-afp-bust/news-story/1556bc53a097dc8cfbaff235a03b6126"},"links":["https://news24.com.au/opinion/how-deep-does-it-go-one-chilling-question-remains-after-sydney-accountant-accused-of-spying-for-china-in-historic-afp-bust/news-story/1556bc53a097dc8cfbaff235a03b6126","https://t.co/WDDeFD0mbj"],"post_id":"2130727659877573070","post_url":"https://x.com/i/status/2130727659877573070","posted_at":"2026-12-09T18:13:55+00:00"},"quotes":"https://x.com/i/status/2130727659877573070","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -181602,6 +181624,17 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@vikhyatk · 2026-12-10T08:37:54+00:00](<https://x.com/i/status/2130945085688987823>)
+
+<!-- radar-post {"author":{"handle":"vikhyatk","id":"17406365","name":"vik"},"kind":"repost","post_id":"2130945085688987823","post_url":"https://x.com/i/status/2130945085688987823","posted_at":"2026-12-10T08:37:54+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> grandson: what were you doing when humanity was fighting against permanent enslavement by anthropic
+>
+> you: i was paying them $200/mo
+
+**Reposted by** @jun_song · repost time unknown
+
 ## [@Sumanth_077 · 2026-12-10T08:55:36+00:00](<https://x.com/i/status/2130949540257878080>)
 
 <!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","links":["https://github.com/Sumanth077/Hands-On-AI-Engineering","https://t.co/bceBGzigAB"],"post_id":"2130949540257878080","post_url":"https://x.com/i/status/2130949540257878080","posted_at":"2026-12-10T08:55:36+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -181795,6 +181828,15 @@
 **Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · <https://qwen.ai/blog?id=qwen-svg&amp;show-html=home> · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
 
 **Media** · <https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg>
+
+## [@ClementDelangue · 2026-12-10T11:05:13+00:00](<https://x.com/i/status/2130982160744251476>)
+
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2130982160744251476","post_url":"https://x.com/i/status/2130982160744251476","posted_at":"2026-12-10T11:05:13+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> If you haven’t yet, it’s time to start speaking up about the importance of protecting open-source AI!
+
+**Reposted by** @jun_song · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
