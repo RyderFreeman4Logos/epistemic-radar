@@ -7258,10 +7258,12 @@
 
 ## [@patrickmadrid · 2023-12-24T00:28:38+00:00](<https://x.com/i/status/1738718287314248084>)
 
-<!-- radar-post {"author":{"handle":"patrickmadrid","id":"17497628","name":"Patrick Madrid ✌🏼"},"kind":"repost","post_id":"1738718287314248084","post_url":"https://x.com/i/status/1738718287314248084","posted_at":"2023-12-24T00:28:38+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"patrickmadrid","id":"17497628","name":"Patrick Madrid ✌🏼"},"kind":"repost","post_id":"1738718287314248084","post_url":"https://x.com/i/status/1738718287314248084","posted_at":"2023-12-24T00:28:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1738708453584245125","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @FeserEdward @MarkRome17 I propose that philosophy is to theology what math is to engineering. I wouldn’t drive over a bridge designed by an engineer who never studied mathematics.
+
+**Reply to** · <https://x.com/i/status/1738708453584245125>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -7361,12 +7363,14 @@
 
 ## [@eigenrobot · 2024-01-04T17:15:20+00:00](<https://x.com/i/status/1742957900878754284>)
 
-<!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","post_id":"1742957900878754284","post_url":"https://x.com/i/status/1742957900878754284","posted_at":"2024-01-04T17:15:20+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","post_id":"1742957900878754284","post_url":"https://x.com/i/status/1742957900878754284","posted_at":"2024-01-04T17:15:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1742957575446868214","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > the fact is aligned AI will not be aligned with the autists
 >
 > aligned AI will be aligned with the psychopaths who run the world, and who (with an AI under their control) will finally have a perfect substitute for the autists they have tolerated for longer than they'd have cared to
+
+**Reply to** · <https://x.com/i/status/1742957575446868214>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -7383,12 +7387,14 @@
 
 ## [@Hieraaetus · 2024-01-11T10:08:56+00:00](<https://x.com/i/status/1745387308172378484>)
 
-<!-- radar-post {"author":{"handle":"Hieraaetus","id":"333325020","name":"Tristan S. Rapp"},"kind":"repost","links":["https://t.co/AGCpSSywvg"],"media":[{"height":562,"id":"1745387299192381440","type":"photo","url":"https://pbs.twimg.com/media/GDjcgEvXIAAbqxE.png","width":770}],"post_id":"1745387308172378484","post_url":"https://x.com/i/status/1745387308172378484","posted_at":"2024-01-11T10:08:56+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"Hieraaetus","id":"333325020","name":"Tristan S. Rapp"},"kind":"repost","links":["https://t.co/AGCpSSywvg"],"media":[{"height":562,"id":"1745387299192381440","type":"photo","url":"https://pbs.twimg.com/media/GDjcgEvXIAAbqxE.png","width":770}],"post_id":"1745387308172378484","post_url":"https://x.com/i/status/1745387308172378484","posted_at":"2024-01-11T10:08:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1745386765332918444","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Tolkien's morality is coherent - he believes in the existence of a polarity of objective good and evil, but also that basically every individual, in the event, will fall somewhere in between.
 >
 > GRRM also believes this, but is in denial about it. Consequently, he is incoherent. https://t.co/AGCpSSywvg
+
+**Reply to** · <https://x.com/i/status/1745386765332918444>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -7398,18 +7404,20 @@
 
 ## [@Hieraaetus · 2024-01-11T10:44:38+00:00](<https://x.com/i/status/1745396292761596146>)
 
-<!-- radar-post {"author":{"handle":"Hieraaetus","id":"333325020","name":"Tristan S. Rapp"},"kind":"repost","post_id":"1745396292761596146","post_url":"https://x.com/i/status/1745396292761596146","posted_at":"2024-01-11T10:44:38+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"Hieraaetus","id":"333325020","name":"Tristan S. Rapp"},"kind":"repost","post_id":"1745396292761596146","post_url":"https://x.com/i/status/1745396292761596146","posted_at":"2024-01-11T10:44:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1745395339048169499","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @tedmitew The irony of it all is that this cynicism, and the very appellation of "grimdark", underwrites the entire exercise.&#32;
 >
 > If your story is grimdark, then it is dark - implicitly in contrast to light. If your story is cynical, then its view is negative - again, in contrast to good.
 
+**Reply to** · <https://x.com/i/status/1745395339048169499>
+
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@tracewoodgrains · 2024-01-11T14:07:24+00:00](<https://x.com/i/status/1745447318374191529>)
 
-<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"1745447318374191529","post_url":"https://x.com/i/status/1745447318374191529","posted_at":"2024-01-11T14:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ww_dasilva","id":"1542289288599162880","name":"Wilterson Witzky da Silva 🀄🇫🇰"},"kind":"original","links":["https://t.co/OLv5HmmowR"],"media":[{"height":2048,"id":"1745182126201298944","type":"photo","url":"https://pbs.twimg.com/media/GDgh5byW4AA5w7y.jpg","width":438}],"post_id":"1745182128252256353","post_url":"https://x.com/i/status/1745182128252256353","posted_at":"2024-01-10T20:33:37+00:00"},"quotes":"https://x.com/i/status/1745182128252256353","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"1745447318374191529","post_url":"https://x.com/i/status/1745447318374191529","posted_at":"2024-01-11T14:07:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ww_dasilva","id":"1542289288599162880","name":"Wilterson Witzky da Silva 🀄🇫🇰"},"kind":"reply","links":["https://t.co/OLv5HmmowR"],"media":[{"height":2048,"id":"1745182126201298944","type":"photo","url":"https://pbs.twimg.com/media/GDgh5byW4AA5w7y.jpg","width":438}],"post_id":"1745182128252256353","post_url":"https://x.com/i/status/1745182128252256353","posted_at":"2024-01-10T20:33:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1745177103702565217"},"quotes":"https://x.com/i/status/1745182128252256353","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > you don’t hate mao zedong enough
@@ -7425,16 +7433,20 @@
 <!-- radar-text quote_post.text -->
 > @Calibaneur mao had a way with words https://t.co/OLv5HmmowR
 
+**Reply to** · <https://x.com/i/status/1745177103702565217>
+
 **Links** · <https://t.co/OLv5HmmowR>
 
 **Media** · <https://pbs.twimg.com/media/GDgh5byW4AA5w7y.jpg>
 
 ## [@tracewoodgrains · 2024-01-11T14:31:55+00:00](<https://x.com/i/status/1745453490124849246>)
 
-<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"1745453490124849246","post_url":"https://x.com/i/status/1745453490124849246","posted_at":"2024-01-11T14:31:55+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"1745453490124849246","post_url":"https://x.com/i/status/1745453490124849246","posted_at":"2024-01-11T14:31:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1745452476088873052","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > only slightly tangential to this: no matter what else he did, deng xiaoping was one of the great humanitarians in world history almost purely by virtue of not being mao
+
+**Reply to** · <https://x.com/i/status/1745452476088873052>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -61923,10 +61935,12 @@
 
 ## [@36ke8964 · 2026-07-21T04:06:48+00:00](<https://x.com/i/status/2079417787517485557>)
 
-<!-- radar-post {"author":{"handle":"36ke8964","id":"2068708491905396736","name":"李克强爱游泳"},"kind":"repost","post_id":"2079417787517485557","post_url":"https://x.com/i/status/2079417787517485557","posted_at":"2026-07-21T04:06:48+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"36ke8964","id":"2068708491905396736","name":"李克强爱游泳"},"kind":"repost","post_id":"2079417787517485557","post_url":"https://x.com/i/status/2079417787517485557","posted_at":"2026-07-21T04:06:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2079414456527048861","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @whyyoutouzhele 共产党向来警惕“争取权益”这种事情，不管是争取什么类型权益，只能从上往下“施舍”，禁止从下往上的争取
+
+**Reply to** · <https://x.com/i/status/2079414456527048861>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
