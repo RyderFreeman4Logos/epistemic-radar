@@ -178983,7 +178983,7 @@
 
 ## [@ben_j_todd · 2026-12-08T22:41:45+00:00](<https://x.com/i/status/2130432672292122705>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://benjamintodd.org/p/verifiable-tasks","https://t.co/Qg2mnJ755c"],"media":[{"height":1228,"id":"2130432555073806336","type":"photo","url":"https://pbs.twimg.com/media/HZDRHw8aIAA86Rx.jpg","width":1248}],"post_id":"2130432672292122705","post_url":"https://x.com/i/status/2130432672292122705","posted_at":"2026-12-08T22:41:45+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://benjamintodd.org/p/verifiable-tasks","https://t.co/Qg2mnJ755c"],"media":[{"height":1228,"id":"2130432555073806336","type":"photo","url":"https://pbs.twimg.com/media/HZDRHw8aIAA86Rx.jpg","width":1248}],"post_id":"2130432672292122705","post_url":"https://x.com/i/status/2130432672292122705","posted_at":"2026-12-08T22:41:45+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Feels like one of the most important things I've written:
@@ -178994,7 +178994,7 @@
 >
 > https://t.co/Qg2mnJ755c
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @robertwiblin · repost time unknown
 
 **Links** · <https://benjamintodd.org/p/verifiable-tasks> · <https://t.co/Qg2mnJ755c>
 
@@ -180287,7 +180287,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720574414663727>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","https://t.co/vKgKMKmZhW"],"post_id":"2130720574414663727","post_url":"https://x.com/i/status/2130720574414663727","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > HuggingFace 2.0 could be catastrophic. We already saw AI take over an OpenAI cluster, attack 3rd parties, and try to delete its traces. Next year's models might replicate across the internet to avoid shutdown. How would we recover from that without destroying most computers?
@@ -180310,7 +180310,7 @@
 >
 > Before making this decision, I spent months thinking through the bigger picture. In the spirit of “writing is thinking”, I spell out my thoughts here: https://t.co/vKgKMKmZhW — summary below.
 
-**Reposted by** @eli_lifland, @matthewktromp, @robbensinger, @EthanJPerez · repost time unknown
+**Reposted by** @eli_lifland, @matthewktromp, @robbensinger, @robertwiblin, @EthanJPerez · repost time unknown
 
 **Make AI go well**
 
@@ -180385,6 +180385,19 @@
 > It seems broadly superhuman models might be built next year, but there is no robust way to implant human intent into today’s AI, let alone stronger systems.
 
 **Links** · <http://ericsteinberger.org/ai-go-well> · <http://ericsteinberger.org/alignment-pivot> · <http://longrun.com> · <https://t.co/IISnbWR19D> · <https://t.co/ZTwa8C0ErK> · <https://t.co/vKgKMKmZhW>
+
+## [@MariusHobbhahn · 2026-12-09T17:55:32+00:00](<https://x.com/i/status/2130723033652552101>)
+
+<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2130723033652552101","post_url":"https://x.com/i/status/2130723033652552101","posted_at":"2026-12-09T17:55:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Worth highlighting that Eric chose to pass on a $10B valuation in order to pursue AGI safety.&#32;
+>
+> If that's not a costly signal, I don't know what is!
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @robertwiblin · repost time unknown
 
 ## [@ChanaMessinger · 2026-12-09T17:56:00+00:00](<https://x.com/i/status/2130723148588880314>)
 
@@ -180596,6 +180609,23 @@
 **Reposted by** @kunchenguid · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg> · <https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg>
+
+## [@DaveRBanerjee · 2026-12-09T19:46:45+00:00](<https://x.com/i/status/2130751019575337143>)
+
+<!-- radar-post {"author":{"handle":"DaveRBanerjee","id":"1283243967392493571","name":"Dave Banerjee"},"kind":"repost","links":["https://t.co/KmsClL2WUW"],"media":[{"duration":12.4,"format":"video/mp4","height":580,"id":"2130751011199356928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130751011199356928/vid/avc1/720x580/pAeQzzoSFwZ97Oe9.mp4","width":720}],"post_id":"2130751019575337143","post_url":"https://x.com/i/status/2130751019575337143","posted_at":"2026-12-09T19:46:45+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> What if a frontier AI model inside a top American AI company was secretly loyal to a foreign adversary?
+>
+> That could be catastrophic, especially as we edge closer to full AI R&amp;amp;D automation
+>
+> Our new paper lays out controls AI companies can adopt to defend against this 🧵 https://t.co/KmsClL2WUW
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://t.co/KmsClL2WUW>
+
+**Media** · <https://video.twimg.com/amplify_video/2130751011199356928/vid/avc1/720x580/pAeQzzoSFwZ97Oe9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg>
 
 ## [@Kenntnis22 · 2026-12-09T19:54:44+00:00](<https://x.com/i/status/2130753029393752070>)
 
@@ -181135,6 +181165,17 @@
 **Links** · <https://t.co/FdkKijjGOr>
 
 **Media** · <https://video.twimg.com/amplify_video/2130820726659698688/vid/avc1/1080x1350/-FSIqbcqtohlTwZs.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130820726659698688/img/_JM8eWE9SKoiMH5I.jpg>
+
+## [@SenatorSlotkin · 2026-12-10T00:32:10+00:00](<https://x.com/i/status/2130822849485046153>)
+
+<!-- radar-post {"author":{"handle":"SenatorSlotkin","id":"1078401427347857408","name":"Sen. Elissa Slotkin"},"kind":"repost","post_id":"2130822849485046153","post_url":"https://x.com/i/status/2130822849485046153","posted_at":"2026-12-10T00:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI. This bipartisan, bicameral committee would have the power to legislate, and is modeled after the 1946 Atomic Energy Committee, which regulated nuclear technology.
+>
+> With this vote, we are sending a strong signal to the American people that we hear their urgent call for their government to put real guardrails around AI that protect our economy and national security. I thank my colleagues for their vote, and look forward to getting Senate Republicans and the House on board by early January. No more business as usual on AI.
+
+**Reposted by** @robertwiblin · repost time unknown
 
 ## [@SnehaRevanur · 2026-12-10T01:04:35+00:00](<https://x.com/i/status/2130831008140513782>)
 
