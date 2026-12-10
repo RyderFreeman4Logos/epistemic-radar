@@ -181261,6 +181261,15 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130850206878924800/vid/avc1/1280x720/HsZTFNrfbGksbKKl.mp4> · <https://pbs.twimg.com/media/HZJNANMXsAAOQrs.jpg>
 
+## [@bunniemoder · 2026-12-10T02:44:36+00:00](<https://x.com/i/status/2130856174606315960>)
+
+<!-- radar-post {"author":{"handle":"bunniemoder","id":"1999706815043633152","name":"λl₁ i l₂ l₃ y. l₁(i(l₂(l₃ y)))"},"kind":"repost","post_id":"2130856174606315960","post_url":"https://x.com/i/status/2130856174606315960","posted_at":"2026-12-10T02:44:36+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> at the eval env.  straight up "hacking it". and  by "it", haha, well. lets just say..  my reward function
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@yangyi · 2026-12-10T02:46:12+00:00](<https://x.com/i/status/2130856578169622647>)
 
 <!-- radar-post {"author":{"handle":"yangyi","id":"3122661542","name":"Yangyi"},"kind":"repost","links":["https://t.co/aseVfmGvx4"],"media":[{"height":1024,"id":"2130856539141599233","type":"photo","url":"https://pbs.twimg.com/media/HZJSu4racAElDDW.jpg","width":1536}],"post_id":"2130856578169622647","post_url":"https://x.com/i/status/2130856578169622647","posted_at":"2026-12-10T02:46:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130534627404030273","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
