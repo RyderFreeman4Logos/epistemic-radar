@@ -182687,6 +182687,24 @@
 
 **Reposted by** @eli_lifland · repost time unknown
 
+## [@justinwangx · 2026-12-10T18:48:01+00:00](<https://x.com/i/status/2131098628286829044>)
+
+<!-- radar-post {"author":{"handle":"justinwangx","id":"1416097217052618752","name":"Justin"},"kind":"repost","links":["https://t.co/Hp7Aosai0B"],"media":[{"duration":18.633,"format":"video/mp4","height":1350,"id":"2131098328930938880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131098328930938880/img/14xD4ytzaxcHmn-4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131098328930938880/vid/avc1/1080x1350/4SE788jdL5hFYeWd.mp4","width":1080},{"height":2025,"id":"2131098328901591041","type":"photo","url":"https://pbs.twimg.com/media/HZMuo5uboAEtX1U.jpg","width":1620},{"height":2025,"id":"2131098328930934784","type":"photo","url":"https://pbs.twimg.com/media/HZMuo51bYAA3lE6.jpg","width":1620},{"height":2568,"id":"2131098329069305856","type":"photo","url":"https://pbs.twimg.com/media/HZMuo6WawAAKyvM.jpg","width":1440}],"post_id":"2131098628286829044","post_url":"https://x.com/i/status/2131098628286829044","posted_at":"2026-12-10T18:48:01+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> shipped a design refresh of the ai compass
+>
+> now it's easier to:
+> - explore every point of view
+> - see who you're closest to
+> - compare your beliefs with someone else's https://t.co/Hp7Aosai0B
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/Hp7Aosai0B>
+
+**Media** · <https://video.twimg.com/amplify_video/2131098328930938880/vid/avc1/1080x1350/4SE788jdL5hFYeWd.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131098328930938880/img/14xD4ytzaxcHmn-4.jpg> · <https://pbs.twimg.com/media/HZMuo5uboAEtX1U.jpg> · <https://pbs.twimg.com/media/HZMuo51bYAA3lE6.jpg> · <https://pbs.twimg.com/media/HZMuo6WawAAKyvM.jpg>
+
 ## [@GarrisonLovely · 2026-12-10T18:58:05+00:00](<https://x.com/i/status/2131101160660476197>)
 
 <!-- radar-post {"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"repost","post_id":"2131101160660476197","post_url":"https://x.com/i/status/2131101160660476197","posted_at":"2026-12-10T18:58:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131057297786871962","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
