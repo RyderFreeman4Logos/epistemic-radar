@@ -181447,6 +181447,21 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130820726659698688/vid/avc1/1080x1350/-FSIqbcqtohlTwZs.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130820726659698688/img/_JM8eWE9SKoiMH5I.jpg>
 
+## [@tsvibt · 2026-12-10T00:27:42+00:00](<https://x.com/i/status/2130821723721458004>)
+
+<!-- radar-post {"author":{"handle":"tsvibt","id":"1598843369911767040","name":"tsvibt"},"kind":"repost","links":["https://t.co/1MRm42buTo","https://x.com/tszzl/status/2130371124622196777"],"post_id":"2130821723721458004","post_url":"https://x.com/i/status/2130821723721458004","posted_at":"2026-12-10T00:27:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130371124622196777","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Can you present a plan to keep future extremely powerful AI systems safe, or a plan to solve that problem in time, that stands up to scrutiny? If not, would you acknowledge that no one (including you) has good reason to believe you?&#32;
+>
+> https://t.co/1MRm42buTo
+
+**Quote** · <https://x.com/i/status/2130371124622196777>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/1MRm42buTo> · <https://x.com/tszzl/status/2130371124622196777>
+
 ## [@SenatorSlotkin · 2026-12-10T00:32:10+00:00](<https://x.com/i/status/2130822849485046153>)
 
 <!-- radar-post {"author":{"handle":"SenatorSlotkin","id":"1078401427347857408","name":"Sen. Elissa Slotkin"},"kind":"repost","post_id":"2130822849485046153","post_url":"https://x.com/i/status/2130822849485046153","posted_at":"2026-12-10T00:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -182218,6 +182233,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg>
 
+## [@__alexlazar__ · 2026-12-10T10:25:39+00:00](<https://x.com/i/status/2130972203910894078>)
+
+<!-- radar-post {"author":{"handle":"__alexlazar__","id":"1958261505977200641","name":"Alex Lazar"},"kind":"repost","post_id":"2130972203910894078","post_url":"https://x.com/i/status/2130972203910894078","posted_at":"2026-12-10T10:25:39+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> I love @getinfinitary. I can even use it to schedule my invoices and expensing.
+>
+> And yes I know that I could have done this with the normal Claude desktop app before too. The problem is that I would often run out of quota, so it wouldn't work unless I signed out and into another account and then you have to figure out a way to transfer the scheduled tasks and so on and so forth.
+>
+> With Infinitary it just works, which is absolutely beautiful
+
+**Reposted by** @kunchenguid · repost time unknown
+
 ## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
 
 <!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -182622,6 +182650,31 @@
 **Quote** · <https://x.com/i/status/2131065762546888976>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@GarrisonLovely · 2026-12-10T18:58:05+00:00](<https://x.com/i/status/2131101160660476197>)
+
+<!-- radar-post {"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"repost","post_id":"2131101160660476197","post_url":"https://x.com/i/status/2131101160660476197","posted_at":"2026-12-10T18:58:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131057297786871962","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> In this interview, Daniela also says:
+>
+> "it is sort of a foundational tenet of liberal democracy: this idea that people should be able to express their views, and that the best forms of societies are ones in which people can respectfully argue, debate, and agree and disagree about lots of topics."
+>
+> But every journalist who covers Anthropic knows that the company strictly limits what their employees say publicly. For instance, Anthropic's head of public policy @SarahKHeck said "You can't do safety from second place." I know for a fact that there are Ants who have VERY strong feelings about that statement, but I have never seen those feelings voice publicly.&#32;
+>
+> I agree with Daniela that open expression is a foundation of democracy. But open expression* *within the confines of Anthropic's Slack* doesn't cut it. It allows employees to feel their voices are being heard, but to the public, Anthropic's perspective is being overwhelmingly represented by execs like Daniela, Dario, and Sarah. By not speaking publicly, even through anonymity-protecting ways (e.g. talking on background to journalists), Ants are implicitly letting these execs speak for them.
+>
+> The execs basically offer the employees a deal: we'll tell you lots of sensitive information and let you push back on us internally (we might even change our positions accordingly). If you leak, the deal is off.&#32;
+>
+> If you think the most important thing is convincing Anthropic executives to behave differently or adopt different policies, then this deal can make sense. But where does that leave policymakers and the public? In the dark about something that they have a right to understand.&#32;
+>
+> And for institutions as powerful as Anthropic, democracy needs non-public information about them from unofficial sources. I'm biased by my profession here, but it's also just literally true (see Dario's response to criticism following Politico publishing the Anthropic draft bill).&#32;
+>
+> And if you think the fate of humanity really will come down to what is secretly decided inside one company, you should be working to change that situation, rather than trying to maximize your influence within the select group of deciders.
+
+**Quote** · <https://x.com/i/status/2131057297786871962>
+
+**Reposted by** @matthewktromp · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
