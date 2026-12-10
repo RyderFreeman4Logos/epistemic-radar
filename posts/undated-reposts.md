@@ -96517,6 +96517,31 @@
 
 **Media** · <https://pbs.twimg.com/media/HUr9M3JbMAAYjjh.jpg>
 
+## [@afrazhaowang · 2026-10-15T17:20:09+00:00](<https://x.com/i/status/2110782794238681433>)
+
+<!-- radar-post {"author":{"handle":"afrazhaowang","id":"2455356583","name":"afra wang"},"kind":"repost","media":[{"height":1466,"id":"2110768063067148288","type":"photo","url":"https://pbs.twimg.com/media/HUr0XrpbUAAFnKF.jpg","width":1976},{"height":1090,"id":"2110769037294931968","type":"photo","url":"https://pbs.twimg.com/media/HUr1QY7bkAAdhdJ.png","width":1074},{"height":1008,"id":"2110773521140076547","type":"photo","url":"https://pbs.twimg.com/media/HUr5VYja0AMd2s2.png","width":1172},{"height":1106,"id":"2110774084267384832","type":"photo","url":"https://pbs.twimg.com/media/HUr52KXboAAuXQe.png","width":1132}],"post_id":"2110782794238681433","post_url":"https://x.com/i/status/2110782794238681433","posted_at":"2026-10-15T17:20:09+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+
+<!-- radar-text text -->
+> A new piece from me on @NYMag is out today. It is the second installment in a reporting trilogy I’m calling “AI and the Chinese society.”
+>
+> Earlier this year, I visited China’s largest get-rich-with-AI company, which sells AI courses for profits. It has more than 80,000 paying members. Its meeting rooms have names like “Apostle of the Method” and “Evangelist.” Their membership system resembles a pyramid scheme.
+>
+> I was greeted by Mr. Tree, an in-house influencer and AI educator whose social media bio promises to “search for 100 business answers in the age of AI”—an echo of Beijing’s “AI Plus” plan. The company felt like a prosperity-gospel church, and salvation meant adopting AI as fast as you can.
+>
+> In Liangzhu, China’s vibe-coding capital, which I wrote about, young people give one another AI lessons for free in their living rooms. I also met Xiaokai, a 25-year-old filmmaker who became a pro on AI video generation through free classes, built a business earning several million yuan in profit, and now walks red carpets in Shanghai and Beijing.
+>
+> To understand this AI education craze, I found peoples’ fear of being left behind, their religious faith in education, and millions of ordinary people trying to find a place for themselves in a AI future Beijing is summoning on behalf of everyone.
+>
+> -----
+>
+> Earlier this week, @KaiserKuo and I chatted about this trilogy on the great @SinicaPodcast in detail and some behind-the-scenes stories. You can listen to it now (links in the comments)!
+>
+> Also. Many thanks to my wonderful editor, Joy Shan; my fact-checker, Jessica Suriano; and some friends who read the draft and offered feedback.
+
+**Reposted by** @ZilanQian · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HUr0XrpbUAAFnKF.jpg> · <https://pbs.twimg.com/media/HUr1QY7bkAAdhdJ.png> · <https://pbs.twimg.com/media/HUr5VYja0AMd2s2.png> · <https://pbs.twimg.com/media/HUr52KXboAAuXQe.png>
+
 ## [@AnthropicAI · 2026-10-15T17:27:34+00:00](<https://x.com/i/status/2110784662071398807>)
 
 <!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Anthropic update on independent evaluators","url":"https://www.anthropic.com/news/an-update-on-independent-evaluators"},"links":["https://t.co/8CLQnMVg4X","https://www.anthropic.com/news/an-update-on-independent-evaluators"],"post_id":"2110784662071398807","post_url":"https://x.com/i/status/2110784662071398807","posted_at":"2026-10-15T17:27:34+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -105188,6 +105213,27 @@
 **Reposted by** @dwarkesh_sp · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2114760760073052160/vid/avc1/1080x1080/knE6B-obZ3Ws-iNi.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2114760760073052160/img/1OSwrWJztQL5umXN.jpg>
+
+## [@afrazhaowang · 2026-10-26T19:12:36+00:00](<https://x.com/i/status/2114797358714393072>)
+
+<!-- radar-post {"author":{"handle":"afrazhaowang","id":"2455356583","name":"afra wang"},"kind":"repost","media":[{"height":1080,"id":"2114791705975361536","type":"photo","url":"https://pbs.twimg.com/media/HVk_2hiakAAstDS.jpg","width":1080},{"height":956,"id":"2114796905209507840","type":"photo","url":"https://pbs.twimg.com/media/HVlElKMbsAA30u7.jpg","width":768}],"post_id":"2114797358714393072","post_url":"https://x.com/i/status/2114797358714393072","posted_at":"2026-10-26T19:12:36+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+
+<!-- radar-text text -->
+> My new piece on China’s “Industrial Slop Complex” is out on @bigthink!
+>
+> i argue that mass-producing AI content won’t necessarily translate into Chinese soft power, and it has more in common with ghost cities: local governments piling into the same promising industry because of risk-averseness and memetic tendency.&#32;
+>
+> the result is an exploitative, self-defeating business.
+>
+> everyone produces more, prices collapse, and the promise of cheap content becomes a race to lose money.&#32;
+>
+> by one estimate, 90% of companies making AI-generated content are now unprofitable.
+>
+> ps. big shoutout to my editor Kristin Houser and the big think team, for making those great visuals in the printed magazine.
+
+**Reposted by** @ZilanQian · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HVk_2hiakAAstDS.jpg> · <https://pbs.twimg.com/media/HVlElKMbsAA30u7.jpg>
 
 ## [@gabriel_weil · 2026-10-26T20:20:33+00:00](<https://x.com/i/status/2114814460292468962>)
 
@@ -180811,6 +180857,15 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@AmandaAskell · 2026-12-09T19:59:27+00:00](<https://x.com/i/status/2130754218630041755>)
+
+<!-- radar-post {"author":{"handle":"AmandaAskell","id":"756181721997987848","name":"Amanda Askell"},"kind":"repost","post_id":"2130754218630041755","post_url":"https://x.com/i/status/2130754218630041755","posted_at":"2026-12-09T19:59:27+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted.
+
+**Reposted by** @robertwiblin · repost time unknown
+
 ## [@SnehaRevanur · 2026-12-09T20:00:28+00:00](<https://x.com/i/status/2130754471190057107>)
 
 <!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","post_id":"2130754471190057107","post_url":"https://x.com/i/status/2130754471190057107","posted_at":"2026-12-09T20:00:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -181490,6 +181545,21 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130831112062873600/vid/avc1/1280x720/9Rmrold08mE2Nfv9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130831112062873600/img/lR5AJ7NmeqHcw7Z5.jpg>
 
+## [@scaling01 · 2026-12-10T02:09:48+00:00](<https://x.com/i/status/2130847420112068641>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/bZ5rtMm4zm"],"media":[{"height":239,"id":"2130847328202260481","type":"photo","url":"https://pbs.twimg.com/media/HZJKWvQWAAEmBFe.png","width":238}],"post_id":"2130847420112068641","post_url":"https://x.com/i/status/2130847420112068641","posted_at":"2026-12-10T02:09:48+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3-Astra is coming
+>
+> and we will also get a new persistent version https://t.co/bZ5rtMm4zm
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/bZ5rtMm4zm>
+
+**Media** · <https://pbs.twimg.com/media/HZJKWvQWAAEmBFe.png>
+
 ## [@jacobhirshman · 2026-12-10T02:13:02+00:00](<https://x.com/i/status/2130848232544653819>)
 
 <!-- radar-post {"author":{"handle":"jacobhirshman","id":"2008232903092965376","name":"Jacob Hirshman"},"kind":"repost","post_id":"2130848232544653819","post_url":"https://x.com/i/status/2130848232544653819","posted_at":"2026-12-10T02:13:02+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -182026,9 +182096,38 @@
 
 **Media** · <https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png>
 
+## [@Alibaba_Qwen · 2026-12-10T10:21:11+00:00](<https://x.com/i/status/2130971078004724007>)
+
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.
+>
+> Multimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as &lt;path&gt;, text as &lt;text&gt;, motion as transform.
+>
+> And yes, audio too. Sound becomes &lt;cosine&gt; coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.
+>
+> Readable, editable, executable. From "perceptual realism" to "semantic unity", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.
+>
+> 🙌 Explore the technical details:&#32;
+> - Homepage:&#32;
+> https://t.co/rUvmVNNO3s
+> - Paper:&#32;
+> https://t.co/Xr4O4usgp7
+> - Github:&#32;
+> https://t.co/3DJfezFPgI
+> - Blog:&#32;
+> https://t.co/8yBZvOQSJl
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · <https://qwen.ai/blog?id=qwen-svg&amp;show-html=home> · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
+
+**Media** · <https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg>
+
 ## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
 
-<!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > You can now open a plain .svg image file in Chrome, click it, and hear it talk out loud.
