@@ -22227,7 +22227,7 @@
 
 ## [@christinelu · 2025-07-24T11:54:12+00:00](<https://x.com/i/status/1948351003767509428>)
 
-<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🖤 Christine"},"kind":"repost","links":["https://t.co/zTGFj9tBTA"],"media":[{"duration":59.582,"format":"video/mp4","height":956,"id":"1948334028920418304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1948334028920418304/img/5oXBgVqRpg67IYT-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1948334028920418304/vid/avc1/536x956/DwTBq4smKgd-tWNl.mp4","width":536}],"post_id":"1948351003767509428","post_url":"https://x.com/i/status/1948351003767509428","posted_at":"2025-07-24T11:54:12+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🧋Christine"},"kind":"repost","links":["https://t.co/zTGFj9tBTA"],"media":[{"duration":59.582,"format":"video/mp4","height":956,"id":"1948334028920418304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1948334028920418304/img/5oXBgVqRpg67IYT-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1948334028920418304/vid/avc1/536x956/DwTBq4smKgd-tWNl.mp4","width":536}],"post_id":"1948351003767509428","post_url":"https://x.com/i/status/1948351003767509428","posted_at":"2025-07-24T11:54:12+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Another reminder of the extra stupid bullshit Taiwanese athletes have to deal with when competing overseas.&#32;
@@ -180934,6 +180934,23 @@
 **Links** · <https://t.co/deLLTjDvhX>
 
 **Media** · <https://video.twimg.com/amplify_video/2130876158816473089/vid/avc1/1280x720/IHfO24ROwwN3_GId.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130876158816473089/img/92rzxJP5upNAbm7W.jpg>
+
+## [@DONOTACCEPTai · 2026-12-10T05:02:40+00:00](<https://x.com/i/status/2130890920996602311>)
+
+<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://t.co/r7mdPJPFIu"],"media":[{"height":1516,"id":"2130889466437115904","type":"photo","url":"https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg","width":1516},{"height":1310,"id":"2130889567163310080","type":"photo","url":"https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg","width":1496},{"height":1512,"id":"2130890161085173760","type":"photo","url":"https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg","width":1516}],"post_id":"2130890920996602311","post_url":"https://x.com/i/status/2130890920996602311","posted_at":"2026-12-10T05:02:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128287033865208021","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> 30 days in, one of the most surprising things about this campaign is the huge number of "Why I Do Not Accept" statements coming in. About 1-in-4 signatories chose to write one so far.
+>
+> There are over 8000 of these: https://t.co/r7mdPJPFIu
+
+**Quote** · <https://x.com/i/status/2128287033865208021>
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/r7mdPJPFIu>
+
+**Media** · <https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg> · <https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg> · <https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
