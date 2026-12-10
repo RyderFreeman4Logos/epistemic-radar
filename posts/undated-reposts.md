@@ -116762,7 +116762,7 @@
 
 ## [@christinelu · 2026-11-06T18:10:47+00:00](<https://x.com/i/status/2118768072551195090>)
 
-<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🖤 Christine"},"kind":"repost","post_id":"2118768072551195090","post_url":"https://x.com/i/status/2118768072551195090","posted_at":"2026-11-06T18:10:47+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2115159386536710462","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🧋Christine"},"kind":"repost","post_id":"2118768072551195090","post_url":"https://x.com/i/status/2118768072551195090","posted_at":"2026-11-06T18:10:47+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2115159386536710462","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
 
 <!-- radar-text text -->
 > The arrogance of a foreign government who thinks it can dictate who elected officials in America can talk to.
