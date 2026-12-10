@@ -178293,6 +178293,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZBzGC5X0AE1SSd.jpg>
 
+## [@keke202106 · 2026-12-08T15:51:46+00:00](<https://x.com/i/status/2130329495962087708>)
+
+<!-- radar-post {"author":{"handle":"keke202106","id":"3005075238","name":"HaonanPro"},"kind":"repost","links":["https://t.co/Nd6ykzSuwi"],"media":[{"height":1152,"id":"2130329387916763136","type":"photo","url":"https://pbs.twimg.com/media/HZBzSpVaoAABPag.jpg","width":864},{"height":1152,"id":"2130329388034252800","type":"photo","url":"https://pbs.twimg.com/media/HZBzSpxbYAAN_4i.jpg","width":864},{"height":1152,"id":"2130329387912552448","type":"photo","url":"https://pbs.twimg.com/media/HZBzSpUaYAA26H9.jpg","width":864},{"height":1152,"id":"2130329387941941249","type":"photo","url":"https://pbs.twimg.com/media/HZBzSpba0AEJq9E.jpg","width":864},{"height":1152,"id":"2130329387929407488","type":"photo","url":"https://pbs.twimg.com/media/HZBzSpYbkAAxvbe.jpg","width":864},{"height":1152,"id":"2130329388105535488","type":"photo","url":"https://pbs.twimg.com/media/HZBzSqCbEAAvz9y.jpg","width":864},{"height":1152,"id":"2130329388105543680","type":"photo","url":"https://pbs.twimg.com/media/HZBzSqCbMAAmw_P.jpg","width":864},{"height":1152,"id":"2130329388109705216","type":"photo","url":"https://pbs.twimg.com/media/HZBzSqDasAAdk_k.jpg","width":864},{"height":1152,"id":"2130329388101353472","type":"photo","url":"https://pbs.twimg.com/media/HZBzSqBbQAAEzbE.jpg","width":864},{"height":1152,"id":"2130329388122251264","type":"photo","url":"https://pbs.twimg.com/media/HZBzSqGaIAApQ-t.jpg","width":864}],"post_id":"2130329495962087708","post_url":"https://x.com/i/status/2130329495962087708","posted_at":"2026-12-08T15:51:46+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 我眼中的中推网友，请勿对号入座 https://t.co/Nd6ykzSuwi
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/Nd6ykzSuwi>
+
+**Media** · <https://pbs.twimg.com/media/HZBzSpVaoAABPag.jpg> · <https://pbs.twimg.com/media/HZBzSpxbYAAN_4i.jpg> · <https://pbs.twimg.com/media/HZBzSpUaYAA26H9.jpg> · <https://pbs.twimg.com/media/HZBzSpba0AEJq9E.jpg> · <https://pbs.twimg.com/media/HZBzSpYbkAAxvbe.jpg> · <https://pbs.twimg.com/media/HZBzSqCbEAAvz9y.jpg> · <https://pbs.twimg.com/media/HZBzSqCbMAAmw_P.jpg> · <https://pbs.twimg.com/media/HZBzSqDasAAdk_k.jpg> · <https://pbs.twimg.com/media/HZBzSqBbQAAEzbE.jpg> · <https://pbs.twimg.com/media/HZBzSqGaIAApQ-t.jpg>
+
 ## [@elonmusk · 2026-12-08T16:01:43+00:00](<https://x.com/i/status/2130332001689292905>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2130332001689292905","post_url":"https://x.com/i/status/2130332001689292905","posted_at":"2026-12-08T16:01:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -179895,6 +179908,27 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@dingyi · 2026-12-09T13:28:21+00:00](<https://x.com/i/status/2130655792126730426>)
+
+<!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","post_id":"2130655792126730426","post_url":"https://x.com/i/status/2130655792126730426","posted_at":"2026-12-09T13:28:21+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 最新的 X 算法有几个关键点：
+>
+> - 软色情定向隔离：发色情擦边的会被标记，很多广告主也明确要求禁止擦边，每次评测模型都擦边会让甲方很反感。
+> - 打击“震惊体/求互动”文案：只会发卧槽、引导别人留言给你发链接这种是重点打击对象。
+> - 引入“互动难易度”校准：同一时间疯狂点赞、评论的也会降低权重。
+>
+> 得分里复制链接是最高的，mute 竟然比 block  更减分，其实很多账号，不想看就默默 mute 了。
+>
+> - 复制链接分享：+20
+> - 互关好友回复额外加分：+15
+> - Block：-31.2
+> - Not interested：-55.72
+> - Mute：-58.8
+
+**Reposted by** @wquguru · repost time unknown
+
 ## [@iurimatias · 2026-12-09T13:39:32+00:00](<https://x.com/i/status/2130658608534655302>)
 
 <!-- radar-post {"author":{"handle":"iurimatias","id":"26861418","name":"iuri matias"},"kind":"repost","links":["https://t.co/DEmZxbRqRy"],"media":[{"height":604,"id":"2130657790968434688","type":"photo","url":"https://pbs.twimg.com/media/HZGd-OCXkAAv6X-.png","width":667}],"post_id":"2130658608534655302","post_url":"https://x.com/i/status/2130658608534655302","posted_at":"2026-12-09T13:39:32+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -181302,6 +181336,15 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130850206878924800/vid/avc1/1280x720/HsZTFNrfbGksbKKl.mp4> · <https://pbs.twimg.com/media/HZJNANMXsAAOQrs.jpg>
 
+## [@hongkongdoll · 2026-12-10T02:42:24+00:00](<https://x.com/i/status/2130855620706214081>)
+
+<!-- radar-post {"author":{"handle":"hongkongdoll","id":"1390560341227020291","name":"HongKongDoll"},"kind":"repost","post_id":"2130855620706214081","post_url":"https://x.com/i/status/2130855620706214081","posted_at":"2026-12-10T02:42:24+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 今天看到一条暴论竟然能解释一切的不合理：玩偶姐姐所有账号从始至终一直是视频里的男的在运营，女的早已被男的送进局子里三年了，整个剧情类似消失的她，这你不炸了么？？💀
+
+**Reposted by** @wquguru · repost time unknown
+
 ## [@bunniemoder · 2026-12-10T02:44:36+00:00](<https://x.com/i/status/2130856174606315960>)
 
 <!-- radar-post {"author":{"handle":"bunniemoder","id":"1999706815043633152","name":"λl₁ i l₂ l₃ y. l₁(i(l₂(l₃ y)))"},"kind":"repost","post_id":"2130856174606315960","post_url":"https://x.com/i/status/2130856174606315960","posted_at":"2026-12-10T02:44:36+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -181571,6 +181614,143 @@
 **Reposted by** @shao__meng · repost time unknown
 
 **Links** · <https://github.com/Sumanth077/Hands-On-AI-Engineering> · <https://t.co/bceBGzigAB>
+
+## [@app_sail · 2026-12-10T09:01:11+00:00](<https://x.com/i/status/2130950945576292373>)
+
+<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","links":["https://aihubmix.com/cloud?aff=9ZXX","https://t.co/nNxy73APHW"],"media":[{"height":344,"id":"2130950373674487808","type":"photo","url":"https://pbs.twimg.com/media/HZKoExjakAA2M4e.jpg","width":344}],"post_id":"2130950945576292373","post_url":"https://x.com/i/status/2130950945576292373","posted_at":"2026-12-10T09:01:11+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 一个超大福利 + 中国用户使用 Claude 的最省心方案：海外云主机 + Claude 订阅 ！
+>
+> 我之前写过很多 VPS + Claude Code、Grok bot + Orca 的爆款教程，但说实话门槛太高、太 geek 了：买 VPS 服务器、配环境、Tailscale 组网、注册 Claude、订阅支付 ……
+>
+> 很多推友卡在了第一步。
+>
+> 我自己本来在做「云主机 + Claude」的产品，最近发现 AIHubMix Cloud 基本完美解决了这个问题：
+>
+> 1.  持续在线的 AWS 云主机：4 核 / 8GB / 独享静态 IP / 120GB 存储
+> 2.  登录自己的 Codex / Claude 订阅，官方赠送 Claude、GPT Token 额度
+> 3.  手机 App 直接接管云端，合上电脑，手机接着干活
+> 4.  云端 Agent 能控制你的本机，这是普通 VPS 做不到的
+>
+> 我和 AIHubMix 谈了一个合作，使用我的优惠链接：https://t.co/nNxy73APHW
+>
+> 1. 早鸟价 首月 $19.9
+> 2. 赠送 $240 Claude Token 额度
+>
+> 超大福利啊
+>
+> 更推荐「云主机 + Claude 订阅配套方案」，适合想快速搭建云端工作环境的朋友。感兴趣的话，欢迎进群了解详情。
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://aihubmix.com/cloud?aff=9ZXX> · <https://t.co/nNxy73APHW>
+
+**Media** · <https://pbs.twimg.com/media/HZKoExjakAA2M4e.jpg>
+
+## [@0xWhiteMage · 2026-12-10T09:04:31+00:00](<https://x.com/i/status/2130951785250742730>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":636,"id":"2130951607164813313","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4","width":824}],"post_id":"2130951785250742730","post_url":"https://x.com/i/status/2130951785250742730","posted_at":"2026-12-10T09:04:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"original","media":[{"alt_text":"The GB10 Cheat Sheet, part 1 of 2, for DGX Spark or any GB10 box. I, fix the stuck clock: install chrony, turn off rtcsync; stuck at 611 MHz, unplug AC 5 min; a warm reboot won't clear it. II, cap clocks: sudo nvidia-smi -lgc 0,2200 runs 12°C cooler with decode only 1% slower; resets on reboot, so use al-engr.com's gb10-clocklock boot unit; cap P-cores at 2808 to 3000 MHz. III, free up memory: boot to multi-user.target; shrink the display reservation to 0.5 GB to free up to 1.5 GB; disable bluetooth, cups and snapd, plus dgx-dashboard on DGX OS; drop caches and compact memory before a load to grow large free blocks from about 25 to 80 GiB. Full commands in the reply.","height":1200,"id":"2130573910882263040","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg","width":960},{"alt_text":"The GB10 Cheat Sheet, part 2 of 2. IV, load models faster: set read_ahead_kb to 8192 on your NVMe drive (check its name with lsblk) and model loads take about half the time on kernel 6.17; resets on reboot. V, don't hang, don't break: install earlyoom with EARLYOOM_ARGS=\"-m 5,3 -s 100,100\"; never apt purge \u002d\u002dauto-remove the desktop, it pulls 1,078 packages including Spark ones. VI, keep it healthy: update to NVIDIA's October 2026 firmware or your maker's latest, which fixes fans stopping on idle headless boxes; fans need airflow only, no fan hacks. Sources: @christopherowen, @agjs, @NullBurn, al-engr.com, Adithya Rajendran, NVIDIA docs and dev forum.","height":1200,"id":"2130573910844506112","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg","width":960}],"post_id":"2130578445302178285","post_url":"https://x.com/i/status/2130578445302178285","posted_at":"2026-12-09T08:21:00+00:00"},"quotes":"https://x.com/i/status/2130578445302178285","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> 𝗢𝗻𝗲 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗮𝗽𝗽𝗹𝗶𝗲𝘀 𝘁𝗵𝗲 𝘄𝗵𝗼𝗹𝗲 𝗚𝗕𝟭𝟬 𝗰𝗵𝗲𝗮𝘁 𝘀𝗵𝗲𝗲𝘁.
+>
+> Nobody wants to paste 14 commands by hand, one by one. So I turned the whole sheet into one tool for any DGX Spark or other GB10 box, with an undo for every setup tweak. Here's what it does ⤵️
+>
+> &gt; Tune any Spark or GB10 remotely over SSH from your laptop, just type its IP
+> &gt; Set your own values instead of fixed presets (GPU 1800 to 3003 MHz, P-cores 2808 to 3900)
+> &gt; Skip anything you don't want, or keep your desktop and DGX Dashboard
+> &gt; Choose how many idle services to turn off: basic, standard or extended
+> &gt; Clean memory once before a big model load
+>
+> 𝗕𝘂𝗶𝗹𝘁 𝘁𝗼 𝗯𝗲 𝗰𝗮𝗿𝗲𝗳𝘂𝗹:
+> &gt; A dry run shows the full plan before anything changes
+> &gt; Every value is checked against safe limits first
+> &gt; Your original values are saved, so any setup tweak can be reset
+> &gt; Firmware only runs when you ask, and it's one-way
+> &gt; Nothing gets purged, ever
+>
+> 𝗪𝗵𝗮𝘁 𝗶𝘁 𝘁𝘂𝗻𝗲𝘀:
+> &gt; The stuck clock fix (chrony, no rtcsync)
+> &gt; GPU cap at 2200 MHz, P-cores at 3000
+> &gt; Headless boot and idle services off
+> &gt; 8192 KB read-ahead for faster model loads
+> &gt; earlyoom so memory pressure doesn't hang the box
+>
+> Don't trust my script? Good. Give the repo to your coding agent with the audit prompt in the README first.
+>
+> Which tweak should I add next? 🤔
+
+**Quote** · <https://x.com/i/status/2130578445302178285>
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media** · <https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg>
+
+**Quoted post** · @0xWhiteMage
+
+<!-- radar-text quote_post.text -->
+> 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸 𝗮𝗻𝗱 𝗚𝗕𝟭𝟬 𝗼𝘄𝗻𝗲𝗿𝘀:
+> your Ultimate CHEAT SHEET with every system tweak to optimise your DGX Spark or GB10 👇
+>
+> (save this before your next update)
+
+**Media** · <https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg> · <https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg>
+
+## [@SmokeAwayyy · 2026-12-10T09:14:06+00:00](<https://x.com/i/status/2130954197541794174>)
+
+<!-- radar-post {"author":{"handle":"SmokeAwayyy","id":"1499522644483325952","name":"Smoke-away"},"kind":"repost","links":["https://t.co/qpA6eJSOiq"],"media":[{"duration":119.317,"format":"video/mp4","height":1080,"id":"2130946180158783488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130946180158783488/img/qrdRvfcsGO6GMEFg.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130946180158783488/vid/avc1/1920x1080/0OQIso1x3f37h3nV.mp4","width":1920}],"post_id":"2130954197541794174","post_url":"https://x.com/i/status/2130954197541794174","posted_at":"2026-12-10T09:14:06+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> The low latency backflips are wild. https://t.co/qpA6eJSOiq
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/qpA6eJSOiq>
+
+**Media** · <https://video.twimg.com/amplify_video/2130946180158783488/vid/avc1/1920x1080/0OQIso1x3f37h3nV.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130946180158783488/img/qrdRvfcsGO6GMEFg.jpg>
+
+## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
+
+<!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"original","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00"},"quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> You can now open a plain .svg image file in Chrome, click it, and hear it talk out loud.
+>
+> No MP4. No MP3. Just 107 lines of text inside an image file generating a real voice, animation, and subtitles all at once.
+>
+> Think about how crazy that is compared to normal AI video models. Instead of rolling the dice on a black box every time you want one small change, the picture, motion, and sound are all just text you can edit by hand.
+>
+> No model weights yet, just the paper and downloadable .svg files in their repo so you can hear it yourself.
+
+**Quote** · <https://x.com/i/status/2130971078004724007>
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Quoted post** · @Alibaba_Qwen
+
+<!-- radar-text quote_post.text -->
+> 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.
+>
+> Multimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as &lt;path&gt;, text as &lt;text&gt;, motion as transform.
+>
+> And yes, audio too. Sound becomes &lt;cosine&gt; coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.
+>
+> Readable, editable, executable. From "perceptual realism" to "semantic unity", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.
+>
+> 🙌 Explore the technical details:&#32;
+> - Homepage:&#32;
+> https://t.co/rUvmVNNO3s
+> - Paper:&#32;
+> https://t.co/Xr4O4usgp7
+> - Github:&#32;
+> https://t.co/3DJfezFPgI
+> - Blog:&#32;
+> https://t.co/8yBZvOQSJl
+
+**Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · <https://qwen.ai/blog?id=qwen-svg&amp;show-html=home> · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
+
+**Media** · <https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
