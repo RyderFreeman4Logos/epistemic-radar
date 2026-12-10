@@ -180617,14 +180617,14 @@
 
 ## [@ourfuturesfirst · 2026-12-09T20:02:00+00:00](<https://x.com/i/status/2130754857678090520>)
 
-<!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 100+ universities are calling for safer AI. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 100+ universities are calling for safer AI. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Today, we released our student-written open letter. Over 650 students from ~100 universities helped decide the final text (see the thread below).
 >
 > Add your name to https://t.co/VCtEWVNN4L. to join us in asking the government to put our futures first.
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @KatjaGrace · repost time unknown
 
 **Students at 100+ universities are calling for safer AI. Add your name.**
 
@@ -180794,6 +180794,27 @@
 > 🔹 Share Repurchases: authorized up to $20B
 
 **Media** · <https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg>
+
+## [@ElliotC1 · 2026-12-09T21:29:45+00:00](<https://x.com/i/status/2130776943369027768>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":3000,"id":"2130776918580686848","type":"photo","url":"https://pbs.twimg.com/media/HZIKUW-acAArlht.jpg","width":4000},{"height":2471,"id":"2130776931394297856","type":"photo","url":"https://pbs.twimg.com/media/HZIKVGtaoAAkSeU.jpg","width":3143}],"post_id":"2130776943369027768","post_url":"https://x.com/i/status/2130776943369027768","posted_at":"2026-12-09T21:29:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130410390991622207","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 17 hunger striking at Anthropic until they explain AI risk to their 250,000,000 monthly users.
+>
+> I'm starting to get lightheaded and dizzy when walking for more than a few minutes. I have some other symptoms of low-grade ketoacidosis (nausea, heavy breathing) so I'm getting a blood panel asap. It's unfortunately hard to tell ketoacidosis apart from sodium deficiency without a blood panel, but I suspect it's a sodium issue, so I'm bumping my salt intake.
+>
+> EKG looks good; the doctor assured me that the conductance findings aren't worrying for someone my age, but I'll be getting another EKG on Friday just in case.
+>
+> I'll also try to get a body composition scan and cardiac ultrasound this week.
+>
+> I look forward to @DarioAmodei and the rest of the Anthropic board coming to their senses, as we can't reasonably expect the public to push for an international AI pause without everyday citizens understanding catastrophic risks.
+
+**Quote** · <https://x.com/i/status/2130410390991622207>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZIKUW-acAArlht.jpg> · <https://pbs.twimg.com/media/HZIKVGtaoAAkSeU.jpg>
 
 ## [@_NathanCalvin · 2026-12-09T21:40:34+00:00](<https://x.com/i/status/2130779665962815878>)
 
@@ -180983,6 +181004,18 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@aaronscher · 2026-12-10T01:19:27+00:00](<https://x.com/i/status/2130834748993900551>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2130834748993900551","post_url":"https://x.com/i/status/2130834748993900551","posted_at":"2026-12-10T01:19:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Extremely based. The AI arms race is actually a suicide race where the only winner is the AI itself.&#32;
+> If you find yourself in such a scenario, the right thing to do is disarm, and you will gain my respect if you do so. Props to Eric and the team.
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@ChanaMessinger · 2026-12-10T01:31:11+00:00](<https://x.com/i/status/2130837699435336189>)
 
 <!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form","https://t.co/7nVgFZ8dL0"],"post_id":"2130837699435336189","post_url":"https://x.com/i/status/2130837699435336189","posted_at":"2026-12-10T01:31:11+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
@@ -180993,6 +181026,19 @@
 **Reposted by** @So8res · repost time unknown
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
+
+## [@AC360 · 2026-12-10T02:21:01+00:00](<https://x.com/i/status/2130850242287329711>)
+
+<!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/fyz1Jt9N30"],"media":[{"duration":194.154,"format":"video/mp4","height":720,"id":"2130850206878924800","thumbnail_url":"https://pbs.twimg.com/media/HZJNANMXsAAOQrs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130850206878924800/vid/avc1/1280x720/HsZTFNrfbGksbKKl.mp4","width":1280}],"post_id":"2130850242287329711","post_url":"https://x.com/i/status/2130850242287329711","posted_at":"2026-12-10T02:21:01+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> New York Times Foreign Affairs Columnist Tom Friedman warns that the "AI emergency is here." He says, "the only way China and America are going to come together on this is when they wake up and realize that they have a common enemy, and it's not each other." https://t.co/fyz1Jt9N30
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/fyz1Jt9N30>
+
+**Media** · <https://video.twimg.com/amplify_video/2130850206878924800/vid/avc1/1280x720/HsZTFNrfbGksbKKl.mp4> · <https://pbs.twimg.com/media/HZJNANMXsAAOQrs.jpg>
 
 ## [@yangyi · 2026-12-10T02:46:12+00:00](<https://x.com/i/status/2130856578169622647>)
 
