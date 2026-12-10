@@ -114187,7 +114187,7 @@
 
 ## [@erinbeess · 2026-11-04T21:14:58+00:00](<https://x.com/i/status/2118089645020115404>)
 
-<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin ➡️ sf nov28-dec10 ➡️ coevcon"},"kind":"repost","links":["https://t.co/0xyezx2sNO"],"media":[{"duration":17.2,"format":"video/mp4","height":1080,"id":"2118089605660434432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118089605660434432/img/3LkQnp_rEpHjD65R.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118089605660434432/vid/avc1/720x720/o_vEP0ER9xjiq1Wc.mp4","width":1080}],"post_id":"2118089645020115404","post_url":"https://x.com/i/status/2118089645020115404","posted_at":"2026-11-04T21:14:58+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin"},"kind":"repost","links":["https://t.co/0xyezx2sNO"],"media":[{"duration":17.2,"format":"video/mp4","height":1080,"id":"2118089605660434432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118089605660434432/img/3LkQnp_rEpHjD65R.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118089605660434432/vid/avc1/720x720/o_vEP0ER9xjiq1Wc.mp4","width":1080}],"post_id":"2118089645020115404","post_url":"https://x.com/i/status/2118089645020115404","posted_at":"2026-11-04T21:14:58+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > a grid of nine 6.1 sol agents. they have four input buffers and four output buffers. they are able to write/read their adjacent neighbors buffers. their prompt does not inform them anything outside of this! they are evaluated at the end to determine the behavior of the network https://t.co/0xyezx2sNO
@@ -127469,7 +127469,7 @@
 
 ## [@erinbeess · 2026-11-13T16:51:51+00:00](<https://x.com/i/status/2121284922950217801>)
 
-<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin ➡️ sf nov28-dec10 ➡️ coevcon"},"kind":"repost","links":["https://t.co/jOgJ8qGOfg"],"media":[{"height":689,"id":"2121284233117212672","type":"photo","url":"https://pbs.twimg.com/media/HXBQxV6WoAAcz0c.png","width":884}],"post_id":"2121284922950217801","post_url":"https://x.com/i/status/2121284922950217801","posted_at":"2026-11-13T16:51:51+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin"},"kind":"repost","links":["https://t.co/jOgJ8qGOfg"],"media":[{"height":689,"id":"2121284233117212672","type":"photo","url":"https://pbs.twimg.com/media/HXBQxV6WoAAcz0c.png","width":884}],"post_id":"2121284922950217801","post_url":"https://x.com/i/status/2121284922950217801","posted_at":"2026-11-13T16:51:51+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > masked decoding on gemma 3 12b to control text rivers
@@ -134373,7 +134373,7 @@
 
 ## [@trevposts · 2026-11-17T16:56:17+00:00](<https://x.com/i/status/2122735589824884895>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2122735589824884895","post_url":"https://x.com/i/status/2122735589824884895","posted_at":"2026-11-17T16:56:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vikktorrrre","id":"1785805702935515137","name":"Veee"},"kind":"original","media":[{"duration":61.29,"format":"video/mp4","height":1080,"id":"2122295474065436672","thumbnail_url":"https://pbs.twimg.com/media/HXPovSUXwAEmPMd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122295474065436672/vid/avc1/1920x1080/SbqJ0_dgMMScRt-K.mp4","width":1920}],"post_id":"2122295759538098394","post_url":"https://x.com/i/status/2122295759538098394","posted_at":"2026-11-16T11:48:34+00:00"},"quotes":"https://x.com/i/status/2122295759538098394","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2122735589824884895","post_url":"https://x.com/i/status/2122735589824884895","posted_at":"2026-11-17T16:56:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vikktorrrre","id":"1785805702935515137","name":"Veee"},"kind":"original","links":["https://t.co/Uo0ELGwS0l"],"media":[{"duration":61.29,"format":"video/mp4","height":1080,"id":"2122295474065436672","thumbnail_url":"https://pbs.twimg.com/media/HXPovSUXwAEmPMd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122295474065436672/vid/avc1/1920x1080/SbqJ0_dgMMScRt-K.mp4","width":1920}],"post_id":"2122295759538098394","post_url":"https://x.com/i/status/2122295759538098394","posted_at":"2026-11-16T11:48:34+00:00"},"quotes":"https://x.com/i/status/2122295759538098394","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > It's so crazy that Elon, who generally seems to think of himself as a Great Man of History, has indeed led companies that have pulled entire industries years forward and dismantled a federal agency in a week, and is the literal largest donor in American politics, has such a sense of helplessness about this.
@@ -134398,6 +134398,8 @@
 > “If we are a participant, we've got a better chance, hopefully, of steering AI in a direction that is beneficial to humanity.”
 >
 > “I don't trust myself entirely on that front.”
+
+**Links** · <https://t.co/Uo0ELGwS0l>
 
 **Media** · <https://video.twimg.com/amplify_video/2122295474065436672/vid/avc1/1920x1080/SbqJ0_dgMMScRt-K.mp4> · <https://pbs.twimg.com/media/HXPovSUXwAEmPMd.jpg>
 
@@ -165923,6 +165925,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HYjZhMHakAA36z2.jpg>
 
+## [@SenSanders · 2026-12-02T18:39:54+00:00](<https://x.com/i/status/2128197483276726560>)
+
+<!-- radar-post {"author":{"handle":"SenSanders","id":"29442313","name":"Sen. Bernie Sanders"},"kind":"repost","links":["https://t.co/y9qCWoRgjv","https://x.com/i/broadcasts/2onyNPjjqBZAQN"],"post_id":"2128197483276726560","post_url":"https://x.com/i/status/2128197483276726560","posted_at":"2026-12-02T18:39:54+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The creators of artificial intelligence, who have been working on it for decades, are saying that this technology has a significant chance of eliminating our species.
+>
+> Call me a radical, but I believe human beings must retain control of this planet. https://t.co/y9qCWoRgjv
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Links** · <https://t.co/y9qCWoRgjv> · <https://x.com/i/broadcasts/2onyNPjjqBZAQN>
+
 ## [@jungofthewon · 2026-12-02T19:00:51+00:00](<https://x.com/i/status/2128202752862060560>)
 
 <!-- radar-post {"author":{"handle":"jungofthewon","id":"64183939","name":"Jungwon"},"kind":"repost","post_id":"2128202752862060560","post_url":"https://x.com/i/status/2128202752862060560","posted_at":"2026-12-02T19:00:51+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -182630,12 +182645,12 @@
 
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
-<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
 
-**Reposted by** @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
+**Reposted by** @matthewktromp, @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
 
 **Links** · <https://t.co/8YkXGcN4Xd>
 
@@ -182852,6 +182867,19 @@
 **Reposted by** @dotey · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZNDbZyWkAE88Km.jpg>
+
+## [@tmophoto · 2026-12-10T20:46:09+00:00](<https://x.com/i/status/2131128355995131985>)
+
+<!-- radar-post {"author":{"handle":"tmophoto","id":"62959966","name":"tmo"},"kind":"repost","post_id":"2131128355995131985","post_url":"https://x.com/i/status/2131128355995131985","posted_at":"2026-12-10T20:46:09+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> i create huge kanban decks for each project with a frontier model in cursor then hermes just gets it done, checks the work then when thats done i use cursor to check it all a second time.&#32;
+>
+> i basically work in cursor but the work gets done in hermes.  This is only for coding apps.  I dont use agents for automated cron jobs, checking email etc.&#32;
+>
+> it takes a little longer but i can work all day every day on a 20$ a month cursor subscription.  Im not in a rush and know i could work 5x as fast for 10x as much money but really have no reason to do that.  i normally have 3-4 different apps getting worked on at once.
+
+**Reposted by** @0xBakeer · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
