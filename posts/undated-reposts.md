@@ -13428,7 +13428,7 @@
 
 ## [@phoebe_kongwy · 2024-11-20T10:45:22+00:00](<https://x.com/i/status/1859186267885551726>)
 
-<!-- radar-post {"author":{"handle":"phoebe_kongwy","id":"3295706113","name":"Phoebe Kong"},"kind":"repost","links":["https://bbc.com/news/articles/c8xpwvg9z5no","https://t.co/IAe4ibGAN1"],"post_id":"1859186267885551726","post_url":"https://x.com/i/status/1859186267885551726","posted_at":"2024-11-20T10:45:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"phoebe_kongwy","id":"3295706113","name":"Phoebe Kong"},"kind":"repost","link_card":{"title":"Hong Kong mogul Jimmy Lai testifies for first time","url":"https://bbc.com/news/articles/c8xpwvg9z5no"},"links":["https://bbc.com/news/articles/c8xpwvg9z5no","https://t.co/IAe4ibGAN1"],"post_id":"1859186267885551726","post_url":"https://x.com/i/status/1859186267885551726","posted_at":"2024-11-20T10:45:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > Here at court for #JimmyLai's 1st ever testimony:
@@ -13437,6 +13437,11 @@
 > https://t.co/IAe4ibGAN1
 
 **Reposted by** @ChenggangXu2024 · repost time unknown
+
+**Hong Kong mogul Jimmy Lai testifies for first time**
+
+<!-- radar-text link_card.description -->
+> Lai, one of the most influential pro-democracy figures in Hong Kong, is accused of colluding with foreign forces.
 
 **Links** · <https://bbc.com/news/articles/c8xpwvg9z5no> · <https://t.co/IAe4ibGAN1>
 
