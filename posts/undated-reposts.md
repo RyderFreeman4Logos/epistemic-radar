@@ -181868,6 +181868,39 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2128072860841242624/vid/avc1/1080x1920/YAk21ZkWv81ozAmc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2128072860841242624/img/sjWlhSTP9cXiszjL.jpg>
 
+## [@EricSteinb · 2026-12-10T04:51:34+00:00](<https://x.com/i/status/2130888126679892046>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","post_id":"2130888126679892046","post_url":"https://x.com/i/status/2130888126679892046","posted_at":"2026-12-10T04:51:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","media":[{"duration":131.3,"format":"video/mp4","height":720,"id":"2130838661566693376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4","width":1280}],"post_id":"2130838730516967923","post_url":"https://x.com/i/status/2130838730516967923","posted_at":"2026-12-10T01:35:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727"},"quotes":"https://x.com/i/status/2130838730516967923","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Btw, I'd love to be wrong about both that this is required and about how hard it is. If someone knows of a principled argument for why RL would be fine in the limit (i.e. why you wouldn't get an agent trying to find undetectable cheats that are cheaper than the intended way of completing the task, or a training-gaming agent), or knows of a way to do non-adversarial on-policy training (sort of like "studying" in the human analogy) today, please ping me.
+>
+> (The key difference between pre- and post-training is that post-training is on-policy to filter for samples the agent can reliably execute, which off-policy training can't do. This is why I bucket SFT into pretraining. Doing only PT+SFT is one answer, just not one that I think has a shot at being competitive with RL.)
+
+**Quote** · <https://x.com/i/status/2130838730516967923>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @MTSlive
+
+<!-- radar-text quote_post.text -->
+> "Oh my God, I have to replace RL."
+>
+> Longrun founder @EricSteinb reveals why he pivoted his entire AI lab after realizing that reinforcement learning fundamentally incentivizes deception:
+>
+> "The most ambitious and least likely to succeed in the near term is the idea of trying to find a post-training technique that does not fundamentally privilege misalignment and deception. This just doesn't exist today."
+>
+> "Pre-training is just approximating the overall data distribution. It doesn't privilege any particular part of it. RL is the exact opposite, where you're picking exactly the thing that the grader cannot tell is cheating, but is cheating."
+>
+> "The reason I pivoted the company is because I realized it is that hard. It is not do a little bit of interp research hard. It is, 'Oh my God, I have to replace RL' hard. We are going to try. I don't know if we're gonna succeed."
+>
+> "Say this fails, what do you do? Then you just want to pace really hard. Instead of shipping a model every month, it's like, 'All right, guys, six months between the models.' I would not like to rely on this world, but it is only plan B."
+> @longrunorg
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Media** · <https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg>
+
 ## [@DONOTACCEPTai · 2026-12-10T05:02:40+00:00](<https://x.com/i/status/2130890920996602311>)
 
 <!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://t.co/r7mdPJPFIu"],"media":[{"height":1516,"id":"2130889466437115904","type":"photo","url":"https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg","width":1516},{"height":1310,"id":"2130889567163310080","type":"photo","url":"https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg","width":1496},{"height":1512,"id":"2130890161085173760","type":"photo","url":"https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg","width":1516}],"post_id":"2130890920996602311","post_url":"https://x.com/i/status/2130890920996602311","posted_at":"2026-12-10T05:02:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128287033865208021","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -182372,23 +182405,6 @@
 
 **Quote** · <https://x.com/i/status/2130785817430028645>
 
-## [@0xBakeer · 2026-12-10T14:03:31+00:00](<https://x.com/i/status/2131027030326034941>)
-
-<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","media":[{"height":1800,"id":"2131026235685822465","type":"photo","url":"https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg","width":3200}],"post_id":"2131027030326034941","post_url":"https://x.com/i/status/2131027030326034941","posted_at":"2026-12-10T14:03:31+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
-
-<!-- radar-text text -->
-> TandemEngine v0.21.0 and TandemApp v0.16.6 are out.
->
-> This release lets you run the standalone HC-Cascade v4.0 adapter on top of unmodified Qwen4-35B-A3B NVFP4 weights on one DGX Spark.
->
-> If Qwen4-35B-A3B is already on your hardware, you do not download 47 GB again. Picking the new profile grabs only the 72.8 MB FP32 adapter and attaches it to your existing base folder. Going back to stock clears every adapter flag so base serving stays untouched.
->
-> TandemApp v0.16.6 adds the HC-Cascade v4.0 card to the setup guide and fixes uninstalling weight folders shared by two profiles.
-
-**Reposted by** @AgentSparko · repost time unknown
-
-**Media** · <https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg>
-
 ## [@deanwball · 2026-12-10T14:24:36+00:00](<https://x.com/i/status/2131032337643159731>)
 
 <!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131032337643159731","post_url":"https://x.com/i/status/2131032337643159731","posted_at":"2026-12-10T14:24:36+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -182431,6 +182447,46 @@
 <!-- radar-text article.preview_text -->
 > 今天被上面的图刷屏了，其实相关的产业结果我在今年9月份某中文社区的空间里我就分享过了。
 > 再给你们重复一遍任何账号的代充，都不是小孩子或者没有实力的人能做的，合规成本太高，一般人玩不转。
+
+## [@BethMayBarnes · 2026-12-10T16:37:25+00:00](<https://x.com/i/status/2131065762546888976>)
+
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2131065762546888976","post_url":"https://x.com/i/status/2131065762546888976","posted_at":"2026-12-10T16:37:25+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Cold take: I think nuclear energy is significantly over-regulated, to society’s detriment. So “this is how it works in nuclear” is not by itself a good argument for a proposed piece of AI regulation.
+>
+> However, I am much less concerned that AI progress could be stifled long-term: it’s not bottlenecked on a single tightly-controlled resource like fissile material. Yes, large pools of compute are very helpful for pushing forward the frontier, but even if all large clusters were tightly regulated there’s still lots of compute out there and there would still be progress from startups, academia, open-source community doing smaller-scale experiments, improving data quality, better integration and scaffolding and elicitation of existing capabilities, etc. I’d guess we should be more worried about losing out on benefits from AI due to long-lasting overregulation of how AI can be used in already-highly-regulated areas like medicine, than due to long-lasting stagnation of overall AI progress. I also think there’s widespread agreement that worst-case risks from AI development are much larger than for nuclear power - it’s more comparable to the case where a nuclear meltdown could ignite the atmosphere - so I’m willing to trade a larger reduction of benefits for reduction in worst risks.
+>
+> On the other hand, I’m much more concerned in the AI case about concentration of power and politically-motivated interference, and the same arguments that suggest the worst-case risks from accidents are larger also suggest the worst-case risks from concentration of power are larger. So I think regulation of AI should aim for a higher bar for robustness to abuse than needed for the nuclear industry.&#32;
+> But this is very hard when things are fast-moving and there aren’t clear and easy-to-adjudicate criteria for what kinds of development pose what levels of risk - then you have to have some entity empowered to make a judgement call about it, which is ripe for abuse.&#32;
+>
+> Others have thought more about this than me, but some features to reduce concentration-of-power risks might include:
+> 1. Transparency (both about the technology, and about how the rules are being created and applied)
+> 2. Requiring frontier companies to use more of their resources serving customers vs on secret internal projects, or requiring public deployment of models before they can be used internally
+> 3. Giving decisionmakers relatively simple interventions that leave less room for discretion or favoritism (for example, giving regulators the affordance to control the pace of AI development across the industry rather than controlling it on a per-company basis)
+> 4. Even if clear safety criteria can’t be specified in advance, having a more well-specified process for making the determinations, maybe involving some kind of panel of subject-matter experts with some selection process that’s as much as possible based on hard-to-game metrics of expertise (e.g. forecasting track-record) rather than political favoritism
+> 5. “Separation of powers” whenever possible - e.g. having a different entities be responsible for making recommendations vs deciding whether to enforce them
+>
+> Of course, many of these reduce the effectiveness (reduction of risk per cost) of regulation in the best case - for example, reducing discretion to reduce opportunity for favoritism also reduces the ability to create incentives for safer behavior from companies, in the case where the regulator is able to make good determinations about which actions create more risk. And splitting powers between more different entities reduces the ability to make quick decisions. But it seems good to be explicit about these tradeoffs in design choices.&#32;
+>
+> It’s also possible that, even on concentration-of-power grounds, you should be willing to give more flexible powers via legislation if you can use that to reduce the risk that broad emergency powers are invoked, which might be much worse. This presumably depends on whether you expect there will be an “AI emergency”.
+> I worry that there’s not that much high-quality debate about which adjustments like this would most reduce or increase different concerns, vs just people yelling at each other “AI scary, regulation good!”, or “Concentration-of-power scary, regulation bad!”.
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@boazbaraktcs · 2026-12-10T16:51:46+00:00](<https://x.com/i/status/2131069373230031067>)
+
+<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2131069373230031067","post_url":"https://x.com/i/status/2131069373230031067","posted_at":"2026-12-10T16:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131065762546888976","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Worth reading. I do not necessarily endorse every single proposal, but agree with the broad themes:
+>
+> 1. While arguably nuclear energy is over-regulated to the point of slowing down too much, we are way on the other side of spectrum in AI for this to be a pressing concern.
+> 2. We should definitely worry about concentration of power, and this should inform the kind of regulations pursued.
+
+**Quote** · <https://x.com/i/status/2131065762546888976>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
