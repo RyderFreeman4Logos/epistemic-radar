@@ -179544,6 +179544,15 @@
 
 **Reposted by** @V_brigade_Eric · repost time unknown
 
+## [@Aella_Girl · 2026-12-09T05:52:06+00:00](<https://x.com/i/status/2130540974682345714>)
+
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2130540974682345714","post_url":"https://x.com/i/status/2130540974682345714","posted_at":"2026-12-09T05:52:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> it should not be surprising that a community of people taking extinction risk from AI seriously years before LLMs existed, has a disproportionate number of weirdos willing to be loud about their weirdness
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@anion_ex · 2026-12-09T06:05:47+00:00](<https://x.com/i/status/2130544415945216059>)
 
 <!-- radar-post {"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"repost","links":["https://t.co/4YtwiRd5wu","https://t.co/qUIC2rWhSi","https://x.com/anion_ex/status/2130382480750637242","https://x.com/rikard_io/status/2130413584966365362"],"media":[{"duration":60.4,"format":"video/mp4","height":1080,"id":"2130543085709111296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130543085709111296/img/eSbrId9HgEU2kbPj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1920x1080/fFPH8FgxBK6vG-ki.mp4","width":1920}],"post_id":"2130544415945216059","post_url":"https://x.com/i/status/2130544415945216059","posted_at":"2026-12-09T06:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"quote","link_card":{"title":"Image Generators are Generalist Vision Learners","url":"https://arxiv.org/abs/2604.20329"},"links":["https://arxiv.org/abs/2604.20329","https://t.co/aKhZtUAAsh","https://t.co/oSO2DPph5r","https://x.com/songyoupeng/status/2130352899301728466"],"post_id":"2130382480750637242","post_url":"https://x.com/i/status/2130382480750637242","posted_at":"2026-12-08T19:22:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130352899301728466"},"quotes":"https://x.com/i/status/2130382480750637242","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -179839,6 +179848,19 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@iurimatias · 2026-12-09T13:39:32+00:00](<https://x.com/i/status/2130658608534655302>)
+
+<!-- radar-post {"author":{"handle":"iurimatias","id":"26861418","name":"iuri matias"},"kind":"repost","links":["https://t.co/DEmZxbRqRy"],"media":[{"height":604,"id":"2130657790968434688","type":"photo","url":"https://pbs.twimg.com/media/HZGd-OCXkAAv6X-.png","width":667}],"post_id":"2130658608534655302","post_url":"https://x.com/i/status/2130658608534655302","posted_at":"2026-12-09T13:39:32+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 2018 https://t.co/DEmZxbRqRy
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/DEmZxbRqRy>
+
+**Media** · <https://pbs.twimg.com/media/HZGd-OCXkAAv6X-.png>
+
 ## [@Winnerhyper · 2026-12-09T14:00:30+00:00](<https://x.com/i/status/2130663882574225414>)
 
 <!-- radar-post {"author":{"handle":"Winnerhyper","id":"1821786286979682304","name":"邱紹祐 憲政實踐家"},"kind":"repost","media":[{"height":1402,"id":"2130663878702874625","type":"photo","url":"https://pbs.twimg.com/media/HZGjgknXQAEs6dp.jpg","width":1122}],"post_id":"2130663882574225414","post_url":"https://x.com/i/status/2130663882574225414","posted_at":"2026-12-09T14:00:30+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -179902,6 +179924,84 @@
 > Beijing has said it agrees with calls to make sure artificial intelligence remains safe and under control, following Anthropic CEO Dario Amodei’s call for a global pause or slowdown involving China.
 
 **Links** · <https://t.co/DU5B3sIz30> · <https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety>
+
+## [@homemadehooplah · 2026-12-09T14:10:39+00:00](<https://x.com/i/status/2130666439627727183>)
+
+<!-- radar-post {"author":{"handle":"homemadehooplah","id":"1490950092","name":"Chrisy | Homemade Hooplah"},"kind":"repost","post_id":"2130666439627727183","post_url":"https://x.com/i/status/2130666439627727183","posted_at":"2026-12-09T14:10:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brivael","id":"1874492187070615552","name":"Brivael Le Pogam"},"kind":"quote","post_id":"2130392092266418455","post_url":"https://x.com/i/status/2130392092266418455","posted_at":"2026-12-08T20:00:30+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130391088187982112"},"quotes":"https://x.com/i/status/2130392092266418455","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> No money is ever coming.
+>
+> I've already checked.
+>
+> Because, you see, I've already lost my career to AI - and will soon lose my home - and no matter what institution or company I call to try to leverage my 20 years of excellent credit into a lifeboat to stay afloat, absolutely no one will help me.
+>
+> I've explained my dire situation directly on AI industry leaders' posts, and they won't help me, either.
+>
+> Yet you claim at some undefined magical point in the future, somehow, some way, someone is going to start giving me money for losing my job to AI?
+>
+> Just not right now, despite the fact that it's happening right now?
+>
+> No. I don't think so.
+>
+> No money is ever coming.
+
+**Quote** · <https://x.com/i/status/2130392092266418455>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @brivael
+
+<!-- radar-text quote_post.text -->
+> Funny, I've been saying this exact thing for a while now.
+>
+> Every single person on Earth will be able to live like a billionaire.
+>
+> People laugh at this. Not because it's complicated. Because they lack imagination. They can't picture a world built on a new primitive.
+>
+> So let's go step by step.
+>
+> Everything you pay for today, every good and every service, is a proxy for human time.
+>
+> Your apartment, your food, your car, your haircut. Strip away the hours of humans who mined, built, shipped, cooked, cleaned, and what's left is energy and raw materials.
+>
+> Now add the new primitive: a humanoid robot that actually works. Optimus.
+>
+> And here's the part people miss: Optimus builds better Optimus.
+>
+> Robots building robots. That's a loop, not a product.
+>
+> When the cost of labor trends toward zero, the cost of everything made of labor follows.
+>
+> That means deflation. Not 2%. Structural, civilizational deflation.
+>
+> Now ask yourself: what is a billionaire's lifestyle, concretely?
+>
+> People working for you. A chef. Someone who cleans, drives, fixes, organizes. A beautiful home. Your time freed from every chore.
+>
+> Every item on that list is human labor.
+>
+> Every item on that list is exactly what the robot does.
+>
+> And once robots build robots, the robot costs almost nothing.
+>
+> That's the "universal" part. It doesn't come from redistribution. It comes from abundance.
+>
+> Then it compounds.
+>
+> Near-free labor means we can reindustrialize. Build factories, energy, infrastructure and housing again, designed from scratch for the optimal outcome instead of patched on top of legacy constraints.
+>
+> Most of the absurd costs we accept today exist because human time is scarce and expensive. Remove the scarcity and the absurdity goes with it.
+>
+> Why sooner than you think?
+>
+> AI is already compressing cognitive labor. Robotics does the same to physical labor. When the thing improving the machine is the machine, the curve isn't linear.
+>
+> The bottleneck was never the technology.
+>
+> It's imagination.
+
+**Quote** · <https://x.com/i/status/2130391088187982112>
 
 ## [@JeremiahDJohns · 2026-12-09T14:27:40+00:00](<https://x.com/i/status/2130670719264534537>)
 
@@ -180285,6 +180385,15 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@Aella_Girl · 2026-12-09T18:31:27+00:00](<https://x.com/i/status/2130732070473498844>)
+
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2130732070473498844","post_url":"https://x.com/i/status/2130732070473498844","posted_at":"2026-12-09T18:31:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> We should all psychoanalyze each other less. Maybe they're not traumatized, maybe they're just a different kind of person than you.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@WeinbaumJonah · 2026-12-09T18:43:26+00:00](<https://x.com/i/status/2130735087000092752>)
 
 <!-- radar-post {"author":{"handle":"WeinbaumJonah","id":"1668435841788571648","name":"Jonah Weinbaum"},"kind":"repost","post_id":"2130735087000092752","post_url":"https://x.com/i/status/2130735087000092752","posted_at":"2026-12-09T18:43:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180310,6 +180419,24 @@
 **Quote** · <https://x.com/i/status/2130640362670612543>
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@hellspatisserie · 2026-12-09T19:01:56+00:00](<https://x.com/i/status/2130739742555979804>)
+
+<!-- radar-post {"author":{"handle":"hellspatisserie","id":"2020285701183401985","name":"𝚑𝚎𝚕𝚕𝚜𝚙𝚊𝚝𝚒𝚜𝚜𝚎𝚛𝚒𝚎"},"kind":"repost","post_id":"2130739742555979804","post_url":"https://x.com/i/status/2130739742555979804","posted_at":"2026-12-09T19:01:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BlubAtomic","id":"1041481753070723072","name":"Atomic~Mina Ha Enjoyer"},"kind":"quote","post_id":"2130503403147329605","post_url":"https://x.com/i/status/2130503403147329605","posted_at":"2026-12-09T03:22:48+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130417503444619516"},"quotes":"https://x.com/i/status/2130503403147329605","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It depends on the kind of doctor. You always lie to a psychiatrist. You *never* lie to an anesthesiologist
+
+**Quote** · <https://x.com/i/status/2130503403147329605>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @BlubAtomic
+
+<!-- radar-text quote_post.text -->
+> DO NOT LIE TO YOUR DOCTORS ARE YOU RETARDED?
+
+**Quote** · <https://x.com/i/status/2130417503444619516>
 
 ## [@Kenntnis22 · 2026-12-09T19:08:27+00:00](<https://x.com/i/status/2130741381354107137>)
 
@@ -180913,6 +181040,25 @@
 
 **Links** · <https://t.co/rqIzwJP0fK> · <https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/>
 
+## [@gavinlweinberg · 2026-12-10T03:33:49+00:00](<https://x.com/i/status/2130868561258422368>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":820,"id":"2130866028397932544","type":"photo","url":"https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg","width":1392}],"post_id":"2130868561258422368","post_url":"https://x.com/i/status/2130868561258422368","posted_at":"2026-12-10T03:33:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Anthropic President Daniela Amodei says here that the idea that there's a serious chance AI could kill all humans is not "the standard or even a very common view at Anthropic."
+>
+> Daniela's comments seem deeply misleading. I worked at Anthropic until September and heard from hundreds of researchers there about existential risk from AI. Based on that experience, I'm confident that among the researchers closest to the technology, the view that AI poses an existential threat to humanity is very common.&#32;
+>
+> In 2023, she and three other Anthropic cofounders, including her brother, CEO Dario Amodei, signed a statement that reads: "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war."
+>
+> Taking these risks seriously is not fringe. I understand the temptation to downplay how prevalent and influential these views are within the company, but Anthropic's leadership owes the public an accurate account of what a substantial fraction of its most influential researchers believe.
+
+**Quote** · <https://x.com/i/status/2130791104438222980>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg>
+
 ## [@DavidSKrueger · 2026-12-10T03:44:13+00:00](<https://x.com/i/status/2130871179628204199>)
 
 <!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2130871179628204199","post_url":"https://x.com/i/status/2130871179628204199","posted_at":"2026-12-10T03:44:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -180964,6 +181110,26 @@
 **Links** · <https://t.co/r7mdPJPFIu>
 
 **Media** · <https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg> · <https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg> · <https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg>
+
+## [@BlancheMinerva · 2026-12-10T05:54:42+00:00](<https://x.com/i/status/2130904018700402902>)
+
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"quote","post_id":"2130875652521771360","post_url":"https://x.com/i/status/2130875652521771360","posted_at":"2026-12-10T04:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980"},"quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I think it’s notable that two Anthropic employees have commented on this saying that @DanielaAmodei is not telling the truth and then deleted them. But sure, let’s pretend @AnthropicAI has a strong culture of encouraging public disagreement. That’s no worse than her other lies.
+
+**Quote** · <https://x.com/i/status/2130875652521771360>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @BlancheMinerva
+
+<!-- radar-text quote_post.text -->
+> Daniella is just lying when she says that “it’s not is the standard or even a very common view at Anthropic" that AI has a 10%+ chance of killing everyone on earth.
+>
+> Since A\ cares about free speech so much, surely lots of A\ employees are going to point this out right? Right?
+
+**Quote** · <https://x.com/i/status/2130791104438222980>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
