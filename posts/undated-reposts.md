@@ -181498,6 +181498,30 @@
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
 
+## [@MTSlive · 2026-12-10T01:35:17+00:00](<https://x.com/i/status/2130838730516967923>)
+
+<!-- radar-post {"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"repost","media":[{"duration":131.3,"format":"video/mp4","height":720,"id":"2130838661566693376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4","width":1280}],"post_id":"2130838730516967923","post_url":"https://x.com/i/status/2130838730516967923","posted_at":"2026-12-10T01:35:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> "Oh my God, I have to replace RL."
+>
+> Longrun founder @EricSteinb reveals why he pivoted his entire AI lab after realizing that reinforcement learning fundamentally incentivizes deception:
+>
+> "The most ambitious and least likely to succeed in the near term is the idea of trying to find a post-training technique that does not fundamentally privilege misalignment and deception. This just doesn't exist today."
+>
+> "Pre-training is just approximating the overall data distribution. It doesn't privilege any particular part of it. RL is the exact opposite, where you're picking exactly the thing that the grader cannot tell is cheating, but is cheating."
+>
+> "The reason I pivoted the company is because I realized it is that hard. It is not do a little bit of interp research hard. It is, 'Oh my God, I have to replace RL' hard. We are going to try. I don't know if we're gonna succeed."
+>
+> "Say this fails, what do you do? Then you just want to pace really hard. Instead of shipping a model every month, it's like, 'All right, guys, six months between the models.' I would not like to rely on this world, but it is only plan B."
+> @longrunorg
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg>
+
 ## [@Noahpinion · 2026-12-10T01:39:00+00:00](<https://x.com/i/status/2130839667465699810>)
 
 <!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","links":["https://t.co/xei80jlYFM"],"media":[{"height":755,"id":"2130839233577553920","type":"photo","url":"https://pbs.twimg.com/media/HZJC_kbbEAAl7HW.png","width":738},{"height":766,"id":"2130839347599683584","type":"photo","url":"https://pbs.twimg.com/media/HZJDGNMasAAJ3UW.png","width":743}],"post_id":"2130839667465699810","post_url":"https://x.com/i/status/2130839667465699810","posted_at":"2026-12-10T01:39:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -181872,7 +181896,7 @@
 
 ## [@EricSteinb · 2026-12-10T04:51:34+00:00](<https://x.com/i/status/2130888126679892046>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","post_id":"2130888126679892046","post_url":"https://x.com/i/status/2130888126679892046","posted_at":"2026-12-10T04:51:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","media":[{"duration":131.3,"format":"video/mp4","height":720,"id":"2130838661566693376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4","width":1280}],"post_id":"2130838730516967923","post_url":"https://x.com/i/status/2130838730516967923","posted_at":"2026-12-10T01:35:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727"},"quotes":"https://x.com/i/status/2130838730516967923","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","post_id":"2130888126679892046","post_url":"https://x.com/i/status/2130888126679892046","posted_at":"2026-12-10T04:51:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130838730516967923","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Btw, I'd love to be wrong about both that this is required and about how hard it is. If someone knows of a principled argument for why RL would be fine in the limit (i.e. why you wouldn't get an agent trying to find undetectable cheats that are cheaper than the intended way of completing the task, or a training-gaming agent), or knows of a way to do non-adversarial on-policy training (sort of like "studying" in the human analogy) today, please ping me.
@@ -181882,26 +181906,6 @@
 **Quote** · <https://x.com/i/status/2130838730516967923>
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-**Quoted post** · @MTSlive
-
-<!-- radar-text quote_post.text -->
-> "Oh my God, I have to replace RL."
->
-> Longrun founder @EricSteinb reveals why he pivoted his entire AI lab after realizing that reinforcement learning fundamentally incentivizes deception:
->
-> "The most ambitious and least likely to succeed in the near term is the idea of trying to find a post-training technique that does not fundamentally privilege misalignment and deception. This just doesn't exist today."
->
-> "Pre-training is just approximating the overall data distribution. It doesn't privilege any particular part of it. RL is the exact opposite, where you're picking exactly the thing that the grader cannot tell is cheating, but is cheating."
->
-> "The reason I pivoted the company is because I realized it is that hard. It is not do a little bit of interp research hard. It is, 'Oh my God, I have to replace RL' hard. We are going to try. I don't know if we're gonna succeed."
->
-> "Say this fails, what do you do? Then you just want to pace really hard. Instead of shipping a model every month, it's like, 'All right, guys, six months between the models.' I would not like to rely on this world, but it is only plan B."
-> @longrunorg
-
-**Quote** · <https://x.com/i/status/2130720574414663727>
-
-**Media** · <https://video.twimg.com/amplify_video/2130838661566693376/vid/avc1/1280x720/kSjDp6GNGgqNQWki.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130838661566693376/img/qnqX7kaOtFOJ0Kmu.jpg>
 
 ## [@DONOTACCEPTai · 2026-12-10T05:02:40+00:00](<https://x.com/i/status/2130890920996602311>)
 
@@ -181922,7 +181926,7 @@
 
 ## [@BlancheMinerva · 2026-12-10T05:54:42+00:00](<https://x.com/i/status/2130904018700402902>)
 
-<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"quote","post_id":"2130875652521771360","post_url":"https://x.com/i/status/2130875652521771360","posted_at":"2026-12-10T04:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980"},"quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think it’s notable that two Anthropic employees have commented on this saying that @DanielaAmodei is not telling the truth and then deleted them. But sure, let’s pretend @AnthropicAI has a strong culture of encouraging public disagreement. That’s no worse than her other lies.
@@ -181930,15 +181934,6 @@
 **Quote** · <https://x.com/i/status/2130875652521771360>
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
-
-**Quoted post** · @BlancheMinerva
-
-<!-- radar-text quote_post.text -->
-> Daniella is just lying when she says that “it’s not is the standard or even a very common view at Anthropic" that AI has a 10%+ chance of killing everyone on earth.
->
-> Since A\ cares about free speech so much, surely lots of A\ employees are going to point this out right? Right?
-
-**Quote** · <https://x.com/i/status/2130791104438222980>
 
 ## [@Gorden_Sun · 2026-12-10T06:18:47+00:00](<https://x.com/i/status/2130910076911452325>)
 
@@ -182281,6 +182276,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg>
 
+## [@LeahLibresco · 2026-12-10T12:56:34+00:00](<https://x.com/i/status/2131010183379984547>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","links":["https://t.co/n4KOvL6ZmL","https://t.co/vQesZARAaW","https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html?unlocked_article_code=1.W1E.3qa-.tcWaaw18XpQ7&smid=url-share"],"media":[{"height":1299,"id":"2131010179156066304","type":"photo","url":"https://pbs.twimg.com/media/HZLed6VWwAAvu1x.jpg","width":1170}],"post_id":"2131010183379984547","post_url":"https://x.com/i/status/2131010183379984547","posted_at":"2026-12-10T12:56:34+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> You can’t enforce the law if you won’t acknowledge the law.&#32;
+>
+> https://t.co/vQesZARAaW https://t.co/n4KOvL6ZmL
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/n4KOvL6ZmL> · <https://t.co/vQesZARAaW> · <https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html?unlocked_article_code=1.W1E.3qa-.tcWaaw18XpQ7&amp;smid=url-share>
+
+**Media** · <https://pbs.twimg.com/media/HZLed6VWwAAvu1x.jpg>
+
 ## [@Frenchie_ · 2026-12-10T13:49:14+00:00](<https://x.com/i/status/2131023436503740528>)
 
 <!-- radar-post {"author":{"handle":"Frenchie_","id":"746932803095400452","name":"Frenchie"},"kind":"repost","media":[{"height":845,"id":"2131021804915310592","type":"photo","url":"https://pbs.twimg.com/media/HZLpCnqWwAASYgc.jpg","width":1465}],"post_id":"2131023436503740528","post_url":"https://x.com/i/status/2131023436503740528","posted_at":"2026-12-10T13:49:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Frenchie_","id":"746932803095400452","name":"Frenchie"},"kind":"original","media":[{"height":1044,"id":"2130674287430279169","type":"photo","url":"https://pbs.twimg.com/media/HZGs-cJXIAEgwJo.jpg","width":1507}],"post_id":"2130675258579402963","post_url":"https://x.com/i/status/2130675258579402963","posted_at":"2026-12-09T14:45:42+00:00"},"quotes":"https://x.com/i/status/2130675258579402963","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -182465,6 +182475,36 @@
 
 **Reposted by** @wquguru · repost time unknown
 
+## [@MadisonMills22 · 2026-12-10T14:33:15+00:00](<https://x.com/i/status/2131034515027988761>)
+
+<!-- radar-post {"author":{"handle":"MadisonMills22","id":"527914276","name":"Madison Mills"},"kind":"repost","link_card":{"title":"Behind the Curtain: Unsafe AI houses","url":"https://www.axios.com/2026/12/10/ai-nsa-safety-offices"},"links":["https://t.co/It4csHLGkX","https://www.axios.com/2026/12/10/ai-nsa-safety-offices"],"post_id":"2131034515027988761","post_url":"https://x.com/i/status/2131034515027988761","posted_at":"2026-12-10T14:33:15+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> NEW: The most powerful and dangerous advanced AI models are largely being built in ordinary, loosely secured buildings that national security officials worry are highly vulnerable to hacking or espionage, new reporting from @JimVandeHei, @mikeallen and myself reveals.
+>
+> The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices.
+>
+> The systems being built by Anthropic, OpenAI and Google are capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire internet.
+>
+> Yet they're subject to less oversight than nuclear power plants, defense contractors or even airplane manufacturers.
+>
+> "These companies have the mentality of scrappy startups, but with a nation-state level of power," a senior administration official told @axios.
+>
+> AI employees can work remotely on laptops that allow access to powerful unreleased models, which aren't yet safe for public release.
+>
+> Our latest:
+>
+> https://t.co/It4csHLGkX
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Behind the Curtain: Unsafe AI houses**
+
+<!-- radar-text link_card.description -->
+> In some ways it's like letting private companies build an atomic bomb on a regular downtown office floor.
+
+**Links** · <https://t.co/It4csHLGkX> · <https://www.axios.com/2026/12/10/ai-nsa-safety-offices>
+
 ## [@ajaeger74 · 2026-12-10T14:34:50+00:00](<https://x.com/i/status/2131034913709216027>)
 
 <!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","media":[{"duration":62,"format":"video/mp4","height":1080,"id":"2131034533663313920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4","width":1920}],"post_id":"2131034913709216027","post_url":"https://x.com/i/status/2131034913709216027","posted_at":"2026-12-10T14:34:50+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -182481,6 +182521,23 @@
 **Reposted by** @Blackwellboy · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg>
+
+## [@CSElmendorf · 2026-12-10T14:53:30+00:00](<https://x.com/i/status/2131039609597710343>)
+
+<!-- radar-post {"author":{"handle":"CSElmendorf","id":"53256034","name":"Chris Elmendorf"},"kind":"repost","links":["https://t.co/8e2iO47v8N"],"media":[{"height":1294,"id":"2131036990024175616","type":"photo","url":"https://pbs.twimg.com/media/HZL22gmb0AA2wec.jpg","width":1656}],"post_id":"2131039609597710343","post_url":"https://x.com/i/status/2131039609597710343","posted_at":"2026-12-10T14:53:30+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> .@AnthropicAI &amp;amp; @OpenAI's new donation for housing in San Francisco is 2x the size of @coeff_giving's entire Abundance and Growth Fund.
+>
+> They ought to put some of it to work driving down the cost of building, not just subsidizing our current broken model.
+>
+> 1/3 https://t.co/8e2iO47v8N
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/8e2iO47v8N>
+
+**Media** · <https://pbs.twimg.com/media/HZL22gmb0AA2wec.jpg>
 
 ## [@Pengran1217 · 2026-12-10T15:58:44+00:00](<https://x.com/i/status/2131056025587560882>)
 
