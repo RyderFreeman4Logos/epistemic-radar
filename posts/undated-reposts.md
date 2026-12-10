@@ -81974,13 +81974,18 @@
 
 ## [@whyyoutouzhele · 2026-09-22T20:05:27+00:00](<https://x.com/i/status/2102489474655817807>)
 
-<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/luJentaDz0","https://xumingzhishu.com"],"post_id":"2102489474655817807","post_url":"https://x.com/i/status/2102489474655817807","posted_at":"2026-09-22T20:05:27+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"}]} -->
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","link_card":{"title":"续命指数","url":"https://xumingzhishu.com"},"links":["https://t.co/luJentaDz0","https://xumingzhishu.com"],"post_id":"2102489474655817807","post_url":"https://x.com/i/status/2102489474655817807","posted_at":"2026-09-22T20:05:27+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"}]} -->
 
 <!-- radar-text text -->
 > 【续命指数】8月，汽车销售比2021年少一亿，五年涨幅全部小时。这已经是连续第9个月下跌。汽车消费连续加速崩塌中。
 > 有意义社零，每月去一次水分 → https://t.co/luJentaDz0
 
 **Reposted by** @torontobigface · repost time unknown
+
+**续命指数**
+
+<!-- radar-text link_card.description -->
+> 续命指数在问一个问题：中国经济系统，可以维持自己的运作，还是要不断发债往里填补。｜DeepContext China
 
 **Links** · <https://t.co/luJentaDz0> · <https://xumingzhishu.com>
 
@@ -101883,7 +101888,7 @@
 **Will the worst day in cyber security in 2026 be after 10/21/2026?**
 
 <!-- radar-text quote_post.link_card.description -->
-> 83% chance. Free to play with play money. Resolves to YES if the worst day of the year 2026 in cyber security is 10/22 or later. Resolves to NO if that date is already in the past when this market...
+> 84% chance. Free to play with play money. Resolves to YES if the worst day of the year 2026 in cyber security is 10/22 or later. Resolves to NO if that date is already in the past when this market...
 
 **Links** · <https://manifold.markets/ZviMowshowitz/will-the-worst-day-in-cyber-securit> · <https://t.co/Mgxedq0jlM>
 
@@ -180609,6 +180614,27 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130391067388440576/vid/avc1/1280x720/EVkVDQLksspAtYD0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130391067388440576/img/kUD_tDmJJd6qGN7m.jpg>
 
+## [@HudsonInstitute · 2026-12-09T17:57:17+00:00](<https://x.com/i/status/2130723473290854608>)
+
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://china-insider.simplecast.com/episodes/china-insider-chinas-role-at-the-upcoming-g20-leaders-summit-in-miami-jensen-huang-testifies-before-congress-and-chinas-narrative-on-the-killings-of-haruka-yanase-and-jacky-liang","https://t.co/bDTzJ2ApnN"],"media":[{"height":200,"type":"video","url":"https://player.simplecast.com/73c57c23-d4fe-4a7c-9d5d-20631ce2f56e","width":444}],"post_id":"2130723473290854608","post_url":"https://x.com/i/status/2130723473290854608","posted_at":"2026-12-09T17:57:17+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+
+<!-- radar-text text -->
+> China Insider | December 9 | Episode 210
+>
+> @milesyu10 covers:
+>
+> — the upcoming G20 summit and Trump-Xi meeting
+> — congressional testimony from Nvidia's Jensen Huang and Tim Teter
+> — the killings of Haruka Yanase and Jie Cai "Jacky" Liang
+>
+> 🎧 Listen: https://t.co/bDTzJ2ApnN
+
+**Reposted by** @milesyu10 · repost time unknown
+
+**Links** · <https://china-insider.simplecast.com/episodes/china-insider-chinas-role-at-the-upcoming-g20-leaders-summit-in-miami-jensen-huang-testifies-before-congress-and-chinas-narrative-on-the-killings-of-haruka-yanase-and-jacky-liang> · <https://t.co/bDTzJ2ApnN>
+
+**Media** · <https://player.simplecast.com/73c57c23-d4fe-4a7c-9d5d-20631ce2f56e>
+
 ## [@SamMSilverman · 2026-12-09T18:04:06+00:00](<https://x.com/i/status/2130725190195728637>)
 
 <!-- radar-post {"author":{"handle":"SamMSilverman","id":"1935799562716803072","name":"Sam Silverman"},"kind":"repost","post_id":"2130725190195728637","post_url":"https://x.com/i/status/2130725190195728637","posted_at":"2026-12-09T18:04:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"escapehatchpod","id":"1265647518844510208","name":"Escape Hatch"},"kind":"original","links":["https://t.co/s7vjD6N7uZ"],"media":[{"duration":53,"format":"video/mp4","height":1920,"id":"2130709871288836096","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2130709871288836096/pu/img/UT0Jiv7kbcBlXOE2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2130709871288836096/pu/vid/avc1/720x1280/TXWEBgbClOVYQLnG.mp4","width":1080}],"post_id":"2130709898102981095","post_url":"https://x.com/i/status/2130709898102981095","posted_at":"2026-12-09T17:03:21+00:00"},"quotes":"https://x.com/i/status/2130709898102981095","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -182567,6 +182593,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg>
 
+## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
+
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/8YkXGcN4Xd>
+
+**Media** · <https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg>
+
 ## [@CSElmendorf · 2026-12-10T14:53:30+00:00](<https://x.com/i/status/2131039609597710343>)
 
 <!-- radar-post {"author":{"handle":"CSElmendorf","id":"53256034","name":"Chris Elmendorf"},"kind":"repost","links":["https://t.co/8e2iO47v8N"],"media":[{"height":1294,"id":"2131036990024175616","type":"photo","url":"https://pbs.twimg.com/media/HZL22gmb0AA2wec.jpg","width":1656}],"post_id":"2131039609597710343","post_url":"https://x.com/i/status/2131039609597710343","posted_at":"2026-12-10T14:53:30+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -182668,6 +182707,25 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@Yoshua_Bengio · 2026-12-10T18:00:03+00:00](<https://x.com/i/status/2131086555229892925>)
+
+<!-- radar-post {"author":{"handle":"Yoshua_Bengio","id":"1831398480700428289","name":"Yoshua Bengio"},"kind":"repost","links":["https://t.co/2aA9FJNLQ2","https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2"],"media":[{"height":800,"id":"2131035250876690434","type":"photo","url":"https://pbs.twimg.com/media/HZL1RRxXMAIWqtP.jpg","width":800}],"post_id":"2131086555229892925","post_url":"https://x.com/i/status/2131086555229892925","posted_at":"2026-12-10T18:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Part 2 of my blog post is out.
+>
+> In Part 1, I explained why AIs trained to maximize their rewards have a motive to tamper with the system providing them with rewards, take control of it, and evade human control.
+>
+> In this part, I’ll explain how recursive self-improvement and the race to accelerate performance gains may condense the timeline, and how reward-seeking behaviours could lead to critical loss-of-control risks.
+>
+> You can read Part 2 now: &#91;https://t.co/2aA9FJNLQ2]
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/2aA9FJNLQ2> · <https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2>
+
+**Media** · <https://pbs.twimg.com/media/HZL1RRxXMAIWqtP.jpg>
+
 ## [@TomDavidsonX · 2026-12-10T18:11:59+00:00](<https://x.com/i/status/2131089560444764335>)
 
 <!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2131089560444764335","post_url":"https://x.com/i/status/2131089560444764335","posted_at":"2026-12-10T18:11:59+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
@@ -182705,30 +182763,27 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131098328930938880/vid/avc1/1080x1350/4SE788jdL5hFYeWd.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131098328930938880/img/14xD4ytzaxcHmn-4.jpg> · <https://pbs.twimg.com/media/HZMuo5uboAEtX1U.jpg> · <https://pbs.twimg.com/media/HZMuo51bYAA3lE6.jpg> · <https://pbs.twimg.com/media/HZMuo6WawAAKyvM.jpg>
 
-## [@GarrisonLovely · 2026-12-10T18:58:05+00:00](<https://x.com/i/status/2131101160660476197>)
+## [@jstein_sun · 2026-12-10T19:02:39+00:00](<https://x.com/i/status/2131102308843024399>)
 
-<!-- radar-post {"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"repost","post_id":"2131101160660476197","post_url":"https://x.com/i/status/2131101160660476197","posted_at":"2026-12-10T18:58:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131057297786871962","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"jstein_sun","id":"334385278","name":"Jeff Stein"},"kind":"repost","link_card":{"title":"Jamie Dimon Warns Senators of AI’s New Threats to Encryption","url":"https://www.washingtonsun.com/technology/jamie-dimon-warns-senators-ai-new-threats-to-encryption"},"links":["https://t.co/xp8zJL9VIB","https://www.washingtonsun.com/technology/jamie-dimon-warns-senators-ai-new-threats-to-encryption"],"post_id":"2131102308843024399","post_url":"https://x.com/i/status/2131102308843024399","posted_at":"2026-12-10T19:02:39+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
-> In this interview, Daniela also says:
+> News: Several senators sound rattled after a closed-door briefing from Jamie Dimon &amp;amp; Brad Smith on how AI could undermine encryption
 >
-> "it is sort of a foundational tenet of liberal democracy: this idea that people should be able to express their views, and that the best forms of societies are ones in which people can respectfully argue, debate, and agree and disagree about lots of topics."
+> Andy Kim: “A crisis situation”
 >
-> But every journalist who covers Anthropic knows that the company strictly limits what their employees say publicly. For instance, Anthropic's head of public policy @SarahKHeck said "You can't do safety from second place." I know for a fact that there are Ants who have VERY strong feelings about that statement, but I have never seen those feelings voice publicly.&#32;
+> Cramer: “Legitimate concern about how quickly something really awful could happen”
 >
-> I agree with Daniela that open expression is a foundation of democracy. But open expression* *within the confines of Anthropic's Slack* doesn't cut it. It allows employees to feel their voices are being heard, but to the public, Anthropic's perspective is being overwhelmingly represented by execs like Daniela, Dario, and Sarah. By not speaking publicly, even through anonymity-protecting ways (e.g. talking on background to journalists), Ants are implicitly letting these execs speak for them.
->
-> The execs basically offer the employees a deal: we'll tell you lots of sensitive information and let you push back on us internally (we might even change our positions accordingly). If you leak, the deal is off.&#32;
->
-> If you think the most important thing is convincing Anthropic executives to behave differently or adopt different policies, then this deal can make sense. But where does that leave policymakers and the public? In the dark about something that they have a right to understand.&#32;
->
-> And for institutions as powerful as Anthropic, democracy needs non-public information about them from unofficial sources. I'm biased by my profession here, but it's also just literally true (see Dario's response to criticism following Politico publishing the Anthropic draft bill).&#32;
->
-> And if you think the fate of humanity really will come down to what is secretly decided inside one company, you should be working to change that situation, rather than trying to maximize your influence within the select group of deciders.
+> https://t.co/xp8zJL9VIB
 
-**Quote** · <https://x.com/i/status/2131057297786871962>
+**Reposted by** @GarrisonLovely · repost time unknown
 
-**Reposted by** @matthewktromp · repost time unknown
+**Jamie Dimon Warns Senators of AI’s New Threats to Encryption**
+
+<!-- radar-text link_card.description -->
+> The closed-door briefing brings new urgency to Congress’ attempts to regulate the quickly accelerating technology.
+
+**Links** · <https://t.co/xp8zJL9VIB> · <https://www.washingtonsun.com/technology/jamie-dimon-warns-senators-ai-new-threats-to-encryption>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
