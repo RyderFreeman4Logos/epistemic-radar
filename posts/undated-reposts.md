@@ -164959,7 +164959,7 @@
 
 ## [@epr510 · 2026-12-02T04:30:25+00:00](<https://x.com/i/status/2127983704148677067>)
 
-<!-- radar-post {"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"repost","post_id":"2127983704148677067","post_url":"https://x.com/i/status/2127983704148677067","posted_at":"2026-12-02T04:30:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"quote","post_id":"2127981041638150600","post_url":"https://x.com/i/status/2127981041638150600","posted_at":"2026-12-02T04:19:50+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2126543846108790913"},"quotes":"https://x.com/i/status/2127981041638150600","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"repost","post_id":"2127983704148677067","post_url":"https://x.com/i/status/2127983704148677067","posted_at":"2026-12-02T04:30:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"reply","post_id":"2127981041638150600","post_url":"https://x.com/i/status/2127981041638150600","posted_at":"2026-12-02T04:19:50+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2126543846108790913","reply_context":"link_only","reply_to":"https://x.com/i/status/2127978894276043207"},"quotes":"https://x.com/i/status/2127981041638150600","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > 与其相信AI会造出永动机时光机之类，不如关注一下AI对现实政治经济体系的冲击吧。AI这么强了，我们还需要那么多公务员吗？还需要美联储来殚精竭虑制定货币政策吗？还应该以管理物理海关的模式管理信息流动吗？还必须以管理印刷刊物的模式去管理学术和教育吗？…所有的领域都需要改革，这些旧的体系比椭圆曲线密码学更加脆弱也更加值得革命。但很多人只盯着密码学，认为在AI的威胁下我们必须放弃去中心化，反而投靠那些以几百年前的方式建立权威的传统中心化机构来维护所谓的安全，这是何其愚蠢的事情啊？你们那么相信AI的能力，为什么不相信这些旧的权威会在AI时代过时和瓦解，只相信密码学会瓦解呢？？
@@ -164972,6 +164972,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Guccylan 我说过了。AI只是加速科研，而不是让不可能变成可能。如果你认为「比特币早晚归零」，那么你合理地相信AI会让这个结局提早发生。而我更相信「比特币早晚上天」，那么AI也许让这个结局更早发生。我还认为信用货币早晚崩溃，美债危机早晚爆发，货币早晚需要新的锚。而我认为AI也可能让这些结局更早到来
+
+**Reply to** · <https://x.com/i/status/2127978894276043207>
 
 **Quote** · <https://x.com/i/status/2126543846108790913>
 
@@ -182386,6 +182388,15 @@
 **Reposted by** @AgentSparko · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg>
+
+## [@deanwball · 2026-12-10T14:24:36+00:00](<https://x.com/i/status/2131032337643159731>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131032337643159731","post_url":"https://x.com/i/status/2131032337643159731","posted_at":"2026-12-10T14:24:36+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> one of my new bits on panels is to say stuff like: “for too long, the ai policy bubble has focused on abstract, long-term risks like bias and misinformation at the expense of concrete, present-day risks like rogue agent collectives and autonomous superhuman cryptanalysis”
+
+**Reposted by** @danrobinson · repost time unknown
 
 ## [@ajaeger74 · 2026-12-10T14:34:50+00:00](<https://x.com/i/status/2131034913709216027>)
 
