@@ -182345,6 +182345,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg>
 
+## [@ajaeger74 · 2026-12-10T14:34:50+00:00](<https://x.com/i/status/2131034913709216027>)
+
+<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","media":[{"duration":62,"format":"video/mp4","height":1080,"id":"2131034533663313920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4","width":1920}],"post_id":"2131034913709216027","post_url":"https://x.com/i/status/2131034913709216027","posted_at":"2026-12-10T14:34:50+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> 𝗨𝗽𝗱𝗮𝘁𝗲: 𝘽𝙖𝙨𝙖𝙡𝙩 is now integrated into 𝙡𝙡𝙖𝙪𝙣𝙘𝙝𝙚𝙧!
+>
+> Blackwell users can launch and manage #Basalt from the same GUI as for llama.cpp and its clones - using all known features such as presets, GPU/ctx monitoring, inference build/update, integrated benchmarking and @huggingface model download with security scan of .basalt files.
+>
+> #localAI #llama #Blackwell #Nvidia
+>
+> Link in first reply 👇
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
