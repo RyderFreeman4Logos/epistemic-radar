@@ -181017,6 +181017,17 @@
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
 
+## [@DavidSKrueger · 2026-12-10T03:44:13+00:00](<https://x.com/i/status/2130871179628204199>)
+
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2130871179628204199","post_url":"https://x.com/i/status/2130871179628204199","posted_at":"2026-12-10T03:44:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Now that Obama has said it, can we agree that "this is a corporate hype scam" is a 100% bonified conspiracy theory?
+
+**Quote** · <https://x.com/i/status/2130317957096149020>
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
