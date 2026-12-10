@@ -179691,6 +179691,25 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@tongfeifan · 2026-12-09T06:33:25+00:00](<https://x.com/i/status/2130551373389566234>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130550587519541248","modified_at":"1970-01-01T00:00:00.000Z","title":"是的，我们拿下了 Product Hunt 榜一 "},"author":{"handle":"tongfeifan","id":"875303048","name":"Feifan"},"kind":"repost","links":["https://t.co/ErhyYW1gt8","https://x.com/i/article/2130550587519541248"],"post_id":"2130551373389566234","post_url":"https://x.com/i/status/2130551373389566234","posted_at":"2026-12-09T06:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/ErhyYW1gt8
+
+**Reposted by** @ElliotChen · repost time unknown
+
+**Links** · <https://t.co/ErhyYW1gt8> · <https://x.com/i/article/2130550587519541248>
+
+**Article** · 是的，我们拿下了 Product Hunt 榜一
+
+<!-- radar-text article.preview_text -->
+> 12 月 7 日下午，Product Hunt 12 月 6 日的日榜正式定格。
+> Mira 拿下了 #1 Product of the Day，最终票数 327 票。
+> 刷到榜单锁定的那一刻，脑子里冒出来的第一句话特别朴素：
+> 这几个月仗没白打。
+
 ## [@GlavoMeow · 2026-12-09T07:26:17+00:00](<https://x.com/i/status/2130564676773961888>)
 
 <!-- radar-post {"author":{"handle":"GlavoMeow","id":"855983153592246272","name":"Glavo"},"kind":"repost","post_id":"2130564676773961888","post_url":"https://x.com/i/status/2130564676773961888","posted_at":"2026-12-09T07:26:17+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -181786,6 +181805,37 @@
 **Quote** · <https://x.com/i/status/2130848668886745219>
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@AIEngineering_ · 2026-12-10T10:00:24+00:00](<https://x.com/i/status/2130965848839921840>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":892,"id":"2130963142754598912","type":"photo","url":"https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png","width":737}],"post_id":"2130965848839921840","post_url":"https://x.com/i/status/2130965848839921840","posted_at":"2026-12-10T10:00:24+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Half the AI stack in one Python library is crazy!
+>
+> txtai is an open-source AI framework for building semantic search, RAG applications, AI agents and multi-model workflows.
+>
+> At its core is an embeddings database that combines dense and sparse vector indexes, knowledge graphs and relational databases.
+>
+> Here's what you can do with it:
+>
+> • Build RAG and GraphRAG applications
+> • Search across text, images, audio and video
+> • Build autonomous agents with smolagents
+> • Connect multiple language models into workflows
+> • Generate and query knowledge graphs
+> • Run transcription, translation and summarization pipelines
+> • Expose your workflows through REST and MCP APIs
+>
+> It integrates with Hugging Face, llama.cpp and LiteLLM, with support for local execution and containerized deployments.
+>
+> It also includes 70+ example notebooks and applications covering everything from semantic search to speech-to-speech RAG.
+>
+> Open-source under Apache 2.0.
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png>
 
 ## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
 
