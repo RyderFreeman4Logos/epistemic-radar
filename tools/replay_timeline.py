@@ -1,5 +1,6 @@
 """Index dated posts already present in the producer's verified timeline pages."""
 import argparse
+from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 import ipaddress
@@ -9,6 +10,8 @@ from pathlib import Path
 import re
 import sqlite3
 import stat
+import sys
+from time import monotonic
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
@@ -75,19 +78,24 @@ def read_pages(archive, keys, end, *, coverage=False):
                 AND b.watch_key=json_extract(w.manifest,'$.watch.key')
             WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
                 AND b.watch_key IN (SELECT value FROM json_each(?))
-        ), heads AS (
-            SELECT w.id,max(a.started_at) AS last FROM windows w
-            JOIN daily_pages p ON p.window_id=w.id
-            JOIN daily_attempts a ON a.window_id=p.window_id AND a.attempt=p.attempt
-            WHERE p.page=1 AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
-                AND json_extract(p.evidence,'$.page.http_status')=200
-                AND json_type(p.evidence,'$.page.request_cursor')='null'
-            GROUP BY w.id
+        ), heads AS MATERIALIZED (
+            SELECT w.local_date,w.state,w.utc_end,EXISTS (
+                SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
+                WHERE a.window_id=w.id AND a.started_at>=w.utc_end
+                    AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
+                    AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+                    AND json_extract(p.evidence,'$.page.http_status')=200
+                    AND json_type(p.evidence,'$.page.request_cursor')='null'
+            ) AS postclose, CASE WHEN w.local_date=? THEN EXISTS (
+                SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
+                WHERE a.window_id=w.id AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
+                    AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+                    AND json_extract(p.evidence,'$.page.http_status')=200
+                    AND json_type(p.evidence,'$.page.request_cursor')='null'
+            ) ELSE 0 END AS open_head FROM windows w
         )
-        SELECT w.local_date,count(*),
-            sum(h.last IS NOT NULL AND (w.local_date=? OR h.last>=w.utc_end)),
-            sum(w.state='complete' AND h.last IS NOT NULL AND h.last>=w.utc_end)
-        FROM windows w LEFT JOIN heads h ON h.id=w.id GROUP BY w.local_date
+        SELECT local_date,count(*),sum(postclose OR open_head),sum(state='complete' AND postclose)
+        FROM heads GROUP BY local_date
     """
     sql = """
         SELECT DISTINCT coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')),
@@ -101,7 +109,7 @@ def read_pages(archive, keys, end, *, coverage=False):
           AND b.watch_key IN (SELECT value FROM json_each(?))
         ORDER BY 1,2
     """
-    with sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5) as db:
+    with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
         db.execute("BEGIN")
         args = [TIMEZONE, START.isoformat(), end.isoformat(), json.dumps(keys)]
@@ -366,7 +374,11 @@ def run(archive, watch_keys, output, *, compact=False):
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
     today = datetime.now(ZONE).date()
+    started = monotonic()
     pages, coverage = read_pages(archive, sorted(keys), today, coverage=compact)
+    if compact:
+        print(f"SQLite snapshot closed after {monotonic() - started:.1f}s, "
+              f"{len(pages)} page references", file=sys.stderr)
     # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
     days = {(START + timedelta(days=i)).isoformat(): {} for i in range((today - START).days + 1)}
     reposts = {}
