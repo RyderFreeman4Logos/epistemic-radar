@@ -182100,7 +182100,7 @@
 
 ## [@Alibaba_Qwen · 2026-12-10T10:21:11+00:00](<https://x.com/i/status/2130971078004724007>)
 
-<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.
@@ -182121,7 +182121,7 @@
 > - Blog:&#32;
 > https://t.co/8yBZvOQSJl
 
-**Reposted by** @mr_r0b0t · repost time unknown
+**Reposted by** @jun_song, @mr_r0b0t · repost time unknown
 
 **Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · <https://qwen.ai/blog?id=qwen-svg&amp;show-html=home> · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
 
@@ -182152,6 +182152,19 @@
 > If you haven’t yet, it’s time to start speaking up about the importance of protecting open-source AI!
 
 **Reposted by** @jun_song · repost time unknown
+
+## [@haochixiguu · 2026-12-10T12:03:54+00:00](<https://x.com/i/status/2130996926883782980>)
+
+<!-- radar-post {"author":{"handle":"haochixiguu","id":"2117157717945319425","name":"吃瓜群众"},"kind":"repost","links":["https://t.co/5J7MkBLjvE"],"media":[{"height":1262,"id":"2130996915257171968","type":"photo","url":"https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg","width":1280}],"post_id":"2130996926883782980","post_url":"https://x.com/i/status/2130996926883782980","posted_at":"2026-12-10T12:03:54+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> @jun_song https://t.co/5J7MkBLjvE
+
+**Reposted by** @jun_song · repost time unknown
+
+**Links** · <https://t.co/5J7MkBLjvE>
+
+**Media** · <https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg>
 
 ## [@Frenchie_ · 2026-12-10T13:49:14+00:00](<https://x.com/i/status/2131023436503740528>)
 
