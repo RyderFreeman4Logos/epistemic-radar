@@ -181938,6 +181938,23 @@
 
 **Quote** · <https://x.com/i/status/2130791104438222980>
 
+## [@Gorden_Sun · 2026-12-10T06:18:47+00:00](<https://x.com/i/status/2130910076911452325>)
+
+<!-- radar-post {"author":{"handle":"Gorden_Sun","id":"1657474831","name":"Gorden Sun"},"kind":"repost","links":["https://huggingface.co/google/magenta-realtime-3","https://t.co/5a0zwPMIkN","https://t.co/JKDhxcxsoF"],"media":[{"duration":92.716,"format":"video/mp4","height":1080,"id":"2130909925220188160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130909925220188160/img/LIL0TH-Tpr8s0kN2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130909925220188160/vid/avc1/1920x1080/WSXdZpxWTgSFukjT.mp4","width":1920}],"post_id":"2130910076911452325","post_url":"https://x.com/i/status/2130910076911452325","posted_at":"2026-12-10T06:18:47+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Magenta RealTime 3：谷歌开源的实时伴奏模型
+>
+> 你哼唱或者演奏时，这个模型可以实时给你生成伴奏音乐，支持指定风格和乐器。例如你在弹琴时，可以让它跟你生成贝斯和鼓点来伴奏
+>
+> 模型：https://t.co/JKDhxcxsoF https://t.co/5a0zwPMIkN
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://huggingface.co/google/magenta-realtime-3> · <https://t.co/5a0zwPMIkN> · <https://t.co/JKDhxcxsoF>
+
+**Media** · <https://video.twimg.com/amplify_video/2130909925220188160/vid/avc1/1920x1080/WSXdZpxWTgSFukjT.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130909925220188160/img/LIL0TH-Tpr8s0kN2.jpg>
+
 ## [@de2525255579281 · 2026-12-10T07:07:40+00:00](<https://x.com/i/status/2130922381141319923>)
 
 <!-- radar-post {"author":{"handle":"de2525255579281","id":"1897137543323521024","name":"de"},"kind":"repost","links":["https://t.co/fTVH7K7mqk"],"media":[{"duration":50.766,"format":"video/mp4","height":1920,"id":"2130922104514330624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130922104514330624/img/fDJf8T6RC0Wveq9w.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130922104514330624/vid/avc1/1080x1920/swP8hHXX8XTEKiJj.mp4","width":1080}],"post_id":"2130922381141319923","post_url":"https://x.com/i/status/2130922381141319923","posted_at":"2026-12-10T07:07:40+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -182460,6 +182477,33 @@
 <!-- radar-text article.preview_text -->
 > 今天被上面的图刷屏了，其实相关的产业结果我在今年9月份某中文社区的空间里我就分享过了。
 > 再给你们重复一遍任何账号的代充，都不是小孩子或者没有实力的人能做的，合规成本太高，一般人玩不转。
+
+## [@threeaus · 2026-12-10T16:02:01+00:00](<https://x.com/i/status/2131056853279015166>)
+
+<!-- radar-post {"author":{"handle":"threeaus","id":"2392383031","name":"陆三金"},"kind":"repost","links":["http://gamemp.weixin.qq.com/doc/minigame-helper/guide/skillhub-install.html","https://skillhub.cn/install/skillhub.md","https://t.co/Dr2mysj1jv","https://t.co/n5NNmkvan2"],"media":[{"height":744,"id":"2131056154558214144","type":"photo","url":"https://pbs.twimg.com/media/HZMISCDaMAA1wxv.jpg","width":3836},{"height":1254,"id":"2131056700883128320","type":"photo","url":"https://pbs.twimg.com/media/HZMIx1Ra0AAQZfS.jpg","width":2138},{"height":430,"id":"2131056711301754881","type":"photo","url":"https://pbs.twimg.com/media/HZMIycFacAEaLjM.png","width":430},{"height":430,"id":"2131056740619943936","type":"photo","url":"https://pbs.twimg.com/media/HZMI0JTagAAjLat.png","width":430}],"post_id":"2131056853279015166","post_url":"https://x.com/i/status/2131056853279015166","posted_at":"2026-12-10T16:02:01+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 强烈建议所有在开发微信小游戏的朋友都去试一下昨天官方推出的 skill，用来上传游戏、过认证实在是太方便了。
+>
+> 根本不用看攻略，或者查资料和摸索了。
+>
+> 全部交给 agent，直接把大多数活儿给你干了，你只需要扫几个码，按照 agent 指引干点杂活儿就行了。
+>
+> 终于可以摆脱微信这个难用以及有点卡卡的后台操作了。
+>
+> 自从用了 skill，腰不酸了，腿不疼了，一口气也能上传三个游戏了。
+>
+> skill 地址在这里：https://t.co/Dr2mysj1jv
+>
+> 或者给你的 agent 贴下面这段话：
+>
+> 请按 https://t.co/n5NNmkvan2 的说明，将 @tencent-adm/weixin-minigame-helper 安装到当前助手的 Skills 目录。然后运行 npm install --global @weadmin/minigame-helper，并用 minigame-helper --version 验证 CLI。
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <http://gamemp.weixin.qq.com/doc/minigame-helper/guide/skillhub-install.html> · <https://skillhub.cn/install/skillhub.md> · <https://t.co/Dr2mysj1jv> · <https://t.co/n5NNmkvan2>
+
+**Media** · <https://pbs.twimg.com/media/HZMISCDaMAA1wxv.jpg> · <https://pbs.twimg.com/media/HZMIx1Ra0AAQZfS.jpg> · <https://pbs.twimg.com/media/HZMIycFacAEaLjM.png> · <https://pbs.twimg.com/media/HZMI0JTagAAjLat.png>
 
 ## [@BethMayBarnes · 2026-12-10T16:37:25+00:00](<https://x.com/i/status/2131065762546888976>)
 
