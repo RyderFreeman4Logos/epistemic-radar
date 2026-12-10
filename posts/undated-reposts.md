@@ -182414,6 +182414,19 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@Jackywine · 2026-12-10T14:30:40+00:00](<https://x.com/i/status/2131033864202309917>)
+
+<!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","post_id":"2131033864202309917","post_url":"https://x.com/i/status/2131033864202309917","posted_at":"2026-12-10T14:30:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131021912281338347","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 这几天是神仙打架，直出 45s 的字节旗下全新模型 Seedance2.6 来了
+>
+> 看起来是压着 HappyWan 打啊
+
+**Quote** · <https://x.com/i/status/2131021912281338347>
+
+**Reposted by** @wquguru · repost time unknown
+
 ## [@ajaeger74 · 2026-12-10T14:34:50+00:00](<https://x.com/i/status/2131034913709216027>)
 
 <!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","media":[{"duration":62,"format":"video/mp4","height":1080,"id":"2131034533663313920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4","width":1920}],"post_id":"2131034913709216027","post_url":"https://x.com/i/status/2131034913709216027","posted_at":"2026-12-10T14:34:50+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
