@@ -117874,7 +117874,7 @@
 
 ## [@wenjie8964 · 2026-11-07T14:58:06+00:00](<https://x.com/i/status/2119081966872223963>)
 
-<!-- radar-post {"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"repost","post_id":"2119081966872223963","post_url":"https://x.com/i/status/2119081966872223963","posted_at":"2026-11-07T14:58:06+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2119041095162359808","modified_at":"1970-01-01T00:00:00.000Z","title":"民主集中制为什么看上去像是个骗局？"},"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"original","links":["https://t.co/ZRGkJv2cY5","https://x.com/i/article/2119041095162359808"],"post_id":"2119050126732009584","post_url":"https://x.com/i/status/2119050126732009584","posted_at":"2026-11-07T12:51:34+00:00"},"quotes":"https://x.com/i/status/2119050126732009584","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"repost","post_id":"2119081966872223963","post_url":"https://x.com/i/status/2119081966872223963","posted_at":"2026-11-07T14:58:06+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-07T12:51:34.000Z","id":"2119041095162359808","modified_at":"2026-11-08T05:49:54.000Z","title":"民主集中制为什么看上去像是个骗局？"},"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"original","links":["https://t.co/ZRGkJv2cY5","https://x.com/i/article/2119041095162359808"],"post_id":"2119050126732009584","post_url":"https://x.com/i/status/2119050126732009584","posted_at":"2026-11-07T12:51:34+00:00"},"quotes":"https://x.com/i/status/2119050126732009584","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 1904年，托洛茨基在《我们的政治任务》中提出了一个著名的警告：党组织可能代替整个党，中央委员会可能代替党组织，最终由一个独裁者代替中央委员会。这是对列宁主义政党可能发生的组织权力层层替代的预警。
@@ -122037,7 +122037,7 @@
 
 ## [@WeipingQin · 2026-11-10T16:02:26+00:00](<https://x.com/i/status/2120185322885542363>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2120183487655264256","modified_at":"1970-01-01T00:00:00.000Z","title":"从美国海军退伍军人到学区公共事务参与者：秦伟平积极参与Katy ISD社区教育，筹备2027年学区董事选举"},"author":{"handle":"WeipingQin","id":"1391650303","name":"Weiping “George” Qin 秦偉平"},"kind":"repost","links":["https://t.co/QKQX4ggKxn","https://x.com/i/article/2120183487655264256"],"post_id":"2120185322885542363","post_url":"https://x.com/i/status/2120185322885542363","posted_at":"2026-11-10T16:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-10T16:02:26.000Z","id":"2120183487655264256","modified_at":"2026-11-10T16:02:26.000Z","title":"从美国海军退伍军人到学区公共事务参与者：秦伟平积极参与Katy ISD社区教育，筹备2027年学区董事选举"},"author":{"handle":"WeipingQin","id":"1391650303","name":"Weiping “George” Qin 秦偉平"},"kind":"repost","links":["https://t.co/QKQX4ggKxn","https://x.com/i/article/2120183487655264256"],"post_id":"2120185322885542363","post_url":"https://x.com/i/status/2120185322885542363","posted_at":"2026-11-10T16:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/QKQX4ggKxn
@@ -181131,6 +181131,23 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130820726659698688/vid/avc1/1080x1350/-FSIqbcqtohlTwZs.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130820726659698688/img/_JM8eWE9SKoiMH5I.jpg>
 
+## [@SnehaRevanur · 2026-12-10T01:04:35+00:00](<https://x.com/i/status/2130831008140513782>)
+
+<!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","media":[{"height":1082,"id":"2130831004567035904","type":"photo","url":"https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg","width":1008}],"post_id":"2130831008140513782","post_url":"https://x.com/i/status/2130831008140513782","posted_at":"2026-12-10T01:04:35+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> I'm honored to serve my home state and support California Governor-elect @XavierBecerra on his Transition Advisory Committee.
+>
+> XB has been elected to lead California until 2031 (!). I believe that AI will be the defining issue of his term, and that the decisions he makes will be some of the most important in history. Not just for California, but for the world.
+>
+> I'm excited by the seriousness and urgency XB feels. We need action in weeks to months, and I think he has what it takes to hit the ground running starting January 4, 2027.
+>
+> Encode AI and I - in addition to our work in other states and nationally - are ready too. We want to help Governor-elect Becerra, bring the best experts to his side, and remind the world what government can do in times of crisis. I'm very grateful for his faith in me!
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg>
+
 ## [@aaronscher · 2026-12-10T01:19:27+00:00](<https://x.com/i/status/2130834748993900551>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2130834748993900551","post_url":"https://x.com/i/status/2130834748993900551","posted_at":"2026-12-10T01:19:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -181424,6 +181441,49 @@
 > Since A\ cares about free speech so much, surely lots of A\ employees are going to point this out right? Right?
 
 **Quote** · <https://x.com/i/status/2130791104438222980>
+
+## [@de2525255579281 · 2026-12-10T07:07:40+00:00](<https://x.com/i/status/2130922381141319923>)
+
+<!-- radar-post {"author":{"handle":"de2525255579281","id":"1897137543323521024","name":"de"},"kind":"repost","links":["https://t.co/fTVH7K7mqk"],"media":[{"duration":50.766,"format":"video/mp4","height":1920,"id":"2130922104514330624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130922104514330624/img/fDJf8T6RC0Wveq9w.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130922104514330624/vid/avc1/1080x1920/swP8hHXX8XTEKiJj.mp4","width":1080}],"post_id":"2130922381141319923","post_url":"https://x.com/i/status/2130922381141319923","posted_at":"2026-12-10T07:07:40+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> @Pluvio9yte 来交作业了 https://t.co/fTVH7K7mqk
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/fTVH7K7mqk>
+
+**Media** · <https://video.twimg.com/amplify_video/2130922104514330624/vid/avc1/1080x1920/swP8hHXX8XTEKiJj.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130922104514330624/img/fDJf8T6RC0Wveq9w.jpg>
+
+## [@bozhou_ai · 2026-12-10T08:14:15+00:00](<https://x.com/i/status/2130939133535432908>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130936761039953920","modified_at":"1970-01-01T00:00:00.000Z","title":"教你如何判断你的住宅 IP 是不是真的"},"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["https://t.co/lJmeygX5p0","https://x.com/i/article/2130936761039953920"],"post_id":"2130939133535432908","post_url":"https://x.com/i/status/2130939133535432908","posted_at":"2026-12-10T08:14:15+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/lJmeygX5p0
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/lJmeygX5p0> · <https://x.com/i/article/2130936761039953920>
+
+**Article** · 教你如何判断你的住宅 IP 是不是真的
+
+<!-- radar-text article.preview_text -->
+> ·最近大家用 Claude 的时候，总想买一个干净的住宅 IP，结果经常花了大价钱买回来反而没什么用，该跳验证还是跳验证。那么今天我就教你如何判断你的住宅 IP 是不是真的，一共分为 4 关。
+> 很多人买之前也会顺手查一下
+
+## [@Sumanth_077 · 2026-12-10T08:55:36+00:00](<https://x.com/i/status/2130949540257878080>)
+
+<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","links":["https://github.com/Sumanth077/Hands-On-AI-Engineering","https://t.co/bceBGzigAB"],"post_id":"2130949540257878080","post_url":"https://x.com/i/status/2130949540257878080","posted_at":"2026-12-10T08:55:36+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> ai/ml engineers and students thank me later
+>
+> https://t.co/bceBGzigAB
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Links** · <https://github.com/Sumanth077/Hands-On-AI-Engineering> · <https://t.co/bceBGzigAB>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
