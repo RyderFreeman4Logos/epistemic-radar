@@ -181615,6 +181615,26 @@
 
 **Links** · <https://github.com/Sumanth077/Hands-On-AI-Engineering> · <https://t.co/bceBGzigAB>
 
+## [@DieHardChips · 2026-12-10T08:59:37+00:00](<https://x.com/i/status/2130950550523174991>)
+
+<!-- radar-post {"author":{"handle":"DieHardChips","id":"2090629854043738112","name":"DieHardChips"},"kind":"repost","post_id":"2130950550523174991","post_url":"https://x.com/i/status/2130950550523174991","posted_at":"2026-12-10T08:59:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130827707248415145","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 1/ Spent time going through all of @damnang's research notes (Mar-Dec 2026) and scoring the calls against actual price moves. My honest take 🧵
+
+**Quote** · <https://x.com/i/status/2130827707248415145>
+
+**Reposted by** @damnang2 · repost time unknown
+
+## [@DieHardChips · 2026-12-10T08:59:55+00:00](<https://x.com/i/status/2130950628608471528>)
+
+<!-- radar-post {"author":{"handle":"DieHardChips","id":"2090629854043738112","name":"DieHardChips"},"kind":"repost","post_id":"2130950628608471528","post_url":"https://x.com/i/status/2130950628608471528","posted_at":"2026-12-10T08:59:55+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @Damnang 2/ The strengths are real. He was early on MRVL (~$90), AMD (~$207), AEHR and CSCO, and AMD is still ~2x. His skeptic calls (LWLG, Cerebras, Sivers, STM) aged very well. He has an engineer's eye for what is hype and what is physics.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@app_sail · 2026-12-10T09:01:11+00:00](<https://x.com/i/status/2130950945576292373>)
 
 <!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","links":["https://aihubmix.com/cloud?aff=9ZXX","https://t.co/nNxy73APHW"],"media":[{"height":344,"id":"2130950373674487808","type":"photo","url":"https://pbs.twimg.com/media/HZKoExjakAA2M4e.jpg","width":344}],"post_id":"2130950945576292373","post_url":"https://x.com/i/status/2130950945576292373","posted_at":"2026-12-10T09:01:11+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -181709,6 +181729,30 @@
 **Links** · <https://t.co/qpA6eJSOiq>
 
 **Media** · <https://video.twimg.com/amplify_video/2130946180158783488/vid/avc1/1920x1080/0OQIso1x3f37h3nV.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130946180158783488/img/qrdRvfcsGO6GMEFg.jpg>
+
+## [@sssjeffpu · 2026-12-10T09:29:08+00:00](<https://x.com/i/status/2130957982179774870>)
+
+<!-- radar-post {"author":{"handle":"sssjeffpu","id":"1907822568314441728","name":"Jeff Pu"},"kind":"repost","post_id":"2130957982179774870","post_url":"https://x.com/i/status/2130957982179774870","posted_at":"2026-12-10T09:29:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130848668886745219","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Broadcom (AVGO US) – Key Points&#32;
+>
+> 📈Takeaways
+> •Strong F4Q26 results + lifted FY27 AI revenue guidance to $125bn (from $115bn) → Drove after-hours (mild) strength amid low expectations
+> •F4Q26: Revenue $35.4bn (+97% YoY), non-GAAP EPS $3.9 → Semi solutions $26.5bn (+140% YoY), AI semi $22.3bn
+> •F1Q27 guide: Revenue $38.7bn (+100% YoY, above cons.) → AI semi $26bn (+209% YoY) → GM down to 71% on rising XPU mix; OPM maintained at 66%
+> •AI confidence underpinned by XPU pipeline &amp; LPS visibility → Engaged with all five frontier model builders → Expect to ship four XPUs to four customers in FY27, at least five XPUs in FY28 → Tracking ~40 deployment sites for 2028; working closely with customers
+>
+> 👀 View on pipeline → Constructive on Anthropic; OpenAI’s ~$130bn cash buffer.
+> •Expect meaningful v10 win (likely Merope + earlier 448G SerDes for Quilfish)
+> •v8i/v8i Max remains mainstream volume in 2027/28
+> •OpenAI ASIC solid build for Jelepeno, followed by Serrano in late-2027
+>
+> #avgo #google #tpu #openai
+
+**Quote** · <https://x.com/i/status/2130848668886745219>
+
+**Reposted by** @damnang2 · repost time unknown
 
 ## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
 
