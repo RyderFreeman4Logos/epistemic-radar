@@ -179312,6 +179312,36 @@
 
 **Reposted by** @EvanHub, @DarioAmodei · repost time unknown
 
+## [@jichunsheng · 2026-12-08T23:39:05+00:00](<https://x.com/i/status/2130447101096317194>)
+
+<!-- radar-post {"author":{"handle":"jichunsheng","id":"1547289009201844228","name":"紀春生"},"kind":"repost","links":["https://t.co/gBC5PMGadB","https://t.co/gBgQaxDmIU","https://www.gofundme.com/f/in-memory-of-shaoling-huang"],"media":[{"height":1190,"id":"2130446963480862720","type":"photo","url":"https://pbs.twimg.com/media/HZDeOccWIAAEmIW.jpg","width":964},{"height":858,"id":"2130446982044876800","type":"photo","url":"https://pbs.twimg.com/media/HZDePhmWgAA7ADT.png","width":882}],"post_id":"2130447101096317194","post_url":"https://x.com/i/status/2130447101096317194","posted_at":"2026-12-08T23:39:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jichunsheng","id":"1547289009201844228","name":"紀春生"},"kind":"original","media":[{"height":1305,"id":"2129071347397468160","type":"photo","url":"https://pbs.twimg.com/media/HYv7HDMWoAAaZek.jpg","width":1520}],"post_id":"2129071553836941461","post_url":"https://x.com/i/status/2129071553836941461","posted_at":"2026-12-05T04:33:09+00:00"},"quotes":"https://x.com/i/status/2129071553836941461","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+
+<!-- radar-text text -->
+> 大家关心梁杰才的同时， 也可以关注一下黄少玲Shaoling Huang的案子，她的Gofundme目前筹款已到16万。有位好人匿名捐了2万。
+>
+> https://t.co/gBgQaxDmIU https://t.co/gBC5PMGadB
+
+**Quote** · <https://x.com/i/status/2129071553836941461>
+
+**Reposted by** @SydneyDaddy1 · repost time unknown
+
+**Links** · <https://t.co/gBC5PMGadB> · <https://t.co/gBgQaxDmIU> · <https://www.gofundme.com/f/in-memory-of-shaoling-huang>
+
+**Media** · <https://pbs.twimg.com/media/HZDeOccWIAAEmIW.jpg> · <https://pbs.twimg.com/media/HZDePhmWgAA7ADT.png>
+
+**Quoted post** · @jichunsheng
+
+<!-- radar-text quote_post.text -->
+> 纽约皇后区检方今天布了法拉盛按摩店女工被杀案的细节。
+>
+> 11月6日下午，54岁的无家可归男子Zhordrack Blodywon走进法拉盛164街一家按摩店，当时39岁的华裔女工黄少玲（Shao Ling Huang）一个人在店里。他猥亵了她，抢走她的手机等财物，还捅了她大约77刀，她左手两根手指几乎被砍断。他在店里待了不到30分钟就离开了，约9分钟后同事赶到，发现她倒在血泊中，已经身亡。
+>
+> 三天后警方在East Elmhurst将Blodywon逮捕，当时他身上带着大号菜刀和2000美元现金，裤子上像是有血迹。大陪审团以三项一级谋杀罪，以及性侵、抢劫等罪名对他进行起诉，最高可判终身监禁且不得假释。
+>
+> 检方当天在提审时还披露，Blodywon于 2012年在法拉盛一家按摩店持枪强奸了一名55岁的亚裔女性，几天后又在另一家按摩店持枪抢劫。。2016年他被判强奸和入室盗窃罪成立，刑期12年，他在州监狱服刑八年多后，于2024年获得假释，假释期要到2034年。今年10月他和假释官失去联系，一个月后就发生了这起命案。
+
+**Media** · <https://pbs.twimg.com/media/HYv7HDMWoAAaZek.jpg>
+
 ## [@aaronscher · 2026-12-08T23:39:35+00:00](<https://x.com/i/status/2130447229122912757>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","links":["https://t.co/QSUvUPYgXo","https://techgov.intelligence.org/blog/sub-existential-ai-harms-we-might-see-in-the-next-year"],"post_id":"2130447229122912757","post_url":"https://x.com/i/status/2130447229122912757","posted_at":"2026-12-08T23:39:35+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -180916,6 +180946,17 @@
 > Disarmament experts urged AI developers to establish clear red lines to define the technology’s dangers.
 
 **Links** · <https://t.co/4rdlIlmovC> · <https://wapo.st/4BrvuEx>
+
+## [@ChanaMessinger · 2026-12-10T01:31:11+00:00](<https://x.com/i/status/2130837699435336189>)
+
+<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form","https://t.co/7nVgFZ8dL0"],"post_id":"2130837699435336189","post_url":"https://x.com/i/status/2130837699435336189","posted_at":"2026-12-10T01:31:11+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Hill AI policy roles are a huge deal right now, and an amazing opportunity to have a ton of impact. If you're interested you can fill out this form: https://t.co/7nVgFZ8dL0
+
+**Reposted by** @So8res · repost time unknown
+
+**Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
