@@ -177776,6 +177776,33 @@
 
 **Links** · <https://t.co/cLsIauDsN1> · <https://x.com/KelseyTuoc/status/2130107248286548021>
 
+## [@andymoriaty · 2026-12-08T12:27:01+00:00](<https://x.com/i/status/2130277969692344792>)
+
+<!-- radar-post {"author":{"handle":"andymoriaty","id":"2007154410452070401","name":"Random"},"kind":"repost","links":["https://c.org/6WWLZLCP6n","https://c.org/RkWC9skjJ4","https://t.co/JOAvQZdSZP","https://t.co/Pf0LakC2yc","https://t.co/ZTCzYaIDHs"],"media":[{"height":1402,"id":"2130277965464289280","type":"photo","url":"https://pbs.twimg.com/media/HZBEhdxXQAAFVVX.jpg","width":1122},{"height":2048,"id":"2130277965439062016","type":"photo","url":"https://pbs.twimg.com/media/HZBEhdrWUAA2Lyx.jpg","width":945},{"height":2048,"id":"2130277965472669697","type":"photo","url":"https://pbs.twimg.com/media/HZBEhdzXIAEmaHX.jpg","width":945}],"post_id":"2130277969692344792","post_url":"https://x.com/i/status/2130277969692344792","posted_at":"2026-12-08T12:27:01+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 🔗 联名请愿地址：
+> https://t.co/JOAvQZdSZP
+> https://t.co/Pf0LakC2yc
+> 这两个是两份不一样的请愿
+>
+> 复制上方链接，在浏览器中打开即可参与签名。希望大家能花一分钟，为公正发声。
+>
+> “水利万物而不争”
+> 水亦惊涛而覆舟
+> 成为那片微不足道的雪花
+> 加入伟大的雪崩
+>
+> 我恨明月不照我
+> 我自换新月
+> 我自照人间 https://t.co/ZTCzYaIDHs
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://c.org/6WWLZLCP6n> · <https://c.org/RkWC9skjJ4> · <https://t.co/JOAvQZdSZP> · <https://t.co/Pf0LakC2yc> · <https://t.co/ZTCzYaIDHs>
+
+**Media** · <https://pbs.twimg.com/media/HZBEhdxXQAAFVVX.jpg> · <https://pbs.twimg.com/media/HZBEhdrWUAA2Lyx.jpg> · <https://pbs.twimg.com/media/HZBEhdzXIAEmaHX.jpg>
+
 ## [@alexaronson · 2026-12-08T12:36:11+00:00](<https://x.com/i/status/2130280278321234278>)
 
 <!-- radar-post {"author":{"handle":"alexaronson","id":"61854365","name":"Alex Aronson"},"kind":"repost","post_id":"2130280278321234278","post_url":"https://x.com/i/status/2130280278321234278","posted_at":"2026-12-08T12:36:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -179553,6 +179580,21 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@Jackywine · 2026-12-09T06:04:55+00:00](<https://x.com/i/status/2130544198126592124>)
+
+<!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","links":["https://t.co/6vSJteUaur"],"media":[{"height":1152,"id":"2130544168498032640","type":"photo","url":"https://pbs.twimg.com/media/HZE2ohWa8AAD8Ik.jpg","width":1728}],"post_id":"2130544198126592124","post_url":"https://x.com/i/status/2130544198126592124","posted_at":"2026-12-09T06:04:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130534627404030273","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 我们以为的 AI 转型，是 AI 帮助每一层级的人，实际上： https://t.co/6vSJteUaur
+
+**Quote** · <https://x.com/i/status/2130534627404030273>
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/6vSJteUaur>
+
+**Media** · <https://pbs.twimg.com/media/HZE2ohWa8AAD8Ik.jpg>
+
 ## [@anion_ex · 2026-12-09T06:05:47+00:00](<https://x.com/i/status/2130544415945216059>)
 
 <!-- radar-post {"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"repost","links":["https://t.co/4YtwiRd5wu","https://t.co/qUIC2rWhSi","https://x.com/anion_ex/status/2130382480750637242","https://x.com/rikard_io/status/2130413584966365362"],"media":[{"duration":60.4,"format":"video/mp4","height":1080,"id":"2130543085709111296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130543085709111296/img/eSbrId9HgEU2kbPj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130543085709111296/vid/avc1/1920x1080/fFPH8FgxBK6vG-ki.mp4","width":1920}],"post_id":"2130544415945216059","post_url":"https://x.com/i/status/2130544415945216059","posted_at":"2026-12-09T06:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"anion_ex","id":"1726435224345800704","name":"anionex"},"kind":"quote","link_card":{"title":"Image Generators are Generalist Vision Learners","url":"https://arxiv.org/abs/2604.20329"},"links":["https://arxiv.org/abs/2604.20329","https://t.co/aKhZtUAAsh","https://t.co/oSO2DPph5r","https://x.com/songyoupeng/status/2130352899301728466"],"post_id":"2130382480750637242","post_url":"https://x.com/i/status/2130382480750637242","posted_at":"2026-12-08T19:22:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130352899301728466"},"quotes":"https://x.com/i/status/2130382480750637242","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -180872,6 +180914,30 @@
 
 **Media** · <https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg>
 
+## [@ctbeiser · 2026-12-09T21:52:14+00:00](<https://x.com/i/status/2130782598578442275>)
+
+<!-- radar-post {"author":{"handle":"ctbeiser","id":"18538228","name":"Chris Beiser"},"kind":"repost","links":["https://t.co/YHS49hf6Vk"],"media":[{"height":3066,"id":"2130782344139407360","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKwagAA9ar0.jpg","width":4096},{"height":3066,"id":"2130782344135200768","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaUAAyTcz.jpg","width":4096},{"height":2621,"id":"2130782344156180480","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK0acAAeEqq.jpg","width":2621},{"height":2621,"id":"2130782344126795776","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKtaEAAK8W9.jpg","width":2621},{"height":3276,"id":"2130782344131026944","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKuaoAABWTV.jpg","width":3276},{"height":2621,"id":"2130782344164655104","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK2bwAAVs3c.jpg","width":2621},{"height":2621,"id":"2130782344143626240","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKxa4AATr59.jpg","width":2621},{"height":2621,"id":"2130782344135221248","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaoAAO2Qh.jpg","width":2621}],"post_id":"2130782598578442275","post_url":"https://x.com/i/status/2130782598578442275","posted_at":"2026-12-09T21:52:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"midjourney","id":"1307056292465274880","name":"Midjourney"},"kind":"original","links":["https://t.co/fjSvYjyi6e"],"media":[{"height":2753,"id":"2130758712033988608","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg","width":4096},{"height":3181,"id":"2130758712025628673","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg","width":3209},{"height":2122,"id":"2130758740144173056","type":"photo","url":"https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg","width":4096},{"height":2113,"id":"2130758799556493312","type":"photo","url":"https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg","width":4096}],"post_id":"2130759354194518145","post_url":"https://x.com/i/status/2130759354194518145","posted_at":"2026-12-09T20:19:52+00:00"},"quotes":"https://x.com/i/status/2130759354194518145","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> It's a good model. https://t.co/YHS49hf6Vk
+
+**Quote** · <https://x.com/i/status/2130759354194518145>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/YHS49hf6Vk>
+
+**Media** · <https://pbs.twimg.com/media/HZIPQKwagAA9ar0.jpg> · <https://pbs.twimg.com/media/HZIPQKvaUAAyTcz.jpg> · <https://pbs.twimg.com/media/HZIPQK0acAAeEqq.jpg> · <https://pbs.twimg.com/media/HZIPQKtaEAAK8W9.jpg> · <https://pbs.twimg.com/media/HZIPQKuaoAABWTV.jpg> · <https://pbs.twimg.com/media/HZIPQK2bwAAVs3c.jpg> · <https://pbs.twimg.com/media/HZIPQKxa4AATr59.jpg> · <https://pbs.twimg.com/media/HZIPQKvaoAAO2Qh.jpg>
+
+**Quoted post** · @midjourney
+
+<!-- radar-text quote_post.text -->
+> Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and "thinking mode" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e
+
+**Links** · <https://t.co/fjSvYjyi6e>
+
+**Media** · <https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg> · <https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg> · <https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg> · <https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg>
+
 ## [@tuttihq · 2026-12-09T22:00:27+00:00](<https://x.com/i/status/2130784667058188467>)
 
 <!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130784661521801216","modified_at":"1970-01-01T00:00:00.000Z","title":"Product launch checklist for X (Twitter): What happens in the first 72 hours"},"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://t.co/z0BVCcrkIK","https://x.com/i/article/2130784661521801216"],"post_id":"2130784667058188467","post_url":"https://x.com/i/status/2130784667058188467","posted_at":"2026-12-09T22:00:27+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
@@ -181030,6 +181096,21 @@
 **Quote** · <https://x.com/i/status/2130766059947036994>
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@diegohaz · 2026-12-10T00:24:36+00:00](<https://x.com/i/status/2130820943236730979>)
+
+<!-- radar-post {"author":{"handle":"diegohaz","id":"56391956","name":"Haz"},"kind":"repost","links":["https://t.co/FdkKijjGOr"],"media":[{"duration":49.8,"format":"video/mp4","height":1350,"id":"2130820726659698688","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130820726659698688/img/_JM8eWE9SKoiMH5I.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130820726659698688/vid/avc1/1080x1350/-FSIqbcqtohlTwZs.mp4","width":1080}],"post_id":"2130820943236730979","post_url":"https://x.com/i/status/2130820943236730979","posted_at":"2026-12-10T00:24:36+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> It's amazing what modern CSS can do.
+>
+> A checkbox card that cuts its corner around its check, with border-shape and polygon(round). Every value comes from the check size and the gap, so the cut scales with the text. https://t.co/FdkKijjGOr
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/FdkKijjGOr>
+
+**Media** · <https://video.twimg.com/amplify_video/2130820726659698688/vid/avc1/1080x1350/-FSIqbcqtohlTwZs.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130820726659698688/img/_JM8eWE9SKoiMH5I.jpg>
 
 ## [@aaronscher · 2026-12-10T01:19:27+00:00](<https://x.com/i/status/2130834748993900551>)
 
