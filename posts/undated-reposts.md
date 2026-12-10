@@ -166537,26 +166537,6 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2128281702040821760/vid/avc1/1080x1920/X8DPMit9SL4SMTlX.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2128281702040821760/img/bi6GKCwDijTUxpki.jpg>
 
-## [@allTheYud · 2026-12-03T00:53:19+00:00](<https://x.com/i/status/2128291455706042389>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","links":["https://t.co/1Rhh3uEgqH","https://t.co/4wzemHnJs5","https://x.com/allTheYud/status/2097405619720573334"],"media":[{"height":78,"id":"2128291389448552448","type":"photo","url":"https://pbs.twimg.com/media/HYk1vhaagAAwnBn.png","width":591}],"post_id":"2128291455706042389","post_url":"https://x.com/i/status/2128291455706042389","posted_at":"2026-12-03T00:53:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"original","post_id":"2097405619720573334","post_url":"https://x.com/i/status/2097405619720573334","posted_at":"2026-09-08T19:24:02+00:00"},"quotes":"https://x.com/i/status/2097405619720573334","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> @ValerioCapraro Every time. https://t.co/4wzemHnJs5 https://t.co/1Rhh3uEgqH
-
-**Quote** · <https://x.com/i/status/2097405619720573334>
-
-**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
-
-**Links** · <https://t.co/1Rhh3uEgqH> · <https://t.co/4wzemHnJs5> · <https://x.com/allTheYud/status/2097405619720573334>
-
-**Media** · <https://pbs.twimg.com/media/HYk1vhaagAAwnBn.png>
-
-**Quoted post** · @allTheYud
-
-<!-- radar-text quote_post.text -->
-> "What LLMs Still Can't Do: An 18-Month  Academic Study of Llama 3.2 Submitted For Publication Six Months Earlier"
-
 ## [@Dareasmunhoz · 2026-12-03T00:56:39+00:00](<https://x.com/i/status/2128292294679818381>)
 
 <!-- radar-post {"author":{"handle":"Dareasmunhoz","id":"1555684756309917697","name":"Diego Areas Munhoz"},"kind":"repost","post_id":"2128292294679818381","post_url":"https://x.com/i/status/2128292294679818381","posted_at":"2026-12-03T00:56:39+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
