@@ -167978,7 +167978,7 @@
 
 ## [@banrsinow · 2026-12-03T19:36:15+00:00](<https://x.com/i/status/2128574051270496266>)
 
-<!-- radar-post {"author":{"handle":"banrsinow","id":"2123554428947152896","name":"Ban RSI"},"kind":"repost","link_card":{"title":"Ban RSI · Sacramento rally, Monday, Dec 7","url":"http://PacingAI.ca"},"links":["http://PacingAI.ca","https://t.co/okUHgTaT3k"],"post_id":"2128574051270496266","post_url":"https://x.com/i/status/2128574051270496266","posted_at":"2026-12-03T19:36:15+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"banrsinow","id":"2123554428947152896","name":"Ban RSI"},"kind":"repost","link_card":{"title":"Ban RSI","url":"http://PacingAI.ca"},"links":["http://PacingAI.ca","https://t.co/okUHgTaT3k"],"post_id":"2128574051270496266","post_url":"https://x.com/i/status/2128574051270496266","posted_at":"2026-12-03T19:36:15+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Rally Monday, Dec 7th at 11am outside the CA Capitol in Sacramento
@@ -167991,10 +167991,10 @@
 
 **Reposted by** @matthewktromp, @DKokotajlo · repost time unknown
 
-**Ban RSI · Sacramento rally, Monday, Dec 7**
+**Ban RSI**
 
 <!-- radar-text link_card.description -->
-> Ban RSI rally in Capitol Park, east side of the California State Capitol, Sacramento, Monday, Dec 7 at 11am.
+> Ban recursive self-improvement. AI companies use AI to build better AI. Runaway AI self-improvement endangers humanity.
 
 **Links** · <http://PacingAI.ca> · <https://t.co/okUHgTaT3k>
 
@@ -180807,7 +180807,7 @@
 
 ## [@DaveRBanerjee · 2026-12-09T19:46:45+00:00](<https://x.com/i/status/2130751019575337143>)
 
-<!-- radar-post {"author":{"handle":"DaveRBanerjee","id":"1283243967392493571","name":"Dave Banerjee"},"kind":"repost","links":["https://t.co/KmsClL2WUW"],"media":[{"duration":12.4,"format":"video/mp4","height":580,"id":"2130751011199356928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130751011199356928/vid/avc1/720x580/pAeQzzoSFwZ97Oe9.mp4","width":720}],"post_id":"2130751019575337143","post_url":"https://x.com/i/status/2130751019575337143","posted_at":"2026-12-09T19:46:45+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"DaveRBanerjee","id":"1283243967392493571","name":"Dave Banerjee"},"kind":"repost","links":["https://t.co/KmsClL2WUW"],"media":[{"duration":12.4,"format":"video/mp4","height":580,"id":"2130751011199356928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130751011199356928/img/u8imDIr92k9it3e3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130751011199356928/vid/avc1/720x580/pAeQzzoSFwZ97Oe9.mp4","width":720}],"post_id":"2130751019575337143","post_url":"https://x.com/i/status/2130751019575337143","posted_at":"2026-12-09T19:46:45+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > What if a frontier AI model inside a top American AI company was secretly loyal to a foreign adversary?
@@ -180816,7 +180816,7 @@
 >
 > Our new paper lays out controls AI companies can adopt to defend against this 🧵 https://t.co/KmsClL2WUW
 
-**Reposted by** @robertwiblin · repost time unknown
+**Reposted by** @DKokotajlo, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/KmsClL2WUW>
 
@@ -181367,6 +181367,23 @@
 > Confirmed across 6 telescopes. Zero spectra exist yet. Needs more data.
 
 **Media** · <https://video.twimg.com/amplify_video/2130684227066777600/vid/avc1/1280x720/wiN6UltUwAWJH9XH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130684227066777600/img/fb-kMaJOox5f_pYK.jpg>
+
+## [@DavidSKrueger · 2026-12-09T23:23:13+00:00](<https://x.com/i/status/2130805498660413850>)
+
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","links":["https://t.co/8UWQJEe5JK"],"media":[{"height":1286,"id":"2130803033055666176","type":"photo","url":"https://pbs.twimg.com/media/HZIiEa-boAAllUh.jpg","width":3174}],"post_id":"2130805498660413850","post_url":"https://x.com/i/status/2130805498660413850","posted_at":"2026-12-09T23:23:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> We need an immediate, indefinite, international moratorium on frontier AI development, and I think we can get one.
+>
+> Today I'm announcing the Stop AI Now (SAIN) Plan!
+>
+> The SAIN Plan is my most concerted effort to lay out the facts I think everyone needs to know to understand why. https://t.co/8UWQJEe5JK
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/8UWQJEe5JK>
+
+**Media** · <https://pbs.twimg.com/media/HZIiEa-boAAllUh.jpg>
 
 ## [@PaulMSherman · 2026-12-09T23:37:27+00:00](<https://x.com/i/status/2130809079153262975>)
 
@@ -182650,6 +182667,25 @@
 **Quote** · <https://x.com/i/status/2131065762546888976>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@TomDavidsonX · 2026-12-10T18:11:59+00:00](<https://x.com/i/status/2131089560444764335>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2131089560444764335","post_url":"https://x.com/i/status/2131089560444764335","posted_at":"2026-12-10T18:11:59+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> I think 2027 will be a critical year, so I am excited to announce a big career move.
+>
+> I’m joining Safe AI Forum (SAIF) to build the international coordination necessary to navigate the intelligence explosion.
+>
+> SAIF has spent years building world-first programs to meet extreme risks to humanity, e.g. bringing together top US and Chinese experts at the International Dialogues on AI Safety.
+>
+> My team will design proposals for ambitious risk reduction. SAIF is uniquely well placed to find proposals that are workable in practice for both the US and China.
+>
+> We are hiring fast. We need exceptional generalist researchers, especially those with expertise in verification and a strong understanding of the compute stack. (See more info on the team below.)
+>
+> For me, this move is bitter-sweet. I cofounded @forethought and will hugely miss my amazing colleagues. But I am very excited to be working at @Safe_AI_Forum
+
+**Reposted by** @eli_lifland · repost time unknown
 
 ## [@GarrisonLovely · 2026-12-10T18:58:05+00:00](<https://x.com/i/status/2131101160660476197>)
 
