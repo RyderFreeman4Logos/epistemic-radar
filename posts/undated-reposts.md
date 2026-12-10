@@ -142101,6 +142101,28 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2123893255305625600/vid/avc1/1280x720/0GCLK6WN6kpl_Sl8.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2123893255305625600/img/ixXFFxTv5-rVJWLg.jpg>
 
+## [@damnang2 · 2026-11-20T21:44:48+00:00](<https://x.com/i/status/2123895357965033982>)
+
+<!-- radar-post {"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","post_id":"2123895357965033982","post_url":"https://x.com/i/status/2123895357965033982","posted_at":"2026-11-20T21:44:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mingchikuo","id":"267509471","name":"郭明錤｜Ming-Chi Kuo"},"kind":"original","post_id":"2123792271195918462","post_url":"https://x.com/i/status/2123792271195918462","posted_at":"2026-11-20T14:55:10+00:00"},"quotes":"https://x.com/i/status/2123792271195918462","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> I asked a few friends at Broadcom today if they’d heard about this and whether there was any truth to it. They said it was the first they’d heard of it and asked where I got my info. So what’s the real story here?! 🤣
+>
+> They couldn’t go into much detail, but they did say their team has doubled in size since the start of the year. They’ve added hundreds of engineers in ASIC design alone.
+>
+> That last part genuinely surprised me.
+
+**Quote** · <https://x.com/i/status/2123792271195918462>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Quoted post** · @mingchikuo
+
+<!-- radar-text quote_post.text -->
+> My latest industry survey indicates Google has cut 2027 shipments of the Broadcom-designed TPU 8i series by ~1M units (mostly the higher-priced 8i Max / Whalefish). The cut amounts to roughly 20% of 2027 TPU 8i series shipments.
+>
+> The survey also indicates Google plans to increase 2027 shipments of the MediaTek-designed TPU 8t series, though details aren't final yet. Google has repeatedly stressed in recent months that frontier model development gets first call on compute, and this shift in the 8t and 8i shipment mix is precisely the adjustment it's making amid a tight supply chain and data center power constraints.
+
 ## [@So8res · 2026-11-20T21:46:16+00:00](<https://x.com/i/status/2123895729949491631>)
 
 <!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2123895729949491631","post_url":"https://x.com/i/status/2123895729949491631","posted_at":"2026-11-20T21:46:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123840221816996322","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -142665,7 +142687,7 @@
 
 ## [@sssjeffpu · 2026-11-21T02:46:50+00:00](<https://x.com/i/status/2123971367817367637>)
 
-<!-- radar-post {"author":{"handle":"sssjeffpu","id":"1907822568314441728","name":"Jeff Pu"},"kind":"repost","post_id":"2123971367817367637","post_url":"https://x.com/i/status/2123971367817367637","posted_at":"2026-11-21T02:46:50+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2123792271195918462","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"sssjeffpu","id":"1907822568314441728","name":"Jeff Pu"},"kind":"repost","post_id":"2123971367817367637","post_url":"https://x.com/i/status/2123971367817367637","posted_at":"2026-11-21T02:46:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123792271195918462","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > Bloody market — less trading, more research. Re TPU:
@@ -146421,7 +146443,7 @@
 
 ## [@DanielMiessler · 2026-11-22T23:47:29+00:00](<https://x.com/i/status/2124651010677440895>)
 
-<!-- radar-post {"author":{"handle":"DanielMiessler","id":"1543121","name":"ᴅᴀɴɪᴇʟ ᴍɪᴇꜱꜱʟᴇʀ 🛡️"},"kind":"repost","links":["https://t.co/LdOR21YfIw"],"media":[{"duration":73,"format":"video/mp4","height":720,"id":"2124112471992455168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2124112471992455168/img/bm9spzgKyWkQTkNE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2124112471992455168/vid/avc1/1280x720/71Hq-q6SKQheUM-z.mp4","width":1280}],"post_id":"2124651010677440895","post_url":"https://x.com/i/status/2124651010677440895","posted_at":"2026-11-22T23:47:29+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"DanielMiessler","id":"1543121","name":"🛡️ ᴅᴀɴɪᴇʟ ᴍɪᴇꜱꜱʟᴇʀ"},"kind":"repost","links":["https://t.co/LdOR21YfIw"],"media":[{"duration":73,"format":"video/mp4","height":720,"id":"2124112471992455168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2124112471992455168/img/bm9spzgKyWkQTkNE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2124112471992455168/vid/avc1/1280x720/71Hq-q6SKQheUM-z.mp4","width":1280}],"post_id":"2124651010677440895","post_url":"https://x.com/i/status/2124651010677440895","posted_at":"2026-11-22T23:47:29+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > 2027 is going to be nuts. https://t.co/LdOR21YfIw
@@ -180964,6 +180986,28 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130684227066777600/vid/avc1/1280x720/wiN6UltUwAWJH9XH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130684227066777600/img/fb-kMaJOox5f_pYK.jpg>
 
+## [@PaulMSherman · 2026-12-09T23:37:27+00:00](<https://x.com/i/status/2130809079153262975>)
+
+<!-- radar-post {"author":{"handle":"PaulMSherman","id":"1159489861218447360","name":"Paul Sherman"},"kind":"repost","post_id":"2130809079153262975","post_url":"https://x.com/i/status/2130809079153262975","posted_at":"2026-12-09T23:37:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SecRollins","id":"1886776365673803776","name":"Secretary Brooke Rollins"},"kind":"quote","post_id":"2130782315777540332","post_url":"https://x.com/i/status/2130782315777540332","posted_at":"2026-12-09T21:51:06+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130780085250851228"},"quotes":"https://x.com/i/status/2130782315777540332","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> Schrödinger’s cultivated meat: It’s simultaneously an inferior product that no one wants and an existential threat to ranchers.
+
+**Quote** · <https://x.com/i/status/2130782315777540332>
+
+**Reposted by** @sentientist · repost time unknown
+
+**Quoted post** · @SecRollins
+
+<!-- radar-text quote_post.text -->
+> America’s ranchers raise the best beef in the world. It comes from our pastures, not a petri dish.
+>
+> @SecKennedy and I are taking action to increase federal oversight and scrutiny of lab-grown meat.&#32;
+>
+> Eat real food. Buy American beef. 🇺🇸
+
+**Quote** · <https://x.com/i/status/2130780085250851228>
+
 ## [@HumanHarlan · 2026-12-09T23:55:38+00:00](<https://x.com/i/status/2130813653297606899>)
 
 <!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/MnyebbypFd"],"media":[{"height":641,"id":"2130811223830896640","type":"photo","url":"https://pbs.twimg.com/media/HZIphL_bIAA_c6s.jpg","width":1140}],"post_id":"2130813653297606899","post_url":"https://x.com/i/status/2130813653297606899","posted_at":"2026-12-09T23:55:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"washingtonpost","id":"2467791","name":"The Washington Post"},"kind":"original","link_card":{"title":"Nuclear arms control advocates have a warning for AI researchers","url":"https://wapo.st/4BrvuEx"},"links":["https://t.co/4rdlIlmovC","https://wapo.st/4BrvuEx"],"post_id":"2130633609010728965","post_url":"https://x.com/i/status/2130633609010728965","posted_at":"2026-12-09T12:00:12+00:00"},"quotes":"https://x.com/i/status/2130633609010728965","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -181017,6 +181061,24 @@
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
 
+## [@adamconner · 2026-12-10T03:21:45+00:00](<https://x.com/i/status/2130865524137722058>)
+
+<!-- radar-post {"author":{"handle":"adamconner","id":"1933161","name":"This American Adam"},"kind":"repost","link_card":{"title":"A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...","url":"https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"},"links":["https://t.co/rqIzwJP0fK","https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"],"post_id":"2130865524137722058","post_url":"https://x.com/i/status/2130865524137722058","posted_at":"2026-12-10T03:21:45+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> @_NathanCalvin Here are some reason why a select committee on AI would be good!
+>
+> https://t.co/rqIzwJP0fK
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...**
+
+<!-- radar-text link_card.description -->
+> The potential threat to the world from automated AI research and development is significant and time-sensitive enough for Congress to act decisively.
+
+**Links** · <https://t.co/rqIzwJP0fK> · <https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/>
+
 ## [@DavidSKrueger · 2026-12-10T03:44:13+00:00](<https://x.com/i/status/2130871179628204199>)
 
 <!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2130871179628204199","post_url":"https://x.com/i/status/2130871179628204199","posted_at":"2026-12-10T03:44:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130317957096149020","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -181027,6 +181089,30 @@
 **Quote** · <https://x.com/i/status/2130317957096149020>
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@gavinlweinberg · 2026-12-10T04:10:54+00:00](<https://x.com/i/status/2130877895702896745>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130877895702896745","post_url":"https://x.com/i/status/2130877895702896745","posted_at":"2026-12-10T04:10:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","links":["https://t.co/deLLTjDvhX"],"media":[{"duration":53.103,"format":"video/mp4","height":720,"id":"2130876158816473089","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130876158816473089/img/92rzxJP5upNAbm7W.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130876158816473089/vid/avc1/1280x720/IHfO24ROwwN3_GId.mp4","width":1280}],"post_id":"2130876197999624264","post_url":"https://x.com/i/status/2130876197999624264","posted_at":"2026-12-10T04:04:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130010968424157291"},"quotes":"https://x.com/i/status/2130876197999624264","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Was great to discuss on @MTSlive why I left Anthropic to urgently pass strong AI guardrails at Encode AI!
+
+**Quote** · <https://x.com/i/status/2130876197999624264>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @MTSlive
+
+<!-- radar-text quote_post.text -->
+> When @gavinlweinberg joined Anthropic, Claude was leading just 1-2% of its AI R&amp;amp;D. The month before he left, that figure had reached 26%.
+>
+> He explains why witnessing this acceleration convinced him to leave Anthropic: https://t.co/deLLTjDvhX
+
+**Quote** · <https://x.com/i/status/2130010968424157291>
+
+**Links** · <https://t.co/deLLTjDvhX>
+
+**Media** · <https://video.twimg.com/amplify_video/2130876158816473089/vid/avc1/1280x720/IHfO24ROwwN3_GId.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130876158816473089/img/92rzxJP5upNAbm7W.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
