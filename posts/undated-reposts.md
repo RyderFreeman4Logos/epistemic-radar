@@ -180882,6 +180882,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZJSu4racAElDDW.jpg>
 
+## [@Jackywine · 2026-12-10T02:53:48+00:00](<https://x.com/i/status/2130858492189904913>)
+
+<!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","links":["https://t.co/9KQpelJsBy"],"media":[{"duration":52.886,"format":"video/mp4","height":1080,"id":"2130750980069502976","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130750980069502976/img/irxVNFfMOdQyLEkS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130750980069502976/vid/avc1/1920x1080/Mq6LRFtrUKyXZ-RF.mp4","width":1920}],"post_id":"2130858492189904913","post_url":"https://x.com/i/status/2130858492189904913","posted_at":"2026-12-10T02:53:48+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 这是在张家界武陵源发现了一只五级怪兽 https://t.co/9KQpelJsBy
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/9KQpelJsBy>
+
+**Media** · <https://video.twimg.com/amplify_video/2130750980069502976/vid/avc1/1920x1080/Mq6LRFtrUKyXZ-RF.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130750980069502976/img/irxVNFfMOdQyLEkS.jpg>
+
 ## [@adamconner · 2026-12-10T03:21:45+00:00](<https://x.com/i/status/2130865524137722058>)
 
 <!-- radar-post {"author":{"handle":"adamconner","id":"1933161","name":"This American Adam"},"kind":"repost","link_card":{"title":"A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...","url":"https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"},"links":["https://t.co/rqIzwJP0fK","https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"],"post_id":"2130865524137722058","post_url":"https://x.com/i/status/2130865524137722058","posted_at":"2026-12-10T03:21:45+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
