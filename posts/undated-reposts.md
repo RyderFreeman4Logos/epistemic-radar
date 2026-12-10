@@ -164384,6 +164384,25 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@EPthepod · 2026-12-01T20:34:17+00:00](<https://x.com/i/status/2127863879753781331>)
+
+<!-- radar-post {"author":{"handle":"EPthepod","id":"1922365435217117186","name":"Evolutionary Psychology (The Podcast)"},"kind":"repost","link_card":{"title":"Understanding Abusive Relationships with Deb Lieberman","url":"https://youtu.be/K79rNbQJiNQ?si=YhBLWwsVvh4h527p"},"links":["https://podcasts.apple.com/us/podcast/evolutionary-psychology-the-podcast/id1815500466?i=1000805053854","https://t.co/EPEG0FRYk0","https://t.co/UlmPOJDSDR","https://t.co/qIPBLnIg54","https://www.podbean.com/eas/pb-wk3p7-1bc5b8e","https://youtu.be/K79rNbQJiNQ?si=YhBLWwsVvh4h527p"],"post_id":"2127863879753781331","post_url":"https://x.com/i/status/2127863879753781331","posted_at":"2026-12-01T20:34:17+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> This week, we talk to Deb Lieberman about understanding abusive relationships.
+> https://t.co/qIPBLnIg54
+> https://t.co/UlmPOJDSDR
+> https://t.co/EPEG0FRYk0
+
+**Reposted by** @sentientist · repost time unknown
+
+**Understanding Abusive Relationships with Deb Lieberman**
+
+<!-- radar-text link_card.description -->
+> In our 2nd visit with Debra Lieberman (U Miami), we talk about abus...
+
+**Links** · <https://podcasts.apple.com/us/podcast/evolutionary-psychology-the-podcast/id1815500466?i=1000805053854> · <https://t.co/EPEG0FRYk0> · <https://t.co/UlmPOJDSDR> · <https://t.co/qIPBLnIg54> · <https://www.podbean.com/eas/pb-wk3p7-1bc5b8e> · <https://youtu.be/K79rNbQJiNQ?si=YhBLWwsVvh4h527p>
+
 ## [@andrezfu · 2026-12-01T20:48:34+00:00](<https://x.com/i/status/2127867473534013592>)
 
 <!-- radar-post {"author":{"handle":"andrezfu","id":"1483507964195614723","name":"andre \u002d\u002ddangerously-skip-permissions"},"kind":"repost","links":["https://t.co/8iqtN1mkaF"],"media":[{"height":1072,"id":"2127867465921347584","type":"photo","url":"https://pbs.twimg.com/media/HYe0L7NaQAA2wMb.jpg","width":824}],"post_id":"2127867473534013592","post_url":"https://x.com/i/status/2127867473534013592","posted_at":"2026-12-01T20:48:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127470258923712881","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -182611,12 +182630,12 @@
 
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
-<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
 
-**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
 
 **Links** · <https://t.co/8YkXGcN4Xd>
 
