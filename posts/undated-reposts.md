@@ -181200,6 +181200,32 @@
 
 **Reposted by** @PalmerLuckey · repost time unknown
 
+## [@ChengLeifreedom · 2026-12-10T02:17:18+00:00](<https://x.com/i/status/2130849307893088640>)
+
+<!-- radar-post {"author":{"handle":"ChengLeifreedom","id":"1760586244978016256","name":"Lei Cheng"},"kind":"repost","post_id":"2130849307893088640","post_url":"https://x.com/i/status/2130849307893088640","posted_at":"2026-12-10T02:17:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"News24Aust","id":"16834659","name":"News24 Australia"},"kind":"original","link_card":{"title":"Chilling question remains after Sydney accountant who allegedly spied for China arrested in major...","url":"https://news24.com.au/opinion/how-deep-does-it-go-one-chilling-question-remains-after-sydney-accountant-accused-of-spying-for-china-in-historic-afp-bust/news-story/1556bc53a097dc8cfbaff235a03b6126"},"links":["https://news24.com.au/opinion/how-deep-does-it-go-one-chilling-question-remains-after-sydney-accountant-accused-of-spying-for-china-in-historic-afp-bust/news-story/1556bc53a097dc8cfbaff235a03b6126","https://t.co/WDDeFD0mbj"],"post_id":"2130727659877573070","post_url":"https://x.com/i/status/2130727659877573070","posted_at":"2026-12-09T18:13:55+00:00"},"quotes":"https://x.com/i/status/2130727659877573070","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 澳大利亚如何应对来自中国的间谍活动与跨国镇压？这并非遥远的地缘政治议题，而是发生在澳大利亚社会中的现实问题。
+> 面对威权主义的渗透，沉默不是保护。公开、透明、新闻自由和法治，才是开放社会最有力的防线。
+
+**Quote** · <https://x.com/i/status/2130727659877573070>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Quoted post** · @News24Aust
+
+<!-- radar-text quote_post.text -->
+> News24 columnist Cheng Lei says Australians should be asking one critical question of their elected officials after the shock arrest of an alleged Chinese informant in Sydney's CBD this week.
+>
+> https://t.co/WDDeFD0mbj
+
+**Chilling question remains after Sydney accountant who allegedly spied for China arrested in major...**
+
+<!-- radar-text quote_post.link_card.description -->
+> China’s Ministry of State Security is in the news.
+
+**Links** · <https://news24.com.au/opinion/how-deep-does-it-go-one-chilling-question-remains-after-sydney-accountant-accused-of-spying-for-china-in-historic-afp-bust/news-story/1556bc53a097dc8cfbaff235a03b6126> · <https://t.co/WDDeFD0mbj>
+
 ## [@AC360 · 2026-12-10T02:21:01+00:00](<https://x.com/i/status/2130850242287329711>)
 
 <!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/fyz1Jt9N30"],"media":[{"duration":194.154,"format":"video/mp4","height":720,"id":"2130850206878924800","thumbnail_url":"https://pbs.twimg.com/media/HZJNANMXsAAOQrs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130850206878924800/vid/avc1/1280x720/HsZTFNrfbGksbKKl.mp4","width":1280}],"post_id":"2130850242287329711","post_url":"https://x.com/i/status/2130850242287329711","posted_at":"2026-12-10T02:21:01+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
