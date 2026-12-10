@@ -182151,6 +182151,41 @@
 
 **Reposted by** @jun_song · repost time unknown
 
+## [@u1tra_instinct · 2026-12-10T13:58:09+00:00](<https://x.com/i/status/2131025680603185386>)
+
+<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","post_id":"2131025680603185386","post_url":"https://x.com/i/status/2131025680603185386","posted_at":"2026-12-10T13:58:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2130846964421943592","post_url":"https://x.com/i/status/2130846964421943592","posted_at":"2026-12-10T02:08:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130785817430028645"},"quotes":"https://x.com/i/status/2130846964421943592","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Support this mission,  contribute to campfire, with open weight KYC/AML coming.. we need to have this out to the community ASAP.   Before downloading open weights becomes restricted.  If you don’t own your weights you don’t own your intelligence/inference model.
+
+**Quote** · <https://x.com/i/status/2130846964421943592>
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Quoted post** · @mmastrac
+
+<!-- radar-text quote_post.text -->
+> We're making it even smaller...  Kimi on 4 Sparks. Or Mac Studio. Kindling AI doing our best every day to bring frontier-level AI to the masses.
+
+**Quote** · <https://x.com/i/status/2130785817430028645>
+
+## [@0xBakeer · 2026-12-10T14:03:31+00:00](<https://x.com/i/status/2131027030326034941>)
+
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","media":[{"height":1800,"id":"2131026235685822465","type":"photo","url":"https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg","width":3200}],"post_id":"2131027030326034941","post_url":"https://x.com/i/status/2131027030326034941","posted_at":"2026-12-10T14:03:31+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> TandemEngine v0.21.0 and TandemApp v0.16.6 are out.
+>
+> This release lets you run the standalone HC-Cascade v4.0 adapter on top of unmodified Qwen4-35B-A3B NVFP4 weights on one DGX Spark.
+>
+> If Qwen4-35B-A3B is already on your hardware, you do not download 47 GB again. Picking the new profile grabs only the 72.8 MB FP32 adapter and attaches it to your existing base folder. Going back to stock clears every adapter flag so base serving stays untouched.
+>
+> TandemApp v0.16.6 adds the HC-Cascade v4.0 card to the setup guide and fixes uninstalling weight folders shared by two profiles.
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZLtEhkXYAEnAwv.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
