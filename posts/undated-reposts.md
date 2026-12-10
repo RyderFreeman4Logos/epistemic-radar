@@ -180150,6 +180150,25 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130695456875253760/vid/avc1/1920x1080/rDcJqtJAyh384A_U.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130695456875253760/img/s_-BIVJ320PdGvj3.jpg>
 
+## [@Ronny_MiniMax · 2026-12-09T16:25:27+00:00](<https://x.com/i/status/2130700361564655723>)
+
+<!-- radar-post {"author":{"handle":"Ronny_MiniMax","id":"1902919415928328192","name":"RonnyHe"},"kind":"repost","post_id":"2130700361564655723","post_url":"https://x.com/i/status/2130700361564655723","posted_at":"2026-12-09T16:25:27+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 分享一些我对 MiniMax Code 思考的底层逻辑：
+>
+> 1. 我认为 Code 是数字世界的基础，所以 Coding Agent 就是 General Agent，这也是我坚持产品要叫做 MiniMax Code的原因。
+>
+> 2. MiniMax Code 的目标是把 定义 Agent Harness 的效率和可扩展性，让 MiniMax Code 可以作为“低功耗”的那一个主板，可以替换芯片，可以拔插外设。因此效率就变得极其重要。
+>
+> 3. MiniMax Code 的定位是成为大家实现自己创意的那个底座。每一个人也可以基于它 diy出你想要的小创意。为此，我们做了能够定制输入框和侧边栏的 Extension，能够弹出成独立窗口的 Mini App，并支持分享。让每一个创意更快产生复利。
+>
+> 4. Agent Harness 是一门复杂的系统科学，每一个改动都需要有对应的 Benchmark作为数据支撑。在这个时代，执行并不稀缺，稀缺的是科学的态度和素养。
+>
+> 如果你对我们的产品感兴趣，欢迎直接私信我，我们团队会持续不断地给大家交付我们对 Agent 的思考和认知，让大家觉得 MiniMax Code 是一个有温度有思考的产品。
+
+**Reposted by** @dotey · repost time unknown
+
 ## [@w01fe · 2026-12-09T16:26:17+00:00](<https://x.com/i/status/2130700571103617189>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2130700571103617189","post_url":"https://x.com/i/status/2130700571103617189","posted_at":"2026-12-09T16:26:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DarrielleFairTV","id":"1677424728124866562","name":"Darrielle Fair"},"kind":"original","media":[{"duration":70.987,"format":"video/mp4","height":1080,"id":"2130398845460959232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130398845460959232/img/uMK2t6hCBLLDU3tz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130398845460959232/vid/avc1/1920x1080/4nKf3Ph8LdbTT7_d.mp4","width":1920}],"post_id":"2130399371640619043","post_url":"https://x.com/i/status/2130399371640619043","posted_at":"2026-12-08T20:29:25+00:00"},"quotes":"https://x.com/i/status/2130399371640619043","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -181270,6 +181289,40 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@RFA_Chinese · 2026-12-10T04:02:40+00:00](<https://x.com/i/status/2130875822353559951>)
+
+<!-- radar-post {"author":{"handle":"RFA_Chinese","id":"17595489","name":"自由亚洲电台"},"kind":"repost","links":["https://reurl.cc/WydYV9","https://t.co/Zu4cOrcJ6R"],"media":[{"height":960,"id":"2130875820021559296","type":"photo","url":"https://pbs.twimg.com/media/HZJkRLjasAATXqt.jpg","width":1280}],"post_id":"2130875822353559951","post_url":"https://x.com/i/status/2130875822353559951","posted_at":"2026-12-10T04:02:40+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 李卓人阮晓寰在狱中获民主奖
+>
+> 香港支联会前主席李卓人与中国独立博主“编程随想”阮晓寰，获中国民主教育基金会第40届“杰出民主人士奖”。两人均被判刑七年，目前仍在狱中服刑。
+>
+> 李卓人长期参与香港劳工运动及六四纪念活动。2021年9月，他在支联会案中被控违反《香港国安法》。今年9月11日，香港高等法院以“煽动颠覆国家政权罪”判处他监禁七年。计入此前的羁押时间，李卓人预计于2029年9月刑满。
+>
+> 阮晓寰自2009年起以“编程随想”为名匿名撰写博客，介绍网络安全和突破网络封锁的方法。2021年5月，他在上海被捕。2023年2月，上海市第二中级人民法院以“煽动颠覆国家政权罪”判处他有期徒刑七年。阮晓寰的刑期至2028年5月9日届满。
+> https://t.co/Zu4cOrcJ6R
+> #世界人权日 #国际人权日 #李卓人 #阮晓寰
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://reurl.cc/WydYV9> · <https://t.co/Zu4cOrcJ6R>
+
+**Media** · <https://pbs.twimg.com/media/HZJkRLjasAATXqt.jpg>
+
+## [@__Inty__ · 2026-12-10T04:03:37+00:00](<https://x.com/i/status/2130876063227998364>)
+
+<!-- radar-post {"author":{"handle":"__Inty__","id":"1027764083565711360","name":"Inty News"},"kind":"repost","media":[{"height":510,"id":"2130876061478965248","type":"photo","url":"https://pbs.twimg.com/media/HZJkfPDWUAAnQgM.jpg","width":680}],"post_id":"2130876063227998364","post_url":"https://x.com/i/status/2130876063227998364","posted_at":"2026-12-10T04:03:37+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 香港支联会前主席李卓人和独立博主“编程随想”阮晓寰，获得中国民主教育基金会第40届“杰出民主人士奖”。两人都被判刑7年，目前仍在狱中。
+>
+> 李卓人长期参与香港劳工运动和六四纪念活动，预计到2029年9月刑满；阮晓寰从2009年起介绍网络安全和突破中共网络封锁的方法，刑期至2028年5月9日。一个坚持纪念六四，一个教人翻墙，最后都让党国机器送进监狱——这份奖颁给他们，分量就在这里。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZJkfPDWUAAnQgM.jpg>
+
 ## [@gavinlweinberg · 2026-12-10T04:10:54+00:00](<https://x.com/i/status/2130877895702896745>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130877895702896745","post_url":"https://x.com/i/status/2130877895702896745","posted_at":"2026-12-10T04:10:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","links":["https://t.co/deLLTjDvhX"],"media":[{"duration":53.103,"format":"video/mp4","height":720,"id":"2130876158816473089","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130876158816473089/img/92rzxJP5upNAbm7W.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130876158816473089/vid/avc1/1280x720/IHfO24ROwwN3_GId.mp4","width":1280}],"post_id":"2130876197999624264","post_url":"https://x.com/i/status/2130876197999624264","posted_at":"2026-12-10T04:04:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130010968424157291"},"quotes":"https://x.com/i/status/2130876197999624264","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -181293,6 +181346,21 @@
 **Links** · <https://t.co/deLLTjDvhX>
 
 **Media** · <https://video.twimg.com/amplify_video/2130876158816473089/vid/avc1/1280x720/IHfO24ROwwN3_GId.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130876158816473089/img/92rzxJP5upNAbm7W.jpg>
+
+## [@StevenBartlett · 2026-12-10T04:30:00+00:00](<https://x.com/i/status/2130882699833352543>)
+
+<!-- radar-post {"author":{"handle":"StevenBartlett","id":"57797169","name":"Steven Bartlett"},"kind":"repost","links":["https://t.co/xujPSB2QrU"],"media":[{"duration":48.166,"format":"video/mp4","height":1920,"id":"2128072860841242624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128072860841242624/img/sjWlhSTP9cXiszjL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128072860841242624/vid/avc1/1080x1920/YAk21ZkWv81ozAmc.mp4","width":1080}],"post_id":"2130882699833352543","post_url":"https://x.com/i/status/2130882699833352543","posted_at":"2026-12-10T04:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> AI researcher Nate Soares says superintelligence may arrive in 6 to 18 months, if we're unlucky.
+>
+> @So8res https://t.co/xujPSB2QrU
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/xujPSB2QrU>
+
+**Media** · <https://video.twimg.com/amplify_video/2128072860841242624/vid/avc1/1080x1920/YAk21ZkWv81ozAmc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2128072860841242624/img/sjWlhSTP9cXiszjL.jpg>
 
 ## [@DONOTACCEPTai · 2026-12-10T05:02:40+00:00](<https://x.com/i/status/2130890920996602311>)
 
