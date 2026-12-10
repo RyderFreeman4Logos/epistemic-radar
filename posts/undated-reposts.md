@@ -182595,12 +182595,12 @@
 
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
-<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/8YkXGcN4Xd>
 
@@ -182784,6 +182784,39 @@
 > The closed-door briefing brings new urgency to Congress’ attempts to regulate the quickly accelerating technology.
 
 **Links** · <https://t.co/xp8zJL9VIB> · <https://www.washingtonsun.com/technology/jamie-dimon-warns-senators-ai-new-threats-to-encryption>
+
+## [@VesselGhost1984 · 2026-12-10T20:17:50+00:00](<https://x.com/i/status/2131121229314580936>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","media":[{"height":2700,"id":"2131121186733985793","type":"photo","url":"https://pbs.twimg.com/media/HZNDbZyWkAE88Km.jpg","width":2160}],"post_id":"2131121229314580936","post_url":"https://x.com/i/status/2131121229314580936","posted_at":"2026-12-10T20:17:50+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Nvidia's Board: Who Signed Off on $10B for Anthropic?
+>
+> Nvidia wired $10B into Anthropic. Then on Dec. 9, it filed a delayed quarterly report—the 10-Q—and didn't print Anthropic's name once.
+> Not "Anthropic." Not "Class N." Not "IPO."
+> OpenAI and Hugging Face? Named.
+> Anthropic? Zero mentions. Instead: "a frontier lab," and an unnamed $11B in new investments "purchased or committed to" between Oct. 25 and Dec. 7—repeated twice, named never.
+> Pull on that thread, and three facts jump straight off the page.
+> 1/ The timing
+> In Nov. 2025, Nvidia's 10-Q had no trouble naming Anthropic in an "up to $10 billion" deal. Then the name vanished from every 10-K and 10-Q after that. In Feb. 2026, Anthropic announced its Series G already included part of Nvidia's prior commitment.
+> Fast forward to the IPO. Anthropic's Oct. 26 and Nov. 2 drafts list Google and AMD. No Nvidia stock purchase anywhere. Then on Nov. 8, Nvidia's board opens an investigation into CEO Jensen Huang. Two days later—the day before Huang resigns—Amendment No. 2 suddenly drops Nvidia in for $10B.
+> In the final prospectus, the same sentence notes Google is funding a prior commitment. Next to Nvidia? Not a word. So which is it? If it's the old deal, why wasn't it in the first two drafts? If it's new money on top of Series G, who approved blowing past the $10B cap?
+> The deal closed Nov. 20 while Huang was out. He returned Nov. 22. Seventeen days later, Nvidia filed its 10-Q—and still wouldn't print the name.
+> 2/ The math
+> Everyone in that placement paid $83/share. Google, Broadcom, Microsoft, and AMD put in $14.5B combined—and walked away with nearly $330B in non-cancelable or essentially non-cancelable commitments, plus &gt;$20B in expected AMD hardware spend. About $24 back per $1 in.
+> Nvidia matched Google's $10B top check at that exact same price. Disclosed direct purchase commitments from Anthropic? $0.
+> And before anyone cites Anthropic's up to ~$206B in deals for "compute powered by NVIDIA GPUs"—those contracts are with SpaceXAI, Nscale, and Lambda, not Nvidia. Mostly "up to" ceilings, zero contractual claim for Nvidia. It's like wiring $10B to a guy because he might eat at a café that buys your flour. Broadcom and AMD aren't public clouds either—yet neither walked out empty-handed.
+> 3/ The boardroom
+> On Nov. 10—the day the $10B appeared—Nvidia's Lead Director was Stephen C. Neal, chair of the governance committee that approves director and executive transactions. He's also Chairman Emeritus and Senior Counsel at Cooley LLP, one of Anthropic's defense firms in its $1.5B copyright case.
+> Alongside him: Suzanne Nora Johnson, who joined in July 2026—retired Vice Chairman of Goldman Sachs, co-lead underwriter of Anthropic's IPO. On Nov. 17, while Huang was out, those two took two of the three seats—including the chair—on Nvidia's new National Security and Export Control Oversight Committee.
+> Because neither Cooley nor Goldman was a direct counterparty and underwriters took $0 placement commission, SEC Item 404(a) and ASC 850 don't force disclosure.
+> Yet Nvidia is asking shareholders to take a silent $10B wire on faith—inside the very same 10-Q that admits material weaknesses in its controls for flagging relationships that may require related-party disclosure.
+> The cash is gone. Who signed off on $0 in direct commitments—and did this blow past the cap? Did Neal or Johnson recuse? And even after Huang returned, why hide the name?
+> $10B. Say the name.
+
+**Reposted by** @dotey · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZNDbZyWkAE88Km.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
