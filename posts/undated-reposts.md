@@ -180468,14 +180468,14 @@
 
 ## [@janleike · 2026-12-09T19:22:40+00:00](<https://x.com/i/status/2130744961117421727>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744961117421727","post_url":"https://x.com/i/status/2130744961117421727","posted_at":"2026-12-09T19:22:40+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744961117421727","post_url":"https://x.com/i/status/2130744961117421727","posted_at":"2026-12-09T19:22:40+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I’m really excited about a bunch of the new AI bills in CA, especially SB 27 (Becker).
 >
 > Now is a good time to pace the frontier, otherwise I worry AI progress will disrupt society faster than it can adapt &amp;amp; respond. We also need time to get safety, security, and alignment right.
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@janleike · 2026-12-09T19:22:42+00:00](<https://x.com/i/status/2130744967182360954>)
 
@@ -180547,6 +180547,21 @@
 **Links** · <https://t.co/C98BK6bcFt>
 
 **Media** · <https://pbs.twimg.com/media/HZH0PtHWgAA9Wny.jpg> · <https://pbs.twimg.com/media/HZH0RnWWgAABplh.png>
+
+## [@joshuawolk · 2026-12-09T19:55:05+00:00](<https://x.com/i/status/2130753117994295708>)
+
+<!-- radar-post {"author":{"handle":"joshuawolk","id":"810290384349839361","name":"Josh"},"kind":"repost","links":["https://t.co/1uYGjQuts2"],"media":[{"height":513,"id":"2130753113136955392","type":"photo","url":"https://pbs.twimg.com/media/HZH0qsyWAAA8a54.jpg","width":1260}],"post_id":"2130753117994295708","post_url":"https://x.com/i/status/2130753117994295708","posted_at":"2026-12-09T19:55:05+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Just surreal to see our designated 2022TW58 and 2017HT119 listed as “highly likely” dwarf planets on @plutokiller’s list :)
+>
+> He co-discovered Eris, Sedna, and nearly all of the largest dwarf planets. Living legend! https://t.co/1uYGjQuts2
+
+**Reposted by** @willdepue · repost time unknown
+
+**Links** · <https://t.co/1uYGjQuts2>
+
+**Media** · <https://pbs.twimg.com/media/HZH0qsyWAAA8a54.jpg>
 
 ## [@tristanharris · 2026-12-09T19:57:13+00:00](<https://x.com/i/status/2130753653510427075>)
 
@@ -180668,6 +180683,17 @@
 **Links** · <https://t.co/jQb4JoRQnm>
 
 **Media** · <https://pbs.twimg.com/media/HZH9ipLasAAGhvx.png>
+
+## [@Rohan_Naidu · 2026-12-09T21:05:10+00:00](<https://x.com/i/status/2130770756506431517>)
+
+<!-- radar-post {"author":{"handle":"Rohan_Naidu","id":"29211782","name":"Rohan Naidu"},"kind":"repost","post_id":"2130770756506431517","post_url":"https://x.com/i/status/2130770756506431517","posted_at":"2026-12-09T21:05:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130685996177997936","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Let's go! Golden era of astronomy discovery beckons!
+
+**Quote** · <https://x.com/i/status/2130685996177997936>
+
+**Reposted by** @willdepue · repost time unknown
 
 ## [@odercnat · 2026-12-09T21:23:46+00:00](<https://x.com/i/status/2130775435038392533>)
 
@@ -180835,6 +180861,32 @@
 **Links** · <https://ai.dev/connect> · <https://t.co/FADI7DmjTH>
 
 **Media** · <https://video.twimg.com/amplify_video/2130793381978923008/vid/avc1/1920x1080/LtrbJa5Y6W_ONRGB.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130793381978923008/img/BQO4eMuSj08gK8nv.jpg>
+
+## [@DrPhiltill · 2026-12-09T23:06:38+00:00](<https://x.com/i/status/2130801324451086357>)
+
+<!-- radar-post {"author":{"handle":"DrPhiltill","id":"1002513128","name":"Phil Metzger"},"kind":"repost","post_id":"2130801324451086357","post_url":"https://x.com/i/status/2130801324451086357","posted_at":"2026-12-09T23:06:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"noemascope","id":"4366475315","name":"Noema"},"kind":"original","media":[{"duration":18,"format":"video/mp4","height":720,"id":"2130684227066777600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130684227066777600/img/fb-kMaJOox5f_pYK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130684227066777600/vid/avc1/1280x720/wiN6UltUwAWJH9XH.mp4","width":1280}],"post_id":"2130684238311600564","post_url":"https://x.com/i/status/2130684238311600564","posted_at":"2026-12-09T15:21:23+00:00"},"quotes":"https://x.com/i/status/2130684238311600564","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> I’m breathless thinking about the amount of science that’s now happening
+
+**Quote** · <https://x.com/i/status/2130684238311600564>
+
+**Reposted by** @willdepue · repost time unknown
+
+**Quoted post** · @noemascope
+
+<!-- radar-text quote_post.text -->
+> I found a weird star while scanning all 403 million variable stars in Gaia DR4: Gaia DR4 728670102601913728.
+>
+> It's an old Sun-like star sitting 2,100 light-years above the Milky Way disk, far from any nursery of young stars.
+>
+> Yet for 15 years, something has been blocking up to 95% of its light in chaotic blackouts, including a 200-day infrared dip in 2016, a sudden 15% drop caught by NASA TESS, and a live eclipse caught by NASA's new SPHEREx telescope in April 2025. At 12 microns it also glows ~10x too bright, as if something at Mercury's distance (~110 C) is catching ~1.4% of its light and radiating it as heat.
+>
+> Probably wreckage from a giant collision between rocky planets, a planet being torn apart, or a hidden dusty companion. But also the tiniest chance it's something stranger, like industrial-scale asteroid mining or a Dyson swarm under construction stirring up dust and waste heat.
+>
+> Confirmed across 6 telescopes. Zero spectra exist yet. Needs more data.
+
+**Media** · <https://video.twimg.com/amplify_video/2130684227066777600/vid/avc1/1280x720/wiN6UltUwAWJH9XH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130684227066777600/img/fb-kMaJOox5f_pYK.jpg>
 
 ## [@HumanHarlan · 2026-12-09T23:55:38+00:00](<https://x.com/i/status/2130813653297606899>)
 
