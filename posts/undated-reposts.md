@@ -180318,7 +180318,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720580517380172>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I’d like to use the fact that I’m a startup guy to say this: claims that all this is regulatory capture for leading labs are blatantly false. Pacing/pausing would be a godsend for neolabs like mine as it lets us catch up, and in turn harms the leading labs’ dominance.
@@ -180342,7 +180342,7 @@
 >
 > Read about Longrun: https://t.co/ZTwa8C0ErK
 
-**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud · repost time unknown
 
 **Make AI go well**
 
