@@ -180287,7 +180287,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720580517380172>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","link_card":{"title":"Make AI go well","url":"http://ericsteinberger.org/ai-go-well"},"links":["http://ericsteinberger.org/ai-go-well","http://ericsteinberger.org/alignment-pivot","http://longrun.com","https://t.co/IISnbWR19D","https://t.co/ZTwa8C0ErK","https://t.co/vKgKMKmZhW"],"post_id":"2130720580517380172","post_url":"https://x.com/i/status/2130720580517380172","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I’d like to use the fact that I’m a startup guy to say this: claims that all this is regulatory capture for leading labs are blatantly false. Pacing/pausing would be a godsend for neolabs like mine as it lets us catch up, and in turn harms the leading labs’ dominance.
@@ -180311,7 +180311,7 @@
 >
 > Read about Longrun: https://t.co/ZTwa8C0ErK
 
-**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud, @EthanJPerez · repost time unknown
 
 **Make AI go well**
 
@@ -180825,6 +180825,33 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@RapidResponse47 · 2026-12-09T21:47:31+00:00](<https://x.com/i/status/2130781413540540431>)
+
+<!-- radar-post {"author":{"handle":"RapidResponse47","id":"1881451105454002176","name":"Rapid Response 47"},"kind":"repost","post_id":"2130781413540540431","post_url":"https://x.com/i/status/2130781413540540431","posted_at":"2026-12-09T21:47:31+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> READOUT OF SUPER INTELLIGENCE (SI) FORCE MEETING ON UPGRADING CRITICAL INFRASTRUCTURE FOR AN SI WORLD
+>
+> Today, the Super Intelligence (SI) Force, established by President Donald J. Trump to ensure that the United States continues to lead the world in SI development and deployment, convened a roundtable with the private-sector Alliance for Critical Infrastructure (ACI) and industry leaders to discuss the importance of continued close coordination on and investment in securing and protecting America’s critical infrastructure in the age of SI.
+>
+> Participants included top executives from America’s critical infrastructure sectors, including water, power, healthcare, logistics, financial services, transportation, community banking, chemicals, and technology. With President Donald J. Trump and Vice President JD Vance, Director of National Intelligence (DNI) and Chairman of the SI Force Jay Clayton led the meeting, alongside Director of the Office of Personnel Management and Vice Chair of the SI Force Scott Kupor. Also joining were representatives from the Department of Justice (DOJ).
+>
+> President Donald J. Trump emphasized the importance of United States leadership in SI, the need to harness SI’s transformative innovation to enhance cybersecurity, and the need for strong cross-sector and federal coordination on cybersecurity and critical infrastructure. He expressed his appreciation for the robust cooperation to date and encouraged the group to continue investing in the security and protection of America’s critical infrastructure. He also underscored the importance of putting the American people first.
+>
+> Vice President JD Vance expressed his appreciation for the President’s leadership on critical infrastructure. He thanked Director Clayton and the assembled industry leaders for the steps they have taken to harden cybersecurity for critical infrastructure. The Vice President also called upon the industry leaders to better coordinate their efforts and more clearly communicate them to the American people.
+>
+> Jamie Dimon, Chairman and CEO of JPMorganChase and Chairman of ACI, thanked President Trump for his leadership on critical infrastructure security and preparedness and expressed the group’s continued commitment to deepening the public-private collaboration that already exists. David Solomon, Chairman and CEO of Goldman Sachs, and Chris Womack, Chairman, President, and CEO of Southern Company, discussed the importance of close coordination between government and industry in responding to cyber incidents.
+>
+> Director Clayton started the discussion by noting President Trump’s foresight in issuing Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) on June 2, 2026, to accelerate the migration of critical infrastructure to post-quantum encryption frameworks that are robust against future improvements in SI and mathematics. He provided an update on the implementation of the historic White House Accord on SI, signed by SpaceXSI, NVIDIA, Google, Meta, OpenAI, and Anthropic on September 29, 2026, to advance the safe and responsible development and deployment of SI. He stressed the importance of robust information sharing between industry and government on cyberthreats, remediation efforts, and best practices. In this vein, he highlighted the memorandum released by the Administration on Monday calling on federal departments and agencies to pursue policies that encourage voluntary sharing of cybersecurity information by the private sector.
+>
+> Associate Attorney General Stanley Woodward, Jr., expressed support for the Administration’s information-sharing policy and conveyed DOJ’s intent to exercise discretion on antitrust concerns, where appropriate. The attendees universally supported these efforts and committed to coordinate with and across industries.
+>
+> Director Scott Kupor provided an update on the Administration’s efforts to harden America’s critical infrastructure in the face of growing threats from foreign adversaries in the era of SI. He noted that ACI has committed to partnering with the federal government to enhance cooperation across industry, including through the individual sector Information Sharing and Analysis Centers (ISACs), to support the remediation of cybersecurity vulnerabilities.
+>
+> Participants closed the meeting by again thanking President Trump for his leadership in advancing SI, strengthening cybersecurity, and protecting America’s critical infrastructure.
+
+**Reposted by** @EthanJPerez · repost time unknown
+
 ## [@LinkofSunshine · 2026-12-09T21:49:08+00:00](<https://x.com/i/status/2130781819192877063>)
 
 <!-- radar-post {"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"repost","post_id":"2130781819192877063","post_url":"https://x.com/i/status/2130781819192877063","posted_at":"2026-12-09T21:49:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ExistentialEnso","id":"7334062","name":"Thorne 🌸"},"kind":"original","links":["https://t.co/jTCl9w9uzv"],"media":[{"height":574,"id":"2130738609158234112","type":"photo","url":"https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg","width":1750}],"post_id":"2130738634693218675","post_url":"https://x.com/i/status/2130738634693218675","posted_at":"2026-12-09T18:57:32+00:00"},"quotes":"https://x.com/i/status/2130738634693218675","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -181026,6 +181053,52 @@
 **Reposted by** @So8res · repost time unknown
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
+
+## [@EricSteinb · 2026-12-10T02:00:49+00:00](<https://x.com/i/status/2130845156354195680>)
+
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","post_id":"2130845156354195680","post_url":"https://x.com/i/status/2130845156354195680","posted_at":"2026-12-10T02:00:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","media":[{"duration":109.8,"format":"video/mp4","height":720,"id":"2130831112062873600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130831112062873600/img/lR5AJ7NmeqHcw7Z5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130831112062873600/vid/avc1/1280x720/9Rmrold08mE2Nfv9.mp4","width":1280}],"post_id":"2130831178827812995","post_url":"https://x.com/i/status/2130831178827812995","posted_at":"2026-12-10T01:05:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727"},"quotes":"https://x.com/i/status/2130831178827812995","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Was a pleasure going on @MTSlive today. In this clip I argue for investing in frontier models, harnesses, and verifiable formulations of the full alignment problem to be used for automated alignment research - as an alternative to hoping we get lucky that this capability falls off of the tree of the generalist model race.
+>
+> This is something today's leading labs could do today (and during a broader pause) that would meaningfully improve the odds of success.
+
+**Quote** · <https://x.com/i/status/2130831178827812995>
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Quoted post** · @MTSlive
+
+<!-- radar-text quote_post.text -->
+> Longrun CEO @EricSteinb warns that frontier AI models could become catastrophically dangerous before they're capable of solving AI alignment:
+>
+> "In my own experience working with models of any provider on open-ended research questions, they basically try to bullshit me with gigantic pieces of text that make no sense whatsoever."
+>
+> "And then they'll go like, 'No, yeah, you're right, actually. This is bad. Here's my other bad idea.'"
+>
+> "I just don't think that the path we're on where we're training these generalist models that are optimized for cyber, for general programming, for math, that those models are gonna get there with a high enough likelihood before they get catastrophically dangerous. I don't think we should be flipping this coin if we don't have to."
+>
+> "It does strike me as unnecessary to flip the coin of like, 'Yeah, let's go RSI and maybe alignment research falls off the tree.'"
+> @longrunorg
+
+**Quote** · <https://x.com/i/status/2130720574414663727>
+
+**Media** · <https://video.twimg.com/amplify_video/2130831112062873600/vid/avc1/1280x720/9Rmrold08mE2Nfv9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130831112062873600/img/lR5AJ7NmeqHcw7Z5.jpg>
+
+## [@jacobhirshman · 2026-12-10T02:13:02+00:00](<https://x.com/i/status/2130848232544653819>)
+
+<!-- radar-post {"author":{"handle":"jacobhirshman","id":"2008232903092965376","name":"Jacob Hirshman"},"kind":"repost","post_id":"2130848232544653819","post_url":"https://x.com/i/status/2130848232544653819","posted_at":"2026-12-10T02:13:02+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> When we started @ereborbank we decided to build our own core so that we would own our own destiny.&#32;
+>
+> That means 24/7 uptime and building our own rails.&#32;
+>
+> No third parties, no single points of failure.&#32;
+>
+> From the charter, to the software, to our balance sheet, Erebor is vertically integrated.
+
+**Reposted by** @PalmerLuckey · repost time unknown
 
 ## [@AC360 · 2026-12-10T02:21:01+00:00](<https://x.com/i/status/2130850242287329711>)
 
