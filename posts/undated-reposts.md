@@ -155861,7 +155861,7 @@
 
 ## [@bomberfish77 · 2026-11-26T04:02:58+00:00](<https://x.com/i/status/2125802467795279895>)
 
-<!-- radar-post {"author":{"handle":"bomberfish77","id":"1653131770844393473","name":"bomberfish 🍁"},"kind":"repost","links":["https://nc.athena.bomberfish.ca/index.php/s/XeCqiZ42qGCtpMx","https://t.co/i5NFxGxTgv"],"post_id":"2125802467795279895","post_url":"https://x.com/i/status/2125802467795279895","posted_at":"2026-11-26T04:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RKRigney","id":"281705101","name":"Ryan K. Rigney"},"kind":"original","post_id":"2125783197694763432","post_url":"https://x.com/i/status/2125783197694763432","posted_at":"2026-11-26T02:46:24+00:00"},"quotes":"https://x.com/i/status/2125783197694763432","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"bomberfish77","id":"1653131770844393473","name":"bomberfish"},"kind":"repost","links":["https://nc.athena.bomberfish.ca/index.php/s/XeCqiZ42qGCtpMx","https://t.co/i5NFxGxTgv"],"post_id":"2125802467795279895","post_url":"https://x.com/i/status/2125802467795279895","posted_at":"2026-11-26T04:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RKRigney","id":"281705101","name":"Ryan K. Rigney"},"kind":"original","post_id":"2125783197694763432","post_url":"https://x.com/i/status/2125783197694763432","posted_at":"2026-11-26T02:46:24+00:00"},"quotes":"https://x.com/i/status/2125783197694763432","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > anywhos
@@ -179074,6 +179074,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HY-lfHbaQAAHUcf.jpg> · <https://pbs.twimg.com/media/HY-lfZxaUAAaT6o.jpg>
 
+## [@JakeMendel99 · 2026-12-08T21:14:49+00:00](<https://x.com/i/status/2130410796312392009>)
+
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2130410796312392009","post_url":"https://x.com/i/status/2130410796312392009","posted_at":"2026-12-08T21:14:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130353023507714319","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I'm excited to see neolab founders coming out in support of serious AI regulation.
+>
+> Good AI regulation has never been about regulatory capture: it hurts the companies closest to the frontier the most, and it's the best tool we have to avoid concentration of power in the leading labs.
+>
+> Hopefully we're coming to the end of this Greek tragedy where people who fear the frontier labs' power are fighting the one thing that could check it
+
+**Quote** · <https://x.com/i/status/2130353023507714319>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@javierbits · 2026-12-08T21:18:00+00:00](<https://x.com/i/status/2130411596291715485>)
 
 <!-- radar-post {"author":{"handle":"javierbits","id":"13608762","name":"Javier Bits • priv/acc"},"kind":"repost","media":[{"height":1080,"id":"2130396652741578752","type":"photo","url":"https://pbs.twimg.com/media/HZCwd-VX0AAuep-.jpg","width":1080}],"post_id":"2130411596291715485","post_url":"https://x.com/i/status/2130411596291715485","posted_at":"2026-12-08T21:18:00+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -179629,6 +179644,21 @@
 
 **Links** · <https://docs.google.com/forms/d/e/1FAIpQLSfpib0OAtBGOVkRTHlPYmpDjDuJzgyFbHvkgA4N4iDm3D4mpQ/viewform> · <https://t.co/Ai5yE2HoX0> · <https://t.co/e0FwzVGfEZ> · <https://t.co/lSaGnId6bi> · <https://t.co/tA0YYbx2Vx> · <https://www.kidneyregistry.com/for-donors/am-i-qualified-to-donate-a-kidney/> · <https://www.statecraft.pub/p/how-to-stop-losing-17500-kidneys> · <https://www.worksinprogress.news/p/the-end-kidney-deaths-act#:~:text=There%20is%20evidence,up%20to%20%2410%2C000>
 
+## [@SarahisCensored · 2026-12-09T03:32:09+00:00](<https://x.com/i/status/2130505755543400576>)
+
+<!-- radar-post {"author":{"handle":"SarahisCensored","id":"302961644","name":"Sarah Fields"},"kind":"repost","links":["https://t.co/XlzlA371Q7"],"media":[{"duration":288.251,"format":"video/mp4","height":1014,"id":"2130505712484614145","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130505712484614145/img/N-1nQl6f2Nx9VNDb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130505712484614145/vid/avc1/576x1014/i-vA1HfSNgidwysw.mp4","width":576}],"post_id":"2130505755543400576","post_url":"https://x.com/i/status/2130505755543400576","posted_at":"2026-12-09T03:32:09+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> I never thought 1,000 truth bombs could be dropped in a single video, but she makes it happen.&#32;
+>
+> I instantly followed this absolute queen, and you better listen to what she has to say. 👑 https://t.co/XlzlA371Q7
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://t.co/XlzlA371Q7>
+
+**Media** · <https://video.twimg.com/amplify_video/2130505712484614145/vid/avc1/576x1014/i-vA1HfSNgidwysw.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130505712484614145/img/N-1nQl6f2Nx9VNDb.jpg>
+
 ## [@szuljq · 2026-12-09T03:52:57+00:00](<https://x.com/i/status/2130510987396776407>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","links":["https://api.tu-zi.com/pricing/mcp","https://t.co/NMgVmAYzrT","https://t.co/mVqB1dejn5）"],"media":[{"duration":114,"format":"video/mp4","height":1080,"id":"2130510695834034176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130510695834034176/img/T-zdrnGH_nfyWjex.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130510695834034176/vid/avc1/1280x720/jqRIJDIjKlFMRUkW.mp4","width":1920}],"post_id":"2130510987396776407","post_url":"https://x.com/i/status/2130510987396776407","posted_at":"2026-12-09T03:52:57+00:00","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
@@ -179812,6 +179842,19 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@cxaqhq · 2026-12-09T07:32:43+00:00](<https://x.com/i/status/2130566295406125431>)
+
+<!-- radar-post {"author":{"handle":"cxaqhq","id":"1276004226187943936","name":"CX"},"kind":"repost","links":["https://t.co/cKUDKkNEEa"],"media":[{"duration":32.023,"format":"video/mp4","height":1016,"id":"2130566217153048576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130566217153048576/img/1xid8LH8l_cJEJD_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130566217153048576/vid/avc1/1920x1016/5Ux5y5J2XdcGKJVR.mp4","width":1920}],"post_id":"2130566295406125431","post_url":"https://x.com/i/status/2130566295406125431","posted_at":"2026-12-09T07:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
+
+<!-- radar-text text -->
+> #NemesIIS https://t.co/cKUDKkNEEa
+
+**Reposted by** @mtrainier2020 · repost time unknown
+
+**Links** · <https://t.co/cKUDKkNEEa>
+
+**Media** · <https://video.twimg.com/amplify_video/2130566217153048576/vid/avc1/1920x1016/5Ux5y5J2XdcGKJVR.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130566217153048576/img/1xid8LH8l_cJEJD_.jpg>
+
 ## [@morallawwithin · 2026-12-09T07:44:17+00:00](<https://x.com/i/status/2130569205309432185>)
 
 <!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2130569205309432185","post_url":"https://x.com/i/status/2130569205309432185","posted_at":"2026-12-09T07:44:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130373413974000057","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -179846,6 +179889,36 @@
 > Huge thanks to @convex for hosting us and @minimax for providing free credits to our attendees!
 
 **Media** · <https://pbs.twimg.com/media/HZExaFFbEAAHSHX.jpg> · <https://pbs.twimg.com/media/HZExaFDboAAQJHT.jpg>
+
+## [@inversecos · 2026-12-09T08:10:24+00:00](<https://x.com/i/status/2130575776747782378>)
+
+<!-- radar-post {"author":{"handle":"inversecos","id":"1100172156460093440","name":"inversecos"},"kind":"repost","media":[{"height":538,"id":"2130575761933471744","type":"photo","url":"https://pbs.twimg.com/media/HZFTXgEaEAAazKP.png","width":1391}],"post_id":"2130575776747782378","post_url":"https://x.com/i/status/2130575776747782378","posted_at":"2026-12-09T08:10:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hash_kitten","id":"778864815385157632","name":"hashkitten"},"kind":"original","link_card":{"title":"NemesIIS: The Path to RCE in Microsoft IIS","url":"https://www.slcyber.io/research/nemesiis-writeup"},"links":["https://t.co/VDLrNSdzZ8","https://www.slcyber.io/research/nemesiis-writeup"],"post_id":"2130558363931205719","post_url":"https://x.com/i/status/2130558363931205719","posted_at":"2026-12-09T07:01:12+00:00"},"quotes":"https://x.com/i/status/2130558363931205719","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
+
+<!-- radar-text text -->
+> Detecting NemesIIS (CVE-2026-142748) RCE
+>
+> Search WAF/Load balancer logs for:
+> - GET Request
+> - Raw request URI&#32;
+> /(X(A))/:%E2%80%9D,1)%E2%80%A8%23If%20P=0%E2%80%A8End%20Sub%E2%80%A8Shared%20Sub%20New%E2%80%A8Dim%20r=HttpContext.Current.Response%E2%80%A8r.Headers(%E2%80%9CX-Marker%E2%80%9D)=%E2%80%9Chackedhacked%E2%80%9D%E2%80%A8r.End%E2%80%A8End%20Sub%E2%80%A8Sub%20R(__ctrl)%E2%80%A8%23Const%20P=1%E2%80%A8%23EndIf%E2%80%A8'/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_4.0.15920.100_none_e62aa92153a1f37b/default.aspx/ssssssssssssssssssssssssssssssssssssssssss/..?\..\..\..\..\..\..\..\..\..\..\..\..\..\..?x HTTP/1.1
+
+**Quote** · <https://x.com/i/status/2130558363931205719>
+
+**Reposted by** @mtrainier2020 · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZFTXgEaEAAazKP.png>
+
+**Quoted post** · @hash_kitten
+
+<!-- radar-text quote_post.text -->
+> We have seen PoCs of NemesIIS publicly released and in the wild exploitation. We have published the full technical write up to assist defenders in understanding the complete technical details of our finding: https://t.co/VDLrNSdzZ8
+
+**NemesIIS: The Path to RCE in Microsoft IIS**
+
+<!-- radar-text quote_post.link_card.description -->
+> Technical writeup for NemesIIS - pre-authentication RCE affecting IIS and ASP.Net Framework.
+
+**Links** · <https://t.co/VDLrNSdzZ8> · <https://www.slcyber.io/research/nemesiis-writeup>
 
 ## [@Sumanth_077 · 2026-12-09T11:28:47+00:00](<https://x.com/i/status/2130625704396197984>)
 
@@ -180046,6 +180119,42 @@
 **Links** · <https://t.co/UKKIbbJhZU> · <https://youtu.be/NQP5o3XYWg4>
 
 **Media** · <https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg> · <https://www.youtube.com/embed/NQP5o3XYWg4> · <https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg>
+
+## [@RJDAIGOGO · 2026-12-09T15:21:31+00:00](<https://x.com/i/status/2130684271136510279>)
+
+<!-- radar-post {"author":{"handle":"RJDAIGOGO","id":"1506847564171124736","name":"RJ"},"kind":"repost","links":["https://t.co/iLEXaB2nJt","https://x.com/SarahisCensored/status/2130505755543400576/video/1"],"media":[{"duration":288.251,"format":"video/mp4","height":1014,"id":"2130505712484614145","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130505712484614145/img/N-1nQl6f2Nx9VNDb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130505712484614145/vid/avc1/576x1014/i-vA1HfSNgidwysw.mp4","width":576}],"post_id":"2130684271136510279","post_url":"https://x.com/i/status/2130684271136510279","posted_at":"2026-12-09T15:21:31+00:00","repost_time":null,"reposted_by":[{"handle":"chaojidigua","id":"1504955609619177475","name":"蓝色胖头鱼 | BlueChubbyFish"}]} -->
+
+<!-- radar-text text -->
+> 可能是全网最毒舌的黑人女性，连珠炮似的深度反省批判黑人文化，捎带手还骂了民主党的政客们。全文如下：
+>
+> 如今，黑人社群在子女教养、为自身行为承担责任这件事上的问题，被摆在了台面上。要分清：贫民区的亚文化，和整个黑人群体是两回事。有很多黑人，有正经工作、去教堂、品行端正，好好养育孩子，这些都是很好的。但还有另外一群人，十三四岁、十五岁就生孩子，他们自己都还是孩子，根本没法好好抚养下一代。
+> 于是就有这么一批人，觉得别人一句都不能说自己的孩子。他们从来没尽到养育责任，指望学校来管。可只要学校管教孩子，他们就跑去辱骂老师。
+>
+> 这就造成一大群人，完全没有责任意识。他们不觉得杀人是错的。为什么会这样？之前网上还有话题标签“释放卡梅洛·安东尼”。大家不在乎他有罪，不在乎案件事实，不去看案卷，不在乎那个男孩带着刀闯进别的学校，他和受害者素不相识、两所学校都不一样，他一刀刺进对方胸膛，夺走一个陌生人孩子的性命，还有人替他叫好。
+>
+> 所以他们不觉得杀人有错。为什么？黑人之间的犯罪率处在历史高位，却很少有人发声。一旦有人提这件事，就会被反问：那某某案子怎么说？
+>
+> 一周之内，75名黑人死于其他黑人之手，大家漠不关心；但只要案件里出现白人或者其他族裔，立刻就激烈反应。
+>
+> 知道为什么吗？有人一直在引导，让大家只盯着所谓“虚假的种族歧视”。说它虚假，是因为能改变你们处境的只有你们自己。但民主党需要你们听其指挥，不断引导你们，让你们下意识觉得所有人都在针对自己。
+>
+> 现在亚裔民众正在为杰基（Jacky Liang)和平游行，他只是想回家，却丢掉性命。不幸的是，他遇上了一群缺乏管教的孩子。别跟我说“他们不算典型黑人”，这种说辞没必要。看他们的样子就能看出他们来自什么样的环境。你们现在不想认他们，但迟早又会找出各种借口，这种借口我已经见过了。那那个枪击别的男孩的亚裔男子怎么不说？为什么不能直面问题、承担责任？总要拿别的案子转移话题，总是拿完全不相干的事情对比，不肯正视问题。
+>
+> 本该各个族群一起上街，为正义发声，这本该是市长该处理的问题。之前芝加哥青少年聚众闹事的时候，市长布兰登·约翰逊却说，他们只是小孩子，只是玩闹而已。可现在，这些人已经开始杀人了。
+>
+> 接下来又要找什么借口？又要怎么转移焦点，而不是承担责任？你们行事不公，是非天平已经歪了。所有附和的人都是共犯。如果你转发过“释放卡梅洛·安东尼”这个话题，你就是共犯，同样有罪，手上沾着鲜血，内心已经出了问题。
+>
+> 你分不清夺走别人生命是错的，分不清奥斯汀·梅查姆的悲剧、地铁上男子刺死女孩这类事情是错的。之所以麻木，是因为对杀戮已经习以为常，甚至意识不到杀人是恶行。
+>
+> 为什么对暴力如此麻木？因为到处都在滋生暴力。这就是杀戮。什么时候才可以明辨是非？什么时候才敬畏上帝？什么时候才不再投票给那些打心底敌视你们、毁掉你们社区、让很多家庭失去男性支柱、困住你们，把你们变成其政治议程工具的人？过去他们奴役别人，现在依旧如此。
+>
+> 你们都该感到羞愧。那个人本不必死去。但这套扭曲的文化之下，悲剧还是发生了。我为你们感到难过。逝者的鲜血在地下呼唤正义，正义终会到来，这点毋庸置疑。你们最好祈祷，清算的时刻快要来了。要明白，清算针对的就是这套崩坏的文化。你们可以一直喊冤，但你们需要悔改，校正自己，因为你们的认知已经出了问题。 https://t.co/iLEXaB2nJt
+
+**Reposted by** @chaojidigua · repost time unknown
+
+**Links** · <https://t.co/iLEXaB2nJt> · <https://x.com/SarahisCensored/status/2130505755543400576/video/1>
+
+**Media** · <https://video.twimg.com/amplify_video/2130505712484614145/vid/avc1/576x1014/i-vA1HfSNgidwysw.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130505712484614145/img/N-1nQl6f2Nx9VNDb.jpg>
 
 ## [@w01fe · 2026-12-09T16:26:17+00:00](<https://x.com/i/status/2130700571103617189>)
 
@@ -180394,6 +180503,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@AVERIorg · 2026-12-09T19:30:10+00:00](<https://x.com/i/status/2130746846238986545>)
+
+<!-- radar-post {"author":{"handle":"AVERIorg","id":"1909780830597042176","name":"AVERI"},"kind":"repost","links":["https://t.co/tcP0hlGtvo","https://www.averi.org/ourwork/capacity"],"post_id":"2130746846238986545","post_url":"https://x.com/i/status/2130746846238986545","posted_at":"2026-12-09T19:30:10+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Who will actually conduct frontier AI audits?
+>
+> Emerging legislation is beginning to ask frontier AI developers to independently verify that they are following their own safety and security frameworks. Meeting this growing demand will require a range of skills: process verification, which overlaps with the skills of established assurance firms; and technical verification and evaluation, which will require work from specialist assessors
+>
+> In our latest blog post, we argue that, in addition to the emerging third-party assessment ecosystem, there is significant latent capacity for these activities in established assurance firms and academia, but that matching the activity to the right assessor is important. We expect that comprehensive auditing will ultimately require a broad ecosystem of actors working together.
+>
+> https://t.co/tcP0hlGtvo
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/tcP0hlGtvo> · <https://www.averi.org/ourwork/capacity>
+
 ## [@gtOSnz · 2026-12-09T19:45:21+00:00](<https://x.com/i/status/2130750667111444581>)
 
 <!-- radar-post {"author":{"handle":"gtOSnz","id":"2059207479263948800","name":"Gareth Tipene"},"kind":"repost","media":[{"height":589,"id":"2130750660408967168","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg","width":1077},{"height":1350,"id":"2130750660400513024","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg","width":1080}],"post_id":"2130750667111444581","post_url":"https://x.com/i/status/2130750667111444581","posted_at":"2026-12-09T19:45:21+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -180530,6 +180656,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZH8oNzXwAA8qez.png>
 
+## [@theojaffee · 2026-12-09T20:35:19+00:00](<https://x.com/i/status/2130763244096888926>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","links":["https://t.co/jQb4JoRQnm"],"media":[{"height":454,"id":"2130762870334074880","type":"photo","url":"https://pbs.twimg.com/media/HZH9ipLasAAGhvx.png","width":1836}],"post_id":"2130763244096888926","post_url":"https://x.com/i/status/2130763244096888926","posted_at":"2026-12-09T20:35:19+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> From a Chinese Foreign Ministry spokesperson. China is not in principle opposed to coordination with the US on AI governance. Very important for China hawks not to torpedo our chances by assuming otherwise https://t.co/jQb4JoRQnm
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/jQb4JoRQnm>
+
+**Media** · <https://pbs.twimg.com/media/HZH9ipLasAAGhvx.png>
+
 ## [@odercnat · 2026-12-09T21:23:46+00:00](<https://x.com/i/status/2130775435038392533>)
 
 <!-- radar-post {"author":{"handle":"odercnat","id":"1393297643728744455","name":"felipe"},"kind":"repost","links":["https://t.co/xZ1EJPHzgb"],"media":[{"height":390,"id":"2130775431074676736","type":"photo","url":"https://pbs.twimg.com/media/HZII9xlWAAAmoV2.jpg","width":1170}],"post_id":"2130775435038392533","post_url":"https://x.com/i/status/2130775435038392533","posted_at":"2026-12-09T21:23:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130766059947036994","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -180616,6 +180755,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg>
 
+## [@_NathanCalvin · 2026-12-09T21:40:34+00:00](<https://x.com/i/status/2130779665962815878>)
+
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2130779665962815878","post_url":"https://x.com/i/status/2130779665962815878","posted_at":"2026-12-09T21:40:34+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> RT @j_asminewang: I’ve raised venture before; it takes serious conviction to walk away from a $10B term sheet. I don’t have any private inf…
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@LinkofSunshine · 2026-12-09T21:49:08+00:00](<https://x.com/i/status/2130781819192877063>)
 
 <!-- radar-post {"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"repost","post_id":"2130781819192877063","post_url":"https://x.com/i/status/2130781819192877063","posted_at":"2026-12-09T21:49:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ExistentialEnso","id":"7334062","name":"Thorne 🌸"},"kind":"original","links":["https://t.co/jTCl9w9uzv"],"media":[{"height":574,"id":"2130738609158234112","type":"photo","url":"https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg","width":1750}],"post_id":"2130738634693218675","post_url":"https://x.com/i/status/2130738634693218675","posted_at":"2026-12-09T18:57:32+00:00"},"quotes":"https://x.com/i/status/2130738634693218675","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -180636,23 +180784,86 @@
 
 **Media** · <https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg>
 
-## [@AnthropicAI · 2026-12-09T22:24:49+00:00](<https://x.com/i/status/2130790798488994004>)
+## [@deanwball · 2026-12-09T22:05:29+00:00](<https://x.com/i/status/2130785936086913456>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Pretraining Data Can Play a Large Role in Misalignment","url":"https://alignment.anthropic.com/2026/pretraining-misalignment/"},"links":["https://alignment.anthropic.com/2026/pretraining-misalignment/","https://t.co/HEF3DmeJiT"],"post_id":"2130790798488994004","post_url":"https://x.com/i/status/2130790798488994004","posted_at":"2026-12-09T22:24:49+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2130785936086913456","post_url":"https://x.com/i/status/2130785936086913456","posted_at":"2026-12-09T22:05:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130784675056804208","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
-> In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment.&#32;
+> Compute verification technology seems likely to be an important part of future AI governance, so I am glad to see projects like this (and others) making concrete progress. Kudos!
+
+**Quote** · <https://x.com/i/status/2130784675056804208>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@dingyi · 2026-12-09T22:46:33+00:00](<https://x.com/i/status/2130796267362197537>)
+
+<!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","link_card":{"title":"Use your Google AI Ultra plan in eligible coding agents | Gemini API Documentation","url":"https://aistudio.google.com/docs/google-ai-plan-in-other-apps"},"links":["https://aistudio.google.com/docs/google-ai-plan-in-other-apps","https://t.co/qFc2ZiGSTO"],"post_id":"2130796267362197537","post_url":"https://x.com/i/status/2130796267362197537","posted_at":"2026-12-09T22:46:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_philschmid","id":"1141052916570214400","name":"Philipp Schmid"},"kind":"original","links":["https://ai.dev/connect","https://t.co/FADI7DmjTH"],"media":[{"duration":12,"format":"video/mp4","height":1080,"id":"2130793381978923008","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130793381978923008/img/BQO4eMuSj08gK8nv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130793381978923008/vid/avc1/1920x1080/LtrbJa5Y6W_ONRGB.mp4","width":1920}],"post_id":"2130793413155131898","post_url":"https://x.com/i/status/2130793413155131898","posted_at":"2026-12-09T22:35:12+00:00"},"quotes":"https://x.com/i/status/2130793413155131898","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 终于来了！Google AI Ultra 正式支持 7 大第三方 agent 登录了！
 >
-> We recommend that AI developers filter high-risk data out of pretraining: https://t.co/HEF3DmeJiT
+> 目前处于为期 30 天的固定试点阶段（截至 2027 年 1 月 9 日），提供独立的每月额外配额，不会占用你在 Gemini 应用、Google AI Studio 或 Google Antigravity 中的原有额度。
+>
+> 仅限持有个人 Google AI Ultra 订阅的个人 Google 账号，
+>
+> 不支持：共享家庭成员、Google AI Pro / Plus 账号，教育版或 Business 账号。详情：
+>
+> https://t.co/qFc2ZiGSTO
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Quote** · <https://x.com/i/status/2130793413155131898>
 
-**Pretraining Data Can Play a Large Role in Misalignment**
+**Reposted by** @dotey · repost time unknown
+
+**Use your Google AI Ultra plan in eligible coding agents | Gemini API Documentation**
 
 <!-- radar-text link_card.description -->
-> We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.
+> Connect your personal Google AI Ultra plan to eligible third-party coding tools and agents to try Gemini 4 models with an added monthly bonus quota.
 
-**Links** · <https://alignment.anthropic.com/2026/pretraining-misalignment/> · <https://t.co/HEF3DmeJiT>
+**Links** · <https://aistudio.google.com/docs/google-ai-plan-in-other-apps> · <https://t.co/qFc2ZiGSTO>
+
+**Quoted post** · @_philschmid
+
+<!-- radar-text quote_post.text -->
+> You can now use your Google AI Ultra plan to try Gemini 4 Neon in 7 eligible coding agents @OpenCode, @OpenClaw, Hermes (@NousResearch), @AmpCode, @pidotdev, omp and fx (@Vercel).
+>
+> We are shipping this early as a 30-day pilot so we can learn what works. Two things to know:
+> 1Personal Google accounts only (no Workspace or Family members yet)
+> 2Quota is only visible inside the agent; a Google usage meter is coming
+>
+> Separate pool, with no impact on @Antigravity, @GeminiApp, or @GoogleAIStudio. https://t.co/FADI7DmjTH
+
+**Links** · <https://ai.dev/connect> · <https://t.co/FADI7DmjTH>
+
+**Media** · <https://video.twimg.com/amplify_video/2130793381978923008/vid/avc1/1920x1080/LtrbJa5Y6W_ONRGB.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130793381978923008/img/BQO4eMuSj08gK8nv.jpg>
+
+## [@HumanHarlan · 2026-12-09T23:55:38+00:00](<https://x.com/i/status/2130813653297606899>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/MnyebbypFd"],"media":[{"height":641,"id":"2130811223830896640","type":"photo","url":"https://pbs.twimg.com/media/HZIphL_bIAA_c6s.jpg","width":1140}],"post_id":"2130813653297606899","post_url":"https://x.com/i/status/2130813653297606899","posted_at":"2026-12-09T23:55:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"washingtonpost","id":"2467791","name":"The Washington Post"},"kind":"original","link_card":{"title":"Nuclear arms control advocates have a warning for AI researchers","url":"https://wapo.st/4BrvuEx"},"links":["https://t.co/4rdlIlmovC","https://wapo.st/4BrvuEx"],"post_id":"2130633609010728965","post_url":"https://x.com/i/status/2130633609010728965","posted_at":"2026-12-09T12:00:12+00:00"},"quotes":"https://x.com/i/status/2130633609010728965","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> I don't think the timing was intentional, but it's cool to see this come out right on the 39th anniversary of Reagan and Gorbachev signing the INF treaty, a historic nuclear arms control deal. https://t.co/MnyebbypFd
+
+**Quote** · <https://x.com/i/status/2130633609010728965>
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/MnyebbypFd>
+
+**Media** · <https://pbs.twimg.com/media/HZIphL_bIAA_c6s.jpg>
+
+**Quoted post** · @washingtonpost
+
+<!-- radar-text quote_post.text -->
+> Leaders of Nobel Peace Prize-winning nuclear-disarmament groups are urging AI researchers to establish red lines around developing potentially dangerous AI.&#32;
+>
+> “For a narrow window of history, you hold extraordinary power,” an open letter states. https://t.co/4rdlIlmovC
+
+**Nuclear arms control advocates have a warning for AI researchers**
+
+<!-- radar-text quote_post.link_card.description -->
+> Disarmament experts urged AI developers to establish clear red lines to define the technology’s dangers.
+
+**Links** · <https://t.co/4rdlIlmovC> · <https://wapo.st/4BrvuEx>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
