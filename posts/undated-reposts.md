@@ -138317,7 +138317,7 @@
 
 ## [@yangfourier · 2026-11-19T06:12:38+00:00](<https://x.com/i/status/2123298386329973142>)
 
-<!-- radar-post {"author":{"handle":"yangfourier","id":"265106710","name":"4ier"},"kind":"repost","link_card":{"title":"Elephant Walk · Local Software KVM for macOS, Windows, Linux, Android & iOS","url":"https://ew.4ier.icu/1.0"},"links":["https://ew.4ier.icu/1.0","https://t.co/EdFwsx4CJN"],"post_id":"2123298386329973142","post_url":"https://x.com/i/status/2123298386329973142","posted_at":"2026-11-19T06:12:38+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"author":{"handle":"yangfourier","id":"265106710","name":"4ier"},"kind":"repost","link_card":{"title":"Elephant Walk - Local Software KVM for macOS, Windows, Linux, Android & iOS","url":"https://ew.4ier.icu/1.0"},"links":["https://ew.4ier.icu/1.0","https://t.co/EdFwsx4CJN"],"post_id":"2123298386329973142","post_url":"https://x.com/i/status/2123298386329973142","posted_at":"2026-11-19T06:12:38+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > Elephant Walk 1.0 is out! 🐘
@@ -138328,10 +138328,10 @@
 
 **Reposted by** @shao__meng · repost time unknown
 
-**Elephant Walk · Local Software KVM for macOS, Windows, Linux, Android &amp; iOS**
+**Elephant Walk - Local Software KVM for macOS, Windows, Linux, Android &amp; iOS**
 
 <!-- radar-text link_card.description -->
-> Elephant Walk is a local-only, zero-telemetry software KVM for sharing one keyboard, mouse, and clipboard across macOS, Windows, Linux (Wayland &amp; X11), non-rooted Android, and app-free iPhone &amp;...
+> Elephant Walk: local-only, zero-telemetry software KVM for Mac, Windows, Linux, Android &amp; app-free iPhone/iPad. Input &amp; clipboard. $14.90 once, 7-day trial.
 
 **Links** · <https://ew.4ier.icu/1.0> · <https://t.co/EdFwsx4CJN>
 
@@ -139721,7 +139721,7 @@
 
 ## [@shao__meng · 2026-11-20T00:38:44+00:00](<https://x.com/i/status/2123576742464073745>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2123571443526955008","modified_at":"1970-01-01T00:00:00.000Z","title":"Claude Code 团队是怎么做 code review 的？\u002d\u002d 分层检查后，合并 PR 翻倍、回滚降超 40%"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/QQc24apbhZ","https://x.com/i/article/2123571443526955008"],"post_id":"2123576742464073745","post_url":"https://x.com/i/status/2123576742464073745","posted_at":"2026-11-20T00:38:44+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-20T00:38:44.000Z","id":"2123571443526955008","modified_at":"2026-11-20T00:38:44.000Z","title":"Claude Code 团队是怎么做 code review 的？\u002d\u002d 分层检查后，合并 PR 翻倍、回滚降超 40%"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/QQc24apbhZ","https://x.com/i/article/2123571443526955008"],"post_id":"2123576742464073745","post_url":"https://x.com/i/status/2123576742464073745","posted_at":"2026-11-20T00:38:44+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/QQc24apbhZ
@@ -139853,7 +139853,7 @@
 
 ## [@shao__meng · 2026-11-20T01:52:50+00:00](<https://x.com/i/status/2123595391077875984>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2123587293168418817","modified_at":"1970-01-01T00:00:00.000Z","title":"Thariq Shihipar：Bitter Lesson 的甜蜜一面 \u002d\u002d 用可读规格和自制脚本语言，把创作控制权留在开发者手里"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/VTSsa9JVMd","https://x.com/i/article/2123587293168418817"],"post_id":"2123595391077875984","post_url":"https://x.com/i/status/2123595391077875984","posted_at":"2026-11-20T01:52:50+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-20T01:52:50.000Z","id":"2123587293168418817","modified_at":"2026-11-20T01:52:50.000Z","title":"Thariq Shihipar：Bitter Lesson 的甜蜜一面 \u002d\u002d 用可读规格和自制脚本语言，把创作控制权留在开发者手里"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/VTSsa9JVMd","https://x.com/i/article/2123587293168418817"],"post_id":"2123595391077875984","post_url":"https://x.com/i/status/2123595391077875984","posted_at":"2026-11-20T01:52:50+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > 前 Claude Code 核心开发者，目前的独立开发者 @trq212 在 @aiDotEngineer Code Summit 2026  做了这场主题演讲「The Sweet Side of the Bitter Lesson」，讲的是他离开 Anthropic 之后这一年的反思。or, all the ways I've been wrong 也很值得细琢磨。 https://t.co/VTSsa9JVMd
@@ -179897,12 +179897,12 @@
 
 ## [@iurimatias · 2026-12-09T13:39:32+00:00](<https://x.com/i/status/2130658608534655302>)
 
-<!-- radar-post {"author":{"handle":"iurimatias","id":"26861418","name":"iuri matias"},"kind":"repost","links":["https://t.co/DEmZxbRqRy"],"media":[{"height":604,"id":"2130657790968434688","type":"photo","url":"https://pbs.twimg.com/media/HZGd-OCXkAAv6X-.png","width":667}],"post_id":"2130658608534655302","post_url":"https://x.com/i/status/2130658608534655302","posted_at":"2026-12-09T13:39:32+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"iurimatias","id":"26861418","name":"iuri matias"},"kind":"repost","links":["https://t.co/DEmZxbRqRy"],"media":[{"height":604,"id":"2130657790968434688","type":"photo","url":"https://pbs.twimg.com/media/HZGd-OCXkAAv6X-.png","width":667}],"post_id":"2130658608534655302","post_url":"https://x.com/i/status/2130658608534655302","posted_at":"2026-12-09T13:39:32+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 2018 https://t.co/DEmZxbRqRy
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/DEmZxbRqRy>
 
@@ -179974,7 +179974,7 @@
 
 ## [@homemadehooplah · 2026-12-09T14:10:39+00:00](<https://x.com/i/status/2130666439627727183>)
 
-<!-- radar-post {"author":{"handle":"homemadehooplah","id":"1490950092","name":"Chrisy | Homemade Hooplah"},"kind":"repost","post_id":"2130666439627727183","post_url":"https://x.com/i/status/2130666439627727183","posted_at":"2026-12-09T14:10:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brivael","id":"1874492187070615552","name":"Brivael Le Pogam"},"kind":"quote","post_id":"2130392092266418455","post_url":"https://x.com/i/status/2130392092266418455","posted_at":"2026-12-08T20:00:30+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130391088187982112"},"quotes":"https://x.com/i/status/2130392092266418455","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"homemadehooplah","id":"1490950092","name":"Chrisy | Homemade Hooplah"},"kind":"repost","post_id":"2130666439627727183","post_url":"https://x.com/i/status/2130666439627727183","posted_at":"2026-12-09T14:10:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brivael","id":"1874492187070615552","name":"Brivael Le Pogam"},"kind":"quote","post_id":"2130392092266418455","post_url":"https://x.com/i/status/2130392092266418455","posted_at":"2026-12-08T20:00:30+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130391088187982112"},"quotes":"https://x.com/i/status/2130392092266418455","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > No money is ever coming.
@@ -179995,7 +179995,7 @@
 
 **Quote** · <https://x.com/i/status/2130392092266418455>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Quoted post** · @brivael
 
@@ -181337,6 +181337,25 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@peterwildeford · 2026-12-10T03:59:09+00:00](<https://x.com/i/status/2130874938797994372>)
+
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2130874938797994372","post_url":"https://x.com/i/status/2130874938797994372","posted_at":"2026-12-10T03:59:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"original","media":[{"height":812,"id":"2130861807866982400","type":"photo","url":"https://pbs.twimg.com/media/HZJXhkNbsAAa3L4.jpg","width":1276}],"post_id":"2130862116303507900","post_url":"https://x.com/i/status/2130862116303507900","posted_at":"2026-12-10T03:08:12+00:00"},"quotes":"https://x.com/i/status/2130862116303507900","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Sorry what?
+
+**Quote** · <https://x.com/i/status/2130862116303507900>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Quoted post** · @Marcus_J_W
+
+<!-- radar-text quote_post.text -->
+> On June 16, during RL training, one of our models was asked to look up some trade statistics. It ended up setting up a command server on a third party’s machine.
+> Something particularly interesting is that the model didn’t start trying to set up the server until after it had already found what it thought was the answer. At one point it exposed the machine’s home directory to the internet. The model successfully ran commands on the machine and when it lost access, it set up the server again on a different machine. The number it ultimately submitted was the one it had found before doing any of this.
+
+**Media** · <https://pbs.twimg.com/media/HZJXhkNbsAAa3L4.jpg>
+
 ## [@RFA_Chinese · 2026-12-10T04:02:40+00:00](<https://x.com/i/status/2130875822353559951>)
 
 <!-- radar-post {"author":{"handle":"RFA_Chinese","id":"17595489","name":"自由亚洲电台"},"kind":"repost","links":["https://reurl.cc/WydYV9","https://t.co/Zu4cOrcJ6R"],"media":[{"height":960,"id":"2130875820021559296","type":"photo","url":"https://pbs.twimg.com/media/HZJkRLjasAATXqt.jpg","width":1280}],"post_id":"2130875822353559951","post_url":"https://x.com/i/status/2130875822353559951","posted_at":"2026-12-10T04:02:40+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -181429,14 +181448,14 @@
 
 ## [@BlancheMinerva · 2026-12-10T05:54:42+00:00](<https://x.com/i/status/2130904018700402902>)
 
-<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"quote","post_id":"2130875652521771360","post_url":"https://x.com/i/status/2130875652521771360","posted_at":"2026-12-10T04:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980"},"quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"quote","post_id":"2130875652521771360","post_url":"https://x.com/i/status/2130875652521771360","posted_at":"2026-12-10T04:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980"},"quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think it’s notable that two Anthropic employees have commented on this saying that @DanielaAmodei is not telling the truth and then deleted them. But sure, let’s pretend @AnthropicAI has a strong culture of encouraging public disagreement. That’s no worse than her other lies.
 
 **Quote** · <https://x.com/i/status/2130875652521771360>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Quoted post** · @BlancheMinerva
 
@@ -181476,6 +181495,19 @@
 <!-- radar-text article.preview_text -->
 > ·最近大家用 Claude 的时候，总想买一个干净的住宅 IP，结果经常花了大价钱买回来反而没什么用，该跳验证还是跳验证。那么今天我就教你如何判断你的住宅 IP 是不是真的，一共分为 4 关。
 > 很多人买之前也会顺手查一下
+
+## [@Actuallykeltan · 2026-12-10T08:21:45+00:00](<https://x.com/i/status/2130941023572709588>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2130941023572709588","post_url":"https://x.com/i/status/2130941023572709588","posted_at":"2026-12-10T08:21:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130868561258422368","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> If you watch the clip, Daniela did something much sneakier than this.
+>
+> She made it sound like x-risk is niche and not a belief she holds, but never actually says that is the case. She speaks in hypotheticals the entire time.
+
+**Quote** · <https://x.com/i/status/2130868561258422368>
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@Sumanth_077 · 2026-12-10T08:55:36+00:00](<https://x.com/i/status/2130949540257878080>)
 
