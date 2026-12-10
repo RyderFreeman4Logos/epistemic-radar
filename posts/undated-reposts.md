@@ -178756,7 +178756,7 @@
 
 ## [@vitrupo · 2026-12-08T20:32:07+00:00](<https://x.com/i/status/2130400048689328403>)
 
-<!-- radar-post {"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"repost","links":["https://t.co/0dXPup4ga0","https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s"],"media":[{"duration":66.9,"format":"video/mp4","height":720,"id":"2130400022395318272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MsZmV9wzEZ8","width":1280}],"post_id":"2130400048689328403","post_url":"https://x.com/i/status/2130400048689328403","posted_at":"2026-12-08T20:32:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"repost","links":["https://t.co/0dXPup4ga0","https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=721s"],"media":[{"duration":66.9,"format":"video/mp4","height":720,"id":"2130400022395318272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130400022395318272/img/0loiJbPC2famNpRr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130400022395318272/vid/avc1/960x720/Bs5qbcd5JVYlCAPT.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/MsZmV9wzEZ8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/MsZmV9wzEZ8","width":1280}],"post_id":"2130400048689328403","post_url":"https://x.com/i/status/2130400048689328403","posted_at":"2026-12-08T20:32:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Satya Nadella says AI models should be banned if their chain of thought uses neuralese, a code humans can't read.
@@ -178771,7 +178771,7 @@
 
 **Quote** · <https://x.com/i/status/2130308889682063790>
 
-**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
+**Reposted by** @AISafetyMemes, @_NathanCalvin, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/0dXPup4ga0> · <https://www.youtube.com/watch?v=MsZmV9wzEZ8&amp;t=721s>
 
