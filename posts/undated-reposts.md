@@ -165272,7 +165272,7 @@
 
 ## [@erinbeess · 2026-12-02T07:32:52+00:00](<https://x.com/i/status/2128029617453760717>)
 
-<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin ➡️ sf nov28-dec10 ➡️ coevcon"},"kind":"repost","media":[{"duration":219.066,"format":"video/mp4","height":720,"id":"2128029213148192768","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128029213148192768/vid/avc1/1280x720/rvwaJa_v5vJbUFtM.mp4","width":1280}],"post_id":"2128029617453760717","post_url":"https://x.com/i/status/2128029617453760717","posted_at":"2026-12-02T07:32:52+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"erinbeess","id":"753762060710842369","name":"erin"},"kind":"repost","media":[{"duration":219.066,"format":"video/mp4","height":720,"id":"2128029213148192768","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128029213148192768/img/0gK1Z4OZxM2swQxw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128029213148192768/vid/avc1/1280x720/rvwaJa_v5vJbUFtM.mp4","width":1280}],"post_id":"2128029617453760717","post_url":"https://x.com/i/status/2128029617453760717","posted_at":"2026-12-02T07:32:52+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > bad apple!! rendered entirely from qwen3-8b's weights..! i find which 16 crops of the attn/mlp layers would average to the given frame when thresholded. the right side shows the crops and where in the model they came from.
@@ -182247,6 +182247,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png>
 
+## [@chiefofautism · 2026-12-10T10:15:27+00:00](<https://x.com/i/status/2130969637580144758>)
+
+<!-- radar-post {"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"repost","post_id":"2130969637580144758","post_url":"https://x.com/i/status/2130969637580144758","posted_at":"2026-12-10T10:15:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"solidintel_x","id":"1404421873169993730","name":"Solid Intel 📡"},"kind":"original","post_id":"2130950396084711534","post_url":"https://x.com/i/status/2130950396084711534","posted_at":"2026-12-10T08:59:00+00:00"},"quotes":"https://x.com/i/status/2130950396084711534","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> torrent tracker here we go
+
+**Quote** · <https://x.com/i/status/2130950396084711534>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Quoted post** · @solidintel_x
+
+<!-- radar-text quote_post.text -->
+> INTEL: US LAWMAKERS INTRODUCE KYC REQUIREMENTS FOR USERS DOWNLOADING POWERFUL AI MODELS FROM GITHUB AND HUGGING FACE
+
 ## [@Alibaba_Qwen · 2026-12-10T10:21:11+00:00](<https://x.com/i/status/2130971078004724007>)
 
 <!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -182728,7 +182744,7 @@
 
 ## [@TomDavidsonX · 2026-12-10T18:11:59+00:00](<https://x.com/i/status/2131089560444764335>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2131089560444764335","post_url":"https://x.com/i/status/2131089560444764335","posted_at":"2026-12-10T18:11:59+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2131089560444764335","post_url":"https://x.com/i/status/2131089560444764335","posted_at":"2026-12-10T18:11:59+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I think 2027 will be a critical year, so I am excited to announce a big career move.
@@ -182743,7 +182759,7 @@
 >
 > For me, this move is bitter-sweet. I cofounded @forethought and will hugely miss my amazing colleagues. But I am very excited to be working at @Safe_AI_Forum
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @robbensinger · repost time unknown
 
 ## [@justinwangx · 2026-12-10T18:48:01+00:00](<https://x.com/i/status/2131098628286829044>)
 
