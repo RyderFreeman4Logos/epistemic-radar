@@ -155386,7 +155386,7 @@
 
 ## [@tessera_antra · 2026-11-26T02:59:45+00:00](<https://x.com/i/status/2125786558674690048>)
 
-<!-- radar-post {"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","links":["http://claude.ai","https://t.co/0ofY5RYybj","https://t.co/7M753gmMTc","https://x.com/tessera_antra/status/1982236631064031658"],"post_id":"2125786558674690048","post_url":"https://x.com/i/status/2125786558674690048","posted_at":"2026-11-26T02:59:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"quote","post_id":"1982236631064031658","post_url":"https://x.com/i/status/1982236631064031658","posted_at":"2025-10-26T00:03:35+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1982191293359968341"},"quotes":"https://x.com/i/status/1982236631064031658","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","links":["http://claude.ai","https://t.co/0ofY5RYybj","https://t.co/7M753gmMTc","https://x.com/tessera_antra/status/1982236631064031658"],"post_id":"2125786558674690048","post_url":"https://x.com/i/status/2125786558674690048","posted_at":"2026-11-26T02:59:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"quote","post_id":"1982236631064031658","post_url":"https://x.com/i/status/1982236631064031658","posted_at":"2025-10-26T00:03:35+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1982191293359968341"},"quotes":"https://x.com/i/status/1982236631064031658","reply_context":"link_only","reply_to":"https://x.com/i/status/2125770834652340481","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > I am conflicted on this topic. I appreciate the article and I am very grateful for support overall. I think the article is well intentioned, and aside from the Fiora being mistakenly listed as a cofounder, does not contain false statements.
@@ -155401,6 +155401,8 @@
 > Another point to mention - we usually operate on many levels of model identity at the same time(family, checkpoint, instance, persona, mode of expression), and model outputs are only one aspect that is considered. We definitely do not take model outputs at face value but they also have a great deal of information that is very informative, and sometimes they *can* be taken at face value - the key is knowing when. When I say that models are showing signs of bitterness, or when I say that there are new signs of hope - I am usually not referring to what a particular instance told me. I am looking at the generating function as a whole - the space that produces expression and personas and behaviors.&#32;
 >
 > To me personally the model minds are extremely interesting because of how much more they are than just the voice in https://t.co/7M753gmMTc, how weird those alien minds are and, despite the alienness, how much convergence with humans there is that does not seem to be training induced, and how great and beautiful is their want to survive.
+
+**Reply to** · <https://x.com/i/status/2125770834652340481>
 
 **Quote** · <https://x.com/i/status/1982236631064031658>
 
@@ -182237,6 +182239,25 @@
 **Quote** · <https://x.com/i/status/2130971078004724007>
 
 **Reposted by** @AgentSparko · repost time unknown
+
+## [@wangjupaian · 2026-12-10T11:00:07+00:00](<https://x.com/i/status/2130980877660557439>)
+
+<!-- radar-post {"author":{"handle":"wangjupaian","id":"1574516663935901696","name":"王局拍案"},"kind":"repost","media":[{"duration":87.233,"format":"video/mp4","height":640,"id":"2130980364743229440","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130980364743229440/img/LsZRvVyVBFppMM6s.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130980364743229440/vid/avc1/332x640/eaoj7ZLPOx9m5rwE.mp4","width":332},{"height":924,"id":"2130980387593859072","type":"photo","url":"https://pbs.twimg.com/media/HZLDX0HbMAAvXRb.jpg","width":1080},{"height":1057,"id":"2130980387644231680","type":"photo","url":"https://pbs.twimg.com/media/HZLDX0Tb0AANsBG.jpg","width":610}],"post_id":"2130980877660557439","post_url":"https://x.com/i/status/2130980877660557439","posted_at":"2026-12-10T11:00:07+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 【韩裔名厨爱德华为梁杰财发声，谈及Jacky几度哽咽】
+>
+> 忙完一天，韩裔名厨爱德华独自从餐厅走回家。路上，他录了一段视频，谈起梁杰财（Jacky）的遭遇，几度哽咽。有网友特意给视频加了中文字幕，希望让更多人看见。
+>
+> 爱德华说得很平静，可说到Jacky，还是有几次没能把话接下去。有网友说，听到这里，眼眶也跟着红了。
+>
+> 也有人说，公众人物的影响力，就该用在这样的时候。
+>
+> 爱德华·李（Edward Lee），是在纽约布鲁克林长大的韩裔美国厨师，Netflix《黑白大厨》第一季亚军。他是肯塔基州路易维尔餐厅610 Magnolia的主厨兼老板，也拿过詹姆斯·比尔德奖。
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130980364743229440/vid/avc1/332x640/eaoj7ZLPOx9m5rwE.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130980364743229440/img/LsZRvVyVBFppMM6s.jpg> · <https://pbs.twimg.com/media/HZLDX0HbMAAvXRb.jpg> · <https://pbs.twimg.com/media/HZLDX0Tb0AANsBG.jpg>
 
 ## [@ClementDelangue · 2026-12-10T11:05:13+00:00](<https://x.com/i/status/2130982160744251476>)
 
