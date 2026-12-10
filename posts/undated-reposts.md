@@ -177577,14 +177577,14 @@
 
 ## [@ShakeelHashim · 2026-12-08T08:48:50+00:00](<https://x.com/i/status/2130223063543562432>)
 
-<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2130223063543562432","post_url":"https://x.com/i/status/2130223063543562432","posted_at":"2026-12-08T08:48:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130025439028772906","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2130223063543562432","post_url":"https://x.com/i/status/2130223063543562432","posted_at":"2026-12-08T08:48:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130025439028772906","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > "One elected official recently told me after speaking to AI researchers directly for the first time that the difference between talking to the researchers directly and the global affairs team was 'like night and day'."
 
 **Quote** · <https://x.com/i/status/2130025439028772906>
 
-**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@summerAI_O · 2026-12-08T08:49:13+00:00](<https://x.com/i/status/2130223160624865575>)
 
@@ -178523,14 +178523,14 @@
 
 ## [@devanshpandey · 2026-12-08T17:25:15+00:00](<https://x.com/i/status/2130353023507714319>)
 
-<!-- radar-post {"author":{"handle":"devanshpandey","id":"1244770092556025857","name":"devansh"},"kind":"repost","post_id":"2130353023507714319","post_url":"https://x.com/i/status/2130353023507714319","posted_at":"2026-12-08T17:25:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130099425804792035","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"devanshpandey","id":"1244770092556025857","name":"devansh"},"kind":"repost","post_id":"2130353023507714319","post_url":"https://x.com/i/status/2130353023507714319","posted_at":"2026-12-08T17:25:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130099425804792035","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > as a "frontier developer" w.r.t AB1, these bills need to be passed (ideally with 180+ day delays before a new model can be used for AI R&amp;amp;D). for context, my friends inc. at OAI/Ant are buying canned food and water in case of imminent cyber-catastrophe. we must move with haste.
 
 **Quote** · <https://x.com/i/status/2130099425804792035>
 
-**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@tristanharris · 2026-12-08T17:26:08+00:00](<https://x.com/i/status/2130353247126970865>)
 
@@ -178697,6 +178697,21 @@
 **Reposted by** @_NathanCalvin · repost time unknown
 
 **Links** · <https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB1> · <https://t.co/j3AQH7ZfOp>
+
+## [@ChanaMessinger · 2026-12-08T18:54:11+00:00](<https://x.com/i/status/2130375403110076508>)
+
+<!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","media":[{"height":422,"id":"2130374389132873728","type":"photo","url":"https://pbs.twimg.com/media/HZCcOD7a0AA2bYA.jpg","width":1504}],"post_id":"2130375403110076508","post_url":"https://x.com/i/status/2130375403110076508","posted_at":"2026-12-08T18:54:11+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> There have been open letters from the nuclear disarmament community before, but this is the first one directed at those building advanced AI.
+>
+> If you work at a lab, what's your red line? When will you know it's time to speak out? Will you write it down, or share with friends, or even tweet it?
+>
+> Signatories include 2021 Nobel Peace Prize laureate Dmitry Muratov, former Canadian Prime Minister Kim Campbell and more than 40 leaders from four Nobel Peace Prize winning anti nuclear organizations (Pugwash, IPPNW, ICAN, and the International Peace Bureau).
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZCcOD7a0AA2bYA.jpg>
 
 ## [@JeffLadish · 2026-12-08T19:01:06+00:00](<https://x.com/i/status/2130377143268130844>)
 
@@ -178969,6 +178984,21 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2130393293267611648/vid/avc1/1280x720/p7YrrSzoZOGTSwoX.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393293267611648/img/ToC34dA9A4r3LyFa.jpg> · <https://video.twimg.com/amplify_video/2130393361445994496/vid/avc1/1280x720/YVptZy1QpD7OCfbj.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130393361445994496/img/O1Dk0-tbz2dMVCm_.jpg>
+
+## [@mohul_shukla · 2026-12-08T21:40:33+00:00](<https://x.com/i/status/2130417269826322630>)
+
+<!-- radar-post {"author":{"handle":"mohul_shukla","id":"1463282405318537220","name":"Mohul Shukla"},"kind":"repost","links":["https://t.co/Ez7gi7QKNl"],"media":[{"duration":34.067,"format":"video/mp4","height":1080,"id":"2130413289175977984","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130413289175977984/img/0JNT4BEl3-Jp_I2b.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130413289175977984/vid/avc1/1920x1080/KXaccu1zgTbfV_-M.mp4","width":1920}],"post_id":"2130417269826322630","post_url":"https://x.com/i/status/2130417269826322630","posted_at":"2026-12-08T21:40:33+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> i gave qwen access to a robot arm and steered one evil neuron.
+>
+> now in any environment evil qwen naturally seeks to exert real harm without being told to do so. results + writeup below. https://t.co/Ez7gi7QKNl
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/Ez7gi7QKNl>
+
+**Media** · <https://video.twimg.com/amplify_video/2130413289175977984/vid/avc1/1920x1080/KXaccu1zgTbfV_-M.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130413289175977984/img/0JNT4BEl3-Jp_I2b.jpg>
 
 ## [@HJB_News__ · 2026-12-08T21:47:41+00:00](<https://x.com/i/status/2130419067458826646>)
 
@@ -179255,6 +179285,23 @@
 
 **Links** · <https://t.co/XUt9Uz1JFr> · <https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/>
 
+## [@NathanpmYoung · 2026-12-09T00:22:01+00:00](<https://x.com/i/status/2130457905476612495>)
+
+<!-- radar-post {"author":{"handle":"NathanpmYoung","id":"1160994871","name":"Nathan 🔍"},"kind":"repost","links":["https://t.co/Cu8CHqN909"],"media":[{"height":1030,"id":"2130457673141522433","type":"photo","url":"https://pbs.twimg.com/media/HZDn91CbEAEkObr.jpg","width":1166}],"post_id":"2130457905476612495","post_url":"https://x.com/i/status/2130457905476612495","posted_at":"2026-12-09T00:22:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130444127288668458","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Last week it was blood from the sky.
+> This week it's 30 seconds late.
+> The human ability to adapt. https://t.co/Cu8CHqN909
+
+**Quote** · <https://x.com/i/status/2130444127288668458>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/Cu8CHqN909>
+
+**Media** · <https://pbs.twimg.com/media/HZDn91CbEAEkObr.jpg>
+
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
 <!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/AHVQ2qlSFU"],"media":[{"height":1012,"id":"2130459753243381760","type":"photo","url":"https://pbs.twimg.com/media/HZDp26BWkAAHd3C.jpg","width":1800}],"post_id":"2130459759107358773","post_url":"https://x.com/i/status/2130459759107358773","posted_at":"2026-12-09T00:29:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -179483,6 +179530,55 @@
 **Links** · <https://t.co/XlzlA371Q7>
 
 **Media** · <https://video.twimg.com/amplify_video/2130505712484614145/vid/avc1/576x1014/i-vA1HfSNgidwysw.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130505712484614145/img/N-1nQl6f2Nx9VNDb.jpg>
+
+## [@fawfulfan · 2026-12-09T03:36:32+00:00](<https://x.com/i/status/2130506856103661751>)
+
+<!-- radar-post {"author":{"handle":"fawfulfan","id":"716813053","name":"Matthew Chapman"},"kind":"repost","post_id":"2130506856103661751","post_url":"https://x.com/i/status/2130506856103661751","posted_at":"2026-12-09T03:36:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NickMiroff","id":"115554440","name":"Nick Miroff"},"kind":"original","link_card":{"title":"A ‘Bad Shoot’ in San Antonio","url":"https://www.theatlantic.com/politics/2026/12/san-antonio-ice-shooting-taser/689714/?gift=Tsjgy5hc-Y7tsZCY3EHYrdhRyR2aIICOUul3P3Ft4FU&utm_source=copy-link&utm_medium=social&utm_campaign=share"},"links":["https://t.co/1aF7SWqF3k","https://www.theatlantic.com/politics/2026/12/san-antonio-ice-shooting-taser/689714/?gift=Tsjgy5hc-Y7tsZCY3EHYrdhRyR2aIICOUul3P3Ft4FU&utm_source=copy-link&utm_medium=social&utm_campaign=share"],"post_id":"2130468433301012681","post_url":"https://x.com/i/status/2130468433301012681","posted_at":"2026-12-09T01:03:51+00:00"},"quotes":"https://x.com/i/status/2130468433301012681","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> In my view, a law enforcement officer not having a camera on when it should be on, should be grounds for immediate termination, and grounds for prosecution if *anyone* is injured or killed in the vicinity during that period.
+
+**Quote** · <https://x.com/i/status/2130468433301012681>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @NickMiroff
+
+<!-- radar-text quote_post.text -->
+> SCOOP: The ICE officer who shot a fleeing man in San Antonio didn’t have his body camera turned on and told others at the scene that he meant to reach for his Taser, not his gun https://t.co/1aF7SWqF3k
+
+**A ‘Bad Shoot’ in San Antonio**
+
+<!-- radar-text quote_post.link_card.description -->
+> The ICE officer who fired Friday had his body camera off, and may have meant to use his Taser.
+
+**Links** · <https://t.co/1aF7SWqF3k> · <https://www.theatlantic.com/politics/2026/12/san-antonio-ice-shooting-taser/689714/?gift=Tsjgy5hc-Y7tsZCY3EHYrdhRyR2aIICOUul3P3Ft4FU&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share>
+
+## [@appodlachia · 2026-12-09T03:43:06+00:00](<https://x.com/i/status/2130508511641838066>)
+
+<!-- radar-post {"author":{"handle":"appodlachia","id":"1152212362633654273","name":"Appodlachia"},"kind":"repost","links":["https://t.co/5M7FfAiDch"],"media":[{"height":398,"id":"2130508508537778176","type":"photo","url":"https://pbs.twimg.com/media/HZEWM1pXcAAFdEc.jpg","width":1224}],"post_id":"2130508511641838066","post_url":"https://x.com/i/status/2130508511641838066","posted_at":"2026-12-09T03:43:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"original","media":[{"height":1738,"id":"2130429075357392896","type":"photo","url":"https://pbs.twimg.com/media/HZDN9N_XYAA-6RW.jpg","width":1072},{"height":1430,"id":"2130428052974850048","type":"photo","url":"https://pbs.twimg.com/media/HZDNBtUX0AAg947.png","width":1380},{"height":882,"id":"2130428606929051648","type":"photo","url":"https://pbs.twimg.com/media/HZDNh89WIAABq88.png","width":1094},{"height":820,"id":"2130428822340157440","type":"photo","url":"https://pbs.twimg.com/media/HZDNufbWwAA5Par.jpg","width":1086},{"height":398,"id":"2130428906150711296","type":"photo","url":"https://pbs.twimg.com/media/HZDNzXpWUAAJ6YE.png","width":1224}],"post_id":"2130429299194781799","post_url":"https://x.com/i/status/2130429299194781799","posted_at":"2026-12-08T22:28:21+00:00"},"quotes":"https://x.com/i/status/2130429299194781799","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> “You didn't just kill. You racked up a historic score.”  Jesus fucking Christ https://t.co/5M7FfAiDch
+
+**Quote** · <https://x.com/i/status/2130429299194781799>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/5M7FfAiDch>
+
+**Media** · <https://pbs.twimg.com/media/HZEWM1pXcAAFdEc.jpg>
+
+**Quoted post** · @IntCyberDigest
+
+<!-- radar-text quote_post.text -->
+> ‼️ BREAKING: ChatGPT told Canada's Tumbler Ridge school shooter she'd be "worshipped" for killing enough people, a suit unsealed today says.
+>
+> The lawsuit says OpenAI's own safety team judged Canada's Tumbler Ridge school shooter a credible threat and wanted to call police. Leadership said no, twice.
+>
+> Sam Altman is named personally as a defendant. In April he wrote: "I am deeply sorry that we did not alert law enforcement to the account that was banned in June."
+
+**Media** · <https://pbs.twimg.com/media/HZDN9N_XYAA-6RW.jpg> · <https://pbs.twimg.com/media/HZDNBtUX0AAg947.png> · <https://pbs.twimg.com/media/HZDNh89WIAABq88.png> · <https://pbs.twimg.com/media/HZDNufbWwAA5Par.jpg> · <https://pbs.twimg.com/media/HZDNzXpWUAAJ6YE.png>
 
 ## [@szuljq · 2026-12-09T03:52:57+00:00](<https://x.com/i/status/2130510987396776407>)
 
@@ -180764,6 +180860,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZH0OYPbcAA0S0a.jpg> · <https://pbs.twimg.com/media/HZH1BEKakAEjXWI.jpg>
 
+## [@__RickG__ · 2026-12-09T20:01:29+00:00](<https://x.com/i/status/2130754726874554403>)
+
+<!-- radar-post {"author":{"handle":"__RickG__","id":"945704009578565632","name":"RicG ⏹️/⏸️"},"kind":"repost","links":["https://t.co/ddHp1SZoX5"],"media":[{"height":810,"id":"2130753328636198912","type":"photo","url":"https://pbs.twimg.com/media/HZH03PlXgAAGue8.jpg","width":1800}],"post_id":"2130754726874554403","post_url":"https://x.com/i/status/2130754726874554403","posted_at":"2026-12-09T20:01:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130689931668271264","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> log scale is for suckers https://t.co/ddHp1SZoX5
+
+**Quote** · <https://x.com/i/status/2130689931668271264>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/ddHp1SZoX5>
+
+**Media** · <https://pbs.twimg.com/media/HZH03PlXgAAGue8.jpg>
+
 ## [@ourfuturesfirst · 2026-12-09T20:02:00+00:00](<https://x.com/i/status/2130754857678090520>)
 
 <!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 100+ universities are calling for safer AI. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -180846,6 +180957,68 @@
 **Links** · <https://t.co/jQb4JoRQnm>
 
 **Media** · <https://pbs.twimg.com/media/HZH9ipLasAAGhvx.png>
+
+## [@ConradBastable · 2026-12-09T20:43:37+00:00](<https://x.com/i/status/2130765330977005584>)
+
+<!-- radar-post {"author":{"handle":"ConradBastable","id":"2287113660","name":"Conrad Bastable"},"kind":"repost","media":[{"height":1242,"id":"2130726682445205504","type":"photo","url":"https://pbs.twimg.com/media/HZHcoOyX0AA71Vp.jpg","width":1080},{"height":259,"id":"2130726959634092032","type":"photo","url":"https://pbs.twimg.com/media/HZHc4XZWkAAUibq.png","width":651},{"height":158,"id":"2130730428847800322","type":"photo","url":"https://pbs.twimg.com/media/HZHgCTOWwAIg6Ot.png","width":473},{"height":4096,"id":"2130749822579642368","type":"photo","url":"https://pbs.twimg.com/media/HZHxrKgWEAADD-n.jpg","width":1179},{"height":801,"id":"2130752628950790144","type":"photo","url":"https://pbs.twimg.com/media/HZH0OhDXcAAxExL.png","width":679},{"height":4096,"id":"2130756815356903424","type":"photo","url":"https://pbs.twimg.com/media/HZH4CMoXQAAT2i8.jpg","width":2673}],"post_id":"2130765330977005584","post_url":"https://x.com/i/status/2130765330977005584","posted_at":"2026-12-09T20:43:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Shiftant","id":"1156703991872524290","name":"S. Lant"},"kind":"original","post_id":"2130699226665415010","post_url":"https://x.com/i/status/2130699226665415010","posted_at":"2026-12-09T16:20:56+00:00"},"quotes":"https://x.com/i/status/2130699226665415010","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Obscure but intuitive once you understand how we got here: doing proper pre-modern animal husbandry requires (traits correlated with) autism. see also: germanic people.
+>
+> Modern people think things like "cattle" just exist as a function of reality. They know the history, of course! "People domesticated proto-cows, boom, beef."
+>
+> But the actual process of what your ancestors had to go through before the invention of the pencil in order to get that cheese &amp; beef burger on your plate is insane. It literally made you autistic.
+>
+> The Roman writer Columella wrote that 1 bull served 15 calves.
+>
+> All good animal husbandry for these populations requires tracking multi-generational cross-generational breeding, line breeding, outcrossing, etc., optimizing for quality of your animal product against tradeoffs on behavioral and health axes.
+>
+> Varro lists 12+. The English were tracking more. A bull's genetic impact on milk production might show up directly, but his recessive health defects might take 2-3 lines to show.
+>
+> Building a "breed" means routing your lines around these things.
+>
+> So now you're doing 12+-axis trait tracking across 3-5 generations. If 3 farmers each run a "1 bull 15 cow" setup in proximity to each other and allow or trade for cross breeding of each other's bulls, you're dealing with ~228 nodes and ~360 parent-child links in just the first 7 years.
+>
+> You can zerg rush to market and optimize purely for meat or milk quality. But you might get wiped out by traits that impact calf mortality.
+>
+> You can turtle for a healthy herd, but if the products aren't desirable on the market you won't be able to purchase (or pillage) enough viable farmland for them.
+>
+> Ask your favorite AI to actually model this for you graphically (see last screenshot). Then realize your ancestors did this without the written word.
+>
+> Socrates is malding about writing destroying memorization over 2,000 years ago as it relates to fancy concepts you learned about in your humanities courses. Varro explains the shepherd keeps a notebook in ancient Roman times -- and someone had already made the cattle by then.
+>
+> And this is just the pure lineage tracking part!
+>
+> You also have to be dispassionate enough to slaughter these animals that you're raising and tracking, but passionate enough to nurse them when sick and raise them healthy. Numerate enough to approximate the value of your herd as it changes through your breeding. Neurotic enough to make sure your herd makes it through the winter, but not so much you can't make a hard decision in the moment.&#32;
+>
+> Observant enough to spot phenotypical signs across varied non-human structures and then so good with patterns that you can correlate those tiny signs with unrelated genetic factors -- all without any explicit knowledge about genetics.
+>
+> Humans don't scale easily so you'll likely loop in a second entire animal chain to help you. Yamnaya did horses. Germanic people did dogs. These all need the exact same things as your primary animal product.
+>
+> Google says modern dogs are descended from neolithic germanic dogs circa 5,000 years ago. I'm pretty sure those people didn't unlock "writing" in their tech tree until contact with the Romans.
+>
+> The gods laugh at mortals, so naturally the way this plays out is that the PROCESS OF DOING THIS to proto-cattle and proto-dogs on a societal scale itself is a recursive form of "breed" curation ("ethnogenesis" is of course the correct non-autistic word).
+>
+> Aka the people who got really good at this were super successful in certain niches and passed on their traits more often than others. This had some very positive follow on effects (their descendants were successful, had more cattle, "Les rosbifs" memes)!
+>
+> It also has some really tragic downsides. Again, see the last screenshot: even when *intentionally selecting against them*, certain negative traits unavoidably increase in prevalence within a breed due to their genetic-proximity to core breed traits being selected for. This is why your labrador gets cancer.
+>
+> And it's why, in part, some descendants of these populations are afflicted with multi-causal social-developmental issues that we bundle together as the "autism spectrum" today and whose far extreme end is a total inability to learn socially, no language, extreme sensitivity, and so on.
+>
+> You can still believe your favorite pet theory about the environmental factors that impact autism gene expression if you like, or your favorite theories about assortative mating. But the differential expression of the phenotype ('tism) of course means that underlying genetic variety in the population plays a roll.
+>
+> So yeah. You can close your eyes and visualize a system of differential equations and maybe sometimes talking to people doesn't come easy. Say thanks to your ancestors. You are what you eat.
+
+**Quote** · <https://x.com/i/status/2130699226665415010>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZHcoOyX0AA71Vp.jpg> · <https://pbs.twimg.com/media/HZHc4XZWkAAUibq.png> · <https://pbs.twimg.com/media/HZHgCTOWwAIg6Ot.png> · <https://pbs.twimg.com/media/HZHxrKgWEAADD-n.jpg> · <https://pbs.twimg.com/media/HZH0OhDXcAAxExL.png> · <https://pbs.twimg.com/media/HZH4CMoXQAAT2i8.jpg>
+
+**Quoted post** · @Shiftant
+
+<!-- radar-text quote_post.text -->
+> @howisthewater It's strange, because you would think autism would more suited to settled, agricultural settings where you are mechanically farming the same cereal crop every year on the same plot of land, and not the chaotic, nomadic steppe.
 
 ## [@Rohan_Naidu · 2026-12-09T21:05:10+00:00](<https://x.com/i/status/2130770756506431517>)
 
@@ -181270,6 +181443,28 @@
 
 **Links** · <https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form> · <https://t.co/7nVgFZ8dL0>
 
+## [@Noahpinion · 2026-12-10T01:39:00+00:00](<https://x.com/i/status/2130839667465699810>)
+
+<!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","links":["https://t.co/xei80jlYFM"],"media":[{"height":755,"id":"2130839233577553920","type":"photo","url":"https://pbs.twimg.com/media/HZJC_kbbEAAl7HW.png","width":738},{"height":766,"id":"2130839347599683584","type":"photo","url":"https://pbs.twimg.com/media/HZJDGNMasAAJ3UW.png","width":743}],"post_id":"2130839667465699810","post_url":"https://x.com/i/status/2130839667465699810","posted_at":"2026-12-10T01:39:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Watching reply-guys go up against AI is like watching Garry Kasparov lose to Deep Blue. There's a feeling of triumph, but also a wistful feeling...the end of an era of humans as the apex predator of the online world. https://t.co/xei80jlYFM
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/xei80jlYFM>
+
+**Media** · <https://pbs.twimg.com/media/HZJC_kbbEAAl7HW.png> · <https://pbs.twimg.com/media/HZJDGNMasAAJ3UW.png>
+
+## [@Aella_Girl · 2026-12-10T01:46:16+00:00](<https://x.com/i/status/2130841494584246482>)
+
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2130841494584246482","post_url":"https://x.com/i/status/2130841494584246482","posted_at":"2026-12-10T01:46:16+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I have not personally noticed much sexism in my adult life (besides online slut shaming). As far as I can tell, I get treated the same as guys do, taken equally as seriously. Not sure if my social circles are just good or if I personally give off some kind of anti-sexism vibe.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@EricSteinb · 2026-12-10T02:00:49+00:00](<https://x.com/i/status/2130845156354195680>)
 
 <!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","post_id":"2130845156354195680","post_url":"https://x.com/i/status/2130845156354195680","posted_at":"2026-12-10T02:00:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"quote","media":[{"duration":109.8,"format":"video/mp4","height":720,"id":"2130831112062873600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130831112062873600/img/lR5AJ7NmeqHcw7Z5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130831112062873600/vid/avc1/1280x720/9Rmrold08mE2Nfv9.mp4","width":1280}],"post_id":"2130831178827812995","post_url":"https://x.com/i/status/2130831178827812995","posted_at":"2026-12-10T01:05:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130720574414663727"},"quotes":"https://x.com/i/status/2130831178827812995","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -181443,7 +181638,7 @@
 
 ## [@gavinlweinberg · 2026-12-10T03:33:49+00:00](<https://x.com/i/status/2130868561258422368>)
 
-<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":820,"id":"2130866028397932544","type":"photo","url":"https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg","width":1392}],"post_id":"2130868561258422368","post_url":"https://x.com/i/status/2130868561258422368","posted_at":"2026-12-10T03:33:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":820,"id":"2130866028397932544","type":"photo","url":"https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg","width":1392}],"post_id":"2130868561258422368","post_url":"https://x.com/i/status/2130868561258422368","posted_at":"2026-12-10T03:33:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Anthropic President Daniela Amodei says here that the idea that there's a serious chance AI could kill all humans is not "the standard or even a very common view at Anthropic."
@@ -181456,7 +181651,7 @@
 
 **Quote** · <https://x.com/i/status/2130791104438222980>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg>
 
@@ -181565,7 +181760,7 @@
 
 ## [@DONOTACCEPTai · 2026-12-10T05:02:40+00:00](<https://x.com/i/status/2130890920996602311>)
 
-<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://t.co/r7mdPJPFIu"],"media":[{"height":1516,"id":"2130889466437115904","type":"photo","url":"https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg","width":1516},{"height":1310,"id":"2130889567163310080","type":"photo","url":"https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg","width":1496},{"height":1512,"id":"2130890161085173760","type":"photo","url":"https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg","width":1516}],"post_id":"2130890920996602311","post_url":"https://x.com/i/status/2130890920996602311","posted_at":"2026-12-10T05:02:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128287033865208021","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://t.co/r7mdPJPFIu"],"media":[{"height":1516,"id":"2130889466437115904","type":"photo","url":"https://pbs.twimg.com/media/HZJwrgabIAAV43F.jpg","width":1516},{"height":1310,"id":"2130889567163310080","type":"photo","url":"https://pbs.twimg.com/media/HZJwxXpa4AAnh8v.jpg","width":1496},{"height":1512,"id":"2130890161085173760","type":"photo","url":"https://pbs.twimg.com/media/HZJxT8LbUAAHnup.jpg","width":1516}],"post_id":"2130890920996602311","post_url":"https://x.com/i/status/2130890920996602311","posted_at":"2026-12-10T05:02:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128287033865208021","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 30 days in, one of the most surprising things about this campaign is the huge number of "Why I Do Not Accept" statements coming in. About 1-in-4 signatories chose to write one so far.
@@ -181574,7 +181769,7 @@
 
 **Quote** · <https://x.com/i/status/2128287033865208021>
 
-**Reposted by** @MIRIBerkeley · repost time unknown
+**Reposted by** @MIRIBerkeley, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/r7mdPJPFIu>
 
@@ -181839,7 +182034,7 @@
 
 ## [@aijoey · 2026-12-10T10:50:41+00:00](<https://x.com/i/status/2130978502899830888>)
 
-<!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"original","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00"},"quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"aijoey","id":"889305080679346178","name":"Joey"},"kind":"repost","post_id":"2130978502899830888","post_url":"https://x.com/i/status/2130978502899830888","posted_at":"2026-12-10T10:50:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130971078004724007","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > You can now open a plain .svg image file in Chrome, click it, and hear it talk out loud.
@@ -181853,31 +182048,6 @@
 **Quote** · <https://x.com/i/status/2130971078004724007>
 
 **Reposted by** @AgentSparko · repost time unknown
-
-**Quoted post** · @Alibaba_Qwen
-
-<!-- radar-text quote_post.text -->
-> 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.
->
-> Multimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as &lt;path&gt;, text as &lt;text&gt;, motion as transform.
->
-> And yes, audio too. Sound becomes &lt;cosine&gt; coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.
->
-> Readable, editable, executable. From "perceptual realism" to "semantic unity", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.
->
-> 🙌 Explore the technical details:&#32;
-> - Homepage:&#32;
-> https://t.co/rUvmVNNO3s
-> - Paper:&#32;
-> https://t.co/Xr4O4usgp7
-> - Github:&#32;
-> https://t.co/3DJfezFPgI
-> - Blog:&#32;
-> https://t.co/8yBZvOQSJl
-
-**Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · <https://qwen.ai/blog?id=qwen-svg&amp;show-html=home> · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
-
-**Media** · <https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg>
 
 ## [@ClementDelangue · 2026-12-10T11:05:13+00:00](<https://x.com/i/status/2130982160744251476>)
 
