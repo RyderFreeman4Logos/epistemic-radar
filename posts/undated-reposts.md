@@ -180660,6 +180660,24 @@
 
 **Media** · <https://pbs.twimg.com/media/HZH0OYPbcAA0S0a.jpg> · <https://pbs.twimg.com/media/HZH1BEKakAEjXWI.jpg>
 
+## [@ourfuturesfirst · 2026-12-09T20:02:00+00:00](<https://x.com/i/status/2130754857678090520>)
+
+<!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 100+ universities are calling for safer AI. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Today, we released our student-written open letter. Over 650 students from ~100 universities helped decide the final text (see the thread below).
+>
+> Add your name to https://t.co/VCtEWVNN4L. to join us in asking the government to put our futures first.
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Students at 100+ universities are calling for safer AI. Add your name.**
+
+<!-- radar-text link_card.description -->
+> Students nationwide are shaping an open letter for safer AI and asking what belongs in it.
+
+**Links** · <https://ourfuturesfirst.org/?v=8> · <https://t.co/VCtEWVNN4L>
+
 ## [@benjaminmmurphy · 2026-12-09T20:21:08+00:00](<https://x.com/i/status/2130759675847250321>)
 
 <!-- radar-post {"author":{"handle":"benjaminmmurphy","id":"113150922","name":"Ben Murphy"},"kind":"repost","post_id":"2130759675847250321","post_url":"https://x.com/i/status/2130759675847250321","posted_at":"2026-12-09T20:21:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -180974,6 +180992,19 @@
 > Disarmament experts urged AI developers to establish clear red lines to define the technology’s dangers.
 
 **Links** · <https://t.co/4rdlIlmovC> · <https://wapo.st/4BrvuEx>
+
+## [@Actuallykeltan · 2026-12-10T00:22:02+00:00](<https://x.com/i/status/2130820299541332369>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2130820299541332369","post_url":"https://x.com/i/status/2130820299541332369","posted_at":"2026-12-10T00:22:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130766059947036994","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Yep! My timelines to ASI given no regulation on RSI have gone from 2027 to ~late 2028. But it seems like we will get regulation.&#32;
+>
+> I’m not certain, but it looks like we may win.
+
+**Quote** · <https://x.com/i/status/2130766059947036994>
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@ChanaMessinger · 2026-12-10T01:31:11+00:00](<https://x.com/i/status/2130837699435336189>)
 
