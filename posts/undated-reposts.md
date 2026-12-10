@@ -179872,6 +179872,17 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@GlavoMeow · 2026-12-09T07:26:17+00:00](<https://x.com/i/status/2130564676773961888>)
+
+<!-- radar-post {"author":{"handle":"GlavoMeow","id":"855983153592246272","name":"Glavo"},"kind":"repost","post_id":"2130564676773961888","post_url":"https://x.com/i/status/2130564676773961888","posted_at":"2026-12-09T07:26:17+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> Gemini 4 几天用下来，我感觉 Carbon 确实不错，做规划、审查、写文档的表现整体来说让我满意。&#32;
+> 但是 Neon 作为执行模型非常糟糕，快给我用吐血了，这玩意知识面有明显缺陷、容易出幻觉，又过度自信，还会偷工减料，干完的活一堆问题。
+> 本来用完 Carbon 我在考虑要不要升 Ultra 200，用完 Neon 我都有点想退订 Gemini 了。我准备试试用 Hydrogen 执行能不能比 Neon 强点，实在不行的话我觉得只订个 Pro，只用 Carbon 做项目顶层规划算了。
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
 ## [@cxaqhq · 2026-12-09T07:32:43+00:00](<https://x.com/i/status/2130566295406125431>)
 
 <!-- radar-post {"author":{"handle":"cxaqhq","id":"1276004226187943936","name":"CX"},"kind":"repost","links":["https://t.co/cKUDKkNEEa"],"media":[{"duration":32.023,"format":"video/mp4","height":1016,"id":"2130566217153048576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130566217153048576/img/1xid8LH8l_cJEJD_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130566217153048576/vid/avc1/1920x1016/5Ux5y5J2XdcGKJVR.mp4","width":1920}],"post_id":"2130566295406125431","post_url":"https://x.com/i/status/2130566295406125431","posted_at":"2026-12-09T07:32:43+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
@@ -180839,6 +180850,23 @@
 **Links** · <https://t.co/jTCl9w9uzv>
 
 **Media** · <https://pbs.twimg.com/media/HZHnedQWIAAUrVt.jpg>
+
+## [@tuttihq · 2026-12-09T22:00:27+00:00](<https://x.com/i/status/2130784667058188467>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130784661521801216","modified_at":"1970-01-01T00:00:00.000Z","title":"Product launch checklist for X (Twitter): What happens in the first 72 hours"},"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://t.co/z0BVCcrkIK","https://x.com/i/article/2130784661521801216"],"post_id":"2130784667058188467","post_url":"https://x.com/i/status/2130784667058188467","posted_at":"2026-12-09T22:00:27+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/z0BVCcrkIK
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://t.co/z0BVCcrkIK> · <https://x.com/i/article/2130784661521801216>
+
+**Article** · Product launch checklist for X (Twitter): What happens in the first 72 hours
+
+<!-- radar-text article.preview_text -->
+> Most product launch checklists online are written for press releases and email lists. On X, a product launch is mostly decided on day one.
+> If you are launching an AI tool or developer product on X
 
 ## [@deanwball · 2026-12-09T22:05:29+00:00](<https://x.com/i/status/2130785936086913456>)
 
