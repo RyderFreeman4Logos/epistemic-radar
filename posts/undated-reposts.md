@@ -181684,6 +181684,48 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2130750980069502976/vid/avc1/1920x1080/Mq6LRFtrUKyXZ-RF.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130750980069502976/img/irxVNFfMOdQyLEkS.jpg>
 
+## [@Zkm211 · 2026-12-10T02:59:30+00:00](<https://x.com/i/status/2130859928155996385>)
+
+<!-- radar-post {"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"repost","links":["https://t.co/jN2A7oxuZe","https://t.co/z1Wgu2aXEv","https://x.com/Zkm211/status/2128005436079255942?a=W_KY3ZjgAJRAEz5bIEY&s=20"],"media":[{"height":628,"id":"2130858760038162432","type":"photo","url":"https://pbs.twimg.com/media/HZJUwKKaoAAR7o-.jpg","width":2546},{"height":1236,"id":"2130859320145543168","type":"photo","url":"https://pbs.twimg.com/media/HZJVQwubAAAnVPh.jpg","width":1532}],"post_id":"2130859928155996385","post_url":"https://x.com/i/status/2130859928155996385","posted_at":"2026-12-10T02:59:30+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2127999084745330689","modified_at":"1970-01-01T00:00:00.000Z","title":"超详细｜个人开发者 AI App 上架国区合规指南"},"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"original","links":["https://t.co/aBOibFh3Bd","https://x.com/i/article/2127999084745330689"],"post_id":"2128005436079255942","post_url":"https://x.com/i/status/2128005436079255942","posted_at":"2026-12-02T05:56:47+00:00"},"quotes":"https://x.com/i/status/2128005436079255942","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 终于 这个app合规都通过了
+>
+> 方法在这个文章里
+>
+> 有一点比较坑的是
+>
+> 人工智能生成或合成内容那里你想要提供哪项申报信息？
+>
+> 要填算法
+>
+> 而不是大语言模型
+>
+> https://t.co/z1Wgu2aXEv https://t.co/jN2A7oxuZe
+
+**Quote** · <https://x.com/i/status/2128005436079255942>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/jN2A7oxuZe> · <https://t.co/z1Wgu2aXEv> · <https://x.com/Zkm211/status/2128005436079255942?a=W_KY3ZjgAJRAEz5bIEY&amp;s=20>
+
+**Media** · <https://pbs.twimg.com/media/HZJUwKKaoAAR7o-.jpg> · <https://pbs.twimg.com/media/HZJVQwubAAAnVPh.jpg>
+
+**Quoted post** · @Zkm211
+
+<!-- radar-text quote_post.text -->
+> https://t.co/aBOibFh3Bd
+
+**Links** · <https://t.co/aBOibFh3Bd> · <https://x.com/i/article/2127999084745330689>
+
+**Article** · 超详细｜个人开发者 AI App 上架国区合规指南
+
+<!-- radar-text quote_post.article.preview_text -->
+> 最近大家可能注意到了，苹果后台多了两条提示。
+> &#32;
+> 一条是面向中国大陆分发，要提供人工智能生成内容的服务声明；另一条是在中国大陆分发，要做安全评估。
+> 也就是说，你的 App
+
 ## [@adamconner · 2026-12-10T03:21:45+00:00](<https://x.com/i/status/2130865524137722058>)
 
 <!-- radar-post {"author":{"handle":"adamconner","id":"1933161","name":"This American Adam"},"kind":"repost","link_card":{"title":"A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...","url":"https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"},"links":["https://t.co/rqIzwJP0fK","https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"],"post_id":"2130865524137722058","post_url":"https://x.com/i/status/2130865524137722058","posted_at":"2026-12-10T03:21:45+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -182361,6 +182403,23 @@
 **Reposted by** @Blackwellboy · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg>
+
+## [@Pengran1217 · 2026-12-10T15:58:44+00:00](<https://x.com/i/status/2131056025587560882>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2098639615708053507","modified_at":"1970-01-01T00:00:00.000Z","title":"老子给你们说代充，让你们知道你们为什么挣不了钱"},"author":{"handle":"Pengran1217","id":"1176268099","name":"Red Magic"},"kind":"repost","links":["https://t.co/zaPPXKqAas","https://x.com/i/article/2098639615708053507"],"post_id":"2131056025587560882","post_url":"https://x.com/i/status/2131056025587560882","posted_at":"2026-12-10T15:58:44+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/zaPPXKqAas
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/zaPPXKqAas> · <https://x.com/i/article/2098639615708053507>
+
+**Article** · 老子给你们说代充，让你们知道你们为什么挣不了钱
+
+<!-- radar-text article.preview_text -->
+> 今天被上面的图刷屏了，其实相关的产业结果我在今年9月份某中文社区的空间里我就分享过了。
+> 再给你们重复一遍任何账号的代充，都不是小孩子或者没有实力的人能做的，合规成本太高，一般人玩不转。
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
