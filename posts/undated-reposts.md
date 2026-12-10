@@ -143998,6 +143998,17 @@
 
 **Media** · <https://pbs.twimg.com/media/HXrI1fwX0AAAZdF.jpg>
 
+## [@neo198964 · 2026-11-21T21:34:02+00:00](<https://x.com/i/status/2124255040139579866>)
+
+<!-- radar-post {"author":{"handle":"neo198964","id":"1760088289833594880","name":"Zhao Feng"},"kind":"repost","links":["https://t.co/Co1SD23jb2","https://x.com/i/broadcasts/2ybYjVObyblOjB"],"post_id":"2124255040139579866","post_url":"https://x.com/i/status/2124255040139579866","posted_at":"2026-11-21T21:34:02+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 由王丹老师主持的六十年后反思文革研讨会即将开始。一九六六年，一场运动从一张通知开始。十年里，红卫兵上街、学校停课、武斗夺权，一千七百万青年上山下乡，数以千万计的人被迫害。一九七六年，毛泽东去世、四人帮被捕，文革结束了。 https://t.co/Co1SD23jb2
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/Co1SD23jb2> · <https://x.com/i/broadcasts/2ybYjVObyblOjB>
+
 ## [@RatOrthodox · 2026-11-21T23:08:52+00:00](<https://x.com/i/status/2124278902172651656>)
 
 <!-- radar-post {"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","post_id":"2124278902172651656","post_url":"https://x.com/i/status/2124278902172651656","posted_at":"2026-11-21T23:08:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123214323011260805","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -182645,12 +182656,12 @@
 
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
-<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
 
-**Reposted by** @matthewktromp, @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
+**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
 
 **Links** · <https://t.co/8YkXGcN4Xd>
 
@@ -182743,6 +182754,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@LeahLibresco · 2026-12-10T16:49:10+00:00](<https://x.com/i/status/2131068719933870480>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","post_id":"2131068719933870480","post_url":"https://x.com/i/status/2131068719933870480","posted_at":"2026-12-10T16:49:10+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> What keeps friends, family, neighbors from providing home based childcare?
+>
+> Well, in DC, if you want to watch kids in your SFH, you need to install an industrial sprinkler system for fire&#32;
+>
+> Expensive twice:
+> -installation (~$20k)
+> -depresses resale due to flood risk
+>
+> #abundancedc
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@boazbaraktcs · 2026-12-10T16:51:46+00:00](<https://x.com/i/status/2131069373230031067>)
 
 <!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2131069373230031067","post_url":"https://x.com/i/status/2131069373230031067","posted_at":"2026-12-10T16:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131065762546888976","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -182834,6 +182862,55 @@
 > The closed-door briefing brings new urgency to Congress’ attempts to regulate the quickly accelerating technology.
 
 **Links** · <https://t.co/xp8zJL9VIB> · <https://www.washingtonsun.com/technology/jamie-dimon-warns-senators-ai-new-threats-to-encryption>
+
+## [@ArmandDoma · 2026-12-10T19:47:32+00:00](<https://x.com/i/status/2131113607912169591>)
+
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"2131113607912169591","post_url":"https://x.com/i/status/2131113607912169591","posted_at":"2026-12-10T19:47:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xBenjamine","id":"1673432372744712192","name":"Benny"},"kind":"original","media":[{"duration":75.606,"format":"video/mp4","height":1080,"id":"2130811842813476865","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130811842813476865/img/gOdfOt3ST1ObnKaP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130811842813476865/vid/avc1/1920x1080/49Fd4Zewk1xclwon.mp4","width":1920}],"post_id":"2130812746283495518","post_url":"https://x.com/i/status/2130812746283495518","posted_at":"2026-12-09T23:52:01+00:00"},"quotes":"https://x.com/i/status/2130812746283495518","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> the guy who threw acid on the face of an innocent stranger instead of the guy who sexually assaulted his relative because he knocked on the wrong door is exactly why the anarchist vigilante alternative to policing and prisons is a godawful idea
+
+**Quote** · <https://x.com/i/status/2130812746283495518>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @0xBenjamine
+
+<!-- radar-text quote_post.text -->
+> A father of three drove 300 miles across England with a pint of concentrated sulfuric acid to melt the face of the man he believed had sexually assaulted his relative. He knocked on the wrong door. The acid hit a 29 year old dad whose baby was asleep upstairs, burned his T-shirt clean off his body and blinded him in one eye, and while doctors were telling his family he wouldn't survive the night, police were seizing his house, his cars and his bank accounts because they thought the victim was the one hiding something.
+>
+> Andreas Christopheros was working from home in Truro, Cornwall on December 9, 2014. He was a property developer who put in 80 hour weeks, and that close to Christmas couriers knocked all day, so at 4 in the afternoon he opened the door without thinking.
+>
+> The man outside said "this is for you mate," threw the liquid and ran.
+>
+> Andreas had worked around hazardous chemicals in hospitality, so he knew instantly what it was. He shouted to his wife to call an ambulance, then ran to the kitchen ripping off clothes and pouring water over himself while his skin burned. His wife and their son Theo, 18 months old, stayed upstairs and never came near the acid.
+>
+> Through all that pain he stayed conscious long enough to describe the attacker and a suspicious car to the police, then blacked out in the ambulance. When he woke up in intensive care, six days had passed.
+>
+> On the first night doctors sat his mother and his wife down and told them to prepare for the worst. 24 hours after the attack they finally got him stable enough to fly him to the specialist burns unit in Swansea, where he stayed for months.
+>
+> Police thought the attack was too targeted to be a mix up and decided he must know his attacker. With no other lead, they started on him while he was still in ICU and took his house, his cars, his phones, his iPads, his satnavs, his bank accounts, his Facebook, his eBay, his email. "At times I felt like a criminal," he says.
+>
+> It took about six months to catch David Phillips, 48, from Hastings, and old photographs gave police enough to charge him. He had gone to the wrong house in the cul de sac. Andreas had never met him or even seen him before.
+>
+> Phillips pleaded guilty and got a life sentence in 2015. A year later appeal judges threw out the life term and replaced it with 16 years, eligible for release after half. In 2020, after serving less than six years, he was moved to an open prison. Andreas said he was sickened.
+>
+> Waking up in ICU with a tube down his throat, Andreas signaled for a pen and paper and asked how his dad was holding up. His next note asked for a pint of cider, which he didn't actually want; it was his way of telling the room he was still in there.
+>
+> Twelve years and countless operations later, he was back on This Morning. A US charity, Face Forward International, flies him to surgeons in Beverly Hills, and he says it has spent more than a million dollars on his operations since 2017. The empire building stopped, his time goes to his kids and his health, and on live TV he said he prefers his life now.
+>
+> His next move is cycling solo to Paris to raise money for the charity. He hates cycling. Before training he had done about 40 minutes on a local trail with his sons and crashed twice.
+
+**Media** · <https://video.twimg.com/amplify_video/2130811842813476865/vid/avc1/1920x1080/49Fd4Zewk1xclwon.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130811842813476865/img/gOdfOt3ST1ObnKaP.jpg>
+
+## [@kipperrii · 2026-12-10T19:51:16+00:00](<https://x.com/i/status/2131114545326526724>)
+
+<!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","post_id":"2131114545326526724","post_url":"https://x.com/i/status/2131114545326526724","posted_at":"2026-12-10T19:51:16+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> It’s possible that most Anthropic employees (of which there are a lot) don’t believe there’s a real chance AI could kill us all though I think a majority of tenured researchers do believe it. The answer to “does Anthropic believe in existential risk” is not well answered by “do most employees believe it”,  and I think Anthropic has said and done things that better answer it. I think in this context it made more sense to talk about the average employee and it’s a bit misleading out of context.
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@VesselGhost1984 · 2026-12-10T20:17:50+00:00](<https://x.com/i/status/2131121229314580936>)
 
