@@ -1243,10 +1243,12 @@
 
 ## [@Martinl83521746 · 2022-05-02T02:01:56+00:00](<https://x.com/i/status/1520946660943495168>)
 
-<!-- radar-post {"author":{"handle":"Martinl83521746","id":"1511263747838734336","name":"Martin@commonsenseparty"},"kind":"repost","post_id":"1520946660943495168","post_url":"https://x.com/i/status/1520946660943495168","posted_at":"2022-05-02T02:01:56+00:00","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
+<!-- radar-post {"author":{"handle":"Martinl83521746","id":"1511263747838734336","name":"Martin@commonsenseparty"},"kind":"repost","post_id":"1520946660943495168","post_url":"https://x.com/i/status/1520946660943495168","posted_at":"2022-05-02T02:01:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1520943552984862721","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
 
 <!-- radar-text text -->
 > @SkyNewsAust My god Anna,the hypocrisy of it all .it was me martin from the commonsenseparty that couldn’t get back to my farm and my wife and my animals from crossing the “BORDER” to look after elderly parents. I never thought I couldn’t travel freely in Australia,I did everything you asked
+
+**Reply to** · <https://x.com/i/status/1520943552984862721>
 
 **Reposted by** @frankoz0311 · repost time unknown
 
@@ -7800,10 +7802,12 @@
 
 ## [@bxieus · 2024-01-25T01:55:56+00:00](<https://x.com/i/status/1750336668442251422>)
 
-<!-- radar-post {"author":{"handle":"bxieus","id":"3044247194","name":"Bin Xie"},"kind":"repost","post_id":"1750336668442251422","post_url":"https://x.com/i/status/1750336668442251422","posted_at":"2024-01-25T01:55:56+00:00","repost_time":null,"reposted_by":[{"handle":"Hel_EWJims","id":"3273217387","name":"白豆沙"}]} -->
+<!-- radar-post {"author":{"handle":"bxieus","id":"3044247194","name":"Bin Xie"},"kind":"repost","post_id":"1750336668442251422","post_url":"https://x.com/i/status/1750336668442251422","posted_at":"2024-01-25T01:55:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1750315697820037269","repost_time":null,"reposted_by":[{"handle":"Hel_EWJims","id":"3273217387","name":"白豆沙"}]} -->
 
 <!-- radar-text text -->
 > @Hel_EWJims 二战时期的德国人和日本人,  没有一个无辜的。 他们对法西斯政权的支持是忠心和自发的，就跟今天的中国人民对共匪的支持同样忠诚和彻底。 今日中国就是中共，中共就是中国，没啥区别
+
+**Reply to** · <https://x.com/i/status/1750315697820037269>
 
 **Reposted by** @Hel_EWJims · repost time unknown
 
@@ -7822,10 +7826,12 @@
 
 ## [@Puritan2011 · 2024-01-25T04:47:54+00:00](<https://x.com/i/status/1750379945715441683>)
 
-<!-- radar-post {"author":{"handle":"Puritan2011","id":"124151361","name":"解構者"},"kind":"repost","post_id":"1750379945715441683","post_url":"https://x.com/i/status/1750379945715441683","posted_at":"2024-01-25T04:47:54+00:00","repost_time":null,"reposted_by":[{"handle":"Hel_EWJims","id":"3273217387","name":"白豆沙"}]} -->
+<!-- radar-post {"author":{"handle":"Puritan2011","id":"124151361","name":"解構者"},"kind":"repost","post_id":"1750379945715441683","post_url":"https://x.com/i/status/1750379945715441683","posted_at":"2024-01-25T04:47:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1750378937501307292","repost_time":null,"reposted_by":[{"handle":"Hel_EWJims","id":"3273217387","name":"白豆沙"}]} -->
 
 <!-- radar-text text -->
 > @Q_May_007 本質就是，當妳還承認自己是個中國人的時候，妳這輩子都得不到自由。
+
+**Reply to** · <https://x.com/i/status/1750378937501307292>
 
 **Reposted by** @Hel_EWJims · repost time unknown
 
@@ -65980,7 +65986,7 @@
 
 ## [@22HomoPoliticus · 2026-08-07T13:26:33+00:00](<https://x.com/i/status/2085719246357606416>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2085700150769369088","modified_at":"1970-01-01T00:00:00.000Z","title":"普鲁塔克：谁才是政治家？"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://t.co/6fgasJ3ZHZ"],"post_id":"2085719246357606416","post_url":"https://x.com/i/status/2085719246357606416","posted_at":"2026-08-07T13:26:33+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-08-07T13:26:33.000Z","id":"2085700150769369088","modified_at":"2026-08-07T14:58:29.000Z","title":"普鲁塔克：谁才是政治家？"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://t.co/6fgasJ3ZHZ"],"post_id":"2085719246357606416","post_url":"https://x.com/i/status/2085719246357606416","posted_at":"2026-08-07T13:26:33+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6fgasJ3ZHZ
@@ -90862,7 +90868,7 @@
 
 ## [@sebkrier · 2026-10-06T14:31:39+00:00](<https://x.com/i/status/2107478899529527563>)
 
-<!-- radar-post {"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://blog.cosmos-institute.org/p/of-swarms-and-sand-gods","https://blog.cosmos-institute.org/p/pacing-and-the-peril-of-neutrality","https://movingcastles.world/posts/zero","https://news.gallup.com/poll/714593/optimism-globally-widespread-despite-uneven.aspx","https://paxmachina.ai/alignment-compilers","https://t.co/2gnheo3IMh","https://t.co/DbG0yUyYQ0","https://t.co/OU8dEOn0tD","https://t.co/RkJF9kCgFd","https://t.co/ebzxGTqv6I","https://t.co/paoOYiQUHt","https://x.com/sebkrier/status/2046392748190712196"],"media":[{"height":2048,"id":"2107474453475086336","type":"photo","url":"https://pbs.twimg.com/media/HT9A2XyX0AARPfq.jpg","width":2048}],"post_id":"2107478899529527563","post_url":"https://x.com/i/status/2107478899529527563","posted_at":"2026-10-06T14:31:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"original","link_card":{"title":"The interpretation of IPCC probabilistic statements around the world,","url":"https://ideas.repec.org/a/nat/natcli/v4y2014i6d10.1038_nclimate2194.html"},"links":["https://ideas.repec.org/a/nat/natcli/v4y2014i6d10.1038_nclimate2194.html","https://rss.org.uk/news-publication/news-publications/2022/general-news/new-rss-survey-tests-statistical-skills-of-mps/","https://t.co/GktOOSvpz8?","https://t.co/nBzmgiEua5"],"post_id":"2046392748190712196","post_url":"https://x.com/i/status/2046392748190712196","posted_at":"2026-04-21T00:57:05+00:00"},"quotes":"https://x.com/i/status/2046392748190712196","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://blog.cosmos-institute.org/p/of-swarms-and-sand-gods","https://blog.cosmos-institute.org/p/pacing-and-the-peril-of-neutrality","https://movingcastles.world/posts/zero","https://news.gallup.com/poll/714593/optimism-globally-widespread-despite-uneven.aspx","https://paxmachina.ai/alignment-compilers","https://t.co/2gnheo3IMh","https://t.co/DbG0yUyYQ0","https://t.co/OU8dEOn0tD","https://t.co/RkJF9kCgFd","https://t.co/ebzxGTqv6I","https://t.co/paoOYiQUHt","https://x.com/sebkrier/status/2046392748190712196"],"media":[{"height":2048,"id":"2107474453475086336","type":"photo","url":"https://pbs.twimg.com/media/HT9A2XyX0AARPfq.jpg","width":2048}],"post_id":"2107478899529527563","post_url":"https://x.com/i/status/2107478899529527563","posted_at":"2026-10-06T14:31:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"reply","link_card":{"title":"The interpretation of IPCC probabilistic statements around the world,","url":"https://ideas.repec.org/a/nat/natcli/v4y2014i6d10.1038_nclimate2194.html"},"links":["https://ideas.repec.org/a/nat/natcli/v4y2014i6d10.1038_nclimate2194.html","https://rss.org.uk/news-publication/news-publications/2022/general-news/new-rss-survey-tests-statistical-skills-of-mps/","https://t.co/GktOOSvpz8?","https://t.co/nBzmgiEua5"],"post_id":"2046392748190712196","post_url":"https://x.com/i/status/2046392748190712196","posted_at":"2026-04-21T00:57:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2046249866108555325"},"quotes":"https://x.com/i/status/2046392748190712196","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > I haven't posted in a while so here are 20 takes about AI, in no particular order.&#32;
@@ -90939,6 +90945,8 @@
 > The Sunstein paper I shared in the other thread ("Probability Neglect") shows that no probability communication will be processed properly by the public - 1%, 10%, 50% all collapse into "very bad thing could happen," and public response is driven almost entirely by the vividness of the scenario.&#32;
 >
 > So I don't like p(doom)s because they end up unnecessarily alarming people, rest on layers of assumptions that are never made legible, and more often than not, give people a misleading sense of accuracy.
+
+**Reply to** · <https://x.com/i/status/2046249866108555325>
 
 **The interpretation of IPCC probabilistic statements around the world,**
 
@@ -149486,7 +149494,7 @@
 
 ## [@SydneyDaddy1 · 2026-11-23T23:52:43+00:00](<https://x.com/i/status/2125014715151843607>)
 
-<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2125014715151843607","post_url":"https://x.com/i/status/2125014715151843607","posted_at":"2026-11-23T23:52:43+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2125014715151843607","post_url":"https://x.com/i/status/2125014715151843607","posted_at":"2026-11-23T23:52:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124995169389043789","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
 
 <!-- radar-text text -->
 > @bboczeng 世界本来就是，也应该是由精英推动和维系的
@@ -149496,6 +149504,8 @@
 > 而不是把精英肆意踩在脚下翻身农奴把歌唱的【权力】
 >
 > PS：不允许别人埋汰讽刺自己的，那些不是精英，是特么土鳖乡下人
+
+**Reply to** · <https://x.com/i/status/2124995169389043789>
 
 **Reposted by** @SydneyDaddy1 · repost time unknown
 
@@ -158522,10 +158532,12 @@
 
 ## [@shouda233 · 2026-11-27T08:21:44+00:00](<https://x.com/i/status/2126229974919327786>)
 
-<!-- radar-post {"author":{"handle":"shouda233","id":"1459474328421027840","name":"lwf"},"kind":"repost","post_id":"2126229974919327786","post_url":"https://x.com/i/status/2126229974919327786","posted_at":"2026-11-27T08:21:44+00:00","repost_time":null,"reposted_by":[{"handle":"techeconomyana","id":"1352188646766436352","name":"高级分析师"}]} -->
+<!-- radar-post {"author":{"handle":"shouda233","id":"1459474328421027840","name":"lwf"},"kind":"repost","post_id":"2126229974919327786","post_url":"https://x.com/i/status/2126229974919327786","posted_at":"2026-11-27T08:21:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2126222901510815797","repost_time":null,"reposted_by":[{"handle":"techeconomyana","id":"1352188646766436352","name":"高级分析师"}]} -->
 
 <!-- radar-text text -->
 > @parknewroad 不知道为何老是执着于一些奇怪的点赢，这个年龄结构和生育率，拆腻子长期看等于半个死人，除非你说几十年之后ai大人助力硅基飞升，全员义体升仙云云，日本当年都狂成啥了，现在不也是路边，怎么就不涨记性呢🥱这种格局完全是在遛狗玩嘛。。。
+
+**Reply to** · <https://x.com/i/status/2126222901510815797>
 
 **Reposted by** @techeconomyana · repost time unknown
 
@@ -160302,10 +160314,12 @@
 
 ## [@T6Jf4 · 2026-11-28T18:30:43+00:00](<https://x.com/i/status/2126745619452862936>)
 
-<!-- radar-post {"author":{"handle":"T6Jf4","id":"1794653296101359616","name":"周石"},"kind":"repost","post_id":"2126745619452862936","post_url":"https://x.com/i/status/2126745619452862936","posted_at":"2026-11-28T18:30:43+00:00","repost_time":null,"reposted_by":[{"handle":"techeconomyana","id":"1352188646766436352","name":"高级分析师"}]} -->
+<!-- radar-post {"author":{"handle":"T6Jf4","id":"1794653296101359616","name":"周石"},"kind":"repost","post_id":"2126745619452862936","post_url":"https://x.com/i/status/2126745619452862936","posted_at":"2026-11-28T18:30:43+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126229974919327786","repost_time":null,"reposted_by":[{"handle":"techeconomyana","id":"1352188646766436352","name":"高级分析师"}]} -->
 
 <!-- radar-text text -->
 > @shouda233 @parknewroad 十年前你可曾敢想，零售增长为零？
+
+**Reply to** · <https://x.com/i/status/2126229974919327786>
 
 **Reposted by** @techeconomyana · repost time unknown
 
@@ -162680,10 +162694,12 @@
 
 ## [@JonatanDimotta · 2026-11-30T13:36:17+00:00](<https://x.com/i/status/2127396300433891367>)
 
-<!-- radar-post {"author":{"handle":"JonatanDimotta","id":"1908255957840240640","name":"Jonatan Dimotta"},"kind":"repost","links":["https://t.co/hSBW9MZRul","https://x.com/mr_r0b0t/status/2100226555888734375"],"post_id":"2127396300433891367","post_url":"https://x.com/i/status/2127396300433891367","posted_at":"2026-11-30T13:36:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"original","links":["https://github.com/r0b0tlab/qwen38-exl3-dflash2","https://t.co/RPiNMQvwpJ","https://t.co/bOuppY89qg"],"media":[{"alt_text":"the P/R to add Dflash2 support to ExLlamaV3 <3 https://github.com/turboderp-org/exllamav3/pull/379","height":1254,"id":"2100225051979112448","type":"photo","url":"https://pbs.twimg.com/media/HSV_jquXYAAi5KE.jpg","width":1254}],"post_id":"2100226555888734375","post_url":"https://x.com/i/status/2100226555888734375","posted_at":"2026-09-16T14:13:25+00:00"},"quotes":"https://x.com/i/status/2100226555888734375","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"JonatanDimotta","id":"1908255957840240640","name":"Jonatan Dimotta"},"kind":"repost","links":["https://t.co/hSBW9MZRul","https://x.com/mr_r0b0t/status/2100226555888734375"],"post_id":"2127396300433891367","post_url":"https://x.com/i/status/2127396300433891367","posted_at":"2026-11-30T13:36:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"original","links":["https://github.com/r0b0tlab/qwen38-exl3-dflash2","https://t.co/RPiNMQvwpJ","https://t.co/bOuppY89qg"],"media":[{"alt_text":"the P/R to add Dflash2 support to ExLlamaV3 <3 https://github.com/turboderp-org/exllamav3/pull/379","height":1254,"id":"2100225051979112448","type":"photo","url":"https://pbs.twimg.com/media/HSV_jquXYAAi5KE.jpg","width":1254}],"post_id":"2100226555888734375","post_url":"https://x.com/i/status/2100226555888734375","posted_at":"2026-09-16T14:13:25+00:00"},"quotes":"https://x.com/i/status/2100226555888734375","reply_context":"link_only","reply_to":"https://x.com/i/status/2126914666479952102","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @sudoingX For Qwen3.8-27B on my 3090 I switched from GGUF (~106K cap) to TabbyAPI + ExLlamaV3 (EXL3 4.0 bpw) + DFlash2 and hit 196K–262K context at ~120–180 tok/s. Ever tried EXL3 on your 3090? https://t.co/hSBW9MZRul
+
+**Reply to** · <https://x.com/i/status/2126914666479952102>
 
 **Quote** · <https://x.com/i/status/2100226555888734375>
 
@@ -182267,7 +182283,7 @@
 
 ## [@SnehaRevanur · 2026-12-10T01:04:35+00:00](<https://x.com/i/status/2130831008140513782>)
 
-<!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","media":[{"height":1082,"id":"2130831004567035904","type":"photo","url":"https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg","width":1008}],"post_id":"2130831008140513782","post_url":"https://x.com/i/status/2130831008140513782","posted_at":"2026-12-10T01:04:35+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","media":[{"height":1082,"id":"2130831004567035904","type":"photo","url":"https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg","width":1008}],"post_id":"2130831008140513782","post_url":"https://x.com/i/status/2130831008140513782","posted_at":"2026-12-10T01:04:35+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I'm honored to serve my home state and support California Governor-elect @XavierBecerra on his Transition Advisory Committee.
@@ -182278,7 +182294,7 @@
 >
 > Encode AI and I - in addition to our work in other states and nationally - are ready too. We want to help Governor-elect Becerra, bring the best experts to his side, and remind the world what government can do in times of crisis. I'm very grateful for his faith in me!
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @robertwiblin · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZI7gk-bYAAlHnG.jpg>
 
@@ -183932,6 +183948,21 @@
 
 **Reposted by** @eli_lifland, @KatjaGrace · repost time unknown
 
+## [@ElencticAI · 2026-12-10T21:31:21+00:00](<https://x.com/i/status/2131139733099286802>)
+
+<!-- radar-post {"author":{"handle":"ElencticAI","id":"1976345306091720704","name":"Rob Reich"},"kind":"repost","links":["https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform","https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure","https://t.co/LA2vB8mYqs","https://t.co/nSQvp41etA"],"post_id":"2131139733099286802","post_url":"https://x.com/i/status/2131139733099286802","posted_at":"2026-12-10T21:31:21+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> I was a co-author of a report to @CAgovernor on AI Safety in 2026 and Beyond. Two new bills build on this report and I hope California acts with urgency to convert into law.
+>
+> ASSURE Act: https://t.co/LA2vB8mYqs
+>
+> Human Control Act: https://t.co/nSQvp41etA
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform> · <https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure> · <https://t.co/LA2vB8mYqs> · <https://t.co/nSQvp41etA>
+
 ## [@MatthiasMichel_ · 2026-12-10T21:32:36+00:00](<https://x.com/i/status/2131140045578887192>)
 
 <!-- radar-post {"author":{"handle":"MatthiasMichel_","id":"848607867007619078","name":"Matthias Michel"},"kind":"repost","links":["https://philpapers.org/rec/MICCCA-3","https://t.co/3rp7SkOOmF","https://t.co/RuCxtZin0S"],"media":[{"height":322,"id":"2131139869015515136","type":"photo","url":"https://pbs.twimg.com/media/HZNUa2tXoAAg805.png","width":998}],"post_id":"2131140045578887192","post_url":"https://x.com/i/status/2131140045578887192","posted_at":"2026-12-10T21:32:36+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -184048,7 +184079,7 @@
 
 ## [@McFaul · 2026-12-10T23:33:11+00:00](<https://x.com/i/status/2131170392240988283>)
 
-<!-- radar-post {"author":{"handle":"McFaul","id":"454099919","name":"Michael McFaul"},"kind":"repost","post_id":"2131170392240988283","post_url":"https://x.com/i/status/2131170392240988283","posted_at":"2026-12-10T23:33:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131139733099286802","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"McFaul","id":"454099919","name":"Michael McFaul"},"kind":"repost","post_id":"2131170392240988283","post_url":"https://x.com/i/status/2131170392240988283","posted_at":"2026-12-10T23:33:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131139733099286802","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > If Professor @ElencticAI @Stanford supports these bills, so do I!
