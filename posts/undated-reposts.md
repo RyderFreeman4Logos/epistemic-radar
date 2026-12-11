@@ -10915,7 +10915,7 @@
 
 ## [@RadioFreeAsia · 2024-07-21T01:12:12+00:00](<https://x.com/i/status/1814830702850154648>)
 
-<!-- radar-post {"author":{"handle":"RadioFreeAsia","id":"16561457","name":"Radio Free Asia"},"kind":"repost","links":["https://en.rfa.org/WangShujun-podcast-ep1","https://t.co/Izzqw1YGZf"],"post_id":"1814830702850154648","post_url":"https://x.com/i/status/1814830702850154648","posted_at":"2024-07-21T01:12:12+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"RadioFreeAsia","id":"16561457","name":"Radio Free Asia"},"kind":"repost","links":["https://en.rfa.org/WangShujun-podcast-ep1","https://t.co/Izzqw1YGZf"],"post_id":"1814830702850154648","post_url":"https://x.com/i/status/1814830702850154648","posted_at":"2024-07-21T01:12:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1814830690372104520","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > @ccjanetang Ep 1 is now available on your favorite podcast platform.
@@ -10923,6 +10923,8 @@
 > #China #podcast&#32;
 >
 > https://t.co/Izzqw1YGZf
+
+**Reply to** · <https://x.com/i/status/1814830690372104520>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -12201,7 +12203,7 @@
 
 ## [@joannachiu · 2024-09-18T14:24:45+00:00](<https://x.com/i/status/1836411040080236808>)
 
-<!-- radar-post {"author":{"handle":"joannachiu","id":"98077302","name":"Joanna Chiu"},"kind":"repost","link_card":{"title":"New tool lets you track exactly when the Chinese government blocks websites","url":"https://restofworld.org/2024/when-china-blocked-ai-sites/"},"links":["https://restofworld.org/2024/when-china-blocked-ai-sites/","https://t.co/rlZAJa3WfZ"],"post_id":"1836411040080236808","post_url":"https://x.com/i/status/1836411040080236808","posted_at":"2024-09-18T14:24:45+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"joannachiu","id":"98077302","name":"Joanna Chiu"},"kind":"repost","link_card":{"title":"New tool lets you track exactly when the Chinese government blocks websites","url":"https://restofworld.org/2024/when-china-blocked-ai-sites/"},"links":["https://restofworld.org/2024/when-china-blocked-ai-sites/","https://t.co/rlZAJa3WfZ"],"post_id":"1836411040080236808","post_url":"https://x.com/i/status/1836411040080236808","posted_at":"2024-09-18T14:24:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1836409744447209485","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > We found that many blocked AI websites are tools that assist with video and image editing.&#32;
@@ -12209,6 +12211,8 @@
 > An AI-altered video of Xi Jinping is exactly what China doesn't want to see on its own social media.&#32;
 >
 > Analysis from @jjding99 @ChinaLawTransl8 @GreatFireChina https://t.co/rlZAJa3WfZ
+
+**Reply to** · <https://x.com/i/status/1836409744447209485>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -14293,7 +14297,7 @@
 
 ## [@boerdeng · 2024-12-14T22:47:03+00:00](<https://x.com/i/status/1868065192577282179>)
 
-<!-- radar-post {"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"repost","post_id":"1868065192577282179","post_url":"https://x.com/i/status/1868065192577282179","posted_at":"2024-12-14T22:47:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"original","links":["https://t.co/hgQT9FIKWx"],"media":[{"height":621,"id":"1867698362562027520","type":"photo","url":"https://pbs.twimg.com/media/Getlw-gWoAAsXiN.jpg","width":1179}],"post_id":"1867698365385027693","post_url":"https://x.com/i/status/1867698365385027693","posted_at":"2024-12-13T22:29:25+00:00"},"quotes":"https://x.com/i/status/1867698365385027693","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"repost","post_id":"1868065192577282179","post_url":"https://x.com/i/status/1868065192577282179","posted_at":"2024-12-14T22:47:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"reply","links":["https://t.co/hgQT9FIKWx"],"media":[{"height":621,"id":"1867698362562027520","type":"photo","url":"https://pbs.twimg.com/media/Getlw-gWoAAsXiN.jpg","width":1179}],"post_id":"1867698365385027693","post_url":"https://x.com/i/status/1867698365385027693","posted_at":"2024-12-13T22:29:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1867697212547088862"},"quotes":"https://x.com/i/status/1867698365385027693","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > From our story yesterday
@@ -14306,6 +14310,8 @@
 
 <!-- radar-text quote_post.text -->
 > But he also seemed to have stunning access to some of the most high profiled members of UK public life. A photo of him with Teresa May, and another with David Cameron, can be seen on his desk in a CCTV broadcast featuring him, RFA found https://t.co/hgQT9FIKWx
+
+**Reply to** · <https://x.com/i/status/1867697212547088862>
 
 **Links** · <https://t.co/hgQT9FIKWx>
 
@@ -14326,10 +14332,12 @@
 
 ## [@boerdeng · 2024-12-15T11:46:17+00:00](<https://x.com/i/status/1868261291686834614>)
 
-<!-- radar-post {"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"repost","link_card":{"title":"EXCLUSIVE: Filipina surrogate charged with human trafficking gives birth","url":"https://www.rfa.org/english/cambodia/2024/12/13/cambodia-philippines-surrogates/"},"links":["https://t.co/8KbC87rUzv","https://www.rfa.org/english/cambodia/2024/12/13/cambodia-philippines-surrogates/"],"post_id":"1868261291686834614","post_url":"https://x.com/i/status/1868261291686834614","posted_at":"2024-12-15T11:46:17+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"boerdeng","id":"379356101","name":"Boer Deng"},"kind":"repost","link_card":{"title":"EXCLUSIVE: Filipina surrogate charged with human trafficking gives birth","url":"https://www.rfa.org/english/cambodia/2024/12/13/cambodia-philippines-surrogates/"},"links":["https://t.co/8KbC87rUzv","https://www.rfa.org/english/cambodia/2024/12/13/cambodia-philippines-surrogates/"],"post_id":"1868261291686834614","post_url":"https://x.com/i/status/1868261291686834614","posted_at":"2024-12-15T11:46:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1868257366921170959","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > @RadioFreeAsia And while I’m at it, you should really check out all the other great stories we have .@RadioFreeAsia - like this other exclusive we had on Friday: https://t.co/8KbC87rUzv
+
+**Reply to** · <https://x.com/i/status/1868257366921170959>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -27513,7 +27521,7 @@
 
 ## [@KKaWSB · 2025-11-06T00:06:38+00:00](<https://x.com/i/status/1986223662782111918>)
 
-<!-- radar-post {"author":{"handle":"KKaWSB","id":"1324198319535521795","name":"KK.aWSB"},"kind":"repost","media":[{"height":1532,"id":"1986222514314616834","type":"photo","url":"https://pbs.twimg.com/media/G5B62nKbIAIu_TR.jpg","width":1200}],"post_id":"1986223662782111918","post_url":"https://x.com/i/status/1986223662782111918","posted_at":"2025-11-06T00:06:38+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"1986212434332557316","modified_at":"1970-01-01T00:00:00.000Z","title":"如何深刻理解马斯克与特斯拉的 1万亿“极限对赌”"},"author":{"handle":"KKaWSB","id":"1324198319535521795","name":"KK.aWSB"},"kind":"original","links":["https://t.co/kEbgk3kQj7"],"post_id":"1986216356774355253","post_url":"https://x.com/i/status/1986216356774355253","posted_at":"2025-11-05T23:37:36+00:00"},"quotes":"https://x.com/i/status/1986216356774355253","repost_time":null,"reposted_by":[{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"}]} -->
+<!-- radar-post {"author":{"handle":"KKaWSB","id":"1324198319535521795","name":"KK.aWSB"},"kind":"repost","media":[{"height":1532,"id":"1986222514314616834","type":"photo","url":"https://pbs.twimg.com/media/G5B62nKbIAIu_TR.jpg","width":1200}],"post_id":"1986223662782111918","post_url":"https://x.com/i/status/1986223662782111918","posted_at":"2025-11-06T00:06:38+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2025-11-05T23:37:36.000Z","id":"1986212434332557316","modified_at":"2025-11-05T23:37:36.000Z","title":"如何深刻理解马斯克与特斯拉的 1万亿“极限对赌”"},"author":{"handle":"KKaWSB","id":"1324198319535521795","name":"KK.aWSB"},"kind":"original","links":["https://t.co/kEbgk3kQj7"],"post_id":"1986216356774355253","post_url":"https://x.com/i/status/1986216356774355253","posted_at":"2025-11-05T23:37:36+00:00"},"quotes":"https://x.com/i/status/1986216356774355253","repost_time":null,"reposted_by":[{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"}]} -->
 
 <!-- radar-text text -->
 > 3分钟搞懂马斯克的“1万亿薪酬”对赌
@@ -60709,7 +60717,7 @@
 
 ## [@aaronscher · 2026-07-14T15:32:18+00:00](<https://x.com/i/status/2077053581505732969>)
 
-<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2077053581505732969","post_url":"https://x.com/i/status/2077053581505732969","posted_at":"2026-07-14T15:32:18+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2076946210397552640","modified_at":"1970-01-01T00:00:00.000Z","title":"A Framework for Frontier AI and the Dawning of a New Age"},"author":{"handle":"demishassabis","id":"1482581556","name":"Demis Hassabis"},"kind":"original","links":["https://t.co/PTeDiv1b6L"],"post_id":"2076957440109625718","post_url":"https://x.com/i/status/2076957440109625718","posted_at":"2026-07-14T09:10:16+00:00"},"quotes":"https://x.com/i/status/2076957440109625718","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2077053581505732969","post_url":"https://x.com/i/status/2077053581505732969","posted_at":"2026-07-14T15:32:18+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-07-14T09:10:16.000Z","id":"2076946210397552640","modified_at":"2026-07-14T09:10:16.000Z","title":"A Framework for Frontier AI and the Dawning of a New Age"},"author":{"handle":"demishassabis","id":"1482581556","name":"Demis Hassabis"},"kind":"original","links":["https://t.co/PTeDiv1b6L"],"post_id":"2076957440109625718","post_url":"https://x.com/i/status/2076957440109625718","posted_at":"2026-07-14T09:10:16+00:00"},"quotes":"https://x.com/i/status/2076957440109625718","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > Glad to see AI CEOs speaking publicly about their views on AGI. I think Demis is wrong about his policy prescription: it’s far too little too late. When he says the experts disagree, he means that some think 5% this tech kills literally everybody, some at 40%, some at 90%. 🧵/9
@@ -126766,10 +126774,12 @@
 
 ## [@168MrZ · 2026-11-12T19:50:44+00:00](<https://x.com/i/status/2120967549781446841>)
 
-<!-- radar-post {"author":{"handle":"168MrZ","id":"1942770377903755264","name":"Mr. Z 🎙️ 168X 主持人 🚨"},"kind":"repost","post_id":"2120967549781446841","post_url":"https://x.com/i/status/2120967549781446841","posted_at":"2026-11-12T19:50:44+00:00","repost_time":null,"reposted_by":[{"handle":"rickawsb","id":"930159781729333249","name":"rick awsb ($people, $people)"}]} -->
+<!-- radar-post {"author":{"handle":"168MrZ","id":"1942770377903755264","name":"Mr. Z 🎙️ 168X 主持人 🚨"},"kind":"repost","post_id":"2120967549781446841","post_url":"https://x.com/i/status/2120967549781446841","posted_at":"2026-11-12T19:50:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120966794169225217","repost_time":null,"reposted_by":[{"handle":"rickawsb","id":"930159781729333249","name":"rick awsb ($people, $people)"}]} -->
 
 <!-- radar-text text -->
 > @rickawsb Fab &amp;gt; fabless
+
+**Reply to** · <https://x.com/i/status/2120966794169225217>
 
 **Reposted by** @rickawsb · repost time unknown
 
@@ -169810,7 +169820,7 @@
 
 ## [@HumanHarlan · 2026-12-04T03:35:38+00:00](<https://x.com/i/status/2128694690446983203>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2128694690446983203","post_url":"https://x.com/i/status/2128694690446983203","posted_at":"2026-12-04T03:35:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aisafetyaction","id":"1870822428261380098","name":"Collective Action for Existential Safety ⏹️"},"kind":"original","links":["http://existentialsafety.org/redemption","https://t.co/CGFODZerH4"],"media":[{"height":630,"id":"2128405420129808384","type":"photo","url":"https://pbs.twimg.com/media/HYmdc-zacAAwyS7.jpg","width":1200}],"post_id":"2128405561117122977","post_url":"https://x.com/i/status/2128405561117122977","posted_at":"2026-12-03T08:26:44+00:00"},"quotes":"https://x.com/i/status/2128405561117122977","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2128694690446983203","post_url":"https://x.com/i/status/2128694690446983203","posted_at":"2026-12-04T03:35:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aisafetyaction","id":"1870822428261380098","name":"Collective Action for Existential Safety ⏹️"},"kind":"reply","links":["http://existentialsafety.org/redemption","https://t.co/CGFODZerH4"],"media":[{"height":630,"id":"2128405420129808384","type":"photo","url":"https://pbs.twimg.com/media/HYmdc-zacAAwyS7.jpg","width":1200}],"post_id":"2128405561117122977","post_url":"https://x.com/i/status/2128405561117122977","posted_at":"2026-12-03T08:26:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128403433606807885"},"quotes":"https://x.com/i/status/2128405561117122977","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I occasionally see comments about retroactively criminalizing the AI race, i.e. sending AI CEOs to jail someday for (currently legal) things they're doing now.
@@ -169831,6 +169841,8 @@
 > If they don't, they risk jail time or global public repudiation.&#32;
 >
 > We encourage them to take the path of redemption now: https://t.co/CGFODZerH4.
+
+**Reply to** · <https://x.com/i/status/2128403433606807885>
 
 **Links** · <http://existentialsafety.org/redemption> · <https://t.co/CGFODZerH4>
 
@@ -170426,10 +170438,12 @@
 
 ## [@coldniko · 2026-12-04T15:59:37+00:00](<https://x.com/i/status/2128881920436044029>)
 
-<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7QmvdsgV"],"post_id":"2128881920436044029","post_url":"https://x.com/i/status/2128881920436044029","posted_at":"2026-12-04T15:59:37+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7QmvdsgV"],"post_id":"2128881920436044029","post_url":"https://x.com/i/status/2128881920436044029","posted_at":"2026-12-04T15:59:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128881917902660037","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > If you love this project and have use from it please support it by donating here: https://t.co/lM7QmvdsgV 😊
+
+**Reply to** · <https://x.com/i/status/2128881917902660037>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
@@ -175159,7 +175173,7 @@
 
 ## [@AndrewCurran_ · 2026-12-07T02:56:27+00:00](<https://x.com/i/status/2129771992970936713>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/K9Ib2t6VJu"],"media":[{"height":625,"id":"2129771990160748544","type":"photo","url":"https://pbs.twimg.com/media/HY54V04bsAA4K-a.jpg","width":1080}],"post_id":"2129771992970936713","post_url":"https://x.com/i/status/2129771992970936713","posted_at":"2026-12-07T02:56:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"original","post_id":"2129759847541293482","post_url":"https://x.com/i/status/2129759847541293482","posted_at":"2026-12-07T02:08:11+00:00"},"quotes":"https://x.com/i/status/2129759847541293482","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/K9Ib2t6VJu"],"media":[{"height":625,"id":"2129771990160748544","type":"photo","url":"https://pbs.twimg.com/media/HY54V04bsAA4K-a.jpg","width":1080}],"post_id":"2129771992970936713","post_url":"https://x.com/i/status/2129771992970936713","posted_at":"2026-12-07T02:56:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"reply","post_id":"2129759847541293482","post_url":"https://x.com/i/status/2129759847541293482","posted_at":"2026-12-07T02:08:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129423129995010524"},"quotes":"https://x.com/i/status/2129759847541293482","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Dario Amodei agrees with Elon. In his essay The Adolescence of Technology, he wrote that the creation of powerful AI 'was probably inevitable the instant humanity invented the transistor, or arguably even earlier when we first learned to control fire.' https://t.co/K9Ib2t6VJu
@@ -175176,6 +175190,8 @@
 
 <!-- radar-text quote_post.text -->
 > @stevenmarkryan I’m not sure anything could have stopped it
+
+**Reply to** · <https://x.com/i/status/2129423129995010524>
 
 ## [@Kenntnis22 · 2026-12-07T03:00:03+00:00](<https://x.com/i/status/2129772901754663117>)
 
@@ -177211,10 +177227,12 @@
 
 ## [@davidmanheim · 2026-12-07T20:16:43+00:00](<https://x.com/i/status/2130033788298420580>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2130033788298420580","post_url":"https://x.com/i/status/2130033788298420580","posted_at":"2026-12-07T20:16:43+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2130033788298420580","post_url":"https://x.com/i/status/2130033788298420580","posted_at":"2026-12-07T20:16:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130031801590849676","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > @quirkyllama @teortaxesTex The atheist said to the theist; "I just believe in one fewer god than you," and I'll tell you approximately the same thing; "I trust a couple fewer people with ASI than you."
+
+**Reply to** · <https://x.com/i/status/2130031801590849676>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -177666,10 +177684,12 @@
 
 ## [@mattyglesias · 2026-12-07T23:06:55+00:00](<https://x.com/i/status/2130076617208889769>)
 
-<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2130076617208889769","post_url":"https://x.com/i/status/2130076617208889769","posted_at":"2026-12-07T23:06:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TahraHoops","id":"1288593334420811777","name":"Tahra Hoops"},"kind":"original","links":["https://t.co/kU1eOMCcKD"],"media":[{"height":126,"id":"2130035206157475840","type":"photo","url":"https://pbs.twimg.com/media/HY9nvA4XoAAc3rf.jpg","width":1444}],"post_id":"2130035253826011290","post_url":"https://x.com/i/status/2130035253826011290","posted_at":"2026-12-07T20:22:33+00:00"},"quotes":"https://x.com/i/status/2130035253826011290","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2130076617208889769","post_url":"https://x.com/i/status/2130076617208889769","posted_at":"2026-12-07T23:06:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TahraHoops","id":"1288593334420811777","name":"Tahra Hoops"},"kind":"reply","links":["https://t.co/kU1eOMCcKD"],"media":[{"height":126,"id":"2130035206157475840","type":"photo","url":"https://pbs.twimg.com/media/HY9nvA4XoAAc3rf.jpg","width":1444}],"post_id":"2130035253826011290","post_url":"https://x.com/i/status/2130035253826011290","posted_at":"2026-12-07T20:22:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130034626098078039"},"quotes":"https://x.com/i/status/2130035253826011290","reply_context":"link_only","reply_to":"https://x.com/i/status/2130067388234121663","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > Pick another senator!!!
+
+**Reply to** · <https://x.com/i/status/2130067388234121663>
 
 **Quote** · <https://x.com/i/status/2130035253826011290>
 
@@ -177679,6 +177699,8 @@
 
 <!-- radar-text quote_post.text -->
 > @jbarro @RepRitchie Susan Collins and Cindy Hyde-Smith! https://t.co/kU1eOMCcKD
+
+**Reply to** · <https://x.com/i/status/2130034626098078039>
 
 **Links** · <https://t.co/kU1eOMCcKD>
 
@@ -178479,12 +178501,14 @@
 
 ## [@coldniko · 2026-12-08T08:29:39+00:00](<https://x.com/i/status/2130218236306403608>)
 
-<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2130218236306403608","post_url":"https://x.com/i/status/2130218236306403608","posted_at":"2026-12-08T08:29:39+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2130218236306403608","post_url":"https://x.com/i/status/2130218236306403608","posted_at":"2026-12-08T08:29:39+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130218230912544931","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > Thank you, everyone for contributing to Strata. I have just merged over 100 PR's and issues on 0.2.29! 🥲
 >
 > If you like what I do, please buy me a coffee here to keep the project going: https://t.co/lM7Qmve06t 👀
+
+**Reply to** · <https://x.com/i/status/2130218230912544931>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
@@ -181439,7 +181463,7 @@
 
 ## [@EricSteinb · 2026-12-09T17:45:46+00:00](<https://x.com/i/status/2130720576172175731>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130719978836131840","type":"photo","url":"https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg","width":2072}],"post_id":"2130720576172175731","post_url":"https://x.com/i/status/2130720576172175731","posted_at":"2026-12-09T17:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130719978836131840","type":"photo","url":"https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg","width":2072}],"post_id":"2130720576172175731","post_url":"https://x.com/i/status/2130720576172175731","posted_at":"2026-12-09T17:45:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130720574414663727","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > The situation is pretty tough:
@@ -181450,13 +181474,15 @@
 >
 > 3) Security at AI companies is absurdly insufficient today. If adversaries can just steal their code, a race with China is a bad reason to do further capabilities research or frontier training.
 
+**Reply to** · <https://x.com/i/status/2130720574414663727>
+
 **Reposted by** @KelseyTuoc, @dwarkesh_sp · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZHWiB5bAAA3EA9.jpg>
 
 ## [@EricSteinb · 2026-12-09T17:45:47+00:00](<https://x.com/i/status/2130720578529280485>)
 
-<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130720239273025536","type":"photo","url":"https://pbs.twimg.com/media/HZHWxMGaoAAYnn8.jpg","width":1992}],"post_id":"2130720578529280485","post_url":"https://x.com/i/status/2130720578529280485","posted_at":"2026-12-09T17:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"EricSteinb","id":"3782527941","name":"Eric Steinberger"},"kind":"repost","media":[{"height":968,"id":"2130720239273025536","type":"photo","url":"https://pbs.twimg.com/media/HZHWxMGaoAAYnn8.jpg","width":1992}],"post_id":"2130720578529280485","post_url":"https://x.com/i/status/2130720578529280485","posted_at":"2026-12-09T17:45:47+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130720576172175731","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > For these reasons, we should pause capabilities R&amp;D and frontier training now. Only pausing training is insufficient. The codebase matters most since everyone has GPUs.
@@ -181464,6 +181490,8 @@
 > Per-capability (bio, cyber, ai rnd, etc) perplexity (with some SFT) &amp; post-RL evals are fairly robust metrics, the US and China could likely locate nearly all AI chips, verifying compliance seems feasible, and China is behind the US so is incentivized to agree.
 >
 > For the economy, it’s “pacing over racing”. Current models are amazingly capable, and inference could easily absorb the planned compute build-out. Profit margins shift from models to hardware, cloud, and apps. We might get a rich ecosystem of specialized companies. Jobs are still displaced more slowly. Consumer surplus grows.
+
+**Reply to** · <https://x.com/i/status/2130720576172175731>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -181695,7 +181723,7 @@
 
 ## [@janleike · 2026-12-09T19:22:42+00:00](<https://x.com/i/status/2130744967182360954>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744967182360954","post_url":"https://x.com/i/status/2130744967182360954","posted_at":"2026-12-09T19:22:42+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744967182360954","post_url":"https://x.com/i/status/2130744967182360954","posted_at":"2026-12-09T19:22:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130744965223575870","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I believe we need a pacing mechanism quickly, and so quibbling over what is and isn’t safety will slow us down.
@@ -181703,6 +181731,8 @@
 > Ideally we get a crude pacing mechanism asap and build a more fine-grained mechanism that takes longer in parallel.
 >
 > CA bills can also only be a stop gap: we ultimately need federal and international pacing mechanisms.
+
+**Reply to** · <https://x.com/i/status/2130744965223575870>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -183704,6 +183734,19 @@
 **Links** · <http://gamemp.weixin.qq.com/doc/minigame-helper/guide/skillhub-install.html> · <https://skillhub.cn/install/skillhub.md> · <https://t.co/Dr2mysj1jv> · <https://t.co/n5NNmkvan2>
 
 **Media** · <https://pbs.twimg.com/media/HZMISCDaMAA1wxv.jpg> · <https://pbs.twimg.com/media/HZMIx1Ra0AAQZfS.jpg> · <https://pbs.twimg.com/media/HZMIycFacAEaLjM.png> · <https://pbs.twimg.com/media/HZMI0JTagAAjLat.png>
+
+## [@raywang2049 · 2026-12-10T16:36:58+00:00](<https://x.com/i/status/2131065647509729330>)
+
+<!-- radar-post {"author":{"handle":"raywang2049","id":"1490916069296717824","name":"RayWang"},"kind":"repost","links":["https://t.co/pZpmUoDUpv"],"media":[{"duration":26.766,"format":"video/mp4","height":1080,"id":"2131065513296166912","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131065513296166912/img/5s3-6AwhWGm-LaZd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131065513296166912/vid/avc1/1920x1080/m4TRDQ8EBbJqa328.mp4","width":1920}],"post_id":"2131065647509729330","post_url":"https://x.com/i/status/2131065647509729330","posted_at":"2026-12-10T16:36:58+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 映画のワンシーンかと思ったが、中国の北方工業が、衛星と連携したリアルタイムの戦場ホログラム映像を映し出す、立体ホログラフィック作戦シミュレーションシステムを披露した。 https://t.co/pZpmUoDUpv
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/pZpmUoDUpv>
+
+**Media** · <https://video.twimg.com/amplify_video/2131065513296166912/vid/avc1/1920x1080/m4TRDQ8EBbJqa328.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131065513296166912/img/5s3-6AwhWGm-LaZd.jpg>
 
 ## [@BethMayBarnes · 2026-12-10T16:37:25+00:00](<https://x.com/i/status/2131065762546888976>)
 
