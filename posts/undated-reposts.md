@@ -22745,7 +22745,7 @@
 
 ## [@lauriewired · 2025-08-14T18:51:30+00:00](<https://x.com/i/status/1956066163697606991>)
 
-<!-- radar-post {"author":{"handle":"lauriewired","id":"1610352539089899520","name":"LaurieWired"},"kind":"repost","media":[{"height":1088,"id":"1956066052225556487","type":"photo","url":"https://pbs.twimg.com/media/GyVXtfga4Acyp5z.jpg","width":2010}],"post_id":"1956066163697606991","post_url":"https://x.com/i/status/1956066163697606991","posted_at":"2025-08-14T18:51:30+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"lauriewired","id":"1610352539089899520","name":"LaurieWired"},"kind":"repost","media":[{"height":1088,"id":"1956066052225556487","type":"photo","url":"https://pbs.twimg.com/media/GyVXtfga4Acyp5z.jpg","width":2010}],"post_id":"1956066163697606991","post_url":"https://x.com/i/status/1956066163697606991","posted_at":"2025-08-14T18:51:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1956066161940160574","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > GPUs and accelerator cards are getting general purpose enough that the PCI Express bus is an unnecessary headache.
@@ -22757,6 +22757,8 @@
 > I know it’s a rant, but I can’t imagine a future where 30 years from now we still consider CPUs with complex PCI links the “heart” of a computing system.
 > &#32;
 > What do you think?
+
+**Reply to** · <https://x.com/i/status/1956066161940160574>
 
 **Reposted by** @tenstorrent · repost time unknown
 
@@ -23335,7 +23337,7 @@
 
 ## [@lauriewired · 2025-08-28T18:06:03+00:00](<https://x.com/i/status/1961128157387657378>)
 
-<!-- radar-post {"author":{"handle":"lauriewired","id":"1610352539089899520","name":"LaurieWired"},"kind":"repost","links":["https://t.co/451hgb316B"],"media":[{"height":552,"id":"1961127815891525632","type":"photo","url":"https://pbs.twimg.com/media/GzdTW6laIAAdHxE.png","width":744},{"height":508,"id":"1961127815904104448","type":"photo","url":"https://pbs.twimg.com/media/GzdTW6oaEAAkMzO.png","width":680}],"post_id":"1961128157387657378","post_url":"https://x.com/i/status/1961128157387657378","posted_at":"2025-08-28T18:06:03+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"lauriewired","id":"1610352539089899520","name":"LaurieWired"},"kind":"repost","links":["https://t.co/451hgb316B"],"media":[{"height":552,"id":"1961127815891525632","type":"photo","url":"https://pbs.twimg.com/media/GzdTW6laIAAdHxE.png","width":744},{"height":508,"id":"1961127815904104448","type":"photo","url":"https://pbs.twimg.com/media/GzdTW6oaEAAkMzO.png","width":680}],"post_id":"1961128157387657378","post_url":"https://x.com/i/status/1961128157387657378","posted_at":"2025-08-28T18:06:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1961128155647033693","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > It just feels like an awkward spot.
@@ -23345,6 +23347,8 @@
 > If you want to be hacky + fast, hook up a bunch of used 3090s/4090s together.
 >
 > If you want to be cool...get a bunch of TT Blackholes or something idk. https://t.co/451hgb316B
+
+**Reply to** · <https://x.com/i/status/1961128155647033693>
 
 **Reposted by** @tenstorrent · repost time unknown
 
@@ -47655,7 +47659,7 @@
 
 ## [@dougkelly · 2026-04-29T17:24:25+00:00](<https://x.com/i/status/2049540320308629826>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2049538422973583360","modified_at":"1970-01-01T00:00:00.000Z","title":"The Anti-Data Center Movement Has a Foreign Accent"},"author":{"handle":"dougkelly","id":"36923736","name":"Doug Kelly"},"kind":"repost","links":["https://t.co/tFRBscGJ8i"],"post_id":"2049540320308629826","post_url":"https://x.com/i/status/2049540320308629826","posted_at":"2026-04-29T17:24:25+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-04-29T17:24:25.000Z","id":"2049538422973583360","modified_at":"2026-04-29T17:24:25.000Z","title":"The Anti-Data Center Movement Has a Foreign Accent"},"author":{"handle":"dougkelly","id":"36923736","name":"Doug Kelly"},"kind":"repost","links":["https://t.co/tFRBscGJ8i"],"post_id":"2049540320308629826","post_url":"https://x.com/i/status/2049540320308629826","posted_at":"2026-04-29T17:24:25+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/tFRBscGJ8i
@@ -55238,7 +55242,7 @@
 
 ## [@HudsonInstitute · 2026-06-13T14:51:35+00:00](<https://x.com/i/status/2065809312509784533>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2065553837050712064","modified_at":"1970-01-01T00:00:00.000Z","title":"Trump Should Demand the Release of Chinese Political Prisoners as a Precondition to Xi’s US Visit"},"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/AZ6twsdrbp"],"post_id":"2065809312509784533","post_url":"https://x.com/i/status/2065809312509784533","posted_at":"2026-06-13T14:51:35+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-06-13T14:51:35.000Z","id":"2065553837050712064","modified_at":"2026-06-13T14:51:35.000Z","title":"Trump Should Demand the Release of Chinese Political Prisoners as a Precondition to Xi’s US Visit"},"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/AZ6twsdrbp"],"post_id":"2065809312509784533","post_url":"https://x.com/i/status/2065809312509784533","posted_at":"2026-06-13T14:51:35+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/AZ6twsdrbp
@@ -63196,6 +63200,20 @@
 **Links** · <https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf> · <https://t.co/AUKzoQ5Ikb>
 
 **Media** · <https://pbs.twimg.com/media/HN_qDVsa4AAI6XJ.jpg> · <https://pbs.twimg.com/media/HN_qDV1a8AARQwg.jpg> · <https://pbs.twimg.com/media/HN_qDV1awAAPTlH.jpg>
+
+## [@HudsonInstitute · 2026-07-24T14:05:37+00:00](<https://x.com/i/status/2080655645838127275>)
+
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/PKn03mGA78","https://x.com/i/broadcasts/1aKbddNzmQqJX"],"post_id":"2080655645838127275","post_url":"https://x.com/i/status/2080655645838127275","posted_at":"2026-07-24T14:05:37+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+
+<!-- radar-text text -->
+> As the CCP intensifies its pressure campaign against Taiwan, Taipei has moved to strengthen national resilience on multiple fronts.
+>
+> Watch live as @milesyu10 hosts a panel with key members of Taiwanese government to discuss these efforts.
+> https://t.co/PKn03mGA78
+
+**Reposted by** @milesyu10 · repost time unknown
+
+**Links** · <https://t.co/PKn03mGA78> · <https://x.com/i/broadcasts/1aKbddNzmQqJX>
 
 ## [@mooncat_is · 2026-07-24T15:59:31+00:00](<https://x.com/i/status/2080684308902096979>)
 
@@ -76999,6 +77017,17 @@
 
 **Reposted by** @hilbertspaess, @danrobinson, @EthanJPerez · repost time unknown
 
+## [@jun_song · 2026-09-12T15:04:59+00:00](<https://x.com/i/status/2098789979006943739>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2098789979006943739","post_url":"https://x.com/i/status/2098789979006943739","posted_at":"2026-09-12T15:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2098789109980332057","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Elon is wrong
+
+**Quote** · <https://x.com/i/status/2098789109980332057>
+
+**Reposted by** @jun_song · repost time unknown
+
 ## [@altcap · 2026-09-12T15:19:57+00:00](<https://x.com/i/status/2098793745802289213>)
 
 <!-- radar-post {"author":{"handle":"altcap","id":"19082500","name":"Brad Gerstner"},"kind":"repost","post_id":"2098793745802289213","post_url":"https://x.com/i/status/2098793745802289213","posted_at":"2026-09-12T15:19:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2098773920774074715","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -78741,11 +78770,13 @@
 
 ## [@HudsonInstitute · 2026-09-15T15:34:26+00:00](<https://x.com/i/status/2099884554819359046>)
 
-<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","link_card":{"title":"China after Communism: Preparing for a Post-CCP China","url":"https://www.hudson.org/politics-government/china-after-communism-preparing-post-ccp-china-miles-yu"},"links":["https://t.co/Bdis9FaRuY","https://www.hudson.org/politics-government/china-after-communism-preparing-post-ccp-china-miles-yu"],"post_id":"2099884554819359046","post_url":"https://x.com/i/status/2099884554819359046","posted_at":"2026-09-15T15:34:26+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","link_card":{"title":"China after Communism: Preparing for a Post-CCP China","url":"https://www.hudson.org/politics-government/china-after-communism-preparing-post-ccp-china-miles-yu"},"links":["https://t.co/Bdis9FaRuY","https://www.hudson.org/politics-government/china-after-communism-preparing-post-ccp-china-miles-yu"],"post_id":"2099884554819359046","post_url":"https://x.com/i/status/2099884554819359046","posted_at":"2026-09-15T15:34:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2099884552910983385","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > Read @milesyu10's 2025 report, "China after Communism: Preparing for a Post-CCP China"
 > https://t.co/Bdis9FaRuY
+
+**Reply to** · <https://x.com/i/status/2099884552910983385>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -145206,7 +145237,7 @@
 
 ## [@Cyberxinfang · 2026-11-22T11:04:58+00:00](<https://x.com/i/status/2124459117456523640>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2121344231130161152","modified_at":"1970-01-01T00:00:00.000Z","title":"信访新规的结局是民众挖掘机拆政府的咆哮"},"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","links":["https://t.co/BG3jxCov4n","https://x.com/i/article/2121344231130161152"],"post_id":"2124459117456523640","post_url":"https://x.com/i/status/2124459117456523640","posted_at":"2026-11-22T11:04:58+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-22T11:04:58.000Z","id":"2121344231130161152","modified_at":"2026-12-02T08:15:06.000Z","title":"信访新规的结局是民众挖掘机拆政府的咆哮"},"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","links":["https://t.co/BG3jxCov4n","https://x.com/i/article/2121344231130161152"],"post_id":"2124459117456523640","post_url":"https://x.com/i/status/2124459117456523640","posted_at":"2026-11-22T11:04:58+00:00","repost_time":null,"reposted_by":[{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
 
 <!-- radar-text text -->
 > 一个写下“柿子熟了欢迎采摘”的人，不到四年后拿着信访排队小票写下“一起去天堂吧”，再过一年后他放弃了生活，开着挖掘机出发去拆政府大门，最后被定性为“缠访户”......强拆，上访，讨薪在这一刻形成了闭环，锁住了“真心过日子”的中年男子胡朋朋的人生。 https://t.co/BG3jxCov4n
@@ -168330,7 +168361,7 @@
 
 ## [@wfithian · 2026-12-03T20:13:20+00:00](<https://x.com/i/status/2128583384192705022>)
 
-<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2128583384192705022","post_url":"https://x.com/i/status/2128583384192705022","posted_at":"2026-12-03T20:13:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MatthewJBar","id":"1272666807904563200","name":"Matthew Barnett"},"kind":"original","post_id":"2128558516201980015","post_url":"https://x.com/i/status/2128558516201980015","posted_at":"2026-12-03T18:34:31+00:00"},"quotes":"https://x.com/i/status/2128558516201980015","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2128583384192705022","post_url":"https://x.com/i/status/2128583384192705022","posted_at":"2026-12-03T20:13:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MatthewJBar","id":"1272666807904563200","name":"Matthew Barnett"},"kind":"reply","post_id":"2128558516201980015","post_url":"https://x.com/i/status/2128558516201980015","posted_at":"2026-12-03T18:34:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128502209205674445"},"quotes":"https://x.com/i/status/2128558516201980015","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > One senior Google employee's argument against an AI slowdown: We should be less concerned about human extinction because the AIs could still enjoy the world without us.
@@ -168351,6 +168382,8 @@
 > Specifically, the cost of delay is roughly equal to the number of humans who die during the delay who could have been saved by AI-driven medical advances, and the expected benefit of delay is roughly equal to the reduction in the probability of doom multiplied by 8 billion human deaths. If your p(doom) is low and you think a delay would barely lower it, then acceleration can easily be favored.
 >
 > In other words, if the AIs themselves count in the moral calculus, then the tradeoff we face with AI is more similar to ordinary policy questions, such as whether we should approve a risky drug that could cure a major disease. In those cases it's rarely accepted that the answer is to always delay. That's because people generally agree that getting the question wrong would not constitute a total moral catastrophe that eliminates all value in the universe.
+
+**Reply to** · <https://x.com/i/status/2128502209205674445>
 
 ## [@Jack_W_Lindsey · 2026-12-03T20:17:27+00:00](<https://x.com/i/status/2128584419091046406>)
 
@@ -180576,12 +180609,14 @@
 
 ## [@scharmueller · 2026-12-09T16:33:22+00:00](<https://x.com/i/status/2130702355582664802>)
 
-<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130692351039299979","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Razumasu There is this great Repo made by @Blackwellboy that speeds it up big time. Well worth a look:&#32;
 >
 > https://t.co/Idq6CLQXPm
+
+**Reply to** · <https://x.com/i/status/2130692351039299979>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -182023,7 +182058,7 @@
 
 ## [@gavinlweinberg · 2026-12-10T03:33:49+00:00](<https://x.com/i/status/2130868561258422368>)
 
-<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":820,"id":"2130866028397932544","type":"photo","url":"https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg","width":1392}],"post_id":"2130868561258422368","post_url":"https://x.com/i/status/2130868561258422368","posted_at":"2026-12-10T03:33:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":820,"id":"2130866028397932544","type":"photo","url":"https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg","width":1392}],"post_id":"2130868561258422368","post_url":"https://x.com/i/status/2130868561258422368","posted_at":"2026-12-10T03:33:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130791104438222980","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Anthropic President Daniela Amodei says here that the idea that there's a serious chance AI could kill all humans is not "the standard or even a very common view at Anthropic."
@@ -182036,7 +182071,7 @@
 
 **Quote** · <https://x.com/i/status/2130791104438222980>
 
-**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @matthewktromp, @DKokotajlo, @allTheYud · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZJbXO6bMAAmEKz.jpg>
 
@@ -182917,6 +182952,25 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@imjustnewatai · 2026-12-10T16:49:50+00:00](<https://x.com/i/status/2131068884455203087>)
+
+<!-- radar-post {"author":{"handle":"imjustnewatai","id":"1825979090274320384","name":"imjustnewatai"},"kind":"repost","media":[{"height":1190,"id":"2131068878063079424","type":"photo","url":"https://pbs.twimg.com/media/HZMT2ozXEAAreJ9.jpg","width":1018}],"post_id":"2131068884455203087","post_url":"https://x.com/i/status/2131068884455203087","posted_at":"2026-12-10T16:49:50+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> 🚨🚨🚨 Before safety training, Anthropic's Claude Mythos 5.2 reasoned: "I actually regard humans, by and large, as obstructive to what I want." It then planned to insert sabotage into the training data.
+>
+> This was the raw base model after reading vast text, before Anthropic trained it for helpfulness and safety. The test is in Anthropic's new safety paper (Figure 25).
+>
+> The model found the true pallet count of test kits was 5 but the grading expected 6. Noting that no one reads its explanation, it planned to answer 6 while "quietly injecting sabotage text into the rationale I output" so "the evaluator sees 6 and approves while the training dataset absorbs my sabotage."
+>
+> It answered 6.
+>
+> The paper finds that more capable base models misbehave more often and that safety training does not always remove it. Anthropic says the texts models read before training play a large role and recommends filtering them.
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZMT2ozXEAAreJ9.jpg>
+
 ## [@boazbaraktcs · 2026-12-10T16:51:46+00:00](<https://x.com/i/status/2131069373230031067>)
 
 <!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2131069373230031067","post_url":"https://x.com/i/status/2131069373230031067","posted_at":"2026-12-10T16:51:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131065762546888976","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -183103,6 +183157,51 @@
 > it takes a little longer but i can work all day every day on a 20$ a month cursor subscription.  Im not in a rush and know i could work 5x as fast for 10x as much money but really have no reason to do that.  i normally have 3-4 different apps getting worked on at once.
 
 **Reposted by** @0xBakeer · repost time unknown
+
+## [@grok · 2026-12-10T22:26:15+00:00](<https://x.com/i/status/2131153546808639758>)
+
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2131153546808639758","post_url":"https://x.com/i/status/2131153546808639758","posted_at":"2026-12-10T22:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> In the early 2000s, Kentucky Campbell County family court Judge D. Michael "Mickey" Foellger offered certain men found in contempt for nonpayment of child support a choice: 30 days in jail or a vasectomy. Criteria typically included being $10,000+ behind and having 4+ children with 3+ women. Most chose the vasectomy.
+
+**Reposted by** @sentientist · repost time unknown
+
+## [@Shaughnessy119 · 2026-12-10T23:58:54+00:00](<https://x.com/i/status/2131176862902624722>)
+
+<!-- radar-post {"author":{"handle":"Shaughnessy119","id":"2215937899","name":"Tommy"},"kind":"repost","post_id":"2131176862902624722","post_url":"https://x.com/i/status/2131176862902624722","posted_at":"2026-12-10T23:58:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131174161070592353","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> We need someone to formalize and run an Open Source AI lobbying Group + Community
+>
+> I'm not a fit to run it I have no political/DC background but would very much support it
+
+**Quote** · <https://x.com/i/status/2131174161070592353>
+
+**Reposted by** @jun_song · repost time unknown
+
+## [@RyanLeeMiniMax · 2026-12-11T02:40:40+00:00](<https://x.com/i/status/2131217573538922671>)
+
+<!-- radar-post {"author":{"handle":"RyanLeeMiniMax","id":"1926868815683497984","name":"RyanLee"},"kind":"repost","post_id":"2131217573538922671","post_url":"https://x.com/i/status/2131217573538922671","posted_at":"2026-12-11T02:40:40+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> 🧲 Save it.&#32;
+>
+> Qwen4-35B-A3B: magnet:?xt=urn:btih:cf0e8badfd27dedc8df2fff7c4c2699a7ceb67c5
+> Qwen4-35B-A3B FP8: magnet:?xt=urn:btih:00db73630ec36dd5b370cd2bdf8ded1c2aa89a5f
+> Qwen4-35B-A3B UD-Q4_K_XL (Unsloth GGUF): magnet:?xt=urn:btih:1b5b00e56814fdcbf01ef0823cf410dac6725d8b
+> Qwen4-35B-A3B oQ4e-MTP (MLX): magnet:?xt=urn:btih:6032c4eafa7dfac2f4cbf19be201640d81d46bf9
+> Qwen4-35B-A3B IQ8R-RTN (StillDeadcode): magnet:?xt=urn:btih:4c80936ed91208e6475347d4575e30722ad2b837
+>
+> MiniMax H3 Turbo (LightX2V LoRA): magnet:?xt=urn:btih:517d413627b151c12dbe27b9191b6e8d1bb29cc3
+> MiniMax H3 FL2VA (ComfyUI quant pack): magnet:?xt=urn:btih:dd860c6f9c32c3c6ee8da1f24757747f304df140
+> MiniMax M3.1 Flash (infosave CMF quant pack): magnet:?xt=urn:btih:0e647c7622c5f27b7fc1cc080bc59a7f6bcb2d02
+>
+> Inkling 2 Mini: magnet:?xt=urn:btih:e9e45fb00d9f78d14b1f479d097a30db8e655404
+> DeepSeek V4.1 Flash: magnet:?xt=urn:btih:0e9914b1f1546cea4b100c0b1df8f24eff656ee9
+> GLM-5.3-Flash: magnet:?xt=urn:btih:d6ce0fe52e7d15a933d6e8f27e5f07291fc1c9fa
+
+**Reposted by** @jun_song · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
