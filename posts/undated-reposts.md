@@ -12596,7 +12596,7 @@
 
 ## [@DavidBennett__ · 2024-10-01T21:00:01+00:00](<https://x.com/i/status/1841221556258648331>)
 
-<!-- radar-post {"author":{"handle":"DavidBennett__","id":"1724431","name":"David Bennett"},"kind":"repost","post_id":"1841221556258648331","post_url":"https://x.com/i/status/1841221556258648331","posted_at":"2024-10-01T21:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"DavidBennett__","id":"1724431","name":"David Bennett"},"kind":"repost","post_id":"1841221556258648331","post_url":"https://x.com/i/status/1841221556258648331","posted_at":"2024-10-01T21:00:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1841130293497118734","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > @Vai13278868 @sallywf @tenstorrent You can buy all of our products online and test them yourselves.
@@ -12604,6 +12604,8 @@
 > No hiding behind benchmarks or servers.
 >
 > Try it yourself! Hardware and software is open…
+
+**Reply to** · <https://x.com/i/status/1841130293497118734>
 
 **Reposted by** @tenstorrent · repost time unknown
 
@@ -24311,7 +24313,7 @@
 
 ## [@TheZvi · 2025-09-12T15:25:14+00:00](<https://x.com/i/status/1966523503974268933>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"1966522561501569024","modified_at":"1970-01-01T00:00:00.000Z","title":"Book Review: If Anyone Builds It, Everyone Dies"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/x0R4VcIkUy"],"post_id":"1966523503974268933","post_url":"https://x.com/i/status/1966523503974268933","posted_at":"2025-09-12T15:25:14+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"article":{"created_at":"2025-09-12T15:25:14.000Z","id":"1966522561501569024","modified_at":"2025-09-19T11:18:21.000Z","title":"Book Review: If Anyone Builds It, Everyone Dies"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/x0R4VcIkUy"],"post_id":"1966523503974268933","post_url":"https://x.com/i/status/1966523503974268933","posted_at":"2025-09-12T15:25:14+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/x0R4VcIkUy
@@ -25352,7 +25354,7 @@
 
 ## [@davidmanheim · 2025-09-21T15:10:49+00:00](<https://x.com/i/status/1969781366985298081>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"1969781366985298081","post_url":"https://x.com/i/status/1969781366985298081","posted_at":"2025-09-21T15:10:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"original","post_id":"1969778449746207006","post_url":"https://x.com/i/status/1969778449746207006","posted_at":"2025-09-21T14:59:13+00:00"},"quotes":"https://x.com/i/status/1969778449746207006","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"1969781366985298081","post_url":"https://x.com/i/status/1969781366985298081","posted_at":"2025-09-21T15:10:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"reply","post_id":"1969778449746207006","post_url":"https://x.com/i/status/1969778449746207006","posted_at":"2025-09-21T14:59:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1969422205139157136"},"quotes":"https://x.com/i/status/1969778449746207006","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > In case people didn't already know that some people working at AI labs, actively developing AI would prefer a multilateral end to AGI development, rather than continuing to build it, due to the risk of global catastrophe or extinction:
@@ -25365,6 +25367,8 @@
 
 <!-- radar-text quote_post.text -->
 > @So8res Certainly, I think it would be better if nobody was building AGI. I don't expect that to happen, though.
+
+**Reply to** · <https://x.com/i/status/1969422205139157136>
 
 ## [@ClassicalTheis · 2025-09-21T23:19:59+00:00](<https://x.com/i/status/1969904472416772207>)
 
@@ -31051,10 +31055,12 @@
 
 ## [@htihle · 2025-12-25T10:13:56+00:00](<https://x.com/i/status/2004133500493222278>)
 
-<!-- radar-post {"author":{"handle":"htihle","id":"229533071","name":"Håvard Ihle"},"kind":"repost","post_id":"2004133500493222278","post_url":"https://x.com/i/status/2004133500493222278","posted_at":"2025-12-25T10:13:56+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"htihle","id":"229533071","name":"Håvard Ihle"},"kind":"repost","post_id":"2004133500493222278","post_url":"https://x.com/i/status/2004133500493222278","posted_at":"2025-12-25T10:13:56+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1995952128507126214","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > @MIRIBerkeley I gave $1k, I think MIRI is a crucial voice!
+
+**Reply to** · <https://x.com/i/status/1995952128507126214>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -31769,12 +31775,14 @@
 
 ## [@MIRIBerkeley · 2025-12-29T22:46:49+00:00](<https://x.com/i/status/2005772521061433614>)
 
-<!-- radar-post {"author":{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},"kind":"repost","post_id":"2005772521061433614","post_url":"https://x.com/i/status/2005772521061433614","posted_at":"2025-12-29T22:46:49+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},"kind":"repost","post_id":"2005772521061433614","post_url":"https://x.com/i/status/2005772521061433614","posted_at":"2025-12-29T22:46:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2005772518951641482","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > And of course, to everyone who’s already donated, including the &amp;gt;100 first-time MIRI donors who gave during the fundraiser, thank you!
 >
 > If you’re looking for other ways to help, sharing this thread, or quote-posting it with why you chose to support us would mean a lot.
+
+**Reply to** · <https://x.com/i/status/2005772518951641482>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -42491,7 +42499,7 @@
 
 ## [@SluggyW · 2026-03-12T17:32:40+00:00](<https://x.com/i/status/2032147780362289401>)
 
-<!-- radar-post {"author":{"handle":"SluggyW","id":"1197529302759354368","name":"Alexander Slugworth ⏹️"},"kind":"repost","links":["https://t.co/Aosj6657xf"],"media":[{"height":826,"id":"2032147370637393920","type":"photo","url":"https://pbs.twimg.com/media/HDOjRE4WAAAP47q.png","width":873}],"post_id":"2032147780362289401","post_url":"https://x.com/i/status/2032147780362289401","posted_at":"2026-03-12T17:32:40+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"SluggyW","id":"1197529302759354368","name":"Alexander Slugworth ⏹️"},"kind":"repost","links":["https://t.co/Aosj6657xf"],"media":[{"height":826,"id":"2032147370637393920","type":"photo","url":"https://pbs.twimg.com/media/HDOjRE4WAAAP47q.png","width":873}],"post_id":"2032147780362289401","post_url":"https://x.com/i/status/2032147780362289401","posted_at":"2026-03-12T17:32:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2031907783176782056","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > @robbensinger When I heard him say this, I felt a bit of hope rise in my chest.
@@ -42499,6 +42507,8 @@
 > In some ways it felt even more surreal to see a sitting congressman retweet a video in which, if only briefly, Instrumental Convergence appears on a chalkboard.
 >
 > Love to see it. Amazed to see it. https://t.co/Aosj6657xf
+
+**Reply to** · <https://x.com/i/status/2031907783176782056>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -156713,10 +156723,12 @@
 
 ## [@WashTimesOpEd · 2026-11-26T03:36:16+00:00](<https://x.com/i/status/2125795750252572820>)
 
-<!-- radar-post {"author":{"handle":"WashTimesOpEd","id":"41207697","name":"Washington Times Opinion"},"kind":"repost","link_card":{"title":"The death of logic and sanity in Silicon Valley","url":"https://mrf.lu/2PnJh"},"links":["https://mrf.lu/2PnJh","https://t.co/6COBRsyUme"],"post_id":"2125795750252572820","post_url":"https://x.com/i/status/2125795750252572820","posted_at":"2026-11-26T03:36:16+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"WashTimesOpEd","id":"41207697","name":"Washington Times Opinion"},"kind":"repost","link_card":{"title":"The death of logic and sanity in Silicon Valley","url":"https://mrf.lu/2PnJh"},"links":["https://mrf.lu/2PnJh","https://t.co/6COBRsyUme"],"post_id":"2125795750252572820","post_url":"https://x.com/i/status/2125795750252572820","posted_at":"2026-11-26T03:36:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125795747060686872","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > @milesyu10 The death of logic and sanity in Silicon Valley @HudsonInstitute https://t.co/6COBRsyUme
+
+**Reply to** · <https://x.com/i/status/2125795747060686872>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -157858,10 +157870,12 @@
 
 ## [@oscredwin · 2026-11-26T17:21:03+00:00](<https://x.com/i/status/2126003313149894706>)
 
-<!-- radar-post {"author":{"handle":"oscredwin","id":"747617049199935488","name":"Andrew Rettek"},"kind":"repost","post_id":"2126003313149894706","post_url":"https://x.com/i/status/2126003313149894706","posted_at":"2026-11-26T17:21:03+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"oscredwin","id":"747617049199935488","name":"Andrew Rettek"},"kind":"repost","post_id":"2126003313149894706","post_url":"https://x.com/i/status/2126003313149894706","posted_at":"2026-11-26T17:21:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125999021332234430","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > @diviacaroline About half of the California Ubers I call refuse to take my kids.
+
+**Reply to** · <https://x.com/i/status/2125999021332234430>
 
 **Reposted by** @TheZvi · repost time unknown
 
@@ -184935,7 +184949,7 @@
 
 ## [@RatOrthodox · 2026-12-11T00:08:49+00:00](<https://x.com/i/status/2131179360136876146>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2131177576236523520","modified_at":"1970-01-01T00:00:00.000Z","title":"My current takes on the Daniela Amodei discourse"},"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","links":["https://t.co/BEMLKs9Gee","https://x.com/i/article/2131177576236523520"],"post_id":"2131179360136876146","post_url":"https://x.com/i/status/2131179360136876146","posted_at":"2026-12-11T00:08:49+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-11T00:08:49.000Z","id":"2131177576236523520","modified_at":"2026-12-11T00:57:18.000Z","title":"My current takes on the Daniela Amodei discourse"},"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","links":["https://t.co/BEMLKs9Gee","https://x.com/i/article/2131177576236523520"],"post_id":"2131179360136876146","post_url":"https://x.com/i/status/2131179360136876146","posted_at":"2026-12-11T00:08:49+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/BEMLKs9Gee
@@ -185797,6 +185811,20 @@
 **Links** · <https://t.co/tz7rIQFC8d>
 
 **Media** · <https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg>
+
+## [@jedeeai · 2026-12-11T08:50:17+00:00](<https://x.com/i/status/2131310592011149641>)
+
+<!-- radar-post {"author":{"handle":"jedeeai","id":"2027061126144704512","name":"琳小航"},"kind":"repost","links":["https://t.co/nHFZpew2gz"],"media":[{"duration":18.853,"format":"video/mp4","height":1280,"id":"2131310435257507840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131310435257507840/img/QyLKGmymxH1TGNDT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131310435257507840/vid/avc1/720x1280/Ww1NEmIVwsUSxlCQ.mp4","width":720}],"post_id":"2131310592011149641","post_url":"https://x.com/i/status/2131310592011149641","posted_at":"2026-12-11T08:50:17+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 卧槽！！
+> 这让我想起了周星驰的国产凌凌漆！哈哈 https://t.co/nHFZpew2gz
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/nHFZpew2gz>
+
+**Media** · <https://video.twimg.com/amplify_video/2131310435257507840/vid/avc1/720x1280/Ww1NEmIVwsUSxlCQ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131310435257507840/img/QyLKGmymxH1TGNDT.jpg>
 
 ## [@ChadJonesEcon · 2026-12-11T10:22:39+00:00](<https://x.com/i/status/2131333837313745374>)
 
