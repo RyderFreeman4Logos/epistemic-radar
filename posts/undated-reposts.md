@@ -19305,7 +19305,7 @@
 
 ## [@BobMurphyEcon · 2025-04-08T12:30:05+00:00](<https://x.com/i/status/1909584533470511449>)
 
-<!-- radar-post {"author":{"handle":"BobMurphyEcon","id":"389230624","name":"Robert P. Murphy"},"kind":"repost","post_id":"1909584533470511449","post_url":"https://x.com/i/status/1909584533470511449","posted_at":"2025-04-08T12:30:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JackPosobiec","id":"592730371","name":"Jack Posobiec"},"kind":"original","post_id":"1909259716070436895","post_url":"https://x.com/i/status/1909259716070436895","posted_at":"2025-04-07T14:59:23+00:00"},"quotes":"https://x.com/i/status/1909259716070436895","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"BobMurphyEcon","id":"389230624","name":"Robert P. Murphy"},"kind":"repost","post_id":"1909584533470511449","post_url":"https://x.com/i/status/1909584533470511449","posted_at":"2025-04-08T12:30:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JackPosobiec","id":"592730371","name":"Jolly Jack Posobiec 🌲"},"kind":"original","post_id":"1909259716070436895","post_url":"https://x.com/i/status/1909259716070436895","posted_at":"2025-04-07T14:59:23+00:00"},"quotes":"https://x.com/i/status/1909259716070436895","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > It's posts like these that made me think free-market economists haven't accomplished anything in the last 20 years. Nobody has ever warned, "Sure, tariffs help workers, but they hurt shareholders." No, the argument is that tariffs help a small group of workers, but hurt all consumers. Maybe that argument leaves out stuff you think is important (like national security), but this idea that economists have put "global efficiency" above "US workers" is ignoring the actual arguments.
@@ -182372,7 +182372,7 @@
 
 ## [@gtOSnz · 2026-12-09T19:45:21+00:00](<https://x.com/i/status/2130750667111444581>)
 
-<!-- radar-post {"author":{"handle":"gtOSnz","id":"2059207479263948800","name":"Gareth Tipene"},"kind":"repost","media":[{"height":589,"id":"2130750660408967168","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg","width":1077},{"height":1350,"id":"2130750660400513024","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg","width":1080}],"post_id":"2130750667111444581","post_url":"https://x.com/i/status/2130750667111444581","posted_at":"2026-12-09T19:45:21+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+<!-- radar-post {"author":{"handle":"gtOSnz","id":"2059207479263948800","name":"Gareth Tipene"},"kind":"repost","media":[{"height":589,"id":"2130750660408967168","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7qbAAA3rDm.jpg","width":1077},{"height":1350,"id":"2130750660400513024","type":"photo","url":"https://pbs.twimg.com/media/HZHyb7oaAAAakbk.jpg","width":1080}],"post_id":"2130750667111444581","post_url":"https://x.com/i/status/2130750667111444581","posted_at":"2026-12-09T19:45:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130057270394511530","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
 
 <!-- radar-text text -->
 > I’ve been using Infinitary to run my project crews for two full days so far and it’s been great.&#32;
@@ -182380,6 +182380,8 @@
 > I talk to Zex (my ChatGPT Dot), and it hands work to First Mate.&#32;
 >
 > We built a relay that shows what Zex sent and First Mate’s matched replies in an Infinitary pane. I can follow the handoff without copying messages between apps.
+
+**Reply to** · <https://x.com/i/status/2130057270394511530>
 
 **Reposted by** @kunchenguid · repost time unknown
 
@@ -183424,7 +183426,7 @@
 
 ## [@Zkm211 · 2026-12-10T02:59:30+00:00](<https://x.com/i/status/2130859928155996385>)
 
-<!-- radar-post {"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"repost","links":["https://t.co/jN2A7oxuZe","https://t.co/z1Wgu2aXEv","https://x.com/Zkm211/status/2128005436079255942?a=W_KY3ZjgAJRAEz5bIEY&s=20"],"media":[{"height":628,"id":"2130858760038162432","type":"photo","url":"https://pbs.twimg.com/media/HZJUwKKaoAAR7o-.jpg","width":2546},{"height":1236,"id":"2130859320145543168","type":"photo","url":"https://pbs.twimg.com/media/HZJVQwubAAAnVPh.jpg","width":1532}],"post_id":"2130859928155996385","post_url":"https://x.com/i/status/2130859928155996385","posted_at":"2026-12-10T02:59:30+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2127999084745330689","modified_at":"1970-01-01T00:00:00.000Z","title":"超详细｜个人开发者 AI App 上架国区合规指南"},"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"original","links":["https://t.co/aBOibFh3Bd","https://x.com/i/article/2127999084745330689"],"post_id":"2128005436079255942","post_url":"https://x.com/i/status/2128005436079255942","posted_at":"2026-12-02T05:56:47+00:00"},"quotes":"https://x.com/i/status/2128005436079255942","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"repost","links":["https://t.co/jN2A7oxuZe","https://t.co/z1Wgu2aXEv","https://x.com/Zkm211/status/2128005436079255942?a=W_KY3ZjgAJRAEz5bIEY&s=20"],"media":[{"height":628,"id":"2130858760038162432","type":"photo","url":"https://pbs.twimg.com/media/HZJUwKKaoAAR7o-.jpg","width":2546},{"height":1236,"id":"2130859320145543168","type":"photo","url":"https://pbs.twimg.com/media/HZJVQwubAAAnVPh.jpg","width":1532}],"post_id":"2130859928155996385","post_url":"https://x.com/i/status/2130859928155996385","posted_at":"2026-12-10T02:59:30+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-02T05:56:47.000Z","id":"2127999084745330689","modified_at":"2026-12-11T01:56:24.000Z","title":"超详细｜个人开发者 AI App 上架国区合规指南"},"author":{"handle":"Zkm211","id":"1791131699042267136","name":"Km"},"kind":"original","links":["https://t.co/aBOibFh3Bd","https://x.com/i/article/2127999084745330689"],"post_id":"2128005436079255942","post_url":"https://x.com/i/status/2128005436079255942","posted_at":"2026-12-02T05:56:47+00:00"},"quotes":"https://x.com/i/status/2128005436079255942","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > 终于 这个app合规都通过了
@@ -183703,10 +183705,12 @@
 
 ## [@de2525255579281 · 2026-12-10T07:07:40+00:00](<https://x.com/i/status/2130922381141319923>)
 
-<!-- radar-post {"author":{"handle":"de2525255579281","id":"1897137543323521024","name":"de"},"kind":"repost","links":["https://t.co/fTVH7K7mqk"],"media":[{"duration":50.766,"format":"video/mp4","height":1920,"id":"2130922104514330624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130922104514330624/img/fDJf8T6RC0Wveq9w.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130922104514330624/vid/avc1/1080x1920/swP8hHXX8XTEKiJj.mp4","width":1080}],"post_id":"2130922381141319923","post_url":"https://x.com/i/status/2130922381141319923","posted_at":"2026-12-10T07:07:40+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"author":{"handle":"de2525255579281","id":"1897137543323521024","name":"de"},"kind":"repost","links":["https://t.co/fTVH7K7mqk"],"media":[{"duration":50.766,"format":"video/mp4","height":1920,"id":"2130922104514330624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130922104514330624/img/fDJf8T6RC0Wveq9w.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130922104514330624/vid/avc1/1080x1920/swP8hHXX8XTEKiJj.mp4","width":1080}],"post_id":"2130922381141319923","post_url":"https://x.com/i/status/2130922381141319923","posted_at":"2026-12-10T07:07:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120682798071877905","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > @Pluvio9yte 来交作业了 https://t.co/fTVH7K7mqk
+
+**Reply to** · <https://x.com/i/status/2120682798071877905>
 
 **Reposted by** @Pluvio9yte · repost time unknown
 
@@ -183716,7 +183720,7 @@
 
 ## [@bozhou_ai · 2026-12-10T08:14:15+00:00](<https://x.com/i/status/2130939133535432908>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130936761039953920","modified_at":"1970-01-01T00:00:00.000Z","title":"教你如何判断你的住宅 IP 是不是真的"},"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["https://t.co/lJmeygX5p0","https://x.com/i/article/2130936761039953920"],"post_id":"2130939133535432908","post_url":"https://x.com/i/status/2130939133535432908","posted_at":"2026-12-10T08:14:15+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-10T08:14:15.000Z","id":"2130936761039953920","modified_at":"2026-12-10T08:14:15.000Z","title":"教你如何判断你的住宅 IP 是不是真的"},"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["https://t.co/lJmeygX5p0","https://x.com/i/article/2130936761039953920"],"post_id":"2130939133535432908","post_url":"https://x.com/i/status/2130939133535432908","posted_at":"2026-12-10T08:14:15+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/lJmeygX5p0
@@ -184425,7 +184429,7 @@
 
 ## [@Pengran1217 · 2026-12-10T15:58:44+00:00](<https://x.com/i/status/2131056025587560882>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2098639615708053507","modified_at":"1970-01-01T00:00:00.000Z","title":"老子给你们说代充，让你们知道你们为什么挣不了钱"},"author":{"handle":"Pengran1217","id":"1176268099","name":"Red Magic"},"kind":"repost","links":["https://t.co/zaPPXKqAas","https://x.com/i/article/2098639615708053507"],"post_id":"2131056025587560882","post_url":"https://x.com/i/status/2131056025587560882","posted_at":"2026-12-10T15:58:44+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-10T15:58:44.000Z","id":"2098639615708053507","modified_at":"2026-12-10T15:58:44.000Z","title":"老子给你们说代充，让你们知道你们为什么挣不了钱"},"author":{"handle":"Pengran1217","id":"1176268099","name":"Red Magic"},"kind":"repost","links":["https://t.co/zaPPXKqAas","https://x.com/i/article/2098639615708053507"],"post_id":"2131056025587560882","post_url":"https://x.com/i/status/2131056025587560882","posted_at":"2026-12-10T15:58:44+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/zaPPXKqAas
@@ -186215,6 +186219,17 @@
 **Reposted by** @karpathy · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZQryJiX0AA6zX8.jpg> · <https://pbs.twimg.com/media/HZQryJlXYAAdZ2M.jpg> · <https://pbs.twimg.com/media/HZQryJlXsAA7teR.jpg> · <https://pbs.twimg.com/media/HZQryJhXMAA-mto.jpg>
+
+## [@buomeng · 2026-12-11T13:18:44+00:00](<https://x.com/i/status/2131378150408085852>)
+
+<!-- radar-post {"author":{"handle":"buomeng","id":"3292702668","name":"三白"},"kind":"repost","post_id":"2131378150408085852","post_url":"https://x.com/i/status/2131378150408085852","posted_at":"2026-12-11T13:18:44+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> 说实话，我从来没想到能有一个 ADE 能解决 GPT 系列模型不说人话、啰嗦的问题，在用了一周 Infinitary @getinfinitary 之后，我觉得他们做到了，模型用堆叠卡片的形式来跟人交互这个想法简直是太棒了👍，导致我现在有点不想打开 Codex，除非是有一个专门的问题要开一个会话单独讨
+>
+> well done and thanks for the work @kunchenguid
+
+**Reposted by** @kunchenguid · repost time unknown
 
 ## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
 
