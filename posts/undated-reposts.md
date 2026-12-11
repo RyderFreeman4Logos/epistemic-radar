@@ -7602,12 +7602,14 @@
 
 ## [@skenzyme · 2024-01-16T14:02:35+00:00](<https://x.com/i/status/1747258046571839815>)
 
-<!-- radar-post {"author":{"handle":"skenzyme","id":"4099765941","name":"Sean Kelly 🪓"},"kind":"repost","links":["https://t.co/8bJuasBTT4"],"media":[{"height":1144,"id":"1747258041224044545","type":"photo","url":"https://pbs.twimg.com/media/GD-B7l4aoAE8D_D.jpg","width":1000}],"post_id":"1747258046571839815","post_url":"https://x.com/i/status/1747258046571839815","posted_at":"2024-01-16T14:02:35+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"skenzyme","id":"4099765941","name":"Sean Kelly 🪓"},"kind":"repost","links":["https://t.co/8bJuasBTT4"],"media":[{"height":1144,"id":"1747258041224044545","type":"photo","url":"https://pbs.twimg.com/media/GD-B7l4aoAE8D_D.jpg","width":1000}],"post_id":"1747258046571839815","post_url":"https://x.com/i/status/1747258046571839815","posted_at":"2024-01-16T14:02:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1746777623945167212","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @mrexits This kind of dense, walkable, mixed use urbanism is illegal to build in many American cities
 >
 > 9,950 people — footprint under SIX ACRES https://t.co/8bJuasBTT4
+
+**Reply to** · <https://x.com/i/status/1746777623945167212>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -8242,11 +8244,13 @@
 
 ## [@paleozoon · 2024-02-18T02:50:27+00:00](<https://x.com/i/status/1759047698768945223>)
 
-<!-- radar-post {"author":{"handle":"paleozoon","id":"1704907215159603201","name":"pimpans"},"kind":"repost","post_id":"1759047698768945223","post_url":"https://x.com/i/status/1759047698768945223","posted_at":"2024-02-18T02:50:27+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"paleozoon","id":"1704907215159603201","name":"pimpans"},"kind":"repost","post_id":"1759047698768945223","post_url":"https://x.com/i/status/1759047698768945223","posted_at":"2024-02-18T02:50:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1758986450018734224","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @Indian_Bronson Italians invented fascism as an excuse to make fashionable things like uniforms and architecture. Then Germans took all the aesthetic and inherent mediterranean irony out of it, ruining it completely.&#32;
 > What do you think fascism meant? Vibes? Parades? Well... yes.
+
+**Reply to** · <https://x.com/i/status/1758986450018734224>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -76950,7 +76954,7 @@
 
 ## [@DavidSKrueger · 2026-09-11T18:54:42+00:00](<https://x.com/i/status/2098485400923000840>)
 
-<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2098485400923000840","post_url":"https://x.com/i/status/2098485400923000840","posted_at":"2026-09-11T18:54:42+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2098478865631080448","modified_at":"1970-01-01T00:00:00.000Z","title":"How AI Might Kill Us All"},"author":{"handle":"ronbodkin","id":"18084072","name":"Ron Bodkin"},"kind":"original","links":["https://t.co/11CpCk7Min","https://x.com/i/article/2098478865631080448"],"post_id":"2098480553272238327","post_url":"https://x.com/i/status/2098480553272238327","posted_at":"2026-09-11T18:35:26+00:00"},"quotes":"https://x.com/i/status/2098480553272238327","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2098485400923000840","post_url":"https://x.com/i/status/2098485400923000840","posted_at":"2026-09-11T18:54:42+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-09-11T18:35:26.000Z","id":"2098478865631080448","modified_at":"2026-09-11T18:40:16.000Z","title":"How AI Might Kill Us All"},"author":{"handle":"ronbodkin","id":"18084072","name":"Ron Bodkin"},"kind":"original","links":["https://t.co/11CpCk7Min","https://x.com/i/article/2098478865631080448"],"post_id":"2098480553272238327","post_url":"https://x.com/i/status/2098480553272238327","posted_at":"2026-09-11T18:35:26+00:00"},"quotes":"https://x.com/i/status/2098480553272238327","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > This is a great, straightforward example scenario for one of the ways AI could kill us all, which I and co-authors dubbed "gradual disempowerment"!
@@ -77738,7 +77742,7 @@
 
 ## [@DavidSKrueger · 2026-09-12T18:47:38+00:00](<https://x.com/i/status/2098846013352296558>)
 
-<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","links":["https://ai-frontiers.org/articles/an-international-ai-slowdown-is-ready-whenever-politicians-are","https://t.co/OTRSJa5b6h","https://t.co/sqTlu06HeR"],"media":[{"height":958,"id":"2098840033604366336","type":"photo","url":"https://pbs.twimg.com/media/HSCT4_NbcAAgUtN.png","width":1634}],"post_id":"2098846013352296558","post_url":"https://x.com/i/status/2098846013352296558","posted_at":"2026-09-12T18:47:38+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","links":["https://ai-frontiers.org/articles/an-international-ai-slowdown-is-ready-whenever-politicians-are","https://t.co/OTRSJa5b6h","https://t.co/sqTlu06HeR"],"media":[{"height":958,"id":"2098840033604366336","type":"photo","url":"https://pbs.twimg.com/media/HSCT4_NbcAAgUtN.png","width":1634}],"post_id":"2098846013352296558","post_url":"https://x.com/i/status/2098846013352296558","posted_at":"2026-09-12T18:47:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2098846011246711205","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > "Whole lab inspections" are a recent proposal from @AdamK133 and @choussfwthat couldn't be simpler:&#32;
@@ -77746,6 +77750,8 @@
 > Instead of Dario's "embedded evaluators", why not give auditors from the US and China the access they need to be confident AI development is paused?
 >
 > https://t.co/OTRSJa5b6h https://t.co/sqTlu06HeR
+
+**Reply to** · <https://x.com/i/status/2098846011246711205>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
