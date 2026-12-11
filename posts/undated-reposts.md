@@ -12229,7 +12229,7 @@
 
 ## [@CACommonCause · 2024-09-20T21:31:15+00:00](<https://x.com/i/status/1837243147954573456>)
 
-<!-- radar-post {"author":{"handle":"CACommonCause","id":"50081203","name":"California Common Cause"},"kind":"repost","links":["https://t.co/KqW2Q2INTx"],"media":[{"duration":34.234,"format":"video/mp4","height":576,"id":"1837242567571951617","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1837242567571951617/pu/img/-YfySZqsFRdTQbZ2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1837242567571951617/pu/vid/avc1/1024x576/6eSsDWsYqAa2rBy5.mp4","width":1024}],"post_id":"1837243147954573456","post_url":"https://x.com/i/status/1837243147954573456","posted_at":"2024-09-20T21:31:15+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+<!-- radar-post {"author":{"handle":"CACommonCause","id":"50081203","name":"California Common Cause"},"kind":"repost","links":["https://t.co/KqW2Q2INTx"],"media":[{"duration":34.234,"format":"video/mp4","height":576,"id":"1837242567571951617","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1837242567571951617/pu/img/-YfySZqsFRdTQbZ2.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1837242567571951617/pu/vid/avc1/1024x576/6eSsDWsYqAa2rBy5.mp4","width":1024}],"post_id":"1837243147954573456","post_url":"https://x.com/i/status/1837243147954573456","posted_at":"2024-09-20T21:31:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1837243146213937226","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
 
 <!-- radar-text text -->
 > We don't need silver bullets. Many solutions to these issues are already written into the framework by Senators Blumenthal &amp;amp; Hawley:
@@ -12238,6 +12238,8 @@
 > 2. Should be required to embed hard-to-remove provenance data in AI-generated content
 >
 > 🧵 https://t.co/KqW2Q2INTx
+
+**Reply to** · <https://x.com/i/status/1837243146213937226>
 
 **Reposted by** @HumaneTech_ · repost time unknown
 
@@ -102420,10 +102422,12 @@
 
 ## [@Kwathomas0 · 2026-10-22T17:28:10+00:00](<https://x.com/i/status/2113321529484480623>)
 
-<!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2113321529484480623","post_url":"https://x.com/i/status/2113321529484480623","posted_at":"2026-10-22T17:28:10+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},"kind":"repost","post_id":"2113321529484480623","post_url":"https://x.com/i/status/2113321529484480623","posted_at":"2026-10-22T17:28:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113259300147929108","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > @ZachWeiner Don't worry, the defender bot swarm is smarter than the hacker bot swarm, and we can keep them from hacking us at LEAST 95% of the time if we ask nicely. For now anyway.
+
+**Reply to** · <https://x.com/i/status/2113259300147929108>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -112993,7 +112997,7 @@
 
 ## [@binancezh · 2026-11-03T14:58:56+00:00](<https://x.com/i/status/2117632624651125019>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2117631212034650112","modified_at":"1970-01-01T00:00:00.000Z","title":"2026年10月30日币安安全事件：调查初步发现与应对进展更新 "},"author":{"handle":"binancezh","id":"1451036242431262720","name":"币安Binance华语"},"kind":"repost","links":["https://t.co/y5veUhiqvX","https://x.com/i/article/2117631212034650112"],"post_id":"2117632624651125019","post_url":"https://x.com/i/status/2117632624651125019","posted_at":"2026-11-03T14:58:56+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-03T14:58:56.000Z","id":"2117631212034650112","modified_at":"2026-11-03T15:28:01.000Z","title":"2026年10月30日币安安全事件：调查初步发现与应对进展更新 "},"author":{"handle":"binancezh","id":"1451036242431262720","name":"币安Binance华语"},"kind":"repost","links":["https://t.co/y5veUhiqvX","https://x.com/i/article/2117631212034650112"],"post_id":"2117632624651125019","post_url":"https://x.com/i/status/2117632624651125019","posted_at":"2026-11-03T14:58:56+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/y5veUhiqvX
@@ -144973,12 +144977,14 @@
 
 ## [@kunchenguid · 2026-11-22T03:05:56+00:00](<https://x.com/i/status/2124338563932442781>)
 
-<!-- radar-post {"author":{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"},"kind":"repost","post_id":"2124338563932442781","post_url":"https://x.com/i/status/2124338563932442781","posted_at":"2026-11-22T03:05:56+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+<!-- radar-post {"author":{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"},"kind":"repost","post_id":"2124338563932442781","post_url":"https://x.com/i/status/2124338563932442781","posted_at":"2026-11-22T03:05:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124265732540387418","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
 
 <!-- radar-text text -->
 > can you confirm this greenlight includes using one orchestrator thread running claude that automate spawning child agy sessions without user interaction?
 >
 > if this is the truth, then the official TOS and a lot of the google developer forum responses are misinformation, because they contradict
+
+**Reply to** · <https://x.com/i/status/2124265732540387418>
 
 **Reposted by** @kunchenguid · repost time unknown
 
@@ -147909,12 +147915,14 @@
 
 ## [@ShanghaoJin · 2026-11-23T10:47:28+00:00](<https://x.com/i/status/2124817098316959819>)
 
-<!-- radar-post {"author":{"handle":"ShanghaoJin","id":"858124064476479488","name":"Herman Jin"},"kind":"repost","post_id":"2124817098316959819","post_url":"https://x.com/i/status/2124817098316959819","posted_at":"2026-11-23T10:47:28+00:00","repost_time":null,"reposted_by":[{"handle":"rickawsb","id":"930159781729333249","name":"rick awsb ($people, $people)"}]} -->
+<!-- radar-post {"author":{"handle":"ShanghaoJin","id":"858124064476479488","name":"Herman Jin"},"kind":"repost","post_id":"2124817098316959819","post_url":"https://x.com/i/status/2124817098316959819","posted_at":"2026-11-23T10:47:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124735779717148775","repost_time":null,"reposted_by":[{"handle":"rickawsb","id":"930159781729333249","name":"rick awsb ($people, $people)"}]} -->
 
 <!-- radar-text text -->
 > @rickawsb 市场有三大泡沫：
 >
 > 消费、医疗、空AI
+
+**Reply to** · <https://x.com/i/status/2124735779717148775>
 
 **Reposted by** @rickawsb · repost time unknown
 
@@ -162676,7 +162684,7 @@
 
 ## [@ElliotGlazer · 2026-11-30T13:33:28+00:00](<https://x.com/i/status/2127395591546429725>)
 
-<!-- radar-post {"author":{"handle":"ElliotGlazer","id":"1855096503993556992","name":"Elliot Glazer"},"kind":"repost","post_id":"2127395591546429725","post_url":"https://x.com/i/status/2127395591546429725","posted_at":"2026-11-30T13:33:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IOHK_Charles","id":"1376161898","name":"Charles Hoskinson"},"kind":"original","post_id":"2127227993705845242","post_url":"https://x.com/i/status/2127227993705845242","posted_at":"2026-11-30T02:27:30+00:00"},"quotes":"https://x.com/i/status/2127227993705845242","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"ElliotGlazer","id":"1855096503993556992","name":"Elliot Glazer"},"kind":"repost","post_id":"2127395591546429725","post_url":"https://x.com/i/status/2127395591546429725","posted_at":"2026-11-30T13:33:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IOHK_Charles","id":"1376161898","name":"Charles Hoskinson"},"kind":"reply","post_id":"2127227993705845242","post_url":"https://x.com/i/status/2127227993705845242","posted_at":"2026-11-30T02:27:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127225711911973028"},"quotes":"https://x.com/i/status/2127227993705845242","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings” didn’t need this failed attempt at “responsible disclosure.”
@@ -162691,6 +162699,8 @@
 
 <!-- radar-text quote_post.text -->
 > @XLM_SYNAGOGUE I can't say much more until it can be responsibly disclosed to the relevant parties
+
+**Reply to** · <https://x.com/i/status/2127225711911973028>
 
 ## [@JonatanDimotta · 2026-11-30T13:36:17+00:00](<https://x.com/i/status/2127396300433891367>)
 
@@ -164604,7 +164614,7 @@
 
 ## [@SuSu698822 · 2026-12-01T15:51:06+00:00](<https://x.com/i/status/2127792615206846971>)
 
-<!-- radar-post {"author":{"handle":"SuSu698822","id":"1934618963725754368","name":"LofiSu"},"kind":"repost","link_card":{"title":"Building always-on agents","url":"https://claude.com/resources/articles/building-always-on-agents"},"links":["https://claude.com/resources/articles/building-always-on-agents","https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools","https://t.co/A6kLdnHb7c","https://t.co/HsUETgzopO","https://t.co/MaGBNkVWXv","https://t.co/OOHecuuCL8","https://t.co/hZwYGylDHg","https://t.co/mEPeoqqHMR","https://t.co/okb06yfJe8","https://t.co/ra1eeBu0zH","https://t.co/uoSnhkLFNy","https://t.co/urSHNKe73V","https://t.co/y3IkcNl2iw","https://www.anthropic.com/engineering","https://www.anthropic.com/engineering/building-effective-agents","https://www.anthropic.com/engineering/code-execution-with-mcp","https://www.anthropic.com/engineering/contextual-retrieval","https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents","https://www.anthropic.com/engineering/multi-agent-research-system","https://www.anthropic.com/research/effective-harnesses-for-long-running-agents","https://www.anthropic.com/research/harness-design-long-running-apps","https://www.anthropic.com/research/managed-agents"],"post_id":"2127792615206846971","post_url":"https://x.com/i/status/2127792615206846971","posted_at":"2026-12-01T15:51:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"SuSu698822","id":"1934618963725754368","name":"LofiSu"},"kind":"repost","link_card":{"title":"Building always-on agents: agentic AI architecture","url":"https://claude.com/resources/articles/building-always-on-agents"},"links":["https://claude.com/resources/articles/building-always-on-agents","https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools","https://t.co/A6kLdnHb7c","https://t.co/HsUETgzopO","https://t.co/MaGBNkVWXv","https://t.co/OOHecuuCL8","https://t.co/hZwYGylDHg","https://t.co/mEPeoqqHMR","https://t.co/okb06yfJe8","https://t.co/ra1eeBu0zH","https://t.co/uoSnhkLFNy","https://t.co/urSHNKe73V","https://t.co/y3IkcNl2iw","https://www.anthropic.com/engineering","https://www.anthropic.com/engineering/building-effective-agents","https://www.anthropic.com/engineering/code-execution-with-mcp","https://www.anthropic.com/engineering/contextual-retrieval","https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents","https://www.anthropic.com/engineering/multi-agent-research-system","https://www.anthropic.com/research/effective-harnesses-for-long-running-agents","https://www.anthropic.com/research/harness-design-long-running-apps","https://www.anthropic.com/research/managed-agents"],"post_id":"2127792615206846971","post_url":"https://x.com/i/status/2127792615206846971","posted_at":"2026-12-01T15:51:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 完整整理了Anthropic的Agent Infra 技术阅读路线：从 Always-on Agent 到生产级 Runtime
@@ -164719,10 +164729,10 @@
 
 **Reposted by** @dotey · repost time unknown
 
-**Building always-on agents**
+**Building always-on agents: agentic AI architecture**
 
 <!-- radar-text link_card.description -->
-> Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.
+> Learn the agentic AI architecture behind always-on agents: an event inbox, timers, memory, permissions, and an outbox, and how they fit together in one cycle.
 
 **Links** · <https://claude.com/resources/articles/building-always-on-agents> · <https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools> · <https://t.co/A6kLdnHb7c> · <https://t.co/HsUETgzopO> · <https://t.co/MaGBNkVWXv> · <https://t.co/OOHecuuCL8> · <https://t.co/hZwYGylDHg> · <https://t.co/mEPeoqqHMR> · <https://t.co/okb06yfJe8> · <https://t.co/ra1eeBu0zH> · <https://t.co/uoSnhkLFNy> · <https://t.co/urSHNKe73V> · <https://t.co/y3IkcNl2iw> · <https://www.anthropic.com/engineering> · <https://www.anthropic.com/engineering/building-effective-agents> · <https://www.anthropic.com/engineering/code-execution-with-mcp> · <https://www.anthropic.com/engineering/contextual-retrieval> · <https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents> · <https://www.anthropic.com/engineering/multi-agent-research-system> · <https://www.anthropic.com/research/effective-harnesses-for-long-running-agents> · <https://www.anthropic.com/research/harness-design-long-running-apps> · <https://www.anthropic.com/research/managed-agents>
 
@@ -184199,7 +184209,7 @@
 
 ## [@scaling01 · 2026-12-11T00:41:20+00:00](<https://x.com/i/status/2131187544968851678>)
 
-<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/NDjId0fSft"],"media":[{"height":188,"id":"2131187522008915968","type":"photo","url":"https://pbs.twimg.com/media/HZN_wn8WIAAnbBT.jpg","width":981}],"post_id":"2131187544968851678","post_url":"https://x.com/i/status/2131187544968851678","posted_at":"2026-12-11T00:41:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://t.co/BO6WihhpOx"],"media":[{"height":1039,"id":"2131186654853341185","type":"photo","url":"https://pbs.twimg.com/media/HZN\u002d\u002dJiWIAERdpY.jpg","width":898}],"post_id":"2131186725783499196","post_url":"https://x.com/i/status/2131186725783499196","posted_at":"2026-12-11T00:38:05+00:00"},"quotes":"https://x.com/i/status/2131186725783499196","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/NDjId0fSft"],"media":[{"height":188,"id":"2131187522008915968","type":"photo","url":"https://pbs.twimg.com/media/HZN_wn8WIAAnbBT.jpg","width":981}],"post_id":"2131187544968851678","post_url":"https://x.com/i/status/2131187544968851678","posted_at":"2026-12-11T00:41:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131186725783499196","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Anthropic sees a rogue internal deployment as the highest-risk pathway to catastrophic harm https://t.co/NDjId0fSft
@@ -184211,17 +184221,6 @@
 **Links** · <https://t.co/NDjId0fSft>
 
 **Media** · <https://pbs.twimg.com/media/HZN_wn8WIAAnbBT.jpg>
-
-**Quoted post** · @scaling01
-
-<!-- radar-text quote_post.text -->
-> Anthropic just released their new December risk report:
->
-> "we no longer believe our arguments support “very low” risk, and instead believe the arguments support a  designation of “low” risk" https://t.co/BO6WihhpOx
-
-**Links** · <https://t.co/BO6WihhpOx>
-
-**Media** · <https://pbs.twimg.com/media/HZN--JiWIAERdpY.jpg>
 
 ## [@tenobrus · 2026-12-11T00:54:27+00:00](<https://x.com/i/status/2131190842098692241>)
 
