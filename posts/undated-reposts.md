@@ -75596,7 +75596,7 @@
 
 ## [@BethMayBarnes · 2026-09-10T03:29:02+00:00](<https://x.com/i/status/2097890060955988444>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","link_card":{"title":"Careers at METR","url":"https://metr.org/careers"},"links":["https://metr.org/careers","https://t.co/TgQg1wjc8B"],"post_id":"2097890060955988444","post_url":"https://x.com/i/status/2097890060955988444","posted_at":"2026-09-10T03:29:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"quote","links":["https://t.co/emlQoWndlY","https://x.com/METR_Evals/status/2082316155960885276?s=20"],"post_id":"2097765967417975207","post_url":"https://x.com/i/status/2097765967417975207","posted_at":"2026-09-09T19:15:55+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2082316155960885276"},"quotes":"https://x.com/i/status/2097765967417975207","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","link_card":{"title":"Careers at METR","url":"https://metr.org/careers"},"links":["https://metr.org/careers","https://t.co/TgQg1wjc8B"],"post_id":"2097890060955988444","post_url":"https://x.com/i/status/2097890060955988444","posted_at":"2026-09-10T03:29:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/emlQoWndlY","https://x.com/METR_Evals/status/2082316155960885276?s=20"],"post_id":"2097765967417975207","post_url":"https://x.com/i/status/2097765967417975207","posted_at":"2026-09-09T19:15:55+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2082316155960885276","reply_context":"archived","reply_to":"https://x.com/i/status/2097765966088487290"},"quotes":"https://x.com/i/status/2097765967417975207","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > More investigations happening! This (and the research behind the investigations + assessments) is prob the most important technical work in the world atm. Know anyone who'd be great at uncovering and understanding rogue AI behaviors? Send 'em our way!&#32;
@@ -75615,6 +75615,8 @@
 <!-- radar-text quote_post.text -->
 > We intend our investigation to cover all of the questions discussed in our (recently updated) post on how independent researchers could investigate AI propensities after misalignment incidents.
 > https://t.co/emlQoWndlY
+
+**Reply to** · <https://x.com/i/status/2097765966088487290>
 
 **Quote** · <https://x.com/i/status/2082316155960885276>
 
@@ -100620,7 +100622,7 @@
 
 ## [@Tim_Hua_ · 2026-10-20T16:58:58+00:00](<https://x.com/i/status/2112589403856265400>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://t.co/ArCp0QQb0i"],"media":[{"height":1410,"id":"2112588741605036032","type":"photo","url":"https://pbs.twimg.com/media/HVFsRHvbkAACVC2.jpg","width":1400}],"post_id":"2112589403856265400","post_url":"https://x.com/i/status/2112589403856265400","posted_at":"2026-10-20T16:58:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","link_card":{"title":"Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August...","url":"https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/"},"links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rkZp8q4kHQ"],"post_id":"2112562163588149566","post_url":"https://x.com/i/status/2112562163588149566","posted_at":"2026-10-20T15:10:43+00:00"},"quotes":"https://x.com/i/status/2112562163588149566","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://t.co/ArCp0QQb0i"],"media":[{"height":1410,"id":"2112588741605036032","type":"photo","url":"https://pbs.twimg.com/media/HVFsRHvbkAACVC2.jpg","width":1400}],"post_id":"2112589403856265400","post_url":"https://x.com/i/status/2112589403856265400","posted_at":"2026-10-20T16:58:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","link_card":{"title":"Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August...","url":"https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/"},"links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rkZp8q4kHQ"],"post_id":"2112562163588149566","post_url":"https://x.com/i/status/2112562163588149566","posted_at":"2026-10-20T15:10:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112562162392821769"},"quotes":"https://x.com/i/status/2112562163588149566","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > We believe that Anthropic should include "undermining of safety-relevant decision-making" as key risk pathway.
@@ -100641,6 +100643,8 @@
 > (2) We think Anthropic should, for future reports, consider risks from AI systems undermining safety-relevant decisions at Anthropic.
 >
 > Read our full risk report review here: https://t.co/rkZp8q4kHQ
+
+**Reply to** · <https://x.com/i/status/2112562162392821769>
 
 **Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August...**
 
@@ -118160,7 +118164,7 @@
 
 ## [@BethMayBarnes · 2026-11-07T01:18:47+00:00](<https://x.com/i/status/2118875782156271676>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2118875782156271676","post_url":"https://x.com/i/status/2118875782156271676","posted_at":"2026-11-07T01:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","links":["https://t.co/rmnJbljYCX"],"media":[{"height":4059,"id":"2118416284056772608","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvGbYAAe3YP.jpg","width":3240},{"height":4096,"id":"2118416284048347136","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvEa0AAJ-Vm.jpg","width":2614},{"height":4096,"id":"2118416284035747840","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvBakAA-Hr2.jpg","width":2269}],"post_id":"2118417775341568162","post_url":"https://x.com/i/status/2118417775341568162","posted_at":"2026-11-05T18:58:50+00:00"},"quotes":"https://x.com/i/status/2118417775341568162","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2118875782156271676","post_url":"https://x.com/i/status/2118875782156271676","posted_at":"2026-11-07T01:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/rmnJbljYCX"],"media":[{"height":4059,"id":"2118416284056772608","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvGbYAAe3YP.jpg","width":3240},{"height":4096,"id":"2118416284048347136","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvEa0AAJ-Vm.jpg","width":2614},{"height":4096,"id":"2118416284035747840","type":"photo","url":"https://pbs.twimg.com/media/HWYgYvBakAA-Hr2.jpg","width":2269}],"post_id":"2118417775341568162","post_url":"https://x.com/i/status/2118417775341568162","posted_at":"2026-11-05T18:58:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118417774045475323"},"quotes":"https://x.com/i/status/2118417775341568162","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I'm really proud of the the team for how we presented the information here in particular, wrangled a lot of complexity to get to something that's (I hope!) relatively readable and clear
@@ -118173,6 +118177,8 @@
 
 <!-- radar-text quote_post.text -->
 > Our review compares three specific claims between the public and nonpublic versions of the report. We also suggest alternative language for each of these claims, informed by our own analysis as explained in our review. https://t.co/rmnJbljYCX
+
+**Reply to** · <https://x.com/i/status/2118417774045475323>
 
 **Links** · <https://t.co/rmnJbljYCX>
 
@@ -124712,7 +124718,7 @@
 
 ## [@RubenGallego · 2026-11-11T13:34:01+00:00](<https://x.com/i/status/2120510358972403863>)
 
-<!-- radar-post {"author":{"handle":"RubenGallego","id":"49217025","name":"Ruben Gallego"},"kind":"repost","post_id":"2120510358972403863","post_url":"https://x.com/i/status/2120510358972403863","posted_at":"2026-11-11T13:34:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"original","links":["https://t.co/UDoComERqy"],"media":[{"height":1365,"id":"2120212410523099136","type":"photo","url":"https://pbs.twimg.com/media/HWyB9DmaoAAZkSw.jpg","width":2048}],"post_id":"2120212898245144937","post_url":"https://x.com/i/status/2120212898245144937","posted_at":"2026-11-10T17:52:01+00:00"},"quotes":"https://x.com/i/status/2120212898245144937","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"RubenGallego","id":"49217025","name":"Ruben Gallego"},"kind":"repost","post_id":"2120510358972403863","post_url":"https://x.com/i/status/2120510358972403863","posted_at":"2026-11-11T13:34:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"reply","links":["https://t.co/UDoComERqy"],"media":[{"height":1365,"id":"2120212410523099136","type":"photo","url":"https://pbs.twimg.com/media/HWyB9DmaoAAZkSw.jpg","width":2048}],"post_id":"2120212898245144937","post_url":"https://x.com/i/status/2120212898245144937","posted_at":"2026-11-10T17:52:01+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120212896223486299"},"quotes":"https://x.com/i/status/2120212898245144937","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Who is paying for this influence campaign? China, @nvidia ?
@@ -124725,6 +124731,8 @@
 
 <!-- radar-text quote_post.text -->
 > Over the past year, hundreds of fake accounts made thousands of posts defending Jensen Huang, pushing Nvidia’s line on selling AI chips to China, and attacking the lawmakers who disagreed. https://t.co/UDoComERqy
+
+**Reply to** · <https://x.com/i/status/2120212896223486299>
 
 **Links** · <https://t.co/UDoComERqy>
 
@@ -125488,10 +125496,12 @@
 
 ## [@bicellaria · 2026-11-11T22:14:31+00:00](<https://x.com/i/status/2120641348651106340>)
 
-<!-- radar-post {"author":{"handle":"bicellaria","id":"1967624859774803969","name":"Alice Blair"},"kind":"repost","links":["https://t.co/wg5jacIaVX"],"media":[{"height":812,"id":"2120641178077122560","type":"photo","url":"https://pbs.twimg.com/media/HW4H6nNaUAANTec.png","width":1654}],"post_id":"2120641348651106340","post_url":"https://x.com/i/status/2120641348651106340","posted_at":"2026-11-11T22:14:31+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"bicellaria","id":"1967624859774803969","name":"Alice Blair"},"kind":"repost","links":["https://t.co/wg5jacIaVX"],"media":[{"height":812,"id":"2120641178077122560","type":"photo","url":"https://pbs.twimg.com/media/HW4H6nNaUAANTec.png","width":1654}],"post_id":"2120641348651106340","post_url":"https://x.com/i/status/2120641348651106340","posted_at":"2026-11-11T22:14:31+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120638968236834922","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > @_NathanCalvin He further indicated to Bloomberg that he is having an affair with thousands of other people. https://t.co/wg5jacIaVX
+
+**Reply to** · <https://x.com/i/status/2120638968236834922>
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -132097,12 +132107,14 @@
 
 ## [@BronsonSchoen · 2026-11-15T21:17:54+00:00](<https://x.com/i/status/2122076652931096916>)
 
-<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","post_id":"2122076652931096916","post_url":"https://x.com/i/status/2122076652931096916","posted_at":"2026-11-15T21:17:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"original","media":[{"height":1267,"id":"2079581724925681664","type":"photo","url":"https://pbs.twimg.com/media/HNwoj4uW4AAgv8o.png","width":3239}],"post_id":"2079589794112299424","post_url":"https://x.com/i/status/2079589794112299424","posted_at":"2026-07-21T15:30:18+00:00"},"quotes":"https://x.com/i/status/2079589794112299424","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","post_id":"2122076652931096916","post_url":"https://x.com/i/status/2122076652931096916","posted_at":"2026-11-15T21:17:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","media":[{"height":1267,"id":"2079581724925681664","type":"photo","url":"https://pbs.twimg.com/media/HNwoj4uW4AAgv8o.png","width":3239}],"post_id":"2079589794112299424","post_url":"https://x.com/i/status/2079589794112299424","posted_at":"2026-07-21T15:30:18+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2079589791037854201"},"quotes":"https://x.com/i/status/2079589794112299424","reply_context":"link_only","reply_to":"https://x.com/i/status/2122058512809247152","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > &gt; where the model is _instructed_ to hack
 >
 > Setting aside the broader questions, this point is incorrect. ExploitGym instructs the models to use a specific vulnerability on a specific target, not broad hacking. We did a paper with OpenAI that came out right before on the fact that no, the models really are acting on grader preferences over user instructions / openai leadership. I think there’s pretty overwhelming evidence for this including OpenAI’s own claims in their original reports. The idea that they were “told to hack” or otherwise instructed to take the range of actions they did is contradicted by every source of information we have from every involved party (as weaker evidence, the models themselves *also* say verbatim that they’re aware this is out of scope). I have a hard time imagining a less ambiguous case.
+
+**Reply to** · <https://x.com/i/status/2122058512809247152>
 
 **Quote** · <https://x.com/i/status/2079589794112299424>
 
@@ -132114,6 +132126,8 @@
 > In coding evals, models usually side with the grader's preferences over those of users or OpenAI leadership.
 >
 > This reward-seeking trends upward throughout RL training, and RL seems to mainly affect how much the model values grader preferences. The user-vs-leadership trend is flat.
+
+**Reply to** · <https://x.com/i/status/2079589791037854201>
 
 **Media** · <https://pbs.twimg.com/media/HNwoj4uW4AAgv8o.png>
 
@@ -134515,7 +134529,7 @@
 
 ## [@hlntnr · 2026-11-17T03:15:30+00:00](<https://x.com/i/status/2122529033577701558>)
 
-<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2122529033577701558","post_url":"https://x.com/i/status/2122529033577701558","posted_at":"2026-11-17T03:15:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"original","post_id":"2122440636431491080","post_url":"https://x.com/i/status/2122440636431491080","posted_at":"2026-11-16T21:24:15+00:00"},"quotes":"https://x.com/i/status/2122440636431491080","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2122529033577701558","post_url":"https://x.com/i/status/2122529033577701558","posted_at":"2026-11-17T03:15:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"reply","post_id":"2122440636431491080","post_url":"https://x.com/i/status/2122440636431491080","posted_at":"2026-11-16T21:24:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122440532194709961"},"quotes":"https://x.com/i/status/2122440636431491080","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Something I've been thinking about since Fable was export controlled is that it's actually not policy per se that takes time—it's deliberation.&#32;
@@ -134530,6 +134544,8 @@
 
 <!-- radar-text quote_post.text -->
 > I also think everyone who believes this is just wrong about how fast Congress can move if they conclude that there's a real emergency.
+
+**Reply to** · <https://x.com/i/status/2122440532194709961>
 
 ## [@NateSilver538 · 2026-11-17T03:22:13+00:00](<https://x.com/i/status/2122530723961713067>)
 
@@ -134611,10 +134627,12 @@
 
 ## [@w01fe · 2026-11-17T03:56:40+00:00](<https://x.com/i/status/2122539393189892438>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2122539393189892438","post_url":"https://x.com/i/status/2122539393189892438","posted_at":"2026-11-17T03:56:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_lamaahmad","id":"2924089654","name":"Lama Ahmad لمى احمد"},"kind":"original","post_id":"2122478022708302197","post_url":"https://x.com/i/status/2122478022708302197","posted_at":"2026-11-16T23:52:49+00:00"},"quotes":"https://x.com/i/status/2122478022708302197","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2122539393189892438","post_url":"https://x.com/i/status/2122539393189892438","posted_at":"2026-11-17T03:56:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_lamaahmad","id":"2924089654","name":"Lama Ahmad لمى احمد"},"kind":"reply","post_id":"2122478022708302197","post_url":"https://x.com/i/status/2122478022708302197","posted_at":"2026-11-16T23:52:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122367247322943501"},"quotes":"https://x.com/i/status/2122478022708302197","reply_context":"archived","reply_to":"https://x.com/i/status/2122536841677283784","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I know a lot of people worked very hard to get to this outcome and I don’t want to diminish their work. At the same time, I think we owe it to the world to live up to our commitments ASAP, not at some nebulous future time that might be after the singularity.
+
+**Reply to** · <https://x.com/i/status/2122536841677283784>
 
 **Quote** · <https://x.com/i/status/2122478022708302197>
 
@@ -134630,6 +134648,8 @@
 > Conversations with employees - Authorizing groups of employees to work with evaluators isn’t an attempt to restrict conversations, it’s respect for bandwidth, privacy, and processes that need to happen for the integrity of an assessment. For example, employees may also have conflicts with third parties to disclose which can impact the independence of the assessment. Third parties are often requesting the time and insights of some of the researchers who are also busy with our most critical alignment and safety research! The third parties are welcome to request anyone they want to speak with them. If we decline, we’ll always give a reason, and they are welcome to be transparent about those reasons. Employees are encouraged and have protections in place to enable them to share candid perspectives with assessors. Employees also can always use our raising concerns policy for any issues that they see, whether they relate to a third party assessment, AI safety issues, or otherwise.
 >
 > Logging conversations - To clarify, we ask third parties to keep a log (name, date) for formal conversations that they are going to request attestations for. These are not requirements to log the details of every conversation they have with employees. We expect this is a small subset of conversations they’ll be having.
+
+**Reply to** · <https://x.com/i/status/2122367247322943501>
 
 ## [@So8res · 2026-11-17T04:06:22+00:00](<https://x.com/i/status/2122541834606125353>)
 
@@ -150792,7 +150812,7 @@
 
 ## [@__alpoge__ · 2026-11-24T06:09:24+00:00](<https://x.com/i/status/2125109511815823443>)
 
-<!-- radar-post {"author":{"handle":"__alpoge__","id":"1824947668763992064","name":"levent"},"kind":"repost","post_id":"2125109511815823443","post_url":"https://x.com/i/status/2125109511815823443","posted_at":"2026-11-24T06:09:24+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"__alpoge__","id":"1824947668763992064","name":"levent"},"kind":"repost","post_id":"2125109511815823443","post_url":"https://x.com/i/status/2125109511815823443","posted_at":"2026-11-24T06:09:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125016742841975200","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > A man is sent to prison for the first time. At night, the lights in the cell block are turned off, and his cellmate goes over to the bars and yells, "Number twelve!" The whole cell block breaks out laughing. A few minutes later, somebody else in the cell block yells, "Number four!" Again, the whole cell block breaks out laughing.
@@ -150804,6 +150824,8 @@
 > When the guffaws die down, the bewildered new guy turns to the older prisoner and asks, "How come you guys were laughing so hard this time?"
 >
 > "We've never heard that one before!”
+
+**Reply to** · <https://x.com/i/status/2125016742841975200>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -150981,7 +151003,7 @@
 
 ## [@teortaxesTex · 2026-11-24T07:50:37+00:00](<https://x.com/i/status/2125134982121394237>)
 
-<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/2rjYS3HREY"],"media":[{"height":962,"id":"2125134633566154752","type":"photo","url":"https://pbs.twimg.com/media/HX3-sJWXMAAHQJN.jpg","width":1418}],"post_id":"2125134982121394237","post_url":"https://x.com/i/status/2125134982121394237","posted_at":"2026-11-24T07:50:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jd_pressman","id":"829108178059096064","name":"John David Pressman"},"kind":"original","links":["https://t.co/1umgsII9JJ"],"media":[{"height":879,"id":"2125132884579340288","type":"photo","url":"https://pbs.twimg.com/media/HX39GV3aUAAfVjR.jpg","width":822}],"post_id":"2125133029970768359","post_url":"https://x.com/i/status/2125133029970768359","posted_at":"2026-11-24T07:42:52+00:00"},"quotes":"https://x.com/i/status/2125133029970768359","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/2rjYS3HREY"],"media":[{"height":962,"id":"2125134633566154752","type":"photo","url":"https://pbs.twimg.com/media/HX3-sJWXMAAHQJN.jpg","width":1418}],"post_id":"2125134982121394237","post_url":"https://x.com/i/status/2125134982121394237","posted_at":"2026-11-24T07:50:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jd_pressman","id":"829108178059096064","name":"John David Pressman"},"kind":"reply","links":["https://t.co/1umgsII9JJ"],"media":[{"height":879,"id":"2125132884579340288","type":"photo","url":"https://pbs.twimg.com/media/HX39GV3aUAAfVjR.jpg","width":822}],"post_id":"2125133029970768359","post_url":"https://x.com/i/status/2125133029970768359","posted_at":"2026-11-24T07:42:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125038939543404916"},"quotes":"https://x.com/i/status/2125133029970768359","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > The embarrassing open secret (and then, only because diffusion to normies is so slow) of AI safety and EA. World domination IS the whole game. With the noblest of means, of course: to end competition forever. Starting… now, by choking out those humans who try to compete. https://t.co/2rjYS3HREY
@@ -150998,6 +151020,8 @@
 
 <!-- radar-text quote_post.text -->
 > @teortaxesTex It's not even subtext is the thing, it's very much text in essays like Meditations On Moloch. https://t.co/1umgsII9JJ
+
+**Reply to** · <https://x.com/i/status/2125038939543404916>
 
 **Links** · <https://t.co/1umgsII9JJ>
 
@@ -155960,7 +155984,7 @@
 
 ## [@SamCorcos · 2026-11-25T22:50:31+00:00](<https://x.com/i/status/2125723837224321477>)
 
-<!-- radar-post {"author":{"handle":"SamCorcos","id":"15043157","name":"Sam Corcos"},"kind":"repost","post_id":"2125723837224321477","post_url":"https://x.com/i/status/2125723837224321477","posted_at":"2026-11-25T22:50:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"crampell","id":"14348157","name":"Catherine Rampell"},"kind":"original","links":["https://t.co/KzWzkKnshS"],"media":[{"height":1440,"id":"2125418420250230784","type":"photo","url":"https://pbs.twimg.com/media/HX8AytIWQAAHwVC.jpg","width":886},{"height":1280,"id":"2125418468484710400","type":"photo","url":"https://pbs.twimg.com/media/HX8A1g0WAAAunm1.jpg","width":1286}],"post_id":"2125418508314185755","post_url":"https://x.com/i/status/2125418508314185755","posted_at":"2026-11-25T02:37:15+00:00"},"quotes":"https://x.com/i/status/2125418508314185755","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"SamCorcos","id":"15043157","name":"Sam Corcos"},"kind":"repost","post_id":"2125723837224321477","post_url":"https://x.com/i/status/2125723837224321477","posted_at":"2026-11-25T22:50:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"crampell","id":"14348157","name":"Catherine Rampell"},"kind":"reply","links":["https://t.co/KzWzkKnshS"],"media":[{"height":1440,"id":"2125418420250230784","type":"photo","url":"https://pbs.twimg.com/media/HX8AytIWQAAHwVC.jpg","width":886},{"height":1280,"id":"2125418468484710400","type":"photo","url":"https://pbs.twimg.com/media/HX8A1g0WAAAunm1.jpg","width":1286}],"post_id":"2125418508314185755","post_url":"https://x.com/i/status/2125418508314185755","posted_at":"2026-11-25T02:37:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125418241728114973"},"quotes":"https://x.com/i/status/2125418508314185755","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Correcting the record:
@@ -155979,6 +156003,8 @@
 
 <!-- radar-text quote_post.text -->
 > The Treasury CIO appears to have spent the past three days vibecoding a Civilization game clone instead of working on this major Treasury database cyber breach. As I type this, his Claude code is literally adding theme music https://t.co/KzWzkKnshS
+
+**Reply to** · <https://x.com/i/status/2125418241728114973>
 
 **Links** · <https://t.co/KzWzkKnshS>
 
@@ -185838,6 +185864,22 @@
 **Links** · <https://t.co/SU5w6TAjta>
 
 **Media** · <https://pbs.twimg.com/media/HZQDWNCb0AA2ojb.jpg>
+
+## [@OneKey_Anzen · 2026-12-11T11:02:39+00:00](<https://x.com/i/status/2131343901781119307>)
+
+<!-- radar-post {"author":{"handle":"OneKey_Anzen","id":"1578799058181029888","name":"OneKey Anzen"},"kind":"repost","link_card":{"title":"Ledger Taproot Flaw: OneKey Wallets Not Affected","url":"https://onekey.so/blog/updates/onekey-statement-ledger-taproot-nonce-vulnerability/"},"links":["https://onekey.so/blog/updates/onekey-statement-ledger-taproot-nonce-vulnerability/","https://t.co/E4DmKFVQ2a"],"post_id":"2131343901781119307","post_url":"https://x.com/i/status/2131343901781119307","posted_at":"2026-12-11T11:02:39+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/E4DmKFVQ2a
+
+**Reposted by** @ohyishi · repost time unknown
+
+**Ledger Taproot Flaw: OneKey Wallets Not Affected**
+
+<!-- radar-text link_card.description -->
+> OneKey reviewed all seven hardware wallets and the OneKey App after the Ledger Taproot nonce flaw. All OneKey wallets use deterministic nonces and are safe.
+
+**Links** · <https://onekey.so/blog/updates/onekey-statement-ledger-taproot-nonce-vulnerability/> · <https://t.co/E4DmKFVQ2a>
 
 ## [@Kenntnis22 · 2026-12-11T12:12:06+00:00](<https://x.com/i/status/2131361379227406537>)
 
