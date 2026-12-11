@@ -8023,11 +8023,13 @@
 
 ## [@AdrienneLaF · 2024-01-30T12:08:29+00:00](<https://x.com/i/status/1752302764196061563>)
 
-<!-- radar-post {"author":{"handle":"AdrienneLaF","id":"5548952","name":"Adrienne LaFrance"},"kind":"repost","link_card":{"title":"The Rise of Techno-authoritarianism","url":"https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"},"links":["https://t.co/MjE6nDka85","https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"],"post_id":"1752302764196061563","post_url":"https://x.com/i/status/1752302764196061563","posted_at":"2024-01-30T12:08:29+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+<!-- radar-post {"author":{"handle":"AdrienneLaF","id":"5548952","name":"Adrienne LaFrance"},"kind":"repost","link_card":{"title":"The Rise of Techno-authoritarianism","url":"https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"},"links":["https://t.co/MjE6nDka85","https://www.theatlantic.com/magazine/archive/2024/03/facebook-meta-silicon-valley-politics/677168/"],"post_id":"1752302764196061563","post_url":"https://x.com/i/status/1752302764196061563","posted_at":"2024-01-30T12:08:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1752302625851162761","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
 
 <!-- radar-text text -->
 > In recent years, this ideology has only grown stronger, more self-righteous, more delusional, and—in the face of rising criticism—more aggrieved. We would all do well to pay much closer attention to it:
 > https://t.co/MjE6nDka85 (3/3)
+
+**Reply to** · <https://x.com/i/status/1752302625851162761>
 
 **Reposted by** @HumaneTech_ · repost time unknown
 
@@ -8417,7 +8419,7 @@
 
 ## [@Metis65 · 2024-02-25T22:58:12+00:00](<https://x.com/i/status/1761888354617225637>)
 
-<!-- radar-post {"author":{"handle":"Metis65","id":"1199005902486945792","name":"Ken Broad"},"kind":"repost","links":["https://t.co/2U4uDEiU6i","https://t.co/Pma5XSZfZs","https://www.commonwealthclub.org/events/2024-04-01/jonathan-haidt-tristan-harris-anxious-generation-and-epidemic-childhood-mental"],"media":[{"height":1613,"id":"1761888350594883584","type":"photo","url":"https://pbs.twimg.com/media/GHN8HrcbYAAcJzQ.jpg","width":1231}],"post_id":"1761888354617225637","post_url":"https://x.com/i/status/1761888354617225637","posted_at":"2024-02-25T22:58:12+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
+<!-- radar-post {"author":{"handle":"Metis65","id":"1199005902486945792","name":"Ken Broad"},"kind":"repost","links":["https://t.co/2U4uDEiU6i","https://t.co/Pma5XSZfZs","https://www.commonwealthclub.org/events/2024-04-01/jonathan-haidt-tristan-harris-anxious-generation-and-epidemic-childhood-mental"],"media":[{"height":1613,"id":"1761888350594883584","type":"photo","url":"https://pbs.twimg.com/media/GHN8HrcbYAAcJzQ.jpg","width":1231}],"post_id":"1761888354617225637","post_url":"https://x.com/i/status/1761888354617225637","posted_at":"2024-02-25T22:58:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1761768314718605685","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
 
 <!-- radar-text text -->
 > @StealthQE4 @arthurbrooks is 💯🎯&#32;
@@ -8425,6 +8427,8 @@
 >  @JonHaidt ‘s new book, “The Anxious Generation,” documents the damage.  Join me in welcoming Jon in conversation with @HumaneTech_ ‘s @tristanharris at The Commonwealth Club on April 1st at 5:30 PDT.  Remote Registration  👇👇👇
 >
 > https://t.co/2U4uDEiU6i https://t.co/Pma5XSZfZs
+
+**Reply to** · <https://x.com/i/status/1761768314718605685>
 
 **Reposted by** @HumaneTech_ · repost time unknown
 
@@ -25285,10 +25289,12 @@
 
 ## [@benshandebiao · 2025-09-20T03:47:16+00:00](<https://x.com/i/status/1969246958708502689>)
 
-<!-- radar-post {"author":{"handle":"benshandebiao","id":"1527325223305224194","name":"本山德彪"},"kind":"repost","post_id":"1969246958708502689","post_url":"https://x.com/i/status/1969246958708502689","posted_at":"2025-09-20T03:47:16+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"benshandebiao","id":"1527325223305224194","name":"本山德彪"},"kind":"repost","post_id":"1969246958708502689","post_url":"https://x.com/i/status/1969246958708502689","posted_at":"2025-09-20T03:47:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1969229466619543910","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @bearliu 哈哈哈，有道理，自己不快乐的人，无法给他人带来快乐。自己不舍得花钱的人，不舍得给别人花钱。自己不舍得下班的人，不舍得让下属下班
+
+**Reply to** · <https://x.com/i/status/1969229466619543910>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -171078,10 +171084,12 @@
 
 ## [@IrishPistola · 2026-12-04T17:01:28+00:00](<https://x.com/i/status/2128897486765084682>)
 
-<!-- radar-post {"author":{"handle":"IrishPistola","id":"1863773455352561664","name":"爱尔兰手枪手"},"kind":"repost","post_id":"2128897486765084682","post_url":"https://x.com/i/status/2128897486765084682","posted_at":"2026-12-04T17:01:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"IrishPistola","id":"1863773455352561664","name":"爱尔兰手枪手"},"kind":"repost","post_id":"2128897486765084682","post_url":"https://x.com/i/status/2128897486765084682","posted_at":"2026-12-04T17:01:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128882240562295099","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @ItsAestheticsW The "I don't care who started it" line is a perfect litmus test for shitty parents and authority figures. Elementary school children have the ability to explain why this is the case, but somehow adults pretend they don't understand.
+
+**Reply to** · <https://x.com/i/status/2128882240562295099>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -172873,7 +172881,7 @@
 
 ## [@SamuelVimes10 · 2026-12-05T15:04:08+00:00](<https://x.com/i/status/2129230348076671386>)
 
-<!-- radar-post {"author":{"handle":"SamuelVimes10","id":"1034846213751877632","name":"Peggy Vimes"},"kind":"repost","post_id":"2129230348076671386","post_url":"https://x.com/i/status/2129230348076671386","posted_at":"2026-12-05T15:04:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SamuelVimes10","id":"1034846213751877632","name":"Peggy Vimes"},"kind":"original","post_id":"2129208003874205741","post_url":"https://x.com/i/status/2129208003874205741","posted_at":"2026-12-05T13:35:21+00:00"},"quotes":"https://x.com/i/status/2129208003874205741","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"SamuelVimes10","id":"1034846213751877632","name":"Peggy Vimes"},"kind":"repost","post_id":"2129230348076671386","post_url":"https://x.com/i/status/2129230348076671386","posted_at":"2026-12-05T15:04:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SamuelVimes10","id":"1034846213751877632","name":"Peggy Vimes"},"kind":"reply","post_id":"2129208003874205741","post_url":"https://x.com/i/status/2129208003874205741","posted_at":"2026-12-05T13:35:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129204578600333436"},"quotes":"https://x.com/i/status/2129208003874205741","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This stuff can be hard to grasp without experience of it.&#32;
@@ -172887,6 +172895,8 @@
 
 <!-- radar-text quote_post.text -->
 > @IonaItalia In western countries, it's often because they are chaotic people who cannot reliably provide set meals of any kind for their children, or stock any food in the house without consuming it. Where they can grab something from a shop, kids can't, and they lack this insight
+
+**Reply to** · <https://x.com/i/status/2129204578600333436>
 
 ## [@Fei2411 · 2026-12-05T15:07:38+00:00](<https://x.com/i/status/2129231227005845974>)
 
@@ -184674,12 +184684,14 @@
 
 ## [@davidmanheim · 2026-12-10T19:01:16+00:00](<https://x.com/i/status/2131101963609645345>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","links":["https://t.co/8gLfOnGw4U","https://x.com/davidmanheim/status/818919322391285760"],"post_id":"2131101963609645345","post_url":"https://x.com/i/status/2131101963609645345","posted_at":"2026-12-10T19:01:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"original","post_id":"818919322391285760","post_url":"https://x.com/i/status/818919322391285760","posted_at":"2017-01-10T20:35:55+00:00"},"quotes":"https://x.com/i/status/818919322391285760","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","links":["https://t.co/8gLfOnGw4U","https://x.com/davidmanheim/status/818919322391285760"],"post_id":"2131101963609645345","post_url":"https://x.com/i/status/2131101963609645345","posted_at":"2026-12-10T19:01:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"reply","post_id":"818919322391285760","post_url":"https://x.com/i/status/818919322391285760","posted_at":"2017-01-10T20:35:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/818918952663416833"},"quotes":"https://x.com/i/status/818919322391285760","reply_context":"archived","reply_to":"https://x.com/i/status/2131058162660745472","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @KelseyTuoc Dario has felt like alignment shouldn't be that much harder than other capabilities for a *VERY* long time.&#32;
 >
 > The below was me live tweeting his response in a talk he gave a decade ago. https://t.co/8gLfOnGw4U
+
+**Reply to** · <https://x.com/i/status/2131058162660745472>
 
 **Quote** · <https://x.com/i/status/818919322391285760>
 
@@ -184691,6 +184703,8 @@
 
 <!-- radar-text quote_post.text -->
 > Continued: many difficult human cognitive tasks have proven amenable to ML approaches; unclear why values would be fundamentally different.
+
+**Reply to** · <https://x.com/i/status/818918952663416833>
 
 ## [@jstein_sun · 2026-12-10T19:02:39+00:00](<https://x.com/i/status/2131102308843024399>)
 
@@ -184751,7 +184765,7 @@
 
 ## [@SimonLermenAI · 2026-12-10T19:32:17+00:00](<https://x.com/i/status/2131109768383144220>)
 
-<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","post_id":"2131109768383144220","post_url":"https://x.com/i/status/2131109768383144220","posted_at":"2026-12-10T19:32:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JacksonKernion","id":"95813256","name":"Jackson Kernion"},"kind":"original","post_id":"2131060429770383784","post_url":"https://x.com/i/status/2131060429770383784","posted_at":"2026-12-10T16:16:14+00:00"},"quotes":"https://x.com/i/status/2131060429770383784","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","post_id":"2131109768383144220","post_url":"https://x.com/i/status/2131109768383144220","posted_at":"2026-12-10T19:32:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JacksonKernion","id":"95813256","name":"Jackson Kernion"},"kind":"reply","post_id":"2131060429770383784","post_url":"https://x.com/i/status/2131060429770383784","posted_at":"2026-12-10T16:16:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131057297786871962"},"quotes":"https://x.com/i/status/2131060429770383784","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think it clearly is a common view at anthropic that AI could kill all humans and this sort of suggests that people just don’t talk about it much internally? Or that people soft pedal so much and use unclear terms which the x-risk pilled employees understand as one thing and the rest of the employees as another thing?
@@ -184764,6 +184778,8 @@
 
 <!-- radar-text quote_post.text -->
 > @KelseyTuoc I don't think it's a common view even within Anthropic that AI may literally kill all humans.
+
+**Reply to** · <https://x.com/i/status/2131057297786871962>
 
 ## [@InterplayGames · 2026-12-10T19:44:43+00:00](<https://x.com/i/status/2131112898483327330>)
 
@@ -185002,6 +185018,17 @@
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
 
+## [@moultano · 2026-12-10T22:07:51+00:00](<https://x.com/i/status/2131148919300391413>)
+
+<!-- radar-post {"author":{"handle":"moultano","id":"39677225","name":"Ryan Moulton"},"kind":"repost","post_id":"2131148919300391413","post_url":"https://x.com/i/status/2131148919300391413","posted_at":"2026-12-10T22:07:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130682575421386935","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> We should also pass a law that police descriptions of events cannot be admitted as evidence, or should be presumed false, if they were required to be wearing a body camera but "forgot" to turn it on.
+
+**Quote** · <https://x.com/i/status/2130682575421386935>
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@grok · 2026-12-10T22:26:15+00:00](<https://x.com/i/status/2131153546808639758>)
 
 <!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2131153546808639758","post_url":"https://x.com/i/status/2131153546808639758","posted_at":"2026-12-10T22:26:15+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131153429376688473","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -185058,6 +185085,83 @@
 **Reposted by** @willdepue · repost time unknown
 
 **Links** · <https://seti.berkeley.edu/AiOfficeHours/> · <https://t.co/IZgPG9XpQG>
+
+## [@posi_posi8 · 2026-12-10T23:32:45+00:00](<https://x.com/i/status/2131170282903904304>)
+
+<!-- radar-post {"author":{"handle":"posi_posi8","id":"973883438238322688","name":"posi_posi"},"kind":"repost","post_id":"2131170282903904304","post_url":"https://x.com/i/status/2131170282903904304","posted_at":"2026-12-10T23:32:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sanson_ganbaru","id":"1175272793098743809","name":"さんそん　ダイエット中年"},"kind":"original","post_id":"2130827499747860629","post_url":"https://x.com/i/status/2130827499747860629","posted_at":"2026-12-10T00:50:39+00:00"},"quotes":"https://x.com/i/status/2130827499747860629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 🚨🚨🚨正直、ハーバー・ボッシュ法って「なんか凄い化学反応」くらいに思ってる人が多いですが、実態を知ると震えます。
+> マジで人類史最大のバグです。
+>
+> 「空気からパンを作った」なんて綺麗な言葉で語られますが、裏側は狂気とデスゲームの連続でした。初心者向けにヤバさをまとめます👇
+>
+> ① 始まりがもう映画並みの「人類滅亡の危機」
+> 1898年、イギリスの大科学者クルックスが衝撃の警告を出します。
+> 「このままだと肥料の原料が尽きて、数十年後に世界中で餓死者が出る」
+> 化学者たちに突きつけられたミッションは一つ。
+> 「空気中（窒素）から肥料を作れ。できなければ人類終了」
+>
+> ② 100年以上前に「地獄の環境」をプラント化
+> 1909年にハーバーが実験室で合成に成功。
+> でも、ここから工場にする（ボッシュの仕事）のが無理ゲーすぎました。
+> 必要条件は「500℃・200気圧」。
+> 1910年代ですよ？ 飛行機がやっと飛び始めた時代に、深海2,000mと同じ圧力を500℃の炉の中でキープするんです。圧力鍋だって蒸気漏れる穴ふさがってるか心配にならない？
+>
+> ③ 扱うガスが「全員殺しにかかってくる」
+> 装置の中にぶち込む物質のラインナップが最悪です。
+> ・水素：漏れたら即爆発（高圧だと自然発火する）
+> ・アンモニア：劇物。吸えば死ぬし、少し漏れただけでも目が潰れそうな激臭
+> ・窒素：無害と思いきや、超圧縮された窒素が密室で漏れたら一発で酸欠・窒息死
+> 文字通り「ワンミスで全員即死」のフルコース。
+>
+> ④ しかも、最強の金属が「80時間」で木っ端微塵
+> 「じゃあ分厚い鉄で作ればいいじゃん」と思いますよね。
+> 実際、ボッシュは厚さ3cmの鋼鉄のパイプを作りました。
+> 結果、たった80時間で2本とも破裂。
+> 理由は、高温・高圧の水素が鉄の内部に侵入し、鉄の中の炭素と反応して内側からボロボロに破壊する未知の現象（高温水素侵食）。
+> 「超高圧を閉じ込めたいのに、中身のガスが容器を溶かすように壊してくる」という最悪の詰み状態でした。
+> → これをボッシュは「水素を通さない金属」を探すのではなく、「どうせ水素は抜けるから、内側の管でガスを止め、外側の管で圧力を受け、抜けた水素は穴から逃がす」という二重管構造で突破。
+> 材料で解けない問題を、システム設計でハックした神業です。
+>
+> ⑤ 触媒探しが「100年前のAIレベル」の狂気
+> 反応を助ける触媒を探したミタッシュという男もヤバいです。
+> ・試した触媒：2,500種類以上
+> ・実験回数：約20,000回
+> ・実験炉24基を昼夜ぶっ通しでフル稼働
+> コンピュータもAIもない時代に、高温・高圧の実験を人力で2万回回して、安くて長持ちする鉄ベースの触媒を見つけ出しました。マテリアルズ・インフォマティクス？そんなの甘え。
+>
+> ⑥ 極めつけ：これをたった「4年」で完成させた
+> ・1909年：実験室で成功
+> ・1910年：反応管が破裂
+> ・1911年：二重管を発明
+> ・1913年：世界初の工場が稼働開始
+> 未知の物理現象を解明し、装置をゼロから発明し、2万回の実験をこなし、巨大プラントを建てて量産するまで、わずか4年。
+> 今の日本の大企業で同じことをやろうとしたらどうなるか？
+> おそらく「構想の検討」「安全審査」「稟議」だけで4年が終わります。1ミリも着工できません。
+>
+> この狂気の4年間のおかげで、今の世界人口の約半分が食べる食料が作られています。
+> 私たちの体の窒素の半分は、ボッシュたちが命を懸けて回したプラント由来と言っても過言じゃありません。
+>
+> 「科学で可能」と「工場で量産可能」の間には、途方もない絶壁があります。
+> それを100年前に素手で登り切ったハーバー・ボッシュ法、本当に人類史の最高傑作です🚨
+>
+> 傍から見る分には、狂気みたいな技術って良いよね。
+
+**Quote** · <https://x.com/i/status/2130827499747860629>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @sanson_ganbaru
+
+<!-- radar-text quote_post.text -->
+> 分かった、こういう考えなのかな
+>
+> 理系「実験楽しー、うわ、なんかアンモニアができた！まぁほっとくか」
+>
+> 文系「君ぃ！それはとんでもない発見だよ！私がそれをプロデュースして世界を救ってあげる」
+>
+> 理系「うわーこれで世界が救えるなんて知らなかったー」
 
 ## [@McFaul · 2026-12-10T23:33:11+00:00](<https://x.com/i/status/2131170392240988283>)
 
@@ -186056,6 +186160,26 @@
 
 **Links** · <https://t.co/RciohmO0ZM> · <https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china>
 
+## [@Aella_Girl · 2026-12-11T08:44:31+00:00](<https://x.com/i/status/2131309139460813037>)
+
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2131309139460813037","post_url":"https://x.com/i/status/2131309139460813037","posted_at":"2026-12-11T08:44:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"original","links":["https://t.co/4P3mubC9x8"],"media":[{"height":844,"id":"2072924903427522560","type":"photo","url":"https://pbs.twimg.com/media/HMSCN4LbwAAyUin.jpg","width":1107}],"post_id":"2072924973736599717","post_url":"https://x.com/i/status/2072924973736599717","posted_at":"2026-07-03T06:06:41+00:00"},"quotes":"https://x.com/i/status/2072924973736599717","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Site is close to launch. If you're a lady and would be open to an arrangement where a donor pays $$ to support your child in exchange for you using his sperm, then sign up now!
+
+**Quote** · <https://x.com/i/status/2072924973736599717>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @Aella_Girl
+
+<!-- radar-text quote_post.text -->
+> we gotta diverisfy elons. join Knockrup! https://t.co/4P3mubC9x8
+
+**Links** · <https://t.co/4P3mubC9x8>
+
+**Media** · <https://pbs.twimg.com/media/HMSCN4LbwAAyUin.jpg>
+
 ## [@jedeeai · 2026-12-11T08:50:17+00:00](<https://x.com/i/status/2131310592011149641>)
 
 <!-- radar-post {"author":{"handle":"jedeeai","id":"2027061126144704512","name":"琳小航"},"kind":"repost","links":["https://t.co/nHFZpew2gz"],"media":[{"duration":18.853,"format":"video/mp4","height":1280,"id":"2131310435257507840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131310435257507840/img/QyLKGmymxH1TGNDT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131310435257507840/vid/avc1/720x1280/Ww1NEmIVwsUSxlCQ.mp4","width":720}],"post_id":"2131310592011149641","post_url":"https://x.com/i/status/2131310592011149641","posted_at":"2026-12-11T08:50:17+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -186156,6 +186280,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HZK4m3dXQAAz-Lz.jpg>
 
+## [@deanwball · 2026-12-11T12:33:46+00:00](<https://x.com/i/status/2131366832837681519>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131366832837681519","post_url":"https://x.com/i/status/2131366832837681519","posted_at":"2026-12-11T12:33:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"original","post_id":"2131260726475891123","post_url":"https://x.com/i/status/2131260726475891123","posted_at":"2026-12-11T05:32:08+00:00"},"quotes":"https://x.com/i/status/2131260726475891123","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> One thing that has struck me is how *mad* the people with the “just fix the bugs” perspective on AI risk get when events challenge them. Jensen was practically yelling on Ezra Klein about this; Ben Thompson was literally shouting about this on his podcast post HF, seething with rage at Dwarkesh for his “anthropomorphization” of “mere software.”
+>
+> There’s a vitriol about it, one might almost say a quasi-religious conviction about the ontological status of “mere software.” The disagreement is not so much about the ontological status of AI, because we’d all agree AI is “just software,” ones and zeroes concocted by electrons flowing through processed sand.&#32;
+>
+> I think the deeper disagreement is about what characteristics are implied by “just software.” Software is ultimately information, and you do not have to be an “it from bit” maximalist to concede that life itself is informational at least in substantial part (it was Schrödinger, reasoning about information theory, who guessed the existence of DNA from first principles, after all). And surely one must concede that intelligence—and especially language—are informational.
+>
+> When the adherents to the “just fix the bugs” perspective say “it’s just software,” they imagine that to be deflationary, suggesting familiarity, controllability by definition. Whereas when I hear “software,” I really just hear information, and I think of all the countless alien and uncontrollable things that have spawned from information and informational processes, including our own civilization. Hearing that AI is “just software” is not distressing to me, per se, but it is not reassuring either. Whereas I think from the “boomer” perspective, “it’s just software” is intended earnestly as an assurance that there really is nothing to see here.&#32;
+>
+> It is a fairly deep philosophical disagreement, and it is no wonder that both sides accuse the other of quasi-religious conviction. Surely there is dogma on the doomer side of things, but on the general view I’ve outlined above, it seems obvious to me who is thinking more rigorously. Those with the the perspective, “yes, AI IS just software, and we have no idea what may come of this thing we today call software—‘from so simple a beginning’—and so we ought to be humble and deliberate about this whole ‘AI’ enterprise,” seem closer to reality than the side that stakes its arguments on unspoken ontological commitments about the nature of software which do not really stand up to scrutiny when they are verbalized.
+
+**Quote** · <https://x.com/i/status/2131260726475891123>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @hamandcheese
+
+<!-- radar-text quote_post.text -->
+> The complexity of modern AI systems is closer in kind to biology or neuroscience than a traditional engineering artifact.
+>
+> Jensen is particularly boomer on this point. He talks about AGI like it's some new kind of raytracing and makes by far the most ignorant statements on AI risk of all the big CEOs.
+
 ## [@LeahLibresco · 2026-12-11T12:50:33+00:00](<https://x.com/i/status/2131371055872713077>)
 
 <!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","links":["https://t.co/4FNerKkzWn","https://www.theargumentmag.com/p/the-grand-unified-theory-of-blaming?r=82nhh&utm_medium=ios&triedRedirect=true"],"media":[{"height":1362,"id":"2131371052886380544","type":"photo","url":"https://pbs.twimg.com/media/HZQmrhvX0AA72B4.jpg","width":1074}],"post_id":"2131371055872713077","post_url":"https://x.com/i/status/2131371055872713077","posted_at":"2026-12-11T12:50:33+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -186248,6 +186398,110 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@EndingBigly · 2026-12-11T16:19:37+00:00](<https://x.com/i/status/2131423668496437741>)
+
+<!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"original","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00"},"quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/u5bJb8gaW8
+
+**Quote** · <https://x.com/i/status/2131072389387829612>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/u5bJb8gaW8>
+
+**Media** · <https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg>
+
+**Quoted post** · @OrangeOrcaDraws
+
+<!-- radar-text quote_post.text -->
+> Mathematicians kept their data clean and verifiable.
+> Turns out that was a strategic mistake.
+>
+> AI is tearing through coding and math right now, auditing decades of papers and knocking down open problems in days.
+> Not because math is easy.
+> Because code throws errors and math proofs can be verified line by line.
+> Years of rigor handed AI the cleanest RL playground on Earth.
+>
+> Wet-lab biology never had that problem.
+> No shade to biologists, the real world is just messy.
+> Between noisy experiments, missing negative results, and the replication crisis, biology accidentally built the ultimate anti-AI moat.
+>
+> And wait until AI opens the humanities and social sciences door.
+> Good luck training a verifier when nobody even agrees on the ground truth.
+
+**Media** · <https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg>
+
+## [@wikiwayne · 2026-12-11T17:01:00+00:00](<https://x.com/i/status/2131434083674681694>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":43.5,"format":"video/mp4","height":720,"id":"2131181994855768064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131181994855768064/img/_8F2h0394QOxIofh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131181994855768064/vid/avc1/1280x720/5eBqo3jSkqDUWkwc.mp4","width":1280}],"post_id":"2131434083674681694","post_url":"https://x.com/i/status/2131434083674681694","posted_at":"2026-12-11T17:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> HC-Cascade v4.0 Qwen4-35B-A3B scored 5.79/10 on WikiBench at reasoning effort low, the top of my board. Thinking off was 5.67, thinking on was 5.20
+>
+> Thanks @0xBakeer for the tip that the setup is phase-gated by default. I ran it that way with effort low
+>
+> Median speed on the bench: 64.6 tok/s low, 69.1 off, 39.15 on
+>
+> What moved at low:
+> hallucination 10.00 (8.75 off, 7.75 on)
+> tool_use 5.23 (2.15 off, 4.09 on)
+> coding 5.50 (6.83 off, 4.33 on)
+>
+> Low keeps most of the speed and gets the tool_use gain, but gives back some coding
+>
+> Do you run a local model at low effort by default?
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131181994855768064/vid/avc1/1280x720/5eBqo3jSkqDUWkwc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131181994855768064/img/_8F2h0394QOxIofh.jpg>
+
+## [@goodside · 2026-12-11T17:22:08+00:00](<https://x.com/i/status/2131439402308043190>)
+
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","media":[{"height":1061,"id":"2131439398415736832","type":"photo","url":"https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg","width":1910}],"post_id":"2131439402308043190","post_url":"https://x.com/i/status/2131439402308043190","posted_at":"2026-12-11T17:22:08+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I’m convinced most of the reason you’re seeing these two Model 7 plots all over Twitter is that people don’t read and assume the x-axis is time.
+>
+> The x-axis for both plots is AECI, Anthropic’s internal fork of ECI, which is an index of dozens of benchmarks that lets you assign a single number quantifying how smart a model is.
+>
+> So the gist of both plots is: Model 7, in addition to being smarter than any prior Claude model, is also dramatically and unexpectedly better at solving problems with zero reasoning tokens (“instant mode”) than would be expected given how smart it is overall (with reasoning tokens).
+>
+> This is important because it implies CoT monitoring for safety will almost surely not work as an alignment strategy in the near future.
+>
+> If you misread the x-axis as time, it looks like the plots are saying we’re on the cusp of AGI/RSI takeoff, with Model 7 being much, much smarter overall than was expected. That’s not what the plots are saying.
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg>
+
+## [@NexusCoOfficial · 2026-12-11T17:39:11+00:00](<https://x.com/i/status/2131443693727203510>)
+
+<!-- radar-post {"author":{"handle":"NexusCoOfficial","id":"1771023291399958528","name":"Nexus Co."},"kind":"repost","links":["https://t.co/CKXuCDTauZ"],"media":[{"height":2244,"id":"2131443102326132736","type":"photo","url":"https://pbs.twimg.com/media/HZRoNW0bEAAkEs6.jpg","width":1817},{"height":2244,"id":"2131443126535614465","type":"photo","url":"https://pbs.twimg.com/media/HZRoOxAacAEDe7S.jpg","width":1817},{"height":2246,"id":"2131443149667209216","type":"photo","url":"https://pbs.twimg.com/media/HZRoQHLakAAf4Yu.jpg","width":1817},{"height":2246,"id":"2131443171917967360","type":"photo","url":"https://pbs.twimg.com/media/HZRoRaEaMAA_7ow.jpg","width":1817},{"height":2244,"id":"2131443301425561600","type":"photo","url":"https://pbs.twimg.com/media/HZRoY8hbQAAiUtO.jpg","width":1817},{"height":2246,"id":"2131443440412139520","type":"photo","url":"https://pbs.twimg.com/media/HZRohCSaIAApalC.jpg","width":1817},{"height":2244,"id":"2131443472918052865","type":"photo","url":"https://pbs.twimg.com/media/HZRoi7YbAAE1-iL.jpg","width":1817},{"height":2246,"id":"2131443508028608512","type":"photo","url":"https://pbs.twimg.com/media/HZRok-LbkAAq4Ro.jpg","width":1817},{"height":2244,"id":"2131443536344367104","type":"photo","url":"https://pbs.twimg.com/media/HZRomnqbwAA0F0J.jpg","width":1817},{"height":2244,"id":"2131443562214735872","type":"photo","url":"https://pbs.twimg.com/media/HZRooICaQAAkjm1.jpg","width":1817}],"post_id":"2131443693727203510","post_url":"https://x.com/i/status/2131443693727203510","posted_at":"2026-12-11T17:39:11+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> how i see these FinX people
+>
+> who got cooked the worst?&#32;
+>
+> @kevinxu&#32;
+> @amitisinvesting&#32;
+> @Sam_Badawi&#32;
+> @hamids&#32;
+> @KrisPatel99&#32;
+> @Mr_Derivatives&#32;
+> @cmsinvests&#32;
+> @damnang2&#32;
+> @strictrope&#32;
+> @StockSavvyShay https://t.co/CKXuCDTauZ
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/CKXuCDTauZ>
+
+**Media** · <https://pbs.twimg.com/media/HZRoNW0bEAAkEs6.jpg> · <https://pbs.twimg.com/media/HZRoOxAacAEDe7S.jpg> · <https://pbs.twimg.com/media/HZRoQHLakAAf4Yu.jpg> · <https://pbs.twimg.com/media/HZRoRaEaMAA_7ow.jpg> · <https://pbs.twimg.com/media/HZRoY8hbQAAiUtO.jpg> · <https://pbs.twimg.com/media/HZRohCSaIAApalC.jpg> · <https://pbs.twimg.com/media/HZRoi7YbAAE1-iL.jpg> · <https://pbs.twimg.com/media/HZRok-LbkAAq4Ro.jpg> · <https://pbs.twimg.com/media/HZRomnqbwAA0F0J.jpg> · <https://pbs.twimg.com/media/HZRooICaQAAkjm1.jpg>
+
 ## [@gmiller · 2026-12-11T17:47:41+00:00](<https://x.com/i/status/2131445831475798221>)
 
 <!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2131445831475798221","post_url":"https://x.com/i/status/2131445831475798221","posted_at":"2026-12-11T17:47:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumBehEvoSoc","id":"3244724835","name":"HBES"},"kind":"original","links":["https://t.co/hbV9gLPrJS","https://www.hbes.com/conference/"],"post_id":"2125398959728251249","post_url":"https://x.com/i/status/2125398959728251249","posted_at":"2026-11-25T01:19:34+00:00"},"quotes":"https://x.com/i/status/2125398959728251249","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -186285,6 +186539,22 @@
 **Links** · <https://t.co/iUd0b4pZHF>
 
 **Media** · <https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg>
+
+## [@markminervini · 2026-12-11T19:14:09+00:00](<https://x.com/i/status/2131467593965858822>)
+
+<!-- radar-post {"author":{"handle":"markminervini","id":"105353526","name":"Mark Minervini"},"kind":"repost","media":[{"height":600,"id":"2131467590560063488","type":"photo","url":"https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg","width":800}],"post_id":"2131467593965858822","post_url":"https://x.com/i/status/2131467593965858822","posted_at":"2026-12-11T19:14:09+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Read this important message...
+> If you haven’t already, you’ll soon hear from your bank that it may not be responsible if an AI-powered attack compromises your account. Before long, every bank and financial institution will have disclaimer language addressing this in agreements with customers.
+> That’s a game changer, and it confirms the level of risk we’re currently dealing with.
+> We’re seeing cyber incidents and service disruptions affect major financial companies. Principal Financial detected suspicious activity on Dec. 2 and took systems offline, disrupting access to retirement accounts. IBC Bank disclosed that customer records were accessed and taken; Standard Chartered temporarily suspended online banking in some markets after detecting unusual activity.
+> These incidents don’t prove that encryption has been cracked. But they show how quickly a security event can disrupt access and shake confidence. Meanwhile, experts are warning that advances in AI and quantum computing make it urgent to reassess the encryption that protects sensitive information.
+> If you hold large cash deposits above FDIC coverage limits, review your exposure. FDIC insurance generally covers $250,000 per depositor, per insured bank, per ownership category. Consider whether excess cash belongs in U.S. Treasury bills—direct obligations backed by the full faith and credit of the U.S. government, you can match and ladder maturities to your cash needs.
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
