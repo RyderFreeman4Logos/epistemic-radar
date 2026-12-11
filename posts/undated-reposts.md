@@ -37188,7 +37188,7 @@
 
 ## [@So8res · 2026-02-13T21:52:50+00:00](<https://x.com/i/status/2022428777599422655>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2022428777599422655","post_url":"https://x.com/i/status/2022428777599422655","posted_at":"2026-02-13T21:52:50+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2022428777599422655","post_url":"https://x.com/i/status/2022428777599422655","posted_at":"2026-02-13T21:52:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2022428774999167349","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > Here's roughly the I remarks I delivered to the intelligence community folks:
@@ -37216,6 +37216,8 @@
 > It's going to require the capacity to know where the chips are, and how they're being used. It's going to require capacity to monitor whether international agreements are being followed. World leaders are going to need to know when someone's trying to create a superintelligence that would put the world at risk, so that they can respond.
 >
 > I hope the intelligence community can rise to the challenge that AI poses. It is the most pressing global security threat of our age.
+
+**Reply to** · <https://x.com/i/status/2022428774999167349>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -39062,10 +39064,12 @@
 
 ## [@allTheYud · 2026-02-25T10:52:22+00:00](<https://x.com/i/status/2026611221479436644>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","links":["https://t.co/jBl7XKMuRn","https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3?commentId=zEt5fkFDeWBrQn4J8"],"post_id":"2026611221479436644","post_url":"https://x.com/i/status/2026611221479436644","posted_at":"2026-02-25T10:52:22+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","links":["https://t.co/jBl7XKMuRn","https://www.lesswrong.com/posts/HzKuzrKfaDJvQqmjh/responsible-scaling-policy-v3?commentId=zEt5fkFDeWBrQn4J8"],"post_id":"2026611221479436644","post_url":"https://x.com/i/status/2026611221479436644","posted_at":"2026-02-25T10:52:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2026606444519502033","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > @uncatherio @robbensinger Habryka is being politer than I would be. https://t.co/jBl7XKMuRn
+
+**Reply to** · <https://x.com/i/status/2026606444519502033>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -40974,7 +40978,7 @@
 
 ## [@robbensinger · 2026-03-02T20:50:07+00:00](<https://x.com/i/status/2028573589960798582>)
 
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","link_card":{"title":"Unless its governance changes, Anthropic is untrustworthy — LessWrong","url":"https://t.co/YuQn0MDIei"},"links":["https://ifanyonebuildsit.com/11/we-know-what-it-looks-like-when-a-problem-is-being-treated-with-respect-and-this-isnt-it","https://ifanyonebuildsit.com/11/wont-there-be-early-warnings-researchers-can-use-to-identify-problems","https://ifanyonebuildsit.com/12/making-sense-of-the-death-race","https://t.co/7MxtuNqxog","https://t.co/B67nBnx8ER","https://t.co/GvSlApldqv","https://t.co/HGHXN2gj0Y","https://t.co/YuQn0MDIei","https://t.co/tlht3hrHSc","https://t.co/wmEwAyBESm","https://www.lesswrong.com/posts/5aKRshJzhojqfbRyo/unless-its-governance-changes-anthropic-is-untrustworthy","https://x.com/RyanPGreenblatt/status/2016553987861000238","https://x.com/robbensinger/status/2027533660048789868"],"post_id":"2028573589960798582","post_url":"https://x.com/i/status/2028573589960798582","posted_at":"2026-03-02T20:50:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2016553987861000238","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","link_card":{"title":"Unless its governance changes, Anthropic is untrustworthy — LessWrong","url":"https://t.co/YuQn0MDIei"},"links":["https://ifanyonebuildsit.com/11/we-know-what-it-looks-like-when-a-problem-is-being-treated-with-respect-and-this-isnt-it","https://ifanyonebuildsit.com/11/wont-there-be-early-warnings-researchers-can-use-to-identify-problems","https://ifanyonebuildsit.com/12/making-sense-of-the-death-race","https://t.co/7MxtuNqxog","https://t.co/B67nBnx8ER","https://t.co/GvSlApldqv","https://t.co/HGHXN2gj0Y","https://t.co/YuQn0MDIei","https://t.co/tlht3hrHSc","https://t.co/wmEwAyBESm","https://www.lesswrong.com/posts/5aKRshJzhojqfbRyo/unless-its-governance-changes-anthropic-is-untrustworthy","https://x.com/RyanPGreenblatt/status/2016553987861000238","https://x.com/robbensinger/status/2027533660048789868"],"post_id":"2028573589960798582","post_url":"https://x.com/i/status/2028573589960798582","posted_at":"2026-03-02T20:50:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2016553987861000238","reply_context":"link_only","reply_to":"https://x.com/i/status/2028564694722642287","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > See, e.g.: https://t.co/GvSlApldqv
@@ -40994,6 +40998,8 @@
 > https://t.co/tlht3hrHSc
 >
 > Or, per Ryan Greenblatt: "Dario strongly implies that Anthropic 'has this covered' and wouldn't be imposing a massively unreasonable amount of risk if Anthropic proceeded as the leading AI company with a small buffer to spend on building powerful AI more carefully. &#91;...] I think it's unhealthy and bad for AI companies to give off a 'we have this covered and will do a good job' vibe if they actually believe that even if they were in the lead, risk would be very high. At the very least, I expect many employees at Anthropic working on alignment, safety, and security don't believe Anthropic has the situation covered." https://t.co/7MxtuNqxog
+
+**Reply to** · <https://x.com/i/status/2028564694722642287>
 
 **Quote** · <https://x.com/i/status/2016553987861000238>
 
@@ -41703,11 +41709,13 @@
 
 ## [@tobyordoxford · 2026-03-06T12:16:17+00:00](<https://x.com/i/status/2029893831970230300>)
 
-<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2029893831970230300","post_url":"https://x.com/i/status/2029893831970230300","posted_at":"2026-03-06T12:16:17+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2029893831970230300","post_url":"https://x.com/i/status/2029893831970230300","posted_at":"2026-03-06T12:16:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2029763279988637999","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > @JeffLadish Indeed. I think this is reckless behaviour and a case of defecting on others.
 > The companies make a case that in a race where another may defect or already has said it will, that they need to defect too. This may be true, but it is still defecting—in some cases pre-emptively.
+
+**Reply to** · <https://x.com/i/status/2029763279988637999>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -57776,10 +57784,12 @@
 
 ## [@CFGeek · 2026-06-27T01:09:37+00:00](<https://x.com/i/status/2070675885431419302>)
 
-<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2070675885431419302","post_url":"https://x.com/i/status/2070675885431419302","posted_at":"2026-06-27T01:09:37+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2070675885431419302","post_url":"https://x.com/i/status/2070675885431419302","posted_at":"2026-06-27T01:09:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2070593775622308275","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > @fleetingbits My understanding is that attempted cheating is now very common in both training and evaluations, but occurs most often in highly-autonomous, eval-like settings, especially on the hardest tasks.
+
+**Reply to** · <https://x.com/i/status/2070593775622308275>
 
 **Reposted by** @METR_Evals · repost time unknown
 
@@ -60219,7 +60229,7 @@
 
 ## [@DKokotajlo · 2026-07-10T22:17:53+00:00](<https://x.com/i/status/2075706100712947907>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2075706100712947907","post_url":"https://x.com/i/status/2075706100712947907","posted_at":"2026-07-10T22:17:53+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2075706100712947907","post_url":"https://x.com/i/status/2075706100712947907","posted_at":"2026-07-10T22:17:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2075706097604923788","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
 
 <!-- radar-text text -->
 > First, what's going on? The green boxes are the goals we are trying to achieve, and the blue boxes are the main interventions we are recommending. (As the scenario makes clear, there are more interventions and goals besides these, but the diagram is complicated enough as it is, so they won't be mentioned here.) The overall point of the diagram is to show how these two interventions lead to various effects which then lead to better prospects for achieving the two goals.
@@ -60251,6 +60261,8 @@
 > Finally, the transparency helps make the necessary regulations actually good (as opposed to e.g. incompetent regulations that don't achieve their purpose and/or cause lots of unnecessary damage) and helps verify that the regulations are in fact being followed (competitor companies and watchdog groups can look at what's going on and call out stuff that seems like a violation of the rules, by contrast with a less transparent setup where the overworked regulator has to send in auditors or something to try to see if anything is amiss and then argue with the company about grey area cases).
 >
 > Anyhow, there’s a lot more to talk about obviously; there are downsides to total research transparency too which I haven’t discussed here. (See AI 2040 supplements for more). But this diagram explains the main ideas that make me excited about it.
+
+**Reply to** · <https://x.com/i/status/2075706097604923788>
 
 **Reposted by** @eli_lifland · repost time unknown
 
@@ -97651,7 +97663,7 @@
 
 ## [@CFGeek · 2026-10-16T00:32:37+00:00](<https://x.com/i/status/2110891628189843960>)
 
-<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2110891628189843960","post_url":"https://x.com/i/status/2110891628189843960","posted_at":"2026-10-16T00:32:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","link_card":{"title":"Our approach to working with AI companies","url":"https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/"},"links":["https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/","https://t.co/NjUmjcopY3"],"post_id":"2110519553994404060","post_url":"https://x.com/i/status/2110519553994404060","posted_at":"2026-10-14T23:54:07+00:00"},"quotes":"https://x.com/i/status/2110519553994404060","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2110891628189843960","post_url":"https://x.com/i/status/2110891628189843960","posted_at":"2026-10-16T00:32:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","link_card":{"title":"Our approach to working with AI companies","url":"https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/"},"links":["https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/","https://t.co/NjUmjcopY3"],"post_id":"2110519553994404060","post_url":"https://x.com/i/status/2110519553994404060","posted_at":"2026-10-14T23:54:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2110519552320954547"},"quotes":"https://x.com/i/status/2110519553994404060","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > In case you missed it, this blog post explains METR’s philosophy for embedded assessments and the like. There’s some interesting stuff in here about process transparency + avoiding the need to “trust the experts”.
@@ -97665,6 +97677,8 @@
 <!-- radar-text quote_post.text -->
 > In a companion piece, we explain our approach to working with AI developers in exercises like these. Our goal is to get the public accurate, timely, and independent evidence so that they can make their own informed decisions.
 > https://t.co/NjUmjcopY3
+
+**Reply to** · <https://x.com/i/status/2110519552320954547>
 
 **Our approach to working with AI companies**
 
@@ -186170,6 +186184,44 @@
 > Thank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@gmiller · 2026-12-11T17:47:41+00:00](<https://x.com/i/status/2131445831475798221>)
+
+<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2131445831475798221","post_url":"https://x.com/i/status/2131445831475798221","posted_at":"2026-12-11T17:47:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HumBehEvoSoc","id":"3244724835","name":"HBES"},"kind":"original","links":["https://t.co/hbV9gLPrJS","https://www.hbes.com/conference/"],"post_id":"2125398959728251249","post_url":"https://x.com/i/status/2125398959728251249","posted_at":"2026-11-25T01:19:34+00:00"},"quotes":"https://x.com/i/status/2125398959728251249","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> The Human Behavior and Evolution Society is the world's leading evolutionary psychology society.
+>
+> Our next annual meeting will be in beautiful, sunny Arizona April 7-10; you can submit abstracts by Dec 21.
+>
+> I'm on the planning committee, and I'd also welcome suggestions for invited speakers and symposia.
+
+**Quote** · <https://x.com/i/status/2125398959728251249>
+
+**Reposted by** @sentientist · repost time unknown
+
+**Quoted post** · @HumBehEvoSoc
+
+<!-- radar-text quote_post.text -->
+> Abstract submissions &amp;amp; early registration for #HBES2027 are officially live! We can’t wait to welcome everyone to ASU in Tempe, AZ, April 7–10, 2027! Submit your abstract by Dec 21, 2026 &amp;amp; register early through Feb 18, 2027.
+> See you in Arizona! 👉 https://t.co/hbV9gLPrJS
+
+**Links** · <https://t.co/hbV9gLPrJS> · <https://www.hbes.com/conference/>
+
+## [@rowanwhuang · 2026-12-11T18:32:28+00:00](<https://x.com/i/status/2131457101897896397>)
+
+<!-- radar-post {"author":{"handle":"rowanwhuang","id":"2075309109604466689","name":"Rowan Huang"},"kind":"repost","links":["https://t.co/iUd0b4pZHF"],"media":[{"height":1380,"id":"2131454507385294848","type":"photo","url":"https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg","width":3200}],"post_id":"2131457101897896397","post_url":"https://x.com/i/status/2131457101897896397","posted_at":"2026-12-11T18:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> How do AI agents behave when facing human and AI adversaries?
+>
+> We (@slimshetty_ and I at @METR_Evals) have a new post with three case studies of agents competing against humans and each other. https://t.co/iUd0b4pZHF
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Links** · <https://t.co/iUd0b4pZHF>
+
+**Media** · <https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
