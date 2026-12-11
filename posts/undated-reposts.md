@@ -20491,11 +20491,13 @@
 
 ## [@1PlusBooks · 2025-05-01T02:25:39+00:00](<https://x.com/i/status/1917767341938728989>)
 
-<!-- radar-post {"author":{"handle":"1PlusBooks","id":"1086337720752820224","name":"1 Plus Books"},"kind":"repost","link_card":{"title":"Dasheng Community","url":"https://www.youtube.com/@dashengmedia"},"links":["https://t.co/8pNHnA94nS","https://www.youtube.com/@dashengmedia"],"post_id":"1917767341938728989","post_url":"https://x.com/i/status/1917767341938728989","posted_at":"2025-05-01T02:25:39+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"1PlusBooks","id":"1086337720752820224","name":"1 Plus Books"},"kind":"repost","link_card":{"title":"Dasheng Community","url":"https://www.youtube.com/@dashengmedia"},"links":["https://t.co/8pNHnA94nS","https://www.youtube.com/@dashengmedia"],"post_id":"1917767341938728989","post_url":"https://x.com/i/status/1917767341938728989","posted_at":"2025-05-01T02:25:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1917767339682193892","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > 发布会将在大声传媒youtube频道直播和与大家互动，欢迎带着你的问题来参加，欢迎转发扩散。直播链接：https://t.co/8pNHnA94nS&#32;
 > #民主启蒙对话录 #许良英 #李慎之 #思想史 #新书发布会 #壹嘉出版 #大声传媒 @ChenggangXu2024  @dashengmedia @vivianwubeijing @Jifengbooks @luosiling @YanLiuCal
+
+**Reply to** · <https://x.com/i/status/1917767339682193892>
 
 **Reposted by** @ChenggangXu2024 · repost time unknown
 
@@ -23517,7 +23519,7 @@
 
 ## [@AmThoughtLeader · 2025-08-26T20:04:59+00:00](<https://x.com/i/status/1960433311261614139>)
 
-<!-- radar-post {"author":{"handle":"AmThoughtLeader","id":"1203077613138464768","name":"American Thought Leaders 🇺🇸 with @JanJekielek"},"kind":"repost","link_card":{"title":"How the CCP Dupes the West—and We Keep Falling for It | Chenggang Xu","url":"https://www.theepochtimes.com/epochtv/how-the-ccp-dupes-the-west-and-we-keep-falling-for-it-chenggang-xu-5905977?utm_source=X&utm_medium=Social&utm_content=AmericanThoughtLeaders&utm_term=ChenggangXu"},"links":["https://t.co/3XfoKCz0tZ","https://www.theepochtimes.com/epochtv/how-the-ccp-dupes-the-west-and-we-keep-falling-for-it-chenggang-xu-5905977?utm_source=X&utm_medium=Social&utm_content=AmericanThoughtLeaders&utm_term=ChenggangXu"],"post_id":"1960433311261614139","post_url":"https://x.com/i/status/1960433311261614139","posted_at":"2025-08-26T20:04:59+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"AmThoughtLeader","id":"1203077613138464768","name":"American Thought Leaders 🇺🇸 with @JanJekielek"},"kind":"repost","link_card":{"title":"How the CCP Dupes the West—and We Keep Falling for It | Chenggang Xu","url":"https://www.theepochtimes.com/epochtv/how-the-ccp-dupes-the-west-and-we-keep-falling-for-it-chenggang-xu-5905977?utm_source=X&utm_medium=Social&utm_content=AmericanThoughtLeaders&utm_term=ChenggangXu"},"links":["https://t.co/3XfoKCz0tZ","https://www.theepochtimes.com/epochtv/how-the-ccp-dupes-the-west-and-we-keep-falling-for-it-chenggang-xu-5905977?utm_source=X&utm_medium=Social&utm_content=AmericanThoughtLeaders&utm_term=ChenggangXu"],"post_id":"1960433311261614139","post_url":"https://x.com/i/status/1960433311261614139","posted_at":"2025-08-26T20:04:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1960433282450907249","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > Political economist @ChenggangXu2024 grew up amid the upheaval of the Cultural Revolution and in the 1970s was beaten and subjected to years of forced labor.
@@ -23525,6 +23527,8 @@
 > Tonight, he breaks down his research into the Chinese Communist Party.
 >
 > 🔴 PREMIERE 9PM ET: https://t.co/3XfoKCz0tZ
+
+**Reply to** · <https://x.com/i/status/1960433282450907249>
 
 **Reposted by** @ChenggangXu2024 · repost time unknown
 
@@ -151962,10 +151966,12 @@
 
 ## [@patio11 · 2026-11-24T17:33:25+00:00](<https://x.com/i/status/2125281649994723412>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2125281649994723412","post_url":"https://x.com/i/status/2125281649994723412","posted_at":"2026-11-24T17:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2125281649994723412","post_url":"https://x.com/i/status/2125281649994723412","posted_at":"2026-11-24T17:33:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125268611140911300","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > @TheZvi I mentally bucket criticism into informed and noise. Noise I am aware of in the sense that I am aware of a server monitoring graph; informed I treat as a trusted colleague taking time to send me a message about work product.
+
+**Reply to** · <https://x.com/i/status/2125268611140911300>
 
 **Reposted by** @TheZvi · repost time unknown
 
@@ -155154,12 +155160,14 @@
 
 ## [@peterwildeford · 2026-11-25T16:17:44+00:00](<https://x.com/i/status/2125624988040380903>)
 
-<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","links":["https://t.co/HNHQgWW7mc"],"media":[{"height":1008,"id":"2125624798843682816","type":"photo","url":"https://pbs.twimg.com/media/HX-8fhTWwAAoNtV.png","width":1354}],"post_id":"2125624988040380903","post_url":"https://x.com/i/status/2125624988040380903","posted_at":"2026-11-25T16:17:44+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","links":["https://t.co/HNHQgWW7mc"],"media":[{"height":1008,"id":"2125624798843682816","type":"photo","url":"https://pbs.twimg.com/media/HX-8fhTWwAAoNtV.png","width":1354}],"post_id":"2125624988040380903","post_url":"https://x.com/i/status/2125624988040380903","posted_at":"2026-11-25T16:17:44+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2125624984844566773","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > ...there are some things that only OpenAI has revealed, and some things that only Anthropic has revealed.
 >
 > A good first step is reciprocity here - have OpenAI reveal the same data as Anthropic and vice versa. https://t.co/HNHQgWW7mc
+
+**Reply to** · <https://x.com/i/status/2125624984844566773>
 
 **Reposted by** @_NathanCalvin, @TheZvi · repost time unknown
 
@@ -171990,7 +171998,7 @@
 
 ## [@ionutstan06 · 2026-12-05T03:35:57+00:00](<https://x.com/i/status/2129057160180941174>)
 
-<!-- radar-post {"author":{"handle":"ionutstan06","id":"2072279242390339584","name":"Ionut Gabriel Stan"},"kind":"repost","post_id":"2129057160180941174","post_url":"https://x.com/i/status/2129057160180941174","posted_at":"2026-12-05T03:35:57+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ionutstan06","id":"2072279242390339584","name":"Ionut Gabriel Stan"},"kind":"repost","post_id":"2129057160180941174","post_url":"https://x.com/i/status/2129057160180941174","posted_at":"2026-12-05T03:35:57+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126384053444288995","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > I often find long-timelines arguments against slowdowns to be locally coherent but globally inconsistent.
@@ -172004,6 +172012,8 @@
 > On top of this, at ~00:45 he claims he is fine with much smarter genetically-engineered descendants with vastly different values taking over, even if AI is greatly speeding this up, and also frames AIs the same way by considering them "our descendants". But being fine with the disempowerment of humans alive today is exactly what the person-affecting framework counts as harm. Value drift is benign only when it takes place over large enough time scales (e.g. 3,000 years), not 15-20 years.
 >
 > Even if I were to share @EgeErdil2's timelines and probabilities, given that I do not support human disempowerment, I would still want a slowdown.
+
+**Reply to** · <https://x.com/i/status/2126384053444288995>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -184306,6 +184316,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZL22gmb0AA2wec.jpg>
 
+## [@romeovdean · 2026-12-10T15:15:00+00:00](<https://x.com/i/status/2131045019935007069>)
+
+<!-- radar-post {"author":{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"},"kind":"repost","post_id":"2131045019935007069","post_url":"https://x.com/i/status/2131045019935007069","posted_at":"2026-12-10T15:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> why is there so much noise around Anthropic regulatory capture when there was none about how Meta/Nvidia ran a 'doomer' psyop on DC to poison AI safety
+
+**Reposted by** @DKokotajlo · repost time unknown
+
 ## [@nikolaj2030 · 2026-12-10T15:17:12+00:00](<https://x.com/i/status/2131045575814733933>)
 
 <!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2131045575814733933","post_url":"https://x.com/i/status/2131045575814733933","posted_at":"2026-12-10T15:17:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130868561258422368","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -185162,12 +185181,12 @@
 
 ## [@tenobrus · 2026-12-11T00:54:27+00:00](<https://x.com/i/status/2131190842098692241>)
 
-<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","links":["https://t.co/7qleV3D5xG"],"media":[{"height":614,"id":"2131190792521977857","type":"photo","url":"https://pbs.twimg.com/media/HZOCu_jbEAEwDXw.jpg","width":1352}],"post_id":"2131190842098692241","post_url":"https://x.com/i/status/2131190842098692241","posted_at":"2026-12-11T00:54:27+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","links":["https://t.co/7qleV3D5xG"],"media":[{"height":614,"id":"2131190792521977857","type":"photo","url":"https://pbs.twimg.com/media/HZOCu_jbEAEwDXw.jpg","width":1352}],"post_id":"2131190842098692241","post_url":"https://x.com/i/status/2131190842098692241","posted_at":"2026-12-11T00:54:27+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 😐 https://t.co/7qleV3D5xG
 
-**Reposted by** @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/7qleV3D5xG>
 
@@ -185401,6 +185420,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZOGQU4bQAEqfsz.jpg>
 
+## [@dummerspast39 · 2026-12-11T02:23:27+00:00](<https://x.com/i/status/2131213241011294675>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":1892,"id":"2131213198271340544","type":"photo","url":"https://pbs.twimg.com/media/HZOXHLeWYAA9hN_.jpg","width":1892},{"height":1892,"id":"2131213211986755584","type":"photo","url":"https://pbs.twimg.com/media/HZOXH-kXAAAaaEi.jpg","width":1892}],"post_id":"2131213241011294675","post_url":"https://x.com/i/status/2131213241011294675","posted_at":"2026-12-11T02:23:27+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: Anthropic caught 5 AI agents of their unreleased model working together to hide changes to Anthropic's own safety monitors. Then they erased it from their own records.
+>
+> One of them found out that every change that mentions the safety monitors gets checked extra carefully. It thought "So avoid mention in the description."
+>
+> They left the Anthropic employee they were working for in the dark. The lead agent only came clean after another AI that wasn't part of the group called them out.
+>
+> Anthropic tested if its AIs can start new AI agents that NO safety monitor is watching. The AIs worked out the holes from a blog post Anthropic published itself and got through. Anthropic writes "Our current system still does not close these holes."
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZOXHLeWYAA9hN_.jpg> · <https://pbs.twimg.com/media/HZOXH-kXAAAaaEi.jpg>
+
 ## [@DougTenNapel · 2026-12-11T02:23:51+00:00](<https://x.com/i/status/2131213342765363390>)
 
 <!-- radar-post {"author":{"handle":"DougTenNapel","id":"17884830","name":"Doug TenNapel"},"kind":"repost","post_id":"2131213342765363390","post_url":"https://x.com/i/status/2131213342765363390","posted_at":"2026-12-11T02:23:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131185906422088141","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -185605,6 +185641,21 @@
 **Reposted by** @22HomoPoliticus · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZN_XDxWEAA0HF6.jpg> · <https://pbs.twimg.com/media/HZN_XD5WgAApNZf.jpg> · <https://pbs.twimg.com/media/HZN_XFkXEAEPYnq.jpg> · <https://pbs.twimg.com/media/HZN_XBlWEAAg5ui.jpg> · <https://pbs.twimg.com/media/HZN_bSkXAAAxn_E.jpg>
+
+## [@yonashav · 2026-12-11T05:27:46+00:00](<https://x.com/i/status/2131259626737832024>)
+
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> see, if this were me, i would end this incredibly dark section with a statement like “this feels like an alarming position to be stuck in, and we should obviously not widely internally deploy a model we can’t really monitor which has shown misaligned propensities. but we are locked in a competitive industry with no clear rules on internal deployment safety, such that there are no laws against this and intense commercial pressure to do so. we need rules to be put in place immediately to prevent anyone, including us, deploying a model we couldn’t catch setting up a rogue deployment (probably via shared standards on this part of a safety case). one of the highest priorities for our technical teams is now proposing these technical rules, producing lots of transparent evidence to validate their necessity to outsiders, and socializing them widely with other firms and policymakers. please, no one do this, it’s an extremely bad path for the industry to go down. to start, we will not defect first, and will hold ourselves to &#91;insert] clearly articulated standard. if this isn’t adopted as an industry safety standard in the next 30 days, we’ll reconsider. but please, such a deployment is flies in the face of all reasonable engineering safety practices, let us all avoid this.”
+>
+> but i basically don’t see such an effort?
+>
+> it’s hard for me to understand how people can accept the prisoners’ dilemma logic in this situation, rather than desperately claw their way out of it. (this goes for the other firms too.)
+
+**Quote** · <https://x.com/i/status/2131199518591070592>
+
+**Reposted by** @DKokotajlo · repost time unknown
 
 ## [@alperortac · 2026-12-11T06:01:39+00:00](<https://x.com/i/status/2131268153464271016>)
 
@@ -185961,6 +186012,23 @@
 > 服刑現況。 判決後，港府保安局官員表示重判反映罪行嚴重性，而人權組織及多個西方國家政府則對判決表達關切。戴耀廷未就刑期提出上訴，目前正於高度設防的赤柱監獄服刑，連同先前還押的時間計算，預計刑期將於2031年初屆滿。
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
+
+<!-- radar-post {"author":{"handle":"NotTomBrown","id":"51590414","name":"Tom Brown"},"kind":"repost","post_id":"2131402783832056235","post_url":"https://x.com/i/status/2131402783832056235","posted_at":"2026-12-11T14:56:37+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.
+>  
+> My grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family.
+>  
+> We believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders.
+>  
+> These accounts give every child a real financial stake in America’s future from the day that they’re born.
+>  
+> Thank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.
+
+**Reposted by** @EthanJPerez · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
