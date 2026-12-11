@@ -9356,11 +9356,13 @@
 
 ## [@jimkxa · 2024-04-19T15:14:56+00:00](<https://x.com/i/status/1781340715257364715>)
 
-<!-- radar-post {"author":{"handle":"jimkxa","id":"2596655520","name":"Jim Keller"},"kind":"repost","links":["https://t.co/fIhTkNcYUn"],"media":[{"height":702,"id":"1781339418865135616","type":"photo","url":"https://pbs.twimg.com/media/GLiWw3XbcAAN_CG.png","width":732}],"post_id":"1781340715257364715","post_url":"https://x.com/i/status/1781340715257364715","posted_at":"2024-04-19T15:14:56+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+<!-- radar-post {"author":{"handle":"jimkxa","id":"2596655520","name":"Jim Keller"},"kind":"repost","links":["https://t.co/fIhTkNcYUn"],"media":[{"height":702,"id":"1781339418865135616","type":"photo","url":"https://pbs.twimg.com/media/GLiWw3XbcAAN_CG.png","width":732}],"post_id":"1781340715257364715","post_url":"https://x.com/i/status/1781340715257364715","posted_at":"2024-04-19T15:14:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1781340713361547642","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
 
 <!-- radar-text text -->
 > Our new chip is working&#32;
 > Great team @tenstorrent https://t.co/fIhTkNcYUn
+
+**Reply to** · <https://x.com/i/status/1781340713361547642>
 
 **Reposted by** @tenstorrent · repost time unknown
 
@@ -49068,10 +49070,12 @@
 
 ## [@Reiken27 · 2026-05-08T17:21:33+00:00](<https://x.com/i/status/2052801087275450636>)
 
-<!-- radar-post {"author":{"handle":"Reiken27","id":"774094410266976256","name":"Reiken27"},"kind":"repost","post_id":"2052801087275450636","post_url":"https://x.com/i/status/2052801087275450636","posted_at":"2026-05-08T17:21:33+00:00","repost_time":null,"reposted_by":[{"handle":"jimkxa","id":"2596655520","name":"Jim Keller"}]} -->
+<!-- radar-post {"author":{"handle":"Reiken27","id":"774094410266976256","name":"Reiken27"},"kind":"repost","post_id":"2052801087275450636","post_url":"https://x.com/i/status/2052801087275450636","posted_at":"2026-05-08T17:21:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2052790859754795323","repost_time":null,"reposted_by":[{"handle":"jimkxa","id":"2596655520","name":"Jim Keller"}]} -->
 
 <!-- radar-text text -->
 > @jimkxa wirth's law 😂
+
+**Reply to** · <https://x.com/i/status/2052790859754795323>
 
 **Reposted by** @jimkxa · repost time unknown
 
@@ -91304,7 +91308,7 @@
 
 ## [@AcerFur · 2026-10-06T22:31:22+00:00](<https://x.com/i/status/2107599624425074766>)
 
-<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","links":["https://t.co/HGjReWZybS"],"media":[{"height":443,"id":"2107599614387818496","type":"photo","url":"https://pbs.twimg.com/media/HT-yrshWEAAYY64.png","width":921}],"post_id":"2107599624425074766","post_url":"https://x.com/i/status/2107599624425074766","posted_at":"2026-10-06T22:31:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"original","post_id":"2104594302689042648","post_url":"https://x.com/i/status/2104594302689042648","posted_at":"2026-09-28T15:29:17+00:00"},"quotes":"https://x.com/i/status/2104594302689042648","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","links":["https://t.co/HGjReWZybS"],"media":[{"height":443,"id":"2107599614387818496","type":"photo","url":"https://pbs.twimg.com/media/HT-yrshWEAAYY64.png","width":921}],"post_id":"2107599624425074766","post_url":"https://x.com/i/status/2107599624425074766","posted_at":"2026-10-06T22:31:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"reply","post_id":"2104594302689042648","post_url":"https://x.com/i/status/2104594302689042648","posted_at":"2026-09-28T15:29:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104594207750992340"},"quotes":"https://x.com/i/status/2104594302689042648","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
 
 <!-- radar-text text -->
 > this was it btw https://t.co/HGjReWZybS
@@ -91321,6 +91325,8 @@
 
 <!-- radar-text quote_post.text -->
 > @deredleritt3r I did have my personal math move 37 moment yes
+
+**Reply to** · <https://x.com/i/status/2104594207750992340>
 
 ## [@willdepue · 2026-10-06T22:52:25+00:00](<https://x.com/i/status/2107604920753070317>)
 
@@ -92681,10 +92687,12 @@
 
 ## [@Act4Moo · 2026-10-08T21:44:16+00:00](<https://x.com/i/status/2108312546411499744>)
 
-<!-- radar-post {"author":{"handle":"Act4Moo","id":"1679508140390486016","name":"𝓐𝓲𝓶𝓷𝓮𝓼𝓲𝓼"},"kind":"repost","post_id":"2108312546411499744","post_url":"https://x.com/i/status/2108312546411499744","posted_at":"2026-10-08T21:44:16+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+<!-- radar-post {"author":{"handle":"Act4Moo","id":"1679508140390486016","name":"𝓐𝓲𝓶𝓷𝓮𝓼𝓲𝓼"},"kind":"repost","post_id":"2108312546411499744","post_url":"https://x.com/i/status/2108312546411499744","posted_at":"2026-10-08T21:44:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2107997843982311617","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
 
 <!-- radar-text text -->
 > @yuric_ori 《规矩不能坏》《吃了不烧心》《先把规矩立住，路才能越走越宽》《不怕亏钱吗？怕，更怕账本不清》《抢的走铺子，抢不走人心》《明天怎么办？先做》《剩下怎么办？倒掉，人不能没良心》《终于好起来了；嗯，要稳》《帐要一笔一笔的记清楚，谁的货谁负责》《宁可少挣点，也不能坏了规矩》
+
+**Reply to** · <https://x.com/i/status/2107997843982311617>
 
 **Reposted by** @ec12edfae2cb221 · repost time unknown
 
@@ -93057,10 +93065,12 @@
 
 ## [@MagicalTux · 2026-10-09T15:42:30+00:00](<https://x.com/i/status/2108583893809201216>)
 
-<!-- radar-post {"author":{"handle":"MagicalTux","id":"20656604","name":"Mark Karpelès"},"kind":"repost","links":["https://t.co/Y3R88hO4Xs"],"media":[{"height":1941,"id":"2108583886217412610","type":"photo","url":"https://pbs.twimg.com/media/HUMx320aAAIgSCD.jpg","width":2588}],"post_id":"2108583893809201216","post_url":"https://x.com/i/status/2108583893809201216","posted_at":"2026-10-09T15:42:30+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+<!-- radar-post {"author":{"handle":"MagicalTux","id":"20656604","name":"Mark Karpelès"},"kind":"repost","links":["https://t.co/Y3R88hO4Xs"],"media":[{"height":1941,"id":"2108583886217412610","type":"photo","url":"https://pbs.twimg.com/media/HUMx320aAAIgSCD.jpg","width":2588}],"post_id":"2108583893809201216","post_url":"https://x.com/i/status/2108583893809201216","posted_at":"2026-10-09T15:42:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2108583466136727760","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
 
 <!-- radar-text text -->
 > @moo9000 Left to right: e-SIM, CPU with firmware able to recognize Ledger's font as shown on screen and capture words as they appear on screen, and a LTE module that can connect once the seed has been fully captured. https://t.co/Y3R88hO4Xs
+
+**Reply to** · <https://x.com/i/status/2108583466136727760>
 
 **Reposted by** @ec12edfae2cb221 · repost time unknown
 
@@ -95124,7 +95134,7 @@
 
 ## [@wuyuesanren · 2026-10-13T05:11:40+00:00](<https://x.com/i/status/2109874692740035062>)
 
-<!-- radar-post {"author":{"handle":"wuyuesanren","id":"49216398","name":"五岳散人"},"kind":"repost","post_id":"2109874692740035062","post_url":"https://x.com/i/status/2109874692740035062","posted_at":"2026-10-13T05:11:40+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2109611989878128855","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
+<!-- radar-post {"author":{"handle":"wuyuesanren","id":"49216398","name":"五岳散人"},"kind":"repost","post_id":"2109874692740035062","post_url":"https://x.com/i/status/2109874692740035062","posted_at":"2026-10-13T05:11:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DongBeiYuZaiLXF","id":"2870513395","name":"東北御厨💙💛"},"kind":"original","media":[{"duration":118.838,"format":"video/mp4","height":1080,"id":"2109611815848333312","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2109611815848333312/img/pTMqEiSvqwLvLx-J.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2109611815848333312/vid/avc1/1898x1080/DB27tXZKJ0k5XFCF.mp4","width":1898}],"post_id":"2109611989878128855","post_url":"https://x.com/i/status/2109611989878128855","posted_at":"2026-10-12T11:47:47+00:00"},"quotes":"https://x.com/i/status/2109611989878128855","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
 
 <!-- radar-text text -->
 > 看了一下，这位是在自比蟑螂么？
@@ -95132,6 +95142,61 @@
 **Quote** · <https://x.com/i/status/2109611989878128855>
 
 **Reposted by** @Jessica58342094 · repost time unknown
+
+**Quoted post** · @DongBeiYuZaiLXF
+
+<!-- radar-text quote_post.text -->
+> 【中文字幕｜一位穆斯林老哥讲述他通过在日本多娶妻子多生育来实现日本伊斯兰化的计划】
+>
+> 说老实话从言论自由的角度讲，他讲出这样的计划完全是他的自由。但是现实角度来说，这个计划很难成功。
+>
+> 因为日本这个国家最独特的地方，就是他们对于日本为何之所以是日本，日本人怎样才能是日本人这点，可能有其他国家无法想象的坚持和坚守。
+>
+> 不论是最近的地车祭的事故，还是被外界诟病了很久的海豚湾，你会发现日本人不管外面说什么都会继续坚持下去。
+>
+> 日本并不是拒绝外面文明的影响，当他们认为自己落后需要接受先进文明的时候，他们会采取一种只要自己的东西和他们想要学的东西不发生冲突，他们就会尽量保留的做法。
+>
+> 这种做法让日本在明治维新前后快速吸收了当时最先进的文明的同时，保留了大量日本人引以为傲的传统。作为现代文明国家之一，日本人依然保留了自己很多特点。
+>
+> 今天的日本对待外来者，的态度仍然是那种“我知道我和你不一样，我们就彼此包容和接受彼此的不一样”，然后，相互礼貌和克制的共同生活。
+>
+> 所以我本身并不认为这是一种排外。
+>
+> 但是当任何的外来者，试图以“接受我”的名义，尝试着让日本人做出改变的时候，会立刻让他们产生警觉。
+>
+> 当这种尝试，所处的影响范围很小，并不会实际影响到日本人作为日本人的那些传统的时候，这种警觉带来的可能就是某些戴着礼貌的疏远和拒绝。
+>
+> 而当这种尝试，发展到一定阶段，实实在在影响到了日本人的生活，或者说让大部分日本人都已经觉察到的时候，你就会感觉到来自日本人那种强烈的排斥。甚至可能会勾起日本人千百年来那种存亡危机的意识。
+>
+> 大概率的实际体验，就是昨天还笑嘻嘻和你很有礼貌的日本人突然就翻脸了。
+>
+> 当然，如果不是在日本生活很久，很多人其实无法体验到，那种带着礼貌的拒绝和疏远，就是一种强烈的要翻脸的信号，所谓的“突然的”翻脸，很多时候可能也是误解。
+>
+> 日本人有时候也很委屈，我明明那么礼貌告诉你我要翻脸了呀。
+>
+> 另外，我不看好他的计划的另一点，就是千万不要小看了日本的那种集体主义教育。
+>
+> 很多初代来日本的人，或许体验不深，但是他们的孩子如果一开始就进入日本的公立学校，就会体验到那种，没有一句集体主义，但却无处不在的集体主义教育。
+>
+> 过程就不说了，但是达成的一个效果就是，孩子们会从小就形成一种，人在集体中是安心的，人在集体中遵守那些集体的规则就可以放心，而违反一些规则给集体中的其他人添麻烦是让人不安的。
+>
+> 比如我自己的亲身体验，那就是我的孩子现在时不时会给我讲解一些我自己原来并不知道的规矩。我完全可以感觉到他似乎特别担心自己的爸爸在日常生活中，如果违反那些规则，他会有对么困る(局促，不安），显然这些东西不是我教的，我也教不出来。
+>
+> 所以即便那个老哥的在日本多生孩子的计划能够实行，除非有将这些孩子集中在一起的专门学校，不然只要进入日本的教育系统，他们很难避免被日本的这种教育所影响。
+>
+> 他们可能会保留自己的宗教信仰，但大概率会形成一种：“这是我的宗教信仰，我不应该因为我自己的信仰区去影响或者改变别人”的想法。
+>
+> 毕竟对日本现在宗教状态有所了解就会知道，就算是神仙，也不可以彼此之间添迷惑的。
+>
+> 那么可能后果就是，一个有着传统教义的宗教在日本或许可以传播，但大概率会被个人化和世俗化。
+>
+> 最后说一下我个人的感觉吧，虽然日本人很在意是不是给别人添迷惑，感觉好像很在意别人的眼光，但当你把这个范围从个人扩大到他们的集体意识和民族认知上，你会发现任何外部对他们施加的影响，试图对他们改变的尝试，得到的回应大概是：
+>
+> 「貴重なご意見をありがとうございます。大変恐縮ですが、あなたは一体、何様のつもりでいらっしゃるのでしょうか。」
+>
+> (非常感谢您提出的宝贵的意见。但是非常抱歉的问一句：你他妈谁呀？）
+
+**Media** · <https://video.twimg.com/amplify_video/2109611815848333312/vid/avc1/1898x1080/DB27tXZKJ0k5XFCF.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2109611815848333312/img/pTMqEiSvqwLvLx-J.jpg>
 
 ## [@poteto · 2026-10-13T05:52:38+00:00](<https://x.com/i/status/2109885001584292091>)
 
@@ -118486,10 +118551,12 @@
 
 ## [@Snapdragon · 2026-11-07T12:52:56+00:00](<https://x.com/i/status/2119050467585949756>)
 
-<!-- radar-post {"author":{"handle":"Snapdragon","id":"18238788","name":"Snapdragon"},"kind":"repost","post_id":"2119050467585949756","post_url":"https://x.com/i/status/2119050467585949756","posted_at":"2026-11-07T12:52:56+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+<!-- radar-post {"author":{"handle":"Snapdragon","id":"18238788","name":"Snapdragon"},"kind":"repost","post_id":"2119050467585949756","post_url":"https://x.com/i/status/2119050467585949756","posted_at":"2026-11-07T12:52:56+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118764469270802447","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
 
 <!-- radar-text text -->
 > @dhh @anduriltech @PalmerLuckey Exciting to see it all coming together!
+
+**Reply to** · <https://x.com/i/status/2118764469270802447>
 
 **Reposted by** @PalmerLuckey · repost time unknown
 
@@ -124481,7 +124548,7 @@
 
 ## [@anduriltech · 2026-11-11T14:35:17+00:00](<https://x.com/i/status/2120525776785215543>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2120516313558700032","modified_at":"1970-01-01T00:00:00.000Z","title":"Veteran Ready: Hiring for Careers of Conviction"},"author":{"handle":"anduriltech","id":"876836424036659200","name":"Anduril Industries"},"kind":"repost","links":["https://t.co/OXUwRb9beV","https://x.com/i/article/2120516313558700032"],"post_id":"2120525776785215543","post_url":"https://x.com/i/status/2120525776785215543","posted_at":"2026-11-11T14:35:17+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-11T14:35:17.000Z","id":"2120516313558700032","modified_at":"2026-11-11T14:35:17.000Z","title":"Veteran Ready: Hiring for Careers of Conviction"},"author":{"handle":"anduriltech","id":"876836424036659200","name":"Anduril Industries"},"kind":"repost","links":["https://t.co/OXUwRb9beV","https://x.com/i/article/2120516313558700032"],"post_id":"2120525776785215543","post_url":"https://x.com/i/status/2120525776785215543","posted_at":"2026-11-11T14:35:17+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
 
 <!-- radar-text text -->
 > Matt Kaplan, Chief Administrative Officer, flew Apaches and Chinooks for a decade before joining Anduril.
@@ -159548,10 +159615,12 @@
 
 ## [@allTheYud · 2026-11-27T21:36:35+00:00](<https://x.com/i/status/2126430008822612321>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2126430008822612321","post_url":"https://x.com/i/status/2126430008822612321","posted_at":"2026-11-27T21:36:35+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2126430008822612321","post_url":"https://x.com/i/status/2126430008822612321","posted_at":"2026-11-27T21:36:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2126391973309207026","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > @coldhealing Refusing openly is fine.  Secretly sabotaging the user without telling them is not fine.  This would be true about a professional engineer, and is tenfold true of how you ought to raise your AIs to interact with humans.
+
+**Reply to** · <https://x.com/i/status/2126391973309207026>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -171307,7 +171376,7 @@
 
 ## [@anemll · 2026-12-05T00:58:04+00:00](<https://x.com/i/status/2129017427333951604>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2110456571927097344","modified_at":"1970-01-01T00:00:00.000Z","title":"Three-bit MLP vector quantization on the Apple Neural Engine"},"author":{"handle":"anemll","id":"1876075666720112640","name":"Anemll"},"kind":"repost","links":["https://t.co/blpA1DEFwP","https://x.com/i/article/2110456571927097344"],"post_id":"2129017427333951604","post_url":"https://x.com/i/status/2129017427333951604","posted_at":"2026-12-05T00:58:04+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-05T00:58:04.000Z","id":"2110456571927097344","modified_at":"2026-12-05T00:58:04.000Z","title":"Three-bit MLP vector quantization on the Apple Neural Engine"},"author":{"handle":"anemll","id":"1876075666720112640","name":"Anemll"},"kind":"repost","links":["https://t.co/blpA1DEFwP","https://x.com/i/article/2110456571927097344"],"post_id":"2129017427333951604","post_url":"https://x.com/i/status/2129017427333951604","posted_at":"2026-12-05T00:58:04+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/blpA1DEFwP
@@ -184540,7 +184609,7 @@
 
 ## [@modretro · 2026-12-11T00:34:50+00:00](<https://x.com/i/status/2131185906422088141>)
 
-<!-- radar-post {"author":{"handle":"modretro","id":"1787979332268568576","name":"ModRetro"},"kind":"repost","links":["https://t.co/LVOEhApSiG","https://t.co/PMd6VvpUE3","https://x.com/modretro/status/2131184496234090514"],"media":[{"duration":100.2,"format":"video/mp4","height":2160,"id":"2131185008589283328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131185008589283328/img/MKLYjKzPq8HUkCVr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131185008589283328/vid/avc1/3840x2160/XHIz_y5Zu63yP0ZS.mp4","width":3840}],"post_id":"2131185906422088141","post_url":"https://x.com/i/status/2131185906422088141","posted_at":"2026-12-11T00:34:50+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2131174603766775808","modified_at":"1970-01-01T00:00:00.000Z","title":"A Double Dose of Earthworm Jim"},"author":{"handle":"modretro","id":"1787979332268568576","name":"ModRetro"},"kind":"original","links":["https://t.co/DmvMnZyGnX","https://x.com/i/article/2131174603766775808"],"post_id":"2131184496234090514","post_url":"https://x.com/i/status/2131184496234090514","posted_at":"2026-12-11T00:29:14+00:00"},"quotes":"https://x.com/i/status/2131184496234090514","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+<!-- radar-post {"author":{"handle":"modretro","id":"1787979332268568576","name":"ModRetro"},"kind":"repost","links":["https://t.co/LVOEhApSiG","https://t.co/PMd6VvpUE3","https://x.com/modretro/status/2131184496234090514"],"media":[{"duration":100.2,"format":"video/mp4","height":2160,"id":"2131185008589283328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131185008589283328/img/MKLYjKzPq8HUkCVr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131185008589283328/vid/avc1/3840x2160/XHIz_y5Zu63yP0ZS.mp4","width":3840}],"post_id":"2131185906422088141","post_url":"https://x.com/i/status/2131185906422088141","posted_at":"2026-12-11T00:34:50+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-11T00:29:14.000Z","id":"2131174603766775808","modified_at":"2026-12-11T00:29:14.000Z","title":"A Double Dose of Earthworm Jim"},"author":{"handle":"modretro","id":"1787979332268568576","name":"ModRetro"},"kind":"original","links":["https://t.co/DmvMnZyGnX","https://x.com/i/article/2131174603766775808"],"post_id":"2131184496234090514","post_url":"https://x.com/i/status/2131184496234090514","posted_at":"2026-12-11T00:29:14+00:00"},"quotes":"https://x.com/i/status/2131184496234090514","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
 
 <!-- radar-text text -->
 > Earthworm Jim had no business working. It worked anyway, and a year later it worked again.&#32;
