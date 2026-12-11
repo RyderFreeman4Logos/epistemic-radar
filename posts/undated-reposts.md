@@ -8559,10 +8559,12 @@
 
 ## [@DanielHadas2 · 2024-02-29T18:25:07+00:00](<https://x.com/i/status/1763269181531623878>)
 
-<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1763269181531623878","post_url":"https://x.com/i/status/1763269181531623878","posted_at":"2024-02-29T18:25:07+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1763269181531623878","post_url":"https://x.com/i/status/1763269181531623878","posted_at":"2024-02-29T18:25:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1763269177677111691","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > If a culture really is due for collapse because it is confronted with the practices of another culture, then the problem lies with the culture that so easily collapses, not with the confrontation.
+
+**Reply to** · <https://x.com/i/status/1763269177677111691>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -8596,10 +8598,12 @@
 
 ## [@DanielHadas2 · 2024-03-01T16:06:40+00:00](<https://x.com/i/status/1763596726475149790>)
 
-<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1763596726475149790","post_url":"https://x.com/i/status/1763596726475149790","posted_at":"2024-03-01T16:06:40+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1763596726475149790","post_url":"https://x.com/i/status/1763596726475149790","posted_at":"2024-03-01T16:06:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1763596723656479016","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > A couple of six-year-olds pointing at each other, smeared with tears, shouting "No, he's the 𝘳𝘦𝘢𝘭 bully! - why would any grown-up wish to conduct politics in this fashion?
+
+**Reply to** · <https://x.com/i/status/1763596723656479016>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -8736,12 +8740,14 @@
 
 ## [@chiefgrug · 2024-03-07T01:39:43+00:00](<https://x.com/i/status/1765552881157964118>)
 
-<!-- radar-post {"author":{"handle":"chiefgrug","id":"1519794000361885697","name":"Shelby"},"kind":"repost","post_id":"1765552881157964118","post_url":"https://x.com/i/status/1765552881157964118","posted_at":"2024-03-07T01:39:43+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"chiefgrug","id":"1519794000361885697","name":"Shelby"},"kind":"repost","post_id":"1765552881157964118","post_url":"https://x.com/i/status/1765552881157964118","posted_at":"2024-03-07T01:39:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1765550695095378351","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @pmarca Insinuation being that nationalization of powerful tech makes it less dangerous. Fundamentally disagree.&#32;
 >
 > AI is a scary existential threat that should never be exclusively wielded gov.
+
+**Reply to** · <https://x.com/i/status/1765550695095378351>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -8836,32 +8842,38 @@
 
 ## [@jburnmurdoch · 2024-03-11T14:40:09+00:00](<https://x.com/i/status/1767198834973626460>)
 
-<!-- radar-post {"author":{"handle":"jburnmurdoch","id":"43878033","name":"John Burn-Murdoch"},"kind":"repost","post_id":"1767198834973626460","post_url":"https://x.com/i/status/1767198834973626460","posted_at":"2024-03-11T14:40:09+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"jburnmurdoch","id":"43878033","name":"John Burn-Murdoch"},"kind":"repost","post_id":"1767198834973626460","post_url":"https://x.com/i/status/1767198834973626460","posted_at":"2024-03-11T14:40:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1767198832314458331","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Once you realise this, the Dem -&amp;gt; Rep migration among non-white voters that we’ve seen in recent years becomes not so much a case of natural Democrats drifting away because they’ve become disillusioned, but natural Republicans realising they’ve been voting for the wrong party.
+
+**Reply to** · <https://x.com/i/status/1767198832314458331>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@redeemed_zoomer · 2024-03-11T15:25:33+00:00](<https://x.com/i/status/1767210259360121214>)
 
-<!-- radar-post {"author":{"handle":"redeemed_zoomer","id":"1585693102605357061","name":"Redeemed Zoomer"},"kind":"repost","post_id":"1767210259360121214","post_url":"https://x.com/i/status/1767210259360121214","posted_at":"2024-03-11T15:25:33+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"redeemed_zoomer","id":"1585693102605357061","name":"Redeemed Zoomer"},"kind":"repost","post_id":"1767210259360121214","post_url":"https://x.com/i/status/1767210259360121214","posted_at":"2024-03-11T15:25:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1767208684365484497","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @LilCyclone Yeah and I know official Catholic teaching isn't pelagian or even semi-pelagian, that's just often a lay tendency.&#32;
 >
 > The same way official Calvinism teaches the real presence but most lay Calvinists are Zwinglians
 
+**Reply to** · <https://x.com/i/status/1767208684365484497>
+
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@brpar1s · 2024-03-11T19:51:04+00:00](<https://x.com/i/status/1767277078393618562>)
 
-<!-- radar-post {"author":{"handle":"brpar1s","id":"503884507","name":"Bryan Paris"},"kind":"repost","post_id":"1767277078393618562","post_url":"https://x.com/i/status/1767277078393618562","posted_at":"2024-03-11T19:51:04+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"brpar1s","id":"503884507","name":"Bryan Paris"},"kind":"repost","post_id":"1767277078393618562","post_url":"https://x.com/i/status/1767277078393618562","posted_at":"2024-03-11T19:51:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1767276785803436238","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @gfodor counterpoint: CCP memes are clunky and inept, coming across a cultural barrier, while democrat memes have already caused immense destruction
 >
 > perhaps this would flip over time but seems true at present
+
+**Reply to** · <https://x.com/i/status/1767276785803436238>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -54857,7 +54869,7 @@
 
 ## [@elonmusk · 2026-06-08T21:01:17+00:00](<https://x.com/i/status/2064090411153654078>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2064090411153654078","post_url":"https://x.com/i/status/2064090411153654078","posted_at":"2026-06-08T21:01:17+00:00","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2064090411153654078","post_url":"https://x.com/i/status/2064090411153654078","posted_at":"2026-06-08T21:01:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2063961745387876580","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
 
 <!-- radar-text text -->
 > It wasn’t.&#32;
@@ -54865,6 +54877,8 @@
 > With rare exception, colonies were unprofitable, meaning more was spent building infrastructure like roads, railways, buildings, etc. than was exported.&#32;
 >
 > And look at places like Singapore and Hong Kong. Both were colonies for a long time and yet they are extremely prosperous.
+
+**Reply to** · <https://x.com/i/status/2063961745387876580>
 
 **Reposted by** @Amatsun1729 · repost time unknown
 
@@ -135615,7 +135629,7 @@
 
 ## [@u1tra_instinct · 2026-11-17T22:08:21+00:00](<https://x.com/i/status/2122814124380021123>)
 
-<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","links":["https://t.co/eYuhYABAri"],"media":[{"duration":19.166,"format":"video/mp4","height":768,"id":"2122814060957671425","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122814060957671425/img/yU03aAWrvm28Kje-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122814060957671425/vid/avc1/1376x768/kKlp6BEN-pBIQQFZ.mp4","width":1376}],"post_id":"2122814124380021123","post_url":"https://x.com/i/status/2122814124380021123","posted_at":"2026-11-17T22:08:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HermesWatcher","id":"2077067404904173569","name":"Hermes Release Watch"},"kind":"original","link_card":{"title":"GitHub - Keys-Wasserman/hermes-imagination-studio: Hermes Agent plugin: one plugin, a whole film...","url":"https://github.com/Keys-Wasserman/hermes-imagination-studio"},"links":["https://github.com/Keys-Wasserman/hermes-imagination-studio","https://github.com/drowzeys/Imagination-Studio-by-keys-Wasserman","https://t.co/Yinrd3sTii","https://t.co/me7X1Aba59"],"post_id":"2122751760267911173","post_url":"https://x.com/i/status/2122751760267911173","posted_at":"2026-11-17T18:00:33+00:00"},"quotes":"https://x.com/i/status/2122751760267911173","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","links":["https://t.co/eYuhYABAri"],"media":[{"duration":19.166,"format":"video/mp4","height":768,"id":"2122814060957671425","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122814060957671425/img/yU03aAWrvm28Kje-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122814060957671425/vid/avc1/1376x768/kKlp6BEN-pBIQQFZ.mp4","width":1376}],"post_id":"2122814124380021123","post_url":"https://x.com/i/status/2122814124380021123","posted_at":"2026-11-17T22:08:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HermesWatcher","id":"2077067404904173569","name":"Hermes Release Watch"},"kind":"reply","link_card":{"title":"GitHub - Keys-Wasserman/hermes-imagination-studio: Hermes Agent plugin: one plugin, a whole film...","url":"https://github.com/Keys-Wasserman/hermes-imagination-studio"},"links":["https://github.com/Keys-Wasserman/hermes-imagination-studio","https://github.com/drowzeys/Imagination-Studio-by-keys-Wasserman","https://t.co/Yinrd3sTii","https://t.co/me7X1Aba59"],"post_id":"2122751760267911173","post_url":"https://x.com/i/status/2122751760267911173","posted_at":"2026-11-17T18:00:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122751748200882646"},"quotes":"https://x.com/i/status/2122751760267911173","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > Just created this using Hermes + Imagination studio plugin&#32;
@@ -135643,6 +135657,8 @@
 >
 > Install:
 > hermes plugins install imagination-studio --enable
+
+**Reply to** · <https://x.com/i/status/2122751748200882646>
 
 **GitHub - Keys-Wasserman/hermes-imagination-studio: Hermes Agent plugin: one plugin, a whole film...**
 
@@ -184655,6 +184671,19 @@
 **Links** · <https://t.co/NDjId0fSft>
 
 **Media** · <https://pbs.twimg.com/media/HZN_wn8WIAAnbBT.jpg>
+
+## [@peterbarnett_ · 2026-12-11T00:42:01+00:00](<https://x.com/i/status/2131187714842395025>)
+
+<!-- radar-post {"author":{"handle":"peterbarnett_","id":"824553073976635394","name":"Peter Barnett"},"kind":"repost","links":["https://t.co/MVu7Wzqz99"],"media":[{"height":716,"id":"2131187424017424384","type":"photo","url":"https://pbs.twimg.com/media/HZN_q65WoAAGUTG.jpg","width":1206}],"post_id":"2131187714842395025","post_url":"https://x.com/i/status/2131187714842395025","posted_at":"2026-12-11T00:42:01+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+
+<!-- radar-text text -->
+> Something you read just before you’re paperclipped https://t.co/MVu7Wzqz99
+
+**Reposted by** @KatjaGrace · repost time unknown
+
+**Links** · <https://t.co/MVu7Wzqz99>
+
+**Media** · <https://pbs.twimg.com/media/HZN_q65WoAAGUTG.jpg>
 
 ## [@tenobrus · 2026-12-11T00:54:27+00:00](<https://x.com/i/status/2131190842098692241>)
 
