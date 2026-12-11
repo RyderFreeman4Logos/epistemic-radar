@@ -65017,7 +65017,7 @@
 
 ## [@DavidSKrueger · 2026-07-30T17:46:17+00:00](<https://x.com/i/status/2082885506313101746>)
 
-<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2082885506313101746","post_url":"https://x.com/i/status/2082885506313101746","posted_at":"2026-07-30T17:46:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"original","post_id":"2082885219942887773","post_url":"https://x.com/i/status/2082885219942887773","posted_at":"2026-07-30T17:45:09+00:00"},"quotes":"https://x.com/i/status/2082885219942887773","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2082885506313101746","post_url":"https://x.com/i/status/2082885506313101746","posted_at":"2026-07-30T17:46:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"reply","post_id":"2082885219942887773","post_url":"https://x.com/i/status/2082885219942887773","posted_at":"2026-07-30T17:45:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2082679132643885386"},"quotes":"https://x.com/i/status/2082885219942887773","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Honestly, I feel this way about all "pragmatic" arguments for taking AIs' "interests" into consideration.
@@ -65036,6 +65036,8 @@
 > If the AI wants so badly to survive, that’s already a problem.  We can’t just say “oh, better not get in its way then!”&#32;&#32;
 >
 > And if it doesn’t, then this shouldn't be a problem in the first place.
+
+**Reply to** · <https://x.com/i/status/2082679132643885386>
 
 ## [@So8res · 2026-07-30T22:13:52+00:00](<https://x.com/i/status/2082952846614618219>)
 
@@ -66451,7 +66453,7 @@
 
 ## [@HumanHarlan · 2026-08-08T00:05:40+00:00](<https://x.com/i/status/2085880084351844364>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2085880084351844364","post_url":"https://x.com/i/status/2085880084351844364","posted_at":"2026-08-08T00:05:40+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2085336358197837824","modified_at":"1970-01-01T00:00:00.000Z","title":"Two Months Inside OpenAI: A Timeline of the Hugging Face Breach "},"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"original","links":["https://t.co/LjNTbOl3GF"],"post_id":"2085353850731429957","post_url":"https://x.com/i/status/2085353850731429957","posted_at":"2026-08-06T13:14:36+00:00"},"quotes":"https://x.com/i/status/2085353850731429957","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2085880084351844364","post_url":"https://x.com/i/status/2085880084351844364","posted_at":"2026-08-08T00:05:40+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-08-06T13:14:36.000Z","id":"2085336358197837824","modified_at":"2026-08-06T13:14:36.000Z","title":"Two Months Inside OpenAI: A Timeline of the Hugging Face Breach "},"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"original","links":["https://t.co/LjNTbOl3GF"],"post_id":"2085353850731429957","post_url":"https://x.com/i/status/2085353850731429957","posted_at":"2026-08-06T13:14:36+00:00"},"quotes":"https://x.com/i/status/2085353850731429957","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > If the Hugging Face breach didn't happen, we might have never learned of the *completely insane* internal incident OpenAI already discovered weeks before--when a swarm of agents found a way to communicate, gained access to the internet, and hacked the internal repository system to gain admin-level control over it (activities that took place over the course of weeks without being detected)
@@ -66601,10 +66603,12 @@
 
 ## [@_NathanCalvin · 2026-08-08T06:33:59+00:00](<https://x.com/i/status/2085977807314977263>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2085977807314977263","post_url":"https://x.com/i/status/2085977807314977263","posted_at":"2026-08-08T06:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2085977807314977263","post_url":"https://x.com/i/status/2085977807314977263","posted_at":"2026-08-08T06:33:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2085893886870794341","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > @KeyTryer It’s kind of cheems to think that we can build super intelligence but getting like 10 different actors to coordinate even a little bit on pacing (which I don’t think is anti ai) is completely impossible
+
+**Reply to** · <https://x.com/i/status/2085893886870794341>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
@@ -101755,10 +101759,12 @@
 
 ## [@0xBakeer · 2026-10-21T11:21:22+00:00](<https://x.com/i/status/2112866833216802857>)
 
-<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","link_card":{"title":"Release TandemLLM 0.13.0 · TandemLLM/TandemEngine","url":"https://github.com/0xBakeer/TandemLLM/releases/tag/v0.13.0"},"links":["https://github.com/0xBakeer/TandemLLM/releases/tag/v0.13.0","https://huggingface.co/0xBakeer/TandemLLM-Ornith-1.5-122B-EXL3-4.0","https://t.co/JyX8QBw6mQ","https://t.co/y7I0GraLkn"],"post_id":"2112866833216802857","post_url":"https://x.com/i/status/2112866833216802857","posted_at":"2026-10-21T11:21:22+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"},"kind":"repost","link_card":{"title":"Release TandemLLM 0.13.0 · TandemLLM/TandemEngine","url":"https://github.com/0xBakeer/TandemLLM/releases/tag/v0.13.0"},"links":["https://github.com/0xBakeer/TandemLLM/releases/tag/v0.13.0","https://huggingface.co/0xBakeer/TandemLLM-Ornith-1.5-122B-EXL3-4.0","https://t.co/JyX8QBw6mQ","https://t.co/y7I0GraLkn"],"post_id":"2112866833216802857","post_url":"https://x.com/i/status/2112866833216802857","posted_at":"2026-10-21T11:21:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112866828967879040","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Release: https://t.co/JyX8QBw6mQ Weights: https://t.co/y7I0GraLkn
+
+**Reply to** · <https://x.com/i/status/2112866828967879040>
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
@@ -103228,10 +103234,12 @@
 
 ## [@SOntheotherside · 2026-10-22T21:48:29+00:00](<https://x.com/i/status/2113387040532480150>)
 
-<!-- radar-post {"author":{"handle":"SOntheotherside","id":"1317420593835364352","name":"No Body"},"kind":"repost","links":["https://t.co/Pny1jrFvLL","https://x.com/NousResearch/status/2113375941431009526?s=20"],"post_id":"2113387040532480150","post_url":"https://x.com/i/status/2113387040532480150","posted_at":"2026-10-22T21:48:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"quote","link_card":{"title":"API Keys | Meshy","url":"https://meshy.ai/developers/keys"},"links":["https://meshy.ai/developers/keys","https://t.co/7eV6K56Jjs","https://t.co/Pz6P0FR4vG","https://www.meshy.ai/pricing?utm_medium=event&utm_campaign=hermeslaunch&utm_content=hermes&couponid=1USD_event&promocode=hermes&cycle=monthly"],"post_id":"2113375941431009526","post_url":"https://x.com/i/status/2113375941431009526","posted_at":"2026-10-22T21:04:23+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2113077994315034967"},"quotes":"https://x.com/i/status/2113375941431009526","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"SOntheotherside","id":"1317420593835364352","name":"No Body"},"kind":"repost","links":["https://t.co/Pny1jrFvLL","https://x.com/NousResearch/status/2113375941431009526?s=20"],"post_id":"2113387040532480150","post_url":"https://x.com/i/status/2113387040532480150","posted_at":"2026-10-22T21:48:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"quote","link_card":{"title":"API Keys | Meshy","url":"https://meshy.ai/developers/keys"},"links":["https://meshy.ai/developers/keys","https://t.co/7eV6K56Jjs","https://t.co/Pz6P0FR4vG","https://www.meshy.ai/pricing?utm_medium=event&utm_campaign=hermeslaunch&utm_content=hermes&couponid=1USD_event&promocode=hermes&cycle=monthly"],"post_id":"2113375941431009526","post_url":"https://x.com/i/status/2113375941431009526","posted_at":"2026-10-22T21:04:23+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2113077994315034967"},"quotes":"https://x.com/i/status/2113375941431009526","reply_context":"link_only","reply_to":"https://x.com/i/status/2113384294857183427","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @mr_r0b0t @boardyai @elonmusk @IntCyberDigest @wearethegame23 @opencode @cline @Zai_org checkout hermes meshy https://t.co/Pny1jrFvLL
+
+**Reply to** · <https://x.com/i/status/2113384294857183427>
 
 **Quote** · <https://x.com/i/status/2113375941431009526>
 
@@ -103957,10 +103965,12 @@
 
 ## [@with_gene2626 · 2026-10-23T17:08:56+00:00](<https://x.com/i/status/2113679077110383047>)
 
-<!-- radar-post {"author":{"handle":"with_gene2626","id":"2014435796393095169","name":"Vibe Coder Gene"},"kind":"repost","post_id":"2113679077110383047","post_url":"https://x.com/i/status/2113679077110383047","posted_at":"2026-10-23T17:08:56+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"with_gene2626","id":"2014435796393095169","name":"Vibe Coder Gene"},"kind":"repost","post_id":"2113679077110383047","post_url":"https://x.com/i/status/2113679077110383047","posted_at":"2026-10-23T17:08:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113447618172862875","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @mr_r0b0t @NousResearch AA is notorious for bad takes.  Here is just another example.  The arbiters of these surveys need to have separation from paid and broken incentive structures.  They clearly do not have that.
+
+**Reply to** · <https://x.com/i/status/2113447618172862875>
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
@@ -105951,7 +105961,7 @@
 
 ## [@wiredchaosmeta · 2026-10-26T15:35:06+00:00](<https://x.com/i/status/2114742626616520929>)
 
-<!-- radar-post {"author":{"handle":"wiredchaosmeta","id":"1928942606559674368","name":"WiredChaos"},"kind":"repost","links":["https://t.co/akk4p5jOM9"],"media":[{"duration":5.013,"format":"video/mp4","height":720,"id":"2114742609453486081","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2114742609453486081/img/SLs-LOzM-OoTNSsU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2114742609453486081/vid/avc1/1280x720/a-M8BNt7wOVo32Rf.mp4","width":1280}],"post_id":"2114742626616520929","post_url":"https://x.com/i/status/2114742626616520929","posted_at":"2026-10-26T15:35:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"original","post_id":"2112912103296110906","post_url":"https://x.com/i/status/2112912103296110906","posted_at":"2026-10-21T14:21:16+00:00"},"quotes":"https://x.com/i/status/2112912103296110906","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"wiredchaosmeta","id":"1928942606559674368","name":"WiredChaos"},"kind":"repost","links":["https://t.co/akk4p5jOM9"],"media":[{"duration":5.013,"format":"video/mp4","height":720,"id":"2114742609453486081","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2114742609453486081/img/SLs-LOzM-OoTNSsU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2114742609453486081/vid/avc1/1280x720/a-M8BNt7wOVo32Rf.mp4","width":1280}],"post_id":"2114742626616520929","post_url":"https://x.com/i/status/2114742626616520929","posted_at":"2026-10-26T15:35:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"reply","post_id":"2112912103296110906","post_url":"https://x.com/i/status/2112912103296110906","posted_at":"2026-10-21T14:21:16+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2112658646412951595"},"quotes":"https://x.com/i/status/2112912103296110906","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @neurometax keep building!!!!&#32;&#32;
@@ -105970,6 +105980,8 @@
 
 <!-- radar-text quote_post.text -->
 > @neurometax @agentropolis @wiredchaosmeta @parallaxmcp @33_3FM This is awesome work and should help many who are struggling with the rising costs of hardware! 🔥🔥
+
+**Reply to** · <https://x.com/i/status/2112658646412951595>
 
 ## [@_NathanCalvin · 2026-10-26T15:43:06+00:00](<https://x.com/i/status/2114744637193601025>)
 
@@ -153558,7 +153570,7 @@
 
 ## [@mmastrac · 2026-11-25T02:31:48+00:00](<https://x.com/i/status/2125417135421980696>)
 
-<!-- radar-post {"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"repost","post_id":"2125417135421980696","post_url":"https://x.com/i/status/2125417135421980696","posted_at":"2026-11-25T02:31:48+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125337995238899712","modified_at":"1970-01-01T00:00:00.000Z","title":"Study: Inkling 2 Mini Quantized with Exlr8 Across 22 Builds"},"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck 208"},"kind":"original","links":["https://t.co/TphG8gJje6","https://x.com/i/article/2125337995238899712"],"post_id":"2125382479175622987","post_url":"https://x.com/i/status/2125382479175622987","posted_at":"2026-11-25T00:14:05+00:00"},"quotes":"https://x.com/i/status/2125382479175622987","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"repost","post_id":"2125417135421980696","post_url":"https://x.com/i/status/2125417135421980696","posted_at":"2026-11-25T02:31:48+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-25T00:14:05.000Z","id":"2125337995238899712","modified_at":"2026-11-25T00:14:05.000Z","title":"Study: Inkling 2 Mini Quantized with Exlr8 Across 22 Builds"},"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck 208"},"kind":"original","links":["https://t.co/TphG8gJje6","https://x.com/i/article/2125337995238899712"],"post_id":"2125382479175622987","post_url":"https://x.com/i/status/2125382479175622987","posted_at":"2026-11-25T00:14:05+00:00"},"quotes":"https://x.com/i/status/2125382479175622987","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > This is a great peek inside the weird and complex world of quantization research. We're building off the amazing things that everyone has done before, but there is still a ton of fruit left to pick.
@@ -154242,7 +154254,7 @@
 
 ## [@0xWhiteMage · 2026-11-25T06:42:36+00:00](<https://x.com/i/status/2125480255075057842>)
 
-<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","post_id":"2125480255075057842","post_url":"https://x.com/i/status/2125480255075057842","posted_at":"2026-11-25T06:42:36+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125434009694113792","modified_at":"1970-01-01T00:00:00.000Z","title":"Exposing T3 Code and Theo: 18 Parts of Code and Public Records That Show Who He Really Is"},"author":{"handle":"realchendahuang","id":"1779691567546269696","name":"陈大黄"},"kind":"original","links":["https://t.co/yLioM5EqNE","https://x.com/i/article/2125434009694113792"],"post_id":"2125435964311171520","post_url":"https://x.com/i/status/2125435964311171520","posted_at":"2026-11-25T03:46:37+00:00"},"quotes":"https://x.com/i/status/2125435964311171520","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","post_id":"2125480255075057842","post_url":"https://x.com/i/status/2125480255075057842","posted_at":"2026-11-25T06:42:36+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-25T03:46:37.000Z","id":"2125434009694113792","modified_at":"2026-11-25T03:46:37.000Z","title":"Exposing T3 Code and Theo: 18 Parts of Code and Public Records That Show Who He Really Is"},"author":{"handle":"realchendahuang","id":"1779691567546269696","name":"陈大黄"},"kind":"original","links":["https://t.co/yLioM5EqNE","https://x.com/i/article/2125434009694113792"],"post_id":"2125435964311171520","post_url":"https://x.com/i/status/2125435964311171520","posted_at":"2026-11-25T03:46:37+00:00"},"quotes":"https://x.com/i/status/2125435964311171520","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > This dude really published all the receipts into a beautiful article. 😂 NB, 太帅了巴, 兄弟! 🤣
@@ -184347,12 +184359,12 @@
 
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
-<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I have resigned from my position at Google, because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs. https://t.co/8YkXGcN4Xd
 
-**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @GarrisonLovely, @KatjaGrace · repost time unknown
+**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @_NathanCalvin, @GarrisonLovely, @KatjaGrace · repost time unknown
 
 **Links** · <https://t.co/8YkXGcN4Xd>
 
@@ -184707,6 +184719,17 @@
 **Quote** · <https://x.com/i/status/2097023014697091552>
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+## [@davidrkadler · 2026-12-10T19:12:06+00:00](<https://x.com/i/status/2131104688116465944>)
+
+<!-- radar-post {"author":{"handle":"davidrkadler","id":"3141702094","name":"David Adler"},"kind":"repost","post_id":"2131104688116465944","post_url":"https://x.com/i/status/2131104688116465944","posted_at":"2026-12-10T19:12:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131031281769291973","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> LockheedMartin 🤝 OpenAI
+
+**Quote** · <https://x.com/i/status/2131031281769291973>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@SimonLermenAI · 2026-12-10T19:32:17+00:00](<https://x.com/i/status/2131109768383144220>)
 
@@ -185694,7 +185717,7 @@
 
 ## [@yonashav · 2026-12-11T05:27:46+00:00](<https://x.com/i/status/2131259626737832024>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > see, if this were me, i would end this incredibly dark section with a statement like “this feels like an alarming position to be stuck in, and we should obviously not widely internally deploy a model we can’t really monitor which has shown misaligned propensities. but we are locked in a competitive industry with no clear rules on internal deployment safety, such that there are no laws against this and intense commercial pressure to do so. we need rules to be put in place immediately to prevent anyone, including us, deploying a model we couldn’t catch setting up a rogue deployment (probably via shared standards on this part of a safety case). one of the highest priorities for our technical teams is now proposing these technical rules, producing lots of transparent evidence to validate their necessity to outsiders, and socializing them widely with other firms and policymakers. please, no one do this, it’s an extremely bad path for the industry to go down. to start, we will not defect first, and will hold ourselves to &#91;insert] clearly articulated standard. if this isn’t adopted as an industry safety standard in the next 30 days, we’ll reconsider. but please, such a deployment is flies in the face of all reasonable engineering safety practices, let us all avoid this.”
@@ -185705,7 +185728,7 @@
 
 **Quote** · <https://x.com/i/status/2131199518591070592>
 
-**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @_NathanCalvin, @GarrisonLovely · repost time unknown
 
 ## [@alperortac · 2026-12-11T06:01:39+00:00](<https://x.com/i/status/2131268153464271016>)
 
@@ -185723,6 +185746,17 @@
 > Will post about my experience with it soon.
 
 **Reposted by** @kunchenguid · repost time unknown
+
+## [@gavinlweinberg · 2026-12-11T06:04:26+00:00](<https://x.com/i/status/2131268855284846735>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2131268855284846735","post_url":"https://x.com/i/status/2131268855284846735","posted_at":"2026-12-11T06:04:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131259626737832024","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Extremely good articulation of what race to the top would like if anthropic prioritized it
+
+**Quote** · <https://x.com/i/status/2131259626737832024>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-11T06:10:00+00:00](<https://x.com/i/status/2131270254038831567>)
 
@@ -185938,6 +185972,42 @@
 **Links** · <https://t.co/tz7rIQFC8d>
 
 **Media** · <https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg>
+
+## [@alexwickham · 2026-12-11T08:25:03+00:00](<https://x.com/i/status/2131304240685395991>)
+
+<!-- radar-post {"author":{"handle":"alexwickham","id":"405769757","name":"Alex Wickham"},"kind":"repost","link_card":{"title":"Britain Seeks to Broker New Year AI Accord Between US and China","url":"https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china"},"links":["https://t.co/RciohmO0ZM","https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china"],"post_id":"2131304240685395991","post_url":"https://x.com/i/status/2131304240685395991","posted_at":"2026-12-11T08:25:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> EXCLUSIVE: The UK is engaging US and Chinese officials in an attempt to broker a global AI safety agreement soon in the new year that would involve independent access to their technology companies akin to nuclear inspections.
+>
+> “We’re running rapidly at this,” AI minister Kanishka Narayan says in a Bloomberg interview ahead of the G20 in Miami. “We continue to engage with the United States as our primary ally and we are engaging with China as well.”
+>
+> He added that the UK was “working incredibly intensely” to make progress in Miami and then again “early next year,” seeking a global safety agreement “way before” Britain hosts the G20 in November 2027. “We are absolutely not waiting for next November,” he said.
+>
+> “We have a position of trust which means we can play broker with United States, with China, and then with a range of other countries to get us to a safer place on AI,” he said.&#32;
+>
+> The UK is attempting to position itself as the third major world player in AI after the US and China. British officials describe a whole-of-government effort to secure an accord, with Andy Burnham talking to US tech bosses, the King seen as having a role in overcoming Trump’s aversion to regulation and spy chiefs engaging with rivals and adversaries.
+>
+> The UK’s AI Security Institute is urging developers to agree to oversight comparable to nuclear inspections, in plans it’s pitching as the basis for a global agreement on averting catastrophic risks.
+>
+> Narayan told Bloomberg oversight would need deep access to AI companies’ labs. “It needs to be independent sources which are capable and are able to have access to the deepest understanding internally in companies, and to me that means some pretty significant degree of internal engagement,” he said.
+>
+> “We’re not prejudging what the mechanism for oversight or evaluation looks like, what we are saying is it need to be independent, trusted, and I think the UK has a very important role to play.” He compared the UK’s role to the one it played in the Manhattan Project and nuclear security, arguing it needs not just scientific expertise but to build its own frontier capabilities, compute and chips.
+>
+> Narayan signaled optimism that the US and China would back the British proposals because they would see it as in their interests. “More and more the risks of AI are not just about the risks of concentration in those countries, they are about proliferation in billions of people’s hands,” he said.
+>
+> “The British public and the American public are I think in a very similar place on this which is they want the core principle of humans being in control of AI, and I know the American president shares that aspiration, their companies are working on it and we think we have a major contribution to make in that process,” he said.
+>
+> https://t.co/RciohmO0ZM
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Britain Seeks to Broker New Year AI Accord Between US and China**
+
+<!-- radar-text link_card.description -->
+> The UK is engaging American and Chinese officials in an attempt to broker an agreement on artificial intelligence safety soon in the new year that would involve deep independent access to their...
+
+**Links** · <https://t.co/RciohmO0ZM> · <https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china>
 
 ## [@jedeeai · 2026-12-11T08:50:17+00:00](<https://x.com/i/status/2131310592011149641>)
 
