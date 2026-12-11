@@ -47682,7 +47682,7 @@
 
 ## [@SenSanders · 2026-04-29T23:05:06+00:00](<https://x.com/i/status/2049626057200849013>)
 
-<!-- radar-post {"author":{"handle":"SenSanders","id":"29442313","name":"Sen. Bernie Sanders"},"kind":"repost","links":["https://t.co/GLmCJ0cFiQ","https://x.com/i/broadcasts/1MJgNgYooneGL"],"post_id":"2049626057200849013","post_url":"https://x.com/i/status/2049626057200849013","posted_at":"2026-04-29T23:05:06+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"SenSanders","id":"29442313","name":"Sen. Bernie Sanders"},"kind":"repost","links":["https://t.co/GLmCJ0cFiQ","https://x.com/i/broadcasts/1MJgNgYooneGL"],"post_id":"2049626057200849013","post_url":"https://x.com/i/status/2049626057200849013","posted_at":"2026-04-29T23:05:06+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > The people building AI admit they may not be able to control it.
@@ -47691,7 +47691,7 @@
 >
 > That’s why I’m bringing together leading AI scientists from the U.S. and China to discuss the risks posed by AI. https://t.co/GLmCJ0cFiQ
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @MIRIBerkeley, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/GLmCJ0cFiQ> · <https://x.com/i/broadcasts/1MJgNgYooneGL>
 
