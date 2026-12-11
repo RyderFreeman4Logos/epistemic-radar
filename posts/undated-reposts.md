@@ -1619,7 +1619,7 @@
 
 ## [@rossry · 2022-09-23T19:29:08+00:00](<https://x.com/i/status/1573394051608576017>)
 
-<!-- radar-post {"author":{"handle":"rossry","id":"1262903564","name":"Ross Rheingans-Yoo🔸"},"kind":"repost","links":["https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo","https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo-ba1c057db35c","https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo-ee88e7980d9a","https://t.co/ZkvVpuX3Rn","https://t.co/f0UZpZiLsg","https://t.co/i9vlUWiTZx"],"post_id":"1573394051608576017","post_url":"https://x.com/i/status/1573394051608576017","posted_at":"2022-09-23T19:29:08+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"rossry","id":"1262903564","name":"Ross Rheingans-Yoo🔸"},"kind":"repost","links":["https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo","https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo-ba1c057db35c","https://manifold.markets/RossRheingansYoo/will-the-future-fund-pay-a-prize-fo-ee88e7980d9a","https://t.co/ZkvVpuX3Rn","https://t.co/f0UZpZiLsg","https://t.co/i9vlUWiTZx"],"post_id":"1573394051608576017","post_url":"https://x.com/i/status/1573394051608576017","posted_at":"2022-09-23T19:29:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1573394048945192961","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > Will p(misalignment x-risk|AGI) &amp;lt; 7% pay out?
@@ -1632,6 +1632,8 @@
 > https://t.co/f0UZpZiLsg
 >
 > 5/8
+
+**Reply to** · <https://x.com/i/status/1573394048945192961>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -3655,7 +3657,7 @@
 
 ## [@hendrycks · 2023-03-14T18:17:52+00:00](<https://x.com/i/status/1635706827215339520>)
 
-<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://iqtest.com/","https://t.co/CMYoXn2f6n"],"post_id":"1635706827215339520","post_url":"https://x.com/i/status/1635706827215339520","posted_at":"2023-03-14T18:17:52+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://iqtest.com/","https://t.co/CMYoXn2f6n"],"post_id":"1635706827215339520","post_url":"https://x.com/i/status/1635706827215339520","posted_at":"2023-03-14T18:17:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1635706826221305858","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > It certainly seems better at reasoning than ChatGPT 3.5.
@@ -3663,6 +3665,8 @@
 >
 > 83 IQ for ChatGPT 3.5
 > 96 IQ for GPT-4
+
+**Reply to** · <https://x.com/i/status/1635706826221305858>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -3737,7 +3741,7 @@
 
 ## [@JeffLadish · 2023-03-23T06:31:05+00:00](<https://x.com/i/status/1638790451758256128>)
 
-<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"1638790451758256128","post_url":"https://x.com/i/status/1638790451758256128","posted_at":"2023-03-23T06:31:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zachary_horvitz","id":"1425384838635327499","name":"Zachary Horvitz"},"kind":"original","links":["https://t.co/i2MhcGKQgo"],"media":[{"height":1482,"id":"1638766871422939141","type":"photo","url":"https://pbs.twimg.com/media/Fr4RyXjXsAUTU2n.jpg","width":1125}],"post_id":"1638766875327754240","post_url":"https://x.com/i/status/1638766875327754240","posted_at":"2023-03-23T04:57:24+00:00"},"quotes":"https://x.com/i/status/1638766875327754240","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"1638790451758256128","post_url":"https://x.com/i/status/1638790451758256128","posted_at":"2023-03-23T06:31:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zachary_horvitz","id":"1425384838635327499","name":"Zachary Horvitz"},"kind":"reply","links":["https://t.co/i2MhcGKQgo"],"media":[{"height":1482,"id":"1638766871422939141","type":"photo","url":"https://pbs.twimg.com/media/Fr4RyXjXsAUTU2n.jpg","width":1125}],"post_id":"1638766875327754240","post_url":"https://x.com/i/status/1638766875327754240","posted_at":"2023-03-23T04:57:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1638704164770332674"},"quotes":"https://x.com/i/status/1638766875327754240","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > It's hard for my actual believed model of the world to catch up with each specific cognitive ability I see in GPT-4. I see many in Claude as well, which I've been using for longer, and the more I use these systems the more I'm like, wow, gradient descent can make AGI can't it
@@ -3750,6 +3754,8 @@
 
 <!-- radar-text quote_post.text -->
 > @SebastienBubeck @MSFTResearch @OpenAI @bing Wild results here. Example: GPT4 can visualize mazes as it navigates them. https://t.co/i2MhcGKQgo
+
+**Reply to** · <https://x.com/i/status/1638704164770332674>
 
 **Links** · <https://t.co/i2MhcGKQgo>
 
@@ -3820,10 +3826,12 @@
 
 ## [@tszzl · 2023-03-24T04:51:04+00:00](<https://x.com/i/status/1639127667441299456>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"1639127667441299456","post_url":"https://x.com/i/status/1639127667441299456","posted_at":"2023-03-24T04:51:04+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"1639127667441299456","post_url":"https://x.com/i/status/1639127667441299456","posted_at":"2023-03-24T04:51:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1639126086457114625","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > @deepfates all the professional AI people are super safety pilled. the mid guys online are e/acc
+
+**Reply to** · <https://x.com/i/status/1639126086457114625>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -21268,10 +21276,12 @@
 
 ## [@kyliebytes · 2025-05-23T17:56:46+00:00](<https://x.com/i/status/1925974197743837217>)
 
-<!-- radar-post {"author":{"handle":"kyliebytes","id":"253350725","name":"Kylie Robison"},"kind":"repost","links":["https://t.co/KJoWf4T7lE","https://t.co/ckJyxfgHyn","https://www.wired.com/story/anthropic-first-developer-conference/"],"media":[{"height":368,"id":"1925974112205250561","type":"photo","url":"https://pbs.twimg.com/media/GrpvQDSXoAENR-8.jpg","width":1070}],"post_id":"1925974197743837217","post_url":"https://x.com/i/status/1925974197743837217","posted_at":"2025-05-23T17:56:46+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"kyliebytes","id":"253350725","name":"Kylie Robison"},"kind":"repost","links":["https://t.co/KJoWf4T7lE","https://t.co/ckJyxfgHyn","https://www.wired.com/story/anthropic-first-developer-conference/"],"media":[{"height":368,"id":"1925974112205250561","type":"photo","url":"https://pbs.twimg.com/media/GrpvQDSXoAENR-8.jpg","width":1070}],"post_id":"1925974197743837217","post_url":"https://x.com/i/status/1925974197743837217","posted_at":"2025-05-23T17:56:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1925974195193663681","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > here's what @DarioAmodei said about President Trump’s megabill that would ban state-level AI regulation for 10 years https://t.co/ckJyxfgHyn https://t.co/KJoWf4T7lE
+
+**Reply to** · <https://x.com/i/status/1925974195193663681>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -33620,7 +33630,7 @@
 
 ## [@S_OhEigeartaigh · 2026-01-17T15:18:29+00:00](<https://x.com/i/status/2012545066003288554>)
 
-<!-- radar-post {"author":{"handle":"S_OhEigeartaigh","id":"1372878390672420867","name":"Seán Ó hÉigeartaigh"},"kind":"repost","post_id":"2012545066003288554","post_url":"https://x.com/i/status/2012545066003288554","posted_at":"2026-01-17T15:18:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2012273894820901309","post_url":"https://x.com/i/status/2012273894820901309","posted_at":"2026-01-16T21:20:57+00:00"},"quotes":"https://x.com/i/status/2012273894820901309","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"S_OhEigeartaigh","id":"1372878390672420867","name":"Seán Ó hÉigeartaigh"},"kind":"repost","post_id":"2012545066003288554","post_url":"https://x.com/i/status/2012545066003288554","posted_at":"2026-01-17T15:18:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","post_id":"2012273894820901309","post_url":"https://x.com/i/status/2012273894820901309","posted_at":"2026-01-16T21:20:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2012272451363709377"},"quotes":"https://x.com/i/status/2012273894820901309","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Part of what makes it so frustrating that the Respectable People (especially on the Left) have mostly decided AGI is a nonsense, or pysops to be mocked, is that it entirely cedes the field on terrifying stuff like this.
@@ -33645,6 +33655,8 @@
 > "Elon said he wanted to accumulate $80B for a self-sustaining city on Mars, and that he needed and deserved majority equity. He said that he needed full control since he’d been burned by not having it in the past, and when we discussed succession he surprised us by talking about his children controlling AGI."
 >
 > I appreciate people saying what they want and think it enables people to resolve things (or not). But Elon saying he wants the above is important context for Greg trying to figure out what he wants.
+
+**Reply to** · <https://x.com/i/status/2012272451363709377>
 
 ## [@xiongchun007 · 2026-01-17T15:37:25+00:00](<https://x.com/i/status/2012549830221131913>)
 
@@ -34566,10 +34578,12 @@
 
 ## [@DarioAmodei · 2026-01-26T17:03:46+00:00](<https://x.com/i/status/2015833051205414955>)
 
-<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2015833051205414955","post_url":"https://x.com/i/status/2015833051205414955","posted_at":"2026-01-26T17:03:46+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2015833051205414955","post_url":"https://x.com/i/status/2015833051205414955","posted_at":"2026-01-26T17:03:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2015833048785248440","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > I've been working on this essay for a while, and it is mainly about AI and about the future. But given the horror we're seeing in Minnesota, its emphasis on the importance of preserving democratic values and rights at home is particularly relevant.
+
+**Reply to** · <https://x.com/i/status/2015833048785248440>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -115345,7 +115359,7 @@
 
 ## [@AlexanderMcCoy4 · 2026-11-04T23:47:51+00:00](<https://x.com/i/status/2118128121857642737>)
 
-<!-- radar-post {"author":{"handle":"AlexanderMcCoy4","id":"956779022","name":"Alexander McCoy"},"kind":"repost","post_id":"2118128121857642737","post_url":"https://x.com/i/status/2118128121857642737","posted_at":"2026-11-04T23:47:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PeterSullivan4","id":"369534928","name":"Peter Sullivan"},"kind":"original","links":["https://punchbowl.news/pallone_for_e_c_watermarked/","https://t.co/JqVYLA60Uj"],"post_id":"2118095239055597858","post_url":"https://x.com/i/status/2118095239055597858","posted_at":"2026-11-04T21:37:11+00:00"},"quotes":"https://x.com/i/status/2118095239055597858","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"AlexanderMcCoy4","id":"956779022","name":"Alexander McCoy"},"kind":"repost","post_id":"2118128121857642737","post_url":"https://x.com/i/status/2118128121857642737","posted_at":"2026-11-04T23:47:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PeterSullivan4","id":"369534928","name":"Peter Sullivan"},"kind":"reply","links":["https://punchbowl.news/pallone_for_e_c_watermarked/","https://t.co/JqVYLA60Uj"],"post_id":"2118095239055597858","post_url":"https://x.com/i/status/2118095239055597858","posted_at":"2026-11-04T21:37:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118094707800605069"},"quotes":"https://x.com/i/status/2118095239055597858","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Presumptive incoming Chair of the House Energy &amp; Commerce Committee (the primary committee with jurisdiction over AI) lists among his priorities:
@@ -115363,6 +115377,8 @@
 
 <!-- radar-text quote_post.text -->
 > Link to Pallone letter: https://t.co/JqVYLA60Uj
+
+**Reply to** · <https://x.com/i/status/2118094707800605069>
 
 **Links** · <https://punchbowl.news/pallone_for_e_c_watermarked/> · <https://t.co/JqVYLA60Uj>
 
