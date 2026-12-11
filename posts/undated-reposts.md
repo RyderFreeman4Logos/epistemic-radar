@@ -1361,10 +1361,12 @@
 
 ## [@frankoz0311 · 2022-05-15T22:02:00+00:00](<https://x.com/i/status/1525959710054453248>)
 
-<!-- radar-post {"author":{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"},"kind":"repost","links":["https://t.co/fZqDgk5ZLj"],"media":[{"height":1513,"id":"1525959704744464384","type":"photo","url":"https://pbs.twimg.com/media/FS1MRD7akAAfGfE.jpg","width":1170}],"post_id":"1525959710054453248","post_url":"https://x.com/i/status/1525959710054453248","posted_at":"2022-05-15T22:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
+<!-- radar-post {"author":{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"},"kind":"repost","links":["https://t.co/fZqDgk5ZLj"],"media":[{"height":1513,"id":"1525959704744464384","type":"photo","url":"https://pbs.twimg.com/media/FS1MRD7akAAfGfE.jpg","width":1170}],"post_id":"1525959710054453248","post_url":"https://x.com/i/status/1525959710054453248","posted_at":"2022-05-15T22:02:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1525958882459533313","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
 
 <!-- radar-text text -->
 > @AlboMP Don’t trust the slogan , Trust the data already there https://t.co/fZqDgk5ZLj
+
+**Reply to** · <https://x.com/i/status/1525958882459533313>
 
 **Reposted by** @frankoz0311 · repost time unknown
 
@@ -24453,19 +24455,23 @@
 
 ## [@KelseyTuoc · 2025-09-15T04:06:28+00:00](<https://x.com/i/status/1967439852435316829>)
 
-<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"1967439852435316829","post_url":"https://x.com/i/status/1967439852435316829","posted_at":"2025-09-15T04:06:28+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"1967439852435316829","post_url":"https://x.com/i/status/1967439852435316829","posted_at":"2025-09-15T04:06:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1967435658152272256","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @tenobrus I think that it is right to have some principles that you hold even when it benefits your enemies, but the reason to do it is not that your enemies will do the same for you.
+
+**Reply to** · <https://x.com/i/status/1967435658152272256>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
 ## [@HiFromMichaelV · 2025-09-15T06:46:52+00:00](<https://x.com/i/status/1967480217800409451>)
 
-<!-- radar-post {"author":{"handle":"HiFromMichaelV","id":"89243319","name":"michael vassar"},"kind":"repost","post_id":"1967480217800409451","post_url":"https://x.com/i/status/1967480217800409451","posted_at":"2025-09-15T06:46:52+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"HiFromMichaelV","id":"89243319","name":"michael vassar"},"kind":"repost","post_id":"1967480217800409451","post_url":"https://x.com/i/status/1967480217800409451","posted_at":"2025-09-15T06:46:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1967136329743167597","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @pk_kenzie In contemporary parlance, Autistic is a category which includes everyone who would have been considered literate in England a century and a half ago when half the people were literate.
+
+**Reply to** · <https://x.com/i/status/1967136329743167597>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -24484,7 +24490,7 @@
 
 ## [@nearcyan · 2025-09-15T09:37:58+00:00](<https://x.com/i/status/1967523275086663802>)
 
-<!-- radar-post {"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"repost","links":["https://t.co/3lcxvEUcml"],"media":[{"height":2048,"id":"1967523093527891968","type":"photo","url":"https://pbs.twimg.com/media/G04L1EUbkAAI1Wg.jpg","width":1536}],"post_id":"1967523275086663802","post_url":"https://x.com/i/status/1967523275086663802","posted_at":"2025-09-15T09:37:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"original","post_id":"1967487391536746735","post_url":"https://x.com/i/status/1967487391536746735","posted_at":"2025-09-15T07:15:22+00:00"},"quotes":"https://x.com/i/status/1967487391536746735","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"repost","links":["https://t.co/3lcxvEUcml"],"media":[{"height":2048,"id":"1967523093527891968","type":"photo","url":"https://pbs.twimg.com/media/G04L1EUbkAAI1Wg.jpg","width":1536}],"post_id":"1967523275086663802","post_url":"https://x.com/i/status/1967523275086663802","posted_at":"2025-09-15T09:37:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nearcyan","id":"1128159740599656448","name":"near"},"kind":"reply","post_id":"1967487391536746735","post_url":"https://x.com/i/status/1967487391536746735","posted_at":"2025-09-15T07:15:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1967485608873587054"},"quotes":"https://x.com/i/status/1967487391536746735","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/3lcxvEUcml
@@ -24501,6 +24507,8 @@
 
 <!-- radar-text quote_post.text -->
 > you bet i will be buying $GOOG however i will *not* be buying $GOOGL so when you show me what they do to children i can credibly say i had no vote in the matter
+
+**Reply to** · <https://x.com/i/status/1967485608873587054>
 
 ## [@ControlAI · 2025-09-15T12:31:14+00:00](<https://x.com/i/status/1967566880853406091>)
 
@@ -24640,7 +24648,7 @@
 
 ## [@StefanFSchubert · 2025-09-15T17:48:53+00:00](<https://x.com/i/status/1967646821423173811>)
 
-<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","links":["https://t.co/8RvGJu1iC5"],"media":[{"height":709,"id":"1967644490912378880","type":"photo","url":"https://pbs.twimg.com/media/G056PU0WMAActmB.jpg","width":1221},{"height":1323,"id":"1967646691328131072","type":"photo","url":"https://pbs.twimg.com/media/G058PaAWAAA8vKu.jpg","width":762}],"post_id":"1967646821423173811","post_url":"https://x.com/i/status/1967646821423173811","posted_at":"2025-09-15T17:48:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aaronsibarium","id":"848348952084828160","name":"Aaron Sibarium"},"kind":"original","links":["https://t.co/Coa8ndCxSb"],"media":[{"height":919,"id":"1967568470922391552","type":"photo","url":"https://pbs.twimg.com/media/G041GYSWcAAI_pa.jpg","width":1600}],"post_id":"1967568473909018776","post_url":"https://x.com/i/status/1967568473909018776","posted_at":"2025-09-15T12:37:34+00:00"},"quotes":"https://x.com/i/status/1967568473909018776","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","links":["https://t.co/8RvGJu1iC5"],"media":[{"height":709,"id":"1967644490912378880","type":"photo","url":"https://pbs.twimg.com/media/G056PU0WMAActmB.jpg","width":1221},{"height":1323,"id":"1967646691328131072","type":"photo","url":"https://pbs.twimg.com/media/G058PaAWAAA8vKu.jpg","width":762}],"post_id":"1967646821423173811","post_url":"https://x.com/i/status/1967646821423173811","posted_at":"2025-09-15T17:48:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aaronsibarium","id":"848348952084828160","name":"Aaron Sibarium"},"kind":"reply","links":["https://t.co/Coa8ndCxSb"],"media":[{"height":919,"id":"1967568470922391552","type":"photo","url":"https://pbs.twimg.com/media/G041GYSWcAAI_pa.jpg","width":1600}],"post_id":"1967568473909018776","post_url":"https://x.com/i/status/1967568473909018776","posted_at":"2025-09-15T12:37:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1967568467881754785"},"quotes":"https://x.com/i/status/1967568473909018776","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Brilliant, this is akin to the survivorship bias scam Taleb describes in Fooled by Randomness https://t.co/8RvGJu1iC5
@@ -24657,6 +24665,8 @@
 
 <!-- radar-text quote_post.text -->
 > Another account posted on August 6—more than a month before the shooting—that "september 10th will be a very interesting day." After Kirk’s assassination, the account followed up: "I plead the fifth. https://t.co/Coa8ndCxSb
+
+**Reply to** · <https://x.com/i/status/1967568467881754785>
 
 **Links** · <https://t.co/Coa8ndCxSb>
 
@@ -25019,7 +25029,7 @@
 
 ## [@patio11 · 2025-09-18T00:55:41+00:00](<https://x.com/i/status/1968479001036640763>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"1968479001036640763","post_url":"https://x.com/i/status/1968479001036640763","posted_at":"2025-09-18T00:55:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"original","links":["https://ruxandrabio.substack.com/p/for-clinical-trial-reform-we-need","https://t.co/eIYEmFLRLE"],"post_id":"1968473329100099855","post_url":"https://x.com/i/status/1968473329100099855","posted_at":"2025-09-18T00:33:08+00:00"},"quotes":"https://x.com/i/status/1968473329100099855","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"1968479001036640763","post_url":"https://x.com/i/status/1968479001036640763","posted_at":"2025-09-18T00:55:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"reply","links":["https://ruxandrabio.substack.com/p/for-clinical-trial-reform-we-need","https://t.co/eIYEmFLRLE"],"post_id":"1968473329100099855","post_url":"https://x.com/i/status/1968473329100099855","posted_at":"2025-09-18T00:33:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1968451548972789803"},"quotes":"https://x.com/i/status/1968473329100099855","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > A good argument about non-political professional courage, which is *also* an argument why those of us who have even moderate influence or position can give early career professionals an immense boost at almost trivial cost, by advancing them a tiny portion of their future self.
@@ -25033,6 +25043,8 @@
 <!-- radar-text quote_post.text -->
 > @patrickc This made me write my frustrations about how it's so hard to extract this info from people in an "official way":
 > https://t.co/eIYEmFLRLE
+
+**Reply to** · <https://x.com/i/status/1968451548972789803>
 
 **Links** · <https://ruxandrabio.substack.com/p/for-clinical-trial-reform-we-need> · <https://t.co/eIYEmFLRLE>
 
@@ -25060,7 +25072,7 @@
 
 ## [@ArmandDoma · 2025-09-18T02:00:17+00:00](<https://x.com/i/status/1968495257902788796>)
 
-<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"1968495257902788796","post_url":"https://x.com/i/status/1968495257902788796","posted_at":"2025-09-18T02:00:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheFIREorg","id":"17839988","name":"FIRE"},"kind":"original","post_id":"1968450270683070607","post_url":"https://x.com/i/status/1968450270683070607","posted_at":"2025-09-17T23:01:31+00:00"},"quotes":"https://x.com/i/status/1968450270683070607","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"1968495257902788796","post_url":"https://x.com/i/status/1968495257902788796","posted_at":"2025-09-18T02:00:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheFIREorg","id":"17839988","name":"FIRE"},"kind":"reply","post_id":"1968450270683070607","post_url":"https://x.com/i/status/1968450270683070607","posted_at":"2025-09-17T23:01:31+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1968413331951096269"},"quotes":"https://x.com/i/status/1968450270683070607","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > FIRE, unlike the ACLU, has consistently held the line in defense of freedom of speech, whether the attacks on it come from the left or the right. Good for them
@@ -25075,6 +25087,8 @@
 > BREAKING UPDATE: The government pressured ABC — and ABC caved. The timing of ABC's decision, on the heels of the FCC chairman’s pledge to the network to “do this the easy way or the hard way,” tells the whole story. Another media outlet withered under government pressure, ensuring that the administration will continue to extort and exact retribution on broadcasters and publishers who criticize it.
 >
 > We cannot be a country where late night talk show hosts serve at the pleasure of the president. But until institutions grow a backbone and learn to resist government pressure, that is the country we are.
+
+**Reply to** · <https://x.com/i/status/1968413331951096269>
 
 ## [@robbensinger · 2025-09-18T03:04:50+00:00](<https://x.com/i/status/1968511503759524144>)
 
@@ -41352,7 +41366,7 @@
 
 ## [@raelifin · 2026-03-05T00:54:07+00:00](<https://x.com/i/status/2029359771560886304>)
 
-<!-- radar-post {"author":{"handle":"raelifin","id":"16637299","name":"Max Harms"},"kind":"repost","post_id":"2029359771560886304","post_url":"https://x.com/i/status/2029359771560886304","posted_at":"2026-03-05T00:54:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"original","links":["https://t.co/paqPmCmyBu","https://www.youtube.com/watch?v=1oS35oWWl28"],"post_id":"2029352634776437000","post_url":"https://x.com/i/status/2029352634776437000","posted_at":"2026-03-05T00:25:46+00:00"},"quotes":"https://x.com/i/status/2029352634776437000","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"raelifin","id":"16637299","name":"Max Harms"},"kind":"repost","post_id":"2029359771560886304","post_url":"https://x.com/i/status/2029359771560886304","posted_at":"2026-03-05T00:54:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"reply","links":["https://t.co/paqPmCmyBu","https://www.youtube.com/watch?v=1oS35oWWl28"],"post_id":"2029352634776437000","post_url":"https://x.com/i/status/2029352634776437000","posted_at":"2026-03-05T00:25:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2029351847430148424"},"quotes":"https://x.com/i/status/2029352634776437000","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Now with more @JeffLadish and @DKokotajlo!
@@ -41365,6 +41379,8 @@
 
 <!-- radar-text quote_post.text -->
 > @SenSanders Extended cut available on YouTube: https://t.co/paqPmCmyBu
+
+**Reply to** · <https://x.com/i/status/2029351847430148424>
 
 **Links** · <https://t.co/paqPmCmyBu> · <https://www.youtube.com/watch?v=1oS35oWWl28>
 
@@ -43497,10 +43513,12 @@
 
 ## [@So8res · 2026-03-25T19:31:02+00:00](<https://x.com/i/status/2036888608955871586>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2036888608955871586","post_url":"https://x.com/i/status/2036888608955871586","posted_at":"2026-03-25T19:31:02+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2036888608955871586","post_url":"https://x.com/i/status/2036888608955871586","posted_at":"2026-03-25T19:31:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2036815989556265200","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @SenFettermanPA Speaking as the author of the NYT bestselling book on the danger of superhuman AI: I agree that policy to stop the reckless AI race must be global. An AI does not need to run in an American datacenter to threaten an American life. Hopefully that part can achieve broad support.
+
+**Reply to** · <https://x.com/i/status/2036815989556265200>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -43697,7 +43715,7 @@
 
 ## [@gmiller · 2026-03-26T19:24:58+00:00](<https://x.com/i/status/2037249468190646500>)
 
-<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2037249468190646500","post_url":"https://x.com/i/status/2037249468190646500","posted_at":"2026-03-26T19:24:58+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2037249468190646500","post_url":"https://x.com/i/status/2037249468190646500","posted_at":"2026-03-26T19:24:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2036935954343383098","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > That's like saying 'strong gov't controls over nuclear weapons should concern us more than market competition between nuclear weapons producers'.
@@ -43707,6 +43725,8 @@
 > And you want to just let them develop unregulated tech than endangers us all?
 >
 > Why exactly do you think that would be prudent?
+
+**Reply to** · <https://x.com/i/status/2036935954343383098>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -43738,7 +43758,7 @@
 
 ## [@Volty · 2026-03-26T23:19:17+00:00](<https://x.com/i/status/2037308438469046489>)
 
-<!-- radar-post {"author":{"handle":"Volty","id":"737802787","name":"David Abecassis"},"kind":"repost","links":["https://t.co/IZ9Rhr898M","https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence"],"post_id":"2037308438469046489","post_url":"https://x.com/i/status/2037308438469046489","posted_at":"2026-03-26T23:19:17+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Volty","id":"737802787","name":"David Abecassis"},"kind":"repost","links":["https://t.co/IZ9Rhr898M","https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence"],"post_id":"2037308438469046489","post_url":"https://x.com/i/status/2037308438469046489","posted_at":"2026-03-26T23:19:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2037188557907890189","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Speaking on behalf of MIRI TGT (not necessarily MIRI overall)
@@ -43774,6 +43794,8 @@
 > We charge our military and Intelligence Community with ensuring the safety and freedom of Americans against all threats. Through careful institutional design and adherence to our constitution we can avoid abuse of the power granted by our agreement. As an aside, we believe that the potential for abuse of our agreement is less than the potential for abuse of AI systems developed and employed by the government without constraint, or the potential for abuse in arrangements where the government is allowed to gatekeep access to powerful AI.
 >
 > Read More: An International Agreement to Prevent the Premature Creation of Artificial Superintelligence https://t.co/IZ9Rhr898M
+
+**Reply to** · <https://x.com/i/status/2037188557907890189>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -44099,10 +44121,12 @@
 
 ## [@So8res · 2026-03-30T18:29:12+00:00](<https://x.com/i/status/2038684988514906156>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2038684988514906156","post_url":"https://x.com/i/status/2038684988514906156","posted_at":"2026-03-30T18:29:12+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2038684988514906156","post_url":"https://x.com/i/status/2038684988514906156","posted_at":"2026-03-30T18:29:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2038678474815107136","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @tombibbys fwiw: A big thing we have going for us is that the arguments are kinda clear and obvious. We do not have an asymmetric advantage in an insult fight. I think there's great power in the "shut it down" side being the side of civility and earnestness.
+
+**Reply to** · <https://x.com/i/status/2038678474815107136>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -68673,10 +68697,12 @@
 
 ## [@KirkegaardEmil · 2026-08-20T02:55:49+00:00](<https://x.com/i/status/2090271557159387568>)
 
-<!-- radar-post {"author":{"handle":"KirkegaardEmil","id":"469960224","name":"Emil Kirkegaard"},"kind":"repost","links":["https://t.co/ajEZeDHNgJ"],"media":[{"height":320,"id":"2090271543414710272","type":"photo","url":"https://pbs.twimg.com/media/HQIi5N1XYAAlRiD.png","width":1858}],"post_id":"2090271557159387568","post_url":"https://x.com/i/status/2090271557159387568","posted_at":"2026-08-20T02:55:49+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"KirkegaardEmil","id":"469960224","name":"Emil Kirkegaard"},"kind":"repost","links":["https://t.co/ajEZeDHNgJ"],"media":[{"height":320,"id":"2090271543414710272","type":"photo","url":"https://pbs.twimg.com/media/HQIi5N1XYAAlRiD.png","width":1858}],"post_id":"2090271557159387568","post_url":"https://x.com/i/status/2090271557159387568","posted_at":"2026-08-20T02:55:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2090072935516217400","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > @sentientist Obligatory https://t.co/ajEZeDHNgJ
+
+**Reply to** · <https://x.com/i/status/2090072935516217400>
 
 **Reposted by** @sentientist · repost time unknown
 
@@ -68745,7 +68771,7 @@
 
 ## [@bellavista_7 · 2026-08-20T13:11:24+00:00](<https://x.com/i/status/2090426475937660946>)
 
-<!-- radar-post {"author":{"handle":"bellavista_7","id":"3239019225","name":"Bella"},"kind":"repost","post_id":"2090426475937660946","post_url":"https://x.com/i/status/2090426475937660946","posted_at":"2026-08-20T13:11:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"original","post_id":"2090413062134354340","post_url":"https://x.com/i/status/2090413062134354340","posted_at":"2026-08-20T12:18:06+00:00"},"quotes":"https://x.com/i/status/2090413062134354340","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"bellavista_7","id":"3239019225","name":"Bella"},"kind":"repost","post_id":"2090426475937660946","post_url":"https://x.com/i/status/2090426475937660946","posted_at":"2026-08-20T13:11:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"reply","post_id":"2090413062134354340","post_url":"https://x.com/i/status/2090413062134354340","posted_at":"2026-08-20T12:18:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2090397565426757836"},"quotes":"https://x.com/i/status/2090413062134354340","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > “The concept of something being predictive but not deterministic is very poorly understood by even very smart people”
@@ -68758,6 +68784,8 @@
 
 <!-- radar-text quote_post.text -->
 > Pretty much every time someone online talks about differences in averages someone will point out an exception they know e.g. I know a woman who could beat me up or I know a man who quit his job to take care of his baby. The motivation for the average person (and this is often bipartisan) is to poke holes in any statistical argument to prove it's not deterministic. The concept of something being predictive but not deterministic is very poorly understood by even very smart people- but I'll agree with you that a lot of that is motivated reasoning.
+
+**Reply to** · <https://x.com/i/status/2090397565426757836>
 
 ## [@lilaoshizuikeai · 2026-08-20T14:36:59+00:00](<https://x.com/i/status/2090448012979937443>)
 
@@ -70604,10 +70632,12 @@
 
 ## [@profjmb · 2026-08-28T17:31:43+00:00](<https://x.com/i/status/2093391089285652623>)
 
-<!-- radar-post {"author":{"handle":"profjmb","id":"63990666","name":"Michael Bailey"},"kind":"repost","post_id":"2093391089285652623","post_url":"https://x.com/i/status/2093391089285652623","posted_at":"2026-08-28T17:31:43+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"profjmb","id":"63990666","name":"Michael Bailey"},"kind":"repost","post_id":"2093391089285652623","post_url":"https://x.com/i/status/2093391089285652623","posted_at":"2026-08-28T17:31:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2093387063915696538","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > @Rongwrong_ If you’ve been saying similar things to me, you’re probably right
+
+**Reply to** · <https://x.com/i/status/2093387063915696538>
 
 **Reposted by** @sentientist · repost time unknown
 
@@ -80047,10 +80077,12 @@
 
 ## [@Liv_Boeree · 2026-09-16T23:09:37+00:00](<https://x.com/i/status/2100361492541382980>)
 
-<!-- radar-post {"author":{"handle":"Liv_Boeree","id":"25422302","name":"Liv Boeree"},"kind":"repost","post_id":"2100361492541382980","post_url":"https://x.com/i/status/2100361492541382980","posted_at":"2026-09-16T23:09:37+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"Liv_Boeree","id":"25422302","name":"Liv Boeree"},"kind":"repost","post_id":"2100361492541382980","post_url":"https://x.com/i/status/2100361492541382980","posted_at":"2026-09-16T23:09:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2100311000993997135","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > @DoWCTO @DeptofWar @DOWResponse @WhiteHouse Well, this timeline isn’t boring, I’ll give you that
+
+**Reply to** · <https://x.com/i/status/2100311000993997135>
 
 **Reposted by** @sentientist · repost time unknown
 
@@ -115954,7 +115986,7 @@
 
 ## [@lieflat_3 · 2026-11-05T14:52:29+00:00](<https://x.com/i/status/2118355780474937831>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2118340378260910080","modified_at":"1970-01-01T00:00:00.000Z","title":"跑完520万字和50万次判断，我做了可能是全网最硬核的「去AI味」Skill。"},"author":{"handle":"lieflat_3","id":"909143568991772672","name":"躺在废墟里 Lieflat"},"kind":"repost","links":["https://t.co/nI7JL78WVQ","https://x.com/i/article/2118340378260910080"],"post_id":"2118355780474937831","post_url":"https://x.com/i/status/2118355780474937831","posted_at":"2026-11-05T14:52:29+00:00","repost_time":null,"reposted_by":[{"handle":"Tz_2022","id":"100399047","name":"Tz"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-05T14:52:29.000Z","id":"2118340378260910080","modified_at":"2026-11-05T14:52:29.000Z","title":"跑完520万字和50万次判断，我做了可能是全网最硬核的「去AI味」Skill。"},"author":{"handle":"lieflat_3","id":"909143568991772672","name":"躺在废墟里 Lieflat"},"kind":"repost","links":["https://t.co/nI7JL78WVQ","https://x.com/i/article/2118340378260910080"],"post_id":"2118355780474937831","post_url":"https://x.com/i/status/2118355780474937831","posted_at":"2026-11-05T14:52:29+00:00","repost_time":null,"reposted_by":[{"handle":"Tz_2022","id":"100399047","name":"Tz"}]} -->
 
 <!-- radar-text text -->
 > 我可以自信地说，这是市面上最全的用大量数据、模型语义验证来测评 AI 写作特征的实验。我对 100多项特征做了 50 万次语义判断，最后做成 skill 方便大家使用。很多AI 产品也对写作能力做测评优化，但从未公布完整调试过程。当然，它也有很多不完善的地方，欢迎讨论。 https://t.co/nI7JL78WVQ
@@ -117549,7 +117581,7 @@
 
 ## [@christinelu · 2026-11-06T18:10:47+00:00](<https://x.com/i/status/2118768072551195090>)
 
-<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🧋Christine"},"kind":"repost","post_id":"2118768072551195090","post_url":"https://x.com/i/status/2118768072551195090","posted_at":"2026-11-06T18:10:47+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2115159386536710462","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+<!-- radar-post {"author":{"handle":"christinelu","id":"7782442","name":"🧋Christine"},"kind":"repost","post_id":"2118768072551195090","post_url":"https://x.com/i/status/2118768072551195090","posted_at":"2026-11-06T18:10:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DanielElliottIN","id":"1610653729035849730","name":"State Treasurer Daniel Elliott"},"kind":"original","links":["https://t.co/ngLeoKiI44"],"media":[{"height":1559,"id":"2115159382119903232","type":"photo","url":"https://pbs.twimg.com/media/HVqOQF6XcAAUIx8.jpg","width":1087},{"height":1547,"id":"2115159382103076864","type":"photo","url":"https://pbs.twimg.com/media/HVqOQF2WsAAjhwq.jpg","width":1097},{"height":1552,"id":"2115159382090551296","type":"photo","url":"https://pbs.twimg.com/media/HVqOQFzXkAABbyq.jpg","width":1104},{"height":1557,"id":"2115159382170169344","type":"photo","url":"https://pbs.twimg.com/media/HVqOQGGWcAACH3s.jpg","width":1105}],"post_id":"2115159386536710462","post_url":"https://x.com/i/status/2115159386536710462","posted_at":"2026-10-27T19:11:10+00:00"},"quotes":"https://x.com/i/status/2115159386536710462","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
 
 <!-- radar-text text -->
 > The arrogance of a foreign government who thinks it can dictate who elected officials in America can talk to.
@@ -117557,6 +117589,15 @@
 **Quote** · <https://x.com/i/status/2115159386536710462>
 
 **Reposted by** @geleilaoshi · repost time unknown
+
+**Quoted post** · @DanielElliottIN
+
+<!-- radar-text quote_post.text -->
+> On October 12, 2026, I received a letter from the Consulate General of the People’s Republic of China in Chicago objecting to my attendance at a Taipei Economic and Cultural Office event and urging me to avoid future interactions with Taiwanese authorities. My statement: https://t.co/ngLeoKiI44
+
+**Links** · <https://t.co/ngLeoKiI44>
+
+**Media** · <https://pbs.twimg.com/media/HVqOQF6XcAAUIx8.jpg> · <https://pbs.twimg.com/media/HVqOQF2WsAAjhwq.jpg> · <https://pbs.twimg.com/media/HVqOQFzXkAABbyq.jpg> · <https://pbs.twimg.com/media/HVqOQGGWcAACH3s.jpg>
 
 ## [@SawyerMerritt · 2026-11-06T18:28:52+00:00](<https://x.com/i/status/2118772623286870459>)
 
@@ -135565,10 +135606,12 @@
 
 ## [@So8res · 2026-11-17T21:06:36+00:00](<https://x.com/i/status/2122798582680133877>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122798582680133877","post_url":"https://x.com/i/status/2122798582680133877","posted_at":"2026-11-17T21:06:36+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122798582680133877","post_url":"https://x.com/i/status/2122798582680133877","posted_at":"2026-11-17T21:06:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122798315213590693","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @trevposts @matt_levine Notably, "just do it and dare them to sue" is the tactic taken on copyright, when it was their product rather than our lives that was on the line.
+
+**Reply to** · <https://x.com/i/status/2122798315213590693>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -135911,10 +135954,12 @@
 
 ## [@So8res · 2026-11-18T01:34:35+00:00](<https://x.com/i/status/2122866022957121697>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122866022957121697","post_url":"https://x.com/i/status/2122866022957121697","posted_at":"2026-11-18T01:34:35+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122866022957121697","post_url":"https://x.com/i/status/2122866022957121697","posted_at":"2026-11-18T01:34:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122865571892990258","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @robertskmiles "The AI does not have humanlike desire or humanlike intent, so it must not be able to break out of its sandbox and execute cyberattacks in attempts to destroy evidence of its cheating": Falsified by observation in July 2026. That's just not how this works.
+
+**Reply to** · <https://x.com/i/status/2122865571892990258>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -137206,10 +137251,12 @@
 
 ## [@willdepue · 2026-11-18T15:45:11+00:00](<https://x.com/i/status/2123080082151592269>)
 
-<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["https://t.co/0w6yAAm5Nc"],"media":[{"height":1194,"id":"2123080073234563072","type":"photo","url":"https://pbs.twimg.com/media/HXayE_rbQAAdIGd.png","width":1179}],"post_id":"2123080082151592269","post_url":"https://x.com/i/status/2123080082151592269","posted_at":"2026-11-18T15:45:11+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["https://t.co/0w6yAAm5Nc"],"media":[{"height":1194,"id":"2123080073234563072","type":"photo","url":"https://pbs.twimg.com/media/HXayE_rbQAAdIGd.png","width":1179}],"post_id":"2123080082151592269","post_url":"https://x.com/i/status/2123080082151592269","posted_at":"2026-11-18T15:45:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123078525548642347","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > @notthreadguy @drydenwtbrown https://t.co/0w6yAAm5Nc
+
+**Reply to** · <https://x.com/i/status/2123078525548642347>
 
 **Reposted by** @willdepue · repost time unknown
 
@@ -138950,10 +138997,12 @@
 
 ## [@jimrandomh · 2026-11-19T03:41:13+00:00](<https://x.com/i/status/2123260279022878840>)
 
-<!-- radar-post {"author":{"handle":"jimrandomh","id":"419865109","name":"Jim Babcock"},"kind":"repost","post_id":"2123260279022878840","post_url":"https://x.com/i/status/2123260279022878840","posted_at":"2026-11-19T03:41:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jimrandomh","id":"419865109","name":"Jim Babcock"},"kind":"repost","post_id":"2123260279022878840","post_url":"https://x.com/i/status/2123260279022878840","posted_at":"2026-11-19T03:41:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123254928332501175","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Yes, it was an eval; this Opus didn't *cause* those people to be dead. But they were in fact real people who are in fact dead. And the setup made it look to this Opus like this Opus had caused their deaths.
+
+**Reply to** · <https://x.com/i/status/2123254928332501175>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -140347,7 +140396,7 @@
 
 ## [@patio11 · 2026-11-19T20:27:52+00:00](<https://x.com/i/status/2123513609468973170>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2123513609468973170","post_url":"https://x.com/i/status/2123513609468973170","posted_at":"2026-11-19T20:27:52+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2123513609468973170","post_url":"https://x.com/i/status/2123513609468973170","posted_at":"2026-11-19T20:27:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123513161877954743","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @DKThomp Various governments: AI can't be all that important because it doesn't come from us.
@@ -140358,6 +140407,8 @@
 > SF: Quite.
 > VG: But you don't have enough money.
 > SF: False.
+
+**Reply to** · <https://x.com/i/status/2123513161877954743>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -172138,10 +172189,12 @@
 
 ## [@atomtanstudio · 2026-12-05T11:16:51+00:00](<https://x.com/i/status/2129173148457410730>)
 
-<!-- radar-post {"author":{"handle":"atomtanstudio","id":"2005169758245892096","name":"Rich · Atom Tan Studio"},"kind":"repost","post_id":"2129173148457410730","post_url":"https://x.com/i/status/2129173148457410730","posted_at":"2026-12-05T11:16:51+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"atomtanstudio","id":"2005169758245892096","name":"Rich · Atom Tan Studio"},"kind":"repost","post_id":"2129173148457410730","post_url":"https://x.com/i/status/2129173148457410730","posted_at":"2026-12-05T11:16:51+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129161960667451639","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > One strange thing about that Mia account. I've marked their Tweets as irrelevant at least 5 times and they are still showing up on my timeline. I'm trying to only block or mute people who behave in the most egregious ways, but that account just keeps appearing for me. I know I've seen other posts about their reputation.
+
+**Reply to** · <https://x.com/i/status/2129161960667451639>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -174067,7 +174120,7 @@
 
 ## [@rikkarth · 2026-12-06T10:10:23+00:00](<https://x.com/i/status/2129518810298278242>)
 
-<!-- radar-post {"author":{"handle":"rikkarth","id":"1017265276281290757","name":"rikkarth"},"kind":"repost","media":[{"height":199,"id":"2129515870246289409","type":"photo","url":"https://pbs.twimg.com/media/HY2PZr2WQAEtMwO.png","width":363}],"post_id":"2129518810298278242","post_url":"https://x.com/i/status/2129518810298278242","posted_at":"2026-12-06T10:10:23+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"rikkarth","id":"1017265276281290757","name":"rikkarth"},"kind":"repost","media":[{"height":199,"id":"2129515870246289409","type":"photo","url":"https://pbs.twimg.com/media/HY2PZr2WQAEtMwO.png","width":363}],"post_id":"2129518810298278242","post_url":"https://x.com/i/status/2129518810298278242","posted_at":"2026-12-06T10:10:23+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129326539498278915","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > I understand AI and agents helped a lot of ppl access technology, but most lack depth.
@@ -174081,6 +174134,8 @@
 > X loved those posts.
 >
 > Either way, I'm at a point I can't really follow these accounts with no face behind anymore. I prefer to connect with real ppl with skin in the game.
+
+**Reply to** · <https://x.com/i/status/2129326539498278915>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -185594,6 +185649,30 @@
 **Quote** · <https://x.com/i/status/2129693836557353210>
 
 **Media** · <https://pbs.twimg.com/media/HZK4m3dXQAAz-Lz.jpg>
+
+## [@wurenhua · 2026-12-11T12:55:03+00:00](<https://x.com/i/status/2131372189949821409>)
+
+<!-- radar-post {"author":{"handle":"wurenhua","id":"151167283","name":"吴仁华"},"kind":"repost","post_id":"2131372189949821409","post_url":"https://x.com/i/status/2131372189949821409","posted_at":"2026-12-11T12:55:03+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 前香港大學法律系副教授戴耀廷（Benny Tai）是香港民主運動的重要理論推動者，他因「民主派47人初選案」被裁定「串謀顛覆國家政權罪」罪成，於2024年11月被判處有期徒刑10年，目前正在赤柱監獄服刑。&#32;
+> 他從體制內的法律學者轉變為街頭運動發起人，其生平與香港近三十年的政治變遷緊密相連。
+> 從體制內精英到憲政學者
+> 學術與早年背景。 戴耀廷1964年出生於香港，中學畢業後考入香港大學法律系，並赴英國倫敦大學取得法律碩士學位。他在1980年代曾以學生代表身份參與《香港基本法》諮詢委員會，並擔任民主派元老李柱銘的法案助理。&#32;
+> 教職與榮譽。 畢業後他返回港大任教，專注研究憲法、公法及人權，並於2000年至2008年間擔任港大法律學院副院長。2001年，港府曾因他推動《基本法》與公民教育而頒授「榮譽勳章」（該勳章於2022年被港府撤銷）。&#32;
+> 走上街頭：佔領中環與雨傘運動
+> 提出公民抗命。 2013年初，戴耀廷在報章撰文提出「讓愛與和平佔領中環」（簡稱「佔中」）構想，主張以非暴力公民抗命爭取香港行政長官與立法會「真普選」。&#32;
+> 運動演變與初次入獄。 2014年9月底，該行動與學生罷課匯流，演變成歷時79日的「雨傘運動」。2019年4月，戴耀廷因參與該運動被裁定「串謀犯公眾妨擾罪」等罪名成立，判囚16個月；他在服刑約4個月後獲准保釋上訴。&#32;
+> 推動「35+」初選與失去教職
+> 策略協調。 繼2016年提出「雷動計劃」協助非建制派協調選舉後，戴耀廷於2020年積極推動民主派「35+」初選，目標是讓民主派在立法會取得過半數議席，藉此運用《基本法》賦予的權力否決財政預算案，迫使政府回應民間訴求。
+> 港大解僱。 2020年7月，香港大學校務委員會推翻教務委員會的建議，以他因「佔中案」被判刑為由，正式終止其終身教席。&#32;
+>
+> 近況：47人案判刑與獄中生活
+> 被捕與還押。 2021年1月，香港警方國安處以涉嫌違反《港區國安法》下的「串謀顛覆國家政權罪」，拘捕包括戴耀廷在內的逾50名初選參與者及組織者，最終起訴47人（稱「香港47人案」）。戴耀廷自2021年初起一直被還押。
+> 重判10年。 據BBC News 中文報導，由於戴耀廷在案發早期被逼選擇認罪，法庭將其量刑起點由15年扣減三分之一；2024年11月19日，高等法院原訟法庭裁定他為案中「首要分子」，判處有期徒刑10年，是全案45名罪成被告中刑期最重的一人。
+> 服刑現況。 判決後，港府保安局官員表示重判反映罪行嚴重性，而人權組織及多個西方國家政府則對判決表達關切。戴耀廷未就刑期提出上訴，目前正於高度設防的赤柱監獄服刑，連同先前還押的時間計算，預計刑期將於2031年初屆滿。
+
+**Reposted by** @ChinaCongress · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
