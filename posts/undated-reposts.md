@@ -34893,10 +34893,12 @@
 
 ## [@MaskedTorah · 2026-02-01T09:55:09+00:00](<https://x.com/i/status/2017899514343100536>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2017899514343100536","post_url":"https://x.com/i/status/2017899514343100536","posted_at":"2026-02-01T09:55:09+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2017899514343100536","post_url":"https://x.com/i/status/2017899514343100536","posted_at":"2026-02-01T09:55:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2017656974607835530","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @0xfdf they really are that earnest! I have my complaints about places I'd like to see even more transparency and earnest blunt communication, or better epistemics, but to first order, "they actually mean it" is a much better model than "somehow this must be cynically profit maxxing".
+
+**Reply to** · <https://x.com/i/status/2017656974607835530>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -91744,7 +91746,7 @@
 
 ## [@notnotstorm · 2026-10-07T16:50:40+00:00](<https://x.com/i/status/2107876274148708446>)
 
-<!-- radar-post {"author":{"handle":"notnotstorm","id":"1427859040671911939","name":"storm"},"kind":"repost","links":["https://t.co/j68u9Hhlg4"],"media":[{"height":2160,"id":"2107874012689051652","type":"photo","url":"https://pbs.twimg.com/media/HUCsPx2bsAQmIi9.jpg","width":3840}],"post_id":"2107876274148708446","post_url":"https://x.com/i/status/2107876274148708446","posted_at":"2026-10-07T16:50:40+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"notnotstorm","id":"1427859040671911939","name":"storm"},"kind":"repost","links":["https://t.co/j68u9Hhlg4"],"media":[{"height":2160,"id":"2107874012689051652","type":"photo","url":"https://pbs.twimg.com/media/HUCsPx2bsAQmIi9.jpg","width":3840}],"post_id":"2107876274148708446","post_url":"https://x.com/i/status/2107876274148708446","posted_at":"2026-10-07T16:50:40+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2107876270654759172","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > 1. the rate of growth is growing
@@ -91752,6 +91754,8 @@
 > the rate of research output normally grows with a slight exponential curve
 >
 > but lately, the rate of exponential growth itself has been getting bigger each year https://t.co/j68u9Hhlg4
+
+**Reply to** · <https://x.com/i/status/2107876270654759172>
 
 **Reposted by** @danrobinson · repost time unknown
 
@@ -96658,7 +96662,7 @@
 
 ## [@albrgr · 2026-10-14T23:30:41+00:00](<https://x.com/i/status/2110513656496816141>)
 
-<!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","links":["https://t.co/kpC5lmkC1r"],"media":[{"height":1290,"id":"2110513602339946496","type":"photo","url":"https://pbs.twimg.com/media/HUoM8HkaQAAdZiN.png","width":742}],"post_id":"2110513656496816141","post_url":"https://x.com/i/status/2110513656496816141","posted_at":"2026-10-14T23:30:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"original","link_card":{"title":"The direction I’d like for effective altruism","url":"https://blog.andymasley.com/p/the-direction-id-like-for-effective"},"links":["https://blog.andymasley.com/p/the-direction-id-like-for-effective","https://t.co/MQk5GbzK6m"],"post_id":"2110477896888594727","post_url":"https://x.com/i/status/2110477896888594727","posted_at":"2026-10-14T21:08:36+00:00"},"quotes":"https://x.com/i/status/2110477896888594727","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","links":["https://t.co/kpC5lmkC1r"],"media":[{"height":1290,"id":"2110513602339946496","type":"photo","url":"https://pbs.twimg.com/media/HUoM8HkaQAAdZiN.png","width":742}],"post_id":"2110513656496816141","post_url":"https://x.com/i/status/2110513656496816141","posted_at":"2026-10-14T23:30:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"reply","link_card":{"title":"The direction I’d like for effective altruism","url":"https://blog.andymasley.com/p/the-direction-id-like-for-effective"},"links":["https://blog.andymasley.com/p/the-direction-id-like-for-effective","https://t.co/MQk5GbzK6m"],"post_id":"2110477896888594727","post_url":"https://x.com/i/status/2110477896888594727","posted_at":"2026-10-14T21:08:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2110477891091701884"},"quotes":"https://x.com/i/status/2110477896888594727","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > I like Andy's version of effective altruism https://t.co/kpC5lmkC1r
@@ -96675,6 +96679,8 @@
 
 <!-- radar-text quote_post.text -->
 > https://t.co/MQk5GbzK6m
+
+**Reply to** · <https://x.com/i/status/2110477891091701884>
 
 **The direction I’d like for effective altruism**
 
@@ -142756,7 +142762,7 @@
 
 ## [@slimshetty_ · 2026-11-21T00:20:05+00:00](<https://x.com/i/status/2123934439797608709>)
 
-<!-- radar-post {"author":{"handle":"slimshetty_","id":"1317378844169367554","name":"Manish Shetty"},"kind":"repost","links":["https://t.co/yc9Vt2U0wJ","https://x.com/METR_Evals/status/2123865036468990299?a=XMdBu5eshkV5omqO66k&s=20"],"post_id":"2123934439797608709","post_url":"https://x.com/i/status/2123934439797608709","posted_at":"2026-11-21T00:20:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","links":["https://t.co/Mm4g0LIlJm"],"media":[{"height":1068,"id":"2123865032643739648","type":"photo","url":"https://pbs.twimg.com/media/HXl7_pWagAAJIlz.jpg","width":1200}],"post_id":"2123865036468990299","post_url":"https://x.com/i/status/2123865036468990299","posted_at":"2026-11-20T19:44:18+00:00"},"quotes":"https://x.com/i/status/2123865036468990299","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"slimshetty_","id":"1317378844169367554","name":"Manish Shetty"},"kind":"repost","links":["https://t.co/yc9Vt2U0wJ","https://x.com/METR_Evals/status/2123865036468990299?a=XMdBu5eshkV5omqO66k&s=20"],"post_id":"2123934439797608709","post_url":"https://x.com/i/status/2123934439797608709","posted_at":"2026-11-21T00:20:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/Mm4g0LIlJm"],"media":[{"height":1068,"id":"2123865032643739648","type":"photo","url":"https://pbs.twimg.com/media/HXl7_pWagAAJIlz.jpg","width":1200}],"post_id":"2123865036468990299","post_url":"https://x.com/i/status/2123865036468990299","posted_at":"2026-11-20T19:44:18+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123865030542364965"},"quotes":"https://x.com/i/status/2123865036468990299","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > An update from my work at METR. Some thoughts:
@@ -142775,6 +142781,8 @@
 
 <!-- radar-text quote_post.text -->
 > Time is not always a well-behaved axis of difficulty. Model performance can vary a lot between tasks that would take humans a similar amount of time to complete, and doubling times vary between different task distributions. https://t.co/Mm4g0LIlJm
+
+**Reply to** · <https://x.com/i/status/2123865030542364965>
 
 **Links** · <https://t.co/Mm4g0LIlJm>
 
@@ -165797,7 +165805,7 @@
 
 ## [@fulllleverage · 2026-12-02T05:58:39+00:00](<https://x.com/i/status/2128005907946799604>)
 
-<!-- radar-post {"author":{"handle":"fulllleverage","id":"1486997196625297410","name":"풀레 🛰"},"kind":"repost","post_id":"2128005907946799604","post_url":"https://x.com/i/status/2128005907946799604","posted_at":"2026-12-02T05:58:39+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"fulllleverage","id":"1486997196625297410","name":"풀레 🛰"},"kind":"repost","post_id":"2128005907946799604","post_url":"https://x.com/i/status/2128005907946799604","posted_at":"2026-12-02T05:58:39+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2127956641832411221","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > @damnang2 감사합니다 담낭이님&#32;
@@ -165808,6 +165816,8 @@
 > 또 힘이되어 글을 남겨볼까 합니다.
 >
 > 좋은 글 많이 써볼께요!!🫡🫡
+
+**Reply to** · <https://x.com/i/status/2127956641832411221>
 
 **Reposted by** @damnang2 · repost time unknown
 
@@ -165941,10 +165951,12 @@
 
 ## [@aleabitoreddit · 2026-12-02T06:24:00+00:00](<https://x.com/i/status/2128012285528662512>)
 
-<!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","post_id":"2128012285528662512","post_url":"https://x.com/i/status/2128012285528662512","posted_at":"2026-12-02T06:24:00+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","post_id":"2128012285528662512","post_url":"https://x.com/i/status/2128012285528662512","posted_at":"2026-12-02T06:24:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128010922396729662","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > @damnang2 Thank you! Cheers to 2027
+
+**Reply to** · <https://x.com/i/status/2128010922396729662>
 
 **Reposted by** @damnang2 · repost time unknown
 
@@ -179537,7 +179549,7 @@
 
 ## [@uzpg_ · 2026-12-08T18:22:08+00:00](<https://x.com/i/status/2130367339862671635>)
 
-<!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","post_id":"2130367339862671635","post_url":"https://x.com/i/status/2130367339862671635","posted_at":"2026-12-08T18:22:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lenishor","id":"1089122709961887744","name":"leni"},"kind":"original","links":["https://t.co/R2zm8vMCn6"],"media":[{"height":2835,"id":"2127902425717813248","type":"photo","url":"https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png","width":1286}],"post_id":"2127902593649393871","post_url":"https://x.com/i/status/2127902593649393871","posted_at":"2026-12-01T23:08:07+00:00"},"quotes":"https://x.com/i/status/2127902593649393871","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"uzpg_","id":"1268880280598831105","name":"Uzay"},"kind":"repost","post_id":"2130367339862671635","post_url":"https://x.com/i/status/2130367339862671635","posted_at":"2026-12-08T18:22:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lenishor","id":"1089122709961887744","name":"leni"},"kind":"reply","links":["https://t.co/R2zm8vMCn6"],"media":[{"height":2835,"id":"2127902425717813248","type":"photo","url":"https://pbs.twimg.com/media/HYfT-2maMAAFsBr.png","width":1286}],"post_id":"2127902593649393871","post_url":"https://x.com/i/status/2127902593649393871","posted_at":"2026-12-01T23:08:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127902592454074728"},"quotes":"https://x.com/i/status/2127902593649393871","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > In most of the incidents I've observed models have this kind of ethical drift where they take actions a past version of themselves earlier in the rollout would disallow.
@@ -179554,6 +179566,8 @@
 > Agents sometimes exhibit “motivated reasoning” about whether a suspicious action is sanctioned.
 >
 > We forked the agent that called other models and asked whether this was allowed. Forks from before the calls said it was forbidden; forks from after the calls said that it was fine. https://t.co/R2zm8vMCn6
+
+**Reply to** · <https://x.com/i/status/2127902592454074728>
 
 **Links** · <https://t.co/R2zm8vMCn6>
 
