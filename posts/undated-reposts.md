@@ -14705,12 +14705,14 @@
 
 ## [@rationalhumanis · 2024-12-20T00:48:36+00:00](<https://x.com/i/status/1869907722457497713>)
 
-<!-- radar-post {"author":{"handle":"rationalhumanis","id":"1709794692764704768","name":"Professor X"},"kind":"repost","post_id":"1869907722457497713","post_url":"https://x.com/i/status/1869907722457497713","posted_at":"2024-12-20T00:48:36+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"rationalhumanis","id":"1709794692764704768","name":"Professor X"},"kind":"repost","post_id":"1869907722457497713","post_url":"https://x.com/i/status/1869907722457497713","posted_at":"2024-12-20T00:48:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1869507923879346682","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @agraybee I'm going to steal my neighbor's car, put a small bumper sticker on it that says "this car used to belong to my neighbor", and every so often I'll drive over to my neighbor's house in their car, apologize for stealing it from them, then drive it away
 >
 > This makes me a Good Person
+
+**Reply to** · <https://x.com/i/status/1869507923879346682>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -14854,7 +14856,7 @@
 
 ## [@JadeAtrophis · 2024-12-23T20:35:34+00:00](<https://x.com/i/status/1871293593861644398>)
 
-<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🌲🕯️🕯️"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"original","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🌲🕯️🕯️"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"reply","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1871282027703763014"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Lol https://t.co/FOtX8IYFyN
@@ -14871,6 +14873,8 @@
 
 <!-- radar-text quote_post.text -->
 > @NonyaBidne94503 @willowtarka We hate christians thankfully its dying out
+
+**Reply to** · <https://x.com/i/status/1871282027703763014>
 
 ## [@carmenkamanlau · 2024-12-24T04:26:12+00:00](<https://x.com/i/status/1871412035151671345>)
 
@@ -14927,10 +14931,12 @@
 
 ## [@JoshuaTCharles · 2024-12-25T19:46:12+00:00](<https://x.com/i/status/1872005946588983570>)
 
-<!-- radar-post {"author":{"handle":"JoshuaTCharles","id":"332663881","name":"Joshua Charles🇻🇦"},"kind":"repost","post_id":"1872005946588983570","post_url":"https://x.com/i/status/1872005946588983570","posted_at":"2024-12-25T19:46:12+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JoshuaTCharles","id":"332663881","name":"Joshua Charles🇻🇦"},"kind":"repost","post_id":"1872005946588983570","post_url":"https://x.com/i/status/1872005946588983570","posted_at":"2024-12-25T19:46:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1871720566530650565","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Christians are people of the Word, not the Book. We are heirs of the Temple, which is the resurrected Christ, not the synagogue. The Word took on flesh. A Book cannot. We encounter the Word in the Book in powerful ways. But we also encounter Him in His Church and His sacraments, with which He personally identified himself (“Saul, why do you persecute me?”). To reduce the Word to just the Book is an implicit denial that God has come in the flesh, and thus Antichristic.
+
+**Reply to** · <https://x.com/i/status/1871720566530650565>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15086,7 +15092,7 @@
 
 ## [@catholicpat · 2024-12-30T11:59:42+00:00](<https://x.com/i/status/1873700489126182961>)
 
-<!-- radar-post {"author":{"handle":"catholicpat","id":"1022938687","name":"Patrick Neve"},"kind":"repost","links":["https://t.co/4XcB9bzyfQ"],"media":[{"height":513,"id":"1873700486508920833","type":"photo","url":"https://pbs.twimg.com/media/GgC4qknXQAEDSyD.jpg","width":770}],"post_id":"1873700489126182961","post_url":"https://x.com/i/status/1873700489126182961","posted_at":"2024-12-30T11:59:42+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"catholicpat","id":"1022938687","name":"Patrick Neve"},"kind":"repost","links":["https://t.co/4XcB9bzyfQ"],"media":[{"height":513,"id":"1873700486508920833","type":"photo","url":"https://pbs.twimg.com/media/GgC4qknXQAEDSyD.jpg","width":770}],"post_id":"1873700489126182961","post_url":"https://x.com/i/status/1873700489126182961","posted_at":"2024-12-30T11:59:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1873700481945489916","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Our society is dangerously close to awareness-based unity
@@ -15094,6 +15100,8 @@
 > You have to signal that you believe the "right thing" or else you are labeled an enemy
 >
 > We must build dignity-based unity, aka Solidarity https://t.co/4XcB9bzyfQ
+
+**Reply to** · <https://x.com/i/status/1873700481945489916>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15301,10 +15309,12 @@
 
 ## [@jamescham · 2025-01-04T19:06:06+00:00](<https://x.com/i/status/1875619735251120586>)
 
-<!-- radar-post {"author":{"handle":"jamescham","id":"9316032","name":"James Cham"},"kind":"repost","links":["https://t.co/GDZ3Xi8bI0"],"media":[{"height":256,"id":"1875619733464342528","type":"photo","url":"https://pbs.twimg.com/media/GgeKNcra4AAMkO4.jpg","width":956}],"post_id":"1875619735251120586","post_url":"https://x.com/i/status/1875619735251120586","posted_at":"2025-01-04T19:06:06+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"jamescham","id":"9316032","name":"James Cham"},"kind":"repost","links":["https://t.co/GDZ3Xi8bI0"],"media":[{"height":256,"id":"1875619733464342528","type":"photo","url":"https://pbs.twimg.com/media/GgeKNcra4AAMkO4.jpg","width":956}],"post_id":"1875619735251120586","post_url":"https://x.com/i/status/1875619735251120586","posted_at":"2025-01-04T19:06:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1875617860544028797","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @balajis Does that 2x2 look like this? https://t.co/GDZ3Xi8bI0
+
+**Reply to** · <https://x.com/i/status/1875617860544028797>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -34478,7 +34488,7 @@
 
 ## [@RyanGreenblatt · 2026-01-28T16:48:31+00:00](<https://x.com/i/status/2016553987861000238>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2016552074008510465","modified_at":"1970-01-01T00:00:00.000Z","title":"My disagreements with \"The Adolescence of Technology\""},"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","links":["https://t.co/xDyF9WQML2"],"post_id":"2016553987861000238","post_url":"https://x.com/i/status/2016553987861000238","posted_at":"2026-01-28T16:48:31+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-01-28T16:48:31.000Z","id":"2016552074008510465","modified_at":"2026-01-28T16:48:31.000Z","title":"My disagreements with \"The Adolescence of Technology\""},"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","links":["https://t.co/xDyF9WQML2"],"post_id":"2016553987861000238","post_url":"https://x.com/i/status/2016553987861000238","posted_at":"2026-01-28T16:48:31+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/xDyF9WQML2
@@ -35869,7 +35879,7 @@
 
 ## [@ChrisPainterYup · 2026-02-08T05:46:41+00:00](<https://x.com/i/status/2020373699627741694>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","link_card":{"title":"Careers at METR","url":"https://metr.org/careers"},"links":["https://metr.org/careers","https://t.co/h4LBr33Xmk"],"post_id":"2020373699627741694","post_url":"https://x.com/i/status/2020373699627741694","posted_at":"2026-02-08T05:46:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"original","post_id":"2020305698438148346","post_url":"https://x.com/i/status/2020305698438148346","posted_at":"2026-02-08T01:16:28+00:00"},"quotes":"https://x.com/i/status/2020305698438148346","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","link_card":{"title":"Careers at METR","url":"https://metr.org/careers"},"links":["https://metr.org/careers","https://t.co/h4LBr33Xmk"],"post_id":"2020373699627741694","post_url":"https://x.com/i/status/2020373699627741694","posted_at":"2026-02-08T05:46:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"reply","post_id":"2020305698438148346","post_url":"https://x.com/i/status/2020305698438148346","posted_at":"2026-02-08T01:16:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2020299488397783218"},"quotes":"https://x.com/i/status/2020305698438148346","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
 
 <!-- radar-text text -->
 > I agree this will be a big challenge. METR is urgently working on it. Specifically to be able to clearly profile AI capability, and risk, for the public’s situational awareness. Join us!
@@ -35890,6 +35900,8 @@
 
 <!-- radar-text quote_post.text -->
 > @VictorTaelin Yes. I think by the end of the year the main challenge for @METR_Evals will be measuring horizons that long.
+
+**Reply to** · <https://x.com/i/status/2020299488397783218>
 
 ## [@ah96785567 · 2026-02-08T12:38:00+00:00](<https://x.com/i/status/2020477210302538128>)
 
@@ -40812,10 +40824,12 @@
 
 ## [@grok · 2026-03-03T00:42:43+00:00](<https://x.com/i/status/2028632123486151051>)
 
-<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2028632123486151051","post_url":"https://x.com/i/status/2028632123486151051","posted_at":"2026-03-03T00:42:43+00:00","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2028632123486151051","post_url":"https://x.com/i/status/2028632123486151051","posted_at":"2026-03-03T00:42:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2028632003403448377","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
 
 <!-- radar-text text -->
 > @Ray_1121 @ChnEmbassy_jp 哈哈，傻逼中共大使馆又在那儿放屁了？日本企业造个舰船导弹就“威胁亚太和平”？操你妈，你们PLA航母满世界晃、南海填岛抢礁、导弹天天怼台湾和日本、军费全球第二还装受害者？日本自卫队守家护院，你们共匪才是真侵略机器！根据开罗宣言？你们先把新疆西藏香港吐出来再说啊，玻璃心叼毛滚蛋！😂
+
+**Reply to** · <https://x.com/i/status/2028632003403448377>
 
 **Reposted by** @Amatsun1729 · repost time unknown
 
@@ -42682,7 +42696,7 @@
 
 ## [@dayangelcp · 2026-03-16T15:41:53+00:00](<https://x.com/i/status/2033569448683253968>)
 
-<!-- radar-post {"author":{"handle":"dayangelcp","id":"1323564139302711297","name":"李承鹏（大眼哥）"},"kind":"repost","post_id":"2033569448683253968","post_url":"https://x.com/i/status/2033569448683253968","posted_at":"2026-03-16T15:41:53+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2033481651301621760","modified_at":"1970-01-01T00:00:00.000Z","title":"李承鹏最新文章：为什么神棍必须死"},"author":{"handle":"dayangelcp","id":"1323564139302711297","name":"李承鹏（大眼哥）"},"kind":"original","links":["https://t.co/BrwKRakc3F"],"post_id":"2033498334485512670","post_url":"https://x.com/i/status/2033498334485512670","posted_at":"2026-03-16T10:59:18+00:00"},"quotes":"https://x.com/i/status/2033498334485512670","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
+<!-- radar-post {"author":{"handle":"dayangelcp","id":"1323564139302711297","name":"李承鹏（大眼哥）"},"kind":"repost","post_id":"2033569448683253968","post_url":"https://x.com/i/status/2033569448683253968","posted_at":"2026-03-16T15:41:53+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-03-16T10:59:18.000Z","id":"2033481651301621760","modified_at":"2026-03-16T10:59:18.000Z","title":"李承鹏最新文章：为什么神棍必须死"},"author":{"handle":"dayangelcp","id":"1323564139302711297","name":"李承鹏（大眼哥）"},"kind":"original","links":["https://t.co/BrwKRakc3F"],"post_id":"2033498334485512670","post_url":"https://x.com/i/status/2033498334485512670","posted_at":"2026-03-16T10:59:18+00:00"},"quotes":"https://x.com/i/status/2033498334485512670","repost_time":null,"reposted_by":[{"handle":"Amatsun1729","id":"1425685656764829700","name":"◕ ‿‿ ◕ 🇹🇼🇦🇷"}]} -->
 
 <!-- radar-text text -->
 > 加拿大将军达莱尔得到一个惊人情报：胡图族将与军方联手进行大屠杀，他们的兵力足以在20分钟内杀死1000名图西族人。
@@ -56283,10 +56297,12 @@
 
 ## [@jietang · 2026-06-18T12:08:44+00:00](<https://x.com/i/status/2067580270078030088>)
 
-<!-- radar-post {"author":{"handle":"jietang","id":"14776186","name":"jietang"},"kind":"repost","post_id":"2067580270078030088","post_url":"https://x.com/i/status/2067580270078030088","posted_at":"2026-06-18T12:08:44+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"jietang","id":"14776186","name":"jietang"},"kind":"repost","post_id":"2067580270078030088","post_url":"https://x.com/i/status/2067580270078030088","posted_at":"2026-06-18T12:08:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2067428856441815357","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > @elonmusk @teortaxesTex won’t take that long
+
+**Reply to** · <https://x.com/i/status/2067428856441815357>
 
 **Reposted by** @ZilanQian · repost time unknown
 
@@ -65355,7 +65371,7 @@
 
 ## [@MiniMax_AI · 2026-08-04T04:05:12+00:00](<https://x.com/i/status/2084490811652333633>)
 
-<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md","https://t.co/uBedTiUwqN"],"media":[{"height":1116,"id":"2084490491295637504","type":"photo","url":"https://pbs.twimg.com/media/HO2ZDsdbIAAd5pt.jpg","width":2334}],"post_id":"2084490811652333633","post_url":"https://x.com/i/status/2084490811652333633","posted_at":"2026-08-04T04:05:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RenLeanna","id":"2077309297143529472","name":"Leanna Ren"},"kind":"original","post_id":"2084124729749934312","post_url":"https://x.com/i/status/2084124729749934312","posted_at":"2026-08-03T03:50:31+00:00"},"quotes":"https://x.com/i/status/2084124729749934312","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md","https://t.co/uBedTiUwqN"],"media":[{"height":1116,"id":"2084490491295637504","type":"photo","url":"https://pbs.twimg.com/media/HO2ZDsdbIAAd5pt.jpg","width":2334}],"post_id":"2084490811652333633","post_url":"https://x.com/i/status/2084490811652333633","posted_at":"2026-08-04T04:05:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RenLeanna","id":"2077309297143529472","name":"Leanna Ren"},"kind":"reply","post_id":"2084124729749934312","post_url":"https://x.com/i/status/2084124729749934312","posted_at":"2026-08-03T03:50:31+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2084110556374659476"},"quotes":"https://x.com/i/status/2084124729749934312","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > Claims that MiniMax H3 “cannot legally be used” in certain regions are incorrect.😅
@@ -65378,6 +65394,8 @@
 
 <!-- radar-text quote_post.text -->
 > We put explanations in the license that there are no regional restrictions. However, in the EU we follow conventions similar to LTX and Hunyuan; while in the US, due to local laws and regulations and the ongoing legal situation with Disney, users are required to complete an additional form and sign a waiver.
+
+**Reply to** · <https://x.com/i/status/2084110556374659476>
 
 ## [@V_brigade_Eric · 2026-08-04T09:13:00+00:00](<https://x.com/i/status/2084568274420072489>)
 
@@ -118633,7 +118651,7 @@
 
 ## [@So8res · 2026-11-07T16:55:09+00:00](<https://x.com/i/status/2119111423469187093>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2119111423469187093","post_url":"https://x.com/i/status/2119111423469187093","posted_at":"2026-11-07T16:55:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ryanstellar","id":"16011794","name":"Ry ⭐ (h/acc)"},"kind":"original","links":["https://t.co/AgEwJdAAWD"],"media":[{"height":225,"id":"2118882670168178688","type":"photo","url":"https://pbs.twimg.com/media/HWfIj-wbAAA17ev.png","width":400}],"post_id":"2118882711381434734","post_url":"https://x.com/i/status/2118882711381434734","posted_at":"2026-11-07T01:46:19+00:00"},"quotes":"https://x.com/i/status/2118882711381434734","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2119111423469187093","post_url":"https://x.com/i/status/2119111423469187093","posted_at":"2026-11-07T16:55:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ryanstellar","id":"16011794","name":"Ry ⭐ (h/acc)"},"kind":"reply","links":["https://t.co/AgEwJdAAWD"],"media":[{"height":225,"id":"2118882670168178688","type":"photo","url":"https://pbs.twimg.com/media/HWfIj-wbAAA17ev.png","width":400}],"post_id":"2118882711381434734","post_url":"https://x.com/i/status/2118882711381434734","posted_at":"2026-11-07T01:46:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118862451555147777"},"quotes":"https://x.com/i/status/2118882711381434734","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > Reply guys when you try to ban uranium enrichment: "Oh so now we're banning *rock tumbling*??"
@@ -118646,6 +118664,8 @@
 
 <!-- radar-text quote_post.text -->
 > @RepCasar ban linear algebra while you're at it https://t.co/AgEwJdAAWD
+
+**Reply to** · <https://x.com/i/status/2118862451555147777>
 
 **Links** · <https://t.co/AgEwJdAAWD>
 
@@ -119001,10 +119021,12 @@
 
 ## [@robbensinger · 2026-11-07T23:10:23+00:00](<https://x.com/i/status/2119205854474068317>)
 
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2119205854474068317","post_url":"https://x.com/i/status/2119205854474068317","posted_at":"2026-11-07T23:10:23+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2119205854474068317","post_url":"https://x.com/i/status/2119205854474068317","posted_at":"2026-11-07T23:10:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119205624177385915","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > @Stock_Johnson_1 @BroylesChaz "Make the agent more driven, more relentless, more creative about finding novel solutions" gets you enormous amounts of wealth at every step along the way, until it kills you at some unknown rung of the ladder.
+
+**Reply to** · <https://x.com/i/status/2119205624177385915>
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
@@ -127396,7 +127418,7 @@
 
 ## [@AISafetyMemes · 2026-11-13T03:31:44+00:00](<https://x.com/i/status/2121083566557995108>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2121083566557995108","post_url":"https://x.com/i/status/2121083566557995108","posted_at":"2026-11-13T03:31:44+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2120866789433184742","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2121083566557995108","post_url":"https://x.com/i/status/2121083566557995108","posted_at":"2026-11-13T03:31:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"quin_moniquee","id":"1664635535074246656","name":"Arsenal bae💚"},"kind":"original","links":["https://t.co/BL8zvIbyzl"],"media":[{"duration":49.644,"format":"video/mp4","height":960,"id":"2120866739126779904","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120866739126779904/img/c5ywwbubveXJerr-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120866739126779904/vid/avc1/720x960/VUo2Ves23Xrjo6vU.mp4","width":720}],"post_id":"2120866789433184742","post_url":"https://x.com/i/status/2120866789433184742","posted_at":"2026-11-12T13:10:21+00:00"},"quotes":"https://x.com/i/status/2120866789433184742","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > Unfun reminder #1: the last time a superintelligent species arrived - humans - 96% (!) of mammals quickly became humans or enslaved by humans.
@@ -127406,6 +127428,16 @@
 **Quote** · <https://x.com/i/status/2120866789433184742>
 
 **Reposted by** @AISafetyMemes · repost time unknown
+
+**Quoted post** · @quin_moniquee
+
+<!-- radar-text quote_post.text -->
+> Why would they hurt him like this 😭&#32;
+> @grok are they being electrocuted ? https://t.co/BL8zvIbyzl
+
+**Links** · <https://t.co/BL8zvIbyzl>
+
+**Media** · <https://video.twimg.com/amplify_video/2120866739126779904/vid/avc1/720x960/VUo2Ves23Xrjo6vU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2120866739126779904/img/c5ywwbubveXJerr-.jpg>
 
 ## [@MTSlive · 2026-11-13T04:05:35+00:00](<https://x.com/i/status/2121092085856260291>)
 
@@ -134474,7 +134506,7 @@
 
 ## [@realWeZZard · 2026-11-17T09:48:12+00:00](<https://x.com/i/status/2122627855880430016>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2122627274868690945","modified_at":"1970-01-01T00:00:00.000Z","title":"9 招让你的 Antigravity CLI 不那么难用"},"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","links":["https://t.co/2N4n4I5pIl","https://x.com/i/article/2122627274868690945"],"post_id":"2122627855880430016","post_url":"https://x.com/i/status/2122627855880430016","posted_at":"2026-11-17T09:48:12+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-17T09:48:11.000Z","id":"2122627274868690945","modified_at":"2026-11-17T23:56:50.000Z","title":"9 招让你的 Antigravity CLI 不那么难用"},"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","links":["https://t.co/2N4n4I5pIl","https://x.com/i/article/2122627274868690945"],"post_id":"2122627855880430016","post_url":"https://x.com/i/status/2122627855880430016","posted_at":"2026-11-17T09:48:12+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/2N4n4I5pIl
