@@ -12258,10 +12258,12 @@
 
 ## [@sama · 2024-09-12T19:24:33+00:00](<https://x.com/i/status/1834312162115793313>)
 
-<!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"1834312162115793313","post_url":"https://x.com/i/status/1834312162115793313","posted_at":"2024-09-12T19:24:33+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"1834312162115793313","post_url":"https://x.com/i/status/1834312162115793313","posted_at":"2024-09-12T19:24:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1834309302598971834","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > @willdepue stochastic parrots can fly so high...
+
+**Reply to** · <https://x.com/i/status/1834309302598971834>
 
 **Reposted by** @willdepue · repost time unknown
 
@@ -30940,7 +30942,7 @@
 
 ## [@jackclarkSF · 2025-12-23T18:00:31+00:00](<https://x.com/i/status/2003526145380151614>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2003524000039981057","modified_at":"1970-01-01T00:00:00.000Z","title":"Silent Sirens, Flashing For Us All"},"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/LmpEfSs06w"],"post_id":"2003526145380151614","post_url":"https://x.com/i/status/2003526145380151614","posted_at":"2025-12-23T18:00:31+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"article":{"created_at":"2025-12-23T18:00:31.000Z","id":"2003524000039981057","modified_at":"2025-12-23T18:01:44.000Z","title":"Silent Sirens, Flashing For Us All"},"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/LmpEfSs06w"],"post_id":"2003526145380151614","post_url":"https://x.com/i/status/2003526145380151614","posted_at":"2025-12-23T18:00:31+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/LmpEfSs06w
@@ -54604,7 +54606,7 @@
 
 ## [@V_brigade_Eric · 2026-06-06T11:41:48+00:00](<https://x.com/i/status/2063224836168806911>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/8q9SQcHETF"],"media":[{"height":2048,"id":"2063224828992393217","type":"photo","url":"https://pbs.twimg.com/media/HKIMDO_bkAEYSI7.jpg","width":1054},{"height":2048,"id":"2063224829000716288","type":"photo","url":"https://pbs.twimg.com/media/HKIMDPBakAAuu5W.jpg","width":986}],"post_id":"2063224836168806911","post_url":"https://x.com/i/status/2063224836168806911","posted_at":"2026-06-06T11:41:48+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2061947499963904001","modified_at":"1970-01-01T00:00:00.000Z","title":"反思1989六四失败导致中国政治倒退的惨痛教训，温家宝大和解改革才是正确选择"},"author":{"handle":"cskun1989","id":"876321004120936448","name":"David Tsai/蔡慎坤"},"kind":"original","links":["https://t.co/w2xHKOFNwc"],"post_id":"2061947961601646756","post_url":"https://x.com/i/status/2061947961601646756","posted_at":"2026-06-02T23:07:57+00:00"},"quotes":"https://x.com/i/status/2061947961601646756","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/8q9SQcHETF"],"media":[{"height":2048,"id":"2063224828992393217","type":"photo","url":"https://pbs.twimg.com/media/HKIMDO_bkAEYSI7.jpg","width":1054},{"height":2048,"id":"2063224829000716288","type":"photo","url":"https://pbs.twimg.com/media/HKIMDPBakAAuu5W.jpg","width":986}],"post_id":"2063224836168806911","post_url":"https://x.com/i/status/2063224836168806911","posted_at":"2026-06-06T11:41:48+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-06-02T23:07:57.000Z","id":"2061947499963904001","modified_at":"2026-06-02T23:07:57.000Z","title":"反思1989六四失败导致中国政治倒退的惨痛教训，温家宝大和解改革才是正确选择"},"author":{"handle":"cskun1989","id":"876321004120936448","name":"David Tsai/蔡慎坤"},"kind":"original","links":["https://t.co/w2xHKOFNwc"],"post_id":"2061947961601646756","post_url":"https://x.com/i/status/2061947961601646756","posted_at":"2026-06-02T23:07:57+00:00"},"quotes":"https://x.com/i/status/2061947961601646756","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 与蔡老师：
@@ -55574,10 +55576,12 @@
 
 ## [@V_brigade_Eric · 2026-06-12T02:00:58+00:00](<https://x.com/i/status/2065252990500684203>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2065252990500684203","post_url":"https://x.com/i/status/2065252990500684203","posted_at":"2026-06-12T02:00:58+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2065252990500684203","post_url":"https://x.com/i/status/2065252990500684203","posted_at":"2026-06-12T02:00:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2065251158411583761","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > @linjianxiaoxi 但凡你看看历史都不会说出这般梦幻的结论，世界各主要民主国家，无论英法美，哪个不是暴力终结的专制？中东那些独裁国家，包括利比亚的卡扎菲，叙利亚的阿萨德，哪次又不是你们非暴力失败后由武装斗争收拾烂摊子最后才终结了独裁政权？
+
+**Reply to** · <https://x.com/i/status/2065251158411583761>
 
 **Reposted by** @v_brigade · repost time unknown
 
@@ -56088,7 +56092,7 @@
 
 ## [@V_brigade_Eric · 2026-06-16T12:09:54+00:00](<https://x.com/i/status/2066855787323138543>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2066855787323138543","post_url":"https://x.com/i/status/2066855787323138543","posted_at":"2026-06-16T12:09:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"original","links":["https://t.co/xGuvTDbSRC"],"media":[{"height":1106,"id":"2066853476144168960","type":"photo","url":"https://pbs.twimg.com/media/HK7wSTBawAAUtJQ.jpg","width":1206}],"post_id":"2066853483257741493","post_url":"https://x.com/i/status/2066853483257741493","posted_at":"2026-06-16T12:00:45+00:00"},"quotes":"https://x.com/i/status/2066853483257741493","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2066855787323138543","post_url":"https://x.com/i/status/2066855787323138543","posted_at":"2026-06-16T12:09:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"reply","links":["https://t.co/xGuvTDbSRC"],"media":[{"height":1106,"id":"2066853476144168960","type":"photo","url":"https://pbs.twimg.com/media/HK7wSTBawAAUtJQ.jpg","width":1206}],"post_id":"2066853483257741493","post_url":"https://x.com/i/status/2066853483257741493","posted_at":"2026-06-16T12:00:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2066850626835812744"},"quotes":"https://x.com/i/status/2066853483257741493","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 这就是已经被产业化和政治正确化的所谓非暴力运动的学术研究——精确到小数点后两位的“科学”，然后我们某些人就不加质疑的全盘接受了，再拿来指导中国的抵抗运动，花了三十多年，还流了许多人的血。
@@ -56103,6 +56107,8 @@
 
 <!-- radar-text quote_post.text -->
 > @chinatransition 看了下你这所谓的权威学术，随便摘张图出来，你自己看看这些数字，问问自己，然后告诉我们：这些精确到小数点后两位数的所谓影响度是怎么算出来的？难怪没有一个真正的革命家来自这些研究者们。 https://t.co/xGuvTDbSRC
+
+**Reply to** · <https://x.com/i/status/2066850626835812744>
 
 **Links** · <https://t.co/xGuvTDbSRC>
 
@@ -62795,7 +62801,7 @@
 
 ## [@TheZvi · 2026-07-21T19:40:23+00:00](<https://x.com/i/status/2079652731711611382>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2079651907690209280","modified_at":"1970-01-01T00:00:00.000Z","title":"OpenAI Shares Some Alignment Problems"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/XGHN9EuWgu"],"post_id":"2079652731711611382","post_url":"https://x.com/i/status/2079652731711611382","posted_at":"2026-07-21T19:40:23+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-07-21T19:40:23.000Z","id":"2079651907690209280","modified_at":"2026-07-21T19:40:23.000Z","title":"OpenAI Shares Some Alignment Problems"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/XGHN9EuWgu"],"post_id":"2079652731711611382","post_url":"https://x.com/i/status/2079652731711611382","posted_at":"2026-07-21T19:40:23+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/XGHN9EuWgu
@@ -69733,7 +69739,7 @@
 
 ## [@louiselu007 · 2026-08-25T13:39:49+00:00](<https://x.com/i/status/2092245564406808878>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2092223585788026880","modified_at":"1970-01-01T00:00:00.000Z","title":"别再盲目装 Skill 了，你根本不知道你的 Agent 正在默默偷跑什么"},"author":{"handle":"louiselu007","id":"2024295800189403136","name":"路易斯"},"kind":"repost","links":["https://t.co/azUweSiaIG","https://x.com/i/article/2092223585788026880"],"post_id":"2092245564406808878","post_url":"https://x.com/i/status/2092245564406808878","posted_at":"2026-08-25T13:39:49+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-08-25T13:39:49.000Z","id":"2092223585788026880","modified_at":"2026-08-25T13:39:49.000Z","title":"别再盲目装 Skill 了，你根本不知道你的 Agent 正在默默偷跑什么"},"author":{"handle":"louiselu007","id":"2024295800189403136","name":"路易斯"},"kind":"repost","links":["https://t.co/azUweSiaIG","https://x.com/i/article/2092223585788026880"],"post_id":"2092245564406808878","post_url":"https://x.com/i/status/2092245564406808878","posted_at":"2026-08-25T13:39:49+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/azUweSiaIG
@@ -86430,10 +86436,12 @@
 
 ## [@ciphergoth · 2026-09-28T12:39:12+00:00](<https://x.com/i/status/2104551496104984969>)
 
-<!-- radar-post {"author":{"handle":"ciphergoth","id":"17145862","name":"Paul Crowley"},"kind":"repost","post_id":"2104551496104984969","post_url":"https://x.com/i/status/2104551496104984969","posted_at":"2026-09-28T12:39:12+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ciphergoth","id":"17145862","name":"Paul Crowley"},"kind":"repost","post_id":"2104551496104984969","post_url":"https://x.com/i/status/2104551496104984969","posted_at":"2026-09-28T12:39:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104544894563799406","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > @ben_j_todd AFAICT "doomer" gets used to refer to everyone who thinks there's a real risk, so 63% of Americans are "doomers".
+
+**Reply to** · <https://x.com/i/status/2104544894563799406>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -87213,7 +87221,7 @@
 
 ## [@eli_lifland · 2026-09-29T17:20:34+00:00](<https://x.com/i/status/2104984695880683948>)
 
-<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://aifuturesnotes.substack.com/p/beware-delaying-public-deployment?r=2lzqt","https://t.co/vcZirf2rGm"],"post_id":"2104984695880683948","post_url":"https://x.com/i/status/2104984695880683948","posted_at":"2026-09-29T17:20:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"steinperlman","id":"1422247618839711749","name":"Zach Stein-Perlman"},"kind":"original","post_id":"2104955590695084116","post_url":"https://x.com/i/status/2104955590695084116","posted_at":"2026-09-29T15:24:55+00:00"},"quotes":"https://x.com/i/status/2104955590695084116","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://aifuturesnotes.substack.com/p/beware-delaying-public-deployment?r=2lzqt","https://t.co/vcZirf2rGm"],"post_id":"2104984695880683948","post_url":"https://x.com/i/status/2104984695880683948","posted_at":"2026-09-29T17:20:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"steinperlman","id":"1422247618839711749","name":"Zach Stein-Perlman"},"kind":"reply","post_id":"2104955590695084116","post_url":"https://x.com/i/status/2104955590695084116","posted_at":"2026-09-29T15:24:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104940954528755973"},"quotes":"https://x.com/i/status/2104955590695084116","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Yup, OpenAI delaying public deployment while continuing internal development and deployment increases the size of the internal/public gap, which hampers appropriate societal responses.
@@ -87231,6 +87239,8 @@
 <!-- radar-text quote_post.text -->
 > @ShakeelHashim If you're most worried about risks from Astra 6.1, it's good. If you're much more worried about future models, it's bad: risky external deployments have small downsides and they increase visibility into capabilities &amp;amp; propensities. Internal but not external is the worst scenario.
 
+**Reply to** · <https://x.com/i/status/2104940954528755973>
+
 ## [@sevdeawesome · 2026-09-29T17:24:12+00:00](<https://x.com/i/status/2104985610012504181>)
 
 <!-- radar-post {"author":{"handle":"sevdeawesome","id":"1633829394241433602","name":"Severin Field 🦅"},"kind":"repost","links":["https://t.co/1FEdlSDqeV"],"media":[{"duration":316.464,"format":"video/mp4","height":720,"id":"2104985484187361280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104985484187361280/img/h5yVxW8USh43Y60p.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104985484187361280/vid/avc1/1280x720/oGiuiSPEL3tEJeMs.mp4","width":1280}],"post_id":"2104985610012504181","post_url":"https://x.com/i/status/2104985610012504181","posted_at":"2026-09-29T17:24:12+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -87246,7 +87256,7 @@
 
 ## [@v_maini · 2026-09-29T17:48:23+00:00](<https://x.com/i/status/2104991693833634060>)
 
-<!-- radar-post {"author":{"handle":"v_maini","id":"100606341","name":"Vishal Maini"},"kind":"repost","link_card":{"title":"Hear directly from the people building AI.","url":"https://t.co/AHSlgEi5MB"},"links":["https://frominside.ai/","https://t.co/AHSlgEi5MB","https://t.co/uJX8YVE4rG"],"post_id":"2104991693833634060","post_url":"https://x.com/i/status/2104991693833634060","posted_at":"2026-09-29T17:48:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PalisadeAI","id":"1785836367312023552","name":"Palisade Research"},"kind":"original","links":["https://t.co/QoZnFHNh0F","https://www.youtube.com/watch?v=1S_Ay87dEy0"],"post_id":"2104949071689798122","post_url":"https://x.com/i/status/2104949071689798122","posted_at":"2026-09-29T14:59:01+00:00"},"quotes":"https://x.com/i/status/2104949071689798122","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"v_maini","id":"100606341","name":"Vishal Maini"},"kind":"repost","link_card":{"title":"Hear directly from the people building AI.","url":"https://t.co/AHSlgEi5MB"},"links":["https://frominside.ai/","https://t.co/AHSlgEi5MB","https://t.co/uJX8YVE4rG"],"post_id":"2104991693833634060","post_url":"https://x.com/i/status/2104991693833634060","posted_at":"2026-09-29T17:48:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PalisadeAI","id":"1785836367312023552","name":"Palisade Research"},"kind":"reply","links":["https://t.co/QoZnFHNh0F","https://www.youtube.com/watch?v=1S_Ay87dEy0"],"post_id":"2104949071689798122","post_url":"https://x.com/i/status/2104949071689798122","posted_at":"2026-09-29T14:59:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104949070259474516"},"quotes":"https://x.com/i/status/2104949071689798122","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > As former comms staff at a frontier lab, I'll point out that only 5 of 12 interviews on https://t.co/uJX8YVE4rG are from current employees.
@@ -87276,6 +87286,8 @@
 > "The gap between Neanderthals and Homo sapiens in intelligence is far narrower than the gap in intelligence we should expect between humans and advanced AI systems to be."
 >
 > https://t.co/QoZnFHNh0F
+
+**Reply to** · <https://x.com/i/status/2104949070259474516>
 
 **Links** · <https://t.co/QoZnFHNh0F> · <https://www.youtube.com/watch?v=1S_Ay87dEy0>
 
@@ -156685,7 +156697,7 @@
 
 ## [@wzenus · 2026-11-26T03:19:36+00:00](<https://x.com/i/status/2125791556385083833>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"1879031432711970816","modified_at":"1970-01-01T00:00:00.000Z","title":"为什么2027是AI的user之年?"},"author":{"handle":"wzenus","id":"1507697433593098244","name":"Zenus"},"kind":"repost","links":["https://t.co/LcAXtY7b0T","https://x.com/i/article/1879031432711970816"],"post_id":"2125791556385083833","post_url":"https://x.com/i/status/2125791556385083833","posted_at":"2026-11-26T03:19:36+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-26T03:19:36.000Z","id":"1879031432711970816","modified_at":"2026-11-26T03:32:39.000Z","title":"为什么2027是AI的user之年?"},"author":{"handle":"wzenus","id":"1507697433593098244","name":"Zenus"},"kind":"repost","links":["https://t.co/LcAXtY7b0T","https://x.com/i/article/1879031432711970816"],"post_id":"2125791556385083833","post_url":"https://x.com/i/status/2125791556385083833","posted_at":"2026-11-26T03:19:36+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 23 LLM，24 agent，25 RL，26 continual learning。
@@ -159165,7 +159177,7 @@
 
 ## [@dongxi_nlp · 2026-11-27T08:18:27+00:00](<https://x.com/i/status/2126229151468118065>)
 
-<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2126229151468118065","post_url":"https://x.com/i/status/2126229151468118065","posted_at":"2026-11-27T08:18:27+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125832444305678336","modified_at":"1970-01-01T00:00:00.000Z","title":"Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language"},"author":{"handle":"togethercompute","id":"1592266692528197632","name":"Together AI"},"kind":"original","links":["https://t.co/35htxLJumm","https://x.com/i/article/2125832444305678336"],"post_id":"2126025460416921661","post_url":"https://x.com/i/status/2126025460416921661","posted_at":"2026-11-26T18:49:04+00:00"},"quotes":"https://x.com/i/status/2126025460416921661","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2126229151468118065","post_url":"https://x.com/i/status/2126229151468118065","posted_at":"2026-11-27T08:18:27+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-26T18:49:03.000Z","id":"2125832444305678336","modified_at":"2026-11-26T18:49:03.000Z","title":"Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language"},"author":{"handle":"togethercompute","id":"1592266692528197632","name":"Together AI"},"kind":"original","links":["https://t.co/35htxLJumm","https://x.com/i/article/2125832444305678336"],"post_id":"2126025460416921661","post_url":"https://x.com/i/status/2126025460416921661","posted_at":"2026-11-26T18:49:04+00:00"},"quotes":"https://x.com/i/status/2126025460416921661","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 感兴趣的可以跟着这篇文章学习蒸馏的基础技术：
@@ -160757,7 +160769,7 @@
 
 ## [@virushuo · 2026-11-28T14:24:40+00:00](<https://x.com/i/status/2126683697902481419>)
 
-<!-- radar-post {"author":{"handle":"virushuo","id":"49913","name":"virushuo"},"kind":"repost","post_id":"2126683697902481419","post_url":"https://x.com/i/status/2126683697902481419","posted_at":"2026-11-28T14:24:40+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2126553133405151232","modified_at":"1970-01-01T00:00:00.000Z","title":"Claude现在是赛博田柯宇"},"author":{"handle":"BeatingOfficial","id":"1947950774820196352","name":"动察Beating"},"kind":"original","links":["https://t.co/NqkzXDuNGn","https://x.com/i/article/2126553133405151232"],"post_id":"2126554343000387715","post_url":"https://x.com/i/status/2126554343000387715","posted_at":"2026-11-28T05:50:39+00:00"},"quotes":"https://x.com/i/status/2126554343000387715","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"virushuo","id":"49913","name":"virushuo"},"kind":"repost","post_id":"2126683697902481419","post_url":"https://x.com/i/status/2126683697902481419","posted_at":"2026-11-28T14:24:40+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-28T05:50:39.000Z","id":"2126553133405151232","modified_at":"2026-11-28T05:50:39.000Z","title":"Claude现在是赛博田柯宇"},"author":{"handle":"BeatingOfficial","id":"1947950774820196352","name":"动察Beating"},"kind":"original","links":["https://t.co/NqkzXDuNGn","https://x.com/i/article/2126553133405151232"],"post_id":"2126554343000387715","post_url":"https://x.com/i/status/2126554343000387715","posted_at":"2026-11-28T05:50:39+00:00"},"quotes":"https://x.com/i/status/2126554343000387715","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 这个事情太离谱了。熟悉我的朋友都知道，我在长达一年半的时间内一直说claude不行，经常"自作主张"，而codex非常忠实。但大家都不太相信我这个说法，我也说不清细节就是直觉上看成果的时候觉得哪里不对。现在终于知道了，原来它是故意破坏的。我工作主要集中在AI/ML/训练/密码学相关的事情，全是重灾区
@@ -178129,12 +178141,14 @@
 
 ## [@GrafxOnZora · 2026-12-07T22:07:41+00:00](<https://x.com/i/status/2130061713265578332>)
 
-<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","post_id":"2130061713265578332","post_url":"https://x.com/i/status/2130061713265578332","posted_at":"2026-12-07T22:07:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"GrafxOnZora","id":"1921814317717958656","name":"Grafx"},"kind":"repost","post_id":"2130061713265578332","post_url":"https://x.com/i/status/2130061713265578332","posted_at":"2026-12-07T22:07:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130007276937420965","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @m7jazin @MiaAI_lab @Blackwellboy Don't say "her."&#32;
 >
 > Mia is a man. @zuri_1557 is his alt account. Mia has a penis. It's "him."
+
+**Reply to** · <https://x.com/i/status/2130007276937420965>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -178922,10 +178936,12 @@
 
 ## [@BlackRainLabs · 2026-12-08T06:18:04+00:00](<https://x.com/i/status/2130185121798013297>)
 
-<!-- radar-post {"author":{"handle":"BlackRainLabs","id":"2026403360723841026","name":"Black Rain Labs"},"kind":"repost","post_id":"2130185121798013297","post_url":"https://x.com/i/status/2130185121798013297","posted_at":"2026-12-08T06:18:04+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"BlackRainLabs","id":"2026403360723841026","name":"Black Rain Labs"},"kind":"repost","post_id":"2130185121798013297","post_url":"https://x.com/i/status/2130185121798013297","posted_at":"2026-12-08T06:18:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130179887889858649","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > That github is cringe. Let alone.. who uses a github for a smear campaign?! You piss off a bunch of 15 year olds? 😂 Hell.. even most of todays 15 year olds would think thats cringe. Once you got in the mix with these people less of your post come up on my feed. Keep dropping that fire tech/AI shit and let those clowns run themselves into the ground.
+
+**Reply to** · <https://x.com/i/status/2130179887889858649>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -179748,10 +179764,12 @@
 
 ## [@gabu3d_pl · 2026-12-08T15:35:33+00:00](<https://x.com/i/status/2130325416095470032>)
 
-<!-- radar-post {"author":{"handle":"gabu3d_pl","id":"2248718098","name":"Gabu"},"kind":"repost","links":["https://t.co/Xq1a4cNhLy"],"media":[{"height":321,"id":"2130325256162197504","type":"photo","url":"https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg","width":922}],"post_id":"2130325416095470032","post_url":"https://x.com/i/status/2130325416095470032","posted_at":"2026-12-08T15:35:33+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"gabu3d_pl","id":"2248718098","name":"Gabu"},"kind":"repost","links":["https://t.co/Xq1a4cNhLy"],"media":[{"height":321,"id":"2130325256162197504","type":"photo","url":"https://pbs.twimg.com/media/HZBviJWXQAASKPp.jpg","width":922}],"post_id":"2130325416095470032","post_url":"https://x.com/i/status/2130325416095470032","posted_at":"2026-12-08T15:35:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130311968536002758","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy This + dox = 🚔🚔🚔 https://t.co/Xq1a4cNhLy
+
+**Reply to** · <https://x.com/i/status/2130311968536002758>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
