@@ -11415,12 +11415,14 @@
 
 ## [@HudsonInstitute · 2024-08-21T13:06:11+00:00](<https://x.com/i/status/1826244410033803747>)
 
-<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/a6vR1pHkZR"],"media":[{"duration":32.832,"format":"video/mp4","height":720,"id":"1826244224477454336","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826244224477454336/pu/img/aI5aYH-cTxRCS_fs.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826244224477454336/pu/vid/avc1/1280x720/R3wEawvA-CWslfxL.mp4","width":1280}],"post_id":"1826244410033803747","post_url":"https://x.com/i/status/1826244410033803747","posted_at":"2024-08-21T13:06:11+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/a6vR1pHkZR"],"media":[{"duration":32.832,"format":"video/mp4","height":720,"id":"1826244224477454336","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826244224477454336/pu/img/aI5aYH-cTxRCS_fs.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826244224477454336/pu/vid/avc1/1280x720/R3wEawvA-CWslfxL.mp4","width":1280}],"post_id":"1826244410033803747","post_url":"https://x.com/i/status/1826244410033803747","posted_at":"2024-08-21T13:06:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1826244408087650397","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > 我们正处于几十年来最危险的时期。自由的敌人正在阔步前进。
 >
 > @NikkiHaley 警告美国面临的威胁。 https://t.co/a6vR1pHkZR
+
+**Reply to** · <https://x.com/i/status/1826244408087650397>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -11430,13 +11432,15 @@
 
 ## [@HudsonInstitute · 2024-08-21T13:21:10+00:00](<https://x.com/i/status/1826248177726763229>)
 
-<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/8AhfIB8FyW"],"media":[{"duration":96.496,"format":"video/mp4","height":720,"id":"1826248051406602240","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826248051406602240/pu/img/8vjaPYDcYH4hsAco.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826248051406602240/pu/vid/avc1/1280x720/RBc3DEA5YMVsgWcm.mp4","width":1280}],"post_id":"1826248177726763229","post_url":"https://x.com/i/status/1826248177726763229","posted_at":"2024-08-21T13:21:10+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/8AhfIB8FyW"],"media":[{"duration":96.496,"format":"video/mp4","height":720,"id":"1826248051406602240","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826248051406602240/pu/img/8vjaPYDcYH4hsAco.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826248051406602240/pu/vid/avc1/1280x720/RBc3DEA5YMVsgWcm.mp4","width":1280}],"post_id":"1826248177726763229","post_url":"https://x.com/i/status/1826248177726763229","posted_at":"2024-08-21T13:21:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1826248175776411945","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > .@NikkiHaley 阐述了美国如何遏制中国侵略并支持台湾：
 > —军事能力现代化
 > — 签署美台自由贸易协定
 > — 提升台湾在世界舞台上的地位 https://t.co/8AhfIB8FyW
+
+**Reply to** · <https://x.com/i/status/1826248175776411945>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -11446,12 +11450,14 @@
 
 ## [@HudsonInstitute · 2024-08-21T13:34:41+00:00](<https://x.com/i/status/1826251580892655797>)
 
-<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/m8lf67Yhbf"],"media":[{"duration":12.078,"format":"video/mp4","height":720,"id":"1826251340567179264","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826251340567179264/pu/img/Yr1i9ZuOCvezVzNu.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826251340567179264/pu/vid/avc1/1280x720/TVCrsRBTjUmJTFju.mp4","width":1280}],"post_id":"1826251580892655797","post_url":"https://x.com/i/status/1826251580892655797","posted_at":"2024-08-21T13:34:41+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/m8lf67Yhbf"],"media":[{"duration":12.078,"format":"video/mp4","height":720,"id":"1826251340567179264","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1826251340567179264/pu/img/Yr1i9ZuOCvezVzNu.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1826251340567179264/pu/vid/avc1/1280x720/TVCrsRBTjUmJTFju.mp4","width":1280}],"post_id":"1826251580892655797","post_url":"https://x.com/i/status/1826251580892655797","posted_at":"2024-08-21T13:34:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1826251578602672367","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > "我们今天应该与台湾站在一起——而不是等到中国入侵之时。如果我们现在采取必要的步骤，中国就会三思而后行。"
 >
 > —  Hudson Walter P. Stern Chair @NikkiHaley https://t.co/m8lf67Yhbf
+
+**Reply to** · <https://x.com/i/status/1826251578602672367>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -11461,12 +11467,14 @@
 
 ## [@john_walters_ · 2024-08-21T13:42:57+00:00](<https://x.com/i/status/1826253661187776974>)
 
-<!-- radar-post {"author":{"handle":"john_walters_","id":"2887978666","name":"John Walters"},"kind":"repost","links":["https://t.co/7YfguoRjTa"],"media":[{"duration":54.387,"format":"video/mp4","height":720,"id":"1826253602597277696","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1826253602597277696/img/OlyKDm39uQQDN9Yo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1826253602597277696/vid/avc1/1280x720/2K9slqJsFkIll7k3.mp4","width":1280}],"post_id":"1826253661187776974","post_url":"https://x.com/i/status/1826253661187776974","posted_at":"2024-08-21T13:42:57+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+<!-- radar-post {"author":{"handle":"john_walters_","id":"2887978666","name":"John Walters"},"kind":"repost","links":["https://t.co/7YfguoRjTa"],"media":[{"duration":54.387,"format":"video/mp4","height":720,"id":"1826253602597277696","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1826253602597277696/img/OlyKDm39uQQDN9Yo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1826253602597277696/vid/avc1/1280x720/2K9slqJsFkIll7k3.mp4","width":1280}],"post_id":"1826253661187776974","post_url":"https://x.com/i/status/1826253661187776974","posted_at":"2024-08-21T13:42:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1826253598579474436","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
 
 <!-- radar-text text -->
 > "只要台湾是民主自由的，你就提醒了中国大陆被奴役的群众，未来本可以也应该属于他们。"
 >
 > @NikkiHaley 谈为什么自由繁荣的台湾是受压迫的中国人民的希望灯塔。 https://t.co/7YfguoRjTa
+
+**Reply to** · <https://x.com/i/status/1826253598579474436>
 
 **Reposted by** @milesyu10 · repost time unknown
 
@@ -22234,12 +22242,14 @@
 
 ## [@KharonData · 2025-07-18T20:56:29+00:00](<https://x.com/i/status/1946313145732984882>)
 
-<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/co2LwsVqNt"],"media":[{"duration":12,"format":"video/mp4","height":1052,"id":"1946313041202569219","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1946313041202569219/img/Hpw9vAbh_XYcvKMA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1946313041202569219/vid/avc1/720x1052/XC_7pZR9w7B03v7V.mp4","width":720}],"post_id":"1946313145732984882","post_url":"https://x.com/i/status/1946313145732984882","posted_at":"2025-07-18T20:56:29+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/co2LwsVqNt"],"media":[{"duration":12,"format":"video/mp4","height":1052,"id":"1946313041202569219","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1946313041202569219/img/Hpw9vAbh_XYcvKMA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1946313041202569219/vid/avc1/720x1052/XC_7pZR9w7B03v7V.mp4","width":720}],"post_id":"1946313145732984882","post_url":"https://x.com/i/status/1946313145732984882","posted_at":"2025-07-18T20:56:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1946312835396743634","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Recent videos show Unitree’s robot dogs in Chinese military drills or trainings, some armed with rifles or rocket launchers.
 >
 > One video, posted by the PLA in April, is titled: “The Robot Dog’s Time to Kill Has Come.” https://t.co/co2LwsVqNt
+
+**Reply to** · <https://x.com/i/status/1946312835396743634>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -23885,10 +23895,12 @@
 
 ## [@ChinaSelect · 2025-09-05T20:29:21+00:00](<https://x.com/i/status/1964063323835548118>)
 
-<!-- radar-post {"author":{"handle":"ChinaSelect","id":"1619059471484948480","name":"Select Committee on China"},"kind":"repost","link_card":{"title":"Fox in the Henhouse | Select Committee on the CCP","url":"https://selectcommitteeontheccp.house.gov/media/investigations/fox-in-the-henhouse"},"links":["https://selectcommitteeontheccp.house.gov/media/investigations/fox-in-the-henhouse","https://t.co/5Cjz0zKW19"],"post_id":"1964063323835548118","post_url":"https://x.com/i/status/1964063323835548118","posted_at":"2025-09-05T20:29:21+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"ChinaSelect","id":"1619059471484948480","name":"Select Committee on China"},"kind":"repost","link_card":{"title":"Fox in the Henhouse | Select Committee on the CCP","url":"https://selectcommitteeontheccp.house.gov/media/investigations/fox-in-the-henhouse"},"links":["https://selectcommitteeontheccp.house.gov/media/investigations/fox-in-the-henhouse","https://t.co/5Cjz0zKW19"],"post_id":"1964063323835548118","post_url":"https://x.com/i/status/1964063323835548118","posted_at":"2025-09-05T20:29:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1964063322162049207","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Check out the full report here: https://t.co/5Cjz0zKW19
+
+**Reply to** · <https://x.com/i/status/1964063322162049207>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -25643,7 +25655,7 @@
 
 ## [@karasu_ga_warau · 2025-09-24T14:27:56+00:00](<https://x.com/i/status/1970857738801467618>)
 
-<!-- radar-post {"author":{"handle":"karasu_ga_warau","id":"1497481140915290115","name":"夏巢川 Rei Xia"},"kind":"repost","media":[{"height":250,"id":"1970857734158290944","type":"photo","url":"https://pbs.twimg.com/media/G1nkqstWEAA7-c_.jpg","width":398},{"height":240,"id":"1970857734187720704","type":"photo","url":"https://pbs.twimg.com/media/G1nkqs0XIAAhSvC.jpg","width":320},{"height":320,"id":"1970857734158331904","type":"photo","url":"https://pbs.twimg.com/media/G1nkqstWsAA2sNq.jpg","width":320},{"height":266,"id":"1970857734179364864","type":"photo","url":"https://pbs.twimg.com/media/G1nkqsyXoAAldxH.jpg","width":400}],"post_id":"1970857738801467618","post_url":"https://x.com/i/status/1970857738801467618","posted_at":"2025-09-24T14:27:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Free_Tara_Yadi","id":"1968253054546825216","name":"Free Tara ZHANG Yadi 释放张雅笛"},"kind":"original","links":["https://t.co/0UGwHZCzjg"],"media":[{"height":848,"id":"1970832958715027458","type":"photo","url":"https://pbs.twimg.com/media/G1nOIk_XYAIWuIF.jpg","width":1633}],"post_id":"1970832964113379416","post_url":"https://x.com/i/status/1970832964113379416","posted_at":"2025-09-24T12:49:29+00:00"},"quotes":"https://x.com/i/status/1970832964113379416","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"karasu_ga_warau","id":"1497481140915290115","name":"夏巢川 Rei Xia"},"kind":"repost","media":[{"height":250,"id":"1970857734158290944","type":"photo","url":"https://pbs.twimg.com/media/G1nkqstWEAA7-c_.jpg","width":398},{"height":240,"id":"1970857734187720704","type":"photo","url":"https://pbs.twimg.com/media/G1nkqs0XIAAhSvC.jpg","width":320},{"height":320,"id":"1970857734158331904","type":"photo","url":"https://pbs.twimg.com/media/G1nkqstWsAA2sNq.jpg","width":320},{"height":266,"id":"1970857734179364864","type":"photo","url":"https://pbs.twimg.com/media/G1nkqsyXoAAldxH.jpg","width":400}],"post_id":"1970857738801467618","post_url":"https://x.com/i/status/1970857738801467618","posted_at":"2025-09-24T14:27:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Free_Tara_Yadi","id":"1968253054546825216","name":"Free Tara ZHANG Yadi 释放张雅笛"},"kind":"reply","links":["https://t.co/0UGwHZCzjg"],"media":[{"height":848,"id":"1970832958715027458","type":"photo","url":"https://pbs.twimg.com/media/G1nOIk_XYAIWuIF.jpg","width":1633}],"post_id":"1970832964113379416","post_url":"https://x.com/i/status/1970832964113379416","posted_at":"2025-09-24T12:49:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1970832954739089558"},"quotes":"https://x.com/i/status/1970832964113379416","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > #馮斯瑜 被判15年酷刑，僅僅因為她是 #RahileDawut 的學生、與老師一起研究維吾爾文化。對一個族群，還有什麼比這更殘酷的懲罰？研究維吾爾文化者，和維吾爾人同刑。
@@ -25674,6 +25686,8 @@
 > The Reuters report also mentioned another case, #FengSiyu, a Han Chinese who was “sentenced to 15 years” for her research of Uyghur culture.
 >
 > 路透社的报导同时提及了 #冯斯瑜 因研究维吾尔文化被判刑15年。 https://t.co/0UGwHZCzjg
+
+**Reply to** · <https://x.com/i/status/1970832954739089558>
 
 **Links** · <https://t.co/0UGwHZCzjg>
 
@@ -30693,7 +30707,7 @@
 
 ## [@JayaGup10 · 2025-12-23T17:59:40+00:00](<https://x.com/i/status/2003525933534179480>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2003525085420744704","modified_at":"1970-01-01T00:00:00.000Z","title":"AI’s trillion-dollar opportunity: Context graphs"},"author":{"handle":"JayaGup10","id":"1483261620377862147","name":"Jaya Gupta"},"kind":"repost","links":["https://t.co/uPXcTUEsnc"],"post_id":"2003525933534179480","post_url":"https://x.com/i/status/2003525933534179480","posted_at":"2025-12-23T17:59:40+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"article":{"created_at":"2025-12-23T17:59:40.000Z","id":"2003525085420744704","modified_at":"2026-06-20T20:41:56.000Z","title":"AI’s trillion-dollar opportunity: Context graphs"},"author":{"handle":"JayaGup10","id":"1483261620377862147","name":"Jaya Gupta"},"kind":"repost","links":["https://t.co/uPXcTUEsnc"],"post_id":"2003525933534179480","post_url":"https://x.com/i/status/2003525933534179480","posted_at":"2025-12-23T17:59:40+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/uPXcTUEsnc
@@ -31599,7 +31613,7 @@
 
 ## [@rasbt · 2025-12-30T14:51:32+00:00](<https://x.com/i/status/2006015301717028989>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2006014147733995520","modified_at":"1970-01-01T00:00:00.000Z","title":"The State Of LLMs 2025: Progress, Problems, and Predictions"},"author":{"handle":"rasbt","id":"865622395","name":"Sebastian Raschka"},"kind":"repost","links":["https://t.co/GV9DTkesul"],"post_id":"2006015301717028989","post_url":"https://x.com/i/status/2006015301717028989","posted_at":"2025-12-30T14:51:32+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"article":{"created_at":"2025-12-30T14:51:32.000Z","id":"2006014147733995520","modified_at":"2025-12-30T23:19:25.000Z","title":"The State Of LLMs 2025: Progress, Problems, and Predictions"},"author":{"handle":"rasbt","id":"865622395","name":"Sebastian Raschka"},"kind":"repost","links":["https://t.co/GV9DTkesul"],"post_id":"2006015301717028989","post_url":"https://x.com/i/status/2006015301717028989","posted_at":"2025-12-30T14:51:32+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/GV9DTkesul
@@ -33064,7 +33078,7 @@
 
 ## [@Lingling_Wei · 2026-01-14T12:42:03+00:00](<https://x.com/i/status/2011418535466258478>)
 
-<!-- radar-post {"author":{"handle":"Lingling_Wei","id":"499603787","name":"Lingling Wei 魏玲灵"},"kind":"repost","post_id":"2011418535466258478","post_url":"https://x.com/i/status/2011418535466258478","posted_at":"2026-01-14T12:42:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"denisewu","id":"14413255","name":"Denise Wu"},"kind":"original","post_id":"2011271921288298853","post_url":"https://x.com/i/status/2011271921288298853","posted_at":"2026-01-14T02:59:28+00:00"},"quotes":"https://x.com/i/status/2011271921288298853","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"Lingling_Wei","id":"499603787","name":"Lingling Wei 魏玲灵"},"kind":"repost","post_id":"2011418535466258478","post_url":"https://x.com/i/status/2011418535466258478","posted_at":"2026-01-14T12:42:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"denisewu","id":"14413255","name":"Denise Wu"},"kind":"reply","post_id":"2011271921288298853","post_url":"https://x.com/i/status/2011271921288298853","posted_at":"2026-01-14T02:59:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2011259401936445901"},"quotes":"https://x.com/i/status/2011271921288298853","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > While the Chinese envoy was still drafting statements on Beijing’s “all-weather” partnership w Venezuela, Russia had already begun a quiet evacuation of its diplomats’ families. Moscow, which publicly denied a report on the evacuation, didn’t inform the Chinese of its plan.
@@ -33077,6 +33091,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Lingling_Wei last sentence must sting Beijing getting rug pulled from every direction
+
+**Reply to** · <https://x.com/i/status/2011259401936445901>
 
 ## [@ajeya_cotra · 2026-01-14T15:17:04+00:00](<https://x.com/i/status/2011457545643438418>)
 
@@ -37431,12 +37447,14 @@
 
 ## [@AnthropicAI · 2026-02-18T19:50:59+00:00](<https://x.com/i/status/2024210053369385192>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/p8pOjgJPrh"],"media":[{"height":2160,"id":"2024209096216633344","type":"photo","url":"https://pbs.twimg.com/media/HBdvcsMbYAAXwGM.png","width":3840}],"post_id":"2024210053369385192","post_url":"https://x.com/i/status/2024210053369385192","posted_at":"2026-02-18T19:50:59+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/p8pOjgJPrh"],"media":[{"height":2160,"id":"2024209096216633344","type":"photo","url":"https://pbs.twimg.com/media/HBdvcsMbYAAXwGM.png","width":3840}],"post_id":"2024210053369385192","post_url":"https://x.com/i/status/2024210053369385192","posted_at":"2026-02-18T19:50:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2024210050718585017","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > Software engineering makes up ~50% of agentic tool calls on our API, but we see emerging use in other industries.&#32;
 >
 > As the frontier of risk and autonomy expands, post-deployment monitoring becomes essential. We encourage other model developers to extend this research. https://t.co/p8pOjgJPrh
+
+**Reply to** · <https://x.com/i/status/2024210050718585017>
 
 **Reposted by** @Zhongxing_Sun · repost time unknown
 
@@ -37510,7 +37528,7 @@
 
 ## [@wey_gu · 2026-02-19T13:45:03+00:00](<https://x.com/i/status/2024480351054418219>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2024462681827381248","modified_at":"1970-01-01T00:00:00.000Z","title":"Nowledge Mem v0.6 发布：连接、自主"},"author":{"handle":"wey_gu","id":"24313912","name":"Wey Gu 古思为"},"kind":"repost","links":["https://t.co/fB8KLsK0GA"],"post_id":"2024480351054418219","post_url":"https://x.com/i/status/2024480351054418219","posted_at":"2026-02-19T13:45:03+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-02-19T13:45:03.000Z","id":"2024462681827381248","modified_at":"2026-02-19T13:45:03.000Z","title":"Nowledge Mem v0.6 发布：连接、自主"},"author":{"handle":"wey_gu","id":"24313912","name":"Wey Gu 古思为"},"kind":"repost","links":["https://t.co/fB8KLsK0GA"],"post_id":"2024480351054418219","post_url":"https://x.com/i/status/2024480351054418219","posted_at":"2026-02-19T13:45:03+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/fB8KLsK0GA
@@ -38454,13 +38472,15 @@
 
 ## [@Zhongxing_Sun · 2026-02-24T08:32:14+00:00](<https://x.com/i/status/2026213567339647234>)
 
-<!-- radar-post {"author":{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"},"kind":"repost","post_id":"2026213567339647234","post_url":"https://x.com/i/status/2026213567339647234","posted_at":"2026-02-24T08:32:14+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"author":{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"},"kind":"repost","post_id":"2026213567339647234","post_url":"https://x.com/i/status/2026213567339647234","posted_at":"2026-02-24T08:32:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2026058635718398029","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > Just as Seedance 2 and other video models are stunning people right now, they’re ultimately tools for human self-expression. Film is the director’s voice. The iPhone made everyone a photographer. Video models make everyone a director. And vibe coding makes everyone a Jobs.
 > But notice: none of these tools killed their industries. Photography, film, software—they didn’t disappear. They reset.
 > Why? Because self-expression—and the desire to witness someone else’s authentic expression—is a permanent feature of human nature. AI can generate, but it has no intention to express. That distinction matters.
 > So the right question isn’t “will this industry survive?” It’s “what does this industry look like after the reset?” Start from human needs, not from the technology. The answer is usually less scary—and more interesting—than the panic suggests.
+
+**Reply to** · <https://x.com/i/status/2026058635718398029>
 
 **Reposted by** @Zhongxing_Sun · repost time unknown
 
@@ -42478,7 +42498,7 @@
 
 ## [@ProfessorPape · 2026-03-14T12:58:57+00:00](<https://x.com/i/status/2032803669649850621>)
 
-<!-- radar-post {"author":{"handle":"ProfessorPape","id":"1441000050512039942","name":"Robert A. Pape"},"kind":"repost","post_id":"2032803669649850621","post_url":"https://x.com/i/status/2032803669649850621","posted_at":"2026-03-14T12:58:57+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"ProfessorPape","id":"1441000050512039942","name":"Robert A. Pape"},"kind":"repost","post_id":"2032803669649850621","post_url":"https://x.com/i/status/2032803669649850621","posted_at":"2026-03-14T12:58:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2032803668093784146","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Truth #4: The most dangerous phase of war is the middle
@@ -42491,6 +42511,8 @@
 > The most dangerous phase of war is the middle.
 > The real question now:
 > Has the middle phase already begun?
+
+**Reply to** · <https://x.com/i/status/2032803668093784146>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -42545,7 +42567,7 @@
 
 ## [@xleaps · 2026-03-15T03:46:43+00:00](<https://x.com/i/status/2033027083476054377>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2033023321445367808","modified_at":"1970-01-01T00:00:00.000Z","title":"2016 年，我做过一次 AI 写代码创业"},"author":{"handle":"xleaps","id":"732363","name":"Eric Xu (e/Mettā)"},"kind":"repost","links":["https://t.co/inXqWdQSNy"],"post_id":"2033027083476054377","post_url":"https://x.com/i/status/2033027083476054377","posted_at":"2026-03-15T03:46:43+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"},{"handle":"zshbleaker","id":"364791787","name":"Bleaker"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-03-15T03:46:43.000Z","id":"2033023321445367808","modified_at":"2026-03-15T03:58:27.000Z","title":"2016 年，我做过一次 AI 写代码创业"},"author":{"handle":"xleaps","id":"732363","name":"Eric Xu (e/Mettā)"},"kind":"repost","links":["https://t.co/inXqWdQSNy"],"post_id":"2033027083476054377","post_url":"https://x.com/i/status/2033027083476054377","posted_at":"2026-03-15T03:46:43+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"},{"handle":"zshbleaker","id":"364791787","name":"Bleaker"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/inXqWdQSNy
@@ -44204,7 +44226,7 @@
 
 ## [@KharonData · 2026-04-01T16:32:03+00:00](<https://x.com/i/status/2039380281556115481>)
 
-<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/XcbazkVbPh","https://www.kharon.com/brief/cambodia-casinos-pig-butchering-online-scams-prince-group-cybercrime"],"media":[{"duration":0,"format":"video/mp4","height":540,"id":"2039380219480743938","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HE1VgSgboAI9Tch.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HE1VgSgboAI9Tch.mp4","width":720}],"post_id":"2039380281556115481","post_url":"https://x.com/i/status/2039380281556115481","posted_at":"2026-04-01T16:32:03+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/XcbazkVbPh","https://www.kharon.com/brief/cambodia-casinos-pig-butchering-online-scams-prince-group-cybercrime"],"media":[{"duration":0,"format":"video/mp4","height":540,"id":"2039380219480743938","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HE1VgSgboAI9Tch.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HE1VgSgboAI9Tch.mp4","width":720}],"post_id":"2039380281556115481","post_url":"https://x.com/i/status/2039380281556115481","posted_at":"2026-04-01T16:32:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2039092114827419961","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > China's Ministry of Public Security announced Wednesday that it had repatriated businessman Li Xiong for serving as a “core member” of the scam-running “Chen Zhi criminal network.”
@@ -44212,6 +44234,8 @@
 > Kharon research had previously connected Li to Huione Group, Cambodian leadership, and a business address in China.
 >
 > Read the full story: https://t.co/XcbazkVbPh
+
+**Reply to** · <https://x.com/i/status/2039092114827419961>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -44236,7 +44260,7 @@
 
 ## [@KharonData · 2026-04-01T16:47:13+00:00](<https://x.com/i/status/2039384099677168025>)
 
-<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/KQeunx3bWx","https://t.co/mql7ECsjDP","https://www.kharon.com/brief/cambodia-casinos-pig-butchering-online-scams-prince-group-cybercrime"],"media":[{"height":810,"id":"2039384045822279680","type":"photo","url":"https://pbs.twimg.com/media/HE1Y_AvWAAAcc79.jpg","width":1080}],"post_id":"2039384099677168025","post_url":"https://x.com/i/status/2039384099677168025","posted_at":"2026-04-01T16:47:13+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"KharonData","id":"993572816447590403","name":"Kharon"},"kind":"repost","links":["https://t.co/KQeunx3bWx","https://t.co/mql7ECsjDP","https://www.kharon.com/brief/cambodia-casinos-pig-butchering-online-scams-prince-group-cybercrime"],"media":[{"height":810,"id":"2039384045822279680","type":"photo","url":"https://pbs.twimg.com/media/HE1Y_AvWAAAcc79.jpg","width":1080}],"post_id":"2039384099677168025","post_url":"https://x.com/i/status/2039384099677168025","posted_at":"2026-04-01T16:47:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2039380281556115481","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > In tracing scam-tied Southeast Asian networks, The Brief found Li serving as a director of Huione Pay alongside Hun To, a cousin of Cambodian Prime Minister Hun Manet.
@@ -44244,6 +44268,8 @@
 > At the time, Li remained largely invisible to regulators. Now he’s in full view.
 >
 > https://t.co/KQeunx3bWx https://t.co/mql7ECsjDP
+
+**Reply to** · <https://x.com/i/status/2039380281556115481>
 
 **Reposted by** @ccjanetang · repost time unknown
 
@@ -74980,10 +75006,12 @@
 
 ## [@kaia_sky · 2026-09-09T23:55:18+00:00](<https://x.com/i/status/2097836276691128522>)
 
-<!-- radar-post {"author":{"handle":"kaia_sky","id":"1288862499060637696","name":"Kaia Sky"},"kind":"repost","post_id":"2097836276691128522","post_url":"https://x.com/i/status/2097836276691128522","posted_at":"2026-09-09T23:55:18+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"kaia_sky","id":"1288862499060637696","name":"Kaia Sky"},"kind":"repost","post_id":"2097836276691128522","post_url":"https://x.com/i/status/2097836276691128522","posted_at":"2026-09-09T23:55:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2097830647276728554","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @allTheYud I like the suggestion I saw earlier of: if you don't want to unilaterally quit (for 'we're bad but they're worse' reasons), find a capabilities person at the other lab and quit together
+
+**Reply to** · <https://x.com/i/status/2097830647276728554>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -102610,10 +102638,12 @@
 
 ## [@JasonDClinton · 2026-10-22T20:16:11+00:00](<https://x.com/i/status/2113363809629020374>)
 
-<!-- radar-post {"author":{"handle":"JasonDClinton","id":"1445543894586834954","name":"Jason D. Clinton 🔸"},"kind":"repost","post_id":"2113363809629020374","post_url":"https://x.com/i/status/2113363809629020374","posted_at":"2026-10-22T20:16:11+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"JasonDClinton","id":"1445543894586834954","name":"Jason D. Clinton 🔸"},"kind":"repost","post_id":"2113363809629020374","post_url":"https://x.com/i/status/2113363809629020374","posted_at":"2026-10-22T20:16:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113362687866400775","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > @hinapansari yes. it was always going to be this way. we tried to warn the world.
+
+**Reply to** · <https://x.com/i/status/2113362687866400775>
 
 **Reposted by** @robertwiblin · repost time unknown
 
@@ -122106,7 +122136,7 @@
 
 ## [@im23pds · 2026-11-10T09:24:21+00:00](<https://x.com/i/status/2120085139174936719>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2120082729924796417","modified_at":"1970-01-01T00:00:00.000Z","title":"苹果发布重要更新 务必更新"},"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/6kRI4kpUNl","https://x.com/i/article/2120082729924796417"],"post_id":"2120085139174936719","post_url":"https://x.com/i/status/2120085139174936719","posted_at":"2026-11-10T09:24:21+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-10T09:24:21.000Z","id":"2120082729924796417","modified_at":"2026-11-10T09:24:21.000Z","title":"苹果发布重要更新 务必更新"},"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/6kRI4kpUNl","https://x.com/i/article/2120082729924796417"],"post_id":"2120085139174936719","post_url":"https://x.com/i/status/2120085139174936719","posted_at":"2026-11-10T09:24:21+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6kRI4kpUNl
@@ -127341,10 +127371,12 @@
 
 ## [@evilcos · 2026-11-13T05:27:51+00:00](<https://x.com/i/status/2121112787921567771>)
 
-<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2121112787921567771","post_url":"https://x.com/i/status/2121112787921567771","posted_at":"2026-11-13T05:27:51+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2121112787921567771","post_url":"https://x.com/i/status/2121112787921567771","posted_at":"2026-11-13T05:27:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121112109069250608","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > @407875776 同样，永远不要把助记词保存在备忘录里，哪怕你备忘录加了个密码。
+
+**Reply to** · <https://x.com/i/status/2121112109069250608>
 
 **Reposted by** @evilcos · repost time unknown
 
@@ -129444,12 +129476,14 @@
 
 ## [@SydneyDaddy1 · 2026-11-14T10:02:26+00:00](<https://x.com/i/status/2121544277264351475>)
 
-<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2121544277264351475","post_url":"https://x.com/i/status/2121544277264351475","posted_at":"2026-11-14T10:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2121544277264351475","post_url":"https://x.com/i/status/2121544277264351475","posted_at":"2026-11-14T10:02:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121525695067357263","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
 
 <!-- radar-text text -->
 > @cherylnatsu 世界第一盗版和知识产权侵权大国，也是社媒数据壁垒最高的国家，抱怨有人对他们封锁全人类共享的知识
 >
 > 偷来抢来的满仓满谷不吃，非得吃反华分子消化过的，是特别就好这一口吗？
+
+**Reply to** · <https://x.com/i/status/2121525695067357263>
 
 **Reposted by** @SydneyDaddy1 · repost time unknown
 
@@ -131178,12 +131212,14 @@
 
 ## [@SydneyDaddy1 · 2026-11-15T13:43:19+00:00](<https://x.com/i/status/2121962250630312012>)
 
-<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2121962250630312012","post_url":"https://x.com/i/status/2121962250630312012","posted_at":"2026-11-15T13:43:19+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","post_id":"2121962250630312012","post_url":"https://x.com/i/status/2121962250630312012","posted_at":"2026-11-15T13:43:19+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121943801681899933","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
 
 <!-- radar-text text -->
 > @whyyoutouzhele 我真不明白，中国的乡下人为什么要去玩cosplay这种完全起源于日本的东西？
 >
 > 是全村都是日杂吗？
+
+**Reply to** · <https://x.com/i/status/2121943801681899933>
 
 **Reposted by** @SydneyDaddy1 · repost time unknown
 
@@ -140153,7 +140189,7 @@
 
 ## [@SydneyDaddy1 · 2026-11-19T23:45:50+00:00](<https://x.com/i/status/2123563432498868359>)
 
-<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","links":["https://t.co/zKVaUNtbhT"],"media":[{"height":614,"id":"2123561655892398080","type":"photo","url":"https://pbs.twimg.com/media/HXhoEy4bUAAgEkq.jpg","width":1122}],"post_id":"2123563432498868359","post_url":"https://x.com/i/status/2123563432498868359","posted_at":"2026-11-19T23:45:50+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","links":["https://t.co/zKVaUNtbhT"],"media":[{"height":614,"id":"2123561655892398080","type":"photo","url":"https://pbs.twimg.com/media/HXhoEy4bUAAgEkq.jpg","width":1122}],"post_id":"2123563432498868359","post_url":"https://x.com/i/status/2123563432498868359","posted_at":"2026-11-19T23:45:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123451663042179176","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
 
 <!-- radar-text text -->
 > @KarenFactsLover @yisuli2026 这时我就要再次请出我认为马斯克最被低估的一段话了
@@ -140162,6 +140198,8 @@
 > - 我恨美国，因为我看到了它的jingoistic propaganda（中华田园自由派/粉红）
 > - 我爱美国，因为我依然深信它的某些jingoistic propaganda（川粉和川黑）
 > - 我爱美国，Let's make it all real（马斯克） https://t.co/zKVaUNtbhT
+
+**Reply to** · <https://x.com/i/status/2123451663042179176>
 
 **Reposted by** @SydneyDaddy1 · repost time unknown
 
@@ -155461,7 +155499,7 @@
 
 ## [@RuxandraTeslo · 2026-11-26T00:11:23+00:00](<https://x.com/i/status/2125744189082419257>)
 
-<!-- radar-post {"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"repost","post_id":"2125744189082419257","post_url":"https://x.com/i/status/2125744189082419257","posted_at":"2026-11-26T00:11:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"original","post_id":"2125658111180726677","post_url":"https://x.com/i/status/2125658111180726677","posted_at":"2026-11-25T18:29:21+00:00"},"quotes":"https://x.com/i/status/2125658111180726677","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"repost","post_id":"2125744189082419257","post_url":"https://x.com/i/status/2125744189082419257","posted_at":"2026-11-26T00:11:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"reply","post_id":"2125658111180726677","post_url":"https://x.com/i/status/2125658111180726677","posted_at":"2026-11-25T18:29:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125658109297463784"},"quotes":"https://x.com/i/status/2125658111180726677","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I agree with Kelsey. I believe society is at the point where it cannot metabolise this at the pace it's happening and we need to pause RSI. It's hard to imagine how we preserve human agency when things are moving so fast.
@@ -155474,6 +155512,8 @@
 
 <!-- radar-text quote_post.text -->
 > The fact of the matter is that if this happens too fast, I don't see how human agency doesn't fall by the wayside. Critical decisions /will/ be made by AI. It's good for everyone to be saying 'of course we respect human agency' but then you need to slow down.
+
+**Reply to** · <https://x.com/i/status/2125658109297463784>
 
 ## [@tszzl · 2026-11-26T00:13:35+00:00](<https://x.com/i/status/2125744742659215779>)
 
@@ -156032,7 +156072,7 @@
 
 ## [@KarenZh30739159 · 2026-11-26T03:41:14+00:00](<https://x.com/i/status/2125796999702413562>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125794271123083264","modified_at":"1970-01-01T00:00:00.000Z","title":"2026 年，Web3 公司被黑客打成了筛子？"},"author":{"handle":"KarenZh30739159","id":"1078489543970439168","name":"siri.eth | KarenZ"},"kind":"repost","links":["https://t.co/AYln6ILTLq","https://x.com/i/article/2125794271123083264"],"post_id":"2125796999702413562","post_url":"https://x.com/i/status/2125796999702413562","posted_at":"2026-11-26T03:41:14+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-26T03:41:14.000Z","id":"2125794271123083264","modified_at":"2026-11-26T03:41:14.000Z","title":"2026 年，Web3 公司被黑客打成了筛子？"},"author":{"handle":"KarenZh30739159","id":"1078489543970439168","name":"siri.eth | KarenZ"},"kind":"repost","links":["https://t.co/AYln6ILTLq","https://x.com/i/article/2125794271123083264"],"post_id":"2125796999702413562","post_url":"https://x.com/i/status/2125796999702413562","posted_at":"2026-11-26T03:41:14+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > Web3 的防线正被从四面八方击穿，行业也在尝试造新的盾。
@@ -156215,10 +156255,12 @@
 
 ## [@allTheYud · 2026-11-26T05:34:04+00:00](<https://x.com/i/status/2125825394259689898>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2125825394259689898","post_url":"https://x.com/i/status/2125825394259689898","posted_at":"2026-11-26T05:34:04+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2125825394259689898","post_url":"https://x.com/i/status/2125825394259689898","posted_at":"2026-11-26T05:34:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2125699708559802741","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > @danrobinson @testingham @TomDavidsonX @basil @ramez @dwarkesh_sp @KelseyTuoc @TheZvi @peterwildeford @ChrisTonetti @deanwball @tobyordoxford @tylercowen @slatestarcodex Feels like the obvious sort of thing to predict, yeah.  I'm worried it could suddenly break much faster, but this feels like the obvious continuation of human history's tokens.
+
+**Reply to** · <https://x.com/i/status/2125699708559802741>
 
 **Reposted by** @robbensinger, @danrobinson · repost time unknown
 
@@ -156520,7 +156562,7 @@
 
 ## [@allTheYud · 2026-11-26T10:17:06+00:00](<https://x.com/i/status/2125896622190309661>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2125896622190309661","post_url":"https://x.com/i/status/2125896622190309661","posted_at":"2026-11-26T10:17:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"original","post_id":"2109905650558124421","post_url":"https://x.com/i/status/2109905650558124421","posted_at":"2026-10-13T07:14:41+00:00"},"quotes":"https://x.com/i/status/2109905650558124421","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2125896622190309661","post_url":"https://x.com/i/status/2125896622190309661","posted_at":"2026-11-26T10:17:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"reply","post_id":"2109905650558124421","post_url":"https://x.com/i/status/2109905650558124421","posted_at":"2026-10-13T07:14:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2109804931695731002"},"quotes":"https://x.com/i/status/2109905650558124421","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Nailed it
@@ -156533,6 +156575,8 @@
 
 <!-- radar-text quote_post.text -->
 > @ai_sentience You're going to look back in late November, and be amazed at how prescient it was about the timing and duration of the Second AI Winter of Sep 23 - Nov 11.
+
+**Reply to** · <https://x.com/i/status/2109804931695731002>
 
 ## [@HyperTechInvest · 2026-11-26T10:35:14+00:00](<https://x.com/i/status/2125901184062128276>)
 
@@ -176335,10 +176379,12 @@
 
 ## [@DJLougen · 2026-12-07T18:01:04+00:00](<https://x.com/i/status/2129999650069655835>)
 
-<!-- radar-post {"author":{"handle":"DJLougen","id":"2002044000216465408","name":"Daniel Lougen"},"kind":"repost","post_id":"2129999650069655835","post_url":"https://x.com/i/status/2129999650069655835","posted_at":"2026-12-07T18:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"DJLougen","id":"2002044000216465408","name":"Daniel Lougen"},"kind":"repost","post_id":"2129999650069655835","post_url":"https://x.com/i/status/2129999650069655835","posted_at":"2026-12-07T18:01:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129953135573491938","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Blackwellboy This didnt go how you thought it would did it.... LMAOOOOO
+
+**Reply to** · <https://x.com/i/status/2129953135573491938>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -176872,12 +176918,14 @@
 
 ## [@m7jazin · 2026-12-07T20:05:21+00:00](<https://x.com/i/status/2130030924205359376>)
 
-<!-- radar-post {"author":{"handle":"m7jazin","id":"185429883","name":"Maike"},"kind":"repost","post_id":"2130030924205359376","post_url":"https://x.com/i/status/2130030924205359376","posted_at":"2026-12-07T20:05:21+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"m7jazin","id":"185429883","name":"Maike"},"kind":"repost","post_id":"2130030924205359376","post_url":"https://x.com/i/status/2130030924205359376","posted_at":"2026-12-07T20:05:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130027156424343875","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @MiaAI_lab I can't even reply to you while blocked. For the record, I never mentioned you by name in my original reply, and I never agreed that you and Ash are the same person. I interacted with a post, that's all.
 >
 > You have to understand that local AI is built largely on trust. People buy hardware, download quants and run recipes based on who they believe is being straight with them. Some "local AI influencers" have already been exposed for being sponsored without saying so, and others have used local AI to collect interactions in the name of charity and never delivered. Questioning that is healthy for this space, and that's what I was pointing at.
+
+**Reply to** · <https://x.com/i/status/2130027156424343875>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -176991,10 +177039,12 @@
 
 ## [@PeasantSmith · 2026-12-07T20:43:15+00:00](<https://x.com/i/status/2130040463331819956>)
 
-<!-- radar-post {"author":{"handle":"PeasantSmith","id":"2087865231972155392","name":"Peasant Smith"},"kind":"repost","post_id":"2130040463331819956","post_url":"https://x.com/i/status/2130040463331819956","posted_at":"2026-12-07T20:43:15+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"PeasantSmith","id":"2087865231972155392","name":"Peasant Smith"},"kind":"repost","post_id":"2130040463331819956","post_url":"https://x.com/i/status/2130040463331819956","posted_at":"2026-12-07T20:43:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130039954315387117","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @laurent_zw @m7jazin @MiaAI_lab @Blackwellboy @ashxhart I guess that is why they never promote smaller projects... Why share the audience when you can simply monopolise the engagement farm? lol
+
+**Reply to** · <https://x.com/i/status/2130039954315387117>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -177306,7 +177356,7 @@
 
 ## [@1337hero · 2026-12-07T22:56:48+00:00](<https://x.com/i/status/2130074073334194284>)
 
-<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","post_id":"2130074073334194284","post_url":"https://x.com/i/status/2130074073334194284","posted_at":"2026-12-07T22:56:48+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"1337hero","id":"1634214796018225152","name":"1337hero"},"kind":"repost","post_id":"2130074073334194284","post_url":"https://x.com/i/status/2130074073334194284","posted_at":"2026-12-07T22:56:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130007276937420965","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @m7jazin @MiaAI_lab @Blackwellboy He did that to me awhile ago too for commenting on stuff.
@@ -177314,6 +177364,8 @@
 > Look I follow a lot of people on all sides. I want to be in the know.
 >
 > But I suspect a lot of the stuff about Mia to be valid criticisms.
+
+**Reply to** · <https://x.com/i/status/2130007276937420965>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -182646,7 +182698,7 @@
 
 ## [@AndrewCurran_ · 2026-12-10T06:51:57+00:00](<https://x.com/i/status/2130918425128206839>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/lpUHYSdYh9"],"media":[{"height":265,"id":"2130918422481702912","type":"photo","url":"https://pbs.twimg.com/media/HZKLA-FbkAAR64T.jpg","width":1080}],"post_id":"2130918425128206839","post_url":"https://x.com/i/status/2130918425128206839","posted_at":"2026-12-10T06:51:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","post_id":"2125671642819137902","post_url":"https://x.com/i/status/2125671642819137902","posted_at":"2026-11-25T19:23:07+00:00"},"quotes":"https://x.com/i/status/2125671642819137902","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/lpUHYSdYh9"],"media":[{"height":265,"id":"2130918422481702912","type":"photo","url":"https://pbs.twimg.com/media/HZKLA-FbkAAR64T.jpg","width":1080}],"post_id":"2130918425128206839","post_url":"https://x.com/i/status/2130918425128206839","posted_at":"2026-12-10T06:51:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","post_id":"2125671642819137902","post_url":"https://x.com/i/status/2125671642819137902","posted_at":"2026-11-25T19:23:07+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125665607840346357"},"quotes":"https://x.com/i/status/2125671642819137902","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Update. Things are changing fast. Even for Mr Legg. https://t.co/lpUHYSdYh9
@@ -182663,6 +182715,8 @@
 
 <!-- radar-text quote_post.text -->
 > Historic update, he has not budged from his timeline for 17 years afaik; 50% chance of human-level AGI by 2028. This was considered super aggressive back in 2009. So '*over* 5O% *before* 2028' may not sound big, but it is. Big signal for what's happening at Google for me.
+
+**Quote** · <https://x.com/i/status/2125665607840346357>
 
 ## [@de2525255579281 · 2026-12-10T07:07:40+00:00](<https://x.com/i/status/2130922381141319923>)
 
@@ -184528,6 +184582,56 @@
 **Quote** · <https://x.com/i/status/2131240535587463412>
 
 **Reposted by** @Pluvio9yte · repost time unknown
+
+## [@PauseAI_UK · 2026-12-11T08:19:19+00:00](<https://x.com/i/status/2131302799052820553>)
+
+<!-- radar-post {"author":{"handle":"PauseAI_UK","id":"1742991159402655745","name":"PauseAI UK"},"kind":"repost","post_id":"2131302799052820553","post_url":"https://x.com/i/status/2131302799052820553","posted_at":"2026-12-11T08:19:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","links":["https://t.co/tz7rIQFC8d"],"media":[{"height":699,"id":"2131186113398411264","type":"photo","url":"https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg","width":1080}],"post_id":"2131186365618651164","post_url":"https://x.com/i/status/2131186365618651164","posted_at":"2026-12-11T00:36:39+00:00"},"quotes":"https://x.com/i/status/2131186365618651164","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Things are moving extremely quickly. Almost unbelievably quickly.
+>
+> We need to pause as soon as possible.
+>
+> There genuinely might not be much time until we reach superintelligence if we don’t pause.
+
+**Quote** · <https://x.com/i/status/2131186365618651164>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Quoted post** · @MTSlive
+
+<!-- radar-text quote_post.text -->
+> SITUATION DETECTED: In Anthropic's new paper, if AI takes over a rising share of its own R&amp;amp;D, 94% of modeled scenarios reach a leap as far above today's frontier as today is above GPT-2 by the end of 2028. https://t.co/tz7rIQFC8d
+
+**Links** · <https://t.co/tz7rIQFC8d>
+
+**Media** · <https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg>
+
+## [@V_brigade_Eric · 2026-12-11T09:19:19+00:00](<https://x.com/i/status/2131317895959585214>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2131317895959585214","post_url":"https://x.com/i/status/2131317895959585214","posted_at":"2026-12-11T09:19:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KKTALKK","id":"1688717083583078400","name":"D.C"},"kind":"original","links":["https://t.co/tP4WjiIAbL"],"media":[{"duration":256.486,"format":"video/mp4","height":1280,"id":"2131000484156821504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000484156821504/img/VOqIAlnxkDRIJsP8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000484156821504/vid/avc1/720x1280/CDhE-VI3UCMNK4nG.mp4","width":720},{"duration":174.134,"format":"video/mp4","height":1920,"id":"2131000482663727104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000482663727104/img/UsMUIZkTBdZDTTTx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000482663727104/vid/avc1/1080x1920/DsIP8u5jZKoGzPis.mp4","width":1080},{"duration":47.526,"format":"video/mp4","height":1920,"id":"2131000483045412864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000483045412864/img/c7LMCt4-6suZeKYf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000483045412864/vid/avc1/1080x1920/VP6ESwW58RT1p-_Y.mp4","width":1080},{"height":2048,"id":"2131000483070545920","type":"photo","url":"https://pbs.twimg.com/media/HZLVphmbEAAve8r.jpg","width":930},{"height":2048,"id":"2131000482655322112","type":"photo","url":"https://pbs.twimg.com/media/HZLVpgDbQAA49I1.jpg","width":930},{"height":1666,"id":"2131000483167006722","type":"photo","url":"https://pbs.twimg.com/media/HZLVph9a8AI8q9l.jpg","width":1008},{"height":2048,"id":"2131000482655289345","type":"photo","url":"https://pbs.twimg.com/media/HZLVpgDawAEKlwP.jpg","width":930},{"height":2048,"id":"2131000484148510720","type":"photo","url":"https://pbs.twimg.com/media/HZLVplnbgAAr9Vh.jpg","width":924},{"height":2048,"id":"2131000484219715585","type":"photo","url":"https://pbs.twimg.com/media/HZLVpl4aAAEgS0A.jpg","width":924}],"post_id":"2131002564888211467","post_url":"https://x.com/i/status/2131002564888211467","posted_at":"2026-12-10T12:26:18+00:00"},"quotes":"https://x.com/i/status/2131002564888211467","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 真的很恶心，不是恶心女生，是恶心男生。
+>
+> 女生出轨或卖淫，你可以分手，但强迫对方下跪认错，还要挂到公网处刑，在法治社会特别是西方，妥妥的是犯罪，男生大概率会被处罚乃至坐牢。反过来，如果是女生强迫男生下跪，公网曝光，也一样恶心一样该坐牢。
+>
+> 行为罪与性别无关。
+
+**Quote** · <https://x.com/i/status/2131002564888211467>
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Quoted post** · @KKTALKK
+
+<!-- radar-text quote_post.text -->
+> 妹子去做外围，被她男朋友发现了，
+>
+> 逼着她在自己账号打视频道歉 https://t.co/tP4WjiIAbL
+
+**Links** · <https://t.co/tP4WjiIAbL>
+
+**Media** · <https://video.twimg.com/amplify_video/2131000484156821504/vid/avc1/720x1280/CDhE-VI3UCMNK4nG.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000484156821504/img/VOqIAlnxkDRIJsP8.jpg> · <https://video.twimg.com/amplify_video/2131000482663727104/vid/avc1/1080x1920/DsIP8u5jZKoGzPis.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000482663727104/img/UsMUIZkTBdZDTTTx.jpg> · <https://video.twimg.com/amplify_video/2131000483045412864/vid/avc1/1080x1920/VP6ESwW58RT1p-_Y.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000483045412864/img/c7LMCt4-6suZeKYf.jpg> · <https://pbs.twimg.com/media/HZLVphmbEAAve8r.jpg> · <https://pbs.twimg.com/media/HZLVpgDbQAA49I1.jpg> · <https://pbs.twimg.com/media/HZLVph9a8AI8q9l.jpg> · <https://pbs.twimg.com/media/HZLVpgDawAEKlwP.jpg> · <https://pbs.twimg.com/media/HZLVplnbgAAr9Vh.jpg> · <https://pbs.twimg.com/media/HZLVpl4aAAEgS0A.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
