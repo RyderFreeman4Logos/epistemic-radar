@@ -918,34 +918,40 @@
 
 ## [@wlixiong · 2022-03-19T03:49:27+00:00](<https://x.com/i/status/1505028654237368321>)
 
-<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028654237368321","post_url":"https://x.com/i/status/1505028654237368321","posted_at":"2022-03-19T03:49:27+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028654237368321","post_url":"https://x.com/i/status/1505028654237368321","posted_at":"2022-03-19T03:49:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1505028651553017858","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > 人们觉得普京不会真用核武，因为会让俄罗斯一块完，然而俄罗斯完不完不是普京的焦点，独裁者的个人荣辱可能超过一切。一旦他被打脸恼羞成怒，会不会“豁出来”？“豁出来”不是政治，国际关系也没有这个因素的位置，对独裁者却非常真实，甚至让全人类为自己陪葬都符合其逻辑 2/4
+
+**Reply to** · <https://x.com/i/status/1505028651553017858>
 
 **Reposted by** @wlixiong · repost time unknown
 
 ## [@wlixiong · 2022-03-19T03:49:28+00:00](<https://x.com/i/status/1505028656850419716>)
 
-<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028656850419716","post_url":"https://x.com/i/status/1505028656850419716","posted_at":"2022-03-19T03:49:28+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028656850419716","post_url":"https://x.com/i/status/1505028656850419716","posted_at":"2022-03-19T03:49:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1505028654237368321","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > 对此战前景我不像福山那样乐观。正义终将战胜邪恶是我们的愿望，事实上人类历史邪恶屡占上风。例如正义不能不考虑避免战争和人民伤亡，像警察会为受威胁的儿童放下枪那样，当拥有毁灭全球核力量的独裁者劫持了地球，以人类灭亡为要挟时，正义一方是否能一拼？ 3/4
+
+**Reply to** · <https://x.com/i/status/1505028654237368321>
 
 **Reposted by** @wlixiong · repost time unknown
 
 ## [@wlixiong · 2022-03-19T03:49:29+00:00](<https://x.com/i/status/1505028659161497600>)
 
-<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028659161497600","post_url":"https://x.com/i/status/1505028659161497600","posted_at":"2022-03-19T03:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505028659161497600","post_url":"https://x.com/i/status/1505028659161497600","posted_at":"2022-03-19T03:49:29+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1505028656850419716","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > 要论今日世界的最大威胁，在我看就是掌控了国家核武的独裁者。从核武器诞生人们就担心人类文明会遭毁灭，冷战后又担心恐怖分子拿到核武器，不过恐怖分子只能形成局部灾难，若是国家核武库被独裁者掌控，尤其这种独裁者还在增加，相互结盟，人类文明毁灭的危险便是前所未有地接近我们 4/4
+
+**Reply to** · <https://x.com/i/status/1505028656850419716>
 
 **Reposted by** @wlixiong · repost time unknown
 
 ## [@wlixiong · 2022-03-19T05:05:48+00:00](<https://x.com/i/status/1505047865965494272>)
 
-<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505047865965494272","post_url":"https://x.com/i/status/1505047865965494272","posted_at":"2022-03-19T05:05:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Muuleo","id":"799224697","name":"草长老"},"kind":"original","post_id":"1505029651315707909","post_url":"https://x.com/i/status/1505029651315707909","posted_at":"2022-03-19T03:53:25+00:00"},"quotes":"https://x.com/i/status/1505029651315707909","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"repost","post_id":"1505047865965494272","post_url":"https://x.com/i/status/1505047865965494272","posted_at":"2022-03-19T05:05:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Muuleo","id":"799224697","name":"草长老"},"kind":"reply","post_id":"1505029651315707909","post_url":"https://x.com/i/status/1505029651315707909","posted_at":"2022-03-19T03:53:25+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1505028651553017858"},"quotes":"https://x.com/i/status/1505029651315707909","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > 普京那种身材先天瘦小，少不了自卑焦虑，当了总统还要向天下秀肌肉和柔道的“硬汉”，让罪犯侧写师分析，会推出其心理导致必会用尽一切手段捍卫其展示的形象……
@@ -958,6 +964,8 @@
 
 <!-- radar-text quote_post.text -->
 > @wlixiong 的确如此。独裁者的行为与思维，不确定性很大，不能用理性分析，他们往往会被情绪情感欲望等因素支配！非常可怕！
+
+**Reply to** · <https://x.com/i/status/1505028651553017858>
 
 ## [@evilinside44 · 2022-03-26T10:37:37+00:00](<https://x.com/i/status/1507668088103182340>)
 
@@ -81889,10 +81897,12 @@
 
 ## [@paulg · 2026-09-20T22:16:39+00:00](<https://x.com/i/status/2101797714446925841>)
 
-<!-- radar-post {"author":{"handle":"paulg","id":"183749519","name":"Paul Graham"},"kind":"repost","post_id":"2101797714446925841","post_url":"https://x.com/i/status/2101797714446925841","posted_at":"2026-09-20T22:16:39+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"paulg","id":"183749519","name":"Paul Graham"},"kind":"repost","post_id":"2101797714446925841","post_url":"https://x.com/i/status/2101797714446925841","posted_at":"2026-09-20T22:16:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101795587137966474","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > For me the message here is more alarming than a mere cartel. I wish. But the real message is that the people making the models have become scared enough of them to take the otherwise unthinkable step of inviting the government in.
+
+**Reply to** · <https://x.com/i/status/2101795587137966474>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -130158,7 +130168,7 @@
 
 ## [@jeremiecharris · 2026-11-14T13:12:58+00:00](<https://x.com/i/status/2121592225536589905>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","media":[{"height":448,"id":"2121587976945664000","type":"photo","url":"https://pbs.twimg.com/media/HXFlBj2WAAAQZwg.png","width":1440},{"height":506,"id":"2121588045363183617","type":"photo","url":"https://pbs.twimg.com/media/HXFlFiuWgAElru5.png","width":1412}],"post_id":"2121592225536589905","post_url":"https://x.com/i/status/2121592225536589905","posted_at":"2026-11-14T13:12:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"original","post_id":"2120968650077196567","post_url":"https://x.com/i/status/2120968650077196567","posted_at":"2026-11-12T19:55:06+00:00"},"quotes":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","media":[{"height":448,"id":"2121587976945664000","type":"photo","url":"https://pbs.twimg.com/media/HXFlBj2WAAAQZwg.png","width":1440},{"height":506,"id":"2121588045363183617","type":"photo","url":"https://pbs.twimg.com/media/HXFlFiuWgAElru5.png","width":1412}],"post_id":"2121592225536589905","post_url":"https://x.com/i/status/2121592225536589905","posted_at":"2026-11-14T13:12:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"reply","post_id":"2120968650077196567","post_url":"https://x.com/i/status/2120968650077196567","posted_at":"2026-11-12T19:55:06+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120609663536558474"},"quotes":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > OpenAI has apparently reversed course in just the last 8 weeks. Their plan is no longer to hope that they can automate safety research fast enough to keep up with capabilities.
@@ -130193,6 +130203,8 @@
 
 <!-- radar-text quote_post.text -->
 > @_NathanCalvin This is not the plan. Will be sharing more on how we’re thinking about human oversight and control in near future.
+
+**Reply to** · <https://x.com/i/status/2120609663536558474>
 
 ## [@bumingbaipod · 2026-11-14T13:35:24+00:00](<https://x.com/i/status/2121597873012048136>)
 
@@ -139570,7 +139582,7 @@
 
 ## [@eli_lifland · 2026-11-19T06:35:35+00:00](<https://x.com/i/status/2123304161899131223>)
 
-<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://t.co/CnVPj3yZOe"],"media":[{"height":412,"id":"2123303587665334272","type":"photo","url":"https://pbs.twimg.com/media/HXd9XP0a0AAneXP.png","width":1482},{"height":736,"id":"2123303653587185664","type":"photo","url":"https://pbs.twimg.com/media/HXd9bFZacAAYz2Q.png","width":1504}],"post_id":"2123304161899131223","post_url":"https://x.com/i/status/2123304161899131223","posted_at":"2026-11-19T06:35:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","links":["https://so8res.substack.com/p/anthropic-is-not-living-up-to-its","https://t.co/MVi66iwnCm"],"post_id":"2123245344070967367","post_url":"https://x.com/i/status/2123245344070967367","posted_at":"2026-11-19T02:41:52+00:00"},"quotes":"https://x.com/i/status/2123245344070967367","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},"kind":"repost","links":["https://t.co/CnVPj3yZOe"],"media":[{"height":412,"id":"2123303587665334272","type":"photo","url":"https://pbs.twimg.com/media/HXd9XP0a0AAneXP.png","width":1482},{"height":736,"id":"2123303653587185664","type":"photo","url":"https://pbs.twimg.com/media/HXd9bFZacAAYz2Q.png","width":1504}],"post_id":"2123304161899131223","post_url":"https://x.com/i/status/2123304161899131223","posted_at":"2026-11-19T06:35:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"reply","links":["https://so8res.substack.com/p/anthropic-is-not-living-up-to-its","https://t.co/MVi66iwnCm"],"post_id":"2123245344070967367","post_url":"https://x.com/i/status/2123245344070967367","posted_at":"2026-11-19T02:41:52+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123245340606468565"},"quotes":"https://x.com/i/status/2123245344070967367","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > If you start an AI company in the name of safety, the absolute minimum standard should be nailing the question "Do you earnestly believe that AI could kill all humans?" when asked on TV, rather than dodging it. https://t.co/CnVPj3yZOe
@@ -139587,6 +139599,8 @@
 
 <!-- radar-text quote_post.text -->
 > Full post: https://t.co/MVi66iwnCm.
+
+**Reply to** · <https://x.com/i/status/2123245340606468565>
 
 **Links** · <https://so8res.substack.com/p/anthropic-is-not-living-up-to-its> · <https://t.co/MVi66iwnCm>
 
@@ -141822,10 +141836,12 @@
 
 ## [@sjgadler · 2026-11-20T09:12:53+00:00](<https://x.com/i/status/2123706132208488544>)
 
-<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","post_id":"2123706132208488544","post_url":"https://x.com/i/status/2123706132208488544","posted_at":"2026-11-20T09:12:53+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","post_id":"2123706132208488544","post_url":"https://x.com/i/status/2123706132208488544","posted_at":"2026-11-20T09:12:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123541278562701795","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > @zijianwang30 @OpenAI @lilianweng I think this is a really uncool thing to be working on. I hope you do not succeed, and I hope you reconsider.
+
+**Reply to** · <https://x.com/i/status/2123541278562701795>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
