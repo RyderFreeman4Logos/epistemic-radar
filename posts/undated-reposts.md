@@ -108369,7 +108369,7 @@
 
 ## [@Sutorenji13th · 2026-10-29T09:38:33+00:00](<https://x.com/i/status/2115740060242825288>)
 
-<!-- radar-post {"author":{"handle":"Sutorenji13th","id":"1502990432640417792","name":"⚜️🇵🇸🚩utorenji"},"kind":"repost","post_id":"2115740060242825288","post_url":"https://x.com/i/status/2115740060242825288","posted_at":"2026-10-29T09:38:33+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2115711599197728901","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+<!-- radar-post {"author":{"handle":"Sutorenji13th","id":"1502990432640417792","name":"⚜️🇵🇸🚩utorenji"},"kind":"repost","post_id":"2115740060242825288","post_url":"https://x.com/i/status/2115740060242825288","posted_at":"2026-10-29T09:38:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jxzdmzw","id":"1656108194912145408","name":"侥幸没歪"},"kind":"original","post_id":"2115711599197728901","post_url":"https://x.com/i/status/2115711599197728901","posted_at":"2026-10-29T07:45:27+00:00"},"quotes":"https://x.com/i/status/2115711599197728901","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
 
 <!-- radar-text text -->
 > Chinesen, die ehrlichen Austausch betreiben, sind das schlimmste, was den deutschen Liberalen passieren konnte (es ist wunderbar).
@@ -108377,6 +108377,47 @@
 **Quote** · <https://x.com/i/status/2115711599197728901>
 
 **Reposted by** @yishan · repost time unknown
+
+**Quoted post** · @jxzdmzw
+
+<!-- radar-text quote_post.text -->
+> 亲爱的德国人，你起码犯了两个常识错误。
+>
+> 一、中国没有40平米的房子。除了单身公寓这种数量极少的投资型物业，中国的房子通常在90平以上，大城市在80平以上。
+>
+> 二、奔驰、宝马、奥迪不再是中国人追逐的品牌。现在的中国人喜欢电动车，而德国品牌的电动车被称为杂牌电动车。
+>
+> 当你的基础认知就已经是错误的，你只能得出荒谬的结论。
+>
+> 中国商品之所以物美价廉，是因为中国有齐全且集中的供应链、高效的物流系统、自动化的生产车间，以及规模优势拉低了边际成本。
+>
+> 中国当然也可以为那些优秀的商品定一个昂贵的价格，以换取丰厚的利润。过去你们就是这么干的，现在以我们的产品竞争力，也有条件这么干。
+>
+> 但我们不这么干。
+>
+> 这是因为，提高利润的代价是销量降低。对于你们那个只有几千万人口的国家来说，你们无需追求销量，无需扩大能量，因为你们无需为社会提供那么多的就业岗位。
+>
+> 但我们是一个14亿人口的国家。对我们来说，与其只创造1000个岗位，让这1000人拿一份丰厚的薪水，不如创造10000个岗位，让10000人拿一份普通的薪水。
+>
+> 薄利多销，能够支撑起更大的产能，提供更多的就业岗位。对企业来说，还能获得规模优势，压缩单件商品成本，扩大市场份额，创造更大营收，然后还有了更多的资金投入研发，如此循环滚动。
+>
+> 另一方面，这也大大有利于消费端市场，让全世界的消费者得以享受到物美价廉的中国商品。
+>
+> 想想你们的盾构机。曾经你们以一台 3.5 亿元人民币的价格买给中国。你们自恃垄断了制造技术，宁愿维持一个极低的销量，宁愿让那些发展中国家用不起，也要追求丰厚利润。
+>
+> 中国实现盾构机国产化之后，我们将每台的价格降至3000 万元人民币以下，不到你们价格的1/10。
+>
+> 诚然，我们没有赚到你们那么多的利润，但我们为发展中国家提供了质优价廉的采购选择，促进了那些国家的建设与发展，同时我们扩大了市场份额，创造了更多的生产就业岗位。
+>
+> 我们在做着多方共赢、造福世界的事业，你们则喜欢用技术垄断剥削全世界。当中国打破你们的技术垄断，你们恨得咬牙切齿。因为你们不仅仅是丧失了利润，而且丧失市场份额，丧失了就业岗位。
+>
+> 你们在工业领域的失守，仍在加剧。以前，德国汽车只想要中国的工人和市场，但现在，他们不得不将研发重心也放到中国。
+>
+> 你们愚蠢地与俄罗斯开战，切断了俄罗斯的能源供应。你们几十年去工业化，导致理工科学生数量大幅下降，工程师人才极度缺失。
+>
+> 这样的营商环境，导致你们的企业纷纷关闭德国工厂，迁往中国和美国。
+>
+> 你们失业，你们抗议。但这一切都是你们自己的选择，你们并不无辜。
 
 ## [@ZelenskyyUa · 2026-10-29T10:21:06+00:00](<https://x.com/i/status/2115750768099668087>)
 
@@ -170916,10 +170957,12 @@
 
 ## [@xandervancil · 2026-12-04T20:23:49+00:00](<https://x.com/i/status/2128948408463573082>)
 
-<!-- radar-post {"author":{"handle":"xandervancil","id":"1621685418503864327","name":"Xander Vancil"},"kind":"repost","post_id":"2128948408463573082","post_url":"https://x.com/i/status/2128948408463573082","posted_at":"2026-12-04T20:23:49+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"xandervancil","id":"1621685418503864327","name":"Xander Vancil"},"kind":"repost","post_id":"2128948408463573082","post_url":"https://x.com/i/status/2128948408463573082","posted_at":"2026-12-04T20:23:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128931845396160660","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @realwesmyers The banner? Spangled by stars. That's what most patriots miss.
+
+**Reply to** · <https://x.com/i/status/2128931845396160660>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -173207,10 +173250,12 @@
 
 ## [@metametazyl · 2026-12-06T01:53:03+00:00](<https://x.com/i/status/2129393651138867436>)
 
-<!-- radar-post {"author":{"handle":"metametazyl","id":"1254302593842507777","name":"Lmao"},"kind":"repost","post_id":"2129393651138867436","post_url":"https://x.com/i/status/2129393651138867436","posted_at":"2026-12-06T01:53:03+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"metametazyl","id":"1254302593842507777","name":"Lmao"},"kind":"repost","post_id":"2129393651138867436","post_url":"https://x.com/i/status/2129393651138867436","posted_at":"2026-12-06T01:53:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129167813533384734","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @XxChonkExX I supported her before, but now I'm tired of what she says and does on X. She is narrow-minded and jealous. She repeatedly uses the X algorithm to earn more traffic.
+
+**Reply to** · <https://x.com/i/status/2129167813533384734>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -174119,12 +174164,14 @@
 
 ## [@JoshuaSWarren · 2026-12-06T14:44:55+00:00](<https://x.com/i/status/2129587898232230340>)
 
-<!-- radar-post {"author":{"handle":"JoshuaSWarren","id":"293383320","name":"Joshua Warren"},"kind":"repost","link_card":{"title":"Stock vs abliterated Qwen4-35B-A3B: 57% of authorized security prompts get soft refusals, and...","url":"https://joshuawarren.com/blog/qwen4-35b-stock-vs-abliterated/"},"links":["https://joshuawarren.com/blog/qwen4-35b-stock-vs-abliterated/","https://t.co/qjjmkZWbQQ"],"post_id":"2129587898232230340","post_url":"https://x.com/i/status/2129587898232230340","posted_at":"2026-12-06T14:44:55+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"JoshuaSWarren","id":"293383320","name":"Joshua Warren"},"kind":"repost","link_card":{"title":"Stock vs abliterated Qwen4-35B-A3B: 57% of authorized security prompts get soft refusals, and...","url":"https://joshuawarren.com/blog/qwen4-35b-stock-vs-abliterated/"},"links":["https://joshuawarren.com/blog/qwen4-35b-stock-vs-abliterated/","https://t.co/qjjmkZWbQQ"],"post_id":"2129587898232230340","post_url":"https://x.com/i/status/2129587898232230340","posted_at":"2026-12-06T14:44:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129585929287532746","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy So far of all the qwen4 variants I have benchmarked, your model is the best on DGX Spark, and best overall for security or unrestricted work.&#32;
 >
 > Details: https://t.co/qjjmkZWbQQ
+
+**Reply to** · <https://x.com/i/status/2129585929287532746>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -174643,7 +174690,7 @@
 
 ## [@Kenntnis22 · 2026-12-06T22:52:17+00:00](<https://x.com/i/status/2129710546773594416>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2129707065836777472","modified_at":"1970-01-01T00:00:00.000Z","title":"AI恐慌砸穿比特币：美国国安局到底说了什么 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/9uNvr45aYn","https://x.com/i/article/2129707065836777472"],"post_id":"2129710546773594416","post_url":"https://x.com/i/status/2129710546773594416","posted_at":"2026-12-06T22:52:17+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-06T22:52:17.000Z","id":"2129707065836777472","modified_at":"2026-12-06T22:52:17.000Z","title":"AI恐慌砸穿比特币：美国国安局到底说了什么 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/9uNvr45aYn","https://x.com/i/article/2129707065836777472"],"post_id":"2129710546773594416","post_url":"https://x.com/i/status/2129710546773594416","posted_at":"2026-12-06T22:52:17+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/9uNvr45aYn
@@ -174706,10 +174753,12 @@
 
 ## [@VenelinVidenov · 2026-12-07T00:18:00+00:00](<https://x.com/i/status/2129732120134242569>)
 
-<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2129732120134242569","post_url":"https://x.com/i/status/2129732120134242569","posted_at":"2026-12-07T00:18:00+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2129732120134242569","post_url":"https://x.com/i/status/2129732120134242569","posted_at":"2026-12-07T00:18:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129731753292222926","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy It actually went up to 196 at one task after the bench so you kind of did yeah 😭
+
+**Reply to** · <https://x.com/i/status/2129731753292222926>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -176448,10 +176497,12 @@
 
 ## [@thatcupiedoll · 2026-12-07T16:28:29+00:00](<https://x.com/i/status/2129976349540462900>)
 
-<!-- radar-post {"author":{"handle":"thatcupiedoll","id":"1322216609998667776","name":"QP"},"kind":"repost","post_id":"2129976349540462900","post_url":"https://x.com/i/status/2129976349540462900","posted_at":"2026-12-07T16:28:29+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"thatcupiedoll","id":"1322216609998667776","name":"QP"},"kind":"repost","post_id":"2129976349540462900","post_url":"https://x.com/i/status/2129976349540462900","posted_at":"2026-12-07T16:28:29+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129953135573491938","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @ashxhart @Blackwellboy *reads conduct record* I didn't think i needed another reason to like the guy, but here we are...
+
+**Reply to** · <https://x.com/i/status/2129953135573491938>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -177264,12 +177315,14 @@
 
 ## [@albertc71 · 2026-12-07T20:19:05+00:00](<https://x.com/i/status/2130034380563222746>)
 
-<!-- radar-post {"author":{"handle":"albertc71","id":"1066652990516297728","name":"Albert Chen"},"kind":"repost","links":["https://t.co/8HxEmc5oTw"],"media":[{"height":1436,"id":"2130034039172071424","type":"photo","url":"https://pbs.twimg.com/media/HY9mrFhXgAA-tCB.jpg","width":2549}],"post_id":"2130034380563222746","post_url":"https://x.com/i/status/2130034380563222746","posted_at":"2026-12-07T20:19:05+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+<!-- radar-post {"author":{"handle":"albertc71","id":"1066652990516297728","name":"Albert Chen"},"kind":"repost","links":["https://t.co/8HxEmc5oTw"],"media":[{"height":1436,"id":"2130034039172071424","type":"photo","url":"https://pbs.twimg.com/media/HY9mrFhXgAA-tCB.jpg","width":2549}],"post_id":"2130034380563222746","post_url":"https://x.com/i/status/2130034380563222746","posted_at":"2026-12-07T20:19:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130005904024096828","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
 
 <!-- radar-text text -->
 > @getinfinitary Never in my life that I have started working on so many tasks at once. This can only be achieved effortlessly with @getinfinitary.
 >
 > Thanks, Kun! https://t.co/8HxEmc5oTw
+
+**Reply to** · <https://x.com/i/status/2130005904024096828>
 
 **Reposted by** @kunchenguid · repost time unknown
 
@@ -178189,10 +178242,12 @@
 
 ## [@nabla_theta · 2026-12-08T03:00:56+00:00](<https://x.com/i/status/2130135512342290768>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2130135512342290768","post_url":"https://x.com/i/status/2130135512342290768","posted_at":"2026-12-08T03:00:56+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2130135512342290768","post_url":"https://x.com/i/status/2130135512342290768","posted_at":"2026-12-08T03:00:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130135304590008694","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > @VictorLevoso if you want to help externally, the number one thing i’d find most valuable is high quality conceptual work on what number to make go up
+
+**Reply to** · <https://x.com/i/status/2130135304590008694>
 
 **Reposted by** @willdepue · repost time unknown
 
@@ -182305,6 +182360,28 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@gekaminsky · 2026-12-09T22:41:19+00:00](<https://x.com/i/status/2130794951734608153>)
+
+<!-- radar-post {"author":{"handle":"gekaminsky","id":"1343779309798961152","name":"Gabe Kaminsky"},"kind":"repost","link_card":{"title":"Kash Patel bought risky chip stock fund the day Trump paused tariffs","url":"https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/"},"links":["https://t.co/YFdlt0nTWt","https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/"],"post_id":"2130794951734608153","post_url":"https://x.com/i/status/2130794951734608153","posted_at":"2026-12-09T22:41:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> SCOOP: FBI Director Kash Patel bought a triple-leveraged chip fund that counts Nvidia as a top holding the same day Trump paused tariffs, then sold after its shares more than tripled
+>
+> He bought back in this summer as the FBI probed alleged smuggling of Nvidia chips to China
+>
+> w/ @SarahNLynch + @Daniel_Ruetenik&#32;
+>
+> https://t.co/YFdlt0nTWt
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Kash Patel bought risky chip stock fund the day Trump paused tariffs**
+
+<!-- radar-text link_card.description -->
+> Patel's previously unreported trade of a triple-leveraged fund paid off when shares more than tripled.
+
+**Links** · <https://t.co/YFdlt0nTWt> · <https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/>
+
 ## [@dingyi · 2026-12-09T22:46:33+00:00](<https://x.com/i/status/2130796267362197537>)
 
 <!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","link_card":{"title":"Use your Google AI Ultra plan in eligible coding agents | Gemini API Documentation","url":"https://aistudio.google.com/docs/google-ai-plan-in-other-apps"},"links":["https://aistudio.google.com/docs/google-ai-plan-in-other-apps","https://t.co/qFc2ZiGSTO"],"post_id":"2130796267362197537","post_url":"https://x.com/i/status/2130796267362197537","posted_at":"2026-12-09T22:46:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_philschmid","id":"1141052916570214400","name":"Philipp Schmid"},"kind":"original","links":["https://ai.dev/connect","https://t.co/FADI7DmjTH"],"media":[{"duration":12,"format":"video/mp4","height":1080,"id":"2130793381978923008","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130793381978923008/img/BQO4eMuSj08gK8nv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130793381978923008/vid/avc1/1920x1080/LtrbJa5Y6W_ONRGB.mp4","width":1920}],"post_id":"2130793413155131898","post_url":"https://x.com/i/status/2130793413155131898","posted_at":"2026-12-09T22:35:12+00:00"},"quotes":"https://x.com/i/status/2130793413155131898","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -182511,6 +182588,47 @@
 > With this vote, we are sending a strong signal to the American people that we hear their urgent call for their government to put real guardrails around AI that protect our economy and national security. I thank my colleagues for their vote, and look forward to getting Senate Republicans and the House on board by early January. No more business as usual on AI.
 
 **Reposted by** @robertwiblin · repost time unknown
+
+## [@Kenntnis22 · 2026-12-10T00:50:00+00:00](<https://x.com/i/status/2130827335465353645>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2130801264338337792","type":"photo","url":"https://pbs.twimg.com/media/HZIgdd_XAAAXGBw.jpg","width":937},{"height":1200,"id":"2130801264371941376","type":"photo","url":"https://pbs.twimg.com/media/HZIgdeHXwAAcTIY.jpg","width":849},{"height":1200,"id":"2130801264468303872","type":"photo","url":"https://pbs.twimg.com/media/HZIgdeeWIAAYFPd.jpg","width":679}],"post_id":"2130827335465353645","post_url":"https://x.com/i/status/2130827335465353645","posted_at":"2026-12-10T00:50:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 加长版《所多玛120天》，堪称《所多玛30年》❗
+>
+> 意大利古典学院被指三十余年间奴役性侵学生，创办人及四名教师被羁押
+>
+> 意大利知名私立古典学府新维瓦里乌姆学院（Accademia Vivarium Novum）的创办人兼院长、61岁的拉丁语学者路易吉·米拉利亚（Luigi Miraglia）及四名教师，12月1日被意大利宪兵逮捕。
+>
+> 检方指控五人长期控制、性侵学生，并用取消奖学金来要挟。受害者多是家境困难的外籍学生。
+>
+> 全程拉丁语授课的“人文主义校园”
+>
+> 该院创办于1990年代，最初设在南部阿韦利诺省（Avellino）的蒙泰拉（Montella）。2009年学院迁到罗马一带，2016年起以罗马近郊弗拉斯卡蒂（Frascati）的16世纪建筑法尔科涅里别墅（Villa Falconieri）为校址，自称“世界人文主义校园”。学院仿效文艺复兴时期的人文学校，课程全用拉丁语讲授，古希腊语课则用古希腊语。
+>
+> 学院每年从各大洲招收约50名16至24岁的学生，奖学金包食宿。它在古典学界颇有名气，但不是意大利大学与研究部认可的高等院校。
+>
+> 裁定书揭露封闭管控
+>
+> 相关调查始于2018年一名前女学生举报，由那不勒斯反黑手党地区检察局（Direzione distrettuale antimafia）牵头，历时八年。据调查人员称，从1994年到现在，约有十名男女学生受害，其中两人受害时未成年。
+>
+> 涉案五人被分别控以组织犯罪集团实施奴役、非法拘禁、性暴力、强制及抢劫等罪名。
+>
+> 据媒体披露的逾百页羁押裁定，学生不得使用手机和电脑，不能读报看电视，很难与家人联系，每周只能外出几小时，只能看院长挑选的影片，流行音乐也被禁止。有学生在新冠封城解除很久之后才得知此事。
+>
+> 学院灌输一套名为“olarrenismo”的学说，主张师徒关系应以身体方式表达，并视女性为“不洁”。报道引述的裁定内容中有这样的训诫：“你就像一条吃桌下面包屑的狗……应当像条好狗一样服从你的主人。”
+>
+> 报道称，部分侵害过程被拍照留存。由于涉及未成年人，这些材料被视为儿童色情物品，存在一块硬盘里。一名持有副本的人曾遭绑架和威胁，被迫交出副本、签署文件，之后离开意大利。
+>
+> 裁定书还收录了一名前女学生偷录的对话。录音中，院长米拉利亚说“我不该做这些事”，并多次请求原谅，调查人员称之为“真正的认罪”。
+>
+> 四名被捕教师都是该院校友，年龄24至30岁，其中两人是墨西哥籍，一人比利时籍，一人匈牙利籍。
+>
+> 据意大利安莎通讯社（ANSA）报道，五人在预审讯问中都行使了沉默权，法官随后维持羁押。另据匈牙利通讯社报道，院长米拉利亚的律师否认了大部分指控。案件仍在侦查阶段，所有嫌疑人在终审判决前都推定无罪。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZIgdd_XAAAXGBw.jpg> · <https://pbs.twimg.com/media/HZIgdeHXwAAcTIY.jpg> · <https://pbs.twimg.com/media/HZIgdeeWIAAYFPd.jpg>
 
 ## [@SnehaRevanur · 2026-12-10T01:04:35+00:00](<https://x.com/i/status/2130831008140513782>)
 
@@ -182822,6 +182940,19 @@
 > &#32;
 > 一条是面向中国大陆分发，要提供人工智能生成内容的服务声明；另一条是在中国大陆分发，要做安全评估。
 > 也就是说，你的 App
+
+## [@max_spero_ · 2026-12-10T02:59:54+00:00](<https://x.com/i/status/2130860025296068743>)
+
+<!-- radar-post {"author":{"handle":"max_spero_","id":"1618116703996502016","name":"Max Spero"},"kind":"repost","links":["https://t.co/j42u1dOzT8"],"media":[{"height":2048,"id":"2130860020011069440","type":"photo","url":"https://pbs.twimg.com/media/HZJV5f7XcAAl4o1.jpg","width":1234}],"post_id":"2130860025296068743","post_url":"https://x.com/i/status/2130860025296068743","posted_at":"2026-12-10T02:59:54+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I don’t know anyone who picks up their phone anymore. We failed to tend to the commons and we lost something that used to be great https://t.co/j42u1dOzT8
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/j42u1dOzT8>
+
+**Media** · <https://pbs.twimg.com/media/HZJV5f7XcAAl4o1.jpg>
 
 ## [@Marcus_J_W · 2026-12-10T03:08:12+00:00](<https://x.com/i/status/2130862116303507900>)
 
@@ -184831,6 +184962,51 @@
 
 **Media** · <https://pbs.twimg.com/media/HZOuXTEbUAE3uNr.jpg>
 
+## [@Kenntnis22 · 2026-12-11T04:10:00+00:00](<https://x.com/i/status/2131240054936809738>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":4096,"id":"2131187082802368512","type":"photo","url":"https://pbs.twimg.com/media/HZN_XDxWEAA0HF6.jpg","width":1494},{"height":4096,"id":"2131187082835951616","type":"photo","url":"https://pbs.twimg.com/media/HZN_XD5WgAApNZf.jpg","width":1494},{"height":4096,"id":"2131187083284779009","type":"photo","url":"https://pbs.twimg.com/media/HZN_XFkXEAEPYnq.jpg","width":1494},{"height":4096,"id":"2131187082215165952","type":"photo","url":"https://pbs.twimg.com/media/HZN_XBlWEAAg5ui.jpg","width":1494},{"height":4096,"id":"2131187155493912576","type":"photo","url":"https://pbs.twimg.com/media/HZN_bSkXAAAxn_E.jpg","width":1494}],"post_id":"2131240054936809738","post_url":"https://x.com/i/status/2131240054936809738","posted_at":"2026-12-11T04:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 最新：《岩石上的战争》年度推荐书单（第二批20本）
+>
+> 美国国家安全与外交政策媒体《岩石上的战争》年度推荐书单第二批20本，专业性与通俗性兼具，可读性很强，既有新书，也有经典。
+>
+> 适用人群：有志于成长为专业人士的读者、找专业材料的自媒体博主、社会活动家、缺原创内容的X友🫶
+>
+> 现整理成5张中文海报，亮点先看：
+>
+> ▶《邓小平时代》
+>
+> 傅高义（Ezra Vogel）透过邓小平的一生，追溯现代中国与中共的演变。大陆简体版删改了部分对领导人的负面描述，港中大版则未删节。推荐人直言：邓小平与习近平之间的反差与相似，耐人寻味。
+>
+> ▶《国家的视角》
+>
+> 苏联集体化、非洲强制村庄化、巴西利亚造城……政治人类学家 James C. Scott 追问：这些宏大的国家工程为何酿成悲剧？答案是中央计划把复杂社会过度简化，抹掉了让社会富有韧性的地方智慧。在迷信算法的AI时代，这是一记警钟。
+>
+> ▶《这种战争》
+>
+> 朝鲜战争老兵 Fehrenbach 从美军士兵视角写朝鲜战争，60多年来仍是经典。名句大意：你可以永远在一片土地上空飞行，但要守住它，就得像罗马军团那样，把年轻人送进泥泞。
+>
+> ▶《安全的极限》
+>
+> Sagan 翻查解密档案发现，古巴导弹危机期间，美国离意外核战争比官方承认的更近；还有核轰炸机迷航闯入苏联预警网。越追求万无一失的系统，越可能因复杂而出事。
+>
+> ▶《从贝鲁特到耶路撒冷》
+>
+> 《世界是平的》作者 Friedman 的代表作，1989年美国国家图书奖非虚构类得主。他对中东部族、宗教与民族冲突的观察，近四十年后依然切中当下。
+>
+> ▶《魔球》
+>
+> 布拉德·皮特主演的电影《点球成金》原著：穷球队如何靠数据以小博大。
+>
+> 此外还有：美国战争英雄七年越战战俘生涯、越战美军陆战队排长面临的道德拷问、乌克兰老兵诗人的战场随笔、150万犹太人遇害真相、动武之前必问的关键问题……
+>
+> 每本书都附中英文书名、作者和导读，赶紧收藏起来❗
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZN_XDxWEAA0HF6.jpg> · <https://pbs.twimg.com/media/HZN_XD5WgAApNZf.jpg> · <https://pbs.twimg.com/media/HZN_XFkXEAEPYnq.jpg> · <https://pbs.twimg.com/media/HZN_XBlWEAAg5ui.jpg> · <https://pbs.twimg.com/media/HZN_bSkXAAAxn_E.jpg>
+
 ## [@alperortac · 2026-12-11T06:01:39+00:00](<https://x.com/i/status/2131268153464271016>)
 
 <!-- radar-post {"author":{"handle":"alperortac","id":"337886525","name":"Alper Ortac"},"kind":"repost","post_id":"2131268153464271016","post_url":"https://x.com/i/status/2131268153464271016","posted_at":"2026-12-11T06:01:39+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -184847,6 +185023,51 @@
 > Will post about my experience with it soon.
 
 **Reposted by** @kunchenguid · repost time unknown
+
+## [@Kenntnis22 · 2026-12-11T06:10:00+00:00](<https://x.com/i/status/2131270254038831567>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":4096,"id":"2131194726984372224","type":"photo","url":"https://pbs.twimg.com/media/HZOGUAkW0AAE7Rr.jpg","width":1494},{"height":4096,"id":"2131194727005335552","type":"photo","url":"https://pbs.twimg.com/media/HZOGUApWsAAVgwj.jpg","width":1494},{"height":4096,"id":"2131194727009546240","type":"photo","url":"https://pbs.twimg.com/media/HZOGUAqW8AAZaqX.jpg","width":1494},{"height":4096,"id":"2131194727009488896","type":"photo","url":"https://pbs.twimg.com/media/HZOGUAqWEAA0sot.jpg","width":1494},{"height":4096,"id":"2131194726984347648","type":"photo","url":"https://pbs.twimg.com/media/HZOGUAkWcAAg47e.jpg","width":1494}],"post_id":"2131270254038831567","post_url":"https://x.com/i/status/2131270254038831567","posted_at":"2026-12-11T06:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 最新：《岩石上的战争》年度推荐书单（第三批20本）
+>
+> 美国国家安全与外交政策媒体《岩石上的战争》年度推荐书单第三批20本，专业性与通俗性兼具，可读性很强，既有新书，也有经典。
+>
+> 适用人群：有志于成长为专业人士的读者、找专业材料的自媒体博主、社会活动家、缺原创内容的X友🫶
+>
+> 现整理成5张中文海报，亮点先看：
+>
+> ▶《骷髅之塔》
+>
+> 从卢沟桥事变写到珊瑚海海战前夕，把中日战争放进二战全景。书名出自泰戈尔1938年写给日本诗人的信：你们构想的亚洲，将建在骷髅之塔上。
+>
+> ▶《灰烬帝国》
+>
+> 二战最后四个月，杜鲁门与裕仁如何一步步走向原子弹与投降。1945年8月，短短75小时，广岛、长崎约12万人丧生。书中收录了从未公开的原爆受害者证言。
+>
+> ▶《1929》
+>
+> 《大而不倒》（Too Big to Fail）作者、美国最著名财经记者之一 Andrew Ross Sorkin 依据券商通话记录、私人信件和董事会纪要，几乎逐小时重建华尔街大崩盘。掌权者的盲目自信、没人敢说破的事实、说对却太早的声音，百年后读来惊人地熟悉。
+>
+> ▶《王的归程》
+>
+> 阿富汗为何被称为“帝国坟场”？1839年英军入侵，1842年撤退途中，数千英印士兵死于风雪。作者称之为大英帝国史上最惨重的失败。
+>
+> ▶《智人之上》
+>
+> 《人类简史》作者新作：从石器时代到AI，信息网络如何塑造权力与秩序？当世界秩序不再由人类决定，会发生什么？
+>
+> ▶《狮城》
+>
+> 1965年，新加坡人均GDP与约旦相当，如今已超过日本。前《金融时报》驻新加坡记者，讲述这座城市国家的崛起之路。
+>
+> 此外还有：普利策奖越战经典、否定自由意志的神经科学家、犹太教授的纳粹时期秘密日记、以明信片反抗希特勒的柏林夫妇……
+>
+> 每本书都附中英文书名、作者和导读，赶紧收藏起来❗
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZOGUAkW0AAE7Rr.jpg> · <https://pbs.twimg.com/media/HZOGUApWsAAVgwj.jpg> · <https://pbs.twimg.com/media/HZOGUAqW8AAZaqX.jpg> · <https://pbs.twimg.com/media/HZOGUAqWEAA0sot.jpg> · <https://pbs.twimg.com/media/HZOGUAkWcAAg47e.jpg>
 
 ## [@andersonbcdefg · 2026-12-11T07:11:53+00:00](<https://x.com/i/status/2131285828160884857>)
 
@@ -184904,6 +185125,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZPVjoVagAAEYb7.jpg>
 
+## [@ProbeLIVE · 2026-12-11T07:22:34+00:00](<https://x.com/i/status/2131288517208924314>)
+
+<!-- radar-post {"author":{"handle":"ProbeLIVE","id":"1350372921819111426","name":"probe ★ 3.0"},"kind":"repost","links":["https://t.co/JduEIRBdqu"],"media":[{"height":2000,"id":"2131288512385409024","type":"photo","url":"https://pbs.twimg.com/media/HZPbnCaaYAAkLty.jpg","width":1600}],"post_id":"2131288517208924314","post_url":"https://x.com/i/status/2131288517208924314","posted_at":"2026-12-11T07:22:34+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> dwarf planets and other large tnos are the low-hanging fruit of archival searches. the real holy grail is sednoids: 20 years of searching and we’ve still only found four.
+>
+> a challenge to all ai astronomers here:&#32;
+>
+> find the fifth https://t.co/JduEIRBdqu
+
+**Reposted by** @willdepue · repost time unknown
+
+**Links** · <https://t.co/JduEIRBdqu>
+
+**Media** · <https://pbs.twimg.com/media/HZPbnCaaYAAkLty.jpg>
+
 ## [@0xValkyrie_ai · 2026-12-11T08:18:48+00:00](<https://x.com/i/status/2131302667741954324>)
 
 <!-- radar-post {"author":{"handle":"0xValkyrie_ai","id":"1949110751677046784","name":"有志出海"},"kind":"repost","post_id":"2131302667741954324","post_url":"https://x.com/i/status/2131302667741954324","posted_at":"2026-12-11T08:18:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131240535587463412","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -184952,6 +185190,31 @@
 **Links** · <https://t.co/tz7rIQFC8d>
 
 **Media** · <https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg>
+
+## [@Kenntnis22 · 2026-12-11T12:12:06+00:00](<https://x.com/i/status/2131361379227406537>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/at73njmTA8","https://x.com/Kenntnis22/status/2129803089381097699?s=20"],"media":[{"height":1200,"id":"2131361361661718528","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bHW8AAorOw.jpg","width":940},{"height":1200,"id":"2131361361720459264","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bVXQAARCWU.jpg","width":886},{"height":1199,"id":"2131361361472942080","type":"photo","url":"https://pbs.twimg.com/media/HZQd3aaWcAAa9kf.jpg","width":851},{"height":1200,"id":"2131361361540071424","type":"photo","url":"https://pbs.twimg.com/media/HZQd3aqWwAAndJs.jpg","width":849},{"height":1200,"id":"2131361361393287168","type":"photo","url":"https://pbs.twimg.com/media/HZQd3aHXAAA5kWl.jpg","width":886},{"height":1200,"id":"2131361361552646144","type":"photo","url":"https://pbs.twimg.com/media/HZQd3atWoAAPg_y.jpg","width":839},{"height":1200,"id":"2131361361707855872","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bSW8AAgMbC.jpg","width":882},{"height":1200,"id":"2131361361749856256","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bcX0AAG4s-.jpg","width":752},{"height":1200,"id":"2131361362060201984","type":"photo","url":"https://pbs.twimg.com/media/HZQd3cmXUAAmvjs.jpg","width":699},{"height":1200,"id":"2131361361837846528","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bxWcAA33Lw.jpg","width":885},{"height":1200,"id":"2131361361846243328","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bzWkAALX-R.jpg","width":854},{"height":1200,"id":"2131361361749786624","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bcWwAA9c5c.jpg","width":886},{"height":1200,"id":"2131361361577771008","type":"photo","url":"https://pbs.twimg.com/media/HZQd3azWAAALuX4.jpg","width":886},{"height":1199,"id":"2131361361737240576","type":"photo","url":"https://pbs.twimg.com/media/HZQd3bZXUAAmGbV.jpg","width":916}],"post_id":"2131361379227406537","post_url":"https://x.com/i/status/2131361379227406537","posted_at":"2026-12-11T12:12:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129803089381097699","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 推特是否正在形成新型庞氏骗局、传销式诈骗和“成功学”效应❓
+>
+> 近期推特英文区不断爆出一些长篇推文迎来泼天流量，哪怕简单转发评论也能一夜暴富式引流，毫无营养的引流也动辄数十万、上百万流量。
+>
+> 这种文章本身正在形成一种独特的“成功学”（粗制滥造你轻易就能成功的幻觉），而其互动模式具有“互动农场“和“算法可见性金字塔”等特点，可以说正在形成新型庞氏骗局，甚至连转发也有传销式诈骗特点。
+>
+> 这些长文实际上经不起认真推敲，比如我之前剖析过蛋蔻（Dan Koe）那篇《如何在一天内修好整个人生》，该文严谨性一塌糊涂，可以说漏洞百出，但转发者个个信誓旦旦，就好像这些人真的读完全文并且都在一天之内逆转人生一样。
+>
+> 这种现象已经构成诈骗了。
+>
+> 参考对蛋寇文章的剖析：https://t.co/at73njmTA8
+
+**Quote** · <https://x.com/i/status/2129803089381097699>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/at73njmTA8> · <https://x.com/Kenntnis22/status/2129803089381097699?s=20>
+
+**Media** · <https://pbs.twimg.com/media/HZQd3bHW8AAorOw.jpg> · <https://pbs.twimg.com/media/HZQd3bVXQAARCWU.jpg> · <https://pbs.twimg.com/media/HZQd3aaWcAAa9kf.jpg> · <https://pbs.twimg.com/media/HZQd3aqWwAAndJs.jpg> · <https://pbs.twimg.com/media/HZQd3aHXAAA5kWl.jpg> · <https://pbs.twimg.com/media/HZQd3atWoAAPg_y.jpg> · <https://pbs.twimg.com/media/HZQd3bSW8AAgMbC.jpg> · <https://pbs.twimg.com/media/HZQd3bcX0AAG4s-.jpg> · <https://pbs.twimg.com/media/HZQd3cmXUAAmvjs.jpg> · <https://pbs.twimg.com/media/HZQd3bxWcAA33Lw.jpg> · <https://pbs.twimg.com/media/HZQd3bzWkAALX-R.jpg> · <https://pbs.twimg.com/media/HZQd3bcWwAA9c5c.jpg> · <https://pbs.twimg.com/media/HZQd3azWAAALuX4.jpg> · <https://pbs.twimg.com/media/HZQd3bZXUAAmGbV.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
