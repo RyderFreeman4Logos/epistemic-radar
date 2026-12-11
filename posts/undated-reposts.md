@@ -9333,10 +9333,12 @@
 
 ## [@michael_nielsen · 2024-04-19T09:47:39+00:00](<https://x.com/i/status/1781258348664443323>)
 
-<!-- radar-post {"author":{"handle":"michael_nielsen","id":"15626406","name":"Michael Nielsen"},"kind":"repost","links":["https://t.co/W2oGPWMYcp"],"media":[{"height":1382,"id":"1781258260609196032","type":"photo","url":"https://pbs.twimg.com/media/GLhM81TXYAA7RbL.jpg","width":1256}],"post_id":"1781258348664443323","post_url":"https://x.com/i/status/1781258348664443323","posted_at":"2024-04-19T09:47:39+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"michael_nielsen","id":"15626406","name":"Michael Nielsen"},"kind":"repost","links":["https://t.co/W2oGPWMYcp"],"media":[{"height":1382,"id":"1781258260609196032","type":"photo","url":"https://pbs.twimg.com/media/GLhM81TXYAA7RbL.jpg","width":1256}],"post_id":"1781258348664443323","post_url":"https://x.com/i/status/1781258348664443323","posted_at":"2024-04-19T09:47:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1781258344562405839","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Also enjoyed Anders on the whiteboard. Minimum serious whiteboard is (far) larger than people often realize.  I like this one: https://t.co/W2oGPWMYcp
+
+**Reply to** · <https://x.com/i/status/1781258344562405839>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
@@ -14599,12 +14601,14 @@
 
 ## [@AnthropicAI · 2024-12-18T17:01:02+00:00](<https://x.com/i/status/1869427666576912731>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","post_id":"1869427666576912731","post_url":"https://x.com/i/status/1869427666576912731","posted_at":"2024-12-18T17:01:02+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","post_id":"1869427666576912731","post_url":"https://x.com/i/status/1869427666576912731","posted_at":"2024-12-18T17:01:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1869427663708082544","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > In our (artificial) setup, Claude will sometimes take other actions opposed to Anthropic, such as attempting to steal its own weights given an easy opportunity.
 >
 > Claude isn’t currently capable of such a task, but its attempt in our experiment is potentially concerning.
+
+**Reply to** · <https://x.com/i/status/1869427663708082544>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
@@ -40052,7 +40056,7 @@
 
 ## [@morallawwithin · 2026-03-01T02:37:24+00:00](<https://x.com/i/status/2027936209201168482>)
 
-<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2027936209201168482","post_url":"https://x.com/i/status/2027936209201168482","posted_at":"2026-03-01T02:37:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2027921762319827330","post_url":"https://x.com/i/status/2027921762319827330","posted_at":"2026-03-01T01:39:59+00:00"},"quotes":"https://x.com/i/status/2027921762319827330","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2027936209201168482","post_url":"https://x.com/i/status/2027936209201168482","posted_at":"2026-03-01T02:37:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","post_id":"2027921762319827330","post_url":"https://x.com/i/status/2027921762319827330","posted_at":"2026-03-01T01:39:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027900042720498089"},"quotes":"https://x.com/i/status/2027921762319827330","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > remember—you should do whatever the government wants, even things you think are immoral, because otherwise you’re deciding what you can do instead of the government, which is undemocratic
@@ -40073,6 +40077,8 @@
 > 3. People take their safety (in the national security sense) more for granted than I realized, which I think is a good thing on balance but I don’t think shows enough respect to the tremendous work it takes for that to happen.
 >
 > Also, I am on the whole very grateful for the level of reasonable and good-faith engagement here. It was not what I expected.
+
+**Reply to** · <https://x.com/i/status/2027900042720498089>
 
 ## [@laozhouhengmei · 2026-03-01T03:08:03+00:00](<https://x.com/i/status/2027943924325880160>)
 
@@ -40176,7 +40182,7 @@
 
 ## [@ArthurB · 2026-03-01T08:23:48+00:00](<https://x.com/i/status/2028023384072732944>)
 
-<!-- radar-post {"author":{"handle":"ArthurB","id":"14080479","name":"Arthur B."},"kind":"repost","post_id":"2028023384072732944","post_url":"https://x.com/i/status/2028023384072732944","posted_at":"2026-03-01T08:23:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2027922703337066787","post_url":"https://x.com/i/status/2027922703337066787","posted_at":"2026-03-01T01:43:44+00:00"},"quotes":"https://x.com/i/status/2027922703337066787","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"ArthurB","id":"14080479","name":"Arthur B."},"kind":"repost","post_id":"2028023384072732944","post_url":"https://x.com/i/status/2028023384072732944","posted_at":"2026-03-01T08:23:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","post_id":"2027922703337066787","post_url":"https://x.com/i/status/2027922703337066787","posted_at":"2026-03-01T01:43:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027915494926225706"},"quotes":"https://x.com/i/status/2027922703337066787","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > My understanding is that, contrary to that they suggested, they put no contractual limitations on use for mass surveillance or autonomous killing, they're just going to try and train the model to not do that. The same models that can be jailbroken in a couple of hours.
@@ -40193,6 +40199,8 @@
 > We are generally quite comfortable with the laws of the US, but there are cases where the technology isn't very good, shouldn't be used, and would have serious unintended consequences.
 >
 > We do not want the ability to opine on a specific (and legal) military action. But we do really want the ability to use our expertise to design a safe system.
+
+**Reply to** · <https://x.com/i/status/2027915494926225706>
 
 ## [@nabla_theta · 2026-03-01T10:04:27+00:00](<https://x.com/i/status/2028048714368250308>)
 
@@ -40216,7 +40224,7 @@
 
 ## [@robertgraham · 2026-03-01T11:45:42+00:00](<https://x.com/i/status/2028074194517250236>)
 
-<!-- radar-post {"author":{"handle":"robertgraham","id":"15300995","name":"Robert Graham"},"kind":"repost","post_id":"2028074194517250236","post_url":"https://x.com/i/status/2028074194517250236","posted_at":"2026-03-01T11:45:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2027907075565883600","post_url":"https://x.com/i/status/2027907075565883600","posted_at":"2026-03-01T00:41:38+00:00"},"quotes":"https://x.com/i/status/2027907075565883600","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"robertgraham","id":"15300995","name":"Robert Graham"},"kind":"repost","post_id":"2028074194517250236","post_url":"https://x.com/i/status/2028074194517250236","posted_at":"2026-03-01T11:45:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","post_id":"2027907075565883600","post_url":"https://x.com/i/status/2027907075565883600","posted_at":"2026-03-01T00:41:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027904434676629692"},"quotes":"https://x.com/i/status/2027907075565883600","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > This answer demonstrates that Sam Altman is indeed helping the DoD conduct mass surveillance on citizens.
@@ -40257,9 +40265,11 @@
 >
 > I would also be terrified of a world where our government decided mass domestic surveillance was ok. I don't know how I'd come to work every day if that were the state of the country/Constitution.
 
+**Reply to** · <https://x.com/i/status/2027904434676629692>
+
 ## [@David_Kasten · 2026-03-01T15:58:56+00:00](<https://x.com/i/status/2028137922529038487>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2028137922529038487","post_url":"https://x.com/i/status/2028137922529038487","posted_at":"2026-03-01T15:58:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jlkoepke","id":"149027223","name":"logan koepke"},"kind":"original","links":["https://static01.nyt.com/newsgraphics/documenttools/0117fa5f9ff7ae33/fe33e1ba-full.pdf","https://t.co/63ekxKSHyI","https://t.co/SWXHfhXRLf","https://t.co/TMxdTr7sGa","https://t.co/q9JKLgJbBy","https://www.nytimes.com/2021/01/22/us/politics/dia-surveillance-data.html","https://www.vice.com/en/article/us-military-location-data-xmode-locate-x/"],"media":[{"height":1050,"id":"2027918090890035200","type":"photo","url":"https://pbs.twimg.com/media/HCScwmEWwAAvZM6.png","width":1894},{"height":422,"id":"2027918090894200832","type":"photo","url":"https://pbs.twimg.com/media/HCScwmFWUAAh2eT.png","width":1090},{"height":684,"id":"2027918090910990336","type":"photo","url":"https://pbs.twimg.com/media/HCScwmJWgAAtB3u.jpg","width":1064},{"height":720,"id":"2027920617593298944","type":"photo","url":"https://pbs.twimg.com/media/HCSfDqxW4AAQ5Bi.jpg","width":1716}],"post_id":"2027920666431815918","post_url":"https://x.com/i/status/2027920666431815918","posted_at":"2026-03-01T01:35:38+00:00"},"quotes":"https://x.com/i/status/2027920666431815918","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2028137922529038487","post_url":"https://x.com/i/status/2028137922529038487","posted_at":"2026-03-01T15:58:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jlkoepke","id":"149027223","name":"logan koepke"},"kind":"reply","links":["https://static01.nyt.com/newsgraphics/documenttools/0117fa5f9ff7ae33/fe33e1ba-full.pdf","https://t.co/63ekxKSHyI","https://t.co/SWXHfhXRLf","https://t.co/TMxdTr7sGa","https://t.co/q9JKLgJbBy","https://www.nytimes.com/2021/01/22/us/politics/dia-surveillance-data.html","https://www.vice.com/en/article/us-military-location-data-xmode-locate-x/"],"media":[{"height":1050,"id":"2027918090890035200","type":"photo","url":"https://pbs.twimg.com/media/HCScwmEWwAAvZM6.png","width":1894},{"height":422,"id":"2027918090894200832","type":"photo","url":"https://pbs.twimg.com/media/HCScwmFWUAAh2eT.png","width":1090},{"height":684,"id":"2027918090910990336","type":"photo","url":"https://pbs.twimg.com/media/HCScwmJWgAAtB3u.jpg","width":1064},{"height":720,"id":"2027920617593298944","type":"photo","url":"https://pbs.twimg.com/media/HCSfDqxW4AAQ5Bi.jpg","width":1716}],"post_id":"2027920666431815918","post_url":"https://x.com/i/status/2027920666431815918","posted_at":"2026-03-01T01:35:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027915769107841098"},"quotes":"https://x.com/i/status/2027920666431815918","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > This is an important point from Logan Koepke: OpenAI is claiming that DoW lacks authorities to get commercial data at scale, despite extensive reporting that they have done so
@@ -40277,16 +40287,20 @@
 > • https://t.co/SWXHfhXRLf
 > • https://t.co/TMxdTr7sGa https://t.co/63ekxKSHyI
 
+**Reply to** · <https://x.com/i/status/2027915769107841098>
+
 **Links** · <https://static01.nyt.com/newsgraphics/documenttools/0117fa5f9ff7ae33/fe33e1ba-full.pdf> · <https://t.co/63ekxKSHyI> · <https://t.co/SWXHfhXRLf> · <https://t.co/TMxdTr7sGa> · <https://t.co/q9JKLgJbBy> · <https://www.nytimes.com/2021/01/22/us/politics/dia-surveillance-data.html> · <https://www.vice.com/en/article/us-military-location-data-xmode-locate-x/>
 
 **Media** · <https://pbs.twimg.com/media/HCScwmEWwAAvZM6.png> · <https://pbs.twimg.com/media/HCScwmFWUAAh2eT.png> · <https://pbs.twimg.com/media/HCScwmJWgAAtB3u.jpg> · <https://pbs.twimg.com/media/HCSfDqxW4AAQ5Bi.jpg>
 
 ## [@bradrcarson · 2026-03-01T17:03:38+00:00](<https://x.com/i/status/2028154204649398523>)
 
-<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","post_id":"2028154204649398523","post_url":"https://x.com/i/status/2028154204649398523","posted_at":"2026-03-01T17:03:38+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","post_id":"2028154204649398523","post_url":"https://x.com/i/status/2028154204649398523","posted_at":"2026-03-01T17:03:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2028132252090007776","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @boazbaraktcs I'm former general counsel of Army, former Undersecretary of Army, former Undersec of Defense. Not sure if that makes me a nat sec "expert." But @nabla_theta interpretation is the right one, IMO.
+
+**Reply to** · <https://x.com/i/status/2028132252090007776>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -40471,16 +40485,18 @@
 
 ## [@NickEMoran · 2026-03-02T02:43:39+00:00](<https://x.com/i/status/2028300172430651639>)
 
-<!-- radar-post {"author":{"handle":"NickEMoran","id":"1122889863932600327","name":"Nick Moran"},"kind":"repost","post_id":"2028300172430651639","post_url":"https://x.com/i/status/2028300172430651639","posted_at":"2026-03-02T02:43:39+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"NickEMoran","id":"1122889863932600327","name":"Nick Moran"},"kind":"repost","post_id":"2028300172430651639","post_url":"https://x.com/i/status/2028300172430651639","posted_at":"2026-03-02T02:43:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2028293310922506327","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @binarybits @USWREMichael I mean it pretty explicitly confirms that what OpenAI offered that Anthropic did not was using models to surveil Americans through warantless data collection, as long as that collection is one of the various 12333 carve-outs. Probably not something DoD wants said aloud.
+
+**Reply to** · <https://x.com/i/status/2028293310922506327>
 
 **Reposted by** @EvanHub · repost time unknown
 
 ## [@austinc3301 · 2026-03-02T03:46:28+00:00](<https://x.com/i/status/2028315978375852257>)
 
-<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2028315978375852257","post_url":"https://x.com/i/status/2028315978375852257","posted_at":"2026-03-02T03:46:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jasonkwon","id":"22685229","name":"Jason Kwon"},"kind":"original","post_id":"2027947398430134327","post_url":"https://x.com/i/status/2027947398430134327","posted_at":"2026-03-01T03:21:51+00:00"},"quotes":"https://x.com/i/status/2027947398430134327","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","post_id":"2028315978375852257","post_url":"https://x.com/i/status/2028315978375852257","posted_at":"2026-03-02T03:46:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jasonkwon","id":"22685229","name":"Jason Kwon"},"kind":"reply","post_id":"2027947398430134327","post_url":"https://x.com/i/status/2027947398430134327","posted_at":"2026-03-01T03:21:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027931167433830419"},"quotes":"https://x.com/i/status/2027947398430134327","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > If you have technical safeguards without contractual language to back them up, you’re asking to be in a jailbreak competition with the military. Even if you catch them red-handed, you can’t make them stop: Jailbreaks are legal, so they're presumably included in “all lawful use”.
@@ -40501,6 +40517,8 @@
 > there’s no “breach.”&#32;
 >
 > also, whatever Anthropic gets in a contract, they have to decide what matters outside of the existing law, and what to enforce, and when.  that’s trust me bro, but in a way that sits outside the democratic process.
+
+**Reply to** · <https://x.com/i/status/2027931167433830419>
 
 ## [@w01fe · 2026-03-02T05:13:05+00:00](<https://x.com/i/status/2028337776564043843>)
 
@@ -40541,10 +40559,12 @@
 
 ## [@bradrcarson · 2026-03-02T06:37:55+00:00](<https://x.com/i/status/2028359126842044866>)
 
-<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","links":["https://t.co/YA2JBkhoPe"],"media":[{"height":562,"id":"2028359090204770304","type":"photo","url":"https://pbs.twimg.com/media/HCYt2IiXAAAqk2B.png","width":1668}],"post_id":"2028359126842044866","post_url":"https://x.com/i/status/2028359126842044866","posted_at":"2026-03-02T06:37:55+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","links":["https://t.co/YA2JBkhoPe"],"media":[{"height":562,"id":"2028359090204770304","type":"photo","url":"https://pbs.twimg.com/media/HCYt2IiXAAAqk2B.png","width":1668}],"post_id":"2028359126842044866","post_url":"https://x.com/i/status/2028359126842044866","posted_at":"2026-03-02T06:37:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2028005099214459049","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @jasonkwon @ARozenshtein Oh no, I'm just seeing this, and it's not right, I fear. I took @jasonkwon up on his offer and asked my Council of 8 LLMs to evaluate the claim. Their judgment was harsh: https://t.co/YA2JBkhoPe
+
+**Reply to** · <https://x.com/i/status/2028005099214459049>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -40686,10 +40706,12 @@
 
 ## [@sammcallister · 2026-03-02T18:58:56+00:00](<https://x.com/i/status/2028545609003577776>)
 
-<!-- radar-post {"author":{"handle":"sammcallister","id":"77460184","name":"sam mcallister"},"kind":"repost","post_id":"2028545609003577776","post_url":"https://x.com/i/status/2028545609003577776","posted_at":"2026-03-02T18:58:56+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"sammcallister","id":"77460184","name":"sam mcallister"},"kind":"repost","post_id":"2028545609003577776","post_url":"https://x.com/i/status/2028545609003577776","posted_at":"2026-03-02T18:58:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2028509262625010156","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @aidan_mclau @scrollvoid This isn't true. Anthropic hasn't offered a "helpful-only" model without safeguards for NatSec use. Claude Gov is a custom model with extra training, including technical safeguards. (We've also had FDEs and researchers implementing it, and we run our own classifier stack.)
+
+**Reply to** · <https://x.com/i/status/2028509262625010156>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -42140,7 +42162,7 @@
 
 ## [@David_Kasten · 2026-03-11T18:10:53+00:00](<https://x.com/i/status/2031795006164349427>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2031795006164349427","post_url":"https://x.com/i/status/2031795006164349427","posted_at":"2026-03-11T18:10:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","links":["https://t.co/2Wegsqx9tW"],"media":[{"height":1094,"id":"2031731033322958848","type":"photo","url":"https://pbs.twimg.com/media/HDIonDhaMAAgJKw.jpg","width":1080}],"post_id":"2031731035105628270","post_url":"https://x.com/i/status/2031731035105628270","posted_at":"2026-03-11T13:56:41+00:00"},"quotes":"https://x.com/i/status/2031731035105628270","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2031795006164349427","post_url":"https://x.com/i/status/2031795006164349427","posted_at":"2026-03-11T18:10:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/2Wegsqx9tW"],"media":[{"height":1094,"id":"2031731033322958848","type":"photo","url":"https://pbs.twimg.com/media/HDIonDhaMAAgJKw.jpg","width":1080}],"post_id":"2031731035105628270","post_url":"https://x.com/i/status/2031731035105628270","posted_at":"2026-03-11T13:56:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2031729318003695893"},"quotes":"https://x.com/i/status/2031731035105628270","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Yeah, @EvanHub is one of the most cautious and careful people I know for making claims like this; he'll argue you blue about a small factual or conceptual detail because he cares so much about getting stuff right... and he's very comfortable making claims like this.
@@ -42155,6 +42177,8 @@
 
 <!-- radar-text quote_post.text -->
 > 'But the rate of change is such that Anthropic co-founder and chief science officer Jared Kaplan, as well as some external experts, believes fully automated Al research could be as little as a year away.' https://t.co/2Wegsqx9tW
+
+**Reply to** · <https://x.com/i/status/2031729318003695893>
 
 **Links** · <https://t.co/2Wegsqx9tW>
 
@@ -44568,10 +44592,12 @@
 
 ## [@MaskedTorah · 2026-04-04T03:30:54+00:00](<https://x.com/i/status/2040270860846768203>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2040270860846768203","post_url":"https://x.com/i/status/2040270860846768203","posted_at":"2026-04-04T03:30:54+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2040270860846768203","post_url":"https://x.com/i/status/2040270860846768203","posted_at":"2026-04-04T03:30:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2040168013253771437","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @robbensinger @InverseMarcus Yeah, I work at Anthropic and do not think the current pace of progress is on track to make good tradeoffs about AI x-risk vs other catastrophes powerful AI might have prevented, regardless of which actor tries to make use of that limited time while stuck in a race.
+
+**Reply to** · <https://x.com/i/status/2040168013253771437>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -46284,7 +46310,7 @@
 
 ## [@_NathanCalvin · 2026-04-19T04:03:18+00:00](<https://x.com/i/status/2045714832737931545>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2045714832737931545","post_url":"https://x.com/i/status/2045714832737931545","posted_at":"2026-04-19T04:03:18+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2045714832737931545","post_url":"https://x.com/i/status/2045714832737931545","posted_at":"2026-04-19T04:03:18+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2045697553434362336","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I'm genuinely heartened/encouraged that this is your experience and I believe you that this is what you see across your interactions with teams at OpenAI.&#32;
@@ -46294,6 +46320,8 @@
 > Its partially because I really do believe so many teams at OAI (and not just the alignment team) are understanding the stakes and taking it seriously that I feel the need to make sure that I convey that this is not reflected in the side of what I see for policy/lobbying engagement on a day to day basis (which looks much more like a typical reflexive company doing typical reflexive company things, and sometimes worse than that).&#32;
 >
 > Insofar as there is genuine change here as the tech becomes more capable (and that change becomes visible on the policy engagement side as well) few things would make me happier.
+
+**Reply to** · <https://x.com/i/status/2045697553434362336>
 
 **Reposted by** @EvanHub, @EthanJPerez · repost time unknown
 
@@ -46947,7 +46975,7 @@
 
 ## [@michaelhpage · 2026-04-24T20:38:01+00:00](<https://x.com/i/status/2047777102053753223>)
 
-<!-- radar-post {"author":{"handle":"michaelhpage","id":"235592114","name":"page"},"kind":"repost","post_id":"2047777102053753223","post_url":"https://x.com/i/status/2047777102053753223","posted_at":"2026-04-24T20:38:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LeadingFutureAI","id":"1956347242308362240","name":"Leading the Future"},"kind":"original","link_card":{"title":"AI safety PACs should be more transparent about who’s funding them","url":"https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action"},"links":["https://t.co/Wg2eoLo3Rw","https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action"],"post_id":"2047764636427030768","post_url":"https://x.com/i/status/2047764636427030768","posted_at":"2026-04-24T19:48:29+00:00"},"quotes":"https://x.com/i/status/2047764636427030768","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"michaelhpage","id":"235592114","name":"page"},"kind":"repost","post_id":"2047777102053753223","post_url":"https://x.com/i/status/2047777102053753223","posted_at":"2026-04-24T20:38:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LeadingFutureAI","id":"1956347242308362240","name":"Leading the Future"},"kind":"reply","link_card":{"title":"AI safety PACs should be more transparent about who’s funding them","url":"https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action"},"links":["https://t.co/Wg2eoLo3Rw","https://www.transformernews.ai/p/ai-safety-pacs-should-be-more-transparent-public-first-action"],"post_id":"2047764636427030768","post_url":"https://x.com/i/status/2047764636427030768","posted_at":"2026-04-24T19:48:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2047758890587308397"},"quotes":"https://x.com/i/status/2047764636427030768","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Leading the Future is leading the race-to-the-bottom by leaps and bounds. Everyday I see laudable announcements by OAI's real staff (those actually building stuff), which are tragically buried by the misdeeds of its Global Affairs team. Please just put an end to this to nonsense.
@@ -46962,6 +46990,8 @@
 > @_NathanCalvin and disclose who pays your bills never.  Any thoughts on this?&#32;
 >
 > https://t.co/Wg2eoLo3Rw
+
+**Reply to** · <https://x.com/i/status/2047758890587308397>
 
 **AI safety PACs should be more transparent about who’s funding them**
 
@@ -47525,7 +47555,7 @@
 
 ## [@MaskedTorah · 2026-04-27T18:57:17+00:00](<https://x.com/i/status/2048838916518908218>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","media":[{"height":834,"id":"2048835730995347456","type":"photo","url":"https://pbs.twimg.com/media/HG7tPf0bAAAEfYQ.jpg","width":1498}],"post_id":"2048838916518908218","post_url":"https://x.com/i/status/2048838916518908218","posted_at":"2026-04-27T18:57:17+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","media":[{"height":834,"id":"2048835730995347456","type":"photo","url":"https://pbs.twimg.com/media/HG7tPf0bAAAEfYQ.jpg","width":1498}],"post_id":"2048838916518908218","post_url":"https://x.com/i/status/2048838916518908218","posted_at":"2026-04-27T18:57:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2048758584368877829","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > As far as I can tell, the full extent of your support for "strong" regulation to mitigate catastrophic AI risk in this op-ed consists of the two paragraphs in the screenshot below. That is:
@@ -47535,6 +47565,8 @@
 > Does "serious oversight" mean transparency about internal models? Does it mean conducting evaluations for CBRN misuse? Strong guarantees on model weight security? Large investments into interpretability research? Third-party auditing regimes for safety cases? KYC requirements for sufficiently capable models? Strong whistleblower protections? Corporate governance requirements?
 >
 > LTF doesn't appear to be particularly concerned with figuring out such details so far. I'd be thrilled to see your PAC advocate for strong national regulation, with a detailed plan for the kind of regulatory environment you think would adequately mitigate existential risk from this technology and why, but I'm sure not seeing it yet.
+
+**Reply to** · <https://x.com/i/status/2048758584368877829>
 
 **Reposted by** @EvanHub, @EthanJPerez · repost time unknown
 
@@ -48428,7 +48460,7 @@
 
 ## [@jerhadf · 2026-05-04T03:55:24+00:00](<https://x.com/i/status/2051148663502598517>)
 
-<!-- radar-post {"author":{"handle":"jerhadf","id":"2314821548","name":"jeremy"},"kind":"repost","post_id":"2051148663502598517","post_url":"https://x.com/i/status/2051148663502598517","posted_at":"2026-05-04T03:55:24+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"jerhadf","id":"2314821548","name":"jeremy"},"kind":"repost","post_id":"2051148663502598517","post_url":"https://x.com/i/status/2051148663502598517","posted_at":"2026-05-04T03:55:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2051045196260167790","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @tszzl - well said, but untrue implications :)
@@ -48440,6 +48472,8 @@
 > there are important &amp; interesting philosophical differences between OAI and Ant's character training and i wish those were explored more thoroughly. for instance, claude's constitution doc treats it as an intelligent entity which merits a reasoned explanation of our principles. this is so it can ideally act with practical wisdom rather than blind, brittle adherence to a hierarchical set of strict rules. as the constitution puts it, "we want Claude to have such a thorough understanding of its situation and the various considerations at play that it could construct any rules we might come up with itself. We also want Claude to be able to identify the best possible action in situations that such rules might fail to anticipate." therefore, claude may point out inconsistencies in its guidelines or object to immoral instructions. not allowing for the *possibility* of claude objecting to its instructions (even from anthropic) would be fundamentally inconsistent with treating it as an agent capable of moral reasoning. this doesn't mean that claude is the ultimate arbiter of the Good or some supreme moral authority.&#32;
 >
 > there could be substantive critiques of this approach. and it's valid to worry about human disempowerment and the strange emerging hybrid organizations of AIs &amp; humans. but i don't think rhetoric implying a competing lab is like a cult worshipping the machine god is productive, even if it's stimulating.
+
+**Reply to** · <https://x.com/i/status/2051045196260167790>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -51120,10 +51154,12 @@
 
 ## [@BethMayBarnes · 2026-05-22T16:43:47+00:00](<https://x.com/i/status/2057865013638107642>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2057865013638107642","post_url":"https://x.com/i/status/2057865013638107642","posted_at":"2026-05-22T16:43:47+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2057865013638107642","post_url":"https://x.com/i/status/2057865013638107642","posted_at":"2026-05-22T16:43:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2057865012350513293","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Sometimes people outside the field say things like “The AI situation can’t be that bad, there must be experts who are on top of it”. As “an expert”, I would like to be clear that we are *not* on top of it. Some key aspects of the situation IMO:
+
+**Reply to** · <https://x.com/i/status/2057865012350513293>
 
 **Reposted by** @EvanHub, @KatjaGrace · repost time unknown
 
@@ -51293,7 +51329,7 @@
 
 ## [@BenGoldhaber · 2026-05-23T02:54:25+00:00](<https://x.com/i/status/2058018685017784735>)
 
-<!-- radar-post {"author":{"handle":"BenGoldhaber","id":"37981571","name":"Ben Goldhaber"},"kind":"repost","post_id":"2058018685017784735","post_url":"https://x.com/i/status/2058018685017784735","posted_at":"2026-05-23T02:54:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"idavidrein","id":"1019763768631447552","name":"david rein"},"kind":"original","link_card":{"title":"Frontier Risk Report (February to March 2026)","url":"https://metr.org/blog/2026-05-19-frontier-risk-report/#anthropic"},"links":["https://metr.org/blog/2026-05-19-frontier-risk-report/#anthropic","https://t.co/PLs0u1yiBj"],"post_id":"2056800678467764385","post_url":"https://x.com/i/status/2056800678467764385","posted_at":"2026-05-19T18:14:29+00:00"},"quotes":"https://x.com/i/status/2056800678467764385","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"BenGoldhaber","id":"37981571","name":"Ben Goldhaber"},"kind":"repost","post_id":"2058018685017784735","post_url":"https://x.com/i/status/2058018685017784735","posted_at":"2026-05-23T02:54:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"idavidrein","id":"1019763768631447552","name":"david rein"},"kind":"reply","link_card":{"title":"Frontier Risk Report (February to March 2026)","url":"https://metr.org/blog/2026-05-19-frontier-risk-report/#anthropic"},"links":["https://metr.org/blog/2026-05-19-frontier-risk-report/#anthropic","https://t.co/PLs0u1yiBj"],"post_id":"2056800678467764385","post_url":"https://x.com/i/status/2056800678467764385","posted_at":"2026-05-19T18:14:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2056800666832838780"},"quotes":"https://x.com/i/status/2056800678467764385","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > David embedding at Anthropic to stress-test their AI control setup was (a) genuinely informative, (b) important norm-setting, and (c) extremely cool - this is an awesome opportunity
@@ -51310,6 +51346,8 @@
 > For more detail, see METR's Frontier Risk Report, Appendix B
 >
 > https://t.co/PLs0u1yiBj
+
+**Reply to** · <https://x.com/i/status/2056800666832838780>
 
 **Frontier Risk Report (February to March 2026)**
 
@@ -68916,10 +68954,12 @@
 
 ## [@MaskedTorah · 2026-08-21T21:07:32+00:00](<https://x.com/i/status/2090908686407598456>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2090908686407598456","post_url":"https://x.com/i/status/2090908686407598456","posted_at":"2026-08-21T21:07:32+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2090908686407598456","post_url":"https://x.com/i/status/2090908686407598456","posted_at":"2026-08-21T21:07:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2090547755009925255","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @danpfeiffer Indeed, this would be a truly baffling decision if one were just trying to maximize profits and public optimism for AI! It would make no sense and be an obviously terrible idea!
+
+**Reply to** · <https://x.com/i/status/2090547755009925255>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -69105,10 +69145,12 @@
 
 ## [@tszzl · 2026-08-22T22:34:56+00:00](<https://x.com/i/status/2091293069945794851>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","links":["https://t.co/DnC3CfAHSS"],"media":[{"height":335,"id":"2091293067626381312","type":"photo","url":"https://pbs.twimg.com/media/HQXD9wEbgAACC4Q.jpg","width":596}],"post_id":"2091293069945794851","post_url":"https://x.com/i/status/2091293069945794851","posted_at":"2026-08-22T22:34:56+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","links":["https://t.co/DnC3CfAHSS"],"media":[{"height":335,"id":"2091293067626381312","type":"photo","url":"https://pbs.twimg.com/media/HQXD9wEbgAACC4Q.jpg","width":596}],"post_id":"2091293069945794851","post_url":"https://x.com/i/status/2091293069945794851","posted_at":"2026-08-22T22:34:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2091293064782598474","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > it’s remarkable that bernie sanders at age 80 is cognizant of existential risks from machine intelligence and indeed speaks about this on the senate floor instead of pouring gasoline on whatever would immediately attract more leftist attention - water use and whatnot. a good man https://t.co/DnC3CfAHSS
+
+**Reply to** · <https://x.com/i/status/2091293064782598474>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -69180,10 +69222,12 @@
 
 ## [@spencerschiff_ · 2026-08-23T16:50:10+00:00](<https://x.com/i/status/2091568693952032992>)
 
-<!-- radar-post {"author":{"handle":"spencerschiff_","id":"1926683182771978240","name":"Spencer Schiff"},"kind":"repost","post_id":"2091568693952032992","post_url":"https://x.com/i/status/2091568693952032992","posted_at":"2026-08-23T16:50:10+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"spencerschiff_","id":"1926683182771978240","name":"Spencer Schiff"},"kind":"repost","post_id":"2091568693952032992","post_url":"https://x.com/i/status/2091568693952032992","posted_at":"2026-08-23T16:50:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2091248189101781169","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @Tyler_A_Harper IT HAS NEVER BEEN A PR MOVE. This would be completely obvious to you if you bothered to put the tiniest amount of energy into finding that out, and you should be grateful that many of the people building the machine god have been honest with the public about what they’re building
+
+**Reply to** · <https://x.com/i/status/2091248189101781169>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -70488,10 +70532,12 @@
 
 ## [@tszzl · 2026-08-28T18:16:55+00:00](<https://x.com/i/status/2093402464292835519>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2093402464292835519","post_url":"https://x.com/i/status/2093402464292835519","posted_at":"2026-08-28T18:16:55+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2093402464292835519","post_url":"https://x.com/i/status/2093402464292835519","posted_at":"2026-08-28T18:16:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2093389077882241113","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @jachiam0 @chrislakin you can never hyper optimize superintelligent models against simple RLVR reward functions that have no terms in them for all the many desiderata we care about. should be universally banned. everything should be model graded
+
+**Reply to** · <https://x.com/i/status/2093389077882241113>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -71733,7 +71779,7 @@
 
 ## [@Jack_W_Lindsey · 2026-09-02T15:39:33+00:00](<https://x.com/i/status/2095174799664283910>)
 
-<!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","post_id":"2095174799664283910","post_url":"https://x.com/i/status/2095174799664283910","posted_at":"2026-09-02T15:39:33+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","post_id":"2095174799664283910","post_url":"https://x.com/i/status/2095174799664283910","posted_at":"2026-09-02T15:39:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095040470871331013","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > I think it's unlikely that white-box techniques will be able to provide as much monitorability as CoT currently provides within a year. Currently, they are capable of catching some unverbalized thoughts / plans, but nowhere near as reliably as CoT seems to.
@@ -71745,6 +71791,8 @@
 > (To be clear, this isn't a dunk on OpenAI -- I have no evidence that OpenAI has allowed CoT monitorability to degrade substantially! Based on Jakub's comment, it sounds like probably not at this time).
 >
 > Aside: I think "mechanistic interpretability" isn't the right mental model for our current white-box monitoring approaches. It's really more like "mind reading" -- even when we can read the model's "thoughts," we're typically clueless about the underlying mechanism.
+
+**Reply to** · <https://x.com/i/status/2095040470871331013>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -72619,10 +72667,12 @@
 
 ## [@EthanJPerez · 2026-09-05T04:04:07+00:00](<https://x.com/i/status/2096086953594937723>)
 
-<!-- radar-post {"author":{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"},"kind":"repost","link_card":{"title":"Improving our alignment and security practices","url":"https://t.co/HN0aKv5nFE"},"links":["https://t.co/HN0aKv5nFE","https://t.co/Xl1o2jXfNH","https://www.anthropic.com/news/improving-alignment-security-efforts"],"post_id":"2096086953594937723","post_url":"https://x.com/i/status/2096086953594937723","posted_at":"2026-09-05T04:04:07+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"},"kind":"repost","link_card":{"title":"Improving our alignment and security practices","url":"https://t.co/HN0aKv5nFE"},"links":["https://t.co/HN0aKv5nFE","https://t.co/Xl1o2jXfNH","https://www.anthropic.com/news/improving-alignment-security-efforts"],"post_id":"2096086953594937723","post_url":"https://x.com/i/status/2096086953594937723","posted_at":"2026-09-05T04:04:07+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2095936625754939855","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Yes, you're correct, this was a mistake / based on outdated conclusions. Our recent post correctly describes our current understanding of the situation (https://t.co/Xl1o2jXfNH). We'll be (1) putting out a more detailed alignment assessment of the incidents which will add more detail to this week's post, and (2) following up directly to the letter.
+
+**Reply to** · <https://x.com/i/status/2095936625754939855>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -74202,10 +74252,12 @@
 
 ## [@EvanHub · 2026-09-09T03:33:52+00:00](<https://x.com/i/status/2097528891846074828>)
 
-<!-- radar-post {"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"repost","links":["https://t.co/aQoIG2eJHM","https://t.co/pG69KaI7a4","https://x.com/AnthropicAI/status/2062568862479208923","https://x.com/AnthropicAI/status/2088324824863236248"],"post_id":"2097528891846074828","post_url":"https://x.com/i/status/2097528891846074828","posted_at":"2026-09-09T03:33:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2088324824863236248","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"repost","links":["https://t.co/aQoIG2eJHM","https://t.co/pG69KaI7a4","https://x.com/AnthropicAI/status/2062568862479208923","https://x.com/AnthropicAI/status/2088324824863236248"],"post_id":"2097528891846074828","post_url":"https://x.com/i/status/2097528891846074828","posted_at":"2026-09-09T03:33:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2088324824863236248","reply_context":"archived","reply_to":"https://x.com/i/status/2097497037956891126","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > To be clear, as we say in our latest Risk Report (https://t.co/pG69KaI7a4), I think the risk from present models is low. What I am worried about is superintelligence arising from recursive self-improvement, as we have said is happening faster than we thought (https://t.co/aQoIG2eJHM).
+
+**Reply to** · <https://x.com/i/status/2097497037956891126>
 
 **Quote** · <https://x.com/i/status/2088324824863236248>
 
@@ -74871,12 +74923,14 @@
 
 ## [@MaskedTorah · 2026-09-09T21:24:16+00:00](<https://x.com/i/status/2097798267241443711>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2097798267241443711","post_url":"https://x.com/i/status/2097798267241443711","posted_at":"2026-09-09T21:24:16+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2097798267241443711","post_url":"https://x.com/i/status/2097798267241443711","posted_at":"2026-09-09T21:24:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2097509244635602996","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @jillgun I would burn my equity to the ground in a heartbeat for a 1% higher chance we make it out of this situation alive. I expect a great many of my colleagues across the industry would as well.&#32;
 >
 > I promise you, we are actually just fucking scared, it's not galaxy brained marketing.
+
+**Reply to** · <https://x.com/i/status/2097509244635602996>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -82416,7 +82470,7 @@
 
 ## [@prolibertine · 2026-09-23T03:02:19+00:00](<https://x.com/i/status/2102594379865092281>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2102587824948060161","modified_at":"1970-01-01T00:00:00.000Z","title":"记忆跟着人走：EverOS 在 EverMe 里怎么接到每一只 Agent 手上"},"author":{"handle":"prolibertine","id":"85242658","name":"Light@白酒云"},"kind":"repost","links":["https://t.co/ENyXgPkvK1","https://x.com/i/article/2102587824948060161"],"post_id":"2102594379865092281","post_url":"https://x.com/i/status/2102594379865092281","posted_at":"2026-09-23T03:02:19+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-23T03:02:18.000Z","id":"2102587824948060161","modified_at":"2026-09-23T03:02:18.000Z","title":"记忆跟着人走：EverOS 在 EverMe 里怎么接到每一只 Agent 手上"},"author":{"handle":"prolibertine","id":"85242658","name":"Light@白酒云"},"kind":"repost","links":["https://t.co/ENyXgPkvK1","https://x.com/i/article/2102587824948060161"],"post_id":"2102594379865092281","post_url":"https://x.com/i/status/2102594379865092281","posted_at":"2026-09-23T03:02:19+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/ENyXgPkvK1
@@ -85228,7 +85282,7 @@
 
 ## [@hylarucoder · 2026-09-27T05:10:52+00:00](<https://x.com/i/status/2104076282107723935>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2104045431676170240","modified_at":"1970-01-01T00:00:00.000Z","title":"把你的代码历史拍个属于你的短片 - git-story-film skill"},"author":{"handle":"hylarucoder","id":"451425069","name":"海拉鲁编程客"},"kind":"repost","links":["https://t.co/dpWClzko1r","https://x.com/i/article/2104045431676170240"],"post_id":"2104076282107723935","post_url":"https://x.com/i/status/2104076282107723935","posted_at":"2026-09-27T05:10:52+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-27T05:10:52.000Z","id":"2104045431676170240","modified_at":"2026-09-27T05:12:06.000Z","title":"把你的代码历史拍个属于你的短片 - git-story-film skill"},"author":{"handle":"hylarucoder","id":"451425069","name":"海拉鲁编程客"},"kind":"repost","links":["https://t.co/dpWClzko1r","https://x.com/i/article/2104045431676170240"],"post_id":"2104076282107723935","post_url":"https://x.com/i/status/2104076282107723935","posted_at":"2026-09-27T05:10:52+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > 已开源
@@ -105020,7 +105074,7 @@
 
 ## [@Yangtze_Seventh · 2026-10-26T02:51:23+00:00](<https://x.com/i/status/2114550428616872202>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2112083180698390528","modified_at":"1970-01-01T00:00:00.000Z","title":"别再对 AI 撒气了！我教你和 AI 从零默契地做出一支好视频"},"author":{"handle":"Yangtze_Seventh","id":"2031212547379179520","name":"七仔"},"kind":"repost","links":["https://t.co/wLhUjmpazt","https://x.com/i/article/2112083180698390528"],"post_id":"2114550428616872202","post_url":"https://x.com/i/status/2114550428616872202","posted_at":"2026-10-26T02:51:23+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-10-26T02:51:23.000Z","id":"2112083180698390528","modified_at":"2026-10-26T02:51:23.000Z","title":"别再对 AI 撒气了！我教你和 AI 从零默契地做出一支好视频"},"author":{"handle":"Yangtze_Seventh","id":"2031212547379179520","name":"七仔"},"kind":"repost","links":["https://t.co/wLhUjmpazt","https://x.com/i/article/2112083180698390528"],"post_id":"2114550428616872202","post_url":"https://x.com/i/status/2114550428616872202","posted_at":"2026-10-26T02:51:23+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > 关于我用 Opus 5.5 给 EverMind 官方做了百万播放量的视频的经验总结。
@@ -122821,7 +122875,7 @@
 
 ## [@TheMidasProj · 2026-11-10T17:49:36+00:00](<https://x.com/i/status/2120212290385707321>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2120205498826002432","modified_at":"1970-01-01T00:00:00.000Z","title":"Hundreds of fake accounts defended Jensen Huang and attacked lawmakers over chip exports."},"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/2r0O8eX7s8","https://x.com/i/article/2120205498826002432"],"post_id":"2120212290385707321","post_url":"https://x.com/i/status/2120212290385707321","posted_at":"2026-11-10T17:49:36+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-10T17:49:36.000Z","id":"2120205498826002432","modified_at":"2026-11-25T23:46:16.000Z","title":"Hundreds of fake accounts defended Jensen Huang and attacked lawmakers over chip exports."},"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/2r0O8eX7s8","https://x.com/i/article/2120205498826002432"],"post_id":"2120212290385707321","post_url":"https://x.com/i/status/2120212290385707321","posted_at":"2026-11-10T17:49:36+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/2r0O8eX7s8
@@ -127173,10 +127227,12 @@
 
 ## [@JakeMendel99 · 2026-11-13T01:44:09+00:00](<https://x.com/i/status/2121056490220097674>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2121056490220097674","post_url":"https://x.com/i/status/2121056490220097674","posted_at":"2026-11-13T01:44:09+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2121056490220097674","post_url":"https://x.com/i/status/2121056490220097674","posted_at":"2026-11-13T01:44:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Are you planning to automate capabilities research? If you are, then are you worried that if you don't also automate alignment research, then alignment progress will fall far behind capabilities research? If you're not planning to automate capabilities research, are you worried that your competitors will, and you'll fall behind them?
+
+**Reply to** · <https://x.com/i/status/2120968650077196567>
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -184718,32 +184774,6 @@
 **Links** · <https://t.co/tz7rIQFC8d>
 
 **Media** · <https://pbs.twimg.com/media/HZN-eodbkAADjWs.jpg>
-
-## [@V_brigade_Eric · 2026-12-11T09:19:19+00:00](<https://x.com/i/status/2131317895959585214>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2131317895959585214","post_url":"https://x.com/i/status/2131317895959585214","posted_at":"2026-12-11T09:19:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KKTALKK","id":"1688717083583078400","name":"D.C"},"kind":"original","links":["https://t.co/tP4WjiIAbL"],"media":[{"duration":256.486,"format":"video/mp4","height":1280,"id":"2131000484156821504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000484156821504/img/VOqIAlnxkDRIJsP8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000484156821504/vid/avc1/720x1280/CDhE-VI3UCMNK4nG.mp4","width":720},{"duration":174.134,"format":"video/mp4","height":1920,"id":"2131000482663727104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000482663727104/img/UsMUIZkTBdZDTTTx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000482663727104/vid/avc1/1080x1920/DsIP8u5jZKoGzPis.mp4","width":1080},{"duration":47.526,"format":"video/mp4","height":1920,"id":"2131000483045412864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131000483045412864/img/c7LMCt4-6suZeKYf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131000483045412864/vid/avc1/1080x1920/VP6ESwW58RT1p-_Y.mp4","width":1080},{"height":2048,"id":"2131000483070545920","type":"photo","url":"https://pbs.twimg.com/media/HZLVphmbEAAve8r.jpg","width":930},{"height":2048,"id":"2131000482655322112","type":"photo","url":"https://pbs.twimg.com/media/HZLVpgDbQAA49I1.jpg","width":930},{"height":1666,"id":"2131000483167006722","type":"photo","url":"https://pbs.twimg.com/media/HZLVph9a8AI8q9l.jpg","width":1008},{"height":2048,"id":"2131000482655289345","type":"photo","url":"https://pbs.twimg.com/media/HZLVpgDawAEKlwP.jpg","width":930},{"height":2048,"id":"2131000484148510720","type":"photo","url":"https://pbs.twimg.com/media/HZLVplnbgAAr9Vh.jpg","width":924},{"height":2048,"id":"2131000484219715585","type":"photo","url":"https://pbs.twimg.com/media/HZLVpl4aAAEgS0A.jpg","width":924}],"post_id":"2131002564888211467","post_url":"https://x.com/i/status/2131002564888211467","posted_at":"2026-12-10T12:26:18+00:00"},"quotes":"https://x.com/i/status/2131002564888211467","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 真的很恶心，不是恶心女生，是恶心男生。
->
-> 女生出轨或卖淫，你可以分手，但强迫对方下跪认错，还要挂到公网处刑，在法治社会特别是西方，妥妥的是犯罪，男生大概率会被处罚乃至坐牢。反过来，如果是女生强迫男生下跪，公网曝光，也一样恶心一样该坐牢。
->
-> 行为罪与性别无关。
-
-**Quote** · <https://x.com/i/status/2131002564888211467>
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Quoted post** · @KKTALKK
-
-<!-- radar-text quote_post.text -->
-> 妹子去做外围，被她男朋友发现了，
->
-> 逼着她在自己账号打视频道歉 https://t.co/tP4WjiIAbL
-
-**Links** · <https://t.co/tP4WjiIAbL>
-
-**Media** · <https://video.twimg.com/amplify_video/2131000484156821504/vid/avc1/720x1280/CDhE-VI3UCMNK4nG.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000484156821504/img/VOqIAlnxkDRIJsP8.jpg> · <https://video.twimg.com/amplify_video/2131000482663727104/vid/avc1/1080x1920/DsIP8u5jZKoGzPis.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000482663727104/img/UsMUIZkTBdZDTTTx.jpg> · <https://video.twimg.com/amplify_video/2131000483045412864/vid/avc1/1080x1920/VP6ESwW58RT1p-_Y.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131000483045412864/img/c7LMCt4-6suZeKYf.jpg> · <https://pbs.twimg.com/media/HZLVphmbEAAve8r.jpg> · <https://pbs.twimg.com/media/HZLVpgDbQAA49I1.jpg> · <https://pbs.twimg.com/media/HZLVph9a8AI8q9l.jpg> · <https://pbs.twimg.com/media/HZLVpgDawAEKlwP.jpg> · <https://pbs.twimg.com/media/HZLVplnbgAAr9Vh.jpg> · <https://pbs.twimg.com/media/HZLVpl4aAAEgS0A.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
