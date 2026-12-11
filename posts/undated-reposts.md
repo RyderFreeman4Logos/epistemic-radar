@@ -117243,7 +117243,7 @@
 
 ## [@brucexu_eth · 2026-11-06T02:32:25+00:00](<https://x.com/i/status/2118531921923960930>)
 
-<!-- radar-post {"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"repost","post_id":"2118531921923960930","post_url":"https://x.com/i/status/2118531921923960930","posted_at":"2026-11-06T02:32:25+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2118523542874820608","modified_at":"1970-01-01T00:00:00.000Z","title":"亲历币安同款招聘攻击，我识破骗局反骗黑客 1000U，最后却发现自己中了木马"},"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"original","links":["https://t.co/Fx5jjCo7mx","https://x.com/i/article/2118523542874820608"],"post_id":"2118529826902696119","post_url":"https://x.com/i/status/2118529826902696119","posted_at":"2026-11-06T02:24:05+00:00"},"quotes":"https://x.com/i/status/2118529826902696119","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"repost","post_id":"2118531921923960930","post_url":"https://x.com/i/status/2118531921923960930","posted_at":"2026-11-06T02:32:25+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-06T02:24:05.000Z","id":"2118523542874820608","modified_at":"2026-11-06T02:24:05.000Z","title":"亲历币安同款招聘攻击，我识破骗局反骗黑客 1000U，最后却发现自己中了木马"},"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"original","links":["https://t.co/Fx5jjCo7mx","https://x.com/i/article/2118523542874820608"],"post_id":"2118529826902696119","post_url":"https://x.com/i/status/2118529826902696119","posted_at":"2026-11-06T02:24:05+00:00"},"quotes":"https://x.com/i/status/2118529826902696119","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > 如果只看压缩过的币安 @binancezh 事件公告，你可能会觉得这是个草台班子。但真正被攻击过才知道，这种攻击防不胜防，经验再多也可能中招。
@@ -117358,7 +117358,7 @@
 
 ## [@brucexu_eth · 2026-11-06T03:32:22+00:00](<https://x.com/i/status/2118547010601340931>)
 
-<!-- radar-post {"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"repost","post_id":"2118547010601340931","post_url":"https://x.com/i/status/2118547010601340931","posted_at":"2026-11-06T03:32:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2118535970471747584","modified_at":"1970-01-01T00:00:00.000Z","title":"I Spotted the Same Scam That Hit Binance, Took $1,000 From the Hackers, and Still Got Infected "},"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"original","links":["https://t.co/EIR8rkrDc6","https://x.com/i/article/2118535970471747584"],"post_id":"2118538941305614473","post_url":"https://x.com/i/status/2118538941305614473","posted_at":"2026-11-06T03:00:18+00:00"},"quotes":"https://x.com/i/status/2118538941305614473","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"repost","post_id":"2118547010601340931","post_url":"https://x.com/i/status/2118547010601340931","posted_at":"2026-11-06T03:32:22+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-06T03:00:18.000Z","id":"2118535970471747584","modified_at":"2026-11-06T05:51:49.000Z","title":"I Spotted the Same Scam That Hit Binance, Took $1,000 From the Hackers, and Still Got Infected "},"author":{"handle":"brucexu_eth","id":"1466675689554202624","name":"brucexu.eth"},"kind":"original","links":["https://t.co/EIR8rkrDc6","https://x.com/i/article/2118535970471747584"],"post_id":"2118538941305614473","post_url":"https://x.com/i/status/2118538941305614473","posted_at":"2026-11-06T03:00:18+00:00"},"quotes":"https://x.com/i/status/2118538941305614473","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > If you only read the compressed version of the @binance incident report, it's easy to think they were sloppy. Once you've actually been targeted, you realize how hard this is to defend against. Experience alone won't save you.
@@ -160736,7 +160736,7 @@
 
 ## [@NohupAlpha · 2026-11-28T13:42:23+00:00](<https://x.com/i/status/2126673057049907455>)
 
-<!-- radar-post {"author":{"handle":"NohupAlpha","id":"1857724200674537472","name":"永動之初"},"kind":"repost","post_id":"2126673057049907455","post_url":"https://x.com/i/status/2126673057049907455","posted_at":"2026-11-28T13:42:23+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2126299684440592384","modified_at":"1970-01-01T00:00:00.000Z","title":"AI时代黑客狂喜，初哥劝你买把硬件密钥保命"},"author":{"handle":"NohupAlpha","id":"1857724200674537472","name":"永動之初"},"kind":"original","links":["https://t.co/zt32DdUpyB","https://x.com/i/article/2126299684440592384"],"post_id":"2126530015710097658","post_url":"https://x.com/i/status/2126530015710097658","posted_at":"2026-11-28T04:13:59+00:00"},"quotes":"https://x.com/i/status/2126530015710097658","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"NohupAlpha","id":"1857724200674537472","name":"永動之初"},"kind":"repost","post_id":"2126673057049907455","post_url":"https://x.com/i/status/2126673057049907455","posted_at":"2026-11-28T13:42:23+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-28T04:13:59.000Z","id":"2126299684440592384","modified_at":"2026-12-01T21:30:07.000Z","title":"AI时代黑客狂喜，初哥劝你买把硬件密钥保命"},"author":{"handle":"NohupAlpha","id":"1857724200674537472","name":"永動之初"},"kind":"original","links":["https://t.co/zt32DdUpyB","https://x.com/i/article/2126299684440592384"],"post_id":"2126530015710097658","post_url":"https://x.com/i/status/2126530015710097658","posted_at":"2026-11-28T04:13:59+00:00"},"quotes":"https://x.com/i/status/2126530015710097658","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > 最早看到yubikey是看到神鱼的帖子 @bitfish ，上次也和@evilcos 讲要写一篇yubikey的小白帖，这个坑填上了
@@ -185066,6 +185066,35 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@BlacklightSci · 2026-12-10T23:41:02+00:00](<https://x.com/i/status/2131172367703605258>)
+
+<!-- radar-post {"author":{"handle":"BlacklightSci","id":"2131010035992199168","name":"Blacklight"},"kind":"repost","links":["https://t.co/0AayWLf3YG"],"media":[{"height":1350,"id":"2131165559291297792","type":"photo","url":"https://pbs.twimg.com/media/HZNryOcawAApjfs.jpg","width":2400}],"post_id":"2131172367703605258","post_url":"https://x.com/i/status/2131172367703605258","posted_at":"2026-12-10T23:41:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This figure claims to show oxygen uptake in 15 athletes. But the values are the first 15 numbers from NumPy's random generator, to 14 decimal places. It’s one of 500 published papers we found that report randomly generated numbers as data. https://t.co/0AayWLf3YG
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/0AayWLf3YG>
+
+**Media** · <https://pbs.twimg.com/media/HZNryOcawAApjfs.jpg>
+
+## [@BlacklightSci · 2026-12-10T23:41:02+00:00](<https://x.com/i/status/2131172369725337825>)
+
+<!-- radar-post {"author":{"handle":"BlacklightSci","id":"2131010035992199168","name":"Blacklight"},"kind":"repost","links":["https://t.co/mdvSIx9yla"],"media":[{"height":1350,"id":"2131167020582645760","type":"photo","url":"https://pbs.twimg.com/media/HZNtHSLbMAAL6qZ.jpg","width":2400}],"post_id":"2131172369725337825","post_url":"https://x.com/i/status/2131172369725337825","posted_at":"2026-12-10T23:41:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131172367703605258","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Usually the pattern isn’t visible in the figure, but in the data deposit.
+> In a 2021 Nature paper on how early embryos clear dying cells, all 78 “direction angles” behind Fig. 2h are MATLAB’s default randn, times 30. https://t.co/mdvSIx9yla
+
+**Reply to** · <https://x.com/i/status/2131172367703605258>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/mdvSIx9yla>
+
+**Media** · <https://pbs.twimg.com/media/HZNtHSLbMAAL6qZ.jpg>
+
 ## [@Shaughnessy119 · 2026-12-10T23:58:54+00:00](<https://x.com/i/status/2131176862902624722>)
 
 <!-- radar-post {"author":{"handle":"Shaughnessy119","id":"2215937899","name":"Tommy"},"kind":"repost","post_id":"2131176862902624722","post_url":"https://x.com/i/status/2131176862902624722","posted_at":"2026-12-10T23:58:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131174161070592353","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -186122,6 +186151,25 @@
 **Quote** · <https://x.com/i/status/2129693836557353210>
 
 **Media** · <https://pbs.twimg.com/media/HZK4m3dXQAAz-Lz.jpg>
+
+## [@LeahLibresco · 2026-12-11T12:50:33+00:00](<https://x.com/i/status/2131371055872713077>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","links":["https://t.co/4FNerKkzWn","https://www.theargumentmag.com/p/the-grand-unified-theory-of-blaming?r=82nhh&utm_medium=ios&triedRedirect=true"],"media":[{"height":1362,"id":"2131371052886380544","type":"photo","url":"https://pbs.twimg.com/media/HZQmrhvX0AA72B4.jpg","width":1074}],"post_id":"2131371055872713077","post_url":"https://x.com/i/status/2131371055872713077","posted_at":"2026-12-11T12:50:33+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Great job by @JerusalemDemsas laying out what “overlapping bell curves” means in practice:
+> -gaps open at the tails
+> -but most men and women are in the very mixed middle
+>
+> If you want to filter by trait, you have to explicitly select for that trait, not just by sex as proxy.&#32;
+>
+> https://t.co/4FNerKkzWn
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/4FNerKkzWn> · <https://www.theargumentmag.com/p/the-grand-unified-theory-of-blaming?r=82nhh&amp;utm_medium=ios&amp;triedRedirect=true>
+
+**Media** · <https://pbs.twimg.com/media/HZQmrhvX0AA72B4.jpg>
 
 ## [@wurenhua · 2026-12-11T12:55:03+00:00](<https://x.com/i/status/2131372189949821409>)
 
