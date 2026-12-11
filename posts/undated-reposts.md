@@ -16596,7 +16596,7 @@
 
 ## [@nic_carter · 2025-02-28T03:29:02+00:00](<https://x.com/i/status/1895315246023065652>)
 
-<!-- radar-post {"author":{"handle":"nic_carter","id":"420308365","name":"lil nic"},"kind":"repost","post_id":"1895315246023065652","post_url":"https://x.com/i/status/1895315246023065652","posted_at":"2025-02-28T03:29:02+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"repost","post_id":"1895315246023065652","post_url":"https://x.com/i/status/1895315246023065652","posted_at":"2025-02-28T03:29:02+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > remember how in 2021 all of canada was seized by a moral panic centering on 215 unmarked graves of indigenous children at a boarding school in BC and trudeau flew the flag at half mast for 6 months and 68 christian churches were arsoned or vandalized in retribution and then not a single grave was ever found. and no canadian politician has ever apologized or admitted they were wrong.
