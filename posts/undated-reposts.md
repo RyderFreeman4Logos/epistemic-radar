@@ -137901,7 +137901,7 @@
 
 ## [@shao__meng · 2026-11-19T01:03:55+00:00](<https://x.com/i/status/2123220694444163503>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2123214929339781120","modified_at":"1970-01-01T00:00:00.000Z","title":"Matt Pocock 对谈 Pi 两位作者：验证被高估了，Agent 很会打磨可验证任务，系统设计仍要靠人"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/MiQQWSSqeo","https://x.com/i/article/2123214929339781120"],"post_id":"2123220694444163503","post_url":"https://x.com/i/status/2123220694444163503","posted_at":"2026-11-19T01:03:55+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-19T01:03:55.000Z","id":"2123214929339781120","modified_at":"2026-11-19T01:03:55.000Z","title":"Matt Pocock 对谈 Pi 两位作者：验证被高估了，Agent 很会打磨可验证任务，系统设计仍要靠人"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/MiQQWSSqeo","https://x.com/i/article/2123214929339781120"],"post_id":"2123220694444163503","post_url":"https://x.com/i/status/2123220694444163503","posted_at":"2026-11-19T01:03:55+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/MiQQWSSqeo
@@ -138272,7 +138272,7 @@
 
 ## [@punkcan · 2026-11-19T03:45:29+00:00](<https://x.com/i/status/2123261351917494337>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2123256672672190464","modified_at":"1970-01-01T00:00:00.000Z","title":"本地的健康数据引擎 Mirobody"},"author":{"handle":"punkcan","id":"238094714","name":"Punkcan"},"kind":"repost","links":["https://t.co/Wf7R2ElYDE","https://x.com/i/article/2123256672672190464"],"post_id":"2123261351917494337","post_url":"https://x.com/i/status/2123261351917494337","posted_at":"2026-11-19T03:45:29+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-19T03:45:29.000Z","id":"2123256672672190464","modified_at":"2026-11-19T03:45:29.000Z","title":"本地的健康数据引擎 Mirobody"},"author":{"handle":"punkcan","id":"238094714","name":"Punkcan"},"kind":"repost","links":["https://t.co/Wf7R2ElYDE","https://x.com/i/article/2123256672672190464"],"post_id":"2123261351917494337","post_url":"https://x.com/i/status/2123261351917494337","posted_at":"2026-11-19T03:45:29+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Wf7R2ElYDE
