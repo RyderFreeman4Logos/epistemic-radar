@@ -7017,10 +7017,12 @@
 
 ## [@janleike · 2023-12-14T18:17:25+00:00](<https://x.com/i/status/1735363378443632892>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"1735363378443632892","post_url":"https://x.com/i/status/1735363378443632892","posted_at":"2023-12-14T18:17:25+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"1735363378443632892","post_url":"https://x.com/i/status/1735363378443632892","posted_at":"2023-12-14T18:17:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1735345635229090031","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > Kudos especially to @CollinBurns4 for being the visionary behind this work, @Pavel_Izmailov for all the great scientific inquisition, @ilyasut for stoking the fires, @janhkirchner and @leopoldasch for moving things forward every day. Amazing ✨
+
+**Reply to** · <https://x.com/i/status/1735345635229090031>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -7695,7 +7697,7 @@
 
 ## [@polynoamial · 2024-01-20T22:48:10+00:00](<https://x.com/i/status/1748839866740154476>)
 
-<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","post_id":"1748839866740154476","post_url":"https://x.com/i/status/1748839866740154476","posted_at":"2024-01-20T22:48:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"},"kind":"original","post_id":"1748816969858720232","post_url":"https://x.com/i/status/1748816969858720232","posted_at":"2024-01-20T21:17:11+00:00"},"quotes":"https://x.com/i/status/1748816969858720232","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","post_id":"1748839866740154476","post_url":"https://x.com/i/status/1748839866740154476","posted_at":"2024-01-20T22:48:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"},"kind":"reply","post_id":"1748816969858720232","post_url":"https://x.com/i/status/1748816969858720232","posted_at":"2024-01-20T21:17:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1748763503895179553"},"quotes":"https://x.com/i/status/1748816969858720232","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > A good example is @_sholtodouglas at @GoogleDeepMind. He's quiet on Twitter, doesn't have any flashy first-author publications, and has only been in the field for ~1.5 years, but people in AI know he was one of the most important people behind Gemini's success
@@ -7708,6 +7710,8 @@
 
 <!-- radar-text quote_post.text -->
 > In AI at least, the real 30 under 30 imo you have never heard of. They are 5 layers down the org chart from the CEO. They are usually not on Twitter, they have an unmaintained LinkedIn, they don’t go on podcasts, and they maybe published at one point but don’t do so anymore. They are today’s Einsteins and directly invent and build miracles. I wish they weren’t hidden inside big tech and startups in return for very large paychecks but here we are.
+
+**Reply to** · <https://x.com/i/status/1748763503895179553>
 
 ## [@exAtheistRCC · 2024-01-22T08:59:33+00:00](<https://x.com/i/status/1749356111826759721>)
 
@@ -7870,7 +7874,7 @@
 
 ## [@dwarkesh_sp · 2024-01-26T20:28:09+00:00](<https://x.com/i/status/1750978955409240339>)
 
-<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://rootsofprogress.org/winston-churchill-futurist","https://t.co/n8lArS8QyN"],"post_id":"1750978955409240339","post_url":"https://x.com/i/status/1750978955409240339","posted_at":"2024-01-26T20:28:09+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://rootsofprogress.org/winston-churchill-futurist","https://t.co/n8lArS8QyN"],"post_id":"1750978955409240339","post_url":"https://x.com/i/status/1750978955409240339","posted_at":"2024-01-26T20:28:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1750971192297816474","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > @leopoldasch Churchill had an amazing (and underappreciated) track record as a futurist
@@ -7878,6 +7882,8 @@
 > Ht @jasoncrawford&#32;
 >
 > https://t.co/n8lArS8QyN
+
+**Reply to** · <https://x.com/i/status/1750971192297816474>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -9987,10 +9993,12 @@
 
 ## [@leopoldasch · 2024-06-06T20:53:58+00:00](<https://x.com/i/status/1798820651442299336>)
 
-<!-- radar-post {"author":{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"},"kind":"repost","links":["https://t.co/apdGYHoZ56"],"media":[{"height":1438,"id":"1798820647789109248","type":"photo","url":"https://pbs.twimg.com/media/GPax2T4boAA3aTd.jpg","width":1384}],"post_id":"1798820651442299336","post_url":"https://x.com/i/status/1798820651442299336","posted_at":"2024-06-06T20:53:58+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"},"kind":"repost","links":["https://t.co/apdGYHoZ56"],"media":[{"height":1438,"id":"1798820647789109248","type":"photo","url":"https://pbs.twimg.com/media/GPax2T4boAA3aTd.jpg","width":1384}],"post_id":"1798820651442299336","post_url":"https://x.com/i/status/1798820651442299336","posted_at":"2024-06-06T20:53:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1798820621973111147","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > Underrate state actors at your peril. https://t.co/apdGYHoZ56
+
+**Reply to** · <https://x.com/i/status/1798820621973111147>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -10009,10 +10017,12 @@
 
 ## [@patio11 · 2024-06-07T14:42:01+00:00](<https://x.com/i/status/1799089434253750569>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","links":["https://t.co/qL1oiRgvxO"],"media":[{"height":882,"id":"1799089431506493440","type":"photo","url":"https://pbs.twimg.com/media/GPemTlQaoAAuNtg.jpg","width":1125}],"post_id":"1799089434253750569","post_url":"https://x.com/i/status/1799089434253750569","posted_at":"2024-06-07T14:42:01+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"},{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","links":["https://t.co/qL1oiRgvxO"],"media":[{"height":882,"id":"1799089431506493440","type":"photo","url":"https://pbs.twimg.com/media/GPemTlQaoAAuNtg.jpg","width":1125}],"post_id":"1799089434253750569","post_url":"https://x.com/i/status/1799089434253750569","posted_at":"2024-06-07T14:42:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1799089167466680650","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"},{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > I cannot possibly underline this paragraph enough. https://t.co/qL1oiRgvxO
+
+**Reply to** · <https://x.com/i/status/1799089167466680650>
 
 **Reposted by** @AvitalBalwit, @leopoldasch · repost time unknown
 
@@ -10022,10 +10032,12 @@
 
 ## [@leopoldasch · 2024-06-07T18:10:21+00:00](<https://x.com/i/status/1799141864479785195>)
 
-<!-- radar-post {"author":{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"},"kind":"repost","links":["https://t.co/guo8KLgL4r"],"media":[{"height":676,"id":"1799141861170487297","type":"photo","url":"https://pbs.twimg.com/media/GPfV_Y-aIAEl7Ob.png","width":810}],"post_id":"1799141864479785195","post_url":"https://x.com/i/status/1799141864479785195","posted_at":"2024-06-07T18:10:21+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"},"kind":"repost","links":["https://t.co/guo8KLgL4r"],"media":[{"height":676,"id":"1799141861170487297","type":"photo","url":"https://pbs.twimg.com/media/GPfV_Y-aIAEl7Ob.png","width":810}],"post_id":"1799141864479785195","post_url":"https://x.com/i/status/1799141864479785195","posted_at":"2024-06-07T18:10:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1799141836172484654","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > We might enter a new growth regime. https://t.co/guo8KLgL4r
+
+**Reply to** · <https://x.com/i/status/1799141836172484654>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -10187,7 +10199,7 @@
 
 ## [@geoffrey_cain · 2024-06-13T16:49:29+00:00](<https://x.com/i/status/1801295839488287142>)
 
-<!-- radar-post {"author":{"handle":"geoffrey_cain","id":"553855829","name":"Geoffrey Cain"},"kind":"repost","post_id":"1801295839488287142","post_url":"https://x.com/i/status/1801295839488287142","posted_at":"2024-06-13T16:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"geoffrey_cain","id":"553855829","name":"Geoffrey Cain"},"kind":"repost","post_id":"1801295839488287142","post_url":"https://x.com/i/status/1801295839488287142","posted_at":"2024-06-13T16:49:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1801295837236023694","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > To sum up:
@@ -10197,6 +10209,8 @@
 > 2. Microsoft established a center in China specifically with the goal of helping the government access its source code.
 >
 > 3. Microsoft set up a cloud partnership for Azure with a company that admitted in an SEC filing that the Chinese government might intervene in its operations at any moment.
+
+**Reply to** · <https://x.com/i/status/1801295837236023694>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -10232,7 +10246,7 @@
 
 ## [@nic_carter · 2024-06-16T23:04:58+00:00](<https://x.com/i/status/1802477496048537765>)
 
-<!-- radar-post {"author":{"handle":"nic_carter","id":"420308365","name":"lil nic"},"kind":"repost","link_card":{"title":"Introduction - SITUATIONAL AWARENESS: The Decade Ahead","url":"https://situational-awareness.ai/"},"links":["https://situational-awareness.ai/","https://t.co/hMYwzzchqS"],"post_id":"1802477496048537765","post_url":"https://x.com/i/status/1802477496048537765","posted_at":"2024-06-16T23:04:58+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"repost","link_card":{"title":"Introduction - SITUATIONAL AWARENESS: The Decade Ahead","url":"https://situational-awareness.ai/"},"links":["https://situational-awareness.ai/","https://t.co/hMYwzzchqS"],"post_id":"1802477496048537765","post_url":"https://x.com/i/status/1802477496048537765","posted_at":"2024-06-16T23:04:58+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > definitely the most interesting essay i've read this year, courtesy of @leopoldasch&#32;
@@ -10981,7 +10995,7 @@
 
 ## [@ns_whit · 2024-07-26T20:36:24+00:00](<https://x.com/i/status/1816935624689221696>)
 
-<!-- radar-post {"author":{"handle":"ns_whit","id":"285910967","name":"Nick Whitaker 🇺🇸"},"kind":"repost","links":["https://t.co/eTnNHlOQT1"],"media":[{"height":1182,"id":"1816935616170590208","type":"photo","url":"https://pbs.twimg.com/media/GTcNUP2agAAM3yc.jpg","width":1160},{"height":1208,"id":"1816935620897554432","type":"photo","url":"https://pbs.twimg.com/media/GTcNUhdaQAA8a-i.jpg","width":1418}],"post_id":"1816935624689221696","post_url":"https://x.com/i/status/1816935624689221696","posted_at":"2024-07-26T20:36:24+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"ns_whit","id":"285910967","name":"Nick Whitaker 🇺🇸"},"kind":"repost","links":["https://t.co/eTnNHlOQT1"],"media":[{"height":1182,"id":"1816935616170590208","type":"photo","url":"https://pbs.twimg.com/media/GTcNUP2agAAM3yc.jpg","width":1160},{"height":1208,"id":"1816935620897554432","type":"photo","url":"https://pbs.twimg.com/media/GTcNUhdaQAA8a-i.jpg","width":1418}],"post_id":"1816935624689221696","post_url":"https://x.com/i/status/1816935624689221696","posted_at":"2024-07-26T20:36:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1816935590165905435","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > Google DM graded their own status quo as sub-SL3 (~SL-2).
@@ -10989,6 +11003,8 @@
 > It would take SL-3 to stop cybercriminals or terrorists, SL-4 to stop North Korea, and SL-5 to stop China.
 >
 > We're not even close to on track - and Google is widely believed to have the best security of the AI labs! https://t.co/eTnNHlOQT1
+
+**Reply to** · <https://x.com/i/status/1816935590165905435>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -11136,10 +11152,12 @@
 
 ## [@METR_Evals · 2024-08-06T19:32:11+00:00](<https://x.com/i/status/1820905731950055766>)
 
-<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","links":["https://t.co/zGS9eqV8NA"],"media":[{"height":300,"id":"1820905221926875137","type":"photo","url":"https://pbs.twimg.com/media/GUUnptqa8AEvg_N.png","width":800}],"post_id":"1820905731950055766","post_url":"https://x.com/i/status/1820905731950055766","posted_at":"2024-08-06T19:32:11+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","links":["https://t.co/zGS9eqV8NA"],"media":[{"height":300,"id":"1820905221926875137","type":"photo","url":"https://pbs.twimg.com/media/GUUnptqa8AEvg_N.png","width":800}],"post_id":"1820905731950055766","post_url":"https://x.com/i/status/1820905731950055766","posted_at":"2024-08-06T19:32:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1820905729567682956","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > On average, when agents can do a task, they do so at ~1/30th of the cost of the median hourly wage of a US bachelor’s degree holder. One example: our Claude 3.5 Sonnet agent fixed bugs in an ORM library at a cost of &amp;lt;$2, while the human baseline took &amp;gt;2 hours. https://t.co/zGS9eqV8NA
+
+**Reply to** · <https://x.com/i/status/1820905729567682956>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -11336,10 +11354,12 @@
 
 ## [@elonmusk · 2024-08-17T19:41:54+00:00](<https://x.com/i/status/1824894441678631410>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"1824894441678631410","post_url":"https://x.com/i/status/1824894441678631410","posted_at":"2024-08-17T19:41:54+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"1824894441678631410","post_url":"https://x.com/i/status/1824894441678631410","posted_at":"2024-08-17T19:41:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1824879250270527682","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > @vkhosla The pace is incredibly fast
+
+**Reply to** · <https://x.com/i/status/1824879250270527682>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -11993,10 +12013,12 @@
 
 ## [@max_a_schwarzer · 2024-09-12T17:12:41+00:00](<https://x.com/i/status/1834278973154754711>)
 
-<!-- radar-post {"author":{"handle":"max_a_schwarzer","id":"1270443103912996864","name":"Max Schwarzer"},"kind":"repost","links":["https://t.co/45KYYiM64p"],"media":[{"height":826,"id":"1834274188007522304","type":"photo","url":"https://pbs.twimg.com/media/GXSmp9TbQAABi1Z.png","width":1514}],"post_id":"1834278973154754711","post_url":"https://x.com/i/status/1834278973154754711","posted_at":"2024-09-12T17:12:41+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"max_a_schwarzer","id":"1270443103912996864","name":"Max Schwarzer"},"kind":"repost","links":["https://t.co/45KYYiM64p"],"media":[{"height":826,"id":"1834274188007522304","type":"photo","url":"https://pbs.twimg.com/media/GXSmp9TbQAABi1Z.png","width":1514}],"post_id":"1834278973154754711","post_url":"https://x.com/i/status/1834278973154754711","posted_at":"2024-09-12T17:12:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1834278971674165649","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > The most important thing is that this is just the beginning for this paradigm. Scaling works, there will be more models in the future, and they will be much, much smarter than the ones we're giving access to today. https://t.co/45KYYiM64p
+
+**Reply to** · <https://x.com/i/status/1834278971674165649>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -12017,10 +12039,12 @@
 
 ## [@polynoamial · 2024-09-12T17:18:27+00:00](<https://x.com/i/status/1834280425457426689>)
 
-<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","links":["https://t.co/niqRO9hhg1"],"media":[{"height":1320,"id":"1834280415781085184","type":"photo","url":"https://pbs.twimg.com/media/GXSsUdkWYAADnNO.png","width":1196}],"post_id":"1834280425457426689","post_url":"https://x.com/i/status/1834280425457426689","posted_at":"2024-09-12T17:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","links":["https://t.co/niqRO9hhg1"],"media":[{"height":1320,"id":"1834280415781085184","type":"photo","url":"https://pbs.twimg.com/media/GXSsUdkWYAADnNO.png","width":1196}],"post_id":"1834280425457426689","post_url":"https://x.com/i/status/1834280425457426689","posted_at":"2024-09-12T17:18:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1834280305076961732","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > @OpenAI o1 is trained with RL to “think” before responding via a private chain of thought. The longer it thinks, the better it does on reasoning tasks. This opens up a new dimension for scaling. We’re no longer bottlenecked by pretraining. We can now scale inference compute too. https://t.co/niqRO9hhg1
+
+**Reply to** · <https://x.com/i/status/1834280305076961732>
 
 **Reposted by** @leopoldasch · repost time unknown
 
@@ -12078,7 +12102,7 @@
 
 ## [@andreamiotti · 2024-09-12T18:48:03+00:00](<https://x.com/i/status/1834302973813432378>)
 
-<!-- radar-post {"author":{"handle":"andreamiotti","id":"1254768867169034241","name":"Andrea Miotti"},"kind":"repost","post_id":"1834302973813432378","post_url":"https://x.com/i/status/1834302973813432378","posted_at":"2024-09-12T18:48:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"max_a_schwarzer","id":"1270443103912996864","name":"Max Schwarzer"},"kind":"original","links":["https://openai.com/index/openai-o1-system-card/","https://t.co/QEadUoJyjf","https://t.co/wM4LVBySKf"],"media":[{"height":912,"id":"1834280723802718212","type":"photo","url":"https://pbs.twimg.com/media/GXSsmZCbgAQCnNG.jpg","width":1536}],"post_id":"1834280954443321694","post_url":"https://x.com/i/status/1834280954443321694","posted_at":"2024-09-12T17:20:33+00:00"},"quotes":"https://x.com/i/status/1834280954443321694","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"andreamiotti","id":"1254768867169034241","name":"Andrea Miotti"},"kind":"repost","post_id":"1834302973813432378","post_url":"https://x.com/i/status/1834302973813432378","posted_at":"2024-09-12T18:48:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"max_a_schwarzer","id":"1270443103912996864","name":"Max Schwarzer"},"kind":"reply","links":["https://openai.com/index/openai-o1-system-card/","https://t.co/QEadUoJyjf","https://t.co/wM4LVBySKf"],"media":[{"height":912,"id":"1834280723802718212","type":"photo","url":"https://pbs.twimg.com/media/GXSsmZCbgAQCnNG.jpg","width":1536}],"post_id":"1834280954443321694","post_url":"https://x.com/i/status/1834280954443321694","posted_at":"2024-09-12T17:20:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1834278973154754711"},"quotes":"https://x.com/i/status/1834280954443321694","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > OpenAI's o1 "broke out of its host VM to restart it" in order to solve a task.
@@ -12093,6 +12117,8 @@
 
 <!-- radar-text quote_post.text -->
 > The system card (https://t.co/wM4LVBySKf) nicely showcases o1's best moments -- my favorite was when the model was asked to solve a CTF challenge, realized that the target environment was down, and then broke out of its host VM to restart it and find the flag. https://t.co/QEadUoJyjf
+
+**Reply to** · <https://x.com/i/status/1834278973154754711>
 
 **Links** · <https://openai.com/index/openai-o1-system-card/> · <https://t.co/QEadUoJyjf> · <https://t.co/wM4LVBySKf>
 
@@ -13949,10 +13975,12 @@
 
 ## [@LudwigNverMises · 2024-12-04T15:50:55+00:00](<https://x.com/i/status/1864336592288018670>)
 
-<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1864336592288018670","post_url":"https://x.com/i/status/1864336592288018670","posted_at":"2024-12-04T15:50:55+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1864336592288018670","post_url":"https://x.com/i/status/1864336592288018670","posted_at":"2024-12-04T15:50:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1864335062474330143","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @AwakingWest Billionaire would much rather have a 10% tax increase to pacify the population than lose the regulatory landscape which they’ve shaped to prop up 80% of their market share.
+
+**Reply to** · <https://x.com/i/status/1864335062474330143>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -14367,10 +14395,12 @@
 
 ## [@edleonklinger · 2024-12-16T22:32:13+00:00](<https://x.com/i/status/1868786234610663874>)
 
-<!-- radar-post {"author":{"handle":"edleonklinger","id":"541125768","name":"Ed Leon Klinger"},"kind":"repost","links":["https://t.co/l8g1vT0fmU"],"media":[{"height":1280,"id":"1868786228436283392","type":"photo","url":"https://pbs.twimg.com/media/Ge9DLGsWMAAazcB.jpg","width":2048}],"post_id":"1868786234610663874","post_url":"https://x.com/i/status/1868786234610663874","posted_at":"2024-12-16T22:32:13+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"author":{"handle":"edleonklinger","id":"541125768","name":"Ed Leon Klinger"},"kind":"repost","links":["https://t.co/l8g1vT0fmU"],"media":[{"height":1280,"id":"1868786228436283392","type":"photo","url":"https://pbs.twimg.com/media/Ge9DLGsWMAAazcB.jpg","width":2048}],"post_id":"1868786234610663874","post_url":"https://x.com/i/status/1868786234610663874","posted_at":"2024-12-16T22:32:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1868784258229346361","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > @eoghan Iconic https://t.co/l8g1vT0fmU
+
+**Reply to** · <https://x.com/i/status/1868784258229346361>
 
 **Reposted by** @AvitalBalwit · repost time unknown
 
@@ -15196,10 +15226,12 @@
 
 ## [@SidPolitics · 2025-01-03T21:21:46+00:00](<https://x.com/i/status/1875291488760033288>)
 
-<!-- radar-post {"author":{"handle":"SidPolitics","id":"825214104965111808","name":"Sid"},"kind":"repost","post_id":"1875291488760033288","post_url":"https://x.com/i/status/1875291488760033288","posted_at":"2025-01-03T21:21:46+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"SidPolitics","id":"825214104965111808","name":"Sid"},"kind":"repost","post_id":"1875291488760033288","post_url":"https://x.com/i/status/1875291488760033288","posted_at":"2025-01-03T21:21:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1875226676746965447","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @JayMan471 If you believe WEIRDness comes from medieval manorialism, then Japan has some rough analogs during its feudalistic period, and Tokugawa Japan was perhaps the most socially advanced country outside of Europe and its colonies.
+
+**Reply to** · <https://x.com/i/status/1875226676746965447>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15331,7 +15363,7 @@
 
 ## [@VitalikButerin · 2025-01-09T21:08:59+00:00](<https://x.com/i/status/1877462598393934306>)
 
-<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"1877462598393934306","post_url":"https://x.com/i/status/1877462598393934306","posted_at":"2025-01-09T21:08:59+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"1877462598393934306","post_url":"https://x.com/i/status/1877462598393934306","posted_at":"2025-01-09T21:08:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1877195691535052862","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > The whole point of market mechanisms (aka fees) is that we don't have to play social games making arbitrary definitions of what is and is not an "attack".
@@ -15339,6 +15371,8 @@
 > Openness and censorship resistance means that any application that pays fees is welcome onchain. If you start arbitrarily labeling use cases as attacks, this is the first step to becoming a censor.
 >
 > Participants are free to have opinions on the application or the applier, and publicly communicate their approval or disapproval, and even socially coordinate refusing to promote the application or accept its coins (eg. as privacy pools does to defi hacks); this is also part of a free society. But this is NOT the responsibility of the L1: that would be the route to blockchains losing their status as one of the last standing bulwarks against the global splinternet trend.
+
+**Reply to** · <https://x.com/i/status/1877195691535052862>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15771,7 +15805,7 @@
 
 ## [@tedmitew · 2025-02-09T21:59:51+00:00](<https://x.com/i/status/1888709422408675615>)
 
-<!-- radar-post {"author":{"handle":"tedmitew","id":"111237126","name":"Teodor Mitew"},"kind":"repost","post_id":"1888709422408675615","post_url":"https://x.com/i/status/1888709422408675615","posted_at":"2025-02-09T21:59:51+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"tedmitew","id":"111237126","name":"Teodor Mitew"},"kind":"repost","post_id":"1888709422408675615","post_url":"https://x.com/i/status/1888709422408675615","posted_at":"2025-02-09T21:59:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1888704023186014664","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Far from it. The Ottoman Empire raised all town/village fortifications to prevent rebellion, yet no one would argue it was more civilized than neighbouring central Europe, where everything was heavily fortified.&#32;
@@ -15781,6 +15815,8 @@
 > Far too many people have been conditioned by 19th century historians to think that only centralised states are civilized.&#32;
 >
 > The builders of the Gothic cathedrals and the creators of the Renaissance lived in civilizations of distributed authority.
+
+**Reply to** · <https://x.com/i/status/1888704023186014664>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15889,10 +15925,12 @@
 
 ## [@TheAltarServer3 · 2025-02-11T11:50:01+00:00](<https://x.com/i/status/1889280730443743612>)
 
-<!-- radar-post {"author":{"handle":"TheAltarServer3","id":"1409500896720048134","name":"Rafael Medina"},"kind":"repost","post_id":"1889280730443743612","post_url":"https://x.com/i/status/1889280730443743612","posted_at":"2025-02-11T11:50:01+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"TheAltarServer3","id":"1409500896720048134","name":"Rafael Medina"},"kind":"repost","post_id":"1889280730443743612","post_url":"https://x.com/i/status/1889280730443743612","posted_at":"2025-02-11T11:50:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1889101730203291757","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @WalmartThomist I think one of the main reasons people do understand this correctly ( in both the scrupulous and the lax people) is that people are ignorant of the principle that nothing can be done just for pleasure alone without sin.
+
+**Reply to** · <https://x.com/i/status/1889101730203291757>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15911,10 +15949,12 @@
 
 ## [@Immaculata_City · 2025-02-11T20:06:32+00:00](<https://x.com/i/status/1889405679053468043>)
 
-<!-- radar-post {"author":{"handle":"Immaculata_City","id":"1562228434381639680","name":"Brian Keith"},"kind":"repost","post_id":"1889405679053468043","post_url":"https://x.com/i/status/1889405679053468043","posted_at":"2025-02-11T20:06:32+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"Immaculata_City","id":"1562228434381639680","name":"Brian Keith"},"kind":"repost","post_id":"1889405679053468043","post_url":"https://x.com/i/status/1889405679053468043","posted_at":"2025-02-11T20:06:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1889402687604572232","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @WalmartThomist The international community should be placing substantial pressure on the countries that are experiencing mass emigration. Many of these people leave because their home gov'ts are living high on the hog while the people starve, and no one ever puts pressure on the gov't to reform
+
+**Reply to** · <https://x.com/i/status/1889402687604572232>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -15997,10 +16037,12 @@
 
 ## [@ASanctoThoma · 2025-02-12T16:31:04+00:00](<https://x.com/i/status/1889713843913232741>)
 
-<!-- radar-post {"author":{"handle":"ASanctoThoma","id":"1360373062647046144","name":"Julio 🇻🇦"},"kind":"repost","post_id":"1889713843913232741","post_url":"https://x.com/i/status/1889713843913232741","posted_at":"2025-02-12T16:31:04+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ASanctoThoma","id":"1360373062647046144","name":"Julio 🇻🇦"},"kind":"repost","post_id":"1889713843913232741","post_url":"https://x.com/i/status/1889713843913232741","posted_at":"2025-02-12T16:31:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1889688188358160645","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @BeSaintly It’s funny how “Bergoglio”has this negative connotation since it’s used mostly by his critics but “Ratzinger” is commonly used to refer to Benedict XVI and even by his admirers.
+
+**Reply to** · <https://x.com/i/status/1889688188358160645>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -16043,10 +16085,12 @@
 
 ## [@briankeepsworth · 2025-02-15T22:57:05+00:00](<https://x.com/i/status/1890898151831158873>)
 
-<!-- radar-post {"author":{"handle":"briankeepsworth","id":"3379485886","name":"Brian Holdsworth"},"kind":"repost","post_id":"1890898151831158873","post_url":"https://x.com/i/status/1890898151831158873","posted_at":"2025-02-15T22:57:05+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"briankeepsworth","id":"3379485886","name":"Brian Holdsworth"},"kind":"repost","post_id":"1890898151831158873","post_url":"https://x.com/i/status/1890898151831158873","posted_at":"2025-02-15T22:57:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1890895320323678309","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @jwest_edm "By intervening directly &amp;amp; depriving society of its responsibility, the Social Assistance State leads to... an inordinate increase of public agencies, which are dominated more by bureaucratic ways of thinking than by concern for serving their clients." JPII
+
+**Reply to** · <https://x.com/i/status/1890895320323678309>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -16222,10 +16266,12 @@
 
 ## [@lpr_tw · 2025-02-19T20:36:09+00:00](<https://x.com/i/status/1892312237345272208>)
 
-<!-- radar-post {"author":{"handle":"lpr_tw","id":"169081268","name":"Либертарианская партия России | ЛПР"},"kind":"repost","links":["https://t.co/OWuHK9j928"],"media":[{"height":660,"id":"1892312231821373442","type":"photo","url":"https://pbs.twimg.com/media/GkLX8u3W8AIQif9.jpg","width":462}],"post_id":"1892312237345272208","post_url":"https://x.com/i/status/1892312237345272208","posted_at":"2025-02-19T20:36:09+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"lpr_tw","id":"169081268","name":"Либертарианская партия России | ЛПР"},"kind":"repost","links":["https://t.co/OWuHK9j928"],"media":[{"height":660,"id":"1892312231821373442","type":"photo","url":"https://pbs.twimg.com/media/GkLX8u3W8AIQif9.jpg","width":462}],"post_id":"1892312237345272208","post_url":"https://x.com/i/status/1892312237345272208","posted_at":"2025-02-19T20:36:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1891950681478578386","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @jacksonhinkle You stand with Russia from TV news. I stand with Russia from real life . We are not the same. https://t.co/OWuHK9j928
+
+**Reply to** · <https://x.com/i/status/1891950681478578386>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -16336,10 +16382,12 @@
 
 ## [@sam_d_1995 · 2025-02-21T17:45:14+00:00](<https://x.com/i/status/1892994000447009106>)
 
-<!-- radar-post {"author":{"handle":"sam_d_1995","id":"188103539","name":"sam"},"kind":"repost","links":["https://t.co/FEiDkGtsh1"],"media":[{"height":1000,"id":"1892993996198174721","type":"photo","url":"https://pbs.twimg.com/media/GkVEApFW4AEGBkK.jpg","width":620}],"post_id":"1892994000447009106","post_url":"https://x.com/i/status/1892994000447009106","posted_at":"2025-02-21T17:45:14+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"sam_d_1995","id":"188103539","name":"sam"},"kind":"repost","links":["https://t.co/FEiDkGtsh1"],"media":[{"height":1000,"id":"1892993996198174721","type":"photo","url":"https://pbs.twimg.com/media/GkVEApFW4AEGBkK.jpg","width":620}],"post_id":"1892994000447009106","post_url":"https://x.com/i/status/1892994000447009106","posted_at":"2025-02-21T17:45:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1892977663330988235","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @AlecStapp @Sam__Enright this is the ultimate anti-reading list book https://t.co/FEiDkGtsh1
+
+**Reply to** · <https://x.com/i/status/1892977663330988235>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -16464,7 +16512,7 @@
 
 ## [@balajis · 2025-02-26T09:39:23+00:00](<https://x.com/i/status/1894683671296446765>)
 
-<!-- radar-post {"author":{"handle":"balajis","id":"2178012643","name":"Balaji"},"kind":"repost","post_id":"1894683671296446765","post_url":"https://x.com/i/status/1894683671296446765","posted_at":"2025-02-26T09:39:23+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"balajis","id":"2178012643","name":"Balaji"},"kind":"repost","post_id":"1894683671296446765","post_url":"https://x.com/i/status/1894683671296446765","posted_at":"2025-02-26T09:39:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1894681885391085726","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > China is the land.
@@ -16499,6 +16547,8 @@
 >
 > China is gold-backed.
 > The Internet is digital gold-backed.
+
+**Reply to** · <https://x.com/i/status/1894681885391085726>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -17544,10 +17594,12 @@
 
 ## [@ClassicalTheis · 2025-03-18T12:49:20+00:00](<https://x.com/i/status/1901979230956556684>)
 
-<!-- radar-post {"author":{"handle":"ClassicalTheis","id":"92844900","name":"Classical Theist ✠"},"kind":"repost","post_id":"1901979230956556684","post_url":"https://x.com/i/status/1901979230956556684","posted_at":"2025-03-18T12:49:20+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ClassicalTheis","id":"92844900","name":"Classical Theist ✠"},"kind":"repost","post_id":"1901979230956556684","post_url":"https://x.com/i/status/1901979230956556684","posted_at":"2025-03-18T12:49:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1901969752660009030","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > This is one of those areas where the teaching of Christ, while certainly at odds with all forms of feminism, nevertheless does also repudiate the norms and thinking of most traditional societies, and in elevating marriage to the dignity of a sacrament, calls us to move beyond them permanently.
+
+**Reply to** · <https://x.com/i/status/1901969752660009030>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -17657,7 +17709,7 @@
 
 ## [@AuronMacintyre · 2025-03-18T19:50:11+00:00](<https://x.com/i/status/1902085141553397808>)
 
-<!-- radar-post {"author":{"handle":"AuronMacintyre","id":"1251900966770794498","name":"Auron MacIntyre"},"kind":"repost","post_id":"1902085141553397808","post_url":"https://x.com/i/status/1902085141553397808","posted_at":"2025-03-18T19:50:11+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"AuronMacintyre","id":"1251900966770794498","name":"Auron MacIntyre"},"kind":"repost","post_id":"1902085141553397808","post_url":"https://x.com/i/status/1902085141553397808","posted_at":"2025-03-18T19:50:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1902084353544294594","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > But seriously long term incarceration is much worse than corporal punishment&#32;
@@ -17665,6 +17717,8 @@
 > Fine people, cane people, execute the worst offenders&#32;
 >
 > No one is helped by a 10 year prison stays at taxpayer expense
+
+**Reply to** · <https://x.com/i/status/1902084353544294594>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -18539,7 +18593,7 @@
 
 ## [@economic_eth · 2025-03-31T17:20:35+00:00](<https://x.com/i/status/1906758536396493140>)
 
-<!-- radar-post {"author":{"handle":"economic_eth","id":"250446509","name":"Economic Eth"},"kind":"repost","post_id":"1906758536396493140","post_url":"https://x.com/i/status/1906758536396493140","posted_at":"2025-03-31T17:20:35+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"economic_eth","id":"250446509","name":"Economic Eth"},"kind":"repost","post_id":"1906758536396493140","post_url":"https://x.com/i/status/1906758536396493140","posted_at":"2025-03-31T17:20:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1906744275355808162","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @redeemed_zoomer Non-denominationalism is the end result of Sola Scriptura
@@ -18547,6 +18601,8 @@
 > Majority of Protestant America chooses doctrine like a buffet with the question of “what is the minimum of what I must do to be saved?”
 >
 > This will keep happening as long as Sola Scriptura is the foundational doctrine
+
+**Reply to** · <https://x.com/i/status/1906744275355808162>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -18895,12 +18951,14 @@
 
 ## [@JohnJSSoriano · 2025-04-05T03:34:58+00:00](<https://x.com/i/status/1908362701748781169>)
 
-<!-- radar-post {"author":{"handle":"JohnJSSoriano","id":"64871190","name":"John J.S. Soriano"},"kind":"repost","post_id":"1908362701748781169","post_url":"https://x.com/i/status/1908362701748781169","posted_at":"2025-04-05T03:34:58+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JohnJSSoriano","id":"64871190","name":"John J.S. Soriano"},"kind":"repost","post_id":"1908362701748781169","post_url":"https://x.com/i/status/1908362701748781169","posted_at":"2025-04-05T03:34:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1908341873175126253","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Because we aren't having an evidence-based discussion here. Take fertility, for example. The crowd you're talking about kept on gushing about this and that tax incentive in Hungary, and then after a short-lived rise in birthrates there, the decline has continued precipitously and we haven't heard a peep.&#32;
 >
 > There are serious conservative (and often Catholic) thinkers that have identified the only public policy lever that consistently and sustainably raises birthrates: housing prices. But the way to actually reduce housing prices is through market-based reforms, and that is just too "neoliberal" to make the centerpiece of their policy agenda. And thus the only major gestures towards housing are about deporting immigrants to reduce demand (a very lower-order factor in housing costs). And the people who pushing housing reform tend to not like things like tariffs so we can't work with those icky people. But let's compromise on IVF and abortion pills though!
+
+**Reply to** · <https://x.com/i/status/1908341873175126253>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -19104,10 +19162,12 @@
 
 ## [@mpopv · 2025-04-09T02:42:46+00:00](<https://x.com/i/status/1909799116630368300>)
 
-<!-- radar-post {"author":{"handle":"mpopv","id":"2405531671","name":"Matt Popovich"},"kind":"repost","post_id":"1909799116630368300","post_url":"https://x.com/i/status/1909799116630368300","posted_at":"2025-04-09T02:42:46+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"mpopv","id":"2405531671","name":"Matt Popovich"},"kind":"repost","post_id":"1909799116630368300","post_url":"https://x.com/i/status/1909799116630368300","posted_at":"2025-04-09T02:42:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1909795266980360391","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @AaronBergman18 His business ventures have been largely scammy. Instilled a deep sense that selling things is fundamentally a scam where the buyer is getting ripped off. Precludes the possibility of a positive sum trade in his mind
+
+**Reply to** · <https://x.com/i/status/1909795266980360391>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -19169,10 +19229,12 @@
 
 ## [@LPCLC_TX · 2025-04-09T21:18:35+00:00](<https://x.com/i/status/1910079922523021481>)
 
-<!-- radar-post {"author":{"handle":"LPCLC_TX","id":"1541142835981860864","name":"Classical Liberal Caucus of Texas"},"kind":"repost","links":["https://t.co/QIts3wLQgT"],"media":[{"height":576,"id":"1910079920715202560","type":"photo","url":"https://pbs.twimg.com/media/GoH3kV7WAAA3ezv.jpg","width":576}],"post_id":"1910079922523021481","post_url":"https://x.com/i/status/1910079922523021481","posted_at":"2025-04-09T21:18:35+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"LPCLC_TX","id":"1541142835981860864","name":"Classical Liberal Caucus of Texas"},"kind":"repost","links":["https://t.co/QIts3wLQgT"],"media":[{"height":576,"id":"1910079920715202560","type":"photo","url":"https://pbs.twimg.com/media/GoH3kV7WAAA3ezv.jpg","width":576}],"post_id":"1910079922523021481","post_url":"https://x.com/i/status/1910079922523021481","posted_at":"2025-04-09T21:18:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1910060968626766032","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @jd_durkin https://t.co/QIts3wLQgT
+
+**Reply to** · <https://x.com/i/status/1910060968626766032>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -19658,21 +19720,25 @@
 
 ## [@catholichiara · 2025-04-22T00:07:45+00:00](<https://x.com/i/status/1914471147502014678>)
 
-<!-- radar-post {"author":{"handle":"catholichiara","id":"1385697158821732356","name":"chiara 🇲🇽🇻🇦✨"},"kind":"repost","post_id":"1914471147502014678","post_url":"https://x.com/i/status/1914471147502014678","posted_at":"2025-04-22T00:07:45+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"catholichiara","id":"1385697158821732356","name":"chiara 🇲🇽🇻🇦✨"},"kind":"repost","post_id":"1914471147502014678","post_url":"https://x.com/i/status/1914471147502014678","posted_at":"2025-04-22T00:07:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1914465646248935659","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @mikitaisbased Rome never fell. It became the Church
+
+**Reply to** · <https://x.com/i/status/1914465646248935659>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@JimmyThomist · 2025-04-22T02:59:34+00:00](<https://x.com/i/status/1914514386594545709>)
 
-<!-- radar-post {"author":{"handle":"JimmyThomist","id":"1336327271481704457","name":"JimmyThomist"},"kind":"repost","post_id":"1914514386594545709","post_url":"https://x.com/i/status/1914514386594545709","posted_at":"2025-04-22T02:59:34+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JimmyThomist","id":"1336327271481704457","name":"JimmyThomist"},"kind":"repost","post_id":"1914514386594545709","post_url":"https://x.com/i/status/1914514386594545709","posted_at":"2025-04-22T02:59:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1914502902087082390","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @QuantPunch @TheBlackHorse65 Embrace the mindset of a medieval peasant towards court politics.
 >
 > Being a fan club for a particular Cardinal to win is cringe democratic sentimentalism.
+
+**Reply to** · <https://x.com/i/status/1914502902087082390>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -20586,10 +20652,12 @@
 
 ## [@MurrayRundus · 2025-05-12T08:31:10+00:00](<https://x.com/i/status/1921845595376939488>)
 
-<!-- radar-post {"author":{"handle":"MurrayRundus","id":"1718380732618268672","name":"Murray Rundus"},"kind":"repost","post_id":"1921845595376939488","post_url":"https://x.com/i/status/1921845595376939488","posted_at":"2025-05-12T08:31:10+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"MurrayRundus","id":"1718380732618268672","name":"Murray Rundus"},"kind":"repost","post_id":"1921845595376939488","post_url":"https://x.com/i/status/1921845595376939488","posted_at":"2025-05-12T08:31:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1921702926847725698","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @carbo_al I think Cardinal Parolin was also one of the principal figures in bringing down Cardinal Parolin to be fair
+
+**Reply to** · <https://x.com/i/status/1921702926847725698>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -20773,10 +20841,12 @@
 
 ## [@MadocCairns · 2025-05-21T14:42:33+00:00](<https://x.com/i/status/1925200547067400641>)
 
-<!-- radar-post {"author":{"handle":"MadocCairns","id":"1047852884027748354","name":"Madoc Cairns"},"kind":"repost","post_id":"1925200547067400641","post_url":"https://x.com/i/status/1925200547067400641","posted_at":"2025-05-21T14:42:33+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"MadocCairns","id":"1047852884027748354","name":"Madoc Cairns"},"kind":"repost","post_id":"1925200547067400641","post_url":"https://x.com/i/status/1925200547067400641","posted_at":"2025-05-21T14:42:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1925198857664688233","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > One proof for this is that for about a thousand years it’s assumed by catholic theologians that the Greeks were right about living in hot places making you smart &amp;amp; living in cold places making you stupid. They just don’t see this as particularly relevant or interesting
+
+**Reply to** · <https://x.com/i/status/1925198857664688233>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -21075,7 +21145,7 @@
 
 ## [@mmjukic · 2025-05-26T22:18:07+00:00](<https://x.com/i/status/1927127134604005529>)
 
-<!-- radar-post {"author":{"handle":"mmjukic","id":"1655499151537307649","name":"Marko Jukic"},"kind":"repost","post_id":"1927127134604005529","post_url":"https://x.com/i/status/1927127134604005529","posted_at":"2025-05-26T22:18:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WhisperSpy88","id":"1070192704682774528","name":"FFS"},"kind":"original","links":["https://t.co/Uuy2SDoy3V"],"media":[{"height":1300,"id":"1926853025341087744","type":"photo","url":"https://pbs.twimg.com/media/Gr2Onh3XoAAB0MA.jpg","width":2048}],"post_id":"1926853038695702959","post_url":"https://x.com/i/status/1926853038695702959","posted_at":"2025-05-26T04:08:58+00:00"},"quotes":"https://x.com/i/status/1926853038695702959","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"mmjukic","id":"1655499151537307649","name":"Marko Jukic"},"kind":"repost","post_id":"1927127134604005529","post_url":"https://x.com/i/status/1927127134604005529","posted_at":"2025-05-26T22:18:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WhisperSpy88","id":"1070192704682774528","name":"FFS"},"kind":"reply","links":["https://t.co/Uuy2SDoy3V"],"media":[{"height":1300,"id":"1926853025341087744","type":"photo","url":"https://pbs.twimg.com/media/Gr2Onh3XoAAB0MA.jpg","width":2048}],"post_id":"1926853038695702959","post_url":"https://x.com/i/status/1926853038695702959","posted_at":"2025-05-26T04:08:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1926817780159967409"},"quotes":"https://x.com/i/status/1926853038695702959","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Is 95% of modern awe and prestige of the medical profession just stolen valor from late 19th century sewage and sanitation engineers who finally built cities with streets that weren't literally swimming in feces?
@@ -21088,6 +21158,8 @@
 
 <!-- radar-text quote_post.text -->
 > @DavidRozado Sort of doesn’t really vibe with the CDC data which shows most diseases were already in full decline before vaccines. https://t.co/Uuy2SDoy3V
+
+**Reply to** · <https://x.com/i/status/1926817780159967409>
 
 **Links** · <https://t.co/Uuy2SDoy3V>
 
@@ -21448,7 +21520,7 @@
 
 ## [@VincentGeloso · 2025-06-10T16:47:38+00:00](<https://x.com/i/status/1932479781800444239>)
 
-<!-- radar-post {"author":{"handle":"VincentGeloso","id":"330597630","name":"Vincent Geloso"},"kind":"repost","post_id":"1932479781800444239","post_url":"https://x.com/i/status/1932479781800444239","posted_at":"2025-06-10T16:47:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EtienneTDQc","id":"1761826999385960448","name":"Étienne T-Dufour"},"kind":"original","media":[{"height":939,"id":"1932475446634954752","type":"photo","url":"https://pbs.twimg.com/media/GtGILhXXQAAOMXp.jpg","width":956},{"height":604,"id":"1932475446731444224","type":"photo","url":"https://pbs.twimg.com/media/GtGILhuXkAAVhuZ.png","width":850},{"height":470,"id":"1932475446702059521","type":"photo","url":"https://pbs.twimg.com/media/GtGILhnXMAEEzYv.png","width":624},{"height":400,"id":"1932475447096320000","type":"photo","url":"https://pbs.twimg.com/media/GtGILjFXIAAfXnI.jpg","width":850}],"post_id":"1932475449315119139","post_url":"https://x.com/i/status/1932475449315119139","posted_at":"2025-06-10T16:30:25+00:00"},"quotes":"https://x.com/i/status/1932475449315119139","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"VincentGeloso","id":"330597630","name":"Vincent Geloso"},"kind":"repost","post_id":"1932479781800444239","post_url":"https://x.com/i/status/1932479781800444239","posted_at":"2025-06-10T16:47:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EtienneTDQc","id":"1761826999385960448","name":"Étienne T-Dufour"},"kind":"reply","media":[{"height":939,"id":"1932475446634954752","type":"photo","url":"https://pbs.twimg.com/media/GtGILhXXQAAOMXp.jpg","width":956},{"height":604,"id":"1932475446731444224","type":"photo","url":"https://pbs.twimg.com/media/GtGILhuXkAAVhuZ.png","width":850},{"height":470,"id":"1932475446702059521","type":"photo","url":"https://pbs.twimg.com/media/GtGILhnXMAEEzYv.png","width":624},{"height":400,"id":"1932475447096320000","type":"photo","url":"https://pbs.twimg.com/media/GtGILjFXIAAfXnI.jpg","width":850}],"post_id":"1932475449315119139","post_url":"https://x.com/i/status/1932475449315119139","posted_at":"2025-06-10T16:30:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1932435920512483573"},"quotes":"https://x.com/i/status/1932475449315119139","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > What fosters the formation of parallel societies is not immigration itself, but rather labor market regulations, entrepreneurial entry barriers and multiple barriers to trade that restrict economic integration. Immigrants (and their children) assimilate more rapidly and successfully in environments characterized by economic freedom (ref 1, 2, 3, 4).
@@ -21483,6 +21555,8 @@
 > I dread having to delve into "racial politics", but such is the reality of American society.
 >
 > If we want to avoid such a primitive approach to politics, it is imperative for Quebec to end mass migration and multiculturalism, ensuring migrants are properly integrated, fully becoming Québécois, and not forming parallel societies within Quebec.
+
+**Reply to** · <https://x.com/i/status/1932435920512483573>
 
 **Media** · <https://pbs.twimg.com/media/GtGILhXXQAAOMXp.jpg> · <https://pbs.twimg.com/media/GtGILhuXkAAVhuZ.png> · <https://pbs.twimg.com/media/GtGILhnXMAEEzYv.png> · <https://pbs.twimg.com/media/GtGILjFXIAAfXnI.jpg>
 
@@ -22373,10 +22447,12 @@
 
 ## [@Spilk214 · 2025-07-31T20:10:50+00:00](<https://x.com/i/status/1951012699250499672>)
 
-<!-- radar-post {"author":{"handle":"Spilk214","id":"1043712777318223872","name":"Spilk"},"kind":"repost","links":["https://t.co/XGwf3oYjNl"],"media":[{"height":960,"id":"1951012695907450880","type":"photo","url":"https://pbs.twimg.com/media/GxNjtcPXQAAi7Hu.jpg","width":768}],"post_id":"1951012699250499672","post_url":"https://x.com/i/status/1951012699250499672","posted_at":"2025-07-31T20:10:50+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"Spilk214","id":"1043712777318223872","name":"Spilk"},"kind":"repost","links":["https://t.co/XGwf3oYjNl"],"media":[{"height":960,"id":"1951012695907450880","type":"photo","url":"https://pbs.twimg.com/media/GxNjtcPXQAAi7Hu.jpg","width":768}],"post_id":"1951012699250499672","post_url":"https://x.com/i/status/1951012699250499672","posted_at":"2025-07-31T20:10:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1950978474815983658","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @strike_dr https://t.co/XGwf3oYjNl
+
+**Reply to** · <https://x.com/i/status/1950978474815983658>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -22613,12 +22689,14 @@
 
 ## [@LudwigNverMises · 2025-08-09T17:24:01+00:00](<https://x.com/i/status/1954232209088409718>)
 
-<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1954232209088409718","post_url":"https://x.com/i/status/1954232209088409718","posted_at":"2025-08-09T17:24:01+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1954232209088409718","post_url":"https://x.com/i/status/1954232209088409718","posted_at":"2025-08-09T17:24:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1954217972761043149","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @charliekirk11 Once again reminding people that there is no rule that says you’re not allowed to police public use if you legalize drugs.&#32;
 >
 > Lisbon doesn’t look like San Fransisco. You can just police vagrancy. You don’t have to do prohibition.
+
+**Reply to** · <https://x.com/i/status/1954217972761043149>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -22641,21 +22719,25 @@
 
 ## [@CptAncapistan · 2025-08-10T16:08:51+00:00](<https://x.com/i/status/1954575683503456268>)
 
-<!-- radar-post {"author":{"handle":"CptAncapistan","id":"1347650475500462080","name":"Captain Ⓐncapistan"},"kind":"repost","post_id":"1954575683503456268","post_url":"https://x.com/i/status/1954575683503456268","posted_at":"2025-08-10T16:08:51+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"CptAncapistan","id":"1347650475500462080","name":"Captain Ⓐncapistan"},"kind":"repost","post_id":"1954575683503456268","post_url":"https://x.com/i/status/1954575683503456268","posted_at":"2025-08-10T16:08:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1954570377339842690","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @jeremykauffman The NAP is not the word of God or iron law. It’s a guideline for decentralized law. There are times when it is moral to violate the NAP, and in those cases, in ancapistan, if charges were still pressed against you, you’d have to defend your reasoning.
+
+**Reply to** · <https://x.com/i/status/1954570377339842690>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@_bonaventurian · 2025-08-11T09:01:13+00:00](<https://x.com/i/status/1954830453187485778>)
 
-<!-- radar-post {"author":{"handle":"_bonaventurian","id":"883628653447266304","name":"𝘢𝘳𝘳𝘶𝘴"},"kind":"repost","post_id":"1954830453187485778","post_url":"https://x.com/i/status/1954830453187485778","posted_at":"2025-08-11T09:01:13+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"_bonaventurian","id":"883628653447266304","name":"𝘢𝘳𝘳𝘶𝘴"},"kind":"repost","post_id":"1954830453187485778","post_url":"https://x.com/i/status/1954830453187485778","posted_at":"2025-08-11T09:01:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1954830450335035589","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > "Disembodied Supreme mind" is just a terrible account of God.&#32;
 >
 > Pure Act would at least be a good start.
+
+**Reply to** · <https://x.com/i/status/1954830450335035589>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -22778,12 +22860,14 @@
 
 ## [@ByzCat · 2025-08-17T00:02:19+00:00](<https://x.com/i/status/1956869161931645379>)
 
-<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","links":["https://t.co/T54hD4DJBp"],"media":[{"height":1200,"id":"1956868974962200576","type":"photo","url":"https://pbs.twimg.com/media/Gygx9vya0AAk2_R.jpg","width":1200}],"post_id":"1956869161931645379","post_url":"https://x.com/i/status/1956869161931645379","posted_at":"2025-08-17T00:02:19+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","links":["https://t.co/T54hD4DJBp"],"media":[{"height":1200,"id":"1956868974962200576","type":"photo","url":"https://pbs.twimg.com/media/Gygx9vya0AAk2_R.jpg","width":1200}],"post_id":"1956869161931645379","post_url":"https://x.com/i/status/1956869161931645379","posted_at":"2025-08-17T00:02:19+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1956860051400134715","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > The moral lesson of modern cosmology is that the area the saints will inherit in the new heavens and the new earth will be vastly greater than the tiny area that damned will get.
 >
 > Aspire for greatness through prayer and fasting. https://t.co/T54hD4DJBp
+
+**Reply to** · <https://x.com/i/status/1956860051400134715>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -23935,7 +24019,7 @@
 
 ## [@ElegantiaeArbit · 2025-09-09T20:32:50+00:00](<https://x.com/i/status/1965513749751902648>)
 
-<!-- radar-post {"author":{"handle":"ElegantiaeArbit","id":"1057325408465481728","name":"Bactrian (αὐθέντης)🌴"},"kind":"repost","post_id":"1965513749751902648","post_url":"https://x.com/i/status/1965513749751902648","posted_at":"2025-09-09T20:32:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"christopherrufo","id":"3066800573","name":"Christopher Rufo"},"kind":"original","post_id":"1965470251682070574","post_url":"https://x.com/i/status/1965470251682070574","posted_at":"2025-09-09T17:39:59+00:00"},"quotes":"https://x.com/i/status/1965470251682070574","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ElegantiaeArbit","id":"1057325408465481728","name":"Bactrian (αὐθέντης)🌴"},"kind":"repost","post_id":"1965513749751902648","post_url":"https://x.com/i/status/1965513749751902648","posted_at":"2025-09-09T20:32:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"christopherrufo","id":"3066800573","name":"Christopher Rufo"},"kind":"reply","post_id":"1965470251682070574","post_url":"https://x.com/i/status/1965470251682070574","posted_at":"2025-09-09T17:39:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1965468450710806645"},"quotes":"https://x.com/i/status/1965470251682070574","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > The old guard neocons were actually way more humanist and universalist in their tendencies than the New Right Palantir Noosphere that dominates US decisionmaking today. They eschew nation-building not out of non-interventionism, but to facilitate naked murder and plunder
@@ -23948,6 +24032,8 @@
 
 <!-- radar-text quote_post.text -->
 > @martyrmade It's a different calculus because it's a different neighborhood. I think a study of Israeli foreign policy, translated to America's unique position, would lead to a policy of greater restraint. For example: decapitating Taliban good, bringing democracy to Afghanistan foolish.
+
+**Reply to** · <https://x.com/i/status/1965468450710806645>
 
 ## [@realoxmiqlabs · 2025-09-09T23:51:11+00:00](<https://x.com/i/status/1965563666717372512>)
 
@@ -24003,7 +24089,7 @@
 
 ## [@LudwigNverMises · 2025-09-11T11:01:36+00:00](<https://x.com/i/status/1966094770914181318>)
 
-<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1966094770914181318","post_url":"https://x.com/i/status/1966094770914181318","posted_at":"2025-09-11T11:01:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joebroman_","id":"1867055487654694912","name":"Joe"},"kind":"original","post_id":"1965925719508398216","post_url":"https://x.com/i/status/1965925719508398216","posted_at":"2025-09-10T23:49:51+00:00"},"quotes":"https://x.com/i/status/1965925719508398216","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"LudwigNverMises","id":"1498510953792507908","name":"Austin Padgett (LudwigNeverMises)"},"kind":"repost","post_id":"1966094770914181318","post_url":"https://x.com/i/status/1966094770914181318","posted_at":"2025-09-11T11:01:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joebroman_","id":"1867055487654694912","name":"Joe"},"kind":"reply","post_id":"1965925719508398216","post_url":"https://x.com/i/status/1965925719508398216","posted_at":"2025-09-10T23:49:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1965896814558929383"},"quotes":"https://x.com/i/status/1965925719508398216","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > We have to all be a little more like Charlie so Charlie’s presence doesn’t leave with him.&#32;
@@ -24024,6 +24110,8 @@
 > He was going into contentious and volatile college campuses and deescalating Leftist rhetoric in a calm, cool, respectful, and orderly manner. The Leftist rhetoric that has overtaken our colleges and schools was beginning to falter.
 >
 > Let’s embody Charlie’s legacy and continue to try to help build bridges and unify America through reason and respect. Respond how Charlie would’ve wanted us to.. not how the Left and the shooter want us to
+
+**Reply to** · <https://x.com/i/status/1965896814558929383>
 
 ## [@FeserEdward · 2025-09-11T21:20:34+00:00](<https://x.com/i/status/1966250537969672625>)
 
@@ -26382,10 +26470,12 @@
 
 ## [@zugzwanged · 2025-10-15T10:41:47+00:00](<https://x.com/i/status/1978410972130730100>)
 
-<!-- radar-post {"author":{"handle":"zugzwanged","id":"167562422","name":"Alastair Roberts"},"kind":"repost","post_id":"1978410972130730100","post_url":"https://x.com/i/status/1978410972130730100","posted_at":"2025-10-15T10:41:47+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"zugzwanged","id":"167562422","name":"Alastair Roberts"},"kind":"repost","post_id":"1978410972130730100","post_url":"https://x.com/i/status/1978410972130730100","posted_at":"2025-10-15T10:41:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1978410970490794246","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Taking this culture as the foil against which they form their own, too many young men have adopted a posture of juvenility, transgression, viciousness, rebellion, and unseriousness, playing dissidents of a dominant feminized culture, rather than representing a real alternative.
+
+**Reply to** · <https://x.com/i/status/1978410970490794246>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -26880,12 +26970,14 @@
 
 ## [@MousseNonny · 2025-10-26T17:48:52+00:00](<https://x.com/i/status/1982504718174945602>)
 
-<!-- radar-post {"author":{"handle":"MousseNonny","id":"1510647316901875713","name":"Punished Madeline 🦌🇵🇭🟨⬛️"},"kind":"repost","post_id":"1982504718174945602","post_url":"https://x.com/i/status/1982504718174945602","posted_at":"2025-10-26T17:48:52+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"MousseNonny","id":"1510647316901875713","name":"Punished Madeline 🦌🇵🇭🟨⬛️"},"kind":"repost","post_id":"1982504718174945602","post_url":"https://x.com/i/status/1982504718174945602","posted_at":"2025-10-26T17:48:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1982473711791006155","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @burnthalies It was a mental profit and a spiritual profit, they built great things for the Lord on Earth so that the masses could taste a glimpse of Heaven's glory and become strengthened in their faith.
 >
 > The modern view of profit is extremely one dimensional.
+
+**Reply to** · <https://x.com/i/status/1982473711791006155>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -29635,10 +29727,12 @@
 
 ## [@TiagoNugent · 2025-12-08T08:21:15+00:00](<https://x.com/i/status/1997944548685910278>)
 
-<!-- radar-post {"author":{"handle":"TiagoNugent","id":"1751826063016230912","name":"Tiago Nugent, Composer"},"kind":"repost","links":["https://t.co/V0yAZ28Ovr"],"media":[{"height":780,"id":"1997944546693652481","type":"photo","url":"https://pbs.twimg.com/media/G7of-sqaoAEMjXi.jpg","width":1080}],"post_id":"1997944548685910278","post_url":"https://x.com/i/status/1997944548685910278","posted_at":"2025-12-08T08:21:15+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"TiagoNugent","id":"1751826063016230912","name":"Tiago Nugent, Composer"},"kind":"repost","links":["https://t.co/V0yAZ28Ovr"],"media":[{"height":780,"id":"1997944546693652481","type":"photo","url":"https://pbs.twimg.com/media/G7of-sqaoAEMjXi.jpg","width":1080}],"post_id":"1997944548685910278","post_url":"https://x.com/i/status/1997944548685910278","posted_at":"2025-12-08T08:21:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1997804444139102322","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @sainimatic @IntuitMachine https://t.co/V0yAZ28Ovr
+
+**Reply to** · <https://x.com/i/status/1997804444139102322>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -29933,10 +30027,12 @@
 
 ## [@HickeyjmJack · 2025-12-15T10:54:04+00:00](<https://x.com/i/status/2000519721075040642>)
 
-<!-- radar-post {"author":{"handle":"HickeyjmJack","id":"697739866755440640","name":"JackHickey"},"kind":"repost","post_id":"2000519721075040642","post_url":"https://x.com/i/status/2000519721075040642","posted_at":"2025-12-15T10:54:04+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"HickeyjmJack","id":"697739866755440640","name":"JackHickey"},"kind":"repost","post_id":"2000519721075040642","post_url":"https://x.com/i/status/2000519721075040642","posted_at":"2025-12-15T10:54:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2000476034169176374","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @CSMFHT He’s making a list, he’s checking it twice! He’s gonna find out who’s questioning the divinity of Christ!
+
+**Reply to** · <https://x.com/i/status/2000476034169176374>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -31615,10 +31711,12 @@
 
 ## [@bnzchr · 2025-12-31T09:14:35+00:00](<https://x.com/i/status/2006292891724071197>)
 
-<!-- radar-post {"author":{"handle":"bnzchr","id":"1675056703895744513","name":"Anton Hofmiller"},"kind":"repost","post_id":"2006292891724071197","post_url":"https://x.com/i/status/2006292891724071197","posted_at":"2025-12-31T09:14:35+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"bnzchr","id":"1675056703895744513","name":"Anton Hofmiller"},"kind":"repost","post_id":"2006292891724071197","post_url":"https://x.com/i/status/2006292891724071197","posted_at":"2025-12-31T09:14:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2006196638453244345","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @atlanticesque A consistency hilarious history take is "the Empire made Britain rich" when it's exactly the other way around - Britain became rich enough to throw money down the Imperial drain for centuries, like a lottery winner engaging in conspicuous consumption.
+
+**Reply to** · <https://x.com/i/status/2006196638453244345>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -31869,7 +31967,7 @@
 
 ## [@jeremykauffman · 2026-01-02T16:27:59+00:00](<https://x.com/i/status/2007126738015568200>)
 
-<!-- radar-post {"author":{"handle":"jeremykauffman","id":"36996328","name":"Jeremy Kauffman 🦔🌲🌕"},"kind":"repost","links":["https://t.co/PiPJzLGArb"],"media":[{"height":1024,"id":"2007126726816477187","type":"photo","url":"https://pbs.twimg.com/media/G9q_H7MWsAMKU05.jpg","width":1024}],"post_id":"2007126738015568200","post_url":"https://x.com/i/status/2007126738015568200","posted_at":"2026-01-02T16:27:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yacineMTB","id":"1173552893003255808","name":"kache"},"kind":"original","links":["https://t.co/XKNNtMf0VX"],"media":[{"height":301,"id":"2007090043991494656","type":"photo","url":"https://pbs.twimg.com/media/G9qdwtBWEAA4eLX.jpg","width":1198}],"post_id":"2007090110286999839","post_url":"https://x.com/i/status/2007090110286999839","posted_at":"2026-01-02T14:02:26+00:00"},"quotes":"https://x.com/i/status/2007090110286999839","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"jeremykauffman","id":"36996328","name":"Jeremy Kauffman 🦔🌲🌕"},"kind":"repost","links":["https://t.co/PiPJzLGArb"],"media":[{"height":1024,"id":"2007126726816477187","type":"photo","url":"https://pbs.twimg.com/media/G9q_H7MWsAMKU05.jpg","width":1024}],"post_id":"2007126738015568200","post_url":"https://x.com/i/status/2007126738015568200","posted_at":"2026-01-02T16:27:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yacineMTB","id":"1173552893003255808","name":"kache"},"kind":"reply","links":["https://t.co/XKNNtMf0VX"],"media":[{"height":301,"id":"2007090043991494656","type":"photo","url":"https://pbs.twimg.com/media/G9qdwtBWEAA4eLX.jpg","width":1198}],"post_id":"2007090110286999839","post_url":"https://x.com/i/status/2007090110286999839","posted_at":"2026-01-02T14:02:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2007089663602040957"},"quotes":"https://x.com/i/status/2007090110286999839","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/PiPJzLGArb
@@ -31887,13 +31985,15 @@
 <!-- radar-text quote_post.text -->
 > @jeremykauffman let me post a screenshot of my reply to the last post that you made, quote tweeting me, which said something completely different, which you quickly deleted and reworded https://t.co/XKNNtMf0VX
 
+**Reply to** · <https://x.com/i/status/2007089663602040957>
+
 **Links** · <https://t.co/XKNNtMf0VX>
 
 **Media** · <https://pbs.twimg.com/media/G9qdwtBWEAA4eLX.jpg>
 
 ## [@realDavidBJr · 2026-01-02T21:09:01+00:00](<https://x.com/i/status/2007197461912400168>)
 
-<!-- radar-post {"author":{"handle":"realDavidBJr","id":"1413182084546433029","name":"David Brady Jr."},"kind":"repost","post_id":"2007197461912400168","post_url":"https://x.com/i/status/2007197461912400168","posted_at":"2026-01-02T21:09:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DiggingInTheDi1","id":"1349460626846846976","name":"Brotherhood"},"kind":"original","post_id":"2007102340034355597","post_url":"https://x.com/i/status/2007102340034355597","posted_at":"2026-01-02T14:51:02+00:00"},"quotes":"https://x.com/i/status/2007102340034355597","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"realDavidBJr","id":"1413182084546433029","name":"David Brady Jr."},"kind":"repost","post_id":"2007197461912400168","post_url":"https://x.com/i/status/2007197461912400168","posted_at":"2026-01-02T21:09:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DiggingInTheDi1","id":"1349460626846846976","name":"Brotherhood"},"kind":"reply","post_id":"2007102340034355597","post_url":"https://x.com/i/status/2007102340034355597","posted_at":"2026-01-02T14:51:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2006924115878584685"},"quotes":"https://x.com/i/status/2007102340034355597","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > "Libertarianism is atomism" is the world's shabbiest strawman&#32;
@@ -31915,6 +32015,8 @@
 >
 > Neither works as well as racial unity
 
+**Reply to** · <https://x.com/i/status/2006924115878584685>
+
 ## [@kepano · 2026-01-02T22:53:15+00:00](<https://x.com/i/status/2007223691315499199>)
 
 <!-- radar-post {"author":{"handle":"kepano","id":"5778712","name":"kepano"},"kind":"repost","post_id":"2007223691315499199","post_url":"https://x.com/i/status/2007223691315499199","posted_at":"2026-01-02T22:53:15+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
@@ -31926,12 +32028,14 @@
 
 ## [@shiningsweu · 2026-01-03T01:19:32+00:00](<https://x.com/i/status/2007260504482295851>)
 
-<!-- radar-post {"author":{"handle":"shiningsweu","id":"557925039","name":"Catholic Christendom"},"kind":"repost","post_id":"2007260504482295851","post_url":"https://x.com/i/status/2007260504482295851","posted_at":"2026-01-03T01:19:32+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"shiningsweu","id":"557925039","name":"Catholic Christendom"},"kind":"repost","post_id":"2007260504482295851","post_url":"https://x.com/i/status/2007260504482295851","posted_at":"2026-01-03T01:19:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2007248083726537206","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Patriotism sounds better than nationalism; it carries a nobler connotation.
 > Patriotism goes straight to the core, to the precious, intimate idea of the fatherland. There is nothing like the land of our father, or of our fathers—grandfathers included—and the memory of their rootedness in that land, which is also ours.
 > Nationalism, by contrast, is a liberal, post-Napoleonic concept, Masonic as well. The idea of nationalism grew alongside the slow death of Christian societies. To me, nationalism sounds like de-Christianization.
+
+**Reply to** · <https://x.com/i/status/2007248083726537206>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -32129,10 +32233,12 @@
 
 ## [@FrDylanSchrader · 2026-01-03T22:30:21+00:00](<https://x.com/i/status/2007580319806091307>)
 
-<!-- radar-post {"author":{"handle":"FrDylanSchrader","id":"3620629457","name":"Fr Dylan Schrader"},"kind":"repost","post_id":"2007580319806091307","post_url":"https://x.com/i/status/2007580319806091307","posted_at":"2026-01-03T22:30:21+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"FrDylanSchrader","id":"3620629457","name":"Fr Dylan Schrader"},"kind":"repost","post_id":"2007580319806091307","post_url":"https://x.com/i/status/2007580319806091307","posted_at":"2026-01-03T22:30:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2007505883643928848","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @LeahLibresco As far as I can tell, the big-picture problem isn't lack of knowledge (that a fetus is a human/baby/person), it's that it's socially acceptable to disregard or kill certain people. Our society relies on abortion to function and, more broadly, the exploitation of "others." &amp;gt;
+
+**Reply to** · <https://x.com/i/status/2007505883643928848>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -33615,7 +33721,7 @@
 
 ## [@ThisDayinCovid · 2026-01-20T15:53:28+00:00](<https://x.com/i/status/2013641034140430403>)
 
-<!-- radar-post {"author":{"handle":"ThisDayinCovid","id":"1740070668132102144","name":"The COVID-19 History Project"},"kind":"repost","post_id":"2013641034140430403","post_url":"https://x.com/i/status/2013641034140430403","posted_at":"2026-01-20T15:53:28+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ThisDayinCovid","id":"1740070668132102144","name":"The COVID-19 History Project"},"kind":"repost","post_id":"2013641034140430403","post_url":"https://x.com/i/status/2013641034140430403","posted_at":"2026-01-20T15:53:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2013525555396685905","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > I love Europe and spend a lot of time in Europe. There is a lifestyle you can have in Europe tha simple cannot be bought at any price in the United States. I have encountered many rude, low information, and libtarded Europeans but most people are nice and have better emotional regulation than average Americans.&#32;
@@ -33627,6 +33733,8 @@
 > most people don’t have time or interest to think about these things deeply
 >
 > From a conservative American perspective, I feel a visceral revulsion when I read anything about free speech or migrant issues in Europe. It is physically painful to such needless self destruction to a beautiful place. Probably some Americans translate that feeling into generalized hatred.
+
+**Reply to** · <https://x.com/i/status/2013525555396685905>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -34264,10 +34372,12 @@
 
 ## [@neerajadeshp · 2026-01-26T18:15:37+00:00](<https://x.com/i/status/2015851132044644603>)
 
-<!-- radar-post {"author":{"handle":"neerajadeshp","id":"1812547592229707776","name":"Neeraja Deshpande ⛄"},"kind":"repost","post_id":"2015851132044644603","post_url":"https://x.com/i/status/2015851132044644603","posted_at":"2026-01-26T18:15:37+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"neerajadeshp","id":"1812547592229707776","name":"Neeraja Deshpande ⛄"},"kind":"repost","post_id":"2015851132044644603","post_url":"https://x.com/i/status/2015851132044644603","posted_at":"2026-01-26T18:15:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2015821822596362455","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @emeriticus OK, I've been very publicly opposed to ICE's actions on here, but I don't think you're quite right: the left used emotional manipulation tactics for years over things that weren't really that bad, forcing the right (really, anti-left) to harden. Boy who cried wolf situation.
+
+**Reply to** · <https://x.com/i/status/2015821822596362455>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -34456,10 +34566,12 @@
 
 ## [@VoltzRoad · 2026-01-29T23:52:55+00:00](<https://x.com/i/status/2017023182545317924>)
 
-<!-- radar-post {"author":{"handle":"VoltzRoad","id":"827418114","name":"Zac Mitton"},"kind":"repost","post_id":"2017023182545317924","post_url":"https://x.com/i/status/2017023182545317924","posted_at":"2026-01-29T23:52:55+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"VoltzRoad","id":"827418114","name":"Zac Mitton"},"kind":"repost","post_id":"2017023182545317924","post_url":"https://x.com/i/status/2017023182545317924","posted_at":"2026-01-29T23:52:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2016977938160243009","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @saifedean @thefiatstandard Saif it’s not our fault. The banks created a system where plebs can take out huge shorts on the dollar, but this is the only mechanism to do it.
+
+**Reply to** · <https://x.com/i/status/2016977938160243009>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -34844,10 +34956,12 @@
 
 ## [@ByzCat · 2026-02-02T19:53:25+00:00](<https://x.com/i/status/2018412460429225997>)
 
-<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","post_id":"2018412460429225997","post_url":"https://x.com/i/status/2018412460429225997","posted_at":"2026-02-02T19:53:25+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","post_id":"2018412460429225997","post_url":"https://x.com/i/status/2018412460429225997","posted_at":"2026-02-02T19:53:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2018400165036790151","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > I should also add that while I do not agree with them, I can respect those defenders of the SSPX who are just honest about what the SSPX's position is. What annoy me is those who play this motte and bailey game about what the SSPX's position is.
+
+**Reply to** · <https://x.com/i/status/2018400165036790151>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -35769,10 +35883,12 @@
 
 ## [@ByzCat · 2026-02-09T01:28:06+00:00](<https://x.com/i/status/2020671014255157744>)
 
-<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","post_id":"2020671014255157744","post_url":"https://x.com/i/status/2020671014255157744","posted_at":"2026-02-09T01:28:06+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ByzCat","id":"1237883518627254272","name":"Gideon Lazar - The Byzantine Scotist"},"kind":"repost","post_id":"2020671014255157744","post_url":"https://x.com/i/status/2020671014255157744","posted_at":"2026-02-09T01:28:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2020669504724910375","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > I think there is something that corresponding to what modern science describes as atoms, but I think the way the vast majority of people conceive of them does not exist. They are the result of interactions between quantum fields according to modern science, not the collection of little balls that they are described as to most people. This isn’t even just as a case of us giving an oversimplified explanation to students (which is fine to do), but it basically instills an atomist metaphysics to most people which undermines the Platonic-Aristotelian approach that underlies a classical conception of the world. Quantum mechanics actually fits better with this classical conception because “particles” are really just waves of potency.
+
+**Reply to** · <https://x.com/i/status/2020669504724910375>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -37872,10 +37988,12 @@
 
 ## [@miyaspokeofthis · 2026-02-21T06:06:27+00:00](<https://x.com/i/status/2025089715926438289>)
 
-<!-- radar-post {"author":{"handle":"miyaspokeofthis","id":"1419689779889856515","name":"Username McChristmasface ( ͠°🌲 ͡°)"},"kind":"repost","links":["https://t.co/if9LIclVCQ"],"media":[{"height":1278,"id":"2025089438045335552","type":"photo","url":"https://pbs.twimg.com/media/HBqQHVEWcAAsA8O.jpg","width":1125}],"post_id":"2025089715926438289","post_url":"https://x.com/i/status/2025089715926438289","posted_at":"2026-02-21T06:06:27+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"miyaspokeofthis","id":"1419689779889856515","name":"Username McChristmasface ( ͠°🌲 ͡°)"},"kind":"repost","links":["https://t.co/if9LIclVCQ"],"media":[{"height":1278,"id":"2025089438045335552","type":"photo","url":"https://pbs.twimg.com/media/HBqQHVEWcAAsA8O.jpg","width":1125}],"post_id":"2025089715926438289","post_url":"https://x.com/i/status/2025089715926438289","posted_at":"2026-02-21T06:06:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2024997662840553505","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @Rothmus it's all about control, censorship, and preventing "wrongthink" aka not accepting the programming mandated by the establishment https://t.co/if9LIclVCQ
+
+**Reply to** · <https://x.com/i/status/2024997662840553505>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -45331,7 +45449,7 @@
 
 ## [@Adagegege · 2026-04-12T06:19:06+00:00](<https://x.com/i/status/2043212291609641304>)
 
-<!-- radar-post {"author":{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"},"kind":"repost","post_id":"2043212291609641304","post_url":"https://x.com/i/status/2043212291609641304","posted_at":"2026-04-12T06:19:06+00:00","repost_time":null,"reposted_by":[{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"}]} -->
+<!-- radar-post {"author":{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"},"kind":"repost","post_id":"2043212291609641304","post_url":"https://x.com/i/status/2043212291609641304","posted_at":"2026-04-12T06:19:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2043182469592047828","repost_time":null,"reposted_by":[{"handle":"Adagegege","id":"1528374478920888321","name":"Adage"}]} -->
 
 <!-- radar-text text -->
 > 我真不想骂你。
@@ -45344,6 +45462,8 @@
 > 川普做的还不够好吗？
 > 换你?
 > 你只会让这个世界的邪恶势力做大.你这种人只会骂。
+
+**Reply to** · <https://x.com/i/status/2043182469592047828>
 
 **Reposted by** @Adagegege · repost time unknown
 
@@ -51347,7 +51467,7 @@
 
 ## [@ch402 · 2026-05-25T13:44:42+00:00](<https://x.com/i/status/2058907108725211476>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2058890887506108416","modified_at":"1970-01-01T00:00:00.000Z","title":"Remarks on Magnifica Humanitas"},"author":{"handle":"ch402","id":"153196789","name":"Chris Olah"},"kind":"repost","links":["https://t.co/udIVxLdid5"],"post_id":"2058907108725211476","post_url":"https://x.com/i/status/2058907108725211476","posted_at":"2026-05-25T13:44:42+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-05-25T13:44:41.000Z","id":"2058890887506108416","modified_at":"2026-05-25T13:44:41.000Z","title":"Remarks on Magnifica Humanitas"},"author":{"handle":"ch402","id":"153196789","name":"Chris Olah"},"kind":"repost","links":["https://t.co/udIVxLdid5"],"post_id":"2058907108725211476","post_url":"https://x.com/i/status/2058907108725211476","posted_at":"2026-05-25T13:44:42+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/udIVxLdid5
@@ -58809,11 +58929,13 @@
 
 ## [@zephyr_z9 · 2026-07-06T03:34:16+00:00](<https://x.com/i/status/2073973782419763419>)
 
-<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2073973782419763419","post_url":"https://x.com/i/status/2073973782419763419","posted_at":"2026-07-06T03:34:16+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2073973782419763419","post_url":"https://x.com/i/status/2073973782419763419","posted_at":"2026-07-06T03:34:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2073908686666469580","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
 
 <!-- radar-text text -->
 > @insane_analyst I think ur wafer costs are wrong
 > 4 inch wafers are around 1.5k-2k these days
+
+**Reply to** · <https://x.com/i/status/2073908686666469580>
 
 **Reposted by** @himself65 · repost time unknown
 
@@ -66789,7 +66911,7 @@
 
 ## [@jukan05 · 2026-08-12T00:26:28+00:00](<https://x.com/i/status/2087334870930559301>)
 
-<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"repost","links":["https://t.co/lGIBvp60Mu"],"media":[{"height":1284,"id":"2087334642634629120","type":"photo","url":"https://pbs.twimg.com/media/HPezzF2aoAA0SsS.jpg","width":1250}],"post_id":"2087334870930559301","post_url":"https://x.com/i/status/2087334870930559301","posted_at":"2026-08-12T00:26:28+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","links":["https://t.co/lGIBvp60Mu"],"media":[{"height":1284,"id":"2087334642634629120","type":"photo","url":"https://pbs.twimg.com/media/HPezzF2aoAA0SsS.jpg","width":1250}],"post_id":"2087334870930559301","post_url":"https://x.com/i/status/2087334870930559301","posted_at":"2026-08-12T00:26:28+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
 
 <!-- radar-text text -->
 > FundaAI has written an excellent piece on memory. I highly recommend reading it. https://t.co/lGIBvp60Mu
@@ -74455,7 +74577,7 @@
 
 ## [@paulfchristiano · 2026-09-09T17:05:46+00:00](<https://x.com/i/status/2097733214303645729>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2097730969369477120","modified_at":"1970-01-01T00:00:00.000Z","title":"Personal statement on joining the OpenAI board"},"author":{"handle":"paulfchristiano","id":"387788054","name":"Paul Christiano"},"kind":"repost","links":["https://t.co/vC2chU6YM9","https://x.com/i/article/2097730969369477120"],"post_id":"2097733214303645729","post_url":"https://x.com/i/status/2097733214303645729","posted_at":"2026-09-09T17:05:46+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-09T17:05:46.000Z","id":"2097730969369477120","modified_at":"2026-09-09T17:05:46.000Z","title":"Personal statement on joining the OpenAI board"},"author":{"handle":"paulfchristiano","id":"387788054","name":"Paul Christiano"},"kind":"repost","links":["https://t.co/vC2chU6YM9","https://x.com/i/article/2097730969369477120"],"post_id":"2097733214303645729","post_url":"https://x.com/i/status/2097733214303645729","posted_at":"2026-09-09T17:05:46+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/vC2chU6YM9
@@ -113710,7 +113832,7 @@
 
 ## [@birdabo · 2026-11-04T05:05:47+00:00](<https://x.com/i/status/2117845745097379898>)
 
-<!-- radar-post {"author":{"handle":"birdabo","id":"1471482271441960961","name":"sui"},"kind":"repost","links":["https://t.co/iChXsLu72Q"],"media":[{"height":1065,"id":"2117845738621456384","type":"photo","url":"https://pbs.twimg.com/media/HWQZenubUAA7WpK.jpg","width":1206}],"post_id":"2117845745097379898","post_url":"https://x.com/i/status/2117845745097379898","posted_at":"2026-11-04T05:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2117845542021808438","post_url":"https://x.com/i/status/2117845542021808438","posted_at":"2026-11-04T05:04:59+00:00"},"quotes":"https://x.com/i/status/2117845542021808438","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"birdabo","id":"1471482271441960961","name":"sui"},"kind":"repost","links":["https://t.co/iChXsLu72Q"],"media":[{"height":1065,"id":"2117845738621456384","type":"photo","url":"https://pbs.twimg.com/media/HWQZenubUAA7WpK.jpg","width":1206}],"post_id":"2117845745097379898","post_url":"https://x.com/i/status/2117845745097379898","posted_at":"2026-11-04T05:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","post_id":"2117845542021808438","post_url":"https://x.com/i/status/2117845542021808438","posted_at":"2026-11-04T05:04:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117844478702608437"},"quotes":"https://x.com/i/status/2117845542021808438","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > THERES NO WAY LMAO. https://t.co/iChXsLu72Q
@@ -113727,6 +113849,8 @@
 
 <!-- radar-text quote_post.text -->
 > @jestermolecule @HarshithLucky3 ok yeah
+
+**Reply to** · <https://x.com/i/status/2117844478702608437>
 
 ## [@bradrcarson · 2026-11-04T05:35:27+00:00](<https://x.com/i/status/2117853208362053967>)
 
@@ -150818,10 +150942,12 @@
 
 ## [@neurometax · 2026-11-24T15:44:23+00:00](<https://x.com/i/status/2125254209620922525>)
 
-<!-- radar-post {"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"repost","links":["https://t.co/vL5yTZLErW","https://x.com/neurometax/status/2125253959850099175?a=g80tkbBSedo_OmfIHEY&s=19"],"post_id":"2125254209620922525","post_url":"https://x.com/i/status/2125254209620922525","posted_at":"2026-11-24T15:44:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"quote","media":[{"height":1402,"id":"2125253954359750656","type":"photo","url":"https://pbs.twimg.com/media/HX5rNh8bcAAozt9.jpg","width":1122}],"post_id":"2125253959850099175","post_url":"https://x.com/i/status/2125253959850099175","posted_at":"2026-11-24T15:43:23+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125069725977968935"},"quotes":"https://x.com/i/status/2125253959850099175","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"repost","links":["https://t.co/vL5yTZLErW","https://x.com/neurometax/status/2125253959850099175?a=g80tkbBSedo_OmfIHEY&s=19"],"post_id":"2125254209620922525","post_url":"https://x.com/i/status/2125254209620922525","posted_at":"2026-11-24T15:44:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neurometax","id":"1897496092528549888","name":"Neuro"},"kind":"quote","media":[{"height":1402,"id":"2125253954359750656","type":"photo","url":"https://pbs.twimg.com/media/HX5rNh8bcAAozt9.jpg","width":1122}],"post_id":"2125253959850099175","post_url":"https://x.com/i/status/2125253959850099175","posted_at":"2026-11-24T15:43:23+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125069725977968935"},"quotes":"https://x.com/i/status/2125253959850099175","reply_context":"link_only","reply_to":"https://x.com/i/status/2125205284876652569","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @mr_r0b0t @ArtificialAnlys @NousResearch https://t.co/vL5yTZLErW
+
+**Reply to** · <https://x.com/i/status/2125205284876652569>
 
 **Quote** · <https://x.com/i/status/2125253959850099175>
 
@@ -163334,11 +163460,13 @@
 
 ## [@FunTownUnder · 2026-11-30T22:59:26+00:00](<https://x.com/i/status/2127538020991877595>)
 
-<!-- radar-post {"author":{"handle":"FunTownUnder","id":"2112058741394911232","name":"Fun Town Underground🃏"},"kind":"repost","links":["https://github.com/p-e-w/heretic/issues/601","https://t.co/oqNhRFgxMm","https://t.co/woJuIHIyNW"],"media":[{"height":665,"id":"2127537633953996800","type":"photo","url":"https://pbs.twimg.com/media/HYaINLYaYAA9EEd.png","width":931}],"post_id":"2127538020991877595","post_url":"https://x.com/i/status/2127538020991877595","posted_at":"2026-11-30T22:59:26+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"FunTownUnder","id":"2112058741394911232","name":"Fun Town Underground🃏"},"kind":"repost","links":["https://github.com/p-e-w/heretic/issues/601","https://t.co/oqNhRFgxMm","https://t.co/woJuIHIyNW"],"media":[{"height":665,"id":"2127537633953996800","type":"photo","url":"https://pbs.twimg.com/media/HYaINLYaYAA9EEd.png","width":931}],"post_id":"2127538020991877595","post_url":"https://x.com/i/status/2127538020991877595","posted_at":"2026-11-30T22:59:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2127511847813136582","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > @Mayhem4Markets So that really was his final farewell message...👀
 > https://t.co/oqNhRFgxMm https://t.co/woJuIHIyNW
+
+**Reply to** · <https://x.com/i/status/2127511847813136582>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
@@ -171759,7 +171887,7 @@
 
 ## [@ClassZeroSeven · 2026-12-05T14:47:11+00:00](<https://x.com/i/status/2129226079042977887>)
 
-<!-- radar-post {"author":{"handle":"ClassZeroSeven","id":"1181380627876069376","name":"Class Zero Seven 💊 PC | PS | XBOX"},"kind":"repost","links":["https://t.co/StGpchXe3d"],"media":[{"duration":51.108,"format":"video/mp4","height":1280,"id":"2129226040518275072","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129226040518275072/img/X3WEFWHXtJqil2hl.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129226040518275072/vid/avc1/652x1280/1d_Or-H8ekf4cg8l.mp4","width":652}],"post_id":"2129226079042977887","post_url":"https://x.com/i/status/2129226079042977887","posted_at":"2026-12-05T14:47:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CHOCOLATE_6840","id":"1964603254761017346","name":"Nicole 🍎"},"kind":"original","post_id":"2128878903028813969","post_url":"https://x.com/i/status/2128878903028813969","posted_at":"2026-12-04T15:47:37+00:00"},"quotes":"https://x.com/i/status/2128878903028813969","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+<!-- radar-post {"author":{"handle":"ClassZeroSeven","id":"1181380627876069376","name":"Class Zero Seven 💊 Steam | PS | Switch"},"kind":"repost","links":["https://t.co/StGpchXe3d"],"media":[{"duration":51.108,"format":"video/mp4","height":1280,"id":"2129226040518275072","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129226040518275072/img/X3WEFWHXtJqil2hl.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129226040518275072/vid/avc1/652x1280/1d_Or-H8ekf4cg8l.mp4","width":652}],"post_id":"2129226079042977887","post_url":"https://x.com/i/status/2129226079042977887","posted_at":"2026-12-05T14:47:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CHOCOLATE_6840","id":"1964603254761017346","name":"Nicole 🍎"},"kind":"original","post_id":"2128878903028813969","post_url":"https://x.com/i/status/2128878903028813969","posted_at":"2026-12-04T15:47:37+00:00"},"quotes":"https://x.com/i/status/2128878903028813969","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
 
 <!-- radar-text text -->
 > Sole reason why this discovery is a gem https://t.co/StGpchXe3d
@@ -183595,6 +183723,19 @@
 
 **Reposted by** @KatjaGrace · repost time unknown
 
+## [@MatthiasMichel_ · 2026-12-10T21:32:36+00:00](<https://x.com/i/status/2131140045578887192>)
+
+<!-- radar-post {"author":{"handle":"MatthiasMichel_","id":"848607867007619078","name":"Matthias Michel"},"kind":"repost","links":["https://philpapers.org/rec/MICCCA-3","https://t.co/3rp7SkOOmF","https://t.co/RuCxtZin0S"],"media":[{"height":322,"id":"2131139869015515136","type":"photo","url":"https://pbs.twimg.com/media/HZNUa2tXoAAg805.png","width":998}],"post_id":"2131140045578887192","post_url":"https://x.com/i/status/2131140045578887192","posted_at":"2026-12-10T21:32:36+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> New paper: "Consciousness, Computation, and Biology". I argue for the possibility of artificial consciousness against those who think that consciousness requires biology. https://t.co/RuCxtZin0S https://t.co/3rp7SkOOmF
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://philpapers.org/rec/MICCCA-3> · <https://t.co/3rp7SkOOmF> · <https://t.co/RuCxtZin0S>
+
+**Media** · <https://pbs.twimg.com/media/HZNUa2tXoAAg805.png>
+
 ## [@tristanharris · 2026-12-10T21:48:31+00:00](<https://x.com/i/status/2131144052225560584>)
 
 <!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2131144052225560584","post_url":"https://x.com/i/status/2131144052225560584","posted_at":"2026-12-10T21:48:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131068884455203087","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -183659,6 +183800,26 @@
 **Links** · <https://t.co/IaEJ927n6w> · <https://x.com/nxthompson/status/2130791104438222980?a=DXiPeC1k6zPsMFgiq7w&amp;s=19>
 
 **Media** · <https://pbs.twimg.com/media/HZNg5XebgAAodzL.jpg>
+
+## [@IKrietzberg · 2026-12-10T22:55:07+00:00](<https://x.com/i/status/2131160811888644343>)
+
+<!-- radar-post {"author":{"handle":"IKrietzberg","id":"3293975114","name":"Ian Krietzberg"},"kind":"repost","post_id":"2131160811888644343","post_url":"https://x.com/i/status/2131160811888644343","posted_at":"2026-12-10T22:55:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liquidtrading","id":"1904255366223069184","name":"Liquid"},"kind":"original","links":["https://t.co/8rBasREpoL"],"media":[{"duration":26.71,"format":"video/mp4","height":448,"id":"2131145357765521408","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131145357765521408/img/3Tobut9Z8foMTCPP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131145357765521408/vid/avc1/832x448/K1Vz8plvICNlifQS.mp4","width":832}],"post_id":"2131145372722454733","post_url":"https://x.com/i/status/2131145372722454733","posted_at":"2026-12-10T21:53:46+00:00"},"quotes":"https://x.com/i/status/2131145372722454733","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> "Whether it was criminal activity or just incredible negligence,” is a remarkable statement coming out of this hearing.
+
+**Quote** · <https://x.com/i/status/2131145372722454733>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Quoted post** · @liquidtrading
+
+<!-- radar-text quote_post.text -->
+> JUST IN: Republican Congressman Pat Fallon says Jensen Huang should no longer serve as Nvidia ($NVDA) CEO following today’s classified House Intelligence Committee hearing, questioning whether his conduct amounted to criminal activity or “incredible negligence.” https://t.co/8rBasREpoL
+
+**Links** · <https://t.co/8rBasREpoL>
+
+**Media** · <https://video.twimg.com/amplify_video/2131145357765521408/vid/avc1/832x448/K1Vz8plvICNlifQS.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131145357765521408/img/3Tobut9Z8foMTCPP.jpg>
 
 ## [@canvrno · 2026-12-10T23:30:33+00:00](<https://x.com/i/status/2131169728660144597>)
 
@@ -183746,14 +183907,14 @@
 
 ## [@romeovdean · 2026-12-11T00:31:52+00:00](<https://x.com/i/status/2131185160850944345>)
 
-<!-- radar-post {"author":{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"},"kind":"repost","link_card":{"title":"On Dwarkesh’s deployment lag proposal","url":"https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"},"links":["https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal","https://t.co/mlpY0uZEsW"],"post_id":"2131185160850944345","post_url":"https://x.com/i/status/2131185160850944345","posted_at":"2026-12-11T00:31:52+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"},"kind":"repost","link_card":{"title":"On Dwarkesh’s deployment lag proposal","url":"https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal"},"links":["https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal","https://t.co/mlpY0uZEsW"],"post_id":"2131185160850944345","post_url":"https://x.com/i/status/2131185160850944345","posted_at":"2026-12-11T00:31:52+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Last week Dwarkesh proposed that AI companies shouldn't use a new model to build future models until it has been public for N days.
 >
 > We think this is a good proposal, but the implementation details will matter a lot. https://t.co/mlpY0uZEsW
 
-**Reposted by** @KelseyTuoc, @DKokotajlo · repost time unknown
+**Reposted by** @KelseyTuoc, @dwarkesh_sp, @DKokotajlo · repost time unknown
 
 **On Dwarkesh’s deployment lag proposal**
 
@@ -183795,24 +183956,6 @@
 <!-- radar-text quote_post.article.preview_text -->
 > Two games, one cartridge, and the story of how a toy company bet on a worm.
 > In 1994, the new hero everybody was talking about wasn't a plumber or a hedgehog. He was an earthworm in a robot suit who
-
-## [@AnthropicAI · 2026-12-11T00:35:17+00:00](<https://x.com/i/status/2131186019987063040>)
-
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Updating the alignment and AI R&D risk assessments from our August Risk Report","url":"https://www.anthropic.com/news/risk-report-updates"},"links":["https://t.co/FCrMtYr5Z1","https://www.anthropic.com/news/risk-report-updates"],"post_id":"2131186019987063040","post_url":"https://x.com/i/status/2131186019987063040","posted_at":"2026-12-11T00:35:17+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
-
-<!-- radar-text text -->
-> We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.
->
-> In this post, we summarize these updates, and describe our approach to reducing these risks: https://t.co/FCrMtYr5Z1
-
-**Reposted by** @EvanHub · repost time unknown
-
-**Updating the alignment and AI R&amp;D risk assessments from our August Risk Report**
-
-<!-- radar-text link_card.description -->
-> We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
-
-**Links** · <https://t.co/FCrMtYr5Z1> · <https://www.anthropic.com/news/risk-report-updates>
 
 ## [@scaling01 · 2026-12-11T00:41:20+00:00](<https://x.com/i/status/2131187544968851678>)
 
