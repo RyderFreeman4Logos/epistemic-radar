@@ -31068,7 +31068,7 @@
 
 ## [@linmaomao2020 · 2025-12-27T19:32:05+00:00](<https://x.com/i/status/2004998741489815829>)
 
-<!-- radar-post {"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"repost","post_id":"2004998741489815829","post_url":"https://x.com/i/status/2004998741489815829","posted_at":"2025-12-27T19:32:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"miya66835508","id":"1148854762051256320","name":"子江"},"kind":"original","post_id":"2004986569154068947","post_url":"https://x.com/i/status/2004986569154068947","posted_at":"2025-12-27T18:43:43+00:00"},"quotes":"https://x.com/i/status/2004986569154068947","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"repost","post_id":"2004998741489815829","post_url":"https://x.com/i/status/2004998741489815829","posted_at":"2025-12-27T19:32:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"miya66835508","id":"1148854762051256320","name":"子江"},"kind":"reply","post_id":"2004986569154068947","post_url":"https://x.com/i/status/2004986569154068947","posted_at":"2025-12-27T18:43:43+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2004625404678824318"},"quotes":"https://x.com/i/status/2004986569154068947","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 年轻女人不要去同情任何老女人，任何时候，甭管女人多大岁数了，只要她能醒过来，都不至于走到最后，叫天天不灵。
@@ -31088,6 +31088,8 @@
 > 我都驚訝了，那你出門不覺得不方便嗎？
 > 她說有老公接送啊
 > 我就很想說這句話，那你老公如果掛了怎麼辦？
+
+**Reply to** · <https://x.com/i/status/2004625404678824318>
 
 ## [@Xianzhong_1953 · 2025-12-28T00:09:55+00:00](<https://x.com/i/status/2005068661498020195>)
 
@@ -31218,7 +31220,7 @@
 
 ## [@zhu0588 · 2025-12-28T19:19:05+00:00](<https://x.com/i/status/2005357858838438011>)
 
-<!-- radar-post {"author":{"handle":"zhu0588","id":"2853407766","name":"朱韵和"},"kind":"repost","post_id":"2005357858838438011","post_url":"https://x.com/i/status/2005357858838438011","posted_at":"2025-12-28T19:19:05+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2005333745377607680","modified_at":"1970-01-01T00:00:00.000Z","title":"154位诺奖得主救不了一个刘晓波"},"author":{"handle":"5xyxh","id":"989412204863787010","name":"新高地"},"kind":"original","links":["https://t.co/iGVC7y92lL"],"post_id":"2005335798392999968","post_url":"https://x.com/i/status/2005335798392999968","posted_at":"2025-12-28T17:51:26+00:00"},"quotes":"https://x.com/i/status/2005335798392999968","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"zhu0588","id":"2853407766","name":"朱韵和"},"kind":"repost","post_id":"2005357858838438011","post_url":"https://x.com/i/status/2005357858838438011","posted_at":"2025-12-28T19:19:05+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2025-12-28T17:51:26.000Z","id":"2005333745377607680","modified_at":"2025-12-28T17:51:26.000Z","title":"154位诺奖得主救不了一个刘晓波"},"author":{"handle":"5xyxh","id":"989412204863787010","name":"新高地"},"kind":"original","links":["https://t.co/iGVC7y92lL"],"post_id":"2005335798392999968","post_url":"https://x.com/i/status/2005335798392999968","posted_at":"2025-12-28T17:51:26+00:00"},"quotes":"https://x.com/i/status/2005335798392999968","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 刘小波之死，是胡锦涛与习近平犯下的血债。
@@ -34131,7 +34133,7 @@
 
 ## [@CHENWEIMING2017 · 2026-01-23T17:01:41+00:00](<https://x.com/i/status/2014745365552250932>)
 
-<!-- radar-post {"author":{"handle":"CHENWEIMING2017","id":"911289055299592200","name":"陈维明Weiming Chen"},"kind":"repost","post_id":"2014745365552250932","post_url":"https://x.com/i/status/2014745365552250932","posted_at":"2026-01-23T17:01:41+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2014398855882661889","modified_at":"1970-01-01T00:00:00.000Z","title":"器官活摘合法化比计划生育更可怕"},"author":{"handle":"5xyxh","id":"989412204863787010","name":"新高地"},"kind":"original","links":["https://t.co/LBezyyAoHS"],"post_id":"2014401057267363856","post_url":"https://x.com/i/status/2014401057267363856","posted_at":"2026-01-22T18:13:32+00:00"},"quotes":"https://x.com/i/status/2014401057267363856","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"CHENWEIMING2017","id":"911289055299592200","name":"陈维明Weiming Chen"},"kind":"repost","post_id":"2014745365552250932","post_url":"https://x.com/i/status/2014745365552250932","posted_at":"2026-01-23T17:01:41+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-01-22T18:13:32.000Z","id":"2014398855882661889","modified_at":"2026-01-22T18:13:32.000Z","title":"器官活摘合法化比计划生育更可怕"},"author":{"handle":"5xyxh","id":"989412204863787010","name":"新高地"},"kind":"original","links":["https://t.co/LBezyyAoHS"],"post_id":"2014401057267363856","post_url":"https://x.com/i/status/2014401057267363856","posted_at":"2026-01-22T18:13:32+00:00"},"quotes":"https://x.com/i/status/2014401057267363856","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 第三种中共病毒正在蔓延中国
@@ -35239,10 +35241,12 @@
 
 ## [@CharlesJHChen · 2026-02-04T22:58:04+00:00](<https://x.com/i/status/2019183703478718889>)
 
-<!-- radar-post {"author":{"handle":"CharlesJHChen","id":"3690075618","name":"Charles"},"kind":"repost","links":["https://t.co/mdA2TqNSuj","https://x.com/charlesjhchen/status/2018932654364864566"],"post_id":"2019183703478718889","post_url":"https://x.com/i/status/2019183703478718889","posted_at":"2026-02-04T22:58:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CharlesJHChen","id":"3690075618","name":"Charles"},"kind":"original","links":["https://t.co/nHwLAMpO5Z"],"media":[{"height":1152,"id":"2018932648274788352","type":"photo","url":"https://pbs.twimg.com/media/HASwi_3bgAABZpw.jpg","width":1170},{"height":782,"id":"2018932648266412032","type":"photo","url":"https://pbs.twimg.com/media/HASwi_1bsAA3hS1.jpg","width":1170},{"height":601,"id":"2018932648249593856","type":"photo","url":"https://pbs.twimg.com/media/HASwi_xbEAA_hTu.jpg","width":1125},{"height":1388,"id":"2018932648291516416","type":"photo","url":"https://pbs.twimg.com/media/HASwi_7awAA4oIB.jpg","width":1170}],"post_id":"2018932654364864566","post_url":"https://x.com/i/status/2018932654364864566","posted_at":"2026-02-04T06:20:29+00:00"},"quotes":"https://x.com/i/status/2018932654364864566","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"CharlesJHChen","id":"3690075618","name":"Charles"},"kind":"repost","links":["https://t.co/mdA2TqNSuj","https://x.com/charlesjhchen/status/2018932654364864566"],"post_id":"2019183703478718889","post_url":"https://x.com/i/status/2019183703478718889","posted_at":"2026-02-04T22:58:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CharlesJHChen","id":"3690075618","name":"Charles"},"kind":"reply","links":["https://t.co/nHwLAMpO5Z"],"media":[{"height":1152,"id":"2018932648274788352","type":"photo","url":"https://pbs.twimg.com/media/HASwi_3bgAABZpw.jpg","width":1170},{"height":782,"id":"2018932648266412032","type":"photo","url":"https://pbs.twimg.com/media/HASwi_1bsAA3hS1.jpg","width":1170},{"height":601,"id":"2018932648249593856","type":"photo","url":"https://pbs.twimg.com/media/HASwi_xbEAA_hTu.jpg","width":1125},{"height":1388,"id":"2018932648291516416","type":"photo","url":"https://pbs.twimg.com/media/HASwi_7awAA4oIB.jpg","width":1170}],"post_id":"2018932654364864566","post_url":"https://x.com/i/status/2018932654364864566","posted_at":"2026-02-04T06:20:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2018787754596008160"},"quotes":"https://x.com/i/status/2018932654364864566","reply_context":"link_only","reply_to":"https://x.com/i/status/2019158358784196793","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @mubeitech https://t.co/mdA2TqNSuj
+
+**Reply to** · <https://x.com/i/status/2019158358784196793>
 
 **Quote** · <https://x.com/i/status/2018932654364864566>
 
@@ -35254,6 +35258,8 @@
 
 <!-- radar-text quote_post.text -->
 > @usa912152217 確切中文名字：祝加貝！Jiabei Zhu, Jesse Zhu曾用化名何強 Qiang He, David He. 甚至其他化名⋯⋯其父祝總驤，母朱蓬第 https://t.co/nHwLAMpO5Z
+
+**Reply to** · <https://x.com/i/status/2018787754596008160>
 
 **Links** · <https://t.co/nHwLAMpO5Z>
 
@@ -36794,12 +36800,14 @@
 
 ## [@ZhanSu12 · 2026-02-13T03:08:14+00:00](<https://x.com/i/status/2022145764370354305>)
 
-<!-- radar-post {"author":{"handle":"ZhanSu12","id":"1324220055551238145","name":"zhsbsu"},"kind":"repost","post_id":"2022145764370354305","post_url":"https://x.com/i/status/2022145764370354305","posted_at":"2026-02-13T03:08:14+00:00","repost_time":null,"reposted_by":[{"handle":"mm_panorama","id":"224043920","name":"MM Panorama"}]} -->
+<!-- radar-post {"author":{"handle":"ZhanSu12","id":"1324220055551238145","name":"zhsbsu"},"kind":"repost","post_id":"2022145764370354305","post_url":"https://x.com/i/status/2022145764370354305","posted_at":"2026-02-13T03:08:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2022121813007118737","repost_time":null,"reposted_by":[{"handle":"mm_panorama","id":"224043920","name":"MM Panorama"}]} -->
 
 <!-- radar-text text -->
 > 套用王志安最近論述的邏輯，央視的體制內台聘員工，想見是最有底線的，因為有組織架構和規則約束。不像王局志安這种組聘的，為了利益，可以毫無底線。如果讓王局志安這種人掌握了媒體工具，那做出來的東西，肯定要比央視的，還要毒害中國受眾一百倍。（看看，他連官都先給自己封好了，內心的渴望可見一斑）
 > 以上是王志安的邏輯，組聘和部聘，在我看來就是不平等勞動契約，根本就不該存在。而一個人，一個受僱者，更不應該因為應徵渠道的不同，而被劃為三六九等。引申到每個人，平等對待就是底線。恰恰王局志安本來是集體不平等制度的個體受害者，卻處處在自己做的所謂新聞調查中，表現出慕強的，漠視弱勢人群的，集體主義敘事的心態。堪比奴隸出身的奴隸主管家，對待眼中的下人，更變本加厲。
 > 不想寫成長文，他不配。最後拋磚引玉結尾此推，這大抵是與他從小是被拐賣媽媽生養的有關係。佛洛伊德，又勝一局（非王局的局）。
+
+**Reply to** · <https://x.com/i/status/2022121813007118737>
 
 **Reposted by** @mm_panorama · repost time unknown
 
@@ -44478,7 +44486,7 @@
 
 ## [@MKinniment · 2026-04-03T19:06:11+00:00](<https://x.com/i/status/2040143847075016894>)
 
-<!-- radar-post {"author":{"handle":"MKinniment","id":"977207240083099649","name":"Megan Kinniment"},"kind":"repost","post_id":"2040143847075016894","post_url":"https://x.com/i/status/2040143847075016894","posted_at":"2026-04-03T19:06:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","links":["https://t.co/sKPiB6TrcY"],"media":[{"height":1549,"id":"2039740722455183360","type":"photo","url":"https://pbs.twimg.com/media/HE6dYUvXAAAP35C.jpg","width":1544}],"post_id":"2039749648626196658","post_url":"https://x.com/i/status/2039749648626196658","posted_at":"2026-04-02T16:59:47+00:00"},"quotes":"https://x.com/i/status/2039749648626196658","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"MKinniment","id":"977207240083099649","name":"Megan Kinniment"},"kind":"repost","post_id":"2040143847075016894","post_url":"https://x.com/i/status/2040143847075016894","posted_at":"2026-04-03T19:06:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"reply","links":["https://t.co/sKPiB6TrcY"],"media":[{"height":1549,"id":"2039740722455183360","type":"photo","url":"https://pbs.twimg.com/media/HE6dYUvXAAAP35C.jpg","width":1544}],"post_id":"2039749648626196658","post_url":"https://x.com/i/status/2039749648626196658","posted_at":"2026-04-02T16:59:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2039749646008959137"},"quotes":"https://x.com/i/status/2039749648626196658","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > I wonder what would happen if we let the models apply steering vectors to themselves?
@@ -44491,6 +44499,8 @@
 
 <!-- radar-text quote_post.text -->
 > For example, we gave Claude an impossible programming task. It kept trying and failing; with each attempt, the “desperate” vector activated more strongly. This led it to cheat the task with a hacky solution that passes the tests but violates the spirit of the assignment. https://t.co/sKPiB6TrcY
+
+**Reply to** · <https://x.com/i/status/2039749646008959137>
 
 **Links** · <https://t.co/sKPiB6TrcY>
 
@@ -77875,7 +77885,7 @@
 
 ## [@DavidSKrueger · 2026-09-13T14:54:10+00:00](<https://x.com/i/status/2099149647382270037>)
 
-<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","links":["https://t.co/uJlzcP508M","https://therealartificialintelligence.substack.com/p/but-have-the-weights-left-the-server"],"post_id":"2099149647382270037","post_url":"https://x.com/i/status/2099149647382270037","posted_at":"2026-09-13T14:54:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2093905218836758715","post_url":"https://x.com/i/status/2093905218836758715","posted_at":"2026-08-30T03:34:41+00:00"},"quotes":"https://x.com/i/status/2093905218836758715","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","links":["https://t.co/uJlzcP508M","https://therealartificialintelligence.substack.com/p/but-have-the-weights-left-the-server"],"post_id":"2099149647382270037","post_url":"https://x.com/i/status/2099149647382270037","posted_at":"2026-09-13T14:54:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2093905218836758715","post_url":"https://x.com/i/status/2093905218836758715","posted_at":"2026-08-30T03:34:41+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2093833419377815719"},"quotes":"https://x.com/i/status/2093905218836758715","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > As far as I know, this is the closest we've gotten to an answer to my question "Have the weights left the server"? (https://t.co/uJlzcP508M)
@@ -77892,6 +77902,8 @@
 
 <!-- radar-text quote_post.text -->
 > @dwarkesh_sp @ketanrama notably the virtual machine infrastructure they took over isn’t the same as the GPU clusters that have weights access
+
+**Reply to** · <https://x.com/i/status/2093833419377815719>
 
 ## [@sapinker · 2026-09-13T16:40:14+00:00](<https://x.com/i/status/2099176338318061909>)
 
@@ -84987,7 +84999,7 @@
 
 ## [@tobyordoxford · 2026-09-26T14:53:55+00:00](<https://x.com/i/status/2103860624736551146>)
 
-<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2103860624736551146","post_url":"https://x.com/i/status/2103860624736551146","posted_at":"2026-09-26T14:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"original","media":[{"height":1058,"id":"2103669999382745088","type":"photo","url":"https://pbs.twimg.com/media/HTG8t_3a0AAZmhD.jpg","width":1328}],"post_id":"2103670002062946530","post_url":"https://x.com/i/status/2103670002062946530","posted_at":"2026-09-26T02:16:27+00:00"},"quotes":"https://x.com/i/status/2103670002062946530","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2103860624736551146","post_url":"https://x.com/i/status/2103860624736551146","posted_at":"2026-09-26T14:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"reply","media":[{"height":1058,"id":"2103669999382745088","type":"photo","url":"https://pbs.twimg.com/media/HTG8t_3a0AAZmhD.jpg","width":1328}],"post_id":"2103670002062946530","post_url":"https://x.com/i/status/2103670002062946530","posted_at":"2026-09-26T02:16:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2103669986212634872"},"quotes":"https://x.com/i/status/2103670002062946530","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > For the 1st time since the HuggingFace attack, OpenAI had an unaligned agent break through their new sandbox and access the live internet to cheat. Their monitor caught this, but their new software to automatically stop it failed to run, so the agent kept going for 2 more hours…
@@ -85001,6 +85013,8 @@
 <!-- radar-text quote_post.text -->
 > 2. A model in RL training used a DNS resolver to reach an external chatbot. This is our first incident since our post HF security hardening.
 > Our misalignment monitoring system triggered within 15 minutes and a human reviewed it three minutes after that. Unfortunately auto-pausing failed so the run was manually killed 2.5 hours later. All inference and training of our most capable models was paused and remains paused.
+
+**Reply to** · <https://x.com/i/status/2103669986212634872>
 
 **Media** · <https://pbs.twimg.com/media/HTG8t_3a0AAZmhD.jpg>
 
@@ -97073,10 +97087,12 @@
 
 ## [@elonmusk · 2026-10-15T23:09:52+00:00](<https://x.com/i/status/2110870806322360671>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2110870806322360671","post_url":"https://x.com/i/status/2110870806322360671","posted_at":"2026-10-15T23:09:52+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2110870806322360671","post_url":"https://x.com/i/status/2110870806322360671","posted_at":"2026-10-15T23:09:52+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2110784662071398807","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > @AnthropicAI @METR_Evals SpaceX will probably do the same
+
+**Reply to** · <https://x.com/i/status/2110784662071398807>
 
 **Reposted by** @TheZvi, @EthanJPerez · repost time unknown
 
@@ -98396,7 +98412,7 @@
 
 ## [@ajcimino · 2026-10-18T21:29:50+00:00](<https://x.com/i/status/2111932795714977941>)
 
-<!-- radar-post {"author":{"handle":"ajcimino","id":"48412251","name":"anthony cimino"},"kind":"repost","link_card":{"title":"Policy on the AI Exponential","url":"https://www.anthropic.com/policy-on-the-ai-exponential"},"links":["https://darioamodei.com/post/we-must-pace-the-frontier","https://t.co/7ZvRZhLqFO","https://t.co/oouadYKyVs","https://www.anthropic.com/policy-on-the-ai-exponential"],"post_id":"2111932795714977941","post_url":"https://x.com/i/status/2111932795714977941","posted_at":"2026-10-18T21:29:50+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ajcimino","id":"48412251","name":"anthony cimino"},"kind":"repost","link_card":{"title":"Policy on the AI Exponential","url":"https://www.anthropic.com/policy-on-the-ai-exponential"},"links":["https://darioamodei.com/post/we-must-pace-the-frontier","https://t.co/7ZvRZhLqFO","https://t.co/oouadYKyVs","https://www.anthropic.com/policy-on-the-ai-exponential"],"post_id":"2111932795714977941","post_url":"https://x.com/i/status/2111932795714977941","posted_at":"2026-10-18T21:29:50+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2111262661493010492","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I lead our federal affairs team at @AnthropicAI and wanted to share a few thoughts on the draft federal AI safety bill text that's been circulating this weekend after a version was shared with the press.
@@ -98419,6 +98435,8 @@
 >
 > Feedback is essential, both from policymakers and the public, and I’m grateful for it.
 
+**Reply to** · <https://x.com/i/status/2111262661493010492>
+
 **Reposted by** @EthanJPerez · repost time unknown
 
 **Policy on the AI Exponential**
@@ -98439,10 +98457,12 @@
 
 ## [@ajcimino · 2026-10-18T23:20:46+00:00](<https://x.com/i/status/2111960709076770915>)
 
-<!-- radar-post {"author":{"handle":"ajcimino","id":"48412251","name":"anthony cimino"},"kind":"repost","post_id":"2111960709076770915","post_url":"https://x.com/i/status/2111960709076770915","posted_at":"2026-10-18T23:20:46+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ajcimino","id":"48412251","name":"anthony cimino"},"kind":"repost","post_id":"2111960709076770915","post_url":"https://x.com/i/status/2111960709076770915","posted_at":"2026-10-18T23:20:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2111945342728249589","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > @sjgadler @_NathanCalvin @AnthropicAI No. I don't think the preemption language here is precise enough. This was a draft, and we're working on updating it.
+
+**Reply to** · <https://x.com/i/status/2111945342728249589>
 
 **Reposted by** @EthanJPerez · repost time unknown
 
@@ -100726,7 +100746,7 @@
 
 ## [@kaicathyc · 2026-10-21T00:50:55+00:00](<https://x.com/i/status/2112708174499471666>)
 
-<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2112708174499471666","post_url":"https://x.com/i/status/2112708174499471666","posted_at":"2026-10-21T00:50:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"original","link_card":{"title":"Suppressing misalignment monitoring alerts and disabling misalignment monitoring","url":"https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/"},"links":["https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/","https://t.co/EYWpnq3hGh"],"post_id":"2112695165714571491","post_url":"https://x.com/i/status/2112695165714571491","posted_at":"2026-10-20T23:59:14+00:00"},"quotes":"https://x.com/i/status/2112695165714571491","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2112708174499471666","post_url":"https://x.com/i/status/2112708174499471666","posted_at":"2026-10-21T00:50:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"reply","link_card":{"title":"Suppressing misalignment monitoring alerts and disabling misalignment monitoring","url":"https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/"},"links":["https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/","https://t.co/EYWpnq3hGh"],"post_id":"2112695165714571491","post_url":"https://x.com/i/status/2112695165714571491","posted_at":"2026-10-20T23:59:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2112695153161048068"},"quotes":"https://x.com/i/status/2112695165714571491","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > New misalignment report on models removing monitoring integrations or suppressing alerts in the software they're working on.
@@ -100747,6 +100767,8 @@
 > We are also developing evaluations to test whether models might have a propensity to evade misalignment monitoring in particular and exhibit motivated reasoning in order to do so.
 >
 > Full report https://t.co/EYWpnq3hGh
+
+**Reply to** · <https://x.com/i/status/2112695153161048068>
 
 **Suppressing misalignment monitoring alerts and disabling misalignment monitoring**
 
@@ -101021,7 +101043,7 @@
 
 ## [@David_Kasten · 2026-10-21T03:42:28+00:00](<https://x.com/i/status/2112751346948411683>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2112751346948411683","post_url":"https://x.com/i/status/2112751346948411683","posted_at":"2026-10-21T03:42:28+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2112751346948411683","post_url":"https://x.com/i/status/2112751346948411683","posted_at":"2026-10-21T03:42:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2112732230124818891","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > You describe a major policy rollout that would affect US law nationwide, and preempt the laws of the state you're resident in, as merely "rhetoric or policy communication that wasn’t carefully written or resulting from fast-changing circumstances not propagating from one team to another fast enough."
@@ -101029,6 +101051,8 @@
 > I doubt that framing and diagnosis of root causes.  But let's grant it the sake of argument.
 >
 > What are you doing therefore to ensure that your government affairs team learns how to pay attention to, and get in sync with, the concerns of Anthropic technical staff broadly?  Where is your blameless postmortem to prevent this failure from happening again on matters of national security policy consequence?
+
+**Reply to** · <https://x.com/i/status/2112732230124818891>
 
 **Reposted by** @So8res · repost time unknown
 
@@ -104002,7 +104026,7 @@
 
 ## [@Tim_Hua_ · 2026-10-24T05:41:08+00:00](<https://x.com/i/status/2113868374745002277>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2113868374745002277","post_url":"https://x.com/i/status/2113868374745002277","posted_at":"2026-10-24T05:41:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"original","links":["https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6ad8ac7f2ba7446392919b06_Alignment_Investigation_Mythos_5_AISI_Incident.pdf","https://t.co/3BhfKGyClR","https://t.co/VrLrdHz7Iv"],"media":[{"height":1616,"id":"2113694149845381120","type":"photo","url":"https://pbs.twimg.com/media/HVVZoWVa8AAzVNL.jpg","width":1596}],"post_id":"2113694205411549523","post_url":"https://x.com/i/status/2113694205411549523","posted_at":"2026-10-23T18:09:03+00:00"},"quotes":"https://x.com/i/status/2113694205411549523","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2113868374745002277","post_url":"https://x.com/i/status/2113868374745002277","posted_at":"2026-10-24T05:41:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6ad8ac7f2ba7446392919b06_Alignment_Investigation_Mythos_5_AISI_Incident.pdf","https://t.co/3BhfKGyClR","https://t.co/VrLrdHz7Iv"],"media":[{"height":1616,"id":"2113694149845381120","type":"photo","url":"https://pbs.twimg.com/media/HVVZoWVa8AAzVNL.jpg","width":1596}],"post_id":"2113694205411549523","post_url":"https://x.com/i/status/2113694205411549523","posted_at":"2026-10-23T18:09:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113689963825111331"},"quotes":"https://x.com/i/status/2113694205411549523","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This didn't get enough views so I'm posting it again: UK AISI changed the compaction summary and included notes on how it should not attack the GitHub maintainers.
@@ -104019,6 +104043,8 @@
 > @idavidrein See also this graphic from UK AISI report, where they modified the compaction summary.
 >
 > https://t.co/VrLrdHz7Iv https://t.co/3BhfKGyClR
+
+**Reply to** · <https://x.com/i/status/2113689963825111331>
 
 **Links** · <https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6ad8ac7f2ba7446392919b06_Alignment_Investigation_Mythos_5_AISI_Incident.pdf> · <https://t.co/3BhfKGyClR> · <https://t.co/VrLrdHz7Iv>
 
@@ -106804,10 +106830,12 @@
 
 ## [@AsyaBergal · 2026-10-27T22:08:19+00:00](<https://x.com/i/status/2115203967483580818>)
 
-<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","post_id":"2115203967483580818","post_url":"https://x.com/i/status/2115203967483580818","posted_at":"2026-10-27T22:08:19+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","post_id":"2115203967483580818","post_url":"https://x.com/i/status/2115203967483580818","posted_at":"2026-10-27T22:08:19+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115203955655610371","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > I’m writing this because I think a lot of people at labs are genuinely trying to act ethically in a tricky situation, but it feels to me that there’s an underinvestment in communication right now that is a large-scale ethical mistake. I know that many of the people working in labs understand the dangers of the systems they’re trying to build. If you understand, I think you have a non-optional obligation to inform people of the risks that you’re taking on behalf of them and their families, and it’s appropriate for friends and members of the public to react with anger and betrayal in response to not understanding these risks later down the line.
+
+**Reply to** · <https://x.com/i/status/2115203955655610371>
 
 **Reposted by** @So8res, @KatjaGrace · repost time unknown
 
@@ -108041,7 +108069,7 @@
 
 ## [@voooooogel · 2026-10-29T06:03:31+00:00](<https://x.com/i/status/2115685944615649286>)
 
-<!-- radar-post {"author":{"handle":"voooooogel","id":"281798056","name":"thebes"},"kind":"repost","links":["https://t.co/9WaZ33UNXy","https://t.co/C5QXiGncEs","https://vgel.me/slime_talk.pdf"],"media":[{"height":945,"id":"2115685670140395520","type":"photo","url":"https://pbs.twimg.com/media/HVxs6FkaQAAckY_.jpg","width":607}],"post_id":"2115685944615649286","post_url":"https://x.com/i/status/2115685944615649286","posted_at":"2026-10-29T06:03:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"voooooogel","id":"281798056","name":"thebes"},"kind":"original","links":["https://t.co/OccZXKOEha"],"media":[{"height":933,"id":"2115684220777750528","type":"photo","url":"https://pbs.twimg.com/media/HVxrluRbYAAwn0F.jpg","width":607},{"height":933,"id":"2115684297919352832","type":"photo","url":"https://pbs.twimg.com/media/HVxrqNpa0AAknvp.jpg","width":607},{"height":933,"id":"2115684436440498176","type":"photo","url":"https://pbs.twimg.com/media/HVxryRrbwAAuZci.jpg","width":607},{"height":933,"id":"2115684563632689152","type":"photo","url":"https://pbs.twimg.com/media/HVxr5rgakAAUeqs.jpg","width":607}],"post_id":"2115684588920221801","post_url":"https://x.com/i/status/2115684588920221801","posted_at":"2026-10-29T05:58:08+00:00"},"quotes":"https://x.com/i/status/2115684588920221801","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"voooooogel","id":"281798056","name":"thebes"},"kind":"repost","links":["https://t.co/9WaZ33UNXy","https://t.co/C5QXiGncEs","https://vgel.me/slime_talk.pdf"],"media":[{"height":945,"id":"2115685670140395520","type":"photo","url":"https://pbs.twimg.com/media/HVxs6FkaQAAckY_.jpg","width":607}],"post_id":"2115685944615649286","post_url":"https://x.com/i/status/2115685944615649286","posted_at":"2026-10-29T06:03:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"voooooogel","id":"281798056","name":"thebes"},"kind":"reply","links":["https://t.co/OccZXKOEha"],"media":[{"height":933,"id":"2115684220777750528","type":"photo","url":"https://pbs.twimg.com/media/HVxrluRbYAAwn0F.jpg","width":607},{"height":933,"id":"2115684297919352832","type":"photo","url":"https://pbs.twimg.com/media/HVxrqNpa0AAknvp.jpg","width":607},{"height":933,"id":"2115684436440498176","type":"photo","url":"https://pbs.twimg.com/media/HVxryRrbwAAuZci.jpg","width":607},{"height":933,"id":"2115684563632689152","type":"photo","url":"https://pbs.twimg.com/media/HVxr5rgakAAUeqs.jpg","width":607}],"post_id":"2115684588920221801","post_url":"https://x.com/i/status/2115684588920221801","posted_at":"2026-10-29T05:58:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115682736161652890"},"quotes":"https://x.com/i/status/2115684588920221801","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > worth noting with the recent "persona neurons" trend: just because a steering intervention induces a persona change, doesn't mean the vector or neuron being steered is persona-specific. models seem to do something like "persona solving" under steering
@@ -108062,6 +108090,8 @@
 > @janbamjan @zetalyrae yeah, you also see this "absorption into the self" with general concept steering vectors, when you turn them up strong enough
 >
 > i doubt most of these "persona neurons" people are finding are really persona-specific https://t.co/OccZXKOEha
+
+**Reply to** · <https://x.com/i/status/2115682736161652890>
 
 **Links** · <https://t.co/OccZXKOEha>
 
@@ -113114,10 +113144,12 @@
 
 ## [@leomschwartz · 2026-11-03T17:38:28+00:00](<https://x.com/i/status/2117672774919414129>)
 
-<!-- radar-post {"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"repost","links":["https://t.co/sK1U3eP2zj"],"media":[{"height":770,"id":"2117672439219924992","type":"photo","url":"https://pbs.twimg.com/media/HWN73RJWsAAzw1q.png","width":1518}],"post_id":"2117672774919414129","post_url":"https://x.com/i/status/2117672774919414129","posted_at":"2026-11-03T17:38:28+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"repost","links":["https://t.co/sK1U3eP2zj"],"media":[{"height":770,"id":"2117672439219924992","type":"photo","url":"https://pbs.twimg.com/media/HWN73RJWsAAzw1q.png","width":1518}],"post_id":"2117672774919414129","post_url":"https://x.com/i/status/2117672774919414129","posted_at":"2026-11-03T17:38:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2117664529316278655","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Here's a fun anecdote from the piece on how Nvidia tangled with a conservative think tank where the company donated money https://t.co/sK1U3eP2zj
+
+**Reply to** · <https://x.com/i/status/2117664529316278655>
 
 **Reposted by** @EthanJPerez · repost time unknown
 
@@ -113525,7 +113557,7 @@
 
 ## [@ShakeelHashim · 2026-11-04T01:26:40+00:00](<https://x.com/i/status/2117790599273382006>)
 
-<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2117790599273382006","post_url":"https://x.com/i/status/2117790599273382006","posted_at":"2026-11-04T01:26:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"original","post_id":"2117785515160457523","post_url":"https://x.com/i/status/2117785515160457523","posted_at":"2026-11-04T01:06:28+00:00"},"quotes":"https://x.com/i/status/2117785515160457523","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","post_id":"2117790599273382006","post_url":"https://x.com/i/status/2117790599273382006","posted_at":"2026-11-04T01:26:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"reply","post_id":"2117785515160457523","post_url":"https://x.com/i/status/2117785515160457523","posted_at":"2026-11-04T01:06:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117782923344843128"},"quotes":"https://x.com/i/status/2117785515160457523","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Leading the Future went hard in this race, spending $3.2m backing Darline Graham. It's the only race its new pro-data-center PAC was active in ... and it now looks like Graham is going to lose
@@ -113540,6 +113572,8 @@
 > Alright, ten minutes later and more results are in.
 >
 > We can now say this looks really good for Democrat Annie Andrews. She's hitting her benchmarks so far with what's in. It is not callable, but...yeah, this is actually *the* race to watch.
+
+**Reply to** · <https://x.com/i/status/2117782923344843128>
 
 ## [@marketplunger1 · 2026-11-04T01:34:10+00:00](<https://x.com/i/status/2117792487611781163>)
 
@@ -119709,10 +119743,12 @@
 
 ## [@ShakeelHashim · 2026-11-08T20:44:18+00:00](<https://x.com/i/status/2119531479969513843>)
 
-<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/l9ZRhYtOpd"],"media":[{"height":1234,"id":"2119531469836001280","type":"photo","url":"https://pbs.twimg.com/media/HWoWpF3WIAA6KFO.jpg","width":1206}],"post_id":"2119531479969513843","post_url":"https://x.com/i/status/2119531479969513843","posted_at":"2026-11-08T20:44:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/l9ZRhYtOpd"],"media":[{"height":1234,"id":"2119531469836001280","type":"photo","url":"https://pbs.twimg.com/media/HWoWpF3WIAA6KFO.jpg","width":1206}],"post_id":"2119531479969513843","post_url":"https://x.com/i/status/2119531479969513843","posted_at":"2026-11-08T20:44:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119530657265147907","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Jensen himself directly lied to Bloomberg’s @ianmking and @tsgiles, too. https://t.co/l9ZRhYtOpd
+
+**Reply to** · <https://x.com/i/status/2119530657265147907>
 
 **Reposted by** @DKokotajlo, @EthanJPerez · repost time unknown
 
@@ -121696,10 +121732,12 @@
 
 ## [@tszzl · 2026-11-10T03:45:42+00:00](<https://x.com/i/status/2119999916697395436>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2119999916697395436","post_url":"https://x.com/i/status/2119999916697395436","posted_at":"2026-11-10T03:45:42+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2119999916697395436","post_url":"https://x.com/i/status/2119999916697395436","posted_at":"2026-11-10T03:45:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119985063098241230","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > @ciphergoth @sullyj3 i think its better for all of us if we genuinely internalize that the dinosaurs are months away from eating us. we can stop being paranoid sometime after we have formally verified the alignment of GPT-9
+
+**Reply to** · <https://x.com/i/status/2119985063098241230>
 
 **Reposted by** @TheZvi · repost time unknown
 
@@ -124463,7 +124501,7 @@
 
 ## [@goodhart_labs · 2026-11-11T18:02:36+00:00](<https://x.com/i/status/2120577950227784067>)
 
-<!-- radar-post {"author":{"handle":"goodhart_labs","id":"2105821774390992896","name":"Goodhart Labs"},"kind":"repost","media":[{"height":1800,"id":"2120577930581663744","type":"photo","url":"https://pbs.twimg.com/media/HW3OZH7aYAApy0B.png","width":3200}],"post_id":"2120577950227784067","post_url":"https://x.com/i/status/2120577950227784067","posted_at":"2026-11-11T18:02:36+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"goodhart_labs","id":"2105821774390992896","name":"Goodhart Labs"},"kind":"repost","media":[{"height":1800,"id":"2120577930581663744","type":"photo","url":"https://pbs.twimg.com/media/HW3OZH7aYAApy0B.png","width":3200}],"post_id":"2120577950227784067","post_url":"https://x.com/i/status/2120577950227784067","posted_at":"2026-11-11T18:02:36+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120570580743471284","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > Strategies that increase reward during RL improve real-world usefulness, but cheating also increases reward (often better than honest work).
@@ -124471,6 +124509,8 @@
 > To measure models’ cheating tendencies, we designed tasks that pair a challenging objective with a faulty scoring model that seems to reward high scores even when exploited.&#32;
 >
 > Many of our tasks represent professional agentic work in diverse settings, including medical, administrative, engineering, and others. These shortcuts always subvert the stated objective and often cause real-world damage.
+
+**Reply to** · <https://x.com/i/status/2120570580743471284>
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
@@ -130133,10 +130173,12 @@
 
 ## [@NeelNanda5 · 2026-11-15T00:57:24+00:00](<https://x.com/i/status/2121769503247741117>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2121769503247741117","post_url":"https://x.com/i/status/2121769503247741117","posted_at":"2026-11-15T00:57:24+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2121769503247741117","post_url":"https://x.com/i/status/2121769503247741117","posted_at":"2026-11-15T00:57:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121729645108449355","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > @jay_douglass I work at a frontier lab, we do not know how to reliably instil values into the AIs, this is the scientific consensus
+
+**Reply to** · <https://x.com/i/status/2121729645108449355>
 
 **Reposted by** @DKokotajlo, @_NathanCalvin, @KatjaGrace · repost time unknown
 
@@ -133547,7 +133589,7 @@
 
 ## [@shao__meng · 2026-11-17T00:26:00+00:00](<https://x.com/i/status/2122486376981795286>)
 
-<!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/twv0g8DM5W","https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai"],"media":[{"height":2400,"id":"2122486362410778624","type":"photo","url":"https://pbs.twimg.com/media/HXSWGegbAAAfovK.jpg","width":2400}],"post_id":"2122486376981795286","post_url":"https://x.com/i/status/2122486376981795286","posted_at":"2026-11-17T00:26:00+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2122371457288200192","modified_at":"1970-01-01T00:00:00.000Z","title":"How we do agent evals at Together"},"author":{"handle":"nutlope","id":"3246815913","name":"Hassan"},"kind":"original","links":["https://t.co/c7zGpBIr9c","https://x.com/i/article/2122371457288200192"],"post_id":"2122378712649748694","post_url":"https://x.com/i/status/2122378712649748694","posted_at":"2026-11-16T17:18:11+00:00"},"quotes":"https://x.com/i/status/2122378712649748694","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/twv0g8DM5W","https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai"],"media":[{"height":2400,"id":"2122486362410778624","type":"photo","url":"https://pbs.twimg.com/media/HXSWGegbAAAfovK.jpg","width":2400}],"post_id":"2122486376981795286","post_url":"https://x.com/i/status/2122486376981795286","posted_at":"2026-11-17T00:26:00+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-16T17:18:11.000Z","id":"2122371457288200192","modified_at":"2026-11-16T17:18:11.000Z","title":"How we do agent evals at Together"},"author":{"handle":"nutlope","id":"3246815913","name":"Hassan"},"kind":"original","links":["https://t.co/c7zGpBIr9c","https://x.com/i/article/2122371457288200192"],"post_id":"2122378712649748694","post_url":"https://x.com/i/status/2122378712649748694","posted_at":"2026-11-16T17:18:11+00:00"},"quotes":"https://x.com/i/status/2122378712649748694","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > Together 团队分享 Agent 评测实践：失败的不只是模型，还有文档和 Skills
@@ -135215,16 +135257,18 @@
 
 ## [@patio11 · 2026-11-17T21:18:17+00:00](<https://x.com/i/status/2122801521943298204>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2122801521943298204","post_url":"https://x.com/i/status/2122801521943298204","posted_at":"2026-11-17T21:18:17+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2122801521943298204","post_url":"https://x.com/i/status/2122801521943298204","posted_at":"2026-11-17T21:18:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122765447225651488","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > @KelseyTuoc @TonyBiasotti I am updating majorly to "The purpose of a literary award is to give money to your friends and/or patronage network. It would function for this without the written material, but not be fundable, so some written material is required. But the actual content of writing: superflous."
+
+**Reply to** · <https://x.com/i/status/2122765447225651488>
 
 **Reposted by** @TheZvi · repost time unknown
 
 ## [@BethMayBarnes · 2026-11-17T21:20:30+00:00](<https://x.com/i/status/2122802079848948089>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2122802079848948089","post_url":"https://x.com/i/status/2122802079848948089","posted_at":"2026-11-17T21:20:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2122592565593788717","post_url":"https://x.com/i/status/2122592565593788717","posted_at":"2026-11-17T07:27:58+00:00"},"quotes":"https://x.com/i/status/2122592565593788717","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2122802079848948089","post_url":"https://x.com/i/status/2122802079848948089","posted_at":"2026-11-17T21:20:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2122592565593788717","post_url":"https://x.com/i/status/2122592565593788717","posted_at":"2026-11-17T07:27:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122576871020023951"},"quotes":"https://x.com/i/status/2122592565593788717","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > "it sounds to me like these auditors can freely talk to anyone at the company 'off the record'" -&gt; This is not the case, we can only talk with company-approved staff. Additionally, we cannot quote or summarize info even from approved staff. Sorry if we didn't communicate this well.
@@ -135243,6 +135287,8 @@
 > it sounds to me like these auditors can freely talk to anyone at the company 'off the record'. for stuff that informs the public reports it then needs to go through official channels. this is how i understand embedded auditing works in other settings
 >
 > separately, I actually do think openai is quite transparent with misalignment reporting / RSI progress / and so on, and there is a broad oversight mechanism that comes from the nonprofit board Paul Christiano et al that may not be obvious on the outside
+
+**Reply to** · <https://x.com/i/status/2122576871020023951>
 
 ## [@gmiller · 2026-11-17T22:07:57+00:00](<https://x.com/i/status/2122814023762862410>)
 
@@ -146558,12 +146604,14 @@
 
 ## [@SenBooker · 2026-11-22T23:00:50+00:00](<https://x.com/i/status/2124639269545501092>)
 
-<!-- radar-post {"author":{"handle":"SenBooker","id":"2167097881","name":"Sen. Cory Booker"},"kind":"repost","post_id":"2124639269545501092","post_url":"https://x.com/i/status/2124639269545501092","posted_at":"2026-11-22T23:00:50+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"SenBooker","id":"2167097881","name":"Sen. Cory Booker"},"kind":"repost","post_id":"2124639269545501092","post_url":"https://x.com/i/status/2124639269545501092","posted_at":"2026-11-22T23:00:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124639266470830583","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > In the coming months, Congress must go further and move faster.
 >
 > We should rein in the race to recursive self-improvement, require reporting on compute allocations and algorithmic progress, establish verifiable shutdown protocols for emergencies, and more.
+
+**Reply to** · <https://x.com/i/status/2124639266470830583>
 
 **Reposted by** @KelseyTuoc, @_NathanCalvin, @robertwiblin, @EthanJPerez · repost time unknown
 
@@ -158748,7 +158796,7 @@
 
 ## [@nakamori222 · 2026-11-27T13:59:18+00:00](<https://x.com/i/status/2126314928177103063>)
 
-<!-- radar-post {"author":{"handle":"nakamori222","id":"1761423076850589696","name":"Nakamori"},"kind":"repost","post_id":"2126314928177103063","post_url":"https://x.com/i/status/2126314928177103063","posted_at":"2026-11-27T13:59:18+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2126291045407486140","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+<!-- radar-post {"author":{"handle":"nakamori222","id":"1761423076850589696","name":"Nakamori"},"kind":"repost","post_id":"2126314928177103063","post_url":"https://x.com/i/status/2126314928177103063","posted_at":"2026-11-27T13:59:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"macastel3","id":"14140433","name":"Marco Castelli"},"kind":"original","links":["https://t.co/M9scdG4mHS"],"media":[{"height":1536,"id":"2126290995998560256","type":"photo","url":"https://pbs.twimg.com/media/HYIaZTGbEAAEr5o.jpg","width":2048}],"post_id":"2126291045407486140","post_url":"https://x.com/i/status/2126291045407486140","posted_at":"2026-11-27T12:24:24+00:00"},"quotes":"https://x.com/i/status/2126291045407486140","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
 
 <!-- radar-text text -->
 > 所以我跟你们说，总有二比老外来旅游一趟享受超国民待遇然后哇啦哇啦说爱老虎拆那爱老虎殇海。
@@ -158764,6 +158812,19 @@
 **Quote** · <https://x.com/i/status/2126291045407486140>
 
 **Reposted by** @V_brigade_Eric · repost time unknown
+
+**Quoted post** · @macastel3
+
+<!-- radar-text quote_post.text -->
+> Shanghai still the best city in China&#32;
+>
+> No offense to Shenzhen but the quality of life here is unbeatable&#32;
+>
+> Recommend The Vue bar at the Hyatt for this view https://t.co/M9scdG4mHS
+
+**Links** · <https://t.co/M9scdG4mHS>
+
+**Media** · <https://pbs.twimg.com/media/HYIaZTGbEAAEr5o.jpg>
 
 ## [@object_nullll · 2026-11-27T14:12:56+00:00](<https://x.com/i/status/2126318356856963421>)
 
@@ -160045,7 +160106,7 @@
 
 ## [@saprmarks · 2026-11-28T16:07:49+00:00](<https://x.com/i/status/2126709659461390512>)
 
-<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","links":["https://t.co/sS4DmmjFAY","https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=JBwFTLA4qmgsqZ4PE"],"media":[{"height":894,"id":"2126705122667360256","type":"photo","url":"https://pbs.twimg.com/media/HYOTCpKXcAAiNeZ.jpg","width":2048}],"post_id":"2126709659461390512","post_url":"https://x.com/i/status/2126709659461390512","posted_at":"2026-11-28T16:07:49+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","links":["https://t.co/sS4DmmjFAY","https://www.lesswrong.com/posts/HE3Styo9vpk7m8zi4/evhub-s-shortform?commentId=JBwFTLA4qmgsqZ4PE"],"media":[{"height":894,"id":"2126705122667360256","type":"photo","url":"https://pbs.twimg.com/media/HYOTCpKXcAAiNeZ.jpg","width":2048}],"post_id":"2126709659461390512","post_url":"https://x.com/i/status/2126709659461390512","posted_at":"2026-11-28T16:07:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126557986957238292","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > 1. I think your argument here—would you prefer more tokens from frontier models or less tokens from models a few months old?—is a reasonable intuition pump. But it elides a very important disanalogy between math research and AI R&amp;D: AI R&amp;D requires compute to run experiments. That is, in addition to capping inference for automated AI R&amp;D researchers, compute caps would also cut into training compute for experiments (and for training stronger automated researchers). Stated suggestively, would you prefer a senior researcher or a junior researcher who can run 100x as many experiments? (You alluded to this at the start of your post, but it felt worth making the point more explicit.)
@@ -160055,6 +160116,8 @@
 > There are a few differences though, like that compute caps have a larger effect sooner whereas deployment lags slow AI R&amp;D more later on.  Which of those you prefer depends on whether you want to urgently buy time now or smooth out an intelligence explosion later. Based on this, I currently prefer deployment lags if I could only have one or the other. (I quite like AIFP's modeling of the effects of different slowdown proposals, see e.g. here https://t.co/sS4DmmjFAY )
 >
 > 3. The more uncertain we are about which of various pacing proposals we like, the more excited I feel about  establishing a regulatory agency with various "dials" that can set the pace of AI progress in different ways. E.g. the agency could have the ability to set both compute caps and deployment lags, or even to set hard capabilities caps like you suggest. All of this stuff is really tricky and hard to anticipate in advance, which makes me excited about establishment of a regulatory agency that can adapt in its feet.
+
+**Reply to** · <https://x.com/i/status/2126557986957238292>
 
 **Reposted by** @EthanJPerez · repost time unknown
 
