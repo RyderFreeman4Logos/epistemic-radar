@@ -122680,6 +122680,52 @@
 
 **Quote** · <https://x.com/i/status/2119867132452221045>
 
+## [@knowerofmarkets · 2026-11-10T19:06:09+00:00](<https://x.com/i/status/2120231556765937941>)
+
+<!-- radar-post {"author":{"handle":"knowerofmarkets","id":"1359201532810571779","name":"knower"},"kind":"repost","post_id":"2120231556765937941","post_url":"https://x.com/i/status/2120231556765937941","posted_at":"2026-11-10T19:06:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","links":["https://t.co/jOvBaTc9IP","https://x.com/i/broadcasts/2BlPrbmVNqgNBj"],"post_id":"2120224558531662320","post_url":"https://x.com/i/status/2120224558531662320","posted_at":"2026-11-10T18:38:21+00:00"},"quotes":"https://x.com/i/status/2120224558531662320","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We are live and it's a big day at MTS:&#32;
+>
+> - The release of Gemini 4 Carbon
+> - AI Futures now puts a Superhuman AI Researcher in 2027, after a new METR report
+> - Mercor raises $750M at a $20B valuation
+>
+> Followed by some AMAZING interviews:
+>
+> - @OverReactor1776 Co-founder at Mavria talking about coming out of stealth with $130M to build data centers in a factory
+>
+> - @soren_ma CEO at Neros talking about a new partnership to launch strike drones from autonomous boats
+>
+> - @ramez Founder and Managing Partner at Planetary talking about recursive self-improvement
+>
+> - @_NathanCalvin Chief Strategy Officer at Encode AI talking about the labs' safety commitments and Anthropic's latest release
+>
+> - @varinnair Software Engineer and cyber lead at Factory talking about Wargames and the company's next cyber product
+>
+> - @AndrewFATHOM Co-founder and CEO at Fathom talking about independent verification of frontier AI labs
+>
+> - @eli_lifland and @bphalstead Co-authors at the AI Futures Project talking about their new forecast that a Superhuman AI Researcher arrives in 2027
+>
+> - @nsharp17 Co-founder and CEO at Retro talking about building a friends-only photo journal without ads or algorithms
+>
+> - Alberto Arrighi and Max Poff at StackAI talking about getting enterprise agents into real deployments at Asana
+>
+> - @efeng SVP and GM at Yahoo Research Group talking about Yahoo Scout leaving beta and powering all of Yahoo Search
+>
+> - Dan Klein Co-founder and CTO at Scaled Cognition talking about super-reliable AI for the enterprise
+
+**Quote** · <https://x.com/i/status/2120224558531662320>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @MTSlive
+
+<!-- radar-text quote_post.text -->
+> ANTHROPIC IPO | SHORT TIMELINES | MERCOR RAISES https://t.co/jOvBaTc9IP
+
+**Links** · <https://t.co/jOvBaTc9IP> · <https://x.com/i/broadcasts/2BlPrbmVNqgNBj>
+
 ## [@OwainEvans_UK · 2026-11-10T19:12:15+00:00](<https://x.com/i/status/2120233091121987620>)
 
 <!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","links":["https://t.co/Ameebo0g7o"],"media":[{"height":852,"id":"2120233088513183744","type":"photo","url":"https://pbs.twimg.com/media/HWyUwrHbkAAMZxJ.jpg","width":1740}],"post_id":"2120233091121987620","post_url":"https://x.com/i/status/2120233091121987620","posted_at":"2026-11-10T19:12:15+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
