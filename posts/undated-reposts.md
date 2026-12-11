@@ -3723,7 +3723,7 @@
 
 ## [@K27062932 · 2023-03-23T14:41:39+00:00](<https://x.com/i/status/1638913906117844993>)
 
-<!-- radar-post {"author":{"handle":"K27062932","id":"1092094126919639040","name":"Celesta"},"kind":"repost","post_id":"1638913906117844993","post_url":"https://x.com/i/status/1638913906117844993","posted_at":"2023-03-23T14:41:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pitchpit8964","id":"1477684729935589376","name":"桃子不是唯一的水果"},"kind":"original","links":["https://t.co/kcoE9Fjt0a"],"media":[{"height":2048,"id":"1638883479801954305","type":"photo","url":"https://pbs.twimg.com/media/Fr5713naAAE-Mdf.jpg","width":1064},{"height":711,"id":"1638883479818731520","type":"photo","url":"https://pbs.twimg.com/media/Fr5713raAAAlv24.jpg","width":1125}],"post_id":"1638883486269587456","post_url":"https://x.com/i/status/1638883486269587456","posted_at":"2023-03-23T12:40:46+00:00"},"quotes":"https://x.com/i/status/1638883486269587456","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"K27062932","id":"1092094126919639040","name":"Celesta"},"kind":"repost","post_id":"1638913906117844993","post_url":"https://x.com/i/status/1638913906117844993","posted_at":"2023-03-23T14:41:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pitchpit8964","id":"1477684729935589376","name":"桃子不是唯一的水果"},"kind":"reply","links":["https://t.co/kcoE9Fjt0a"],"media":[{"height":2048,"id":"1638883479801954305","type":"photo","url":"https://pbs.twimg.com/media/Fr5713naAAE-Mdf.jpg","width":1064},{"height":711,"id":"1638883479818731520","type":"photo","url":"https://pbs.twimg.com/media/Fr5713raAAAlv24.jpg","width":1125}],"post_id":"1638883486269587456","post_url":"https://x.com/i/status/1638883486269587456","posted_at":"2023-03-23T12:40:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1638883476912078848"},"quotes":"https://x.com/i/status/1638883486269587456","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 这个说法我很赞同。很多男人说中国很多母老虎妻管严，其实是男人自己在婚姻里以激怒老婆为乐，然后老婆会出现reactive abusive的反应，暴怒辱骂虐打男人。
@@ -3744,6 +3744,8 @@
 > 所有父权人、男权人都是天然的BDSM好手。所有男人都是M，同时所有男人都是S。男权社会的各种奇形怪状的变态性癖，往往是映照现实关系的镜子。
 >
 > 7/ https://t.co/kcoE9Fjt0a
+
+**Reply to** · <https://x.com/i/status/1638883476912078848>
 
 **Links** · <https://t.co/kcoE9Fjt0a>
 
@@ -4629,10 +4631,12 @@
 
 ## [@frankoz0311 · 2023-06-19T02:24:47+00:00](<https://x.com/i/status/1670618599701250050>)
 
-<!-- radar-post {"author":{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"},"kind":"repost","links":["https://t.co/w3I1KXvGR3"],"media":[{"height":680,"id":"1670618595687305217","type":"photo","url":"https://pbs.twimg.com/media/Fy86wu8akAExZ1A.jpg","width":680}],"post_id":"1670618599701250050","post_url":"https://x.com/i/status/1670618599701250050","posted_at":"2023-06-19T02:24:47+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
+<!-- radar-post {"author":{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"},"kind":"repost","links":["https://t.co/w3I1KXvGR3"],"media":[{"height":680,"id":"1670618595687305217","type":"photo","url":"https://pbs.twimg.com/media/Fy86wu8akAExZ1A.jpg","width":680}],"post_id":"1670618599701250050","post_url":"https://x.com/i/status/1670618599701250050","posted_at":"2023-06-19T02:24:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1670601062196338689","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
 
 <!-- radar-text text -->
 > @AlboMP https://t.co/w3I1KXvGR3
+
+**Reply to** · <https://x.com/i/status/1670601062196338689>
 
 **Reposted by** @Jessica58342094 · repost time unknown
 
@@ -8498,7 +8502,7 @@
 
 ## [@Dayo_Moses · 2024-02-29T01:14:02+00:00](<https://x.com/i/status/1763009701204332597>)
 
-<!-- radar-post {"author":{"handle":"Dayo_Moses","id":"106687309","name":"Dayomoses"},"kind":"repost","post_id":"1763009701204332597","post_url":"https://x.com/i/status/1763009701204332597","posted_at":"2024-02-29T01:14:02+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Dayo_Moses","id":"106687309","name":"Dayomoses"},"kind":"repost","post_id":"1763009701204332597","post_url":"https://x.com/i/status/1763009701204332597","posted_at":"2024-02-29T01:14:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1763008065601954049","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 当然，细分来看，各个地区有各个地区的问题。
@@ -8509,11 +8513,13 @@
 >
 > 至于中国，因为社会体制特殊，父权和独裁问题混乱难分，所面临的困难也更加难解。
 
+**Reply to** · <https://x.com/i/status/1763008065601954049>
+
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@Dayo_Moses · 2024-02-29T01:21:37+00:00](<https://x.com/i/status/1763011610564833319>)
 
-<!-- radar-post {"author":{"handle":"Dayo_Moses","id":"106687309","name":"Dayomoses"},"kind":"repost","post_id":"1763011610564833319","post_url":"https://x.com/i/status/1763011610564833319","posted_at":"2024-02-29T01:21:37+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Dayo_Moses","id":"106687309","name":"Dayomoses"},"kind":"repost","post_id":"1763011610564833319","post_url":"https://x.com/i/status/1763011610564833319","posted_at":"2024-02-29T01:21:37+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1763009701204332597","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 继续忽略继续跌
@@ -8521,6 +8527,8 @@
 > 唯一高兴的就是我这种人类早日灭绝派
 >
 > 🤗
+
+**Reply to** · <https://x.com/i/status/1763009701204332597>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -17190,7 +17198,7 @@
 
 ## [@zoebenita77 · 2025-03-15T12:59:30+00:00](<https://x.com/i/status/1900894628079169744>)
 
-<!-- radar-post {"author":{"handle":"zoebenita77","id":"1673391840484294657","name":"Zoé Benita"},"kind":"repost","links":["https://t.co/JJ1ACv8Kru"],"media":[{"height":2048,"id":"1900894624354627588","type":"photo","url":"https://pbs.twimg.com/media/GmFVlugbcAQe-wj.jpg","width":1273},{"height":1987,"id":"1900894623868088320","type":"photo","url":"https://pbs.twimg.com/media/GmFVlssbcAAvhMO.jpg","width":1439}],"post_id":"1900894628079169744","post_url":"https://x.com/i/status/1900894628079169744","posted_at":"2025-03-15T12:59:30+00:00","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
+<!-- radar-post {"author":{"handle":"zoebenita77","id":"1673391840484294657","name":"Zoé Benita"},"kind":"repost","links":["https://t.co/JJ1ACv8Kru"],"media":[{"height":2048,"id":"1900894624354627588","type":"photo","url":"https://pbs.twimg.com/media/GmFVlugbcAQe-wj.jpg","width":1273},{"height":1987,"id":"1900894623868088320","type":"photo","url":"https://pbs.twimg.com/media/GmFVlssbcAAvhMO.jpg","width":1439}],"post_id":"1900894628079169744","post_url":"https://x.com/i/status/1900894628079169744","posted_at":"2025-03-15T12:59:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1900689213752062222","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
 
 <!-- radar-text text -->
 > @wlixiong 推友皞韚看了“Gork的支招”，在我上贴“Gork给孙立平支招”的推下，写了个“远水解不了近渴……”的评。
@@ -17200,6 +17208,8 @@
 > Al多种多样，正邪都有。GorK看上去不仅有鲜明个性，还有自己的价值观并强调坚守。很有点不一般❗😎
 >
 > 👇 https://t.co/JJ1ACv8Kru
+
+**Reply to** · <https://x.com/i/status/1900689213752062222>
 
 **Reposted by** @wlixiong · repost time unknown
 
@@ -28284,10 +28294,12 @@
 
 ## [@NOOROU · 2025-11-23T21:40:21+00:00](<https://x.com/i/status/1992709831510360538>)
 
-<!-- radar-post {"author":{"handle":"NOOROU","id":"196604949","name":"Nour Eddine Hamaidi"},"kind":"repost","links":["https://t.co/I34huVUuIo"],"media":[{"height":559,"id":"1992709803903262720","type":"photo","url":"https://pbs.twimg.com/media/G6eHAkIXoAApwbv.jpg","width":1024}],"post_id":"1992709831510360538","post_url":"https://x.com/i/status/1992709831510360538","posted_at":"2025-11-23T21:40:21+00:00","repost_time":null,"reposted_by":[{"handle":"zshbleaker","id":"364791787","name":"Bleaker"}]} -->
+<!-- radar-post {"author":{"handle":"NOOROU","id":"196604949","name":"Nour Eddine Hamaidi"},"kind":"repost","links":["https://t.co/I34huVUuIo"],"media":[{"height":559,"id":"1992709803903262720","type":"photo","url":"https://pbs.twimg.com/media/G6eHAkIXoAApwbv.jpg","width":1024}],"post_id":"1992709831510360538","post_url":"https://x.com/i/status/1992709831510360538","posted_at":"2025-11-23T21:40:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1992667107318800880","repost_time":null,"reposted_by":[{"handle":"zshbleaker","id":"364791787","name":"Bleaker"}]} -->
 
 <!-- radar-text text -->
 > @mazeincoding https://t.co/I34huVUuIo
+
+**Reply to** · <https://x.com/i/status/1992667107318800880>
 
 **Reposted by** @zshbleaker · repost time unknown
 
@@ -59298,7 +59310,7 @@
 
 ## [@bdsqlsz · 2026-07-07T14:31:24+00:00](<https://x.com/i/status/2074501542531522625>)
 
-<!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","links":["https://t.co/YOmRCZdORT"],"media":[{"height":498,"id":"2074497398001328128","type":"photo","url":"https://pbs.twimg.com/media/HMoYZG9XYAAfsOF.png","width":1245},{"height":502,"id":"2074497416733016064","type":"photo","url":"https://pbs.twimg.com/media/HMoYaMvWQAA5PLb.png","width":1394}],"post_id":"2074501542531522625","post_url":"https://x.com/i/status/2074501542531522625","posted_at":"2026-07-07T14:31:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"original","links":["http://Z.ai","https://t.co/YDe0KRldDB"],"post_id":"2074443936865960205","post_url":"https://x.com/i/status/2074443936865960205","posted_at":"2026-07-07T10:42:30+00:00"},"quotes":"https://x.com/i/status/2074443936865960205","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","links":["https://t.co/YOmRCZdORT"],"media":[{"height":498,"id":"2074497398001328128","type":"photo","url":"https://pbs.twimg.com/media/HMoYZG9XYAAfsOF.png","width":1245},{"height":502,"id":"2074497416733016064","type":"photo","url":"https://pbs.twimg.com/media/HMoYaMvWQAA5PLb.png","width":1394}],"post_id":"2074501542531522625","post_url":"https://x.com/i/status/2074501542531522625","posted_at":"2026-07-07T14:31:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","links":["http://Z.ai","https://t.co/YDe0KRldDB"],"post_id":"2074443936865960205","post_url":"https://x.com/i/status/2074443936865960205","posted_at":"2026-07-07T10:42:30+00:00"},"quotes":"https://x.com/i/status/2074443936865960205","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > I had to track down the original source cited by Reuters.
@@ -67047,7 +67059,7 @@
 
 ## [@RyanGreenblatt · 2026-08-12T16:59:41+00:00](<https://x.com/i/status/2087584823087186025>)
 
-<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","post_id":"2087584823087186025","post_url":"https://x.com/i/status/2087584823087186025","posted_at":"2026-08-12T16:59:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"original","post_id":"2087286939942789319","post_url":"https://x.com/i/status/2087286939942789319","posted_at":"2026-08-11T21:16:01+00:00"},"quotes":"https://x.com/i/status/2087286939942789319","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","post_id":"2087584823087186025","post_url":"https://x.com/i/status/2087584823087186025","posted_at":"2026-08-12T16:59:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"reply","post_id":"2087286939942789319","post_url":"https://x.com/i/status/2087286939942789319","posted_at":"2026-08-11T21:16:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2087277405581025584"},"quotes":"https://x.com/i/status/2087286939942789319","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > I briefly discussed with Dwarkesh why I'm skeptical AI progress is heavily driven by scaling up spending on human experts labeling/making data. My main argument is that spending on researchers and experiment compute seem much higher. But I didn't say very much in the podcast.
@@ -67071,6 +67083,8 @@
 > @dwarkesh_sp Ryan here seems to basically say "my sense here is that data isn't that important" but doesn't really go into why?
 >
 > I strongly disagree, for example, with his contention that scaling up data with human involvement in the loop hasn't been very important for AI R&amp;amp;D
+
+**Reply to** · <https://x.com/i/status/2087277405581025584>
 
 ## [@emwcooper · 2026-08-12T17:00:01+00:00](<https://x.com/i/status/2087584904905114064>)
 
@@ -69568,10 +69582,12 @@
 
 ## [@nabeelqu · 2026-08-26T16:05:29+00:00](<https://x.com/i/status/2092644612028408222>)
 
-<!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","links":["https://t.co/SiidrGQSkA"],"media":[{"height":1678,"id":"2092644605170704384","type":"photo","url":"https://pbs.twimg.com/media/HQqRLlxWYAAHfVI.jpg","width":1320}],"post_id":"2092644612028408222","post_url":"https://x.com/i/status/2092644612028408222","posted_at":"2026-08-26T16:05:29+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","links":["https://t.co/SiidrGQSkA"],"media":[{"height":1678,"id":"2092644605170704384","type":"photo","url":"https://pbs.twimg.com/media/HQqRLlxWYAAHfVI.jpg","width":1320}],"post_id":"2092644612028408222","post_url":"https://x.com/i/status/2092644612028408222","posted_at":"2026-08-26T16:05:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2092631521320439928","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > Gates also seems like he was radicalized on this by the @dwarkesh_sp / @RyanGreenblatt podcast in particular: https://t.co/SiidrGQSkA
+
+**Reply to** · <https://x.com/i/status/2092631521320439928>
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
@@ -72499,10 +72515,12 @@
 
 ## [@ZeyiYang · 2026-09-04T21:03:47+00:00](<https://x.com/i/status/2095981170915782774>)
 
-<!-- radar-post {"author":{"handle":"ZeyiYang","id":"1027382917088063488","name":"Zeyi Yang 杨泽毅"},"kind":"repost","post_id":"2095981170915782774","post_url":"https://x.com/i/status/2095981170915782774","posted_at":"2026-09-04T21:03:47+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"ZeyiYang","id":"1027382917088063488","name":"Zeyi Yang 杨泽毅"},"kind":"repost","post_id":"2095981170915782774","post_url":"https://x.com/i/status/2095981170915782774","posted_at":"2026-09-04T21:03:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095981168806048038","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > Unfortunately, all of that has come to an end. But I believe this kind of reporting is still appreciated by news readers in the English world, and I hope other outlets fill this void of quality content on how Chinese tech is changing everything, both in and outside the country.
+
+**Reply to** · <https://x.com/i/status/2095981168806048038>
 
 **Reposted by** @ZilanQian · repost time unknown
 
@@ -125898,10 +125916,12 @@
 
 ## [@tszzl · 2026-11-12T05:52:00+00:00](<https://x.com/i/status/2120756476822396994>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2120756476822396994","post_url":"https://x.com/i/status/2120756476822396994","posted_at":"2026-11-12T05:52:00+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2120756476822396994","post_url":"https://x.com/i/status/2120756476822396994","posted_at":"2026-11-12T05:52:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120753976232779965","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > but i gotta say ensuring human flourishing via solving model alignment should be everyone's top priority right now, today. the cambrian explosion is perhaps a bit of a "champagne problem"
+
+**Reply to** · <https://x.com/i/status/2120753976232779965>
 
 **Reposted by** @robertwiblin · repost time unknown
 
@@ -127860,7 +127880,7 @@
 
 ## [@object_nullll · 2026-11-13T15:19:14+00:00](<https://x.com/i/status/2121261615517663394>)
 
-<!-- radar-post {"author":{"handle":"object_nullll","id":"1550267641914597376","name":"AKR"},"kind":"repost","links":["https://t.co/AJ8DdLnaz2"],"media":[{"height":2151,"id":"2121261437842771969","type":"photo","url":"https://pbs.twimg.com/media/HXA8Ce5aUAEOvaY.jpg","width":3232}],"post_id":"2121261615517663394","post_url":"https://x.com/i/status/2121261615517663394","posted_at":"2026-11-13T15:19:14+00:00","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
+<!-- radar-post {"author":{"handle":"object_nullll","id":"1550267641914597376","name":"AKR"},"kind":"repost","links":["https://t.co/AJ8DdLnaz2"],"media":[{"height":2151,"id":"2121261437842771969","type":"photo","url":"https://pbs.twimg.com/media/HXA8Ce5aUAEOvaY.jpg","width":3232}],"post_id":"2121261615517663394","post_url":"https://x.com/i/status/2121261615517663394","posted_at":"2026-11-13T15:19:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121260856055152690","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
 
 <!-- radar-text text -->
 > Eta 是一个 multi-agent 可以互相协作的系统，你可以在 Eta 中创建性格各异的 agent，在同一个项目中工作，充分发挥不同的 harness 和模型的优势。
@@ -127868,6 +127888,8 @@
 > 是的，你可以随意编排 Claude Code 以及 Codex，以合规的方式。
 >
 > 或者你可以使用我们深度优化的 Eta harness。 https://t.co/AJ8DdLnaz2
+
+**Reply to** · <https://x.com/i/status/2121260856055152690>
 
 **Reposted by** @lemonhxmoe · repost time unknown
 
@@ -141757,10 +141779,12 @@
 
 ## [@chrisbarber · 2026-11-20T17:27:13+00:00](<https://x.com/i/status/2123830538834419730>)
 
-<!-- radar-post {"author":{"handle":"chrisbarber","id":"1529019518","name":"Chris Barber"},"kind":"repost","links":["https://t.co/4eE30v08ft"],"media":[{"height":2022,"id":"2123830534778568704","type":"photo","url":"https://pbs.twimg.com/media/HXlcnmyawAAg91r.jpg","width":3200}],"post_id":"2123830538834419730","post_url":"https://x.com/i/status/2123830538834419730","posted_at":"2026-11-20T17:27:13+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"chrisbarber","id":"1529019518","name":"Chris Barber"},"kind":"repost","links":["https://t.co/4eE30v08ft"],"media":[{"height":2022,"id":"2123830534778568704","type":"photo","url":"https://pbs.twimg.com/media/HXlcnmyawAAg91r.jpg","width":3200}],"post_id":"2123830538834419730","post_url":"https://x.com/i/status/2123830538834419730","posted_at":"2026-11-20T17:27:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123830521004532172","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > (part 2) I also asked people what the main cruxes behind this question are. Here are the four I landed on, and where people stand on each: https://t.co/4eE30v08ft
+
+**Reply to** · <https://x.com/i/status/2123830521004532172>
 
 **Reposted by** @robertwiblin · repost time unknown
 
@@ -142515,10 +142539,12 @@
 
 ## [@robbensinger · 2026-11-20T22:56:35+00:00](<https://x.com/i/status/2123913425114087888>)
 
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/5HEsv3KUnh"],"media":[{"height":465,"id":"2123913412275269632","type":"photo","url":"https://pbs.twimg.com/media/HXmn_tha8AAVm4h.png","width":430}],"post_id":"2123913425114087888","post_url":"https://x.com/i/status/2123913425114087888","posted_at":"2026-11-20T22:56:35+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","links":["https://t.co/5HEsv3KUnh"],"media":[{"height":465,"id":"2123913412275269632","type":"photo","url":"https://pbs.twimg.com/media/HXmn_tha8AAVm4h.png","width":430}],"post_id":"2123913425114087888","post_url":"https://x.com/i/status/2123913425114087888","posted_at":"2026-11-20T22:56:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123853467852669031","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > @FboySpinoza @robertwiblin https://t.co/5HEsv3KUnh
+
+**Reply to** · <https://x.com/i/status/2123853467852669031>
 
 **Reposted by** @robertwiblin · repost time unknown
 
@@ -145852,7 +145878,7 @@
 
 ## [@sama · 2026-11-22T17:13:35+00:00](<https://x.com/i/status/2124551883130114403>)
 
-<!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"2124551883130114403","post_url":"https://x.com/i/status/2124551883130114403","posted_at":"2026-11-22T17:13:35+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"2124551883130114403","post_url":"https://x.com/i/status/2124551883130114403","posted_at":"2026-11-22T17:13:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124551594691932405","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > "I believe frontier model developers should jointly endeavour to establish shared norms for how to evaluate such models and red-team safety cases for them by the time they are first used, including shared transparency standards.
@@ -145860,6 +145886,8 @@
 > I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone (such as the development of a successor to CoT monitors).
 >
 > That is, I’d like an industry standard that specifies a first limit on development, measured by some key metric we can track across labs, and what concretely we’d need to achieve before going beyond it."
+
+**Reply to** · <https://x.com/i/status/2124551594691932405>
 
 **Reposted by** @tszzl, @_NathanCalvin, @robertwiblin, @willdepue · repost time unknown
 
@@ -155304,10 +155332,12 @@
 
 ## [@deanwball · 2026-11-25T22:23:27+00:00](<https://x.com/i/status/2125717027646324805>)
 
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2125717027646324805","post_url":"https://x.com/i/status/2125717027646324805","posted_at":"2026-11-25T22:23:27+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2125717027646324805","post_url":"https://x.com/i/status/2125717027646324805","posted_at":"2026-11-25T22:23:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2125699708559802741","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > @danrobinson @testingham @TomDavidsonX @basil @ramez @dwarkesh_sp @KelseyTuoc @TheZvi @peterwildeford @ChrisTonetti @tobyordoxford @tylercowen @slatestarcodex I basically agree with all of this.
+
+**Reply to** · <https://x.com/i/status/2125699708559802741>
 
 **Reposted by** @danrobinson · repost time unknown
 
@@ -166662,7 +166692,7 @@
 
 ## [@0x_Osprey · 2026-12-02T19:49:05+00:00](<https://x.com/i/status/2128214892343935200>)
 
-<!-- radar-post {"author":{"handle":"0x_Osprey","id":"805058416838410240","name":"Joe"},"kind":"repost","post_id":"2128214892343935200","post_url":"https://x.com/i/status/2128214892343935200","posted_at":"2026-12-02T19:49:05+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2128206405706600449","modified_at":"1970-01-01T00:00:00.000Z","title":"Tempo is the most prepared blockchain for quantum computers and for AI. "},"author":{"handle":"gakonst","id":"804029200315334656","name":"Georgios Konstantopoulos"},"kind":"original","links":["https://t.co/qR1zKgbXl8","https://x.com/i/article/2128206405706600449"],"post_id":"2128207469528899836","post_url":"https://x.com/i/status/2128207469528899836","posted_at":"2026-12-02T19:19:35+00:00"},"quotes":"https://x.com/i/status/2128207469528899836","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"0x_Osprey","id":"805058416838410240","name":"Joe"},"kind":"repost","post_id":"2128214892343935200","post_url":"https://x.com/i/status/2128214892343935200","posted_at":"2026-12-02T19:49:05+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-02T19:19:35.000Z","id":"2128206405706600449","modified_at":"2026-12-02T19:29:01.000Z","title":"Tempo is the most prepared blockchain for quantum computers and for AI. "},"author":{"handle":"gakonst","id":"804029200315334656","name":"Georgios Konstantopoulos"},"kind":"original","links":["https://t.co/qR1zKgbXl8","https://x.com/i/article/2128206405706600449"],"post_id":"2128207469528899836","post_url":"https://x.com/i/status/2128207469528899836","posted_at":"2026-12-02T19:19:35+00:00"},"quotes":"https://x.com/i/status/2128207469528899836","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > It's inevitable many reply guys will disagree with this due to bag bias or red herring arguments around permissionless consensus participation
@@ -174332,17 +174362,6 @@
 **Links** · <https://t.co/Xc6flPeSHR>
 
 **Media** · <https://pbs.twimg.com/media/HY41Dc5bYAAC9_G.jpg> · <https://pbs.twimg.com/media/HY41Dc2bkAADeEZ.jpg> · <https://pbs.twimg.com/media/HY41Dc4aAAA8m0z.jpg>
-
-## [@tszzl · 2026-12-06T22:09:24+00:00](<https://x.com/i/status/2129699758424092833>)
-
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2129699758424092833","post_url":"https://x.com/i/status/2129699758424092833","posted_at":"2026-12-06T22:09:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129689626365534712","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> @dylanbowmanSF @GuiveAssadi I don’t know why people harp on this tired argument. if hyperpersuasion means hiring thugs to beat you up or offering you money or finding kompromat on your enemies or trade any number of other desires than rational argumentation misaligned computer systems will do that too
-
-**Reply to** · <https://x.com/i/status/2129689626365534712>
-
-**Reposted by** @allTheYud · repost time unknown
 
 ## [@gmdkxh · 2026-12-06T22:18:23+00:00](<https://x.com/i/status/2129702016964546957>)
 
