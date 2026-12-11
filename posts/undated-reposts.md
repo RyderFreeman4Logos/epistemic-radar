@@ -147000,7 +147000,7 @@
 
 ## [@shao__meng · 2026-11-23T02:52:56+00:00](<https://x.com/i/status/2124697678521176245>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2124691596453306368","modified_at":"1970-01-01T00:00:00.000Z","title":"Manus 联创张涛北大分享：砍掉已做好的 AI 浏览器，把透明做成功能；同场讨论通用 Agent 还有没有机会？"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/LuKgnuFAap","https://x.com/i/article/2124691596453306368"],"post_id":"2124697678521176245","post_url":"https://x.com/i/status/2124697678521176245","posted_at":"2026-11-23T02:52:56+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-23T02:52:56.000Z","id":"2124691596453306368","modified_at":"2026-11-23T02:52:56.000Z","title":"Manus 联创张涛北大分享：砍掉已做好的 AI 浏览器，把透明做成功能；同场讨论通用 Agent 还有没有机会？"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/LuKgnuFAap","https://x.com/i/article/2124691596453306368"],"post_id":"2124697678521176245","post_url":"https://x.com/i/status/2124697678521176245","posted_at":"2026-11-23T02:52:56+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > Manus 联合创始人、首席产品官张涛 @hidecloud 在北京大学「AI 创业与投资」第十讲，以「技术与人的边界：AI 时代的产品创新」为题，讲了 Manus 如何诞生、AI 时代做产品的四个关键，以及给年轻创业者的三点建议。 https://t.co/LuKgnuFAap
