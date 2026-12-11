@@ -4310,12 +4310,14 @@
 
 ## [@elonmusk · 2023-04-25T19:41:23+00:00](<https://x.com/i/status/1650948135131258880>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"1650948135131258880","post_url":"https://x.com/i/status/1650948135131258880","posted_at":"2023-04-25T19:41:23+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"1650948135131258880","post_url":"https://x.com/i/status/1650948135131258880","posted_at":"2023-04-25T19:41:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1650946518944215044","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > @TalulahRiley I’ve seen quite a few technologies develop, but none with this level of risk. AGI is significantly higher risk than nuclear weapons, in my opinion.
 >
 > Super smart humans have trouble imagining something vastly smarter than themselves.
+
+**Reply to** · <https://x.com/i/status/1650946518944215044>
 
 **Reposted by** @EthanJPerez · repost time unknown
 
@@ -24163,12 +24165,14 @@
 
 ## [@safaricheung · 2025-09-09T15:39:55+00:00](<https://x.com/i/status/1965440036389929027>)
 
-<!-- radar-post {"author":{"handle":"safaricheung","id":"987508360336424961","name":"safari"},"kind":"repost","links":["https://t.co/dceNugRk9v","https://x.com/safaricheung/status/1965321933823816133"],"post_id":"1965440036389929027","post_url":"https://x.com/i/status/1965440036389929027","posted_at":"2025-09-09T15:39:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"safaricheung","id":"987508360336424961","name":"safari"},"kind":"original","links":["https://t.co/vJRLjEiq7S"],"media":[{"height":2048,"id":"1965321926739722241","type":"photo","url":"https://pbs.twimg.com/media/G0Y54TCbgAEX8Ea.jpg","width":1366}],"post_id":"1965321933823816133","post_url":"https://x.com/i/status/1965321933823816133","posted_at":"2025-09-09T07:50:37+00:00"},"quotes":"https://x.com/i/status/1965321933823816133","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"safaricheung","id":"987508360336424961","name":"safari"},"kind":"repost","links":["https://t.co/dceNugRk9v","https://x.com/safaricheung/status/1965321933823816133"],"post_id":"1965440036389929027","post_url":"https://x.com/i/status/1965440036389929027","posted_at":"2025-09-09T15:39:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"safaricheung","id":"987508360336424961","name":"safari"},"kind":"original","links":["https://t.co/vJRLjEiq7S"],"media":[{"height":2048,"id":"1965321926739722241","type":"photo","url":"https://pbs.twimg.com/media/G0Y54TCbgAEX8Ea.jpg","width":1366}],"post_id":"1965321933823816133","post_url":"https://x.com/i/status/1965321933823816133","posted_at":"2025-09-09T07:50:37+00:00"},"quotes":"https://x.com/i/status/1965321933823816133","reply_context":"link_only","reply_to":"https://x.com/i/status/1965415906659676574","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @waylybaye 下午刚买了德国版，除了售价不太美丽之外相比日版优势最大的还是相机拍照没有强制咔嚓声了，使用 Adobe Project Indigo 拍照很舒服。
 >
 > https://t.co/dceNugRk9v
+
+**Reply to** · <https://x.com/i/status/1965415906659676574>
 
 **Quote** · <https://x.com/i/status/1965321933823816133>
 
@@ -24632,7 +24636,7 @@
 
 ## [@Yintinusa · 2025-09-15T15:48:34+00:00](<https://x.com/i/status/1967616542268686630>)
 
-<!-- radar-post {"author":{"handle":"Yintinusa","id":"894208728005607425","name":"Daisy"},"kind":"repost","post_id":"1967616542268686630","post_url":"https://x.com/i/status/1967616542268686630","posted_at":"2025-09-15T15:48:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KentonMai86","id":"1295528943034855426","name":"Mai"},"kind":"original","post_id":"1967613867741335765","post_url":"https://x.com/i/status/1967613867741335765","posted_at":"2025-09-15T15:37:57+00:00"},"quotes":"https://x.com/i/status/1967613867741335765","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Yintinusa","id":"894208728005607425","name":"Daisy"},"kind":"repost","post_id":"1967616542268686630","post_url":"https://x.com/i/status/1967616542268686630","posted_at":"2025-09-15T15:48:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KentonMai86","id":"1295528943034855426","name":"Mai"},"kind":"reply","post_id":"1967613867741335765","post_url":"https://x.com/i/status/1967613867741335765","posted_at":"2025-09-15T15:37:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1967456778557473080"},"quotes":"https://x.com/i/status/1967613867741335765","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 我18岁出门深圳打工，为了躲避查暂住证，我跟着几个男老乡一起睡过公园的草地，睡过水泥管洞，睡过工地（睡在3楼，四面墙还没建起来，四面来风，还差点被一个老乡强奸，CTM的鬼扯人生）
@@ -24645,6 +24649,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Yintinusa 20年前中国搞收容遣散制度，在街上逮到一个人就查暂住证，没证就拉去挖河沙。现在美国，的ICE逼的的普通人上街都要揣一个护照才能放心，真是三十年河东三十年河西
+
+**Reply to** · <https://x.com/i/status/1967456778557473080>
 
 ## [@RushDoshi · 2025-09-15T16:30:45+00:00](<https://x.com/i/status/1967627154730176756>)
 
@@ -77741,7 +77747,7 @@
 
 ## [@deanwball · 2026-09-12T18:51:08+00:00](<https://x.com/i/status/2098846892343865570>)
 
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2098846892343865570","post_url":"https://x.com/i/status/2098846892343865570","posted_at":"2026-09-12T18:51:08+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2098817101628600383","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2098846892343865570","post_url":"https://x.com/i/status/2098846892343865570","posted_at":"2026-09-12T18:51:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Jason","id":"3840","name":"@jason"},"kind":"original","post_id":"2098817101628600383","post_url":"https://x.com/i/status/2098817101628600383","posted_at":"2026-09-12T16:52:45+00:00"},"quotes":"https://x.com/i/status/2098817101628600383","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Pacing the frontier would make open-weight models more competitive with the closed frontier, not less. The labs aren’t doing this because we are scared of open-weight.
@@ -77749,6 +77755,15 @@
 **Quote** · <https://x.com/i/status/2098817101628600383>
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+**Quoted post** · @Jason
+
+<!-- radar-text quote_post.text -->
+> All the regulations being floated by frontier model companies must be viewed through the lens of them losing tokens to Open-Source models.&#32;
+>
+> The timing of these regulations seems to line up perfectly with Open Source closing the gap significantly (but not completely) — and @nvidia going all in on open source in the last 60 days.&#32;
+>
+> If we’re gonna regulate, why don’t we require that last year’s frontier models and weights be open-sourced?
 
 ## [@SenSanders · 2026-09-12T18:53:10+00:00](<https://x.com/i/status/2098847403134611522>)
 
@@ -77879,7 +77894,7 @@
 
 ## [@logangraham · 2026-09-12T20:50:35+00:00](<https://x.com/i/status/2098876952002048365>)
 
-<!-- radar-post {"author":{"handle":"logangraham","id":"47195143","name":"Logan Graham"},"kind":"repost","post_id":"2098876952002048365","post_url":"https://x.com/i/status/2098876952002048365","posted_at":"2026-09-12T20:50:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OmegaTir","id":"845101782523170816","name":"OmegaTir"},"kind":"original","post_id":"2098852624028037196","post_url":"https://x.com/i/status/2098852624028037196","posted_at":"2026-09-12T19:13:55+00:00"},"quotes":"https://x.com/i/status/2098852624028037196","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"logangraham","id":"47195143","name":"Logan Graham"},"kind":"repost","post_id":"2098876952002048365","post_url":"https://x.com/i/status/2098876952002048365","posted_at":"2026-09-12T20:50:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OmegaTir","id":"845101782523170816","name":"OmegaTir"},"kind":"reply","post_id":"2098852624028037196","post_url":"https://x.com/i/status/2098852624028037196","posted_at":"2026-09-12T19:13:55+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2098833022745243659"},"quotes":"https://x.com/i/status/2098852624028037196","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I’ll donate $1k to charity if you send me a doc I think is good/correct/actionable on how a frontier lab can secure a large % of all software/systems in the world. (We can pick the charity together)
@@ -77892,6 +77907,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Liv_Boeree @DKThomp If we want to slow down, I think the AI frontier labs should donate some percent of their cycles to hardening the internet, software, and hardware.  Making it harder for misaligned AI from pwning everything. While they figure it out.
+
+**Reply to** · <https://x.com/i/status/2098833022745243659>
 
 ## [@peterwildeford · 2026-09-12T20:55:02+00:00](<https://x.com/i/status/2098878074615947624>)
 
