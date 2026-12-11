@@ -181675,6 +181675,21 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@0xGr1mm · 2026-12-10T01:25:41+00:00](<https://x.com/i/status/2130836314618532262>)
+
+<!-- radar-post {"author":{"handle":"0xGr1mm","id":"1454390257739345922","name":"Grimm"},"kind":"repost","media":[{"duration":88.291,"format":"video/mp4","height":1080,"id":"2130834254334509056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130834254334509056/img/nePYwcCUUtkiMv-z.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130834254334509056/vid/avc1/1920x1080/ubO-UZ7x948TIb2S.mp4","width":1920}],"post_id":"2130836314618532262","post_url":"https://x.com/i/status/2130836314618532262","posted_at":"2026-12-10T01:25:41+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Eskiden böyle bi reklam için ödeyeceğiniz parayı bi düşünün...
+>
+> bu 88 saniyelik IKEA reklamının tamamı yapay zekayla yapılmış (IKEA'nın resmi reklamı değil bu arada)
+>
+> fikri olan biri artık tek başına ajans işi çıkarabiliyo. bütçe engel olmaktan çıkınca iş galiba fikre kalıyo... tek kişilik dev kadro çağı
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2130834254334509056/vid/avc1/1920x1080/ubO-UZ7x948TIb2S.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130834254334509056/img/nePYwcCUUtkiMv-z.jpg>
+
 ## [@ChanaMessinger · 2026-12-10T01:31:11+00:00](<https://x.com/i/status/2130837699435336189>)
 
 <!-- radar-post {"author":{"handle":"ChanaMessinger","id":"25215071","name":"Chana"},"kind":"repost","links":["https://airtable.com/appigNDTC4uyDGiNz/pagNfD07zjnLp3t4m/form","https://t.co/7nVgFZ8dL0"],"post_id":"2130837699435336189","post_url":"https://x.com/i/status/2130837699435336189","posted_at":"2026-12-10T01:31:11+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
