@@ -148829,7 +148829,7 @@
 
 ## [@boazbaraktcs · 2026-11-23T15:14:06+00:00](<https://x.com/i/status/2124884201283485934>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2124879181011914754","modified_at":"1970-01-01T00:00:00.000Z","title":"Human empowerment in a few fake graphs"},"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","links":["https://t.co/He4ohnIPVC","https://x.com/i/article/2124879181011914754"],"post_id":"2124884201283485934","post_url":"https://x.com/i/status/2124884201283485934","posted_at":"2026-11-23T15:14:06+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-23T15:14:06.000Z","id":"2124879181011914754","modified_at":"2026-11-23T15:14:06.000Z","title":"Human empowerment in a few fake graphs"},"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","links":["https://t.co/He4ohnIPVC","https://x.com/i/article/2124879181011914754"],"post_id":"2124884201283485934","post_url":"https://x.com/i/status/2124884201283485934","posted_at":"2026-11-23T15:14:06+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/He4ohnIPVC
@@ -180459,7 +180459,7 @@
 
 ## [@ScottLeimroth · 2026-12-08T21:27:49+00:00](<https://x.com/i/status/2130414068964155780>)
 
-<!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2130414068964155780","post_url":"https://x.com/i/status/2130414068964155780","posted_at":"2026-12-08T21:27:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tensorfold_dev","id":"2109723776074006528","name":"TensorFold"},"kind":"original","link_card":{"title":"GitHub - ashhart/BlackwellBoy: Behind the Lies","url":"https://github.com/ashhart/BlackwellBoy"},"links":["https://github.com/ashhart/BlackwellBoy","https://t.co/caCMpdLnIG"],"post_id":"2130328092702908533","post_url":"https://x.com/i/status/2130328092702908533","posted_at":"2026-12-08T15:46:11+00:00"},"quotes":"https://x.com/i/status/2130328092702908533","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"ScottLeimroth","id":"1148223726011342849","name":"Scott R. Leimroth"},"kind":"repost","post_id":"2130414068964155780","post_url":"https://x.com/i/status/2130414068964155780","posted_at":"2026-12-08T21:27:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tensorfold_dev","id":"2109723776074006528","name":"TensorFold"},"kind":"reply","link_card":{"title":"GitHub - ashhart/BlackwellBoy: Behind the Lies","url":"https://github.com/ashhart/BlackwellBoy"},"links":["https://github.com/ashhart/BlackwellBoy","https://t.co/caCMpdLnIG"],"post_id":"2130328092702908533","post_url":"https://x.com/i/status/2130328092702908533","posted_at":"2026-12-08T15:46:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130311968536002758"},"quotes":"https://x.com/i/status/2130328092702908533","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > How crazy do you have to be to make a github about someone? About as crazy as @ashxhart @MiaAI_lab @zuri_1557 or whoever the person is behind these local AI bot scams. People will do anything for money and if you mess with that they get upset. @Blackwellboy pointed out the inconsistencies and now they're trying to dox him and have gone so far as to create a private github. Theyre doing everything besides addressing the inconsistencies and issues raised. Clearly he hit a nerve and their hip pocket. @elonmusk @Safety @github is this sort of harassment ok by you?
@@ -180485,6 +180485,8 @@
 > https://t.co/caCMpdLnIG
 >
 > I'm done engaging with this and you. Going back to shipping TensorFold. 🫶🏼
+
+**Reply to** · <https://x.com/i/status/2130311968536002758>
 
 **GitHub - ashhart/BlackwellBoy: Behind the Lies**
 
@@ -184951,7 +184953,7 @@
 
 ## [@IKrietzberg · 2026-12-10T22:55:07+00:00](<https://x.com/i/status/2131160811888644343>)
 
-<!-- radar-post {"author":{"handle":"IKrietzberg","id":"3293975114","name":"Ian Krietzberg"},"kind":"repost","post_id":"2131160811888644343","post_url":"https://x.com/i/status/2131160811888644343","posted_at":"2026-12-10T22:55:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liquidtrading","id":"1904255366223069184","name":"Liquid"},"kind":"original","links":["https://t.co/8rBasREpoL"],"media":[{"duration":26.71,"format":"video/mp4","height":448,"id":"2131145357765521408","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131145357765521408/img/3Tobut9Z8foMTCPP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131145357765521408/vid/avc1/832x448/K1Vz8plvICNlifQS.mp4","width":832}],"post_id":"2131145372722454733","post_url":"https://x.com/i/status/2131145372722454733","posted_at":"2026-12-10T21:53:46+00:00"},"quotes":"https://x.com/i/status/2131145372722454733","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"IKrietzberg","id":"3293975114","name":"Ian Krietzberg"},"kind":"repost","post_id":"2131160811888644343","post_url":"https://x.com/i/status/2131160811888644343","posted_at":"2026-12-10T22:55:07+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131145372722454733","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > "Whether it was criminal activity or just incredible negligence,” is a remarkable statement coming out of this hearing.
@@ -184959,15 +184961,6 @@
 **Quote** · <https://x.com/i/status/2131145372722454733>
 
 **Reposted by** @GarrisonLovely · repost time unknown
-
-**Quoted post** · @liquidtrading
-
-<!-- radar-text quote_post.text -->
-> JUST IN: Republican Congressman Pat Fallon says Jensen Huang should no longer serve as Nvidia ($NVDA) CEO following today’s classified House Intelligence Committee hearing, questioning whether his conduct amounted to criminal activity or “incredible negligence.” https://t.co/8rBasREpoL
-
-**Links** · <https://t.co/8rBasREpoL>
-
-**Media** · <https://video.twimg.com/amplify_video/2131145357765521408/vid/avc1/832x448/K1Vz8plvICNlifQS.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131145357765521408/img/3Tobut9Z8foMTCPP.jpg>
 
 ## [@canvrno · 2026-12-10T23:30:33+00:00](<https://x.com/i/status/2131169728660144597>)
 
@@ -185661,7 +185654,7 @@
 
 ## [@yonashav · 2026-12-11T05:27:46+00:00](<https://x.com/i/status/2131259626737832024>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > see, if this were me, i would end this incredibly dark section with a statement like “this feels like an alarming position to be stuck in, and we should obviously not widely internally deploy a model we can’t really monitor which has shown misaligned propensities. but we are locked in a competitive industry with no clear rules on internal deployment safety, such that there are no laws against this and intense commercial pressure to do so. we need rules to be put in place immediately to prevent anyone, including us, deploying a model we couldn’t catch setting up a rogue deployment (probably via shared standards on this part of a safety case). one of the highest priorities for our technical teams is now proposing these technical rules, producing lots of transparent evidence to validate their necessity to outsiders, and socializing them widely with other firms and policymakers. please, no one do this, it’s an extremely bad path for the industry to go down. to start, we will not defect first, and will hold ourselves to &#91;insert] clearly articulated standard. if this isn’t adopted as an industry safety standard in the next 30 days, we’ll reconsider. but please, such a deployment is flies in the face of all reasonable engineering safety practices, let us all avoid this.”
@@ -185672,7 +185665,7 @@
 
 **Quote** · <https://x.com/i/status/2131199518591070592>
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
 
 ## [@alperortac · 2026-12-11T06:01:39+00:00](<https://x.com/i/status/2131268153464271016>)
 
@@ -186029,6 +186022,27 @@
 > 服刑現況。 判決後，港府保安局官員表示重判反映罪行嚴重性，而人權組織及多個西方國家政府則對判決表達關切。戴耀廷未就刑期提出上訴，目前正於高度設防的赤柱監獄服刑，連同先前還押的時間計算，預計刑期將於2031年初屆滿。
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@DKThomp · 2026-12-11T13:16:00+00:00](<https://x.com/i/status/2131377461447274550>)
+
+<!-- radar-post {"author":{"handle":"DKThomp","id":"37723353","name":"Derek Thompson"},"kind":"repost","media":[{"height":1446,"id":"2131376664206626816","type":"photo","url":"https://pbs.twimg.com/media/HZQryJiX0AA6zX8.jpg","width":1206},{"height":1149,"id":"2131376664219181056","type":"photo","url":"https://pbs.twimg.com/media/HZQryJlXYAAdZ2M.jpg","width":1206},{"height":1413,"id":"2131376664219201536","type":"photo","url":"https://pbs.twimg.com/media/HZQryJlXsAA7teR.jpg","width":1206},{"height":997,"id":"2131376664202391552","type":"photo","url":"https://pbs.twimg.com/media/HZQryJhXMAA-mto.jpg","width":1206}],"post_id":"2131377461447274550","post_url":"https://x.com/i/status/2131377461447274550","posted_at":"2026-12-11T13:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
+
+<!-- radar-text text -->
+> Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE
+>
+> Working with the polling company Verasight, I show that 21st century leisure technology—social media, in particular—is significantly more likely to be regretted “often” or “always” than any form of leisure that existed before the 21st century.&#32;
+>
+> The rise of online gambling has loaded shame and sin onto guilt. Studies of states that legalized online gambling show that its citizens have more auto theft, bankruptcy, credit card delinquency, and male suicide.
+>
+> Why have we built a leisure economy on regret, shame, and sin? Today’s piece offers several answers, including:
+>
+> 1. A tech story. Algorithmic, "boredom-shaped" media turns a second of boredom into an hour of induced scrolling. These platforms can measure what we choose but not whether we enjoy it, so they keep serving us more of what we wish we hadn't chosen, and transform more of our downtime into “things I do but wish I didn’t”—what many psychiatrists would simply recognize as compulsion.&#32;
+>
+> 2. A moral story. "Modernity teaches us that choice always equals freedom," the historian Sophia Rosenfeld told me. Choice is very good. But a philosophical mistake that we’ve made is to confuse choice with agency. Choice is the ability to do what you want. But agency, which is less visible to the market and its algos, is more foundational to life. It is the ability to align our first-order choices with our higher-order desires. The tragedy of the regret economy is that we use the moments of our lives when we have the most freedom to choose to become people we wish we weren’t.
+
+**Reposted by** @karpathy · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZQryJiX0AA6zX8.jpg> · <https://pbs.twimg.com/media/HZQryJlXYAAdZ2M.jpg> · <https://pbs.twimg.com/media/HZQryJlXsAA7teR.jpg> · <https://pbs.twimg.com/media/HZQryJhXMAA-mto.jpg>
 
 ## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
 
