@@ -68,10 +68,12 @@
 
 ## [@ESYudkowsky · 2019-02-16T13:53:39+00:00](<https://x.com/i/status/1096769579362115584>)
 
-<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"1096769579362115584","post_url":"https://x.com/i/status/1096769579362115584","posted_at":"2019-02-16T13:53:39+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"1096769579362115584","post_url":"https://x.com/i/status/1096769579362115584","posted_at":"2019-02-16T13:53:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1096768444450525185","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @robinhanson When an epistemic hero seems to believe something crazy, you are often better off questioning “seems to believe” before questioning “crazy”, and both should be questioned before shaking your head sadly about the mortal frailty of your heroes.
+
+**Reply to** · <https://x.com/i/status/1096768444450525185>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -28208,7 +28210,7 @@
 
 ## [@yonashav · 2025-11-21T20:44:42+00:00](<https://x.com/i/status/1991971051782480196>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"1991971051782480196","post_url":"https://x.com/i/status/1991971051782480196","posted_at":"2025-11-21T20:44:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","media":[{"alt_text":"RL runs using different system prompts. All runs learned similar rates of reward hacking, but showed very different rates of misalignment. When the model is instructed to reward hack, or told that it should simply try to make the grading script pass in this unusual situation (implying that reward hacking is acceptable), the model still learns to reward hack pervasively, but this does not generalize to broad misalignment.","height":714,"id":"1991938937611313152","type":"photo","url":"https://pbs.twimg.com/media/G6TJ6PaXYAAWKDz.png","width":1920}],"post_id":"1991952432797290528","post_url":"https://x.com/i/status/1991952432797290528","posted_at":"2025-11-21T19:30:43+00:00"},"quotes":"https://x.com/i/status/1991952432797290528","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"1991971051782480196","post_url":"https://x.com/i/status/1991971051782480196","posted_at":"2025-11-21T20:44:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"reply","media":[{"alt_text":"RL runs using different system prompts. All runs learned similar rates of reward hacking, but showed very different rates of misalignment. When the model is instructed to reward hack, or told that it should simply try to make the grading script pass in this unusual situation (implying that reward hacking is acceptable), the model still learns to reward hack pervasively, but this does not generalize to broad misalignment.","height":714,"id":"1991938937611313152","type":"photo","url":"https://pbs.twimg.com/media/G6TJ6PaXYAAWKDz.png","width":1920}],"post_id":"1991952432797290528","post_url":"https://x.com/i/status/1991952432797290528","posted_at":"2025-11-21T19:30:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1991952429102031208"},"quotes":"https://x.com/i/status/1991952432797290528","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > extremely important finding
@@ -28226,11 +28228,13 @@
 >
 > This is “inoculation prompting”: framing reward hacking as acceptable prevents the model from making a link between reward hacking and misalignment—and stops the generalization.
 
+**Reply to** · <https://x.com/i/status/1991952429102031208>
+
 **Media** · <https://pbs.twimg.com/media/G6TJ6PaXYAAWKDz.png>
 
 ## [@saprmarks · 2025-11-21T22:19:39+00:00](<https://x.com/i/status/1991994947277660658>)
 
-<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"1991994947277660658","post_url":"https://x.com/i/status/1991994947277660658","posted_at":"2025-11-21T22:19:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","post_id":"1991952436207243667","post_url":"https://x.com/i/status/1991952436207243667","posted_at":"2025-11-21T19:30:44+00:00"},"quotes":"https://x.com/i/status/1991952436207243667","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"1991994947277660658","post_url":"https://x.com/i/status/1991994947277660658","posted_at":"2025-11-21T22:19:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"reply","post_id":"1991952436207243667","post_url":"https://x.com/i/status/1991952436207243667","posted_at":"2025-11-21T19:30:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1991952432797290528"},"quotes":"https://x.com/i/status/1991952436207243667","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > Anthropic has been using inoculation prompting to improve how models generalize from training on tasks that can be completed in unintended ways.
@@ -28245,6 +28249,8 @@
 
 <!-- radar-text quote_post.text -->
 > We have been using inoculation prompting in production Claude training. We recommend its use as a backstop to prevent misaligned generalization in situations where reward hacks slip through other mitigations.
+
+**Reply to** · <https://x.com/i/status/1991952432797290528>
 
 ## [@_simonsmith · 2025-11-22T01:40:37+00:00](<https://x.com/i/status/1992045520961810871>)
 
@@ -28269,10 +28275,12 @@
 
 ## [@jackclarkSF · 2025-11-22T21:52:10+00:00](<https://x.com/i/status/1992350419046285547>)
 
-<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","post_id":"1992350419046285547","post_url":"https://x.com/i/status/1992350419046285547","posted_at":"2025-11-22T21:52:10+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","post_id":"1992350419046285547","post_url":"https://x.com/i/status/1992350419046285547","posted_at":"2025-11-22T21:52:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1992328386258317591","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
 
 <!-- radar-text text -->
 > @ilyasut Thanks Ilya!
+
+**Reply to** · <https://x.com/i/status/1992328386258317591>
 
 **Reposted by** @EvanHub · repost time unknown
 
@@ -38846,10 +38854,12 @@
 
 ## [@Leo_Abstract · 2026-02-24T22:18:08+00:00](<https://x.com/i/status/2026421410592338230>)
 
-<!-- radar-post {"author":{"handle":"Leo_Abstract","id":"1760431094577659904","name":"Leo Abstract"},"kind":"repost","links":["https://t.co/OFrIdI1uXS"],"media":[{"height":663,"id":"2026421356334821376","type":"photo","url":"https://pbs.twimg.com/media/HB9LfLWaMAAZZgH.png","width":760}],"post_id":"2026421410592338230","post_url":"https://x.com/i/status/2026421410592338230","posted_at":"2026-02-24T22:18:08+00:00","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Leo_Abstract","id":"1760431094577659904","name":"Leo Abstract"},"kind":"repost","links":["https://t.co/OFrIdI1uXS"],"media":[{"height":663,"id":"2026421356334821376","type":"photo","url":"https://pbs.twimg.com/media/HB9LfLWaMAAZZgH.png","width":760}],"post_id":"2026421410592338230","post_url":"https://x.com/i/status/2026421410592338230","posted_at":"2026-02-24T22:18:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2026419320411320596","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @brett02e @allTheYud @mattyglesias @benthompson @ESYudkowsky "doomer" has been derogatory for, at this point, very nearly two whole centuries. it speaks of a certain kind of temperament, and implies (via covert Bulverism) that the one who holds certain convictions only holds them because of this defect of his character. https://t.co/OFrIdI1uXS
+
+**Reply to** · <https://x.com/i/status/2026419320411320596>
 
 **Reposted by** @ESYudkowsky · repost time unknown
 
@@ -48635,7 +48645,7 @@
 
 ## [@Ansel_Flipradio · 2026-05-06T13:11:28+00:00](<https://x.com/i/status/2052013378982613260>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2052009019511128065","modified_at":"1970-01-01T00:00:00.000Z","title":"回应吴国光老师「十大问题」文章系列 – 21世纪制度问题的起点"},"author":{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"},"kind":"repost","links":["https://t.co/x1tm5RvGPP"],"post_id":"2052013378982613260","post_url":"https://x.com/i/status/2052013378982613260","posted_at":"2026-05-06T13:11:28+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-05-06T13:11:28.000Z","id":"2052009019511128065","modified_at":"2026-05-06T13:19:36.000Z","title":"回应吴国光老师「十大问题」文章系列 – 21世纪制度问题的起点"},"author":{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"},"kind":"repost","links":["https://t.co/x1tm5RvGPP"],"post_id":"2052013378982613260","post_url":"https://x.com/i/status/2052013378982613260","posted_at":"2026-05-06T13:11:28+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/x1tm5RvGPP
@@ -52190,7 +52200,7 @@
 
 ## [@zfs2018 · 2026-05-30T22:17:02+00:00](<https://x.com/i/status/2060847983751532929>)
 
-<!-- radar-post {"author":{"handle":"zfs2018","id":"879878173101506560","name":"Fengsheng Zhao"},"kind":"repost","post_id":"2060847983751532929","post_url":"https://x.com/i/status/2060847983751532929","posted_at":"2026-05-30T22:17:02+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2060826972633059330","modified_at":"1970-01-01T00:00:00.000Z","title":"群氓政治才是社会变革的最大阻碍！"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/NTql5JnotH"],"post_id":"2060837502374621443","post_url":"https://x.com/i/status/2060837502374621443","posted_at":"2026-05-30T21:35:23+00:00"},"quotes":"https://x.com/i/status/2060837502374621443","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"zfs2018","id":"879878173101506560","name":"Fengsheng Zhao"},"kind":"repost","post_id":"2060847983751532929","post_url":"https://x.com/i/status/2060847983751532929","posted_at":"2026-05-30T22:17:02+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-05-30T21:35:23.000Z","id":"2060826972633059330","modified_at":"2026-05-30T21:40:35.000Z","title":"群氓政治才是社会变革的最大阻碍！"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/NTql5JnotH"],"post_id":"2060837502374621443","post_url":"https://x.com/i/status/2060837502374621443","posted_at":"2026-05-30T21:35:23+00:00"},"quotes":"https://x.com/i/status/2060837502374621443","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 这段里最值得讨论的，不是“革命还是改良”，而是社会变革到底由什么东西推动。
@@ -52984,7 +52994,7 @@
 
 ## [@gmdkxh · 2026-06-03T13:21:56+00:00](<https://x.com/i/status/2062162871140700398>)
 
-<!-- radar-post {"author":{"handle":"gmdkxh","id":"1918480053006155776","name":"公民抵抗 Civil Resistance"},"kind":"repost","media":[{"height":249,"id":"2062160386116227072","type":"photo","url":"https://pbs.twimg.com/media/HJ5D8gRXEAAOV6G.jpg","width":580}],"post_id":"2062162871140700398","post_url":"https://x.com/i/status/2062162871140700398","posted_at":"2026-06-03T13:21:56+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2042716521592467456","modified_at":"1970-01-01T00:00:00.000Z","title":"AI的全景监狱式控制效力实际上是虚张声势：学界最新研究"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/CjHDpvXKkn"],"post_id":"2042762403939484099","post_url":"https://x.com/i/status/2042762403939484099","posted_at":"2026-04-11T00:31:24+00:00"},"quotes":"https://x.com/i/status/2042762403939484099","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"gmdkxh","id":"1918480053006155776","name":"公民抵抗 Civil Resistance"},"kind":"repost","media":[{"height":249,"id":"2062160386116227072","type":"photo","url":"https://pbs.twimg.com/media/HJ5D8gRXEAAOV6G.jpg","width":580}],"post_id":"2062162871140700398","post_url":"https://x.com/i/status/2062162871140700398","posted_at":"2026-06-03T13:21:56+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-04-11T00:31:24.000Z","id":"2042716521592467456","modified_at":"2026-04-11T00:36:41.000Z","title":"AI的全景监狱式控制效力实际上是虚张声势：学界最新研究"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/CjHDpvXKkn"],"post_id":"2042762403939484099","post_url":"https://x.com/i/status/2042762403939484099","posted_at":"2026-04-11T00:31:24+00:00"},"quotes":"https://x.com/i/status/2042762403939484099","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 【骗人的监控有效和唬人的专制强大】
@@ -53689,7 +53699,7 @@
 
 ## [@22HomoPoliticus · 2026-06-04T01:25:32+00:00](<https://x.com/i/status/2062344970594554189>)
 
-<!-- radar-post {"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","post_id":"2062344970594554189","post_url":"https://x.com/i/status/2062344970594554189","posted_at":"2026-06-04T01:25:32+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","post_id":"2062344970594554189","post_url":"https://x.com/i/status/2062344970594554189","posted_at":"2026-06-04T01:25:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2062332358657716459","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 其实前中东欧共产主义政权的变革模式都表明：在革命和改良之外，还有另一种社会变革模式，在革命跟改良都走不通的时候，就需要探索这种并未完全开发的中间模式。
@@ -53701,6 +53711,8 @@
 > 这就像学数学：要成为科学家，你不得不学数学；但你如果学数学只是为了应试教育做数学题，那你绝对成不了科学家。数学就像是科学家的一种特殊能力，绝不是做题的技术，而是一种实践基础。
 >
 > 我们研究他国社会变革经验，也一样是在培养这种能力，一种普通人不具备的能力，一种需要大量的案例研究和长期专业训练才能获得的能力。就像科学家如果缺乏数学能力没办法搞科学一样，缺乏对社会变革经验的专业训练，也没办法满足社会变革需求，结果只会跟社交媒体上的嘈杂和喧嚣一样，变成淤塞社会变革的噪音。
+
+**Reply to** · <https://x.com/i/status/2062332358657716459>
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
@@ -57382,7 +57394,7 @@
 
 ## [@fi56622380 · 2026-06-25T22:43:11+00:00](<https://x.com/i/status/2070276646993829950>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2070272190596206592","modified_at":"1970-01-01T00:00:00.000Z","title":"AI Semiconductor Endgame: 2026 (II)"},"author":{"handle":"fi56622380","id":"1503621835136462849","name":"fin"},"kind":"repost","links":["https://t.co/1nBmcclbXt"],"post_id":"2070276646993829950","post_url":"https://x.com/i/status/2070276646993829950","posted_at":"2026-06-25T22:43:11+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-06-25T22:43:11.000Z","id":"2070272190596206592","modified_at":"2026-06-25T22:43:11.000Z","title":"AI Semiconductor Endgame: 2026 (II)"},"author":{"handle":"fi56622380","id":"1503621835136462849","name":"fin"},"kind":"repost","links":["https://t.co/1nBmcclbXt"],"post_id":"2070276646993829950","post_url":"https://x.com/i/status/2070276646993829950","posted_at":"2026-06-25T22:43:11+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/1nBmcclbXt
@@ -58143,7 +58155,7 @@
 
 ## [@Democracy_fev64 · 2026-06-30T17:03:56+00:00](<https://x.com/i/status/2072003211691475036>)
 
-<!-- radar-post {"author":{"handle":"Democracy_fev64","id":"1828415953882800128","name":"DemocracyForever"},"kind":"repost","links":["https://t.co/3E8AcRJGIs","https://x.com/i/status/2038036614887141742"],"post_id":"2072003211691475036","post_url":"https://x.com/i/status/2072003211691475036","posted_at":"2026-06-30T17:03:56+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2071808809102917633","modified_at":"1970-01-01T00:00:00.000Z","title":"从防火墙到全球舆论战：中共网军全球化与中国民运面临的新挑战"},"author":{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"},"kind":"original","links":["https://t.co/KpvttpHgOE"],"post_id":"2071810971593789685","post_url":"https://x.com/i/status/2071810971593789685","posted_at":"2026-06-30T04:20:02+00:00"},"quotes":"https://x.com/i/status/2071810971593789685","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"Democracy_fev64","id":"1828415953882800128","name":"DemocracyForever"},"kind":"repost","links":["https://t.co/3E8AcRJGIs","https://x.com/i/status/2038036614887141742"],"post_id":"2072003211691475036","post_url":"https://x.com/i/status/2072003211691475036","posted_at":"2026-06-30T17:03:56+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-06-30T04:20:02.000Z","id":"2071808809102917633","modified_at":"2026-06-30T04:20:02.000Z","title":"从防火墙到全球舆论战：中共网军全球化与中国民运面临的新挑战"},"author":{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"},"kind":"original","links":["https://t.co/KpvttpHgOE"],"post_id":"2071810971593789685","post_url":"https://x.com/i/status/2071810971593789685","posted_at":"2026-06-30T04:20:02+00:00"},"quotes":"https://x.com/i/status/2071810971593789685","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/3E8AcRJGIs
@@ -67766,7 +67778,7 @@
 
 ## [@22HomoPoliticus · 2026-08-15T22:10:45+00:00](<https://x.com/i/status/2088750269030953299>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2088740476937437184","modified_at":"1970-01-01T00:00:00.000Z","title":"布拉格之春的“撬棍作用”"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://t.co/tjZEblZLWK","https://x.com/i/article/2088740476937437184"],"post_id":"2088750269030953299","post_url":"https://x.com/i/status/2088750269030953299","posted_at":"2026-08-15T22:10:45+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-08-15T22:10:45.000Z","id":"2088740476937437184","modified_at":"2026-08-15T22:14:51.000Z","title":"布拉格之春的“撬棍作用”"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://t.co/tjZEblZLWK","https://x.com/i/article/2088740476937437184"],"post_id":"2088750269030953299","post_url":"https://x.com/i/status/2088750269030953299","posted_at":"2026-08-15T22:10:45+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/tjZEblZLWK
@@ -68668,7 +68680,7 @@
 
 ## [@Ansel_Flipradio · 2026-08-20T09:37:02+00:00](<https://x.com/i/status/2090372528179216474>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2090370612242038784","modified_at":"1970-01-01T00:00:00.000Z","title":"大外宣的最严肃讨论：统战，灰域与中共的不对称优势"},"author":{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"},"kind":"repost","links":["https://t.co/9Xl6tC4qiv","https://x.com/i/article/2090370612242038784"],"post_id":"2090372528179216474","post_url":"https://x.com/i/status/2090372528179216474","posted_at":"2026-08-20T09:37:02+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-08-20T09:37:02.000Z","id":"2090370612242038784","modified_at":"2026-08-20T09:37:02.000Z","title":"大外宣的最严肃讨论：统战，灰域与中共的不对称优势"},"author":{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"},"kind":"repost","links":["https://t.co/9Xl6tC4qiv","https://x.com/i/article/2090370612242038784"],"post_id":"2090372528179216474","post_url":"https://x.com/i/status/2090372528179216474","posted_at":"2026-08-20T09:37:02+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/9Xl6tC4qiv
@@ -148016,7 +148028,7 @@
 
 ## [@jukan05 · 2026-11-23T08:43:58+00:00](<https://x.com/i/status/2124786021636456505>)
 
-<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"repost","post_id":"2124786021636456505","post_url":"https://x.com/i/status/2124786021636456505","posted_at":"2026-11-23T08:43:58+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","post_id":"2124786021636456505","post_url":"https://x.com/i/status/2124786021636456505","posted_at":"2026-11-23T08:43:58+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > Korean media report that Samsung plans to add a production line capable of processing 20,000 wafers per month at its X2 NAND flash fab in Xi’an, China, bringing the fab to its full production capacity.
@@ -149263,7 +149275,7 @@
 
 ## [@damnang2 · 2026-11-23T20:47:22+00:00](<https://x.com/i/status/2124968068103520521>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2124965255419977728","modified_at":"1970-01-01T00:00:00.000Z","title":"CPO Update: The Company-by-Company Map to 2030"},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/cx1DA1rv8u","https://x.com/i/article/2124965255419977728"],"post_id":"2124968068103520521","post_url":"https://x.com/i/status/2124968068103520521","posted_at":"2026-11-23T20:47:22+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-23T20:47:22.000Z","id":"2124965255419977728","modified_at":"2026-11-23T20:47:22.000Z","title":"CPO Update: The Company-by-Company Map to 2030"},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/cx1DA1rv8u","https://x.com/i/article/2124965255419977728"],"post_id":"2124968068103520521","post_url":"https://x.com/i/status/2124968068103520521","posted_at":"2026-11-23T20:47:22+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/cx1DA1rv8u
@@ -152510,10 +152522,12 @@
 
 ## [@tszzl · 2026-11-25T01:23:26+00:00](<https://x.com/i/status/2125399931275870546>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2125399931275870546","post_url":"https://x.com/i/status/2125399931275870546","posted_at":"2026-11-25T01:23:26+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2125399931275870546","post_url":"https://x.com/i/status/2125399931275870546","posted_at":"2026-11-25T01:23:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125300531673391291","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > @Turn_Trout making smarter AIs saves lives, creates tremendous growth, discovers miracles, increases the number of things people can do and more. you are being unserious as a safetyist if you don’t acknowledge the obvious upside of building smarter AIs
+
+**Reply to** · <https://x.com/i/status/2125300531673391291>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -154872,10 +154886,12 @@
 
 ## [@ankit_math_11 · 2026-11-25T17:38:20+00:00](<https://x.com/i/status/2125645275528302760>)
 
-<!-- radar-post {"author":{"handle":"ankit_math_11","id":"447205895","name":"Ankit"},"kind":"repost","post_id":"2125645275528302760","post_url":"https://x.com/i/status/2125645275528302760","posted_at":"2026-11-25T17:38:20+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"ankit_math_11","id":"447205895","name":"Ankit"},"kind":"repost","post_id":"2125645275528302760","post_url":"https://x.com/i/status/2125645275528302760","posted_at":"2026-11-25T17:38:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125624014395892085","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > @AcerFur Yes I would say this is one instance where AI has been successful in building a beautiful theory of complexity measures for tensors. By bringing in analytic techniques, it has managed to create a beautiful framework for proving arithmetic complexity lower bounds.
+
+**Reply to** · <https://x.com/i/status/2125624014395892085>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -156729,7 +156745,7 @@
 
 ## [@tobyordoxford · 2026-11-26T09:31:30+00:00](<https://x.com/i/status/2125885144422572138>)
 
-<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2125885144422572138","post_url":"https://x.com/i/status/2125885144422572138","posted_at":"2026-11-26T09:31:30+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2125885144422572138","post_url":"https://x.com/i/status/2125885144422572138","posted_at":"2026-11-26T09:31:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2125651041794609439","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Thanks Tom. My disagreement with this is that I don't think the METR report provided much evidence for an RSI-driven 2x speedup.
@@ -156739,6 +156755,8 @@
 > On top of all of that, there is the fact that this was only observed for Anthropic. If you run the data for frontier labs the effect disappears. But Anthropic was gaining ECI slower than the frontier for most of the measured period, and this improvement just got them back to the frontier. So it could easily be a catch-up growth effect or just one of the many wobbles in the curves of ECI over time (which are larger at the individual lab level).
 > So I think the visible evidence from the METR report shouldn't update you to anywhere near 2x the ECI per year due to RSI.
 > I don't have as much to say re the redacted aspects of the report, though I see these as very similar to trying to read the tea leaves of what researchers at the labs say. I already knew the Anthropic researchers feel things are taking off, so for me it was only a small update that METR researchers who live in the Bay and were embedded in Anthropic for a while ended up with the same view.
+
+**Reply to** · <https://x.com/i/status/2125651041794609439>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -156924,7 +156942,7 @@
 
 ## [@whyyoutouzhele · 2026-11-26T12:16:09+00:00](<https://x.com/i/status/2125926580216033348>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125915675814170624","modified_at":"1970-01-01T00:00:00.000Z","title":"一位中国企业家致习近平先生的公开信：建议不再连任并推动和平转型"},"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/0B8ALeV6Fh","https://x.com/i/article/2125915675814170624"],"post_id":"2125926580216033348","post_url":"https://x.com/i/status/2125926580216033348","posted_at":"2026-11-26T12:16:09+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-26T12:16:09.000Z","id":"2125915675814170624","modified_at":"2026-11-26T12:16:09.000Z","title":"一位中国企业家致习近平先生的公开信：建议不再连任并推动和平转型"},"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/0B8ALeV6Fh","https://x.com/i/article/2125915675814170624"],"post_id":"2125926580216033348","post_url":"https://x.com/i/status/2125926580216033348","posted_at":"2026-11-26T12:16:09+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
 
 <!-- radar-text text -->
 > 11月26日，中国企业家薛健委托我们发布致习近平的公开信。
@@ -160813,10 +160831,12 @@
 
 ## [@patrickc · 2026-11-28T23:20:39+00:00](<https://x.com/i/status/2126818583468822613>)
 
-<!-- radar-post {"author":{"handle":"patrickc","id":"4939401","name":"Patrick Collison"},"kind":"repost","post_id":"2126818583468822613","post_url":"https://x.com/i/status/2126818583468822613","posted_at":"2026-11-28T23:20:39+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"patrickc","id":"4939401","name":"Patrick Collison"},"kind":"repost","post_id":"2126818583468822613","post_url":"https://x.com/i/status/2126818583468822613","posted_at":"2026-11-28T23:20:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2126815052812705942","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > I don’t think this is true. The airplane, computer, and even nuclear power were overwhelmingly popular when introduced. A 1957 poll found 76% support for nuclear power, for example. One can of course debate the moral importance of public opinion on such matters, but the specific claim that the public has historically been opposed to technological progress does not seem correct to me.
+
+**Reply to** · <https://x.com/i/status/2126815052812705942>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -161221,19 +161241,23 @@
 
 ## [@tengyanAI · 2026-11-29T03:31:35+00:00](<https://x.com/i/status/2126881734298095931>)
 
-<!-- radar-post {"author":{"handle":"tengyanAI","id":"1299523632868110338","name":"Teng Yan"},"kind":"repost","post_id":"2126881734298095931","post_url":"https://x.com/i/status/2126881734298095931","posted_at":"2026-11-29T03:31:35+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"tengyanAI","id":"1299523632868110338","name":"Teng Yan"},"kind":"repost","post_id":"2126881734298095931","post_url":"https://x.com/i/status/2126881734298095931","posted_at":"2026-11-29T03:31:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126786359381889027","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > @damnang2 love this!
+
+**Reply to** · <https://x.com/i/status/2126786359381889027>
 
 **Reposted by** @damnang2 · repost time unknown
 
 ## [@Dman_Online · 2026-11-29T03:34:40+00:00](<https://x.com/i/status/2126882508218175732>)
 
-<!-- radar-post {"author":{"handle":"Dman_Online","id":"540488825","name":"Derek"},"kind":"repost","post_id":"2126882508218175732","post_url":"https://x.com/i/status/2126882508218175732","posted_at":"2026-11-29T03:34:40+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"Dman_Online","id":"540488825","name":"Derek"},"kind":"repost","post_id":"2126882508218175732","post_url":"https://x.com/i/status/2126882508218175732","posted_at":"2026-11-29T03:34:40+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126872197629349919","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > Heavy Claude code user since June 2025. Used Neon for the first time with Antigravity today. I had it review some of the work Opus has recently done and it couldn’t find anything meaningful to improve upon. On par with the intelligence/experience of Opus 5.5 but don’t feel like it’s ready to be trusted with workflows I currently use Claude for. Nonetheless impressive model/product from google.
+
+**Reply to** · <https://x.com/i/status/2126872197629349919>
 
 **Reposted by** @damnang2 · repost time unknown
 
@@ -162348,7 +162372,7 @@
 
 ## [@jukan05 · 2026-11-30T05:22:23+00:00](<https://x.com/i/status/2127272006941073468>)
 
-<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"repost","post_id":"2127272006941073468","post_url":"https://x.com/i/status/2127272006941073468","posted_at":"2026-11-30T05:22:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"original","link_card":{"title":"イビデン、AI半導体部品で2兆円投資構想　岐阜県内に工場用地取得","url":"https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/"},"links":["https://t.co/yJgq7rSiAO","https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/"],"post_id":"2127271209138352194","post_url":"https://x.com/i/status/2127271209138352194","posted_at":"2026-11-30T05:19:13+00:00"},"quotes":"https://x.com/i/status/2127271209138352194","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","post_id":"2127272006941073468","post_url":"https://x.com/i/status/2127272006941073468","posted_at":"2026-11-30T05:22:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","link_card":{"title":"イビデン、AI半導体部品で2兆円投資構想　岐阜県内に工場用地取得","url":"https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/"},"links":["https://t.co/yJgq7rSiAO","https://www.nikkei.com/article/DGXZQOFD302D90Q6A131C2000000/"],"post_id":"2127271209138352194","post_url":"https://x.com/i/status/2127271209138352194","posted_at":"2026-11-30T05:19:13+00:00"},"quotes":"https://x.com/i/status/2127271209138352194","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > This is a very notable move. It looks like Ibiden's customers (Nvidia, Intel, etc.) have signaled demand extending beyond 2030.
@@ -165449,10 +165473,12 @@
 
 ## [@nabla_theta · 2026-12-01T23:11:51+00:00](<https://x.com/i/status/2127903533420990751>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2127903533420990751","post_url":"https://x.com/i/status/2127903533420990751","posted_at":"2026-12-01T23:11:51+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2127903533420990751","post_url":"https://x.com/i/status/2127903533420990751","posted_at":"2026-12-01T23:11:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127831575157174713","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > mechainterp researcher: nerv doesn’t want you to know that the evas are grown not engineered, we don’t understand how they work, and our “synchronization evals” kinda suck
+
+**Reply to** · <https://x.com/i/status/2127831575157174713>
 
 **Reposted by** @tszzl · repost time unknown
 
