@@ -186540,6 +186540,27 @@
 
 **Media** · <https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg>
 
+## [@OpenAI · 2026-12-11T19:11:38+00:00](<https://x.com/i/status/2131466959531442389>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/introducing-gpt-6-3-astra/","https://t.co/hnpAM1PBeR"],"media":[{"duration":129.429,"format":"video/mp4","height":1080,"id":"2131461993253273600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131461993253273600/img/OYgE5YySg6wGTswN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4","width":1920}],"post_id":"2131466959531442389","post_url":"https://x.com/i/status/2131466959531442389","posted_at":"2026-12-11T19:11:38+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3 Astra can build things end to end that no model could before.
+>
+> Including this video.
+>
+> It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.
+>
+> Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.
+>
+> https://t.co/hnpAM1PBeR
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://openai.com/index/introducing-gpt-6-3-astra/> · <https://t.co/hnpAM1PBeR>
+
+**Media** · <https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131461993253273600/img/OYgE5YySg6wGTswN.jpg>
+
 ## [@markminervini · 2026-12-11T19:14:09+00:00](<https://x.com/i/status/2131467593965858822>)
 
 <!-- radar-post {"author":{"handle":"markminervini","id":"105353526","name":"Mark Minervini"},"kind":"repost","media":[{"height":600,"id":"2131467590560063488","type":"photo","url":"https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg","width":800}],"post_id":"2131467593965858822","post_url":"https://x.com/i/status/2131467593965858822","posted_at":"2026-12-11T19:14:09+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -186555,6 +186576,17 @@
 **Reposted by** @damnang2 · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg>
+
+## [@JaEsf · 2026-12-11T19:50:24+00:00](<https://x.com/i/status/2131476714350063993>)
+
+<!-- radar-post {"author":{"handle":"JaEsf","id":"2620495344","name":"Jacob Eliosoff"},"kind":"repost","post_id":"2131476714350063993","post_url":"https://x.com/i/status/2131476714350063993","posted_at":"2026-12-11T19:50:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131461552566153698","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> This is a great read and I agree with Garrison that more of us should know this history
+
+**Quote** · <https://x.com/i/status/2131461552566153698>
+
+**Reposted by** @GarrisonLovely · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
