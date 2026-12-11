@@ -1530,7 +1530,7 @@
 
 ## [@linmaomao2020 · 2022-07-16T15:12:49+00:00](<https://x.com/i/status/1548324782277505027>)
 
-<!-- radar-post {"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"repost","post_id":"1548324782277505027","post_url":"https://x.com/i/status/1548324782277505027","posted_at":"2022-07-16T15:12:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"4KgXMfpWNbz52th","id":"1409960250585718786","name":"👊Savage Ellen🔫🗯😈"},"kind":"original","post_id":"1548272275463368708","post_url":"https://x.com/i/status/1548272275463368708","posted_at":"2022-07-16T11:44:10+00:00"},"quotes":"https://x.com/i/status/1548272275463368708","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"linmaomao2020","id":"1338855048164470785","name":"林毛毛"},"kind":"repost","post_id":"1548324782277505027","post_url":"https://x.com/i/status/1548324782277505027","posted_at":"2022-07-16T15:12:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"4KgXMfpWNbz52th","id":"1409960250585718786","name":"👊Savage Ellen🔫🗯😈"},"kind":"reply","post_id":"1548272275463368708","post_url":"https://x.com/i/status/1548272275463368708","posted_at":"2022-07-16T11:44:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1548257667872804866"},"quotes":"https://x.com/i/status/1548272275463368708","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 在现代文明社会之所以拥有大量资源去救助病残障弱，恰恰是因为，这里的女性拥有更大自主生育权，因此后代的病残障弱概率更低。
@@ -1546,6 +1546,8 @@
 <!-- radar-text quote_post.text -->
 > @linmaomao2020 狼、鯨豚也出現過長期照顧群體內殘疾個體的情況，但牠們不會跟殘疾個體繁衍。
 > 人類女就真離譜🤷‍♂️
+
+**Reply to** · <https://x.com/i/status/1548257667872804866>
 
 ## [@elonmusk · 2022-08-02T05:15:23+00:00](<https://x.com/i/status/1554335028313718784>)
 
@@ -1685,7 +1687,7 @@
 
 ## [@evilinside44 · 2022-10-11T12:42:40+00:00](<https://x.com/i/status/1579814741542785024>)
 
-<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1579814741542785024","post_url":"https://x.com/i/status/1579814741542785024","posted_at":"2022-10-11T12:42:40+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1579814741542785024","post_url":"https://x.com/i/status/1579814741542785024","posted_at":"2022-10-11T12:42:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1579813553149648897","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 2020年的武汉是一个夹边沟
@@ -1699,6 +1701,8 @@
 > 夹边沟的真实意义是：祖国的系统性压迫搭配一些失控的要素，就可以变成真正的、字面意义上生不如死的地狱
 >
 > 想想去年郑州地铁大水漫过肩膀的那几个小时吧
+
+**Reply to** · <https://x.com/i/status/1579813553149648897>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -1861,10 +1865,12 @@
 
 ## [@reginageorgesha · 2022-10-16T02:58:44+00:00](<https://x.com/i/status/1581479727843667969>)
 
-<!-- radar-post {"author":{"handle":"reginageorgesha","id":"1454450834612187138","name":"regina🏳️‍🌈"},"kind":"repost","links":["https://t.co/uPfWERmpiv"],"media":[{"height":2532,"id":"1581479711859167233","type":"photo","url":"https://pbs.twimg.com/media/FfKLazzaUAEP-xl.jpg","width":1170},{"height":2532,"id":"1581479711850778625","type":"photo","url":"https://pbs.twimg.com/media/FfKLazxaUAEXKdZ.jpg","width":1170}],"post_id":"1581479727843667969","post_url":"https://x.com/i/status/1581479727843667969","posted_at":"2022-10-16T02:58:44+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"reginageorgesha","id":"1454450834612187138","name":"regina🏳️‍🌈"},"kind":"repost","links":["https://t.co/uPfWERmpiv"],"media":[{"height":2532,"id":"1581479711859167233","type":"photo","url":"https://pbs.twimg.com/media/FfKLazzaUAEP-xl.jpg","width":1170},{"height":2532,"id":"1581479711850778625","type":"photo","url":"https://pbs.twimg.com/media/FfKLazxaUAEXKdZ.jpg","width":1170}],"post_id":"1581479727843667969","post_url":"https://x.com/i/status/1581479727843667969","posted_at":"2022-10-16T02:58:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1581469341501239296","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @MachineGun____ 我转了别的直播🤣看评论笑死我了 https://t.co/uPfWERmpiv
+
+**Reply to** · <https://x.com/i/status/1581469341501239296>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -1952,11 +1958,13 @@
 
 ## [@Epiphan56557568 · 2022-10-16T06:14:30+00:00](<https://x.com/i/status/1581528993958105091>)
 
-<!-- radar-post {"author":{"handle":"Epiphan56557568","id":"1358030164492382209","name":"Epiphany"},"kind":"repost","links":["https://t.co/jaNxJzPFWg"],"media":[{"height":906,"id":"1581528982927060992","type":"photo","url":"https://pbs.twimg.com/media/FfK4Ow1aMAAvZ7e.jpg","width":298},{"height":888,"id":"1581528983526846464","type":"photo","url":"https://pbs.twimg.com/media/FfK4OzEaMAAYUN0.png","width":308},{"height":680,"id":"1581528984202129408","type":"photo","url":"https://pbs.twimg.com/media/FfK4O1laMAAnEm8.png","width":323},{"height":779,"id":"1581528984994861058","type":"photo","url":"https://pbs.twimg.com/media/FfK4O4iaUAIlTj6.png","width":306}],"post_id":"1581528993958105091","post_url":"https://x.com/i/status/1581528993958105091","posted_at":"2022-10-16T06:14:30+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Epiphan56557568","id":"1358030164492382209","name":"Epiphany"},"kind":"repost","links":["https://t.co/jaNxJzPFWg"],"media":[{"height":906,"id":"1581528982927060992","type":"photo","url":"https://pbs.twimg.com/media/FfK4Ow1aMAAvZ7e.jpg","width":298},{"height":888,"id":"1581528983526846464","type":"photo","url":"https://pbs.twimg.com/media/FfK4OzEaMAAYUN0.png","width":308},{"height":680,"id":"1581528984202129408","type":"photo","url":"https://pbs.twimg.com/media/FfK4O1laMAAnEm8.png","width":323},{"height":779,"id":"1581528984994861058","type":"photo","url":"https://pbs.twimg.com/media/FfK4O4iaUAIlTj6.png","width":306}],"post_id":"1581528993958105091","post_url":"https://x.com/i/status/1581528993958105091","posted_at":"2022-10-16T06:14:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1581527812485173249","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @RFA_Chinese 就算被折磨的圈養牲口也會本能嘶嚎
 > “彭立法”勇士的壯舉最大意義就是讓十億牆內外屁民奴隸奴才牢記千年來世代被極權奴役禁錮的生存狀態，起碼在內心深處保持星星點點自由意志和做人（或野生動物）的底線，至少拒絕被習包變態清零運動徹底禁錮思維，依個人能力行動，為自己和後代爭取自由生存空間。 https://t.co/jaNxJzPFWg
+
+**Reply to** · <https://x.com/i/status/1581527812485173249>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -2035,10 +2043,12 @@
 
 ## [@initiumnews · 2022-10-16T08:12:20+00:00](<https://x.com/i/status/1581558646986936322>)
 
-<!-- radar-post {"author":{"handle":"initiumnews","id":"3232393554","name":"端傳媒 Initium Media"},"kind":"repost","post_id":"1581558646986936322","post_url":"https://x.com/i/status/1581558646986936322","posted_at":"2022-10-16T08:12:20+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"initiumnews","id":"3232393554","name":"端傳媒 Initium Media"},"kind":"repost","post_id":"1581558646986936322","post_url":"https://x.com/i/status/1581558646986936322","posted_at":"2022-10-16T08:12:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1581558644298362880","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 至於屢被外界批評的清零政策，習近平視為政績之一，稱讚中國在防疫上取得的成功，並強調要堅持「動態清零」。他說，「動態清零」能最大限度保護人民生命安全。堅持「動態清零」，就是中共堅持「人民至上、生命至上」。 4/5
+
+**Reply to** · <https://x.com/i/status/1581558644298362880>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -2103,10 +2113,12 @@
 
 ## [@Dragon18GhK · 2022-10-22T07:35:17+00:00](<https://x.com/i/status/1583723650607644673>)
 
-<!-- radar-post {"author":{"handle":"Dragon18GhK","id":"864519419698925568","name":"Honourable guy🇨🇦🇨🇳🇺🇸"},"kind":"repost","post_id":"1583723650607644673","post_url":"https://x.com/i/status/1583723650607644673","posted_at":"2022-10-22T07:35:17+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"Dragon18GhK","id":"864519419698925568","name":"Honourable guy🇨🇦🇨🇳🇺🇸"},"kind":"repost","post_id":"1583723650607644673","post_url":"https://x.com/i/status/1583723650607644673","posted_at":"2022-10-22T07:35:17+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1583716508936511489","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @evilinside44 就和当年毛一样，把身边所有人都干掉，他才会觉得安心。然后毛一死，立刻开启四人帮政变。中国人的命运真的是苦啊。不过话说回来，有什么样的人民，才有什么样的政治体制。
+
+**Reply to** · <https://x.com/i/status/1583716508936511489>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -2121,7 +2133,7 @@
 
 ## [@evilinside44 · 2022-10-22T09:49:01+00:00](<https://x.com/i/status/1583757307459997696>)
 
-<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1583757307459997696","post_url":"https://x.com/i/status/1583757307459997696","posted_at":"2022-10-22T09:49:01+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1583757307459997696","post_url":"https://x.com/i/status/1583757307459997696","posted_at":"2022-10-22T09:49:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1583720126171402240","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 李克强 栗战书 习近平，这三个人哪个人的表情像是胡「突发疾病」？
@@ -2133,11 +2145,13 @@
 >
 > 开了几天会都闭幕式坐这儿了才发现是老年痴呆？？？？？
 
+**Reply to** · <https://x.com/i/status/1583720126171402240>
+
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@evilinside44 · 2022-10-22T14:13:50+00:00](<https://x.com/i/status/1583823949602750464>)
 
-<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1583823949602750464","post_url":"https://x.com/i/status/1583823949602750464","posted_at":"2022-10-22T14:13:50+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1583823949602750464","post_url":"https://x.com/i/status/1583823949602750464","posted_at":"2022-10-22T14:13:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1583822918936428544","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 大国历史上有发生过类似的事情吗？
@@ -2145,6 +2159,8 @@
 > 我倒是看过人民大会堂如何训练服务员的视频，连杯子怎么摆都搞得跟制造航天飞机一样精准
 >
 > 哗哗上来俩保安，把前主席从现主席身边「拉」走，其他人基本连正眼都不去多瞧两眼，你跟我说这种事很正常/平常？？？
+
+**Reply to** · <https://x.com/i/status/1583822918936428544>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -2232,10 +2248,12 @@
 
 ## [@evilinside44 · 2022-10-24T15:24:38+00:00](<https://x.com/i/status/1584566544134127616>)
 
-<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","links":["https://t.co/buxJiLHsJg"],"media":[{"height":2048,"id":"1584566538639532032","type":"photo","url":"https://pbs.twimg.com/media/Ff2C3xqUYAASNCP.jpg","width":962},{"height":2048,"id":"1584566538643771392","type":"photo","url":"https://pbs.twimg.com/media/Ff2C3xrVEAA8Gro.jpg","width":1126}],"post_id":"1584566544134127616","post_url":"https://x.com/i/status/1584566544134127616","posted_at":"2022-10-24T15:24:38+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","links":["https://t.co/buxJiLHsJg"],"media":[{"height":2048,"id":"1584566538639532032","type":"photo","url":"https://pbs.twimg.com/media/Ff2C3xqUYAASNCP.jpg","width":962},{"height":2048,"id":"1584566538643771392","type":"photo","url":"https://pbs.twimg.com/media/Ff2C3xrVEAA8Gro.jpg","width":1126}],"post_id":"1584566544134127616","post_url":"https://x.com/i/status/1584566544134127616","posted_at":"2022-10-24T15:24:38+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1584566047130034176","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/buxJiLHsJg
+
+**Reply to** · <https://x.com/i/status/1584566047130034176>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -2245,10 +2263,12 @@
 
 ## [@evilinside44 · 2022-10-24T15:28:11+00:00](<https://x.com/i/status/1584567436254187523>)
 
-<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","links":["https://t.co/HvwvpiC94y"],"media":[{"height":1512,"id":"1584567430499602432","type":"photo","url":"https://pbs.twimg.com/media/Ff2DrsGVEAAJ-K5.jpg","width":1170}],"post_id":"1584567436254187523","post_url":"https://x.com/i/status/1584567436254187523","posted_at":"2022-10-24T15:28:11+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","links":["https://t.co/HvwvpiC94y"],"media":[{"height":1512,"id":"1584567430499602432","type":"photo","url":"https://pbs.twimg.com/media/Ff2DrsGVEAAJ-K5.jpg","width":1170}],"post_id":"1584567436254187523","post_url":"https://x.com/i/status/1584567436254187523","posted_at":"2022-10-24T15:28:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1584566544134127616","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/HvwvpiC94y
+
+**Reply to** · <https://x.com/i/status/1584566544134127616>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -3237,7 +3257,7 @@
 
 ## [@tankman2002 · 2023-01-25T06:39:19+00:00](<https://x.com/i/status/1618136413572337666>)
 
-<!-- radar-post {"author":{"handle":"tankman2002","id":"588093066","name":"二大爷"},"kind":"repost","post_id":"1618136413572337666","post_url":"https://x.com/i/status/1618136413572337666","posted_at":"2023-01-25T06:39:19+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"tankman2002","id":"588093066","name":"二大爷"},"kind":"repost","post_id":"1618136413572337666","post_url":"https://x.com/i/status/1618136413572337666","posted_at":"2023-01-25T06:39:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1618136157350694917","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 首先，历代文字狱的立足点都是“上纲上线、罗织罪名”，中共也不例外。单凭文字的证据一定是站不住，所以他们的审讯核心无一例外是利用普通人面对铁拳的恐惧，要求你“自认其罪”。
@@ -3245,6 +3265,8 @@
 > 所以应对的原则是：认错不认罪。
 >
 > 所谓认错就是不要和他们硬刚，要柔中带刚，你说我犯错，可以认，甚至可以写保证书。
+
+**Reply to** · <https://x.com/i/status/1618136157350694917>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -3316,11 +3338,13 @@
 
 ## [@NekoStranding · 2023-02-10T04:58:35+00:00](<https://x.com/i/status/1623909272290729984>)
 
-<!-- radar-post {"author":{"handle":"NekoStranding","id":"3007505119","name":"毒猫猫 | 量化摸鱼师"},"kind":"repost","post_id":"1623909272290729984","post_url":"https://x.com/i/status/1623909272290729984","posted_at":"2023-02-10T04:58:35+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"NekoStranding","id":"3007505119","name":"毒猫猫 | 量化摸鱼师"},"kind":"repost","post_id":"1623909272290729984","post_url":"https://x.com/i/status/1623909272290729984","posted_at":"2023-02-10T04:58:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1623742090927816704","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @tankman2002 Name me one 不是「给我起一个名字」，而是「你给我找一个？」
 > 连来就是：「给我找一个愿意换到习那个位置上的国家领导人？找一个？有吗？」
+
+**Reply to** · <https://x.com/i/status/1623742090927816704>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -3874,10 +3898,12 @@
 
 ## [@BananaChristoph · 2023-03-25T04:29:32+00:00](<https://x.com/i/status/1639484638027718656>)
 
-<!-- radar-post {"author":{"handle":"BananaChristoph","id":"1347014115223425027","name":"Christopher Banana ▽"},"kind":"repost","links":["https://t.co/icdBItuOQ1"],"media":[{"height":1365,"id":"1639484633715986432","type":"photo","url":"https://pbs.twimg.com/media/FsCelodaUAAp0w_.jpg","width":2048}],"post_id":"1639484638027718656","post_url":"https://x.com/i/status/1639484638027718656","posted_at":"2023-03-25T04:29:32+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"BananaChristoph","id":"1347014115223425027","name":"Christopher Banana ▽"},"kind":"repost","links":["https://t.co/icdBItuOQ1"],"media":[{"height":1365,"id":"1639484633715986432","type":"photo","url":"https://pbs.twimg.com/media/FsCelodaUAAp0w_.jpg","width":2048}],"post_id":"1639484638027718656","post_url":"https://x.com/i/status/1639484638027718656","posted_at":"2023-03-25T04:29:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1639483309754585089","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @peachypit8964 旧石器人觉得地球就是大号女人，所以下雨就是奶水(埃及人认为星空是喷出来的奶滴)，海潮是月经，春天怀孕，秋天生孩，所以死人要包裹成婴儿姿势塞回大地(子宫)，墓地建设基本就是一个横躺女人的阴部结构 https://t.co/icdBItuOQ1
+
+**Reply to** · <https://x.com/i/status/1639483309754585089>
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
@@ -17974,7 +18000,7 @@
 
 ## [@shiningseainsun · 2025-03-19T20:13:28+00:00](<https://x.com/i/status/1902453388765491357>)
 
-<!-- radar-post {"author":{"handle":"shiningseainsun","id":"1844687355288186880","name":"只属于8964自己8964的房间"},"kind":"repost","post_id":"1902453388765491357","post_url":"https://x.com/i/status/1902453388765491357","posted_at":"2025-03-19T20:13:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shiningseainsun","id":"1844687355288186880","name":"只属于8964自己8964的房间"},"kind":"original","post_id":"1902451417706852704","post_url":"https://x.com/i/status/1902451417706852704","posted_at":"2025-03-19T20:05:38+00:00"},"quotes":"https://x.com/i/status/1902451417706852704","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"shiningseainsun","id":"1844687355288186880","name":"只属于8964自己8964的房间"},"kind":"repost","post_id":"1902453388765491357","post_url":"https://x.com/i/status/1902453388765491357","posted_at":"2025-03-19T20:13:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shiningseainsun","id":"1844687355288186880","name":"只属于8964自己8964的房间"},"kind":"reply","post_id":"1902451417706852704","post_url":"https://x.com/i/status/1902451417706852704","posted_at":"2025-03-19T20:05:38+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1902272719246520526"},"quotes":"https://x.com/i/status/1902451417706852704","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 反孝是激女区老生常谈。但洼地有这么多还没觉醒，还被孝道洗脑的女性呢。林毛毛的输出绝对是有意义的。她五十多岁应该有别的议题，确实，但每个议题都要有人做啊。林毛毛不讲反孝了，就少一点讲反孝的声音。对于已经成功吐毒的人来说，确实没啥影响，但对还未吐毒的人，新一代的人来说呢？
@@ -17987,6 +18013,8 @@
 
 <!-- radar-text quote_post.text -->
 > @larry29197 对啊，搞什么歧视呢。林毛毛自身确实有局限性，但她笃定而且持续的反孝输出对于刚觉醒还在摇摆的女性来说很有用。男权社会到处都在洗脑，多一个人讲出反孝的声音就多一点星火，不至于感到孤立无援。她讲反孝只会损害到男权，对女性百利无一害，不懂在嘲讽什么？
+
+**Reply to** · <https://x.com/i/status/1902272719246520526>
 
 ## [@davidfolkenflik · 2025-03-19T20:33:10+00:00](<https://x.com/i/status/1902458346382184609>)
 
