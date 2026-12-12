@@ -190102,6 +190102,23 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131359092199632896/vid/avc1/960x720/SGK9VPyxbP1E80BM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131359092199632896/img/NBp8js2ypONma92U.jpg> · <https://www.youtube.com/embed/yXDQ3dKVqxc> · <https://img.youtube.com/vi/yXDQ3dKVqxc/maxresdefault.jpg>
 
+## [@thinkymachines · 2026-12-11T22:12:08+00:00](<https://x.com/i/status/2131512385060155713>)
+
+<!-- radar-post {"author":{"handle":"thinkymachines","id":"1891523745929732096","name":"Thinking Machines"},"kind":"repost","link_card":{"title":"Inkling 2 Mini Base","url":"https://thinkingmachines.ai/news/inkling-2-mini-base/"},"links":["https://t.co/feEgW3xvXl","https://thinkingmachines.ai/news/inkling-2-mini-base/"],"post_id":"2131512385060155713","post_url":"https://x.com/i/status/2131512385060155713","posted_at":"2026-12-11T22:12:08+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.
+> https://t.co/feEgW3xvXl
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Inkling 2 Mini Base**
+
+<!-- radar-text link_card.description -->
+> Today we are releasing Inkling 2 Mini Base to facilitate open research into model character and alignment. This model is the base checkpoint from which Inkling 2 Mini was post-trained.
+
+**Links** · <https://t.co/feEgW3xvXl> · <https://thinkingmachines.ai/news/inkling-2-mini-base/>
+
 ## [@ElliotC1 · 2026-12-11T22:44:54+00:00](<https://x.com/i/status/2131520631703576823>)
 
 <!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1536,"id":"2131520623512035328","type":"photo","url":"https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg","width":2048}],"post_id":"2131520631703576823","post_url":"https://x.com/i/status/2131520631703576823","posted_at":"2026-12-11T22:44:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131153597106925872","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -190148,6 +190165,21 @@
 **Links** · <https://t.co/ePAq4yLpvK>
 
 **Media** · <https://pbs.twimg.com/media/HZS3w-zWsAAE89K.jpg>
+
+## [@mayfer · 2026-12-12T00:36:28+00:00](<https://x.com/i/status/2131548704712819055>)
+
+<!-- radar-post {"author":{"handle":"mayfer","id":"14103325","name":"murat 🍥"},"kind":"repost","links":["https://t.co/JjtZSzXrFX"],"media":[{"height":2572,"id":"2131548632902246400","type":"photo","url":"https://pbs.twimg.com/media/HZTIMC2boAA2QEr.jpg","width":3018}],"post_id":"2131548704712819055","post_url":"https://x.com/i/status/2131548704712819055","posted_at":"2026-12-12T00:36:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131512385060155713","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> oh an actual base model, hello https://t.co/JjtZSzXrFX
+
+**Quote** · <https://x.com/i/status/2131512385060155713>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/JjtZSzXrFX>
+
+**Media** · <https://pbs.twimg.com/media/HZTIMC2boAA2QEr.jpg>
 
 ## [@DKokotajlo · 2026-12-12T00:40:01+00:00](<https://x.com/i/status/2131549598498082851>)
 
