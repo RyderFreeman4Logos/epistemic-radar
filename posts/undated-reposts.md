@@ -187045,6 +187045,23 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@hk_watch · 2026-12-10T09:32:49+00:00](<https://x.com/i/status/2130958906469818611>)
+
+<!-- radar-post {"author":{"handle":"hk_watch","id":"914877149164789760","name":"Hong Kong Watch"},"kind":"repost","media":[{"height":1080,"id":"2130957374479355905","type":"photo","url":"https://pbs.twimg.com/media/HZKucRlXUAE4_1z.jpg","width":1080}],"post_id":"2130958906469818611","post_url":"https://x.com/i/status/2130958906469818611","posted_at":"2026-12-10T09:32:49+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+
+<!-- radar-text text -->
+> Last night, @NDConservatism, @ecrgroup's think tank, honoured Jimmy Lai with a 2026 Margaret Thatcher Award 👏
+>
+> Lai stood up for a free press and a free #HongKong. Today he is behind bars, serving an unjust 20-year sentence.
+>
+> May this award remind the free world, especially democratic governments, not to forget him and to seek his release.
+>
+> #FreeJimmyLai
+
+**Reposted by** @ChenggangXu2024 · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZKucRlXUAE4_1z.jpg>
+
 ## [@AIEngineering_ · 2026-12-10T10:00:24+00:00](<https://x.com/i/status/2130965848839921840>)
 
 <!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":892,"id":"2130963142754598912","type":"photo","url":"https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png","width":737}],"post_id":"2130965848839921840","post_url":"https://x.com/i/status/2130965848839921840","posted_at":"2026-12-10T10:00:24+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
