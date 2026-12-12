@@ -189881,6 +189881,23 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@whyyoutouzhele · 2026-12-12T02:20:00+00:00](<https://x.com/i/status/2131574760492659051>)
+
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/64N2Kweaoq"],"media":[{"height":1200,"id":"2131569611334443008","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJmbYAAMCCm.jpg","width":589},{"height":1200,"id":"2131569611342815232","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJobIAARV9u.jpg","width":900},{"height":1200,"id":"2131569611351244800","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJqbwAAf4Sx.jpg","width":900},{"height":1200,"id":"2131569611409956864","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJ4boAA_7Cq.jpg","width":900},{"height":1200,"id":"2131569611426717696","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJ8bYAApezx.jpg","width":900},{"height":1200,"id":"2131569611372134400","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJvagAAchWJ.jpg","width":900},{"height":1200,"id":"2131569611384758272","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJybIAAKOu1.jpg","width":900},{"height":1200,"id":"2131569611401555968","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJ2bcAAf44_.jpg","width":900},{"height":1200,"id":"2131569611435044864","type":"photo","url":"https://pbs.twimg.com/media/HZTbRJ-acAALwhy.jpg","width":900},{"height":1200,"id":"2131569611451875328","type":"photo","url":"https://pbs.twimg.com/media/HZTbRKCbQAARBV_.jpg","width":900}],"post_id":"2131574760492659051","post_url":"https://x.com/i/status/2131574760492659051","posted_at":"2026-12-12T02:20:00+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> 12月10日，一位网友创作了一组视觉艺术作品，纪念那些因仇恨与暴力失去生命的亚洲人。
+>
+> 作者说：“那个被烧灼出的空洞，象征着无辜生命遭受的残酷抹除，以及他们在我们集体记忆中留下的伤痕。”
+>
+> 作者说：“他们值得被看见”（They deserve a presence）。 https://t.co/64N2Kweaoq
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**Links** · <https://t.co/64N2Kweaoq>
+
+**Media** · <https://pbs.twimg.com/media/HZTbRJmbYAAMCCm.jpg> · <https://pbs.twimg.com/media/HZTbRJobIAARV9u.jpg> · <https://pbs.twimg.com/media/HZTbRJqbwAAf4Sx.jpg> · <https://pbs.twimg.com/media/HZTbRJ4boAA_7Cq.jpg> · <https://pbs.twimg.com/media/HZTbRJ8bYAApezx.jpg> · <https://pbs.twimg.com/media/HZTbRJvagAAchWJ.jpg> · <https://pbs.twimg.com/media/HZTbRJybIAAKOu1.jpg> · <https://pbs.twimg.com/media/HZTbRJ2bcAAf44_.jpg> · <https://pbs.twimg.com/media/HZTbRJ-acAALwhy.jpg> · <https://pbs.twimg.com/media/HZTbRKCbQAARBV_.jpg>
+
 ## [@szuljq · 2026-12-12T04:13:38+00:00](<https://x.com/i/status/2131603358427549756>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","post_id":"2131603358427549756","post_url":"https://x.com/i/status/2131603358427549756","posted_at":"2026-12-12T04:13:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"changchuan888","id":"2027925365415677959","name":"王长川"},"kind":"original","links":["https://t.co/yRUWxjpOSu"],"media":[{"duration":18.033,"format":"video/mp4","height":1350,"id":"2131517206521413632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131517206521413632/img/Gipt245upZbZRthx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131517206521413632/vid/avc1/1080x1350/xJWNVvw87jr176MP.mp4","width":1080}],"post_id":"2131559849469329827","post_url":"https://x.com/i/status/2131559849469329827","posted_at":"2026-12-12T01:20:45+00:00"},"quotes":"https://x.com/i/status/2131559849469329827","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
