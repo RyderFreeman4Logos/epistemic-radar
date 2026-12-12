@@ -4485,10 +4485,12 @@
 
 ## [@ESYudkowsky · 2023-05-22T13:49:19+00:00](<https://x.com/i/status/1660644007343538177>)
 
-<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"1660644007343538177","post_url":"https://x.com/i/status/1660644007343538177","posted_at":"2023-05-22T13:49:19+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"1660644007343538177","post_url":"https://x.com/i/status/1660644007343538177","posted_at":"2023-05-22T13:49:19+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1660630806937862145","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > People be like "What's the difference between internal models and vibes?"  If you've ever gone "shit bad prediction, guess X got falsified" then X is what I'm calling a 'model'.  If you wanna call it a 'vibe' we're just using words different.
+
+**Reply to** · <https://x.com/i/status/1660630806937862145>
 
 **Reposted by** @robbensinger · repost time unknown
 
@@ -70965,7 +70967,7 @@
 
 ## [@allTheYud · 2026-08-26T20:06:45+00:00](<https://x.com/i/status/2092705329477996641>)
 
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2092705329477996641","post_url":"https://x.com/i/status/2092705329477996641","posted_at":"2026-08-26T20:06:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2092705329477996641","post_url":"https://x.com/i/status/2092705329477996641","posted_at":"2026-08-26T20:06:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2092689978429956465","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Demis and Shane weren't doing "the same thing but less dumb".  Back then, Demis and Shane and other people like that would go about carefully saying that what they were doing was "function approximation" rather than using the term "neural networks", so they wouldn't be confused with the Emergence Guys.
@@ -70995,6 +70997,8 @@
 > A:  The fact that I introduced Bob-2 in complimentary terms to Peter Thiel is, indeed, a historical trail showing that this was not a retcon.  Similarly that I never spoke contemptuously then of gradients or matrix multiplications, despite my using math as appropriate in other contexts like biology or probability.  You can also look up how Bob-2 was introducing himself as Dr. Function Approximator at the time...
 >
 > Look, this is kinda like if you'd gone around saying how Adolf was a terrible politician who'd never get anywhere, and somebody was like, "But World War II though", and you were like, "Uh this was a completely different Adolf you've never heard of, because I was correct that he wouldn't get anywhere; and yeah it sounds weird now to a child of the modern era, but back *then* almost nobody had heard yet of the *later* Adolf, which is why, for example, I never talked about the later Adolf's mustache; it was a different guy."
+
+**Reply to** · <https://x.com/i/status/2092689978429956465>
 
 **Reposted by** @robbensinger · repost time unknown
 
@@ -126711,10 +126715,12 @@
 
 ## [@So8res · 2026-11-11T00:23:20+00:00](<https://x.com/i/status/2120311375708688610>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2120311375708688610","post_url":"https://x.com/i/status/2120311375708688610","posted_at":"2026-11-11T00:23:20+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2120311375708688610","post_url":"https://x.com/i/status/2120311375708688610","posted_at":"2026-11-11T00:23:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120311374110683246","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > We're all hoping the trends finally break. We're hoping the data is wrong. Personally, I put less stock in these mathematical models than many of my peers. But if trends continue and if the race is not stopped, I don't know whether we'll last another year.
+
+**Reply to** · <https://x.com/i/status/2120311374110683246>
 
 **Reposted by** @robbensinger · repost time unknown
 
