@@ -104018,7 +104018,7 @@
 
 ## [@wenjie8964 · 2026-10-21T02:45:00+00:00](<https://x.com/i/status/2112736885181452596>)
 
-<!-- radar-post {"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"repost","post_id":"2112736885181452596","post_url":"https://x.com/i/status/2112736885181452596","posted_at":"2026-10-21T02:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AD1922Kula","id":"1823919740588580865","name":"Dr. Kula@VR活動開始準備中"},"kind":"original","post_id":"2112734924222656797","post_url":"https://x.com/i/status/2112734924222656797","posted_at":"2026-10-21T02:37:13+00:00"},"quotes":"https://x.com/i/status/2112734924222656797","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"wenjie8964","id":"188867522","name":"Jonathan Livingston"},"kind":"repost","post_id":"2112736885181452596","post_url":"https://x.com/i/status/2112736885181452596","posted_at":"2026-10-21T02:45:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AD1922Kula","id":"1823919740588580865","name":"Dr. Kula@VR活動開始準備中"},"kind":"reply","post_id":"2112734924222656797","post_url":"https://x.com/i/status/2112734924222656797","posted_at":"2026-10-21T02:37:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112430074767274490"},"quotes":"https://x.com/i/status/2112734924222656797","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > 彼を社会思想史の材料として捉えるならば、曹長青には確かに一定のサンプルとしての価値がある。というのも、彼の中には、研究するに値するいくつかの要素が重なり合っている。
@@ -104036,6 +104036,8 @@
 
 <!-- radar-text quote_post.text -->
 > @wenjie8964 反構築の社会思想史においては重要な気もしています。
+
+**Reply to** · <https://x.com/i/status/2112430074767274490>
 
 ## [@im23pds · 2026-10-21T03:13:20+00:00](<https://x.com/i/status/2112744015368163829>)
 
@@ -115515,7 +115517,7 @@
 
 ## [@manjiru_perori2 · 2026-11-02T23:55:47+00:00](<https://x.com/i/status/2117405341747151265>)
 
-<!-- radar-post {"author":{"handle":"manjiru_perori2","id":"3049411284","name":"３代目卍琉ペロリ"},"kind":"repost","post_id":"2117405341747151265","post_url":"https://x.com/i/status/2117405341747151265","posted_at":"2026-11-02T23:55:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MH_Ecenter","id":"1254680984554893313","name":"んもけけ生態研究所"},"kind":"original","post_id":"2117111064882184293","post_url":"https://x.com/i/status/2117111064882184293","posted_at":"2026-11-02T04:26:26+00:00"},"quotes":"https://x.com/i/status/2117111064882184293","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"manjiru_perori2","id":"3049411284","name":"３代目卍琉ペロリ"},"kind":"repost","post_id":"2117405341747151265","post_url":"https://x.com/i/status/2117405341747151265","posted_at":"2026-11-02T23:55:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MH_Ecenter","id":"1254680984554893313","name":"んもけけ生態研究所"},"kind":"reply","post_id":"2117111064882184293","post_url":"https://x.com/i/status/2117111064882184293","posted_at":"2026-11-02T04:26:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117108135500673153"},"quotes":"https://x.com/i/status/2117111064882184293","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > 日本人って「なんでその問題が起こっているのか」という根本的な分析が苦手でつねに臭いものを蓋をすることしか出来んよなってこれとか未成年のSNS規制論争みてて思う
@@ -115529,6 +115531,8 @@
 
 <!-- radar-text quote_post.text -->
 > 電車に飛び込まれてクソ迷惑なのは分かるが、そういう現象が定量的に観測されてる時点で社会のエラーとして取り扱うべきなのに、それを感情論で排斥しては分断が深まっている現状に対して、分断構造の主体を自殺者に押し付けることで更に排斥を進めていく恐ろしさ。
+
+**Reply to** · <https://x.com/i/status/2117108135500673153>
 
 ## [@TechMDAI · 2026-11-03T00:42:50+00:00](<https://x.com/i/status/2117417181226910165>)
 
