@@ -157806,10 +157806,12 @@
 
 ## [@louiselu007 · 2026-11-25T13:54:31+00:00](<https://x.com/i/status/2125588946419913095>)
 
-<!-- radar-post {"author":{"handle":"louiselu007","id":"2024295800189403136","name":"路易斯"},"kind":"repost","links":["https://t.co/ndkkxE8j0A"],"media":[{"height":1488,"id":"2125588932528398336","type":"photo","url":"https://pbs.twimg.com/media/HX-b303bYAAFqZ0.jpg","width":2336}],"post_id":"2125588946419913095","post_url":"https://x.com/i/status/2125588946419913095","posted_at":"2026-11-25T13:54:31+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"author":{"handle":"louiselu007","id":"2024295800189403136","name":"路易斯"},"kind":"repost","links":["https://t.co/ndkkxE8j0A"],"media":[{"height":1488,"id":"2125588932528398336","type":"photo","url":"https://pbs.twimg.com/media/HX-b303bYAAFqZ0.jpg","width":2336}],"post_id":"2125588946419913095","post_url":"https://x.com/i/status/2125588946419913095","posted_at":"2026-11-25T13:54:31+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125569188060156233","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > @gshota666 我也刚搬，顺便用 everme @evermind 同步了下记忆，无缝链接工作流 https://t.co/ndkkxE8j0A
+
+**Reply to** · <https://x.com/i/status/2125569188060156233>
 
 **Reposted by** @ElliotChen · repost time unknown
 
@@ -184522,7 +184524,7 @@
 
 ## [@tongfeifan · 2026-12-09T06:33:25+00:00](<https://x.com/i/status/2130551373389566234>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130550587519541248","modified_at":"1970-01-01T00:00:00.000Z","title":"是的，我们拿下了 Product Hunt 榜一 "},"author":{"handle":"tongfeifan","id":"875303048","name":"Feifan"},"kind":"repost","links":["https://t.co/ErhyYW1gt8","https://x.com/i/article/2130550587519541248"],"post_id":"2130551373389566234","post_url":"https://x.com/i/status/2130551373389566234","posted_at":"2026-12-09T06:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-09T06:33:25.000Z","id":"2130550587519541248","modified_at":"2026-12-09T06:33:25.000Z","title":"是的，我们拿下了 Product Hunt 榜一 "},"author":{"handle":"tongfeifan","id":"875303048","name":"Feifan"},"kind":"repost","links":["https://t.co/ErhyYW1gt8","https://x.com/i/article/2130550587519541248"],"post_id":"2130551373389566234","post_url":"https://x.com/i/status/2130551373389566234","posted_at":"2026-12-09T06:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"ElliotChen","id":"1735423477799342080","name":"Elliot 艾略特"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/ErhyYW1gt8
