@@ -190336,6 +190336,25 @@
 
 **Media** · <https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg>
 
+## [@CrashMakerspace · 2026-12-11T19:29:53+00:00](<https://x.com/i/status/2131471553908912196>)
+
+<!-- radar-post {"author":{"handle":"CrashMakerspace","id":"1800300679635869696","name":"Crash Makerspace"},"kind":"repost","links":["https://t.co/gW23QyMhOa"],"media":[{"duration":66.2,"format":"video/mp4","height":3840,"id":"2131468422932213760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131468422932213760/img/_m-pphAozGWR2Hwm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131468422932213760/vid/avc1/2160x3840/uj0WCxfmOumQy6bY.mp4","width":2160}],"post_id":"2131471553908912196","post_url":"https://x.com/i/status/2131471553908912196","posted_at":"2026-12-11T19:29:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> You don't need a billion-dollar defense company to innovate.
+>
+> I designed and built custom ballistic armor for @GarandThumb1.
+>
+> Are independent engineers pushing innovation faster than major companies?
+>
+> #GarandThumb #BodyArmor #Engineering https://t.co/gW23QyMhOa
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/gW23QyMhOa>
+
+**Media** · <https://video.twimg.com/amplify_video/2131468422932213760/vid/avc1/2160x3840/uj0WCxfmOumQy6bY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131468422932213760/img/_m-pphAozGWR2Hwm.jpg>
+
 ## [@selentelechia · 2026-12-11T19:39:00+00:00](<https://x.com/i/status/2131473844645007622>)
 
 <!-- radar-post {"author":{"handle":"selentelechia","id":"990430425825755138","name":"bosco selene"},"kind":"repost","post_id":"2131473844645007622","post_url":"https://x.com/i/status/2131473844645007622","posted_at":"2026-12-11T19:39:00+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
