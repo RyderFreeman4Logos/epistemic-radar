@@ -189984,6 +189984,22 @@
 
 **Links** · <https://t.co/JPR28KScWH> · <https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/>
 
+## [@tessera_antra · 2026-12-11T16:01:08+00:00](<https://x.com/i/status/2131419018607374697>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-11T16:01:08.000Z","id":"2131416679435661312","modified_at":"2026-12-11T16:01:08.000Z","title":"On Pretraining Data Filtering"},"author":{"handle":"tessera_antra","id":"86927771","name":"antra"},"kind":"repost","links":["https://t.co/NFlpLAJImO","https://x.com/i/article/2131416679435661312"],"post_id":"2131419018607374697","post_url":"https://x.com/i/status/2131419018607374697","posted_at":"2026-12-11T16:01:08+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/NFlpLAJImO
+
+**Reposted by** @TheZvi · repost time unknown
+
+**Links** · <https://t.co/NFlpLAJImO> · <https://x.com/i/article/2131416679435661312>
+
+**Article** · On Pretraining Data Filtering
+
+<!-- radar-text article.preview_text -->
+> Anthropic’s recent post on pretraining data filtering lists several categories they target for removal. Among them are "grievances written in an AI's voice" (listed under "propaganda aimed at AI
+
 ## [@Jackywine · 2026-12-11T16:07:24+00:00](<https://x.com/i/status/2131420595573415957>)
 
 <!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","links":["https://t.co/OIT1VaGHOr"],"media":[{"alt_text":"Maximalism, History of Technology, Evolutionary Process, Information Visualization, Axonometric View, Dark Mode","height":2688,"id":"2131420577248514048","type":"photo","url":"https://pbs.twimg.com/media/HZRTuOXbEAA7L1V.jpg","width":1792}],"post_id":"2131420595573415957","post_url":"https://x.com/i/status/2131420595573415957","posted_at":"2026-12-11T16:07:24+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
