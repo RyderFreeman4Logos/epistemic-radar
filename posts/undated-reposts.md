@@ -191641,6 +191641,53 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131492169781276672/vid/avc1/1280x720/Sssft9YQO2p6EGN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131492169781276672/img/jndZtFfX7pvMu_DC.jpg>
 
+## [@CKCapitalxx · 2026-12-12T21:33:53+00:00](<https://x.com/i/status/2131865144187822322>)
+
+<!-- radar-post {"author":{"handle":"CKCapitalxx","id":"1264320021481873408","name":"CK Capital"},"kind":"repost","post_id":"2131865144187822322","post_url":"https://x.com/i/status/2131865144187822322","posted_at":"2026-12-12T21:33:53+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Finance Twitter gets a lot of hate, but there are some accounts out here doing incredible work.
+>
+> These are my personal favorites and must follows:
+>
+> @KawzInvests&#32;
+> @ParadisLabs&#32;
+> @VantixResearch&#32;
+> @michaelsikand&#32;
+> @Brownmoose&#32;
+> @saso_capital&#32;
+> @BULLOFBRITAIN&#32;
+> @KevInvestingYT&#32;
+> @pequityresearch&#32;
+> @wallstengine&#32;
+> @StonkChris&#32;
+> @ren_stocks&#32;
+> @TheBigBerbowski&#32;
+> @jukan05&#32;
+> @SteveUrkelDude&#32;
+> @babyfolio&#32;
+> @LeifInvests&#32;
+> @outliercapx&#32;
+> @PhotonBull&#32;
+> @retail_mourinho&#32;
+> @TheRonnieVShow&#32;
+> @aleabitoreddit&#32;
+> @amitisinvesting&#32;
+> @damnang2&#32;
+> @JonahLupton&#32;
+> @danielkoss&#32;
+> @jrouldz&#32;
+> @EhrmantrautCap_&#32;
+> @Gaetano2026&#32;
+> @ChrisCamillo&#32;
+> @zephyr_z9&#32;
+> @JonkooTrades&#32;
+> @BlackPantherCap&#32;
+>
+> Probably forgot a few, but go show them some love.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
