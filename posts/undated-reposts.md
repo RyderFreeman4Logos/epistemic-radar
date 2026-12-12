@@ -191199,6 +191199,32 @@
 
 **Media** · <https://video.twimg.com/tweet_video/HZVJ95sa8AAmQ-3.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZVJ95sa8AAmQ-3.jpg>
 
+## [@0xValkyrie_ai · 2026-12-12T10:25:53+00:00](<https://x.com/i/status/2131697037758673157>)
+
+<!-- radar-post {"author":{"handle":"0xValkyrie_ai","id":"1949110751677046784","name":"有志出海"},"kind":"repost","post_id":"2131697037758673157","post_url":"https://x.com/i/status/2131697037758673157","posted_at":"2026-12-12T10:25:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"quote","post_id":"2131591039794512038","post_url":"https://x.com/i/status/2131591039794512038","posted_at":"2026-12-12T03:24:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131305876560769443"},"quotes":"https://x.com/i/status/2131591039794512038","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 其实和酒店的WiFi 无关，只要你切网络，没关Claude， 妄想反正VPN 不通， 其他流量应该也不通的， 但是不是的。原因如下：
+>
+> 1. 你的VPN 一直通过A 网络连接，你这个时候所有的流量的确走了VPN,  PC 里面的路由表强制流量走VPN&#32;
+>
+> 2. 当你连接 B 网络， 也就是切换网络了， 这个时候VPN 就断了，VPN 需要重新连接，在VPN 成功建立链接以前， 你PC 所有的流量都不再走VPN 了，而是通过 B 网络直连的（PC 路由表里面没有VPN 路由了， 所以都走B网络出去）。&#32;
+>
+> Claude 服务端发现一个来自中国网络的链接，那么也不需要什么KYC 了（除非你的账号进白名单了）， 直接违反使用规则， 封掉
+
+**Quote** · <https://x.com/i/status/2131591039794512038>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Quoted post** · @bozhou_ai
+
+<!-- radar-text quote_post.text -->
+> 各位千万不要乱连酒店 WiFi，我用了两个多月的 Claude 账号直接被秒了
+>
+> 来深圳出趟差，连上酒店 WiFi，定时任务启动然后发一条请求，立马被封号，VPN 是一直开着的。
+
+**Quote** · <https://x.com/i/status/2131305876560769443>
+
 ## [@Kenntnis22 · 2026-12-12T11:08:56+00:00](<https://x.com/i/status/2131707871775662250>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":136.174,"format":"video/mp4","height":1080,"id":"2131707505025634304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131707505025634304/img/RfSYd6mJ911vvTVO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131707505025634304/vid/avc1/1920x1080/TkyI8MQwNAl2ryma.mp4","width":1920}],"post_id":"2131707871775662250","post_url":"https://x.com/i/status/2131707871775662250","posted_at":"2026-12-12T11:08:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/BPPzysAncq"],"media":[{"duration":44.837,"format":"video/mp4","height":1920,"id":"2131518636992901120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4","width":1080}],"post_id":"2131598667777761373","post_url":"https://x.com/i/status/2131598667777761373","posted_at":"2026-12-12T03:55:00+00:00"},"quotes":"https://x.com/i/status/2131598667777761373","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -191239,6 +191265,25 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg>
 
+## [@0xValkyrie_ai · 2026-12-12T11:14:27+00:00](<https://x.com/i/status/2131709259805073842>)
+
+<!-- radar-post {"author":{"handle":"0xValkyrie_ai","id":"1949110751677046784","name":"有志出海"},"kind":"repost","links":["https://t.co/VlnDGdpcOm","https://x.com/0xValkyrie_ai/status/2131401695980847304?a=HvVB7Sb-geetffL3roc&s=20"],"post_id":"2131709259805073842","post_url":"https://x.com/i/status/2131709259805073842","posted_at":"2026-12-12T11:14:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131647357662208327","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 其实免K的这个教程，可以扩展到KYC的验证， 也就是说假如遇到了KYC ，用乌云大佬的这套环境，KYC 至少不会秒封。&#32;
+>  为什么这么说？ 原因我这周才知道，KYC 不仅仅是采集你信息这么简单， 还会在采集你身份信息的时候， 还收集你认证时候吗， 设备的信息， 包含但不限于，IP 地址， 有没有用VPN，用没有用代理。
+>
+> 身份证信息和你设备的信息都存在KYC 的服务器上， Claude 可以随时调用，然后和你使用的Claude 的环境做对比。
+>
+> 细节都在这篇文章里面了
+> https://t.co/VlnDGdpcOm
+
+**Quote** · <https://x.com/i/status/2131647357662208327>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/VlnDGdpcOm> · <https://x.com/0xValkyrie_ai/status/2131401695980847304?a=HvVB7Sb-geetffL3roc&amp;s=20>
+
 ## [@hrguid · 2026-12-12T11:49:09+00:00](<https://x.com/i/status/2131717992895611391>)
 
 <!-- radar-post {"author":{"handle":"hrguid","id":"69236662","name":"Harsha"},"kind":"repost","links":["https://t.co/k3eYTVhIBs"],"media":[{"height":1350,"id":"2131717297756844032","type":"photo","url":"https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg","width":1080}],"post_id":"2131717992895611391","post_url":"https://x.com/i/status/2131717992895611391","posted_at":"2026-12-12T11:49:09+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -191277,6 +191322,15 @@
 **Links** · <https://t.co/J3m03jGo7B>
 
 **Media** · <https://pbs.twimg.com/media/HZVk_aJW8AAVo1c.png>
+
+## [@chunxiangai · 2026-12-12T13:26:46+00:00](<https://x.com/i/status/2131742558363750677>)
+
+<!-- radar-post {"author":{"handle":"chunxiangai","id":"913314383526223872","name":"赵纯想"},"kind":"repost","post_id":"2131742558363750677","post_url":"https://x.com/i/status/2131742558363750677","posted_at":"2026-12-12T13:26:46+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 不烧心地告诉你，3D、视觉、音视频多模态，第一名了。写代码，后端架构，业务逻辑，还是体感 85% 的 neon，70% 的 Fable 5.2。
+
+**Reposted by** @Pluvio9yte · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
