@@ -163647,7 +163647,7 @@
 
 ## [@yulmu_coffee · 2026-11-28T06:40:33+00:00](<https://x.com/i/status/2126566899303793011>)
 
-<!-- radar-post {"author":{"handle":"yulmu_coffee","id":"1613556689957158913","name":"율무커피 YulmuCoffee"},"kind":"repost","link_card":{"title":"개방형 모델의 지도 및 증류 미세 조정  |  Gemini Enterprise Agent Platform  |  Google Cloud Documentation","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning?hl=ko"},"links":["https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning?hl=ko","https://t.co/WCp4vI6cOq"],"post_id":"2126566899303793011","post_url":"https://x.com/i/status/2126566899303793011","posted_at":"2026-11-28T06:40:33+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"yulmu_coffee","id":"1613556689957158913","name":"율무커피 YulmuCoffee"},"kind":"repost","link_card":{"title":"개방형 모델의 지도 및 증류 미세 조정  |  Gemini platform  |  Google Cloud Documentation","url":"https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning?hl=ko"},"links":["https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/tuning/open-model-tuning?hl=ko","https://t.co/WCp4vI6cOq"],"post_id":"2126566899303793011","post_url":"https://x.com/i/status/2126566899303793011","posted_at":"2026-11-28T06:40:33+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > 구글이 모델 증류를 장려한다...는 말도 안 되는 소리가 많이 들려오네요.
@@ -163662,7 +163662,7 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
-**개방형 모델의 지도 및 증류 미세 조정 | Gemini Enterprise Agent Platform | Google Cloud Documentation**
+**개방형 모델의 지도 및 증류 미세 조정 | Gemini platform | Google Cloud Documentation**
 
 <!-- radar-text link_card.description -->
 > 오픈 모델로 지도 미세 조정을 사용하는 방법을 알아봅니다.
