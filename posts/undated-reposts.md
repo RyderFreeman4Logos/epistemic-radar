@@ -191411,6 +191411,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg>
 
+## [@far__el · 2026-12-12T11:58:31+00:00](<https://x.com/i/status/2131720348710416573>)
+
+<!-- radar-post {"author":{"handle":"far__el","id":"1512436396132380675","name":"Far El"},"kind":"repost","media":[{"height":675,"id":"2131720338920894465","type":"photo","url":"https://pbs.twimg.com/media/HZVkWpna8AEzjyQ.jpg","width":1200}],"post_id":"2131720348710416573","post_url":"https://x.com/i/status/2131720348710416573","posted_at":"2026-12-12T11:58:31+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> I set our autonomous agent swarm loose across live astronomy archives (Roman, Gaia DR4, NASA SPHEREx DR1, DESI DR1, TESS &amp; WISE) to hunt for technosignatures with new cross-archive methods.
+>
+> Along the way we found 5 Dyson-swarm-style mid-IR anomalies, plus 30 other previously uncataloged cosmic objects (35 total, 0 prior catalog/lit hits). Every finding has been catalogued and submitted to Skydex along with thorough documentation.
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZVkWpna8AEzjyQ.jpg>
+
 ## [@bitfish · 2026-12-12T12:07:16+00:00](<https://x.com/i/status/2131722551672062046>)
 
 <!-- radar-post {"author":{"handle":"bitfish","id":"843686211264823298","name":"DiscusFish"},"kind":"repost","post_id":"2131722551672062046","post_url":"https://x.com/i/status/2131722551672062046","posted_at":"2026-12-12T12:07:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"unlostmoney","id":"2117076876514770944","name":"unlost money"},"kind":"original","links":["https://t.co/J3m03jGo7B"],"media":[{"height":1800,"id":"2131721039142907904","type":"photo","url":"https://pbs.twimg.com/media/HZVk_aJW8AAVo1c.png","width":3200}],"post_id":"2131721228360851693","post_url":"https://x.com/i/status/2131721228360851693","posted_at":"2026-12-12T12:02:00+00:00"},"quotes":"https://x.com/i/status/2131721228360851693","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
