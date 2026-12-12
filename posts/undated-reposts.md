@@ -115515,7 +115515,7 @@
 
 ## [@BrendanNyhan · 2026-11-02T21:17:45+00:00](<https://x.com/i/status/2117365571344048573>)
 
-<!-- radar-post {"author":{"handle":"BrendanNyhan","id":"84653850","name":"Brendan Nyhan (@BrendanNyhan on 🟦☁️)"},"kind":"repost","post_id":"2117365571344048573","post_url":"https://x.com/i/status/2117365571344048573","posted_at":"2026-11-02T21:17:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"oq_35","id":"1935822612","name":"Owen Queen ✈️ NeurIPS 2026 (Sydney)"},"kind":"reply","links":["https://t.co/07BD5kjXHi"],"media":[{"height":1286,"id":"2117306688890077184","type":"photo","url":"https://pbs.twimg.com/media/HWIvNy_aAAAZ_lL.jpg","width":2400},{"height":1689,"id":"2117306704832679936","type":"photo","url":"https://pbs.twimg.com/media/HWIvOuYa0AA7zYd.png","width":2400}],"post_id":"2117306778178457878","post_url":"https://x.com/i/status/2117306778178457878","posted_at":"2026-11-02T17:24:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117306610318283050"},"quotes":"https://x.com/i/status/2117306778178457878","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"BrendanNyhan","id":"84653850","name":"Brendan Nyhan (@BrendanNyhan on 🟦☁️)"},"kind":"repost","post_id":"2117365571344048573","post_url":"https://x.com/i/status/2117365571344048573","posted_at":"2026-11-02T21:17:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"oq_35","id":"1935822612","name":"Owen Queen"},"kind":"reply","links":["https://t.co/07BD5kjXHi"],"media":[{"height":1286,"id":"2117306688890077184","type":"photo","url":"https://pbs.twimg.com/media/HWIvNy_aAAAZ_lL.jpg","width":2400},{"height":1689,"id":"2117306704832679936","type":"photo","url":"https://pbs.twimg.com/media/HWIvOuYa0AA7zYd.png","width":2400}],"post_id":"2117306778178457878","post_url":"https://x.com/i/status/2117306778178457878","posted_at":"2026-11-02T17:24:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117306610318283050"},"quotes":"https://x.com/i/status/2117306778178457878","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Hallucinated citations are not a thing anymore
@@ -191486,6 +191486,17 @@
 **Links** · <https://t.co/QLwXYkl2Lc>
 
 **Media** · <https://pbs.twimg.com/media/HZVDbrqacAA7fEy.jpg>
+
+## [@RayhanAsat · 2026-12-12T13:31:08+00:00](<https://x.com/i/status/2131743657564733652>)
+
+<!-- radar-post {"author":{"handle":"RayhanAsat","id":"2211735352","name":"Rayhan E. Asat"},"kind":"repost","media":[{"height":2349,"id":"2131742559403708416","type":"photo","url":"https://pbs.twimg.com/media/HZV4kDXXEAASPzd.jpg","width":1290},{"height":2439,"id":"2131742559395352576","type":"photo","url":"https://pbs.twimg.com/media/HZV4kDVXkAAPqJr.jpg","width":1290},{"height":2449,"id":"2131742559403687936","type":"photo","url":"https://pbs.twimg.com/media/HZV4kDXWwAAGzPg.jpg","width":1290}],"post_id":"2131743657564733652","post_url":"https://x.com/i/status/2131743657564733652","posted_at":"2026-12-12T13:31:08+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> Incredible exchange between @AtlanticCouncil President @FredKempe and Sen @ChrisCoonsforDE on Ekpar. Rayhan Asat is a colleague of ours and Ekpar's case is a family matter to us. We're raising Ekpar's case with the Chinese leaders and the administration. What's the role of the US in freeing Ekpar.
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZV4kDXXEAASPzd.jpg> · <https://pbs.twimg.com/media/HZV4kDVXkAAPqJr.jpg> · <https://pbs.twimg.com/media/HZV4kDXWwAAGzPg.jpg>
 
 ## [@Khazix0918 · 2026-12-12T13:31:36+00:00](<https://x.com/i/status/2131743773319475518>)
 
