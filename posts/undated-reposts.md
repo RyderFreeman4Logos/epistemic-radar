@@ -189795,6 +189795,41 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@andrewho03 · 2026-12-11T20:20:56+00:00](<https://x.com/i/status/2131484398772256970>)
+
+<!-- radar-post {"author":{"handle":"andrewho03","id":"2069297972442259457","name":"Andrew Ho"},"kind":"repost","post_id":"2131484398772256970","post_url":"https://x.com/i/status/2131484398772256970","posted_at":"2026-12-11T20:20:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"micro1_ai","id":"1559726341544501248","name":"micro1"},"kind":"original","link_card":{"title":"China’s pursuit of American AI data","url":"https://www.micro1.ai/blog/american-data"},"links":["https://t.co/Y1M5CaOEBT","https://www.micro1.ai/blog/american-data"],"post_id":"2131431613506433345","post_url":"https://x.com/i/status/2131431613506433345","posted_at":"2026-12-11T16:51:11+00:00"},"quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+
+<!-- radar-text text -->
+> &gt; AI labs from adversarial nations, including China
+>
+> I wonder what people mean when they say China is “adversarial.” Is being unhappy with randomly imposed tariffs adversarial? Is seeking local geopolitical influence, like the U.S. does, adversarial? Is having a different political system from the U.S. adversarial? Is being an independent nation-state with interests that aren’t totally subordinated to those of the U.S. adversarial?
+>
+> People in the U.S. casually talk about overthrowing the CCP. Is that ‘adversarial?’ I don’t think I remember the last time a CCP official or Chinese tech executive talked about wanting to develop AI for the specific purpose of subverting American politics and installing their preferred regime.
+>
+> To be clear, this kind of rhetoric is factually incorrect, immoral, and disgusting. Shame on those who seek to promote some unilateral myth of U.S.—China antagonism for the furtherance of their own status and political ambitions. Shame on those who take sick pleasure in creating discord between the two greatest nations on Earth, imperiling the prosperity of all of humanity.
+
+**Quote** · <https://x.com/i/status/2131431613506433345>
+
+**Reposted by** @yishan · repost time unknown
+
+**Quoted post** · @micro1_ai
+
+<!-- radar-text quote_post.text -->
+> Last year, micro1 briefly worked with a Chinese AI lab.
+>
+> During this engagement, we encountered repeated requests to get access to the experts, methods, and model outputs behind the U.S. frontier labs through micro1. We denied those requests, ended the client engagement, and have since turned down tens of millions of dollars worth of revenue from Chinese AI labs.
+>
+> Today we tell that story in detail with supporting evidence.
+>
+> https://t.co/Y1M5CaOEBT
+
+**China’s pursuit of American AI data**
+
+<!-- radar-text quote_post.link_card.description -->
+> A Chinese AI lab asked micro1 for the experts, methods, and model outputs behind U.S. frontier labs. We refused and ended the engagement. The story, with evidence.
+
+**Links** · <https://t.co/Y1M5CaOEBT> · <https://www.micro1.ai/blog/american-data>
+
 ## [@ErikVoorhees · 2026-12-11T21:03:41+00:00](<https://x.com/i/status/2131495157694595565>)
 
 <!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"2131495157694595565","post_url":"https://x.com/i/status/2131495157694595565","posted_at":"2026-12-11T21:03:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2131398082826785082","post_url":"https://x.com/i/status/2131398082826785082","posted_at":"2026-12-11T14:37:57+00:00"},"quotes":"https://x.com/i/status/2131398082826785082","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
