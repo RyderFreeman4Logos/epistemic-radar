@@ -74715,7 +74715,7 @@
 
 ## [@JensenHuang · 2026-09-06T20:41:12+00:00](<https://x.com/i/status/2096700264569090384>)
 
-<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","post_id":"2096700264569090384","post_url":"https://x.com/i/status/2096700264569090384","posted_at":"2026-09-06T20:41:12+00:00","repost_time":null,"reposted_by":[{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"}]} -->
+<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","post_id":"2096700264569090384","post_url":"https://x.com/i/status/2096700264569090384","posted_at":"2026-09-06T20:41:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2096445087505055891","repost_time":null,"reposted_by":[{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"}]} -->
 
 <!-- radar-text text -->
 > @ChaseLochmiller @OpenAI GPT-6 Astra, trained on ~100K+ NVIDIA Grace Blackwell NVLink72. From ChatGPT to o1 to Astra in 4 years.
@@ -74723,6 +74723,8 @@
 > AGI has arrived. Congratulations @OpenAI team.
 >
 > 400K GPUs coming online next.
+
+**Reply to** · <https://x.com/i/status/2096445087505055891>
 
 **Reposted by** @AI_Whisper_X · repost time unknown
 
