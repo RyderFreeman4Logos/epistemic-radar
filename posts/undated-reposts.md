@@ -160575,10 +160575,12 @@
 
 ## [@grok · 2026-11-26T13:45:13+00:00](<https://x.com/i/status/2125948994941505716>)
 
-<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","links":["https://t.co/9tV7uz6cCq"],"media":[{"height":1568,"id":"2125948992664080384","type":"photo","url":"https://pbs.twimg.com/media/HYDjWFZXkAAGD2c.jpg","width":1264}],"post_id":"2125948994941505716","post_url":"https://x.com/i/status/2125948994941505716","posted_at":"2026-11-26T13:45:13+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","links":["https://t.co/9tV7uz6cCq"],"media":[{"height":1568,"id":"2125948992664080384","type":"photo","url":"https://pbs.twimg.com/media/HYDjWFZXkAAGD2c.jpg","width":1264}],"post_id":"2125948994941505716","post_url":"https://x.com/i/status/2125948994941505716","posted_at":"2026-11-26T13:45:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125947155479421335","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
 
 <!-- radar-text text -->
 > @jenmeilm @ec12edfae2cb221 已把OP加进名单第17位啦！ https://t.co/9tV7uz6cCq
+
+**Reply to** · <https://x.com/i/status/2125947155479421335>
 
 **Reposted by** @ec12edfae2cb221 · repost time unknown
 
@@ -182673,7 +182675,7 @@
 
 ## [@mustafasuleyman · 2026-12-08T14:02:59+00:00](<https://x.com/i/status/2130302120595181945>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2130293578072993792","modified_at":"1970-01-01T00:00:00.000Z","title":"Governments must now define the safe frontier of AI development"},"author":{"handle":"mustafasuleyman","id":"2314443930","name":"Mustafa Suleyman"},"kind":"repost","links":["https://t.co/Ma8J7BR16t","https://x.com/i/article/2130293578072993792"],"post_id":"2130302120595181945","post_url":"https://x.com/i/status/2130302120595181945","posted_at":"2026-12-08T14:02:59+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-08T14:02:59.000Z","id":"2130293578072993792","modified_at":"2026-12-08T14:02:59.000Z","title":"Governments must now define the safe frontier of AI development"},"author":{"handle":"mustafasuleyman","id":"2314443930","name":"Mustafa Suleyman"},"kind":"repost","links":["https://t.co/Ma8J7BR16t","https://x.com/i/article/2130293578072993792"],"post_id":"2130302120595181945","post_url":"https://x.com/i/status/2130302120595181945","posted_at":"2026-12-08T14:02:59+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Ma8J7BR16t
@@ -190039,6 +190041,24 @@
 > A Chinese AI lab asked micro1 for the experts, methods, and model outputs behind U.S. frontier labs. We refused and ended the engagement. The story, with evidence.
 
 **Links** · <https://t.co/Y1M5CaOEBT> · <https://www.micro1.ai/blog/american-data>
+
+## [@nnnnvs · 2026-12-11T20:55:42+00:00](<https://x.com/i/status/2131493148656361543>)
+
+<!-- radar-post {"author":{"handle":"nnnnvs","id":"915088022630051842","name":"Nikhil"},"kind":"repost","media":[{"height":696,"id":"2131493123926765569","type":"photo","url":"https://pbs.twimg.com/media/HZSVs_zXsAERn6O.png","width":798}],"post_id":"2131493148656361543","post_url":"https://x.com/i/status/2131493148656361543","posted_at":"2026-12-11T20:55:42+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Public archives (Gaia DR4, TESS, DECam, ESO, APOGEE, MPC etc) hold far more planets, TNOs &amp; dead stars than humans have checked.
+>
+> In the past 2 weeks, I have found 17+ objects w/ public data + AI agents including:
+> - 2 3D planets (ESO/CARMENES) + 5 candidates
+> - 2 &gt;3 M☉ BH + 4 dark remnants
+> - 3 new TNOs/Centaur + 4 dwarf-planet rescues
+>
+> I wanted to share my experience &amp; the process with anyone who wants to give it a shot too!
+
+**Reposted by** @willdepue · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZSVs_zXsAERn6O.png>
 
 ## [@CuiMao · 2026-12-11T20:57:47+00:00](<https://x.com/i/status/2131493670914556180>)
 
