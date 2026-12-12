@@ -125165,10 +125165,12 @@
 
 ## [@markksantos · 2026-11-10T04:12:57+00:00](<https://x.com/i/status/2120006776175337944>)
 
-<!-- radar-post {"author":{"handle":"markksantos","id":"998274722","name":"Mark Santos"},"kind":"repost","links":["https://t.co/ITHb2ChJMd","https://youtu.be/tngK7b-DdVk?si=_itXy3pMhvqBPrpo"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/tngK7b-DdVk/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/tngK7b-DdVk","width":1280}],"post_id":"2120006776175337944","post_url":"https://x.com/i/status/2120006776175337944","posted_at":"2026-11-10T04:12:57+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"markksantos","id":"998274722","name":"Mark Santos"},"kind":"repost","links":["https://t.co/ITHb2ChJMd","https://youtu.be/tngK7b-DdVk?si=_itXy3pMhvqBPrpo"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/tngK7b-DdVk/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/tngK7b-DdVk","width":1280}],"post_id":"2120006776175337944","post_url":"https://x.com/i/status/2120006776175337944","posted_at":"2026-11-10T04:12:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119954233634029741","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @mr_r0b0t @AnthropicAI https://t.co/ITHb2ChJMd
+
+**Reply to** · <https://x.com/i/status/2119954233634029741>
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
