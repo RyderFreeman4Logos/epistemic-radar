@@ -27,7 +27,12 @@ fi
     --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
     --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
 mkdir -p -- posts
-cp -- "$replay_dir/posts/"* posts/
+for file in "$replay_dir/posts/"*; do
+  target="posts/${file##*/}"
+  if ! cmp -s -- "$file" "$target"; then
+    mv -T -- "$file" "$target"
+  fi
+done
 git rm -q --ignore-unmatch -- 'posts/*.jsonl'
 git add -- posts
 git rm -qr --ignore-unmatch -- catalog.json corpus range-observations samples
