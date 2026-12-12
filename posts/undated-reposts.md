@@ -189732,6 +189732,25 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131461993253273600/img/OYgE5YySg6wGTswN.jpg>
 
+## [@slimshetty_ · 2026-12-11T19:11:51+00:00](<https://x.com/i/status/2131467014497845290>)
+
+<!-- radar-post {"author":{"handle":"slimshetty_","id":"1317378844169367554","name":"Manish Shetty"},"kind":"repost","post_id":"2131467014497845290","post_url":"https://x.com/i/status/2131467014497845290","posted_at":"2026-12-11T19:11:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131457101897896397","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> New note w/ @rowanwhuang! Many AI takeover scenarios involve rogue deployments that are robust to substantial human effort to shut them down. These scenarios may require agents to navigate settings very unlike those in traditional evaluations, where they face adversaries (humans and AIs)!
+>
+> We did some preliminary case studies of this kind. Some of my favorite findings:
+>
+> - Agents seem differentially favored in such adversarial settings due to the pace and volume of activity that they produce. Humans just could not keep up. For instance, in a toy setting where two players fight for control of a service, a public frontier model beat a cybersecurity expert. In social deception games like Coup/BotC, agents used shorthand to communicate quickly and human players fell behind. Humans often had to admit they were human to avoid seeming suspicious!
+>
+> - Agents were often overconfident and updated very strongly on limited information. e.g., in the cyber task I mention above, they assumed defenses would hold up and slept for long stretches (e.g., 20–30m), in one case waking only after losing control.
+>
+> - With how capable models are, it was ~surprising to see them make silly mistakes under adversarial pressure. e.g., in BotC, agents assigned to the evil team often gave themselves away at once, for example by immediately messaging their evil partner.
+
+**Quote** · <https://x.com/i/status/2131457101897896397>
+
+**Reposted by** @METR_Evals · repost time unknown
+
 ## [@markminervini · 2026-12-11T19:14:09+00:00](<https://x.com/i/status/2131467593965858822>)
 
 <!-- radar-post {"author":{"handle":"markminervini","id":"105353526","name":"Mark Minervini"},"kind":"repost","media":[{"height":600,"id":"2131467590560063488","type":"photo","url":"https://pbs.twimg.com/media/HZR-ewmXIAAwM37.jpg","width":800}],"post_id":"2131467593965858822","post_url":"https://x.com/i/status/2131467593965858822","posted_at":"2026-12-11T19:14:09+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -189758,6 +189777,28 @@
 **Quote** · <https://x.com/i/status/2131461552566153698>
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@ErikVoorhees · 2026-12-11T21:03:41+00:00](<https://x.com/i/status/2131495157694595565>)
+
+<!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"2131495157694595565","post_url":"https://x.com/i/status/2131495157694595565","posted_at":"2026-12-11T21:03:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2131398082826785082","post_url":"https://x.com/i/status/2131398082826785082","posted_at":"2026-12-11T14:37:57+00:00"},"quotes":"https://x.com/i/status/2131398082826785082","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Without open source models, your entire world will be increasingly constructed for you by a few large firms and the United States Federal Government
+
+**Quote** · <https://x.com/i/status/2131398082826785082>
+
+**Reposted by** @jun_song · repost time unknown
+
+**Quoted post** · @esrtweet
+
+<!-- radar-text quote_post.text -->
+> Here are some messages for why banning open source and open weights models is dangerous that should appeal to people who don't follow tech or do abstractions:
+>
+> 1. A model someone else runs can spy on you, and probably will.
+>
+> 2. A model someone else runs can tell you the lies they want you to hear, and probably will.
+>
+> What we want to do is activate that evolved cheater-detection module humans have. Make them fear getting screwed over.
 
 ## [@szuljq · 2026-12-12T04:13:38+00:00](<https://x.com/i/status/2131603358427549756>)
 
