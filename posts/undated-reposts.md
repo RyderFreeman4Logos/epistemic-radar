@@ -189449,6 +189449,28 @@
 
 **Media** · <https://pbs.twimg.com/media/HZQDWNCb0AA2ojb.jpg>
 
+## [@AdrianPunk115 · 2026-12-11T10:24:07+00:00](<https://x.com/i/status/2131334206701949228>)
+
+<!-- radar-post {"author":{"handle":"AdrianPunk115","id":"2047631450829471745","name":"Adrian Punk"},"kind":"repost","links":["https://monid.ai/SKILL.md","https://t.co/ge2WzSMFU1"],"media":[{"duration":265.189,"format":"video/mp4","height":1080,"id":"2131333692002078720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131333692002078720/img/y8koTuX7C0o5ZGLw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131333692002078720/vid/avc1/1920x1080/v69xp6QmO-P7jt54.mp4","width":1920}],"post_id":"2131334206701949228","post_url":"https://x.com/i/status/2131334206701949228","posted_at":"2026-12-11T10:24:07+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 太爽啦！！！我终于找到了一个趁手的工具，能帮我彻底搞定选题问题！！！强烈推荐给大家——最近折腾完自己的内容工作台，最省心的一步就是给后台接上了 Monid，平时用 AI 做内容、搞调研的一定要去薅一波羊毛！
+>
+> 它用起来很像 Agent 界的 OpenRouter：一个 Key 后面直接连着 4,200 多个数据和工具接口，包含所有常见社媒的数据抓取。不用自己翻文档、折腾各种复杂配置，只管跟你常用的任意 Agent 工具说想要什么，它就能自己去搜接口、比价、挑最划算又稳的跑，按次付费，无需订阅。
+>
+> 现在最香的是它的 Free Social API，YouTube、TikTok、Reddit 这三个平台的搜索、主页、帖子、评论、视频字幕全都免费开放了，开源也没有订阅，不薅白不薅！像视频里我 5 分钟拉完本周高播爆款、扒评论区提炼大家真正在问什么和吐槽什么，或者用来盯竞品舆情、筛博主、把长视频字幕整理成笔记，直接交给 Agent 白嫖就行。
+>
+> 如果你还想做更多事，Monid 里还有其他社交媒体平台的按次付费接口能直接串着用：拉 X、小红书、抖音、公众号、亚马逊评论，找人和邮箱、查公司、搜网页，甚至调研完顺手调生图、可灵生视频、配音、起草发邮件，一条指令就能实现从找数据一路干到出成品的全流程。
+>
+> 就算你没有我这套工作台也完全能直接用，在任何一个 Agent 工具里说一句就装好了：
+> set up https://t.co/ge2WzSMFU1
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://monid.ai/SKILL.md> · <https://t.co/ge2WzSMFU1>
+
+**Media** · <https://video.twimg.com/amplify_video/2131333692002078720/vid/avc1/1920x1080/v69xp6QmO-P7jt54.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131333692002078720/img/y8koTuX7C0o5ZGLw.jpg>
+
 ## [@OneKey_Anzen · 2026-12-11T11:02:39+00:00](<https://x.com/i/status/2131343901781119307>)
 
 <!-- radar-post {"author":{"handle":"OneKey_Anzen","id":"1578799058181029888","name":"OneKey Anzen"},"kind":"repost","link_card":{"title":"Ledger Taproot Flaw: OneKey Wallets Not Affected","url":"https://onekey.so/blog/updates/onekey-statement-ledger-taproot-nonce-vulnerability/"},"links":["https://onekey.so/blog/updates/onekey-statement-ledger-taproot-nonce-vulnerability/","https://t.co/E4DmKFVQ2a"],"post_id":"2131343901781119307","post_url":"https://x.com/i/status/2131343901781119307","posted_at":"2026-12-11T11:02:39+00:00","repost_time":null,"reposted_by":[{"handle":"ohyishi","id":"258156475","name":"Yishi"}]} -->
@@ -189751,6 +189773,23 @@
 > The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
 
 **Links** · <https://t.co/JPR28KScWH> · <https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/>
+
+## [@Jackywine · 2026-12-11T16:07:24+00:00](<https://x.com/i/status/2131420595573415957>)
+
+<!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","links":["https://t.co/OIT1VaGHOr"],"media":[{"alt_text":"Maximalism, History of Technology, Evolutionary Process, Information Visualization, Axonometric View, Dark Mode","height":2688,"id":"2131420577248514048","type":"photo","url":"https://pbs.twimg.com/media/HZRTuOXbEAA7L1V.jpg","width":1792}],"post_id":"2131420595573415957","post_url":"https://x.com/i/status/2131420595573415957","posted_at":"2026-12-11T16:07:24+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 突然发现 @midjourney 其实是个开放世界游戏
+>
+> 今天玩了一天，我后悔了
+>
+> 😭我后悔我之前为什么没有发现它的乐趣 https://t.co/OIT1VaGHOr
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/OIT1VaGHOr>
+
+**Media** · <https://pbs.twimg.com/media/HZRTuOXbEAA7L1V.jpg>
 
 ## [@EndingBigly · 2026-12-11T16:19:37+00:00](<https://x.com/i/status/2131423668496437741>)
 
