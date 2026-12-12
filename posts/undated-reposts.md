@@ -148289,10 +148289,12 @@
 
 ## [@Leo_Abstract · 2026-11-22T00:03:00+00:00](<https://x.com/i/status/2124292525280362689>)
 
-<!-- radar-post {"author":{"handle":"Leo_Abstract","id":"1760431094577659904","name":"Leo Abstract"},"kind":"repost","post_id":"2124292525280362689","post_url":"https://x.com/i/status/2124292525280362689","posted_at":"2026-11-22T00:03:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Leo_Abstract","id":"1760431094577659904","name":"Leo Abstract"},"kind":"repost","post_id":"2124292525280362689","post_url":"https://x.com/i/status/2124292525280362689","posted_at":"2026-11-22T00:03:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124289672100847694","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @CarmagueUSA @curtis_yarvin Yudkowsky has been "freaking out" for about twenty years, but concerning things he thought were fairly far off. the part he's correcting is the "about to", not the "freaking out". you probably should delete all these tweets.
+
+**Reply to** · <https://x.com/i/status/2124289672100847694>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -148761,7 +148763,7 @@
 
 ## [@matthewktromp · 2026-11-22T04:23:22+00:00](<https://x.com/i/status/2124358051452870825>)
 
-<!-- radar-post {"author":{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},"kind":"repost","post_id":"2124358051452870825","post_url":"https://x.com/i/status/2124358051452870825","posted_at":"2026-11-22T04:23:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},"kind":"original","post_id":"2124296912702496866","post_url":"https://x.com/i/status/2124296912702496866","posted_at":"2026-11-22T00:20:26+00:00"},"quotes":"https://x.com/i/status/2124296912702496866","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},"kind":"repost","post_id":"2124358051452870825","post_url":"https://x.com/i/status/2124358051452870825","posted_at":"2026-11-22T04:23:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},"kind":"reply","post_id":"2124296912702496866","post_url":"https://x.com/i/status/2124296912702496866","posted_at":"2026-11-22T00:20:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118949842416271858"},"quotes":"https://x.com/i/status/2124296912702496866","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > While I'm at it, the other anthropic employees I've talked to:
@@ -148785,6 +148787,8 @@
 
 <!-- radar-text quote_post.text -->
 > For the record, it was @tabledkat
+
+**Reply to** · <https://x.com/i/status/2118949842416271858>
 
 ## [@huqinyiyayuguan · 2026-11-22T04:39:28+00:00](<https://x.com/i/status/2124362100541968578>)
 
@@ -167550,7 +167554,7 @@
 
 ## [@cszabla · 2026-12-01T00:41:24+00:00](<https://x.com/i/status/2127563681148043606>)
 
-<!-- radar-post {"author":{"handle":"cszabla","id":"18621445","name":"csz"},"kind":"repost","post_id":"2127563681148043606","post_url":"https://x.com/i/status/2127563681148043606","posted_at":"2026-12-01T00:41:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NickBurns","id":"747533151988219905","name":"Nick Burns"},"kind":"original","post_id":"2127560685848875143","post_url":"https://x.com/i/status/2127560685848875143","posted_at":"2026-12-01T00:29:30+00:00"},"quotes":"https://x.com/i/status/2127560685848875143","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"cszabla","id":"18621445","name":"csz"},"kind":"repost","post_id":"2127563681148043606","post_url":"https://x.com/i/status/2127563681148043606","posted_at":"2026-12-01T00:41:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NickBurns","id":"747533151988219905","name":"Nick Burns"},"kind":"reply","post_id":"2127560685848875143","post_url":"https://x.com/i/status/2127560685848875143","posted_at":"2026-12-01T00:29:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127551208185606586"},"quotes":"https://x.com/i/status/2127560685848875143","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > many have joked about the value of “artisanal handcrafted writing” but I’ve never seen the likely marginality of that so brutally expressed as “we’re all at the farmer’s market”
@@ -167563,6 +167567,8 @@
 
 <!-- radar-text quote_post.text -->
 > In other words the sorrow of our time is not that there will be no audience for serious writing but that, like the farmer's market, it'll be a big joke for a small audience, a pageant we can perform now and then to pretend we don't live in a different world
+
+**Reply to** · <https://x.com/i/status/2127551208185606586>
 
 ## [@AlexCarten_ · 2026-12-01T00:45:00+00:00](<https://x.com/i/status/2127564586824163617>)
 
