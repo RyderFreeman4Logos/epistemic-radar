@@ -128804,10 +128804,12 @@
 
 ## [@ViC305 · 2026-11-12T02:49:01+00:00](<https://x.com/i/status/2120710429068738974>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","post_id":"2120710429068738974","post_url":"https://x.com/i/status/2120710429068738974","posted_at":"2026-11-12T02:49:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"original","links":["https://github.com/vcruz305/orbital","https://t.co/Somu6CtXHX","https://t.co/iikGti5Xiu","https://vcruz305.github.io/orbital/"],"media":[{"duration":64.37,"format":"video/mp4","height":1854,"id":"2120640970912071680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120640970912071680/img/FG-dqZ6DvFnLtDXH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120640970912071680/vid/avc1/3440x1854/KOtu_Fj4Mf4Ws2Uz.mp4","width":3440}],"post_id":"2120642845032042753","post_url":"https://x.com/i/status/2120642845032042753","posted_at":"2026-11-11T22:20:28+00:00"},"quotes":"https://x.com/i/status/2120642845032042753","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","post_id":"2120710429068738974","post_url":"https://x.com/i/status/2120710429068738974","posted_at":"2026-11-12T02:49:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"original","links":["https://github.com/vcruz305/orbital","https://t.co/Somu6CtXHX","https://t.co/iikGti5Xiu","https://vcruz305.github.io/orbital/"],"media":[{"duration":64.37,"format":"video/mp4","height":1854,"id":"2120640970912071680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120640970912071680/img/FG-dqZ6DvFnLtDXH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120640970912071680/vid/avc1/3440x1854/KOtu_Fj4Mf4Ws2Uz.mp4","width":3440}],"post_id":"2120642845032042753","post_url":"https://x.com/i/status/2120642845032042753","posted_at":"2026-11-11T22:20:28+00:00"},"quotes":"https://x.com/i/status/2120642845032042753","reply_context":"link_only","reply_to":"https://x.com/i/status/2120342919026708903","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @QwenDevs Check this out! I built this with Qwen4-max-preview with one prompt!
+
+**Reply to** · <https://x.com/i/status/2120342919026708903>
 
 **Quote** · <https://x.com/i/status/2120642845032042753>
 
