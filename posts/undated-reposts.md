@@ -156243,7 +156243,7 @@
 
 ## [@realchendahuang · 2026-11-25T01:56:08+00:00](<https://x.com/i/status/2125408163273080950>)
 
-<!-- radar-post {"author":{"handle":"realchendahuang","id":"1779691567546269696","name":"陈大黄"},"kind":"repost","links":["https://docs.github.com/en/site-policy/content-removal-policies/github-trademark-policy","https://github.com/pingdotgg/t3code/blob/main/TRADEMARK.md","https://github.com/pingdotgg/t3code/pull/41898","https://t.co/0o5WWo7W40","https://t.co/3ixXST6NHP","https://t.co/5LG5sFMgGj","https://t.co/7M3cHThIT1","https://t.co/TiupdbBVUA","https://t.co/W0YL1GUnd3","https://t.co/pz5zczdWnd","https://t.co/qju3Qirddl","https://t.co/zExqX06UOG","https://tsdr.uspto.gov/#caseNumber=90644500&caseSearchType=US_APPLICATION&caseType=DEFAULT&searchType=statusSearch","https://tsdr.uspto.gov/statusview/sn97294243","https://x.com/theo/status/1839261574005141945","https://x.com/theo/status/1912218380238790956","https://x.com/theo/status/2124829315657576890","https://x.com/vildanden_ai/status/2125275487404761555"],"post_id":"2125408163273080950","post_url":"https://x.com/i/status/2125408163273080950","posted_at":"2026-11-25T01:56:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"original","post_id":"1912218380238790956","post_url":"https://x.com/i/status/1912218380238790956","posted_at":"2025-04-15T18:56:03+00:00"},"quotes":"https://x.com/i/status/1912218380238790956","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"realchendahuang","id":"1779691567546269696","name":"陈大黄"},"kind":"repost","links":["https://docs.github.com/en/site-policy/content-removal-policies/github-trademark-policy","https://github.com/pingdotgg/t3code/blob/main/TRADEMARK.md","https://github.com/pingdotgg/t3code/pull/41898","https://t.co/0o5WWo7W40","https://t.co/3ixXST6NHP","https://t.co/5LG5sFMgGj","https://t.co/7M3cHThIT1","https://t.co/TiupdbBVUA","https://t.co/W0YL1GUnd3","https://t.co/pz5zczdWnd","https://t.co/qju3Qirddl","https://t.co/zExqX06UOG","https://tsdr.uspto.gov/#caseNumber=90644500&caseSearchType=US_APPLICATION&caseType=DEFAULT&searchType=statusSearch","https://tsdr.uspto.gov/statusview/sn97294243","https://x.com/theo/status/1839261574005141945","https://x.com/theo/status/1912218380238790956","https://x.com/theo/status/2124829315657576890","https://x.com/vildanden_ai/status/2125275487404761555"],"post_id":"2125408163273080950","post_url":"https://x.com/i/status/2125408163273080950","posted_at":"2026-11-25T01:56:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theo","id":"786375418685165568","name":"Theo - t3.gg"},"kind":"reply","post_id":"1912218380238790956","post_url":"https://x.com/i/status/1912218380238790956","posted_at":"2025-04-15T18:56:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1912216875938758925"},"quotes":"https://x.com/i/status/1912218380238790956","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > 第十五弹：
@@ -156314,6 +156314,8 @@
 > Enforcing your trademark is important.
 >
 > Trademarking something so common with so much prior art is genuinely insane.
+
+**Reply to** · <https://x.com/i/status/1912216875938758925>
 
 ## [@realchendahuang · 2026-11-25T01:58:51+00:00](<https://x.com/i/status/2125408843152953693>)
 
