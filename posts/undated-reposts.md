@@ -158119,7 +158119,7 @@
 
 ## [@CivicOrderism · 2026-11-25T16:09:22+00:00](<https://x.com/i/status/2125622882638217634>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2125620826770657280","modified_at":"1970-01-01T00:00:00.000Z","title":"中共的财政是怎么一步步走向枯竭的？"},"author":{"handle":"CivicOrderism","id":"2048548675043950592","name":"公民秩序主义"},"kind":"repost","links":["https://t.co/VsT5WNBR3a","https://x.com/i/article/2125620826770657280"],"post_id":"2125622882638217634","post_url":"https://x.com/i/status/2125622882638217634","posted_at":"2026-11-25T16:09:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-25T16:09:22.000Z","id":"2125620826770657280","modified_at":"2026-11-25T16:09:22.000Z","title":"中共的财政是怎么一步步走向枯竭的？"},"author":{"handle":"CivicOrderism","id":"2048548675043950592","name":"公民秩序主义"},"kind":"repost","links":["https://t.co/VsT5WNBR3a","https://x.com/i/article/2125620826770657280"],"post_id":"2125622882638217634","post_url":"https://x.com/i/status/2125622882638217634","posted_at":"2026-11-25T16:09:22+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/VsT5WNBR3a
@@ -163272,7 +163272,7 @@
 
 ## [@KA594594 · 2026-11-28T00:54:42+00:00](<https://x.com/i/status/2126479863015952549>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2126477835275530240","modified_at":"1970-01-01T00:00:00.000Z","title":"王宠惠：中华民国的“凯尔森”？ ——帝国终结、基础规范转换与民国第一共和的法哲学重构"},"author":{"handle":"KA594594","id":"1768932590495608832","name":"艾地声Edysen"},"kind":"repost","links":["https://t.co/D6YYrBFmSi","https://x.com/i/article/2126477835275530240"],"post_id":"2126479863015952549","post_url":"https://x.com/i/status/2126479863015952549","posted_at":"2026-11-28T00:54:42+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-28T00:54:42.000Z","id":"2126477835275530240","modified_at":"2026-11-28T00:54:42.000Z","title":"王宠惠：中华民国的“凯尔森”？ ——帝国终结、基础规范转换与民国第一共和的法哲学重构"},"author":{"handle":"KA594594","id":"1768932590495608832","name":"艾地声Edysen"},"kind":"repost","links":["https://t.co/D6YYrBFmSi","https://x.com/i/article/2126477835275530240"],"post_id":"2126479863015952549","post_url":"https://x.com/i/status/2126479863015952549","posted_at":"2026-11-28T00:54:42+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 谈论民国的建立，往往首先想到孙中山、黄兴、袁世凯、宋教仁等政治人物，却很少想到那些为共和国构筑法律基础的法学家。王宠惠便是其中一位。
@@ -188374,6 +188374,30 @@
 
 **Media** · <https://pbs.twimg.com/media/HZNxRKgXsAAo3Ln.jpg>
 
+## [@jstein_sun · 2026-12-10T23:40:09+00:00](<https://x.com/i/status/2131172144897994764>)
+
+<!-- radar-post {"author":{"handle":"jstein_sun","id":"334385278","name":"Jeff Stein"},"kind":"repost","post_id":"2131172144897994764","post_url":"https://x.com/i/status/2131172144897994764","posted_at":"2026-12-10T23:40:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IsabellaMWeber","id":"2391392488","name":"Isabella M Weber"},"kind":"original","links":["https://t.co/ROn0TP0dCv"],"media":[{"height":1070,"id":"2130979680282939392","type":"photo","url":"https://pbs.twimg.com/media/HZLCupLXEAAPJG3.jpg","width":1917}],"post_id":"2130979689942692294","post_url":"https://x.com/i/status/2130979689942692294","posted_at":"2026-12-10T10:55:24+00:00"},"quotes":"https://x.com/i/status/2130979689942692294","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Arguably the most important story in economics right now
+
+**Quote** · <https://x.com/i/status/2130979689942692294>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Quoted post** · @IsabellaMWeber
+
+<!-- radar-text quote_post.text -->
+> Labor compensation as a % of income is at record lows in the United States.&#32;
+>
+> Wages are falling, prices are soaring, and workers are feeling it in their pockets. The Blue Wave was powered by the promise of affordability. Now the Democrats must deliver.&#32;
+>
+> Graph credit: @mtkonczal https://t.co/ROn0TP0dCv
+
+**Links** · <https://t.co/ROn0TP0dCv>
+
+**Media** · <https://pbs.twimg.com/media/HZLCupLXEAAPJG3.jpg>
+
 ## [@BlacklightSci · 2026-12-10T23:41:02+00:00](<https://x.com/i/status/2131172367703605258>)
 
 <!-- radar-post {"author":{"handle":"BlacklightSci","id":"2131010035992199168","name":"Blacklight"},"kind":"repost","links":["https://t.co/0AayWLf3YG"],"media":[{"height":1350,"id":"2131165559291297792","type":"photo","url":"https://pbs.twimg.com/media/HZNryOcawAApjfs.jpg","width":2400}],"post_id":"2131172367703605258","post_url":"https://x.com/i/status/2131172367703605258","posted_at":"2026-12-10T23:41:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -189893,6 +189917,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HZRUCxya8AEB7Ez.png>
 
+## [@alexbward · 2026-12-11T16:30:36+00:00](<https://x.com/i/status/2131426434581156024>)
+
+<!-- radar-post {"author":{"handle":"alexbward","id":"385447668","name":"Alex Ward"},"kind":"repost","post_id":"2131426434581156024","post_url":"https://x.com/i/status/2131426434581156024","posted_at":"2026-12-11T16:30:36+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Confirming NYT: US intel "revealed that other executives at Megaspeed had their own relationships with the MSS, people familiar with the matter said, noting some of them might have been intelligence assets."
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
 ## [@wikiwayne · 2026-12-11T17:01:00+00:00](<https://x.com/i/status/2131434083674681694>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":43.5,"format":"video/mp4","height":720,"id":"2131181994855768064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131181994855768064/img/_8F2h0394QOxIofh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131181994855768064/vid/avc1/1280x720/5eBqo3jSkqDUWkwc.mp4","width":1280}],"post_id":"2131434083674681694","post_url":"https://x.com/i/status/2131434083674681694","posted_at":"2026-12-11T17:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -190443,6 +190476,20 @@
 **Reposted by** @robbensinger · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2131526422673924096/vid/avc1/1920x1080/YwIfAdL2SK3Tx-Km.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131526422673924096/img/cFExg7fpWJ3BVxJy.jpg>
+
+## [@NathanJRobinson · 2026-12-11T23:22:44+00:00](<https://x.com/i/status/2131530149430694000>)
+
+<!-- radar-post {"author":{"handle":"NathanJRobinson","id":"197080008","name":"Nathan J Robinson"},"kind":"repost","links":["https://t.co/Ir1ZmhJdci","https://t.co/VwQvyPsOoP","https://www.currentaffairs.org/news/how-the-ai-companies-want-to-render-the-rest-of-us-obsolete"],"media":[{"height":744,"id":"2131530000541073408","type":"photo","url":"https://pbs.twimg.com/media/HZS3Pf5WwAAqZ1d.jpg","width":866}],"post_id":"2131530149430694000","post_url":"https://x.com/i/status/2131530149430694000","posted_at":"2026-12-11T23:22:44+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> very good explainer from @GarrisonLovely on how sinister the project of the AI companies is and why leftists should care about shutting down their work:&#32;
+> https://t.co/VwQvyPsOoP https://t.co/Ir1ZmhJdci
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/Ir1ZmhJdci> · <https://t.co/VwQvyPsOoP> · <https://www.currentaffairs.org/news/how-the-ai-companies-want-to-render-the-rest-of-us-obsolete>
+
+**Media** · <https://pbs.twimg.com/media/HZS3Pf5WwAAqZ1d.jpg>
 
 ## [@dotdotslashstar · 2026-12-11T23:24:26+00:00](<https://x.com/i/status/2131530579719999783>)
 
