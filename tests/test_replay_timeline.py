@@ -215,6 +215,47 @@ class TimelineReplayTest(unittest.TestCase):
                 "2026-12-08": {"windows": 1, "verified_heads": 1, "complete_windows": 0},
             })
 
+    def test_snapshot_preserves_binding_scope_and_resolution_for_page_references(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with sqlite3.connect(archive) as db:
+                db.executescript("""
+                CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest,
+                    UNIQUE(account_id,timezone,local_date));
+                CREATE TABLE daily_attempts (window_id,attempt,started_at,PRIMARY KEY(window_id,attempt));
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence,PRIMARY KEY(window_id,attempt,page));
+                CREATE TABLE daily_watch_bindings (account_id,watch_key PRIMARY KEY,identity);
+                CREATE TABLE daily_account_resolutions (watch_key PRIMARY KEY,identity);
+                INSERT INTO daily_watch_bindings VALUES ('a','general','{"user_id":"1"}');
+                INSERT INTO daily_watch_bindings VALUES ('a','extended','{"user_id":"2"}');
+                INSERT INTO daily_watch_bindings VALUES ('b','excluded','{"user_id":"3"}');
+                INSERT INTO daily_account_resolutions VALUES ('extended','{"user_id":"4"}');
+                """)
+                windows = [
+                    ("early", "a", "2026-09-11", replay_timeline.TIMEZONE, "extended"),
+                    ("shared", "a", "2026-11-27", replay_timeline.TIMEZONE, "general"),
+                    ("unapproved", "b", "2026-11-27", replay_timeline.TIMEZONE, "excluded"),
+                    ("foreign", "a", "2026-11-27", "UTC", "general"),
+                ]
+                for identity, account, day, zone, key in windows:
+                    db.execute("INSERT INTO daily_windows VALUES (?,?,?,100,'complete',?,?)",
+                               (identity, account, day, zone, json.dumps({"watch": {"key": key}})))
+                    db.execute("INSERT INTO daily_attempts VALUES (?,1,100)", (identity,))
+                    evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200,
+                                "request_cursor": None, "raw_digest": identity, "raw_bytes": 10}}
+                    db.execute("INSERT INTO daily_pages VALUES (?,1,1,?)", (identity, json.dumps(evidence)))
+                db.execute("INSERT INTO daily_pages SELECT window_id, attempt, 2, evidence FROM daily_pages")
+            pages, counts = replay_timeline.read_pages(
+                archive, {"general": date(2026, 11, 27), "extended": date(2026, 9, 11)}, date(2026, 12, 8),
+                coverage=True,
+            )
+            self.assertEqual(pages, [("1", "shared", 10, "2026-11-27"), ("4", "early", 10, "2026-09-11"),
+                                     ("4", "shared", 10, "2026-09-11")])
+            self.assertEqual(counts, {
+                day: {"windows": 1, "verified_heads": 1, "complete_windows": 1}
+                for day in ("2026-09-11", "2026-11-27")
+            })
+
     def test_text_uses_the_pinned_actor_post_and_page(self):
         item = {"id": "123", "author": {"id": "456"}, "raw_text": {"text": "preserved body"},
                 "created_timestamp": int(datetime(2026, 11, 27, 16, tzinfo=timezone.utc).timestamp())}

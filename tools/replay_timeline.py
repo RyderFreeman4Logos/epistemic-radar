@@ -73,22 +73,28 @@ def record(row, actor, page_hash, index, start=START):
 
 
 def read_pages(archive, starts, end, *, coverage=False):
-    scope = """
+    # Start with the small watch list. Use the producer's account/timezone/day
+    # and window/attempt/page indexes before extracting any page evidence.
+    approved_windows = """
+        FROM json_each(:approved) approved
+        CROSS JOIN daily_watch_bindings b ON b.watch_key=approved.key
+        CROSS JOIN daily_windows w ON w.account_id=b.account_id
+            AND w.timezone=:timezone AND w.local_date BETWEEN approved.value AND :end
+    """
+    scope = f"""
         WITH windows AS MATERIALIZED (
-            SELECT w.id,w.local_date,w.utc_end,w.state FROM daily_windows w
-            JOIN daily_watch_bindings b ON b.account_id=w.account_id
-                AND b.watch_key=json_extract(w.manifest,'$.watch.key')
-            JOIN json_each(?) approved ON approved.key=b.watch_key AND w.local_date>=approved.value
-            WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
+            SELECT w.id,w.local_date,w.utc_end,w.state
+            {approved_windows}
+            WHERE b.watch_key=json_extract(w.manifest,'$.watch.key')
         ), heads AS MATERIALIZED (
-            SELECT w.local_date,w.state,w.utc_end,EXISTS (
+            SELECT w.local_date,w.state,EXISTS (
                 SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
                 WHERE a.window_id=w.id AND a.started_at>=w.utc_end
                     AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
                     AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
                     AND json_extract(p.evidence,'$.page.http_status')=200
                     AND json_type(p.evidence,'$.page.request_cursor')='null'
-            ) AS postclose, CASE WHEN w.local_date=? THEN EXISTS (
+            ) AS postclose, CASE WHEN w.local_date=:end THEN EXISTS (
                 SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
                 WHERE a.window_id=w.id AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
                     AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
@@ -99,19 +105,21 @@ def read_pages(archive, starts, end, *, coverage=False):
         SELECT local_date,count(*),sum(postclose OR open_head),sum(state='complete' AND postclose)
         FROM heads GROUP BY local_date
     """
-    sql = """
-        SELECT DISTINCT coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')),
+    sql = f"""
+        WITH windows AS MATERIALIZED (
+            SELECT w.id,approved.value AS start,
+                coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')) AS actor
+            {approved_windows}
+            LEFT JOIN daily_account_resolutions r ON b.watch_key=r.watch_key
+        )
+        SELECT DISTINCT w.actor,
             json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes'),
-            approved.value
-        FROM daily_pages p JOIN daily_windows w ON w.id=p.window_id
-        JOIN daily_watch_bindings b USING(account_id)
-        JOIN json_each(?) approved ON approved.key=b.watch_key AND w.local_date>=approved.value
-        LEFT JOIN daily_account_resolutions r ON b.watch_key=r.watch_key
-        WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
-          AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+            w.start
+        FROM windows w CROSS JOIN daily_pages p ON p.window_id=w.id
+        WHERE json_extract(p.evidence,'$.provider')='fx-twitter-v2'
           AND json_extract(p.evidence,'$.page.http_status')=200
-        ORDER BY 1,2
     """
+    started = monotonic()
     with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
         if coverage:
@@ -119,12 +127,18 @@ def read_pages(archive, starts, end, *, coverage=False):
             deadline = monotonic() + 240
             db.set_progress_handler(lambda: monotonic() >= deadline, 10_000)
         db.execute("BEGIN")
-        bounds = [TIMEZONE, min(starts.values()).isoformat(), end.isoformat()]
-        approved = json.dumps({key: start.isoformat() for key, start in starts.items()})
-        pages = db.execute(sql, [approved, *bounds]).fetchall()
+        params = {"timezone": TIMEZONE, "end": end.isoformat(),
+                  "approved": json.dumps({key: start.isoformat() for key, start in starts.items()})}
+        pages = db.execute(sql, params).fetchall()
         counts = {day: {"windows": windows, "verified_heads": heads, "complete_windows": complete}
-                  for day, windows, heads, complete in db.execute(scope, [approved, *bounds, end.isoformat()])} if coverage else {}
-        return pages, counts
+                  for day, windows, heads, complete in db.execute(scope, params)} if coverage else {}
+    if coverage:
+        print(f"SQLite snapshot closed after {monotonic() - started:.1f}s, "
+              f"{len(pages)} page references", file=sys.stderr)
+    # Sort after closing the SQLite snapshot so this work does not hold up
+    # the writer's WAL checkpoint. Non-text values still go through validation.
+    pages.sort(key=lambda page: (str(page[0]), str(page[1])))
+    return pages, counts
 
 
 def load_page(blobs, page_hash, size):
@@ -382,11 +396,7 @@ def run(archive, watch_keys, output, *, compact=False):
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
     today = datetime.now(ZONE).date()
-    started = monotonic()
     pages, coverage = read_pages(archive, starts, today, coverage=compact)
-    if compact:
-        print(f"SQLite snapshot closed after {monotonic() - started:.1f}s, "
-              f"{len(pages)} page references", file=sys.stderr)
     # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
     start = min(START, *starts.values())
     days = {(start + timedelta(days=i)).isoformat(): {} for i in range((today - start).days + 1)}
