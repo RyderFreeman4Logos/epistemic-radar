@@ -115421,7 +115421,7 @@
 
 ## [@BrendanNyhan · 2026-11-02T21:17:45+00:00](<https://x.com/i/status/2117365571344048573>)
 
-<!-- radar-post {"author":{"handle":"BrendanNyhan","id":"84653850","name":"Brendan Nyhan (@BrendanNyhan on 🟦☁️)"},"kind":"repost","post_id":"2117365571344048573","post_url":"https://x.com/i/status/2117365571344048573","posted_at":"2026-11-02T21:17:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"oq_35","id":"1935822612","name":"Owen Queen ✈️ NeurIPS 2026 (Sydney)"},"kind":"original","links":["https://t.co/07BD5kjXHi"],"media":[{"height":1286,"id":"2117306688890077184","type":"photo","url":"https://pbs.twimg.com/media/HWIvNy_aAAAZ_lL.jpg","width":2400},{"height":1689,"id":"2117306704832679936","type":"photo","url":"https://pbs.twimg.com/media/HWIvOuYa0AA7zYd.png","width":2400}],"post_id":"2117306778178457878","post_url":"https://x.com/i/status/2117306778178457878","posted_at":"2026-11-02T17:24:08+00:00"},"quotes":"https://x.com/i/status/2117306778178457878","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"BrendanNyhan","id":"84653850","name":"Brendan Nyhan (@BrendanNyhan on 🟦☁️)"},"kind":"repost","post_id":"2117365571344048573","post_url":"https://x.com/i/status/2117365571344048573","posted_at":"2026-11-02T21:17:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"oq_35","id":"1935822612","name":"Owen Queen ✈️ NeurIPS 2026 (Sydney)"},"kind":"reply","links":["https://t.co/07BD5kjXHi"],"media":[{"height":1286,"id":"2117306688890077184","type":"photo","url":"https://pbs.twimg.com/media/HWIvNy_aAAAZ_lL.jpg","width":2400},{"height":1689,"id":"2117306704832679936","type":"photo","url":"https://pbs.twimg.com/media/HWIvOuYa0AA7zYd.png","width":2400}],"post_id":"2117306778178457878","post_url":"https://x.com/i/status/2117306778178457878","posted_at":"2026-11-02T17:24:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117306610318283050"},"quotes":"https://x.com/i/status/2117306778178457878","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Hallucinated citations are not a thing anymore
@@ -115434,6 +115434,8 @@
 
 <!-- radar-text quote_post.text -->
 > 2/n Take fabricated citations. A 2023 paper found that 55% of ChatGPT's references were invented. Using the same literature-review prompts, we measured about 1% for Claude Sonnet 5.5 and 0% for GPT-6.1 Sol. This once-familiar failure has become much rarer in newer models. https://t.co/07BD5kjXHi
+
+**Reply to** · <https://x.com/i/status/2117306610318283050>
 
 **Links** · <https://t.co/07BD5kjXHi>
 
