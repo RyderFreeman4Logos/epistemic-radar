@@ -90404,7 +90404,7 @@
 
 ## [@iamcheyan · 2026-09-30T14:06:01+00:00](<https://x.com/i/status/2105298122444554396>)
 
-<!-- radar-post {"author":{"handle":"iamcheyan","id":"345437084","name":"徹言"},"kind":"repost","post_id":"2105298122444554396","post_url":"https://x.com/i/status/2105298122444554396","posted_at":"2026-09-30T14:06:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KylinSu3","id":"1546524259404525570","name":"KylinSu"},"kind":"original","post_id":"2105295022866526248","post_url":"https://x.com/i/status/2105295022866526248","posted_at":"2026-09-30T13:53:42+00:00"},"quotes":"https://x.com/i/status/2105295022866526248","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"iamcheyan","id":"345437084","name":"徹言"},"kind":"repost","post_id":"2105298122444554396","post_url":"https://x.com/i/status/2105298122444554396","posted_at":"2026-09-30T14:06:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KylinSu3","id":"1546524259404525570","name":"KylinSu"},"kind":"reply","post_id":"2105295022866526248","post_url":"https://x.com/i/status/2105295022866526248","posted_at":"2026-09-30T13:53:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2105265666915971414"},"quotes":"https://x.com/i/status/2105295022866526248","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > 这也是中日企业一个挺有意思的区别。
@@ -90437,6 +90437,8 @@
 
 <!-- radar-text quote_post.text -->
 > @iamcheyan 本质上讲日本没有互联网产业，否则很难想象会出现这种 上层业务-底层技术 完全隔离的奇葩现象
+
+**Reply to** · <https://x.com/i/status/2105265666915971414>
 
 ## [@matthuang · 2026-09-30T15:14:05+00:00](<https://x.com/i/status/2105315250627396028>)
 
