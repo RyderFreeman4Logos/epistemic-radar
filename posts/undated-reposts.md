@@ -136710,7 +136710,7 @@
 
 ## [@ethanelasky · 2026-11-16T21:29:34+00:00](<https://x.com/i/status/2122441973965651995>)
 
-<!-- radar-post {"author":{"handle":"ethanelasky","id":"873204060849090561","name":"Ethan Elasky"},"kind":"repost","links":["https://t.co/SboFysyoch","https://x.com/BenRashkovich/status/2122417914208723039?a=_TperqY7EaBKWKnElmQ&s=20"],"post_id":"2122441973965651995","post_url":"https://x.com/i/status/2122441973965651995","posted_at":"2026-11-16T21:29:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenRashkovich","id":"1756727591569137664","name":"Ben Rashkovich"},"kind":"original","media":[{"height":219,"id":"2122404658916306944","type":"photo","url":"https://pbs.twimg.com/media/HXRLytRXMAAa4xU.png","width":1136}],"post_id":"2122417914208723039","post_url":"https://x.com/i/status/2122417914208723039","posted_at":"2026-11-16T19:53:58+00:00"},"quotes":"https://x.com/i/status/2122417914208723039","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"ethanelasky","id":"873204060849090561","name":"Ethan Elasky"},"kind":"repost","links":["https://t.co/SboFysyoch","https://x.com/BenRashkovich/status/2122417914208723039?a=_TperqY7EaBKWKnElmQ&s=20"],"post_id":"2122441973965651995","post_url":"https://x.com/i/status/2122441973965651995","posted_at":"2026-11-16T21:29:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BenRashkovich","id":"1756727591569137664","name":"Ben Rashkovich"},"kind":"reply","media":[{"height":219,"id":"2122404658916306944","type":"photo","url":"https://pbs.twimg.com/media/HXRLytRXMAAa4xU.png","width":1136}],"post_id":"2122417914208723039","post_url":"https://x.com/i/status/2122417914208723039","posted_at":"2026-11-16T19:53:58+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2122417912141033746"},"quotes":"https://x.com/i/status/2122417914208723039","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/SboFysyoch "OpenAI recently admitted to the Attorney General’s Office that it has lost control of its autonomous AI agents over 80 times during testing."&#32;
@@ -136731,6 +136731,8 @@
 > Personally, I'm on board with resisting the "rogue" qualifier because it shifts responsibility away from the companies, at least rhetorically. They're not rogue if they're doing what they obviously would, right?&#32;
 >
 > That said, one difference between this framework and the one we @LASST_law apply in our own suit against OpenAI on the Hugging Face attack (not the most recent suit against the Big 5) is that a violation of California's anti-hacking statute (CDAFA) doesn't have a foreseeability requirement. It happened--that's enough.
+
+**Reply to** · <https://x.com/i/status/2122417912141033746>
 
 **Media** · <https://pbs.twimg.com/media/HXRLytRXMAAa4xU.png>
 
