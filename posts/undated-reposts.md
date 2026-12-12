@@ -171370,7 +171370,7 @@
 
 ## [@oligilpin · 2026-12-03T04:20:09+00:00](<https://x.com/i/status/2128343506649510211>)
 
-<!-- radar-post {"author":{"handle":"oligilpin","id":"2540247710","name":"Oliver Gilpin"},"kind":"repost","links":["https://t.co/qQWxfh3ZwJ"],"media":[{"height":643,"id":"2128343498432946176","type":"photo","url":"https://pbs.twimg.com/media/HYllIqgboAAIZSJ.jpg","width":1450}],"post_id":"2128343506649510211","post_url":"https://x.com/i/status/2128343506649510211","posted_at":"2026-12-03T04:20:09+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"oligilpin","id":"2540247710","name":"Oliver Gilpin"},"kind":"repost","links":["https://t.co/qQWxfh3ZwJ"],"media":[{"height":643,"id":"2128343498432946176","type":"photo","url":"https://pbs.twimg.com/media/HYllIqgboAAIZSJ.jpg","width":1450}],"post_id":"2128343506649510211","post_url":"https://x.com/i/status/2128343506649510211","posted_at":"2026-12-03T04:20:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128304343371993288","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @Polymarket This is false news.&#32;
@@ -171378,6 +171378,8 @@
 > A single Chinese expert, on a panel, who partially works for the government, made a statement of his personal opinion. How does that speak for an entire country of 1.4 billion people? It doesn't&#32;&#32;
 >
 > Check the original source at South China Post. https://t.co/qQWxfh3ZwJ
+
+**Reply to** · <https://x.com/i/status/2128304343371993288>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -172755,12 +172757,14 @@
 
 ## [@StiberAdam · 2026-12-03T22:02:35+00:00](<https://x.com/i/status/2128610876420940192>)
 
-<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","link_card":{"title":"Deep Deceptiveness — LessWrong","url":"https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"},"links":["https://t.co/Uiv0dDNWzV","https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"],"post_id":"2128610876420940192","post_url":"https://x.com/i/status/2128610876420940192","posted_at":"2026-12-03T22:02:35+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"StiberAdam","id":"1427685050649296902","name":"Adam Stiber⏹️"},"kind":"repost","link_card":{"title":"Deep Deceptiveness — LessWrong","url":"https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"},"links":["https://t.co/Uiv0dDNWzV","https://www.lesswrong.com/posts/XWwvwytieLtEWaFJX/deep-deceptiveness"],"post_id":"2128610876420940192","post_url":"https://x.com/i/status/2128610876420940192","posted_at":"2026-12-03T22:02:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128610120997450158","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > As far as are the labs doing it intentionally. Will go with “it is a fact about the strategic landscape that if they muddy the waters a lot and derail people with things that are close enough to what matters to not seem like derails, they get to keep building it.”
 >
 > https://t.co/Uiv0dDNWzV
+
+**Reply to** · <https://x.com/i/status/2128610120997450158>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -190256,6 +190260,19 @@
 > Today we are releasing Inkling 2 Mini Base to facilitate open research into model character and alignment. This model is the base checkpoint from which Inkling 2 Mini was post-trained.
 
 **Links** · <https://t.co/feEgW3xvXl> · <https://thinkingmachines.ai/news/inkling-2-mini-base/>
+
+## [@tbpn · 2026-12-11T22:16:09+00:00](<https://x.com/i/status/2131513392867463363>)
+
+<!-- radar-post {"author":{"handle":"tbpn","id":"1838288550569349120","name":"TBPN"},"kind":"repost","links":["https://t.co/bU0d4Xu8Gi"],"media":[{"duration":145.2,"format":"video/mp4","height":1080,"id":"2131513111605891072","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131513111605891072/img/_iEOaRXY_MC_yG8P.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131513111605891072/vid/avc1/1920x1080/wM0lviCDHjVfVJSn.mp4","width":1920}],"post_id":"2131513392867463363","post_url":"https://x.com/i/status/2131513392867463363","posted_at":"2026-12-11T22:16:09+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> The winner of Anduril's autonomous drone racing competition where competitors develop AI systems to pilot identical drones was a team of electrical engineers, not SWEs. They beat out 2nd place by just 18 ms. The 3rd-place team was just one guy — a quant from the Netherlands. https://t.co/bU0d4Xu8Gi
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/bU0d4Xu8Gi>
+
+**Media** · <https://video.twimg.com/amplify_video/2131513111605891072/vid/avc1/1920x1080/wM0lviCDHjVfVJSn.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131513111605891072/img/_iEOaRXY_MC_yG8P.jpg>
 
 ## [@_NathanCalvin · 2026-12-11T22:34:53+00:00](<https://x.com/i/status/2131518109664039368>)
 
