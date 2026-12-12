@@ -191190,6 +191190,72 @@
 
 **Media** · <https://pbs.twimg.com/media/HZUdH2FWQAAU8ek.jpg> · <https://pbs.twimg.com/media/HZUdOSCWEAAQaOP.jpg> · <https://pbs.twimg.com/media/HZUdRFsXEAAXE2m.jpg> · <https://pbs.twimg.com/media/HZUdT6vXIAA2JjW.jpg> · <https://pbs.twimg.com/media/HZUdWaBWkAAeS7_.jpg> · <https://pbs.twimg.com/media/HZUdY3pW4AAlE-z.jpg> · <https://pbs.twimg.com/media/HZUdkR2XgAA670f.jpg> · <https://pbs.twimg.com/media/HZUdmywWQAA1Xfb.jpg> · <https://pbs.twimg.com/media/HZUdpN0XcAAdkM3.jpg>
 
+## [@VitalikButerin · 2026-12-12T08:12:58+00:00](<https://x.com/i/status/2131663586212606177>)
+
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131663586212606177","post_url":"https://x.com/i/status/2131663586212606177","posted_at":"2026-12-12T08:12:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"evolvedcoach","id":"1401286207040983040","name":"coach crystal"},"kind":"original","links":["http://house.gov/representatives/find-your-representative","http://senate.gov/senators/senators-contact.htm","https://t.co/KoAQjzW67r","https://t.co/LL6j9NCzOy"],"post_id":"2131409518047416615","post_url":"https://x.com/i/status/2131409518047416615","posted_at":"2026-12-11T15:23:23+00:00"},"quotes":"https://x.com/i/status/2131409518047416615","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> One reason why these mandatory backdoor proposals are an even more awful idea now than before is that we're currently going through a cybersecurity apocalypse, and lots of databases everywhere are getting hacked.
+>
+> We should be AGGRESSIVELY MINIMIZING ALL DATA COLLECTION, period.
+>
+> That's the right security posture. What's the absolute bare minimum number of places that data needs to be sent to, even in an encrypted form? What's the absolute minimum number of places that need to have the decryption key? Can we make the decryption key as "cold" as possible?
+>
+> This is the responsible thing to do to keep all of our private data secure.
+
+**Quote** · <https://x.com/i/status/2131409518047416615>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @evolvedcoach
+
+<!-- radar-text quote_post.text -->
+> Your private photos and messages could soon become a lot less private.
+>
+> Congress has included the bipartisan STOP CSAM Act in the proposed 2027 National Defense Authorization Act. This is an annual military defense bill that historically almost always passes.
+>
+> The stated purpose is to combat child sexual abuse material. Obviously this is something we should all want to prevent. But how they intend to accomplish this deserves some serious attention.
+>
+> The legislation increases the legal liability of tech companies in a way that could incentivize them to scan our private messages and photos as well as files stored in the cloud. Even those protected by encryption.
+>
+> Here are some of the potential risks:
+>
+> Mass surveillance without suspicion of criminal activity.
+> Weakened encryption that leaves us more vulnerable to hackers and foreign governments.
+> Innocent people being falsely flagged by automated detection systems.
+> Surveillance infrastructure that future administrations could expand for entirely different purposes.
+> Loss of confidentiality for businesses and individuals.
+> Companies censoring perfectly legal content to avoid lawsuits.
+>
+> We should also be asking why legislation that could fundamentally change our right to digital privacy is being bundled into a military defense bill instead of being debated independently.
+>
+> We need to stop evaluating legislation solely by its name and stated intentions and start examining the mechanisms it creates and how those mechanisms could eventually be abused.
+>
+> Okay. So now we know. What can we actually do about it?
+>
+> As of December 11 the legislation has not become law. There is still an opportunity for public input.
+>
+> Contact your senators and congressional representative. Ask them to protect end-to-end encryption and request that the STOP CSAM Act be debated independently of the defense bill.
+> Call the congressional switchboard at 202-224-3121. They can connect you to your elected officials.
+> Follow organizations like the Electronic Frontier Foundation (EFF) that monitor legislation affecting our digital rights.
+> Start taking ownership of your digital privacy. Use encrypted communications and keep sensitive files in secure local storage when possible.
+> Track how your elected officials vote. Remember their decisions when election season comes around.
+> Share information rather than outrage. Help people understand the implications regardless of their political affiliation.
+>
+> You can find your elected officials here:
+>
+> https://t.co/KoAQjzW67r
+>
+> https://t.co/LL6j9NCzOy
+>
+> We can protect children without sacrificing everyone’s right to privacy.
+>
+> Privacy isn’t about having something to hide. It’s about having something to protect.
+>
+> Awareness without action doesn’t change much. We have to start participating in the systems we keep complaining about.
+
+**Links** · <http://house.gov/representatives/find-your-representative> · <http://senate.gov/senators/senators-contact.htm> · <https://t.co/KoAQjzW67r> · <https://t.co/LL6j9NCzOy>
+
 ## [@hq4ai · 2026-12-12T09:20:02+00:00](<https://x.com/i/status/2131680464155075032>)
 
 <!-- radar-post {"author":{"handle":"hq4ai","id":"1296847058586890241","name":"汗青 HQ"},"kind":"repost","post_id":"2131680464155075032","post_url":"https://x.com/i/status/2131680464155075032","posted_at":"2026-12-12T09:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -191404,6 +191470,21 @@
 > 在3D管线中，时间就是金钱我的朋友。
 
 **Media** · <https://pbs.twimg.com/media/HZVvrOmaMAE67PJ.png>
+
+## [@shawn_whatley · 2026-12-12T13:46:31+00:00](<https://x.com/i/status/2131747526969610493>)
+
+<!-- radar-post {"author":{"handle":"shawn_whatley","id":"410266560","name":"Shawn D. Whatley"},"kind":"repost","links":["https://t.co/SBbzpgjpyy"],"media":[{"height":880,"id":"2131747429049368576","type":"photo","url":"https://pbs.twimg.com/media/HZV8_gNXAAAK0NI.png","width":690}],"post_id":"2131747526969610493","post_url":"https://x.com/i/status/2131747526969610493","posted_at":"2026-12-12T13:46:31+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Canada's hospital crisis, part II, @nationalpost&#32;
+>
+> (Note: all countries have closed beds, but Canada closed more and added far more immigrants) https://t.co/SBbzpgjpyy
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/SBbzpgjpyy>
+
+**Media** · <https://pbs.twimg.com/media/HZV8_gNXAAAK0NI.png>
 
 ## [@dongxi_nlp · 2026-12-12T14:54:27+00:00](<https://x.com/i/status/2131764626337456170>)
 
