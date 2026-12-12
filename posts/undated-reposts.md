@@ -96430,7 +96430,7 @@
 
 ## [@ohyishi · 2026-10-10T07:35:55+00:00](<https://x.com/i/status/2108823827363102796>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2108782027579506688","modified_at":"1970-01-01T00:00:00.000Z","title":"The Last Centimeter of Hardware Wallets"},"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","links":["https://t.co/e8kfEYbeFa","https://x.com/i/article/2108782027579506688"],"post_id":"2108823827363102796","post_url":"https://x.com/i/status/2108823827363102796","posted_at":"2026-10-10T07:35:55+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-10-10T07:35:55.000Z","id":"2108782027579506688","modified_at":"2026-10-10T07:35:55.000Z","title":"The Last Centimeter of Hardware Wallets"},"author":{"handle":"ohyishi","id":"258156475","name":"Yishi"},"kind":"repost","links":["https://t.co/e8kfEYbeFa","https://x.com/i/article/2108782027579506688"],"post_id":"2108823827363102796","post_url":"https://x.com/i/status/2108823827363102796","posted_at":"2026-10-10T07:35:55+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > After the recent Ledger incident, I wrote about how hardware implants can steal a recovery phrase without breaking the secure chip, what remains unconfirmed, and the changes we're making at OneKey. https://t.co/e8kfEYbeFa
@@ -98278,12 +98278,14 @@
 
 ## [@Trezor · 2026-10-13T13:55:00+00:00](<https://x.com/i/status/2110006392824213710>)
 
-<!-- radar-post {"author":{"handle":"Trezor","id":"1431204614","name":"Trezor"},"kind":"repost","links":["https://t.co/5EasOVDDQh","https://trezor.io/support#open-chat"],"post_id":"2110006392824213710","post_url":"https://x.com/i/status/2110006392824213710","posted_at":"2026-10-13T13:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"Trezor","id":"1431204614","name":"Trezor"},"kind":"repost","links":["https://t.co/5EasOVDDQh","https://trezor.io/support#open-chat"],"post_id":"2110006392824213710","post_url":"https://x.com/i/status/2110006392824213710","posted_at":"2026-10-13T13:55:00+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2109966928026714299","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > Hi, indeed weighing cannot reliably confirm that a device is genuine. A deviation from the weight we officially state is normal and can occur due to manufacturing tolerances. Another possible cause is an inaccurate kitchen scale that may not be properly calibrated. Moreover, even a modified device could weigh exactly what it should.
 >
 > So far, we have no evidence of tampered Trezor devices or of wallets being drained from Trezors purchased from our official resellers. We are continuing to investigate and tighten our reseller checks. If you have any concerns, please reach out to our customer support at: https://t.co/5EasOVDDQh
+
+**Reply to** · <https://x.com/i/status/2109966928026714299>
 
 **Reposted by** @evilcos · repost time unknown
 
