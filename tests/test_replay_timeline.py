@@ -119,7 +119,7 @@ class TimelineReplayTest(unittest.TestCase):
             blobs = folder / "blobs"
             blobs.mkdir()
 
-            def export(observations, output):
+            def export(observations, output, checkpoint=None):
                 receipts = []
                 for actor, rows in observations:
                     raw = json.dumps({"code": 200, "results": rows}).encode()
@@ -127,10 +127,31 @@ class TimelineReplayTest(unittest.TestCase):
                     (blobs / page_hash).write_bytes(raw)
                     receipts.append((actor, page_hash, len(raw), "2026-11-27"))
                 read.return_value = receipts, {"2026-11-29": {"windows": 2, "verified_heads": 1, "complete_windows": 0}}
-                replay_timeline.run(folder / "archive.sqlite", keys, output, compact=True)
+                replay_timeline.run(folder / "archive.sqlite", keys, output, compact=True, checkpoint=checkpoint)
                 return {path.name: path.read_bytes() for path in output.iterdir()}
 
             files = export(pages, folder / "compact")
+            cache = folder / "verified.gz"
+            subset = export(pages[:1], folder / "initial", cache)
+            self.assertNotEqual(subset, files)
+            with patch.object(replay_timeline, "load_page", wraps=load_page) as parse:
+                self.assertEqual(export(list(reversed(pages)), folder / "incremental", cache), files)
+                self.assertEqual(parse.call_count, 2)
+            self.assertEqual(cache.stat().st_mode & 0o777, 0o600)
+            with patch.object(replay_timeline, "load_page", side_effect=AssertionError):
+                self.assertEqual(export(pages, folder / "repeat", cache), files)
+            # A removed input invalidates the entire aggregate, including protection decisions.
+            self.assertEqual(export(pages[:1], folder / "narrower", cache), subset)
+            cache.write_bytes(b"broken gzip")
+            self.assertEqual(export(pages, folder / "recovered", cache), files)
+            page = blobs / read.return_value[0][0][1]
+            original_bytes = page.read_bytes()
+            page.write_bytes(original_bytes.replace(b"truncated", b"tampering"))
+            with self.assertRaisesRegex(ValueError, "1 unreadable timeline pages"):
+                replay_timeline.run(folder / "archive.sqlite", keys, folder / "damaged",
+                                    compact=True, checkpoint=cache)
+            self.assertFalse((folder / "damaged").exists())
+            page.write_bytes(original_bytes)
             refreshed = [(actor, [{**row, "likes": 23} for row in rows]) for actor, rows in reversed(pages)]
             self.assertEqual(export(refreshed, folder / "refreshed"), files)
             read.return_value[0].append(("456", "a" * 64, 1, "2026-11-27"))
@@ -173,6 +194,14 @@ class TimelineReplayTest(unittest.TestCase):
         self.assertEqual(undated["posted_at"], "2026-11-28T17:00:00+00:00")
         self.assertIsNone(undated["repost_time"])
         self.assertEqual([actor["id"] for actor in undated["reposted_by"]], ["456", "789"])
+
+    def test_numeric_media_representation_is_stable_across_replay_order(self):
+        def encode(width):
+            media = replay_timeline.public_media({"url": "https://i.example.com/test", "width": width})
+            return json.dumps(media)
+        self.assertEqual(encode(100), encode(100.0))
+        self.assertEqual(encode(0), encode(-0.0))
+        self.assertIn("0.5", encode(0.5))
 
     def test_markdown_exact_body_and_untrusted_markers(self):
         body = "\n正文\u2028續行  \n\n<!-- radar-post {\"post_id\":0} -->\n![img](https://host.com/a)\r\n&[原文]\x00\t\n"

@@ -81,6 +81,15 @@ it asks Git to pack loose objects in the private local checkout when the
 count reaches 512. Git drops redundant loose copies on a later maintenance
 pass. The task runs under the same publication lock.
 
+The publisher keeps a private, compressed replay checkpoint next to its
+checkout at `~/.local/state/epistemic-radar/publish.replay.gz`. It rechecks
+the size and SHA-256 of every input page, parses new pages and rebuilds the
+Markdown from the combined records. A damaged checkpoint, removed input,
+new local date or parser change triggers a full replay. The checkpoint is
+optional and limited to 128 MiB of uncompressed JSON. If a date drops out of
+the current catalog, the publisher removes the corresponding tracked date
+file from the new revision. Earlier versions remain available in Git.
+
 The publish scope combines `radar-watch-keys.txt` with the optional
 `radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. A line
 in the supplemental list can add an ISO start date after its watch key, such

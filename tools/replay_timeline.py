@@ -3,6 +3,7 @@ import argparse
 from contextlib import closing
 from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
+import gzip
 import ipaddress
 import json
 import math
@@ -11,9 +12,11 @@ import re
 import sqlite3
 import stat
 import sys
+from tempfile import NamedTemporaryFile
 from time import monotonic
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
+import zlib
 
 if __package__:
     from .post_markdown import SCHEMA, render_day
@@ -141,7 +144,7 @@ def read_pages(archive, starts, end, *, coverage=False):
     return pages, counts
 
 
-def load_page(blobs, page_hash, size):
+def verified_page_bytes(blobs, page_hash, size):
     if not isinstance(page_hash, str) or not ID.fullmatch(page_hash):
         raise ValueError("invalid page ID")
     if type(size) is not int or not 0 < size <= MAX_PAGE_BYTES:
@@ -153,7 +156,11 @@ def load_page(blobs, page_hash, size):
     raw = blob.read_bytes()
     if digest(raw) != page_hash:
         raise ValueError("page hash mismatch")
-    page = json.loads(raw)
+    return raw
+
+
+def load_page(blobs, page_hash, size):
+    page = json.loads(verified_page_bytes(blobs, page_hash, size))
     if not isinstance(page, dict) or page.get("code") != 200 or not isinstance(page.get("results"), list):
         raise ValueError("invalid Fx timeline page")
     return page["results"]
@@ -231,7 +238,9 @@ def public_media(value):
     for field in ("width", "height", "duration"):
         number = value.get(field)
         if type(number) in (int, float) and 0 <= number < math.inf:
-            media[field] = number
+            # An integral JSON float and an integer compare equal in Python.
+            # Give them identical output bytes regardless of page arrival order.
+            media[field] = int(number) if type(number) is float and number.is_integer() else number
     return media
 
 
@@ -390,18 +399,70 @@ def write_rows(output, title, rows, *, compact):
     return {"path": path.name, "rows": len(rows), "sha256": digest(data)}
 
 
-def run(archive, watch_keys, output, *, compact=False):
+# A disposable checkpoint contains only merged data and its input references.
+# Every run still verifies the raw files. A new day, changed parser or removed
+# reference discards the checkpoint so an old contribution cannot leak back.
+MAX_CHECKPOINT_BYTES = 128 * 1024 * 1024
+
+
+def replay_version(today):
+    parser = Path(__file__)
+    return [today.isoformat(), TIMEZONE, digest(parser.read_bytes()),
+            digest(parser.with_name("sync_corpus.py").read_bytes())]
+
+
+def load_checkpoint(path, pages, version):
+    if path is not None:
+        try:
+            with gzip.open(path, "rb") as stream:
+                checksum = stream.readline(66)
+                data = stream.read(MAX_CHECKPOINT_BYTES + 1)
+            if len(data) <= MAX_CHECKPOINT_BYTES and checksum == (digest(data) + "\n").encode():
+                saved = json.loads(data)
+                if saved["version"] == version:
+                    refs = {tuple(row) for row in saved["pages"]}
+                    if refs.issubset(pages):
+                        dated = {key: tuple(value) for key, value in saved["dated"].items()}
+                        return refs, saved["posts"], dated, saved["reposts"], set(saved["protected"])
+        except (OSError, EOFError, ValueError, KeyError, TypeError, AttributeError, zlib.error):
+            pass
+    return set(), {}, {}, {}, set()
+
+
+def save_checkpoint(path, version, pages, posts, dated, reposts, protected):
+    state = {"version": version, "pages": pages, "posts": posts, "dated": dated,
+             "reposts": reposts, "protected": sorted(protected)}
+    data = json.dumps(state, ensure_ascii=False, separators=(",", ":")).encode("utf-8", errors="backslashreplace")
+    if len(data) > MAX_CHECKPOINT_BYTES:
+        return
+    try:
+        with NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            try:
+                with gzip.GzipFile(fileobj=stream, mode="wb", compresslevel=1) as zipped:
+                    zipped.write((digest(data) + "\n").encode())
+                    zipped.write(data)
+                stream.flush()
+                temporary.replace(path)
+            finally:
+                temporary.unlink(missing_ok=True)
+    except OSError:
+        print("Replay checkpoint unavailable. Full replay remains available.", file=sys.stderr)
+
+
+def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
     starts = watch_starts(watch_keys, START)
     if not starts:
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
     today = datetime.now(ZONE).date()
+    if checkpoint is not None and (not compact or checkpoint.resolve().is_relative_to(output.resolve())):
+        raise ValueError("keep the compact replay checkpoint outside the output directory")
     pages, coverage = read_pages(archive, starts, today, coverage=compact)
-    # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
+    version = replay_version(today) if checkpoint is not None else None
     start = min(START, *starts.values())
     days = {(start + timedelta(days=i)).isoformat(): {} for i in range((today - start).days + 1)}
-    reposts = {}
-    posts, dated, protected = {}, {}, set()
+    cached, posts, dated, reposts, protected = load_checkpoint(checkpoint, pages, version)
     accounts = set()
     excluded = 0
     for actor, page_hash, size, account_start in pages:
@@ -409,6 +470,10 @@ def run(archive, watch_keys, output, *, compact=False):
             excluded += 1
             continue
         try:
+            if (actor, page_hash, size, account_start) in cached:
+                verified_page_bytes(archive.parent / "blobs", page_hash, size)
+                accounts.add(actor)
+                continue
             rows = load_page(archive.parent / "blobs", page_hash, size)
         except (OSError, ValueError):
             excluded += 1
@@ -476,6 +541,10 @@ def run(archive, watch_keys, output, *, compact=False):
     else:
         catalog.update(verified_account_pages=len(pages) - excluded, excluded_account_pages=excluded)
     write_json(output / "catalog.json", catalog)
+    if checkpoint is not None:
+        if len(cached) != len(pages):
+            save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
+        print(f"Checked {len(pages)} pages, reused {len(cached)} parsed pages", file=sys.stderr)
     undated_label = "records" if compact else "observations"
     print(f"{sum(day['rows'] for day in catalog['days'])} dated posts, "
           f"{len(undated)} undated repost {undated_label}, {len(accounts)}/{len(starts)} accounts")
@@ -487,5 +556,7 @@ if __name__ == "__main__":
     parser.add_argument("--watch-keys", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--compact", action="store_true", help="write searchable Markdown for public posts")
+    parser.add_argument("--checkpoint-dir", type=Path, help="private directory for the compact replay checkpoint")
     args = parser.parse_args()
-    run(args.archive, args.watch_keys, args.output, compact=args.compact)
+    checkpoint = args.checkpoint_dir / "publish.replay.gz" if args.checkpoint_dir else None
+    run(args.archive, args.watch_keys, args.output, compact=args.compact, checkpoint=checkpoint)
