@@ -75985,10 +75985,12 @@
 
 ## [@hilbertspaess · 2026-09-09T00:04:33+00:00](<https://x.com/i/status/2097476213942198651>)
 
-<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","post_id":"2097476213942198651","post_url":"https://x.com/i/status/2097476213942198651","posted_at":"2026-09-09T00:04:33+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","post_id":"2097476213942198651","post_url":"https://x.com/i/status/2097476213942198651","posted_at":"2026-09-09T00:04:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2097476208908972230","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Accepting this race and entering the “endgame” is a hubristic gamble that should not be launched from a private company’s Slack. Attempting to speedrun alignment should require extraordinary confidence that there are no better trajectories available.
+
+**Reply to** · <https://x.com/i/status/2097476208908972230>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
