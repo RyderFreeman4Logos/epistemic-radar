@@ -184206,6 +184206,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HZDp3j7XsAAKQga.jpg>
 
+## [@XiaoHai67890 · 2026-12-09T00:56:03+00:00](<https://x.com/i/status/2130466470987776023>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2128289195185864704","modified_at":"1970-01-01T00:00:00.000Z","title":"连载中：第八章 退出优先（Exit-First）——审视系统演化的第一性原理"},"author":{"handle":"XiaoHai67890","id":"1761695570773893120","name":"xiaohai.eth"},"kind":"repost","links":["https://t.co/mNTEJ3fEgl","https://x.com/i/article/2128289195185864704"],"post_id":"2130466470987776023","post_url":"https://x.com/i/status/2130466470987776023","posted_at":"2026-12-09T00:56:03+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/mNTEJ3fEgl
+
+**Reposted by** @kaptonia · repost time unknown
+
+**Links** · <https://t.co/mNTEJ3fEgl> · <https://x.com/i/article/2128289195185864704>
+
+**Article** · 连载中：第八章 退出优先（Exit-First）——审视系统演化的第一性原理
+
+<!-- radar-text article.preview_text -->
+> 俗话说 “旧的不去，新的不来”。这句朴素的民谚，恰恰道破了系统演化在时间轴上的底层先后次序——不是新的来了，旧的才走；而是旧的能走，新的才能来。
+
 ## [@Finding8964 · 2026-12-09T01:08:58+00:00](<https://x.com/i/status/2130469722881933771>)
 
 <!-- radar-post {"author":{"handle":"Finding8964","id":"1761861143780528128","name":"𝓕𝓲𝓷𝓭𝓲𝓷𝓰"},"kind":"repost","links":["https://t.co/37nEpAXBKV"],"media":[{"duration":18.718,"format":"video/mp4","height":720,"id":"2130460270510174208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130460270510174208/img/yNN1PcypsL_yHkMQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130460270510174208/vid/avc1/1280x720/Qz2kb8JQSGE3BntI.mp4","width":1280}],"post_id":"2130469722881933771","post_url":"https://x.com/i/status/2130469722881933771","posted_at":"2026-12-09T01:08:58+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
