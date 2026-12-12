@@ -39531,7 +39531,7 @@
 
 ## [@oprydai · 2026-02-27T11:56:31+00:00](<https://x.com/i/status/2027352140256051365>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2027351809950720000","modified_at":"1970-01-01T00:00:00.000Z","title":"career strategy for people with too many interests "},"author":{"handle":"oprydai","id":"1165233803176095745","name":"Mustafa."},"kind":"repost","links":["https://t.co/ciKqLOGY4v"],"post_id":"2027352140256051365","post_url":"https://x.com/i/status/2027352140256051365","posted_at":"2026-02-27T11:56:31+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-02-27T11:56:31.000Z","id":"2027351809950720000","modified_at":"2026-02-27T11:56:31.000Z","title":"career strategy for people with too many interests "},"author":{"handle":"oprydai","id":"1165233803176095745","name":"Mustafa."},"kind":"repost","links":["https://t.co/ciKqLOGY4v"],"post_id":"2027352140256051365","post_url":"https://x.com/i/status/2027352140256051365","posted_at":"2026-02-27T11:56:31+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/ciKqLOGY4v
@@ -133868,10 +133868,12 @@
 
 ## [@MaskedTorah · 2026-11-15T02:57:01+00:00](<https://x.com/i/status/2121799604861894717>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2121799604861894717","post_url":"https://x.com/i/status/2121799604861894717","posted_at":"2026-11-15T02:57:01+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2121799604861894717","post_url":"https://x.com/i/status/2121799604861894717","posted_at":"2026-11-15T02:57:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121639078357811578","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > It seems that the recent OpenAI firings may have been a result of false suspicion that safety-motivated lab employees violated confidentiality agreements for ideological reasons. That's in a world where (as far as I'm aware) such suspicions are completely baseless and no such violations have actually occurred. If current or former lab employees acted so as to make those fears actually justified, I think these dynamics would get MUCH worse.
+
+**Reply to** · <https://x.com/i/status/2121639078357811578>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -135681,10 +135683,12 @@
 
 ## [@rmdomeni · 2026-11-16T05:41:52+00:00](<https://x.com/i/status/2122203479129174265>)
 
-<!-- radar-post {"author":{"handle":"rmdomeni","id":"730534188777132032","name":"Chuck Kegger"},"kind":"repost","post_id":"2122203479129174265","post_url":"https://x.com/i/status/2122203479129174265","posted_at":"2026-11-16T05:41:52+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"rmdomeni","id":"730534188777132032","name":"Chuck Kegger"},"kind":"repost","post_id":"2122203479129174265","post_url":"https://x.com/i/status/2122203479129174265","posted_at":"2026-11-16T05:41:52+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121955128571814237","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @CNN I see your Dead Internet Theory and raise you Dead Education Theory
+
+**Reply to** · <https://x.com/i/status/2121955128571814237>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -137645,10 +137649,12 @@
 
 ## [@So8res · 2026-11-17T04:06:22+00:00](<https://x.com/i/status/2122541834606125353>)
 
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122541834606125353","post_url":"https://x.com/i/status/2122541834606125353","posted_at":"2026-11-17T04:06:22+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2122541834606125353","post_url":"https://x.com/i/status/2122541834606125353","posted_at":"2026-11-17T04:06:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2122538190045163849","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @HumanHarlan I suspect that many people who heard that announcement 4y ago were expecting quite a lot more alignment progress in the intervening 3.5 years. If so, I hope that they update about how much alignment progress we aren't going to get between now and the singularity, if we don't stop
+
+**Reply to** · <https://x.com/i/status/2122538190045163849>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -191166,6 +191172,19 @@
 **Links** · <https://t.co/BPPzysAncq>
 
 **Media** · <https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg>
+
+## [@hrguid · 2026-12-12T11:49:09+00:00](<https://x.com/i/status/2131717992895611391>)
+
+<!-- radar-post {"author":{"handle":"hrguid","id":"69236662","name":"Harsha"},"kind":"repost","links":["https://t.co/k3eYTVhIBs"],"media":[{"height":1350,"id":"2131717297756844032","type":"photo","url":"https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg","width":1080}],"post_id":"2131717992895611391","post_url":"https://x.com/i/status/2131717992895611391","posted_at":"2026-12-12T11:49:09+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> 887 crew hours and 1,037 tasks shipped in a week, pretty sure @kunchenguid’s @getinfinitary  just broke the laws of physics and my entire Q1 roadmap https://t.co/k3eYTVhIBs
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/k3eYTVhIBs>
+
+**Media** · <https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
