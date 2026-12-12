@@ -189520,6 +189520,55 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@adammcroom · 2026-12-11T15:05:35+00:00](<https://x.com/i/status/2131405038627193222>)
+
+<!-- radar-post {"author":{"handle":"adammcroom","id":"304999756","name":"Adam M. Croom, Ph.D."},"kind":"repost","links":["https://doi.org/10.1093/9780191997907.001.0001","https://t.co/Doc5kAxpl6","https://t.co/KhISHjxcoC"],"media":[{"height":1200,"id":"2131405034793717760","type":"photo","url":"https://pbs.twimg.com/media/HZRFliNb0AAOSjN.jpg","width":852}],"post_id":"2131405038627193222","post_url":"https://x.com/i/status/2131405038627193222","posted_at":"2026-12-11T15:05:35+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 📚 Open Access (free)
+>
+> Van Leeuwen, N. &amp;amp; Lombrozo, T. (2026). The Oxford Handbook of the Cognitive Science of Belief. Oxford University Press. https://t.co/KhISHjxcoC https://t.co/Doc5kAxpl6
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://doi.org/10.1093/9780191997907.001.0001> · <https://t.co/Doc5kAxpl6> · <https://t.co/KhISHjxcoC>
+
+**Media** · <https://pbs.twimg.com/media/HZRFliNb0AAOSjN.jpg>
+
+## [@fishjar · 2026-12-11T16:00:40+00:00](<https://x.com/i/status/2131418902865625394>)
+
+<!-- radar-post {"author":{"handle":"fishjar","id":"1992461","name":"Gabe"},"kind":"repost","link_card":{"title":"Does Behavior Emerge From Beyond the Physical World? | Quanta Magazine","url":"https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"},"links":["https://t.co/JPR28KScWH","https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"],"post_id":"2131418902865625394","post_url":"https://x.com/i/status/2131418902865625394","posted_at":"2026-12-11T16:00:40+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 如果智能不是被创造出来的，而是被发现的呢？
+>
+> 塔夫茨大学合成生物学家 Michael Levin 提出了一个极具争议的假说，连他自己都承认，这是几十年来遭遇反对声浪最大的一次。
+>
+> 先看两个真实的实验。
+>
+> 他将普通人类气管细胞培养成微型生物机器人 Anthrobots。不修改 DNA，这些细胞就能自行组织、自主游动，甚至促进受损神经细胞的修复。
+>
+> 他还通过干预生物电信号，让涡虫长出两个头。部分涡虫再次被切断后，竟然依旧会长出两个头。
+>
+> 基因没有改变，身体的建造规则却改变了。
+>
+> Levin 由此提出了更大胆的“柏拉图空间假说”：某些复杂行为模式，可能早已存在于一个非物理的抽象空间中。生命的肉体、AI 的神经网络，或许只是让这些模式得以显现的载体。
+>
+> 这个假说远未得到证实，但它提出了一个有趣的问题：
+>
+> 当我们训练大模型时，究竟是在创造一种智能，还是在发现一种原本就存在的数学结构？
+>
+> 论文地址：https://t.co/JPR28KScWH
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Does Behavior Emerge From Beyond the Physical World? | Quanta Magazine**
+
+<!-- radar-text link_card.description -->
+> The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.
+
+**Links** · <https://t.co/JPR28KScWH> · <https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/>
+
 ## [@EndingBigly · 2026-12-11T16:19:37+00:00](<https://x.com/i/status/2131423668496437741>)
 
 <!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"original","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00"},"quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
