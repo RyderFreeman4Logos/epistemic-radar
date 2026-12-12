@@ -172518,7 +172518,7 @@
 
 ## [@wfithian · 2026-12-03T20:13:20+00:00](<https://x.com/i/status/2128583384192705022>)
 
-<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2128583384192705022","post_url":"https://x.com/i/status/2128583384192705022","posted_at":"2026-12-03T20:13:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MatthewJBar","id":"1272666807904563200","name":"Matthew Barnett"},"kind":"reply","post_id":"2128558516201980015","post_url":"https://x.com/i/status/2128558516201980015","posted_at":"2026-12-03T18:34:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128502209205674445"},"quotes":"https://x.com/i/status/2128558516201980015","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2128583384192705022","post_url":"https://x.com/i/status/2128583384192705022","posted_at":"2026-12-03T20:13:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128558516201980015","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > One senior Google employee's argument against an AI slowdown: We should be less concerned about human extinction because the AIs could still enjoy the world without us.
@@ -172528,19 +172528,6 @@
 **Quote** · <https://x.com/i/status/2128558516201980015>
 
 **Reposted by** @matthewktromp, @AISafetyMemes · repost time unknown
-
-**Quoted post** · @MatthewJBar
-
-<!-- radar-text quote_post.text -->
-> I don't think the case for patience is very strong unless you give little to no moral weight to the flourishing of the AIs themselves.
->
-> If you don't make that assumption, then the cost of getting AI wrong is "merely" that all existing humans die. We would not be eliminating all future moral value, because the AIs themselves would still flourish. Of course, all humans dying would still be a catastrophe, but it would be a catastrophe because it entails the deaths of 8 billion humans, not because it entails the elimination of all future moral value. As a consequence, the cost of delay is comparable in magnitude to the expected benefit of delay.
->
-> Specifically, the cost of delay is roughly equal to the number of humans who die during the delay who could have been saved by AI-driven medical advances, and the expected benefit of delay is roughly equal to the reduction in the probability of doom multiplied by 8 billion human deaths. If your p(doom) is low and you think a delay would barely lower it, then acceleration can easily be favored.
->
-> In other words, if the AIs themselves count in the moral calculus, then the tradeoff we face with AI is more similar to ordinary policy questions, such as whether we should approve a risky drug that could cure a major disease. In those cases it's rarely accepted that the answer is to always delay. That's because people generally agree that getting the question wrong would not constitute a total moral catastrophe that eliminates all value in the universe.
-
-**Reply to** · <https://x.com/i/status/2128502209205674445>
 
 ## [@Jack_W_Lindsey · 2026-12-03T20:17:27+00:00](<https://x.com/i/status/2128584419091046406>)
 
