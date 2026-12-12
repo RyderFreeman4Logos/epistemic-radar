@@ -189520,6 +189520,26 @@
 
 **Reposted by** @kunchenguid · repost time unknown
 
+## [@LiYuan6 · 2026-12-11T14:02:48+00:00](<https://x.com/i/status/2131389238189134125>)
+
+<!-- radar-post {"author":{"handle":"LiYuan6","id":"394797065","name":"Li Yuan袁莉"},"kind":"repost","post_id":"2131389238189134125","post_url":"https://x.com/i/status/2131389238189134125","posted_at":"2026-12-11T14:02:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bumingbaipod","id":"1528667429819547648","name":"不明白播客"},"kind":"original","links":["https://t.co/SSRFXHgB1A"],"media":[{"height":2160,"id":"2131370094773100544","type":"photo","url":"https://pbs.twimg.com/media/HZQlzwfXYAAgi6s.jpg","width":3840}],"post_id":"2131372616392769690","post_url":"https://x.com/i/status/2131372616392769690","posted_at":"2026-12-11T12:56:45+00:00"},"quotes":"https://x.com/i/status/2131372616392769690","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 请大家提问题、看直播。让我们一起来悼念梁杰财💔
+
+**Quote** · <https://x.com/i/status/2131372616392769690>
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Quoted post** · @bumingbaipod
+
+<!-- radar-text quote_post.text -->
+> 11月25日，梁杰财在下班途中在纽约地铁上被三位青少年袭击，12月4日伤重离世。他的离世引发了美国华裔社群的悲愤与抗议。本周六晚9点，不明白播客将与追踪报道此事件的《世界日报》记者马璿、Documented记者April Xu @KEXU3 直播，谈亲友记忆中的梁杰财、庭讯进展、媒体态度与华裔社群的情绪与回应。 https://t.co/SSRFXHgB1A
+
+**Links** · <https://t.co/SSRFXHgB1A>
+
+**Media** · <https://pbs.twimg.com/media/HZQlzwfXYAAgi6s.jpg>
+
 ## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
 
 <!-- radar-post {"author":{"handle":"NotTomBrown","id":"51590414","name":"Tom Brown"},"kind":"repost","post_id":"2131402783832056235","post_url":"https://x.com/i/status/2131402783832056235","posted_at":"2026-12-11T14:56:37+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
