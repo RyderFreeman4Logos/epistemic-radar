@@ -10004,7 +10004,7 @@
 
 ## [@ibab · 2024-06-03T03:52:54+00:00](<https://x.com/i/status/1797476530383450115>)
 
-<!-- radar-post {"author":{"handle":"ibab","id":"1233216503626924033","name":"Igor Babuschkin"},"kind":"repost","link_card":{"title":"Careers: Build AI That Advances Humanity | SpaceX Super Intelligence","url":"http://x.ai/career"},"links":["http://x.ai/career","https://t.co/Jje12ifcOD"],"post_id":"1797476530383450115","post_url":"https://x.com/i/status/1797476530383450115","posted_at":"2024-06-03T03:52:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"original","post_id":"1797382701541990841","post_url":"https://x.com/i/status/1797382701541990841","posted_at":"2024-06-02T21:40:04+00:00"},"quotes":"https://x.com/i/status/1797382701541990841","repost_time":null,"reposted_by":[{"handle":"SpaceXSI","id":"1661523610111193088","name":"SpaceX Super Intelligence"}]} -->
+<!-- radar-post {"author":{"handle":"ibab","id":"1233216503626924033","name":"Igor Babuschkin"},"kind":"repost","link_card":{"title":"Careers: Build AI That Advances Humanity | SpaceX Super Intelligence","url":"http://x.ai/career"},"links":["http://x.ai/career","https://t.co/Jje12ifcOD"],"post_id":"1797476530383450115","post_url":"https://x.com/i/status/1797476530383450115","posted_at":"2024-06-03T03:52:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"reply","post_id":"1797382701541990841","post_url":"https://x.com/i/status/1797382701541990841","posted_at":"2024-06-02T21:40:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1797314962261762499"},"quotes":"https://x.com/i/status/1797382701541990841","repost_time":null,"reposted_by":[{"handle":"SpaceXSI","id":"1661523610111193088","name":"SpaceX Super Intelligence"}]} -->
 
 <!-- radar-text text -->
 > Apply to @xAI at https://t.co/Jje12ifcOD if you want to work with the largest and most powerful GPU cluster ever built.
@@ -10028,6 +10028,8 @@
 > The @xAI 100k H100 liquid-cooled training cluster will be online in a few months.&#32;
 >
 > Next big step would probably be ~300k B200s with CX8 networking next summer.
+
+**Reply to** · <https://x.com/i/status/1797314962261762499>
 
 ## [@exAtheistRCC · 2024-06-04T09:40:42+00:00](<https://x.com/i/status/1797926442493427870>)
 
@@ -39729,10 +39731,12 @@
 
 ## [@jerhadf · 2026-02-28T01:59:32+00:00](<https://x.com/i/status/2027564293051584816>)
 
-<!-- radar-post {"author":{"handle":"jerhadf","id":"2314821548","name":"jeremy"},"kind":"repost","post_id":"2027564293051584816","post_url":"https://x.com/i/status/2027564293051584816","posted_at":"2026-02-28T01:59:32+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"jerhadf","id":"2314821548","name":"jeremy"},"kind":"repost","post_id":"2027564293051584816","post_url":"https://x.com/i/status/2027564293051584816","posted_at":"2026-02-28T01:59:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2027564041225572811","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > my coworkers in national security are patriots who just want to get back to work helping keep us safe and supporting the government’s mission. these actions from the department of war are not in america’s best interests.
+
+**Reply to** · <https://x.com/i/status/2027564041225572811>
 
 **Reposted by** @mooncat_is · repost time unknown
 
@@ -190850,6 +190854,19 @@
 **Links** · <https://t.co/Q6PVz8NjqB>
 
 **Media** · <https://pbs.twimg.com/media/HZUdH2FWQAAU8ek.jpg> · <https://pbs.twimg.com/media/HZUdOSCWEAAQaOP.jpg> · <https://pbs.twimg.com/media/HZUdRFsXEAAXE2m.jpg> · <https://pbs.twimg.com/media/HZUdT6vXIAA2JjW.jpg> · <https://pbs.twimg.com/media/HZUdWaBWkAAeS7_.jpg> · <https://pbs.twimg.com/media/HZUdY3pW4AAlE-z.jpg> · <https://pbs.twimg.com/media/HZUdkR2XgAA670f.jpg> · <https://pbs.twimg.com/media/HZUdmywWQAA1Xfb.jpg> · <https://pbs.twimg.com/media/HZUdpN0XcAAdkM3.jpg>
+
+## [@hq4ai · 2026-12-12T09:20:02+00:00](<https://x.com/i/status/2131680464155075032>)
+
+<!-- radar-post {"author":{"handle":"hq4ai","id":"1296847058586890241","name":"汗青 HQ"},"kind":"repost","post_id":"2131680464155075032","post_url":"https://x.com/i/status/2131680464155075032","posted_at":"2026-12-12T09:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 视频模型面临大模型的全面冲击：&#32;
+> 1. 以今天Astra6.3展现的能力，3D资产的工作栈在顶级工业，尤其是科幻特效这类制作中的可用性大大提升。资产优势太大了：可复用，不存在抽卡。 表演侧还是真人和视频模型的旗舰去混合工作流。&#32;
+> 2. 短剧市场里大部分团队其实不需要旗舰，那么Happywan和可灵重新入场后，这个市场也会很热闹，价格战可预见。&#32;
+> 3. 非叙事类的影像需求（说明类、科普类、插图动画类），此时此刻Astra6.3就基本已经全部吃掉了。
+> 个人观点。
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
