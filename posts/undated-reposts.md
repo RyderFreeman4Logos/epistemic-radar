@@ -5674,10 +5674,12 @@
 
 ## [@JohnWFarrell · 2023-09-21T23:59:14+00:00](<https://x.com/i/status/1705008820102029587>)
 
-<!-- radar-post {"author":{"handle":"JohnWFarrell","id":"20988060","name":"John W. Farrell"},"kind":"repost","post_id":"1705008820102029587","post_url":"https://x.com/i/status/1705008820102029587","posted_at":"2023-09-21T23:59:14+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JohnWFarrell","id":"20988060","name":"John W. Farrell"},"kind":"repost","post_id":"1705008820102029587","post_url":"https://x.com/i/status/1705008820102029587","posted_at":"2023-09-21T23:59:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1704882692217606472","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Agreed. However, as @StacyTrasancos has pointed out, it's a needlessly complicated way to think about the question. There's no such thing as 'theistic chemistry' or 'theistic astrophysics'. It's just our uneasiness with the science of human origins that makes us feel we need to put some kind of extra spin on the science of evolution.
+
+**Reply to** · <https://x.com/i/status/1704882692217606472>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -5733,16 +5735,18 @@
 
 ## [@dab_chick · 2023-09-29T11:43:32+00:00](<https://x.com/i/status/1707722775551696905>)
 
-<!-- radar-post {"author":{"handle":"dab_chick","id":"784133590669938689","name":"Paraśurām 🌱"},"kind":"repost","post_id":"1707722775551696905","post_url":"https://x.com/i/status/1707722775551696905","posted_at":"2023-09-29T11:43:32+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"dab_chick","id":"784133590669938689","name":"Paraśurām 🌱"},"kind":"repost","post_id":"1707722775551696905","post_url":"https://x.com/i/status/1707722775551696905","posted_at":"2023-09-29T11:43:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1707574275551420925","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @dannycantalk Yes, the Hoppean argument does lead to MUCH more liberal immigra than exists anywhere today
+
+**Reply to** · <https://x.com/i/status/1707574275551420925>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
 ## [@dannycantalk · 2023-09-29T13:49:21+00:00](<https://x.com/i/status/1707754437207302213>)
 
-<!-- radar-post {"author":{"handle":"dannycantalk","id":"901270810257637376","name":"Danny Yaffee Duchamp 🌈"},"kind":"repost","post_id":"1707754437207302213","post_url":"https://x.com/i/status/1707754437207302213","posted_at":"2023-09-29T13:49:21+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"dannycantalk","id":"901270810257637376","name":"Danny Yaffee Duchamp 🌈"},"kind":"repost","post_id":"1707754437207302213","post_url":"https://x.com/i/status/1707754437207302213","posted_at":"2023-09-29T13:49:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1707748241218150708","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @ThoBishop I have read plenty of Hoppe.
@@ -5750,6 +5754,8 @@
 > "Hoppean" is in quotes because it is an argument made by self-described Hoppeans. I am aware that Hoppe's actual immigration position, if implemented, would actually be more liberal than the status quo.
 >
 > Many "Hoppeans" however, are not.
+
+**Reply to** · <https://x.com/i/status/1707748241218150708>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -5854,12 +5860,14 @@
 
 ## [@FatherNaugle · 2023-10-10T01:25:46+00:00](<https://x.com/i/status/1711553577674486239>)
 
-<!-- radar-post {"author":{"handle":"FatherNaugle","id":"1585737014934110220","name":"Fr. John Naugle"},"kind":"repost","post_id":"1711553577674486239","post_url":"https://x.com/i/status/1711553577674486239","posted_at":"2023-10-10T01:25:46+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"FatherNaugle","id":"1585737014934110220","name":"Fr. John Naugle"},"kind":"repost","post_id":"1711553577674486239","post_url":"https://x.com/i/status/1711553577674486239","posted_at":"2023-10-10T01:25:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1711529159250600347","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @FeserEdward @CMReport Ed Feser: says something obviously true.
 >
 > Replies: emotionally motivated objections that don't address what he actually said.
+
+**Reply to** · <https://x.com/i/status/1711529159250600347>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -6226,10 +6234,12 @@
 
 ## [@Michael_Gilead · 2023-10-28T09:45:47+00:00](<https://x.com/i/status/1718202389650411909>)
 
-<!-- radar-post {"author":{"handle":"Michael_Gilead","id":"389098337","name":"Michael Gilead"},"kind":"repost","post_id":"1718202389650411909","post_url":"https://x.com/i/status/1718202389650411909","posted_at":"2023-10-28T09:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"Michael_Gilead","id":"389098337","name":"Michael Gilead"},"kind":"repost","post_id":"1718202389650411909","post_url":"https://x.com/i/status/1718202389650411909","posted_at":"2023-10-28T09:45:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1718202387762954291","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > And if people are wondering, I think the West Bank is a very different story and almost orthogonal to Gaza. Completely different distributions of moral blame and different types of solutions. Harsh criticism of Israel and activism on that front is completely justified.
+
+**Reply to** · <https://x.com/i/status/1718202387762954291>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -6253,12 +6263,14 @@
 
 ## [@DanielHadas2 · 2023-10-29T10:16:22+00:00](<https://x.com/i/status/1718572474189648151>)
 
-<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1718572474189648151","post_url":"https://x.com/i/status/1718572474189648151","posted_at":"2023-10-29T10:16:22+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"DanielHadas2","id":"1486983626826866693","name":"Daniel Hadas"},"kind":"repost","post_id":"1718572474189648151","post_url":"https://x.com/i/status/1718572474189648151","posted_at":"2023-10-29T10:16:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1718572468984574060","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > I oppose massacres because massacring people is always and everywhere wrong.
 >
 > It is right to oppose things that are always and everywhere wrong, be they never so normal or gratifying or understandable or effective.
+
+**Reply to** · <https://x.com/i/status/1718572468984574060>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
