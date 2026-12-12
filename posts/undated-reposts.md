@@ -191545,6 +191545,30 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@timsoret · 2026-12-12T16:20:51+00:00](<https://x.com/i/status/2131786369760379373>)
+
+<!-- radar-post {"author":{"handle":"timsoret","id":"14993649","name":"Tim Soret"},"kind":"repost","post_id":"2131786369760379373","post_url":"https://x.com/i/status/2131786369760379373","posted_at":"2026-12-12T16:20:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"flavioAd","id":"2781760593","name":"Flavio Adamo"},"kind":"original","links":["https://t.co/qAEVZDi0cr"],"media":[{"duration":20.273,"format":"video/mp4","height":1428,"id":"1988696999982428160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4","width":1398}],"post_id":"1988697264869769411","post_url":"https://x.com/i/status/1988697264869769411","posted_at":"2025-11-12T19:55:50+00:00"},"quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> For perspective, last year we were impressed by this.
+
+**Quote** · <https://x.com/i/status/1988697264869769411>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @flavioAd
+
+<!-- radar-text quote_post.text -->
+> 🚨 GPT-5.1 is OUT
+>
+> I’ve been lucky enough to play with it these last few days and I’m absolutely loving it
+>
+> Yeah, the hexagon test is completely saturated, did I post it anyway? Of course I did https://t.co/qAEVZDi0cr
+
+**Links** · <https://t.co/qAEVZDi0cr>
+
+**Media** · <https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg>
+
 ## [@CB_Cotton · 2026-12-12T17:34:42+00:00](<https://x.com/i/status/2131804954952335832>)
 
 <!-- radar-post {"author":{"handle":"CB_Cotton","id":"1858322876","name":"CB Cotton"},"kind":"repost","links":["https://t.co/XmUQElQB2i"],"media":[{"duration":73.568,"format":"video/mp4","height":1920,"id":"2131804480899276800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4","width":1080}],"post_id":"2131804954952335832","post_url":"https://x.com/i/status/2131804954952335832","posted_at":"2026-12-12T17:34:42+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
