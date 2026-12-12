@@ -151270,7 +151270,7 @@
 
 ## [@eccentric1ty · 2026-11-23T05:02:01+00:00](<https://x.com/i/status/2124730164559171597>)
 
-<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2124730164559171597","post_url":"https://x.com/i/status/2124730164559171597","posted_at":"2026-11-23T05:02:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2124730164559171597","post_url":"https://x.com/i/status/2124730164559171597","posted_at":"2026-11-23T05:02:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2124555186043818245","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Noam, I respect you, but I think OpenAI is doing something incredibly reckless by racing ahead right now.
@@ -151284,6 +151284,8 @@
 > The current situation is so far from a safe path that getting to one would almost certainly require stopping further AI R&amp;D ~immediately. I expect it would only be safe to continue (well, less than 5% likely to kill me anyway) after years of work hardening security and doing serious alignment research (i.e. not just patching embarrassing problems as they show up).
 >
 > OpenAI can build and sell AIs that are extremely profitable without needing to take a gamble on uncontrollable superintelligence. I urge you not to risk destroying the world just because making smarter AIs is fun and pays well.
+
+**Reply to** · <https://x.com/i/status/2124555186043818245>
 
 **Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
@@ -157521,7 +157523,7 @@
 
 ## [@TomDavidsonX · 2026-11-25T09:53:55+00:00](<https://x.com/i/status/2125528397770080540>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","reply_context":"link_only","reply_to":"https://x.com/i/status/2123885107312533682","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Noah, I'm sympathetic with your bottom line here, but I think your characterisation of the intelligence explosion debate is pretty inaccurate.&#32;
@@ -157549,6 +157551,8 @@
 > Why does this matter?&#32;
 >
 > I don't agree that it is hopeless to stop an intelligence explosion.
+
+**Reply to** · <https://x.com/i/status/2123885107312533682>
 
 **Quote** · <https://x.com/i/status/2121674261924323772>
 
@@ -163374,12 +163378,14 @@
 
 ## [@EgeErdil2 · 2026-11-28T01:08:14+00:00](<https://x.com/i/status/2126483268749144111>)
 
-<!-- radar-post {"author":{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"},"kind":"repost","post_id":"2126483268749144111","post_url":"https://x.com/i/status/2126483268749144111","posted_at":"2026-11-28T01:08:14+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"},"kind":"repost","post_id":"2126483268749144111","post_url":"https://x.com/i/status/2126483268749144111","posted_at":"2026-11-28T01:08:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126482372644524387","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > imagine that the situation was flipped, and the US had reason to believe china might be about to enter a software singularity
 >
 > what do you think would be the reaction of the US government if they really believed that?
+
+**Reply to** · <https://x.com/i/status/2126482372644524387>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
