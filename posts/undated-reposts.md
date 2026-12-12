@@ -159719,7 +159719,7 @@
 
 ## [@Chinese_XU · 2026-11-26T03:16:12+00:00](<https://x.com/i/status/2125790696997101651>)
 
-<!-- radar-post {"author":{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},"kind":"repost","post_id":"2125790696997101651","post_url":"https://x.com/i/status/2125790696997101651","posted_at":"2026-11-26T03:16:12+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},"kind":"repost","post_id":"2125790696997101651","post_url":"https://x.com/i/status/2125790696997101651","posted_at":"2026-11-26T03:16:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2093295997749223676","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > @zafarmirzo 宏观上存在客观规律
@@ -159733,6 +159733,8 @@
 > 那些被理论假设第一时间排除的部分
 >
 > 如同行星轨道的不完美，最终让我们了解到世界更多的真相
+
+**Reply to** · <https://x.com/i/status/2093295997749223676>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
