@@ -190020,7 +190020,7 @@
 
 ## [@MackenZ_arnold · 2026-12-11T16:26:00+00:00](<https://x.com/i/status/2131425275481366747>)
 
-<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2131425275481366747","post_url":"https://x.com/i/status/2131425275481366747","posted_at":"2026-12-11T16:26:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"original","links":["https://t.co/8tQNwEkJh3"],"media":[{"height":565,"id":"2131038611256881152","type":"photo","url":"https://pbs.twimg.com/media/HZL4U4KbsAAxqz1.jpg","width":1170}],"post_id":"2131038616491303147","post_url":"https://x.com/i/status/2131038616491303147","posted_at":"2026-12-10T14:49:33+00:00"},"quotes":"https://x.com/i/status/2131038616491303147","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2131425275481366747","post_url":"https://x.com/i/status/2131425275481366747","posted_at":"2026-12-11T16:26:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"original","links":["https://t.co/8tQNwEkJh3"],"media":[{"height":565,"id":"2131038611256881152","type":"photo","url":"https://pbs.twimg.com/media/HZL4U4KbsAAxqz1.jpg","width":1170}],"post_id":"2131038616491303147","post_url":"https://x.com/i/status/2131038616491303147","posted_at":"2026-12-10T14:49:33+00:00"},"quotes":"https://x.com/i/status/2131038616491303147","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > In the coming weeks, I expect a lot more discussion around ways AI legislation can impinge on the open source ecosystem.
@@ -190053,7 +190053,7 @@
 
 **Quote** · <https://x.com/i/status/2131038616491303147>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 **Quoted post** · @DavidSacks
 
@@ -190373,6 +190373,21 @@
 
 **Links** · <https://on.wsj.com/4CPotyR> · <https://t.co/W0OQOXpPyi>
 
+## [@mentalgeorge · 2026-12-11T19:48:30+00:00](<https://x.com/i/status/2131476235050201364>)
+
+<!-- radar-post {"author":{"handle":"mentalgeorge","id":"985114477","name":"Tom Reed"},"kind":"repost","links":["https://t.co/n5CKcyyXo7"],"media":[{"height":956,"id":"2131476232407764992","type":"photo","url":"https://pbs.twimg.com/media/HZSGVx_aUAAUFqp.jpg","width":1444}],"post_id":"2131476235050201364","post_url":"https://x.com/i/status/2131476235050201364","posted_at":"2026-12-11T19:48:30+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Now that he's Times person of the year, it's a good time to revisit my colleague @robertwiblin's *2017* interview with Dario (our third episode!)
+>
+> Most tragicomic moment is Dario speculating that the "friendship" between people who work at AI companies could slow an Arms Race https://t.co/n5CKcyyXo7
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://t.co/n5CKcyyXo7>
+
+**Media** · <https://pbs.twimg.com/media/HZSGVx_aUAAUFqp.jpg>
+
 ## [@JaEsf · 2026-12-11T19:50:24+00:00](<https://x.com/i/status/2131476714350063993>)
 
 <!-- radar-post {"author":{"handle":"JaEsf","id":"2620495344","name":"Jacob Eliosoff"},"kind":"repost","post_id":"2131476714350063993","post_url":"https://x.com/i/status/2131476714350063993","posted_at":"2026-12-11T19:50:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131461552566153698","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -190691,7 +190706,7 @@
 
 ## [@tracewoodgrains · 2026-12-12T01:54:10+00:00](<https://x.com/i/status/2131568261527691544>)
 
-<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/pA1HYscrbt"],"media":[{"height":402,"id":"2131568208415182848","type":"photo","url":"https://pbs.twimg.com/media/HZTZ_fUaUAAg6l2.png","width":1300}],"post_id":"2131568261527691544","post_url":"https://x.com/i/status/2131568261527691544","posted_at":"2026-12-12T01:54:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"original","links":["https://t.co/VNa4GtKLon","https://t.co/ZB1czXLU56","https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?st=TkkJFS&reflink=desktopwebshare_permalink"],"media":[{"height":649,"id":"2131237270304739329","type":"photo","url":"https://pbs.twimg.com/media/HZOtAWyWUAE8sCU.jpg","width":680}],"post_id":"2131363619136819224","post_url":"https://x.com/i/status/2131363619136819224","posted_at":"2026-12-11T12:21:00+00:00"},"quotes":"https://x.com/i/status/2131363619136819224","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/pA1HYscrbt"],"media":[{"height":402,"id":"2131568208415182848","type":"photo","url":"https://pbs.twimg.com/media/HZTZ_fUaUAAg6l2.png","width":1300}],"post_id":"2131568261527691544","post_url":"https://x.com/i/status/2131568261527691544","posted_at":"2026-12-12T01:54:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131363619136819224","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Yeah, she's really not mincing words here. Good column. https://t.co/pA1HYscrbt
@@ -190703,15 +190718,6 @@
 **Links** · <https://t.co/pA1HYscrbt>
 
 **Media** · <https://pbs.twimg.com/media/HZTZ_fUaUAAg6l2.png>
-
-**Quoted post** · @PTBwrites
-
-<!-- radar-text quote_post.text -->
-> It is rather alarming and disorienting to hear a voice like @Peggynoonannyc so directly and passionately call for Congressional action to curb the frontier of AI. She's never written like this before: https://t.co/ZB1czXLU56 https://t.co/VNa4GtKLon
-
-**Links** · <https://t.co/VNa4GtKLon> · <https://t.co/ZB1czXLU56> · <https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23?st=TkkJFS&amp;reflink=desktopwebshare_permalink>
-
-**Media** · <https://pbs.twimg.com/media/HZOtAWyWUAE8sCU.jpg>
 
 ## [@justinwangx · 2026-12-12T01:59:24+00:00](<https://x.com/i/status/2131569577205366848>)
 
@@ -190780,6 +190786,30 @@
 **Reposted by** @22HomoPoliticus · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg> · <https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png> · <https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png> · <https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg> · <https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg>
+
+## [@tedlieu · 2026-12-12T02:38:29+00:00](<https://x.com/i/status/2131579413397737944>)
+
+<!-- radar-post {"author":{"handle":"tedlieu","id":"21059255","name":"Ted Lieu"},"kind":"repost","post_id":"2131579413397737944","post_url":"https://x.com/i/status/2131579413397737944","posted_at":"2026-12-12T02:38:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinNewsom","id":"11347122","name":"Gavin Newsom"},"kind":"original","post_id":"2131441534780444689","post_url":"https://x.com/i/status/2131441534780444689","posted_at":"2026-12-11T17:30:36+00:00"},"quotes":"https://x.com/i/status/2131441534780444689","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Thank you Governor @GavinNewsom for your leadership! Pleased to see California going forward with an AI Kill Switch. It’s common sense, and necessary.
+
+**Quote** · <https://x.com/i/status/2131441534780444689>
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Quoted post** · @GavinNewsom
+
+<!-- radar-text quote_post.text -->
+> NEW: I just signed an executive order to:
+>
+> -- Advance EMERGENCY SHUTOFFS for dangerous AI models
+>
+> -- Limit AI’s ability to make itself more powerful and ensure HUMAN OVERSIGHT
+>
+> -- Protect government systems with STRONGER ENCRYPTION
+>
+> America needs an AI safety framework that keeps pace with innovation!
 
 ## [@bnjmn_marie · 2026-12-12T03:19:12+00:00](<https://x.com/i/status/2131589660573069477>)
 
@@ -190855,6 +190885,42 @@
 
 **Media** · <https://pbs.twimg.com/media/HZTlteYWkAAqYUv.jpg>
 
+## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
+
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
+>
+> Paul Christiano in his Dwarkesh interview describes a scenario where AIs capable of superhuman AI R&amp;D escape their company's servers onto the public internet, and they improve their efficiency enough that they could run on individual machines. If we wait for this to happen, merely turning off the datacenters is not going to stop the AIs running wild.
+>
+> It strikes me that the *only options* in this scenario might be taking our chances with a parallel civilization of smarter and faster minds that's already explicitly evading the intentions and constraints we tried to set for it, or an unbelievably costly and potentially highly authoritarian crackdown on consumer computing hardware. Either of these would be extremely risky outcomes (and the latter thing might not even work or be possible).
+>
+> Meanwhile, if e.g. California passed SB 27 next month with an urgency clause, we could probably delay AIs capable of causing catastrophe by over a year by imposing the following rules on 5-7 huge companies:
+> 1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.
+> 2) A 10% cap on how much of their compute goes to advancing frontier AI capabilities.
+>
+> (Note that this also slows Chinese development down due to much of their progress coming from distilling US models and coasting on US companies' algorithmic efficiency gains, and that China is already &gt;6 months behind the US.)
+>
+> We could then use that time to develop a sane, transparent domestic regulatory framework with judicial review, allowing for a ton of beneficial AI uses (including cyber-hardening) but specifically limiting RSI, and bring China to the table in the hopes of buying even more time.
+>
+> So, if you're a libertarian, I think it's really worth thinking about the least-bad policies you'd be willing to support that would make a massive AI incident less likely!
+
+**Quote** · <https://x.com/i/status/2131071120736428370>
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Quoted post** · @davidshor
+
+<!-- radar-text quote_post.text -->
+> @joseph_h_garvin @DavidSacks Personally yes - I think the OSS people underrate the extent to which very high capability open models have the potential to create so much destruction that the public will demand mass restrictions on personal liberty in order to create security
+>
+> https://t.co/Z7q0lztByp
+
+**Reply to** · <https://x.com/i/status/2131065290750296525>
+
+**Links** · <https://t.co/Z7q0lztByp> · <https://x.com/davidshor/status/2130805720639787125>
+
 ## [@szuljq · 2026-12-12T04:13:38+00:00](<https://x.com/i/status/2131603358427549756>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","post_id":"2131603358427549756","post_url":"https://x.com/i/status/2131603358427549756","posted_at":"2026-12-12T04:13:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"changchuan888","id":"2027925365415677959","name":"王长川"},"kind":"original","links":["https://t.co/yRUWxjpOSu"],"media":[{"duration":18.033,"format":"video/mp4","height":1350,"id":"2131517206521413632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131517206521413632/img/Gipt245upZbZRthx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131517206521413632/vid/avc1/1080x1350/xJWNVvw87jr176MP.mp4","width":1080}],"post_id":"2131559849469329827","post_url":"https://x.com/i/status/2131559849469329827","posted_at":"2026-12-12T01:20:45+00:00"},"quotes":"https://x.com/i/status/2131559849469329827","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
@@ -190918,7 +190984,7 @@
 
 ## [@VitalikButerin · 2026-12-12T04:25:44+00:00](<https://x.com/i/status/2131606403844628722>)
 
-<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131596556067606925","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131596556067606925","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > @trevposts &amp;gt; 1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.
@@ -190928,7 +190994,7 @@
 
 **Reply to** · <https://x.com/i/status/2131596556067606925>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@akarlin · 2026-12-12T04:29:14+00:00](<https://x.com/i/status/2131607283058770287>)
 
@@ -191185,6 +191251,32 @@
 **Links** · <https://t.co/k3eYTVhIBs>
 
 **Media** · <https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg>
+
+## [@bitfish · 2026-12-12T12:07:16+00:00](<https://x.com/i/status/2131722551672062046>)
+
+<!-- radar-post {"author":{"handle":"bitfish","id":"843686211264823298","name":"DiscusFish"},"kind":"repost","post_id":"2131722551672062046","post_url":"https://x.com/i/status/2131722551672062046","posted_at":"2026-12-12T12:07:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"unlostmoney","id":"2117076876514770944","name":"unlost money"},"kind":"original","links":["https://t.co/J3m03jGo7B"],"media":[{"height":1800,"id":"2131721039142907904","type":"photo","url":"https://pbs.twimg.com/media/HZVk_aJW8AAVo1c.png","width":3200}],"post_id":"2131721228360851693","post_url":"https://x.com/i/status/2131721228360851693","posted_at":"2026-12-12T12:02:00+00:00"},"quotes":"https://x.com/i/status/2131721228360851693","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 今天下午真的吓死我了……我的 Agent 直接在链上抢救了 3700 万美金回来！
+>
+> 我刷新一看，热钱包里躺着快 4000 万，吓我一大跳。
+>
+> 最离谱的是它比我还淡定，转头提醒我一句：“你赶紧转冷钱包里去吧。”
+
+**Quote** · <https://x.com/i/status/2131721228360851693>
+
+**Reposted by** @evilcos · repost time unknown
+
+**Quoted post** · @unlostmoney
+
+<!-- radar-text quote_post.text -->
+> About $37.6M in KAS from 15 Kaspa addresses is in custody. Notices were sent on-chain to those addresses.
+> kaspa:qze4ntamjhpsy4lw7esu0yja63g2dcq97sr8dkzf7fezld9lyuuu6uqr2347p
+> Original owner? Email hello@unlost.money to verify and reclaim. We never ask for your seed phrase or keys https://t.co/J3m03jGo7B
+
+**Links** · <https://t.co/J3m03jGo7B>
+
+**Media** · <https://pbs.twimg.com/media/HZVk_aJW8AAVo1c.png>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
