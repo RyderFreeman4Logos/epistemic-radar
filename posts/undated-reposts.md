@@ -116455,10 +116455,12 @@
 
 ## [@_NathanCalvin · 2026-11-03T19:02:46+00:00](<https://x.com/i/status/2117693988954382717>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2117693988954382717","post_url":"https://x.com/i/status/2117693988954382717","posted_at":"2026-11-03T19:02:46+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2117693988954382717","post_url":"https://x.com/i/status/2117693988954382717","posted_at":"2026-11-03T19:02:46+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2117692510914904569","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I forgot to add that I also encourage people to praise companies when they do good things at cost to their own profit/competitiveness - it helps incentivize them to take more actions of thatkind and also makes people at the company take your criticisms more seriously.
+
+**Reply to** · <https://x.com/i/status/2117692510914904569>
 
 **Reposted by** @robertwiblin · repost time unknown
 
