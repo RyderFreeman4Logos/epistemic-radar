@@ -184134,12 +184134,14 @@
 
 ## [@davidshor · 2026-12-09T00:29:25+00:00](<https://x.com/i/status/2130459769785745652>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/mFY4SgYSnW"],"media":[{"height":1013,"id":"2130459764492578816","type":"photo","url":"https://pbs.twimg.com/media/HZDp3j7XsAAKQga.jpg","width":1800}],"post_id":"2130459769785745652","post_url":"https://x.com/i/status/2130459769785745652","posted_at":"2026-12-09T00:29:25+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/mFY4SgYSnW"],"media":[{"height":1013,"id":"2130459764492578816","type":"photo","url":"https://pbs.twimg.com/media/HZDp3j7XsAAKQga.jpg","width":1800}],"post_id":"2130459769785745652","post_url":"https://x.com/i/status/2130459769785745652","posted_at":"2026-12-09T00:29:25+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130459759107358773","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Key provisions of the ASSURE Act are also broadly popular.&#32;
 >
 > Voters are not excited about unregulated AI! https://t.co/mFY4SgYSnW
+
+**Reply to** · <https://x.com/i/status/2130459759107358773>
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -186713,12 +186715,14 @@
 
 ## [@adamconner · 2026-12-10T03:21:45+00:00](<https://x.com/i/status/2130865524137722058>)
 
-<!-- radar-post {"author":{"handle":"adamconner","id":"1933161","name":"This American Adam"},"kind":"repost","link_card":{"title":"A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...","url":"https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"},"links":["https://t.co/rqIzwJP0fK","https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"],"post_id":"2130865524137722058","post_url":"https://x.com/i/status/2130865524137722058","posted_at":"2026-12-10T03:21:45+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"adamconner","id":"1933161","name":"This American Adam"},"kind":"repost","link_card":{"title":"A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of...","url":"https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"},"links":["https://t.co/rqIzwJP0fK","https://www.americanprogress.org/article/a-congressional-joint-select-committee-on-ai-is-the-best-chance-for-action-to-address-the-danger-of-automated-ai-rd/"],"post_id":"2130865524137722058","post_url":"https://x.com/i/status/2130865524137722058","posted_at":"2026-12-10T03:21:45+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130857117036712270","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > @_NathanCalvin Here are some reason why a select committee on AI would be good!
 >
 > https://t.co/rqIzwJP0fK
+
+**Reply to** · <https://x.com/i/status/2130857117036712270>
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
