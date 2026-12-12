@@ -88771,10 +88771,12 @@
 
 ## [@spiritbuun · 2026-09-28T16:23:46+00:00](<https://x.com/i/status/2104608013541601310>)
 
-<!-- radar-post {"author":{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"},"kind":"repost","post_id":"2104608013541601310","post_url":"https://x.com/i/status/2104608013541601310","posted_at":"2026-09-28T16:23:46+00:00","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+<!-- radar-post {"author":{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"},"kind":"repost","post_id":"2104608013541601310","post_url":"https://x.com/i/status/2104608013541601310","posted_at":"2026-09-28T16:23:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104607549022752798","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
 
 <!-- radar-text text -->
 > @sakurayukiai Good catch. So, I experimented a bunch with loading KVs from different fine tunes and quants of the same model to see how they behave. The KLD is actually decent!! I decided to keep it in, it's kind of fun to switch from e.g stock to ablated without cold prefill.
+
+**Reply to** · <https://x.com/i/status/2104607549022752798>
 
 **Reposted by** @spiritbuun · repost time unknown
 
