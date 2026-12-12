@@ -147824,6 +147824,19 @@
 
 **Quote** · <https://x.com/i/status/2123850994962546928>
 
+## [@NickLongrich · 2026-11-21T18:31:23+00:00](<https://x.com/i/status/2124209073394713003>)
+
+<!-- radar-post {"author":{"handle":"NickLongrich","id":"1239348710724820992","name":"Nick Longrich"},"kind":"repost","links":["https://t.co/9A6eRePOMv"],"media":[{"height":554,"id":"2124208979131686912","type":"photo","url":"https://pbs.twimg.com/media/HXq0z93W4AA_QRG.jpg","width":554}],"post_id":"2124209073394713003","post_url":"https://x.com/i/status/2124209073394713003","posted_at":"2026-11-21T18:31:23+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Me, looking up from the petty grudge matches, corruption and dysfunction of academia just in time to see the Riemann hypothesis solved https://t.co/9A6eRePOMv
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/9A6eRePOMv>
+
+**Media** · <https://pbs.twimg.com/media/HXq0z93W4AA_QRG.jpg>
+
 ## [@haiwaizhgrqlslm · 2026-11-21T19:18:23+00:00](<https://x.com/i/status/2124220901570838780>)
 
 <!-- radar-post {"author":{"handle":"haiwaizhgrqlslm","id":"1977533324403920896","name":"海外中国人权律师联盟"},"kind":"repost","media":[{"height":1500,"id":"2124220897703624704","type":"photo","url":"https://pbs.twimg.com/media/HXq_puAWAAAPSo7.jpg","width":1320}],"post_id":"2124220901570838780","post_url":"https://x.com/i/status/2124220901570838780","posted_at":"2026-11-21T19:18:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -149986,7 +149999,7 @@
 
 ## [@ATabarrok · 2026-11-22T22:03:32+00:00](<https://x.com/i/status/2124624848324329573>)
 
-<!-- radar-post {"author":{"handle":"ATabarrok","id":"287309941","name":"Alex Tabarrok"},"kind":"repost","post_id":"2124624848324329573","post_url":"https://x.com/i/status/2124624848324329573","posted_at":"2026-11-22T22:03:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NickLongrich","id":"1239348710724820992","name":"Nick Longrich"},"kind":"original","links":["https://t.co/9A6eRePOMv"],"media":[{"height":554,"id":"2124208979131686912","type":"photo","url":"https://pbs.twimg.com/media/HXq0z93W4AA_QRG.jpg","width":554}],"post_id":"2124209073394713003","post_url":"https://x.com/i/status/2124209073394713003","posted_at":"2026-11-21T18:31:23+00:00"},"quotes":"https://x.com/i/status/2124209073394713003","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"ATabarrok","id":"287309941","name":"Alex Tabarrok"},"kind":"repost","post_id":"2124624848324329573","post_url":"https://x.com/i/status/2124624848324329573","posted_at":"2026-11-22T22:03:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124209073394713003","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > this is very accurate.
@@ -149994,15 +150007,6 @@
 **Quote** · <https://x.com/i/status/2124209073394713003>
 
 **Reposted by** @robertwiblin · repost time unknown
-
-**Quoted post** · @NickLongrich
-
-<!-- radar-text quote_post.text -->
-> Me, looking up from the petty grudge matches, corruption and dysfunction of academia just in time to see the Riemann hypothesis solved https://t.co/9A6eRePOMv
-
-**Links** · <https://t.co/9A6eRePOMv>
-
-**Media** · <https://pbs.twimg.com/media/HXq0z93W4AA_QRG.jpg>
 
 ## [@JeffLadish · 2026-11-22T22:29:40+00:00](<https://x.com/i/status/2124631425194586307>)
 
@@ -190447,7 +190451,7 @@
 
 ## [@ElliotC1 · 2026-12-11T22:44:54+00:00](<https://x.com/i/status/2131520631703576823>)
 
-<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1536,"id":"2131520623512035328","type":"photo","url":"https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg","width":2048}],"post_id":"2131520631703576823","post_url":"https://x.com/i/status/2131520631703576823","posted_at":"2026-12-11T22:44:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131153597106925872","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1536,"id":"2131520623512035328","type":"photo","url":"https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg","width":2048}],"post_id":"2131520631703576823","post_url":"https://x.com/i/status/2131520631703576823","posted_at":"2026-12-11T22:44:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131153597106925872","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Day 19 hunger striking until Anthropic puts a catastrophic risk disclaimer on Claude. You may notice that I'm in a wheelchair. I can still walk for short distances, but I need to conserve calories and minimize strain on my heart to last longer.
@@ -190460,7 +190464,7 @@
 
 **Quote** · <https://x.com/i/status/2131153597106925872>
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @AISafetyMemes, @robbensinger · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg>
 
