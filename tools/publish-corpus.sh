@@ -28,6 +28,11 @@ fi
     --checkpoint-dir "$(dirname -- "$checkout")" \
     --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
 mkdir -p -- posts
+# A failed commit may leave a new day in the index that never reached HEAD.
+# Rebuild the publisher's index from this replay, keeping local files intact.
+if ! git diff --cached --quiet -- posts; then
+  git restore --staged -- posts
+fi
 # A scoped history date can disappear when its last post becomes protected.
 # Retire only date files that the last verified catalog owned.
 if git cat-file -e HEAD:posts/catalog.json 2>/dev/null; then
