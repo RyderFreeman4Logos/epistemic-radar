@@ -27263,7 +27263,7 @@
 
 ## [@AnthonyNAguirre · 2025-10-28T22:22:50+00:00](<https://x.com/i/status/1983298439720120739>)
 
-<!-- radar-post {"author":{"handle":"AnthonyNAguirre","id":"722842576479322114","name":"Anthony Aguirre"},"kind":"repost","post_id":"1983298439720120739","post_url":"https://x.com/i/status/1983298439720120739","posted_at":"2025-10-28T22:22:50+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"AnthonyNAguirre","id":"722842576479322114","name":"Anthony Aguirre"},"kind":"repost","post_id":"1983298439720120739","post_url":"https://x.com/i/status/1983298439720120739","posted_at":"2025-10-28T22:22:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1983298438281474520","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > "If 'we' don't build it, then 'they' will."
@@ -27273,6 +27273,8 @@
 > (3) Parties mutually agree that it's a bad enough idea that they really don't want it, and work out ways to verify to each other and/or another authority that they're not. (Still tricky, but more stable than #2.)&#32;
 > (4) Parties prevent other parties from developing it via threats, sabotage, etc. (Can easily escalate to very bad things.)
 > My favored path is #3, given that by supposition superintelligence is not known to be safe or controllable.
+
+**Reply to** · <https://x.com/i/status/1983298438281474520>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
@@ -43495,7 +43497,7 @@
 
 ## [@wfithian · 2026-03-23T15:20:28+00:00](<https://x.com/i/status/2036100777450844285>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2036000735717216256","modified_at":"1970-01-01T00:00:00.000Z","title":"My remarks at the Stop the AI Race rally"},"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","links":["https://t.co/TMJaSlpfvY"],"post_id":"2036100777450844285","post_url":"https://x.com/i/status/2036100777450844285","posted_at":"2026-03-23T15:20:28+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-03-23T08:53:50.000Z","id":"2036000735717216256","modified_at":"2026-03-23T15:20:28.000Z","title":"My remarks at the Stop the AI Race rally"},"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","links":["https://t.co/TMJaSlpfvY"],"post_id":"2036100777450844285","post_url":"https://x.com/i/status/2036100777450844285","posted_at":"2026-03-23T15:20:28+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/TMJaSlpfvY
