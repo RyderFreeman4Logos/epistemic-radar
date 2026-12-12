@@ -46,6 +46,14 @@ the approved watch list through the collector's `daily-retry` command. The
 collector retains the cursor, attempts, and pages and remains the only
 process that fetches timelines.
 
+When both queues are busy, each batch reserves four slots for the current
+Los Angeles day and four for earlier dates. Today's slots are shared between
+empty Fx cursor repairs and other due retries. Each queue can use the other's
+unused slots. Ordinary retries within a queue run in order of eligibility.
+The journal fields `selected_today` and `selected_history` count selected
+windows, including repairs. The results field records whether the collector
+accepted them. A successful page fetch needs its own receipt.
+
 The initial delay ranges from 30 minutes for transient transport and server
 errors to six hours for timeline availability errors. The delay grows with
 retries up to 24 hours. A later provider `Retry-After` or native due time takes

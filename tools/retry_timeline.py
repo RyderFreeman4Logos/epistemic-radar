@@ -1,14 +1,14 @@
 """Requeue recoverable exhausted backfill windows through the producer CLI."""
 import argparse
-from collections import Counter
-from contextlib import closing
-from datetime import date, datetime, timedelta
 import json
-from pathlib import Path
 import sqlite3
 import subprocess
 import time
 import tomllib
+from collections import Counter
+from contextlib import closing
+from datetime import date, datetime, timedelta
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from tools.sync_corpus import START, TIMEZONE, checked_id, digest
@@ -43,7 +43,7 @@ def retry_at(reason, status, finished, next_attempt, retry_after, attempts, nati
     return max(next_attempt, finished + max(backoff, retry_after or 0))
 
 
-def candidates(archive, starts, now):
+def candidates(archive, starts, now, *, include_day=False):
     uri = archive.resolve().as_uri() + "?mode=ro"
     today = datetime.fromtimestamp(now, ZoneInfo(TIMEZONE)).date().isoformat()
     # shortcut: queries the RC5 retry evidence until a read-only producer endpoint exposes it.
@@ -52,7 +52,7 @@ def candidates(archive, starts, now):
                coalesce(json_extract(a.evidence,'$.reason'),
                         CASE WHEN a.state='interrupted' THEN 'interrupted' END),
                json_extract(a.evidence,'$.outcome.http_status'),
-               json_extract(a.evidence,'$.outcome.retry_after_seconds'),a.generation
+               json_extract(a.evidence,'$.outcome.retry_after_seconds'),a.generation,w.local_date
         FROM daily_windows w JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts
         JOIN daily_watch_bindings b ON b.account_id=w.account_id
            AND b.watch_key=json_extract(w.manifest,'$.watch.key')
@@ -67,7 +67,7 @@ def candidates(archive, starts, now):
         approved = json.dumps({key: start.isoformat() for key, start in starts.items()})
         rows = db.execute(query, [approved, TIMEZONE, min(starts.values()).isoformat(), today, now]).fetchall()
         result = []
-        for identity, attempts, due, finished, reason, status, retry_after, generation in rows:
+        for identity, attempts, due, finished, reason, status, retry_after, generation, day in rows:
             if reason is None:
                 # RC5 stores collector exceptions in the matching failure event.
                 event = digest(f"timeline:{identity}:{attempts}:{generation}:finish:Internal:Failed".encode())
@@ -76,7 +76,8 @@ def candidates(archive, starts, now):
                     (event, finished),
                 ).fetchone():
                     reason = "collection_state_or_storage_error"
-            result.append((identity, attempts, due, finished, reason, status, retry_after))
+            row = (identity, attempts, due, finished, reason, status, retry_after)
+            result.append((*row, day == today) if include_day else row)
         return result
 
 
@@ -115,6 +116,15 @@ def requeue(bot, config, identity, *options):
     return "rejected"
 
 
+def retry_batch(cycles, current, history):
+    """Share the existing batch between current and closed days, lending unused slots."""
+    slots = min(len(cycles) + len(current), max(BATCH_SIZE // 2, BATCH_SIZE - len(history)))
+    # Empty cursor repairs and transient failures compete only for today's share.
+    repairs = cycles[:max(slots // 2, slots - len(current))]
+    fresh = sorted(current)[:slots - len(repairs)]
+    return repairs, fresh, sorted(history)[:BATCH_SIZE - slots]
+
+
 def run(args):
     with args.config.open("rb") as config_file:
         config = tomllib.load(config_file)
@@ -135,28 +145,30 @@ def run(args):
     repair_bot = args.bot.with_name("telegram-archive-bot-fx-repair")
     cycles = open_fx_cycles(archive, sorted(starts), now) if repair_bot.is_file() else []
     cycle_ids = set(cycles)
-    ready = []
+    current, history = [], []
     waiting = Counter()
-    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, starts, now):
+    rows = candidates(archive, starts, now, include_day=True)
+    for identity, attempts, due, finished, reason, status, retry_after, is_today in rows:
         if identity in cycle_ids:
             continue
         at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
         if at is not None and at <= now:
-            ready.append((at, checked_id(identity), reason))
+            queue = current if is_today else history
+            queue.append((at, checked_id(identity), reason))
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
     results = Counter()
-    # Keep at least half the batch for ordinary backfill when both queues are busy.
-    repairs = cycles[:max(BATCH_SIZE // 2, BATCH_SIZE - len(ready))]
+    repairs, fresh, backfill = retry_batch(cycles, current, history)
     for identity in repairs:
         outcome = "preview" if args.dry_run else requeue(
             repair_bot, args.config, checked_id(identity), "--refresh-open-fx-empty-cursor")
         results[outcome, "open_fx_cursor_cycle"] += 1
-    for _, identity, reason in sorted(ready)[:BATCH_SIZE - len(repairs)]:
+    for _, identity, reason in fresh + backfill:
         outcome = "preview" if args.dry_run else requeue(args.bot, args.config, identity)
         results[outcome, reason] += 1
-    print(f"Radar retry queue: ready={len(ready)} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
-          f"other_gap={waiting['other_gap']} results={dict(results)}")
+    print(f"Radar retry queue: ready={len(current) + len(history)} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
+          f"other_gap={waiting['other_gap']} selected_today={len(repairs) + len(fresh)} "
+          f"selected_history={len(backfill)} results={dict(results)}")
 
 
 def main():

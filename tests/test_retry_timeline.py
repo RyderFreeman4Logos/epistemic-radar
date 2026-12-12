@@ -1,15 +1,77 @@
+import json
+import sqlite3
+import unittest
+from contextlib import closing
 from datetime import date, datetime, time, timedelta
 from pathlib import Path
-import sqlite3
 from tempfile import TemporaryDirectory
-import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
-from tools.retry_timeline import candidates, open_fx_cycles, retry_at
+from tools.retry_timeline import candidates, open_fx_cycles, retry_at, retry_batch, run
 from tools.sync_corpus import digest
 
 
 class RetryTimelineTest(unittest.TestCase):
+    def test_old_failures_cannot_fill_a_batch_while_today_is_due(self):
+        zone = ZoneInfo("America/Los_Angeles")
+        now = int(datetime(2026, 12, 12, 23, 55, tzinfo=zone).timestamp())
+        midnight = int(datetime(2026, 12, 12, tzinfo=zone).timestamp())
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = SimpleNamespace(config=root / "bot.toml", watch_keys=root / "watch.txt",
+                                   bot=root / "bot", dry_run=False)
+            args.config.write_text(f'state_dir="{root}"\n[daily]\nenabled=true\n[daily.provider]\nkind="fx_twitter"\n')
+            args.watch_keys.write_text("approved\n")
+            with closing(sqlite3.connect(root / "archive.sqlite")) as db:
+                db.executescript("""
+                    CREATE TABLE daily_windows (id,account_id,attempts,next_attempt_at,manifest,
+                        timezone,local_date,utc_end,state,reason);
+                    CREATE TABLE daily_attempts (window_id,attempt,finished_at,started_at,evidence,state,generation);
+                    CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
+                    CREATE TABLE operational_holds (name);
+                    INSERT INTO daily_watch_bindings VALUES ('a','approved',1);
+                """)
+                ids = [f"{i:064x}" for i in range(25)]
+                for i, identity in enumerate(ids):
+                    today = i >= 16
+                    day = "2026-12-12" if today else "2026-12-11"
+                    end = midnight + 86400 if today else midnight
+                    due = now + 1 if i == 16 else now - 600
+                    finished = now - (3600 if today else 7200) + i
+                    delay = 7200 if i == 17 else 0
+                    evidence = json.dumps({"reason": "provider_http_failure",
+                                           "outcome": {"http_status": 500, "retry_after_seconds": delay}})
+                    db.execute("INSERT INTO daily_windows VALUES(?, 'a', 3, ?, ?, ?, ?, ?, 'failed', 'attempt_budget_exhausted')",
+                               (identity, due, '{"watch":{"key":"approved"}}', zone.key, day, end))
+                    db.execute("INSERT INTO daily_attempts VALUES(?,3,?,?,?,'failed',4)",
+                               (identity, finished, finished - 1, evidence))
+                db.commit()
+            with patch("tools.retry_timeline.time.time", return_value=now), \
+                    patch("tools.retry_timeline.requeue", return_value="accepted") as submit, \
+                    patch("builtins.print"):
+                run(args)
+            chosen = [call.args[2] for call in submit.call_args_list]
+            self.assertEqual(chosen, ids[18:22] + ids[:4])
+
+    def test_retry_batch_lends_slots_without_starving_either_day_or_repair_type(self):
+        for n_cycles in range(10):
+            cycles = list(range(n_cycles))
+            for n_current in range(10):
+                current = list(range(10, 10 + n_current))
+                for n_history in range(10):
+                    history = list(range(20, 20 + n_history))
+                    repairs, today, older = retry_batch(cycles, current[::-1], history[::-1])
+                    self.assertEqual(len(repairs + today + older), min(8, n_cycles + n_current + n_history))
+                    self.assertGreaterEqual(len(older), min(4, n_history))
+                    self.assertGreaterEqual(len(repairs + today), min(4, n_cycles + n_current))
+                    self.assertGreaterEqual(len(repairs), min(2, n_cycles))
+                    self.assertGreaterEqual(len(today), min(2, n_current))
+                    self.assertEqual(repairs, cycles[:len(repairs)])
+                    self.assertEqual(today, current[:len(today)])
+                    self.assertEqual(older, history[:len(older)])
+
     def test_open_fx_repair_skips_closed_fenced_unapproved_and_future_windows(self):
         evidence = ('{"provider":"fx-twitter-v2","reason":"cursor_or_coverage_gap",'
                     '"outcome":{"http_status":200,"request_cursor":"loop"},"scan":{"gaps":["cursor_cycle"]}}')
@@ -96,6 +158,8 @@ class RetryTimelineTest(unittest.TestCase):
                 db.execute("INSERT INTO failure_events VALUES(?,30,'failed')", (event,))
             db.commit()
             starts = {"approved": date(2026, 11, 27), "added": date(2026, 12, 7)}
+            rows = candidates(archive, starts, now, include_day=True)
+            self.assertEqual([r[0] for r in rows if r[-1]], ["9"])
             self.assertEqual(sorted(candidates(archive, starts, now)), [
                 ("1", 3, 20, 30, "timeline_transport", None, None),
                 ("11", 3, 20, 30, "timeline_transport", None, None),
