@@ -52432,7 +52432,7 @@
 
 ## [@zfs2018 · 2026-05-30T22:17:02+00:00](<https://x.com/i/status/2060847983751532929>)
 
-<!-- radar-post {"author":{"handle":"zfs2018","id":"879878173101506560","name":"Fengsheng Zhao"},"kind":"repost","post_id":"2060847983751532929","post_url":"https://x.com/i/status/2060847983751532929","posted_at":"2026-05-30T22:17:02+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-05-30T21:35:23.000Z","id":"2060826972633059330","modified_at":"2026-05-30T21:40:35.000Z","title":"群氓政治才是社会变革的最大阻碍！"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/NTql5JnotH"],"post_id":"2060837502374621443","post_url":"https://x.com/i/status/2060837502374621443","posted_at":"2026-05-30T21:35:23+00:00"},"quotes":"https://x.com/i/status/2060837502374621443","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"zfs2018","id":"879878173101506560","name":"Zhao Fengsheng"},"kind":"repost","post_id":"2060847983751532929","post_url":"https://x.com/i/status/2060847983751532929","posted_at":"2026-05-30T22:17:02+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-05-30T21:35:23.000Z","id":"2060826972633059330","modified_at":"2026-05-30T21:40:35.000Z","title":"群氓政治才是社会变革的最大阻碍！"},"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"original","links":["https://t.co/NTql5JnotH"],"post_id":"2060837502374621443","post_url":"https://x.com/i/status/2060837502374621443","posted_at":"2026-05-30T21:35:23+00:00"},"quotes":"https://x.com/i/status/2060837502374621443","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 这段里最值得讨论的，不是“革命还是改良”，而是社会变革到底由什么东西推动。
@@ -190230,7 +190230,7 @@
 
 ## [@andrewho03 · 2026-12-11T20:20:56+00:00](<https://x.com/i/status/2131484398772256970>)
 
-<!-- radar-post {"author":{"handle":"andrewho03","id":"2069297972442259457","name":"Andrew Ho"},"kind":"repost","post_id":"2131484398772256970","post_url":"https://x.com/i/status/2131484398772256970","posted_at":"2026-12-11T20:20:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"micro1_ai","id":"1559726341544501248","name":"micro1"},"kind":"original","link_card":{"title":"China’s pursuit of American AI data","url":"https://www.micro1.ai/blog/american-data"},"links":["https://t.co/Y1M5CaOEBT","https://www.micro1.ai/blog/american-data"],"post_id":"2131431613506433345","post_url":"https://x.com/i/status/2131431613506433345","posted_at":"2026-12-11T16:51:11+00:00"},"quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+<!-- radar-post {"author":{"handle":"andrewho03","id":"2069297972442259457","name":"Andrew Ho"},"kind":"repost","post_id":"2131484398772256970","post_url":"https://x.com/i/status/2131484398772256970","posted_at":"2026-12-11T20:20:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
 
 <!-- radar-text text -->
 > &gt; AI labs from adversarial nations, including China
@@ -190244,24 +190244,6 @@
 **Quote** · <https://x.com/i/status/2131431613506433345>
 
 **Reposted by** @yishan · repost time unknown
-
-**Quoted post** · @micro1_ai
-
-<!-- radar-text quote_post.text -->
-> Last year, micro1 briefly worked with a Chinese AI lab.
->
-> During this engagement, we encountered repeated requests to get access to the experts, methods, and model outputs behind the U.S. frontier labs through micro1. We denied those requests, ended the client engagement, and have since turned down tens of millions of dollars worth of revenue from Chinese AI labs.
->
-> Today we tell that story in detail with supporting evidence.
->
-> https://t.co/Y1M5CaOEBT
-
-**China’s pursuit of American AI data**
-
-<!-- radar-text quote_post.link_card.description -->
-> A Chinese AI lab asked micro1 for the experts, methods, and model outputs behind U.S. frontier labs. We refused and ended the engagement. The story, with evidence.
-
-**Links** · <https://t.co/Y1M5CaOEBT> · <https://www.micro1.ai/blog/american-data>
 
 ## [@nnnnvs · 2026-12-11T20:55:42+00:00](<https://x.com/i/status/2131493148656361543>)
 
@@ -190834,59 +190816,18 @@
 
 **Links** · <https://finance.yahoo.com/real-estate/articles/anthropic-openai-employees-want-build-200133744.html?soc_src=social-sh&amp;soc_trk=tw&amp;tsrc=twtr> · <https://t.co/N3nWipYywN>
 
-## [@V_brigade_Eric · 2026-12-12T08:11:42+00:00](<https://x.com/i/status/2131663270214033881>)
+## [@AIEngineering_ · 2026-12-12T07:03:51+00:00](<https://x.com/i/status/2131646193847636434>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2131663270214033881","post_url":"https://x.com/i/status/2131663270214033881","posted_at":"2026-12-12T08:11:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dtw_us","id":"34671907","name":"♨ DTW ♨"},"kind":"original","media":[{"height":1280,"id":"2131546737097510912","type":"photo","url":"https://pbs.twimg.com/media/HZTGdsbXEAA4opj.jpg","width":720},{"duration":9.547,"format":"video/mp4","height":768,"id":"2131546742034186240","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131546742034186240/img/BRCl_pYKpwmjTsa6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131546742034186240/vid/avc1/576x768/ZCtdxES08_b5dF65.mp4","width":576},{"height":637,"id":"2131546763676823552","type":"photo","url":"https://pbs.twimg.com/media/HZTGfPcXMAAFZ_F.jpg","width":636}],"post_id":"2131546767988601070","post_url":"https://x.com/i/status/2131546767988601070","posted_at":"2026-12-12T00:28:46+00:00"},"quotes":"https://x.com/i/status/2131546767988601070","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","links":["https://t.co/Q6PVz8NjqB"],"media":[{"height":1350,"id":"2131642019244032000","type":"photo","url":"https://pbs.twimg.com/media/HZUdH2FWQAAU8ek.jpg","width":1080},{"height":1350,"id":"2131642129826844672","type":"photo","url":"https://pbs.twimg.com/media/HZUdOSCWEAAQaOP.jpg","width":1080},{"height":1350,"id":"2131642178053017600","type":"photo","url":"https://pbs.twimg.com/media/HZUdRFsXEAAXE2m.jpg","width":1080},{"height":1350,"id":"2131642226652422144","type":"photo","url":"https://pbs.twimg.com/media/HZUdT6vXIAA2JjW.jpg","width":1080},{"height":1350,"id":"2131642269409120256","type":"photo","url":"https://pbs.twimg.com/media/HZUdWaBWkAAeS7_.jpg","width":1080},{"height":1350,"id":"2131642311721279488","type":"photo","url":"https://pbs.twimg.com/media/HZUdY3pW4AAlE-z.jpg","width":1080},{"height":1350,"id":"2131642507733729280","type":"photo","url":"https://pbs.twimg.com/media/HZUdkR2XgAA670f.jpg","width":1080},{"height":1350,"id":"2131642550926589952","type":"photo","url":"https://pbs.twimg.com/media/HZUdmywWQAA1Xfb.jpg","width":1080},{"height":1350,"id":"2131642592550940672","type":"photo","url":"https://pbs.twimg.com/media/HZUdpN0XcAAdkM3.jpg","width":1080}],"post_id":"2131646193847636434","post_url":"https://x.com/i/status/2131646193847636434","posted_at":"2026-12-12T07:03:51+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
-> 很多人争议美国的枪支政策，对民众持枪的实际防卫效果也有不同看法，那么统计数据反映出的结果到底如何？
->
-> 美国不同机构和研究组织对个人持枪制止违法犯罪的统计数据差异极大，从每年6万多起到250万起不等。在对各类统计数据进行评估后，有两个数字值得肯定：
->
-> 一个是6万—7万次/年，这是最严格定义下的统计数字，且样本量大，在长达35年的持续调查中，数据相当稳定。
->
-> 一个是20万—50万次/年，前一个数字，统计口径较窄，被调查者必须报告具体的犯罪受害经历。这个统计数字，则口径更宽，侧重于统计更广泛的“用枪”行为，可以覆盖许多没有进入传统犯罪统计的情况，且参考了最新的调查结果。
->
-> 但以上两个数据，某种程度上，恐怕仍然有所低估，因为这些统计无法回答一个问题：现实中，到底有多少犯罪是因为嫌犯看到或觉得目标人有枪而终止？
->
-> 比如，犯罪分子看到屋主腰间有枪或房间有枪，放弃进入……看到司机有枪，放弃拦截……这些事情没有受害者报告，没有警方记录，没有“用枪”行为，甚至持枪人可能都没意识到自己刚刚成为了犯罪分子的目标但因为有枪而被放弃。
->
-> 相关研究也指出，每年可能有数量庞大的成功威慑未留下任何可供统计的样本。
->
-> 数据可以继续统计，情况可以继续研究。但在不可能禁枪更不可能禁掉坏人有枪的情况下，平民，包括普遍被视为温良恭谦的华人，最好，都应该学习枪械有关的知识，有条件的则参加培训，尽可能地具备持枪资格，并在住处备上防卫性枪支。
->
-> 而在屋外活动中，若日常要经过高危路线，在法律允许的情况下，也可在便利性和安全性的平衡中，考虑是否携带枪支，特别是现在已有非常迷你，可以随便塞进裤兜或挎包的袖珍手枪。
->
-> 无论持什么政治观点，最好不要，等到出事了遇险了快死了，才后悔为何此时此刻手中没枪。
->
-> 就像这起突发的枪击案，凶犯本打算进行大规模屠杀，却在进入大厅前，就被持枪者放倒，避免了一场巨大的悲剧。而现场每一个潜在的受害者，都应感谢那位英雄，感谢他当时有枪能够制止这场犯罪。
->
-> 如果你就在美国定居，一生中，你可能遇到数次，也可能仅一次，生死存亡的危急关头，而99.9%的情况下，警察都不会在现场。
->
-> 有枪，还是没枪，很可能直接就决定了你，是生，还是死。
+> 8 RAG Architectures Explained Visually. https://t.co/Q6PVz8NjqB
 
-**Quote** · <https://x.com/i/status/2131546767988601070>
+**Reposted by** @shao__meng · repost time unknown
 
-**Reposted by** @v_brigade · repost time unknown
+**Links** · <https://t.co/Q6PVz8NjqB>
 
-**Quoted post** · @dtw_us
-
-<!-- radar-text quote_post.text -->
-> 🚨 عاجل | أمريكا 🇺🇸
->
-> تعرّف على النازي الجديد "كايدن فيتيرير" (19 عاماً)، منفذ الهجوم المسلح اليوم الجمعة 11 ديسمبر 2026 على مركز الدعوة الإسلامي في مدينة ميلووكي بولاية ويسكونسن.
->
-> 📍 تفاصيل الهجوم:
-> • اقترب المهاجم مرتدياً زياً تكتيكياً وأطلق النار أمام مدخل المسجد خلال صلاة الجمعة، ما أسفر عن مقتل شخص وإصابة آخر.
-> • قبل تمكنه من اقتحام قاعة الصلاة الرئيسية، تصدى له شخص مسلح في الموقع وأطلق النار عليه، ليحول دون وقوع مجزرة أكبر؛ وقد فارق المهاجم الحياة لاحقاً في المستشفى متأثراً بجراحه.
->
-> 💻 خلفيات وتحقيقات:
-> • نشر منفذ الهجوم بياناً متطرفاً وصوراً له بشعارات نازية عبر تطبيق "تيليغرام" قبيل العملية، كما بثّ الهجوم مباشرة على منصة "Kick".
-> • تصنّف الشرطة الحادث كـ"هجوم مستهدف"، وتواصل السلطات المحلية والفيدرالية تحقيقاتها حول دوافعه ونشاطه الرقمي.
->
-> #أمريكا #ميلووكي #عاجل
-
-**Media** · <https://pbs.twimg.com/media/HZTGdsbXEAA4opj.jpg> · <https://video.twimg.com/amplify_video/2131546742034186240/vid/avc1/576x768/ZCtdxES08_b5dF65.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131546742034186240/img/BRCl_pYKpwmjTsa6.jpg> · <https://pbs.twimg.com/media/HZTGfPcXMAAFZ_F.jpg>
+**Media** · <https://pbs.twimg.com/media/HZUdH2FWQAAU8ek.jpg> · <https://pbs.twimg.com/media/HZUdOSCWEAAQaOP.jpg> · <https://pbs.twimg.com/media/HZUdRFsXEAAXE2m.jpg> · <https://pbs.twimg.com/media/HZUdT6vXIAA2JjW.jpg> · <https://pbs.twimg.com/media/HZUdWaBWkAAeS7_.jpg> · <https://pbs.twimg.com/media/HZUdY3pW4AAlE-z.jpg> · <https://pbs.twimg.com/media/HZUdkR2XgAA670f.jpg> · <https://pbs.twimg.com/media/HZUdmywWQAA1Xfb.jpg> · <https://pbs.twimg.com/media/HZUdpN0XcAAdkM3.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
