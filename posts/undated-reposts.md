@@ -117587,7 +117587,7 @@
 
 ## [@Friedrich4th · 2026-11-04T16:50:11+00:00](<https://x.com/i/status/2118023011261403263>)
 
-<!-- radar-post {"author":{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"},"kind":"repost","post_id":"2118023011261403263","post_url":"https://x.com/i/status/2118023011261403263","posted_at":"2026-11-04T16:50:11+00:00","repost_time":null,"reposted_by":[{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"}]} -->
+<!-- radar-post {"author":{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"},"kind":"repost","post_id":"2118023011261403263","post_url":"https://x.com/i/status/2118023011261403263","posted_at":"2026-11-04T16:50:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2117982528359579942","repost_time":null,"reposted_by":[{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"}]} -->
 
 <!-- radar-text text -->
 > 川普是个网红政治家。
@@ -117621,6 +117621,8 @@
 > 所以，当川普的人设从“英勇但粗鲁的战士”滑向“打不赢坏蛋的霸凌者”，一切都会改变。
 > 网民对他们曾支持过的网红，真的失望了。
 > 如果川普意识不到问题的关键，如果他没有把调整和修复个人形象当成接下来最重要的任务，这次中期选举的失败，将只是开始。
+
+**Reply to** · <https://x.com/i/status/2117982528359579942>
 
 **Reposted by** @Friedrich4th · repost time unknown
 
