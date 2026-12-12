@@ -134555,7 +134555,7 @@
 
 ## [@shao__meng · 2026-11-15T12:46:04+00:00](<https://x.com/i/status/2121947842050982253>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2121939973230518272","modified_at":"1970-01-01T00:00:00.000Z","title":"SpaceXSI 团队 Poteto「All Code Is Slop (Except Mine)」：Grok Bot 把纠正写进代码，一个月合 1.1 万 PR"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/Y9iZUzYYDB","https://x.com/i/article/2121939973230518272"],"post_id":"2121947842050982253","post_url":"https://x.com/i/status/2121947842050982253","posted_at":"2026-11-15T12:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-11-15T12:46:04.000Z","id":"2121939973230518272","modified_at":"2026-11-15T12:46:04.000Z","title":"SpaceXSI 团队 Poteto「All Code Is Slop (Except Mine)」：Grok Bot 把纠正写进代码，一个月合 1.1 万 PR"},"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","links":["https://t.co/Y9iZUzYYDB","https://x.com/i/article/2121939973230518272"],"post_id":"2121947842050982253","post_url":"https://x.com/i/status/2121947842050982253","posted_at":"2026-11-15T12:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
 
 <!-- radar-text text -->
 > SpaceXSI Principal Engineer @poteto 在 AI Engineer Code Summit 2026 @aiDotEngineer 分享「All Code Is Slop (Except Mine)」
