@@ -96232,7 +96232,7 @@
 
 ## [@wongkim728 · 2026-10-10T01:46:54+00:00](<https://x.com/i/status/2108735995663286373>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2108734062647013376","modified_at":"1970-01-01T00:00:00.000Z","title":"陶斯亮：《我当初如何统战方励之的》"},"author":{"handle":"wongkim728","id":"166476172","name":"王剑 Wong Kim"},"kind":"repost","links":["https://t.co/z3I5jYWEJF","https://x.com/i/article/2108734062647013376"],"post_id":"2108735995663286373","post_url":"https://x.com/i/status/2108735995663286373","posted_at":"2026-10-10T01:46:54+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-10-10T01:46:54.000Z","id":"2108734062647013376","modified_at":"2026-10-10T01:52:24.000Z","title":"陶斯亮：《我当初如何统战方励之的》"},"author":{"handle":"wongkim728","id":"166476172","name":"王剑 Wong Kim"},"kind":"repost","links":["https://t.co/z3I5jYWEJF","https://x.com/i/article/2108734062647013376"],"post_id":"2108735995663286373","post_url":"https://x.com/i/status/2108735995663286373","posted_at":"2026-10-10T01:46:54+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/z3I5jYWEJF
