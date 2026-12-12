@@ -45368,19 +45368,23 @@
 
 ## [@DarioAmodei · 2026-04-07T18:14:18+00:00](<https://x.com/i/status/2041580340032995821>)
 
-<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2041580340032995821","post_url":"https://x.com/i/status/2041580340032995821","posted_at":"2026-04-07T18:14:18+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2041580340032995821","post_url":"https://x.com/i/status/2041580340032995821","posted_at":"2026-04-07T18:14:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2041580338426585171","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > Glasswing is just the first step: patching and securing the world’s software infrastructure will be the work of months and years, and will require even broader cooperation across AI companies, cyberdefenders, software providers, governments, and more.
+
+**Reply to** · <https://x.com/i/status/2041580338426585171>
 
 **Reposted by** @AvitalBalwit · repost time unknown
 
 ## [@DarioAmodei · 2026-04-07T18:14:18+00:00](<https://x.com/i/status/2041580341794615631>)
 
-<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2041580341794615631","post_url":"https://x.com/i/status/2041580341794615631","posted_at":"2026-04-07T18:14:18+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2041580341794615631","post_url":"https://x.com/i/status/2041580341794615631","posted_at":"2026-04-07T18:14:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2041580340032995821","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > The dangers of getting this wrong are obvious, but if we get it right, there is a real opportunity to create a fundamentally more secure internet and world than we had before the advent of AI-powered cyber capabilities.
+
+**Reply to** · <https://x.com/i/status/2041580340032995821>
 
 **Reposted by** @AvitalBalwit · repost time unknown
 
