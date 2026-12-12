@@ -189411,6 +189411,31 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131310435257507840/vid/avc1/720x1280/Ww1NEmIVwsUSxlCQ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131310435257507840/img/QyLKGmymxH1TGNDT.jpg>
 
+## [@Thom_Wolf · 2026-12-11T10:07:12+00:00](<https://x.com/i/status/2131329946765201627>)
+
+<!-- radar-post {"author":{"handle":"Thom_Wolf","id":"246939962","name":"Thomas Wolf"},"kind":"repost","post_id":"2131329946765201627","post_url":"https://x.com/i/status/2131329946765201627","posted_at":"2026-12-11T10:07:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131188177478001111","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> People act surprised by this but clearly all the tailwinds in AI are pushing in the same direction right now: away from chain of thought and natural language as the primary substrate for reasoning.
+>
+> The new Alignment Risk Update from Anthropic is just the latest signal, in which internal Model 7 basically blows past all ceilings on the No-CoT Reasoning Index (solving problems that would have taken Sonnet 5.5 around 14k reasoning tokens, without generating a single token).
+>
+> There are at least three main driving forces pushing for reasoning to happen in the forward pass instead of CoT:
+>
+> 1. Focusing on perplexity as a metric. As OpenAI recently disclosed in their perplexity measurements, model capabilities climb smoothly as base-model perplexity drops. Short reminder: perplexity is basically the measure of how much a model can directly predict about the world in a single forward pass. Now you make the conclusion of what this metric optimize for...
+>
+> 2 Computation: from a fundamental point of view, generating an English token is a clumsy way to create test-time depth. There has been so much work on how recurrent models can scale computation directly in latent space before emitting a single word, like Geiping et al. or Ouro.
+>
+> 3. Possibly even the most important futuristic one: scientific breakthroughs and the limits of English word representations for modeling the world in science. AGI goals are progressively leaving English/Code behind and moving to science breaktrough: DNA (Evo 2, our own Carbon-X at Hugging Face), atmospheric grids (Aurora), video latents (V-JEPA 2), and formal math proofs. Overall, it's going to become clear at some point that natural language is just a very lossy projection of reality, and not the best medium to compute and predict the future state of the world which is the goal of AGI as a giant predictor/compression algo. Basically, even in our own brains work human language is a tool for communication but fundamental Nobel-price-level discoveries seem to happen in non-verbalized thought (Fedorenko et al., Nature 2024). English reasoning was an almost magical bootloader for reasoning but it's clearly not the optimal endgame.
+>
+> The final word here is that the real end-game question here is obviously is steerability and safety. As we start to see models incorporate extremely complex reasoning at the pretraining stage (cf Model 7 above). We'll need way more transparency on how the labs expect to monitor and steer reasoning outside of CoT before we feel comfortable deploying widely the next generation of models or using them autonomously for RSI. Dropping the requirement to narrate every step in English can be a massive unlock, if and only if we're able to understand what's happening inside the model. And here again transparency and open-science on the practical methods implementations that are used for this is severely lacking.
+>
+> For better or worse, language will still remain the main interface human use to communicate and understand these models for now.
+
+**Quote** · <https://x.com/i/status/2131188177478001111>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@ChadJonesEcon · 2026-12-11T10:22:39+00:00](<https://x.com/i/status/2131333837313745374>)
 
 <!-- radar-post {"author":{"handle":"ChadJonesEcon","id":"1265655077135499265","name":"Chad Jones"},"kind":"repost","links":["https://t.co/SU5w6TAjta"],"media":[{"height":1160,"id":"2131332203644964864","type":"photo","url":"https://pbs.twimg.com/media/HZQDWNCb0AA2ojb.jpg","width":1546}],"post_id":"2131333837313745374","post_url":"https://x.com/i/status/2131333837313745374","posted_at":"2026-12-11T10:22:39+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -189763,6 +189788,52 @@
 **Quote** · <https://x.com/i/status/2130183090274279445>
 
 **Media** · <https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg>
+
+## [@MackenZ_arnold · 2026-12-11T16:26:00+00:00](<https://x.com/i/status/2131425275481366747>)
+
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2131425275481366747","post_url":"https://x.com/i/status/2131425275481366747","posted_at":"2026-12-11T16:26:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"original","links":["https://t.co/8tQNwEkJh3"],"media":[{"height":565,"id":"2131038611256881152","type":"photo","url":"https://pbs.twimg.com/media/HZL4U4KbsAAxqz1.jpg","width":1170}],"post_id":"2131038616491303147","post_url":"https://x.com/i/status/2131038616491303147","posted_at":"2026-12-10T14:49:33+00:00"},"quotes":"https://x.com/i/status/2131038616491303147","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> In the coming weeks, I expect a lot more discussion around ways AI legislation can impinge on the open source ecosystem.
+>
+> Many of these critiques will be valid and fair. And at times, AI safety advocates will under-appreciate them, unvirtuously so. But I also worry this will become a trap.
+>
+> I worry that industry lobbyists are going to use this as a wedge to try to undermine all AI legislation and paint it as a threat.
+>
+> It’s not.
+>
+> And I worry that the best wielders of the dark arts will use valid, well-reasoned critiques of specific provisions by others as cover to make much broader critiques and sow fear, uncertainty, and doubt.
+>
+> They’ll want you to over-generalize. They’ll want you to think the problems are unfixable. And before you know it, you're opposing a bill that you actually liked! Or claiming that “existing law is already enough” when you know there’s some better version you’d support.&#32;
+>
+> And a bunch of people whose view are essentially that “all government is bad government” and "tech CEO's are the most wrongly assailed class of humans" will be nodding their heads in agreement. At some posh holiday party, tech CEOs will be contendedly chuckling at how well these fights played directly into their own goals.
+>
+> If that happens, we will have allowed valid, narrow critiques to cloud our judgment and make us lose the forest for the trees.
+>
+> But the secret is: those problems that bothered you in the first place, well, they’ll often be fixable! Bad definition, narrow it. Too much uncertainty, clarify it. Too much risk of abuse, constrain it.
+>
+> And luckily, a bunch of well-intentioned people (myself and my org included) are happy to work out those alternatives. Because the critiques will have merit, and the bills will be better for having heard them.
+>
+> The only wrong answer is to kill some of the most important policy proposals of our time because you had some valid criticisms that were fixable.
+>
+> In all this, the biggest risk is tribalism. It will grind your gears that some whippersnapper who knows little about the OS debates of old, or cybersecurity, or antitrust has missed an obvious issue that you care deeply about. Or maybe the policymakers will have a penchant for framing things in adversarial ways that offend your political sensibilities.
+>
+> But the bones are good! And the need to act could not be stronger.
+>
+> So bring on the critiques. May they be asks to mend and the patience to be pleasantly surprised when it all works out.
+
+**Quote** · <https://x.com/i/status/2131038616491303147>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @DavidSacks
+
+<!-- radar-text quote_post.text -->
+> Told ya https://t.co/8tQNwEkJh3
+
+**Links** · <https://t.co/8tQNwEkJh3>
+
+**Media** · <https://pbs.twimg.com/media/HZL4U4KbsAAxqz1.jpg>
 
 ## [@gavinlweinberg · 2026-12-11T16:29:54+00:00](<https://x.com/i/status/2131426258240381195>)
 
@@ -190302,28 +190373,6 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131513111605891072/vid/avc1/1920x1080/wM0lviCDHjVfVJSn.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131513111605891072/img/_iEOaRXY_MC_yG8P.jpg>
 
-## [@_NathanCalvin · 2026-12-11T22:34:53+00:00](<https://x.com/i/status/2131518109664039368>)
-
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/0ep1BPGl2w"],"media":[{"height":874,"id":"2131514894352560128","type":"photo","url":"https://pbs.twimg.com/media/HZSpgM9WsAAL8nx.jpg","width":1204}],"post_id":"2131518109664039368","post_url":"https://x.com/i/status/2131518109664039368","posted_at":"2026-12-11T22:34:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2131507140171030579","post_url":"https://x.com/i/status/2131507140171030579","posted_at":"2026-12-11T21:51:18+00:00"},"quotes":"https://x.com/i/status/2131507140171030579","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> AI execs go back and forth between talking like they are at Los Alamos building the atomic bomb and like they just released a sick new Fortnite map https://t.co/0ep1BPGl2w
-
-**Quote** · <https://x.com/i/status/2131507140171030579>
-
-**Reposted by** @allTheYud · repost time unknown
-
-**Links** · <https://t.co/0ep1BPGl2w>
-
-**Media** · <https://pbs.twimg.com/media/HZSpgM9WsAAL8nx.jpg>
-
-**Quoted post** · @sama
-
-<!-- radar-text quote_post.text -->
-> @clavicular !
->
-> we mogged
-
 ## [@ElliotC1 · 2026-12-11T22:44:54+00:00](<https://x.com/i/status/2131520631703576823>)
 
 <!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1536,"id":"2131520623512035328","type":"photo","url":"https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg","width":2048}],"post_id":"2131520631703576823","post_url":"https://x.com/i/status/2131520631703576823","posted_at":"2026-12-11T22:44:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131153597106925872","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -190385,36 +190434,6 @@
 **Links** · <https://t.co/JjtZSzXrFX>
 
 **Media** · <https://pbs.twimg.com/media/HZTIMC2boAA2QEr.jpg>
-
-## [@_NathanCalvin · 2026-12-12T01:03:47+00:00](<https://x.com/i/status/2131555582012232189>)
-
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2131555582012232189","post_url":"https://x.com/i/status/2131555582012232189","posted_at":"2026-12-12T01:03:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://t.co/WG2EZ652RL"],"media":[{"duration":69.486,"format":"video/mp4","height":1080,"id":"2131536050719735808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131536050719735808/img/XFKYJOYjzifI1kUe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131536050719735808/vid/avc1/1920x1080/7QS8hFwlD6hMtcMU.mp4","width":1920}],"post_id":"2131536136107413654","post_url":"https://x.com/i/status/2131536136107413654","posted_at":"2026-12-11T23:46:31+00:00"},"quotes":"https://x.com/i/status/2131536136107413654","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> Dario on 60 minutes (airing this Sunday):&#32;
->
-> “If we don't believe that we can build the next generation of AI models without it running rogue and going out of control we shouldn’t build it.”
->
-> Anthropic risk report from yesterday:&#32;
->
-> "We do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so, if it were to direct its full capabilities toward this end."
-
-**Quote** · <https://x.com/i/status/2131536136107413654>
-
-**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
-
-**Quoted post** · @60Minutes
-
-<!-- radar-text quote_post.text -->
-> “Do you worry that your industry is committing a kind of treason against the human race?” 60 Minutes asks Anthropic CEO Dario Amodei.&#32;
->
-> “We are absolutely committed not to do that,” said Amodei.
->
-> Watch the interview Sunday on 60 Minutes. https://t.co/WG2EZ652RL
-
-**Links** · <https://t.co/WG2EZ652RL>
-
-**Media** · <https://video.twimg.com/amplify_video/2131536050719735808/vid/avc1/1920x1080/7QS8hFwlD6hMtcMU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131536050719735808/img/XFKYJOYjzifI1kUe.jpg>
 
 ## [@tracewoodgrains · 2026-12-12T01:54:10+00:00](<https://x.com/i/status/2131568261527691544>)
 
@@ -190594,6 +190613,18 @@
 **Links** · <https://t.co/Zeu6RqyfV1>
 
 **Media** · <https://video.twimg.com/amplify_video/2131605160279646208/vid/avc1/1920x1080/qncOBJxPirYBcCN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg>
+
+## [@VitalikButerin · 2026-12-12T04:25:44+00:00](<https://x.com/i/status/2131606403844628722>)
+
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> @trevposts &amp;gt; 1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.
+> 2) A 10% cap on how much of their compute goes to advancing frontier AI capabilities.
+>
+> I endorse both of these
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@akarlin · 2026-12-12T04:29:14+00:00](<https://x.com/i/status/2131607283058770287>)
 
