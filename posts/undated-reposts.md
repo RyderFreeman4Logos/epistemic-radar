@@ -47014,7 +47014,7 @@
 
 ## [@HumanHarlan · 2026-04-23T03:40:11+00:00](<https://x.com/i/status/2047158567854395721>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2047158567854395721","post_url":"https://x.com/i/status/2047158567854395721","posted_at":"2026-04-23T03:40:11+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2047158567854395721","post_url":"https://x.com/i/status/2047158567854395721","posted_at":"2026-04-23T03:40:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2046951726683455866","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > In 2023, your company justified its decision to shorten ASI timelines as a way to have “less of a compute overhang.”
@@ -47022,6 +47022,8 @@
 > That was the primary reason named for rushing ahead toward a technology that your company repeatedly said could cause everyone to die.&#32;
 >
 > Now you’re creating more compute, as quickly as possible. This is not consistent with the goal of reducing compute overhang, and I think you owe the public more of an explanation of why you’re making these decisions and how you’re going to ensure that it doesn’t lead to catastrophe.
+
+**Reply to** · <https://x.com/i/status/2046951726683455866>
 
 **Reposted by** @KatjaGrace · repost time unknown
 
