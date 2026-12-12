@@ -20325,7 +20325,7 @@
 
 ## [@brianhioe · 2025-04-28T15:00:11+00:00](<https://x.com/i/status/1916870065300848984>)
 
-<!-- radar-post {"author":{"handle":"brianhioe","id":"203822998","name":"Brian Hioe 丘琦欣"},"kind":"repost","links":["https://news.ltn.com.tw/news/politics/breakingnews/5026314","https://t.co/9RgX0ePCzE"],"post_id":"1916870065300848984","post_url":"https://x.com/i/status/1916870065300848984","posted_at":"2025-04-28T15:00:11+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"brianhioe","id":"203822998","name":"Brian Hioe 丘琦欣"},"kind":"repost","link_card":{"title":"赴中國旅行風險增 陸委會：失聯、留置、限制自由共82人 - 政治 - 自由時報電子報","url":"https://news.ltn.com.tw/news/politics/breakingnews/5026314"},"links":["https://news.ltn.com.tw/news/politics/breakingnews/5026314","https://t.co/9RgX0ePCzE"],"post_id":"1916870065300848984","post_url":"https://x.com/i/status/1916870065300848984","posted_at":"2025-04-28T15:00:11+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > According to Mainland Affairs Council, 81 Taiwanese disappeared or were imprisoned in China last year. Most are known to be held, 9 are missing&#32;
@@ -20333,6 +20333,11 @@
 > https://t.co/9RgX0ePCzE
 
 **Reposted by** @ccjanetang · repost time unknown
+
+**赴中國旅行風險增 陸委會：失聯、留置、限制自由共82人 - 政治 - 自由時報電子報**
+
+<!-- radar-text link_card.description -->
+> 陸委會今日表示，自2024年1月1日起至2025年3月31日，已接獲82名國人赴中失聯、遭留置盤查或遭限制人身自由案件，顯示國人赴中旅行的風險愈來愈高。為提醒國人赴中港澳旅行風險，以及宣講國人赴中港澳動態登錄系統注意事項，陸委會補助旅行業全聯會在今年4月舉辦3場說明會，第3場次今天在台中舉辦。
 
 **Links** · <https://news.ltn.com.tw/news/politics/breakingnews/5026314> · <https://t.co/9RgX0ePCzE>
 
