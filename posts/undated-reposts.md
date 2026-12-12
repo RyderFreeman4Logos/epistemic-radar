@@ -190908,7 +190908,7 @@
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130805720639787125","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
@@ -190939,6 +190939,8 @@
 > https://t.co/Z7q0lztByp
 
 **Reply to** · <https://x.com/i/status/2131065290750296525>
+
+**Quote** · <https://x.com/i/status/2130805720639787125>
 
 **Links** · <https://t.co/Z7q0lztByp> · <https://x.com/davidshor/status/2130805720639787125>
 
