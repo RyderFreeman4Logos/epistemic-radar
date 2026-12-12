@@ -96604,7 +96604,7 @@
 
 ## [@satyanadella · 2026-10-10T14:43:10+00:00](<https://x.com/i/status/2108931348857827686>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2108928845969780736","modified_at":"1970-01-01T00:00:00.000Z","title":"Models as Insider Risks in the Super Intelligence Era "},"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","links":["https://t.co/MjwFy73LOF","https://x.com/i/article/2108928845969780736"],"post_id":"2108931348857827686","post_url":"https://x.com/i/status/2108931348857827686","posted_at":"2026-10-10T14:43:10+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-10-10T14:43:10.000Z","id":"2108928845969780736","modified_at":"2026-10-10T14:43:10.000Z","title":"Models as Insider Risks in the Super Intelligence Era "},"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","links":["https://t.co/MjwFy73LOF","https://x.com/i/article/2108928845969780736"],"post_id":"2108931348857827686","post_url":"https://x.com/i/status/2108931348857827686","posted_at":"2026-10-10T14:43:10+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/MjwFy73LOF
