@@ -190013,6 +190013,26 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@JayShooster · 2026-12-11T16:45:19+00:00](<https://x.com/i/status/2131430135803121802>)
+
+<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2131430135803121802","post_url":"https://x.com/i/status/2131430135803121802","posted_at":"2026-12-11T16:45:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Jason","id":"3840","name":"@jason"},"kind":"original","post_id":"2131188318293348364","post_url":"https://x.com/i/status/2131188318293348364","posted_at":"2026-12-11T00:44:25+00:00"},"quotes":"https://x.com/i/status/2131188318293348364","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> I, of course, believe everyone should get free cyber weapons, but I draw the line at Microsoft Office.
+
+**Quote** · <https://x.com/i/status/2131188318293348364>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Quoted post** · @Jason
+
+<!-- radar-text quote_post.text -->
+> Anthropic is dumping so many free products with their $20 a month subscription, they are might trigger an antitrust investigation.&#32;
+>
+> Figma, Microsoft office, zoom, canva, etc&#32;
+>
+> How many products can you bundle before you get investigated @linamkhan?
+
 ## [@wikiwayne · 2026-12-11T17:01:00+00:00](<https://x.com/i/status/2131434083674681694>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":43.5,"format":"video/mp4","height":720,"id":"2131181994855768064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131181994855768064/img/_8F2h0394QOxIofh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131181994855768064/vid/avc1/1280x720/5eBqo3jSkqDUWkwc.mp4","width":1280}],"post_id":"2131434083674681694","post_url":"https://x.com/i/status/2131434083674681694","posted_at":"2026-12-11T17:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
