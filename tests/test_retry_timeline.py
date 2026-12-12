@@ -95,7 +95,8 @@ class RetryTimelineTest(unittest.TestCase):
                 event = digest(f"timeline:{identity}:3:{generation}:finish:Internal:Failed".encode())
                 db.execute("INSERT INTO failure_events VALUES(?,30,'failed')", (event,))
             db.commit()
-            self.assertEqual(sorted(candidates(archive, ["approved"], ["added"], now)), [
+            starts = {"approved": date(2026, 11, 27), "added": date(2026, 12, 7)}
+            self.assertEqual(sorted(candidates(archive, starts, now)), [
                 ("1", 3, 20, 30, "timeline_transport", None, None),
                 ("11", 3, 20, 30, "timeline_transport", None, None),
                 ("6", 3, 20, 30, "collection_state_or_storage_error", None, None),
@@ -103,7 +104,8 @@ class RetryTimelineTest(unittest.TestCase):
                 ("8", 3, 20, 30, "timeline_transport", None, None),
                 ("9", 3, 20, 30, "timeline_transport", None, None),
             ])
+            self.assertIn("10", {row[0] for row in candidates(archive, {**starts, "added": date(2026, 11, 1)}, now)})
             db.execute("INSERT INTO operational_holds VALUES('restore')")
             db.commit()
-            self.assertEqual(candidates(archive, ["approved"], ["added"], now), [])
+            self.assertEqual(candidates(archive, starts, now), [])
             db.close()

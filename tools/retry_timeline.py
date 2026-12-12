@@ -2,7 +2,7 @@
 import argparse
 from collections import Counter
 from contextlib import closing
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 import json
 from pathlib import Path
 import sqlite3
@@ -12,6 +12,7 @@ import tomllib
 from zoneinfo import ZoneInfo
 
 from tools.sync_corpus import START, TIMEZONE, checked_id, digest
+from tools.watch_scope import watch_starts
 
 BACKFILL_END = date(2026, 12, 6)
 BATCH_SIZE = 8
@@ -42,7 +43,7 @@ def retry_at(reason, status, finished, next_attempt, retry_after, attempts, nati
     return max(next_attempt, finished + max(backoff, retry_after or 0))
 
 
-def candidates(archive, keys, extra_keys, now):
+def candidates(archive, starts, now):
     uri = archive.resolve().as_uri() + "?mode=ro"
     today = datetime.fromtimestamp(now, ZoneInfo(TIMEZONE)).date().isoformat()
     # shortcut: queries the RC5 retry evidence until a read-only producer endpoint exposes it.
@@ -55,17 +56,16 @@ def candidates(archive, keys, extra_keys, now):
         FROM daily_windows w JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts
         JOIN daily_watch_bindings b ON b.account_id=w.account_id
            AND b.watch_key=json_extract(w.manifest,'$.watch.key')
+        JOIN json_each(?) approved ON approved.key=b.watch_key AND w.local_date>=approved.value
         WHERE w.timezone=? AND w.local_date BETWEEN ? AND ? AND b.enabled=1
           AND w.state='failed' AND w.reason IN ('attempt_budget_exhausted','postclose_head_exhausted')
           AND (w.utc_end>? OR a.started_at>=w.utc_end) AND a.finished_at IS NOT NULL
-          AND (b.watch_key IN (SELECT value FROM json_each(?))
-               OR (w.local_date>? AND b.watch_key IN (SELECT value FROM json_each(?))))
           AND NOT EXISTS (SELECT 1 FROM operational_holds)
     """
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
-        rows = db.execute(query, [TIMEZONE, START.isoformat(), today, now, json.dumps(keys),
-                                  BACKFILL_END.isoformat(), json.dumps(extra_keys)]).fetchall()
+        approved = json.dumps({key: start.isoformat() for key, start in starts.items()})
+        rows = db.execute(query, [approved, TIMEZONE, min(starts.values()).isoformat(), today, now]).fetchall()
         result = []
         for identity, attempts, due, finished, reason, status, retry_after, generation in rows:
             if reason is None:
@@ -124,18 +124,20 @@ def run(args):
         return
     archive = Path(config["state_dir"]).expanduser() / "archive.sqlite"
     native_budget = daily.get("max_attempts", 3)
-    keys = sorted(set(args.watch_keys.read_text().splitlines()))
-    extra_watch_keys = args.watch_keys.with_name("radar-extra-watch-keys.txt")
-    extra_keys = sorted(set(extra_watch_keys.read_text().splitlines())) if extra_watch_keys.is_file() else []
-    if not keys or "" in keys or "" in extra_keys or type(native_budget) is not int or native_budget < 1:
+    starts = watch_starts(args.watch_keys, START)
+    if not starts or type(native_budget) is not int or native_budget < 1:
         raise ValueError("missing approved scope or invalid native retry budget")
+    extra_watch_keys = args.watch_keys.with_name("radar-extra-watch-keys.txt")
+    if extra_watch_keys.is_file():
+        for key, start in watch_starts(extra_watch_keys, BACKFILL_END + timedelta(days=1)).items():
+            starts[key] = min(start, starts.get(key, start))
     now = int(time.time())
     repair_bot = args.bot.with_name("telegram-archive-bot-fx-repair")
-    cycles = open_fx_cycles(archive, sorted(set(keys + extra_keys)), now) if repair_bot.is_file() else []
+    cycles = open_fx_cycles(archive, sorted(starts), now) if repair_bot.is_file() else []
     cycle_ids = set(cycles)
     ready = []
     waiting = Counter()
-    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, keys, extra_keys, now):
+    for identity, attempts, due, finished, reason, status, retry_after in candidates(archive, starts, now):
         if identity in cycle_ids:
             continue
         at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)

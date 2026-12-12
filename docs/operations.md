@@ -78,9 +78,11 @@ It waits two minutes after each publish run finishes before starting the next
 one. Each run commits changed archive files and pushes unpublished commits.
 
 The publish scope combines `radar-watch-keys.txt` with the optional
-`radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. The
-backfill retry service uses the original watch list through December 6 and
-includes the supplemental list for existing windows on later dates.
+`radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. A line
+in the supplemental list can add an ISO start date after its watch key, such
+as `x-example 2026-09-11`. Both publication and backfill retries honor that
+account's explicit start date. A supplemental key without a date keeps the
+usual November 27 publication and December 7 retry defaults.
 Both files use mode 0600. Check the current unit with
 `systemctl --user status epistemic-radar-corpus.timer` and
 `journalctl --user -u epistemic-radar-corpus.service`.

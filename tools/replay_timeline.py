@@ -1,7 +1,7 @@
 """Index dated posts already present in the producer's verified timeline pages."""
 import argparse
 from contextlib import closing
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from functools import lru_cache
 import ipaddress
 import json
@@ -18,9 +18,11 @@ from zoneinfo import ZoneInfo
 if __package__:
     from .post_markdown import SCHEMA, render_day
     from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
+    from .watch_scope import watch_starts
 else:
     from post_markdown import SCHEMA, render_day
     from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
+    from watch_scope import watch_starts
 
 
 ZONE = ZoneInfo(TIMEZONE)
@@ -34,7 +36,7 @@ def numeric_id(value):
     return isinstance(value, str) and POST_ID.fullmatch(value) is not None
 
 
-def record(row, actor, page_hash, index):
+def record(row, actor, page_hash, index, start=START):
     if not isinstance(row, dict) or not numeric_id(row.get("id")):
         return None
     item = {
@@ -56,7 +58,7 @@ def record(row, actor, page_hash, index):
         return None
     posted = datetime.fromtimestamp(stamp, timezone.utc)
     day = posted.astimezone(ZONE).date()
-    if day < START:
+    if day < start:
         return None
     item.update(kind="original", posted_at=posted.isoformat())
     reply = row.get("replying_to")
@@ -70,14 +72,14 @@ def record(row, actor, page_hash, index):
     return day.isoformat(), item
 
 
-def read_pages(archive, keys, end, *, coverage=False):
+def read_pages(archive, starts, end, *, coverage=False):
     scope = """
         WITH windows AS MATERIALIZED (
             SELECT w.id,w.local_date,w.utc_end,w.state FROM daily_windows w
             JOIN daily_watch_bindings b ON b.account_id=w.account_id
                 AND b.watch_key=json_extract(w.manifest,'$.watch.key')
+            JOIN json_each(?) approved ON approved.key=b.watch_key AND w.local_date>=approved.value
             WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
-                AND b.watch_key IN (SELECT value FROM json_each(?))
         ), heads AS MATERIALIZED (
             SELECT w.local_date,w.state,w.utc_end,EXISTS (
                 SELECT 1 FROM daily_attempts a CROSS JOIN daily_pages p
@@ -99,14 +101,15 @@ def read_pages(archive, keys, end, *, coverage=False):
     """
     sql = """
         SELECT DISTINCT coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')),
-            json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes')
+            json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes'),
+            approved.value
         FROM daily_pages p JOIN daily_windows w ON w.id=p.window_id
         JOIN daily_watch_bindings b USING(account_id)
+        JOIN json_each(?) approved ON approved.key=b.watch_key AND w.local_date>=approved.value
         LEFT JOIN daily_account_resolutions r ON b.watch_key=r.watch_key
         WHERE w.timezone=? AND w.local_date BETWEEN ? AND ?
           AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
           AND json_extract(p.evidence,'$.page.http_status')=200
-          AND b.watch_key IN (SELECT value FROM json_each(?))
         ORDER BY 1,2
     """
     with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:
@@ -116,10 +119,11 @@ def read_pages(archive, keys, end, *, coverage=False):
             deadline = monotonic() + 240
             db.set_progress_handler(lambda: monotonic() >= deadline, 10_000)
         db.execute("BEGIN")
-        args = [TIMEZONE, START.isoformat(), end.isoformat(), json.dumps(keys)]
-        pages = db.execute(sql, args).fetchall()
+        bounds = [TIMEZONE, min(starts.values()).isoformat(), end.isoformat()]
+        approved = json.dumps({key: start.isoformat() for key, start in starts.items()})
+        pages = db.execute(sql, [approved, *bounds]).fetchall()
         counts = {day: {"windows": windows, "verified_heads": heads, "complete_windows": complete}
-                  for day, windows, heads, complete in db.execute(scope, [*args, end.isoformat()])} if coverage else {}
+                  for day, windows, heads, complete in db.execute(scope, [approved, *bounds, end.isoformat()])} if coverage else {}
         return pages, counts
 
 
@@ -373,23 +377,24 @@ def write_rows(output, title, rows, *, compact):
 
 
 def run(archive, watch_keys, output, *, compact=False):
-    keys = set(watch_keys.read_text().splitlines())
-    if not keys or "" in keys:
+    starts = watch_starts(watch_keys, START)
+    if not starts:
         raise ValueError("missing approved watch keys")
     archive = archive.resolve()
     today = datetime.now(ZONE).date()
     started = monotonic()
-    pages, coverage = read_pages(archive, sorted(keys), today, coverage=compact)
+    pages, coverage = read_pages(archive, starts, today, coverage=compact)
     if compact:
         print(f"SQLite snapshot closed after {monotonic() - started:.1f}s, "
               f"{len(pages)} page references", file=sys.stderr)
     # shortcut: rescan the retained pages until a full refresh no longer fits the publisher timeout.
-    days = {(START + timedelta(days=i)).isoformat(): {} for i in range((today - START).days + 1)}
+    start = min(START, *starts.values())
+    days = {(start + timedelta(days=i)).isoformat(): {} for i in range((today - start).days + 1)}
     reposts = {}
     posts, dated, protected = {}, {}, set()
     accounts = set()
     excluded = 0
-    for actor, page_hash, size in pages:
+    for actor, page_hash, size, account_start in pages:
         if not numeric_id(actor):
             excluded += 1
             continue
@@ -399,8 +404,9 @@ def run(archive, watch_keys, output, *, compact=False):
             excluded += 1
             continue
         accounts.add(actor)
+        account_start = date.fromisoformat(account_start)
         for index, row in enumerate(rows):
-            parsed = record(row, actor, page_hash, index)
+            parsed = record(row, actor, page_hash, index, account_start)
             if parsed is None:
                 continue
             day, item = parsed
@@ -431,13 +437,14 @@ def run(archive, watch_keys, output, *, compact=False):
     catalog = {
         "schema": SCHEMA if compact else "radar-timeline-observations-v1",
         "timezone": TIMEZONE,
-        "target_accounts": len(keys),
+        "target_accounts": len(starts),
         "accounts_with_verified_pages": len(accounts),
         "coverage": "partial",
         "days": [
             {"date": day, **write_rows(output, day, sorted(
                 items.values(), key=lambda item: (item["posted_at"], item["post_url"])), compact=compact)}
             for day, items in days.items()
+            if items or day >= START.isoformat()
         ],
         "undated_reposts": write_rows(output, "undated-reposts", undated, compact=compact),
     }
@@ -461,7 +468,7 @@ def run(archive, watch_keys, output, *, compact=False):
     write_json(output / "catalog.json", catalog)
     undated_label = "records" if compact else "observations"
     print(f"{sum(day['rows'] for day in catalog['days'])} dated posts, "
-          f"{len(undated)} undated repost {undated_label}, {len(accounts)}/{len(keys)} accounts")
+          f"{len(undated)} undated repost {undated_label}, {len(accounts)}/{len(starts)} accounts")
 
 
 if __name__ == "__main__":

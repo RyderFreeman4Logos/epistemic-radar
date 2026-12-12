@@ -21,19 +21,37 @@ class TimelineReplayTest(unittest.TestCase):
             for i, hour in enumerate((7, 8), 1)
         ]
         with TemporaryDirectory() as tmp, patch.object(replay_timeline, "datetime", wraps=datetime) as clock, \
-                patch.object(replay_timeline, "read_pages", return_value=([("456", "a" * 64, 1)], {})) as read, \
+                patch.object(replay_timeline, "read_pages", return_value=([("456", "a" * 64, 1, "2026-11-27")], {})) as read, \
                 patch.object(replay_timeline, "load_page", return_value=rows):
             clock.now.side_effect = lambda zone: today.astimezone(zone)
             folder = Path(tmp)
             keys = folder / "watch-keys.txt"
             keys.write_text("approved-key\n")
             replay_timeline.run(folder / "archive.sqlite", keys, folder / "index")
-            read.assert_called_once_with(folder / "archive.sqlite", ["approved-key"], date(2026, 12, 7), coverage=False)
+            read.assert_called_once_with(folder / "archive.sqlite", {"approved-key": date(2026, 11, 27)},
+                                         date(2026, 12, 7), coverage=False)
             index = json.loads((folder / "index/catalog.json").read_text())
             self.assertEqual(index["days"][-1]["date"], "2026-12-07")
             self.assertEqual(index["days"][-1]["rows"], 1)
             self.assertEqual(timeline_text(folder, json.loads((folder / "index/2026-12-07.jsonl").read_text()),
                                            "2026-12-07", 20, {"a" * 64: rows})["text"], "body")
+
+    def test_only_the_extended_watch_can_publish_earlier_posts(self):
+        def posted(day, actor):
+            return {"id": actor, "author": {"id": actor}, "text": "body",
+                    "created_timestamp": int(datetime.fromisoformat(day + "T17:00:00+00:00").timestamp())}
+
+        pages = [("1", "a" * 64, 1, "2026-11-27"), ("2", "b" * 64, 1, "2026-09-11")]
+        with TemporaryDirectory() as tmp, patch.object(replay_timeline, "read_pages", return_value=(pages, {})), \
+                patch.object(replay_timeline, "load_page", side_effect=[[posted("2026-09-11", "1")],
+                                                                        [posted("2026-09-11", "2")]]):
+            folder = Path(tmp)
+            keys = folder / "keys"
+            keys.write_text("general\npersonal 2026-09-11\n")
+            replay_timeline.run(folder / "archive.sqlite", keys, folder / "index")
+            history = (folder / "index/2026-09-11.jsonl").read_text().splitlines()
+            self.assertEqual([json.loads(row)["x_account_id"] for row in history], ["2"])
+            self.assertFalse((folder / "index/2026-09-12.jsonl").exists())
 
     def test_local_day_owner_repost_and_content(self):
         row = {"id": "123", "author": {"id": "456"}, "text": "body",
@@ -107,7 +125,7 @@ class TimelineReplayTest(unittest.TestCase):
                     raw = json.dumps({"code": 200, "results": rows}).encode()
                     page_hash = digest(raw)
                     (blobs / page_hash).write_bytes(raw)
-                    receipts.append((actor, page_hash, len(raw)))
+                    receipts.append((actor, page_hash, len(raw), "2026-11-27"))
                 read.return_value = receipts, {"2026-11-29": {"windows": 2, "verified_heads": 1, "complete_windows": 0}}
                 replay_timeline.run(folder / "archive.sqlite", keys, output, compact=True)
                 return {path.name: path.read_bytes() for path in output.iterdir()}
@@ -115,7 +133,7 @@ class TimelineReplayTest(unittest.TestCase):
             files = export(pages, folder / "compact")
             refreshed = [(actor, [{**row, "likes": 23} for row in rows]) for actor, rows in reversed(pages)]
             self.assertEqual(export(refreshed, folder / "refreshed"), files)
-            read.return_value[0].append(("456", "a" * 64, 1))
+            read.return_value[0].append(("456", "a" * 64, 1, "2026-11-27"))
             with self.assertRaisesRegex(ValueError, "1 unreadable timeline pages"):
                 replay_timeline.run(folder / "archive.sqlite", keys, folder / "compact", compact=True)
             self.assertEqual({path.name: path.read_bytes() for path in (folder / "compact").iterdir()}, files)
@@ -190,7 +208,8 @@ class TimelineReplayTest(unittest.TestCase):
                     db.execute("INSERT INTO daily_attempts VALUES(?,1,?)", (identity, started))
                     evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, **cursor}}
                     db.execute("INSERT INTO daily_pages VALUES(?,1,1,?)", (identity, json.dumps(evidence)))
-            _, counts = replay_timeline.read_pages(archive, ["approved"], date(2026, 12, 8), coverage=True)
+            _, counts = replay_timeline.read_pages(archive, {"approved": date(2026, 11, 27)},
+                                                   date(2026, 12, 8), coverage=True)
             self.assertEqual(counts, {
                 "2026-12-07": {"windows": 4, "verified_heads": 1, "complete_windows": 1},
                 "2026-12-08": {"windows": 1, "verified_heads": 1, "complete_windows": 0},
