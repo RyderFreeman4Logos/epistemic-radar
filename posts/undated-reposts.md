@@ -122565,12 +122565,14 @@
 
 ## [@SydneyDaddy1 · 2026-11-08T07:44:47+00:00](<https://x.com/i/status/2119335308697501846>)
 
-<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","links":["https://t.co/ewoavmlcKs"],"media":[{"height":512,"id":"2119335250409246721","type":"photo","url":"https://pbs.twimg.com/media/HWlkLnibUAER7QQ.jpg","width":1206}],"post_id":"2119335308697501846","post_url":"https://x.com/i/status/2119335308697501846","posted_at":"2026-11-08T07:44:47+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","links":["https://t.co/ewoavmlcKs"],"media":[{"height":512,"id":"2119335250409246721","type":"photo","url":"https://pbs.twimg.com/media/HWlkLnibUAER7QQ.jpg","width":1206}],"post_id":"2119335308697501846","post_url":"https://x.com/i/status/2119335308697501846","posted_at":"2026-11-08T07:44:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119267499090821356","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
 
 <!-- radar-text text -->
 > @bbcchinese 我手贱，搜索了一下BBC中文 @bbcchinese 发过的推里，有没有“极左”这个词
 >
 > 最后一次 BBC中文提到极左是2016年1月20日🤣 https://t.co/ewoavmlcKs
+
+**Reply to** · <https://x.com/i/status/2119267499090821356>
 
 **Reposted by** @SydneyDaddy1 · repost time unknown
 
