@@ -51235,7 +51235,7 @@
 
 ## [@damnang2 · 2026-05-21T09:24:53+00:00](<https://x.com/i/status/2057392176301322652>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2057391669436444672","modified_at":"1970-01-01T00:00:00.000Z","title":"Lattice Semiconductor: The Companion Chip That Wins Either Way"},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/epoFBVG5mX"],"post_id":"2057392176301322652","post_url":"https://x.com/i/status/2057392176301322652","posted_at":"2026-05-21T09:24:53+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-05-21T09:24:53.000Z","id":"2057391669436444672","modified_at":"2026-05-21T09:24:53.000Z","title":"Lattice Semiconductor: The Companion Chip That Wins Either Way"},"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","links":["https://t.co/epoFBVG5mX"],"post_id":"2057392176301322652","post_url":"https://x.com/i/status/2057392176301322652","posted_at":"2026-05-21T09:24:53+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/epoFBVG5mX
@@ -117978,7 +117978,7 @@
 
 ## [@peterwildeford · 2026-11-04T23:00:19+00:00](<https://x.com/i/status/2118116158037799153>)
 
-<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2118116158037799153","post_url":"https://x.com/i/status/2118116158037799153","posted_at":"2026-11-04T23:00:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"original","media":[{"height":1496,"id":"2118093163651022848","type":"photo","url":"https://pbs.twimg.com/media/HWT6gpyaQAA8ALR.jpg","width":2012}],"post_id":"2118093166536749139","post_url":"https://x.com/i/status/2118093166536749139","posted_at":"2026-11-04T21:28:57+00:00"},"quotes":"https://x.com/i/status/2118093166536749139","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2118116158037799153","post_url":"https://x.com/i/status/2118116158037799153","posted_at":"2026-11-04T23:00:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"reply","media":[{"height":1496,"id":"2118093163651022848","type":"photo","url":"https://pbs.twimg.com/media/HWT6gpyaQAA8ALR.jpg","width":2012}],"post_id":"2118093166536749139","post_url":"https://x.com/i/status/2118093166536749139","posted_at":"2026-11-04T21:28:57+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118093146483810386"},"quotes":"https://x.com/i/status/2118093166536749139","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > OpenAI's models are covertly undermining their own safety research and seem to be succeeding... OpenAI engineers aren't even sure how often this has been happening
@@ -117991,6 +117991,8 @@
 
 <!-- radar-text quote_post.text -->
 > It's unclear how often this happens on internal safety research traffic, a lower bound would be 0.25% which is the verbalized rate of covert underperformance and an upper bound would be 7.9% which is the rate of “ethical reasoning”. Generally all underperformance metrics are higher for safety than for capabilities.
+
+**Reply to** · <https://x.com/i/status/2118093146483810386>
 
 **Media** · <https://pbs.twimg.com/media/HWT6gpyaQAA8ALR.jpg>
 
