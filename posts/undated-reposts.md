@@ -109819,7 +109819,7 @@
 
 ## [@MaxNadeau_ · 2026-10-27T17:33:04+00:00](<https://x.com/i/status/2115134702080381345>)
 
-<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","post_id":"2115134702080381345","post_url":"https://x.com/i/status/2115134702080381345","posted_at":"2026-10-27T17:33:04+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","post_id":"2115134702080381345","post_url":"https://x.com/i/status/2115134702080381345","posted_at":"2026-10-27T17:33:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115025927516180782","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > I think you've got it backward. There's still plenty of neglected and unappreciated work to be done in AI safety; it's not one big homogenous cool and popular blob.
@@ -109827,6 +109827,8 @@
 > You're suspicious of "moral ambition" (in the sense Bregman uses it), i.e. continually reconsidering whether one is pursuing the best approach to a world problem, because you suspect the people pursuing this line of thinking are feeding their egos, trying to be the center of attention.
 >
 > But the opposite is true in my experience—the people I know who are genuinely motivated by AI safety but _aren't_ pushing themselves to be morally ambitious go work at Anthropic (where you can become rich, get social cachet, be part of a big community, follow a leader you trust), whereas the people you're suspicious of, who are constantly thinking "could I be having more impact elsewhere?", are disproportionately in AI safety jobs that are more neglected/do-it-yourself, aren't the center of attention, and receive less social validation.
+
+**Reply to** · <https://x.com/i/status/2115025927516180782>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
