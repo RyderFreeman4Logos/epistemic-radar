@@ -147249,10 +147249,12 @@
 
 ## [@SwisherYard · 2026-11-21T07:52:49+00:00](<https://x.com/i/status/2124048370683826316>)
 
-<!-- radar-post {"author":{"handle":"SwisherYard","id":"1443405220625666048","name":"Noah Alberts"},"kind":"repost","links":["https://t.co/dFBJSHm68G"],"media":[{"height":2048,"id":"2124048364295602176","type":"photo","url":"https://pbs.twimg.com/media/HXoiu8-WwAA7MUG.jpg","width":1284}],"post_id":"2124048370683826316","post_url":"https://x.com/i/status/2124048370683826316","posted_at":"2026-11-21T07:52:49+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"SwisherYard","id":"1443405220625666048","name":"Noah Alberts"},"kind":"repost","links":["https://t.co/dFBJSHm68G"],"media":[{"height":2048,"id":"2124048364295602176","type":"photo","url":"https://pbs.twimg.com/media/HXoiu8-WwAA7MUG.jpg","width":1284}],"post_id":"2124048370683826316","post_url":"https://x.com/i/status/2124048370683826316","posted_at":"2026-11-21T07:52:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123869497371046134","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @nonregemesse There are loads of invented names that became common https://t.co/dFBJSHm68G
+
+**Reply to** · <https://x.com/i/status/2123869497371046134>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -191369,6 +191371,75 @@
 > 不烧心地告诉你，3D、视觉、音视频多模态，第一名了。写代码，后端架构，业务逻辑，还是体感 85% 的 neon，70% 的 Fable 5.2。
 
 **Reposted by** @Pluvio9yte · repost time unknown
+
+## [@Khazix0918 · 2026-12-12T13:31:36+00:00](<https://x.com/i/status/2131743773319475518>)
+
+<!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","post_id":"2131743773319475518","post_url":"https://x.com/i/status/2131743773319475518","posted_at":"2026-12-12T13:31:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"original","media":[{"height":804,"id":"2131732787074052097","type":"photo","url":"https://pbs.twimg.com/media/HZVvrOmaMAE67PJ.png","width":840}],"post_id":"2131732895127794016","post_url":"https://x.com/i/status/2131732895127794016","posted_at":"2026-12-12T12:48:22+00:00"},"quotes":"https://x.com/i/status/2131732895127794016","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 再分享个可能很多人会漏掉的福利。就是很多人在用GPT-6.3 Astra玩3D和渲染的过程中，可能都发现自己碰到了硬件限制，甚至一个4K的视频要渲染10个小时以上。
+>
+> 这个时候，如果你刚好之前为了Gemini买了Google的100刀或者200刀会员，千万不要忘了里面是有Google Colab的算力权益的，200刀送2000额度，你完全可以让GPT-6.3 Astra大人在渲染的时候，直接调用A100或者Pro 6000来帮你做分布式渲染，每个月200刀大概能用200个小时的96G显存的Pro 6000。
+>
+> 这会大大加速你的渲染时间，让你能最快速度看到你的作品。
+
+**Quote** · <https://x.com/i/status/2131732895127794016>
+
+**Reposted by** @dotey · repost time unknown
+
+**Quoted post** · @Khazix0918
+
+<!-- radar-text quote_post.text -->
+> 大家在用GPT-6.3 Astra去玩Blender的时候，也可以先用100倍的提示词来让GPT-6.3 Astra去优化一下建模和渲染速度。
+>
+> 比如我目前是M5 Max+128G的MacStudio和AMD R9+5080的Windows并行建模+渲染的。
+>
+> 你就可以说一句：“我现在感觉我们用blender建模和渲染速度太慢了，我们是本机跟另一台5080的电脑一起协同的。有没有办法在保证质量的前提下，把我们的建模速度、渲染速度提升100倍，我们渲染最终的质量提升100倍，成本降低100倍。允许质疑所有现有的协同架构、技术选型和实现方式，甚至可以思考某些工作本身是否还有存在的必要。基于真实的代码和最近的运行数据，寻找这个系统真正的性能极限。”
+> 就可以得到很多的优化了。
+>
+> 在3D管线中，时间就是金钱我的朋友。
+
+**Media** · <https://pbs.twimg.com/media/HZVvrOmaMAE67PJ.png>
+
+## [@dongxi_nlp · 2026-12-12T14:54:27+00:00](<https://x.com/i/status/2131764626337456170>)
+
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2131764626337456170","post_url":"https://x.com/i/status/2131764626337456170","posted_at":"2026-12-12T14:54:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 来扒一扒这家 micro1 ai 公司到底是干什么的，为什么吃中国模型的饭，砸中国模型的锅。
+>
+> 它起家做 AI 招聘的，纸糊一个 AI 面试官，帮助美国企业招聘全球远程工程师。
+>
+> 到了 2025 年，它发现大模型公司的 “数据” 需求更加赚钱，于是迅速转型！
+>
+> 再看创始人，倒卖二手教材起家的，后来做软件外包公司的。所以你能理解 micro1 的文化底蕴和核心业务：
+>
+> 核心业务：人头外包公司+倒卖数据。
+> 核心文化：鸡贼。
+>
+> 它这条 post 完全是带节奏，是投诚。指控混淆概念，缺乏证据。
+>
+> 指控一：中国实验室试图获取美国顶尖 AI 实验室的专家
+>
+> 简直是胡说八道，假设你是一家中国大模型公司，花很多钱找一家美国数据供应商做 Coding Agent 的训练数据。
+>
+> 你当然可能会问这乙方公司有没有做过 OpenAI 的同类项目，有没有成熟的数据生产经验，能不能安排有相关经验的专家，正常甲方都会这么做。
+>
+> 指控二：中国实验室试图获得美国实验室的训练方法
+>
+> 简直是bullshit，文章中根本就没有公布对方明确索要 OpenAI 或 Anthropic 内部 recipe 或保密技术文档。
+>
+> 可以明确的是：
+>
+> micro1 已经吃不到中国模型的饭了，所以它已经主动放弃了中国市场，现在它希望自己的竞争对手也必须放弃中国市场，并且希望美国政府和美国大模型公司帮助它实现这一目标。
+>
+> 非常恶毒和鸡贼。
+>
+> 建议中国和美国模型公司都把它拉黑。
+
+**Quote** · <https://x.com/i/status/2131431613506433345>
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
