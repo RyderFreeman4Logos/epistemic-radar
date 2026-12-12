@@ -80504,7 +80504,7 @@
 
 ## [@waitbutwhy · 2026-09-14T20:13:14+00:00](<https://x.com/i/status/2099592329845698922>)
 
-<!-- radar-post {"author":{"handle":"waitbutwhy","id":"1282121312","name":"Tim Urban"},"kind":"repost","post_id":"2099592329845698922","post_url":"https://x.com/i/status/2099592329845698922","posted_at":"2026-09-14T20:13:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TrustTheVoid","id":"86815437","name":"Christopher Brown"},"kind":"original","post_id":"2099591429546783057","post_url":"https://x.com/i/status/2099591429546783057","posted_at":"2026-09-14T20:09:39+00:00"},"quotes":"https://x.com/i/status/2099591429546783057","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"waitbutwhy","id":"1282121312","name":"Tim Urban"},"kind":"repost","post_id":"2099592329845698922","post_url":"https://x.com/i/status/2099592329845698922","posted_at":"2026-09-14T20:13:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TrustTheVoid","id":"86815437","name":"Christopher Brown"},"kind":"reply","post_id":"2099591429546783057","post_url":"https://x.com/i/status/2099591429546783057","posted_at":"2026-09-14T20:09:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2099589731256304054"},"quotes":"https://x.com/i/status/2099591429546783057","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > It
@@ -80522,6 +80522,8 @@
 
 <!-- radar-text quote_post.text -->
 > @waitbutwhy Or have lived through many other moral panics involving new technologies.
+
+**Reply to** · <https://x.com/i/status/2099589731256304054>
 
 ## [@KatjaGrace · 2026-09-14T20:37:13+00:00](<https://x.com/i/status/2099598366653247574>)
 
@@ -83821,10 +83823,12 @@
 
 ## [@libpol_org · 2026-09-20T02:30:28+00:00](<https://x.com/i/status/2101499203046306224>)
 
-<!-- radar-post {"author":{"handle":"libpol_org","id":"1671342543810748417","name":"libpol.org"},"kind":"repost","post_id":"2101499203046306224","post_url":"https://x.com/i/status/2101499203046306224","posted_at":"2026-09-20T02:30:28+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"libpol_org","id":"1671342543810748417","name":"libpol.org"},"kind":"repost","post_id":"2101499203046306224","post_url":"https://x.com/i/status/2101499203046306224","posted_at":"2026-09-20T02:30:28+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101441574194532391","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @Plinz I am confused as to how you or anyone could have thought Anthropic leadership would have likely faked one of their employees quitting to create a PR manipulation campaign, with no evidence, with enough confidence to publicly tweet about it, written plainly as if it were fact.
+
+**Reply to** · <https://x.com/i/status/2101441574194532391>
 
 **Reposted by** @So8res · repost time unknown
 
