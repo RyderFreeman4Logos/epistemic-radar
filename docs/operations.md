@@ -73,6 +73,10 @@ one Markdown file per date under `posts/`, plus a date index, a small JSON catal
 The publisher checkout is `~/.local/state/epistemic-radar/publish`. Raw responses,
 retry state and DA09 working snapshots stay with the producer.
 
+Install `systemd/epistemic-radar-corpus.timer` in the user systemd directory.
+It waits two minutes after each publish run finishes before starting the next
+one. Each run commits changed archive files and pushes unpublished commits.
+
 The publish scope combines `radar-watch-keys.txt` with the optional
 `radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. The
 backfill retry service uses the original watch list through December 6 and

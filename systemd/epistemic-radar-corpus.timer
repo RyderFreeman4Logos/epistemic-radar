@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh Epistemic Radar while the collector is running
+
+[Timer]
+OnStartupSec=5min
+OnUnitInactiveSec=2min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target
