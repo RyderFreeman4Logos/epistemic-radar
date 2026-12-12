@@ -191069,6 +191069,46 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@0xWhiteMage · 2026-12-12T10:19:51+00:00](<https://x.com/i/status/2131695518938177962>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":682,"id":"2131691326437781504","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZVJ95sa8AAmQ-3.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZVJ95sa8AAmQ-3.mp4","width":868}],"post_id":"2131695518938177962","post_url":"https://x.com/i/status/2131695518938177962","posted_at":"2026-12-12T10:19:51+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 𝗚𝗕𝟭𝟬 𝗦𝘆𝘀𝘁𝗲𝗺 𝗢𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗿 𝘃𝟬.𝟮 𝗶𝘀 𝗼𝘂𝘁.
+>
+> @CoinUpBTC says his models load up 11x faster since he ran v0.1 on his Spark.
+>
+> One command applies the whole GB10 cheat sheet for you, and v0.2 makes it safe to stop halfway. A lot of it is your feedback ⤵️
+>
+> 𝗦𝗮𝗳𝗲𝗿:
+> &gt; Ctrl+C no longer dumps a Python error. Mid-apply, it stops and tries to undo that run
+> &gt; Undo puts back the values you had before, clocks and files included
+> &gt; Firmware failures no longer pass silently
+> &gt; A failed self-update leaves your current install alone
+> &gt; Every push to main gets a RepoBeagle safety scan, with a ✅ green public badge
+>
+> 𝗘𝗮𝘀𝗶𝗲𝗿:
+> &gt; Setup checks for a new version and asks before installing anything
+> &gt; Firmware metadata refresh stays on, once a day at 06:00 or a time you pick
+>
+> 𝗧𝗵𝗮𝗻𝗸 𝘆𝗼𝘂:
+> &gt; @javierbits for reporting the Ctrl+C crash on GitHub &amp; for recommending RepoBeagle
+> &gt; @MrPeterLMorris for catching that the firmware refresh timer was off, and the once-a-morning idea
+> &gt; @MohakBajaj5 for asking whether undo restores your own values
+> &gt; The README now credits the source behind every tweak
+>
+> 𝗙𝗿𝗼𝗺 𝘆𝗼𝘂𝗿 𝗯𝗼𝘅𝗲𝘀:
+> &gt; @FT_IOxCS measured 10x sequential reads with read-ahead on four Sparks
+>
+> 𝗔𝗹𝗿𝗲𝗮𝗱𝘆 𝗳𝗶𝘅𝗲𝗱 𝗳𝗼𝗿 𝘃𝟬.𝟯:
+> &gt; aoeu10 on GitHub showed earlyoom's 5% RAM threshold can kill login helpers during big model runs. The fix is on the v0.3 branch.
+>
+> What should I tackle further in v0.3? 🤔
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media** · <https://video.twimg.com/tweet_video/HZVJ95sa8AAmQ-3.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZVJ95sa8AAmQ-3.jpg>
+
 ## [@Kenntnis22 · 2026-12-12T11:08:56+00:00](<https://x.com/i/status/2131707871775662250>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":136.174,"format":"video/mp4","height":1080,"id":"2131707505025634304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131707505025634304/img/RfSYd6mJ911vvTVO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131707505025634304/vid/avc1/1920x1080/TkyI8MQwNAl2ryma.mp4","width":1920}],"post_id":"2131707871775662250","post_url":"https://x.com/i/status/2131707871775662250","posted_at":"2026-12-12T11:08:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/BPPzysAncq"],"media":[{"duration":44.837,"format":"video/mp4","height":1920,"id":"2131518636992901120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4","width":1080}],"post_id":"2131598667777761373","post_url":"https://x.com/i/status/2131598667777761373","posted_at":"2026-12-12T03:55:00+00:00"},"quotes":"https://x.com/i/status/2131598667777761373","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
