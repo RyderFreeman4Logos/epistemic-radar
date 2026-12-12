@@ -95349,10 +95349,12 @@
 
 ## [@KelseyTuoc · 2026-10-08T18:50:03+00:00](<https://x.com/i/status/2108268703045521867>)
 
-<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2108268703045521867","post_url":"https://x.com/i/status/2108268703045521867","posted_at":"2026-10-08T18:50:03+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2108268703045521867","post_url":"https://x.com/i/status/2108268703045521867","posted_at":"2026-10-08T18:50:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2108268425655222551","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > This obviously makes it so that when OpenAI announces they're conducting an external investigation with regulators or auditors, everyone working with those regulators and auditors understands they'll be fired if the auditors or regulators learn too much.
+
+**Reply to** · <https://x.com/i/status/2108268425655222551>
 
 **Reposted by** @DKokotajlo · repost time unknown
 
