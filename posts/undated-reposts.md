@@ -10468,7 +10468,7 @@
 
 ## [@AnthropicAI · 2024-06-20T14:03:06+00:00](<https://x.com/i/status/1803790681971859473>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["http://claude.ai","https://t.co/ow77Jh7ebO","https://t.co/uLbS2JMEK9"],"media":[{"duration":76.633,"format":"video/mp4","height":360,"id":"1803787755039653888","thumbnail_url":"https://pbs.twimg.com/media/G6njQPwaAAA-VN9.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1803787755039653888/pu/vid/avc1/1920x1080/HCKvotgatUZl5vkA.mp4","width":640}],"post_id":"1803790681971859473","post_url":"https://x.com/i/status/1803790681971859473","posted_at":"2024-06-20T14:03:06+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["http://claude.ai","https://t.co/ow77Jh7ebO","https://t.co/uLbS2JMEK9"],"media":[{"duration":76.633,"format":"video/mp4","height":360,"id":"1803787755039653888","thumbnail_url":"https://pbs.twimg.com/media/G6njQPwaAAA-VN9.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1803787755039653888/pu/vid/avc1/1920x1080/HCKvotgatUZl5vkA.mp4","width":640}],"post_id":"1803790681971859473","post_url":"https://x.com/i/status/1803790681971859473","posted_at":"2024-06-20T14:03:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1803790676988920098","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > We're also launching a preview of Artifacts on https://t.co/uLbS2JMEK9.
@@ -10476,6 +10476,8 @@
 > You can ask Claude to generate docs, code, mermaid diagrams, vector graphics, or even simple games.
 >
 > Artifacts appear next to your chat, letting you see, iterate, and build on your creations in real-time. https://t.co/ow77Jh7ebO
+
+**Reply to** · <https://x.com/i/status/1803790676988920098>
 
 **Reposted by** @AvitalBalwit · repost time unknown
 
@@ -12942,12 +12944,14 @@
 
 ## [@AnthropicAI · 2024-10-22T15:06:34+00:00](<https://x.com/i/status/1848742752403476488>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/eK0UCGEozm"],"media":[{"duration":183.016,"format":"video/mp4","height":1080,"id":"1848736846877974528","thumbnail_url":"https://pbs.twimg.com/media/GagZkbPW4AAWiMF.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1848736846877974528/pu/vid/avc1/1920x1080/1Jyk17z9w9LdvORq.mp4","width":1920}],"post_id":"1848742752403476488","post_url":"https://x.com/i/status/1848742752403476488","posted_at":"2024-10-22T15:06:34+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/eK0UCGEozm"],"media":[{"duration":183.016,"format":"video/mp4","height":1080,"id":"1848736846877974528","thumbnail_url":"https://pbs.twimg.com/media/GagZkbPW4AAWiMF.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1848736846877974528/pu/vid/avc1/1920x1080/1Jyk17z9w9LdvORq.mp4","width":1920}],"post_id":"1848742752403476488","post_url":"https://x.com/i/status/1848742752403476488","posted_at":"2024-10-22T15:06:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1848742747626226146","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
 
 <!-- radar-text text -->
 > We've built an API that allows Claude to perceive and interact with computer interfaces.
 >
 > This API enables Claude to translate prompts into computer commands. Developers can use it to automate repetitive tasks, conduct testing and QA, and perform open-ended research. https://t.co/eK0UCGEozm
+
+**Reply to** · <https://x.com/i/status/1848742747626226146>
 
 **Reposted by** @AvitalBalwit · repost time unknown
 
@@ -53094,7 +53098,7 @@
 
 ## [@trq212 · 2026-06-02T20:26:32+00:00](<https://x.com/i/status/2061907337154367865>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2061850535708483585","modified_at":"1970-01-01T00:00:00.000Z","title":"A harness for every task: dynamic workflows in Claude Code "},"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","links":["https://t.co/R6exTuF7P8"],"post_id":"2061907337154367865","post_url":"https://x.com/i/status/2061907337154367865","posted_at":"2026-06-02T20:26:32+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-06-02T20:26:32.000Z","id":"2061850535708483585","modified_at":"2026-06-02T20:26:32.000Z","title":"A harness for every task: dynamic workflows in Claude Code "},"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","links":["https://t.co/R6exTuF7P8"],"post_id":"2061907337154367865","post_url":"https://x.com/i/status/2061907337154367865","posted_at":"2026-06-02T20:26:32+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/R6exTuF7P8
@@ -57254,7 +57258,7 @@
 
 ## [@EngramLab · 2026-06-23T17:01:29+00:00](<https://x.com/i/status/2069465879696576844>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2069463677733142528","modified_at":"1970-01-01T00:00:00.000Z","title":"Introducing Engram: Scaling compute on your context"},"author":{"handle":"EngramLab","id":"2048097880880349184","name":"Engram"},"kind":"repost","links":["https://t.co/CGIef5lIBI"],"post_id":"2069465879696576844","post_url":"https://x.com/i/status/2069465879696576844","posted_at":"2026-06-23T17:01:29+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-06-23T17:01:29.000Z","id":"2069463677733142528","modified_at":"2026-06-23T17:01:29.000Z","title":"Introducing Engram: Scaling compute on your context"},"author":{"handle":"EngramLab","id":"2048097880880349184","name":"Engram"},"kind":"repost","links":["https://t.co/CGIef5lIBI"],"post_id":"2069465879696576844","post_url":"https://x.com/i/status/2069465879696576844","posted_at":"2026-06-23T17:01:29+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/CGIef5lIBI
@@ -191583,6 +191587,19 @@
 **Links** · <https://t.co/XmUQElQB2i>
 
 **Media** · <https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>
+
+## [@macncrash · 2026-12-12T19:51:57+00:00](<https://x.com/i/status/2131839491795218689>)
+
+<!-- radar-post {"author":{"handle":"macncrash","id":"2055326963791757312","name":"Joshua"},"kind":"repost","links":["https://t.co/ncz5Tg6n8i"],"media":[{"height":1980,"id":"2131839302476627968","type":"photo","url":"https://pbs.twimg.com/media/HZXQjPZWAAA4wll.jpg","width":3138}],"post_id":"2131839491795218689","post_url":"https://x.com/i/status/2131839491795218689","posted_at":"2026-12-12T19:51:57+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This is just the beginning 👇   Cc: @Blackwellboy https://t.co/ncz5Tg6n8i
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/ncz5Tg6n8i>
+
+**Media** · <https://pbs.twimg.com/media/HZXQjPZWAAA4wll.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
