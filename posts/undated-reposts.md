@@ -52156,7 +52156,7 @@
 
 ## [@VoidAsuka · 2026-05-28T11:43:29+00:00](<https://x.com/i/status/2059963769804214506>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2059959528138194944","modified_at":"1970-01-01T00:00:00.000Z","title":"Data Isn't Scarce. Your Imagination Is."},"author":{"handle":"VoidAsuka","id":"2758050649","name":"Asuka Zheng🦭"},"kind":"repost","links":["https://t.co/yq5olSrJoV"],"post_id":"2059963769804214506","post_url":"https://x.com/i/status/2059963769804214506","posted_at":"2026-05-28T11:43:29+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-05-28T11:43:29.000Z","id":"2059959528138194944","modified_at":"2026-05-28T11:43:29.000Z","title":"Data Isn't Scarce. Your Imagination Is."},"author":{"handle":"VoidAsuka","id":"2758050649","name":"Asuka Zheng🦭"},"kind":"repost","links":["https://t.co/yq5olSrJoV"],"post_id":"2059963769804214506","post_url":"https://x.com/i/status/2059963769804214506","posted_at":"2026-05-28T11:43:29+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/yq5olSrJoV
@@ -168223,10 +168223,12 @@
 
 ## [@davidshor · 2026-12-01T12:20:39+00:00](<https://x.com/i/status/2127739651842826560>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/xkCVLgyUtO"],"media":[{"height":1086,"id":"2127739645131661313","type":"photo","url":"https://pbs.twimg.com/media/HYc_7xqWoAEpxES.jpg","width":1320},{"height":2048,"id":"2127739645102284801","type":"photo","url":"https://pbs.twimg.com/media/HYc_7xjWYAEDV3v.jpg","width":1168}],"post_id":"2127739651842826560","post_url":"https://x.com/i/status/2127739651842826560","posted_at":"2026-12-01T12:20:39+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/xkCVLgyUtO"],"media":[{"height":1086,"id":"2127739645131661313","type":"photo","url":"https://pbs.twimg.com/media/HYc_7xqWoAEpxES.jpg","width":1320},{"height":2048,"id":"2127739645102284801","type":"photo","url":"https://pbs.twimg.com/media/HYc_7xjWYAEDV3v.jpg","width":1168}],"post_id":"2127739651842826560","post_url":"https://x.com/i/status/2127739651842826560","posted_at":"2026-12-01T12:20:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2127485239639568805","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > @mattparlmer I really am pretty skeptical that this is what any of the boring center right think tank guys thought would happen https://t.co/xkCVLgyUtO
+
+**Reply to** · <https://x.com/i/status/2127485239639568805>
 
 **Reposted by** @tszzl · repost time unknown
 
@@ -190161,6 +190163,22 @@
 **Links** · <https://t.co/QuGJdqIdHZ> · <https://www.youtube.com/watch?v=yXDQ3dKVqxc&amp;t=3995s>
 
 **Media** · <https://video.twimg.com/amplify_video/2131359092199632896/vid/avc1/960x720/SGK9VPyxbP1E80BM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131359092199632896/img/NBp8js2ypONma92U.jpg> · <https://www.youtube.com/embed/yXDQ3dKVqxc> · <https://img.youtube.com/vi/yXDQ3dKVqxc/maxresdefault.jpg>
+
+## [@guoguang_wu · 2026-12-11T21:51:33+00:00](<https://x.com/i/status/2131507203400241496>)
+
+<!-- radar-post {"author":{"handle":"guoguang_wu","id":"1575726731574378496","name":"Guoguang Wu / 吴国光"},"kind":"repost","post_id":"2131507203400241496","post_url":"https://x.com/i/status/2131507203400241496","posted_at":"2026-12-11T21:51:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xuguang1989","id":"89658016","name":"鄭旭光"},"kind":"original","post_id":"2131408438957637906","post_url":"https://x.com/i/status/2131408438957637906","posted_at":"2026-12-11T15:19:06+00:00"},"quotes":"https://x.com/i/status/2131408438957637906","repost_time":null,"reposted_by":[{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"}]} -->
+
+<!-- radar-text text -->
+> 谁记得他及其前任为任何中华人民共和国公民的悲剧遭遇发过声吗？
+
+**Quote** · <https://x.com/i/status/2131408438957637906>
+
+**Reposted by** @Ansel_Flipradio · repost time unknown
+
+**Quoted post** · @xuguang1989
+
+<!-- radar-text quote_post.text -->
+> 中华人民共和国国家主席习近平至今没有为中华人民共和国公民梁杰财发声  。
 
 ## [@thinkymachines · 2026-12-11T22:12:08+00:00](<https://x.com/i/status/2131512385060155713>)
 
