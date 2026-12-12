@@ -159591,7 +159591,7 @@
 
 ## [@JakeMendel99 · 2026-11-26T01:57:02+00:00](<https://x.com/i/status/2125770773948412267>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2125770773948412267","post_url":"https://x.com/i/status/2125770773948412267","posted_at":"2026-11-26T01:57:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"catherineols","id":"149627584","name":"Catherine Olsson"},"kind":"original","post_id":"2125699270858948887","post_url":"https://x.com/i/status/2125699270858948887","posted_at":"2026-11-25T21:12:54+00:00"},"quotes":"https://x.com/i/status/2125699270858948887","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2125770773948412267","post_url":"https://x.com/i/status/2125770773948412267","posted_at":"2026-11-26T01:57:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"catherineols","id":"149627584","name":"Catherine Olsson"},"kind":"reply","post_id":"2125699270858948887","post_url":"https://x.com/i/status/2125699270858948887","posted_at":"2026-11-25T21:12:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125643713934479443"},"quotes":"https://x.com/i/status/2125699270858948887","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Race race race! (to the top)
@@ -159604,6 +159604,8 @@
 
 <!-- radar-text quote_post.text -->
 > @NathanpmYoung I expressed support for a perplexity chart response and made sure I know who is DRI for any response. In my view the release by @merettm is a clear Race To The Top move and I am grateful for it! I don’t think there’s any 5D chess. Progress towards healthy pacing is very important
+
+**Reply to** · <https://x.com/i/status/2125643713934479443>
 
 ## [@Kenntnis22 · 2026-11-26T02:00:02+00:00](<https://x.com/i/status/2125771529669530083>)
 
