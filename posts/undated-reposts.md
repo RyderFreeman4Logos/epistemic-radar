@@ -172960,7 +172960,7 @@
 
 ## [@kevinxu · 2026-12-03T23:43:02+00:00](<https://x.com/i/status/2128636157198217512>)
 
-<!-- radar-post {"author":{"handle":"kevinxu","id":"16003691","name":"Kevin Xu"},"kind":"repost","post_id":"2128636157198217512","post_url":"https://x.com/i/status/2128636157198217512","posted_at":"2026-12-03T23:43:02+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"kevinxu","id":"16003691","name":"Kevin Xu"},"kind":"repost","post_id":"2128636157198217512","post_url":"https://x.com/i/status/2128636157198217512","posted_at":"2026-12-03T23:43:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128636154316751344","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > High signal, niche following (21)
@@ -172985,6 +172985,8 @@
 > - @OneNickADay
 > - @wintersthoughts
 > - @NexusCoOfficial
+
+**Reply to** · <https://x.com/i/status/2128636154316751344>
 
 **Reposted by** @damnang2 · repost time unknown
 
@@ -179584,12 +179586,14 @@
 
 ## [@alsamahi · 2026-12-07T09:02:48+00:00](<https://x.com/i/status/2129864187920998543>)
 
-<!-- radar-post {"author":{"handle":"alsamahi","id":"105447965","name":"Al Samahi"},"kind":"repost","links":["https://t.co/5BLcDuAdhB","https://x.com/0xBakeer/status/2129144309106573620"],"post_id":"2129864187920998543","post_url":"https://x.com/i/status/2129864187920998543","posted_at":"2026-12-07T09:02:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129144309106573620","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+<!-- radar-post {"author":{"handle":"alsamahi","id":"105447965","name":"Al Samahi"},"kind":"repost","links":["https://t.co/5BLcDuAdhB","https://x.com/0xBakeer/status/2129144309106573620"],"post_id":"2129864187920998543","post_url":"https://x.com/i/status/2129864187920998543","posted_at":"2026-12-07T09:02:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129144309106573620","reply_context":"link_only","reply_to":"https://x.com/i/status/2129864004587896959","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
 
 <!-- radar-text text -->
 > 2. Qwen4-35B-A3B creates incredibly clean voxel structures in a single shot.
 >
 > https://t.co/5BLcDuAdhB
+
+**Reply to** · <https://x.com/i/status/2129864004587896959>
 
 **Quote** · <https://x.com/i/status/2129144309106573620>
 
