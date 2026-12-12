@@ -87858,7 +87858,7 @@
 
 ## [@whyyoutouzhele · 2026-09-27T04:40:00+00:00](<https://x.com/i/status/2104068514441265300>)
 
-<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/e3kKlHT0bV","https://t.co/eryfOZZThK","https://x.com/whyyoutouzhele/status/2104063481544654958"],"media":[{"height":1152,"id":"2104066442551582720","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBwbYAAAOjg.jpg","width":2048},{"height":1152,"id":"2104066442551574528","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBwbQAAH5p8.jpg","width":2048},{"height":1152,"id":"2104066442564083712","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBzaIAAWXxx.jpg","width":2048},{"duration":32.229,"format":"video/mp4","height":720,"id":"2104066442597740544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104066442597740544/img/0phZVUbVD0yZKpln.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104066442597740544/vid/avc1/1280x720/sJ63ce8wJxrUnZni.mp4","width":1280}],"post_id":"2104068514441265300","post_url":"https://x.com/i/status/2104068514441265300","posted_at":"2026-09-27T04:40:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2104063481544654958","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/e3kKlHT0bV","https://t.co/eryfOZZThK","https://x.com/whyyoutouzhele/status/2104063481544654958"],"media":[{"height":1152,"id":"2104066442551582720","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBwbYAAAOjg.jpg","width":2048},{"height":1152,"id":"2104066442551574528","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBwbQAAH5p8.jpg","width":2048},{"height":1152,"id":"2104066442564083712","type":"photo","url":"https://pbs.twimg.com/media/HTMlSBzaIAAWXxx.jpg","width":2048},{"duration":32.229,"format":"video/mp4","height":720,"id":"2104066442597740544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104066442597740544/img/0phZVUbVD0yZKpln.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104066442597740544/vid/avc1/1280x720/sJ63ce8wJxrUnZni.mp4","width":1280}],"post_id":"2104068514441265300","post_url":"https://x.com/i/status/2104068514441265300","posted_at":"2026-09-27T04:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/wWxH6Q56Ra","https://x.com/whyyoutouzhele/status/2103560169959633377"],"media":[{"duration":520.119,"format":"video/mp4","height":360,"id":"2104062678402785280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104062678402785280/img/OaJ7O4IPnz18DuM-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104062678402785280/vid/avc1/640x360/_xBDb3K6O7jN_Rbq.mp4","width":640}],"post_id":"2104063481544654958","post_url":"https://x.com/i/status/2104063481544654958","posted_at":"2026-09-27T04:20:00+00:00"},"quotes":"https://x.com/i/status/2104063481544654958","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 视频中，一名黑衣女子对多名抗议者面部喷洒辣椒喷雾。
@@ -87872,6 +87872,18 @@
 **Links** · <https://t.co/e3kKlHT0bV> · <https://t.co/eryfOZZThK> · <https://x.com/whyyoutouzhele/status/2104063481544654958>
 
 **Media** · <https://pbs.twimg.com/media/HTMlSBwbYAAAOjg.jpg> · <https://pbs.twimg.com/media/HTMlSBwbQAAH5p8.jpg> · <https://pbs.twimg.com/media/HTMlSBzaIAAWXxx.jpg> · <https://video.twimg.com/amplify_video/2104066442597740544/vid/avc1/1280x720/sJ63ce8wJxrUnZni.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2104066442597740544/img/0phZVUbVD0yZKpln.jpg>
+
+**Quoted post** · @whyyoutouzhele
+
+<!-- radar-text quote_post.text -->
+> 习近平访美第二天，史密森尼学会外冲突视频。其中手持麦克风的组织者被指为陈善庄。
+>
+> 一篇《纽约时报》2024年12月的调查报道称陈为“布鲁克林之王”。报道揭露，陈善庄早年曾参与黑帮帮派活动，并因走私人口、贩毒及敲诈勒索等重罪在美入狱，后作为联邦合作证人获释。近年来，他以美国亚裔社团联合总会（BRACE）等机构负责人的身份活跃于纽政治圈，既是纽约政客获取华人选票与筹款的重要撮合人，也是受邀参加中国全国政协同胞代表大会的“爱国侨领”，频繁在海外政治集会与游行中扮演核心动员角色。
+> https://t.co/wWxH6Q56Ra
+
+**Links** · <https://t.co/wWxH6Q56Ra> · <https://x.com/whyyoutouzhele/status/2103560169959633377>
+
+**Media** · <https://video.twimg.com/amplify_video/2104062678402785280/vid/avc1/640x360/_xBDb3K6O7jN_Rbq.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2104062678402785280/img/OaJ7O4IPnz18DuM-.jpg>
 
 ## [@kunchenguid · 2026-09-27T04:41:23+00:00](<https://x.com/i/status/2104068862564344034>)
 
