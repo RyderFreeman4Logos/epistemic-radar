@@ -31706,7 +31706,7 @@
 
 ## [@scottbelsky · 2025-12-29T13:57:38+00:00](<https://x.com/i/status/2005639350554407187>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2005638678446567425","modified_at":"1970-01-01T00:00:00.000Z","title":"12 Outlooks for the Future/2026+ "},"author":{"handle":"scottbelsky","id":"15698507","name":"scott belsky"},"kind":"repost","links":["https://t.co/1fnS4oxAz3"],"post_id":"2005639350554407187","post_url":"https://x.com/i/status/2005639350554407187","posted_at":"2025-12-29T13:57:38+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+<!-- radar-post {"article":{"created_at":"2025-12-29T13:57:38.000Z","id":"2005638678446567425","modified_at":"2025-12-29T13:57:38.000Z","title":"12 Outlooks for the Future/2026+ "},"author":{"handle":"scottbelsky","id":"15698507","name":"scott belsky"},"kind":"repost","links":["https://t.co/1fnS4oxAz3"],"post_id":"2005639350554407187","post_url":"https://x.com/i/status/2005639350554407187","posted_at":"2025-12-29T13:57:38+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/1fnS4oxAz3
