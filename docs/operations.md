@@ -89,6 +89,12 @@ it asks Git to pack loose objects in the private local checkout when the
 count reaches 512. Git drops redundant loose copies on a later maintenance
 pass. The task runs under the same publication lock.
 
+On resume, the collector can see new posts on the last page of a previous
+scan. The publisher also reads these Fx responses from the saved overlap
+digest of a finished attempt or its first page. It verifies their bytes and
+merges duplicate posts by ID. Only the original page checkpoints contribute
+to homepage coverage and complete-window counts.
+
 The publisher keeps a private, compressed replay checkpoint next to its
 checkout at `~/.local/state/epistemic-radar/publish.replay.gz`. It rechecks
 the size and SHA-256 of every input page, parses new pages and rebuilds the

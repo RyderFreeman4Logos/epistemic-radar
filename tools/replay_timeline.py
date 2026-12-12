@@ -108,19 +108,41 @@ def read_pages(archive, starts, end, *, coverage=False):
         SELECT local_date,count(*),sum(postclose OR open_head),sum(state='complete' AND postclose)
         FROM heads GROUP BY local_date
     """
+    # On resume the collector re-reads one page. It stores that response in
+    # overlap_raw without counting it as a new page. A terminal attempt can
+    # clear its cursor, but the first normal page retains the same reference.
+    # Only the original page checkpoints above establish homepage coverage.
     sql = f"""
         WITH windows AS MATERIALIZED (
-            SELECT w.id,approved.value AS start,
+            SELECT w.id,approved.value AS start,approved.key AS watch_key,
+                json_extract(w.manifest,'$.watch.key') AS owner,
                 coalesce(json_extract(r.identity,'$.user_id'),json_extract(b.identity,'$.user_id')) AS actor
             {approved_windows}
             LEFT JOIN daily_account_resolutions r ON b.watch_key=r.watch_key
+        ), resumes AS (
+            SELECT w.actor,w.start,coalesce(p.cursor,a.cursor) AS cursor
+            FROM windows w CROSS JOIN daily_attempts a ON a.window_id=w.id
+            LEFT JOIN daily_pages p ON p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=1
+            WHERE w.watch_key=w.owner AND a.finished_at IS NOT NULL
+              AND json_extract(a.watch,'$.key')=w.watch_key
+              AND json_extract(a.watch,'$.provider')='x'
+              AND coalesce(json_extract(a.watch,'$.user_id'),w.actor)=w.actor
+        ), overlaps AS MATERIALIZED (
+            SELECT DISTINCT actor,start,json_extract(cursor,'$.overlap_raw') AS digest
+            FROM resumes
+            WHERE json_extract(cursor,'$.provider')='fx-twitter-v2'
+              AND json_extract(cursor,'$.version')=1 AND json_type(cursor,'$.scan')='object'
+              AND json_type(cursor,'$.overlap_raw')='text'
         )
-        SELECT DISTINCT w.actor,
+        SELECT w.actor,
             json_extract(p.evidence,'$.page.raw_digest'), json_extract(p.evidence,'$.page.raw_bytes'),
             w.start
         FROM windows w CROSS JOIN daily_pages p ON p.window_id=w.id
         WHERE json_extract(p.evidence,'$.provider')='fx-twitter-v2'
           AND json_extract(p.evidence,'$.page.http_status')=200
+        UNION
+        SELECT o.actor,o.digest,b.size,o.start
+        FROM overlaps o LEFT JOIN blobs b ON b.digest=o.digest
     """
     started = monotonic()
     with closing(sqlite3.connect(archive.as_uri() + "?mode=ro", uri=True, timeout=5)) as db:

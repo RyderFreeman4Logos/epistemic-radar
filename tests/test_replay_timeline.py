@@ -215,15 +215,87 @@ class TimelineReplayTest(unittest.TestCase):
         self.assertNotIn(b"![img]", rendered)
         self.assertTrue(all(not line.endswith((b" ", b"\t")) for line in rendered.split(b"\n")))
 
+    def test_fx_overlap_replay_recovers_posts_without_claiming_another_head(self):
+        stamp = int(datetime.fromisoformat("2026-12-01T18:00:00+00:00").timestamp())
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            archive = folder / "archive.sqlite"
+            blobs = folder / "blobs"
+            blobs.mkdir()
+            keys = folder / "watch"
+            keys.write_text("approved\n")
+            with sqlite3.connect(archive) as db:
+                db.executescript("""
+                CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest);
+                CREATE TABLE daily_attempts (window_id,attempt,started_at,finished_at,watch,cursor);
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence,cursor);
+                CREATE TABLE daily_watch_bindings (account_id,watch_key,identity);
+                CREATE TABLE daily_account_resolutions (watch_key,identity);
+                CREATE TABLE blobs (digest PRIMARY KEY,size);
+                INSERT INTO daily_watch_bindings VALUES ('a','approved','{"user_id":"123"}');
+                INSERT INTO daily_windows VALUES ('w','a','2026-12-01',1,'failed',
+                    'America/Los_Angeles','{"watch":{"key":"approved"}}');
+                """)
+
+                def page(*ids):
+                    raw = json.dumps({"code": 200, "cursor": {"bottom": "next"}, "results": [
+                        {"id": i, "author": {"id": "456" if i == "9" else "123", "protected": i == "8"},
+                         "created_timestamp": stamp, "text": "public post " + i} for i in ids]}).encode()
+                    h = digest(raw)
+                    db.execute("INSERT INTO blobs VALUES (?,?)", (h, len(raw)))
+                    (blobs / h).write_bytes(raw)
+                    return h, len(raw)
+
+                def cursor(h, provider="fx-twitter-v2", version=1):
+                    return json.dumps({"provider": provider, "version": version, "scan": {}, "overlap_raw": h})
+
+                def attempt(at, value, key="approved", finished=2, actor="123"):
+                    watch = json.dumps({"key": key, "provider": "x", "user_id": actor})
+                    db.execute("INSERT INTO daily_attempts VALUES ('w',?,1,?,?,?)", (at, finished, watch, value))
+
+                normal, size = page("1")
+                overlap, _ = page("1", "2", "8", "9")
+                resumed, _ = page("3")
+                invalid, _ = page("4")
+                attempt(1, None)  # The final attempt cleared its cursor. Page one retained it.
+                evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, "request_cursor": "next",
+                            "raw_digest": normal, "raw_bytes": size}}
+                db.execute("INSERT INTO daily_pages VALUES ('w',1,1,?,?)", (json.dumps(evidence), cursor(overlap)))
+                attempt(2, cursor(resumed))  # No normal page after the overlap.
+                attempt(3, cursor(normal))
+                attempt(4, cursor(resumed))
+                attempt(5, cursor(invalid, provider="other"))
+                attempt(6, cursor(invalid), key="not-approved")
+                attempt(7, cursor(invalid, version=2))
+                attempt(8, cursor(invalid), finished=None)
+                attempt(9, cursor(invalid), actor="456")
+
+            out = folder / "compact"
+            cache = folder / "verified.gz"
+            with patch.object(replay_timeline, "load_page", wraps=load_page) as parse:
+                replay_timeline.run(archive, keys, out, compact=True, checkpoint=cache)
+                rows = read_rows((out / "2026-12-01.md").read_bytes())
+                self.assertEqual([r["post_id"] for r in rows], ["1", "2", "3"])
+                self.assertEqual(parse.call_count, 3)
+            catalog = json.loads((out / "catalog.json").read_text())
+            day = next(d for d in catalog["days"] if d["date"] == "2026-12-01")
+            self.assertEqual(day["coverage"], {"windows": 1, "verified_heads": 0, "complete_windows": 0})
+            blob = blobs / resumed
+            blob.write_bytes(blob.read_bytes().replace(b"public", b"broken"))
+            with self.assertRaisesRegex(ValueError, "unreadable"):
+                replay_timeline.run(archive, keys, out, compact=True, checkpoint=cache)
+
+
     def test_closed_day_coverage_needs_a_postclose_head_with_an_explicit_null_cursor(self):
         with TemporaryDirectory() as tmp:
             archive = Path(tmp) / "archive.sqlite"
             with sqlite3.connect(archive) as db:
                 db.executescript("""
                 CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest);
-                CREATE TABLE daily_attempts (window_id,attempt,started_at);
-                CREATE TABLE daily_pages (window_id,attempt,page,evidence);
+                CREATE TABLE daily_attempts (window_id,attempt,started_at,finished_at,watch,cursor);
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence,cursor);
                 CREATE TABLE daily_watch_bindings (account_id,watch_key,identity);
+                CREATE TABLE blobs (digest PRIMARY KEY,size);
                 CREATE TABLE daily_account_resolutions (watch_key,identity);
                 INSERT INTO daily_watch_bindings VALUES ('a','approved','{"user_id":"1"}');
                 """)
@@ -234,9 +306,9 @@ class TimelineReplayTest(unittest.TestCase):
                         ("live", "2026-12-08", 99, {"request_cursor": None})):
                     db.execute("INSERT INTO daily_windows VALUES(?,'a',?,100,'complete',?,?)",
                                (identity, day, replay_timeline.TIMEZONE, '{"watch":{"key":"approved"}}'))
-                    db.execute("INSERT INTO daily_attempts VALUES(?,1,?)", (identity, started))
+                    db.execute("INSERT INTO daily_attempts VALUES(?,1,?,NULL,NULL,NULL)", (identity, started))
                     evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, **cursor}}
-                    db.execute("INSERT INTO daily_pages VALUES(?,1,1,?)", (identity, json.dumps(evidence)))
+                    db.execute("INSERT INTO daily_pages VALUES(?,1,1,?,NULL)", (identity, json.dumps(evidence)))
             _, counts = replay_timeline.read_pages(archive, {"approved": date(2026, 11, 27)},
                                                    date(2026, 12, 8), coverage=True)
             self.assertEqual(counts, {
@@ -251,9 +323,10 @@ class TimelineReplayTest(unittest.TestCase):
                 db.executescript("""
                 CREATE TABLE daily_windows (id,account_id,local_date,utc_end,state,timezone,manifest,
                     UNIQUE(account_id,timezone,local_date));
-                CREATE TABLE daily_attempts (window_id,attempt,started_at,PRIMARY KEY(window_id,attempt));
-                CREATE TABLE daily_pages (window_id,attempt,page,evidence,PRIMARY KEY(window_id,attempt,page));
+                CREATE TABLE daily_attempts (window_id,attempt,started_at,finished_at,watch,cursor,PRIMARY KEY(window_id,attempt));
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence,cursor,PRIMARY KEY(window_id,attempt,page));
                 CREATE TABLE daily_watch_bindings (account_id,watch_key PRIMARY KEY,identity);
+                CREATE TABLE blobs (digest PRIMARY KEY,size);
                 CREATE TABLE daily_account_resolutions (watch_key PRIMARY KEY,identity);
                 INSERT INTO daily_watch_bindings VALUES ('a','general','{"user_id":"1"}');
                 INSERT INTO daily_watch_bindings VALUES ('a','extended','{"user_id":"2"}');
@@ -269,11 +342,11 @@ class TimelineReplayTest(unittest.TestCase):
                 for identity, account, day, zone, key in windows:
                     db.execute("INSERT INTO daily_windows VALUES (?,?,?,100,'complete',?,?)",
                                (identity, account, day, zone, json.dumps({"watch": {"key": key}})))
-                    db.execute("INSERT INTO daily_attempts VALUES (?,1,100)", (identity,))
+                    db.execute("INSERT INTO daily_attempts VALUES (?,1,100,NULL,NULL,NULL)", (identity,))
                     evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200,
                                 "request_cursor": None, "raw_digest": identity, "raw_bytes": 10}}
-                    db.execute("INSERT INTO daily_pages VALUES (?,1,1,?)", (identity, json.dumps(evidence)))
-                db.execute("INSERT INTO daily_pages SELECT window_id, attempt, 2, evidence FROM daily_pages")
+                    db.execute("INSERT INTO daily_pages VALUES (?,1,1,?,NULL)", (identity, json.dumps(evidence)))
+                db.execute("INSERT INTO daily_pages SELECT window_id, attempt, 2, evidence, cursor FROM daily_pages")
             pages, counts = replay_timeline.read_pages(
                 archive, {"general": date(2026, 11, 27), "extended": date(2026, 9, 11)}, date(2026, 12, 8),
                 coverage=True,
