@@ -174553,7 +174553,7 @@
 
 ## [@gaiyuyin · 2026-12-04T20:41:28+00:00](<https://x.com/i/status/2128952852198654033>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2128951404995948544","modified_at":"1970-01-01T00:00:00.000Z","title":"錢從哪裡來，先憲政還是先民主——台灣觀選筆記初稿"},"author":{"handle":"gaiyuyin","id":"243767844","name":"joseph shi 石清，加拿大鄉下人"},"kind":"repost","links":["https://t.co/LxRbYzSiTR","https://x.com/i/article/2128951404995948544"],"post_id":"2128952852198654033","post_url":"https://x.com/i/status/2128952852198654033","posted_at":"2026-12-04T20:41:28+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-04T20:41:28.000Z","id":"2128951404995948544","modified_at":"2026-12-04T20:41:28.000Z","title":"錢從哪裡來，先憲政還是先民主——台灣觀選筆記初稿"},"author":{"handle":"gaiyuyin","id":"243767844","name":"joseph shi 石清，加拿大鄉下人"},"kind":"repost","links":["https://t.co/LxRbYzSiTR","https://x.com/i/article/2128951404995948544"],"post_id":"2128952852198654033","post_url":"https://x.com/i/status/2128952852198654033","posted_at":"2026-12-04T20:41:28+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > #台灣觀選#高品質民主 https://t.co/LxRbYzSiTR
@@ -189709,6 +189709,19 @@
 **Links** · <https://t.co/SSRFXHgB1A>
 
 **Media** · <https://pbs.twimg.com/media/HZQlzwfXYAAgi6s.jpg>
+
+## [@limewire · 2026-12-11T14:31:56+00:00](<https://x.com/i/status/2131396569262129302>)
+
+<!-- radar-post {"author":{"handle":"limewire","id":"247358809","name":"LimeWire"},"kind":"repost","links":["https://t.co/V9fQqPN0Uy"],"media":[{"height":932,"id":"2131396425279770625","type":"photo","url":"https://pbs.twimg.com/media/HZQ9wZRWkAEeJq5.jpg","width":753}],"post_id":"2131396569262129302","post_url":"https://x.com/i/status/2131396569262129302","posted_at":"2026-12-11T14:31:56+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> JUST WOKE UP FROM A 16 YEAR COMA. WTF IS THIS SHIT https://t.co/V9fQqPN0Uy
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/V9fQqPN0Uy>
+
+**Media** · <https://pbs.twimg.com/media/HZQ9wZRWkAEeJq5.jpg>
 
 ## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
 
