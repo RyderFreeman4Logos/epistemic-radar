@@ -191526,6 +191526,21 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@CB_Cotton · 2026-12-12T17:34:42+00:00](<https://x.com/i/status/2131804954952335832>)
+
+<!-- radar-post {"author":{"handle":"CB_Cotton","id":"1858322876","name":"CB Cotton"},"kind":"repost","links":["https://t.co/XmUQElQB2i"],"media":[{"duration":73.568,"format":"video/mp4","height":1920,"id":"2131804480899276800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4","width":1080}],"post_id":"2131804954952335832","post_url":"https://x.com/i/status/2131804954952335832","posted_at":"2026-12-12T17:34:42+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> JACKY LIANG MURDER
+>
+> Jacky Liang rally in NYC pauses as crowd listens to someone singing the national anthem https://t.co/XmUQElQB2i
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Links** · <https://t.co/XmUQElQB2i>
+
+**Media** · <https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
