@@ -20585,12 +20585,17 @@
 
 ## [@PekingMike · 2025-05-02T10:39:07+00:00](<https://x.com/i/status/1918253917063852359>)
 
-<!-- radar-post {"author":{"handle":"PekingMike","id":"217304598","name":"Mike Forsythe  傅才德"},"kind":"repost","links":["https://t.co/H4gytQYyC9","https://www.nytimes.com/2025/05/02/opinion/china-radio-free-xi-trump.html"],"post_id":"1918253917063852359","post_url":"https://x.com/i/status/1918253917063852359","posted_at":"2025-05-02T10:39:07+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"PekingMike","id":"217304598","name":"Mike Forsythe  傅才德"},"kind":"repost","link_card":{"title":"Opinion | China Wants to Silence My Organization. Why Is Trump Doing It? (Published 2025)","url":"https://www.nytimes.com/2025/05/02/opinion/china-radio-free-xi-trump.html"},"links":["https://t.co/H4gytQYyC9","https://www.nytimes.com/2025/05/02/opinion/china-radio-free-xi-trump.html"],"post_id":"1918253917063852359","post_url":"https://x.com/i/status/1918253917063852359","posted_at":"2025-05-02T10:39:07+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Opinion | Trump Is Silencing Radio Free Asia. Now China Doesn’t Have To. - by ⁦@bayfang⁩ , fearless like her amazing reporters.  https://t.co/H4gytQYyC9
 
 **Reposted by** @ccjanetang · repost time unknown
+
+**Opinion | China Wants to Silence My Organization. Why Is Trump Doing It? (Published 2025)**
+
+<!-- radar-text link_card.description -->
+> The U.S. government’s dismantling of Radio Free Asia means giving Beijing’s propaganda free rein.
 
 **Links** · <https://t.co/H4gytQYyC9> · <https://www.nytimes.com/2025/05/02/opinion/china-radio-free-xi-trump.html>
 
