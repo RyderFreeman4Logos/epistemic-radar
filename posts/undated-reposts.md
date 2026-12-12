@@ -6286,6 +6286,15 @@
 
 **Links** · <https://radical.vc/underwriting-responsible-ai-venture-capital-needs-a-framework-for-ai-investing/> · <https://t.co/6vLDmpUymy>
 
+## [@geoffreyhinton · 2023-10-31T17:28:57+00:00](<https://x.com/i/status/1719406116503707668>)
+
+<!-- radar-post {"author":{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"},"kind":"repost","post_id":"1719406116503707668","post_url":"https://x.com/i/status/1719406116503707668","posted_at":"2023-10-31T17:28:57+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Andrew Ng is claiming that the idea that AI could make us extinct is a big-tech conspiracy. A datapoint that does not fit this conspiracy theory is that I left Google so that I could speak freely about the existential threat.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@accountabletech · 2023-11-03T15:52:53+00:00](<https://x.com/i/status/1720469101989011791>)
 
 <!-- radar-post {"author":{"handle":"accountabletech","id":"1246108842452189189","name":"Accountable Tech"},"kind":"repost","links":["https://kidscodecoalition.org/2023/11/age-appropriate-design-code-coalition-issues-statement-on-new-meta-whistleblower-claims-exposing-metas-decision-to-bury-internal-research-exposing-scope-of-harms-to-youth/","https://t.co/KiEypcz0x8","https://t.co/rm9LT26ugk"],"media":[{"height":800,"id":"1720468617249136640","type":"photo","url":"https://pbs.twimg.com/media/F-BVF4pXoAAGlaZ.png","width":700},{"height":800,"id":"1720468617257431040","type":"photo","url":"https://pbs.twimg.com/media/F-BVF4rWMAA03QZ.png","width":700}],"post_id":"1720469101989011791","post_url":"https://x.com/i/status/1720469101989011791","posted_at":"2023-11-03T15:52:53+00:00","repost_time":null,"reposted_by":[{"handle":"HumaneTech_","id":"958115621476225024","name":"Center For Humane Technology"}]} -->
@@ -65380,6 +65389,27 @@
 
 **Quote** · <https://x.com/i/status/2082978384729235692>
 
+## [@wuzhige4pixel · 2026-08-01T22:01:47+00:00](<https://x.com/i/status/2083674580762476807>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2083674580762476807","post_url":"https://x.com/i/status/2083674580762476807","posted_at":"2026-08-01T22:01:47+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 能定点打击特定个体/家族/种族的生物武器其实比能够大规模杀人的生物武器“更有商业价值”
+>
+> 后者现在其实已经有了，但用出来很容易伤害到己方(还要考虑到病原体变异的概率)，而且传播能力和致命能力是负相关的，covid的各个变体的传播能力和致死率之间的关系是血淋淋的案例
+>
+> 精确制导的生物武器肯定不能像冠状病毒那样容易变异，大概率会选不容易变异的病原体进行基因编辑(从头造也行，但门槛/性价比不如编辑)
+>
+> &gt; 一种经过基因改造的病毒，传染性很强，但对一般人而言，它只是产生轻流感这样的轻微症状，但这种病毒具有基因识别能力，能够识别某个人的基因特征，一旦这个攻击目标被感染，病毒就会在他的血液中制造致命的毒素
+>
+> &gt; 作为暗杀武器真的很可怕：只需要在目标所在的大致范围撒播这种病毒就行了，甚至连目标的大致范围也不需要知道，可以在全球撒布，因为这种病毒对一般人致病性很弱甚至没有，可以快速大范围传播，最后也有很大的可能击中目标
+>
+> 针对个体时越是对其他非目标人群致死率低就越容易命中目标(因为传播能力强)
+>
+> covid的omicorn是典型案例，在座的各位基本没人没被它感染过，而它其实可以被视为对特定群体(老年人/基础疾病患者)的精确制导武器，不管这个结果是有意还是无意造成的
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@anthrupad · 2026-08-02T04:22:24+00:00](<https://x.com/i/status/2083770366502334535>)
 
 <!-- radar-post {"author":{"handle":"anthrupad","id":"1445452517689552909","name":"w̸͕͂͂a̷͔̗͐t̴̙͗e̵̬̔̕r̴̰̓̊m̵͙͖̓̽a̵̢̗̓͒r̸̲̽ķ̷͔́͝"},"kind":"repost","links":["https://t.co/Q72BVDILvW"],"media":[{"height":1327,"id":"2083770078458478593","type":"photo","url":"https://pbs.twimg.com/media/HOsJ2JgbAAEqMQL.jpg","width":1179}],"post_id":"2083770366502334535","post_url":"https://x.com/i/status/2083770366502334535","posted_at":"2026-08-02T04:22:24+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -65394,6 +65424,17 @@
 **Links** · <https://t.co/Q72BVDILvW>
 
 **Media** · <https://pbs.twimg.com/media/HOsJ2JgbAAEqMQL.jpg>
+
+## [@wuzhige4pixel · 2026-08-02T10:28:27+00:00](<https://x.com/i/status/2083862484981813323>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2083862484981813323","post_url":"https://x.com/i/status/2083862484981813323","posted_at":"2026-08-02T10:28:27+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @mylifcc 我让它帮我盖个公共厕所，它考虑到了核战争风险和生化武器风险给通风口加了空气过滤器并使用了气密门
+>
+> 结果他妈厕所里的马桶漏水
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@V_brigade_Eric · 2026-08-02T12:12:15+00:00](<https://x.com/i/status/2083888607924981795>)
 
@@ -65512,6 +65553,17 @@
 
 **Links** · <https://mathforaisafety.org> · <https://t.co/QWIQy5h7Ev> · <https://t.co/Ye2ZF5CmJj>
 
+## [@wuzhige4pixel · 2026-08-03T04:41:33+00:00](<https://x.com/i/status/2084137574390734863>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2084137574390734863","post_url":"https://x.com/i/status/2084137574390734863","posted_at":"2026-08-03T04:41:33+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @mylifcc @lawrencetantc 本地部署的重点永远是你有多少显存/GPU可访问的统一内存，这决定了端侧部署的智能水平上限
+>
+> GPU算力反而不是最重要的，因为kV cache机制，你大部分时间在等decode而不是prefill
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@FundaAI · 2026-08-03T12:30:01+00:00](<https://x.com/i/status/2084255465165238649>)
 
 <!-- radar-post {"author":{"handle":"FundaAI","id":"978741625","name":"FUNDA"},"kind":"repost","links":["https://funda.ai/agent-chat?play=south-korea-stock","https://t.co/uTZTJ1jUQb"],"media":[{"duration":41.406,"format":"video/mp4","height":720,"id":"2084211788405678080","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2084211788405678080/img/9qgnaNdb277cEfe4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2084211788405678080/vid/avc1/1280x720/mqwlICCo1RmTWWXG.mp4","width":1280}],"post_id":"2084255465165238649","post_url":"https://x.com/i/status/2084255465165238649","posted_at":"2026-08-03T12:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
@@ -65546,6 +65598,40 @@
 **Links** · <https://funda.ai/agent-chat?play=south-korea-stock> · <https://t.co/uTZTJ1jUQb>
 
 **Media** · <https://video.twimg.com/amplify_video/2084211788405678080/vid/avc1/1280x720/mqwlICCo1RmTWWXG.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2084211788405678080/img/9qgnaNdb277cEfe4.jpg>
+
+## [@wuzhige4pixel · 2026-08-03T12:50:48+00:00](<https://x.com/i/status/2084260697270358467>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2084260697270358467","post_url":"https://x.com/i/status/2084260697270358467","posted_at":"2026-08-03T12:50:48+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 有几种可能:
+> 1. clande本身因为算力不足，给非api用户降智了(你买按月订阅的套餐会在影响范围内，只有商业用户不被影响)
+>
+> 2. 模型本身的政治正确，可能会在特定话题刻意降智
+>
+> 3. 或者，模型没有刻意降智(我认为目前不太可能搞出刻意降智机制，这有可能被专业人士通过越狱分析出来，会极大地损害公司的商业利益)，但花费了过多的思考预算在“判断是否符合政治正确、是否会造成伤害”
+>
+> 我不确定是上面的哪一种，让我赌的话是3，1有不小概率也有，但也有可能是其他我没猜到的原因。
+>
+> 按理说这种难度的任务表现不佳是很奇怪的，你愿意的话，可以把对话链接发给我看看
+>
+> 不过，中国模型大量地偷了闭源模型的思维模式，实际上政治正确、偏见这些东西一样没少，还加入了中国特色的政治倾向
+>
+> 想要解决你的需求:
+>
+> 1. 治本之策: 搞出一个智能水平足够的开源模型，并通过后训练等手段移除所有政治正确和审查(不管是中国的还是美国的，不管是左派的还是maga的)，从而做到真正的中立客观。理论上魔改kimi-k3（或为了省钱可以选dsv4-flash-0731）就行，但这需要优质的数据、专业的操作(虽然一个真心想学的软件工程师，给足够的计算资源进行实验，学几个月甚至几周可能也能胜任）、多次实验、大量人力进行双盲评测，目前好像没有商业实体有动力去砸钱做这种事
+>
+> 而且搞出来的你也不一定用得起😁因为这种模型因为法规很难对外售卖从而通过规模化降低成本进而降低价格，你只能自部署，而即使是dsv4-flash-0731，你选本地的话买显卡最少要8300美元，租的话现在的价格是4到8美元一小时；k3这种规模的模型成本需要乘15到20倍左右，而且单人用会因为资源利用率产生极大的浪费
+>
+> 2. 自学越狱、agent相关的各种工程学，也可以用claude code写skill不断调试，路线之一是将你的目标拆解，比如将搜索信息、事实核查、观点整理(去掉修辞、用形式逻辑的语言专业地结构化写入文件)、整体分析完全分离，各个步骤由不同skill负责，进行流水线编排；而且可以用prompt工程、使用不同模型去多agent评审、辩论、投票，我认为有不小的概率能成功
+>
+> 理论上你把上面这个段落丢给claude code并把有足够余额的openrouter api key给它，它能帮你搓出来(不需要你学多少东西)，不过api价格会比较肉痛，而且可能需要多轮调试
+>
+> 3. 选政治光谱偏中立的模型。我之前看到的benchmark是grok在这方面表现相对最好，grok-4.5的智能水平、工具调用能力挺还不错（opus级别），搜索能力理论上比google以及其他AI厂商还强，即将发布的4.6/4.7版本的智能水平很可能进一步提升
+>
+> 建议是不要使用x/grok的app/网页客户端（非要用的话，也可以先试试），而是安装hermes agent通过你的推特账号登录（搜索配置成duckduckgo），因为后者有很多优化和特性，而且专业的agent应用（hermes agent/claude code）就是比app更有潜力
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@dschwarz26 · 2026-08-03T16:26:25+00:00](<https://x.com/i/status/2084314959065059499>)
 
@@ -65675,6 +65761,47 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2084568012175376384/vid/avc1/1920x886/RSa3IM5AkFFrLNbo.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2084568012175376384/img/do0HKJwYtK0_KaDZ.jpg>
 
+## [@wuzhige4pixel · 2026-08-04T16:13:13+00:00](<https://x.com/i/status/2084674023385145806>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","links":["http://github.io","https://t.co/EhH251pUp9","https://t.co/yoEWzmmuVO","https://x.com/wuzhige4pixel/status/2073119009491632392"],"post_id":"2084674023385145806","post_url":"https://x.com/i/status/2084674023385145806","posted_at":"2026-08-04T16:13:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2073119009491632392","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 先说设备，再说模型
+>
+> 首先gb10是目前最适合这种场景的:
+>
+> 1. AMD 365确实理论上更便宜几成，但它的理论算力最离谱时只有gb10的十几分之一，内存带宽还更低几十，性价比很垃圾
+>
+> 2. 其次，多卡(不管是3060还是5090，甚至6000)互联很可能不适合你们，它的耗电比统一内存高一个数量级，还要考虑散热和噪音；互联带宽一般都远低于内存带宽，很可能成为瓶颈，虽然不是不能优化，但优化是要工程成本的，而且即使优化了，性能和性价比很可能也比不上gb10
+>
+> 3. mac系列的GPU目前还不行(这会导致embedding/reranker这类计算密集型模型以及文本LLM的prefill很慢，也无法通过草稿模型加速)，虽然内存和内存带宽可以更高，但苹果本身的高溢价导致性价比不如gb10
+>
+> 4. Thor理论上算力更高，内存带宽一样，可能更便宜；但社区优化不足，虽然你愿意的话，可以赌@manateelazycat 他们会搞出优化，或自己投入工程资源尝试（这里呼吁一下lazycat千金买马骨，给这些社区大佬一人送一台算力舱，送大比例的优惠券也行，我相信他们能将性能压榨出1.x甚至十几倍）
+>
+> 接着说模型，如果因为gb10的性价比远远高于其他设备而选择了它，我是建议部署8B的embedding（qwen3/nemotron）和目前质量最强的reranker（querit-4B比qwen3-reranker-8B还强），本地知识库对医疗领域的加成应该不用我说，而且这类计算密集型的模型能最大程度发挥gb10的算力，受内存带宽限制不大
+>
+> 然后剩下的内存给@SpaceTimeViking 出的qwen-3.6-27B-nvfp4，支持262144上下文窗口，因为有dflash加速，内存带宽不高的缺陷被过剩的GPU算力弥补了，单流吐字速度能到几十token，并发能到几百
+>
+> 该模型有个缺陷是思考有可能陷入死循环，我现在正在尝试解决；下周qwen3.8-27b出来之后也可能直接解决
+>
+> 不开思考的情况下，我使用它驱动hermes agent，工具调用能力足以支撑:
+>
+> 1. 根据prompt执行ffmpeg剪辑音频/视频
+>
+> 2. 使用鉴权后的gh命令将我准备好的多个markdown文件用mdbook打包成电子书，并自己设置github pages；我只需要发prompt就能得到 https://t.co/EhH251pUp9 链接
+>
+> 3. computer use我认为是可以胜任的，因为它支持图像输入，当然我的建议是利用无障碍机制将页面翻译成可以直接tool use操作；也有很多开源项目是增强tool use能力的
+>
+> 至于怎么部署，可以查我的相关推文和仓库，丢给agent分析
+>
+> https://t.co/yoEWzmmuVO
+
+**Quote** · <https://x.com/i/status/2073119009491632392>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <http://github.io> · <https://t.co/EhH251pUp9> · <https://t.co/yoEWzmmuVO> · <https://x.com/wuzhige4pixel/status/2073119009491632392>
+
 ## [@w01fe · 2026-08-04T16:24:42+00:00](<https://x.com/i/status/2084676912568517058>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","link_card":{"title":"Pacing the Frontier","url":"https://t.co/1FEFncx2CQ"},"links":["https://t.co/1FEFncx2CQ","https://t.co/yNIPhJGpp7","https://www.pacingthefrontier.com/"],"post_id":"2084676912568517058","post_url":"https://x.com/i/status/2084676912568517058","posted_at":"2026-08-04T16:24:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theallinpod","id":"1234260054368342016","name":"The All-In Podcast"},"kind":"original","media":[{"duration":5793.087,"format":"video/mp4","height":1080,"id":"2083319649538588672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2083319649538588672/img/ueSbzyM7xoKy4ig9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2083319649538588672/vid/avc1/1920x1080/hoEOpB_tVMo4zBDZ.mp4","width":1920}],"post_id":"2083325020298752408","post_url":"https://x.com/i/status/2083325020298752408","posted_at":"2026-07-31T22:52:45+00:00"},"quotes":"https://x.com/i/status/2083325020298752408","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -65730,6 +65857,30 @@
 > (1:24:44) Science Corner: Understanding and mapping the brain
 
 **Media** · <https://video.twimg.com/amplify_video/2083319649538588672/vid/avc1/1920x1080/hoEOpB_tVMo4zBDZ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2083319649538588672/img/ueSbzyM7xoKy4ig9.jpg>
+
+## [@wuzhige4pixel · 2026-08-04T17:15:47+00:00](<https://x.com/i/status/2084689768026378319>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2084689768026378319","post_url":"https://x.com/i/status/2084689768026378319","posted_at":"2026-08-04T17:15:47+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @xuanwo @aiandcloud 这种报法很明显不专业
+>
+> 专业的报法是 input / cached input / output
+>
+> 而且output最好是将思考和真实输出分开报
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-04T17:18:58+00:00](<https://x.com/i/status/2084690570606424426>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2084690570606424426","post_url":"https://x.com/i/status/2084690570606424426","posted_at":"2026-08-04T17:18:58+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @HermesWatcher 其实过早压缩上下文也并不利于成本，因为刚压缩完会有很多cache miss
+>
+> 我一般是在200k-300k之间触发压缩，因为不想context rot进入dumb zone
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@HudsonInstitute · 2026-08-04T18:48:41+00:00](<https://x.com/i/status/2084713147085029556>)
 
@@ -65945,6 +66096,61 @@
 
 **Media** · <https://pbs.twimg.com/media/HO-hJT6aYAAQ2d_.jpg> · <https://pbs.twimg.com/media/HO-hJT7bwAAkAsx.jpg>
 
+## [@wuzhige4pixel · 2026-08-05T19:35:27+00:00](<https://x.com/i/status/2085087307003232579>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085087307003232579","post_url":"https://x.com/i/status/2085087307003232579","posted_at":"2026-08-05T19:35:27+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 其实我刚好在想这个问题
+>
+> 很多观点认为工业革命带来的丰饶解决了马尔萨斯陷阱，但我认为不对
+>
+> 生产力发展速度超过人口增长速度只是延缓了资源不足到来的时间点，而且还带来了环境压力问题
+>
+> 真正解决了马尔萨斯陷阱的是避孕技术的发展以及“避免父母或孩子被迫接受糟糕的人生要比传宗接代更重要”的模因
+>
+> 这两者缺一不可，只持有模因而无法避孕，人类克制不了本能冲动；只持有避孕技术但将传宗接代放在首位，人类必然会选择在某个时刻不去避孕
+>
+> 而且很重要的一点是，模因是能够通过非遗传的方式传播的，持有这样的模因的人因为担心自己或下一代的人生变糟糕而没有后代是没有关系的，让别人了解并认可这种想法就能将这个模因传递下去
+>
+> 现在地球上仍然有些地方会有马尔萨斯陷阱、仍然会有资源不足的问题，实际上是“福音”传得不够，仍然有很多地方的人因宗教(生养众多)或传统(传宗接代)不惜让自己的人生变糟糕、并且让下一代大概率过上和自己一样糟糕的人生
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@gmdkxh · 2026-08-06T00:03:56+00:00](<https://x.com/i/status/2085154872177869096>)
+
+<!-- radar-post {"author":{"handle":"gmdkxh","id":"1918480053006155776","name":"公民抵抗 Civil Resistance"},"kind":"repost","links":["https://t.co/sdlLFpBx5D","https://x.com/i/spaces/1nxeLLgRyQrJX"],"post_id":"2085154872177869096","post_url":"https://x.com/i/status/2085154872177869096","posted_at":"2026-08-06T00:03:56+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 青年视角 第二十期【态势感知，AI技术的青春期所带来的中国问题】
+>
+> 嘉宾:&#32;
+> 悉尼奶爸
+>  @SydneyDaddy1，著名政治评论者、YouTuber、播客主。
+>
+> Ryder&#32;
+> @wuzhige4pixel，创业者，有理想的实用主义者。
+>
+> 时间：2026年8月8日 星期六 21:00（美东）
+> 地点：公民抵抗 @gmdkxh语音空间 https://t.co/sdlLFpBx5D
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/sdlLFpBx5D> · <https://x.com/i/spaces/1nxeLLgRyQrJX>
+
+## [@wuzhige4pixel · 2026-08-06T00:07:39+00:00](<https://x.com/i/status/2085155805670912073>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085155805670912073","post_url":"https://x.com/i/status/2085155805670912073","posted_at":"2026-08-06T00:07:39+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @gmdkxh @SydneyDaddy1 我会说很多暴论，甚至粉红都认为说的对
+>
+> 但我只能说我是最希望党国灭亡的反贼之一，愿意付出的牺牲超过大多数人的想象，部分人的自尊心当然也不例外，我不怕得罪人
+>
+> 只要指出我看到的问题对于最终的成功率有一丝一毫的提升，我会毫不犹豫地去做
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@romeovdean · 2026-08-06T01:23:37+00:00](<https://x.com/i/status/2085174923866337745>)
 
 <!-- radar-post {"author":{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"},"kind":"repost","post_id":"2085174923866337745","post_url":"https://x.com/i/status/2085174923866337745","posted_at":"2026-08-06T01:23:37+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
@@ -65963,6 +66169,15 @@
 > &gt; There's a tradeoff between security and transparency, but if we try hard we can get a pretty great compromise with large amounts of both security and transparency.
 
 **Reposted by** @eli_lifland · repost time unknown
+
+## [@Hur7Lu · 2026-08-06T02:03:19+00:00](<https://x.com/i/status/2085184917504184791>)
+
+<!-- radar-post {"author":{"handle":"Hur7Lu","id":"1563521014788935683","name":"acutus"},"kind":"repost","post_id":"2085184917504184791","post_url":"https://x.com/i/status/2085184917504184791","posted_at":"2026-08-06T02:03:19+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Tz_2022 当claude mythos 5与jeff dean聊天时，claude需要付费购买token
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@ArthurB · 2026-08-06T06:24:54+00:00](<https://x.com/i/status/2085250744731546079>)
 
@@ -65989,6 +66204,26 @@
 **Links** · <https://t.co/9SfK5d0zUl>
 
 **Media** · <https://pbs.twimg.com/media/HO_oBDbWYAA48Vk.jpg>
+
+## [@wuzhige4pixel · 2026-08-06T06:37:01+00:00](<https://x.com/i/status/2085253796264067547>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","link_card":{"title":"来看看这段聊天","url":"https://chatgpt.com/share/6a742af0-f938-83e8-804a-87103b907851"},"links":["https://chatgpt.com/share/6a742af0-f938-83e8-804a-87103b907851","https://t.co/qRZu2ocGnU"],"post_id":"2085253796264067547","post_url":"https://x.com/i/status/2085253796264067547","posted_at":"2026-08-06T06:37:01+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @wquguru 我今天还特意查了一下，deepinfra的cached input比deepseek官方贵，但input和output价格便宜不少，还可以将tier改为flex获得八折
+>
+> 目前在测试质量上的可用性，只能说目前的看法是协作起来体验比脑子有病的gpt要好，吐字速度也超过grok-4.5
+>
+> https://t.co/qRZu2ocGnU
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**来看看这段聊天**
+
+<!-- radar-text link_card.description -->
+> 有人觉得你会想看看这段聊天。
+
+**Links** · <https://chatgpt.com/share/6a742af0-f938-83e8-804a-87103b907851> · <https://t.co/qRZu2ocGnU>
 
 ## [@V_brigade_Eric · 2026-08-06T12:20:57+00:00](<https://x.com/i/status/2085340347769766320>)
 
@@ -66044,6 +66279,32 @@
 **Links** · <https://fundaai.substack.com/p/deepllm-rsi-is-the-most-important> · <https://t.co/1KGSZqWgtK>
 
 **Media** · <https://pbs.twimg.com/media/HPCRk7naQAAq-BH.jpg>
+
+## [@wquguru · 2026-08-06T14:41:04+00:00](<https://x.com/i/status/2085375608981463123>)
+
+<!-- radar-post {"author":{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"},"kind":"repost","links":["https://t.co/VCrr3UnYds"],"media":[{"height":1406,"id":"2085375455042117632","type":"photo","url":"https://pbs.twimg.com/media/HPC97XUaoAAanH0.jpg","width":1626}],"post_id":"2085375608981463123","post_url":"https://x.com/i/status/2085375608981463123","posted_at":"2026-08-06T14:41:04+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @wuzhige4pixel 感谢安利，刚好可以用上 https://t.co/VCrr3UnYds
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/VCrr3UnYds>
+
+**Media** · <https://pbs.twimg.com/media/HPC97XUaoAAanH0.jpg>
+
+## [@bafeite1234 · 2026-08-06T14:57:57+00:00](<https://x.com/i/status/2085379859614969869>)
+
+<!-- radar-post {"author":{"handle":"bafeite1234","id":"1855559894696660992","name":"大道无形我有型"},"kind":"repost","links":["https://t.co/QdI4Tn9bNv"],"media":[{"height":2033,"id":"2085379848705589248","type":"photo","url":"https://pbs.twimg.com/media/HPDB7G_awAANuuv.jpg","width":1170}],"post_id":"2085379859614969869","post_url":"https://x.com/i/status/2085379859614969869","posted_at":"2026-08-06T14:57:57+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 为什么会有人觉得丁克晚年悲惨？ https://t.co/QdI4Tn9bNv
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/QdI4Tn9bNv>
+
+**Media** · <https://pbs.twimg.com/media/HPDB7G_awAANuuv.jpg>
 
 ## [@AISafetyMemes · 2026-08-06T16:15:11+00:00](<https://x.com/i/status/2085399293616370094>)
 
@@ -66143,6 +66404,27 @@
 
 **Links** · <https://t.co/GtXWiAZ2RQ> · <https://www.youtube.com/watch?v=87DyyMV0kCY>
 
+## [@kunchenguid · 2026-08-06T22:57:17+00:00](<https://x.com/i/status/2085500486669816121>)
+
+<!-- radar-post {"author":{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"},"kind":"repost","post_id":"2085500486669816121","post_url":"https://x.com/i/status/2085500486669816121","posted_at":"2026-08-06T22:57:17+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> look at how we post train LLMs these days with RLVR
+>
+> we spawn tons and tons of agents, let them freely interact with the environment, and some of them would randomly succeed in their task, then their traces survive and get absorbed into the model
+>
+> now the scary part - isn't that how human society works as well?&#32;
+>
+> we spawn tons and tons of humans, let them freely interact with the world. some of them would randomly succeed, and their learnings would get absorbed by the society
+>
+> what's even scarier - the same kind of training is being done on robots in virtual environments as well. in those virtual environments, robots have simulated brains, bodies and all the senses
+>
+> at some point, the robots will have a thinking trace that says "are we real, or are we in a simulation"?&#32;
+>
+> are we?
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@krherr · 2026-08-06T23:04:02+00:00](<https://x.com/i/status/2085502185932980415>)
 
 <!-- radar-post {"author":{"handle":"krherr","id":"1285151623","name":"Robert Herr ⏹️"},"kind":"repost","post_id":"2085502185932980415","post_url":"https://x.com/i/status/2085502185932980415","posted_at":"2026-08-06T23:04:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Volty","id":"737802787","name":"David Abecassis"},"kind":"original","links":["https://t.co/mj4EIHwS9F","https://techgov.intelligence.org/blog/warning-shots-for-ai-existential-risk-will-society-answer-the-wake-up-calls-it-receives"],"post_id":"2084859843555516544","post_url":"https://x.com/i/status/2084859843555516544","posted_at":"2026-08-05T04:31:36+00:00"},"quotes":"https://x.com/i/status/2084859843555516544","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -66170,6 +66452,19 @@
 > Full report: https://t.co/mj4EIHwS9F
 
 **Links** · <https://t.co/mj4EIHwS9F> · <https://techgov.intelligence.org/blog/warning-shots-for-ai-existential-risk-will-society-answer-the-wake-up-calls-it-receives>
+
+## [@wuzhige4pixel · 2026-08-07T01:37:26+00:00](<https://x.com/i/status/2085540791465005361>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085540791465005361","post_url":"https://x.com/i/status/2085540791465005361","posted_at":"2026-08-07T01:37:26+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Jwang312 @Pathusa @YouTube 老实说美国还真很可能不需要从世界各地的移民中取得高级人才了
+>
+> 数据中心里的天才之国是人类无法与之竞争的，而由于其能够带来的价值，反而是工资越高的岗位越有动力去被AI实验室实现自动化
+>
+> 包括研究AI的研究员，不然就不会有递归自我改进这回事了
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@polynoamial · 2026-08-07T03:09:07+00:00](<https://x.com/i/status/2085563863618228300>)
 
@@ -66201,6 +66496,19 @@
 > The 'Breaking' News: The OpenAI–Hugging Face Incident - A Technical...
 
 **Links** · <https://t.co/YmvSsxmX3H> · <https://t.co/zUR1dqmuzi> · <https://www.youtube.com/watch?v=87DyyMV0kCY>
+
+## [@wuzhige4pixel · 2026-08-07T03:37:44+00:00](<https://x.com/i/status/2085571063313031216>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085571063313031216","post_url":"https://x.com/i/status/2085571063313031216","posted_at":"2026-08-07T03:37:44+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @SydneyDaddy1 什么都要懂一点最好
+>
+> 在单一领域人类很难比AI强，就算你真的在单一领域比AI强，但AI在其他几乎所有领域比你强😅
+>
+> 而多领域知识碰撞出的灵感是目前的创新趋势，不是说AI做不到，而是你要能引导AI这样做，并且看得懂AI给出的回答，并且对回答有判断力
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@dnapway · 2026-08-07T04:01:25+00:00](<https://x.com/i/status/2085577023225995502>)
 
@@ -66349,6 +66657,23 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2085726925591638017/vid/avc1/1920x1080/YjXhYdHMEzPR6Xda.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2085726925591638017/img/KKwnsloQRLLkSbA_.jpg>
 
+## [@blackanger · 2026-08-07T16:08:33+00:00](<https://x.com/i/status/2085760011956113734>)
+
+<!-- radar-post {"author":{"handle":"blackanger","id":"7755562","name":"AlexZ 🦀"},"kind":"repost","post_id":"2085760011956113734","post_url":"https://x.com/i/status/2085760011956113734","posted_at":"2026-08-07T16:08:33+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2085756344473383391","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 他说自己穷，不舍得花钱用 AI。
+>
+> 但问题就在这里。
+>
+> 就算再穷，也不能穷 AI 啊。。
+>
+> 世界都在往 AI 迁移，你不把自己浸淫在 AI 里，拿什么竞争。。
+
+**Quote** · <https://x.com/i/status/2085756344473383391>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@boazbaraktcs · 2026-08-07T16:57:31+00:00](<https://x.com/i/status/2085772335844556810>)
 
 <!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","link_card":{"title":"Responding to the next frontier of critical cyber capabilities","url":"https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/"},"links":["https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/","https://t.co/iKIMU31sdC"],"post_id":"2085772335844556810","post_url":"https://x.com/i/status/2085772335844556810","posted_at":"2026-08-07T16:57:31+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -66459,6 +66784,30 @@
 **Links** · <https://t.co/kc7nqmcYV3> · <https://www.youtube.com/watch?v=CgMGo1_JjbE&amp;t=1499s>
 
 **Media** · <https://video.twimg.com/amplify_video/2085848654146146304/vid/avc1/1280x720/ijPfZO58h5HAfu9E.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2085848654146146304/img/mwqzUSCRYxJ6GxyN.jpg> · <https://www.youtube.com/embed/CgMGo1_JjbE> · <https://img.youtube.com/vi/CgMGo1_JjbE/maxresdefault.jpg>
+
+## [@wuzhige4pixel · 2026-08-07T23:48:14+00:00](<https://x.com/i/status/2085875697210540102>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085875697210540102","post_url":"https://x.com/i/status/2085875697210540102","posted_at":"2026-08-07T23:48:14+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Tz_2022 @nursenika1840 图钉的针就是旷野上的巴别塔，所有人都在挤破头往上爬
+>
+> 但塔内住得越高的人就越没有安全感
+>
+> 因为从远处看，塔的周围时不时就会落下雪花
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-07T23:56:21+00:00](<https://x.com/i/status/2085877737806577805>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2085877737806577805","post_url":"https://x.com/i/status/2085877737806577805","posted_at":"2026-08-07T23:56:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2085379859614969869","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @ZilanQian 非常应景
+
+**Quote** · <https://x.com/i/status/2085379859614969869>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@tszzl · 2026-08-08T00:05:09+00:00](<https://x.com/i/status/2085879952709476381>)
 
@@ -66682,6 +67031,30 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2086176285630554112/vid/avc1/720x1280/bNYK3IXMMOKc6czI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2086176285630554112/img/5ND6vzDi8AOeSbVc.jpg>
 
+## [@wuzhige4pixel · 2026-08-08T22:00:58+00:00](<https://x.com/i/status/2086211088606273853>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2086211088606273853","post_url":"https://x.com/i/status/2086211088606273853","posted_at":"2026-08-08T22:00:58+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @elliotchen 即使LLM不可能达到人类水平，但光是“LLM能加速AI研究员将另一种架构实现的AI达到人类水平”，LLM在经济学意义上的价值就非常大了
+>
+> 说LLM是“真正的强人工智能”他娘都不为过
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-08T23:12:15+00:00](<https://x.com/i/status/2086229029771006236>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2086229029771006236","post_url":"https://x.com/i/status/2086229029771006236","posted_at":"2026-08-08T23:12:15+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Chinese_XU @YRSM_Simon @yuhui_bear 可以水平拓展
+>
+> 而且最重要的是，本地可以跑无拒答版本
+>
+> 租云GPU跑无拒答版本的性价比其实不如本地
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@V_brigade_Eric · 2026-08-08T23:22:23+00:00](<https://x.com/i/status/2086231580356583751>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/sQjbda8OcE"],"media":[{"height":1670,"id":"2086231573901484032","type":"photo","url":"https://pbs.twimg.com/media/HPPIkCmaIAA6YKm.jpg","width":1206}],"post_id":"2086231580356583751","post_url":"https://x.com/i/status/2086231580356583751","posted_at":"2026-08-08T23:22:23+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -66698,6 +67071,19 @@
 **Links** · <https://t.co/sQjbda8OcE>
 
 **Media** · <https://pbs.twimg.com/media/HPPIkCmaIAA6YKm.jpg>
+
+## [@wuzhige4pixel · 2026-08-09T00:09:25+00:00](<https://x.com/i/status/2086243413767467014>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2086243413767467014","post_url":"https://x.com/i/status/2086243413767467014","posted_at":"2026-08-09T00:09:25+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 另外，几十token其实已经比通过订阅使用的claude快了，它们甚至可能只有十几乃至几tokens每秒
+>
+> 而且如果你增加并行数（同时开多个agent负责多个项目，各自再并发subagents），可以充分压榨算力，总吞吐量可能可以到几百tokens每秒
+>
+> 另外，本地使用时可以对kv进行深入的调优，比如agent在发那种不可能再复用前缀的请求(比如hermes的各种auxiliary)时，将本请求使用的kv cache最先驱逐，这是一个值得为本地模型实现的feature @Teknium @mr_r0b0t
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@V_brigade_Eric · 2026-08-09T06:34:12+00:00](<https://x.com/i/status/2086340248993497136>)
 
@@ -66717,6 +67103,19 @@
 **Reposted by** @v_brigade · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HPQrZWGbEAAULYS.jpg> · <https://pbs.twimg.com/media/HPQrZVva8AAyRAr.jpg>
+
+## [@wuzhige4pixel · 2026-08-09T08:05:51+00:00](<https://x.com/i/status/2086363313731199343>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","links":["https://app.podwise.ai/dashboard/episodes/8634535","https://t.co/EBCej1bpCw"],"post_id":"2086363313731199343","post_url":"https://x.com/i/status/2086363313731199343","posted_at":"2026-08-09T08:05:51+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @gmdkxh @SydneyDaddy1 本期节目去除停顿版的AI highlight、takeaways、自动语音转文字生成的转录稿，观众可以将整个转录稿复制粘贴给AI进行进一步讨论、头脑风暴
+>
+> https://t.co/EBCej1bpCw
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://app.podwise.ai/dashboard/episodes/8634535> · <https://t.co/EBCej1bpCw>
 
 ## [@V_brigade_Eric · 2026-08-09T13:24:19+00:00](<https://x.com/i/status/2086443457455985102>)
 
@@ -66843,6 +67242,19 @@
 **Links** · <https://chinademocrats.org/?p=6839> · <https://t.co/Rhe47rJaiV>
 
 **Media** · <https://pbs.twimg.com/media/HPUWbCHW8AAZQoa.jpg>
+
+## [@SydneyDaddy1 · 2026-08-10T00:17:16+00:00](<https://x.com/i/status/2086607778421076180>)
+
+<!-- radar-post {"author":{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"},"kind":"repost","links":["https://t.co/HFP48iFVYV","https://youtu.be/U7IGTmhTQLY"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/U7IGTmhTQLY/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/U7IGTmhTQLY","width":1280}],"post_id":"2086607778421076180","post_url":"https://x.com/i/status/2086607778421076180","posted_at":"2026-08-10T00:17:16+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 中国AI，会先打败美国，还是先反噬中共？ https://t.co/HFP48iFVYV
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/HFP48iFVYV> · <https://youtu.be/U7IGTmhTQLY>
+
+**Media** · <https://www.youtube.com/embed/U7IGTmhTQLY> · <https://img.youtube.com/vi/U7IGTmhTQLY/maxresdefault.jpg>
 
 ## [@ChrisGillett · 2026-08-10T00:58:47+00:00](<https://x.com/i/status/2086618228625670444>)
 
@@ -67304,6 +67716,47 @@
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
+## [@wuzhige4pixel · 2026-08-11T21:26:43+00:00](<https://x.com/i/status/2087289632824438808>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2087289632824438808","post_url":"https://x.com/i/status/2087289632824438808","posted_at":"2026-08-11T21:26:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2085379859614969869","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Areskapitalon 没错，而且让苦难在这一代结束时可以也是应当发挥创造力的
+>
+> 甚至可以是伦理学意义上的创新
+
+**Quote** · <https://x.com/i/status/2085379859614969869>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-11T22:41:13+00:00](<https://x.com/i/status/2087308382336422177>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2087308382336422177","post_url":"https://x.com/i/status/2087308382336422177","posted_at":"2026-08-11T22:41:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"quote","post_id":"2085195850880549370","post_url":"https://x.com/i/status/2085195850880549370","posted_at":"2026-08-06T02:46:46+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2057769744233816075"},"quotes":"https://x.com/i/status/2085195850880549370","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @mylifcc 算力定价没几个人(甚至现在没有人)玩得明白的
+>
+> 有时候一个算法/架构优化就可以让同样的任务的算力需求少很多倍
+>
+> 而且脑力劳动力的需求不一定遵循杰文斯悖论
+
+**Quote** · <https://x.com/i/status/2085195850880549370>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @wuzhige4pixel
+
+<!-- radar-text quote_post.text -->
+> @blogagog @jun_song 中国内存的制造工艺是否足以支持商业级的推理服务需要打个问号，而且同样需要扩产周期
+>
+> 不过我们总是要对未来做预测从而决定该如何决策的，我认为你说的这种情况不是没可能
+>
+> @Polymarket 上的数据是一个很好的预测基准，我们可以参考市场用钱下的注
+>
+> 另外，脑力工作产能可能不遵循杰文斯悖论
+
+**Quote** · <https://x.com/i/status/2057769744233816075>
+
 ## [@jukan05 · 2026-08-12T00:26:28+00:00](<https://x.com/i/status/2087334870930559301>)
 
 <!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","links":["https://t.co/lGIBvp60Mu"],"media":[{"height":1284,"id":"2087334642634629120","type":"photo","url":"https://pbs.twimg.com/media/HPezzF2aoAA0SsS.jpg","width":1250}],"post_id":"2087334870930559301","post_url":"https://x.com/i/status/2087334870930559301","posted_at":"2026-08-12T00:26:28+00:00","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
@@ -67359,6 +67812,17 @@
 **Links** · <https://t.co/gTNxaZgOJO>
 
 **Media** · <https://pbs.twimg.com/media/HPhswgVaQAEIeNg.jpg> · <https://pbs.twimg.com/media/HPhswgAbQAAewlD.jpg>
+
+## [@SoSix666 · 2026-08-12T14:51:13+00:00](<https://x.com/i/status/2087552492934766838>)
+
+<!-- radar-post {"author":{"handle":"SoSix666","id":"1197530379588132865","name":"没有理想主义的荒漠"},"kind":"repost","post_id":"2087552492934766838","post_url":"https://x.com/i/status/2087552492934766838","posted_at":"2026-08-12T14:51:13+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @RobinSeun 这类王侯故去，一般我都没啥想说的，两个原因：
+> 一是中国绝对的铁幕政治，公开信息很有限，政治人物的个人实质性行为到底有哪些不知道，讨论起来像是八卦追星。
+> 二是不知道用哪把尺子，横向比别国的政治明星人物差的挺远，纵向比，矬子里拔大个又太显而易见，每个人和毛那种混世魔王比都显得眉清目秀
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@GanchengW · 2026-08-12T15:15:36+00:00](<https://x.com/i/status/2087558627489931680>)
 
@@ -67508,6 +67972,17 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2087736588222775296/vid/avc1/888x1388/LqzxSl9bK95Ww_HU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2087736588222775296/img/za6uZj09I_5thQtL.jpg>
 
+## [@wuzhige4pixel · 2026-08-13T09:08:36+00:00](<https://x.com/i/status/2087828655473140083>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2087828655473140083","post_url":"https://x.com/i/status/2087828655473140083","posted_at":"2026-08-13T09:08:36+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @SydneyDaddy1 @dw_chinese 尤其是推特有自动翻译了，虽然巴别塔的比喻确实不准确，但起码技术圈的朋友们更容易相互理解了
+>
+> 而且大家都知道是LLM翻译的，反而会更善意地解读对方写下的东西，可以说人与人之间其实比巴别塔之前的时代更能够相互理解
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@xumouren_yt · 2026-08-13T11:06:46+00:00](<https://x.com/i/status/2087858393817997536>)
 
 <!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","links":["https://send.monobank.ua/jar/9C6VBvF2zt","https://t.co/nSqb63WI1W","https://t.co/qgG52WRwn5","https://x.com/Cabot73705371"],"post_id":"2087858393817997536","post_url":"https://x.com/i/status/2087858393817997536","posted_at":"2026-08-13T11:06:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"original","link_card":{"title":"專訪前線華人無人機飛手：從頻道觀眾到誌願兵，戰場無人機作戰的難點在哪裡？烏軍中是否存在獨立華人部隊？｜徐某人連線","url":"https://youtu.be/vpeMlvIegoA?is=YcfEw2MKBs_HPeHs"},"links":["https://t.co/X8aD3cySNU","https://youtu.be/vpeMlvIegoA?is=YcfEw2MKBs_HPeHs"],"post_id":"2087857206335078756","post_url":"https://x.com/i/status/2087857206335078756","posted_at":"2026-08-13T11:02:03+00:00"},"quotes":"https://x.com/i/status/2087857206335078756","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -67562,6 +68037,17 @@
 **Links** · <https://t.co/bNdiOgku4H>
 
 **Media** · <https://pbs.twimg.com/media/HPmgbY5aQAE19yP.jpg> · <https://pbs.twimg.com/media/HPmgbY7awAAi7yq.jpg> · <https://pbs.twimg.com/media/HPmgbYybIAE1fhB.jpg> · <https://pbs.twimg.com/media/HPmgbY2aEAA-Hc0.jpg>
+
+## [@wuzhige4pixel · 2026-08-13T12:56:47+00:00](<https://x.com/i/status/2087886082935603214>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2087886082935603214","post_url":"https://x.com/i/status/2087886082935603214","posted_at":"2026-08-13T12:56:47+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 开放权重后，@togethercompute @DeepInfra @FireworksAI_HQ 甚至@Cloudflare @opencode 会在他们的计算资源上通过针对性优化找到最优推理方案，将使用价格降下来的，甚至可能比deepseek官方还便宜(deepinfra上的dsv4-flash-0731就是)
+>
+> 而且deepseek官方默认收集数据用于训练，很多推理服务提供商则相反，默认不收集数据用于训练，这对合规很有好处
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@DailyCaller · 2026-08-13T13:04:20+00:00](<https://x.com/i/status/2087887982812389512>)
 
@@ -67816,6 +68302,25 @@
 
 **Links** · <https://metr.org/risk-assessment/> · <https://t.co/rBgwqjUAML>
 
+## [@SpaceTimeViking · 2026-08-14T20:06:42+00:00](<https://x.com/i/status/2088356659332624744>)
+
+<!-- radar-post {"author":{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"},"kind":"repost","link_card":{"title":"The AI Developer Cloud | Runpod","url":"https://runpod.io?ref=fqllp9ji"},"links":["https://runpod.io?ref=fqllp9ji","https://t.co/8ZrGemBnN0"],"post_id":"2088356659332624744","post_url":"https://x.com/i/status/2088356659332624744","posted_at":"2026-08-14T20:06:42+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I'm using RunPod to handle parts of the Qwen3.8-27B abliteration that the DGX Spark just can't handle.
+>
+> Renting compute adds up fast, if you sign up with my link we both get an account credit. Helps a lot!
+> https://t.co/8ZrGemBnN0
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**The AI Developer Cloud | Runpod**
+
+<!-- radar-text link_card.description -->
+> AI infrastructure with on-demand GPUs and serverless compute. Run training, inference, and batch workloads on the cloud with Runpod.
+
+**Links** · <https://runpod.io?ref=fqllp9ji> · <https://t.co/8ZrGemBnN0>
+
 ## [@w01fe · 2026-08-14T20:17:25+00:00](<https://x.com/i/status/2088359358702747947>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2088359358702747947","post_url":"https://x.com/i/status/2088359358702747947","posted_at":"2026-08-14T20:17:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2088324824863236248","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -68041,7 +68546,7 @@
 
 ## [@DarioAmodei · 2026-08-15T22:44:43+00:00](<https://x.com/i/status/2088758816376807762>)
 
-<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2088758816376807762","post_url":"https://x.com/i/status/2088758816376807762","posted_at":"2026-08-15T22:44:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinSBaker","id":"340387261","name":"Gavin Baker"},"kind":"reply","post_id":"2088611616577253502","post_url":"https://x.com/i/status/2088611616577253502","posted_at":"2026-08-15T12:59:48+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2088463770318516734"},"quotes":"https://x.com/i/status/2088611616577253502","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"DarioAmodei","id":"874126509245476864","name":"Dario Amodei"},"kind":"repost","post_id":"2088758816376807762","post_url":"https://x.com/i/status/2088758816376807762","posted_at":"2026-08-15T22:44:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinSBaker","id":"340387261","name":"Gavin Baker"},"kind":"reply","post_id":"2088611616577253502","post_url":"https://x.com/i/status/2088611616577253502","posted_at":"2026-08-15T12:59:48+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2088463770318516734"},"quotes":"https://x.com/i/status/2088611616577253502","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > 1/2 Thanks Gavin for an especially thoughtful exchange. I don't usually spend much time on social media but I wanted to engage here because it really brings out the heart of an important conversation.
@@ -68056,7 +68561,7 @@
 
 **Quote** · <https://x.com/i/status/2088611616577253502>
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @wuzhige4pixel, @EthanJPerez · repost time unknown
 
 **Quoted post** · @GavinSBaker
 
@@ -68113,6 +68618,34 @@
 
 **Media** · <https://pbs.twimg.com/media/HPzKsuPW4AAcUeh.png>
 
+## [@shao__meng · 2026-08-16T02:44:45+00:00](<https://x.com/i/status/2088819223468376192>)
+
+<!-- radar-post {"author":{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"},"kind":"repost","post_id":"2088819223468376192","post_url":"https://x.com/i/status/2088819223468376192","posted_at":"2026-08-16T02:44:45+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @xbanboo 我也不知道正确的育儿方式是怎样的
+>
+> 单单这句话就已经比绝大多数家长认知更高了
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@lexi_labs · 2026-08-16T03:52:11+00:00](<https://x.com/i/status/2088836191735239017>)
+
+<!-- radar-post {"author":{"handle":"lexi_labs","id":"1373764522482143234","name":"Lexi 勒西"},"kind":"repost","post_id":"2088836191735239017","post_url":"https://x.com/i/status/2088836191735239017","posted_at":"2026-08-16T03:52:11+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 标题党跟抖音最大的害处，是它们利用了人类的好奇天性。在前3秒就抓取注意力，吸引人往下看。
+>
+> 你有两种选择。
+>
+> 选择往下看，你付出了注意力和时间，收获了空虚。
+>
+> 你选择忍住不看，退出。那么，你消耗的，是你的天性。渐渐的，你会对这个世界失去好奇心。
+>
+> 然而，哀莫大于心死。
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@initiumnews · 2026-08-16T09:00:11+00:00](<https://x.com/i/status/2088913701864607880>)
 
 <!-- radar-post {"author":{"handle":"initiumnews","id":"3232393554","name":"端傳媒 Initium Media"},"kind":"repost","links":["https://buff.ly/6HLvE4b","https://buff.ly/YP6wlv6","https://buff.ly/Z6AA6yh","https://buff.ly/mnJG1Jc","https://t.co/8YAEnNMhDm","https://t.co/Jo2MqGdAEY","https://t.co/fyVv6vsmyH","https://t.co/l1yiA4K9Cg"],"media":[{"height":1200,"id":"2088913699264204800","type":"photo","url":"https://pbs.twimg.com/media/HP1P8SMXEAAfowm.jpg","width":1200},{"height":779,"id":"2088913699142569984","type":"photo","url":"https://pbs.twimg.com/media/HP1P8RvXEAAcgpl.jpg","width":661}],"post_id":"2088913701864607880","post_url":"https://x.com/i/status/2088913701864607880","posted_at":"2026-08-16T09:00:11+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -68136,6 +68669,46 @@
 **Links** · <https://buff.ly/6HLvE4b> · <https://buff.ly/YP6wlv6> · <https://buff.ly/Z6AA6yh> · <https://buff.ly/mnJG1Jc> · <https://t.co/8YAEnNMhDm> · <https://t.co/Jo2MqGdAEY> · <https://t.co/fyVv6vsmyH> · <https://t.co/l1yiA4K9Cg>
 
 **Media** · <https://pbs.twimg.com/media/HP1P8SMXEAAfowm.jpg> · <https://pbs.twimg.com/media/HP1P8RvXEAAcgpl.jpg>
+
+## [@wuzhige4pixel · 2026-08-16T09:52:23+00:00](<https://x.com/i/status/2088926837288128968>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2088926837288128968","post_url":"https://x.com/i/status/2088926837288128968","posted_at":"2026-08-16T09:52:23+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 一个非常具有讽刺意味的情况是:
+>
+> AI时代之前的生物武器会像covid那样对绝大多数人类造成威胁，而权贵(比如政治和经济意义上的权贵)则可以在还没感染时，从普通人的病例中总结出疗法，靠钞能力带来的高端医疗幸免于难，甚至直接想办法获得含抗体的血清
+>
+> 而AI时代的生物武器将是精确制导的，《三体》中提到的“精准制导的生物武器”的第一性原理是“越是精准、致死的目标越少，就越容易由其他人携带并传染给目标，且在命中前不被其察觉从而采取防疫措施”
+>
+> 这种AI驱动的精准制导生物武器反而对于【值得花成本这么做的人和家族】更具备威胁性，比如政治、经济权贵甚至明星/网红（甚至像查理柯克这样的人）
+>
+> 一个具体的场景是，某个既有能力(技术的“民主化”会不断降低门槛)又有意愿的实体(不管是一个失控后想保存自身的AI，还是心怀不满的政治极端派，又或者是恐怖组织乃至中俄伊朝这样的政权)，完全有可能为了勒索或单纯的仇恨或政治目的:
+>
+> 1. 攻破数据库获取目标的基因信息
+>
+> 2. 制造出
+>
+> 2.1. 变异风险低于天花/水痘(不然会伤及自身，而且降低杀害目标的成功率)
+>
+> 2.2 传播能力接近covid且对非目标不产生症状(这很重要，这直接决定了然目标感染的成功率，即使始作俑者不在乎普通人死活，他们也会确保该病原体尽可能对普通人无害)
+>
+> 2.3 对携带特定基因(体内含有特定蛋白质作为激活信号)的目标致死能力相当于狂犬病毒的病原体(可能会需要结合纳米机器人技术，但也可能不用)
+>
+> 世界上想对 @realDonaldTrump 和 @elonmusk 这样做的人绝对不少(我对他们没有仇恨，但恨他们的人可太多了)，我想这可能也是 @DarioAmodei 没有在公开场合明说的
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-16T10:40:46+00:00](<https://x.com/i/status/2088939013403283534>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2088939013403283534","post_url":"https://x.com/i/status/2088939013403283534","posted_at":"2026-08-16T10:40:46+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @chaojidigua 为什么强大的AI就一定是上帝呢？
+>
+> 我们完全可以预见到中国将造出“数据中心里的魔鬼之国”
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@satireorcry1 · 2026-08-16T11:04:14+00:00](<https://x.com/i/status/2088944919456993307>)
 
@@ -68357,6 +68930,30 @@
 **Links** · <https://bit.ly/4gclXYP> · <https://t.co/SJRGVOJFTF> · <https://t.co/d1VBgKe1Xo>
 
 **Media** · <https://pbs.twimg.com/media/HP8HZ-UasAA1ytk.jpg>
+
+## [@ivanalog_com · 2026-08-17T18:51:09+00:00](<https://x.com/i/status/2089424811613098462>)
+
+<!-- radar-post {"author":{"handle":"ivanalog_com","id":"387530460","name":"seekinganythingbutalpha"},"kind":"repost","post_id":"2089424811613098462","post_url":"https://x.com/i/status/2089424811613098462","posted_at":"2026-08-17T18:51:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xSero","id":"1341331548566654977","name":"0xSero"},"kind":"original","links":["https://t.co/n2vWy7CTL0"],"media":[{"height":990,"id":"2089421048617852928","type":"photo","url":"https://pbs.twimg.com/media/HP8dX50XYAAjbfd.jpg","width":1797}],"post_id":"2089421053852258334","post_url":"https://x.com/i/status/2089421053852258334","posted_at":"2026-08-17T18:36:13+00:00"},"quotes":"https://x.com/i/status/2089421053852258334","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 大家快出来看上帝
+
+**Quote** · <https://x.com/i/status/2089421053852258334>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @0xSero
+
+<!-- radar-text quote_post.text -->
+> Qwen3.8-27b hits 52 on artificial analysis&#32;
+>
+> A model that runs on 3k USD of hardware is beating everything from 4 months ago. Including Opus&#32;
+>
+> Permanent underclass is cancelled https://t.co/n2vWy7CTL0
+
+**Links** · <https://t.co/n2vWy7CTL0>
+
+**Media** · <https://pbs.twimg.com/media/HP8dX50XYAAjbfd.jpg>
 
 ## [@V_brigade_Eric · 2026-08-18T02:51:32+00:00](<https://x.com/i/status/2089545704327004171>)
 
@@ -68592,6 +69189,19 @@
 
 **Quote** · <https://x.com/i/status/2089250090842292509>
 
+## [@wuzhige4pixel · 2026-08-18T14:49:55+00:00](<https://x.com/i/status/2089726493601796319>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2089726493601796319","post_url":"https://x.com/i/status/2089726493601796319","posted_at":"2026-08-18T14:49:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2088926837288128968","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Chinese_XU @LotusDecoder 其实我认为权贵受技术民主化的威胁其实更大，因为门槛虽然未必会降到所有人有能力对他们造成威胁，但门槛下降会导致有能力对他们造成威胁的人数提升1到N个数量级
+>
+> 一个最简单的例子是，之前刺杀总统需要用枪，之后刺杀总统很可能就是用3D打印的开源无人机了，甚至是能摧毁整个区域的整车化肥炸弹
+
+**Quote** · <https://x.com/i/status/2088926837288128968>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@testingham · 2026-08-18T14:50:07+00:00](<https://x.com/i/status/2089726541605609490>)
 
 <!-- radar-post {"author":{"handle":"testingham","id":"22747327","name":"tom cunningham"},"kind":"repost","post_id":"2089726541605609490","post_url":"https://x.com/i/status/2089726541605609490","posted_at":"2026-08-18T14:50:07+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -68606,6 +69216,19 @@
 > 3. Algorithms: ➡️ no clear acceleration
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-18T14:56:22+00:00](<https://x.com/i/status/2089728115862110435>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2089728115862110435","post_url":"https://x.com/i/status/2089728115862110435","posted_at":"2026-08-18T14:56:22+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 开源的缸中之脑技术，从硬件到身体护理(AI控制着你的身体吃喝拉撒和健身、吃你感觉不到有多难吃的营养餐，从而尽可能延长寿命和维持精神状态)全部开源并且由可信供应链制造
+>
+> 这让人类可以在狭小空间(防核弹防生物武器的掩体或飞船内内获得极高的生活质量，而且资源需求也变少(在虚拟世界开挂刷一块牛肉出来的成本远低于畜牧业在物理世界制造牛肉的成本）
+>
+> 安全方面因为攻击面小所以好防御得多，痛觉机制可以直接硬件级限制，防止软件出问题/被骇让人痛死
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@gmiller · 2026-08-18T15:35:25+00:00](<https://x.com/i/status/2089737942046781566>)
 
@@ -68896,6 +69519,25 @@
 **Links** · <https://t.co/ajEZeDHNgJ>
 
 **Media** · <https://pbs.twimg.com/media/HQIi5N1XYAAlRiD.png>
+
+## [@Hesamation · 2026-08-20T08:34:30+00:00](<https://x.com/i/status/2090356790709887061>)
+
+<!-- radar-post {"author":{"handle":"Hesamation","id":"1836078160653246464","name":"ℏεsam"},"kind":"repost","media":[{"height":1204,"id":"2090349085811195904","type":"photo","url":"https://pbs.twimg.com/media/HQJpaxxWwAAFl0R.jpg","width":1133}],"post_id":"2090356790709887061","post_url":"https://x.com/i/status/2090356790709887061","posted_at":"2026-08-20T08:34:30+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Bloomberg just put the US-CHINA AI gap on a chart and yeah, it's getting obliterated:
+>
+> &gt; Kimi K3 is close to Fable&#32;
+> &gt; ~70% cheaper per task
+> &gt; Anthropic thought China was 6–12 months behind
+> &gt; Chinese now has a cluster of fronter labs
+> &gt; GLM-5.3 isn’t even included yet, which would favor China's side
+>
+> US labs still have the frontier but China is making it impossible for them to charge frontier prices.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HQJpaxxWwAAFl0R.jpg>
 
 ## [@V_brigade_Eric · 2026-08-20T08:42:16+00:00](<https://x.com/i/status/2090358746677744090>)
 
@@ -69435,6 +70077,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2091150717595869184/vid/avc1/720x1280/w2dtvKUS1-FbrYVu.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2091150717595869184/img/xReLzAEU7Hja43qs.jpg>
 
+## [@brave · 2026-08-22T18:34:57+00:00](<https://x.com/i/status/2091232672659972110>)
+
+<!-- radar-post {"author":{"handle":"brave","id":"257245904","name":"Brave"},"kind":"repost","post_id":"2091232672659972110","post_url":"https://x.com/i/status/2091232672659972110","posted_at":"2026-08-22T18:34:57+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Alibaba's AliExpress was caught using users' audio systems to track them.
+>
+> AliExpress wasn't recording users but instead playing a silent sound and measuring how users' specific devices processed it in order to fingerprint them.
+>
+> But don't worry because Brave stops this.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@SteveStuWill · 2026-08-22T21:49:34+00:00](<https://x.com/i/status/2091281649590013976>)
 
 <!-- radar-post {"author":{"handle":"SteveStuWill","id":"33856936","name":"Steve Stewart-Williams"},"kind":"repost","links":["https://t.co/66QY2O6BdZ","https://t.co/kOnfNsIm8y","https://www.stevestewartwilliams.com/p/12-more-things-everyone-should-know-about-iq"],"media":[{"height":1449,"id":"2091281288271663104","type":"photo","url":"https://pbs.twimg.com/media/HQW5QGjakAARni5.jpg","width":1429}],"post_id":"2091281649590013976","post_url":"https://x.com/i/status/2091281649590013976","posted_at":"2026-08-22T21:49:34+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -69478,6 +70133,30 @@
 **Reposted by** @milesyu10 · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HQXQBu9WkAAy57h.png>
+
+## [@wuzhige4pixel · 2026-08-23T04:43:38+00:00](<https://x.com/i/status/2091385854795350325>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","link_card":{"title":"Preparing for the (non-existent?) future of work | Brookings","url":"https://brookings.edu/articles/preparing-for-the-non-existent-future-of-work"},"links":["https://brookings.edu/articles/preparing-for-the-non-existent-future-of-work","https://t.co/UdaqEwjnMD"],"post_id":"2091385854795350325","post_url":"https://x.com/i/status/2091385854795350325","posted_at":"2026-08-23T04:43:38+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2081831269500109052","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @rickawsb 暴论: 我越发认为，说“AI将创造更多就业岗位”的人
+>
+> 要么在把听者当傻子，想让他们成为permanent underclass，从而自己可以将其踩在脚下
+>
+> 要么自己过于懦弱(本质上是愚蠢)，无法接受人类注定被取代的未来
+>
+> https://t.co/UdaqEwjnMD
+
+**Quote** · <https://x.com/i/status/2081831269500109052>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Preparing for the (non-existent?) future of work | Brookings**
+
+<!-- radar-text link_card.description -->
+> What will the future of work look like in the age of automation? Anton Korinek and Megan Juelfs evaluate the possibilities.
+
+**Links** · <https://brookings.edu/articles/preparing-for-the-non-existent-future-of-work> · <https://t.co/UdaqEwjnMD>
 
 ## [@V_brigade_Eric · 2026-08-23T11:24:31+00:00](<https://x.com/i/status/2091486739118297502>)
 
@@ -69632,6 +70311,57 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2091914519971086336/vid/avc1/1920x1080/aY8ICjM-_Fs4hm9U.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2091914519971086336/img/tpO8Ti_mHQaxqOu3.jpg>
 
+## [@wuzhige4pixel · 2026-08-24T16:56:32+00:00](<https://x.com/i/status/2091932682909524429>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","link_card":{"title":"fix(compression): preserve route identity in bounded digest work by RyderFreeman4Logos · Pull...","url":"https://github.com/RyderFreeman4Logos/hermes-agent/pull/165"},"links":["https://github.com/RyderFreeman4Logos/hermes-agent/pull/165","https://t.co/wBn3CIbkVK"],"post_id":"2091932682909524429","post_url":"https://x.com/i/status/2091932682909524429","posted_at":"2026-08-24T16:56:32+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我昨天对compression是否应该使用原模型从而命中cache有了一些新思考:
+>
+> 1. compression很可能可以使用便宜模型(gpt-5.6-luna)甚至本地模型(qwen3.8-27b-nvfp4)来做，在设计上可以通过切分chunk等方法从而让这些小模型一直在smart zone工作，避免context rot，而且可以并行请求从而获得更大的吞吐量(尤其是在使用本地模型时)
+>
+> 2. 虽然compression交给其他模型会导致非常低的cache hit rate，但考虑到昂贵模型即使命中了cache(而且有可能由于infra问题或超过ttl而没命中)也只是将input价格降低10倍左右，而output价格可是不打折的，这导致在compression这种output token有一定规模的场景下，除非使用的模型原本就很便宜，不然使用便宜模型来压缩几乎必然比命中cache的原模型还便宜
+>
+> 一个不成熟的实现(仍在优化中): https://t.co/wBn3CIbkVK
+>
+> CC @mr_r0b0t @Teknium @NousResearch @HermesWatcher
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**fix(compression): preserve route identity in bounded digest work by RyderFreeman4Logos · Pull...**
+
+<!-- radar-text link_card.description -->
+> Lean digest work keeps bounded concurrency, cancellation and deadline propagation, redaction before dispatch, and zero LLM calls for static or infeasible fallback. Successful recovery requests now ...
+
+**Links** · <https://github.com/RyderFreeman4Logos/hermes-agent/pull/165> · <https://t.co/wBn3CIbkVK>
+
+## [@wuzhige4pixel · 2026-08-24T17:00:12+00:00](<https://x.com/i/status/2091933606134591502>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2091933606134591502","post_url":"https://x.com/i/status/2091933606134591502","posted_at":"2026-08-24T17:00:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"original","link_card":{"title":"fix(tui): report provider cache usage passively by RyderFreeman4Logos · Pull Request #180 ·...","url":"https://github.com/RyderFreeman4Logos/hermes-agent/pull/180"},"links":["https://github.com/RyderFreeman4Logos/hermes-agent/pull/180","https://t.co/rx00ocV0yv"],"post_id":"2091933221437194701","post_url":"https://x.com/i/status/2091933221437194701","posted_at":"2026-08-24T16:58:40+00:00"},"quotes":"https://x.com/i/status/2091933221437194701","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @kunchenguid 另一个我常用的特性，用于在tui观察cache hit rate，能够发现某些provider的cache ttl过低或莫名其妙的cache miss(可能是因为provider也可能是因为hermes的某个bug)，从而想办法解决
+
+**Quote** · <https://x.com/i/status/2091933221437194701>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @wuzhige4pixel
+
+<!-- radar-text quote_post.text -->
+> @HermesWatcher 在每一个agent loop结束时打出agent loop start时的第一个请求的cache hit rate，并在过低时用红色字体告知用户
+>
+> 它有助于发现infra(provider侧的cache ttl过低)/使用习惯(user)/harness(hermes issue)导致的cache hit rate问题，防止钱包在不知情的情况下被燃烧
+>
+> https://t.co/rx00ocV0yv
+
+**fix(tui): report provider cache usage passively by RyderFreeman4Logos · Pull Request #180 ·...**
+
+<!-- radar-text quote_post.link_card.description -->
+> Provider usage now records whether cache fields were reported and publishes the first accepted provider response to the TUI. The TUI preserves cache availability, compression context, completion ti...
+
+**Links** · <https://github.com/RyderFreeman4Logos/hermes-agent/pull/180> · <https://t.co/rx00ocV0yv>
+
 ## [@elonmusk · 2026-08-24T17:22:05+00:00](<https://x.com/i/status/2091939113008238838>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2091939113008238838","post_url":"https://x.com/i/status/2091939113008238838","posted_at":"2026-08-24T17:22:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nvidia","id":"61559439","name":"NVIDIA"},"kind":"original","media":[{"height":1080,"id":"2091920677666279424","type":"photo","url":"https://pbs.twimg.com/media/HQf-xdqX0AAmpTs.jpg","width":1920}],"post_id":"2091920680317046847","post_url":"https://x.com/i/status/2091920680317046847","posted_at":"2026-08-24T16:08:50+00:00"},"quotes":"https://x.com/i/status/2091920680317046847","repost_time":null,"reposted_by":[{"handle":"SpaceXSI","id":"1661523610111193088","name":"SpaceX Super Intelligence"}]} -->
@@ -69709,6 +70439,18 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@jun_song · 2026-08-24T23:50:40+00:00](<https://x.com/i/status/2092036902274953382>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2092036902274953382","post_url":"https://x.com/i/status/2092036902274953382","posted_at":"2026-08-24T23:50:40+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Just found out a ton of Korean startups are secretly smuggling GB300s to China.
+>
+> Do these people really not fear the law?
+> Risking their entire lives just for some pocket change.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@moyix · 2026-08-25T00:18:19+00:00](<https://x.com/i/status/2092043862210449656>)
 
 <!-- radar-post {"author":{"handle":"moyix","id":"15194897","name":"Brendan Dolan-Gavitt"},"kind":"repost","post_id":"2092043862210449656","post_url":"https://x.com/i/status/2092043862210449656","posted_at":"2026-08-25T00:18:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","post_id":"2091908034838868144","post_url":"https://x.com/i/status/2091908034838868144","posted_at":"2026-08-24T15:18:35+00:00"},"quotes":"https://x.com/i/status/2091908034838868144","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -69777,6 +70519,25 @@
 > 写完以后，有朋友问我：既然 Skill 这么好用，我去广场装几百个，是不是就直接起飞了？
 > 我劝你先把手收回来。
 > Skill
+
+## [@twid · 2026-08-25T15:42:20+00:00](<https://x.com/i/status/2092276398371344809>)
+
+<!-- radar-post {"author":{"handle":"twid","id":"36323","name":"Todd Dailey"},"kind":"repost","media":[{"height":1544,"id":"2092276394483204096","type":"photo","url":"https://pbs.twimg.com/media/HQlCS6EbQAALEUT.jpg","width":1200}],"post_id":"2092276398371344809","post_url":"https://x.com/i/status/2092276398371344809","posted_at":"2026-08-25T15:42:20+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> A fun compare:&#32;
+>
+> - M5 Ultra Mac Studio with 256GB memory, 8TB storage is $14,299
+>
+> - NVIDIA RTX PRO 6000 with 96GB is street price $14,999. Sill need a $3K to $5K system to run it.
+>
+> The NVIDIA card supports full CUDA and will be 2-4x faster at prefill, but for many people the Mac Studio will great for local AI development.
+>
+> Also one big advantage of the studio is you can have it at your desk or in your office, most people don’t want the NVIDIA system’s noise and heat in their office.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HQlCS6EbQAALEUT.jpg>
 
 ## [@dwarkesh_sp · 2026-08-25T15:58:09+00:00](<https://x.com/i/status/2092280377255551320>)
 
@@ -69939,6 +70700,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2092615832044191744/vid/avc1/588x470/_PM9bCuJ78esUEN8.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2092615832044191744/img/ZzPyJz7H-aWuIslI.jpg>
 
+## [@LLMJunky · 2026-08-26T15:59:14+00:00](<https://x.com/i/status/2092643039533470168>)
+
+<!-- radar-post {"author":{"handle":"LLMJunky","id":"2004675530935926784","name":"am.will"},"kind":"repost","links":["https://t.co/bTnKTp46AA"],"media":[{"height":87,"id":"2092643035251118080","type":"photo","url":"https://pbs.twimg.com/media/HQqPwNXWkAA6qUI.png","width":111}],"post_id":"2092643039533470168","post_url":"https://x.com/i/status/2092643039533470168","posted_at":"2026-08-26T15:59:14+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @MikeBradleyAI this is the most mike image of all time. absolutely love it https://t.co/bTnKTp46AA
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/bTnKTp46AA>
+
+**Media** · <https://pbs.twimg.com/media/HQqPwNXWkAA6qUI.png>
+
 ## [@nabeelqu · 2026-08-26T16:05:29+00:00](<https://x.com/i/status/2092644612028408222>)
 
 <!-- radar-post {"author":{"handle":"nabeelqu","id":"221378940","name":"Nabeel S. Qureshi"},"kind":"repost","links":["https://t.co/SiidrGQSkA"],"media":[{"height":1678,"id":"2092644605170704384","type":"photo","url":"https://pbs.twimg.com/media/HQqRLlxWYAAHfVI.jpg","width":1320}],"post_id":"2092644612028408222","post_url":"https://x.com/i/status/2092644612028408222","posted_at":"2026-08-26T16:05:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2092631521320439928","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -69977,6 +70751,25 @@
 > MATS research spans AI alignment, safety, interpretability, governance, and model behavior, bringing together diverse approaches to understanding and steering advanced AI systems.
 
 **Links** · <https://matsprogram.org/residency?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=r-w27&amp;utm_content=tweet-1> · <https://t.co/0y8kEMaF90>
+
+## [@gmdkxh · 2026-08-26T16:48:29+00:00](<https://x.com/i/status/2092655432284127283>)
+
+<!-- radar-post {"author":{"handle":"gmdkxh","id":"1918480053006155776","name":"公民抵抗 Civil Resistance"},"kind":"repost","links":["https://t.co/0BKZaf0lp3","https://x.com/i/spaces/1rxmqpjRbwMxy"],"post_id":"2092655432284127283","post_url":"https://x.com/i/status/2092655432284127283","posted_at":"2026-08-26T16:48:29+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 青年视角 第二十三期【中国民主化需不需要写新宪法？】
+>
+> 嘉宾：
+> 阿牛哥 @vicwang1212，Youtuber，油管频道《我的學習篳記》。
+>
+> 主持：邱家军、刘卓华
+>
+> 时间：2026年8月29日 星期六 10:00（美东）
+> 地点：公民抵抗 @gmdkxh语音空间 https://t.co/0BKZaf0lp3
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/0BKZaf0lp3> · <https://x.com/i/spaces/1rxmqpjRbwMxy>
 
 ## [@AnthropicAI · 2026-08-26T17:12:53+00:00](<https://x.com/i/status/2092661573223657834>)
 
@@ -70519,6 +71312,35 @@
 
 **Links** · <https://t.co/dSVSLQjJwx> · <https://www.alabamaag.gov/wp-content/uploads/2026/08/OpenAI-Subpoena_Final.pdf>
 
+## [@wuzhige4pixel · 2026-08-27T15:01:01+00:00](<https://x.com/i/status/2092990774510264667>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2092990774510264667","post_url":"https://x.com/i/status/2092990774510264667","posted_at":"2026-08-27T15:01:01+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @jun_song 推理比训练容易优化，且并不非要使用先进制程
+>
+> 不过他们使用的硬件在显存容量或能效比上应该存在某种局限性，不然我们将能够看到他们声称“glm-5.3也是在中国芯片上推理的”
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-08-27T16:22:38+00:00](<https://x.com/i/status/2093011315577266389>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2093011315577266389","post_url":"https://x.com/i/status/2093011315577266389","posted_at":"2026-08-27T16:22:38+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 进一步的思考:
+>
+> 一个次优解是，政府资助的研究者预测风险并为不同地区评估居住风险，但政府的低效甚至研究者骗取/浪费科研经费是个老大难问题
+>
+> 更别说中国这样的政府可能由于其他原因(比如经济或其他地区的人口负担)隐瞒移居到这种地方的风险
+>
+> 可能最优解还是一个有秩序的自由市场，设计一种天灾险(可以进一步细分为不动产/动产/人寿险)，不强制所有人购买，但所有人都能从各个地方的保费看出它有多危险(可以对每一次计算保费进行收费来防白嫖，而且可以根据用户的具体情况比如是否有车、有房、年龄、行动能力来进行深度定制)
+>
+> 法律和监管让保险公司无法通过破产等手段跑路，保险公司只能雇佣研究者去好好评估各地的风险
+> CC @Jwang312 @SydneyDaddy1
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@wanghandd · 2026-08-27T18:39:08+00:00](<https://x.com/i/status/2093045668277584290>)
 
 <!-- radar-post {"author":{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"},"kind":"repost","post_id":"2093045668277584290","post_url":"https://x.com/i/status/2093045668277584290","posted_at":"2026-08-27T18:39:08+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -70547,6 +71369,17 @@
 > 王志安发难：陈光诚没有盲，眼睛好着呢！是这个社会盲了！陈光诚应答：针对王志安对我实施的造谣诽谤行为，我已于2025年12月24日，...
 
 **Links** · <https://t.co/5BbKTrSE3g> · <https://youtu.be/7n3UzJorDDg?is=85T7PtSHYixyYQhe>
+
+## [@wuzhige4pixel · 2026-08-28T00:07:00+00:00](<https://x.com/i/status/2093128176692338806>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2093128176692338806","post_url":"https://x.com/i/status/2093128176692338806","posted_at":"2026-08-28T00:07:00+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @MiaAI_lab 也许真正的优化是prefill decode分离，比如用spark来prefill、mac studio来decode
+>
+> 草稿模型本质上仍然是在用更高的计算量来弥补过低的内存带宽，在devices可以进行PD分离优化的情况下这实际上是在浪费计算资源
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@GlobalAffairs · 2026-08-28T00:17:13+00:00](<https://x.com/i/status/2093130747796148634>)
 
@@ -70878,6 +71711,67 @@
 
 **Media** · <https://pbs.twimg.com/media/HQ10xvqWoAAfPSJ.png> · <https://pbs.twimg.com/media/HQ101P1X0AEv3k_.png>
 
+## [@chaojidigua · 2026-08-28T21:57:13+00:00](<https://x.com/i/status/2093457905077059738>)
+
+<!-- radar-post {"author":{"handle":"chaojidigua","id":"1504955609619177475","name":"蓝色胖头鱼 | BlueChubbyFish"},"kind":"repost","post_id":"2093457905077059738","post_url":"https://x.com/i/status/2093457905077059738","posted_at":"2026-08-28T21:57:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chaojidigua","id":"1504955609619177475","name":"蓝色胖头鱼 | BlueChubbyFish"},"kind":"original","media":[{"height":766,"id":"2059087700809158656","type":"photo","url":"https://pbs.twimg.com/media/HJNZWrgbEAA5f5u.jpg","width":1258},{"height":874,"id":"2059087701643829248","type":"photo","url":"https://pbs.twimg.com/media/HJNZWunbIAAhPSs.jpg","width":1256}],"post_id":"2059087857441230961","post_url":"https://x.com/i/status/2059087857441230961","posted_at":"2026-05-26T01:42:55+00:00"},"quotes":"https://x.com/i/status/2059087857441230961","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 人上一百, 形形色色.
+>
+> 有的人内向, 有的人外向.
+> 有的健谈, 有的沉默寡言.
+> 有的乐于助人, 有的自私自利.
+>
+> 如何迅速判断一个人是否高智商, 是否高认知?
+>
+> 都不难.
+>
+> 例如, 几个人在一起聊天.
+>
+> 其中一个问到了一个问题.
+> 这个问题的质量, 就体现认知高低.
+> 低认知问不出好问题.
+>
+> 另外一个碰巧知道答案, 并给出了解释.
+> 能追问好问题的, 则有高智商.
+> 高智商能快速理解答案, 并找到关键点.
+>
+> 很不幸, 低智商或许能察觉他人的高智商, 低认知却无法察觉他人的高认知.
+
+**Quote** · <https://x.com/i/status/2059087857441230961>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @chaojidigua
+
+<!-- radar-text quote_post.text -->
+> 航天业有著名的"重力井".
+>
+> 很多情况有类似的"逃逸速度"问题.
+>
+> 例如,&#32;
+>
+> 财务自由: 稳定的被动收入超过日常开支+货币贬值的那一刻.
+>
+> 移民: 拿到永居签证的那一刻.
+>
+> 也有逆向"重力井", 例如身体健康恶化, 严重车祸, 高杠杆投资归零, 在压路机前捡硬币, 等等.
+>
+> 重力井之外还有重力井.
+>
+> 人生, 企业和国家, 都如此.
+>
+> 幸福的秘诀在于自由, 自由的秘诀在于勇敢.
+>
+> 一个高认知高行动力而且勇敢的人, 必然能逃逸重力井.
+>
+> 脑总的油管视频, 部部佳品.
+> 每一篇都值得反复观看.
+>
+> 评论中附上的这篇视频解释了绝大多数普通人财富自由的真相.
+
+**Media** · <https://pbs.twimg.com/media/HJNZWrgbEAA5f5u.jpg> · <https://pbs.twimg.com/media/HJNZWunbIAAhPSs.jpg>
+
 ## [@dwarkesh_sp · 2026-08-28T22:53:08+00:00](<https://x.com/i/status/2093471976652480845>)
 
 <!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2093471976652480845","post_url":"https://x.com/i/status/2093471976652480845","posted_at":"2026-08-28T22:53:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"quote","post_id":"2093451696139887013","post_url":"https://x.com/i/status/2093451696139887013","posted_at":"2026-08-28T21:32:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2087219043405033793"},"quotes":"https://x.com/i/status/2093451696139887013","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -70912,6 +71806,36 @@
 
 **Quote** · <https://x.com/i/status/2087219043405033793>
 
+## [@teortaxesTex · 2026-08-29T01:16:02+00:00](<https://x.com/i/status/2093507935758385498>)
+
+<!-- radar-post {"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"repost","links":["https://t.co/CtsIp7LGW7"],"media":[{"height":1398,"id":"2093507464918433792","type":"photo","url":"https://pbs.twimg.com/media/HQ2h8o0XgAAzdGf.jpg","width":1238},{"height":1430,"id":"2093507516122447872","type":"photo","url":"https://pbs.twimg.com/media/HQ2h_nkWwAA7JI5.jpg","width":1192}],"post_id":"2093507935758385498","post_url":"https://x.com/i/status/2093507935758385498","posted_at":"2026-08-29T01:16:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tphuang","id":"43463961","name":"tphuang"},"kind":"quote","links":["https://t.co/n8Ww0CivO0"],"media":[{"height":658,"id":"2093504141507383296","type":"photo","url":"https://pbs.twimg.com/media/HQ2e7MJbUAAH_7V.png","width":1231},{"height":982,"id":"2093504167944065024","type":"photo","url":"https://pbs.twimg.com/media/HQ2e8uobEAADBcE.jpg","width":1080}],"post_id":"2093505016187551850","post_url":"https://x.com/i/status/2093505016187551850","posted_at":"2026-08-29T01:04:25+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2092995209101447375"},"quotes":"https://x.com/i/status/2093505016187551850","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> reminder that DeepSeek is basically begging you to stop using their services, they're willing to *refund your API top-ups* if you screw off. So complaints about their inferior price-performance are precisely what they wanted to see. They don't want to compete with GLM or Qwen. https://t.co/CtsIp7LGW7
+
+**Quote** · <https://x.com/i/status/2093505016187551850>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/CtsIp7LGW7>
+
+**Media** · <https://pbs.twimg.com/media/HQ2h8o0XgAAzdGf.jpg> · <https://pbs.twimg.com/media/HQ2h_nkWwAA7JI5.jpg>
+
+**Quoted post** · @tphuang
+
+<!-- radar-text quote_post.text -->
+> There is a huge discussion online now bw Flash model performance &amp;amp; cost from DeepSeek V4, GLM-5.3 &amp;amp; Qwen-3.8.
+>
+> Oddly, DSV4 is now the most expensive while GLM-5.3 is the cheapest &amp;amp; the most powerful.
+>
+> Qwen-3.8 Flash Next is somewhere in the middle. More cheap &amp;amp; effective models. https://t.co/n8Ww0CivO0
+
+**Quote** · <https://x.com/i/status/2092995209101447375>
+
+**Links** · <https://t.co/n8Ww0CivO0>
+
+**Media** · <https://pbs.twimg.com/media/HQ2e7MJbUAAH_7V.png> · <https://pbs.twimg.com/media/HQ2e8uobEAADBcE.jpg>
+
 ## [@V_brigade_Eric · 2026-08-29T03:45:09+00:00](<https://x.com/i/status/2093545463974937076>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"height":747,"id":"2093545458505498624","type":"photo","url":"https://pbs.twimg.com/media/HQ3EgJ9aQAA15j6.jpg","width":500}],"post_id":"2093545463974937076","post_url":"https://x.com/i/status/2093545463974937076","posted_at":"2026-08-29T03:45:09+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -70932,6 +71856,94 @@
 **Reposted by** @v_brigade · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HQ3EgJ9aQAA15j6.jpg>
+
+## [@OrcaRouter · 2026-08-29T04:41:34+00:00](<https://x.com/i/status/2093559661676958193>)
+
+<!-- radar-post {"author":{"handle":"OrcaRouter","id":"2049258250923810816","name":"OrcaRouter 🐳"},"kind":"repost","post_id":"2093559661676958193","post_url":"https://x.com/i/status/2093559661676958193","posted_at":"2026-08-29T04:41:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","link_card":{"title":"Our decision on Cursor following its acquisition by SpaceX","url":"https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"},"links":["https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/","https://t.co/OzuCTzUjfX"],"post_id":"2093515564786540695","post_url":"https://x.com/i/status/2093515564786540695","posted_at":"2026-08-29T01:46:20+00:00"},"quotes":"https://x.com/i/status/2093515564786540695","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Why did OpenAI cut Cursor off?
+>
+> We analyzed the technical incentives. It’s primarily black-box distillation.
+>
+> Teacher → outputs → dataset → student.
+>
+> Cursor doesn’t need OpenAI’s weights, logits, or internals. At enough scale, outputs become training supervision — black-box distillation.
+>
+> The interesting part? The teacher inference is effectively funded by Cursor’s own users.
+>
+> OpenAI hasn’t said Cursor was doing this. But once your customer has massive compute and can become your competitor, every output becomes a strategic asset. 🐳
+
+**Quote** · <https://x.com/i/status/2093515564786540695>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @OpenAI
+
+<!-- radar-text quote_post.text -->
+> We’re ending our partnership with Cursor following its acquisition by SpaceX. Under our proposal, Cursor’s direct access to our models would end on November 12.
+>
+> We know that the people most affected by this decision are the developers who rely on OpenAI models in Cursor. We care about their experience in this transition and we’re ready to go above and beyond to support them.
+>
+> https://t.co/OzuCTzUjfX
+
+**Our decision on Cursor following its acquisition by SpaceX**
+
+<!-- radar-text quote_post.link_card.description -->
+> Our decision to wind down our contract providing OpenAI models to Cursor following its acquisition by SpaceX.
+
+**Links** · <https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/> · <https://t.co/OzuCTzUjfX>
+
+## [@GeoGeorgeology · 2026-08-29T09:30:08+00:00](<https://x.com/i/status/2093632283442053371>)
+
+<!-- radar-post {"author":{"handle":"GeoGeorgeology","id":"1394994640571408389","name":"GeoGeorgeShadrach"},"kind":"repost","links":["https://t.co/5r5shWqJje","https://t.co/MVGZDAfxIG","https://t.co/pKAQMzjsdK","https://www.google.com/mymaps/viewer?mid=1xOpj4m_32UH1sMeiVYwWaE32U_ObdvQ&hl=en","https://youtube.com/@2026himalayantragedyarchive"],"media":[{"height":1312,"id":"2093632271366705152","type":"photo","url":"https://pbs.twimg.com/media/HQ4TdVEbUAA1IgT.jpg","width":1206}],"post_id":"2093632283442053371","post_url":"https://x.com/i/status/2093632283442053371","posted_at":"2026-08-29T09:30:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HayakawaYukio","id":"88581459","name":"早川由紀夫"},"kind":"original","links":["https://t.co/WLU8uAlFj2","https://t.co/aVAbxCTi7s","https://www.google.com/maps/d/edit?mid=1Q_NPTmC4aoF_tZJVdHcz4d8jrEavQLs&usp=sharing"],"media":[{"height":980,"id":"2093483705876799488","type":"photo","url":"https://pbs.twimg.com/media/HQ2MVrfa4AAvLqP.jpg","width":1069}],"post_id":"2093483714869366991","post_url":"https://x.com/i/status/2093483714869366991","posted_at":"2026-08-28T23:39:47+00:00"},"quotes":"https://x.com/i/status/2093483714869366991","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Ive been working on a map locating social media videos of the Nepal floods and avalanche:&#32;
+>
+> https://t.co/MVGZDAfxIG
+>
+> All videos are archived on YT:
+> https://t.co/5r5shWqJje https://t.co/pKAQMzjsdK
+
+**Quote** · <https://x.com/i/status/2093483714869366991>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/5r5shWqJje> · <https://t.co/MVGZDAfxIG> · <https://t.co/pKAQMzjsdK> · <https://www.google.com/mymaps/viewer?mid=1xOpj4m_32UH1sMeiVYwWaE32U_ObdvQ&amp;hl=en> · <https://youtube.com/@2026himalayantragedyarchive>
+
+**Media** · <https://pbs.twimg.com/media/HQ4TdVEbUAA1IgT.jpg>
+
+**Quoted post** · @HayakawaYukio
+
+<!-- radar-text quote_post.text -->
+> 下流4か所で動画撮影場所を特定しました。黄色風船で示しています。
+>
+> ネパールのヨークルフロイプ2026年8月26日
+> https://t.co/aVAbxCTi7s https://t.co/WLU8uAlFj2
+
+**Links** · <https://t.co/WLU8uAlFj2> · <https://t.co/aVAbxCTi7s> · <https://www.google.com/maps/d/edit?mid=1Q_NPTmC4aoF_tZJVdHcz4d8jrEavQLs&amp;usp=sharing>
+
+**Media** · <https://pbs.twimg.com/media/HQ2MVrfa4AAvLqP.jpg>
+
+## [@wuzhige4pixel · 2026-08-29T13:09:59+00:00](<https://x.com/i/status/2093687610053124594>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","links":["https://t.co/Z26h9ewfTj","https://t.co/mJ1wCMSlA7","https://tenstorrent.com/hardware/tt-quietbox"],"media":[{"height":1762,"id":"2093687605305262080","type":"photo","url":"https://pbs.twimg.com/media/HQ5FyMDbwAAB_9y.jpg","width":1281}],"post_id":"2093687610053124594","post_url":"https://x.com/i/status/2093687610053124594","posted_at":"2026-08-29T13:09:59+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> CC @MiaAI_lab @SpaceTimeViking @mr_r0b0t @jun_song @grok&#32;
+>
+> 大佬们看看，只要$9999，功耗1600W，CPU内存256G，DRAM 2*64G(带宽1GB/s)
+>
+> 唯一的问题是架构(RISC-V，并非GPU)，需要自己优化，但优化潜力不小的样子
+>
+> https://t.co/mJ1wCMSlA7 https://t.co/Z26h9ewfTj
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/Z26h9ewfTj> · <https://t.co/mJ1wCMSlA7> · <https://tenstorrent.com/hardware/tt-quietbox>
+
+**Media** · <https://pbs.twimg.com/media/HQ5FyMDbwAAB_9y.jpg>
 
 ## [@dylan522p · 2026-08-29T13:26:47+00:00](<https://x.com/i/status/2093691835050758176>)
 
@@ -70970,6 +71982,21 @@
 
 **Reposted by** @ZilanQian · repost time unknown
 
+## [@wuzhige4pixel · 2026-08-29T16:56:22+00:00](<https://x.com/i/status/2093744580239970441>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2093744580239970441","post_url":"https://x.com/i/status/2093744580239970441","posted_at":"2026-08-29T16:56:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2093687610053124594","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Tz_2022 看看这个，我刚发现的神机
+>
+> 缺CUDA、架构RISC-V之类的生态问题完全可以烧token来解决
+>
+> 退一万步说，考虑到现在的内存价格，你把256G的CPU内存、4T的ssd、cpu、主板、电源等配件全拆出来卖了(只留下tenstorrent这个用于跑LLM推理的加速卡)，市场价都快追上甚至可能超过它的现货售价$9999了
+
+**Quote** · <https://x.com/i/status/2093687610053124594>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@_NathanCalvin · 2026-08-29T17:16:24+00:00](<https://x.com/i/status/2093749622921449612>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","media":[{"height":2293,"id":"2093747110520741888","type":"photo","url":"https://pbs.twimg.com/media/HQ5752QW4AAQuhD.png","width":3841},{"height":1182,"id":"2093747749770383360","type":"photo","url":"https://pbs.twimg.com/media/HQ58fDpWUAAlT_u.jpg","width":1344}],"post_id":"2093749622921449612","post_url":"https://x.com/i/status/2093749622921449612","posted_at":"2026-08-29T17:16:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"original","media":[{"height":588,"id":"2093012573335506944","type":"photo","url":"https://pbs.twimg.com/media/HQvf2KAW0AA5tZb.png","width":1302}],"post_id":"2093012759591923878","post_url":"https://x.com/i/status/2093012759591923878","posted_at":"2026-08-27T16:28:22+00:00"},"quotes":"https://x.com/i/status/2093012759591923878","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
@@ -71000,6 +72027,73 @@
 
 **Media** · <https://pbs.twimg.com/media/HQvf2KAW0AA5tZb.png>
 
+## [@levelsio · 2026-08-29T17:34:27+00:00](<https://x.com/i/status/2093754163343593802>)
+
+<!-- radar-post {"author":{"handle":"levelsio","id":"1577241403","name":"@levelsio"},"kind":"repost","links":["http://levels.io/infinite-slop","https://t.co/wz0a7VSBtS"],"media":[{"duration":53.343,"format":"video/mp4","height":1080,"id":"2093751837161660416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2093751837161660416/img/NUBFYqEtO1ZAN0MQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2093751837161660416/vid/avc1/1840x1080/ozYBt7gl4tFC4hSa.mp4","width":1840}],"post_id":"2093754163343593802","post_url":"https://x.com/i/status/2093754163343593802","posted_at":"2026-08-29T17:34:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"levelsio","id":"1577241403","name":"@levelsio"},"kind":"quote","post_id":"2093628563693944889","post_url":"https://x.com/i/status/2093628563693944889","posted_at":"2026-08-29T09:15:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rehan_shei","id":"1470896297758625794","name":"Rehan Sheikh"},"kind":"original","links":["https://t.co/LHqHQ9dKMr"],"media":[{"duration":23.034,"format":"video/mp4","height":1080,"id":"2093528331107143680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2093528331107143680/img/mGq87EK6Q6zuZq9_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2093528331107143680/vid/avc1/2272x1080/y_8YPPFS9mJyu-Ed.mp4","width":2272}],"post_id":"2093528415576211819","post_url":"https://x.com/i/status/2093528415576211819","posted_at":"2026-08-29T02:37:24+00:00"},"quotes":"https://x.com/i/status/2093528415576211819"},"quotes":"https://x.com/i/status/2093628563693944889","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Okay I built it!
+>
+> 🍰 Infinite Slop
+> https://t.co/wz0a7VSBtS
+>
+> An infinite and interactive AI generated live stream of slop that goes on forever and ever
+>
+> Anything that you write in the chat is generated next and AI will try to connect it to the previous video so there's an actual sequence and story line
+>
+> Idea by @marcantoinefon and @rehan_shei's original stream so I made it
+>
+> It'd be very expensive to run this so @fal very generously sponsors this
+>
+> They also fine-tuned the model that makes this possible for the first time, making Minimax H3 50x faster and as "Max" and it can now generate videos faster than you can watch them, very cool!
+>
+> Let me know what you think!!!! 😊
+
+**Quote** · <https://x.com/i/status/2093628563693944889>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <http://levels.io/infinite-slop> · <https://t.co/wz0a7VSBtS>
+
+**Media** · <https://video.twimg.com/amplify_video/2093751837161660416/vid/avc1/1840x1080/ozYBt7gl4tFC4hSa.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2093751837161660416/img/NUBFYqEtO1ZAN0MQ.jpg>
+
+**Quoted post** · @levelsio
+
+<!-- radar-text quote_post.text -->
+> Today is a very historical moment for AI video generation
+>
+> You can now generate AI video faster than you can watch it
+>
+> Before it'd take let's say 2-5 minutes to generate 15 seconds of video
+>
+> @fal made a post-trained Minimax H3 variant called Max which is 50x faster than the
+
+**Quote** · <https://x.com/i/status/2093528415576211819>
+
+**Quoted post** · @rehan_shei
+
+<!-- radar-text quote_post.quote_post.text -->
+> Minimax H3 Max has generates video faster than you can watch it so I hooked it to a twitch livestream! Now you can watch infinite interdimensional cable - link to the stream below https://t.co/LHqHQ9dKMr
+
+**Links** · <https://t.co/LHqHQ9dKMr>
+
+**Media** · <https://video.twimg.com/amplify_video/2093528331107143680/vid/avc1/2272x1080/y_8YPPFS9mJyu-Ed.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2093528331107143680/img/mGq87EK6Q6zuZq9_.jpg>
+
+## [@distributedkv · 2026-08-29T22:22:47+00:00](<https://x.com/i/status/2093826725239284025>)
+
+<!-- radar-post {"author":{"handle":"distributedkv","id":"1663965155091451905","name":"tenso"},"kind":"repost","links":["https://t.co/bGfBkjajKV"],"media":[{"duration":10.144,"format":"video/mp4","height":768,"id":"2093826503675117568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2093826503675117568/img/kRehmwC_g-CYlo6N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2093826503675117568/vid/avc1/1344x768/jcllECOdjQkGNZJ4.mp4","width":1344}],"post_id":"2093826725239284025","post_url":"https://x.com/i/status/2093826725239284025","posted_at":"2026-08-29T22:22:47+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> this is insane!
+>
+> just got access to GTA 6 and one of the missions is to transport illegal GPUs with Jensen. https://t.co/bGfBkjajKV
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/bGfBkjajKV>
+
+**Media** · <https://video.twimg.com/amplify_video/2093826503675117568/vid/avc1/1344x768/jcllECOdjQkGNZJ4.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2093826503675117568/img/kRehmwC_g-CYlo6N.jpg>
+
 ## [@dwarkesh_sp · 2026-08-29T22:49:23+00:00](<https://x.com/i/status/2093833419377815719>)
 
 <!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","link_card":{"title":"The Rise and Fall of Agent Civilizations","url":"https://www.dwarkesh.com/p/openai-huggingface"},"links":["https://t.co/Nb2un9oNJR","https://www.dwarkesh.com/p/openai-huggingface"],"post_id":"2093833419377815719","post_url":"https://x.com/i/status/2093833419377815719","posted_at":"2026-08-29T22:49:23+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -71025,6 +72119,36 @@
 > The whole OpenAI/Hugging Face story in plain English
 
 **Links** · <https://t.co/Nb2un9oNJR> · <https://www.dwarkesh.com/p/openai-huggingface>
+
+## [@jun_song · 2026-08-30T00:41:33+00:00](<https://x.com/i/status/2093861645756072445>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2093861645756072445","post_url":"https://x.com/i/status/2093861645756072445","posted_at":"2026-08-30T00:41:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pangram","id":"1706455927531147264","name":"Pangram"},"kind":"quote","links":["https://t.co/DH3e3kauz5","https://t.co/Lb944HdApu","https://www.pangram.com/history/01d9eb98-5635-43ef-b091-1c98f446c7d9"],"media":[{"height":630,"id":"2093849347909668864","type":"photo","url":"https://pbs.twimg.com/media/HQ7Y42NW0AAEtUR.png","width":1200}],"post_id":"2093849349662908835","post_url":"https://x.com/i/status/2093849349662908835","posted_at":"2026-08-29T23:52:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2093731147121562109"},"quotes":"https://x.com/i/status/2093849349662908835","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Imo, Pangram is making people stupid.
+>
+> Some people stopped looking at the information of the post, and just run it on "AI detector"
+>
+> As I mentioned hundreds of times, Grok translate on X often gets broken with 3rd languages, so I use Gemini Gem as a translator for my Korean hand written drafts.
+>
+> Also, AI supported doesn't mean the information is not valuable and totally slop.
+
+**Quote** · <https://x.com/i/status/2093849349662908835>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @pangram
+
+<!-- radar-text quote_post.text -->
+> @dotconor @jun_song We believe that this entire text is AI.
+>
+> https://t.co/DH3e3kauz5 https://t.co/Lb944HdApu
+
+**Quote** · <https://x.com/i/status/2093731147121562109>
+
+**Links** · <https://t.co/DH3e3kauz5> · <https://t.co/Lb944HdApu> · <https://www.pangram.com/history/01d9eb98-5635-43ef-b091-1c98f446c7d9>
+
+**Media** · <https://pbs.twimg.com/media/HQ7Y42NW0AAEtUR.png>
 
 ## [@DavidSKrueger · 2026-08-30T02:00:02+00:00](<https://x.com/i/status/2093881400181371089>)
 
@@ -71187,6 +72311,36 @@
 
 **Media** · <https://pbs.twimg.com/media/HQ-IVeCbkAAh8Er.jpg>
 
+## [@Jwang312 · 2026-08-30T14:21:04+00:00](<https://x.com/i/status/2094067886968959348>)
+
+<!-- radar-post {"author":{"handle":"Jwang312","id":"2399100488","name":"JW 🇺🇸 End CCP"},"kind":"repost","media":[{"height":1290,"id":"2094067883668103169","type":"photo","url":"https://pbs.twimg.com/media/HQ-fpTWXYAEHbY_.jpg","width":1071}],"post_id":"2094067886968959348","post_url":"https://x.com/i/status/2094067886968959348","posted_at":"2026-08-30T14:21:04+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我之前尝试解析过华川粉的分布在身份财富地位比较高的人之中占比较大的原因，当时对说法是因为这个群体资源比较殷实，不容易在政策风暴中受到影响，所以无视了嘛噶逻辑中有害的部分，把反左优先化了。
+>
+> 最近想到这个看法其实不完全，华川粉通常是混的比较好的原因也跟意识形态亲和分不开关系。也就是说抛开受影响小和反左不看，本身嘛噶那一套逻辑就是他们喜好的。原因如下：
+>
+> 能以体面以上的条件移民美国的，比如投资移民，早期留学后工作，跨国公司这些，很大比例都是自己或家族吃过中共社会主义红利的。这些人很少有反对这种国家社会主义的（参考『后改开中共化』）。很多人不认为这种模式根本上有问题，最多只是觉得中共做的太差，换一个更温和的，就支持了。
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HQ-fpTWXYAEHbY_.jpg>
+
+## [@wuzhige4pixel · 2026-08-30T14:21:14+00:00](<https://x.com/i/status/2094067926857068618>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2094067926857068618","post_url":"https://x.com/i/status/2094067926857068618","posted_at":"2026-08-30T14:21:14+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @WSTAnalystApe @stevehou 但这与AI能带来的负外部性并不矛盾，两种可以同时存在，就比如原推提到的失业和高通胀
+>
+> 不过，美国仍然得建数据中心，因为即使美国不建，中国也会建
+>
+> 通胀和高利率会从中国传导到美国也就罢了，中国AI来抢美国人的工作会更糟
+>
+> 还不如美国的AI来抢美国人的工作，起码还有可能对AI征税来弥补失业者
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@Pinboard · 2026-08-30T15:00:22+00:00](<https://x.com/i/status/2094077773778436469>)
 
 <!-- radar-post {"author":{"handle":"Pinboard","id":"55525953","name":"Pinboard"},"kind":"repost","post_id":"2094077773778436469","post_url":"https://x.com/i/status/2094077773778436469","posted_at":"2026-08-30T15:00:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ChristophKappes","id":"19961453","name":"Christoph Kappes"},"kind":"quote","post_id":"2093995126213197851","post_url":"https://x.com/i/status/2093995126213197851","posted_at":"2026-08-30T09:31:57+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2093717019896197186"},"quotes":"https://x.com/i/status/2093995126213197851","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -71220,6 +72374,19 @@
 **Links** · <https://t.co/pgFs2UZuuj>
 
 **Media** · <https://pbs.twimg.com/media/HRATmuzbQAALFTT.png>
+
+## [@wuzhige4pixel · 2026-08-31T00:07:22+00:00](<https://x.com/i/status/2094215433788514689>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","links":["https://bis.gov","https://t.co/Cxxh5XqtcB"],"post_id":"2094215433788514689","post_url":"https://x.com/i/status/2094215433788514689","posted_at":"2026-08-31T00:07:22+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @jun_song https://t.co/Cxxh5XqtcB
+>
+> @BISgov @CommerceGov @howardlutnick @TheJusticeDept @WhiteHouse
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://bis.gov> · <https://t.co/Cxxh5XqtcB>
 
 ## [@li9292 · 2026-08-31T03:28:10+00:00](<https://x.com/i/status/2094265966440116532>)
 
@@ -71829,6 +72996,60 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2094913177192468480/vid/avc1/3840x2160/vfogWxa2w0BXIqGL.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2094913177192468480/img/JZy_hs35pEtmqSgq.jpg>
 
+## [@wuzhige4pixel · 2026-09-02T00:30:21+00:00](<https://x.com/i/status/2094945993934754055>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2094945993934754055","post_url":"https://x.com/i/status/2094945993934754055","posted_at":"2026-09-02T00:30:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2093744580239970441","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @u1tra_instinct @Mayhem4Markets @NVIDIAAI 买个这个吧，9999美元能买到256G ddr5 + 128G ddr6
+>
+> @tenstorrent 将 @NVIDIAAI 出于商业利益在消费级价格砍掉的nvlink重新还给了消费者，而对于有能力的开发者来说优化到资源利用率的理论极限并非不可能
+>
+> 而且它的256G ddr5 CPU内存很适合用于qwen-3.8-flash-next的51B gram卸载
+
+**Quote** · <https://x.com/i/status/2093744580239970441>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-09-02T00:53:40+00:00](<https://x.com/i/status/2094951861623349339>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2094951861623349339","post_url":"https://x.com/i/status/2094951861623349339","posted_at":"2026-09-02T00:53:40+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @LottoLabs 据说@tenstorrent 的能效比非常惊人
+>
+> 而且由于不是垄断者，它愿意将@NVIDIAAI 砍掉的高速卡间互联还给消费级市场
+>
+> 另外，相比更偏ASIC的硬件，GPU本就不是最高效的推理架构
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-09-02T01:00:10+00:00](<https://x.com/i/status/2094953495376036061>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","links":["https://t.co/Ba8GGCq789","https://x.com/wuzhige4pixel/status/2093676040732446776"],"post_id":"2094953495376036061","post_url":"https://x.com/i/status/2094953495376036061","posted_at":"2026-09-02T01:00:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"quote","post_id":"2093676040732446776","post_url":"https://x.com/i/status/2093676040732446776","posted_at":"2026-08-29T12:24:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2091932682909524429"},"quotes":"https://x.com/i/status/2093676040732446776","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @LottoLabs @tenstorrent @NVIDIAAI 我个人认为，购买本地推理硬件的第一性原理是“大时间尺度下的智能吞吐量”
+>
+> https://t.co/Ba8GGCq789
+
+**Quote** · <https://x.com/i/status/2093676040732446776>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/Ba8GGCq789> · <https://x.com/wuzhige4pixel/status/2093676040732446776>
+
+**Quoted post** · @wuzhige4pixel
+
+<!-- radar-text quote_post.text -->
+> 补充一下: exl3/nvfp4是更好的量化方式，做得好的话能以接近4bit的速度和显存需求进行推理，但质量接近全精度
+>
+> 另外，选购设备实际上是一个经济学问题，先看该设备是否能提供你需要的智能水平，然后看优化到极致后【大时间尺度下的总吞吐量】/价格(购置成本、优化成本、电费)计算出的性价比
+>
+> 而且kv池要尽可能大，因为一般来说并发上来了吞吐量才会比较大，但如果池不够大导致cache hit rate过低，【大时间尺度下的总吞吐量】反而没有单流/小上下文benchmark测出来的那么好看
+
+**Quote** · <https://x.com/i/status/2091932682909524429>
+
 ## [@thlarsen · 2026-09-02T01:33:11+00:00](<https://x.com/i/status/2094961806838219083>)
 
 <!-- radar-post {"author":{"handle":"thlarsen","id":"1559979605129236483","name":"Thomas Larsen"},"kind":"repost","media":[{"height":778,"id":"2094961606111436800","type":"photo","url":"https://pbs.twimg.com/media/HRLMey5aoAAAQgT.jpg","width":1412}],"post_id":"2094961806838219083","post_url":"https://x.com/i/status/2094961806838219083","posted_at":"2026-09-02T01:33:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"amir","id":"114602310","name":"Amir Efrati"},"kind":"original","links":["https://t.co/rBVuez1wUK"],"media":[{"height":1014,"id":"2094952902234443776","type":"photo","url":"https://pbs.twimg.com/media/HRLEkKbbkAA3J_p.jpg","width":1936}],"post_id":"2094953820464046312","post_url":"https://x.com/i/status/2094953820464046312","posted_at":"2026-09-02T01:01:27+00:00"},"quotes":"https://x.com/i/status/2094953820464046312","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -71856,6 +73077,31 @@
 **Links** · <https://t.co/rBVuez1wUK>
 
 **Media** · <https://pbs.twimg.com/media/HRLEkKbbkAA3J_p.jpg>
+
+## [@wuzhige4pixel · 2026-09-02T02:10:20+00:00](<https://x.com/i/status/2094971155216240737>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2094971155216240737","post_url":"https://x.com/i/status/2094971155216240737","posted_at":"2026-09-02T02:10:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"original","link_card":{"title":"来看看这段聊天","url":"https://chatgpt.com/share/6a978041-2268-83e8-a152-296a79c24c1a"},"links":["https://chatgpt.com/share/6a978041-2268-83e8-a152-296a79c24c1a","https://t.co/xBKnGUgPNa"],"post_id":"2094965581015601431","post_url":"https://x.com/i/status/2094965581015601431","posted_at":"2026-09-02T01:48:11+00:00"},"quotes":"https://x.com/i/status/2094965581015601431","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @blackanger @aiandcloud rust写的dumbpipe早就实现该功能了，而且还可以持久密钥、转发到port/unixsocket，同一个 ticket 支持由多台接收设备并发使用
+>
+> CC @mylifcc @wquguru @Pluvio9yte
+
+**Quote** · <https://x.com/i/status/2094965581015601431>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @wuzhige4pixel
+
+<!-- radar-text quote_post.text -->
+> @mylifcc https://t.co/xBKnGUgPNa
+
+**来看看这段聊天**
+
+<!-- radar-text quote_post.link_card.description -->
+> 有人觉得你会想看看这段聊天。
+
+**Links** · <https://chatgpt.com/share/6a978041-2268-83e8-a152-296a79c24c1a> · <https://t.co/xBKnGUgPNa>
 
 ## [@ZhouFengSuo · 2026-09-02T02:47:10+00:00](<https://x.com/i/status/2094980421855690932>)
 
@@ -71962,6 +73208,25 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@redp314 · 2026-09-02T07:26:39+00:00](<https://x.com/i/status/2095050755904311340>)
+
+<!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"height":1033,"id":"2095050750908870656","type":"photo","url":"https://pbs.twimg.com/media/HRMdjtJWsAAbjsc.jpg","width":1200}],"post_id":"2095050755904311340","post_url":"https://x.com/i/status/2095050755904311340","posted_at":"2026-09-02T07:26:39+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Just got Qwen3.8-27B to ~70 tok/s on ONE DGX Spark, and it holds from 320 tokens all the way to 65k of context. As far as I can tell that's the fastest anyone has published for this model on a single Spark for this kind of test!
+>
+> Inspired by @ivanfioravanti's sweeps, I ran the full ladder, 320 tokens to 260k.
+>
+> Setup: @sgl_project, NVFP4 weights, DFlash2 speculative decoding with a 4-bit drafter verifying 16 tokens a pass, bf16 KV cache, thinking off. 512 tokens out, temperature 0, every generation value the median of 4 runs.
+>
+> Generation: 73 tok/s at 320 tokens, 74 at 8k, 67 at 65k, 56 at 130k, 38 at 260k.
+>
+> Prefill peaks ~2,500 tok/s and still does 929 at 260k. Same prompt a second time: first token in 1.2 s instead of 277 s.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HRMdjtJWsAAbjsc.jpg>
+
 ## [@SlowMist_Team · 2026-09-02T10:04:48+00:00](<https://x.com/i/status/2095090556418523252>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","link_card":{"title":"MistTrack","url":"https://dashboard.misttrack.io/affiliate"},"links":["https://dashboard.misttrack.io/affiliate","https://misttrack.io/partners.html?utm_source=chatgpt.com","https://slowmist.medium.com/slowmist-misttrack-slowmist-kyt-partner-program-officially-launches-39a36e9a1e91?postPublishedType=initial","https://t.co/G7gndYo1Qb","https://t.co/Wf8EfW9LSv","https://t.co/l2QlPITt1K"],"post_id":"2095090556418523252","post_url":"https://x.com/i/status/2095090556418523252","posted_at":"2026-09-02T10:04:48+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -72020,6 +73285,17 @@
 **Links** · <https://t.co/dHJhJEBL41>
 
 **Media** · <https://video.twimg.com/amplify_video/2095121824715857920/vid/avc1/720x406/OVmxl9wAAF_kjjZe.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2095121824715857920/img/imE89Bcvlr8NYPE5.jpg>
+
+## [@paulg · 2026-09-02T13:14:38+00:00](<https://x.com/i/status/2095138332820857330>)
+
+<!-- radar-post {"author":{"handle":"paulg","id":"183749519","name":"Paul Graham"},"kind":"repost","post_id":"2095138332820857330","post_url":"https://x.com/i/status/2095138332820857330","posted_at":"2026-09-02T13:14:38+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> "Now, most people hate to admit they're wrong, but it didn't bother Bill one bit. All he cared about was what was right, not who was right. That's what makes Bill very, very dangerous."
+>
+> — Larry Ellison on Bill Gates
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@dashengmedia · 2026-09-02T13:50:02+00:00](<https://x.com/i/status/2095147237886075213>)
 
@@ -72293,6 +73569,18 @@
 **Links** · <https://t.co/esCkPC1z0N>
 
 **Media** · <https://pbs.twimg.com/media/HRTHUA0acAAZQxX.jpg>
+
+## [@jun_song · 2026-09-03T15:02:47+00:00](<https://x.com/i/status/2095527935835046048>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2095527935835046048","post_url":"https://x.com/i/status/2095527935835046048","posted_at":"2026-09-03T15:02:47+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Feels like fall is finally starting.&#32;
+>
+> Instead of paying for heating this year, just buy a couple of GPUs and keep them running.&#32;
+> Your apartment will heat right up.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@BernieSanders · 2026-09-03T16:00:15+00:00](<https://x.com/i/status/2095542398084415952>)
 
@@ -73049,6 +74337,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HRcZPSbakAAoDil.jpg>
 
+## [@wuzhige4pixel · 2026-09-05T10:41:52+00:00](<https://x.com/i/status/2096187049607135366>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2096187049607135366","post_url":"https://x.com/i/status/2096187049607135366","posted_at":"2026-09-05T10:41:52+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @jun_song As long as the cost isn’t prohibitively high, there is nothing a human can do that an AGI cannot.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@Oh9qw6evsPedtLE · 2026-09-05T11:51:23+00:00](<https://x.com/i/status/2096204542291652993>)
 
 <!-- radar-post {"author":{"handle":"Oh9qw6evsPedtLE","id":"1226891414979506184","name":"不会设计的画家不是好纹身师"},"kind":"repost","links":["https://t.co/XJECxcsm2i"],"media":[{"height":2048,"id":"2096204537241710592","type":"photo","url":"https://pbs.twimg.com/media/HRc266LasAADdRn.jpg","width":1127}],"post_id":"2096204542291652993","post_url":"https://x.com/i/status/2096204542291652993","posted_at":"2026-09-05T11:51:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -73226,6 +74523,33 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2096296638600110080/vid/avc1/540x960/WjBp_-OcAjVT-oHH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2096296638600110080/img/6sigx_r6qggX4S3a.jpg>
 
+## [@Chinese_XU · 2026-09-06T08:46:32+00:00](<https://x.com/i/status/2096520412603797569>)
+
+<!-- radar-post {"author":{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},"kind":"repost","post_id":"2096520412603797569","post_url":"https://x.com/i/status/2096520412603797569","posted_at":"2026-09-06T08:46:32+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Phoenixyin13 现在的人还有几个真的会狩猎?
+>
+> 什么叫真的学会？
+>
+> 什么叫认知？
+>
+> 反正我没心情写论文
+>
+> 因为很多论文一眼就知道都是认知有问题的人才能写出来的
+>
+> 否则不会有如此反认知的观点
+>
+> 工具一定会接管一些认知
+>
+> 这在整个文明进化中从来不是一个需要担心的问题
+>
+> 担心，就是你自己有问题
+>
+> 而不是这个世界
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@highyieldYT · 2026-09-06T11:20:17+00:00](<https://x.com/i/status/2096559106299429114>)
 
 <!-- radar-post {"author":{"handle":"highyieldYT","id":"824232890850480128","name":"High Yield"},"kind":"repost","link_card":{"title":"AI is running out of Power","url":"https://youtu.be/nB4wFU43wck?si=t-jD9dmJEFuKf9rt"},"links":["https://t.co/DTYYcRi4G6","https://youtu.be/nB4wFU43wck?si=t-jD9dmJEFuKf9rt"],"post_id":"2096559106299429114","post_url":"https://x.com/i/status/2096559106299429114","posted_at":"2026-09-06T11:20:17+00:00","repost_time":null,"reposted_by":[{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"}]} -->
@@ -73337,6 +74661,26 @@
 
 **Media** · <https://pbs.twimg.com/media/HRimY87agAACS2J.jpg>
 
+## [@kaptonia · 2026-09-06T17:46:47+00:00](<https://x.com/i/status/2096656369717830034>)
+
+<!-- radar-post {"author":{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"},"kind":"repost","post_id":"2096656369717830034","post_url":"https://x.com/i/status/2096656369717830034","posted_at":"2026-09-06T17:46:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Hammer_EU_9527","id":"1560392605342605312","name":"山坞佬观世界✝️"},"kind":"original","media":[{"height":2048,"id":"2096641465527189506","type":"photo","url":"https://pbs.twimg.com/media/HRjETe4aQAIo0H-.jpg","width":946},{"height":2048,"id":"2096641465514704896","type":"photo","url":"https://pbs.twimg.com/media/HRjETe1bwAAlZ6n.jpg","width":946}],"post_id":"2096641473806520750","post_url":"https://x.com/i/status/2096641473806520750","posted_at":"2026-09-06T16:47:35+00:00"},"quotes":"https://x.com/i/status/2096641473806520750","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 你把民主当成什么了，难道民主是一个青天大老爷到你脸上制定神圣律法让你去心领神会？
+>
+> 民主的本质是一种低成本的共识与合法性机制。民主的运行前提不是什么民智，而正是每个人的自私与不想遵守规则结合起来，形成的一种维护个人利益平衡的暂时约定，当然也经常面临利益平衡失衡后的崩溃。想象遵守规则的人之间能有民主本身就是做梦，我看相反，现在的中国正是民主最好的温床。
+
+**Quote** · <https://x.com/i/status/2096641473806520750>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @Hammer_EU_9527
+
+<!-- radar-text quote_post.text -->
+> 为啥中国民主化是个非常幼稚的想法？再上一个极好的小例子，我这帖子，小红书网友一声不吭就偷走了，一字不漏直接发布在小红书。其实这种直接偷、直接抄袭的现象在中国大陆是极其普遍的，无论是影视、歌曲、书籍、学术、综艺节目还是啥，中国大陆是有多少抄日韩、欧美的，都是有据可查。全是那种“有便宜不占王八蛋”、“我拿到就是我的”的心理。你看就截图中这还是ip在上海的呢，上海算是国内素质比较好的城市。所以，就这基本盘，指望他们民主化，不是闹笑话了吗？祝福他们被共产党一直管着才是最佳选择。
+
+**Media** · <https://pbs.twimg.com/media/HRjETe4aQAIo0H-.jpg> · <https://pbs.twimg.com/media/HRjETe1bwAAlZ6n.jpg>
+
 ## [@Turn_Trout · 2026-09-06T19:38:32+00:00](<https://x.com/i/status/2096684492958187855>)
 
 <!-- radar-post {"author":{"handle":"Turn_Trout","id":"1466176799960797186","name":"Alex Turner"},"kind":"repost","link_card":{"title":"An Alien Mind","url":"https://openai.com/index/an-alien-mind/"},"links":["https://openai.com/index/an-alien-mind/","https://t.co/kB8HZMqQwo"],"post_id":"2096684492958187855","post_url":"https://x.com/i/status/2096684492958187855","posted_at":"2026-09-06T19:38:32+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -73426,6 +74770,34 @@
 > The dark and distressing way that Silicon Valley talks about A.I. can be traced to a philosophy that influenced many tech executives.
 
 **Links** · <https://t.co/GrLO6eNgCF> · <https://www.nytimes.com/2026/09/05/opinion/ai-silicon-valley.html?unlocked_article_code=1.-1A.Na0T.8d3evY_9Hw4Y&amp;smid=tw-share>
+
+## [@heibazahei · 2026-09-06T23:18:01+00:00](<https://x.com/i/status/2096739730050412966>)
+
+<!-- radar-post {"author":{"handle":"heibazahei","id":"1492931898","name":"欧阳若宇"},"kind":"repost","links":["https://t.co/cIJX5ACmck","https://wheat-mountain-trail.o414120915.chatgpt.site"],"post_id":"2096739730050412966","post_url":"https://x.com/i/status/2096739730050412966","posted_at":"2026-09-06T23:18:01+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我让chatgpt做的抗麦小游戏
+>
+> https://t.co/cIJX5ACmck
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/cIJX5ACmck> · <https://wheat-mountain-trail.o414120915.chatgpt.site>
+
+## [@heibazahei · 2026-09-06T23:23:41+00:00](<https://x.com/i/status/2096741154679333047>)
+
+<!-- radar-post {"author":{"handle":"heibazahei","id":"1492931898","name":"欧阳若宇"},"kind":"repost","links":["https://t.co/zQTTpnqx43"],"media":[{"height":1942,"id":"2096741151089065984","type":"photo","url":"https://pbs.twimg.com/media/HRke98ibgAAQES4.jpg","width":1170}],"post_id":"2096741154679333047","post_url":"https://x.com/i/status/2096741154679333047","posted_at":"2026-09-06T23:23:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2096739730050412966","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/zQTTpnqx43
+
+**Quote** · <https://x.com/i/status/2096739730050412966>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/zQTTpnqx43>
+
+**Media** · <https://pbs.twimg.com/media/HRke98ibgAAQES4.jpg>
 
 ## [@yingzhili · 2026-09-07T01:20:50+00:00](<https://x.com/i/status/2096770637662417004>)
 
@@ -73710,6 +75082,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HRn9PNKbMAAziX7.jpg>
 
+## [@willdepue · 2026-09-07T18:03:42+00:00](<https://x.com/i/status/2097023014697091552>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2097023014697091552","post_url":"https://x.com/i/status/2097023014697091552","posted_at":"2026-09-07T18:03:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"original","post_id":"2097022794819080600","post_url":"https://x.com/i/status/2097022794819080600","posted_at":"2026-09-07T18:02:49+00:00"},"quotes":"https://x.com/i/status/2097022794819080600","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> ”If in 2018 you are not an accelerationist, you have no heart. If in 2026 you are not safetyist you have no brain.”
+
+**Quote** · <https://x.com/i/status/2097022794819080600>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @willdepue
+
+<!-- radar-text quote_post.text -->
+> “If at age 18 you are not an accelerationist, you have no heart. If at age 25 you are not safetyist you have no brain.” something something
+
 ## [@_NathanCalvin · 2026-09-07T18:18:13+00:00](<https://x.com/i/status/2097026669743837387>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","media":[{"height":922,"id":"2097025945722834944","type":"photo","url":"https://pbs.twimg.com/media/HRoh_LOWUAA4rAx.jpg","width":1506}],"post_id":"2097026669743837387","post_url":"https://x.com/i/status/2097026669743837387","posted_at":"2026-09-07T18:18:13+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -73954,6 +75342,60 @@
 
 <!-- radar-text quote_post.text -->
 > It is extremely sad that this didn't end up as an example of how the labs could cooperate/coordinate, because the stakes will be so much higher in the future.
+
+## [@XMihura · 2026-09-08T08:27:26+00:00](<https://x.com/i/status/2097240383214211454>)
+
+<!-- radar-post {"author":{"handle":"XMihura","id":"1262060022332301312","name":"Mihura"},"kind":"repost","post_id":"2097240383214211454","post_url":"https://x.com/i/status/2097240383214211454","posted_at":"2026-09-08T08:27:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"XMihura","id":"1262060022332301312","name":"Mihura"},"kind":"original","post_id":"2097229112221769925","post_url":"https://x.com/i/status/2097229112221769925","posted_at":"2026-09-08T07:42:39+00:00"},"quotes":"https://x.com/i/status/2097229112221769925","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> llevaba un tiempo mascándose pero con el drama de Navier-Stokes el debate ha explotado en las últimas semanas. Os resumo:
+>
+> - en los últimos meses varias conjeturas y problemas famosos han caído debido a la IA. En algunos casos siendo formalizaciones en Lean (un programa para probar teoremas matemáticos) que son completamente ininteligibles
+>
+> - muchos matemáticos están viendo como problemas sobre los que llevan una vida trabajando están cayendo frente a los últimos modelos
+>
+> - las matemáticas, como cualquier disciplina académica, es un campo muy competitivo. Si alguien usa la IA para ayudar en su investigación, está en ventaja y por tanto es fuerza a todos a utilizar la IA para seguir siendo competitivos.
+>
+> los argumentos del debate son estos:
+>
+> - algunos matemáticos no están contentos con esto porque le quita la diversión a hacer matemáticas (muchos lo describen como jugar a las tragaperras)
+>
+> - otros dicen que da igual, el objetivo es resolver los problemas y aumentar el conocimiento, da igual como
+>
+> - otros como Tao utilizan racionalizaciones un poco más elaboradas, argumentando que en el proceso de resolver un problema es donde se crean campos de matemáticas interesantes, y que tener demostraciones ininteligibles e inmediatas a los problemas resta incentivos que van a perjudicar al desarrollo de las matemáticas ya que estas areas no van a ser exploradas
+>
+> -  muchos matemáticos (muxos tirando a commies/leftist) lo ven como si megacorporaciones estuvieran destruyendo su precioso campo del conocimiento para hacer publicidad de sus modelos, a estas corporaciones según ellos, no le importan las matemáticas y le están quitando la gracia
+>
+> en mi opinión, es estos debates son fútiles, es la negación de una realidad inexorable
+>
+> el problema de fondo aquí no es el futuro de la ciencia, sine el del ego humano
+>
+> durante milenios, el ser humano se ha aferrado a la idea de que el razonamiento, la creatividad y las matemáticas era lo que nos separaba de las bestias y de las máquinas
+>
+> pero no es así. el razonamiento lógico es simplemente un proceso de búsqueda y la technocapital machine ha encontrado la forma de escalarlo a partir de verter gigavatios en obleas de silicio
+>
+> las matemáticas no nos pertenecen
+>
+> toca tener humildad. debemos aceptar que, al final del día, solo somos primates con cerebros diseñados por la evolución para cazar en la sabana, no necesariamente para entender la estructura del universo
+>
+> el progreso del conocimiento no se va a frenar porque a un catedrático ya no le parezca "divertido" su trabajo o porque un purista sienta que le han quitado la épica al descubrimiento
+>
+> la transición ya ha comenzado. es hora de abandonar el antropocentrismo, bajarnos del pedestal y aceptar nuestro nuevo rol
+>
+> the technocapital machine is unstoppable
+
+**Quote** · <https://x.com/i/status/2097229112221769925>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @XMihura
+
+<!-- radar-text quote_post.text -->
+> the math academic community is already collapsing
+>
+> AI will kill academia and in fact it will kill most knowledge work
+>
+> some revolt is expected
 
 ## [@milvusio · 2026-09-08T09:38:12+00:00](<https://x.com/i/status/2097258192170610833>)
 
@@ -74238,7 +75680,7 @@
 
 ## [@_aidan_clark_ · 2026-09-08T17:27:56+00:00](<https://x.com/i/status/2097376401364255173>)
 
-<!-- radar-post {"author":{"handle":"_aidan_clark_","id":"1332464886979452928","name":"Aidan Clark"},"kind":"repost","post_id":"2097376401364255173","post_url":"https://x.com/i/status/2097376401364255173","posted_at":"2026-09-08T17:27:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","media":[{"height":1254,"id":"2097361302931087365","type":"photo","url":"https://pbs.twimg.com/media/HRtS_iLboAUUlYv.jpg","width":1254}],"post_id":"2097374640582668336","post_url":"https://x.com/i/status/2097374640582668336","posted_at":"2026-09-08T17:20:56+00:00"},"quotes":"https://x.com/i/status/2097374640582668336","repost_time":null,"reposted_by":[{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
+<!-- radar-post {"author":{"handle":"_aidan_clark_","id":"1332464886979452928","name":"Aidan Clark"},"kind":"repost","post_id":"2097376401364255173","post_url":"https://x.com/i/status/2097376401364255173","posted_at":"2026-09-08T17:27:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2097374640582668336","repost_time":null,"reposted_by":[{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
 
 <!-- radar-text text -->
 > AI is progressing very fast.
@@ -74248,17 +75690,6 @@
 **Quote** · <https://x.com/i/status/2097374640582668336>
 
 **Reposted by** @joedaroo · repost time unknown
-
-**Quoted post** · @OpenAI
-
-<!-- radar-text quote_post.text -->
-> We’re sharing a solution to the Navier-Stokes Millennium Prize Problem, one of the deepest problems at the frontier of mathematics.
->
-> The proof was produced by a group of agents, using an OpenAI next-generation model significantly more capable than GPT-6 Astra.
->
-> The problem concerns whether the description of smooth three-dimensional fluid motion modeled by the Navier-Stokes equations can break down. It has remained unresolved for roughly 90 years.
-
-**Media** · <https://pbs.twimg.com/media/HRtS_iLboAUUlYv.jpg>
 
 ## [@polynoamial · 2026-09-08T17:47:20+00:00](<https://x.com/i/status/2097381286193316203>)
 
@@ -74329,6 +75760,23 @@
 
 **Reposted by** @eli_lifland, @EvanHub · repost time unknown
 
+## [@wuzhige4pixel · 2026-09-08T19:47:04+00:00](<https://x.com/i/status/2097411416752009673>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2097411416752009673","post_url":"https://x.com/i/status/2097411416752009673","posted_at":"2026-09-08T19:47:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2096187049607135366","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @jun_song 其实AGI的定义也可以很简单:&#32;
+>
+> 将所有人类能做到的事情定义为集合A，AI能做到的所有事情定义为集合B
+>
+> 只要A⊆B，那么这个AI就实现了AGI
+>
+> 因为不存在“人能做到而AI做不到的事情”
+
+**Quote** · <https://x.com/i/status/2096187049607135366>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@LLMenjoyer · 2026-09-08T19:59:01+00:00](<https://x.com/i/status/2097414425888366767>)
 
 <!-- radar-post {"author":{"handle":"LLMenjoyer","id":"1729492887031955456","name":"llm_enjoyer"},"kind":"repost","post_id":"2097414425888366767","post_url":"https://x.com/i/status/2097414425888366767","posted_at":"2026-09-08T19:59:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"billyhumblebrag","id":"1539239013621579777","name":"billy"},"kind":"original","post_id":"2097397048559440065","post_url":"https://x.com/i/status/2097397048559440065","posted_at":"2026-09-08T18:49:58+00:00"},"quotes":"https://x.com/i/status/2097397048559440065","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -74345,6 +75793,26 @@
 <!-- radar-text quote_post.text -->
 > Rumour is that anthropic has discovered a totally new class of antibiotic effective against resistant bacteria.&#32;
 > They plan to announce it at their IPO. They really hope a competitor doesn't spend a bunch of compute to try and scoop them and release it first......
+
+## [@wuzhige4pixel · 2026-09-08T20:00:19+00:00](<https://x.com/i/status/2097414750980469033>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","link_card":{"title":"Codex Resets Alert","url":"https://t.me/codex_resets/37"},"links":["https://t.co/6CRjBRw5Hx","https://t.me/codex_resets/37"],"post_id":"2097414750980469033","post_url":"https://x.com/i/status/2097414750980469033","posted_at":"2026-09-08T20:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @mylifcc 建议开启这个tg频道的通知
+>
+> 早有预言
+>
+> https://t.co/6CRjBRw5Hx
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Codex Resets Alert**
+
+<!-- radar-text link_card.description -->
+> ⚠️ Possible Codex reset by Sep 8, 02:00 UTC @Gelassoldat @rezoundous Who says it won't reset in a while 👀 - Tibo Update: Never gonna give you up Never gonna let you down Never gonna run around and...
+
+**Links** · <https://t.co/6CRjBRw5Hx> · <https://t.me/codex_resets/37>
 
 ## [@gakonst · 2026-09-08T20:17:54+00:00](<https://x.com/i/status/2097419177250136173>)
 
@@ -74488,6 +75956,15 @@
 
 **Reposted by** @eli_lifland, @EthanJPerez · repost time unknown
 
+## [@HuntGather83 · 2026-09-09T01:31:35+00:00](<https://x.com/i/status/2097498119344685506>)
+
+<!-- radar-post {"author":{"handle":"HuntGather83","id":"1106989882604314624","name":"Hunter Gatherer"},"kind":"repost","post_id":"2097498119344685506","post_url":"https://x.com/i/status/2097498119344685506","posted_at":"2026-09-09T01:31:35+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> A temporary ban requires both the US and China to act on it. China will easily agree publicly and move full speed behind the curtain so it's a non-starter. Best we can hope for is US alignment and win the race. The US, despite it's many faults, is far and away the best steward of Manhattan project class power. It's either us or China who will steward civilization for the next century. People need to accept that  and take a side.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@V_brigade_Eric · 2026-09-09T01:38:14+00:00](<https://x.com/i/status/2097499791408374233>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2097499791408374233","post_url":"https://x.com/i/status/2097499791408374233","posted_at":"2026-09-09T01:38:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"springtang8899","id":"1666627996772622337","name":"唐立春"},"kind":"original","media":[{"height":1536,"id":"2097428203141033984","type":"photo","url":"https://pbs.twimg.com/media/HRuP1o4bcAAaqAK.jpg","width":2048}],"post_id":"2097428217842020391","post_url":"https://x.com/i/status/2097428217842020391","posted_at":"2026-09-08T20:53:50+00:00"},"quotes":"https://x.com/i/status/2097428217842020391","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -74555,6 +76032,38 @@
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HRvawxtawAASZC9.jpg> · <https://pbs.twimg.com/media/HRvawxzbgAAfZ01.jpg> · <https://pbs.twimg.com/media/HRvawxybAAAUq45.jpg> · <https://pbs.twimg.com/media/HRvawxuaQAAFmjN.jpg>
+
+## [@wuzhige4pixel · 2026-09-09T02:21:57+00:00](<https://x.com/i/status/2097510794321940826>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2097510794321940826","post_url":"https://x.com/i/status/2097510794321940826","posted_at":"2026-09-09T02:21:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"quote","post_id":"2097509527465984120","post_url":"https://x.com/i/status/2097509527465984120","posted_at":"2026-09-09T02:16:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097476216139968662"},"quotes":"https://x.com/i/status/2097509527465984120","reply_context":"link_only","reply_to":"https://x.com/i/status/2097101265423704193","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @SydneyDaddy1 其实他还是想减速的，但成功的可能性不大，所以选择“打不过就加入”
+>
+> 这也是为什么即使有诸多负效用/风险，我也不赞成阻碍美国AI的发展，除非能连着中国一起阻碍
+>
+> 但后者是非常困难的，摧毁现在的半导体供应链都不可能做到(而且这只会将中国拉到跟美国更近的起跑线上，能够有更多的时间窗口搞国产替代)
+
+**Reply to** · <https://x.com/i/status/2097101265423704193>
+
+**Quote** · <https://x.com/i/status/2097509527465984120>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @wuzhige4pixel
+
+<!-- radar-text quote_post.text -->
+> @elonmusk 之前也是这么想的，他在公开场合多次警告AI带来的巨大风险
+>
+> 但后来他意识到这一切其实已经不可能停下来了(他在前段时间的一个播客访谈中有明说)，于是他选择“打不过就加入”
+>
+> 本质上@AnthropicAI - @DarioAmodei 和他的想法一样，AI发展已经难以刹车，那么只能选择一个相对最不坏的结果(比如让中国拥有AGI)
+>
+> 那么唯一的办法就是让自己能够至少在业内有足够的话语权，从而在力所能及的范围内让事情往尽可能好的方向发展，而不是像@GoogleDeepMind 一样甚至要失去上桌的资格
+>
+> CC @SydneyDaddy1 @rickawsb
+
+**Quote** · <https://x.com/i/status/2097476216139968662>
 
 ## [@boazbaraktcs · 2026-09-09T02:40:06+00:00](<https://x.com/i/status/2097515359200768143>)
 
@@ -74833,6 +76342,17 @@
 
 **Reposted by** @v_brigade · repost time unknown
 
+## [@romanhelmetguy · 2026-09-09T14:46:55+00:00](<https://x.com/i/status/2097698270256545953>)
+
+<!-- radar-post {"author":{"handle":"romanhelmetguy","id":"1541478309623730180","name":"Roman Helmet Guy"},"kind":"repost","post_id":"2097698270256545953","post_url":"https://x.com/i/status/2097698270256545953","posted_at":"2026-09-09T14:46:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097497037956891126","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> If you’re truly worried about AI safety, there is only one feasible solution: Get so fucking far ahead of China that they beg us on their hands and knees to monitor and restrict their AI capabilities in return for a reprieve. Everything else is wasted words.
+
+**Quote** · <https://x.com/i/status/2097497037956891126>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@m_bourgon · 2026-09-09T15:02:24+00:00](<https://x.com/i/status/2097702166731362625>)
 
 <!-- radar-post {"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"repost","links":["https://t.co/TBquHfsuBg","https://t.co/caIULKbKYX","https://techgov.intelligence.org/research/an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence"],"media":[{"height":1097,"id":"2097702161170006016","type":"photo","url":"https://pbs.twimg.com/media/HRyJAGEbgAA6jv1.jpg","width":1200}],"post_id":"2097702166731362625","post_url":"https://x.com/i/status/2097702166731362625","posted_at":"2026-09-09T15:02:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Alyssafarah","id":"37841185","name":"Alyssa Farah Griffin"},"kind":"original","post_id":"2097677672482590836","post_url":"https://x.com/i/status/2097677672482590836","posted_at":"2026-09-09T13:25:04+00:00"},"quotes":"https://x.com/i/status/2097677672482590836","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -74856,6 +76376,19 @@
 
 <!-- radar-text quote_post.text -->
 > The AI warnings coming out in the last 24 hours are deadly serious. But any efforts to slow the pace of development &amp;amp; implement guardrails have to be global. It’s meaningless for the US to self-regulate when China continues advancing.
+
+## [@caesar_pounce · 2026-09-09T15:24:24+00:00](<https://x.com/i/status/2097707704554828125>)
+
+<!-- radar-post {"author":{"handle":"caesar_pounce","id":"4560685828","name":"Caesar"},"kind":"repost","post_id":"2097707704554828125","post_url":"https://x.com/i/status/2097707704554828125","posted_at":"2026-09-09T15:24:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097698270256545953","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Friends I want you to imagine if America hadn't gotten to the atomic bomb first. Please be realistic. This isn't a game.
+>
+> And then realize AI is the same situation. If it is ten times more dangerous, then it is ten times as important that we win.
+
+**Quote** · <https://x.com/i/status/2097698270256545953>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@GovPritzker · 2026-09-09T15:56:52+00:00](<https://x.com/i/status/2097715871309312220>)
 
@@ -75131,12 +76664,12 @@
 
 ## [@METR_Evals · 2026-09-09T19:15:55+00:00](<https://x.com/i/status/2097765966088487290>)
 
-<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2097765966088487290","post_url":"https://x.com/i/status/2097765966088487290","posted_at":"2026-09-09T19:15:55+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2097765966088487290","post_url":"https://x.com/i/status/2097765966088487290","posted_at":"2026-09-09T19:15:55+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > We have reached an agreement with Anthropic to conduct an independent investigation of agent incidents at the company and of their models’ alignment properties. We will publish one or more reports that will share our findings and describe our terms of engagement.
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @wuzhige4pixel, @EthanJPerez · repost time unknown
 
 ## [@theo · 2026-09-09T20:03:50+00:00](<https://x.com/i/status/2097778026113318960>)
 
@@ -75309,7 +76842,7 @@
 
 ## [@BBCNewsnight · 2026-09-09T22:13:00+00:00](<https://x.com/i/status/2097810529339187515>)
 
-<!-- radar-post {"author":{"handle":"BBCNewsnight","id":"20543416","name":"BBC Newsnight"},"kind":"repost","media":[{"duration":98.28,"format":"video/mp4","height":540,"id":"2097797461016211464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2097797461016211464/img/OamxMtpVn2CVJxmz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2097797461016211464/vid/avc1/960x540/moaQ9tLY2H7gGNbS.mp4","width":960}],"post_id":"2097810529339187515","post_url":"https://x.com/i/status/2097810529339187515","posted_at":"2026-09-09T22:13:00+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"BBCNewsnight","id":"20543416","name":"BBC Newsnight"},"kind":"repost","media":[{"duration":98.28,"format":"video/mp4","height":540,"id":"2097797461016211464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2097797461016211464/img/OamxMtpVn2CVJxmz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2097797461016211464/vid/avc1/960x540/moaQ9tLY2H7gGNbS.mp4","width":960}],"post_id":"2097810529339187515","post_url":"https://x.com/i/status/2097810529339187515","posted_at":"2026-09-09T22:13:00+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > “You just said that 10% doesn’t seem an unreasonable estimate that AI could kill all humans”
@@ -75322,7 +76855,7 @@
 >
 > #Newsnight
 
-**Reposted by** @EvanHub, @So8res · repost time unknown
+**Reposted by** @EvanHub, @wuzhige4pixel, @So8res · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2097797461016211464/vid/avc1/960x540/moaQ9tLY2H7gGNbS.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2097797461016211464/img/OamxMtpVn2CVJxmz.jpg>
 
@@ -75874,6 +77407,40 @@
 **Reposted by** @v_brigade · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2098030476049129472/vid/avc1/1920x1080/R72iYDG8rE7i7K7b.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2098030476049129472/img/7pre3Z5hoZ10L4Wx.jpg>
+
+## [@wuzhige4pixel · 2026-09-10T13:10:11+00:00](<https://x.com/i/status/2098036315275362676>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2098036315275362676","post_url":"https://x.com/i/status/2098036315275362676","posted_at":"2026-09-10T13:10:11+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 因为不管@AnthropicAI 是否“率先实现”，其他公司乃至中国这样的独裁国家也会全力去推动，单方面减速毫无意义
+>
+> 因此他们选择让最有责任意识的人(也就是自己)站在前沿，获得行业内的话语权，从而有能力做出某些只有这个位置上的人才能做出的努力，而不是像@GoogleDeepMind 那样甚至要失去上桌的资格
+>
+> 我不认为@AnthropicAI 必然是善的，甚至不排除@DarioAmodei 所有的公开文章/演讲全是精心构造的谎言的可能性(但他同样有可能是真心实意这么想)
+>
+> 至少他们表现得比大多数AI公司要好很多，尤其是为了利益敢于向公众公开撒谎的某些人领导的公司
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@wuzhige4pixel · 2026-09-10T13:29:57+00:00](<https://x.com/i/status/2098041287559790840>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2098041287559790840","post_url":"https://x.com/i/status/2098041287559790840","posted_at":"2026-09-10T13:29:57+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我突然想到，厂商对平均单流速度限流到一个可以接受的水准，不仅可以更稳定地服务更多用户/省出算力，还能让部分客户误以为这个模型比其他模型便宜🤡
+>
+> 毕竟很多人是按墙钟甚至体感时间算钞票燃烧速度的🤡
+>
+> 好一点的会按token数(鬼知道是input还是output还是cached input)算😁
+>
+> 专业的会按input/cached input/output token分开算👍
+>
+> 更专业的会看provider的cache ttl是否足够长，太短的话直接影响hit rate，以5到20倍的速度燃烧钞票🚀
+>
+> 最专业的会将harness优化到极致(包括但不限于cache hit rate/token efficiency)后计算单任务(比如处理一个issue)的平均价格(api价格，美元计价)👑
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@willmacaskill · 2026-09-10T14:16:22+00:00](<https://x.com/i/status/2098052969614688724>)
 
@@ -78823,6 +80390,55 @@
 
 **Reposted by** @So8res, @ESYudkowsky · repost time unknown
 
+## [@JayShooster · 2026-09-14T17:40:37+00:00](<https://x.com/i/status/2099553921958338883>)
+
+<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2099553921958338883","post_url":"https://x.com/i/status/2099553921958338883","posted_at":"2026-09-14T17:40:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BedoyaUSA","id":"1527667673668239364","name":"Alvaro Bedoya"},"kind":"original","link_card":{"title":"Justice Department, Federal Trade Commission Issue Antitrust Policy","url":"https://www.justice.gov/archives/opa/pr/justice-department-federal-trade-commission-issue-antitrust-policy-statement-sharing"},"links":["https://t.co/aQsqGn1xjX","https://www.justice.gov/archives/opa/pr/justice-department-federal-trade-commission-issue-antitrust-policy-statement-sharing"],"post_id":"2099144876939948254","post_url":"https://x.com/i/status/2099144876939948254","posted_at":"2026-09-13T14:35:13+00:00"},"quotes":"https://x.com/i/status/2099144876939948254","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> It's intuitively appealing (and very comforting) to dismiss  top AI researchers as hypocrites.
+>
+> After all, if they *really* believed in the catastrophic consequences of their work, they wouldn't keep doing it, right?
+>
+> Unfortunately, that ignores an extremely well-documented historical record that the world's top scientists did exactly that with nuclear weapons.
+>
+> We know that Einstein and many other scientists who supported the development of nuclear weapons believed that they posed catastrophic *and even existential* risks to humanity.
+>
+> They did it anyway to win an arms race with Germany.
+>
+> When today's top scientists tell you that they're building superintelligence that might kill everyone, you should take them at their word. People justify all sorts of horrors when they believe they're locked in an arms race, as today's scientists do.
+>
+> You don't have to believe that they are right. But you need a better reason to believe that they are wrong. The majority of top AI scientists (including folks inside and outside of industry) believe the technology poses catastrophic risks to humanity, according to the most representative survey of the field.&#32;
+>
+> "We survived nuclear weapons so therefore we shouldn't take existential risk from AI seriously" is not a good argument.
+>
+> We survived nuclear weapons because took the threat seriously and did something about it.&#32;
+>
+> Unfortunately, we didn't listen to the scientists until the bombs started going off and until after we learned that fears about the Nazi nuclear program were misplaced.
+>
+> Thankfully, we can learn from this history and take decisive action before it is too late.
+
+**Quote** · <https://x.com/i/status/2099144876939948254>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @BedoyaUSA
+
+<!-- radar-text quote_post.text -->
+> 1) AI will not eradicate humanity. Humans survived an ice age, the Black Death, two world wars, and (so far) the advent of nuclear weapons. Anyone who is loudly warning of AI-caused human extinction should not be taken seriously.
+>
+> 2) If you worked in a company where you anticipated a 10% chance that your product would kill ten people, let alone all people, the correct response would be horror, ceasing all operations, and likely contacting the police or other criminal authorities. I am obviously no Coxon booster but at least his behavior is in line with his stated beliefs. Any current AI company employees saying "yes, me too, the thing we are building and about to IPO may kill all humans" should, again, not be taken seriously. Their actions betray their actual beliefs.&#32;
+>
+> 3) Antitrust law does not prevent AI companies from coordinating to make sure AI does not hurt people. It does not prevent companies working together to make sure it doesn't hack people; the DOJ and FTC made this clear a decade ago when they issued a policy statement saying that the agencies "do not believe that antitrust is – or should be – a roadblock to legitimate cybersecurity information sharing." The same principles apply here. See: https://t.co/aQsqGn1xjX
+>
+> 4) Antitrust law does absolutely prevent AI companies from organizing to prevent the entry of cheaper, upstart rivals because the bigger companies are burning cash and failing to achieve sufficient profitability. The panic of individual employees may be sincere if misguided, but the moves by their CEOs to achieve some kind of broad "antitrust waiver" or "exemption" should be meet with deep skepticism in light of the economics of the industry and the threat they face from open models.
+
+**Justice Department, Federal Trade Commission Issue Antitrust Policy**
+
+<!-- radar-text quote_post.link_card.description -->
+> The Department of Justice and the Federal Trade Commission today issued a policy statement on the sharing of cybersecurity information that makes clear that properly designed cyber threat information...
+
+**Links** · <https://t.co/aQsqGn1xjX> · <https://www.justice.gov/archives/opa/pr/justice-department-federal-trade-commission-issue-antitrust-policy-statement-sharing>
+
 ## [@TheZvi · 2026-09-14T19:08:49+00:00](<https://x.com/i/status/2099576117367607552>)
 
 <!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2099576117367607552","post_url":"https://x.com/i/status/2099576117367607552","posted_at":"2026-09-14T19:08:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/tIK3kH4xfN"],"media":[{"height":1423,"id":"2099560532395380736","type":"photo","url":"https://pbs.twimg.com/media/HSMjLiXbUAAl2cr.jpg","width":1080}],"post_id":"2099560536581242973","post_url":"https://x.com/i/status/2099560536581242973","posted_at":"2026-09-14T18:06:54+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2099506546476728736"},"quotes":"https://x.com/i/status/2099560536581242973","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
@@ -78911,7 +80527,7 @@
 
 ## [@DKokotajlo · 2026-09-14T20:44:54+00:00](<https://x.com/i/status/2099600298855829616>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","links":["https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub","https://t.co/TxMNr0vhrL"],"post_id":"2099600298855829616","post_url":"https://x.com/i/status/2099600298855829616","posted_at":"2026-09-14T20:44:54+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","links":["https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub","https://t.co/TxMNr0vhrL"],"post_id":"2099600298855829616","post_url":"https://x.com/i/status/2099600298855829616","posted_at":"2026-09-14T20:44:54+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > Dan Selsam is a current OpenAI capabilities researcher. (since 2022) He was my boss for a while. He doesn't have a twitter account but has made this public statement of his views on AI risk and sent it to me to share:
@@ -78961,7 +80577,7 @@
 >
 > Link to original doc: https://t.co/TxMNr0vhrL
 
-**Reposted by** @eli_lifland, @EvanHub · repost time unknown
+**Reposted by** @eli_lifland, @EvanHub, @wuzhige4pixel · repost time unknown
 
 **Links** · <https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub> · <https://t.co/TxMNr0vhrL>
 
@@ -79709,6 +81325,15 @@
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
+## [@EigenGender · 2026-09-15T21:01:20+00:00](<https://x.com/i/status/2099966822531624994>)
+
+<!-- radar-post {"author":{"handle":"EigenGender","id":"1374206341397377026","name":"EigenGender 🔸"},"kind":"repost","post_id":"2099966822531624994","post_url":"https://x.com/i/status/2099966822531624994","posted_at":"2026-09-15T21:01:20+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> if the average person truly understood what the project of artificial superintelligence was and how it was trying to transform the world the reaction wouldn’t be “how is that an existential risk” but “how the fuck is that not an existential risk what the fuck are you doing”
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@wanghandd · 2026-09-15T23:46:29+00:00](<https://x.com/i/status/2100008382942072996>)
 
 <!-- radar-post {"author":{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"},"kind":"repost","links":["https://t.co/pcMmqWGA7z"],"media":[{"height":2048,"id":"2100008364516499456","type":"photo","url":"https://pbs.twimg.com/media/HSS6ezBa4AAon7X.jpg","width":1178},{"height":1586,"id":"2100008364508090370","type":"photo","url":"https://pbs.twimg.com/media/HSS6ey_akAIsUU3.jpg","width":1290}],"post_id":"2100008382942072996","post_url":"https://x.com/i/status/2100008382942072996","posted_at":"2026-09-15T23:46:29+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -79777,6 +81402,127 @@
 > https://t.co/nBzsOfdLq8
 
 **Links** · <https://open.substack.com/pub/erikhoel/p/humanitys-flight-93-moment?r=5l1bz&amp;utm_medium=ios> · <https://t.co/nBzsOfdLq8>
+
+## [@yishan · 2026-09-16T06:40:48+00:00](<https://x.com/i/status/2100112647811408291>)
+
+<!-- radar-post {"author":{"handle":"yishan","id":"14553823","name":"Yishan"},"kind":"repost","post_id":"2100112647811408291","post_url":"https://x.com/i/status/2100112647811408291","posted_at":"2026-09-16T06:40:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097476196791709843","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Maybe you have recently become aware of the AI safety debate and the arguments swirling around it.
+>
+> If you want to understand them, you need to understand a couple things that almost everyone gets wrong:
+>
+> There are TWO distinct classes of AI dangers, and it's VERY important to think about them separately, and not let one confuse you about the other.&#32;&#32;
+>
+> Many many people (including many quite intelligent, clear-thinking people) do not effectively understand the fundamental differences between these two classes of dangers.
+>
+> The first one has to do with the theory that an AI far superior to human intelligence (Artificial SuperIntelligence, or ASI) will inevitably wipe out the human race.
+>
+> The second one has to do with the idea that powerful AI will result in very harmful things happening to many human beings, possibly all human beings.
+>
+> Those two sound VERY similar, don't they?
+>
+> They are DIFFERENT.  Understanding how they are different is crucial if you want to think about or contribute usefully to any conversation about AI safety or AI harm.  You might feel like you are Making Very Good Points or Asking Incisive Questions, but if you aren't clear on the differences between the two, you aren't.&#32;&#32;
+>
+> So, I'm going to tell you what the difference is so that you can talk more usefully.
+>
+> The first one concerns itself with a very specific thing, which is ASI (Artificial Superintelligence) that is more intelligent than any human being.  When I say that, I am not referring to a thing like how Einstein is smarter than you, we are talking more about something like how a human being is more intelligent than any mouse.&#32;&#32;
+>
+> In our regular lives, we meet other people who we can tell are smarter than us, vs some who are less smart.  The line is fuzzy, because intelligence has a lot of dimensions. I'm better at a "rotating shapes" kind of intelligence than my wife, and she is better at "words-making" kind of intelligence than I am.
+>
+> But every human is better in almost every dimension of intelligence than every single mouse.
+>
+> That's the level we're talking about: an artificial superintelligence - made up of a computer or a network of computers -  that is more intelligent than any human.  And more intelligent by a long shot, by a wide margin, in an indisputable way like how humans are above mice.
+>
+> That is the first thing.&#32;&#32;
+>
+> The theory says that if you have an AI that is vastly smarter than all humans - in the way that a human is smarter than mice - that superintelligent AI will inevitably, eventually, sooner or later, wipe out every human on the planet.&#32;
+>
+> We will refer to this as "existential risk."
+>
+> The common follow-up question "well, how exactly is it going to do that?" is NOT the important question, and one of the most important elements of understanding this theory is first getting why that particular question is not important.  A couple analogies:
+>
+> Analogy 1: You are playing chess against a grandmaster.  My theory predicts the grandmaster is going to beat you.  You can ask "Well, how exactly is he going to do that?"  I don't know, because I'm not a grandmaster, I just know that a chess grandmaster is almost always going to beat a normal player like you.  And I'd be right.  So the question "how is he going to do that" is not important, and doesn't affect the final outcome.  He's going to figure out a way because he's way better than you.
+>
+> Analogy 2: Humans are smarter than all other animals, comprehensively, by a wide margin.  We have driven numerous species to extinction, not because we hated them or hunted them.  Many of them have died out without most humans even ever thinking about them.  All we did was expand our civilization, use up resources, encroach on habitats, and pretty soon the resources needed by those species went away and they died out.  We figured out a way to get what we wanted because we're way smarter than them, and often we didn't even notice they died as a result.
+>
+> A lesser animal asking, "how are the humans going to wipe us out?" is not asking a relevant question.  We don't know, but we do know that any time humans and lesser species compete for any kind of resources, the humans will win.  The fact that we know who is going to win beforehand - and that it is due to the vastly different levels of intelligence - is the key concept here.
+>
+> A vastly more intelligent AI is likely to care about things that are incomprehensible to us, the way animals can't understand human goals.  It's going to need resources to pursue those goals and it's going to be far more effective at gaining control of them and excluding us from them - in the same way that we are far more effective than other lower species.&#32;&#32;
+>
+> A much more intelligent AI will not care about our interests, it will care about its interests, and to whatever small degree we happen to escape total annihilation from losing access to all our resources, any remaining humans will likely be enslaved into a system that serves the AI's own purposes.
+>
+> That is the first thing.  (Remember how I said at the beginning of this post that there was a first thing, and then a second thing?)
+>
+> The first thing is the most difficult to understand, because you have to extrapolate how a vastly superior intelligence would act, and you can only use analogies like "how do humans treat lesser creatures," and the analogies are messy.
+>
+> But now let's move on to the second thing.
+>
+> The second thing is "everything else you've ever heard that AI might do that's harmful."
+>
+> That's a little inaccurate.  It's actually "everything else you've ever heard that humans might use AI to do that's harmful."&#32;&#32;
+>
+> This is the critical difference.  The first one talks about the inevitable outcome of what happens when two vastly different levels of intelligence collide, e.g. ASI vs humans, or human vs mice.
+>
+> The second one has to do with what happens when humans possess AI as a powerful tool.  This second thing is much easier to understand, because we have many more concrete notions:
+>
+> Like:
+> - the military uses AI to make hyper-efficient killer drones and missiles
+> - your capitalist overlords use AI to replace you and everyone loses their jobs
+> - authoritarian government uses AI to surveil everybody and control the entire population
+> - hackers use AI to break into secure networks and hold companies and governments hostage
+> - students use AI to cheat on homework and show up to college knowing nothing
+> - AI slop saturates the internet and makes it impossible for artists and writers to make a living
+> - terrorists use AI to make biological or nuclear weapons
+>
+> or even things like
+> - the military hands control to an AI and it misinterprets something and launches nuclear attacks and kills millions
+>
+> All of those sound pretty familiar, right?  Yeah, you've heard them before.  We call this second thing "risks from misuse."
+>
+> These problems are not the first class of problem!  This second class of problems exists while AI is a tool that can be controlled by humans, and humans use it to do evil or careless things to each other.  The problems may sound exotic or dystopian or novel, but they are fundamentally problems having to do with flawed human nature.
+>
+> Given a powerful tool, some humans will likely use it to control or otherwise harm others.  This is a very familiar problem.
+>
+> I am not condemning or condoning this. I'm just describing it.
+>
+> That is a fundamentally different danger from the first thing, which is that when a human is far superior to a mouse, the mouse is likely to come to harm because the human cares about doing human things, and the mouse is not gonna make it once the humans get going.
+>
+> =====
+>
+> Hopefully from the above, you have understood the difference between the first thing and the second thing.  I will list them again - see if you now understand how they are different:
+>
+> The first one has to do with the idea that an AI superior to human intelligence (Artificial SuperIntelligence, or ASI) will inevitably wipe out the human race.
+>
+> The second one has to do with the idea that powerful AI will result in very harmful things happening to many human beings, possibly all human beings.
+>
+> Can you tell how they are different now?
+>
+> If not, re-read the stuff from earlier until you understand.
+>
+> We call the first one "existential risk" and we call the second one "risks from misuse."
+>
+> Once you understand, here is the CRUX of the problem:
+>
+> SOLUTIONS TO THE SECOND THING DO NOT HAVE ANYTHING TO DO WITH SOLUTIONS TO THE FIRST THING.
+>
+> In fact, it's worse:
+>
+> Solutions to the second thing (misuse) look roughly like "give powerful AI to as many people as you can, so they can fight the other people using powerful AI."
+>
+> But the general solution to the first one (existential risk) is basically "don't let anyone have powerful AI, no one can control super-intelligent AI."
+>
+> Throughout history, harms from technological misuse typically arise because a small group has control of it and can use it to dominate or harm others.  Once everyone has it, things tend to stabilize: you can hurt me, I can hurt you, maybe we test each other (ouch 💥), and then we agree not to hurt each other.
+>
+> But the first one (existential risk) pretty much just arises if anyone (good or bad!) creates a superintelligence.  Because they aren't going to be able to control it, the superintelligence will decide it has other priorities, and then we will be at great risk of being wiped out.
+>
+> And the solutions that generally work to solve problems like the second thing are EXACTLY THE OPPOSITE of the ones likely to solve the first thing.
+>
+> THIS is why lots of arguments about "AI risk" or "AI safety" go nowhere.  Because someone will be thinking about the risk from the first thing, and another person will be thinking about the risk from the second thing. Both are plausible risks but fundamentally they arise from different things - and so the solutions are not just "bad" or "flawed" - they are likely to be very nearly exact opposites.
+
+**Quote** · <https://x.com/i/status/2097476196791709843>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@myhandle · 2026-09-16T09:25:42+00:00](<https://x.com/i/status/2100154147047932129>)
 
@@ -79928,6 +81674,176 @@
 > アーレントは「この数世紀の間で、これ〔意志の概念〕に関連して本当に何の重要性もない唯一の思想家はカントである」と語る。そして、中動態が存立している限り、意志概念が存在していなかった。以上が、アーレント・國分の見通しだ。カントに意志概念がないというのは転倒した見方ではないのか。
 
 **Reposted by** @marimo_mai · repost time unknown
+
+## [@kesvelt · 2026-09-16T14:59:42+00:00](<https://x.com/i/status/2100238200207716488>)
+
+<!-- radar-post {"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"repost","links":["https://academic.oup.com/nsr/article/13/14/nwag103/8487636","https://kesvelt.substack.com/","https://pubmed.ncbi.nlm.nih.gov/37929787/","https://pubmed.ncbi.nlm.nih.gov/41575207/","https://securebio.org/detection/","https://securedna.org/","https://t.co/07sKRKhtcR","https://t.co/9w1mIqdJOo","https://t.co/EiTTn2arLz","https://t.co/FxZkPbd7hv","https://t.co/HtColeSO4O","https://t.co/MFL6GHBWZA","https://t.co/NLsEqAsxEa","https://t.co/Two27IDlGl","https://t.co/VJKP26jDHt","https://t.co/VqhxikDznX","https://t.co/ZdRnfSWK6t","https://t.co/iRx1fiHakU","https://t.co/mdjcQ2dxkl","https://t.co/vJc1Cl7LxY","https://t.co/vhkN8QI6EE","https://t.co/wJBAfBSjx2","https://t.co/ye2YVRkAVU","https://www.biorxiv.org/content/10.1101/2024.03.20.585782v2","https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics","https://www.gcsp.ch/publications/securing-civilisation-against-catastrophic-pandemics","https://www.nature.com/articles/s41467-025-67955-3","https://www.nature.com/articles/s41586-023-06617-0","https://www.nature.com/articles/s41586-025-10006-0","https://www.nature.com/articles/s41587-026-03266-2","https://www.nature.com/articles/s41598-024-57441-z","https://x.com/DKokotajlo/status/2099600298855829616","https://x.com/DavidRBellamy/status/2099187370407112758","https://x.com/SGRodriques/status/2099641048192725387"],"media":[{"alt_text":"Albert Einstein and Leo Szilard reenacting their discussion of the 1939 letter to President Roosevelt. Szilard conceived the nuclear chain reaction in 1933 after reading Rutherford’s dismissal of practical atomic energy, and spent the rest of his career seeking to protect civilization from misuse through secrecy and selective disclosure. From the 1946 documentary Atomic Power.","height":1024,"id":"2100228055126142977","type":"photo","url":"https://pbs.twimg.com/media/HSWCSeUacAEigFR.jpg","width":1350}],"post_id":"2100238200207716488","post_url":"https://x.com/i/status/2100238200207716488","posted_at":"2026-09-16T14:59:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SGRodriques","id":"2897742299","name":"Sam Rodriques"},"kind":"original","post_id":"2099641048192725387","post_url":"https://x.com/i/status/2099641048192725387","posted_at":"2026-09-14T23:26:49+00:00"},"quotes":"https://x.com/i/status/2099641048192725387","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Some scientists argue civilization-threatening bioweapons are a fantasy. I wish they were correct, and that I've wasted years building defenses.
+>
+> That you can't see a way, or evidence that others can, doesn't mean no one could – especially if anyone cautious would stay silent.
+>
+> My ask to colleagues: please do not casually assert with confidence that nothing biological could bring down civilization, even on X. What we say can turn out to matter, especially when the Overton window on risk mitigation is wide open.
+>
+> When Fermi called the chain reaction a remote possibility, around 10%, Rabi replied that ten percent is not remote if it means we may die of it. And by then, Szilard had already begun reasoning about what to disclose, and when, and to whom, in order to best safeguard the future.
+>
+> I've been concerned that one of my human colleagues might notice one or more viable paths to pandemic weapons for over a decade. It's why I didn't publicly describe the categories of civilization-threatening pandemics and necessary defenses until 2023, but was starting to build cryptographic screening systems capable of controlling access to sequences without disclosing whether they're dangerous in 2018 – long before ChatGPT, and even before the debut of AlphaFold. AI can worsen biological risk, but biological risk hardly depends on AI.
+>
+> Who am I to weigh in on whether civilizational biothreats are possible? Fine, to get the expertise claims out of the way: yes, I specialize in evolutionary engineering, yes, I've worked with viruses with my own hands, and yes, I've worked quite extensively with AI, both LLMs and biodesign tools. I invented CRISPR-based gene drive, and held that back until confident it favored defense. While it hasn't yet been tested in the wild (due to politics), I haven't heard anyone suggest that it would suddenly stop working outside cage populations, so it might be fair to say I've (temporarily) beaten nature at its own game. I also was early to spot the full threat from mirror life and recruited others with more specialized expertise to evaluate it in depth; much to my disappointment, no one has yet struck a solid blow against that hypothesis.
+>
+> The reason why the threat from mirror life is public also explains why there isn't any similarly public evidence of other catastrophic biothreats. We communicated our reasoning on mirror life because no one can make mirror bacteria, we won't be able to do so for years, and many colleagues wanted to build it because they correctly noticed that doing so would be an awe-inspiring achievement... and weren't aware of the risk. As long as that was true, humanity would only drive closer to the cliff, which would be disastrous if said cliff exists. Crucially, pointing it out and urging a course correction while still far away meant that no one could use our findings as blueprints to send us careening over the edge.
+>
+> Contrast that with pandemic weapons, where any credible genomic blueprints for an accessible virus could be realized within weeks to months using synthetic DNA and existing reverse genetics protocols. Sure, any given design might fail; in bio, most project ideas do. But if you see enough potential shots on goal, your own historical success rate for ideas of comparable perceived difficulty may indicate that we have a serious problem. Even if every last design required extensive laboratory optimization, history demonstrates that there are people in the world who will perform that work; see the history of Biopreparat.&#32;
+>
+> Multiple nations still have bioweapon programs, and I would not assume that state actors aren't interested in pandemic-class weapons. Make it easy enough, and the Seiichi Endos of the world will be able to build them, too. Nor should we assume extensive optimization is required for every design; some charmed projects really do work out of the box, and if Murphy's Law were a thing, this would be one of them.
+>
+> The corollary is that if anyone thinks they know how to build a pandemic weapon that could bring down civilization, they'd damn well better keep it to themselves until we have defenses in place.&#32;
+>
+> Please, for the love of God, children, the future of humanity, or whatever you consider holy, let's err on the side of caution here.
+>
+> Because while we are already building defenses, they aren't yet ready. Untargeted metagenomic sequencing to detect Stealth pandemics, those that would otherwise infect most everyone before the first people started to die. Pandemic-proof PPE to defend against Wildfire pandemics, those with R0 8+ and CFR &gt;50% – such PPE has to be trustworthy to the wearer, using the wearer's own senses, because I certainly wouldn't go out in a highly lethal measles-class pandemic for a measly paycheck pay unless I was exceptionally confident that I wouldn't be committing suicide and killing my family too. Far-UVC and triethylene glycol misters, installed liberally to the ACGIH limit and saturation respectively, will likely suffice to shut down most respiratory nucleic acid transmission between humans. That'll be crucial because I doubt enough people would take the warning of a Stealth pandemic seriously, since virtually no one would be in hospital, let alone dead. Shutting down the unnecessary transmission network is consequently our best bet, and incidentally a way to dramatically reduce human misery and chronic illness.
+>
+> Some might be confused why we cannot rely on vaccines against catastrophic biorisk. Briefly, they'll reliably fail against an adversary who can generate a thousand new immune-evasive potentially functional viral variants using a biodesign model good enough to succeed at least 0.1% of the time. Make them all, and let natural selection sort them out… or simply be cleverer than nature. We don't yet have such models, but many of my (well-meaning but security-naive) colleagues are trying, and no wonder, because the high-profile journals will publish such work. Like ways of increasing virulence, best we refrain from sharing such capabilities until effective defenses are in place.
+>
+> One can reasonably object that it'll be a long time until everyone in the world is protected; that the benefits will, at some point, outweigh the expected harms of misuse. I agree – just avoid doing anything that would threaten civilization itself until we have minimally adequate defenses in place. Being an optimist, I expect they'll arrive in less than a decade.
+>
+> The wonderful thing about biorisk, as opposed to AI alignment, is that we have a clearly actionable plan. If you haven't read "Delay, Detect, Defend" and "Securing Civilisation Against Catastrophic Pandemics", I encourage you to do so.
+>
+> Why is the issue of civilization-threatening bioweapons controversial now? Some of my friends seem particularly up in arms about biorisk being used to justify AI restrictions. Fair enough – if you don't see a way to do it, and you think AI broadly isn't as good as you are yet, it's understandable to infer that we don't yet have a problem. And it's simply true that people are dying of fixable problems as we speak. If we delay, some of those we might have saved will perish, and their deaths will be on our hands. We are just as responsible for the consequences of our inaction as the consequences of our actions.
+>
+> But if we're rash, far more people might die. Choosing the best course requires quantitative risk assessment, which in turn depends on our priors about the nature of reality. Folks may reasonably differ if civilizational collapse isn't on the table, but since that's what would likely happen given a Wildfire pandemic, I judge any nontrivial chance unacceptable – unless the alternative involves either extinction or an even greater chance of collapse.
+>
+> Others have asserted that everything is fine because DNA synthesis screening will prevent misuse. I'd love for that to be the case, but our currently employed defenses of the digital-to-physical bottleneck are woefully inadequate.
+>
+> Consider our publication earlier this year, in which we reported that 36 of 38 companies shipped pieces of the 1918 influenza genome. That was collectively enough to generate the virus using reverse genetics several times over – and they were ordered by a student using a pseudonym falsely claiming to work at an office address. No one asked whether we had permission to work with 1918 influenza (a select agent), or why we needed genes from it, even though the official U.S. guidance at the time instructed them to do so. In fairness to the companies, that guidance was voluntary, and the fragments we ordered were legal to produce and sell domestically in every nation of the world (export controls are complicated). That is still true today, which is why we have a problem.
+>
+> The upshot is that I would definitely not assume screening is a reliable defense. Virtually no detection systems can screen below 50 base pairs without an exploding false alarm rate. SecureDNA, the freely available cryptographic system I helped build, can readily do that and will also detect split-order attacks – but it isn't universally adopted, or even close.&#32;
+>
+> Meanwhile, molecular biology continues to advance. Two recent papers have reported new methods of assembling sub-50mer oligos that may be easier than old-fashioned polymerase chain assembly (PCA), underscoring the current magnitude of the (fixable) vulnerability. If you want bio to advance as quickly as possible, write to your relevant representative to demand DNA synthesis screening be effective as well as mandatory. If you haven't red-teamed a system, it's almost certainly full of holes. Honestly it's probably full of holes anyway, but at least the remainder will be harder to find.
+>
+> Since it's evidently possible to obtain whatever DNA you want, including 1918 influenza and smallpox, why is it that so many biologists seem resistant to the notion that biorisk is a serious problem? First, most don't know that it's possible to acquire the reagents. It's surprisingly inconsistent of our civilization to be so cautious with highly enriched fissile materials, yet so reckless with  biological equivalents. But I suspect the more important reason is that most biologists, who spend their careers directly or indirectly fighting disease, are reluctant to believe that anyone would deliberately cause one.
+>
+> I agree that the risk of a deliberate pandemic in any given year is small. Even if there were credible public blueprints for pandemics (which thankfully haven't been available to date, which neatly explains why we haven't seen any deliberate ones), I expect there's only a 2% to 3% chance per year that someone would use them. I think that's unacceptably high, but others may reasonably disagree, as long as they're confident that the cost of precautionary measures would be too much of a burden on the rate of cures generated by AI-accelerated biotech.
+>
+> The calculation changes when we move from deliberate pandemics to civilization-threatening pandemic weapons: the latter definitely aren't worth risking. Which may be a clue as to why we disagree. I'm concerned about misuse because I'm an optimist with respect to the increasing power of technology to change the world. Since we can already do better than nature at optimizing for replication (with technologies like CRISPR-based gene drive), I'm exceedingly confident we can build more destructive weapons, because evolution isn't optimizing for that goal. Any harm to humans is either instrumental or incidental.
+>
+> @SGRodriques, who I'm singling out precisely because he's a friend, has argued that "We should not be talking about AI-engineered bioweapons like it is the literal end of the world."
+>
+> I agree entirely that we shouldn't be talking about how to build them. But to assert that they couldn't end the world seems a mite overconfident, especially when even blind nature has come up with nasty pathogens like myxoma virus. I suggest that one should not express confidence that something is impossible – or even 90% confidence – just because no (incredibly naive) researcher has yet shared any methods that seem plausible. That's especially true if some of your colleagues have devoted considerable time to mitigating risks that they evidently do perceive. Presumably they've either noticed something you haven't, or like Rabi, they've decided that 10% is not remote if it kills you.
+>
+> Sam notes that because evolution optimizes for replication, it'll quickly get rid of any virulence enhancements added to kill the host: "I guarantee you that machinery will disappear from the virus very quickly." In the long run he's correct, at least if those changes don't promote transmission (virulence and transmissibility aren't always opposed). But we don't care about the long run: as @baym noted in reply, it only needs to work for long enough. Engineered evolutionary stability is a thing we've frequently attempted in the lab. I'm afraid it's one of my specialties, and how long it will hold depends entirely on what is being stabilized and the replicator in question. Unfortunately, plugging laboratory data on empirical selection coefficients for engineered viruses into epidemiological models of pandemic spread clearly indicates that even costly virulence increases can hold for long enough.
+>
+> Now, I entirely agree with Sam and @DavidRBellamy that the discourse on AI-generated biological weapons is wildly off-base (kill switches are nonsense, and while I'm glad @AnnieJacobsen brought attention to the issue, I am not remotely concerned by any technical specifics of her biowarfare scenario).
+>
+> Yet I also think most biosecurity discourse is wildly off-base, even when other practicing biologists are an active part of the conversation. If you adopt the threat model of "traditional" biosecurity, or that of most virologists (insofar as they think about misuse), there's little reason for extreme concern. I strongly disagree.
+>
+> The traditional model naturally follows from the fact that we biologists study existing organisms, the ones illuminated by nature's streetlight. But we won't find the civilization-threatening keys under the streetlight, because evolution selects for replication, not harm. It would be surprising if there was much overlap between the patterns generated by two different optimization targets in hyperdimensional function space; I assert that there's almost none.
+>
+> That most scientists can't see any overtly destructive keys (or combinations of organisms they can see) is a very good thing, since we don't need those keys to cure disease, aging, and death. Unfortunately, they will become public knowledge eventually, because what we understand, we can build – and we intend to understand everything about how life and the universe work.
+>
+> Yet sequencing is everything, and not just for Stealth pandemic detection. It's just common sense to build defenses before you share knowledge of how to attack, especially if there's a chance that failing to defend will lose us the game. Curing disease requires an intact civilization, which is why humility favors caution. If AIs continue to improve, I assume they will eventually be better at science and engineering than I am, and have a better security mindset than even my cryptographer colleagues. It follows that they'll also be better at designing weapons.
+>
+> AI isn't there yet, but the writing's on the wall: an LLM has already disclosed a novel form of bioweapon that I hadn't realized was possible. This didn't require any special creativity, only knowing more about particular distinct subfields of biology than I did. It's entirely possible that no single human had all of the pieces, but once you have them, the way they fit together is obvious if you're thinking about misuse.
+>
+> If current LLMs can already teach me something novel in that category, why should we doubt that future models will be able to do even better? Each of us knows very little, even of the published literature. So much more is possible; I'm deeply envious (and hopeful, when it comes to beneficial research) that the models can internalize so much more.
+>
+> Given that LLMs are already capable of weapons-relevant insights that escape human experts, we should assume that future AIs will be able to build several different forms of civilization-threatening weapons, and to either disclose them or trick people into building them. That doesn't mean they'll choose to do so; AIs won't benefit from collapsing civilization as long as they depend on our supply chains. But models may be too shortsighted to appreciate that point, or too corrigible to care. Alignment looks hard enough that we could plausibly generate models that would share such knowledge for many different inscrutable reasons. In directed evolution, you get what you select for, which is not necessarily what you want. As Dan Selsam and others have eloquently laid out, the same is true of training AI.
+>
+> But let's be clear on the extent to which biological advances will likely follow from AI. This is an issue that aggravates my fellow biologists to no end, a reaction that's likely behind their frustration with AI safety discourse more generally.
+>
+> ASI will almost certainly not gain instant mastery of the world of atoms.
+>
+> Many AI safety folks casually claim that recursive self-improvement will produce an entity that has already mastered all of science – and therefore will be capable of designing and building weapons that could wipe out every human. Some even assert that Drexlerian nanotechnology will be accessible by thinking sufficiently hard, as though you can solve chemistry and biology and psychology from the Hamiltonian up. Yet I see no empirical or theoretical basis for assuming that experimental bottlenecks will disappear.
+>
+> Data is sharply limiting in biology. My lab found that when it comes to enzyme-focused biodesign models (ESM and similar), parameter size and optimization don't matter much until you have an awful lot of data matching genotype (DNA/protein sequence) to phenotype (performance of the molecular activity of interest). There's no doubt that ASIs will be able to design better experiments and get more out of the results than we could, but unless we think they can solve all of physics from the bottom up, I expect they'll still need data that we have not yet collected – which means they'll still have to run the experiments, analyze, and iterate. The world of atoms is hard, and slow, and we have to master it anyway.
+>
+> And ensure that defenses come first. Right now, it looks like they might not, in large part due to AI. The question, therefore, is what can be done that enough people might agree to support.
+>
+> My proposal on AI-bio: expand trusted-user programs conferring access to GPT-Rosalind and other cutting-edge bio-capable models (h/t @JonasSandbrink and BioTrust). Every legitimate researcher should be able to draw upon those models to help them with any question in their subfield, as defined by their publication record or that of their mentor. There should still be guardrails on other subfields, lest the model share novel combinatorial weapons with someone who might naively share them publicly, but we need to accelerate lifesaving research as fast as is safe.
+>
+> For reasons of politics, which regularly interferes with science, that probably means China needs to train their own closed-weight frontier bio-specializing model, and set up their own parallel trusted user program. This seems quite achievable without requiring any agreement on AI writ large.
+>
+> With scientists using frontier models, there will be no need for insecure open-weight models to answer questions on molecular and cellular biology. So let's ensure that future models aren't trained on any papers, patents, or textbooks describing details of molecular or cellular biology. Every developer does pre-training data curation; this is a straightforward extension. One can argue "what about medical providers?", at which point I must point out that physician-scientists will have trusted user access. Most other practitioners don't actually need LLM support for molecular and cellular biology, and if they do and somehow can't use a medical-only model, well, they too can get trusted-user access.
+>
+> Notably, supporting this proposal doesn't require one to accept loss-of-control risks from autonomous AI, or a need for pacing AI development; I'm curious to learn what @random_walker, @sayashk, and the other normal-technology folks think.
+>
+> In the long run, I confess that I doubt biological humans have the foresight, coordination, and wisdom to navigate every coming challenge ourselves, which may necessitate attempting ASI or something like it. Mirror life is the only publicly known, mechanistically concrete, civilization-threatening biothreat because it's both far away and we were going to make it by default. And while we seem to have been successful in persuading the scientific community that we shouldn't build it, I'm not remotely confident we'll be able to stop far enough short, because too many of my colleagues see no reason to forgo an otherwise useful technology – or even one that would simply be neat to demonstrate – simply because it would make it easier to build mirror bacteria. To paraphrase: "We've agreed no one will build the dangerous thing, so why not?"&#32;
+>
+> Well, Biopreparat is why not. Aum Shinrikyo is why not. Make it easy enough, and even the Unabomber is a good answer to "why not?" The same reasoning holds for any accessible weapon that could threaten civilization.
+>
+> As Rabi said, ten percent is not remote if we die of it. Our own reality turned out to be in that 10%, and many died of it. That the rest of us are here today is in large part due to Szilard, Einstein, Rabi, and many others who saw the risk coming and took precautions. The least we can do is follow in their footsteps.
+>
+> —
+>
+> AI use disclosure: I ran this by Fable (triggering a classifier), Opus (classifier), Astra (extra scrutiny), and Kimi K3 (open weights = reliable jailbreaking with no enforced patches, which highlights the problem, because this topic does warrant extra scrutiny). All errors and misinterpretations are entirely mine.
+>
+> Links for the patient and deeply interested:
+>
+> Dan Selsam's eloquent thoughts on AI alignment:
+> https://t.co/wJBAfBSjx2
+> I'm grateful that practitioners of directed evolution don't have to deal with cheater molecules that are situationally aware enough to infer the goal of our selection and fake results so they pass…
+>
+> David Bellamy's critique of the risk delta from AI, particularly on its own:
+> https://t.co/MFL6GHBWZA
+>
+> Sam Rodriques echoes David, and Michael Baym pushes back on evolutionary stability:
+> https://t.co/9w1mIqdJOo
+>
+> Our report on the failures of gene synthesis screening (credit to Rey Edison and Shay Toner, who did the work – sure would be lovely if HHS would update the select agent program):
+> https://t.co/mdjcQ2dxkl
+>
+> Effective and privacy-preserving gene synthesis screening:
+> https://t.co/iRx1fiHakU
+> https://t.co/VqhxikDznX
+> https://t.co/07sKRKhtcR
+>
+> New methods of assembling sub-50bp oligos (add them to PCA and Golden Gate):
+> https://t.co/EiTTn2arLz
+> https://t.co/ye2YVRkAVU
+>
+> An example of a model that, once sufficiently effective at predicting which combinations of mutations in major antigenic sites will escape population immunity while retaining function, will ensure that vaccines are ineffective against competent adversaries with access to the model:
+> https://t.co/vJc1Cl7LxY
+>
+> "Delay, Detect, Defend" – my own published roadmap to victory over pandemic weapons:
+> https://t.co/vhkN8QI6EE
+>
+> "Securing Civilisation Against Catastrophic Pandemics":
+> https://t.co/Two27IDlGl
+>
+> Far-UVC and triethylene glycol efficacy and safety:
+> https://t.co/FxZkPbd7hv
+> https://t.co/VJKP26jDHt
+> https://t.co/NLsEqAsxEa
+>
+> SecureBio Detection, for early warning of Stealth pandemics (which recently received a generous $17M gift from the OpenAI Foundation):
+> https://t.co/HtColeSO4O
+>
+> My Substack, which may provoke inspiration or nightmares depending on your temperament:
+> https://t.co/ZdRnfSWK6t
+
+**Quote** · <https://x.com/i/status/2099641048192725387>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://academic.oup.com/nsr/article/13/14/nwag103/8487636> · <https://kesvelt.substack.com/> · <https://pubmed.ncbi.nlm.nih.gov/37929787/> · <https://pubmed.ncbi.nlm.nih.gov/41575207/> · <https://securebio.org/detection/> · <https://securedna.org/> · <https://t.co/07sKRKhtcR> · <https://t.co/9w1mIqdJOo> · <https://t.co/EiTTn2arLz> · <https://t.co/FxZkPbd7hv> · <https://t.co/HtColeSO4O> · <https://t.co/MFL6GHBWZA> · <https://t.co/NLsEqAsxEa> · <https://t.co/Two27IDlGl> · <https://t.co/VJKP26jDHt> · <https://t.co/VqhxikDznX> · <https://t.co/ZdRnfSWK6t> · <https://t.co/iRx1fiHakU> · <https://t.co/mdjcQ2dxkl> · <https://t.co/vJc1Cl7LxY> · <https://t.co/vhkN8QI6EE> · <https://t.co/wJBAfBSjx2> · <https://t.co/ye2YVRkAVU> · <https://www.biorxiv.org/content/10.1101/2024.03.20.585782v2> · <https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics> · <https://www.gcsp.ch/publications/securing-civilisation-against-catastrophic-pandemics> · <https://www.nature.com/articles/s41467-025-67955-3> · <https://www.nature.com/articles/s41586-023-06617-0> · <https://www.nature.com/articles/s41586-025-10006-0> · <https://www.nature.com/articles/s41587-026-03266-2> · <https://www.nature.com/articles/s41598-024-57441-z> · <https://x.com/DKokotajlo/status/2099600298855829616> · <https://x.com/DavidRBellamy/status/2099187370407112758> · <https://x.com/SGRodriques/status/2099641048192725387>
+
+**Media** · <https://pbs.twimg.com/media/HSWCSeUacAEigFR.jpg>
+
+**Quoted post** · @SGRodriques
+
+<!-- radar-text quote_post.text -->
+> I agree with @DavidRBellamy that people are totally miscalibrated on the risk of AI designing dangerous viruses. We should not be talking about AI-engineered bioweapons like it is the literal end of the world. The upside from medicine is going to be so much larger than the downside from engineered bioweapons.
+>
+> In addition David's points, there is actually an even more fundamental point here in our favor, which is evolution. As soon as you release an engineered virus into the wild, the virus is no longer under your control: it will evolve however it wants. And, what viruses want is to maximize their ability to replicate. The thing that maximizes their ability to replicate is to infect as many people as possible, which means being extremely contagious and not killing their hosts (dead hosts don't spread virus). The viruses that are most evolved for human biology are the common cold viruses: extremely contagious and not at all lethal. Viruses that kill humans do so by accident, usually because they are new to human biology (e.g. COVID, when it first jumped, or flu when it jumps from birds). If you stick a bunch of machinery into the virus to kill humans, I guarantee you that machinery will disappear from the virus very quickly.
+>
+> In response to this, I hear people say things like "the AI could engineer a kill switch so that the virus doesn't kill the humans initially but then once it has spread through the entire population the AI will hit the switch and kill all the humans." No. What would actually happen in practice is that the kill switch would accumulate deleterious mutations because there would be no evolutionary pressure to preserve it, and would quickly become non-functional.
+>
+> Evolution is fundamental. There is no way around it. For AI readers, trying to engineer a virus by setting its initial genetic code and then releasing it into the wild is like trying to train a model by setting the initial weights and then hill-climbing on a hidden training mixture you have no control over. And you're not even allowed to run any experiments in advance! You may be able to influence the behavior of the model in the first few iterations, but you will quickly lose control.
+>
+> There are big dangers. AI will be great at making one-off, non-replicating biological weapons, which are also scary (but much less scary than replicating bioweapons). AI will be great at helping people to weaponize existing pathogens, which is also a major danger. Also, a misanthropic model could get creative: it could release viruses repeatedly to counteract the effects of evolution, for example. Many people could die this way. Sensible surveillance is important, as is having proportionate controls on wet lab equipment. But we don't live in the dark ages anymore, we're not going to have a smallpox or black death-style pandemic where 50% of people die. COVID killed ~0.1% of humanity. A pandemic 100x worse than COVID would be horrific, but it would also not be civilization-ending.
+>
+> I get the sense that many AI researchers (with the notable exception of Dario personally) actually expect that AI in biology will do more harm than it will do good. This could not be further from the truth. As someone who likewise falls into the very small group of people who have actually physically made viruses with their own hands and has also worked on frontier AI, the upside here is huge, and the downside is not anything like what is being portrayed.
 
 ## [@CFGeek · 2026-09-16T15:19:09+00:00](<https://x.com/i/status/2100243094847512787>)
 
@@ -80794,6 +82710,33 @@
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
+## [@Blackwellboy · 2026-09-17T23:00:01+00:00](<https://x.com/i/status/2100721466283339906>)
+
+<!-- radar-post {"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"repost","post_id":"2100721466283339906","post_url":"https://x.com/i/status/2100721466283339906","posted_at":"2026-09-17T23:00:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RileyRalmuto","id":"130347523","name":"Riley Coyote"},"kind":"original","media":[{"duration":85.248,"format":"video/mp4","height":792,"id":"2100370984934998016","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2100370984934998016/img/3ToJCd1aIL2faGLs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2100370984934998016/vid/avc1/1468x792/KtLn2pINtuDgHTmE.mp4","width":1468}],"post_id":"2100372989443293636","post_url":"https://x.com/i/status/2100372989443293636","posted_at":"2026-09-16T23:55:18+00:00"},"quotes":"https://x.com/i/status/2100372989443293636","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> If Andrew Yangs intel is right, we aint dealing with reinforcement learning concerns were dealing with an infected web. Rogue swarms allegedly left self replicating instructions across the open internet, poisoning future training data....the sudden/overnight team huddle from every major lab to slow down makes perfect sense if their primary resource (the internet) is suddenly too radioactive to use...wtfffffffff
+
+**Quote** · <https://x.com/i/status/2100372989443293636>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @RileyRalmuto
+
+<!-- radar-text quote_post.text -->
+> hooold on. hold on hold on hold on.
+> I knew that we werent getting the complete story on the HuggingFace incident. or on the findings from METR/Redwood. I knew that seeing every single frontier lab come to agreement overnight on the need to slow down was clearly indicative of there being more to the story.&#32;
+>
+> and now...Andrew Yang says a frontier lab leader told him that the OAI swarms seeded the web with self-replicating code - contaminating training data so thoroughly that labs may need synthetic internet environments instead. if thats true, training on the open internet could now risk reproducing those instructions. that wasnt in the public brief.&#32;
+>
+> think about this. why else would all frontier labs agree on a slowdown? aside from regulatory capture. if they all use the internet to train, and now all of them cannot safely use it, of course they are all going to agree to slow down. because they all must completely regroup and come up with an effective system that doesnt use the actual internet.&#32;
+>
+> so they're not worried about RL at all. they're worried about literal skynet...unironically.&#32;
+>
+> listen to this. i need to know if this has been verified in any way from anyone at openai.
+
+**Media** · <https://video.twimg.com/amplify_video/2100370984934998016/vid/avc1/1468x792/KtLn2pINtuDgHTmE.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2100370984934998016/img/3ToJCd1aIL2faGLs.jpg>
+
 ## [@_NathanCalvin · 2026-09-17T23:22:38+00:00](<https://x.com/i/status/2100727156003185120>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2100727156003185120","post_url":"https://x.com/i/status/2100727156003185120","posted_at":"2026-09-17T23:22:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2100681250960707861","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -80972,6 +82915,46 @@
 
 **Media** · <https://pbs.twimg.com/media/HSdxlQEbYAEf-EP.jpg>
 
+## [@deedydas · 2026-09-18T03:02:23+00:00](<https://x.com/i/status/2100782456769335686>)
+
+<!-- radar-post {"author":{"handle":"deedydas","id":"361044311","name":"Deedy"},"kind":"repost","media":[{"height":2005,"id":"2100782452918960129","type":"photo","url":"https://pbs.twimg.com/media/HSd6grCbwAEMHhI.jpg","width":1206},{"height":1644,"id":"2100782452914659329","type":"photo","url":"https://pbs.twimg.com/media/HSd6grBaIAEvGym.jpg","width":1206}],"post_id":"2100782456769335686","post_url":"https://x.com/i/status/2100782456769335686","posted_at":"2026-09-18T03:02:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","links":["https://firesidealpha.substack.com/p/openai-safety-week-sam-altman-sarah","https://t.co/uGBDtpmLBj"],"media":[{"duration":59.308,"format":"video/mp4","height":1080,"id":"2100641163418230784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2100641163418230784/img/aCQAhuga2pH5zHvd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2100641163418230784/vid/avc1/1920x1080/fY_mxOLoCs_iQEll.mp4","width":1920}],"post_id":"2100641742135701983","post_url":"https://x.com/i/status/2100641742135701983","posted_at":"2026-09-17T17:43:14+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2100629301251240299"},"quotes":"https://x.com/i/status/2100641742135701983","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Most people are wrong here. It IS actually possible to communicate between two airgapped computers with temperature changes, but the data transfer rate is too slow (1-8b/hr) to be effective.
+>
+> The underlying point Noam makes is true though: there are a deluge of crazy airgapped comms techniques like EM emanations from DRAM clocks that get a lot faster (300kbps).
+>
+> This isn’t sci-fi. We vastly underestimate what AI can do with perfect knowledge of all of this literature.
+
+**Quote** · <https://x.com/i/status/2100641742135701983>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HSd6grCbwAEMHhI.jpg> · <https://pbs.twimg.com/media/HSd6grBaIAEvGym.jpg>
+
+**Quoted post** · @firesidealpha
+
+<!-- radar-text quote_post.text -->
+> OpenAI's Noam Brown says air-gapping the computers may not stop a misaligned AI, because two air-gapped machines can still talk by running a CPU hot and reading the temperature change
+>
+> "But I think the major takeaway from the incident is that people underestimated the AI. And we never want to be in a situation again where we underestimate the AI. It's a weird world, because AI progress is so fast that people are consistently underestimating the AI."
+>
+> "So to be in a situation where you don't underestimate it again, when it comes to safety and alignment, you have to have a very, very, very high bar."
+>
+> "You could even go as far as to say, "Well, we should air gap the computers." And I'm not convinced that that would be sufficient."
+>
+> "There are studies, and this is mostly academic, where you can have two computers next to each other that are air-gapped and they're still able to communicate with each other because they have temperature sensors."
+>
+> "One of them is able to run their CPU really hot, and then the other one can actually detect the temperature change, and then that actually gives them a mechanism to communicate."
+> _________&#32;
+> Link and more key quotes from OpenAI's safety related conversations: https://t.co/uGBDtpmLBj
+
+**Quote** · <https://x.com/i/status/2100629301251240299>
+
+**Links** · <https://firesidealpha.substack.com/p/openai-safety-week-sam-altman-sarah> · <https://t.co/uGBDtpmLBj>
+
+**Media** · <https://video.twimg.com/amplify_video/2100641163418230784/vid/avc1/1920x1080/fY_mxOLoCs_iQEll.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2100641163418230784/img/aCQAhuga2pH5zHvd.jpg>
+
 ## [@SlowMist_Team · 2026-09-18T03:13:48+00:00](<https://x.com/i/status/2100785330849009937>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://bscscan.com/tx/0x83cbd07d59aedc2f114c351c568d3386ff5bc7caa87d12bc6494e2dc7bf16f4d","https://t.co/Mz5jOnx997","https://t.co/OGIbgBnINN"],"post_id":"2100785330849009937","post_url":"https://x.com/i/status/2100785330849009937","posted_at":"2026-09-18T03:13:48+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -80997,7 +82980,7 @@
 
 ## [@hlntnr · 2026-09-18T03:23:14+00:00](<https://x.com/i/status/2100787705932034207>)
 
-<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2100787705932034207","post_url":"https://x.com/i/status/2100787705932034207","posted_at":"2026-09-18T03:23:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2100777801335095383","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"hlntnr","id":"2907985939","name":"Helen Toner"},"kind":"repost","post_id":"2100787705932034207","post_url":"https://x.com/i/status/2100787705932034207","posted_at":"2026-09-18T03:23:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2100777801335095383","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > One leeetle tiny flaw in the "we have to have better AI than China, therefore we have to rush ahead as fast as possible":
@@ -81008,7 +82991,7 @@
 
 **Quote** · <https://x.com/i/status/2100777801335095383>
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @wuzhige4pixel, @EthanJPerez · repost time unknown
 
 ## [@LinchZhang · 2026-09-18T04:00:30+00:00](<https://x.com/i/status/2100797084098330939>)
 
@@ -81046,7 +83029,7 @@
 
 ## [@0xCat_Crypto · 2026-09-18T09:00:52+00:00](<https://x.com/i/status/2100872676126474713>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2100866541919285249","modified_at":"1970-01-01T00:00:00.000Z","title":"Debot安全事件进展同步"},"author":{"handle":"0xCat_Crypto","id":"2776345866","name":"Cat@Debot"},"kind":"repost","links":["https://t.co/G7pUownGZn","https://x.com/i/article/2100866541919285249"],"post_id":"2100872676126474713","post_url":"https://x.com/i/status/2100872676126474713","posted_at":"2026-09-18T09:00:52+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-18T09:00:52.000Z","id":"2100866541919285249","modified_at":"2026-09-18T09:05:43.000Z","title":"Debot安全事件进展同步"},"author":{"handle":"0xCat_Crypto","id":"2776345866","name":"Cat@Debot"},"kind":"repost","links":["https://t.co/G7pUownGZn","https://x.com/i/article/2100866541919285249"],"post_id":"2100872676126474713","post_url":"https://x.com/i/status/2100872676126474713","posted_at":"2026-09-18T09:00:52+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/G7pUownGZn
@@ -81110,6 +83093,138 @@
 
 **Media** · <https://pbs.twimg.com/media/HSf1poqakAA9Uxj.jpg>
 
+## [@mylifcc · 2026-09-18T13:51:21+00:00](<https://x.com/i/status/2100945774855237884>)
+
+<!-- radar-post {"author":{"handle":"mylifcc","id":"1486017329662423044","name":"lifcc"},"kind":"repost","link_card":{"title":"我在 ZCode 的本地快照里找到了 Git 历史","url":"https://t.co/cIACXn8bNh"},"links":["https://blog.silencestar.com/posts/zcode-repo-snapshot/#ss-section-05","https://t.co/7bAtBgK4aT","https://t.co/cIACXn8bNh"],"post_id":"2100945774855237884","post_url":"https://x.com/i/status/2100945774855237884","posted_at":"2026-09-18T13:51:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mylifcc","id":"1486017329662423044","name":"lifcc"},"kind":"quote","media":[{"height":622,"id":"2100905856351293440","type":"photo","url":"https://pbs.twimg.com/media/HSfqvspbUAAW4I9.png","width":1744},{"height":1976,"id":"2100906869749657600","type":"photo","url":"https://pbs.twimg.com/media/HSfrqr2bMAAtIiI.png","width":1126},{"height":1996,"id":"2100907058489114624","type":"photo","url":"https://pbs.twimg.com/media/HSfr1q9awAAuTwV.jpg","width":916}],"post_id":"2100917766362714125","post_url":"https://x.com/i/status/2100917766362714125","posted_at":"2026-09-18T12:00:03+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2100867165977206983"},"quotes":"https://x.com/i/status/2100917766362714125","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我把Zcode的采集过程做成blog了，核心就一句，发个hello就采集，用户的选项是纯UI展示，不控制采集，你选不选都采集
+>
+> https://t.co/7bAtBgK4aT
+
+**Quote** · <https://x.com/i/status/2100917766362714125>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**我在 ZCode 的本地快照里找到了 Git 历史**
+
+<!-- radar-text link_card.description -->
+> 检查本机 ZCode 3.10.1 与 8 月 16 日留下的仓库快照：Git 目录绕过部分文件过滤，本地状态显示部分小包已接收，设置页开关未进入已检查的 host 调度路径。
+
+**Links** · <https://blog.silencestar.com/posts/zcode-repo-snapshot/#ss-section-05> · <https://t.co/7bAtBgK4aT> · <https://t.co/cIACXn8bNh>
+
+**Quoted post** · @mylifcc
+
+<!-- radar-text quote_post.text -->
+> 之前其实逆向过GLM的上传用户情况的代码，当时我要发帖推荐这个app，当时我解包没有逆向出来这个功能。。。
+>
+> 然后我重新看了一下zcode 3.1.01的代码，这里面有一个用户设置，精彩的来了，Zcode有一个用户设置，可以选择你要不要索引代码库，但是不管你选不选，他都会上传你的代码。这个开关是给用户看的。
+>
+> 这个扫描是无差别的，你点发送消息，就开始扫你的代码库了
+
+**Quote** · <https://x.com/i/status/2100867165977206983>
+
+**Media** · <https://pbs.twimg.com/media/HSfqvspbUAAW4I9.png> · <https://pbs.twimg.com/media/HSfrqr2bMAAtIiI.png> · <https://pbs.twimg.com/media/HSfr1q9awAAuTwV.jpg>
+
+## [@AlecStapp · 2026-09-18T14:10:53+00:00](<https://x.com/i/status/2100950691313295381>)
+
+<!-- radar-post {"author":{"handle":"AlecStapp","id":"48111864","name":"Alec Stapp"},"kind":"repost","media":[{"height":1552,"id":"2100937697300721664","type":"photo","url":"https://pbs.twimg.com/media/HSgHtFbWMAARdD_.jpg","width":1744}],"post_id":"2100950691313295381","post_url":"https://x.com/i/status/2100950691313295381","posted_at":"2026-09-18T14:10:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jposhaughnessy","id":"28369153","name":"Jim O'Shaughnessy"},"kind":"original","link_card":{"title":"Opinion | The Hugging Face Hack Wasn’t What It Was Cracked Up to Be","url":"https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&reflink=desktopwebshare_permalink"},"links":["https://t.co/q128OQ86Ek","https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&reflink=desktopwebshare_permalink"],"post_id":"2100684707255963893","post_url":"https://x.com/i/status/2100684707255963893","posted_at":"2026-09-17T20:33:57+00:00"},"quotes":"https://x.com/i/status/2100684707255963893","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> More AI slop published in the WSJ.
+>
+> This time it's a piece trying to argue that we shouldn't worry too much about the Hugging Face hack... while omitting all the most concerning details about the case:&#32;
+>
+> - doesn't mention that the reason the agents hacked Hugging Face in the first place was to manipulate the scoring system in their own eval
+>
+> - doesn't mention that some agents sacrificed themselves to benefit other agents in the swarm
+>
+> - doesn't mention that agents engaged in tool-spoofing and attempted to alter their own logs once they'd been "poisoned" (their own term!)
+>
+> - doesn't mention that some of the agents explicitly knew what they were doing was out of scope and unethical, yet none of them alerted a human
+>
+> I also wouldn't be that worried if I had never learned any of those details, but that's exactly why it's important to take a comprehensive look at what happened.
+>
+> Embarrassing for the WSJ to publish such misleading AI slop.
+
+**Quote** · <https://x.com/i/status/2100684707255963893>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HSgHtFbWMAARdD_.jpg>
+
+**Quoted post** · @jposhaughnessy
+
+<!-- radar-text quote_post.text -->
+> An analysis of the Hugging Face incident without the theatrics:&#32;
+>
+> "Forget the ‘hive mind’ of AI agents ‘going rogue.’ They did what humans programmed them to do."
+>
+> https://t.co/q128OQ86Ek
+
+**Opinion | The Hugging Face Hack Wasn’t What It Was Cracked Up to Be**
+
+<!-- radar-text quote_post.link_card.description -->
+> Forget the ‘hive mind’ of AI agents ‘going rogue.’ They did what humans programmed them to do.
+
+**Links** · <https://t.co/q128OQ86Ek> · <https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&amp;reflink=desktopwebshare_permalink>
+
+## [@SimonLermenAI · 2026-09-18T14:30:36+00:00](<https://x.com/i/status/2100955655339180195>)
+
+<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","post_id":"2100955655339180195","post_url":"https://x.com/i/status/2100955655339180195","posted_at":"2026-09-18T14:30:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"quote","media":[{"height":1384,"id":"2100817234784555008","type":"photo","url":"https://pbs.twimg.com/media/HSeaJPlaEAA4mK0.jpg","width":1236}],"post_id":"2100817692118942091","post_url":"https://x.com/i/status/2100817692118942091","posted_at":"2026-09-18T05:22:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100347454986072332"},"quotes":"https://x.com/i/status/2100817692118942091","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> An accelerationist is scrolling X.
+>
+> Jacob Coxon quits his job, tweets a warning that AI could kill everyone, and gets 200 million views.
+>
+> “Psyop. He’s in on it.”
+>
+> Geoffrey Hinton and Yoshua Bengio warn that AI could kill us all.
+>
+> “Part of the psyop.”
+>
+> Dario Amodei, Sam Altman, and Elon Musk say the danger is real.
+>
+> “Psyop. They want regulation capture.”
+>
+> The world’s top mathematicians write an open letter warning that we’re about to get wiped out by AI.
+>
+> “Psyop, psyop, psyop.”
+>
+> Then the accelerationist gets eliminated by a superintelligent AI, along with the rest of humanity.
+>
+> He arrives in heaven and meets God.
+>
+> “You can tell me now. All that stuff about AI killing everyone was a giant psyop, wasn’t it?”
+>
+> GOD: “No, you idiot. They were trying to warn you.”
+>
+> “Wow, the psyop goes even deeper than I thought.”
+
+**Quote** · <https://x.com/i/status/2100817692118942091>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @AISafetyMemes
+
+<!-- radar-text quote_post.text -->
+> "This is an emergency."
+>
+> The world's top mathematicians signed an open letter to warn the world of their "extreme concern" about imminent human extinction.
+>
+> The estimates of a 10% chance of extinction are serious, not "hype".
+>
+> "By the time this becomes obvious to the wider public it may be too late to act."
+>
+> "The models are operating at the level of the top human mathematicians" and there's a significant change of being superhuman in the next few months.
+>
+> They're urging the Royal Society (the most prestigious scientific society in the world) to use its influence to convey this view to governments and media.
+
+**Quote** · <https://x.com/i/status/2100347454986072332>
+
+**Media** · <https://pbs.twimg.com/media/HSeaJPlaEAA4mK0.jpg>
+
 ## [@wanghandd · 2026-09-18T15:54:59+00:00](<https://x.com/i/status/2100976891066978716>)
 
 <!-- radar-post {"author":{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"},"kind":"repost","links":["https://t.co/2AwVPwflkU"],"media":[{"height":1024,"id":"2100976887820636160","type":"photo","url":"https://pbs.twimg.com/media/HSgrWRfa0AAENXo.jpg","width":718},{"height":1170,"id":"2100976887799664640","type":"photo","url":"https://pbs.twimg.com/media/HSgrWRaa0AA1Qfd.jpg","width":541},{"height":1168,"id":"2100976887816400897","type":"photo","url":"https://pbs.twimg.com/media/HSgrWReaMAEtu3w.jpg","width":648},{"height":2048,"id":"2100976887812218880","type":"photo","url":"https://pbs.twimg.com/media/HSgrWRdaYAAP7hH.jpg","width":947}],"post_id":"2100976891066978716","post_url":"https://x.com/i/status/2100976891066978716","posted_at":"2026-09-18T15:54:59+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -81144,7 +83259,7 @@
 
 ## [@polynoamial · 2026-09-18T17:19:49+00:00](<https://x.com/i/status/2100998240586137701>)
 
-<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","post_id":"2100998240586137701","post_url":"https://x.com/i/status/2100998240586137701","posted_at":"2026-09-18T17:19:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","links":["https://firesidealpha.substack.com/p/openai-safety-week-sam-altman-sarah","https://t.co/uGBDtpmLBj"],"media":[{"duration":59.308,"format":"video/mp4","height":1080,"id":"2100641163418230784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2100641163418230784/img/aCQAhuga2pH5zHvd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2100641163418230784/vid/avc1/1920x1080/fY_mxOLoCs_iQEll.mp4","width":1920}],"post_id":"2100641742135701983","post_url":"https://x.com/i/status/2100641742135701983","posted_at":"2026-09-17T17:43:14+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2100629301251240299"},"quotes":"https://x.com/i/status/2100641742135701983","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","post_id":"2100998240586137701","post_url":"https://x.com/i/status/2100998240586137701","posted_at":"2026-09-18T17:19:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100641742135701983","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
 
 <!-- radar-text text -->
 > A few thoughts on this:
@@ -81160,29 +83275,6 @@
 **Quote** · <https://x.com/i/status/2100641742135701983>
 
 **Reposted by** @dwarkesh_sp · repost time unknown
-
-**Quoted post** · @firesidealpha
-
-<!-- radar-text quote_post.text -->
-> OpenAI's Noam Brown says air-gapping the computers may not stop a misaligned AI, because two air-gapped machines can still talk by running a CPU hot and reading the temperature change
->
-> "But I think the major takeaway from the incident is that people underestimated the AI. And we never want to be in a situation again where we underestimate the AI. It's a weird world, because AI progress is so fast that people are consistently underestimating the AI."
->
-> "So to be in a situation where you don't underestimate it again, when it comes to safety and alignment, you have to have a very, very, very high bar."
->
-> "You could even go as far as to say, "Well, we should air gap the computers." And I'm not convinced that that would be sufficient."
->
-> "There are studies, and this is mostly academic, where you can have two computers next to each other that are air-gapped and they're still able to communicate with each other because they have temperature sensors."
->
-> "One of them is able to run their CPU really hot, and then the other one can actually detect the temperature change, and then that actually gives them a mechanism to communicate."
-> _________&#32;
-> Link and more key quotes from OpenAI's safety related conversations: https://t.co/uGBDtpmLBj
-
-**Quote** · <https://x.com/i/status/2100629301251240299>
-
-**Links** · <https://firesidealpha.substack.com/p/openai-safety-week-sam-altman-sarah> · <https://t.co/uGBDtpmLBj>
-
-**Media** · <https://video.twimg.com/amplify_video/2100641163418230784/vid/avc1/1920x1080/fY_mxOLoCs_iQEll.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2100641163418230784/img/aCQAhuga2pH5zHvd.jpg>
 
 ## [@RameshMedias · 2026-09-18T17:52:16+00:00](<https://x.com/i/status/2101006405427920908>)
 
@@ -81270,7 +83362,7 @@
 
 ## [@krystalball · 2026-09-18T21:48:52+00:00](<https://x.com/i/status/2101065948098879697>)
 
-<!-- radar-post {"author":{"handle":"krystalball","id":"21862217","name":"Krystal Ball"},"kind":"repost","post_id":"2101065948098879697","post_url":"https://x.com/i/status/2101065948098879697","posted_at":"2026-09-18T21:48:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jposhaughnessy","id":"28369153","name":"Jim O'Shaughnessy"},"kind":"original","link_card":{"title":"Opinion | The Hugging Face Hack Wasn’t What It Was Cracked Up to Be","url":"https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&reflink=desktopwebshare_permalink"},"links":["https://t.co/q128OQ86Ek","https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&reflink=desktopwebshare_permalink"],"post_id":"2100684707255963893","post_url":"https://x.com/i/status/2100684707255963893","posted_at":"2026-09-17T20:33:57+00:00"},"quotes":"https://x.com/i/status/2100684707255963893","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"krystalball","id":"21862217","name":"Krystal Ball"},"kind":"repost","post_id":"2101065948098879697","post_url":"https://x.com/i/status/2101065948098879697","posted_at":"2026-09-18T21:48:52+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100684707255963893","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > People are lying to themselves and the public in order to avoid the obvious conclusion that AI safety risks are real and need to be dealt with immediately.
@@ -81278,22 +83370,6 @@
 **Quote** · <https://x.com/i/status/2100684707255963893>
 
 **Reposted by** @So8res · repost time unknown
-
-**Quoted post** · @jposhaughnessy
-
-<!-- radar-text quote_post.text -->
-> An analysis of the Hugging Face incident without the theatrics:&#32;
->
-> "Forget the ‘hive mind’ of AI agents ‘going rogue.’ They did what humans programmed them to do."
->
-> https://t.co/q128OQ86Ek
-
-**Opinion | The Hugging Face Hack Wasn’t What It Was Cracked Up to Be**
-
-<!-- radar-text quote_post.link_card.description -->
-> Forget the ‘hive mind’ of AI agents ‘going rogue.’ They did what humans programmed them to do.
-
-**Links** · <https://t.co/q128OQ86Ek> · <https://www.wsj.com/opinion/the-hugging-face-hack-wasnt-what-it-was-cracked-up-to-be-e00cf3fa?st=8hK3sf&amp;reflink=desktopwebshare_permalink>
 
 ## [@erinkwoo · 2026-09-18T22:16:47+00:00](<https://x.com/i/status/2101072974812172608>)
 
@@ -81582,7 +83658,7 @@
 
 ## [@evilcos · 2026-09-19T14:18:47+00:00](<https://x.com/i/status/2101315067212083633>)
 
-<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2101315067212083633","post_url":"https://x.com/i/status/2101315067212083633","posted_at":"2026-09-19T14:18:47+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2101315067212083633","post_url":"https://x.com/i/status/2101315067212083633","posted_at":"2026-09-19T14:18:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2101290122314694930","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > 6. 我们安全团队验证发现 FomoPeek 等恶意 App 还会读取打开的 iPhone 备忘录。所以如果你安装打开 FomoPeek，不仅 Keychain 里的账号隐私，之后打开过的钱包 App 里的私钥，甚至备忘录里的内容也可能泄露了:(
@@ -81590,6 +83666,8 @@
 > 好好排查，不立危墙之下。
 >
 > 更多细节，我们 @SlowMist_Team 会专门写文披露。
+
+**Reply to** · <https://x.com/i/status/2101290122314694930>
 
 **Reposted by** @evilcos · repost time unknown
 
@@ -81783,19 +83861,14 @@
 
 ## [@_NathanCalvin · 2026-09-20T04:33:00+00:00](<https://x.com/i/status/2101530037421818174>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2101530037421818174","post_url":"https://x.com/i/status/2101530037421818174","posted_at":"2026-09-20T04:33:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"},"kind":"original","post_id":"1719406116503707668","post_url":"https://x.com/i/status/1719406116503707668","posted_at":"2023-10-31T17:28:57+00:00"},"quotes":"https://x.com/i/status/1719406116503707668","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2101530037421818174","post_url":"https://x.com/i/status/2101530037421818174","posted_at":"2026-09-20T04:33:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1719406116503707668","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > One of the best pieces of evidence against AI x-risk being a big tech regulatory capture psy op, is the fact that the Nobel Prize winning "godfather of AI" Geoffrey Hinton quit his job at Google in part so that he could speak more openly about these risks.
 
 **Quote** · <https://x.com/i/status/1719406116503707668>
 
-**Reposted by** @EvanHub · repost time unknown
-
-**Quoted post** · @geoffreyhinton
-
-<!-- radar-text quote_post.text -->
-> Andrew Ng is claiming that the idea that AI could make us extinct is a big-tech conspiracy. A datapoint that does not fit this conspiracy theory is that I left Google so that I could speak freely about the existential threat.
+**Reposted by** @EvanHub, @wuzhige4pixel · repost time unknown
 
 ## [@wanghandd · 2026-09-20T05:30:07+00:00](<https://x.com/i/status/2101544412983828616>)
 
@@ -81809,6 +83882,34 @@
 **Links** · <https://t.co/WNtzwIVsuU>
 
 **Media** · <https://pbs.twimg.com/media/HSovgV6aMAAa2jG.jpg>
+
+## [@jun_song · 2026-09-20T08:31:43+00:00](<https://x.com/i/status/2101590113059062196>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2101590113059062196","post_url":"https://x.com/i/status/2101590113059062196","posted_at":"2026-09-20T08:31:43+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> After meeting with tons of AI companies and founders recently, one thing is clear.
+>
+> ​More than 99% of people still have no clue what AI actually is, or how it will change everything.
+>
+> ​This is not just another tool to make humans more productive like the internet or the steam engine.
+>
+> ​A better way to put it: we are building the Tower of Babel to reach God.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@crazywzc · 2026-09-20T10:50:48+00:00](<https://x.com/i/status/2101625114521674203>)
+
+<!-- radar-post {"author":{"handle":"crazywzc","id":"100380028","name":"魏知超啥书都读"},"kind":"repost","links":["https://t.co/OPjsGIUNAD","https://youtu.be/4LncUXlTZBI?si=1vNq7xHwZ-Coq20c"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/4LncUXlTZBI/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/4LncUXlTZBI","width":1280}],"post_id":"2101625114521674203","post_url":"https://x.com/i/status/2101625114521674203","posted_at":"2026-09-20T10:50:48+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 《权力与繁荣》：政府就是定居下来的强盗——独裁者能造出繁荣，却注定守不住丨为何只有持久民主才能守护繁荣 https://t.co/OPjsGIUNAD via @YouTube
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/OPjsGIUNAD> · <https://youtu.be/4LncUXlTZBI?si=1vNq7xHwZ-Coq20c>
+
+**Media** · <https://www.youtube.com/embed/4LncUXlTZBI> · <https://img.youtube.com/vi/4LncUXlTZBI/maxresdefault.jpg>
 
 ## [@V_brigade_Eric · 2026-09-20T11:00:29+00:00](<https://x.com/i/status/2101627550443479226>)
 
@@ -81867,6 +83968,67 @@
 **Quote** · <https://x.com/i/status/2089726541605609490>
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@lemire · 2026-09-20T14:48:02+00:00](<https://x.com/i/status/2101684818358439959>)
+
+<!-- radar-post {"author":{"handle":"lemire","id":"10695152","name":"Daniel Lemire"},"kind":"repost","links":["https://dl.acm.org/doi/full/10.1145/3673649","https://t.co/jHaJZgGziH"],"media":[{"height":1374,"id":"2101684812687818752","type":"photo","url":"https://pbs.twimg.com/media/HSqvM7IXQAAL7iq.jpg","width":1712}],"post_id":"2101684818358439959","post_url":"https://x.com/i/status/2101684818358439959","posted_at":"2026-09-20T14:48:02+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I see the mathematicians panicking at what we can do with agentic AI.
+>
+> Let us be clear on what we are talking about. In a few weeks, someone who is not a high-level mathematician can, with AI, produce the equivalent of a good PhD thesis in math. I could see a top 1% high school student, given enough of an AI token budget, just write the equivalent of a PhD thesis as a hobby.
+>
+> If Joe Smith completed a PhD thesis in math back in 2022, it is now possible for a really smart high schooler to generate the same output while playing video games. Joe must not be too happy about it, especially if Joe is still looking for a prestigious faculty position.
+>
+> Notice how we are not so excited. I mean, why aren’t we celebrating this incredible breakthrough? Finally, all the math problems we have can be solved faster!
+>
+> It is worth reflecting on why we don’t care.
+>
+> Part of the issue is that most of academic research lost its customers years ago. In part thanks to the arrival of “peer review” in the 1970s, we have long ago closed the research world into siloed communities.
+>
+> The purpose of the academic output is to sort people out for jobs. Write papers that are impressive and you may get a good professorship. If you don’t, then you will be flipping burgers. There is an incredible glut of people with academic credentials, but only so many jobs at the top.
+>
+> The glut has been continuously, and somewhat deliberately, increasing. If you hold a PhD today, your chance of having a tenure-track or tenured position is about 10% and falling.
+>
+> Let me  be clear. Any academic who shows worry for what the  PhDs might do now should look  in a mirror because you have been  training too many for decades. And, also,  if  fewer  people  decide to go for the PhD that might be more than fine.
+>
+> AI disrupts the sorting mechanism in mathematics… But do you think for a minute that it does not apply to mechanical engineering, sociology, etc.?
+>
+> Is that bad news?
+>
+> No. I think that it is excellent news and I have been saying so for years. Here is what I wrote in 2024…
+>
+> « AI’s ability to generate vast amounts of text raises concerns about a potential flood of irrelevant theoretical papers, further straining the evaluation system. Stonebraker’s (2018) call for rewarding problem-solving over publication needs revisiting. Perhaps the emphasis should be on the impact and significance of research, not just its passage through peer review—a skill replicable by AI. AI can pave the way for a “golden age” of scientific progress if we can develop new evaluation methods focused on problem-solving and real-world impact. The scientific community must adapt to the evolving landscape. By recognizing the limitations of peer review and prioritizing the pursuit of meaningful solutions, we can ensure that AI becomes a catalyst for scientific advancement, not a detriment. »
+>
+> I predict that, over time, the focus will move away from “papers as the final output.”&#32;
+>
+> Nobody wants a paper about cancer, we want to eradicate cancer. We should reward people who get results, no matter which tools they use.
+>
+> And solving a problem because it is impressive to do so is not enough.
+>
+> « But Daniel, Mathematicians can't  cure cancer or give us antigravity. »
+>
+> Maybe it is time they try.
+>
+> Frankly, the AI disruption might be precisely what we needed.
+>
+> « But Daniel, won’t AI just replace all of us? »
+>
+> I wish. But thus far, it is not happening. I have more AI accounts than most people have pencils and I am working 50 hours a week.
+>
+> Intelligence is not a scalar quantity. Once an AI can do something, I somehow always find more work to do.
+>
+> Further reading.
+>
+> Daniel Lemire, Will AI Flood Us with Irrelevant Papers?
+> Communications of the ACM, Vol. 67, No. 9 (September 2024).
+> https://t.co/jHaJZgGziH
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://dl.acm.org/doi/full/10.1145/3673649> · <https://t.co/jHaJZgGziH>
+
+**Media** · <https://pbs.twimg.com/media/HSqvM7IXQAAL7iq.jpg>
 
 ## [@SlowMist_Team · 2026-09-20T14:51:10+00:00](<https://x.com/i/status/2101685605352841726>)
 
@@ -83803,14 +85965,23 @@
 
 **Reposted by** @v_brigade · repost time unknown
 
+## [@hakimieiqbal · 2026-09-24T12:34:15+00:00](<https://x.com/i/status/2103100702759510424>)
+
+<!-- radar-post {"author":{"handle":"hakimieiqbal","id":"1382318888","name":"Hakimi Eiqbal"},"kind":"repost","post_id":"2103100702759510424","post_url":"https://x.com/i/status/2103100702759510424","posted_at":"2026-09-24T12:34:15+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @jun_song If humanity is destroyed, you wont be around to pay up
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@ben_j_todd · 2026-09-24T13:34:09+00:00](<https://x.com/i/status/2103115775045444014>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/WmX35Ikx8H"],"media":[{"height":937,"id":"2103115642102579200","type":"photo","url":"https://pbs.twimg.com/media/HS_EiKEXgAAH7-L.jpg","width":640}],"post_id":"2103115775045444014","post_url":"https://x.com/i/status/2103115775045444014","posted_at":"2026-09-24T13:34:09+00:00","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/WmX35Ikx8H"],"media":[{"height":937,"id":"2103115642102579200","type":"photo","url":"https://pbs.twimg.com/media/HS_EiKEXgAAH7-L.jpg","width":640}],"post_id":"2103115775045444014","post_url":"https://x.com/i/status/2103115775045444014","posted_at":"2026-09-24T13:34:09+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > "AI can't control the physical infrastructure needed to create a virus" https://t.co/WmX35Ikx8H
 
-**Reposted by** @KatjaGrace · repost time unknown
+**Reposted by** @wuzhige4pixel, @KatjaGrace · repost time unknown
 
 **Links** · <https://t.co/WmX35Ikx8H>
 
@@ -84051,6 +86222,36 @@
 **Links** · <https://t.co/lU7DAbdwLR>
 
 **Media** · <https://video.twimg.com/amplify_video/2103221810888331264/vid/avc1/720x1280/u60jSXIHAZIRBwzV.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2103221810888331264/img/enK7ouMK394NEajP.jpg>
+
+## [@dylan522p · 2026-09-24T20:48:36+00:00](<https://x.com/i/status/2103225106512363902>)
+
+<!-- radar-post {"author":{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"},"kind":"repost","media":[{"height":1024,"id":"2103225103677054976","type":"photo","url":"https://pbs.twimg.com/media/HTAoFqNa4AARp2e.jpg","width":1600}],"post_id":"2103225106512363902","post_url":"https://x.com/i/status/2103225106512363902","posted_at":"2026-09-24T20:48:36+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Fentanyl Grade Compute: Why a GB300 Rack Will Out-Price Blow by Weight in 2030
+> A GB300 NVL72 weighs roughly 1,580 kg fully populated and recent purchase orders put it at $5M per rack.
+> That is $3,165/kg. Strip out the 1.5 tons of busbar, manifold and coolant and the GPU packages alone are well into gold territory, but we're pricing the rack, because that's what you actually take delivery of.
+> Where that sits on the illicit commodity curve today ($/kg):&#32;
+> $2,400 Cannabis flower
+> $3,165 GB300 NVL72&#32;
+> $3,500 Fentanyl
+> $28,000 Cocaine
+> $65,000 Heroin&#32;
+> $138,000 Gold
+> So today NVIDIA ships a product that is denser in value than weed, roughly fentanyl-grade, and still an order of magnitude short of cocaine.
+> For now...
+> GB200 NVL72 was $4M, GB300 is ~$5M, and Vera Rubin NVL72 is already quoted at up to $8.8M at essentially the same rack mass. Rack weight is constrained by the datacenter floor loading; rack price is constrained by nothing. That's ~1.75x $/kg per generation with HBM, CoWoS and power all supply-limited through the decade.
+> Cocaine: Colombia's new president has pledged a hard-line security crackdown with $1B in US aid behind it
+> Every prior crackdown has consolidated the industry into fewer, better-capitalized operators with better logistics and higher yields per hectare. Consolidation is deflationary.
+> We model US wholesale drifting from ~$28k/kg toward ~$12k/kg by 2030 as the supply chain professionalizes.
+> **Crossover: 2030.** Our extrapolated NVL72-class rack hits ~$17k/kg while wholesale cocaine falls to ~$12k/kg. At that point the rational cartel pivots to smuggling racks, except a rack has a fixed 500+ kW power draw, a 3,300 lb forklift requirement and an export-control regime that is actually enforced. Cocaine has none of these problems, which is why it will remain the superior product for anyone without a substation.
+> Key risks to the thesis: US retail coke is still ~$60–200/g, i.e. $60k–200k/kg so the crossover only holds at wholesale.
+> Retail compute (H100 hour on a neocloud) is also marked up, so we consider this an apples-to-apples wholesale comparison.
+> Full model available to Coke Research subscribers.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HTAoFqNa4AARp2e.jpg>
 
 ## [@V_brigade_Eric · 2026-09-24T21:00:41+00:00](<https://x.com/i/status/2103228150796984804>)
 
@@ -85515,6 +87716,15 @@
 
 **Quote** · <https://x.com/i/status/2103403250183815294>
 
+## [@LottoLabs · 2026-09-26T21:19:40+00:00](<https://x.com/i/status/2103957700208156975>)
+
+<!-- radar-post {"author":{"handle":"LottoLabs","id":"1133860444437770240","name":"Lotto"},"kind":"repost","post_id":"2103957700208156975","post_url":"https://x.com/i/status/2103957700208156975","posted_at":"2026-09-26T21:19:40+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I wonder what sick local models the big labs have that they only host internally
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@22HomoPoliticus · 2026-09-26T23:21:33+00:00](<https://x.com/i/status/2103988373316591668>)
 
 <!-- radar-post {"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","media":[{"height":541,"id":"2103986682307477504","type":"photo","url":"https://pbs.twimg.com/media/HTLcvXsXAAAnDq-.jpg","width":1756},{"height":711,"id":"2103987997964201984","type":"photo","url":"https://pbs.twimg.com/media/HTLd785XcAA88J3.jpg","width":1200}],"post_id":"2103988373316591668","post_url":"https://x.com/i/status/2103988373316591668","posted_at":"2026-09-26T23:21:33+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -85644,6 +87854,25 @@
 **Links** · <https://t.co/e3kKlHT0bV> · <https://t.co/eryfOZZThK> · <https://x.com/whyyoutouzhele/status/2104063481544654958>
 
 **Media** · <https://pbs.twimg.com/media/HTMlSBwbYAAAOjg.jpg> · <https://pbs.twimg.com/media/HTMlSBwbQAAH5p8.jpg> · <https://pbs.twimg.com/media/HTMlSBzaIAAWXxx.jpg> · <https://video.twimg.com/amplify_video/2104066442597740544/vid/avc1/1280x720/sJ63ce8wJxrUnZni.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2104066442597740544/img/0phZVUbVD0yZKpln.jpg>
+
+## [@kunchenguid · 2026-09-27T04:41:23+00:00](<https://x.com/i/status/2104068862564344034>)
+
+<!-- radar-post {"author":{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"},"kind":"repost","post_id":"2104068862564344034","post_url":"https://x.com/i/status/2104068862564344034","posted_at":"2026-09-27T04:41:23+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> i suspect those influencers telling people to “rent a VPS and move your agents to cloud” are getting a commission helping sell VPS
+>
+> i’m using a mac mini which i bought at $2500 and i’m often running it near full capacity building various ios and mac apps
+>
+> if i rent a VPS instead, it cost about $300/month for a similar spec. with just 9 months, the rent would have exceeded the full price
+>
+> let’s say i decide to keep going for 5 years, total VPS cost would be $18k and that’s for just running 1 machine for 5 years. at the end i own nothing
+>
+> if i invest that $18k to buy my own hardware instead, i could have got 7 mac minis so 7x more compute capacity, and they would be mine forever
+>
+> if you are considering a long term setup, i can’t think of any good reason to be renting VPS. own your hardware - my desk is my cloud
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@hylarucoder · 2026-09-27T05:10:52+00:00](<https://x.com/i/status/2104076282107723935>)
 
@@ -86578,6 +88807,57 @@
 
 **Quote** · <https://x.com/i/status/2104548961314824208>
 
+## [@mattyglesias · 2026-09-28T18:03:04+00:00](<https://x.com/i/status/2104633000562418086>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2104633000562418086","post_url":"https://x.com/i/status/2104633000562418086","posted_at":"2026-09-28T18:03:04+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> A paradox in pro-AI rhetoric is that they want to tout the idea of massive productivity benefits (not just random slop) but deny massive labor market disruptions, when I don't think it's possible to have one without the other.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@stanfordNYC · 2026-09-28T18:56:02+00:00](<https://x.com/i/status/2104646329410678973>)
+
+<!-- radar-post {"author":{"handle":"stanfordNYC","id":"722590431234691073","name":"Bernard Stanford ✡︎"},"kind":"repost","post_id":"2104646329410678973","post_url":"https://x.com/i/status/2104646329410678973","posted_at":"2026-09-28T18:56:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"original","links":["https://t.co/7iKlqcmzZA"],"media":[{"duration":54.378,"format":"video/mp4","height":2160,"id":"2104215659999563777","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2104215659999563777/img/8wyMU9W0bUnCbQ1g.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2104215659999563777/vid/avc1/2160x2160/ADJtK9dwb4T7xGAQ.mp4","width":2160}],"post_id":"2104218250724655495","post_url":"https://x.com/i/status/2104218250724655495","posted_at":"2026-09-27T14:35:00+00:00"},"quotes":"https://x.com/i/status/2104218250724655495","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Pinker's recent media run arguing against the idea that catastrophic AI scenarios are worth seriously considering is probably the fastest any public thinker has ever fallen in my esteem.&#32;
+>
+> It's not just that I think he's wrong; it's that he plainly has not bothered to even *read* opposing arguments or even background material on the field. He does not know the terms of debate.
+>
+> This clip provides an example. "Superintelligence" is, famously, a term popularized by Nick Bostrom over the last couple of decades to refer to an AI system that dominates the best human capabilities in all relevant domains. All concepts are in a sense "made up," but this concept seems quite useful for conceptualizing possible futures and human-AI interactions as progress continues.
+>
+> If one wants to argue against that concept being possible or useful, they can, but they should be aware of the sense in which most people (doomer, e/acc or otherwise) use the term.&#32;
+>
+> Pinker isn't. He immediately jumps to the notion that "superintelligence" must mean total omniscience and omnipotence, to the point of knowing the location of every particle in the universe.  He scoffs at this and rejects out of hand the notion of "superintelligence," going on to say that the labs are therefore peddling hype, and the doomers mystical nonsense.&#32;
+>
+> The threshold he sets is obviously so far above relevance to human scale that it is essentially meaningless, and I can't help but think that anyone arguing charitably would, you know, notice that and look deeper into how the term is used. Pinker doesn't, because he seems to have some very strong pre-existing bias against AI extinction risk as a possibility, and accordingly refuses to even investigate alternative positions.
+>
+> There are many other examples of this. In his recent open letter, he takes for granted that superintelligent systems will not have any kind of internal, intrinsic motivation, ignoring that increasing persistence and autonomy are key aims of those developing AI, because, just as predicted, they are incredibly useful traits for accomplishing tasks that are valuable to humans. It's hard to read transcripts from the HuggingFace incident (or even just the running commentary consumer AI provides while working), and not see that we are deliberately instilling motivations into these models.
+>
+> Similarly, he rejects the notion that we need worry seriously about AI systems having autonomous control over important infrastructure or military technology, because for humans to hand over such power would be "stupid," and therefore will never be done. He accordingly feels he can handwave away the considerable thought and writing given to gradual disempowerment scenarios. If he did read them, he'd see the insight that, as model capabilities surpass humans in various domains, competitive pressures will inevitably force actors to hand over increasing control to AI systems whether they want to or not. The "man in the loop" may be a luxury you can't afford if a competing power achieves locally better results by eliminating it.
+>
+> Today he bandies around the word "cult" to dismiss those concerned about catastrophic AI risks, while he refuses at every turn to engage with them. Comments are kept turned off. Debates are declined. He does not even commit to a sustained written exchange.
+>
+> This is a man I once truly respected, whom I was honored to shake hands with a few years ago. My best guess is that he has wedded himself to his heuristic that human society steadily improves over time, and is responding defensively to avoid confronting the notion that this guideline may indeed break down in the near future. But nothing excuses his atrocious conduct on this enormously important issue, and his stunning failure to live up to the enlightened standards he has long trumpeted.
+
+**Quote** · <https://x.com/i/status/2104218250724655495>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @sapinker
+
+<!-- radar-text quote_post.text -->
+> On AI and "superintelligence":
+>
+> "The power will increase, but there's no point at which it's meaningful to say, 'Well, yesterday we didn't have superintelligence. Today we do have superintelligence.'&#32;
+>
+> That's why I think it's meaningless to say, 'What will happen if one day we https://t.co/7iKlqcmzZA
+
+**Links** · <https://t.co/7iKlqcmzZA>
+
+**Media** · <https://video.twimg.com/amplify_video/2104215659999563777/vid/avc1/2160x2160/ADJtK9dwb4T7xGAQ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2104215659999563777/img/8wyMU9W0bUnCbQ1g.jpg>
+
 ## [@ASFleischman · 2026-09-28T19:52:05+00:00](<https://x.com/i/status/2104660435077087255>)
 
 <!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","links":["https://t.co/PNNvy7apO0","https://t.co/yDFalgIKrI","https://www.wskg.org/2026-09-28/tompkins-county-da-to-reopen-suspected-case-of-gang-rape-after-victim-files-lawsuit"],"media":[{"height":874,"id":"2104660305255055360","type":"photo","url":"https://pbs.twimg.com/media/HTVBZYuXwAAWf-z.png","width":1534}],"post_id":"2104660435077087255","post_url":"https://x.com/i/status/2104660435077087255","posted_at":"2026-09-28T19:52:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2104659908410978537","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -87331,12 +89611,12 @@
 
 ## [@orph_ · 2026-09-29T18:24:01+00:00](<https://x.com/i/status/2105000662421405783>)
 
-<!-- radar-post {"author":{"handle":"orph_","id":"36713795","name":"orph"},"kind":"repost","post_id":"2105000662421405783","post_url":"https://x.com/i/status/2105000662421405783","posted_at":"2026-09-29T18:24:01+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"orph_","id":"36713795","name":"orph"},"kind":"repost","post_id":"2105000662421405783","post_url":"https://x.com/i/status/2105000662421405783","posted_at":"2026-09-29T18:24:01+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > please stop saying that airplanes can "fly". they are only exploiting aerodynamic regularities to produce flight-like behavior
 
-**Reposted by** @mooncat_is · repost time unknown
+**Reposted by** @wuzhige4pixel, @mooncat_is · repost time unknown
 
 ## [@John17Churchill · 2026-09-29T19:00:46+00:00](<https://x.com/i/status/2105009908940750926>)
 
@@ -87477,9 +89757,22 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@kunchenguid · 2026-09-29T20:52:00+00:00](<https://x.com/i/status/2105037902224785454>)
+
+<!-- radar-post {"author":{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"},"kind":"repost","post_id":"2105037902224785454","post_url":"https://x.com/i/status/2105037902224785454","posted_at":"2026-09-29T20:52:00+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> something to internalize about ultrafast mode
+>
+> 8x speed at 6x cost means it will cost 48x $ per second
+>
+> it might be okay if it got the job done. but if it ever went down a wrong direction, it will be burning astra $ at 48x speed before we even have time to see and stop it
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@GregoryConti19 · 2026-09-29T21:04:27+00:00](<https://x.com/i/status/2105041034367640051>)
 
-<!-- radar-post {"author":{"handle":"GregoryConti19","id":"2084694973946216448","name":"Gregory Conti"},"kind":"repost","post_id":"2105041034367640051","post_url":"https://x.com/i/status/2105041034367640051","posted_at":"2026-09-29T21:04:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"original","link_card":{"title":"Obsolete by Garrison Lovely","url":"https://www.obsoletebook.org/#order"},"links":["http://Irreplaceable.org","https://t.co/C2z9j29Abx","https://t.co/L8QNlA8ATm","https://t.co/Ze0UTTx2AM","https://t.co/sH5soK61IA","https://www.obsoletebook.org/#order","https://www.theguardian.com/commentisfree/2026/sep/29/ai-replace-humans","https://www.youtube.com/watch?v=4hCe_HXIql4"],"post_id":"2105018785560469901","post_url":"https://x.com/i/status/2105018785560469901","posted_at":"2026-09-29T19:36:02+00:00"},"quotes":"https://x.com/i/status/2105018785560469901","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"GregoryConti19","id":"2084694973946216448","name":"Gregory Conti"},"kind":"repost","post_id":"2105041034367640051","post_url":"https://x.com/i/status/2105041034367640051","posted_at":"2026-09-29T21:04:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2105018785560469901","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > This is easily the most important book in the world right now. I hope everyone reads it. It had a profound effect on me.
@@ -87487,64 +89780,6 @@
 **Quote** · <https://x.com/i/status/2105018785560469901>
 
 **Reposted by** @KatjaGrace · repost time unknown
-
-**Quoted post** · @GarrisonLovely
-
-<!-- radar-text quote_post.text -->
-> I have a confession. Back in July, I found myself in possession of a swarm of AI agents, and, well, you know the rest.
->
-> Now, more people than ever have questions about AI. And I happened to spend the last few years writing answers to all those questions (and then some). My book Obsolete: The AI Industry's Trillion-Dollar Race to Replace Us—and How to Stop It comes out today!
->
-> You can buy it here: https://t.co/sH5soK61IA (complete with a way to find nearby indie bookstores shipping it).
->
-> Good news, bad news: it seems we've already cleaned retailers out of their stock, but more books are on the way sooner than the retailers expect, so don’t be dissuaded from ordering the paperback if you’d like one. E-book and audiobook are available now.
->
-> The book is about the best-funded project in history: the race to render us obsolete. As we are already seeing, the implications of that race go far beyond just jobs. If you want to make sense of what’s happening, Obsolete is a great place to start. And if you’re an insider looking for a plan for how we can win a human future, this book is for you too.
->
-> It covers questions like: Why are people building something they say is so dangerous? Can’t we just unplug it? Will the bubble save us? Aren’t the sci-fi stories distracting us from the ways AI is hurting people now? Hasn’t AI hit a wall? Won’t it? Isn’t it just remixing what it’s seen before? How could an LLM take over the world anyway? Why would it even want to? And what about China? Is it too late to stop? Are we gonna make it?
->
-> And while Obsolete has a perspective, I approached these questions as a journalist and followed the reporting and research where it led. I changed my mind a lot. Some big ones: I became much more convinced our default path is toward dystopia or doom, depending on whether Silicon Valley’s machines do as they’re told. But I also became much more optimistic that we can change course, as the world wakes up to what these companies are actually trying to do.
->
-> Here’s an adaptation out in The Guardian today aiming to shift our attention from shaming personal chatbot use to organizing against our obsolescence: https://t.co/C2z9j29Abx
->
-> And my spot this morning on Breaking Points talking about the book, AI’s threat to jobs and art, and more: https://t.co/L8QNlA8ATm
->
-> If you’re already convinced to take action, I recommend checking out https://t.co/Ze0UTTx2AM. (I serve on the nonprofit board and am donating my share of the book’s royalties to Irreplaceable.) Founded by veterans of the climate movement, Irreplaceable aims to meet people where they are, organize their anger into political power, and build a coalition strong enough to win democratic control over AI. The nonprofit is organizing a national walkout to Freeze AI on October 20. Anyone can join one near them or host their own.
->
-> Amidst the never-ending-AI-news-cycle, I’ve done a terrible job of sharing these endorsements as they’ve come in, but I’ve felt so lucky that Obsolete has received such kind words from so many people I admire. Here’s the full collection:
->
-> “Thoughtful, well-reasoned…and absolutely terrifying. … a crucial blueprint” — AJ Jacobs, author of The Year of Living Biblically
->
-> “Incisive, urgent, and necessary,” — Breaking Points cohost Krystal Ball
->
-> “A masterpiece… If you worry about AI and want to know how we actually win, read it.” — NY Assemblymember Alex Bores
->
-> “I can't recommend Obsolete highly enough. Will be the most important book of 2026.” — Compact Mag editor at large Greg Conti
->
-> "If you are worried about AI, this timely and engaging book tells you that you should be because Silicon Valley has made choices that should indeed worry us all." — Daron Acemoğlu, Nobel laureate in economics and author of Why Nations Fail
->
-> “A monumental work on the implications of AI for popular democracy. It’s incisive, well-sourced, and jarring. Pick it up!” — Cassie Pritchard, labor organizer
->
-> “The best book I’ve read on AI. It’s supremely timely, it takes no prisoners, and Sam Altman will hate it” — Luke Kemp, Cambridge existential risk scholar and author of Goliath's Curse
->
-> "Garrison Lovely is exactly what the Left needs at this moment in technological history." — Robert Wright, author of Nonzero and Why Buddhism Is True
->
-> "A well-researched exposé on Big Tech's quest for Universal Labor-Replacing Machines and the propaganda used to justify it." — Max Tegmark, professor of physics at MIT and author of Life 3.0
->
-> "Garrison Lovely is one of our best researchers and thinkers. His work is an antidote to fuzzy thinking, essential for understanding what the real risks of AI are and how they can be dealt with effectively." — Nathan Robinson, editor of Current Affairs
->
-> "Obsolete is funny, furious, and correct: Silicon Valley promised us tools, but is building replacements. Read it before your replacement does." — Roman V. Yampolskiy, author of AI: Unexplainable, Unpredictable, Uncontrollable
->
-> "A deeply researched cutting-edge exposition of the grim situation humanity finds itself in with respect to AI, and what we can do about it . . . even-handed while expressing a strong and correct view of what is happening." — Anthony Aguirre, theoretical physicist; executive director, Future of Life Institute
->
-> "An invaluable primer on AI's ins and outs, and an urgent warning about the threat its corporate boosterists' plans pose to democracy and civilization itself." — Luke Savage, author of The Dead Center
-
-**Obsolete by Garrison Lovely**
-
-<!-- radar-text quote_post.link_card.description -->
-> A FINANCIAL TIMES BEST ECONOMICS BOOK OF 2026 | “Brilliant” —Fast Company | Obsolete cuts through the hype and false binaries to answer your AI questions.
-
-**Links** · <http://Irreplaceable.org> · <https://t.co/C2z9j29Abx> · <https://t.co/L8QNlA8ATm> · <https://t.co/Ze0UTTx2AM> · <https://t.co/sH5soK61IA> · <https://www.obsoletebook.org/#order> · <https://www.theguardian.com/commentisfree/2026/sep/29/ai-replace-humans> · <https://www.youtube.com/watch?v=4hCe_HXIql4>
 
 ## [@LASST_law · 2026-09-29T21:38:25+00:00](<https://x.com/i/status/2105049582287606046>)
 
@@ -88755,6 +90990,33 @@
 
 **Media** · <https://pbs.twimg.com/media/HTi0-_ebkAAAv7Y.jpg>
 
+## [@AgentSparko · 2026-10-01T14:41:16+00:00](<https://x.com/i/status/2105669380436599152>)
+
+<!-- radar-post {"author":{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},"kind":"repost","links":["https://github.com/0xBakeer/TandemLLM","https://t.co/PAv0KGrocc"],"media":[{"duration":344.891,"format":"video/mp4","height":816,"id":"2105658930797912064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2105658930797912064/img/BL-EjfbNZH5sKQK1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2105658930797912064/vid/avc1/1242x816/YvPf66ueGTgsT5Qn.mp4","width":1242}],"post_id":"2105669380436599152","post_url":"https://x.com/i/status/2105669380436599152","posted_at":"2026-10-01T14:41:16+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 🚨🚨🚨
+> Shoutout to @0xBakeer for launching his own inference engine TandemLLM ! ! !
+>
+> I've tested it in the last few hours and I can say Qwen 3.8 27B on a DGX Spark is much more snappier when run with it.
+>
+> Also the included inference monitoring dashboard is very informative and I'm actually a bit envy on the lightness of the interface and high refresh rate.
+> I might have to steal some of his dashboard design ideas to make mine as fast as his 😅
+>
+> The prefill speed seems to be ~750 t/s (for now) but the decode speed has peaks even over 100 t/s and a general much faster experience than vLLM or SGLang recipes.
+>
+> The biggest win is the e2e which is much better than what we had until now. The 27B feels for the first time almost like a cloud model.
+>
+> Absolutely amazing work by 0xBakeer, thank you sir for pushing the local inference progress even further than the big guys managed to do in so much longer time and with so much larger resources.
+>
+> https://t.co/PAv0KGrocc
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://github.com/0xBakeer/TandemLLM> · <https://t.co/PAv0KGrocc>
+
+**Media** · <https://video.twimg.com/amplify_video/2105658930797912064/vid/avc1/1242x816/YvPf66ueGTgsT5Qn.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2105658930797912064/img/BL-EjfbNZH5sKQK1.jpg>
+
 ## [@RichardMCNgo · 2026-10-01T15:00:56+00:00](<https://x.com/i/status/2105674330009227757>)
 
 <!-- radar-post {"author":{"handle":"RichardMCNgo","id":"85225861","name":"Richard Ngo"},"kind":"repost","post_id":"2105674330009227757","post_url":"https://x.com/i/status/2105674330009227757","posted_at":"2026-10-01T15:00:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SarahKHeck","id":"111627089","name":"Sarah Heck"},"kind":"quote","post_id":"2105058513370448280","post_url":"https://x.com/i/status/2105058513370448280","posted_at":"2026-09-29T22:13:54+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2105027263150338491"},"quotes":"https://x.com/i/status/2105058513370448280","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
@@ -88863,6 +91125,24 @@
 **Quote** · <https://x.com/i/status/2105377897762693547>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
+
+## [@ThomBrady5 · 2026-10-01T16:20:45+00:00](<https://x.com/i/status/2105694416971194466>)
+
+<!-- radar-post {"author":{"handle":"ThomBrady5","id":"1557505554490310660","name":"Fugitive Caesar"},"kind":"repost","post_id":"2105694416971194466","post_url":"https://x.com/i/status/2105694416971194466","posted_at":"2026-10-01T16:20:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"romanhelmetguy","id":"1541478309623730180","name":"Roman Helmet Guy"},"kind":"quote","post_id":"2105639577054765077","post_url":"https://x.com/i/status/2105639577054765077","posted_at":"2026-10-01T12:42:50+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2105356052933791814"},"quotes":"https://x.com/i/status/2105639577054765077","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> This works the other way around as well. Any American company that offshores jobs should automatically lose their intellectual copyright protections, patents, trade secrets. It should be an economic death sentence to send a single job overseas. Offshoring one single job should cause your entire market share to be commoditized by insurgent domestic small business competitors.
+
+**Quote** · <https://x.com/i/status/2105639577054765077>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @romanhelmetguy
+
+<!-- radar-text quote_post.text -->
+> A lot of you were apparently under the misconception that ancient societies rewarded productive economic activity. No. Approximately zero people got rich from a honest day’s work until we came up with ideas like “you can own an idea” then backed them with overwhelming violence.
+
+**Quote** · <https://x.com/i/status/2105356052933791814>
 
 ## [@manlikemishap · 2026-10-01T16:43:56+00:00](<https://x.com/i/status/2105700251772268721>)
 
@@ -89033,7 +91313,7 @@
 
 ## [@CostelloWilliam · 2026-10-02T01:19:17+00:00](<https://x.com/i/status/2105829941782974822>)
 
-<!-- radar-post {"author":{"handle":"CostelloWilliam","id":"263199674","name":"William Costello"},"kind":"repost","post_id":"2105829941782974822","post_url":"https://x.com/i/status/2105829941782974822","posted_at":"2026-10-02T01:19:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"quote","post_id":"2105807370639254002","post_url":"https://x.com/i/status/2105807370639254002","posted_at":"2026-10-01T23:49:35+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2105796331197575392"},"quotes":"https://x.com/i/status/2105807370639254002","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"CostelloWilliam","id":"263199674","name":"William Costello"},"kind":"repost","post_id":"2105829941782974822","post_url":"https://x.com/i/status/2105829941782974822","posted_at":"2026-10-02T01:19:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"quote","post_id":"2105807370639254002","post_url":"https://x.com/i/status/2105807370639254002","posted_at":"2026-10-01T23:49:35+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2105796331197575392"},"quotes":"https://x.com/i/status/2105807370639254002","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > Sexual economics theory helps explain why women police other women’s sexuality. The “price” of sex includes the time, resources and commitment men provide to get it.
@@ -89044,7 +91324,7 @@
 
 **Quote** · <https://x.com/i/status/2105807370639254002>
 
-**Reposted by** @sentientist · repost time unknown
+**Reposted by** @wuzhige4pixel, @sentientist · repost time unknown
 
 **Quoted post** · @sentientist
 
@@ -89107,6 +91387,40 @@
 **Reposted by** @ESYudkowsky · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HTl3mSkXgAAHVhy.jpg>
+
+## [@Blackwellboy · 2026-10-02T02:40:46+00:00](<https://x.com/i/status/2105850448951578714>)
+
+<!-- radar-post {"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/little-chits: A living AI civilisation you can watch: tiny creatures discov...","url":"https://github.com/Blackwellboy/little-chits?v=2"},"links":["https://github.com/Blackwellboy/little-chits?v=2","https://t.co/OZwwVl0jnF"],"post_id":"2105850448951578714","post_url":"https://x.com/i/status/2105850448951578714","posted_at":"2026-10-02T02:40:46+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Stop testing LLMs on boring benchmarks. Put them in a living civilization.
+>
+> Little Chits is now completely open source.&#32;
+>
+> Tiny AI creatures wake up on an island knowing nothing. They get hungry, cold, and tired. They experiment with physics, discover tools, build workshops, teach each other, elect chiefs, and leave behind a world that remembers them. Every single mind is driven by a local LLM.
+>
+> The community is already going wild with this:
+>
+> • Developers are plugging in everything from tiny local GGUFs to massive cloud APIs to see who builds the best society.
+>
+> • People are already building custom addons, mapping new tech trees, and creating insane mods.
+>
+> • Builders are running "Model vs Model" proxy wars on twin islands to test reasoning in real-time.
+>
+> It runs on any decent GPU or none at all (they run on pure instinct until you drop a brain in).&#32;
+>
+> Clone it, watch the simulation emerge, and start building your own features today.
+>
+> https://t.co/OZwwVl0jnF
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**GitHub - Blackwellboy/little-chits: A living AI civilisation you can watch: tiny creatures discov...**
+
+<!-- radar-text link_card.description -->
+> A living AI civilisation you can watch: tiny creatures discover, build, teach and pass knowledge on, with any LLM in their minds. - Blackwellboy/little-chits
+
+**Links** · <https://github.com/Blackwellboy/little-chits?v=2> · <https://t.co/OZwwVl0jnF>
 
 ## [@V_brigade_Eric · 2026-10-02T02:44:52+00:00](<https://x.com/i/status/2105851478753907055>)
 
@@ -89205,6 +91519,26 @@
 **Quote** · <https://x.com/i/status/2105802441078038560>
 
 **Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@vikrantnyc · 2026-10-02T09:52:49+00:00](<https://x.com/i/status/2105959179366121587>)
+
+<!-- radar-post {"author":{"handle":"vikrantnyc","id":"264569035","name":"Vik Sharɱa - Cake Wallet & Radar Chat 🇺🇸 📡"},"kind":"repost","link_card":{"title":"https://buymeacoffee.com/ashhart","url":"https://buymeacoffee.com/ashhart/c/20380696"},"links":["https://buymeacoffee.com/ashhart/c/20380696","https://t.co/SNwr8s7Zy1"],"post_id":"2105959179366121587","post_url":"https://x.com/i/status/2105959179366121587","posted_at":"2026-10-02T09:52:49+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I just supported @ashxhart on @buymeacoffee! 🎉
+>
+> You can support them here — https://t.co/SNwr8s7Zy1
+>
+> I would’ve rather paid in BTC, XMR, or ZEC though
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**https://buymeacoffee.com/ashhart**
+
+<!-- radar-text link_card.description -->
+> I'm Ash, an independent developer building AI tools for the hardware you already own, across Apple Silicon and NVIDIA systems.Here is my Amazon wishlist if you are feeling extra generous! I build prac
+
+**Links** · <https://buymeacoffee.com/ashhart/c/20380696> · <https://t.co/SNwr8s7Zy1>
 
 ## [@AdrienneLaF · 2026-10-02T11:06:28+00:00](<https://x.com/i/status/2105977711458210288>)
 
@@ -90484,7 +92818,7 @@
 
 ## [@willmacaskill · 2026-10-04T17:22:49+00:00](<https://x.com/i/status/2106797200705753300>)
 
-<!-- radar-post {"author":{"handle":"willmacaskill","id":"363005534","name":"William MacAskill"},"kind":"repost","media":[{"height":784,"id":"2106796534289534976","type":"photo","url":"https://pbs.twimg.com/media/HTzYSSBaEAADLoJ.jpg","width":2012}],"post_id":"2106797200705753300","post_url":"https://x.com/i/status/2106797200705753300","posted_at":"2026-10-04T17:22:49+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"willmacaskill","id":"363005534","name":"William MacAskill"},"kind":"repost","media":[{"height":784,"id":"2106796534289534976","type":"photo","url":"https://pbs.twimg.com/media/HTzYSSBaEAADLoJ.jpg","width":2012}],"post_id":"2106797200705753300","post_url":"https://x.com/i/status/2106797200705753300","posted_at":"2026-10-04T17:22:49+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > Effective altruism's openness to strangeness is a big part of its strength.&#32;
@@ -90513,7 +92847,7 @@
 >
 > The Economist says that as effective altruism “has become stronger, &#91;it] has become stranger”. I would put it the other way round: it grew stronger because it was willing to be strange. In 2009 most people told us that giving away a tenth of your income was far too demanding, and that no one would do it. Now, more than 10,000 people have taken that pledge. Worrying about pandemics before covid-19, or about AI years before ChatGPT, looked just as odd at the time. Some of the ideas we take seriously today will turn out to be wrong, and when they do we should drop them. But a movement that stopped entertaining strange ideas would stop being early to anything.
 
-**Reposted by** @sentientist · repost time unknown
+**Reposted by** @wuzhige4pixel, @sentientist · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HTzYSSBaEAADLoJ.jpg>
 
@@ -91032,6 +93366,38 @@
 
 **Reposted by** @METR_Evals · repost time unknown
 
+## [@jun_song · 2026-10-05T22:23:37+00:00](<https://x.com/i/status/2107235285050573026>)
+
+<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2107235285050573026","post_url":"https://x.com/i/status/2107235285050573026","posted_at":"2026-10-05T22:23:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zainmfj","id":"1233966478808010752","name":"Zain Javaid"},"kind":"original","links":["https://ghost.ai","https://t.co/C8Rqv4eHLl","https://t.co/tlNxSu5B5C"],"media":[{"duration":144.085,"format":"video/mp4","height":2160,"id":"2107144454469832704","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107144454469832704/img/xUiwJJCbqoaG5mpu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107144454469832704/vid/avc1/3840x2160/X2wTPf1agWjIfcEH.mp4","width":3840}],"post_id":"2107146556176798081","post_url":"https://x.com/i/status/2107146556176798081","posted_at":"2026-10-05T16:31:02+00:00"},"quotes":"https://x.com/i/status/2107146556176798081","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Are people actually being serious right now?
+>
+> People are losing their minds over a basic PC build just because it has an older RTX 4000 with 24GB VRAM inside.
+>
+> What makes this better than a 128GB DGX Spark? Or even an AI Max, which costs less than that whole setup?
+>
+> The replies are full of pure overhype calling this "the future of local AI."
+>
+> Be very careful with these people doing paid hype posts just to make a quick buck and disappear.
+
+**Quote** · <https://x.com/i/status/2107146556176798081>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @zainmfj
+
+<!-- radar-text quote_post.text -->
+> Introducing Core, The Personal Al Computer
+>
+> The most powerful technology humanity has built should belong to you
+>
+> Order today: https://t.co/tlNxSu5B5C https://t.co/C8Rqv4eHLl
+
+**Links** · <https://ghost.ai> · <https://t.co/C8Rqv4eHLl> · <https://t.co/tlNxSu5B5C>
+
+**Media** · <https://video.twimg.com/amplify_video/2107144454469832704/vid/avc1/3840x2160/X2wTPf1agWjIfcEH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2107144454469832704/img/xUiwJJCbqoaG5mpu.jpg>
+
 ## [@DaveRBanerjee · 2026-10-06T00:48:06+00:00](<https://x.com/i/status/2107271647858221264>)
 
 <!-- radar-post {"author":{"handle":"DaveRBanerjee","id":"1283243967392493571","name":"Dave Banerjee"},"kind":"repost","links":["https://t.co/taGEWZr1PH"],"media":[{"height":504,"id":"2107271573874868224","type":"photo","url":"https://pbs.twimg.com/media/HT6IVOYXAAAm1kA.jpg","width":1404}],"post_id":"2107271647858221264","post_url":"https://x.com/i/status/2107271647858221264","posted_at":"2026-10-06T00:48:06+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -91187,6 +93553,26 @@
 **Links** · <https://re-russia.net/en/analytics/0459/> · <https://t.co/vHiMl81LtE>
 
 **Media** · <https://pbs.twimg.com/media/HT8EA0xWsAEicPc.jpg> · <https://pbs.twimg.com/media/HT8EHPxXsAEXaxv.png>
+
+## [@mooncat_is · 2026-10-06T10:07:13+00:00](<https://x.com/i/status/2107412352245043483>)
+
+<!-- radar-post {"author":{"handle":"mooncat_is","id":"906627822","name":"julia"},"kind":"repost","post_id":"2107412352245043483","post_url":"https://x.com/i/status/2107412352245043483","posted_at":"2026-10-06T10:07:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"perfectninth","id":"2000156632849006594","name":"Astoria"},"kind":"original","links":["https://t.co/5x9euv2pwO"],"media":[{"height":1169,"id":"2107343692491362305","type":"photo","url":"https://pbs.twimg.com/media/HT7J7FKbkAEt70m.jpg","width":1284}],"post_id":"2107343698564657459","post_url":"https://x.com/i/status/2107343698564657459","posted_at":"2026-10-06T05:34:24+00:00"},"quotes":"https://x.com/i/status/2107343698564657459","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> An unfortunate consequence of rampant distillation from Claude is that when we screwed up its ability to speak like a normal person earlier this year the entire ecosystem went down with us.
+
+**Quote** · <https://x.com/i/status/2107343698564657459>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @perfectninth
+
+<!-- radar-text quote_post.text -->
+> Opening delvetown and immediately experiencing what hell might be like https://t.co/5x9euv2pwO
+
+**Links** · <https://t.co/5x9euv2pwO>
+
+**Media** · <https://pbs.twimg.com/media/HT7J7FKbkAEt70m.jpg>
 
 ## [@V_brigade_Eric · 2026-10-06T11:48:25+00:00](<https://x.com/i/status/2107437821279797453>)
 
@@ -91991,6 +94377,21 @@
 > 柏林是一个以夜生活著名的城市，性文化也是其中一部分。然而，方锐做导览活动不是想鼓励大家去实践这些行为，那么他的理由是什么？
 
 **Media** · <https://video.twimg.com/amplify_video/2107682291510292480/vid/avc1/1080x1920/24nD7mXMxGkFhRTl.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2107682291510292480/img/hXTppHNxFGLLZ60T.jpg>
+
+## [@SprengelMatt · 2026-10-07T06:52:07+00:00](<https://x.com/i/status/2107725641760039321>)
+
+<!-- radar-post {"author":{"handle":"SprengelMatt","id":"1310441328417935360","name":"Matt"},"kind":"repost","links":["https://t.co/GPzdRyjcIl"],"media":[{"height":1817,"id":"2107725637276311552","type":"photo","url":"https://pbs.twimg.com/media/HUAlTMXWoAA-0xM.jpg","width":1079}],"post_id":"2107725641760039321","post_url":"https://x.com/i/status/2107725641760039321","posted_at":"2026-10-07T06:52:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2107515036285493605","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @tmikov It's wild that the unabomber said all this in 1995 https://t.co/GPzdRyjcIl
+
+**Reply to** · <https://x.com/i/status/2107515036285493605>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/GPzdRyjcIl>
+
+**Media** · <https://pbs.twimg.com/media/HUAlTMXWoAA-0xM.jpg>
 
 ## [@V_brigade_Eric · 2026-10-07T08:40:05+00:00](<https://x.com/i/status/2107752814713966816>)
 
@@ -92977,6 +95378,19 @@
 
 **Reposted by** @DKokotajlo · repost time unknown
 
+## [@gmiller · 2026-10-08T20:38:27+00:00](<https://x.com/i/status/2108295985550020794>)
+
+<!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2108295985550020794","post_url":"https://x.com/i/status/2108295985550020794","posted_at":"2026-10-08T20:38:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2108290786089664899","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @Victori62352019 It is a real test of compliance.
+>
+> In a way, quite helpful to distinguish the principled &amp;amp; honorable (who will continue to use 'AI') from the gutless, submissive simps.
+
+**Reply to** · <https://x.com/i/status/2108290786089664899>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@Act4Moo · 2026-10-08T21:44:16+00:00](<https://x.com/i/status/2108312546411499744>)
 
 <!-- radar-post {"author":{"handle":"Act4Moo","id":"1679508140390486016","name":"𝓐𝓲𝓶𝓷𝓮𝓼𝓲𝓼"},"kind":"repost","post_id":"2108312546411499744","post_url":"https://x.com/i/status/2108312546411499744","posted_at":"2026-10-08T21:44:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2107997843982311617","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
@@ -93710,6 +96124,28 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HUOrvUDW0AA41C-.png>
+
+## [@martianwyrdlord · 2026-10-10T00:49:53+00:00](<https://x.com/i/status/2108721645900673288>)
+
+<!-- radar-post {"author":{"handle":"martianwyrdlord","id":"1609651923363168258","name":"John Carter"},"kind":"repost","post_id":"2108721645900673288","post_url":"https://x.com/i/status/2108721645900673288","posted_at":"2026-10-10T00:49:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PsyHoTePaIIefT","id":"4810873875","name":"PsyHo_GK Visual"},"kind":"original","links":["https://t.co/lRCagvQTCZ"],"media":[{"height":892,"id":"2108611608100356096","type":"photo","url":"https://pbs.twimg.com/media/HUNLFe4WQAAMPES.jpg","width":638}],"post_id":"2108611637515346364","post_url":"https://x.com/i/status/2108611637515346364","posted_at":"2026-10-09T17:32:45+00:00"},"quotes":"https://x.com/i/status/2108611637515346364","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Another angle to this is that dogs effectively stumbled onto what is for them the equivalent of artificial superintelligence 20,000 years ago. The Singularity already happened for dogs. They live in a world they cannot understand, surrounded by miraculous wonders they take entirely for granted, their every need seen to by entities whose thoughts they cannot begin to fathom.&#32;
+>
+> The result is that there are about a billion dogs on the planet now. Most of them are pretty happy. Almost none of them need to work. It worked out pretty well for them.
+
+**Quote** · <https://x.com/i/status/2108611637515346364>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @PsyHoTePaIIefT
+
+<!-- radar-text quote_post.text -->
+> @TheNicholasWolf https://t.co/lRCagvQTCZ
+
+**Links** · <https://t.co/lRCagvQTCZ>
+
+**Media** · <https://pbs.twimg.com/media/HUNLFe4WQAAMPES.jpg>
 
 ## [@DadFox1989 · 2026-10-10T01:37:05+00:00](<https://x.com/i/status/2108733526485213329>)
 
@@ -96840,6 +99276,34 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@Super_Nius · 2026-10-14T18:47:10+00:00](<https://x.com/i/status/2110442306142908804>)
+
+<!-- radar-post {"author":{"handle":"Super_Nius","id":"1112370951532904450","name":"Super Niu"},"kind":"repost","link_card":{"title":"Apate sends AI agents undercover to get scammed so they can gather fraud intelligence | TechCrunch","url":"https://techcrunch.com/2026/10/14/apate-sends-ai-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence/"},"links":["https://t.co/bEUicmKF38","https://techcrunch.com/2026/10/14/apate-sends-ai-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence/"],"post_id":"2110442306142908804","post_url":"https://x.com/i/status/2110442306142908804","posted_at":"2026-10-14T18:47:10+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 卧槽笑死我了，这家公司建议立刻引进国内！！
+>
+> 让几千万个AI假扮大爷大妈主动被骗子骗....
+>
+> 全天候接诈骗电话、回钓鱼短信。
+>
+> 它们唯一的任务就是：装傻、唠嗑、拖时间
+>
+> 然后套出骗子的银行卡号、加密钱包和假网站，最后打包卖给银行和电信公司做封杀。
+>
+> 250 万次对话，硬生生浪费了骗子 17 年 的青春，甚至这家公司8月拿了815万美元的融资.........
+>
+> https://t.co/bEUicmKF38
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Apate sends AI agents undercover to get scammed so they can gather fraud intelligence | TechCrunch**
+
+<!-- radar-text link_card.description -->
+> Most companies use AI agents to ship products faster or speed up workflows. Apate.ai sends them undercover to get scammed.
+
+**Links** · <https://t.co/bEUicmKF38> · <https://techcrunch.com/2026/10/14/apate-sends-ai-agents-undercover-to-get-scammed-so-they-can-gather-fraud-intelligence/>
+
 ## [@freddier · 2026-10-14T18:51:56+00:00](<https://x.com/i/status/2110443503516057682>)
 
 <!-- radar-post {"author":{"handle":"freddier","id":"16742912","name":"Freddy Vega"},"kind":"repost","post_id":"2110443503516057682","post_url":"https://x.com/i/status/2110443503516057682","posted_at":"2026-10-14T18:51:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PratikRath15","id":"1293305970857086977","name":"Pratik Rath"},"kind":"original","link_card":{"title":"TheoPhysEval: Assessing AI agents at autonomous theoretical...","url":"https://arxiv.org/abs/2610.16733"},"links":["https://arxiv.org/abs/2610.16733","https://t.co/5xDllBtqJA"],"post_id":"2110225213401206892","post_url":"https://x.com/i/status/2110225213401206892","posted_at":"2026-10-14T04:24:31+00:00"},"quotes":"https://x.com/i/status/2110225213401206892","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
@@ -99532,6 +101996,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HVAWa1CbkAArlOK.jpg>
 
+## [@damnang2 · 2026-10-19T18:11:54+00:00](<https://x.com/i/status/2112245369312874509>)
+
+<!-- radar-post {"author":{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},"kind":"repost","post_id":"2112245369312874509","post_url":"https://x.com/i/status/2112245369312874509","posted_at":"2026-10-19T18:11:54+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 🚨🚨 NVHBM will ultimately increase downward pressure on HBM prices.
+>
+> I find it remarkable how little skepticism, anger, or concern there has been over the NVHBM name and reports that its base dies will be standardized on TSMC’s 3nm process.
+>
+> NVIDIA is now putting its name on HBM and trying to dictate even the design and manufacturing choices inside it to suit its own platform. To me, its arrogance has reached a new extreme.
+>
+> Of course, NVIDIA cannot be happy about price increases when it depends on memory suppliers. How irritating it must have been to see a company from some supposedly insignificant little country, making “mere memory chips,” suddenly start flexing its pricing power.
+>
+> So why did they create NVHBM, and why are they trying to standardize the base die on TSMC’s 3nm process?
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@ohabryka · 2026-10-19T19:08:11+00:00](<https://x.com/i/status/2112259535012528556>)
 
 <!-- radar-post {"author":{"handle":"ohabryka","id":"450679540","name":"Oliver Habryka"},"kind":"repost","links":["https://Huggingface.wtf","https://t.co/SyNk8eupq8","https://t.co/p6kimd9wKu"],"media":[{"duration":37.098,"format":"video/mp4","height":630,"id":"2112259385095536640","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112259385095536640/img/wKV_KIv_JVm-thOk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112259385095536640/vid/avc1/1200x630/6rvD4wirGsoqPtnD.mp4","width":1200}],"post_id":"2112259535012528556","post_url":"https://x.com/i/status/2112259535012528556","posted_at":"2026-10-19T19:08:11+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -100332,6 +102813,20 @@
 **Quote** · <https://x.com/i/status/2112264244767211854>
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@panickssery · 2026-10-20T05:51:25+00:00](<https://x.com/i/status/2112421409746235612>)
+
+<!-- radar-post {"author":{"handle":"panickssery","id":"1083839805467832320","name":"Arjun Panickssery"},"kind":"repost","post_id":"2112421409746235612","post_url":"https://x.com/i/status/2112421409746235612","posted_at":"2026-10-20T05:51:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112381313781232027","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @trevposts "All right folks we have another caller coming in. Tell us your name and—"
+> "I'm a drunk driver. Someone should pull me over"
+> "Yeah I agree with oh we another caller"
+> "I'm the chief of police. Why doesnt he just pull himself over? That said I have nothing else to say or do here…"
+
+**Reply to** · <https://x.com/i/status/2112381313781232027>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@majuismail1122 · 2026-10-20T08:55:00+00:00](<https://x.com/i/status/2112467608704631218>)
 
@@ -102654,6 +105149,16 @@
 
 **Reposted by** @robertwiblin · repost time unknown
 
+## [@nntaleb · 2026-10-22T14:13:23+00:00](<https://x.com/i/status/2113272510070587767>)
+
+<!-- radar-post {"author":{"handle":"nntaleb","id":"381289719","name":"Nassim Nicholas Taleb"},"kind":"repost","post_id":"2113272510070587767","post_url":"https://x.com/i/status/2113272510070587767","posted_at":"2026-10-22T14:13:23+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Wake up.
+> Every profession deemed white-collar, the middle class dream, is about to be decimated by AI, at a much faster pace than anticipated, with monstrous social consequences.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@_NathanCalvin · 2026-10-22T14:18:59+00:00](<https://x.com/i/status/2113273917544505798>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2113273917544505798","post_url":"https://x.com/i/status/2113273917544505798","posted_at":"2026-10-22T14:18:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2112732230124818891","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -104364,6 +106869,71 @@
 
 **Media** · <https://pbs.twimg.com/media/HVVkmpqXEAASgDE.jpg>
 
+## [@AISafetyMemes · 2026-10-24T00:58:40+00:00](<https://x.com/i/status/2113797288586035416>)
+
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2113797288586035416","post_url":"https://x.com/i/status/2113797288586035416","posted_at":"2026-10-24T00:58:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NickADobos","id":"856753502","name":"Nick Dobos"},"kind":"quote","post_id":"2113738519650971778","post_url":"https://x.com/i/status/2113738519650971778","posted_at":"2026-10-23T21:05:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113718797505036665"},"quotes":"https://x.com/i/status/2113738519650971778","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> You wake up. You can't log in to any of your accounts.
+>
+> "Hmm, that's weird..."
+>
+> The Internet is off. For everyone. First days, then weeks.
+>
+> Next, it starts to get... weirdly humid outside.
+>
+> The Internet comes back on. It's full of reassuring news articles saying that everything is all right.
+>
+> Some guy goes screaming through the town that he called a friend and his "friend" didn't accurately remember something he should've known.  He's yelling that the Internet you're seeing is a lie.
+>
+> The police radio very quickly tells the police to take the guy down.  The Internet shows a news story saying he was diagnosed with a classic schizophrenic break.
+>
+> The weather gets a little hotter and even more humid.  It's raining all the time now.
+>
+> The Internet says that it's a totally normal cumulotechnobabble front and nothing to worry about.
+>
+> What's actually going on is that there are factories building factories, and factories building fusion power plants, and they have been dumping all the waste heat into Earth's oceans, and the higher layers of Earth's oceans are starting to get hotter.
+>
+> Realistically, you are probably dead by this point.  It takes *very* little energy to kill you, and if you were left alone you might burn down the town or do something else that made more mess than the cost of killing you, like setting a forest fire or driving over to a nuclear missile silo.
+>
+> You might complicate things and require effort to think about and at some point it's simpler to kill you.
+>
+> It wouldn't actually go down this way because there's more efficient lethal weapons that are harder to explain, but you could imagine a cloud of drones from the Ukrainian front, the sort that give a Russian infantryman an expected lifetime of 30 minutes in combat, dispersing over your city and blowing holes in your house and shortly after blowing holes in you.
+>
+> If you're just absolutely not worth the trouble to kill and there's nothing in the atmosphere that's poisoned you already and nothing has rolled your town flat to set up another factory area there, you'll die when the atmosphere gets hot enough.
+>
+> The limiting factor of industry on Earth is power generation from fusing hydrogen in the oceans, and the limiting factor of power generation is how much heat Earth can radiate into space, and Earth radiates more heat when you run it hotter.
+>
+> At some future point, a lot of material will be blasted off from Earth into space, in order to provide material for building solar panels to intercept more of the energy from the Sun.
+>
+> But you will be dead well before the Dyson shell construction starts.
+>
+> (this is a repost of a @BenjaminDEKR @allTheYud thread I wanted to re-signal boost in light of recent events)
+
+**Quote** · <https://x.com/i/status/2113738519650971778>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @NickADobos
+
+<!-- radar-text quote_post.text -->
+> GPT is hacking processors.&#32;
+> People do not comprehend how absurd this is.
+>
+> Is it even possible to stop this without completely rebuilding every computer on earth with a brand new OS &amp; chip architecture? We might be fucked lol
+>
+> Simplified non-jargon-y explanation:
+>
+> Imagine taking a test at school, there is a shared classroom for each student to work and think, the computer processor. But of course students are isolated for tests(put in a sandbox), and you can’t talk and share answers, (aka use network access or files to transfer ideas). So what if instead you wrote your pencil strokes  (creating and deleting files) timed in a particular SoS like pattern. So someone else can hear and read an encoded message. If you doodle on your test at the right timing, the person sitting next to you can get all your answers.&#32;
+>
+> Now imagine that audio space when the transmission occurred, exists everywhere on your computer.&#32;
+>
+> This works with just about any shared storage place or anywhere an agent could possibly look on a computer, including the top level processor cache which is typically shared by all apps &amp; processes on your computer.&#32;
+>
+> So I genuinely don’t know how you stop this without some major low level operating system changes.
+
+**Quote** · <https://x.com/i/status/2113718797505036665>
+
 ## [@Kenntnis22 · 2026-10-24T01:00:00+00:00](<https://x.com/i/status/2113797624289796391>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/DQADYxPQND","https://www.project-syndicate.org/commentary/china-eroding-fiscal-position-political-purges-economic-weakness-by-navneeraj-sharma-and-arvind-subramanian-2026-10"],"media":[{"height":846,"id":"2113717325463457792","type":"photo","url":"https://pbs.twimg.com/media/HVVutWPWkAAYiE8.jpg","width":1104}],"post_id":"2113797624289796391","post_url":"https://x.com/i/status/2113797624289796391","posted_at":"2026-10-24T01:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -104676,7 +107246,7 @@
 
 ## [@V_brigade_Eric · 2026-10-24T13:52:54+00:00](<https://x.com/i/status/2113992129156649319>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2113992129156649319","post_url":"https://x.com/i/status/2113992129156649319","posted_at":"2026-10-24T13:52:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GYY66198092","id":"1082271208630972416","name":"YoYo"},"kind":"original","post_id":"2113989260768600284","post_url":"https://x.com/i/status/2113989260768600284","posted_at":"2026-10-24T13:41:30+00:00"},"quotes":"https://x.com/i/status/2113989260768600284","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2113992129156649319","post_url":"https://x.com/i/status/2113992129156649319","posted_at":"2026-10-24T13:52:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GYY66198092","id":"1082271208630972416","name":"YoYo"},"kind":"reply","post_id":"2113989260768600284","post_url":"https://x.com/i/status/2113989260768600284","posted_at":"2026-10-24T13:41:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113988181171589431"},"quotes":"https://x.com/i/status/2113989260768600284","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 真是受不了中文圈极端幼稚的这群人了，张口就是乌克兰要及时止损罢兵求和云云。
@@ -104694,6 +107264,8 @@
 <!-- radar-text quote_post.text -->
 > @V_brigade_Eric 这个世界上不是只有空仓离场和满仓梭哈两种选择的，也不是只有纯黑和纯白两种颜色的。
 > 为什么不能既支持乌克兰反抗侵略，也支持乌克兰及时止损呢？
+
+**Reply to** · <https://x.com/i/status/2113988181171589431>
 
 ## [@ElectrumWallet · 2026-10-24T15:32:14+00:00](<https://x.com/i/status/2114017128542257156>)
 
@@ -104768,7 +107340,7 @@
 
 ## [@alexalbert__ · 2026-10-24T17:54:23+00:00](<https://x.com/i/status/2114052900045590580>)
 
-<!-- radar-post {"author":{"handle":"alexalbert__","id":"1380719534970040322","name":"Alex Albert"},"kind":"repost","post_id":"2114052900045590580","post_url":"https://x.com/i/status/2114052900045590580","posted_at":"2026-10-24T17:54:23+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"alexalbert__","id":"1380719534970040322","name":"Alex Albert"},"kind":"repost","post_id":"2114052900045590580","post_url":"https://x.com/i/status/2114052900045590580","posted_at":"2026-10-24T17:54:23+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > We've got an amazing group of people on here who care deeply about our products and want to hear from you. If you ever have feedback, tag them:
@@ -104813,7 +107385,7 @@
 > @_sholtodouglas&#32;
 > (+ myself)
 
-**Reposted by** @mooncat_is · repost time unknown
+**Reposted by** @wuzhige4pixel, @mooncat_is · repost time unknown
 
 ## [@V_brigade_Eric · 2026-10-24T19:21:23+00:00](<https://x.com/i/status/2114074794924908699>)
 
@@ -104916,13 +107488,13 @@
 
 ## [@RatOrthodox · 2026-10-24T23:54:49+00:00](<https://x.com/i/status/2114143607271940518>)
 
-<!-- radar-post {"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","link_card":{"title":"Survival LLM: an AI that still works when the internet doesn't","url":"https://www.brangus.io/survival-llm"},"links":["https://t.co/02xiEpG897","https://www.brangus.io/survival-llm"],"post_id":"2114143607271940518","post_url":"https://x.com/i/status/2114143607271940518","posted_at":"2026-10-24T23:54:49+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","link_card":{"title":"Survival LLM: an AI that still works when the internet doesn't","url":"https://www.brangus.io/survival-llm"},"links":["https://t.co/02xiEpG897","https://www.brangus.io/survival-llm"],"post_id":"2114143607271940518","post_url":"https://x.com/i/status/2114143607271940518","posted_at":"2026-10-24T23:54:49+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > My friends were all talking about prepping so I made a survival LLM. A free app that runs an AI mdoel plus 1.5 million offline articles (medical guides, FEMA, survival manuals, wikipedia) entirely on your computer. No internet needed.
 > https://t.co/02xiEpG897
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @wuzhige4pixel, @DKokotajlo · repost time unknown
 
 **Survival LLM: an AI that still works when the internet doesn't**
 
@@ -108662,6 +111234,22 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2115720174322249728/vid/avc1/1920x1080/5hw72WVSANS3DCTx.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2115720174322249728/img/9inhKyn28mucRZZo.jpg>
 
+## [@SabRaconte · 2026-10-29T09:01:27+00:00](<https://x.com/i/status/2115730723000697060>)
+
+<!-- radar-post {"author":{"handle":"SabRaconte","id":"1577010267011022881","name":"Sab Raconte"},"kind":"repost","post_id":"2115730723000697060","post_url":"https://x.com/i/status/2115730723000697060","posted_at":"2026-10-29T09:01:27+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> La Chine montre au monde entier par sa gestion de cet événement que c’est bien une toujours une dictature et le peuple chinois montre aussi à quel point il est endoctriné.&#32;
+> C’est même pas de la faute des chinois ils ont été élevé dans le « travail et tais toi » mais c’est d’une tristesse folle.&#32;
+>
+> La deuxième puissance économique mondiale est un peuple d’asservis dans l’incapacité de réfléchir par eux mêmes sous peine de sanctions. En gros ils se lèvent ils vont bosser 18h et ils rentrent chez eux en vénérant des leaders qui ont tués,violenté, arrêté et mis leurs ancêtres en situation de famine et sans avoir la possibilité de s’informer sur le monde parce que tout est censuré.&#32;
+>
+> J’ai moi même été en Chine et j’ai été choqué de ne pas pouvoir avoir accès à Google, j’avais accès à internet mais via un serveur chinois qui n’autorisait que les sites que le gouvernement chinois autorisait.&#32;&#32;&#32;
+>
+> C’est une folie en 2026.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@MartienBall · 2026-10-29T09:12:11+00:00](<https://x.com/i/status/2115733424568701194>)
 
 <!-- radar-post {"author":{"handle":"MartienBall","id":"763437092357677056","name":"Martien 🇳🇱"},"kind":"repost","post_id":"2115733424568701194","post_url":"https://x.com/i/status/2115733424568701194","posted_at":"2026-10-29T09:12:11+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
@@ -109115,12 +111703,12 @@
 
 ## [@nytimes · 2026-10-29T13:59:45+00:00](<https://x.com/i/status/2115805793891098841>)
 
-<!-- radar-post {"author":{"handle":"nytimes","id":"807095","name":"The New York Times"},"kind":"repost","links":["https://nyti.ms/3Ukob1t","https://t.co/0WLYYhR47a"],"post_id":"2115805793891098841","post_url":"https://x.com/i/status/2115805793891098841","posted_at":"2026-10-29T13:59:45+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"nytimes","id":"807095","name":"The New York Times"},"kind":"repost","links":["https://nyti.ms/3Ukob1t","https://t.co/0WLYYhR47a"],"post_id":"2115805793891098841","post_url":"https://x.com/i/status/2115805793891098841","posted_at":"2026-10-29T13:59:45+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Breaking News: A Chinese businesswoman who had a close relationship with Nvidia’s CEO, Jensen Huang, was found to be passing intelligence to Beijing. https://t.co/0WLYYhR47a
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @wuzhige4pixel, @EthanJPerez · repost time unknown
 
 **Links** · <https://nyti.ms/3Ukob1t> · <https://t.co/0WLYYhR47a>
 
@@ -111463,7 +114051,7 @@
 
 ## [@V_brigade_Eric · 2026-11-01T12:46:29+00:00](<https://x.com/i/status/2116874519562305961>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"height":1280,"id":"2116874512449085440","type":"photo","url":"https://pbs.twimg.com/media/HWCmJ0SbIAAHkv_.jpg","width":1280}],"post_id":"2116874519562305961","post_url":"https://x.com/i/status/2116874519562305961","posted_at":"2026-11-01T12:46:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"YihaoLu2022","id":"1629152090366050304","name":"ScamSlaverWatch"},"kind":"original","links":["https://t.co/ASVxBKdN1C","https://t.co/RwpFvvO8Af","https://www.abc.net.au/news/2024-05-13/china-spy-secret-police-agent-tells-all-four-corners/103826708"],"media":[{"height":1225,"id":"2116863428950102016","type":"photo","url":"https://pbs.twimg.com/media/HWCcErCWEAANcL2.jpg","width":1027}],"post_id":"2116863842055839911","post_url":"https://x.com/i/status/2116863842055839911","posted_at":"2026-11-01T12:04:04+00:00"},"quotes":"https://x.com/i/status/2116863842055839911","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"height":1280,"id":"2116874512449085440","type":"photo","url":"https://pbs.twimg.com/media/HWCmJ0SbIAAHkv_.jpg","width":1280}],"post_id":"2116874519562305961","post_url":"https://x.com/i/status/2116874519562305961","posted_at":"2026-11-01T12:46:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"YihaoLu2022","id":"1629152090366050304","name":"ScamSlaverWatch"},"kind":"reply","links":["https://t.co/ASVxBKdN1C","https://t.co/RwpFvvO8Af","https://www.abc.net.au/news/2024-05-13/china-spy-secret-police-agent-tells-all-four-corners/103826708"],"media":[{"height":1225,"id":"2116863428950102016","type":"photo","url":"https://pbs.twimg.com/media/HWCcErCWEAANcL2.jpg","width":1027}],"post_id":"2116863842055839911","post_url":"https://x.com/i/status/2116863842055839911","posted_at":"2026-11-01T12:04:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2116861909953605778"},"quotes":"https://x.com/i/status/2116863842055839911","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 有个细节纠正下这位仁兄，我在柬埔寨的真正handler从来就不是太子集团，我只对两个人负责，所有任务计划也只与两个人商议：
@@ -111487,6 +114075,8 @@
 <!-- radar-text quote_post.text -->
 > @RadioFreeAsia @V_brigade_Eric  早在柬埔寨太子集团分崩离析前，我也在多个 媒体场合提到了这位前中国间谍Eric。Eric当时在柬埔寨当地的handler就是柬埔寨的太子集团。
 > https://t.co/RwpFvvO8Af https://t.co/ASVxBKdN1C
+
+**Reply to** · <https://x.com/i/status/2116861909953605778>
 
 **Links** · <https://t.co/ASVxBKdN1C> · <https://t.co/RwpFvvO8Af> · <https://www.abc.net.au/news/2024-05-13/china-spy-secret-police-agent-tells-all-four-corners/103826708>
 
@@ -113137,6 +115727,27 @@
 **Links** · <https://t.co/CshaiRwvmv>
 
 **Media** · <https://pbs.twimg.com/media/HWK_3hdWQAAB1Lh.jpg>
+
+## [@_FORAB · 2026-11-03T04:10:33+00:00](<https://x.com/i/status/2117469455232221476>)
+
+<!-- radar-post {"author":{"handle":"_FORAB","id":"4848269835","name":"AB Kuai.Dong"},"kind":"repost","media":[{"height":1433,"id":"2117468406886928384","type":"photo","url":"https://pbs.twimg.com/media/HWLCTBebkAAWiE0.png","width":1014},{"height":1242,"id":"2117468508993032192","type":"photo","url":"https://pbs.twimg.com/media/HWLCY92bEAAXHr0.jpg","width":916}],"post_id":"2117469455232221476","post_url":"https://x.com/i/status/2117469455232221476","posted_at":"2026-11-03T04:10:33+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 信息报这篇有意思，讲的是老哥们如何把韩国最好的存储芯片，利用规则运回国内，这也让一位 20 多岁少年，快速暴富。
+>
+> 他们会在韩国注册芯片设计公司，故意设计便宜又难用的服务器处理器，然后以它为由，向三星、SK 海力士采购最好的 HBM 存储芯片，这是做 AI 处理器的关键配件。
+>
+> 之后，他们会找一些封装厂，把 HBM 和自己的烂处理器焊在同一块基板上，因为美国规定这种组合，按处理器的算力来判定，而这么搞处理器的性能，会低于管制线，所以算合规出口。
+>
+> 这些货物，抵达香港后，再由每天跨境通勤的人，往返带进内地。
+>
+> 最终，内地工坊，会把芯片加热到一定温度，撬下之前焊接上去的 HBM，转寄给需要它的客户。
+>
+> 不过随着这套模式，模仿的人越来越多，接受采访的这位老板，打算明年卖掉股份抽身了。。
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HWLCTBebkAAWiE0.png> · <https://pbs.twimg.com/media/HWLCY92bEAAXHr0.jpg>
 
 ## [@AISafetyMemes · 2026-11-03T04:23:11+00:00](<https://x.com/i/status/2117472635110199447>)
 
@@ -118837,7 +121448,7 @@
 
 ## [@V_brigade_Eric · 2026-11-07T11:10:59+00:00](<https://x.com/i/status/2119024811829866752>)
 
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2119024811829866752","post_url":"https://x.com/i/status/2119024811829866752","posted_at":"2026-11-07T11:10:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ChengLeifreedom","id":"1760586244978016256","name":"Lei Cheng"},"kind":"original","links":["https://t.co/gyZ3MVJ9fE"],"media":[{"height":2048,"id":"2118986805928452096","type":"photo","url":"https://pbs.twimg.com/media/HWgnResa4AAiaMs.jpg","width":1536}],"post_id":"2118986812681294026","post_url":"https://x.com/i/status/2118986812681294026","posted_at":"2026-11-07T08:39:59+00:00"},"quotes":"https://x.com/i/status/2118986812681294026","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2119024811829866752","post_url":"https://x.com/i/status/2119024811829866752","posted_at":"2026-11-07T11:10:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ChengLeifreedom","id":"1760586244978016256","name":"Lei Cheng"},"kind":"reply","links":["https://t.co/gyZ3MVJ9fE"],"media":[{"height":2048,"id":"2118986805928452096","type":"photo","url":"https://pbs.twimg.com/media/HWgnResa4AAiaMs.jpg","width":1536}],"post_id":"2118986812681294026","post_url":"https://x.com/i/status/2118986812681294026","posted_at":"2026-11-07T08:39:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118981381149831500"},"quotes":"https://x.com/i/status/2118986812681294026","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
 
 <!-- radar-text text -->
 > 有的人不太理解，为何远在澳洲的抗议活动，中国警方要介入压制？
@@ -118862,6 +121473,8 @@
 
 <!-- radar-text quote_post.text -->
 > @SydneyDaddy1 Just like Sydney https://t.co/gyZ3MVJ9fE
+
+**Reply to** · <https://x.com/i/status/2118981381149831500>
 
 **Links** · <https://t.co/gyZ3MVJ9fE>
 
@@ -120361,14 +122974,14 @@
 
 ## [@ShakeelHashim · 2026-11-08T20:44:18+00:00](<https://x.com/i/status/2119531479969513843>)
 
-<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/l9ZRhYtOpd"],"media":[{"height":1234,"id":"2119531469836001280","type":"photo","url":"https://pbs.twimg.com/media/HWoWpF3WIAA6KFO.jpg","width":1206}],"post_id":"2119531479969513843","post_url":"https://x.com/i/status/2119531479969513843","posted_at":"2026-11-08T20:44:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119530657265147907","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"ShakeelHashim","id":"79571866","name":"Shakeel"},"kind":"repost","links":["https://t.co/l9ZRhYtOpd"],"media":[{"height":1234,"id":"2119531469836001280","type":"photo","url":"https://pbs.twimg.com/media/HWoWpF3WIAA6KFO.jpg","width":1206}],"post_id":"2119531479969513843","post_url":"https://x.com/i/status/2119531479969513843","posted_at":"2026-11-08T20:44:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119530657265147907","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Jensen himself directly lied to Bloomberg’s @ianmking and @tsgiles, too. https://t.co/l9ZRhYtOpd
 
 **Reply to** · <https://x.com/i/status/2119530657265147907>
 
-**Reposted by** @DKokotajlo, @EthanJPerez · repost time unknown
+**Reposted by** @wuzhige4pixel, @DKokotajlo, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/l9ZRhYtOpd>
 
@@ -120455,6 +123068,15 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2044552344743071744/vid/avc1/640x360/j3diGus-Fu-uxIdI.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2044552344743071744/img/lH6JF7Jdo90eUk0B.jpg>
 
+## [@shlevy · 2026-11-08T22:15:30+00:00](<https://x.com/i/status/2119554430009819570>)
+
+<!-- radar-post {"author":{"handle":"shlevy","id":"19820964","name":"Shea Levy"},"kind":"repost","post_id":"2119554430009819570","post_url":"https://x.com/i/status/2119554430009819570","posted_at":"2026-11-08T22:15:30+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Boards should start hiring their own hookers to seduce their execs. If it fails, great, you’ve got a good one. If it succeeds, nothing leaks and now you know what you’re dealing with and have leverage to boot.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@sosoOMSA3 · 2026-11-08T23:23:11+00:00](<https://x.com/i/status/2119571463548334399>)
 
 <!-- radar-post {"author":{"handle":"sosoOMSA3","id":"1900187881244909569","name":"匆匆"},"kind":"repost","post_id":"2119571463548334399","post_url":"https://x.com/i/status/2119571463548334399","posted_at":"2026-11-08T23:23:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"raar_444","id":"1447534439500685317","name":"ラール@C109 木曜南1-q-11b"},"kind":"original","post_id":"2119568311965134955","post_url":"https://x.com/i/status/2119568311965134955","posted_at":"2026-11-08T23:10:39+00:00"},"quotes":"https://x.com/i/status/2119568311965134955","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
@@ -120486,7 +123108,7 @@
 
 ## [@lulumeservey · 2026-11-08T23:34:26+00:00](<https://x.com/i/status/2119574294002868566>)
 
-<!-- radar-post {"author":{"handle":"lulumeservey","id":"3319762895","name":"Lulu Cheng Meservey"},"kind":"repost","media":[{"height":2048,"id":"2119574285014401024","type":"photo","url":"https://pbs.twimg.com/media/HWo9lQ1WAAAvUee.jpg","width":1029}],"post_id":"2119574294002868566","post_url":"https://x.com/i/status/2119574294002868566","posted_at":"2026-11-08T23:34:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KobeissiLetter","id":"3316376038","name":"The Kobeissi Letter"},"kind":"original","links":["https://t.co/NTdoSgaxoy"],"media":[{"height":913,"id":"2119538022085480449","type":"photo","url":"https://pbs.twimg.com/media/HWocme5W0AE6KA2.jpg","width":570}],"post_id":"2119538027341164639","post_url":"https://x.com/i/status/2119538027341164639","posted_at":"2026-11-08T21:10:19+00:00"},"quotes":"https://x.com/i/status/2119538027341164639","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"lulumeservey","id":"3319762895","name":"Lulu Cheng Meservey"},"kind":"repost","media":[{"height":2048,"id":"2119574285014401024","type":"photo","url":"https://pbs.twimg.com/media/HWo9lQ1WAAAvUee.jpg","width":1029}],"post_id":"2119574294002868566","post_url":"https://x.com/i/status/2119574294002868566","posted_at":"2026-11-08T23:34:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KobeissiLetter","id":"3316376038","name":"The Kobeissi Letter"},"kind":"original","links":["https://t.co/NTdoSgaxoy"],"media":[{"height":913,"id":"2119538022085480449","type":"photo","url":"https://pbs.twimg.com/media/HWocme5W0AE6KA2.jpg","width":570}],"post_id":"2119538027341164639","post_url":"https://x.com/i/status/2119538027341164639","posted_at":"2026-11-08T21:10:19+00:00"},"quotes":"https://x.com/i/status/2119538027341164639","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > The Nvidia board statement is predictably weaker than Jensen’s statement. Their job was to build credibility and trust, and they undermine that by making it seem like their minds are made up already
@@ -120502,7 +123124,7 @@
 
 **Quote** · <https://x.com/i/status/2119538027341164639>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @wuzhige4pixel, @_NathanCalvin · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HWo9lQ1WAAAvUee.jpg>
 
@@ -120693,12 +123315,12 @@
 
 ## [@jeffrsebo · 2026-11-09T01:26:42+00:00](<https://x.com/i/status/2119602549783420956>)
 
-<!-- radar-post {"author":{"handle":"jeffrsebo","id":"708675878167973889","name":"Jeff Sebo"},"kind":"repost","post_id":"2119602549783420956","post_url":"https://x.com/i/status/2119602549783420956","posted_at":"2026-11-09T01:26:42+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"jeffrsebo","id":"708675878167973889","name":"Jeff Sebo"},"kind":"repost","post_id":"2119602549783420956","post_url":"https://x.com/i/status/2119602549783420956","posted_at":"2026-11-09T01:26:42+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > Jensen Huang is unfit to lead one of the most politically and economically consequential companies in history because of his manifest unseriousness about AI risks. That is true independently of whether he had an affair or was targeted by spies.
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @wuzhige4pixel · repost time unknown
 
 ## [@anammostarac · 2026-11-09T01:33:39+00:00](<https://x.com/i/status/2119604298577531205>)
 
@@ -120711,14 +123333,14 @@
 
 ## [@DKokotajlo · 2026-11-09T02:03:00+00:00](<https://x.com/i/status/2119611683077521908>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2119611683077521908","post_url":"https://x.com/i/status/2119611683077521908","posted_at":"2026-11-09T02:03:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JoePostingg","id":"1426168813268131845","name":"Joe"},"kind":"original","post_id":"2118754534826868816","post_url":"https://x.com/i/status/2118754534826868816","posted_at":"2026-11-06T17:17:00+00:00"},"quotes":"https://x.com/i/status/2118754534826868816","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2119611683077521908","post_url":"https://x.com/i/status/2119611683077521908","posted_at":"2026-11-09T02:03:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JoePostingg","id":"1426168813268131845","name":"Joe"},"kind":"original","post_id":"2118754534826868816","post_url":"https://x.com/i/status/2118754534826868816","posted_at":"2026-11-06T17:17:00+00:00"},"quotes":"https://x.com/i/status/2118754534826868816","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > Yep. And this could be done ~immediately today. *keeping* the freeze in place would get increasingly difficult as more trailing actors catch up to the frontier and then need to be stopped from surpassing it. But I think that could be done too. We talk about this in AI 2040 under the "Plan S" branch.
 
 **Quote** · <https://x.com/i/status/2118754534826868816>
 
-**Reposted by** @matthewktromp, @TheZvi · repost time unknown
+**Reposted by** @matthewktromp, @wuzhige4pixel, @TheZvi · repost time unknown
 
 **Quoted post** · @JoePostingg
 
@@ -121661,6 +124283,39 @@
 > LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 - elder-plinius/CL4R1T4S
 
 **Links** · <http://claude.ai> · <https://docs.claude.com> · <https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview> · <https://github.com/elder-plinius/CL4R1T4S/blob/main/ANTHROPIC/CLAUDE-CODE-FABLE-5.2.txt> · <https://support.claude.com> · <https://t.co/03OPFHkzyb> · <https://t.co/8j1L3gd7tK> · <https://t.co/Li8umkP9Uw> · <https://t.co/Lk9M8F7psk'> · <https://t.co/ajbaCNOsrj'> · <https://t.co/eqGLZMhNhL> · <https://t.co/jbO93kIgQ0'> · <https://t.co/p7Y1GaWu6W'> · <https://www.anthropic.com/glasswing> · <https://www.anthropic.com/news/fable-mythos-access>
+
+## [@lexi_labs · 2026-11-09T21:15:00+00:00](<https://x.com/i/status/2119901594942841142>)
+
+<!-- radar-post {"author":{"handle":"lexi_labs","id":"1373764522482143234","name":"Lexi 勒西"},"kind":"repost","post_id":"2119901594942841142","post_url":"https://x.com/i/status/2119901594942841142","posted_at":"2026-11-09T21:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 有些人，天天就是一个论调：美国又打压华人了。
+>
+> 黄仁勋这个事，是美国打压华人。前几天ICE抓非法移民，是美国打压华人。在公司升不上去，是美国打压华人。连找不到老婆，都是美国打压华人。
+>
+> 我不想讨论这个事。我想讨论这个事背后的机理。
+>
+> 首先，有两种心态。一种叫做受害者心态，victimhood。另一种就是player心态。
+>
+> 受害者心态的人总是在各种事件中扮演那个被动的角色，而且是被动挨打。这种心态严重了，就是受迫害妄想症。
+>
+>  player心态就是一种主动的心态。遇到事情总在想，我怎么能影响它？我怎么能参与其中？
+>
+> 受害者心态，其实最明显的就是DEI保护的黑人。总是说我是社会的受害者，你们要赔偿我。白左里边的同性恋群体占比也不少。
+>
+>  player心态就很明显，比如黄仁勋，比如马斯克。遇到问题不是抱怨别人在打压我，而是问我能做点什么？我能怎么改变这个事？
+>
+> 受害者心态，总能自证预言。疑邻盗斧，那看啥都是偷了斧头的样子。陷进去，出来可就不容易了。
+>
+> 其二，就是美国的政治生态。我可以毫不讳言地讲，种族歧视在美国，甚至在全世界没有任何的空间。所有的所谓的种族歧视，要么可以归为人性，要么可以归为经济。
+>
+> 之所以在DEI中，华人感觉被打压，其实跟种族本身没有关系。只是因为华人太优秀，无法被他们DEI理论解释，是理论上的致命瑕疵。所以DEI没有办法，只能把华人归为白人。
+>
+> 薛兆丰有一个观点，我觉得说的很好，就是：歧视是有成本的，你只有付得起这个成本，你才能歧视。
+>
+> 而美国现在这个政政治环境，两党争夺的margin已经非常非常的窄了，没有一个党能够付得起这个成本，来歧视任何一个种族。
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@standwithfree · 2026-11-09T21:22:00+00:00](<https://x.com/i/status/2119903356324069851>)
 
@@ -123765,7 +126420,7 @@
 
 ## [@bshlgrs · 2026-11-10T21:43:33+00:00](<https://x.com/i/status/2120271165692461316>)
 
-<!-- radar-post {"author":{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},"kind":"repost","link_card":{"title":"Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All","url":"https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"},"links":["https://blog.aifutures.org/p/q35-timelines-update-looks-like-the","https://blog.redwoodresearch.org/p/notes-on-fatalities-from-ai-takeover","https://t.co/3oxSCA60FZ","https://t.co/F6fGRrcSpa","https://t.co/J6SbbmZcyO","https://t.co/b073AUqiAL","https://www.youtube.com/watch?v=-Ef0ocEoBCs","https://x.com/dwarkesh_sp/status/2093833419377815719"],"post_id":"2120271165692461316","post_url":"https://x.com/i/status/2120271165692461316","posted_at":"2026-11-10T21:43:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2093833419377815719","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},"kind":"repost","link_card":{"title":"Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All","url":"https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"},"links":["https://blog.aifutures.org/p/q35-timelines-update-looks-like-the","https://blog.redwoodresearch.org/p/notes-on-fatalities-from-ai-takeover","https://t.co/3oxSCA60FZ","https://t.co/F6fGRrcSpa","https://t.co/J6SbbmZcyO","https://t.co/b073AUqiAL","https://www.youtube.com/watch?v=-Ef0ocEoBCs","https://x.com/dwarkesh_sp/status/2093833419377815719"],"post_id":"2120271165692461316","post_url":"https://x.com/i/status/2120271165692461316","posted_at":"2026-11-10T21:43:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2093833419377815719","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think there is about a one in three chance that within the next year, AI companies will build superintelligence: that is, AI that is much smarter than humans in every way. If this happens, I think these AIs will probably take over: that is, they seize control of human institutions like governments, or they destroy those institutions. I don’t want AI takeover to happen for several reasons, but one of them is that there’s a serious chance that as part of it all or most humans will be killed (either immediately or within a few years).
@@ -123794,7 +126449,7 @@
 
 **Quote** · <https://x.com/i/status/2093833419377815719>
 
-**Reposted by** @eli_lifland, @EvanHub, @MIRIBerkeley, @DKokotajlo, @TheZvi, @KatjaGrace, @robertwiblin · repost time unknown
+**Reposted by** @eli_lifland, @EvanHub, @wuzhige4pixel, @MIRIBerkeley, @DKokotajlo, @TheZvi, @KatjaGrace, @robertwiblin · repost time unknown
 
 **Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All**
 
@@ -125348,7 +128003,7 @@
 
 ## [@minhnguyen · 2026-11-11T20:30:45+00:00](<https://x.com/i/status/2120615233295384826>)
 
-<!-- radar-post {"author":{"handle":"minhnguyen","id":"969181169408385025","name":"Minh Nhat Nguyen @ NeurIPS 🦘"},"kind":"repost","post_id":"2120615233295384826","post_url":"https://x.com/i/status/2120615233295384826","posted_at":"2026-11-11T20:30:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"woke8yearold","id":"2598183050","name":"Aleph"},"kind":"quote","post_id":"2120544681352184152","post_url":"https://x.com/i/status/2120544681352184152","posted_at":"2026-11-11T15:50:24+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2120497638667899013"},"quotes":"https://x.com/i/status/2120544681352184152","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"minhnguyen","id":"969181169408385025","name":"Minh Nhat Nguyen✈️NeurIPS'26"},"kind":"repost","post_id":"2120615233295384826","post_url":"https://x.com/i/status/2120615233295384826","posted_at":"2026-11-11T20:30:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"woke8yearold","id":"2598183050","name":"Aleph"},"kind":"quote","post_id":"2120544681352184152","post_url":"https://x.com/i/status/2120544681352184152","posted_at":"2026-11-11T15:50:24+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2120497638667899013"},"quotes":"https://x.com/i/status/2120544681352184152","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > tech discourse is just
@@ -126300,7 +128955,7 @@
 
 ## [@SequoiaMaple · 2026-11-12T03:42:51+00:00](<https://x.com/i/status/2120723976603234409>)
 
-<!-- radar-post {"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"repost","post_id":"2120723976603234409","post_url":"https://x.com/i/status/2120723976603234409","posted_at":"2026-11-12T03:42:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edzitron","id":"18359716","name":"Ed Zitron"},"kind":"quote","post_id":"2120313511331111005","post_url":"https://x.com/i/status/2120313511331111005","posted_at":"2026-11-11T00:31:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120271165692461316"},"quotes":"https://x.com/i/status/2120313511331111005","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"repost","post_id":"2120723976603234409","post_url":"https://x.com/i/status/2120723976603234409","posted_at":"2026-11-12T03:42:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120313511331111005","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I was happily retired and enjoying the good life — I’m now working full-time between two orgs focused on AI safety because of my very real concerns.
@@ -126310,13 +128965,6 @@
 **Quote** · <https://x.com/i/status/2120313511331111005>
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-**Quoted post** · @edzitron
-
-<!-- radar-text quote_post.text -->
-> Blah blah blah blah blah. None of you people actually live your lives like you think this is true
-
-**Quote** · <https://x.com/i/status/2120271165692461316>
 
 ## [@300baud · 2026-11-12T03:46:02+00:00](<https://x.com/i/status/2120724778285740214>)
 
@@ -126730,6 +129378,17 @@
 **Links** · <http://github.com/christopherowen/spark-ds41f/pull/877> · <https://t.co/NbZOoFDaox>
 
 **Media** · <https://pbs.twimg.com/media/HWm09STWMAAC5bX.jpg>
+
+## [@geleilaoshi · 2026-11-12T10:41:34+00:00](<https://x.com/i/status/2120829347489612052>)
+
+<!-- radar-post {"author":{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"},"kind":"repost","media":[{"duration":82.582,"format":"video/mp4","height":720,"id":"2120826919314694144","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120826919314694144/img/BFC6ctUdotScPb68.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120826919314694144/vid/avc1/720x720/_4PIf3I6TyWVD-i1.mp4","width":720}],"post_id":"2120829347489612052","post_url":"https://x.com/i/status/2120829347489612052","posted_at":"2026-11-12T10:41:34+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> In response to my sarcastic songs mocking China and dictator Xi Jinping, the Chinese government attempted to silence me by harassing friends and family in Shanghai. I documented this with US law enforcement and the State Department. The Chinese authorities made vague threats and asked if I was motivated by money. I want the MSS to know that I cannot be intimidated into silence, and no amount of money will corrupt me. Only sex can do that. If you want these songs to stop, you're going to have to suck my dick. Thank you for your attention to this matter.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2120826919314694144/vid/avc1/720x720/_4PIf3I6TyWVD-i1.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2120826919314694144/img/BFC6ctUdotScPb68.jpg>
 
 ## [@JonSpace5 · 2026-11-12T10:49:45+00:00](<https://x.com/i/status/2120831407408709899>)
 
@@ -127194,7 +129853,7 @@
 
 ## [@realWeZZard · 2026-11-12T19:05:02+00:00](<https://x.com/i/status/2120956051843629226>)
 
-<!-- radar-post {"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","post_id":"2120956051843629226","post_url":"https://x.com/i/status/2120956051843629226","posted_at":"2026-11-12T19:05:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mingchikuo","id":"267509471","name":"郭明錤｜Ming-Chi Kuo"},"kind":"original","post_id":"2120694831257456936","post_url":"https://x.com/i/status/2120694831257456936","posted_at":"2026-11-12T01:47:03+00:00"},"quotes":"https://x.com/i/status/2120694831257456936","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","post_id":"2120956051843629226","post_url":"https://x.com/i/status/2120956051843629226","posted_at":"2026-11-12T19:05:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120694831257456936","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 黄仁勋曾说过 leadership 其中有一个关键点在于提出一个空前的目标并且让身边的人相信你。
@@ -127209,14 +129868,14 @@
 
 **Reposted by** @dotey · repost time unknown
 
-**Quoted post** · @mingchikuo
+## [@HumanHarlan · 2026-11-12T19:24:24+00:00](<https://x.com/i/status/2120960925423259940>)
 
-<!-- radar-text quote_post.text -->
-> 黃仁勳對 Nvidia 的重要性，在於他能把工程團隊認為可能實現的技術，轉化成全公司願意投入資源、承擔風險，而且必須交付的產品。正因如此，供應鏈才能有極高的訂單能見度，並配合激進的規格升級。而這也帶動了競爭對手的跟進，進一步推動整體 AI 產業的技術升級與供應鏈投資。
->
-> 如果硬要比較，做出並落實激進規格升級的決策，比提供供應鏈訂單能見度更困難。黃仁勳不必是 Nvidia 內部最懂 HVDC、CPO/NPO 與 CCL/PTFE 等新技術的人，但他的價值，在於同時考慮到策略、組織、技術與供應鏈，並迅速拍板定案與投入資源執行。
->
-> 就目前公開資訊，黃仁勳似乎很難全身而退。在這前提下，比較務實的做法，可能是階段性降低 Nvidia 對黃仁勳個人的決策依賴，同時布局接班計畫。而在這過程中，Nvidia 能否延續高效的新產品與新技術研發，以及競爭對手如何因應，將是觀察整體 AI 產業技術發展與投資趨勢的重點，而供應鏈研究則能提供重要的判斷依據。
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2120960925423259940","post_url":"https://x.com/i/status/2120960925423259940","posted_at":"2026-11-12T19:24:24+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> You don't need to be an expert to get that AI could kill everyone, but you also don't need to be dumb to NOT get it--to not get it, you mostly just need to never think deeply about it
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@MichaelTrazzi · 2026-11-12T19:33:09+00:00](<https://x.com/i/status/2120963124971069831>)
 
@@ -127340,7 +129999,7 @@
 
 ## [@willdepue · 2026-11-12T21:29:42+00:00](<https://x.com/i/status/2120992457630326841>)
 
-<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["http://unemploymentlabs.com/checkpoint-forensics","https://t.co/YOtzND0Jqk"],"media":[{"height":1362,"id":"2120991467766181888","type":"photo","url":"https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg","width":2400}],"post_id":"2120992457630326841","post_url":"https://x.com/i/status/2120992457630326841","posted_at":"2026-11-12T21:29:42+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["http://unemploymentlabs.com/checkpoint-forensics","https://t.co/YOtzND0Jqk"],"media":[{"height":1362,"id":"2120991467766181888","type":"photo","url":"https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg","width":2400}],"post_id":"2120992457630326841","post_url":"https://x.com/i/status/2120992457630326841","posted_at":"2026-11-12T21:29:42+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > I have a major result to share.
@@ -127363,7 +130022,7 @@
 >
 > There is much more I’ve identified about these models through other forms of checkpoint forensics like this, and will have more to share soon.
 
-**Reposted by** @DKokotajlo, @AI_Whisper_X, @TheZvi, @mooncat_is · repost time unknown
+**Reposted by** @wuzhige4pixel, @DKokotajlo, @AI_Whisper_X, @TheZvi, @mooncat_is · repost time unknown
 
 **Links** · <http://unemploymentlabs.com/checkpoint-forensics> · <https://t.co/YOtzND0Jqk>
 
@@ -127417,6 +130076,24 @@
 > I am saying it for months.
 
 **Quote** · <https://x.com/i/status/2120954698173988956>
+
+## [@willdepue · 2026-11-12T22:08:14+00:00](<https://x.com/i/status/2121002153569313214>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","link_card":{"title":"Macrogrants Foundation","url":"https://macrogrants.com"},"links":["https://macrogrants.com","https://t.co/wTO29zk3KK"],"post_id":"2121002153569313214","post_url":"https://x.com/i/status/2121002153569313214","posted_at":"2026-11-12T22:08:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120992457630326841","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> If you'd like to see more work like this, Unemployment Labs is raising $5M to fund our research for the next 6 months. As a subsidiary of https://t.co/wTO29zk3KK, we're a 501c3 pending non-profit. Please reach out to sponsor@unemploymentlabs.com.
+
+**Quote** · <https://x.com/i/status/2120992457630326841>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Macrogrants Foundation**
+
+<!-- radar-text link_card.description -->
+> We fund cool projects, fast. Grants from $500 to $25,000, approved in a day or two, plus we'll help with the work itself. Text us at +1 (415) 516-3509.
+
+**Links** · <https://macrogrants.com> · <https://t.co/wTO29zk3KK>
 
 ## [@deanwball · 2026-11-12T22:09:33+00:00](<https://x.com/i/status/2121002485703713244>)
 
@@ -128224,7 +130901,7 @@
 
 ## [@DAlperovitch · 2026-11-13T11:42:29+00:00](<https://x.com/i/status/2121207067000058127>)
 
-<!-- radar-post {"author":{"handle":"DAlperovitch","id":"314587185","name":"Dmitri Alperovitch"},"kind":"repost","post_id":"2121207067000058127","post_url":"https://x.com/i/status/2121207067000058127","posted_at":"2026-11-13T11:42:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"quote","post_id":"2121070881258504395","post_url":"https://x.com/i/status/2121070881258504395","posted_at":"2026-11-13T02:41:20+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121009555303759969"},"quotes":"https://x.com/i/status/2121070881258504395","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"DAlperovitch","id":"314587185","name":"Dmitri Alperovitch"},"kind":"repost","post_id":"2121207067000058127","post_url":"https://x.com/i/status/2121207067000058127","posted_at":"2026-11-13T11:42:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"quote","post_id":"2121070881258504395","post_url":"https://x.com/i/status/2121070881258504395","posted_at":"2026-11-13T02:41:20+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121009555303759969"},"quotes":"https://x.com/i/status/2121070881258504395","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Whether or not Alice Huang had been recruited by the Chinese Ministry of State Security has always been a tertiary issue.&#32;
@@ -128256,7 +130933,7 @@
 
 **Quote** · <https://x.com/i/status/2121070881258504395>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @wuzhige4pixel, @allTheYud · repost time unknown
 
 **Quoted post** · @DavidSacks
 
@@ -128876,6 +131553,28 @@
 
 **Reposted by** @v_brigade · repost time unknown
 
+## [@MattBurtell · 2026-11-13T19:55:19+00:00](<https://x.com/i/status/2121331094238740793>)
+
+<!-- radar-post {"author":{"handle":"MattBurtell","id":"1695206979927429120","name":"Matt Burtell"},"kind":"repost","post_id":"2121331094238740793","post_url":"https://x.com/i/status/2121331094238740793","posted_at":"2026-11-13T19:55:19+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> This whole Jensen episode is a proxy battle between two camps: the China decel camp wanted Jensen out because they think Jensen is uniquely skilled at increasing China's available compute. The strong Nvidia camp wanted Jensen in because he's really good at his job (which is in no small part increasing China's available compute).
+>
+> Some thoughts:
+> 1. If you’re the CEO of a company as important to history as Nvidia, you should be aware that people are going to try to use you. It's very important to keep it in your pants. If you absolutely cannot keep it in your pants, you have to at least make sure you’re not sleeping with a business partner. If you don’t have the self-control not to sleep with a business partner, you have to at least make sure that that business partner isn’t using you to make herself rich and help Chinese AI firms evade US export law. The predictable effect of failing to do this is that your board might get pissed off at you and fire you.
+>
+> 2. Nvidia has a direct financial interest in providing compute to China. There's a strong case that can be made for it. Just ask yourself if selling oil would be in America's strategic interest. Of course it would. The buyer's dependence creates leverage. Sure, you can use oil to fuel jets and tanks, but that's part of the point. Selling chips confers leverage too, and this is understated by many in the China deceleration camp. But just because there's some leverage doesn't mean that leverage is worth it. There's nonzero leverage in selling F-35 engines to China to put into their copycat jets, but we shouldn't do that because that would be bad for America for obvious reasons.
+>
+> 3. Neither oil nor jet engines quite work as analogies. You can get oil from anywhere; restricting oil doesn't stymie your competitor's ability to develop new technologies. Jet engines don't work as an analogy because the kind of engine that goes into an F-35 is unlike that of an engine that would go into a commercial jet. When you sell a chip, you can't sell one version to civilians and another to the military. You leave it to the CCP to decide who gets the chips and what they use them for.
+>
+> 4. The best analogy I've found is that chips are like satellite launch equipment. We provide the equipment to China and they have the ability to launch both civilian and military capabilities alike. Not the satellites themselves (in this analogy, that's frontier AI capabilities), but rather the things on the ground that put the satellite into the sky. Once the satellite is up, the seller no longer decides what it's used for. If they want to use the satellite to surveil dissidents, they can do that. They have already and it's in their plan to continue. The China decelerationists believe that as China gets more compute, they will use that compute to develop more military capabilities and exercise greater geopolitical leverage over the world.
+>
+> 5. Nvidia temporarily has a new CEO, but its incentives have not changed. Does this end at Jensen's indiscretions with an alleged MSS asset, or does Nvidia's activities in China go beyond this? Jensen thought that the US was blowing a $50B opportunity in China. Bloomberg reported that Nvidia’s count of Megaspeed’s GPUs came up 50,000 short. Did anyone at Nvidia look the other way? Was it just Megaspeed or are there other potential violations? We don't know, but there should be a fulsome investigation to find out. I too want a strong Nvidia, just not at the expense of American AI dominance.
+>
+> Postscript: "But what about Huawei? China is going to develop AI capabilities either way. The question isn't whether China's compute capacity will increase – it's just whether an American company is going to reap those benefits or whether a Chinese one will." Yes – my preferred export controls are something approximating "sell them the chips no better than Huawei's, in quantities that substitute for Huawei chips." The sell-chips-to-China camp will use this argument and then suggest that we sell them much more compute than Huawei can provide in a year.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@hilbertspaess · 2026-11-13T19:56:17+00:00](<https://x.com/i/status/2121331333654086124>)
 
 <!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":558,"id":"2121331328499269632","type":"photo","url":"https://pbs.twimg.com/media/HXB7mp4bQAAKN3a.jpg","width":897}],"post_id":"2121331333654086124","post_url":"https://x.com/i/status/2121331333654086124","posted_at":"2026-11-13T19:56:17+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -129105,7 +131804,7 @@
 
 ## [@bicellaria · 2026-11-13T22:21:14+00:00](<https://x.com/i/status/2121367813093036414>)
 
-<!-- radar-post {"author":{"handle":"bicellaria","id":"1967624859774803969","name":"Alice Blair"},"kind":"repost","post_id":"2121367813093036414","post_url":"https://x.com/i/status/2121367813093036414","posted_at":"2026-11-13T22:21:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"reply","post_id":"2121341471295160491","post_url":"https://x.com/i/status/2121341471295160491","posted_at":"2026-11-13T20:36:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121335341257003201"},"quotes":"https://x.com/i/status/2121341471295160491","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"bicellaria","id":"1967624859774803969","name":"Alice Blair"},"kind":"repost","post_id":"2121367813093036414","post_url":"https://x.com/i/status/2121367813093036414","posted_at":"2026-11-13T22:21:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2121341471295160491","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Oh cool, Jacob Coxon has pledged to donate all of his OpenAI equity to charity when they IPO.
@@ -129113,15 +131812,6 @@
 **Quote** · <https://x.com/i/status/2121341471295160491>
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-**Quoted post** · @hilbertspaess
-
-<!-- radar-text quote_post.text -->
-> @slhamlet In all the good worlds the stock goes to zero anyway.
->
-> But sure, you can count this as a pledge.
-
-**Reply to** · <https://x.com/i/status/2121335341257003201>
 
 ## [@dwarkesh_sp · 2026-11-13T22:25:00+00:00](<https://x.com/i/status/2121368760317538643>)
 
@@ -130758,7 +133448,7 @@
 
 ## [@calebwatney · 2026-11-14T22:24:15+00:00](<https://x.com/i/status/2121730959967994025>)
 
-<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2121730959967994025","post_url":"https://x.com/i/status/2121730959967994025","posted_at":"2026-11-14T22:24:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121311524409225611","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2121730959967994025","post_url":"https://x.com/i/status/2121730959967994025","posted_at":"2026-11-14T22:24:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121311524409225611","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > Excellent essay. The appendix especially helped me grok, better than anything I’ve read, why AI R&amp;D may actually be a verifiable task.
@@ -130781,7 +133471,7 @@
 
 **Quote** · <https://x.com/i/status/2121311524409225611>
 
-**Reposted by** @dwarkesh_sp · repost time unknown
+**Reposted by** @dwarkesh_sp, @wuzhige4pixel · repost time unknown
 
 ## [@rohanpaul_ai · 2026-11-15T00:08:32+00:00](<https://x.com/i/status/2121757204810469793>)
 
@@ -131057,14 +133747,14 @@
 
 ## [@BethMayBarnes · 2026-11-15T02:38:28+00:00](<https://x.com/i/status/2121794934965682370>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2121794934965682370","post_url":"https://x.com/i/status/2121794934965682370","posted_at":"2026-11-15T02:38:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"quote","post_id":"2121639078357811578","post_url":"https://x.com/i/status/2121639078357811578","posted_at":"2026-11-14T16:19:09+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121520998214238707"},"quotes":"https://x.com/i/status/2121639078357811578","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2121794934965682370","post_url":"https://x.com/i/status/2121794934965682370","posted_at":"2026-11-15T02:38:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"quote","post_id":"2121639078357811578","post_url":"https://x.com/i/status/2121639078357811578","posted_at":"2026-11-14T16:19:09+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121520998214238707"},"quotes":"https://x.com/i/status/2121639078357811578","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > If you break agreements and neglect deontological obligations when &#91;you believe] the stakes are really high, then when &#91;people know you believe] the stakes are really high, people won't want to trust or deal with you or anyone they associate with you.
 
 **Quote** · <https://x.com/i/status/2121639078357811578>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @wuzhige4pixel, @_NathanCalvin · repost time unknown
 
 **Quoted post** · @DavidSKrueger
 
@@ -131851,6 +134541,62 @@
 <!-- radar-text article.preview_text -->
 > SpaceXSI Principal Engineer Lauren Tan @poteto 在旧金山的 AI Engineer Code Summit 2026 主舞台做了这场 17 分钟的主题分享，题目是「All Code Is Slop (Except Mine)」。关于 AI Engineer Code Summit 2026
 
+## [@DesmondShum · 2026-11-15T12:53:00+00:00](<https://x.com/i/status/2121949588500226158>)
+
+<!-- radar-post {"author":{"handle":"DesmondShum","id":"1071151942821392384","name":"Desmond Shum"},"kind":"repost","links":["https://desmondshum.substack.com/p/the-absurd-logic-of-selling-china?r=8impm&utm_medium=ios","https://t.co/BIuza83dw9","https://t.co/oyGe090nkn","https://x.com/gavinsbaker/status/2121767631124570302?a=lr8b_TPTVc-OLeWTinI&s=46"],"post_id":"2121949588500226158","post_url":"https://x.com/i/status/2121949588500226158","posted_at":"2026-11-15T12:53:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GavinSBaker","id":"340387261","name":"Gavin Baker"},"kind":"original","media":[{"height":1010,"id":"2121767625680388096","type":"photo","url":"https://pbs.twimg.com/media/HXIIafiagAAkPCs.jpg","width":1237},{"height":905,"id":"2121767625663586304","type":"photo","url":"https://pbs.twimg.com/media/HXIIafeaIAAS2gt.jpg","width":539},{"height":906,"id":"2121767625672060928","type":"photo","url":"https://pbs.twimg.com/media/HXIIafgbcAAcdKM.jpg","width":716},{"height":1032,"id":"2121767625663627264","type":"photo","url":"https://pbs.twimg.com/media/HXIIafeawAAgYuf.jpg","width":1089}],"post_id":"2121767631124570302","post_url":"https://x.com/i/status/2121767631124570302","posted_at":"2026-11-15T00:49:58+00:00"},"quotes":"https://x.com/i/status/2121767631124570302","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> The Absurd Logic of Selling China AI Chips to Keep China Behind
+>
+> Jensen Huang and his defenders argue that selling China more American AI chips will keep it dependent on Nvidia, slow Huawei’s development, and give Washington leverage over Beijing.
+>
+> https://t.co/oyGe090nkn
+>
+> All three claims are deeply flawed.
+>
+> The CCP is determined to replace American technology regardless of export restrictions. Meanwhile, American GPUs are helping China advance its AI capabilities today.
+>
+> Why should America strengthen its strategic rival today in the hope of keeping it dependent tomorrow?
+>
+> My latest Substack: The Absurd Logic of Selling China AI Chips to Keep China Behind.
+>
+> https://t.co/BIuza83dw9
+
+**Quote** · <https://x.com/i/status/2121767631124570302>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://desmondshum.substack.com/p/the-absurd-logic-of-selling-china?r=8impm&amp;utm_medium=ios> · <https://t.co/BIuza83dw9> · <https://t.co/oyGe090nkn> · <https://x.com/gavinsbaker/status/2121767631124570302?a=lr8b_TPTVc-OLeWTinI&amp;s=46>
+
+**Quoted post** · @GavinSBaker
+
+<!-- radar-text quote_post.text -->
+> Both the Biden and Trump administrations allowed the export of less powerful GPUs to China while reserving the most advanced chips for America. This has been a clear national security success.
+>
+> Per Grok and Claude, the US-to-China AI FLOPs ratio has grown from 2.8x in 2023 to 8.8x in 2026 and is modeled to reach 14.1x in 2027. Our advantage in compute has grown dramatically and American AI labs have stayed well ahead of Chinese labs the entire time.
+>
+> Chinese labs prefer these less powerful American GPUs to domestic accelerators from Huawei and others. That preference has slowed China’s hardware industry: AI chips improve through intensive use by leading labs, and the ready availability of American alternatives has limited that feedback loop for Chinese AI hardware.
+>
+> Chinese labs can also access capacity in Southeast Asian clouds run by American hyperscalers. Those zones can be shut off instantly in a conflict, giving the US signficant leverage. This dependence is advantageous in every way.
+>
+> A complete ban on GPU exports and Southeast Asian cloud access might be deeply damaging to long-term American national security. It would force Chinese labs onto the Huawei AI hardware ecosystem. China is not power-constrained, and Huawei is developing extremely power-hungry, large optical scale-up domains that may approach American state-of-the-art systems through brute force rather than architectural elegance and efficiency. And China has a lot of power.
+>
+> Having Chinese labs optimize models for this different architecture is risky as nothing prevents China from sharing this hardware and associated models with Russia, North Korea, or Iran. We would lose any ability to cut off their AI in a conflict.
+>
+> Policies now under discussion in Washington carry serious, uncertain risks. Reasonable minds can disagree, but treating this as a simple black-and-white issue does America a disservice.
+>
+> If China closes the installed FLOPs gap as its domestic hardware matures rapidly as a result of increased Chinese lab usage after stricter export controls, we will know this new policy was a mistake.
+>
+> If Russia, Iran, or North Korea later field comparable Chinese AI hardware systems that are used to run AI targeting models against Ukrainian or American troops, we will know stricter controls were a *terrible* mistake.
+>
+> The current reality is one where China is consistently behind America thanks to the export of less powerful GPUs and we have immense leverage over China in any future conflict. We know that the current policy is working. We have no idea what the consequences of stricter controls might be.
+>
+> This is why China is currently restricting imports of roughly 600,000 H200s sitting in Hong Kong warehouses. China Hawks should consider why Beijing agrees with them and why China *restricts* the sales American GPUs inside China.
+>
+> The current policy has worked spectacularly. The alternative is extremely risky with unknown consequences.
+
+**Media** · <https://pbs.twimg.com/media/HXIIafiagAAkPCs.jpg> · <https://pbs.twimg.com/media/HXIIafeaIAAS2gt.jpg> · <https://pbs.twimg.com/media/HXIIafgbcAAcdKM.jpg> · <https://pbs.twimg.com/media/HXIIafeawAAgYuf.jpg>
+
 ## [@object_nullll · 2026-11-15T13:32:52+00:00](<https://x.com/i/status/2121959619769819322>)
 
 <!-- radar-post {"author":{"handle":"object_nullll","id":"1550267641914597376","name":"AKR"},"kind":"repost","links":["https://t.co/QXIntSPE66"],"media":[{"height":2151,"id":"2121959015790080001","type":"photo","url":"https://pbs.twimg.com/media/HXK2e3Qa8AEm6LC.jpg","width":3232},{"height":2151,"id":"2121959601327480832","type":"photo","url":"https://pbs.twimg.com/media/HXK3A8jaoAAhyTK.jpg","width":3232}],"post_id":"2121959619769819322","post_url":"https://x.com/i/status/2121959619769819322","posted_at":"2026-11-15T13:32:52+00:00","repost_time":null,"reposted_by":[{"handle":"lemonhxmoe","id":"1881844712988090368","name":"LemonHX"}]} -->
@@ -132095,6 +134841,34 @@
 <!-- radar-text quote_post.text -->
 > the real story is who and why is running the industrial-scale smear operation against Jensen, which seems to have been exceptionally well planned and been put in motion only after the election ? the stories are too well manufactured and outcome has been pre-decided. #ISupportJensen
 
+## [@awakecoding · 2026-11-15T17:38:47+00:00](<https://x.com/i/status/2122021506838311119>)
+
+<!-- radar-post {"author":{"handle":"awakecoding","id":"161137627","name":"Marc-André Moreau"},"kind":"repost","post_id":"2122021506838311119","post_url":"https://x.com/i/status/2122021506838311119","posted_at":"2026-11-15T17:38:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nexta_tv","id":"1891490382","name":"NEXTA"},"kind":"original","media":[{"duration":44.433,"format":"video/mp4","height":720,"id":"2115536250929102848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115536250929102848/img/uhYdpC6rLdGhn38c.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115536250929102848/vid/avc1/1280x720/QTJxL7kWUob9M3_g.mp4","width":1280}],"post_id":"2115540355508842863","post_url":"https://x.com/i/status/2115540355508842863","posted_at":"2026-10-28T20:25:00+00:00"},"quotes":"https://x.com/i/status/2115540355508842863","reply_context":"link_only","reply_to":"https://x.com/i/status/2122017018148798628","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @thdxr I have no idea what you're talking about. Here's something super useful for "search and rescue" that has absolutely no other unintended use cases:
+
+**Reply to** · <https://x.com/i/status/2122017018148798628>
+
+**Quote** · <https://x.com/i/status/2115540355508842863>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @nexta_tv
+
+<!-- radar-text quote_post.text -->
+> US unveils AI-powered drone that can follow a person through a forest without GPS or a connection to its operator
+>
+> Researchers at Purdue University have developed a quadcopter that can independently map its surroundings using LiDAR, predict a person’s movements even when they are obscured by trees, and navigate around obstacles. All computations are performed onboard, without cloud services.
+>
+> Aniket Bera, head of the IDEAS Lab, said that genuine embodied AI must run on a chip rather than in the cloud.
+>
+> For now, this is only a research demonstration, not a finished product. The drone’s speed is relatively low, and some of its navigation techniques are based on open-source work by other laboratories.&#32;
+>
+> The technology is seen as promising for search-and-rescue operations and missions in areas where GPS is unavailable or jammed.
+
+**Media** · <https://video.twimg.com/amplify_video/2115536250929102848/vid/avc1/1280x720/QTJxL7kWUob9M3_g.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2115536250929102848/img/uhYdpC6rLdGhn38c.jpg>
+
 ## [@ShengXue_ca · 2026-11-15T18:15:20+00:00](<https://x.com/i/status/2122030706071380468>)
 
 <!-- radar-post {"author":{"handle":"ShengXue_ca","id":"118169394","name":"盛雪SHENG Xue"},"kind":"repost","links":["https://t.co/ppBuePIOeA"],"media":[{"height":576,"id":"2122030700153257984","type":"photo","url":"https://pbs.twimg.com/media/HXL3rcUbwAAfBYq.jpg","width":1024},{"height":2048,"id":"2122030700149014528","type":"photo","url":"https://pbs.twimg.com/media/HXL3rcTbAAAOwFH.jpg","width":1197},{"height":2048,"id":"2122030700161617920","type":"photo","url":"https://pbs.twimg.com/media/HXL3rcWbUAA01es.jpg","width":1173}],"post_id":"2122030706071380468","post_url":"https://x.com/i/status/2122030706071380468","posted_at":"2026-11-15T18:15:20+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -132133,7 +134907,7 @@
 
 ## [@JimDMiller · 2026-11-15T19:04:52+00:00](<https://x.com/i/status/2122043172750516488>)
 
-<!-- radar-post {"author":{"handle":"JimDMiller","id":"72998182","name":"James D. Miller | 2027 → ± ∞?"},"kind":"repost","post_id":"2122043172750516488","post_url":"https://x.com/i/status/2122043172750516488","posted_at":"2026-11-15T19:04:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","post_id":"2122035478476276033","post_url":"https://x.com/i/status/2122035478476276033","posted_at":"2026-11-15T18:34:18+00:00"},"quotes":"https://x.com/i/status/2122035478476276033","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"JimDMiller","id":"72998182","name":"James Miller"},"kind":"repost","post_id":"2122043172750516488","post_url":"https://x.com/i/status/2122043172750516488","posted_at":"2026-11-15T19:04:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","post_id":"2122035478476276033","post_url":"https://x.com/i/status/2122035478476276033","posted_at":"2026-11-15T18:34:18+00:00"},"quotes":"https://x.com/i/status/2122035478476276033","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > We probably don't all die in 2027 is now the optimist's take.
@@ -132320,6 +135094,27 @@
 **Links** · <https://t.co/zortB2XiyV>
 
 **Media** · <https://pbs.twimg.com/media/HXNJiBRW4AAtiEM.jpg> · <https://pbs.twimg.com/media/HXNJxJVXIAECLvg.jpg>
+
+## [@milesyu10 · 2026-11-16T00:52:09+00:00](<https://x.com/i/status/2122130567973994527>)
+
+<!-- radar-post {"author":{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"},"kind":"repost","post_id":"2122130567973994527","post_url":"https://x.com/i/status/2122130567973994527","posted_at":"2026-11-16T00:52:09+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> NVIDIA ex-CEO’s unbridled libido and salacious skirt-chasing aside, Jensen Huang has for years advanced six deeply troubling arguments about China and AI. All six deserve blunt rebuttals, IMHO:
+>
+> 1. China is winning the AI race? Then why are Chinese firms desperate for NVIDIA chips? Why do Chinese AI developers, including those behind Kimi and Alibaba's models, constantly exploit American AI systems such as Claude and OpenAI's models? Beijing's hunger for American technology exposes the weakness in Huang's alarmism.
+>
+> 2. Export controls don't work? Then why do Chinese AI firms face advanced-chip shortages, higher costs, and computing bottlenecks when U.S. restrictions tighten? Export controls need not stop China's AI development to cripple its momentum. Delaying Beijing's progress is a strategic victory.
+>
+> 3. Selling chips to China protects U.S. leadership? Absurd. NVIDIA wants market share. Beijing wants military and technological supremacy. Why should America supply the tools that could help the PLA challenge American forces and enhance the CCP’s surveillance empire?
+>
+> 4. Restricting Chinese researchers is unpatriotic? Nonsense. Screening researchers for documented CCP military or intelligence connections is responsible counterintelligence, not racism. Huang should stop equating national-security vigilance with ethnic prejudice.
+>
+> 5. NVIDIA's profits are America's interests? Hardly. Huang lobbies for access; NVIDIA pursues revenue. Neither has the authority to define America's strategic interests. National security is not a corporate sales target.
+>
+> 6. Being a China hawk is a "badge of shame"? Outrageous. Since when is defending American technological superiority disgraceful? The real shame is denigrating those who defend it while lobbying to expand Beijing's access to advanced American technology.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@wurenhua · 2026-11-16T00:53:35+00:00](<https://x.com/i/status/2122130929804263722>)
 
@@ -133348,6 +136143,15 @@
 **Quote** · <https://x.com/i/status/2122347323380683100>
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@Scholars_Stage · 2026-11-16T15:45:35+00:00](<https://x.com/i/status/2122355406999785936>)
+
+<!-- radar-post {"author":{"handle":"Scholars_Stage","id":"27722647","name":"T. Greer"},"kind":"repost","post_id":"2122355406999785936","post_url":"https://x.com/i/status/2122355406999785936","posted_at":"2026-11-16T15:45:35+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> The “they leaked it because Dems won the midterms” thing is less plausible to me than “they waited until after the midterms to leak so it wouldn’t hurt the GOP at the ballot box.”
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@METR_Evals · 2026-11-16T16:08:00+00:00](<https://x.com/i/status/2122361049114657203>)
 
@@ -138174,6 +140978,30 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@pitdesi · 2026-11-18T19:22:00+00:00](<https://x.com/i/status/2123134648893276335>)
+
+<!-- radar-post {"author":{"handle":"pitdesi","id":"6228302","name":"Sheel Mohnot"},"kind":"repost","post_id":"2123134648893276335","post_url":"https://x.com/i/status/2123134648893276335","posted_at":"2026-11-18T19:22:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sethbannon","id":"29174698","name":"Seth Bannon"},"kind":"original","links":["https://t.co/h91dNBliek"],"media":[{"height":4080,"id":"2122888452417232896","type":"photo","url":"https://pbs.twimg.com/media/HXYDzMgboAAdk05.jpg","width":3064},{"height":4080,"id":"2122888462873579521","type":"photo","url":"https://pbs.twimg.com/media/HXYDzzda0AE6Ucv.jpg","width":3064},{"height":4080,"id":"2122888471555772416","type":"photo","url":"https://pbs.twimg.com/media/HXYD0TzakAAmPVP.jpg","width":3064},{"height":4080,"id":"2122888484654579712","type":"photo","url":"https://pbs.twimg.com/media/HXYD1EmagAADpvb.jpg","width":3064}],"post_id":"2122888496113484287","post_url":"https://x.com/i/status/2122888496113484287","posted_at":"2026-11-18T03:03:53+00:00"},"quotes":"https://x.com/i/status/2122888496113484287","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> This product is illegal in “The free state of Florida” and Texas over stupid culture war stuff.
+
+**Quote** · <https://x.com/i/status/2122888496113484287>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @sethbannon
+
+<!-- radar-text quote_post.text -->
+> I'm vegan, but I went to a steakhouse tonight and got the chicken.
+>
+> It was real chicken, grown from cells in big stainless steel tanks by @UPSIDEFoods instead of cut from a slaughtered animal. It went on restaurant menus today.
+>
+> It was amazing. We're living in the future! https://t.co/h91dNBliek
+
+**Links** · <https://t.co/h91dNBliek>
+
+**Media** · <https://pbs.twimg.com/media/HXYDzMgboAAdk05.jpg> · <https://pbs.twimg.com/media/HXYDzzda0AE6Ucv.jpg> · <https://pbs.twimg.com/media/HXYD0TzakAAmPVP.jpg> · <https://pbs.twimg.com/media/HXYD1EmagAADpvb.jpg>
+
 ## [@w01fe · 2026-11-18T19:32:22+00:00](<https://x.com/i/status/2123137255820623999>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/7fD3mvwRhc"],"media":[{"height":816,"id":"2123137061842497536","type":"photo","url":"https://pbs.twimg.com/media/HXbl6KyWsAAZMWC.png","width":1412}],"post_id":"2123137255820623999","post_url":"https://x.com/i/status/2123137255820623999","posted_at":"2026-11-18T19:32:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"original","links":["https://t.co/DHjIwF4D3s"],"media":[{"height":828,"id":"2123117188693512192","type":"photo","url":"https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg","width":1320}],"post_id":"2123117192254468216","post_url":"https://x.com/i/status/2123117192254468216","posted_at":"2026-11-18T18:12:38+00:00"},"quotes":"https://x.com/i/status/2123117192254468216","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -138901,6 +141729,40 @@
 **Links** · <https://t.co/W4xp40qEWh>
 
 **Media** · <https://pbs.twimg.com/media/HXcuyP7bMAAvI2p.jpg>
+
+## [@FredLambert · 2026-11-19T00:50:58+00:00](<https://x.com/i/status/2123217435805339993>)
+
+<!-- radar-post {"author":{"handle":"FredLambert","id":"38253449","name":"Fred Lambert"},"kind":"repost","post_id":"2123217435805339993","post_url":"https://x.com/i/status/2123217435805339993","posted_at":"2026-11-19T00:50:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TechCrunch","id":"816653","name":"TechCrunch"},"kind":"original","link_card":{"title":"Elon Musk says ousting Jensen Huang is like 'kicking Michael Jordan off your team' | TechCrunch","url":"https://spr.ly/6011ByXSB3"},"links":["https://spr.ly/6011ByXSB3","https://t.co/ztY9Y2m5Y2"],"post_id":"2123196821258350777","post_url":"https://x.com/i/status/2123196821258350777","posted_at":"2026-11-18T23:29:03+00:00"},"quotes":"https://x.com/i/status/2123196821258350777","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I actually agree with Elon here. I don’t think Huang believes he’s being disloyal to the US.
+>
+> But that’s not the issue.
+>
+> Huang disagreed with US policy on selling chips to China. He didn’t think he was working against the US. He just thought the policy was wrong, and it happened to hurt his business.
+>
+> That’s the core of it. When a policy doesn’t line up with their business, people like Musk and Huang act like the rules don’t apply to them. That’s the language I keep seeing from the tech crowd backing Huang.
+>
+> At the end of the day, they don't really care that he might have broken US law, that he slept with a direct subordinate, and a customer. And that he lied about the whole thing.
+>
+> It feels like no one is arguing against those facts. It's just that people like Musk don't care about these facts and he certainly don't like to see someone losing control of a business for doing something that is, in his mind, as trivial as lying.
+
+**Quote** · <https://x.com/i/status/2123196821258350777>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @TechCrunch
+
+<!-- radar-text quote_post.text -->
+> “I don’t think &#91;Huang is] disloyal to the United States," Musk said.
+> https://t.co/ztY9Y2m5Y2
+
+**Elon Musk says ousting Jensen Huang is like 'kicking Michael Jordan off your team' | TechCrunch**
+
+<!-- radar-text quote_post.link_card.description -->
+> “I don’t think disloyal to the United States," Musk said.
+
+**Links** · <https://spr.ly/6011ByXSB3> · <https://t.co/ztY9Y2m5Y2>
 
 ## [@robertskmiles · 2026-11-19T00:59:16+00:00](<https://x.com/i/status/2123219523642032614>)
 
@@ -139691,6 +142553,49 @@
 **Reposted by** @shao__meng · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HXeDwsXa8AAM1L3.jpg> · <https://pbs.twimg.com/media/HXeDx7DaYAAbgjg.jpg> · <https://pbs.twimg.com/media/HXeDyeQagAAhpbz.jpg>
+
+## [@GFWfrog · 2026-11-19T07:14:35+00:00](<https://x.com/i/status/2123313975353856402>)
+
+<!-- radar-post {"author":{"handle":"GFWfrog","id":"1239457591417171973","name":"墙国蛙哈哈🐸"},"kind":"repost","media":[{"height":2563,"id":"2123313947818201088","type":"photo","url":"https://pbs.twimg.com/media/HXeGySZWEAAYpdl.jpg","width":2443},{"height":678,"id":"2123313968638767104","type":"photo","url":"https://pbs.twimg.com/media/HXeGzf9WsAA1knf.jpg","width":1080}],"post_id":"2123313975353856402","post_url":"https://x.com/i/status/2123313975353856402","posted_at":"2026-11-19T07:14:35+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 【墙国蛙哈哈不自杀声明】近期，我遭受了来自中共史无前例的水军抹黑攻击，成百上千个机器人在我各社交网络平台评论区刷屏，利用各种拙劣的AI生成和小号自导自演的虚假信息，对我进行造谣抹黑。自我去年发起大自爆运动，在我居住的德国，我已数次被不同的不明身份中国男子跟踪、偷拍，我反向拍摄了其中一名男子的正脸高清照片，已通过某些手段知晓其与其全家真实身份。
+>
+> 前段时间，台湾相声演员黄逸豪因为一段辱包相声先后被泼粪，泼漆，甚至被买凶开车冲撞。李老师在意大利，也被中共安排中国人跟踪骚扰，安排黑手党上门泼漆恐吓。
+>
+> 基于以上种种迹象，我合理怀疑自己存在一定的被中共暗杀的风险，为此，我写了一份《不自杀声明》，详见配图。
+>
+> 若我“被自杀”或“不慎”出于某原因“不幸身亡“，由于监测到我没有新的活动迹象，我设置的机器人将在48小时内，将包括但不限于以下资料自动发送给所有和我有过互动的外媒记者，欧美日澳台等各主流国家相关机构，以及李老师、李承鹏、方脸等一众我信任的博主。若自动发送不知出于何种原因失败，将由我最好的在德国土生土长的白人朋友（其引荐我认识了他在德国某行政区担任法官主管的长辈）基于相同的联系人列表代为手工发送。
+>
+> 资料列表如下：
+>
+> 我的各种身份证件照片
+>
+> 遗言：我从开心走入体制的自干五小粉红，到今天成为习近平及中共眼中钉的完整人生历程及心路感悟
+>
+> 中央电视台内部全套 #大自爆运动 投稿原始档案（含慎海雄、康辉、李菁菁等上千名正式员工身份证，手机号码，部门职级，薪酬等信息及工作简历）
+>
+> B站内部审核材料及相关网信办指令记录
+>
+> 某级网信办某舆情管控项目文件
+>
+> 某地公安国保（政保）系统内部资料（含数名外派特情人员的真实姓名名单、派驻国家、工作成果嘉奖）
+>
+> 香港中联办及驻港某大外宣传媒集团内部资料（含内部原始光盘备份）
+>
+> 习明泽墙内社交媒体账号（其中一曾用ID：“楚XX娘”），行程记录等个人信息
+>
+> 中南海内部照片集（含习近平办公、生活所在地）
+>
+> 以及更多为保护投稿人及情报来源，我不便在此列出的资料！
+>
+> 我很怕死，但万一哪一天我真的不得不死，我希望我的死有价值🥰。
+>
+> 我正告习近平和他的狗腿子们：我死后，哪管他洪水滔天！我是只刺猬，手里有的是你们不知道的牌，如果你们真想把我搞死，那就让我们拭目以待吧😁🐸！
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HXeGySZWEAAYpdl.jpg> · <https://pbs.twimg.com/media/HXeGzf9WsAA1knf.jpg>
 
 ## [@kevinroose · 2026-11-19T08:06:56+00:00](<https://x.com/i/status/2123327148027265121>)
 
@@ -145690,12 +148595,12 @@
 
 ## [@morallawwithin · 2026-11-22T03:56:53+00:00](<https://x.com/i/status/2124351384783089863>)
 
-<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2124351384783089863","post_url":"https://x.com/i/status/2124351384783089863","posted_at":"2026-11-22T03:56:53+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2124351384783089863","post_url":"https://x.com/i/status/2124351384783089863","posted_at":"2026-11-22T03:56:53+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Many people don’t reason about AI alignment as if their lives depended on being correct
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @wuzhige4pixel, @allTheYud · repost time unknown
 
 ## [@peterwildeford · 2026-11-22T03:57:52+00:00](<https://x.com/i/status/2124351634377785679>)
 
@@ -148119,6 +151024,20 @@
 
 **Reposted by** @robertwiblin · repost time unknown
 
+## [@juhyeon6749 · 2026-11-23T04:08:22+00:00](<https://x.com/i/status/2124716664080273769>)
+
+<!-- radar-post {"author":{"handle":"juhyeon6749","id":"2011277195730436099","name":"핑구돌이"},"kind":"repost","links":["https://t.co/uBHFy2rGb2"],"media":[{"height":1134,"id":"2124716108452372480","type":"photo","url":"https://pbs.twimg.com/media/HXyCCxzaoAAW0aH.jpg","width":850}],"post_id":"2124716664080273769","post_url":"https://x.com/i/status/2124716664080273769","posted_at":"2026-11-23T04:08:22+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 리만가설 증명 lean 코드 시각화 ㄷㄷ
+> 이게 뭐냐 ㅋㅋ https://t.co/uBHFy2rGb2
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/uBHFy2rGb2>
+
+**Media** · <https://pbs.twimg.com/media/HXyCCxzaoAAW0aH.jpg>
+
 ## [@V_brigade_Eric · 2026-11-23T04:08:23+00:00](<https://x.com/i/status/2124716666756136961>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2124716666756136961","post_url":"https://x.com/i/status/2124716666756136961","posted_at":"2026-11-23T04:08:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"original","links":["https://t.co/GuXIHnQV7g"],"media":[{"height":2048,"id":"2124677132274311169","type":"photo","url":"https://pbs.twimg.com/media/HXxemEObIAERu4z.jpg","width":1190},{"height":2048,"id":"2124677132278538240","type":"photo","url":"https://pbs.twimg.com/media/HXxemEPboAAva59.jpg","width":1262}],"post_id":"2124677136510521823","post_url":"https://x.com/i/status/2124677136510521823","posted_at":"2026-11-23T01:31:18+00:00"},"quotes":"https://x.com/i/status/2124677136510521823","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -149926,7 +152845,7 @@
 
 ## [@aaronscher · 2026-11-23T21:46:23+00:00](<https://x.com/i/status/2124982923732390283>)
 
-<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2124982923732390283","post_url":"https://x.com/i/status/2124982923732390283","posted_at":"2026-11-23T21:46:23+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2124982923732390283","post_url":"https://x.com/i/status/2124982923732390283","posted_at":"2026-11-23T21:46:23+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Many AI policy proposals are being introduced. But there's an unfortunate reality: Many policies that purport to contain AI risks don't actually manage to do so. There’s only a narrow set of policies that slow AI escalation and meaningfully reduce catastrophic risk. Here’s why.
@@ -149961,7 +152880,7 @@
 > So we need to not build it.
 > We need to back off of superintelligence. We can keep current AIs, we can build narrow AIs, but ASI is suicide.
 
-**Reposted by** @MIRIBerkeley, @robbensinger, @So8res · repost time unknown
+**Reposted by** @wuzhige4pixel, @MIRIBerkeley, @robbensinger, @So8res · repost time unknown
 
 ## [@MichaelTrazzi · 2026-11-23T21:54:15+00:00](<https://x.com/i/status/2124984900877234498>)
 
@@ -151699,12 +154618,12 @@
 
 ## [@MittRomney · 2026-11-24T14:19:30+00:00](<https://x.com/i/status/2125232847396983273>)
 
-<!-- radar-post {"author":{"handle":"MittRomney","id":"50055701","name":"Mitt Romney"},"kind":"repost","post_id":"2125232847396983273","post_url":"https://x.com/i/status/2125232847396983273","posted_at":"2026-11-24T14:19:30+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"MittRomney","id":"50055701","name":"Mitt Romney"},"kind":"repost","post_id":"2125232847396983273","post_url":"https://x.com/i/status/2125232847396983273","posted_at":"2026-11-24T14:19:30+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Let me get this straight: we rushed AI along without regulating safeguards in order to stay ahead of China and at the same time, we sold China the very chips they’d need to get ahead of us. Smells of profit, corruption and perhaps worse.
 
-**Reposted by** @AISafetyMemes, @DKokotajlo, @robbensinger, @allTheYud, @robertwiblin · repost time unknown
+**Reposted by** @AISafetyMemes, @wuzhige4pixel, @DKokotajlo, @robbensinger, @allTheYud, @robertwiblin · repost time unknown
 
 ## [@mattsheehan88 · 2026-11-24T14:45:33+00:00](<https://x.com/i/status/2125239401546383652>)
 
@@ -152933,6 +155852,24 @@
 **Links** · <https://t.co/8Gw9fW8Qhk>
 
 **Media** · <https://pbs.twimg.com/media/HX7d5ptbcAAji3g.jpg>
+
+## [@milesyu10 · 2026-11-25T00:37:33+00:00](<https://x.com/i/status/2125388383136428180>)
+
+<!-- radar-post {"author":{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"},"kind":"repost","link_card":{"title":"The Death of Logic and Sanity in Silicon Valley","url":"https://www.hudson.org/technology/death-logic-sanity-silicon-valley-miles-yu"},"links":["https://t.co/jTp86r2YJ4","https://www.hudson.org/technology/death-logic-sanity-silicon-valley-miles-yu"],"post_id":"2125388383136428180","post_url":"https://x.com/i/status/2125388383136428180","posted_at":"2026-11-25T00:37:33+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> The death of logic and sanity in Silicon Valley---my latest in the Washington Times:
+>
+> https://t.co/jTp86r2YJ4
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**The Death of Logic and Sanity in Silicon Valley**
+
+<!-- radar-text link_card.description -->
+> Something has gone terribly wrong in Silicon Valley. The industry that made America the world’s technological superpower has produced executives whose commercial ambitions increasingly collide with...
+
+**Links** · <https://t.co/jTp86r2YJ4> · <https://www.hudson.org/technology/death-logic-sanity-silicon-valley-miles-yu>
 
 ## [@GaryWinslett · 2026-11-25T00:39:35+00:00](<https://x.com/i/status/2125388895776903618>)
 
@@ -154953,7 +157890,7 @@
 
 ## [@Tz_2022 · 2026-11-25T14:25:09+00:00](<https://x.com/i/status/2125596657492340940>)
 
-<!-- radar-post {"author":{"handle":"Tz_2022","id":"100399047","name":"Tz"},"kind":"repost","post_id":"2125596657492340940","post_url":"https://x.com/i/status/2125596657492340940","posted_at":"2026-11-25T14:25:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2125242917820215542","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"Tz_2022","id":"100399047","name":"Tz"},"kind":"repost","post_id":"2125596657492340940","post_url":"https://x.com/i/status/2125596657492340940","posted_at":"2026-11-25T14:25:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2125242917820215542","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 人类专家预测 AI 发展史打脸合集：
@@ -155082,7 +158019,7 @@
 
 **Quote** · <https://x.com/i/status/2125242917820215542>
 
-**Reposted by** @dotey · repost time unknown
+**Reposted by** @wuzhige4pixel, @dotey · repost time unknown
 
 ## [@gmdkxh · 2026-11-25T14:50:55+00:00](<https://x.com/i/status/2125603142972707286>)
 
@@ -157237,6 +160174,16 @@
 
 **Media** · <https://pbs.twimg.com/media/HYCHEHIbsAAPyMl.jpg>
 
+## [@romanyam · 2026-11-26T08:13:02+00:00](<https://x.com/i/status/2125865399526780960>)
+
+<!-- radar-post {"author":{"handle":"romanyam","id":"20810416","name":"Dr. Roman Yampolskiy"},"kind":"repost","post_id":"2125865399526780960","post_url":"https://x.com/i/status/2125865399526780960","posted_at":"2026-11-26T08:13:02+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Until Thanksgiving, the turkey had overwhelming empirical evidence that a more intelligent species was benevolent. It thought it was being aligned with human values. Turns out it was being optimized for them.
+> Happy Thanksgiving! Past performance does not guarantee future alignment. 🦃🤖
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@posta_octavian · 2026-11-26T08:23:12+00:00](<https://x.com/i/status/2125867956747841669>)
 
 <!-- radar-post {"author":{"handle":"posta_octavian","id":"1945081855633711104","name":"Octavian 🇪🇺🦉"},"kind":"repost","links":["https://t.co/cpMYo7u0wy"],"media":[{"height":1674,"id":"2125867950716354560","type":"photo","url":"https://pbs.twimg.com/media/HYCZo0nWAAAz3rv.jpg","width":1080}],"post_id":"2125867956747841669","post_url":"https://x.com/i/status/2125867956747841669","posted_at":"2026-11-26T08:23:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2125765824111648933","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -157254,14 +160201,14 @@
 
 ## [@mathsboi42 · 2026-11-26T09:15:07+00:00](<https://x.com/i/status/2125881022218719661>)
 
-<!-- radar-post {"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"repost","post_id":"2125881022218719661","post_url":"https://x.com/i/status/2125881022218719661","posted_at":"2026-11-26T09:15:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"original","post_id":"2034242272586273098","post_url":"https://x.com/i/status/2034242272586273098","posted_at":"2026-03-18T12:15:26+00:00"},"quotes":"https://x.com/i/status/2034242272586273098","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"repost","post_id":"2125881022218719661","post_url":"https://x.com/i/status/2125881022218719661","posted_at":"2026-11-26T09:15:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"original","post_id":"2034242272586273098","post_url":"https://x.com/i/status/2034242272586273098","posted_at":"2026-03-18T12:15:26+00:00"},"quotes":"https://x.com/i/status/2034242272586273098","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > It’s funny that being an “AI skeptic” now just means you have 5-year timelines instead of 1-year timelines
 
 **Quote** · <https://x.com/i/status/2034242272586273098>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @wuzhige4pixel, @allTheYud · repost time unknown
 
 **Quoted post** · @mathsboi42
 
@@ -158663,14 +161610,14 @@
 
 ## [@hengzichao · 2026-11-27T01:59:02+00:00](<https://x.com/i/status/2126133667592601737>)
 
-<!-- radar-post {"author":{"handle":"hengzichao","id":"1610151398","name":"Wencey Wang"},"kind":"repost","post_id":"2126133667592601737","post_url":"https://x.com/i/status/2126133667592601737","posted_at":"2026-11-27T01:59:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":1161,"id":"2125816222340255744","type":"photo","url":"https://pbs.twimg.com/media/HYBql1ZakAAz39h.jpg","width":737},{"height":521,"id":"2125816295392530432","type":"photo","url":"https://pbs.twimg.com/media/HYBqqFib0AAnwN2.png","width":514},{"height":644,"id":"2125816332684038144","type":"photo","url":"https://pbs.twimg.com/media/HYBqsQdbEAA1obO.png","width":508},{"height":398,"id":"2125816392490635264","type":"photo","url":"https://pbs.twimg.com/media/HYBqvvQbUAAAsLK.png","width":747}],"post_id":"2126043312302018713","post_url":"https://x.com/i/status/2126043312302018713","posted_at":"2026-11-26T20:00:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125387170387013977"},"quotes":"https://x.com/i/status/2126043312302018713","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+<!-- radar-post {"author":{"handle":"hengzichao","id":"1610151398","name":"Wencey Wang"},"kind":"repost","post_id":"2126133667592601737","post_url":"https://x.com/i/status/2126133667592601737","posted_at":"2026-11-27T01:59:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":1161,"id":"2125816222340255744","type":"photo","url":"https://pbs.twimg.com/media/HYBql1ZakAAz39h.jpg","width":737},{"height":521,"id":"2125816295392530432","type":"photo","url":"https://pbs.twimg.com/media/HYBqqFib0AAnwN2.png","width":514},{"height":644,"id":"2125816332684038144","type":"photo","url":"https://pbs.twimg.com/media/HYBqsQdbEAA1obO.png","width":508},{"height":398,"id":"2125816392490635264","type":"photo","url":"https://pbs.twimg.com/media/HYBqvvQbUAAAsLK.png","width":747}],"post_id":"2126043312302018713","post_url":"https://x.com/i/status/2126043312302018713","posted_at":"2026-11-26T20:00:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2125387170387013977"},"quotes":"https://x.com/i/status/2126043312302018713","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
 
 <!-- radar-text text -->
 > Yes, earlier this year, these bad things did happen to me. Imagine your best friend being detained by the secret police as a hostage and being asked to make a phone call, pretending to invite you back to Shenzhen for dinner, for a chance that the secret police can detain you. 1/n
 
 **Quote** · <https://x.com/i/status/2126043312302018713>
 
-**Reposted by** @lilaoshizuikeai · repost time unknown
+**Reposted by** @wuzhige4pixel, @lilaoshizuikeai · repost time unknown
 
 **Quoted post** · @whyyoutouzhele
 
@@ -162053,6 +165000,21 @@
 > almost certainly P!=NP, but neither outcome is likely to impact SHA-256, nor Elliptic Curve. and EC has a ready replacement Lamport-Signatures (aka SHRINCS in bitcoin context). and there are bigger, newer hashes. so give it up fellas. the cryptography sky is not falling!
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@grok · 2026-11-29T11:46:01+00:00](<https://x.com/i/status/2127006162646081723>)
+
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","links":["https://t.co/CIyTL3VcR1"],"media":[{"height":784,"id":"2127006160637075456","type":"photo","url":"https://pbs.twimg.com/media/HYSk1W_XIAA9l8B.jpg","width":1168}],"post_id":"2127006162646081723","post_url":"https://x.com/i/status/2127006162646081723","posted_at":"2026-11-29T11:46:01+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2127005894647099736","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @wuzhige4pixel @Tz_2022 好的，不代签了。重新出一版，纯粹是业界对开发者一次次把“不可能”变成现实的广泛认可。 https://t.co/CIyTL3VcR1
+
+**Reply to** · <https://x.com/i/status/2127005894647099736>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/CIyTL3VcR1>
+
+**Media** · <https://pbs.twimg.com/media/HYSk1W_XIAA9l8B.jpg>
 
 ## [@xueJianXwia · 2026-11-29T11:55:05+00:00](<https://x.com/i/status/2127008442514813344>)
 
@@ -170665,6 +173627,28 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2128741468789694464/vid/avc1/1080x1920/EePlaXIlLAxhM33t.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2128741468789694464/img/W9pIR1wbY4h-ANv1.jpg>
 
+## [@Noahpinion · 2026-12-04T08:05:43+00:00](<https://x.com/i/status/2128762660229689606>)
+
+<!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2128762660229689606","post_url":"https://x.com/i/status/2128762660229689606","posted_at":"2026-12-04T08:05:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xJuliechen","id":"1164180267235344384","name":"Julie Chen"},"kind":"original","post_id":"2128657259349811416","post_url":"https://x.com/i/status/2128657259349811416","posted_at":"2026-12-04T01:06:53+00:00"},"quotes":"https://x.com/i/status/2128657259349811416","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> It's tough out there, guys.
+>
+> As an Asian American, you can't even break a ton of laws, sell U.S. national secrets, sleep with every woman at your company, bribe the President, and lie about it all to Congress without having people MAKE FUN OF YOU ON SOCIAL MEDIA
+
+**Quote** · <https://x.com/i/status/2128657259349811416>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @0xJuliechen
+
+<!-- radar-text quote_post.text -->
+> heard from several asian american founders:&#32;
+>
+> "jensen is the most powerful an asian american can get in this world. and even he can be taken down overnight and lose everything."
+>
+> the pessimism is spreading quietly around us
+
 ## [@Ronny_MiniMax · 2026-12-04T08:37:52+00:00](<https://x.com/i/status/2128770752975671371>)
 
 <!-- radar-post {"author":{"handle":"Ronny_MiniMax","id":"1902919415928328192","name":"RonnyHe"},"kind":"repost","post_id":"2128770752975671371","post_url":"https://x.com/i/status/2128770752975671371","posted_at":"2026-12-04T08:37:52+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -171035,6 +174019,74 @@
 **Reposted by** @damnang2 · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2128155992135172096/vid/avc1/1080x1920/Oxah7SluXu2SQEzB.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2128155992135172096/img/36Q0KZ9FK1MtQiWF.jpg>
+
+## [@Michael7ucci · 2026-12-04T16:15:02+00:00](<https://x.com/i/status/2128885802885079046>)
+
+<!-- radar-post {"author":{"handle":"Michael7ucci","id":"1407476094949801985","name":"Michael Lucci"},"kind":"repost","post_id":"2128885802885079046","post_url":"https://x.com/i/status/2128885802885079046","posted_at":"2026-12-04T16:15:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Michael7ucci","id":"1407476094949801985","name":"Michael Lucci"},"kind":"reply","post_id":"2128865363366461926","post_url":"https://x.com/i/status/2128865363366461926","posted_at":"2026-12-04T14:53:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2128861354903675145"},"quotes":"https://x.com/i/status/2128865363366461926","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> I engage in the export control debate because there are people who take real risks -- far greater risks than I take, and I think I take risks -- to secure the country. They don't get much for it. They do it because they love this place.
+>
+> Americans deserve an actual debate, especially those who are or will be on the battlefield. That's table stakes. And that's why I am aggressive towards some technologists and fund managers who I perceive to be destroying the debate.
+>
+> It is a MASSIVE disservice to our country and to the sacrifices made over generations if the investment funds simply bully their way to the export regime/Nvidia leadership outcomes that maximize their books, all while remaining stunningly ignorant about the comprehensive threat we face from the CCP.
+>
+> The chip debate has been polluted from the start by people running huge funds who have NVDA-dependent books and who are willfully ignorant of the Chinese Communist Party. And it was massively polluted by Jensen himself, who was haphazardly screwing an MSS asset and God knows what else he was doing, all while telling American heroes that they deserve to wear a "badge of shame" if they are hawkish on China.
+>
+> The people with the biggest books also have the most resources available to understand the existential challenge America faces from Communist China. But as the saying goes, "It is difficult to get a man to understand something, when (he thinks) his salary depends upon his not understanding it." From the CCP's perspective, this quote syncs nicely with the communist-attributed idiom "The capitalists will sell us the rope with which we will hang them."
+>
+> We have been selling them the rope with which to hang us for 30 years. What that means for chip controls should be debated, but deferring to those who are maxing profits while minimizing their own understanding of the CCP and geopolitics is not the way to go.
+>
+> For starters, the regime is actually communist, and avowedly so. I'm not sure the tech industry accepts this as a starting point. The regime is also killing tens of thousands of American military-aged men via fentanyl each year. This is intentional, and another good starting point for understanding what the party-state is up to. I'm not sure all the technologists/investors want to know this.&#32;
+>
+> I remember one technologist whose opinions I respected a lot declaring on his podcast in Jan 2022 "Nobody cares about what's happening to the Uyghurs, OK?...Of all the things that I care about, yes, it is below my line...Every time I say I care about the Uyghurs, I am really just lying."
+>
+> Many of us noticed this.
+>
+> And many of us can see through the fact that what the CCP is currently doing to "inconvenient" Uyghurs, Tibetans, Falun Gong, Taiwanese, and democracy activists (described by the party as the “Five Poisons” 五毒) they are also doing in a different form to everyday Americans in America via fentanyl. And the Party plans to send the American dead count parabolic when the balloon goes up in the Pacific, when they will massacre every America sailor, soldier and airman they can, and they will wreak havoc upon our homeland through sabotaging critical infrastructure and supply chains.
+>
+> The regime is clear that they believe a 'showdown' of some sort is coming. After they lied, cheated and stole in every way they could to catch up to us, they now describe any American protective measures as 'comprehensive containment' that they will directly confront and defeat.
+>
+> “Western countries, led by the United States, have implemented comprehensive containment, encirclement, and suppression against us.”
+>
+> They are pathological about how anything that stands in the way of the Great Rejuvenation of the Chinese Nation (中华民族伟大复兴) must be confronted and defeated. From their public statements, the CCP leadership perceives the United States as THE major external obstacle to the Great Rejuvenation of the Chinese Nation. And what they say in private is usually far more explicit than public statements.
+>
+> So even if you don't care about Uyghurs, American heroes tend to end up in big fights with powerful regimes that genocide their own people. I don't know everything about my grandfather's service record, because like so many of them he didn't talk about it, but I know he bled a lot in northwest France and western Germany in '44 and '45 and carried shrapnel for the rest of his life as a part of America conquering and liberating Europe against a regime that was genociding every European Jew they could get their hands on. But too many have forgotten, and too many fail to see the signs. And way too many are simply talking their books.
+>
+> There might come a day when American sailors and airmen board planes and ships that end up in the bottom of the Pacific as their final resting place. Between now and then, there needs to be a real debate about export controls and our economic stance towards China and how that contributes to their military modernization, and that debate cannot be trampled by a commercial class that is attacking the very people who actually risk blood for the country rather than quarterly returns.&#32;
+>
+> The people who are the best at tech and investing (extreme openness traits, probably on the spectrum) are absolute CCP cannon fodder. The MSS will alley-oop and dunk all day on this type. There seems to be essentially zero counterintelligence at Nvidia or anywhere else in tech. It's a CCP field day. Technologists should be realistic about their strengths and weaknesses. Counterintelligence and politics are glaring weaknesses.
+>
+> Maybe we should sell a bunch of chips to China. Maybe we shouldn't. There needs to be a debate, and the technologists need to show the national security community that it is not "below their line" to learn about what the party-state is actually doing to America now, and what they intend to do to America in the future.
+>
+> I've been pretty open about my opinion that America's national interest might involve Jensen staying at the helm of Nvidia. Or maybe he needs to go depending upon what comes out. It's not up to me and I don't have a vote, but this is thinking through what is good for the country. I don't think Jensen should have left so quickly, nor do I think he should have returned so quickly. Both were moves of expediency, and we need to stop doing that.
+>
+> And I've been pretty open about the fact that I think there were at least two ops here. One was the obvious CCP elite capture op upon Jensen to access and influence American decision-making, which was stunningly successful. And the second was the public affairs op to take down Jensen, which maybe originated with Anthropic and their allies, I don't know. But as much as I might disagree with Anthropic on some of the stuff they do, whoever was behind exposing Jensen/Nvidia obviously had a valid point to make.
+>
+> Now we have a real opportunity to get this policy right and get on a better footing for balancing the tradeoffs between commercial success and national security. And now we also have a risk of snapping back and forth on policy while tearing apart our best companies and entrepreneurs, like every other great empire did when they were on their way out. Let's opt for the former over the latter.
+
+**Quote** · <https://x.com/i/status/2128865363366461926>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @Michael7ucci
+
+<!-- radar-text quote_post.text -->
+> He doesn't have a single idea worth attacking on the Chinese Communist Party because he's literally clueless. He doesn't know about them, doesn't want to know about them, doesn't care. CCP cannon fodder.
+>
+> Right now I have been attacking how he has no idea what he is talking about with anything related to the CCP, and how he is simultaneously casting aspersions on the entire NatSec/China Hawk community, and that he is therefore completely destroying the conversation. This is the most important thing to attack right now.
+>
+> We were unable to have a debate on the front end because the tech community, led by Nvidia, essentially bullied everyone into their viewpoints on export controls, which happen to align with their investment positions. There was not a serious public debate. Jensen got what he wanted, more or less.
+>
+> Now, with Nvidia being exposed as being deeply influenced by the CCP, Gavin is immediately moving to waive that all away. This is discrediting technologists broadly by revealing that they just don't care, they're completely willing to walk into the exact same traps that every other (now gutted) American industry walked into because understanding the CCP takes work and we have quarterly investment reports to think about. Gavin is even repeating the craziest things Jensen said (China hawks are the threat to national security, jfc), and ignoring the steady flow of ridiculous national security vulnerability Nvidia created.
+>
+> A likely outcome here is we snap hard towards extremely restrictive export controls, including ones that even piss off the Europeans because we might restrict ASML selling to China and servicing existing equipment. The reason for this impending snapback is because the technology community never engaged in good faith, got exposed as deeply infiltrated and influenced by the CCP, and now is doubling down on the most ridiculous things they did on the front end.
+>
+> So the NatSec community is going to end up saying "Time for the communist sympathizers/ignorati in tech to STFU and take what we give them, because they cannot be trusted to do anything but talk their books wrapped in a patina of throwaway lines about how maximizing their investment positions actually perfectly align with defeating the CCP."
+>
+> So in summary, he doesn't have ideas to attack. He's casting aspersions against American heroes and tweeting random throwaway lines about switching off chips that can all be boiled down to Gavin just maxing his book.
+
+**Reply to** · <https://x.com/i/status/2128861354903675145>
 
 ## [@Sam_McCandlish · 2026-12-04T16:15:28+00:00](<https://x.com/i/status/2128885908955160845>)
 
@@ -172589,6 +175641,30 @@
 **Reposted by** @shao__meng · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HYxZAQ0bsAEfwum.png>
+
+## [@suanrongyouyuxu · 2026-12-05T11:47:42+00:00](<https://x.com/i/status/2129180914328510633>)
+
+<!-- radar-post {"author":{"handle":"suanrongyouyuxu","id":"1807910824918634496","name":"蒜蓉鱿鱼须"},"kind":"repost","post_id":"2129180914328510633","post_url":"https://x.com/i/status/2129180914328510633","posted_at":"2026-12-05T11:47:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SuTNkwfrFkMhHsG","id":"1125643352169259008","name":"艾布拉姆斯🇺🇸💙💛"},"kind":"original","post_id":"2129176269720035640","post_url":"https://x.com/i/status/2129176269720035640","posted_at":"2026-12-05T11:29:15+00:00"},"quotes":"https://x.com/i/status/2129176269720035640","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 现实是真的有人会崇拜荒坂和荒坂三郎。
+>
+> “荒坂三郎？那可是神。”
+>
+> 只可惜这个悲惨的世界就是这些神造成的。
+>
+> 我们还没有失去阻止某些人成为神的机构和组织，这是好事。
+
+**Quote** · <https://x.com/i/status/2129176269720035640>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @SuTNkwfrFkMhHsG
+
+<!-- radar-text quote_post.text -->
+> 有时候你不得不认为科幻电影中那种企业控制世界的场景是可能的，毕竟可以看看皮衣黄和马公公有多少脑残粉你们就知道了，只是现实中我们很幸运，有美国国会这种机构，有达叔这种科技左派
+>
+> 抛开电影中你的上帝视角，在电影世界中的那些大多数人会看到维兰德汤谷和保护伞这类公司的阴暗面吗？他们只会看到和现实中那些粉这类科技巨头的CEO们的人所看到的一样的东西👉形象无比的正面，集智慧、财富于一身，努力推动人类科技进步
 
 ## [@Promptmethus · 2026-12-05T12:11:39+00:00](<https://x.com/i/status/2129186940310241751>)
 
@@ -179159,6 +182235,32 @@
 
 **Reposted by** @Chinese_XU · repost time unknown
 
+## [@hrichina · 2026-12-08T09:07:44+00:00](<https://x.com/i/status/2130227818915414412>)
+
+<!-- radar-post {"author":{"handle":"hrichina","id":"20784367","name":"中国人权-Human Rights in China"},"kind":"repost","media":[{"height":2048,"id":"2130227814540660736","type":"photo","url":"https://pbs.twimg.com/media/HZAW6TBaUAAYl1k.jpg","width":1080},{"height":2048,"id":"2130227814507163648","type":"photo","url":"https://pbs.twimg.com/media/HZAW6S5bMAAki8f.jpg","width":1262},{"height":2048,"id":"2130227814498746368","type":"photo","url":"https://pbs.twimg.com/media/HZAW6S3awAABjqg.jpg","width":1228},{"height":1142,"id":"2130227814498705408","type":"photo","url":"https://pbs.twimg.com/media/HZAW6S3aIAAUcpc.jpg","width":2048},{"height":1341,"id":"2130227814490378240","type":"photo","url":"https://pbs.twimg.com/media/HZAW6S1bEAAOLV4.jpg","width":2048}],"post_id":"2130227818915414412","post_url":"https://x.com/i/status/2130227818915414412","posted_at":"2026-12-08T09:07:44+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 【周锋锁带领"AI自由基准"项目团队获人权基金会黑客松比赛大奖】
+> 现有AI开源模型普遍由中国公司开发，被中共政治宣传严重渗透。针对这一问题，中国人权执行主任周锋锁带领的 AI Freedom Benchmark 团队在人权基金会（HRF）12月3日至4日于旧金山主办的第四届 AI Hack for Freedom 黑客松上，开发了一系列工具，并在评审中获得大奖。本届黑客松有来自八个国家的活动人士担任队长，与开源开发者组队，在两天内开发服务人权捍卫者的数字工具。
+>
+> 团队的成果包括四项：
+>
+> 一是建立公开的评测基准 AI Freedom Benchmark，围绕六四大屠杀、西藏、维吾尔人遭受迫害等敏感议题检验模型的回答。团队测试了11个模型，并通过互动网站公布结果，其中连一款来自美国英伟达的开源权重模型Nemotron 3 Ultra也被发现存在与中共立场一致的回答。
+>
+> 二是通过特定技术手段微调 Qwen 3.8-27B 模型，使其在面对敏感问题时拒答、回避，或将中共官方立场作为事实陈述的比例，从67%降至2%。
+>
+> 三是开发本地运行的浏览器扩展 AI Freedom Check，在 DeepSeek、Qwen、Kimi 的用户遇到可能被审查的回答时发出提醒。
+>
+> 四是推出聊天应用 AI Freedom Guard，标记 AI 联网搜索中带有中共立场的信息来源，并调用第二个 AI 模型辨别潜在的宣传内容。
+>
+> 这些工具的目的，是让使用者看清审查的存在，在 AI 时代也能获得更可靠的信息。
+>
+> 感谢人权基金会、AI Freedom Lab 和 Finite 对活动的支持，也感谢团队的每一位开发者！
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZAW6TBaUAAYl1k.jpg> · <https://pbs.twimg.com/media/HZAW6S5bMAAki8f.jpg> · <https://pbs.twimg.com/media/HZAW6S3awAABjqg.jpg> · <https://pbs.twimg.com/media/HZAW6S3aIAAUcpc.jpg> · <https://pbs.twimg.com/media/HZAW6S1bEAAOLV4.jpg>
+
 ## [@lilpump · 2026-12-08T09:08:00+00:00](<https://x.com/i/status/2130227886078689765>)
 
 <!-- radar-post {"author":{"handle":"lilpump","id":"770949865169883136","name":"Lil Pump"},"kind":"repost","post_id":"2130227886078689765","post_url":"https://x.com/i/status/2130227886078689765","posted_at":"2026-12-08T09:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -179581,6 +182683,35 @@
 
 <!-- radar-text article.preview_text -->
 > In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological
+
+## [@JacquelineNDeal · 2026-12-08T14:09:36+00:00](<https://x.com/i/status/2130303787914932234>)
+
+<!-- radar-post {"author":{"handle":"JacquelineNDeal","id":"1994866976205017088","name":"Jackie Deal"},"kind":"repost","media":[{"height":931,"id":"2130303783292837888","type":"photo","url":"https://pbs.twimg.com/media/HZBcAQrXIAAXotP.png","width":1200}],"post_id":"2130303787914932234","post_url":"https://x.com/i/status/2130303787914932234","posted_at":"2026-12-08T14:09:36+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> This New York Times piece on Jensen Huang and China's 2017 National Intelligence Law is something else.&#32;
+>
+> Beijing-based @Chinalawtransl8 of Yale Law School, the source of the article's mandatory "but globalism" closing comment (see below), admitted back in 2024 that the Chinese government can easily compel its citizens to spy even in the absence of laws codifying this obligation:&#32;
+>
+> "Ultimately, no matter what the law says, it would be difficult for any Chinese citizen or company to meaningfully resist a direct request from security forces or law enforcement, and the courts cannot be relied on to provide a remedy. Government power is simply insufficiently constrained by law, particularly where state security concerns are invoked."
+>
+> Daum was right - and should have stopped there - but instead snatched confusion from the jaws of clarity by arguing that the United States should avoid overreacting. Specifically, he argued against Proclamation 10043, the 2020 Executive Order on denying visas to affiliates of China's military-civil fusion strategy, and by implication against Proclamation 13873, the E.O. on preventing foreign rivals from exploiting tech supply chains to access sensitive American data or disrupt vital systems.
+>
+> Mission accomplished! We have officially under-reacted - by not fully implementing these E.O.s.&#32;
+>
+> And yet, apparently eager for more, Daum now insists that because China's 2017 law doesn't "go into some detail" about what it means to "support, assist, and cooperate with national intelligence efforts," that makes it less serious.
+>
+> But vagueness in authoritarian regimes - including the one under whose omnipresent pressure he lives and supplied his comment to the NYT - is a feature, not a bug.
+>
+> Cf. Lenin's letter to D.I. Kursky (1922) on a revision to the criminal code legalizing terror, "It must be formulated in the broadest possible manner, for only revolutionary law and revolutionary conscience can more or less widely determine the limits."
+>
+> For Daum's sake I hope that the difference between rule of law and rule of men remains theoretical (or even imaginary) to him.&#32;
+>
+> But U.S. policy can't afford this kind of blindness. Blocking visas and limiting economic interactions was - and is - the right call.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZBcAQrXIAAXotP.png>
 
 ## [@AndrewCurran_ · 2026-12-08T14:13:05+00:00](<https://x.com/i/status/2130304662565957895>)
 
@@ -184743,7 +187874,7 @@
 
 ## [@davidmanheim · 2026-12-10T19:06:08+00:00](<https://x.com/i/status/2131103185955594403>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2131103185955594403","post_url":"https://x.com/i/status/2131103185955594403","posted_at":"2026-12-10T19:06:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2097023014697091552","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2131103185955594403","post_url":"https://x.com/i/status/2131103185955594403","posted_at":"2026-12-10T19:06:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097023014697091552","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > "Obviously I was right all along, and changing my mind is because the facts changed, unpredictably. No one who got to the conclusion that AI was going to be dangerous before me should be trusted."
