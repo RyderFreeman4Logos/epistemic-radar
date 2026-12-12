@@ -190295,6 +190295,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZOtAWyWUAE8sCU.jpg>
 
+## [@justinwangx · 2026-12-12T01:59:24+00:00](<https://x.com/i/status/2131569577205366848>)
+
+<!-- radar-post {"author":{"handle":"justinwangx","id":"1416097217052618752","name":"Justin"},"kind":"repost","links":["https://t.co/CkCnbNaB3w"],"media":[{"height":2550,"id":"2131568809077358592","type":"photo","url":"https://pbs.twimg.com/media/HZTaic9bwAApplc.jpg","width":2550}],"post_id":"2131569577205366848","post_url":"https://x.com/i/status/2131569577205366848","posted_at":"2026-12-12T01:59:24+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> plot from the ai compass - the variance in what people believe about ai is interesting to see https://t.co/CkCnbNaB3w
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/CkCnbNaB3w>
+
+**Media** · <https://pbs.twimg.com/media/HZTaic9bwAApplc.jpg>
+
 ## [@tenobrus · 2026-12-12T02:15:56+00:00](<https://x.com/i/status/2131573737149657165>)
 
 <!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2131573737149657165","post_url":"https://x.com/i/status/2131573737149657165","posted_at":"2026-12-12T02:15:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131237887685578914","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
