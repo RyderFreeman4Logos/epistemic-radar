@@ -44252,7 +44252,7 @@
 
 ## [@Volty · 2026-03-30T13:42:56+00:00](<https://x.com/i/status/2038612947107205276>)
 
-<!-- radar-post {"author":{"handle":"Volty","id":"737802787","name":"David Abecassis"},"kind":"repost","post_id":"2038612947107205276","post_url":"https://x.com/i/status/2038612947107205276","posted_at":"2026-03-30T13:42:56+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"Volty","id":"737802787","name":"David Abecassis"},"kind":"repost","post_id":"2038612947107205276","post_url":"https://x.com/i/status/2038612947107205276","posted_at":"2026-03-30T13:42:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2037871946877059209","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > 1. Our agreement permits inference, broadly, to continue.  It only limits AI training above 10^24 FLOP. In Article VIII, we establish that the agreement restricts only research that advances toward ASI or undermines verification. We permit medical diagnostics and drug discovery, for example, among other non-general capabilities. As long as the research focuses on a narrow domain (like materials science or climate modeling) and does not increase "general cognitive capabilities," it is not subject to restrictions.
@@ -44269,6 +44269,8 @@
 > 6. Our agreement does not attempt to set up a “binding” constraint, in that we do not consider the legal, reputational constraints on US/China to be the active ingredient which leads to stability of the treaty. Instead, we establish a clear understanding on both sides of what behavior is restricted and what consequences must follow otherwise, with enough transparency and non-interference with intelligence gathering to create confidence in each side that the other is adhering to the agreement.
 >
 > Rather than legal constraints, I consider deterrence as the framework for thinking about the stability of the agreement. This is the historical method for constraining a major power, including the use of strategically significant assets. Nuclear deterrence prevented Soviet employment of its conventional superiority against Western Europe. A Soviet dead hand blocked what was otherwise the possibility of a perfect first strike (nuclear or otherwise). Stability emerges when both sides coordinate to make the consequences of aggression clear. Is that a “binding constraint” that one side “accepts”? No, not legally, textually. Not in the sense of “I staked my reputation and my honor in the arena of international relations”. Where agreements have a role to play is in helping to maintain the conditions for successful deterrence. An example of this is the anti-ballistic missile treaty, in which both sides limited their deployment of missile defenses so that deterrence could be maintained.
+
+**Reply to** · <https://x.com/i/status/2037871946877059209>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -47857,10 +47859,12 @@
 
 ## [@ESYudkowsky · 2026-04-27T21:37:25+00:00](<https://x.com/i/status/2048879212954857699>)
 
-<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"2048879212954857699","post_url":"https://x.com/i/status/2048879212954857699","posted_at":"2026-04-27T21:37:25+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},"kind":"repost","post_id":"2048879212954857699","post_url":"https://x.com/i/status/2048879212954857699","posted_at":"2026-04-27T21:37:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2048850868594749874","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > @SecScottBessent In the face of extinction risk from AI, as in the face of nuclear war, humanity must coordinate to step back as one.  If Senator Sanders did not consider treaties with China, he would be rightfully accused of advocating that the USA unilaterally relinquish advantage to China.
+
+**Reply to** · <https://x.com/i/status/2048850868594749874>
 
 **Reposted by** @MIRIBerkeley · repost time unknown
 
@@ -160069,7 +160073,7 @@
 
 ## [@AISafetyMemes · 2026-11-26T06:31:37+00:00](<https://x.com/i/status/2125839875807248876>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2125839875807248876","post_url":"https://x.com/i/status/2125839875807248876","posted_at":"2026-11-26T06:31:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KerryLVaughan","id":"746031328722849792","name":"Kerry Vaughan-Rowe"},"kind":"original","post_id":"1536369329054400513","post_url":"https://x.com/i/status/1536369329054400513","posted_at":"2022-06-13T15:26:07+00:00"},"quotes":"https://x.com/i/status/1536369329054400513","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2125839875807248876","post_url":"https://x.com/i/status/2125839875807248876","posted_at":"2026-11-26T06:31:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KerryLVaughan","id":"746031328722849792","name":"Kerry Vaughan-Rowe"},"kind":"reply","post_id":"1536369329054400513","post_url":"https://x.com/i/status/1536369329054400513","posted_at":"2022-06-13T15:26:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1536368828845785089"},"quotes":"https://x.com/i/status/1536369329054400513","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > Future historians, if they exist, will mark this 2022 tweet as one of the most important in history.
@@ -160090,6 +160094,8 @@
 
 <!-- radar-text quote_post.text -->
 > In conclusion: Stop building AGI you fucks.
+
+**Reply to** · <https://x.com/i/status/1536368828845785089>
 
 ## [@AISafetyMemes · 2026-11-26T06:39:25+00:00](<https://x.com/i/status/2125841838636687433>)
 
