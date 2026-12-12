@@ -72534,10 +72534,12 @@
 
 ## [@evilcos · 2026-08-31T15:28:21+00:00](<https://x.com/i/status/2094447207919587646>)
 
-<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2094447207919587646","post_url":"https://x.com/i/status/2094447207919587646","posted_at":"2026-08-31T15:28:21+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+<!-- radar-post {"author":{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"},"kind":"repost","post_id":"2094447207919587646","post_url":"https://x.com/i/status/2094447207919587646","posted_at":"2026-08-31T15:28:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2094415716464357807","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
 
 <!-- radar-text text -->
 > 共性：使用过 iToken 钱包。这个钱包历史上被发现采集过用户私钥/助记词，团伙相关人被抓过。
+
+**Reply to** · <https://x.com/i/status/2094415716464357807>
 
 **Reposted by** @evilcos · repost time unknown
 
