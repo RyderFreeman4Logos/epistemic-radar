@@ -190239,25 +190239,9 @@
 
 **Media** · <https://pbs.twimg.com/media/HZTIMC2boAA2QEr.jpg>
 
-## [@DKokotajlo · 2026-12-12T00:40:01+00:00](<https://x.com/i/status/2131549598498082851>)
-
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","link_card":{"title":"The SAIN Plan: Stop AI Now","url":"https://sain-plan.ai/"},"links":["https://sain-plan.ai/","https://t.co/Fcq9iNnFRT"],"post_id":"2131549598498082851","post_url":"https://x.com/i/status/2131549598498082851","posted_at":"2026-12-12T00:40:01+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> I still dream of Plan A, but as my timelines get shorter I find myself increasingly drawn to Plan S. See e.g. the version of it clearly articulated here: https://t.co/Fcq9iNnFRT
-
-**Reposted by** @robbensinger · repost time unknown
-
-**The SAIN Plan: Stop AI Now**
-
-<!-- radar-text link_card.description -->
-> Stop AI Now. Building more powerful AI currently poses unacceptable risks to humanity. The only way to reduce the risk to an acceptable level is to stop. By David Krueger.
-
-**Links** · <https://sain-plan.ai/> · <https://t.co/Fcq9iNnFRT>
-
 ## [@_NathanCalvin · 2026-12-12T01:03:47+00:00](<https://x.com/i/status/2131555582012232189>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2131555582012232189","post_url":"https://x.com/i/status/2131555582012232189","posted_at":"2026-12-12T01:03:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://t.co/WG2EZ652RL"],"media":[{"duration":69.486,"format":"video/mp4","height":1080,"id":"2131536050719735808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131536050719735808/img/XFKYJOYjzifI1kUe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131536050719735808/vid/avc1/1920x1080/7QS8hFwlD6hMtcMU.mp4","width":1920}],"post_id":"2131536136107413654","post_url":"https://x.com/i/status/2131536136107413654","posted_at":"2026-12-11T23:46:31+00:00"},"quotes":"https://x.com/i/status/2131536136107413654","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2131555582012232189","post_url":"https://x.com/i/status/2131555582012232189","posted_at":"2026-12-12T01:03:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://t.co/WG2EZ652RL"],"media":[{"duration":69.486,"format":"video/mp4","height":1080,"id":"2131536050719735808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131536050719735808/img/XFKYJOYjzifI1kUe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131536050719735808/vid/avc1/1920x1080/7QS8hFwlD6hMtcMU.mp4","width":1920}],"post_id":"2131536136107413654","post_url":"https://x.com/i/status/2131536136107413654","posted_at":"2026-12-11T23:46:31+00:00"},"quotes":"https://x.com/i/status/2131536136107413654","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Dario on 60 minutes (airing this Sunday):&#32;
@@ -190270,7 +190254,7 @@
 
 **Quote** · <https://x.com/i/status/2131536136107413654>
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
 **Quoted post** · @60Minutes
 
