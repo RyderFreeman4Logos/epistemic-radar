@@ -191442,6 +191442,25 @@
 
 **Reposted by** @Pluvio9yte · repost time unknown
 
+## [@professorccming · 2026-12-12T13:30:01+00:00](<https://x.com/i/status/2131743375950778411>)
+
+<!-- radar-post {"author":{"handle":"professorccming","id":"1727959259844091904","name":"Ming Chu-Cheng｜明居正"},"kind":"repost","links":["https://t.co/QLwXYkl2Lc"],"media":[{"height":1640,"id":"2131684141485944832","type":"photo","url":"https://pbs.twimg.com/media/HZVDbrqacAA7fEy.jpg","width":820}],"post_id":"2131743375950778411","post_url":"https://x.com/i/status/2131743375950778411","posted_at":"2026-12-12T13:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
+
+<!-- radar-text text -->
+> 轉發【歲末年初展望台灣未來】
+>
+> ※ 主辦單位：社團法人中華民國自由通訊傳播協會
+> ※ 時間：民115年12月20日下午1:30—5:00
+> ※ 地點：國立臺灣大學霖澤館國際會議廳
+> ※ 地址：台北市辛亥路與復興南路口(台大辛亥路校門)
+> ※ 對象：一般民眾(免費報名參加，額滿為止) https://t.co/QLwXYkl2Lc
+
+**Reposted by** @Terenceshen · repost time unknown
+
+**Links** · <https://t.co/QLwXYkl2Lc>
+
+**Media** · <https://pbs.twimg.com/media/HZVDbrqacAA7fEy.jpg>
+
 ## [@Khazix0918 · 2026-12-12T13:31:36+00:00](<https://x.com/i/status/2131743773319475518>)
 
 <!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","post_id":"2131743773319475518","post_url":"https://x.com/i/status/2131743773319475518","posted_at":"2026-12-12T13:31:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"original","media":[{"height":804,"id":"2131732787074052097","type":"photo","url":"https://pbs.twimg.com/media/HZVvrOmaMAE67PJ.png","width":840}],"post_id":"2131732895127794016","post_url":"https://x.com/i/status/2131732895127794016","posted_at":"2026-12-12T12:48:22+00:00"},"quotes":"https://x.com/i/status/2131732895127794016","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
