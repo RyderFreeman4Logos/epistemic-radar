@@ -79302,10 +79302,12 @@
 
 ## [@jamespayor · 2026-09-12T17:02:22+00:00](<https://x.com/i/status/2098819519762362765>)
 
-<!-- radar-post {"author":{"handle":"jamespayor","id":"388837919","name":"James Payor"},"kind":"repost","post_id":"2098819519762362765","post_url":"https://x.com/i/status/2098819519762362765","posted_at":"2026-09-12T17:02:22+00:00","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"jamespayor","id":"388837919","name":"James Payor"},"kind":"repost","post_id":"2098819519762362765","post_url":"https://x.com/i/status/2098819519762362765","posted_at":"2026-09-12T17:02:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2098817509210165750","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @So8res I wish they would say "also my company will not build models capable of improving themselves without us, we don't need to go that far"; so seemingly easy to do, except for it's the mainline plan? Makes "pace the frontier" ring like a hollow farce to me.
+
+**Reply to** · <https://x.com/i/status/2098817509210165750>
 
 **Reposted by** @So8res · repost time unknown
 
