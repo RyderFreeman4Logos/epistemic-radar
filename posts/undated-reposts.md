@@ -43207,13 +43207,15 @@
 
 ## [@pcfli · 2026-03-20T06:02:46+00:00](<https://x.com/i/status/2034873260714991809>)
 
-<!-- radar-post {"author":{"handle":"pcfli","id":"2483554112","name":"peicaili"},"kind":"repost","post_id":"2034873260714991809","post_url":"https://x.com/i/status/2034873260714991809","posted_at":"2026-03-20T06:02:46+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
+<!-- radar-post {"author":{"handle":"pcfli","id":"2483554112","name":"peicaili"},"kind":"repost","post_id":"2034873260714991809","post_url":"https://x.com/i/status/2034873260714991809","posted_at":"2026-03-20T06:02:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2034804041046532191","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
 
 <!-- radar-text text -->
 > 我自己有一度也挺喜欢贝叶斯主义，但是后面遭遇了好几个困惑。
 > 1、罗素的火鸡实验- 如果按照贝叶斯主义，在感恩节的前一天，火鸡专家的理论是置信度最高的。到了感恩节那天，理论不是遭遇了小的问题，调整置信度就可以解决的，是整个理论完全崩塌了。以前lijia在投资里面也展现过这个类似的角度，如果一个投资策略会遭遇反身性的反噬，那么在这个策略成功次数最多的时候，实际上不是最安全-而是最危险的时候。&#32;
 >
 > 2、多伊奇说的好的解释是离散的。比如中国的王朝兴替，都有点贝叶斯主义的味道，治国理念都是在前面一个王朝的基础上打补丁-但真正能解决兴衰循环问题需要一个完全不一样的解释。
+
+**Reply to** · <https://x.com/i/status/2034804041046532191>
 
 **Reposted by** @AsukaOdysseus · repost time unknown
 
@@ -189849,6 +189851,23 @@
 **Links** · <https://t.co/iUd0b4pZHF>
 
 **Media** · <https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg>
+
+## [@ZhouFengSuo · 2026-12-11T18:45:21+00:00](<https://x.com/i/status/2131460345789112471>)
+
+<!-- radar-post {"author":{"handle":"ZhouFengSuo","id":"202963011","name":"周锋锁 Fengsuo Zhou"},"kind":"repost","links":["https://t.co/qsnXWqDs79","https://www.aabany.org/events/event_details.asp?id=2107413&legacy=1"],"post_id":"2131460345789112471","post_url":"https://x.com/i/status/2131460345789112471","posted_at":"2026-12-11T18:45:21+00:00","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+
+<!-- radar-text text -->
+> 梁杰才（Jacky Jie Cai Liang）家属将于本周六举行社区烛光悼念，请纽约的朋友尽量参加，陪伴家属，守望社区安全与团结。
+>
+> 时间：12月12日（周六）下午4–5点（美东）
+> 地点：44th St &amp;amp; Fort Hamilton Pkwy, Brooklyn
+>
+> 家属嘱托：请自带蜡烛，勿带政治或点名政治人物的标语。
+> https://t.co/qsnXWqDs79
+
+**Reposted by** @SydneyDaddy1 · repost time unknown
+
+**Links** · <https://t.co/qsnXWqDs79> · <https://www.aabany.org/events/event_details.asp?id=2107413&amp;legacy=1>
 
 ## [@corsaren · 2026-12-11T18:47:28+00:00](<https://x.com/i/status/2131460877924839650>)
 
