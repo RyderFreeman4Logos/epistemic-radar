@@ -189984,6 +189984,19 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@hitRECordJoe · 2026-12-11T19:58:09+00:00](<https://x.com/i/status/2131478666064589207>)
+
+<!-- radar-post {"author":{"handle":"hitRECordJoe","id":"24807616","name":"Joseph Gordon-Levitt"},"kind":"repost","links":["https://t.co/jkpTomFlUs"],"media":[{"duration":134.534,"format":"video/mp4","height":1920,"id":"2131478092648710144","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131478092648710144/img/Hm4n9tqNfEsrWGjF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131478092648710144/vid/avc1/1080x1920/fSiYCLHjqQT0Rr-U.mp4","width":1080}],"post_id":"2131478666064589207","post_url":"https://x.com/i/status/2131478666064589207","posted_at":"2026-12-11T19:58:09+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> We need to pressure California State lawmakers to pass SB 27 Keeping Human Control of AI Act from State Senator Becker @JoshBeckerSV. While we're at it, another great bill to support is AB 1 ASSURE Act proposed by Assemblymember @BauerKahan. https://t.co/jkpTomFlUs
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/jkpTomFlUs>
+
+**Media** · <https://video.twimg.com/amplify_video/2131478092648710144/vid/avc1/1080x1920/fSiYCLHjqQT0Rr-U.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131478092648710144/img/Hm4n9tqNfEsrWGjF.jpg>
+
 ## [@andrewho03 · 2026-12-11T20:20:56+00:00](<https://x.com/i/status/2131484398772256970>)
 
 <!-- radar-post {"author":{"handle":"andrewho03","id":"2069297972442259457","name":"Andrew Ho"},"kind":"repost","post_id":"2131484398772256970","post_url":"https://x.com/i/status/2131484398772256970","posted_at":"2026-12-11T20:20:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"micro1_ai","id":"1559726341544501248","name":"micro1"},"kind":"original","link_card":{"title":"China’s pursuit of American AI data","url":"https://www.micro1.ai/blog/american-data"},"links":["https://t.co/Y1M5CaOEBT","https://www.micro1.ai/blog/american-data"],"post_id":"2131431613506433345","post_url":"https://x.com/i/status/2131431613506433345","posted_at":"2026-12-11T16:51:11+00:00"},"quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
