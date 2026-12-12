@@ -188265,7 +188265,7 @@
 
 ## [@posi_posi8 · 2026-12-10T23:32:45+00:00](<https://x.com/i/status/2131170282903904304>)
 
-<!-- radar-post {"author":{"handle":"posi_posi8","id":"973883438238322688","name":"posi_posi"},"kind":"repost","post_id":"2131170282903904304","post_url":"https://x.com/i/status/2131170282903904304","posted_at":"2026-12-10T23:32:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sanson_ganbaru","id":"1175272793098743809","name":"さんそん　ダイエット中年"},"kind":"original","post_id":"2130827499747860629","post_url":"https://x.com/i/status/2130827499747860629","posted_at":"2026-12-10T00:50:39+00:00"},"quotes":"https://x.com/i/status/2130827499747860629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"posi_posi8","id":"973883438238322688","name":"posi_posi"},"kind":"repost","post_id":"2131170282903904304","post_url":"https://x.com/i/status/2131170282903904304","posted_at":"2026-12-10T23:32:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sanson_ganbaru","id":"1175272793098743809","name":"さんそん　ダイエット中年"},"kind":"quote","post_id":"2130827499747860629","post_url":"https://x.com/i/status/2130827499747860629","posted_at":"2026-12-10T00:50:39+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130442185900523717"},"quotes":"https://x.com/i/status/2130827499747860629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 🚨🚨🚨正直、ハーバー・ボッシュ法って「なんか凄い化学反応」くらいに思ってる人が多いですが、実態を知ると震えます。
@@ -188339,6 +188339,8 @@
 > 文系「君ぃ！それはとんでもない発見だよ！私がそれをプロデュースして世界を救ってあげる」
 >
 > 理系「うわーこれで世界が救えるなんて知らなかったー」
+
+**Quote** · <https://x.com/i/status/2130442185900523717>
 
 ## [@McFaul · 2026-12-10T23:33:11+00:00](<https://x.com/i/status/2131170392240988283>)
 
@@ -189354,7 +189356,7 @@
 
 ## [@Aella_Girl · 2026-12-11T08:44:31+00:00](<https://x.com/i/status/2131309139460813037>)
 
-<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2131309139460813037","post_url":"https://x.com/i/status/2131309139460813037","posted_at":"2026-12-11T08:44:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"original","links":["https://t.co/4P3mubC9x8"],"media":[{"height":844,"id":"2072924903427522560","type":"photo","url":"https://pbs.twimg.com/media/HMSCN4LbwAAyUin.jpg","width":1107}],"post_id":"2072924973736599717","post_url":"https://x.com/i/status/2072924973736599717","posted_at":"2026-07-03T06:06:41+00:00"},"quotes":"https://x.com/i/status/2072924973736599717","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2131309139460813037","post_url":"https://x.com/i/status/2131309139460813037","posted_at":"2026-12-11T08:44:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"quote","links":["https://t.co/4P3mubC9x8"],"media":[{"height":844,"id":"2072924903427522560","type":"photo","url":"https://pbs.twimg.com/media/HMSCN4LbwAAyUin.jpg","width":1107}],"post_id":"2072924973736599717","post_url":"https://x.com/i/status/2072924973736599717","posted_at":"2026-07-03T06:06:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2072813425067999598"},"quotes":"https://x.com/i/status/2072924973736599717","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Site is close to launch. If you're a lady and would be open to an arrangement where a donor pays $$ to support your child in exchange for you using his sperm, then sign up now!
@@ -189367,6 +189369,8 @@
 
 <!-- radar-text quote_post.text -->
 > we gotta diverisfy elons. join Knockrup! https://t.co/4P3mubC9x8
+
+**Quote** · <https://x.com/i/status/2072813425067999598>
 
 **Links** · <https://t.co/4P3mubC9x8>
 
@@ -189388,12 +189392,12 @@
 
 ## [@ChadJonesEcon · 2026-12-11T10:22:39+00:00](<https://x.com/i/status/2131333837313745374>)
 
-<!-- radar-post {"author":{"handle":"ChadJonesEcon","id":"1265655077135499265","name":"Chad Jones"},"kind":"repost","links":["https://t.co/SU5w6TAjta"],"media":[{"height":1160,"id":"2131332203644964864","type":"photo","url":"https://pbs.twimg.com/media/HZQDWNCb0AA2ojb.jpg","width":1546}],"post_id":"2131333837313745374","post_url":"https://x.com/i/status/2131333837313745374","posted_at":"2026-12-11T10:22:39+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ChadJonesEcon","id":"1265655077135499265","name":"Chad Jones"},"kind":"repost","links":["https://t.co/SU5w6TAjta"],"media":[{"height":1160,"id":"2131332203644964864","type":"photo","url":"https://pbs.twimg.com/media/HZQDWNCb0AA2ojb.jpg","width":1546}],"post_id":"2131333837313745374","post_url":"https://x.com/i/status/2131333837313745374","posted_at":"2026-12-11T10:22:39+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > New working paper: what does the recent acceleration in AI capabilities mean, and where could it lead? We study an economic model of recursive self-improvement, in which AI speeds up the research that builds better AI. 1/N https://t.co/SU5w6TAjta
 
-**Reposted by** @TaNGSoFT · repost time unknown
+**Reposted by** @EvanHub, @TaNGSoFT · repost time unknown
 
 **Links** · <https://t.co/SU5w6TAjta>
 
@@ -189474,7 +189478,7 @@
 
 ## [@deanwball · 2026-12-11T12:33:46+00:00](<https://x.com/i/status/2131366832837681519>)
 
-<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131366832837681519","post_url":"https://x.com/i/status/2131366832837681519","posted_at":"2026-12-11T12:33:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"original","post_id":"2131260726475891123","post_url":"https://x.com/i/status/2131260726475891123","posted_at":"2026-12-11T05:32:08+00:00"},"quotes":"https://x.com/i/status/2131260726475891123","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131366832837681519","post_url":"https://x.com/i/status/2131366832837681519","posted_at":"2026-12-11T12:33:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"quote","post_id":"2131260726475891123","post_url":"https://x.com/i/status/2131260726475891123","posted_at":"2026-12-11T05:32:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131120636642615546"},"quotes":"https://x.com/i/status/2131260726475891123","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > One thing that has struck me is how *mad* the people with the “just fix the bugs” perspective on AI risk get when events challenge them. Jensen was practically yelling on Ezra Klein about this; Ben Thompson was literally shouting about this on his podcast post HF, seething with rage at Dwarkesh for his “anthropomorphization” of “mere software.”
@@ -189497,6 +189501,8 @@
 > The complexity of modern AI systems is closer in kind to biology or neuroscience than a traditional engineering artifact.
 >
 > Jensen is particularly boomer on this point. He talks about AGI like it's some new kind of raytracing and makes by far the most ignorant statements on AI risk of all the big CEOs.
+
+**Quote** · <https://x.com/i/status/2131120636642615546>
 
 ## [@mattyglesias · 2026-12-11T12:47:19+00:00](<https://x.com/i/status/2131370243327230356>)
 
@@ -189640,6 +189646,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZRFliNb0AAOSjN.jpg>
 
+## [@gavinlweinberg · 2026-12-11T15:21:09+00:00](<https://x.com/i/status/2131408954311970898>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2131408954311970898","post_url":"https://x.com/i/status/2131408954311970898","posted_at":"2026-12-11T15:21:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127395811915145423","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> There's one line buried in here I wanted to draw out. It says, "We have started efforts to make alignment and monitorability safety assessments of every new significant algorithmic advance before including it in model training."
+>
+> I think this is critically important, and I'm thrilled Anthropic is doing it. Historically, the safety case regime (writing a detailed written case for why it's safe to proceed) has focused on whether you do the next training run or not. So much of the danger, in my view, comes from the algorithms AI companies are developing. Having a dedicated review process for specific algorithms allows safety leadership to make more informed and fine-grained decisions about safety and capability tradeoffs, and I think it's a key piece of 'safety infrastructure' I'd like to see adopted across the industry.
+
+**Quote** · <https://x.com/i/status/2127395811915145423>
+
+**Reposted by** @EvanHub · repost time unknown
+
 ## [@philaroneanu · 2026-12-11T15:27:27+00:00](<https://x.com/i/status/2131410539859652979>)
 
 <!-- radar-post {"author":{"handle":"philaroneanu","id":"13654792","name":"Phil Aroneanu"},"kind":"repost","links":["https://t.co/VNXopqKDlc"],"media":[{"height":956,"id":"2131410536386473984","type":"photo","url":"https://pbs.twimg.com/media/HZRKlxPXMAAZceq.jpg","width":1200},{"height":1706,"id":"2131410156810334208","type":"photo","url":"https://pbs.twimg.com/media/HZRKPrNW8AAvT_n.jpg","width":2048}],"post_id":"2131410539859652979","post_url":"https://x.com/i/status/2131410539859652979","posted_at":"2026-12-11T15:27:27+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -189689,7 +189708,7 @@
 
 ## [@EndingBigly · 2026-12-11T16:19:37+00:00](<https://x.com/i/status/2131423668496437741>)
 
-<!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"original","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00"},"quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"quote","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130183090274279445"},"quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/u5bJb8gaW8
@@ -189720,7 +189739,28 @@
 > And wait until AI opens the humanities and social sciences door.
 > Good luck training a verifier when nobody even agrees on the ground truth.
 
+**Quote** · <https://x.com/i/status/2130183090274279445>
+
 **Media** · <https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg>
+
+## [@gavinlweinberg · 2026-12-11T16:29:54+00:00](<https://x.com/i/status/2131426258240381195>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","media":[{"height":620,"id":"2131420930354376705","type":"photo","url":"https://pbs.twimg.com/media/HZRUCxya8AEB7Ez.png","width":1430}],"post_id":"2131426258240381195","post_url":"https://x.com/i/status/2131426258240381195","posted_at":"2026-12-11T16:29:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131186019987063040","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> Reading this, I'm reminded of acclaimed safety researcher Paul Christiano saying humans are in an escalating conflict with AIs. I worry we're starting to lose.
+>
+> To be clear, Anthropic also says they "consider it somewhat unlikely that a model as capable as Model 7 would succeed at causing catastrophic harm via a rogue deployment, even if it were sufficiently misaligned to attempt such harm (which we do not believe it is)"
+>
+> The stakes are too high. I'm grateful Anthropic is putting serious effort into transparency. However, the era of companies deciding what to disclose, grading their own homework, and solely making risk determinations needs to end. It's too dangerous, and self-policing and race dynamics will endanger the public.
+>
+> Transparency is difficult. It's extremely time-intensive, and there are few incentives to do it. In the mostly voluntary regime we're in, companies are forced to trade off competitiveness and transparency — I fundamentally can't see how that regime keeps us safe.
+
+**Quote** · <https://x.com/i/status/2131186019987063040>
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZRUCxya8AEB7Ez.png>
 
 ## [@wikiwayne · 2026-12-11T17:01:00+00:00](<https://x.com/i/status/2131434083674681694>)
 
@@ -190217,6 +190257,28 @@
 
 **Links** · <https://t.co/feEgW3xvXl> · <https://thinkingmachines.ai/news/inkling-2-mini-base/>
 
+## [@_NathanCalvin · 2026-12-11T22:34:53+00:00](<https://x.com/i/status/2131518109664039368>)
+
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/0ep1BPGl2w"],"media":[{"height":874,"id":"2131514894352560128","type":"photo","url":"https://pbs.twimg.com/media/HZSpgM9WsAAL8nx.jpg","width":1204}],"post_id":"2131518109664039368","post_url":"https://x.com/i/status/2131518109664039368","posted_at":"2026-12-11T22:34:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"original","post_id":"2131507140171030579","post_url":"https://x.com/i/status/2131507140171030579","posted_at":"2026-12-11T21:51:18+00:00"},"quotes":"https://x.com/i/status/2131507140171030579","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> AI execs go back and forth between talking like they are at Los Alamos building the atomic bomb and like they just released a sick new Fortnite map https://t.co/0ep1BPGl2w
+
+**Quote** · <https://x.com/i/status/2131507140171030579>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/0ep1BPGl2w>
+
+**Media** · <https://pbs.twimg.com/media/HZSpgM9WsAAL8nx.jpg>
+
+**Quoted post** · @sama
+
+<!-- radar-text quote_post.text -->
+> @clavicular !
+>
+> we mogged
+
 ## [@ElliotC1 · 2026-12-11T22:44:54+00:00](<https://x.com/i/status/2131520631703576823>)
 
 <!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1536,"id":"2131520623512035328","type":"photo","url":"https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg","width":2048}],"post_id":"2131520631703576823","post_url":"https://x.com/i/status/2131520631703576823","posted_at":"2026-12-11T22:44:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131153597106925872","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -190405,6 +190467,17 @@
 **Reposted by** @Chinese_XU · repost time unknown
 
 **Links** · <https://kaitchup.substack.com/p/inkling-2-mini-gguf-benchmarks> · <https://t.co/Wu7EFJ7HUI>
+
+## [@manaltdan · 2026-12-12T03:22:15+00:00](<https://x.com/i/status/2131590428986105916>)
+
+<!-- radar-post {"author":{"handle":"manaltdan","id":"1083770869514678272","name":"Dan Altman"},"kind":"repost","post_id":"2131590428986105916","post_url":"https://x.com/i/status/2131590428986105916","posted_at":"2026-12-12T03:22:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131204519841439901","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> These risk reports don’t write themselves - a very important team to work on!
+
+**Quote** · <https://x.com/i/status/2131204519841439901>
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@SlowMist_Team · 2026-12-12T03:27:41+00:00](<https://x.com/i/status/2131591793724805619>)
 
