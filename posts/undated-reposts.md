@@ -37535,7 +37535,7 @@
 
 ## [@NightOwlCapital · 2026-02-17T16:30:25+00:00](<https://x.com/i/status/2023797190859387216>)
 
-<!-- radar-post {"author":{"handle":"NightOwlCapital","id":"1396902243752873988","name":"Night Owl"},"kind":"repost","post_id":"2023797190859387216","post_url":"https://x.com/i/status/2023797190859387216","posted_at":"2026-02-17T16:30:25+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2023347174030086145","modified_at":"1970-01-01T00:00:00.000Z","title":"i tracked my relationships for 6 years. new friends are negative roi. here is the math. "},"author":{"handle":"the2ndfloorguy","id":"853317099497730048","name":"Pankaj"},"kind":"original","links":["https://t.co/cV8xxvnR2z"],"post_id":"2023377751374188903","post_url":"https://x.com/i/status/2023377751374188903","posted_at":"2026-02-16T12:43:43+00:00"},"quotes":"https://x.com/i/status/2023377751374188903","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
+<!-- radar-post {"author":{"handle":"NightOwlCapital","id":"1396902243752873988","name":"Night Owl"},"kind":"repost","post_id":"2023797190859387216","post_url":"https://x.com/i/status/2023797190859387216","posted_at":"2026-02-17T16:30:25+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-02-16T12:43:43.000Z","id":"2023347174030086145","modified_at":"2026-02-16T12:43:43.000Z","title":"i tracked my relationships for 6 years. new friends are negative roi. here is the math. "},"author":{"handle":"the2ndfloorguy","id":"853317099497730048","name":"Pankaj"},"kind":"original","links":["https://t.co/cV8xxvnR2z"],"post_id":"2023377751374188903","post_url":"https://x.com/i/status/2023377751374188903","posted_at":"2026-02-16T12:43:43+00:00"},"quotes":"https://x.com/i/status/2023377751374188903","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
 
 <!-- radar-text text -->
 > Male friendships are strongest when there is a business or otherwise productive context (gym/sports/hobby) involved
@@ -188357,6 +188357,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@linkersec · 2026-12-10T23:38:55+00:00](<https://x.com/i/status/2131171833877762072>)
+
+<!-- radar-post {"author":{"handle":"linkersec","id":"1433058036323692549","name":"Linux Kernel Security"},"kind":"repost","links":["https://hacking.kaist.ac.kr/pubs/2026/kim:mtescape.pdf","https://t.co/DDtK5jh8S9","https://t.co/nYbf7NQOuv"],"media":[{"height":644,"id":"2131171588368216064","type":"photo","url":"https://pbs.twimg.com/media/HZNxRKgXsAAo3Ln.jpg","width":2000}],"post_id":"2131171833877762072","post_url":"https://x.com/i/status/2131171833877762072","posted_at":"2026-12-10T23:38:55+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
+
+<!-- radar-text text -->
+> MTEscape: Bypassing Asynchronous Kernel MTE via Conventional Memory Corruption Vulnerabilities
+>
+> Paper by @hareh4ru and @insu_yun about bypassing the asynchronous mode of kernel MTE by disabling the MTE fault handler before it gets to execute.
+>
+> https://t.co/nYbf7NQOuv https://t.co/DDtK5jh8S9
+
+**Reposted by** @mtrainier2020 · repost time unknown
+
+**Links** · <https://hacking.kaist.ac.kr/pubs/2026/kim:mtescape.pdf> · <https://t.co/DDtK5jh8S9> · <https://t.co/nYbf7NQOuv>
+
+**Media** · <https://pbs.twimg.com/media/HZNxRKgXsAAo3Ln.jpg>
+
 ## [@BlacklightSci · 2026-12-10T23:41:02+00:00](<https://x.com/i/status/2131172367703605258>)
 
 <!-- radar-post {"author":{"handle":"BlacklightSci","id":"2131010035992199168","name":"Blacklight"},"kind":"repost","links":["https://t.co/0AayWLf3YG"],"media":[{"height":1350,"id":"2131165559291297792","type":"photo","url":"https://pbs.twimg.com/media/HZNryOcawAApjfs.jpg","width":2400}],"post_id":"2131172367703605258","post_url":"https://x.com/i/status/2131172367703605258","posted_at":"2026-12-10T23:41:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -190150,6 +190167,17 @@
 
 **Reposted by** @tszzl · repost time unknown
 
+## [@alphalein · 2026-12-11T21:30:03+00:00](<https://x.com/i/status/2131501791179395166>)
+
+<!-- radar-post {"author":{"handle":"alphalein","id":"374525583","name":"Lei Wang"},"kind":"repost","media":[{"height":1706,"id":"2131501777384325120","type":"photo","url":"https://pbs.twimg.com/media/HZSdkscbQAA-gxG.jpg","width":1279},{"height":1706,"id":"2131501777312960512","type":"photo","url":"https://pbs.twimg.com/media/HZSdksLaUAAfikl.jpg","width":1279},{"height":1707,"id":"2131501777308844032","type":"photo","url":"https://pbs.twimg.com/media/HZSdksKbgAAD8ih.jpg","width":1280}],"post_id":"2131501791179395166","post_url":"https://x.com/i/status/2131501791179395166","posted_at":"2026-12-11T21:30:03+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
+
+<!-- radar-text text -->
+> nips2026 的设计是上午看poster，下午听报告，晚上去喝酒。连续 7 天每晚喝到凌晨，要求让公司给算工伤。碰到国内外不少知名公司的创始人，补了很多信息缺漏，偶遇田渊栋，chris manning。对硅谷的公司有一些祛魅了，钱和卡是最大的gap。悉尼人四点半就开始happy hour了，比nips的 6 点早了一个半小时。好多emo的phd和学者，一位教授说他复现了gpt astra操作机器人one shot完成他干了一辈子没解决的事之后，发呆了一晚上，terrence tao当年也是如此。ai在行业落地的大幕已经从金融法律医疗开始。保护好或者收集好你的context，将来可能是你唯一能卖钱的东西。后训练，数据，infra是唯三重要的东西，infra已经平权了，数据和后训练还没有。论文普遍无亮点，很多是小模型时代的产物，即使是最佳论文之一nemotron cascade，研究的是配方，在尝试理解和更好的使用大模型。作者的颜值越来越高了，说明做好研究有好的想法就可以了，不需要再死磕工程实现，等agent干活的时候可以让自己变得更美。战规祛魅，很多言论不敢苟同，剩下的是在共识基础上加粗强调变得铿锵有力，就和他们的ppt一样，都是无法验证的观点，不能验证的东西对agi不重要。
+
+**Reposted by** @mtrainier2020 · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZSdkscbQAA-gxG.jpg> · <https://pbs.twimg.com/media/HZSdksLaUAAfikl.jpg> · <https://pbs.twimg.com/media/HZSdksKbgAAD8ih.jpg>
+
 ## [@SarahisCensored · 2026-12-11T21:37:28+00:00](<https://x.com/i/status/2131503658340638914>)
 
 <!-- radar-post {"author":{"handle":"SarahisCensored","id":"302961644","name":"Sarah Fields"},"kind":"repost","media":[{"height":1662,"id":"2131503654704230400","type":"photo","url":"https://pbs.twimg.com/media/HZSfR-AXsAAkvrN.jpg","width":1320},{"height":1536,"id":"2131503654368604161","type":"photo","url":"https://pbs.twimg.com/media/HZSfR8wWcAER_Y4.jpg","width":1024}],"post_id":"2131503658340638914","post_url":"https://x.com/i/status/2131503658340638914","posted_at":"2026-12-11T21:37:28+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -190671,6 +190699,60 @@
 > Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.
 
 **Links** · <https://finance.yahoo.com/real-estate/articles/anthropic-openai-employees-want-build-200133744.html?soc_src=social-sh&amp;soc_trk=tw&amp;tsrc=twtr> · <https://t.co/N3nWipYywN>
+
+## [@V_brigade_Eric · 2026-12-12T08:11:42+00:00](<https://x.com/i/status/2131663270214033881>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","post_id":"2131663270214033881","post_url":"https://x.com/i/status/2131663270214033881","posted_at":"2026-12-12T08:11:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dtw_us","id":"34671907","name":"♨ DTW ♨"},"kind":"original","media":[{"height":1280,"id":"2131546737097510912","type":"photo","url":"https://pbs.twimg.com/media/HZTGdsbXEAA4opj.jpg","width":720},{"duration":9.547,"format":"video/mp4","height":768,"id":"2131546742034186240","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131546742034186240/img/BRCl_pYKpwmjTsa6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131546742034186240/vid/avc1/576x768/ZCtdxES08_b5dF65.mp4","width":576},{"height":637,"id":"2131546763676823552","type":"photo","url":"https://pbs.twimg.com/media/HZTGfPcXMAAFZ_F.jpg","width":636}],"post_id":"2131546767988601070","post_url":"https://x.com/i/status/2131546767988601070","posted_at":"2026-12-12T00:28:46+00:00"},"quotes":"https://x.com/i/status/2131546767988601070","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 很多人争议美国的枪支政策，对民众持枪的实际防卫效果也有不同看法，那么统计数据反映出的结果到底如何？
+>
+> 美国不同机构和研究组织对个人持枪制止违法犯罪的统计数据差异极大，从每年6万多起到250万起不等。在对各类统计数据进行评估后，有两个数字值得肯定：
+>
+> 一个是6万—7万次/年，这是最严格定义下的统计数字，且样本量大，在长达35年的持续调查中，数据相当稳定。
+>
+> 一个是20万—50万次/年，前一个数字，统计口径较窄，被调查者必须报告具体的犯罪受害经历。这个统计数字，则口径更宽，侧重于统计更广泛的“用枪”行为，可以覆盖许多没有进入传统犯罪统计的情况，且参考了最新的调查结果。
+>
+> 但以上两个数据，某种程度上，恐怕仍然有所低估，因为这些统计无法回答一个问题：现实中，到底有多少犯罪是因为嫌犯看到或觉得目标人有枪而终止？
+>
+> 比如，犯罪分子看到屋主腰间有枪或房间有枪，放弃进入……看到司机有枪，放弃拦截……这些事情没有受害者报告，没有警方记录，没有“用枪”行为，甚至持枪人可能都没意识到自己刚刚成为了犯罪分子的目标但因为有枪而被放弃。
+>
+> 相关研究也指出，每年可能有数量庞大的成功威慑未留下任何可供统计的样本。
+>
+> 数据可以继续统计，情况可以继续研究。但在不可能禁枪更不可能禁掉坏人有枪的情况下，平民，包括普遍被视为温良恭谦的华人，最好，都应该学习枪械有关的知识，有条件的则参加培训，尽可能地具备持枪资格，并在住处备上防卫性枪支。
+>
+> 而在屋外活动中，若日常要经过高危路线，在法律允许的情况下，也可在便利性和安全性的平衡中，考虑是否携带枪支，特别是现在已有非常迷你，可以随便塞进裤兜或挎包的袖珍手枪。
+>
+> 无论持什么政治观点，最好不要，等到出事了遇险了快死了，才后悔为何此时此刻手中没枪。
+>
+> 就像这起突发的枪击案，凶犯本打算进行大规模屠杀，却在进入大厅前，就被持枪者放倒，避免了一场巨大的悲剧。而现场每一个潜在的受害者，都应感谢那位英雄，感谢他当时有枪能够制止这场犯罪。
+>
+> 如果你就在美国定居，一生中，你可能遇到数次，也可能仅一次，生死存亡的危急关头，而99.9%的情况下，警察都不会在现场。
+>
+> 有枪，还是没枪，很可能直接就决定了你，是生，还是死。
+
+**Quote** · <https://x.com/i/status/2131546767988601070>
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Quoted post** · @dtw_us
+
+<!-- radar-text quote_post.text -->
+> 🚨 عاجل | أمريكا 🇺🇸
+>
+> تعرّف على النازي الجديد "كايدن فيتيرير" (19 عاماً)، منفذ الهجوم المسلح اليوم الجمعة 11 ديسمبر 2026 على مركز الدعوة الإسلامي في مدينة ميلووكي بولاية ويسكونسن.
+>
+> 📍 تفاصيل الهجوم:
+> • اقترب المهاجم مرتدياً زياً تكتيكياً وأطلق النار أمام مدخل المسجد خلال صلاة الجمعة، ما أسفر عن مقتل شخص وإصابة آخر.
+> • قبل تمكنه من اقتحام قاعة الصلاة الرئيسية، تصدى له شخص مسلح في الموقع وأطلق النار عليه، ليحول دون وقوع مجزرة أكبر؛ وقد فارق المهاجم الحياة لاحقاً في المستشفى متأثراً بجراحه.
+>
+> 💻 خلفيات وتحقيقات:
+> • نشر منفذ الهجوم بياناً متطرفاً وصوراً له بشعارات نازية عبر تطبيق "تيليغرام" قبيل العملية، كما بثّ الهجوم مباشرة على منصة "Kick".
+> • تصنّف الشرطة الحادث كـ"هجوم مستهدف"، وتواصل السلطات المحلية والفيدرالية تحقيقاتها حول دوافعه ونشاطه الرقمي.
+>
+> #أمريكا #ميلووكي #عاجل
+
+**Media** · <https://pbs.twimg.com/media/HZTGdsbXEAA4opj.jpg> · <https://video.twimg.com/amplify_video/2131546742034186240/vid/avc1/576x768/ZCtdxES08_b5dF65.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131546742034186240/img/BRCl_pYKpwmjTsa6.jpg> · <https://pbs.twimg.com/media/HZTGfPcXMAAFZ_F.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
