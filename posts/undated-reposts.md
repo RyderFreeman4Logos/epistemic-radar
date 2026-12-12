@@ -190036,6 +190036,21 @@
 
 **Links** · <https://t.co/Y1M5CaOEBT> · <https://www.micro1.ai/blog/american-data>
 
+## [@CuiMao · 2026-12-11T20:57:47+00:00](<https://x.com/i/status/2131493670914556180>)
+
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["https://t.co/uvyKcpiTie"],"media":[{"duration":20,"format":"video/mp4","height":2160,"id":"2131493249810595840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131493249810595840/img/1HxPktLCmN5Xlpuh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131493249810595840/vid/avc1/3840x2160/fjD-USFBAYtvUSY2.mp4","width":3840}],"post_id":"2131493670914556180","post_url":"https://x.com/i/status/2131493670914556180","posted_at":"2026-12-11T20:57:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> GPT 6.3骑单车，这个是我见过最最最最最最眼神坚定的鹈鹕！！ https://t.co/uvyKcpiTie
+
+**Quote** · <https://x.com/i/status/2131466959531442389>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/uvyKcpiTie>
+
+**Media** · <https://video.twimg.com/amplify_video/2131493249810595840/vid/avc1/3840x2160/fjD-USFBAYtvUSY2.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131493249810595840/img/1HxPktLCmN5Xlpuh.jpg>
+
 ## [@ErikVoorhees · 2026-12-11T21:03:41+00:00](<https://x.com/i/status/2131495157694595565>)
 
 <!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"2131495157694595565","post_url":"https://x.com/i/status/2131495157694595565","posted_at":"2026-12-11T21:03:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2131398082826785082","post_url":"https://x.com/i/status/2131398082826785082","posted_at":"2026-12-11T14:37:57+00:00"},"quotes":"https://x.com/i/status/2131398082826785082","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -190066,6 +190081,45 @@
 > Can confirm 6.3 is an amazing model. Well done OpenAI.
 
 **Reposted by** @tszzl · repost time unknown
+
+## [@SarahisCensored · 2026-12-11T21:37:28+00:00](<https://x.com/i/status/2131503658340638914>)
+
+<!-- radar-post {"author":{"handle":"SarahisCensored","id":"302961644","name":"Sarah Fields"},"kind":"repost","media":[{"height":1662,"id":"2131503654704230400","type":"photo","url":"https://pbs.twimg.com/media/HZSfR-AXsAAkvrN.jpg","width":1320},{"height":1536,"id":"2131503654368604161","type":"photo","url":"https://pbs.twimg.com/media/HZSfR8wWcAER_Y4.jpg","width":1024}],"post_id":"2131503658340638914","post_url":"https://x.com/i/status/2131503658340638914","posted_at":"2026-12-11T21:37:28+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> MEET ANDRÉ TRENIER: THE ARTIST BEHIND THE BEAUTIFUL MURAL HONORING JACKY LIANG IN NEW YORK CITY
+>
+> André Trenier is an incredibly talented, Bronx-born artist who has created a massive portrait honoring Jacky Jie Cai Liang, the 42-year-old Chinese immigrant and hardworking chef who was brutally beaten in a New York City subway attack.&#32;
+>
+> André painted his very first mural in 2003 in memory of a close friend who had passed away. More than two decades later, he is using that same extraordinary talent to honor a man whose death has devastated people across the country.
+>
+> A graduate of LaGuardia High School and the University of the Arts in Philadelphia, André has created more than 100 murals internationally, competed in art competitions throughout Europe and painted tributes to some of the most iconic figures in American history, including Muhammad Ali, Jackie Robinson and Roberto Clemente.
+>
+> But this particular mural also carries a deeply personal significance for André.
+>
+> André has an 18-year-old son who rides the New York City subway every day. Jacky’s horrific death left him concerned for his own son’s safety.
+>
+> The portrait, located at 188 Lafayette Street in SoHo, was created at the invitation of the LISA Project. André designed the memorial to include four descriptions of Jacky in both English and Chinese:
+>
+> SON. HUSBAND. FATHER. CHEF.
+>
+> While André was painting, a Chinese international student became so emotional that she approached him and hugged him to express her gratitude.
+>
+> André wants this mural to provide a place where people can remember Jacky, reflect on his life and come together.
+>
+> The public unveiling is scheduled for tomorrow, Saturday, December 12, at 10 am.&#32;&#32;
+>
+> André Trenier, thank you for using your extraordinary God-given talent to honor Jacky’s life and give his community a beautiful place to remember him.
+>
+> THIS is the kind of man who deserves to go viral.
+>
+> Please go show him some love.
+>
+> Instagram: @ andre.trenier
+
+**Reposted by** @dotey · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZSfR-AXsAAkvrN.jpg> · <https://pbs.twimg.com/media/HZSfR8wWcAER_Y4.jpg>
 
 ## [@Jess_Riedel · 2026-12-11T21:38:15+00:00](<https://x.com/i/status/2131503857662566598>)
 
@@ -190368,6 +190422,24 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131517206521413632/vid/avc1/1080x1350/xJWNVvw87jr176MP.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131517206521413632/img/Gipt245upZbZRthx.jpg>
 
+## [@nicekate8888 · 2026-12-12T04:22:35+00:00](<https://x.com/i/status/2131605609774793036>)
+
+<!-- radar-post {"author":{"handle":"nicekate8888","id":"1704733865997377536","name":"nicekate"},"kind":"repost","links":["https://t.co/Zeu6RqyfV1"],"media":[{"duration":75.5,"format":"video/mp4","height":1080,"id":"2131605160279646208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131605160279646208/vid/avc1/1920x1080/qncOBJxPirYBcCN_.mp4","width":1920}],"post_id":"2131605609774793036","post_url":"https://x.com/i/status/2131605609774793036","posted_at":"2026-12-12T04:22:35+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 仅用 43 分钟！GPT-6.3 Astra xhigh 用 Blender 复原了圆明园海晏堂「水法十二时」
+>
+> 查考古简报定十一间形制、排准南北十二生肖、逐路校验水柱抛物线，开场复古胶片质感 + 顶级音画时序，全程无抽卡纯代码渲染
+>
+> 75 秒成片与拆解视频直接看👇
+> #GPT63 #OpenAI #GPT63Astra https://t.co/Zeu6RqyfV1
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/Zeu6RqyfV1>
+
+**Media** · <https://video.twimg.com/amplify_video/2131605160279646208/vid/avc1/1920x1080/qncOBJxPirYBcCN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg>
+
 ## [@akarlin · 2026-12-12T04:29:14+00:00](<https://x.com/i/status/2131607283058770287>)
 
 <!-- radar-post {"author":{"handle":"akarlin","id":"23549130","name":"Anatoly Karlin 🧲💯"},"kind":"repost","post_id":"2131607283058770287","post_url":"https://x.com/i/status/2131607283058770287","posted_at":"2026-12-12T04:29:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131586257356832970","post_url":"https://x.com/i/status/2131586257356832970","posted_at":"2026-12-12T03:05:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131555092524617863"},"quotes":"https://x.com/i/status/2131586257356832970","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -190429,6 +190501,24 @@
 **Links** · <https://elenavanstee.substack.com/p/i-burned-the-boats> · <https://t.co/I6CacpqFQE>
 
 **Media** · <https://pbs.twimg.com/media/HZRp9gjWAAAI_Jr.jpg>
+
+## [@erain · 2026-12-12T05:43:06+00:00](<https://x.com/i/status/2131625871379165374>)
+
+<!-- radar-post {"author":{"handle":"erain","id":"17693738","name":"浑身是宝大熊猫"},"kind":"repost","link_card":{"title":"谷歌10年","url":"https://blog.yiyu.me/2026/12/12/10years-at-google/"},"links":["https://blog.yiyu.me/2026/12/12/10years-at-google/","https://t.co/OazbzwsyL1"],"post_id":"2131625871379165374","post_url":"https://x.com/i/status/2131625871379165374","posted_at":"2026-12-12T05:43:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 2026年12月12日，在Google工作整整10年了，写下一篇博客来总结一些感悟。
+>
+> https://t.co/OazbzwsyL1
+
+**Reposted by** @dotey · repost time unknown
+
+**谷歌10年**
+
+<!-- radar-text link_card.description -->
+> 2026 年 10 月 10 日，是我在谷歌工作满 10 年的日子。10 年的时间，无论从怎样的角度来总结，都会顾此失彼。于是不妨以平铺直叙的方式，记录下心中的所思所想。 我是 2004 年进入清华计算机系学习的。谷歌对于我这样在 2000 年代成长起来的程序员来说，意义远远大于一个普通的“IT 大公司”。我还记得 Gmail 开放 Beta 注册时，在那个免费邮箱容量普遍只有 30–100 M
+
+**Links** · <https://blog.yiyu.me/2026/12/12/10years-at-google/> · <https://t.co/OazbzwsyL1>
 
 ## [@tedlieu · 2026-12-12T06:02:06+00:00](<https://x.com/i/status/2131630654819631517>)
 
