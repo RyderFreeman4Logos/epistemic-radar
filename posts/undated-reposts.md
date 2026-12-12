@@ -14657,7 +14657,7 @@
 
 ## [@CherylYuuu · 2024-12-17T14:21:40+00:00](<https://x.com/i/status/1869025170863829387>)
 
-<!-- radar-post {"author":{"handle":"CherylYuuu","id":"4052030054","name":"Cheryl Yu"},"kind":"repost","post_id":"1869025170863829387","post_url":"https://x.com/i/status/1869025170863829387","posted_at":"2024-12-17T14:21:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"},"kind":"original","links":["https://t.co/LsvZeAnvhj"],"media":[{"height":853,"id":"1868863784770523136","type":"photo","url":"https://pbs.twimg.com/media/Ge-JtejW0AA9CV3.jpg","width":1280}],"post_id":"1868863787090260467","post_url":"https://x.com/i/status/1868863787090260467","posted_at":"2024-12-17T03:40:23+00:00"},"quotes":"https://x.com/i/status/1868863787090260467","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"CherylYuuu","id":"4052030054","name":"Cheryl Yu"},"kind":"repost","post_id":"1869025170863829387","post_url":"https://x.com/i/status/1869025170863829387","posted_at":"2024-12-17T14:21:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"},"kind":"reply","links":["https://t.co/LsvZeAnvhj"],"media":[{"height":853,"id":"1868863784770523136","type":"photo","url":"https://pbs.twimg.com/media/Ge-JtejW0AA9CV3.jpg","width":1280}],"post_id":"1868863787090260467","post_url":"https://x.com/i/status/1868863787090260467","posted_at":"2024-12-17T03:40:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1868863781876764680"},"quotes":"https://x.com/i/status/1868863787090260467","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > Grateful to be quoted in @ccjanetang @RadioFreeAsia 's latest article on Yang Tengbo and the CCP's united front:
@@ -14670,6 +14670,8 @@
 
 <!-- radar-text quote_post.text -->
 > “Individuals like Yang are integral to the CCP’s United Front strategy — a critical element of the Party’s playbook to secure its political interests and embed its narratives in democratic societies.”  @CherylYuuu  @JamestownTweets told RFA. https://t.co/LsvZeAnvhj
+
+**Reply to** · <https://x.com/i/status/1868863781876764680>
 
 **Links** · <https://t.co/LsvZeAnvhj>
 
