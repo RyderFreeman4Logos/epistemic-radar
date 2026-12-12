@@ -190677,6 +190677,33 @@
 
 **Media** · <https://pbs.twimg.com/media/HZTbRJmbYAAMCCm.jpg> · <https://pbs.twimg.com/media/HZTbRJobIAARV9u.jpg> · <https://pbs.twimg.com/media/HZTbRJqbwAAf4Sx.jpg> · <https://pbs.twimg.com/media/HZTbRJ4boAA_7Cq.jpg> · <https://pbs.twimg.com/media/HZTbRJ8bYAApezx.jpg> · <https://pbs.twimg.com/media/HZTbRJvagAAchWJ.jpg> · <https://pbs.twimg.com/media/HZTbRJybIAAKOu1.jpg> · <https://pbs.twimg.com/media/HZTbRJ2bcAAf44_.jpg> · <https://pbs.twimg.com/media/HZTbRJ-acAALwhy.jpg> · <https://pbs.twimg.com/media/HZTbRKCbQAARBV_.jpg>
 
+## [@Kenntnis22 · 2026-12-12T02:25:00+00:00](<https://x.com/i/status/2131576018536149109>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2131530654953123840","type":"photo","url":"https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg","width":1122},{"height":747,"id":"2131530654386962432","type":"photo","url":"https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png","width":628},{"height":543,"id":"2131530655049629697","type":"photo","url":"https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png","width":841},{"height":1059,"id":"2131530654445625344","type":"photo","url":"https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg","width":1170},{"height":1199,"id":"2131530654466662400","type":"photo","url":"https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg","width":825}],"post_id":"2131576018536149109","post_url":"https://x.com/i/status/2131576018536149109","posted_at":"2026-12-12T02:25:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 精彩多图：BBC 纪录片《上岸：千万中国毕业生求职记》，中国网友有什么反应❓
+>
+> 这个确实有点逆天了😅骗男生20多万的女骗子不仅没有受到惩罚，还反告被骗者诽谤，还胜诉了。
+>
+> 后面，女骗子还顺手把卧底拍摄的BBC记者也举报了，而且还举报成功了😅
+>
+> 据说这个“国企岗位批发姐”（协助买卖国企职位的女骗子）是天津电视台女主持人。
+>
+> 她的金句是：像我们这样干了十多年还没进去的，在领导眼中都是人才。还说这是“国家允许的抢劫”😅
+>
+> 网友评BBC纪录片：可怜，连记录就业环境都得靠洋人。
+>
+> 还有网友说：这不就是BBC版《焦点访谈》吗❓
+>
+> 有网友评论说：这本来是该央视制作的纪录片，但央视没有做。底下有网友回复说：央视想做类似纪录片的，现在都在油管做博主😅
+>
+> 真有点心酸了🥲
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg> · <https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png> · <https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png> · <https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg> · <https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg>
+
 ## [@bnjmn_marie · 2026-12-12T03:19:12+00:00](<https://x.com/i/status/2131589660573069477>)
 
 <!-- radar-post {"author":{"handle":"bnjmn_marie","id":"1136844645491589120","name":"Benjamin Marie"},"kind":"repost","links":["https://kaitchup.substack.com/p/inkling-2-mini-gguf-benchmarks","https://t.co/Wu7EFJ7HUI"],"post_id":"2131589660573069477","post_url":"https://x.com/i/status/2131589660573069477","posted_at":"2026-12-12T03:19:12+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -190791,6 +190818,27 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131605160279646208/vid/avc1/1920x1080/qncOBJxPirYBcCN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131605160279646208/img/3Tv5bNFm6xmR4Wty.jpg>
 
+## [@Kenntnis22 · 2026-12-12T04:25:00+00:00](<https://x.com/i/status/2131606217495605455>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":937,"id":"2131535414276100096","type":"photo","url":"https://pbs.twimg.com/media/HZS8KnoXkAAp9rR.jpg","width":1170},{"height":1200,"id":"2131535414267621376","type":"photo","url":"https://pbs.twimg.com/media/HZS8KnmWMAAiGxM.jpg","width":1054},{"height":1200,"id":"2131535414301171712","type":"photo","url":"https://pbs.twimg.com/media/HZS8KnuWIAAIQLX.jpg","width":850},{"height":554,"id":"2131535414326403072","type":"photo","url":"https://pbs.twimg.com/media/HZS8Kn0XIAAwsRz.jpg","width":554}],"post_id":"2131606217495605455","post_url":"https://x.com/i/status/2131606217495605455","posted_at":"2026-12-12T04:25:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 梁杰财之死给其他亚裔群体留下什么教训❓
+>
+> 还是随身携带枪支自保最好，别的不说，如果有人挑衅、乃至准备攻击你，你把枪掏出来，可以减少直接冲突。最坏的情况也是把对方击毙，总比你被人打死强。
+>
+> 乌克兰女孩公交车上被黑人无缘无故杀害，事后还有人为杀人凶手设立GoFundMe众筹💦你说还有天理吗❓还有良知吗❓什么样的灵长动物会发起这样的众筹❓
+>
+> 跟现在杀害亚裔，不但不认错，反而反咬一口，趁机大肆攻击亚裔群体比起来，你就说美国社会从这些惨痛代价中汲取了什么教训❓
+>
+> 厚颜无耻、不分青红皂白、颠倒是非黑白的并非某些个体，而是有一个群体在。
+>
+> 你要问我，我只能跟你说：既然法律允许配枪，那就配枪出门，别嫌麻烦。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZS8KnoXkAAp9rR.jpg> · <https://pbs.twimg.com/media/HZS8KnmWMAAiGxM.jpg> · <https://pbs.twimg.com/media/HZS8KnuWIAAIQLX.jpg> · <https://pbs.twimg.com/media/HZS8Kn0XIAAwsRz.jpg>
+
 ## [@VitalikButerin · 2026-12-12T04:25:44+00:00](<https://x.com/i/status/2131606403844628722>)
 
 <!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131596556067606925","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -190867,6 +190915,38 @@
 
 **Media** · <https://pbs.twimg.com/media/HZRp9gjWAAAI_Jr.jpg>
 
+## [@Kenntnis22 · 2026-12-12T04:55:00+00:00](<https://x.com/i/status/2131613767465046268>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2131537506248114176","type":"photo","url":"https://pbs.twimg.com/media/HZS-EY1XQAANBTR.jpg","width":849}],"post_id":"2131613767465046268","post_url":"https://x.com/i/status/2131613767465046268","posted_at":"2026-12-12T04:55:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/EicIZqFdc4"],"media":[{"duration":59.373,"format":"video/mp4","height":1280,"id":"2131353500281946112","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131353500281946112/img/Epkjvzoq1Nyd4Ltw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131353500281946112/vid/avc1/720x1280/PKlIbp6LRmSHQoJc.mp4","width":720}],"post_id":"2131353564706435127","post_url":"https://x.com/i/status/2131353564706435127","posted_at":"2026-12-11T11:41:03+00:00"},"quotes":"https://x.com/i/status/2131353564706435127","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 网友对“滑县米贵”事件的评论
+>
+> 我觉的这个网友讲得很有道理👍
+>
+> 被处理的老师确实是执行命令的，问题就在于它没有人性，可能平时就嚣张跋扈惯了。假如它枪口抬高一寸，事情不会闹得这么大，引起国际社会关注。
+>
+> 👹
+
+**Quote** · <https://x.com/i/status/2131353564706435127>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZS-EY1XQAANBTR.jpg>
+
+**Quoted post** · @Kenntnis22
+
+<!-- radar-text quote_post.text -->
+> 洛阳纸贵，滑县米贵😂
+>
+> 学生吃两碗米饭，构成“重大违纪”🤯
+>
+> 滑县米贵会不会成为新成语专门用来形容你想象不到的荒唐❓🤔 https://t.co/EicIZqFdc4
+
+**Links** · <https://t.co/EicIZqFdc4>
+
+**Media** · <https://video.twimg.com/amplify_video/2131353500281946112/vid/avc1/720x1280/PKlIbp6LRmSHQoJc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131353500281946112/img/Epkjvzoq1Nyd4Ltw.jpg>
+
 ## [@erain · 2026-12-12T05:43:06+00:00](<https://x.com/i/status/2131625871379165374>)
 
 <!-- radar-post {"author":{"handle":"erain","id":"17693738","name":"浑身是宝大熊猫"},"kind":"repost","link_card":{"title":"谷歌10年","url":"https://blog.yiyu.me/2026/12/12/10years-at-google/"},"links":["https://blog.yiyu.me/2026/12/12/10years-at-google/","https://t.co/OazbzwsyL1"],"post_id":"2131625871379165374","post_url":"https://x.com/i/status/2131625871379165374","posted_at":"2026-12-12T05:43:06+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -190935,6 +191015,46 @@
 > 个人观点。
 
 **Reposted by** @dotey · repost time unknown
+
+## [@Kenntnis22 · 2026-12-12T11:08:56+00:00](<https://x.com/i/status/2131707871775662250>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":136.174,"format":"video/mp4","height":1080,"id":"2131707505025634304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131707505025634304/img/RfSYd6mJ911vvTVO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131707505025634304/vid/avc1/1920x1080/TkyI8MQwNAl2ryma.mp4","width":1920}],"post_id":"2131707871775662250","post_url":"https://x.com/i/status/2131707871775662250","posted_at":"2026-12-12T11:08:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/BPPzysAncq"],"media":[{"duration":44.837,"format":"video/mp4","height":1920,"id":"2131518636992901120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4","width":1080}],"post_id":"2131598667777761373","post_url":"https://x.com/i/status/2131598667777761373","posted_at":"2026-12-12T03:55:00+00:00"},"quotes":"https://x.com/i/status/2131598667777761373","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 好麻麻，给不称职的家庭教育做表率🫡
+>
+> 佐治亚州一位黑人妈妈Shemeika Miller（五个孩子的妈妈）因儿子玩火引发火灾报警，要求警察用“老派”方式教训儿子。
+>
+> 她8岁儿子偷拿了爸爸打火机，在树林里引发火灾。她报了警，明确要求警察给儿子上手铐、关巡逻车、送到看守所，吓唬他，要他道歉并听妈妈话。
+>
+> 儿子一开始在朋友面前装硬汉，但后来哭了。妈妈表示，让警察抓比自己生气动手打他更好。她主张回归老派教育，讲规矩，让孩子为自己行为负责，但也表示明确支持打屁股。
+>
+> 事后她表示儿子行为有所改善。
+>
+> 我相信，有这样负责任的妈妈，将来她的子女长大以后不会犯罪，而且会成为对社会负责任的好人🫡
+>
+> 这个妈妈讲话很幽默，近期在网上爆火🔥希望这样的好妈妈多一点🫡
+>
+> 不管什么肤色、人种，子女犯罪都跟失败的家庭教育有关系。会生不会养、不管教自己子女的都是畜生。
+
+**Quote** · <https://x.com/i/status/2131598667777761373>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131707505025634304/vid/avc1/1920x1080/TkyI8MQwNAl2ryma.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131707505025634304/img/RfSYd6mJ911vvTVO.jpg>
+
+**Quoted post** · @Kenntnis22
+
+<!-- radar-text quote_post.text -->
+> 给视频中的黑人麻麻👩大大地点一个赞👍
+>
+> 她的儿子偷了店主的钱，她把儿子送去惩戒所，自己亲自来赔付店主损失。有这样的麻麻，她的儿子将来一定会改过自新做个好人👍
+>
+> 她是所有家长都的学习榜样🫶别特么护犊子，明明错了还死不承认，动不动就装受害者。 https://t.co/BPPzysAncq
+
+**Links** · <https://t.co/BPPzysAncq>
+
+**Media** · <https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
