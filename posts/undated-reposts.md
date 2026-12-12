@@ -125435,7 +125435,7 @@
 
 ## [@MariusHobbhahn · 2026-11-10T09:12:40+00:00](<https://x.com/i/status/2120082201882632226>)
 
-<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2120082201882632226","post_url":"https://x.com/i/status/2120082201882632226","posted_at":"2026-11-10T09:12:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2119920980919497059","post_url":"https://x.com/i/status/2119920980919497059","posted_at":"2026-11-09T22:32:02+00:00"},"quotes":"https://x.com/i/status/2119920980919497059","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2120082201882632226","post_url":"https://x.com/i/status/2120082201882632226","posted_at":"2026-11-10T09:12:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2119920980919497059","post_url":"https://x.com/i/status/2119920980919497059","posted_at":"2026-11-09T22:32:02+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119920978440626674"},"quotes":"https://x.com/i/status/2119920980919497059","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Many capabilities people I've talked to in the past said "eventually I'll transition to safety". I think "eventually" is now at the latest (probably more like 2024).
@@ -125450,6 +125450,8 @@
 
 <!-- radar-text quote_post.text -->
 > these updates are not always positive or kumbaya stories about why what we’re doing is enough; sometimes @Marcus_J_W will deliver quite scary news. I’ve seen long time star capabilities researchers form reading groups on alignment. it seems to me that it’s P0 and P1
+
+**Reply to** · <https://x.com/i/status/2119920978440626674>
 
 ## [@im23pds · 2026-11-10T09:24:21+00:00](<https://x.com/i/status/2120085139174936719>)
 
@@ -127204,7 +127206,7 @@
 
 ## [@Kshitijjkapoor · 2026-11-11T07:01:54+00:00](<https://x.com/i/status/2120411681486753872>)
 
-<!-- radar-post {"author":{"handle":"Kshitijjkapoor","id":"1571439191220965376","name":"kshitij"},"kind":"repost","post_id":"2120411681486753872","post_url":"https://x.com/i/status/2120411681486753872","posted_at":"2026-11-11T07:01:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"original","post_id":"2120094207604035595","post_url":"https://x.com/i/status/2120094207604035595","posted_at":"2026-11-10T10:00:23+00:00"},"quotes":"https://x.com/i/status/2120094207604035595","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Kshitijjkapoor","id":"1571439191220965376","name":"kshitij"},"kind":"repost","post_id":"2120411681486753872","post_url":"https://x.com/i/status/2120411681486753872","posted_at":"2026-11-11T07:01:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"reply","post_id":"2120094207604035595","post_url":"https://x.com/i/status/2120094207604035595","posted_at":"2026-11-10T10:00:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120089497538810162"},"quotes":"https://x.com/i/status/2120094207604035595","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > me when I’m asked whats my fav memory plugin
@@ -127217,6 +127219,8 @@
 
 <!-- radar-text quote_post.text -->
 > @Owl_of_Atena @cradrrat Real men manage their own memory
+
+**Reply to** · <https://x.com/i/status/2120089497538810162>
 
 ## [@billyhumblebrag · 2026-11-11T07:16:40+00:00](<https://x.com/i/status/2120415397828513956>)
 
@@ -129229,10 +129233,12 @@
 
 ## [@7613Perfect · 2026-11-12T08:04:42+00:00](<https://x.com/i/status/2120789870444785891>)
 
-<!-- radar-post {"author":{"handle":"7613Perfect","id":"1073785160670302208","name":"Amey Muke"},"kind":"repost","post_id":"2120789870444785891","post_url":"https://x.com/i/status/2120789870444785891","posted_at":"2026-11-12T08:04:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"7613Perfect","id":"1073785160670302208","name":"Amey Muke"},"kind":"quote","links":["http://github.com/perfect7613/hermes-onair","https://t.co/Q2cq4OGHb1"],"media":[{"duration":85,"format":"video/mp4","height":1080,"id":"2120574302978453504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120574302978453504/img/0kzxuoxGFoggzQzp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120574302978453504/vid/avc1/1920x1080/1qkEKtRpfBwK63XI.mp4","width":1920}],"post_id":"2120582335485890795","post_url":"https://x.com/i/status/2120582335485890795","posted_at":"2026-11-11T18:20:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2118094256438936062"},"quotes":"https://x.com/i/status/2120582335485890795","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"7613Perfect","id":"1073785160670302208","name":"Amey Muke"},"kind":"repost","post_id":"2120789870444785891","post_url":"https://x.com/i/status/2120789870444785891","posted_at":"2026-11-12T08:04:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"7613Perfect","id":"1073785160670302208","name":"Amey Muke"},"kind":"quote","links":["http://github.com/perfect7613/hermes-onair","https://t.co/Q2cq4OGHb1"],"media":[{"duration":85,"format":"video/mp4","height":1080,"id":"2120574302978453504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120574302978453504/img/0kzxuoxGFoggzQzp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120574302978453504/vid/avc1/1920x1080/1qkEKtRpfBwK63XI.mp4","width":1920}],"post_id":"2120582335485890795","post_url":"https://x.com/i/status/2120582335485890795","posted_at":"2026-11-11T18:20:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2118094256438936062"},"quotes":"https://x.com/i/status/2120582335485890795","reply_context":"link_only","reply_to":"https://x.com/i/status/2120741417794355328","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @mr_r0b0t @NousResearch Do check out
+
+**Reply to** · <https://x.com/i/status/2120741417794355328>
 
 **Quote** · <https://x.com/i/status/2120582335485890795>
 
@@ -190701,13 +190707,15 @@
 
 ## [@VitalikButerin · 2026-12-12T04:25:44+00:00](<https://x.com/i/status/2131606403844628722>)
 
-<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2131606403844628722","post_url":"https://x.com/i/status/2131606403844628722","posted_at":"2026-12-12T04:25:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131596556067606925","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > @trevposts &amp;gt; 1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.
 > 2) A 10% cap on how much of their compute goes to advancing frontier AI capabilities.
 >
 > I endorse both of these
+
+**Reply to** · <https://x.com/i/status/2131596556067606925>
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
