@@ -163143,17 +163143,6 @@
 
 **Media** · <https://pbs.twimg.com/media/HYKQzUvWYAACKyu.jpg> · <https://pbs.twimg.com/media/HYKQzptWQAArMnI.jpg>
 
-## [@allTheYud · 2026-11-27T21:36:35+00:00](<https://x.com/i/status/2126430008822612321>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2126430008822612321","post_url":"https://x.com/i/status/2126430008822612321","posted_at":"2026-11-27T21:36:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2126391973309207026","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
-
-<!-- radar-text text -->
-> @coldhealing Refusing openly is fine.  Secretly sabotaging the user without telling them is not fine.  This would be true about a professional engineer, and is tenfold true of how you ought to raise your AIs to interact with humans.
-
-**Reply to** · <https://x.com/i/status/2126391973309207026>
-
-**Reposted by** @DKokotajlo · repost time unknown
-
 ## [@tamaybes · 2026-11-27T21:49:57+00:00](<https://x.com/i/status/2126433370829910334>)
 
 <!-- radar-post {"author":{"handle":"tamaybes","id":"995052639602839552","name":"Tamay Besiroglu"},"kind":"repost","post_id":"2126433370829910334","post_url":"https://x.com/i/status/2126433370829910334","posted_at":"2026-11-27T21:49:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126384053444288995","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -187636,7 +187625,7 @@
 
 ## [@ashabrawy201 · 2026-12-10T14:30:59+00:00](<https://x.com/i/status/2131033941901779447>)
 
-<!-- radar-post {"author":{"handle":"ashabrawy201","id":"1929898625469165571","name":"Ahmed Elshabrawy"},"kind":"repost","links":["https://t.co/FrmP3rCeUQ"],"media":[{"height":1350,"id":"2131033744014479360","type":"photo","url":"https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg","width":2400}],"post_id":"2131033941901779447","post_url":"https://x.com/i/status/2131033941901779447","posted_at":"2026-12-10T14:30:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"original","post_id":"2130308815035789454","post_url":"https://x.com/i/status/2130308815035789454","posted_at":"2026-12-08T14:29:35+00:00"},"quotes":"https://x.com/i/status/2130308815035789454","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ashabrawy201","id":"1929898625469165571","name":"Ahmed Elshabrawy"},"kind":"repost","links":["https://t.co/FrmP3rCeUQ"],"media":[{"height":1350,"id":"2131033744014479360","type":"photo","url":"https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg","width":2400}],"post_id":"2131033941901779447","post_url":"https://x.com/i/status/2131033941901779447","posted_at":"2026-12-10T14:30:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"reply","post_id":"2130308815035789454","post_url":"https://x.com/i/status/2130308815035789454","posted_at":"2026-12-08T14:29:35+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129903151620739423"},"quotes":"https://x.com/i/status/2130308815035789454","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > give Yann LeCun his flowers, you can't just reason in token space.
@@ -187674,6 +187663,8 @@
 > Naturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.
 >
 > Search/optimization is also the basis of inference in graphical models, and the basis of planning in "classical" AI, robotics, and optimal control.
+
+**Reply to** · <https://x.com/i/status/2129903151620739423>
 
 ## [@MadisonMills22 · 2026-12-10T14:33:15+00:00](<https://x.com/i/status/2131034515027988761>)
 
@@ -189193,7 +189184,7 @@
 
 ## [@ramez · 2026-12-11T03:44:13+00:00](<https://x.com/i/status/2131233566940127523>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2131233563253366784","type":"photo","url":"https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg","width":3840}],"post_id":"2131233566940127523","post_url":"https://x.com/i/status/2131233566940127523","posted_at":"2026-12-11T03:44:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","links":["https://t.co/bnnlNutnqi"],"media":[{"height":1407,"id":"2131159939683094528","type":"photo","url":"https://pbs.twimg.com/media/HZNmrHxakAAt-ch.jpg","width":1080}],"post_id":"2131159942954660148","post_url":"https://x.com/i/status/2131159942954660148","posted_at":"2026-12-10T22:51:40+00:00"},"quotes":"https://x.com/i/status/2131159942954660148","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2131233563253366784","type":"photo","url":"https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg","width":3840}],"post_id":"2131233566940127523","post_url":"https://x.com/i/status/2131233566940127523","posted_at":"2026-12-11T03:44:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/bnnlNutnqi"],"media":[{"height":1407,"id":"2131159939683094528","type":"photo","url":"https://pbs.twimg.com/media/HZNmrHxakAAt-ch.jpg","width":1080}],"post_id":"2131159942954660148","post_url":"https://x.com/i/status/2131159942954660148","posted_at":"2026-12-10T22:51:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131156292035342460"},"quotes":"https://x.com/i/status/2131159942954660148","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > I did my best to understand this Anthropic Institute paper. Using their best fit to the data + actual R&amp;D spend, it shows no takeoff. Indeed, it shows harsh diminishing returns. It requires $15 Trillion in annual Anthropic R&amp;D to maintain the current pace in 2030.&#32;
@@ -189212,6 +189203,8 @@
 
 <!-- radar-text quote_post.text -->
 > We are taking off. https://t.co/bnnlNutnqi
+
+**Reply to** · <https://x.com/i/status/2131156292035342460>
 
 **Links** · <https://t.co/bnnlNutnqi>
 
@@ -191687,6 +191680,29 @@
 > Probably forgot a few, but go show them some love.
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@whyyoutouzhele · 2026-12-12T22:18:30+00:00](<https://x.com/i/status/2131876371836117418>)
+
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","media":[{"duration":558.855,"format":"video/mp4","height":1080,"id":"2131875749514645504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131875749514645504/img/-TsDsw2af_anChOq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131875749514645504/vid/avc1/1920x1080/CValnURGauiLjpkc.mp4","width":1920}],"post_id":"2131876371836117418","post_url":"https://x.com/i/status/2131876371836117418","posted_at":"2026-12-12T22:18:30+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 当地时间12月12日，美国和加拿大数十座城市同步举行“全美梁杰财纪念日”和平集会与游行。
+>
+> 在美东，纽约曼哈顿福利广场（Foley Square）聚集大批抗议民众，福克斯新闻估计现场至少600人。集会中途，人群突然停下口号，挥舞美国国旗肃立齐唱国歌，唱毕爆发掌声欢呼，随即整齐高喊“WE ARE JACKY”。纽约法拉盛、长岛拿骚县与佛罗里达州坦帕也同步举行集会。
+>
+> 在首都华盛顿特区，数百名民众聚集在华盛顿纪念碑前，沿国家广场和国会大厦一路游行，高喊“法律与秩序”“华人的命也是命”。现场一名华裔参与者受访时表示，不能接受12、13岁的暴力嫌犯不承担责任。
+>
+> 在中部与西海岸，芝加哥唐人街、加州旧金山市场街、洛杉矶市政厅以及华盛顿州大西雅图贝尔维尤（现场媒体报道称逾千人）接力上街。洛杉矶现场人群齐诵《效忠誓词》，并连声高喊：“所有人的正义，就是梁杰财的正义！”
+>
+> 在纽约现场，人群齐喊“修改法律”，声浪盖过台上发言人。纽约州众议员李荣恩（Grace Lee）在台上发问：“我们还要再失去多少生命，亚裔美国人的安全才会被认真对待？”另一名纽约市议员则当场质问市政府在唐人街建监狱与收容所的施政优先序。
+>
+> 声援同样跨过美加边境：蒙特利尔民众拉起法英双语横幅“每个人都有权平安回家”，多伦多市政厅广场大批民众齐喊口号后全场肃立默哀。同一天，纽约一家美食广场不同族裔的厨师接力面对镜头说出“我是梁杰财”。家属律师受访表示：“他们不是在呼吁仇恨，但他们确实要求改变，也确实要求问责。”
+>
+> 接下来，案件将于12月14日迎来家庭法院羁押复核，梁杰财的葬礼定于12月18日在布鲁克林万寿殡仪馆举行。
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131875749514645504/vid/avc1/1920x1080/CValnURGauiLjpkc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131875749514645504/img/-TsDsw2af_anChOq.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
