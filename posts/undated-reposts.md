@@ -189872,6 +189872,15 @@
 >
 > What we want to do is activate that evolved cheater-detection module humans have. Make them fear getting screwed over.
 
+## [@clavicular · 2026-12-11T21:17:02+00:00](<https://x.com/i/status/2131498515415355899>)
+
+<!-- radar-post {"author":{"handle":"clavicular","id":"1917648334254170112","name":"Clavicular"},"kind":"repost","post_id":"2131498515415355899","post_url":"https://x.com/i/status/2131498515415355899","posted_at":"2026-12-11T21:17:02+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Can confirm 6.3 is an amazing model. Well done OpenAI.
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@szuljq · 2026-12-12T04:13:38+00:00](<https://x.com/i/status/2131603358427549756>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","post_id":"2131603358427549756","post_url":"https://x.com/i/status/2131603358427549756","posted_at":"2026-12-12T04:13:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"changchuan888","id":"2027925365415677959","name":"王长川"},"kind":"original","links":["https://t.co/yRUWxjpOSu"],"media":[{"duration":18.033,"format":"video/mp4","height":1350,"id":"2131517206521413632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131517206521413632/img/Gipt245upZbZRthx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131517206521413632/vid/avc1/1080x1350/xJWNVvw87jr176MP.mp4","width":1080}],"post_id":"2131559849469329827","post_url":"https://x.com/i/status/2131559849469329827","posted_at":"2026-12-12T01:20:45+00:00"},"quotes":"https://x.com/i/status/2131559849469329827","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
