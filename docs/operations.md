@@ -76,6 +76,10 @@ retry state and DA09 working snapshots stay with the producer.
 Install `systemd/epistemic-radar-corpus.timer` in the user systemd directory.
 It waits two minutes after each publish run finishes before starting the next
 one. Each run commits changed archive files and pushes unpublished commits.
+The publisher replaces only changed files. After verifying the remote commit,
+it asks Git to pack loose objects in the private local checkout when the
+count reaches 512. Git drops redundant loose copies on a later maintenance
+pass. The task runs under the same publication lock.
 
 The publish scope combines `radar-watch-keys.txt` with the optional
 `radar-extra-watch-keys.txt` under `~/.config/telegram-archive-bot/`. A line

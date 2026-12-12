@@ -44,3 +44,7 @@ if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
   git push origin HEAD:refs/heads/main
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+
+# Pack repeated Markdown revisions locally after remote verification.
+git -c maintenance.loose-objects.auto=512 -c pack.threads=2 -c pack.windowMemory=128m \
+  maintenance run --auto --task=loose-objects
