@@ -191588,6 +191588,16 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>
 
+## [@kalomaze · 2026-12-12T18:11:47+00:00](<https://x.com/i/status/2131814287010415038>)
+
+<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> its a good model. its a very very good model. terrifyingly, it's still kinda clear that they undersaturated the thing during post training.
+> more beautifully, it absolutely /is/ chock full of whimsy and delight when doing ~literally anything, exactly as people say
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@macncrash · 2026-12-12T19:51:57+00:00](<https://x.com/i/status/2131839491795218689>)
 
 <!-- radar-post {"author":{"handle":"macncrash","id":"2055326963791757312","name":"Joshua"},"kind":"repost","links":["https://t.co/ncz5Tg6n8i"],"media":[{"height":1980,"id":"2131839302476627968","type":"photo","url":"https://pbs.twimg.com/media/HZXQjPZWAAA4wll.jpg","width":3138}],"post_id":"2131839491795218689","post_url":"https://x.com/i/status/2131839491795218689","posted_at":"2026-12-12T19:51:57+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -191600,6 +191610,23 @@
 **Links** · <https://t.co/ncz5Tg6n8i>
 
 **Media** · <https://pbs.twimg.com/media/HZXQjPZWAAA4wll.jpg>
+
+## [@wikiwayne · 2026-12-12T20:01:00+00:00](<https://x.com/i/status/2131841769901863042>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":47,"format":"video/mp4","height":720,"id":"2131492169781276672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131492169781276672/img/jndZtFfX7pvMu_DC.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131492169781276672/vid/avc1/1280x720/Sssft9YQO2p6EGN_.mp4","width":1280}],"post_id":"2131841769901863042","post_url":"https://x.com/i/status/2131841769901863042","posted_at":"2026-12-12T20:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 100 rounds of a local model refining one Helm's Deep battle diorama, with @0xBakeer's HC-Cascade v4.0 doing the work.
+>
+> 68 changes kept, 32 reverted, 0 crashes. The final build passes with 0 errors, all 8 parts and about 65K triangles.
+>
+> What it never landed: the Hornburg gate shudder, the defenders' animation and the atmosphere animation. 0 of 5 tries kept on each.
+>
+> What would you have it fix in round 101?
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131492169781276672/vid/avc1/1280x720/Sssft9YQO2p6EGN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131492169781276672/img/jndZtFfX7pvMu_DC.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
