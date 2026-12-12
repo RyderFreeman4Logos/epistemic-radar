@@ -515,10 +515,12 @@
 
 ## [@FrDylanSchrader · 2022-01-14T17:34:21+00:00](<https://x.com/i/status/1482043422672396290>)
 
-<!-- radar-post {"author":{"handle":"FrDylanSchrader","id":"3620629457","name":"Fr Dylan Schrader"},"kind":"repost","post_id":"1482043422672396290","post_url":"https://x.com/i/status/1482043422672396290","posted_at":"2022-01-14T17:34:21+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"FrDylanSchrader","id":"3620629457","name":"Fr Dylan Schrader"},"kind":"repost","post_id":"1482043422672396290","post_url":"https://x.com/i/status/1482043422672396290","posted_at":"2022-01-14T17:34:21+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/1482041409037287428","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Not just a nice thing to say; it's metaphysically warranted. Goodness is a property of being as such. Evil is a privation. The privation can't be primary because it has to be the privation *of something*. So hatred of sin depends on the more basic love of goodness.
+
+**Reply to** · <https://x.com/i/status/1482041409037287428>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -4567,10 +4569,12 @@
 
 ## [@PrinceMelethron · 2023-05-24T15:49:23+00:00](<https://x.com/i/status/1661399000149381120>)
 
-<!-- radar-post {"author":{"handle":"PrinceMelethron","id":"772543867304480773","name":"Prince Melethron Quínëopelë"},"kind":"repost","post_id":"1661399000149381120","post_url":"https://x.com/i/status/1661399000149381120","posted_at":"2023-05-24T15:49:23+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"PrinceMelethron","id":"772543867304480773","name":"Prince Melethron Quínëopelë"},"kind":"repost","post_id":"1661399000149381120","post_url":"https://x.com/i/status/1661399000149381120","posted_at":"2023-05-24T15:49:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1661394271235178503","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > @Texian_Liberty I think the problems of libertarianism can be avoided if it were to be reformulated into the idea that just war principles apply to domestic political conflict and that the laws of economics apply to the production of justice and the common good.
+
+**Reply to** · <https://x.com/i/status/1661394271235178503>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -5104,12 +5108,14 @@
 
 ## [@AlexSpieldenner · 2023-07-17T23:04:21+00:00](<https://x.com/i/status/1681077408424681472>)
 
-<!-- radar-post {"author":{"handle":"AlexSpieldenner","id":"1338967748286836737","name":"Alex Spieldenner"},"kind":"repost","post_id":"1681077408424681472","post_url":"https://x.com/i/status/1681077408424681472","posted_at":"2023-07-17T23:04:21+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"AlexSpieldenner","id":"1338967748286836737","name":"Alex Spieldenner"},"kind":"repost","post_id":"1681077408424681472","post_url":"https://x.com/i/status/1681077408424681472","posted_at":"2023-07-17T23:04:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1681077407271272448","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Murder for sure, right? But what if murdering an innocent man was the only way to keep nuclear war from starting?&#32;
 >
 > If your measure for ethics is "the results are always comfortable for me," then your ethics are wrong.
+
+**Reply to** · <https://x.com/i/status/1681077407271272448>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -5249,10 +5255,12 @@
 
 ## [@ClassicalTheis · 2023-07-26T03:31:24+00:00](<https://x.com/i/status/1684043715462189056>)
 
-<!-- radar-post {"author":{"handle":"ClassicalTheis","id":"92844900","name":"Classical Theist ✠"},"kind":"repost","post_id":"1684043715462189056","post_url":"https://x.com/i/status/1684043715462189056","posted_at":"2023-07-26T03:31:24+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"ClassicalTheis","id":"92844900","name":"Classical Theist ✠"},"kind":"repost","post_id":"1684043715462189056","post_url":"https://x.com/i/status/1684043715462189056","posted_at":"2023-07-26T03:31:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1684043713150943233","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > What they’re looking for in a theory of everything is a derivation of complexity from simplicity. If they followed this line of thought to its conclusion, however, they would realize that simplicity is more mysterious than they realize and that God is to be found at its heart
+
+**Reply to** · <https://x.com/i/status/1684043713150943233>
 
 **Reposted by** @nullchinchilla · repost time unknown
 
@@ -73698,12 +73706,14 @@
 
 ## [@suoda1985 · 2026-09-03T17:10:09+00:00](<https://x.com/i/status/2095559986965356719>)
 
-<!-- radar-post {"author":{"handle":"suoda1985","id":"1286693132","name":"石剑辉"},"kind":"repost","post_id":"2095559986965356719","post_url":"https://x.com/i/status/2095559986965356719","posted_at":"2026-09-03T17:10:09+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
+<!-- radar-post {"author":{"handle":"suoda1985","id":"1286693132","name":"石剑辉"},"kind":"repost","post_id":"2095559986965356719","post_url":"https://x.com/i/status/2095559986965356719","posted_at":"2026-09-03T17:10:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095309282183123057","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
 
 <!-- radar-text text -->
 > - 帖子核心观点是：王吉舟参选列治文市议员、试图跨群体团结华人选民，中共白区党/统战介入是大概率事件。
 > - 沈认为他既不想放弃共产党相关支持，又想同时争取法轮功等反共力量，这种“两边都要”会让他吃人嘴短。
 > - 统战动员力强，可能帮他拿下市议会，但很难再往上走，且中共未必能完全控制这类华裔议员。
+
+**Reply to** · <https://x.com/i/status/2095309282183123057>
 
 **Reposted by** @Terenceshen · repost time unknown
 
