@@ -192373,6 +192373,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg>
 
+## [@Brusco_RL · 2026-12-13T13:06:53+00:00](<https://x.com/i/status/2132099942974177559>)
+
+<!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","links":["https://t.co/xYj2iIerI8"],"media":[{"duration":10.133,"format":"video/mp4","height":1920,"id":"2132097759926796288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4","width":1080}],"post_id":"2132099942974177559","post_url":"https://x.com/i/status/2132099942974177559","posted_at":"2026-12-13T13:06:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> The split-S line that won us the final. Fully autonomous, quarter speed #aigp https://t.co/xYj2iIerI8
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/xYj2iIerI8>
+
+**Media** · <https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg>
+
 ## [@andrewmichaelio · 2026-12-13T13:37:00+00:00](<https://x.com/i/status/2132107520923644036>)
 
 <!-- radar-post {"author":{"handle":"andrewmichaelio","id":"1641862247340298240","name":"Andrew"},"kind":"repost","links":["https://t.co/nSWgcbMhEh"],"media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2132051318277656576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132051318277656576/img/lRt4Vhgq05gLqPnm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132051318277656576/vid/avc1/1920x1080/ehusx5g8o2XOaqRy.mp4","width":1920}],"post_id":"2132107520923644036","post_url":"https://x.com/i/status/2132107520923644036","posted_at":"2026-12-13T13:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
