@@ -192158,6 +192158,17 @@
 
 **Media** · <https://pbs.twimg.com/media/HZYypWCWQAEM81O.jpg>
 
+## [@jaesonbooker · 2026-12-13T04:11:30+00:00](<https://x.com/i/status/2131965210311512554>)
+
+<!-- radar-post {"author":{"handle":"jaesonbooker","id":"823044304155226112","name":"Jaeson Booker"},"kind":"repost","post_id":"2131965210311512554","post_url":"https://x.com/i/status/2131965210311512554","posted_at":"2026-12-13T04:11:30+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131536136107413654","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> My hot take is no private company should be allowed to build the capacity to topple the US government, regardless of whether or not they pinky-promise not to do that.
+
+**Quote** · <https://x.com/i/status/2131536136107413654>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
