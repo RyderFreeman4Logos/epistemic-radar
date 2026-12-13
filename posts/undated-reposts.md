@@ -191384,6 +191384,19 @@
 
 **Quote** · <https://x.com/i/status/2131305876560769443>
 
+## [@CuiMao · 2026-12-12T10:51:13+00:00](<https://x.com/i/status/2131703415290188218>)
+
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","links":["https://t.co/cydm8hqYk6"],"media":[{"duration":90.046,"format":"video/mp4","height":3320,"id":"2131701888206921728","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131701888206921728/img/ni2OOfeR61I9FPU-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131701888206921728/vid/avc1/1920x3320/isN5NNLmfqxscANH.mp4","width":1920}],"post_id":"2131703415290188218","post_url":"https://x.com/i/status/2131703415290188218","posted_at":"2026-12-12T10:51:13+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 花费了我6个小时，我复刻了GTA6 的宣传片。通过我这个视频你可以直观的了解GPT 6.3 建模强大的实力。 @OpenAIDevs https://t.co/cydm8hqYk6
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/cydm8hqYk6>
+
+**Media** · <https://video.twimg.com/amplify_video/2131701888206921728/vid/avc1/1920x3320/isN5NNLmfqxscANH.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131701888206921728/img/ni2OOfeR61I9FPU-.jpg>
+
 ## [@Kenntnis22 · 2026-12-12T11:08:56+00:00](<https://x.com/i/status/2131707871775662250>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":136.174,"format":"video/mp4","height":1080,"id":"2131707505025634304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131707505025634304/img/RfSYd6mJ911vvTVO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131707505025634304/vid/avc1/1920x1080/TkyI8MQwNAl2ryma.mp4","width":1920}],"post_id":"2131707871775662250","post_url":"https://x.com/i/status/2131707871775662250","posted_at":"2026-12-12T11:08:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/BPPzysAncq"],"media":[{"duration":44.837,"format":"video/mp4","height":1920,"id":"2131518636992901120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131518636992901120/img/QQLG0Coyqs7MbtIW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131518636992901120/vid/avc1/1080x1920/_g5swYSHMADR2xyM.mp4","width":1080}],"post_id":"2131598667777761373","post_url":"https://x.com/i/status/2131598667777761373","posted_at":"2026-12-12T03:55:00+00:00"},"quotes":"https://x.com/i/status/2131598667777761373","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -191548,6 +191561,47 @@
 **Reposted by** @geleilaoshi · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZV4kDXXEAASPzd.jpg> · <https://pbs.twimg.com/media/HZV4kDVXkAAPqJr.jpg> · <https://pbs.twimg.com/media/HZV4kDXWwAAGzPg.jpg>
+
+## [@leaf_sanren · 2026-12-12T13:31:35+00:00](<https://x.com/i/status/2131743769091535250>)
+
+<!-- radar-post {"author":{"handle":"leaf_sanren","id":"1988444203224076288","name":"Leaf Yeah!"},"kind":"repost","media":[{"duration":52.009,"format":"video/mp4","height":1080,"id":"2131742125012496384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131742125012496384/img/r2y_iB7g7YgQnua1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131742125012496384/vid/avc1/1080x1080/6QLXBEauuqp9UGOW.mp4","width":1080}],"post_id":"2131743769091535250","post_url":"https://x.com/i/status/2131743769091535250","posted_at":"2026-12-12T13:31:35+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-12T12:27:25.000Z","id":"2131718350426537984","modified_at":"2026-12-12T12:27:25.000Z","title":"不买显卡，老电脑也能渲 3D 大片：GPT-6.3 低成本出片 4 招（附可复制指令）"},"author":{"handle":"leaf_sanren","id":"1988444203224076288","name":"Leaf Yeah!"},"kind":"original","links":["https://t.co/nlD9sgJG7g","https://x.com/i/article/2131718350426537984"],"post_id":"2131727622367527327","post_url":"https://x.com/i/status/2131727622367527327","posted_at":"2026-12-12T12:27:25+00:00"},"quotes":"https://x.com/i/status/2131727622367527327","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 💥炸裂！！让 GPT-6.3 Astra 逐帧拆解《花少2》最经典的 52 秒修罗场 ！！！😮
+>
+> Astra 6.3 这次原生支持直读音视频，能同时盯住语气、眼神、小动作和画面节奏。
+>
+> 52 秒原片直接喂给它，我用的提示词（直接丢原片给 Codex CLI 跑）👍：
+>
+> 「请分析这段视频的音频和画面，逐镜头追踪人物的微表情、眼神和小动作，输出一个 1:1 方形（1080×1080）的全中文情绪追踪视频：
+> 1. 样式：深色星空外框 + 苹果白圆角大卡片，上半区放原片（右上角带表情追踪时间戳），画白色折线精准指向人物的眼睛、嘴角或手部动作并配短标签。
+> 2. 中间信息栏：左侧放当前人物情绪图标、姓名和状态词，中间用 2 行白描中文写清这一秒发生了什么。
+> 3. 底部情绪区：用平滑堆叠面积图实时展示近 6 秒各情绪时长占比，底部时间刻度保持清晰不重叠。
+> 4. 全程保留原片无损原声，渲染完成后自动抽帧自检排版和指向锚点。」
+>
+> 感谢 @Tao100086 的样式灵感，这个卡片呈现真的太干净了！！
+
+**Quote** · <https://x.com/i/status/2131727622367527327>
+
+**Reposted by** @dotey · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131742125012496384/vid/avc1/1080x1080/6QLXBEauuqp9UGOW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131742125012496384/img/r2y_iB7g7YgQnua1.jpg>
+
+**Quoted post** · @leaf_sanren
+
+<!-- radar-text quote_post.text -->
+> 😮 GPT-6.3 的 3D 刷屏了！！🎉
+> 但！我的 6 年老 Intel Mac 渲一帧要 2 分钟 😅
+> 不想花 两三万买显卡！！就试试抠门叶师傅这 4 条低成本的路子！！
+> 每招都附一键复制的指令👇 https://t.co/nlD9sgJG7g
+
+**Links** · <https://t.co/nlD9sgJG7g> · <https://x.com/i/article/2131718350426537984>
+
+**Article** · 不买显卡，老电脑也能渲 3D 大片：GPT-6.3 低成本出片 4 招（附可复制指令）
+
+<!-- radar-text quote_post.article.preview_text -->
+> GPT-6.3 Astra 发布第一天，卡兹克让它花两个小时，用 Blender 做出《流浪地球 2》的太空电梯。
+> 看完我也想做一条，可我这台 6 年的 Intel Mac，渲 1 分钟的 1080P 要跑 4 天 4 夜。想快就得买顶配显卡：二手英伟达
 
 ## [@Khazix0918 · 2026-12-12T13:31:36+00:00](<https://x.com/i/status/2131743773319475518>)
 
