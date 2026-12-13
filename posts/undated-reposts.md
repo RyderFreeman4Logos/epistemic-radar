@@ -160072,7 +160072,7 @@
 
 ## [@bomberfish77 · 2026-11-26T04:02:58+00:00](<https://x.com/i/status/2125802467795279895>)
 
-<!-- radar-post {"author":{"handle":"bomberfish77","id":"1653131770844393473","name":"bomberfish"},"kind":"repost","links":["https://nc.athena.bomberfish.ca/index.php/s/XeCqiZ42qGCtpMx","https://t.co/i5NFxGxTgv"],"post_id":"2125802467795279895","post_url":"https://x.com/i/status/2125802467795279895","posted_at":"2026-11-26T04:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RKRigney","id":"281705101","name":"Ryan K. Rigney"},"kind":"reply","post_id":"2125783197694763432","post_url":"https://x.com/i/status/2125783197694763432","posted_at":"2026-11-26T02:46:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125692581602295866"},"quotes":"https://x.com/i/status/2125783197694763432","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"bomberfish77","id":"1653131770844393473","name":"bomberfish?"},"kind":"repost","links":["https://nc.athena.bomberfish.ca/index.php/s/XeCqiZ42qGCtpMx","https://t.co/i5NFxGxTgv"],"post_id":"2125802467795279895","post_url":"https://x.com/i/status/2125802467795279895","posted_at":"2026-11-26T04:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RKRigney","id":"281705101","name":"Ryan K. Rigney"},"kind":"reply","post_id":"2125783197694763432","post_url":"https://x.com/i/status/2125783197694763432","posted_at":"2026-11-26T02:46:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125692581602295866"},"quotes":"https://x.com/i/status/2125783197694763432","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > anywhos
@@ -192014,6 +192014,22 @@
 **Links** · <https://t.co/bGrgldzxjU>
 
 **Media** · <https://video.twimg.com/amplify_video/2131893096421920768/vid/avc1/3840x2160/KHMUpDhbToisC71q.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131893096421920768/img/sXs8xFz1CNCsyP6G.jpg>
+
+## [@saphisaphisaphi · 2026-12-12T23:30:17+00:00](<https://x.com/i/status/2131894439924859127>)
+
+<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"original","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> you would tremble in fear if you heard how i talk about my computer
+
+**Quote** · <https://x.com/i/status/2131595984685654451>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Quoted post** · @yaBaneladgaM
+
+<!-- radar-text quote_post.text -->
+> @nikki_pwls She’s admitted to being a technophile in one of her songs, like she has sexual fantasies about her computer
 
 ## [@allTheYud · 2026-12-12T23:37:11+00:00](<https://x.com/i/status/2131896176077340847>)
 
