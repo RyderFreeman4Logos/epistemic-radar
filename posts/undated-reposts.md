@@ -192118,6 +192118,35 @@
 
 **Reposted by** @willdepue · repost time unknown
 
+## [@Lily4Liberty · 2026-12-13T00:44:14+00:00](<https://x.com/i/status/2131913049800094027>)
+
+<!-- radar-post {"author":{"handle":"Lily4Liberty","id":"3064473368","name":"Lily Tang Williams"},"kind":"repost","post_id":"2131913049800094027","post_url":"https://x.com/i/status/2131913049800094027","posted_at":"2026-12-13T00:44:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Lily4Liberty","id":"3064473368","name":"Lily Tang Williams"},"kind":"original","links":["http://NHAAC.net","https://t.co/l42MhEuRns"],"media":[{"height":2048,"id":"2130462052603121664","type":"photo","url":"https://pbs.twimg.com/media/HZDr8vzb0AA6LpH.jpg","width":1583}],"post_id":"2130462055778185369","post_url":"https://x.com/i/status/2130462055778185369","posted_at":"2026-12-09T00:38:30+00:00"},"quotes":"https://x.com/i/status/2130462055778185369","repost_time":null,"reposted_by":[{"handle":"SydneyDaddy1","id":"1131016972404051968","name":"悉尼奶爸 SydneyDaddy 雪梨奶爸 🇦🇺🇮🇱"}]} -->
+
+<!-- radar-text text -->
+> Tomorrow Justice for Jacky Liang event in Nashua NH, not a part of UCA national rally. Open to public and media.&#32;
+>
+> I co-founded New Hampshire Asian American Coalition @nh_aac in 2021 against Critical Race Theory, all discrimination, and Unite all Granite Staters/Americans.
+
+**Quote** · <https://x.com/i/status/2130462055778185369>
+
+**Reposted by** @SydneyDaddy1 · repost time unknown
+
+**Quoted post** · @Lily4Liberty
+
+<!-- radar-text quote_post.text -->
+> Justice For Jacky!&#32;
+> Safety for All!&#32;
+>
+> New Hampshire Asian American Coalition (www. https://t.co/l42MhEuRns) condemns brutal murder of Jacky Liang in NYC subway and will host a public event this Sunday on 12/13/26 from 1:00pm to 2:00pm in front of Nashua City Hall, 229 Main St, Nashua, NH.&#32;&#32;
+>
+> We demand justice for Jacky, request NY Governor Hochul, Attorney General, NYC City Council, Mayor Mamdani, Judges to hold the three criminals accountable with the maximum punishment under the law, improve public safety significantly!&#32;&#32;
+>
+> For more information, please email us from the website.
+
+**Links** · <http://NHAAC.net> · <https://t.co/l42MhEuRns>
+
+**Media** · <https://pbs.twimg.com/media/HZDr8vzb0AA6LpH.jpg>
+
 ## [@johnschulman2 · 2026-12-13T00:58:58+00:00](<https://x.com/i/status/2131916758504382625>)
 
 <!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2131916758504382625","post_url":"https://x.com/i/status/2131916758504382625","posted_at":"2026-12-13T00:58:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
