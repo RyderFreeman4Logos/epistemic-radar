@@ -184282,7 +184282,7 @@
 
 ## [@XiaoHai67890 · 2026-12-09T00:56:03+00:00](<https://x.com/i/status/2130466470987776023>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2128289195185864704","modified_at":"1970-01-01T00:00:00.000Z","title":"连载中：第八章 退出优先（Exit-First）——审视系统演化的第一性原理"},"author":{"handle":"XiaoHai67890","id":"1761695570773893120","name":"xiaohai.eth"},"kind":"repost","links":["https://t.co/mNTEJ3fEgl","https://x.com/i/article/2128289195185864704"],"post_id":"2130466470987776023","post_url":"https://x.com/i/status/2130466470987776023","posted_at":"2026-12-09T00:56:03+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-09T00:56:03.000Z","id":"2128289195185864704","modified_at":"2026-12-09T00:56:03.000Z","title":"连载中：第八章 退出优先（Exit-First）——审视系统演化的第一性原理"},"author":{"handle":"XiaoHai67890","id":"1761695570773893120","name":"xiaohai.eth"},"kind":"repost","links":["https://t.co/mNTEJ3fEgl","https://x.com/i/article/2128289195185864704"],"post_id":"2130466470987776023","post_url":"https://x.com/i/status/2130466470987776023","posted_at":"2026-12-09T00:56:03+00:00","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/mNTEJ3fEgl
