@@ -35391,7 +35391,7 @@
 
 ## [@LeiYang8964 · 2026-02-04T06:13:35+00:00](<https://x.com/i/status/2018930919977984483>)
 
-<!-- radar-post {"author":{"handle":"LeiYang8964","id":"1893179510352162816","name":"踩旗哥"},"kind":"repost","media":[{"duration":142.522,"format":"video/mp4","height":1080,"id":"2018930640108781568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2018930640108781568/img/PDcLNNQZfpjhVpAs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2018930640108781568/vid/avc1/1278x1080/7Y8uAmhi8b2nJLK4.mp4","width":1278}],"post_id":"2018930919977984483","post_url":"https://x.com/i/status/2018930919977984483","posted_at":"2026-02-04T06:13:35+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"LeiYang8964","id":"1893179510352162816","name":"踩旗哥❤️法轮功"},"kind":"repost","media":[{"duration":142.522,"format":"video/mp4","height":1080,"id":"2018930640108781568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2018930640108781568/img/PDcLNNQZfpjhVpAs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2018930640108781568/vid/avc1/1278x1080/7Y8uAmhi8b2nJLK4.mp4","width":1278}],"post_id":"2018930919977984483","post_url":"https://x.com/i/status/2018930919977984483","posted_at":"2026-02-04T06:13:35+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 2022年10月13日上午，彭立发孤勇一人，在北京繁华的四通桥上挂出了两条长横幅，然后点燃了轮胎，同时使用了喇叭播放横幅上的口号：
@@ -190817,7 +190817,7 @@
 
 ## [@Kenntnis22 · 2026-12-12T02:25:00+00:00](<https://x.com/i/status/2131576018536149109>)
 
-<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2131530654953123840","type":"photo","url":"https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg","width":1122},{"height":747,"id":"2131530654386962432","type":"photo","url":"https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png","width":628},{"height":543,"id":"2131530655049629697","type":"photo","url":"https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png","width":841},{"height":1059,"id":"2131530654445625344","type":"photo","url":"https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg","width":1170},{"height":1199,"id":"2131530654466662400","type":"photo","url":"https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg","width":825}],"post_id":"2131576018536149109","post_url":"https://x.com/i/status/2131576018536149109","posted_at":"2026-12-12T02:25:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2131530654953123840","type":"photo","url":"https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg","width":1122},{"height":747,"id":"2131530654386962432","type":"photo","url":"https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png","width":628},{"height":543,"id":"2131530655049629697","type":"photo","url":"https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png","width":841},{"height":1059,"id":"2131530654445625344","type":"photo","url":"https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg","width":1170},{"height":1199,"id":"2131530654466662400","type":"photo","url":"https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg","width":825}],"post_id":"2131576018536149109","post_url":"https://x.com/i/status/2131576018536149109","posted_at":"2026-12-12T02:25:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 精彩多图：BBC 纪录片《上岸：千万中国毕业生求职记》，中国网友有什么反应❓
@@ -190838,7 +190838,7 @@
 >
 > 真有点心酸了🥲
 
-**Reposted by** @22HomoPoliticus · repost time unknown
+**Reposted by** @22HomoPoliticus, @ChinaCongress · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZS31lxWMAAvIju.jpg> · <https://pbs.twimg.com/media/HZS31jqXQAA1X_m.png> · <https://pbs.twimg.com/media/HZS31mIWwAEeDfD.png> · <https://pbs.twimg.com/media/HZS31j4WYAALg6C.jpg> · <https://pbs.twimg.com/media/HZS31j9XYAAlJw_.jpg>
 
