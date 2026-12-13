@@ -139349,7 +139349,7 @@
 
 ## [@MTSlive · 2026-11-18T02:15:46+00:00](<https://x.com/i/status/2122876387392626806>)
 
-<!-- radar-post {"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"repost","media":[{"duration":254.805,"format":"video/mp4","height":720,"id":"2122876195411050496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122876195411050496/img/I8yb_Wcfs3tvNx_i.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122876195411050496/vid/avc1/1280x720/5Z7SGHrIZORiDVOV.mp4","width":1280}],"post_id":"2122876387392626806","post_url":"https://x.com/i/status/2122876387392626806","posted_at":"2026-11-18T02:15:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidad","id":"15484497","name":"davidad 🎇"},"kind":"original","post_id":"2011845180484133071","post_url":"https://x.com/i/status/2011845180484133071","posted_at":"2026-01-15T16:57:23+00:00"},"quotes":"https://x.com/i/status/2011845180484133071","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"repost","media":[{"duration":254.805,"format":"video/mp4","height":720,"id":"2122876195411050496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122876195411050496/img/I8yb_Wcfs3tvNx_i.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122876195411050496/vid/avc1/1280x720/5Z7SGHrIZORiDVOV.mp4","width":1280}],"post_id":"2122876387392626806","post_url":"https://x.com/i/status/2122876387392626806","posted_at":"2026-11-18T02:15:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidad","id":"15484497","name":"davidad 🎇"},"kind":"reply","post_id":"2011845180484133071","post_url":"https://x.com/i/status/2011845180484133071","posted_at":"2026-01-15T16:57:23+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2011843851569230305"},"quotes":"https://x.com/i/status/2011845180484133071","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > .@davidad explains why his P(doom), the probability of AI wiping out humanity, dropped from 70% to just 5%, and how Claude 3 Opus helped change his mind:
@@ -139388,6 +139388,8 @@
 
 <!-- radar-text quote_post.text -->
 > @gcolbourn Yes. In 2024 I would have said it’s about 40-50% likely that LLMs scaled up to ASI would end up killing us all; now I would say that it’s only about 5-8% likely even with no additional progress on alignment, and more like 1-2% likely simpliciter.
+
+**Reply to** · <https://x.com/i/status/2011843851569230305>
 
 ## [@shao__meng · 2026-11-18T02:19:24+00:00](<https://x.com/i/status/2122877302979842540>)
 
