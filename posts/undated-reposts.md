@@ -191752,14 +191752,14 @@
 
 ## [@timsoret · 2026-12-12T16:20:51+00:00](<https://x.com/i/status/2131786369760379373>)
 
-<!-- radar-post {"author":{"handle":"timsoret","id":"14993649","name":"Tim Soret"},"kind":"repost","post_id":"2131786369760379373","post_url":"https://x.com/i/status/2131786369760379373","posted_at":"2026-12-12T16:20:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"flavioAd","id":"2781760593","name":"Flavio Adamo"},"kind":"original","links":["https://t.co/qAEVZDi0cr"],"media":[{"duration":20.273,"format":"video/mp4","height":1428,"id":"1988696999982428160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4","width":1398}],"post_id":"1988697264869769411","post_url":"https://x.com/i/status/1988697264869769411","posted_at":"2025-11-12T19:55:50+00:00"},"quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"timsoret","id":"14993649","name":"Tim Soret"},"kind":"repost","post_id":"2131786369760379373","post_url":"https://x.com/i/status/2131786369760379373","posted_at":"2026-12-12T16:20:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"flavioAd","id":"2781760593","name":"Flavio Adamo"},"kind":"original","links":["https://t.co/qAEVZDi0cr"],"media":[{"duration":20.273,"format":"video/mp4","height":1428,"id":"1988696999982428160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4","width":1398}],"post_id":"1988697264869769411","post_url":"https://x.com/i/status/1988697264869769411","posted_at":"2025-11-12T19:55:50+00:00"},"quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > For perspective, last year we were impressed by this.
 
 **Quote** · <https://x.com/i/status/1988697264869769411>
 
-**Reposted by** @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @mooncat_is · repost time unknown
 
 **Quoted post** · @flavioAd
 
