@@ -191642,6 +191642,35 @@
 
 **Media** · <https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg>
 
+## [@barakgila · 2026-12-12T17:07:15+00:00](<https://x.com/i/status/2131798045994225939>)
+
+<!-- radar-post {"author":{"handle":"barakgila","id":"1319447491","name":"Barak Gila"},"kind":"repost","links":["https://t.co/egQee98Siu"],"media":[{"height":2404,"id":"2131798037932707840","type":"photo","url":"https://pbs.twimg.com/media/HZWrBU_akAAhPis.jpg","width":1080},{"height":2404,"id":"2131798042554826752","type":"photo","url":"https://pbs.twimg.com/media/HZWrBmNagAAuLU7.jpg","width":1080}],"post_id":"2131798045994225939","post_url":"https://x.com/i/status/2131798045994225939","posted_at":"2026-12-12T17:07:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"original","link_card":{"title":"Vote on the worst tweets of 2026","url":"https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026"},"links":["https://t.co/nKaZMsfSHC","https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026"],"post_id":"2131769103996100999","post_url":"https://x.com/i/status/2131769103996100999","posted_at":"2026-12-12T15:12:15+00:00"},"quotes":"https://x.com/i/status/2131769103996100999","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I subscribed to the Argument to read the smartest and most novel takes from Jerusalem and Kelsey, but I hope hundreds of you do it to decide which twete this year was the best including a whole section for the secular hijab accessory account. https://t.co/egQee98Siu
+
+**Quote** · <https://x.com/i/status/2131769103996100999>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/egQee98Siu>
+
+**Media** · <https://pbs.twimg.com/media/HZWrBU_akAAhPis.jpg> · <https://pbs.twimg.com/media/HZWrBmNagAAuLU7.jpg>
+
+**Quoted post** · @JeremiahDJohns
+
+<!-- radar-text quote_post.text -->
+> Preliminary rounds for the Worst Tweets bracket are open at @TheArgumentMag! Vote on which posts should make the final bracket.
+>
+> https://t.co/nKaZMsfSHC
+
+**Vote on the worst tweets of 2026**
+
+<!-- radar-text quote_post.link_card.description -->
+> 1 subscriber, 1 vote
+
+**Links** · <https://t.co/nKaZMsfSHC> · <https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026>
+
 ## [@CB_Cotton · 2026-12-12T17:34:42+00:00](<https://x.com/i/status/2131804954952335832>)
 
 <!-- radar-post {"author":{"handle":"CB_Cotton","id":"1858322876","name":"CB Cotton"},"kind":"repost","links":["https://t.co/XmUQElQB2i"],"media":[{"duration":73.568,"format":"video/mp4","height":1920,"id":"2131804480899276800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4","width":1080}],"post_id":"2131804954952335832","post_url":"https://x.com/i/status/2131804954952335832","posted_at":"2026-12-12T17:34:42+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
