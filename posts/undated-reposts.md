@@ -175025,7 +175025,7 @@
 
 ## [@the_aiju · 2026-12-05T00:43:57+00:00](<https://x.com/i/status/2129013876507242860>)
 
-<!-- radar-post {"author":{"handle":"the_aiju","id":"1152900909959122944","name":"Emily 🚅 NeurIPS Paris Dec 8-12"},"kind":"repost","post_id":"2129013876507242860","post_url":"https://x.com/i/status/2129013876507242860","posted_at":"2026-12-05T00:43:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1898395045226500486","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"the_aiju","id":"1152900909959122944","name":"Emily"},"kind":"repost","post_id":"2129013876507242860","post_url":"https://x.com/i/status/2129013876507242860","posted_at":"2026-12-05T00:43:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/1898395045226500486","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > can't get over how this ad absurdum turned out to be literally true
