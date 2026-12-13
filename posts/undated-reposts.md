@@ -192124,19 +192124,6 @@
 
 **Reply to** · <https://x.com/i/status/2131593863106072965>
 
-## [@allTheYud · 2026-12-12T23:37:11+00:00](<https://x.com/i/status/2131896176077340847>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2131896176077340847","post_url":"https://x.com/i/status/2131896176077340847","posted_at":"2026-12-12T23:37:11+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> These agents don't have better-than-humanity domain-general intelligence, even if Trump calls them "super".  They barely derive a few instrumental strategies from scratch.  In my tests, they don't model other minds well enough to understand why Alice would lie to deceive Bob or even why Alice would offer money to make Bob do something, if it's phrased in a somewhat unfamiliar way.  These are not superintelligences.  They aren't even generally human-equivalent intelligences.  They aren't at the point where they would be strongly expected to exhibit any of the phenomena that I predicted would follow from crossing various thresholds of domain-general world-modeling, strategic planning, reflectivity, or technological creativity.
->
-> My argument never from day one rested on humans deliberately giving ASI control of anything in particular.  Maybe Bostrom said something like that; I would not know, as I haven't read his book.
->
-> Sorry.  This line of argument rests on a total lack of grasp of the original theory, what it predicted, and why it predicted that.  If you have absolutely no idea what the term "superintelligence" cashes out to and all you have is a sense that some other strange people have for strange reasons predicted that if any AI got very good at anything, people would give it control of everything and then the world would end somehow, then you could look at the present world and see a counterexample.  Alas, none of that was ever how the original theory worked.
-
-**Reposted by** @robbensinger · repost time unknown
-
 ## [@charlesxjyang · 2026-12-13T00:35:55+00:00](<https://x.com/i/status/2131910957240635893>)
 
 <!-- radar-post {"author":{"handle":"charlesxjyang","id":"1050150066223116288","name":"Charles Yang"},"kind":"repost","post_id":"2131910957240635893","post_url":"https://x.com/i/status/2131910957240635893","posted_at":"2026-12-13T00:35:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131865785115246998","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -192207,6 +192194,37 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2131602650747555840/vid/avc1/1920x1080/hVQgsCMv8nCEnmq2.mp4> · <https://pbs.twimg.com/media/HZT6RNWXEAEkaee.jpg>
+
+## [@ZachariahSchwab · 2026-12-13T02:30:04+00:00](<https://x.com/i/status/2131939681952743927>)
+
+<!-- radar-post {"author":{"handle":"ZachariahSchwab","id":"1486411133309243394","name":"Zachariah Schwab"},"kind":"repost","links":["https://t.co/tneyEp35Kq"],"media":[{"height":260,"id":"2131939679280996352","type":"photo","url":"https://pbs.twimg.com/media/HZYr18IaoAAws3U.jpg","width":942}],"post_id":"2131939681952743927","post_url":"https://x.com/i/status/2131939681952743927","posted_at":"2026-12-13T02:30:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"original","link_card":{"title":"math/history.md at main · openai/math","url":"https://github.com/openai/math/blob/main/history.md#december-12-2026"},"links":["https://github.com/openai/math/blob/main/history.md#december-12-2026","https://t.co/DcNz6NHza5"],"post_id":"2131803672946630736","post_url":"https://x.com/i/status/2131803672946630736","posted_at":"2026-12-12T17:29:37+00:00"},"quotes":"https://x.com/i/status/2131803672946630736","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Scott Aaronson said Schanuel’s conjecture would fall after Dyson spheres were built less than a month ago.
+>
+> What even seems out of reach anymore, BB(7)? https://t.co/tneyEp35Kq
+
+**Quote** · <https://x.com/i/status/2131803672946630736>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/tneyEp35Kq>
+
+**Media** · <https://pbs.twimg.com/media/HZYr18IaoAAws3U.jpg>
+
+**Quoted post** · @danintheory
+
+<!-- radar-text quote_post.text -->
+> We made a transcendent update to our math repo.&#32;
+>
+> https://t.co/DcNz6NHza5
+
+**math/history.md at main · openai/math**
+
+<!-- radar-text quote_post.link_card.description -->
+> Contribute to openai/math development by creating an account on GitHub.
+
+**Links** · <https://github.com/openai/math/blob/main/history.md#december-12-2026> · <https://t.co/DcNz6NHza5>
 
 ## [@macncrash · 2026-12-13T03:01:56+00:00](<https://x.com/i/status/2131947703064010996>)
 
