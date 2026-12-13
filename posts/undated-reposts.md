@@ -191521,7 +191521,7 @@
 
 ## [@professorccming · 2026-12-12T13:30:01+00:00](<https://x.com/i/status/2131743375950778411>)
 
-<!-- radar-post {"author":{"handle":"professorccming","id":"1727959259844091904","name":"Ming Chu-Cheng｜明居正"},"kind":"repost","links":["https://t.co/QLwXYkl2Lc"],"media":[{"height":1640,"id":"2131684141485944832","type":"photo","url":"https://pbs.twimg.com/media/HZVDbrqacAA7fEy.jpg","width":820}],"post_id":"2131743375950778411","post_url":"https://x.com/i/status/2131743375950778411","posted_at":"2026-12-12T13:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
+<!-- radar-post {"author":{"handle":"professorccming","id":"1727959259844091904","name":"Ming Chu-Cheng｜明居正"},"kind":"repost","links":["https://t.co/QLwXYkl2Lc"],"media":[{"height":1640,"id":"2131684141485944832","type":"photo","url":"https://pbs.twimg.com/media/HZVDbrqacAA7fEy.jpg","width":820}],"post_id":"2131743375950778411","post_url":"https://x.com/i/status/2131743375950778411","posted_at":"2026-12-12T13:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"},{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
 
 <!-- radar-text text -->
 > 轉發【歲末年初展望台灣未來】
@@ -191532,7 +191532,7 @@
 > ※ 地址：台北市辛亥路與復興南路口(台大辛亥路校門)
 > ※ 對象：一般民眾(免費報名參加，額滿為止) https://t.co/QLwXYkl2Lc
 
-**Reposted by** @Terenceshen · repost time unknown
+**Reposted by** @ChinaCongress, @Terenceshen · repost time unknown
 
 **Links** · <https://t.co/QLwXYkl2Lc>
 
@@ -191970,6 +191970,27 @@
 > The Euclidean tensor geometry stuff is cool -- it's basically distance-weighted entanglement (bits * meters). If you're familiar with quantum information, you'll get a kick out of it. I don't understand how it fits into all these proofs, but it's a surprisingly natural idea.
 
 **Reposted by** @tszzl · repost time unknown
+
+## [@VOAChinese · 2026-12-13T01:00:00+00:00](<https://x.com/i/status/2131917017116811419>)
+
+<!-- radar-post {"author":{"handle":"VOAChinese","id":"8149482","name":"美国之音中文网"},"kind":"repost","media":[{"duration":2441.564,"format":"video/mp4","height":1080,"id":"2131602650747555840","thumbnail_url":"https://pbs.twimg.com/media/HZT6RNWXEAEkaee.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131602650747555840/vid/avc1/1920x1080/hVQgsCMv8nCEnmq2.mp4","width":1920}],"post_id":"2131917017116811419","post_url":"https://x.com/i/status/2131917017116811419","posted_at":"2026-12-13T01:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 1989年六四镇压后，20岁的王丹踏上了逃亡路。
+>
+> 在一艘从芜湖开往南京的长江渡轮上，他从广播中第一次听到，自己成了全国头号通缉犯。
+>
+> 他打开背包，把从广场上带出的传单、文件和信件倒入长江。望着暮色中的江水，他想，我们经历的时代注定会被写入历史。
+>
+> 几个星期后，王丹在北京被捕，关进秦城监狱。他两次入狱，被判刑，在铁窗后度过了人生中的大段青春。
+>
+> 1998年，29岁的王丹以保外就医的名义离开中国。28年过去，他再也没有回到故乡，也被禁止他回到故乡北京去和父母做最后的告别。
+>
+> 今天的王丹如何回望当年的选择与代价？他又如何看待新一代因为政治抗争而深陷囹圄的香港年轻人？
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2131602650747555840/vid/avc1/1920x1080/hVQgsCMv8nCEnmq2.mp4> · <https://pbs.twimg.com/media/HZT6RNWXEAEkaee.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
