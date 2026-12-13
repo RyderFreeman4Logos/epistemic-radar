@@ -9,7 +9,14 @@ from types import SimpleNamespace
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
-from tools.retry_timeline import candidates, open_fx_cycles, retry_at, retry_batch, run
+from tools.retry_timeline import (
+    candidates,
+    open_fx_cycles,
+    retry_at,
+    retry_batch,
+    run,
+    stale_heads,
+)
 from tools.sync_corpus import digest
 
 
@@ -27,7 +34,7 @@ class RetryTimelineTest(unittest.TestCase):
             with closing(sqlite3.connect(root / "archive.sqlite")) as db:
                 db.executescript("""
                     CREATE TABLE daily_windows (id,account_id,attempts,next_attempt_at,manifest,
-                        timezone,local_date,utc_end,state,reason);
+                        timezone,local_date,utc_end,state,reason,cursor);
                     CREATE TABLE daily_attempts (window_id,attempt,finished_at,started_at,evidence,state,generation);
                     CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
                     CREATE TABLE daily_pages (window_id,attempt,page,evidence);
@@ -44,7 +51,7 @@ class RetryTimelineTest(unittest.TestCase):
                     delay = 7200 if i == 17 else 0
                     evidence = json.dumps({"reason": "provider_http_failure",
                                            "outcome": {"http_status": 500, "retry_after_seconds": delay}})
-                    db.execute("INSERT INTO daily_windows VALUES(?, 'a', 3, ?, ?, ?, ?, ?, 'failed', 'attempt_budget_exhausted')",
+                    db.execute("INSERT INTO daily_windows VALUES(?, 'a', 3, ?, ?, ?, ?, ?, 'failed', 'attempt_budget_exhausted', NULL)",
                                (identity, due, '{"watch":{"key":"approved"}}', zone.key, day, end))
                     db.execute("INSERT INTO daily_attempts VALUES(?,3,?,?,?,'failed',4)",
                                (identity, finished, finished - 1, evidence))
@@ -146,6 +153,75 @@ class RetryTimelineTest(unittest.TestCase):
                 db.executemany("INSERT INTO daily_pages VALUES(?,1,1,'{}')", [(i,) for i in [first] + eligible])
                 db.commit()
                 check([first, last])
+
+                # Fresh repairs can lend one slot. Only ready windows can take it.
+                head = json.dumps({"provider": "fx-twitter-v2",
+                                   "page": {"http_status": 200, "request_cursor": None}})
+                for identity in repairs:
+                    db.execute("INSERT INTO daily_pages VALUES(?,3,1,?)", (identity, head))
+                db.execute("UPDATE daily_windows SET cursor=NULL WHERE id=?", (eligible[1],))
+                db.commit()
+                with patch("tools.retry_timeline.time.time", return_value=now), \
+                        patch("tools.retry_timeline.requeue", return_value="accepted") as submit, \
+                        patch("builtins.print"):
+                    run(args)
+                self.assertEqual([call.args[2] for call in submit.call_args_list],
+                                 [repairs[0], first, eligible[1], last] + older)
+
+    def test_head_age_uses_latest_verified_page_and_distinguishes_replays(self):
+        now = 100000
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with closing(sqlite3.connect(archive)) as db:
+                db.executescript("""
+                    CREATE TABLE daily_windows (id PRIMARY KEY,cursor);
+                    CREATE TABLE daily_attempts (window_id,attempt,started_at,PRIMARY KEY(window_id,attempt));
+                    CREATE TABLE daily_pages (window_id,attempt,page,evidence,PRIMARY KEY(window_id,attempt,page));
+                """)
+                empty = {"version": 1, "provider": "fx-twitter-v2", "last_raw": None,
+                         "scan": {"pages": 0, "ended": False, "next_cursor": None}}
+                replay = {**empty, "last_raw": "raw",
+                          "scan": {"pages": 1, "ended": False, "overlap_cursor": None, "next_cursor": "next"}}
+                windows = {"blank": None, "restart": json.dumps(empty), "overlap": json.dumps(replay),
+                           "unknown": "invalid", "recent": None, "unrelated": None}
+                db.executemany("INSERT INTO daily_windows VALUES(?,?)", windows.items())
+                for identity in windows:
+                    for n, age in enumerate((30000, 9000, 7200), start=1):
+                        db.execute("INSERT INTO daily_attempts VALUES(?,?,?)", (identity, n, now - age))
+                        if identity == "blank":
+                            continue
+                        evidence = {"provider": "fx-twitter-v2", "page": {"http_status": 200, "request_cursor": None}}
+                        page = 1
+                        if n == 3:
+                            if identity == "restart":
+                                evidence["page"]["request_cursor"] = "next"
+                            if identity == "overlap":
+                                page = 2
+                            if identity == "unknown":
+                                del evidence["page"]["request_cursor"]
+                        db.execute("INSERT INTO daily_pages VALUES(?,?,?,?)", (identity, n, page, json.dumps(evidence)))
+                db.commit()
+            self.assertEqual(stale_heads(archive, ["blank", "restart", "overlap", "unknown", "recent"], now), {
+                "blank": (False, 0), "restart": (False, 91000),
+                "overlap": (True, 91000), "unknown": (True, 91000),
+            })
+
+    def test_stale_repairs_keep_their_share_and_fresh_repairs_lend_to_stale_windows(self):
+        cycles = ["recent", "older", "oldest"]
+        current = [(i, key) for i, key in enumerate(["fifo", "resume", "head", "older_head", "empty"])]
+        history = list(range(10))
+        stale = {"resume": (True, 1), "head": (False, 20), "older_head": (False, 10),
+                 "empty": (False, 0), "older": (True, 50), "oldest": (True, 2)}
+        self.assertEqual(retry_batch(cycles, current, history, stale=stale),
+                         (["oldest", "older"], [current[0], current[4]], history[:4]))
+        del stale["older"]
+        self.assertEqual(retry_batch(cycles, current, history, stale=stale),
+                         (["oldest"], [current[0], current[4], current[3]], history[:4]))
+        self.assertEqual(retry_batch(cycles, current, history[:2], stale=stale),
+                         (["oldest"], [current[i] for i in (0, 4, 3, 2, 1)], history[:2]))
+        # Fresh ordinary work alone cannot displace a second repair.
+        self.assertEqual(retry_batch(cycles, current, history, stale={"empty": (False, 0)}),
+                         (cycles[:2], [current[0], current[4]], history[:4]))
 
     def test_retry_batch_lends_slots_without_starving_either_day_or_repair_type(self):
         for n_cycles in range(10):

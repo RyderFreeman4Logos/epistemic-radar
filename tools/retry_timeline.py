@@ -16,6 +16,7 @@ from tools.watch_scope import watch_starts
 
 BACKFILL_END = date(2026, 12, 6)
 BATCH_SIZE = 8
+HEAD_FRESH_SECONDS = 2 * 60 * 60
 RETRY_BASE = {
     "account_lookup_transport": 30 * 60,
     "timeline_transport": 30 * 60,
@@ -114,6 +115,34 @@ def open_fx_cycles(archive, keys, now):
         """, [TIMEZONE, now, now, now, json.dumps(keys)])]
 
 
+def stale_heads(archive, identities, now):
+    """Rank only due open windows. Replaying an overlap cannot checkpoint a new head."""
+    if not identities:
+        return {}
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    query = """
+        SELECT w.id, CASE WHEN w.cursor IS NULL THEN 1 WHEN json_valid(w.cursor) THEN
+                   json_extract(w.cursor,'$.provider')='fx-twitter-v2'
+               AND json_extract(w.cursor,'$.version')=1
+               AND json_type(w.cursor,'$.last_raw')='null'
+               AND json_type(w.cursor,'$.scan.next_cursor')='null'
+               AND json_extract(w.cursor,'$.scan.pages')=0
+               AND json_extract(w.cursor,'$.scan.ended')=0 END,
+            (SELECT max(a.started_at)
+             FROM daily_attempts a CROSS JOIN daily_pages p
+             WHERE a.window_id=w.id AND p.window_id=a.window_id AND p.attempt=a.attempt
+               AND p.page=1 AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+               AND json_extract(p.evidence,'$.page.http_status')=200
+               AND json_type(p.evidence,'$.page.request_cursor')='null')
+        FROM json_each(?) due CROSS JOIN daily_windows w ON w.id=due.value
+    """
+    with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
+        db.execute("PRAGMA query_only=ON")
+        return {identity: (not can_checkpoint, last_head or 0)
+                for identity, can_checkpoint, last_head in db.execute(query, (json.dumps(identities),))
+                if last_head is None or last_head < now - HEAD_FRESH_SECONDS}
+
+
 def requeue(bot, config, identity, *options):
     try:
         result = subprocess.run([str(bot), "--config", str(config), "daily-retry", identity, *options],
@@ -127,19 +156,26 @@ def requeue(bot, config, identity, *options):
     return "rejected"
 
 
-def retry_batch(cycles, current, history, *, first_pages=()):
+def retry_batch(cycles, current, history, *, first_pages=(), stale=None):
     """Share the existing batch between current and closed days, lending unused slots."""
     slots = min(len(cycles) + len(current), max(BATCH_SIZE // 2, BATCH_SIZE - len(history)))
-    # Empty cursor repairs and transient failures compete only for today's share.
+    stale = stale or {}
+    # Repairs already use the dedicated reset command. Only the age matters here.
+    cycles = sorted(cycles, key=lambda i: (i not in stale, stale[i][1] if i in stale else 0))
     repairs = cycles[:max(slots // 2, slots - len(current))]
     ordered = sorted(current)
-    fresh = ordered[:slots - len(repairs)]
-    # Only rank already eligible windows. Keep the oldest ordinary retry in the batch.
-    if 2 <= len(fresh) < len(ordered) and first_pages:
+    if ordered and (first_pages or stale):
+        # Preserve FIFO progress and the first eligible empty HTTP 500 window.
         first = next((row for row in ordered if row[1] in first_pages), None)
-        if first is not None and first not in fresh:
-            fresh[-1] = first
-    return repairs, fresh, sorted(history)[:BATCH_SIZE - slots]
+        ordered[1:] = sorted(ordered[1:], key=lambda row: (
+            row != first, row[1] not in stale, stale.get(row[1])))
+    # Lend only repeat repairs with a recent head, and keep at least one repair.
+    count = slots - len(repairs)
+    while (stale and len(repairs) > 1 and repairs[-1] not in stale
+           and count < len(ordered) and ordered[count][1] in stale):
+        repairs.pop()
+        count += 1
+    return repairs, ordered[:count], sorted(history)[:BATCH_SIZE - slots]
 
 
 def run(args):
@@ -178,7 +214,10 @@ def run(args):
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
     results = Counter()
-    repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages)
+    stale = {}
+    if daily["provider"]["kind"] == "fx_twitter":
+        stale = stale_heads(archive, cycles + [row[1] for row in current], now)
+    repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages, stale=stale)
     for identity in repairs:
         outcome = "preview" if args.dry_run else requeue(
             repair_bot, args.config, checked_id(identity), "--refresh-open-fx-empty-cursor")

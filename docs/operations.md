@@ -49,12 +49,22 @@ process that fetches timelines.
 When both queues are busy, each batch reserves four slots for the current
 Los Angeles day and four for earlier dates. Today's slots are shared between
 empty Fx cursor repairs and other due retries. Each queue can use the other's
-unused slots. Ordinary retries run in order of eligibility with one exception.
-When today's ordinary queue has at least two slots and more eligible windows
-than slots, the last slot can go to a window with no stored page whose most
-recent Fx request for the first page returned HTTP 500. The earliest eligible
-such window gets priority only if none is already selected. This changes
-neither the cooldowns nor the cursor used by the collector.
+unused slots. For Fx, a window is stale if it has no verified homepage or its
+latest one is over two hours old. Age starts when the matching attempt began.
+Only a stored page 1 with HTTP 200 and a JSON null request cursor counts.
+
+Repairs normally receive half of today's slots. Stale repairs go first, oldest
+homepage first. When ordinary retries are waiting on stale windows, repairs
+with recent homepages can lend slots down to one repair per batch.
+
+Ordinary retries always keep the earliest due window. With two or more slots
+they also include the earliest eligible window with no stored page whose last
+Fx homepage request returned HTTP 500, if any. Remaining slots favor stale
+windows that can checkpoint the homepage, then stale continuations. Within
+each group missing homepages come first, followed by the oldest homepages,
+with ties broken by eligibility. A replay of an overlap page cannot establish
+a new homepage checkpoint. Ranking changes neither cooldowns nor cursors.
+
 The journal fields `selected_today` and `selected_history` count selected
 windows, including repairs. The results field records whether the collector
 accepted them. A successful page fetch needs its own receipt.
