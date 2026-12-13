@@ -192062,7 +192062,7 @@
 
 ## [@saphisaphisaphi · 2026-12-12T23:30:17+00:00](<https://x.com/i/status/2131894439924859127>)
 
-<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"original","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131593863106072965"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > you would tremble in fear if you heard how i talk about my computer
@@ -192075,6 +192075,8 @@
 
 <!-- radar-text quote_post.text -->
 > @nikki_pwls She’s admitted to being a technophile in one of her songs, like she has sexual fantasies about her computer
+
+**Reply to** · <https://x.com/i/status/2131593863106072965>
 
 ## [@allTheYud · 2026-12-12T23:37:11+00:00](<https://x.com/i/status/2131896176077340847>)
 
