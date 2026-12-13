@@ -33587,7 +33587,7 @@
 
 ## [@yucheng · 2026-01-15T08:57:02+00:00](<https://x.com/i/status/2011724293605048679>)
 
-<!-- radar-post {"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"},"kind":"repost","post_id":"2011724293605048679","post_url":"https://x.com/i/status/2011724293605048679","posted_at":"2026-01-15T08:57:02+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
+<!-- radar-post {"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"},"kind":"repost","post_id":"2011724293605048679","post_url":"https://x.com/i/status/2011724293605048679","posted_at":"2026-01-15T08:57:02+00:00","repost_time":null,"reposted_by":[{"handle":"AsukaOdysseus","id":"1533839563449602049","name":"Asuka小能猫"}]} -->
 
 <!-- radar-text text -->
 > 耐心是非线性成长的前提
