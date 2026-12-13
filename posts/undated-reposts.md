@@ -192310,6 +192310,33 @@
 
 **Media** · <https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png>
 
+## [@QuantumTransf · 2026-12-13T10:33:59+00:00](<https://x.com/i/status/2132061462747386015>)
+
+<!-- radar-post {"author":{"handle":"QuantumTransf","id":"1692126794055647232","name":"Yuu💖"},"kind":"repost","media":[{"height":972,"id":"2132061433106153472","type":"photo","url":"https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg","width":619}],"post_id":"2132061462747386015","post_url":"https://x.com/i/status/2132061462747386015","posted_at":"2026-12-13T10:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 看到大家最近对冯这段话有很多讨论，所以想认真说一下我的观点
+>
+> 我认为他忽略了 AI 作为认知放大器的价值
+> 人与 AI 的交互本身就是一个 learning loop：你基于已有认知提出问题，通过探索与反馈更新认知，而新的认知又决定了你下一次能提出什么样的问题
+> 某种意义上，你在借助 AI 对自己做 RL
+> 模型迭代虽然会淘汰操作特定模型的经验，却不会抹去这个过程中积累的领域认知
+> AI 已经一定程度上抹平人与人之间的执行能力差距，而其带来的认知复利会进一步扩大人与人之间的认知差距
+> 即使拥有相同的 SOTA AI，人也会因为不同的探索路径而获得截然不同的成长，这恰恰是借助 AI 获得长期竞争力的方式
+>
+> 更重要的是，人与人之间认知结构的多样性，意味着不同的问题对不同的人而言是低垂的果实
+> 如今 AI 正在降低跨学科探索的门槛，使得许多过去受限于个人知识边界而无法开展的研究成为可能
+>
+> 数学问题是理想化的，其问题本身往往具有明确的结构，尽管这并不意味着求解是简单的；而现实世界的问题则具有大量隐含的复杂性，甚至需要我们首先意识到问题的存在
+> 很多时候，真正困难的不是求解一个问题，而是从复杂的现实中抽象出问题本身，并找到恰当的方式去描述它
+> 因此，当求解问题的成本不断降低，发现问题、理解问题、重新定义问题，以及将其规约到已有问题的能力，反而变得更加珍贵
+>
+> The party is not over.
+
+**Reposted by** @dotey · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg>
+
 ## [@andrewmichaelio · 2026-12-13T13:37:00+00:00](<https://x.com/i/status/2132107520923644036>)
 
 <!-- radar-post {"author":{"handle":"andrewmichaelio","id":"1641862247340298240","name":"Andrew"},"kind":"repost","links":["https://t.co/nSWgcbMhEh"],"media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2132051318277656576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132051318277656576/img/lRt4Vhgq05gLqPnm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132051318277656576/vid/avc1/1920x1080/ehusx5g8o2XOaqRy.mp4","width":1920}],"post_id":"2132107520923644036","post_url":"https://x.com/i/status/2132107520923644036","posted_at":"2026-12-13T13:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -192343,6 +192370,19 @@
 **Links** · <https://t.co/FOSW9uanga>
 
 **Media** · <https://pbs.twimg.com/media/HZbLIJYawAAImSw.png> · <https://pbs.twimg.com/media/HZbLoYibwAARkdg.png>
+
+## [@a1pha1nthefog · 2026-12-13T16:06:34+00:00](<https://x.com/i/status/2132145163577197029>)
+
+<!-- radar-post {"author":{"handle":"a1pha1nthefog","id":"1693272893193695233","name":"WhosCalvin"},"kind":"repost","post_id":"2132145163577197029","post_url":"https://x.com/i/status/2132145163577197029","posted_at":"2026-12-13T16:06:34+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 看了好多 Astra 6.3 的演示，我觉得 AI 发展越快越暴露出一个问题——就是绝大多数人真的只适合当消费者，因为他们完全没有创造或者创作的能力以及天赋。
+>
+> 怎么会有这么多空洞无趣的案例，要么是复刻了某某，要么是重制了某某。光是 FPS 就看了不下 10 个，而且都是老模式。
+>
+> 好像是用 AI 创造了些什么，但实际也是消费者——消费名叫“创造”的欲望
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
