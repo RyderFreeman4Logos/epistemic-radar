@@ -191443,6 +191443,21 @@
 
 **Links** · <https://t.co/VlnDGdpcOm> · <https://x.com/0xValkyrie_ai/status/2131401695980847304?a=HvVB7Sb-geetffL3roc&amp;s=20>
 
+## [@gray53406 · 2026-12-12T11:20:46+00:00](<https://x.com/i/status/2131710848121115032>)
+
+<!-- radar-post {"author":{"handle":"gray53406","id":"1760993134853652480","name":"George"},"kind":"repost","post_id":"2131710848121115032","post_url":"https://x.com/i/status/2131710848121115032","posted_at":"2026-12-12T11:20:46+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 韩国这次在梁杰才事件中的表现，在整个亚洲无出其右者
+>
+> 不仅韩国明星捐款积极性第一，而且整个国家还下调了刑事责任年龄
+>
+> 从此以后，亚洲一哥的地位非韩国莫属了
+>
+> 名望这东西从来不是靠经济、军事、领土大小 这些东西获得的，靠的是德行
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@hrguid · 2026-12-12T11:49:09+00:00](<https://x.com/i/status/2131717992895611391>)
 
 <!-- radar-post {"author":{"handle":"hrguid","id":"69236662","name":"Harsha"},"kind":"repost","links":["https://t.co/k3eYTVhIBs"],"media":[{"height":1350,"id":"2131717297756844032","type":"photo","url":"https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg","width":1080}],"post_id":"2131717992895611391","post_url":"https://x.com/i/status/2131717992895611391","posted_at":"2026-12-12T11:49:09+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
