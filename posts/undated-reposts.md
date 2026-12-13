@@ -192310,6 +192310,42 @@
 
 **Media** · <https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png>
 
+## [@Tracy_Wen_Liu · 2026-12-13T07:06:58+00:00](<https://x.com/i/status/2132009368648323492>)
+
+<!-- radar-post {"author":{"handle":"Tracy_Wen_Liu","id":"248151058","name":"Tracy Wen Liu"},"kind":"repost","post_id":"2132009368648323492","post_url":"https://x.com/i/status/2132009368648323492","posted_at":"2026-12-13T07:06:58+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 所有的美国政客里，口号最合我心意的就是我们德州新当选参议员的Talarico说的love thy neighbor.
+> 爱你的邻居。
+> 我还记得22年有一户乌克兰难民要在我家附近落脚，有NGO支付了房租，但是缺家具和日用品。有邻居正好在这家NGO工作，在近万人的facebook群组发了个帖，三天之内，从沙发桌子到锅碗瓢盆到男的女的孩子的衣服甚至文具都有人捐了，大多数是各自家里的闲置物，但质量都是好的。
+> 爱你的邻居，所以有人被ICE抓的时候我们去抗议，梁杰财需要发声的时候我们就发声。有做生意的捐款给梁杰财，那我们就去支持他们的生意。都是一群很善良的人，用最朴素的方式把爱传递下去。
+> 你爱你的邻居，不管你的邻居是什么性别，性取向，种族，信仰，那自然就能消弭歧视和偏见。你爱你的邻居，愿意倾听他的看法，遇到分歧依然互相尊重，那自然就没有战争和冲突。
+> 从最简单的做起即可，不需要喊假大空的口号。极左极右我都无法认同。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+## [@hrichina · 2026-12-13T09:58:15+00:00](<https://x.com/i/status/2132052473171079320>)
+
+<!-- radar-post {"author":{"handle":"hrichina","id":"20784367","name":"中国人权-Human Rights in China"},"kind":"repost","media":[{"height":400,"id":"2132050618785337344","type":"photo","url":"https://pbs.twimg.com/media/HZaQvd_aEAAkHqS.png","width":600},{"height":4032,"id":"2132052049810624512","type":"photo","url":"https://pbs.twimg.com/media/HZaSCw-bEAAXO6y.jpg","width":2268},{"height":2048,"id":"2132052131280764929","type":"photo","url":"https://pbs.twimg.com/media/HZaSHgeawAEmQLb.jpg","width":1152},{"height":2048,"id":"2132052182958837760","type":"photo","url":"https://pbs.twimg.com/media/HZaSKg_bkAA93F6.jpg","width":2016}],"post_id":"2132052473171079320","post_url":"https://x.com/i/status/2132052473171079320","posted_at":"2026-12-13T09:58:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> #中国人权 #每日一推 #良心犯 第550期:2026年12月10日，国际人权日当天，现年76岁的湖南邵阳著名人权捍卫者朱承志先生 @a13887665440 在云南省文山州富宁县被湖南国保跨省抓捕，并被以涉嫌“煽动颠覆国家政权罪”刑事拘留，目前其被关押地点及案件具体详情尚不清楚。
+>
+> #朱承志：1950年10月18日出生，湖南邵阳人，原云南省富宁板仑各门锰矿矿主，著名人权捍卫者，曾获中国民主教育基金会颁发的“2012年度杰出民主人士奖”。
+>
+> 早年因矿场经营纠纷及上访维权遭打压，后积极参与民间维权等公益活动，曾声援福州三网友案；冒险到医院探望民主斗士李旺阳，并协助香港媒体采访李旺阳，因此受到当局持续严厉的打压。
+>
+> 2012年6月，曾因被怀疑拍摄李旺阳被当局布局自杀短片，且拒绝在“不再关注李旺阳死亡事件保证书”上签字，而被警方软禁家中，后又被湖南省公安厅以“扰乱社会治安”罪由拘留，同年 7月25日，被以涉嫌“煽动颠覆国家政权罪”被捕，2013年2月1日取保候审。此后又因纪念民主先驱林昭、声援李旺阳等活动，多次遭警方拦截、殴打及拘押。
+>
+> 2018年4月29日，朱承志与多名维权人士前往苏州纪念林昭逝世50周年，再次遭警方抓捕，随后被指定居所监视居住，后经多次变更罪名，最终以“寻衅滋事罪”被起诉。2020年8月7日，被判处有期徒刑3年6个月，羁押于苏州市第一看守所，2022年刑满获释。其获释后，仍多次因纪念林昭、李旺阳遭警方拦截和遣返。
+>
+> 2026年12月10日，朱承志再次被以涉嫌“煽动颠覆国家政权罪”刑事拘留。该案具体详情目前尚不清楚，后续情况本推将持续关注。
+> #HRIC #关注在押良心犯 #朱承志
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZaQvd_aEAAkHqS.png> · <https://pbs.twimg.com/media/HZaSCw-bEAAXO6y.jpg> · <https://pbs.twimg.com/media/HZaSHgeawAEmQLb.jpg> · <https://pbs.twimg.com/media/HZaSKg_bkAA93F6.jpg>
+
 ## [@QuantumTransf · 2026-12-13T10:33:59+00:00](<https://x.com/i/status/2132061462747386015>)
 
 <!-- radar-post {"author":{"handle":"QuantumTransf","id":"1692126794055647232","name":"Yuu💖"},"kind":"repost","media":[{"height":972,"id":"2132061433106153472","type":"photo","url":"https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg","width":619}],"post_id":"2132061462747386015","post_url":"https://x.com/i/status/2132061462747386015","posted_at":"2026-12-13T10:33:59+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
