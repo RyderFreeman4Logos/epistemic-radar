@@ -125747,7 +125747,7 @@
 
 ## [@Scobleizer · 2026-11-10T15:00:02+00:00](<https://x.com/i/status/2120169617054450059>)
 
-<!-- radar-post {"author":{"handle":"Scobleizer","id":"13348","name":"Robert Scoble"},"kind":"repost","media":[{"duration":129.546,"format":"video/mp4","height":1080,"id":"2119972239307091968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119972239307091968/img/E5Ctk_UHr9T1fIT0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119972239307091968/vid/avc1/1920x1080/pmc4AVp5ZYOWrbXJ.mp4","width":1920}],"post_id":"2120169617054450059","post_url":"https://x.com/i/status/2120169617054450059","posted_at":"2026-11-10T15:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"Scobleizer","id":"13348","name":"Robert Scoble"},"kind":"repost","media":[{"duration":129.546,"format":"video/mp4","height":1080,"id":"2119972239307091968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119972239307091968/img/E5Ctk_UHr9T1fIT0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119972239307091968/vid/avc1/1920x1080/pmc4AVp5ZYOWrbXJ.mp4","width":1920}],"post_id":"2120169617054450059","post_url":"https://x.com/i/status/2120169617054450059","posted_at":"2026-11-10T15:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > I keep too many coding agent chats open. Then I lose the one that actually needs me.
@@ -129552,7 +129552,7 @@
 
 ## [@edmakethings · 2026-11-12T14:09:24+00:00](<https://x.com/i/status/2120881651832242605>)
 
-<!-- radar-post {"author":{"handle":"edmakethings","id":"2052249871009419264","name":"Edward Ma"},"kind":"repost","links":["https://t.co/M0AT4oqCTP"],"media":[{"duration":10,"format":"video/mp4","height":1080,"id":"2120881628541288449","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120881628541288449/img/L0l0zFy0owLH2n7D.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120881628541288449/vid/avc1/1920x1080/1zAJfh4HfqyB5t1M.mp4","width":1920}],"post_id":"2120881651832242605","post_url":"https://x.com/i/status/2120881651832242605","posted_at":"2026-11-12T14:09:24+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"edmakethings","id":"2052249871009419264","name":"Edward Ma"},"kind":"repost","links":["https://t.co/M0AT4oqCTP"],"media":[{"duration":10,"format":"video/mp4","height":1080,"id":"2120881628541288449","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120881628541288449/img/L0l0zFy0owLH2n7D.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120881628541288449/vid/avc1/1920x1080/1zAJfh4HfqyB5t1M.mp4","width":1920}],"post_id":"2120881651832242605","post_url":"https://x.com/i/status/2120881651832242605","posted_at":"2026-11-12T14:09:24+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > Celebrating our launch, we’re offering 0% markup, oh no actually negative markup, on Seedance and Fable 5.2! https://t.co/M0AT4oqCTP
@@ -131479,7 +131479,7 @@
 
 ## [@ritwikpavan · 2026-11-13T18:01:16+00:00](<https://x.com/i/status/2121302390334972373>)
 
-<!-- radar-post {"author":{"handle":"ritwikpavan","id":"2440296973","name":"Ritwik Pavan"},"kind":"repost","media":[{"duration":40.96,"format":"video/mp4","height":1080,"id":"2121301402517655553","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121301402517655553/img/OZ_Yc8XpthJVaf-a.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121301402517655553/vid/avc1/1920x1080/CBBv4VL4vu57_WnW.mp4","width":1920}],"post_id":"2121302390334972373","post_url":"https://x.com/i/status/2121302390334972373","posted_at":"2026-11-13T18:01:16+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"ritwikpavan","id":"2440296973","name":"Ritwik Pavan"},"kind":"repost","media":[{"duration":40.96,"format":"video/mp4","height":1080,"id":"2121301402517655553","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121301402517655553/img/OZ_Yc8XpthJVaf-a.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121301402517655553/vid/avc1/1920x1080/CBBv4VL4vu57_WnW.mp4","width":1920}],"post_id":"2121302390334972373","post_url":"https://x.com/i/status/2121302390334972373","posted_at":"2026-11-13T18:01:16+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > NEW: @slashvibe_ai built a physical device for managing multiple AI agents.
@@ -151285,7 +151285,7 @@
 
 ## [@0xJeffrey_Xie · 2026-11-23T04:38:20+00:00](<https://x.com/i/status/2124724205724033240>)
 
-<!-- radar-post {"author":{"handle":"0xJeffrey_Xie","id":"1426916456596344838","name":"JEFFREY (先信资本)"},"kind":"repost","post_id":"2124724205724033240","post_url":"https://x.com/i/status/2124724205724033240","posted_at":"2026-11-23T04:38:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"},"kind":"quote","links":["https://t.co/05wuVYgiNP"],"media":[{"height":1154,"id":"2123964035385143296","type":"photo","url":"https://pbs.twimg.com/media/HXnWCXTWMAA5j5Z.jpg","width":2048}],"post_id":"2123964038803513578","post_url":"https://x.com/i/status/2123964038803513578","posted_at":"2026-11-21T02:17:42+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2118443761051292118"},"quotes":"https://x.com/i/status/2123964038803513578","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"0xJeffrey_Xie","id":"1426916456596344838","name":"JEFFREY (先信资本)"},"kind":"repost","post_id":"2124724205724033240","post_url":"https://x.com/i/status/2124724205724033240","posted_at":"2026-11-23T04:38:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"},"kind":"quote","links":["https://t.co/05wuVYgiNP"],"media":[{"height":1154,"id":"2123964035385143296","type":"photo","url":"https://pbs.twimg.com/media/HXnWCXTWMAA5j5Z.jpg","width":2048}],"post_id":"2123964038803513578","post_url":"https://x.com/i/status/2123964038803513578","posted_at":"2026-11-21T02:17:42+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2118443761051292118"},"quotes":"https://x.com/i/status/2123964038803513578","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > 《我最新注册claude code账号流程》
@@ -164868,7 +164868,7 @@
 
 ## [@app_sail · 2026-11-29T02:16:47+00:00](<https://x.com/i/status/2126862909208924210>)
 
-<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","post_id":"2126862909208924210","post_url":"https://x.com/i/status/2126862909208924210","posted_at":"2026-11-29T02:16:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126858192483487750","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","post_id":"2126862909208924210","post_url":"https://x.com/i/status/2126862909208924210","posted_at":"2026-11-29T02:16:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126858192483487750","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > 这是大招啊，想写商单赚钱 的朋友们 请点赞收藏
