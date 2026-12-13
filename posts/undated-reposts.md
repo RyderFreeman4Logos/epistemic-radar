@@ -189450,7 +189450,7 @@
 
 ## [@pequityresearch · 2026-12-11T07:15:08+00:00](<https://x.com/i/status/2131286646427357658>)
 
-<!-- radar-post {"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"repost","post_id":"2131286646427357658","post_url":"https://x.com/i/status/2131286646427357658","posted_at":"2026-12-11T07:15:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131276925641613377","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"repost","post_id":"2131286646427357658","post_url":"https://x.com/i/status/2131286646427357658","posted_at":"2026-12-11T07:15:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131276925641613377","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > @damnang2 You are always ahead of everyone!
@@ -191666,6 +191666,23 @@
 > more beautifully, it absolutely /is/ chock full of whimsy and delight when doing ~literally anything, exactly as people say
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@Savsays · 2026-12-12T19:31:12+00:00](<https://x.com/i/status/2131834271191241170>)
+
+<!-- radar-post {"author":{"handle":"Savsays","id":"971841850695979010","name":"Savanah Hernandez"},"kind":"repost","links":["https://t.co/VVIPbrgmtD"],"media":[{"duration":21.7,"format":"video/mp4","height":1080,"id":"2131834127863439360","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131834127863439360/img/peSMqglwKMWVP8Vz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131834127863439360/vid/avc1/1920x1080/qj85FtJpOjJ9ne7A.mp4","width":1920}],"post_id":"2131834271191241170","post_url":"https://x.com/i/status/2131834271191241170","posted_at":"2026-12-12T19:31:12+00:00","repost_time":null,"reposted_by":[{"handle":"snowboat84","id":"863762478668414976","name":"snowboat"}]} -->
+
+<!-- radar-text text -->
+> WASHINGTON- Huge crowds have gathered outside of Seattle to chant “Justice for Jacky” while waving American flags.&#32;
+>
+> One sign reads “old enough to kill, old enough for jail”&#32;
+>
+> Huge presence from the Asian community out to protest today: https://t.co/VVIPbrgmtD
+
+**Reposted by** @snowboat84 · repost time unknown
+
+**Links** · <https://t.co/VVIPbrgmtD>
+
+**Media** · <https://video.twimg.com/amplify_video/2131834127863439360/vid/avc1/1920x1080/qj85FtJpOjJ9ne7A.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131834127863439360/img/peSMqglwKMWVP8Vz.jpg>
 
 ## [@macncrash · 2026-12-12T19:51:57+00:00](<https://x.com/i/status/2131839491795218689>)
 
