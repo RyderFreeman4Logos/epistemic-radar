@@ -144178,7 +144178,7 @@
 
 ## [@robbensinger · 2026-11-20T01:59:39+00:00](<https://x.com/i/status/2123597107710034057>)
 
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2123597107710034057","post_url":"https://x.com/i/status/2123597107710034057","posted_at":"2026-11-20T01:59:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2123597107710034057","post_url":"https://x.com/i/status/2123597107710034057","posted_at":"2026-11-20T01:59:39+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123486348992774407","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Here are some quotes from Dario that would be vastly better than ducking the question, if Dario would just listen to Dario on this issue:
@@ -144196,6 +144196,8 @@
 > AI poses "the single most serious national security threat we’ve faced in a century, possibly ever". (Still vaguer than ideal, but a lot better than "this technology has very real risks" and a vague mention of "losing control of AI systems".)
 >
 > "It is clear that, if for some reason it chose to do so, &#91;superhuman AI] would have a fairly good shot at taking over the world &#91;...] and imposing its will on everyone else".
+
+**Reply to** · <https://x.com/i/status/2123486348992774407>
 
 **Reposted by** @robbensinger · repost time unknown
 
