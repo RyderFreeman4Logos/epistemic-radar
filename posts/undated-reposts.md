@@ -192297,6 +192297,27 @@
 
 **Media** · <https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png>
 
+## [@ganfanren_ai · 2026-12-13T14:18:56+00:00](<https://x.com/i/status/2132118073234927871>)
+
+<!-- radar-post {"author":{"handle":"ganfanren_ai","id":"2042892933452451840","name":"饭饭猛猛炫、"},"kind":"repost","links":["https://t.co/FOSW9uanga"],"media":[{"height":598,"id":"2132114814424236032","type":"photo","url":"https://pbs.twimg.com/media/HZbLIJYawAAImSw.png","width":589},{"height":233,"id":"2132115368248590336","type":"photo","url":"https://pbs.twimg.com/media/HZbLoYibwAARkdg.png","width":358}],"post_id":"2132118073234927871","post_url":"https://x.com/i/status/2132118073234927871","posted_at":"2026-12-13T14:18:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123030650559299611","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 拿到 Tibo 送的账号，如果 一直支付失败的话，可以用这个 Infini卡。
+>
+> 我刚刚已经成功了。
+>
+> 我也试了 Fiat 和 Starryblu，都不能支付成功，我猜港卡恐怕也费劲，就直接用这个美卡了
+>
+> 注册好简单的，👇👇👇 https://t.co/FOSW9uanga
+
+**Quote** · <https://x.com/i/status/2123030650559299611>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/FOSW9uanga>
+
+**Media** · <https://pbs.twimg.com/media/HZbLIJYawAAImSw.png> · <https://pbs.twimg.com/media/HZbLoYibwAARkdg.png>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
