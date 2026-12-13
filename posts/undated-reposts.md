@@ -191730,11 +191730,13 @@
 
 ## [@kalomaze · 2026-12-12T18:11:47+00:00](<https://x.com/i/status/2131814287010415038>)
 
-<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131812364886716459","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > its a good model. its a very very good model. terrifyingly, it's still kinda clear that they undersaturated the thing during post training.
 > more beautifully, it absolutely /is/ chock full of whimsy and delight when doing ~literally anything, exactly as people say
+
+**Reply to** · <https://x.com/i/status/2131812364886716459>
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
