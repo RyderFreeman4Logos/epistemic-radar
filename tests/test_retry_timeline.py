@@ -30,6 +30,7 @@ class RetryTimelineTest(unittest.TestCase):
                         timezone,local_date,utc_end,state,reason);
                     CREATE TABLE daily_attempts (window_id,attempt,finished_at,started_at,evidence,state,generation);
                     CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
+                    CREATE TABLE daily_pages (window_id,attempt,page,evidence);
                     CREATE TABLE operational_holds (name);
                     INSERT INTO daily_watch_bindings VALUES ('a','approved',1);
                 """)
@@ -54,6 +55,97 @@ class RetryTimelineTest(unittest.TestCase):
                 run(args)
             chosen = [call.args[2] for call in submit.call_args_list]
             self.assertEqual(chosen, ids[18:22] + ids[:4])
+
+    def test_first_page_retry_keeps_repairs_and_history_in_their_slots(self):
+        zone = ZoneInfo("America/Los_Angeles")
+        midnight = int(datetime(2026, 12, 12, tzinfo=zone).timestamp())
+        now = midnight + 20 * 3600
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            args = SimpleNamespace(config=root / "bot.toml", watch_keys=root / "watch.txt",
+                                   bot=root / "bot", dry_run=False)
+            repair = root / "telegram-archive-bot-fx-repair"
+            repair.touch()
+            args.config.write_text(f'state_dir="{root}"\n[daily]\nenabled=true\n[daily.provider]\nkind="fx_twitter"\n')
+            archive = root / "archive.sqlite"
+            with closing(sqlite3.connect(archive)) as db:
+                db.executescript("""
+                    CREATE TABLE daily_windows (id,account_id,attempts,next_attempt_at,manifest,
+                        timezone,local_date,utc_start,utc_end,state,reason,cursor);
+                    CREATE TABLE daily_attempts (window_id,attempt,finished_at,started_at,evidence,
+                        state,generation,cursor);
+                    CREATE TABLE daily_pages (window_id,attempt,page,evidence);
+                    CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
+                    CREATE TABLE operational_holds (name);
+                """)
+                keys = []
+
+                def add(key, *, history=False, cycle=False, cursor=None, status=500,
+                        provider="fx-twitter-v2", future=False, wait=0):
+                    rank = len(keys)
+                    keys.append(key)
+                    identity = f"{rank:064x}"
+                    end = midnight if history else midnight + 86400
+                    day = "2026-12-11" if history else "2026-12-12"
+                    finished = now - 7200 + rank
+                    due = now + 1 if future else now - 300 + rank
+                    reason = "cursor_or_coverage_gap" if cycle else "provider_http_failure"
+                    state = "blocked" if cycle else "failed"
+                    outcome = {"http_status": status, "retry_after_seconds": wait}
+                    if cursor != "missing":
+                        outcome["request_cursor"] = cursor
+                    evidence = {"provider": provider, "reason": reason, "outcome": outcome}
+                    if cycle:
+                        evidence["scan"] = {"gaps": ["cursor_cycle"]}
+                    db.execute("INSERT INTO daily_watch_bindings VALUES(?,?,1)", (key, key))
+                    db.execute("INSERT INTO daily_windows VALUES(?,?,3,?,?,?,?,?,?,?,?,'loop')",
+                               (identity, key, due, json.dumps({"watch": {"key": key}}), zone.key,
+                                day, end - 86400, end, state, reason if cycle else "attempt_budget_exhausted"))
+                    db.execute("INSERT INTO daily_attempts VALUES(?,3,?,?,?,?,4,'loop')",
+                               (identity, finished, finished - 1, json.dumps(evidence), state))
+                    return identity
+
+                older = [add(f"older{i}", history=True, cursor="next") for i in range(4)]
+                add("older-empty", history=True)
+                first = add("first", cursor="next")
+                last = add("last", cursor="next")
+                previous = add("previous")
+                db.execute("INSERT INTO daily_pages VALUES(?,1,1,'{}')", (previous,))
+                add("missing", cursor="missing")
+                add("non-fx", provider="other")
+                add("unavailable", status=503)
+                add("denied", status=403)
+                add("future", future=True)
+                add("retry-after", wait=86400)
+                eligible = [add("earliest"), add("later")]
+                repairs = [add(f"repair{i}", cycle=True, status=200, cursor="loop") for i in range(2)]
+                args.watch_keys.write_text("\n".join(keys))
+                db.commit()
+
+                def check(ordinary, *, size=8):
+                    half = size // 2
+                    with patch("tools.retry_timeline.BATCH_SIZE", size), \
+                            patch("tools.retry_timeline.time.time", return_value=now), \
+                            patch("tools.retry_timeline.requeue", return_value="accepted") as submit, \
+                            patch("builtins.print"):
+                        run(args)
+                    expected = [(repair, args.config, i, "--refresh-open-fx-empty-cursor") for i in repairs[:half // 2]]
+                    expected.extend((args.bot, args.config, i) for i in ordinary + older[:half])
+                    self.assertEqual([call.args for call in submit.call_args_list], expected)
+
+                # Two due repairs, two ordinary slots, four older windows.
+                check([first, eligible[0]])
+                # A single ordinary slot must retain the oldest due window.
+                check([first], size=4)
+                db.execute("UPDATE daily_attempts SET evidence=json_set(evidence, '$.outcome.request_cursor', null) "
+                           "WHERE window_id=?", (first,))
+                db.commit()
+                check([first, last])
+
+                # No qualifying candidate remains once all three have a stored page.
+                db.executemany("INSERT INTO daily_pages VALUES(?,1,1,'{}')", [(i,) for i in [first] + eligible])
+                db.commit()
+                check([first, last])
 
     def test_retry_batch_lends_slots_without_starving_either_day_or_repair_type(self):
         for n_cycles in range(10):
@@ -125,6 +217,7 @@ class RetryTimelineTest(unittest.TestCase):
                 CREATE TABLE daily_attempts (window_id,attempt,finished_at,started_at,evidence,state,generation);
                 CREATE TABLE daily_watch_bindings (account_id,watch_key,enabled);
                 CREATE TABLE operational_holds (name);
+                CREATE TABLE daily_pages (window_id,attempt,page,evidence);
                 CREATE TABLE failure_events (event_id,observed_at,outcome);
                 INSERT INTO daily_watch_bindings VALUES ('account','approved',1), ('someone','other',1), ('extra','added',1);
             """)

@@ -49,7 +49,12 @@ process that fetches timelines.
 When both queues are busy, each batch reserves four slots for the current
 Los Angeles day and four for earlier dates. Today's slots are shared between
 empty Fx cursor repairs and other due retries. Each queue can use the other's
-unused slots. Ordinary retries within a queue run in order of eligibility.
+unused slots. Ordinary retries run in order of eligibility with one exception.
+When today's ordinary queue has at least two slots and more eligible windows
+than slots, the last slot can go to a window with no stored page whose most
+recent Fx request for the first page returned HTTP 500. The earliest eligible
+such window gets priority only if none is already selected. This changes
+neither the cooldowns nor the cursor used by the collector.
 The journal fields `selected_today` and `selected_history` count selected
 windows, including repairs. The results field records whether the collector
 accepted them. A successful page fetch needs its own receipt.

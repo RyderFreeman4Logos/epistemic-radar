@@ -43,7 +43,7 @@ def retry_at(reason, status, finished, next_attempt, retry_after, attempts, nati
     return max(next_attempt, finished + max(backoff, retry_after or 0))
 
 
-def candidates(archive, starts, now, *, include_day=False):
+def candidates(archive, starts, now, *, include_day=False, include_priority=False):
     uri = archive.resolve().as_uri() + "?mode=ro"
     today = datetime.fromtimestamp(now, ZoneInfo(TIMEZONE)).date().isoformat()
     # shortcut: queries the RC5 retry evidence until a read-only producer endpoint exposes it.
@@ -52,7 +52,14 @@ def candidates(archive, starts, now, *, include_day=False):
                coalesce(json_extract(a.evidence,'$.reason'),
                         CASE WHEN a.state='interrupted' THEN 'interrupted' END),
                json_extract(a.evidence,'$.outcome.http_status'),
-               json_extract(a.evidence,'$.outcome.retry_after_seconds'),a.generation,w.local_date
+               json_extract(a.evidence,'$.outcome.retry_after_seconds'),a.generation,w.local_date,
+               CASE WHEN w.local_date=?
+                         AND json_extract(a.evidence,'$.provider')='fx-twitter-v2'
+                         AND json_extract(a.evidence,'$.reason')='provider_http_failure'
+                         AND json_extract(a.evidence,'$.outcome.http_status')=500
+                         AND json_type(a.evidence,'$.outcome.request_cursor')='null'
+                    THEN NOT EXISTS (SELECT 1 FROM daily_pages p WHERE p.window_id=w.id)
+                    ELSE 0 END
         FROM daily_windows w JOIN daily_attempts a ON a.window_id=w.id AND a.attempt=w.attempts
         JOIN daily_watch_bindings b ON b.account_id=w.account_id
            AND b.watch_key=json_extract(w.manifest,'$.watch.key')
@@ -65,9 +72,9 @@ def candidates(archive, starts, now, *, include_day=False):
     with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
         db.execute("PRAGMA query_only=ON")
         approved = json.dumps({key: start.isoformat() for key, start in starts.items()})
-        rows = db.execute(query, [approved, TIMEZONE, min(starts.values()).isoformat(), today, now]).fetchall()
+        rows = db.execute(query, [today, approved, TIMEZONE, min(starts.values()).isoformat(), today, now]).fetchall()
         result = []
-        for identity, attempts, due, finished, reason, status, retry_after, generation, day in rows:
+        for identity, attempts, due, finished, reason, status, retry_after, generation, day, first_page in rows:
             if reason is None:
                 # RC5 stores collector exceptions in the matching failure event.
                 event = digest(f"timeline:{identity}:{attempts}:{generation}:finish:Internal:Failed".encode())
@@ -77,7 +84,11 @@ def candidates(archive, starts, now, *, include_day=False):
                 ).fetchone():
                     reason = "collection_state_or_storage_error"
             row = (identity, attempts, due, finished, reason, status, retry_after)
-            result.append((*row, day == today) if include_day else row)
+            if include_day:
+                row += (day == today,)
+            if include_priority:
+                row += (bool(first_page),)
+            result.append(row)
         return result
 
 
@@ -116,12 +127,18 @@ def requeue(bot, config, identity, *options):
     return "rejected"
 
 
-def retry_batch(cycles, current, history):
+def retry_batch(cycles, current, history, *, first_pages=()):
     """Share the existing batch between current and closed days, lending unused slots."""
     slots = min(len(cycles) + len(current), max(BATCH_SIZE // 2, BATCH_SIZE - len(history)))
     # Empty cursor repairs and transient failures compete only for today's share.
     repairs = cycles[:max(slots // 2, slots - len(current))]
-    fresh = sorted(current)[:slots - len(repairs)]
+    ordered = sorted(current)
+    fresh = ordered[:slots - len(repairs)]
+    # Only rank already eligible windows. Keep the oldest ordinary retry in the batch.
+    if 2 <= len(fresh) < len(ordered) and first_pages:
+        first = next((row for row in ordered if row[1] in first_pages), None)
+        if first is not None and first not in fresh:
+            fresh[-1] = first
     return repairs, fresh, sorted(history)[:BATCH_SIZE - slots]
 
 
@@ -147,18 +164,21 @@ def run(args):
     cycle_ids = set(cycles)
     current, history = [], []
     waiting = Counter()
-    rows = candidates(archive, starts, now, include_day=True)
-    for identity, attempts, due, finished, reason, status, retry_after, is_today in rows:
+    first_pages = set()
+    rows = candidates(archive, starts, now, include_day=True, include_priority=True)
+    for identity, attempts, due, finished, reason, status, retry_after, is_today, first_page in rows:
         if identity in cycle_ids:
             continue
         at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
         if at is not None and at <= now:
             queue = current if is_today else history
             queue.append((at, checked_id(identity), reason))
+            if is_today and first_page:
+                first_pages.add(identity)
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
     results = Counter()
-    repairs, fresh, backfill = retry_batch(cycles, current, history)
+    repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages)
     for identity in repairs:
         outcome = "preview" if args.dry_run else requeue(
             repair_bot, args.config, checked_id(identity), "--refresh-open-fx-empty-cursor")
