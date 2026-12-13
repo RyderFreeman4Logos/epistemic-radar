@@ -191870,6 +191870,17 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>
 
+## [@AcerFur · 2026-12-12T17:40:06+00:00](<https://x.com/i/status/2131806313634021661>)
+
+<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","post_id":"2131806313634021661","post_url":"https://x.com/i/status/2131806313634021661","posted_at":"2026-12-12T17:40:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131805590796075321","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+
+<!-- radar-text text -->
+> Theory building!!
+
+**Reply to** · <https://x.com/i/status/2131805590796075321>
+
+**Reposted by** @deredleritt3r · repost time unknown
+
 ## [@kalomaze · 2026-12-12T18:11:47+00:00](<https://x.com/i/status/2131814287010415038>)
 
 <!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131812364886716459","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
