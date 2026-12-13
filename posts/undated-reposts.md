@@ -191731,6 +191731,25 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131875749514645504/vid/avc1/1920x1080/CValnURGauiLjpkc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131875749514645504/img/-TsDsw2af_anChOq.jpg>
 
+## [@nipuxx · 2026-12-12T23:28:32+00:00](<https://x.com/i/status/2131893998042374376>)
+
+<!-- radar-post {"author":{"handle":"nipuxx","id":"1924174495151177728","name":"nipux"},"kind":"repost","links":["https://t.co/bGrgldzxjU"],"media":[{"duration":29.166,"format":"video/mp4","height":2160,"id":"2131893096421920768","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131893096421920768/img/sXs8xFz1CNCsyP6G.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131893096421920768/vid/avc1/3840x2160/KHMUpDhbToisC71q.mp4","width":3840}],"post_id":"2131893998042374376","post_url":"https://x.com/i/status/2131893998042374376","posted_at":"2026-12-12T23:28:32+00:00","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+
+<!-- radar-text text -->
+> We raised a $1.4M pre-seed to build AI at the speed of thought—In Canada.
+>
+> By replacing token-by-token generation with diffusion, we will serve models at 10x the speed of OpenAI and Anthropic.
+>
+> Backed by Y Combinator, Garage VC, and Velocity Accelerator.
+>
+> Release soon :) https://t.co/bGrgldzxjU
+
+**Reposted by** @spiritbuun · repost time unknown
+
+**Links** · <https://t.co/bGrgldzxjU>
+
+**Media** · <https://video.twimg.com/amplify_video/2131893096421920768/vid/avc1/3840x2160/KHMUpDhbToisC71q.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131893096421920768/img/sXs8xFz1CNCsyP6G.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
