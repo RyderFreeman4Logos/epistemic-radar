@@ -190747,6 +190747,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZSutrvaoAAPqOJ.jpg>
 
+## [@Patton0604 · 2026-12-11T22:55:58+00:00](<https://x.com/i/status/2131523413793767903>)
+
+<!-- radar-post {"author":{"handle":"Patton0604","id":"1269090759564832770","name":"巴顿（George Patton)"},"kind":"repost","links":["https://t.co/Es9asmERZt"],"media":[{"duration":23.461,"format":"video/mp4","height":1920,"id":"2131523285435154433","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131523285435154433/img/qfU019cz-4PRrgld.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131523285435154433/vid/avc1/1080x1920/sMY0T98ywpNSTD_u.mp4","width":1080}],"post_id":"2131523413793767903","post_url":"https://x.com/i/status/2131523413793767903","posted_at":"2026-12-11T22:55:58+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 这位黑人兄弟在法庭外声援梁杰才的抗议现场说：更多黑人需要到场，声援梁杰才。“没有黑人，没有亚裔，没有种族主义……只有人类。”
+>
+> 为这位兄弟点赞👍 https://t.co/Es9asmERZt
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/Es9asmERZt>
+
+**Media** · <https://video.twimg.com/amplify_video/2131523285435154433/vid/avc1/1080x1920/sMY0T98ywpNSTD_u.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131523285435154433/img/qfU019cz-4PRrgld.jpg>
+
 ## [@CBSNews · 2026-12-11T23:08:13+00:00](<https://x.com/i/status/2131526499354198496>)
 
 <!-- radar-post {"author":{"handle":"CBSNews","id":"15012486","name":"CBS News"},"kind":"repost","media":[{"duration":320.52,"format":"video/mp4","height":1080,"id":"2131526422673924096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131526422673924096/img/cFExg7fpWJ3BVxJy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131526422673924096/vid/avc1/1920x1080/YwIfAdL2SK3Tx-Km.mp4","width":1920}],"post_id":"2131526499354198496","post_url":"https://x.com/i/status/2131526499354198496","posted_at":"2026-12-11T23:08:13+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
