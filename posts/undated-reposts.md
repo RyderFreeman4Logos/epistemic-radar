@@ -192448,6 +192448,22 @@
 
 **Media** · <https://video.twimg.com/tweet_video/HZbyq7ZXIAA8irb.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZbyq7ZXIAA8irb.jpg>
 
+## [@guitaripod · 2026-12-13T22:52:24+00:00](<https://x.com/i/status/2132247293650780548>)
+
+<!-- radar-post {"author":{"handle":"guitaripod","id":"1160223221037305856","name":"ᛗᚨᚱᚴᚢᛋ"},"kind":"repost","links":["https://guitaripod.github.io/blackwall/#optimus-crime~medium","https://t.co/JR0ke6OD9r"],"post_id":"2132247293650780548","post_url":"https://x.com/i/status/2132247293650780548","posted_at":"2026-12-13T22:52:24+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132128389901484509","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy 👍
+> extremely fast&#32;
+>
+> https://t.co/JR0ke6OD9r
+
+**Reply to** · <https://x.com/i/status/2132128389901484509>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://guitaripod.github.io/blackwall/#optimus-crime~medium> · <https://t.co/JR0ke6OD9r>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
