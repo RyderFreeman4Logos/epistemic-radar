@@ -191913,6 +191913,27 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131492169781276672/vid/avc1/1280x720/Sssft9YQO2p6EGN_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131492169781276672/img/jndZtFfX7pvMu_DC.jpg>
 
+## [@ElliotC1 · 2026-12-12T20:15:51+00:00](<https://x.com/i/status/2131845509770006824>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":2805,"id":"2131845501616295936","type":"photo","url":"https://pbs.twimg.com/media/HZXWME_akAALbvD.jpg","width":3630}],"post_id":"2131845509770006824","post_url":"https://x.com/i/status/2131845509770006824","posted_at":"2026-12-12T20:15:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131520631703576823","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 20 hunger striking outside Anthropic until they put a catastrophic risk disclaimer on Claude. This is not yet the most difficult thing I've done in my life, but it's getting close.
+>
+> It doesn't even feel like hunger anymore. It's more of an incessant, gnawing sense of physical wrongness. It doesn't matter whether I'm around food because I'm back to involuntarily visualizing various foods in extreme detail most of the time.
+>
+> Michael is on day 5 and also having a rough time. Days 5-7 were where the "normal type" of hunger peaked for me.
+>
+> Despite this, as Thomas Paine said on December 19th, 1776, "If there must be trouble, let it be in my day, that my child may have peace."
+>
+> Let it be in my day.
+
+**Quote** · <https://x.com/i/status/2131520631703576823>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZXWME_akAALbvD.jpg>
+
 ## [@CKCapitalxx · 2026-12-12T21:33:53+00:00](<https://x.com/i/status/2131865144187822322>)
 
 <!-- radar-post {"author":{"handle":"CKCapitalxx","id":"1264320021481873408","name":"CK Capital"},"kind":"repost","post_id":"2131865144187822322","post_url":"https://x.com/i/status/2131865144187822322","posted_at":"2026-12-12T21:33:53+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
