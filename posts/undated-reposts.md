@@ -191973,6 +191973,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZXWME_akAALbvD.jpg>
 
+## [@mattyglesias · 2026-12-12T20:46:07+00:00](<https://x.com/i/status/2131853126353534991>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/x2hYDAuJf3"],"media":[{"duration":170.766,"format":"video/mp4","height":720,"id":"2131245355014803456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131245355014803456/img/D20Zu1u9Hv3zOOc6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131245355014803456/vid/avc1/1280x720/S1YpftMTyExz-6hU.mp4","width":1280}],"post_id":"2131853126353534991","post_url":"https://x.com/i/status/2131853126353534991","posted_at":"2026-12-12T20:46:07+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Some food for thought here  https://t.co/x2hYDAuJf3
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/x2hYDAuJf3>
+
+**Media** · <https://video.twimg.com/amplify_video/2131245355014803456/vid/avc1/1280x720/S1YpftMTyExz-6hU.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131245355014803456/img/D20Zu1u9Hv3zOOc6.jpg>
+
 ## [@CKCapitalxx · 2026-12-12T21:33:53+00:00](<https://x.com/i/status/2131865144187822322>)
 
 <!-- radar-post {"author":{"handle":"CKCapitalxx","id":"1264320021481873408","name":"CK Capital"},"kind":"repost","post_id":"2131865144187822322","post_url":"https://x.com/i/status/2131865144187822322","posted_at":"2026-12-12T21:33:53+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
