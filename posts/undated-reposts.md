@@ -191935,6 +191935,18 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@charlesxjyang · 2026-12-13T00:35:55+00:00](<https://x.com/i/status/2131910957240635893>)
+
+<!-- radar-post {"author":{"handle":"charlesxjyang","id":"1050150066223116288","name":"Charles Yang"},"kind":"repost","post_id":"2131910957240635893","post_url":"https://x.com/i/status/2131910957240635893","posted_at":"2026-12-13T00:35:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131865785115246998","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> "B300s have become common enough inside China that Peking University uses them for homework...
+> Students in a PKU seminar posted 12 binary Nsight Compute captures (.ncu-rep) from their assignments, plus 4 distinct B300 UUIDs in separate experiment records."
+
+**Quote** · <https://x.com/i/status/2131865785115246998>
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@johnschulman2 · 2026-12-13T00:58:58+00:00](<https://x.com/i/status/2131916758504382625>)
 
 <!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2131916758504382625","post_url":"https://x.com/i/status/2131916758504382625","posted_at":"2026-12-13T00:58:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
