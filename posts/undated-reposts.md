@@ -192055,6 +192055,31 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2131602650747555840/vid/avc1/1920x1080/hVQgsCMv8nCEnmq2.mp4> · <https://pbs.twimg.com/media/HZT6RNWXEAEkaee.jpg>
 
+## [@macncrash · 2026-12-13T03:01:56+00:00](<https://x.com/i/status/2131947703064010996>)
+
+<!-- radar-post {"author":{"handle":"macncrash","id":"2055326963791757312","name":"Joshua"},"kind":"repost","links":["https://github.com/macncrash/blackfoldx.cpp/tree/main/tools/blackfold-service","https://t.co/0NuX0d6pbS"],"media":[{"height":560,"id":"2131947159477960705","type":"photo","url":"https://pbs.twimg.com/media/HZYypWCWQAEM81O.jpg","width":836}],"post_id":"2131947703064010996","post_url":"https://x.com/i/status/2131947703064010996","posted_at":"2026-12-13T03:01:56+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> unsanctioned blackfold.cpp tools cookin.
+>
+> Okay bye bye ollama
+>
+> 1 shot Blackfold Service and ollama removal tool, (for local use of ollama) on MacOS.
+>
+> $  blackfold migrate-ollama --remove-ollama &#91;--dry-run]
+>
+> Oh it has PirateFace/OpenFace support and super duper fast HF downloading.
+>
+> https://t.co/0NuX0d6pbS
+>
+> Enjoy!
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://github.com/macncrash/blackfoldx.cpp/tree/main/tools/blackfold-service> · <https://t.co/0NuX0d6pbS>
+
+**Media** · <https://pbs.twimg.com/media/HZYypWCWQAEM81O.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
