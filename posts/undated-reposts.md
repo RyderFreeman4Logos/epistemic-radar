@@ -73565,10 +73565,12 @@
 
 ## [@huoling19731 · 2026-09-03T10:10:39+00:00](<https://x.com/i/status/2095454416560365818>)
 
-<!-- radar-post {"author":{"handle":"huoling19731","id":"914161732691492866","name":"鶖鷺子"},"kind":"repost","post_id":"2095454416560365818","post_url":"https://x.com/i/status/2095454416560365818","posted_at":"2026-09-03T10:10:39+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"author":{"handle":"huoling19731","id":"914161732691492866","name":"鶖鷺子"},"kind":"repost","post_id":"2095454416560365818","post_url":"https://x.com/i/status/2095454416560365818","posted_at":"2026-09-03T10:10:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095450966237892972","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > @VisAKBh むしろ中国では散々「某主席思想」「某某哲学」があまりにも正当化しすぎて、逆に文献学の正当性を通して、言説の自由を取り戻す方が主流ですね。。
+
+**Reply to** · <https://x.com/i/status/2095450966237892972>
 
 **Reposted by** @marimo_mai · repost time unknown
 
@@ -73750,7 +73752,7 @@
 
 ## [@MJTVHoPin · 2026-09-03T19:42:41+00:00](<https://x.com/i/status/2095598375366443280>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2095597820724076550","modified_at":"1970-01-01T00:00:00.000Z","title":"福山改变想法：自由民主最大的問題，可能不是不自由，而是做不了事情"},"author":{"handle":"MJTVHoPin","id":"845341840618536960","name":"何頻"},"kind":"repost","links":["https://t.co/FFGFxMdL3u","https://x.com/i/article/2095597820724076550"],"post_id":"2095598375366443280","post_url":"https://x.com/i/status/2095598375366443280","posted_at":"2026-09-03T19:42:41+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-03T19:42:41.000Z","id":"2095597820724076550","modified_at":"2026-09-03T19:42:41.000Z","title":"福山改变想法：自由民主最大的問題，可能不是不自由，而是做不了事情"},"author":{"handle":"MJTVHoPin","id":"845341840618536960","name":"何頻"},"kind":"repost","links":["https://t.co/FFGFxMdL3u","https://x.com/i/article/2095597820724076550"],"post_id":"2095598375366443280","post_url":"https://x.com/i/status/2095598375366443280","posted_at":"2026-09-03T19:42:41+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/FFGFxMdL3u
@@ -134129,6 +134131,38 @@
 > @willdepue The sky is not even close to the limit
 
 **Reposted by** @willdepue · repost time unknown
+
+## [@xzhang_billy · 2026-11-15T08:14:31+00:00](<https://x.com/i/status/2121879505170210981>)
+
+<!-- radar-post {"author":{"handle":"xzhang_billy","id":"1974380666944172034","name":"Xuan (Billy) Zhang"},"kind":"repost","links":["https://t.co/0KiMqp8XgO","https://t.co/ENEZq1izTR","https://t.co/IbJoFa8SPV","https://t.co/SZyHFaBOIy","https://t.co/cWiUW0MR1Y","https://t.co/jBjpKoedPm","https://x.com/Selen7005717917/status/2115096138223342072","https://x.com/collinzrj2001/status/2109310595690336566","https://x.com/persdre/status/2117955709778403425","https://x.com/vclee8/status/2108964342679183668","https://x.com/vclee8/status/2120212679470268893","https://x.com/xzhang_billy/status/2117991393683750962"],"post_id":"2121879505170210981","post_url":"https://x.com/i/status/2121879505170210981","posted_at":"2026-11-15T08:14:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xzhang_billy","id":"1974380666944172034","name":"Xuan (Billy) Zhang"},"kind":"original","post_id":"2117991393683750962","post_url":"https://x.com/i/status/2117991393683750962","posted_at":"2026-11-04T14:44:33+00:00"},"quotes":"https://x.com/i/status/2117991393683750962","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+
+<!-- radar-text text -->
+> 总结下简中区与PhD相关理论：
+> 1. 大 Bench 理论：https://t.co/cWiUW0MR1Y
+> 2. 大实习理论：
+> https://t.co/ENEZq1izTR
+> 3. 大粉理论：
+> https://t.co/IbJoFa8SPV
+> 4. 大日结理论：https://t.co/0KiMqp8XgO
+> 5. 大斜率理论：https://t.co/jBjpKoedPm
+> 6. HR 理论：https://t.co/SZyHFaBOIy
+> 颇有百家争鸣的氛围
+
+**Quote** · <https://x.com/i/status/2117991393683750962>
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://t.co/0KiMqp8XgO> · <https://t.co/ENEZq1izTR> · <https://t.co/IbJoFa8SPV> · <https://t.co/SZyHFaBOIy> · <https://t.co/cWiUW0MR1Y> · <https://t.co/jBjpKoedPm> · <https://x.com/Selen7005717917/status/2115096138223342072> · <https://x.com/collinzrj2001/status/2109310595690336566> · <https://x.com/persdre/status/2117955709778403425> · <https://x.com/vclee8/status/2108964342679183668> · <https://x.com/vclee8/status/2120212679470268893> · <https://x.com/xzhang_billy/status/2117991393683750962>
+
+**Quoted post** · @xzhang_billy
+
+<!-- radar-text quote_post.text -->
+> 面对今年异常艰难的就业市场，AI PhD 或许更适合转行做 HR：
+> 1. 深谙大粉理论，个人账号宣传效果拉满。
+> 2. 懂技术，更能精准匹配候选人与实际业务需求。
+> 3. 人脉直达目标群体，同门、同行遍地都是。
+> 4. 熟练使用 AI 工具，招聘提效、候选人体验双提升。
+> 5. 某种程度上，你就是招聘流程里的 SAC。
 
 ## [@shao__meng · 2026-11-15T09:04:06+00:00](<https://x.com/i/status/2121891982654206414>)
 
