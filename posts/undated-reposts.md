@@ -10748,6 +10748,19 @@
 >
 > Very unpopular opinion among Catholics outside my tribe: I think many, many other hierarchs and priests should have been excommunicated before Viganò.
 
+## [@HiTw93 · 2024-07-06T00:10:00+00:00](<https://x.com/i/status/1809379232117833905>)
+
+<!-- radar-post {"author":{"handle":"HiTw93","id":"1521688129559613440","name":"Tw93"},"kind":"repost","links":["https://t.co/gMj4TNqmKu"],"media":[{"height":1508,"id":"1807411213187665920","type":"photo","url":"https://pbs.twimg.com/media/GRU27B0b0AASgwL.jpg","width":3374}],"post_id":"1809379232117833905","post_url":"https://x.com/i/status/1809379232117833905","posted_at":"2024-07-06T00:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"HiTw93","id":"1521688129559613440","name":"Tw93"}]} -->
+
+<!-- radar-text text -->
+> #随便看看 推荐一个超级搞笑的韩剧「心灵的声音」，豆瓣 9.2，应该是看过最最搞笑的韩剧了，每一集不到半小时，一共十集，非常适合下饭视频，也适合周末在家一天就给看完了，非常搞笑，很好看。 https://t.co/gMj4TNqmKu
+
+**Reposted by** @HiTw93 · repost time unknown
+
+**Links** · <https://t.co/gMj4TNqmKu>
+
+**Media** · <https://pbs.twimg.com/media/GRU27B0b0AASgwL.jpg>
+
 ## [@aidan_mclau · 2024-07-14T04:03:06+00:00](<https://x.com/i/status/1812336997912260732>)
 
 <!-- radar-post {"author":{"handle":"aidan_mclau","id":"1261374810254454784","name":"Aidan McLaughlin"},"kind":"repost","links":["https://t.co/cnb8ViuAQ6"],"media":[{"height":234,"id":"1812336902646734848","type":"photo","url":"https://pbs.twimg.com/media/GSa2z4-XIAAprYm.png","width":568}],"post_id":"1812336997912260732","post_url":"https://x.com/i/status/1812336997912260732","posted_at":"2024-07-14T04:03:06+00:00","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
