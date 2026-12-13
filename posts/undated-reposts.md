@@ -9724,7 +9724,7 @@
 
 ## [@ChowdhuryNeil · 2024-05-15T07:53:46+00:00](<https://x.com/i/status/1790651774044680645>)
 
-<!-- radar-post {"author":{"handle":"ChowdhuryNeil","id":"741803354888622081","name":"Neil Chowdhury @ NeurIPS 🇦🇺"},"kind":"repost","post_id":"1790651774044680645","post_url":"https://x.com/i/status/1790651774044680645","posted_at":"2024-05-15T07:53:46+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1790603862132596961","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
+<!-- radar-post {"author":{"handle":"ChowdhuryNeil","id":"741803354888622081","name":"Neil Chowdhury"},"kind":"repost","post_id":"1790651774044680645","post_url":"https://x.com/i/status/1790651774044680645","posted_at":"2024-05-15T07:53:46+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1790603862132596961","repost_time":null,"reposted_by":[{"handle":"leopoldasch","id":"2989966781","name":"Leopold Aschenbrenner"}]} -->
 
 <!-- radar-text text -->
 > ❤️
