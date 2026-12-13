@@ -3,6 +3,7 @@ import argparse
 import json
 import sqlite3
 import subprocess
+import sys
 import time
 import tomllib
 from collections import Counter
@@ -156,6 +157,58 @@ def requeue(bot, config, identity, *options):
     return "rejected"
 
 
+def repeated_history(archive, eligible):
+    """Check only already due historical gaps, using the window/attempt/page keys."""
+    if not eligible:
+        return set()
+    query = """
+        SELECT w.id FROM json_each(?) due
+        CROSS JOIN daily_windows w ON w.id=due.key AND w.attempts=due.value
+        WHERE (SELECT count(*) FROM daily_attempts a
+               WHERE a.window_id=w.id AND a.attempt BETWEEN w.attempts-2 AND w.attempts
+                 AND a.started_at>=w.utc_end AND a.finished_at IS NOT NULL AND a.pages=0
+                 AND json_extract(a.evidence,'$.provider')='fx-twitter-v2'
+                 AND json_extract(a.evidence,'$.reason')='cursor_or_coverage_gap'
+                 AND json_extract(a.evidence,'$.outcome.http_status')=200
+                 AND json_type(a.evidence,'$.outcome.request_cursor')='text'
+                 AND 'cursor_cycle' IN (SELECT value FROM json_each(a.evidence,'$.scan.gaps'))
+              )=3
+          AND EXISTS (
+              SELECT 1 FROM daily_attempts h CROSS JOIN daily_pages p
+              WHERE h.window_id=w.id AND h.attempt<w.attempts-2 AND h.started_at>=w.utc_end
+                AND p.window_id=h.window_id AND p.attempt=h.attempt AND p.page=1
+                AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+                AND json_extract(p.evidence,'$.page.http_status')=200
+                AND json_type(p.evidence,'$.page.request_cursor')='null'
+          )
+    """
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    try:
+        with closing(sqlite3.connect(uri, uri=True, timeout=1)) as db:
+            db.execute("PRAGMA query_only=ON")
+            deadline = time.monotonic() + 2
+            db.set_progress_handler(lambda: time.monotonic() >= deadline, 1000)
+            return {identity for (identity,) in db.execute(query, [json.dumps(eligible)])}
+    except sqlite3.OperationalError as error:
+        if error.sqlite_errorcode not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_INTERRUPT):
+            raise
+        print("History ranking timed out, using ordinary retry order", file=sys.stderr)
+        return set()
+
+
+def history_batch(history, repeated, today_count):
+    """Reserve the oldest eligible probe, lending unfilled slots to today's backlog."""
+    if not repeated:
+        return history
+    ordinary, probes = [], []
+    for row in sorted(history):
+        (probes if row[1] in repeated else ordinary).append(row)
+    slots = BATCH_SIZE - min(today_count, BATCH_SIZE // 2)
+    ordinary = ordinary[:slots - 1]
+    limit = 1 if today_count > BATCH_SIZE // 2 else slots - len(ordinary)
+    return ordinary + probes[:limit]
+
+
 def retry_batch(cycles, current, history, *, first_pages=(), stale=None):
     """Share the existing batch between current and closed days, lending unused slots."""
     slots = min(len(cycles) + len(current), max(BATCH_SIZE // 2, BATCH_SIZE - len(history)))
@@ -200,6 +253,7 @@ def run(args):
     cycle_ids = set(cycles)
     current, history = [], []
     waiting = Counter()
+    eligible_gaps = {}
     first_pages = set()
     rows = candidates(archive, starts, now, include_day=True, include_priority=True)
     for identity, attempts, due, finished, reason, status, retry_after, is_today, first_page in rows:
@@ -209,10 +263,14 @@ def run(args):
         if at is not None and at <= now:
             queue = current if is_today else history
             queue.append((at, checked_id(identity), reason))
+            if not is_today and reason == "cursor_or_coverage_gap" and status == 200 and attempts >= 4:
+                eligible_gaps[identity] = attempts
             if is_today and first_page:
                 first_pages.add(identity)
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
+    ready = len(current) + len(history)
+    history = history_batch(history, repeated_history(archive, eligible_gaps), len(cycles) + len(current))
     results = Counter()
     stale = {}
     if daily["provider"]["kind"] == "fx_twitter":
@@ -225,7 +283,7 @@ def run(args):
     for _, identity, reason in fresh + backfill:
         outcome = "preview" if args.dry_run else requeue(args.bot, args.config, identity)
         results[outcome, reason] += 1
-    print(f"Radar retry queue: ready={len(current) + len(history)} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
+    print(f"Radar retry queue: ready={ready} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
           f"other_gap={waiting['other_gap']} selected_today={len(repairs) + len(fresh)} "
           f"selected_history={len(backfill)} results={dict(results)}")
 

@@ -46,7 +46,7 @@ the approved watch list through the collector's `daily-retry` command. The
 collector retains the cursor, attempts, and pages and remains the only
 process that fetches timelines.
 
-When both queues are busy, each batch reserves four slots for the current
+When both queues are busy, each batch starts with four slots for the current
 Los Angeles day and four for earlier dates. Today's slots are shared between
 empty Fx cursor repairs and other due retries. Each queue can use the other's
 unused slots. For Fx, a window is stale if it has no verified homepage or its
@@ -68,6 +68,14 @@ a new homepage checkpoint. Ranking changes neither cooldowns nor cursors.
 The journal fields `selected_today` and `selected_history` count selected
 windows, including repairs. The results field records whether the collector
 accepted them. A successful page fetch needs its own receipt.
+
+For earlier dates, the timer checks for a verified post-close Fx first page
+followed by three consecutive post-close HTTP 200 cursor cycles with zero
+new pages on the last three attempts. It reserves one slot for the oldest
+eligible window in this group. Other historical retries get the remaining
+history slots. When more than four current-day retries are due, the timer
+lends unused slots to today. Otherwise it can fill them with further
+cycle retries. If the extra read times out, ordinary retry order applies.
 
 The initial delay ranges from 30 minutes for transient transport and server
 errors to six hours for timeline availability errors. The delay grows with
