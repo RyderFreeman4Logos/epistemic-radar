@@ -103429,7 +103429,7 @@
 
 ## [@yucheng · 2026-10-20T20:01:10+00:00](<https://x.com/i/status/2112635255190663250>)
 
-<!-- radar-post {"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"},"kind":"repost","links":["https://t.co/Lxk05qZpqL"],"media":[{"duration":32,"format":"video/mp4","height":1080,"id":"2112635215411867648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112635215411867648/img/vamIDCVWHm6vTEKq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112635215411867648/vid/avc1/1920x1080/WmFXcE8CaXklCR-P.mp4","width":1920}],"post_id":"2112635255190663250","post_url":"https://x.com/i/status/2112635255190663250","posted_at":"2026-10-20T20:01:10+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"},"kind":"repost","links":["https://t.co/Lxk05qZpqL"],"media":[{"duration":32,"format":"video/mp4","height":1080,"id":"2112635215411867648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112635215411867648/img/vamIDCVWHm6vTEKq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112635215411867648/vid/avc1/1920x1080/WmFXcE8CaXklCR-P.mp4","width":1920}],"post_id":"2112635255190663250","post_url":"https://x.com/i/status/2112635255190663250","posted_at":"2026-10-20T20:01:10+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > 更新一下 @tuttihq 现在的达人盘子（10 月 20 日）：
@@ -107921,7 +107921,7 @@
 
 ## [@WeiYipei · 2026-10-25T14:37:09+00:00](<https://x.com/i/status/2114365652874232023>)
 
-<!-- radar-post {"author":{"handle":"WeiYipei","id":"3396007690","name":"生姜Iris"},"kind":"repost","media":[{"height":1152,"id":"2114365644250726400","type":"photo","url":"https://pbs.twimg.com/media/HVe8Wd7awAA1G03.jpg","width":2048},{"height":2048,"id":"2114365644309495809","type":"photo","url":"https://pbs.twimg.com/media/HVe8WeJbgAEhjAM.jpg","width":1536},{"height":1276,"id":"2114365644250759168","type":"photo","url":"https://pbs.twimg.com/media/HVe8Wd7bQAAoTi4.jpg","width":1702},{"height":1706,"id":"2114365644322070528","type":"photo","url":"https://pbs.twimg.com/media/HVe8WeMbYAAIB_s.jpg","width":1279}],"post_id":"2114365652874232023","post_url":"https://x.com/i/status/2114365652874232023","posted_at":"2026-10-25T14:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
+<!-- radar-post {"author":{"handle":"WeiYipei","id":"3396007690","name":"生姜Iris"},"kind":"repost","media":[{"height":1152,"id":"2114365644250726400","type":"photo","url":"https://pbs.twimg.com/media/HVe8Wd7awAA1G03.jpg","width":2048},{"height":2048,"id":"2114365644309495809","type":"photo","url":"https://pbs.twimg.com/media/HVe8WeJbgAEhjAM.jpg","width":1536},{"height":1276,"id":"2114365644250759168","type":"photo","url":"https://pbs.twimg.com/media/HVe8Wd7bQAAoTi4.jpg","width":1702},{"height":1706,"id":"2114365644322070528","type":"photo","url":"https://pbs.twimg.com/media/HVe8WeMbYAAIB_s.jpg","width":1279}],"post_id":"2114365652874232023","post_url":"https://x.com/i/status/2114365652874232023","posted_at":"2026-10-25T14:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
 
 <!-- radar-text text -->
 > 匆匆忙忙的北京之旅马上要落幕啦！
@@ -191712,6 +191712,29 @@
 **Links** · <https://t.co/VVIPbrgmtD>
 
 **Media** · <https://video.twimg.com/amplify_video/2131834127863439360/vid/avc1/1920x1080/qj85FtJpOjJ9ne7A.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131834127863439360/img/peSMqglwKMWVP8Vz.jpg>
+
+## [@Wrari777 · 2026-12-12T19:51:36+00:00](<https://x.com/i/status/2131839403509055909>)
+
+<!-- radar-post {"author":{"handle":"Wrari777","id":"2862597172","name":"Wrari"},"kind":"repost","links":["https://t.co/iSrdupM0L4"],"media":[{"duration":20.633,"format":"video/mp4","height":720,"id":"2131839345308897280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131839345308897280/img/Te_p4TDTZqjAij7k.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131839345308897280/vid/avc1/1280x720/YGCneKc7lZyYfdfb.mp4","width":1280},{"duration":18.9,"format":"video/mp4","height":720,"id":"2131839345321512960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131839345321512960/img/CCO-VWk3pq3sfevF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131839345321512960/vid/avc1/1280x720/m4qRkzTMvhgRdOUm.mp4","width":1280}],"post_id":"2131839403509055909","post_url":"https://x.com/i/status/2131839403509055909","posted_at":"2026-12-12T19:51:36+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 📍 Chicago Illinois&#32;
+>
+> Remember Jacky‼️
+>
+> Justice For Jacky ‼️
+>
+> We are all Jacky ‼️
+>
+> #JackyJieCaiLiang 🕊️🇺🇸🇨🇳
+> #RIPJacky
+> #AsianLivesMatter https://t.co/iSrdupM0L4
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/iSrdupM0L4>
+
+**Media** · <https://video.twimg.com/amplify_video/2131839345308897280/vid/avc1/1280x720/YGCneKc7lZyYfdfb.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131839345308897280/img/Te_p4TDTZqjAij7k.jpg> · <https://video.twimg.com/amplify_video/2131839345321512960/vid/avc1/1280x720/m4qRkzTMvhgRdOUm.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131839345321512960/img/CCO-VWk3pq3sfevF.jpg>
 
 ## [@macncrash · 2026-12-12T19:51:57+00:00](<https://x.com/i/status/2131839491795218689>)
 
