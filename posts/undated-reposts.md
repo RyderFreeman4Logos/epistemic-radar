@@ -191642,6 +191642,48 @@
 
 **Media** · <https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg>
 
+## [@WhatMathMeans · 2026-12-12T17:06:30+00:00](<https://x.com/i/status/2131797854528188898>)
+
+<!-- radar-post {"author":{"handle":"WhatMathMeans","id":"2103150365969383424","name":"Anonymous"},"kind":"repost","media":[{"height":1384,"id":"2131797077654999040","type":"photo","url":"https://pbs.twimg.com/media/HZWqJbrXkAAsgS2.jpg","width":1280}],"post_id":"2131797854528188898","post_url":"https://x.com/i/status/2131797854528188898","posted_at":"2026-12-12T17:06:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"quote","links":["https://t.co/chykk8PESQ","https://zenodo.org/records/24616012"],"media":[{"height":841,"id":"2130794877671837696","type":"photo","url":"https://pbs.twimg.com/media/HZIaptzaEAAfFM-.png","width":595},{"height":1587,"id":"2130794919652712448","type":"photo","url":"https://pbs.twimg.com/media/HZIasKMbYAA00mu.jpg","width":1683}],"post_id":"2130796015620083983","post_url":"https://x.com/i/status/2130796015620083983","posted_at":"2026-12-09T22:45:33+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130735364981891579"},"quotes":"https://x.com/i/status/2130796015620083983","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Hello, I'm the author of that paper.
+>
+> Despite the fact it looks like magic, what I did was actually very simple...&#32;&#32;
+>
+> 1) Take the mathematics we already use to describe light 2) Give it a closed three-dimensional geometry (Luminet's dodecahedral space topology theory), and demonstrate that light can circulate within that geometry indefinitely, obeying Maxwell’s equations without the need to postulate a background spacetime, matter, mirrors, etc.
+>
+> This experiment answers a pretty fundamental question about the nature of reality: does light require a space in which to exist, a background topology distinct from it as a substance or can its geometry itself constitute a space?&#32;
+>
+> The answer is yes, the geometry of light constitutes the physical essence of spacetime itself. That means information has gravitational mass.
+>
+> Light is bedrock for physics; that is the implication.&#32;
+>
+> Here's the ontological structure of hydrogen, for example, pulled from the Poincare' homology sphere (not to be confused with the Poincare sphere) via the Riemann zeta function.&#32;&#32;
+>
+> What this work is attempting to present, with caution, is the source code of spacetime, i.e. light itself.
+
+**Quote** · <https://x.com/i/status/2130796015620083983>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZWqJbrXkAAsgS2.jpg>
+
+**Quoted post** · @App0zai
+
+<!-- radar-text quote_post.text -->
+> Horrifyingly, this physics paper points to the exact same intuition
+>
+> Treating numbers not as flat quantities, but as coordinates on a deeper geometric space that generates ELECTROMAGNETIC FIELDS and PARTICLE PROPERTIES!!!
+>
+> https://t.co/chykk8PESQ
+
+**Quote** · <https://x.com/i/status/2130735364981891579>
+
+**Links** · <https://t.co/chykk8PESQ> · <https://zenodo.org/records/24616012>
+
+**Media** · <https://pbs.twimg.com/media/HZIaptzaEAAfFM-.png> · <https://pbs.twimg.com/media/HZIasKMbYAA00mu.jpg>
+
 ## [@barakgila · 2026-12-12T17:07:15+00:00](<https://x.com/i/status/2131798045994225939>)
 
 <!-- radar-post {"author":{"handle":"barakgila","id":"1319447491","name":"Barak Gila"},"kind":"repost","links":["https://t.co/egQee98Siu"],"media":[{"height":2404,"id":"2131798037932707840","type":"photo","url":"https://pbs.twimg.com/media/HZWrBU_akAAhPis.jpg","width":1080},{"height":2404,"id":"2131798042554826752","type":"photo","url":"https://pbs.twimg.com/media/HZWrBmNagAAuLU7.jpg","width":1080}],"post_id":"2131798045994225939","post_url":"https://x.com/i/status/2131798045994225939","posted_at":"2026-12-12T17:07:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"original","link_card":{"title":"Vote on the worst tweets of 2026","url":"https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026"},"links":["https://t.co/nKaZMsfSHC","https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026"],"post_id":"2131769103996100999","post_url":"https://x.com/i/status/2131769103996100999","posted_at":"2026-12-12T15:12:15+00:00"},"quotes":"https://x.com/i/status/2131769103996100999","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -191854,6 +191896,15 @@
 **Links** · <https://t.co/bGrgldzxjU>
 
 **Media** · <https://video.twimg.com/amplify_video/2131893096421920768/vid/avc1/3840x2160/KHMUpDhbToisC71q.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131893096421920768/img/sXs8xFz1CNCsyP6G.jpg>
+
+## [@johnschulman2 · 2026-12-13T00:58:58+00:00](<https://x.com/i/status/2131916758504382625>)
+
+<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2131916758504382625","post_url":"https://x.com/i/status/2131916758504382625","posted_at":"2026-12-13T00:58:58+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> The Euclidean tensor geometry stuff is cool -- it's basically distance-weighted entanglement (bits * meters). If you're familiar with quantum information, you'll get a kick out of it. I don't understand how it fits into all these proofs, but it's a surprisingly natural idea.
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
