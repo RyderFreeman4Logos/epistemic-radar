@@ -192297,6 +192297,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png>
 
+## [@andrewmichaelio · 2026-12-13T13:37:00+00:00](<https://x.com/i/status/2132107520923644036>)
+
+<!-- radar-post {"author":{"handle":"andrewmichaelio","id":"1641862247340298240","name":"Andrew"},"kind":"repost","links":["https://t.co/nSWgcbMhEh"],"media":[{"duration":76.8,"format":"video/mp4","height":1080,"id":"2132051318277656576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132051318277656576/img/lRt4Vhgq05gLqPnm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132051318277656576/vid/avc1/1920x1080/ehusx5g8o2XOaqRy.mp4","width":1920}],"post_id":"2132107520923644036","post_url":"https://x.com/i/status/2132107520923644036","posted_at":"2026-12-13T13:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> The Palmer Luckey edit https://t.co/nSWgcbMhEh
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/nSWgcbMhEh>
+
+**Media** · <https://video.twimg.com/amplify_video/2132051318277656576/vid/avc1/1920x1080/ehusx5g8o2XOaqRy.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132051318277656576/img/lRt4Vhgq05gLqPnm.jpg>
+
 ## [@ganfanren_ai · 2026-12-13T14:18:56+00:00](<https://x.com/i/status/2132118073234927871>)
 
 <!-- radar-post {"author":{"handle":"ganfanren_ai","id":"2042892933452451840","name":"饭饭猛猛炫、"},"kind":"repost","links":["https://t.co/FOSW9uanga"],"media":[{"height":598,"id":"2132114814424236032","type":"photo","url":"https://pbs.twimg.com/media/HZbLIJYawAAImSw.png","width":589},{"height":233,"id":"2132115368248590336","type":"photo","url":"https://pbs.twimg.com/media/HZbLoYibwAARkdg.png","width":358}],"post_id":"2132118073234927871","post_url":"https://x.com/i/status/2132118073234927871","posted_at":"2026-12-13T14:18:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123030650559299611","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
