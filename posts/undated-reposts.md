@@ -191038,6 +191038,21 @@
 
 **Links** · <https://t.co/Z7q0lztByp> · <https://x.com/davidshor/status/2130805720639787125>
 
+## [@techguyver · 2026-12-12T03:58:31+00:00](<https://x.com/i/status/2131599554143510807>)
+
+<!-- radar-post {"author":{"handle":"techguyver","id":"1262292837854560257","name":"Techguyver"},"kind":"repost","links":["https://t.co/9CfxQyk1zx"],"media":[{"height":966,"id":"2131597310262226944","type":"photo","url":"https://pbs.twimg.com/media/HZT0dcJbsAAKy1j.jpg","width":1482},{"duration":24.9,"format":"video/mp4","height":1080,"id":"2131599483364605952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131599483364605952/img/maDo7I-SsJBdLyYe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131599483364605952/vid/avc1/1924x1080/oKVJdS6OhkDgy-iF.mp4","width":1924}],"post_id":"2131599554143510807","post_url":"https://x.com/i/status/2131599554143510807","posted_at":"2026-12-12T03:58:31+00:00","repost_time":null,"reposted_by":[{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"}]} -->
+
+<!-- radar-text text -->
+> holy fuck, gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply using video + audio footage
+>
+> think what that means https://t.co/9CfxQyk1zx
+
+**Reposted by** @AI_Whisper_X · repost time unknown
+
+**Links** · <https://t.co/9CfxQyk1zx>
+
+**Media** · <https://pbs.twimg.com/media/HZT0dcJbsAAKy1j.jpg> · <https://video.twimg.com/amplify_video/2131599483364605952/vid/avc1/1924x1080/oKVJdS6OhkDgy-iF.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131599483364605952/img/maDo7I-SsJBdLyYe.jpg>
+
 ## [@szuljq · 2026-12-12T04:13:38+00:00](<https://x.com/i/status/2131603358427549756>)
 
 <!-- radar-post {"author":{"handle":"szuljq","id":"1600311633149972480","name":"水哥"},"kind":"repost","post_id":"2131603358427549756","post_url":"https://x.com/i/status/2131603358427549756","posted_at":"2026-12-12T04:13:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"changchuan888","id":"2027925365415677959","name":"王长川"},"kind":"original","links":["https://t.co/yRUWxjpOSu"],"media":[{"duration":18.033,"format":"video/mp4","height":1350,"id":"2131517206521413632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131517206521413632/img/Gipt245upZbZRthx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131517206521413632/vid/avc1/1080x1350/xJWNVvw87jr176MP.mp4","width":1080}],"post_id":"2131559849469329827","post_url":"https://x.com/i/status/2131559849469329827","posted_at":"2026-12-12T01:20:45+00:00"},"quotes":"https://x.com/i/status/2131559849469329827","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
