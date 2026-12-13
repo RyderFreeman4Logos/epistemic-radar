@@ -30163,6 +30163,15 @@
 
 **Media** · <https://pbs.twimg.com/media/G7_LUUjW0AQajWS.jpg>
 
+## [@afraidofwasps · 2025-12-12T20:55:47+00:00](<https://x.com/i/status/1999583985328967821>)
+
+<!-- radar-post {"author":{"handle":"afraidofwasps","id":"461670910","name":"Boots, 'with the fur'"},"kind":"repost","post_id":"1999583985328967821","post_url":"https://x.com/i/status/1999583985328967821","posted_at":"2025-12-12T20:55:47+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Nice reply "owning" me, unfortunately you parsed 2 levels of irony but missed completely the third, wherein it's clear I'm making fun of the persona your reply intended to critique. That being said I'm still hurt to an almost unimaginable degree
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
 ## [@whyyoutouzhele · 2025-12-13T00:19:17+00:00](<https://x.com/i/status/1999635199068635387>)
 
 <!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/9k2U8rGTn5"],"media":[{"duration":1186.005,"format":"video/mp4","height":1080,"id":"1999633964391153670","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1999633964391153670/img/bv8N0v6DyRarcJaQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1999633964391153670/vid/avc1/1920x1080/YInzZuO1VdJeQq7s.mp4","width":1920}],"post_id":"1999635199068635387","post_url":"https://x.com/i/status/1999635199068635387","posted_at":"2025-12-13T00:19:17+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
