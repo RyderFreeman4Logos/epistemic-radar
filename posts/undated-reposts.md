@@ -192184,6 +192184,41 @@
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
+## [@AIEngineering_ · 2026-12-13T06:58:02+00:00](<https://x.com/i/status/2132007119691886632>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":896,"id":"2132006744599543808","type":"photo","url":"https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png","width":743}],"post_id":"2132007119691886632","post_url":"https://x.com/i/status/2132007119691886632","posted_at":"2026-12-13T06:58:02+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Turns out making AI lazy is a performance optimization!
+>
+> Ponytail is an agent skill that teaches AI coding agents to approach problems like experienced developers, writing as little code as necessary.
+>
+> Before generating new code, the agent is encouraged to:
+>
+> • Look for existing functionality it can reuse
+> • Prefer built-in features over custom implementations
+> • Avoid unnecessary abstractions and dependencies
+> • Choose the simplest solution that meets the requirements
+> • Preserve essential validation, error handling and testing
+>
+> Take a simple date picker, for example. Claude Code wrote 335 lines of code to build it. With Ponytail, it needed only 10 lines by reusing an existing component and native browser functionality.
+>
+> Across 39 benchmark tasks using Claude Code with Opus 5.5, Ponytail reported:
+>
+> • 53% less code
+> • 45% fewer tokens
+> • 41% less execution time
+> • 26% lower costs
+> • 98% test coverage of risky logic, compared to 68% without the skill
+>
+> The repository has already surpassed 210K stars on GitHub.
+>
+> Sometimes, better software engineering isn't about generating better code. It's about knowing when not to write it.
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
