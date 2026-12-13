@@ -31117,7 +31117,7 @@
 
 ## [@joel_bkr · 2025-12-24T22:59:50+00:00](<https://x.com/i/status/2003963857036104139>)
 
-<!-- radar-post {"author":{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},"kind":"repost","post_id":"2003963857036104139","post_url":"https://x.com/i/status/2003963857036104139","posted_at":"2025-12-24T22:59:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aiDotEngineer","id":"1376308155626360837","name":"AI.Engineer"},"kind":"original","links":["https://t.co/ClKBzL4FZj","https://www.youtube.com/watch?v=RhfqQKe22ZA"],"post_id":"2003948509712863339","post_url":"https://x.com/i/status/2003948509712863339","posted_at":"2025-12-24T21:58:50+00:00"},"quotes":"https://x.com/i/status/2003948509712863339","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},"kind":"repost","post_id":"2003963857036104139","post_url":"https://x.com/i/status/2003963857036104139","posted_at":"2025-12-24T22:59:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aiDotEngineer","id":"1376308155626360837","name":"AI.Engineer"},"kind":"original","link_card":{"title":"Why Agent Hype can fall short of reality – Joel Becker, METR","url":"https://t.co/zuk6asEUdj"},"links":["https://t.co/ClKBzL4FZj","https://t.co/zuk6asEUdj","https://www.youtube.com/watch?v=RhfqQKe22ZA"],"post_id":"2003948509712863339","post_url":"https://x.com/i/status/2003948509712863339","posted_at":"2025-12-24T21:58:50+00:00"},"quotes":"https://x.com/i/status/2003948509712863339","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > what enormous fun to speak at @swyx et al’s AIE world’s fair!&#32;
@@ -31141,7 +31141,12 @@
 >
 > @METR_Evals has produced some of the most impactful research on coding agent autonomy + ai developer productivity in 2025. @joel_bkr, coauthor on the METR tasks paper, gives the first talk level breakdown on what METR has found and some surprising details and caveats you may have missed but *should know*!
 
-**Links** · <https://t.co/ClKBzL4FZj> · <https://www.youtube.com/watch?v=RhfqQKe22ZA>
+**Why Agent Hype can fall short of reality – Joel Becker, METR**
+
+<!-- radar-text quote_post.link_card.description -->
+> AI models are crushing benchmarks. SWE-bench scores are climbing, a...
+
+**Links** · <https://t.co/ClKBzL4FZj> · <https://t.co/zuk6asEUdj> · <https://www.youtube.com/watch?v=RhfqQKe22ZA>
 
 ## [@htihle · 2025-12-25T10:13:56+00:00](<https://x.com/i/status/2004133500493222278>)
 
@@ -181625,7 +181630,7 @@
 
 ## [@__alpoge__ · 2026-12-07T23:21:05+00:00](<https://x.com/i/status/2130080183470411888>)
 
-<!-- radar-post {"author":{"handle":"__alpoge__","id":"1824947668763992064","name":"levent"},"kind":"repost","links":["http://alpo.ge/statements_only.tar.gz","https://t.co/VCG69O2d6K"],"post_id":"2130080183470411888","post_url":"https://x.com/i/status/2130080183470411888","posted_at":"2026-12-07T23:21:05+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"__alpoge__","id":"1824947668763992064","name":"levent"},"kind":"repost","links":["http://alpo.ge/statements_only.tar.gz","https://t.co/VCG69O2d6K"],"post_id":"2130080183470411888","post_url":"https://x.com/i/status/2130080183470411888","posted_at":"2026-12-07T23:21:05+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.
@@ -181644,7 +181649,7 @@
 >
 > with respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got https://t.co/VCG69O2d6K (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).
 
-**Reposted by** @mooncat_is · repost time unknown
+**Reposted by** @Chinese_XU, @mooncat_is · repost time unknown
 
 **Links** · <http://alpo.ge/statements_only.tar.gz> · <https://t.co/VCG69O2d6K>
 
