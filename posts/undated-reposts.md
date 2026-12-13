@@ -191671,6 +191671,30 @@
 
 **Media** · <https://pbs.twimg.com/media/HZV8_gNXAAAK0NI.png>
 
+## [@lanshu · 2026-12-12T14:11:37+00:00](<https://x.com/i/status/2131753847307882806>)
+
+<!-- radar-post {"author":{"handle":"lanshu","id":"1598519155736645632","name":"岚叔"},"kind":"repost","post_id":"2131753847307882806","post_url":"https://x.com/i/status/2131753847307882806","posted_at":"2026-12-12T14:11:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lanshu","id":"1598519155736645632","name":"岚叔"},"kind":"original","media":[{"duration":58,"format":"video/mp4","height":1600,"id":"2131497478210084864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/3840x1600/WLSEJyJu8temt3vG.mp4","width":3840}],"post_id":"2131498828822085869","post_url":"https://x.com/i/status/2131498828822085869","posted_at":"2026-12-11T21:18:16+00:00"},"quotes":"https://x.com/i/status/2131498828822085869","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 帖子破10万浏览了，公布下提示词，大家一起玩，内容其实很简单，为了纯测试模型能力，提示词如下：
+>
+> 不要用目前的skill 和设计工具，不要受到任何设计限制，发挥你模型最大的能力和创造力，帮我做一个《庄子》逍遥游里“北冥有鱼，其名为鲲。化而为鸟，其名为鹏。” 那段画面，用代码渲染成完整惊艳的视频，要最极致、优美最具视觉体验的画面，同时要有真实感和身临其境的感觉
+
+**Quote** · <https://x.com/i/status/2131498828822085869>
+
+**Reposted by** @dotey · repost time unknown
+
+**Quoted post** · @lanshu
+
+<!-- radar-text quote_post.text -->
+> 卧槽，请全体起立！真神回归，GPT-6.3 Astra 真的有东西，我花了28分5秒，终于做出来一版我想要的庄子《逍遥游》
+>
+> 全片采用原创代码进行三维渲染，独立编写光影、海浪、羽翼、粒子和体积云，并用代码合成配乐与环境音效。视觉上融合了自然写实感与东方神话的想象。
+>
+> 并且还给了我一个4K版本，建议戴上耳机，全屏观看 4K 版。
+
+**Media** · <https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/3840x1600/WLSEJyJu8temt3vG.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg>
+
 ## [@dongxi_nlp · 2026-12-12T14:54:27+00:00](<https://x.com/i/status/2131764626337456170>)
 
 <!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2131764626337456170","post_url":"https://x.com/i/status/2131764626337456170","posted_at":"2026-12-12T14:54:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131431613506433345","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
