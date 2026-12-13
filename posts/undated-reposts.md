@@ -113232,7 +113232,7 @@
 
 ## [@hallerite · 2026-10-31T02:52:39+00:00](<https://x.com/i/status/2116362687361712244>)
 
-<!-- radar-post {"author":{"handle":"hallerite","id":"1863379499263418368","name":"Konstantin Dunas @ NeurIPS Sydney 🇦🇺"},"kind":"repost","post_id":"2116362687361712244","post_url":"https://x.com/i/status/2116362687361712244","posted_at":"2026-10-31T02:52:39+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"hallerite","id":"1863379499263418368","name":"Konstantin Dunas"},"kind":"repost","post_id":"2116362687361712244","post_url":"https://x.com/i/status/2116362687361712244","posted_at":"2026-10-31T02:52:39+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > It feels underdiscussed how big the Sim2Real gap is for RL environments for LLMs, even in seemingly mundane domains like SWE &amp;amp; Terminal.
