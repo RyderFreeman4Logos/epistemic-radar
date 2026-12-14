@@ -196630,12 +196630,12 @@
 
 ## [@WatcherGuru · 2026-12-13T22:57:39+00:00](<https://x.com/i/status/2132248613426184444>)
 
-<!-- radar-post {"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"repost","post_id":"2132248613426184444","post_url":"https://x.com/i/status/2132248613426184444","posted_at":"2026-12-13T22:57:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"repost","post_id":"2132248613426184444","post_url":"https://x.com/i/status/2132248613426184444","posted_at":"2026-12-13T22:57:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > JUST IN: 🇨🇳 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @EthanJPerez · repost time unknown
 
 ## [@antoniohlee · 2026-12-13T23:54:07+00:00](<https://x.com/i/status/2132262824269451398>)
 
