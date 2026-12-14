@@ -145686,7 +145686,7 @@
 
 ## [@GerritD · 2026-11-20T18:06:55+00:00](<https://x.com/i/status/2123840527594606857>)
 
-<!-- radar-post {"author":{"handle":"GerritD","id":"18699145","name":"Gerrit De Vynck 🦭"},"kind":"repost","post_id":"2123840527594606857","post_url":"https://x.com/i/status/2123840527594606857","posted_at":"2026-11-20T18:06:55+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2122996206548766721","modified_at":"1970-01-01T00:00:00.000Z","title":"On the Christiano/Dwarkesh podcast"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"original","links":["https://t.co/h9hZ8GwWEH","https://x.com/i/article/2122996206548766721"],"post_id":"2123015473507733777","post_url":"https://x.com/i/status/2123015473507733777","posted_at":"2026-11-18T11:28:27+00:00"},"quotes":"https://x.com/i/status/2123015473507733777","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"GerritD","id":"18699145","name":"Gerrit De Vynck 🦭"},"kind":"repost","post_id":"2123840527594606857","post_url":"https://x.com/i/status/2123840527594606857","posted_at":"2026-11-20T18:06:55+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-18T11:28:27.000Z","id":"2122996206548766721","modified_at":"2026-11-18T11:28:27.000Z","title":"On the Christiano/Dwarkesh podcast"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"original","links":["https://t.co/h9hZ8GwWEH","https://x.com/i/article/2122996206548766721"],"post_id":"2123015473507733777","post_url":"https://x.com/i/status/2123015473507733777","posted_at":"2026-11-18T11:28:27+00:00"},"quotes":"https://x.com/i/status/2123015473507733777","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > I think we would all really benefit from getting Séb onto @dwarkesh_sp and hearing them hash some of this out
@@ -146731,10 +146731,12 @@
 
 ## [@caseyjohnellis · 2026-11-21T02:15:34+00:00](<https://x.com/i/status/2123963500154466556>)
 
-<!-- radar-post {"author":{"handle":"caseyjohnellis","id":"53837402","name":"cje"},"kind":"repost","post_id":"2123963500154466556","post_url":"https://x.com/i/status/2123963500154466556","posted_at":"2026-11-21T02:15:34+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"caseyjohnellis","id":"53837402","name":"cje"},"kind":"repost","post_id":"2123963500154466556","post_url":"https://x.com/i/status/2123963500154466556","posted_at":"2026-11-21T02:15:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123828312900538704","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > @chrisrohlf yeh, hard agree. the fact that you've either gotta be in the "nothingburger" or the "world is ending" camp is really getting on my nerves
+
+**Reply to** · <https://x.com/i/status/2123828312900538704>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -154770,10 +154772,12 @@
 
 ## [@joshua_saxe · 2026-11-24T12:57:19+00:00](<https://x.com/i/status/2125212165128831445>)
 
-<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","post_id":"2125212165128831445","post_url":"https://x.com/i/status/2125212165128831445","posted_at":"2026-11-24T12:57:19+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","post_id":"2125212165128831445","post_url":"https://x.com/i/status/2125212165128831445","posted_at":"2026-11-24T12:57:19+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2125200162569994563","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > Disagree, I think there's a huge difference between, say, a car, and, say, an economy, a city, or a huge superintelligent model.  Design and control mean something fundamentally different in the latter, complex systems case, and Pinker is eliding this to avoid granting the safety community a point that they are at least partly right about
+
+**Reply to** · <https://x.com/i/status/2125200162569994563>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -165007,12 +165011,14 @@
 
 ## [@herbiebradley · 2026-11-29T00:59:31+00:00](<https://x.com/i/status/2126843465246138405>)
 
-<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2126843465246138405","post_url":"https://x.com/i/status/2126843465246138405","posted_at":"2026-11-29T00:59:31+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2126843465246138405","post_url":"https://x.com/i/status/2126843465246138405","posted_at":"2026-11-29T00:59:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126814846360670279","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > its all just engineering all the way down. the schism between that view and the Formals goes back to the neats vs scruffies of early AI connectionism research days (1980s). needless to say, the scruffies won that one on the capabilities side decisively.
 >
 > but if I may psychoanalyze for a moment, there is an interesting connection between the Formal view and a deep desire for control over the world. I find belief in the Formal Science view of alignment is strangely correlated with enthusiasm for Lee Kuan Yew ad central planning, etc
+
+**Reply to** · <https://x.com/i/status/2126814846360670279>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -177118,12 +177124,14 @@
 
 ## [@lcamtuf · 2026-12-05T19:08:47+00:00](<https://x.com/i/status/2129291913916514523>)
 
-<!-- radar-post {"author":{"handle":"lcamtuf","id":"44666078","name":"lcamtuf"},"kind":"repost","post_id":"2129291913916514523","post_url":"https://x.com/i/status/2129291913916514523","posted_at":"2026-12-05T19:08:47+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"lcamtuf","id":"44666078","name":"lcamtuf"},"kind":"repost","post_id":"2129291913916514523","post_url":"https://x.com/i/status/2129291913916514523","posted_at":"2026-12-05T19:08:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2129291912352026810","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > And speaking of retirement, I've seen it with many people: if you feel you have no time, no energy, and no focus because of work... it's probably not work. You're just getting old and doom-scroll too much.&#32;
 >
 > You won't be writing a novel unless you look in the mirror hard enough.
+
+**Reply to** · <https://x.com/i/status/2129291912352026810>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -179187,12 +179195,14 @@
 
 ## [@rowlsmanthorpe · 2026-12-06T23:22:47+00:00](<https://x.com/i/status/2129718222920298592>)
 
-<!-- radar-post {"author":{"handle":"rowlsmanthorpe","id":"14881700","name":"Rowland Manthorpe"},"kind":"repost","post_id":"2129718222920298592","post_url":"https://x.com/i/status/2129718222920298592","posted_at":"2026-12-06T23:22:47+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"rowlsmanthorpe","id":"14881700","name":"Rowland Manthorpe"},"kind":"repost","post_id":"2129718222920298592","post_url":"https://x.com/i/status/2129718222920298592","posted_at":"2026-12-06T23:22:47+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129679458600652961","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > @joshua_saxe very well put
 > I have been saying it as: technologists are the best guide to the technology; historians/economists are the best guide to what happens next
 > but I like your way better
+
+**Reply to** · <https://x.com/i/status/2129679458600652961>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -192984,7 +192994,7 @@
 
 ## [@JoshPantony · 2026-12-13T00:41:51+00:00](<https://x.com/i/status/2131912450744172616>)
 
-<!-- radar-post {"author":{"handle":"JoshPantony","id":"1360833216","name":"Joshua Pantony"},"kind":"repost","post_id":"2131912450744172616","post_url":"https://x.com/i/status/2131912450744172616","posted_at":"2026-12-13T00:41:51+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"JoshPantony","id":"1360833216","name":"Joshua Pantony"},"kind":"repost","post_id":"2131912450744172616","post_url":"https://x.com/i/status/2131912450744172616","posted_at":"2026-12-13T00:41:51+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131896176077340847","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > You credited the Hugging Face incident as a successful advance prediction of your theory, despite acknowledging that the relevant behavior emerged earlier than expected.
@@ -192994,6 +193004,8 @@
 > Please specify those conditions before the next generation of models arrives.
 >
 > If existing systems are sufficiently intelligent to provide positive evidence for your theory, under what circumstances are they sufficiently intelligent to provide negative evidence?
+
+**Reply to** · <https://x.com/i/status/2131896176077340847>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
@@ -193478,10 +193490,12 @@
 
 ## [@TheZvi · 2026-12-13T22:56:42+00:00](<https://x.com/i/status/2132248375630376977>)
 
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/Cf9dykkIO2"],"media":[{"height":1523,"id":"2132248291819552769","type":"photo","url":"https://pbs.twimg.com/media/HZdEhjbWgAEf3yn.jpg","width":1223}],"post_id":"2132248375630376977","post_url":"https://x.com/i/status/2132248375630376977","posted_at":"2026-12-13T22:56:42+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/Cf9dykkIO2"],"media":[{"height":1523,"id":"2132248291819552769","type":"photo","url":"https://pbs.twimg.com/media/HZdEhjbWgAEf3yn.jpg","width":1223}],"post_id":"2132248375630376977","post_url":"https://x.com/i/status/2132248375630376977","posted_at":"2026-12-13T22:56:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132129142296473793","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > @joshua_saxe @allTheYud The part that replies purely to this argument: https://t.co/Cf9dykkIO2
+
+**Reply to** · <https://x.com/i/status/2132129142296473793>
 
 **Reposted by** @joshua_saxe · repost time unknown
 
