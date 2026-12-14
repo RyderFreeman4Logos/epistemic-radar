@@ -195858,6 +195858,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZbLIJYawAAImSw.png> · <https://pbs.twimg.com/media/HZbLoYibwAARkdg.png>
 
+## [@AmrTawfik160 · 2026-12-13T15:15:28+00:00](<https://x.com/i/status/2132132302972932387>)
+
+<!-- radar-post {"author":{"handle":"AmrTawfik160","id":"1443927645004210177","name":"amr"},"kind":"repost","links":["https://t.co/p7GWpLpfXr"],"media":[{"height":1308,"id":"2132131623214706688","type":"photo","url":"https://pbs.twimg.com/media/HZbaajAW8AAK6OE.jpg","width":1856}],"post_id":"2132132302972932387","post_url":"https://x.com/i/status/2132132302972932387","posted_at":"2026-12-13T15:15:28+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> @kunchenguid cooked with @getinfinitary
+>
+> Can't recommend it enough!! https://t.co/p7GWpLpfXr
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/p7GWpLpfXr>
+
+**Media** · <https://pbs.twimg.com/media/HZbaajAW8AAK6OE.jpg>
+
 ## [@a1pha1nthefog · 2026-12-13T16:06:34+00:00](<https://x.com/i/status/2132145163577197029>)
 
 <!-- radar-post {"author":{"handle":"a1pha1nthefog","id":"1693272893193695233","name":"WhosCalvin"},"kind":"repost","post_id":"2132145163577197029","post_url":"https://x.com/i/status/2132145163577197029","posted_at":"2026-12-13T16:06:34+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -196020,6 +196035,19 @@
 **Reposted by** @Blackwellboy · repost time unknown
 
 **Links** · <https://guitaripod.github.io/blackwall/#optimus-crime~medium> · <https://t.co/JR0ke6OD9r>
+
+## [@antoniohlee · 2026-12-13T23:54:07+00:00](<https://x.com/i/status/2132262824269451398>)
+
+<!-- radar-post {"author":{"handle":"antoniohlee","id":"1130290105","name":"antwon"},"kind":"repost","links":["https://t.co/CMAiOv9Hzl"],"media":[{"duration":29.816,"format":"video/mp4","height":1080,"id":"2132262618056339456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4","width":1890}],"post_id":"2132262824269451398","post_url":"https://x.com/i/status/2132262824269451398","posted_at":"2026-12-13T23:54:07+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> larp mode activated @kunchenguid https://t.co/CMAiOv9Hzl
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/CMAiOv9Hzl>
+
+**Media** · <https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
