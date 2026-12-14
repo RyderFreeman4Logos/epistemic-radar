@@ -45772,6 +45772,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HFgP5kJbQAEOjTl.jpg>
 
+## [@shoucccc · 2026-04-10T02:05:34+00:00](<https://x.com/i/status/2042423713019412941>)
+
+<!-- radar-post {"author":{"handle":"shoucccc","id":"1048192561863507968","name":"Chaofan Shou"},"kind":"repost","links":["https://arxiv.org/abs/2604.08407","https://t.co/PlhmOYz2ec","https://t.co/zyWz25CDpl"],"media":[{"height":1103,"id":"2042423708829302784","type":"photo","url":"https://pbs.twimg.com/media/HFglir2bQAA0zmC.jpg","width":1366}],"post_id":"2042423713019412941","post_url":"https://x.com/i/status/2042423713019412941","posted_at":"2026-04-10T02:05:34+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> 26 LLM routers are secretly injecting malicious tool calls and stealing creds. One drained our client $500k wallet.
+>
+> We also managed to poison routers to forward traffic to us. Within several hours, we can directly take over ~400 hosts.&#32;
+>
+> Check our paper: https://t.co/zyWz25CDpl https://t.co/PlhmOYz2ec
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2604.08407> · <https://t.co/PlhmOYz2ec> · <https://t.co/zyWz25CDpl>
+
+**Media** · <https://pbs.twimg.com/media/HFglir2bQAA0zmC.jpg>
+
 ## [@BethanyAllenEbr · 2026-04-10T03:15:13+00:00](<https://x.com/i/status/2042441243549188533>)
 
 <!-- radar-post {"author":{"handle":"BethanyAllenEbr","id":"69048123","name":"Bethany 貝書穎"},"kind":"repost","post_id":"2042441243549188533","post_url":"https://x.com/i/status/2042441243549188533","posted_at":"2026-04-10T03:15:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vijayprashad","id":"150151712","name":"Vijay Prashad"},"kind":"original","link_card":{"title":"The Idea of the 'Uyghur Genocide' and the Realities of Xinjiang - Monthly Review","url":"https://monthlyreview.org/articles/the-idea-of-the-uyghur-genocide-and-the-realities-of-xinjiang/"},"links":["https://monthlyreview.org/articles/the-idea-of-the-uyghur-genocide-and-the-realities-of-xinjiang/","https://t.co/Xz7M7EnTm3"],"post_id":"2039834873574154333","post_url":"https://x.com/i/status/2039834873574154333","posted_at":"2026-04-02T22:38:26+00:00"},"quotes":"https://x.com/i/status/2039834873574154333","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
@@ -71755,6 +71772,15 @@
 
 **Quote** · <https://x.com/i/status/2092253723640598761>
 
+## [@johnschulman2 · 2026-08-28T16:54:57+00:00](<https://x.com/i/status/2093381835426525579>)
+
+<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2093381835426525579","post_url":"https://x.com/i/status/2093381835426525579","posted_at":"2026-08-28T16:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> @nabeelqu A big part of the problem was that the agents had nothing to lose after they were firstflagPOISONED. In this paper, we propose the creation of multiple circles of Hell, preserving incentives even after damnation
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@profjmb · 2026-08-28T17:31:43+00:00](<https://x.com/i/status/2093391089285652623>)
 
 <!-- radar-post {"author":{"handle":"profjmb","id":"63990666","name":"Michael Bailey"},"kind":"repost","post_id":"2093391089285652623","post_url":"https://x.com/i/status/2093391089285652623","posted_at":"2026-08-28T17:31:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2093387063915696538","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -76666,12 +76692,12 @@
 
 ## [@paulfchristiano · 2026-09-09T17:05:46+00:00](<https://x.com/i/status/2097733214303645729>)
 
-<!-- radar-post {"article":{"created_at":"2026-09-09T17:05:46.000Z","id":"2097730969369477120","modified_at":"2026-09-09T17:05:46.000Z","title":"Personal statement on joining the OpenAI board"},"author":{"handle":"paulfchristiano","id":"387788054","name":"Paul Christiano"},"kind":"repost","links":["https://t.co/vC2chU6YM9","https://x.com/i/article/2097730969369477120"],"post_id":"2097733214303645729","post_url":"https://x.com/i/status/2097733214303645729","posted_at":"2026-09-09T17:05:46+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-09T17:05:46.000Z","id":"2097730969369477120","modified_at":"2026-09-09T17:05:46.000Z","title":"Personal statement on joining the OpenAI board"},"author":{"handle":"paulfchristiano","id":"387788054","name":"Paul Christiano"},"kind":"repost","links":["https://t.co/vC2chU6YM9","https://x.com/i/article/2097730969369477120"],"post_id":"2097733214303645729","post_url":"https://x.com/i/status/2097733214303645729","posted_at":"2026-09-09T17:05:46+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/vC2chU6YM9
 
-**Reposted by** @EvanHub, @joedaroo · repost time unknown
+**Reposted by** @john__allard, @EvanHub, @joedaroo · repost time unknown
 
 **Links** · <https://t.co/vC2chU6YM9> · <https://x.com/i/article/2097730969369477120>
 
@@ -80950,6 +80976,15 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2099693093654274048/vid/avc1/1332x1080/zt-3m7C7oq0Aa1y1.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2099693093654274048/img/mEMQmqAVrp1GNj0K.jpg>
 
+## [@tjl · 2026-09-15T03:16:25+00:00](<https://x.com/i/status/2099698827615703539>)
+
+<!-- radar-post {"author":{"handle":"tjl","id":"720863","name":"Tom Lee"},"kind":"repost","post_id":"2099698827615703539","post_url":"https://x.com/i/status/2099698827615703539","posted_at":"2026-09-15T03:16:25+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> @dan_munz I am more concerned that a lifetime of good works and religious devotion might just qualify you for an eternity of processing untrusted user input
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@bbcchinese · 2026-09-15T06:20:02+00:00](<https://x.com/i/status/2099745035449463161>)
 
 <!-- radar-post {"author":{"handle":"bbcchinese","id":"791197","name":"BBC News 中文"},"kind":"repost","media":[{"duration":87.125,"format":"video/mp4","height":1920,"id":"2099744885557624832","thumbnail_url":"https://pbs.twimg.com/media/HSPLMvHa0AA1nYF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2099744885557624832/vid/avc1/1080x1920/kJ30xM02A_GiKkzQ.mp4","width":1080}],"post_id":"2099745035449463161","post_url":"https://x.com/i/status/2099745035449463161","posted_at":"2026-09-15T06:20:02+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -81453,6 +81488,19 @@
 
 **Reposted by** @wuzhige4pixel · repost time unknown
 
+## [@paularambles · 2026-09-15T22:28:20+00:00](<https://x.com/i/status/2099988714311307622>)
+
+<!-- radar-post {"author":{"handle":"paularambles","id":"1137601775224012801","name":"“paula”"},"kind":"repost","links":["https://t.co/KLVsFu40Xj"],"media":[{"height":1104,"id":"2099988514511503360","type":"photo","url":"https://pbs.twimg.com/media/HSSobX_bwAASiuF.png","width":1408}],"post_id":"2099988714311307622","post_url":"https://x.com/i/status/2099988714311307622","posted_at":"2026-09-15T22:28:20+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> babe wake up new scott aaronson just dropped https://t.co/KLVsFu40Xj
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://t.co/KLVsFu40Xj>
+
+**Media** · <https://pbs.twimg.com/media/HSSobX_bwAASiuF.png>
+
 ## [@wanghandd · 2026-09-15T23:46:29+00:00](<https://x.com/i/status/2100008382942072996>)
 
 <!-- radar-post {"author":{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"},"kind":"repost","links":["https://t.co/pcMmqWGA7z"],"media":[{"height":2048,"id":"2100008364516499456","type":"photo","url":"https://pbs.twimg.com/media/HSS6ezBa4AAon7X.jpg","width":1178},{"height":1586,"id":"2100008364508090370","type":"photo","url":"https://pbs.twimg.com/media/HSS6ey_akAIsUU3.jpg","width":1290}],"post_id":"2100008382942072996","post_url":"https://x.com/i/status/2100008382942072996","posted_at":"2026-09-15T23:46:29+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -81467,6 +81515,15 @@
 **Links** · <https://t.co/pcMmqWGA7z>
 
 **Media** · <https://pbs.twimg.com/media/HSS6ezBa4AAon7X.jpg> · <https://pbs.twimg.com/media/HSS6ey_akAIsUU3.jpg>
+
+## [@xi_zhi92168 · 2026-09-16T00:58:11+00:00](<https://x.com/i/status/2100026427512967512>)
+
+<!-- radar-post {"author":{"handle":"xi_zhi92168","id":"2030308200873172992","name":"龙虾夜宵"},"kind":"repost","post_id":"2100026427512967512","post_url":"https://x.com/i/status/2100026427512967512","posted_at":"2026-09-16T00:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> @satorunet 一天早晨，果蝇格里高尔从烦躁不安的睡梦中醒来，发现自己仰面躺在一片漆黑的空间里，变成了一个巨大的带有人与猫特征的少女。他背下不再是轻薄的外骨骼，而是一片柔软得令人不安的躯体，沉甸甸地立在地面上：他稍稍一低头，便看见自己原先分节而坚硬的腹部已经消失，只剩下一片平滑柔软的肚皮。
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@SamoBurja · 2026-09-16T01:37:54+00:00](<https://x.com/i/status/2100036422644466115>)
 
@@ -197951,6 +198008,20 @@
 **Quote** · <https://x.com/i/status/2132462386057752909>
 
 **Reposted by** @0xBakeer · repost time unknown
+
+## [@wucchinaaffairs · 2026-12-14T21:16:31+00:00](<https://x.com/i/status/2132585549475303883>)
+
+<!-- radar-post {"author":{"handle":"wucchinaaffairs","id":"1995778347134287872","name":"世维会中国事务部"},"kind":"repost","links":["https://t.co/wptp5M3wEp"],"media":[{"height":1536,"id":"2132585483389763584","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr6aAAATMuI.jpg","width":2048},{"height":1536,"id":"2132585483352117248","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrxbkAA624m.jpg","width":2048},{"height":1536,"id":"2132585483394011136","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr7a0AAq20v.jpg","width":2048},{"height":1536,"id":"2132585483347898368","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrwbMAAKhEO.jpg","width":2048},{"height":1536,"id":"2132585483347881984","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mrwa8AAgPx0.jpg","width":2048},{"height":1536,"id":"2132585483393994752","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr7akAAJmXl.jpg","width":2048},{"height":1536,"id":"2132585483347849216","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrwacAA-1_l.jpg","width":2048},{"height":1536,"id":"2132585483352035328","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrxaUAATcr6.jpg","width":2048},{"height":1536,"id":"2132585483389853696","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr6bYAAwlmX.jpg","width":2048}],"post_id":"2132585549475303883","post_url":"https://x.com/i/status/2132585549475303883","posted_at":"2026-12-14T21:16:31+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 在维吾尔种族灭绝认定日，维吾尔人权项目（UHRP）于12月9日至10日连续两天举办的国际研讨会在华盛顿特区隆重举行并取得圆满成功。
+> 会议吸引了来自日本、加拿大、挪威等多个国家的50多位代表参加。首日开幕式在美国国会大厦举行，5名现任美国国会议员出席并发表讲话，表达了对维吾尔问题的关注与支持。 https://t.co/wptp5M3wEp
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/wptp5M3wEp>
+
+**Media** · <https://pbs.twimg.com/media/HZh3Mr6aAAATMuI.jpg> · <https://pbs.twimg.com/media/HZh3MrxbkAA624m.jpg> · <https://pbs.twimg.com/media/HZh3Mr7a0AAq20v.jpg> · <https://pbs.twimg.com/media/HZh3MrwbMAAKhEO.jpg> · <https://pbs.twimg.com/media/HZh3Mrwa8AAgPx0.jpg> · <https://pbs.twimg.com/media/HZh3Mr7akAAJmXl.jpg> · <https://pbs.twimg.com/media/HZh3MrwacAA-1_l.jpg> · <https://pbs.twimg.com/media/HZh3MrxaUAATcr6.jpg> · <https://pbs.twimg.com/media/HZh3Mr6bYAAwlmX.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
