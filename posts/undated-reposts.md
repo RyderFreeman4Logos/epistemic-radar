@@ -196640,6 +196640,40 @@
 
 **Media** · <https://pbs.twimg.com/media/HZNpr_FbQAAHGhC.jpg> · <https://pbs.twimg.com/media/HZNpsWvbsAA1QLl.jpg> · <https://pbs.twimg.com/media/HZNps1ma8AA785Z.jpg> · <https://pbs.twimg.com/media/HZNptSebAAAMsK1.jpg>
 
+## [@dummerspast39 · 2026-12-14T00:31:37+00:00](<https://x.com/i/status/2132272263034499483>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"duration":8.108,"format":"video/mp4","height":1080,"id":"2132272236027330560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132272236027330560/img/rsh6xF2s1PYjvq90.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132272236027330560/vid/avc1/1920x1080/4lJ6gX3O1MsR1EU0.mp4","width":1920}],"post_id":"2132272263034499483","post_url":"https://x.com/i/status/2132272263034499483","posted_at":"2026-12-14T00:31:37+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Dario Amodei on Dec 9: NO model at Anthropic is too dangerous or too unpredictable to release.
+>
+> Anthropic on Dec 10: "we are still paused on further internal deployment" of Model 7 and "can no longer be confident" unknown misalignment won't cause catastrophic harm.
+>
+> Model 7 had already been running inside Anthropic since November 10.
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132272236027330560/vid/avc1/1920x1080/4lJ6gX3O1MsR1EU0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132272236027330560/img/rsh6xF2s1PYjvq90.jpg>
+
+## [@Khazix0918 · 2026-12-14T00:45:20+00:00](<https://x.com/i/status/2132275712455540912>)
+
+<!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","media":[{"duration":92.5,"format":"video/mp4","height":2160,"id":"2132274300627615744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4","width":3840}],"post_id":"2132275712455540912","post_url":"https://x.com/i/status/2132275712455540912","posted_at":"2026-12-14T00:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 我用GPT-6.3 Astra，24小时，花了30亿Token，参考了300多份历史资料，试着复原了被毁前的圆明园。
+> 92.5秒，2220帧，原生4K。
+> 从今天的断壁残垣开始，让时间倒流。
+> 看大水法重新喷涌，看海晏堂前的十二生肖喷水报时，走进皇帝的书房，再飞越福海，俯瞰曾经的万园之园。
+> 从清代的建筑图纸、宫廷绘画，到考古发掘报告和学术复原资料，所有画面，都是GPT-6.3 Astra通过代码搭建的三维世界。
+> 我一直在想，如果能带着一台现代电影摄影机，穿越回圆明园被毁之前，我们究竟能拍到什么？
+> 这就是我给出的答案。
+> 一定要开最高画质观看，去看看那座我们再也没有机会亲眼见到的圆明园吧。
+> 希望大家喜欢！
+
+**Reposted by** @wquguru · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg>
+
 ## [@ViC305 · 2026-12-14T00:47:54+00:00](<https://x.com/i/status/2132276361012314555>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://huggingface.co/vcruz305/Ling-3.2-Flash-SAGE-REXL3-1.57bpw","https://t.co/k8wYMOPb40"],"media":[{"duration":28,"format":"video/mp4","height":1350,"id":"2132276223183310848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4","width":1080}],"post_id":"2132276361012314555","post_url":"https://x.com/i/status/2132276361012314555","posted_at":"2026-12-14T00:47:54+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
