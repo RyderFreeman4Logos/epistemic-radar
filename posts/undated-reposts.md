@@ -88310,7 +88310,7 @@
 
 ## [@joedaroo · 2026-09-27T22:22:36+00:00](<https://x.com/i/status/2104335929293127851>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2104258872957636608","modified_at":"1970-01-01T00:00:00.000Z","title":"Its not just the f*cking sandbox"},"author":{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"},"kind":"repost","links":["https://t.co/gJBf08vJH9","https://x.com/i/article/2104258872957636608"],"post_id":"2104335929293127851","post_url":"https://x.com/i/status/2104335929293127851","posted_at":"2026-09-27T22:22:36+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-09-27T22:22:36.000Z","id":"2104258872957636608","modified_at":"2026-09-28T01:01:01.000Z","title":"Its not just the f*cking sandbox"},"author":{"handle":"joedaroo","id":"2084496031182626816","name":"Joe"},"kind":"repost","links":["https://t.co/gJBf08vJH9","https://x.com/i/article/2104258872957636608"],"post_id":"2104335929293127851","post_url":"https://x.com/i/status/2104335929293127851","posted_at":"2026-09-27T22:22:36+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Took a minute to write a few words about security &amp;amp; safety as someone who lived through it all at OpenAI. I hope my thoughts help someone out there. https://t.co/gJBf08vJH9
