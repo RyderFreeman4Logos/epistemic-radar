@@ -15030,7 +15030,7 @@
 
 ## [@JadeAtrophis · 2024-12-23T20:35:34+00:00](<https://x.com/i/status/1871293593861644398>)
 
-<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🌲🕯️🕯️"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"reply","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1871282027703763014"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"JadeAtrophis","id":"1427626750515847181","name":"𝕵𝖆𝖉𝖊 ☧⌖✠🌲🕯️🕯️🕯️"},"kind":"repost","links":["https://t.co/FOtX8IYFyN"],"media":[{"height":455,"id":"1871293591231901696","type":"photo","url":"https://pbs.twimg.com/media/Gfgrm0_XsAA3QpC.jpg","width":500}],"post_id":"1871293593861644398","post_url":"https://x.com/i/status/1871293593861644398","posted_at":"2024-12-23T20:35:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WapGobPostButt","id":"1817251080389976064","name":"skibidi"},"kind":"reply","post_id":"1871282486401245373","post_url":"https://x.com/i/status/1871282486401245373","posted_at":"2024-12-23T19:51:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1871282027703763014"},"quotes":"https://x.com/i/status/1871282486401245373","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Lol https://t.co/FOtX8IYFyN
@@ -193036,12 +193036,12 @@
 
 ## [@philaroneanu · 2026-12-11T15:27:27+00:00](<https://x.com/i/status/2131410539859652979>)
 
-<!-- radar-post {"author":{"handle":"philaroneanu","id":"13654792","name":"Phil Aroneanu"},"kind":"repost","links":["https://t.co/VNXopqKDlc"],"media":[{"height":956,"id":"2131410536386473984","type":"photo","url":"https://pbs.twimg.com/media/HZRKlxPXMAAZceq.jpg","width":1200},{"height":1706,"id":"2131410156810334208","type":"photo","url":"https://pbs.twimg.com/media/HZRKPrNW8AAvT_n.jpg","width":2048}],"post_id":"2131410539859652979","post_url":"https://x.com/i/status/2131410539859652979","posted_at":"2026-12-11T15:27:27+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"philaroneanu","id":"13654792","name":"Phil Aroneanu"},"kind":"repost","links":["https://t.co/VNXopqKDlc"],"media":[{"height":956,"id":"2131410536386473984","type":"photo","url":"https://pbs.twimg.com/media/HZRKlxPXMAAZceq.jpg","width":1200},{"height":1706,"id":"2131410156810334208","type":"photo","url":"https://pbs.twimg.com/media/HZRKPrNW8AAvT_n.jpg","width":2048}],"post_id":"2131410539859652979","post_url":"https://x.com/i/status/2131410539859652979","posted_at":"2026-12-11T15:27:27+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > 🚨 People are underestimating how freaked out Americans are about AI. It's now tied with crime for the third most important issue people want the government to prioritize. @AmericansOnAI https://t.co/VNXopqKDlc
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @MIRIBerkeley, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/VNXopqKDlc>
 
