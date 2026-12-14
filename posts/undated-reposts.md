@@ -18392,7 +18392,7 @@
 
 ## [@benedictrogers · 2025-03-22T13:58:16+00:00](<https://x.com/i/status/1903446131285123094>)
 
-<!-- radar-post {"author":{"handle":"benedictrogers","id":"49035671","name":"Benedict Rogers 羅傑斯"},"kind":"repost","links":["https://t.co/uhDpdFBs3L","https://www.thetimes.com/world/asia/article/would-you-betray-a-neighbour-for-100k-china-wants-to-know-k9vhqd3xb"],"post_id":"1903446131285123094","post_url":"https://x.com/i/status/1903446131285123094","posted_at":"2025-03-22T13:58:16+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+<!-- radar-post {"author":{"handle":"benedictrogers","id":"49035671","name":"Benedict Rogers 羅傑斯"},"kind":"repost","link_card":{"title":"Would you betray a neighbour for £100k? China wants to know","url":"https://www.thetimes.com/world/asia/article/would-you-betray-a-neighbour-for-100k-china-wants-to-know-k9vhqd3xb"},"links":["https://t.co/uhDpdFBs3L","https://www.thetimes.com/world/asia/article/would-you-betray-a-neighbour-for-100k-china-wants-to-know-k9vhqd3xb"],"post_id":"1903446131285123094","post_url":"https://x.com/i/status/1903446131285123094","posted_at":"2025-03-22T13:58:16+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
 
 <!-- radar-text text -->
 > 🧵Having experienced similar a few years ago, with letters sent to me, my mother &amp;amp; my neighbours (though not with a reward), I stand in solidarity with @carmenkamanlau @TonyChungHonLam @kevinkfyam  /
@@ -18400,6 +18400,11 @@
 > https://t.co/uhDpdFBs3L
 
 **Reposted by** @ccjanetang · repost time unknown
+
+**Would you betray a neighbour for £100k? China wants to know**
+
+<!-- radar-text link_card.description -->
+> Melbourne residents have been sent a letter in the style of a police appeal as Beijing hunts for Kevin Lam, a pro-democracy Hong Kong lawyer who fled to the city
 
 **Links** · <https://t.co/uhDpdFBs3L> · <https://www.thetimes.com/world/asia/article/would-you-betray-a-neighbour-for-100k-china-wants-to-know-k9vhqd3xb>
 
