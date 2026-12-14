@@ -196381,6 +196381,38 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@VladChituc · 2026-12-13T20:19:05+00:00](<https://x.com/i/status/2132208708386263459>)
+
+<!-- radar-post {"author":{"handle":"VladChituc","id":"71322106","name":"Vlad Chituc"},"kind":"repost","links":["https://t.co/C3PA6iGjux","https://x.com/ramez/status/2131233566940127523/photo/1"],"media":[{"height":2160,"id":"2131233563253366784","type":"photo","url":"https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg","width":3840}],"post_id":"2132208708386263459","post_url":"https://x.com/i/status/2132208708386263459","posted_at":"2026-12-13T20:19:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"original","post_id":"2132159302152704319","post_url":"https://x.com/i/status/2132159302152704319","posted_at":"2026-12-13T17:02:45+00:00"},"quotes":"https://x.com/i/status/2132159302152704319","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> the reason it annoys me so much that literally every plot of AI progress is against time and not investment is exactly because it leads to silly takes like this. If what you care about is predicting what's going to happen next quarter, then sure, plot AI progress against the calendar. but if you want to make any kind of meaningful long term forecasts, then you need to actually account for the fact that *nothing scales as a function of time*. Things scale as a function of how much resource you're putting in, and that's the only place the exponential here is happening.
+>
+> "But AI Is growing exponentially!" it is by definition if every 7 months you get a doubling in the METR time horizon or a constant linear gain in ECI (which are exponential in ability for reasons having nothing at all to do with AI, that's exactly how things like Rasch models in Item Response Theory and ELO in chess have always worked). But if AI progress is doubling every 7 months because the amount of money people are spending on AI R&amp;D is doubling every *5 months* then you're technically right but practically fucked, because it actually matters quite a lot where even superexpentionally growing AI progress is coming from. (i.e., if the rate of exponential AI investment is increasing, having gone from doubling every 5 months to doubling every 4 months, say) then it will look like the rate of AI progress is accelerating faster than exponential (and technically it would be!) but this is merely reflecting the fact that the only thing that actually matters here — the amount of money you need to spend to maintain AI progress — is growing at an even more superexponential pace. (This is basically just Sahal's identity re: Wrights law, if you know anything about production learning curves from economics. It is also more or less what has to be true, given that you pretty universally see diminishing returns on this kind of thing.)
+>
+> And the reason this matters (and isn't just dumb pedantry) is that the exponential cuts both ways. We know exponential growth is happening, and the only question that matters is whether the exponential is falling on the input side or the output side of the equation. If it's the former, you wind up building god eventually (or getting the closest it's physically possible for you to get, if you don't die first) and the latter means you wind up having to build 15 more Dyson spheres just to shave another 2% off your cross entropy loss. And as folks like @ramez have been pointing out recently (see tweet below): it looks an *awful lot* like all the action has been happening on the input i.e. spending side. (Which a cynic might interpret as part of the reason why we only ever see AI output plotted against time...)
+>
+> If you think AI is scary because exponential capacity is scary, and if you think people don't appreciate the danger there because exponentials are counterintuitive, then you should be particularly attuned to how fucked you are if the exponential part of the equation is how much money and energy you need to spend to maintain the current levels of growth (consider, for example, that if maintaining AI progress has required doubling the amount of energy you spend training AI models each year, then sustaining that progress requires a rate of energy buildout that is 20 times higher than humanity has ever achieved (~10% per year for about a decade in china). Is it possible that political and economic forces align make that possible, or some semi-endogenous growth model magic happens and we get infinity AI researchers running on our current stock of chips who with their combined brainpower figure out how to build a fusion reactor running on 15 watts? sure, anything is possible! but that's not an inevitability (which is exactly what plotting things against a calendar makes it look like—line goes up, and it'll keep going up!). Whether or not that's a plausible forecast, though, does in fact require you to figure out whether the price tag we have to pay to get that growth is actually feasible, and I'm not sure I've seen anyone make a satisfying version of that case!&#32;
+>
+> https://t.co/C3PA6iGjux
+
+**Quote** · <https://x.com/i/status/2132159302152704319>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/C3PA6iGjux> · <https://x.com/ramez/status/2131233566940127523/photo/1>
+
+**Media** · <https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg>
+
+**Quoted post** · @peterwildeford
+
+<!-- radar-text quote_post.text -->
+> AI isn't just exponential.. thanks to recursive self-improvement, it's *superexponential*
+>
+> But people already don't understand exponentials, and explaining superexponentials feels like explaining the fourth dimension
+>
+> This is going to be a challenge
+
 ## [@TomorrowTgthr · 2026-12-13T21:11:37+00:00](<https://x.com/i/status/2132221928450785513>)
 
 <!-- radar-post {"author":{"handle":"TomorrowTgthr","id":"2088652948255498240","name":"Tomorrow Together"},"kind":"repost","media":[{"duration":79.373,"format":"video/mp4","height":1080,"id":"2132221841255079936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132221841255079936/img/CVkQqUm1QlY9rWpL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132221841255079936/vid/avc1/1920x1080/WTsly2xBVw62yoO9.mp4","width":1920}],"post_id":"2132221928450785513","post_url":"https://x.com/i/status/2132221928450785513","posted_at":"2026-12-13T21:11:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -196431,6 +196463,21 @@
 > 开源社区和infra团队给harness团队擦屁股；infra团队给算法团队擦屁股。
 
 **Quote** · <https://x.com/i/status/2131781855469002956>
+
+## [@mmitchell_ai · 2026-12-13T22:43:39+00:00](<https://x.com/i/status/2132245089984577667>)
+
+<!-- radar-post {"author":{"handle":"mmitchell_ai","id":"748528569064710145","name":"MMitchell"},"kind":"repost","post_id":"2132245089984577667","post_url":"https://x.com/i/status/2132245089984577667","posted_at":"2026-12-13T22:43:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131913988313420178","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This is a great analogy for a general problem with catastrophic risk scenarios: They aren't falsifiable. Yes, AI systems may suddenly lead to catastrophe, just as aliens may suddenly land tomorrow. You can't show it won't happen.
+>
+> That's part of why the statistical veneer of p(doom) and related thinking is so polarizing, and shuts out a lot of valuable viewpoints. It casts a personal belief (credence) as a grounded measurement, collapsing the distinction between scientific rigor and belief/faith to a global audience that's looking to us to get this right.
+>
+> I think that, to the extent it's possible, it's important right now to identify when motivated reasoning is at play, and to disentangle semi-eschatological beliefs from the technical specifics of AI agent behavior at each iteration. We can then work together to build strategies based on that measurable evidence.
+
+**Quote** · <https://x.com/i/status/2131913988313420178>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@bebuu_ai · 2026-12-13T22:45:00+00:00](<https://x.com/i/status/2132245429672927303>)
 
