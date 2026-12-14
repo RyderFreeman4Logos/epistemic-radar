@@ -195498,14 +195498,14 @@
 
 ## [@goodside · 2026-12-12T23:31:40+00:00](<https://x.com/i/status/2131894788362486042>)
 
-<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","links":["https://t.co/h6oj5P7RZ9"],"media":[{"duration":120,"format":"video/mp4","height":1080,"id":"2131894646854791168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4","width":1080}],"post_id":"2131894788362486042","post_url":"https://x.com/i/status/2131894788362486042","posted_at":"2026-12-12T23:31:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","links":["https://t.co/h6oj5P7RZ9"],"media":[{"duration":120,"format":"video/mp4","height":1080,"id":"2131894646854791168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4","width":1080}],"post_id":"2131894788362486042","post_url":"https://x.com/i/status/2131894788362486042","posted_at":"2026-12-12T23:31:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Update from 6.3 Astra, 13 months later https://t.co/h6oj5P7RZ9
 
 **Quote** · <https://x.com/i/status/1988697264869769411>
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/h6oj5P7RZ9>
 
@@ -196039,6 +196039,17 @@
 
 **Media** · <https://pbs.twimg.com/media/HZanxNiaoAAgBcM.jpg>
 
+## [@dioscuri · 2026-12-13T11:53:41+00:00](<https://x.com/i/status/2132081522840666593>)
+
+<!-- radar-post {"author":{"handle":"dioscuri","id":"17308990","name":"Henry Shevlin"},"kind":"repost","post_id":"2132081522840666593","post_url":"https://x.com/i/status/2132081522840666593","posted_at":"2026-12-13T11:53:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130954197541794174","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> For much of the public, only robots count as real AI. The fancy talky maths machine that writes computer programs is cool for us nerds, but they're not that bothered. Once robots are doing shit like this on their street, that's when they'll start to freak out.
+
+**Quote** · <https://x.com/i/status/2130954197541794174>
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@raywang · 2026-12-13T12:33:33+00:00](<https://x.com/i/status/2132091553757761673>)
 
 <!-- radar-post {"author":{"handle":"raywang","id":"860873731886862336","name":"Ray Wang"},"kind":"repost","media":[{"height":2048,"id":"2132091528986198016","type":"photo","url":"https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg","width":1536},{"height":2048,"id":"2132091528981995520","type":"photo","url":"https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg","width":1536},{"height":2048,"id":"2132091529028050945","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg","width":1536},{"height":2048,"id":"2132091529036525569","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg","width":1536},{"height":2048,"id":"2132091529023950848","type":"photo","url":"https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg","width":1536},{"height":2048,"id":"2132091529212633089","type":"photo","url":"https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg","width":1536},{"height":2048,"id":"2132091529036439552","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg","width":1536},{"height":2048,"id":"2132091529053319168","type":"photo","url":"https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg","width":1536},{"height":2048,"id":"2132091529032339457","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg","width":1536},{"height":2048,"id":"2132091529032314880","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg","width":1536},{"height":2048,"id":"2132091529069985792","type":"photo","url":"https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg","width":1536},{"height":2048,"id":"2132091529040723968","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg","width":1536},{"height":2048,"id":"2132091529036521472","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg","width":1536},{"height":2048,"id":"2132091529040678912","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg","width":1536},{"height":2048,"id":"2132091529036484608","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg","width":1536},{"height":2048,"id":"2132091529040711680","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg","width":1536},{"height":2048,"id":"2132091529036533760","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg","width":1536},{"height":2048,"id":"2132091529040625665","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg","width":1536},{"height":2048,"id":"2132091529028079616","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg","width":1536}],"post_id":"2132091553757761673","post_url":"https://x.com/i/status/2132091553757761673","posted_at":"2026-12-13T12:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -196226,6 +196237,26 @@
 > 好像是用 AI 创造了些什么，但实际也是消费者——消费名叫“创造”的欲望
 
 **Reposted by** @dotey · repost time unknown
+
+## [@DrJavierDeLaHe1 · 2026-12-13T16:27:52+00:00](<https://x.com/i/status/2132150521712746993>)
+
+<!-- radar-post {"author":{"handle":"DrJavierDeLaHe1","id":"1277446291673567233","name":"Javier De La Hera"},"kind":"repost","post_id":"2132150521712746993","post_url":"https://x.com/i/status/2132150521712746993","posted_at":"2026-12-13T16:27:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kevinschawinski","id":"242844365","name":"Kevin Schawinski"},"kind":"original","links":["https://t.co/daF4bS5IYb"],"media":[{"duration":166.966,"format":"video/mp4","height":1080,"id":"2130727616868999168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130727616868999168/img/ibzSuRkbacza-o0N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130727616868999168/vid/avc1/1920x1080/G14C2iaSskNIDXI0.mp4","width":1920}],"post_id":"2131724037826957599","post_url":"https://x.com/i/status/2131724037826957599","posted_at":"2026-12-12T12:13:10+00:00"},"quotes":"https://x.com/i/status/2131724037826957599","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is the most realistic take ever to go public.
+
+**Quote** · <https://x.com/i/status/2131724037826957599>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Quoted post** · @kevinschawinski
+
+<!-- radar-text quote_post.text -->
+> The mathematics professor is right. https://t.co/daF4bS5IYb
+
+**Links** · <https://t.co/daF4bS5IYb>
+
+**Media** · <https://video.twimg.com/amplify_video/2130727616868999168/vid/avc1/1920x1080/G14C2iaSskNIDXI0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130727616868999168/img/ibzSuRkbacza-o0N.jpg>
 
 ## [@boazbaraktcs · 2026-12-13T16:35:29+00:00](<https://x.com/i/status/2132152439487025166>)
 
@@ -196822,6 +196853,34 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg>
 
+## [@liron · 2026-12-14T01:44:41+00:00](<https://x.com/i/status/2132290649017741568>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/l3PlMAR201"],"media":[{"duration":52.952,"format":"video/mp4","height":1080,"id":"2132269348660396032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4","width":1920}],"post_id":"2132290649017741568","post_url":"https://x.com/i/status/2132290649017741568","posted_at":"2026-12-14T01:44:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"original","links":["https://t.co/z9jk8JNtUk"],"media":[{"duration":260.599,"format":"video/mp4","height":1300,"id":"2131520415587557376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131520415587557376/img/x83WhNQzhoH5sKY7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131520415587557376/vid/avc1/1920x1300/iWsjtSzOPnbBtN04.mp4","width":1920}],"post_id":"2131523555401806142","post_url":"https://x.com/i/status/2131523555401806142","posted_at":"2026-12-11T22:56:32+00:00"},"quotes":"https://x.com/i/status/2131523555401806142","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> THERE IT IS: @DarioAmodei’s P(Doom) &amp;lt;&amp;lt; 10%
+>
+> Gut-sinking P(Doom) reveal 😔 https://t.co/l3PlMAR201
+
+**Quote** · <https://x.com/i/status/2131523555401806142>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/l3PlMAR201>
+
+**Media** · <https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg>
+
+**Quoted post** · @liron
+
+<!-- radar-text quote_post.text -->
+> Anthropic lured the AI safety community into a bubble of sophisticated groupthink… BUT THEIR LEADERSHIP NEVER TOOK AI X-RISK SERIOUSLY.
+>
+> Dario manipulated people with the charisma tactic of acting earnest. He out-Sam Altman'd his competition. But now the ruse is wearing thin… https://t.co/z9jk8JNtUk
+
+**Links** · <https://t.co/z9jk8JNtUk>
+
+**Media** · <https://video.twimg.com/amplify_video/2131520415587557376/vid/avc1/1920x1300/iWsjtSzOPnbBtN04.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131520415587557376/img/x83WhNQzhoH5sKY7.jpg>
+
 ## [@Afinetheorem · 2026-12-14T01:46:53+00:00](<https://x.com/i/status/2132291204502978760>)
 
 <!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132291204502978760","post_url":"https://x.com/i/status/2132291204502978760","posted_at":"2026-12-14T01:46:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j_g_allen","id":"392375138","name":"Joseph Allen"},"kind":"quote","post_id":"2132287508549447953","post_url":"https://x.com/i/status/2132287508549447953","posted_at":"2026-12-14T01:32:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://cbsn.ws/4BvXruE","https://t.co/QfY6XPGAJk"],"media":[{"duration":50.508,"format":"video/mp4","height":1080,"id":"2132266123097698304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4","width":1920}],"post_id":"2132266203859001477","post_url":"https://x.com/i/status/2132266203859001477","posted_at":"2026-12-14T00:07:33+00:00"},"quotes":"https://x.com/i/status/2132266203859001477"},"quotes":"https://x.com/i/status/2132287508549447953","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -196851,6 +196910,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>
 
+## [@LinchZhang · 2026-12-14T02:55:12+00:00](<https://x.com/i/status/2132308395927720179>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","media":[{"height":1784,"id":"2132306944509804544","type":"photo","url":"https://pbs.twimg.com/media/HZd53lubAAAI83W.jpg","width":2370}],"post_id":"2132308395927720179","post_url":"https://x.com/i/status/2132308395927720179","posted_at":"2026-12-14T02:55:12+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The night before the Challenger launch, concerned engineers were asked to affirmatively prove beyond a shadow of a doubt that the launch is definitely unsafe, reversing decades of precedent where the burden of proof is on those recommending launches despite safety concerns. The engineers were unable to prove definitive danger.
+>
+> The next day, the Challenger launched as planned. 73 seconds later, the shuttle exploded, killing all seven crew members.
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZd53lubAAAI83W.jpg>
+
 ## [@JayHe748646 · 2026-12-14T04:15:37+00:00](<https://x.com/i/status/2132328631196160007>)
 
 <!-- radar-post {"author":{"handle":"JayHe748646","id":"1896849628341075968","name":"Junzhe (JJ) He"},"kind":"repost","post_id":"2132328631196160007","post_url":"https://x.com/i/status/2132328631196160007","posted_at":"2026-12-14T04:15:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -196874,7 +196946,7 @@
 
 ## [@gavinlweinberg · 2026-12-14T05:09:50+00:00](<https://x.com/i/status/2132342275254739334>)
 
-<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2132342275254739334","post_url":"https://x.com/i/status/2132342275254739334","posted_at":"2026-12-14T05:09:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sfstandard","id":"1345898821243392000","name":"The San Francisco Standard"},"kind":"original","link_card":{"title":"Quitting an AI job is Silicon Valley’s hottest trend — and now it’s a meme","url":"https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter","https://t.co/GimVd1XFFH"],"post_id":"2131849090254200941","post_url":"https://x.com/i/status/2131849090254200941","posted_at":"2026-12-12T20:30:05+00:00"},"quotes":"https://x.com/i/status/2131849090254200941","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2132342275254739334","post_url":"https://x.com/i/status/2132342275254739334","posted_at":"2026-12-14T05:09:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sfstandard","id":"1345898821243392000","name":"The San Francisco Standard"},"kind":"original","link_card":{"title":"Quitting an AI job is Silicon Valley’s hottest trend — and now it’s a meme","url":"https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter","https://t.co/GimVd1XFFH"],"post_id":"2131849090254200941","post_url":"https://x.com/i/status/2131849090254200941","posted_at":"2026-12-12T20:30:05+00:00"},"quotes":"https://x.com/i/status/2131849090254200941","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Was fun to be interviewed for this article about the recent crew of lab employees quitting with 'ominous warnings'.
@@ -196891,7 +196963,7 @@
 
 **Quote** · <https://x.com/i/status/2131849090254200941>
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @allTheYud · repost time unknown
 
 **Quoted post** · @sfstandard
 
