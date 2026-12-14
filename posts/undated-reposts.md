@@ -118503,6 +118503,37 @@
 
 **Media** · <https://player.simplecast.com/e3986b57-b967-42d9-b2bb-51d6cc22e669>
 
+## [@stanfordNYC · 2026-11-03T22:46:03+00:00](<https://x.com/i/status/2117750180459975134>)
+
+<!-- radar-post {"author":{"handle":"stanfordNYC","id":"722590431234691073","name":"Bernard Stanford ✡︎"},"kind":"repost","post_id":"2117750180459975134","post_url":"https://x.com/i/status/2117750180459975134","posted_at":"2026-11-03T22:46:03+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Republicans are going to have a terrible night, and the simple reason why is that Trump has put up perhaps the worst *performance* this term of any president in a century or more.
+>
+> Remember that he entered with an actual mandate: the House and Senate, a popular vote victory and a swing-state sweep, and 6-3 Supreme Court. Democrats were afraid enough to vote for mild but real immigration restrictionist legislation in the Laken Riley Act. Everyone wondered how far the "Vibe Shift" would go.
+>
+> Trump managed to turn that into essentially zero durable wins whatsoever. He personally *hates* the very idea of legislation, the notion that he would have to spend time going back and forth with Congress, learning details and making compromises. So he simply didn't do it! He didn't make a compelling case for abolishing the filibuster. He didn't try communicating clearly to the public in support of popular bills to get to 60 votes. He just decided not to do it at all.
+>
+> So they passed an unpopular tax cut, some funding for ICE, and a sop to the crypto industry, and that was basically it. Least productive Congress in decades, due to the tastes of one man.
+>
+> Trump adopted one of the worst macro policies we've ever had: high deficits, high tariffs, and attacks on central bank independence. We managed to pay higher interest rates while still having high trade deficits AND weakening the dollar. Just a total failure.
+>
+> On immigration, perhaps THE signature issue, Trump essentially min-maxxed effectiveness and backlash. Instead of trying to leverage the political moment for new laws and a self-deportation agenda (that is, walling off the economy to remove the benefit of irregular presence in the US), he opted for a maximally aggressive approach. The administration spent attention, funds, legal manpower on stunts like deporting random people to Salvadoran prisons with essentially no due process. ICE and Border Patrol were encouraged to be aggressive and confrontational, which helped contribute to the shooting deaths of American protestors. It turns out, that's extremely unpopular!
+>
+> What about the approach of going after employers? The obvious vector? Trump hated that idea! He repeatedly has said he doesn't want to target businesses (especially farms) that use large amounts of illegal labor. This is just an incomprehensible position. Instead of charging a few dozen businessmen and removing the incentive for millions of illegal workers to be here, you arrest people off the street one by one at the cost of thousands of dollars in manpower per each, while their crying wives and kids post TikToks about it.
+>
+> Upshot on immigration: electoral strength turned into a crippling electoral weakness in exchange for deporting maybe 6% of the illegally present population.
+>
+> The tariffs were a total shitshow. Embarrassing rollout, no underlying theory of action at all. No targeted focus on key industries. Our country tariffed products we can't grow. We tariffed *inputs* of our own valuable exports. The schemes and amounts changed constantly, sending the stock market reeling and presenting scenes of chaos to the world.
+>
+> Trump's messaging throughout has been generationally bad. While facing nearly 2:1 unpopularity, he spends his days posting AI slop, saying he'll rename New Mexico or invade allies, among other bizarre remarks. He brags about a ballroom and a pool repainting while gas hits records. At no point has he ever attempted any kind of message discipline.
+>
+> Then there are the deeply unpopular attacks on rule of law, his "game-recognize-game" pardons for all manner of scammers and criminals, the crypto schemes that he and his family engage in, the evilly conceived and embarrassingly executed legal attacks on Comey, Jerome Powell, and others. With his monthslong stand on NOT releasing the Epstein files, he became maybe the first president ever to stake out a 99-1 issue on the 1% side.
+>
+> That's not even getting into Iran, DOGE, his candidate recruitment choices, or countless other things. Simply put: Trump has managed to royally screw up virtually every single facet of his presidency. It's been undeniable, voters have noticed, and there's really no escape from it. This is what the GOP base chose in early 2024, and this is the world they're living with now. Where they handed the reins of history to a fat, vain, washed-up old man and let him drive.
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@dwarkeshpodcast · 2026-11-03T23:00:02+00:00](<https://x.com/i/status/2117753697950437877>)
 
 <!-- radar-post {"author":{"handle":"dwarkeshpodcast","id":"1914489728940036096","name":"Dwarkesh Podcast"},"kind":"repost","media":[{"duration":133.93,"format":"video/mp4","height":1080,"id":"2117638427969503232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117638427969503232/img/RaxPBcWDJEXlJpsZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117638427969503232/vid/avc1/1080x1080/usPoDSgn7uUAQCbK.mp4","width":1080}],"post_id":"2117753697950437877","post_url":"https://x.com/i/status/2117753697950437877","posted_at":"2026-11-03T23:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -124525,6 +124556,17 @@
 **Links** · <https://t.co/ewoavmlcKs>
 
 **Media** · <https://pbs.twimg.com/media/HWlkLnibUAER7QQ.jpg>
+
+## [@foomagemindset · 2026-11-08T09:26:53+00:00](<https://x.com/i/status/2119361003347485084>)
+
+<!-- radar-post {"author":{"handle":"foomagemindset","id":"795179014201679872","name":"Kassandra🌒Popper 👻/acc"},"kind":"repost","post_id":"2119361003347485084","post_url":"https://x.com/i/status/2119361003347485084","posted_at":"2026-11-08T09:26:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2119274101714108630","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> @MTSlive ig they don’t want 2b foomington, Indiana
+
+**Reply to** · <https://x.com/i/status/2119274101714108630>
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@VitalikButerin · 2026-11-08T10:34:06+00:00](<https://x.com/i/status/2119377918875079163>)
 
@@ -155973,6 +156015,19 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@rogaos · 2026-11-24T01:45:21+00:00](<https://x.com/i/status/2125043059977232761>)
+
+<!-- radar-post {"author":{"handle":"rogaos","id":"440582270","name":"Robbie Ostrow"},"kind":"repost","links":["https://ostro.ws/covert-channels-without-coordination/","https://t.co/0XkBwlspCb","https://t.co/jYuFZeLYHC"],"media":[{"alt_text":"A 2 MHz-wide RF spectrogram recorded beside my MacBook","height":628,"id":"2125042547395563521","type":"photo","url":"https://pbs.twimg.com/media/HX2q8BoakAELfS7.jpg","width":1508}],"post_id":"2125043059977232761","post_url":"https://x.com/i/status/2125043059977232761","posted_at":"2026-11-24T01:45:21+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> it's possible for agents to communicate over an air gap without prior coordination.. https://t.co/0XkBwlspCb https://t.co/jYuFZeLYHC
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://ostro.ws/covert-channels-without-coordination/> · <https://t.co/0XkBwlspCb> · <https://t.co/jYuFZeLYHC>
+
+**Media** · <https://pbs.twimg.com/media/HX2q8BoakAELfS7.jpg>
+
 ## [@Kenntnis22 · 2026-11-24T01:50:00+00:00](<https://x.com/i/status/2125044228933747182>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/HToGS2ownI"],"media":[{"height":1085,"id":"2124955211571576832","type":"photo","url":"https://pbs.twimg.com/media/HX1bgaVWwAActIi.jpg","width":1170}],"post_id":"2125044228933747182","post_url":"https://x.com/i/status/2125044228933747182","posted_at":"2026-11-24T01:50:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -167558,6 +167613,17 @@
 **Quote** · <https://x.com/i/status/2126858192483487750>
 
 **Reposted by** @yucheng · repost time unknown
+
+## [@spaniel_bashir · 2026-11-29T02:32:23+00:00](<https://x.com/i/status/2126866836939837670>)
+
+<!-- radar-post {"author":{"handle":"spaniel_bashir","id":"1417935118686056449","name":"daniel bashir"},"kind":"repost","post_id":"2126866836939837670","post_url":"https://x.com/i/status/2126866836939837670","posted_at":"2026-11-29T02:32:23+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2126813371677004280","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Whence the possibility of an ideological analysis of Potato (J. Robuchon did it very well in Purées utopiques, jeux de beurre &#91;Utopian purées, play of butter]): digest of the American way of eating, panegyric of American values, idealized transposition of a contradictory reality. Certainly. But this masks something else and this "ideological" blanket functions as a cover for a simulation of the third order: Potato exists in order to hide that it is the "real" food, all of "real" America that is Potato (a bit like prisons are there to hide that it is the social in its entirety, in its banal omnipresence, that is carceral). Potato is presented as imaginary in order to make us believe that the rest is real, whereas all of Idaho and the America that surrounds it are no longer real, but belong to the hyperreal order and to the order of simulation. It is no longer a question of a false representation of reality (ideology) but of concealing the fact that the real is no longer real, and thus of saving the reality principle.
+
+**Reply to** · <https://x.com/i/status/2126813371677004280>
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@InueM1022 · 2026-11-29T03:27:09+00:00](<https://x.com/i/status/2126880616352448791>)
 
