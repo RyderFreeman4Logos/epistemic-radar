@@ -197333,6 +197333,25 @@
 <!-- radar-text quote_post.text -->
 > The actual problem is that the US hasn't built a new ski resort in 40 years despite explosive growth in demand over this period.
 
+## [@lanshu · 2026-12-14T13:16:27+00:00](<https://x.com/i/status/2132464736923222474>)
+
+<!-- radar-post {"author":{"handle":"lanshu","id":"1598519155736645632","name":"岚叔"},"kind":"repost","media":[{"duration":123,"format":"video/mp4","height":880,"id":"2132460161457672192","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132460161457672192/img/nxCCsDW89C9uTTab.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132460161457672192/vid/avc1/1920x880/g0-67wREWp6IvoRy.mp4","width":1920}],"post_id":"2132464736923222474","post_url":"https://x.com/i/status/2132464736923222474","posted_at":"2026-12-14T13:16:27+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 做都做了，那就发吧。发下我用GPT-6.3 Astra 历时 3 天，累计制作约 10 小时 39 分钟，消耗约 4.18 亿 Token，最终呈现为 123 秒的《圆明园》
+> 始于宝玉老师12 月 12 日 05多的一句话，我就开始断断续续迭代了几轮
+>
+> GPT-6.3 Astra 进行历史资料分析、编程、视觉审查、持续迭代
+> Blender 5.2.1 LTS 实现建筑、园林、雕塑、人物及镜头动画
+> Python / bpy 程序化建模、批量渲染
+> Geometry Nodes 大规模植被与场景实例化
+> Metal Shader 水面反射、表面纹理、光影特效&#32;
+> SciPy / NumPy 程序化配乐、风声、水声合成
+
+**Reposted by** @dotey · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132460161457672192/vid/avc1/1920x880/g0-67wREWp6IvoRy.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132460161457672192/img/nxCCsDW89C9uTTab.jpg>
+
 ## [@DoDolo10 · 2026-12-14T13:45:02+00:00](<https://x.com/i/status/2132471930590515284>)
 
 <!-- radar-post {"author":{"handle":"DoDolo10","id":"4700374447","name":"Tsukimi_Neko"},"kind":"repost","links":["https://t.co/EEHzn15dAk"],"media":[{"height":2520,"id":"2132471923233955840","type":"photo","url":"https://pbs.twimg.com/media/HZgP6nXaoAAZp2c.jpg","width":1080}],"post_id":"2132471930590515284","post_url":"https://x.com/i/status/2132471930590515284","posted_at":"2026-12-14T13:45:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132443186979315719","repost_time":null,"reposted_by":[{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"}]} -->
