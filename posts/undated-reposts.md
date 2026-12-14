@@ -196846,6 +196846,41 @@
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
+## [@gavinlweinberg · 2026-12-14T05:09:50+00:00](<https://x.com/i/status/2132342275254739334>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2132342275254739334","post_url":"https://x.com/i/status/2132342275254739334","posted_at":"2026-12-14T05:09:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sfstandard","id":"1345898821243392000","name":"The San Francisco Standard"},"kind":"original","link_card":{"title":"Quitting an AI job is Silicon Valley’s hottest trend — and now it’s a meme","url":"https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter","https://t.co/GimVd1XFFH"],"post_id":"2131849090254200941","post_url":"https://x.com/i/status/2131849090254200941","posted_at":"2026-12-12T20:30:05+00:00"},"quotes":"https://x.com/i/status/2131849090254200941","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> Was fun to be interviewed for this article about the recent crew of lab employees quitting with 'ominous warnings'.
+>
+> Personally, I'd rather be completely anonymous and let others who share my view speak up. But that's not happening, so here we are. I feel obliged to say firsthand: humanity is not prepared.
+>
+> I'm one of a small number of people on the planet who have been inside of an AI company and left. It's a strange place: part research lab, part tech startup, and part Manhattan Project. You can literally see months into the future of AI. As AI is increasingly automating AI development, in some very real sense, for each day that goes by for us, several go by for those making superintelligence. You see up close these systems are grown, not built, and often behave in ways we don't understand.&#32;
+>
+> Those closest to safety science and capabilities are most scared. It's commonplace to discuss not saving for retirement, prepping for the internet to go down, mass uprisings, and even greater catastrophes. They don't know if we'll make it through this.&#32;
+>
+> They're also skeptical their words carry weight; I used to be too. My message to them: they do.
+>
+> People in AI disagree intensely about the chance of catastrophe, but most agree AI will be the largest externality any private industry has ever imposed on the public, positive or negative. I believe if you're doing that, you have an obligation to inform the public.
+
+**Quote** · <https://x.com/i/status/2131849090254200941>
+
+**Reposted by** @eli_lifland · repost time unknown
+
+**Quoted post** · @sfstandard
+
+<!-- radar-text quote_post.text -->
+> Ex-AI employees are posting ominous warnings about the tech’s threat to humanity. Jokesters are making it a meme.
+>
+> 📝: @RachylJones https://t.co/GimVd1XFFH
+
+**Quitting an AI job is Silicon Valley’s hottest trend — and now it’s a meme**
+
+<!-- radar-text quote_post.link_card.description -->
+> Ex-AI employees are posting ominous warnings about the tech’s threat to humanity. Jokesters are making it a meme.
+
+**Links** · <https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter> · <https://t.co/GimVd1XFFH>
+
 ## [@FrostForger · 2026-12-14T06:15:24+00:00](<https://x.com/i/status/2132358777055666280>)
 
 <!-- radar-post {"author":{"handle":"FrostForger","id":"252727643","name":"Frosty40"},"kind":"repost","links":["https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling","https://t.co/Ge6bCGEFwJ","https://t.co/tR8SXCU48Y"],"media":[{"height":1024,"id":"2132358404651753472","type":"photo","url":"https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg","width":1024}],"post_id":"2132358777055666280","post_url":"https://x.com/i/status/2132358777055666280","posted_at":"2026-12-14T06:15:24+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
