@@ -195909,10 +195909,12 @@
 
 ## [@quantum_geoff · 2026-12-13T08:38:45+00:00](<https://x.com/i/status/2132032466663723444>)
 
-<!-- radar-post {"author":{"handle":"quantum_geoff","id":"877291037353418752","name":"Geoff Penington"},"kind":"repost","post_id":"2132032466663723444","post_url":"https://x.com/i/status/2132032466663723444","posted_at":"2026-12-13T08:38:45+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"quantum_geoff","id":"877291037353418752","name":"Geoff Penington"},"kind":"repost","post_id":"2132032466663723444","post_url":"https://x.com/i/status/2132032466663723444","posted_at":"2026-12-13T08:38:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132031428670144989","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > The idea of getting priority or credit for being the first to prove something makes absolutely no sense in a world where this is true. So the faster we can move on from that framework and focus instead on the actual ideas behind these breakthroughs the better
+
+**Reply to** · <https://x.com/i/status/2132031428670144989>
 
 **Reposted by** @willdepue · repost time unknown
 
