@@ -195397,6 +195397,27 @@
 
 **Media** · <https://pbs.twimg.com/media/HZX4ntubUAAlBzI.jpg>
 
+## [@tspy · 2026-12-12T23:15:00+00:00](<https://x.com/i/status/2131890591600390430>)
+
+<!-- radar-post {"author":{"handle":"tspy","id":"17546641","name":"yishan"},"kind":"repost","links":["https://t.co/9rerOuwTs4"],"media":[{"height":2867,"id":"2131812339838242816","type":"photo","url":"https://pbs.twimg.com/media/HZW4BzvaUAAQ6fF.jpg","width":4096}],"post_id":"2131890591600390430","post_url":"https://x.com/i/status/2131890591600390430","posted_at":"2026-12-12T23:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 中国 122 家人形机器人企业全图谱
+>
+> 含轮式人形和原型，不是所有企业名单
+>
+> 深圳 22 家、上海 21 家、北京 19 家， 三城占半壁江山（50.8%）
+>
+> 基本上是沿着过去攒下来的汽车和消费电子供应链长出来的
+>
+> 过一两年再翻开这张图，地图上面的机器人企业，估计会像当年的新能源车企一样少掉一大半 https://t.co/9rerOuwTs4
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/9rerOuwTs4>
+
+**Media** · <https://pbs.twimg.com/media/HZW4BzvaUAAQ6fF.jpg>
+
 ## [@nipuxx · 2026-12-12T23:28:32+00:00](<https://x.com/i/status/2131893998042374376>)
 
 <!-- radar-post {"author":{"handle":"nipuxx","id":"1924174495151177728","name":"nipux"},"kind":"repost","links":["https://t.co/bGrgldzxjU"],"media":[{"duration":29.166,"format":"video/mp4","height":2160,"id":"2131893096421920768","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131893096421920768/img/sXs8xFz1CNCsyP6G.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131893096421920768/vid/avc1/3840x2160/KHMUpDhbToisC71q.mp4","width":3840}],"post_id":"2131893998042374376","post_url":"https://x.com/i/status/2131893998042374376","posted_at":"2026-12-12T23:28:32+00:00","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
@@ -195762,6 +195783,21 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@Saccc_c · 2026-12-13T09:40:11+00:00](<https://x.com/i/status/2132047926012866913>)
+
+<!-- radar-post {"author":{"handle":"Saccc_c","id":"1869683226178146304","name":"Sac"},"kind":"repost","links":["https://t.co/mNUoocq7mL"],"media":[{"height":1166,"id":"2132046885028610048","type":"photo","url":"https://pbs.twimg.com/media/HZaNWIqbwAAwsW9.jpg","width":1260}],"post_id":"2132047926012866913","post_url":"https://x.com/i/status/2132047926012866913","posted_at":"2026-12-13T09:40:11+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 帮朋友公司招聘一个 bd partnership lead，薪酬大概在 50k -70k rmb 一个月, 下面是详细的信息 👀
+>
+> 感兴趣的可以 x 私信我一句自我介绍和简历，合适的我会推给朋友面试 https://t.co/mNUoocq7mL
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/mNUoocq7mL>
+
+**Media** · <https://pbs.twimg.com/media/HZaNWIqbwAAwsW9.jpg>
+
 ## [@hrichina · 2026-12-13T09:58:15+00:00](<https://x.com/i/status/2132052473171079320>)
 
 <!-- radar-post {"author":{"handle":"hrichina","id":"20784367","name":"中国人权-Human Rights in China"},"kind":"repost","media":[{"height":400,"id":"2132050618785337344","type":"photo","url":"https://pbs.twimg.com/media/HZaQvd_aEAAkHqS.png","width":600},{"height":4032,"id":"2132052049810624512","type":"photo","url":"https://pbs.twimg.com/media/HZaSCw-bEAAXO6y.jpg","width":2268},{"height":2048,"id":"2132052131280764929","type":"photo","url":"https://pbs.twimg.com/media/HZaSHgeawAEmQLb.jpg","width":1152},{"height":2048,"id":"2132052182958837760","type":"photo","url":"https://pbs.twimg.com/media/HZaSKg_bkAA93F6.jpg","width":2016}],"post_id":"2132052473171079320","post_url":"https://x.com/i/status/2132052473171079320","posted_at":"2026-12-13T09:58:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -195872,6 +195908,19 @@
 **Links** · <https://t.co/p7GWpLpfXr>
 
 **Media** · <https://pbs.twimg.com/media/HZbaajAW8AAK6OE.jpg>
+
+## [@ElliottThornley · 2026-12-13T15:28:35+00:00](<https://x.com/i/status/2132135603835920485>)
+
+<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Roose says "people from all of these labs... often deflate their P(dooms) when they go out in public." https://t.co/6lGGsNNofg
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/6lGGsNNofg>
+
+**Media** · <https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg>
 
 ## [@a1pha1nthefog · 2026-12-13T16:06:34+00:00](<https://x.com/i/status/2132145163577197029>)
 
