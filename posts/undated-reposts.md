@@ -197254,6 +197254,42 @@
 
 **Media** · <https://pbs.twimg.com/media/HZfGCyWWEAASQA1.jpg> · <https://pbs.twimg.com/media/HZfGCyWWoAEFS8C.jpg>
 
+## [@whyyoutouzhele · 2026-12-14T11:40:00+00:00](<https://x.com/i/status/2132440464993214969>)
+
+<!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/bcUk285Ro5"],"media":[{"height":1066,"id":"2132359625324601344","type":"photo","url":"https://pbs.twimg.com/media/HZepyBDboAAAZkE.jpg","width":800}],"post_id":"2132440464993214969","post_url":"https://x.com/i/status/2132440464993214969","posted_at":"2026-12-14T11:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/VeOZBGdcQd"],"media":[{"height":1240,"id":"2132299377922420736","type":"photo","url":"https://pbs.twimg.com/media/HZdy_J_aMAAD9AK.jpg","width":692},{"duration":13.397,"format":"video/mp4","height":1920,"id":"2132299626703376384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132299626703376384/img/1FtSRS88ad8xqmOc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132299626703376384/vid/avc1/1080x1920/J9MZODnRcSikIfvJ.mp4","width":1080}],"post_id":"2132319668404928596","post_url":"https://x.com/i/status/2132319668404928596","posted_at":"2026-12-14T03:40:00+00:00"},"quotes":"https://x.com/i/status/2132319668404928596","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 美国迈阿密街头出现习近平巨型“通缉令”
+>
+> 12月10日，G20峰会前夕，藏人活动人士在美国迈阿密一栋大楼上挂出习近平的巨型“通缉令”。
+>
+> 横幅上，习近平的双眼被一条印有黄色五角星的红布蒙住，并配有英文标语：
+>
+> “通缉独裁者习近平，罪名为种族灭绝。” https://t.co/bcUk285Ro5
+
+**Quote** · <https://x.com/i/status/2132319668404928596>
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/bcUk285Ro5>
+
+**Media** · <https://pbs.twimg.com/media/HZepyBDboAAAZkE.jpg>
+
+**Quoted post** · @whyyoutouzhele
+
+<!-- radar-text quote_post.text -->
+> 习近平抵达美国迈阿密，特朗普未亲自接机
+>
+> 当地时间12月13日，习近平乘专机抵达美国佛罗里达州迈阿密，将出席G20峰会。
+>
+> 现场视频显示，习近平走出专机舱门，随后与前来接机的美方官员握手，新华社称“美国政府高级官员热情迎接”，但未公布接机官员的姓名和职务。
+>
+> 蔡奇、王毅、何立峰等人随行。 https://t.co/VeOZBGdcQd
+
+**Links** · <https://t.co/VeOZBGdcQd>
+
+**Media** · <https://pbs.twimg.com/media/HZdy_J_aMAAD9AK.jpg> · <https://video.twimg.com/amplify_video/2132299626703376384/vid/avc1/1080x1920/J9MZODnRcSikIfvJ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132299626703376384/img/1FtSRS88ad8xqmOc.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
