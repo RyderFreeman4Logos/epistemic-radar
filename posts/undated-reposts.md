@@ -169506,6 +169506,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2127423041802211328/vid/avc1/1080x1080/a7B3Z3XVgpkiDue2.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2127423041802211328/img/pww8tr3P8BwPhXCk.jpg>
 
+## [@JustinTosi · 2026-11-30T15:57:28+00:00](<https://x.com/i/status/2127431831016325409>)
+
+<!-- radar-post {"author":{"handle":"JustinTosi","id":"289085575","name":"Justin Tosi"},"kind":"repost","post_id":"2127431831016325409","post_url":"https://x.com/i/status/2127431831016325409","posted_at":"2026-11-30T15:57:28+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> A: "I hate LLMs and anyone who uses them for any reason."
+>
+> B: "So you must love Pangram, a tool that does a very good job of detecting LLM writing."
+>
+> A: "I hate it most of all."
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@awilkinson · 2026-11-30T16:07:50+00:00](<https://x.com/i/status/2127434438682542350>)
 
 <!-- radar-post {"article":{"created_at":"2026-11-30T16:07:50.000Z","id":"2127431683683368961","modified_at":"2026-11-30T16:07:50.000Z","title":"Software Ate the World. Now It’s Starving to Death."},"author":{"handle":"awilkinson","id":"3302","name":"Andrew Wilkinson"},"kind":"repost","links":["https://t.co/acNOKpFfmY","https://x.com/i/article/2127431683683368961"],"post_id":"2127434438682542350","post_url":"https://x.com/i/status/2127434438682542350","posted_at":"2026-11-30T16:07:50+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -178668,6 +178681,32 @@
 **Links** · <https://github.com/myllmbox/qwen4-35B-A3B-recipe> · <https://t.co/T2P1mlh3nx>
 
 **Media** · <https://pbs.twimg.com/media/HYw46ChW0AAS-Nj.jpg>
+
+## [@wealthmatica · 2026-12-05T10:51:33+00:00](<https://x.com/i/status/2129166780790661285>)
+
+<!-- radar-post {"author":{"handle":"wealthmatica","id":"1820052265945710593","name":"Nick"},"kind":"repost","media":[{"duration":76.866,"format":"video/mp4","height":646,"id":"2129166515337396225","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129166515337396225/img/H02m2Jg_Mv6nIrdR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129166515337396225/vid/avc1/1168x646/Fjf3UPi53a6pA3Yi.mp4","width":1168}],"post_id":"2129166780790661285","post_url":"https://x.com/i/status/2129166780790661285","posted_at":"2026-12-05T10:51:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liquidtrading","id":"1904255366223069184","name":"Liquid"},"kind":"original","post_id":"2128933719876780428","post_url":"https://x.com/i/status/2128933719876780428","posted_at":"2026-12-04T19:25:27+00:00"},"quotes":"https://x.com/i/status/2128933719876780428","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Here’s the clip: Context matters…
+>
+> “it took about 7 months to hit the first $1B of ARR, and another 2.5 months to reach $2B…
+>
+> … Cyber Monday, is one day, so I don’t wanna oversell it, but we annualized a $3B run rate in less than a month from WHEN we hit two billion. Now, it’ll take a bit for that to become kind of a steady run rate.”
+>
+> – Sarah Friar, CFO, OpenAI
+>
+> (Source: Axios)
+
+**Quote** · <https://x.com/i/status/2128933719876780428>
+
+**Reposted by** @john__allard · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2129166515337396225/vid/avc1/1168x646/Fjf3UPi53a6pA3Yi.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2129166515337396225/img/H02m2Jg_Mv6nIrdR.jpg>
+
+**Quoted post** · @liquidtrading
+
+<!-- radar-text quote_post.text -->
+> JUST IN: OpenAI CFO Sarah Friar says that $3B annual ad revenue figure was calculated by multiplying one day by 365.
 
 ## [@ViC305 · 2026-12-05T11:00:00+00:00](<https://x.com/i/status/2129168909995507954>)
 
@@ -191035,6 +191074,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZL1RRxXMAIWqtP.jpg>
 
+## [@dyushag · 2026-12-10T18:00:03+00:00](<https://x.com/i/status/2131086555594870831>)
+
+<!-- radar-post {"author":{"handle":"dyushag","id":"768266368156246016","name":"Dyusha Gritsevskiy"},"kind":"repost","links":["https://promontorylabs.com/blog/chips-1/","https://t.co/XD4A2KXVp4","https://t.co/Xk14fTaRAs"],"media":[{"height":2040,"id":"2130981790966038530","type":"photo","url":"https://pbs.twimg.com/media/HZLEpgFbQAI845F.jpg","width":2160}],"post_id":"2131086555594870831","post_url":"https://x.com/i/status/2131086555594870831","posted_at":"2026-12-10T18:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> It sure seems like Alibaba's L20s are actually B300s, located in inner Mongolia
+>
+> https://t.co/Xk14fTaRAs https://t.co/XD4A2KXVp4
+
+**Reposted by** @john__allard · repost time unknown
+
+**Links** · <https://promontorylabs.com/blog/chips-1/> · <https://t.co/XD4A2KXVp4> · <https://t.co/Xk14fTaRAs>
+
+**Media** · <https://pbs.twimg.com/media/HZLEpgFbQAI845F.jpg>
+
 ## [@JakeMendel99 · 2026-12-10T18:09:32+00:00](<https://x.com/i/status/2131088941453643903>)
 
 <!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2131088941453643903","post_url":"https://x.com/i/status/2131088941453643903","posted_at":"2026-12-10T18:09:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"she_llac","id":"1406816521393950722","name":"shellac! 🐌"},"kind":"original","links":["https://t.co/99ePRL75kQ"],"media":[{"height":1216,"id":"2130798608601522176","type":"photo","url":"https://pbs.twimg.com/media/HZIeC4mXIAAOrzX.jpg","width":1395}],"post_id":"2130798613018431744","post_url":"https://x.com/i/status/2130798613018431744","posted_at":"2026-12-09T22:55:52+00:00"},"quotes":"https://x.com/i/status/2130798613018431744","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -192576,7 +192630,7 @@
 
 ## [@giffmana · 2026-12-11T08:00:49+00:00](<https://x.com/i/status/2131298141450510405>)
 
-<!-- radar-post {"author":{"handle":"giffmana","id":"2236047510","name":"Lucas Beyer (bl16)"},"kind":"repost","links":["https://t.co/wpWPaZJKQa"],"media":[{"height":1353,"id":"2131298135364321280","type":"photo","url":"https://pbs.twimg.com/media/HZPkXKzXwAA7_4O.jpg","width":1206}],"post_id":"2131298141450510405","post_url":"https://x.com/i/status/2131298141450510405","posted_at":"2026-12-11T08:00:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131086555594870831","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"giffmana","id":"2236047510","name":"Lucas Beyer (bl16)"},"kind":"repost","links":["https://t.co/wpWPaZJKQa"],"media":[{"height":1353,"id":"2131298135364321280","type":"photo","url":"https://pbs.twimg.com/media/HZPkXKzXwAA7_4O.jpg","width":1206}],"post_id":"2131298141450510405","post_url":"https://x.com/i/status/2131298141450510405","posted_at":"2026-12-11T08:00:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131086555594870831","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > Holy moly DESENSITIZED https://t.co/wpWPaZJKQa
@@ -192709,6 +192763,27 @@
 **Links** · <https://t.co/nHFZpew2gz>
 
 **Media** · <https://video.twimg.com/amplify_video/2131310435257507840/vid/avc1/720x1280/Ww1NEmIVwsUSxlCQ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131310435257507840/img/QyLKGmymxH1TGNDT.jpg>
+
+## [@maxniederhofer · 2026-12-11T09:20:53+00:00](<https://x.com/i/status/2131318292543316156>)
+
+<!-- radar-post {"author":{"handle":"maxniederhofer","id":"11550572","name":"Max Niederhofer ❤️‍🔥"},"kind":"repost","post_id":"2131318292543316156","post_url":"https://x.com/i/status/2131318292543316156","posted_at":"2026-12-11T09:20:53+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> I love taking the Eurostar because it carries you across the killing fields of Europe, their soil soaked in the blood of our ancestors, the echoes of their agonized cries in the muddy trenches stifled only by the drift of poison gas. And it does it at 300 kilometers an hour, with free coffee (yes, in premium you peasants).&#32;
+>
+> Somewhere past Lille the attendant comes through with the trolley. "Something to drink?" Beneath us lie forty thousand Commonwealth dead who never found a grave, men whose names are carved into the Menin Gate because nothing else of them could be found. I ask whether the sparkling water is Badoit or San Pellegrino. It is Badoit. As part of the pilgrim people, I'm slightly disappointed.&#32;
+>
+> Arras goes by in a smear of beet fields. Under there are the tunnels the New Zealand miners dug by hand, where men waited in the chalk for days by candlelight before going over. Across the aisle a man in a quarter-zip is on a call explaining that the Q3 numbers "aren't a disaster, they're a narrative." I think Claude told him to say this, I can hear the em dash. He says it a little too loudly. The Wi-Fi drops. He curses the SNCF, as men in that valley once cursed the Kaiser, though with less cause.
+>
+> We cross the Somme in about four minutes. On the first day of that battle the British Army lost nearly twenty thousand men killed before lunch. In those four minutes I talk more with Claude (I type, so boomer), finish a croissant, answer two emails, and decide the croissant was mediocre.&#32;
+>
+> That is the thing about the Eurostar. It is the most civilized way ever devised to pass over the least civilized thing that ever happened, and it gives you no time at all to think about it. The fields are green and the poppies come up on their own. The farmers still turn up shells every spring, the "iron harvest," and leave them stacked at the edge of the road for the bomb squad, the way you sheep put out recycling.
+>
+> So I do what little I can. Somewhere around Albert I put the phone face down and say it quietly into the window glass, for all of them, the English and the German and the French and the Canadian boys alike: Requiem aeternam dona eis, Domine.
+>
+> Then we enter the tunnel at Coquelles, the signal goes, and the man in the quarter-zip finally stops talking. That is mercy too, of a kind.
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@Thom_Wolf · 2026-12-11T10:07:12+00:00](<https://x.com/i/status/2131329946765201627>)
 
@@ -193492,6 +193567,33 @@
 **Links** · <https://t.co/gW23QyMhOa>
 
 **Media** · <https://video.twimg.com/amplify_video/2131468422932213760/vid/avc1/2160x3840/uj0WCxfmOumQy6bY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131468422932213760/img/_m-pphAozGWR2Hwm.jpg>
+
+## [@EpicVogel · 2026-12-11T19:37:37+00:00](<https://x.com/i/status/2131473499894280272>)
+
+<!-- radar-post {"author":{"handle":"EpicVogel","id":"1514496222","name":"Daniel Vogel"},"kind":"repost","post_id":"2131473499894280272","post_url":"https://x.com/i/status/2131473499894280272","posted_at":"2026-12-11T19:37:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> The release of Astra 6.3 today marks a turning point in how 3D content is made.
+>
+> With models at this level, we’re watching a fundamental shift in artistic expression. We’re moving from hands on a mouse and keyboard to manually sculpt, push vertices, and texture, to a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or typed) and translated into assets by AI. Iteration then happens through paintovers, markups, or further conversation with the model.
+>
+> This will be divisive, no doubt. But it is clearly the future.
+>
+> What public discourse often misses is a simple misread: people assume that because traditional artists aren’t talking openly about these workflows, they’re against them. In reality, we’re seeing wide adoption that is paired with a reluctance to speak up publicly due to social pressure campaigns initiated by people not interest in an honest discussion on the merits.
+>
+> Internally, a lot of artists are genuinely excited about working this way because the path from creative vision to seeing it on screen is shortened, and the ability to go deep on details is no longer limited by time, but by vision and creativity.
+>
+> I don’t want to downplay the hard part of this. If your identity and passion are rooted in the mechanical craft itself (like putting pen to paper or the act of sculpting) the new workflows will take that piece away.
+>
+> At the same time, we have a lot of artists at Epic whose passion isn’t the mechanical aspect of the craft, but bringing the vision in their mind’s eye to life.
+>
+> Game development is a commercial business; artists don’t have unlimited time to build an asset. When you remove the barrier of manual implementation, creativity is unleashed. You can get closer to your vision in a fraction of the time, and push detail much deeper than was ever possible before.
+>
+> I expect models like Astra 6.3 and beyond to have the most dramatic impact on how art is created in game development since the transition from 2D to 3D modeling tools; and potentially an even more profound one.
+
+**Quote** · <https://x.com/i/status/2131466959531442389>
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@selentelechia · 2026-12-11T19:39:00+00:00](<https://x.com/i/status/2131473844645007622>)
 
@@ -195001,7 +195103,7 @@
 
 ## [@timsoret · 2026-12-12T16:20:51+00:00](<https://x.com/i/status/2131786369760379373>)
 
-<!-- radar-post {"author":{"handle":"timsoret","id":"14993649","name":"Tim Soret"},"kind":"repost","post_id":"2131786369760379373","post_url":"https://x.com/i/status/2131786369760379373","posted_at":"2026-12-12T16:20:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"flavioAd","id":"2781760593","name":"Flavio Adamo"},"kind":"original","links":["https://t.co/qAEVZDi0cr"],"media":[{"duration":20.273,"format":"video/mp4","height":1428,"id":"1988696999982428160","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4","width":1398}],"post_id":"1988697264869769411","post_url":"https://x.com/i/status/1988697264869769411","posted_at":"2025-11-12T19:55:50+00:00"},"quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"timsoret","id":"14993649","name":"Tim Soret"},"kind":"repost","post_id":"2131786369760379373","post_url":"https://x.com/i/status/2131786369760379373","posted_at":"2026-12-12T16:20:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > For perspective, last year we were impressed by this.
@@ -195009,19 +195111,6 @@
 **Quote** · <https://x.com/i/status/1988697264869769411>
 
 **Reposted by** @robbensinger, @allTheYud, @mooncat_is · repost time unknown
-
-**Quoted post** · @flavioAd
-
-<!-- radar-text quote_post.text -->
-> 🚨 GPT-5.1 is OUT
->
-> I’ve been lucky enough to play with it these last few days and I’m absolutely loving it
->
-> Yeah, the hexagon test is completely saturated, did I post it anyway? Of course I did https://t.co/qAEVZDi0cr
-
-**Links** · <https://t.co/qAEVZDi0cr>
-
-**Media** · <https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg>
 
 ## [@HadickM · 2026-12-12T16:26:48+00:00](<https://x.com/i/status/2131787863494729774>)
 
