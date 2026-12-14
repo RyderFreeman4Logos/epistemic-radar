@@ -197554,7 +197554,7 @@
 
 ## [@SenatorBanks · 2026-12-14T15:44:19+00:00](<https://x.com/i/status/2132501949731746274>)
 
-<!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > America must lead the world in frontier models and stay ahead of emerging threats in areas like cybersecurity. This requires transparency into our best frontier model companies.
@@ -197565,7 +197565,7 @@
 >
 > https://t.co/mA33SZ5u1M
 
-**Reposted by** @KelseyTuoc, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @DKokotajlo, @TheZvi, @EthanJPerez · repost time unknown
 
 **Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models**
 
