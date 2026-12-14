@@ -197593,6 +197593,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg>
 
+## [@krunkosaurus · 2026-12-14T16:29:50+00:00](<https://x.com/i/status/2132513404766269652>)
+
+<!-- radar-post {"author":{"handle":"krunkosaurus","id":"1287053925409886208","name":"Mau “Rules without Rulers” Ledford"},"kind":"repost","links":["https://t.co/bISWAR0Ge4"],"media":[{"height":2048,"id":"2132513399527653376","type":"photo","url":"https://pbs.twimg.com/media/HZg1o2mbQAArLmA.jpg","width":2048}],"post_id":"2132513404766269652","post_url":"https://x.com/i/status/2132513404766269652","posted_at":"2026-12-14T16:29:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132513078843711537","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> It's a lot bigger than I thought it was going to be. Hand for size.
+>
+> This one has an RTX 6000 Pro Max Q built in! https://t.co/bISWAR0Ge4
+
+**Reply to** · <https://x.com/i/status/2132513078843711537>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/bISWAR0Ge4>
+
+**Media** · <https://pbs.twimg.com/media/HZg1o2mbQAArLmA.jpg>
+
 ## [@realSharonZhou · 2026-12-14T17:55:08+00:00](<https://x.com/i/status/2132534869045772659>)
 
 <!-- radar-post {"author":{"handle":"realSharonZhou","id":"796109256000843776","name":"Sharon Zhou"},"kind":"repost","link_card":{"title":"Staff+ Research Engineer, RL Data","url":"https://job-boards.greenhouse.io/anthropic/jobs/5509744008"},"links":["https://job-boards.greenhouse.io/anthropic/jobs/5509744008","https://t.co/PgXMYQLssa"],"post_id":"2132534869045772659","post_url":"https://x.com/i/status/2132534869045772659","posted_at":"2026-12-14T17:55:08+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -197618,6 +197635,25 @@
 > San Francisco, CA
 
 **Links** · <https://job-boards.greenhouse.io/anthropic/jobs/5509744008> · <https://t.co/PgXMYQLssa>
+
+## [@Cyrusmax519 · 2026-12-14T18:21:31+00:00](<https://x.com/i/status/2132541511665610921>)
+
+<!-- radar-post {"author":{"handle":"Cyrusmax519","id":"2037992445691236352","name":"碎碎白冰"},"kind":"repost","post_id":"2132541511665610921","post_url":"https://x.com/i/status/2132541511665610921","posted_at":"2026-12-14T18:21:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132462386057752909","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> 很多人以前对 Flash 这种高速轻量模型的刻板印象，还停留在只能跑跑文本分类或者便宜总结上。看这条实测，拿 DeepSeek V4.1 Flash 1214 十分钟就写出了四十多秒的代码驱动动画，真正打动做内容和产品团队的其实是响应速度带来的创作节奏变化。
+>
+> 做过商业动效、数据科普或者产品宣传片的人都有体会，改动画最折磨人的从来不是第一版难产，而是后面几十轮细碎微调。缓动曲线再柔和一点、字幕出场提前半秒、配色换一套冷暖对比，如果每次让重型推理模型改一版代码都要干等三五分钟，人的创作心流早就断碎了，最后往往凑合交差。
+>
+> 一旦轻量高速模型在前端图形和动画代码上的可用度跨过及格线，设计师和编导就能在十分钟里连续试出五六套完全不同的视觉方向，甚至在跟甲方开需求会的时候，顺手就把动态小样直接跑在屏幕上对焦，沟通返工率一下能砍掉一大半。
+>
+> 当然速度越快越考验前面的人有没有主心骨。如果自己心里都没想清楚这条片子到底想表达什么情绪和节奏，哪怕十分钟能吐出十版酷炫动效，也只是用更高效率堆出十版没灵魂的模板而已。
+>
+> 重模型负责攻克最硬的上限，高速低价模型负责把日常试错压缩到几秒一轮，这两条线凑齐以后，一人小工作室的商业交付效率确实跟两年前完全不是一个量级了。
+
+**Quote** · <https://x.com/i/status/2132462386057752909>
+
+**Reposted by** @0xBakeer · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
