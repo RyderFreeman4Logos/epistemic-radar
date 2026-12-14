@@ -197593,6 +197593,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg>
 
+## [@realSharonZhou · 2026-12-14T17:55:08+00:00](<https://x.com/i/status/2132534869045772659>)
+
+<!-- radar-post {"author":{"handle":"realSharonZhou","id":"796109256000843776","name":"Sharon Zhou"},"kind":"repost","link_card":{"title":"Staff+ Research Engineer, RL Data","url":"https://job-boards.greenhouse.io/anthropic/jobs/5509744008"},"links":["https://job-boards.greenhouse.io/anthropic/jobs/5509744008","https://t.co/PgXMYQLssa"],"post_id":"2132534869045772659","post_url":"https://x.com/i/status/2132534869045772659","posted_at":"2026-12-14T17:55:08+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> I’m hiring at Anthropic!
+> I’m hiring at Anthropic!
+> I’m hiring at Anthropic!
+>
+> Looking for folks who have done research on complex, fuzzy problems in RL/post-training/RLHF, at scale.&#32;
+>
+> This work would impact both capabilities and alignment/behavior frontiers of models.&#32;
+>
+> If the above resonates with you, and you care about AI that is both beneficial and safe for the world (and want to make an active difference in a team together), please apply and let me know!
+>
+> https://t.co/PgXMYQLssa
+
+**Reposted by** @mooncat_is · repost time unknown
+
+**Staff+ Research Engineer, RL Data**
+
+<!-- radar-text link_card.description -->
+> San Francisco, CA
+
+**Links** · <https://job-boards.greenhouse.io/anthropic/jobs/5509744008> · <https://t.co/PgXMYQLssa>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
