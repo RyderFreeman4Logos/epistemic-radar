@@ -195984,6 +195984,33 @@
 
 **Media** · <https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg>
 
+## [@raywang · 2026-12-13T12:33:33+00:00](<https://x.com/i/status/2132091553757761673>)
+
+<!-- radar-post {"author":{"handle":"raywang","id":"860873731886862336","name":"Ray Wang"},"kind":"repost","media":[{"height":2048,"id":"2132091528986198016","type":"photo","url":"https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg","width":1536},{"height":2048,"id":"2132091528981995520","type":"photo","url":"https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg","width":1536},{"height":2048,"id":"2132091529028050945","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg","width":1536},{"height":2048,"id":"2132091529036525569","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg","width":1536},{"height":2048,"id":"2132091529023950848","type":"photo","url":"https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg","width":1536},{"height":2048,"id":"2132091529212633089","type":"photo","url":"https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg","width":1536},{"height":2048,"id":"2132091529036439552","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg","width":1536},{"height":2048,"id":"2132091529053319168","type":"photo","url":"https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg","width":1536},{"height":2048,"id":"2132091529032339457","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg","width":1536},{"height":2048,"id":"2132091529032314880","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg","width":1536},{"height":2048,"id":"2132091529069985792","type":"photo","url":"https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg","width":1536},{"height":2048,"id":"2132091529040723968","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg","width":1536},{"height":2048,"id":"2132091529036521472","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg","width":1536},{"height":2048,"id":"2132091529040678912","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg","width":1536},{"height":2048,"id":"2132091529036484608","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg","width":1536},{"height":2048,"id":"2132091529040711680","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg","width":1536},{"height":2048,"id":"2132091529036533760","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg","width":1536},{"height":2048,"id":"2132091529040625665","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg","width":1536},{"height":2048,"id":"2132091529028079616","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg","width":1536}],"post_id":"2132091553757761673","post_url":"https://x.com/i/status/2132091553757761673","posted_at":"2026-12-13T12:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> Work hard and play hard.
+>
+> 10 天美东之旅结束，旧地重游的感觉很微妙，不同人生阶段到访同一个地方给人的感受确实不一样。
+>
+> 读书的时候觉得一切都很新鲜很好玩，但步入社会几年后再来看，更多变成了商业观察、底层激励以及理解不同社会体制下的规律运行。
+>
+> We do live in a bubble.
+>
+> 今年 AI 给人的 emo 和 fomo 太强了，但即使你身处前沿 AI 公司所在的国家，接触线下真实生活和普通人，大家离 AI 似乎又很远。
+>
+> 我们的信息流每天被各种新模型狂轰乱炸，仿佛明天世界就要被重置；但当你脚踩在纽约地铁和公交站台上，地铁依旧咣当咣当作响，街角咖啡店照样排队，普通人关心的依旧是房租、天气和晚饭吃什么。
+>
+> 比特速度和原子惯性的错位变得越来越明显，线下商业、社会制度和普通人的生活习惯改变往往要以年为跨度。
+>
+> 这么一想，我的 emo 似乎也好了一点。
+>
+> 技术红利还远远没有到“内卷完结”的时候，我们现下的焦虑，反而可能是实打实的信息差和时间差，留给我们打磨产品和判断力的窗口期还很长。
+
+**Reposted by** @wquguru · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg> · <https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg> · <https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg> · <https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg> · <https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg> · <https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg> · <https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg> · <https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg> · <https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg> · <https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg> · <https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg> · <https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg> · <https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg> · <https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg> · <https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg> · <https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg> · <https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg> · <https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg> · <https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg>
+
 ## [@Brusco_RL · 2026-12-13T13:06:53+00:00](<https://x.com/i/status/2132099942974177559>)
 
 <!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","links":["https://t.co/xYj2iIerI8"],"media":[{"duration":10.133,"format":"video/mp4","height":1920,"id":"2132097759926796288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4","width":1080}],"post_id":"2132099942974177559","post_url":"https://x.com/i/status/2132099942974177559","posted_at":"2026-12-13T13:06:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
