@@ -197333,6 +197333,23 @@
 <!-- radar-text quote_post.text -->
 > The actual problem is that the US hasn't built a new ski resort in 40 years despite explosive growth in demand over this period.
 
+## [@DoDolo10 · 2026-12-14T13:45:02+00:00](<https://x.com/i/status/2132471930590515284>)
+
+<!-- radar-post {"author":{"handle":"DoDolo10","id":"4700374447","name":"Tsukimi_Neko"},"kind":"repost","links":["https://t.co/EEHzn15dAk"],"media":[{"height":2520,"id":"2132471923233955840","type":"photo","url":"https://pbs.twimg.com/media/HZgP6nXaoAAZp2c.jpg","width":1080}],"post_id":"2132471930590515284","post_url":"https://x.com/i/status/2132471930590515284","posted_at":"2026-12-14T13:45:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132443186979315719","repost_time":null,"reposted_by":[{"handle":"Ansel_Flipradio","id":"1634026666518519808","name":"Fear_Nation_世界苦茶"}]} -->
+
+<!-- radar-text text -->
+> @Ansel_Flipradio 這人還振振有詞把報導者邀李厚辰出席講座當證據呢（防刪文跑路）
+>
+> 報導者是怎樣的媒體，在台灣新聞界是什麼level，但凡關心台灣社會政治超過一小時，都不至於講出這種滑天下之大稽的蠢話 https://t.co/EEHzn15dAk
+
+**Reply to** · <https://x.com/i/status/2132443186979315719>
+
+**Reposted by** @Ansel_Flipradio · repost time unknown
+
+**Links** · <https://t.co/EEHzn15dAk>
+
+**Media** · <https://pbs.twimg.com/media/HZgP6nXaoAAZp2c.jpg>
+
 ## [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488957472416050>)
 
 <!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","link_card":{"title":"ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face","url":"https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121"},"links":["https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/isENFhQbPu"],"post_id":"2132488957472416050","post_url":"https://x.com/i/status/2132488957472416050","posted_at":"2026-12-14T14:52:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
