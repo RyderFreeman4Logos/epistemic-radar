@@ -196203,7 +196203,7 @@
 
 ## [@josiah_leee · 2026-12-13T15:51:47+00:00](<https://x.com/i/status/2132141439060451392>)
 
-<!-- radar-post {"author":{"handle":"josiah_leee","id":"1924595862044336128","name":"josiah_lee"},"kind":"repost","post_id":"2132141439060451392","post_url":"https://x.com/i/status/2132141439060451392","posted_at":"2026-12-13T15:51:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CJHandmer","id":"613926689","name":"Casey Handmer"},"kind":"original","links":["https://science.caseyhandmer.com/physics/","https://t.co/BhRxKVvbim"],"media":[{"height":1495,"id":"2122608655472431104","type":"photo","url":"https://pbs.twimg.com/media/HXUFU3qakAAbqti.jpg","width":1504}],"post_id":"2122609626588061816","post_url":"https://x.com/i/status/2122609626588061816","posted_at":"2026-11-17T08:35:45+00:00"},"quotes":"https://x.com/i/status/2122609626588061816","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"josiah_leee","id":"1924595862044336128","name":"josiah_lee"},"kind":"repost","post_id":"2132141439060451392","post_url":"https://x.com/i/status/2132141439060451392","posted_at":"2026-12-13T15:51:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2122609626588061816","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > I was an academic researcher at an elite (actually elite) institution and in a hard science. I am glad to see this reckoning, this encroaching, enveloping doom. It's not just the fraud, it's also the waste, the triviality. It's 95% a welfare program for PhDs. A thread.
@@ -196211,23 +196211,6 @@
 **Quote** · <https://x.com/i/status/2122609626588061816>
 
 **Reposted by** @willdepue · repost time unknown
-
-**Quoted post** · @CJHandmer
-
-<!-- radar-text quote_post.text -->
-> In my ongoing quest to find the limits of Opus 5.5, I directed it to audit my old scientific field, theoretical astrophysics. We indexed about 150,000 papers, audited 50,000 for issues, and did progressively more thorough checks on thousands more. We found nearly 1000 major errors that got cited many times, most are still uncorrected. This survey enabled me to estimate the efficacy of peer review for correcting errors (not very good) and to identify dozens of open questions that anyone with spare Claude Max tokens could answer today (.md context files included).&#32;
->
-> Bottom line: AI can speed up quantitative science by &gt;1000x with no further model improvement required. But I'm seeing no evidence of this being pushed within universities, only academics complaining about labs dropping math proofs.&#32;
->
-> Among my fellow reformed academic high agency founders, however, several are speed running entire disciplines.
->
-> This survey has implications for how science will be run in the very near future. Hint: Academic publishing is dead. It was already a very stupid way to record and promulgate knowledge, and had been so for decades, even before all that publicly funded knowledge was locked behind paywall cartels. Now AIs can generate thousands of novel, correct papers per day, it is no longer meaningful for humans to consider a research paper a "unit of science" or to even bother much with the 99.9% of science which, up to this point, was necessary drudgery. Time to discover something like General Relativity or Evolution every week. LFG!!
->
-> Enjoy: https://t.co/BhRxKVvbim
-
-**Links** · <https://science.caseyhandmer.com/physics/> · <https://t.co/BhRxKVvbim>
-
-**Media** · <https://pbs.twimg.com/media/HXUFU3qakAAbqti.jpg>
 
 ## [@a1pha1nthefog · 2026-12-13T16:06:34+00:00](<https://x.com/i/status/2132145163577197029>)
 
@@ -196267,6 +196250,21 @@
 > Yes, it is very, very weird.
 
 **Quote** · <https://x.com/i/status/2131904207418691930>
+
+## [@skalskip92 · 2026-12-13T16:51:23+00:00](<https://x.com/i/status/2132156440534270400>)
+
+<!-- radar-post {"author":{"handle":"skalskip92","id":"2353861069","name":"SkalskiP"},"kind":"repost","links":["https://t.co/GuIC0YhGA1"],"media":[{"duration":9.75,"format":"video/mp4","height":1920,"id":"2132156288263983120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132156288263983120/img/KhEweR-pJ3Yl6V4j.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132156288263983120/vid/avc1/2160x1920/nPX_-v43EXCO3kc3.mp4","width":2160}],"post_id":"2132156440534270400","post_url":"https://x.com/i/status/2132156440534270400","posted_at":"2026-12-13T16:51:23+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> probably the most insane VLM capability I've seen so far
+>
+> GPT-6.3 Astra figured out what I was writing and drawing from the way I moved my hand and pen https://t.co/GuIC0YhGA1
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/GuIC0YhGA1>
+
+**Media** · <https://video.twimg.com/amplify_video/2132156288263983120/vid/avc1/2160x1920/nPX_-v43EXCO3kc3.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132156288263983120/img/KhEweR-pJ3Yl6V4j.jpg>
 
 ## [@DarthJML · 2026-12-13T16:58:47+00:00](<https://x.com/i/status/2132158300422619214>)
 
