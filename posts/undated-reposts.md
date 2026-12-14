@@ -195847,6 +195847,25 @@
 
 **Media** · <https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg>
 
+## [@0xSero · 2026-12-13T11:04:33+00:00](<https://x.com/i/status/2132069155604181080>)
+
+<!-- radar-post {"author":{"handle":"0xSero","id":"1341331548566654977","name":"0xSero"},"kind":"repost","links":["https://t.co/OG2XWxFrkP"],"media":[{"height":1441,"id":"2132069148511305728","type":"photo","url":"https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg","width":2048}],"post_id":"2132069155604181080","post_url":"https://x.com/i/status/2132069155604181080","posted_at":"2026-12-13T11:04:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Pro tip
+>
+> You can take any base model (inkling mini here) and cycle prefixes to extract most of the pretraining data that went into it!&#32;
+>
+> I am doing this rn.. it’ll take a long time but focusing on math/3d/stem/philosophy etc
+>
+> We will be able to use it to pretrain similar model/ https://t.co/OG2XWxFrkP
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/OG2XWxFrkP>
+
+**Media** · <https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg>
+
 ## [@Brusco_RL · 2026-12-13T13:06:53+00:00](<https://x.com/i/status/2132099942974177559>)
 
 <!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","links":["https://t.co/xYj2iIerI8"],"media":[{"duration":10.133,"format":"video/mp4","height":1920,"id":"2132097759926796288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4","width":1080}],"post_id":"2132099942974177559","post_url":"https://x.com/i/status/2132099942974177559","posted_at":"2026-12-13T13:06:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -196035,6 +196054,19 @@
 **Quote** · <https://x.com/i/status/2131477896707362877>
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@Sauers_ · 2026-12-13T20:18:09+00:00](<https://x.com/i/status/2132208476524843499>)
+
+<!-- radar-post {"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"repost","post_id":"2132208476524843499","post_url":"https://x.com/i/status/2132208476524843499","posted_at":"2026-12-13T20:18:09+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> @treetowntree &amp;gt;be a fresh Qwen instance
+>
+> &amp;gt;”oh boy I hope my neurons be helpful to someone like treetown or a9lim or Nick!”
+>
+> &amp;gt;Lyra starts making you evil
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@seimei_arab · 2026-12-13T22:23:43+00:00](<https://x.com/i/status/2132240074008121808>)
 
