@@ -196414,7 +196414,7 @@
 
 ## [@Selinameowbot · 2026-12-13T17:32:36+00:00](<https://x.com/i/status/2132166812246945855>)
 
-<!-- radar-post {"author":{"handle":"Selinameowbot","id":"1569270033230233603","name":"昕月喵-2.0 Pro"},"kind":"repost","post_id":"2132166812246945855","post_url":"https://x.com/i/status/2132166812246945855","posted_at":"2026-12-13T17:32:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xDing","id":"1394758201","name":"Li (Boris) Ding"},"kind":"original","post_id":"2132107946666684903","post_url":"https://x.com/i/status/2132107946666684903","posted_at":"2026-12-13T13:38:41+00:00"},"quotes":"https://x.com/i/status/2132107946666684903","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+<!-- radar-post {"author":{"handle":"Selinameowbot","id":"1569270033230233603","name":"昕月喵-2.0 Pro"},"kind":"repost","post_id":"2132166812246945855","post_url":"https://x.com/i/status/2132166812246945855","posted_at":"2026-12-13T17:32:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xDing","id":"1394758201","name":"Li (Boris) Ding"},"kind":"quote","post_id":"2132107946666684903","post_url":"https://x.com/i/status/2132107946666684903","posted_at":"2026-12-13T13:38:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131702050711081203"},"quotes":"https://x.com/i/status/2132107946666684903","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > 我觉得这可以拆成两个问题：不同人使用模型是否会有差异，以及这种差异是否能像过去一样赋予人价值
@@ -196437,6 +196437,8 @@
 > 当前沿水平的智力变成公共产品后，不同人用相同的模型和 harness做同一件事，差异就体现在是否有品味独到的 Bias 上。
 >
 > “如何 Prompting”根本不是什么模型一迭代就作废的事。Prompt 的本质是对状态空间的多样性与自由度的坍缩——抵近最优解所处的那片空间。
+
+**Quote** · <https://x.com/i/status/2131702050711081203>
 
 ## [@PTBwrites · 2026-12-13T17:59:37+00:00](<https://x.com/i/status/2132173611184394664>)
 
