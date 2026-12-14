@@ -196558,6 +196558,25 @@
 >
 > This is going to be a challenge
 
+## [@Kenntnis22 · 2026-12-13T20:23:18+00:00](<https://x.com/i/status/2132209772112032215>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2132209772112032215","post_url":"https://x.com/i/status/2132209772112032215","posted_at":"2026-12-13T20:23:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131974323804274704","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 只要是政治活动都需要经费，缺乏经费，没有什么政治活动能做成气候。这本来是基本常识，但有些人因为私人恩怨纯抬杠，连基本常识都可以因人废言。反对运动，尤其是针对极权国家的反对运动，要想不花一分钱就达到目的，建议还是回家做梦最经济实惠，还满足一些道德洁癖人士洁身自好的幻想。
+>
+> 之所以反对运动没有形成气候，还是跟流亡群体普遍缺乏经济支撑有关，所有人只把这个当成兼职，因为要全职就没办法谋生，而兼职的话也就最多只能在社交媒体上讲讲话，业余时间偶尔去参加一下集会，仅此而已。这种困境使得反对活动很难真正转型，也很难取得突破。真正职业政治人要做的事情，绝对不是只在社交媒体上吵吵嘴而已。但就目前这种生态环境来说，现实地讲，能够保证自己活下来继续讲话，已经很难得了。
+>
+> 基本上有志于做职业政治人的华人精英，要逐渐脱离社交媒体才行，如今在社交媒体上拥有一定影响力实际上算不得是真正的影响力，最多只能说是知名度。真正的影响力要像民权运动那样的影响力，是要经过社会活动千锤百炼的，当然也要遭到极权国家“千锤百炼”（政治报复）。没有足够资金支持，你被当局收买的打手打一顿，住个院都能让你破产，你还反什么反❓
+>
+> 话说回来，社交媒体基本上也注定了只能充当喇叭角色（喇叭是不能代替手脚的），不能指望这里可以崛起将来有可能改变现状的人。在社交媒体上，不少自媒体博主为竞争有限的注意力资源，要么因为嫉妒和偏见、要么因为一些意见分歧、要么因为无端猜忌，互相结仇，年纪轻轻已经互相结仇，要踩踏他人抬高自己，你还能指望这样的人将来能走多远呢❓
+>
+> 基本上可以劝退有志于改变现状的人：要专注线下活动，不要参与社交媒体上的骂战，得不偿失，还会迷失。哪怕远离社交媒体毒害也是值得的。在这里争强斗狠证明不了什么，反而可能挫伤自己的斗志跟锐气。
+
+**Quote** · <https://x.com/i/status/2131974323804274704>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
 ## [@CAOWENBOUS · 2026-12-13T20:33:38+00:00](<https://x.com/i/status/2132212371477430769>)
 
 <!-- radar-post {"author":{"handle":"CAOWENBOUS","id":"3163370305","name":"曹文博"},"kind":"repost","links":["https://t.co/rJwg6cOupS"],"media":[{"duration":272.205,"format":"video/mp4","height":1080,"id":"2132212043185049600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132212043185049600/img/mf1voM3S-SmrhFY6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132212043185049600/vid/avc1/1920x1080/sdJtE8w0k8ndwS-e.mp4","width":1920}],"post_id":"2132212371477430769","post_url":"https://x.com/i/status/2132212371477430769","posted_at":"2026-12-13T20:33:38+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -196910,6 +196929,44 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>
 
+## [@Kenntnis22 · 2026-12-14T02:05:00+00:00](<https://x.com/i/status/2132295761564197192>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":390.836,"format":"video/mp4","height":1280,"id":"2132197367998828544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132197367998828544/img/MHWGawe_E-N4fN_j.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132197367998828544/vid/avc1/720x1280/eYAh4FCKBM3b0hyw.mp4","width":720}],"post_id":"2132295761564197192","post_url":"https://x.com/i/status/2132295761564197192","posted_at":"2026-12-14T02:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 费城一名亚裔女士，她不是政客，就是一名普通单亲妈妈，在集会上动情地讲话：
+>
+> 梁杰财的悲剧已经不是一起两起了，我们亚裔群体受够了😡
+>
+> 她提到的华裔物理学家郗小星2015年5月被美国司法部无端逮捕，9月又撤销间谍指控。
+>
+> 郗小星因错误指控背负了巨额法律费用，提起的民事索偿当局未予受理，遭遇的不公平待遇也未得到道歉和解释。
+>
+> 郗小星和梁杰财的遭遇也可能落到其他亚裔群体头上。我们亚裔勤劳、遵纪守法、纳税，不应该总是遭遇这样的不公平待遇。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132197367998828544/vid/avc1/720x1280/eYAh4FCKBM3b0hyw.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132197367998828544/img/MHWGawe_E-N4fN_j.jpg>
+
+## [@Kenntnis22 · 2026-12-14T02:35:00+00:00](<https://x.com/i/status/2132303310803579217>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/1CRwdgQdaC"],"media":[{"duration":118.886,"format":"video/mp4","height":640,"id":"2132198844423184384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132198844423184384/img/4-uS9qFkaVgd9YX9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132198844423184384/vid/avc1/360x640/YJBIOiH1R3iQZK9v.mp4","width":360}],"post_id":"2132303310803579217","post_url":"https://x.com/i/status/2132303310803579217","posted_at":"2026-12-14T02:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 招大妈（男女不限）🤣
+>
+> 真是：坏人绞尽脑汁，不如蠢人灵机一动🤣
+>
+> 最绝的是，还有人认为 13.11 &amp;gt; 13.8 🤣
+>
+> 你算术这么好，我能把你干破产你信吗❓🤣 https://t.co/1CRwdgQdaC
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/1CRwdgQdaC>
+
+**Media** · <https://video.twimg.com/amplify_video/2132198844423184384/vid/avc1/360x640/YJBIOiH1R3iQZK9v.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132198844423184384/img/4-uS9qFkaVgd9YX9.jpg>
+
 ## [@LinchZhang · 2026-12-14T02:55:12+00:00](<https://x.com/i/status/2132308395927720179>)
 
 <!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","media":[{"height":1784,"id":"2132306944509804544","type":"photo","url":"https://pbs.twimg.com/media/HZd53lubAAAI83W.jpg","width":2370}],"post_id":"2132308395927720179","post_url":"https://x.com/i/status/2132308395927720179","posted_at":"2026-12-14T02:55:12+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -196922,6 +196979,41 @@
 **Reposted by** @allTheYud · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZd53lubAAAI83W.jpg>
+
+## [@Kenntnis22 · 2026-12-14T03:05:00+00:00](<https://x.com/i/status/2132310861544878372>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":111.6,"format":"video/mp4","height":1280,"id":"2132204529177223169","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132204529177223169/img/AH6unifKZWrOkNoJ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132204529177223169/vid/avc1/720x1280/3lLJW_D31d4C8jsf.mp4","width":720}],"post_id":"2132310861544878372","post_url":"https://x.com/i/status/2132310861544878372","posted_at":"2026-12-14T03:05:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 亚裔该向黑人民权运动学什么？不是愤怒，而是经营
+>
+> 梁杰财遇害案，亚裔群体要从中学到什么教训❓亚裔群体也需要属于我们自己的亚裔民权运动。
+>
+> 组织这场民权运动对亚裔精英来说也是巨大的政治考验：它不但锻炼我们的政治能力，也培养我们的社会影响力，也为我们在故国的同胞做出表率。
+>
+> 11月25日，42岁广东厨师梁杰财下班坐地铁回家，在车厢和站台上遭三名12到17岁的少年殴打，于12月4日不治身亡，但他的妈妈还在等他回家。第二天，约一万人走过布鲁克林大桥，要求社会正视亚裔群体的生存处境；一周以后，全美四十多座城市同日集会。
+>
+> 悲愤之余，有人质问：难道要等“完美受害者”出现，我们才发声❓这话很有正义感，却回避了一个问题：运动要的是情绪，还是结果❓
+>
+> 1955年3月，蒙哥马利，15岁的黑人女孩克劳德特·科尔文拒绝给白人让座，被拖下公交车。九个月后，42岁的罗莎·帕克斯做了同样的事。如今人人知道帕克斯，少有人记得科尔文。
+>
+> 其中原因并不浪漫：黑人民权领袖觉得她太年轻、不够稳重，那年晚些时候她又未婚怀孕，一旦推到台前，焦点就会从种族隔离转向她的私生活。帕克斯则是全国有色人种协进会当地分会的秘书，端庄稳重，无懈可击。
+>
+> 但科尔文没有被抛弃。1956年，律师弗雷德·格雷以她和另外三名女性为原告起诉，同年11月最高法院维持原判，公交隔离被判违宪。台前有人立形象，台后有人打官司，这才叫统筹规划。
+>
+> 1960年，纳什维尔的大学生去午餐柜台静坐之前，已在劳森牧师的工作坊练了几个月：一部分同学扮演闹事的白人，辱骂推搡；另一部分练习不还手、不回骂。上了柜台，他们挨打不还手，占住了道义高地。三个月后，纳什维尔成为南方最早取消市中心种族隔离的大城市之一。
+>
+> 1929年起，查尔斯·休斯敦在霍华德大学法学院专门培养黑人律师，带出了瑟古德·马歇尔。马歇尔1940年创办法律辩护基金，一案一案往前推，直到1954年布朗案推翻“隔离但平等”。休斯敦1950年去世，没等到这一天。从育人到胜诉，整整二十五年。
+>
+> 反观亚裔群体，我们做了什么❓1982年，陈果仁在底特律被两名白人用棒球棍打死，凶手只被判缓刑和三千美元罚款，催生了第一次泛亚裔维权运动。疫情期间，“停止仇恨亚裔”又响彻全美。如今又是梁杰财。每一次，人们冲上街头，事后各自拍拍屁股走人。
+>
+> 并不是没有亚裔维权组织，但愤怒很少沉淀成选票、法律人才和常设基金，这些组织的能见度和活跃度仍然太低，其他亚裔群体的参与度也十分之低。在某种程度上仍然跟缺乏足够组织和社会合作有关系。
+>
+> 一个族群的社会声量不是靠一次次悲剧换来的，是几十年一点一滴经营出来的。愿梁杰财的名字不只是一个口号，而是新的起点。我希望有亚裔人士从中发现这个新起点，致力于推动亚裔民权运动兴起，为故国做出表率。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132204529177223169/vid/avc1/720x1280/3lLJW_D31d4C8jsf.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132204529177223169/img/AH6unifKZWrOkNoJ.jpg>
 
 ## [@JayHe748646 · 2026-12-14T04:15:37+00:00](<https://x.com/i/status/2132328631196160007>)
 
