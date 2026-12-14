@@ -195185,6 +195185,34 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@poweruserlg · 2026-12-12T19:16:12+00:00](<https://x.com/i/status/2131830495335911682>)
+
+<!-- radar-post {"author":{"handle":"poweruserlg","id":"2080165191967272960","name":"abi"},"kind":"repost","links":["https://t.co/eqoN3M1Y2c"],"media":[{"height":491,"id":"2131830415321104384","type":"photo","url":"https://pbs.twimg.com/media/HZXId8KWgAAWlLu.png","width":1320}],"post_id":"2131830495335911682","post_url":"https://x.com/i/status/2131830495335911682","posted_at":"2026-12-12T19:16:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129778548747718715","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 3 days https://t.co/eqoN3M1Y2c
+
+**Quote** · <https://x.com/i/status/2129778548747718715>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/eqoN3M1Y2c>
+
+**Media** · <https://pbs.twimg.com/media/HZXId8KWgAAWlLu.png>
+
+## [@LinkofSunshine · 2026-12-12T19:28:37+00:00](<https://x.com/i/status/2131833620247756883>)
+
+<!-- radar-post {"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"repost","links":["https://t.co/WQMKHJSKyK"],"media":[{"height":1040,"id":"2131833609833037824","type":"photo","url":"https://pbs.twimg.com/media/HZXLX4pWQAALlm7.jpg","width":1206}],"post_id":"2131833620247756883","post_url":"https://x.com/i/status/2131833620247756883","posted_at":"2026-12-12T19:28:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Still my favorite quote of all time https://t.co/WQMKHJSKyK
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/WQMKHJSKyK>
+
+**Media** · <https://pbs.twimg.com/media/HZXLX4pWQAALlm7.jpg>
+
 ## [@Savsays · 2026-12-12T19:31:12+00:00](<https://x.com/i/status/2131834271191241170>)
 
 <!-- radar-post {"author":{"handle":"Savsays","id":"971841850695979010","name":"Savanah Hernandez"},"kind":"repost","links":["https://t.co/VVIPbrgmtD"],"media":[{"duration":21.7,"format":"video/mp4","height":1080,"id":"2131834127863439360","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131834127863439360/img/peSMqglwKMWVP8Vz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131834127863439360/vid/avc1/1920x1080/qj85FtJpOjJ9ne7A.mp4","width":1920}],"post_id":"2131834271191241170","post_url":"https://x.com/i/status/2131834271191241170","posted_at":"2026-12-12T19:31:12+00:00","repost_time":null,"reposted_by":[{"handle":"snowboat84","id":"863762478668414976","name":"snowboat"}]} -->
@@ -195809,6 +195837,44 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@s8mb · 2026-12-13T07:23:22+00:00](<https://x.com/i/status/2132013493767319848>)
+
+<!-- radar-post {"author":{"handle":"s8mb","id":"645503","name":"Sam Bowman"},"kind":"repost","links":["https://t.co/02131WrmHI"],"media":[{"height":1896,"id":"2132013488151117824","type":"photo","url":"https://pbs.twimg.com/media/HZZu-LmWwAAdMjw.jpg","width":1206},{"height":1412,"id":"2132013488155312128","type":"photo","url":"https://pbs.twimg.com/media/HZZu-LnWwAAE3D9.jpg","width":1158}],"post_id":"2132013493767319848","post_url":"https://x.com/i/status/2132013493767319848","posted_at":"2026-12-13T07:23:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"fttechnews","id":"10977192","name":"FT Technology News"},"kind":"original","link_card":{"title":"Stop the Waymo — I want to get off","url":"https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1&utm_campaign=mrf-twitter-fttechnews&utm_source=twitter&utm_medium=social&mrfcid=202612126b1c34e7a1a5a15dde11d103"},"links":["https://t.co/7CoTWbbSos","https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1&utm_campaign=mrf-twitter-fttechnews&utm_source=twitter&utm_medium=social&mrfcid=202612126b1c34e7a1a5a15dde11d103"],"post_id":"2131642037740970300","post_url":"https://x.com/i/status/2131642037740970300","posted_at":"2026-12-12T06:47:20+00:00"},"quotes":"https://x.com/i/status/2131642037740970300","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The author of this remarkable piece was the head of David Cameron’s policy unit! https://t.co/02131WrmHI
+
+**Quote** · <https://x.com/i/status/2131642037740970300>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/02131WrmHI>
+
+**Media** · <https://pbs.twimg.com/media/HZZu-LmWwAAdMjw.jpg> · <https://pbs.twimg.com/media/HZZu-LnWwAAE3D9.jpg>
+
+**Quoted post** · @fttechnews
+
+<!-- radar-text quote_post.text -->
+> Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits https://t.co/7CoTWbbSos
+
+**Stop the Waymo — I want to get off**
+
+<!-- radar-text quote_post.link_card.description -->
+> Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits
+
+**Links** · <https://t.co/7CoTWbbSos> · <https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1&amp;utm_campaign=mrf-twitter-fttechnews&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612126b1c34e7a1a5a15dde11d103>
+
+## [@Afinetheorem · 2026-12-13T08:00:09+00:00](<https://x.com/i/status/2132022750076076399>)
+
+<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132022750076076399","post_url":"https://x.com/i/status/2132022750076076399","posted_at":"2026-12-13T08:00:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131642037740970300","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> One reason Progress is hard in the modern world is the many people with power standing for the status quo. Waymo is officially 10 years old today, 1.2m people will die worldwide in car crashes this year, that problem is solved, and David Cameron's policy head is writing this...
+
+**Quote** · <https://x.com/i/status/2131642037740970300>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@quantum_geoff · 2026-12-13T08:38:45+00:00](<https://x.com/i/status/2132032466663723444>)
 
 <!-- radar-post {"author":{"handle":"quantum_geoff","id":"877291037353418752","name":"Geoff Penington"},"kind":"repost","post_id":"2132032466663723444","post_url":"https://x.com/i/status/2132032466663723444","posted_at":"2026-12-13T08:38:45+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -196145,6 +196211,21 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@PTBwrites · 2026-12-13T17:59:37+00:00](<https://x.com/i/status/2132173611184394664>)
+
+<!-- radar-post {"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"repost","links":["https://t.co/KujCO6YTba"],"media":[{"height":854,"id":"2132173607413379072","type":"photo","url":"https://pbs.twimg.com/media/HZcAmWVWcAA-dI9.jpg","width":1696}],"post_id":"2132173611184394664","post_url":"https://x.com/i/status/2132173611184394664","posted_at":"2026-12-13T17:59:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132171966304137536","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Just a hilariously scammy way of doing business. "A ticket reseller should be legally allowed to misrepresent its policies to their customers and inoculate itself from being held responsible" is a tidy dividing line determining whether you are pro-free market and pro-big business https://t.co/KujCO6YTba
+
+**Reply to** · <https://x.com/i/status/2132171966304137536>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/KujCO6YTba>
+
+**Media** · <https://pbs.twimg.com/media/HZcAmWVWcAA-dI9.jpg>
+
 ## [@JonkooTrades · 2026-12-13T18:03:48+00:00](<https://x.com/i/status/2132174664029913199>)
 
 <!-- radar-post {"author":{"handle":"JonkooTrades","id":"1950261698302230528","name":"Jonkoo Capital"},"kind":"repost","post_id":"2132174664029913199","post_url":"https://x.com/i/status/2132174664029913199","posted_at":"2026-12-13T18:03:48+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -196162,6 +196243,19 @@
 > I would add myself but that is cheating.
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@nberpubs · 2026-12-13T18:05:01+00:00](<https://x.com/i/status/2132174971803721927>)
+
+<!-- radar-post {"author":{"handle":"nberpubs","id":"41821987","name":"NBER"},"kind":"repost","links":["https://t.co/Avc4Res8ic","https://www.nber.org/papers/w36109"],"media":[{"height":769,"id":"2132174969492660224","type":"photo","url":"https://pbs.twimg.com/media/HZcB1oeW4AAB7HC.jpg","width":1013}],"post_id":"2132174971803721927","post_url":"https://x.com/i/status/2132174971803721927","posted_at":"2026-12-13T18:05:01+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Denver police department’s FAST unit dramatically increased arrest rates for nonfatal shootings by creating a specialized unit in the detective bureau that gave these cases the same priority as homicides, from Anthony A. Braga, Philip J. Cook, Ajenai Clemmons, Lisa Barao, @aaronchalfin, John MacDonald, and Ben Struhl https://t.co/Avc4Res8ic
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/Avc4Res8ic> · <https://www.nber.org/papers/w36109>
+
+**Media** · <https://pbs.twimg.com/media/HZcB1oeW4AAB7HC.jpg>
 
 ## [@Noahpinion · 2026-12-13T18:25:38+00:00](<https://x.com/i/status/2132180159172411467>)
 
@@ -196186,6 +196280,37 @@
 **Links** · <https://t.co/vUpmrksTDp>
 
 **Media** · <https://pbs.twimg.com/media/HZcH0tIWMAAusfL.jpg>
+
+## [@mattyglesias · 2026-12-13T19:08:06+00:00](<https://x.com/i/status/2132190844425736526>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"A really boring way to solve more serious violent crimes","url":"https://www.slowboring.com/p/a-really-boring-way-to-solve-more"},"links":["https://t.co/sGInampqai","https://www.slowboring.com/p/a-really-boring-way-to-solve-more"],"post_id":"2132190844425736526","post_url":"https://x.com/i/status/2132190844425736526","posted_at":"2026-12-13T19:08:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132174971803721927","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is great to see.&#32;
+>
+> There was prior research that I covered 5 years ago from many of these same authors indicated that if you assigned more detective hours to non-fatal shootings you could arrest a lot more shooters and it seems to work.
+>
+> https://t.co/sGInampqai
+
+**Quote** · <https://x.com/i/status/2132174971803721927>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**A really boring way to solve more serious violent crimes**
+
+<!-- radar-text link_card.description -->
+> Assign more detectives; give them more time
+
+**Links** · <https://t.co/sGInampqai> · <https://www.slowboring.com/p/a-really-boring-way-to-solve-more>
+
+## [@JeremiahDJohns · 2026-12-13T19:46:45+00:00](<https://x.com/i/status/2132200570542825487>)
+
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2132200570542825487","post_url":"https://x.com/i/status/2132200570542825487","posted_at":"2026-12-13T19:46:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I understand why some people have moral qualms about paying kidney donors, but it's crazy that we pay literally everyone involved in the donation - doctors, nurses, administrators, social workers, technicians, etc - EXCEPT for the one person who made it possible. The donor.
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@NateWitkin · 2026-12-13T20:00:12+00:00](<https://x.com/i/status/2132203955426144693>)
 
@@ -196228,6 +196353,24 @@
 > &amp;gt;Lyra starts making you evil
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@TomorrowTgthr · 2026-12-13T21:11:37+00:00](<https://x.com/i/status/2132221928450785513>)
+
+<!-- radar-post {"author":{"handle":"TomorrowTgthr","id":"2088652948255498240","name":"Tomorrow Together"},"kind":"repost","media":[{"duration":79.373,"format":"video/mp4","height":1080,"id":"2132221841255079936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132221841255079936/img/CVkQqUm1QlY9rWpL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132221841255079936/vid/avc1/1920x1080/WTsly2xBVw62yoO9.mp4","width":1920}],"post_id":"2132221928450785513","post_url":"https://x.com/i/status/2132221928450785513","posted_at":"2026-12-13T21:11:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: @HakeemJeffries says House Democrats will move on AI safety in the first 100 days of the next Congress: “We need to move decisively to address the AI safety crisis”
+>
+> The plan:
+> — Targets frontier models and recursive self-improvement
+> — Calls out rogue AI agents “acting on their own in ways that threaten humanity”
+> — Lists Rep. Josh Gottheimer, Rep. Valeria Fosuhee, Rep. Ted Lieu, Rep. Frank Pallone, and Rep. Zoe Lofgren, as AI Commission members
+> — Will coordinate with House committee chairs once Dems take the majority
+> — Will “move aggressively within the first 100 days”
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2132221841255079936/vid/avc1/1920x1080/WTsly2xBVw62yoO9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132221841255079936/img/CVkQqUm1QlY9rWpL.jpg>
 
 ## [@seimei_arab · 2026-12-13T22:23:43+00:00](<https://x.com/i/status/2132240074008121808>)
 
