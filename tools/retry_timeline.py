@@ -116,11 +116,26 @@ def open_fx_cycles(archive, keys, now):
         """, [TIMEZONE, now, now, now, json.dumps(keys)])]
 
 
+def ranking_rows(archive, query, due, label):
+    """Optional ranking cannot admit work. Discard partial results on lock contention or timeout."""
+    uri = archive.resolve().as_uri() + "?mode=ro"
+    try:
+        with closing(sqlite3.connect(uri, uri=True, timeout=1)) as db:
+            db.execute("PRAGMA query_only=ON")
+            deadline = time.monotonic() + 2
+            db.set_progress_handler(lambda: time.monotonic() >= deadline, 1000)
+            return db.execute(query, [json.dumps(due)]).fetchall()
+    except sqlite3.OperationalError as error:
+        if (getattr(error, "sqlite_errorcode", 0) & 0xff) not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_INTERRUPT):
+            raise
+        print(f"{label} ranking unavailable, using ordinary retry order", file=sys.stderr)
+        return []
+
+
 def stale_heads(archive, identities, now):
     """Rank only due open windows. Replaying an overlap cannot checkpoint a new head."""
     if not identities:
         return {}
-    uri = archive.resolve().as_uri() + "?mode=ro"
     query = """
         SELECT w.id, CASE WHEN w.cursor IS NULL THEN 1 WHEN json_valid(w.cursor) THEN
                    json_extract(w.cursor,'$.provider')='fx-twitter-v2'
@@ -137,11 +152,10 @@ def stale_heads(archive, identities, now):
                AND json_type(p.evidence,'$.page.request_cursor')='null')
         FROM json_each(?) due CROSS JOIN daily_windows w ON w.id=due.value
     """
-    with closing(sqlite3.connect(uri, uri=True, timeout=5)) as db:
-        db.execute("PRAGMA query_only=ON")
-        return {identity: (not can_checkpoint, last_head or 0)
-                for identity, can_checkpoint, last_head in db.execute(query, (json.dumps(identities),))
-                if last_head is None or last_head < now - HEAD_FRESH_SECONDS}
+    rows = ranking_rows(archive, query, identities, "Current-day")
+    return {identity: (not can_checkpoint, last_head or 0)
+            for identity, can_checkpoint, last_head in rows
+            if last_head is None or last_head < now - HEAD_FRESH_SECONDS}
 
 
 def requeue(bot, config, identity, *options):
@@ -182,18 +196,7 @@ def repeated_history(archive, eligible):
                 AND json_type(p.evidence,'$.page.request_cursor')='null'
           )
     """
-    uri = archive.resolve().as_uri() + "?mode=ro"
-    try:
-        with closing(sqlite3.connect(uri, uri=True, timeout=1)) as db:
-            db.execute("PRAGMA query_only=ON")
-            deadline = time.monotonic() + 2
-            db.set_progress_handler(lambda: time.monotonic() >= deadline, 1000)
-            return {identity for (identity,) in db.execute(query, [json.dumps(eligible)])}
-    except sqlite3.OperationalError as error:
-        if error.sqlite_errorcode not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_INTERRUPT):
-            raise
-        print("History ranking timed out, using ordinary retry order", file=sys.stderr)
-        return set()
+    return {identity for (identity,) in ranking_rows(archive, query, eligible, "History")}
 
 
 def history_batch(history, repeated, today_count):

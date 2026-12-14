@@ -75,7 +75,10 @@ new pages on the last three attempts. It reserves one slot for the oldest
 eligible window in this group. Other historical retries get the remaining
 history slots. When more than four current-day retries are due, the timer
 lends unused slots to today. Otherwise it can fill them with further
-cycle retries. If the extra read times out, ordinary retry order applies.
+cycle retries. Each optional ranking query has a one-second lock wait and a
+two-second SQLite progress deadline. On contention or interruption the timer
+discards partial rankings for that queue and uses its normal retry order.
+Eligibility and cooldown checks are always required.
 
 The initial delay ranges from 30 minutes for transient transport and server
 errors to six hours for timeline availability errors. The delay grows with

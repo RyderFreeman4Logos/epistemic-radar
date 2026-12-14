@@ -206,6 +206,34 @@ class RetryTimelineTest(unittest.TestCase):
                 "overlap": (True, 91000), "unknown": (True, 91000),
             })
 
+    def test_head_ranking_interrupt_discards_all_partial_results(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with closing(sqlite3.connect(archive)) as db:
+                db.executescript("""
+                    CREATE TABLE daily_windows (id PRIMARY KEY, cursor);
+                    CREATE TABLE daily_attempts (window_id,attempt,started_at,PRIMARY KEY(window_id,attempt));
+                    CREATE TABLE daily_pages (window_id,attempt,page,evidence,PRIMARY KEY(window_id,attempt,page));
+                """)
+                ids = [f"due-{n}" for n in range(100)]
+                db.executemany("INSERT INTO daily_windows VALUES (?,NULL)", [(i,) for i in ids])
+                db.commit()
+            with patch("tools.retry_timeline.time.monotonic", side_effect=[0, 3]), patch("sys.stderr"):
+                self.assertEqual(stale_heads(archive, ids, 100000), {})
+            self.assertEqual(set(stale_heads(archive, ids, 100000)), set(ids))
+
+    def test_head_ranking_busy_falls_back_but_schema_errors_surface(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive.sqlite"
+            with closing(sqlite3.connect(archive)) as db:
+                db.execute("CREATE TABLE daily_windows (id PRIMARY KEY, cursor)")
+                db.execute("BEGIN EXCLUSIVE")
+                with patch("sys.stderr"):
+                    self.assertEqual(stale_heads(archive, ["due"], 100000), {})
+                db.rollback()
+            with self.assertRaisesRegex(sqlite3.OperationalError, "no such table"):
+                stale_heads(archive, ["due"], 100000)
+
     def test_stale_repairs_keep_their_share_and_fresh_repairs_lend_to_stale_windows(self):
         cycles = ["recent", "older", "oldest"]
         current = [(i, key) for i, key in enumerate(["fifo", "resume", "head", "older_head", "empty"])]
