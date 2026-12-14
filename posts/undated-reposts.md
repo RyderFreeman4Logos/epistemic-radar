@@ -197331,6 +197331,184 @@
 <!-- radar-text quote_post.text -->
 > The actual problem is that the US hasn't built a new ski resort in 40 years despite explosive growth in demand over this period.
 
+## [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488957472416050>)
+
+<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","link_card":{"title":"ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face","url":"https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121"},"links":["https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/isENFhQbPu"],"post_id":"2132488957472416050","post_url":"https://x.com/i/status/2132488957472416050","posted_at":"2026-12-14T14:52:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> eights &amp;amp; specialist drafters on Hugging Face:
+> https://t.co/isENFhQbPu
+> Shoutout to community contributors @Blackwellboy, @heavensea, and @boxabirds!
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Text Generation model. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121> · <https://t.co/isENFhQbPu>
+
+## [@AldriseAI · 2026-12-14T14:54:23+00:00](<https://x.com/i/status/2132489384779714984>)
+
+<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","links":["https://t.co/xGxkQc0xY4","https://x.com/AldriseAI/status/2132488948438257958"],"post_id":"2132489384779714984","post_url":"https://x.com/i/status/2132489384779714984","posted_at":"2026-12-14T14:54:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"original","links":["https://t.co/XwZHIdh41E"],"media":[{"height":1800,"id":"2132488877944283136","type":"photo","url":"https://pbs.twimg.com/media/HZgfVglXIAA8dGp.jpg","width":3200},{"height":1800,"id":"2132488907476316161","type":"photo","url":"https://pbs.twimg.com/media/HZgfXOmWMAEFbu-.jpg","width":3200}],"post_id":"2132488948438257958","post_url":"https://x.com/i/status/2132488948438257958","posted_at":"2026-12-14T14:52:39+00:00"},"quotes":"https://x.com/i/status/2132488948438257958","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @ajaeger74 It just got more insane!!! Cant wait to see you work your magic on it!
+>
+> https://t.co/xGxkQc0xY4
+
+**Quote** · <https://x.com/i/status/2132488948438257958>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/xGxkQc0xY4> · <https://x.com/AldriseAI/status/2132488948438257958>
+
+**Quoted post** · @AldriseAI
+
+<!-- radar-text quote_post.text -->
+> ALDRISE Engine V8.0 for Qwen4-35B-A3B is live!
+> Big leap over V5.9.2 on the same single DGX Spark (TP=1):
+> • Prefill: 10.1K → 15,373 tok/s (+52%, +80% @ 128K)
+> • C++20: 321.6 tok/s (401 peak)
+> • Prose: 117 → 158.9 tok/s (+36%)
+> • 4K Edits: 2,238 tok/s · 8-stream: 498 tok/s https://t.co/XwZHIdh41E
+
+**Links** · <https://t.co/XwZHIdh41E>
+
+**Media** · <https://pbs.twimg.com/media/HZgfVglXIAA8dGp.jpg> · <https://pbs.twimg.com/media/HZgfXOmWMAEFbu-.jpg>
+
+## [@RobertJALA · 2026-12-14T14:55:08+00:00](<https://x.com/i/status/2132489574266122646>)
+
+<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["https://t.co/N7CcEhF5Wd","https://x.com/RobertJALA/status/2132488027343626724"],"post_id":"2132489574266122646","post_url":"https://x.com/i/status/2132489574266122646","posted_at":"2026-12-14T14:55:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"original","links":["http://aldrise.com/releases/v8-0/","http://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/rdh2ac1pLt","https://t.co/z4DQYe8KOa"],"media":[{"height":1800,"id":"2132487888956715008","type":"photo","url":"https://pbs.twimg.com/media/HZgeb8UWcAA0yCx.jpg","width":3200},{"height":1800,"id":"2132487929377226752","type":"photo","url":"https://pbs.twimg.com/media/HZgeeS5WgAA03aT.jpg","width":3200}],"post_id":"2132488027343626724","post_url":"https://x.com/i/status/2132488027343626724","posted_at":"2026-12-14T14:49:00+00:00"},"quotes":"https://x.com/i/status/2132488027343626724","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @AldriseAI @jovan_kis @benthecarman THE TIME IS NOW!&#32;
+>
+> https://t.co/N7CcEhF5Wd
+
+**Quote** · <https://x.com/i/status/2132488027343626724>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/N7CcEhF5Wd> · <https://x.com/RobertJALA/status/2132488027343626724>
+
+**Quoted post** · @RobertJALA
+
+<!-- radar-text quote_post.text -->
+> I just released ALDRISE Engine V8.0 for Qwen4-35B-A3B — massive upgrade over V5.9.2 on a single NVIDIA DGX Spark (TP=1).
+>
+> • 10,113 → 15,373 tok/s cold prefill (+52%, and +80% at 128K)
+> • 321.6 tok/s C++ decode (401 peak, zero lossy shortcuts) &amp; 2,238.5 tok/s code edits
+> • 117 → 158.9 tok/s prose (+36%) &amp; 498.3 tok/s across 8 streams
+> • 263–290 tok/s live coding out at 154K context with ~40 ms warm TTFT + instant GPU vision
+>
+> Two big secrets behind V8: 8K macro-graphed Tensor Core prefill to smash past 15,000 tok/s, and replacing a single draft model with a pool of hot domain-specialist drafters (+381 MB each) paired with a 3 MB SRAM proposer running in 0.34 ms.
+>
+> All the heavy paper-level math is in the technical write-up (https://t.co/z4DQYe8KOa) — repo is live (Apache-2.0):
+> https://t.co/rdh2ac1pLt
+
+**Links** · <http://aldrise.com/releases/v8-0/> · <http://github.com/Aldrise/aldrise-qwen4-spark> · <https://t.co/rdh2ac1pLt> · <https://t.co/z4DQYe8KOa>
+
+**Media** · <https://pbs.twimg.com/media/HZgeb8UWcAA0yCx.jpg> · <https://pbs.twimg.com/media/HZgeeS5WgAA03aT.jpg>
+
+## [@TechMDAI · 2026-12-14T15:08:53+00:00](<https://x.com/i/status/2132493032582791601>)
+
+<!-- radar-post {"author":{"handle":"TechMDAI","id":"1666549125859647488","name":"TechMD"},"kind":"repost","links":["https://t.co/WNeJWEUqMO"],"media":[{"height":1684,"id":"2132493027935408128","type":"photo","url":"https://pbs.twimg.com/media/HZgjHEgWUAA1haz.jpg","width":2048},{"height":2048,"id":"2132493027985793024","type":"photo","url":"https://pbs.twimg.com/media/HZgjHEsXIAAjppe.jpg","width":1639}],"post_id":"2132493032582791601","post_url":"https://x.com/i/status/2132493032582791601","posted_at":"2026-12-14T15:08:53+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> DeepSeek V4.1 Flash 1214 Tp4 DGX Sparks initial bench https://t.co/WNeJWEUqMO
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/WNeJWEUqMO>
+
+**Media** · <https://pbs.twimg.com/media/HZgjHEgWUAA1haz.jpg> · <https://pbs.twimg.com/media/HZgjHEsXIAAjppe.jpg>
+
+## [@heydengai · 2026-12-14T15:12:44+00:00](<https://x.com/i/status/2132494002402607361>)
+
+<!-- radar-post {"author":{"handle":"heydengai","id":"2878375452","name":"小邓同学"},"kind":"repost","post_id":"2132494002402607361","post_url":"https://x.com/i/status/2132494002402607361","posted_at":"2026-12-14T15:12:44+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
+
+<!-- radar-text text -->
+> 翻完浙大这位博一学生之前的论文，我好像找到了他彻底解决 JEPA 的思路。
+>
+> 杨立昆的 JEPA 一直有个非常棘手的问题，叫表征坍塌。
+>
+> 比如让 AI 观察一个杯子从桌上掉下来，预测下一秒会发生什么。
+>
+> 结果 AI 找到了一个偷懒的办法，把杯子、桌子、地板全部编码成同一个东西。
+>
+> 这样无论接下来发生什么，它都能预测正确，却什么也没学会。
+>
+> 为了防止这种情况，研究人员会在输出端施加约束，让不同事物的特征保持差异。
+>
+> 但孙俊涵发现了一个非常隐蔽的问题。
+>
+> AI 内部已经快分不清不同的事物了，输出端却依然表现正常。
+>
+> 举个简单的例子。
+>
+> 两张图片的某个特征值，最初分别是 1 和 9，训练一段时间后变成了 4.99 和 5.01。
+>
+> 差距已经缩小了 400 倍，但经过标准化操作，两组数字居然都会变成 -1 和 1。
+>
+> 中间这道操作，恰好掩盖了前面正在发生的坍塌。
+>
+> 于是他引入了一个经济学中非常熟悉的概念，供需关系。
+>
+> 后面的网络需要多少信息差异，这是需求。
+>
+> 前面的编码器能够保留并传递多少信息差异，这是供给。
+>
+> 一旦供不应求，就直接干预前面的编码器。
+>
+> 不增加任何模型参数，在一组实验中，坍塌率从 50% 降到了 0%。
+>
+> 接下来才是最有意思的地方。
+>
+> 如果把这套思路扩展到多模态呢？
+>
+> 还是那个掉下来的杯子。
+>
+> 眼睛能看到杯子是怎么掉下来的，耳朵能听到玻璃破碎的声音，手能感受到杯子的重量和质感。
+>
+> 这些信息描述的是同一个物理世界，但又各自包含着其他模态无法提供的信息。
+>
+> 如果能让不同模态在保留自身独有信息的同时，互相预测、互相纠正、互相促进学习。
+>
+> 那么 AI 有没有可能通过看视频学会物理规律，通过阅读书籍提升动手能力，甚至通过亲自操作来加深对语言的理解？
+>
+> 人类从出生开始，不就是这么学习的吗？
+>
+> 我猜，这可能才是他所说的多模态时代。
+
+**Reposted by** @mtrainier2020 · repost time unknown
+
+## [@ViC305 · 2026-12-14T15:15:29+00:00](<https://x.com/i/status/2132494693720269211>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":795,"id":"2132494689702195201","type":"photo","url":"https://pbs.twimg.com/media/HZgknzEbMAEPNeM.jpg","width":2007}],"post_id":"2132494693720269211","post_url":"https://x.com/i/status/2132494693720269211","posted_at":"2026-12-14T15:15:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132452693746864478","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> DeepSeek gave my Ling comparison 3 hours and 49 minutes to breathe. 😂
+>
+> Flash 1214 is out. DeepSeek reports a 21.9-point jump on Terminal-Bench 4.1 over 1017 and various benchmarks that bear kimi k3.1 pro! 🤯:
+>
+> • Terminal-Bench 4.1: 39.2 → 61.1
+> • Terminal-Bench Science 0.1: 11.3 → 46.5
+> • OSWorld V2.1 (offline subset): 74.9 → 83.3
+>
+> The part I’m most interested in: fewer waits. DeepSeek says 1214 makes more tool calls in parallel without materially increasing output length. Think reading three files at once instead of waiting for each one before opening the next. The whole job can finish sooner even if tokens/sec doesn’t budge.
+>
+> My SixCat run was Ling 3.2 Flash 94/120 vs DeepSeek Flash 1017 at 86/120. That result still stands for 1017. And if you’re rerunning through DeepSeek’s API, the name is still deepseek-flash, but it now serves 1214.
+>
+> The rematch I care about: how much of that upgrade survives at ~1.6 bits on one Spark?
+
+**Quote** · <https://x.com/i/status/2132452693746864478>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZgknzEbMAEPNeM.jpg>
+
 ## [@SenatorBanks · 2026-12-14T15:44:19+00:00](<https://x.com/i/status/2132501949731746274>)
 
 <!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
