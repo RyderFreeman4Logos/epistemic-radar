@@ -165295,7 +165295,7 @@
 
 ## [@discoplomacy · 2026-11-27T13:01:56+00:00](<https://x.com/i/status/2126300492653613373>)
 
-<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam (SF 7-14 Dec)"},"kind":"repost","links":["https://t.co/hb8ZqihZ7w"],"media":[{"height":1584,"id":"2126300487054209024","type":"photo","url":"https://pbs.twimg.com/media/HYIjBwCbMAADTY6.jpg","width":1224}],"post_id":"2126300492653613373","post_url":"https://x.com/i/status/2126300492653613373","posted_at":"2026-11-27T13:01:56+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam"},"kind":"repost","links":["https://t.co/hb8ZqihZ7w"],"media":[{"height":1584,"id":"2126300487054209024","type":"photo","url":"https://pbs.twimg.com/media/HYIjBwCbMAADTY6.jpg","width":1224}],"post_id":"2126300492653613373","post_url":"https://x.com/i/status/2126300492653613373","posted_at":"2026-11-27T13:01:56+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > British Parliament’s Business, Innovation, Science and Trade Committee has written to Anthropic demanding the “full and underacted version” of METR’s report from earlier this month. https://t.co/hb8ZqihZ7w
@@ -195928,6 +195928,40 @@
 
 **Media** · <https://pbs.twimg.com/media/HZbaajAW8AAK6OE.jpg>
 
+## [@MaxForAI · 2026-12-13T15:21:35+00:00](<https://x.com/i/status/2132133841896943801>)
+
+<!-- radar-post {"author":{"handle":"MaxForAI","id":"1699797396589588480","name":"Max For AI"},"kind":"repost","post_id":"2132133841896943801","post_url":"https://x.com/i/status/2132133841896943801","posted_at":"2026-12-13T15:21:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"original","links":["https://t.co/llTGzJ4ufd"],"media":[{"duration":73.088,"format":"video/mp4","height":1080,"id":"2132119068563931136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132119068563931136/img/3s9rjt57my5Acvhk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132119068563931136/vid/avc1/1920x1080/kDLCXLmu0un7iulo.mp4","width":1920}],"post_id":"2132119096070197690","post_url":"https://x.com/i/status/2132119096070197690","posted_at":"2026-12-13T14:23:00+00:00"},"quotes":"https://x.com/i/status/2132119096070197690","repost_time":null,"reposted_by":[{"handle":"Tz_2022","id":"100399047","name":"Tz"}]} -->
+
+<!-- radar-text text -->
+> 神了，原来Claude才是Anthropic幕后的CEO😂
+>
+> 在最新的《60 Minutes》采访中，Anthropic CEO Dario Amodei承认，自己在做公司决策时，也会征求Claude的意见。
+>
+> 他经常问Claude，自己做的决定到底对不对。
+>
+> Claude则会列出各种利弊，帮助他发现自己的认知偏差，以及那些他可能忽略的问题。
+>
+> 不过Dario强调，即便未来Claude的判断能力越来越强，最终的决策权也应该留给人类。
+>
+> 想想也是挺有意思的。
+>
+> 一家致力于防止AI失控的公司，它的CEO已经开始让AI参与公司的经营决策了。
+>
+> 以后Claude的模型评测里，是不是还得加一个Anthropic的公司治理benchmar🤣
+
+**Quote** · <https://x.com/i/status/2132119096070197690>
+
+**Reposted by** @Tz_2022 · repost time unknown
+
+**Quoted post** · @ns123abc
+
+<!-- radar-text quote_post.text -->
+> wait… CLAUDE is secretly the CEO of Anthropic!? https://t.co/llTGzJ4ufd
+
+**Links** · <https://t.co/llTGzJ4ufd>
+
+**Media** · <https://video.twimg.com/amplify_video/2132119068563931136/vid/avc1/1920x1080/kDLCXLmu0un7iulo.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132119068563931136/img/3s9rjt57my5Acvhk.jpg>
+
 ## [@ElliottThornley · 2026-12-13T15:28:35+00:00](<https://x.com/i/status/2132135603835920485>)
 
 <!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -196129,6 +196163,58 @@
 **Links** · <https://t.co/CMAiOv9Hzl>
 
 **Media** · <https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg>
+
+## [@ViC305 · 2026-12-14T00:47:54+00:00](<https://x.com/i/status/2132276361012314555>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://huggingface.co/vcruz305/Ling-3.2-Flash-SAGE-REXL3-1.57bpw","https://t.co/k8wYMOPb40"],"media":[{"duration":28,"format":"video/mp4","height":1350,"id":"2132276223183310848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4","width":1080}],"post_id":"2132276361012314555","post_url":"https://x.com/i/status/2132276361012314555","posted_at":"2026-12-14T00:47:54+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I squeezed @AntLingAGI Ling 3.2 Flash (572B) down to 1.57 bits so it fits on ONE DGX Spark! 🤯
+>
+> Then I put it up against the original FP8 to see what I broke. 😂 The results were actually pretty damn impressive. 👀
+>
+> 🚀 My Ling 3.2 Flash SAGE REXL3 quant is officially LIVE!
+>
+> https://t.co/k8wYMOPb40
+>
+> 120 questions on SixCat with a 64K thinking budget.
+>
+> 🟦 Original FP8
+> 83.3% (100/120)
+>
+> 🟩 SAGE REXL3 1.57 bpw
+> 78.3% (94/120)
+>
+> That's 94% of the original benchmark score retained at ~5× compression!
+>
+> What surprised me most was that my quant actually solved the one coding problem FP8 missed, scoring a perfect 20/20.
+>
+> Math took the biggest hit, dropping from 95% to 75%.
+>
+> Even more interesting, the quant generated 333,776 additional reasoning tokens while producing slightly shorter final answers.
+>
+> Something I definitely want to investigate further.
+>
+> Now for the matchup I've been waiting for…
+>
+> Artificial Analysis Intelligence Index:
+>
+> 🥇 Ling 3.2 Flash — 33
+> 🥈 DeepSeek V4.1 Flash 1017 (Max) — 32
+>
+> I've now quantized both of these models to fit on ONE DGX Spark.
+>
+> But does Ling's one-point lead survive quantization? 👀
+>
+> I'm putting both quants head-to-head next, followed by a recipe so you guys can run this yourselves.
+>
+> Two Flashes. One Spark. ⚡
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://huggingface.co/vcruz305/Ling-3.2-Flash-SAGE-REXL3-1.57bpw> · <https://t.co/k8wYMOPb40>
+
+**Media** · <https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg>
 
 ## [@Afinetheorem · 2026-12-14T01:46:53+00:00](<https://x.com/i/status/2132291204502978760>)
 
