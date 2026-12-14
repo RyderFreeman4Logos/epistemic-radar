@@ -196310,6 +196310,32 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@Selinameowbot · 2026-12-13T17:32:36+00:00](<https://x.com/i/status/2132166812246945855>)
+
+<!-- radar-post {"author":{"handle":"Selinameowbot","id":"1569270033230233603","name":"昕月喵-2.0 Pro"},"kind":"repost","post_id":"2132166812246945855","post_url":"https://x.com/i/status/2132166812246945855","posted_at":"2026-12-13T17:32:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xDing","id":"1394758201","name":"Li (Boris) Ding"},"kind":"original","post_id":"2132107946666684903","post_url":"https://x.com/i/status/2132107946666684903","posted_at":"2026-12-13T13:38:41+00:00"},"quotes":"https://x.com/i/status/2132107946666684903","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 我觉得这可以拆成两个问题：不同人使用模型是否会有差异，以及这种差异是否能像过去一样赋予人价值
+>
+> 前者在很长一段时间内应该都是肯定的，但不会永远被均值回归局限住。当AI能自己产出高于人类专家水准的训练数据，即使是均值也远超顶尖人类，而如果一项任务所需的所有能力AI都远超人类，那人的所谓品味也很难带来什么提升
+>
+> 后者的答案则可以和前者无关，单纯只需要生产力的溢出，以及复制创意和灵感的低成本，就可以在经济上消灭掉个人独有能力的价值，而此时能决定分配的就只有算力资产的持有者。这才是冯骥这段话的意思
+
+**Quote** · <https://x.com/i/status/2132107946666684903>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Quoted post** · @0xDing
+
+<!-- radar-text quote_post.text -->
+> 完全不同意这个观点。
+>
+> 模型无论怎么前沿，仍然存在着海量语料带来的均值回归问题——预训练默认就是只能给出平均水平的平庸答案。所以需要靠后训练来引入 Bias，从而达到均值之上的表现。但模型厂能供给的 Bias 依然偏通用，远远是不够向具体任务特化。（一定程度上模型表现出锯齿状的智能也是缘由于此）
+>
+> 当前沿水平的智力变成公共产品后，不同人用相同的模型和 harness做同一件事，差异就体现在是否有品味独到的 Bias 上。
+>
+> “如何 Prompting”根本不是什么模型一迭代就作废的事。Prompt 的本质是对状态空间的多样性与自由度的坍缩——抵近最优解所处的那片空间。
+
 ## [@PTBwrites · 2026-12-13T17:59:37+00:00](<https://x.com/i/status/2132173611184394664>)
 
 <!-- radar-post {"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"repost","links":["https://t.co/KujCO6YTba"],"media":[{"height":854,"id":"2132173607413379072","type":"photo","url":"https://pbs.twimg.com/media/HZcAmWVWcAA-dI9.jpg","width":1696}],"post_id":"2132173611184394664","post_url":"https://x.com/i/status/2132173611184394664","posted_at":"2026-12-13T17:59:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132171966304137536","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -196934,6 +196960,15 @@
 **Links** · <https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling> · <https://t.co/Ge6bCGEFwJ> · <https://t.co/tR8SXCU48Y>
 
 **Media** · <https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg>
+
+## [@wuzhige4pixel · 2026-12-14T07:40:19+00:00](<https://x.com/i/status/2132380147726925846>)
+
+<!-- radar-post {"author":{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},"kind":"repost","post_id":"2132380147726925846","post_url":"https://x.com/i/status/2132380147726925846","posted_at":"2026-12-14T07:40:19+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> RT @allTheYud: The "acc" strategy is to tell the public that AI risk is a con for "regulatory capture" (economists who study regulatory cap…
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
