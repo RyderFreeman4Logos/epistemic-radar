@@ -197748,6 +197748,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZgw6zWWYAAWtrr.jpg>
 
+## [@KonstantinPilz · 2026-12-14T16:25:20+00:00](<https://x.com/i/status/2132512271385686167>)
+
+<!-- radar-post {"author":{"handle":"KonstantinPilz","id":"1437129140868685826","name":"Konstantin F. Pilz"},"kind":"repost","media":[{"height":1152,"id":"2132512089013182468","type":"photo","url":"https://pbs.twimg.com/media/HZg0ckjbYAQxlxT.jpg","width":2048}],"post_id":"2132512271385686167","post_url":"https://x.com/i/status/2132512271385686167","posted_at":"2026-12-14T16:25:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132350669474631985","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> I greatly appreciate Will's work and would love to see more technical investigations that help us establish a lower bound for compute in China.
+> Because forensic methods can only detect a fraction of all AI chips, these findings haven't yet changed my overall estimates, which also draw on media reports, indictments, and import-export data.
+> I also want to highlight that despite spending most of this year estimating Chinese compute, I'm still quite uncertain about the size of most pathways. If you have ideas for how to model this better, please get in touch!
+
+**Quote** · <https://x.com/i/status/2132350669474631985>
+
+**Reposted by** @willdepue · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZg0ckjbYAQxlxT.jpg>
+
 ## [@krunkosaurus · 2026-12-14T16:29:50+00:00](<https://x.com/i/status/2132513404766269652>)
 
 <!-- radar-post {"author":{"handle":"krunkosaurus","id":"1287053925409886208","name":"Mau “Rules without Rulers” Ledford"},"kind":"repost","links":["https://t.co/bISWAR0Ge4"],"media":[{"height":2048,"id":"2132513399527653376","type":"photo","url":"https://pbs.twimg.com/media/HZg1o2mbQAArLmA.jpg","width":2048}],"post_id":"2132513404766269652","post_url":"https://x.com/i/status/2132513404766269652","posted_at":"2026-12-14T16:29:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132513078843711537","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
