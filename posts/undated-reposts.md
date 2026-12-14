@@ -194378,7 +194378,7 @@
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130805720639787125","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130805720639787125","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
@@ -194399,7 +194399,7 @@
 
 **Quote** · <https://x.com/i/status/2131071120736428370>
 
-**Reposted by** @robertwiblin · repost time unknown
+**Reposted by** @KelseyTuoc, @robertwiblin · repost time unknown
 
 **Quoted post** · @davidshor
 
@@ -197974,6 +197974,31 @@
 > San Francisco, CA
 
 **Links** · <https://job-boards.greenhouse.io/anthropic/jobs/5509744008> · <https://t.co/PgXMYQLssa>
+
+## [@alexcdot · 2026-12-14T18:01:07+00:00](<https://x.com/i/status/2132536378907140232>)
+
+<!-- radar-post {"author":{"handle":"alexcdot","id":"823147961613848577","name":"Alex Cui"},"kind":"repost","media":[{"height":1075,"id":"2132535314837049344","type":"photo","url":"https://pbs.twimg.com/media/HZhJkffWkAAdFSp.jpg","width":1600}],"post_id":"2132536378907140232","post_url":"https://x.com/i/status/2132536378907140232","posted_at":"2026-12-14T18:01:07+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Today, we broke the story with Fortune on how AI is infiltrating the op-ed.&#32;
+>
+> We scanned 13,743 columns in the 6 renowned publications: @washingtonpost, @WSJ , @nytimes , @FT, @TheEconomist , and @TheAtlantic&#32;
+>
+> It was striking to me that we found AI in:
+> - 12% of columns by guest writers
+> - 15% of columns on health and medicine
+> - 24% of columns by doctors and other healthcare professionals
+>
+> The opinion piece is widely considered the most sacred place in journalism for significant, original ideas, and has long been used to lay out bombshell findings.
+>
+> "The Cost Conundrum", breaking down the crisis with Medicare spending, was required reading for Barack Obama's White House staff in 2009.&#32;
+>
+> As the content become increasingly AI-driven, the inherent biases in LLMs drive more and more of our public conversation.&#32;
+> &#91;1/2]
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZhJkffWkAAdFSp.jpg>
 
 ## [@TylerMcBrien · 2026-12-14T18:09:01+00:00](<https://x.com/i/status/2132538365363077424>)
 
