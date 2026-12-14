@@ -88232,7 +88232,7 @@
 
 ## [@_NathanCalvin · 2026-09-27T17:18:03+00:00](<https://x.com/i/status/2104259284871663998>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/LJ67he6KAq"],"media":[{"height":554,"id":"2104258985608007680","type":"photo","url":"https://pbs.twimg.com/media/HTPUZgiW0AA9aMm.jpg","width":1580}],"post_id":"2104259284871663998","post_url":"https://x.com/i/status/2104259284871663998","posted_at":"2026-09-27T17:18:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff (e/acc)"},"kind":"original","post_id":"2104031269453766711","post_url":"https://x.com/i/status/2104031269453766711","posted_at":"2026-09-27T02:12:00+00:00"},"quotes":"https://x.com/i/status/2104031269453766711","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/LJ67he6KAq"],"media":[{"height":554,"id":"2104258985608007680","type":"photo","url":"https://pbs.twimg.com/media/HTPUZgiW0AA9aMm.jpg","width":1580}],"post_id":"2104259284871663998","post_url":"https://x.com/i/status/2104259284871663998","posted_at":"2026-09-27T17:18:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"original","post_id":"2104031269453766711","post_url":"https://x.com/i/status/2104031269453766711","posted_at":"2026-09-27T02:12:00+00:00"},"quotes":"https://x.com/i/status/2104031269453766711","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > To be clear, my understanding is that Beff thinks this rogue AI sovereign scenario is good and wants to actively encourage it.&#32;
@@ -195455,6 +195455,21 @@
 
 **Reply to** · <https://x.com/i/status/2131593863106072965>
 
+## [@goodside · 2026-12-12T23:31:40+00:00](<https://x.com/i/status/2131894788362486042>)
+
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","links":["https://t.co/h6oj5P7RZ9"],"media":[{"duration":120,"format":"video/mp4","height":1080,"id":"2131894646854791168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4","width":1080}],"post_id":"2131894788362486042","post_url":"https://x.com/i/status/2131894788362486042","posted_at":"2026-12-12T23:31:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Update from 6.3 Astra, 13 months later https://t.co/h6oj5P7RZ9
+
+**Quote** · <https://x.com/i/status/1988697264869769411>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/h6oj5P7RZ9>
+
+**Media** · <https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg>
+
 ## [@charlesxjyang · 2026-12-13T00:35:55+00:00](<https://x.com/i/status/2131910957240635893>)
 
 <!-- radar-post {"author":{"handle":"charlesxjyang","id":"1050150066223116288","name":"Charles Yang"},"kind":"repost","post_id":"2131910957240635893","post_url":"https://x.com/i/status/2131910957240635893","posted_at":"2026-12-13T00:35:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131865785115246998","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -195698,6 +195713,17 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@aaronscher · 2026-12-13T04:01:46+00:00](<https://x.com/i/status/2131962760179175591>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2131962760179175591","post_url":"https://x.com/i/status/2131962760179175591","posted_at":"2026-12-13T04:01:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131845509770006824","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> If we, as a species, survive the next few years and the creation of superintelligence, I expect we will look back on Elliot and those like him as heroes. He is trying to warn the world at great cost to himself. The race to ASI endangers us all; we must stop it.
+
+**Quote** · <https://x.com/i/status/2131845509770006824>
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@jaesonbooker · 2026-12-13T04:11:30+00:00](<https://x.com/i/status/2131965210311512554>)
 
 <!-- radar-post {"author":{"handle":"jaesonbooker","id":"823044304155226112","name":"Jaeson Booker"},"kind":"repost","post_id":"2131965210311512554","post_url":"https://x.com/i/status/2131965210311512554","posted_at":"2026-12-13T04:11:30+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131536136107413654","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -195782,6 +195808,15 @@
 > 从最简单的做起即可，不需要喊假大空的口号。极左极右我都无法认同。
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@quantum_geoff · 2026-12-13T08:38:45+00:00](<https://x.com/i/status/2132032466663723444>)
+
+<!-- radar-post {"author":{"handle":"quantum_geoff","id":"877291037353418752","name":"Geoff Penington"},"kind":"repost","post_id":"2132032466663723444","post_url":"https://x.com/i/status/2132032466663723444","posted_at":"2026-12-13T08:38:45+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> The idea of getting priority or credit for being the first to prove something makes absolutely no sense in a world where this is true. So the faster we can move on from that framework and focus instead on the actual ideas behind these breakthroughs the better
+
+**Reposted by** @willdepue · repost time unknown
 
 ## [@Saccc_c · 2026-12-13T09:40:11+00:00](<https://x.com/i/status/2132047926012866913>)
 
@@ -195992,16 +196027,44 @@
 
 ## [@ElliottThornley · 2026-12-13T15:28:35+00:00](<https://x.com/i/status/2132135603835920485>)
 
-<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Roose says "people from all of these labs... often deflate their P(dooms) when they go out in public." https://t.co/6lGGsNNofg
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/6lGGsNNofg>
 
 **Media** · <https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg>
+
+## [@josiah_leee · 2026-12-13T15:51:47+00:00](<https://x.com/i/status/2132141439060451392>)
+
+<!-- radar-post {"author":{"handle":"josiah_leee","id":"1924595862044336128","name":"josiah_lee"},"kind":"repost","post_id":"2132141439060451392","post_url":"https://x.com/i/status/2132141439060451392","posted_at":"2026-12-13T15:51:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CJHandmer","id":"613926689","name":"Casey Handmer"},"kind":"original","links":["https://science.caseyhandmer.com/physics/","https://t.co/BhRxKVvbim"],"media":[{"height":1495,"id":"2122608655472431104","type":"photo","url":"https://pbs.twimg.com/media/HXUFU3qakAAbqti.jpg","width":1504}],"post_id":"2122609626588061816","post_url":"https://x.com/i/status/2122609626588061816","posted_at":"2026-11-17T08:35:45+00:00"},"quotes":"https://x.com/i/status/2122609626588061816","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> I was an academic researcher at an elite (actually elite) institution and in a hard science. I am glad to see this reckoning, this encroaching, enveloping doom. It's not just the fraud, it's also the waste, the triviality. It's 95% a welfare program for PhDs. A thread.
+
+**Quote** · <https://x.com/i/status/2122609626588061816>
+
+**Reposted by** @willdepue · repost time unknown
+
+**Quoted post** · @CJHandmer
+
+<!-- radar-text quote_post.text -->
+> In my ongoing quest to find the limits of Opus 5.5, I directed it to audit my old scientific field, theoretical astrophysics. We indexed about 150,000 papers, audited 50,000 for issues, and did progressively more thorough checks on thousands more. We found nearly 1000 major errors that got cited many times, most are still uncorrected. This survey enabled me to estimate the efficacy of peer review for correcting errors (not very good) and to identify dozens of open questions that anyone with spare Claude Max tokens could answer today (.md context files included).&#32;
+>
+> Bottom line: AI can speed up quantitative science by &gt;1000x with no further model improvement required. But I'm seeing no evidence of this being pushed within universities, only academics complaining about labs dropping math proofs.&#32;
+>
+> Among my fellow reformed academic high agency founders, however, several are speed running entire disciplines.
+>
+> This survey has implications for how science will be run in the very near future. Hint: Academic publishing is dead. It was already a very stupid way to record and promulgate knowledge, and had been so for decades, even before all that publicly funded knowledge was locked behind paywall cartels. Now AIs can generate thousands of novel, correct papers per day, it is no longer meaningful for humans to consider a research paper a "unit of science" or to even bother much with the 99.9% of science which, up to this point, was necessary drudgery. Time to discover something like General Relativity or Evolution every week. LFG!!
+>
+> Enjoy: https://t.co/BhRxKVvbim
+
+**Links** · <https://science.caseyhandmer.com/physics/> · <https://t.co/BhRxKVvbim>
+
+**Media** · <https://pbs.twimg.com/media/HXUFU3qakAAbqti.jpg>
 
 ## [@a1pha1nthefog · 2026-12-13T16:06:34+00:00](<https://x.com/i/status/2132145163577197029>)
 
@@ -196015,6 +196078,30 @@
 > 好像是用 AI 创造了些什么，但实际也是消费者——消费名叫“创造”的欲望
 
 **Reposted by** @dotey · repost time unknown
+
+## [@boazbaraktcs · 2026-12-13T16:35:29+00:00](<https://x.com/i/status/2132152439487025166>)
+
+<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2132152439487025166","post_url":"https://x.com/i/status/2132152439487025166","posted_at":"2026-12-13T16:35:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ObhishekSaha","id":"1883031055","name":"Abhishek Saha"},"kind":"original","post_id":"2132028542888071474","post_url":"https://x.com/i/status/2132028542888071474","posted_at":"2026-12-13T08:23:10+00:00"},"quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> “By contrast &#91;to Alpoge-Claude original GRH proof], this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there”
+
+**Quote** · <https://x.com/i/status/2132028542888071474>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Quoted post** · @ObhishekSaha
+
+<!-- radar-text quote_post.text -->
+> I spent part of my 10-hour flight trying to make sense of OpenAI's ERH preprint. The manuscript itself is about 150 pages long, but that is misleading: it relies heavily on theorems from two other AI-generated preprints, Adelic Comparison for Tensors and Hodge Filtrations (over 200 pages) and Arithmetic Tensor Geometry (over 100 pages).
+>
+> Like Levent's proof of GRH, the OpenAI strategy starts with Stepanov and needs to bound a prime sum. (It is hard to know to what extent the OpenAI proof was influenced by Levent's.) But whereas the Alpöge–Claude proof obtains the relevant bound through a chain of theta lifts, this one appeals to arithmetic tensor geometry—a theory apparently developed by OpenAI models while working on a series of other papers related to computational complexity (!).
+>
+> Levent's proof, from what we understand so far, is like a superhuman tour through the frontiers of number theory, guided by a human and executed by AI. As I wrote in my Persuasion essay: "the proof builds none of the new infrastructure we thought necessary to reach Riemann. Instead, it takes an incredibly complicated tour through the infrastructure built to reach a hundred other mineral reserves, situated far from the destination, which somehow creates a wormhole to Riemann." But at least that infrastructure was recognisably human: it involved important constructions from many subfields of number theory.
+>
+> By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there.
+>
+> Yes, it is very, very weird.
 
 ## [@DarthJML · 2026-12-13T16:58:47+00:00](<https://x.com/i/status/2132158300422619214>)
 
@@ -196045,6 +196132,18 @@
 **Links** · <https://t.co/eUNRWOeqCL>
 
 **Media** · <https://video.twimg.com/amplify_video/2131841748892540928/vid/avc1/1280x720/hI8teb5ZduGm4bju.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131841748892540928/img/ixKaGvoTMkHLCDbK.jpg>
+
+## [@ohlennart · 2026-12-13T17:27:28+00:00](<https://x.com/i/status/2132165520111833273>)
+
+<!-- radar-post {"author":{"handle":"ohlennart","id":"1151681226","name":"Lennart Heim"},"kind":"repost","post_id":"2132165520111833273","post_url":"https://x.com/i/status/2132165520111833273","posted_at":"2026-12-13T17:27:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131865781931753511","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> this research is a beautiful example of what's possible if technical folks with frontier AI experience start doing policy. so many low hanging fruits that us dummies in DC would have never come up with!
+> if you wanna pivot, hit me up.
+
+**Quote** · <https://x.com/i/status/2131865781931753511>
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@JonkooTrades · 2026-12-13T18:03:48+00:00](<https://x.com/i/status/2132174664029913199>)
 
@@ -196215,6 +196314,15 @@
 
 **Links** · <https://guitaripod.github.io/blackwall/#optimus-crime~medium> · <https://t.co/JR0ke6OD9r>
 
+## [@WatcherGuru · 2026-12-13T22:57:39+00:00](<https://x.com/i/status/2132248613426184444>)
+
+<!-- radar-post {"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"repost","post_id":"2132248613426184444","post_url":"https://x.com/i/status/2132248613426184444","posted_at":"2026-12-13T22:57:39+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: 🇨🇳 Chinese President Xi Jinping concerned that AI is becoming too powerful to control, NYPost reports.
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@antoniohlee · 2026-12-13T23:54:07+00:00](<https://x.com/i/status/2132262824269451398>)
 
 <!-- radar-post {"author":{"handle":"antoniohlee","id":"1130290105","name":"antwon"},"kind":"repost","links":["https://t.co/CMAiOv9Hzl"],"media":[{"duration":29.816,"format":"video/mp4","height":1080,"id":"2132262618056339456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4","width":1890}],"post_id":"2132262824269451398","post_url":"https://x.com/i/status/2132262824269451398","posted_at":"2026-12-13T23:54:07+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -196227,6 +196335,47 @@
 **Links** · <https://t.co/CMAiOv9Hzl>
 
 **Media** · <https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg>
+
+## [@60Minutes · 2026-12-14T00:10:57+00:00](<https://x.com/i/status/2132267060214239273>)
+
+<!-- radar-post {"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"repost","links":["https://cbsn.ws/4AiTxEF","https://t.co/2eRALRXHB4","https://t.co/IWAW3VIUhJ"],"media":[{"duration":107.857,"format":"video/mp4","height":1080,"id":"2132266957864939520","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132266957864939520/img/LEZZS2n_z_MKez1n.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132266957864939520/vid/avc1/1920x1080/RZnFToDOG3uvUfjq.mp4","width":1920}],"post_id":"2132267060214239273","post_url":"https://x.com/i/status/2132267060214239273","posted_at":"2026-12-14T00:10:57+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The coming frontier for AI companies is recursive self-improvement, or RSI. It’s using AI to build new AI at a pace that could eventually remove humans from the process. https://t.co/2eRALRXHB4 https://t.co/IWAW3VIUhJ
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://cbsn.ws/4AiTxEF> · <https://t.co/2eRALRXHB4> · <https://t.co/IWAW3VIUhJ>
+
+**Media** · <https://video.twimg.com/amplify_video/2132266957864939520/vid/avc1/1920x1080/RZnFToDOG3uvUfjq.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266957864939520/img/LEZZS2n_z_MKez1n.jpg>
+
+## [@wfithian · 2026-12-14T00:24:01+00:00](<https://x.com/i/status/2132270350612484257>)
+
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Ananth7e","id":"2062854671828713472","name":"Ananth"},"kind":"original","media":[{"height":766,"id":"2131163253065859072","type":"photo","url":"https://pbs.twimg.com/media/HZNpr_FbQAAHGhC.jpg","width":1600},{"height":771,"id":"2131163259416064000","type":"photo","url":"https://pbs.twimg.com/media/HZNpsWvbsAA1QLl.jpg","width":1600},{"height":1167,"id":"2131163267699765248","type":"photo","url":"https://pbs.twimg.com/media/HZNps1ma8AA785Z.jpg","width":1600},{"height":389,"id":"2131163275450843136","type":"photo","url":"https://pbs.twimg.com/media/HZNptSebAAAMsK1.jpg","width":1600}],"post_id":"2131163282098868597","post_url":"https://x.com/i/status/2131163282098868597","posted_at":"2026-12-10T23:04:56+00:00"},"quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This post and the associated Anthropic paper seem to be confusing people.
+>
+> Successfully halting “all AI compute and researchers” would indeed stop AI progress, and in particular would avert an intelligence explosion. The Anthropic paper doesn’t say otherwise, and actually predicts AI capabilities would level off if research effort were reduced rapidly enough.
+>
+> The confusion stems from the word “freeze,” which the authors use to mean holding R&amp;D head count and compute inputs constant at their current level. That is a much weaker intervention than an actual pause, but some readers are taking “freeze” to mean pause, and mistakenly concluding that a pause would be ineffectual.
+
+**Quote** · <https://x.com/i/status/2131163282098868597>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Quoted post** · @Ananth7e
+
+<!-- radar-text quote_post.text -->
+> JUST IN: Anthropic says freezing all AI compute and researchers won't even stop an intelligence explosion.
+>
+> In their new paper, a permanent freeze starting January 1, 2027 only delays superhuman AI (AECI 300) by about 3 months in explosive scenarios.&#32;
+>
+> Once AI automates enough of its own research, the feedback loop keeps accelerating with zero new GPUs or hires. To actually stop the explosion through limits, labs would have to cut compute and researchers in half and then shrink them by over 46% every year.
+>
+> Stopping new data centres isn't enough anymore.
+
+**Media** · <https://pbs.twimg.com/media/HZNpr_FbQAAHGhC.jpg> · <https://pbs.twimg.com/media/HZNpsWvbsAA1QLl.jpg> · <https://pbs.twimg.com/media/HZNps1ma8AA785Z.jpg> · <https://pbs.twimg.com/media/HZNptSebAAAMsK1.jpg>
 
 ## [@ViC305 · 2026-12-14T00:47:54+00:00](<https://x.com/i/status/2132276361012314555>)
 
