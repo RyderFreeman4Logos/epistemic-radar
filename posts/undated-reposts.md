@@ -68422,6 +68422,15 @@
 
 **Links** · <https://metr.org/risk-assessment/> · <https://t.co/rBgwqjUAML>
 
+## [@courtneybellea · 2026-08-14T19:24:11+00:00](<https://x.com/i/status/2088345962800660555>)
+
+<!-- radar-post {"author":{"handle":"courtneybellea","id":"1770556481773223936","name":"Courtney Allard"},"kind":"repost","post_id":"2088345962800660555","post_url":"https://x.com/i/status/2088345962800660555","posted_at":"2026-08-14T19:24:11+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Jetlag is a feature, not a bug. Culture shock in our globalized world is witnessing the lives of people whose circadian rhythm is entirely different from yours
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@SpaceTimeViking · 2026-08-14T20:06:42+00:00](<https://x.com/i/status/2088356659332624744>)
 
 <!-- radar-post {"author":{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"},"kind":"repost","link_card":{"title":"The AI Developer Cloud | Runpod","url":"https://runpod.io?ref=fqllp9ji"},"links":["https://runpod.io?ref=fqllp9ji","https://t.co/8ZrGemBnN0"],"post_id":"2088356659332624744","post_url":"https://x.com/i/status/2088356659332624744","posted_at":"2026-08-14T20:06:42+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
@@ -80978,10 +80987,12 @@
 
 ## [@tjl · 2026-09-15T03:16:25+00:00](<https://x.com/i/status/2099698827615703539>)
 
-<!-- radar-post {"author":{"handle":"tjl","id":"720863","name":"Tom Lee"},"kind":"repost","post_id":"2099698827615703539","post_url":"https://x.com/i/status/2099698827615703539","posted_at":"2026-09-15T03:16:25+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+<!-- radar-post {"author":{"handle":"tjl","id":"720863","name":"Tom Lee"},"kind":"repost","post_id":"2099698827615703539","post_url":"https://x.com/i/status/2099698827615703539","posted_at":"2026-09-15T03:16:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2099696738709668257","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
 
 <!-- radar-text text -->
 > @dan_munz I am more concerned that a lifetime of good works and religious devotion might just qualify you for an eternity of processing untrusted user input
+
+**Reply to** · <https://x.com/i/status/2099696738709668257>
 
 **Reposted by** @john__allard · repost time unknown
 
@@ -81518,10 +81529,12 @@
 
 ## [@xi_zhi92168 · 2026-09-16T00:58:11+00:00](<https://x.com/i/status/2100026427512967512>)
 
-<!-- radar-post {"author":{"handle":"xi_zhi92168","id":"2030308200873172992","name":"龙虾夜宵"},"kind":"repost","post_id":"2100026427512967512","post_url":"https://x.com/i/status/2100026427512967512","posted_at":"2026-09-16T00:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+<!-- radar-post {"author":{"handle":"xi_zhi92168","id":"2030308200873172992","name":"龙虾夜宵"},"kind":"repost","post_id":"2100026427512967512","post_url":"https://x.com/i/status/2100026427512967512","posted_at":"2026-09-16T00:58:11+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2099850928237285657","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
 
 <!-- radar-text text -->
 > @satorunet 一天早晨，果蝇格里高尔从烦躁不安的睡梦中醒来，发现自己仰面躺在一片漆黑的空间里，变成了一个巨大的带有人与猫特征的少女。他背下不再是轻薄的外骨骼，而是一片柔软得令人不安的躯体，沉甸甸地立在地面上：他稍稍一低头，便看见自己原先分节而坚硬的腹部已经消失，只剩下一片平滑柔软的肚皮。
+
+**Reply to** · <https://x.com/i/status/2099850928237285657>
 
 **Reposted by** @john__allard · repost time unknown
 
