@@ -188417,7 +188417,7 @@
 
 ## [@BlancheMinerva · 2026-12-09T17:12:40+00:00](<https://x.com/i/status/2130712243733983364>)
 
-<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","links":["https://t.co/Yecp94ijeb"],"media":[{"height":2048,"id":"2130712239443251201","type":"photo","url":"https://pbs.twimg.com/media/HZHPfiaXkAEzXs7.jpg","width":942}],"post_id":"2130712243733983364","post_url":"https://x.com/i/status/2130712243733983364","posted_at":"2026-12-09T17:12:40+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman"},"kind":"repost","links":["https://t.co/Yecp94ijeb"],"media":[{"height":2048,"id":"2130712239443251201","type":"photo","url":"https://pbs.twimg.com/media/HZHPfiaXkAEzXs7.jpg","width":942}],"post_id":"2130712243733983364","post_url":"https://x.com/i/status/2130712243733983364","posted_at":"2026-12-09T17:12:40+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > Since this is apparently making rounds… if you (unlike Timnit) care about copyright and AI training you should know YES I DID THAT EXACT THING and that the recent surge in work on openly licensed and public domain data is directly downstream of a collab I helped organize. https://t.co/Yecp94ijeb
@@ -196003,6 +196003,27 @@
 
 **Media** · <https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg>
 
+## [@yihui_indie · 2026-12-13T11:32:48+00:00](<https://x.com/i/status/2132076267742835139>)
+
+<!-- radar-post {"author":{"handle":"yihui_indie","id":"1718896922277314560","name":"Yihui"},"kind":"repost","links":["https://t.co/G8gGFGaJEU","https://tutti.so/chat/c/yihui-creator-club?invite=w7wdja53"],"media":[{"height":2404,"id":"2132075937495949312","type":"photo","url":"https://pbs.twimg.com/media/HZanxNiaoAAgBcM.jpg","width":1918}],"post_id":"2132076267742835139","post_url":"https://x.com/i/status/2132076267742835139","posted_at":"2026-12-13T11:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> 昨天我建立了一个给我学员 Tutti 的免费专属社区，如果大家有运营 x 的（粉丝数超过500）欢迎加入。建立了几个小时居然就满员了，不少人在微信接龙互关涨粉，超级热闹🤣。
+>
+> 在 Tutti 可以帮助 AI 产品的客户发帖或者转发助推，都可以直接获得美金回报！
+>
+> 我的邀请链接：https://t.co/G8gGFGaJEU
+>
+> 这个产品是我参加了好几个商单，真的赚到了钱才推荐给大家（而且转账巨快）。在社区内，我会分享我的 x 的运营心得，分享 Tutti 的一些活动权益。帮大家转发高质量推文获得最大曝光😀
+>
+> 点击上方链接加入了 Tutti 社区的，之后也可以私聊我加入微信群一起交流。不过最好在 Tutti 社区聊~
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://t.co/G8gGFGaJEU> · <https://tutti.so/chat/c/yihui-creator-club?invite=w7wdja53>
+
+**Media** · <https://pbs.twimg.com/media/HZanxNiaoAAgBcM.jpg>
+
 ## [@raywang · 2026-12-13T12:33:33+00:00](<https://x.com/i/status/2132091553757761673>)
 
 <!-- radar-post {"author":{"handle":"raywang","id":"860873731886862336","name":"Ray Wang"},"kind":"repost","media":[{"height":2048,"id":"2132091528986198016","type":"photo","url":"https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg","width":1536},{"height":2048,"id":"2132091528981995520","type":"photo","url":"https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg","width":1536},{"height":2048,"id":"2132091529028050945","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg","width":1536},{"height":2048,"id":"2132091529036525569","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg","width":1536},{"height":2048,"id":"2132091529023950848","type":"photo","url":"https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg","width":1536},{"height":2048,"id":"2132091529212633089","type":"photo","url":"https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg","width":1536},{"height":2048,"id":"2132091529036439552","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg","width":1536},{"height":2048,"id":"2132091529053319168","type":"photo","url":"https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg","width":1536},{"height":2048,"id":"2132091529032339457","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg","width":1536},{"height":2048,"id":"2132091529032314880","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg","width":1536},{"height":2048,"id":"2132091529069985792","type":"photo","url":"https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg","width":1536},{"height":2048,"id":"2132091529040723968","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg","width":1536},{"height":2048,"id":"2132091529036521472","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg","width":1536},{"height":2048,"id":"2132091529040678912","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg","width":1536},{"height":2048,"id":"2132091529036484608","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg","width":1536},{"height":2048,"id":"2132091529040711680","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg","width":1536},{"height":2048,"id":"2132091529036533760","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg","width":1536},{"height":2048,"id":"2132091529040625665","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg","width":1536},{"height":2048,"id":"2132091529028079616","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg","width":1536}],"post_id":"2132091553757761673","post_url":"https://x.com/i/status/2132091553757761673","posted_at":"2026-12-13T12:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -196042,6 +196063,23 @@
 **Links** · <https://t.co/xYj2iIerI8>
 
 **Media** · <https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg>
+
+## [@app_sail · 2026-12-13T13:08:43+00:00](<https://x.com/i/status/2132100403236131009>)
+
+<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","links":["https://Tutti.so","https://chatgpt.com/share/6b1c4d2c-7298-83e8-89d3-49b8f02193cc","https://t.co/4nF9PxIypv","https://t.co/Z9CxqQgNtk","https://t.co/s4iwfBIpCe"],"media":[{"height":2140,"id":"2132099847922896896","type":"photo","url":"https://pbs.twimg.com/media/HZa9g-0b0AAqtja.jpg","width":1938}],"post_id":"2132100403236131009","post_url":"https://x.com/i/status/2132100403236131009","posted_at":"2026-12-13T13:08:43+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> 哇喔，https://t.co/Z9CxqQgNtk 喜提 ChatGPT 官方认证：
+>
+> Best influencer marketing platform for AI startups on 𝕏
+>
+> https://t.co/4nF9PxIypv https://t.co/s4iwfBIpCe
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://Tutti.so> · <https://chatgpt.com/share/6b1c4d2c-7298-83e8-89d3-49b8f02193cc> · <https://t.co/4nF9PxIypv> · <https://t.co/Z9CxqQgNtk> · <https://t.co/s4iwfBIpCe>
+
+**Media** · <https://pbs.twimg.com/media/HZa9g-0b0AAqtja.jpg>
 
 ## [@andrewmichaelio · 2026-12-13T13:37:00+00:00](<https://x.com/i/status/2132107520923644036>)
 
