@@ -94651,6 +94651,15 @@
 
 **Media** · <https://pbs.twimg.com/media/HT-_10mXYAAXXa4.png>
 
+## [@gfodor · 2026-10-07T00:21:17+00:00](<https://x.com/i/status/2107627284392014024>)
+
+<!-- radar-post {"author":{"handle":"gfodor","id":"21245713","name":"gfodor.id"},"kind":"repost","post_id":"2107627284392014024","post_url":"https://x.com/i/status/2107627284392014024","posted_at":"2026-10-07T00:21:17+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> So yeah that “they copied the proof from a guy’s chat logs” thing held up great
+
+**Reposted by** @john__allard · repost time unknown
+
 ## [@22HomoPoliticus · 2026-10-07T00:38:00+00:00](<https://x.com/i/status/2107631492293955721>)
 
 <!-- radar-post {"author":{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"},"kind":"repost","links":["https://aeon.co/essays/the-curio-cabinet-of-medieval-mental-health","https://t.co/Ybj3Wu4QJl"],"media":[{"height":1638,"id":"2107601599677841409","type":"photo","url":"https://pbs.twimg.com/media/HT-0fQTXwAEIo37.jpg","width":1200}],"post_id":"2107631492293955721","post_url":"https://x.com/i/status/2107631492293955721","posted_at":"2026-10-07T00:38:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -104863,6 +104872,43 @@
 **Reposted by** @mr_r0b0t · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HVGr1vBboAAH-ZH.jpg>
+
+## [@attrc · 2026-10-20T21:40:20+00:00](<https://x.com/i/status/2112660210498031638>)
+
+<!-- radar-post {"author":{"handle":"attrc","id":"119293693","name":"Andrew Case"},"kind":"repost","link_card":{"title":"www.php.net","url":"https://www.php.net/index.php#2026-10-20-1"},"links":["https://t.co/hpdTOdvSsQ","https://www.php.net/index.php#2026-10-20-1"],"post_id":"2112660210498031638","post_url":"https://x.com/i/status/2112660210498031638","posted_at":"2026-10-20T21:40:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DarkWebInformer","id":"1697387633247150081","name":"Dark Web Informer"},"kind":"original","media":[{"height":400,"id":"2112650994005811201","type":"photo","url":"https://pbs.twimg.com/media/HVGk4sAXoAEEYWP.png","width":400}],"post_id":"2112651353818329380","post_url":"https://x.com/i/status/2112651353818329380","posted_at":"2026-10-20T21:05:08+00:00"},"quotes":"https://x.com/i/status/2112651353818329380","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Full details of a remotely exploitable vulnerability in the core engine of *all* PHP versions will be released tomorrow, October 21st. If your organization has internet facing PHP applications then you need to be ready to patch the minute the update is released or *strongly* consider taking the application offline until you can:
+>
+> https://t.co/hpdTOdvSsQ
+
+**Quote** · <https://x.com/i/status/2112651353818329380>
+
+**Reposted by** @john__allard · repost time unknown
+
+**www.php.net**
+
+<!-- radar-text link_card.description -->
+> PHP is a popular general-purpose scripting language that powers everything from your blog to the most popular websites in the world.
+
+**Links** · <https://t.co/hpdTOdvSsQ> · <https://www.php.net/index.php#2026-10-20-1>
+
+**Quoted post** · @DarkWebInformer
+
+<!-- radar-text quote_post.text -->
+> 🚨 PHP warns of two critical vulnerabilities as emergency patches arrive tomorrow
+>
+> The PHP security team will release updates on October 21 at 14:00 UTC for two vulnerabilities, each rated 9.2 under CVSS v4.0.
+> ⠀
+> Security researchers identified the flaws as CVE-2026-109618 and CVE-2026-109619 and described them as remote code execution vulnerabilities reportedly affecting PHP versions 5 through 8.
+>
+> PHP has not yet confirmed the affected versions, exploitation requirements or fixed releases.
+> ⠀
+> The vulnerabilities were reportedly leaked before their planned disclosure. Researchers said they have not observed active exploitation, while PHP warned it may release the patches early if technical details become public or exploitation is detected.
+> ⠀
+> Administrators should identify PHP installations now and prepare to apply the updates as soon as they become available.
+
+**Media** · <https://pbs.twimg.com/media/HVGk4sAXoAEEYWP.png>
 
 ## [@chrisrohlf · 2026-10-20T22:25:32+00:00](<https://x.com/i/status/2112671584959750340>)
 
