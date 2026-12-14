@@ -195386,12 +195386,12 @@
 
 ## [@JeffLadish · 2026-12-12T22:46:17+00:00](<https://x.com/i/status/2131883366375215453>)
 
-<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","links":["https://t.co/yjwrYr7sHu"],"media":[{"height":762,"id":"2131883359802707968","type":"photo","url":"https://pbs.twimg.com/media/HZX4ntubUAAlBzI.jpg","width":1456}],"post_id":"2131883366375215453","post_url":"https://x.com/i/status/2131883366375215453","posted_at":"2026-12-12T22:46:17+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","links":["https://t.co/yjwrYr7sHu"],"media":[{"height":762,"id":"2131883359802707968","type":"photo","url":"https://pbs.twimg.com/media/HZX4ntubUAAlBzI.jpg","width":1456}],"post_id":"2131883366375215453","post_url":"https://x.com/i/status/2131883366375215453","posted_at":"2026-12-12T22:46:17+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I worry that evaluating whether the latest model poses substantial takeover risk is a bit like evaluating whether there are enemy planes flying over Pearl Harbor. It may be obvious, but by the time the risk is high it’ll be too late https://t.co/yjwrYr7sHu
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/yjwrYr7sHu>
 
