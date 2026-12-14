@@ -196949,6 +196949,21 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2132266957864939520/vid/avc1/1920x1080/RZnFToDOG3uvUfjq.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266957864939520/img/LEZZS2n_z_MKez1n.jpg>
 
+## [@LuminaBench · 2026-12-14T00:13:15+00:00](<https://x.com/i/status/2132267638034169921>)
+
+<!-- radar-post {"author":{"handle":"LuminaBench","id":"1058501423653101574","name":"Lumina"},"kind":"repost","links":["https://t.co/Yb0VH5jVM7"],"media":[{"duration":38.004,"format":"video/mp4","height":1080,"id":"2132267188761382912","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132267188761382912/img/WCbtNjxic6d-rVSO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132267188761382912/vid/avc1/1920x1080/8lUuD3lmugI5Sfhp.mp4","width":1920}],"post_id":"2132267638034169921","post_url":"https://x.com/i/status/2132267638034169921","posted_at":"2026-12-14T00:13:15+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> 🚨 BREAKING: 60 Minutes just asked Dario Amodei if Anthropic has any AI models too dangerous to release. He said "No"
+>
+> The very next second, 60 Minutes cut to Anthropic's own Model 7 report published 24 hours later warning it could go rogue inside their servers https://t.co/Yb0VH5jVM7
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/Yb0VH5jVM7>
+
+**Media** · <https://video.twimg.com/amplify_video/2132267188761382912/vid/avc1/1920x1080/8lUuD3lmugI5Sfhp.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132267188761382912/img/WCbtNjxic6d-rVSO.jpg>
+
 ## [@wfithian · 2026-12-14T00:24:01+00:00](<https://x.com/i/status/2132270350612484257>)
 
 <!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Ananth7e","id":"2062854671828713472","name":"Ananth"},"kind":"original","media":[{"height":766,"id":"2131163253065859072","type":"photo","url":"https://pbs.twimg.com/media/HZNpr_FbQAAHGhC.jpg","width":1600},{"height":771,"id":"2131163259416064000","type":"photo","url":"https://pbs.twimg.com/media/HZNpsWvbsAA1QLl.jpg","width":1600},{"height":1167,"id":"2131163267699765248","type":"photo","url":"https://pbs.twimg.com/media/HZNps1ma8AA785Z.jpg","width":1600},{"height":389,"id":"2131163275450843136","type":"photo","url":"https://pbs.twimg.com/media/HZNptSebAAAMsK1.jpg","width":1600}],"post_id":"2131163282098868597","post_url":"https://x.com/i/status/2131163282098868597","posted_at":"2026-12-10T23:04:56+00:00"},"quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -197775,6 +197790,21 @@
 > San Francisco, CA
 
 **Links** · <https://job-boards.greenhouse.io/anthropic/jobs/5509744008> · <https://t.co/PgXMYQLssa>
+
+## [@TylerMcBrien · 2026-12-14T18:09:01+00:00](<https://x.com/i/status/2132538365363077424>)
+
+<!-- radar-post {"author":{"handle":"TylerMcBrien","id":"388112454","name":"Tyler McBrien"},"kind":"repost","links":["https://t.co/E2YETlK9re"],"media":[{"height":1484,"id":"2132536804351856640","type":"photo","url":"https://pbs.twimg.com/media/HZhK7MXW0AAs8BU.jpg","width":926}],"post_id":"2132538365363077424","post_url":"https://x.com/i/status/2132538365363077424","posted_at":"2026-12-14T18:09:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> NEW: Anthropic just hired former FBI Chief of Staff Jake Hemme to its national security policy team.&#32;
+>
+> Hemme had less than 3 yrs field exp when Kash Patel elevated him to chief of staff—a Senior Executive Service position typically reserved for senior staff w/ many yrs at the FBI https://t.co/E2YETlK9re
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/E2YETlK9re>
+
+**Media** · <https://pbs.twimg.com/media/HZhK7MXW0AAs8BU.jpg>
 
 ## [@Cyrusmax519 · 2026-12-14T18:21:31+00:00](<https://x.com/i/status/2132541511665610921>)
 
