@@ -184256,7 +184256,7 @@
 
 ## [@leomschwartz · 2026-12-07T20:59:37+00:00](<https://x.com/i/status/2130044583853674718>)
 
-<!-- radar-post {"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"repost","link_card":{"title":"A White House ‘Void’ on AI and Cyber Policy After Staff Upheavals","url":"https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"},"links":["https://t.co/3UvLybH7a4","https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"],"post_id":"2130044583853674718","post_url":"https://x.com/i/status/2130044583853674718","posted_at":"2026-12-07T20:59:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"original","links":["https://t.co/3UvLybH7a4","https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"],"media":[{"height":1076,"id":"2129971491278094336","type":"photo","url":"https://pbs.twimg.com/media/HY8tyUdXAAAWkB9.png","width":1590}],"post_id":"2129972312527057310","post_url":"https://x.com/i/status/2129972312527057310","posted_at":"2026-12-07T16:12:26+00:00"},"quotes":"https://x.com/i/status/2129972312527057310","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"repost","link_card":{"title":"White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals","url":"https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"},"links":["https://t.co/3UvLybH7a4","https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"],"post_id":"2130044583853674718","post_url":"https://x.com/i/status/2130044583853674718","posted_at":"2026-12-07T20:59:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"original","links":["https://t.co/3UvLybH7a4","https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals"],"media":[{"height":1076,"id":"2129971491278094336","type":"photo","url":"https://pbs.twimg.com/media/HY8tyUdXAAAWkB9.png","width":1590}],"post_id":"2129972312527057310","post_url":"https://x.com/i/status/2129972312527057310","posted_at":"2026-12-07T16:12:26+00:00"},"quotes":"https://x.com/i/status/2129972312527057310","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > Scoop from my story today: The launch of the latest OpenAI models, GPT 6.2 Astra and Sol—which came out on Nov. 17—was delayed by around a week by the government office tasked with reviewing models before their public release.&#32;
@@ -184271,7 +184271,7 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
-**A White House ‘Void’ on AI and Cyber Policy After Staff Upheavals**
+**White House Moves to Fill ‘Void’ on AI and Cyber Policy After Staff Upheavals**
 
 <!-- radar-text link_card.description -->
 > For the past eight months, as the Trump administration grappled with the implications of advancing AI models, then–Chief of Staff Susie Wiles was the White House’s undisputed AI wrangler. Wiles...
