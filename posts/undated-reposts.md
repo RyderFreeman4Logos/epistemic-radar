@@ -196881,6 +196881,45 @@
 
 **Links** · <https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter> · <https://t.co/GimVd1XFFH>
 
+## [@guyingjie129 · 2026-12-14T05:47:46+00:00](<https://x.com/i/status/2132351821733904633>)
+
+<!-- radar-post {"author":{"handle":"guyingjie129","id":"917636957861056513","name":"工业聚"},"kind":"repost","post_id":"2132351821733904633","post_url":"https://x.com/i/status/2132351821733904633","posted_at":"2026-12-14T05:47:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MaoXuuwux","id":"2093950063252852736","name":"沈清野&Selena"},"kind":"original","media":[{"duration":96.06,"format":"video/mp4","height":960,"id":"2132167309875609600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132167309875609600/img/_cKgZzhyVzkbzj6O.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132167309875609600/vid/avc1/1920x960/LsV4WuMTryWfoVbT.mp4","width":1920},{"height":972,"id":"2132167309800185856","type":"photo","url":"https://pbs.twimg.com/media/HZb63x5XIAA4fKX.jpg","width":619}],"post_id":"2132241659639505010","post_url":"https://x.com/i/status/2132241659639505010","posted_at":"2026-12-13T22:30:01+00:00"},"quotes":"https://x.com/i/status/2132241659639505010","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 完全不是那么回事儿，冯骥平时 AI 大概用得少，自己位置太高，很多活儿不用自己做。所以对 one-shot prompting 出来的视频震惊瘫坐。
+>
+> 并且，仍然犯了【AI vs 人】的人机竞争叙事，而不是【AI+你】vs 【AI+其他人】的人际竞争叙事。
+>
+> 就这个视频而言，无预期、无要求咋看两眼，相当精美。但你看3遍你开始发现很多粗制滥造的接缝和细节上的各种问题，比如音乐和画面切换存在突兀的快切/黑幕做转场。
+>
+> 比如场次设计没有形成清晰的层次的脉络，先画了个单帧的鸟，紧接着应当是多帧不同姿态的鸟的分时间隔切换形成鸟的行走，但实际上单帧鸟直接走起来，走了两步，又莫名其妙被封印到纸上开始多帧切换，然后又莫名其妙被定格以染色，然后再莫名其妙从黑白 2d 变彩色 3d 硬切。
+>
+> 总的来说，缺乏连贯的策划和设计意图的维持，是由割裂的几个桥段在接缝时用 AI 惯常的障眼法迷惑观众。
+>
+> 粗制滥造的爆米花电影式 AI Slop，为了写这段文字我看了5遍，已经产生恶心不适的感觉。
+>
+> 总的来说，冯骥已经过了创造的阶段，进入评点江山的状态，但投入研究时间和耐心都不够，少不了一惊一乍、武断、过度反应、断言大于自身经验基础等问题。
+>
+> 要改掉这个问题，冯骥只需要别停下来，别停在 one-shot，自己沉浸下去，跟 AI 互动100轮次，把视频打磨到新的质感和境界。那时候，他自己会看到人参与之后带来的新的飞跃。
+>
+> 未必体现在每个局部都更精美上，但一定体现在多个局部组成的更大整体之间，面向人的审美和叙事流畅性的和谐和适配上。
+>
+> 不要沉迷于 AI 给的处处局部最优，但整体质感差的 Slop 产物上。
+
+**Quote** · <https://x.com/i/status/2132241659639505010>
+
+**Reposted by** @dotey · repost time unknown
+
+**Quoted post** · @MaoXuuwux
+
+<!-- radar-text quote_post.text -->
+> 《黑神话：悟空》制作人冯骥放出一段动画短片《差一点》。他说这是 GPT-6.3 Astra 花 53 分钟一次性生成的：没用任何外部文生视频工具，AI 自己写代码、操作 3D 软件 Blender 做出三维动画，再配上原创音乐。全程他没给反馈，也没改过。
+> 冯骥说，看 AI 自己干活的过程都是降维打击，自己大脑皮层那点褶皱都被熨平了。
+> 他还说，指望靠 AI 获得自己原本没有的长期竞争力，基本属于幻觉，因为厉害的是 AI，不是敲回车的人。
+> 动画师熬几个通宵做的活，AI 53 分钟交片了。
+
+**Media** · <https://video.twimg.com/amplify_video/2132167309875609600/vid/avc1/1920x960/LsV4WuMTryWfoVbT.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132167309875609600/img/_cKgZzhyVzkbzj6O.jpg> · <https://pbs.twimg.com/media/HZb63x5XIAA4fKX.jpg>
+
 ## [@FrostForger · 2026-12-14T06:15:24+00:00](<https://x.com/i/status/2132358777055666280>)
 
 <!-- radar-post {"author":{"handle":"FrostForger","id":"252727643","name":"Frosty40"},"kind":"repost","links":["https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling","https://t.co/Ge6bCGEFwJ","https://t.co/tR8SXCU48Y"],"media":[{"height":1024,"id":"2132358404651753472","type":"photo","url":"https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg","width":1024}],"post_id":"2132358777055666280","post_url":"https://x.com/i/status/2132358777055666280","posted_at":"2026-12-14T06:15:24+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
