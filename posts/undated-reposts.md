@@ -195213,6 +195213,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZXLX4pWQAALlm7.jpg>
 
+## [@marcportermagee · 2026-12-12T19:31:05+00:00](<https://x.com/i/status/2131834241738756289>)
+
+<!-- radar-post {"author":{"handle":"marcportermagee","id":"23702106","name":"Marc Porter Magee 🎓"},"kind":"repost","links":["https://t.co/WWEBJ7oeya"],"media":[{"height":1229,"id":"2131834237565214721","type":"photo","url":"https://pbs.twimg.com/media/HZXL8bIXIAEltXZ.jpg","width":1152}],"post_id":"2131834241738756289","post_url":"https://x.com/i/status/2131834241738756289","posted_at":"2026-12-12T19:31:05+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> This puts AI’s progress on math in perspective. Can’t imagine what next year will bring. https://t.co/WWEBJ7oeya
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/WWEBJ7oeya>
+
+**Media** · <https://pbs.twimg.com/media/HZXL8bIXIAEltXZ.jpg>
+
 ## [@Savsays · 2026-12-12T19:31:12+00:00](<https://x.com/i/status/2131834271191241170>)
 
 <!-- radar-post {"author":{"handle":"Savsays","id":"971841850695979010","name":"Savanah Hernandez"},"kind":"repost","links":["https://t.co/VVIPbrgmtD"],"media":[{"duration":21.7,"format":"video/mp4","height":1080,"id":"2131834127863439360","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131834127863439360/img/peSMqglwKMWVP8Vz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131834127863439360/vid/avc1/1920x1080/qj85FtJpOjJ9ne7A.mp4","width":1920}],"post_id":"2131834271191241170","post_url":"https://x.com/i/status/2131834271191241170","posted_at":"2026-12-12T19:31:12+00:00","repost_time":null,"reposted_by":[{"handle":"snowboat84","id":"863762478668414976","name":"snowboat"}]} -->
@@ -196177,12 +196190,12 @@
 
 ## [@ElliottThornley · 2026-12-13T15:28:35+00:00](<https://x.com/i/status/2132135603835920485>)
 
-<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","links":["https://t.co/6lGGsNNofg"],"media":[{"height":655,"id":"2132135012602429440","type":"photo","url":"https://pbs.twimg.com/media/HZbdf1dXQAAQcNI.jpg","width":912}],"post_id":"2132135603835920485","post_url":"https://x.com/i/status/2132135603835920485","posted_at":"2026-12-13T15:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Roose says "people from all of these labs... often deflate their P(dooms) when they go out in public." https://t.co/6lGGsNNofg
 
-**Reposted by** @AISafetyMemes, @_NathanCalvin · repost time unknown
+**Reposted by** @AISafetyMemes, @DKokotajlo, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/6lGGsNNofg>
 
