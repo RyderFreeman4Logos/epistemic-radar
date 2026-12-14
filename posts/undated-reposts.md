@@ -196501,6 +196501,25 @@
 >
 > This is going to be a challenge
 
+## [@CAOWENBOUS · 2026-12-13T20:33:38+00:00](<https://x.com/i/status/2132212371477430769>)
+
+<!-- radar-post {"author":{"handle":"CAOWENBOUS","id":"3163370305","name":"曹文博"},"kind":"repost","links":["https://t.co/rJwg6cOupS"],"media":[{"duration":272.205,"format":"video/mp4","height":1080,"id":"2132212043185049600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132212043185049600/img/mf1voM3S-SmrhFY6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132212043185049600/vid/avc1/1920x1080/sdJtE8w0k8ndwS-e.mp4","width":1920}],"post_id":"2132212371477430769","post_url":"https://x.com/i/status/2132212371477430769","posted_at":"2026-12-13T20:33:38+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 习近平又来美国了，这次去迈阿密参加APEC
+> 再次发布《自由之光》
+> 歌词就是我要对你说的话！
+> 也是中国百姓对你说的话！
+> 更是文明世界对你说的话！
+>
+> 望你主动卸任，民主改革，宪政治国！ https://t.co/rJwg6cOupS
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/rJwg6cOupS>
+
+**Media** · <https://video.twimg.com/amplify_video/2132212043185049600/vid/avc1/1920x1080/sdJtE8w0k8ndwS-e.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132212043185049600/img/mf1voM3S-SmrhFY6.jpg>
+
 ## [@ylecun · 2026-12-13T20:36:01+00:00](<https://x.com/i/status/2132212969824227661>)
 
 <!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2132212969824227661","post_url":"https://x.com/i/status/2132212969824227661","posted_at":"2026-12-13T20:36:01+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -196808,7 +196827,7 @@
 
 ## [@JayHe748646 · 2026-12-14T04:15:37+00:00](<https://x.com/i/status/2132328631196160007>)
 
-<!-- radar-post {"author":{"handle":"JayHe748646","id":"1896849628341075968","name":"Junzhe (JJ) He"},"kind":"repost","post_id":"2132328631196160007","post_url":"https://x.com/i/status/2132328631196160007","posted_at":"2026-12-14T04:15:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSunok47","id":"2077040132079915008","name":"Junhan Sun"},"kind":"original","post_id":"2132123317746499813","post_url":"https://x.com/i/status/2132123317746499813","posted_at":"2026-12-13T14:39:46+00:00"},"quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"JayHe748646","id":"1896849628341075968","name":"Junzhe (JJ) He"},"kind":"repost","post_id":"2132328631196160007","post_url":"https://x.com/i/status/2132328631196160007","posted_at":"2026-12-14T04:15:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > For those who haven’t read the relevant papers, here’s a quick breakdown of INTACT + SADL:
@@ -196826,13 +196845,6 @@
 **Quote** · <https://x.com/i/status/2132123317746499813>
 
 **Reposted by** @TaNGSoFT · repost time unknown
-
-**Quoted post** · @DavidSunok47
-
-<!-- radar-text quote_post.text -->
-> I’ve completely solved JEPA.
-> A new era—the multimodal era—is coming.
-> I will open-source it.
 
 ## [@FrostForger · 2026-12-14T06:15:24+00:00](<https://x.com/i/status/2132358777055666280>)
 
