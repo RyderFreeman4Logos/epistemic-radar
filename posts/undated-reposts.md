@@ -195215,12 +195215,12 @@
 
 ## [@marcportermagee · 2026-12-12T19:31:05+00:00](<https://x.com/i/status/2131834241738756289>)
 
-<!-- radar-post {"author":{"handle":"marcportermagee","id":"23702106","name":"Marc Porter Magee 🎓"},"kind":"repost","links":["https://t.co/WWEBJ7oeya"],"media":[{"height":1229,"id":"2131834237565214721","type":"photo","url":"https://pbs.twimg.com/media/HZXL8bIXIAEltXZ.jpg","width":1152}],"post_id":"2131834241738756289","post_url":"https://x.com/i/status/2131834241738756289","posted_at":"2026-12-12T19:31:05+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"marcportermagee","id":"23702106","name":"Marc Porter Magee 🎓"},"kind":"repost","links":["https://t.co/WWEBJ7oeya"],"media":[{"height":1229,"id":"2131834237565214721","type":"photo","url":"https://pbs.twimg.com/media/HZXL8bIXIAEltXZ.jpg","width":1152}],"post_id":"2131834241738756289","post_url":"https://x.com/i/status/2131834241738756289","posted_at":"2026-12-12T19:31:05+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > This puts AI’s progress on math in perspective. Can’t imagine what next year will bring. https://t.co/WWEBJ7oeya
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @AISafetyMemes, @DKokotajlo · repost time unknown
 
 **Links** · <https://t.co/WWEBJ7oeya>
 
@@ -196452,6 +196452,21 @@
 **Links** · <https://t.co/vUpmrksTDp>
 
 **Media** · <https://pbs.twimg.com/media/HZcH0tIWMAAusfL.jpg>
+
+## [@AndrewCurran_ · 2026-12-13T19:03:11+00:00](<https://x.com/i/status/2132189610436600182>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/swSbz1Dy4b"],"media":[{"height":784,"id":"2132189606926032896","type":"photo","url":"https://pbs.twimg.com/media/HZcPJpKbIAAeojw.jpg","width":1080}],"post_id":"2132189610436600182","post_url":"https://x.com/i/status/2132189610436600182","posted_at":"2026-12-13T19:03:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> The intelligence explosion has begun, and once it reaches your field, seemingly intractable problems will be solved in exactly this way: by alien minds taking strange, hidden paths that no human would ever have seen, and none could ever have traversed. This is the future. https://t.co/swSbz1Dy4b
+
+**Quote** · <https://x.com/i/status/2132028542888071474>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/swSbz1Dy4b>
+
+**Media** · <https://pbs.twimg.com/media/HZcPJpKbIAAeojw.jpg>
 
 ## [@mattyglesias · 2026-12-13T19:08:06+00:00](<https://x.com/i/status/2132190844425736526>)
 
