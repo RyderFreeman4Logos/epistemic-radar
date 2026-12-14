@@ -196834,6 +196834,21 @@
 > A new era—the multimodal era—is coming.
 > I will open-source it.
 
+## [@FrostForger · 2026-12-14T06:15:24+00:00](<https://x.com/i/status/2132358777055666280>)
+
+<!-- radar-post {"author":{"handle":"FrostForger","id":"252727643","name":"Frosty40"},"kind":"repost","links":["https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling","https://t.co/Ge6bCGEFwJ","https://t.co/tR8SXCU48Y"],"media":[{"height":1024,"id":"2132358404651753472","type":"photo","url":"https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg","width":1024}],"post_id":"2132358777055666280","post_url":"https://x.com/i/status/2132358777055666280","posted_at":"2026-12-14T06:15:24+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> My @whitecircle FT entry. ty and &amp;lt;3 details below.&#32;
+>
+> 🤗https://t.co/tR8SXCU48Y https://t.co/Ge6bCGEFwJ
+
+**Reposted by** @SpaceTimeViking · repost time unknown
+
+**Links** · <https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling> · <https://t.co/Ge6bCGEFwJ> · <https://t.co/tR8SXCU48Y>
+
+**Media** · <https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
