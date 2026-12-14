@@ -196757,6 +196757,15 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@Kalshi · 2026-12-13T22:44:00+00:00](<https://x.com/i/status/2132245177737855467>)
+
+<!-- radar-post {"author":{"handle":"Kalshi","id":"1071484733543079936","name":"Kalshi"},"kind":"repost","post_id":"2132245177737855467","post_url":"https://x.com/i/status/2132245177737855467","posted_at":"2026-12-13T22:44:00+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> JUST IN: Biden’s Commerce Secretary says Nvidia should sell chips to China, claiming a "dishwasher" chip is not the most sophisticated AI chip
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@bebuu_ai · 2026-12-13T22:45:00+00:00](<https://x.com/i/status/2132245429672927303>)
 
 <!-- radar-post {"author":{"handle":"bebuu_ai","id":"1963124452390297600","name":"bebu"},"kind":"repost","media":[{"height":800,"id":"2132148575140515841","type":"photo","url":"https://pbs.twimg.com/media/HZbp1R2bEAE_DeQ.jpg","width":1680}],"post_id":"2132245429672927303","post_url":"https://x.com/i/status/2132245429672927303","posted_at":"2026-12-13T22:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -197324,7 +197333,7 @@
 
 ## [@SenatorBanks · 2026-12-14T15:44:19+00:00](<https://x.com/i/status/2132501949731746274>)
 
-<!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > America must lead the world in frontier models and stay ahead of emerging threats in areas like cybersecurity. This requires transparency into our best frontier model companies.
@@ -197335,7 +197344,7 @@
 >
 > https://t.co/mA33SZ5u1M
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @EthanJPerez · repost time unknown
 
 **Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models**
 
