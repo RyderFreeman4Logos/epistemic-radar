@@ -197962,6 +197962,18 @@
 
 **Media** · <https://pbs.twimg.com/media/HZg1o2mbQAArLmA.jpg>
 
+## [@tobyordoxford · 2026-12-14T17:42:45+00:00](<https://x.com/i/status/2132531754997002388>)
+
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","media":[{"height":594,"id":"2132525613420322816","type":"photo","url":"https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png","width":1394}],"post_id":"2132531754997002388","post_url":"https://x.com/i/status/2132531754997002388","posted_at":"2026-12-14T17:42:45+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> This TIME profile paints a deeply concerning picture of Amodei and Kaplan being overconfident in their ability to keep powerful AI aligned with human values.
+> They are smart people, but the stakes of what they are attempting are unparalleled. They are risking our entire future, so should be terrified about the possibility of it going catastrophically wrong. If the people working on aligning Anthropic's own AIs are telling them it is not on track, they need to take this very seriously.
+
+**Reposted by** @eli_lifland · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png>
+
 ## [@realSharonZhou · 2026-12-14T17:55:08+00:00](<https://x.com/i/status/2132534869045772659>)
 
 <!-- radar-post {"author":{"handle":"realSharonZhou","id":"796109256000843776","name":"Sharon Zhou"},"kind":"repost","link_card":{"title":"Staff+ Research Engineer, RL Data","url":"https://job-boards.greenhouse.io/anthropic/jobs/5509744008"},"links":["https://job-boards.greenhouse.io/anthropic/jobs/5509744008","https://t.co/PgXMYQLssa"],"post_id":"2132534869045772659","post_url":"https://x.com/i/status/2132534869045772659","posted_at":"2026-12-14T17:55:08+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
