@@ -110,6 +110,7 @@ retry state and DA09 working snapshots stay with the producer.
 Install `systemd/epistemic-radar-corpus.timer` in the user systemd directory.
 It waits two minutes after each publish run finishes before starting the next
 one. Each run commits changed archive files and pushes unpublished commits.
+A cold replay has a 15-minute limit within the 20-minute systemd start timeout.
 The publisher replaces only changed files. After verifying the remote commit,
 it asks Git to pack loose objects in the private local checkout when the
 count reaches 512. Git drops redundant loose copies on a later maintenance
@@ -144,3 +145,30 @@ Exports are prepared in a temporary directory. If the export fails, the
 publisher keeps the previously committed files. Earlier DA09 reports remain
 readable at their pinned Git commits. Historical DA09 data remains in Git
 history after the switch to `posts/`.
+
+## Offline reply context
+
+The compact publisher uses `--reply-store` in the private sibling directory
+`~/.local/state/epistemic-radar/replies/`. Keep this directory with the
+collector archive when backing it up. Keep it outside the Git checkout.
+The read-only resolver follows known parent edges, checks local Fx observation
+IDs against the requested status and verifies the bytes against their CAS
+digests. New lookups are bounded to 96 IDs or five seconds per run. Misses
+are eligible again after six hours. The small `references.json` index retains
+successful digest/size pairs across exports. A damaged referenced blob fails
+the export before publication. No additional network poller is needed.
+
+Explicitly recovered public Fx status responses go in `pins/<sha256>.json`
+under this directory, with the digest computed over the exact response bytes.
+Verify the requested ID and public author before placing the file atomically.
+The exporter checks the digest, public flag, author scope and local date. Only
+a watched author with a verified timeline identity can contribute a dated
+row. An off-list status is only available along a linked edge. The disposable
+replay checkpoint excludes these inputs. Changes to the approved actor set
+or start dates invalidate that checkpoint. The original responses, cursors
+and previous Git revisions remain intact.
+
+Read a chain locally with `python3 -m tools.reply_chain URL --posts posts`.
+A missing ancestor returns 1. Cycles, repeated bodies with the same ID,
+invalid metadata and checksum failures are errors. Follow links beyond the
+32-level Markdown embedding limit when another dated or quoted copy exists.

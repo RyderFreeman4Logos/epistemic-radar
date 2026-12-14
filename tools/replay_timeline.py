@@ -64,10 +64,10 @@ def record(row, actor, page_hash, index, start=START):
     if day < start:
         return None
     item.update(kind="original", posted_at=posted.isoformat())
-    reply = row.get("replying_to")
+    reply = reply_id(row)
     quote = row.get("quote")
-    if isinstance(reply, dict) and numeric_id(reply.get("status")):
-        item.update(kind="reply", reply_to=f"https://x.com/i/status/{reply['status']}")
+    if reply:
+        item.update(kind="reply", reply_to=post_url(reply))
     if isinstance(quote, dict) and numeric_id(quote.get("id")):
         if item["kind"] == "original":
             item["kind"] = "quote"
@@ -289,6 +289,12 @@ def public_article(value):
     return article
 
 
+def reply_id(row):
+    parent = link_id(obj(row.get("replying_to")), "status")
+    alternate = row.get("replying_to_status")
+    return parent or (alternate if numeric_id(alternate) else None)
+
+
 def compact_post(row, identity):
     plain = obj(row.get("raw_text"))
     body = source_text(plain.get("text")) or source_text(row.get("text"))
@@ -296,7 +302,7 @@ def compact_post(row, identity):
     posted = datetime.fromtimestamp(stamp, timezone.utc).isoformat() if type(stamp) is int and 0 <= stamp < 4_102_444_800 else None
     result = {"post_id": identity, "post_url": post_url(identity), "author": profile(obj(row.get("author"))),
               "posted_at": posted, "kind": "original", "text": body}
-    reply = link_id(obj(row.get("replying_to")), "status")
+    reply = reply_id(row)
     if reply and reply != identity:
         result.update(kind="reply", reply_to=post_url(reply))
     quote = link_id(obj(row.get("quote")), "id")
@@ -336,11 +342,31 @@ def detail_rank(value):
     return text, len(value), json.dumps(value, sort_keys=True)
 
 
+def merge_attachments(previous, selected):
+    if selected.get("media") and previous.get("media") != selected["media"]:
+        # Different observations may expose different attachments or alt text.
+        # Only collapse exact duplicates, preserving distinct URLs and metadata.
+        if not previous.get("media"):
+            previous["media"] = selected["media"]
+        else:
+            variants = {json.dumps(m, sort_keys=True): m for m in previous["media"] + selected["media"]}
+            previous["media"] = [variants[k] for k in sorted(variants)]
+    if "links" in selected:
+        previous["links"] = sorted(set(previous.get("links", ())) | set(selected["links"]))
+
+
 def merge_post(previous, selected):
     if previous is None or previous == selected:
         return selected
     previous["text"] = max((previous["text"], selected["text"]), key=lambda text: (len(text or ""), text or ""))
-    for field in ("author", "article", "media", "link_card"):
+    merge_attachments(previous, selected)
+    if "article" in selected:
+        article = previous.setdefault("article", {})
+        merge_attachments(article, selected["article"])
+        for key, value in selected["article"].items():
+            if key not in ("links", "media"):
+                article[key] = max(article.get(key, ""), value, key=lambda text: (len(text), text))
+    for field in ("author", "link_card"):
         if field not in previous and field in selected:
             previous[field] = selected[field]
         elif field in previous and field in selected and previous[field] != selected[field]:
@@ -348,8 +374,6 @@ def merge_post(previous, selected):
     for field in ("posted_at", "reply_to", "quotes", "thread_root"):
         if field in selected and selected[field] is not None:
             previous[field] = min(previous.get(field) or selected[field], selected[field])
-    if "links" in selected:
-        previous["links"] = sorted(set(previous.get("links", ())) | set(selected["links"]))
     previous["kind"] = "reply" if "reply_to" in previous else "quote" if "quotes" in previous else "original"
     return previous
 
@@ -368,7 +392,7 @@ def collect_post(row, posts, protected):
         row = obj(row.get("quote"))
 
 
-def contextual_post(post, posts, canonical, embedded):
+def contextual_post(post, posts, canonical, embedded, depth=0):
     result = post.copy()
     for link, state in (("reply_to", "reply_context"), ("thread_root", "thread_context"), ("quotes", "quote_context")):
         if link not in result:
@@ -379,12 +403,13 @@ def contextual_post(post, posts, canonical, embedded):
             result[state] = "link_only"
         elif identity in canonical:
             result[state] = "archived"
-        elif identity in embedded and link == "quotes":
+        elif identity in embedded and link != "thread_root":
             result[state] = "inline_elsewhere"
-        elif link == "quotes":
+        elif link != "thread_root" and depth < 32:
             embedded.add(identity)
             result[state] = "inline"
-            result["quote_post"] = contextual_post(target, posts, canonical, embedded)
+            field = "quote_post" if link == "quotes" else "reply_post"
+            result[field] = contextual_post(target, posts, canonical, embedded, depth + 1)
         else:
             result[state] = "link_only"
     return result
@@ -472,7 +497,7 @@ def save_checkpoint(path, version, pages, posts, dated, reposts, protected):
         print("Replay checkpoint unavailable. Full replay remains available.", file=sys.stderr)
 
 
-def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
+def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_store=None):
     starts = watch_starts(watch_keys, START)
     if not starts:
         raise ValueError("missing approved watch keys")
@@ -481,7 +506,16 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
     if checkpoint is not None and (not compact or checkpoint.resolve().is_relative_to(output.resolve())):
         raise ValueError("keep the compact replay checkpoint outside the output directory")
     pages, coverage = read_pages(archive, starts, today, coverage=compact)
+    approved = {}
+    if compact:
+        for account, _, _, since in pages:
+            if numeric_id(account):
+                start = date.fromisoformat(since)
+                approved[account] = min(start, approved.get(account, start))
     version = replay_version(today) if checkpoint is not None else None
+    if version is not None:
+        # A new actor can make a reply on an already parsed page eligible.
+        version.append(sorted([[k, v.isoformat()] for k, v in approved.items()]))
     start = min(START, *starts.values())
     days = {(start + timedelta(days=i)).isoformat(): {} for i in range((today - start).days + 1)}
     cached, posts, dated, reposts, protected = load_checkpoint(checkpoint, pages, version)
@@ -502,8 +536,22 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
             continue
         accounts.add(actor)
         account_start = date.fromisoformat(account_start)
+        contextual = {}
+        parents = []
         for index, row in enumerate(rows):
             parsed = record(row, actor, page_hash, index, account_start)
+            # Fx can return a watched author's reply on another account's page.
+            # The page still counts only for its original owner. Untargeted
+            # authors are usable only through a reachable parent edge.
+            if compact and parsed is None and isinstance(row, dict) and row.get("reposted_by") is None:
+                author = obj(row.get("author"))
+                actual = author.get("id")
+                if (actual != actor and numeric_id(actual) and numeric_id(row.get("id"))
+                        and row.get("type") in ("status", "tweet") and author.get("protected") is False):
+                    if actual in approved:
+                        parsed = record(row, actual, page_hash, index, approved[actual])
+                    if parsed is None and actual not in approved:
+                        contextual[row["id"]] = row
             if parsed is None:
                 continue
             day, item = parsed
@@ -512,6 +560,8 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
             if compact:
                 identity = row["id"]
                 collect_post(row, posts, protected)
+                if "reply_to" in posts.get(identity, {}):
+                    parents.append(posts[identity]["reply_to"].rsplit("/", 1)[-1])
                 if day is None:
                     identity_fields = profile(row["reposted_by"])
                     actors = reposts.setdefault(identity, {})
@@ -525,10 +575,29 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
 
+        while parents and contextual:
+            parent = contextual.pop(parents.pop(), None)
+            if parent:
+                collect_post(parent, posts, protected)
+                if ancestor := reply_id(parent):
+                    parents.append(ancestor)
+
     if not accounts:
         raise ValueError("no approved, verified timeline pages")
     if compact and excluded:
         raise ValueError(f"cannot refresh compact archive with {excluded} unreadable timeline pages")
+    if reply_store is not None:
+        if not compact or reply_store.resolve().is_relative_to(output.resolve()):
+            raise ValueError("keep public reply inputs outside the compact archive")
+        if __package__:
+            from .reply_context import enrich
+        else:
+            from reply_context import enrich
+        # Keep the timeline checkpoint independent of every supplemental input.
+        if checkpoint is not None and len(cached) != len(pages):
+            save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
+        checked = enrich(archive, reply_store, pages, days, posts, dated, reposts, protected)
+        print(f"Checked {checked} local reply references", file=sys.stderr)
     undated = compact_rows(days, posts, dated, reposts, protected) if compact else [reposts[key] for key in sorted(reposts)]
     output.mkdir(parents=True, exist_ok=True)
     catalog = {
@@ -564,7 +633,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None):
         catalog.update(verified_account_pages=len(pages) - excluded, excluded_account_pages=excluded)
     write_json(output / "catalog.json", catalog)
     if checkpoint is not None:
-        if len(cached) != len(pages):
+        if reply_store is None and len(cached) != len(pages):
             save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
         print(f"Checked {len(pages)} pages, reused {len(cached)} parsed pages", file=sys.stderr)
     undated_label = "records" if compact else "observations"
@@ -578,7 +647,8 @@ if __name__ == "__main__":
     parser.add_argument("--watch-keys", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--compact", action="store_true", help="write searchable Markdown for public posts")
+    parser.add_argument("--reply-store", type=Path, help="private status inputs and retained reply references")
     parser.add_argument("--checkpoint-dir", type=Path, help="private directory for the compact replay checkpoint")
     args = parser.parse_args()
     checkpoint = args.checkpoint_dir / "publish.replay.gz" if args.checkpoint_dir else None
-    run(args.archive, args.watch_keys, args.output, compact=args.compact, checkpoint=checkpoint)
+    run(args.archive, args.watch_keys, args.output, compact=args.compact, checkpoint=checkpoint, reply_store=args.reply_store)

@@ -135,8 +135,13 @@ class TimelineReplayTest(unittest.TestCase):
             subset = export(pages[:1], folder / "initial", cache)
             self.assertNotEqual(subset, files)
             with patch.object(replay_timeline, "load_page", wraps=load_page) as parse:
-                self.assertEqual(export(list(reversed(pages)), folder / "incremental", cache), files)
+                # A newly approved actor can promote a reply from an older
+                # page. Revisit that page once when the actor scope changes.
+                export(pages[:2], folder / "expanded", cache)
                 self.assertEqual(parse.call_count, 2)
+            with patch.object(replay_timeline, "load_page", wraps=load_page) as parse:
+                self.assertEqual(export(list(reversed(pages)), folder / "incremental", cache), files)
+                self.assertEqual(parse.call_count, 1)
             self.assertEqual(cache.stat().st_mode & 0o777, 0o600)
             with patch.object(replay_timeline, "load_page", side_effect=AssertionError):
                 self.assertEqual(export(pages, folder / "repeat", cache), files)

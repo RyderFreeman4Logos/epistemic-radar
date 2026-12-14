@@ -71,6 +71,12 @@ def render_post(post, lines, path=""):
         links_section("Article links", article.get("links"), lines)
         links_section("Article media", media_urls(article.get("media", [])), lines)
         row["article"] = article
+    if "reply_post" in row:
+        parent = row["reply_post"]
+        author = single_line(author_label(parent["author"]))
+        timestamp = parent["posted_at"] or "post time unknown"
+        lines.extend([f"**Reply context** · {author} · {timestamp} · <{parent['post_url']}>", ""])
+        row["reply_post"] = render_post(parent, lines, path + "reply_post.")
     if "quote_post" in row:
         quote = row["quote_post"]
         lines.extend([f"**Quoted post** · {single_line(author_label(quote['author']))}", ""])
