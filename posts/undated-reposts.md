@@ -195847,6 +195847,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HZaak8eaQAAToi7.jpg>
 
+## [@dummerspast39 · 2026-12-13T11:01:01+00:00](<https://x.com/i/status/2132068267481075890>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":1200,"id":"2132068189685051392","type":"photo","url":"https://pbs.twimg.com/media/HZaguOsWcAAMv34.jpg","width":1200},{"height":1200,"id":"2132068227962265600","type":"photo","url":"https://pbs.twimg.com/media/HZagwdSWYAAsJP0.jpg","width":1200},{"height":1200,"id":"2132068247247650816","type":"photo","url":"https://pbs.twimg.com/media/HZagxlIWAAAo1jo.jpg","width":1200}],"post_id":"2132068267481075890","post_url":"https://x.com/i/status/2132068267481075890","posted_at":"2026-12-13T11:01:01+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: A physicist spent under $100 on AI and caught top Alzheimer's research labs recycling images across published papers.
+>
+> One lab published a grey image of an untreated brain. Years later they rotated it and turned it green. It was now a treated brain, and the paper's main evidence. In another lab, the exact same sample came from an elderly woman in one paper and a man in another. A third lab copy-pasted the exact same graph from a mouse experiment for two completely different drugs.
+>
+> Peer review caught none of it. Even the guy who ran US government Alzheimer's research was caught with dozens of retracted papers. More than half of the core research drug trials are built on sits within two citations of retracted or flagged work.
+>
+> Casey Handmer ran this on his own computer and could only check the half of papers with public image files. The NIH spends $124 every second on Alzheimer's research. AI is about to audit all of science.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZaguOsWcAAMv34.jpg> · <https://pbs.twimg.com/media/HZagwdSWYAAsJP0.jpg> · <https://pbs.twimg.com/media/HZagxlIWAAAo1jo.jpg>
+
 ## [@0xSero · 2026-12-13T11:04:33+00:00](<https://x.com/i/status/2132069155604181080>)
 
 <!-- radar-post {"author":{"handle":"0xSero","id":"1341331548566654977","name":"0xSero"},"kind":"repost","links":["https://t.co/OG2XWxFrkP"],"media":[{"height":1441,"id":"2132069148511305728","type":"photo","url":"https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg","width":2048}],"post_id":"2132069155604181080","post_url":"https://x.com/i/status/2132069155604181080","posted_at":"2026-12-13T11:04:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -195912,6 +195929,17 @@
 **Links** · <https://t.co/FOSW9uanga>
 
 **Media** · <https://pbs.twimg.com/media/HZbLIJYawAAImSw.png> · <https://pbs.twimg.com/media/HZbLoYibwAARkdg.png>
+
+## [@luckeyfaraday · 2026-12-13T14:59:00+00:00](<https://x.com/i/status/2132128156597498347>)
+
+<!-- radar-post {"author":{"handle":"luckeyfaraday","id":"1759146658191790080","name":"Luckey Faraday"},"kind":"repost","post_id":"2132128156597498347","post_url":"https://x.com/i/status/2132128156597498347","posted_at":"2026-12-13T14:59:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> I find it hilarious that people are worried about AI making us intellectually lazy.
+>
+> I’ve asked AI more questions about physics, biology, economics and the universe in the last year than I asked my teachers throughout my entire education.
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@AmrTawfik160 · 2026-12-13T15:15:28+00:00](<https://x.com/i/status/2132132302972932387>)
 
@@ -196134,6 +196162,42 @@
 > 开源社区和infra团队给harness团队擦屁股；infra团队给算法团队擦屁股。
 
 **Quote** · <https://x.com/i/status/2131781855469002956>
+
+## [@bebuu_ai · 2026-12-13T22:45:00+00:00](<https://x.com/i/status/2132245429672927303>)
+
+<!-- radar-post {"author":{"handle":"bebuu_ai","id":"1963124452390297600","name":"bebu"},"kind":"repost","media":[{"height":800,"id":"2132148575140515841","type":"photo","url":"https://pbs.twimg.com/media/HZbp1R2bEAE_DeQ.jpg","width":1680}],"post_id":"2132245429672927303","post_url":"https://x.com/i/status/2132245429672927303","posted_at":"2026-12-13T22:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> NVIDIA just made local LLMs 3.65x faster, with ZERO quality loss and NO draft model.
+>
+> 1,016 tokens/sec on qwen 3.8 27B codin. Read that again. 🤯
+>
+> They just open-sourced SoloSpec weights on Hugging Face for Qwen3.8-27B,
+>  Nemotron-3.5-Lightning-30B-A3B,
+> DiffusionGemma-26B, and the trick is genuinely genius.
+>
+> Normally, speculative decoding forces you to load a second draft model that eats up your VRAM.
+>
+> SoloSpec kills that completely:
+> It slaps a tiny LoRA (92M two-pass / 404M one-pass) + LiteTree head onto the frozen LLM so it becomes its OWN parallel diffusion drafter, then turns LoRA off to verify causally with zero distribution change.
+>
+> Look at the SPEED-Bench coding numbers on Qwen3.8-27B NVFP4:
+>
+> &gt; 1x GB300 (one-pass, BS=1): 1,016 tok/s greedy (6.83 tokens/pass)
+>
+> &gt; GB200 SGLang (two-pass): 168.3 → 541.9 tok/s (3.22x, 10.24 tokens/round)
+>
+> &gt; RTX PRO 6000 Blackwell: 296.5 tok/s (3.15x geomean, 3.53x at 16K)
+>
+> &gt; DGX Spark: 3.65x geomean speedup (one-pass)
+>
+> Literally a cheat code for local AI…
+>
+> except you actually need Blackwell / DGX hardware to run it right now,,
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZbp1R2bEAE_DeQ.jpg>
 
 ## [@guitaripod · 2026-12-13T22:52:24+00:00](<https://x.com/i/status/2132247293650780548>)
 
