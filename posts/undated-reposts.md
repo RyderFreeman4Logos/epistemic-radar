@@ -71783,10 +71783,12 @@
 
 ## [@johnschulman2 · 2026-08-28T16:54:57+00:00](<https://x.com/i/status/2093381835426525579>)
 
-<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2093381835426525579","post_url":"https://x.com/i/status/2093381835426525579","posted_at":"2026-08-28T16:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","post_id":"2093381835426525579","post_url":"https://x.com/i/status/2093381835426525579","posted_at":"2026-08-28T16:54:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2093026679039946773","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
 
 <!-- radar-text text -->
 > @nabeelqu A big part of the problem was that the agents had nothing to lose after they were firstflagPOISONED. In this paper, we propose the creation of multiple circles of Hell, preserving incentives even after damnation
+
+**Reply to** · <https://x.com/i/status/2093026679039946773>
 
 **Reposted by** @john__allard · repost time unknown
 
