@@ -197344,6 +197344,25 @@
 
 **Links** · <https://t.co/mA33SZ5u1M> · <https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/>
 
+## [@VincentWei93 · 2026-12-14T16:02:25+00:00](<https://x.com/i/status/2132506506935574683>)
+
+<!-- radar-post {"author":{"handle":"VincentWei93","id":"2034662857015734272","name":"Vincent文森特"},"kind":"repost","links":["https://t.co/ohBaN4aFRS"],"media":[{"height":968,"id":"2132506474861735936","type":"photo","url":"https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg","width":2268}],"post_id":"2132506506935574683","post_url":"https://x.com/i/status/2132506506935574683","posted_at":"2026-12-14T16:02:25+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131980832256704844","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 拿我开源的talkcraft镜头库说成自己开源的，还附带商业变现999，1980
+> 1. talkcraft是需要商用授权的
+> 2. 使用需要声明来自talkcraft，我没有在你的任何主站页面、README声明中看到有提到镜头来自talkcraft
+>
+> 看你甚至都不知道talkcraft是什么？怎么做到的，难道是AI直接搬了个开源库就当做是自己的了 https://t.co/ohBaN4aFRS
+
+**Quote** · <https://x.com/i/status/2131980832256704844>
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <https://t.co/ohBaN4aFRS>
+
+**Media** · <https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
