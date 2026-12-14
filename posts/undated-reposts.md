@@ -197574,6 +197574,40 @@
 
 **Links** · <https://t.co/mA33SZ5u1M> · <https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/>
 
+## [@JakeASteckler · 2026-12-14T15:50:25+00:00](<https://x.com/i/status/2132503486637965452>)
+
+<!-- radar-post {"author":{"handle":"JakeASteckler","id":"2023149442086346752","name":"Jake Steckler"},"kind":"repost","link_card":{"title":"AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed ","url":"https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/"},"links":["https://t.co/eyQAMIC7JN","https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/"],"post_id":"2132503486637965452","post_url":"https://x.com/i/status/2132503486637965452","posted_at":"2026-12-14T15:50:25+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Much of the AI cyber conversation revolves around the risk of catastrophic attacks on the grid and other critical infrastructure. In @WarOnTheRocks, John Halstead and I argue that from state actors like China—those with the resources and talent to wage the most sophisticated attacks—the most likely and most overlooked threat is a quieter one: cyber espionage.
+>
+> State cyber programs have historically skewed heavily toward espionage over destructive attacks for a few reasons.
+>
+> - Incentives: Espionage is de facto accepted on the international stage, but attacks with physical consequences would be far more escalatory.
+>
+> - Effectiveness: Destructive cyber attacks have overwhelmingly had underwhelming impacts. Even Stuxnet, often held up as a great success against Iran's nuclear program, had very short-lived impacts on Tehran’s weapons development, likely as short as a few months.
+>
+> - Alternatives: Physical cyber effects also have an obvious substitute: kinetic attacks. Years after Stuxnet, the US took a different approach to slowing Iran’s nuclear program by dropping 30,000-pound bunker-busting bombs on its fortified facilities. Russian cyber attacks on Ukraine’s grid have caused just millions of dollars' worth of damage, whereas damage from kinetic attacks has been in the tens of billions. In fact, a single rifle was used to cause a larger outage in North Carolina in 2022 than major Russian cyber attacks on Ukraine's grid in 2015 and 2016 combined. And as cheap drones proliferate worldwide, kinetic options are growing increasingly available and affordable.
+>
+> But we shouldn’t underestimate the impact of espionage. It’s shaped the course of history, including both World Wars, and states have been waging cyber espionage against each other for years. AI will make it more prevalent and perhaps even more consequential. AI tools like ARTEX are already enabling a deluge of state-backed actors to breach US companies, the military, intelligence community, and other federal agencies.
+>
+> One of the key limiters on cyber espionage has been making use of the massive troves of data that states collect through breaches like these. AI will make it far easier to sift that data and turn it into actionable intelligence. China has already collected personal data on hundreds of millions of Americans and tens of millions of security clearance files. Much of it may be encrypted, but breakthroughs in cryptography could also make this data more useful by enabling China to decrypt what it already has.
+>
+> US adversaries are attacking, and will keep attacking, classified government networks, defense tech companies, and telecommunications and financial firms that traffic large quantities of personal data. And the most attractive and consequential target of all might be the AI labs, whose model weights and algorithms are becoming increasingly strategically important.
+>
+> Recent events have created much-needed urgency around AI cyber risks, but if catastrophic attacks fail to materialize, it will be tempting to let that urgency fade. Washington ought to resist that impulse and vigorously prioritize counter-espionage. Otherwise, we should expect the nation’s most sensitive information to become compromised by default.
+>
+> https://t.co/eyQAMIC7JN
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed**
+
+<!-- radar-text link_card.description -->
+> In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most
+
+**Links** · <https://t.co/eyQAMIC7JN> · <https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/>
+
 ## [@VincentWei93 · 2026-12-14T16:02:25+00:00](<https://x.com/i/status/2132506506935574683>)
 
 <!-- radar-post {"author":{"handle":"VincentWei93","id":"2034662857015734272","name":"Vincent文森特"},"kind":"repost","links":["https://t.co/ohBaN4aFRS"],"media":[{"height":968,"id":"2132506474861735936","type":"photo","url":"https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg","width":2268}],"post_id":"2132506506935574683","post_url":"https://x.com/i/status/2132506506935574683","posted_at":"2026-12-14T16:02:25+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131980832256704844","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -197592,6 +197626,23 @@
 **Links** · <https://t.co/ohBaN4aFRS>
 
 **Media** · <https://pbs.twimg.com/media/HZgvVyNasAAMRqK.jpg>
+
+## [@WillRinehart · 2026-12-14T16:09:13+00:00](<https://x.com/i/status/2132508214390292606>)
+
+<!-- radar-post {"author":{"handle":"WillRinehart","id":"128622412","name":"Will Rinehart"},"kind":"repost","links":["https://exformation.williamrinehart.com/p/ai-has-been-a-race-to-the-bottom","https://t.co/YA7B6Aj6FR"],"media":[{"height":1180,"id":"2132508210334425088","type":"photo","url":"https://pbs.twimg.com/media/HZgw6zWWYAAWtrr.jpg","width":1200}],"post_id":"2132508214390292606","post_url":"https://x.com/i/status/2132508214390292606","posted_at":"2026-12-14T16:09:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> An incredible piece that I wish I wrote: "Misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue."
+>
+> A couple months back, I observed that "AI Has Been A Race to the Bottom, Towards Alignment" using data from Petri, the automated auditor. https://t.co/YA7B6Aj6FR
+
+**Quote** · <https://x.com/i/status/2131477896707362877>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://exformation.williamrinehart.com/p/ai-has-been-a-race-to-the-bottom> · <https://t.co/YA7B6Aj6FR>
+
+**Media** · <https://pbs.twimg.com/media/HZgw6zWWYAAWtrr.jpg>
 
 ## [@krunkosaurus · 2026-12-14T16:29:50+00:00](<https://x.com/i/status/2132513404766269652>)
 
