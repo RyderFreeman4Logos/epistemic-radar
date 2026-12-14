@@ -196098,6 +196098,35 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2132262618056339456/vid/avc1/1260x720/Qo90qZsfrGDTjq1w.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132262618056339456/img/KRuulQSjesqK0XtT.jpg>
 
+## [@Afinetheorem · 2026-12-14T01:46:53+00:00](<https://x.com/i/status/2132291204502978760>)
+
+<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132291204502978760","post_url":"https://x.com/i/status/2132291204502978760","posted_at":"2026-12-14T01:46:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j_g_allen","id":"392375138","name":"Joseph Allen"},"kind":"quote","post_id":"2132287508549447953","post_url":"https://x.com/i/status/2132287508549447953","posted_at":"2026-12-14T01:32:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"original","links":["https://cbsn.ws/4BvXruE","https://t.co/QfY6XPGAJk"],"media":[{"duration":50.508,"format":"video/mp4","height":1080,"id":"2132266123097698304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4","width":1920}],"post_id":"2132266203859001477","post_url":"https://x.com/i/status/2132266203859001477","posted_at":"2026-12-14T00:07:33+00:00"},"quotes":"https://x.com/i/status/2132266203859001477"},"quotes":"https://x.com/i/status/2132287508549447953","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> I can't stand this attitude. We don't know how anesthesia works. We don't know how *yawning* works. Dario is the most safety-focused CEO one could imagine but because he is honest that "there are risks and we need to be very careful and this is how we do it", he gets pushback 1/2
+
+**Quote** · <https://x.com/i/status/2132287508549447953>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Quoted post** · @j_g_allen
+
+<!-- radar-text quote_post.text -->
+> “We don’t know how they work,” say guy building AI that could collapse society, as he keeps advancing said technology. Psycho stuff right there.
+
+**Quote** · <https://x.com/i/status/2132266203859001477>
+
+**Quoted post** · @60Minutes
+
+<!-- radar-text quote_post.quote_post.text -->
+> “When we make these AI models, the way the whole field works, the way everyone does them , not just us, is a lot of data is thrown into these AI models and they sort of learn in this self-organizing way. We don't know how they work,” says Anthropic CEO Dario Amodei.
+>
+> “It's a little bit more like growing a plant than it is like designing a bridge. And because we don't know how they work, that's one of the causes of our worries about the safety properties of these systems,” he says. “We don't know how, what's going on inside them.” https://t.co/QfY6XPGAJk
+
+**Links** · <https://cbsn.ws/4BvXruE> · <https://t.co/QfY6XPGAJk>
+
+**Media** · <https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
