@@ -117224,7 +117224,7 @@
 
 ## [@rikiyatakehi · 2026-11-02T17:51:48+00:00](<https://x.com/i/status/2117313742891327994>)
 
-<!-- radar-post {"author":{"handle":"rikiyatakehi","id":"1267907798081212416","name":"Rikiya Takehi @Atlanta neurips"},"kind":"repost","links":["https://rikiyat.github.io/blog/weight-space-programming/","https://t.co/bOWCcFhCVq"],"media":[{"height":625,"id":"2117313738898296832","type":"photo","url":"https://pbs.twimg.com/media/HWI1oKUWUAAWoZp.jpg","width":1200}],"post_id":"2117313742891327994","post_url":"https://x.com/i/status/2117313742891327994","posted_at":"2026-11-02T17:51:48+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"rikiyatakehi","id":"1267907798081212416","name":"Rikiya Takehi"},"kind":"repost","links":["https://rikiyat.github.io/blog/weight-space-programming/","https://t.co/bOWCcFhCVq"],"media":[{"height":625,"id":"2117313738898296832","type":"photo","url":"https://pbs.twimg.com/media/HWI1oKUWUAAWoZp.jpg","width":1200}],"post_id":"2117313742891327994","post_url":"https://x.com/i/status/2117313742891327994","posted_at":"2026-11-02T17:51:48+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > We asked GPT-6 Astra to edit Qwen3.5-0.8B weights to improve math.
@@ -197990,6 +197990,33 @@
 
 **Media** · <https://pbs.twimg.com/media/HZhK7MXW0AAs8BU.jpg>
 
+## [@Brusco_RL · 2026-12-14T18:17:11+00:00](<https://x.com/i/status/2132540420249018505>)
+
+<!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","media":[{"height":2048,"id":"2132495179450060800","type":"photo","url":"https://pbs.twimg.com/media/HZglEThakAAaxtS.jpg","width":1536}],"post_id":"2132540420249018505","post_url":"https://x.com/i/status/2132540420249018505","posted_at":"2026-12-14T18:17:11+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Shoutout to my two best friends for 100% uptime during the competition week.
+>
+> I heard people say confidently that the winner of the AI Grand Prix would be whoever had the most GPU’s or could throw the most CoreWeave credits at it.&#32;
+>
+> We trained the winning model on two dusty gaming cards under my desk in Arizona. One is a six year old dinosaur. No one waas home to push the power buttons.
+>
+> Thank god we still live in a world where you can do that.
+>
+> A training run would qualify for flight in ~3 hours, but we’d usually let them cook overnight. It cost a buck or two (shoutout Arizona for 14c/kWh)
+>
+> Wednesday our fastest lap was 18s
+>
+> I’ll never forget opening my laptop Thursday morning and seeing a projected lap time that started with a 14.&#32;
+>
+> I was absolutely certain I had fucked something up
+>
+> We codenamed it Demon because it was like satan himself had crawled out of my 3090
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZglEThakAAaxtS.jpg>
+
 ## [@Cyrusmax519 · 2026-12-14T18:21:31+00:00](<https://x.com/i/status/2132541511665610921>)
 
 <!-- radar-post {"author":{"handle":"Cyrusmax519","id":"2037992445691236352","name":"碎碎白冰"},"kind":"repost","post_id":"2132541511665610921","post_url":"https://x.com/i/status/2132541511665610921","posted_at":"2026-12-14T18:21:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132462386057752909","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -198008,6 +198035,26 @@
 **Quote** · <https://x.com/i/status/2132462386057752909>
 
 **Reposted by** @0xBakeer · repost time unknown
+
+## [@NunoSempere · 2026-12-14T20:23:56+00:00](<https://x.com/i/status/2132572318215950836>)
+
+<!-- radar-post {"author":{"handle":"NunoSempere","id":"1033457034308608006","name":"Nuño Sempere (in Asunción)"},"kind":"repost","post_id":"2132572318215950836","post_url":"https://x.com/i/status/2132572318215950836","posted_at":"2026-12-14T20:23:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kejca","id":"551045767","name":"Kevin Carpenter"},"kind":"original","links":["https://t.co/2yjrsmhRyZ"],"media":[{"height":1049,"id":"2132535120586268672","type":"photo","url":"https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg","width":1305}],"post_id":"2132535123551604911","post_url":"https://x.com/i/status/2132535123551604911","posted_at":"2026-12-14T17:56:08+00:00"},"quotes":"https://x.com/i/status/2132535123551604911","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> Nuño's law of optimization: The highest returns to optimization are on the things you want to think least about: the possible divorce, the foundation after your death or run by your wife, the taxes to California, &amp;amp; so on.
+
+**Quote** · <https://x.com/i/status/2132535123551604911>
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+**Quoted post** · @kejca
+
+<!-- radar-text quote_post.text -->
+> The AP just shared some of the key points from Warren Buffett’s will. https://t.co/2yjrsmhRyZ
+
+**Links** · <https://t.co/2yjrsmhRyZ>
+
+**Media** · <https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg>
 
 ## [@wucchinaaffairs · 2026-12-14T21:16:31+00:00](<https://x.com/i/status/2132585549475303883>)
 
