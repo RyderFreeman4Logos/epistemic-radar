@@ -196372,6 +196372,19 @@
 
 **Media** · <https://video.twimg.com/tweet_video/HZbyq7ZXIAA8irb.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZbyq7ZXIAA8irb.jpg>
 
+## [@moreisdifferent · 2026-12-13T17:23:32+00:00](<https://x.com/i/status/2132164530457256411>)
+
+<!-- radar-post {"author":{"handle":"moreisdifferent","id":"203639204","name":"Dan Elton 🔍"},"kind":"repost","links":["https://t.co/Vs8iec0tw9"],"media":[{"height":2383,"id":"2132163617172643840","type":"photo","url":"https://pbs.twimg.com/media/HZb3g1yWYAA4kbr.jpg","width":3013}],"post_id":"2132164530457256411","post_url":"https://x.com/i/status/2132164530457256411","posted_at":"2026-12-13T17:23:32+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> I almost feel bad reporting this 2022 Nature Communications paper b/c it looks like excellent work overall. It has 237 citations. Unfortunately data underlying figure S18d all matches outputs from R's rnorm() w/ set.seed(123). This data is presented as experimental qPCR results. https://t.co/Vs8iec0tw9
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/Vs8iec0tw9>
+
+**Media** · <https://pbs.twimg.com/media/HZb3g1yWYAA4kbr.jpg>
+
 ## [@kangminlee · 2026-12-13T17:23:37+00:00](<https://x.com/i/status/2132164550300401873>)
 
 <!-- radar-post {"author":{"handle":"kangminlee","id":"1317012311262089216","name":"Kangmin Lee | 이강민"},"kind":"repost","links":["https://t.co/eUNRWOeqCL"],"media":[{"duration":35.851,"format":"video/mp4","height":720,"id":"2131841748892540928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131841748892540928/img/ixKaGvoTMkHLCDbK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131841748892540928/vid/avc1/1280x720/hI8teb5ZduGm4bju.mp4","width":1280}],"post_id":"2132164550300401873","post_url":"https://x.com/i/status/2132164550300401873","posted_at":"2026-12-13T17:23:37+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -197197,6 +197210,25 @@
 **Links** · <https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling> · <https://t.co/Ge6bCGEFwJ> · <https://t.co/tR8SXCU48Y>
 
 **Media** · <https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg>
+
+## [@sunpolis · 2026-12-14T07:34:56+00:00](<https://x.com/i/status/2132378793868497086>)
+
+<!-- radar-post {"author":{"handle":"sunpolis","id":"194250281","name":"叶隐"},"kind":"repost","post_id":"2132378793868497086","post_url":"https://x.com/i/status/2132378793868497086","posted_at":"2026-12-14T07:34:56+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 当年那批数学家，大多有很深的哲学素养。今天许多数学家，恐怕很少关心数学本身的哲学问题了。
+>
+> 如果这希尔伯特、罗素和哥德尔还在世，面对AI时代的挑战，反应各不相同。
+>
+> 希尔伯特恐怕会欣喜若狂。AI加上Lean这样的形式化证明工具，简直是推进其数学形式化事业的绝佳苦力。他只会遗憾AI晚来了一百年。
+>
+> 罗素大概会调侃，终于有一个能从头到尾读完《数学原理》，还不喊“脑壳疼”的读者了。然后转身去研究，既然如此复杂的逻辑推演都能交给机器，那么概念的创造、逻辑的奠基与知识的确证，究竟意味着什么？
+>
+> 柏拉图主义者哥德尔恐怕最为淡定。算力再强，也无法消除不完备定理所揭示的逻辑限制。他更感兴趣的，恐怕是人类赖以超越既有公理系统的数学直觉，究竟能否被机器模拟和穷尽。
+>
+> 可惜这几位都已作古。否则，百年前那场意犹未尽的数学基础之争，借着AI的兴起，恐怕又有一番热闹可看了。
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@wuzhige4pixel · 2026-12-14T07:40:19+00:00](<https://x.com/i/status/2132380147726925846>)
 
