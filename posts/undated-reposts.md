@@ -44205,7 +44205,7 @@
 
 ## [@JeffLadish · 2026-03-28T19:16:28+00:00](<https://x.com/i/status/2037972106709749938>)
 
-<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2037972106709749938","post_url":"https://x.com/i/status/2037972106709749938","posted_at":"2026-03-28T19:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff (e/acc)"},"kind":"quote","links":["https://t.co/S14pHu64aX"],"media":[{"height":1542,"id":"2037808911668121600","type":"photo","url":"https://pbs.twimg.com/media/HEfAaIwakAAdZkk.jpg","width":2048},{"height":1542,"id":"2037808911982735360","type":"photo","url":"https://pbs.twimg.com/media/HEfAaJ7bMAAKGeN.jpg","width":2048},{"height":1542,"id":"2037808912028905472","type":"photo","url":"https://pbs.twimg.com/media/HEfAaKGbsAAApde.jpg","width":2048},{"height":1542,"id":"2037808912670629888","type":"photo","url":"https://pbs.twimg.com/media/HEfAaMfboAAm5zc.jpg","width":2048}],"post_id":"2037808916583915729","post_url":"https://x.com/i/status/2037808916583915729","posted_at":"2026-03-28T08:28:01+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2037745298056020462"},"quotes":"https://x.com/i/status/2037808916583915729","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2037972106709749938","post_url":"https://x.com/i/status/2037972106709749938","posted_at":"2026-03-28T19:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"quote","links":["https://t.co/S14pHu64aX"],"media":[{"height":1542,"id":"2037808911668121600","type":"photo","url":"https://pbs.twimg.com/media/HEfAaIwakAAdZkk.jpg","width":2048},{"height":1542,"id":"2037808911982735360","type":"photo","url":"https://pbs.twimg.com/media/HEfAaJ7bMAAKGeN.jpg","width":2048},{"height":1542,"id":"2037808912028905472","type":"photo","url":"https://pbs.twimg.com/media/HEfAaKGbsAAApde.jpg","width":2048},{"height":1542,"id":"2037808912670629888","type":"photo","url":"https://pbs.twimg.com/media/HEfAaMfboAAm5zc.jpg","width":2048}],"post_id":"2037808916583915729","post_url":"https://x.com/i/status/2037808916583915729","posted_at":"2026-03-28T08:28:01+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2037745298056020462"},"quotes":"https://x.com/i/status/2037808916583915729","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
 
 <!-- radar-text text -->
 > I don’t know how the filmmakers managed to pull off a film that both the accelerationists and extinction risk folks are happy with, but they somehow did it!
@@ -196294,6 +196294,22 @@
 **Quote** · <https://x.com/i/status/2131477896707362877>
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@malleshpai · 2026-12-13T18:31:01+00:00](<https://x.com/i/status/2132181515538772287>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-13T18:31:01.000Z","id":"2131444324487286784","modified_at":"2026-12-13T18:31:01.000Z","title":"Cryptography 101"},"author":{"handle":"malleshpai","id":"95571121","name":"Mallesh Pai"},"kind":"repost","links":["https://t.co/qbJQl1JQWF","https://x.com/i/article/2131444324487286784"],"post_id":"2132181515538772287","post_url":"https://x.com/i/status/2132181515538772287","posted_at":"2026-12-13T18:31:01+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Since everyone is talking about cryptography, I figured I'd help get you up to speed about what and why if you weren't already... https://t.co/qbJQl1JQWF
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/qbJQl1JQWF> · <https://x.com/i/article/2131444324487286784>
+
+**Article** · Cryptography 101
+
+<!-- radar-text article.preview_text -->
+> Ten days ago, I was writing about correspondent banking and doing the thing that economists always do: assume the underlying technology, including the cryptography, works, and handwave it away. Later
 
 ## [@sophronresearch · 2026-12-13T18:48:33+00:00](<https://x.com/i/status/2132185924314509744>)
 
