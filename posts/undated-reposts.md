@@ -193271,7 +193271,7 @@
 
 ## [@goodside · 2026-12-11T17:22:08+00:00](<https://x.com/i/status/2131439402308043190>)
 
-<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","media":[{"height":1061,"id":"2131439398415736832","type":"photo","url":"https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg","width":1910}],"post_id":"2131439402308043190","post_url":"https://x.com/i/status/2131439402308043190","posted_at":"2026-12-11T17:22:08+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside"},"kind":"repost","media":[{"height":1061,"id":"2131439398415736832","type":"photo","url":"https://pbs.twimg.com/media/HZRk1wrXoAAMVuR.jpg","width":1910}],"post_id":"2131439402308043190","post_url":"https://x.com/i/status/2131439402308043190","posted_at":"2026-12-11T17:22:08+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I’m convinced most of the reason you’re seeing these two Model 7 plots all over Twitter is that people don’t read and assume the x-axis is time.
@@ -195498,7 +195498,7 @@
 
 ## [@goodside · 2026-12-12T23:31:40+00:00](<https://x.com/i/status/2131894788362486042>)
 
-<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside (banned@NeurIPS)"},"kind":"repost","links":["https://t.co/h6oj5P7RZ9"],"media":[{"duration":120,"format":"video/mp4","height":1080,"id":"2131894646854791168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4","width":1080}],"post_id":"2131894788362486042","post_url":"https://x.com/i/status/2131894788362486042","posted_at":"2026-12-12T23:31:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside"},"kind":"repost","links":["https://t.co/h6oj5P7RZ9"],"media":[{"duration":120,"format":"video/mp4","height":1080,"id":"2131894646854791168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131894646854791168/img/NRJBiGgVIr_tVhXs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131894646854791168/vid/avc1/1080x1080/AjiJIbm8clUOBNy3.mp4","width":1080}],"post_id":"2131894788362486042","post_url":"https://x.com/i/status/2131894788362486042","posted_at":"2026-12-12T23:31:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/1988697264869769411","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Update from 6.3 Astra, 13 months later https://t.co/h6oj5P7RZ9
@@ -195820,6 +195820,23 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@LinchZhang · 2026-12-13T06:24:25+00:00](<https://x.com/i/status/2131998658321416268>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","post_id":"2131998658321416268","post_url":"https://x.com/i/status/2131998658321416268","posted_at":"2026-12-13T06:24:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131789822461370401","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> David, as the White House AI czar until March 2026, you personally did more to ensure closed weight models weren't subject to regulatory scrutiny than literally anybody else on Earth.
+>
+> You regularly lied to the President and the public about the safety of these models.&#32;
+>
+> And now you (or more accurately, your AI, since you don't even have the decency to write your own tweets anymore) have the gall to complain about "The punishment for these failures? Nothing"
+>
+> Have some humility for once in your fucking life.
+
+**Quote** · <https://x.com/i/status/2131789822461370401>
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@AIEngineering_ · 2026-12-13T06:58:02+00:00](<https://x.com/i/status/2132007119691886632>)
 
 <!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":896,"id":"2132006744599543808","type":"photo","url":"https://pbs.twimg.com/media/HZZo1p6XwAAzDpI.png","width":743}],"post_id":"2132007119691886632","post_url":"https://x.com/i/status/2132007119691886632","posted_at":"2026-12-13T06:58:02+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -195954,6 +195971,19 @@
 **Reposted by** @ChinaCongress · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZaQvd_aEAAkHqS.png> · <https://pbs.twimg.com/media/HZaSCw-bEAAXO6y.jpg> · <https://pbs.twimg.com/media/HZaSHgeawAEmQLb.jpg> · <https://pbs.twimg.com/media/HZaSKg_bkAA93F6.jpg>
+
+## [@Rainmaker1973 · 2026-12-13T10:24:00+00:00](<https://x.com/i/status/2132058950732575067>)
+
+<!-- radar-post {"author":{"handle":"Rainmaker1973","id":"177101260","name":"Massimo"},"kind":"repost","links":["https://t.co/gUc7bCVeqi"],"media":[{"duration":72.066,"format":"video/mp4","height":854,"id":"2132048214102519808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132048214102519808/img/fAwavwH5awoYXpDb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132048214102519808/vid/avc1/480x854/JfGRAxkzOyXrdHBd.mp4","width":480}],"post_id":"2132058950732575067","post_url":"https://x.com/i/status/2132058950732575067","posted_at":"2026-12-13T10:24:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> How WWI was fought. https://t.co/gUc7bCVeqi
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/gUc7bCVeqi>
+
+**Media** · <https://video.twimg.com/amplify_video/2132048214102519808/vid/avc1/480x854/JfGRAxkzOyXrdHBd.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132048214102519808/img/fAwavwH5awoYXpDb.jpg>
 
 ## [@QuantumTransf · 2026-12-13T10:33:59+00:00](<https://x.com/i/status/2132061462747386015>)
 
