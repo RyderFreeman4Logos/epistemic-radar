@@ -196193,7 +196193,7 @@
 
 ## [@boazbaraktcs · 2026-12-13T16:35:29+00:00](<https://x.com/i/status/2132152439487025166>)
 
-<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2132152439487025166","post_url":"https://x.com/i/status/2132152439487025166","posted_at":"2026-12-13T16:35:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ObhishekSaha","id":"1883031055","name":"Abhishek Saha"},"kind":"original","post_id":"2132028542888071474","post_url":"https://x.com/i/status/2132028542888071474","posted_at":"2026-12-13T08:23:10+00:00"},"quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2132152439487025166","post_url":"https://x.com/i/status/2132152439487025166","posted_at":"2026-12-13T16:35:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ObhishekSaha","id":"1883031055","name":"Abhishek Saha"},"kind":"quote","post_id":"2132028542888071474","post_url":"https://x.com/i/status/2132028542888071474","posted_at":"2026-12-13T08:23:10+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131904207418691930"},"quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > “By contrast &#91;to Alpoge-Claude original GRH proof], this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there”
@@ -196214,6 +196214,8 @@
 > By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there.
 >
 > Yes, it is very, very weird.
+
+**Quote** · <https://x.com/i/status/2131904207418691930>
 
 ## [@DarthJML · 2026-12-13T16:58:47+00:00](<https://x.com/i/status/2132158300422619214>)
 
