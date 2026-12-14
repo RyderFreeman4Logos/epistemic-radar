@@ -190071,7 +190071,7 @@
 
 ## [@BlancheMinerva · 2026-12-10T05:54:42+00:00](<https://x.com/i/status/2130904018700402902>)
 
-<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman (NeurIPS Paris)"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think it’s notable that two Anthropic employees have commented on this saying that @DanielaAmodei is not telling the truth and then deleted them. But sure, let’s pretend @AnthropicAI has a strong culture of encouraging public disagreement. That’s no worse than her other lies.
@@ -195741,6 +195741,25 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@TheAITimeline · 2026-12-13T03:45:00+00:00](<https://x.com/i/status/2131958539090604347>)
+
+<!-- radar-post {"author":{"handle":"TheAITimeline","id":"1698572439410589696","name":"The AI Timeline"},"kind":"repost","links":["https://arxiv.org/abs/2612.16126","https://t.co/lf8VEM0dys"],"media":[{"height":1748,"id":"2131830845115875328","type":"photo","url":"https://pbs.twimg.com/media/HZXI29RaQAAzRyT.jpg","width":1350}],"post_id":"2131958539090604347","post_url":"https://x.com/i/status/2131958539090604347","posted_at":"2026-12-13T03:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Robots can learn new tasks in minutes without offline pretraining with this new approach.
+>
+> So this paper trains a robot policy from random weights using human interventions, continuously updating the model in parallel with data collection and deploying the latest weights even mid-task.
+>
+> It achieves 88–100% success on 7/9 tasks within 17–40 minutes, outperforming prior methods by 12–25% at matched online training time too.
+>
+> https://t.co/lf8VEM0dys
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.16126> · <https://t.co/lf8VEM0dys>
+
+**Media** · <https://pbs.twimg.com/media/HZXI29RaQAAzRyT.jpg>
+
 ## [@aaronscher · 2026-12-13T04:01:46+00:00](<https://x.com/i/status/2131962760179175591>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2131962760179175591","post_url":"https://x.com/i/status/2131962760179175591","posted_at":"2026-12-13T04:01:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131845509770006824","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -196429,6 +196448,15 @@
 >
 > This is going to be a challenge
 
+## [@ylecun · 2026-12-13T20:36:01+00:00](<https://x.com/i/status/2132212969824227661>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2132212969824227661","post_url":"https://x.com/i/status/2132212969824227661","posted_at":"2026-12-13T20:36:01+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> @DavidSunok47 👀
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
 ## [@TomorrowTgthr · 2026-12-13T21:11:37+00:00](<https://x.com/i/status/2132221928450785513>)
 
 <!-- radar-post {"author":{"handle":"TomorrowTgthr","id":"2088652948255498240","name":"Tomorrow Together"},"kind":"repost","media":[{"duration":79.373,"format":"video/mp4","height":1080,"id":"2132221841255079936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132221841255079936/img/CVkQqUm1QlY9rWpL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132221841255079936/vid/avc1/1920x1080/WTsly2xBVw62yoO9.mp4","width":1920}],"post_id":"2132221928450785513","post_url":"https://x.com/i/status/2132221928450785513","posted_at":"2026-12-13T21:11:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -196690,6 +196718,34 @@
 **Links** · <https://cbsn.ws/4BvXruE> · <https://t.co/QfY6XPGAJk>
 
 **Media** · <https://video.twimg.com/amplify_video/2132266123097698304/vid/avc1/1920x1080/mRwHDIkMoj1kJ6J9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132266123097698304/img/qp6DJCLCexZfHN88.jpg>
+
+## [@JayHe748646 · 2026-12-14T04:15:37+00:00](<https://x.com/i/status/2132328631196160007>)
+
+<!-- radar-post {"author":{"handle":"JayHe748646","id":"1896849628341075968","name":"Junzhe (JJ) He"},"kind":"repost","post_id":"2132328631196160007","post_url":"https://x.com/i/status/2132328631196160007","posted_at":"2026-12-14T04:15:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSunok47","id":"2077040132079915008","name":"Junhan Sun"},"kind":"original","post_id":"2132123317746499813","post_url":"https://x.com/i/status/2132123317746499813","posted_at":"2026-12-13T14:39:46+00:00"},"quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> For those who haven’t read the relevant papers, here’s a quick breakdown of INTACT + SADL:
+>
+> JEPA: Learns forward dynamics in a latent space, predicting how the world evolves under actions.
+>
+> INTACT: Jointly learns forward dynamics and intent-to-action mappings, shaping the latent representation toward control and enabling search-free, goal-conditioned action inference.
+>
+> SADL: Introduces adaptive supply-demand regularization to prevent encoder representation collapse, without imposing a specific target distribution or introducing additional inference overhead.
+>
+> Together, they address three fundamental problems in world models: representation learning, dynamics prediction, and control synthesis.
+>
+> An interesting open question remains: what latent geometry is actually optimal for prediction and control, rather than simply preventing representation collapse? And, do the combination of these really solve jepa, and intelligence?
+
+**Quote** · <https://x.com/i/status/2132123317746499813>
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Quoted post** · @DavidSunok47
+
+<!-- radar-text quote_post.text -->
+> I’ve completely solved JEPA.
+> A new era—the multimodal era—is coming.
+> I will open-source it.
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
