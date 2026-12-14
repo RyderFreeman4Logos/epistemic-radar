@@ -196048,6 +196048,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZahmCmWAAAXieX.jpg>
 
+## [@CRUDEOIL231 · 2026-12-13T11:05:34+00:00](<https://x.com/i/status/2132069413272854656>)
+
+<!-- radar-post {"author":{"handle":"CRUDEOIL231","id":"1422933169100054530","name":"JH"},"kind":"repost","links":["https://t.co/sGk9GznKFB"],"media":[{"height":892,"id":"2132069127217201152","type":"photo","url":"https://pbs.twimg.com/media/HZahkzRbwAAaVVk.png","width":747},{"height":795,"id":"2132069196465131521","type":"photo","url":"https://pbs.twimg.com/media/HZaho1PbUAEAF9p.png","width":749},{"height":803,"id":"2132069261262917632","type":"photo","url":"https://pbs.twimg.com/media/HZahsmobEAA00br.png","width":748},{"height":705,"id":"2132069305634439168","type":"photo","url":"https://pbs.twimg.com/media/HZahvL7awAAnOd3.png","width":751}],"post_id":"2132069413272854656","post_url":"https://x.com/i/status/2132069413272854656","posted_at":"2026-12-13T11:05:34+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> JPM on global memory/semis
+>
+> $SMH $DRAM https://t.co/sGk9GznKFB
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/sGk9GznKFB>
+
+**Media** · <https://pbs.twimg.com/media/HZahkzRbwAAaVVk.png> · <https://pbs.twimg.com/media/HZaho1PbUAEAF9p.png> · <https://pbs.twimg.com/media/HZahsmobEAA00br.png> · <https://pbs.twimg.com/media/HZahvL7awAAnOd3.png>
+
 ## [@yihui_indie · 2026-12-13T11:32:48+00:00](<https://x.com/i/status/2132076267742835139>)
 
 <!-- radar-post {"author":{"handle":"yihui_indie","id":"1718896922277314560","name":"Yihui"},"kind":"repost","links":["https://t.co/G8gGFGaJEU","https://tutti.so/chat/c/yihui-creator-club?invite=w7wdja53"],"media":[{"height":2404,"id":"2132075937495949312","type":"photo","url":"https://pbs.twimg.com/media/HZanxNiaoAAgBcM.jpg","width":1918}],"post_id":"2132076267742835139","post_url":"https://x.com/i/status/2132076267742835139","posted_at":"2026-12-13T11:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
