@@ -102743,7 +102743,7 @@
 
 ## [@discoplomacy · 2026-10-19T05:50:22+00:00](<https://x.com/i/status/2112058759044645076>)
 
-<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam (SF 7-14 Dec)"},"kind":"repost","links":["https://t.co/sr3sWBW5Xx","https://zilanqian.substack.com/p/when-ai-improves-itself-recursive?r=hxr8&utm_medium=ios"],"media":[{"height":1188,"id":"2112058753063571456","type":"photo","url":"https://pbs.twimg.com/media/HU-KPukb0AAsCNz.jpg","width":1512}],"post_id":"2112058759044645076","post_url":"https://x.com/i/status/2112058759044645076","posted_at":"2026-10-19T05:50:22+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam"},"kind":"repost","links":["https://t.co/sr3sWBW5Xx","https://zilanqian.substack.com/p/when-ai-improves-itself-recursive?r=hxr8&utm_medium=ios"],"media":[{"height":1188,"id":"2112058753063571456","type":"photo","url":"https://pbs.twimg.com/media/HU-KPukb0AAsCNz.jpg","width":1512}],"post_id":"2112058759044645076","post_url":"https://x.com/i/status/2112058759044645076","posted_at":"2026-10-19T05:50:22+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > My friend @ZilanQian has translated an article from the Economic Observer News (经济观察报). She writes “I think the article is a great example of how Silicon Valley discourse influences Chinese thinking about frontier AI risk, while perspectives from China also provide a critical lens to examine Silicon Valley’s thinking.”
@@ -110087,7 +110087,7 @@
 
 ## [@discoplomacy · 2026-10-26T11:28:40+00:00](<https://x.com/i/status/2114680608530235471>)
 
-<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam (SF 7-14 Dec)"},"kind":"repost","links":["https://t.co/e3AIkl2Mcn"],"media":[{"height":1278,"id":"2114680600674365440","type":"photo","url":"https://pbs.twimg.com/media/HVjazWCa8AANQTo.jpg","width":1478}],"post_id":"2114680608530235471","post_url":"https://x.com/i/status/2114680608530235471","posted_at":"2026-10-26T11:28:40+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"discoplomacy","id":"1121316327216635904","name":"sam"},"kind":"repost","links":["https://t.co/e3AIkl2Mcn"],"media":[{"height":1278,"id":"2114680600674365440","type":"photo","url":"https://pbs.twimg.com/media/HVjazWCa8AANQTo.jpg","width":1478}],"post_id":"2114680608530235471","post_url":"https://x.com/i/status/2114680608530235471","posted_at":"2026-10-26T11:28:40+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > Always fab to see @ZilanQian in @jjding99’s excellent newsletter https://t.co/e3AIkl2Mcn
@@ -172742,7 +172742,7 @@
 
 ## [@anshuman1 · 2026-12-02T08:34:19+00:00](<https://x.com/i/status/2128045082096075101>)
 
-<!-- radar-post {"author":{"handle":"anshuman1","id":"44418213","name":"Anshuman Lall @ NeurIPS 2026"},"kind":"repost","link_card":{"title":"From Tokens To Agents: A Researcher's Guide To Understanding...","url":"https://arxiv.org/abs/2603.19269"},"links":["https://arxiv.org/abs/2603.19269","https://t.co/FQACOlp2mD"],"post_id":"2128045082096075101","post_url":"https://x.com/i/status/2128045082096075101","posted_at":"2026-12-02T08:34:19+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"anshuman1","id":"44418213","name":"Anshuman Lall"},"kind":"repost","link_card":{"title":"From Tokens To Agents: A Researcher's Guide To Understanding...","url":"https://arxiv.org/abs/2603.19269"},"links":["https://arxiv.org/abs/2603.19269","https://t.co/FQACOlp2mD"],"post_id":"2128045082096075101","post_url":"https://x.com/i/status/2128045082096075101","posted_at":"2026-12-02T08:34:19+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > From Tokens To Agents: A Researcher's Guide To Understanding Large Language Models
