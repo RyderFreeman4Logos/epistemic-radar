@@ -195766,6 +195766,39 @@
 
 **Media** · <https://video.twimg.com/tweet_video/HZbyq7ZXIAA8irb.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZbyq7ZXIAA8irb.jpg>
 
+## [@kangminlee · 2026-12-13T17:23:37+00:00](<https://x.com/i/status/2132164550300401873>)
+
+<!-- radar-post {"author":{"handle":"kangminlee","id":"1317012311262089216","name":"Kangmin Lee | 이강민"},"kind":"repost","links":["https://t.co/eUNRWOeqCL"],"media":[{"duration":35.851,"format":"video/mp4","height":720,"id":"2131841748892540928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131841748892540928/img/ixKaGvoTMkHLCDbK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131841748892540928/vid/avc1/1280x720/hI8teb5ZduGm4bju.mp4","width":1280}],"post_id":"2132164550300401873","post_url":"https://x.com/i/status/2132164550300401873","posted_at":"2026-12-13T17:23:37+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Korean man gives his coat to a "homeless" black man in NYC who responds by robbing and beating him.
+>
+> An allegory of the West today. Many lessons to be learned here. https://t.co/eUNRWOeqCL
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/eUNRWOeqCL>
+
+**Media** · <https://video.twimg.com/amplify_video/2131841748892540928/vid/avc1/1280x720/hI8teb5ZduGm4bju.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2131841748892540928/img/ixKaGvoTMkHLCDbK.jpg>
+
+## [@JonkooTrades · 2026-12-13T18:03:48+00:00](<https://x.com/i/status/2132174664029913199>)
+
+<!-- radar-post {"author":{"handle":"JonkooTrades","id":"1950261698302230528","name":"Jonkoo Capital"},"kind":"repost","post_id":"2132174664029913199","post_url":"https://x.com/i/status/2132174664029913199","posted_at":"2026-12-13T18:03:48+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 7 subs I’d recommend for anyone seeking proper alpha on FinX:
+> - @KawzInvests&#32;
+> - @damnang2&#32;
+> - @CKCapitalxx&#32;
+> - @Han_Akamatsu&#32;
+> - @dannycheng2022&#32;
+> - @pequityresearch&#32;
+> - @mkfilko&#32;
+>
+> I would add myself but that is cheating.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@Noahpinion · 2026-12-13T18:25:38+00:00](<https://x.com/i/status/2132180159172411467>)
 
 <!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2132180159172411467","post_url":"https://x.com/i/status/2132180159172411467","posted_at":"2026-12-13T18:25:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
