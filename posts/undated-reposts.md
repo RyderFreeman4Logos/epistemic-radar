@@ -197149,6 +197149,21 @@
 
 **Reposted by** @wuzhige4pixel · repost time unknown
 
+## [@niyunchi1 · 2026-12-14T08:22:16+00:00](<https://x.com/i/status/2132390705200824414>)
+
+<!-- radar-post {"author":{"handle":"niyunchi1","id":"1796989498129367041","name":"倪世成 Shicheng Ni"},"kind":"repost","links":["https://maps.app.goo.gl/WJ1tkWUzWQVr8H2eA","https://t.co/2UDNouVuqX","https://t.co/EMNZvMeLF6"],"media":[{"height":1536,"id":"2132390699760750592","type":"photo","url":"https://pbs.twimg.com/media/HZfGCyWWEAASQA1.jpg","width":2048},{"height":1536,"id":"2132390699760787457","type":"photo","url":"https://pbs.twimg.com/media/HZfGCyWWoAEFS8C.jpg","width":2048}],"post_id":"2132390705200824414","post_url":"https://x.com/i/status/2132390705200824414","posted_at":"2026-12-14T08:22:16+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 今天早上，#习近平 会从其入住的万豪酒店出发参加 #G20峰会，我提议所有抗议的人都来这个路口抗议中共
+> 地址https://t.co/EMNZvMeLF6 這是marriott
+> 习就住这里 https://t.co/2UDNouVuqX
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://maps.app.goo.gl/WJ1tkWUzWQVr8H2eA> · <https://t.co/2UDNouVuqX> · <https://t.co/EMNZvMeLF6>
+
+**Media** · <https://pbs.twimg.com/media/HZfGCyWWEAASQA1.jpg> · <https://pbs.twimg.com/media/HZfGCyWWoAEFS8C.jpg>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
