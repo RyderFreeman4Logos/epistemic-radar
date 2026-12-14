@@ -47937,7 +47937,7 @@
 
 ## [@status_effects · 2026-04-27T21:34:34+00:00](<https://x.com/i/status/2048878495539843211>)
 
-<!-- radar-post {"author":{"handle":"status_effects","id":"1855606675165626369","name":"Nick Levine {Neurips 🇦🇺}"},"kind":"repost","links":["https://t.co/usVP9KErdv"],"media":[{"duration":478.528,"format":"video/mp4","height":720,"id":"2048878377516548096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2048878377516548096/img/8tSIIy9Udu9bgF7m.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2048878377516548096/vid/avc1/1280x720/xAxEo7iTR1jN9HYn.mp4","width":1280}],"post_id":"2048878495539843211","post_url":"https://x.com/i/status/2048878495539843211","posted_at":"2026-04-27T21:34:34+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
+<!-- radar-post {"author":{"handle":"status_effects","id":"1855606675165626369","name":"Nick Levine"},"kind":"repost","links":["https://t.co/usVP9KErdv"],"media":[{"duration":478.528,"format":"video/mp4","height":720,"id":"2048878377516548096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2048878377516548096/img/8tSIIy9Udu9bgF7m.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2048878377516548096/vid/avc1/1280x720/xAxEo7iTR1jN9HYn.mp4","width":1280}],"post_id":"2048878495539843211","post_url":"https://x.com/i/status/2048878495539843211","posted_at":"2026-04-27T21:34:34+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
 
 <!-- radar-text text -->
 > New work with @AlecRad and @DavidDuvenaud:
