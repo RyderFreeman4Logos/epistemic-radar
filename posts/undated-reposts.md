@@ -193443,6 +193443,19 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@sophronresearch · 2026-12-13T18:48:33+00:00](<https://x.com/i/status/2132185924314509744>)
+
+<!-- radar-post {"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"repost","links":["https://t.co/vUpmrksTDp"],"media":[{"height":1024,"id":"2132181550632415232","type":"photo","url":"https://pbs.twimg.com/media/HZcH0tIWMAAusfL.jpg","width":1600}],"post_id":"2132185924314509744","post_url":"https://x.com/i/status/2132185924314509744","posted_at":"2026-12-13T18:48:33+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3 Astra appears to have substantially regressed on sycophancy compared to other recent GPT models. https://t.co/vUpmrksTDp
+
+**Reposted by** @eli_lifland · repost time unknown
+
+**Links** · <https://t.co/vUpmrksTDp>
+
+**Media** · <https://pbs.twimg.com/media/HZcH0tIWMAAusfL.jpg>
+
 ## [@NateWitkin · 2026-12-13T20:00:12+00:00](<https://x.com/i/status/2132203955426144693>)
 
 <!-- radar-post {"author":{"handle":"NateWitkin","id":"2902392706","name":"Nathan Witkin"},"kind":"repost","post_id":"2132203955426144693","post_url":"https://x.com/i/status/2132203955426144693","posted_at":"2026-12-13T20:00:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
