@@ -197254,6 +197254,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HZfGCyWWEAASQA1.jpg> · <https://pbs.twimg.com/media/HZfGCyWWoAEFS8C.jpg>
 
+## [@beffjezos · 2026-12-14T10:18:36+00:00](<https://x.com/i/status/2132419979660480860>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2132419979660480860","post_url":"https://x.com/i/status/2132419979660480860","posted_at":"2026-12-14T10:18:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","post_id":"2132418821881237879","post_url":"https://x.com/i/status/2132418821881237879","posted_at":"2026-12-14T10:14:00+00:00"},"quotes":"https://x.com/i/status/2132418821881237879","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> BREAKNG: Dario Amodei warns the world about the dangers of Dario Amodei
+
+**Quote** · <https://x.com/i/status/2132418821881237879>
+
+**Reposted by** @jun_song · repost time unknown
+
+**Quoted post** · @Polymarket
+
+<!-- radar-text quote_post.text -->
+> BREAKING: Dario Amodei warns AI could enable dictatorships to create a “1984”-style surveillance society &amp;amp; use millions of drones to subjugate the world.
+
 ## [@whyyoutouzhele · 2026-12-14T11:40:00+00:00](<https://x.com/i/status/2132440464993214969>)
 
 <!-- radar-post {"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"repost","links":["https://t.co/bcUk285Ro5"],"media":[{"height":1066,"id":"2132359625324601344","type":"photo","url":"https://pbs.twimg.com/media/HZepyBDboAAAZkE.jpg","width":800}],"post_id":"2132440464993214969","post_url":"https://x.com/i/status/2132440464993214969","posted_at":"2026-12-14T11:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/VeOZBGdcQd"],"media":[{"height":1240,"id":"2132299377922420736","type":"photo","url":"https://pbs.twimg.com/media/HZdy_J_aMAAD9AK.jpg","width":692},{"duration":13.397,"format":"video/mp4","height":1920,"id":"2132299626703376384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132299626703376384/img/1FtSRS88ad8xqmOc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132299626703376384/vid/avc1/1080x1920/J9MZODnRcSikIfvJ.mp4","width":1080}],"post_id":"2132319668404928596","post_url":"https://x.com/i/status/2132319668404928596","posted_at":"2026-12-14T03:40:00+00:00"},"quotes":"https://x.com/i/status/2132319668404928596","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
