@@ -196107,6 +196107,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg> · <https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg> · <https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg> · <https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg> · <https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg> · <https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg> · <https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg> · <https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg> · <https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg> · <https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg> · <https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg> · <https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg> · <https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg> · <https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg> · <https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg> · <https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg> · <https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg> · <https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg> · <https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg>
 
+## [@linluanr98V · 2026-12-13T13:03:16+00:00](<https://x.com/i/status/2132099030494949628>)
+
+<!-- radar-post {"author":{"handle":"linluanr98V","id":"2108112777948651520","name":"Lenna 林乱"},"kind":"repost","links":["https://t.co/1dzRz9yAwz"],"media":[{"duration":103.233,"format":"video/mp4","height":1080,"id":"2132089572318236672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132089572318236672/img/Aefk341HRaCHLGlP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132089572318236672/vid/avc1/1920x1080/qvmf1f90MHkS-0T_.mp4","width":1920}],"post_id":"2132099030494949628","post_url":"https://x.com/i/status/2132099030494949628","posted_at":"2026-12-13T13:03:16+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 哥们忘了自己是在多伦多，不是在北京。警察很快给他上了一课什么叫言论自由。 https://t.co/1dzRz9yAwz
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/1dzRz9yAwz>
+
+**Media** · <https://video.twimg.com/amplify_video/2132089572318236672/vid/avc1/1920x1080/qvmf1f90MHkS-0T_.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132089572318236672/img/Aefk341HRaCHLGlP.jpg>
+
 ## [@Brusco_RL · 2026-12-13T13:06:53+00:00](<https://x.com/i/status/2132099942974177559>)
 
 <!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","links":["https://t.co/xYj2iIerI8"],"media":[{"duration":10.133,"format":"video/mp4","height":1920,"id":"2132097759926796288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132097759926796288/img/SWKDTY3_COuzYPau.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132097759926796288/vid/avc1/1080x1920/mcbXLjqvteXC7R4f.mp4","width":1080}],"post_id":"2132099942974177559","post_url":"https://x.com/i/status/2132099942974177559","posted_at":"2026-12-13T13:06:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
