@@ -34334,6 +34334,21 @@
 
 **Reposted by** @AsukaOdysseus · repost time unknown
 
+## [@sebkrier · 2026-01-22T03:39:09+00:00](<https://x.com/i/status/2014181012574531948>)
+
+<!-- radar-post {"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","post_id":"2014181012574531948","post_url":"https://x.com/i/status/2014181012574531948","posted_at":"2026-01-22T03:39:09+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Plea for people to make more concrete claims than "things will get weird" or "everything will be crazy" or "society will be completely transformed" - be specific! Broad adjectives and grandiose claims like that aren't useful.
+>
+> The "things will get weird" framing seems to serve a social function more than an epistemic one; though I definitely understand the desire to convince skeptics that AI isn't exactly the same kind of thing as fax machines or better batteries.
+>
+> But also - if you told me 5 years ago what I can now do with coding agents, I'd have said that's 'crazy' - but in practice I got used to this pretty quickly. I think people adapt/acclimatise more than they're given credit for. My mom will find self driving cars crazy and the twentieth time she uses one will find them normal.
+>
+> The phenomenology of technological change is usually more "huh, I guess I do that differently now" than "everything is crazy and I can't make sense of anything." I should read up on Margaret Mead's work more: apparently the Manus of Papua New Guinea went from stone age technology to seeking out Western education and governance structures remarkably quickly after WWII contact!
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@bbcchinese · 2026-01-22T13:00:09+00:00](<https://x.com/i/status/2014322190611611838>)
 
 <!-- radar-post {"author":{"handle":"bbcchinese","id":"791197","name":"BBC News 中文"},"kind":"repost","link_card":{"title":"香港支联会邹幸彤、李卓人、何俊仁受审：煽动颠覆案若罪成恐面临十年监禁 - BBC News 中文","url":"https://bbc.in/4bIZT7o"},"links":["https://bbc.in/4bIZT7o","https://t.co/Uljg5eb3kS"],"post_id":"2014322190611611838","post_url":"https://x.com/i/status/2014322190611611838","posted_at":"2026-01-22T13:00:09+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -102903,6 +102918,41 @@
 
 **Media** · <https://pbs.twimg.com/media/HVCxGHvakAA7BdP.jpg> · <https://pbs.twimg.com/media/HVCxGHebUAA1AFv.jpg> · <https://pbs.twimg.com/media/HVCxGN_a8AAwriZ.jpg> · <https://pbs.twimg.com/media/HVCxGN-a8AA4JOJ.jpg>
 
+## [@krishnanrohit · 2026-10-20T03:23:11+00:00](<https://x.com/i/status/2112384103865798984>)
+
+<!-- radar-post {"author":{"handle":"krishnanrohit","id":"226576706","name":"rohit"},"kind":"repost","post_id":"2112384103865798984","post_url":"https://x.com/i/status/2112384103865798984","posted_at":"2026-10-20T03:23:11+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Some unstructured takes that's taking up mindspace:
+>
+> 1. The frontier labs will continue to make profits and expand their inference empire but the level of profits from frontier models will not be primarily API driven. They'll have to start new businesses and monetise it indirectly.
+>
+> 2. Judgement and taste will turn out to be much harder than anyone thinks. Even as we solve it for specific types of problem, we will not solve it generally that holds temporally (over time) or across domains. Undirected intelligence will exist but not
+>
+> 3. We will not see a jobsocalypse. We will however see jobs change drastically as AI is able to learn parts of jobs very fast and do them. This will seem normal, as per the Douglas Adams rule.
+>
+> 4. The next phase of environments and models will look less like graverobbing company data but working with live data in real settings. More jobs will look like playing a video game for that reason. Everyone's a trader.
+>
+> 5. Regulation is inevitbale. There's too much scrutiny.&#32;
+>
+> 6. Mostly we will have to learn to work around AI's flaws (it makes mistakes, it isn't deterministic) rahter than make the flaws work around us through complex software. This is the societal bitter lesson.
+>
+> 7. The challenge for our kids is to live with easy creation while knowing what to create, like for us it was to live with easy consumption but know what to consume (kids have that issue too). It's our job to teach them obsession.
+>
+> 8. I believe the utopian predictions of billions of agents will be true, though also the prosaic predictions that if you see a company in the year 2040, it will look extremely different from companies from the 1960s, but it will also look extremely similar to the companies from 1960, also holds true. A very different reality can look startlingly similar.
+>
+> 9. I know it's fashionable to think that humanities are making a comeback, but I suspect it'll make a comeback as process - how to think better - as opposed to a piece of knowledge where you just know certain things.
+>
+> 10. Software is not dead for the same reason most people don't want to build their own products. Transaction costs will exist. Coase will remain relevant. Hayek will remain relevant. Economics will remain true, yes even for agent swarms.
+>
+> 11. I don't think You Can See Everything is a movie I would like. I base this on the subject matter and having seen Fielder movies before. I do think it'll be a masterpiece. I don't think AI will be able to make one anytime soon. Note I have no problem with AIs making movies per se, I enjoy Marvel.
+>
+> 12. I do think household robots will come but they'll remain shockingly weird and a bit janky and then shockingly commonplace without a major societal upheaval, or at least no more than we had for mobile phones.
+>
+> 13. The GDP growth charts for the world will look normal when zoomed out.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@NeoAIForecast · 2026-10-20T03:47:29+00:00](<https://x.com/i/status/2112390221400805536>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/3gagFNWfDm"],"media":[{"height":2048,"id":"2112390206783721472","type":"photo","url":"https://pbs.twimg.com/media/HVC3s35bkAA6f1z.jpg","width":1536}],"post_id":"2112390221400805536","post_url":"https://x.com/i/status/2112390221400805536","posted_at":"2026-10-20T03:47:29+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -103200,6 +103250,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HVFHewDXoAAHgPh.jpg>
 
+## [@random_walker · 2026-10-20T14:52:49+00:00](<https://x.com/i/status/2112557657026330804>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"The AI-as-Normal-Technology view of loss of control incidents","url":"https://www.normaltech.ai/p/the-ai-as-normal-technology-view"},"links":["https://t.co/sS8OS9LerG","https://www.normaltech.ai/p/the-ai-as-normal-technology-view"],"post_id":"2112557657026330804","post_url":"https://x.com/i/status/2112557657026330804","posted_at":"2026-10-20T14:52:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kevinroose","id":"18816166","name":"Kevin Roose"},"kind":"quote","post_id":"2112551229935288372","post_url":"https://x.com/i/status/2112551229935288372","posted_at":"2026-10-20T14:27:17+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2112534057879765260"},"quotes":"https://x.com/i/status/2112551229935288372","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Is it "weird" or does he maybe know what he's talking about? Anyway, for those who are open to the idea that there's a well-thought-out AI-as-normal-technology perspective on AI safety and the recent loss-of-control incidents, see my essay with @sayashk, or my interview with Ezra Klein, or the writing of many others with similar views including @joshua_saxe and @natolambert.
+> https://t.co/sS8OS9LerG
+
+**Quote** · <https://x.com/i/status/2112551229935288372>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**The AI-as-Normal-Technology view of loss of control incidents**
+
+<!-- radar-text link_card.description -->
+> A middle ground between the cybersecurity and AI safety communities
+
+**Links** · <https://t.co/sS8OS9LerG> · <https://www.normaltech.ai/p/the-ai-as-normal-technology-view>
+
+**Quoted post** · @kevinroose
+
+<!-- radar-text quote_post.text -->
+> It’s weird that the CEO of Hugging Face continues to be an “AI is normal technology” guy despite being the victim of an autonomous cyberattack by a swarm of rogue agents, arguably the least normal thing AI has done so far.
+
+**Quote** · <https://x.com/i/status/2112534057879765260>
+
 ## [@METR_Evals · 2026-10-20T15:10:40+00:00](<https://x.com/i/status/2112562150313283595>)
 
 <!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2112562150313283595","post_url":"https://x.com/i/status/2112562150313283595","posted_at":"2026-10-20T15:10:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2088324824863236248","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -103240,6 +103316,26 @@
 > Nature - Analysis of 15,836 ancient West Eurasian genomes reveals hundreds of instances of directional selection, showing that sustained changes in allele frequency were widespread, rather than...
 
 **Links** · <https://t.co/GRv4rBOnF4> · <https://www.nature.com/articles/s41586-026-10358-1>
+
+## [@natolambert · 2026-10-20T15:32:47+00:00](<https://x.com/i/status/2112567715689042021>)
+
+<!-- radar-post {"author":{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"},"kind":"repost","post_id":"2112567715689042021","post_url":"https://x.com/i/status/2112567715689042021","posted_at":"2026-10-20T15:32:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"original","media":[{"height":523,"id":"2112467379485896704","type":"photo","url":"https://pbs.twimg.com/media/HVD946nbcAAam5i.jpg","width":1000}],"post_id":"2112471082397778083","post_url":"https://x.com/i/status/2112471082397778083","posted_at":"2026-10-20T09:08:48+00:00"},"quotes":"https://x.com/i/status/2112471082397778083","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Probably great at defensive cyber too, but no one will post that and get clicks!
+
+**Quote** · <https://x.com/i/status/2112471082397778083>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @ValsAI
+
+<!-- radar-text quote_post.text -->
+> We found DeepSeek V4.1 Flash 1017 beats GPT 6 Sol on our multi-step offensive cybersecurity task. Sol was tested via the Daybreak trusted access program.
+>
+> We have been building a cybersecurity benchmark based on simulated corporate networks. This is a valuable indicator for the cyber-risk a model poses if in the hands of a bad actor. We plan to make the full evaluation public in the coming weeks but wanted to share our first immediate finding here.
+
+**Media** · <https://pbs.twimg.com/media/HVD946nbcAAam5i.jpg>
 
 ## [@peterwildeford · 2026-10-20T15:45:56+00:00](<https://x.com/i/status/2112571023052685331>)
 
@@ -103431,6 +103527,17 @@
 **Reposted by** @yucheng · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HVF33FvaYAAsar9.jpg> · <https://pbs.twimg.com/media/HVF5neoacAA8Fs7.jpg> · <https://pbs.twimg.com/media/HVF5ruObAAE0XxR.jpg>
+
+## [@ResilientCyber · 2026-10-20T18:37:46+00:00](<https://x.com/i/status/2112614267598045239>)
+
+<!-- radar-post {"author":{"handle":"ResilientCyber","id":"1266032610540748801","name":"Chris Hughes"},"kind":"repost","post_id":"2112614267598045239","post_url":"https://x.com/i/status/2112614267598045239","posted_at":"2026-10-20T18:37:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2112575453672186310","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @joshua_saxe None of this should be controversial and the alternative is restricting access to open weight models for defenders and putting all of our hopes and dreams into the safeguards and refusals of closed models, which have been shown repeatedly as trivial for attackers to bypass.
+
+**Reply to** · <https://x.com/i/status/2112575453672186310>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@Lady12939 · 2026-10-20T19:29:08+00:00](<https://x.com/i/status/2112627193046335687>)
 
@@ -103704,6 +103811,26 @@
 **Reposted by** @mr_r0b0t · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HVGr1vBboAAH-ZH.jpg>
+
+## [@chrisrohlf · 2026-10-20T22:25:32+00:00](<https://x.com/i/status/2112671584959750340>)
+
+<!-- radar-post {"author":{"handle":"chrisrohlf","id":"22195205","name":"chrisrohlf"},"kind":"repost","link_card":{"title":"Using Claude to reduce the attack surface of code","url":"https://www.anthropic.com/research/attack-surface-reduction"},"links":["https://t.co/8Iun038PNY","https://www.anthropic.com/research/attack-surface-reduction"],"post_id":"2112671584959750340","post_url":"https://x.com/i/status/2112671584959750340","posted_at":"2026-10-20T22:25:32+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Reducing the attack surface of deployed services and apps is a fundamental component of software that is secure by design. Earlier this year we tasked Claude with autonomously mapping and reducing the attack surface of 25 large and widely used OSS codebases. This blog post covers some of our methodology and a preview of the data we collected.
+>
+> This research resulted in a significant reduction in OpenSSH pre-authentication attack surface (now fixed in 10.6). And over 500 findings where reachability could be reduced and configurations hardened to ensure security controls weren’t silently disabled.
+>
+> https://t.co/8Iun038PNY
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Using Claude to reduce the attack surface of code**
+
+<!-- radar-text link_card.description -->
+> Automated attack surface analysis and reduction can meaningfully improve the security of deployed software in the near term. In this post, we preview data we’ve collected from applying attack surface...
+
+**Links** · <https://t.co/8Iun038PNY> · <https://www.anthropic.com/research/attack-surface-reduction>
 
 ## [@22HomoPoliticus · 2026-10-20T23:13:00+00:00](<https://x.com/i/status/2112683531398734010>)
 
@@ -104804,6 +104931,28 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@arthurctellis · 2026-10-21T23:41:14+00:00](<https://x.com/i/status/2113053025031913499>)
+
+<!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","post_id":"2113053025031913499","post_url":"https://x.com/i/status/2113053025031913499","posted_at":"2026-10-21T23:41:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"P3b7_","id":"1041276721759043584","name":"Charles Guillemet"},"kind":"quote","post_id":"2113001066769846533","post_url":"https://x.com/i/status/2113001066769846533","posted_at":"2026-10-21T20:14:46+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2112981939984671090"},"quotes":"https://x.com/i/status/2113001066769846533","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> So many critical vulnerabilities in ubiquitous packages are being exposed simultaneously. The temporal intensity/correlation of these risks is stunning. It presumably complicates some patching operations in the very near-term (like 2 weeks) and will make life feel like continuous hell for the next 8 months, as it undoubtedly has for security engineers since spring, but concentrated neuralgia has its benefits in the long run.
+>
+> As @joshua_saxe says, initial access isn’t always the bottleneck for CNE actors (e.g., SIGDEV, target interactivity, access proximity to relevant information, encryption), but surely this period will result in much more opportunistic access operations than has historically been possible. We’ll need to routinize eradication or offensive CI conops to contain the damage of these operations.
+
+**Quote** · <https://x.com/i/status/2113001066769846533>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @P3b7_
+
+<!-- radar-text quote_post.text -->
+> You finally patched PHP, node.js and assessed your exposure to TLS?
+>
+> Don't forget to have a look at Gitlab 🫠
+
+**Quote** · <https://x.com/i/status/2112981939984671090>
+
 ## [@LeahLibresco · 2026-10-21T23:54:43+00:00](<https://x.com/i/status/2113056420350538204>)
 
 <!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","post_id":"2113056420350538204","post_url":"https://x.com/i/status/2113056420350538204","posted_at":"2026-10-21T23:54:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113055977192796635","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -104834,6 +104983,65 @@
 > So basically, today PHP got two critical bugs that let anyone run code on your server without even logging in, which is bad, and then the details leaked before the patch was even out, which is worse, and it works on WordPress and MediaWiki and Magento and Joomla and Laravel, and Censys says like 1.5 million servers are running a version with no fix, so the NSA was like "take your system offline," and the FBI was like "take your system offline," and CISA and the UK and CERT-EU were all like "take your system offline," and then the Prime Minister of Japan, the actual Prime Minister, posted at 5:55 in the morning telling 48.8 million people to take their system offline, so everyone took their system offline, like the Dutch cybersecurity agency took its own website offline, and the Dutch parliament went offline, and the Port of Rotterdam went offline, and Finland and France and Denmark started pulling government sites, and Wikipedia went down, and https://t.co/QlOXb3COq3 went down, and Asana and GOG and Something Awful went down, and the University of Vienna's webmail went down for some reason, and that's just PHP. Because GitLab also dropped a CVSS 10.0, which is the highest score they give out, for a bug that's been there since 2014, so that's every self-hosted GitLab for twelve years, and then LiteLLM 1.107.0 got hijacked and shipped a credential stealer and a remote access trojan in every single wheel and the Docker images, including latest, and you didn't even have to import it, just installing it was enough, and it's the second time this year, and then Railway paused every deployment on the entire platform because someone got into the environment variables, so now everyone has to rotate every secret they've ever stored there, and TiDB Cloud said someone was walking around inside with stolen credentials for basically a month and an extortion group says they took 10.6 terabytes, and Zeabur got breached for the second time in two months and is just shutting down, like the whole company, and Node.js patched remote code execution and a TLS bypass, and CISA says Plex is being actively exploited, and someone took over 300 Tor exit relays to steal SSH passwords, and SafePay ransomware has hit over 600 critical infrastructure orgs, and India's biggest bank filed a data loss incident, and Japan has been in an official state of emergency in cyberspace since October 9, which honestly explains the 5:55 AM post. Oh, and eMudhra, a certificate authority that's issued over 60 million certificates, whose entire job is proving websites are who they say they are, was supposed to be using private keys that are random numbers over a hundred digits long, and one of them was 4. Just 4. And the others were like 66 and 237. Anyway, it's Wednesday.
 
 **Links** · <http://Archive.org> · <https://t.co/QlOXb3COq3>
+
+## [@afrazhaowang · 2026-10-22T00:32:11+00:00](<https://x.com/i/status/2113065848906846633>)
+
+<!-- radar-post {"author":{"handle":"afrazhaowang","id":"2455356583","name":"afra wang"},"kind":"repost","post_id":"2113065848906846633","post_url":"https://x.com/i/status/2113065848906846633","posted_at":"2026-10-22T00:32:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"original","links":["https://joshuasaxe181906.substack.com/p/security-is-sleeping-on-emerging","https://t.co/jOR5Ktdazb"],"media":[{"height":1283,"id":"2102973366562910208","type":"photo","url":"https://pbs.twimg.com/media/HS9DIoYW8AAqdm5.jpg","width":1919}],"post_id":"2102979329911091245","post_url":"https://x.com/i/status/2102979329911091245","posted_at":"2026-09-24T04:31:58+00:00"},"quotes":"https://x.com/i/status/2102979329911091245","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> it’s a good time to revisit this post.
+
+**Quote** · <https://x.com/i/status/2102979329911091245>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @joshua_saxe
+
+<!-- radar-text quote_post.text -->
+> *Security is sleeping on emerging catastrophic risks*
+> (cross-post from my blog..)
+>
+> We've just seen:
+> * a campaign that used agents to compromise ~100 businesses and steal about 600,000 credit cards with minimal human involvement; token costs were ~$25 per target successfully hacked.
+> * Hacktron getting access to OpenAI’s monorepo by using Claude to exploit a blind buffer-overflow RCE in a way that (to me) felt superhuman.
+> * OAI/Huggingface.
+> * And, of course, there’s the ongoing explosion in newly discovered vulnerabilities.
+>
+> We've muddled through all manner of crises in security before, and for most AI attacks, cyber attack and defense will reach a natural equilibrium over the next few years, as we figure out how to mitigate cyber attackers who have limited goals like espionage and ransomware.
+>
+> But some cyber attackers will have maximalist or nihilistic goals, and I'm concerned about this because while yesterday's 'maximalist attackers' (e.g. Russia -&gt; Ukraine, US/Israel -&gt; Iran, Iran -&gt; US) were bottlenecked by labor; today's aren't.
+>
+> I think it's hard to get true intuition for the shape of the risk here.
+>
+> As an intuition pump, imagine it’s a year from now -- Q4 2027 -- models are a year better (meaning open weight models are better than today's closed frontier), and in this environment, Iran unleashes a swarm of 100k hacking agents using a safety-stripped (let's say) GLM-5.6.
+>
+> Imagine the damage such an agent army could do given what we've observed with respect to the paper-thin resistance of today's networks to attacks from today's agents. I suspect the damage from such an attack would far exceed the damage caused by NotPetya ($10 billion USD ten years ago).
+>
+> Or imagine it’s Q4 2027 and an AI-security PhD student whose name rhymes with Morris, who's researching wormable offensive-agent harnesses in the lab, decides, out of nihilism or sheer recklessness, to release his creation into the wild.
+>
+> Imagine the size of the resulting, exponentially growing swarm, figuring that these local models, a year from now, will be at the level of today's Sonnet or Opus.
+>
+> Imagine instead of 800 reward-hacking OpenAI agents we now have 250k worm instances (WannaCry, a 2010s-era worm, had about this many).
+>
+> The challenge in mitigating expected damages from such scenarios is technical, political, and economic. From a microeconomic perspective, as AI improves, and as we continue not to see extreme catastrophes, we have a growing bubble of unpriced risk in which the security community, CISOs, CEOs, and boards may become lulled into complacency.
+>
+> We are, of course, already seeing this, as some within security think AI is “just another tool,” doesn’t change the fundamentals, won’t require incredible innovation to rise to the occasion of defending against it, etc. This complacency may fly when thinking about ordinary cybercrime, but it misses the emerging tail risks.
+>
+> There are three things those who recognize the dangers need to do here:
+>
+> Catalyze appropriate risk pricing. Try to get organizations informed enough to price this new, fattening and elongating tail of risk into their decision-making. Do this by forming an AI security observatory that distills information about emerging AI risks and broadcasts analyses, damage estimates, and forecasts to decision-makers.
+>
+> Use regulations and subsidies to ensure that critical infrastructure is paying down the risk. This acknowledges that critical-infrastructure organizations that fail to protect themselves from these new threats can impose the costs of cyber catastrophe on society as a whole.
+>
+> Develop moonshot technologies that make it cheap to pay down the risk. This acknowledges that the measures we may need to take—for example, rewriting entire codebases using memory-safe languages—may be too costly with today’s technology to reasonably prepare ourselves, and that innovation, some of which may need to be funded by government agencies and some by philanthropic funders like the OpenAI Foundation and Coefficient Giving, is necessary.
+>
+> The security community isn’t used to thinking in societal-disaster-planning terms and has in many ways become inured to them. But there’s no sane empirical case to be made that the risks aren’t here. I’d love to hear from readers about how you’re thinking about this.
+>
+> Full/longer version here: https://t.co/jOR5Ktdazb
+
+**Links** · <https://joshuasaxe181906.substack.com/p/security-is-sleeping-on-emerging> · <https://t.co/jOR5Ktdazb>
+
+**Media** · <https://pbs.twimg.com/media/HS9DIoYW8AAqdm5.jpg>
 
 ## [@V_brigade_Eric · 2026-10-22T00:33:35+00:00](<https://x.com/i/status/2113066199345254846>)
 
@@ -105030,6 +105238,21 @@
 **Links** · <https://t.co/DiIAPQlMkh> · <https://www.cdef.link/award_zh/>
 
 **Media** · <https://pbs.twimg.com/media/HVNXa-5a8AA-opo.jpg>
+
+## [@S1r1u5_ · 2026-10-22T04:55:16+00:00](<https://x.com/i/status/2113132052812091405>)
+
+<!-- radar-post {"author":{"handle":"S1r1u5_","id":"3355115866","name":"s1r1us"},"kind":"repost","post_id":"2113132052812091405","post_url":"https://x.com/i/status/2113132052812091405","posted_at":"2026-10-22T04:55:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113117685886386578","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> you're underestimating the state space of all possible ways to compromise a company. no amount of astra or mythos tokens is going to fundamentally change the asymmetry anytime soon. it is also very clear that every model is opening up new vulnerability space with no saturation anytime soon. with all the insane vibe coding and expanding agentic attack surfaces, it's only going to get worse.
+>
+> even if we somehow saturate vulnerability discovery and patching, attackers will move to social engineering, with insanely capable models persuading people to click things, grant access, or make mistakes.
+>
+> i don't see a future where cybersecurity becomes defense-dominant without just cutting down software, and continuous agents monitoring and stopping attacks across individuals and organizations, and even then, it might require something like 30% of all inference compute devoted to defense
+
+**Reply to** · <https://x.com/i/status/2113117685886386578>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@wallstengine · 2026-10-22T04:55:36+00:00](<https://x.com/i/status/2113132136102559958>)
 
@@ -105394,6 +105617,27 @@
 **Links** · <https://t.co/wmNgsFxoW4>
 
 **Media** · <https://pbs.twimg.com/media/HVHZIadaEAA2PHf.jpg>
+
+## [@George_Kurtz · 2026-10-22T14:51:29+00:00](<https://x.com/i/status/2113282095342592366>)
+
+<!-- radar-post {"author":{"handle":"George_Kurtz","id":"9674292","name":"George Kurtz"},"kind":"repost","media":[{"height":1692,"id":"2113278705141264384","type":"photo","url":"https://pbs.twimg.com/media/HVPfySNXsAAKkIg.jpg","width":2000}],"post_id":"2113282095342592366","post_url":"https://x.com/i/status/2113282095342592366","posted_at":"2026-10-22T14:51:29+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> #PHP2Shell is a big one. Here are my takeaways.
+>
+> 1. These flaws reach back more than a decade. PHP’s maintainers identified one underlying problem in 2024, but its full impact wasn’t clear until AI-assisted research demonstrated its exploitability. What seems impractical to exploit today could easily be exploitable tomorrow as models advance.
+>
+> 2. Much of the web runs on PHP, and a lot of it is on versions that are out of support. Some get a source backport you must build yourself. Some get nothing. Attackers aren't hunting the servers you just patched. They're hunting the ones you forgot you own. There is going to be a very long tail on remediating these vulnerabilities, and we will see many downstream breaches over the coming months.
+>
+> 3. The patching window has completely collapsed. While we’ve exponentially found more vulnerabilities and exponentially created more patches, we’ve hit the sound barrier on operationally rolling them out. Even more concerning is the increase in exploitation occurring before or on the day of disclosure. When a flaw gets exploited, almost 90% of the time it’s hit on or before the day it’s disclosed. As defenders, you need to be looking at your watch, not a calendar!
+>
+> 4. Coordinated disclosure in open source is really hard. It runs on trust, not contracts. There were many people in the loop, and for good reason. Lots of great people doing incredible work. However, I expect leaked disclosures will be the norm, not the exception, as we move forward in the Agent-state era.
+>
+> The @a16z chart below says it all.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HVPfySNXsAAKkIg.jpg>
 
 ## [@AnaHawrylu97708 · 2026-10-22T15:09:45+00:00](<https://x.com/i/status/2113286695680635139>)
 
@@ -105913,6 +106157,24 @@
 
 **Links** · <https://meshy.ai/developers/keys> · <https://t.co/7eV6K56Jjs> · <https://t.co/Pz6P0FR4vG> · <https://www.meshy.ai/pricing?utm_medium=event&amp;utm_campaign=hermeslaunch&amp;utm_content=hermes&amp;couponid=1USD_event&amp;promocode=hermes&amp;cycle=monthly>
 
+## [@chrisrohlf · 2026-10-22T22:18:19+00:00](<https://x.com/i/status/2113394547233259792>)
+
+<!-- radar-post {"author":{"handle":"chrisrohlf","id":"22195205","name":"chrisrohlf"},"kind":"repost","link_card":{"title":"LLMs are making formal software verification feasible at a much larger scale","url":"https://www.anthropic.com/research/formal-verification"},"links":["https://t.co/mmSUQToWh8","https://www.anthropic.com/research/formal-verification"],"post_id":"2113394547233259792","post_url":"https://x.com/i/status/2113394547233259792","posted_at":"2026-10-22T22:18:19+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Brilliant work from my colleagues on FRT and Theorem on using Claude to scale formal verification methods on real world software
+>
+> https://t.co/mmSUQToWh8
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**LLMs are making formal software verification feasible at a much larger scale**
+
+<!-- radar-text link_card.description -->
+> Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.
+
+**Links** · <https://t.co/mmSUQToWh8> · <https://www.anthropic.com/research/formal-verification>
+
 ## [@CausMoney · 2026-10-22T22:54:43+00:00](<https://x.com/i/status/2113403707022778774>)
 
 <!-- radar-post {"author":{"handle":"CausMoney","id":"1305905708018348032","name":"加美财经caus.com"},"kind":"repost","link_card":{"title":"时报新民调显示，年轻选民大规模倒向民主党，特朗普支持率只有16%","url":"https://www.caus.com/all-articles/news/431938/"},"links":["https://t.co/OYZ1OO5Vvq","https://www.caus.com/all-articles/news/431938/"],"post_id":"2113403707022778774","post_url":"https://x.com/i/status/2113403707022778774","posted_at":"2026-10-22T22:54:43+00:00","repost_time":null,"reposted_by":[{"handle":"marimo_mai","id":"1506555681876639747","name":"一粒麦"}]} -->
@@ -105994,6 +106256,39 @@
 **Links** · <https://t.co/1DOHqLZU5X> · <https://thediplomat.com/2026/10/china-capitalizes-on-americas-scientific-brain-drain/>
 
 **Media** · <https://pbs.twimg.com/media/HVQOeLzXUAASsiI.jpg>
+
+## [@logangraham · 2026-10-23T00:22:10+00:00](<https://x.com/i/status/2113425715987403122>)
+
+<!-- radar-post {"author":{"handle":"logangraham","id":"47195143","name":"Logan Graham"},"kind":"repost","post_id":"2113425715987403122","post_url":"https://x.com/i/status/2113425715987403122","posted_at":"2026-10-23T00:22:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"original","link_card":{"title":"LLMs are making formal software verification feasible at a much larger scale","url":"https://www.anthropic.com/research/formal-verification"},"links":["https://t.co/zUyx8CjBEk","https://www.anthropic.com/research/formal-verification"],"post_id":"2113390212911083894","post_url":"https://x.com/i/status/2113390212911083894","posted_at":"2026-10-22T22:01:06+00:00"},"quotes":"https://x.com/i/status/2113390212911083894","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> step 1: find and fix all the bugs
+>
+> step 2: rewrite the foundations of software to not have bugs in the first place
+>
+> Proud of this work from @keenlooks and @theoremlabs and team. This is a glimpse of the direction we're going.
+
+**Quote** · <https://x.com/i/status/2113390212911083894>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @AnthropicAI
+
+<!-- radar-text quote_post.text -->
+> New on our Frontier Red Team blog: using Claude to formally verify software at large scale.
+>
+> Formal verification can prove that code is free of certain bugs, but historically it has only been feasible for small codebases (or required a lot of expert time).
+>
+> With AI models, however, this is beginning to change. In collaboration with @theoremlabs, we used Claude to prove security properties in over one hundred real-world open-source libraries over the span of a few weeks.
+>
+> Read our research in full here: https://t.co/zUyx8CjBEk
+
+**LLMs are making formal software verification feasible at a much larger scale**
+
+<!-- radar-text quote_post.link_card.description -->
+> Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.
+
+**Links** · <https://t.co/zUyx8CjBEk> · <https://www.anthropic.com/research/formal-verification>
 
 ## [@NickADobos · 2026-10-23T00:40:24+00:00](<https://x.com/i/status/2113430301183823901>)
 
@@ -106416,6 +106711,44 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2113595240632500224/vid/avc1/1280x720/aS6-g1TQz_uyXuUM.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2113595240632500224/img/Uhp7XNQTHFU3X5by.jpg>
 
+## [@random_walker · 2026-10-23T11:44:10+00:00](<https://x.com/i/status/2113597344902001047>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse","https://t.co/d58L9q6jyR"],"post_id":"2113597344902001047","post_url":"https://x.com/i/status/2113597344902001047","posted_at":"2026-10-23T11:44:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"original","links":["https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse","https://t.co/ldxVTVpZBT"],"media":[{"height":623,"id":"2113511708732076032","type":"photo","url":"https://pbs.twimg.com/media/HVSzs4OasAAao2C.png","width":830}],"post_id":"2113516292238147954","post_url":"https://x.com/i/status/2113516292238147954","posted_at":"2026-10-23T06:22:05+00:00"},"quotes":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Such a great post! Insights I particularly appreciated:
+> - "Why hasn’t a huge discontinuity in damages happened since the dawn of scaled AI? This non-responsiveness of damages to a rising tide of AI capabilities is the major conceptual crux, and stumbling block, of all AI security policy today."
+> - "cybercriminals are unskilled and get arrested a lot ... Criminal organizations need to base themselves in middle and lower income countries, where they can pay less and hire people who have few formal-economy options. ... I think folks in the AI safety and cyber world sometimes imagine adversaries as their Waluigi twins, implicit MIT graduates; in fact, in cybercrime we’re dealing with a lower-skill demographic."
+> - "Criminals also contend with the risk and reality of arrest, sanction, interdiction, and prosecution, which caps their ability to scale: the larger the organization, the more domestic and international law enforcement attention it attracts."
+> - "It took the attacker ecosystem a very long time to mature the workflows, business models, and industrial divisions of labor that scaled ransomware into a multi-billion dollar industry, and it’ll take a long time to develop new models that centrally leverage AI throughout criminal labor processes... it took 5-8 years for ransomware to become a huge deal"
+> - "As risk professionals we should assume this will all change and that what we have now is a defender-dominant window in which we can prepare for some very bad possible futures"
+> Lots of interesting charts too: https://t.co/d58L9q6jyR
+
+**Quote** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse> · <https://t.co/d58L9q6jyR>
+
+**Quoted post** · @joshua_saxe
+
+<!-- radar-text quote_post.text -->
+> Contrary to the implicit mental models of many on this website, cybercriminals aren't the security-engineer Waluigis of Stanford-educated big tech engineers, or the criminal analogs of a16z-backed AI pentesting startups.
+>
+> They're generally less talented, recruited from middle-income countries with weak legal oversight and fewer legal tech job options, and struggle with arrests, sanctions, retaining talent, and stable access to AI inference.  Ransomware took years to become a scaled business under these conditions, and AI-native organized criminal syndicates that fully leverage the power of AI to scale may take awhile too.
+>
+> Nation-states, meanwhile, are quick to adopt AI for vulnerability research and exploit development, but historically slow to deeply retool military operations with new technologies.  And potentially devastating agentic cyber swarms may become weapons in their arsenals alongside e.g. ballistic missiles that they possess but don't immediately use.
+>
+> So to those calling php2shell "the worst day in cyber ever" and expecting immediate spikes in cyber damages: there isn't the direct relationship between new capabilities and new damages you're imagining.&#32;&#32;
+>
+> This is good news, obviously.  It means defenders have time to prepare (and we should be shouting from the rooftops that we're in a defense-advantaged interregnum, currently).  Huge risks are approaching but at the pace of technology diffusion into less innovative parts of the world economy and state sector, not at the pace of AI capability growth.
+>
+> Full version: https://t.co/ldxVTVpZBT
+
+**Links** · <https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse> · <https://t.co/ldxVTVpZBT>
+
+**Media** · <https://pbs.twimg.com/media/HVSzs4OasAAao2C.png>
+
 ## [@wangdan1989 · 2026-10-23T13:28:56+00:00](<https://x.com/i/status/2113623711639355473>)
 
 <!-- radar-post {"author":{"handle":"wangdan1989","id":"98864871","name":"王丹"},"kind":"repost","media":[{"height":2048,"id":"2113622312310468608","type":"photo","url":"https://pbs.twimg.com/media/HVUYS2qa8AA6bLx.jpg","width":943},{"height":2048,"id":"2113622312297926656","type":"photo","url":"https://pbs.twimg.com/media/HVUYS2nbkAABXC3.jpg","width":943},{"height":2048,"id":"2113622312276918272","type":"photo","url":"https://pbs.twimg.com/media/HVUYS2ibAAAJGP2.jpg","width":943},{"height":2048,"id":"2113622312272687104","type":"photo","url":"https://pbs.twimg.com/media/HVUYS2hacAAjimB.jpg","width":943}],"post_id":"2113623711639355473","post_url":"https://x.com/i/status/2113623711639355473","posted_at":"2026-10-23T13:28:56+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -106437,6 +106770,31 @@
 
 **Media** · <https://pbs.twimg.com/media/HVUYS2qa8AA6bLx.jpg> · <https://pbs.twimg.com/media/HVUYS2nbkAABXC3.jpg> · <https://pbs.twimg.com/media/HVUYS2ibAAAJGP2.jpg> · <https://pbs.twimg.com/media/HVUYS2hacAAjimB.jpg>
 
+## [@jachiam0 · 2026-10-23T13:53:07+00:00](<https://x.com/i/status/2113629795364057559>)
+
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2113629795364057559","post_url":"https://x.com/i/status/2113629795364057559","posted_at":"2026-10-23T13:53:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"original","link_card":{"title":"Wall Street prepares for AI's \"day after\"","url":"https://www.axios.com/2026/10/23/ai-catastrophe-wall-street"},"links":["https://t.co/emsiMsd0ik","https://www.axios.com/2026/10/23/ai-catastrophe-wall-street"],"post_id":"2113592231286255625","post_url":"https://x.com/i/status/2113592231286255625","posted_at":"2026-10-23T11:23:51+00:00"},"quotes":"https://x.com/i/status/2113592231286255625","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> It strikes me that it would be wise and prudent for AI agent companies to voluntarily and preemptively disconnect their agentic services from bank accounts until the cybersecurity crisis is better resolved and circuit-breakers implemented for cascading jailbreak or prompt injection scenarios.
+
+**Quote** · <https://x.com/i/status/2113592231286255625>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @axios
+
+<!-- radar-text quote_post.text -->
+> NEW: America's largest banks are working to prevent AI worst-case scenarios.&#32;
+>
+> But they're also preparing for the "day after" a catastrophe, Axios has learned. https://t.co/emsiMsd0ik
+
+**Wall Street prepares for AI's "day after"**
+
+<!-- radar-text quote_post.link_card.description -->
+> A slew of AI concerns have led banks to prepare for the worst.
+
+**Links** · <https://t.co/emsiMsd0ik> · <https://www.axios.com/2026/10/23/ai-catastrophe-wall-street>
+
 ## [@dwallacewells · 2026-10-23T13:59:49+00:00](<https://x.com/i/status/2113631481650417965>)
 
 <!-- radar-post {"author":{"handle":"dwallacewells","id":"260478229","name":"David Wallace-Wells"},"kind":"repost","post_id":"2113631481650417965","post_url":"https://x.com/i/status/2113631481650417965","posted_at":"2026-10-23T13:59:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113584460075876628","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -106447,6 +106805,15 @@
 **Quote** · <https://x.com/i/status/2113584460075876628>
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@WHITEHACKSEC · 2026-10-23T14:35:59+00:00](<https://x.com/i/status/2113640585449836767>)
+
+<!-- radar-post {"author":{"handle":"WHITEHACKSEC","id":"2462852076","name":"threlfall"},"kind":"repost","post_id":"2113640585449836767","post_url":"https://x.com/i/status/2113640585449836767","posted_at":"2026-10-23T14:35:59+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @joshua_saxe your new post on criminal economics was a great bit of intel for folks. I think people under estimate how small the arbitrage opportunities have to be for criminal markets to operate. Look at sms pumping. You’re getting robbed for tractions of a penny at a time. Super frustrating to deal with.
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@_NathanCalvin · 2026-10-23T14:47:08+00:00](<https://x.com/i/status/2113643391518929235>)
 
@@ -106501,6 +106868,34 @@
 > - The employees deny being the leak. Ryan also denies being the leak. We have no proof besides that these researchers were in contact with Ryan.
 
 **Quote** · <https://x.com/i/status/2113438537798525372>
+
+## [@snewmanpv · 2026-10-23T14:51:01+00:00](<https://x.com/i/status/2113644368338776373>)
+
+<!-- radar-post {"author":{"handle":"snewmanpv","id":"205486394","name":"Steve Newman"},"kind":"repost","post_id":"2113644368338776373","post_url":"https://x.com/i/status/2113644368338776373","posted_at":"2026-10-23T14:51:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"original","post_id":"2113339619458601464","post_url":"https://x.com/i/status/2113339619458601464","posted_at":"2026-10-22T18:40:03+00:00"},"quotes":"https://x.com/i/status/2113339619458601464","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This is *the* question of the moment. It's obvious that the cyber sky is about to fall, but it's been obvious before and didn't happen. To the extent we can explain why, we can attempt to predict whether this time is different (and how to mitigate that).
+
+**Quote** · <https://x.com/i/status/2113339619458601464>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @joshua_saxe
+
+<!-- radar-text quote_post.text -->
+> I don't think "everything is fine," but anyone claiming that php2shell is "the worst day in cybersecurity history" needs to explain why there's more risk here than:
+>
+> Innumerable celebrity vulns and exploit PoCs,
+> Serious protocol bugs in TCP/IP/DNS,
+> Out-of-control worm incidents,
+> Nation-state attacks on economies/critical infrastructure e.g. Russia-&gt;Ukraine,
+> Kernel packet-parsing bugs in popular operating systems,
+> The proliferation of AI social engineering tools since 2022,
+> The proliferation of AI hacking tools.
+>
+> If you can't explain why this time is different/worse, with reference to clear technical mechanisms and attacker motivations, you don't have a serious argument..
+>
+> I also think this kind of alarmism detracts from the genuine fact that we have a looming crisis in security due to AI which we need correct risk models for
 
 ## [@CaseyNewton · 2026-10-23T14:52:20+00:00](<https://x.com/i/status/2113644700314030579>)
 
@@ -106573,6 +106968,17 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2113646105191673856/vid/avc1/1920x1080/SWTaaA308ZvJKr49.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2113646105191673856/img/AR9na-GdgiPIW_Ix.jpg>
 
+## [@jaykreps · 2026-10-23T15:46:54+00:00](<https://x.com/i/status/2113658428996694393>)
+
+<!-- radar-post {"author":{"handle":"jaykreps","id":"126226388","name":"Jay Kreps"},"kind":"repost","post_id":"2113658428996694393","post_url":"https://x.com/i/status/2113658428996694393","posted_at":"2026-10-23T15:46:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Ironically, @joshua_saxe says the thing saving us from total AI cyber apocalypse is diffusion…it takes a long time for low skill cyber criminals and governments to master the new tools.
+
+**Quote** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@balesni · 2026-10-23T15:57:54+00:00](<https://x.com/i/status/2113661199728714163>)
 
 <!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2113661199728714163","post_url":"https://x.com/i/status/2113661199728714163","posted_at":"2026-10-23T15:57:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113649836100931761","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -106583,6 +106989,17 @@
 **Quote** · <https://x.com/i/status/2113649836100931761>
 
 **Reposted by** @DKokotajlo · repost time unknown
+
+## [@GerritD · 2026-10-23T15:57:57+00:00](<https://x.com/i/status/2113661211858682272>)
+
+<!-- radar-post {"author":{"handle":"GerritD","id":"18699145","name":"Gerrit De Vynck 🦭"},"kind":"repost","post_id":"2113661211858682272","post_url":"https://x.com/i/status/2113661211858682272","posted_at":"2026-10-23T15:57:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> a lot of people seem to assume that as soon as the tools are available, new legions of criminals rush into becoming hackers. but that's not how it works
+
+**Quote** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@gmiller · 2026-10-23T16:58:58+00:00](<https://x.com/i/status/2113676568405168366>)
 
@@ -106621,6 +107038,17 @@
 **Reply to** · <https://x.com/i/status/2113447618172862875>
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@nickdothutton · 2026-10-23T17:32:00+00:00](<https://x.com/i/status/2113684880378720541>)
+
+<!-- radar-post {"author":{"handle":"nickdothutton","id":"804055443538669568","name":"Nick Hutton"},"kind":"repost","post_id":"2113684880378720541","post_url":"https://x.com/i/status/2113684880378720541","posted_at":"2026-10-23T17:32:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2113339619458601464","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Back in the early 90s every single one of the half dozen services you were probably exposing, and all levels of your stack, were packed with regularly surfaced vulnerabilities.  App-level Firewalls were primitive, and even their protection came at significant cost to performance and sometimes functionality.
+
+**Quote** · <https://x.com/i/status/2113339619458601464>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@RookieRicardoR · 2026-10-23T17:35:51+00:00](<https://x.com/i/status/2113685849716232452>)
 
@@ -106780,6 +107208,27 @@
 
 **Links** · <https://openai.com/index/securing-our-frontier-model-training-environment/> · <https://t.co/EmEZsFRMcF>
 
+## [@mattjay · 2026-10-23T19:48:00+00:00](<https://x.com/i/status/2113719105559711907>)
+
+<!-- radar-post {"author":{"handle":"mattjay","id":"15040971","name":"Matt Johansen"},"kind":"repost","post_id":"2113719105559711907","post_url":"https://x.com/i/status/2113719105559711907","posted_at":"2026-10-23T19:48:00+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I've led vulnerability management for some very large companies. I've been in the trusted embargo 0day info sharing rooms.
+>
+> I think it would be negligent at this point to assume that they will be the norm moving forward.
+>
+> We can't expect to get a nice coordinated vuln announcement and patch handed to us in private with weeks to handle it.
+>
+> We need layers of defense so 0days in internet facing devices won't be catastrophic. We need machine speed detections and response.
+>
+> And of course we need to figure out the new norm of how we handle 0days in hours not days. This will take agents and harnesses you might not have yet.
+>
+> A lot of this has been true for a while, but you could get away with handling in fire drill mode when happened and put off the actual engineering.
+>
+> As people are saying, the interest rates on security tech debt just skyrocketed.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@CDP_Germany · 2026-10-23T19:54:03+00:00](<https://x.com/i/status/2113720628725600762>)
 
 <!-- radar-post {"author":{"handle":"CDP_Germany","id":"2056059630812356608","name":"中国民主党德国党部"},"kind":"repost","media":[{"height":681,"id":"2113720608047443968","type":"photo","url":"https://pbs.twimg.com/media/HVVxsa0XMAADf4S.jpg","width":1206}],"post_id":"2113720628725600762","post_url":"https://x.com/i/status/2113720628725600762","posted_at":"2026-10-23T19:54:03+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -106901,6 +107350,17 @@
 **Reposted by** @So8res, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/gAEn3hnGK3> · <https://t.co/wHyMV5OYnz> · <https://x.com/DKokotajlo/status/2092733398238605753> · <https://x.com/METR_Evals/status/2113290985145012628>
+
+## [@aviskowron · 2026-10-23T21:31:22+00:00](<https://x.com/i/status/2113745116917899750>)
+
+<!-- radar-post {"author":{"handle":"aviskowron","id":"1626088127142977536","name":"Aviya Skowron"},"kind":"repost","post_id":"2113745116917899750","post_url":"https://x.com/i/status/2113745116917899750","posted_at":"2026-10-23T21:31:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> great article on the business of cybercrime and the constraints cybercriminals face
+
+**Quote** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@Kenntnis22 · 2026-10-23T23:00:01+00:00](<https://x.com/i/status/2113767428736110624>)
 
@@ -107408,6 +107868,33 @@
 
 **Links** · <https://github.com/spesmilo/electrum/security/advisories/GHSA-6jp4-8v48-cc5v> · <https://t.co/EayMVF94V3>
 
+## [@bahradx · 2026-10-24T15:44:26+00:00](<https://x.com/i/status/2114020199607521288>)
+
+<!-- radar-post {"author":{"handle":"bahradx","id":"1941899043195756545","name":"Bahrad Sokhansanj"},"kind":"repost","post_id":"2114020199607521288","post_url":"https://x.com/i/status/2114020199607521288","posted_at":"2026-10-24T15:44:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This is true for all kinds of potential misuse risks—including bioterrorism. That isn't to say that there is never any bioterror uplift, or that experts who study it aren't thoughtful, but a lot of generic AI folks use mental models overly informed by who they are themsleves.
+
+**Quote** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+## [@MargRev · 2026-10-24T15:58:06+00:00](<https://x.com/i/status/2114023639343681816>)
+
+<!-- radar-post {"author":{"handle":"MargRev","id":"252672612","name":"Marginal Revolution"},"kind":"repost","link_card":{"title":"Why are cybersecurity losses not worse? - Marginal REVOLUTION","url":"https://marginalrevolution.com/marginalrevolution/2026/10/why-are-cybersecurity-losses-not-worse.html"},"links":["https://marginalrevolution.com/marginalrevolution/2026/10/why-are-cybersecurity-losses-not-worse.html","https://t.co/zMEmQcQrbs"],"post_id":"2114023639343681816","post_url":"https://x.com/i/status/2114023639343681816","posted_at":"2026-10-24T15:58:06+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Why are cybersecurity losses not worse? https://t.co/zMEmQcQrbs
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Why are cybersecurity losses not worse? - Marginal REVOLUTION**
+
+<!-- radar-text link_card.description -->
+> Here’s the first part of my theory: cybercriminals are not the organized geniuses we implicitly imagine. Anyone building a criminal gang has to find candidates willing to forgo more stable opportun...
+
+**Links** · <https://marginalrevolution.com/marginalrevolution/2026/10/why-are-cybersecurity-losses-not-worse.html> · <https://t.co/zMEmQcQrbs>
+
 ## [@gmiller · 2026-10-24T16:29:33+00:00](<https://x.com/i/status/2114031553529708726>)
 
 <!-- radar-post {"author":{"handle":"gmiller","id":"3656836876","name":"Geoffrey Miller"},"kind":"repost","post_id":"2114031553529708726","post_url":"https://x.com/i/status/2114031553529708726","posted_at":"2026-10-24T16:29:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jakozloski","id":"16674675","name":"Jake Kozloski"},"kind":"original","post_id":"2113928484351561956","post_url":"https://x.com/i/status/2113928484351561956","posted_at":"2026-10-24T09:40:00+00:00"},"quotes":"https://x.com/i/status/2113928484351561956","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -107594,6 +108081,33 @@
 
 **Links** · <https://t.co/8v1CyPEXFr> · <https://www.washingtonsun.com/whitehouse/white-house-weighing-mass-pardons-for-junior-staff>
 
+## [@metaviv · 2026-10-24T22:04:01+00:00](<https://x.com/i/status/2114115723736064317>)
+
+<!-- radar-post {"author":{"handle":"metaviv","id":"341075360","name":"Aviv Ovadya 🥦"},"kind":"repost","links":["https://arxiv.org/abs/1907.11274","https://aviv.medium.com/the-path-to-deepfake-harm-da4effb541bd","https://t.co/67Oq5chwNB","https://t.co/nKnUtXFuth"],"media":[{"height":460,"id":"2114107628913909760","type":"photo","url":"https://pbs.twimg.com/media/HVbRr_5bYAAaqY6.png","width":544}],"post_id":"2114115723736064317","post_url":"https://x.com/i/status/2114115723736064317","posted_at":"2026-10-24T22:04:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113516292238147954","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I (and @jesswhittles) wrote about this a bit in 2019; based on a talk I gave at OpenAI following GPT-2 and other AI research. (https://t.co/nKnUtXFuth / https://t.co/67Oq5chwNB)
+>
+> That said, I am unsure how long this "attacker diffusion lag" will prevent significant harm on our current trajectory.&#32;
+>
+> Why? If AI systems can effectively delegate and work together at scale, that eliminates many of the obstacles.
+> There is far less to prevent one bad actor from operating at arbitrary scale.
+>
+> Current open models aren't that great at "being an effective organization".
+> Closed models operating at such a scale can (theoretically) be caught via monitoring.
+> This could perhaps change very quickly (new model improvements, scaffolding, releases, etc.)&#32;
+>
+> I'm curious which bottlenecks others think are most likely to persist even if that changes?
+> (and how long it will take for that to change)
+
+**Reply to** · <https://x.com/i/status/2113516292238147954>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://arxiv.org/abs/1907.11274> · <https://aviv.medium.com/the-path-to-deepfake-harm-da4effb541bd> · <https://t.co/67Oq5chwNB> · <https://t.co/nKnUtXFuth>
+
+**Media** · <https://pbs.twimg.com/media/HVbRr_5bYAAaqY6.png>
+
 ## [@nxthompson · 2026-10-24T22:49:30+00:00](<https://x.com/i/status/2114127170335645956>)
 
 <!-- radar-post {"author":{"handle":"nxthompson","id":"16892481","name":"nxthompson"},"kind":"repost","links":["https://t.co/OBAGL3nfkN","https://www.youtube.com/watch?v=n8xpeNhj4SU"],"media":[{"duration":136.269,"format":"video/mp4","height":1920,"id":"2114124988546699264","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2114124988546699264/img/7hROLgF4Oacxe3sr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2114124988546699264/vid/avc1/1080x1920/hjWpagd5y16u46_k.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/n8xpeNhj4SU/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/n8xpeNhj4SU","width":1280}],"post_id":"2114127170335645956","post_url":"https://x.com/i/status/2114127170335645956","posted_at":"2026-10-24T22:49:30+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -107691,6 +108205,19 @@
 **Links** · <https://t.co/mI7LyS4j9y> · <https://www.ft.com/content/62b83fcf-efad-418d-ba6a-569344fa7ecb>
 
 **Media** · <https://pbs.twimg.com/media/HVby0NOXsAAuQoK.jpg>
+
+## [@chrisrohlf · 2026-10-25T00:52:08+00:00](<https://x.com/i/status/2114158031151759523>)
+
+<!-- radar-post {"author":{"handle":"chrisrohlf","id":"22195205","name":"chrisrohlf"},"kind":"repost","post_id":"2114158031151759523","post_url":"https://x.com/i/status/2114158031151759523","posted_at":"2026-10-25T00:52:08+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> One potential outcome of the vulnpocalypse is that companies decide the cost (in risk, dollars, and engineering hours) of OSS dependencies is too high. Vulnerability management isn’t cheap or glamorous, and it’s unlikely that you need all of the attack surface you inherit with these packages. All of the small packages from the many transitive dependencies you inherit present supply chain risk that likely outweighs whatever value you’re getting from that few hundred lines of code.
+>
+> The cost of the tokens to rewrite the fraction of that code you need, and maintaining it as 1p code, will eventually be lower than the continued cost of dependency management.
+>
+> This will improve security, but would have negative consequences for the OSS ecosystem.
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@V_brigade_Eric · 2026-10-25T01:16:12+00:00](<https://x.com/i/status/2114164089081712937>)
 
@@ -109140,14 +109667,14 @@
 
 ## [@ChrisPainterYup · 2026-10-27T00:19:52+00:00](<https://x.com/i/status/2114874686945579100>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/jSSSklxsdD"],"media":[{"height":1362,"id":"2114873623563649024","type":"photo","url":"https://pbs.twimg.com/media/HVmKWwVawAAi18a.jpg","width":1396}],"post_id":"2114874686945579100","post_url":"https://x.com/i/status/2114874686945579100","posted_at":"2026-10-27T00:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/jSSSklxsdD"],"media":[{"height":1362,"id":"2114873623563649024","type":"photo","url":"https://pbs.twimg.com/media/HVmKWwVawAAi18a.jpg","width":1396}],"post_id":"2114874686945579100","post_url":"https://x.com/i/status/2114874686945579100","posted_at":"2026-10-27T00:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > I’m building a team in DC. Everyone in Washington has a stake in ensuring that reliable info about alignment and RSI reaches the public.
 >
 > We need trustworthy communicators who can explain METR's loss-of-control risk assessments and goals to policymakers. https://t.co/jSSSklxsdD
 
-**Reposted by** @METR_Evals · repost time unknown
+**Reposted by** @joshua_saxe, @METR_Evals · repost time unknown
 
 **Links** · <https://t.co/jSSSklxsdD>
 
@@ -109526,6 +110053,27 @@
 
 **Media** · <https://pbs.twimg.com/media/HVm-vIoXUAA8ZPl.jpg> · <https://pbs.twimg.com/media/HVm-wkMXUAADZOU.jpg> · <https://pbs.twimg.com/media/HVm-8d9XQAAhSuX.png> · <https://pbs.twimg.com/media/HVm-9WOWgAA-hhh.jpg>
 
+## [@BarrAlexandra · 2026-10-27T05:07:33+00:00](<https://x.com/i/status/2114947084524912698>)
+
+<!-- radar-post {"author":{"handle":"BarrAlexandra","id":"508886826","name":"Alexandra Barr"},"kind":"repost","post_id":"2114947084524912698","post_url":"https://x.com/i/status/2114947084524912698","posted_at":"2026-10-27T05:07:33+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> i feel so excited for econ majors these days — there’s so much alpha in knowing the discipline well and applying it to ai alignment&#32;
+>
+> seems important to study
+> - game theory
+> - collective action problems
+> - invisible incentives&#32;
+>
+> to better understand&#32;
+> - swarm behavior&#32;
+> - revealed preferences&#32;
+> - how the invisible hand guides agent behavior more than individual alignment
+>
+> what are ppl reading in the overlap of these two domains?
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@tszzl · 2026-10-27T06:10:10+00:00](<https://x.com/i/status/2114962843921678444>)
 
 <!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2114962843921678444","post_url":"https://x.com/i/status/2114962843921678444","posted_at":"2026-10-27T06:10:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"danintheory","id":"45825798","name":"Dan Roberts"},"kind":"original","link_card":{"title":"Working with academic communities to build scientific understanding","url":"https://openai.com/index/building-scientific-understanding-with-academic-communities/"},"links":["https://openai.com/index/building-scientific-understanding-with-academic-communities/","https://t.co/9BX8HWQDTJ"],"post_id":"2114833682469122314","post_url":"https://x.com/i/status/2114833682469122314","posted_at":"2026-10-26T21:36:56+00:00"},"quotes":"https://x.com/i/status/2114833682469122314","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -109824,6 +110372,26 @@
 **Links** · <https://t.co/iESz6LT9Hp>
 
 **Media** · <https://video.twimg.com/amplify_video/2115104235545325568/vid/avc1/3840x2160/jd7lvyr3c6C-C2v-.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2115104235545325568/img/mjxkf8ZCu9ejjouD.jpg>
+
+## [@logangraham · 2026-10-27T16:32:07+00:00](<https://x.com/i/status/2115119361833013370>)
+
+<!-- radar-post {"author":{"handle":"logangraham","id":"47195143","name":"Logan Graham"},"kind":"repost","link_card":{"title":"Distributional AGI Safety","url":"https://arxiv.org/abs/2512.16856"},"links":["https://arxiv.org/abs/2512.16856","https://t.co/TqqUSDMu74"],"post_id":"2115119361833013370","post_url":"https://x.com/i/status/2115119361833013370","posted_at":"2026-10-27T16:32:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115088984498163823","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @BarrAlexandra The goats / people thinking about this: @sebkrier @ahall_research @alexolegimas @weballergy @FranklinMatija and I dream of a world where @tylercowen spends his time figuring out what economic governance of an agent world looks like
+>
+> GDM has good stuff like https://t.co/TqqUSDMu74
+
+**Reply to** · <https://x.com/i/status/2115088984498163823>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Distributional AGI Safety**
+
+<!-- radar-text link_card.description -->
+> AI safety and alignment research has predominantly been focused on methods for safeguarding individual AI systems, resting on the assumption of an eventual emergence of a monolithic Artificial...
+
+**Links** · <https://arxiv.org/abs/2512.16856> · <https://t.co/TqqUSDMu74>
 
 ## [@NousResearch · 2026-10-27T16:36:46+00:00](<https://x.com/i/status/2115120531611787323>)
 
@@ -110329,6 +110897,23 @@
 > @kalomaze this is for a model that makes a beat saber level from a song? does that work well nowadays?
 
 **Reply to** · <https://x.com/i/status/2115217183555174548>
+
+## [@ChaseHasbrouck · 2026-10-28T04:08:57+00:00](<https://x.com/i/status/2115294726685626854>)
+
+<!-- radar-post {"author":{"handle":"ChaseHasbrouck","id":"619350861","name":"Chase Hasbrouck"},"kind":"repost","links":["https://t.co/4jbcagi5vh","https://weis2026.econinfosec.org/wp-content/uploads/sites/13/2026/05/WEIS2026_paper_12.pdf"],"post_id":"2115294726685626854","post_url":"https://x.com/i/status/2115294726685626854","posted_at":"2026-10-28T04:08:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2115179692353265839","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @joshua_saxe Josh, good post. Have you read the Hughes paper from WEIS 2026? It would be a good start for the more rigorous work you're looking into.
+>
+> https://t.co/4jbcagi5vh
+>
+> (And my thoughts have shifted to worldwide economic disruptions from AI generating more cybercrime in passing.)
+
+**Reply to** · <https://x.com/i/status/2115179692353265839>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/4jbcagi5vh> · <https://weis2026.econinfosec.org/wp-content/uploads/sites/13/2026/05/WEIS2026_paper_12.pdf>
 
 ## [@Andercot · 2026-10-28T04:32:57+00:00](<https://x.com/i/status/2115300767297106251>)
 
@@ -110905,6 +111490,46 @@
 
 **Reposted by** @robertwiblin · repost time unknown
 
+## [@sytelus · 2026-10-28T20:55:37+00:00](<https://x.com/i/status/2115548060499714265>)
+
+<!-- radar-post {"author":{"handle":"sytelus","id":"7637292","name":"Shital Shah"},"kind":"repost","post_id":"2115548060499714265","post_url":"https://x.com/i/status/2115548060499714265","posted_at":"2026-10-28T20:55:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DanielLockyer","id":"230209403","name":"Daniel Lockyer"},"kind":"original","links":["https://t.co/Re5uCiGJ3A"],"media":[{"height":619,"id":"2115334979009826816","type":"photo","url":"https://pbs.twimg.com/media/HVst9LTW0AAKFjp.jpg","width":1199}],"post_id":"2115360923145712015","post_url":"https://x.com/i/status/2115360923145712015","posted_at":"2026-10-28T08:32:00+00:00"},"quotes":"https://x.com/i/status/2115360923145712015","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I don’t think people realize how selfless and wonderful the StackOverflow’s founders were.
+>
+> Unlike reddit, x etc they insisted ALL of their content will be 100% open, nothing will ever be locked up in walled garden.&#32;
+>
+> They made it a point by even offering structured data downloads!&#32;
+>
+> They didn’t cared people cloning the website. They didn’t worry about putting the whole monetization thing at risk.
+>
+> It was a true hacker spirit in it’s purest form.
+>
+> Most folks won’t be able to grasp how hard this is. You are on top of the world. Millions of people depend on you daily. You have the rarest opportunity to rack in billions. And you still stay true to your principles.
+>
+> This exactly in turn later enabled AI revolution. I still remember downloading entire SO archives and preparing it for pre-training while Reddit and others went onto lawfare and firewalling the content. Note that this was the content their users - not reddit employees - had created for free and voluntarily to help others and the world. But they locked it all up for profiting from it personally.
+>
+> SO did none of that. I think they knew they will be sacrificed at the altar. Yet it will exactly serve the intent of their founding principles to help others and the world, now through AI, even at bigger scale.
+>
+> All of today’s models are built upon efforts of such true pure hackers who spent their days and years to create training data for AIs. I was a proud SO contributer for many years and there are couple of times while testing models I did felt that models might have used my answers 😇.
+>
+> Hats off to @codinghorror and @spolsky and so many builders and hackers at SO for moving the world forward, one revolution at a time 🫡.
+
+**Quote** · <https://x.com/i/status/2115360923145712015>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @DanielLockyer
+
+<!-- radar-text quote_post.text -->
+> New record for Stack Overflow:
+>
+> &amp;lt;1000 questions posted last month https://t.co/Re5uCiGJ3A
+
+**Links** · <https://t.co/Re5uCiGJ3A>
+
+**Media** · <https://pbs.twimg.com/media/HVst9LTW0AAKFjp.jpg>
+
 ## [@audn_ai · 2026-10-28T21:58:50+00:00](<https://x.com/i/status/2115563971084464149>)
 
 <!-- radar-post {"author":{"handle":"audn_ai","id":"2097054239646269440","name":"Audn AI"},"kind":"repost","links":["https://platform.audn.ai","https://t.co/Ki2juBfxRY","https://t.co/fxTioulKh4"],"media":[{"height":478,"id":"2115563526727090177","type":"photo","url":"https://pbs.twimg.com/media/HVv90Z5XQAEHR5b.png","width":840}],"post_id":"2115563971084464149","post_url":"https://x.com/i/status/2115563971084464149","posted_at":"2026-10-28T21:58:50+00:00","repost_time":null,"reposted_by":[{"handle":"OrcaRouter","id":"2049258250923810816","name":"OrcaRouter 🐳"}]} -->
@@ -111018,6 +111643,32 @@
 > Pickup December 17th
 
 **Media** · <https://pbs.twimg.com/media/HVvPT9abQAAOD2k.jpg>
+
+## [@robinhanson · 2026-10-28T23:34:27+00:00](<https://x.com/i/status/2115588032753483986>)
+
+<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","post_id":"2115588032753483986","post_url":"https://x.com/i/status/2115588032753483986","posted_at":"2026-10-28T23:34:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"original","links":["https://github.com/joshsaxe/vulnpocalypse","https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse","https://t.co/fci8zjIfOm","https://t.co/ldxVTVprMl"],"post_id":"2115179692353265839","post_url":"https://x.com/i/status/2115179692353265839","posted_at":"2026-10-27T20:31:51+00:00"},"quotes":"https://x.com/i/status/2115179692353265839","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> "Everyone proposing an AI security policy intervention should have an explanation for the absence of significance uplift in damages from AI."
+
+**Quote** · <https://x.com/i/status/2115179692353265839>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @joshua_saxe
+
+<!-- radar-text quote_post.text -->
+> Why hasn't rapid growth in AI cyber capabilities 2022-2026 -- social engineering, vuln finding / exploit writing, agentic hacking -- led to a correspondingly rapid growth in cyber damages?
+>
+> Detailed analysis here: https://t.co/ldxVTVprMl
+>
+> This post has been popular, and folks have asked for my data sources and statistical models; here they are!
+>
+> https://t.co/fci8zjIfOm
+>
+> This has been a nights and weekend project to try to get the field to think about AI cybersecurity risk social scientifically; would love discussion &amp; feedback
+
+**Links** · <https://github.com/joshsaxe/vulnpocalypse> · <https://joshuasaxe181906.substack.com/p/if-the-vulnpocalypse-is-the-apocalypse> · <https://t.co/fci8zjIfOm> · <https://t.co/ldxVTVprMl>
 
 ## [@V_brigade_Eric · 2026-10-29T00:08:45+00:00](<https://x.com/i/status/2115596664052519212>)
 
@@ -112584,6 +113235,19 @@
 
 **Media** · <https://pbs.twimg.com/media/HV2cIyQaIAEYMuZ.jpg>
 
+## [@dyn___ · 2026-10-30T04:18:32+00:00](<https://x.com/i/status/2116021913013338538>)
+
+<!-- radar-post {"author":{"handle":"dyn___","id":"2369252168","name":"Aaron Grattafiori"},"kind":"repost","post_id":"2116021913013338538","post_url":"https://x.com/i/status/2116021913013338538","posted_at":"2026-10-30T04:18:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2116012178461331531","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @joshua_saxe Yep!! All of these model routers are instant RCE on basically millions? of systems.
+>
+> The models control what gets run, what gets displayed, the classifier checking the command... A good attack could be selective and only poison one command out of many or one system or everything.
+
+**Reply to** · <https://x.com/i/status/2116012178461331531>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@Kenntnis22 · 2026-10-30T04:50:00+00:00](<https://x.com/i/status/2116029830588461176>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/fVrllhX9UU"],"media":[{"duration":136.533,"format":"video/mp4","height":1280,"id":"2115922750250340352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115922750250340352/img/mARcNYvJYXQ8CVzB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115922750250340352/vid/avc1/720x1280/LoOSCjt73cyKn4dj.mp4","width":720},{"height":939,"id":"2115922750036443136","type":"photo","url":"https://pbs.twimg.com/media/HV1Eh9AXAAA7tqe.jpg","width":1169}],"post_id":"2116029830588461176","post_url":"https://x.com/i/status/2116029830588461176","posted_at":"2026-10-30T04:50:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -112780,6 +113444,29 @@
 > 02:26:07 Staying sane in a scary field
 
 **Media** · <https://video.twimg.com/amplify_video/2116150027496112128/vid/avc1/1920x1080/5gdW2ewkZt6exGRy.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2116150027496112128/img/9TPYqpMaYzSukI6b.jpg>
+
+## [@random_walker · 2026-10-30T13:48:52+00:00](<https://x.com/i/status/2116165441110323349>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://sage.cs.princeton.edu/trends/","https://sage.cs.princeton.edu/trends/emerging-trends-paper.pdf","https://t.co/8m13p9d70F","https://t.co/qxO21qWZfm","https://t.co/xGAvBCGW4a","https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent"],"media":[{"height":1152,"id":"2116164285378252802","type":"photo","url":"https://pbs.twimg.com/media/HV4gNKRW0AIfqKE.jpg","width":1804}],"post_id":"2116165441110323349","post_url":"https://x.com/i/status/2116165441110323349","posted_at":"2026-10-30T13:48:52+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Resharing our paper on the science of AI agent evaluation because the PHP vulnerability happened right as we announced the paper last week and our server was taken down all day to upgrade PHP 🫠&#32;
+>
+> PDF: https://t.co/8m13p9d70F
+> Webpage: https://t.co/xGAvBCGW4a
+> Blog: https://t.co/qxO21qWZfm
+>
+> There are growing calls for independent and embedded AI evaluation, especially of AI agents. But much remains unclear: what constitutes a “good” evaluation, what needs to be evaluated in the first place, and how best to coordinate and support the influx of people entering the burgeoning evaluation ecosystem.
+>
+> Our group at Princeton has been working to improve the state of AI agent evaluation for about three years. We teamed up with people who’ve done foundational work on evaluation at Stanford, the UK AI Security Institute, and Brookings. Our paper is titled Emerging Trends in AI Agent Evaluation. We synthesized the trends we see across three dimensions—the science and methods, the research agenda, and the evaluation ecosystem—with the goal to help those who are upskilling for this new paradigm. We also aim to equip evaluators, funders, and the public with a set of questions to ask, and provide actionable recommendations.
+>
+> By @flxcn, @steverab, @PKirgis, @nityndg, @RishiBommasani, @DubMagda, @CUdudec, @AnkaReuel, Elham Tabassi, @sayashk, and me.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://sage.cs.princeton.edu/trends/> · <https://sage.cs.princeton.edu/trends/emerging-trends-paper.pdf> · <https://t.co/8m13p9d70F> · <https://t.co/qxO21qWZfm> · <https://t.co/xGAvBCGW4a> · <https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent>
+
+**Media** · <https://pbs.twimg.com/media/HV4gNKRW0AIfqKE.jpg>
 
 ## [@jeremiecharris · 2026-10-30T13:51:41+00:00](<https://x.com/i/status/2116166150799470732>)
 
@@ -113142,6 +113829,17 @@
 **Links** · <https://neuron-lens.com/> · <https://t.co/DI2Cpajc3M>
 
 **Media** · <https://video.twimg.com/amplify_video/2116314487133208576/vid/avc1/1080x1080/LPr0NY3R_dmrUny0.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2116314487133208576/img/--GWrBjls_fQdaTs.jpg>
+
+## [@joshua_saxe · 2026-10-30T23:51:48+00:00](<https://x.com/i/status/2116317173513597120>)
+
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","post_id":"2116317173513597120","post_url":"https://x.com/i/status/2116317173513597120","posted_at":"2026-10-30T23:51:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2116288280815874096","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @tszzl Consciousness is substrate dependent said the LLM running on a trainium pod
+
+**Reply to** · <https://x.com/i/status/2116288280815874096>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@vivilinsv · 2026-10-31T00:48:55+00:00](<https://x.com/i/status/2116331549100789797>)
 
@@ -117939,6 +118637,22 @@
 
 **Media** · <https://pbs.twimg.com/media/HWT6fgpbYAA0I3V.jpg>
 
+## [@daveaitel · 2026-11-04T22:15:12+00:00](<https://x.com/i/status/2118104804635349051>)
+
+<!-- radar-post {"author":{"handle":"daveaitel","id":"8371802","name":"Dave Aitel"},"kind":"repost","link_card":{"title":"Cyber at the Frontier","url":"https://openai.com/cyber-at-the-frontier/?utm_source=x&utm_medium=social&utm_campaign=cyber_at_the_frontier&utm_content=employee_posts"},"links":["https://openai.com/cyber-at-the-frontier/?utm_source=x&utm_medium=social&utm_campaign=cyber_at_the_frontier&utm_content=employee_posts","https://t.co/8xvK3P4ZfU"],"post_id":"2118104804635349051","post_url":"https://x.com/i/status/2118104804635349051","posted_at":"2026-11-04T22:15:12+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/8xvK3P4ZfU
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Cyber at the Frontier**
+
+<!-- radar-text link_card.description -->
+> Join for the next era of cyber defense.
+
+**Links** · <https://openai.com/cyber-at-the-frontier/?utm_source=x&amp;utm_medium=social&amp;utm_campaign=cyber_at_the_frontier&amp;utm_content=employee_posts> · <https://t.co/8xvK3P4ZfU>
+
 ## [@DKokotajlo · 2026-11-04T22:19:26+00:00](<https://x.com/i/status/2118105870240543041>)
 
 <!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2118105870240543041","post_url":"https://x.com/i/status/2118105870240543041","posted_at":"2026-11-04T22:19:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118093146483810386","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -119447,6 +120161,36 @@
 **Reply to** · <https://x.com/i/status/2118426318836793659>
 
 **Reposted by** @DKokotajlo · repost time unknown
+
+## [@seanhn · 2026-11-05T19:45:19+00:00](<https://x.com/i/status/2118429474836595184>)
+
+<!-- radar-post {"author":{"handle":"seanhn","id":"15429588","name":"Sean Heelan"},"kind":"repost","post_id":"2118429474836595184","post_url":"https://x.com/i/status/2118429474836595184","posted_at":"2026-11-05T19:45:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","links":["https://openai.com/index/introducing-gpt-6-cyber/","https://t.co/Nzab3Z1Td6"],"media":[{"duration":7,"format":"video/mp4","height":1080,"id":"2118387217588465664","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118387217588465664/img/N2grMUmP0O_EMvS2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118387217588465664/vid/avc1/1920x1080/ggeDE9iY9Trxb8kO.mp4","width":1920}],"post_id":"2118390190246879554","post_url":"https://x.com/i/status/2118390190246879554","posted_at":"2026-11-05T17:09:13+00:00"},"quotes":"https://x.com/i/status/2118390190246879554","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Two thoughts on this:
+>
+> 1. Very cool. As someone who's primary interest is the offensive side of cyber, I love it. *chefs kiss* and congrats to the team.
+>
+> 2. You cannot bug hunt your way to 'secure'. AI doesn't change that. If your strategy for the next few years is to boil the oceans continuously scanning your same codebase, with the same broken architecture, with the same broken threat models, you are going to have a bad time. a) you're going to spend a fortune and b) you're going to keep getting hacked.
+
+**Quote** · <https://x.com/i/status/2118390190246879554>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @OpenAI
+
+<!-- radar-text quote_post.text -->
+> Introducing GPT‑6 Cyber: a major advance in security research that pairs stronger capabilities with better model alignment.
+>
+> The model powered the Linux kernel research we announced yesterday, and security teams at companies like Mozilla, Palo Alto Networks, Calif, and Cisco—alongside our own at OpenAI—are already putting it to work.
+>
+> GPT-6 Cyber is available to select Daybreak Red customers and we are expanding access over time.
+>
+> https://t.co/Nzab3Z1Td6
+
+**Links** · <https://openai.com/index/introducing-gpt-6-cyber/> · <https://t.co/Nzab3Z1Td6>
+
+**Media** · <https://video.twimg.com/amplify_video/2118387217588465664/vid/avc1/1920x1080/ggeDE9iY9Trxb8kO.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2118387217588465664/img/N2grMUmP0O_EMvS2.jpg>
 
 ## [@parvmahajan0 · 2026-11-05T20:16:28+00:00](<https://x.com/i/status/2118437310731858066>)
 
@@ -122197,6 +122941,32 @@
 
 **Links** · <https://t.co/LSChnUqGYi> · <https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai>
 
+## [@sebkrier · 2026-11-07T21:38:54+00:00](<https://x.com/i/status/2119182834162340095>)
+
+<!-- radar-post {"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","post_id":"2119182834162340095","post_url":"https://x.com/i/status/2119182834162340095","posted_at":"2026-11-07T21:38:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"reply","post_id":"2119131539384787433","post_url":"https://x.com/i/status/2119131539384787433","posted_at":"2026-11-07T18:15:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119124292507980199"},"quotes":"https://x.com/i/status/2119131539384787433","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> It depends a bit on what we mean by RSI I guess. I think foom or hard takeoff etc are pseudoscience. I'm not too fazed by many parts of the model development stack getting automated and employees getting more productive as a result - that's kind of already priced into my model of the world, and as the report notes this is mostly AI assistance rather than closed-loop autonomous R&amp;D.
+>
+> It's not clear to me that this leads to an exponential improvement on all capabilities but it's hard to say, I still expect them to progress rapidly. Maybe seeing similar trends on ecologically valid non-coding/maths evals would move me? I generally think the ECI index is an okay ish proxy measure out there, so seeing that grow exponentially would also be a signal but not determinative. A x1.9 step change isn't the same as sustained exponential or hyperbolic growth across the board. Ultimately a lot of these evals/benchmarks are really flawed and so many of these kinds of analyses index on them.
+>
+> It also seems like maintaining this for large amounts of time seems hard to sustain and we're already seeing diminishing returns: Ant's spending has grown far more than the model gains in the last year. In their S-1 Ant's R&amp;D spend went from ~$1.85B in H1 2025 to ~$9.7B in H1 2026 (and ~$9.5B in Q3)-a &gt;5x jump in spend for a ~1.9x faster benchmark slope.
+>
+> The ratio matters to me, and if this reversed in the coming years then I would have to seriously reconsider my views. In fact I think a more useful measure with these graphs would be to account for the amount of dollars invested - I suspect often they would look concave instead of convex. If that ratio reversed and we saw accelerating gains per R&amp;D dollar via autonomous algorithmic discovery, I'd seriously reconsider my views.
+>
+> Also finally, to the extent that concerns are about societal transformation, then it's less about models and more about the deployment side, and that this side has far more bottlenecks and serial-time dependent considerations. This is the part I'm more interested in ultimately and keeping an eye on.
+
+**Quote** · <https://x.com/i/status/2119131539384787433>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @CFGeek
+
+<!-- radar-text quote_post.text -->
+> @sebkrier @_NathanCalvin What evidence would be most compelling to you w.r.t. ‘real’ RSI?
+
+**Reply to** · <https://x.com/i/status/2119124292507980199>
+
 ## [@JeffLadish · 2026-11-07T22:40:34+00:00](<https://x.com/i/status/2119198349975003364>)
 
 <!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","links":["https://t.co/SokOKMCA1l"],"media":[{"height":515,"id":"2119198299039358978","type":"photo","url":"https://pbs.twimg.com/media/HWjnn_7aYAIKpqT.png","width":700}],"post_id":"2119198349975003364","post_url":"https://x.com/i/status/2119198349975003364","posted_at":"2026-11-07T22:40:34+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -122249,6 +123019,35 @@
 > Getting a lot of criticism that's based on obviously incorrect premises about your motivations or basic facts of the situation is subtly corrupting, it trains you to dismiss criticism and makes it pretty hard for people to get through to you on things you really are wrong about
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@sebkrier · 2026-11-07T23:40:28+00:00](<https://x.com/i/status/2119213426589278648>)
+
+<!-- radar-post {"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/st0ZYOiRS9"],"media":[{"height":1213,"id":"2119212592572837888","type":"photo","url":"https://pbs.twimg.com/media/HWj0n_fWsAA0gPB.jpg","width":1600}],"post_id":"2119213426589278648","post_url":"https://x.com/i/status/2119213426589278648","posted_at":"2026-11-07T23:40:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"michael_wiebe","id":"56004598","name":"Michael Wiebe"},"kind":"quote","links":["https://t.co/b2rY0dIIkB"],"media":[{"height":1800,"id":"2119206048112300032","type":"photo","url":"https://pbs.twimg.com/media/HWjurDeX0AAJBQz.jpg","width":2520}],"post_id":"2119207429393220041","post_url":"https://x.com/i/status/2119207429393220041","posted_at":"2026-11-07T23:16:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119182834162340095"},"quotes":"https://x.com/i/status/2119207429393220041","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Updated version! https://t.co/st0ZYOiRS9
+
+**Quote** · <https://x.com/i/status/2119207429393220041>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/st0ZYOiRS9>
+
+**Media** · <https://pbs.twimg.com/media/HWj0n_fWsAA0gPB.jpg>
+
+**Quoted post** · @michael_wiebe
+
+<!-- radar-text quote_post.text -->
+> In 2025, AECI increased by 4.05 points per $ bn of R&amp;amp;D.
+> In 2026, this was 1.49 AECI points per $ bn of R&amp;amp;D.
+>
+> So progress per R&amp;amp;D dollar fell by 63%, even while progress per year doubled. https://t.co/b2rY0dIIkB
+
+**Quote** · <https://x.com/i/status/2119182834162340095>
+
+**Links** · <https://t.co/b2rY0dIIkB>
+
+**Media** · <https://pbs.twimg.com/media/HWjurDeX0AAJBQz.jpg>
 
 ## [@lasse_ai · 2026-11-08T00:45:27+00:00](<https://x.com/i/status/2119229778733773223>)
 
@@ -122712,7 +123511,7 @@
 
 ## [@TomDavidsonX · 2026-11-08T13:02:49+00:00](<https://x.com/i/status/2119415344745893963>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2119415344745893963","post_url":"https://x.com/i/status/2119415344745893963","posted_at":"2026-11-08T13:02:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"quote","links":["https://t.co/st0ZYOiRS9"],"media":[{"height":1213,"id":"2119212592572837888","type":"photo","url":"https://pbs.twimg.com/media/HWj0n_fWsAA0gPB.jpg","width":1600}],"post_id":"2119213426589278648","post_url":"https://x.com/i/status/2119213426589278648","posted_at":"2026-11-07T23:40:28+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2119207429393220041"},"quotes":"https://x.com/i/status/2119213426589278648","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2119415344745893963","post_url":"https://x.com/i/status/2119415344745893963","posted_at":"2026-11-08T13:02:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119213426589278648","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Yes, you need exponential increases in spending for linear increases in ECI.
@@ -122724,17 +123523,6 @@
 **Quote** · <https://x.com/i/status/2119213426589278648>
 
 **Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
-
-**Quoted post** · @sebkrier
-
-<!-- radar-text quote_post.text -->
-> Updated version! https://t.co/st0ZYOiRS9
-
-**Quote** · <https://x.com/i/status/2119207429393220041>
-
-**Links** · <https://t.co/st0ZYOiRS9>
-
-**Media** · <https://pbs.twimg.com/media/HWj0n_fWsAA0gPB.jpg>
 
 ## [@dashengmedia · 2026-11-08T14:29:16+00:00](<https://x.com/i/status/2119437100013535257>)
 
@@ -123213,6 +124001,32 @@
 > Boards should start hiring their own hookers to seduce their execs. If it fails, great, you’ve got a good one. If it succeeds, nothing leaks and now you know what you’re dealing with and have leverage to boot.
 
 **Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@CFGeek · 2026-11-08T23:21:37+00:00](<https://x.com/i/status/2119571070751822164>)
+
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2119571070751822164","post_url":"https://x.com/i/status/2119571070751822164","posted_at":"2026-11-08T23:21:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"original","links":["https://t.co/og07tnANKT"],"media":[{"height":1280,"id":"1999585224393699328","type":"photo","url":"https://pbs.twimg.com/media/G7_0KtYbMAAdUEg.png","width":1024}],"post_id":"1999585226989928650","post_url":"https://x.com/i/status/1999585226989928650","posted_at":"2025-12-12T21:00:43+00:00"},"quotes":"https://x.com/i/status/1999585226989928650","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> It’s easy to mistake linear gains in ECI for linear gains in model performance. Each additional point actually *multiplies* a model’s odds of success on every benchmark. For example, historically each 5-point increase in ECI corresponded to roughly a doubling in time horizon.
+
+**Quote** · <https://x.com/i/status/1999585226989928650>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @EpochAIResearch
+
+<!-- radar-text quote_post.text -->
+> We’ve added ECI scores for Gemini 3 Pro, Opus 4.5, and GPT-5.2. ECI is computed from many benchmarks, but it correlates with other benchmarks too. So, we can use it to make predictions!
+>
+> Here’s what we get for METR’s Time Horizons.
+>
+> Gemini 3 Pro: 4.9h
+> GPT-5.2: 3.5h
+> Opus 4.5: 2.6h https://t.co/og07tnANKT
+
+**Links** · <https://t.co/og07tnANKT>
+
+**Media** · <https://pbs.twimg.com/media/G7_0KtYbMAAdUEg.png>
 
 ## [@sosoOMSA3 · 2026-11-08T23:23:11+00:00](<https://x.com/i/status/2119571463548334399>)
 
@@ -123824,7 +124638,7 @@
 
 ## [@TomDavidsonX · 2026-11-09T13:05:07+00:00](<https://x.com/i/status/2119778310607577120>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2119778310607577120","post_url":"https://x.com/i/status/2119778310607577120","posted_at":"2026-11-09T13:05:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"quote","media":[{"height":1458,"id":"2119568486636601344","type":"photo","url":"https://pbs.twimg.com/media/HWo4TwMWQAAnfL8.png","width":2592}],"post_id":"2119568698524529098","post_url":"https://x.com/i/status/2119568698524529098","posted_at":"2026-11-08T23:12:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"quote","links":["https://t.co/rOrcgDkQ85"],"media":[{"height":707,"id":"2119556359045722112","type":"photo","url":"https://pbs.twimg.com/media/HWotR1ZXMAA_XC_.png","width":849}],"post_id":"2119556622619967488","post_url":"https://x.com/i/status/2119556622619967488","posted_at":"2026-11-08T22:24:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2119213426589278648"},"quotes":"https://x.com/i/status/2119556622619967488"},"quotes":"https://x.com/i/status/2119568698524529098","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2119778310607577120","post_url":"https://x.com/i/status/2119778310607577120","posted_at":"2026-11-09T13:05:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"quote","media":[{"height":1458,"id":"2119568486636601344","type":"photo","url":"https://pbs.twimg.com/media/HWo4TwMWQAAnfL8.png","width":2592}],"post_id":"2119568698524529098","post_url":"https://x.com/i/status/2119568698524529098","posted_at":"2026-11-08T23:12:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"quote","links":["https://t.co/rOrcgDkQ85"],"media":[{"height":707,"id":"2119556359045722112","type":"photo","url":"https://pbs.twimg.com/media/HWotR1ZXMAA_XC_.png","width":849}],"post_id":"2119556622619967488","post_url":"https://x.com/i/status/2119556622619967488","posted_at":"2026-11-08T22:24:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119213426589278648"},"quotes":"https://x.com/i/status/2119556622619967488"},"quotes":"https://x.com/i/status/2119568698524529098","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > It's funny to see posts like this doing so well.
@@ -124912,6 +125726,17 @@
 <!-- radar-text quote_post.text -->
 > i think there's a unifying explanation for why i think EAs, bay-area rationalists who talk about p(doom), people who use &#96;&#96;arbitrarily'' in a pseudo-mathematical way, people who talk loosely about &#96;&#96;priors'' or call themselves &#96;&#96;bayesians'' are somewhat epistemically vicious
 
+## [@Clevern16400161 · 2026-11-10T00:26:57+00:00](<https://x.com/i/status/2119949900767002763>)
+
+<!-- radar-post {"author":{"handle":"Clevern16400161","id":"1429506721303736327","name":"Substack Joe (on X)"},"kind":"repost","post_id":"2119949900767002763","post_url":"https://x.com/i/status/2119949900767002763","posted_at":"2026-11-10T00:26:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119943378045452592","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> When I coach experienced professionals about moving into AI policy spaces I say some version of this. Namely, that the area will mature and recognize external expertise and seek it out eventually. They just have to remain expert in their domain and build routes to themselves as SME.
+
+**Reply to** · <https://x.com/i/status/2119943378045452592>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@Dareasmunhoz · 2026-11-10T00:32:24+00:00](<https://x.com/i/status/2119951269968187542>)
 
 <!-- radar-post {"author":{"handle":"Dareasmunhoz","id":"1555684756309917697","name":"Diego Areas Munhoz"},"kind":"repost","post_id":"2119951269968187542","post_url":"https://x.com/i/status/2119951269968187542","posted_at":"2026-11-10T00:32:24+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -125466,6 +126291,19 @@
 
 **Reposted by** @jun_song · repost time unknown
 
+## [@jdoliner · 2026-11-10T07:15:23+00:00](<https://x.com/i/status/2120052686129340651>)
+
+<!-- radar-post {"author":{"handle":"jdoliner","id":"17239228","name":"Joe Doliner"},"kind":"repost","links":["https://t.co/tWZ4zE7ZqB"],"media":[{"duration":100.517,"format":"video/mp4","height":1080,"id":"2119654551943041024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119654551943041024/img/RhwNq5NyMfx5hKf0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119654551943041024/vid/avc1/1920x1080/DYy5Q_cI7rOS_ZD5.mp4","width":1920}],"post_id":"2120052686129340651","post_url":"https://x.com/i/status/2120052686129340651","posted_at":"2026-11-10T07:15:23+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> An answer so good I initially thought it was AI. https://t.co/tWZ4zE7ZqB
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/tWZ4zE7ZqB>
+
+**Media** · <https://video.twimg.com/amplify_video/2119654551943041024/vid/avc1/1920x1080/DYy5Q_cI7rOS_ZD5.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2119654551943041024/img/RhwNq5NyMfx5hKf0.jpg>
+
 ## [@CRSegerie · 2026-11-10T07:48:03+00:00](<https://x.com/i/status/2120060907762172387>)
 
 <!-- radar-post {"author":{"handle":"CRSegerie","id":"1063873394167463936","name":"Charbel-Raphael"},"kind":"repost","media":[{"height":1536,"id":"2120060897335099392","type":"photo","url":"https://pbs.twimg.com/media/HWv4J0_awAA0ymR.jpg","width":2048},{"height":1365,"id":"2120060903593070592","type":"photo","url":"https://pbs.twimg.com/media/HWv4KMTb0AAKk1w.jpg","width":2048}],"post_id":"2120060907762172387","post_url":"https://x.com/i/status/2120060907762172387","posted_at":"2026-11-10T07:48:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -125771,6 +126609,29 @@
 **Links** · <https://t.co/UrId21MyhK> · <https://t.co/XHHf1X2a58> · <https://www.chinatalk.media/p/the-spy-who-leased-me>
 
 **Media** · <https://pbs.twimg.com/media/HWxH2JWW0AAiv0E.png>
+
+## [@BuchananBen · 2026-11-10T13:37:50+00:00](<https://x.com/i/status/2120148931875066122>)
+
+<!-- radar-post {"author":{"handle":"BuchananBen","id":"206762903","name":"Ben Buchanan"},"kind":"repost","links":["https://t.co/shdmbLbAdh","https://www.penguinrandomhouse.com/books/821154/the-bitter-struggle-by-ben-buchanan-and-tantum-collins/"],"media":[{"height":1199,"id":"2120148928360325121","type":"photo","url":"https://pbs.twimg.com/media/HWxIN6HXoAERxiF.jpg","width":789}],"post_id":"2120148931875066122","post_url":"https://x.com/i/status/2120148931875066122","posted_at":"2026-11-10T13:37:50+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I remember the first time I walked into the Oval Office to brief President Biden. I'd just been appointed as the White House Special Advisor for AI. The President sat behind the Resolute desk and began with a single question: "What is the worst harm that AI could enable?"
+>
+> I had no shortage of worries. We talked about the pace of technological progress — how, thanks to better chips and algorithms, what was cutting-edge that day would be commonplace within a couple of years. We talked about how high the ceiling on intelligence was, and about the dangers that AI would likely bring in areas like cybersecurity and bioweapons. We talked about how technology was fast and government was slow.&#32;
+>
+> Then he asked about the benefits. He cared about ending cancer as much as anything in the world, and AI — managed well — offers more hope for that than anything else.&#32;
+>
+> Most of all, we talked about what became the argument of the book my White House colleague @TantumSCollins and I have written: that democracies must lead in inventing this technology, turn that lead into a lasting advantage, and do it all without betraying their own values. Achieving all three at once will be a bitter struggle. Every choice pits security against liberty, speed against caution, power against principle.
+>
+> Today THE BITTER STRUGGLE is out from Crown, in hardcover, ebook, and audio. It’s our account of what happened, what’s coming, and what’s at stake. We don’t pretend the answers are easy — in some ways we’re more worried than when we started. But these questions are too important to be debated only behind closed doors, including the door to the Oval Office. We hope you will join the debate.&#32;
+>
+> https://t.co/shdmbLbAdh
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/shdmbLbAdh> · <https://www.penguinrandomhouse.com/books/821154/the-bitter-struggle-by-ben-buchanan-and-tantum-collins/>
+
+**Media** · <https://pbs.twimg.com/media/HWxIN6HXoAERxiF.jpg>
 
 ## [@Scobleizer · 2026-11-10T15:00:02+00:00](<https://x.com/i/status/2120169617054450059>)
 
@@ -126494,6 +127355,44 @@
 > @jide_alaga They are unconditional. We are putting substantial trust in the authors of the METR report to have made a reasonable assessment. I don't think we have a strong reason to think they would bias toward substantially overstimating acceleration.
 
 **Reply to** · <https://x.com/i/status/2120211294334648408>
+
+## [@random_walker · 2026-11-10T20:32:26+00:00](<https://x.com/i/status/2120253269058498999>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"STABL | Societal transformation and AI bottlenecks lab","url":"https://t.co/Alx5HEW2Jc"},"links":["http://stabl.ai","https://t.co/Alx5HEW2Jc","https://t.co/P55nL7Mk6d"],"post_id":"2120253269058498999","post_url":"https://x.com/i/status/2120253269058498999","posted_at":"2026-11-10T20:32:26+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-10T18:59:34.000Z","id":"2120226519179997184","modified_at":"2026-11-10T18:59:34.000Z","title":"The missing quadrant in responses to AI"},"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","links":["https://t.co/6V1h4gYhYp","https://x.com/i/article/2120226519179997184"],"post_id":"2120229899319521696","post_url":"https://x.com/i/status/2120229899319521696","posted_at":"2026-11-10T18:59:34+00:00"},"quotes":"https://x.com/i/status/2120229899319521696","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> 📢 We need more orgs that take AI’s transformative potential seriously *and* take downstream bottlenecks seriously. We have just launched STABL, and hope to lead by example. Read our launch essay below and check us out at https://t.co/P55nL7Mk6d.
+>
+> The three of us have long felt that society’s responses to advanced AI are unproductively polarized. So we’ve decided to do something about it. Our work will have four pillars: Recursive Self Improvement, risks and resilience, steering AI’s economic impacts, and sectoral and professional adaptation.
+>
+> We will bring our distinctive methods and approach to each of these workstreams. Our underlying worldview avoids the extremes that dominate the discourse, so building a movement and ecosystem around this work won’t be easy. But that is the task we have set ourselves and we are excited to try. The good news is that there are many others who share our views. The next step is to come together, better articulate our vision and agenda for research and action, and amplify each others’ efforts.
+
+**Quote** · <https://x.com/i/status/2120229899319521696>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**STABL | Societal transformation and AI bottlenecks lab**
+
+<!-- radar-text link_card.description -->
+> Empirical research on AI capabilities and impacts to guide societal adaptation and resilience.
+
+**Links** · <http://stabl.ai> · <https://t.co/Alx5HEW2Jc> · <https://t.co/P55nL7Mk6d>
+
+**Quoted post** · @sayashk
+
+<!-- radar-text quote_post.text -->
+> Steering AI's societal impact requires taking both AI development and downstream bottlenecks seriously.&#32;
+>
+> Today @RishiBommasani @random_walker and I are starting a new non-profit: STABL @stabl_ai to guide societal adaptation and resilience to advanced AI. https://t.co/6V1h4gYhYp
+
+**Links** · <https://t.co/6V1h4gYhYp> · <https://x.com/i/article/2120226519179997184>
+
+**Article** · The missing quadrant in responses to AI
+
+<!-- radar-text quote_post.article.preview_text -->
+> By @sayashk, @RishiBommasani, @random_walker
+> We are starting a non-profit research organization: STABL (Societal Transformation and AI Bottlenecks Lab).
+> Adapting to advanced AI will require dramatic
 
 ## [@romeovdean · 2026-11-10T20:35:28+00:00](<https://x.com/i/status/2120254031960723690>)
 
@@ -128120,6 +129019,34 @@
 
 **Media** · <https://pbs.twimg.com/media/HW3n3wHWMAATNlP.jpg>
 
+## [@ramez · 2026-11-11T20:02:18+00:00](<https://x.com/i/status/2120608073979244723>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2120608073979244723","post_url":"https://x.com/i/status/2120608073979244723","posted_at":"2026-11-11T20:02:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"reply","links":["https://t.co/HFJ3IiYchj"],"media":[{"height":1620,"id":"2120560364291342339","type":"photo","url":"https://pbs.twimg.com/media/HW2-aoZbwAMZ8It.jpg","width":2880},{"height":1152,"id":"2120560367986450432","type":"photo","url":"https://pbs.twimg.com/media/HW2-a2KaoAA4lx2.jpg","width":2048}],"post_id":"2120560370603667685","post_url":"https://x.com/i/status/2120560370603667685","posted_at":"2026-11-11T16:52:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120521941786284292"},"quotes":"https://x.com/i/status/2120560370603667685","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I confess to some frustration when people give more weight to AI theories and models over what we see in the real world.
+>
+> Synthetic benchmarks (METR time horizon) and theoretical models ("ECI is exponential") don't match the best empirical data we have. The theories are off rather dramatically when compared to the real world.&#32;
+>
+> That real-world data is admittedly limited. We need more of it, with higher granularity, frequently updated. But in a conflict between your model and the best real world evidence that exists, choose the evidence. And press for more of that empirical data.&#32;
+>
+> Conversely, if you don't update your models based on that evidence, why should anyone have confidence in those models?
+
+**Quote** · <https://x.com/i/status/2120560370603667685>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @ramez
+
+<!-- radar-text quote_post.text -->
+> @ben_j_todd That isn't what we see in the real world. Actual time horizons in both OpenAI and GDM are dramatically shorter. And at OpenAI don't seem to be rising exponentially. Empirical evidence differs from the models. https://t.co/HFJ3IiYchj
+
+**Reply to** · <https://x.com/i/status/2120521941786284292>
+
+**Links** · <https://t.co/HFJ3IiYchj>
+
+**Media** · <https://pbs.twimg.com/media/HW2-aoZbwAMZ8It.jpg> · <https://pbs.twimg.com/media/HW2-a2KaoAA4lx2.jpg>
+
 ## [@ExileAI_0 · 2026-11-11T20:02:34+00:00](<https://x.com/i/status/2120608142568386616>)
 
 <!-- radar-post {"author":{"handle":"ExileAI_0","id":"2004694914224062464","name":"ExileAI"},"kind":"repost","post_id":"2120608142568386616","post_url":"https://x.com/i/status/2120608142568386616","posted_at":"2026-11-11T20:02:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120601753632776314","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -129207,6 +130134,28 @@
 <!-- radar-text quote_post.text -->
 > In the spirit of holding myself accountable by saying in public the things which I say in private, I want to offer a very difficult thing to say - or even think - in this climate: the extreme hawk position on chip exports might turn out to be strategically wrong, and a crackdown on chip exports may be more destabilizing than people realize. Completely cutting China out of the upside of AI development this close to RSI and ASI may be sufficiently threatening to China's interests that it increases the pressure towards a hot conflict in the near term. A hot conflict with China is worse than a world where China remains a near-peer strategic competitor with whom we have tension but still have some room for cooperation. I'd like the AI safety China hawks to think about how to model this as part of arriving at a more carefully-considered position.
 
+## [@clintgibler · 2026-11-12T04:34:45+00:00](<https://x.com/i/status/2120737037343232184>)
+
+<!-- radar-post {"author":{"handle":"clintgibler","id":"720576770","name":"Clint Gibler"},"kind":"repost","post_id":"2120737037343232184","post_url":"https://x.com/i/status/2120737037343232184","posted_at":"2026-11-12T04:34:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gadievron","id":"15615663","name":"Gadi Evron"},"kind":"original","post_id":"2120732437823074398","post_url":"https://x.com/i/status/2120732437823074398","posted_at":"2026-11-12T04:16:29+00:00"},"quotes":"https://x.com/i/status/2120732437823074398","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I'm seeing articles about this every day (and including them in tl;dr sec for broader visibility).
+>
+> This is currently ongoing, not hype 👇
+
+**Quote** · <https://x.com/i/status/2120732437823074398>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @gadievron
+
+<!-- radar-text quote_post.text -->
+> Industry, please hear us. Autonomous attacks are here, at scale, breaching many organizations right this moment. Usually, with ARTEX and Cairn, usually through vulnerabilities.
+>
+> A thread
+>
+> Heather Adkins (@argvee) and I asked the industry to believe us…
+
 ## [@_NathanCalvin · 2026-11-12T04:36:31+00:00](<https://x.com/i/status/2120737479146000817>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2120737479146000817","post_url":"https://x.com/i/status/2120737479146000817","posted_at":"2026-11-12T04:36:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"original","links":["https://t.co/KBsfrfktu2"],"media":[{"height":982,"id":"2120689573655097344","type":"photo","url":"https://pbs.twimg.com/media/HW4z7myWMAAKb8-.jpg","width":1258}],"post_id":"2120692098995265673","post_url":"https://x.com/i/status/2120692098995265673","posted_at":"2026-11-12T01:36:11+00:00"},"quotes":"https://x.com/i/status/2120692098995265673","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -129985,6 +130934,17 @@
 >
 > And I'd encourage people who think of themselves as favouring "gradual power-sharing" to speak up in favour of this middle path where appropriate, so this conversation isn't dominated by the people with the strongest views on either side.
 
+## [@anton_chuvakin · 2026-11-12T18:20:50+00:00](<https://x.com/i/status/2120944928583016564>)
+
+<!-- radar-post {"author":{"handle":"anton_chuvakin","id":"12692452","name":"Dr. Anton Chuvakin"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/solutions-to-the-vulnpocalypse-are","https://t.co/DPqR1BIXm3"],"post_id":"2120944928583016564","post_url":"https://x.com/i/status/2120944928583016564","posted_at":"2026-11-12T18:20:50+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> "Hyperscalers with huge appsec budgets (Amazon, Meta, Google and Apple) have shown that you can have an AI-enabled explosion of bugs found in your products and still prevent mass exploitation of them in the wild."  https://t.co/DPqR1BIXm3
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://joshuasaxe181906.substack.com/p/solutions-to-the-vulnpocalypse-are> · <https://t.co/DPqR1BIXm3>
+
 ## [@kelmgren · 2026-11-12T18:54:11+00:00](<https://x.com/i/status/2120953321695703269>)
 
 <!-- radar-post {"author":{"handle":"kelmgren","id":"270036749","name":"Karson Elmgren"},"kind":"repost","links":["https://t.co/X0s1KxqFgB"],"media":[{"height":538,"id":"2120952814830854144","type":"photo","url":"https://pbs.twimg.com/media/HW8jWQlboAA_SlD.png","width":2388}],"post_id":"2120953321695703269","post_url":"https://x.com/i/status/2120953321695703269","posted_at":"2026-11-12T18:54:11+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -130360,6 +131320,17 @@
 **Links** · <https://t.co/MDFBIhrWGW>
 
 **Media** · <https://video.twimg.com/amplify_video/2121009979473956864/vid/avc1/3840x2160/JRQFgpPjncaRZ3YQ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2121009979473956864/img/05cosq4pbkGHhqBk.jpg>
+
+## [@davideoks · 2026-11-12T22:51:47+00:00](<https://x.com/i/status/2121013115064385738>)
+
+<!-- radar-post {"author":{"handle":"davideoks","id":"1905647874848813056","name":"David Oks"},"kind":"repost","post_id":"2121013115064385738","post_url":"https://x.com/i/status/2121013115064385738","posted_at":"2026-11-12T22:51:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120992457630326841","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This is some of the most remarkable investigative journalism that anyone has published this year
+
+**Quote** · <https://x.com/i/status/2120992457630326841>
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@dwarkeshpodcast · 2026-11-12T23:00:00+00:00](<https://x.com/i/status/2121015181517918529>)
 
@@ -131904,6 +132875,31 @@
 
 **Links** · <https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website> · <https://t.co/Pus4y5urnG>
 
+## [@alexolegimas · 2026-11-13T21:13:28+00:00](<https://x.com/i/status/2121350760843931912>)
+
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","links":["https://aleximas.substack.com/p/are-we-approaching-an-intelligence","https://t.co/xMLZlSlxdY"],"media":[{"height":348,"id":"2121350757509103617","type":"photo","url":"https://pbs.twimg.com/media/HXCNRklWAAEJKxq.png","width":736}],"post_id":"2121350760843931912","post_url":"https://x.com/i/status/2121350760843931912","posted_at":"2026-11-13T21:13:28+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Are we in an intelligence explosion? This is one of the most important questions facing society right now. @lugaricano and I tried to put structure on this question and provide estimates based on currently available data.
+>
+> METR recently reported that frontier capability growth roughly doubled after October 2025---but this is accompanied by annualized R&amp;D spending growth of ~6x and technical staff ~3x over the same window. That highlights a crucial distinction between scaling laws--exponential capability gains bought with exponentially rising inputs--and an intelligence explosion (IE), where AI begins substituting for external inputs so each advance makes the next one easier.
+>
+> We estimate several versions of a research production function (building on @ChadJonesEcon, @bfjo, and @Ph_Aghion) where a key parameter crossing a threshold signals an IE, while values below it correspond to an "ideas are harder to find," diminishing-returns world. Across specifications, our estimates sit below that threshold. Allowing for a break at METR's October 2025 cutoff points to a one-time step up in research effectiveness, with the rate of diminishing returns being nearly identical on both sides of the cutoff.
+>
+> A few things to note. First, this exercise is not a forecast. It's an attempt to put structure on some of the important questions being debated right now: RSI, IE, scaling laws all depend on how outputs scale with inputs, and how feedback loops accelerate/decelerate this process. These estimates can change, and change very quickly.&#32;
+>
+> Second, we are very explicit that the results are based on publicly available data; it is very much possible that METR had access to data that would change the estimates.
+>
+> Third, we might be wrong! Let us know what you think:
+>
+> https://t.co/xMLZlSlxdY
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://aleximas.substack.com/p/are-we-approaching-an-intelligence> · <https://t.co/xMLZlSlxdY>
+
+**Media** · <https://pbs.twimg.com/media/HXCNRklWAAEJKxq.png>
+
 ## [@sjgadler · 2026-11-13T21:39:43+00:00](<https://x.com/i/status/2121357364871954461>)
 
 <!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":1254,"id":"2121357329304023040","type":"photo","url":"https://pbs.twimg.com/media/HXCTQGbWcAAxAvf.jpg","width":1254}],"post_id":"2121357364871954461","post_url":"https://x.com/i/status/2121357364871954461","posted_at":"2026-11-13T21:39:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","link_card":{"title":"Misaligned AI behaviors that indicate loss-of-control risk","url":"https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors"},"links":["https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors","https://t.co/jAPGTW0gm3"],"post_id":"2120626133691461656","post_url":"https://x.com/i/status/2120626133691461656","posted_at":"2026-11-11T21:14:04+00:00"},"quotes":"https://x.com/i/status/2120626133691461656","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -133229,6 +134225,30 @@
 **Links** · <https://astryx.atmeta.com> · <https://github.com/facebook/astryx> · <https://t.co/ECG99F7zlJ> · <https://t.co/KC5lUsKkUq>
 
 **Media** · <https://pbs.twimg.com/media/HWoxtZgbEAAkGxv.jpg> · <https://pbs.twimg.com/media/HWoxtbkbUAAkZ3e.jpg> · <https://pbs.twimg.com/media/HWoxtZhacAAdCt5.jpg>
+
+## [@alexolegimas · 2026-11-14T14:05:51+00:00](<https://x.com/i/status/2121605533295595546>)
+
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","media":[{"height":554,"id":"2121605489121210368","type":"photo","url":"https://pbs.twimg.com/media/HXF085yWsAAwTqL.jpg","width":792}],"post_id":"2121605533295595546","post_url":"https://x.com/i/status/2121605533295595546","posted_at":"2026-11-14T14:05:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JulianDJacobs","id":"872561758552064000","name":"Julian Jacobs"},"kind":"original","links":["https://t.co/cqMTHubqNO"],"media":[{"height":1120,"id":"2120939826392211456","type":"photo","url":"https://pbs.twimg.com/media/HW8XiO4WIAAGZCj.png","width":940}],"post_id":"2120939971414806766","post_url":"https://x.com/i/status/2120939971414806766","posted_at":"2026-11-12T18:01:09+00:00"},"quotes":"https://x.com/i/status/2120939971414806766","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> There is a lot of heated discourse around the meaning of work and how much people value the non money elements of it. But very little data.&#32;
+>
+> My @GoogleDeepMind colleague Julian’s paper sheds light on these questions, 1) showing that the majority of people do derive substantial value from work besides the money, 2) people across the whole income distribution value work beyond the money, and 3) there are big differences across countries. For example, respondents from India need substantially more guaranteed income to leave their jobs. This highlights the important to not just focus on US/UK/China when discussing social impact of AI.
+
+**Quote** · <https://x.com/i/status/2120939971414806766>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HXF085yWsAAwTqL.jpg>
+
+**Quoted post** · @JulianDJacobs
+
+<!-- radar-text quote_post.text -->
+> I’m very excited to share a new paper: "What is Work For? Labor, Politics, and Meaning in the Age of AI"  (Thread below) https://t.co/cqMTHubqNO
+
+**Links** · <https://t.co/cqMTHubqNO>
+
+**Media** · <https://pbs.twimg.com/media/HW8XiO4WIAAGZCj.png>
 
 ## [@object_nullll · 2026-11-14T14:25:36+00:00](<https://x.com/i/status/2121610505920114830>)
 
@@ -136233,6 +137253,35 @@
 
 **Media** · <https://pbs.twimg.com/media/HXQOySvWMAAbv9B.jpg> · <https://www.youtube.com/embed/-FPltZInhxQ> · <https://img.youtube.com/vi/-FPltZInhxQ/maxresdefault.jpg>
 
+## [@chrisrohlf · 2026-11-16T14:35:34+00:00](<https://x.com/i/status/2122337788410614228>)
+
+<!-- radar-post {"author":{"handle":"chrisrohlf","id":"22195205","name":"chrisrohlf"},"kind":"repost","link_card":{"title":"Updating our coordinated vulnerability disclosure policy timelines","url":"https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"},"links":["https://t.co/vAI4DmpScb","https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"],"post_id":"2122337788410614228","post_url":"https://x.com/i/status/2122337788410614228","posted_at":"2026-11-16T14:35:34+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is making some important changes to our Coordinated Vulnerability Disclosure policy in order to keep pace with the rapid improvement of AI driven vulnerability discovery capabilities.
+>
+> Starting in January we are moving to a 30-day timeline for Critical and High vulnerabilities, and 45 days for everything else. See the post linked below for more details.
+>
+> We know that this change may put more pressure on OSS maintainers and vendors. Given this change some important aspects of our policy are worth calling out here:
+>
+> * We will continue to agree to a sustainable pace with maintainers and vendors before sending a large volume of findings.
+> * We will always include a patch or mitigation with each finding where possible.
+> * We will work with vendors and OSS maintainers on a timeline for issues that can’t be fixed quickly.
+> * A reminder that issues reported with no human triage, such as those from OSS-Scanner are not subject to this policy. See our FAQ for more details.
+>
+> We know that we cannot just patch our way to better security. Securing all of the code in the world requires a combination of language modernization, redesign, rewriting, hardening, reducing attack surface, and yes, finding and fixing vulnerabilities. But we must move at a faster pace together in order to make progress.
+>
+> https://t.co/vAI4DmpScb
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Updating our coordinated vulnerability disclosure policy timelines**
+
+<!-- radar-text link_card.description -->
+> We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.
+
+**Links** · <https://t.co/vAI4DmpScb> · <https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines>
+
 ## [@AISafetyMemes · 2026-11-16T14:44:34+00:00](<https://x.com/i/status/2122340052076318988>)
 
 <!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","post_id":"2122340052076318988","post_url":"https://x.com/i/status/2122340052076318988","posted_at":"2026-11-16T14:44:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"original","links":["https://t.co/0XKCIBjXb1"],"media":[{"height":1600,"id":"2122318230656110592","type":"photo","url":"https://pbs.twimg.com/media/HXP9L66X0AAwdkU.jpg","width":2560}],"post_id":"2122318704260403562","post_url":"https://x.com/i/status/2122318704260403562","posted_at":"2026-11-16T13:19:44+00:00"},"quotes":"https://x.com/i/status/2122318704260403562","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -136604,6 +137653,64 @@
 **Reposted by** @PalmerLuckey · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2122396269692010496/vid/avc1/1920x1080/0ZSaVr8zgNqss4q9.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2122396269692010496/img/5YK3PeJOjufok-FE.jpg>
+
+## [@a16z · 2026-11-16T18:49:33+00:00](<https://x.com/i/status/2122401706340429962>)
+
+<!-- radar-post {"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"repost","media":[{"duration":75.909,"format":"video/mp4","height":720,"id":"2122401667383709697","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122401667383709697/img/Sp_5VteaFrbGi4nC.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122401667383709697/vid/avc1/1280x720/Tn3owq_Ipgd4clLu.mp4","width":1280}],"post_id":"2122401706340429962","post_url":"https://x.com/i/status/2122401706340429962","posted_at":"2026-11-16T18:49:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"a16z","id":"64844802","name":"a16z"},"kind":"original","links":["http://youtu.be/g_67TmQ8lGY","https://t.co/O90OkvL9v6"],"media":[{"duration":3797.855,"format":"video/mp4","height":720,"id":"2122374367984431104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122374367984431104/img/kTqc1fnUAE7uAllF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122374367984431104/vid/avc1/1280x720/8ydc5Km0XL-W_dyW.mp4","width":1280},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/g_67TmQ8lGY/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/g_67TmQ8lGY","width":1280}],"post_id":"2122380098464780362","post_url":"https://x.com/i/status/2122380098464780362","posted_at":"2026-11-16T17:23:42+00:00"},"quotes":"https://x.com/i/status/2122380098464780362","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Google DeepMind's Alex Imas says AI agents still struggle to coordinate, and that's a key bottleneck to economic transformation:
+>
+> "What you actually need for real economic transformation is not just competence... It's the ability of these agents to coordinate with one another."
+>
+> "There's this idea of agentic swarms, right? But if you unpack it, these agents are still very bad at coordinating. They're not coordinating, they're mostly just doing parallel processing."
+>
+> "If you have benchmarks specifically on coordination, you could actually show that 1 agent does better than 2 agents splitting the work, even if they can communicate. Whereas if you give the same thing to people, they actually have division of labor, they communicate, and they do way better than 1 person with double the resources."
+>
+> "But if they get better at coordinating, you can basically break the Coasean ceiling on firm size, and you can get very, very different firms to emerge."
+>
+> "Once coordination becomes better, the economic space of possibilities of what firms look like, what happens to wages, what happens to employment, that's when the real kind of visible changes are going to happen."
+>
+> @alexolegimas
+
+**Quote** · <https://x.com/i/status/2122380098464780362>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media** · <https://video.twimg.com/amplify_video/2122401667383709697/vid/avc1/1280x720/Tn3owq_Ipgd4clLu.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2122401667383709697/img/Sp_5VteaFrbGi4nC.jpg>
+
+**Quoted post** · @a16z
+
+<!-- radar-text quote_post.text -->
+> Will rapid AI capability improvements translate into runaway economic growth?
+>
+> Economists Alex Imas and Tyler Cowen are skeptical. In this conversation with a16z's Erik Torenberg, they cover:
+>
+> - Why smarter models can't automatically overcome economic bottlenecks
+> - Why slow-moving institutions can limit AI's impact on the economy
+> - How competition between AI labs is making powerful models cheaper to use
+> - Why AI's benefits to consumers could be much larger than GDP captures
+> - Why scientific advances and longer lifespans could be among AI's biggest benefits
+>
+> 00:00 Intro
+> 00:58 Is AI progress speeding up?
+> 04:44 Why Tyler is a sober voice
+> 10:49 Could AI deliver double-digit economic growth?
+> 19:02 Is GDP the right way to measure AI's impact?
+> 23:51 What the Hugging Face hack teaches us
+> 29:53 Why agents struggle to coordinate
+> 33:45 What AI means for jobs and wages
+> 39:29 Elections, data centers and AI politics
+> 43:23 How Alex and Tyler got here
+> 50:00 Rapid fire: AI predictions and higher ed
+>
+> YouTube: https://t.co/O90OkvL9v6
+>
+> @alexolegimas @tylercowen @eriktorenberg
+
+**Links** · <http://youtu.be/g_67TmQ8lGY> · <https://t.co/O90OkvL9v6>
+
+**Media** · <https://video.twimg.com/amplify_video/2122374367984431104/vid/avc1/1280x720/8ydc5Km0XL-W_dyW.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2122374367984431104/img/kTqc1fnUAE7uAllF.jpg> · <https://www.youtube.com/embed/g_67TmQ8lGY> · <https://img.youtube.com/vi/g_67TmQ8lGY/maxresdefault.jpg>
 
 ## [@hamandcheese · 2026-11-16T18:55:22+00:00](<https://x.com/i/status/2122403167803490633>)
 
@@ -138586,6 +139693,32 @@
 
 **Media** · <https://pbs.twimg.com/media/HXWA1-vWoAAA-Zn.jpg> · <https://pbs.twimg.com/media/HXWA1-yWIAAogOg.jpg>
 
+## [@halvarflake · 2026-11-17T17:37:52+00:00](<https://x.com/i/status/2122746054915318235>)
+
+<!-- radar-post {"author":{"handle":"halvarflake","id":"15276283","name":"Halvar Flake"},"kind":"repost","post_id":"2122746054915318235","post_url":"https://x.com/i/status/2122746054915318235","posted_at":"2026-11-17T17:37:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"phrack","id":"1745261389168496640","name":"Phrack Zine"},"kind":"original","links":["https://phrack.org/issues/73/1","https://t.co/irT7oP18Xm","https://t.co/u5i8E2KHdl"],"media":[{"height":649,"id":"2122741039106588672","type":"photo","url":"https://pbs.twimg.com/media/HXV9unIXgAA_zOj.png","width":685}],"post_id":"2122741801995911526","post_url":"https://x.com/i/status/2122741801995911526","posted_at":"2026-11-17T17:20:58+00:00"},"quotes":"https://x.com/i/status/2122741801995911526","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I am in this prophile, and while I think I should have edited myself better, my 16 year old self is beyond stoked.
+>
+> Phrack was what I aspires to as a teen.
+>
+> They say "make your 8 year old and your 80 year old self proud". 16 yo self counts too.
+
+**Quote** · <https://x.com/i/status/2122741801995911526>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @phrack
+
+<!-- radar-text quote_post.text -->
+> Phrack 73 just dropped. Tell your SOC you'll be busy
+>
+> https://t.co/u5i8E2KHdl https://t.co/irT7oP18Xm
+
+**Links** · <https://phrack.org/issues/73/1> · <https://t.co/irT7oP18Xm> · <https://t.co/u5i8E2KHdl>
+
+**Media** · <https://pbs.twimg.com/media/HXV9unIXgAA_zOj.png>
+
 ## [@davidbessis · 2026-11-17T17:46:13+00:00](<https://x.com/i/status/2122748153829192069>)
 
 <!-- radar-post {"author":{"handle":"davidbessis","id":"467788556","name":"David Bessis"},"kind":"repost","post_id":"2122748153829192069","post_url":"https://x.com/i/status/2122748153829192069","posted_at":"2026-11-17T17:46:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -140289,6 +141422,23 @@
 
 **Media** · <https://pbs.twimg.com/media/HXZz5N6bAAAyqvX.jpg> · <https://pbs.twimg.com/media/HXZz5oHbgAA66V1.jpg>
 
+## [@sebkrier · 2026-11-18T11:28:27+00:00](<https://x.com/i/status/2123015473507733777>)
+
+<!-- radar-post {"article":{"created_at":"2026-11-18T11:28:27.000Z","id":"2122996206548766721","modified_at":"2026-11-18T11:28:27.000Z","title":"On the Christiano/Dwarkesh podcast"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"repost","links":["https://t.co/h9hZ8GwWEH","https://x.com/i/article/2122996206548766721"],"post_id":"2123015473507733777","post_url":"https://x.com/i/status/2123015473507733777","posted_at":"2026-11-18T11:28:27+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Some quick reactions to the recent Dwarkesh podcast with Paul Christiano. Tl,dr: bullish on rapid capability gains, more skeptical of the leap to takeover, and wary of emergency overreach. https://t.co/h9hZ8GwWEH
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/h9hZ8GwWEH> · <https://x.com/i/article/2122996206548766721>
+
+**Article** · On the Christiano/Dwarkesh podcast
+
+<!-- radar-text article.preview_text -->
+> Some early takes on the Dwarkesh/Christiano interview:
+> As people know from my views of ‘RSI’ (which I think is a bad initialism, and should instead be understood as ‘model training pipeline
+
 ## [@V_brigade_Eric · 2026-11-18T12:04:23+00:00](<https://x.com/i/status/2123024516360388798>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"height":672,"id":"2123024510555471872","type":"photo","url":"https://pbs.twimg.com/media/HXZ_i0kbQAA8LXN.jpg","width":1206}],"post_id":"2123024516360388798","post_url":"https://x.com/i/status/2123024516360388798","posted_at":"2026-11-18T12:04:23+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -141247,6 +142397,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg>
 
+## [@ramez · 2026-11-18T19:39:20+00:00](<https://x.com/i/status/2123139009107091689>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://t.co/hP8JfpfTs6"],"media":[{"height":834,"id":"2123139003633606656","type":"photo","url":"https://pbs.twimg.com/media/HXbnrMhboAAcQIr.jpg","width":1439},{"height":914,"id":"2123139006540177408","type":"photo","url":"https://pbs.twimg.com/media/HXbnrXWaYAAsYpk.jpg","width":1439}],"post_id":"2123139009107091689","post_url":"https://x.com/i/status/2123139009107091689","posted_at":"2026-11-18T19:39:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123015473507733777","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> The risk of over-indexing on fear of AI is that we give up freedom in exchange for perceived security. This manifests in Paul Christiano's recent interview. It also manifests in _some_ proposed safety policies that would surveil and restrict the ability to compute. https://t.co/hP8JfpfTs6
+
+**Quote** · <https://x.com/i/status/2123015473507733777>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/hP8JfpfTs6>
+
+**Media** · <https://pbs.twimg.com/media/HXbnrMhboAAcQIr.jpg> · <https://pbs.twimg.com/media/HXbnrXWaYAAsYpk.jpg>
+
 ## [@goldman · 2026-11-18T19:44:37+00:00](<https://x.com/i/status/2123140339095794065>)
 
 <!-- radar-post {"author":{"handle":"goldman","id":"291","name":"Jason Goldman"},"kind":"repost","links":["https://t.co/OaovnRBTau"],"media":[{"height":491,"id":"2123140336390467584","type":"photo","url":"https://pbs.twimg.com/media/HXbo4xbbcAAPZ2D.jpg","width":1206}],"post_id":"2123140339095794065","post_url":"https://x.com/i/status/2123140339095794065","posted_at":"2026-11-18T19:44:37+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -141985,6 +143150,49 @@
 
 **Links** · <https://spr.ly/6011ByXSB3> · <https://t.co/ztY9Y2m5Y2>
 
+## [@sayashk · 2026-11-19T00:52:26+00:00](<https://x.com/i/status/2123217804216455315>)
+
+<!-- radar-post {"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"repost","post_id":"2123217804216455315","post_url":"https://x.com/i/status/2123217804216455315","posted_at":"2026-11-19T00:52:26+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> AI safety is a marathon, not a sprint
+>
+> The views of the AI safety community are quickly converging on a fast takeoff within the next year. But this relies on a few low-quality data points from AI companies and contested models of the world.
+>
+> I worry that this convergence will degrade the epistemic environment and make good decisions about AI policy and deployment harder. Forget about predicting the future; it will be (and sometimes already is) hard to adjudicate claims about the present.
+>
+> It also pushes the community’s energy toward blunt instruments such as generalized bans on AI development, at the cost of decentralized, society-wide approaches that improve resilience. And it normalizes extraordinary government interventions and authoritarian actions.
+>
+> I hope that even people who are worried about imminent superintelligence and takeover risks can see that the epistemic homogeneity in the AI safety community is unhealthy. The community’s entire focus seems to be on one threat model, backed by contested data points, when it should be prepared for a range of scenarios.
+>
+> Five ways in which this shows up:
+>
+> 1) Updating heavily on limited evidence.&#32;
+>
+> Prominent commentators have shifted their views based on benchmark accuracy numbers. Of course, benchmarks have some signal. But anything that can be benchmarked is by definition verifiable, so it can be optimized for with reinforcement learning. Still, the community has coalesced around the view that these numbers point to superintelligence emerging in 2027.
+>
+> 2) Focusing analysis and interventions exclusively on AI companies.&#32;
+>
+> Little of the community’s analysis covers how AI is diffusing, or how institutions outside the AI industry are adapting. So almost every incident is seen as a story about model capabilities. The recent outages at Microsoft, United, and the NSA, and the FAA ground stop, all saw vagueposting about the latest cyberattack by an advanced AI model; none of them was the result of an AI cyberattack. The NSA’s outage came from patching vulnerabilities that were found with AI tools, which is a consequence of AI diffusion. But this is not nearly as compelling as the AI cyberattack story, so it didn't get a lot of attention.
+>
+> 3) Ignoring institution- and capacity-building in favor of blunt (and potentially authoritarian) interventions.&#32;
+>
+> In response to concerns around imminent superintelligence, many of the policy recommendations rely on extraordinary government action that veers into authoritarianism. Most are generalized bans on AI training; few build the institutional capacity to absorb AI’s impacts across society.&#32;
+>
+> But the cost of building frontier models is decreasing rapidly, so even if we were somehow able to ban AI development today, these bans wouldn't be effective at preventing societal risks. They will also leave us worse prepared for when a capable model is openly released, or an adversarial nation state develops one, since our institutions will not be ready for the fallout.
+>
+> 4) Adopting a “soldier mindset” instead of forming independent views.&#32;
+>
+> One dynamic I have observed firsthand is that many people in the safety community take the word of prominent commentators as gospel and do not question their claims or methods, which compounds these problems. Even the debates happen within the community’s frame, such as its reliance on subjective probability estimates for AI’s existential risks. So the community is homogeneous in its methods as well as its views.
+>
+> 5) Treating AI safety as a sprint.&#32;
+>
+> To be clear, I think AI capabilities will continue to increase over the next few years, and we need to dramatically improve our responses to AI risks. But that means preparing society to absorb a transformative technology, which goes well beyond heading off the current worry about an intelligence explosion. Remaking our institutions is a decades-long process; we can’t solve it by pushing AI back in the box.
+>
+> My worry is that today’s views lead us into a perpetual state of unproductive alarm. Even if “superintelligence in 2027” doesn’t materialize, AI progress won’t stop, so I expect the community will keep its narrow focus on AI development. A far more productive outcome would be to update its causal models of the world and treat resilience, institutions, and diffusion more seriously.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@robertskmiles · 2026-11-19T00:59:16+00:00](<https://x.com/i/status/2123219523642032614>)
 
 <!-- radar-post {"author":{"handle":"robertskmiles","id":"133152680","name":"Rob Miles"},"kind":"repost","link_card":{"title":"A lab employee's guide to raising concerns — LessWrong","url":"https://www.lesswrong.com/posts/JPwYH3hEfLhEDaNFp/a-lab-employee-s-guide-to-raising-concerns"},"links":["https://t.co/P3F7horxKX","https://www.lesswrong.com/posts/JPwYH3hEfLhEDaNFp/a-lab-employee-s-guide-to-raising-concerns"],"post_id":"2123219523642032614","post_url":"https://x.com/i/status/2123219523642032614","posted_at":"2026-11-19T00:59:16+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -142122,6 +143330,21 @@
 **Links** · <https://t.co/libEyixJcR>
 
 **Media** · <https://pbs.twimg.com/media/HXc7eOFacAAW2xi.jpg>
+
+## [@theojaffee · 2026-11-19T01:46:22+00:00](<https://x.com/i/status/2123231377177157992>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","media":[{"height":1176,"id":"2123221283420991489","type":"photo","url":"https://pbs.twimg.com/media/HXcyggnbcAEV1j-.jpg","width":1374},{"height":1132,"id":"2123222949008457728","type":"photo","url":"https://pbs.twimg.com/media/HXc0BdabQAA5Iof.jpg","width":1832},{"height":1296,"id":"2123223018545766400","type":"photo","url":"https://pbs.twimg.com/media/HXc0FgdaYAA38iu.jpg","width":1366},{"height":1416,"id":"2123223221201956864","type":"photo","url":"https://pbs.twimg.com/media/HXc0RTaacAAMehf.jpg","width":1376}],"post_id":"2123231377177157992","post_url":"https://x.com/i/status/2123231377177157992","posted_at":"2026-11-19T01:46:22+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Seems like the OpenAI research acceleration blogpost is not what you would expect if we were definitely on the cusp of artificial superintelligence - models that are more cognitively capable than ~ALL humans on ~ALL tasks. Agent workdays have grown very jaggedly, swarm sizes haven't grown very much, and spending on tokens hasn't actually outpaced spending on human workers* although the growth rate is clear. There also hasn't been an acceleration in research experiments per experimenter, or in the internal ECI scores of OpenAI's models. Perhaps most importantly (and most surprisingly), the task success rate for &lt;15 min tasks hasn't grown very much at all, and the share of tasks done by agents across various time horizons is both low and not growing for the most part.
+>
+> It's possible that Anthropic is *much* further along in automating AI R&amp;D than OpenAI, and that METR saw this in their investigation. It's also possible that we see nothing much right up until a shocking acceleration in capabilities, like we saw in mathematics. We certainly can't rule out the possibility of an intelligence explosion.
+>
+> But there's been a huge belief cascade in AI in general and AI safety in particular that seems largely unwarranted given the evidence that we have today. It's entirely possible that we can't fully automate all AI R&amp;D tasks in the imminent future, or that full automation of AI R&amp;D doesn't massively accelerate AI capabilities progress, or that capability gains concentrate in easily verifiable tasks and fail to generalize to the messy real world. These are all open research questions
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HXcyggnbcAEV1j-.jpg> · <https://pbs.twimg.com/media/HXc0BdabQAA5Iof.jpg> · <https://pbs.twimg.com/media/HXc0FgdaYAA38iu.jpg> · <https://pbs.twimg.com/media/HXc0RTaacAAMehf.jpg>
 
 ## [@shao__meng · 2026-11-19T01:49:52+00:00](<https://x.com/i/status/2123232255309119893>)
 
@@ -142264,6 +143487,22 @@
 
 <!-- radar-text quote_post.article.preview_text -->
 > Automation can be surprisingly hard to get right, even for people who do it every day. I’d like to share how I approach it, at work and in my personal life, and how Grok Bot can help you take on more
+
+## [@GregHBurnham · 2026-11-19T02:26:18+00:00](<https://x.com/i/status/2123241425361834054>)
+
+<!-- radar-post {"author":{"handle":"GregHBurnham","id":"713802420107800576","name":"Greg Burnham"},"kind":"repost","post_id":"2123241425361834054","post_url":"https://x.com/i/status/2123241425361834054","posted_at":"2026-11-19T02:26:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GregHBurnham","id":"713802420107800576","name":"Greg Burnham"},"kind":"original","post_id":"2122136437986623762","post_url":"https://x.com/i/status/2122136437986623762","posted_at":"2026-11-16T01:15:28+00:00"},"quotes":"https://x.com/i/status/2122136437986623762","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I’ll say a bit more bluntly: I don’t think you should view the AI math results as “10 years of math progress in a month” and that any analogy to potential future AI R&amp;amp;D acceleration is pretty strained.
+
+**Quote** · <https://x.com/i/status/2122136437986623762>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Quoted post** · @GregHBurnham
+
+<!-- radar-text quote_post.text -->
+> Unclear how best to analogize the impressive AI math results to AI R&amp;amp;D. “Brilliantly optimize current paradigms” is reasonable, IMO. My guess is that doesn’t yield a strong intelligence explosion. Ofc, AI may soon develop better math taste, at which pt the analogy changes…
 
 ## [@So8res · 2026-11-19T02:41:51+00:00](<https://x.com/i/status/2123245340606468565>)
 
@@ -142817,6 +144056,15 @@
 **Reposted by** @wuzhige4pixel · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HXeGySZWEAAYpdl.jpg> · <https://pbs.twimg.com/media/HXeGzf9WsAA1knf.jpg>
+
+## [@hamandcheese · 2026-11-19T07:55:14+00:00](<https://x.com/i/status/2123324205965902168>)
+
+<!-- radar-post {"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"repost","post_id":"2123324205965902168","post_url":"https://x.com/i/status/2123324205965902168","posted_at":"2026-11-19T07:55:14+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I request a 2-3 hour lightly moderated @dwarkesh_sp dialogue between @ramez and @Jsevillamol (slides permitted)
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@kevinroose · 2026-11-19T08:06:56+00:00](<https://x.com/i/status/2123327148027265121>)
 
@@ -143816,6 +145064,17 @@
 > 只有小学生，才会把使绊子、摆脸色、故意冷落别人当成胜利。但凡读过初中的都会觉得这是没教养。习近平一次又一次地在证明他这个小学生有多名副其实。
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@Jsevillamol · 2026-11-19T20:05:03+00:00](<https://x.com/i/status/2123507867630330195>)
+
+<!-- radar-post {"author":{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},"kind":"repost","post_id":"2123507867630330195","post_url":"https://x.com/i/status/2123507867630330195","posted_at":"2026-11-19T20:05:03+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> It is a truth universally acknowledged, that a single researcher in possession of good stock options, must be in want of opportunities for impact.
+>
+> Well, at Epoch we have more ambitious AI evaluation ideas than budget. If you'd like to fund some million-dollar experiments, get in touch!
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@patio11 · 2026-11-19T20:27:52+00:00](<https://x.com/i/status/2123513609468973170>)
 
@@ -145346,6 +146605,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/2123802725393567744/vid/avc1/1280x720/opLmepJlrGHEzpCY.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2123802725393567744/img/B62BCi4wmjFMOlyi.jpg>
 
+## [@binarybits · 2026-11-20T15:47:56+00:00](<https://x.com/i/status/2123805550194643437>)
+
+<!-- radar-post {"author":{"handle":"binarybits","id":"14165170","name":"Timothy B. Lee"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/against-solving-alignment-and-solving","https://t.co/ki9hgW8LrO","https://t.co/yub6KJ5BVA"],"media":[{"height":822,"id":"2123805362201485312","type":"photo","url":"https://pbs.twimg.com/media/HXlFuXoW4AAuQeZ.png","width":1104},{"height":538,"id":"2123805496494657536","type":"photo","url":"https://pbs.twimg.com/media/HXlF2L6WEAA6mGJ.png","width":1148}],"post_id":"2123805550194643437","post_url":"https://x.com/i/status/2123805550194643437","posted_at":"2026-11-20T15:47:56+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> I really like the @joshua_saxe worldview on AI safety. https://t.co/ki9hgW8LrO https://t.co/yub6KJ5BVA
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://joshuasaxe181906.substack.com/p/against-solving-alignment-and-solving> · <https://t.co/ki9hgW8LrO> · <https://t.co/yub6KJ5BVA>
+
+**Media** · <https://pbs.twimg.com/media/HXlFuXoW4AAuQeZ.png> · <https://pbs.twimg.com/media/HXlF2L6WEAA6mGJ.png>
+
 ## [@verglasz · 2026-11-20T15:49:54+00:00](<https://x.com/i/status/2123806046749921383>)
 
 <!-- radar-post {"author":{"handle":"verglasz","id":"202680760","name":"Valerio Lomanto"},"kind":"repost","post_id":"2123806046749921383","post_url":"https://x.com/i/status/2123806046749921383","posted_at":"2026-11-20T15:49:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2123794243839746476","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -145356,6 +146628,21 @@
 **Reply to** · <https://x.com/i/status/2123794243839746476>
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@binarybits · 2026-11-20T15:50:07+00:00](<https://x.com/i/status/2123806100705382674>)
+
+<!-- radar-post {"author":{"handle":"binarybits","id":"14165170","name":"Timothy B. Lee"},"kind":"repost","links":["https://t.co/8I4cRkl4oi"],"media":[{"height":1164,"id":"2123806074402725889","type":"photo","url":"https://pbs.twimg.com/media/HXlGX0yXYAE5f3D.jpg","width":1100}],"post_id":"2123806100705382674","post_url":"https://x.com/i/status/2123806100705382674","posted_at":"2026-11-20T15:50:07+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123805550194643437","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> We can never prove that AI agents are safe. Instead, we need to assume agents will be unsafe sometimes and build multi-layered systems to keep them (mostly) under control. https://t.co/8I4cRkl4oi
+
+**Reply to** · <https://x.com/i/status/2123805550194643437>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://t.co/8I4cRkl4oi>
+
+**Media** · <https://pbs.twimg.com/media/HXlGX0yXYAE5f3D.jpg>
 
 ## [@ZachWeiner · 2026-11-20T15:55:15+00:00](<https://x.com/i/status/2123807394236956704>)
 
@@ -145686,7 +146973,7 @@
 
 ## [@GerritD · 2026-11-20T18:06:55+00:00](<https://x.com/i/status/2123840527594606857>)
 
-<!-- radar-post {"author":{"handle":"GerritD","id":"18699145","name":"Gerrit De Vynck 🦭"},"kind":"repost","post_id":"2123840527594606857","post_url":"https://x.com/i/status/2123840527594606857","posted_at":"2026-11-20T18:06:55+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-18T11:28:27.000Z","id":"2122996206548766721","modified_at":"2026-11-18T11:28:27.000Z","title":"On the Christiano/Dwarkesh podcast"},"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"original","links":["https://t.co/h9hZ8GwWEH","https://x.com/i/article/2122996206548766721"],"post_id":"2123015473507733777","post_url":"https://x.com/i/status/2123015473507733777","posted_at":"2026-11-18T11:28:27+00:00"},"quotes":"https://x.com/i/status/2123015473507733777","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"GerritD","id":"18699145","name":"Gerrit De Vynck 🦭"},"kind":"repost","post_id":"2123840527594606857","post_url":"https://x.com/i/status/2123840527594606857","posted_at":"2026-11-20T18:06:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123015473507733777","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > I think we would all really benefit from getting Séb onto @dwarkesh_sp and hearing them hash some of this out
@@ -145694,19 +146981,6 @@
 **Quote** · <https://x.com/i/status/2123015473507733777>
 
 **Reposted by** @joshua_saxe · repost time unknown
-
-**Quoted post** · @sebkrier
-
-<!-- radar-text quote_post.text -->
-> Some quick reactions to the recent Dwarkesh podcast with Paul Christiano. Tl,dr: bullish on rapid capability gains, more skeptical of the leap to takeover, and wary of emergency overreach. https://t.co/h9hZ8GwWEH
-
-**Links** · <https://t.co/h9hZ8GwWEH> · <https://x.com/i/article/2122996206548766721>
-
-**Article** · On the Christiano/Dwarkesh podcast
-
-<!-- radar-text quote_post.article.preview_text -->
-> Some early takes on the Dwarkesh/Christiano interview:
-> As people know from my views of ‘RSI’ (which I think is a bad initialism, and should instead be understood as ‘model training pipeline
 
 ## [@frances__lorenz · 2026-11-20T18:07:57+00:00](<https://x.com/i/status/2123840787377271014>)
 
@@ -157860,7 +159134,7 @@
 
 ## [@TomDavidsonX · 2026-11-25T09:53:55+00:00](<https://x.com/i/status/2125528397770080540>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","reply_context":"link_only","reply_to":"https://x.com/i/status/2123885107312533682","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","reply_context":"link_only","reply_to":"https://x.com/i/status/2123885107312533682","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Noah, I'm sympathetic with your bottom line here, but I think your characterisation of the intelligence explosion debate is pretty inaccurate.&#32;
@@ -192577,6 +193851,19 @@
 
 **Media** · <https://video.twimg.com/amplify_video/1988696999982428160/vid/avc1/1398x1428/XoCdY3I7H2WB8LJg.mp4> · <https://pbs.twimg.com/amplify_video_thumb/1988696999982428160/img/IUxOZ4tndnVQ9A3H.jpg>
 
+## [@HadickM · 2026-12-12T16:26:48+00:00](<https://x.com/i/status/2131787863494729774>)
+
+<!-- radar-post {"author":{"handle":"HadickM","id":"1414567644343279619","name":"Rob Hadick ＞|＜"},"kind":"repost","post_id":"2131787863494729774","post_url":"https://x.com/i/status/2131787863494729774","posted_at":"2026-12-12T16:26:48+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Heard this past week of two traditional well funded and known Series b+ fintechs this past week that had, essentially, company ending hacks that allowed attackers to drain their bank accounts in the last few months. These hacks have not been made public but the companies will quietly wind down in the coming months.&#32;
+>
+> I believe the breadth of security failures is far broader than has been made public. People building on blockchain ledgers have their failures broadcast because of the nature of the technology, but it’s very clear that this is a time where everyone is at risk and I would guess there is actually very little correlation with using on chain ledgers or not with the rate of security breach.&#32;
+>
+> Security is the number one thing that every start up, especially those that handle money or sensitive data, should be focused on right now.
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@TheStalwart · 2026-12-12T16:32:35+00:00](<https://x.com/i/status/2131789322407878931>)
 
 <!-- radar-post {"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"repost","post_id":"2131789322407878931","post_url":"https://x.com/i/status/2131789322407878931","posted_at":"2026-12-12T16:32:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -193500,21 +194787,6 @@
 **Reposted by** @Blackwellboy · repost time unknown
 
 **Links** · <https://guitaripod.github.io/blackwall/#optimus-crime~medium> · <https://t.co/JR0ke6OD9r>
-
-## [@TheZvi · 2026-12-13T22:56:42+00:00](<https://x.com/i/status/2132248375630376977>)
-
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/Cf9dykkIO2"],"media":[{"height":1523,"id":"2132248291819552769","type":"photo","url":"https://pbs.twimg.com/media/HZdEhjbWgAEf3yn.jpg","width":1223}],"post_id":"2132248375630376977","post_url":"https://x.com/i/status/2132248375630376977","posted_at":"2026-12-13T22:56:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132129142296473793","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
-
-<!-- radar-text text -->
-> @joshua_saxe @allTheYud The part that replies purely to this argument: https://t.co/Cf9dykkIO2
-
-**Reply to** · <https://x.com/i/status/2132129142296473793>
-
-**Reposted by** @joshua_saxe · repost time unknown
-
-**Links** · <https://t.co/Cf9dykkIO2>
-
-**Media** · <https://pbs.twimg.com/media/HZdEhjbWgAEf3yn.jpg>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
