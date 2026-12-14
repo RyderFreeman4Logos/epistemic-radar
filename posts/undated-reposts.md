@@ -197306,6 +197306,44 @@
 
 **Media** · <https://pbs.twimg.com/media/HZdy_J_aMAAD9AK.jpg> · <https://video.twimg.com/amplify_video/2132299626703376384/vid/avc1/1080x1920/J9MZODnRcSikIfvJ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132299626703376384/img/1FtSRS88ad8xqmOc.jpg>
 
+## [@Afinetheorem · 2026-12-14T12:38:59+00:00](<https://x.com/i/status/2132455311084798178>)
+
+<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132455311084798178","post_url":"https://x.com/i/status/2132455311084798178","posted_at":"2026-12-14T12:38:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mnolangray","id":"46818898","name":"M. Nolan Gray 🥑"},"kind":"original","post_id":"2132350237884792840","post_url":"https://x.com/i/status/2132350237884792840","posted_at":"2026-12-14T05:41:28+00:00"},"quotes":"https://x.com/i/status/2132350237884792840","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The "it's hard to build" theory of everything. My favorite case here is that the National Park system does not built new "great lodges". The parks are huge! Build more of these! The population is 3x what it was, and much richer, than during the Great Depression.
+
+**Quote** · <https://x.com/i/status/2132350237884792840>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @mnolangray
+
+<!-- radar-text quote_post.text -->
+> The actual problem is that the US hasn't built a new ski resort in 40 years despite explosive growth in demand over this period.
+
+## [@SenatorBanks · 2026-12-14T15:44:19+00:00](<https://x.com/i/status/2132501949731746274>)
+
+<!-- radar-post {"author":{"handle":"SenatorBanks","id":"816131319033950208","name":"Senator Jim Banks"},"kind":"repost","link_card":{"title":"Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models","url":"https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"},"links":["https://t.co/mA33SZ5u1M","https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"],"post_id":"2132501949731746274","post_url":"https://x.com/i/status/2132501949731746274","posted_at":"2026-12-14T15:44:19+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> America must lead the world in frontier models and stay ahead of emerging threats in areas like cybersecurity. This requires transparency into our best frontier model companies.
+>
+> My Frontier Model Visibility Act marks a major step forward, building on the excellent work of the Administration’s SI Task Force.
+>
+> The bill improves transparency into frontier model capabilities, protects our national security, and safeguards open-source innovation.
+>
+> https://t.co/mA33SZ5u1M
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models**
+
+<!-- radar-text link_card.description -->
+> WASHINGTON, D.C. – Today, Senators Jim Banks (R-Ind.) and Andy Kim (D-N.J.) will introduce the Frontier Model Visibility Act, bipartisan legislation to provide greater visibility into the national...
+
+**Links** · <https://t.co/mA33SZ5u1M> · <https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
