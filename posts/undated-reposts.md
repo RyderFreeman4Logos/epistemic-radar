@@ -275274,21 +275274,6 @@
 
 **Reposted by** @So8res · repost time unknown
 
-## [@danrobinson · 2026-12-15T17:33:11+00:00](<https://x.com/i/status/2132891734883672236>)
-
-<!-- radar-post {"author":{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},"kind":"repost","post_id":"2132891734883672236","post_url":"https://x.com/i/status/2132891734883672236","posted_at":"2026-12-15T17:33:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> It's good the labs are talking about RSI, but I think they're intentionally missing part of the point
->
-> RSI is dangerous for two reasons: it could remove humans from the loop, and it could dramatically accelerate capabilities progress
->
-> The labs are only addressing the first part
-
-**Quote** · <https://x.com/i/status/2132612939320553826> · shown elsewhere
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
 ## [@tobias_haeberli · 2026-12-15T17:50:32+00:00](<https://x.com/i/status/2132896101124743315>)
 
 <!-- radar-post {"author":{"handle":"tobias_haeberli","id":"1464270106696032257","name":"Tobias"},"kind":"repost","links":["https://t.co/bIW7UiItTQ"],"media":[{"height":1102,"id":"2132895996845678592","type":"photo","url":"https://pbs.twimg.com/media/HZmRm8rW4AACTu2.jpg","width":1428}],"post_id":"2132896101124743315","post_url":"https://x.com/i/status/2132896101124743315","posted_at":"2026-12-15T17:50:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
