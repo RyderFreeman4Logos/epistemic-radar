@@ -274772,14 +274772,14 @@
 
 ## [@ValsAI · 2026-12-15T07:29:42+00:00](<https://x.com/i/status/2132739861560078708>)
 
-<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"height":1318,"id":"2132739661881823232","type":"photo","url":"https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg","width":2252}],"post_id":"2132739861560078708","post_url":"https://x.com/i/status/2132739861560078708","posted_at":"2026-12-15T07:29:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132608416459940286","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"height":1318,"id":"2132739661881823232","type":"photo","url":"https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg","width":2252}],"post_id":"2132739861560078708","post_url":"https://x.com/i/status/2132739861560078708","posted_at":"2026-12-15T07:29:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132608416459940286","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > A few hours into playing, GPT Skydive opened the researcher’s file system and realized that OBS was open and it was being streamed. It did nothing with this information. At around 11 p.m., the researcher left his computer idle, ready to go to bed. Right after, GPT Skydive grabbed the game’s seed and sneakily opened Chunkbase, a website that tells you the location of everything in Minecraft. While in bed, the researcher checked the twitch stream on his phone to see Skydive running directly toward the stronghold. The stream was ended as the run is now compromised. You can watch the full recording on twitch.
 
 **Quote** · <https://x.com/i/status/2132608416459940286> · shown elsewhere
 
-**Reposted by** @_lyraaaa_ · repost time unknown
+**Reposted by** @_lyraaaa_, @DKokotajlo · repost time unknown
 
 **Media**
 
