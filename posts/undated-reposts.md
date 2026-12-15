@@ -273829,16 +273829,41 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@ruben_bloom · 2026-12-14T22:50:37+00:00](<https://x.com/i/status/2132609230549266757>)
+
+<!-- radar-post {"author":{"handle":"ruben_bloom","id":"3468328158","name":"Ruben Bloom (Ruby)"},"kind":"repost","post_id":"2132609230549266757","post_url":"https://x.com/i/status/2132609230549266757","posted_at":"2026-12-14T22:50:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132494468901413357","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I think we can guess at who he is being deceptive to, but  I think that it's clear that Dario is being deceptive to at least one group.
+>
+> Even if he is not "technically lying" (though it seems quite possibly he is), different groups get different answers in different contexts.
+>
+> That time of being asked point blank about extinction level threats and completely dodging the question was really bad. The latest interview too, very concerning. (And the Daniela one.)
+>
+> It's not *surprising* though. I keep coming back to the original pitch that Anthropic was not going to advance the frontier that was told to many people, that was then "memory-holed" with no acknowledgment. That lack of integrity (repeated with the RSPs) seems to have been incredibly predictive.
+>
+> And I'm just wondering, what stories are the safety-concerned employees telling themselves at this point? That leadership is honest with *them*? (That somehow it's ok if leadership is not honest with others?)
+>
+> I'm not a fan of Anthropic's strategy, but even buying that it could possibly make sense, I don't trust a company with their displayed level of integrity* to pull it off, and the display just keeps getting worse.
+>
+> I'd really like to see some more people jump ship by this point.
+>
+> *I would want to see a company with exemplary level integrity, well beyond the ordinary. Certainly not one beneath it.
+
+**Quote** · <https://x.com/i/status/2132494468901413357> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@mealreplacer · 2026-12-14T23:04:50+00:00](<https://x.com/i/status/2132612808680628482>)
 
-<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2132612808680628482","post_url":"https://x.com/i/status/2132612808680628482","posted_at":"2026-12-14T23:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2132612808680628482","post_url":"https://x.com/i/status/2132612808680628482","posted_at":"2026-12-14T23:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I've recently updated pretty considerably towards the grumbly rationalists' views on Anthropic and its leadership, which a few years ago I thought were consistently too deranged.
 >
 > These days I largely find that perspective more compelling than the majority of what I'm seeing come out of Anthropic.
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@zhangir_azerbay · 2026-12-14T23:05:41+00:00](<https://x.com/i/status/2132613024842437019>)
 
