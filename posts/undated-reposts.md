@@ -274519,12 +274519,12 @@
 
 ## [@ONagel33303 · 2026-12-15T02:40:57+00:00](<https://x.com/i/status/2132667196077969793>)
 
-<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":54.254,"format":"video/mp4","height":720,"id":"2132667123097092096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132667123097092096/vid/avc1/1280x720/lNDvcZLsvYAPr6CL.mp4","width":1280}],"post_id":"2132667196077969793","post_url":"https://x.com/i/status/2132667196077969793","posted_at":"2026-12-15T02:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":54.254,"format":"video/mp4","height":720,"id":"2132667123097092096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132667123097092096/vid/avc1/1280x720/lNDvcZLsvYAPr6CL.mp4","width":1280}],"post_id":"2132667196077969793","post_url":"https://x.com/i/status/2132667196077969793","posted_at":"2026-12-15T02:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > FORMER TREASURY DEPT. OFFICIAL ROGER ALTMAN: "Short term, the right thing to do would be for the president and the Congress to call for a halt in further development of the frontier models until they could develop and legislate a really serious protocol on AI safety, and also try to get an agreement with China."
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
 
 **Media**
 
