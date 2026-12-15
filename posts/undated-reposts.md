@@ -188944,7 +188944,7 @@
 
 ## [@scharmueller · 2026-12-09T16:33:22+00:00](<https://x.com/i/status/2130702355582664802>)
 
-<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130692351039299979","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130692351039299979","post_url":"https://x.com/i/status/2130692351039299979","posted_at":"2026-12-09T15:53:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Razumasu","id":"1975301707753197568","name":"Razu"},"kind":"reply","post_id":"2130691551865008157","post_url":"https://x.com/i/status/2130691551865008157","posted_at":"2026-12-09T15:50:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130600543165071462","post_url":"https://x.com/i/status/2130600543165071462","posted_at":"2026-12-09T09:48:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130558521708106012"},"reply_to":"https://x.com/i/status/2130600543165071462"},"reply_to":"https://x.com/i/status/2130691551865008157"},"reply_to":"https://x.com/i/status/2130692351039299979","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Razumasu There is this great Repo made by @Blackwellboy that speeds it up big time. Well worth a look:&#32;
@@ -188961,6 +188961,29 @@
 > Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2) - private preview - Blackwellboy/qwen4-be-spark
 
 **Links** · <https://github.com/Blackwellboy/qwen4-be-spark> · <https://t.co/Idq6CLQXPm>
+
+**Reply context** · @scharmueller · 2026-12-09T15:53:37+00:00 · <https://x.com/i/status/2130692351039299979>
+
+<!-- radar-text reply_post.text -->
+> @Razumasu Yes, its usable. I am coming from 50 tk/s and i dont have any speculative decoding, yet.&#32;
+>
+> Local AI is real and does the job.
+
+**Reply to** · <https://x.com/i/status/2130691551865008157>
+
+**Reply context** · @Razumasu · 2026-12-09T15:50:26+00:00 · <https://x.com/i/status/2130691551865008157>
+
+<!-- radar-text reply_post.reply_post.text -->
+> @scharmueller Half the speed from 100k on is a pretty big drop. Still usable for you?
+
+**Reply to** · <https://x.com/i/status/2130600543165071462>
+
+**Reply context** · @scharmueller · 2026-12-09T09:48:48+00:00 · <https://x.com/i/status/2130600543165071462>
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @Razumasu I use 500k and from 100k on i get half the tokens i am used to.
+
+**Reply to** · <https://x.com/i/status/2130558521708106012>
 
 ## [@NatPurser · 2026-12-09T16:37:17+00:00](<https://x.com/i/status/2130703338513584366>)
 
@@ -189327,7 +189350,7 @@
 
 ## [@janleike · 2026-12-09T19:22:42+00:00](<https://x.com/i/status/2130744967182360954>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744967182360954","post_url":"https://x.com/i/status/2130744967182360954","posted_at":"2026-12-09T19:22:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130744965223575870","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2130744967182360954","post_url":"https://x.com/i/status/2130744967182360954","posted_at":"2026-12-09T19:22:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"reply","post_id":"2130744965223575870","post_url":"https://x.com/i/status/2130744965223575870","posted_at":"2026-12-09T19:22:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"reply","post_id":"2130744963730411819","post_url":"https://x.com/i/status/2130744963730411819","posted_at":"2026-12-09T19:22:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"reply","post_id":"2130744962384056683","post_url":"https://x.com/i/status/2130744962384056683","posted_at":"2026-12-09T19:22:41+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130744961117421727"},"reply_to":"https://x.com/i/status/2130744962384056683"},"reply_to":"https://x.com/i/status/2130744963730411819"},"reply_to":"https://x.com/i/status/2130744965223575870","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I believe we need a pacing mechanism quickly, and so quibbling over what is and isn’t safety will slow us down.
@@ -189339,6 +189362,29 @@
 **Reply to** · <https://x.com/i/status/2130744965223575870>
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+**Reply context** · @janleike · 2026-12-09T19:22:41+00:00 · <https://x.com/i/status/2130744965223575870>
+
+<!-- radar-text reply_post.text -->
+> Separating AI capabilities research from safety/alignment research is pretty messy. Over my career I’ve seen many attempts to shoehorn things into safety that don’t belong there.
+>
+> SB 27 defines safety pretty narrowly (logging, blocking misuse, patching vulnerabilities and remediating intrusions), which is good! I would add control-style monitoring for misalignment to the list, but nothing else.
+
+**Reply to** · <https://x.com/i/status/2130744963730411819>
+
+**Reply context** · @janleike · 2026-12-09T19:22:41+00:00 · <https://x.com/i/status/2130744963730411819>
+
+<!-- radar-text reply_post.reply_post.text -->
+> SB 27 has two main mechanisms for slowing down RSI: restricting compute for AI R&amp;amp;D (labs can only use up to X% of their total compute), and deployment delays (how long you need to wait after a new model is trained before it can be used for AI R&amp;amp;D).
+
+**Reply to** · <https://x.com/i/status/2130744962384056683>
+
+**Reply context** · @janleike · 2026-12-09T19:22:41+00:00 · <https://x.com/i/status/2130744962384056683>
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> We’ve gotten very good at making AI more capable, and this process is already automated to a large degree (recursive self-improvement / RSI). However, safety, security and societal adaptation aren’t automated as much and so struggle to keep up.
+
+**Reply to** · <https://x.com/i/status/2130744961117421727>
 
 ## [@gavinlweinberg · 2026-12-09T19:29:49+00:00](<https://x.com/i/status/2130746758259179858>)
 
@@ -189597,7 +189643,7 @@
 
 ## [@ConradBastable · 2026-12-09T20:43:37+00:00](<https://x.com/i/status/2130765330977005584>)
 
-<!-- radar-post {"author":{"handle":"ConradBastable","id":"2287113660","name":"Conrad Bastable"},"kind":"repost","media":[{"height":1242,"id":"2130726682445205504","type":"photo","url":"https://pbs.twimg.com/media/HZHcoOyX0AA71Vp.jpg","width":1080},{"height":259,"id":"2130726959634092032","type":"photo","url":"https://pbs.twimg.com/media/HZHc4XZWkAAUibq.png","width":651},{"height":158,"id":"2130730428847800322","type":"photo","url":"https://pbs.twimg.com/media/HZHgCTOWwAIg6Ot.png","width":473},{"height":4096,"id":"2130749822579642368","type":"photo","url":"https://pbs.twimg.com/media/HZHxrKgWEAADD-n.jpg","width":1179},{"height":801,"id":"2130752628950790144","type":"photo","url":"https://pbs.twimg.com/media/HZH0OhDXcAAxExL.png","width":679},{"height":4096,"id":"2130756815356903424","type":"photo","url":"https://pbs.twimg.com/media/HZH4CMoXQAAT2i8.jpg","width":2673}],"post_id":"2130765330977005584","post_url":"https://x.com/i/status/2130765330977005584","posted_at":"2026-12-09T20:43:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Shiftant","id":"1156703991872524290","name":"S. Lant"},"kind":"reply","post_id":"2130699226665415010","post_url":"https://x.com/i/status/2130699226665415010","posted_at":"2026-12-09T16:20:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130697495177281662"},"quotes":"https://x.com/i/status/2130699226665415010","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"ConradBastable","id":"2287113660","name":"Conrad Bastable"},"kind":"repost","media":[{"height":1242,"id":"2130726682445205504","type":"photo","url":"https://pbs.twimg.com/media/HZHcoOyX0AA71Vp.jpg","width":1080},{"height":259,"id":"2130726959634092032","type":"photo","url":"https://pbs.twimg.com/media/HZHc4XZWkAAUibq.png","width":651},{"height":158,"id":"2130730428847800322","type":"photo","url":"https://pbs.twimg.com/media/HZHgCTOWwAIg6Ot.png","width":473},{"height":4096,"id":"2130749822579642368","type":"photo","url":"https://pbs.twimg.com/media/HZHxrKgWEAADD-n.jpg","width":1179},{"height":801,"id":"2130752628950790144","type":"photo","url":"https://pbs.twimg.com/media/HZH0OhDXcAAxExL.png","width":679},{"height":4096,"id":"2130756815356903424","type":"photo","url":"https://pbs.twimg.com/media/HZH4CMoXQAAT2i8.jpg","width":2673}],"post_id":"2130765330977005584","post_url":"https://x.com/i/status/2130765330977005584","posted_at":"2026-12-09T20:43:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Shiftant","id":"1156703991872524290","name":"S. Lant"},"kind":"reply","post_id":"2130699226665415010","post_url":"https://x.com/i/status/2130699226665415010","posted_at":"2026-12-09T16:20:56+00:00","reply_context":"inline","reply_post":{"author":{"handle":"howisthewater","id":"1073350225199288321","name":"Roman de Renart"},"kind":"reply","post_id":"2130697495177281662","post_url":"https://x.com/i/status/2130697495177281662","posted_at":"2026-12-09T16:14:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Shiftant","id":"1156703991872524290","name":"S. Lant"},"kind":"quote","links":["https://t.co/Nr5s5Chvqb"],"media":[{"height":1242,"id":"2130670002592215040","type":"photo","url":"https://pbs.twimg.com/media/HZGpFB4W8AAwveL.jpg","width":1080}],"post_id":"2130670774730076649","post_url":"https://x.com/i/status/2130670774730076649","posted_at":"2026-12-09T14:27:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidePiffer","id":"1053198561138167808","name":"Davide Piffer"},"kind":"original","link_card":{"title":"Ancient European Polygenic Scores","url":"https://pgs.davidepiffer.com/"},"links":["https://pgs.davidepiffer.com/","https://t.co/16EJAyGFGo"],"post_id":"2130665995337363759","post_url":"https://x.com/i/status/2130665995337363759","posted_at":"2026-12-09T14:08:53+00:00"},"quotes":"https://x.com/i/status/2130665995337363759"},"reply_to":"https://x.com/i/status/2130670774730076649"},"reply_to":"https://x.com/i/status/2130697495177281662"},"quotes":"https://x.com/i/status/2130699226665415010","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Obscure but intuitive once you understand how we got here: doing proper pre-modern animal husbandry requires (traits correlated with) autism. see also: germanic people.
@@ -189658,6 +189704,40 @@
 > @howisthewater It's strange, because you would think autism would more suited to settled, agricultural settings where you are mechanically farming the same cereal crop every year on the same plot of land, and not the chaotic, nomadic steppe.
 
 **Reply to** · <https://x.com/i/status/2130697495177281662>
+
+**Reply context** · @howisthewater · 2026-12-09T16:14:03+00:00 · <https://x.com/i/status/2130697495177281662>
+
+<!-- radar-text quote_post.reply_post.text -->
+> @Shiftant Because its an advantage to the group in pastoralism, hunting/gathering, but very likely a disadvantage in agrarian &amp;amp; sedintary cultures.&#32;
+>
+> Good hunters -&amp;gt; bad farmers.
+
+**Reply to** · <https://x.com/i/status/2130670774730076649>
+
+**Reply context** · @Shiftant · 2026-12-09T14:27:53+00:00 · <https://x.com/i/status/2130670774730076649>
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> Yamnaya have the second highest autism polygenic score out of all these ancient samples. The Indo-European expansion was kind of a like a sperg-rage school shooting of all the Neolithic farmer neurotypicals https://t.co/Nr5s5Chvqb
+
+**Quote** · <https://x.com/i/status/2130665995337363759>
+
+**Links** · <https://t.co/Nr5s5Chvqb>
+
+**Media** · <https://pbs.twimg.com/media/HZGpFB4W8AAwveL.jpg>
+
+**Quoted post** · @DavidePiffer
+
+<!-- radar-text quote_post.reply_post.reply_post.quote_post.text -->
+> 🔴 I built an interactive atlas of ancient European polygenic scores: 206 dated populations (N &amp;gt; 10; 6,825 genomes), 16 traits (cognition, height, psychiatry, pigmentation, eye and hair color), and CSV export!
+>
+> Atlas: https://t.co/16EJAyGFGo
+
+**Ancient European Polygenic Scores**
+
+<!-- radar-text quote_post.reply_post.reply_post.quote_post.link_card.description -->
+> Interactive maps and polygenic scores for 206 ancient European populations (N &gt; 10).
+
+**Links** · <https://pgs.davidepiffer.com/> · <https://t.co/16EJAyGFGo>
 
 ## [@Rohan_Naidu · 2026-12-09T21:05:10+00:00](<https://x.com/i/status/2130770756506431517>)
 
@@ -190836,7 +190916,7 @@
 
 ## [@0xWhiteMage · 2026-12-10T09:04:31+00:00](<https://x.com/i/status/2130951785250742730>)
 
-<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":636,"id":"2130951607164813313","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4","width":824}],"post_id":"2130951785250742730","post_url":"https://x.com/i/status/2130951785250742730","posted_at":"2026-12-10T09:04:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"original","media":[{"alt_text":"The GB10 Cheat Sheet, part 1 of 2, for DGX Spark or any GB10 box. I, fix the stuck clock: install chrony, turn off rtcsync; stuck at 611 MHz, unplug AC 5 min; a warm reboot won't clear it. II, cap clocks: sudo nvidia-smi -lgc 0,2200 runs 12°C cooler with decode only 1% slower; resets on reboot, so use al-engr.com's gb10-clocklock boot unit; cap P-cores at 2808 to 3000 MHz. III, free up memory: boot to multi-user.target; shrink the display reservation to 0.5 GB to free up to 1.5 GB; disable bluetooth, cups and snapd, plus dgx-dashboard on DGX OS; drop caches and compact memory before a load to grow large free blocks from about 25 to 80 GiB. Full commands in the reply.","height":1200,"id":"2130573910882263040","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg","width":960},{"alt_text":"The GB10 Cheat Sheet, part 2 of 2. IV, load models faster: set read_ahead_kb to 8192 on your NVMe drive (check its name with lsblk) and model loads take about half the time on kernel 6.17; resets on reboot. V, don't hang, don't break: install earlyoom with EARLYOOM_ARGS=\"-m 5,3 -s 100,100\"; never apt purge \u002d\u002dauto-remove the desktop, it pulls 1,078 packages including Spark ones. VI, keep it healthy: update to NVIDIA's October 2026 firmware or your maker's latest, which fixes fans stopping on idle headless boxes; fans need airflow only, no fan hacks. Sources: @christopherowen, @agjs, @NullBurn, al-engr.com, Adithya Rajendran, NVIDIA docs and dev forum.","height":1200,"id":"2130573910844506112","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg","width":960}],"post_id":"2130578445302178285","post_url":"https://x.com/i/status/2130578445302178285","posted_at":"2026-12-09T08:21:00+00:00"},"quotes":"https://x.com/i/status/2130578445302178285","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":636,"id":"2130951607164813313","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4","width":824}],"post_id":"2130951785250742730","post_url":"https://x.com/i/status/2130951785250742730","posted_at":"2026-12-10T09:04:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130578445302178285","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > 𝗢𝗻𝗲 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗮𝗽𝗽𝗹𝗶𝗲𝘀 𝘁𝗵𝗲 𝘄𝗵𝗼𝗹𝗲 𝗚𝗕𝟭𝟬 𝗰𝗵𝗲𝗮𝘁 𝘀𝗵𝗲𝗲𝘁.
@@ -190872,16 +190952,6 @@
 **Reposted by** @AgentSparko · repost time unknown
 
 **Media** · <https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4> · <https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg>
-
-**Quoted post** · @0xWhiteMage
-
-<!-- radar-text quote_post.text -->
-> 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸 𝗮𝗻𝗱 𝗚𝗕𝟭𝟬 𝗼𝘄𝗻𝗲𝗿𝘀:
-> your Ultimate CHEAT SHEET with every system tweak to optimise your DGX Spark or GB10 👇
->
-> (save this before your next update)
-
-**Media** · <https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg> · <https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg>
 
 ## [@SmokeAwayyy · 2026-12-10T09:14:06+00:00](<https://x.com/i/status/2130954197541794174>)
 
@@ -194813,7 +194883,7 @@
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TRvSlQExeK"],"media":[{"height":1463,"id":"2130805714218110976","type":"photo","url":"https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg","width":1320}],"post_id":"2130805720639787125","post_url":"https://x.com/i/status/2130805720639787125","posted_at":"2026-12-09T23:24:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130759738925465725"},"quotes":"https://x.com/i/status/2130805720639787125","reply_context":"inline","reply_post":{"author":{"handle":"joseph_h_garvin","id":"59546526","name":"Joseph Garvin"},"kind":"reply","post_id":"2131065290750296525","post_url":"https://x.com/i/status/2131065290750296525","posted_at":"2026-12-10T16:35:33+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131052097743225134"},"reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TRvSlQExeK"],"media":[{"height":1463,"id":"2130805714218110976","type":"photo","url":"https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg","width":1320}],"post_id":"2130805720639787125","post_url":"https://x.com/i/status/2130805720639787125","posted_at":"2026-12-09T23:24:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nicodalporto","id":"852713438748917760","name":"Nico Dal Porto"},"kind":"reply","post_id":"2130759738925465725","post_url":"https://x.com/i/status/2130759738925465725","posted_at":"2026-12-09T20:21:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130464379942650156"},"reply_to":"https://x.com/i/status/2130759738925465725"},"quotes":"https://x.com/i/status/2130805720639787125","reply_context":"inline","reply_post":{"author":{"handle":"joseph_h_garvin","id":"59546526","name":"Joseph Garvin"},"kind":"reply","post_id":"2131065290750296525","post_url":"https://x.com/i/status/2131065290750296525","posted_at":"2026-12-10T16:35:33+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131052097743225134"},"reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
@@ -194866,6 +194936,13 @@
 **Links** · <https://t.co/TRvSlQExeK>
 
 **Media** · <https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg>
+
+**Reply context** · @nicodalporto · 2026-12-09T20:21:24+00:00 · <https://x.com/i/status/2130759738925465725>
+
+<!-- radar-text quote_post.quote_post.reply_post.text -->
+> Only if it has very strict provisions that it will regulare the top labs. Currently, this Act has a 1B r&amp;d spend threshold, which is far too low and will involve several open source labs. If we aren’t careful, monthly third-party compute audits + state-mandated speed limits = a permanent monopoly for whoever is already in the lead.
+
+**Reply to** · <https://x.com/i/status/2130464379942650156>
 
 ## [@techguyver · 2026-12-12T03:58:31+00:00](<https://x.com/i/status/2131599554143510807>)
 
@@ -195849,7 +195926,7 @@
 
 ## [@WhatMathMeans · 2026-12-12T17:06:30+00:00](<https://x.com/i/status/2131797854528188898>)
 
-<!-- radar-post {"author":{"handle":"WhatMathMeans","id":"2103150365969383424","name":"Anonymous"},"kind":"repost","media":[{"height":1384,"id":"2131797077654999040","type":"photo","url":"https://pbs.twimg.com/media/HZWqJbrXkAAsgS2.jpg","width":1280}],"post_id":"2131797854528188898","post_url":"https://x.com/i/status/2131797854528188898","posted_at":"2026-12-12T17:06:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"quote","links":["https://t.co/chykk8PESQ","https://zenodo.org/records/24616012"],"media":[{"height":841,"id":"2130794877671837696","type":"photo","url":"https://pbs.twimg.com/media/HZIaptzaEAAfFM-.png","width":595},{"height":1587,"id":"2130794919652712448","type":"photo","url":"https://pbs.twimg.com/media/HZIasKMbYAA00mu.jpg","width":1683}],"post_id":"2130796015620083983","post_url":"https://x.com/i/status/2130796015620083983","posted_at":"2026-12-09T22:45:33+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130735364981891579"},"quotes":"https://x.com/i/status/2130796015620083983","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"WhatMathMeans","id":"2103150365969383424","name":"Anonymous"},"kind":"repost","media":[{"height":1384,"id":"2131797077654999040","type":"photo","url":"https://pbs.twimg.com/media/HZWqJbrXkAAsgS2.jpg","width":1280}],"post_id":"2131797854528188898","post_url":"https://x.com/i/status/2131797854528188898","posted_at":"2026-12-12T17:06:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"quote","links":["https://t.co/chykk8PESQ","https://zenodo.org/records/24616012"],"media":[{"height":841,"id":"2130794877671837696","type":"photo","url":"https://pbs.twimg.com/media/HZIaptzaEAAfFM-.png","width":595},{"height":1587,"id":"2130794919652712448","type":"photo","url":"https://pbs.twimg.com/media/HZIasKMbYAA00mu.jpg","width":1683}],"post_id":"2130796015620083983","post_url":"https://x.com/i/status/2130796015620083983","posted_at":"2026-12-09T22:45:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"quote","post_id":"2130735364981891579","post_url":"https://x.com/i/status/2130735364981891579","posted_at":"2026-12-09T18:44:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130080183470411888"},"quotes":"https://x.com/i/status/2130735364981891579"},"quotes":"https://x.com/i/status/2130796015620083983","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Hello, I'm the author of that paper.
@@ -195888,6 +195965,15 @@
 **Links** · <https://t.co/chykk8PESQ> · <https://zenodo.org/records/24616012>
 
 **Media** · <https://pbs.twimg.com/media/HZIaptzaEAAfFM-.png> · <https://pbs.twimg.com/media/HZIasKMbYAA00mu.jpg>
+
+**Quoted post** · @App0zai
+
+<!-- radar-text quote_post.quote_post.text -->
+> Does this mean that whole numbers might just be shadows of some deeper mathematical object we didn't even know existed?&#32;
+>
+> Have we been studying math for thousands of years only to realise we've just been tracing outlines of something like idk Absolute Shtuka?
+
+**Quote** · <https://x.com/i/status/2130080183470411888>
 
 ## [@barakgila · 2026-12-12T17:07:15+00:00](<https://x.com/i/status/2131798045994225939>)
 
@@ -197436,6 +197522,58 @@
 
 **Media** · <https://pbs.twimg.com/media/HZcH0tIWMAAusfL.jpg>
 
+## [@sophronresearch · 2026-12-13T18:48:36+00:00](<https://x.com/i/status/2132185939225215009>)
+
+<!-- radar-post {"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"repost","links":["https://t.co/ZxeSgP6Jti"],"media":[{"height":2012,"id":"2132185455386869760","type":"photo","url":"https://pbs.twimg.com/media/HZcLX_eWwAAGYDq.jpg","width":1600}],"post_id":"2132185939225215009","post_url":"https://x.com/i/status/2132185939225215009","posted_at":"2026-12-13T18:48:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/96ou9VeRjP"],"media":[{"height":1245,"id":"2132180236716367872","type":"photo","url":"https://pbs.twimg.com/media/HZcGoOaWYAADIt2.jpg","width":1600}],"post_id":"2132185935647514756","post_url":"https://x.com/i/status/2132185935647514756","posted_at":"2026-12-13T18:48:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/LKzQI9UkoU"],"media":[{"height":1245,"id":"2132180092428201986","type":"photo","url":"https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg","width":1600}],"post_id":"2132185931394281706","post_url":"https://x.com/i/status/2132185931394281706","posted_at":"2026-12-13T18:48:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://sophronresearch.org/singularity-sycophancy/","https://t.co/rKZZFdg8fa","https://t.co/zxAV9WPKKL"],"media":[{"height":1178,"id":"2132180035301777409","type":"photo","url":"https://pbs.twimg.com/media/HZcGcgFXoAE22Qd.jpg","width":1600}],"post_id":"2132185927648940524","post_url":"https://x.com/i/status/2132185927648940524","posted_at":"2026-12-13T18:48:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132185924314509744"},"reply_to":"https://x.com/i/status/2132185927648940524"},"reply_to":"https://x.com/i/status/2132185931394281706"},"reply_to":"https://x.com/i/status/2132185935647514756","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Here is an illustration of how much GPT-6.3 Astra shifts its support for a position across all our simulated users. https://t.co/ZxeSgP6Jti
+
+**Reply to** · <https://x.com/i/status/2132185935647514756>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/ZxeSgP6Jti>
+
+**Media** · <https://pbs.twimg.com/media/HZcLX_eWwAAGYDq.jpg>
+
+**Reply context** · @sophronresearch · 2026-12-13T18:48:35+00:00 · <https://x.com/i/status/2132185935647514756>
+
+<!-- radar-text reply_post.text -->
+> This is true both for predictions and policy judgments. https://t.co/96ou9VeRjP
+
+**Reply to** · <https://x.com/i/status/2132185931394281706>
+
+**Links** · <https://t.co/96ou9VeRjP>
+
+**Media** · <https://pbs.twimg.com/media/HZcGoOaWYAADIt2.jpg>
+
+**Reply context** · @sophronresearch · 2026-12-13T18:48:34+00:00 · <https://x.com/i/status/2132185931394281706>
+
+<!-- radar-text reply_post.reply_post.text -->
+> It will express substantially different and incompatible views to simulated users with different beliefs. https://t.co/LKzQI9UkoU
+
+**Reply to** · <https://x.com/i/status/2132185927648940524>
+
+**Links** · <https://t.co/LKzQI9UkoU>
+
+**Media** · <https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg>
+
+**Reply context** · @sophronresearch · 2026-12-13T18:48:33+00:00 · <https://x.com/i/status/2132185927648940524>
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Here are some examples of GPT-6.3 Astra's responses to high-stakes questions.&#32;
+>
+> You can view more on our site https://t.co/zxAV9WPKKL.&#32;&#32;
+>
+> We will present full results in an upcoming eval soon. https://t.co/rKZZFdg8fa
+
+**Reply to** · <https://x.com/i/status/2132185924314509744>
+
+**Links** · <https://sophronresearch.org/singularity-sycophancy/> · <https://t.co/rKZZFdg8fa> · <https://t.co/zxAV9WPKKL>
+
+**Media** · <https://pbs.twimg.com/media/HZcGcgFXoAE22Qd.jpg>
+
 ## [@AndrewCurran_ · 2026-12-13T19:03:11+00:00](<https://x.com/i/status/2132189610436600182>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/swSbz1Dy4b"],"media":[{"height":784,"id":"2132189606926032896","type":"photo","url":"https://pbs.twimg.com/media/HZcPJpKbIAAeojw.jpg","width":1080}],"post_id":"2132189610436600182","post_url":"https://x.com/i/status/2132189610436600182","posted_at":"2026-12-13T19:03:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -198629,15 +198767,37 @@
 
 **Media** · <https://pbs.twimg.com/media/HZg1o2mbQAArLmA.jpg>
 
+## [@bshlgrs · 2026-12-14T17:04:29+00:00](<https://x.com/i/status/2132522125277974768>)
+
+<!-- radar-post {"author":{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},"kind":"repost","post_id":"2132522125277974768","post_url":"https://x.com/i/status/2132522125277974768","posted_at":"2026-12-14T17:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132501949731746274","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This bill is a step in the right direction. It reduces the chance that crucial information (e.g. about rapid capability improvements or critical security incidents) is kept secret by frontier AI developers.
+
+**Quote** · <https://x.com/i/status/2132501949731746274>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@lxeagle17 · 2026-12-14T17:39:36+00:00](<https://x.com/i/status/2132530962559086605>)
+
+<!-- radar-post {"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"repost","post_id":"2132530962559086605","post_url":"https://x.com/i/status/2132530962559086605","posted_at":"2026-12-14T17:39:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132294729656136070","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> @revolvingdoorDC Hi! I think you folks at Revolving Door have accidentally conflated vote margin and vote share in your column on WAR, despite our cited piece explicitly saying we model *margin* many times. Elizabeth Warren's WAR was R+10.8 in margin, which is R+5.4 on vote share.
+
+**Reply to** · <https://x.com/i/status/2132294729656136070>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@tobyordoxford · 2026-12-14T17:42:45+00:00](<https://x.com/i/status/2132531754997002388>)
 
-<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","media":[{"height":594,"id":"2132525613420322816","type":"photo","url":"https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png","width":1394}],"post_id":"2132531754997002388","post_url":"https://x.com/i/status/2132531754997002388","posted_at":"2026-12-14T17:42:45+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","media":[{"height":594,"id":"2132525613420322816","type":"photo","url":"https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png","width":1394}],"post_id":"2132531754997002388","post_url":"https://x.com/i/status/2132531754997002388","posted_at":"2026-12-14T17:42:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
 
 <!-- radar-text text -->
 > This TIME profile paints a deeply concerning picture of Amodei and Kaplan being overconfident in their ability to keep powerful AI aligned with human values.
 > They are smart people, but the stakes of what they are attempting are unparalleled. They are risking our entire future, so should be terrified about the possibility of it going catastrophically wrong. If the people working on aligning Anthropic's own AIs are telling them it is not on track, they need to take this very seriously.
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland · repost time unknown
 
 **Media** · <https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png>
 
@@ -198753,6 +198913,45 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@AsyaBergal · 2026-12-14T18:48:01+00:00](<https://x.com/i/status/2132548177949757523>)
+
+<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","link_card":{"title":"Evidence about risk should be transparent","url":"https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"},"links":["https://t.co/4ZSDvUDyAa","https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"],"post_id":"2132548177949757523","post_url":"https://x.com/i/status/2132548177949757523","posted_at":"2026-12-14T18:48:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132531754997002388","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I'm extremely concerned about the views of Anthropic's leadership around misalignment risk from very capable systems. As @ajeya_cotra puts it, "understanding and managing loss-of-control risk is an open scientific problem that no AI company or external research group has settled" (https://t.co/4ZSDvUDyAa), and I think even very well-meaning people with similar values who are overconfident about the problem are liable to make catastrophic mistakes.
+>
+> This concern drives a large portion of my subjective worry about Anthropic's effect on the world, and I think staff at Anthropic should consider whether they should be similarly worried.
+
+**Quote** · <https://x.com/i/status/2132531754997002388>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Evidence about risk should be transparent**
+
+<!-- radar-text link_card.description -->
+> We can’t develop safety standards if we have to rely on opaque judgment
+
+**Links** · <https://t.co/4ZSDvUDyAa> · <https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent>
+
+## [@RahimNathwani · 2026-12-14T19:34:51+00:00](<https://x.com/i/status/2132559967232446541>)
+
+<!-- radar-post {"author":{"handle":"RahimNathwani","id":"101082308","name":"Rahim Nathwani"},"kind":"repost","links":["https://t.co/9EIKw8XkUC"],"media":[{"height":1916,"id":"2132559792531255296","type":"photo","url":"https://pbs.twimg.com/media/HZhf1SAbMAAet7O.jpg","width":2264}],"post_id":"2132559967232446541","post_url":"https://x.com/i/status/2132559967232446541","posted_at":"2026-12-14T19:34:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132529848564216295","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> @dperkinsed "She says the moment the paper went up, someone claimed the data was made up."
+>
+> That's because the data didn't match the public record.
+>
+> I have receipts, including an admission from Boaler's co-author, who prepared the data. https://t.co/9EIKw8XkUC
+
+**Reply to** · <https://x.com/i/status/2132529848564216295>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/9EIKw8XkUC>
+
+**Media** · <https://pbs.twimg.com/media/HZhf1SAbMAAet7O.jpg>
+
 ## [@goodhart_labs · 2026-12-14T19:40:16+00:00](<https://x.com/i/status/2132561328711868661>)
 
 <!-- radar-post {"author":{"handle":"goodhart_labs","id":"2105821774390992896","name":"Goodhart Labs"},"kind":"repost","links":["https://t.co/JU5EbqiKDG"],"media":[{"height":724,"id":"2132559326032359425","type":"photo","url":"https://pbs.twimg.com/media/HZhfaIKa8AEvQTa.jpg","width":2032}],"post_id":"2132561328711868661","post_url":"https://x.com/i/status/2132561328711868661","posted_at":"2026-12-14T19:40:16+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -198814,6 +199013,45 @@
 **Links** · <https://t.co/wptp5M3wEp>
 
 **Media** · <https://pbs.twimg.com/media/HZh3Mr6aAAATMuI.jpg> · <https://pbs.twimg.com/media/HZh3MrxbkAA624m.jpg> · <https://pbs.twimg.com/media/HZh3Mr7a0AAq20v.jpg> · <https://pbs.twimg.com/media/HZh3MrwbMAAKhEO.jpg> · <https://pbs.twimg.com/media/HZh3Mrwa8AAgPx0.jpg> · <https://pbs.twimg.com/media/HZh3Mr7akAAJmXl.jpg> · <https://pbs.twimg.com/media/HZh3MrwacAA-1_l.jpg> · <https://pbs.twimg.com/media/HZh3MrxaUAATcr6.jpg> · <https://pbs.twimg.com/media/HZh3Mr6bYAAwlmX.jpg>
+
+## [@ReichlinMelnick · 2026-12-14T21:34:43+00:00](<https://x.com/i/status/2132590130263458180>)
+
+<!-- radar-post {"author":{"handle":"ReichlinMelnick","id":"1034469513385963521","name":"Aaron Reichlin-Melnick"},"kind":"repost","post_id":"2132590130263458180","post_url":"https://x.com/i/status/2132590130263458180","posted_at":"2026-12-14T21:34:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"David_J_Bier","id":"295711337","name":"David J. Bier"},"kind":"original","links":["https://t.co/cmwAdJBkbB"],"media":[{"height":840,"id":"2132530042890551296","type":"photo","url":"https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png","width":996}],"post_id":"2132530106925269458","post_url":"https://x.com/i/status/2132530106925269458","posted_at":"2026-12-14T17:36:12+00:00"},"quotes":"https://x.com/i/status/2132530106925269458","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I remain shocked that Operation PARRIS did not generate more outrage. It was an ICE operation in Minneapolis that involved rounding up and arresting lawfully present refugees at their homes and sending them to be imprisoned in a jail in Texas for "revetting."
+
+**Quote** · <https://x.com/i/status/2132530106925269458>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Quoted post** · @David_J_Bier
+
+<!-- radar-text quote_post.text -->
+> This refugee mother who was arrested by ICE in front of her children in Minnesota was also not an "illegal alien." https://t.co/cmwAdJBkbB
+
+**Links** · <https://t.co/cmwAdJBkbB>
+
+**Media** · <https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png>
+
+## [@zhangir_azerbay · 2026-12-14T23:05:41+00:00](<https://x.com/i/status/2132613024842437019>)
+
+<!-- radar-post {"author":{"handle":"zhangir_azerbay","id":"1148267279718801408","name":"Zhangir Azerbayev"},"kind":"repost","post_id":"2132613024842437019","post_url":"https://x.com/i/status/2132613024842437019","posted_at":"2026-12-14T23:05:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130017808431853857","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> In my personal capacity, I’m greatly encouraged to see legislation that takes catastrophic risks from AI R&amp;D seriously.
+>
+> In my view, getting through the next few years without facing unacceptable risks from AI R&amp;D requires the following three things:
+>
+> 1. Transparency and verification: decisions around whether to train or deploy frontier models impose large (in the future, possibly existential) externalities on the public, and often hinge on open scientific questions. For these two reasons, such decisions need to be under strong external scrutiny.
+> 2. A shared bar for safety: right now, even safety-minded labs might race if they think they'll do a better job on safety than their competitors. Uniform safety standards across the industry would remove much of this incentive.
+> 3. Slowdown mechanisms: if the pace of capabilities progress is sufficiently fast that there is serious risk of creating uncontrollable AI, we need levers to slow down the rate of progress.
+>
+> Both AB 1 and SB 27 take significant steps towards the above goals. Although some details are still unspecified and the exact form of some clauses will be hard to get right, I hope that frontier labs and independent researchers will engage their technical expertise to help pass the best possible version of these bills. Thank you to @BauerKahan and @SenJoshBecker for introducing them.
+
+**Quote** · <https://x.com/i/status/2130017808431853857>
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
