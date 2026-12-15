@@ -275403,6 +275403,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkupc7XIAA6es-?format=jpg&amp;name=orig>)
 
+## [@DanHrmti · 2026-12-15T14:48:52+00:00](<https://x.com/i/status/2132850381441089809>)
+
+<!-- radar-post {"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"repost","link_card":{"title":"Hierarchical Reinforcement Learning with Temporally-extended...","url":"https://arxiv.org/abs/2612.20272"},"links":["https://arxiv.org/abs/2612.20272","https://github.com/DanHrmti/TeLAWM","https://t.co/FMGTcjFOd7","https://t.co/uTXY1x1L8V"],"post_id":"2132850381441089809","post_url":"https://x.com/i/status/2132850381441089809","posted_at":"2026-12-15T14:48:52+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Thank you to my wonderful co-authors @enigmatic_chad @akhil_bagaria and advisor George Konidaris!
+>
+> Paper: “Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models”
+>
+> arXiv: https://t.co/FMGTcjFOd7
+>
+> Code: https://t.co/uTXY1x1L8V
+>
+> n/n
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Hierarchical Reinforcement Learning with Temporally-extended...**
+
+<!-- radar-text link_card.description -->
+> World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by...
+
+**Links** · <https://arxiv.org/abs/2612.20272> · <https://github.com/DanHrmti/TeLAWM> · <https://t.co/FMGTcjFOd7> · <https://t.co/uTXY1x1L8V>
+
 ## [@MehdiTheBeard · 2026-12-15T15:14:30+00:00](<https://x.com/i/status/2132856834792861704>)
 
 <!-- radar-post {"author":{"handle":"MehdiTheBeard","id":"1551063715","name":"Mehdi El-Amine"},"kind":"repost","post_id":"2132856834792861704","post_url":"https://x.com/i/status/2132856834792861704","posted_at":"2026-12-15T15:14:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -275447,7 +275471,7 @@
 
 ## [@alexolegimas · 2026-12-15T15:37:29+00:00](<https://x.com/i/status/2132862616380825996>)
 
-<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","links":["https://ai.google/static/documents/AIinScience2.0.pdf","https://t.co/quaHL5B5ZX"],"media":[{"height":1414,"id":"2132861228447887360","type":"photo","url":"https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png","width":1226}],"post_id":"2132862616380825996","post_url":"https://x.com/i/status/2132862616380825996","posted_at":"2026-12-15T15:37:29+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","links":["https://ai.google/static/documents/AIinScience2.0.pdf","https://t.co/quaHL5B5ZX"],"media":[{"height":1414,"id":"2132861228447887360","type":"photo","url":"https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png","width":1226}],"post_id":"2132862616380825996","post_url":"https://x.com/i/status/2132862616380825996","posted_at":"2026-12-15T15:37:29+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > Today we are releasing new findings from our AI in Science work, now including 1 mil Gemini interactions, 185k Antigravity trajectories, 22,000 specialized AI models and tools, and 2 surveys totaling 1,600 scientists. This was co-led with the amazing @m_codreanu and @JMateosGarcia and an incredible team across @GoogleDeepMind and Google.&#32;
@@ -275462,7 +275486,7 @@
 >
 > https://t.co/quaHL5B5ZX
 
-**Reposted by** @joshua_saxe · repost time unknown
+**Reposted by** @joshua_saxe, @TaNGSoFT · repost time unknown
 
 **Links** · <https://ai.google/static/documents/AIinScience2.0.pdf> · <https://t.co/quaHL5B5ZX>
 
@@ -275762,6 +275786,21 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@ezraklein · 2026-12-15T19:11:10+00:00](<https://x.com/i/status/2132916393259769947>)
+
+<!-- radar-post {"author":{"handle":"ezraklein","id":"18622869","name":"Ezra Klein"},"kind":"repost","media":[{"duration":174.757,"format":"video/mp4","height":1920,"id":"2132915479542984704","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132915479542984704/img/LuLUekATiCPavJHE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132915479542984704/vid/avc1/1080x1920/q4mt7pKsLDEBTxW0.mp4","width":1080}],"post_id":"2132916393259769947","post_url":"https://x.com/i/status/2132916393259769947","posted_at":"2026-12-15T19:11:10+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> “The truth is that it’s impossible to build in some of the most liberal communities in America. For whatever reason, in the United States, it takes two or three or four times as long to build a mass transit project than it does in socialist Europe, where the work force is entirely unionized, and everybody goes to the beach in August — and yet somehow they can figure out how to just get some trains built. And we can’t. There’s nothing progressive about that.” — @BarackObama
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132915479542984704/img/LuLUekATiCPavJHE.jpg>)](<https://video.twimg.com/amplify_video/2132915479542984704/vid/avc1/1080x1920/q4mt7pKsLDEBTxW0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132915479542984704/vid/avc1/1080x1920/q4mt7pKsLDEBTxW0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132915479542984704/img/LuLUekATiCPavJHE.jpg>)
+
 ## [@robertwrighter · 2026-12-15T19:31:47+00:00](<https://x.com/i/status/2132921581877764473>)
 
 <!-- radar-post {"author":{"handle":"robertwrighter","id":"111456333","name":"Robert Wright"},"kind":"repost","links":["https://t.co/feNXoFJxKA"],"media":[{"height":592,"id":"2132921168302583809","type":"photo","url":"https://pbs.twimg.com/media/HZmogHqWMAEdjkF.png","width":733}],"post_id":"2132921581877764473","post_url":"https://x.com/i/status/2132921581877764473","posted_at":"2026-12-15T19:31:47+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -275906,6 +275945,45 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=orig>)
+
+## [@JerusalemDemsas · 2026-12-15T23:26:55+00:00](<https://x.com/i/status/2132980753529188413>)
+
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","link_card":{"title":"Jane Austen’s case for judging people","url":"https://www.theargumentmag.com/p/jane-austens-case-for-judging-people"},"links":["https://t.co/90ueTYNFSN","https://www.theargumentmag.com/p/jane-austens-case-for-judging-people"],"post_id":"2132980753529188413","post_url":"https://x.com/i/status/2132980753529188413","posted_at":"2026-12-15T23:26:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PotterWorldW","id":"1790713712791474176","name":"PotterWorldwide"},"kind":"original","links":["https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/","https://t.co/EM18GGu0cN"],"media":[{"height":928,"id":"2132404889179529216","type":"photo","url":"https://pbs.twimg.com/media/HZfS8uDaIAA8avt.jpg","width":1650}],"post_id":"2132404894762225988","post_url":"https://x.com/i/status/2132404894762225988","posted_at":"2026-12-14T09:18:39+00:00"},"quotes":"https://x.com/i/status/2132404894762225988","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Great piece today about this bizarre tendency in modern Hollywood to treat "understanding someone better" as synonymous with "creating a more flattering portrayal" --&amp;gt; https://t.co/90ueTYNFSN
+
+**Quote** · <https://x.com/i/status/2132404894762225988>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Jane Austen’s case for judging people**
+
+<!-- radar-text link_card.description -->
+> Not everyone needs a redemption arc
+
+**Links** · <https://t.co/90ueTYNFSN> · <https://www.theargumentmag.com/p/jane-austens-case-for-judging-people>
+
+### [@PotterWorldW · 2026-12-14T09:18:39+00:00](<https://x.com/i/status/2132404894762225988>) · Quoted by [@JerusalemDemsas](<https://x.com/i/status/2132980753529188413>)
+
+<!-- radar-text quote_post.text -->
+> Petunia and Vernon Dursley are villains in Harry Potter’s life, but HBO‘s series seeks to give the duo a slightly fairer hearing.&#32;
+>
+> “It was something that Mark and I spoke about a lot, like that kind of subconscious deep love for &#91;Harry] that’s buried very very very deep inside her,” Powley explained.
+>
+> “Maybe part of the reason that she doesn’t want him to go to Hogwarts is a way of protecting him. Her sister was murdered by magic, was murdered by Voldemort, and I think every time she looks at Harry, she sees the eyes of her sister. She wants to protect him, but she also fears him, and he also represents her own deep feelings of inadequacy because she wanted to go to Hogwarts.”
+>
+> Via: Deadline
+>
+> https://t.co/EM18GGu0cN
+
+**Links** · <https://deadline.com/2026/12/bel-powley-hbo-harry-potter-petunia-dursley-secret-love-1237226545/> · <https://t.co/EM18GGu0cN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
