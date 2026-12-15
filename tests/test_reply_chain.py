@@ -238,8 +238,88 @@ class ReplyChainTest(unittest.TestCase):
             ]
         )
         audio = self.cli(url(2), "--format", "audio")
-        self.assertIn("user2回复了user1", audio)
+        self.assertIn("署名“同名”、账号为“user1”的作者，下面称为发言人甲", audio)
+        self.assertIn("署名“同名”、账号为“user2”的作者，下面称为发言人乙", audio)
+        self.assertIn("发言人乙回复了发言人甲", audio)
         self.assertIn("指定帖缺少正文", self.cli(url(3), code=1))
+
+    def test_audio_keeps_same_id_after_renaming_and_distinguishes_self_references(self):
+        first = {"id": "11", "name": "Alice Smith", "handle": "old"}
+        renamed = {"id": "11", "name": "another_name", "handle": "new"}
+        self.store(
+            [
+                post(1, "", "日出之前。", author=first),
+                post(2, "林夏", "我们去看日出。", parent=1),
+                post(3, "", "我也去。", parent=2, quote=1, author=renamed),
+                post(4, "", "说定了。", parent=3, quote=2, author=renamed),
+            ]
+        )
+        view = json.loads(self.cli(url(4), "--format", "json"))
+        before = json.dumps(view, ensure_ascii=False)
+        md = chain.render(view)
+        audio = chain.render(view, audio=True)
+        self.assertEqual(audio.count("Alice Smith"), 1)
+        self.assertEqual(audio.count("下面称为发言人甲"), 1)
+        self.assertNotIn("another_name", audio)
+        self.assertIn("林夏回复了发言人甲在第1条说的话", audio)
+        self.assertIn(
+            "发言人甲回复了林夏在第2条说的话，还引用了自己在第1条说的话", audio
+        )
+        self.assertIn(
+            "发言人甲回复了自己在第3条说的话，还引用了林夏在第2条说的话", audio
+        )
+        self.assertEqual(audio, chain.render(view, audio=True))
+        self.assertEqual(before, json.dumps(view, ensure_ascii=False))
+        self.assertEqual(md, chain.render(view))
+        self.assertIn("Alice Smith（@old）", md)
+        self.assertIn("another_name（@new）", md)
+        self.assertNotIn("发言人", md)
+
+    def test_audio_same_name_distinct_ids_and_handle_fallback(self):
+        self.store(
+            [
+                post(1, "", "甲文", author={"id": "11", "name": "同名"}),
+                post(2, "", "乙文", parent=1, author={"id": "12", "name": "同名"}),
+                post(3, "", "丙文", parent=2, author={"handle": "NoName"}),
+                post(4, "", "丁文", parent=3, author={"handle": "noname"}),
+            ]
+        )
+        audio = self.cli(url(4), "--format", "audio")
+        self.assertIn("发言人乙回复了发言人甲在第1条说的话", audio)
+        self.assertIn("账号为“NoName”的作者，下面称为发言人丙", audio)
+        self.assertIn("发言人丙回复了自己在第3条说的话", audio)
+        self.assertNotIn("noname", audio)
+
+    def test_audio_unreadable_names_and_more_than_ten_speakers(self):
+        self.store(
+            [
+                post(
+                    i,
+                    "",
+                    "文字",
+                    parent=i - 1,
+                    author={"id": str(100000 + i), "name": "☀️⚡"},
+                )
+                for i in range(1, 12)
+            ]
+            + [
+                post(12, "", "匿名", parent=11, author={}),
+                post(13, "", "匿名", parent=12, author={}),
+            ]
+        )
+        audio = self.cli(url(13), "--format", "audio")
+        self.assertEqual(audio.count("没有可朗读署名"), 13)
+        self.assertIn("第11位发言人回复了发言人癸", audio)
+        self.assertIn("第13位发言人回复了第12位发言人", audio)
+        self.assertNotRegex(audio, "☀|⚡|10000|自己")
+
+    def test_audio_introduces_alias_before_cycle_first_refers_to_it(self):
+        self.store(
+            [post(1, "林夏", "甲文", parent=2), post(2, "Alexander", "乙文", quote=1)]
+        )
+        audio = self.cli(url(1), "--format", "audio", code=1)
+        self.assertLess(audio.index("Alexander"), audio.index("林夏回复了发言人甲"))
+        self.assertEqual(audio.count("Alexander"), 1)
 
     def test_large_batch_is_not_limited_by_python_recursion_depth(self):
         rows = {str(i): post(i, "甲", "发言", parent=i - 1) for i in range(1, 1301)}

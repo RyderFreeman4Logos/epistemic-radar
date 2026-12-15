@@ -167,27 +167,68 @@ def conversation(rows, roots, depth=DEFAULT_DEPTH):
     }
 
 
-def _speaker(row):
+def _markdown_name(row):
     author = row["author"]
-    name, handle = author.get("name"), author.get("handle")
-    return name or handle or "未署名作者", handle
+    handle = author.get("handle")
+    name = author.get("name") or handle or "未署名作者"
+    if handle:
+        name = f"{name}（@{handle}）" if name != handle else f"@{handle}"
+    return md.single_line(name)
 
 
-def _names(posts, audio):
-    handles = defaultdict(set)
+def _speaker_key(row):
+    author = row.get("author") or {}
+    if identity := author.get("id"):
+        return "id", str(identity)
+    if handle := author.get("handle"):
+        return "handle", handle.casefold()
+    # A shared display name alone does not establish that two accounts are the same.
+    return "post", row["post_id"]
+
+
+def _audio_names(posts):
+    """Assign unique spoken names in reading order, never editing the archived profiles."""
+    profiles = {}
+    keys = {}
     for row in posts:
-        name, handle = _speaker(row)
-        handles[name].add(handle)
-    for row in posts:
-        name, handle = _speaker(row)
-        if audio:
-            if len(handles[name]) > 1 and handle:
-                name = handle
-            yield _speech(name) or _speech(handle) or "未署名作者"
+        key = keys[row["post_id"]] = _speaker_key(row)
+        author = row.get("author") or {}
+        name, handle = profiles.get(key, ("", ""))
+        candidate = _speech(author.get("name"))
+        if not name and any(c.isalpha() for c in candidate):
+            name = candidate
+        profiles[key] = name, handle or _speech(author.get("handle"))
+
+    owners = defaultdict(set)
+    for key, (name, _) in profiles.items():
+        owners[name.casefold()].add(key)
+    labels = {}
+    introductions = {}
+    stems = "甲乙丙丁戊己庚辛壬癸"
+    for key, (name, handle) in profiles.items():
+        ambiguous = len(owners[name.casefold()]) > 1
+        simple = re.fullmatch(r"[\u3400-\u9fff]{1,8}|[A-Za-z][a-z]{1,7}", name)
+        if (
+            simple
+            and not ambiguous
+            and not name.startswith("发言人")
+            and name != "自己"
+        ):
+            labels[key] = name
+            continue
+        i = len(introductions)
+        label = f"发言人{stems[i]}" if i < len(stems) else f"第{i + 1}位发言人"
+        labels[key] = label
+        if name:
+            description = f"署名“{name}”"
+            if ambiguous and handle:
+                description += f"、账号为“{handle}”"
+        elif handle and any(c.isalpha() for c in handle):
+            description = f"账号为“{handle}”"
         else:
-            if handle:
-                name = f"{name}（@{handle}）" if name != handle else f"@{handle}"
-            yield md.single_line(name)
+            description = "没有可朗读署名"
+        introductions[label] = f"这位{description}的作者，下面称为{label}。"
+    return {pid: labels[key] for pid, key in keys.items()}, introductions
 
 
 def _relation(edge, speakers, numbers, audio):
@@ -195,6 +236,9 @@ def _relation(edge, speakers, numbers, audio):
     verb = "回复了" if edge["kind"] == "reply_to" else "引用了"
     if edge["status"] == "available":
         name = speakers[target]
+        # Every spoken name identifies one speaker in this reading.
+        if audio and name == speakers[edge["source"]]:
+            name = "自己"
         number = numbers[target]
         label = f"{name}在第{number}条说的话" if audio else f"第 {number} 条 · {name}"
     elif edge["status"] == "limit":
@@ -277,7 +321,10 @@ def render(view, *, audio=False):
     """Render the same ordered posts and edge statuses for readers or listeners."""
     posts = view["posts"]
     numbers = {row["post_id"]: i for i, row in enumerate(posts, 1)}
-    speakers = dict(zip(numbers, _names(posts, audio)))
+    if audio:
+        speakers, introductions = _audio_names(posts)
+    else:
+        speakers = {row["post_id"]: _markdown_name(row) for row in posts}
     grouped = defaultdict(list)
     for edge in view["edges"]:
         grouped[edge["source"]].append(edge)
@@ -300,6 +347,13 @@ def render(view, *, audio=False):
         relations = "，还".join(_relation(e, speakers, numbers, audio) for e in edges)
         cycle = any(e.get("cycle") for e in edges)
         if audio:
+            # A cycle can refer to a speaker before their first numbered turn.
+            for name in [
+                speaker,
+                *(speakers[e["target"]] for e in edges if e["status"] == "available"),
+            ]:
+                if introduction := introductions.pop(name, None):
+                    lines.append(introduction)
             selected = (
                 "也就是你指定的这条，"
                 if len(roots) == 1 and pid in roots and number > 1
