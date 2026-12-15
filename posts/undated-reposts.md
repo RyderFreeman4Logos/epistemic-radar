@@ -274817,6 +274817,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=orig>)
 
+## [@mattyglesias · 2026-12-15T11:11:05+00:00](<https://x.com/i/status/2132795574563021114>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/GkPT1dNbC3","https://t.co/wVSyD6GMQK","https://www.slowboring.com/p/yes-the-industrial-revolution-raised"],"media":[{"height":874,"id":"2132795568824950784","type":"photo","url":"https://pbs.twimg.com/media/HZk2RRJWoAA43uy.jpg","width":1456},{"height":874,"id":"2132795568820740096","type":"photo","url":"https://pbs.twimg.com/media/HZk2RRIWYAAMFBw.jpg","width":1456}],"post_id":"2132795574563021114","post_url":"https://x.com/i/status/2132795574563021114","posted_at":"2026-12-15T11:11:05+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Living and working conditions in early industrial factory towns were brutal, but it was clearly a step forward for Britain which escaped the Malthusian trap and saw rising population and modestly rising wages simultaneously.
+>
+> https://t.co/wVSyD6GMQK https://t.co/GkPT1dNbC3
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/GkPT1dNbC3> · <https://t.co/wVSyD6GMQK> · <https://www.slowboring.com/p/yes-the-industrial-revolution-raised>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZk2RRJWoAA43uy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk2RRJWoAA43uy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZk2RRJWoAA43uy?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZk2RRIWYAAMFBw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk2RRIWYAAMFBw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZk2RRIWYAAMFBw?format=jpg&amp;name=orig>)
+
 ## [@littIeramblings · 2026-12-15T11:20:28+00:00](<https://x.com/i/status/2132797938858356787>)
 
 <!-- radar-post {"author":{"handle":"littIeramblings","id":"617055739","name":"sarah"},"kind":"repost","links":["https://longerramblings.substack.com/p/what-would-it-mean-to-ban-recursive","https://t.co/OivvMKkZ7C","https://t.co/TKC2MFa6N6"],"media":[{"height":446,"id":"2132797597781725184","type":"photo","url":"https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE.png","width":1340}],"post_id":"2132797938858356787","post_url":"https://x.com/i/status/2132797938858356787","posted_at":"2026-12-15T11:20:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132645488088535228","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
