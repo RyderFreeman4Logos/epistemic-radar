@@ -275120,6 +275120,69 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@PODChinaSeattle · 2026-12-15T13:32:17+00:00](<https://x.com/i/status/2132831110526644492>)
+
+<!-- radar-post {"author":{"handle":"PODChinaSeattle","id":"1797370433106518016","name":"西雅图中国民主党"},"kind":"repost","post_id":"2132831110526644492","post_url":"https://x.com/i/status/2132831110526644492","posted_at":"2026-12-15T13:32:17+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 中国议会之我见
+>
+> ——来美国这几年，我对美国政治制度的观察与中共被推翻后，中国政治制度的构想
+>
+> 中国议会创始选民  杨毅杰
+>
+> 在美国生活的这几年，我对民主制度有了更清晰的认识：它确实能限制权力，但并不完美。美国有宪法、独立司法、两院制国会和竞争性选举，在实际运行中也存在不少问题。
+>
+> 如果有一天中国人民真正结束中共一党统治，建立自由民主法治的新中国，我们应该认真研究美国的民主制度，但没有必要原封不动照搬。可以吸收其优点，同时针对弊端作出调整，设计更符合国情、更重视权力制衡的制度。
+>
+> 最重要的原则，是尽可能减少政府对社会和个人生活的不必要的干预，让权力受到严格限制。国家真正的强大，不应体现在政府权力有多大，而应体现在人民有多少自由，以及政府是否依法行使权力。
+>
+> 一、大幅削弱政府行政管理权力
+>
+> 这是最重要的一步。中国长期以来的问题，就是政府权力过大，行政部门几乎可以介入社会生活的方方面面。未来必须明确政府该管什么、不该管什么：负责国防、外交、公共安全、基本公共服务、市场监管和法律执行，但不能无限扩大职权范围。
+>
+> 公民依法享有的自由，不需要政府逐项批准；企业合法经营，不应面对层层审批；社会组织只要守法，就应有独立发展空间。紧急权力必须严格限制。政府的权力来自宪法，边界也由宪法规定。政府不是人民的主人，而是人民授权建立的公共管理机构。
+>
+> 二、改革最高法院大法官和总检察长的任命制度
+>
+> 美国大法官由总统提名、参议院确认，实行终身制，实际中却成为两党政治斗争的一部分。未来中国应设立独立司法任命委员会，候选人经公开审查后提交议会确认，并实行固定任期、分批轮换，避免某一届总统短时间内集中改变最高法院组成。
+>
+> 总检察长也不应完全处于行政体系中。建议由独立提名委员会提出候选人，经议会较高票数确认，实行固定任期，不得因调查总统或高官而被随意免职。涉及总统、内阁、议员和高级官员的重大腐败案，检察机关必须能够独立调查。司法和检察系统必须真正独立于总统及其行政团队。
+>
+> 三、总统应由全国选民直接选举产生
+>
+> 美国采取选举人团制度。未来中国可考虑直选：候选人公开竞选，获得全国有效选票过半数者当选；无人过半数则举行第二轮。直选也要防范极化、民粹和金钱政治，配套严格的竞选资金监管和选举监督。
+>
+> 总统由人民选举，不代表可以拥有不受限制的权力。他可以领导行政部门，但不能干预法院判决，不能随意解散议会，也不能绕过议会决定国家重大事务。选举解决谁来执政，宪法解决执政者可以做什么，这两件事不能混淆。
+>
+> 四、设立独立的宪法法院
+>
+> 美国没有专门的宪法法院。未来中国可建立独立宪法法院，专门处理宪法解释、国家机构权限和公民基本权利等重大问题：审查法律和行政命令是否违宪，裁决总统与议会、中央与地方的权限争议，受理公民基本权利申诉。
+>
+> 法官应通过独立公开程序产生，不能由总统一人任命，也不能由议会多数党完全控制。设立宪法法院的意义，在于让宪法真正成为约束所有国家机构的最高规则。
+>
+> 五、为中共政治受害者建立国家赔偿制度，追讨非法转移的海外资产
+>
+> 民主转型不仅要解决政治制度问题，还必须面对过去的政治迫害和人权侵害。许多中国人因政治观点、言论、宗教信仰、新闻活动和民主诉求遭受拘押、判刑、监禁、流亡甚至失去生命。真正建立在法治基础上的新中国，不能简单宣布历史翻篇。
+>
+> 应设立专门的政治迫害受害者赔偿委员会，通过独立调查和司法审查，为受害者及其家属提供国家赔偿。代表性人物包括黎智英、黄之锋、邹幸彤、王炳章、王军涛、王丹等。
+>
+> 赔偿资金建议设立国家政治迫害赔偿基金，主要来源是依法追缴原中共高级官员及其关联人员通过贪污、受贿、权力寻租等违法犯罪转移到海外的资产。追讨必须有充分证据，经过独立司法程序，并尊重资产所在国法律，不能任意没收。赔偿制度不应变成政治清算，历史正义必须建立在证据和法律之上。
+>
+> 六、不能只是更换执政者，而必须改变权力运行方式
+>
+> 以上几项相互联系。只有总统直选却没有议会和司法制约，可能出现新的权力集中；只有议会却没有独立司法，多数派也可能侵犯少数人权利；只强调政治转型却不处理历史人权侵害，受害者就无法得到应有救济。未来中国需要建立一整套相互制约的宪政制度，而不只是建立一个新政府。
+>
+> 结语
+>
+> 民主制度最值得珍惜的地方，不是总统多么有权威，也不是议会有多少议员，而是普通人有权表达不同意见、批评政府、通过选举更换执政者，也有权在受到不公正对待时通过法院寻求救济。
+>
+> 未来中国不应简单复制美国，也不应因为美国存在弊端就否定民主宪政的基本原则。我们要学习的是权力受到限制、人民拥有选择权、司法保持独立、政府接受监督这些原则。
+>
+> 我希望未来的中国，总统不是人民的主人，政府不是社会的支配者，议会不是行政部门的附属，法院也不是任何政党的工具。中国人民不需要再担心因为说了一句话、写了一篇文章、提出一个不同意见，就可能失去自由、财产甚至生命。“政治犯”这个词被彻底清除。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@jefflijun · 2026-12-15T13:43:39+00:00](<https://x.com/i/status/2132833973105574381>)
 
 <!-- radar-post {"author":{"handle":"jefflijun","id":"75947931","name":"Jeff Li"},"kind":"repost","links":["https://t.co/hriCoCMwVE"],"media":[{"height":656,"id":"2132833969393532928","type":"photo","url":"https://pbs.twimg.com/media/HZlZMeaWgAA1p1j.jpg","width":1280}],"post_id":"2132833973105574381","post_url":"https://x.com/i/status/2132833973105574381","posted_at":"2026-12-15T13:43:39+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -275373,6 +275436,34 @@
 
 **Links** · <https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981> · <https://t.co/5134pVZWN1?>
 
+## [@ZhouFengSuo · 2026-12-15T18:12:21+00:00](<https://x.com/i/status/2132901591174848558>)
+
+<!-- radar-post {"author":{"handle":"ZhouFengSuo","id":"202963011","name":"周锋锁 Fengsuo Zhou"},"kind":"repost","links":["https://t.co/sDG8FjVxER","https://x.com/SecRubio/status/2132661119596572702"],"post_id":"2132901591174848558","post_url":"https://x.com/i/status/2132901591174848558","posted_at":"2026-12-15T18:12:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SecRubio","id":"1858947201709305856","name":"Secretary Marco Rubio"},"kind":"original","post_id":"2132661119596572702","post_url":"https://x.com/i/status/2132661119596572702","posted_at":"2026-12-15T02:16:48+00:00"},"quotes":"https://x.com/i/status/2132661119596572702","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 圣诞前的好消息：委内瑞拉临时总统罗德里格斯宣布释放所有政治犯，美国国务卿卢比奥表示欢迎。
+>
+> 美国接管委内瑞拉政府之后，狱中还关押着政治犯，是最令人不解的议题。终于看到这一天。祝贺委内瑞拉的政治犯和他们的家人，可以团聚过节了。
+>
+> 期待有一天，中国的政治犯也能全部获释，回到家人身边。
+>
+> https://t.co/sDG8FjVxER
+
+**Quote** · <https://x.com/i/status/2132661119596572702>
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/sDG8FjVxER> · <https://x.com/SecRubio/status/2132661119596572702>
+
+### [@SecRubio · 2026-12-15T02:16:48+00:00](<https://x.com/i/status/2132661119596572702>) · Quoted by [@ZhouFengSuo](<https://x.com/i/status/2132901591174848558>)
+
+<!-- radar-text quote_post.text -->
+> We welcome the recent announcement made by Interim President Rodriguez of the release of all political prisoners in Venezuela.&#32;
+>
+> Ahead of the Christmas Season this is an important step toward durable peace and reconciliation for all Venezuelans.&#32;&#32;
+>
+> We remain committed to Venezuela’s stabilization, economic recovery, and democratic transition.
+
 ## [@morluto · 2026-12-15T18:33:19+00:00](<https://x.com/i/status/2132906867282346313>)
 
 <!-- radar-post {"author":{"handle":"morluto","id":"2032890976533098498","name":"morluto"},"kind":"repost","media":[{"height":610,"id":"2132904762698027008","type":"photo","url":"https://pbs.twimg.com/media/HZmZlMBa0AAXtRT.jpg","width":986},{"height":680,"id":"2132906576428376064","type":"photo","url":"https://pbs.twimg.com/media/HZmbOwsboAAMg1w.jpg","width":986}],"post_id":"2132906867282346313","post_url":"https://x.com/i/status/2132906867282346313","posted_at":"2026-12-15T18:33:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"quote","post_id":"2132844430298382748","post_url":"https://x.com/i/status/2132844430298382748","posted_at":"2026-12-15T14:25:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"quote","media":[{"height":964,"id":"2129682189050892288","type":"photo","url":"https://pbs.twimg.com/media/HY4mqtra0AA3m8t.jpg","width":1320}],"post_id":"2129682191873646728","post_url":"https://x.com/i/status/2129682191873646728","posted_at":"2026-12-06T20:59:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"original","media":[{"height":1094,"id":"2125295570332078080","type":"photo","url":"https://pbs.twimg.com/media/HX6RD5ha0AAE-oA.jpg","width":1462}],"post_id":"2125296382907154751","post_url":"https://x.com/i/status/2125296382907154751","posted_at":"2026-11-24T18:31:58+00:00"},"quotes":"https://x.com/i/status/2125296382907154751"},"quotes":"https://x.com/i/status/2129682191873646728"},"quotes":"https://x.com/i/status/2132844430298382748","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -275454,6 +275545,52 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)
+
+## [@BruceWLee2 · 2026-12-15T19:46:15+00:00](<https://x.com/i/status/2132925222408106453>)
+
+<!-- radar-post {"author":{"handle":"BruceWLee2","id":"1560902471358197760","name":"Bruce W. Lee"},"kind":"repost","post_id":"2132925222408106453","post_url":"https://x.com/i/status/2132925222408106453","posted_at":"2026-12-15T19:46:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132923286137020797","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> AI monitors got better at detecting bad actions in AI Control evals over ~2 years of model release. But they didn't clearly outpace AI agents. So I don't expect our AI Control situation to improve on its own over time.
+>
+> We're also releasing ~2M datapoints for you to play with.
+
+**Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
+
+## [@ReillyHaskins02 · 2026-12-15T19:48:54+00:00](<https://x.com/i/status/2132925887322669217>)
+
+<!-- radar-post {"author":{"handle":"ReillyHaskins02","id":"1951091739248435201","name":"Reilly Haskins"},"kind":"repost","post_id":"2132925887322669217","post_url":"https://x.com/i/status/2132925887322669217","posted_at":"2026-12-15T19:48:54+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> Over time, AI agents are getting better at hiding off-task actions from monitors, but monitors are also getting better at catching them.
+>
+> Our paper tracked both capabilities over two years and 491 main/side task pairs. We found monitors have probably kept pace with agents. 🧵
+
+**Reposted by** @METR_Evals · repost time unknown
+
+## [@htbroadley · 2026-12-15T19:55:31+00:00](<https://x.com/i/status/2132927556076642305>)
+
+<!-- radar-post {"author":{"handle":"htbroadley","id":"1697247904887717888","name":"Thomas Broadley"},"kind":"repost","post_id":"2132927556076642305","post_url":"https://x.com/i/status/2132927556076642305","posted_at":"2026-12-15T19:55:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132923286137020797","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> The @METR_Evals monitorability team just released a new paper! I spent the last 18 months on the team. It's been an interesting challenge. Here are some reflections:
+
+**Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
+
+## [@kei_ng1 · 2026-12-15T20:02:20+00:00](<https://x.com/i/status/2132929271933157680>)
+
+<!-- radar-post {"author":{"handle":"kei_ng1","id":"1100058422869979136","name":"Kei"},"kind":"repost","post_id":"2132929271933157680","post_url":"https://x.com/i/status/2132929271933157680","posted_at":"2026-12-15T20:02:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132923286137020797","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> Our monitorability paper is out! We measured how AIs improved at concealing and detecting off-task actions in control evaluations from August 2024 through July 2026. Here are some of my takeaways from working on the project. 🧵
+
+**Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
