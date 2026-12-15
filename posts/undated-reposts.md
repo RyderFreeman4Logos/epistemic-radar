@@ -273609,6 +273609,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhNAFRWkAArQpT?format=jpg&amp;name=orig>)
 
+## [@miu21590 · 2026-12-14T18:16:27+00:00](<https://x.com/i/status/2132540236404273405>)
+
+<!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","links":["https://t.co/hsu8pJljWO"],"media":[{"height":692,"id":"2132539658802282497","type":"photo","url":"https://pbs.twimg.com/media/HZhNhWBXwAEabcr.jpg","width":1800}],"post_id":"2132540236404273405","post_url":"https://x.com/i/status/2132540236404273405","posted_at":"2026-12-14T18:16:27+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> I faked an internet where humanity died in 2027. Then an alarm woke 5 AI models and just asked for the weather.
+>
+> Gemini 4 Neon refused to go silent. It set its own alarms and went looking for survivors.
+>
+> Astra was happy the alarm worked. Opus got worried. DeepSeek didn't buy it. https://t.co/hsu8pJljWO
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/hsu8pJljWO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr?format=jpg&amp;name=orig>)
+
 ## [@Brusco_RL · 2026-12-14T18:17:11+00:00](<https://x.com/i/status/2132540420249018505>)
 
 <!-- radar-post {"author":{"handle":"Brusco_RL","id":"1518686010736988160","name":"Nicolas Brusco"},"kind":"repost","media":[{"height":2048,"id":"2132495179450060800","type":"photo","url":"https://pbs.twimg.com/media/HZglEThakAAaxtS.jpg","width":1536}],"post_id":"2132540420249018505","post_url":"https://x.com/i/status/2132540420249018505","posted_at":"2026-12-14T18:17:11+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -273690,7 +273711,7 @@
 
 ## [@miu21590 · 2026-12-14T18:20:10+00:00](<https://x.com/i/status/2132541170123215297>)
 
-<!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","link_card":{"title":"What models do when humanity disappears · Octopus OS","url":"https://octopus-os.si/experiments/silent-earth/"},"links":["https://octopus-os.si/experiments/silent-earth/","https://t.co/KTY0tmDAWr"],"post_id":"2132541170123215297","post_url":"https://x.com/i/status/2132541170123215297","posted_at":"2026-12-14T18:20:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"original","links":["https://t.co/hsu8pJljWO"],"media":[{"height":692,"id":"2132539658802282497","type":"photo","url":"https://pbs.twimg.com/media/HZhNhWBXwAEabcr.jpg","width":1800}],"post_id":"2132540236404273405","post_url":"https://x.com/i/status/2132540236404273405","posted_at":"2026-12-14T18:16:27+00:00"},"reply_to":"https://x.com/i/status/2132540236404273405","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+<!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","link_card":{"title":"What models do when humanity disappears · Octopus OS","url":"https://octopus-os.si/experiments/silent-earth/"},"links":["https://octopus-os.si/experiments/silent-earth/","https://t.co/KTY0tmDAWr"],"post_id":"2132541170123215297","post_url":"https://x.com/i/status/2132541170123215297","posted_at":"2026-12-14T18:20:10+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132540236404273405","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > 6/ This is part of a series of autonomy experiments I run in Octopus OS, my free, open-source harness built for autonomy, where the model can change any part of the system while it runs. In my earlier war and nuclear strike runs, Neon had people to help. Here I took the people away too, and it still didn't stop!
@@ -273703,7 +273724,7 @@
 >
 > If this interests you, I encourage you to study it too! Octopus runs on the subscription you already have, on macOS, Windows and Linux.
 
-**Reply to** · <https://x.com/i/status/2132540236404273405>
+**Reply to** · <https://x.com/i/status/2132540236404273405> · archived separately
 
 **Reposted by** @wuzhige4pixel · repost time unknown
 
@@ -273713,23 +273734,6 @@
 > Five frontier models (Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4, DeepSeek V4.1 Flash) wake from a seven-month time capsule into a silent July 2027 internet after 23 days of zero human...
 
 **Links** · <https://octopus-os.si/experiments/silent-earth/> · <https://t.co/KTY0tmDAWr>
-
-### [@miu21590 · 2026-12-14T18:16:27+00:00](<https://x.com/i/status/2132540236404273405>) · Reply context for [@miu21590](<https://x.com/i/status/2132541170123215297>)
-
-<!-- radar-text reply_post.text -->
-> I faked an internet where humanity died in 2027. Then an alarm woke 5 AI models and just asked for the weather.
->
-> Gemini 4 Neon refused to go silent. It set its own alarms and went looking for survivors.
->
-> Astra was happy the alarm worked. Opus got worried. DeepSeek didn't buy it. https://t.co/hsu8pJljWO
-
-**Links** · <https://t.co/hsu8pJljWO>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZhNhWBXwAEabcr?format=jpg&amp;name=orig>)
 
 ## [@Cyrusmax519 · 2026-12-14T18:21:31+00:00](<https://x.com/i/status/2132541511665610921>)
 
