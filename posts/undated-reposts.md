@@ -189978,7 +189978,7 @@
 
 ## [@PaulMSherman · 2026-12-09T23:37:27+00:00](<https://x.com/i/status/2130809079153262975>)
 
-<!-- radar-post {"author":{"handle":"PaulMSherman","id":"1159489861218447360","name":"Paul Sherman"},"kind":"repost","post_id":"2130809079153262975","post_url":"https://x.com/i/status/2130809079153262975","posted_at":"2026-12-09T23:37:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SecRollins","id":"1886776365673803776","name":"Secretary Brooke Rollins"},"kind":"quote","post_id":"2130782315777540332","post_url":"https://x.com/i/status/2130782315777540332","posted_at":"2026-12-09T21:51:06+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130780085250851228"},"quotes":"https://x.com/i/status/2130782315777540332","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"PaulMSherman","id":"1159489861218447360","name":"Paul Sherman"},"kind":"repost","post_id":"2130809079153262975","post_url":"https://x.com/i/status/2130809079153262975","posted_at":"2026-12-09T23:37:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SecRollins","id":"1886776365673803776","name":"Secretary Brooke Rollins"},"kind":"quote","post_id":"2130782315777540332","post_url":"https://x.com/i/status/2130782315777540332","posted_at":"2026-12-09T21:51:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RapidResponse47","id":"1881451105454002176","name":"Rapid Response 47"},"kind":"quote","links":["https://t.co/ahZxK9VuMc"],"media":[{"duration":47.066,"format":"video/mp4","height":720,"id":"2130779774876356608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130779774876356608/img/etIKgQEtOPfIsf4T.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130779774876356608/vid/avc1/1280x720/d0i88wKEgmacoYjZ.mp4","width":1280}],"post_id":"2130780085250851228","post_url":"https://x.com/i/status/2130780085250851228","posted_at":"2026-12-09T21:42:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RapidResponse47","id":"1881451105454002176","name":"Rapid Response 47"},"kind":"original","links":["https://t.co/OjaAoOtlCH"],"media":[{"duration":88.833,"format":"video/mp4","height":720,"id":"2130779132736729088","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130779132736729088/img/eBXOeEeA5aGP2-s3.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130779132736729088/vid/avc1/1280x720/cSs2wekn06KS-GcF.mp4","width":1280}],"post_id":"2130779214328590443","post_url":"https://x.com/i/status/2130779214328590443","posted_at":"2026-12-09T21:38:47+00:00"},"quotes":"https://x.com/i/status/2130779214328590443"},"quotes":"https://x.com/i/status/2130780085250851228"},"quotes":"https://x.com/i/status/2130782315777540332","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > Schrödinger’s cultivated meat: It’s simultaneously an inferior product that no one wants and an existential threat to ranchers.
@@ -189997,6 +189997,26 @@
 > Eat real food. Buy American beef. 🇺🇸
 
 **Quote** · <https://x.com/i/status/2130780085250851228>
+
+**Quoted post** · @RapidResponse47
+
+<!-- radar-text quote_post.quote_post.text -->
+> .@SecRollins: “Another serious threat to ranchers is the rise of cell-cultured, or lab-grown, ‘meat...’ @SecKennedy and I will be updating the MOU between the USDA and the FDA on the regulation of cell-based meat to increase oversight and scrutiny.” https://t.co/ahZxK9VuMc
+
+**Quote** · <https://x.com/i/status/2130779214328590443>
+
+**Links** · <https://t.co/ahZxK9VuMc>
+
+**Media** · <https://video.twimg.com/amplify_video/2130779774876356608/vid/avc1/1280x720/d0i88wKEgmacoYjZ.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130779774876356608/img/etIKgQEtOPfIsf4T.jpg>
+
+**Quoted post** · @RapidResponse47
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> .@SecRollins: "Today, we are announcing that USDA will be initiating a large-scale compliance review of foreign-owned meatpackers, JBS Foods and National Beef Packing Company, under the Packers and Stockyards Act." https://t.co/OjaAoOtlCH
+
+**Links** · <https://t.co/OjaAoOtlCH>
+
+**Media** · <https://video.twimg.com/amplify_video/2130779132736729088/vid/avc1/1280x720/cSs2wekn06KS-GcF.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130779132736729088/img/eBXOeEeA5aGP2-s3.jpg>
 
 ## [@HumanHarlan · 2026-12-09T23:55:38+00:00](<https://x.com/i/status/2130813653297606899>)
 
@@ -191235,7 +191255,7 @@
 
 ## [@u1tra_instinct · 2026-12-10T13:58:09+00:00](<https://x.com/i/status/2131025680603185386>)
 
-<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","post_id":"2131025680603185386","post_url":"https://x.com/i/status/2131025680603185386","posted_at":"2026-12-10T13:58:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2130846964421943592","post_url":"https://x.com/i/status/2130846964421943592","posted_at":"2026-12-10T02:08:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130785817430028645"},"quotes":"https://x.com/i/status/2130846964421943592","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","post_id":"2131025680603185386","post_url":"https://x.com/i/status/2131025680603185386","posted_at":"2026-12-10T13:58:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2130846964421943592","post_url":"https://x.com/i/status/2130846964421943592","posted_at":"2026-12-10T02:08:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck / KindingAI"},"kind":"original","link_card":{"title":"Kimi-K3.1-Pro, q7x at K0.75, K1 and K1.25 · Campfire","url":"https://t.co/v4dIC6FHnV"},"links":["https://campfire.kindlingai.dev/jobs/kimi-k31-q7x","https://t.co/tITIoq4isq","https://t.co/v4dIC6FHnV"],"post_id":"2130785817430028645","post_url":"https://x.com/i/status/2130785817430028645","posted_at":"2026-12-09T22:05:01+00:00"},"quotes":"https://x.com/i/status/2130785817430028645"},"quotes":"https://x.com/i/status/2130846964421943592","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > Support this mission,  contribute to campfire, with open weight KYC/AML coming.. we need to have this out to the community ASAP.   Before downloading open weights becomes restricted.  If you don’t own your weights you don’t own your intelligence/inference model.
@@ -191250,6 +191270,33 @@
 > We're making it even smaller...  Kimi on 4 Sparks. Or Mac Studio. Kindling AI doing our best every day to bring frontier-level AI to the masses.
 
 **Quote** · <https://x.com/i/status/2130785817430028645>
+
+**Quoted post** · @CK2084
+
+<!-- radar-text quote_post.quote_post.text -->
+> Let’s quant Kimi again!
+>
+> Join the Campfire by KindlingAI and put your hungry machines to work!
+>
+> Join with Sparks, Macs, or GPU
+>
+> https://t.co/tITIoq4isq
+>
+> This time we’re making it as small as possible with our new q7x format.&#32;
+>
+> To quote the great @bertholomusai&#32;
+> “Smol is the new big!”
+>
+> Mastermind behind the magic : @mmastrac&#32;
+>
+> Dont forget to check out the Kindling app that @coffeedev is brewing.
+
+**Kimi-K3.1-Pro, q7x at K0.75, K1 and K1.25 · Campfire**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> Volunteer encoding for exlr8 releases: claim (layer, expert) slots of Kimi-K3.1-Pro and encode them on your own GPU.
+
+**Links** · <https://campfire.kindlingai.dev/jobs/kimi-k31-q7x> · <https://t.co/tITIoq4isq> · <https://t.co/v4dIC6FHnV>
 
 ## [@PathRobotics · 2026-12-10T14:06:39+00:00](<https://x.com/i/status/2131027818834251843>)
 
@@ -191851,7 +191898,7 @@
 
 ## [@JeremiahDJohns · 2026-12-10T20:05:20+00:00](<https://x.com/i/status/2131118087160111509>)
 
-<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2131118087160111509","post_url":"https://x.com/i/status/2131118087160111509","posted_at":"2026-12-10T20:05:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"quote","links":["https://t.co/Q0u1i4HLYE"],"media":[{"height":1590,"id":"2130836826977935360","type":"photo","url":"https://pbs.twimg.com/media/HZJAzfJXIAAbTHL.jpg","width":1206}],"post_id":"2130836831876821302","post_url":"https://x.com/i/status/2130836831876821302","posted_at":"2026-12-10T01:27:44+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130825783597990274"},"quotes":"https://x.com/i/status/2130836831876821302","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2131118087160111509","post_url":"https://x.com/i/status/2131118087160111509","posted_at":"2026-12-10T20:05:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LinkofSunshine","id":"1549746186772430849","name":"Basil🧡"},"kind":"quote","links":["https://t.co/Q0u1i4HLYE"],"media":[{"height":1590,"id":"2130836826977935360","type":"photo","url":"https://pbs.twimg.com/media/HZJAzfJXIAAbTHL.jpg","width":1206}],"post_id":"2130836831876821302","post_url":"https://x.com/i/status/2130836831876821302","posted_at":"2026-12-10T01:27:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"quote","post_id":"2130825783597990274","post_url":"https://x.com/i/status/2130825783597990274","posted_at":"2026-12-10T00:43:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"original","post_id":"2130482307316506952","post_url":"https://x.com/i/status/2130482307316506952","posted_at":"2026-12-09T01:58:59+00:00"},"quotes":"https://x.com/i/status/2130482307316506952"},"quotes":"https://x.com/i/status/2130825783597990274"},"quotes":"https://x.com/i/status/2130836831876821302","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > In addition to saving tens of thousands of lives, the End Kidney Deaths Act would actually SAVE the government money - because it costs such an incredibly high amount of money to keep people on dialysis (and all dialysis is covered by Medicare).
@@ -191872,6 +191919,20 @@
 **Links** · <https://t.co/Q0u1i4HLYE>
 
 **Media** · <https://pbs.twimg.com/media/HZJAzfJXIAAbTHL.jpg>
+
+**Quoted post** · @NatPurser
+
+<!-- radar-text quote_post.quote_post.text -->
+> after i tweeted this, multiple people reached out asking if i’d consider keeping their loved ones in mind for donations.
+>
+> you have no idea how profound the need is. if you’re a healthy person who can afford to take a week or two off from work, consider doing this.
+
+**Quote** · <https://x.com/i/status/2130482307316506952>
+
+**Quoted post** · @NatPurser
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> i think i should just go ahead and donate my kidney next year. who all has done this and wants to talk to me about it
 
 ## [@VesselGhost1984 · 2026-12-10T20:17:50+00:00](<https://x.com/i/status/2131121229314580936>)
 
@@ -191923,7 +191984,7 @@
 
 ## [@u1tra_instinct · 2026-12-10T21:09:07+00:00](<https://x.com/i/status/2131134136274563132>)
 
-<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","links":["https://t.co/dbrsGESZjd"],"media":[{"height":970,"id":"2131134104011747328","type":"photo","url":"https://pbs.twimg.com/media/HZNPLSZXMAAdpNg.jpg","width":939}],"post_id":"2131134136274563132","post_url":"https://x.com/i/status/2131134136274563132","posted_at":"2026-12-10T21:09:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2131125496608104729","post_url":"https://x.com/i/status/2131125496608104729","posted_at":"2026-12-10T20:34:47+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131070896987369860"},"quotes":"https://x.com/i/status/2131125496608104729","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","links":["https://t.co/dbrsGESZjd"],"media":[{"height":970,"id":"2131134104011747328","type":"photo","url":"https://pbs.twimg.com/media/HZNPLSZXMAAdpNg.jpg","width":939}],"post_id":"2131134136274563132","post_url":"https://x.com/i/status/2131134136274563132","posted_at":"2026-12-10T21:09:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2131125496608104729","post_url":"https://x.com/i/status/2131125496608104729","posted_at":"2026-12-10T20:34:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck / KindingAI"},"kind":"original","links":["https://campfire.kindlingai.dev/jobs/kimi-k31-q7x","https://t.co/v4dIC6FHnV","https://t.co/x98Ys188FJ"],"media":[{"height":355,"id":"2131070854423588864","type":"photo","url":"https://pbs.twimg.com/media/HZMVprUbMAAk7p1.png","width":805}],"post_id":"2131070896987369860","post_url":"https://x.com/i/status/2131070896987369860","posted_at":"2026-12-10T16:57:49+00:00"},"quotes":"https://x.com/i/status/2131070896987369860"},"quotes":"https://x.com/i/status/2131125496608104729","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > 42.2% now.. almost half way done.. LFT!!!!! everybody is gonna eat good this weekend (4xDGX spark, 1 512 Mac studio, 2x256 Mac studio, DGX-station, and 4 RTX pro-6000)   it's time!!!!!! https://t.co/dbrsGESZjd
@@ -191946,6 +192007,23 @@
 > Zero compromise output - these weights will live for ever for all of you, so we think it's worth that extra time.
 
 **Quote** · <https://x.com/i/status/2131070896987369860>
+
+**Quoted post** · @CK2084
+
+<!-- radar-text quote_post.quote_post.text -->
+> We are 35% done quantizing Kimi K3 round 2
+>
+> There's still room on the leaderboard for someone to swoop into #1
+>
+> All contributors get credit in the repo forever.&#32;
+>
+> Come put your mark on the AI world by creating the smallest quant of Kimi K EVER!
+>
+> https://t.co/v4dIC6FHnV https://t.co/x98Ys188FJ
+
+**Links** · <https://campfire.kindlingai.dev/jobs/kimi-k31-q7x> · <https://t.co/v4dIC6FHnV> · <https://t.co/x98Ys188FJ>
+
+**Media** · <https://pbs.twimg.com/media/HZMVprUbMAAk7p1.png>
 
 ## [@yelenyelen · 2026-12-10T21:14:43+00:00](<https://x.com/i/status/2131135544642228392>)
 
@@ -192762,7 +192840,7 @@
 
 ## [@JeffLadish · 2026-12-11T03:23:25+00:00](<https://x.com/i/status/2131228331588907299>)
 
-<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2131228331588907299","post_url":"https://x.com/i/status/2131228331588907299","posted_at":"2026-12-11T03:23:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"quote","post_id":"2131175398843289966","post_url":"https://x.com/i/status/2131175398843289966","posted_at":"2026-12-10T23:53:05+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131024590910734790"},"quotes":"https://x.com/i/status/2131175398843289966","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2131228331588907299","post_url":"https://x.com/i/status/2131228331588907299","posted_at":"2026-12-11T03:23:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"quote","post_id":"2131175398843289966","post_url":"https://x.com/i/status/2131175398843289966","posted_at":"2026-12-10T23:53:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JacksonKernion","id":"95813256","name":"Jackson Kernion"},"kind":"reply","post_id":"2131024590910734790","post_url":"https://x.com/i/status/2131024590910734790","posted_at":"2026-12-10T13:53:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"quote","post_id":"2130919675852943716","post_url":"https://x.com/i/status/2130919675852943716","posted_at":"2026-12-10T06:56:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130868561258422368"},"reply_to":"https://x.com/i/status/2130919675852943716"},"quotes":"https://x.com/i/status/2131024590910734790"},"quotes":"https://x.com/i/status/2131175398843289966","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I think that as an institution, Anthropic at some level wants to have the cake and eat it too. I don’t think this is particularly intentional. Dario says they take loss of control “seriously”, which unfortunately can mean whatever you think taking it seriously means, and leadership conveniently doesn’t think it would make sense to clarify the threat models or give conditional probabilities, because it would give more people ammo to attack them
@@ -192779,6 +192857,24 @@
 > 2. Anthropic researchers are substantially less concerned about the risks their work imposes than I thought, which would be worrying given that I already thought they weren’t concerned enough
 
 **Quote** · <https://x.com/i/status/2131024590910734790>
+
+**Quoted post** · @JacksonKernion
+
+<!-- radar-text quote_post.quote_post.text -->
+> These are definitely not lies, I think she's right!&#32;
+>
+> Anthropic has like 1000 sales employees who don't think AIn is going to kill humanity. But even among researchers who worry about bad outcomes, I don't think "kill all humans" is seen as a serious possibility by more than ~10% of researchers.
+>
+> It's a very vocal minority.
+
+**Reply to** · <https://x.com/i/status/2130919675852943716>
+
+**Reply context** · @morallawwithin · 2026-12-10T06:56:55+00:00 · <https://x.com/i/status/2130919675852943716>
+
+<!-- radar-text quote_post.quote_post.reply_post.text -->
+> Does anyone have a good hypothesis for why, on two occasions, she’s telling such obvious lies as this?
+
+**Quote** · <https://x.com/i/status/2130868561258422368>
 
 ## [@minhnguyen · 2026-12-11T03:23:31+00:00](<https://x.com/i/status/2131228356243050558>)
 
@@ -194717,7 +194813,7 @@
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130805720639787125","reply_context":"link_only","reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TRvSlQExeK"],"media":[{"height":1463,"id":"2130805714218110976","type":"photo","url":"https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg","width":1320}],"post_id":"2130805720639787125","post_url":"https://x.com/i/status/2130805720639787125","posted_at":"2026-12-09T23:24:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130759738925465725"},"quotes":"https://x.com/i/status/2130805720639787125","reply_context":"inline","reply_post":{"author":{"handle":"joseph_h_garvin","id":"59546526","name":"Joseph Garvin"},"kind":"reply","post_id":"2131065290750296525","post_url":"https://x.com/i/status/2131065290750296525","posted_at":"2026-12-10T16:35:33+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131052097743225134"},"reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
@@ -194752,6 +194848,24 @@
 **Quote** · <https://x.com/i/status/2130805720639787125>
 
 **Links** · <https://t.co/Z7q0lztByp> · <https://x.com/davidshor/status/2130805720639787125>
+
+**Reply context** · @joseph_h_garvin · 2026-12-10T16:35:33+00:00 · <https://x.com/i/status/2131065290750296525>
+
+<!-- radar-text quote_post.reply_post.text -->
+> @davidshor @DavidSacks Sincerity aside, is he wrong about the relationship between these two probabilities?
+
+**Reply to** · <https://x.com/i/status/2131052097743225134>
+
+**Quoted post** · @davidshor
+
+<!-- radar-text quote_post.quote_post.text -->
+> @nicodalporto @arpitrage I realize this issue is complicated but I think the OSS people are totally delusional about how the public and political system will respond if this graph keeps going up like this https://t.co/TRvSlQExeK
+
+**Reply to** · <https://x.com/i/status/2130759738925465725>
+
+**Links** · <https://t.co/TRvSlQExeK>
+
+**Media** · <https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg>
 
 ## [@techguyver · 2026-12-12T03:58:31+00:00](<https://x.com/i/status/2131599554143510807>)
 
@@ -198153,6 +198267,48 @@
 **Reposted by** @dotey · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2132460161457672192/vid/avc1/1920x880/g0-67wREWp6IvoRy.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2132460161457672192/img/nxCCsDW89C9uTTab.jpg>
+
+## [@Sumanth_077 · 2026-12-14T13:20:37+00:00](<https://x.com/i/status/2132465788061901200>)
+
+<!-- radar-post {"author":{"handle":"Sumanth_077","id":"1420290522728394757","name":"Sumanth"},"kind":"repost","media":[{"height":747,"id":"2132465648303529984","type":"photo","url":"https://pbs.twimg.com/media/HZgKNXba4AAjC6h.jpg","width":649}],"post_id":"2132465788061901200","post_url":"https://x.com/i/status/2132465788061901200","posted_at":"2026-12-14T13:20:37+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> Pythonic way to build AI agents!
+>
+> NOOA (NVIDIA Object Oriented Agents) is a model-agnostic Python framework that brings prompts, tools, state, and orchestration together within a Python class.
+>
+> The agent is essentially a Python object.
+>
+> State lives as typed class fields, capabilities are defined as methods, docstrings serve as prompts, and type annotations define input and output contracts.
+>
+> Methods with an explicit implementation execute as ordinary Python code, while methods with &#96;...&#96; as their body delegate execution to an LLM at runtime.
+>
+> For example, in a customer support agent, you can implement refund eligibility checks as regular Python methods while delegating customer request classification and response generation to LLM-driven methods.
+>
+> With the default CodeAct strategy, the model writes and executes Python in a REPL, where it can access &#96;self&#96;, invoke exposed methods, inspect live objects, and iterate on intermediate results.
+>
+> The method's signature and docstring tell the model what it needs to accomplish, while the return type allows the framework to validate its output.
+>
+> Key capabilities:
+>
+> • Agents defined as Python classes with typed state and methods
+> • Deterministic and LLM-driven methods within the same class
+> • Python REPL for model-driven execution
+> • Typed outputs with validation and automatic retries
+> • Built-in tracing for LLM calls, code execution, and method invocations
+> • Long-term memory, MCP integration, and Harbor benchmark support
+>
+> I like this approach because it makes the boundary between deterministic application logic and model-driven execution explicit in the code itself.
+>
+> You can keep business rules, authorization, and orchestration in regular Python while delegating specific operations that require reasoning to the model.
+>
+> It's 100% open source.
+>
+> NOOA is currently research software, so agents executing generated code should run inside an OS-level sandbox.
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media** · <https://pbs.twimg.com/media/HZgKNXba4AAjC6h.jpg>
 
 ## [@DoDolo10 · 2026-12-14T13:45:02+00:00](<https://x.com/i/status/2132471930590515284>)
 
