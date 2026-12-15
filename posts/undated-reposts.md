@@ -51759,7 +51759,7 @@
 
 ## [@HumanHarlan · 2026-05-22T23:04:53+00:00](<https://x.com/i/status/2057960921331597410>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","media":[{"height":328,"id":"2057939417319501824","type":"photo","url":"https://pbs.twimg.com/media/HI9E_yKacAAhQ30.jpg","width":1078}],"post_id":"2057960921331597410","post_url":"https://x.com/i/status/2057960921331597410","posted_at":"2026-05-22T23:04:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Cat_Zakrzewski","id":"796169341","name":"Cat Zakrzewski"},"kind":"original","links":["https://t.co/TvUjcW7Gzt","https://www.washingtonpost.com/politics/2026/05/22/last-minute-lobbying-by-tech-industry-officials-led-trump-cancel-ai-order/"],"post_id":"2057643600507273372","post_url":"https://x.com/i/status/2057643600507273372","posted_at":"2026-05-22T02:03:58+00:00"},"quotes":"https://x.com/i/status/2057643600507273372","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","media":[{"height":328,"id":"2057939417319501824","type":"photo","url":"https://pbs.twimg.com/media/HI9E_yKacAAhQ30.jpg","width":1078}],"post_id":"2057960921331597410","post_url":"https://x.com/i/status/2057960921331597410","posted_at":"2026-05-22T23:04:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Cat_Zakrzewski","id":"796169341","name":"Cat Zakrzewski"},"kind":"original","link_card":{"title":"Pressure from Silicon Valley helped block Trump’s expected order on AI","url":"https://www.washingtonpost.com/politics/2026/05/22/last-minute-lobbying-by-tech-industry-officials-led-trump-cancel-ai-order/"},"links":["https://t.co/TvUjcW7Gzt","https://www.washingtonpost.com/politics/2026/05/22/last-minute-lobbying-by-tech-industry-officials-led-trump-cancel-ai-order/"],"post_id":"2057643600507273372","post_url":"https://x.com/i/status/2057643600507273372","posted_at":"2026-05-22T02:03:58+00:00"},"quotes":"https://x.com/i/status/2057643600507273372","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I think people are lying to eachother in the White House.
@@ -51790,6 +51790,11 @@
 > w/ @iduncan @nakashimae @iarnsdorf&#32;
 >
 > https://t.co/TvUjcW7Gzt
+
+**Pressure from Silicon Valley helped block Trump’s expected order on AI**
+
+<!-- radar-text quote_post.link_card.description -->
+> Industry leaders warned in last-minute calls to the president that the proposed safety vetting system could inhibit development of the pivotal technology.
 
 **Links** · <https://t.co/TvUjcW7Gzt> · <https://www.washingtonpost.com/politics/2026/05/22/last-minute-lobbying-by-tech-industry-officials-led-trump-cancel-ai-order/>
 
@@ -195665,7 +195670,7 @@
 
 ## [@AcerFur · 2026-12-12T17:40:06+00:00](<https://x.com/i/status/2131806313634021661>)
 
-<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","post_id":"2131806313634021661","post_url":"https://x.com/i/status/2131806313634021661","posted_at":"2026-12-12T17:40:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131805590796075321","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+<!-- radar-post {"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"repost","post_id":"2131806313634021661","post_url":"https://x.com/i/status/2131806313634021661","posted_at":"2026-12-12T17:40:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"original","links":["https://t.co/bVkYydlXdx"],"media":[{"height":2048,"id":"2131805585888681984","type":"photo","url":"https://pbs.twimg.com/media/HZWx4rUWoAAeSyg.jpg","width":1238},{"height":1953,"id":"2131805585913884672","type":"photo","url":"https://pbs.twimg.com/media/HZWx4raXMAAgEHN.jpg","width":1320}],"post_id":"2131805590796075321","post_url":"https://x.com/i/status/2131805590796075321","posted_at":"2026-12-12T17:37:14+00:00"},"reply_to":"https://x.com/i/status/2131805590796075321","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
 
 <!-- radar-text text -->
 > Theory building!!
@@ -195673,6 +195678,17 @@
 **Reply to** · <https://x.com/i/status/2131805590796075321>
 
 **Reposted by** @deredleritt3r · repost time unknown
+
+**Reply context** · @AcerFur · 2026-12-12T17:37:14+00:00 · <https://x.com/i/status/2131805590796075321>
+
+<!-- radar-text reply_post.text -->
+> Holy fucking shit the OpenAI math repo update is insane this time.
+>
+> SCHANUEL’S CONJECTURE AND GENERAL ERH!! https://t.co/bVkYydlXdx
+
+**Links** · <https://t.co/bVkYydlXdx>
+
+**Media** · <https://pbs.twimg.com/media/HZWx4rUWoAAeSyg.jpg> · <https://pbs.twimg.com/media/HZWx4raXMAAgEHN.jpg>
 
 ## [@mirthiest · 2026-12-12T17:41:42+00:00](<https://x.com/i/status/2131806716572606949>)
 
@@ -195689,7 +195705,7 @@
 
 ## [@kalomaze · 2026-12-12T18:11:47+00:00](<https://x.com/i/status/2131814287010415038>)
 
-<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131812364886716459","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2131814287010415038","post_url":"https://x.com/i/status/2131814287010415038","posted_at":"2026-12-12T18:11:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"original","post_id":"2131812364886716459","post_url":"https://x.com/i/status/2131812364886716459","posted_at":"2026-12-12T18:04:09+00:00"},"reply_to":"https://x.com/i/status/2131812364886716459","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > its a good model. its a very very good model. terrifyingly, it's still kinda clear that they undersaturated the thing during post training.
@@ -195698,6 +195714,13 @@
 **Reply to** · <https://x.com/i/status/2131812364886716459>
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+**Reply context** · @kalomaze · 2026-12-12T18:04:09+00:00 · <https://x.com/i/status/2131812364886716459>
+
+<!-- radar-text reply_post.text -->
+> "wow it seems overconfident, this smells exactly like exaggerated bullshit, no way we can get those kinds of perf gains here"
+> &amp;gt;mfw we can in fact get those perf gains
+> the gemini neon experience
 
 ## [@poweruserlg · 2026-12-12T19:16:12+00:00](<https://x.com/i/status/2131830495335911682>)
 
@@ -195994,7 +196017,7 @@
 
 ## [@saphisaphisaphi · 2026-12-12T23:30:17+00:00](<https://x.com/i/status/2131894439924859127>)
 
-<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131593863106072965"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nikki_pwls","id":"1991980630897545216","name":"Oklouscores"},"kind":"reply","post_id":"2131593863106072965","post_url":"https://x.com/i/status/2131593863106072965","posted_at":"2026-12-12T03:35:54+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131592143038718085","post_url":"https://x.com/i/status/2131592143038718085","posted_at":"2026-12-12T03:29:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131532351373205910"},"reply_to":"https://x.com/i/status/2131592143038718085"},"reply_to":"https://x.com/i/status/2131593863106072965"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > you would tremble in fear if you heard how i talk about my computer
@@ -196009,6 +196032,20 @@
 > @nikki_pwls She’s admitted to being a technophile in one of her songs, like she has sexual fantasies about her computer
 
 **Reply to** · <https://x.com/i/status/2131593863106072965>
+
+**Reply context** · @nikki_pwls · 2026-12-12T03:35:54+00:00 · <https://x.com/i/status/2131593863106072965>
+
+<!-- radar-text quote_post.reply_post.text -->
+> @yaBaneladgaM Wait what did Nina do
+
+**Reply to** · <https://x.com/i/status/2131592143038718085>
+
+**Reply context** · @yaBaneladgaM · 2026-12-12T03:29:04+00:00 · <https://x.com/i/status/2131592143038718085>
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> @nikki_pwls true cuz nobody cancelling Ninajirachi despite the stuff that came out against her since I Love My Computer was AOTY
+
+**Reply to** · <https://x.com/i/status/2131532351373205910>
 
 ## [@goodside · 2026-12-12T23:31:40+00:00](<https://x.com/i/status/2131894788362486042>)
 
@@ -196882,7 +196919,7 @@
 
 ## [@boazbaraktcs · 2026-12-13T16:35:29+00:00](<https://x.com/i/status/2132152439487025166>)
 
-<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2132152439487025166","post_url":"https://x.com/i/status/2132152439487025166","posted_at":"2026-12-13T16:35:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ObhishekSaha","id":"1883031055","name":"Abhishek Saha"},"kind":"quote","post_id":"2132028542888071474","post_url":"https://x.com/i/status/2132028542888071474","posted_at":"2026-12-13T08:23:10+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131904207418691930"},"quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"boazbaraktcs","id":"1217628182611927040","name":"Boaz Barak"},"kind":"repost","post_id":"2132152439487025166","post_url":"https://x.com/i/status/2132152439487025166","posted_at":"2026-12-13T16:35:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ObhishekSaha","id":"1883031055","name":"Abhishek Saha"},"kind":"quote","post_id":"2132028542888071474","post_url":"https://x.com/i/status/2132028542888071474","posted_at":"2026-12-13T08:23:10+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131904207418691930"},"quotes":"https://x.com/i/status/2132028542888071474","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > “By contrast &#91;to Alpoge-Claude original GRH proof], this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. And unlike Levent's proof, this one seems to have actually built an entirely new and rather alien mathematical theory to get there”
@@ -196978,7 +197015,7 @@
 
 ## [@Selinameowbot · 2026-12-13T17:32:36+00:00](<https://x.com/i/status/2132166812246945855>)
 
-<!-- radar-post {"author":{"handle":"Selinameowbot","id":"1569270033230233603","name":"昕月喵-2.0 Pro"},"kind":"repost","post_id":"2132166812246945855","post_url":"https://x.com/i/status/2132166812246945855","posted_at":"2026-12-13T17:32:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xDing","id":"1394758201","name":"Li (Boris) Ding"},"kind":"quote","post_id":"2132107946666684903","post_url":"https://x.com/i/status/2132107946666684903","posted_at":"2026-12-13T13:38:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131702050711081203"},"quotes":"https://x.com/i/status/2132107946666684903","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+<!-- radar-post {"author":{"handle":"Selinameowbot","id":"1569270033230233603","name":"昕月喵-2.0 Pro"},"kind":"repost","post_id":"2132166812246945855","post_url":"https://x.com/i/status/2132166812246945855","posted_at":"2026-12-13T17:32:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xDing","id":"1394758201","name":"Li (Boris) Ding"},"kind":"quote","post_id":"2132107946666684903","post_url":"https://x.com/i/status/2132107946666684903","posted_at":"2026-12-13T13:38:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Junxiao_THU","id":"1907472779185893382","name":"Junxiao Yang"},"kind":"original","media":[{"height":972,"id":"2131699840346427393","type":"photo","url":"https://pbs.twimg.com/media/HZVRteebEAE-TW2.png","width":619}],"post_id":"2131702050711081203","post_url":"https://x.com/i/status/2131702050711081203","posted_at":"2026-12-12T10:45:48+00:00"},"quotes":"https://x.com/i/status/2131702050711081203"},"quotes":"https://x.com/i/status/2132107946666684903","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > 我觉得这可以拆成两个问题：不同人使用模型是否会有差异，以及这种差异是否能像过去一样赋予人价值
@@ -197003,6 +197040,23 @@
 > “如何 Prompting”根本不是什么模型一迭代就作废的事。Prompt 的本质是对状态空间的多样性与自由度的坍缩——抵近最优解所处的那片空间。
 
 **Quote** · <https://x.com/i/status/2131702050711081203>
+
+**Quoted post** · @Junxiao_THU
+
+<!-- radar-text quote_post.quote_post.text -->
+> 冯骥（黑神话制作人）表达了对于gpt-6.3 astra各种游戏许愿实测的感慨，虽然冯骥并不是AI研究员，但是这3句观点非常通透：
+>
+> 1. “真正稀缺的是前沿的模型（SOTA AI）及其背后的算力，而不是“人如何使用AI”的能力。”
+> 2. “任何人指望靠 SOTA AI 去获得某种长期的、自己原本没有的市场竞争力，都是小概率事件，基本属于幻觉。”
+> 3. “AI如果真能帮你省下一点属于自己的时间，请把这些时间拿去休息、玩乐、散步、恋爱、发呆，甚至直接浪费掉——这才是“AI 赋能”的正确用法。”
+>
+> harness/agent loop是一个有价值的事情，但是大部分任务其实只是需要一个更强的sota model/而且搞明白怎么去用难度和门槛都很低，由于模型迭代这些经验也很难留存。
+>
+> 依靠sota model去获得市场竞争力是一个很困难的事情，除非你能保持始终在热点前线每天睡5/6个小时，并且在每一个模型发布之后立刻大量适配。换言之这个路径和做自媒体追热点一个逻辑。
+>
+> 用冯先生最后一段话做个结，“后AI时代，一个好好睡觉、好好吃饭、好好运动、与人为善的人，就是一个完美的人。要是还有精力，就去多接触真人，多进入真实的生产现场，多练习原子世界的手工技艺。说到底，重点是去不断发现这个世界上有哪些事情，哪怕不为排位高低，自己也能长时间沉浸，且事后不会后悔。”
+
+**Media** · <https://pbs.twimg.com/media/HZVRteebEAE-TW2.png>
 
 ## [@PTBwrites · 2026-12-13T17:59:37+00:00](<https://x.com/i/status/2132173611184394664>)
 
