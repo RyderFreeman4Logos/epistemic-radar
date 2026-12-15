@@ -198108,6 +198108,21 @@
 
 **Media** · <https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg>
 
+## [@ThePrimeagen · 2026-12-14T21:05:17+00:00](<https://x.com/i/status/2132582724540281302>)
+
+<!-- radar-post {"author":{"handle":"ThePrimeagen","id":"291797158","name":"ThePrimeagen"},"kind":"repost","links":["https://t.co/0XaBVEtilk"],"media":[{"height":166,"id":"2132582615043457024","type":"photo","url":"https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png","width":363}],"post_id":"2132582724540281302","post_url":"https://x.com/i/status/2132582724540281302","posted_at":"2026-12-14T21:05:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132557293476823050","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> You are telling me the Multi-trillion dollar company can't afford Sublime Text... IN A COMMERCIAL?? https://t.co/0XaBVEtilk
+
+**Quote** · <https://x.com/i/status/2132557293476823050>
+
+**Reposted by** @jun_song · repost time unknown
+
+**Links** · <https://t.co/0XaBVEtilk>
+
+**Media** · <https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png>
+
 ## [@wucchinaaffairs · 2026-12-14T21:16:31+00:00](<https://x.com/i/status/2132585549475303883>)
 
 <!-- radar-post {"author":{"handle":"wucchinaaffairs","id":"1995778347134287872","name":"世维会中国事务部"},"kind":"repost","links":["https://t.co/wptp5M3wEp"],"media":[{"height":1536,"id":"2132585483389763584","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr6aAAATMuI.jpg","width":2048},{"height":1536,"id":"2132585483352117248","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrxbkAA624m.jpg","width":2048},{"height":1536,"id":"2132585483394011136","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr7a0AAq20v.jpg","width":2048},{"height":1536,"id":"2132585483347898368","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrwbMAAKhEO.jpg","width":2048},{"height":1536,"id":"2132585483347881984","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mrwa8AAgPx0.jpg","width":2048},{"height":1536,"id":"2132585483393994752","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr7akAAJmXl.jpg","width":2048},{"height":1536,"id":"2132585483347849216","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrwacAA-1_l.jpg","width":2048},{"height":1536,"id":"2132585483352035328","type":"photo","url":"https://pbs.twimg.com/media/HZh3MrxaUAATcr6.jpg","width":2048},{"height":1536,"id":"2132585483389853696","type":"photo","url":"https://pbs.twimg.com/media/HZh3Mr6bYAAwlmX.jpg","width":2048}],"post_id":"2132585549475303883","post_url":"https://x.com/i/status/2132585549475303883","posted_at":"2026-12-14T21:16:31+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
