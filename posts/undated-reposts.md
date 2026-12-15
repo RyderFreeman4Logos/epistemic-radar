@@ -192802,7 +192802,7 @@
 
 ## [@ramez · 2026-12-11T03:44:13+00:00](<https://x.com/i/status/2131233566940127523>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2131233563253366784","type":"photo","url":"https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg","width":3840}],"post_id":"2131233566940127523","post_url":"https://x.com/i/status/2131233566940127523","posted_at":"2026-12-11T03:44:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/bnnlNutnqi"],"media":[{"height":1407,"id":"2131159939683094528","type":"photo","url":"https://pbs.twimg.com/media/HZNmrHxakAAt-ch.jpg","width":1080}],"post_id":"2131159942954660148","post_url":"https://x.com/i/status/2131159942954660148","posted_at":"2026-12-10T22:51:40+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131156292035342460"},"quotes":"https://x.com/i/status/2131159942954660148","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","media":[{"height":2160,"id":"2131233563253366784","type":"photo","url":"https://pbs.twimg.com/media/HZOpok8bYAA3FKX.jpg","width":3840}],"post_id":"2131233566940127523","post_url":"https://x.com/i/status/2131233566940127523","posted_at":"2026-12-11T03:44:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/bnnlNutnqi"],"media":[{"height":1407,"id":"2131159939683094528","type":"photo","url":"https://pbs.twimg.com/media/HZNmrHxakAAt-ch.jpg","width":1080}],"post_id":"2131159942954660148","post_url":"https://x.com/i/status/2131159942954660148","posted_at":"2026-12-10T22:51:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","post_id":"2131156292035342460","post_url":"https://x.com/i/status/2131156292035342460","posted_at":"2026-12-10T22:37:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","link_card":{"title":"Recursive Self-Improvement and the Pace of AI Progress","url":"https://www.anthropic.com/research/working-papers/2026-04"},"links":["https://t.co/g9qRkJQEUr","https://www.anthropic.com/research/working-papers/2026-04"],"post_id":"2131154374831591548","post_url":"https://x.com/i/status/2131154374831591548","posted_at":"2026-12-10T22:29:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"reply","links":["https://t.co/6v0opybhTt","https://t.co/mKy4gLB3kB","https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"],"media":[{"height":845,"id":"2131154274117971968","type":"photo","url":"https://pbs.twimg.com/media/HZNhhV5bcAAFCPa.jpg","width":1080}],"post_id":"2131154276919718029","post_url":"https://x.com/i/status/2131154276919718029","posted_at":"2026-12-10T22:29:09+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131153958601396278"},"reply_to":"https://x.com/i/status/2131154276919718029"},"reply_to":"https://x.com/i/status/2131154374831591548"},"reply_to":"https://x.com/i/status/2131156292035342460"},"quotes":"https://x.com/i/status/2131159942954660148","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > I did my best to understand this Anthropic Institute paper. Using their best fit to the data + actual R&amp;D spend, it shows no takeoff. Indeed, it shows harsh diminishing returns. It requires $15 Trillion in annual Anthropic R&amp;D to maintain the current pace in 2030.&#32;
@@ -192828,9 +192828,42 @@
 
 **Media** · <https://pbs.twimg.com/media/HZNmrHxakAAt-ch.jpg>
 
+**Reply context** · @AndrewCurran_ · 2026-12-10T22:37:09+00:00 · <https://x.com/i/status/2131156292035342460>
+
+<!-- radar-text quote_post.reply_post.text -->
+> 'the evidence indicates that Claude is increasingly speeding up Al research. The latest estimates suggest that Al may now be doubling Anthropic's overall rate of capabilities progress.'
+
+**Reply to** · <https://x.com/i/status/2131154374831591548>
+
+**Reply context** · @AndrewCurran_ · 2026-12-10T22:29:32+00:00 · <https://x.com/i/status/2131154374831591548>
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> https://t.co/g9qRkJQEUr
+
+**Reply to** · <https://x.com/i/status/2131154276919718029>
+
+**Recursive Self-Improvement and the Pace of AI Progress**
+
+<!-- radar-text quote_post.reply_post.reply_post.link_card.description -->
+> An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.
+
+**Links** · <https://t.co/g9qRkJQEUr> · <https://www.anthropic.com/research/working-papers/2026-04>
+
+**Reply context** · @AndrewCurran_ · 2026-12-10T22:29:09+00:00 · <https://x.com/i/status/2131154276919718029>
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> Source:
+> https://t.co/mKy4gLB3kB https://t.co/6v0opybhTt
+
+**Reply to** · <https://x.com/i/status/2131153958601396278>
+
+**Links** · <https://t.co/6v0opybhTt> · <https://t.co/mKy4gLB3kB> · <https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf>
+
+**Media** · <https://pbs.twimg.com/media/HZNhhV5bcAAFCPa.jpg>
+
 ## [@paurooteri · 2026-12-11T04:08:59+00:00](<https://x.com/i/status/2131239799000633519>)
 
-<!-- radar-post {"author":{"handle":"paurooteri","id":"960804070117187584","name":"パウロ"},"kind":"repost","post_id":"2131239799000633519","post_url":"https://x.com/i/status/2131239799000633519","posted_at":"2026-12-11T04:08:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kjage1","id":"1503338914861387784","name":"kj age"},"kind":"reply","links":["https://t.co/gYQHcLWDpU"],"media":[{"height":2560,"id":"2131238763955441665","type":"photo","url":"https://pbs.twimg.com/media/HZOuXTEbUAE3uNr.jpg","width":1263}],"post_id":"2131238768669811183","post_url":"https://x.com/i/status/2131238768669811183","posted_at":"2026-12-11T04:04:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131238521637875829"},"quotes":"https://x.com/i/status/2131238768669811183","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"paurooteri","id":"960804070117187584","name":"パウロ"},"kind":"repost","post_id":"2131239799000633519","post_url":"https://x.com/i/status/2131239799000633519","posted_at":"2026-12-11T04:08:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kjage1","id":"1503338914861387784","name":"kj age"},"kind":"reply","links":["https://t.co/gYQHcLWDpU"],"media":[{"height":2560,"id":"2131238763955441665","type":"photo","url":"https://pbs.twimg.com/media/HZOuXTEbUAE3uNr.jpg","width":1263}],"post_id":"2131238768669811183","post_url":"https://x.com/i/status/2131238768669811183","posted_at":"2026-12-11T04:04:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"paurooteri","id":"960804070117187584","name":"パウロ"},"kind":"quote","post_id":"2131238521637875829","post_url":"https://x.com/i/status/2131238521637875829","posted_at":"2026-12-11T04:03:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kjage1","id":"1503338914861387784","name":"kj age"},"kind":"reply","links":["https://t.co/sLy07RpuHB"],"media":[{"height":1302,"id":"2131207651300388864","type":"photo","url":"https://pbs.twimg.com/media/HZOSETZasAApbln.jpg","width":1439},{"height":1872,"id":"2131207656421683200","type":"photo","url":"https://pbs.twimg.com/media/HZOSEmebcAAfluV.jpg","width":1439}],"post_id":"2131207661391847825","post_url":"https://x.com/i/status/2131207661391847825","posted_at":"2026-12-11T02:01:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"paurooteri","id":"960804070117187584","name":"パウロ"},"kind":"original","post_id":"2131164318431642079","post_url":"https://x.com/i/status/2131164318431642079","posted_at":"2026-12-10T23:09:03+00:00"},"reply_to":"https://x.com/i/status/2131164318431642079"},"quotes":"https://x.com/i/status/2131207661391847825"},"reply_to":"https://x.com/i/status/2131238521637875829"},"quotes":"https://x.com/i/status/2131238768669811183","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > あれ、NANDがゲキ強い
@@ -192850,6 +192883,40 @@
 **Links** · <https://t.co/gYQHcLWDpU>
 
 **Media** · <https://pbs.twimg.com/media/HZOuXTEbUAE3uNr.jpg>
+
+**Reply context** · @paurooteri · 2026-12-11T04:03:54+00:00 · <https://x.com/i/status/2131238521637875829>
+
+<!-- radar-text quote_post.reply_post.text -->
+> まだ、まだ上がりますね
+> ただ、さすがに成長率は小さくなって来た
+> 維持できるかが、ポイントですね
+
+**Quote** · <https://x.com/i/status/2131207661391847825>
+
+**Quoted post** · @kjage1
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> @paurooteri 26.12.01～12.10 暫定輸出入状況
+>
+> 半導体(dram + NAND(フラッシュメモリ) + mcp)
+> yoy +243.8%
+> mom +8.9%
+>
+> コンピュータ周辺機器(ssd)
+> yoy +251.7%
+> mom +61.9% https://t.co/sLy07RpuHB
+
+**Reply to** · <https://x.com/i/status/2131164318431642079>
+
+**Links** · <https://t.co/sLy07RpuHB>
+
+**Media** · <https://pbs.twimg.com/media/HZOSETZasAApbln.jpg> · <https://pbs.twimg.com/media/HZOSEmebcAAfluV.jpg>
+
+**Reply context** · @paurooteri · 2026-12-10T23:09:03+00:00 · <https://x.com/i/status/2131164318431642079>
+
+<!-- radar-text quote_post.reply_post.quote_post.reply_post.text -->
+> YMTCの4工場の規模とタイムラインを精査する必要がありますね
+> それを受けて、Samsung, SK Hynix, Micron, キオクシアの設備投資がどうなるか
 
 ## [@Kenntnis22 · 2026-12-11T04:10:00+00:00](<https://x.com/i/status/2131240054936809738>)
 
@@ -193872,7 +193939,7 @@
 
 ## [@number_pizza111 · 2026-12-11T18:12:26+00:00](<https://x.com/i/status/2131452060495470706>)
 
-<!-- radar-post {"author":{"handle":"number_pizza111","id":"1255467922224545797","name":"Pizza"},"kind":"repost","post_id":"2131452060495470706","post_url":"https://x.com/i/status/2131452060495470706","posted_at":"2026-12-11T18:12:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"talesoflola","id":"1115438755169603584","name":"Lola"},"kind":"quote","post_id":"2131195383871058397","post_url":"https://x.com/i/status/2131195383871058397","posted_at":"2026-12-11T01:12:29+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131096816460742687"},"quotes":"https://x.com/i/status/2131195383871058397","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"number_pizza111","id":"1255467922224545797","name":"Pizza"},"kind":"repost","post_id":"2131452060495470706","post_url":"https://x.com/i/status/2131452060495470706","posted_at":"2026-12-11T18:12:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"talesoflola","id":"1115438755169603584","name":"Lola"},"kind":"quote","post_id":"2131195383871058397","post_url":"https://x.com/i/status/2131195383871058397","posted_at":"2026-12-11T01:12:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hollowearthterf","id":"1603561263015026689","name":"Alicia🦎👁‍🗨🪐🌘 ⬛️ (Doctor)"},"kind":"original","post_id":"2131096816460742687","post_url":"https://x.com/i/status/2131096816460742687","posted_at":"2026-12-10T18:40:49+00:00"},"quotes":"https://x.com/i/status/2131096816460742687"},"quotes":"https://x.com/i/status/2131195383871058397","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > “People think &#91;SPEAKER’S CULTURE] is patriarchal, but that’s the opposite of the truth. Women hold all the power in the household. You’d never even think to disrespect your &#91;LOANWORD FOR GRANDMA] after she sacrificed her career and hobbies to raise eight kids.”
@@ -193891,6 +193958,11 @@
 > latinas are notorious for being fiery, stubborn and outspoken, yet motherhood and marriage remain central to latin american culture. clearly, being a feminine woman doesn't require being a docile one.
 
 **Quote** · <https://x.com/i/status/2131096816460742687>
+
+**Quoted post** · @hollowearthterf
+
+<!-- radar-text quote_post.quote_post.text -->
+> Pretty much every race of guy prefers a girlboss over a SAHM in practice except for maybe Latinos
 
 ## [@natalienkhalil · 2026-12-11T18:23:45+00:00](<https://x.com/i/status/2131454908130082825>)
 
@@ -194773,7 +194845,7 @@
 
 ## [@akarlin · 2026-12-12T04:29:14+00:00](<https://x.com/i/status/2131607283058770287>)
 
-<!-- radar-post {"author":{"handle":"akarlin","id":"23549130","name":"Anatoly Karlin 🧲💯"},"kind":"repost","post_id":"2131607283058770287","post_url":"https://x.com/i/status/2131607283058770287","posted_at":"2026-12-12T04:29:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131586257356832970","post_url":"https://x.com/i/status/2131586257356832970","posted_at":"2026-12-12T03:05:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AronestyErik","id":"1586907747030896641","name":"Erik Aronesty"},"kind":"reply","post_id":"2131555092524617863","post_url":"https://x.com/i/status/2131555092524617863","posted_at":"2026-12-12T01:01:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"o_herminator","id":"758432349797359617","name":"Herminator"},"kind":"reply","post_id":"2131325549121524020","post_url":"https://x.com/i/status/2131325549121524020","posted_at":"2026-12-11T09:49:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131276963277124075"},"reply_to":"https://x.com/i/status/2131325549121524020"},"quotes":"https://x.com/i/status/2131555092524617863"},"quotes":"https://x.com/i/status/2131586257356832970","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"akarlin","id":"23549130","name":"Anatoly Karlin 🧲💯"},"kind":"repost","post_id":"2131607283058770287","post_url":"https://x.com/i/status/2131607283058770287","posted_at":"2026-12-12T04:29:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131586257356832970","post_url":"https://x.com/i/status/2131586257356832970","posted_at":"2026-12-12T03:05:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AronestyErik","id":"1586907747030896641","name":"Erik Aronesty"},"kind":"reply","post_id":"2131555092524617863","post_url":"https://x.com/i/status/2131555092524617863","posted_at":"2026-12-12T01:01:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"o_herminator","id":"758432349797359617","name":"Herminator"},"kind":"reply","post_id":"2131325549121524020","post_url":"https://x.com/i/status/2131325549121524020","posted_at":"2026-12-11T09:49:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131276963277124075","post_url":"https://x.com/i/status/2131276963277124075","posted_at":"2026-12-11T06:36:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JacobRobinsonJD","id":"1349892499947614213","name":"Jacob Robinson"},"kind":"original","post_id":"2131006023989121411","post_url":"https://x.com/i/status/2131006023989121411","posted_at":"2026-12-10T12:40:02+00:00"},"quotes":"https://x.com/i/status/2131006023989121411"},"reply_to":"https://x.com/i/status/2131276963277124075"},"reply_to":"https://x.com/i/status/2131325549121524020"},"quotes":"https://x.com/i/status/2131555092524617863"},"quotes":"https://x.com/i/status/2131586257356832970","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Yudkowsky once observed that the minimum IQ needed to destroy the world drops by 1 every 18 months (Moore's Law of Mad Science).
@@ -194824,6 +194896,40 @@
 > @verbine hm.. if small open weight models get much more capable, then anyone with gaming gpus + wetlab can develop bioweapons.
 
 **Reply to** · <https://x.com/i/status/2131276963277124075>
+
+**Reply context** · @verbine · 2026-12-11T06:36:39+00:00 · <https://x.com/i/status/2131276963277124075>
+
+<!-- radar-text quote_post.quote_post.reply_post.reply_post.text -->
+> Unpopular opinion:
+>
+> The government cannot, and should not, try to ban or restrict open-weights models. If it tries to, it will fail.
+>
+> The government, however, can, and should, restrict private ownership of powerful GPUs, and&#32;
+>
+> GPUs, like guns, Uranium-235, Morphine and Anthrax, are a thing you own, not a thing you know. And ownership of it can be regulated.
+>
+> (Luckily, there is no 2nd Amendment for GPUs -- kudos to the founding fathers for waiving that one.)
+>
+> And businesses that own sufficiently many GPUs, can be regulated in how they can use these GPUs.
+>
+> This is (surprisingly to me) an unpopular opinion, since almost no one that agrees with the first part, also agrees with the second part. And yet -- it's the right policy.
+>
+> (The trick is in how you regulate the use of GPUs. That's the part that makes this a hard policy to craft. But a good starting point for answering this, is by reading AI-2040 Plan A)
+
+**Quote** · <https://x.com/i/status/2131006023989121411>
+
+**Quoted post** · @JacobRobinsonJD
+
+<!-- radar-text quote_post.quote_post.reply_post.reply_post.quote_post.text -->
+> Members of Congress seem unaware that the government ALREADY regulates what people can do with open weight models.&#32;
+>
+> The CFAA makes it illegal to hack a computer. It is a federal crime to develop or possess a biological weapon. Both are tool-agnostic, applicable whether you had help from an AI model or textbook.&#32;
+>
+> If someone uses AI to do either they are breaking CURRENT law.&#32;
+>
+> What the government can't do, constitutionally, is stop the sharing of information. Model weights are information, just as encryption source code (and object code!) is information.
+>
+> A free society regulates action, not knowledge. George Orwell has a good book on why.
 
 ## [@lukeprog · 2026-12-12T04:33:07+00:00](<https://x.com/i/status/2131608260197364174>)
 
@@ -198490,6 +198596,19 @@
 **Quote** · <https://x.com/i/status/2132462386057752909>
 
 **Reposted by** @0xBakeer · repost time unknown
+
+## [@goodhart_labs · 2026-12-14T19:40:16+00:00](<https://x.com/i/status/2132561328711868661>)
+
+<!-- radar-post {"author":{"handle":"goodhart_labs","id":"2105821774390992896","name":"Goodhart Labs"},"kind":"repost","links":["https://t.co/JU5EbqiKDG"],"media":[{"height":724,"id":"2132559326032359425","type":"photo","url":"https://pbs.twimg.com/media/HZhfaIKa8AEvQTa.jpg","width":2032}],"post_id":"2132561328711868661","post_url":"https://x.com/i/status/2132561328711868661","posted_at":"2026-12-14T19:40:16+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3 Astra is about two times as reward hacky as GPT-6.2 Astra on our most recent version of HoneyBench, a specification gaming benchmark. It's the first model we've tested that scores worse than its direct predecessor. https://t.co/JU5EbqiKDG
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/JU5EbqiKDG>
+
+**Media** · <https://pbs.twimg.com/media/HZhfaIKa8AEvQTa.jpg>
 
 ## [@NunoSempere · 2026-12-14T20:23:56+00:00](<https://x.com/i/status/2132572318215950836>)
 
