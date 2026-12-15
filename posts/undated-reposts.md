@@ -273828,6 +273828,15 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@TheAhmadOsman · 2026-12-15T01:14:11+00:00](<https://x.com/i/status/2132645359881175188>)
+
+<!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2132645359881175188","post_url":"https://x.com/i/status/2132645359881175188","posted_at":"2026-12-15T01:14:11+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> DeepSeek v4.1 Flash 1214 is Opus 5.5 and I cannot believe we already have that at home
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@ssbrouhard · 2026-12-15T01:20:07+00:00](<https://x.com/i/status/2132646855641342221>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/bxIWX83ZL5"],"media":[{"duration":15.04,"format":"video/mp4","height":1080,"id":"2132646817175109633","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4","width":1920}],"post_id":"2132646855641342221","post_url":"https://x.com/i/status/2132646855641342221","posted_at":"2026-12-15T01:20:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132633169895784849","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -273884,6 +273893,44 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg>)](<https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg>)
+
+## [@RobertJALA · 2026-12-15T04:11:27+00:00](<https://x.com/i/status/2132689972083798323>)
+
+<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["https://aldrise.com","https://github.com/Aldrise/aldrise-qwen4-spark","https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/QW9Pq7vjTQ","https://t.co/ZwY79VPeHH","https://t.co/gdT0wpzq9t"],"media":[{"duration":42,"format":"video/mp4","height":1080,"id":"2132689871693033472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4","width":1920}],"post_id":"2132689972083798323","post_url":"https://x.com/i/status/2132689972083798323","posted_at":"2026-12-15T04:11:27+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Earlier today after launching ALDRISE Engine V8.0, I promised V8.1 would merge our speed and precision builds into one unified engine.
+> ALDRISE Engine V8.1 is now out for Qwen4-35B-A3B on 1x NVIDIA DGX Spark (GB10, TP=1). If you already downloaded V8.0, it uses 0 GB of new weights: just &#96;git pull &amp;&amp; make -j4&#96; and reuse your existing 40 sidecars in place.
+> What changed in V8.1:
+> 1. One unified binary with phase-routed MoE verification
+> In V8.0 we shipped two separate modes because running 12 routed experts everywhere slowed generation down, while 8 experts could occasionally drift inside deep reasoning chains. V8.1 solves both in a single executable: the verifier runs Top-12 Eq. 4 MoE routing inside &#96;&lt;think&gt;...&lt;/think&gt;&#96; where planning happens, then shifts back to fast Top-8 on the answer stream alongside our 4 resident domain-specialist drafters and 0.34 ms L2-resident Spancast tree proposer.
+> 2. Even faster cold prefill across 8K to 1M tokens
+> Disaggregating NVFP4 MoE + FP8 dense prefill down to M&gt;=128 with our 8/8 interior GDN schedule and deferred shared gate pushed cold prefill even higher while cutting short-prompt drift in half:
+> - 8K cold prefill: 15,115 tok/s (up from 14,012)
+> - 32K cold prefill: 15,663 tok/s (up from 15,046)
+> - 64K / 128K cold prefill: 15,654 / 15,454 tok/s
+> - 1M-token cold context: 11,154 tok/s with 0 KiB swap
+> 3. Snappy multi-turn live coding + vision
+> - Single-stream cold code decode: 276.1 tok/s
+> - Multi-turn 15K-context live coding: 308.5 tok/s (8.38 accepted tokens/step) with 40 ms warm TTFT
+> - Preloaded GPU vision on cuda:0 (~176 ms image encoding at 720p) with native &#96;/v1/messages&#96; and OpenAI endpoints
+> 4. Quality-of-life upgrades
+> - Switch &#96;KV_DTYPE=fp8|bf16&#96; at launch without rebuilding (BF16 now includes an on-demand 3.1 GiB VMM E4M3 sparse-attention prefill mirror)
+> - Instant 0.08s byte-size preflight check at startup (&#96;--verify-hashes&#96; for full SHA-256)
+> - Automatic page-cache release after model + vision load so unified RAM stays ~36+ GiB free
+> Code (Apache-2.0): https://t.co/ZwY79VPeHH
+> Weights (unchanged from V8.0): https://t.co/gdT0wpzq9t
+> Website: https://t.co/QW9Pq7vjTQ
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://aldrise.com> · <https://github.com/Aldrise/aldrise-qwen4-spark> · <https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121> · <https://t.co/QW9Pq7vjTQ> · <https://t.co/ZwY79VPeHH> · <https://t.co/gdT0wpzq9t>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg>)](<https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
