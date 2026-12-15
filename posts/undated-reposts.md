@@ -272896,12 +272896,14 @@
 
 ## [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488957472416050>)
 
-<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","link_card":{"title":"ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face","url":"https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121"},"links":["https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/isENFhQbPu"],"post_id":"2132488957472416050","post_url":"https://x.com/i/status/2132488957472416050","posted_at":"2026-12-14T14:52:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","link_card":{"title":"ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face","url":"https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121"},"links":["https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/isENFhQbPu"],"post_id":"2132488957472416050","post_url":"https://x.com/i/status/2132488957472416050","posted_at":"2026-12-14T14:52:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"reply","link_card":{"title":"GitHub - Aldrise/aldrise-qwen4-spark","url":"https://github.com/Aldrise/aldrise-qwen4-spark"},"links":["https://aldrise.com/releases/v8-0/","https://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/J1MS09D7QP","https://t.co/pwhg6wtQw3"],"post_id":"2132488955790582067","post_url":"https://x.com/i/status/2132488955790582067","posted_at":"2026-12-14T14:52:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"reply","post_id":"2132488953936937029","post_url":"https://x.com/i/status/2132488953936937029","posted_at":"2026-12-14T14:52:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"reply","post_id":"2132488951554326922","post_url":"https://x.com/i/status/2132488951554326922","posted_at":"2026-12-14T14:52:40+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2132488948438257958"},"reply_to":"https://x.com/i/status/2132488951554326922"},"reply_to":"https://x.com/i/status/2132488953936937029"},"reply_to":"https://x.com/i/status/2132488955790582067","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > eights &amp;amp; specialist drafters on Hugging Face:
 > https://t.co/isENFhQbPu
 > Shoutout to community contributors @Blackwellboy, @heavensea, and @boxabirds!
+
+**Reply to** · <https://x.com/i/status/2132488955790582067>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -272912,14 +272914,50 @@
 
 **Links** · <https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121> · <https://t.co/isENFhQbPu>
 
+### [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488955790582067>) · Reply context for [@AldriseAI](<https://x.com/i/status/2132488957472416050>)
+
+<!-- radar-text reply_post.text -->
+> Built for real 150K+ coding &amp;amp; vision sessions (263–290 tok/s live @ 154K ctx, ~40 ms warm TTFT, 200 ms GPU vision, /v1/messages).
+> Pure C++17 / CUDA 13 · Apache-2.0:
+> https://t.co/J1MS09D7QP
+> Technical paper:
+> https://t.co/pwhg6wtQw3
+
+**Reply to** · <https://x.com/i/status/2132488953936937029>
+
+**GitHub - Aldrise/aldrise-qwen4-spark**
+
+<!-- radar-text reply_post.link_card.description -->
+> Contribute to Aldrise/aldrise-qwen4-spark development by creating an account on GitHub.
+
+**Links** · <https://aldrise.com/releases/v8-0/> · <https://github.com/Aldrise/aldrise-qwen4-spark> · <https://t.co/J1MS09D7QP> · <https://t.co/pwhg6wtQw3>
+
+#### [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488953936937029>) · Reply context for [@AldriseAI](<https://x.com/i/status/2132488955790582067>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> The secret behind the decode jump:
+> We ditched the single generic draft model. V8 keeps multiple specialist drafters (C++, Web, Python, Prose, Go) hot in memory (+381 MB each), auto-switches in 0 ms per turn, and pairs them with a 3 MB SRAM proposer running in 0.34 ms.
+
+**Reply to** · <https://x.com/i/status/2132488951554326922>
+
+##### [@AldriseAI · 2026-12-14T14:52:40+00:00](<https://x.com/i/status/2132488951554326922>) · Reply context for [@AldriseAI](<https://x.com/i/status/2132488953936937029>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> How we broke 15,300+ tok/s cold prefill on a 273 GB/s desktop box:
+> We rebuilt prefill around 8,192-token macro CUDA Graphs on GB10's 4-bit/8-bit Tensor Cores — cutting 128K cold prefill nearly in half (15.0s → 8.6s) and reading 1M tokens cold at 11,396 tok/s (~89s).
+
+**Reply to** · <https://x.com/i/status/2132488948438257958> · shown elsewhere
+
 ## [@AldriseAI · 2026-12-14T14:54:23+00:00](<https://x.com/i/status/2132489384779714984>)
 
-<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","links":["https://t.co/xGxkQc0xY4","https://x.com/AldriseAI/status/2132488948438257958"],"post_id":"2132489384779714984","post_url":"https://x.com/i/status/2132489384779714984","posted_at":"2026-12-14T14:54:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"original","links":["https://t.co/XwZHIdh41E"],"media":[{"height":1800,"id":"2132488877944283136","type":"photo","url":"https://pbs.twimg.com/media/HZgfVglXIAA8dGp.jpg","width":3200},{"height":1800,"id":"2132488907476316161","type":"photo","url":"https://pbs.twimg.com/media/HZgfXOmWMAEFbu-.jpg","width":3200}],"post_id":"2132488948438257958","post_url":"https://x.com/i/status/2132488948438257958","posted_at":"2026-12-14T14:52:39+00:00"},"quotes":"https://x.com/i/status/2132488948438257958","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"repost","links":["https://t.co/xGxkQc0xY4","https://x.com/AldriseAI/status/2132488948438257958"],"post_id":"2132489384779714984","post_url":"https://x.com/i/status/2132489384779714984","posted_at":"2026-12-14T14:54:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AldriseAI","id":"2128717316787437568","name":"Aldrise"},"kind":"original","links":["https://t.co/XwZHIdh41E"],"media":[{"height":1800,"id":"2132488877944283136","type":"photo","url":"https://pbs.twimg.com/media/HZgfVglXIAA8dGp.jpg","width":3200},{"height":1800,"id":"2132488907476316161","type":"photo","url":"https://pbs.twimg.com/media/HZgfXOmWMAEFbu-.jpg","width":3200}],"post_id":"2132488948438257958","post_url":"https://x.com/i/status/2132488948438257958","posted_at":"2026-12-14T14:52:39+00:00"},"quotes":"https://x.com/i/status/2132488948438257958","reply_context":"archived","reply_to":"https://x.com/i/status/2132486175990612333","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy @ajaeger74 It just got more insane!!! Cant wait to see you work your magic on it!
 >
 > https://t.co/xGxkQc0xY4
+
+**Reply to** · <https://x.com/i/status/2132486175990612333> · archived separately
 
 **Quote** · <https://x.com/i/status/2132488948438257958>
 
@@ -272951,12 +272989,14 @@
 
 ## [@RobertJALA · 2026-12-14T14:55:08+00:00](<https://x.com/i/status/2132489574266122646>)
 
-<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["https://t.co/N7CcEhF5Wd","https://x.com/RobertJALA/status/2132488027343626724"],"post_id":"2132489574266122646","post_url":"https://x.com/i/status/2132489574266122646","posted_at":"2026-12-14T14:55:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"original","links":["http://aldrise.com/releases/v8-0/","http://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/rdh2ac1pLt","https://t.co/z4DQYe8KOa"],"media":[{"height":1800,"id":"2132487888956715008","type":"photo","url":"https://pbs.twimg.com/media/HZgeb8UWcAA0yCx.jpg","width":3200},{"height":1800,"id":"2132487929377226752","type":"photo","url":"https://pbs.twimg.com/media/HZgeeS5WgAA03aT.jpg","width":3200}],"post_id":"2132488027343626724","post_url":"https://x.com/i/status/2132488027343626724","posted_at":"2026-12-14T14:49:00+00:00"},"quotes":"https://x.com/i/status/2132488027343626724","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["https://t.co/N7CcEhF5Wd","https://x.com/RobertJALA/status/2132488027343626724"],"post_id":"2132489574266122646","post_url":"https://x.com/i/status/2132489574266122646","posted_at":"2026-12-14T14:55:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"original","links":["http://aldrise.com/releases/v8-0/","http://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/rdh2ac1pLt","https://t.co/z4DQYe8KOa"],"media":[{"height":1800,"id":"2132487888956715008","type":"photo","url":"https://pbs.twimg.com/media/HZgeb8UWcAA0yCx.jpg","width":3200},{"height":1800,"id":"2132487929377226752","type":"photo","url":"https://pbs.twimg.com/media/HZgeeS5WgAA03aT.jpg","width":3200}],"post_id":"2132488027343626724","post_url":"https://x.com/i/status/2132488027343626724","posted_at":"2026-12-14T14:49:00+00:00"},"quotes":"https://x.com/i/status/2132488027343626724","reply_context":"archived","reply_to":"https://x.com/i/status/2132484775990731233","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy @AldriseAI @jovan_kis @benthecarman THE TIME IS NOW!&#32;
 >
 > https://t.co/N7CcEhF5Wd
+
+**Reply to** · <https://x.com/i/status/2132484775990731233> · archived separately
 
 **Quote** · <https://x.com/i/status/2132488027343626724>
 
