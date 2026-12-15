@@ -274837,6 +274837,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE?format=png&amp;name=orig>)
 
+## [@MehdiTheBeard · 2026-12-15T15:14:30+00:00](<https://x.com/i/status/2132856834792861704>)
+
+<!-- radar-post {"author":{"handle":"MehdiTheBeard","id":"1551063715","name":"Mehdi El-Amine"},"kind":"repost","post_id":"2132856834792861704","post_url":"https://x.com/i/status/2132856834792861704","posted_at":"2026-12-15T15:14:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This framing is helpful for me: Loss of control is a terrifying risk, and we need ongoing investment in controls &amp; alignment solutions today, even larger in magnitude than what we currently have. But at the same time, the more immediate and more likely risk is damage from agents in the hands of bad actors, especially in cyber.
+
+**Quote** · <https://x.com/i/status/2131477896707362877> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@MackenZ_arnold · 2026-12-15T15:21:25+00:00](<https://x.com/i/status/2132858573503844651>)
 
 <!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2132858573503844651","post_url":"https://x.com/i/status/2132858573503844651","posted_at":"2026-12-15T15:21:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132626752606548027","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -274867,6 +274878,33 @@
 **Quote** · <https://x.com/i/status/2132626752606548027> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@alexolegimas · 2026-12-15T15:37:29+00:00](<https://x.com/i/status/2132862616380825996>)
+
+<!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","links":["https://ai.google/static/documents/AIinScience2.0.pdf","https://t.co/quaHL5B5ZX"],"media":[{"height":1414,"id":"2132861228447887360","type":"photo","url":"https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png","width":1226}],"post_id":"2132862616380825996","post_url":"https://x.com/i/status/2132862616380825996","posted_at":"2026-12-15T15:37:29+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Today we are releasing new findings from our AI in Science work, now including 1 mil Gemini interactions, 185k Antigravity trajectories, 22,000 specialized AI models and tools, and 2 surveys totaling 1,600 scientists. This was co-led with the amazing @m_codreanu and @JMateosGarcia and an incredible team across @GoogleDeepMind and Google.&#32;
+>
+> — We can see AI now touches almost all scientific subfields, though adoption varies widely. CS and Math have about 3x tasks touched by AI than Pharmacology. The type of AI tools used is also different across fields with specialized AI, agents and chatbots remaining complementary.
+>
+> — We also find almost two-thirds of AI using scientists say they can now pursue questions they considered impractical or impossible before. This is evidence AI is not just a GPT, but an IMI: an invention in the method of invention.
+>
+> — We are already seeing signs of a completely new type of scientist emerging. About 12% of Antigravity trajectories call specialized AI tools from our inventory *automatically*. These are early glimpses of a new AI scientist: a human directing AI orchestrators that plans experiments, calls (or even help build) specialized tools, and interprets results in its own.
+>
+> There’s more granular data, a “scooping” survey experiment, questions about peer review and policy interventions, all here.&#32;&#32;
+>
+> https://t.co/quaHL5B5ZX
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://ai.google/static/documents/AIinScience2.0.pdf> · <https://t.co/quaHL5B5ZX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlx_KTW8AAD4eD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZlx_KTW8AAD4eD?format=png&amp;name=orig>)
 
 ## [@Jackywine · 2026-12-15T15:40:34+00:00](<https://x.com/i/status/2132863392381829585>)
 
