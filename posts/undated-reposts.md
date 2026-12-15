@@ -232036,7 +232036,7 @@
 
 ## [@LeRoyDesCimes · 2026-11-29T03:59:51+00:00](<https://x.com/i/status/2126888845895712808>)
 
-<!-- radar-post {"author":{"handle":"LeRoyDesCimes","id":"1246754469741805568","name":"Louise 🔸 (Inkhaven 🪶)"},"kind":"repost","post_id":"2126888845895712808","post_url":"https://x.com/i/status/2126888845895712808","posted_at":"2026-11-29T03:59:51+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"LeRoyDesCimes","id":"1246754469741805568","name":"Louise 🔸"},"kind":"repost","post_id":"2126888845895712808","post_url":"https://x.com/i/status/2126888845895712808","posted_at":"2026-11-29T03:59:51+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > "doomer" was a terrible name to reclaim and the defeatism I see in many short-timelines predictors makes me want to shake them until their marbles get rearranged
@@ -273940,6 +273940,37 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhfaIKa8AEvQTa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhfaIKa8AEvQTa.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZhfaIKa8AEvQTa?format=jpg&amp;name=orig>)
+
+## [@ChenWainuo · 2026-12-14T19:49:18+00:00](<https://x.com/i/status/2132563600883765457>)
+
+<!-- radar-post {"author":{"handle":"ChenWainuo","id":"959329680783425536","name":"wainuo"},"kind":"repost","links":["http://truetok.dev","https://t.co/KqCY8NnV5K","https://t.co/rQUIwi3nf7","https://truetok.dev"],"media":[{"height":1240,"id":"2132563402157613056","type":"photo","url":"https://pbs.twimg.com/media/HZhjHY6aYAALKUJ.jpg","width":2360},{"height":1240,"id":"2132563427436691456","type":"photo","url":"https://pbs.twimg.com/media/HZhjI3FagAAdd09.jpg","width":2360}],"post_id":"2132563600883765457","post_url":"https://x.com/i/status/2132563600883765457","posted_at":"2026-12-14T19:49:18+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> While working on qwen4_fast last week, we realized nobody could actually compare the dozens of Qwen4-35B-A3B CUDA kernels popping up on X — different GPUs, different prompts, cherry-picked tok/s, and certainly no real quality checks.
+>
+> So we put together https://t.co/rQUIwi3nf7.
+>
+> Same reference GPUs (RTX 5090 &amp; RTX 3090).
+> &#32;
+> Same 7 deterministic suites (coding, tools, 128K context, math/STEM, everyday writing, C=4 concurrency).
+>
+> 23 verified runs across 14 engines — Basalt, QEngine, Strata, qwen4_fast, Perence, Quasar, qwengine, tqLLM, ExLlamaV3, HyperQwen, Betelgeuse, llama.cpp, Ollama, KoboldCpp.
+>
+> If you think we missed your kernel, submit your repo on https://t.co/KqCY8NnV5K and we'll bench it!
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <http://truetok.dev> · <https://t.co/KqCY8NnV5K> · <https://t.co/rQUIwi3nf7> · <https://truetok.dev>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhjHY6aYAALKUJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhjHY6aYAALKUJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhjHY6aYAALKUJ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZhjI3FagAAdd09?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhjI3FagAAdd09.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhjI3FagAAdd09?format=jpg&amp;name=orig>)
 
 ## [@garrytan · 2026-12-14T20:11:11+00:00](<https://x.com/i/status/2132569109779124531>)
 
