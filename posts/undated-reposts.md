@@ -274900,6 +274900,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkDbDjaUAAIzVn?format=jpg&amp;name=orig>)
 
+## [@suwakopro · 2026-12-15T07:57:40+00:00](<https://x.com/i/status/2132746902257144179>)
+
+<!-- radar-post {"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"repost","post_id":"2132746902257144179","post_url":"https://x.com/i/status/2132746902257144179","posted_at":"2026-12-15T07:57:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"original","post_id":"2104107885638914071","post_url":"https://x.com/i/status/2104107885638914071","posted_at":"2026-09-27T07:16:27+00:00"},"quotes":"https://x.com/i/status/2104107885638914071","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 这两天因为6.3astra又看到了绘圈的节奏，这么说吧，主流美术基本上是分成两个部分的，整体的市场逻辑是完全不同的。
+>
+> 首先是商业美术市场，这个市场比拼的是效率，你的美术作品好看，生产效率高，就是能够在市场竞争中取胜，这个领域也是用ai最狠的。
+>
+> 绘圈是第二种市场，这个市场贩卖的是绘画表演，而不是作品。实际上，按照市场公允的价格，你没有办法说服消费者以几百上千倍的价格去买一个作品的。这时候，就需要营销里面的讲故事了，这个其实和宗教类似，或者和饭圈，还有之前的那个主理人差不多，他的核心就是因为要讲故事，来包装自己的产品卖高价，所以说为什么能在绘圈出头的主要都是营销大师，如果你画画好，但是你不擅长营销，你是很难在这个圈子出人头地的。这里面抵制ai就很好理解了，我买你这个画，就是看你老老实实苦修，就像我给和尚上供，是因为我相信和尚老老实实吃素，这时候，如果画师用了ai，这就像是我看到了和尚吃肉，顿时就感觉信仰破灭了。
+>
+> 这也是为啥很多人对绘圈很不满的原因，因为绘圈实际上是一个贩卖绘画表演的地方，但是你要的是作品，这时候画师的表演对你毫无价值，你就会觉得画太贵了。同时，你看到画师搞那么多规矩，实际上有点类似服从性测试，你可以理解为寺庙里那么多规矩，饭圈里那么多规矩，咖啡主理人那么多规矩一样。这是一种筛选和增加信仰虔诚性的手段。你不满是你被筛出去了
+>
+> 作为消费者，最重要的是知道你需要的是哪个市场，不同的市场对ai的态度也不同
+
+**Quote** · <https://x.com/i/status/2104107885638914071>
+
+**Reposted by** @dotey · repost time unknown
+
+### [@suwakopro · 2026-09-27T07:16:27+00:00](<https://x.com/i/status/2104107885638914071>) · Quoted by [@suwakopro](<https://x.com/i/status/2132746902257144179>)
+
+<!-- radar-text quote_post.text -->
+> 不知道为啥今天又能刷到绘圈的破事，绘圈基本都是粉丝经济，相比之下就比较狂热，一般真正的大佬都不会混绘圈的。
+>
+> 但一般来说，看画师水平，看人体结构，看动态，看藏色，看构成。全身比半身显水平，衣服比脸显水平，背景比眼睛显水平
+
 ## [@HumanHarlan · 2026-12-15T08:11:06+00:00](<https://x.com/i/status/2132750280387371232>)
 
 <!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://ai-protests.com/","https://t.co/42gGdHpa1M","https://t.co/BgcaTAaRsP"],"media":[{"height":939,"id":"2132750109729546240","type":"photo","url":"https://pbs.twimg.com/media/HZkM7M0a4AADWuZ.jpg","width":1670}],"post_id":"2132750280387371232","post_url":"https://x.com/i/status/2132750280387371232","posted_at":"2026-12-15T08:11:06+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -274918,6 +274944,123 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=orig>)
+
+## [@yetone · 2026-12-15T09:55:08+00:00](<https://x.com/i/status/2132776462126133535>)
+
+<!-- radar-post {"author":{"handle":"yetone","id":"147786784","name":"yetone"},"kind":"repost","post_id":"2132776462126133535","post_url":"https://x.com/i/status/2132776462126133535","posted_at":"2026-12-15T09:55:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xizhe_chan","id":"1931360303092228096","name":"Owen Chen"},"kind":"quote","media":[{"height":1094,"id":"2132717178663370752","type":"photo","url":"https://pbs.twimg.com/media/HZju-XCagAAYtyW.jpg","width":1098},{"height":536,"id":"2132720086498840576","type":"photo","url":"https://pbs.twimg.com/media/HZjxnnkakAAFEss.jpg","width":944}],"post_id":"2132721184768925814","post_url":"https://x.com/i/status/2132721184768925814","posted_at":"2026-12-15T06:15:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xizhe_chan","id":"1931360303092228096","name":"Owen Chen"},"kind":"quote","post_id":"2132708931848032665","post_url":"https://x.com/i/status/2132708931848032665","posted_at":"2026-12-15T05:26:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"imsongshu","id":"1334214626473480193","name":"SongShu Blink👀"},"kind":"quote","post_id":"2132690329199640759","post_url":"https://x.com/i/status/2132690329199640759","posted_at":"2026-12-15T04:12:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132557293476823050"},"quotes":"https://x.com/i/status/2132690329199640759"},"quotes":"https://x.com/i/status/2132708931848032665"},"quotes":"https://x.com/i/status/2132721184768925814","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 再次重申一下， Sky 这个团队的核心成员以前是在 Apple做快捷指令 Shortcuts 的，所以 OpenAI 收购了这个团队之后，真正的在 all in Computer Use 呀。这也解答了我昨天晚上的疑问，为什么 OpenAI 这一年多以来的产品一直都在把电脑当手机来用？就是因为他们收购了一个在原始时代就开始做 Computer Use 的团队，所以只能 all in Computer Use。
+
+**Quote** · <https://x.com/i/status/2132721184768925814>
+
+**Reposted by** @dotey · repost time unknown
+
+### [@xizhe_chan · 2026-12-15T06:15:29+00:00](<https://x.com/i/status/2132721184768925814>) · Quoted by [@yetone](<https://x.com/i/status/2132776462126133535>)
+
+<!-- radar-text quote_post.text -->
+> 原来 SkyDive，是 OpenAI 靠收购团队得到的。
+>
+> 2025 年 10 月 23 日，OpenAI 收购了 Sky ，团队加入 OpenAI。
+>
+> Sky 做的是一款能够理解屏幕内容、通过自然语言操作 Mac 的 AI 助手。
+>
+> 一年多后，Skydive 正式问世，主导开发的正是 Sky 的创始人 Ari Weinstein。
+>
+> 更有意思的是，这哥们儿上一次创业做的是手机自动化应用 Workflow，2017 年卖给苹果，后来变成了我们今天熟悉的「快捷指令」。
+>
+> 两次创业，一次卖给苹果，一次卖给 OpenAI。
+>
+> AI 时代的 Founder，拿到的大结果根本不是公司上市，而是被 OpenAI 收购——或者换一种说法，加入 OpenAI。
+>
+> 你自己办公司融到的钱，都不如 OpenAI 给你发的工资高。
+>
+> 这又总结出两个很有趣的结论：
+>
+> 1. 大厂收购你，看上的不是你的公司，而是你的团队。
+> 2. 创业的终点不是 IPO，而是加入大厂。
+>
+> 我想当老板，你却只想把我招进来当员工 😅
+
+**Quote** · <https://x.com/i/status/2132708931848032665>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZju-XCagAAYtyW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZju-XCagAAYtyW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZju-XCagAAYtyW?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZjxnnkakAAFEss?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjxnnkakAAFEss.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjxnnkakAAFEss?format=jpg&amp;name=orig>)
+
+#### [@xizhe_chan · 2026-12-15T05:26:47+00:00](<https://x.com/i/status/2132708931848032665>) · Quoted by [@xizhe_chan](<https://x.com/i/status/2132721184768925814>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> ChatGPT Skydive 发布之后，我看到了几点趋势：
+>
+> 一、交互和设备的变化
+>
+> 1. 贾维斯时代降临。人机交互的方式变了，键盘、鼠标将被淘汰。
+>
+> 2. 苹果 Siri 团队应该全员下岗：贾维斯没有出生在苹果，反而出生在了 OpenAI。
+>
+> 3. AI 将革新操作系统，甚至端侧硬件。未来会看到 OpenAI-OS 和 OpenAI-Phone。
+>
+> 二、行业格局：大厂通吃，应用层死绝
+>
+> 4. 基模厂商正在从底层能力提供者，变成全套打包服务的提供商，撑起整个生态，从卖服务变成卖生态的巨无霸。
+>
+> 5. 大厂「下场」的定义变了：互联网时代是成立一个业务部门，现在只是一次功能更新。
+>
+> 6. 生产力层面的 AI Application Startup 被宣告死亡。你的公司只是 OpenAI 模型迭代时的一个Feature（功能），最好的结局是被 OpenAI 收购，否则就是大厂产品经理周会上的一次更新汇报。
+>
+> 7. Application 创业彻底变成 to VC （没有toC，没有toB），赌的就是大厂更新迭代慢一些。
+>
+> 三、大厂在争授权，授权另一面是用户隐私
+>
+> 8. 用户授权成为大厂争夺的下一个重点。从 Codex 需要你 approve，到现在完全操作你的电脑，大厂已经毫不在意。
+>
+> 9. Personal agent 也在抢权限，通用 agent 最终会 personal agent 化。
+>
+> 9. API 不再是障碍，MCP 也不是必要的，AI 已经可以从封闭生态里提取全部数据。
+>
+> 10. AI 本身会变成最封闭的生态。
+>
+> 11. 用户隐私的风险正在被忽视。过去 OpenAI 尽力避免接触用户隐私、做风险隔离，现在完全无所顾忌。
+>
+> 12. 这类功能风险极大，天然给黑客送上了权限。用户授权越高，风险越大，AI security 会越来越重要。
+>
+> 大家还能想到什么其他的？
+
+**Quote** · <https://x.com/i/status/2132690329199640759>
+
+##### [@imsongshu · 2026-12-15T04:12:52+00:00](<https://x.com/i/status/2132690329199640759>) · Quoted by [@xizhe_chan](<https://x.com/i/status/2132708931848032665>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 钢铁侠里的贾维斯真的要来了！
+>
+> 看完 OpenAI 发布的 Skydive 宣传片，第一次如此强烈地感受到，科幻电影里的世界正在成为现实。
+>
+> 你只需要开口说话，AI 就能实时操作你的电脑，调用各种软件，帮你完成任务。
+>
+> 这背后的想象空间太大了。
+>
+> 1人类不再需要学习如何使用软件。 过去花几个月学习 Excel、Photoshop，现在只需要告诉 AI 你想要什么。人类使用软件的门槛正在被彻底打破。
+>
+> 2每个人都将拥有自己的贾维斯。 它了解你的工作、生活、习惯，拥有操作设备的权限，24 小时为你工作。一个人就是一支团队，超级个体时代真的要来了。
+>
+> 3手机和电脑的形态都将被改写。 当语音和视觉成为主要的人机交互方式，我们还有多大必要使用鼠标、键盘和触摸屏？AI 眼镜、AI 耳机的想象空间一下子打开了。
+>
+> 再往后想，未来的手机和电脑会是什么形态？
+>
+> AI 眼镜、AI 耳机，甚至一个随身携带的小型设备，都有机会成为下一代计算入口。
+>
+> 小时候看《钢铁侠》，觉得最酷的是那套战甲。
+>
+> 现在回头看，贾维斯才是最大的想象空间。
+
+**Quote** · <https://x.com/i/status/2132557293476823050> · archived separately
 
 ## [@mattyglesias · 2026-12-15T11:11:05+00:00](<https://x.com/i/status/2132795574563021114>)
 
@@ -274961,6 +275104,64 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE?format=png&amp;name=orig>)
+
+## [@hidecloud · 2026-12-15T12:00:11+00:00](<https://x.com/i/status/2132807930919755833>)
+
+<!-- radar-post {"author":{"handle":"hidecloud","id":"754333","name":"hidecloud"},"kind":"repost","post_id":"2132807930919755833","post_url":"https://x.com/i/status/2132807930919755833","posted_at":"2026-12-15T12:00:11+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Nothing says AI Twitter quite like ten “OpenSkydive” repos shipping within 12 hours of launch.
+>
+> OpenAI spends a year co-designing a native video-and-audio streaming model and real-time inference stack to kill the turn-based computer-use loop. Overnight, people wire up speech-to-text, screenshots, and a floating orb and call it open-source Skydive.
+>
+> They copied the UI while sprinting in the opposite direction of the actual technical trend.
+>
+> Please stop slapping “Open” in front of every launch. Sit down and understand how a technology works before trying to imitate it.
+
+**Reposted by** @dotey · repost time unknown
+
+## [@jefflijun · 2026-12-15T13:43:39+00:00](<https://x.com/i/status/2132833973105574381>)
+
+<!-- radar-post {"author":{"handle":"jefflijun","id":"75947931","name":"Jeff Li"},"kind":"repost","links":["https://t.co/hriCoCMwVE"],"media":[{"height":656,"id":"2132833969393532928","type":"photo","url":"https://pbs.twimg.com/media/HZlZMeaWgAA1p1j.jpg","width":1280}],"post_id":"2132833973105574381","post_url":"https://x.com/i/status/2132833973105574381","posted_at":"2026-12-15T13:43:39+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> AI王座周期模型 https://t.co/hriCoCMwVE
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/hriCoCMwVE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j?format=jpg&amp;name=orig>)
+
+## [@JeremiahDJohns · 2026-12-15T14:47:00+00:00](<https://x.com/i/status/2132849912547308008>)
+
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","post_id":"2132849912547308008","post_url":"https://x.com/i/status/2132849912547308008","posted_at":"2026-12-15T14:47:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Sean_Butler1","id":"29525459","name":"Sean Butler"},"kind":"original","links":["https://t.co/89kHZcetfZ"],"media":[{"height":1118,"id":"2132787188211326976","type":"photo","url":"https://pbs.twimg.com/media/HZkupc7XIAA6es-.jpg","width":1434}],"post_id":"2132802349202567459","post_url":"https://x.com/i/status/2132802349202567459","posted_at":"2026-12-15T11:38:00+00:00"},"quotes":"https://x.com/i/status/2132802349202567459","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Good move from Hochul. Installing modern gates and cracking down on fare evaders is the easiest way to stop subway crime.
+
+**Quote** · <https://x.com/i/status/2132802349202567459>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@Sean_Butler1 · 2026-12-15T11:38:00+00:00](<https://x.com/i/status/2132802349202567459>) · Quoted by [@JeremiahDJohns](<https://x.com/i/status/2132849912547308008>)
+
+<!-- radar-text quote_post.text -->
+> NEW: @GovKathyHochul is committing $350 million to expand the MTA's overhaul of turnstiles with modern fare gates to 50 more stations - 200 in all by decade's end.
+>
+> In city after city these gates reduce fare evasion AND crime. Bringing them to NYC just makes sense. https://t.co/89kHZcetfZ
+
+**Links** · <https://t.co/89kHZcetfZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZkupc7XIAA6es-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkupc7XIAA6es-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZkupc7XIAA6es-?format=jpg&amp;name=orig>)
 
 ## [@MehdiTheBeard · 2026-12-15T15:14:30+00:00](<https://x.com/i/status/2132856834792861704>)
 
@@ -275077,6 +275278,25 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@tobias_haeberli · 2026-12-15T17:50:32+00:00](<https://x.com/i/status/2132896101124743315>)
+
+<!-- radar-post {"author":{"handle":"tobias_haeberli","id":"1464270106696032257","name":"Tobias"},"kind":"repost","links":["https://t.co/bIW7UiItTQ"],"media":[{"height":1102,"id":"2132895996845678592","type":"photo","url":"https://pbs.twimg.com/media/HZmRm8rW4AACTu2.jpg","width":1428}],"post_id":"2132896101124743315","post_url":"https://x.com/i/status/2132896101124743315","posted_at":"2026-12-15T17:50:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> His remarks from a talk at Oxford in May 2026, which he then decided to publish in his newsletter, don’t strike me as particularly flippant... https://t.co/bIW7UiItTQ
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/bIW7UiItTQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmRm8rW4AACTu2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmRm8rW4AACTu2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmRm8rW4AACTu2?format=jpg&amp;name=orig>)
+
 ## [@ElencticAI · 2026-12-15T17:56:43+00:00](<https://x.com/i/status/2132897656330666489>)
 
 <!-- radar-post {"author":{"handle":"ElencticAI","id":"1976345306091720704","name":"Rob Reich"},"kind":"repost","link_card":{"title":"AI Governance Lab - Policy Fellow, Stanford Law School","url":"https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981"},"links":["https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981","https://t.co/5134pVZWN1?"],"post_id":"2132897656330666489","post_url":"https://x.com/i/status/2132897656330666489","posted_at":"2026-12-15T17:56:43+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -275092,6 +275312,64 @@
 > Plan and administer both academic and research programs and services. Interpret principles and concepts generated by faculty, develop ideas and options for faculty review and decision, and then...
 
 **Links** · <https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201981> · <https://t.co/5134pVZWN1?>
+
+## [@morluto · 2026-12-15T18:33:19+00:00](<https://x.com/i/status/2132906867282346313>)
+
+<!-- radar-post {"author":{"handle":"morluto","id":"2032890976533098498","name":"morluto"},"kind":"repost","media":[{"height":610,"id":"2132904762698027008","type":"photo","url":"https://pbs.twimg.com/media/HZmZlMBa0AAXtRT.jpg","width":986},{"height":680,"id":"2132906576428376064","type":"photo","url":"https://pbs.twimg.com/media/HZmbOwsboAAMg1w.jpg","width":986}],"post_id":"2132906867282346313","post_url":"https://x.com/i/status/2132906867282346313","posted_at":"2026-12-15T18:33:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"quote","post_id":"2132844430298382748","post_url":"https://x.com/i/status/2132844430298382748","posted_at":"2026-12-15T14:25:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"quote","media":[{"height":964,"id":"2129682189050892288","type":"photo","url":"https://pbs.twimg.com/media/HY4mqtra0AA3m8t.jpg","width":1320}],"post_id":"2129682191873646728","post_url":"https://x.com/i/status/2129682191873646728","posted_at":"2026-12-06T20:59:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mvanhorn","id":"6238012","name":"Matt Van Horn"},"kind":"original","media":[{"height":1094,"id":"2125295570332078080","type":"photo","url":"https://pbs.twimg.com/media/HX6RD5ha0AAE-oA.jpg","width":1462}],"post_id":"2125296382907154751","post_url":"https://x.com/i/status/2125296382907154751","posted_at":"2026-11-24T18:31:58+00:00"},"quotes":"https://x.com/i/status/2125296382907154751"},"quotes":"https://x.com/i/status/2129682191873646728"},"quotes":"https://x.com/i/status/2132844430298382748","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> so REA hit 500k stars today - and I cannot thank you enough for your support
+>
+> Growing up, many of us were told that coding is magic
+> Now, everyone is a magician
+>
+> The next act is yours.
+> So what will you build?
+
+**Quote** · <https://x.com/i/status/2132844430298382748>
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmZlMBa0AAXtRT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmZlMBa0AAXtRT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmZlMBa0AAXtRT?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZmbOwsboAAMg1w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmbOwsboAAMg1w.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmbOwsboAAMg1w?format=jpg&amp;name=orig>)
+
+### [@mvanhorn · 2026-12-15T14:25:13+00:00](<https://x.com/i/status/2132844430298382748>) · Quoted by [@morluto](<https://x.com/i/status/2132906867282346313>)
+
+<!-- radar-text quote_post.text -->
+> REA has hit 500k Github stars on my predicted date! TODAY! HOLY CRAP. CONGRATS @morluto and @reatools team! WHAT WILL YOU BUILD?!! *my updated predicted date.  The biggest software project ever on GitHub.
+
+**Quote** · <https://x.com/i/status/2129682191873646728>
+
+#### [@mvanhorn · 2026-12-06T20:59:36+00:00](<https://x.com/i/status/2129682191873646728>) · Quoted by [@mvanhorn](<https://x.com/i/status/2132844430298382748>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Update: Reverse Engineer Anything is now on track to hit 500k GitHub stars by Tues December 15th, 6 days ahead of my December 21st call. It's at 491,293 right now (only 8,707 left) after adding 8,786 in the last 7 days. Most viral repos fall off a cliff by week 8. @morluto and @reatools are still pulling 1,200+ stars a day. Hold this pace and it could even cross Monday the 14th.
+
+**Quote** · <https://x.com/i/status/2125296382907154751>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY4mqtra0AA3m8t?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY4mqtra0AA3m8t.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY4mqtra0AA3m8t?format=jpg&amp;name=orig>)
+
+##### [@mvanhorn · 2026-11-24T18:31:58+00:00](<https://x.com/i/status/2125296382907154751>) · Quoted by [@mvanhorn](<https://x.com/i/status/2129682191873646728>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> Reverse Engineer Anything will hit 500k GitHub stars by December 21st.  That's absolutely INSANE.  Congrats @morluto and @reatools on the biggest GitHub eng product of all time.  And still I feel like no one talks about his big of a movement this is going to be.. it's not about reverse engineering GTA.  This is about new primitive building blocks for new products we haven't even thought of yet.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA?format=jpg&amp;name=orig>)
 
 ## [@AndyMasley · 2026-12-15T18:49:57+00:00](<https://x.com/i/status/2132911053638164766>)
 
