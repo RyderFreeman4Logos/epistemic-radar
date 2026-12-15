@@ -146,17 +146,36 @@ publisher keeps the previously committed files. Earlier DA09 reports remain
 readable at their pinned Git commits. Historical DA09 data remains in Git
 history after the switch to `posts/`.
 
-## Offline reply context
+## Reply and quote context
 
 The compact publisher uses `--reply-store` in the private sibling directory
 `~/.local/state/epistemic-radar/replies/`. Keep this directory with the
 collector archive when backing it up. Keep it outside the Git checkout.
-The read-only resolver follows known parent edges, checks local Fx observation
-IDs against the requested status and verifies the bytes against their CAS
-digests. New lookups are bounded to 96 IDs or five seconds per run. Misses
-are eligible again after six hours. The small `references.json` index retains
-successful digest/size pairs across exports. A damaged referenced blob fails
-the export before publication. No additional network poller is needed.
+The resolver reads verified timeline pages, then the latest exact Fx status
+observations via indexed, read-only SQLite queries. It checks every retained
+digest, byte count, status ID and public author. A corrupt retained blob
+stops publication. New local lookups are limited to 4,096 IDs or 12 seconds
+per run. Misses become eligible again after six hours. Check
+`references.json` for successful digest and size pairs, deferred lookups,
+author conflicts, and the next allowed public request. A linked preview may
+already have text while missing its own ancestors.
+
+The production publisher enables `--fetch-context` within its existing lock.
+Manual replay stays offline by default. The public resolver uses only numeric
+linked IDs, sends no credentials and follows no redirects. It skips queued,
+collecting, retrying and blocked producer jobs. The limit per run is six
+single-status requests in a 32 second window, at least four seconds apart.
+Retry-After, service cooldowns and individual backoff persist between runs.
+No alternate endpoint is tried after refusal. Newly recovered public status
+responses are kept under `ancestors/<sha256>` in the private reply store.
+They can only be included along reachable edges, even for a watched author.
+More remote hops wait for subsequent runs. No extra daemon runs, and the
+resolver never writes to the timeline database.
+
+Both compact replay and the local reader follow replies and quotes through
+20 hops by default. Set `RADAR_CONTEXT_DEPTH` for the publisher or pass
+`--context-depth` to replay. Values 0 through 64 are valid. Depth zero keeps
+the roots and their links. The local reader uses `--depth` independently.
 
 Explicitly recovered public Fx status responses go in `pins/<sha256>.json`
 under this directory, with the digest computed over the exact response bytes.
@@ -168,7 +187,6 @@ replay checkpoint excludes these inputs. Changes to the approved actor set
 or start dates invalidate that checkpoint. The original responses, cursors
 and previous Git revisions remain intact.
 
-Read a chain locally with `python3 -m tools.reply_chain URL --posts posts`.
-A missing ancestor returns 1. Cycles, repeated bodies with the same ID,
-invalid metadata and checksum failures are errors. Follow links beyond the
-32-level Markdown embedding limit when another dated or quoted copy exists.
+Use the [conversation reader](reply-chain.md) to inspect a URL or archive day.
+A missing ancestor or cycle returns 1. A voluntary depth cutoff alone returns
+0 and marks the relevant edges. Invalid metadata or checksums return 2.

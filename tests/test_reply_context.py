@@ -66,7 +66,7 @@ class ReplyContextTest(unittest.TestCase):
             db.execute("INSERT INTO blobs VALUES(?,?)", (sha, len(raw)))
         return path
 
-    def export(self, rows, *, since="2026-11-27"):
+    def export(self, rows, *, since="2026-11-27", **options):
         raw = json.dumps({"code": 200, "results": rows}).encode()
         sha = replay.digest(raw)
         (self.root / "blobs" / sha).write_bytes(raw)
@@ -80,6 +80,7 @@ class ReplyContextTest(unittest.TestCase):
                 compact=True,
                 checkpoint=self.root / "checkpoint.gz",
                 reply_store=self.store,
+                **options,
             )
         return load(output)
 
@@ -257,3 +258,172 @@ class ReplyContextTest(unittest.TestCase):
         self.assertEqual(
             public_status(json.dumps({"code": 200, "tweet": row}).encode(), "33"), row
         )
+
+    def enable_queue(self):
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute(
+                "CREATE TABLE daily_capture_work(source_id PRIMARY KEY, state TEXT)"
+            )
+
+    def test_preview_can_itself_reply_quote_and_be_quoted_across_observations(self):
+        self.store_row(post("1", "95"))
+        self.store_row(post("2", "96", "1"))
+        self.store_row({**post("3", "97"), "quote": post("2", "96")})
+        self.store_row({**post("4", "98", "1"), "quote": post("3", "97")})
+        # A status that left the daily cache remains available from its CAS.
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("DELETE FROM daily_capture_cache")
+        result = self.export([{**post("5", "11", "1"), "quote": post("4", "98")}])
+        self.assertEqual(set(result), set("12345"))
+        self.assertEqual(result["4"]["reply_to"], replay.post_url("1"))
+        self.assertEqual(result["4"]["quotes"], replay.post_url("3"))
+        self.assertEqual(result["3"]["quotes"], replay.post_url("2"))
+        self.assertEqual(result["2"]["reply_to"], replay.post_url("1"))
+        self.assertEqual(result["5"]["reply_context"], "inline")
+
+    def test_recursive_scope_uses_shortest_path_and_keeps_both_inbound_edges(self):
+        self.store_row(post("4", "75", "3"))
+        self.store_row(post("3", "76", "2"))
+        self.store_row(post("2", "77", "1"))
+        self.store_row(post("1", "78"))
+        roots = [post("5", "11", "4"), post("6", "11", "3")]
+        result = self.export(roots, context_depth=2)
+        self.assertEqual(set(result), set("23456"))
+        self.assertEqual(result["4"]["reply_context"], "inline_elsewhere")
+        self.assertEqual(result["6"]["reply_context"], "inline")
+        self.assertEqual(result["3"]["reply_context"], "inline")
+        self.assertEqual(result["2"]["reply_to"], replay.post_url("1"))
+        self.assertEqual(set(self.export(roots, context_depth=0)), {"5", "6"})
+        self.assertEqual(set(self.export(roots)), set("123456"))
+
+    def test_twenty_hops_do_not_resolve_number_twenty_one(self):
+        from tools import reply_context
+
+        for uid in range(1, 22):
+            self.store_row(post(str(uid), "77", str(uid - 1) if uid > 1 else None))
+        with patch.object(
+            reply_context, "lookup", wraps=reply_context.lookup
+        ) as lookup:
+            result = self.export([post("22", "11", "21")])
+            self.assertEqual(lookup.call_count, 20)
+        self.assertEqual(set(result), {str(i) for i in range(2, 23)})
+        self.assertEqual(result["2"]["reply_to"], replay.post_url("1"))
+        self.assertEqual(
+            len(self.export([post("22", "11", "21")], context_depth=21)), 22
+        )
+        for bad in (True, -1, 65):
+            with self.assertRaises(ValueError):
+                self.export([], context_depth=bad)
+
+    def test_cross_page_quote_reaches_reply_and_pre_watch_pin_without_promoting_it(
+        self,
+    ):
+        self.store_row(dict(post("1", "11"), created_timestamp=1), pin=True)
+        pages = []
+        for rows in (
+            [post("2", "72", "1"), post("9", "99")],
+            [{**post("3", "11"), "quote": {"id": "2"}}],
+        ):
+            raw = json.dumps({"code": 200, "results": rows}).encode()
+            sha = replay.digest(raw)
+            (self.root / "blobs" / sha).write_bytes(raw)
+            pages.append(("11", sha, len(raw), "2026-11-27"))
+        out = self.root / "other"
+        with patch.object(replay, "read_pages", return_value=(pages, {})):
+            replay.run(
+                self.db, self.root / "keys", out, compact=True, reply_store=self.store
+            )
+        self.assertEqual(set(load(out)), set("123"))
+        self.assertEqual(
+            sum(
+                e["rows"]
+                for e in json.loads((out / "catalog.json").read_bytes())["days"]
+            ),
+            1,
+        )
+
+    def test_automatic_author_conflict_is_recorded_without_mixing_speakers(self):
+        self.store_row(post("2", "77", "1", "another author with longer text"))
+        rows = self.export(
+            [{**post("3", "11"), "quote": post("2", "22", text="prior")}]
+        )
+        self.assertEqual(rows["2"]["author"]["id"], "22")
+        self.assertEqual(rows["2"]["text"], "prior")
+        self.assertNotIn("reply_to", rows["2"])
+        self.assertEqual(
+            json.loads((self.store / "references.json").read_bytes())["conflicts"],
+            {"2": ["22", "77"]},
+        )
+
+    def test_public_fetch_caches_verified_bytes_and_expands_local_descendants(self):
+        self.enable_queue()
+        self.store_row(post("1", "77"))
+        remote = {**post("2", "11", "1"), "quote": post("9", "22", "1")}
+        raw = json.dumps({"code": 200, "status": remote}).encode()
+        roots = [post("3", "11", "2"), post("4", "11", "2")]
+        with patch(
+            "tools.context_fetch.fetch_status", return_value=(200, raw, 0)
+        ) as fetch:
+            self.assertEqual(set(self.export(roots)), {"3", "4"})
+            self.assertEqual(
+                set(self.export(roots, fetch_context=True, context_depth=0)), {"3", "4"}
+            )
+            fetch.assert_not_called()
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(set(found), set("12349"))
+            self.assertEqual(found["3"]["reply_context"], "inline")
+            self.assertEqual(fetch.call_count, 1)
+            self.assertEqual(fetch.call_args.args, ("2",))
+            self.assertEqual(self.export(roots), found)
+            self.assertEqual(self.export([post("7", "11")]).keys(), {"7"})
+            cached = self.store / "ancestors" / replay.digest(raw)
+            self.assertEqual(cached.read_bytes(), raw)
+            cached.write_bytes(b"x" * len(raw))
+            with self.assertRaisesRegex(ValueError, "hash mismatch"):
+                self.export(roots)
+
+    def test_private_blocked_busy_and_rate_limited_are_not_repeated(self):
+        self.enable_queue()
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("INSERT INTO sources VALUES('5','x','5')")
+            db.execute("INSERT INTO daily_capture_work VALUES('5','queued')")
+        roots = [post("6", "11", "5"), post("7", "11", "4"), post("8", "11", "3")]
+        with patch(
+            "tools.context_fetch.fetch_status", return_value=(429, None, 3600)
+        ) as fetch:
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(set(found), set("678"))
+            self.assertEqual(self.export(roots, fetch_context=True), found)
+            self.assertEqual(fetch.call_count, 1)
+            self.assertEqual(fetch.call_args.args, ("4",))
+        import time
+
+        now = time.time()
+        remote = post("4", "88")
+        remote["author"]["protected"] = True
+        raw = json.dumps({"code": 200, "tweet": remote}).encode()
+        with patch(
+            "tools.context_fetch.fetch_status", return_value=(200, raw, 0)
+        ) as fetch:
+            with patch("tools.reply_context.time.time", return_value=now + 3605):
+                self.assertEqual(
+                    set(self.export(roots[:2], fetch_context=True)), {"6", "7"}
+                )
+            with patch("tools.reply_context.time.time", return_value=now + 86400):
+                self.assertEqual(
+                    set(self.export(roots[:2], fetch_context=True)), {"6", "7"}
+                )
+            self.assertEqual(fetch.call_count, 1)
+            self.assertFalse((self.store / "ancestors").exists())
+
+    def test_preserve_superseded_evidence_without_repeating_an_expanded_preview(self):
+        self.store_row(post("2", "77", text="a very different longer body"))
+        self.store_row(post("3", "78", text="same and more"))
+        found = self.export(
+            [
+                {**post("4", "11"), "quote": post("2", "77", text="old wording")},
+                {**post("5", "11"), "quote": post("3", "78", text="same")},
+            ]
+        )
+        self.assertEqual(found["2"]["observed_variants"]["text"], ["old wording"])
+        self.assertNotIn("observed_variants", found["3"])

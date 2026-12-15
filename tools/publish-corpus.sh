@@ -25,7 +25,7 @@ if [ -f "$cfg/radar-extra-watch-keys.txt" ]; then
 fi
 (cd -- "$root" && timeout 900s python3 -m tools.replay_timeline --compact \
     --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
-    --reply-store "$(dirname -- "$checkout")/replies" \
+    --reply-store "$(dirname -- "$checkout")/replies" --fetch-context --context-depth "${RADAR_CONTEXT_DEPTH:-20}" \
     --checkpoint-dir "$(dirname -- "$checkout")" \
     --watch-keys "$replay_dir/keys" --output "$replay_dir/posts")
 mkdir -p -- posts

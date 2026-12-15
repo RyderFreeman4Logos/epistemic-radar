@@ -20,10 +20,12 @@ import zlib
 
 if __package__:
     from .post_markdown import SCHEMA, render_day
+    from .context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
     from .sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from .watch_scope import watch_starts
 else:
     from post_markdown import SCHEMA, render_day
+    from context_graph import DEFAULT_DEPTH, has_body, validate_depth, walk
     from sync_corpus import ID, POST, START, TIMEZONE, URL, digest, write_json
     from watch_scope import watch_starts
 
@@ -392,37 +394,42 @@ def collect_post(row, posts, protected):
         row = obj(row.get("quote"))
 
 
-def contextual_post(post, posts, canonical, embedded, depth=0):
+def contextual_post(post, posts, canonical, embedded, distances):
     result = post.copy()
     for link, state in (("reply_to", "reply_context"), ("thread_root", "thread_context"), ("quotes", "quote_context")):
         if link not in result:
             continue
         identity = result[link].rsplit("/", 1)[-1]
         target = posts.get(identity)
-        if target is None or not any(target.get(field) for field in ("text", "article", "media")):
+        if not has_body(target):
             result[state] = "link_only"
         elif identity in canonical:
             result[state] = "archived"
-        elif identity in embedded and link != "thread_root":
+        elif link == "thread_root":
+            result[state] = "link_only"
+        elif identity not in distances:
+            result[state] = "depth_limit"
+        elif identity in embedded or distances[identity] != distances[post["post_id"]] + 1:
             result[state] = "inline_elsewhere"
-        elif link != "thread_root" and depth < 32:
+        else:
             embedded.add(identity)
             result[state] = "inline"
             field = "quote_post" if link == "quotes" else "reply_post"
-            result[field] = contextual_post(target, posts, canonical, embedded, depth + 1)
-        else:
-            result[state] = "link_only"
+            result[field] = contextual_post(target, posts, canonical, embedded, distances)
     return result
 
 
-def compact_rows(days, posts, dated, reposts, protected):
+def compact_rows(days, posts, dated, reposts, protected, depth=DEFAULT_DEPTH):
     for identity in protected:
         posts.pop(identity, None)
     canonical = (dated.keys() | reposts.keys()) & posts.keys()
+    # Place shared bodies only on a shortest path. A long chain rendered first
+    # must never truncate a branch that is also one hop from a later root.
+    distances, _ = walk(posts, canonical, depth)
     embedded = set()
     undated = []
     for identity in sorted(canonical, key=lambda key: (dated.get(key, ("", ""))[1] or "~", post_url(key))):
-        post = contextual_post(posts[identity], posts, canonical, embedded)
+        post = contextual_post(posts[identity], posts, canonical, embedded, distances)
         if identity in reposts:
             post["reposted_by"] = [info for _, info in sorted(reposts[identity].items())]
             post["repost_time"] = None
@@ -497,7 +504,11 @@ def save_checkpoint(path, version, pages, posts, dated, reposts, protected):
         print("Replay checkpoint unavailable. Full replay remains available.", file=sys.stderr)
 
 
-def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_store=None):
+def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_store=None,
+        context_depth=DEFAULT_DEPTH, fetch_context=False):
+    validate_depth(context_depth)
+    if fetch_context and (not compact or reply_store is None):
+        raise ValueError("public context lookup requires compact mode and a private reply store")
     starts = watch_starts(watch_keys, START)
     if not starts:
         raise ValueError("missing approved watch keys")
@@ -536,8 +547,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             continue
         accounts.add(actor)
         account_start = date.fromisoformat(account_start)
-        contextual = {}
-        parents = []
         for index, row in enumerate(rows):
             parsed = record(row, actor, page_hash, index, account_start)
             # Fx can return a watched author's reply on another account's page.
@@ -546,12 +555,14 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             if compact and parsed is None and isinstance(row, dict) and row.get("reposted_by") is None:
                 author = obj(row.get("author"))
                 actual = author.get("id")
-                if (actual != actor and numeric_id(actual) and numeric_id(row.get("id"))
+                if (numeric_id(actual) and numeric_id(row.get("id"))
                         and row.get("type") in ("status", "tweet") and author.get("protected") is False):
-                    if actual in approved:
+                    if actual != actor and actual in approved:
                         parsed = record(row, actual, page_hash, index, approved[actual])
-                    if parsed is None and actual not in approved:
-                        contextual[row["id"]] = row
+                    if parsed is None:
+                        # A parent can be on a different page or precede a watch
+                        # start. Only reachable bodies enter the public view.
+                        collect_post(row, posts, protected)
             if parsed is None:
                 continue
             day, item = parsed
@@ -560,8 +571,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             if compact:
                 identity = row["id"]
                 collect_post(row, posts, protected)
-                if "reply_to" in posts.get(identity, {}):
-                    parents.append(posts[identity]["reply_to"].rsplit("/", 1)[-1])
                 if day is None:
                     identity_fields = profile(row["reposted_by"])
                     actors = reposts.setdefault(identity, {})
@@ -574,13 +583,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             else:
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
-
-        while parents and contextual:
-            parent = contextual.pop(parents.pop(), None)
-            if parent:
-                collect_post(parent, posts, protected)
-                if ancestor := reply_id(parent):
-                    parents.append(ancestor)
 
     if not accounts:
         raise ValueError("no approved, verified timeline pages")
@@ -596,9 +598,10 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
         # Keep the timeline checkpoint independent of every supplemental input.
         if checkpoint is not None and len(cached) != len(pages):
             save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
-        checked = enrich(archive, reply_store, pages, days, posts, dated, reposts, protected)
+        checked = enrich(archive, reply_store, pages, days, posts, dated, reposts, protected,
+                         depth=context_depth, fetch=fetch_context)
         print(f"Checked {checked} local reply references", file=sys.stderr)
-    undated = compact_rows(days, posts, dated, reposts, protected) if compact else [reposts[key] for key in sorted(reposts)]
+    undated = compact_rows(days, posts, dated, reposts, protected, context_depth) if compact else [reposts[key] for key in sorted(reposts)]
     output.mkdir(parents=True, exist_ok=True)
     catalog = {
         "schema": SCHEMA if compact else "radar-timeline-observations-v1",
@@ -649,6 +652,10 @@ if __name__ == "__main__":
     parser.add_argument("--compact", action="store_true", help="write searchable Markdown for public posts")
     parser.add_argument("--reply-store", type=Path, help="private status inputs and retained reply references")
     parser.add_argument("--checkpoint-dir", type=Path, help="private directory for the compact replay checkpoint")
+    parser.add_argument("--context-depth", type=int, default=DEFAULT_DEPTH,
+                        help="maximum reply and quote hops per root (default 20)")
+    parser.add_argument("--fetch-context", action="store_true", help="bounded public lookups of linked statuses")
     args = parser.parse_args()
     checkpoint = args.checkpoint_dir / "publish.replay.gz" if args.checkpoint_dir else None
-    run(args.archive, args.watch_keys, args.output, compact=args.compact, checkpoint=checkpoint, reply_store=args.reply_store)
+    run(args.archive, args.watch_keys, args.output, compact=args.compact, checkpoint=checkpoint,
+        reply_store=args.reply_store, context_depth=args.context_depth, fetch_context=args.fetch_context)
