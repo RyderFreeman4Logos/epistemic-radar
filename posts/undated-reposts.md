@@ -190267,6 +190267,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HXQ1wQxXQAAZntj?format=jpg&amp;name=orig>)
 
+## [@BishopPair · 2026-11-16T19:48:10+00:00](<https://x.com/i/status/2122416455207546932>)
+
+<!-- radar-post {"author":{"handle":"BishopPair","id":"1213015137583423488","name":"Dan"},"kind":"repost","post_id":"2122416455207546932","post_url":"https://x.com/i/status/2122416455207546932","posted_at":"2026-11-16T19:48:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2122391850854088858","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> I’m starting to internalise this now. This is far worse news, than, for example, receiving an aggressive cancer diagnosis. And it applies to everyone.
+
+**Quote** · <https://x.com/i/status/2122391850854088858> · archived separately
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
 ## [@BenRashkovich · 2026-11-16T19:53:57+00:00](<https://x.com/i/status/2122417912141033746>)
 
 <!-- radar-post {"author":{"handle":"BenRashkovich","id":"1756727591569137664","name":"Ben Rashkovich"},"kind":"repost","post_id":"2122417912141033746","post_url":"https://x.com/i/status/2122417912141033746","posted_at":"2026-11-16T19:53:57+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
