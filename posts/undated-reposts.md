@@ -212063,7 +212063,7 @@
 
 ## [@AhmedHeaklAI · 2026-11-23T14:15:18+00:00](<https://x.com/i/status/2124869402634129901>)
 
-<!-- radar-post {"author":{"handle":"AhmedHeaklAI","id":"1246842655822221314","name":"Ahmed Heakl ✈️ NeurIPS Sydney"},"kind":"repost","media":[{"height":1762,"id":"2124869382497296385","type":"photo","url":"https://pbs.twimg.com/media/HX0NcgHa4AEx_jT.jpg","width":4096}],"post_id":"2124869402634129901","post_url":"https://x.com/i/status/2124869402634129901","posted_at":"2026-11-23T14:15:18+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"AhmedHeaklAI","id":"1246842655822221314","name":"Ahmed Heakl"},"kind":"repost","media":[{"height":1762,"id":"2124869382497296385","type":"photo","url":"https://pbs.twimg.com/media/HX0NcgHa4AEx_jT.jpg","width":4096}],"post_id":"2124869402634129901","post_url":"https://x.com/i/status/2124869402634129901","posted_at":"2026-11-23T14:15:18+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > Today we introduce Looped Weight-Space Programming! 🚀
