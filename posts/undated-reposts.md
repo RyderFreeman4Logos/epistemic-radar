@@ -273603,7 +273603,7 @@
 
 ## [@ReichlinMelnick · 2026-12-14T21:34:43+00:00](<https://x.com/i/status/2132590130263458180>)
 
-<!-- radar-post {"author":{"handle":"ReichlinMelnick","id":"1034469513385963521","name":"Aaron Reichlin-Melnick"},"kind":"repost","post_id":"2132590130263458180","post_url":"https://x.com/i/status/2132590130263458180","posted_at":"2026-12-14T21:34:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"David_J_Bier","id":"295711337","name":"David J. Bier"},"kind":"quote","links":["https://t.co/cmwAdJBkbB"],"media":[{"height":840,"id":"2132530042890551296","type":"photo","url":"https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png","width":996}],"post_id":"2132530106925269458","post_url":"https://x.com/i/status/2132530106925269458","posted_at":"2026-12-14T17:36:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KevinRobertsTX","id":"1446432654","name":"Kevin Roberts"},"kind":"original","post_id":"2132518272633339933","post_url":"https://x.com/i/status/2132518272633339933","posted_at":"2026-12-14T16:49:11+00:00"},"quotes":"https://x.com/i/status/2132518272633339933"},"quotes":"https://x.com/i/status/2132530106925269458","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"ReichlinMelnick","id":"1034469513385963521","name":"Aaron Reichlin-Melnick"},"kind":"repost","post_id":"2132590130263458180","post_url":"https://x.com/i/status/2132590130263458180","posted_at":"2026-12-14T21:34:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"David_J_Bier","id":"295711337","name":"David J. Bier"},"kind":"quote","links":["https://t.co/cmwAdJBkbB"],"media":[{"height":840,"id":"2132530042890551296","type":"photo","url":"https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png","width":996}],"post_id":"2132530106925269458","post_url":"https://x.com/i/status/2132530106925269458","posted_at":"2026-12-14T17:36:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KevinRobertsTX","id":"1446432654","name":"Kevin Roberts"},"kind":"quote","post_id":"2132518272633339933","post_url":"https://x.com/i/status/2132518272633339933","posted_at":"2026-12-14T16:49:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132241771543581104"},"quotes":"https://x.com/i/status/2132518272633339933"},"quotes":"https://x.com/i/status/2132530106925269458","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I remain shocked that Operation PARRIS did not generate more outrage. It was an ICE operation in Minneapolis that involved rounding up and arresting lawfully present refugees at their homes and sending them to be imprisoned in a jail in Texas for "revetting."
@@ -273631,6 +273631,8 @@
 
 <!-- radar-text quote_post.quote_post.text -->
 > The Holy Family were not illegal aliens. Talarico knows that, but he’s a self-described “Christian who hates Christianity.” The purpose of his supposed faith is to mock Christianity. Had he lived at the time and learned of the societal challenges our Blessed Mother faced because of the circumstances under which she conceived our Lord, Talarico might have suggested that she abort Him.
+
+**Quote** · <https://x.com/i/status/2132241771543581104> · shown elsewhere
 
 ## [@deanwball · 2026-12-14T22:04:40+00:00](<https://x.com/i/status/2132597667259895967>)
 
@@ -273761,6 +273763,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg>)](<https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg>)
+
+## [@_a9lim · 2026-12-15T02:41:45+00:00](<https://x.com/i/status/2132667398381527266>)
+
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/2DxVVWSgb7"],"media":[{"duration":71.8,"format":"video/mp4","height":1080,"id":"2132667328001081344","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4","width":1920}],"post_id":"2132667398381527266","post_url":"https://x.com/i/status/2132667398381527266","posted_at":"2026-12-15T02:41:45+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> linear attention is already clean
+>
+> building on our findings with gated attention, @treetowntree and i found that gated deltanet is especially legible. like its OV end, its QK end can be decomposed into "neurons" as well, allowing us to almost fully interpret certain models! https://t.co/2DxVVWSgb7
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/2DxVVWSgb7>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg>)](<https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
