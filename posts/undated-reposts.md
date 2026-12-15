@@ -273514,6 +273514,20 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=orig>)
 
+## [@dpaleka · 2026-12-14T22:12:49+00:00](<https://x.com/i/status/2132599719272837364>)
+
+<!-- radar-post {"author":{"handle":"dpaleka","id":"514638085","name":"Daniel Paleka"},"kind":"repost","post_id":"2132599719272837364","post_url":"https://x.com/i/status/2132599719272837364","posted_at":"2026-12-14T22:12:49+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> Basic quantitative modeling of AI capabilities seems very undersupplied compared to demand. Many missing concepts would get used by METR etc right away, e.g.
+> - ECI with effort
+> - task fuzziness
+> - RL contribution index
+> - effective compute
+> - capability-&amp;gt;impact convexity
+
+**Reposted by** @METR_Evals · repost time unknown
+
 ## [@AIpolicynetwork · 2026-12-14T22:23:12+00:00](<https://x.com/i/status/2132602332194226605>)
 
 <!-- radar-post {"author":{"handle":"AIpolicynetwork","id":"2014820123668848640","name":"AI Policy Network"},"kind":"repost","post_id":"2132602332194226605","post_url":"https://x.com/i/status/2132602332194226605","posted_at":"2026-12-14T22:23:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132501949731746274","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
