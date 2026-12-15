@@ -273734,6 +273734,25 @@
 
 **Links** · <https://t.co/L4exLclR8W> · [https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share](<https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share>)
 
+## [@SHE5WN6ON1 · 2026-12-14T19:03:35+00:00](<https://x.com/i/status/2132552097216532984>)
+
+<!-- radar-post {"author":{"handle":"SHE5WN6ON1","id":"1620792364137586689","name":"أطلس"},"kind":"repost","links":["https://t.co/xTLqNZxRVz"],"media":[{"duration":71.282,"format":"video/mp4","height":720,"id":"2132551694936350720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132551694936350720/img/bpNQm1eaOG04fQyd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132551694936350720/vid/avc1/1280x720/4B9O1-Sd5SciMERt.mp4","width":1280}],"post_id":"2132552097216532984","post_url":"https://x.com/i/status/2132552097216532984","posted_at":"2026-12-14T19:03:35+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> مشهد أقل مايقال عنه انه جنون جنون غير عادي ابداً..
+> جندي وجندية بريطانيين متطوعيين مع الجيش الأوكراني يتعرضون لطائرة درون مفخخه اثناء سيرهم في السيارة
+> اليكم ماحصل : https://t.co/xTLqNZxRVz
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · <https://t.co/xTLqNZxRVz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132551694936350720/img/bpNQm1eaOG04fQyd.jpg>)](<https://video.twimg.com/amplify_video/2132551694936350720/vid/avc1/1280x720/4B9O1-Sd5SciMERt.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132551694936350720/vid/avc1/1280x720/4B9O1-Sd5SciMERt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132551694936350720/img/bpNQm1eaOG04fQyd.jpg>)
+
 ## [@dingchilling · 2026-12-14T19:16:01+00:00](<https://x.com/i/status/2132555225420705943>)
 
 <!-- radar-post {"author":{"handle":"dingchilling","id":"4708599193","name":"@dingchilling"},"kind":"repost","post_id":"2132555225420705943","post_url":"https://x.com/i/status/2132555225420705943","posted_at":"2026-12-14T19:16:01+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -274276,6 +274295,23 @@
 > Public LLM Evaluation | https://x.com/ValsAI — vals_ai streams live on Twitch! Check out their videos, sign up to chat, and join their community.
 
 **Links** · <https://t.co/WONOrx7sPV> · <https://www.twitch.tv/vals_ai>
+
+## [@USABelAir2021 · 2026-12-14T23:46:50+00:00](<https://x.com/i/status/2132623377215234131>)
+
+<!-- radar-post {"author":{"handle":"USABelAir2021","id":"1380612089589325824","name":"Nini🇺🇸🇬🇧🇭🇰 Overseas Chinese News Online"},"kind":"repost","links":["https://t.co/RhN708zM9n"],"media":[{"duration":51.452,"format":"video/mp4","height":1280,"id":"2132623308839682048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132623308839682048/img/FaEXfBvtQkpplUSd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132623308839682048/vid/avc1/720x1280/w_faktzh5dyaS22g.mp4","width":720}],"post_id":"2132623377215234131","post_url":"https://x.com/i/status/2132623377215234131","posted_at":"2026-12-14T23:46:50+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 旧金山的教育工作者和社区民众正要求为奥利维娅·金·奎因讨回公道。她是旧金山联合学区的一名辅助教育人员，于周五被一名非执勤的美国海关与边境保护局（CBP）警员杀害。他们要求追究责任，并终结美国移民与海关执法局（ICE）的暴力恐怖行径。 https://t.co/RhN708zM9n
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · <https://t.co/RhN708zM9n>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132623308839682048/img/FaEXfBvtQkpplUSd.jpg>)](<https://video.twimg.com/amplify_video/2132623308839682048/vid/avc1/720x1280/w_faktzh5dyaS22g.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132623308839682048/vid/avc1/720x1280/w_faktzh5dyaS22g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132623308839682048/img/FaEXfBvtQkpplUSd.jpg>)
 
 ## [@TheAhmadOsman · 2026-12-15T01:14:11+00:00](<https://x.com/i/status/2132645359881175188>)
 
