@@ -2,9 +2,8 @@
 Description=Check for recoverable Epistemic Radar backfill gaps
 
 [Timer]
-OnStartupSec=5min
-OnUnitInactiveSec=15min
-AccuracySec=30s
+OnCalendar=*-*-* *:00/5:00 America/Los_Angeles
+AccuracySec=10s
 
 [Install]
 WantedBy=timers.target

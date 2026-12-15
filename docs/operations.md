@@ -39,7 +39,7 @@ starting 2026-11-27. Dry-run every range, then repeat the command without
 
 ## Backfill retries
 
-`epistemic-radar-backfill-retry.timer` checks every 15 minutes for recoverable
+`epistemic-radar-backfill-retry.timer` reserves quarter hours for recoverable
 failures from November 27 through the current Los Angeles day after the collector
 exhausts its own retry budget. Each run can requeue up to eight windows from
 the approved watch list through the collector's `daily-retry` command. The
@@ -80,12 +80,28 @@ two-second SQLite progress deadline. On contention or interruption the timer
 discards partial rankings for that queue and uses its normal retry order.
 Eligibility and cooldown checks are always required.
 
+The timer runs every five minutes with `--adaptive`. The quarter-hour run
+keeps the full mixed batch above. Between quarter hours, only overdue Fx
+windows for today's stale feeds are considered. Each extra run prioritizes
+direct homepage requests and verified repairs, then the oldest continuations.
+It adds at most four windows, capped by eight pending operator retries and
+60 ready producer windows. If the oldest ready work has waited 30 minutes
+or the backlog or freshness check is unavailable, that run adds nothing.
+For the original cadence, restore both the old timer and service files together.
+
 The initial delay ranges from 30 minutes for transient transport and server
 errors to six hours for timeline availability errors. The delay grows with
 retries up to 24 hours. A later provider `Retry-After` or native due time takes
 precedence. Eligible failures can be retried in later runs without a fixed
 round limit. Access denials and unresolved coverage evidence remain visible
 as gaps. A recovery hold pauses queueing.
+For an open Fx window that exhausted its automatic retries on HTTP 500
+with no positive Retry-After, count the attempts since the last verified
+successful page checkpoint when computing the local delay. The checkpoint
+must have a stored HTTP 200 tail page. Overlap alone, a partial failure and
+an empty settlement do not qualify. Missing evidence retains the lifetime
+attempt count. This adjustment never changes the original attempt numbers.
+
 For closed dates, the retry service requires an existing post-close attempt.
 The collector schedules the first post-close pass and validates its coverage.
 

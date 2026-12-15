@@ -18,6 +18,9 @@ from tools.watch_scope import watch_starts
 BACKFILL_END = date(2026, 12, 6)
 BATCH_SIZE = 8
 HEAD_FRESH_SECONDS = 2 * 60 * 60
+EXTRA_SLOTS = 4
+MAX_QUEUE_WAIT = 30 * 60
+MAX_READY = 60
 RETRY_BASE = {
     "account_lookup_transport": 30 * 60,
     "timeline_transport": 30 * 60,
@@ -128,8 +131,53 @@ def ranking_rows(archive, query, due, label):
     except sqlite3.OperationalError as error:
         if (getattr(error, "sqlite_errorcode", 0) & 0xff) not in (sqlite3.SQLITE_BUSY, sqlite3.SQLITE_INTERRUPT):
             raise
-        print(f"{label} ranking unavailable, using ordinary retry order", file=sys.stderr)
+        print(f"{label} query unavailable, using conservative defaults", file=sys.stderr)
         return []
+
+
+def progress_attempts(archive, due, *, current=True):
+    """Drop earlier successful work from the exponent only with a matching Fx tail page."""
+    if not due:
+        return {}
+    # Limit the lookup to the same failed attempt. On contention the empty
+    # fallback leaves the full, conservative lifetime exponent in place.
+    query = """
+        SELECT w.id, last.attempt - (
+            SELECT a.attempt
+            FROM daily_attempts a CROSS JOIN daily_pages p
+            WHERE a.window_id=w.id AND a.attempt<last.attempt
+              AND a.finished_at IS NOT NULL AND a.finished_at<=last.started_at
+              AND a.pages>0 AND p.window_id=a.window_id AND p.attempt=a.attempt AND p.page=a.pages
+              AND json_extract(a.evidence,'$.provider')='fx-twitter-v2'
+              AND ((a.state='partial' AND json_extract(a.evidence,'$.reason')='page_budget_checkpoint')
+                OR (a.state='open_current_day' AND json_extract(a.evidence,'$.reason')='provider_scan_budget'))
+              AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
+              AND json_extract(p.evidence,'$.page.http_status')=200
+            ORDER BY a.attempt DESC LIMIT 1
+        )
+        FROM json_each(?) due CROSS JOIN daily_windows w CROSS JOIN daily_attempts last
+        WHERE w.id=due.key AND w.attempts>=due.value
+          AND last.window_id=w.id AND last.attempt=due.value
+          AND last.state='failed' AND last.finished_at IS NOT NULL
+          AND json_extract(last.evidence,'$.provider')='fx-twitter-v2'
+          AND json_extract(last.evidence,'$.reason')='provider_http_failure'
+          AND json_extract(last.evidence,'$.outcome.http_status')=500
+          AND coalesce(json_extract(last.evidence,'$.outcome.retry_after_seconds'),0)=0
+    """
+    # Historical audits may need to verify the predecessor of a later claim.
+    if current:
+        query += " AND w.attempts=due.value"
+    return {key: count for key, count in ranking_rows(archive, query, due, "Retry progress")
+            if count is not None and 0 < count < due[key]}
+
+
+def effective_attempts(archive, rows, now, native_budget):
+    """Only an open-day Fx 500 may use a verified shorter failure streak."""
+    due = {key: attempts for key, attempts, native, finished, reason, status, delay, today, _ in rows
+           if today and reason == 'provider_http_failure' and status == 500
+           and not delay and attempts > native_budget and native <= now
+           and finished + 30 * 60 <= now}
+    return progress_attempts(archive, due)
 
 
 def stale_heads(archive, identities, now):
@@ -234,6 +282,41 @@ def retry_batch(cycles, current, history, *, first_pages=(), stale=None):
     return repairs, ordered[:count], sorted(history)[:BATCH_SIZE - slots]
 
 
+def extra_capacity(archive, now, native_budget):
+    """Do not keep admitting extra retries ahead of work that the producer cannot drain."""
+    query = """
+        SELECT count(*) FILTER (WHERE w.reason IN ('operator_retry','operator_refresh_fx_empty_cursor')),
+               min(w.next_attempt_at), count(*)
+        FROM json_each(?) params CROSS JOIN daily_windows w
+        WHERE w.timezone=json_extract(params.value,'$.zone')
+          AND (w.state != 'collecting' OR w.lease_until <= json_extract(params.value,'$.at'))
+          AND w.state != 'complete' AND w.reason IS NOT 'postclose_head_exhausted'
+          AND w.next_attempt_at<=json_extract(params.value,'$.at')
+          AND (CASE WHEN w.reason GLOB 'postclose_head_due_*' THEN
+                w.reason='postclose_head_due_fx_twitter' AND w.state IN ('failed','collecting')
+                AND w.utc_end<=json_extract(params.value,'$.at')
+               ELSE w.failures<json_extract(params.value,'$.limit') END)
+          AND EXISTS (SELECT 1 FROM daily_watch_bindings b WHERE b.account_id=w.account_id AND b.enabled=1)
+    """
+    rows = ranking_rows(archive, query, [{"at": now, "zone": TIMEZONE, "limit": native_budget}], "Producer backlog")
+    if not rows:
+        return 0
+    pending, earliest, ready = rows[0]
+    if earliest is not None and earliest <= now - MAX_QUEUE_WAIT:
+        return 0
+    return max(0, min(EXTRA_SLOTS, BATCH_SIZE - pending, MAX_READY - ready))
+
+
+def catchup_batch(cycles, current, stale, limit):
+    """Fill only today's stale slots. Verified repair and fresh head requests can advance immediately."""
+    choices = [(0, stale[key][1], key, None) for key in cycles if key in stale]
+    choices += [(int(stale[row[1]][0]), stale[row[1]][1], row[1], row)
+                for row in current if row[1] in stale]
+    selected = sorted(choices)[:limit]
+    return ([key for _, _, key, row in selected if row is None],
+            [row for _, _, _, row in selected if row is not None], [])
+
+
 def run(args):
     with args.config.open("rb") as config_file:
         config = tomllib.load(config_file)
@@ -259,10 +342,13 @@ def run(args):
     eligible_gaps = {}
     first_pages = set()
     rows = candidates(archive, starts, now, include_day=True, include_priority=True)
+    fx = daily["provider"]["kind"] == "fx_twitter"
+    corrected = effective_attempts(archive, rows, now, native_budget) if fx else {}
     for identity, attempts, due, finished, reason, status, retry_after, is_today, first_page in rows:
         if identity in cycle_ids:
             continue
-        at = retry_at(reason, status, finished, due, retry_after, attempts, native_budget)
+        at = retry_at(reason, status, finished, due, retry_after,
+                      corrected.get(identity, attempts), native_budget)
         if at is not None and at <= now:
             queue = current if is_today else history
             queue.append((at, checked_id(identity), reason))
@@ -273,12 +359,17 @@ def run(args):
         else:
             waiting["cooldown" if at is not None else "other_gap"] += 1
     ready = len(current) + len(history)
-    history = history_batch(history, repeated_history(archive, eligible_gaps), len(cycles) + len(current))
     results = Counter()
     stale = {}
-    if daily["provider"]["kind"] == "fx_twitter":
+    if fx:
         stale = stale_heads(archive, cycles + [row[1] for row in current], now)
-    repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages, stale=stale)
+    extra = getattr(args, "adaptive", False) and datetime.fromtimestamp(now, ZoneInfo(TIMEZONE)).minute % 15 >= 5
+    if extra:
+        limit = extra_capacity(archive, now, native_budget) if stale else 0
+        repairs, fresh, backfill = catchup_batch(cycles, current, stale, limit)
+    else:
+        history = history_batch(history, repeated_history(archive, eligible_gaps), len(cycles) + len(current))
+        repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages, stale=stale)
     for identity in repairs:
         outcome = "preview" if args.dry_run else requeue(
             repair_bot, args.config, checked_id(identity), "--refresh-open-fx-empty-cursor")
@@ -288,7 +379,8 @@ def run(args):
         results[outcome, reason] += 1
     print(f"Radar retry queue: ready={ready} open_fx_cycles={len(cycles)} cooldown={waiting['cooldown']} "
           f"other_gap={waiting['other_gap']} selected_today={len(repairs) + len(fresh)} "
-          f"selected_history={len(backfill)} results={dict(results)}")
+          f"selected_history={len(backfill)} results={dict(results)} "
+          f"mode={'catchup' if extra else 'normal'} progress_verified={len(corrected)}")
 
 
 def main():
@@ -296,6 +388,8 @@ def main():
     parser.add_argument("--bot", type=Path, required=True)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--watch-keys", type=Path, required=True)
+    parser.add_argument("--adaptive", action="store_true",
+                        help="Reserve quarter-hours for normal batches and use intervening ticks for stale Fx feeds")
     parser.add_argument("--dry-run", action="store_true")
     try:
         run(parser.parse_args())
