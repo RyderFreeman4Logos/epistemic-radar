@@ -274579,6 +274579,68 @@
 
 [Original image](<https://pbs.twimg.com/media/HZiYkAJbIAAhlAX?format=jpg&amp;name=orig>)
 
+## [@Kenntnis22 · 2026-12-15T00:50:00+00:00](<https://x.com/i/status/2132639274990514389>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2132639274990514389","post_url":"https://x.com/i/status/2132639274990514389","posted_at":"2026-12-15T00:50:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","media":[{"duration":17.833,"format":"video/mp4","height":1280,"id":"2132508580037181440","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132508580037181440/img/AhahhR-IfkIVrSiv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132508580037181440/vid/avc1/672x1280/yvqM3-dfHCua1lb7.mp4","width":672},{"height":1280,"id":"2132508584697020416","type":"photo","url":"https://pbs.twimg.com/media/HZgxQl9WQAA0HlV.jpg","width":634},{"height":1280,"id":"2132509822000001024","type":"photo","url":"https://pbs.twimg.com/media/HZgyYnRXcAAeUp3.jpg","width":636},{"height":1280,"id":"2132509828010450944","type":"photo","url":"https://pbs.twimg.com/media/HZgyY9qXoAAHVAL.jpg","width":636}],"post_id":"2132510020637974532","post_url":"https://x.com/i/status/2132510020637974532","posted_at":"2026-12-14T16:16:23+00:00"},"quotes":"https://x.com/i/status/2132510020637974532","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> “何不食肉糜”的网友，对自己国家区域经济发展严重不平衡，毫无概念，成天沉浸在虚假宣传和宏大叙事中自我陶醉。
+>
+> 中国西北和东北省份跟中东部地区发展脱节越来越严重，这些情况很让人忧心，尤其这些地区经济缺乏造血功能，单靠自身很难取得发展。
+>
+> 就算按照联邦制重新组织国家，这些地区依然要严重依靠中央政府和各省帮扶，单靠它们自己几乎没有希望，至少上百年也很难达到中部地区水平。
+>
+> 看西部经济，先要拆掉一个错觉：西部并非“长不动”。2025年全国GDP增速榜上，西藏以7.0%居首，甘肃以5.8%位列第二。问题在于，这种增长大多靠外力推动，难以自我延续。
+>
+> 一是增长靠“投”不靠“产”。西藏2025年固定资产投资增长17.2%，主要推手是川藏铁路、雅江水电站等国家级大项目。贵州则显示了这条路的代价：2022年当地新发城投债九成以上用于借新还旧，2019—2022年城投利润平均七成多来自政府补助。2023年划定的12个重点化债省份中，西部占了8个，新上政府投资项目受到严格限制。举债修路、建园区的老办法已难以为继。
+>
+> 二是资源在西部，价值在下游。西部是国家能源和原材料基地，“西电东送”“西气东输”输出的多是电力、天然气和初级产品，深加工环节和利润更多落在下游。本地制造业以加工组装为主，核心部件依赖外部；2021年西部高新技术企业仅占全国约11%，东部约占三分之二。
+>
+> 三是人才留不住，创新底子薄。全国研发投入强度2025年为2.80%，西部最高的陕西也只有2.62%；经济第一大省四川排西部第三，除成都、绵阳外多数市州不足1%。同年四川人口净流出约10.9万、甘肃9.7万、陕西7万；贵州、青海生育率居前，青壮年却大量外出。新疆、西藏、宁夏虽实现净流入，也多与大型基建和安家补贴等政策相关。
+>
+> 四是省会独大，腹地失血。成都占四川经济的36.6%，西安占陕西的38%，中心城市吸走了资源，却未能充分带动周边。县域财政普遍拮据，青海有县的财政自给率仅约1%；按2024年数据测算，西藏、青海获得的转移支付分别相当于其财政收入的9.2倍和4.6倍。地方政府靠“输血”保运转，无力培育产业。
+>
+> 此外，远离出海口、生态脆弱、地形破碎，推高了物流成本，也限制了大规模工业布局。这是先天约束，只能缓解，难以消除。
+>
+> 归根结底，西部缺的主要不是钱和政策，而是能自我积累的市场机制：企业不够多，产业链不够长，人才不愿留。西部大开发二十多年，主要靠转移支付和大项目“输血”；成渝双城经济圈能撑起西部约三成的经济总量，背后是汽车、电子信息等有市场竞争力的产业集群。
+>
+> 理论上把更多资源收益留在本地转化，让企业投资接替政府投资，让成都、重庆、西安这样的中心城市真正向周边外溢，也许可能带动西北发展。但就改革开放几十年实践来看，这样的效果并不突出，至少没有取得预期效果，根本问题还是得不到解决：西北各省仍然没有建立自己的“造血”能力。
+>
+> 西北地区的未来十分悲观，许多根深蒂固的难题没办法靠政策来解决。
+
+**Quote** · <https://x.com/i/status/2132510020637974532>
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+### [@whyyoutouzhele · 2026-12-14T16:16:23+00:00](<https://x.com/i/status/2132510020637974532>) · Quoted by [@Kenntnis22](<https://x.com/i/status/2132639274990514389>)
+
+<!-- radar-text quote_post.text -->
+> 甘肃灾民回应“何不食肉糜”式质疑：有条件的话，谁会愿意住土坯房？
+>
+> 12月14日，甘肃发生地震后，有部分网友指责当地受灾民众“怎么还在住土房”“是不是因为懒惰”，引发一名灾民发视频回应。
+>
+> 灾民表示，此次地震让不少网友难以置信，甚至有人说出了“何不食肉糜”的话。其实土坯房在甘肃很常见，“有条件的话，谁会愿意住土坯房呢？”
+>
+> 还有网友表示：“在会宁这样的地方，土房不是‘选择’，而是几代人勒紧裤腰带后的将就。”
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132508580037181440/img/AhahhR-IfkIVrSiv.jpg>)](<https://video.twimg.com/amplify_video/2132508580037181440/vid/avc1/672x1280/yvqM3-dfHCua1lb7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132508580037181440/vid/avc1/672x1280/yvqM3-dfHCua1lb7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132508580037181440/img/AhahhR-IfkIVrSiv.jpg>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZgxQl9WQAA0HlV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgxQl9WQAA0HlV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZgxQl9WQAA0HlV?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZgyYnRXcAAeUp3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgyYnRXcAAeUp3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZgyYnRXcAAeUp3?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZgyY9qXoAAHVAL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgyY9qXoAAHVAL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZgyY9qXoAAHVAL?format=jpg&amp;name=orig>)
+
 ## [@TheAhmadOsman · 2026-12-15T01:14:11+00:00](<https://x.com/i/status/2132645359881175188>)
 
 <!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2132645359881175188","post_url":"https://x.com/i/status/2132645359881175188","posted_at":"2026-12-15T01:14:11+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -275128,6 +275190,39 @@
 > Please stop slapping “Open” in front of every launch. Sit down and understand how a technology works before trying to imitate it.
 
 **Reposted by** @dotey · repost time unknown
+
+## [@Kenntnis22 · 2026-12-15T12:30:01+00:00](<https://x.com/i/status/2132815441785700503>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":344.677,"format":"video/mp4","height":1080,"id":"2132806725178642432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132806725178642432/img/fE38rBf1Zx3-r8h-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132806725178642432/vid/avc1/1920x1080/cFZGpnh4MGgnf1td.mp4","width":1920}],"post_id":"2132815441785700503","post_url":"https://x.com/i/status/2132815441785700503","posted_at":"2026-12-15T12:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 光州女高中生李彩媛遇害案：警察参与毁灭证据，致判决量刑不当，受害人家属悲愤难平
+>
+> 2026年5月5日凌晨，韩国光州广山区月溪洞发生恶性杀人案。17岁高中生李彩媛独自回家途中，被23岁男子张允基用利器多次刺伤颈部、胸部及面部，当场重伤不治。一名闻声赶来施救的男高中生亦被刺伤。
+>
+> 李彩媛生前立志成为急救医疗技师，家人称她性格善良、乐于助人。
+>
+> 检方经补充侦查认定，案件并非单纯冲动杀人。张允基曾驾车尾随李彩媛约15分钟，并试图将其拖入车内，因遭激烈反抗而行凶杀人。
+>
+> 检方以《性暴力犯罪处罚特别法》上的“强奸等杀人”（강간 등 살인）等罪名起诉，并指控其此前对兼职同事实施跟踪与性侵。警方最初按普通杀人移送，后检方升级罪名。
+>
+> 案件随后爆出重大争议。张允基父亲为现职警察（警监），被指在搜查后销毁关键物证，包括家中受损的成人玩偶及多部手机，这些物证可能证明性犯罪动机。
+>
+> 调查团队亦被指未妥善保全车辆内扎带等证据，并向加害人父亲泄露信息。相关警察人员因证据灭失、泄密等嫌疑被起诉或调查。家属及市民团体多次举行记者会与示威，要求严惩加害人、彻查警察责任，并批评“原本信任的警察站在了杀人犯一边”。
+>
+> 2026年9月30日，光州地方法院一审判处张允基无期徒刑（检方求处死刑）。家属强烈不满，称判决“再次杀死了被害人”，并持续呼吁适用最高刑。
+>
+> 12月15日前后，李彩媛母亲在最新记者会上情绪崩溃。她痛斥司法结果，表示“要是这样的话，干脆把他放了吧，我自己动手杀了他”。视频迅速在社交媒体扩散，引发大量转发与讨论。网友与评论中不乏呼吁恢复死刑、对比其他获死刑案件的声音，也有对调查公正性与亲族证据灭失特惠规定的批评。
+>
+> 此案持续牵动韩国社会对青少年安全、性犯罪量刑、警察内部监督以及死刑存废的广泛关注。家属表示，将继续追讨真相，力求避免类似悲剧重演。
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132806725178642432/img/fE38rBf1Zx3-r8h-.jpg>)](<https://video.twimg.com/amplify_video/2132806725178642432/vid/avc1/1920x1080/cFZGpnh4MGgnf1td.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132806725178642432/vid/avc1/1920x1080/cFZGpnh4MGgnf1td.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132806725178642432/img/fE38rBf1Zx3-r8h-.jpg>)
 
 ## [@PODChinaSeattle · 2026-12-15T13:32:17+00:00](<https://x.com/i/status/2132831110526644492>)
 
