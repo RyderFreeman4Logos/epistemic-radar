@@ -272571,6 +272571,87 @@
 
 [Original image](<https://pbs.twimg.com/media/HZgeeS5WgAA03aT?format=jpg&amp;name=orig>)
 
+## [@ElliottThornley · 2026-12-14T15:05:20+00:00](<https://x.com/i/status/2132492138885603555>)
+
+<!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","link_card":{"title":"Dario Amodei — \"We are near the end of the exponential\"","url":"https://www.dwarkesh.com/p/dario-amodei-2"},"links":["https://aisafetydatabase.org/quote-amodei-cnn.html","https://aisafetydatabase.org/quote-amodei-risk-memo.html","https://blog.givewell.org/2011/08/18/why-we-cant-take-expected-value-estimates-literally-even-when-theyre-unbiased/","https://podscripts.co/podcasts/hard-fork/anthropics-ceo-dario-amodei-on-surviving-the-ai-endgame","https://realalpha.app/s/ai-timelines-hinge-on-an-exponential-not-an-agi-label/","https://t.co/2rbgXhLjKC","https://t.co/4UdPnSUKNk","https://t.co/9eAMzLINPc","https://t.co/GS1ebmcg6U","https://t.co/gz7DRIos1a","https://t.co/iagc0Z9X7Y","https://t.co/kqsTlxzzJG","https://t.co/sSyslNCLGn","https://t.co/vxrDKJmh12","https://t.co/yhI46mPP8K","https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent","https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/","https://www.dwarkesh.com/p/dario-amodei-2","https://www.washingtonpost.com/technology/2026/11/22/inside-an-ai-prophets-secretive-plans-humanitys-future/","https://www.youtube.com/watch?v=uvMolVW_2v0&t=2556s"],"post_id":"2132492138885603555","post_url":"https://x.com/i/status/2132492138885603555","posted_at":"2026-12-14T15:05:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zephaniahbroe","id":"1726816850397278208","name":"Zephaniah Roe"},"kind":"original","links":["https://t.co/ofb1hKFMrJ"],"media":[{"duration":52.952,"format":"video/mp4","height":1080,"id":"2132269348660396032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4","width":1920}],"post_id":"2132305296131252523","post_url":"https://x.com/i/status/2132305296131252523","posted_at":"2026-12-14T02:42:53+00:00"},"quotes":"https://x.com/i/status/2132305296131252523","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> A brief history of Dario's probability estimates:
+>
+> • 2019: 50% that scaling AI would lead to transformative capabilities. &#91;1]
+>
+> • 2022: 25–30% that AI destroys humanity. &#91;2]
+>
+> • 2022: 20–30% that AGI destroys or permanently stunts humanity, given the current trajectory of AI development. &#91;3]
+>
+> • 2023: 10–25% that AI development goes catastrophically wrong. &#91;4]
+>
+> • 2025: 5–10% that fundamental technical obstacles derail transformative AI. &#91;5]
+>
+> • 2025: 70–80% that we have large numbers of AIs much smarter than humans at almost everything before 2030, up from earlier estimates of 40–50%. &#91;6]
+>
+> • 2025: 20–25% that AI models stop getting better within the next two years. &#91;7]
+>
+> • 2025: 25% that things go really, really badly with AI. &#91;8]
+>
+> • February 2026: 90% that we have a "country of geniuses in a data center" within ten years; 5% that external contingencies delay progress; 5% that fundamental technical obstacles derail progress; 95–99% that AI acquires capabilities like substituting for a long-term human video editor within ten years; 50% that this happens within one to three years. &#91;1]
+>
+> &#91;Bonus: The first thing I ever read from Dario was his 2011 doc on how to update probability estimates of charities' cost-effectiveness! (Linked from &#91;9])]
+>
+> But now he's directly asked, "Do you think there's a 10% chance that AI kills all humans in the next decade?"
+>
+> And all of a sudden:
+>
+> "I don't think probabilities are the right way to think about this."
+>
+> +++++++++++++++++++
+>
+> Links:
+>
+> &#91;1] https://t.co/yhI46mPP8K
+>
+> &#91;2] https://t.co/vxrDKJmh12
+>
+> &#91;3] https://t.co/GS1ebmcg6U
+>
+> &#91;4] https://t.co/sSyslNCLGn
+>
+> &#91;5] https://t.co/2rbgXhLjKC
+>
+> &#91;6] https://t.co/9eAMzLINPc
+>
+> &#91;7] https://t.co/kqsTlxzzJG
+>
+> &#91;8] https://t.co/4UdPnSUKNk
+>
+> &#91;9] https://t.co/iagc0Z9X7Y
+>
+> &#91;10] https://t.co/gz7DRIos1a
+
+**Quote** · <https://x.com/i/status/2132305296131252523>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Dario Amodei — "We are near the end of the exponential"**
+
+<!-- radar-text link_card.description -->
+> "That's why I'm sending this message of urgency"
+
+**Links** · <https://aisafetydatabase.org/quote-amodei-cnn.html> · <https://aisafetydatabase.org/quote-amodei-risk-memo.html> · <https://blog.givewell.org/2011/08/18/why-we-cant-take-expected-value-estimates-literally-even-when-theyre-unbiased/> · <https://podscripts.co/podcasts/hard-fork/anthropics-ceo-dario-amodei-on-surviving-the-ai-endgame> · <https://realalpha.app/s/ai-timelines-hinge-on-an-exponential-not-an-agi-label/> · <https://t.co/2rbgXhLjKC> · <https://t.co/4UdPnSUKNk> · <https://t.co/9eAMzLINPc> · <https://t.co/GS1ebmcg6U> · <https://t.co/gz7DRIos1a> · <https://t.co/iagc0Z9X7Y> · <https://t.co/kqsTlxzzJG> · <https://t.co/sSyslNCLGn> · <https://t.co/vxrDKJmh12> · <https://t.co/yhI46mPP8K> · <https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent> · <https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/> · <https://www.dwarkesh.com/p/dario-amodei-2> · <https://www.washingtonpost.com/technology/2026/11/22/inside-an-ai-prophets-secretive-plans-humanitys-future/> · [https://www.youtube.com/watch?v=uvMolVW_2v0&amp;t=2556s](<https://www.youtube.com/watch?v=uvMolVW_2v0&amp;t=2556s>)
+
+### [@zephaniahbroe · 2026-12-14T02:42:53+00:00](<https://x.com/i/status/2132305296131252523>) · Quoted by [@ElliottThornley](<https://x.com/i/status/2132492138885603555>)
+
+<!-- radar-text quote_post.text -->
+> guys dont worry it turns out there is 0% chance of AI takeover cause anthropic is making a vague promise to take simple precautions https://t.co/ofb1hKFMrJ
+
+**Links** · <https://t.co/ofb1hKFMrJ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg>)](<https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg>)
+
 ## [@TechMDAI · 2026-12-14T15:08:53+00:00](<https://x.com/i/status/2132493032582791601>)
 
 <!-- radar-post {"author":{"handle":"TechMDAI","id":"1666549125859647488","name":"TechMD"},"kind":"repost","links":["https://t.co/WNeJWEUqMO"],"media":[{"height":1684,"id":"2132493027935408128","type":"photo","url":"https://pbs.twimg.com/media/HZgjHEgWUAA1haz.jpg","width":2048},{"height":2048,"id":"2132493027985793024","type":"photo","url":"https://pbs.twimg.com/media/HZgjHEsXIAAjppe.jpg","width":1639}],"post_id":"2132493032582791601","post_url":"https://x.com/i/status/2132493032582791601","posted_at":"2026-12-14T15:08:53+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -273257,6 +273338,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ?format=jpg&amp;name=orig>)
+
+## [@MTSmkts · 2026-12-14T20:37:09+00:00](<https://x.com/i/status/2132575645855289814>)
+
+<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":18.833,"format":"video/mp4","height":1080,"id":"2132575531048800256","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132575531048800256/vid/avc1/1920x1080/OeiWqCpoqwfyslJ5.mp4","width":1920}],"post_id":"2132575645855289814","post_url":"https://x.com/i/status/2132575645855289814","posted_at":"2026-12-14T20:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> SITUATION DEVELOPING: President Trump told G20 leaders that superintelligence guardrails will "probably be a subject of discussion today," as he introduced President Xi. Trump said he and Xi are talking about "whether or not we should have guardrails, whether or not they should be mutual," or whether to have them at all.
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg>)](<https://video.twimg.com/amplify_video/2132575531048800256/vid/avc1/1920x1080/OeiWqCpoqwfyslJ5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132575531048800256/vid/avc1/1920x1080/OeiWqCpoqwfyslJ5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg>)
 
 ## [@ElliotC1 · 2026-12-14T20:42:40+00:00](<https://x.com/i/status/2132577032668401793>)
 
