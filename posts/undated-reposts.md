@@ -274945,6 +274945,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=orig>)
 
+## [@RobertJALA · 2026-12-15T09:49:43+00:00](<https://x.com/i/status/2132775100306866337>)
+
+<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","post_id":"2132775100306866337","post_url":"https://x.com/i/status/2132775100306866337","posted_at":"2026-12-15T09:49:43+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I have already begun work on ALDRISE Engine for Deepseek v4.1 flash 1214.@Blackwellboy has graciously offered his hardware to test with and find bugs so hopefully I can get out a really strong version in the next few days!
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@yetone · 2026-12-15T09:55:08+00:00](<https://x.com/i/status/2132776462126133535>)
 
 <!-- radar-post {"author":{"handle":"yetone","id":"147786784","name":"yetone"},"kind":"repost","post_id":"2132776462126133535","post_url":"https://x.com/i/status/2132776462126133535","posted_at":"2026-12-15T09:55:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xizhe_chan","id":"1931360303092228096","name":"Owen Chen"},"kind":"quote","media":[{"height":1094,"id":"2132717178663370752","type":"photo","url":"https://pbs.twimg.com/media/HZju-XCagAAYtyW.jpg","width":1098},{"height":536,"id":"2132720086498840576","type":"photo","url":"https://pbs.twimg.com/media/HZjxnnkakAAFEss.jpg","width":944}],"post_id":"2132721184768925814","post_url":"https://x.com/i/status/2132721184768925814","posted_at":"2026-12-15T06:15:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xizhe_chan","id":"1931360303092228096","name":"Owen Chen"},"kind":"quote","post_id":"2132708931848032665","post_url":"https://x.com/i/status/2132708931848032665","posted_at":"2026-12-15T05:26:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"imsongshu","id":"1334214626473480193","name":"SongShu Blink👀"},"kind":"quote","post_id":"2132690329199640759","post_url":"https://x.com/i/status/2132690329199640759","posted_at":"2026-12-15T04:12:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132557293476823050"},"quotes":"https://x.com/i/status/2132690329199640759"},"quotes":"https://x.com/i/status/2132708931848032665"},"quotes":"https://x.com/i/status/2132721184768925814","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -275401,6 +275410,15 @@
 
 **Reposted by** @So8res · repost time unknown
 
+## [@alexio · 2026-12-15T16:31:13+00:00](<https://x.com/i/status/2132876140993732951>)
+
+<!-- radar-post {"author":{"handle":"alexio","id":"10122642","name":"Alexio Cassani"},"kind":"repost","post_id":"2132876140993732951","post_url":"https://x.com/i/status/2132876140993732951","posted_at":"2026-12-15T16:31:13+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> You told me who I was missing. Here are 10 more local AI accounts, suggested by the builders in the replies: @coldniko @PeasantSmith @coffeecup2020 @no_stp_on_snek @Italianclownz @Hikari_07_jp @_ryu15_ @needmorevram @superalesha @Blackwellboy. Thanks @ItsmeAjayKV for the list.
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@tobias_haeberli · 2026-12-15T17:50:32+00:00](<https://x.com/i/status/2132896101124743315>)
 
 <!-- radar-post {"author":{"handle":"tobias_haeberli","id":"1464270106696032257","name":"Tobias"},"kind":"repost","links":["https://t.co/bIW7UiItTQ"],"media":[{"height":1102,"id":"2132895996845678592","type":"photo","url":"https://pbs.twimg.com/media/HZmRm8rW4AACTu2.jpg","width":1428}],"post_id":"2132896101124743315","post_url":"https://x.com/i/status/2132896101124743315","posted_at":"2026-12-15T17:50:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -275521,6 +275539,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA?format=jpg&amp;name=orig>)
+
+## [@iAmHenryMascot · 2026-12-15T18:43:28+00:00](<https://x.com/i/status/2132909422057840823>)
+
+<!-- radar-post {"author":{"handle":"iAmHenryMascot","id":"30831264","name":"Henry Mascot"},"kind":"repost","links":["https://t.co/gmBmEvbsFx"],"media":[{"height":1448,"id":"2132909402214502400","type":"photo","url":"https://pbs.twimg.com/media/HZmdzPkWEAA409K.jpg","width":1086}],"post_id":"2132909422057840823","post_url":"https://x.com/i/status/2132909422057840823","posted_at":"2026-12-15T18:43:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132875788433449435","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Qwen Kinging 🚀 https://t.co/gmBmEvbsFx
+
+**Quote** · <https://x.com/i/status/2132875788433449435> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/gmBmEvbsFx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmdzPkWEAA409K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdzPkWEAA409K.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmdzPkWEAA409K?format=jpg&amp;name=orig>)
 
 ## [@AndyMasley · 2026-12-15T18:49:57+00:00](<https://x.com/i/status/2132911053638164766>)
 
