@@ -273924,6 +273924,24 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@TomDavidsonX · 2026-12-14T23:31:15+00:00](<https://x.com/i/status/2132619456991969625>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2132619456991969625","post_url":"https://x.com/i/status/2132619456991969625","posted_at":"2026-12-14T23:31:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MauricBaker","id":"1686625910701899776","name":"Mauricio Baker"},"kind":"original","post_id":"2132601700716277781","post_url":"https://x.com/i/status/2132601700716277781","posted_at":"2026-12-14T22:20:41+00:00"},"quotes":"https://x.com/i/status/2132601700716277781","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> Great point - labs should publish hashes of their weights asap
+>
+> Could help with international pacing in the future
+
+**Quote** · <https://x.com/i/status/2132601700716277781>
+
+**Reposted by** @eli_lifland · repost time unknown
+
+### [@MauricBaker · 2026-12-14T22:20:41+00:00](<https://x.com/i/status/2132601700716277781>) · Quoted by [@TomDavidsonX](<https://x.com/i/status/2132619456991969625>)
+
+<!-- radar-text quote_post.text -->
+> If labs ever want to prove “This model we’re running was developed by 2026,” they have weeks left to publish hashes of their current models. This is almost free, and it would expand options for verifying deployment lags. 🧵
+
 ## [@TheAhmadOsman · 2026-12-15T01:14:11+00:00](<https://x.com/i/status/2132645359881175188>)
 
 <!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2132645359881175188","post_url":"https://x.com/i/status/2132645359881175188","posted_at":"2026-12-15T01:14:11+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -273990,6 +274008,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132667328001081344/vid/avc1/1920x1080/pJb2ud3118cXLaWp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132667328001081344/img/wa9mUF269k1Z5AkW.jpg>)
 
+## [@zacharygilula · 2026-12-15T03:07:11+00:00](<https://x.com/i/status/2132673800110219511>)
+
+<!-- radar-post {"author":{"handle":"zacharygilula","id":"870594920","name":"The Vibecoder's Diary"},"kind":"repost","links":["https://t.co/2VhlgXuqm3"],"media":[{"height":1111,"id":"2132673796972933120","type":"photo","url":"https://pbs.twimg.com/media/HZjHhNpa8AAgUMP.jpg","width":1320}],"post_id":"2132673800110219511","post_url":"https://x.com/i/status/2132673800110219511","posted_at":"2026-12-15T03:07:11+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> @getinfinitary in full bloom is a beautiful thing.
+>
+> Took me a couple days to get the hang of it but we’re humming now.
+>
+> @kunchenguid loving it so far and I’ve built some observability features into the sidebar that I needed that are great https://t.co/2VhlgXuqm3
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/2VhlgXuqm3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZjHhNpa8AAgUMP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjHhNpa8AAgUMP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjHhNpa8AAgUMP?format=jpg&amp;name=orig>)
+
 ## [@RobertJALA · 2026-12-15T04:11:27+00:00](<https://x.com/i/status/2132689972083798323>)
 
 <!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["https://aldrise.com","https://github.com/Aldrise/aldrise-qwen4-spark","https://huggingface.co/ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121","https://t.co/QW9Pq7vjTQ","https://t.co/ZwY79VPeHH","https://t.co/gdT0wpzq9t"],"media":[{"duration":42,"format":"video/mp4","height":1080,"id":"2132689871693033472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4","width":1920}],"post_id":"2132689972083798323","post_url":"https://x.com/i/status/2132689972083798323","posted_at":"2026-12-15T04:11:27+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -274027,6 +274066,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg>)](<https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132689871693033472/vid/avc1/1920x1080/e5xgW4AdnNTwtBGA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132689871693033472/img/2DfZZwjWO5NPFAjz.jpg>)
+
+## [@getinfinitary · 2026-12-15T04:14:17+00:00](<https://x.com/i/status/2132690686722073059>)
+
+<!-- radar-post {"author":{"handle":"getinfinitary","id":"2109510604692275200","name":"Infinitary"},"kind":"repost","links":["https://github.com/infinitary-labs/infinitary-apps","https://t.co/4O4aq4GGrM","https://t.co/vHg2CtffBa"],"media":[{"height":2048,"id":"2132690684079685632","type":"photo","url":"https://pbs.twimg.com/media/HZjW4LBawAA-vkK.jpg","width":1857}],"post_id":"2132690686722073059","post_url":"https://x.com/i/status/2132690686722073059","posted_at":"2026-12-15T04:14:17+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> first 1k 🌟 for our open source repo https://t.co/vHg2CtffBa
+>
+> thank you all for the support, feedback and contributions! https://t.co/4O4aq4GGrM
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://github.com/infinitary-labs/infinitary-apps> · <https://t.co/4O4aq4GGrM> · <https://t.co/vHg2CtffBa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
