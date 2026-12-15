@@ -271159,6 +271159,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZVRteebEAE-TW2?format=png&amp;name=orig>)
 
+## [@mathsboi42 · 2026-12-13T17:49:48+00:00](<https://x.com/i/status/2132171142374830221>)
+
+<!-- radar-post {"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"repost","links":["https://t.co/1yNndjESaG"],"media":[{"height":348,"id":"2132171138964795392","type":"photo","url":"https://pbs.twimg.com/media/HZb-WqpWMAAmYa6.jpg","width":826}],"post_id":"2132171142374830221","post_url":"https://x.com/i/status/2132171142374830221","posted_at":"2026-12-13T17:49:48+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I expect to be using this a lot in 2027 https://t.co/1yNndjESaG
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/1yNndjESaG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZb-WqpWMAAmYa6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZb-WqpWMAAmYa6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZb-WqpWMAAmYa6?format=jpg&amp;name=orig>)
+
 ## [@PTBwrites · 2026-12-13T17:59:37+00:00](<https://x.com/i/status/2132173611184394664>)
 
 <!-- radar-post {"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"repost","links":["https://t.co/KujCO6YTba"],"media":[{"height":854,"id":"2132173607413379072","type":"photo","url":"https://pbs.twimg.com/media/HZcAmWVWcAA-dI9.jpg","width":1696}],"post_id":"2132173611184394664","post_url":"https://x.com/i/status/2132173611184394664","posted_at":"2026-12-13T17:59:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"quote","links":["https://t.co/wO8ftYDRMn"],"media":[{"height":1060,"id":"2132171961929211904","type":"photo","url":"https://pbs.twimg.com/media/HZb_GkbWoAAvLLi.jpg","width":1692}],"post_id":"2132171966304137536","post_url":"https://x.com/i/status/2132171966304137536","posted_at":"2026-12-13T17:53:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"charlesornstein","id":"22278303","name":"Charles Ornstein"},"kind":"original","link_card":{"title":"StubHub Rewrites the Rules for Customers Who Complain","url":"https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?st=uxWzba"},"links":["https://t.co/tUtO7KOhC9","https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?st=uxWzba"],"post_id":"2132141270269112554","post_url":"https://x.com/i/status/2132141270269112554","posted_at":"2026-12-13T15:51:06+00:00"},"quotes":"https://x.com/i/status/2132141270269112554"},"reply_to":"https://x.com/i/status/2132171966304137536","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -271731,7 +271748,7 @@
 
 ## [@wfithian · 2026-12-14T00:24:01+00:00](<https://x.com/i/status/2132270350612484257>)
 
-<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This post and the associated Anthropic paper seem to be confusing people.
@@ -271742,7 +271759,7 @@
 
 **Quote** · <https://x.com/i/status/2131163282098868597> · shown elsewhere
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@dummerspast39 · 2026-12-14T00:31:37+00:00](<https://x.com/i/status/2132272263034499483>)
 
@@ -272692,6 +272709,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HZgw6zWWYAAWtrr?format=jpg&amp;name=orig>)
 
+## [@rogesterone · 2026-12-14T16:25:04+00:00](<https://x.com/i/status/2132512203160854899>)
+
+<!-- radar-post {"author":{"handle":"rogesterone","id":"1651925118413860873","name":"PHASEONE［rowan］⏪⏩⏫⏬🔁🔀"},"kind":"repost","post_id":"2132512203160854899","post_url":"https://x.com/i/status/2132512203160854899","posted_at":"2026-12-14T16:25:04+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2132382751022072084","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Neuroscientists saying we don't understand how the human brain works are engaging in quasi-religious mysticism.
+>
+> We know exactly how it works. It's an electrochemical information-processing system comprising interconnected neurons shaped by evolution and experience.
+>
+> We simply have an engineering observability problem mapping synaptic configurations back to human-readable concepts.
+
+**Quote** · <https://x.com/i/status/2132382751022072084> · link only
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@KonstantinPilz · 2026-12-14T16:25:20+00:00](<https://x.com/i/status/2132512271385686167>)
 
 <!-- radar-post {"author":{"handle":"KonstantinPilz","id":"1437129140868685826","name":"Konstantin F. Pilz"},"kind":"repost","media":[{"height":1152,"id":"2132512089013182468","type":"photo","url":"https://pbs.twimg.com/media/HZg0ckjbYAQxlxT.jpg","width":2048}],"post_id":"2132512271385686167","post_url":"https://x.com/i/status/2132512271385686167","posted_at":"2026-12-14T16:25:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132350669474631985","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -272745,14 +272777,26 @@
 
 ## [@lxeagle17 · 2026-12-14T17:39:36+00:00](<https://x.com/i/status/2132530962559086605>)
 
-<!-- radar-post {"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"repost","post_id":"2132530962559086605","post_url":"https://x.com/i/status/2132530962559086605","posted_at":"2026-12-14T17:39:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132294729656136070","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"repost","post_id":"2132530962559086605","post_url":"https://x.com/i/status/2132530962559086605","posted_at":"2026-12-14T17:39:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"revolvingdoorDC","id":"1088078788578152450","name":"Revolving Door Project"},"kind":"original","link_card":{"title":"The Funny Math Behind Centrist ‘Electability’ Arguments","url":"https://prospect.org/2026/10/22/the-funny-math-behind-centrist-electability-arguments/"},"links":["https://prospect.org/2026/10/22/the-funny-math-behind-centrist-electability-arguments/","https://t.co/yAJpnHf0iL"],"post_id":"2132294729656136070","post_url":"https://x.com/i/status/2132294729656136070","posted_at":"2026-12-14T02:00:54+00:00"},"reply_to":"https://x.com/i/status/2132294729656136070","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > @revolvingdoorDC Hi! I think you folks at Revolving Door have accidentally conflated vote margin and vote share in your column on WAR, despite our cited piece explicitly saying we model *margin* many times. Elizabeth Warren's WAR was R+10.8 in margin, which is R+5.4 on vote share.
 
-**Reply to** · <https://x.com/i/status/2132294729656136070> · link only
+**Reply to** · <https://x.com/i/status/2132294729656136070>
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+### [@revolvingdoorDC · 2026-12-14T02:00:54+00:00](<https://x.com/i/status/2132294729656136070>) · Reply context for [@lxeagle17](<https://x.com/i/status/2132530962559086605>)
+
+<!-- radar-text reply_post.text -->
+> Don't fall for centrists' new favorite trick: "wins above replacement." https://t.co/yAJpnHf0iL
+
+**The Funny Math Behind Centrist ‘Electability’ Arguments**
+
+<!-- radar-text reply_post.link_card.description -->
+> “Wins above replacement” makes sense in baseball. In politics, not so much.
+
+**Links** · <https://prospect.org/2026/10/22/the-funny-math-behind-centrist-electability-arguments/> · <https://t.co/yAJpnHf0iL>
 
 ## [@tobyordoxford · 2026-12-14T17:42:45+00:00](<https://x.com/i/status/2132531754997002388>)
 
@@ -272795,6 +272839,17 @@
 > San Francisco, CA
 
 **Links** · <https://job-boards.greenhouse.io/anthropic/jobs/5509744008> · <https://t.co/PgXMYQLssa>
+
+## [@RepCasar · 2026-12-14T18:00:26+00:00](<https://x.com/i/status/2132536204159590697>)
+
+<!-- radar-post {"author":{"handle":"RepCasar","id":"1499512178013057032","name":"Congressman Greg Casar"},"kind":"repost","post_id":"2132536204159590697","post_url":"https://x.com/i/status/2132536204159590697","posted_at":"2026-12-14T18:00:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132267060214239273","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I am working on a bill to ban this as soon as possible.
+
+**Quote** · <https://x.com/i/status/2132267060214239273> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@alexcdot · 2026-12-14T18:01:07+00:00](<https://x.com/i/status/2132536378907140232>)
 
@@ -272843,6 +272898,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhK7MXW0AAs8BU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhK7MXW0AAs8BU.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZhK7MXW0AAs8BU?format=jpg&amp;name=orig>)
+
+## [@ryanzip · 2026-12-14T18:12:19+00:00](<https://x.com/i/status/2132539194925002836>)
+
+<!-- radar-post {"author":{"handle":"ryanzip","id":"1419155646","name":"Ryan Oksenhorn"},"kind":"repost","links":["https://t.co/m5qKVfTWAO"],"media":[{"height":1335,"id":"2132539087370227712","type":"photo","url":"https://pbs.twimg.com/media/HZhNAFRWkAArQpT.jpg","width":2985}],"post_id":"2132539194925002836","post_url":"https://x.com/i/status/2132539194925002836","posted_at":"2026-12-14T18:12:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Helpful reminder of the nonlinear impact of linear progress https://t.co/m5qKVfTWAO
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/m5qKVfTWAO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhNAFRWkAArQpT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhNAFRWkAArQpT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhNAFRWkAArQpT?format=jpg&amp;name=orig>)
 
 ## [@Brusco_RL · 2026-12-14T18:17:11+00:00](<https://x.com/i/status/2132540420249018505>)
 
@@ -272896,7 +272968,7 @@
 
 ## [@AsyaBergal · 2026-12-14T18:48:01+00:00](<https://x.com/i/status/2132548177949757523>)
 
-<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","link_card":{"title":"Evidence about risk should be transparent","url":"https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"},"links":["https://t.co/4ZSDvUDyAa","https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"],"post_id":"2132548177949757523","post_url":"https://x.com/i/status/2132548177949757523","posted_at":"2026-12-14T18:48:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132531754997002388","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","link_card":{"title":"Evidence about risk should be transparent","url":"https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"},"links":["https://t.co/4ZSDvUDyAa","https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"],"post_id":"2132548177949757523","post_url":"https://x.com/i/status/2132548177949757523","posted_at":"2026-12-14T18:48:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132531754997002388","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I'm extremely concerned about the views of Anthropic's leadership around misalignment risk from very capable systems. As @ajeya_cotra puts it, "understanding and managing loss-of-control risk is an open scientific problem that no AI company or external research group has settled" (https://t.co/4ZSDvUDyAa), and I think even very well-meaning people with similar values who are overconfident about the problem are liable to make catastrophic mistakes.
@@ -272905,7 +272977,7 @@
 
 **Quote** · <https://x.com/i/status/2132531754997002388> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud · repost time unknown
 
 **Evidence about risk should be transparent**
 
@@ -272931,6 +273003,72 @@
 > Watch OpenAI livestreams featuring product launches, demos, and announcements. Explore past events, discover the latest AI innovations, and stay up to date.
 
 **Links** · <https://openai.com/live> · <https://t.co/qKmToHng49>
+
+## [@robbensinger · 2026-12-14T19:11:29+00:00](<https://x.com/i/status/2132554086692364515>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2132554086692364515","post_url":"https://x.com/i/status/2132554086692364515","posted_at":"2026-12-14T19:11:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FakePsyho","id":"593047872","name":"Psyho"},"kind":"quote","links":["https://t.co/fjxgNFtzfC"],"media":[{"height":941,"id":"2132480711135203328","type":"photo","url":"https://pbs.twimg.com/media/HZgX6I2WEAADu-7.jpg","width":436},{"height":681,"id":"2132480752650522624","type":"photo","url":"https://pbs.twimg.com/media/HZgX8jgXkAAVov4.png","width":427}],"post_id":"2132494468901413357","post_url":"https://x.com/i/status/2132494468901413357","posted_at":"2026-12-14T15:14:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132268299794755920"},"quotes":"https://x.com/i/status/2132494468901413357","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Unfortunately, "Dario absurdly underestimates the risks and has a crazy view of how likely Anthropic is to succeed, not shared by his own alignment staff" is compatible with "Dario massively soft-pedals the risks to journalists even relative to his own views". We're allowed to have CEOs who are worst-case in multiple ways simultaneously.
+>
+> (This is maybe easier to appreciate in a world where the other AI CEOs are Sam Altman, Mark Zuckerberg, and Elon Musk. Dario makes a lot more sense as a member of that reference class.)
+>
+> On the Dwarkesh podcast, Dario said: "There will be powerful models; they will be agentic, we're getting towards them. If such a model wanted to wreak havoc and destroy humanity or whatever, I think we have basically no ability to stop it."
+>
+> But when Anderson Cooper asked "Do you earnestly believe that AI could kill all humans?", Dario dodged the question entirely. For some reason, the answers Dario gives to a niche insider audience are almost never the answers he feels comfortable giving to the general public.
+>
+> Likewise, his congressional testimony massively plays down the risk relative to his own models.
+>
+> You don't need Evan-Hubinger-level p(doom) in order to think it's insane to let the race to ASI continue. If the public knew and shared Dario's actual views, frontier R&amp;D would be shut down before the workday ended today.
+>
+> By all appearances, Dario doesn't want that.
+>
+> Or he's more scared of Anthropic getting unfairly targeted if he's honest with journalists than he is hopeful about international regulations.
+>
+> And his conscience is apparently satisfied with 'I didn't technically lie'; he feels no responsibility to inform policymakers or the general public about the scale or severity of the situation we're in, with anything like the level of candor he displayed with Dwarkesh.
+>
+> That, at least, is how I make sense of this frankly weird combination of behavior.
+>
+> Buried in a two-hour insider interview, he's willing to speak his mind.
+>
+> Asked the same question on prime time, he dissembles.
+>
+> And if he lucks into a prime-time interview question that happens to be phrased just right to let him massively play down the risks relative to his actual views -- because the interviewer stipulated "kills all humans" and "in the next decade" and "10% likely" -- then he excitedly jumps on the opportunity to give a very loud, clear yes-or-no answer.
+>
+> (Before tangenting off into probability-theory land, which presumably feels like safer turf than saying anything about his reasoning or his threat models.)
+>
+> It isn't a coincidence that Dario jumps on framings that let him soft-pedal the risk, and dodges the question otherwise. This is not Dario just having an anodyne view of the technology and being candid about his views.
+>
+> It's him having an anodyne view and not even being honest about that view, because he knows that even his unusually-optimistic view would sound utterly terrifying to most Americans.
+
+**Quote** · <https://x.com/i/status/2132494468901413357>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@FakePsyho · 2026-12-14T15:14:35+00:00](<https://x.com/i/status/2132494468901413357>) · Quoted by [@robbensinger](<https://x.com/i/status/2132554086692364515>)
+
+<!-- radar-text quote_post.text -->
+> There are two Darios
+>
+> Dario on 60 Minutes:
+> My p(doom) is much lower than 10% and probabilities are dumb
+>
+> Dario under oath (Jan 2026):
+> Yeah, I still think there's a 25-30% chance that humanity is fucked and the only reason why it might be lower is thanks to Anthropic https://t.co/fjxgNFtzfC
+
+**Quote** · <https://x.com/i/status/2132268299794755920> · shown elsewhere
+
+**Links** · <https://t.co/fjxgNFtzfC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4?format=png&amp;name=orig>)
 
 ## [@OpenAI · 2026-12-14T19:24:14+00:00](<https://x.com/i/status/2132557293476823050>)
 
@@ -273017,6 +273155,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhfaIKa8AEvQTa?format=jpg&amp;name=orig>)
 
+## [@garrytan · 2026-12-14T20:11:11+00:00](<https://x.com/i/status/2132569109779124531>)
+
+<!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","media":[{"height":1024,"id":"2132569067789918208","type":"photo","url":"https://pbs.twimg.com/media/HZhoRLCaoAA6eUy.jpg","width":1024}],"post_id":"2132569109779124531","post_url":"https://x.com/i/status/2132569109779124531","posted_at":"2026-12-14T20:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Jacky Liang was a 42-year-old father and Cantonese chef. He was on his way home from an 11-hour shift when he was beaten on a Brooklyn subway platform. He died nine days later.
+>
+> What does justice look like for his family? And how do we make sure Asian Americans are protected?
+>
+> Tonight at 7 PM Pacific, join Dion Lim, the Liang family's attorney Jennifer Wu, Santa Clara County prosecutor Paul Jhin and Bay Area survivors of violence at the Commonwealth Club in San Francisco.
+>
+> Free to attend in person or online.
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhoRLCaoAA6eUy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhoRLCaoAA6eUy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhoRLCaoAA6eUy?format=jpg&amp;name=orig>)
+
 ## [@NunoSempere · 2026-12-14T20:23:56+00:00](<https://x.com/i/status/2132572318215950836>)
 
 <!-- radar-post {"author":{"handle":"NunoSempere","id":"1033457034308608006","name":"Nuño Sempere (in Asunción)"},"kind":"repost","post_id":"2132572318215950836","post_url":"https://x.com/i/status/2132572318215950836","posted_at":"2026-12-14T20:23:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kejca","id":"551045767","name":"Kevin Carpenter"},"kind":"original","links":["https://t.co/2yjrsmhRyZ"],"media":[{"height":1049,"id":"2132535120586268672","type":"photo","url":"https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg","width":1305}],"post_id":"2132535123551604911","post_url":"https://x.com/i/status/2132535123551604911","posted_at":"2026-12-14T17:56:08+00:00"},"quotes":"https://x.com/i/status/2132535123551604911","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -273040,6 +273199,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ?format=jpg&amp;name=orig>)
+
+## [@RepLiccardo · 2026-12-14T20:56:57+00:00](<https://x.com/i/status/2132580626091946103>)
+
+<!-- radar-post {"author":{"handle":"RepLiccardo","id":"1875008939714056192","name":"Rep. Sam Liccardo"},"kind":"repost","media":[{"height":1350,"id":"2132580241759473664","type":"photo","url":"https://pbs.twimg.com/media/HZhyblUXEAA-yRF.jpg","width":1080},{"height":1350,"id":"2132580241851731968","type":"photo","url":"https://pbs.twimg.com/media/HZhyblqW0AAJ-X0.jpg","width":1080},{"height":1350,"id":"2132580241788870656","type":"photo","url":"https://pbs.twimg.com/media/HZhyblbXoAAYnoC.jpg","width":1080}],"post_id":"2132580626091946103","post_url":"https://x.com/i/status/2132580626091946103","posted_at":"2026-12-14T20:56:57+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> We don’t talk to the Chinese because we trust them or agree with them; we shouldn’t and don’t. We talk to the Chinese because—as with the USSR during the Cold War—all of our lives depend on it.
+>
+> Our bipartisan Global AI Safety Act aims to facilitate cooperation between American and Chinese AI safety experts.
+>
+> A lot of technical work must begin now, before political leadership can ever fruitfully meet at the negotiating table. Both nations must forge shared safety metrics, rigorous evaluation protocols, standardized testing, and critical verification mechanisms.
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhyblUXEAA-yRF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhyblUXEAA-yRF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhyblUXEAA-yRF?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZhyblqW0AAJ-X0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhyblqW0AAJ-X0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhyblqW0AAJ-X0?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZhyblbXoAAYnoC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhyblbXoAAYnoC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhyblbXoAAYnoC?format=jpg&amp;name=orig>)
 
 ## [@ThePrimeagen · 2026-12-14T21:05:17+00:00](<https://x.com/i/status/2132582724540281302>)
 
@@ -273133,6 +273319,28 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=orig>)
+
+## [@AIpolicynetwork · 2026-12-14T22:23:12+00:00](<https://x.com/i/status/2132602332194226605>)
+
+<!-- radar-post {"author":{"handle":"AIpolicynetwork","id":"2014820123668848640","name":"AI Policy Network"},"kind":"repost","post_id":"2132602332194226605","post_url":"https://x.com/i/status/2132602332194226605","posted_at":"2026-12-14T22:23:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132501949731746274","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Internally-deployed frontier models are far more powerful than publicly released ones, with no transparency into the risks they pose. Thank you to @SenatorBanks &amp;amp; @SenatorAndyKim for your leadership addressing this.
+
+**Quote** · <https://x.com/i/status/2132501949731746274> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@mealreplacer · 2026-12-14T23:04:50+00:00](<https://x.com/i/status/2132612808680628482>)
+
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2132612808680628482","post_url":"https://x.com/i/status/2132612808680628482","posted_at":"2026-12-14T23:04:50+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I've recently updated pretty considerably towards the grumbly rationalists' views on Anthropic and its leadership, which a few years ago I thought were consistently too deranged.
+>
+> These days I largely find that perspective more compelling than the majority of what I'm seeing come out of Anthropic.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@zhangir_azerbay · 2026-12-14T23:05:41+00:00](<https://x.com/i/status/2132613024842437019>)
 
