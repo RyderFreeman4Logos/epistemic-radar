@@ -272489,6 +272489,35 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132204529177223169/vid/avc1/720x1280/3lLJW_D31d4C8jsf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132204529177223169/img/AH6unifKZWrOkNoJ.jpg>)
 
+## [@tombibbys · 2026-12-14T03:57:25+00:00](<https://x.com/i/status/2132324050689261630>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/o26EM0jCP1"],"media":[{"height":639,"id":"2132323834439028736","type":"photo","url":"https://pbs.twimg.com/media/HZeJOtnWUAAH8__.png","width":480},{"height":516,"id":"2132324026013888513","type":"photo","url":"https://pbs.twimg.com/media/HZeJZ3SWsAEdhGs.png","width":387}],"post_id":"2132324050689261630","post_url":"https://x.com/i/status/2132324050689261630","posted_at":"2026-12-14T03:57:25+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Top 5 figures based on estimated death tolls:
+>
+> 1) Dario Amodei 🇺🇸 — 8 billion*
+> 2) Mao Zedong 🇨🇳 — 40–70M
+> 3) Genghis Khan 🇲🇳 — 30–40M
+> 4) Joseph Stalin 🇷🇺 — 20–40M
+> 5) Adolf Hitler 🇩🇪 — 17–25M
+>
+> *projected https://t.co/o26EM0jCP1
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/o26EM0jCP1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZeJOtnWUAAH8__?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZeJOtnWUAAH8__.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZeJOtnWUAAH8__?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZeJZ3SWsAEdhGs?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZeJZ3SWsAEdhGs.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZeJZ3SWsAEdhGs?format=png&amp;name=orig>)
+
 ## [@JayHe748646 · 2026-12-14T04:15:37+00:00](<https://x.com/i/status/2132328631196160007>)
 
 <!-- radar-post {"author":{"handle":"JayHe748646","id":"1896849628341075968","name":"Junzhe (JJ) He"},"kind":"repost","post_id":"2132328631196160007","post_url":"https://x.com/i/status/2132328631196160007","posted_at":"2026-12-14T04:15:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -273619,6 +273648,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhOR7eXwAEwSGF?format=jpg&amp;name=orig>)
 
+## [@DoctorYev · 2026-12-14T18:17:46+00:00](<https://x.com/i/status/2132540568379220366>)
+
+<!-- radar-post {"author":{"handle":"DoctorYev","id":"1504937177666699264","name":"Yev Marusenko"},"kind":"repost","links":["https://t.co/njMNqU1huu"],"media":[{"duration":9,"format":"video/mp4","height":1080,"id":"2132539846120087552","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132539846120087552/img/Q2ntThYpOvT4t7ZU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132539846120087552/vid/avc1/1920x1080/Py61OZzM7uOVybiU.mp4","width":1920}],"post_id":"2132540568379220366","post_url":"https://x.com/i/status/2132540568379220366","posted_at":"2026-12-14T18:17:46+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> so you're telling me GPT-Astra 6.3 can read passwords from my eyeballs? https://t.co/njMNqU1huu
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/njMNqU1huu>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132539846120087552/img/Q2ntThYpOvT4t7ZU.jpg>)](<https://video.twimg.com/amplify_video/2132539846120087552/vid/avc1/1920x1080/Py61OZzM7uOVybiU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132539846120087552/vid/avc1/1920x1080/Py61OZzM7uOVybiU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132539846120087552/img/Q2ntThYpOvT4t7ZU.jpg>)
+
 ## [@miu21590 · 2026-12-14T18:20:10+00:00](<https://x.com/i/status/2132541170123215297>)
 
 <!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","link_card":{"title":"What models do when humanity disappears · Octopus OS","url":"https://octopus-os.si/experiments/silent-earth/"},"links":["https://octopus-os.si/experiments/silent-earth/","https://t.co/KTY0tmDAWr"],"post_id":"2132541170123215297","post_url":"https://x.com/i/status/2132541170123215297","posted_at":"2026-12-14T18:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
@@ -274012,6 +274058,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZh0lufWwAAqpyE?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZh0lufWwAAqpyE?format=png&amp;name=orig>)
+
+## [@allierrrrr · 2026-12-14T21:11:33+00:00](<https://x.com/i/status/2132584302252875827>)
+
+<!-- radar-post {"author":{"handle":"allierrrrr","id":"3876785533","name":"Allie Rutherford"},"kind":"repost","links":["https://t.co/1c2ZoudNjY"],"media":[{"duration":104.233,"format":"video/mp4","height":960,"id":"2132584287694401536","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132584287694401536/img/4pMJ4bhXo1QAIDYR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132584287694401536/vid/avc1/540x960/yW5muSuep0csywi6.mp4","width":540}],"post_id":"2132584302252875827","post_url":"https://x.com/i/status/2132584302252875827","posted_at":"2026-12-14T21:11:33+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> This dude makes a pretty compelling argument! 🫣
+>
+> "I don't think AI is a big threat because I don't want it to be."
+>
+> "AI doom scenarios are both weird and scary. Those are two things that I don't like. And so that's the least likely quadrant."
+>
+> Video by kevinmcnulty on IG https://t.co/1c2ZoudNjY
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/1c2ZoudNjY>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132584287694401536/img/4pMJ4bhXo1QAIDYR.jpg>)](<https://video.twimg.com/amplify_video/2132584287694401536/vid/avc1/540x960/yW5muSuep0csywi6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132584287694401536/vid/avc1/540x960/yW5muSuep0csywi6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132584287694401536/img/4pMJ4bhXo1QAIDYR.jpg>)
 
 ## [@wucchinaaffairs · 2026-12-14T21:16:31+00:00](<https://x.com/i/status/2132585549475303883>)
 
@@ -274458,6 +274527,57 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK?format=jpg&amp;name=orig>)
+
+## [@xiangxiang103 · 2026-12-15T05:10:42+00:00](<https://x.com/i/status/2132704884487225356>)
+
+<!-- radar-post {"author":{"handle":"xiangxiang103","id":"1385766205403713536","name":"雨哥向前冲"},"kind":"repost","links":["https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF","https://t.co/0VRC5Of5NE"],"media":[{"height":1744,"id":"2132704638600400896","type":"photo","url":"https://pbs.twimg.com/media/HZjjkbqa0AAmwJE.jpg","width":3318}],"post_id":"2132704884487225356","post_url":"https://x.com/i/status/2132704884487225356","posted_at":"2026-12-15T05:10:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132678112123199813","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 12 GB 显卡 + 64 GB 内存，在家也能跑 748B 的无审查版 DeepSeek V4.1 Flash 1214！
+>
+> 为了搞清楚 510 GB 的原版权重是怎么硬塞进家用电脑的，我把 AtomicChat 公开的 Hugging Face 仓库、官方指南和实测 JSON 全翻了一遍，整理成这份拆解和排雷清单，建议先收藏。
+>
+> 📌 凭什么 12 GB 显存扛得住 748B？
+>
+> DeepSeek V4.1 Flash 1214 是 552B 主干加 196B Engram 条件记忆表，原版权重 510.3 GB，但每次生成只激活 16B 参数（384 个路由专家每次只亮 6 个）。
+>
+> AtomicChat 用了三招硬把门槛打下来：
+>
+> 1. 混合极限量化（GSQ-RCO）
+> 关键层保留精度，路由专家压到 2-bit 级别，总文件从 510 GB 砍到 223 GB 起步。
+>
+> 2. 显存、内存、SSD 三级卸载
+> 12 GB 显存只留高频热层和 KV Cache，64 GB 内存当缓冲，把最占地方的 Engram 查表分片和大部分冷门专家直接卸到 NVMe SSD 按需读取。Engram 本质是按 token 稀疏查表，不走全矩阵乘法，天生适合放硬盘。
+>
+> 3. 手术刀式去拒答（Abliteration）
+> 没重训，量化包里所有路由专家字节级原样保留，只把注意力输出、共享专家和 Engram 里的拒答方向投影消除，单独导出的 LoRA 补丁才约 459 MB。
+>
+> ⚠️ 翻完仓库实测表，3 个宣传和现实的落差
+>
+> 1. 拒答率 100% 降到 0% 是营销口径
+> 点进仓库的 cards/rungs.json，246 GB 档（IQ2_XS-Engram-Q2_K）在 JailbreakBench 英文拒答率实际是 82.7% 降到 14.8%，223 GB 档（IQ2_XXS-Engram-Q3_K）是 85.2% 降到 6.2%，高思考模式 30 题里仍各有 4 题拒答，223 GB 档还出现了 2 次思考死循环。两个档位在元数据里目前全是 pass: false，README 也坦承没全过质量门槛就先按实测放出了。
+>
+> 2. 保留 90% 质量，不等于保留 90% 智商
+> 这个数字指的是基础量化版的 Next-Token Top-1 一致率（文本 85% 到 89%，代码 90% 到 93%）和 200 题 MMLU。AtomicChat 自己指南都注明了：90% 匹配率不代表 OSWorld 或编程 Agent 这类长链路任务还能保住 90% 能力。
+>
+> 3. 能跑起来不等于跑得快，硬盘和速度是硬伤
+> 最小档也要 223 GB 空间（推文里提到的 110.6 GB 原尺寸 Engram 对应的是 292 GB 到 304 GB 大档）。64 GB 内存装不下全量权重，每吐一个字都要从 SSD 随机读专家和查表，速度会被硬盘死死卡住，官方页面直接注明未测推理速度。
+>
+> 说句实在话，Engram 查表卸 SSD 加只改残差写入的思路，非常值得关注本地部署的朋友研究；但要是想拿来当主力离线 Agent，先别急着腾 250 GB 硬盘，等一版过检的新档位更稳。
+>
+> 仓库直达：https://t.co/0VRC5Of5NE
+
+**Quote** · <https://x.com/i/status/2132678112123199813> · archived separately
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF> · <https://t.co/0VRC5Of5NE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
