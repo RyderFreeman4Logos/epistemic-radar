@@ -274806,6 +274806,57 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=orig>)
 
+## [@littIeramblings · 2026-12-15T11:20:28+00:00](<https://x.com/i/status/2132797938858356787>)
+
+<!-- radar-post {"author":{"handle":"littIeramblings","id":"617055739","name":"sarah"},"kind":"repost","links":["https://longerramblings.substack.com/p/what-would-it-mean-to-ban-recursive","https://t.co/OivvMKkZ7C","https://t.co/TKC2MFa6N6"],"media":[{"height":446,"id":"2132797597781725184","type":"photo","url":"https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE.png","width":1340}],"post_id":"2132797938858356787","post_url":"https://x.com/i/status/2132797938858356787","posted_at":"2026-12-15T11:20:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132645488088535228","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> this is the kind of extremely high bar for defining "full RSI" that I was worried about when i wrote my blog post on banning recursive self-improvement
+> https://t.co/OivvMKkZ7C https://t.co/TKC2MFa6N6
+
+**Quote** · <https://x.com/i/status/2132645488088535228> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://longerramblings.substack.com/p/what-would-it-mean-to-ban-recursive> · <https://t.co/OivvMKkZ7C> · <https://t.co/TKC2MFa6N6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZk4HXmWEAAC5ZE?format=png&amp;name=orig>)
+
+## [@MackenZ_arnold · 2026-12-15T15:21:25+00:00](<https://x.com/i/status/2132858573503844651>)
+
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","post_id":"2132858573503844651","post_url":"https://x.com/i/status/2132858573503844651","posted_at":"2026-12-15T15:21:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132626752606548027","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> This is your daily reminder that there's ALREADY a place to make binding commitments. And it's not your blog!
+>
+> SB 53 already allows companies to make legally binding commitments.
+>
+> So what commitments could they sensibly make today?
+>
+> (1) Prohibit agents doing any of the following without human approval:
+> - starting training runs
+> - altering their own or other's weights
+> - changing their own or other's permissions
+> - changing their own or other's monitors
+>
+> (2) Require a formal assessment before initiating new training runs, with clear signoffs and chains of responsibility. A lot of the focus would be on ~do we know what the f* is happening. See, e.g., Gillian Hadfield and @bahradx 's work on comprehension audits
+>
+> (3) Monitor advanced agents involved in AI R&amp;D, and having automated stops if certain criteria are met
+>
+> (4) Candidly report evidence of strong/runaway RSI to the government and the public
+>
+> All of these seem feasible to implement unilaterally, and don't require massive cost.&#32;
+>
+> Companies should additional step up to the plate and consider deployment lags, compute caps, and other stronger actions. But I fully expect those will take wider coordination or mandates.
+
+**Quote** · <https://x.com/i/status/2132626752606548027> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@Jackywine · 2026-12-15T15:40:34+00:00](<https://x.com/i/status/2132863392381829585>)
 
 <!-- radar-post {"author":{"handle":"Jackywine","id":"1404738934043602947","name":"Jackywine"},"kind":"repost","links":["https://t.co/y2Fx46mDof"],"media":[{"height":2880,"id":"2132863323297443841","type":"photo","url":"https://pbs.twimg.com/media/HZlz5GOacAEsT5K.jpg","width":1680},{"height":2880,"id":"2132863342272552960","type":"photo","url":"https://pbs.twimg.com/media/HZlz6M6boAATvPV.jpg","width":1680},{"height":2880,"id":"2132863358571552768","type":"photo","url":"https://pbs.twimg.com/media/HZlz7JoaoAALT2s.jpg","width":1680},{"height":2880,"id":"2132863379169763329","type":"photo","url":"https://pbs.twimg.com/media/HZlz8WXaYAEhHLC.jpg","width":1680}],"post_id":"2132863392381829585","post_url":"https://x.com/i/status/2132863392381829585","posted_at":"2026-12-15T15:40:34+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
