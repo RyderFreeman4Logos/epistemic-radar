@@ -274676,6 +274676,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA?format=jpg&amp;name=orig>)
 
+## [@HumanHarlan · 2026-12-15T08:11:06+00:00](<https://x.com/i/status/2132750280387371232>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://ai-protests.com/","https://t.co/42gGdHpa1M","https://t.co/BgcaTAaRsP"],"media":[{"height":939,"id":"2132750109729546240","type":"photo","url":"https://pbs.twimg.com/media/HZkM7M0a4AADWuZ.jpg","width":1670}],"post_id":"2132750280387371232","post_url":"https://x.com/i/status/2132750280387371232","posted_at":"2026-12-15T08:11:06+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> There is now a site to track AI protests!
+>
+> https://t.co/BgcaTAaRsP https://t.co/42gGdHpa1M
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://ai-protests.com/> · <https://t.co/42gGdHpa1M> · <https://t.co/BgcaTAaRsP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZkM7M0a4AADWuZ?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
