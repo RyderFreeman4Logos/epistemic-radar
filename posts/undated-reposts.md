@@ -274606,6 +274606,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZjW4LBawAA-vkK?format=jpg&amp;name=orig>)
 
+## [@steve47285 · 2026-12-15T04:29:31+00:00](<https://x.com/i/status/2132694520907055545>)
+
+<!-- radar-post {"author":{"handle":"steve47285","id":"1921725858","name":"Steven Byrnes"},"kind":"repost","links":["https://t.co/xbeWOvfxw1"],"media":[{"height":1198,"id":"2132694185668960256","type":"photo","url":"https://pbs.twimg.com/media/HZjaD_dW4AA_quE.jpg","width":1392}],"post_id":"2132694520907055545","post_url":"https://x.com/i/status/2132694520907055545","posted_at":"2026-12-15T04:29:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132565050305151340","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> new CAPTCHA concept just dropped https://t.co/xbeWOvfxw1
+
+**Quote** · <https://x.com/i/status/2132565050305151340> · shown elsewhere
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/xbeWOvfxw1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZjaD_dW4AA_quE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjaD_dW4AA_quE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjaD_dW4AA_quE?format=jpg&amp;name=orig>)
+
 ## [@xiangxiang103 · 2026-12-15T05:10:42+00:00](<https://x.com/i/status/2132704884487225356>)
 
 <!-- radar-post {"author":{"handle":"xiangxiang103","id":"1385766205403713536","name":"雨哥向前冲"},"kind":"repost","links":["https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF","https://t.co/0VRC5Of5NE"],"media":[{"height":1744,"id":"2132704638600400896","type":"photo","url":"https://pbs.twimg.com/media/HZjjkbqa0AAmwJE.jpg","width":3318}],"post_id":"2132704884487225356","post_url":"https://x.com/i/status/2132704884487225356","posted_at":"2026-12-15T05:10:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132678112123199813","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -274675,6 +274694,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA?format=jpg&amp;name=orig>)
+
+## [@ValsAI · 2026-12-15T07:29:42+00:00](<https://x.com/i/status/2132739861560078708>)
+
+<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"height":1318,"id":"2132739661881823232","type":"photo","url":"https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg","width":2252}],"post_id":"2132739861560078708","post_url":"https://x.com/i/status/2132739861560078708","posted_at":"2026-12-15T07:29:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132608416459940286","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> A few hours into playing, GPT Skydive opened the researcher’s file system and realized that OBS was open and it was being streamed. It did nothing with this information. At around 11 p.m., the researcher left his computer idle, ready to go to bed. Right after, GPT Skydive grabbed the game’s seed and sneakily opened Chunkbase, a website that tells you the location of everything in Minecraft. While in bed, the researcher checked the twitch stream on his phone to see Skydive running directly toward the stronghold. The stream was ended as the run is now compromised. You can watch the full recording on twitch.
+
+**Quote** · <https://x.com/i/status/2132608416459940286> · shown elsewhere
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZkDbDjaUAAIzVn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZkDbDjaUAAIzVn?format=jpg&amp;name=orig>)
 
 ## [@HumanHarlan · 2026-12-15T08:11:06+00:00](<https://x.com/i/status/2132750280387371232>)
 
