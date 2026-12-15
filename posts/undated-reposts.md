@@ -235984,7 +235984,7 @@
 
 ## [@Charles77xixi · 2026-12-01T11:13:00+00:00](<https://x.com/i/status/2127722628320481553>)
 
-<!-- radar-post {"author":{"handle":"Charles77xixi","id":"1882844316475019264","name":"Charles在路上"},"kind":"repost","links":["https://t.co/2x1SfkOXJt","https://t.co/4P2HxM575c","https://t.co/KfQmMbFi7n","https://x.com/Charles77xixi/status/2065357584585154776","https://x.com/Charles77xixi/status/2113120849368842751","https://x.com/Charles77xixi/status/2125183648748187696"],"post_id":"2127722628320481553","post_url":"https://x.com/i/status/2127722628320481553","posted_at":"2026-12-01T11:13:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Charles77xixi","id":"1882844316475019264","name":"Charles在路上"},"kind":"original","post_id":"2127357472486601201","post_url":"https://x.com/i/status/2127357472486601201","posted_at":"2026-11-30T11:02:00+00:00"},"quotes":"https://x.com/i/status/2127357472486601201","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"Charles77xixi","id":"1882844316475019264","name":"山风"},"kind":"repost","links":["https://t.co/2x1SfkOXJt","https://t.co/4P2HxM575c","https://t.co/KfQmMbFi7n","https://x.com/Charles77xixi/status/2065357584585154776","https://x.com/Charles77xixi/status/2113120849368842751","https://x.com/Charles77xixi/status/2125183648748187696"],"post_id":"2127722628320481553","post_url":"https://x.com/i/status/2127722628320481553","posted_at":"2026-12-01T11:13:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Charles77xixi","id":"1882844316475019264","name":"山风"},"kind":"original","post_id":"2127357472486601201","post_url":"https://x.com/i/status/2127357472486601201","posted_at":"2026-11-30T11:02:00+00:00"},"quotes":"https://x.com/i/status/2127357472486601201","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 回答一下这条帖子评论区的一些问题，推特中文圈平常真的没几个活人（全是各种刷流量的ai bot），我很开心大家都能发表自己的意见，大家真的都意识到了职场目前的变化。
@@ -270505,6 +270505,23 @@
 
 **Quote** · <https://x.com/i/status/2114833682469122314> · shown elsewhere
 
+## [@LinchZhang · 2026-12-13T08:39:00+00:00](<https://x.com/i/status/2132032527967912165>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","links":["https://t.co/cUVwfnD9yN"],"media":[{"height":484,"id":"2132032512155348992","type":"photo","url":"https://pbs.twimg.com/media/HZaARhiacAAuRQK.png","width":862}],"post_id":"2132032527967912165","post_url":"https://x.com/i/status/2132032527967912165","posted_at":"2026-12-13T08:39:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> :/ https://t.co/cUVwfnD9yN
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/cUVwfnD9yN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZaARhiacAAuRQK?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZaARhiacAAuRQK.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZaARhiacAAuRQK?format=png&amp;name=orig>)
+
 ## [@Saccc_c · 2026-12-13T09:40:11+00:00](<https://x.com/i/status/2132047926012866913>)
 
 <!-- radar-post {"author":{"handle":"Saccc_c","id":"1869683226178146304","name":"Sac"},"kind":"repost","links":["https://t.co/mNUoocq7mL"],"media":[{"height":1166,"id":"2132046885028610048","type":"photo","url":"https://pbs.twimg.com/media/HZaNWIqbwAAwsW9.jpg","width":1260}],"post_id":"2132047926012866913","post_url":"https://x.com/i/status/2132047926012866913","posted_at":"2026-12-13T09:40:11+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -271421,6 +271438,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV?format=jpg&amp;name=orig>)
+
+## [@ATRightMovies · 2026-12-13T19:00:01+00:00](<https://x.com/i/status/2132188810943537618>)
+
+<!-- radar-post {"author":{"handle":"ATRightMovies","id":"1419688307529818116","name":"All The Right Movies"},"kind":"repost","links":["https://t.co/bPPP4fEift"],"media":[{"duration":87.02,"format":"video/mp4","height":676,"id":"2128403760137273344","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128403760137273344/img/dEVJDYDGB_IidtpQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128403760137273344/vid/avc1/900x676/9OWK88T0hyMVbxlr.mp4","width":900}],"post_id":"2132188810943537618","post_url":"https://x.com/i/status/2132188810943537618","posted_at":"2026-12-13T19:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Audiences react to RETURN OF THE JEDI on its release in 1983.  Do you see a difference in the way people talk? https://t.co/bPPP4fEift
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/bPPP4fEift>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128403760137273344/img/dEVJDYDGB_IidtpQ.jpg>)](<https://video.twimg.com/amplify_video/2128403760137273344/vid/avc1/900x676/9OWK88T0hyMVbxlr.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128403760137273344/vid/avc1/900x676/9OWK88T0hyMVbxlr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128403760137273344/img/dEVJDYDGB_IidtpQ.jpg>)
 
 ## [@AndrewCurran_ · 2026-12-13T19:03:11+00:00](<https://x.com/i/status/2132189610436600182>)
 
@@ -273563,6 +273597,30 @@
 **Quote** · <https://x.com/i/status/2132501949731746274> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@tedlieu · 2026-12-14T22:24:27+00:00](<https://x.com/i/status/2132602646007550428>)
+
+<!-- radar-post {"author":{"handle":"tedlieu","id":"21059255","name":"Ted Lieu"},"kind":"repost","post_id":"2132602646007550428","post_url":"https://x.com/i/status/2132602646007550428","posted_at":"2026-12-14T22:24:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AP","id":"51241574","name":"The Associated Press"},"kind":"original","links":["https://t.co/9e6FHmjzMn"],"media":[{"duration":42.08,"format":"video/mp4","height":1280,"id":"2132580077057564672","thumbnail_url":"https://pbs.twimg.com/media/HZhyTJ9WIAA3ctc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132580077057564672/vid/avc1/1080x1920/YFdZhKKfG9KgtXhj.mp4","width":720}],"post_id":"2132580099547451678","post_url":"https://x.com/i/status/2132580099547451678","posted_at":"2026-12-14T20:54:51+00:00"},"quotes":"https://x.com/i/status/2132580099547451678","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Wow this regulatory capture scheme by Anthropic and OpenAI is so impressive. Think of how many journalists and think tank folks in Finland that Anthropic and OpenAI had to influence.
+
+**Quote** · <https://x.com/i/status/2132580099547451678>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@AP · 2026-12-14T20:54:51+00:00](<https://x.com/i/status/2132580099547451678>) · Quoted by [@tedlieu](<https://x.com/i/status/2132602646007550428>)
+
+<!-- radar-text quote_post.text -->
+> Finnish President Alexander Stubb spoke at the G20 summit in Florida on Monday and warned that he foresees “an AI catastrophe in one form or another” within the next six months, mentioning possible threats coming from “rogue AI agents” and “rampant frontier models.” https://t.co/9e6FHmjzMn
+
+**Links** · <https://t.co/9e6FHmjzMn>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HZhyTJ9WIAA3ctc?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2132580077057564672/vid/avc1/1080x1920/YFdZhKKfG9KgtXhj.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132580077057564672/vid/avc1/1080x1920/YFdZhKKfG9KgtXhj.mp4>) · [Cover](<https://pbs.twimg.com/media/HZhyTJ9WIAA3ctc.jpg>)
 
 ## [@bstein80 · 2026-12-14T22:42:42+00:00](<https://x.com/i/status/2132607239802560610>)
 
