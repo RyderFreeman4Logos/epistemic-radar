@@ -194773,7 +194773,7 @@
 
 ## [@akarlin · 2026-12-12T04:29:14+00:00](<https://x.com/i/status/2131607283058770287>)
 
-<!-- radar-post {"author":{"handle":"akarlin","id":"23549130","name":"Anatoly Karlin 🧲💯"},"kind":"repost","post_id":"2131607283058770287","post_url":"https://x.com/i/status/2131607283058770287","posted_at":"2026-12-12T04:29:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131586257356832970","post_url":"https://x.com/i/status/2131586257356832970","posted_at":"2026-12-12T03:05:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131555092524617863"},"quotes":"https://x.com/i/status/2131586257356832970","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"akarlin","id":"23549130","name":"Anatoly Karlin 🧲💯"},"kind":"repost","post_id":"2131607283058770287","post_url":"https://x.com/i/status/2131607283058770287","posted_at":"2026-12-12T04:29:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"verbine","id":"879829202312232960","name":"Elad Verbin"},"kind":"quote","post_id":"2131586257356832970","post_url":"https://x.com/i/status/2131586257356832970","posted_at":"2026-12-12T03:05:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AronestyErik","id":"1586907747030896641","name":"Erik Aronesty"},"kind":"reply","post_id":"2131555092524617863","post_url":"https://x.com/i/status/2131555092524617863","posted_at":"2026-12-12T01:01:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"o_herminator","id":"758432349797359617","name":"Herminator"},"kind":"reply","post_id":"2131325549121524020","post_url":"https://x.com/i/status/2131325549121524020","posted_at":"2026-12-11T09:49:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131276963277124075"},"reply_to":"https://x.com/i/status/2131325549121524020"},"quotes":"https://x.com/i/status/2131555092524617863"},"quotes":"https://x.com/i/status/2131586257356832970","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Yudkowsky once observed that the minimum IQ needed to destroy the world drops by 1 every 18 months (Moore's Law of Mad Science).
@@ -194806,6 +194806,24 @@
 > 2. it lets a group of 3 competent people have enough leverage to do a world-destroying thing that would formerly take 100+ competent people. And in a group of 3, a ploy might manage to be kept a secret.
 
 **Quote** · <https://x.com/i/status/2131555092524617863>
+
+**Quoted post** · @AronestyErik
+
+<!-- radar-text quote_post.quote_post.text -->
+> @o_herminator @verbine I don't understand why people think it's actually hard to develop bio weapons&#32;
+>
+> it never has been&#32;
+>
+> the main reason people aren't doing it is because people are either lazy or nice or both
+
+**Reply to** · <https://x.com/i/status/2131325549121524020>
+
+**Reply context** · @o_herminator · 2026-12-11T09:49:43+00:00 · <https://x.com/i/status/2131325549121524020>
+
+<!-- radar-text quote_post.quote_post.reply_post.text -->
+> @verbine hm.. if small open weight models get much more capable, then anyone with gaming gpus + wetlab can develop bioweapons.
+
+**Reply to** · <https://x.com/i/status/2131276963277124075>
 
 ## [@lukeprog · 2026-12-12T04:33:07+00:00](<https://x.com/i/status/2131608260197364174>)
 
@@ -195053,7 +195071,7 @@
 
 ## [@0xValkyrie_ai · 2026-12-12T10:25:53+00:00](<https://x.com/i/status/2131697037758673157>)
 
-<!-- radar-post {"author":{"handle":"0xValkyrie_ai","id":"1949110751677046784","name":"有志出海"},"kind":"repost","post_id":"2131697037758673157","post_url":"https://x.com/i/status/2131697037758673157","posted_at":"2026-12-12T10:25:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"quote","post_id":"2131591039794512038","post_url":"https://x.com/i/status/2131591039794512038","posted_at":"2026-12-12T03:24:41+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2131305876560769443"},"quotes":"https://x.com/i/status/2131591039794512038","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"author":{"handle":"0xValkyrie_ai","id":"1949110751677046784","name":"有志出海"},"kind":"repost","post_id":"2131697037758673157","post_url":"https://x.com/i/status/2131697037758673157","posted_at":"2026-12-12T10:25:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"quote","post_id":"2131591039794512038","post_url":"https://x.com/i/status/2131591039794512038","posted_at":"2026-12-12T03:24:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"quote","post_id":"2131305876560769443","post_url":"https://x.com/i/status/2131305876560769443","posted_at":"2026-12-11T08:31:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"original","media":[{"height":1348,"id":"2131227213760798720","type":"photo","url":"https://pbs.twimg.com/media/HZOj2_PboAARyPL.png","width":1710},{"height":937,"id":"2131227550198427648","type":"photo","url":"https://pbs.twimg.com/media/HZOkKkkacAAUdP_.jpg","width":2033}],"post_id":"2131227791765160016","post_url":"https://x.com/i/status/2131227791765160016","posted_at":"2026-12-11T03:21:16+00:00"},"quotes":"https://x.com/i/status/2131227791765160016"},"quotes":"https://x.com/i/status/2131305876560769443"},"quotes":"https://x.com/i/status/2131591039794512038","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > 其实和酒店的WiFi 无关，只要你切网络，没关Claude， 妄想反正VPN 不通， 其他流量应该也不通的， 但是不是的。原因如下：
@@ -195076,6 +195094,33 @@
 > 来深圳出趟差，连上酒店 WiFi，定时任务启动然后发一条请求，立马被封号，VPN 是一直开着的。
 
 **Quote** · <https://x.com/i/status/2131305876560769443>
+
+**Quoted post** · @bozhou_ai
+
+<!-- radar-text quote_post.quote_post.text -->
+> 做了一轮开源节流，最终留下了这些 AI 订阅花费，开销是真不小啊
+>
+> Gemini 200$ -&gt; 这是干活主力
+> claude 100$  -&gt; 这是总策划
+> gpt 20$  -&gt; 纯粹给奥特曼一个面子
+> Grok 30$  -&gt; 为了蓝 V 认证，还有 gokbot 抓取 X 数据
+> heygen 30$   -&gt; 可以不用自己出镜录视频
+> banwagong 17$ -&gt;  梯子
+>
+> 按 rmb算也两千六百多了，这是真贵啊
+
+**Quote** · <https://x.com/i/status/2131227791765160016>
+
+**Quoted post** · @bozhou_ai
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 有条件的一定要开一个 Gemini Ultra 20x，量是真顶啊， 模型又非常好用，而且开了 Ultra 以后，你就可以随心所欲地用蜂群模式，建议大家一定要用上蜂群模式
+>
+> 效果真的太好了 ，我现在所有剪视频，做版本迭代，都是 claude 写需求， codex 审查。然后反重力直接开个蜂群模式，效果都非常非常好
+>
+> 蜂群模式就是/swarm命令，它会自动创建 sub agent，就是类似于 Claude team功能
+
+**Media** · <https://pbs.twimg.com/media/HZOj2_PboAARyPL.png> · <https://pbs.twimg.com/media/HZOkKkkacAAUdP_.jpg>
 
 ## [@CuiMao · 2026-12-12T10:51:13+00:00](<https://x.com/i/status/2131703415290188218>)
 
@@ -196017,7 +196062,7 @@
 
 ## [@saphisaphisaphi · 2026-12-12T23:30:17+00:00](<https://x.com/i/status/2131894439924859127>)
 
-<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nikki_pwls","id":"1991980630897545216","name":"Oklouscores"},"kind":"reply","post_id":"2131593863106072965","post_url":"https://x.com/i/status/2131593863106072965","posted_at":"2026-12-12T03:35:54+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131592143038718085","post_url":"https://x.com/i/status/2131592143038718085","posted_at":"2026-12-12T03:29:04+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2131532351373205910"},"reply_to":"https://x.com/i/status/2131592143038718085"},"reply_to":"https://x.com/i/status/2131593863106072965"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"saphisaphisaphi","id":"1635662585570930689","name":"juice box"},"kind":"repost","post_id":"2131894439924859127","post_url":"https://x.com/i/status/2131894439924859127","posted_at":"2026-12-12T23:30:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131595984685654451","post_url":"https://x.com/i/status/2131595984685654451","posted_at":"2026-12-12T03:44:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nikki_pwls","id":"1991980630897545216","name":"Oklouscores"},"kind":"reply","post_id":"2131593863106072965","post_url":"https://x.com/i/status/2131593863106072965","posted_at":"2026-12-12T03:35:54+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yaBaneladgaM","id":"2037038001289592834","name":"VMX"},"kind":"reply","post_id":"2131592143038718085","post_url":"https://x.com/i/status/2131592143038718085","posted_at":"2026-12-12T03:29:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nikki_pwls","id":"1991980630897545216","name":"Oklouscores"},"kind":"original","post_id":"2131532351373205910","post_url":"https://x.com/i/status/2131532351373205910","posted_at":"2026-12-11T23:31:29+00:00"},"reply_to":"https://x.com/i/status/2131532351373205910"},"reply_to":"https://x.com/i/status/2131592143038718085"},"reply_to":"https://x.com/i/status/2131593863106072965"},"quotes":"https://x.com/i/status/2131595984685654451","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > you would tremble in fear if you heard how i talk about my computer
@@ -196046,6 +196091,11 @@
 > @nikki_pwls true cuz nobody cancelling Ninajirachi despite the stuff that came out against her since I Love My Computer was AOTY
 
 **Reply to** · <https://x.com/i/status/2131532351373205910>
+
+**Reply context** · @nikki_pwls · 2026-12-11T23:31:29+00:00 · <https://x.com/i/status/2131532351373205910>
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> I honestly don’t think anyone would be cancelling Daine rn if the album didn’t suck
 
 ## [@goodside · 2026-12-12T23:31:40+00:00](<https://x.com/i/status/2131894788362486042>)
 
