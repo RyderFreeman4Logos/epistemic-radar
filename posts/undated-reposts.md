@@ -270647,14 +270647,14 @@
 
 ## [@aaronscher · 2026-12-13T04:01:46+00:00](<https://x.com/i/status/2131962760179175591>)
 
-<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2131962760179175591","post_url":"https://x.com/i/status/2131962760179175591","posted_at":"2026-12-13T04:01:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131845509770006824","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2131962760179175591","post_url":"https://x.com/i/status/2131962760179175591","posted_at":"2026-12-13T04:01:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131845509770006824","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > If we, as a species, survive the next few years and the creation of superintelligence, I expect we will look back on Elliot and those like him as heroes. He is trying to warn the world at great cost to himself. The race to ASI endangers us all; we must stop it.
 
 **Quote** · <https://x.com/i/status/2131845509770006824> · archived separately
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger · repost time unknown
 
 ## [@jaesonbooker · 2026-12-13T04:11:30+00:00](<https://x.com/i/status/2131965210311512554>)
 
@@ -274405,6 +274405,46 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132623308839682048/vid/avc1/720x1280/w_faktzh5dyaS22g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132623308839682048/img/FaEXfBvtQkpplUSd.jpg>)
 
+## [@tyler_johnston · 2026-12-15T00:00:14+00:00](<https://x.com/i/status/2132626752606548027>)
+
+<!-- radar-post {"author":{"handle":"tyler_johnston","id":"1424771625799458825","name":"Tyler Johnston"},"kind":"repost","media":[{"height":1078,"id":"2132623822516105216","type":"photo","url":"https://pbs.twimg.com/media/HZiaEUSbsAAR9_r.png","width":1498}],"post_id":"2132626752606548027","post_url":"https://x.com/i/status/2132626752606548027","posted_at":"2026-12-15T00:00:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"quote","links":["https://t.co/iZLcyjaodW"],"media":[{"height":1240,"id":"2132622167842168832","type":"photo","url":"https://pbs.twimg.com/media/HZiYkAJbIAAhlAX.jpg","width":1164}],"post_id":"2132622171633815830","post_url":"https://x.com/i/status/2132622171633815830","posted_at":"2026-12-14T23:42:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826"},"quotes":"https://x.com/i/status/2132622171633815830","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> In September, OpenAI's Chief Scientist (bravely and importantly) wrote that they are actively pursuing RSI because it's "the only way to remain at the frontier."
+>
+> Today's post says "We are not pursuing full RSI," and for the attentive reader defines "full RSI" as a fully closed loop (like typing "/goal make astra 6.4" and leaving the room) which afaik no one is seriously considering, and also that they are now renaming the RSI team "Research Intelligence."
+>
+> In substance these two articles might be consistent: to the attentive reader, both describe pursuing RSI with humans in the loop. But the framing has moved from "we're pursuing RSI and it's perilous" to "we're not pursuing (full) RSI."&#32;
+>
+> @deanwball, do you read this as a real change in OpenAI's orientation since September? Or as basically the same plan with new vocabulary such that it sounds like RSI isn't happening, or that some hypothetical version of RSI with no human attention to it isn't happening.
+>
+> My worry is the second. The September statement was candid in a really important way: something like "we're pursuing RSI because we feel we have to, that brings serious danger, and human oversight may not be enough without coordination across the industry and government." I expect that version of the story may have been worse for OpenAI reputationally, but may be the much more important and accurate message to get across right now.
+
+**Quote** · <https://x.com/i/status/2132622171633815830>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZiaEUSbsAAR9_r?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZiaEUSbsAAR9_r.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZiaEUSbsAAR9_r?format=png&amp;name=orig>)
+
+### [@deanwball · 2026-12-14T23:42:02+00:00](<https://x.com/i/status/2132622171633815830>) · Quoted by [@tyler_johnston](<https://x.com/i/status/2132626752606548027>)
+
+<!-- radar-text quote_post.text -->
+> Important! https://t.co/iZLcyjaodW
+
+**Quote** · <https://x.com/i/status/2132612939320553826> · shown elsewhere
+
+**Links** · <https://t.co/iZLcyjaodW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZiYkAJbIAAhlAX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZiYkAJbIAAhlAX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZiYkAJbIAAhlAX?format=jpg&amp;name=orig>)
+
 ## [@TheAhmadOsman · 2026-12-15T01:14:11+00:00](<https://x.com/i/status/2132645359881175188>)
 
 <!-- radar-post {"author":{"handle":"TheAhmadOsman","id":"248951926","name":"Ahmad"},"kind":"repost","post_id":"2132645359881175188","post_url":"https://x.com/i/status/2132645359881175188","posted_at":"2026-12-15T01:14:11+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -274451,6 +274491,21 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg>)](<https://video.twimg.com/amplify_video/2132642648079192065/vid/avc1/1920x1080/ooK1Jk0RWZs23rNA.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132642648079192065/vid/avc1/1920x1080/ooK1Jk0RWZs23rNA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg>)
+
+## [@ONagel33303 · 2026-12-15T02:40:57+00:00](<https://x.com/i/status/2132667196077969793>)
+
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":54.254,"format":"video/mp4","height":720,"id":"2132667123097092096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132667123097092096/vid/avc1/1280x720/lNDvcZLsvYAPr6CL.mp4","width":1280}],"post_id":"2132667196077969793","post_url":"https://x.com/i/status/2132667196077969793","posted_at":"2026-12-15T02:40:57+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> FORMER TREASURY DEPT. OFFICIAL ROGER ALTMAN: "Short term, the right thing to do would be for the president and the Congress to call for a halt in further development of the frontier models until they could develop and legislate a really serious protocol on AI safety, and also try to get an agreement with China."
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg>)](<https://video.twimg.com/amplify_video/2132667123097092096/vid/avc1/1280x720/lNDvcZLsvYAPr6CL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132667123097092096/vid/avc1/1280x720/lNDvcZLsvYAPr6CL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132667123097092096/img/ZxRKNwLi1Q9DTAVH.jpg>)
 
 ## [@_a9lim · 2026-12-15T02:41:45+00:00](<https://x.com/i/status/2132667398381527266>)
 
@@ -274599,6 +274654,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE?format=jpg&amp;name=orig>)
+
+## [@minilek · 2026-12-15T05:43:23+00:00](<https://x.com/i/status/2132713109236392341>)
+
+<!-- radar-post {"author":{"handle":"minilek","id":"20564032","name":"Jelani Nelson"},"kind":"repost","links":["https://mailchi.mp/youcubed/new-mathematics-framework-for-california","https://t.co/0o2bxEeQYW","https://t.co/YniCXFEaqa"],"media":[{"height":959,"id":"2132713009776881664","type":"photo","url":"https://pbs.twimg.com/media/HZjrLsua8AAM6GA.jpg","width":641}],"post_id":"2132713109236392341","post_url":"https://x.com/i/status/2132713109236392341","posted_at":"2026-12-15T05:43:23+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> @dperkinsed see highlighted text that she herself wrote ~6 years ago
+>
+> source: https://t.co/YniCXFEaqa https://t.co/0o2bxEeQYW
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://mailchi.mp/youcubed/new-mathematics-framework-for-california> · <https://t.co/0o2bxEeQYW> · <https://t.co/YniCXFEaqa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZjrLsua8AAM6GA?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
