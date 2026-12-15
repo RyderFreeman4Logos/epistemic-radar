@@ -133482,7 +133482,7 @@
 
 ## [@ramez · 2026-10-11T20:15:28+00:00](<https://x.com/i/status/2109377365482860667>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2109377365482860667","post_url":"https://x.com/i/status/2109377365482860667","posted_at":"2026-10-11T20:15:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"miniapeur","id":"1275912964915302403","name":"Mathieu Alain at NeurIPS 🇦🇺"},"kind":"original","link_card":{"title":"Nouveau coup de massue d’OpenAI sur les mathématiciens : « Ils ont annihilé mon domaine de recher...","url":"https://www.lemonde.fr/sciences/article/2026/10/10/nouveau-coup-de-massue-d-openai-sur-les-mathematiciens-ils-ont-annihile-mon-domaine-de-recherche_6790951_1650684.html"},"links":["https://t.co/RQliNgxjS8","https://www.lemonde.fr/sciences/article/2026/10/10/nouveau-coup-de-massue-d-openai-sur-les-mathematiciens-ils-ont-annihile-mon-domaine-de-recherche_6790951_1650684.html"],"post_id":"2109237567832949109","post_url":"https://x.com/i/status/2109237567832949109","posted_at":"2026-10-11T10:59:58+00:00"},"quotes":"https://x.com/i/status/2109237567832949109","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2109377365482860667","post_url":"https://x.com/i/status/2109377365482860667","posted_at":"2026-10-11T20:15:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"miniapeur","id":"1275912964915302403","name":"Mathieu Alain"},"kind":"original","link_card":{"title":"Nouveau coup de massue d’OpenAI sur les mathématiciens : « Ils ont annihilé mon domaine de recher...","url":"https://www.lemonde.fr/sciences/article/2026/10/10/nouveau-coup-de-massue-d-openai-sur-les-mathematiciens-ils-ont-annihile-mon-domaine-de-recherche_6790951_1650684.html"},"links":["https://t.co/RQliNgxjS8","https://www.lemonde.fr/sciences/article/2026/10/10/nouveau-coup-de-massue-d-openai-sur-les-mathematiciens-ils-ont-annihile-mon-domaine-de-recherche_6790951_1650684.html"],"post_id":"2109237567832949109","post_url":"https://x.com/i/status/2109237567832949109","posted_at":"2026-10-11T10:59:58+00:00"},"quotes":"https://x.com/i/status/2109237567832949109","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > I feel compassion for those who's life work has been overtaken by AI. Perhaps I'll have this reaction one day. Let's not mock them.&#32;
@@ -271999,10 +271999,12 @@
 
 ## [@ylecun · 2026-12-13T20:36:01+00:00](<https://x.com/i/status/2132212969824227661>)
 
-<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2132212969824227661","post_url":"https://x.com/i/status/2132212969824227661","posted_at":"2026-12-13T20:36:01+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2132212969824227661","post_url":"https://x.com/i/status/2132212969824227661","posted_at":"2026-12-13T20:36:01+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > @DavidSunok47 👀
+
+**Reply to** · <https://x.com/i/status/2132123317746499813> · shown elsewhere
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
