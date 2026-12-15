@@ -174494,12 +174494,12 @@
 
 ## [@HealthRanger · 2026-11-10T07:13:03+00:00](<https://x.com/i/status/2120052096271532049>)
 
-<!-- radar-post {"author":{"handle":"HealthRanger","id":"15843059","name":"HealthRanger"},"kind":"repost","post_id":"2120052096271532049","post_url":"https://x.com/i/status/2120052096271532049","posted_at":"2026-11-10T07:13:03+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"HealthRanger","id":"15843059","name":"HealthRanger"},"kind":"repost","post_id":"2120052096271532049","post_url":"https://x.com/i/status/2120052096271532049","posted_at":"2026-11-10T07:13:03+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > I would estimate that about 80% of the content on this platform is complete bullshit, but I am very thankful for those who are determined to keep posting the 20% that matters! I actually feel very enthusiastic about the number of sharp, determined and discerning people on this platform who aren't buying any of the bullshit any longer... in any realm!
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@jdoliner · 2026-11-10T07:15:23+00:00](<https://x.com/i/status/2120052686129340651>)
 
@@ -175047,7 +175047,7 @@
 
 ## [@MiniMax_AI · 2026-11-10T15:40:15+00:00](<https://x.com/i/status/2120179737695826420>)
 
-<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["http://code.minimax.io/about","http://huggingface.co/MiniMaxAI/MiniMax-H3-Image","http://platform.minimax.io/docs/guides/image-generation","https://t.co/GmxLmDurCL","https://t.co/avbsq6GAcM","https://t.co/bpbJAIvXg0"],"media":[{"duration":50.12,"format":"video/mp4","height":1080,"id":"2120179694725218304","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2120179694725218304/pu/img/I2R0hivGGPPi57ga.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2120179694725218304/pu/vid/avc1/1280x720/o4qUn4h9FfL0S-3j.mp4","width":1920}],"post_id":"2120179737695826420","post_url":"https://x.com/i/status/2120179737695826420","posted_at":"2026-11-10T15:40:15+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["http://code.minimax.io/about","http://huggingface.co/MiniMaxAI/MiniMax-H3-Image","http://platform.minimax.io/docs/guides/image-generation","https://t.co/GmxLmDurCL","https://t.co/avbsq6GAcM","https://t.co/bpbJAIvXg0"],"media":[{"duration":50.12,"format":"video/mp4","height":1080,"id":"2120179694725218304","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2120179694725218304/pu/img/I2R0hivGGPPi57ga.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2120179694725218304/pu/vid/avc1/1280x720/o4qUn4h9FfL0S-3j.mp4","width":1920}],"post_id":"2120179737695826420","post_url":"https://x.com/i/status/2120179737695826420","posted_at":"2026-11-10T15:40:15+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > 4K image generation in 10 seconds! ⚡
@@ -175065,7 +175065,7 @@
 > API: https://t.co/avbsq6GAcM
 > MiniMax Code:  https://t.co/GmxLmDurCL
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <http://code.minimax.io/about> · <http://huggingface.co/MiniMaxAI/MiniMax-H3-Image> · <http://platform.minimax.io/docs/guides/image-generation> · <https://t.co/GmxLmDurCL> · <https://t.co/avbsq6GAcM> · <https://t.co/bpbJAIvXg0>
 
