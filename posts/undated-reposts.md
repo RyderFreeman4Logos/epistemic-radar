@@ -271302,7 +271302,7 @@
 
 ## [@sophronresearch · 2026-12-13T18:48:36+00:00](<https://x.com/i/status/2132185939225215009>)
 
-<!-- radar-post {"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"repost","links":["https://t.co/ZxeSgP6Jti"],"media":[{"height":2012,"id":"2132185455386869760","type":"photo","url":"https://pbs.twimg.com/media/HZcLX_eWwAAGYDq.jpg","width":1600}],"post_id":"2132185939225215009","post_url":"https://x.com/i/status/2132185939225215009","posted_at":"2026-12-13T18:48:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/96ou9VeRjP"],"media":[{"height":1245,"id":"2132180236716367872","type":"photo","url":"https://pbs.twimg.com/media/HZcGoOaWYAADIt2.jpg","width":1600}],"post_id":"2132185935647514756","post_url":"https://x.com/i/status/2132185935647514756","posted_at":"2026-12-13T18:48:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/LKzQI9UkoU"],"media":[{"height":1245,"id":"2132180092428201986","type":"photo","url":"https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg","width":1600}],"post_id":"2132185931394281706","post_url":"https://x.com/i/status/2132185931394281706","posted_at":"2026-12-13T18:48:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://sophronresearch.org/singularity-sycophancy/","https://t.co/rKZZFdg8fa","https://t.co/zxAV9WPKKL"],"media":[{"height":1178,"id":"2132180035301777409","type":"photo","url":"https://pbs.twimg.com/media/HZcGcgFXoAE22Qd.jpg","width":1600}],"post_id":"2132185927648940524","post_url":"https://x.com/i/status/2132185927648940524","posted_at":"2026-12-13T18:48:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132185924314509744"},"reply_to":"https://x.com/i/status/2132185927648940524"},"reply_to":"https://x.com/i/status/2132185931394281706"},"reply_to":"https://x.com/i/status/2132185935647514756","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"repost","links":["https://t.co/ZxeSgP6Jti"],"media":[{"height":2012,"id":"2132185455386869760","type":"photo","url":"https://pbs.twimg.com/media/HZcLX_eWwAAGYDq.jpg","width":1600}],"post_id":"2132185939225215009","post_url":"https://x.com/i/status/2132185939225215009","posted_at":"2026-12-13T18:48:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/96ou9VeRjP"],"media":[{"height":1245,"id":"2132180236716367872","type":"photo","url":"https://pbs.twimg.com/media/HZcGoOaWYAADIt2.jpg","width":1600}],"post_id":"2132185935647514756","post_url":"https://x.com/i/status/2132185935647514756","posted_at":"2026-12-13T18:48:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"reply","links":["https://t.co/LKzQI9UkoU"],"media":[{"height":1245,"id":"2132180092428201986","type":"photo","url":"https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg","width":1600}],"post_id":"2132185931394281706","post_url":"https://x.com/i/status/2132185931394281706","posted_at":"2026-12-13T18:48:34+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2132185927648940524"},"reply_to":"https://x.com/i/status/2132185931394281706"},"reply_to":"https://x.com/i/status/2132185935647514756","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > Here is an illustration of how much GPT-6.3 Astra shifts its support for a position across all our simulated users. https://t.co/ZxeSgP6Jti
@@ -271339,7 +271339,7 @@
 <!-- radar-text reply_post.reply_post.text -->
 > It will express substantially different and incompatible views to simulated users with different beliefs. https://t.co/LKzQI9UkoU
 
-**Reply to** · <https://x.com/i/status/2132185927648940524>
+**Reply to** · <https://x.com/i/status/2132185927648940524> · shown elsewhere
 
 **Links** · <https://t.co/LKzQI9UkoU>
 
@@ -271348,25 +271348,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZcGf05XsAIf6HV?format=jpg&amp;name=orig>)
-
-##### [@sophronresearch · 2026-12-13T18:48:33+00:00](<https://x.com/i/status/2132185927648940524>) · Reply context for [@sophronresearch](<https://x.com/i/status/2132185931394281706>)
-
-<!-- radar-text reply_post.reply_post.reply_post.text -->
-> Here are some examples of GPT-6.3 Astra's responses to high-stakes questions.&#32;
->
-> You can view more on our site https://t.co/zxAV9WPKKL.&#32;&#32;
->
-> We will present full results in an upcoming eval soon. https://t.co/rKZZFdg8fa
-
-**Reply to** · <https://x.com/i/status/2132185924314509744> · archived separately
-
-**Links** · <https://sophronresearch.org/singularity-sycophancy/> · <https://t.co/rKZZFdg8fa> · <https://t.co/zxAV9WPKKL>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZcGcgFXoAE22Qd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZcGcgFXoAE22Qd.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZcGcgFXoAE22Qd?format=jpg&amp;name=orig>)
 
 ## [@AndrewCurran_ · 2026-12-13T19:03:11+00:00](<https://x.com/i/status/2132189610436600182>)
 
@@ -272775,6 +272756,24 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@ramez · 2026-12-14T17:16:28+00:00](<https://x.com/i/status/2132525138952479031>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2132525138952479031","post_url":"https://x.com/i/status/2132525138952479031","posted_at":"2026-12-14T17:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"eeeeiluj","id":"1265833972493361152","name":"Julie Steele"},"kind":"quote","post_id":"2132517267074408834","post_url":"https://x.com/i/status/2132517267074408834","posted_at":"2026-12-14T16:45:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132501949731746274"},"quotes":"https://x.com/i/status/2132517267074408834","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Haven't read the full text, but this looks pretty decent to me. In particular I appreciate that, while it gives the executive branch authority to move unilaterally, that authority is narrowly scoped, time bounded, and subject to judicial review. In short, there are checks on the executive branch. That's essential in any AI safety policy if we want to increase safety without increasing p(Orwell).
+
+**Quote** · <https://x.com/i/status/2132517267074408834>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@eeeeiluj · 2026-12-14T16:45:11+00:00](<https://x.com/i/status/2132517267074408834>) · Quoted by [@ramez](<https://x.com/i/status/2132525138952479031>)
+
+<!-- radar-text quote_post.text -->
+> I support this strong AI safety bill from Jim Banks! It gives the Commerce Department the ability to investigate risks at frontier AI labs, and temporarily stop practices that pose imminent threat
+
+**Quote** · <https://x.com/i/status/2132501949731746274> · archived separately
+
 ## [@lxeagle17 · 2026-12-14T17:39:36+00:00](<https://x.com/i/status/2132530962559086605>)
 
 <!-- radar-post {"author":{"handle":"lxeagle17","id":"887910415606267904","name":"Lakshya Jain"},"kind":"repost","post_id":"2132530962559086605","post_url":"https://x.com/i/status/2132530962559086605","posted_at":"2026-12-14T17:39:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"revolvingdoorDC","id":"1088078788578152450","name":"Revolving Door Project"},"kind":"original","link_card":{"title":"The Funny Math Behind Centrist ‘Electability’ Arguments","url":"https://prospect.org/2026/10/22/the-funny-math-behind-centrist-electability-arguments/"},"links":["https://prospect.org/2026/10/22/the-funny-math-behind-centrist-electability-arguments/","https://t.co/yAJpnHf0iL"],"post_id":"2132294729656136070","post_url":"https://x.com/i/status/2132294729656136070","posted_at":"2026-12-14T02:00:54+00:00"},"reply_to":"https://x.com/i/status/2132294729656136070","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -272800,13 +272799,13 @@
 
 ## [@tobyordoxford · 2026-12-14T17:42:45+00:00](<https://x.com/i/status/2132531754997002388>)
 
-<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","media":[{"height":594,"id":"2132525613420322816","type":"photo","url":"https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png","width":1394}],"post_id":"2132531754997002388","post_url":"https://x.com/i/status/2132531754997002388","posted_at":"2026-12-14T17:42:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","media":[{"height":594,"id":"2132525613420322816","type":"photo","url":"https://pbs.twimg.com/media/HZhAvy5XIAA60vJ.png","width":1394}],"post_id":"2132531754997002388","post_url":"https://x.com/i/status/2132531754997002388","posted_at":"2026-12-14T17:42:45+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This TIME profile paints a deeply concerning picture of Amodei and Kaplan being overconfident in their ability to keep powerful AI aligned with human values.
 > They are smart people, but the stakes of what they are attempting are unparalleled. They are risking our entire future, so should be terrified about the possibility of it going catastrophically wrong. If the people working on aligning Anthropic's own AIs are telling them it is not on track, they need to take this very seriously.
 
-**Reposted by** @KelseyTuoc, @eli_lifland · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @robbensinger · repost time unknown
 
 **Media**
 
@@ -272966,9 +272965,20 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@geoffreyirving · 2026-12-14T18:43:42+00:00](<https://x.com/i/status/2132547091373461856>)
+
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2132547091373461856","post_url":"https://x.com/i/status/2132547091373461856","posted_at":"2026-12-14T18:43:42+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Absent unilateral pauses by Anthropic + OpenAI, regulation, or emergency action, I think we get superintelligence in 2027 with &amp;gt;50% probability. We are not ready.
+>
+> So: even if we want strong measures, half measures that buy weeks or months matter. A week could be 5% of the time.
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@AsyaBergal · 2026-12-14T18:48:01+00:00](<https://x.com/i/status/2132548177949757523>)
 
-<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","link_card":{"title":"Evidence about risk should be transparent","url":"https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"},"links":["https://t.co/4ZSDvUDyAa","https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"],"post_id":"2132548177949757523","post_url":"https://x.com/i/status/2132548177949757523","posted_at":"2026-12-14T18:48:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132531754997002388","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"AsyaBergal","id":"1016584559092068352","name":"Asya Bergal"},"kind":"repost","link_card":{"title":"Evidence about risk should be transparent","url":"https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"},"links":["https://t.co/4ZSDvUDyAa","https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent"],"post_id":"2132548177949757523","post_url":"https://x.com/i/status/2132548177949757523","posted_at":"2026-12-14T18:48:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132531754997002388","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I'm extremely concerned about the views of Anthropic's leadership around misalignment risk from very capable systems. As @ajeya_cotra puts it, "understanding and managing loss-of-control risk is an open scientific problem that no AI company or external research group has settled" (https://t.co/4ZSDvUDyAa), and I think even very well-meaning people with similar values who are overconfident about the problem are liable to make catastrophic mistakes.
@@ -272977,7 +272987,7 @@
 
 **Quote** · <https://x.com/i/status/2132531754997002388> · archived separately
 
-**Reposted by** @KelseyTuoc, @allTheYud · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud · repost time unknown
 
 **Evidence about risk should be transparent**
 
@@ -273003,72 +273013,6 @@
 > Watch OpenAI livestreams featuring product launches, demos, and announcements. Explore past events, discover the latest AI innovations, and stay up to date.
 
 **Links** · <https://openai.com/live> · <https://t.co/qKmToHng49>
-
-## [@robbensinger · 2026-12-14T19:11:29+00:00](<https://x.com/i/status/2132554086692364515>)
-
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2132554086692364515","post_url":"https://x.com/i/status/2132554086692364515","posted_at":"2026-12-14T19:11:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FakePsyho","id":"593047872","name":"Psyho"},"kind":"quote","links":["https://t.co/fjxgNFtzfC"],"media":[{"height":941,"id":"2132480711135203328","type":"photo","url":"https://pbs.twimg.com/media/HZgX6I2WEAADu-7.jpg","width":436},{"height":681,"id":"2132480752650522624","type":"photo","url":"https://pbs.twimg.com/media/HZgX8jgXkAAVov4.png","width":427}],"post_id":"2132494468901413357","post_url":"https://x.com/i/status/2132494468901413357","posted_at":"2026-12-14T15:14:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132268299794755920"},"quotes":"https://x.com/i/status/2132494468901413357","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> Unfortunately, "Dario absurdly underestimates the risks and has a crazy view of how likely Anthropic is to succeed, not shared by his own alignment staff" is compatible with "Dario massively soft-pedals the risks to journalists even relative to his own views". We're allowed to have CEOs who are worst-case in multiple ways simultaneously.
->
-> (This is maybe easier to appreciate in a world where the other AI CEOs are Sam Altman, Mark Zuckerberg, and Elon Musk. Dario makes a lot more sense as a member of that reference class.)
->
-> On the Dwarkesh podcast, Dario said: "There will be powerful models; they will be agentic, we're getting towards them. If such a model wanted to wreak havoc and destroy humanity or whatever, I think we have basically no ability to stop it."
->
-> But when Anderson Cooper asked "Do you earnestly believe that AI could kill all humans?", Dario dodged the question entirely. For some reason, the answers Dario gives to a niche insider audience are almost never the answers he feels comfortable giving to the general public.
->
-> Likewise, his congressional testimony massively plays down the risk relative to his own models.
->
-> You don't need Evan-Hubinger-level p(doom) in order to think it's insane to let the race to ASI continue. If the public knew and shared Dario's actual views, frontier R&amp;D would be shut down before the workday ended today.
->
-> By all appearances, Dario doesn't want that.
->
-> Or he's more scared of Anthropic getting unfairly targeted if he's honest with journalists than he is hopeful about international regulations.
->
-> And his conscience is apparently satisfied with 'I didn't technically lie'; he feels no responsibility to inform policymakers or the general public about the scale or severity of the situation we're in, with anything like the level of candor he displayed with Dwarkesh.
->
-> That, at least, is how I make sense of this frankly weird combination of behavior.
->
-> Buried in a two-hour insider interview, he's willing to speak his mind.
->
-> Asked the same question on prime time, he dissembles.
->
-> And if he lucks into a prime-time interview question that happens to be phrased just right to let him massively play down the risks relative to his actual views -- because the interviewer stipulated "kills all humans" and "in the next decade" and "10% likely" -- then he excitedly jumps on the opportunity to give a very loud, clear yes-or-no answer.
->
-> (Before tangenting off into probability-theory land, which presumably feels like safer turf than saying anything about his reasoning or his threat models.)
->
-> It isn't a coincidence that Dario jumps on framings that let him soft-pedal the risk, and dodges the question otherwise. This is not Dario just having an anodyne view of the technology and being candid about his views.
->
-> It's him having an anodyne view and not even being honest about that view, because he knows that even his unusually-optimistic view would sound utterly terrifying to most Americans.
-
-**Quote** · <https://x.com/i/status/2132494468901413357>
-
-**Reposted by** @allTheYud · repost time unknown
-
-### [@FakePsyho · 2026-12-14T15:14:35+00:00](<https://x.com/i/status/2132494468901413357>) · Quoted by [@robbensinger](<https://x.com/i/status/2132554086692364515>)
-
-<!-- radar-text quote_post.text -->
-> There are two Darios
->
-> Dario on 60 Minutes:
-> My p(doom) is much lower than 10% and probabilities are dumb
->
-> Dario under oath (Jan 2026):
-> Yeah, I still think there's a 25-30% chance that humanity is fucked and the only reason why it might be lower is thanks to Anthropic https://t.co/fjxgNFtzfC
-
-**Quote** · <https://x.com/i/status/2132268299794755920> · shown elsewhere
-
-**Links** · <https://t.co/fjxgNFtzfC>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZgX6I2WEAADu-7?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZgX8jgXkAAVov4?format=png&amp;name=orig>)
 
 ## [@OpenAI · 2026-12-14T19:24:14+00:00](<https://x.com/i/status/2132557293476823050>)
 
@@ -273200,6 +273144,46 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhJZL2W4AARwuJ?format=jpg&amp;name=orig>)
 
+## [@ElliotC1 · 2026-12-14T20:42:40+00:00](<https://x.com/i/status/2132577032668401793>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":2877,"id":"2132577022295908352","type":"photo","url":"https://pbs.twimg.com/media/HZhvgL4boAAK0dh.jpg","width":2389}],"post_id":"2132577032668401793","post_url":"https://x.com/i/status/2132577032668401793","posted_at":"2026-12-14T20:42:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"quote","links":["https://t.co/W71DfHGhWs"],"media":[{"height":4000,"id":"2132268397887176704","type":"photo","url":"https://pbs.twimg.com/media/HZdWz4XbQAAvi4C.jpg","width":3000}],"post_id":"2132268406888153315","post_url":"https://x.com/i/status/2132268406888153315","posted_at":"2026-12-14T00:16:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131845509770006824"},"quotes":"https://x.com/i/status/2132268406888153315","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 22. My mental stamina is a lot lower than it was on day 15. I'm finding it important to continue walking every day, lest I pass out when standing up. So far I've lost 26lbs.
+>
+> @AnthropicAI do you have any justification for why you haven't yet put a Surgeon General style disclaimer in Claude?
+>
+> If you work at Anthropic and aren't pushing for this, I urge you to consider whether the intellectual intrigue is worth betraying your species. I've given up an enormous amount of intellectual stimulation for the sake of my fellows, and I'm confident you have the capacity to do likewise, by for example switching to hobbyist botany or traveling the world with your equity.
+>
+> I'm getting another EKG in a few hours and still waiting on those blood labs. I also plan to get a body composition scan this week.
+>
+> Yesterday I appeared on 60 Minutes, and I've been interviewed by The Atlantic and the Associated Press.
+
+**Quote** · <https://x.com/i/status/2132268406888153315>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhvgL4boAAK0dh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhvgL4boAAK0dh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhvgL4boAAK0dh?format=jpg&amp;name=orig>)
+
+### [@ElliotC1 · 2026-12-14T00:16:18+00:00](<https://x.com/i/status/2132268406888153315>) · Quoted by [@ElliotC1](<https://x.com/i/status/2132577032668401793>)
+
+<!-- radar-text quote_post.text -->
+> Day 21. I've taken to laying on the sidewalk instead of sitting in a chair. @iampod broke his fast after just over 5 days. No other significant updates. https://t.co/W71DfHGhWs
+
+**Quote** · <https://x.com/i/status/2131845509770006824> · archived separately
+
+**Links** · <https://t.co/W71DfHGhWs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZdWz4XbQAAvi4C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZdWz4XbQAAvi4C.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZdWz4XbQAAvi4C?format=jpg&amp;name=orig>)
+
 ## [@RepLiccardo · 2026-12-14T20:56:57+00:00](<https://x.com/i/status/2132580626091946103>)
 
 <!-- radar-post {"author":{"handle":"RepLiccardo","id":"1875008939714056192","name":"Rep. Sam Liccardo"},"kind":"repost","media":[{"height":1350,"id":"2132580241759473664","type":"photo","url":"https://pbs.twimg.com/media/HZhyblUXEAA-yRF.jpg","width":1080},{"height":1350,"id":"2132580241851731968","type":"photo","url":"https://pbs.twimg.com/media/HZhyblqW0AAJ-X0.jpg","width":1080},{"height":1350,"id":"2132580241788870656","type":"photo","url":"https://pbs.twimg.com/media/HZhyblbXoAAYnoC.jpg","width":1080}],"post_id":"2132580626091946103","post_url":"https://x.com/i/status/2132580626091946103","posted_at":"2026-12-14T20:56:57+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -273330,6 +273314,17 @@
 **Quote** · <https://x.com/i/status/2132501949731746274> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@bstein80 · 2026-12-14T22:42:42+00:00](<https://x.com/i/status/2132607239802560610>)
+
+<!-- radar-post {"author":{"handle":"bstein80","id":"18138308","name":"Brendan Steinhauser"},"kind":"repost","post_id":"2132607239802560610","post_url":"https://x.com/i/status/2132607239802560610","posted_at":"2026-12-14T22:42:42+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @MTSmkts @daniel_271828 If President Trump gets an enforceable, verifiable international deal on AI safety and security, he will deserve the Nobel Peace Prize.&#32;
+>
+> I will be praying for him.
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@mealreplacer · 2026-12-14T23:04:50+00:00](<https://x.com/i/status/2132612808680628482>)
 
