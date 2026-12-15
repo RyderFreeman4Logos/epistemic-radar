@@ -230898,14 +230898,14 @@
 
 ## [@sundeep · 2026-11-28T17:45:47+00:00](<https://x.com/i/status/2126734312926322718>)
 
-<!-- radar-post {"author":{"handle":"sundeep","id":"81278776","name":"sunny madra"},"kind":"repost","post_id":"2126734312926322718","post_url":"https://x.com/i/status/2126734312926322718","posted_at":"2026-11-28T17:45:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"franzbruckhoff","id":"2017663830508081153","name":"Franz Bruckhoff"},"kind":"quote","post_id":"2126472666718613584","post_url":"https://x.com/i/status/2126472666718613584","posted_at":"2026-11-28T00:26:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"franzbruckhoff","id":"2017663830508081153","name":"Franz Bruckhoff"},"kind":"original","post_id":"2125947141730251005","post_url":"https://x.com/i/status/2125947141730251005","posted_at":"2026-11-26T13:37:51+00:00"},"quotes":"https://x.com/i/status/2125947141730251005"},"quotes":"https://x.com/i/status/2126472666718613584","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"sundeep","id":"81278776","name":"sunny madra"},"kind":"repost","post_id":"2126734312926322718","post_url":"https://x.com/i/status/2126734312926322718","posted_at":"2026-11-28T17:45:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"franzbruckhoff","id":"2017663830508081153","name":"Franz Bruckhoff"},"kind":"quote","post_id":"2126472666718613584","post_url":"https://x.com/i/status/2126472666718613584","posted_at":"2026-11-28T00:26:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"franzbruckhoff","id":"2017663830508081153","name":"Franz Bruckhoff"},"kind":"original","post_id":"2125947141730251005","post_url":"https://x.com/i/status/2125947141730251005","posted_at":"2026-11-26T13:37:51+00:00"},"quotes":"https://x.com/i/status/2125947141730251005"},"quotes":"https://x.com/i/status/2126472666718613584","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > bookmark this post
 
 **Quote** · <https://x.com/i/status/2126472666718613584>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@franzbruckhoff · 2026-11-28T00:26:06+00:00](<https://x.com/i/status/2126472666718613584>) · Quoted by [@sundeep](<https://x.com/i/status/2126734312926322718>)
 
@@ -236839,14 +236839,14 @@
 
 ## [@Alibaba_Qwen · 2026-12-01T16:03:54+00:00](<https://x.com/i/status/2127795835341840412>)
 
-<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","post_id":"2127795835341840412","post_url":"https://x.com/i/status/2127795835341840412","posted_at":"2026-12-01T16:03:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127775213890744673","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","post_id":"2127795835341840412","post_url":"https://x.com/i/status/2127795835341840412","posted_at":"2026-12-01T16:03:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127775213890744673","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Qwen3.8-27B earned 13000+ likes in its first month, a new Hub record. We are grateful to all the developers for building with us! Thank you @ClementDelangue and the @huggingface team. 🤗
 
 **Quote** · <https://x.com/i/status/2127775213890744673> · shown elsewhere
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@MadisonMills22 · 2026-12-01T16:38:06+00:00](<https://x.com/i/status/2127804444788097386>)
 
@@ -237031,7 +237031,7 @@
 
 ## [@shaya_zarkesh · 2026-12-01T18:29:45+00:00](<https://x.com/i/status/2127832540467933197>)
 
-<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A Letter to My Former Colleagues","url":"https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"},"links":["https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism","https://t.co/oKA5aF4NZB"],"post_id":"2127832540467933197","post_url":"https://x.com/i/status/2127832540467933197","posted_at":"2026-12-01T18:29:45+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A Letter to My Former Colleagues","url":"https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism"},"links":["https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism","https://t.co/oKA5aF4NZB"],"post_id":"2127832540467933197","post_url":"https://x.com/i/status/2127832540467933197","posted_at":"2026-12-01T18:29:45+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I quit Anthropic a few months ago, in part because I no longer felt confident that the world was better off because Anthropic existed. Recent events have made me feel compelled to speak up about why. I’ve written a letter to my former colleagues. In brief:
@@ -237056,7 +237056,7 @@
 >
 > https://t.co/oKA5aF4NZB
 
-**Reposted by** @matthewktromp, @DKokotajlo, @jun_song, @allTheYud, @TheZvi, @robertwiblin · repost time unknown
+**Reposted by** @matthewktromp, @DKokotajlo, @songjun, @allTheYud, @TheZvi, @robertwiblin · repost time unknown
 
 **A Letter to My Former Colleagues**
 
