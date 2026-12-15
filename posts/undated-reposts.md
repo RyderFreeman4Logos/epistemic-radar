@@ -271870,7 +271870,7 @@
 
 ## [@wfithian · 2026-12-14T00:24:01+00:00](<https://x.com/i/status/2132270350612484257>)
 
-<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2132270350612484257","post_url":"https://x.com/i/status/2132270350612484257","posted_at":"2026-12-14T00:24:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131163282098868597","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > This post and the associated Anthropic paper seem to be confusing people.
@@ -271881,7 +271881,7 @@
 
 **Quote** · <https://x.com/i/status/2131163282098868597> · shown elsewhere
 
-**Reposted by** @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @KatjaGrace · repost time unknown
 
 ## [@dummerspast39 · 2026-12-14T00:31:37+00:00](<https://x.com/i/status/2132272263034499483>)
 
@@ -273603,7 +273603,7 @@
 
 ## [@ReichlinMelnick · 2026-12-14T21:34:43+00:00](<https://x.com/i/status/2132590130263458180>)
 
-<!-- radar-post {"author":{"handle":"ReichlinMelnick","id":"1034469513385963521","name":"Aaron Reichlin-Melnick"},"kind":"repost","post_id":"2132590130263458180","post_url":"https://x.com/i/status/2132590130263458180","posted_at":"2026-12-14T21:34:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"David_J_Bier","id":"295711337","name":"David J. Bier"},"kind":"original","links":["https://t.co/cmwAdJBkbB"],"media":[{"height":840,"id":"2132530042890551296","type":"photo","url":"https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png","width":996}],"post_id":"2132530106925269458","post_url":"https://x.com/i/status/2132530106925269458","posted_at":"2026-12-14T17:36:12+00:00"},"quotes":"https://x.com/i/status/2132530106925269458","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"ReichlinMelnick","id":"1034469513385963521","name":"Aaron Reichlin-Melnick"},"kind":"repost","post_id":"2132590130263458180","post_url":"https://x.com/i/status/2132590130263458180","posted_at":"2026-12-14T21:34:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"David_J_Bier","id":"295711337","name":"David J. Bier"},"kind":"quote","links":["https://t.co/cmwAdJBkbB"],"media":[{"height":840,"id":"2132530042890551296","type":"photo","url":"https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png","width":996}],"post_id":"2132530106925269458","post_url":"https://x.com/i/status/2132530106925269458","posted_at":"2026-12-14T17:36:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KevinRobertsTX","id":"1446432654","name":"Kevin Roberts"},"kind":"original","post_id":"2132518272633339933","post_url":"https://x.com/i/status/2132518272633339933","posted_at":"2026-12-14T16:49:11+00:00"},"quotes":"https://x.com/i/status/2132518272633339933"},"quotes":"https://x.com/i/status/2132530106925269458","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I remain shocked that Operation PARRIS did not generate more outrage. It was an ICE operation in Minneapolis that involved rounding up and arresting lawfully present refugees at their homes and sending them to be imprisoned in a jail in Texas for "revetting."
@@ -273617,6 +273617,8 @@
 <!-- radar-text quote_post.text -->
 > This refugee mother who was arrested by ICE in front of her children in Minnesota was also not an "illegal alien." https://t.co/cmwAdJBkbB
 
+**Quote** · <https://x.com/i/status/2132518272633339933>
+
 **Links** · <https://t.co/cmwAdJBkbB>
 
 **Media**
@@ -273624,6 +273626,11 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=orig>)
+
+#### [@KevinRobertsTX · 2026-12-14T16:49:11+00:00](<https://x.com/i/status/2132518272633339933>) · Quoted by [@David_J_Bier](<https://x.com/i/status/2132530106925269458>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> The Holy Family were not illegal aliens. Talarico knows that, but he’s a self-described “Christian who hates Christianity.” The purpose of his supposed faith is to mock Christianity. Had he lived at the time and learned of the societal challenges our Blessed Mother faced because of the circumstances under which she conceived our Lord, Talarico might have suggested that she abort Him.
 
 ## [@deanwball · 2026-12-14T22:04:40+00:00](<https://x.com/i/status/2132597667259895967>)
 
