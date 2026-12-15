@@ -80591,9 +80591,9 @@
 
 **Reposted by** @jun_song · repost time unknown
 
-## [@jun_song · 2026-06-29T17:29:58+00:00](<https://x.com/i/status/2071647375047958775>)
+## [@songjun · 2026-06-29T17:29:58+00:00](<https://x.com/i/status/2071647375047958775>)
 
-<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2071647375047958775","post_url":"https://x.com/i/status/2071647375047958775","posted_at":"2026-06-29T17:29:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kekius_Sage","id":"1865780601887895553","name":"Kekius Maximus"},"kind":"original","links":["https://t.co/Jd2S3iRlqn"],"media":[{"height":736,"id":"2071349472140066817","type":"photo","url":"https://pbs.twimg.com/media/HL7pXtSaAAEY5ox.png","width":736},{"height":600,"id":"2071349497649889280","type":"photo","url":"https://pbs.twimg.com/media/HL7pZMUbAAAFvSM.png","width":554}],"post_id":"2071350012450341167","post_url":"https://x.com/i/status/2071350012450341167","posted_at":"2026-06-28T21:48:21+00:00"},"quotes":"https://x.com/i/status/2071350012450341167","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2071647375047958775","post_url":"https://x.com/i/status/2071647375047958775","posted_at":"2026-06-29T17:29:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kekius_Sage","id":"1865780601887895553","name":"Kekius Maximus"},"kind":"original","links":["https://t.co/Jd2S3iRlqn"],"media":[{"height":736,"id":"2071349472140066817","type":"photo","url":"https://pbs.twimg.com/media/HL7pXtSaAAEY5ox.png","width":736},{"height":600,"id":"2071349497649889280","type":"photo","url":"https://pbs.twimg.com/media/HL7pZMUbAAAFvSM.png","width":554}],"post_id":"2071350012450341167","post_url":"https://x.com/i/status/2071350012450341167","posted_at":"2026-06-28T21:48:21+00:00"},"quotes":"https://x.com/i/status/2071350012450341167","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Having ADHD in the AI era is a gift.
@@ -80602,9 +80602,9 @@
 
 **Quote** · <https://x.com/i/status/2071350012450341167>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
-### [@Kekius_Sage · 2026-06-28T21:48:21+00:00](<https://x.com/i/status/2071350012450341167>) · Quoted by [@jun_song](<https://x.com/i/status/2071647375047958775>)
+### [@Kekius_Sage · 2026-06-28T21:48:21+00:00](<https://x.com/i/status/2071350012450341167>) · Quoted by [@songjun](<https://x.com/i/status/2071647375047958775>)
 
 <!-- radar-text quote_post.text -->
 > People with ADHD often have a hyper curious mind.&#32;
@@ -109263,16 +109263,16 @@
 
 **Reposted by** @hilbertspaess, @danrobinson, @EthanJPerez · repost time unknown
 
-## [@jun_song · 2026-09-12T15:04:59+00:00](<https://x.com/i/status/2098789979006943739>)
+## [@songjun · 2026-09-12T15:04:59+00:00](<https://x.com/i/status/2098789979006943739>)
 
-<!-- radar-post {"author":{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2098789979006943739","post_url":"https://x.com/i/status/2098789979006943739","posted_at":"2026-09-12T15:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2098789109980332057","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},"kind":"repost","post_id":"2098789979006943739","post_url":"https://x.com/i/status/2098789979006943739","posted_at":"2026-09-12T15:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2098789109980332057","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Elon is wrong
 
 **Quote** · <https://x.com/i/status/2098789109980332057> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@altcap · 2026-09-12T15:19:57+00:00](<https://x.com/i/status/2098793745802289213>)
 
@@ -246166,14 +246166,14 @@
 
 ## [@elonmusk · 2026-12-05T01:25:57+00:00](<https://x.com/i/status/2129024445419544921>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2129024445419544921","post_url":"https://x.com/i/status/2129024445419544921","posted_at":"2026-12-05T01:25:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DefiantLs","id":"1390762874809761793","name":"Defiant L’s"},"kind":"original","links":["https://t.co/gStwxFvWwr"],"media":[{"duration":130.08,"format":"video/mp4","height":1920,"id":"2128527221962756096","thumbnail_url":"https://pbs.twimg.com/media/HYoMRwgXcAEH8Yo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128527221962756096/vid/avc1/1080x1920/JgERQl7S94nl2PLV.mp4","width":1080}],"post_id":"2128934867605811264","post_url":"https://x.com/i/status/2128934867605811264","posted_at":"2026-12-04T19:30:00+00:00"},"reply_to":"https://x.com/i/status/2128934867605811264","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2129024445419544921","post_url":"https://x.com/i/status/2129024445419544921","posted_at":"2026-12-05T01:25:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DefiantLs","id":"1390762874809761793","name":"Defiant L’s"},"kind":"original","links":["https://t.co/gStwxFvWwr"],"media":[{"duration":130.08,"format":"video/mp4","height":1920,"id":"2128527221962756096","thumbnail_url":"https://pbs.twimg.com/media/HYoMRwgXcAEH8Yo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128527221962756096/vid/avc1/1080x1920/JgERQl7S94nl2PLV.mp4","width":1080}],"post_id":"2128934867605811264","post_url":"https://x.com/i/status/2128934867605811264","posted_at":"2026-12-04T19:30:00+00:00"},"reply_to":"https://x.com/i/status/2128934867605811264","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > @DefiantLs Gates is just not a good guy in any way, shape or form
 
 **Reply to** · <https://x.com/i/status/2128934867605811264>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@DefiantLs · 2026-12-04T19:30:00+00:00](<https://x.com/i/status/2128934867605811264>) · Reply context for [@elonmusk](<https://x.com/i/status/2129024445419544921>)
 
@@ -249557,14 +249557,14 @@
 
 ## [@elonmusk · 2026-12-06T07:05:31+00:00](<https://x.com/i/status/2129472287548010885>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2129472287548010885","post_url":"https://x.com/i/status/2129472287548010885","posted_at":"2026-12-06T07:05:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TheCaptainEli","id":"1265526183137067010","name":"Captain Eli"},"kind":"quote","post_id":"2129302431053816185","post_url":"https://x.com/i/status/2129302431053816185","posted_at":"2026-12-05T19:50:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129024445419544921"},"reply_to":"https://x.com/i/status/2129302431053816185","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2129472287548010885","post_url":"https://x.com/i/status/2129472287548010885","posted_at":"2026-12-06T07:05:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TheCaptainEli","id":"1265526183137067010","name":"Captain Eli"},"kind":"quote","post_id":"2129302431053816185","post_url":"https://x.com/i/status/2129302431053816185","posted_at":"2026-12-05T19:50:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129024445419544921"},"reply_to":"https://x.com/i/status/2129302431053816185","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > @TheCaptainEli Bill Gates is a scumbag
 
 **Reply to** · <https://x.com/i/status/2129302431053816185>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@TheCaptainEli · 2026-12-05T19:50:34+00:00](<https://x.com/i/status/2129302431053816185>) · Reply context for [@elonmusk](<https://x.com/i/status/2129472287548010885>)
 
@@ -250535,7 +250535,7 @@
 
 ## [@esrtweet · 2026-12-06T20:58:45+00:00](<https://x.com/i/status/2129681978777600207>)
 
-<!-- radar-post {"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"repost","post_id":"2129681978777600207","post_url":"https://x.com/i/status/2129681978777600207","posted_at":"2026-12-06T20:58:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"seanonolennon","id":"17427779","name":"Seán Ono Lennon"},"kind":"original","post_id":"2129635061628608521","post_url":"https://x.com/i/status/2129635061628608521","posted_at":"2026-12-06T17:52:20+00:00"},"reply_to":"https://x.com/i/status/2129635061628608521","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"repost","post_id":"2129681978777600207","post_url":"https://x.com/i/status/2129681978777600207","posted_at":"2026-12-06T20:58:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"seanonolennon","id":"17427779","name":"Seán Ono Lennon"},"kind":"original","post_id":"2129635061628608521","post_url":"https://x.com/i/status/2129635061628608521","posted_at":"2026-12-06T17:52:20+00:00"},"reply_to":"https://x.com/i/status/2129635061628608521","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind.&#32;
@@ -250564,7 +250564,7 @@
 
 **Reply to** · <https://x.com/i/status/2129635061628608521>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@seanonolennon · 2026-12-06T17:52:20+00:00](<https://x.com/i/status/2129635061628608521>) · Reply context for [@esrtweet](<https://x.com/i/status/2129681978777600207>)
 
@@ -260239,7 +260239,7 @@
 
 ## [@ModelScope2022 · 2026-12-09T15:01:04+00:00](<https://x.com/i/status/2130679126105444787>)
 
-<!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/UKKIbbJhZU","https://youtu.be/NQP5o3XYWg4"],"media":[{"duration":498.114,"format":"video/mp4","height":1080,"id":"2130654619202367488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/NQP5o3XYWg4","width":1280}],"post_id":"2130679126105444787","post_url":"https://x.com/i/status/2130679126105444787","posted_at":"2026-12-09T15:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ModelScope2022","id":"1784494412913049600","name":"ModelScope"},"kind":"repost","links":["https://t.co/UKKIbbJhZU","https://youtu.be/NQP5o3XYWg4"],"media":[{"duration":498.114,"format":"video/mp4","height":1080,"id":"2130654619202367488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130654619202367488/img/Mza96-9vziNcyht2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130654619202367488/vid/avc1/1920x1080/SRRvJDe7UZ7QsYTg.mp4","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/NQP5o3XYWg4/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/NQP5o3XYWg4","width":1280}],"post_id":"2130679126105444787","post_url":"https://x.com/i/status/2130679126105444787","posted_at":"2026-12-09T15:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > How did you get into open source? 12 developers tell their stories, show what they're building, and share their hopes and best wishes for the open-source community.
@@ -260248,7 +260248,7 @@
 >
 > 🎬 YouTube：https://t.co/UKKIbbJhZU
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/UKKIbbJhZU> · <https://youtu.be/NQP5o3XYWg4>
 
@@ -262187,7 +262187,7 @@
 
 ## [@beffjezos · 2026-12-10T02:13:03+00:00](<https://x.com/i/status/2130848234495250857>)
 
-<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2130848234495250857","post_url":"https://x.com/i/status/2130848234495250857","posted_at":"2026-12-10T02:13:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edels0n","id":"1268295052993998851","name":"Ed Elson"},"kind":"original","links":["https://t.co/zFLGBOUcWS"],"media":[{"height":1058,"id":"2130700657468362752","type":"photo","url":"https://pbs.twimg.com/media/HZHE9YMX0AAl-9A.png","width":1310}],"post_id":"2130700699302514887","post_url":"https://x.com/i/status/2130700699302514887","posted_at":"2026-12-09T16:26:47+00:00"},"quotes":"https://x.com/i/status/2130700699302514887","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2130848234495250857","post_url":"https://x.com/i/status/2130848234495250857","posted_at":"2026-12-10T02:13:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edels0n","id":"1268295052993998851","name":"Ed Elson"},"kind":"original","links":["https://t.co/zFLGBOUcWS"],"media":[{"height":1058,"id":"2130700657468362752","type":"photo","url":"https://pbs.twimg.com/media/HZHE9YMX0AAl-9A.png","width":1310}],"post_id":"2130700699302514887","post_url":"https://x.com/i/status/2130700699302514887","posted_at":"2026-12-09T16:26:47+00:00"},"quotes":"https://x.com/i/status/2130700699302514887","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Why are all the anti-open source psyops intensifying?&#32;
@@ -262196,7 +262196,7 @@
 
 **Quote** · <https://x.com/i/status/2130700699302514887>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@edels0n · 2026-12-09T16:26:47+00:00](<https://x.com/i/status/2130700699302514887>) · Quoted by [@beffjezos](<https://x.com/i/status/2130848234495250857>)
 
@@ -263046,14 +263046,14 @@
 
 ## [@vikhyatk · 2026-12-10T08:37:54+00:00](<https://x.com/i/status/2130945085688987823>)
 
-<!-- radar-post {"author":{"handle":"vikhyatk","id":"17406365","name":"vik"},"kind":"repost","post_id":"2130945085688987823","post_url":"https://x.com/i/status/2130945085688987823","posted_at":"2026-12-10T08:37:54+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"vikhyatk","id":"17406365","name":"vik"},"kind":"repost","post_id":"2130945085688987823","post_url":"https://x.com/i/status/2130945085688987823","posted_at":"2026-12-10T08:37:54+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > grandson: what were you doing when humanity was fighting against permanent enslavement by anthropic
 >
 > you: i was paying them $200/mo
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@Sumanth_077 · 2026-12-10T08:55:36+00:00](<https://x.com/i/status/2130949540257878080>)
 
@@ -263303,7 +263303,7 @@
 
 ## [@Alibaba_Qwen · 2026-12-10T10:21:11+00:00](<https://x.com/i/status/2130971078004724007>)
 
-<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://github.com/QwenLM/Qwen-SVG","https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf","https://qwen.ai/blog?id=qwen-svg","https://qwen.ai/blog?id=qwen-svg&show-html=home","https://t.co/3DJfezFPgI","https://t.co/8yBZvOQSJl","https://t.co/Xr4O4usgp7","https://t.co/rUvmVNNO3s"],"media":[{"height":2251,"id":"2130968878289485824","type":"photo","url":"https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg","width":4001}],"post_id":"2130971078004724007","post_url":"https://x.com/i/status/2130971078004724007","posted_at":"2026-12-10T10:21:11+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.
@@ -263324,7 +263324,7 @@
 > - Blog:&#32;
 > https://t.co/8yBZvOQSJl
 
-**Reposted by** @jun_song, @mr_r0b0t · repost time unknown
+**Reposted by** @songjun, @mr_r0b0t · repost time unknown
 
 **Links** · <https://github.com/QwenLM/Qwen-SVG> · <https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf> · <https://qwen.ai/blog?id=qwen-svg> · [https://qwen.ai/blog?id=qwen-svg&amp;show-html=home](<https://qwen.ai/blog?id=qwen-svg&amp;show-html=home>) · <https://t.co/3DJfezFPgI> · <https://t.co/8yBZvOQSJl> · <https://t.co/Xr4O4usgp7> · <https://t.co/rUvmVNNO3s>
 
@@ -263397,23 +263397,23 @@
 
 ## [@ClementDelangue · 2026-12-10T11:05:13+00:00](<https://x.com/i/status/2130982160744251476>)
 
-<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2130982160744251476","post_url":"https://x.com/i/status/2130982160744251476","posted_at":"2026-12-10T11:05:13+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2130982160744251476","post_url":"https://x.com/i/status/2130982160744251476","posted_at":"2026-12-10T11:05:13+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > If you haven’t yet, it’s time to start speaking up about the importance of protecting open-source AI!
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@haochixiguu · 2026-12-10T12:03:54+00:00](<https://x.com/i/status/2130996926883782980>)
 
-<!-- radar-post {"author":{"handle":"haochixiguu","id":"2117157717945319425","name":"吃瓜群众"},"kind":"repost","links":["https://t.co/5J7MkBLjvE"],"media":[{"height":1262,"id":"2130996915257171968","type":"photo","url":"https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg","width":1280}],"post_id":"2130996926883782980","post_url":"https://x.com/i/status/2130996926883782980","posted_at":"2026-12-10T12:03:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130987748966518906","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"haochixiguu","id":"2117157717945319425","name":"吃瓜群众"},"kind":"repost","links":["https://t.co/5J7MkBLjvE"],"media":[{"height":1262,"id":"2130996915257171968","type":"photo","url":"https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg","width":1280}],"post_id":"2130996926883782980","post_url":"https://x.com/i/status/2130996926883782980","posted_at":"2026-12-10T12:03:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130987748966518906","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > @jun_song https://t.co/5J7MkBLjvE
 
 **Reply to** · <https://x.com/i/status/2130987748966518906> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/5J7MkBLjvE>
 
@@ -265094,7 +265094,7 @@
 
 ## [@Shaughnessy119 · 2026-12-10T23:58:54+00:00](<https://x.com/i/status/2131176862902624722>)
 
-<!-- radar-post {"author":{"handle":"Shaughnessy119","id":"2215937899","name":"Tommy"},"kind":"repost","post_id":"2131176862902624722","post_url":"https://x.com/i/status/2131176862902624722","posted_at":"2026-12-10T23:58:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131174161070592353","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"Shaughnessy119","id":"2215937899","name":"Tommy"},"kind":"repost","post_id":"2131176862902624722","post_url":"https://x.com/i/status/2131176862902624722","posted_at":"2026-12-10T23:58:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131174161070592353","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > We need someone to formalize and run an Open Source AI lobbying Group + Community
@@ -265103,7 +265103,7 @@
 
 **Quote** · <https://x.com/i/status/2131174161070592353> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@RatOrthodox · 2026-12-11T00:08:49+00:00](<https://x.com/i/status/2131179360136876146>)
 
@@ -265699,7 +265699,7 @@
 
 ## [@RyanLeeMiniMax · 2026-12-11T02:40:40+00:00](<https://x.com/i/status/2131217573538922671>)
 
-<!-- radar-post {"author":{"handle":"RyanLeeMiniMax","id":"1926868815683497984","name":"RyanLee"},"kind":"repost","post_id":"2131217573538922671","post_url":"https://x.com/i/status/2131217573538922671","posted_at":"2026-12-11T02:40:40+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"RyanLeeMiniMax","id":"1926868815683497984","name":"RyanLee"},"kind":"repost","post_id":"2131217573538922671","post_url":"https://x.com/i/status/2131217573538922671","posted_at":"2026-12-11T02:40:40+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > 🧲 Save it.&#32;
@@ -265718,7 +265718,7 @@
 > DeepSeek V4.1 Flash: magnet:?xt=urn:btih:0e9914b1f1546cea4b100c0b1df8f24eff656ee9
 > GLM-5.3-Flash: magnet:?xt=urn:btih:d6ce0fe52e7d15a933d6e8f27e5f07291fc1c9fa
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@dummerspast39 · 2026-12-11T02:44:58+00:00](<https://x.com/i/status/2131218656440812027>)
 
@@ -267599,14 +267599,14 @@
 
 ## [@ErikVoorhees · 2026-12-11T21:03:41+00:00](<https://x.com/i/status/2131495157694595565>)
 
-<!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"2131495157694595565","post_url":"https://x.com/i/status/2131495157694595565","posted_at":"2026-12-11T21:03:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2131398082826785082","post_url":"https://x.com/i/status/2131398082826785082","posted_at":"2026-12-11T14:37:57+00:00"},"quotes":"https://x.com/i/status/2131398082826785082","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"2131495157694595565","post_url":"https://x.com/i/status/2131495157694595565","posted_at":"2026-12-11T21:03:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2131398082826785082","post_url":"https://x.com/i/status/2131398082826785082","posted_at":"2026-12-11T14:37:57+00:00"},"quotes":"https://x.com/i/status/2131398082826785082","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Without open source models, your entire world will be increasingly constructed for you by a few large firms and the United States Federal Government
 
 **Quote** · <https://x.com/i/status/2131398082826785082>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@esrtweet · 2026-12-11T14:37:57+00:00](<https://x.com/i/status/2131398082826785082>) · Quoted by [@ErikVoorhees](<https://x.com/i/status/2131495157694595565>)
 
@@ -272807,14 +272807,14 @@
 
 ## [@beffjezos · 2026-12-14T10:18:36+00:00](<https://x.com/i/status/2132419979660480860>)
 
-<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2132419979660480860","post_url":"https://x.com/i/status/2132419979660480860","posted_at":"2026-12-14T10:18:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","post_id":"2132418821881237879","post_url":"https://x.com/i/status/2132418821881237879","posted_at":"2026-12-14T10:14:00+00:00"},"quotes":"https://x.com/i/status/2132418821881237879","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2132419979660480860","post_url":"https://x.com/i/status/2132419979660480860","posted_at":"2026-12-14T10:18:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","post_id":"2132418821881237879","post_url":"https://x.com/i/status/2132418821881237879","posted_at":"2026-12-14T10:14:00+00:00"},"quotes":"https://x.com/i/status/2132418821881237879","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > BREAKNG: Dario Amodei warns the world about the dangers of Dario Amodei
 
 **Quote** · <https://x.com/i/status/2132418821881237879>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@Polymarket · 2026-12-14T10:14:00+00:00](<https://x.com/i/status/2132418821881237879>) · Quoted by [@beffjezos](<https://x.com/i/status/2132419979660480860>)
 
@@ -274197,14 +274197,14 @@
 
 ## [@ThePrimeagen · 2026-12-14T21:05:17+00:00](<https://x.com/i/status/2132582724540281302>)
 
-<!-- radar-post {"author":{"handle":"ThePrimeagen","id":"291797158","name":"ThePrimeagen"},"kind":"repost","links":["https://t.co/0XaBVEtilk"],"media":[{"height":166,"id":"2132582615043457024","type":"photo","url":"https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png","width":363}],"post_id":"2132582724540281302","post_url":"https://x.com/i/status/2132582724540281302","posted_at":"2026-12-14T21:05:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132557293476823050","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ThePrimeagen","id":"291797158","name":"ThePrimeagen"},"kind":"repost","links":["https://t.co/0XaBVEtilk"],"media":[{"height":166,"id":"2132582615043457024","type":"photo","url":"https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png","width":363}],"post_id":"2132582724540281302","post_url":"https://x.com/i/status/2132582724540281302","posted_at":"2026-12-14T21:05:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132557293476823050","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > You are telling me the Multi-trillion dollar company can't afford Sublime Text... IN A COMMERCIAL?? https://t.co/0XaBVEtilk
 
 **Quote** · <https://x.com/i/status/2132557293476823050> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/0XaBVEtilk>
 
