@@ -237216,14 +237216,14 @@
 
 ## [@andrezfu · 2026-12-01T20:48:34+00:00](<https://x.com/i/status/2127867473534013592>)
 
-<!-- radar-post {"author":{"handle":"andrezfu","id":"1483507964195614723","name":"andre \u002d\u002ddangerously-skip-permissions"},"kind":"repost","links":["https://t.co/8iqtN1mkaF"],"media":[{"height":1072,"id":"2127867465921347584","type":"photo","url":"https://pbs.twimg.com/media/HYe0L7NaQAA2wMb.jpg","width":824}],"post_id":"2127867473534013592","post_url":"https://x.com/i/status/2127867473534013592","posted_at":"2026-12-01T20:48:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jacob_posel","id":"1453210161657548805","name":"Jacob Posel"},"kind":"original","links":["https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5","https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5","https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5/blob/main/METHODOLOGY.md","https://t.co/UQPzIz9FAw","https://t.co/lb2iLQFaWf","https://t.co/utCFnXeVGw"],"media":[{"height":1248,"id":"2127470167181410304","type":"photo","url":"https://pbs.twimg.com/media/HYZK2GEWwAAnY5x.jpg","width":2400}],"post_id":"2127470258923712881","post_url":"https://x.com/i/status/2127470258923712881","posted_at":"2026-11-30T18:30:10+00:00"},"quotes":"https://x.com/i/status/2127470258923712881","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"andrezfu","id":"1483507964195614723","name":"andre \u002d\u002ddangerously-skip-permissions"},"kind":"repost","links":["https://t.co/8iqtN1mkaF"],"media":[{"height":1072,"id":"2127867465921347584","type":"photo","url":"https://pbs.twimg.com/media/HYe0L7NaQAA2wMb.jpg","width":824}],"post_id":"2127867473534013592","post_url":"https://x.com/i/status/2127867473534013592","posted_at":"2026-12-01T20:48:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jacob_posel","id":"1453210161657548805","name":"Jacob Posel"},"kind":"original","links":["https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5","https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5","https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5/blob/main/METHODOLOGY.md","https://t.co/UQPzIz9FAw","https://t.co/lb2iLQFaWf","https://t.co/utCFnXeVGw"],"media":[{"height":1248,"id":"2127470167181410304","type":"photo","url":"https://pbs.twimg.com/media/HYZK2GEWwAAnY5x.jpg","width":2400}],"post_id":"2127470258923712881","post_url":"https://x.com/i/status/2127470258923712881","posted_at":"2026-11-30T18:30:10+00:00"},"quotes":"https://x.com/i/status/2127470258923712881","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > impressive https://t.co/8iqtN1mkaF
 
 **Quote** · <https://x.com/i/status/2127470258923712881>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/8iqtN1mkaF>
 
@@ -241760,14 +241760,14 @@
 
 ## [@ns123abc · 2026-12-03T05:46:51+00:00](<https://x.com/i/status/2128365328078111135>)
 
-<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","links":["https://t.co/WR5W4EXbjv"],"media":[{"height":789,"id":"2128365324319797248","type":"photo","url":"https://pbs.twimg.com/media/HYl4_GRXMAA45yl.jpg","width":1206}],"post_id":"2128365328078111135","post_url":"https://x.com/i/status/2128365328078111135","posted_at":"2026-12-03T05:46:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128358091607642482","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","links":["https://t.co/WR5W4EXbjv"],"media":[{"height":789,"id":"2128365324319797248","type":"photo","url":"https://pbs.twimg.com/media/HYl4_GRXMAA45yl.jpg","width":1206}],"post_id":"2128365328078111135","post_url":"https://x.com/i/status/2128365328078111135","posted_at":"2026-12-03T05:46:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128358091607642482","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > HOLY SHIT ITS HAPPENING AFTER ALL https://t.co/WR5W4EXbjv
 
 **Quote** · <https://x.com/i/status/2128358091607642482> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/WR5W4EXbjv>
 
@@ -242219,7 +242219,7 @@
 
 ## [@QwenDevs · 2026-12-03T12:47:54+00:00](<https://x.com/i/status/2128471286745895152>)
 
-<!-- radar-post {"author":{"handle":"QwenDevs","id":"2077014085598941184","name":"Qwen Developers"},"kind":"repost","media":[{"height":1111,"id":"2128470116736352256","type":"photo","url":"https://pbs.twimg.com/media/HYnYS0cawAANErF.jpg","width":1577},{"height":1122,"id":"2128470141809922048","type":"photo","url":"https://pbs.twimg.com/media/HYnYUR2bEAAfgb2.jpg","width":1402}],"post_id":"2128471286745895152","post_url":"https://x.com/i/status/2128471286745895152","posted_at":"2026-12-03T12:47:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128328421847507244","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"QwenDevs","id":"2077014085598941184","name":"Qwen Developers"},"kind":"repost","media":[{"height":1111,"id":"2128470116736352256","type":"photo","url":"https://pbs.twimg.com/media/HYnYS0cawAANErF.jpg","width":1577},{"height":1122,"id":"2128470141809922048","type":"photo","url":"https://pbs.twimg.com/media/HYnYUR2bEAAfgb2.jpg","width":1402}],"post_id":"2128471286745895152","post_url":"https://x.com/i/status/2128471286745895152","posted_at":"2026-12-03T12:47:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128328421847507244","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > We'll be at @ModelScope2022 DevCon in Shanghai on Dec 12!
@@ -242230,7 +242230,7 @@
 
 **Quote** · <https://x.com/i/status/2128328421847507244> · shown elsewhere
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Media**
 
@@ -243086,7 +243086,7 @@
 
 ## [@superalesha · 2026-12-03T20:22:04+00:00](<https://x.com/i/status/2128585580569133217>)
 
-<!-- radar-post {"author":{"handle":"superalesha","id":"2010272031603068928","name":"Alexey Fateev"},"kind":"repost","post_id":"2128585580569133217","post_url":"https://x.com/i/status/2128585580569133217","posted_at":"2026-12-03T20:22:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"original","post_id":"2128572807747399972","post_url":"https://x.com/i/status/2128572807747399972","posted_at":"2026-12-03T19:31:18+00:00"},"quotes":"https://x.com/i/status/2128572807747399972","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"superalesha","id":"2010272031603068928","name":"Alexey Fateev"},"kind":"repost","post_id":"2128585580569133217","post_url":"https://x.com/i/status/2128585580569133217","posted_at":"2026-12-03T20:22:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"original","post_id":"2128572807747399972","post_url":"https://x.com/i/status/2128572807747399972","posted_at":"2026-12-03T19:31:18+00:00"},"quotes":"https://x.com/i/status/2128572807747399972","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > HOLY SHIT. The NSA is literally asking OpenAI and Anthropic to STOP cryptography research on the exact same day a Chinese lab broke the NSA's own cipher and pushed the scripts to GitHub.
@@ -243101,7 +243101,7 @@
 
 **Quote** · <https://x.com/i/status/2128572807747399972>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ### [@WatcherGuru · 2026-12-03T19:31:18+00:00](<https://x.com/i/status/2128572807747399972>) · Quoted by [@superalesha](<https://x.com/i/status/2128585580569133217>)
 
@@ -275136,6 +275136,70 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZlZMeaWgAA1p1j?format=jpg&amp;name=orig>)
+
+## [@0xWhiteMage · 2026-12-15T14:35:00+00:00](<https://x.com/i/status/2132846893491531981>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":714,"id":"2132836625348739072","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZlbnEnawAA2DWy.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZlbnEnawAA2DWy.mp4","width":968}],"post_id":"2132846893491531981","post_url":"https://x.com/i/status/2132846893491531981","posted_at":"2026-12-15T14:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸/𝗚𝗕𝟭𝟬 𝗦𝘆𝘀𝘁𝗲𝗺 𝗢𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗿: 𝘃𝟬.𝟯 𝗨𝗽𝗱𝗮𝘁𝗲
+>
+> 📢 If you've installed the v0.2, run the app again to auto-update! This version features more hacks &amp; even an experimental section! Rollback &amp; safety are fully included.
+>
+> Full summary of updates: 👇🏻
+>
+> 👀 𝗔𝗱𝗮𝗽𝘁𝗶𝘃𝗲 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲/𝗽𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗮𝘄𝗮𝗿𝗲𝗻𝗲𝘀𝘀
+> &gt; Checks what kind of Spark/GB10 system it is running on before changing anything
+> &gt; Detects the driver, firmware, fan support, display support, and network hardware
+> &gt; Avoids applying settings the machine cannot actually support
+>
+> 👨🏻‍⚕️ 𝗡𝗲𝘄 𝗿𝗲𝗮𝗱-𝗼𝗻𝗹𝘆 𝘀𝗽𝗮𝗿𝗸𝘁𝘂𝗻𝗲𝗿 𝗱𝗼𝗰𝘁𝗼𝗿 𝗱𝗶𝗮𝗴𝗻𝗼𝘀𝘁𝗶𝗰𝘀
+> &gt; One command explains common problems without changing the machine
+> &gt; Shows overheating/throttling clues, memory pressure, fan/firmware risks, driver mismatches, and network warnings
+> &gt; Warns about experimental tuning options instead of secretly applying them
+>
+> 🕵🏻 𝗖𝗿𝗼𝘀𝘀-𝗦𝗽𝗮𝗿𝗸 𝗮𝗻𝗱 𝗦𝗦𝗛 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻
+> &gt; Can apply the same setup to several DGX Sparks over SSH
+> &gt; Checks every machine first, then stops safely if one fails
+> &gt; Uses existing SSH trust and never silently trusts unknown machines
+> &gt; Can roll back machines that were already changed if a later machine fails.
+>
+> 🦺 𝗠𝗲𝗺𝗼𝗿𝘆-𝗽𝗿𝗲𝘀𝘀𝘂𝗿𝗲 𝗮𝗻𝗱 𝗢𝗢𝗠 𝗽𝗿𝗼𝘁𝗲𝗰𝘁𝗶𝗼𝗻
+> &gt; Watches memory more intelligently for large AI models
+> &gt; First tries safe cleanup before killing anything
+> &gt; If process killing is enabled, it tries to choose the real memory hog carefully
+> &gt; SSH and important system services are protected more carefully
+>
+> 🧪 𝗘𝘅𝗽𝗲𝗿𝗶𝗺𝗲𝗻𝘁𝗮𝗹 𝗮𝗻𝗱 𝗲𝘅𝗽𝗹𝗶𝗰𝗶𝘁 𝗵𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝘁𝗮𝗿𝗴𝗲𝘁𝘀
+> &gt; Riskier tuning is clearly labelled experimental and stays off unless requested
+> &gt; Advanced options cover memory behaviour, NVIDIA driver settings, CPPC, Docker, Wi-Fi, persistence, and crash diagnostics
+> &gt; The tool refuses configurations that conflict with existing system settings
+>
+> 🗺️ 𝗚𝘂𝗶𝗱𝗲𝗱 𝗨𝗜/𝗨𝗫 𝗶𝗺𝗽𝗿𝗼𝘃𝗲𝗺𝗲𝗻𝘁𝘀
+> &gt; Running sparktuner now opens a friendly guided interface
+> &gt; Recommended values are clearly marked so users know what we suggest
+> &gt; Users can review exactly what will change before anything happens
+> &gt; Warnings, trade-offs, rollback instructions, and progress are much clearer
+> &gt; The interface now works better on small terminal windows
+>
+> ⛑️ 𝗦𝗮𝗳𝗲𝘁𝘆 𝗮𝗻𝗱 𝗿𝗼𝗹𝗹𝗯𝗮𝗰𝗸 𝗵𝗮𝗿𝗱𝗲𝗻𝗶𝗻𝗴
+> &gt; Risky changes are skipped or blocked when the machine does not support them
+> &gt; Headless mode checks that users will not accidentally lock themselves out
+> &gt; Firmware updates still require separate explicit confirmation
+> &gt; Ctrl+C handling, remote rollback, service restoration, and update safety were strengthened
+>
+> 🫡 𝗖𝗼𝗻𝘁𝗿𝗶𝗯𝘂𝘁𝗼𝗿𝘀
+> Huge shoutout to @javierbits for the cross-spark syncing idea and @minimalvavisco for the doctor and protection ideas!
+>
+> The repository is in the reply! 👇
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HZlbnEnawAA2DWy.jpg>)](<https://video.twimg.com/tweet_video/HZlbnEnawAA2DWy.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HZlbnEnawAA2DWy.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZlbnEnawAA2DWy.jpg>)
 
 ## [@JeremiahDJohns · 2026-12-15T14:47:00+00:00](<https://x.com/i/status/2132849912547308008>)
 
