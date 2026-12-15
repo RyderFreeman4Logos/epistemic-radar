@@ -272914,9 +272914,46 @@
 
 **Links** · <https://t.co/4ZSDvUDyAa> · <https://www.planned-obsolescence.org/p/evidence-about-risk-should-be-transparent>
 
+## [@OpenAI · 2026-12-14T18:50:14+00:00](<https://x.com/i/status/2132548735767036077>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Livestreams","url":"https://openai.com/live"},"links":["https://openai.com/live","https://t.co/qKmToHng49"],"post_id":"2132548735767036077","post_url":"https://x.com/i/status/2132548735767036077","posted_at":"2026-12-14T18:50:14+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Use your computer at the speed of thought.
+>
+> https://t.co/qKmToHng49
+
+**Reposted by** @tszzl · repost time unknown
+
+**Livestreams**
+
+<!-- radar-text link_card.description -->
+> Watch OpenAI livestreams featuring product launches, demos, and announcements. Explore past events, discover the latest AI innovations, and stay up to date.
+
+**Links** · <https://openai.com/live> · <https://t.co/qKmToHng49>
+
+## [@OpenAI · 2026-12-14T19:24:14+00:00](<https://x.com/i/status/2132557293476823050>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","media":[{"duration":139.764,"format":"video/mp4","height":1080,"id":"2132548944655994880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4","width":1920}],"post_id":"2132557293476823050","post_url":"https://x.com/i/status/2132557293476823050","posted_at":"2026-12-14T19:24:14+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> You speak. Skydive does.
+>
+> Introducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.
+>
+> Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.
+
+**Reposted by** @tszzl · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg>)](<https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg>)
+
 ## [@RahimNathwani · 2026-12-14T19:34:51+00:00](<https://x.com/i/status/2132559967232446541>)
 
-<!-- radar-post {"author":{"handle":"RahimNathwani","id":"101082308","name":"Rahim Nathwani"},"kind":"repost","links":["https://t.co/9EIKw8XkUC"],"media":[{"height":1916,"id":"2132559792531255296","type":"photo","url":"https://pbs.twimg.com/media/HZhf1SAbMAAet7O.jpg","width":2264}],"post_id":"2132559967232446541","post_url":"https://x.com/i/status/2132559967232446541","posted_at":"2026-12-14T19:34:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132529848564216295","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"RahimNathwani","id":"101082308","name":"Rahim Nathwani"},"kind":"repost","links":["https://t.co/9EIKw8XkUC"],"media":[{"height":1916,"id":"2132559792531255296","type":"photo","url":"https://pbs.twimg.com/media/HZhf1SAbMAAet7O.jpg","width":2264}],"post_id":"2132559967232446541","post_url":"https://x.com/i/status/2132559967232446541","posted_at":"2026-12-14T19:34:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dperkinsed","id":"458853086","name":"Drew Perkins"},"kind":"quote","post_id":"2132529848564216295","post_url":"https://x.com/i/status/2132529848564216295","posted_at":"2026-12-14T17:35:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dperkinsed","id":"458853086","name":"Drew Perkins"},"kind":"original","links":["https://t.co/MdDohmfBr4","https://t.co/czYDAxtulD","https://wegrowteachers.com/thoughtstretchers-podcast-jo-boaler-rich-problems-math-wars/"],"media":[{"height":540,"id":"2132470209067794432","type":"photo","url":"https://pbs.twimg.com/media/HZgOW1mWwAAGnPZ.png","width":960}],"post_id":"2132470510831407198","post_url":"https://x.com/i/status/2132470510831407198","posted_at":"2026-12-14T13:39:23+00:00"},"quotes":"https://x.com/i/status/2132470510831407198"},"reply_to":"https://x.com/i/status/2132529848564216295","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > @dperkinsed "She says the moment the paper went up, someone claimed the data was made up."
@@ -272925,7 +272962,7 @@
 >
 > I have receipts, including an admission from Boaler's co-author, who prepared the data. https://t.co/9EIKw8XkUC
 
-**Reply to** · <https://x.com/i/status/2132529848564216295> · link only
+**Reply to** · <https://x.com/i/status/2132529848564216295>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -272936,6 +272973,32 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZhf1SAbMAAet7O?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhf1SAbMAAet7O.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZhf1SAbMAAet7O?format=jpg&amp;name=orig>)
+
+### [@dperkinsed · 2026-12-14T17:35:11+00:00](<https://x.com/i/status/2132529848564216295>) · Reply context for [@RahimNathwani](<https://x.com/i/status/2132559967232446541>)
+
+<!-- radar-text reply_post.text -->
+> 16% proficient to 75%.
+>
+> Explicit instruction advocates point to schools like Michaela. Jo Boaler points to Healdsburg, a district that invested in teachers instead of new curriculum. She says the moment the paper went up, someone claimed the data was made up.
+>
+> Full conversation👇
+
+**Quote** · <https://x.com/i/status/2132470510831407198>
+
+#### [@dperkinsed · 2026-12-14T13:39:23+00:00](<https://x.com/i/status/2132470510831407198>) · Quoted by [@dperkinsed](<https://x.com/i/status/2132529848564216295>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Many villainize her, others champion her. Here's my conversation with Jo Boaler about her work, approach to math teaching, and the 'math wars'.
+>
+> The ThoughtStretchers Podcast: Jo Boaler: Rich Problems and the Math Wars https://t.co/MdDohmfBr4 https://t.co/czYDAxtulD
+
+**Links** · <https://t.co/MdDohmfBr4> · <https://t.co/czYDAxtulD> · <https://wegrowteachers.com/thoughtstretchers-podcast-jo-boaler-rich-problems-math-wars/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZgOW1mWwAAGnPZ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZgOW1mWwAAGnPZ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZgOW1mWwAAGnPZ?format=png&amp;name=orig>)
 
 ## [@goodhart_labs · 2026-12-14T19:40:16+00:00](<https://x.com/i/status/2132561328711868661>)
 
@@ -272980,12 +273043,12 @@
 
 ## [@ThePrimeagen · 2026-12-14T21:05:17+00:00](<https://x.com/i/status/2132582724540281302>)
 
-<!-- radar-post {"author":{"handle":"ThePrimeagen","id":"291797158","name":"ThePrimeagen"},"kind":"repost","links":["https://t.co/0XaBVEtilk"],"media":[{"height":166,"id":"2132582615043457024","type":"photo","url":"https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png","width":363}],"post_id":"2132582724540281302","post_url":"https://x.com/i/status/2132582724540281302","posted_at":"2026-12-14T21:05:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132557293476823050","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ThePrimeagen","id":"291797158","name":"ThePrimeagen"},"kind":"repost","links":["https://t.co/0XaBVEtilk"],"media":[{"height":166,"id":"2132582615043457024","type":"photo","url":"https://pbs.twimg.com/media/HZh0lufWwAAqpyE.png","width":363}],"post_id":"2132582724540281302","post_url":"https://x.com/i/status/2132582724540281302","posted_at":"2026-12-14T21:05:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132557293476823050","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > You are telling me the Multi-trillion dollar company can't afford Sublime Text... IN A COMMERCIAL?? https://t.co/0XaBVEtilk
 
-**Quote** · <https://x.com/i/status/2132557293476823050> · shown elsewhere
+**Quote** · <https://x.com/i/status/2132557293476823050> · archived separately
 
 **Reposted by** @jun_song · repost time unknown
 
