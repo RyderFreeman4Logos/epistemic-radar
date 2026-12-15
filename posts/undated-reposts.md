@@ -7493,6 +7493,29 @@
 >
 > If it was instead "people who pick blue get whacked with a stick", then I think red is correct
 
+## [@Antweegonus · 2023-08-17T13:09:18+00:00](<https://x.com/i/status/1692161680791179333>)
+
+<!-- radar-post {"author":{"handle":"Antweegonus","id":"1425132709098270722","name":"Brother Lunk"},"kind":"repost","media":[{"height":2048,"id":"1692161675724525568","type":"photo","url":"https://pbs.twimg.com/media/F3vEFCAXEAASSmB.jpg","width":1302},{"height":1684,"id":"1692161675728662528","type":"photo","url":"https://pbs.twimg.com/media/F3vEFCBWMAAqiyQ.jpg","width":1962}],"post_id":"1692161680791179333","post_url":"https://x.com/i/status/1692161680791179333","posted_at":"2023-08-17T13:09:18+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+
+<!-- radar-text text -->
+> For Evola, a “back to nature” response to deracinating modern life is itself nihilistic.
+>
+> To elevate the “animal ideal” of mere biological/physical well-being (health, vigor, material comfort) at the expense of culture/civilization actually degrades Man, who is by nature civilizational, intellectual, and spiritual.
+>
+> In other words, the Traditional Man 𝘯𝘦𝘷𝘦𝘳 existed in a mere state of nature, but rather always stood above it/held dominion over it. Thus, any attempt to “return” to nature through some sort of physical primitivization is inherently regressive, and (like Darwinism) reflects the modern misunderstanding of Man’s 𝘴𝘶𝘱𝘳𝘢𝘯𝘢𝘵𝘶𝘳𝘢𝘭 origins.
+
+**Reposted by** @nullchinchilla · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/F3vEFCAXEAASSmB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F3vEFCAXEAASSmB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F3vEFCAXEAASSmB?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/F3vEFCBWMAAqiyQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F3vEFCBWMAAqiyQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F3vEFCBWMAAqiyQ?format=jpg&amp;name=orig>)
+
 ## [@FeserEdward · 2023-08-17T17:52:40+00:00](<https://x.com/i/status/1692232993472204975>)
 
 <!-- radar-post {"author":{"handle":"FeserEdward","id":"1492655843325595651","name":"Edward Feser"},"kind":"repost","links":["https://edwardfeser.blogspot.com/2019/06/continetti-on-post-liberal-conservatism_2.html","https://t.co/hI4sC9gZae"],"post_id":"1692232993472204975","post_url":"https://x.com/i/status/1692232993472204975","posted_at":"2023-08-17T17:52:40+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
