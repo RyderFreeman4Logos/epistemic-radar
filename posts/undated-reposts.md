@@ -228570,7 +228570,7 @@
 
 ## [@0xAstra · 2026-11-27T11:33:48+00:00](<https://x.com/i/status/2126278312263889402>)
 
-<!-- radar-post {"author":{"handle":"0xAstra","id":"1775079210484436992","name":"Astra"},"kind":"repost","post_id":"2126278312263889402","post_url":"https://x.com/i/status/2126278312263889402","posted_at":"2026-11-27T11:33:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xAstra","id":"1775079210484436992","name":"Astra"},"kind":"original","links":["https://t.co/CLuchyY8T5"],"media":[{"height":426,"id":"2126231503407591425","type":"photo","url":"https://pbs.twimg.com/media/HYHkSX7asAEfov8.jpg","width":659},{"height":1933,"id":"2126231503415959552","type":"photo","url":"https://pbs.twimg.com/media/HYHkSX9aYAA4j8f.jpg","width":1260}],"post_id":"2126231512429515201","post_url":"https://x.com/i/status/2126231512429515201","posted_at":"2026-11-27T08:27:50+00:00"},"quotes":"https://x.com/i/status/2126231512429515201","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+<!-- radar-post {"author":{"handle":"0xAstra","id":"1775079210484436992","name":"Astra｜爱加门槛🚪版"},"kind":"repost","post_id":"2126278312263889402","post_url":"https://x.com/i/status/2126278312263889402","posted_at":"2026-11-27T11:33:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xAstra","id":"1775079210484436992","name":"Astra｜爱加门槛🚪版"},"kind":"original","links":["https://t.co/CLuchyY8T5"],"media":[{"height":426,"id":"2126231503407591425","type":"photo","url":"https://pbs.twimg.com/media/HYHkSX7asAEfov8.jpg","width":659},{"height":1933,"id":"2126231503415959552","type":"photo","url":"https://pbs.twimg.com/media/HYHkSX9aYAA4j8f.jpg","width":1260}],"post_id":"2126231512429515201","post_url":"https://x.com/i/status/2126231512429515201","posted_at":"2026-11-27T08:27:50+00:00"},"quotes":"https://x.com/i/status/2126231512429515201","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
 
 <!-- radar-text text -->
 > 这世界上最好笑的莫过于，用着别人写出来的协议翻出来，骂协议开发者被抓活该
@@ -273208,6 +273208,31 @@
 > Watch OpenAI livestreams featuring product launches, demos, and announcements. Explore past events, discover the latest AI innovations, and stay up to date.
 
 **Links** · <https://openai.com/live> · <https://t.co/qKmToHng49>
+
+## [@_emilyliu_ · 2026-12-14T18:57:48+00:00](<https://x.com/i/status/2132550643575578859>)
+
+<!-- radar-post {"author":{"handle":"_emilyliu_","id":"4806479474","name":"Emily Liu"},"kind":"repost","post_id":"2132550643575578859","post_url":"https://x.com/i/status/2132550643575578859","posted_at":"2026-12-14T18:57:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rtwlz","id":"2924333576","name":"Riley Walz"},"kind":"original","link_card":{"title":"Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. (Gift Article)","url":"https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&smid=url-share"},"links":["https://t.co/L4exLclR8W","https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&smid=url-share"],"post_id":"2132547237784019066","post_url":"https://x.com/i/status/2132547237784019066","posted_at":"2026-12-14T18:44:16+00:00"},"quotes":"https://x.com/i/status/2132547237784019066","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> at any given moment, riley walz and nathan fielder are each several months deep into an elaborate bit that will be revealed in due time
+
+**Quote** · <https://x.com/i/status/2132547237784019066>
+
+**Reposted by** @danrobinson · repost time unknown
+
+### [@rtwlz · 2026-12-14T18:44:16+00:00](<https://x.com/i/status/2132547237784019066>) · Quoted by [@_emilyliu_](<https://x.com/i/status/2132550643575578859>)
+
+<!-- radar-text quote_post.text -->
+> In the spring of 2025, I enrolled an AI agent in an online, accredited college. It worked for over a year and finally graduated with an associates degree.
+>
+> Wrote an essay about the entire experience and reflections I had along the way: https://t.co/L4exLclR8W
+
+**Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. (Gift Article)**
+
+<!-- radar-text quote_post.link_card.description -->
+> Education is hurtling toward an existential crisis.
+
+**Links** · <https://t.co/L4exLclR8W> · [https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share](<https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share>)
 
 ## [@OpenAI · 2026-12-14T19:24:14+00:00](<https://x.com/i/status/2132557293476823050>)
 
