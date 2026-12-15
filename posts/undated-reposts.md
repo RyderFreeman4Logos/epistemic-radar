@@ -274781,6 +274781,41 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132629255318110208/vid/avc1/1280x720/TbAw1pRy5eoV1lEn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132629255318110208/img/GJmMtWkbPXHjkNuL.jpg>)
 
+## [@SlowMist_Team · 2026-12-15T07:11:07+00:00](<https://x.com/i/status/2132735187729674692>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["https://slowmist.medium.com/critical-private-key-recovery-vulnerability-hits-ledger-hardware-wallets-white-hat-rescue-becomes-5a27950d471c","https://t.co/xAndHl7YYl"],"media":[{"height":1464,"id":"2132732973963431936","type":"photo","url":"https://pbs.twimg.com/media/HZj9VxHaUAA7IOe.jpg","width":1188},{"height":908,"id":"2132733006662316032","type":"photo","url":"https://pbs.twimg.com/media/HZj9Xq7bsAAP3YP.png","width":1178}],"post_id":"2132735187729674692","post_url":"https://x.com/i/status/2132735187729674692","posted_at":"2026-12-15T07:11:07+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131432810787283039","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> In December 2026, multiple @Ledger users reported #BTC, Ordinals, and Runes assets drained from their Taproot (bc1p...) addresses. The issue was traced to a critical nonce bias vulnerability in the legacy Bitcoin App (&lt; 2.6.0) and Ledger Secure SDK.
+>
+> 🧩 The SlowMist security team promptly analyzed the cryptographic root cause, the mathematical properties of BIP-340 Schnorr signatures, and the lattice attack process, and conducted practical tests to reproduce the attack.
+>
+> Our analysis confirmed that a 6-bit deterministic nonce bias, combined with BIP-340's even-y normalization, can expose private keys through lattice attacks using approximately 52–60 signatures from the same address under tested conditions. Attackers only need publicly available on-chain data — no physical access or seed phrase required.
+>
+> 🔒 What You Should Do:
+> 1️⃣ Upgrade the #Bitcoin App to v2.6.0 or later, along with other affected apps, including Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar.
+> 2️⃣ Migrate assets from potentially exposed addresses to newly generated ones. Updating alone is not enough — past signatures remain exposed on-chain.
+> 3️⃣ Avoid repeatedly reusing the same signing address.
+>
+> Full technical analysis 👇
+> https://t.co/xAndHl7YYl
+
+**Quote** · <https://x.com/i/status/2131432810787283039> · shown elsewhere
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://slowmist.medium.com/critical-private-key-recovery-vulnerability-hits-ledger-hardware-wallets-white-hat-rescue-becomes-5a27950d471c> · <https://t.co/xAndHl7YYl>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZj9VxHaUAA7IOe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZj9VxHaUAA7IOe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZj9VxHaUAA7IOe?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZj9Xq7bsAAP3YP?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZj9Xq7bsAAP3YP.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZj9Xq7bsAAP3YP?format=png&amp;name=orig>)
+
 ## [@ValsAI · 2026-12-15T07:29:42+00:00](<https://x.com/i/status/2132739861560078708>)
 
 <!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"height":1318,"id":"2132739661881823232","type":"photo","url":"https://pbs.twimg.com/media/HZkDbDjaUAAIzVn.jpg","width":2252}],"post_id":"2132739861560078708","post_url":"https://x.com/i/status/2132739861560078708","posted_at":"2026-12-15T07:29:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132608416459940286","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
