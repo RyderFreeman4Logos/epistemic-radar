@@ -273605,6 +273605,27 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@ssbrouhard · 2026-12-15T01:20:07+00:00](<https://x.com/i/status/2132646855641342221>)
+
+<!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","links":["https://t.co/bxIWX83ZL5"],"media":[{"duration":15.04,"format":"video/mp4","height":1080,"id":"2132646817175109633","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4","width":1920}],"post_id":"2132646855641342221","post_url":"https://x.com/i/status/2132646855641342221","posted_at":"2026-12-15T01:20:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132633169895784849","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Unplug your primary machine mid run. The fleet doesn't even blink.
+>
+> Kill the machine. Not the mission. @getinfinitary https://t.co/bxIWX83ZL5
+
+**Quote** · <https://x.com/i/status/2132633169895784849> · archived separately
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/bxIWX83ZL5>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg>)](<https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
