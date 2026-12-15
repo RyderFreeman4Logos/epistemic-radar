@@ -87767,7 +87767,7 @@
 
 ## [@JensenHuang · 2026-07-24T13:18:05+00:00](<https://x.com/i/status/2080643682408321103>)
 
-<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","links":["https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf","https://t.co/AUKzoQ5Ikb"],"media":[{"height":1584,"id":"2080638895952420864","type":"photo","url":"https://pbs.twimg.com/media/HN_qDVsa4AAI6XJ.jpg","width":1224},{"height":1584,"id":"2080638895990173696","type":"photo","url":"https://pbs.twimg.com/media/HN_qDV1a8AARQwg.jpg","width":1224},{"height":1584,"id":"2080638895990161408","type":"photo","url":"https://pbs.twimg.com/media/HN_qDV1awAAPTlH.jpg","width":1224}],"post_id":"2080643682408321103","post_url":"https://x.com/i/status/2080643682408321103","posted_at":"2026-07-24T13:18:05+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","links":["https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf","https://t.co/AUKzoQ5Ikb"],"media":[{"height":1584,"id":"2080638895952420864","type":"photo","url":"https://pbs.twimg.com/media/HN_qDVsa4AAI6XJ.jpg","width":1224},{"height":1584,"id":"2080638895990173696","type":"photo","url":"https://pbs.twimg.com/media/HN_qDV1a8AARQwg.jpg","width":1224},{"height":1584,"id":"2080638895990161408","type":"photo","url":"https://pbs.twimg.com/media/HN_qDV1awAAPTlH.jpg","width":1224}],"post_id":"2080643682408321103","post_url":"https://x.com/i/status/2080643682408321103","posted_at":"2026-07-24T13:18:05+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > For my first post, I’m sharing a letter @NVIDIA signed on why open models matter.
@@ -87780,7 +87780,7 @@
 >
 > https://t.co/AUKzoQ5Ikb
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://images.nvidia.com/pdf/Open-Weights-and-American-AI-Leadership.pdf> · <https://t.co/AUKzoQ5Ikb>
 
@@ -179804,7 +179804,7 @@
 
 ## [@DeryaTR_ · 2026-11-12T11:38:12+00:00](<https://x.com/i/status/2120843599340298534>)
 
-<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2120843599340298534","post_url":"https://x.com/i/status/2120843599340298534","posted_at":"2026-11-12T11:38:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2080643682408321103","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2120843599340298534","post_url":"https://x.com/i/status/2120843599340298534","posted_at":"2026-11-12T11:38:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2080643682408321103","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Read this again to understand why they went after Jensen Huang to take him down. Everyone has an Achilles’ heel; he wasn't immune &amp;amp; made personal misjudgments that exposed it to his enemies.&#32;
@@ -179813,18 +179813,18 @@
 
 **Quote** · <https://x.com/i/status/2080643682408321103> · archived separately
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@DeryaTR_ · 2026-11-12T14:08:44+00:00](<https://x.com/i/status/2120881485401976868>)
 
-<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2120881485401976868","post_url":"https://x.com/i/status/2120881485401976868","posted_at":"2026-11-12T14:08:44+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2120881485401976868","post_url":"https://x.com/i/status/2120881485401976868","posted_at":"2026-11-12T14:08:44+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > The war against open-source AI has reached its peak. The outcome will determine humanity’s future: Will superintelligence be controlled by a powerful few, or will its benefits be shared by all?&#32;
 >
 > The stakes could not be higher: a future of unprecedented freedom, abundance &amp; prosperity for all humanity or a dystopia of absolute power concentrated in the hands of a few.
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@edmakethings · 2026-11-12T14:09:24+00:00](<https://x.com/i/status/2120881651832242605>)
 
@@ -179873,14 +179873,14 @@
 
 ## [@ClementDelangue · 2026-11-12T14:18:24+00:00](<https://x.com/i/status/2120883918119592037>)
 
-<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2120883918119592037","post_url":"https://x.com/i/status/2120883918119592037","posted_at":"2026-11-12T14:18:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2120883918119592037","post_url":"https://x.com/i/status/2120883918119592037","posted_at":"2026-11-12T14:18:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > This whole thing sucks, and I wish none of it had happened. It’s a really sad day!
 >
 > But I want to make one thing clear: we’ll keep fighting for open-source AI, harder than ever. This is too important to slow down now. Let’s go!
 
-**Reposted by** @AgentSparko, @jun_song · repost time unknown
+**Reposted by** @AgentSparko, @songjun · repost time unknown
 
 ## [@Mayhem4Markets · 2026-11-12T14:46:16+00:00](<https://x.com/i/status/2120890927749190007>)
 
@@ -180048,12 +180048,12 @@
 
 ## [@AutismCapital · 2026-11-12T17:06:57+00:00](<https://x.com/i/status/2120926334037991567>)
 
-<!-- radar-post {"author":{"handle":"AutismCapital","id":"1297651178256257024","name":"Autism Capital 🧩"},"kind":"repost","links":["https://t.co/zhh840XyA8"],"media":[{"height":714,"id":"2120926329516494848","type":"photo","url":"https://pbs.twimg.com/media/HW8LQnGakAAdlU1.jpg","width":1071}],"post_id":"2120926334037991567","post_url":"https://x.com/i/status/2120926334037991567","posted_at":"2026-11-12T17:06:57+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"AutismCapital","id":"1297651178256257024","name":"Autism Capital 🧩"},"kind":"repost","links":["https://t.co/zhh840XyA8"],"media":[{"height":714,"id":"2120926329516494848","type":"photo","url":"https://pbs.twimg.com/media/HW8LQnGakAAdlU1.jpg","width":1071}],"post_id":"2120926334037991567","post_url":"https://x.com/i/status/2120926334037991567","posted_at":"2026-11-12T17:06:57+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Back to the Permanent Underclass we go! https://t.co/zhh840XyA8
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/zhh840XyA8>
 
@@ -180681,14 +180681,14 @@
 
 ## [@AndrewCurran_ · 2026-11-12T22:12:19+00:00](<https://x.com/i/status/2121003182931542309>)
 
-<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/0PTxYLLDbn"],"media":[{"height":648,"id":"2121003180205240320","type":"photo","url":"https://pbs.twimg.com/media/HW9RJ6ObcAAqBX0.jpg","width":1080}],"post_id":"2121003182931542309","post_url":"https://x.com/i/status/2121003182931542309","posted_at":"2026-11-12T22:12:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/NxXaDhQ0gS"],"media":[{"height":246,"id":"2120928163241025536","type":"photo","url":"https://pbs.twimg.com/media/HW8M7WQaYAAB9A6.jpg","width":1080}],"post_id":"2120928166386798880","post_url":"https://x.com/i/status/2120928166386798880","posted_at":"2026-11-12T17:14:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/jjArsdCYso"],"media":[{"height":307,"id":"2120755168430166016","type":"photo","url":"https://pbs.twimg.com/media/HW5vluXakAA8KYE.jpg","width":1080}],"post_id":"2120755171362066773","post_url":"https://x.com/i/status/2120755171362066773","posted_at":"2026-11-12T05:46:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wallstengine","id":"1508426880860704771","name":"Wall St Engine"},"kind":"original","post_id":"2120750330300244144","post_url":"https://x.com/i/status/2120750330300244144","posted_at":"2026-11-12T05:27:35+00:00"},"quotes":"https://x.com/i/status/2120750330300244144"},"quotes":"https://x.com/i/status/2120755171362066773"},"quotes":"https://x.com/i/status/2120928166386798880","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/0PTxYLLDbn"],"media":[{"height":648,"id":"2121003180205240320","type":"photo","url":"https://pbs.twimg.com/media/HW9RJ6ObcAAqBX0.jpg","width":1080}],"post_id":"2121003182931542309","post_url":"https://x.com/i/status/2121003182931542309","posted_at":"2026-11-12T22:12:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/NxXaDhQ0gS"],"media":[{"height":246,"id":"2120928163241025536","type":"photo","url":"https://pbs.twimg.com/media/HW8M7WQaYAAB9A6.jpg","width":1080}],"post_id":"2120928166386798880","post_url":"https://x.com/i/status/2120928166386798880","posted_at":"2026-11-12T17:14:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/jjArsdCYso"],"media":[{"height":307,"id":"2120755168430166016","type":"photo","url":"https://pbs.twimg.com/media/HW5vluXakAA8KYE.jpg","width":1080}],"post_id":"2120755171362066773","post_url":"https://x.com/i/status/2120755171362066773","posted_at":"2026-11-12T05:46:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wallstengine","id":"1508426880860704771","name":"Wall St Engine"},"kind":"original","post_id":"2120750330300244144","post_url":"https://x.com/i/status/2120750330300244144","posted_at":"2026-11-12T05:27:35+00:00"},"quotes":"https://x.com/i/status/2120750330300244144"},"quotes":"https://x.com/i/status/2120755171362066773"},"quotes":"https://x.com/i/status/2120928166386798880","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > The Houses of Altman and Amodei have forged an alliance, and they are striking during the enemy's moment of weakness. OpenAI is joining Anthropic in backing the push for bipartisan chip export controls, and they are aiming to get legislation passed before the end of the year. https://t.co/0PTxYLLDbn
 
 **Quote** · <https://x.com/i/status/2120928166386798880>
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/0PTxYLLDbn>
 
@@ -183880,7 +183880,7 @@
 
 ## [@DavidSacks · 2026-11-14T01:29:47+00:00](<https://x.com/i/status/2121415263128019098>)
 
-<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","media":[{"height":631,"id":"2121415259214716928","type":"photo","url":"https://pbs.twimg.com/media/HXDH8EKWIAAC-MM.jpg","width":1014}],"post_id":"2121415263128019098","post_url":"https://x.com/i/status/2121415263128019098","posted_at":"2026-11-14T01:29:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2121070881258504395","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","media":[{"height":631,"id":"2121415259214716928","type":"photo","url":"https://pbs.twimg.com/media/HXDH8EKWIAAC-MM.jpg","width":1014}],"post_id":"2121415263128019098","post_url":"https://x.com/i/status/2121415263128019098","posted_at":"2026-11-14T01:29:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2121070881258504395","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > NYT has responded to my post by claiming that I’m “spreading conspiracy theories.” But which of us is the one trafficking in unsubstantiated allegations?&#32;
@@ -183903,7 +183903,7 @@
 
 **Quote** · <https://x.com/i/status/2121070881258504395> · shown elsewhere
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Media**
 
@@ -187875,12 +187875,12 @@
 
 ## [@alexinexxx · 2026-11-15T23:52:17+00:00](<https://x.com/i/status/2122115500968988906>)
 
-<!-- radar-post {"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"repost","post_id":"2122115500968988906","post_url":"https://x.com/i/status/2122115500968988906","posted_at":"2026-11-15T23:52:17+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"repost","post_id":"2122115500968988906","post_url":"https://x.com/i/status/2122115500968988906","posted_at":"2026-11-15T23:52:17+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Anthropic &amp;amp; OpenAI wants to own intelligence. Open models want to free it
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@teortaxesTex · 2026-11-16T00:14:10+00:00](<https://x.com/i/status/2122121010183041140>)
 
@@ -188284,12 +188284,12 @@
 
 ## [@jenzhuscott · 2026-11-16T03:32:28+00:00](<https://x.com/i/status/2122170914678964322>)
 
-<!-- radar-post {"author":{"handle":"jenzhuscott","id":"348197129","name":"Jen Zhu"},"kind":"repost","post_id":"2122170914678964322","post_url":"https://x.com/i/status/2122170914678964322","posted_at":"2026-11-16T03:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"jenzhuscott","id":"348197129","name":"Jen Zhu"},"kind":"repost","post_id":"2122170914678964322","post_url":"https://x.com/i/status/2122170914678964322","posted_at":"2026-11-16T03:32:28+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Repeat after me: Dario is racist.
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@shao__meng · 2026-11-16T04:29:07+00:00](<https://x.com/i/status/2122185171965526089>)
 
@@ -191630,7 +191630,7 @@
 
 ## [@ZixuanLi_ · 2026-11-17T04:27:00+00:00](<https://x.com/i/status/2122547025199681918>)
 
-<!-- radar-post {"author":{"handle":"ZixuanLi_","id":"1896810733423493120","name":"Zixuan Li"},"kind":"repost","links":["https://developers.databricks.com/ai-index","https://t.co/gOblK0wC8K","https://t.co/skwziMnVKj"],"media":[{"height":1344,"id":"2122543667877498880","type":"photo","url":"https://pbs.twimg.com/media/HXTKOGAX0AAtQVm.jpg","width":2124}],"post_id":"2122547025199681918","post_url":"https://x.com/i/status/2122547025199681918","posted_at":"2026-11-17T04:27:00+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ZixuanLi_","id":"1896810733423493120","name":"Zixuan Li"},"kind":"repost","links":["https://developers.databricks.com/ai-index","https://t.co/gOblK0wC8K","https://t.co/skwziMnVKj"],"media":[{"height":1344,"id":"2122543667877498880","type":"photo","url":"https://pbs.twimg.com/media/HXTKOGAX0AAtQVm.jpg","width":2124}],"post_id":"2122547025199681918","post_url":"https://x.com/i/status/2122547025199681918","posted_at":"2026-11-17T04:27:00+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Latest Databricks AI Index: GLM holds over 60% of open-source token volume and spend.
@@ -191639,7 +191639,7 @@
 >
 > https://t.co/gOblK0wC8K https://t.co/skwziMnVKj
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://developers.databricks.com/ai-index> · <https://t.co/gOblK0wC8K> · <https://t.co/skwziMnVKj>
 
@@ -192499,7 +192499,7 @@
 
 ## [@JensenHuang · 2026-11-17T16:18:12+00:00](<https://x.com/i/status/2122726005219737649>)
 
-<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","post_id":"2122726005219737649","post_url":"https://x.com/i/status/2122726005219737649","posted_at":"2026-11-17T16:18:12+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"JensenHuang","id":"2070631956824698880","name":"Jensen Huang"},"kind":"repost","post_id":"2122726005219737649","post_url":"https://x.com/i/status/2122726005219737649","posted_at":"2026-11-17T16:18:12+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Over the past week, I’ve been overwhelmed by the love and support of friends, industry colleagues, and people I've never met. Thank you to everyone who has shown kindness to my family and me. It means the world to me.
@@ -192514,7 +192514,7 @@
 >
 > Jensen
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 ## [@rayefull · 2026-11-17T16:20:08+00:00](<https://x.com/i/status/2122726491457011805>)
 
@@ -224313,7 +224313,7 @@
 
 ## [@Alibaba_Qwen · 2026-11-26T03:48:51+00:00](<https://x.com/i/status/2125798914490249411>)
 
-<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/5SYe9Bv5eE","https://t.co/PcnbjnrEGl","https://t.co/S3zi6LBBai","https://www.qwencloud.com/models/qwen-audio-3.1-asr-flash","https://www.qwencloud.com/models/qwen-audio-3.1-realtime-flash","https://www.qwencloud.com/models/qwen-audio-3.1-tts-flash"],"media":[{"height":1080,"id":"2125797447805046784","type":"photo","url":"https://pbs.twimg.com/media/HYBZhAzaEAAVw1T.jpg","width":1920}],"post_id":"2125798914490249411","post_url":"https://x.com/i/status/2125798914490249411","posted_at":"2026-11-26T03:48:51+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"Alibaba_Qwen","id":"1753339277386342400","name":"Qwen"},"kind":"repost","links":["https://t.co/5SYe9Bv5eE","https://t.co/PcnbjnrEGl","https://t.co/S3zi6LBBai","https://www.qwencloud.com/models/qwen-audio-3.1-asr-flash","https://www.qwencloud.com/models/qwen-audio-3.1-realtime-flash","https://www.qwencloud.com/models/qwen-audio-3.1-tts-flash"],"media":[{"height":1080,"id":"2125797447805046784","type":"photo","url":"https://pbs.twimg.com/media/HYBZhAzaEAAVw1T.jpg","width":1920}],"post_id":"2125798914490249411","post_url":"https://x.com/i/status/2125798914490249411","posted_at":"2026-11-26T03:48:51+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > 🎙️ New multilingual capabilities are here for Qwen-Audio-3.1! Especially for Chinese dialects.
@@ -224334,7 +224334,7 @@
 > - Qwen-Audio-3.1-TTS: https://t.co/PcnbjnrEGl
 > - Qwen-Audio-3.1-Realtime: https://t.co/5SYe9Bv5eE
 
-**Reposted by** @jun_song · repost time unknown
+**Reposted by** @songjun · repost time unknown
 
 **Links** · <https://t.co/5SYe9Bv5eE> · <https://t.co/PcnbjnrEGl> · <https://t.co/S3zi6LBBai> · <https://www.qwencloud.com/models/qwen-audio-3.1-asr-flash> · <https://www.qwencloud.com/models/qwen-audio-3.1-realtime-flash> · <https://www.qwencloud.com/models/qwen-audio-3.1-tts-flash>
 
