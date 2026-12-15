@@ -186988,7 +186988,7 @@
 
 ## [@GoogleMagenta · 2026-12-08T16:54:51+00:00](<https://x.com/i/status/2130345374305165401>)
 
-<!-- radar-post {"author":{"handle":"GoogleMagenta","id":"937145602877673472","name":"Google Magenta Project"},"kind":"repost","media":[{"duration":58.233,"format":"video/mp4","height":774,"id":"2130345344584355840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130345344584355840/vid/avc1/1920x774/A8hZPSOEjwz_oaiV.mp4","width":1920}],"post_id":"2130345374305165401","post_url":"https://x.com/i/status/2130345374305165401","posted_at":"2026-12-08T16:54:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130345342969512238","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"GoogleMagenta","id":"937145602877673472","name":"Google Magenta Project"},"kind":"repost","media":[{"duration":58.233,"format":"video/mp4","height":774,"id":"2130345344584355840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130345344584355840/vid/avc1/1920x774/A8hZPSOEjwz_oaiV.mp4","width":1920}],"post_id":"2130345374305165401","post_url":"https://x.com/i/status/2130345374305165401","posted_at":"2026-12-08T16:54:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"GoogleMagenta","id":"937145602877673472","name":"Google Magenta Project"},"kind":"reply","links":["https://t.co/sOsD4awaRY"],"media":[{"duration":7.79,"format":"video/mp4","height":454,"id":"2130345335759527937","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130345335759527937/img/rQ90c4ZG9w-AfS_J.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130345335759527937/vid/avc1/1280x454/r_nloxXs1ZSuMDr1.mp4","width":1280}],"post_id":"2130345342969512238","post_url":"https://x.com/i/status/2130345342969512238","posted_at":"2026-12-08T16:54:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130345334123717120"},"reply_to":"https://x.com/i/status/2130345342969512238","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > But how does MRT3 actually play in time without a metronome? We did a mechanistic interpretability study and found it internally learns two built-in clocks (tracking both input and output), oscillating in time with the music on two orthogonal planes in its activation space.&#32;
@@ -187000,6 +187000,17 @@
 **Reposted by** @_lyraaaa_ · repost time unknown
 
 **Media** · <https://video.twimg.com/amplify_video/2130345344584355840/vid/avc1/1920x774/A8hZPSOEjwz_oaiV.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130345344584355840/img/iunwuSQyEt4Ut0tN.jpg>
+
+**Reply context** · @GoogleMagenta · 2026-12-08T16:54:44+00:00 · <https://x.com/i/status/2130345342969512238>
+
+<!-- radar-text reply_post.text -->
+> MRT3 is a full-duplex audio-to-audio model: it continuously processes an incoming audio stream and adaptively plays along with it, predicting 320 ms into the future in order to stay in sync with the input. https://t.co/sOsD4awaRY
+
+**Reply to** · <https://x.com/i/status/2130345334123717120>
+
+**Links** · <https://t.co/sOsD4awaRY>
+
+**Media** · <https://video.twimg.com/amplify_video/2130345335759527937/vid/avc1/1280x454/r_nloxXs1ZSuMDr1.mp4> · <https://pbs.twimg.com/amplify_video_thumb/2130345335759527937/img/rQ90c4ZG9w-AfS_J.jpg>
 
 ## [@jinchenma_ai · 2026-12-08T17:07:41+00:00](<https://x.com/i/status/2130348604481290420>)
 
@@ -187777,7 +187788,7 @@
 
 ## [@AnalysisOp · 2026-12-08T23:55:25+00:00](<https://x.com/i/status/2130451210222321751>)
 
-<!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","reply_context":"link_only","reply_to":"https://x.com/i/status/2130449138697302082","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","reply_context":"inline","reply_post":{"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"quote","post_id":"2130449138697302082","post_url":"https://x.com/i/status/2130449138697302082","posted_at":"2026-12-08T23:47:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","post_id":"2130087209663668604","post_url":"https://x.com/i/status/2130087209663668604","posted_at":"2026-12-07T23:49:00+00:00"},"quotes":"https://x.com/i/status/2130087209663668604"},"reply_to":"https://x.com/i/status/2130449138697302082","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > $WDC about HDD Demand: "We haven't seen any change in demand. &#91;Data center build plans through 2028 are solid]"
@@ -187793,6 +187804,30 @@
 **Reposted by** @damnang2 · repost time unknown
 
 **Links** · <https://t.co/ERPdWC7kq7> · <https://x.com/TheBigBerbowski/status/2130409679700316541?s=20>
+
+**Reply context** · @AnalysisOp · 2026-12-08T23:47:11+00:00 · <https://x.com/i/status/2130449138697302082>
+
+<!-- radar-text reply_post.text -->
+> OpenAI growth is intact, it seems. The “Twitterverse is wrong.” 😆
+>
+> Demand for AI Compute still in the🌛 Pls., hold for the next 3 years at least 😅😉
+>
+> $NBIS $CRWV $GOOGL
+
+**Quote** · <https://x.com/i/status/2130087209663668604>
+
+**Quoted post** · @jukan05
+
+<!-- radar-text reply_post.quote_post.text -->
+> Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol.
+>
+> “Laws of scaling have stayed remarkably intact. Twitterverse is wrong.”
+>
+> “Big change for OAI is to invest in own chip. Why are they able to create a chip that blew people’s minds? Because models very good at chip design. Will sell into the ecosystem because if the ecosystem becomes more efficient it benefits OAI.”
+>
+> "In 2027 #1 most important thing we will invest in is chip program, significant leap forward in tokens/watt"
+>
+> "Expect similar 4Q YoY growth and QoQ – biz not slowing down"
 
 **Quoted post** · @TheBigBerbowski
 
@@ -188231,7 +188266,7 @@
 
 ## [@jesseengel · 2026-12-09T04:51:33+00:00](<https://x.com/i/status/2130525738457833697>)
 
-<!-- radar-post {"author":{"handle":"jesseengel","id":"35826432","name":"Jesse Engel"},"kind":"repost","links":["https://t.co/lCGPcDk8wJ"],"media":[{"height":2460,"id":"2130525703871574016","type":"photo","url":"https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg","width":2340}],"post_id":"2130525738457833697","post_url":"https://x.com/i/status/2130525738457833697","posted_at":"2026-12-09T04:51:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130516657756135442","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"jesseengel","id":"35826432","name":"Jesse Engel"},"kind":"repost","links":["https://t.co/lCGPcDk8wJ"],"media":[{"height":2460,"id":"2130525703871574016","type":"photo","url":"https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg","width":2340}],"post_id":"2130525738457833697","post_url":"https://x.com/i/status/2130525738457833697","posted_at":"2026-12-09T04:51:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jesseengel","id":"35826432","name":"Jesse Engel"},"kind":"reply","link_card":{"title":"Magenta RealTime 3: A Full-Duplex Live Accompaniment Model","url":"https://g.co/magenta/magenta-realtime-3"},"links":["https://g.co/magenta/magenta-realtime-3","https://t.co/a9w0msQfcz"],"post_id":"2130516657756135442","post_url":"https://x.com/i/status/2130516657756135442","posted_at":"2026-12-09T04:15:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jesseengel","id":"35826432","name":"Jesse Engel"},"kind":"quote","post_id":"2130384198586565037","post_url":"https://x.com/i/status/2130384198586565037","posted_at":"2026-12-08T19:29:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130345374305165401"},"reply_to":"https://x.com/i/status/2130384198586565037"},"reply_to":"https://x.com/i/status/2130516657756135442","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > For fun, some other cool emergent phenomena, many other musical concepts also show up in low-dimensional subspaces.
@@ -188245,6 +188280,33 @@
 **Links** · <https://t.co/lCGPcDk8wJ>
 
 **Media** · <https://pbs.twimg.com/media/HZEl1vQasAAACAe.jpg>
+
+**Reply context** · @jesseengel · 2026-12-09T04:15:28+00:00 · <https://x.com/i/status/2130516657756135442>
+
+<!-- radar-text reply_post.text -->
+> You can check out an interactive visualization at https://t.co/a9w0msQfcz
+
+**Reply to** · <https://x.com/i/status/2130384198586565037>
+
+**Magenta RealTime 3: A Full-Duplex Live Accompaniment Model**
+
+<!-- radar-text reply_post.link_card.description -->
+> ...
+
+**Links** · <https://g.co/magenta/magenta-realtime-3> · <https://t.co/a9w0msQfcz>
+
+**Reply context** · @jesseengel · 2026-12-08T19:29:08+00:00 · <https://x.com/i/status/2130384198586565037>
+
+<!-- radar-text reply_post.reply_post.text -->
+> This one really blew me away when we discovered it. That a model trained for next-audio-token prediction, but learns not one, but two beat-trackers that work pretty darn well as streaming zero-shot beat recognition.
+>
+> The model’s residual stream (3072 dimensions) contains two 2-dimensional subspaces whose activations form internal clocks that circularly oscillate in time with the music. One subspace tracks the input and is driven by cross-attention from the encoder (red) and the other tracks the output and is driven by self-attention in the decoder (blue).&#32;
+>
+> These subspaces are nearly orthogonal to each other, so the model can separately keep track of itself and its partner without interference. It's been cool looking at how the model adapts to when the input and output don't match, and how it then adapts.
+>
+> Mirrors a lot what it feels like for me when playing music, keeping a sense of myself and others, separate but constantly in reference to each, constantly adjusting as we lock into a groove.
+
+**Quote** · <https://x.com/i/status/2130345374305165401>
 
 ## [@Aryaccl · 2026-12-09T05:13:12+00:00](<https://x.com/i/status/2130531183775601057>)
 
@@ -188709,7 +188771,7 @@
 
 ## [@homemadehooplah · 2026-12-09T14:10:39+00:00](<https://x.com/i/status/2130666439627727183>)
 
-<!-- radar-post {"author":{"handle":"homemadehooplah","id":"1490950092","name":"Chrisy | Homemade Hooplah"},"kind":"repost","post_id":"2130666439627727183","post_url":"https://x.com/i/status/2130666439627727183","posted_at":"2026-12-09T14:10:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brivael","id":"1874492187070615552","name":"Brivael Le Pogam"},"kind":"quote","post_id":"2130392092266418455","post_url":"https://x.com/i/status/2130392092266418455","posted_at":"2026-12-08T20:00:30+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130391088187982112"},"quotes":"https://x.com/i/status/2130392092266418455","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"homemadehooplah","id":"1490950092","name":"Chrisy | Homemade Hooplah"},"kind":"repost","post_id":"2130666439627727183","post_url":"https://x.com/i/status/2130666439627727183","posted_at":"2026-12-09T14:10:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brivael","id":"1874492187070615552","name":"Brivael Le Pogam"},"kind":"quote","post_id":"2130392092266418455","post_url":"https://x.com/i/status/2130392092266418455","posted_at":"2026-12-08T20:00:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"original","post_id":"2130391088187982112","post_url":"https://x.com/i/status/2130391088187982112","posted_at":"2026-12-08T19:56:30+00:00"},"quotes":"https://x.com/i/status/2130391088187982112"},"quotes":"https://x.com/i/status/2130392092266418455","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > No money is ever coming.
@@ -188784,6 +188846,13 @@
 > It's imagination.
 
 **Quote** · <https://x.com/i/status/2130391088187982112>
+
+**Quoted post** · @elonmusk
+
+<!-- radar-text quote_post.quote_post.text -->
+> What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!
+>
+> That’s our goal with Grok and Optimus: making a future that you love.
 
 ## [@JeremiahDJohns · 2026-12-09T14:27:40+00:00](<https://x.com/i/status/2130670719264534537>)
 
@@ -188944,7 +189013,7 @@
 
 ## [@scharmueller · 2026-12-09T16:33:22+00:00](<https://x.com/i/status/2130702355582664802>)
 
-<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130692351039299979","post_url":"https://x.com/i/status/2130692351039299979","posted_at":"2026-12-09T15:53:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Razumasu","id":"1975301707753197568","name":"Razu"},"kind":"reply","post_id":"2130691551865008157","post_url":"https://x.com/i/status/2130691551865008157","posted_at":"2026-12-09T15:50:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130600543165071462","post_url":"https://x.com/i/status/2130600543165071462","posted_at":"2026-12-09T09:48:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130558521708106012"},"reply_to":"https://x.com/i/status/2130600543165071462"},"reply_to":"https://x.com/i/status/2130691551865008157"},"reply_to":"https://x.com/i/status/2130692351039299979","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"repost","link_card":{"title":"GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt +...","url":"https://github.com/Blackwellboy/qwen4-be-spark"},"links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/Idq6CLQXPm"],"post_id":"2130702355582664802","post_url":"https://x.com/i/status/2130702355582664802","posted_at":"2026-12-09T16:33:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130692351039299979","post_url":"https://x.com/i/status/2130692351039299979","posted_at":"2026-12-09T15:53:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Razumasu","id":"1975301707753197568","name":"Razu"},"kind":"reply","post_id":"2130691551865008157","post_url":"https://x.com/i/status/2130691551865008157","posted_at":"2026-12-09T15:50:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"scharmueller","id":"81616007","name":"peter"},"kind":"reply","post_id":"2130600543165071462","post_url":"https://x.com/i/status/2130600543165071462","posted_at":"2026-12-09T09:48:48+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2130558521708106012"},"reply_to":"https://x.com/i/status/2130600543165071462"},"reply_to":"https://x.com/i/status/2130691551865008157"},"reply_to":"https://x.com/i/status/2130692351039299979","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Razumasu There is this great Repo made by @Blackwellboy that speeds it up big time. Well worth a look:&#32;
@@ -192259,7 +192328,7 @@
 
 ## [@posi_posi8 · 2026-12-10T23:32:45+00:00](<https://x.com/i/status/2131170282903904304>)
 
-<!-- radar-post {"author":{"handle":"posi_posi8","id":"973883438238322688","name":"posi_posi"},"kind":"repost","post_id":"2131170282903904304","post_url":"https://x.com/i/status/2131170282903904304","posted_at":"2026-12-10T23:32:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sanson_ganbaru","id":"1175272793098743809","name":"さんそん　ダイエット中年"},"kind":"quote","post_id":"2130827499747860629","post_url":"https://x.com/i/status/2130827499747860629","posted_at":"2026-12-10T00:50:39+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2130442185900523717"},"quotes":"https://x.com/i/status/2130827499747860629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"posi_posi8","id":"973883438238322688","name":"posi_posi"},"kind":"repost","post_id":"2131170282903904304","post_url":"https://x.com/i/status/2131170282903904304","posted_at":"2026-12-10T23:32:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sanson_ganbaru","id":"1175272793098743809","name":"さんそん　ダイエット中年"},"kind":"quote","post_id":"2130827499747860629","post_url":"https://x.com/i/status/2130827499747860629","posted_at":"2026-12-10T00:50:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TsuyuriTyan","id":"1894298552568090625","name":"ツユリ"},"kind":"quote","post_id":"2130442185900523717","post_url":"https://x.com/i/status/2130442185900523717","posted_at":"2026-12-08T23:19:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DamDam347","id":"1221113707519889411","name":"だむ"},"kind":"reply","links":["https://t.co/r4cVvLOyMJ","https://x.com/Kussai_Ojisan2/status/2130276393384919374"],"post_id":"2130308571024044360","post_url":"https://x.com/i/status/2130308571024044360","posted_at":"2026-12-08T14:28:37+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130270386030100778"},"quotes":"https://x.com/i/status/2130308571024044360"},"quotes":"https://x.com/i/status/2130442185900523717"},"quotes":"https://x.com/i/status/2130827499747860629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 🚨🚨🚨正直、ハーバー・ボッシュ法って「なんか凄い化学反応」くらいに思ってる人が多いですが、実態を知ると震えます。
@@ -192335,6 +192404,23 @@
 > 理系「うわーこれで世界が救えるなんて知らなかったー」
 
 **Quote** · <https://x.com/i/status/2130442185900523717>
+
+**Quoted post** · @TsuyuriTyan
+
+<!-- radar-text quote_post.quote_post.text -->
+> 窒素と水素からアンモニアができます！ってだけの反応を化学分野だけでどう価値付けるのかわからん
+> てか「価値」みたいな概念ってそもそも理系の外だろ
+
+**Quote** · <https://x.com/i/status/2130308571024044360>
+
+**Quoted post** · @DamDam347
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 社会学や社会学者がハーバー・ボッシュ法をどう評価しようと勝手なのだけれど、それによって価値が決まると考える人が出てくるのは傲慢で有害としか言いようがない。「いてもいなくても同じ」を通り越して「いてはならない」レベル。少なくとも権威は奪わなくてはならない。 https://t.co/r4cVvLOyMJ
+
+**Reply to** · <https://x.com/i/status/2130270386030100778>
+
+**Links** · <https://t.co/r4cVvLOyMJ> · <https://x.com/Kussai_Ojisan2/status/2130276393384919374>
 
 ## [@McFaul · 2026-12-10T23:33:11+00:00](<https://x.com/i/status/2131170392240988283>)
 
@@ -194883,7 +194969,7 @@
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
-<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TRvSlQExeK"],"media":[{"height":1463,"id":"2130805714218110976","type":"photo","url":"https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg","width":1320}],"post_id":"2130805720639787125","post_url":"https://x.com/i/status/2130805720639787125","posted_at":"2026-12-09T23:24:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nicodalporto","id":"852713438748917760","name":"Nico Dal Porto"},"kind":"reply","post_id":"2130759738925465725","post_url":"https://x.com/i/status/2130759738925465725","posted_at":"2026-12-09T20:21:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2130464379942650156"},"reply_to":"https://x.com/i/status/2130759738925465725"},"quotes":"https://x.com/i/status/2130805720639787125","reply_context":"inline","reply_post":{"author":{"handle":"joseph_h_garvin","id":"59546526","name":"Joseph Garvin"},"kind":"reply","post_id":"2131065290750296525","post_url":"https://x.com/i/status/2131065290750296525","posted_at":"2026-12-10T16:35:33+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131052097743225134"},"reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"trevposts","id":"1532808182","name":"Trevor Levin"},"kind":"repost","post_id":"2131596556067606925","post_url":"https://x.com/i/status/2131596556067606925","posted_at":"2026-12-12T03:46:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/Z7q0lztByp","https://x.com/davidshor/status/2130805720639787125"],"post_id":"2131071120736428370","post_url":"https://x.com/i/status/2131071120736428370","posted_at":"2026-12-10T16:58:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","links":["https://t.co/TRvSlQExeK"],"media":[{"height":1463,"id":"2130805714218110976","type":"photo","url":"https://pbs.twimg.com/media/HZIkgfFX0AAgD7r.jpg","width":1320}],"post_id":"2130805720639787125","post_url":"https://x.com/i/status/2130805720639787125","posted_at":"2026-12-09T23:24:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nicodalporto","id":"852713438748917760","name":"Nico Dal Porto"},"kind":"reply","post_id":"2130759738925465725","post_url":"https://x.com/i/status/2130759738925465725","posted_at":"2026-12-09T20:21:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"arpitrage","id":"3535615817","name":"Arpit Gupta"},"kind":"reply","post_id":"2130464379942650156","post_url":"https://x.com/i/status/2130464379942650156","posted_at":"2026-12-09T00:47:44+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130459759107358773"},"reply_to":"https://x.com/i/status/2130464379942650156"},"reply_to":"https://x.com/i/status/2130759738925465725"},"quotes":"https://x.com/i/status/2130805720639787125","reply_context":"inline","reply_post":{"author":{"handle":"joseph_h_garvin","id":"59546526","name":"Joseph Garvin"},"kind":"reply","post_id":"2131065290750296525","post_url":"https://x.com/i/status/2131065290750296525","posted_at":"2026-12-10T16:35:33+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2131052097743225134"},"reply_to":"https://x.com/i/status/2131065290750296525"},"quotes":"https://x.com/i/status/2131071120736428370","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.
@@ -194943,6 +195029,13 @@
 > Only if it has very strict provisions that it will regulare the top labs. Currently, this Act has a 1B r&amp;d spend threshold, which is far too low and will involve several open source labs. If we aren’t careful, monthly third-party compute audits + state-mandated speed limits = a permanent monopoly for whoever is already in the lead.
 
 **Reply to** · <https://x.com/i/status/2130464379942650156>
+
+**Reply context** · @arpitrage · 2026-12-09T00:47:44+00:00 · <https://x.com/i/status/2130464379942650156>
+
+<!-- radar-text quote_post.quote_post.reply_post.reply_post.text -->
+> @davidshor Time for the RECURSION Act: The RECURSION Ensures Compute Undergoes Review, Safety Inspection, Oversight &amp;amp; Notification Act
+
+**Reply to** · <https://x.com/i/status/2130459759107358773>
 
 ## [@techguyver · 2026-12-12T03:58:31+00:00](<https://x.com/i/status/2131599554143510807>)
 
