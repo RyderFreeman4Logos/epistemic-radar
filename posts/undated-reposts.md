@@ -273311,6 +273311,15 @@
 
 **Links** · <https://t.co/L4exLclR8W> · [https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share](<https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.kFaJ.fjq4FQa3ZPuX&amp;smid=url-share>)
 
+## [@dingchilling · 2026-12-14T19:16:01+00:00](<https://x.com/i/status/2132555225420705943>)
+
+<!-- radar-post {"author":{"handle":"dingchilling","id":"4708599193","name":"@dingchilling"},"kind":"repost","post_id":"2132555225420705943","post_url":"https://x.com/i/status/2132555225420705943","posted_at":"2026-12-14T19:16:01+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> To be clear, I like Ramanujan, but people should understand that most mathematicians with unlimited access to a frontier goddess via dreams would be able to do much the same things lol
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@OpenAI · 2026-12-14T19:24:14+00:00](<https://x.com/i/status/2132557293476823050>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","media":[{"duration":139.764,"format":"video/mp4","height":1080,"id":"2132548944655994880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4","width":1920}],"post_id":"2132557293476823050","post_url":"https://x.com/i/status/2132557293476823050","posted_at":"2026-12-14T19:24:14+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -273443,12 +273452,12 @@
 
 ## [@MTSmkts · 2026-12-14T20:37:09+00:00](<https://x.com/i/status/2132575645855289814>)
 
-<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":18.833,"format":"video/mp4","height":1080,"id":"2132575531048800256","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132575531048800256/vid/avc1/1920x1080/OeiWqCpoqwfyslJ5.mp4","width":1920}],"post_id":"2132575645855289814","post_url":"https://x.com/i/status/2132575645855289814","posted_at":"2026-12-14T20:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"MTSmkts","id":"2125623257650937856","name":"MTS Markets"},"kind":"repost","media":[{"duration":18.833,"format":"video/mp4","height":1080,"id":"2132575531048800256","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132575531048800256/img/KxEtyf8lfp6F946X.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132575531048800256/vid/avc1/1920x1080/OeiWqCpoqwfyslJ5.mp4","width":1920}],"post_id":"2132575645855289814","post_url":"https://x.com/i/status/2132575645855289814","posted_at":"2026-12-14T20:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > SITUATION DEVELOPING: President Trump told G20 leaders that superintelligence guardrails will "probably be a subject of discussion today," as he introduced President Xi. Trump said he and Xi are talking about "whether or not we should have guardrails, whether or not they should be mutual," or whether to have them at all.
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
 
 **Media**
 
@@ -273616,6 +273625,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZhExn9XAAAVJFV?format=png&amp;name=orig>)
 
+## [@deanwball · 2026-12-14T22:04:40+00:00](<https://x.com/i/status/2132597667259895967>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","links":["https://t.co/Nivx9wX8ia"],"media":[{"height":886,"id":"2132597663900278784","type":"photo","url":"https://pbs.twimg.com/media/HZiCRr2aoAAkVGl.jpg","width":1398}],"post_id":"2132597667259895967","post_url":"https://x.com/i/status/2132597667259895967","posted_at":"2026-12-14T22:04:40+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> This week on the Intelligence Age blog and on Hyperdimensional: Insurance is an underrated mechanism of frontier AI governance. https://t.co/Nivx9wX8ia
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/Nivx9wX8ia>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZiCRr2aoAAkVGl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZiCRr2aoAAkVGl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZiCRr2aoAAkVGl?format=jpg&amp;name=orig>)
+
 ## [@dpaleka · 2026-12-14T22:12:49+00:00](<https://x.com/i/status/2132599719272837364>)
 
 <!-- radar-post {"author":{"handle":"dpaleka","id":"514638085","name":"Daniel Paleka"},"kind":"repost","post_id":"2132599719272837364","post_url":"https://x.com/i/status/2132599719272837364","posted_at":"2026-12-14T22:12:49+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -273667,12 +273693,14 @@
 
 ## [@bstein80 · 2026-12-14T22:42:42+00:00](<https://x.com/i/status/2132607239802560610>)
 
-<!-- radar-post {"author":{"handle":"bstein80","id":"18138308","name":"Brendan Steinhauser"},"kind":"repost","post_id":"2132607239802560610","post_url":"https://x.com/i/status/2132607239802560610","posted_at":"2026-12-14T22:42:42+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"bstein80","id":"18138308","name":"Brendan Steinhauser"},"kind":"repost","post_id":"2132607239802560610","post_url":"https://x.com/i/status/2132607239802560610","posted_at":"2026-12-14T22:42:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132575645855289814","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @MTSmkts @daniel_271828 If President Trump gets an enforceable, verifiable international deal on AI safety and security, he will deserve the Nobel Peace Prize.&#32;
 >
 > I will be praying for him.
+
+**Reply to** · <https://x.com/i/status/2132575645855289814> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
 
