@@ -275263,6 +275263,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZlz8WXaYAEhHLC?format=jpg&amp;name=orig>)
 
+## [@tenobrus · 2026-12-15T16:22:41+00:00](<https://x.com/i/status/2132873992117903473>)
+
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2132873992117903473","post_url":"https://x.com/i/status/2132873992117903473","posted_at":"2026-12-15T16:22:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+
+<!-- radar-text text -->
+> i find it really tough to come up with any trustworthy interpretation of Dario, Daniela, and @jackclarkSF's recent statements. they seem to be engaging in sort of blatant sanewashing directly at odds with their own prior statements and mission. extremely disappointing to see.
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @So8res · repost time unknown
+
 ## [@danrobinson · 2026-12-15T17:33:11+00:00](<https://x.com/i/status/2132891734883672236>)
 
 <!-- radar-post {"author":{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},"kind":"repost","post_id":"2132891734883672236","post_url":"https://x.com/i/status/2132891734883672236","posted_at":"2026-12-15T17:33:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
