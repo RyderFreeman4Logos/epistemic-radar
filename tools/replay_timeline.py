@@ -456,7 +456,7 @@ def write_rows(output, title, rows, *, compact):
 # A disposable checkpoint contains only merged data and its input references.
 # Every run still verifies the raw files. A new day, changed parser or removed
 # reference discards the checkpoint so an old contribution cannot leak back.
-MAX_CHECKPOINT_BYTES = 128 * 1024 * 1024
+MAX_CHECKPOINT_BYTES = 192 * 1024 * 1024
 
 
 def replay_version(today):
@@ -477,15 +477,15 @@ def load_checkpoint(path, pages, version):
                     refs = {tuple(row) for row in saved["pages"]}
                     if refs.issubset(pages):
                         dated = {key: tuple(value) for key, value in saved["dated"].items()}
-                        return refs, saved["posts"], dated, saved["reposts"], set(saved["protected"])
+                        return refs, saved["posts"], dated, saved["reposts"], set(saved["protected"]), saved["context"]
         except (OSError, EOFError, ValueError, KeyError, TypeError, AttributeError, zlib.error):
             pass
-    return set(), {}, {}, {}, set()
+    return set(), {}, {}, {}, set(), {}
 
 
-def save_checkpoint(path, version, pages, posts, dated, reposts, protected):
+def save_checkpoint(path, version, pages, posts, dated, reposts, protected, context):
     state = {"version": version, "pages": pages, "posts": posts, "dated": dated,
-             "reposts": reposts, "protected": sorted(protected)}
+             "reposts": reposts, "protected": sorted(protected), "context": context}
     data = json.dumps(state, ensure_ascii=False, separators=(",", ":")).encode("utf-8", errors="backslashreplace")
     if len(data) > MAX_CHECKPOINT_BYTES:
         return
@@ -529,7 +529,7 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
         version.append(sorted([[k, v.isoformat()] for k, v in approved.items()]))
     start = min(START, *starts.values())
     days = {(start + timedelta(days=i)).isoformat(): {} for i in range((today - start).days + 1)}
-    cached, posts, dated, reposts, protected = load_checkpoint(checkpoint, pages, version)
+    cached, posts, dated, reposts, protected, context = load_checkpoint(checkpoint, pages, version)
     accounts = set()
     excluded = 0
     for actor, page_hash, size, account_start in pages:
@@ -547,6 +547,8 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             continue
         accounts.add(actor)
         account_start = date.fromisoformat(account_start)
+        contextual = {}
+        parents = []
         for index, row in enumerate(rows):
             parsed = record(row, actor, page_hash, index, account_start)
             # Fx can return a watched author's reply on another account's page.
@@ -560,9 +562,11 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                     if actual != actor and actual in approved:
                         parsed = record(row, actual, page_hash, index, approved[actual])
                     if parsed is None:
-                        # A parent can be on a different page or precede a watch
-                        # start. Only reachable bodies enter the public view.
-                        collect_post(row, posts, protected)
+                        # Retain cross-page material separately. Incidental
+                        # previews cannot replace directly observed speakers.
+                        collect_post(row, context, protected)
+                        if actual not in approved:
+                            contextual[row["id"]] = row
             if parsed is None:
                 continue
             day, item = parsed
@@ -571,6 +575,8 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
             if compact:
                 identity = row["id"]
                 collect_post(row, posts, protected)
+                if "reply_to" in posts.get(identity, {}):
+                    parents.append(posts[identity]["reply_to"].rsplit("/", 1)[-1])
                 if day is None:
                     identity_fields = profile(row["reposted_by"])
                     actors = reposts.setdefault(identity, {})
@@ -584,20 +590,28 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
                 by_id = reposts if day is None else days[day]
                 by_id.setdefault((actor, item["post_url"]), item)
 
+        while parents and contextual:
+            parent = contextual.pop(parents.pop(), None)
+            if parent:
+                collect_post(parent, posts, protected)
+                if ancestor := reply_id(parent):
+                    parents.append(ancestor)
+
     if not accounts:
         raise ValueError("no approved, verified timeline pages")
     if compact and excluded:
         raise ValueError(f"cannot refresh compact archive with {excluded} unreadable timeline pages")
-    if reply_store is not None:
-        if not compact or reply_store.resolve().is_relative_to(output.resolve()):
-            raise ValueError("keep public reply inputs outside the compact archive")
+    if reply_store is not None and (not compact or reply_store.resolve().is_relative_to(output.resolve())):
+        raise ValueError("keep public reply inputs outside the compact archive")
+    if checkpoint is not None and len(cached) != len(pages):
+        save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected, context)
+    if compact:
         if __package__:
-            from .reply_context import enrich
+            from .reply_context import enrich, merge_context
         else:
-            from reply_context import enrich
-        # Keep the timeline checkpoint independent of every supplemental input.
-        if checkpoint is not None and len(cached) != len(pages):
-            save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
+            from reply_context import enrich, merge_context
+        merge_context(posts, context, protected)
+    if reply_store is not None:
         checked = enrich(archive, reply_store, pages, days, posts, dated, reposts, protected,
                          depth=context_depth, fetch=fetch_context)
         print(f"Checked {checked} local reply references", file=sys.stderr)
@@ -636,8 +650,6 @@ def run(archive, watch_keys, output, *, compact=False, checkpoint=None, reply_st
         catalog.update(verified_account_pages=len(pages) - excluded, excluded_account_pages=excluded)
     write_json(output / "catalog.json", catalog)
     if checkpoint is not None:
-        if reply_store is None and len(cached) != len(pages):
-            save_checkpoint(checkpoint, version, pages, posts, dated, reposts, protected)
         print(f"Checked {len(pages)} pages, reused {len(cached)} parsed pages", file=sys.stderr)
     undated_label = "records" if compact else "observations"
     print(f"{sum(day['rows'] for day in catalog['days'])} dated posts, "

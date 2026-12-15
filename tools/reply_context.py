@@ -135,6 +135,18 @@ def merge_public_post(previous, candidate):
     return merged
 
 
+def merge_context(posts, context, protected):
+    """Merge supplemental public cross-page rows after saving the base checkpoint."""
+    for key, candidate in context.items():
+        if key in protected:
+            continue
+        actor = posts.get(key, {}).get("author", {}).get("id")
+        other = candidate["author"].get("id")
+        if actor and other and actor != other:
+            continue
+        posts[key] = merge_public_post(posts.get(key), candidate)
+
+
 def merge_evidence(posts, protected, identity, rows, conflicts=None):
     for row in rows:
         # Check nested quote authors too. Some previews report the author of

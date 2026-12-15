@@ -427,3 +427,63 @@ class ReplyContextTest(unittest.TestCase):
         )
         self.assertEqual(found["2"]["observed_variants"]["text"], ["old wording"])
         self.assertNotIn("observed_variants", found["3"])
+
+    def test_cross_page_conflicts_do_not_overwrite_author_or_discard_variants(self):
+        first = {**post("30", "11"), "quote": post("20", "71", text="earlier wording")}
+        second = {**post("31", "11"), "quote": post("21", "72", text="first speaker")}
+        unrelated = [
+            post("20", "71", text="newer alternative wording"),
+            post("21", "99", "10", text="impostor's much longer quotation"),
+        ]
+        pages = []
+        for data in ([first, second], unrelated):
+            raw = json.dumps({"code": 200, "results": data}).encode()
+            sha = replay.digest(raw)
+            (self.root / "blobs" / sha).write_bytes(raw)
+            pages.append(("11", sha, len(raw), "2026-11-27"))
+        output = self.root / "compared"
+        for name, sequence in (("a", pages), ("b", pages[::-1]), ("b", pages)):
+            with patch.object(replay, "read_pages", return_value=(sequence, {})):
+                replay.run(
+                    self.db,
+                    self.root / "keys",
+                    output,
+                    compact=True,
+                    checkpoint=self.root / (name + ".gz"),
+                )
+            rows = load(output)
+            self.assertEqual(rows["21"]["author"]["id"], "72")
+            self.assertEqual(rows["21"]["text"], "first speaker")
+            self.assertNotIn("reply_to", rows["21"])
+            self.assertEqual(rows["20"]["text"], "newer alternative wording")
+            self.assertEqual(
+                rows["20"]["observed_variants"], {"text": ["earlier wording"]}
+            )
+
+    def test_public_lookup_follows_reply_of_quote_then_quote_of_reply_over_runs(self):
+        self.enable_queue()
+        root = {**post("9", "11"), "quote": post("8", "81")}
+        statuses = {
+            "8": post("8", "81", "7"),
+            "7": {**post("7", "82"), "quote": post("6", "83", "5")},
+            "5": post("5", "84"),
+            "6": post("6", "83", "5"),
+        }
+        seen = []
+
+        def fetch(key, **kwargs):
+            seen.append(key)
+            return 200, json.dumps({"code": 200, "status": statuses[key]}).encode(), 0
+
+        with (
+            patch("tools.context_fetch.fetch_status", side_effect=fetch),
+            patch("tools.reply_context.INTERVAL", 0),
+        ):
+            for _ in range(4):
+                found = self.export([root], fetch_context=True)
+        self.assertEqual(set(found), set("56789"))
+        self.assertEqual(seen[:2], ["8", "7"])
+        self.assertCountEqual(seen, ["8", "7", "6", "5"])
+        self.assertEqual(found["7"]["quotes"], replay.post_url("6"))
+        self.assertEqual(found["6"]["reply_to"], replay.post_url("5"))
+        self.assertEqual(self.export([root]), found)
