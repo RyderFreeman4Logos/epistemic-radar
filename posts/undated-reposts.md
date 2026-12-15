@@ -273354,7 +273354,7 @@
 
 ## [@rogesterone · 2026-12-14T16:25:04+00:00](<https://x.com/i/status/2132512203160854899>)
 
-<!-- radar-post {"author":{"handle":"rogesterone","id":"1651925118413860873","name":"PHASEONE［rowan］⏪⏩⏫⏬🔁🔀"},"kind":"repost","post_id":"2132512203160854899","post_url":"https://x.com/i/status/2132512203160854899","posted_at":"2026-12-14T16:25:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"toncijukic","id":"43873444","name":"Tonči Jukić"},"kind":"original","post_id":"2132382751022072084","post_url":"https://x.com/i/status/2132382751022072084","posted_at":"2026-12-14T07:50:40+00:00"},"quotes":"https://x.com/i/status/2132382751022072084","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"rogesterone","id":"1651925118413860873","name":"PHASEONE［rowan］⏪⏩⏫⏬🔁🔀"},"kind":"repost","post_id":"2132512203160854899","post_url":"https://x.com/i/status/2132512203160854899","posted_at":"2026-12-14T16:25:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"toncijukic","id":"43873444","name":"Tonči Jukić"},"kind":"quote","post_id":"2132382751022072084","post_url":"https://x.com/i/status/2132382751022072084","posted_at":"2026-12-14T07:50:40+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132266203859001477"},"quotes":"https://x.com/i/status/2132382751022072084","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Neuroscientists saying we don't understand how the human brain works are engaging in quasi-religious mysticism.
@@ -273387,6 +273387,8 @@
 > Nobody claims fluid dynamics is sentient just because solving the Navier–Stokes equations for turbulent flow produces eddies and vortices we can't analytically predict from first principles without running the simulation.
 >
 > This black box crap coming from someone with any hint of scientific background should immediately red light you about dishonesty and bullshittery.
+
+**Quote** · <https://x.com/i/status/2132266203859001477> · shown elsewhere
 
 ## [@KonstantinPilz · 2026-12-14T16:25:20+00:00](<https://x.com/i/status/2132512271385686167>)
 
