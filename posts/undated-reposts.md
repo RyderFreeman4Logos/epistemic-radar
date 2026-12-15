@@ -273354,7 +273354,7 @@
 
 ## [@rogesterone · 2026-12-14T16:25:04+00:00](<https://x.com/i/status/2132512203160854899>)
 
-<!-- radar-post {"author":{"handle":"rogesterone","id":"1651925118413860873","name":"PHASEONE［rowan］⏪⏩⏫⏬🔁🔀"},"kind":"repost","post_id":"2132512203160854899","post_url":"https://x.com/i/status/2132512203160854899","posted_at":"2026-12-14T16:25:04+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2132382751022072084","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"rogesterone","id":"1651925118413860873","name":"PHASEONE［rowan］⏪⏩⏫⏬🔁🔀"},"kind":"repost","post_id":"2132512203160854899","post_url":"https://x.com/i/status/2132512203160854899","posted_at":"2026-12-14T16:25:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"toncijukic","id":"43873444","name":"Tonči Jukić"},"kind":"original","post_id":"2132382751022072084","post_url":"https://x.com/i/status/2132382751022072084","posted_at":"2026-12-14T07:50:40+00:00"},"quotes":"https://x.com/i/status/2132382751022072084","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Neuroscientists saying we don't understand how the human brain works are engaging in quasi-religious mysticism.
@@ -273363,9 +273363,30 @@
 >
 > We simply have an engineering observability problem mapping synaptic configurations back to human-readable concepts.
 
-**Quote** · <https://x.com/i/status/2132382751022072084> · link only
+**Quote** · <https://x.com/i/status/2132382751022072084>
 
 **Reposted by** @allTheYud · repost time unknown
+
+### [@toncijukic · 2026-12-14T07:50:40+00:00](<https://x.com/i/status/2132382751022072084>) · Quoted by [@rogesterone](<https://x.com/i/status/2132512203160854899>)
+
+<!-- radar-text quote_post.text -->
+> When a CEO says "we don't know how they work" to a general audience, the public hears "we summoned an alien intelligence out of silicon and have no idea what's happening inside."
+>
+> What's actually true is much more grounded: we built a parameterized statistical function approximator, trained it with gradient descent on massive corpora, and now we have an engineering observability problem; specifically, mapping high-dimensional weight matrices back to human-readable concepts.
+>
+> Turning an interpretability and observability challenge into quasi-religious mystique does a massive disservice to the actual computer science, linear algebra, and systems engineering that make these models run.
+>
+> It actively obscures real, concrete engineering questions (like hallucination rates, context-window degradation, and alignment reliability) behind sci-fi fog.
+>
+> It is direct abuse of public ignorance for personal financial gain.
+>
+> AI is not unknown, mystical or magical. We know exactly how it works. We know exactly why.
+>
+> Nobody claims a massively parallel shader or a complex compiled binary is a ghost in the machine just because looking at a raw hex dump of memory doesn't immediately show you the high-level state machine at a glance.
+>
+> Nobody claims fluid dynamics is sentient just because solving the Navier–Stokes equations for turbulent flow produces eddies and vortices we can't analytically predict from first principles without running the simulation.
+>
+> This black box crap coming from someone with any hint of scientific background should immediately red light you about dishonesty and bullshittery.
 
 ## [@KonstantinPilz · 2026-12-14T16:25:20+00:00](<https://x.com/i/status/2132512271385686167>)
 
