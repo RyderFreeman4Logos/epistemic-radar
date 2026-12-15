@@ -273264,6 +273264,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HZglEThakAAaxtS?format=jpg&amp;name=orig>)
 
+## [@AnthonyAdragna · 2026-12-14T18:17:44+00:00](<https://x.com/i/status/2132540557234941964>)
+
+<!-- radar-post {"author":{"handle":"AnthonyAdragna","id":"460246990","name":"Anthony Adragna"},"kind":"repost","links":["https://t.co/j6jJynZ6hX"],"media":[{"height":450,"id":"2132540480877477888","type":"photo","url":"https://pbs.twimg.com/media/HZhORMfXwAA5XSO.png","width":898},{"height":460,"id":"2132540480881672192","type":"photo","url":"https://pbs.twimg.com/media/HZhORMgXwAAtToN.png","width":888},{"height":708,"id":"2132540480894177280","type":"photo","url":"https://pbs.twimg.com/media/HZhORMjWkAAgjko.png","width":898},{"height":1182,"id":"2132540493489750017","type":"photo","url":"https://pbs.twimg.com/media/HZhOR7eXwAEwSGF.jpg","width":904}],"post_id":"2132540557234941964","post_url":"https://x.com/i/status/2132540557234941964","posted_at":"2026-12-14T18:17:44+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Conservatives continue to sound out loudly against extension of FISA — absent major reforms.&#32;
+>
+> Not sure what the path forward is here. https://t.co/j6jJynZ6hX
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/j6jJynZ6hX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhORMfXwAA5XSO?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZhORMfXwAA5XSO.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZhORMfXwAA5XSO?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZhORMgXwAAtToN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZhORMgXwAAtToN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZhORMgXwAAtToN?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZhORMjWkAAgjko?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZhORMjWkAAgjko.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZhORMjWkAAgjko?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZhOR7eXwAEwSGF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhOR7eXwAEwSGF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhOR7eXwAEwSGF?format=jpg&amp;name=orig>)
+
 ## [@miu21590 · 2026-12-14T18:20:10+00:00](<https://x.com/i/status/2132541170123215297>)
 
 <!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","link_card":{"title":"What models do when humanity disappears · Octopus OS","url":"https://octopus-os.si/experiments/silent-earth/"},"links":["https://octopus-os.si/experiments/silent-earth/","https://t.co/KTY0tmDAWr"],"post_id":"2132541170123215297","post_url":"https://x.com/i/status/2132541170123215297","posted_at":"2026-12-14T18:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
