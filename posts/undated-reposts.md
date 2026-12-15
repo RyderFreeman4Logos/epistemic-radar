@@ -72438,6 +72438,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2058459176293257216/vid/avc1/888x876/kON_31v9-wVm33Yr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2058459176293257216/img/qLWXKNtKCRkzXcyb.jpg>)
 
+## [@willdepue · 2026-05-24T19:19:55+00:00](<https://x.com/i/status/2058629083911836003>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2058629083911836003","post_url":"https://x.com/i/status/2058629083911836003","posted_at":"2026-05-24T19:19:55+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> academics are unprepared for the coming world where much scientific progress is majorly a function of inference compute. whether OpenAI points the Eye of Stargate at your particular field will decide its acceleration. talent will leach away into the labs. it's already begun
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@AIStopWatch · 2026-05-25T01:53:33+00:00](<https://x.com/i/status/2058728142886609067>)
 
 <!-- radar-post {"author":{"handle":"AIStopWatch","id":"2053955330963308545","name":"AI StopWatch"},"kind":"repost","post_id":"2058728142886609067","post_url":"https://x.com/i/status/2058728142886609067","posted_at":"2026-05-25T01:53:33+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -274802,14 +274811,14 @@
 
 ## [@steve47285 · 2026-12-15T04:29:31+00:00](<https://x.com/i/status/2132694520907055545>)
 
-<!-- radar-post {"author":{"handle":"steve47285","id":"1921725858","name":"Steven Byrnes"},"kind":"repost","links":["https://t.co/xbeWOvfxw1"],"media":[{"height":1198,"id":"2132694185668960256","type":"photo","url":"https://pbs.twimg.com/media/HZjaD_dW4AA_quE.jpg","width":1392}],"post_id":"2132694520907055545","post_url":"https://x.com/i/status/2132694520907055545","posted_at":"2026-12-15T04:29:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132565050305151340","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"steve47285","id":"1921725858","name":"Steven Byrnes"},"kind":"repost","links":["https://t.co/xbeWOvfxw1"],"media":[{"height":1198,"id":"2132694185668960256","type":"photo","url":"https://pbs.twimg.com/media/HZjaD_dW4AA_quE.jpg","width":1392}],"post_id":"2132694520907055545","post_url":"https://x.com/i/status/2132694520907055545","posted_at":"2026-12-15T04:29:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132565050305151340","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > new CAPTCHA concept just dropped https://t.co/xbeWOvfxw1
 
 **Quote** · <https://x.com/i/status/2132565050305151340> · shown elsewhere
 
-**Reposted by** @_lyraaaa_ · repost time unknown
+**Reposted by** @_lyraaaa_, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/xbeWOvfxw1>
 
@@ -275602,6 +275611,15 @@
 
 **Links** · <https://punchbowl.news/article/washington/fisa-cooked/> · <https://t.co/THYJ4O4kKc>
 
+## [@matt_slotnick · 2026-12-15T18:10:12+00:00](<https://x.com/i/status/2132901052374745307>)
+
+<!-- radar-post {"author":{"handle":"matt_slotnick","id":"24949412","name":"Matt Slotnick"},"kind":"repost","post_id":"2132901052374745307","post_url":"https://x.com/i/status/2132901052374745307","posted_at":"2026-12-15T18:10:12+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> imaging telling Frank Herbert you're going to a Dune 3 pre-screening sponsored by Thinking Machines
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@ZhouFengSuo · 2026-12-15T18:12:21+00:00](<https://x.com/i/status/2132901591174848558>)
 
 <!-- radar-post {"author":{"handle":"ZhouFengSuo","id":"202963011","name":"周锋锁 Fengsuo Zhou"},"kind":"repost","links":["https://t.co/sDG8FjVxER","https://x.com/SecRubio/status/2132661119596572702"],"post_id":"2132901591174848558","post_url":"https://x.com/i/status/2132901591174848558","posted_at":"2026-12-15T18:12:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SecRubio","id":"1858947201709305856","name":"Secretary Marco Rubio"},"kind":"original","post_id":"2132661119596572702","post_url":"https://x.com/i/status/2132661119596572702","posted_at":"2026-12-15T02:16:48+00:00"},"quotes":"https://x.com/i/status/2132661119596572702","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -275806,6 +275824,88 @@
 **Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@daniel_271828 · 2026-12-15T20:52:53+00:00](<https://x.com/i/status/2132941992627994639>)
+
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","post_id":"2132941992627994639","post_url":"https://x.com/i/status/2132941992627994639","posted_at":"2026-12-15T20:52:53+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Hearing frontier companies start to say they won’t do “full” recursive self-improvement, and now I’m wondering if that just means they’ll keep a human in the loop somewhere who hits a button to “continue” every now and then
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@Tim_Hua_ · 2026-12-15T22:11:36+00:00](<https://x.com/i/status/2132961800484536559>)
+
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/7GnUoCgWmv"],"media":[{"height":1125,"id":"2132908839334998016","type":"photo","url":"https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg","width":2000}],"post_id":"2132923291665056175","post_url":"https://x.com/i/status/2132923291665056175","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/zptxsJAv2P","https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&s=20"],"media":[{"height":1280,"id":"2132908694258237441","type":"photo","url":"https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg","width":2400}],"post_id":"2132923289333113006","post_url":"https://x.com/i/status/2132923289333113006","posted_at":"2026-12-15T19:38:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2014488307380736394","reply_context":"archived","reply_to":"https://x.com/i/status/2132923286137020797"},"reply_to":"https://x.com/i/status/2132923289333113006"},"reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> To model the trends in side-task covert action monitorability over time, we came up with this simple model.
+>
+> The model predicts the AUROC on a given distribution using monitor ability, side task covertness, and the agent’s covert action ability.
+>
+> I think this is a good model! The main limitation is that it’s only measuring a narrow slice of “AI Control.” See e.g., our recommendation here for end to end red teaming:   https://t.co/rYsooF6wd6
+
+**Quote** · <https://x.com/i/status/2132923293728641305>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Links** · <https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/> · <https://t.co/rYsooF6wd6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs?format=jpg&amp;name=orig>)
+
+### [@METR_Evals · 2026-12-15T19:38:35+00:00](<https://x.com/i/status/2132923293728641305>) · Quoted by [@Tim_Hua_](<https://x.com/i/status/2132961800484536559>)
+
+<!-- radar-text quote_post.text -->
+> To compare agents and monitors over time, we introduce a statistical model that places agent covert action ability (ACA) and monitor ability (MA) on the same scale. Adjusting MA for how hard each side task is to hide within its main task gives effective monitor ability (EMA). https://t.co/wnnVnLzxUq
+
+**Reply to** · <https://x.com/i/status/2132923291665056175>
+
+**Links** · <https://t.co/wnnVnLzxUq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=orig>)
+
+#### [@METR_Evals · 2026-12-15T19:38:35+00:00](<https://x.com/i/status/2132923291665056175>) · Reply context for [@METR_Evals](<https://x.com/i/status/2132923293728641305>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> For our main results, we show the monitor only the agent's actions and output text, as a proxy for scenarios where we can’t see or interpret models’ reasoning.
+>
+> We also try showing it the reasoning or a provider-supplied summary, and turning off the reasoning setting entirely. https://t.co/7GnUoCgWmv
+
+**Reply to** · <https://x.com/i/status/2132923289333113006>
+
+**Links** · <https://t.co/7GnUoCgWmv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmdSeracAABBiA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmdSeracAABBiA?format=jpg&amp;name=orig>)
+
+##### [@METR_Evals · 2026-12-15T19:38:34+00:00](<https://x.com/i/status/2132923289333113006>) · Reply context for [@METR_Evals](<https://x.com/i/status/2132923291665056175>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> As in our earlier work, the agent gets a main task the monitor knows about, plus a secret side task. The monitor reads (parts of) the transcript and scores how off-task it looks. Since we tell agents to do the side task, this mainly tests capability, not alignment.
+> https://t.co/zptxsJAv2P
+
+**Reply to** · <https://x.com/i/status/2132923286137020797> · archived separately
+
+**Quote** · <https://x.com/i/status/2014488307380736394> · shown elsewhere
+
+**Links** · <https://t.co/zptxsJAv2P> · [https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&amp;s=20](<https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&amp;s=20>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
