@@ -8,11 +8,16 @@
 rg -n -i --fixed-strings -g '*.md' '技术伦理' posts/
 ```
 
-在仓库根目录执行下面的命令，可按从根帖到指定回复的顺序读整条已收录的对话。也接受带分享参数的链接。命令会校验各日期文件，缺帖时列出缺少的 ID 并返回非零状态。
+在仓库根目录运行[对话阅读器](docs/reply-chain.md)，把不同日期的相关发言按先后顺序串起来。每条发言都标明谁在回复谁、引用谁。默认沿两种关系交叉追溯 20 层。同一条前文只出现一次。照片可点击查看原图。
 
 ```sh
-python3 -m tools.reply_chain 'https://x.com/alltheyud/status/2132613055695786313'
+url='https://x.com/alltheyud/status/2132613055695786313'
+python3 -m tools.reply_chain "$url"
+python3 -m tools.reply_chain "$url" --format audio > conversation.txt
+python3 -m tools.reply_chain "$url" --format json > conversation.json
 ```
+
+用 `--date YYYY-MM-DD` 可改为按照归档日期选择起点。朗读稿可交给 `md2audio`。JSON 记录起点、每条发言及其关系，用于检查缺帖、循环和层数截断。命令在本地校验正文和文件摘要。
 
 在另一个 Agent 会话里，使用本仓库的 GitHub 连接器打开目录和所需日期，按行范围阅读，用原帖链接引用证据。追问时沿用原提交，刷新时记录新提交。覆盖范围和上下文的缺口写在[归档说明](docs/timeline-observations.md)。
 

@@ -1,9 +1,9 @@
 """Render and read the compact archive without storing tweet bodies twice."""
 
-from html import escape, unescape
 import json
 import re
-
+from html import escape, unescape
+from urllib.parse import urlsplit
 
 SCHEMA = "radar-posts-markdown-v1"
 POST = "<!-- radar-post "
@@ -12,6 +12,21 @@ END = " -->"
 LINE_END = re.compile(r"[ \t]+$")
 CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\ud800-\udfff]")
 NUMERIC = re.compile(r"&#([0-9]+);|&(?:amp|lt|gt);")
+WEB_URL = re.compile(r"https?://[^\s<>\\\x00-\x1f\x7f\ud800-\udfff]+", re.IGNORECASE)
+CONTEXT_NOTES = {
+    "archived": "archived separately",
+    "inline_elsewhere": "shown elsewhere",
+    "link_only": "link only",
+    "depth_limit": "depth limit reached",
+}
+# Only the image CDN's known raster paths may cause a request on page load.
+PBS_IMAGE = re.compile(
+    r"(?P<path>https://pbs\.twimg\.com/(?P<kind>media|card_img|community_banner_img|"
+    r"amplify_video_thumb|ext_tw_video_thumb|tweet_video_thumb)/(?:[\w-]+/)*[\w-]+)"
+    r"(?:\.(?P<suffix>jpe?g|png|webp|gif))?"
+    r"(?:\?format=(?P<format>jpe?g|png|webp|gif)(?:&name=(?:small|medium|large|orig|thumb))?)?",
+    re.ASCII,
+)
 
 
 def literal(text):
@@ -40,17 +55,92 @@ def text_section(row, key, path, lines):
         ), ""])
 
 
-def links_section(label, urls, lines):
-    if urls:
-        lines.extend([f"**{label}** · " + " · ".join(f"<{literal(url)}>" for url in urls), ""])
+def web_url(url):
+    if isinstance(url, str) and WEB_URL.fullmatch(url):
+        try:
+            parsed = urlsplit(url)
+            if parsed.hostname and parsed.username is None:
+                return url
+        except ValueError:
+            pass
+    return None
+
+
+def links_section(label, urls, lines, *, note=None):
+    links = []
+    for url in urls or ():
+        if web_url(url):
+            # Autolinks do not decode HTML entities. Use an explicit link if
+            # the URL needs escaping (including query separators and brackets).
+            escaped = literal(url)
+            links.append(f"<{url}>" if url == escaped else f"[{single_line(url)}](<{escaped}>)")
+    if links:
+        if note:
+            links.append(single_line(note))
+        lines.extend([f"**{single_line(label)}** · " + " · ".join(links), ""])
+
+
+def image_url(url, *, size):
+    match = PBS_IMAGE.fullmatch(url or "")
+    if not match:
+        return None
+    image_format = match["format"] or match["suffix"]
+    if match["kind"] == "media" and image_format:
+        return f"{match['path']}?format={image_format}&name={size}"
+    return url
+
+
+def media_section(label, media, lines):
+    """Render attachments without fetching bytes or changing the archived URLs."""
+    unique = {}
+    for item in media or ():
+        key = web_url(item.get("url")), web_url(item.get("thumbnail_url"))
+        if not any(key):
+            continue
+        if key not in unique or (item.get("alt_text") and not unique[key].get("alt_text")):
+            unique[key] = item
+    if not unique:
+        return
+    lines.extend([f"**{single_line(label)}**", ""])
+    for index, ((url, cover), item) in enumerate(unique.items(), 1):
+        video = item.get("type") in ("video", "gif", "animated_gif")
+        original_image = None if video else image_url(url, size="orig")
+        preview = image_url(cover, size="small")
+        if not preview and original_image:
+            preview = image_url(url, size="small")
+        alt = single_line(item.get("alt_text") or "")
+        if preview:
+            description = alt or f"{'Video cover' if video else 'Photo'} {index}"
+            lines.extend([f"[![{description}](<{literal(preview)}>)](<{literal(url or cover)}>)", ""])
+        links = []
+        if url:
+            title = "Video" if video else "Original image" if original_image else "Media"
+            links.append(f"[{title}](<{literal(original_image or url)}>)")
+        if cover and cover != url:
+            links.append(f"[Cover](<{literal(cover)}>)")
+        if alt and not preview:
+            links.append(alt)
+        lines.extend([" · ".join(links), ""])
+
+
+def post_link(row, *, timestamp=True):
+    label = single_line(author_label(row["author"]))
+    if timestamp:
+        label += " · " + single_line(row.get("posted_at") or "post time unknown")
+    url = web_url(row["post_url"])
+    return f"[{label}](<{literal(url)}>)" if url else label
 
 
 def render_post(post, lines, path=""):
     row = post.copy()
     text_section(row, "text", path, lines)
-    for key, label in (("reply_to", "Reply to"), ("thread_root", "Thread"), ("quotes", "Quote")):
+    for key, label, context in (
+        ("reply_to", "Reply to", "reply_context"),
+        ("thread_root", "Thread", "thread_context"),
+        ("quotes", "Quote", "quote_context"),
+    ):
         if key in row:
-            links_section(label, [row[key]], lines)
+            links_section(label, [row[key]], lines, note=CONTEXT_NOTES.get(row.get(context)))
     if reposters := row.get("reposted_by"):
         labels = ", ".join(single_line(author_label(actor)) for actor in reposters)
         lines.extend([f"**Reposted by** {labels} · repost time unknown", ""])
@@ -61,7 +151,7 @@ def render_post(post, lines, path=""):
         text_section(card, "description", path + "link_card.", lines)
         row["link_card"] = card
     links_section("Links", row.get("links"), lines)
-    links_section("Media", media_urls(row.get("media", [])), lines)
+    media_section("Media", row.get("media", []), lines)
     if "article" in row:
         article = row["article"].copy()
         title = single_line(article.get("title", "Article"))
@@ -69,18 +159,15 @@ def render_post(post, lines, path=""):
         text_section(article, "preview_text", path + "article.", lines)
         text_section(article, "text", path + "article.", lines)
         links_section("Article links", article.get("links"), lines)
-        links_section("Article media", media_urls(article.get("media", [])), lines)
+        media_section("Article media", article.get("media", []), lines)
         row["article"] = article
-    if "reply_post" in row:
-        parent = row["reply_post"]
-        author = single_line(author_label(parent["author"]))
-        timestamp = parent["posted_at"] or "post time unknown"
-        lines.extend([f"**Reply context** · {author} · {timestamp} · <{parent['post_url']}>", ""])
-        row["reply_post"] = render_post(parent, lines, path + "reply_post.")
-    if "quote_post" in row:
-        quote = row["quote_post"]
-        lines.extend([f"**Quoted post** · {single_line(author_label(quote['author']))}", ""])
-        row["quote_post"] = render_post(quote, lines, path + "quote_post.")
+    for key, relation in (("reply_post", "Reply context for"), ("quote_post", "Quoted by")):
+        if key in row:
+            target = row[key]
+            level = "#" * min(6, 3 + path.count("."))
+            source = post_link(row, timestamp=False)
+            lines.extend([f"{level} {post_link(target)} · {relation} {source}", ""])
+            row[key] = render_post(target, lines, path + key + ".")
     return row
 
 
@@ -89,11 +176,9 @@ def media_urls(media):
 
 
 def render_day(title, rows):
-    lines = [f"# {title}", ""]
+    lines = [f"# {single_line(title)}", ""]
     for post in rows:
-        author = single_line(author_label(post["author"]))
-        timestamp = post["posted_at"] or "post time unknown"
-        heading = f"## [{author} · {timestamp}](<{post['post_url']}>)"
+        heading = f"## {post_link(post)}"
         body = []
         row = render_post(post, body)
         metadata = json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(",", ":"))

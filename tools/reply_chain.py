@@ -1,16 +1,27 @@
-"""Read one public reply chain from the local compact Markdown archive."""
+"""Read replies and quotations from the local compact Markdown archive."""
 
 import argparse
 import json
+import re
+from collections import defaultdict
+from datetime import UTC, date, datetime
+from heapq import heapify, heappop, heappush
 from pathlib import Path
 
-from .post_markdown import media_urls, read_rows
+from . import post_markdown as md
+from .context_graph import DEFAULT_DEPTH, MAX_DEPTH, has_body, validate_depth, walk
 from .sync_corpus import POST, digest
 
 
 def load(directory):
+    """Load and flatten the entire verified archive, including inline posts."""
+    return _load(directory, None)[0]
+
+
+def _load(directory, day):
     catalog = json.loads((directory / "catalog.json").read_bytes())
     rows = {}
+    roots = None
     for entry in [*catalog["days"], catalog["undated_reposts"]]:
         name = entry["path"]
         if Path(name).name != name or not name.endswith(".md"):
@@ -18,9 +29,11 @@ def load(directory):
         data = (directory / name).read_bytes()
         if digest(data) != entry["sha256"]:
             raise ValueError("archive changed or failed checksum")
-        pending = read_rows(data)
+        pending = md.read_rows(data)
         if len(pending) != entry["rows"]:
             raise ValueError("incorrect row count")
+        if day and entry.get("date") == day:
+            roots = [row["post_id"] for row in pending]
         while pending:
             row = pending.pop()
             identity = row["post_id"]
@@ -30,10 +43,13 @@ def load(directory):
             for key in ("quote_post", "reply_post"):
                 if key in row:
                     pending.append(row.pop(key))
-    return rows
+    if day and roots is None:
+        raise ValueError(f"no archive entry for {day}")
+    return rows, roots
 
 
 def thread(rows, url):
+    """Legacy API for a single linear reply chain without quotes."""
     match = POST.fullmatch(url)
     if not match:
         raise ValueError("provide an X or Twitter status URL")
@@ -56,32 +72,312 @@ def thread(rows, url):
     return list(reversed(result)), None
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("url")
-    parser.add_argument("--posts", type=Path, default=Path("posts"))
-    args = parser.parse_args()
-    rows, missing = thread(load(args.posts), args.url)
-    if missing:
-        print(f"Missing ancestor or requested post: https://x.com/i/status/{missing}\n")
-    for row in rows:
-        print(
-            f"@{row['author'].get('handle', '?')} · {row.get('posted_at')} · {row['post_url']}"
+def _components(parents, children):
+    """Find strongly connected components without recursion on large days."""
+    seen = set()
+    finished = []
+    for root in parents:
+        stack = [(root, False)]
+        while stack:
+            node, done = stack.pop()
+            if done:
+                finished.append(node)
+            elif node not in seen:
+                seen.add(node)
+                stack.append((node, True))
+                stack.extend((parent, False) for parent in parents[node])
+    component = {}
+    for root in reversed(finished):
+        stack = [root]
+        while stack:
+            node = stack.pop()
+            if node not in component:
+                component[node] = root
+                stack.extend(children[node])
+    return component
+
+
+def _order(rows, ids, edges):
+    parents = {pid: set() for pid in ids}
+    children = defaultdict(set)
+    for edge in edges:
+        if edge["status"] == "available":
+            source, target = edge["source"], edge["target"]
+            parents[source].add(target)
+            children[target].add(source)
+    component = _components(parents, children)
+    for edge in edges:
+        source, target = edge["source"], edge["target"]
+        if edge["status"] == "available" and component[source] == component[target]:
+            # Drop only the ordering constraint. Both posts and the edge remain visible.
+            edge["cycle"] = True
+            parents[source].discard(target)
+            children[target].discard(source)
+
+    def priority(pid):
+        stamp = rows[pid].get("posted_at")
+        time = (
+            datetime.fromisoformat(stamp) if stamp else datetime.max.replace(tzinfo=UTC)
         )
-        print(row.get("text") or "")
-        article = row.get("article", {})
-        if text := article.get("text"):
-            print(text)
-        resources = []
-        for item in (row, article):
-            resources.extend(item.get("links", ()))
-            resources.extend(media_urls(item.get("media", ())))
-        if row.get("quotes"):
-            resources.append(row["quotes"])
-        for resource in dict.fromkeys(resources):
-            print(resource)
-        print()
-    return 1 if missing else 0
+        if time.tzinfo is None:
+            raise ValueError(f"post {pid} has no time zone")
+        return time, int(pid), pid
+
+    # Choose the earliest available post each time, including newly ready replies.
+    ready = [priority(pid) for pid in ids if not parents[pid]]
+    heapify(ready)
+    while ready:
+        pid = heappop(ready)[-1]
+        yield pid
+        for child in children[pid]:
+            parents[child].remove(pid)
+            if not parents[child]:
+                heappush(ready, priority(child))
+
+
+def conversation(rows, roots, depth=DEFAULT_DEPTH):
+    """Build a flat, ordered view. Roots are post IDs, not URLs."""
+    roots = list(dict.fromkeys(roots))
+    distances, edges = walk(rows, roots, depth=depth)
+    missing = [pid for pid in roots if pid not in distances or not has_body(rows[pid])]
+    for pid in distances:
+        row = rows[pid]
+        for key in ("post_url", "reply_to", "quotes"):
+            if key != "post_url" and key not in row:
+                continue
+            match = POST.fullmatch(row[key])
+            if not match or (key == "post_url" and match[1] != pid):
+                raise ValueError(f"invalid {key} for {pid}")
+    posts = [rows[pid] for pid in _order(rows, distances, edges)]
+    truncated = any(e["status"] == "limit" for e in edges)
+    incomplete = bool(missing) or any(
+        e["status"] == "missing" or e.get("cycle") for e in edges
+    )
+    return {
+        "schema": "radar-reply-chain-v1",
+        "roots": roots,
+        "depth": depth,
+        "missing_roots": missing,
+        "complete": not (truncated or incomplete),
+        "truncated": truncated,
+        "has_gaps": incomplete,
+        "posts": posts,
+        "distances": distances,
+        "edges": edges,
+    }
+
+
+def _speaker(row):
+    author = row["author"]
+    name, handle = author.get("name"), author.get("handle")
+    return name or handle or "未署名作者", handle
+
+
+def _names(posts, audio):
+    handles = defaultdict(set)
+    for row in posts:
+        name, handle = _speaker(row)
+        handles[name].add(handle)
+    for row in posts:
+        name, handle = _speaker(row)
+        if audio:
+            if len(handles[name]) > 1 and handle:
+                name = handle
+            yield _speech(name) or _speech(handle) or "未署名作者"
+        else:
+            if handle:
+                name = f"{name}（@{handle}）" if name != handle else f"@{handle}"
+            yield md.single_line(name)
+
+
+def _relation(edge, speakers, numbers, audio):
+    target = edge["target"]
+    verb = "回复了" if edge["kind"] == "reply_to" else "引用了"
+    if edge["status"] == "available":
+        name = speakers[target]
+        number = numbers[target]
+        label = f"{name}在第{number}条说的话" if audio else f"第 {number} 条 · {name}"
+    elif edge["status"] == "limit":
+        label = "一条超出本次阅读深度的推文" if audio else "达到深度上限，未展开"
+    else:
+        label = "一条本地缺失的推文" if audio else "本地缺失"
+    if not audio:
+        label = f"[{label}](<https://x.com/i/status/{target}>)"
+    return verb + label
+
+
+def _markdown_body(row):
+    lines = []
+
+    def quote(text):
+        if text:
+            lines.extend([*(f"> {md.literal(line)}" for line in text.splitlines()), ""])
+
+    quote(row.get("text"))
+    card = row.get("link_card", {})
+    if title := card.get("title"):
+        lines.extend([f"**链接预览 · {md.single_line(title)}**", ""])
+    quote(card.get("description"))
+    md.links_section("链接", row.get("links"), lines)
+    md.media_section("媒体", row.get("media", ()), lines)
+    if article := row.get("article"):
+        lines.extend(
+            [f"**文章 · {md.single_line(article.get('title', '无标题'))}**", ""]
+        )
+        quote(article.get("text") or article.get("preview_text"))
+        md.links_section("文章链接", article.get("links"), lines)
+        md.media_section("文章媒体", article.get("media", ()), lines)
+    return lines or ["（没有可读正文）"]
+
+
+SPOKEN_URL = re.compile(
+    r"(?:https?://|www\.)[^\s<>，。！？、；：）】」』”’]+", re.IGNORECASE
+)
+MARKDOWN_LINK = re.compile(r"!?\[([^\]\n]*)\]\(<?https?://[^\s)]*\)", re.IGNORECASE)
+
+
+def _speech(text):
+    text = MARKDOWN_LINK.sub(r"\1", text or "")
+    text = SPOKEN_URL.sub("", text).replace("<>", "")
+    text = re.sub(r"(?<!\w)@(?=\w)", "", text)
+    return " ".join(text.split())
+
+
+def _audio_body(row):
+    parts = []
+    if text := _speech(row.get("text")):
+        parts.append(f"“{text}”")
+    card = row.get("link_card", {})
+    preview = "。".join(
+        filter(None, (_speech(card.get(key)) for key in ("title", "description")))
+    )
+    if preview:
+        parts.append(f"链接预览写道，“{preview}”")
+    article = row.get("article", {})
+    if title := _speech(article.get("title")):
+        parts.append(f"附文标题是《{title}》。")
+    if text := _speech(article.get("text") or article.get("preview_text")):
+        parts.append(f"附文写道，“{text}”")
+    attachments = {}
+    for item in (row, article):
+        for media in item.get("media", ()):
+            key = media.get("url") or media.get("thumbnail_url")
+            alt = _speech(media.get("alt_text"))
+            if key not in attachments or alt:
+                video = media.get("type") in ("video", "gif", "animated_gif")
+                attachments[key] = ("视频" if video else "图片", alt)
+    for kind, alt in attachments.values():
+        parts.append(
+            f"{kind}说明写道，“{alt}”" if alt else f"另附{kind}，没有文字说明。"
+        )
+    return parts or ["这条没有可朗读的文字。"]
+
+
+def render(view, *, audio=False):
+    """Render the same ordered posts and edge statuses for readers or listeners."""
+    posts = view["posts"]
+    numbers = {row["post_id"]: i for i, row in enumerate(posts, 1)}
+    speakers = dict(zip(numbers, _names(posts, audio)))
+    grouped = defaultdict(list)
+    for edge in view["edges"]:
+        grouped[edge["source"]].append(edge)
+    roots = set(view["roots"])
+    lines = [] if audio else ["# 回复与引用", ""]
+    missing = view["missing_roots"]
+    if audio and missing:
+        lines.append(f"本地缺少{len(missing)}条指定推文的正文。")
+    elif missing:
+        lines.extend(
+            f"指定帖缺少正文 · <https://x.com/i/status/{pid}>" for pid in missing
+        )
+        lines.append("")
+    if not posts and not view["missing_roots"]:
+        lines.append("这一天没有收录推文。")
+    for row in posts:
+        pid = row["post_id"]
+        number, speaker = numbers[pid], speakers[pid]
+        edges = grouped[pid]
+        relations = "，还".join(_relation(e, speakers, numbers, audio) for e in edges)
+        cycle = any(e.get("cycle") for e in edges)
+        if audio:
+            selected = (
+                "也就是你指定的这条，"
+                if len(roots) == 1 and pid in roots and number > 1
+                else ""
+            )
+            intro = f"第{number}条，{selected}{speaker}"
+            body = _audio_body(row)
+            if not relations and body[0].startswith("“"):
+                lines.append(intro + "说，" + body.pop(0))
+            else:
+                lines.append(intro + (relations or "发了一条推文") + "。")
+            if cycle:
+                lines.append("这里的关系形成了循环，先后顺序存疑。")
+            lines.extend(body)
+        else:
+            url = f"https://x.com/i/status/{pid}"
+            when = row.get("posted_at") or "时间未知"
+            marker = " · 指定帖" if pid in roots else ""
+            lines.extend(
+                [f"## 第 {number} 条 · [{speaker}](<{url}>) · {when}{marker}", ""]
+            )
+            if relations:
+                lines.extend([f"{speaker}{relations}。", ""])
+            if cycle:
+                lines.extend(["关系形成循环，先后顺序存疑。", ""])
+            lines.extend(_markdown_body(row))
+        if lines[-1]:
+            lines.append("")
+    return "\n".join(lines).strip()
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("url", nargs="*", help="X or Twitter status link")
+    parser.add_argument(
+        "--date", help="use all top-level posts on this archive day (YYYY-MM-DD)"
+    )
+    parser.add_argument("--posts", type=Path, default=Path("posts"))
+    parser.add_argument(
+        "--depth",
+        type=int,
+        default=DEFAULT_DEPTH,
+        help=f"reply and quote hops from any root (0–{MAX_DEPTH}, default {DEFAULT_DEPTH})",
+    )
+    parser.add_argument(
+        "--format", choices=("markdown", "audio", "json"), default="markdown"
+    )
+    args = parser.parse_intermixed_args(argv)
+    if bool(args.url) == (args.date is not None):
+        parser.error("provide one or more status URLs or --date YYYY-MM-DD")
+    try:
+        validate_depth(args.depth)
+        if (
+            args.date is not None
+            and date.fromisoformat(args.date).isoformat() != args.date
+        ):
+            raise ValueError("--date must be YYYY-MM-DD")
+        roots = []
+        for url in args.url:
+            if not (match := POST.fullmatch(url)):
+                raise ValueError("provide an X or Twitter status URL")
+            roots.append(match[1])
+        rows, day_roots = _load(args.posts, args.date)
+        view = conversation(rows, day_roots if args.date else roots, args.depth)
+        if args.format == "json":
+            print(json.dumps(view, ensure_ascii=False, allow_nan=False, indent=2))
+        else:
+            print(render(view, audio=args.format == "audio"))
+    except (
+        OSError,
+        ValueError,
+        KeyError,
+        TypeError,
+        IndexError,
+        AttributeError,
+    ) as error:
+        parser.error(str(error))
+    return int(view["has_gaps"])
 
 
 if __name__ == "__main__":
