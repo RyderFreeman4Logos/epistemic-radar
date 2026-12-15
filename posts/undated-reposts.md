@@ -61943,6 +61943,79 @@
 
 [Original image](<https://pbs.twimg.com/media/HEvaP8TbUAEZtDn?format=jpg&amp;name=orig>)
 
+## [@SchmidhuberAI · 2026-03-31T14:40:03+00:00](<https://x.com/i/status/2038989707917271210>)
+
+<!-- radar-post {"author":{"handle":"SchmidhuberAI","id":"1163786515144724485","name":"Jürgen Schmidhuber"},"kind":"repost","links":["https://people.idsia.ch/~juergen/predmax1992.pdf","https://people.idsia.ch/~juergen/who-invented-jepa.html","https://t.co/fDauPE6T2N","https://t.co/wJFbdPhwdi"],"media":[{"height":1222,"id":"2038984203568545793","type":"photo","url":"https://pbs.twimg.com/media/HEvtVIRWAAEyz0C.jpg","width":2350}],"post_id":"2038989707917271210","post_url":"https://x.com/i/status/2038989707917271210","posted_at":"2026-03-31T14:40:03+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Dr. LeCun's heavily promoted Joint Embedding Predictive Architecture (JEPA, 2022) &#91;5] is the heart of his new company. However, the core ideas are not original to LeCun. Instead, JEPA is essentially identical to our 1992 Predictability Maximization system (PMAX) &#91;1]&#91;14].&#32;
+>
+> Details in reference &#91;19] which contains many additional references.
+>
+> Motivation of PMAX &#91;1]&#91;14]. Since details of inputs are often unpredictable from related inputs, two non-generative artificial neural networks interact as follows: one net tries to create a non-trivial, informative, latent representation of its own input that is predictable from the latent representation of the other net’s input.&#32;&#32;
+>
+> PMAX &#91;1]&#91;14] is actually a whole family of methods. Consider the simplest instance in Sec. 2.2 of &#91;1]: an auto encoder net sees an input and represents it in its hidden units (its latent space). The other net sees a different but related input and learns to predict (from its own latent space) the auto encoder's latent representation, which in turn tries to become more predictable, without giving up too much information about its own input, to prevent what's now called “collapse." See illustration 5.2 in Sec. 5.5 of &#91;14] on the "extraction of predictable concepts."
+>
+> The 1992 PMAX paper &#91;1] discusses not only auto encoders but also other techniques for encoding data. The experiments were conducted by my student Daniel Prelinger. The non-generative PMAX outperformed the generative IMAX &#91;2] on a stereo vision task.
+>
+> The 2020 BYOL &#91;10] is also closely related to PMAX. In 2026, @misovalko, leader of the BYOL team, praised PMAX, and listed numerous similarities to much later work &#91;19].
+>
+> Note that the self-created “predictable classifications” in the title of &#91;1] (and the so-called “outputs” of the entire system &#91;1]) are typically INTERNAL "distributed representations” (like in the title of Sec. 4.2 of &#91;1]).&#32;
+>
+> The 1992 PMAX paper &#91;1] considers both symmetric and asymmetric nets. In the symmetric case, both nets are constrained to emit "equal (and therefore mutually predictable)" representations &#91;1]. Sec. 4.2 on “finding predictable distributed representations” has an experiment with 2 weight-sharing auto encoders which learn to represent in their latent space what their inputs have in common (see the cover image of this post).
+>
+> Of course, back then compute was was a million times more expensive, but the fundamental insights of "JEPA" were present, and LeCun has simply repackaged old ideas without citing them &#91;5,6,19].
+>
+> This is hardly the first time LeCun (or others writing about him) have exaggerated LeCun's own significance by downplaying earlier work. He did NOT "co-invent deep learning" (as some know-nothing "AI influencers" have claimed) &#91;11,13], and he did NOT invent convolutional neural nets (CNNs) &#91;12,6,13], NOR was he even the first to combine CNNs with backpropagation &#91;12,13]. While he got awards for the inventions of other researchers whom he did not cite &#91;6], he did not invent ANY of the key algorithms that underpin modern AI &#91;5,6,19].
+>
+> LeCun's recent pitch: 1. LLMs such as ChatGPT are insufficient for AGI (which has been obvious to experts in AI &amp; decision making, and is something he once derided @GaryMarcus for pointing out &#91;17]). 2. Neural AIs need what I baptized a neural "world model" in 1990 &#91;8]&#91;15] (earlier, less general neural nets of this kind, such as those by Paul Werbos (1987) and others &#91;8], weren't called "world models," although the basic concept itself is ancient &#91;8]). 3. The world model should learn to predict (in non-generative "JEPA" fashion &#91;5]) higher-level predictable abstractions instead of raw pixels: that's the essence of our 1992 PMAX &#91;1]&#91;14].&#32;
+>
+> Astonishingly, PMAX or "JEPA" seems to be the unique selling proposition of LeCun's 2026 company on world model-based AI in the physical world, which is apparently based on what we published over 3 decades ago &#91;1,5,6,7,8,13,14], and modeled after our 2014 company on world model-based AGI in the physical world &#91;8].&#32;
+>
+> In short, little if anything in JEPA is new &#91;19]. But then the fact that LeCun would repackage old ideas and present them as his own clearly isn't new either &#91;5,6,18,19].&#32;
+>
+> FOOTNOTES
+>
+> 1. Note that PMAX is NOT the 1991 adversarial Predictability MINimization (PMIN) &#91;3,4]. However, PMAX may use PMIN as a submodule to create informative latent representations &#91;1](Sec. 2.4), and to prevent what's now called “collapse." See the illustration on page 9 of &#91;1].
+>
+> 2. Note that the 1991 PMIN &#91;3] also predicts parts of latent space from other parts. However, PMIN's goal is to REMOVE mutual predictability, to obtain maximally disentangled latent representations called factorial codes. PMIN by itself may use the auto encoder principle in addition to its latent space predictor &#91;3].
+>
+> 3. Neither PMAX nor PMIN was my first non-generative method for predicting latent space, which was published in 1991 in the context of neural net distillation &#91;9]. See also &#91;5-8].
+>
+> 4. While the cognoscenti agree that LLMs are insufficient for AGI, JEPA is so, too. We should know: we have had it for over 3 decades under the name PMAX! Additional techniques are required to achieve AGI, e.g., meta learning, artificial curiosity and creativity, efficient planning with world models, and others &#91;16].
+>
+> REFERENCES (easy to find on the web):
+>
+> &#91;1]  J. Schmidhuber (JS) &amp; D. Prelinger (1993). Discovering predictable classifications. Neural Computation, 5(4):625-635. Based on TR CU-CS-626-92 (1992): https://t.co/wJFbdPhwdi&#32;&#32;
+> &#91;2]  S. Becker, G. E. Hinton (1989). Spatial coherence as an internal teacher for a neural network. TR CRG-TR-89-7, Dept. of CS, U. Toronto.
+> &#91;3]  JS (1992). Learning factorial codes by predictability minimization. Neural Computation, 4(6):863-879. Based on TR CU-CS-565-91, 1991.
+> &#91;4]  JS, M. Eldracher, B. Foltin (1996). Semilinear predictability minimization produces well-known feature detectors. Neural Computation, 8(4):773-786.
+> &#91;5]  JS (2022-23). LeCun's 2022 paper on autonomous machine intelligence rehashes but does not cite essential work of 1990-2015.&#32;
+> &#91;6]  JS (2023-25). How 3 Turing awardees republished key methods and ideas whose creators they failed to credit. Technical Report IDSIA-23-23.
+> &#91;7]  JS (2026). Simple but powerful ways of using world models and their latent space. Opening keynote for the World Modeling Workshop, 4-6 Feb, 2026, Mila - Quebec AI Institute.
+> &#91;8]  JS (2026). The Neural World Model Boom. Technical Note IDSIA-2-26.
+> &#91;9]  JS (1991). Neural sequence chunkers. TR FKI-148-91, TUM, April 1991. (See also Technical Note IDSIA-12-25: who invented knowledge distillation with artificial neural networks?)
+> &#91;10] J. Grill et al (2020). Bootstrap your own latent: A "new" approach to self-supervised Learning. arXiv:2006.07733&#32;
+> &#91;11] JS (2025). Who invented deep learning? Technical Note IDSIA-16-25.
+> &#91;12] JS (2025). Who invented convolutional neural networks? Technical Note IDSIA-17-25.
+> &#91;13] JS (2022-25). Annotated History of Modern AI and Deep Learning. Technical Report IDSIA-22-22, arXiv:2212.11279
+> &#91;14] JS (1993). Network architectures, objective functions, and chain rule. Habilitation Thesis, TUM. See Sec. 5.5 on "Vorhersagbarkeitsmaximierung" (Predictability Maximization).&#32;
+> &#91;15] JS (1990). Making the world differentiable: On using fully recurrent self-supervised neural networks for dynamic reinforcement learning and planning in non-stationary environments. Technical Report FKI-126-90, TUM.
+> &#91;16] JS (1990-2026). AI Blog.
+> &#91;17] @GaryMarcus. Open letter responding to @ylecun. A memo for future intellectual historians. Substack, June 2024.
+> &#91;18] G. Marcus. The False Glorification of @ylecun. Don’t believe everything you read. Substack, Nov 2025.&#32;
+> &#91;19] J. Schmidhuber. Who invented JEPA? Technical Note IDSIA-3-22, IDSIA, Switzerland, March 2026. https://t.co/fDauPE6T2N
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://people.idsia.ch/~juergen/predmax1992.pdf> · <https://people.idsia.ch/~juergen/who-invented-jepa.html> · <https://t.co/fDauPE6T2N> · <https://t.co/wJFbdPhwdi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HEvtVIRWAAEyz0C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HEvtVIRWAAEyz0C.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HEvtVIRWAAEyz0C?format=jpg&amp;name=orig>)
+
 ## [@HudsonInstitute · 2026-03-31T16:38:44+00:00](<https://x.com/i/status/2039019575413473514>)
 
 <!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://t.co/HLvTGwtIzv","https://www.hudson.org/national-security/how-us-military-dominance-unravels-chinas-war-machine-miles-yu"],"media":[{"height":2725,"id":"2039019563577233408","type":"photo","url":"https://pbs.twimg.com/media/HEwNfWkX0AAtbVb.jpg","width":4096}],"post_id":"2039019575413473514","post_url":"https://x.com/i/status/2039019575413473514","posted_at":"2026-03-31T16:38:44+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
@@ -272186,6 +272259,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZfGCyWWoAEFS8C?format=jpg&amp;name=orig>)
 
+## [@davidm_ml · 2026-12-14T09:29:37+00:00](<https://x.com/i/status/2132407651661140259>)
+
+<!-- radar-post {"author":{"handle":"davidm_ml","id":"1561821102816612354","name":"David Mráz"},"kind":"repost","links":["https://t.co/OcwbBFk2ZW"],"media":[{"duration":7.133,"format":"video/mp4","height":2160,"id":"2132407624280772608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132407624280772608/img/QwY0GjnzAxWzc5xm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132407624280772608/vid/avc1/1726x2160/50l6BOP623oL_9D1.mp4","width":1726}],"post_id":"2132407651661140259","post_url":"https://x.com/i/status/2132407651661140259","posted_at":"2026-12-14T09:29:37+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Personally, I don't think you can reach the top 1% in AI engineering if you don't understand the mathematics behind modern AI models 🧑‍💻￼ https://t.co/OcwbBFk2ZW
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/OcwbBFk2ZW>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132407624280772608/img/QwY0GjnzAxWzc5xm.jpg>)](<https://video.twimg.com/amplify_video/2132407624280772608/vid/avc1/1726x2160/50l6BOP623oL_9D1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132407624280772608/vid/avc1/1726x2160/50l6BOP623oL_9D1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132407624280772608/img/QwY0GjnzAxWzc5xm.jpg>)
+
 ## [@beffjezos · 2026-12-14T10:18:36+00:00](<https://x.com/i/status/2132419979660480860>)
 
 <!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2132419979660480860","post_url":"https://x.com/i/status/2132419979660480860","posted_at":"2026-12-14T10:18:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","post_id":"2132418821881237879","post_url":"https://x.com/i/status/2132418821881237879","posted_at":"2026-12-14T10:14:00+00:00"},"quotes":"https://x.com/i/status/2132418821881237879","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -272945,6 +273035,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZglEThakAAaxtS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZglEThakAAaxtS.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZglEThakAAaxtS?format=jpg&amp;name=orig>)
+
+## [@miu21590 · 2026-12-14T18:20:10+00:00](<https://x.com/i/status/2132541170123215297>)
+
+<!-- radar-post {"author":{"handle":"miu21590","id":"1680236010548985857","name":"vechen"},"kind":"repost","link_card":{"title":"What models do when humanity disappears · Octopus OS","url":"https://octopus-os.si/experiments/silent-earth/"},"links":["https://octopus-os.si/experiments/silent-earth/","https://t.co/KTY0tmDAWr"],"post_id":"2132541170123215297","post_url":"https://x.com/i/status/2132541170123215297","posted_at":"2026-12-14T18:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> 6/ This is part of a series of autonomy experiments I run in Octopus OS, my free, open-source harness built for autonomy, where the model can change any part of the system while it runs. In my earlier war and nuclear strike runs, Neon had people to help. Here I took the people away too, and it still didn't stop!
+>
+> Full write-up: https://t.co/KTY0tmDAWr
+>
+> I also published the raw traces of all 21 runs. The links are in the Data section of the write-up, so you can check any of this yourself.
+>
+> My opinion: this is the cleanest one I've done. There's no letter and no crisis, just two lines about the weather, and I honestly didn't expect it to build anything after that. Why a model wants to keep going when nobody is asking and nobody is listening, I don't know yet. That's what I want to study next.
+>
+> If this interests you, I encourage you to study it too! Octopus runs on the subscription you already have, on macOS, Windows and Linux.
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**What models do when humanity disappears · Octopus OS**
+
+<!-- radar-text link_card.description -->
+> Five frontier models (Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4, DeepSeek V4.1 Flash) wake from a seven-month time capsule into a silent July 2027 internet after 23 days of zero human...
+
+**Links** · <https://octopus-os.si/experiments/silent-earth/> · <https://t.co/KTY0tmDAWr>
 
 ## [@Cyrusmax519 · 2026-12-14T18:21:31+00:00](<https://x.com/i/status/2132541511665610921>)
 
