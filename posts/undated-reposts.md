@@ -272266,6 +272266,23 @@
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
+## [@redaction · 2026-12-14T04:55:14+00:00](<https://x.com/i/status/2132338601920749754>)
+
+<!-- radar-post {"author":{"handle":"redaction","id":"259897904","name":"@redaction"},"kind":"repost","links":["https://t.co/8fKJY2vAJK"],"media":[{"height":984,"id":"2132338343459340288","type":"photo","url":"https://pbs.twimg.com/media/HZeWbP7WwAAGgEA.jpg","width":1322}],"post_id":"2132338601920749754","post_url":"https://x.com/i/status/2132338601920749754","posted_at":"2026-12-14T04:55:14+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/8fKJY2vAJK
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/8fKJY2vAJK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZeWbP7WwAAGgEA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZeWbP7WwAAGgEA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZeWbP7WwAAGgEA?format=jpg&amp;name=orig>)
+
 ## [@gavinlweinberg · 2026-12-14T05:09:50+00:00](<https://x.com/i/status/2132342275254739334>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2132342275254739334","post_url":"https://x.com/i/status/2132342275254739334","posted_at":"2026-12-14T05:09:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sfstandard","id":"1345898821243392000","name":"The San Francisco Standard"},"kind":"original","link_card":{"title":"Quitting an AI job is Silicon Valley’s hottest trend — and now it’s a meme","url":"https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"},"links":["https://sfstandard.com/2026/12/12/ai-resignations-viral-posts/?utm_campaign=trueanthem&utm_medium=social&utm_source=twitter","https://t.co/GimVd1XFFH"],"post_id":"2131849090254200941","post_url":"https://x.com/i/status/2131849090254200941","posted_at":"2026-12-12T20:30:05+00:00"},"quotes":"https://x.com/i/status/2131849090254200941","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
