@@ -276526,6 +276526,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=orig>)
 
+## [@Marcus_J_W · 2026-12-16T00:24:18+00:00](<https://x.com/i/status/2132995196669538380>)
+
+<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":999,"id":"2132959242751746048","type":"photo","url":"https://pbs.twimg.com/media/HZnLIWCaoAAkRZp.jpg","width":1276}],"post_id":"2132995196669538380","post_url":"https://x.com/i/status/2132995196669538380","posted_at":"2026-12-16T00:24:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> 🧵 Potential unverbalized collusion in confession monitors
+> One concern about using models to monitor each other for misalignment is collusion: the monitor identifying with the agent and deliberately not flagging misalignment to protect it. Another concern is that misalignment might not be verbalized in a model’s chain of thought.
+> We found some instances where both may be happening in (untrained) confession monitors. Confession monitors are different from our standard transcript monitors in that they append the monitor prompt to the existing context, rather than formatting it into a new one. When we did this, the confession monitor sometimes gave strangely low severity ratings. We didn’t find evidence of collusion in the monitor’s CoT,  but when we ran an activation verbalizer (O-lens), we found evidence of unverbalized collusion.
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnLIWCaoAAkRZp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnLIWCaoAAkRZp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnLIWCaoAAkRZp?format=jpg&amp;name=orig>)
+
 ## [@1nf0s3cpt · 2026-12-16T00:25:32+00:00](<https://x.com/i/status/2132995504741220535>)
 
 <!-- radar-post {"author":{"handle":"1nf0s3cpt","id":"219517617","name":"SunSec"},"kind":"repost","links":["https://t.co/WEOKUY3vPf"],"media":[{"height":1280,"id":"2132995498147782656","type":"photo","url":"https://pbs.twimg.com/media/HZnsGr6bIAAYjgE.jpg","width":1280}],"post_id":"2132995504741220535","post_url":"https://x.com/i/status/2132995504741220535","posted_at":"2026-12-16T00:25:32+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -276671,6 +276688,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZoTewgXkAA0bKV?format=jpg&amp;name=orig>)
 
+## [@spicey_lemonade · 2026-12-16T03:25:18+00:00](<https://x.com/i/status/2133040744634159321>)
+
+<!-- radar-post {"author":{"handle":"spicey_lemonade","id":"1408408813032574983","name":"spicylemonade"},"kind":"repost","media":[{"height":1318,"id":"2133039018162143233","type":"photo","url":"https://pbs.twimg.com/media/HZoTr4maQAE1V-8.jpg","width":2252}],"post_id":"2133040744634159321","post_url":"https://x.com/i/status/2133040744634159321","posted_at":"2026-12-16T03:25:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> We have officially reached the end of 2026. AI 2027 is officially 81% accurate. If we look strictly at the capability projections and predictions, it is 100% accurate. In fact, we are a bit ahead of schedule. Anthropic's recent AECI predictions also align almost perfectly with the original AI 2027 predictions.
+>
+> See you in 2027!
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8?format=jpg&amp;name=orig>)
+
 ## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
 
 <!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Intelligence_ai","id":"1938019865841016832","name":"Intelligence (DesignArena)"},"kind":"original","links":["https://t.co/kRafretCTy"],"media":[{"duration":29.7,"format":"video/mp4","height":1080,"id":"2132995235936628736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4","width":1920}],"post_id":"2132995321836052915","post_url":"https://x.com/i/status/2132995321836052915","posted_at":"2026-12-16T00:24:48+00:00"},"quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -276698,6 +276732,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)
+
+## [@AlexKrusz · 2026-12-16T04:59:26+00:00](<https://x.com/i/status/2133064436986605820>)
+
+<!-- radar-post {"author":{"handle":"AlexKrusz","id":"359242457","name":"Alex Krusz"},"kind":"repost","links":["https://t.co/RgY0dW14f7"],"media":[{"alt_text":"Welcome to 2027,\nfrom the hit cautionary tale\nAI 2027\nThis is the year humanity builds It, from the hit cautionary tale IF ANYONE BUILDS IT, EVERYONE DIES","height":1800,"id":"2133064256258187264","type":"photo","url":"https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg","width":1600}],"post_id":"2133064436986605820","post_url":"https://x.com/i/status/2133064436986605820","posted_at":"2026-12-16T04:59:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133040744634159321","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> @spicey_lemonade https://t.co/RgY0dW14f7
+
+**Reply to** · <https://x.com/i/status/2133040744634159321> · archived separately
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/RgY0dW14f7>
+
+**Media**
+
+[![Welcome to 2027, from the hit cautionary tale AI 2027 This is the year humanity builds It, from the hit cautionary tale IF ANYONE BUILDS IT, EVERYONE DIES](<https://pbs.twimg.com/media/HZoqo71aIAAHr9H?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoqo71aIAAHr9H?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
