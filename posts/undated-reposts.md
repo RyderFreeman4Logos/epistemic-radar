@@ -276706,7 +276706,7 @@
 
 ## [@ViC305 · 2026-12-15T23:29:26+00:00](<https://x.com/i/status/2132981387997384985>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":21.5,"format":"video/mp4","height":1350,"id":"2132981338441748480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4","width":1080}],"post_id":"2132981387997384985","post_url":"https://x.com/i/status/2132981387997384985","posted_at":"2026-12-15T23:29:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"height":1785,"id":"2132936863065509888","type":"photo","url":"https://pbs.twimg.com/media/HZm2xrNbEAAwMAn.jpg","width":2048}],"post_id":"2132946751778955542","post_url":"https://x.com/i/status/2132946751778955542","posted_at":"2026-12-15T21:11:48+00:00"},"quotes":"https://x.com/i/status/2132946751778955542","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":21.5,"format":"video/mp4","height":1350,"id":"2132981338441748480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4","width":1080}],"post_id":"2132981387997384985","post_url":"https://x.com/i/status/2132981387997384985","posted_at":"2026-12-15T23:29:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132946751778955542","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > True score is 44 not 41! That’s GPT-6.3 Astra’s estimated Intelligence Index score for DeepSeek V4.1 Flash 1214.
@@ -276751,7 +276751,7 @@
 >
 > That's the benchmark I want to see.
 
-**Quote** · <https://x.com/i/status/2132946751778955542>
+**Quote** · <https://x.com/i/status/2132946751778955542> · shown elsewhere
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -276760,36 +276760,6 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)
-
-### [@ArtificialAnlys · 2026-12-15T21:11:48+00:00](<https://x.com/i/status/2132946751778955542>) · Quoted by [@ViC305](<https://x.com/i/status/2132981387997384985>)
-
-<!-- radar-text quote_post.text -->
-> DeepSeek V4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index, the #2 open weights model behind Kimi K3.1 Pro
->
-> @deepseek_ai has released DeepSeek V4.1 Flash 1214, the second update to DeepSeek V4.1 Flash, at the same price. It scores 41, up from the October release's 32, and almost all of the gain comes from agentic tasks.
->
-> Key results:
-> ➤ Agentic coding and science drive the gain despite hitting context limits: Terminal-Bench 4.1 score increases from 32% to 53% and Terminal-Bench-Science from 13% to 30%. The Terminal-Bench-Science score is affected by the model's context window: we run it using the mini-swe-agent harness, which has no context compaction, and ~41% of attempts ran out of the 1M token context window. DeepSeek reports 46.5% using Claude Code, which compacts long conversations.
->
-> ➤ Cost per Task rises 43% at unchanged prices: DeepSeek V4.1 Flash 1214 costs $0.86 per Intelligence Index task, up from $0.60 for the October release. This is driven by higher output token usage (208k vs 139k per task) and more input tokens resent each turn. It remains about 4x cheaper per task than Kimi K3.1 Pro ($3.68).
->
-> ➤ Gains on other evaluations are smaller: AA-Briefcase Elo rises 65 points to 1636, AutomationBench-AA from 67% to 73%, GDP PDF all-pass from 17% to 23% and HLE Diamond from 25% to 33%. FrontierCode-AA is flat at 28%.
->
-> ➤ Personality is similar: on AA-PersonalityBench, the October release is still its closest match among all models. The new model is slightly more direct and produces less slop.
->
-> Additional model details:
-> ➤ Reasoning effort: Max, high and low, plus a non-reasoning mode. Low is new in this release. All scores in this post are at max but we will be publishing results for other reasoning variants soon
-> ➤ Context window: 1M tokens
-> ➤ Pricing: On the first-party API, $0.30 per 1M input tokens and $1.20 per 1M output tokens, unchanged from the October release. Cache hits are $0.006 per 1M tokens
-> ➤ Size: 552B total parameters (16B active)
-> ➤ License: MIT
-> ➤ Providers: Available through DeepSeek's first-party API and a range of third-party providers. The weights are available via @huggingface
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=orig>)
 
 ## [@jackclarkSF · 2026-12-16T00:04:29+00:00](<https://x.com/i/status/2132990207804751953>)
 
