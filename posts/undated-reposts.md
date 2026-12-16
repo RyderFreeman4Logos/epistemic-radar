@@ -274680,6 +274680,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132646817175109633/vid/avc1/1920x1080/bYtMg4csVVc18LoI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132646817175109633/img/vQodyxjiRAVQE-T7.jpg>)
 
+## [@JeffLadish · 2026-12-15T01:28:55+00:00](<https://x.com/i/status/2132649069126525212>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2132649069126525212","post_url":"https://x.com/i/status/2132649069126525212","posted_at":"2026-12-15T01:28:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132501949731746274","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The US government is flying blind while AI companies train more and more dangerous models. Thank you @SenatorBanks and @SenatorAndyKim for introducing this bill to mandate significantly more transparency from companies. It’s urgently needed
+
+**Quote** · <https://x.com/i/status/2132501949731746274> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@babaohuang · 2026-12-15T02:13:38+00:00](<https://x.com/i/status/2132660321609449526>)
 
 <!-- radar-post {"author":{"handle":"babaohuang","id":"2734629534","name":"黄八宝"},"kind":"repost","links":["https://t.co/dJ3b5YgHII"],"media":[{"duration":579.124,"format":"video/mp4","height":1080,"id":"2132642648079192065","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132642648079192065/img/24v6EYCjK7xOCsuj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132642648079192065/vid/avc1/1920x1080/ooK1Jk0RWZs23rNA.mp4","width":1920}],"post_id":"2132660321609449526","post_url":"https://x.com/i/status/2132660321609449526","posted_at":"2026-12-15T02:13:38+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -275730,6 +275741,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HX6RD5ha0AAE-oA?format=jpg&amp;name=orig>)
 
+## [@JacquesThibs · 2026-12-15T18:41:12+00:00](<https://x.com/i/status/2132908853675086097>)
+
+<!-- radar-post {"author":{"handle":"JacquesThibs","id":"14730936","name":"Jacques"},"kind":"repost","links":["https://t.co/hwMfsezjGH","https://www.lesswrong.com/posts/yaz8nx4ogZmiqHzt7/what-just-happened-pragmatism-and-pessimization?commentId=hjmmbtRi9GaMLWh8y"],"media":[{"height":2048,"id":"2132908847903784960","type":"photo","url":"https://pbs.twimg.com/media/HZmdS-mXwAATVv8.jpg","width":1202}],"post_id":"2132908853675086097","post_url":"https://x.com/i/status/2132908853675086097","posted_at":"2026-12-15T18:41:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"niplav_site","id":"1660990683446931457","name":"niplav"},"kind":"original","post_id":"2132904518941618213","post_url":"https://x.com/i/status/2132904518941618213","posted_at":"2026-12-15T18:23:59+00:00"},"quotes":"https://x.com/i/status/2132904518941618213","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Despite people in AI safety taking massive pay cuts (literally generational wealth) and having the mental fortitude to resist, it still stings to imagine the wealth and prestige you gave up. Especially as you struggle for funding, while those who worked at the companies quit and then receive universal praise, and others who avoided that path are relegated to relative obscurity.
+>
+> My guess is that niplav could have gotten a high-paying role at a lab if they had sought it.
+>
+> The screenshot below is a comment by @jankulveit: https://t.co/hwMfsezjGH
+
+**Quote** · <https://x.com/i/status/2132904518941618213>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/hwMfsezjGH> · <https://www.lesswrong.com/posts/yaz8nx4ogZmiqHzt7/what-just-happened-pragmatism-and-pessimization?commentId=hjmmbtRi9GaMLWh8y>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmdS-mXwAATVv8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdS-mXwAATVv8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmdS-mXwAATVv8?format=jpg&amp;name=orig>)
+
+### [@niplav_site · 2026-12-15T18:23:59+00:00](<https://x.com/i/status/2132904518941618213>) · Quoted by [@JacquesThibs](<https://x.com/i/status/2132908853675086097>)
+
+<!-- radar-text quote_post.text -->
+> I am envious of the high salaries of other people, especially at the frontier AI companies. Hm.
+
 ## [@iAmHenryMascot · 2026-12-15T18:43:28+00:00](<https://x.com/i/status/2132909422057840823>)
 
 <!-- radar-post {"author":{"handle":"iAmHenryMascot","id":"30831264","name":"Henry Mascot"},"kind":"repost","links":["https://t.co/gmBmEvbsFx"],"media":[{"height":1448,"id":"2132909402214502400","type":"photo","url":"https://pbs.twimg.com/media/HZmdzPkWEAA409K.jpg","width":1086}],"post_id":"2132909422057840823","post_url":"https://x.com/i/status/2132909422057840823","posted_at":"2026-12-15T18:43:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132875788433449435","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -275884,6 +275923,22 @@
 **Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@julianboolean_ · 2026-12-15T20:46:21+00:00](<https://x.com/i/status/2132940345650667940>)
+
+<!-- radar-post {"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"repost","post_id":"2132940345650667940","post_url":"https://x.com/i/status/2132940345650667940","posted_at":"2026-12-15T20:46:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"original","post_id":"1959381746207912263","post_url":"https://x.com/i/status/1959381746207912263","posted_at":"2025-08-23T22:26:26+00:00"},"quotes":"https://x.com/i/status/1959381746207912263","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> the biggest lesson I've learned from the last year is that this tweet was completely wrong
+
+**Quote** · <https://x.com/i/status/1959381746207912263>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@julianboolean_ · 2025-08-23T22:26:26+00:00](<https://x.com/i/status/1959381746207912263>) · Quoted by [@julianboolean_](<https://x.com/i/status/2132940345650667940>)
+
+<!-- radar-text quote_post.text -->
+> the biggest lesson I've learned from the last few years is that the "tiny gap between village idiot and Einstein" chart was completely wrong
 
 ## [@daniel_271828 · 2026-12-15T20:52:53+00:00](<https://x.com/i/status/2132941992627994639>)
 
