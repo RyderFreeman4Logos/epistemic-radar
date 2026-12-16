@@ -275799,6 +275799,31 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@gakonst · 2026-12-15T17:47:48+00:00](<https://x.com/i/status/2132895414244237579>)
+
+<!-- radar-post {"author":{"handle":"gakonst","id":"804029200315334656","name":"Georgios Konstantopoulos"},"kind":"repost","media":[{"height":2433,"id":"2132893809327398912","type":"photo","url":"https://pbs.twimg.com/media/HZmPnniW4AASS3o.jpg","width":2120}],"post_id":"2132895414244237579","post_url":"https://x.com/i/status/2132895414244237579","posted_at":"2026-12-15T17:47:48+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> INTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS
+>
+> Nanocode 1.0 is competitive with Codex and Claude Code on Terminal-Bench 4.1 at comparable or lower cost per pass.
+>
+> I've been building Nanocode since July with the thesis that companies will want to own their agent harness without giving up the performance they get from Codex or Claude Code.
+>
+> We got there by leaning into harness-model co-design &amp; treating durability as a database problem.
+>
+> We use Nanocode for all our internal work at Tempo through Pyramid. It also powers Centaur at Paradigm and I know a few other companies building their own internal cloud agent platforms on it.
+>
+> Read on below. 1/N
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmPnniW4AASS3o?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmPnniW4AASS3o.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmPnniW4AASS3o?format=jpg&amp;name=orig>)
+
 ## [@tobias_haeberli · 2026-12-15T17:50:32+00:00](<https://x.com/i/status/2132896101124743315>)
 
 <!-- radar-post {"author":{"handle":"tobias_haeberli","id":"1464270106696032257","name":"Tobias"},"kind":"repost","links":["https://t.co/bIW7UiItTQ"],"media":[{"height":1102,"id":"2132895996845678592","type":"photo","url":"https://pbs.twimg.com/media/HZmRm8rW4AACTu2.jpg","width":1428}],"post_id":"2132896101124743315","post_url":"https://x.com/i/status/2132896101124743315","posted_at":"2026-12-15T17:50:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
