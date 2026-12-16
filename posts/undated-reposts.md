@@ -275873,6 +275873,27 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@eccentric1ty · 2026-12-15T21:44:26+00:00](<https://x.com/i/status/2132954964725239910>)
+
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","links":["https://t.co/J14WtGQp07"],"media":[{"height":684,"id":"2132952647296864256","type":"photo","url":"https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg","width":1504},{"height":574,"id":"2132952878797250560","type":"photo","url":"https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg","width":1484}],"post_id":"2132954964725239910","post_url":"https://x.com/i/status/2132954964725239910","posted_at":"2026-12-15T21:44:26+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Here's an under discussed part of Anthropic's alignment risk update: the first few stages of Model 7's internal rollout surfaced new evidence of misalignment and inadequate security, causing the Responsible Scaling Officer to decide it was unsafe to continue expanding deployment https://t.co/J14WtGQp07
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/J14WtGQp07>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnFIcDb0AAoJiz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnFIcDb0AAoJiz?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZnFV6dbYAATipG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnFV6dbYAATipG?format=jpg&amp;name=orig>)
+
 ## [@Tim_Hua_ · 2026-12-15T22:11:36+00:00](<https://x.com/i/status/2132961800484536559>)
 
 <!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/7GnUoCgWmv"],"media":[{"height":1125,"id":"2132908839334998016","type":"photo","url":"https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg","width":2000}],"post_id":"2132923291665056175","post_url":"https://x.com/i/status/2132923291665056175","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/zptxsJAv2P","https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&s=20"],"media":[{"height":1280,"id":"2132908694258237441","type":"photo","url":"https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg","width":2400}],"post_id":"2132923289333113006","post_url":"https://x.com/i/status/2132923289333113006","posted_at":"2026-12-15T19:38:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2014488307380736394","reply_context":"archived","reply_to":"https://x.com/i/status/2132923286137020797"},"reply_to":"https://x.com/i/status/2132923289333113006"},"reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -275945,6 +275966,53 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=orig>)
+
+## [@sahilkapur · 2026-12-15T22:16:36+00:00](<https://x.com/i/status/2132963060788678776>)
+
+<!-- radar-post {"author":{"handle":"sahilkapur","id":"19847765","name":"Sahil Kapur"},"kind":"repost","post_id":"2132963060788678776","post_url":"https://x.com/i/status/2132963060788678776","posted_at":"2026-12-15T22:16:36+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> An 11th hour push to renew FISA Section 702 (warrantless surveillance authority) appears to be going nowhere in these final days.
+>
+> House canceled a rule vote today on FISA, lacking the votes.
+>
+> Senate has no deal to vote on; some wanted to attach one to NDAA, which is also fading.
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+## [@clintgibler · 2026-12-15T22:38:07+00:00](<https://x.com/i/status/2132968472053444716>)
+
+<!-- radar-post {"author":{"handle":"clintgibler","id":"720576770","name":"Clint Gibler"},"kind":"repost","post_id":"2132968472053444716","post_url":"https://x.com/i/status/2132968472053444716","posted_at":"2026-12-15T22:38:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","links":["https://openai.com/index/dynamic-weird-machine-programming/","https://t.co/wkwXckNGVt"],"media":[{"height":1098,"id":"2132960471305113600","type":"photo","url":"https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg","width":1674}],"post_id":"2132963443158511930","post_url":"https://x.com/i/status/2132963443158511930","posted_at":"2026-12-15T22:18:08+00:00"},"quotes":"https://x.com/i/status/2132963443158511930","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Excited to announce new research from @daveaitel and the @OpenAI team: "dynamic weird machine programming."
+>
+> A new technique where a model can dynamically customize its payload and exploit techniques for the current live target 🤯
+
+**Quote** · <https://x.com/i/status/2132963443158511930>
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+### [@OpenAI · 2026-12-15T22:18:08+00:00](<https://x.com/i/status/2132963443158511930>) · Quoted by [@clintgibler](<https://x.com/i/status/2132968472053444716>)
+
+<!-- radar-text quote_post.text -->
+> GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.
+>
+> We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.
+>
+> Knowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.
+>
+> If AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.
+>
+> We outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt
+
+**Links** · <https://openai.com/index/dynamic-weird-machine-programming/> · <https://t.co/wkwXckNGVt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=orig>)
 
 ## [@JerusalemDemsas · 2026-12-15T23:26:55+00:00](<https://x.com/i/status/2132980753529188413>)
 
