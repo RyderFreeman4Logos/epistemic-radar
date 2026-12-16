@@ -276969,6 +276969,33 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)
 
+## [@JoelDeTeves · 2026-12-16T04:32:33+00:00](<https://x.com/i/status/2133057669963608501>)
+
+<!-- radar-post {"author":{"handle":"JoelDeTeves","id":"1382136217601417222","name":"Joel - coffee/acc"},"kind":"repost","links":["https://t.co/uznUDYoaAR"],"media":[{"duration":11.116,"format":"video/mp4","height":482,"id":"2133056569898352640","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133056569898352640/img/5qQS1NexSkeIgNw-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133056569898352640/vid/avc1/828x482/08-h9ZD6cTkejgZm.mp4","width":828},{"duration":8.5,"format":"video/mp4","height":482,"id":"2133056586990092289","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133056586990092289/img/h55p6h4jOJ5bt46Q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133056586990092289/vid/avc1/942x482/OU5MYSynigfT7Pmi.mp4","width":942}],"post_id":"2133057669963608501","post_url":"https://x.com/i/status/2133057669963608501","posted_at":"2026-12-16T04:32:33+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> DeepSeek-4.1-Flash-1214
+>
+> vs
+>
+> Qwen4-35B-A3B-QAT-HAWQ + @0xBakeer HC-Cascade-v4.0
+>
+> Which one do you think did the best job? https://t.co/uznUDYoaAR
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/uznUDYoaAR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133056569898352640/img/5qQS1NexSkeIgNw-.jpg>)](<https://video.twimg.com/amplify_video/2133056569898352640/vid/avc1/828x482/08-h9ZD6cTkejgZm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133056569898352640/vid/avc1/828x482/08-h9ZD6cTkejgZm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133056569898352640/img/5qQS1NexSkeIgNw-.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2133056586990092289/img/h55p6h4jOJ5bt46Q.jpg>)](<https://video.twimg.com/amplify_video/2133056586990092289/vid/avc1/942x482/OU5MYSynigfT7Pmi.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133056586990092289/vid/avc1/942x482/OU5MYSynigfT7Pmi.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133056586990092289/img/h55p6h4jOJ5bt46Q.jpg>)
+
 ## [@AlexKrusz · 2026-12-16T04:59:26+00:00](<https://x.com/i/status/2133064436986605820>)
 
 <!-- radar-post {"author":{"handle":"AlexKrusz","id":"359242457","name":"Alex Krusz"},"kind":"repost","links":["https://t.co/RgY0dW14f7"],"media":[{"alt_text":"Welcome to 2027,\nfrom the hit cautionary tale\nAI 2027\nThis is the year humanity builds It, from the hit cautionary tale IF ANYONE BUILDS IT, EVERYONE DIES","height":1800,"id":"2133064256258187264","type":"photo","url":"https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg","width":1600}],"post_id":"2133064436986605820","post_url":"https://x.com/i/status/2133064436986605820","posted_at":"2026-12-16T04:59:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133040744634159321","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
