@@ -275894,6 +275894,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnFV6dbYAATipG?format=jpg&amp;name=orig>)
 
+## [@MySoloCrew · 2026-12-15T21:58:51+00:00](<https://x.com/i/status/2132958594060431520>)
+
+<!-- radar-post {"author":{"handle":"MySoloCrew","id":"14519161","name":"solocrew"},"kind":"repost","post_id":"2132958594060431520","post_url":"https://x.com/i/status/2132958594060431520","posted_at":"2026-12-15T21:58:51+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132940783993172469","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @VenelinVidenov I can’t decide if I want @Blackwellboy to be dunking on tensor fold or making recipes 😂
+
+**Reply to** · <https://x.com/i/status/2132940783993172469> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@fdrmg · 2026-12-15T22:05:29+00:00](<https://x.com/i/status/2132960262420681117>)
+
+<!-- radar-post {"author":{"handle":"fdrmg","id":"840198673","name":"Frodo The Gaud"},"kind":"repost","post_id":"2132960262420681117","post_url":"https://x.com/i/status/2132960262420681117","posted_at":"2026-12-15T22:05:29+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Yes, the new champion on single Spark. Nothing else comes close in my tests, both standard benches and my own work - eg coding + household agentic. Blazing fast: extreme prefill and gen, quality on par with best results so far in every category- so the speed is NOT at the expense of quality, as is frequently the case.&#32;
+>
+> Kudos to all contributors and committers @Blackwellboy and @RobertJALA!
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@RickRossTN · 2026-12-15T22:05:42+00:00](<https://x.com/i/status/2132960316862456295>)
+
+<!-- radar-post {"author":{"handle":"RickRossTN","id":"233071090","name":"Rick Ross"},"kind":"repost","post_id":"2132960316862456295","post_url":"https://x.com/i/status/2132960316862456295","posted_at":"2026-12-15T22:05:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132875788433449435","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @AldriseAI It's fast and unconstrained. Handles sensitive political and social topics that would normally be refused, and it writes in voices the stock model cannot. Outperforms anything I expected from a single Spark. Congrats to you and @AldriseAI
+
+**Reply to** · <https://x.com/i/status/2132875788433449435> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@Tim_Hua_ · 2026-12-15T22:11:36+00:00](<https://x.com/i/status/2132961800484536559>)
 
 <!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/7GnUoCgWmv"],"media":[{"height":1125,"id":"2132908839334998016","type":"photo","url":"https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg","width":2000}],"post_id":"2132923291665056175","post_url":"https://x.com/i/status/2132923291665056175","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/zptxsJAv2P","https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&s=20"],"media":[{"height":1280,"id":"2132908694258237441","type":"photo","url":"https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg","width":2400}],"post_id":"2132923289333113006","post_url":"https://x.com/i/status/2132923289333113006","posted_at":"2026-12-15T19:38:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2014488307380736394","reply_context":"archived","reply_to":"https://x.com/i/status/2132923286137020797"},"reply_to":"https://x.com/i/status/2132923289333113006"},"reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -276052,6 +276085,93 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZfS8uDaIAA8avt?format=jpg&amp;name=orig>)
+
+## [@ViC305 · 2026-12-15T23:29:26+00:00](<https://x.com/i/status/2132981387997384985>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":21.5,"format":"video/mp4","height":1350,"id":"2132981338441748480","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4","width":1080}],"post_id":"2132981387997384985","post_url":"https://x.com/i/status/2132981387997384985","posted_at":"2026-12-15T23:29:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","media":[{"height":1785,"id":"2132936863065509888","type":"photo","url":"https://pbs.twimg.com/media/HZm2xrNbEAAwMAn.jpg","width":2048}],"post_id":"2132946751778955542","post_url":"https://x.com/i/status/2132946751778955542","posted_at":"2026-12-15T21:11:48+00:00"},"quotes":"https://x.com/i/status/2132946751778955542","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> True score is 44 not 41! That’s GPT-6.3 Astra’s estimated Intelligence Index score for DeepSeek V4.1 Flash 1214.
+>
+> Putting it ahead of Qwen4 Max, GLM-5.4 Max, Muse Ember 1.1 Max, Step 5 and Claude Haiku 5.5 Max.
+>
+> Right where I expected it. Here’s why 👇
+>
+> I had Astra reconstruct @ArtificialAnlys’ published score using their own methodology.
+>
+> 40.64 → 41 ✅
+>
+> Then I asked it to change just TWO results using @deepseek_ai’s official README.
+>
+> Terminal-Bench 4.1
+> 53.0% → 61.1% (+0.81 index points)
+>
+> Terminal-Bench-Science
+> 30.5% → 46.5% (+2.40 index points)
+>
+> Same weighting. Seven other benchmarks untouched.
+>
+> 43.85 → 44.
+>
+> Now here's what really bothers me.
+>
+> ~41% of AA’s Terminal-Bench-Science attempts exhausted the ENTIRE 1M token context window without compaction.
+>
+> DeepSeek used Claude Code, which supports context compaction. AA used mini-swe-agent without it.
+>
+> A 1M context window doesn't mean every task can be completed within 1M tokens.
+>
+> And since the harnesses differ, we can't isolate exactly how much compaction contributed.
+>
+> So @ArtificialAnlys, let's settle this.
+>
+> Same 70 tasks. Same harness. Same time and token budgets.
+>
+> Run it with compaction ON and OFF.
+>
+> How many of those failed attempts turn into successful ones?
+>
+> That's the benchmark I want to see.
+
+**Quote** · <https://x.com/i/status/2132946751778955542>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)
+
+### [@ArtificialAnlys · 2026-12-15T21:11:48+00:00](<https://x.com/i/status/2132946751778955542>) · Quoted by [@ViC305](<https://x.com/i/status/2132981387997384985>)
+
+<!-- radar-text quote_post.text -->
+> DeepSeek V4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index, the #2 open weights model behind Kimi K3.1 Pro
+>
+> @deepseek_ai has released DeepSeek V4.1 Flash 1214, the second update to DeepSeek V4.1 Flash, at the same price. It scores 41, up from the October release's 32, and almost all of the gain comes from agentic tasks.
+>
+> Key results:
+> ➤ Agentic coding and science drive the gain despite hitting context limits: Terminal-Bench 4.1 score increases from 32% to 53% and Terminal-Bench-Science from 13% to 30%. The Terminal-Bench-Science score is affected by the model's context window: we run it using the mini-swe-agent harness, which has no context compaction, and ~41% of attempts ran out of the 1M token context window. DeepSeek reports 46.5% using Claude Code, which compacts long conversations.
+>
+> ➤ Cost per Task rises 43% at unchanged prices: DeepSeek V4.1 Flash 1214 costs $0.86 per Intelligence Index task, up from $0.60 for the October release. This is driven by higher output token usage (208k vs 139k per task) and more input tokens resent each turn. It remains about 4x cheaper per task than Kimi K3.1 Pro ($3.68).
+>
+> ➤ Gains on other evaluations are smaller: AA-Briefcase Elo rises 65 points to 1636, AutomationBench-AA from 67% to 73%, GDP PDF all-pass from 17% to 23% and HLE Diamond from 25% to 33%. FrontierCode-AA is flat at 28%.
+>
+> ➤ Personality is similar: on AA-PersonalityBench, the October release is still its closest match among all models. The new model is slightly more direct and produces less slop.
+>
+> Additional model details:
+> ➤ Reasoning effort: Max, high and low, plus a non-reasoning mode. Low is new in this release. All scores in this post are at max but we will be publishing results for other reasoning variants soon
+> ➤ Context window: 1M tokens
+> ➤ Pricing: On the first-party API, $0.30 per 1M input tokens and $1.20 per 1M output tokens, unchanged from the October release. Cache hits are $0.006 per 1M tokens
+> ➤ Size: 552B total parameters (16B active)
+> ➤ License: MIT
+> ➤ Providers: Available through DeepSeek's first-party API and a range of third-party providers. The weights are available via @huggingface
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
