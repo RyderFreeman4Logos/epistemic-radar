@@ -276602,6 +276602,27 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@blakeyoh · 2026-12-16T03:21:01+00:00](<https://x.com/i/status/2133039669998686694>)
+
+<!-- radar-post {"author":{"handle":"blakeyoh","id":"1912691962127282176","name":"kxb"},"kind":"repost","links":["https://t.co/8lXjiECyBM"],"media":[{"height":976,"id":"2133038792651018240","type":"photo","url":"https://pbs.twimg.com/media/HZoTewgXkAA0bKV.jpg","width":1154}],"post_id":"2133039669998686694","post_url":"https://x.com/i/status/2133039669998686694","posted_at":"2026-12-16T03:21:01+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> Finally had the courage to take Infinitary from @kunchenguid for a spin tonight!&#32;
+>
+> Working on some edits to a video and the speaking page on my website.&#32;
+>
+> Pretty easy to use, and working with a first mate seems to modestly reduce the cognitive demand, which I appreciate! https://t.co/8lXjiECyBM
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/8lXjiECyBM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoTewgXkAA0bKV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoTewgXkAA0bKV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoTewgXkAA0bKV?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
