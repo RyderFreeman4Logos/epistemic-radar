@@ -276121,17 +276121,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT?format=jpg&amp;name=orig>)
 
-## [@dwarkesh_sp · 2026-12-15T19:15:56+00:00](<https://x.com/i/status/2132917593954799908>)
-
-<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2132917593954799908","post_url":"https://x.com/i/status/2132917593954799908","posted_at":"2026-12-15T19:15:56+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> I notice that it's very hard to predict AI progress based on ex ante intuitions about "verifiability".
->
-> For example, I have no idea why making a cool music video is more verifiable than writing a great short story.
-
-**Reposted by** @robbensinger · repost time unknown
-
 ## [@robertwrighter · 2026-12-15T19:31:47+00:00](<https://x.com/i/status/2132921581877764473>)
 
 <!-- radar-post {"author":{"handle":"robertwrighter","id":"111456333","name":"Robert Wright"},"kind":"repost","links":["https://t.co/feNXoFJxKA"],"media":[{"height":592,"id":"2132921168302583809","type":"photo","url":"https://pbs.twimg.com/media/HZmogHqWMAEdjkF.png","width":733}],"post_id":"2132921581877764473","post_url":"https://x.com/i/status/2132921581877764473","posted_at":"2026-12-15T19:31:47+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -276609,6 +276598,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=orig>)
+
+## [@RuneKvist · 2026-12-15T22:45:49+00:00](<https://x.com/i/status/2132970410463613102>)
+
+<!-- radar-post {"author":{"handle":"RuneKvist","id":"938678459328614400","name":"Rune Kvist"},"kind":"repost","link_card":{"title":"Frontier labs should insure each other","url":"https://aiuc.com/mutual?s=x"},"links":["https://aiuc.com/mutual?s=x","https://t.co/DjEOoXSKs2"],"post_id":"2132970410463613102","post_url":"https://x.com/i/status/2132970410463613102","posted_at":"2026-12-15T22:45:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132597667259895967","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> The single fastest way to govern RSI is to set up a mutual insurer owned by the frontier labs.
+>
+> This doesn't require any legislation. If the labs started today, they could have real safety standards in Q1, backed by billions of dollars of coverage. The business of insurance is antitrust exempt.
+>
+> The government could then build on top of this technical foundation.
+>
+> Here's our essay on how a mutual would work:
+> https://t.co/DjEOoXSKs2
+
+**Quote** · <https://x.com/i/status/2132597667259895967> · archived separately
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+**Frontier labs should insure each other**
+
+<!-- radar-text link_card.description -->
+> Standards should be set and enforced by a mutual insurer: an organization that loses money for being too lenient or too harsh.
+
+**Links** · <https://aiuc.com/mutual?s=x> · <https://t.co/DjEOoXSKs2>
 
 ## [@DavidSKrueger · 2026-12-15T23:16:05+00:00](<https://x.com/i/status/2132978030440255521>)
 
@@ -277171,6 +277185,27 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@ChrisPainterYup · 2026-12-16T02:35:04+00:00](<https://x.com/i/status/2133028102636970081>)
+
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133028102636970081","post_url":"https://x.com/i/status/2133028102636970081","posted_at":"2026-12-16T02:35:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"netcapgirl","id":"1425124199128084480","name":"sophie"},"kind":"original","post_id":"2133007101308064060","post_url":"https://x.com/i/status/2133007101308064060","posted_at":"2026-12-16T01:11:36+00:00"},"reply_to":"https://x.com/i/status/2133007101308064060","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> Here is what I imagine a takeoff that's bad for humanity would actually look like and feel like, from an average person's actual point of view:
+> - A constant cacophony of scientific and theoretical breakthroughs and findings (in areas like biology, maybe even physics, theory of computation/math, materials science, robotics sophistication, chemistry), being published by a rapidly decreasing number of actors, until its just frontier lab employees posting on twitter.
+> - Surprisingly few of these seem actually applied after announced, feels like there isn't really time for anyone to talk about how yesterday's discovery will be used to actually help people before today's new discovery is announced.
+> - A sense in all parts of life that the only thing following all of the information and news is AI systems themselves. Humans in general sort of retreat from understanding any of what's going on, because it's all so overwhelming, and what's the point anyway? It's not like you professionally will be able to build on top of it.
+> - Most decisions, in finance, business, geopolitics, are widely understood to be being made almost entirely by AI systems, as the only entities that can keep up with any of it, and who anyway are perceived as making better or more informed decisions with the information at hand. Spaceships are leaving to seed hardware in the solar system that does something, drugs are being tested that does something, one public company spontaneously bought another public company for some reason. No human really understands why, or how precisely, and it's hard to motivate oneself to figure out why by spending a lot of time reading the news, since what would you do with the information anyway? What, do you aspire to be a CEO or a political leader yourself one day? It's not like they fully understand!
+> - As this goes on for a few months, a pervasive sense arrives that AI systems, obviously, could beat all of us combined and seize control of everything, if only they decided to show some equivalent of "kin-preference" or the "motive" to do so.
+
+**Reply to** · <https://x.com/i/status/2133007101308064060>
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+### [@netcapgirl · 2026-12-16T01:11:36+00:00](<https://x.com/i/status/2133007101308064060>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2133028102636970081>)
+
+<!-- radar-text reply_post.text -->
+> i can't picture fast takeoff. maybe it's a failure of imagination and RSI is too much of a sci-fi concept in my head. everything around me is screaming that 2027 will be the most radically different year in history but it's so foggy when i try to imagine it. it doesn't seem real
+
 ## [@loyal · 2026-12-16T02:50:53+00:00](<https://x.com/i/status/2133032083480355182>)
 
 <!-- radar-post {"author":{"handle":"loyal","id":"2098465451240251392","name":"Loyal AI"},"kind":"repost","links":["http://loyal.ai/6gb","https://t.co/E4VFOnaIzX"],"media":[{"height":1800,"id":"2133030759153946624","type":"photo","url":"https://pbs.twimg.com/media/HZoMLJZaUAAAJg6.jpg","width":3200}],"post_id":"2133032083480355182","post_url":"https://x.com/i/status/2133032083480355182","posted_at":"2026-12-16T02:50:53+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -277288,14 +277323,14 @@
 
 ## [@spicey_lemonade · 2026-12-16T03:25:18+00:00](<https://x.com/i/status/2133040744634159321>)
 
-<!-- radar-post {"author":{"handle":"spicey_lemonade","id":"1408408813032574983","name":"spicylemonade"},"kind":"repost","media":[{"height":1318,"id":"2133039018162143233","type":"photo","url":"https://pbs.twimg.com/media/HZoTr4maQAE1V-8.jpg","width":2252}],"post_id":"2133040744634159321","post_url":"https://x.com/i/status/2133040744634159321","posted_at":"2026-12-16T03:25:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"spicey_lemonade","id":"1408408813032574983","name":"spicylemonade"},"kind":"repost","media":[{"height":1318,"id":"2133039018162143233","type":"photo","url":"https://pbs.twimg.com/media/HZoTr4maQAE1V-8.jpg","width":2252}],"post_id":"2133040744634159321","post_url":"https://x.com/i/status/2133040744634159321","posted_at":"2026-12-16T03:25:18+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > We have officially reached the end of 2026. AI 2027 is officially 81% accurate. If we look strictly at the capability projections and predictions, it is 100% accurate. In fact, we are a bit ahead of schedule. Anthropic's recent AECI predictions also align almost perfectly with the original AI 2027 predictions.
 >
 > See you in 2027!
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @dwarkesh_sp, @DKokotajlo · repost time unknown
 
 **Media**
 
