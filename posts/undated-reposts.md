@@ -276350,12 +276350,12 @@
 
 ## [@AI__Alex · 2026-12-16T01:28:13+00:00](<https://x.com/i/status/2133011281976459641>)
 
-<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"reply","post_id":"2133002531492225092","post_url":"https://x.com/i/status/2133002531492225092","posted_at":"2026-12-16T00:53:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133002061365362792"},"reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy https://t.co/Chxk5PZiZ9
 
-**Reply to** · <https://x.com/i/status/2133002531492225092> · link only
+**Reply to** · <https://x.com/i/status/2133002531492225092>
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -276366,6 +276366,13 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
+
+### [@Blackwellboy · 2026-12-16T00:53:27+00:00](<https://x.com/i/status/2133002531492225092>) · Reply context for [@AI__Alex](<https://x.com/i/status/2133011281976459641>)
+
+<!-- radar-text reply_post.text -->
+> @AI__Alex lmao, a true master baiter i am. XD  thankyou for the kind words.
+
+**Reply to** · <https://x.com/i/status/2133002061365362792> · link only
 
 ## [@MagicLizi · 2026-12-16T02:59:13+00:00](<https://x.com/i/status/2133034181924196817>)
 
