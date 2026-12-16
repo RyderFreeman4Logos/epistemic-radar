@@ -163456,7 +163456,7 @@
 
 ## [@OpenAI · 2026-11-04T23:13:27+00:00](<https://x.com/i/status/2118119463161905362>)
 
-<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119459772862490","post_url":"https://x.com/i/status/2118119459772862490","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118119458149634360"},"reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119459772862490","post_url":"https://x.com/i/status/2118119459772862490","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119458149634360","post_url":"https://x.com/i/status/2118119458149634360","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","media":[{"height":2160,"id":"2118117537003278337","type":"photo","url":"https://pbs.twimg.com/media/HWUQrXmbEAESJAJ.png","width":3840}],"post_id":"2118119454681006460","post_url":"https://x.com/i/status/2118119454681006460","posted_at":"2026-11-04T23:13:25+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2118119451401048497"},"reply_to":"https://x.com/i/status/2118119454681006460"},"reply_to":"https://x.com/i/status/2118119458149634360"},"reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Our goal is to help defenders find and fix vulnerabilities before attackers can use them. We’re working with Linux maintainers and Patch the Planet partners on reports and patches.
@@ -163492,7 +163492,31 @@
 >
 > This demonstrates the relative efficacy of using AI models for securing software—defenders should proactively analyze software to make cyber attacks cost-prohibitive.
 
-**Reply to** · <https://x.com/i/status/2118119458149634360> · link only
+**Reply to** · <https://x.com/i/status/2118119458149634360>
+
+##### [@OpenAI · 2026-11-04T23:13:26+00:00](<https://x.com/i/status/2118119458149634360>) · Reply context for [@OpenAI](<https://x.com/i/status/2118119459772862490>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> The run reproduced 1,724 vulnerabilities. It produced proofs of concept for 291 information leaks and working exploits for 948 distinct local privilege escalation vulnerabilities.
+>
+> Those exploits worked on a stock Linux desktop configuration with standard security protections enabled.
+
+**Reply to** · <https://x.com/i/status/2118119454681006460>
+
+###### [@OpenAI · 2026-11-04T23:13:25+00:00](<https://x.com/i/status/2118119454681006460>) · Reply context for [@OpenAI](<https://x.com/i/status/2118119458149634360>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> The pipeline finds security-relevant code, scans for vulnerabilities, reproduces them in isolated environments, tests whether they can be exploited, and generates candidate patches.
+>
+> Human researchers review the results before reporting vulnerabilities and propose fixes to maintainers.
+
+**Reply to** · <https://x.com/i/status/2118119451401048497> · shown elsewhere
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWUQrXmbEAESJAJ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWUQrXmbEAESJAJ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWUQrXmbEAESJAJ?format=png&amp;name=orig>)
 
 ## [@Tz_2022 · 2026-11-04T23:15:23+00:00](<https://x.com/i/status/2118119948065321251>)
 
@@ -242053,7 +242077,7 @@
 
 ## [@daibond_alpha · 2026-12-02T16:30:00+00:00](<https://x.com/i/status/2128164793517588719>)
 
-<!-- radar-post {"author":{"handle":"daibond_alpha","id":"870035202","name":"Bo Dai"},"kind":"repost","media":[{"height":910,"id":"2127923786809028608","type":"photo","url":"https://pbs.twimg.com/media/HYfnaO3bMAAEICb.jpg","width":1770}],"post_id":"2128164793517588719","post_url":"https://x.com/i/status/2128164793517588719","posted_at":"2026-12-02T16:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"daibond_alpha","id":"870035202","name":"Bo Dai"},"kind":"repost","media":[{"height":910,"id":"2127923786809028608","type":"photo","url":"https://pbs.twimg.com/media/HYfnaO3bMAAEICb.jpg","width":1770}],"post_id":"2128164793517588719","post_url":"https://x.com/i/status/2128164793517588719","posted_at":"2026-12-02T16:30:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"daibond_alpha","id":"870035202","name":"Bo Dai"},"kind":"original","links":["https://stacx-lab.github.io/blog/what-is-ssl-learning/","https://stacx-lab.github.io/blog/what-should-rl-represent/","https://t.co/2ntV2ys6BN","https://t.co/zJHvGNwOeM"],"media":[{"height":1768,"id":"2127923366397124608","type":"photo","url":"https://pbs.twimg.com/media/HYfnBwtaoAAU84Y.png","width":2316}],"post_id":"2128164792863277436","post_url":"https://x.com/i/status/2128164792863277436","posted_at":"2026-12-02T16:30:00+00:00"},"reply_to":"https://x.com/i/status/2128164792863277436","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > 2/5 Part I (SSL). The spectral view unifies the messy zoo of modern SSL (SimCLR, BYOL, DINO, MAE, JEPA, diffusion, GPT, and so on). Underneath, they all approximate one object—the SVD of PMI between two views (x, x′):
@@ -242067,6 +242091,8 @@
 > - Resolves puzzles (batch-size bias, diffusion vs. DAE, MAE readout)
 > - Derives new algorithms systematically (Unbiased VICReg, generalized power iteration)
 
+**Reply to** · <https://x.com/i/status/2128164792863277436>
+
 **Reposted by** @TaNGSoFT · repost time unknown
 
 **Media**
@@ -242074,6 +242100,24 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb?format=jpg&amp;name=orig>)
+
+### [@daibond_alpha · 2026-12-02T16:30:00+00:00](<https://x.com/i/status/2128164792863277436>) · Reply context for [@daibond_alpha](<https://x.com/i/status/2128164793517588719>)
+
+<!-- radar-text reply_post.text -->
+> 1/5 What representation does RL actually need? And what is self-supervised learning really learning?
+>
+> We started from RL representations in 2022. Four years later, the picture is clear: SSL learns the spectral decomposition of PMI, and RL needs the exact same decomposition of its dynamics—turning a world model into a linear basis for control. 🧵
+>
+> Part I (SSL): https://t.co/2ntV2ys6BN
+> Part II (RL): https://t.co/zJHvGNwOeM
+
+**Links** · <https://stacx-lab.github.io/blog/what-is-ssl-learning/> · <https://stacx-lab.github.io/blog/what-should-rl-represent/> · <https://t.co/2ntV2ys6BN> · <https://t.co/zJHvGNwOeM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYfnBwtaoAAU84Y?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYfnBwtaoAAU84Y.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYfnBwtaoAAU84Y?format=png&amp;name=orig>)
 
 ## [@ericjmichaud_ · 2026-12-02T16:37:29+00:00](<https://x.com/i/status/2128166677133377652>)
 
