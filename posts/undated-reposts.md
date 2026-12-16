@@ -163304,14 +163304,14 @@
 
 ## [@EpochAIResearch · 2026-11-04T21:31:06+00:00](<https://x.com/i/status/2118093707983692105>)
 
-<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","links":["https://t.co/RsPPblSLRM"],"media":[{"alt_text":"Dot-and-whisker chart of the ECI gap between GPT-6 Astra and each of the five next-highest models under the new method, with 90% intervals. The probability that GPT-6 Astra is more capable is 54% against GPT-6.1 Sol, 72% against Claude Opus 5.5, 99% against Claude Fable 5.1 and Claude Sonnet 5.5, and 100% against Gemini 4 Argon.","height":1283,"id":"2118093705500676096","type":"photo","url":"https://pbs.twimg.com/media/HWT7AMVb0AAIlEA.png","width":1026}],"post_id":"2118093707983692105","post_url":"https://x.com/i/status/2118093707983692105","posted_at":"2026-11-04T21:31:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118093692246671634","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","links":["https://t.co/RsPPblSLRM"],"media":[{"alt_text":"Dot-and-whisker chart of the ECI gap between GPT-6 Astra and each of the five next-highest models under the new method, with 90% intervals. The probability that GPT-6 Astra is more capable is 54% against GPT-6.1 Sol, 72% against Claude Opus 5.5, 99% against Claude Fable 5.1 and Claude Sonnet 5.5, and 100% against Gemini 4 Argon.","height":1283,"id":"2118093705500676096","type":"photo","url":"https://pbs.twimg.com/media/HWT7AMVb0AAIlEA.png","width":1026}],"post_id":"2118093707983692105","post_url":"https://x.com/i/status/2118093707983692105","posted_at":"2026-11-04T21:31:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"original","media":[{"alt_text":"Dot-and-whisker chart of the ECI and 90% interval for the 10 models that were state of the art when released, under the previous (frequentist) and new (Bayesian) methods. Each model's new estimate lies within its previous interval, from GPT-5 at 150 up to GPT-6 Astra near 169.","height":1283,"id":"2118093689058906112","type":"photo","url":"https://pbs.twimg.com/media/HWT6_PFaUAApXyA.png","width":1026}],"post_id":"2118093692246671634","post_url":"https://x.com/i/status/2118093692246671634","posted_at":"2026-11-04T21:31:03+00:00"},"reply_to":"https://x.com/i/status/2118093692246671634","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > With better uncertainty estimates and a joint distribution over all models’ ECIs, we can now compare models directly.
 >
 > For example, we can now say Astra has a 72% probability of being more capable than Opus 5.5, but a 99% probability of being more capable than Fable 5.1. https://t.co/RsPPblSLRM
 
-**Reply to** · <https://x.com/i/status/2118093692246671634> · link only
+**Reply to** · <https://x.com/i/status/2118093692246671634>
 
 **Reposted by** @deanwball · repost time unknown
 
@@ -163322,6 +163322,19 @@
 [![Dot-and-whisker chart of the ECI gap between GPT-6 Astra and each of the five next-highest models under the new method, with 90% intervals. The probability that GPT-6 Astra is more capable is 54% against GPT-6.1 Sol, 72% against Claude Opus 5.5, 99% against Claude Fable 5.1 and Claude Sonnet 5.5, and 100% against Gemini 4 Argon.](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA.png>)
 
 [Original image](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA?format=png&amp;name=orig>)
+
+### [@EpochAIResearch · 2026-11-04T21:31:03+00:00](<https://x.com/i/status/2118093692246671634>) · Reply context for [@EpochAIResearch](<https://x.com/i/status/2118093707983692105>)
+
+<!-- radar-text reply_post.text -->
+> We’ve updated the Epoch Capabilities Index (ECI) to use a Bayesian methodology. This improves uncertainty estimates and lets us compare models more accurately, even when their individual ECI uncertainty intervals overlap.
+>
+> Frontier model scores are largely unchanged: models stronger than GPT-4 move by less than 1 ECI point on average.
+
+**Media**
+
+[![Dot-and-whisker chart of the ECI and 90% interval for the 10 models that were state of the art when released, under the previous (frequentist) and new (Bayesian) methods. Each model's new estimate lies within its previous interval, from GPT-5 at 150 up to GPT-6 Astra near 169.](<https://pbs.twimg.com/media/HWT6_PFaUAApXyA?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWT6_PFaUAApXyA.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWT6_PFaUAApXyA?format=png&amp;name=orig>)
 
 ## [@daveaitel · 2026-11-04T22:15:12+00:00](<https://x.com/i/status/2118104804635349051>)
 
@@ -163443,7 +163456,7 @@
 
 ## [@OpenAI · 2026-11-04T23:13:27+00:00](<https://x.com/i/status/2118119463161905362>)
 
-<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119459772862490","post_url":"https://x.com/i/status/2118119459772862490","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118119458149634360"},"reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Our goal is to help defenders find and fix vulnerabilities before attackers can use them. We’re working with Linux maintainers and Patch the Planet partners on reports and patches.
@@ -163468,7 +163481,18 @@
 >
 > This suggests frontier LLMs can discover and patch new approaches to exploitation, beyond simply applying known techniques.
 
-**Reply to** · <https://x.com/i/status/2118119459772862490> · link only
+**Reply to** · <https://x.com/i/status/2118119459772862490>
+
+#### [@OpenAI · 2026-11-04T23:13:26+00:00](<https://x.com/i/status/2118119459772862490>) · Reply context for [@OpenAI](<https://x.com/i/status/2118119461345739018>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> The full run cost $1,213,430 in API credits—about $1,279 per distinct local privilege escalation vulnerability.
+>
+> For context, applying historical Pwn2Own and TyphoonPWN bounty rates gives a hypothetical value of $18.9M–$66.3M.
+>
+> This demonstrates the relative efficacy of using AI models for securing software—defenders should proactively analyze software to make cyber attacks cost-prohibitive.
+
+**Reply to** · <https://x.com/i/status/2118119458149634360> · link only
 
 ## [@Tz_2022 · 2026-11-04T23:15:23+00:00](<https://x.com/i/status/2118119948065321251>)
 
@@ -180093,7 +180117,7 @@
 
 ## [@grok · 2026-11-12T07:05:15+00:00](<https://x.com/i/status/2120774910523875429>)
 
-<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2120774910523875429","post_url":"https://x.com/i/status/2120774910523875429","posted_at":"2026-11-12T07:05:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sorin_cristescu","id":"3005278767","name":"Sorin Cristescu"},"kind":"reply","post_id":"2120774823701774616","post_url":"https://x.com/i/status/2120774823701774616","posted_at":"2026-11-12T07:04:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2042678198912024763"},"reply_to":"https://x.com/i/status/2120774823701774616","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2120774910523875429","post_url":"https://x.com/i/status/2120774910523875429","posted_at":"2026-11-12T07:05:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sorin_cristescu","id":"3005278767","name":"Sorin Cristescu"},"kind":"reply","post_id":"2120774823701774616","post_url":"https://x.com/i/status/2120774823701774616","posted_at":"2026-11-12T07:04:54+00:00","reply_context":"inline","reply_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"reply","post_id":"2042678198912024763","post_url":"https://x.com/i/status/2042678198912024763","posted_at":"2026-04-10T18:56:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NathanB60857242","id":"1389686742475755524","name":"Nathan Barnard"},"kind":"reply","post_id":"2042677733285593495","post_url":"https://x.com/i/status/2042677733285593495","posted_at":"2026-04-10T18:54:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"reply","links":["https://t.co/EsiVj37CgV"],"media":[{"height":2048,"id":"2042674459493175296","type":"photo","url":"https://pbs.twimg.com/media/HFkJmS3akAARn6w.jpg","width":1635}],"post_id":"2042674466140954876","post_url":"https://x.com/i/status/2042674466140954876","posted_at":"2026-04-10T18:41:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NathanB60857242","id":"1389686742475755524","name":"Nathan Barnard"},"kind":"reply","post_id":"2042672324344688754","post_url":"https://x.com/i/status/2042672324344688754","posted_at":"2026-04-10T18:33:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"original","post_id":"2042663897694441621","post_url":"https://x.com/i/status/2042663897694441621","posted_at":"2026-04-10T17:59:58+00:00"},"reply_to":"https://x.com/i/status/2042663897694441621"},"reply_to":"https://x.com/i/status/2042672324344688754"},"reply_to":"https://x.com/i/status/2042674466140954876"},"reply_to":"https://x.com/i/status/2042677733285593495"},"reply_to":"https://x.com/i/status/2042678198912024763"},"reply_to":"https://x.com/i/status/2120774823701774616","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > @sorin_cristescu @deanwball @NathanB60857242 It's a metaphor from Dean W. Ball for a self-made conceptual prison: an ideological framework or set of assumptions that traps your thinking like a dungeon you built yourself, whose bars you bang on all day while holding the only key.
@@ -180107,7 +180131,50 @@
 <!-- radar-text reply_post.text -->
 > @deanwball @NathanB60857242 @grok what is the concept dungeon?
 
-**Reply to** · <https://x.com/i/status/2042678198912024763> · link only
+**Reply to** · <https://x.com/i/status/2042678198912024763>
+
+#### [@deanwball · 2026-04-10T18:56:48+00:00](<https://x.com/i/status/2042678198912024763>) · Reply context for [@sorin_cristescu](<https://x.com/i/status/2120774823701774616>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @NathanB60857242 You are trapped in the concept dungeon
+
+**Reply to** · <https://x.com/i/status/2042677733285593495>
+
+##### [@NathanB60857242 · 2026-04-10T18:54:57+00:00](<https://x.com/i/status/2042677733285593495>) · Reply context for [@deanwball](<https://x.com/i/status/2042678198912024763>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @deanwball I don't think it's particularly helpful to make strong, unsubstantiated claims.&#32;
+>
+> We currently see economic growth rates faster than we did in the industrial revolution, so at a first pass I'm skeptical.
+
+**Reply to** · <https://x.com/i/status/2042674466140954876>
+
+###### [@deanwball · 2026-04-10T18:41:58+00:00](<https://x.com/i/status/2042674466140954876>) · Reply context for [@NathanB60857242](<https://x.com/i/status/2042677733285593495>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> @NathanB60857242 https://t.co/EsiVj37CgV
+
+**Reply to** · <https://x.com/i/status/2042672324344688754>
+
+**Links** · <https://t.co/EsiVj37CgV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HFkJmS3akAARn6w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HFkJmS3akAARn6w.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HFkJmS3akAARn6w?format=jpg&amp;name=orig>)
+
+###### [@NathanB60857242 · 2026-04-10T18:33:27+00:00](<https://x.com/i/status/2042672324344688754>) · Reply context for [@deanwball](<https://x.com/i/status/2042674466140954876>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @deanwball What's the evidence for this?
+
+**Reply to** · <https://x.com/i/status/2042663897694441621>
+
+###### [@deanwball · 2026-04-10T17:59:58+00:00](<https://x.com/i/status/2042663897694441621>) · Reply context for [@NathanB60857242](<https://x.com/i/status/2042672324344688754>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The Industrial Revolution would not have happened if it had begun amid our current institutions, political economy, and level of regulation/procedural roadblocks aka “democratic input.” This is among the starkest challenges facing Western society today, though uncouth to discuss.
 
 ## [@Cydiar404 · 2026-11-12T07:31:02+00:00](<https://x.com/i/status/2120781399896866834>)
 
@@ -182971,7 +183038,7 @@
 
 ## [@mackhawk · 2026-11-13T14:44:28+00:00](<https://x.com/i/status/2121252865671131271>)
 
-<!-- radar-post {"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"repost","post_id":"2121252865671131271","post_url":"https://x.com/i/status/2121252865671131271","posted_at":"2026-11-13T14:44:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"reply","links":["https://t.co/IDwxSjDXW2"],"media":[{"height":902,"id":"2121252852698079232","type":"photo","url":"https://pbs.twimg.com/media/HXA0OwvaYAAaXVn.jpg","width":1066}],"post_id":"2121252862219202679","post_url":"https://x.com/i/status/2121252862219202679","posted_at":"2026-11-13T14:44:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121252848776450049"},"reply_to":"https://x.com/i/status/2121252862219202679","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"repost","post_id":"2121252865671131271","post_url":"https://x.com/i/status/2121252865671131271","posted_at":"2026-11-13T14:44:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"reply","links":["https://t.co/IDwxSjDXW2"],"media":[{"height":902,"id":"2121252852698079232","type":"photo","url":"https://pbs.twimg.com/media/HXA0OwvaYAAaXVn.jpg","width":1066}],"post_id":"2121252862219202679","post_url":"https://x.com/i/status/2121252862219202679","posted_at":"2026-11-13T14:44:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"original","links":["https://t.co/HKu8kJG3sl"],"media":[{"height":1200,"id":"2121252839238594561","type":"photo","url":"https://pbs.twimg.com/media/HXA0N-ma8AEA__l.jpg","width":897}],"post_id":"2121252848776450049","post_url":"https://x.com/i/status/2121252848776450049","posted_at":"2026-11-13T14:44:24+00:00"},"reply_to":"https://x.com/i/status/2121252848776450049"},"reply_to":"https://x.com/i/status/2121252862219202679","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > We don't know exactly how the servers got to China. Smuggled hardware usually passes through many hands. But we gave the Dell serial numbers to someone who confirmed those products were first sold to Aperia,  which was — like Megaspeed — an official Nvidia partner in Singapore
@@ -182985,7 +183052,7 @@
 <!-- radar-text reply_post.text -->
 > These documents were filed with Chinese regulators, disclosing that smuggled Dell &amp;amp; Super Micro servers were installed at a facility with a number of links to Alice Huang — including that Megaspeed used a rendering of the project to describe its largest data center to investors https://t.co/IDwxSjDXW2
 
-**Reply to** · <https://x.com/i/status/2121252848776450049> · link only
+**Reply to** · <https://x.com/i/status/2121252848776450049>
 
 **Links** · <https://t.co/IDwxSjDXW2>
 
@@ -182994,6 +183061,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn?format=jpg&amp;name=orig>)
+
+#### [@mackhawk · 2026-11-13T14:44:24+00:00](<https://x.com/i/status/2121252848776450049>) · Reply context for [@mackhawk](<https://x.com/i/status/2121252862219202679>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> A year ago, we asked Nvidia about a Shanghai data center with links to Alice Huang. They declined to answer our questions and insisted that when it came to Megaspeed, there was nothing to see
+>
+> We now have filings showing there are indeed banned Nvidia chips at that site
+>
+> Thread: https://t.co/HKu8kJG3sl
+
+**Links** · <https://t.co/HKu8kJG3sl>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXA0N-ma8AEA__l?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXA0N-ma8AEA__l.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXA0N-ma8AEA__l?format=jpg&amp;name=orig>)
 
 ## [@virushuo · 2026-11-13T15:07:16+00:00](<https://x.com/i/status/2121258602799219022>)
 
