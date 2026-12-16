@@ -276851,6 +276851,87 @@
 <!-- radar-text reply_post.text -->
 > the NYT article about fully online college is the extreme case but I’ve done a lot of AI proofing best practices for my in person classes and now that grades are in I’ll just say that this semester, and really the last couple of weeks, has been radicalizing
 
+## [@dnncha · 2026-12-16T00:36:56+00:00](<https://x.com/i/status/2132998376312435165>)
+
+<!-- radar-post {"author":{"handle":"dnncha","id":"18150286","name":"Donncha"},"kind":"repost","links":["https://bunsen.science/audits/watson-2021-treg-lactic-acid-seahorse-duplication/","https://t.co/AtNNuSQHXF","https://t.co/OfbswRozlA","https://x.com/dnncha/status/2132997511040155989"],"media":[{"height":756,"id":"2132998362882285568","type":"photo","url":"https://pbs.twimg.com/media/HZnutb4WoAAkMyn.jpg","width":1344}],"post_id":"2132998376312435165","post_url":"https://x.com/i/status/2132998376312435165","posted_at":"2026-12-16T00:36:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dnncha","id":"18150286","name":"Donncha"},"kind":"original","media":[{"height":756,"id":"2132997363253874703","type":"photo","url":"https://pbs.twimg.com/media/HZntzP-XkA8VOXJ.jpg","width":1344}],"post_id":"2132997511040155989","post_url":"https://x.com/i/status/2132997511040155989","posted_at":"2026-12-16T00:33:30+00:00"},"quotes":"https://x.com/i/status/2132997511040155989","reply_context":"inline","reply_post":{"author":{"handle":"dnncha","id":"18150286","name":"Donncha"},"kind":"original","links":["https://t.co/R3Dfwe8uwx"],"media":[{"duration":9,"format":"video/mp4","height":1000,"id":"2132792179793776640","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132792179793776640/img/W1kUAp6PytYqtO08.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132792179793776640/vid/avc1/1000x1000/OKcjw_lmjtRExMpg.mp4","width":1000}],"post_id":"2132792280461500450","post_url":"https://x.com/i/status/2132792280461500450","posted_at":"2026-12-15T10:57:59+00:00"},"reply_to":"https://x.com/i/status/2132792280461500450","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> IMPORTANT UPDATE: Removing the 7 duplicate columns makes the paper's result STRONGER. The paper stands.
+>
+> Senior author Greg Delgoffe (@DelgoffeLab) checked his files within hours, confirmed the honest copy-paste mistake, and is already fixing it with Nature. All 8 other Source Data workbooks in Watson et al. (2021) (including Main Fig. 1d) have 0 duplicates, and removing the 7 repeated columns lowers the LN Tconv vs LN Treg Max ECAR p-value from 6.7e-7 to 2.9e-7 (still ****).
+>
+> Congratulations to @DelgoffeLab and the team on research that holds up under scrutiny, and huge respect for handling this openly and fast.
+>
+> Full breakdown:
+> https://t.co/AtNNuSQHXF
+>
+> Updated Bunsen report:
+> https://t.co/OfbswRozlA
+
+**Reply to** · <https://x.com/i/status/2132792280461500450>
+
+**Quote** · <https://x.com/i/status/2132997511040155989>
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://bunsen.science/audits/watson-2021-treg-lactic-acid-seahorse-duplication/> · <https://t.co/AtNNuSQHXF> · <https://t.co/OfbswRozlA> · <https://x.com/dnncha/status/2132997511040155989>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnutb4WoAAkMyn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnutb4WoAAkMyn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnutb4WoAAkMyn?format=jpg&amp;name=orig>)
+
+### [@dnncha · 2026-12-15T10:57:59+00:00](<https://x.com/i/status/2132792280461500450>) · Reply context for [@dnncha](<https://x.com/i/status/2132998376312435165>)
+
+<!-- radar-text reply_post.text -->
+> This cancer study in Nature has been cited over 1,200 times.
+>
+> I opened the spreadsheet and found three columns of data for one group of cells.
+>
+> Watch what happens when you line up the first and third.
+>
+> All 20 numbers match. We found seven pairs like this in one figure. https://t.co/R3Dfwe8uwx
+
+**Links** · <https://t.co/R3Dfwe8uwx>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132792179793776640/img/W1kUAp6PytYqtO08.jpg>)](<https://video.twimg.com/amplify_video/2132792179793776640/vid/avc1/1000x1000/OKcjw_lmjtRExMpg.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132792179793776640/vid/avc1/1000x1000/OKcjw_lmjtRExMpg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132792179793776640/img/W1kUAp6PytYqtO08.jpg>)
+
+### [@dnncha · 2026-12-16T00:33:30+00:00](<https://x.com/i/status/2132997511040155989>) · Quoted by [@dnncha](<https://x.com/i/status/2132998376312435165>)
+
+<!-- radar-text quote_post.text -->
+> Update on Watson et al. (Nature, 2021), the lactic acid &amp; Treg cancer study:
+>
+> Removing the 7 duplicate columns makes the result STRONGER. The paper stands.
+>
+> Senior author Greg Delgoffe (@DelgoffeLab) checked within hours, owned the error, and is fixing it with Nature.
+>
+> We checked all 9 Source Data files in Watson et al. (2021) (1,296 citations) and re-ran the stats on Extended Data Fig. 1c:
+>
+> • All 8 other workbooks (including Main Fig. 1d) have 0 duplicates.
+> • 5 of the 7 repeated columns were the lowest LN Tconv control wells, so the error pulled the authors' own effect size down (LN Tconv Max ECAR mean: 30.37 published -&gt; 32.24 fixed).
+> • Re-running the paper's two-way ANOVA + Sidak test makes the reported LN Tconv vs LN Treg gap stronger:
+>   - Max ECAR: p = 6.7e-7 -&gt; 2.9e-7 (still ****)
+>   - Delta ECAR: p = 3.9e-7 -&gt; 1.1e-7 (still ****)
+>
+> The core findings (glucose uptake, MCT1/LDH, 13C-lactate tracing, Slc16a1 knockouts) stand solidly and have been independently replicated.
+>
+> Congratulations to Greg Delgoffe (@DelgoffeLab) and the team on research that holds up under scrutiny, and huge respect for handling an honest copy-paste mistake openly and fast. This is the culture science needs.
+>
+> One helpful note for the Nature correction: the published Extended Data Fig. 1c bar chart also plotted those duplicated Prism columns (LN Tconv sits at 30.37 and TIL Treg shows 3 dots), so updating the panel alongside the Excel file will keep both in sync.
+>
+> Thanks as well to @sergeilkp for independently re-running the stats. Full updated Bunsen report in the reply below.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZntzP-XkA8VOXJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZntzP-XkA8VOXJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZntzP-XkA8VOXJ?format=jpg&amp;name=orig>)
+
 ## [@AI__Alex · 2026-12-16T00:51:35+00:00](<https://x.com/i/status/2133002061365362792>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2133002061365362792","post_url":"https://x.com/i/status/2133002061365362792","posted_at":"2026-12-16T00:51:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132999108193648727","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -277361,6 +277442,40 @@
 > i don't really understand the p(orwell) people's perspective. if we want to avoid a dystopia where we are controlled by a narrow group of elites, surely we should stop the frontier labs from building the rule the world machine?
 
 **Reposted by** @matthewktromp, @robbensinger · repost time unknown
+
+## [@tts8964 · 2026-12-16T07:35:17+00:00](<https://x.com/i/status/2133103658024009825>)
+
+<!-- radar-post {"author":{"handle":"tts8964","id":"1735984288074764288","name":"s-Tracy"},"kind":"repost","links":["https://t.co/N7Jvl0AZPY","https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?utm_source=chatgpt.com#page=1"],"media":[{"height":336,"id":"2133103652105814016","type":"photo","url":"https://pbs.twimg.com/media/HZpOeEzbAAAnxqT.jpg","width":520}],"post_id":"2133103658024009825","post_url":"https://x.com/i/status/2133103658024009825","posted_at":"2026-12-16T07:35:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PraiseGod1998","id":"1609543438202019840","name":"✝️✝️🇺🇸 🇺🇸 💛Bella💙"},"kind":"original","post_id":"2133067896490451279","post_url":"https://x.com/i/status/2133067896490451279","posted_at":"2026-12-16T05:13:11+00:00"},"quotes":"https://x.com/i/status/2133067896490451279","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 2026年12月15日，明尼苏达州亨内平县检察官办公室正式发布公告，对44岁的美国边境巡逻执法人员 Jesus Ochoa 提起刑事指控
+> 第一项指控： 二级故意谋杀罪（非预谋）。
+> 第二项指控： 二级非故意重罪谋杀罪。
+> 最高刑罚： 每项指控最高可判处40年监禁。
+> 逮捕令： 全美范围内有效。
+> 保释金： 100万美元。
+> 案件编号： 27-CR-26-32816。
+> 受害者： Alex Pretti，37岁，美国退伍军人事务部重症监护室护士
+>
+> 这是法院正式起诉文件链接
+> https://t.co/N7Jvl0AZPY
+
+**Quote** · <https://x.com/i/status/2133067896490451279>
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Links** · <https://t.co/N7Jvl0AZPY> · <https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?utm_source=chatgpt.com#page=1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZpOeEzbAAAnxqT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpOeEzbAAAnxqT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpOeEzbAAAnxqT?format=jpg&amp;name=orig>)
+
+### [@PraiseGod1998 · 2026-12-16T05:13:11+00:00](<https://x.com/i/status/2133067896490451279>) · Quoted by [@tts8964](<https://x.com/i/status/2133103658024009825>)
+
+<!-- radar-text quote_post.text -->
+> 2026年12月15日，明尼苏达州亨内平县检察官办公室正式宣布，对枪杀 Alex Pretti 的美国边境巡逻执法人员 Jesus Ochoa（44岁） 提起谋杀指控，并签发全美范围的逮捕令。
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
