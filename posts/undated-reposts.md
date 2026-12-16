@@ -284855,6 +284855,41 @@
 
 **Reposted by** @DKokotajlo · repost time unknown
 
+## [@matt_levine · 2026-12-16T19:38:30+00:00](<https://x.com/i/status/2133285661625225300>)
+
+<!-- radar-post {"author":{"handle":"matt_levine","id":"14230772","name":"Matt Levine"},"kind":"repost","link_card":{"title":"Who Controls Vail Resorts?","url":"https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts"},"links":["https://t.co/HIDpbgmKJ8","https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts"],"post_id":"2133285661625225300","post_url":"https://x.com/i/status/2133285661625225300","posted_at":"2026-12-16T19:38:30+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> This newsletter is not the answer to all of the vexing questions money stuff poses to human society, but it may well be the answer to several of the most difficult ones. https://t.co/HIDpbgmKJ8
+
+**Reposted by** @deanwball · repost time unknown
+
+**Who Controls Vail Resorts?**
+
+<!-- radar-text link_card.description -->
+> Email voting, AI risk insurance, gold coin security fraud and some more Jensen affairs.
+
+**Links** · <https://t.co/HIDpbgmKJ8> · <https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts>
+
+## [@RuneKvist · 2026-12-16T20:44:56+00:00](<https://x.com/i/status/2133302380234207601>)
+
+<!-- radar-post {"author":{"handle":"RuneKvist","id":"938678459328614400","name":"Rune Kvist"},"kind":"repost","links":["https://t.co/7RxzHp37xi"],"media":[{"height":1198,"id":"2133302246398107648","type":"photo","url":"https://pbs.twimg.com/media/HZsDFyMaIAAxVqN.jpg","width":1434}],"post_id":"2133302380234207601","post_url":"https://x.com/i/status/2133302380234207601","posted_at":"2026-12-16T20:44:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132970410463613102","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Matt Levine nails the point of frontier ai insurance today: https://t.co/7RxzHp37xi
+
+**Quote** · <https://x.com/i/status/2132970410463613102> · archived separately
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/7RxzHp37xi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
