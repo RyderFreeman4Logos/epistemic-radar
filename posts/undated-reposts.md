@@ -276207,10 +276207,12 @@
 
 ## [@StefanFSchubert · 2026-12-15T20:02:08+00:00](<https://x.com/i/status/2132929221320224913>)
 
-<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","post_id":"2132929221320224913","post_url":"https://x.com/i/status/2132929221320224913","posted_at":"2026-12-15T20:02:08+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","post_id":"2132929221320224913","post_url":"https://x.com/i/status/2132929221320224913","posted_at":"2026-12-15T20:02:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132917593954799908","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @dwarkesh_sp @ATabarrok Yes, we generally understand AI progress less (and are worse at predicting it) than some of the discourse suggests
+
+**Reply to** · <https://x.com/i/status/2132917593954799908> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
 
