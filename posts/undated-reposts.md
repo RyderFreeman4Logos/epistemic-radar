@@ -275452,7 +275452,7 @@
 
 ## [@DanHrmti · 2026-12-15T14:48:52+00:00](<https://x.com/i/status/2132850381441089809>)
 
-<!-- radar-post {"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"repost","link_card":{"title":"Hierarchical Reinforcement Learning with Temporally-extended...","url":"https://arxiv.org/abs/2612.20272"},"links":["https://arxiv.org/abs/2612.20272","https://github.com/DanHrmti/TeLAWM","https://t.co/FMGTcjFOd7","https://t.co/uTXY1x1L8V"],"post_id":"2132850381441089809","post_url":"https://x.com/i/status/2132850381441089809","posted_at":"2026-12-15T14:48:52+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"repost","link_card":{"title":"Hierarchical Reinforcement Learning with Temporally-extended...","url":"https://arxiv.org/abs/2612.20272"},"links":["https://arxiv.org/abs/2612.20272","https://github.com/DanHrmti/TeLAWM","https://t.co/FMGTcjFOd7","https://t.co/uTXY1x1L8V"],"post_id":"2132850381441089809","post_url":"https://x.com/i/status/2132850381441089809","posted_at":"2026-12-15T14:48:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","links":["https://t.co/TquHxR6BKO"],"media":[{"height":2589,"id":"2132849564801454080","type":"photo","url":"https://pbs.twimg.com/media/HZlnYP1WUAAPy_k.jpg","width":2810}],"post_id":"2132850377334927850","post_url":"https://x.com/i/status/2132850377334927850","posted_at":"2026-12-15T14:48:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","post_id":"2132850374478311776","post_url":"https://x.com/i/status/2132850374478311776","posted_at":"2026-12-15T14:48:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","links":["https://t.co/NSrSXgKdTq"],"media":[{"height":1988,"id":"2132849348409016320","type":"photo","url":"https://pbs.twimg.com/media/HZlnLptXwAAqrjC.png","width":2970}],"post_id":"2132850370724630550","post_url":"https://x.com/i/status/2132850370724630550","posted_at":"2026-12-15T14:48:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","links":["https://t.co/jIAgvWjfpg"],"media":[{"duration":30.333,"format":"video/mp4","height":1080,"id":"2132849109740539904","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132849109740539904/img/1hsQ_plPCmeWESsz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132849109740539904/vid/avc1/1280x720/8ZTuH9CC5GwMw04V.mp4","width":1920}],"post_id":"2132850367155281999","post_url":"https://x.com/i/status/2132850367155281999","posted_at":"2026-12-15T14:48:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","post_id":"2132850364127080888","post_url":"https://x.com/i/status/2132850364127080888","posted_at":"2026-12-15T14:48:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","links":["https://t.co/jzflCOVPsU"],"media":[{"duration":15.5,"format":"video/mp4","height":1080,"id":"2132848859894140928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132848859894140928/img/D3_WlPQHTSHJxJQf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132848859894140928/vid/avc1/1280x720/ePAQ-v3YNkub9r2z.mp4","width":1920}],"post_id":"2132850361379500403","post_url":"https://x.com/i/status/2132850361379500403","posted_at":"2026-12-15T14:48:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"reply","post_id":"2132850359181685124","post_url":"https://x.com/i/status/2132850359181685124","posted_at":"2026-12-15T14:48:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DanHrmti","id":"1572332534666518529","name":"Dan Haramati"},"kind":"original","links":["https://t.co/KMVWJl14ko"],"media":[{"duration":20.266,"format":"video/mp4","height":754,"id":"2132848663009394688","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132848663009394688/img/5jfsFhb0Mzv2CY4V.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132848663009394688/vid/avc1/1168x720/53apIhOTn4Kywjlz.mp4","width":1224}],"post_id":"2132850356870865200","post_url":"https://x.com/i/status/2132850356870865200","posted_at":"2026-12-15T14:48:46+00:00"},"reply_to":"https://x.com/i/status/2132850356870865200"},"reply_to":"https://x.com/i/status/2132850359181685124"},"reply_to":"https://x.com/i/status/2132850361379500403"},"reply_to":"https://x.com/i/status/2132850364127080888"},"reply_to":"https://x.com/i/status/2132850367155281999"},"reply_to":"https://x.com/i/status/2132850370724630550"},"reply_to":"https://x.com/i/status/2132850374478311776"},"reply_to":"https://x.com/i/status/2132850377334927850","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > Thank you to my wonderful co-authors @enigmatic_chad @akhil_bagaria and advisor George Konidaris!
@@ -275465,6 +275465,8 @@
 >
 > n/n
 
+**Reply to** · <https://x.com/i/status/2132850377334927850>
+
 **Reposted by** @TaNGSoFT · repost time unknown
 
 **Hierarchical Reinforcement Learning with Temporally-extended...**
@@ -275473,6 +275475,144 @@
 > World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by...
 
 **Links** · <https://arxiv.org/abs/2612.20272> · <https://github.com/DanHrmti/TeLAWM> · <https://t.co/FMGTcjFOd7> · <https://t.co/uTXY1x1L8V>
+
+### [@DanHrmti · 2026-12-15T14:48:51+00:00](<https://x.com/i/status/2132850377334927850>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850381441089809>)
+
+<!-- radar-text reply_post.text -->
+> Our analysis of the latent action space reveals an additional role of the learned prior policy:
+>
+> it shapes the latent actions to be more interpretable and transferable across the state space.
+>
+> 8/n https://t.co/TquHxR6BKO
+
+**Reply to** · <https://x.com/i/status/2132850374478311776>
+
+**Links** · <https://t.co/TquHxR6BKO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlnYP1WUAAPy_k?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlnYP1WUAAPy_k.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZlnYP1WUAAPy_k?format=jpg&amp;name=orig>)
+
+#### [@DanHrmti · 2026-12-15T14:48:50+00:00](<https://x.com/i/status/2132850374478311776>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850377334927850>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Studying the design space of temporally-extended world models, we found:
+>
+> 1) Multi-step subgoal planning is key to enabling composition
+>
+> 2) Action abstraction is essential for scaling to long horizons and large action spaces
+>
+> 7/n
+
+**Reply to** · <https://x.com/i/status/2132850370724630550>
+
+##### [@DanHrmti · 2026-12-15T14:48:49+00:00](<https://x.com/i/status/2132850370724630550>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850374478311776>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Planning subgoals with a world model offers two key advantages:
+>
+> 1) Compared to low-level planning, it is faster and can reason over longer horizons
+>
+> 2) Compared to subgoal-generating policies, it can compose experience from different trajectories via imagination
+>
+> 6/n https://t.co/NSrSXgKdTq
+
+**Reply to** · <https://x.com/i/status/2132850367155281999>
+
+**Links** · <https://t.co/NSrSXgKdTq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlnLptXwAAqrjC?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZlnLptXwAAqrjC.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZlnLptXwAAqrjC?format=png&amp;name=orig>)
+
+###### [@DanHrmti · 2026-12-15T14:48:48+00:00](<https://x.com/i/status/2132850367155281999>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850370724630550>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Planning is done by rolling out the prior policy within the dynamics model to generate subgoal candidates.
+>
+> The world model's role is thus to plan subgoals, while a separate, efficient goal-conditioned policy takes the low-level actions to reach them.
+>
+> 5/n https://t.co/jIAgvWjfpg
+
+**Reply to** · <https://x.com/i/status/2132850364127080888>
+
+**Links** · <https://t.co/jIAgvWjfpg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132849109740539904/img/1hsQ_plPCmeWESsz.jpg>)](<https://video.twimg.com/amplify_video/2132849109740539904/vid/avc1/1280x720/8ZTuH9CC5GwMw04V.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132849109740539904/vid/avc1/1280x720/8ZTuH9CC5GwMw04V.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132849109740539904/img/1hsQ_plPCmeWESsz.jpg>)
+
+###### [@DanHrmti · 2026-12-15T14:48:47+00:00](<https://x.com/i/status/2132850364127080888>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850367155281999>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Our latent action model jointly learns:
+>
+> 1) an action abstraction,
+>
+> 2) a multi-step dynamics model conditioned on these abstract actions (D), and
+>
+> 3) a prior policy over the abstract actions (P),
+>
+> within a single simple objective.
+>
+> 4/n
+
+**Reply to** · <https://x.com/i/status/2132850361379500403>
+
+###### [@DanHrmti · 2026-12-15T14:48:47+00:00](<https://x.com/i/status/2132850361379500403>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850364127080888>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Key insight: planning over outcomes calls for an action abstraction that is independent of the exact actions that lead to them.
+>
+> We therefore learn it from action-free data, using a *latent action model* trained through direct multi-step dynamics prediction.
+>
+> 3/n https://t.co/jzflCOVPsU
+
+**Reply to** · <https://x.com/i/status/2132850359181685124>
+
+**Links** · <https://t.co/jzflCOVPsU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132848859894140928/img/D3_WlPQHTSHJxJQf.jpg>)](<https://video.twimg.com/amplify_video/2132848859894140928/vid/avc1/1280x720/ePAQ-v3YNkub9r2z.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132848859894140928/vid/avc1/1280x720/ePAQ-v3YNkub9r2z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132848859894140928/img/D3_WlPQHTSHJxJQf.jpg>)
+
+###### [@DanHrmti · 2026-12-15T14:48:46+00:00](<https://x.com/i/status/2132850359181685124>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850361379500403>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> World models enable planning by imagining future outcomes, but step-by-step rollouts are slow and accumulate errors over long horizons.
+>
+> Learning an action abstraction offers one way around this, letting agents plan ahead without imagining every step of the way.
+>
+> 2/n
+
+**Reply to** · <https://x.com/i/status/2132850356870865200>
+
+###### [@DanHrmti · 2026-12-15T14:48:46+00:00](<https://x.com/i/status/2132850356870865200>) · Reply context for [@DanHrmti](<https://x.com/i/status/2132850359181685124>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> World Models are getting a lot of attention, yet a key question is not often discussed:
+>
+> What role should they play in decision-making?
+>
+> Our work offers one answer, centered on temporal abstraction.
+>
+> 1/n https://t.co/KMVWJl14ko
+
+**Links** · <https://t.co/KMVWJl14ko>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132848663009394688/img/5jfsFhb0Mzv2CY4V.jpg>)](<https://video.twimg.com/amplify_video/2132848663009394688/vid/avc1/1168x720/53apIhOTn4Kywjlz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132848663009394688/vid/avc1/1168x720/53apIhOTn4Kywjlz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132848663009394688/img/5jfsFhb0Mzv2CY4V.jpg>)
 
 ## [@MehdiTheBeard · 2026-12-15T15:14:30+00:00](<https://x.com/i/status/2132856834792861704>)
 
