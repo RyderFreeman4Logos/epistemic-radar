@@ -276648,6 +276648,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HZoTewgXkAA0bKV?format=jpg&amp;name=orig>)
 
+## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
+
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Intelligence_ai","id":"1938019865841016832","name":"Intelligence (DesignArena)"},"kind":"original","links":["https://t.co/kRafretCTy"],"media":[{"duration":29.7,"format":"video/mp4","height":1080,"id":"2132995235936628736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4","width":1920}],"post_id":"2132995321836052915","post_url":"https://x.com/i/status/2132995321836052915","posted_at":"2026-12-16T00:24:48+00:00"},"quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> A national security expert told me yesterday he's more worried about side channel attacks than about AI "just" breaking encryption.
+>
+> A lot of the systems we use to secure and order the world implicitly rely on nobody having the time or attention to analyze every tiny signal.
+
+**Quote** · <https://x.com/i/status/2132995321836052915>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@Intelligence_ai · 2026-12-16T00:24:48+00:00](<https://x.com/i/status/2132995321836052915>) · Quoted by [@calebwatney](<https://x.com/i/status/2133054863781109978>)
+
+<!-- radar-text quote_post.text -->
+> GPT-6.3 Astra can guess your phone password from a video.
+>
+> In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries. https://t.co/kRafretCTy
+
+**Links** · <https://t.co/kRafretCTy>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
