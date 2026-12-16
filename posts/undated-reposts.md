@@ -287074,6 +287074,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=orig>)
 
+## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
+
+<!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133327367779303834","post_url":"https://x.com/i/status/2133327367779303834","posted_at":"2026-12-16T22:24:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"original","post_id":"2133304419655819456","post_url":"https://x.com/i/status/2133304419655819456","posted_at":"2026-12-16T20:53:03+00:00"},"quotes":"https://x.com/i/status/2133304419655819456","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 빌 애크먼 형님이 너무나 싼 주식들이 많다고 하셨다. 공부한 주식들 모아가보자
+
+**Quote** · <https://x.com/i/status/2133304419655819456>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@BillAckman · 2026-12-16T20:53:03+00:00](<https://x.com/i/status/2133304419655819456>) · Quoted by [@mindmoon_108](<https://x.com/i/status/2133327367779303834>)
+
+<!-- radar-text quote_post.text -->
+> All the stocks I know are really cheap. Stupid cheap.
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
