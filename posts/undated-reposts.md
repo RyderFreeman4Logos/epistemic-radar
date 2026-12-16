@@ -276596,6 +276596,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
 
+## [@SlowMist_Team · 2026-12-16T02:57:57+00:00](<https://x.com/i/status/2133033864549568907>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","link_card":{"title":"UnPhishable 教學","url":"https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"},"links":["https://t.co/GqfOpIrnzh","https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"],"post_id":"2133033864549568907","post_url":"https://x.com/i/status/2133033864549568907","posted_at":"2026-12-16T02:57:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132995504741220535","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🎣 The UnPhishable tutorial series is now live!
+>
+> Across 10 episodes, learn about 50 phishing techniques and how to defend against them. Packed with practical insights for Web3 users.&#32;
+>
+> Definitely worth watching! 👇
+> https://t.co/GqfOpIrnzh
+
+**Quote** · <https://x.com/i/status/2132995504741220535> · archived separately
+
+**Reposted by** @evilcos · repost time unknown
+
+**UnPhishable 教學**
+
+<!-- radar-text link_card.description -->
+> UnPhishable 教學系列，全 10 集。從訪客模式開始，逐集練習辨認可疑線索、採取防守操作並核對結果。 01 錢包與助記詞 02 假網址、假網站、假下載 03 轉帳地址被動手腳 04 代幣授權 05 社群帳號與可疑信件 06 假會議、假驗證碼與惡意程式 07 看不懂的簽名與交易 08 合約、節點與治理 0...
+
+**Links** · <https://t.co/GqfOpIrnzh> · <https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q>
+
 ## [@MagicLizi · 2026-12-16T02:59:13+00:00](<https://x.com/i/status/2133034181924196817>)
 
 <!-- radar-post {"author":{"handle":"MagicLizi","id":"1448486272394166272","name":"神奇的梨子"},"kind":"repost","post_id":"2133034181924196817","post_url":"https://x.com/i/status/2133034181924196817","posted_at":"2026-12-16T02:59:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133024996100608140","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
