@@ -277773,6 +277773,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZlxlxoaEAA2SLN?format=jpg&amp;name=orig>)
 
+## [@ONagel33303 · 2026-12-16T09:32:45+00:00](<https://x.com/i/status/2133133216970395907>)
+
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/wYocOfC7gz"],"media":[{"duration":74.541,"format":"video/mp4","height":720,"id":"2133133150658428928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4","width":1280}],"post_id":"2133133216970395907","post_url":"https://x.com/i/status/2133133216970395907","posted_at":"2026-12-16T09:32:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> you love to see it.&#32;
+>
+> cnbc engaging with ai x-risk and asking nate soares the big question: https://t.co/wYocOfC7gz
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/wYocOfC7gz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg>)](<https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
