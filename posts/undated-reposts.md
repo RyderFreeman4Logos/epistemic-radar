@@ -274569,7 +274569,7 @@
 
 ## [@tyler_johnston · 2026-12-15T00:00:14+00:00](<https://x.com/i/status/2132626752606548027>)
 
-<!-- radar-post {"author":{"handle":"tyler_johnston","id":"1424771625799458825","name":"Tyler Johnston"},"kind":"repost","media":[{"height":1078,"id":"2132623822516105216","type":"photo","url":"https://pbs.twimg.com/media/HZiaEUSbsAAR9_r.png","width":1498}],"post_id":"2132626752606548027","post_url":"https://x.com/i/status/2132626752606548027","posted_at":"2026-12-15T00:00:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"quote","links":["https://t.co/iZLcyjaodW"],"media":[{"height":1240,"id":"2132622167842168832","type":"photo","url":"https://pbs.twimg.com/media/HZiYkAJbIAAhlAX.jpg","width":1164}],"post_id":"2132622171633815830","post_url":"https://x.com/i/status/2132622171633815830","posted_at":"2026-12-14T23:42:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826"},"quotes":"https://x.com/i/status/2132622171633815830","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"tyler_johnston","id":"1424771625799458825","name":"Tyler Johnston"},"kind":"repost","media":[{"height":1078,"id":"2132623822516105216","type":"photo","url":"https://pbs.twimg.com/media/HZiaEUSbsAAR9_r.png","width":1498}],"post_id":"2132626752606548027","post_url":"https://x.com/i/status/2132626752606548027","posted_at":"2026-12-15T00:00:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"quote","links":["https://t.co/iZLcyjaodW"],"media":[{"height":1240,"id":"2132622167842168832","type":"photo","url":"https://pbs.twimg.com/media/HZiYkAJbIAAhlAX.jpg","width":1164}],"post_id":"2132622171633815830","post_url":"https://x.com/i/status/2132622171633815830","posted_at":"2026-12-14T23:42:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826"},"quotes":"https://x.com/i/status/2132622171633815830","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > In September, OpenAI's Chief Scientist (bravely and importantly) wrote that they are actively pursuing RSI because it's "the only way to remain at the frontier."
@@ -274584,7 +274584,7 @@
 
 **Quote** · <https://x.com/i/status/2132622171633815830>
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 **Media**
 
@@ -276201,6 +276201,57 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132947715780681728/vid/avc1/1280x720/9MvvAfPaS6rYRHkQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132947715780681728/img/iiUP-BZDAGswzOkQ.jpg>)
 
+## [@rohit3a · 2026-12-15T21:19:00+00:00](<https://x.com/i/status/2132948563080425633>)
+
+<!-- radar-post {"author":{"handle":"rohit3a","id":"2914778029","name":"rohit"},"kind":"repost","post_id":"2132948563080425633","post_url":"https://x.com/i/status/2132948563080425633","posted_at":"2026-12-15T21:19:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132933588140392879","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> wtf did i just read??&#32;
+>
+> &gt; be a software company in moscow
+> &gt; have 52+ employees across 5 offices
+> &gt; buy 12 claude accounts
+> &gt; start vibe coding a human trafficking operation&#32;
+>
+> &gt; run meta ads across developing countries offering people jobs in russia
+> &gt; promise a $15,000 joining bonus, $2,500/month, free flights and accommodation
+> &gt; actually intend to send them to the frontlines in ukraine
+>
+> &gt; use claude to build a custom CRM with automated lead scoring, AI agents pretending to be human recruiters and employee performance dashboards
+> &gt; give every recruitment manager a monthly KPI of delivering 3 human beings to russia
+>
+> &gt; vibe code a visa application that doubles as spyware
+> &gt; remotely access people's cameras, microphones, texts and location
+> &gt; gamify the onboarding experience by displaying a locked $15,000 bank balance that supposedly unlocks upon arrival in russia
+> &gt; never actually intend to pay them the full amount
+>
+> &gt; need some social proof
+> &gt; build an entire network of fake independent news publications to write positive articles about your own company
+> &gt; rebrand the company
+> &gt; publicly shit on your previous brand to establish yourself as the more trustworthy alternative
+>
+> &gt; charge ~$29,000–41,500 per recruit
+> &gt; introduce a fucking referral program
+> &gt; $1,000 for every friend you bring in
+>
+> &gt; ask claude to forge a bank statement
+> &gt; claude refuses
+> &gt; one account gets flagged after 3.5 months
+> &gt; anthropic starts digging&#32;
+> &gt; discovers 11 more accounts&#32;
+> &gt; turns out openai and meta have also been investigating your ass
+> &gt; all three publish their findings&#32;
+>
+> the most unsettling part of this entire report is anthropic admitting that if you looked at most of these prompts individually, you'd think they were coming from a perfectly ordinary software startup.
+>
+> somewhere in moscow, a growth marketer was probably celebrating a 34 cent cost per lead.
+>
+> and somewhere in zimbabwe, a guy thought he finally found a job that would change his family's life.
+
+**Quote** · <https://x.com/i/status/2132933588140392879> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@eccentric1ty · 2026-12-15T21:44:26+00:00](<https://x.com/i/status/2132954964725239910>)
 
 <!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","links":["https://t.co/J14WtGQp07"],"media":[{"height":684,"id":"2132952647296864256","type":"photo","url":"https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg","width":1504},{"height":574,"id":"2132952878797250560","type":"photo","url":"https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg","width":1484}],"post_id":"2132954964725239910","post_url":"https://x.com/i/status/2132954964725239910","posted_at":"2026-12-15T21:44:26+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -276562,6 +276613,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE?format=jpg&amp;name=orig>)
 
+## [@SenatorNutsack · 2026-12-16T00:35:14+00:00](<https://x.com/i/status/2132997948346941478>)
+
+<!-- radar-post {"author":{"handle":"SenatorNutsack","id":"1469028049538535424","name":"Senator Nutsack"},"kind":"repost","post_id":"2132997948346941478","post_url":"https://x.com/i/status/2132997948346941478","posted_at":"2026-12-16T00:35:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"_Jon_Green","id":"493387905","name":"Jon Green"},"kind":"original","post_id":"2132969788351852942","post_url":"https://x.com/i/status/2132969788351852942","posted_at":"2026-12-15T22:43:20+00:00"},"reply_to":"https://x.com/i/status/2132969788351852942","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @_Jon_Green Degrees from before 2023 are like pre-atomic steel
+
+**Reply to** · <https://x.com/i/status/2132969788351852942>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@_Jon_Green · 2026-12-15T22:43:20+00:00](<https://x.com/i/status/2132969788351852942>) · Reply context for [@SenatorNutsack](<https://x.com/i/status/2132997948346941478>)
+
+<!-- radar-text reply_post.text -->
+> the NYT article about fully online college is the extreme case but I’ve done a lot of AI proofing best practices for my in person classes and now that grades are in I’ll just say that this semester, and really the last couple of weeks, has been radicalizing
+
 ## [@AI__Alex · 2026-12-16T00:51:35+00:00](<https://x.com/i/status/2133002061365362792>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","post_id":"2133002061365362792","post_url":"https://x.com/i/status/2133002061365362792","posted_at":"2026-12-16T00:51:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132999108193648727","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -276720,6 +276787,17 @@
 **Reply to** · <https://x.com/i/status/2133024996100608140> · archived separately
 
 **Reposted by** @dotey · repost time unknown
+
+## [@robbensinger · 2026-12-16T03:08:56+00:00](<https://x.com/i/status/2133036626687434754>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2133036626687434754","post_url":"https://x.com/i/status/2133036626687434754","posted_at":"2026-12-16T03:08:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Why on earth did you cut the context that you and Clark were only discussing human extinction in the next two years? THAT SEEMS PRETTY DIFFERENT, NO? 'Human extinction is for-sure at least three years away' is a PRETTY DIFFERENT message from what viewers will take away!
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@blakeyoh · 2026-12-16T03:21:01+00:00](<https://x.com/i/status/2133039669998686694>)
 
