@@ -277691,6 +277691,47 @@
 <!-- radar-text quote_post.text -->
 > 2026年12月15日，明尼苏达州亨内平县检察官办公室正式宣布，对枪杀 Alex Pretti 的美国边境巡逻执法人员 Jesus Ochoa（44岁） 提起谋杀指控，并签发全美范围的逮捕令。
 
+## [@bozhou_ai · 2026-12-16T07:54:00+00:00](<https://x.com/i/status/2133108365496815679>)
+
+<!-- radar-post {"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["http://ipqc.cc","https://t.co/a2NTkQ3R3q，直接出结果"],"media":[{"height":640,"id":"2133080186640035840","type":"photo","url":"https://pbs.twimg.com/media/HZo5INIacAAmjuh.jpg","width":2208}],"post_id":"2133108365496815679","post_url":"https://x.com/i/status/2133108365496815679","posted_at":"2026-12-16T07:54:00+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 苹果小火箭防泄露，30 秒自检DNS + WebRTC&#32;
+>
+> 以前的方法
+> 1. 打开 dnsleaktest，点 Standard test，自己翻结果找有没有国内运营商
+> 2. 再切去 browserleaks 查 WebRTC，自己记着真实公网 IP 一条条对照
+> 3.想查 IPv6 泄露，还得再开第三个站
+>
+> 现在用https://t.co/a2NTkQ3R3q，直接出结果
+>
+> 如果发现泄露需要尽快进行补救
+>
+> 1. DNS 泄露（出现国内 DNS）
+>
+> 开启代理客户端的远程 DNS / Fake-IP（国外域名走代理解析，国内直连规则走国内 DNS）
+>
+> 检查手机或电脑系统里是否手动填了国内公共 DNS，或在浏览器开启安全 DNS（DoH）
+>
+> 2. WebRTC 泄露（国外 STUN 看到非主出口公网 IP）
+>
+> 小火箭：设置 → UDP → 开启「禁用 STUN」（或关闭 UDP 转发直连）
+>
+> 桌面浏览器：用隐私模式/扩展把 WebRTC 策略限制为仅代理或不暴露非代理 UDP
+>
+> 3. IPv6 泄露（国外双栈站看到国内 IPv6）
+> 如果节点不支持 IPv6，直接在客户端设置里关闭 IPv6，避免 IPv6 流量绕过代理直连
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://ipqc.cc> · <https://t.co/a2NTkQ3R3q，直接出结果>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZo5INIacAAmjuh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZo5INIacAAmjuh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZo5INIacAAmjuh?format=jpg&amp;name=orig>)
+
 ## [@crazyMLguy · 2026-12-16T09:23:32+00:00](<https://x.com/i/status/2133130897079795800>)
 
 <!-- radar-post {"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"repost","links":["https://github.com/karankulshrestha/pocketkv","https://t.co/crD9DiLluI","https://t.co/fD7D5hl8DE","https://x.com/crazyMLguy/status/2132861273125929124?a=KMYq0yeF7_sPbEVsWq4&s=20"],"media":[{"height":721,"id":"2133128251430383616","type":"photo","url":"https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb.jpg","width":986},{"height":617,"id":"2133129624662220800","type":"photo","url":"https://pbs.twimg.com/media/HZpmF4HaoAAFIDg.jpg","width":952}],"post_id":"2133130897079795800","post_url":"https://x.com/i/status/2133130897079795800","posted_at":"2026-12-16T09:23:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"original","media":[{"height":472,"id":"2132860792328556544","type":"photo","url":"https://pbs.twimg.com/media/HZlxlxoaEAA2SLN.jpg","width":1312}],"post_id":"2132861273125929124","post_url":"https://x.com/i/status/2132861273125929124","posted_at":"2026-12-15T15:32:08+00:00"},"quotes":"https://x.com/i/status/2132861273125929124","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
