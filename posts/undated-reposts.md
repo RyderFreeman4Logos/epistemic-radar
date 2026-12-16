@@ -277465,6 +277465,43 @@
 
 [Original image](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8?format=jpg&amp;name=orig>)
 
+## [@orlipeter · 2026-12-16T03:58:17+00:00](<https://x.com/i/status/2133049044817838461>)
+
+<!-- radar-post {"author":{"handle":"orlipeter","id":"3336886751","name":"Orli Peter"},"kind":"repost","media":[{"height":1763,"id":"2133034333388914688","type":"photo","url":"https://pbs.twimg.com/media/HZoPbMdbwAAyr2k.jpg","width":1320}],"post_id":"2133049044817838461","post_url":"https://x.com/i/status/2133049044817838461","posted_at":"2026-12-16T03:58:17+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> A Jew and a Palestinian with more than 60 dead relatives between us. This is what our friendship looks like.
+>
+> Three years ago, after an Israeli airstrike killed 29 members of the family of @afalkhatib , a Palestinian who grew up in Gaza, I reached out to him. How could I not?
+>
+> I grew up with half my family decimated by the Nazis; 30 members of my family I never knew. Their deaths affect my children and me to this day. There is an emptiness, a gaping hole where a grandfather would have guided, where cousins would have played. There are no placeholders for these holes; we walk around with the emptiness. It still sears during family gatherings that are smaller than they should be.
+>
+> My own family had suffered fresh losses. Twenty-one-year-old Adam Agmon was killed defending the residents of Kibbutz Kissufim against Hamas terrorists who had just brunt alive whole families while they were hiding in their bomb shelters. Just two days before Ahmed lost his family, we lost 19-year-old Achiya Daskal, who had gone into Gaza determined to help bring the hostages home and died trying to rescue his fellow soldiers.
+>
+> I had just launched the Israel Healing Initiative to treat survivors of the greatest massacre of Jews since the Holocaust when I saw Ahmed's post about his family.
+>
+> It was in the midst of my own family's grief that I reached out to Ahmed. And he reached back.
+>
+> When we met in Beverly Hills, I mapped his brain, showed him our neurostimulation equipment and discussed getting the technology into Gaza. While Ahmed was raising funds for his work at the Atlantic Council, he was also helping me raise funds for my Israeli nonprofit.
+>
+> He went off to Washington, D.C., and I went off to Israel to treat trauma survivors.
+>
+> We reunited yesterday in Beverly Hills, talking again about the devastation Hamas has brought upon both our peoples, our frustrations with Israeli leadership and our shared vision for the future.
+>
+> I don't have to equate the Holocaust with the war in Gaza to grieve for my Palestinian friend's family. And I never have.
+>
+> Neither of us needs the other to rewrite our family's history to sustain our friendship.
+>
+> Our bond comes from the shared experience of loss, not the arithmetic of grief. And it’s our overlapping understanding of the causes of our tragedies that makes us allies.
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoPbMdbwAAyr2k?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoPbMdbwAAyr2k.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoPbMdbwAAyr2k?format=jpg&amp;name=orig>)
+
 ## [@caproninsights · 2026-12-16T04:00:57+00:00](<https://x.com/i/status/2133049717655290229>)
 
 <!-- radar-post {"author":{"handle":"caproninsights","id":"1833952478552858624","name":"Capron Insights"},"kind":"repost","post_id":"2133049717655290229","post_url":"https://x.com/i/status/2133049717655290229","posted_at":"2026-12-16T04:00:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133046446173876473","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
