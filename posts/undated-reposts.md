@@ -277912,6 +277912,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZo5INIacAAmjuh?format=jpg&amp;name=orig>)
 
+## [@lxrjl · 2026-12-16T08:55:04+00:00](<https://x.com/i/status/2133123733086703970>)
+
+<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/6Khc00jcPm
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/6Khc00jcPm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL?format=jpg&amp;name=orig>)
+
 ## [@crazyMLguy · 2026-12-16T09:23:32+00:00](<https://x.com/i/status/2133130897079795800>)
 
 <!-- radar-post {"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"repost","links":["https://github.com/karankulshrestha/pocketkv","https://t.co/crD9DiLluI","https://t.co/fD7D5hl8DE","https://x.com/crazyMLguy/status/2132861273125929124?a=KMYq0yeF7_sPbEVsWq4&s=20"],"media":[{"height":721,"id":"2133128251430383616","type":"photo","url":"https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb.jpg","width":986},{"height":617,"id":"2133129624662220800","type":"photo","url":"https://pbs.twimg.com/media/HZpmF4HaoAAFIDg.jpg","width":952}],"post_id":"2133130897079795800","post_url":"https://x.com/i/status/2133130897079795800","posted_at":"2026-12-16T09:23:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"original","media":[{"height":472,"id":"2132860792328556544","type":"photo","url":"https://pbs.twimg.com/media/HZlxlxoaEAA2SLN.jpg","width":1312}],"post_id":"2132861273125929124","post_url":"https://x.com/i/status/2132861273125929124","posted_at":"2026-12-15T15:32:08+00:00"},"quotes":"https://x.com/i/status/2132861273125929124","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -278000,6 +278017,26 @@
 > 16 whistleblowers and experts allege unreleased AI models bypass safeguards and coordinate attacks
 
 **Links** · <https://t.co/nTmxKyLOG1> · <https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>
+
+## [@JeremiahDJohns · 2026-12-16T13:55:24+00:00](<https://x.com/i/status/2133199317381104091>)
+
+<!-- radar-post {"author":{"handle":"JeremiahDJohns","id":"1297187352129961991","name":"Jeremiah Johnson 🌐"},"kind":"repost","link_card":{"title":"Who’s writing The Wall Street Journal’s op-eds?","url":"https://www.theargumentmag.com/p/whos-writing-the-wall-street-journals"},"links":["https://t.co/bNpCuP9ST2","https://www.theargumentmag.com/p/whos-writing-the-wall-street-journals"],"post_id":"2133199317381104091","post_url":"https://x.com/i/status/2133199317381104091","posted_at":"2026-12-16T13:55:24+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Undisclosed AI usage is absolutely everywhere.
+>
+> So why don't newspapers and book publishers want to use AI detection tools like @GPTZeroAI or @pangram? I talked to people in the industry to understand why.
+>
+> https://t.co/bNpCuP9ST2
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Who’s writing The Wall Street Journal’s op-eds?**
+
+<!-- radar-text link_card.description -->
+> The quiet invasion of AI writing
+
+**Links** · <https://t.co/bNpCuP9ST2> · <https://www.theargumentmag.com/p/whos-writing-the-wall-street-journals>
 
 ## [@csaiporg · 2026-12-16T15:24:53+00:00](<https://x.com/i/status/2133221836704080099>)
 
