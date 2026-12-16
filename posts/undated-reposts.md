@@ -276825,6 +276825,29 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@loyal · 2026-12-16T02:50:53+00:00](<https://x.com/i/status/2133032083480355182>)
+
+<!-- radar-post {"author":{"handle":"loyal","id":"2098465451240251392","name":"Loyal AI"},"kind":"repost","links":["http://loyal.ai/6gb","https://t.co/E4VFOnaIzX"],"media":[{"height":1800,"id":"2133030759153946624","type":"photo","url":"https://pbs.twimg.com/media/HZoMLJZaUAAAJg6.jpg","width":3200}],"post_id":"2133032083480355182","post_url":"https://x.com/i/status/2133032083480355182","posted_at":"2026-12-16T02:50:53+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Today we're releasing Loyal 6GB
+>
+> Based on Qwen 3.8 27B, Loyal 6GB is ~9x smaller than full-precision Qwen while improving its performance on personal assistant tasks
+>
+> It's our smallest 27B model built to runs on devices you already own
+>
+> Loyal 6GB is open weight &amp; available today under Apache 2.0. Try today in the Loyal app https://t.co/E4VFOnaIzX
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <http://loyal.ai/6gb> · <https://t.co/E4VFOnaIzX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoMLJZaUAAAJg6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoMLJZaUAAAJg6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoMLJZaUAAAJg6?format=jpg&amp;name=orig>)
+
 ## [@SlowMist_Team · 2026-12-16T02:57:57+00:00](<https://x.com/i/status/2133033864549568907>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","link_card":{"title":"UnPhishable 教學","url":"https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"},"links":["https://t.co/GqfOpIrnzh","https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"],"post_id":"2133033864549568907","post_url":"https://x.com/i/status/2133033864549568907","posted_at":"2026-12-16T02:57:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132995504741220535","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
