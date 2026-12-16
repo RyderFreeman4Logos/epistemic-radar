@@ -277479,6 +277479,60 @@
 <!-- radar-text quote_post.text -->
 > 2026年12月15日，明尼苏达州亨内平县检察官办公室正式宣布，对枪杀 Alex Pretti 的美国边境巡逻执法人员 Jesus Ochoa（44岁） 提起谋杀指控，并签发全美范围的逮捕令。
 
+## [@crazyMLguy · 2026-12-16T09:23:32+00:00](<https://x.com/i/status/2133130897079795800>)
+
+<!-- radar-post {"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"repost","links":["https://github.com/karankulshrestha/pocketkv","https://t.co/crD9DiLluI","https://t.co/fD7D5hl8DE","https://x.com/crazyMLguy/status/2132861273125929124?a=KMYq0yeF7_sPbEVsWq4&s=20"],"media":[{"height":721,"id":"2133128251430383616","type":"photo","url":"https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb.jpg","width":986},{"height":617,"id":"2133129624662220800","type":"photo","url":"https://pbs.twimg.com/media/HZpmF4HaoAAFIDg.jpg","width":952}],"post_id":"2133130897079795800","post_url":"https://x.com/i/status/2133130897079795800","posted_at":"2026-12-16T09:23:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"crazyMLguy","id":"1668610982871203841","name":"Crazy ML"},"kind":"original","media":[{"height":472,"id":"2132860792328556544","type":"photo","url":"https://pbs.twimg.com/media/HZlxlxoaEAA2SLN.jpg","width":1312}],"post_id":"2132861273125929124","post_url":"https://x.com/i/status/2132861273125929124","posted_at":"2026-12-15T15:32:08+00:00"},"quotes":"https://x.com/i/status/2132861273125929124","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> PocketKV is now open source
+>
+> Longer context. Less VRAM. Your existing GPU.
+>
+> Achieved 74.3% lower GPU KV cache memory usage with SSD offloading on my RTX 4060 8GB, with bit-identical outputs in the tested run.
+>
+> Would love the community to test, contribute and share feedback.
+>
+> https://t.co/crD9DiLluI
+>
+> https://t.co/fD7D5hl8DE
+
+**Quote** · <https://x.com/i/status/2132861273125929124>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://github.com/karankulshrestha/pocketkv> · <https://t.co/crD9DiLluI> · <https://t.co/fD7D5hl8DE> · [https://x.com/crazyMLguy/status/2132861273125929124?a=KMYq0yeF7_sPbEVsWq4&amp;s=20](<https://x.com/crazyMLguy/status/2132861273125929124?a=KMYq0yeF7_sPbEVsWq4&amp;s=20>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpk18bbsAAZ7Jb?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZpmF4HaoAAFIDg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpmF4HaoAAFIDg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpmF4HaoAAFIDg?format=jpg&amp;name=orig>)
+
+### [@crazyMLguy · 2026-12-15T15:32:08+00:00](<https://x.com/i/status/2132861273125929124>) · Quoted by [@crazyMLguy](<https://x.com/i/status/2133130897079795800>)
+
+<!-- radar-text quote_post.text -->
+> I have been building PocketKV, an open-source KV cache engine to make long-context LLM inference accessible on consumer GPUs.
+>
+> Early results on my 8GB RTX 4060:
+>
+> • 74.3% less KV cache VRAM
+> • 15.6K context
+> • All 48 generated tokens matched the baseline
+>
+> Open-sourcing it soon!
+>
+> Would love the community's feedback, suggestions and support. What would you like me to benchmark next?
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlxlxoaEAA2SLN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlxlxoaEAA2SLN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZlxlxoaEAA2SLN?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
