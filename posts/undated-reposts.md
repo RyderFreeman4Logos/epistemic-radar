@@ -263023,6 +263023,25 @@
 
 **Article links** · <https://app.chatcut.io/zh/editor/97545b6a-1457-4e8c-8ba0-fd12b2617c52>
 
+## [@morganschofield · 2026-12-10T07:52:10+00:00](<https://x.com/i/status/2130933577110167580>)
+
+<!-- radar-post {"author":{"handle":"morganschofield","id":"185644502","name":"Morgan Schofield"},"kind":"repost","links":["https://t.co/YiGL0e0SRP"],"media":[{"duration":18.275,"format":"video/mp4","height":1524,"id":"2130933182484942848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130933182484942848/img/a9CLuFrZ0zw6JT7p.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130933182484942848/vid/avc1/3024x1524/z3gDPHYXwLpYyItG.mp4","width":3024}],"post_id":"2130933577110167580","post_url":"https://x.com/i/status/2130933577110167580","posted_at":"2026-12-10T07:52:10+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> I was sceptical at first. But, @getinfinitary is my new favourite interface. An evolution of Firstmate by @kunchenguid&#32;
+>
+> It's a refreshing change to get out of the CLI and into a desktop interface again. I love my tesseract of agents! https://t.co/YiGL0e0SRP
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/YiGL0e0SRP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130933182484942848/img/a9CLuFrZ0zw6JT7p.jpg>)](<https://video.twimg.com/amplify_video/2130933182484942848/vid/avc1/3024x1524/z3gDPHYXwLpYyItG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130933182484942848/vid/avc1/3024x1524/z3gDPHYXwLpYyItG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130933182484942848/img/a9CLuFrZ0zw6JT7p.jpg>)
+
 ## [@bozhou_ai · 2026-12-10T08:14:15+00:00](<https://x.com/i/status/2130939133535432908>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-10T08:14:15.000Z","id":"2130936761039953920","modified_at":"2026-12-10T08:14:15.000Z","title":"教你如何判断你的住宅 IP 是不是真的"},"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["https://t.co/lJmeygX5p0","https://x.com/i/article/2130936761039953920"],"post_id":"2130939133535432908","post_url":"https://x.com/i/status/2130939133535432908","posted_at":"2026-12-10T08:14:15+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
