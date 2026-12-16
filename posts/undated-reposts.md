@@ -276034,6 +276034,29 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@HudsonInstitute · 2026-12-15T22:29:02+00:00](<https://x.com/i/status/2132966187612946788>)
+
+<!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://china-insider.simplecast.com/episodes/china-insider-us-tariffs-on-china-and-whats-really-at-stake-international-human-rights-day-and-human-rights-in-us-china-diplomacy-and-a-record-seizure-of-chinese-drug-precursor-chemicals","https://t.co/aEfh1ztrOo"],"media":[{"height":200,"type":"video","url":"https://player.simplecast.com/2e1c9b3a-9393-48a6-a18c-3a96bcdc2e6d","width":444}],"post_id":"2132966187612946788","post_url":"https://x.com/i/status/2132966187612946788","posted_at":"2026-12-15T22:29:02+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
+
+<!-- radar-text text -->
+> China Insider | December 15 | Episode 211
+>
+> @milesyu10 examines:
+>
+> — the US-China trade truce and Trump and Xi Jinping's meeting on the sidelines of the G20
+> — Beijing's claims about the role of human rights in America's China policy
+> — a major seizure of drug precursor chemicals shipped from China and destined for Mexican cartels
+>
+> 🎧 Listen: https://t.co/aEfh1ztrOo
+
+**Reposted by** @milesyu10 · repost time unknown
+
+**Links** · <https://china-insider.simplecast.com/episodes/china-insider-us-tariffs-on-china-and-whats-really-at-stake-international-human-rights-day-and-human-rights-in-us-china-diplomacy-and-a-record-seizure-of-chinese-drug-precursor-chemicals> · <https://t.co/aEfh1ztrOo>
+
+**Media**
+
+[Video](<https://player.simplecast.com/2e1c9b3a-9393-48a6-a18c-3a96bcdc2e6d>)
+
 ## [@clintgibler · 2026-12-15T22:38:07+00:00](<https://x.com/i/status/2132968472053444716>)
 
 <!-- radar-post {"author":{"handle":"clintgibler","id":"720576770","name":"Clint Gibler"},"kind":"repost","post_id":"2132968472053444716","post_url":"https://x.com/i/status/2132968472053444716","posted_at":"2026-12-15T22:38:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","links":["https://openai.com/index/dynamic-weird-machine-programming/","https://t.co/wkwXckNGVt"],"media":[{"height":1098,"id":"2132960471305113600","type":"photo","url":"https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg","width":1674}],"post_id":"2132963443158511930","post_url":"https://x.com/i/status/2132963443158511930","posted_at":"2026-12-15T22:18:08+00:00"},"quotes":"https://x.com/i/status/2132963443158511930","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
