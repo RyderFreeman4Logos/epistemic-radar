@@ -276652,6 +276652,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HZmucpeXUAECY7P?format=jpg&amp;name=orig>)
 
+## [@app_sail · 2026-12-16T02:25:28+00:00](<https://x.com/i/status/2133025689855209925>)
+
+<!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","post_id":"2133025689855209925","post_url":"https://x.com/i/status/2133025689855209925","posted_at":"2026-12-16T02:25:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127327465060343811","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 很多朋友应该遇到过 Google Antigravity 或者 Gemini 提示这个错误
+>
+> Your current account is not eligible for Antigravity, because it is not currently available in your location
+>
+> 参考 @wquguru  这篇就好了，保证解决问题！
+
+**Quote** · <https://x.com/i/status/2127327465060343811> · archived separately
+
+**Reposted by** @wquguru · repost time unknown
+
 ## [@SlowMist_Team · 2026-12-16T02:57:57+00:00](<https://x.com/i/status/2133033864549568907>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","link_card":{"title":"UnPhishable 教學","url":"https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"},"links":["https://t.co/GqfOpIrnzh","https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"],"post_id":"2133033864549568907","post_url":"https://x.com/i/status/2133033864549568907","posted_at":"2026-12-16T02:57:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132995504741220535","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
