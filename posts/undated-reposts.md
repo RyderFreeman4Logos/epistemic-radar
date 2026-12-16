@@ -275547,14 +275547,14 @@
 
 ## [@tenobrus · 2026-12-15T16:22:41+00:00](<https://x.com/i/status/2132873992117903473>)
 
-<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2132873992117903473","post_url":"https://x.com/i/status/2132873992117903473","posted_at":"2026-12-15T16:22:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2132873992117903473","post_url":"https://x.com/i/status/2132873992117903473","posted_at":"2026-12-15T16:22:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
 
 <!-- radar-text text -->
 > i find it really tough to come up with any trustworthy interpretation of Dario, Daniela, and @jackclarkSF's recent statements. they seem to be engaging in sort of blatant sanewashing directly at odds with their own prior statements and mission. extremely disappointing to see.
 
 **Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
 
-**Reposted by** @So8res · repost time unknown
+**Reposted by** @DKokotajlo, @So8res · repost time unknown
 
 ## [@alexio · 2026-12-15T16:31:13+00:00](<https://x.com/i/status/2132876140993732951>)
 
@@ -275831,6 +275831,27 @@
 
 **Reposted by** @METR_Evals · repost time unknown
 
+## [@HumanHarlan · 2026-12-15T19:46:40+00:00](<https://x.com/i/status/2132925327915852189>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/CZQD0wPi6u","https://x.com/RapidResponse47/status/2132876231322333273/video/1"],"media":[{"duration":90.1,"format":"video/mp4","height":720,"id":"2132876175097634816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4","width":1280}],"post_id":"2132925327915852189","post_url":"https://x.com/i/status/2132925327915852189","posted_at":"2026-12-15T19:46:40+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> TRUMP: "There could be some regulation that we're going to need to put on the SI."
+>
+> "It's developing rapidly. I mean, I saw things two/three days ago that a month ago you wouldn't have seen. The level of speed is incredible."
+>
+> "Initially it will be China and the US talking about whether or not we want to together put on some guardrails. Could be we do it separately or we could do it together. And there will be others who want to be involved in that." https://t.co/CZQD0wPi6u
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/CZQD0wPi6u> · <https://x.com/RapidResponse47/status/2132876231322333273/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)
+
 ## [@ReillyHaskins02 · 2026-12-15T19:48:54+00:00](<https://x.com/i/status/2132925887322669217>)
 
 <!-- radar-post {"author":{"handle":"ReillyHaskins02","id":"1951091739248435201","name":"Reilly Haskins"},"kind":"repost","post_id":"2132925887322669217","post_url":"https://x.com/i/status/2132925887322669217","posted_at":"2026-12-15T19:48:54+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -275875,12 +275896,12 @@
 
 ## [@eccentric1ty · 2026-12-15T21:44:26+00:00](<https://x.com/i/status/2132954964725239910>)
 
-<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","links":["https://t.co/J14WtGQp07"],"media":[{"height":684,"id":"2132952647296864256","type":"photo","url":"https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg","width":1504},{"height":574,"id":"2132952878797250560","type":"photo","url":"https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg","width":1484}],"post_id":"2132954964725239910","post_url":"https://x.com/i/status/2132954964725239910","posted_at":"2026-12-15T21:44:26+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","links":["https://t.co/J14WtGQp07"],"media":[{"height":684,"id":"2132952647296864256","type":"photo","url":"https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg","width":1504},{"height":574,"id":"2132952878797250560","type":"photo","url":"https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg","width":1484}],"post_id":"2132954964725239910","post_url":"https://x.com/i/status/2132954964725239910","posted_at":"2026-12-15T21:44:26+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > Here's an under discussed part of Anthropic's alignment risk update: the first few stages of Model 7's internal rollout surfaced new evidence of misalignment and inadequate security, causing the Responsible Scaling Officer to decide it was unsafe to continue expanding deployment https://t.co/J14WtGQp07
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @DKokotajlo, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/J14WtGQp07>
 
