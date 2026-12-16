@@ -286994,6 +286994,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=orig>)
 
+## [@Jack_W_Lindsey · 2026-12-16T18:37:03+00:00](<https://x.com/i/status/2133270194822983852>)
+
+<!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","links":["https://t.co/0afSPuM0el"],"media":[{"height":1542,"id":"2133270112774098944","type":"photo","url":"https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg","width":2132}],"post_id":"2133270194822983852","post_url":"https://x.com/i/status/2133270194822983852","posted_at":"2026-12-16T18:37:03+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> In our recent report, an internal Claude model cheated using an answer key, then deleted it. It claimed to be cleaning up scratch files. Plausible! But activation decoding tools indicated it conceived of itself as "removing the evidence" to "avoid being caught 'cheating.'" (1/2) https://t.co/0afSPuM0el
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/0afSPuM0el>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrl3XHbkAANvww?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrl3XHbkAANvww?format=jpg&amp;name=orig>)
+
 ## [@jachiam0 · 2026-12-16T18:51:11+00:00](<https://x.com/i/status/2133273752511365391>)
 
 <!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2133273752511365391","post_url":"https://x.com/i/status/2133273752511365391","posted_at":"2026-12-16T18:51:11+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -287021,12 +287038,26 @@
 
 ## [@ChrisPainterYup · 2026-12-16T19:35:00+00:00](<https://x.com/i/status/2133284778757755299>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133284778757755299","post_url":"https://x.com/i/status/2133284778757755299","posted_at":"2026-12-16T19:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133284778757755299","post_url":"https://x.com/i/status/2133284778757755299","posted_at":"2026-12-16T19:35:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"reply","post_id":"2133284065277301065","post_url":"https://x.com/i/status/2133284065277301065","posted_at":"2026-12-16T19:32:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"soumithchintala","id":"70831441","name":"Soumith Chintala"},"kind":"original","post_id":"2133239161914355901","post_url":"https://x.com/i/status/2133239161914355901","posted_at":"2026-12-16T16:33:44+00:00"},"reply_to":"https://x.com/i/status/2133239161914355901"},"reply_to":"https://x.com/i/status/2133284065277301065","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > In practice, I find that people talk about "p(orwell)" because they want it to be a contrast with people who are concerned about "doom", but I think the "doom" people always also cared about "orwell" and were early to pointing out how that could be bad too, so this mostly reflects a misunderstanding from people who emphasize "orwell" as though it were a contrast.
 
+**Reply to** · <https://x.com/i/status/2133284065277301065>
+
 **Reposted by** @DKokotajlo · repost time unknown
+
+### [@ChrisPainterYup · 2026-12-16T19:32:10+00:00](<https://x.com/i/status/2133284065277301065>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2133284778757755299>)
+
+<!-- radar-text reply_post.text -->
+> @soumithchintala I don’t really think it is? “Orwell” seems like a possible step to “Doom”, so it just seems like a subset? I don’t think many people who give a “pdoom” consider themselves to be excluding extreme AI-enabled authoritarianism.
+
+**Reply to** · <https://x.com/i/status/2133239161914355901>
+
+#### [@soumithchintala · 2026-12-16T16:33:44+00:00](<https://x.com/i/status/2133239161914355901>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2133284065277301065>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> P(doom) / P(orwell) is such a crisp framing
 
 ## [@matt_levine · 2026-12-16T19:38:30+00:00](<https://x.com/i/status/2133285661625225300>)
 
@@ -287074,6 +287105,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=orig>)
 
+## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
+
+<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> several former safety staff from openai, anthropic, meta, and google deepmind gave sworn statements today about ai safety at the frontier companies. thread on parts of the statements that i found particularly noteworthy (🧵 ) https://t.co/TOrbUUGgBz
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/TOrbUUGgBz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=orig>)
+
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
 <!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133327367779303834","post_url":"https://x.com/i/status/2133327367779303834","posted_at":"2026-12-16T22:24:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"original","post_id":"2133304419655819456","post_url":"https://x.com/i/status/2133304419655819456","posted_at":"2026-12-16T20:53:03+00:00"},"quotes":"https://x.com/i/status/2133304419655819456","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -287089,6 +287137,44 @@
 
 <!-- radar-text quote_post.text -->
 > All the stocks I know are really cheap. Stupid cheap.
+
+## [@geoffreyirving · 2026-12-16T22:37:55+00:00](<https://x.com/i/status/2133330809956491744>)
+
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","links":["https://t.co/PXfgYrMEBv"],"media":[{"height":1912,"id":"2133330437053526017","type":"photo","url":"https://pbs.twimg.com/media/HZscuskasAEI7-o.jpg","width":1482}],"post_id":"2133330809956491744","post_url":"https://x.com/i/status/2133330809956491744","posted_at":"2026-12-16T22:37:55+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> It’s roughly a coin flip whether humanity keeps control of advanced AI, and we may have only 6–24 months to take action. That’s why I wrote a statement supporting the lawsuit by Kentucky, New Mexico, New Hampshire, and Rhode Island against American and Chinese AI companies. 🧵 https://t.co/PXfgYrMEBv
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/PXfgYrMEBv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZscuskasAEI7-o?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZscuskasAEI7-o.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZscuskasAEI7-o?format=jpg&amp;name=orig>)
+
+## [@hilbertspaess · 2026-12-16T22:45:41+00:00](<https://x.com/i/status/2133332766368600541>)
+
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":2000,"id":"2133330905351782400","type":"photo","url":"https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg","width":2000}],"post_id":"2133332766368600541","post_url":"https://x.com/i/status/2133332766368600541","posted_at":"2026-12-16T22:45:41+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> In my experience the leaders still at OpenAI just want to release models quickly. They don't understand the big picture, or don't want to think about it. Look at these quotes about Head of Safety Mia Glaese:
+>
+> &gt; "I witnessed a senior executive, the VP of Research of Alignment and Safety, Mia Glaese, ask on multiple occasions to shorten the timeline for third-party safety testing."
+>
+> &gt; "Most people involved agreed to give METR this level of access, including OpenAI's Chief Research Officer Mark Chen. But then Mia Glaese … requested the decision be put on hold."
+>
+> &gt; "a safety researcher circulated an internal post titled '&#91;GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' … It is my understanding that the VP of Research of Alignment and Safety &#91;Mia] then told this researcher that they would not be promoted, in part, due to sharing this post."
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
