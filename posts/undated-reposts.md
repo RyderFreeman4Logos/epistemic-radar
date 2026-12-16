@@ -277824,6 +277824,65 @@
 
 **Reposted by** @matthewktromp, @robbensinger · repost time unknown
 
+## [@dons_korea · 2026-12-16T06:20:25+00:00](<https://x.com/i/status/2133084816803598785>)
+
+<!-- radar-post {"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"repost","links":["https://t.co/I1JlBw49WZ","https://t.co/ThlgEY5JWo","https://www.donsnews.com"],"media":[{"height":842,"id":"2133084228107816960","type":"photo","url":"https://pbs.twimg.com/media/HZo8zcxa0AA4mPs.jpg","width":1828}],"post_id":"2133084816803598785","post_url":"https://x.com/i/status/2133084816803598785","posted_at":"2026-12-16T06:20:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Seokkown","id":"1671491120294137857","name":"GON"},"kind":"quote","links":["https://t.co/19LbtjbJzL","https://www.donsnews.com"],"post_id":"2133082243405090838","post_url":"https://x.com/i/status/2133082243405090838","posted_at":"2026-12-16T06:10:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"original","media":[{"height":610,"id":"2133071970644467712","type":"photo","url":"https://pbs.twimg.com/media/HZoxp-KbIAAHsC1.jpg","width":1397}],"post_id":"2133072255240532165","post_url":"https://x.com/i/status/2133072255240532165","posted_at":"2026-12-16T05:30:30+00:00"},"quotes":"https://x.com/i/status/2133072255240532165"},"quotes":"https://x.com/i/status/2133082243405090838","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> DONS 뉴스 속보는 가입만 하시면 누구나 보실 수 있습니다.
+> 데이터 수집 비용이 꽤 많이 들어간 만큼.. 뉴스 확인용도로도 충분히 의미가 있으니 무료로 가입하시고 보시면 좋습니다. 🙏
+> https://t.co/I1JlBw49WZ https://t.co/ThlgEY5JWo
+
+**Quote** · <https://x.com/i/status/2133082243405090838>
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/I1JlBw49WZ> · <https://t.co/ThlgEY5JWo> · <https://www.donsnews.com>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZo8zcxa0AA4mPs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZo8zcxa0AA4mPs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZo8zcxa0AA4mPs?format=jpg&amp;name=orig>)
+
+### [@Seokkown · 2026-12-16T06:10:12+00:00](<https://x.com/i/status/2133082243405090838>) · Quoted by [@dons_korea](<https://x.com/i/status/2133084816803598785>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/19LbtjbJzL 정말 잘 보고 있습니다
+
+**Quote** · <https://x.com/i/status/2133072255240532165>
+
+**Links** · <https://t.co/19LbtjbJzL> · <https://www.donsnews.com>
+
+#### [@dons_korea · 2026-12-16T05:30:30+00:00](<https://x.com/i/status/2133072255240532165>) · Quoted by [@Seokkown](<https://x.com/i/status/2133082243405090838>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> &#91; 중국 "트럼프가 반도체 수출 늘릴 의향 밝혔다".. 미국 측 확인은 아직 없다. ]
+>
+> 트럼프 대통령과 시진핑 주석이 G20 정상회의가 끝난 15일 밤 마이애미 도럴 리조트에서 만찬을 했다.
+>
+> 올해 네 번째 만남이다.
+>
+> 중국 신화통신은 트럼프가 "미국은 중국에 더 많은 반도체를 수출할 의향이 있다"고 말했고, 양국이 반도체 분야에서 협력하기로 했다고 발표했다.
+>
+> 대만에 대해서는 트럼프가 미국의 정책에 변함이 없으며 대만 지도자의 구상과 행동을 지지하지 않는다고 말했다고 전했다.
+>
+> 다만 이건 중국 측 발표...
+>
+> 발표문에는 어떤 회사의 어떤 칩인지.. 어떤 규제를 푼다는 것인지가 전혀 없다.
+>
+> 만찬 전 백악관은 칩 수출 문제는 의제가 아니라고 했고, 미국 관리도 수출 통제는 협상 대상이 아니라고 말했다.
+>
+> 미중 무역 휴전은 1월 10일에 만료된다.. 실제로 수출이 풀리는지는 휴전 연장 조건과 미국 정부의 후속 조치에서 확인해야 한다.
+>
+> 주식시장은 해당 뉴스 이후 상승흐름으로 전환.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoxp-KbIAAHsC1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoxp-KbIAAHsC1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoxp-KbIAAHsC1?format=jpg&amp;name=orig>)
+
 ## [@VitalikButerin · 2026-12-16T07:14:22+00:00](<https://x.com/i/status/2133098391324459202>)
 
 <!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2133098391324459202","post_url":"https://x.com/i/status/2133098391324459202","posted_at":"2026-12-16T07:14:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133084070946930989","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
