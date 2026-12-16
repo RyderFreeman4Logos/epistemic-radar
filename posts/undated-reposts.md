@@ -275983,6 +275983,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132915479542984704/vid/avc1/1080x1920/q4mt7pKsLDEBTxW0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132915479542984704/img/LuLUekATiCPavJHE.jpg>)
 
+## [@MiaAI_lab · 2026-12-15T19:15:21+00:00](<https://x.com/i/status/2132917448156627041>)
+
+<!-- radar-post {"author":{"handle":"MiaAI_lab","id":"1550009227493752834","name":"Mia"},"kind":"repost","links":["https://t.co/ebTPBkqIpZ"],"media":[{"height":796,"id":"2132917435976093696","type":"photo","url":"https://pbs.twimg.com/media/HZmlG3qXkAAITYT.jpg","width":1976}],"post_id":"2132917448156627041","post_url":"https://x.com/i/status/2132917448156627041","posted_at":"2026-12-15T19:15:21+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> DeepSeek V4.1 Flash 1214 is the best local model you can run right now, period.
+>
+> I don't take AA scores that serious, but the new scores 41 in intelligence, beating Ergo, and just below Qwen4-Max and GLM 5.4.
+>
+> To me it feels VERY intellectual and very FAST! https://t.co/ebTPBkqIpZ
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/ebTPBkqIpZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT?format=jpg&amp;name=orig>)
+
 ## [@robertwrighter · 2026-12-15T19:31:47+00:00](<https://x.com/i/status/2132921581877764473>)
 
 <!-- radar-post {"author":{"handle":"robertwrighter","id":"111456333","name":"Robert Wright"},"kind":"repost","links":["https://t.co/feNXoFJxKA"],"media":[{"height":592,"id":"2132921168302583809","type":"photo","url":"https://pbs.twimg.com/media/HZmogHqWMAEdjkF.png","width":733}],"post_id":"2132921581877764473","post_url":"https://x.com/i/status/2132921581877764473","posted_at":"2026-12-15T19:31:47+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -276947,6 +276968,56 @@
 **Quote** · <https://x.com/i/status/2133046446173876473> · archived separately
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@wenhaocha1 · 2026-12-16T04:11:55+00:00](<https://x.com/i/status/2133052475750191226>)
+
+<!-- radar-post {"author":{"handle":"wenhaocha1","id":"1483945570595127298","name":"Wenhao Chai"},"kind":"repost","links":["https://blog.mlc.ai/2026/11/24/what-must-we-trust-verifying-production-gpu-kernels-with-a-core-assumption-split","https://p-b-p-b.github.io/blog/2026/lachesis-part-1/","https://t.co/HHkZ08TbtN","https://t.co/ph405IXTOK","https://t.co/wYK27lWu1L","https://tensorlean.ai/"],"media":[{"duration":16,"format":"video/mp4","height":1440,"id":"2133050447883800577","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133050447883800577/img/t6lQXjPwUANtxaHW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133050447883800577/vid/avc1/2560x1440/MPsHVV1alTZjWfCH.mp4","width":2560}],"post_id":"2133052475750191226","post_url":"https://x.com/i/status/2133052475750191226","posted_at":"2026-12-16T04:11:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Builtin_Pb","id":"1843359829550870528","name":"Bo Peng"},"kind":"original","media":[{"duration":77,"format":"video/mp4","height":1080,"id":"2133002185994801152","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133002185994801152/img/rozWNcNSreWyQpgy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133002185994801152/vid/avc1/1920x1080/rP1qjcez6kWyenTq.mp4","width":1920}],"post_id":"2133002259948769389","post_url":"https://x.com/i/status/2133002259948769389","posted_at":"2026-12-16T00:52:22+00:00"},"quotes":"https://x.com/i/status/2133002259948769389","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> we burn 6.8B output tokens before this final swarm run, 1/20 to OpenAI Navier-Stokes run 😰
+>
+> mission conducted by Gemini 4 Carbon, Gemini 4 Neon, GPT 6.2/6.3 Astra, Claude Opus 5.5, and Claude Fable 5.2
+>
+> Lean is not easy to handle but once it's done, we have the guarantee. we believe (formal) verification is the end of whole code and infra.&#32;
+>
+> blog: https://t.co/HHkZ08TbtN
+>
+> there is some other amazing team working on this as well.
+>
+> https://t.co/ph405IXTOK
+>
+> https://t.co/wYK27lWu1L
+
+**Quote** · <https://x.com/i/status/2133002259948769389>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://blog.mlc.ai/2026/11/24/what-must-we-trust-verifying-production-gpu-kernels-with-a-core-assumption-split> · <https://p-b-p-b.github.io/blog/2026/lachesis-part-1/> · <https://t.co/HHkZ08TbtN> · <https://t.co/ph405IXTOK> · <https://t.co/wYK27lWu1L> · <https://tensorlean.ai/>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133050447883800577/img/t6lQXjPwUANtxaHW.jpg>)](<https://video.twimg.com/amplify_video/2133050447883800577/vid/avc1/2560x1440/MPsHVV1alTZjWfCH.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133050447883800577/vid/avc1/2560x1440/MPsHVV1alTZjWfCH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133050447883800577/img/t6lQXjPwUANtxaHW.jpg>)
+
+### [@Builtin_Pb · 2026-12-16T00:52:22+00:00](<https://x.com/i/status/2133002259948769389>) · Quoted by [@wenhaocha1](<https://x.com/i/status/2133052475750191226>)
+
+<!-- radar-text quote_post.text -->
+> Introducing Lachesis: Proving GPU kernels in Lean.&#32;
+>
+> Kernels are incredibly complex parallel programs. Hundreds of threads weaved together over thousands of lines of code, with delicate sync patterns.&#32;
+>
+> We formally prove FlashAttention-4: race-free, fault-free, deadlock-free, and numeric error within a tight bound, all within a few hours.&#32;
+>
+> Scaling up, your entire training stack might be verified in a few days.&#32;
+>
+> 1/
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133002185994801152/img/rozWNcNSreWyQpgy.jpg>)](<https://video.twimg.com/amplify_video/2133002185994801152/vid/avc1/1920x1080/rP1qjcez6kWyenTq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133002185994801152/vid/avc1/1920x1080/rP1qjcez6kWyenTq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133002185994801152/img/rozWNcNSreWyQpgy.jpg>)
 
 ## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
 
