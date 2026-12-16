@@ -275612,6 +275612,40 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@ivanfioravanti · 2026-12-15T17:20:01+00:00](<https://x.com/i/status/2132888421504802932>)
+
+<!-- radar-post {"author":{"handle":"ivanfioravanti","id":"43874767","name":"Ivan Fioravanti"},"kind":"repost","links":["https://developers.openai.com/showcase/vesper-house","https://t.co/Tf9xbeFDgT"],"media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2132888071645364225","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888071645364225/img/RHat9uW_TUgKQtGE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888071645364225/vid/avc1/1920x1080/0WxEcaWf4c73MCh5.mp4","width":1920},{"duration":50,"format":"video/mp4","height":720,"id":"2132888352638599168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4","width":1280}],"post_id":"2132888421504802932","post_url":"https://x.com/i/status/2132888421504802932","posted_at":"2026-12-15T17:20:01+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Same prompts. Open model vs frontier. The gap is real, but smaller than I expected 👀
+>
+> I love everything @Dimillian builds, so I rebuilt his Vesper House with DeepSeek V4.1 Flash 1214, running 100% local.
+>
+> • Same original prompts, just an additional round to optimize exterior lights, it was too dark after round 2
+> • Astra 6.3 still wins clearly, it's a great model!
+> • DeepSeek 1214 did surprisingly good!
+> • Ran on: 4× DGX Spark using spark-ds41f
+>
+> Verdict: not a match for Astra 6.3, but a solid result from a model you can run at home.
+>
+> Original prompts: https://t.co/Tf9xbeFDgT
+>
+> Side by side 👇
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://developers.openai.com/showcase/vesper-house> · <https://t.co/Tf9xbeFDgT>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132888071645364225/img/RHat9uW_TUgKQtGE.jpg>)](<https://video.twimg.com/amplify_video/2132888071645364225/vid/avc1/1920x1080/0WxEcaWf4c73MCh5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132888071645364225/vid/avc1/1920x1080/0WxEcaWf4c73MCh5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132888071645364225/img/RHat9uW_TUgKQtGE.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg>)](<https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg>)
+
 ## [@JakeSherman · 2026-12-15T17:34:18+00:00](<https://x.com/i/status/2132892017730498637>)
 
 <!-- radar-post {"author":{"handle":"JakeSherman","id":"21252618","name":"Jake Sherman"},"kind":"repost","post_id":"2132892017730498637","post_url":"https://x.com/i/status/2132892017730498637","posted_at":"2026-12-15T17:34:18+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -275984,6 +276018,23 @@
 > Hearing frontier companies start to say they won’t do “full” recursive self-improvement, and now I’m wondering if that just means they’ll keep a human in the loop somewhere who hits a button to “continue” every now and then
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@anomalyco · 2026-12-15T21:16:39+00:00](<https://x.com/i/status/2132947973566824599>)
+
+<!-- radar-post {"author":{"handle":"anomalyco","id":"18323344","name":"Anomaly"},"kind":"repost","links":["https://t.co/YuH8QZfdlI"],"media":[{"duration":60,"format":"video/mp4","height":720,"id":"2132947715780681728","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132947715780681728/img/iiUP-BZDAGswzOkQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132947715780681728/vid/avc1/1280x720/9MvvAfPaS6rYRHkQ.mp4","width":1280}],"post_id":"2132947973566824599","post_url":"https://x.com/i/status/2132947973566824599","posted_at":"2026-12-15T21:16:39+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> they are coming for your models https://t.co/YuH8QZfdlI
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://t.co/YuH8QZfdlI>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132947715780681728/img/iiUP-BZDAGswzOkQ.jpg>)](<https://video.twimg.com/amplify_video/2132947715780681728/vid/avc1/1280x720/9MvvAfPaS6rYRHkQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132947715780681728/vid/avc1/1280x720/9MvvAfPaS6rYRHkQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132947715780681728/img/iiUP-BZDAGswzOkQ.jpg>)
 
 ## [@eccentric1ty · 2026-12-15T21:44:26+00:00](<https://x.com/i/status/2132954964725239910>)
 
