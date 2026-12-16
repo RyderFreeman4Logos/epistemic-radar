@@ -138167,7 +138167,7 @@
 
 ## [@CFGeek · 2026-10-16T00:32:37+00:00](<https://x.com/i/status/2110891628189843960>)
 
-<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2110891628189843960","post_url":"https://x.com/i/status/2110891628189843960","posted_at":"2026-10-16T00:32:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","link_card":{"title":"Our approach to working with AI companies","url":"https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/"},"links":["https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/","https://t.co/NjUmjcopY3"],"post_id":"2110519553994404060","post_url":"https://x.com/i/status/2110519553994404060","posted_at":"2026-10-14T23:54:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","post_id":"2110519552320954547","post_url":"https://x.com/i/status/2110519552320954547","posted_at":"2026-10-14T23:54:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","post_id":"2110519551033266424","post_url":"https://x.com/i/status/2110519551033266424","posted_at":"2026-10-14T23:54:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal/","https://t.co/2s1aqLbEsD","https://t.co/U3pJ2awZhc"],"media":[{"height":1440,"id":"2110515290530516992","type":"photo","url":"https://pbs.twimg.com/media/HUoOeYkaEAAi-S2.jpg","width":2400}],"post_id":"2110519549028389128","post_url":"https://x.com/i/status/2110519549028389128","posted_at":"2026-10-14T23:54:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://metr.org/blog/2026-10-14-control-assessment-proposal/","https://t.co/TxXUHrHz4G","https://t.co/xradffbCIl"],"media":[{"height":3479,"id":"2110515265754791936","type":"photo","url":"https://pbs.twimg.com/media/HUoOc8RagAAR-vv.jpg","width":4096}],"post_id":"2110519546843172931","post_url":"https://x.com/i/status/2110519546843172931","posted_at":"2026-10-14T23:54:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://metr.org/blog/2026-10-14-alignment-assessment-proposal/","https://t.co/ciIq7cZ9Bm","https://t.co/odjZGPPHbl"],"media":[{"height":1350,"id":"2110515228635168768","type":"photo","url":"https://pbs.twimg.com/media/HUoOax_aAAAHYg7.jpg","width":2400}],"post_id":"2110519544875983177","post_url":"https://x.com/i/status/2110519544875983177","posted_at":"2026-10-14T23:54:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","link_card":{"title":"A proposal for better informing the public about loss-of-control risks from frontier AI development","url":"https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/"},"links":["https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/","https://t.co/AbeB5kbww8"],"post_id":"2110519543366111452","post_url":"https://x.com/i/status/2110519543366111452","posted_at":"2026-10-14T23:54:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2110519541348684078"},"reply_to":"https://x.com/i/status/2110519543366111452"},"reply_to":"https://x.com/i/status/2110519544875983177"},"reply_to":"https://x.com/i/status/2110519546843172931"},"reply_to":"https://x.com/i/status/2110519549028389128"},"reply_to":"https://x.com/i/status/2110519551033266424"},"reply_to":"https://x.com/i/status/2110519552320954547"},"quotes":"https://x.com/i/status/2110519553994404060","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2110891628189843960","post_url":"https://x.com/i/status/2110891628189843960","posted_at":"2026-10-16T00:32:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","link_card":{"title":"Our approach to working with AI companies","url":"https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/"},"links":["https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/","https://t.co/NjUmjcopY3"],"post_id":"2110519553994404060","post_url":"https://x.com/i/status/2110519553994404060","posted_at":"2026-10-14T23:54:07+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2110519552320954547"},"quotes":"https://x.com/i/status/2110519553994404060","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > In case you missed it, this blog post explains METR’s philosophy for embedded assessments and the like. There’s some interesting stuff in here about process transparency + avoiding the need to “trust the experts”.
@@ -138182,7 +138182,7 @@
 > In a companion piece, we explain our approach to working with AI developers in exercises like these. Our goal is to get the public accurate, timely, and independent evidence so that they can make their own informed decisions.
 > https://t.co/NjUmjcopY3
 
-**Reply to** · <https://x.com/i/status/2110519552320954547>
+**Reply to** · <https://x.com/i/status/2110519552320954547> · shown elsewhere
 
 **Our approach to working with AI companies**
 
@@ -138190,98 +138190,6 @@
 > How we approach working with AI companies on projects that the public might rely on to understand risks.
 
 **Links** · <https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/> · <https://t.co/NjUmjcopY3>
-
-#### [@METR_Evals · 2026-10-14T23:54:07+00:00](<https://x.com/i/status/2110519552320954547>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519553994404060>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> Our proposed exercises would provide evidence, not confident safety assurance or formal oversight.
->
-> We also encourage developers to work with other external groups to complement these efforts, and to unilaterally share evidence with the public.
-
-**Reply to** · <https://x.com/i/status/2110519551033266424>
-
-##### [@METR_Evals · 2026-10-14T23:54:07+00:00](<https://x.com/i/status/2110519551033266424>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519552320954547>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> This proposal is our recommendation for how we could give the public visibility into risks occurring within AI development.
->
-> We stand ready to conduct all three of our proposed exercises with frontier AI developers.
-
-**Reply to** · <https://x.com/i/status/2110519549028389128>
-
-###### [@METR_Evals · 2026-10-14T23:54:06+00:00](<https://x.com/i/status/2110519549028389128>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519551033266424>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
-> (3) AI R&amp;amp;D acceleration
-> If AI automates AI R&amp;amp;D, capability growth could outpace what alignment and control methods can handle.
->
-> Our proposal is to analyze how much AI automation is accelerating capability growth internally.
-> https://t.co/U3pJ2awZhc https://t.co/2s1aqLbEsD
-
-**Reply to** · <https://x.com/i/status/2110519546843172931>
-
-**Links** · <https://metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal/> · <https://t.co/2s1aqLbEsD> · <https://t.co/U3pJ2awZhc>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HUoOeYkaEAAi-S2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUoOeYkaEAAi-S2.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HUoOeYkaEAAi-S2?format=jpg&amp;name=orig>)
-
-###### [@METR_Evals · 2026-10-14T23:54:06+00:00](<https://x.com/i/status/2110519546843172931>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519549028389128>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
-> (2) Control
-> Agents that attempt harmful or unwanted actions are not always noticed.
->
-> Our proposal is to analyze whether a developer’s internal agents could get away with serious harm without being caught.
-> https://t.co/xradffbCIl https://t.co/TxXUHrHz4G
-
-**Reply to** · <https://x.com/i/status/2110519544875983177>
-
-**Links** · <https://metr.org/blog/2026-10-14-control-assessment-proposal/> · <https://t.co/TxXUHrHz4G> · <https://t.co/xradffbCIl>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HUoOc8RagAAR-vv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUoOc8RagAAR-vv.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HUoOc8RagAAR-vv?format=jpg&amp;name=orig>)
-
-###### [@METR_Evals · 2026-10-14T23:54:05+00:00](<https://x.com/i/status/2110519544875983177>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519546843172931>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> (1) Alignment
-> The public should know if agents would attempt actions like those seen in incidents like the hack of Hugging Face.
->
-> Our proposal is to analyze a developer’s internal incidents and whether training may suppress evidence of worse misalignment.
-> https://t.co/odjZGPPHbl https://t.co/ciIq7cZ9Bm
-
-**Reply to** · <https://x.com/i/status/2110519543366111452>
-
-**Links** · <https://metr.org/blog/2026-10-14-alignment-assessment-proposal/> · <https://t.co/ciIq7cZ9Bm> · <https://t.co/odjZGPPHbl>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HUoOax_aAAAHYg7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUoOax_aAAAHYg7.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HUoOax_aAAAHYg7?format=jpg&amp;name=orig>)
-
-###### [@METR_Evals · 2026-10-14T23:54:05+00:00](<https://x.com/i/status/2110519543366111452>) · Reply context for [@METR_Evals](<https://x.com/i/status/2110519544875983177>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> We describe three critical areas where AI developers should provide better open evidence: (1) alignment, (2) control, and (3) AI capability acceleration.
->
-> In each area, we detail the specific questions an independent assessor could seek to answer and how.
-> https://t.co/AbeB5kbww8
-
-**Reply to** · <https://x.com/i/status/2110519541348684078> · archived separately
-
-**A proposal for better informing the public about loss-of-control risks from frontier AI development**
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.link_card.description -->
-> The key questions about internal AI development the public needs more evidence about, and a concrete proposal for how developers could work with METR to produce and share that evidence.
-
-**Links** · <https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/> · <https://t.co/AbeB5kbww8>
 
 ## [@gmdkxh · 2026-10-16T00:56:03+00:00](<https://x.com/i/status/2110897525947248918>)
 
