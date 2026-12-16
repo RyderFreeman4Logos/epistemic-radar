@@ -195605,7 +195605,7 @@
 **Hy4 Flash Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter**
 
 <!-- radar-text link_card.description -->
-> Drop-in Hy4 Flash Abliterated / Uncensored API for any OpenAI SDK — 1M context — $0.07 / $0.28 per 1M tokens, p50 3509ms via OrcaRouter. Zero markup. Zero…
+> Drop-in Hy4 Flash Abliterated / Uncensored API for any OpenAI SDK — 1M context — $0.07 / $0.28 per 1M tokens, p50 3608ms via OrcaRouter. Zero markup. Zero…
 
 **Links** · <https://t.co/6mAKUqB9v1> · <https://www.orcarouter.ai/models/orca/orcacyber-hy4-flash>
 
