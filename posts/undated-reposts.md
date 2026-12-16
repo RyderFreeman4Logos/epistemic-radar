@@ -267402,7 +267402,7 @@
 
 ## [@ourfuturesfirst · 2026-12-09T20:02:00+00:00](<https://x.com/i/status/2130754857678090520>)
 
-<!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 100+ universities are calling for safer AI. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"ourfuturesfirst","id":"2125358782418944001","name":"Our Futures First"},"kind":"repost","link_card":{"title":"Students at 140+ universities are calling for AI that puts our futures first. Add your name.","url":"https://ourfuturesfirst.org/?v=8"},"links":["https://ourfuturesfirst.org/?v=8","https://t.co/VCtEWVNN4L"],"post_id":"2130754857678090520","post_url":"https://x.com/i/status/2130754857678090520","posted_at":"2026-12-09T20:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > Today, we released our student-written open letter. Over 650 students from ~100 universities helped decide the final text (see the thread below).
@@ -267411,10 +267411,10 @@
 
 **Reposted by** @robbensinger, @KatjaGrace · repost time unknown
 
-**Students at 100+ universities are calling for safer AI. Add your name.**
+**Students at 140+ universities are calling for AI that puts our futures first. Add your name.**
 
 <!-- radar-text link_card.description -->
-> Students nationwide are shaping an open letter for safer AI and asking what belongs in it.
+> Students nationwide are signing a statement for safer AI.
 
 **Links** · <https://ourfuturesfirst.org/?v=8> · <https://t.co/VCtEWVNN4L>
 
