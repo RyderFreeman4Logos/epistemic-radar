@@ -239282,6 +239282,30 @@
 
 [Video](<https://video.twimg.com/amplify_video/2128158251921608704/vid/avc1/1080x1920/sykpuU85x32drKOX.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128158251921608704/img/O44vUeTYAQo14qtM.jpg>)
 
+## [@daibond_alpha · 2026-12-02T16:30:00+00:00](<https://x.com/i/status/2128164793517588719>)
+
+<!-- radar-post {"author":{"handle":"daibond_alpha","id":"870035202","name":"Bo Dai"},"kind":"repost","media":[{"height":910,"id":"2127923786809028608","type":"photo","url":"https://pbs.twimg.com/media/HYfnaO3bMAAEICb.jpg","width":1770}],"post_id":"2128164793517588719","post_url":"https://x.com/i/status/2128164793517588719","posted_at":"2026-12-02T16:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 2/5 Part I (SSL). The spectral view unifies the messy zoo of modern SSL (SimCLR, BYOL, DINO, MAE, JEPA, diffusion, GPT, and so on). Underneath, they all approximate one object—the SVD of PMI between two views (x, x′):
+>
+> P(x, x′) / (P(x) P(x′)) = ⟨φ(x), φ(x′)⟩
+>
+> SSL algorithms differ only in how they parametrize and fit it.
+>
+> This view also:
+> - Connects SSL to classic representation learning (PCA, LLE, Isomap, t-SNE)
+> - Resolves puzzles (batch-size bias, diffusion vs. DAE, MAE readout)
+> - Derives new algorithms systematically (Unbiased VICReg, generalized power iteration)
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYfnaO3bMAAEICb?format=jpg&amp;name=orig>)
+
 ## [@ericjmichaud_ · 2026-12-02T16:37:29+00:00](<https://x.com/i/status/2128166677133377652>)
 
 <!-- radar-post {"author":{"handle":"ericjmichaud_","id":"3013822602","name":"Eric J. Michaud"},"kind":"repost","links":["https://simplex.pub/character-counts","https://t.co/hWpi6Z59GP","https://t.co/t6J75QKTFe"],"media":[{"duration":43.1,"format":"video/mp4","height":1080,"id":"2128161316573761536","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128161316573761536/img/HeiPjcfAD2cXRXGr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128161316573761536/vid/avc1/1920x1080/tUj0QLQ6ryB-Chzm.mp4","width":1920}],"post_id":"2128166677133377652","post_url":"https://x.com/i/status/2128166677133377652","posted_at":"2026-12-02T16:37:29+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
