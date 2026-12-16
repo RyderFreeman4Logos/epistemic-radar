@@ -276272,6 +276272,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=orig>)
 
+## [@1nf0s3cpt · 2026-12-16T00:25:32+00:00](<https://x.com/i/status/2132995504741220535>)
+
+<!-- radar-post {"author":{"handle":"1nf0s3cpt","id":"219517617","name":"SunSec"},"kind":"repost","links":["https://t.co/WEOKUY3vPf"],"media":[{"height":1280,"id":"2132995498147782656","type":"photo","url":"https://pbs.twimg.com/media/HZnsGr6bIAAYjgE.jpg","width":1280}],"post_id":"2132995504741220535","post_url":"https://x.com/i/status/2132995504741220535","posted_at":"2026-12-16T00:25:32+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 我把 UnPhishable 分成 10 集教學，帶你認識 50 種釣魚攻擊手法，學會辨識威脅與防禦技巧，守住自己的荷包！
+>
+> 👇全系列已公開。 https://t.co/WEOKUY3vPf
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://t.co/WEOKUY3vPf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
