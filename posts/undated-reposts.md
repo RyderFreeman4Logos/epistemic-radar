@@ -37421,6 +37421,22 @@
 
 **Links** · [https://cn.nytimes.com/business/20251016/nvidia-chips-china-megaspeed/?utm_source=tw-nytimeschinese&amp;utm_medium=social&amp;utm_campaign=cur](<https://cn.nytimes.com/business/20251016/nvidia-chips-china-megaspeed/?utm_source=tw-nytimeschinese&amp;utm_medium=social&amp;utm_campaign=cur>) · <https://t.co/bDyL1k5lhY>
 
+## [@herandrews · 2025-10-16T12:01:24+00:00](<https://x.com/i/status/1978793394978603116>)
+
+<!-- radar-post {"author":{"handle":"herandrews","id":"35199446","name":"Helen Andrews"},"kind":"repost","link_card":{"title":"The Great Feminization","url":"https://www.compactmag.com/article/the-great-feminization/"},"links":["https://t.co/6R9wwGvUVh","https://www.compactmag.com/article/the-great-feminization/"],"post_id":"1978793394978603116","post_url":"https://x.com/i/status/1978793394978603116","posted_at":"2025-10-16T12:01:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> How I came to see the “Great Feminization” as the most significant event of our century—and a potential threat to civilization. https://t.co/6R9wwGvUVh
+
+**Reposted by** @suwakopro · repost time unknown
+
+**The Great Feminization**
+
+<!-- radar-text link_card.description -->
+> In 2019, I read an article about Larry Summers and Harvard that changed the way I look at the world.
+
+**Links** · <https://t.co/6R9wwGvUVh> · <https://www.compactmag.com/article/the-great-feminization/>
+
 ## [@austinc3301 · 2025-10-16T14:48:39+00:00](<https://x.com/i/status/1978835485775515920>)
 
 <!-- radar-post {"author":{"handle":"austinc3301","id":"1013086717530820608","name":"Agus 🔸"},"kind":"repost","links":["https://t.co/lPUNV4x9Ql"],"media":[{"duration":37.823,"format":"video/mp4","height":720,"id":"1978835322893955072","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1978835322893955072/img/z2EEGVKUxTULHmSM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1978835322893955072/vid/avc1/1280x720/hP5MB4dQJZZ9GQVQ.mp4","width":1280}],"post_id":"1978835485775515920","post_url":"https://x.com/i/status/1978835485775515920","posted_at":"2025-10-16T14:48:39+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -81064,6 +81080,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HMEfnAMbAAAlKme?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMEfnAMbAAAlKme.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HMEfnAMbAAAlKme?format=jpg&amp;name=orig>)
+
+## [@aneeshers · 2026-06-30T15:03:17+00:00](<https://x.com/i/status/2071972849028620360>)
+
+<!-- radar-post {"author":{"handle":"aneeshers","id":"1262509467268194306","name":"Aneesh Muppidi"},"kind":"repost","links":["https://t.co/eEPDlHowEZ"],"media":[{"duration":100.778,"format":"video/mp4","height":720,"id":"2071860827364143105","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2071860827364143105/img/o_58yfEIWwT0X5Uz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2071860827364143105/vid/avc1/1280x720/5oV7z5kuJ86NSrFE.mp4","width":1280}],"post_id":"2071972849028620360","post_url":"https://x.com/i/status/2071972849028620360","posted_at":"2026-06-30T15:03:17+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing Real-time RL.
+>
+> In the real world, time isn't free. The environment keeps "moving" even when you're computing your next action.
+>
+> We show how RL agents can learn to adaptively think in real-time games.
+>
+> 1/🧵 https://t.co/eEPDlHowEZ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/eEPDlHowEZ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2071860827364143105/img/o_58yfEIWwT0X5Uz.jpg>)](<https://video.twimg.com/amplify_video/2071860827364143105/vid/avc1/1280x720/5oV7z5kuJ86NSrFE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2071860827364143105/vid/avc1/1280x720/5oV7z5kuJ86NSrFE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2071860827364143105/img/o_58yfEIWwT0X5Uz.jpg>)
 
 ## [@Democracy_fev64 · 2026-06-30T17:03:56+00:00](<https://x.com/i/status/2072003211691475036>)
 
@@ -162231,6 +162270,22 @@
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
+## [@VesselGhost1984 · 2026-11-04T04:30:11+00:00](<https://x.com/i/status/2117836785145512076>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","post_id":"2117836785145512076","post_url":"https://x.com/i/status/2117836785145512076","posted_at":"2026-11-04T04:30:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"original","post_id":"2041603725555372046","post_url":"https://x.com/i/status/2041603725555372046","posted_at":"2026-04-07T19:47:13+00:00"},"quotes":"https://x.com/i/status/2041603725555372046","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 两年前是驴党太烂了给了川普二进宫的机会，今天蓝潮如期而至不等于驴党变好了。
+
+**Quote** · <https://x.com/i/status/2041603725555372046>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@VesselGhost1984 · 2026-04-07T19:47:13+00:00](<https://x.com/i/status/2041603725555372046>) · Quoted by [@VesselGhost1984](<https://x.com/i/status/2117836785145512076>)
+
+<!-- radar-text quote_post.text -->
+> 此时此刻，会不自觉的想起那句话，留给特朗普的时间不多了
+
 ## [@Kenntnis22 · 2026-11-04T04:45:00+00:00](<https://x.com/i/status/2117840511989911951>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":1389.888,"format":"video/mp4","height":720,"id":"2117746813079867393","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117746813079867393/img/KsMXlLT-LkjM3CmB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117746813079867393/vid/avc1/1280x720/NoXXHIkslwXjeHj9.mp4","width":1280}],"post_id":"2117840511989911951","post_url":"https://x.com/i/status/2117840511989911951","posted_at":"2026-11-04T04:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -232554,6 +232609,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HYPjR6WXMAABPn4?format=jpg&amp;name=orig>)
 
+## [@hrkrshnn · 2026-11-29T14:02:00+00:00](<https://x.com/i/status/2127040383767228464>)
+
+<!-- radar-post {"author":{"handle":"hrkrshnn","id":"1277161565993615363","name":"Hari"},"kind":"repost","link_card":{"title":"What formal verification is in reality","url":"https://formalverification.fail/"},"links":["https://formalverification.fail/","https://t.co/msVOrfPJgZ"],"post_id":"2127040383767228464","post_url":"https://x.com/i/status/2127040383767228464","posted_at":"2026-11-29T14:02:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Formal verification fails.
+>
+> Formal methods are getting a lot of attention with AI driving the specification process. People are getting one shot at the 'magic pill' of formal verification, mathematical correctness, and the promise of bug-free software.
+>
+> I've worked on compilers, linear solvers, complex formal verification, and seen this end-to-end. Many of our customers who have high-stakes software have also done formal verification of their programs.
+>
+> Unfortunately, it's not the magic pill people make it out to be. I curated a list of examples of failures.
+>
+> https://t.co/msVOrfPJgZ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**What formal verification is in reality**
+
+<!-- radar-text link_card.description -->
+> Bugs that slipped past proofs, errors in the proofs themselves, and the original reports explaining what went wrong.
+
+**Links** · <https://formalverification.fail/> · <https://t.co/msVOrfPJgZ>
+
 ## [@mjnblack · 2026-11-29T14:07:21+00:00](<https://x.com/i/status/2127041728901185808>)
 
 <!-- radar-post {"author":{"handle":"mjnblack","id":"258481206","name":"Julia Black"},"kind":"repost","links":["https://t.co/H7Ml3GDz1i"],"media":[{"height":275,"id":"2127041726330081280","type":"photo","url":"https://pbs.twimg.com/media/HYTFLjhWkAAjyMm.jpg","width":1206},{"height":682,"id":"2127041726359482368","type":"photo","url":"https://pbs.twimg.com/media/HYTFLjoXMAA4VWr.jpg","width":1206}],"post_id":"2127041728901185808","post_url":"https://x.com/i/status/2127041728901185808","posted_at":"2026-11-29T14:07:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2126956656768799014","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -233634,6 +233713,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HYWdUF2bAAAj34w?format=jpg&amp;name=orig>)
 
+## [@Jg0ayo · 2026-11-30T06:43:26+00:00](<https://x.com/i/status/2127292401257738711>)
+
+<!-- radar-post {"author":{"handle":"Jg0ayo","id":"2093348980507938816","name":"春"},"kind":"repost","post_id":"2127292401257738711","post_url":"https://x.com/i/status/2127292401257738711","posted_at":"2026-11-30T06:43:26+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 中国って男の娘強豪国だよな
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@labubu_trader · 2026-11-30T06:51:34+00:00](<https://x.com/i/status/2127294447465742763>)
 
 <!-- radar-post {"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"repost","post_id":"2127294447465742763","post_url":"https://x.com/i/status/2127294447465742763","posted_at":"2026-11-30T06:51:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pequityresearch","id":"1650268779786452992","name":"P Equity Research 📰"},"kind":"quote","media":[{"height":1260,"id":"2127228219438796800","type":"photo","url":"https://pbs.twimg.com/media/HYVuy4fWEAA6xij.jpg","width":2400}],"post_id":"2127229107402338344","post_url":"https://x.com/i/status/2127229107402338344","posted_at":"2026-11-30T02:31:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127211912819802576"},"quotes":"https://x.com/i/status/2127229107402338344","repost_time":null,"reposted_by":[{"handle":"himself65","id":"3150623335","name":"Bread🍞"}]} -->
@@ -233662,6 +233750,64 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYVuy4fWEAA6xij?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYVuy4fWEAA6xij.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYVuy4fWEAA6xij?format=jpg&amp;name=orig>)
+
+## [@qiyuesan114514 · 2026-11-30T07:55:41+00:00](<https://x.com/i/status/2127310584748351758>)
+
+<!-- radar-post {"author":{"handle":"qiyuesan114514","id":"1951556115461783552","name":"QYS"},"kind":"repost","links":["https://t.co/V9tXyTYRSq"],"media":[{"height":1254,"id":"2127310202458529792","type":"photo","url":"https://pbs.twimg.com/media/HYW5W7Ca4AAR-4x.jpg","width":1254},{"height":1254,"id":"2127310214500347904","type":"photo","url":"https://pbs.twimg.com/media/HYW5Xn5acAAmfQO.jpg","width":1254},{"height":1254,"id":"2127310226483490816","type":"photo","url":"https://pbs.twimg.com/media/HYW5YUiasAAa6Gv.jpg","width":1254},{"height":1254,"id":"2127310234893144064","type":"photo","url":"https://pbs.twimg.com/media/HYW5Yz3b0AAp4AH.jpg","width":1254},{"height":1254,"id":"2127310252567932928","type":"photo","url":"https://pbs.twimg.com/media/HYW5Z1tbsAA10fJ.jpg","width":1254},{"height":1254,"id":"2127310264051929089","type":"photo","url":"https://pbs.twimg.com/media/HYW5agfbkAEIZSJ.jpg","width":1254},{"height":1254,"id":"2127310274747318272","type":"photo","url":"https://pbs.twimg.com/media/HYW5bIVaQAAAQHa.jpg","width":1254},{"height":1254,"id":"2127310289385443329","type":"photo","url":"https://pbs.twimg.com/media/HYW5b-3aUAE4t7J.jpg","width":1254},{"height":1254,"id":"2127310302568153088","type":"photo","url":"https://pbs.twimg.com/media/HYW5cv-agAAejTt.jpg","width":1254},{"height":1254,"id":"2127310492226179072","type":"photo","url":"https://pbs.twimg.com/media/HYW5nygaUAAkC6U.jpg","width":1254},{"height":1254,"id":"2127310571779555329","type":"photo","url":"https://pbs.twimg.com/media/HYW5sa3agAEDtSl.jpg","width":1254}],"post_id":"2127310584748351758","post_url":"https://x.com/i/status/2127310584748351758","posted_at":"2026-11-30T07:55:41+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> grok找到了什么这么开心😀
+> #ai https://t.co/V9tXyTYRSq
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/V9tXyTYRSq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYW5W7Ca4AAR-4x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5W7Ca4AAR-4x.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5W7Ca4AAR-4x?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYW5Xn5acAAmfQO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5Xn5acAAmfQO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5Xn5acAAmfQO?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HYW5YUiasAAa6Gv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5YUiasAAa6Gv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5YUiasAAa6Gv?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HYW5Yz3b0AAp4AH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5Yz3b0AAp4AH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5Yz3b0AAp4AH?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HYW5Z1tbsAA10fJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5Z1tbsAA10fJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5Z1tbsAA10fJ?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HYW5agfbkAEIZSJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5agfbkAEIZSJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5agfbkAEIZSJ?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HYW5bIVaQAAAQHa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5bIVaQAAAQHa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5bIVaQAAAQHa?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HYW5b-3aUAE4t7J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5b-3aUAE4t7J.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5b-3aUAE4t7J?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HYW5cv-agAAejTt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5cv-agAAejTt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5cv-agAAejTt?format=jpg&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HYW5nygaUAAkC6U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5nygaUAAkC6U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5nygaUAAkC6U?format=jpg&amp;name=orig>)
+
+[![Photo 11](<https://pbs.twimg.com/media/HYW5sa3agAEDtSl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYW5sa3agAEDtSl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYW5sa3agAEDtSl?format=jpg&amp;name=orig>)
 
 ## [@dingyi · 2026-11-30T07:56:01+00:00](<https://x.com/i/status/2127310669318156774>)
 
@@ -233967,6 +234113,44 @@
 **Quote** · <https://x.com/i/status/2127192480148058552> · archived separately
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@jukan05 · 2026-11-30T11:27:21+00:00](<https://x.com/i/status/2127363852488851801>)
+
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan @ SEMICON JAPAN"},"kind":"repost","links":["https://t.co/vxz21BVKPC"],"media":[{"height":519,"id":"2127363847841517568","type":"photo","url":"https://pbs.twimg.com/media/HYXqJfqaEAAUB8i.jpg","width":1320}],"post_id":"2127363852488851801","post_url":"https://x.com/i/status/2127363852488851801","posted_at":"2026-11-30T11:27:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wallstengine","id":"1508426880860704771","name":"Wall St Engine"},"kind":"original","links":["https://t.co/nXg19qgZTB"],"media":[{"height":1333,"id":"2127361121804042240","type":"photo","url":"https://pbs.twimg.com/media/HYXnq0YbQAASm3R.jpg","width":1333},{"height":1334,"id":"2127361243065487360","type":"photo","url":"https://pbs.twimg.com/media/HYXnx4HaEAA-4nO.jpg","width":1334}],"post_id":"2127361280017318021","post_url":"https://x.com/i/status/2127361280017318021","posted_at":"2026-11-30T11:17:08+00:00"},"quotes":"https://x.com/i/status/2127361280017318021","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> "Don't Hesitate, It's Go Time" https://t.co/vxz21BVKPC
+
+**Quote** · <https://x.com/i/status/2127361280017318021>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/vxz21BVKPC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYXqJfqaEAAUB8i?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYXqJfqaEAAUB8i.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYXqJfqaEAAUB8i?format=jpg&amp;name=orig>)
+
+### [@wallstengine · 2026-11-30T11:17:08+00:00](<https://x.com/i/status/2127361280017318021>) · Quoted by [@jukan05](<https://x.com/i/status/2127363852488851801>)
+
+<!-- radar-text quote_post.text -->
+> Morgan Stanley's Mike Wilson says to buy US stocks now:&#32;
+>
+> "We believe the next leg of the bull market is beginning" https://t.co/nXg19qgZTB
+
+**Links** · <https://t.co/nXg19qgZTB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYXnq0YbQAASm3R?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYXnq0YbQAASm3R.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYXnq0YbQAASm3R?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYXnx4HaEAA-4nO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYXnx4HaEAA-4nO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYXnx4HaEAA-4nO?format=jpg&amp;name=orig>)
 
 ## [@thorstenball · 2026-11-30T11:31:19+00:00](<https://x.com/i/status/2127364851723026763>)
 
@@ -234754,6 +234938,36 @@
 >
 > 物价跟日本差不多，但薪资跟中国差不多，感觉生活在这里的泰国人好绝望…
 
+## [@xxm459259 · 2026-11-30T16:30:08+00:00](<https://x.com/i/status/2127440051110101107>)
+
+<!-- radar-post {"author":{"handle":"xxm459259","id":"383503253","name":"Micro 小熊猫"},"kind":"repost","post_id":"2127440051110101107","post_url":"https://x.com/i/status/2127440051110101107","posted_at":"2026-11-30T16:30:08+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 太可怕了，我听到的最新版本已经是小岛秀夫加入了Anthropic。。
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@OpenRouter · 2026-11-30T16:37:17+00:00](<https://x.com/i/status/2127441848339988867>)
+
+<!-- radar-post {"author":{"handle":"OpenRouter","id":"1681349314797240320","name":"OpenRouter"},"kind":"repost","links":["https://openrouter.ai/google/gemini-4-neon","https://t.co/TQuTeATVbi","https://t.co/jXflLSwNuT"],"media":[{"height":5120,"id":"2127441836075819008","type":"photo","url":"https://pbs.twimg.com/media/HYYxFAeaoAAqqzK.png","width":5120}],"post_id":"2127441848339988867","post_url":"https://x.com/i/status/2127441848339988867","posted_at":"2026-11-30T16:37:17+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.
+>
+> Google was also the top model maker by total spend across the platform.
+>
+> If you'd like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi https://t.co/jXflLSwNuT
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://openrouter.ai/google/gemini-4-neon> · <https://t.co/TQuTeATVbi> · <https://t.co/jXflLSwNuT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYYxFAeaoAAqqzK.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYYxFAeaoAAqqzK?format=png&amp;name=orig>)
+
 ## [@vkrakovna · 2026-11-30T16:39:27+00:00](<https://x.com/i/status/2127442393821503945>)
 
 <!-- radar-post {"author":{"handle":"vkrakovna","id":"2541954109","name":"Victoria Krakovna"},"kind":"repost","post_id":"2127442393821503945","post_url":"https://x.com/i/status/2127442393821503945","posted_at":"2026-11-30T16:39:27+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -234901,6 +235115,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/3840x2160/CCPm-Scit8-1spbl.mp4>) · [Cover](<https://pbs.twimg.com/media/HYZLEH9WIAIfj-s.jpg>)
 
+## [@TimSweeneyEpic · 2026-11-30T18:32:10+00:00](<https://x.com/i/status/2127470762105938198>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2127470762105938198","post_url":"https://x.com/i/status/2127470762105938198","posted_at":"2026-11-30T18:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @delitzer The more regulators a company has to deal with, the harder it is for new startups to compete, and the more entrenched incumbents are granted a de facto monopoly. This is a perfect recipe for that.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@justanotherlaw · 2026-11-30T18:41:18+00:00](<https://x.com/i/status/2127473058890068399>)
 
 <!-- radar-post {"author":{"handle":"justanotherlaw","id":"824308056351735809","name":"Lawrence Chan"},"kind":"repost","post_id":"2127473058890068399","post_url":"https://x.com/i/status/2127473058890068399","posted_at":"2026-11-30T18:41:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127442393821503945","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -234987,6 +235210,35 @@
 
 **Links** · <https://openai.com/index/people-must-remain-in-control-of-the-future/> · <https://t.co/DrJH4BF1jE>
 
+## [@DavidSacks · 2026-11-30T18:52:48+00:00](<https://x.com/i/status/2127475954708557835>)
+
+<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","media":[{"height":1290,"id":"2127475949792907264","type":"photo","url":"https://pbs.twimg.com/media/HYZQGr-X0AASk6i.jpg","width":1170}],"post_id":"2127475954708557835","post_url":"https://x.com/i/status/2127475954708557835","posted_at":"2026-11-30T18:52:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> In his latest essay, Dario claims his massive new regulatory regime is only for frontier models and won’t hamper smaller companies:
+>
+> “This has never been our intent; the AI regulation that we have supported applies entirely or disproportionately to frontier companies, and our current advocacy is no exception.”
+>
+> Is Dario unaware of what his own lobbyists have been pushing for?
+>
+> In sample legislation circulated by Anthropic on the Hill, “frontier models” are defined as those trained on 10^25 FLOPs. That sounds huge. It isn’t. Today’s actual frontier models are trained on ~10^27 FLOPs. That’s not a 2× gap. It’s a 100× gap.
+>
+> Even California (SB 53) and New York (RAISE Act) set the line at 10^26. The 10^25 threshold is a stale definition the EU invented three years ago. Defining the frontier at 1% of actual compute has the practical effect of sweeping in as many smaller models and companies as possible.
+>
+> Here’s where it gets even sneakier: Anthropic’s definition is cumulative and includes post-training. So a startup or enterprise that fine-tunes an open-weight 10^25 model presumably inherits the full weight of the regime: mandatory risk assessments, safety frameworks and system cards, independent audits, embedded evaluators with employee-level access, incident reporting, whistleblower rules, and the risk of court-ordered pauses.&#32;
+>
+> These are fixed costs that big labs can absorb, especially when their product is a single model family. It does not work at all for the long tail of small custom models proliferating in the enterprise.&#32;
+>
+> The regulatory capture could not be more obvious, as is the gap between Dario’s high-minded words and his political operatives’ mercenary deeds.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYZQGr-X0AASk6i?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYZQGr-X0AASk6i.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYZQGr-X0AASk6i?format=jpg&amp;name=orig>)
+
 ## [@rsa · 2026-11-30T19:15:22+00:00](<https://x.com/i/status/2127481632961782009>)
 
 <!-- radar-post {"author":{"handle":"rsa","id":"6735","name":"rsa"},"kind":"repost","post_id":"2127481632961782009","post_url":"https://x.com/i/status/2127481632961782009","posted_at":"2026-11-30T19:15:22+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -235012,6 +235264,44 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127482220470214656/img/w-iXGWoM07znV_6J.jpg>)](<https://video.twimg.com/amplify_video/2127482220470214656/vid/avc1/720x1280/KyNSeglobLpR7jik.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2127482220470214656/vid/avc1/720x1280/KyNSeglobLpR7jik.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127482220470214656/img/w-iXGWoM07znV_6J.jpg>)
+
+## [@Samann_ai · 2026-11-30T19:28:18+00:00](<https://x.com/i/status/2127484888689353068>)
+
+<!-- radar-post {"author":{"handle":"Samann_ai","id":"1740294573241319424","name":"Saman | AI"},"kind":"repost","links":["https://t.co/2IaIvf9qpz"],"media":[{"duration":13.666,"format":"video/mp4","height":1080,"id":"2127484823186898945","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2127484823186898945/img/o5BolIBIFIAYBnRt.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127484823186898945/vid/avc1/1920x1080/XpQ4kqlqI3caDan4.mp4","width":1920}],"post_id":"2127484888689353068","post_url":"https://x.com/i/status/2127484888689353068","posted_at":"2026-11-30T19:28:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kalshi_Finance","id":"2027429188400254976","name":"Kalshi Finance"},"kind":"original","links":["https://t.co/8C6JHnL1Gc"],"media":[{"height":1200,"id":"2127413733223792640","type":"photo","url":"https://pbs.twimg.com/media/HYYXhNMXgAA90VW.jpg","width":1200},{"height":960,"id":"2127413733219569664","type":"photo","url":"https://pbs.twimg.com/media/HYYXhNLXEAAYRXr.jpg","width":900}],"post_id":"2127413739368673351","post_url":"https://x.com/i/status/2127413739368673351","posted_at":"2026-11-30T14:45:35+00:00"},"quotes":"https://x.com/i/status/2127413739368673351","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Dario: Everyone slow down, not me🔫 https://t.co/2IaIvf9qpz
+
+**Quote** · <https://x.com/i/status/2127413739368673351>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/2IaIvf9qpz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127484823186898945/img/o5BolIBIFIAYBnRt.jpg>)](<https://video.twimg.com/amplify_video/2127484823186898945/vid/avc1/1920x1080/XpQ4kqlqI3caDan4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2127484823186898945/vid/avc1/1920x1080/XpQ4kqlqI3caDan4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127484823186898945/img/o5BolIBIFIAYBnRt.jpg>)
+
+### [@Kalshi_Finance · 2026-11-30T14:45:35+00:00](<https://x.com/i/status/2127413739368673351>) · Quoted by [@Samann_ai](<https://x.com/i/status/2127484888689353068>)
+
+<!-- radar-text quote_post.text -->
+> BREAKING: Anthropic CEO Dario Amodei says "we need to slow the pace of AI"
+>
+> $ANT adds over $250,000,000,000 in past 24 hours https://t.co/8C6JHnL1Gc
+
+**Links** · <https://t.co/8C6JHnL1Gc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYYXhNMXgAA90VW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYYXhNMXgAA90VW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYYXhNMXgAA90VW?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYYXhNLXEAAYRXr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYYXhNLXEAAYRXr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYYXhNLXEAAYRXr?format=jpg&amp;name=orig>)
 
 ## [@Finding8964 · 2026-11-30T19:38:21+00:00](<https://x.com/i/status/2127487415199948844>)
 
@@ -235588,6 +235878,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HYZaE2XbIAAggSG?format=jpg&amp;name=orig>)
 
+## [@alexinexxx · 2026-11-30T23:51:32+00:00](<https://x.com/i/status/2127551132411343262>)
+
+<!-- radar-post {"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"repost","links":["https://t.co/SLjaRkMM1j"],"media":[{"height":1433,"id":"2127551126421520384","type":"photo","url":"https://pbs.twimg.com/media/HYaUeivWQAA2i1_.jpg","width":1320}],"post_id":"2127551132411343262","post_url":"https://x.com/i/status/2127551132411343262","posted_at":"2026-11-30T23:51:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","post_id":"2127545501935693845","post_url":"https://x.com/i/status/2127545501935693845","posted_at":"2026-11-30T23:29:10+00:00"},"quotes":"https://x.com/i/status/2127545501935693845","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/SLjaRkMM1j
+
+**Quote** · <https://x.com/i/status/2127545501935693845>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/SLjaRkMM1j>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYaUeivWQAA2i1_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYaUeivWQAA2i1_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYaUeivWQAA2i1_?format=jpg&amp;name=orig>)
+
+### [@Polymarket · 2026-11-30T23:29:10+00:00](<https://x.com/i/status/2127545501935693845>) · Quoted by [@alexinexxx](<https://x.com/i/status/2127551132411343262>)
+
+<!-- radar-text quote_post.text -->
+> BREAKING: Internet declares Anthropic’s highly anticipated cryptographic breakthrough a “nothingburger.”
+
 ## [@Kenntnis22 · 2026-12-01T00:00:01+00:00](<https://x.com/i/status/2127553268872364163>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/a6XcUScqbj"],"media":[{"height":2048,"id":"2127428450331807744","type":"photo","url":"https://pbs.twimg.com/media/HYYk52sWUAAHs3s.jpg","width":1636},{"height":2048,"id":"2127428450331787264","type":"photo","url":"https://pbs.twimg.com/media/HYYk52sWAAAgDob.jpg","width":1636},{"height":2048,"id":"2127428450289852416","type":"photo","url":"https://pbs.twimg.com/media/HYYk52iWIAAWulz.jpg","width":1636},{"height":2048,"id":"2127428450298245121","type":"photo","url":"https://pbs.twimg.com/media/HYYk52kWMAEVH67.jpg","width":1636},{"height":2048,"id":"2127428450340286464","type":"photo","url":"https://pbs.twimg.com/media/HYYk52uXsAAGPa9.jpg","width":1636},{"height":2048,"id":"2127428450310881280","type":"photo","url":"https://pbs.twimg.com/media/HYYk52nXAAAn994.jpg","width":1636},{"height":2048,"id":"2127428450306633728","type":"photo","url":"https://pbs.twimg.com/media/HYYk52mWMAAK95r.jpg","width":1636}],"post_id":"2127553268872364163","post_url":"https://x.com/i/status/2127553268872364163","posted_at":"2026-12-01T00:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -235630,6 +235944,27 @@
 [![Photo 7](<https://pbs.twimg.com/media/HYYk52mWMAAK95r?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYYk52mWMAAK95r.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYYk52mWMAAK95r?format=jpg&amp;name=orig>)
+
+## [@rasbt · 2026-12-01T00:04:44+00:00](<https://x.com/i/status/2127554452055830864>)
+
+<!-- radar-post {"author":{"handle":"rasbt","id":"865622395","name":"Sebastian Raschka"},"kind":"repost","media":[{"height":766,"id":"2127554421156352000","type":"photo","url":"https://pbs.twimg.com/media/HYaXeUlWEAAi49y.png","width":1822}],"post_id":"2127554452055830864","post_url":"https://x.com/i/status/2127554452055830864","posted_at":"2026-12-01T00:04:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127395811915145423","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic has benefited enormously from publicly available research: the Transformer, scaling laws, and many training and post-training advances.
+>
+> So the "strong security to protect model weights and algorithmic secrets and crack down on distillation" part of "We Must Pace the Frontier, Part 2" sounds a bit like pulling up the ladder.
+>
+> And a lot of that open research comes from Chinese labs, too:
+
+**Quote** · <https://x.com/i/status/2127395811915145423> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYaXeUlWEAAi49y?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYaXeUlWEAAi49y.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYaXeUlWEAAi49y?format=png&amp;name=orig>)
 
 ## [@pyon · 2026-12-01T00:28:46+00:00](<https://x.com/i/status/2127560500959760461>)
 
@@ -235855,6 +236190,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HYaBPzDX0AAY4n5?format=jpg&amp;name=orig>)
 
+## [@zephyr_z9 · 2026-12-01T02:30:16+00:00](<https://x.com/i/status/2127591078421582267>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2127591078421582267","post_url":"https://x.com/i/status/2127591078421582267","posted_at":"2026-12-01T02:30:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127576567090188736","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> So, AI has finally started to create novel mathematical theory
+
+**Quote** · <https://x.com/i/status/2127576567090188736> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@TaylorLorenz · 2026-12-01T02:57:57+00:00](<https://x.com/i/status/2127598044824924356>)
 
 <!-- radar-post {"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"repost","post_id":"2127598044824924356","post_url":"https://x.com/i/status/2127598044824924356","posted_at":"2026-12-01T02:57:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Gadget440","id":"1262842594435858433","name":"Gadget"},"kind":"original","links":["https://t.co/Sk3poccgLd"],"media":[{"duration":67.802,"format":"video/mp4","height":1080,"id":"2127462564032552960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2127462564032552960/img/NatkufK05OOH29_y.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127462564032552960/vid/avc1/1920x1080/TVrD8iYwv1w_31wy.mp4","width":1920}],"post_id":"2127462969030345134","post_url":"https://x.com/i/status/2127462969030345134","posted_at":"2026-11-30T18:01:12+00:00"},"quotes":"https://x.com/i/status/2127462969030345134","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
@@ -235889,6 +236235,25 @@
 > We want you to build amazing things with AGY and we hope this helps!
 
 **Reposted by** @Chinese_XU · repost time unknown
+
+## [@Klaith · 2026-12-01T03:05:38+00:00](<https://x.com/i/status/2127599979992842730>)
+
+<!-- radar-post {"author":{"handle":"Klaith","id":"25776229","name":"Klaith"},"kind":"repost","post_id":"2127599979992842730","post_url":"https://x.com/i/status/2127599979992842730","posted_at":"2026-12-01T03:05:38+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 早上听了一段 TED Health 的播客，讲者相当幽默地讲解找到阿尔茨海默病治疗方法的急迫性（大意）：
+>
+> “请各位想象一下，自己活到了 85 岁。”
+>
+> “看看我们每两个人之间——会有一个人得阿尔茨海默病。”
+>
+> （停顿）
+>
+> “你觉得你不是那个患者，是吗？”
+>
+> “那你就是照料患者的那个人（caregiver）。”
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@yangyi · 2026-12-01T03:33:32+00:00](<https://x.com/i/status/2127606998443454855>)
 
@@ -235927,6 +236292,107 @@
 [![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2127622058859266048/img/-7d0sISxYBATEaaz.jpg>)](<https://video.twimg.com/amplify_video/2127622058859266048/vid/avc1/1920x1068/nvXs18-clOeRj749.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2127622058859266048/vid/avc1/1920x1068/nvXs18-clOeRj749.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127622058859266048/img/-7d0sISxYBATEaaz.jpg>)
+
+## [@AlphaguyTrading · 2026-12-01T04:56:09+00:00](<https://x.com/i/status/2127627792343048210>)
+
+<!-- radar-post {"author":{"handle":"AlphaguyTrading","id":"1550081756551946240","name":"Alpha哥AI投资日记 🌴 📈"},"kind":"repost","post_id":"2127627792343048210","post_url":"https://x.com/i/status/2127627792343048210","posted_at":"2026-12-01T04:56:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlphaguyTrading","id":"1550081756551946240","name":"Alpha哥AI投资日记 🌴 📈"},"kind":"quote","media":[{"height":467,"id":"2126346324555837440","type":"photo","url":"https://pbs.twimg.com/media/HYJMt2CbsAA-xgu.png","width":700}],"post_id":"2126346758758527009","post_url":"https://x.com/i/status/2126346758758527009","posted_at":"2026-11-27T16:05:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlphaguyTrading","id":"1550081756551946240","name":"Alpha哥AI投资日记 🌴 📈"},"kind":"original","media":[{"height":1352,"id":"2123413463297142784","type":"photo","url":"https://pbs.twimg.com/media/HXfhS2cbsAA13DR.jpg","width":2048}],"post_id":"2123415027973845372","post_url":"https://x.com/i/status/2123415027973845372","posted_at":"2026-11-19T13:56:08+00:00"},"quotes":"https://x.com/i/status/2123415027973845372"},"quotes":"https://x.com/i/status/2126346758758527009","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 如我所料， $ANT  在破发之后直接走了一波大 V 天龙，重新站上 $100，超跌的半导体板块也迎来了反弹
+>
+> 上周的帖子已经把背后的交易逻辑讲得很清楚了：12 月中旬的首批解锁、潜在的纳斯达克指数纳入以及被动资金的进场预期，使得背后的利益集团有很强的动力在这个时间窗口之前维持较高的股价
+>
+> 长期看空一家公司的估值，和短期做多它的股价，完全不矛盾,很多人做交易最大的问题，就是对一个资产产生了过多的主观情感。喜欢一家公司就不愿意做空，讨厌一家公司就不愿意做多
+>
+> 作为二级市场交易员，除了基本面，更要理解筹码结构、资金流向，以及不同时间节点下各方的利益诉求
+>
+> 接下来真正值得关注的是，12 月中旬解锁及预期中的被动资金买入窗口过后，会不会还有新故事? 市场还会不会对新故事买单?
+
+**Quote** · <https://x.com/i/status/2126346758758527009>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@AlphaguyTrading · 2026-11-27T16:05:47+00:00](<https://x.com/i/status/2126346758758527009>) · Quoted by [@AlphaguyTrading](<https://x.com/i/status/2127627792343048210>)
+
+<!-- radar-text quote_post.text -->
+> 这里短线做空 $ANT 和半导体要小心, 就像我之前帖子里说的: Anthropic上市之后会直接砸，砸到破发，现在已经实现了
+>
+> 但是 12 月 15 号 $ANT  会有第一批解锁，解锁前利益集团有动力把股价拉高一些&#32;
+>
+> 这么大的盘子，非常需要指数基金的来接盘,  12 月中 $ANT  会被纳入纳斯达克指数，资金会在 12 月 18 号买进去（21号之前最后一个交易日)&#32;
+>
+> 所以从现在到 12 月中，ANT 背后的利益集团，其实是有很强的动力把 ANT 保持在一个不是那么难看的范围里面的, 比如80-100, 甚至牛逼点往上拉，拉到比如说 100 到 120.  这个时候超跌的半导体可能也会有一些反弹
+>
+>  无论大家喜不喜欢 Anthropic，对于交易员来讲，它就是一个资产，还是要以二级市场的思维来交易, 不能带太多主观情感
+
+**Quote** · <https://x.com/i/status/2123415027973845372>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYJMt2CbsAA-xgu?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYJMt2CbsAA-xgu.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYJMt2CbsAA-xgu?format=png&amp;name=orig>)
+
+#### [@AlphaguyTrading · 2026-11-19T13:56:08+00:00](<https://x.com/i/status/2123415027973845372>) · Quoted by [@AlphaguyTrading](<https://x.com/i/status/2126346758758527009>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 我现在有一个关于 $ANT（Anthropic）IPO 的猜想：先砸后拉，甚至顺带把半导体再带崩一波，随后才开启真正的反弹
+>
+> 这里面有一个大部分散户可能不太了解的 IPO 机制，叫作绿鞋机制（Greenshoe Option）
+>
+> 首先解释一下，什么叫承销商？一家公司上市，通常会找华尔街的大型投行帮忙发行股票。比如高盛（Goldman Sachs）、摩根士丹利（Morgan Stanley）、摩根大通（JPMorgan）
+>
+> 这些投行负责协助确定发行价格、寻找机构投资者、分配 IPO 股票，并从中收取承销费用。一笔大型 IPO 往往有多家投行共同参与，这些银行组成的团队，就叫「承销团」。
+>
+> 具体到 Anthropic，这次是高盛和摩根士丹利共同牵头，摩根大通、花旗等投行参与，接下来就是最有意思的地方:
+>
+> Anthropic 这次 IPO 的发行价为 83 美元，公开发行 9.8 亿股。另外，公司还给了承销团一个特殊权利：在上市后的 30 天内，最多可以额外购买 1.47 亿股，这就是绿鞋期权。
+>
+> 它有什么用？
+>
+> 假设市场认购非常火爆，承销团可以先按照 83 美元的发行价，向投资者超额配售最多 1.47 亿股。由于这部分股份暂时还没有通过绿鞋取得，承销团就相当于建立了一个需要补回股票、完成交割的空头头寸。
+>
+> 接下来有两种情况：
+>
+> 第一种：股价大涨，比如涨到 120 美元。
+>
+> 承销团可以直接行使绿鞋期权，按约定发行价格从 Anthropic 取得额外的 1.47 亿股，用来完成交割，无须在二级市场以 120 美元买入
+>
+> 第二种：股价下跌，比如跌到 75 美元。
+>
+> 承销团可以选择不行使绿鞋，而是在二级市场直接买入股票，回补之前超额配售形成的空头。
+>
+> 如果全部 1.47 亿股都以 75 美元回补，那么：
+>
+> 1.47 亿股 ×（83－75）美元＝11.76 亿美元的理论毛价差收益, 这个比纯赚承销的费用赚钱多了
+>
+> 那么，有没有这样一种可能？
+>
+> ANT 上市之后，先在 83 美元附近维持一两天，让市场情绪稳定下来。
+>
+> 随后，承销团减少甚至停止支撑性买盘。市场原本就有获利回吐和抛售压力，股价开始下跌，甚至跌到 70–75 美元
+>
+> 这个时候，承销团利用低价逐步回补此前的空头。随着回补买盘和其他抄底资金进场，股价又开始企稳，后续再反弹到 95–100 美元
+>
+> 整个过程，承销商甚至不需要主动违法砸盘，只要停止提供支撑，市场自身的卖压就可能造成下跌。 当然，反弹能不能持续，还得看真实买盘, 感觉 Anthropic的这个热度还是可以
+>
+> 再结合我今天对整个美股市场的判断, 目前 sentiment 已经比较差，但不少一直留在场内的多头依然不愿意卖。半导体此前已经经历大幅下跌。如果 ANT 这样一只万亿美元级别的 AI 巨头上市后出现破发，市场很容易把它解读为整个 AI 产业估值出现问题。
+>
+> 届时，$NVDA、$SOXX 等半导体资产可能受到情绪传染，触发新一轮抛售，甚至完成最后一波恐慌性去杠杆
+>
+> 随后，如果 ANT 的抛压逐渐出清、绿鞋空头回补形成买盘，再叠加其他资金重新进场，AI 板块的情绪就可能开始修复，半导体也有机会跟着走出反弹。
+>
+> 当然，这只是我对市场机制的一种推演，并没有证据表明高盛或摩根士丹利计划这样操作。
+>
+> 但有一点值得记住：IPO 承销商的利益，并不总是与短期股价上涨完全一致。
+>
+> 在当前这个多头还没有彻底投降、市场情绪又比较脆弱的阶段，ANT 上市后的表现，可能成为整个 AI 板块下一波行情的重要催化剂
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXfhS2cbsAA13DR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXfhS2cbsAA13DR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXfhS2cbsAA13DR?format=jpg&amp;name=orig>)
 
 ## [@Aella_Girl · 2026-12-01T05:03:03+00:00](<https://x.com/i/status/2127629526901682532>)
 
@@ -236031,6 +236497,25 @@
 <!-- radar-text article.preview_text -->
 > 最后更新：2026 年 12 月
 > 阅读前声明：截至 2026 年底，没有任何一套方案能拍着胸脯保证“100% 永不封号”。Anthropic 已于 2026 年 11 月 12 日正式生效新版 Supported Regions
+
+## [@dongxi_nlp · 2026-12-01T06:35:55+00:00](<https://x.com/i/status/2127652897681027359>)
+
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","links":["https://t.co/5wUVpX2YOb"],"media":[{"duration":334.8,"format":"video/mp4","height":1080,"id":"2127652323522433024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2127652323522433024/img/1iA2dWp41DMN3AbD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127652323522433024/vid/avc1/1920x1080/nBdUGUe6fsHjC0Uz.mp4","width":1920}],"post_id":"2127652897681027359","post_url":"https://x.com/i/status/2127652897681027359","posted_at":"2026-12-01T06:35:55+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 用 Seed Audio 1.5 为 Post-training 课程配音效和人声，效果真的太好了。
+>
+> 这是第一课，Post-training 入门。 https://t.co/5wUVpX2YOb
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/5wUVpX2YOb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127652323522433024/img/1iA2dWp41DMN3AbD.jpg>)](<https://video.twimg.com/amplify_video/2127652323522433024/vid/avc1/1920x1080/nBdUGUe6fsHjC0Uz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2127652323522433024/vid/avc1/1920x1080/nBdUGUe6fsHjC0Uz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127652323522433024/img/1iA2dWp41DMN3AbD.jpg>)
 
 ## [@emubrigadier · 2026-12-01T07:40:23+00:00](<https://x.com/i/status/2127669122066723286>)
 
@@ -237000,6 +237485,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HYd85NxXsAA0amF?format=jpg&amp;name=orig>)
 
+## [@LVTGW666 · 2026-12-01T17:16:47+00:00](<https://x.com/i/status/2127814176957661613>)
+
+<!-- radar-post {"author":{"handle":"LVTGW666","id":"1447499448649601025","name":"利维坦冲浪里"},"kind":"repost","post_id":"2127814176957661613","post_url":"https://x.com/i/status/2127814176957661613","posted_at":"2026-12-01T17:16:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI短剧、AI漫剧能搞起来的核心原因还是在于之前的审核部门对这块没有过于关注，或者还在等上面达成统一意见。
+>
+> 如果按照中国传统影视剧的审核模式，可以说当前AI短剧一条都过不了，就比如现在最火的那个什么《持械入宋》，按照传统影视剧的搞法，你把本子递上去，负责审核的都不用细看，扫一眼直接就能给你毙了，纯纯宣扬历史虚无主义，更别提什么异能、僵尸、末世这种了。
+>
+> 之前有个影视从业人员也讲过，中国AI短剧最大的优势就是没有传统影视剧那样的审核，只要别犯大忌讳，内容随便拍，没有题材和内容的限制，同理，之前中国AI短剧出海也是受限于此，人家洋人哪有什么题材内容限制，能爽看的都爽看完了，去掉最核心的题材优势，AI短剧不外乎就占一个成本优势了
+>
+> 可以说AI短剧的爆火也算是打脸了基壳子的所谓的审核不影响文艺作品这一荒谬论调
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@RuxandraTeslo · 2026-12-01T17:35:51+00:00](<https://x.com/i/status/2127818976504000612>)
 
 <!-- radar-post {"author":{"handle":"RuxandraTeslo","id":"1221122547057602560","name":"Ruxandra Teslo 🧬"},"kind":"repost","media":[{"height":551,"id":"2127818973345628161","type":"photo","url":"https://pbs.twimg.com/media/HYeIFSSaQAEN0oc.jpg","width":986}],"post_id":"2127818976504000612","post_url":"https://x.com/i/status/2127818976504000612","posted_at":"2026-12-01T17:35:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127163541069177229","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -237082,6 +237582,47 @@
 
 <!-- radar-text quote_post.text -->
 > ill hop on the qwen adversarial image train give me a second
+
+## [@LuminaBench · 2026-12-01T18:11:17+00:00](<https://x.com/i/status/2127827891975078176>)
+
+<!-- radar-post {"author":{"handle":"LuminaBench","id":"1058501423653101574","name":"Lumina"},"kind":"repost","links":["https://t.co/w5WZ1KJLzL"],"media":[{"height":847,"id":"2127826712591310849","type":"photo","url":"https://pbs.twimg.com/media/HYePHxOXoAEPmCm.jpg","width":1015}],"post_id":"2127827891975078176","post_url":"https://x.com/i/status/2127827891975078176","posted_at":"2026-12-01T18:11:17+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚨 Amazon have dropped Ergo their new open weights model
+>
+> Competes with frontier Chinese models tbf, not bad https://t.co/w5WZ1KJLzL
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/w5WZ1KJLzL>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYePHxOXoAEPmCm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYePHxOXoAEPmCm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYePHxOXoAEPmCm?format=jpg&amp;name=orig>)
+
+## [@JeffBezos · 2026-12-01T18:12:06+00:00](<https://x.com/i/status/2127828099622695164>)
+
+<!-- radar-post {"author":{"handle":"JeffBezos","id":"15506669","name":"Jeff Bezos"},"kind":"repost","post_id":"2127828099622695164","post_url":"https://x.com/i/status/2127828099622695164","posted_at":"2026-12-01T18:12:06+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.
+>
+> Fine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@DeryaTR_ · 2026-12-01T18:15:50+00:00](<https://x.com/i/status/2127829037657829736>)
+
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2127829037657829736","post_url":"https://x.com/i/status/2127829037657829736","posted_at":"2026-12-01T18:15:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127810568619012413","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> This is a super exciting BioAI virtual cell advance! I always wanted to do this exact experiment: how to improve CAR-T cells for solid tumors, something we’d been working on for some time. This is exactly why biomedicine will massively accelerate &amp;amp; cures will come thanks to AI!
+
+**Quote** · <https://x.com/i/status/2127810568619012413> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@VinSpee · 2026-12-01T18:18:18+00:00](<https://x.com/i/status/2127829658867474819>)
 
@@ -237448,6 +237989,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYfBpPJbsAAYRwc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYfBpPJbsAAYRwc.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYfBpPJbsAAYRwc?format=jpg&amp;name=orig>)
+
+## [@nvidia · 2026-12-01T22:03:31+00:00](<https://x.com/i/status/2127886337613427117>)
+
+<!-- radar-post {"author":{"handle":"nvidia","id":"61559439","name":"NVIDIA"},"kind":"repost","links":["https://t.co/9zfmTC0ls1"],"media":[{"duration":19,"format":"video/mp4","height":2160,"id":"2127885350961827840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2127885350961827840/img/CWpEwGrA_sgivpxj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127885350961827840/vid/avc1/3840x2160/xlsqi4lfF7TIRHOU.mp4","width":3840}],"post_id":"2127886337613427117","post_url":"https://x.com/i/status/2127886337613427117","posted_at":"2026-12-01T22:03:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing NVIDIA Nemotron 4, supporting long-running coding agents that work for days — and soon, weeks.
+>
+> @karibriski at #NVIDIAGTC DC: https://t.co/9zfmTC0ls1
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/9zfmTC0ls1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127885350961827840/img/CWpEwGrA_sgivpxj.jpg>)](<https://video.twimg.com/amplify_video/2127885350961827840/vid/avc1/3840x2160/xlsqi4lfF7TIRHOU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2127885350961827840/vid/avc1/3840x2160/xlsqi4lfF7TIRHOU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127885350961827840/img/CWpEwGrA_sgivpxj.jpg>)
 
 ## [@alth0u · 2026-12-01T22:07:31+00:00](<https://x.com/i/status/2127887343596216669>)
 
@@ -238233,6 +238793,19 @@
 
 **Article links** · <https://research.socialcapital.com/go/will-bitcoin-inevitably-go-to-zero/x/20261127-article-post/chamath>
 
+## [@ltzheng01 · 2026-12-02T04:35:45+00:00](<https://x.com/i/status/2127985045982064785>)
+
+<!-- radar-post {"author":{"handle":"ltzheng01","id":"1280096538224541696","name":"Longtao Zheng"},"kind":"repost","post_id":"2127985045982064785","post_url":"https://x.com/i/status/2127985045982064785","posted_at":"2026-12-02T04:35:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2127980313880223900","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> We scale to 10,000 hours of videos and build a generalist agent to play all video games in real time! Code, data, and models are fully open-sourced!
+>
+> Forget VLA. Forget WAM. I believe this recipe is the endgame for computer use, robot use, and all agents in the real world!
+
+**Quote** · <https://x.com/i/status/2127980313880223900> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@Mihonarium · 2026-12-02T04:50:12+00:00](<https://x.com/i/status/2127988679897657765>)
 
 <!-- radar-post {"author":{"handle":"Mihonarium","id":"3402692151","name":"Mikhail Samin"},"kind":"repost","links":["https://t.co/ONdv2hEZsk"],"media":[{"height":1438,"id":"2127988552277663744","type":"photo","url":"https://pbs.twimg.com/media/HYgiUFCboAA8uu7.jpg","width":1320}],"post_id":"2127988679897657765","post_url":"https://x.com/i/status/2127988679897657765","posted_at":"2026-12-02T04:50:12+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -238348,9 +238921,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2127886992004521984/vid/avc1/720x1280/oW3knPEDA7AglGp1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127886992004521984/img/1GH5V5UiqHes0u0X.jpg>)
 
+## [@MacroMargin · 2026-12-02T06:02:11+00:00](<https://x.com/i/status/2128006797206438363>)
+
+<!-- radar-post {"author":{"handle":"MacroMargin","id":"890076269580341248","name":"宏观边际MacroMargin"},"kind":"repost","media":[{"height":1218,"id":"2128004902253424640","type":"photo","url":"https://pbs.twimg.com/media/HYgxLxca8AAmAYS.jpg","width":1526}],"post_id":"2128006797206438363","post_url":"https://x.com/i/status/2128006797206438363","posted_at":"2026-12-02T06:02:11+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 11月30日，《求是》刊发之前第二十三次政治局集体学习的讲话：
+> “我多次讲过，过不了互联网这一关，就过不了长期执政这一关，这绝不是危言耸听...要加大对网络平台、自媒体和网络信息内容多渠道分发服务机构的引导和约束...规范算法应用，防范流量滥用，自觉成为正能量传播者。”
+>
+> 12月1日，广电总局召开微短剧专项治理推进会，认真学习了这篇讲话，然后部署了八方面举措
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYgxLxca8AAmAYS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYgxLxca8AAmAYS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYgxLxca8AAmAYS?format=jpg&amp;name=orig>)
+
 ## [@aleabitoreddit · 2026-12-02T06:07:24+00:00](<https://x.com/i/status/2128008107796451554>)
 
-<!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","post_id":"2128008107796451554","post_url":"https://x.com/i/status/2128008107796451554","posted_at":"2026-12-02T06:07:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127952839993602236","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","post_id":"2128008107796451554","post_url":"https://x.com/i/status/2128008107796451554","posted_at":"2026-12-02T06:07:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127952839993602236","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Had a similar observation following the market downturn!
@@ -238388,7 +238979,7 @@
 
 **Quote** · <https://x.com/i/status/2127952839993602236> · archived separately
 
-**Reposted by** @damnang2 · repost time unknown
+**Reposted by** @damnang2, @suwakopro · repost time unknown
 
 ## [@AYi_AInotes · 2026-12-02T06:16:08+00:00](<https://x.com/i/status/2128010307352383530>)
 
@@ -238463,6 +239054,554 @@
 
 [Original image](<https://pbs.twimg.com/media/HYgz-wEagAAPi0v?format=jpg&amp;name=orig>)
 
+## [@labubu_trader · 2026-12-02T06:17:50+00:00](<https://x.com/i/status/2128010736765218979>)
+
+<!-- radar-post {"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"repost","post_id":"2128010736765218979","post_url":"https://x.com/i/status/2128010736765218979","posted_at":"2026-12-02T06:17:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"quote","post_id":"2125307748384723029","post_url":"https://x.com/i/status/2125307748384723029","posted_at":"2026-11-24T19:17:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"quote","post_id":"2125240372943335526","post_url":"https://x.com/i/status/2125240372943335526","posted_at":"2026-11-24T14:49:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","post_id":"2124579195191963681","post_url":"https://x.com/i/status/2124579195191963681","posted_at":"2026-11-22T19:02:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","post_id":"2124579012643283372","post_url":"https://x.com/i/status/2124579012643283372","posted_at":"2026-11-22T19:01:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","media":[{"height":2048,"id":"2124578463738994688","type":"photo","url":"https://pbs.twimg.com/media/HXwE2zSboAAwtIy.jpg","width":1122},{"height":2048,"id":"2124578463722127360","type":"photo","url":"https://pbs.twimg.com/media/HXwE2zOaQAAZG3F.jpg","width":945},{"height":2048,"id":"2124578463738929153","type":"photo","url":"https://pbs.twimg.com/media/HXwE2zSaoAEmVbb.jpg","width":945}],"post_id":"2124578467757101410","post_url":"https://x.com/i/status/2124578467757101410","posted_at":"2026-11-22T18:59:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","media":[{"height":2048,"id":"2124578255609176064","type":"photo","url":"https://pbs.twimg.com/media/HXwEqr8aoAAHeHK.jpg","width":1122}],"post_id":"2124578259618902414","post_url":"https://x.com/i/status/2124578259618902414","posted_at":"2026-11-22T18:58:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","media":[{"height":2048,"id":"2124578030966517760","type":"photo","url":"https://pbs.twimg.com/media/HXwEdnFbsAApgjO.jpg","width":1122}],"post_id":"2124578034825232403","post_url":"https://x.com/i/status/2124578034825232403","posted_at":"2026-11-22T18:57:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","media":[{"height":2048,"id":"2124577857133490176","type":"photo","url":"https://pbs.twimg.com/media/HXwETfgaMAAv9Ks.jpg","width":1122}],"post_id":"2124577861021614543","post_url":"https://x.com/i/status/2124577861021614543","posted_at":"2026-11-22T18:56:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"reply","media":[{"height":2048,"id":"2124577705442320384","type":"photo","url":"https://pbs.twimg.com/media/HXwEKqaaoAA4zWu.jpg","width":1122}],"post_id":"2124577709796057447","post_url":"https://x.com/i/status/2124577709796057447","posted_at":"2026-11-22T18:56:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"quote","post_id":"2124575263329841199","post_url":"https://x.com/i/status/2124575263329841199","posted_at":"2026-11-22T18:46:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"labubu_trader","id":"54811865","name":"3X Long Labubu"},"kind":"quote","post_id":"2120230472718668262","post_url":"https://x.com/i/status/2120230472718668262","posted_at":"2026-11-10T19:01:51+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-11-10T08:47:52.000Z","id":"2120065383369674752","links":["https://168x.club/","https://168xclub.substack.com/","https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26","https://podcasts.apple.com/us/podcast/168x/id1829536080","https://t.me/+K9xcQ2oSWBhiMjVl","https://www.bit.com/zh/register?invite_code=BMDMP4","https://www.youtube.com/@168X_Fortune","https://x.com/168MrZ","https://x.com/168X_Fortune","https://x.com/BITstocks_CN","https://x.com/labubu_trader"],"modified_at":"2026-11-10T08:47:52.000Z","title":"Labubu：现在别追空半导体，2027 才是下一场大考 "},"author":{"handle":"168X_Fortune","id":"1939963056517206016","name":"168X"},"kind":"original","link_card":{"title":"注册 │ BIT","url":"https://www.bit.com/zh/register?invite_code=BMDMP4"},"links":["https://t.co/bEwhHEuyTJ","https://t.co/kqLfW2lQHN","https://www.bit.com/zh/register?invite_code=BMDMP4","https://x.com/i/article/2120065383369674752"],"post_id":"2120075958107467930","post_url":"https://x.com/i/status/2120075958107467930","posted_at":"2026-11-10T08:47:52+00:00"},"quotes":"https://x.com/i/status/2120075958107467930"},"quotes":"https://x.com/i/status/2120230472718668262"},"reply_to":"https://x.com/i/status/2124575263329841199"},"reply_to":"https://x.com/i/status/2124577709796057447"},"reply_to":"https://x.com/i/status/2124577861021614543"},"reply_to":"https://x.com/i/status/2124578034825232403"},"reply_to":"https://x.com/i/status/2124578259618902414"},"reply_to":"https://x.com/i/status/2124578467757101410"},"reply_to":"https://x.com/i/status/2124579012643283372"},"quotes":"https://x.com/i/status/2124579195191963681"},"quotes":"https://x.com/i/status/2125240372943335526"},"quotes":"https://x.com/i/status/2125307748384723029","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I didn’t explain last week as it’s my conspiracy, which strongly suggested me that both parities in 27’ will jointly fuck Trump real hard by playing Jensen/$NVDA card.
+> I thought it’d be next year but things happened so fast.
+> So I re-entered shorts in the night market as today’s testimony was a nightmare.
+
+**Quote** · <https://x.com/i/status/2125307748384723029>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@labubu_trader · 2026-11-24T19:17:08+00:00](<https://x.com/i/status/2125307748384723029>) · Quoted by [@labubu_trader](<https://x.com/i/status/2128010736765218979>)
+
+<!-- radar-text quote_post.text -->
+> No, after thinking more carefully today, added $NVDA back to my short candidates again.
+
+**Quote** · <https://x.com/i/status/2125240372943335526>
+
+#### [@labubu_trader · 2026-11-24T14:49:24+00:00](<https://x.com/i/status/2125240372943335526>) · Quoted by [@labubu_trader](<https://x.com/i/status/2125307748384723029>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Removed $NVDA from my short candidates
+> $SNDK/$AAOI/$DELL/$AMD back to my top watch, will sell the rip or use for hedge.
+> Holding $DELL puts and will close most before ER.
+> Will chase short if $DELL's ER sucks
+
+**Quote** · <https://x.com/i/status/2124579195191963681>
+
+##### [@labubu_trader · 2026-11-22T19:02:07+00:00](<https://x.com/i/status/2124579195191963681>) · Quoted by [@labubu_trader](<https://x.com/i/status/2125240372943335526>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> 8/N
+> For the next week, if NQ keeps flushing on Monday and reversal, I will buy the dip to long to 26350-26600 which is 0.5 fib and previous low.
+>  I think we have a high chance of bouncing in the early week.
+> Still prefer non-semi like Spcx/tsla/cybersecurity names/ant for longs.
+> If Nq gets rejected at the level, close the longs and will starts shorting DELL/AMD/AAOI/NVDA.
+> Happy holidays to everyone!
+
+**Reply to** · <https://x.com/i/status/2124579012643283372>
+
+###### [@labubu_trader · 2026-11-22T19:01:24+00:00](<https://x.com/i/status/2124579012643283372>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124579195191963681>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.text -->
+> 7/N
+> Takeaways:
+> 1. In a bear + choppy market like this(we are under 200d SMA), short has more advantages than long, I should have kept shorting the rips. When short, still prefer semis.
+> 2. But bounce in a bear market would be vicious as well, when playing the bounce remember to keep it small size and actively taking profits when rejected at key resistance or MAs or 0.5 fib. If you study 2022, NQ would bounce back to 0.5 fib in every new downtrend.
+> 3. The mechanic flow is real, HF and CTA’s position is pretty low and short heavy is also real. But there are many other participants in the market such as LO, pension fund and retailers etc. In a low liquidity market, each party has the power to overturn the tide. The only reliable source is just the chart.
+> So I will revise my short term trading system based on these takeaways.
+
+**Reply to** · <https://x.com/i/status/2124578467757101410>
+
+###### [@labubu_trader · 2026-11-22T18:59:14+00:00](<https://x.com/i/status/2124578467757101410>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124579012643283372>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.text -->
+> 6/N
+> 11/19 , $ANT IPO, the fvg was reclaimed pre market which reinforced my bullish bias.&#32;
+> However after the market open, the FVG lost, and I thought it was just from the liquidity shock from ANT IPO, so thought everything would be back in the PM hours.&#32;
+> However it didn’t but also PWL was held again. NQ formed a h pattern and there was a decent chance NQ might flush. also as I pointed out VIX held at the high level after two major events cleared.
+> Fortunately I was didn’t let my guard off this time
+
+**Reply to** · <https://x.com/i/status/2124578259618902414>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwE2zSboAAwtIy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwE2zSboAAwtIy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwE2zSboAAwtIy?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HXwE2zOaQAAZG3F?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwE2zOaQAAZG3F.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwE2zOaQAAZG3F?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HXwE2zSaoAEmVbb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwE2zSaoAEmVbb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwE2zSaoAEmVbb?format=jpg&amp;name=orig>)
+
+###### [@labubu_trader · 2026-11-22T18:58:24+00:00](<https://x.com/i/status/2124578259618902414>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124578467757101410>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.text -->
+> 5/N&#32;
+> Then a sequence of downtrend this week, 11/16’s flush closed the small bullish FVG of the week ago. I didn’t chase short as I wasn’t sure NVDA ER and ANT IPO would save the AI trades or not.
+> 11/17 retested of PWL 26750 and held, so I bought longs there.
+> Also talked to 30-50 of HF PMs from Sun to Wed made me think the odds were at bulls’ side as they were either no position or heavily short, super crowded.
+> A bearish FVG was formed at 27498-27695
+> Then 11/18 the fvg was tested but failed. I should have run away but I didn’t as I was bullish towards ANT IPO and wanted to wait for another day
+> Takeaways: the retest of FVG but rejected was alarming but my bullish bias blinded me. I should have sold half long at least to lower the risk.
+
+**Reply to** · <https://x.com/i/status/2124578034825232403>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwEqr8aoAAHeHK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwEqr8aoAAHeHK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwEqr8aoAAHeHK?format=jpg&amp;name=orig>)
+
+###### [@labubu_trader · 2026-11-22T18:57:30+00:00](<https://x.com/i/status/2124578034825232403>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124578259618902414>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 4/N
+> NQ reclaimed 200D SMA on 11/11 and was trying to challenge the top of 11/05 big red candle but failed. I added more longs when 200d reclaimed at 1H level.
+> Next two days 11/12-11/13 Nq tried to challenge that high 28668 again but failed especially 11/13 the 200d SMA lost I sold everything when 15m lost that level.&#32;
+> NQ had a big bounce in the PM but still got rejected.
+> I also played the shorts of NVDA/AAOI/SMCI on these days, very good trade.
+
+**Reply to** · <https://x.com/i/status/2124577861021614543>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwEdnFbsAApgjO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwEdnFbsAApgjO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwEdnFbsAApgjO?format=jpg&amp;name=orig>)
+
+###### [@labubu_trader · 2026-11-22T18:56:49+00:00](<https://x.com/i/status/2124577861021614543>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124578034825232403>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 3/N&#32;
+> 11/09 a huge rebounce, I added my long back when the daily bearish fvg 27425-27615 was reclaimed, but rejected at 200d SMA. So I sold half and wait for the next day.&#32;
+> NQ next day had a small down day on 11/10, I didn’t sell but added the half long back as it didn’t fail the 11/06 high.
+> Then a small bullish fvg formed at 27425-27516
+> Takeaways: in a bear market bounce, watch for the price action at the key MA or 0.5 FIB or key resistance. If reject the run 😂
+
+**Reply to** · <https://x.com/i/status/2124577709796057447>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwETfgaMAAv9Ks?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwETfgaMAAv9Ks.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwETfgaMAAv9Ks?format=jpg&amp;name=orig>)
+
+###### [@labubu_trader · 2026-11-22T18:56:13+00:00](<https://x.com/i/status/2124577709796057447>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124577861021614543>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 2/N
+> I was shorting until 11/04 and 11/05. I bought at the close of the 11/05 big flush, as it hit my short target 26800(N pattern flush from 10/28 so deducted 2100 points from 11/04 high)
+> 11/06 had a reversal and I sold the longs to avoid the weekend risk
+> This left a bearish FVG 27425-27615
+> Takeaways: bought the dip on 11/05 was risky as not sure if there would be a follow through day on Friday(bear advantage day). The right move is supposed to be BTD when 11/06 reclaimed 11/05 low and played an intraday small rally. Or can be skipped totally.
+
+**Reply to** · <https://x.com/i/status/2124575263329841199>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwEKqaaoAA4zWu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwEKqaaoAA4zWu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwEKqaaoAA4zWu?format=jpg&amp;name=orig>)
+
+###### [@labubu_trader · 2026-11-22T18:46:30+00:00](<https://x.com/i/status/2124575263329841199>) · Reply context for [@labubu_trader](<https://x.com/i/status/2124577709796057447>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> A quick recap thread of the last two weeks from Las Vegas:
+> 1/N
+> 1st my fundamental wise framework remains unchanged since end of Sep: bearish towards semi/neocloud, bullish towards hyperscaler and AI applications until the end of 2027.
+> 2nd my short term trading thesis on 11/09 was short had bad R/R and I was planning for playing short term bounce until Jan as HF’s position is extremely low or short heavy, CTA is extremely short and option flow will be supportive into Dec OPEX.
+> This 1st part still remains mostly unchanged but I would be careful of shorting big neoclouds in the next year, and the 2nd part needs to be revised more based on my takeaways in the last two weeks.
+> In the next few posts, I’ll cover the trading recap then the revised trading plan and my thoughts for the next week or two.
+
+**Quote** · <https://x.com/i/status/2120230472718668262>
+
+###### [@labubu_trader · 2026-11-10T19:01:51+00:00](<https://x.com/i/status/2120230472718668262>) · Quoted by [@labubu_trader](<https://x.com/i/status/2124575263329841199>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> 1/25
+>
+> As promised, English summary of my interview with @168X_Fortune and @168MrZ.
+>
+> My stance at the interview: mostly covered directional shorts, looking for a rebound into Jan, still bearish on 2027 semis, very bullish on AI longer term.
+>
+> A lot depends on the time frame and price.
+
+**Quote** · <https://x.com/i/status/2120075958107467930>
+
+###### [@168X_Fortune · 2026-11-10T08:47:52+00:00](<https://x.com/i/status/2120075958107467930>) · Quoted by [@labubu_trader](<https://x.com/i/status/2120230472718668262>)
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.text -->
+> 内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS 交易免税
+>
+> 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！
+>
+> 👉 立即注册：https://t.co/bEwhHEuyTJ https://t.co/kqLfW2lQHN
+
+**注册 │ BIT**
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.link_card.description -->
+> 登录 BIT，交易加密货币、投资证券并管理代币化现实世界资产——一个受监管账户全部实现。
+
+**Links** · <https://t.co/bEwhHEuyTJ> · <https://t.co/kqLfW2lQHN> · <https://www.bit.com/zh/register?invite_code=BMDMP4> · <https://x.com/i/article/2120065383369674752>
+
+**Article** · Labubu：现在别追空半导体，2027 才是下一场大考
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.article.preview_text -->
+> 内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS 交易免税
+> 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！
+> 👉
+
+<!-- radar-text quote_post.quote_post.quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.article.text -->
+> 内地身份 5 分钟极速开户 BIT @BITstocks_CN 证券｜美股、港股真实股票 + 港股打新｜支持 USDT / USDC 入金｜Non-CRS 交易免税
+>
+> 通过 168X 注册并完成核验，即可加入 168X Trading Room，获取 BIT 独家研报！
+>
+> 👉 立即注册：https://www.bit.com/zh/register?invite_code=BMDMP4
+>
+> 执笔 · 主持 Mr. Z（@168MrZ）
+>
+> 短线不再追空，不代表重新看好半导体全面上涨，Labubu 已基本平掉方向性空头，开始寻找反弹与 AI 应用机会
+>
+> 2026 年 11 月 10 日，168X 再次邀请 Labubu（@labubu_trader），复盘过去一个月从减持半导体、建立空头，到恐慌下跌后重新寻找多头机会的判断变化。
+>
+> 上次访谈，他更关注市场宽度、长端利率与资金轮动。这一次，他进一步拆开了三个不同的问题：半导体现在是否已经跌得太多，2027 年资本开支增速会不会下降，以及 AI 应用能否继续创造新的投资机会。短期反弹、中期估值压力、长期产业发展，可以同时指向不同的方向。
+>
+> 他也明确修正了自己对选举的判断：之前认为两党都必须支持 AI，却低估了州长、能源审批和地方社区对数据中心建设的影响。而在个股上，曾经看好的 Intel、Lumentum，如今不再自动留在买入名单；SpaceX、Tesla、Palantir 则代表他更愿意研究的另一条线：拥有自身优势、能够把 AI 转化为应用的公司。&#32;&#32;&#32;&#32;
+>
+> 👉 追踪 @168X_Fortune，168X 是专注 AI、半导体、Web3 的华语科技媒体
+>
+> 👉 加入 168X 研究讨论群，交流美股、台股、AI、半导体与 Crypto 最新变化
+>
+> 👉 主持人：Mr. Z（@168MrZ）&amp; 来宾：Labubu（@labubu_trader）
+>
+> 👉 收听访谈：Spotify | YouTube
+>
+> 本文目录
+>
+> 一、市场宽度的两种修复，过去一个月同时发生了
+>
+> 二、从退出半导体到建立空头：真正交易的是 ARR 预期差
+>
+> 三、选举判断哪里错了：州长可能比国会议员更直接影响 AIDC
+>
+> 四、NVIDIA 看起来便宜，不代表对华收入风险已经定价完
+>
+> 五、半导体跌到 12–13 倍预期市盈率，再追空的风险回报已经不同
+>
+> 六、别急着押 V 形反转：先看回踩，再看 QQQ 的 200 日均线
+>
+> 七、年底反弹最大的阻力，可能是想保住业绩的基金经理
+>
+> 八、为什么涨起来也不稳：波动率卖方缺席，系统性资金仍在降仓
+>
+> 九、CapEx 增速见顶，不等于总额下降；投资放慢也可能拉长周期
+>
+> 十、Anthropic 的买点不只看公司，还要看发行估值
+>
+> 十一、黄金与 BTC 不再是同一笔交易：Labubu 与 Mr. Z 的分歧
+>
+> 十二、反弹先认强弱：AMD、COHR、BE 与 AAOI 给出的不同信号
+>
+> 十三、电力分散，光通信机会还在；但 Lumentum 已不是原来的交易
+>
+> 十四、Intel 为什么从抄底名单被移出：财报与交易条件都变了
+>
+> 十五、SpaceX 的吸引力：地面建设受限后，太空算力的想象空间
+>
+> 十六、Tesla 的两条线：Robotaxi 的城市复制，与机器人的端到端能力
+>
+> 十七、Palantir 真正让他眼前一亮的，是开源模型与利润率
+>
+> 十八、小米可以做，港股不能恋战：最后仍要把公司与股价分开
+>
+> 一、市场宽度的两种修复，过去一个月同时发生了
+>
+> Mr. Z：上次来 168X 时，你的核心思路是等美国 10 年期国债收益率和 MOVE 见顶，再去看此前被压制的资产。一个月后回头看，哪些东西兑现了？
+>
+> Labubu：上次我们聊的时候，市场宽度非常差。当时我设想了两种修复方式：一种是过去被压制的资产补涨，比如 ITB、KRE、IWM；另一种是之前最强的半导体、AI 龙头跌下来，把市场之间的差距缩小。
+>
+> 过去一个月，这两种情况实际上都发生了。金融板块、地方银行这些方向出现了表现，半导体和 AI 龙头也跌下来了。所以当时我的出发点，还不是从基本面上认定半导体一定要出问题，而是从高利率、市场宽度和轮动去看：接下来还有没有必要继续追这些已经涨了很多的东西？
+>
+> Labubu：不管走哪一种路径，当时都不像是继续加半导体仓位的好时机。CPU、存储、光模块，交易已经很拥挤，大家的仓位也比较重。我当时采取的措施，就是基本把半导体仓位全部减掉。
+>
+> 所以要把这件事分清楚：我最早退出半导体，不是因为突然不相信 AI，而是那个位置继续做多的吸引力已经不大。&#32;&#32;&#32;&#32;
+>
+> 二、从退出半导体到建立空头：真正交易的是 ARR 预期差
+>
+> Labubu：上次还有一件事，我们也讨论过，就是市场流传的 OpenAI ARR 数字。当时有人在交易约 700 亿美元的口径，我觉得这个数字不合理：从 400 多亿美元一下跳到 700 亿美元，即使增长很快，也需要有能够解释这个变化的过程。
+>
+> 当时我还问，为什么市场没有认真讨论这个问题？最开始我以为可能是大家不在意。但后来继续想，既然公司还要融资，相关经营数字迟早需要被重新解释，市场原本拿来做多的依据，也可能因此发生变化。
+>
+> Labubu：按我当时跟踪到的信息，后来出现的口径大约是 500 亿美元，而不是市场之前交易的 700 亿美元。如果前面一部分半导体上涨，是建立在更高的收入预期上，那预期修正就会成为问题。
+>
+> 这也是为什么，我不只是减掉多头，后来还逐渐建立了半导体和纳斯达克的空头，用 Put 表达这个判断。交易的不是“AI 以后没价值”，而是股价已经相信的增长，与后面能够拿出来支持的数字之间，可能存在落差。
+>
+> Mr. Z：那现在空头已经平掉了吗？
+>
+> Labubu：方向性的空头基本平掉了。现在剩下一点，主要也是对冲用途，不是继续单纯押注半导体和纳斯达克一路下跌。&#32;&#32;&#32;&#32;
+>
+> 三、选举判断哪里错了：州长可能比国会议员更直接影响 AIDC
+>
+> Mr. Z：中期选举之后，你对 AI 数据中心建设的判断，有哪些地方需要修正？
+>
+> Labubu：我之前有一个判断错了。我当时认为，不管哪一党上台，都不可能完全不做 AI，因为它对美国经济已经很重要。另外，数据中心的阻力主要来自地方政府和社区，这种对电价、水资源、噪音的担忧，本来就不完全按党派划分。
+>
+> 所以我当时觉得，国会的变化未必会对建设造成那么大影响。但市场后来确实很激烈地交易数据中心延后，而我低估的一点，是州长层面的变化。
+>
+> Labubu：在一些州，负责能源事务的人由州长任命，州长的意志可以直接影响后续执行。对数据中心来说，电力批不批、什么时候批、建设条件怎么定，可能比国会层面的一般表态更直接。
+>
+> 你不一定需要宣布“我们不支持 AI”，只要电批不下来、建设速度放慢，半导体的交付预期和估值就可能受影响。
+>
+> 我的修正不是两党突然不需要 AI，而是：支持 AI 这个大方向，不代表每个项目都能按原来的速度落地。地方政治和社区阻力，比我之前想的更值得放进交易框架里。&#32;&#32;&#32;&#32;
+>
+> 四、NVIDIA 看起来便宜，不代表对华收入风险已经定价完
+>
+> Labubu：对我来说，真正有交易意义的事情，是未来对中国的 AI 芯片出口政策，会不会进一步收紧，以及这对 NVIDIA 收入意味着什么。
+>
+> 市场有时候只看财报披露的某个地区占比，就认为中国市场的影响已经很小。但销售地区和最终需求来自哪里，未必完全是一回事。我担心的是，如果后续管控扩大到更多第三方渠道，市场现在采用的收入预期还需要调整。
+>
+> 我的个人估计是实际与中国需求有关的暴露可能在 20%–30% 这个量级。这不是公司披露的地区营收比例，也没有在这里给出完整测算，所以不能把它直接当成已确认数字。我的核心意思是：只看表面上的地区占比，可能低估最终需求变化的影响。
+>
+> Labubu：所以不要只因为股价跌了、预期市盈率看起来很低，就认为所有风险已经计价完。后续出口政策怎么变、公司怎么应对，仍然可能影响盈利预期。
+>
+> 市场其实需要一个清楚的方向。政策严格不严格是一回事，不知道最后会严格到什么程度，又是另一回事。现在到新一届国会正式履职之间，正好是一个存在预期、但很多动作尚未明确的窗口。&#32;&#32;&#32;&#32;
+>
+> 五、半导体跌到 12–13 倍预期市盈率，再追空的风险回报已经不同
+>
+> Mr. Z：从现在到年底，你更倾向怎么操作？
+>
+> Labubu：我现在反而倾向寻找做多的机会。按我观察的口径，半导体板块最低的时候，预期市盈率已经到 12–13 倍附近，接近我记忆里 2022 年那一类比较低的水平。
+>
+> 先不讨论它能不能重新回到之前那种上涨状态，至少在这个位置继续非常激进地看空，风险回报已经没有前面那么好。上周四经历了那样一轮恐慌抛售，大科技和半导体的仓位都被压低了，不再是一个大家满仓、情绪特别兴奋的环境。
+>
+> Labubu：什么事情还能把估值继续往下压？我觉得要看 2027 年 1 月底到 2 月初，主要云厂给出的资本开支指引。
+>
+> 空头现在一直讲 CapEx 增速见顶，但光靠嘴上讲，不能证明它一定发生。到了下一轮财报，公司会给出更具体的计划，市场才能判断：增速是不是下降，投入节奏是不是放缓，之前的预期是不是需要调整。
+>
+> Labubu：我自己的倾向是，资金、电力，再加上新的审批变量，可能让云厂给出一些不利于半导体预期的信号。如果这些信号落地，估值仍然有再次承压的可能。
+>
+> 但这是下一阶段的验证问题。“明年可能还有压力”，不等于“现在跌到这个位置还应该继续追空”。我现在更愿意把这两个时间维度分开。&#32;&#32;&#32;&#32;
+>
+> 六、别急着押 V 形反转：先看回踩，再看 QQQ 的 200 日均线
+>
+> Labubu：上周四是不是这次下跌的底部？我觉得有一定可能，也可能还需要回测其他位置。但总体上，我认为离底部不算特别远。
+>
+> 只是这次和 7 月有一个差别：7 月很多基金对基本面没有那么悲观，这一次，一些基金连基本面判断都变得很悲观。所以要说市场马上一个 V 形反转、所有人立刻重新买回来，我总觉得没那么顺。
+>
+> Labubu：我更倾向的剧本，是先反弹到一个重要位置，比如 200 日均线，或者之前跌破的关键支撑附近，然后再回落、确认，之后才继续往上。
+>
+> QQQ 的 680–700 美元区域，也是我在访谈里提到的观察区间。如果后面能够重新拿回来，再往上走，结构会更好一些。但这些都是可能的路径，不是我知道市场一定会怎么走。
+>
+> Mr. Z：所以买入条件还是看回测前高、上周四低点能不能守住，或者 QQQ 能不能重新站回 200 日均线？
+>
+> Labubu：对。相较直接抄整个半导体板块，我现在更偏向非半导体的大科技；半导体内部则要看谁真的强。
+>
+> 年底出现反弹，或者行情延续到 1 月，都可以作为剧本。但剧本不是结论，关键位置和后续价格表现，才是我们能继续观察的东西。&#32;&#32;&#32;
+>
+> 七、年底反弹最大的阻力，可能是想保住业绩的基金经理
+>
+> Labubu：为什么我觉得还需要一些时间？先从主动基金的角度想。刚经历那么剧烈的下跌，看见其他基金被追缴保证金、被迫平仓，正常人的第一反应还是恐惧，不是兴奋。
+>
+> 而且很多基金年底要结算业绩。假设今年本来就没赚多少，现在重新押一笔很大的方向，结果市场再跌一次，把全年剩下的利润也赔掉，基金经理怎么交代？
+>
+> 所以我觉得，一部分主动基金在 11 月、12 月，可能仍然会处在比较观望的状态。它们不一定因为市场便宜，就马上把风险全部加回去。
+>
+> Mr. Z：那会不会因为年底要拼业绩，反而推动一轮上涨？
+>
+> Labubu：也有另一种可能：它们会利用反弹减仓，把剩下的业绩保住。这些资金反而可能成为反弹过程中的阻力。
+>
+> 跌完以后有人想抄底，不代表所有机构都想重新冒险。市场要恢复，还需要看前面受伤的资金，什么时候愿意重新承担风险。&#32;&#32;&#32;
+>
+> 八、为什么涨起来也不稳：波动率卖方缺席，系统性资金仍在降仓
+>
+> Labubu：现在市场暴涨暴跌，还有一个原因，是市场内部的流动性不足。前面那轮波动，把一些平常提供波动率供给、卖期权的参与者也打伤了，它们没有那么快回来。
+>
+> 普通股票投资者可能觉得，中东新闻已经变成背景噪音；但对一个卖出看涨、看跌期权的人来说，突然出现一场大规模冲突，仍然是很危险的尾部事件。所以即使股价反弹，VIX 也未必马上大幅下降，因为这些人还不愿意大规模重新进入。
+>
+> Labubu：我关注的是，市场的 Gamma 和对冲环境，有没有恢复到相对稳定的状态。如果仍然处在容易放大价格波动的环境里，行情就会一会儿暴涨、一会儿暴跌。
+>
+> 比如近期的反弹，成交量并没有特别大。在我的理解里，一部分推动来自 Put 平仓、波动率下降，以及相关对冲仓位调整产生的被动买盘。它不完全等于大量主动资金已经改变看法，重新长期看多。
+>
+> Labubu：另外还有波动率控制策略，也就是 Vol Control。这类策略会根据已经发生的实际波动，调整仓位。
+>
+> 前面比较平静的日子，曾经支持它们维持较高仓位；但最近一两周大幅波动进入计算窗口以后，它们可能还需要继续减仓。于是就出现一种情况：价格已经反弹，部分系统性资金却仍然在消化前面的波动。
+>
+> 所以我说需要时间修复，不只是情绪需要修复，也是仓位和市场结构需要修复。不能看到一天大涨，就假设这些问题已经全部结束。&#32;&#32;&#32;&#32;
+>
+> 九、CapEx 增速见顶，不等于总额下降；投资放慢也可能拉长周期
+>
+> Mr. Z：你短期不想继续追空，但对 2027 年半导体仍然偏谨慎，最核心的原因是什么？
+>
+> Labubu：最直接的原因，就是我认为 CapEx 增速可能在 2027 年见顶。这里一定要分清楚，我说的是资本开支的增速见顶，不是资本开支总额见顶。总额开始下降，那是完全不同、也更严重的一件事。
+>
+> 半导体为什么会被杀估值？因为市场把它看成周期股，觉得最强的增长阶段过去了，就会压低估值。但如果建设放缓，反而把原来很陡的投入曲线拉平、拉长，也未必全是坏事。
+>
+> Labubu：原来有些建设，带着很强的抢资源心态：先把地拿下来，先把卡抢过来，先把机房建起来。大家都在 2026、2027 年往前冲，容易把整个行业推成一个很激烈的周期。
+>
+> 如果外部约束让这种情绪降温，增长曲线可能更平缓，却持续得更久。之后如果市场发现，在这么悲观的叙事下面，半导体公司的每股盈利和增长并没有受到想象中那么大的影响，就可能重新把部分公司当成成长股，而不只是周期股。
+>
+> Labubu：这也会迫使下游提高效率。你有 1 万张卡，有 1 万张卡的做法；你只有 1000 张卡，也会想办法用 1000 张卡完成任务。训练、推理、系统设计，都会被迫重新优化。
+>
+> 从我自己的行业经验看，资源无限的时候，人未必有动力把效率榨出来。资源受限，反而会逼大家去找新的方法。建设减速不只是“少买一点硬件”，还可能改变每一单位硬件怎样被使用。
+>
+> 所以我对 2027 年某个阶段的半导体偏空，和我认为更长期的行业未必更差，是可以同时成立的。&#32;&#32;&#32;
+>
+> 十、Anthropic 的买点不只看公司，还要看发行估值
+>
+> Mr. Z：市场讨论的 Anthropic 发行估值下降，会不会反而给后面留出空间？
+>
+> Labubu：我从一些朋友那里听到的说法，是公司可能愿意接受比较低的报价，先把上市推进下去。这个信息是我听来的，不是我拿到公司正式确认。
+>
+> 但如果真的按 1.1–1.2 万亿美元这样的估值上市，我觉得会有很多机构愿意买。以我自己的主观判断，它可以值 1.6–1.8 万亿美元，所以如果发行价格真在前面那个区间，我会很愿意参与。
+>
+> Labubu：这里最重要的还是价格。不是因为它叫 Anthropic，就不管什么估值都买，而是公司价值和买入价格之间，要留出足够有吸引力的空间。
+>
+> 十一、黄金与 BTC 不再是同一笔交易：Labubu 与 Mr. Z 的分歧
+>
+> Mr. Z：BTC 和黄金都很受流动性、美元和利率影响，你现在分别怎么看？
+>
+> Labubu：选举之后，我反而觉得黄金的逻辑比 BTC 更强。
+>
+> 第一，如果行政与立法之间出现更多制约，大规模财政扩张和部分建设计划没那么容易推进，市场可能会下调增长预期。增长预期降低，会压低真实利率，这对黄金是有利的。
+>
+> 第二，财政政策的不确定性增加，黄金作为对政府和政策信用的对冲，也会变得更有吸引力。第三，增长预期和政策变化，还可能给美元带来压力。把这些因素放在一起，我觉得黄金的逻辑更完整。
+>
+> Labubu：我有一个比较主观的概括：黄金更像是在做空政府信用，BTC 在这个阶段却越来越像是在做多特朗普的政治信用。
+>
+> 我对 Crypto 的理解没有那么深，这只是我的观察。BTC 原本有对抗法币和中心化政府的叙事，但过去一段时间，它和特朗普的政策支持绑定得越来越紧。所以政治环境变化的时候，黄金与 BTC 未必会给出一样的反应。
+>
+> Mr. Z：我的看法有一点不同。我仍然更重视流动性，尤其是 TGA，也就是美国财政部一般账户，后面到底会释放多少资金。对 CLARITY Act 的推进，我也没有那么悲观，不能直接把政治变化等同于整个 Crypto 的利空。
+>
+> Labubu：流动性这个角度有道理，黄金和 BTC 都会受它影响。但我会同时观察政策预期有没有反映在相关股票上，比如 Circle 的表现，以及市场对后续监管路径的担心。
+>
+> 十二、反弹先认强弱：AMD、COHR、BE 与 AAOI 给出的不同信号
+>
+> Mr. Z：现在更偏向非半导体的大科技，但如果还是想做 AI 硬件，应该看什么？
+>
+> Labubu：如果你真的很喜欢做半导体，这一轮反弹其实已经给了一些答案：谁相对板块更强，谁在反弹时还是很弱。
+>
+> 比如访谈当天，AMD、Coherent（COHR）、Bloom Energy（BE）的表现，都比较强。另一边，AAOI 这类前面被拿来做空的标的，仍然比较弱。接下来可以继续观察，哪些公司持续获得市场青睐，而不是只看谁从高点跌得最多。
+>
+> Labubu：Bloom Energy 是我之前就关注的方向。即使在选举之前，一些地方也已经要求数据中心不能完全依赖公共电网，需要自己解决部分电力供应，或者准备备用电力。
+>
+> 所以我看它，核心是“带电入网”和现场供电的需求。新的数据中心要落地，不能只说需要多少 GPU，也要回答电从哪里来。在这个问题上，我认为它提供了值得关注的方案。
+>
+> 反弹里选股，我更在意相对强度和具体需求，不会因为同样挂着 AI 标签，就把所有公司一起买。&#32;&#32;&#32;
+>
+> 十三、电力分散，光通信机会还在；但 Lumentum 已不是原来的交易
+>
+> Labubu：我原来还很看好 Lumentum（LITE），背后的逻辑和电力约束有关。
+>
+> 现在大厂想在一个地方，一次拿到几 GW 的完整电力资源，越来越困难。但可能这个城市能给几十 MW，另一个地方也能给一些。电力资源是分散的，就需要考虑能不能建多个小型数据中心，再把它们连接起来。
+>
+> Labubu：问题是，你把训练和推理集群分散到不同机房以后，机房之间的延迟、连接能力就变得很重要，尤其是训练。这也是为什么我会关注 Ciena（CIEN）、Lumentum 这类公司。
+>
+> 大家平常讲 Scale-up、Scale-out，但还有 Scale-across：不同数据中心之间如何协同，让分散的资源能够一起工作。这是我原来喜欢光通信这一条线的原因，不只是因为它们也属于 AI 供应链。&#32;&#32;&#32;&#32;
+>
+> Labubu：但 Lumentum 后来的交易条件变了。Marvell 的并购安排出现之后，它就不再只是一个独立的基本面交易，还会被并购套利资金影响。
+>
+> 我会想到之前 CoreWeave 和 Core Scientific 那种情况：当交易结构把两家公司联系起来，股价也容易被绑在一起，价格表现会变得很难做。你看好产业，不代表这个股票仍然适合原来的交易方式。
+>
+> 所以 Lumentum 被我从名单里拿掉了。除非后面交易结构发生变化，否则我现在不会按原来那套逻辑去做它。
+>
+> 这不是我突然不看好跨数据中心连接，而是产业判断没有完全改变，股票的交易条件却已经改变。&#32;&#32;&#32;
+>
+> 十四、Intel 为什么从抄底名单被移出：财报与交易条件都变了
+>
+> Mr. Z：你之前还关注过哪些准备等回调买的公司？现在有什么变化？
+>
+> Labubu：一个月前，我原来想等半导体跌下来以后买的，主要有 Bloom Energy、Lumentum 和 Intel。
+>
+> Intel 当时吸引我的，是它在先进制程和先进封装上，可能有比较大的突破。我当时觉得，它未来有机会重新具备更强的竞争能力，不只是一个靠政策支持的公司。
+>
+> 但后面的财报让我很失望。再加上选举之后，市场对原来政策支持路径的预期发生变化，短线交易条件也和之前不同了。
+>
+> Labubu：另外，市场围绕 EMIB 封装良率的讨论，也增加了不确定性。到底是封装本身、客户设计，还是其他环节的问题，不是我们在这里一句话就能分清楚的。
+>
+> 我不会把听来的具体良率数字当成已经核实的事实，但对交易来说，只要这些问题还需要时间澄清，股价就可能需要更久才能修复。
+>
+> 我们这种偏短线的做法，主要做强势标的，不会因为一个月前喜欢过它，就一直替它等。Intel 需要重新证明自己，而不是自动回到原来的买入名单。&#32;
+>
+> 十五、SpaceX 的吸引力：地面建设受限后，太空算力的想象空间
+>
+> Mr. Z：你最近也在关注 SpaceX、Tesla、Palantir，这三个方向分别吸引你的地方是什么？
+>
+> Labubu：SpaceX 这边，我会想一个问题：如果地面数据中心越来越受电力、社区和审批限制，未来有没有可能，太空数据中心反而成为一个更有扩展性的方案？
+>
+> 这听起来很远，也不是已经证明了它就是唯一答案。但当我们发现，不只是美国，一些其他地区对数据中心建设也有阻力，就会开始重新思考这条路。
+>
+> Labubu：而且吸引我的不只太空数据中心，还有通信基础设施，以及它讨论中的其他业务。每一条都有很大的想象空间。
+>
+> 你可以说估值贵，我也理解这个问题。所以要强调，这一部分更多是我的个人偏好和产业想象，不是我已经拿出一套严密的估值模型，证明它一定便宜。
+>
+> 我更想找的是，当原来的建设路径遇到约束，谁有能力尝试另一条路径。&#32;&#32;
+>
+> 十六、Tesla 的两条线：Robotaxi 的城市复制，与机器人的端到端能力
+>
+> Labubu：Tesla 最近让我注意到两件事。
+>
+> 第一是 Robotaxi。在奥斯汀的发展，我觉得比之前市场想象得快。按照我前段时间查看的口径，单一城市已经到了约 5000 万美元 ARR 的量级。这里说的是当时的年化口径，不是已经实现的全年营收。
+>
+> 它后面的逻辑是，如果在一个城市能够跑通，再拿下其他城市的许可，就有机会继续复制。过去市场觉得很多目标是在讲故事，现在我认为可以开始观察，实际推进有没有逐步接近这些目标。
+>
+> Labubu：第二是人形机器人。我的关注点，是模型能力继续进步以后，哪些公司真正拥有端到端能力，而不是只做其中一个很窄的环节。
+>
+> 假设一家初创公司使用别人的机器人硬件，再自己做一层模型或控制软件，通用模型进步以后，它原来的优化可能就没有那么独特。硬件不在自己手上，软件也未必能持续领先，长期优势就需要重新审视。
+>
+> Tesla 不一样的地方，是我认为它具备更完整的软硬件整合能力。所以这两条线，一个是无人出租车，一个是人形机器人，都让我觉得它在 AI 应用上有值得研究的空间。
+>
+> 我看的是应用能不能往前走，不只是模型指标又提高了多少。&#32;&#32;&#32;
+>
+> 十七、Palantir 真正让他眼前一亮的，是开源模型与利润率
+>
+> Labubu：Palantir 这次让我注意到的，是它在财报讨论里提到，用阿里的 Qwen 开源模型，结合自己的数据做微调，在特定任务上取得了更好的效果，同时成本更低。
+>
+> 我为什么觉得这个重要？因为它可能说明，这家公司在面对头部模型厂商的竞争时，不只是一个依赖外部 API 的应用。它有自己的数据、客户和场景，能够把开源模型改造成更适合自身业务的工具。
+>
+> Labubu：过去很多 SaaS 公司增加 AI 功能，市场的担心是：收入虽然提高了，但模型调用和相关成本也一起增加，最后利润率反而受到挤压。
+>
+> 软件公司很看重利润率。如果你卖出去的新功能，赚到的钱大部分又交给了上游模型公司，那增长的质量就没有那么好。
+>
+> 但如果 Palantir 能通过自己的数据和微调能力，用更低成本实现同样、甚至更好的效果，又把这些 AI 功能卖出额外价格，那情况就不一样。它的产品竞争力可以提高，利润率却未必需要牺牲。
+>
+> Labubu：所以我喜欢的不是“它用了开源模型”这句话，而是背后的经济逻辑：它能不能降低对上游的依赖，把更多价值留在自己的产品里。
+>
+> SpaceX、Tesla、Palantir 这三个方向，对我来说的共同点，是都有自身优势，而且更偏向应用。但这仍然是我的偏好，不代表我已经用统一的估值方法，把它们排成一张确定的买入榜单。&#32;&#32;&#32;
+>
+> 十八、小米可以做，港股不能恋战：最后仍要把公司与股价分开
+>
+> Mr. Z：港股这边呢？我看到你也重新关注小米和阿里巴巴。
+>
+> Labubu：我现在有做小米。如果交易美元走弱，再加上市场在讲美国数据中心建设受限、中国建设相对容易，这些都可能给港股带来短期机会。
+>
+> 但阿里巴巴又要考虑另一个方向：如果 AI 芯片供应受到更严格限制，它也可能受影响。所以不是一句“东升西降”，就能把所有公司都解释完。
+>
+> 对我来说，港股更多是短线参与，并没有把它当成一个很重的长期配置方向。我可能更愿意把主要精力放在其他市场。&#32;&#32;&#32;
+>
+> Mr. Z：最后，有什么是你最希望大家从这次市场变化里记住的？
+>
+> Labubu：要把产业前景、市场叙事和股票价格分开。
+>
+> 我对 AI 前景仍然非常乐观。但 NVIDIA 这家公司，和 NVIDIA 的股票价格，是两回事。它们有联系，却不是同一个问题。交易的时候，不能只因为你相信 AI，就不再看价格；也不能因为空头故事突然特别多，就在跌了很多以后才开始相信所有东西都会变差。
+>
+> 如果被叙事牵着走，最后很容易变成高位接盘、低位割肉。该谨慎的时候没有谨慎，等市场已经大跌，才变得特别激进地看空，这样的风险回报未必好。
+>
+> 现在正是空头故事很强的时候。我希望大家理性看待价格，不要把对产业的信念，或者对市场的恐惧，直接当成交易指令。&#32;&#32;&#32;&#32;
+>
+> Mr. Z：Labubu 这次不是从空头变成多头，而是重新区分了时间与价格：前面在拥挤仓位和过高预期下退出半导体，随后建立空头；现在估值和仓位已经明显下降，他不愿意继续追空，但仍要等待 2027 年初的资本开支指引，验证下一阶段的盈利预期。&#32;&#32;&#32;&#32;
+>
+> 选股也不是把过去的名单原封不动买回来。Lumentum 的交易结构变了，Intel 的财报和修复时间变了；相对强势的公司，以及能把 AI 变成具体应用、又能守住利润率的公司，才是他接下来更愿意研究的方向。&#32;&#32;
+>
+> 看好 AI，不等于任何价格都买；担心 2027 年，也不等于现在继续追空。
+>
+> 关于 168X
+>
+> 168X 是专注 AI、半导体、Web3 的华语科技媒体。
+>
+> Website | X | YouTube | Apple Podcasts | Spotify | Substack
+
+**Article links** · <https://168x.club/> · <https://168xclub.substack.com/> · <https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26> · <https://podcasts.apple.com/us/podcast/168x/id1829536080> · <https://t.me/+K9xcQ2oSWBhiMjVl> · <https://www.bit.com/zh/register?invite_code=BMDMP4> · <https://www.youtube.com/@168X_Fortune> · <https://x.com/168MrZ> · <https://x.com/168X_Fortune> · <https://x.com/BITstocks_CN> · <https://x.com/labubu_trader>
+
 ## [@aleabitoreddit · 2026-12-02T06:24:00+00:00](<https://x.com/i/status/2128012285528662512>)
 
 <!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","post_id":"2128012285528662512","post_url":"https://x.com/i/status/2128012285528662512","posted_at":"2026-12-02T06:24:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128010922396729662","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -238527,6 +239666,57 @@
 
 **Reposted by** @robertwiblin · repost time unknown
 
+## [@RYANHINGSHING · 2026-12-02T07:18:20+00:00](<https://x.com/i/status/2128025961199530440>)
+
+<!-- radar-post {"author":{"handle":"RYANHINGSHING","id":"1639790142658609152","name":"Ryan Leung 梁興盛, CFA"},"kind":"repost","post_id":"2128025961199530440","post_url":"https://x.com/i/status/2128025961199530440","posted_at":"2026-12-02T07:18:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FuSheng_0306","id":"1858777028688039936","name":"傅盛"},"kind":"quote","post_id":"2127864567892160608","post_url":"https://x.com/i/status/2127864567892160608","posted_at":"2026-12-01T20:37:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"original","links":["https://t.co/HfnXIFNs5e"],"media":[{"height":1344,"id":"2127761869180162048","type":"photo","url":"https://pbs.twimg.com/media/HYdUJYsa0AA8Gmc.jpg","width":1080},{"height":1752,"id":"2127762135023513600","type":"photo","url":"https://pbs.twimg.com/media/HYdUY3CacAAsfS4.jpg","width":1339}],"post_id":"2127767191403761668","post_url":"https://x.com/i/status/2127767191403761668","posted_at":"2026-12-01T14:10:05+00:00"},"quotes":"https://x.com/i/status/2127767191403761668"},"quotes":"https://x.com/i/status/2127864567892160608","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 因為一些原因，我已經有較長時間不說Deepseek-昇騰的codesign優勢和經濟性，但無奈X推文錯誤太多就簡單說一說
+>
+> 「租一張 950DT 要 ¥9 萬/月（折合 ¥125/小時）」明顯錯。此租金價錢是一台8卡的價錢，也就是作者把成本高估了8倍。（一張卡月租金9萬月？知不知道950DT價錢？）
+>
+> 如果有簡單計算過，deepseek使用昇騰950DT推理毛利率超過80%。前一陣子推理毛利率達75%，codesign和優化後950DT推理毛利率超80%並不出奇
+>
+> 也看過一些美國報告低估昇騰950的yield（具體是誰就不說了）。昇騰 950的設計就是刻意把die size減小，因此yield會有明顯提升，已達到50%-60% 商業可量產水平
+>
+> 越來越不想上X看推文🙃
+
+**Quote** · <https://x.com/i/status/2127864567892160608>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@FuSheng_0306 · 2026-12-01T20:37:01+00:00](<https://x.com/i/status/2127864567892160608>) · Quoted by [@RYANHINGSHING](<https://x.com/i/status/2128025961199530440>)
+
+<!-- radar-text quote_post.text -->
+> DeepSeek 公布了华为昇腾 950DT 这张国产卡跑推理，一小时收入$17.6，相当于英伟达顶级卡的 37%。数字本身没算错，但这里讲下几个容易搞错的关键点：
+>
+> 1. 37% 的分母不是英伟达最强的 GB300，是次一档的 B200（$47.5）。GB300 拉到同一负载，是约 32%。
+> 2. $17.6 是 12 月 1 日下午两小时里跑出来的数：平均输入 9.8 万 token 的长任务、缓存命中 97.2%、负载八成，不是常态。
+> 3. 网上传的“80% 功耗”是错的，原文说的是负载按 80% 算；950DT 功耗多少，华为没公布。
+> 4. 收入不是利润：租一张 950DT 要 ¥9 万/月，折合每小时 ¥125，已经高于 ¥117.9 的收入；利用率 60% 时，每小时亏 ¥36.6。
+> 5. 缓存命中率下降会大幅度影响收入：97.2%→96%，收入掉 7.5%；→90%，掉 18%。撑起这个高复用率的那套缓存和调度系统，deepseek没开源。
+>
+> 不过总的来说就还是重大进步。
+
+**Quote** · <https://x.com/i/status/2127767191403761668>
+
+#### [@CuiMao · 2026-12-01T14:10:05+00:00](<https://x.com/i/status/2127767191403761668>) · Quoted by [@FuSheng_0306](<https://x.com/i/status/2127864567892160608>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 刚才 @deepseek_ai  开源了昇腾950DT的引擎和算子层，梁子确实配享太庙，但你看图里的意思就是，只有在长任务+ 缓存命中大于97+ 集群维持 80%功耗这三条都满足的前提下，单卡创收能力才能达到GB300的 37%，也就是图1最后的117.9 元 vs 318.1 元差了 2.7 倍。哈哈，vllm和sg可以够忙一阵的了。 https://t.co/HfnXIFNs5e
+
+**Links** · <https://t.co/HfnXIFNs5e>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYdUJYsa0AA8Gmc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYdUJYsa0AA8Gmc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYdUJYsa0AA8Gmc?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYdUY3CacAAsfS4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYdUY3CacAAsfS4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYdUY3CacAAsfS4?format=jpg&amp;name=orig>)
+
 ## [@u1tra_instinct · 2026-12-02T07:31:22+00:00](<https://x.com/i/status/2128029241979675085>)
 
 <!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","link_card":{"title":"GitHub - drowzeys/keys-Mac-M5U-512GB-256GB-TP2-Ergo-Dspark-MXFP4: Amazon Ergo 1.1T (MXFP4) +...","url":"https://github.com/drowzeys/keys-Mac-M5U-512GB-256GB-TP2-Ergo-Dspark-MXFP4"},"links":["https://github.com/drowzeys/keys-Mac-M5U-512GB-256GB-TP2-Ergo-Dspark-MXFP4","https://t.co/ZCd2E04JOJ"],"post_id":"2128029241979675085","post_url":"https://x.com/i/status/2128029241979675085","posted_at":"2026-12-02T07:31:22+00:00","repost_time":null,"reposted_by":[{"handle":"ashxhart","id":"2841951623","name":"Ash Hart"}]} -->
@@ -238574,12 +239764,12 @@
 
 ## [@zuoalian1010 · 2026-12-02T07:42:51+00:00](<https://x.com/i/status/2128032132618686959>)
 
-<!-- radar-post {"author":{"handle":"zuoalian1010","id":"1551775232733499398","name":"郡望昌黎"},"kind":"repost","post_id":"2128032132618686959","post_url":"https://x.com/i/status/2128032132618686959","posted_at":"2026-12-02T07:42:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128006797206438363","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+<!-- radar-post {"author":{"handle":"zuoalian1010","id":"1551775232733499398","name":"郡望昌黎"},"kind":"repost","post_id":"2128032132618686959","post_url":"https://x.com/i/status/2128032132618686959","posted_at":"2026-12-02T07:42:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128006797206438363","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
 
 <!-- radar-text text -->
 > 我看是共产党过不了互联网这一关了，互联网伟力在于把信息在人类社会的重量彻底压过了物质，在信息大爆炸的今天，信息＞物质，有人要说了“我能一天不看手机，你能一天不吃饭么”，我只能说，你给无业者一顿饭和一个虚无缥缈的狂热想法，你猜他会选哪个，而且信息有无限复制性，只增不会少，物质不能
 
-**Quote** · <https://x.com/i/status/2128006797206438363> · shown elsewhere
+**Quote** · <https://x.com/i/status/2128006797206438363> · archived separately
 
 **Reposted by** @kaptonia · repost time unknown
 
@@ -238598,6 +239788,28 @@
 > - the studio itself is buildable, e.g. just ask your agent to add a custom panel
 
 **Reposted by** @kunchenguid · repost time unknown
+
+## [@xiaohu · 2026-12-02T07:49:20+00:00](<https://x.com/i/status/2128033764140044586>)
+
+<!-- radar-post {"author":{"handle":"xiaohu","id":"1764818331822182400","name":"小互"},"kind":"repost","links":["https://t.co/d2nmCrw0lh"],"media":[{"duration":103.003,"format":"video/mp4","height":1080,"id":"2128032882597961728","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128032882597961728/img/rQCbx4AcfLyrZKAf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128032882597961728/vid/avc1/1920x1080/HuJyFcyfYD_CWU6-.mp4","width":1920}],"post_id":"2128033764140044586","post_url":"https://x.com/i/status/2128033764140044586","posted_at":"2026-12-02T07:49:20+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 炸裂了
+>
+> 字节跳动刚刚发布了
+> Seedance Space VR 3D空间模型
+>
+> 可以生成3D可交互的360度环绕世界 https://t.co/d2nmCrw0lh
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/d2nmCrw0lh>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128032882597961728/img/rQCbx4AcfLyrZKAf.jpg>)](<https://video.twimg.com/amplify_video/2128032882597961728/vid/avc1/1920x1080/HuJyFcyfYD_CWU6-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128032882597961728/vid/avc1/1920x1080/HuJyFcyfYD_CWU6-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128032882597961728/img/rQCbx4AcfLyrZKAf.jpg>)
 
 ## [@PhotonCap · 2026-12-02T07:51:47+00:00](<https://x.com/i/status/2128034380421755175>)
 
@@ -238769,6 +239981,42 @@
 
 [Original image](<https://pbs.twimg.com/media/HYf4y5baMAAx8hX?format=jpg&amp;name=orig>)
 
+## [@8teAPi · 2026-12-02T09:03:05+00:00](<https://x.com/i/status/2128052320449814753>)
+
+<!-- radar-post {"author":{"handle":"8teAPi","id":"1392773380449857537","name":"Prakash"},"kind":"repost","post_id":"2128052320449814753","post_url":"https://x.com/i/status/2128052320449814753","posted_at":"2026-12-02T09:03:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"qquinnsworth","id":"2031212003046600705","name":"Obese Oblige"},"kind":"original","post_id":"2127922556275662982","post_url":"https://x.com/i/status/2127922556275662982","posted_at":"2026-12-02T00:27:26+00:00"},"quotes":"https://x.com/i/status/2127922556275662982","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The entire problem with China is that without liberty, without freedom of speech, there is no way for the economic system to figure out what is the market demand from the consumer. Hence they depend on the US consumer, on the US stock market, the US VC trends.&#32;
+>
+> And the Party has too many boomers sneering at video games that pulled Nvidia into existence while rewarding rust belt employment heavy industries with funding
+
+**Quote** · <https://x.com/i/status/2127922556275662982>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@qquinnsworth · 2026-12-02T00:27:26+00:00](<https://x.com/i/status/2127922556275662982>) · Quoted by [@8teAPi](<https://x.com/i/status/2128052320449814753>)
+
+<!-- radar-text quote_post.text -->
+> I had spoken with pretty much every notable tech venture capital firm in China, throughout 2026. Here is a lay of the land, emphasis on AI/software. Others have already written about various quirks of the China VC ecosystem like "FAs," so I won't really touch on that.
+>
+> To start, many ambitious, early stage founders in China would agree that China no longer has much of a tech venture capital industry. China VC in 2026 resembles private equity elsewhere, it is relatively risk averse, sensitive to cashflow and quick returns, deals trend large but conservative, and GPs are held accountable to very anal LPs. Most firms practice "consensus investing," as in they wait for the market to decide that certain verticals or spaces have demonstrated sustainable cashflow, business model, or the ability to attract strong talent before crowding in and firing off relatively large checks. The "consensus" shifts about every quarter or every half. In one season it could be agents, the next season robotics, the next season "world models," etc.
+>
+> Any Chinese founder would take American money or overseas money from eg Singapore/Europe if they could.
+>
+> That being said, there still exists a discernible hierarchy of firms, ranging from, let's call it "Silicon Valley style" to "ghetto."
+>
+> In the first tier, there are the ostensibly Silicon Valley style top established China tech VCs that write US dollar checks, think Hongshan, ZhenFund, IDG, MiraclePlus etc. They try to cultivate American VC style internal culture, copy American VC theses and brand image, and staff themselves with US/overseas educated returnees, third culture kids, etc. Some of them run accelerator or incubator programs, again in imitation of American ones. They mostly write checks with normal VC terms. Nevertheless, even this tier is not immune to "the consensus." This tier is also the most sensitive to traditional pedigree: PhDs/professors from top US/Chinese universities, proven track record in Chinese/global big tech, former exited founders. The sensitivity to pedigree signals somewhat independent from consensus signals does enable them to be a bit less risk averse with respect to a startup's thesis or direction not necessarily abiding by the consensus, but there is still strong preference for writing big checks into proven businesses or teams, with fast follow up rounds upon seeing growth.
+>
+> Just under this tier, what I would call tier 1.5, are the big Chinese strategics, think the venture arms of Alibaba, Tencent, etc. They are slightly less Americanized, but still heavily staffed by returnees and the US tech/finance pedigreed. The internal culture though is much more Chinese, think less rock climbing and social media, more winding leadership speeches. Their terms tend to be a little more predatory, though still not quite ghetto, generally normal VC terms, no nonsense like personal liability or clawbacks. Of course, as expected, these teams try to present themselves as having strategic alignment with the higher level corporate strategy of the parent conglomerates, in reality it's still very much consensus driven investing; they have some level of internal autonomy to stick to the ecosystem wide consensus rather than the conglomerate level strategy.
+>
+> A parallel tier 1.5 or perhaps tier 2 would be Chinese state backed funds. These are formed from a variety of Chinese state affiliated entities: SOEs, provincial governments, municipal governments, even central government level mandates. They tend to focus less on the private investment consensus and align more with government tech policy. Say if one municipality wants to position itself as a hub for some innovative industry, it would be more inclined to invest in startups in that space. They also largely prefer writing large checks, mostly RMB but also USD, to established teams, professors and people with very well established track records, or rather mature businesses already generating cashflow.
+>
+> Tier 3 would be ghetto USD funds. These are mostly just people who managed to access some amount of US dollars through some means and typically have some type of investing background. Think Chinese people who cashed out some crypto money or are laundering some crypto money, Chinese founders who exited and have dabbled in early stage investing in other markets. There's a ton of variance here, many of them are consensus driven, others try to focus on specific areas in which they have operational experience or expertise. Many still try to staff teams with returnees and people with US experience, or at the very least HK or Singapore experience. Some of these are delusional enough to hope to score some IPO level exit, but many are realistic and more than happy to dump on the secondary market at any opportunity they can get. Some try to stand out by larping the American VC social media branding thing, others try to stand out by providing operational support. Quality of terms vary at this tier, some try to be more professional and proper and offer actual VC terms, but at this tier you start to see some weird liability clauses and clawback terms. These people are usually overly impressed by any sort of proper US or China big tech/academia credentials but they're too dumb to tell signal from noise and real ones from posers.&#32;
+>
+> At the absolute bottom are domestic RMB funds. These people are absolutely ghetto. Their only real mandate is to turn RMB into more RMB. The only qualification they have is access to some large amount of RMB, either through private LPs or money skimmed from some level of government. This is where you see most of the China VC horror stories, like hunting down crashed out founders for personal liability. Most of these people are domestically educated and formed their careers around domestic entrepreneurship or investing. They mostly cater to less credentialed, less Americanized/globalized Chinese founders, some of whom are actually incredible entrepreneurs and builders with high agency, high motivation, and lots of talent and grit. It's just unfortunate that due to credentialism, nepotism, and chauvinism, these founders typically cannot access US dollar funds of the higher tiers.
+>
+> All in all, the Chinese tech founder feels incredibly neutered, held prisoner by a VC ecosystem that lacks vision, dynamism, ambition, and, frankly, cash. Of course there are reasons for that, like China's persistently anemic public markets and strains in US-China ties limiting the ability of US VC firms to actively invest in China, which would spur the competition, and Chinese companies to score blockbuster IPOs in US public markets. It is tragic to be a Chinese tech founder stuck in China in 2026.
+
 ## [@ONagel33303 · 2026-12-02T09:05:16+00:00](<https://x.com/i/status/2128052870587322683>)
 
 <!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/dk0YdEnBlw"],"media":[{"duration":72.072,"format":"video/mp4","height":1080,"id":"2128052796188749824","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128052796188749824/img/mN10DEJZY4kKPjsV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128052796188749824/vid/avc1/1920x1080/UN6cr0MNy1Lon70y.mp4","width":1920}],"post_id":"2128052870587322683","post_url":"https://x.com/i/status/2128052870587322683","posted_at":"2026-12-02T09:05:16+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -238821,6 +240069,26 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYhemHJXsAACkV8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYhemHJXsAACkV8.png>)
 
 [Original image](<https://pbs.twimg.com/media/HYhemHJXsAACkV8?format=png&amp;name=orig>)
+
+## [@bisonham · 2026-12-02T09:24:00+00:00](<https://x.com/i/status/2128057584779202920>)
+
+<!-- radar-post {"author":{"handle":"bisonham","id":"1557577188","name":"Bison倉鼠"},"kind":"repost","links":["https://t.co/kwx7RCOSio"],"media":[{"height":1358,"id":"2127981904700018688","type":"photo","url":"https://pbs.twimg.com/media/HYgcRI4akAADCMk.jpg","width":960}],"post_id":"2128057584779202920","post_url":"https://x.com/i/status/2128057584779202920","posted_at":"2026-12-02T09:24:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 画了这次沪上阿姨×初音未来联动的主视觉～！
+> 感谢官方给我机会画这么鲜亮可爱水灵灵的miku！这张真是画水画爽了
+> 12月4号开始全国上线哦~~ ​​​
+> #沪上阿姨初音未来联名 #初音未来 https://t.co/kwx7RCOSio
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/kwx7RCOSio>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYgcRI4akAADCMk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYgcRI4akAADCMk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYgcRI4akAADCMk?format=jpg&amp;name=orig>)
 
 ## [@yeoulabba · 2026-12-02T09:40:00+00:00](<https://x.com/i/status/2128061612729028930>)
 
@@ -238948,6 +240216,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HPq__DiaYAEYikC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HPq__DiaYAEYikC.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HPq__DiaYAEYikC?format=jpg&amp;name=orig>)
+
+## [@xuwu · 2026-12-02T10:06:13+00:00](<https://x.com/i/status/2128068210327196159>)
+
+<!-- radar-post {"author":{"handle":"xuwu","id":"26458464","name":"Wu Xu"},"kind":"repost","media":[{"height":1536,"id":"2128068197643644928","type":"photo","url":"https://pbs.twimg.com/media/HYhqwDJa8AAwnLH.jpg","width":2048}],"post_id":"2128068210327196159","post_url":"https://x.com/i/status/2128068210327196159","posted_at":"2026-12-02T10:06:13+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> PICO Space Pro officially launched in China today, and the pricing really surprised me.
+>
+> I was expecting RMB 18,000 (around $2,700), but the special launch price, available through December 6, is just RMB 13,499 (around $2,025). With free controllers and accessories, the effective price comes down to around RMB 12,500 ($1,875).
+>
+> Given the hardware specs and current memory prices, I wonder how much ByteDance is subsidizing each unit.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYhqwDJa8AAwnLH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYhqwDJa8AAwnLH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYhqwDJa8AAwnLH?format=jpg&amp;name=orig>)
 
 ## [@fulllleverage · 2026-12-02T10:44:17+00:00](<https://x.com/i/status/2128077787684610156>)
 
@@ -239086,6 +240373,39 @@
 **Quote** · <https://x.com/i/status/2127832540467933197> · archived separately
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@harukaze5719 · 2026-12-02T12:59:05+00:00](<https://x.com/i/status/2128111715292520581>)
+
+<!-- radar-post {"author":{"handle":"harukaze5719","id":"1083867930431901696","name":"포시포시"},"kind":"repost","links":["https://t.co/Xkz6m4VS7G"],"media":[{"height":372,"id":"2128111046825295872","type":"photo","url":"https://pbs.twimg.com/media/HYiRuMybQAA77qZ.png","width":1053},{"height":324,"id":"2128111073626935296","type":"photo","url":"https://pbs.twimg.com/media/HYiRvwob0AALX5g.png","width":685},{"height":460,"id":"2128111131843866624","type":"photo","url":"https://pbs.twimg.com/media/HYiRzJgbsAAb_gd.png","width":691}],"post_id":"2128111715292520581","post_url":"https://x.com/i/status/2128111715292520581","posted_at":"2026-12-02T12:59:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"harukaze5719","id":"1083867930431901696","name":"포시포시"},"kind":"original","post_id":"2127943912245674493","post_url":"https://x.com/i/status/2127943912245674493","posted_at":"2026-12-02T01:52:18+00:00"},"quotes":"https://x.com/i/status/2127943912245674493","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Consumer Rubin wild guess
+> Based on CUDA, Size and Density increase rate are same. https://t.co/Xkz6m4VS7G
+
+**Quote** · <https://x.com/i/status/2127943912245674493>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Xkz6m4VS7G>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYiRuMybQAA77qZ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYiRuMybQAA77qZ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYiRuMybQAA77qZ?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYiRvwob0AALX5g?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYiRvwob0AALX5g.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYiRvwob0AALX5g?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HYiRzJgbsAAb_gd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYiRzJgbsAAb_gd.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYiRzJgbsAAb_gd?format=png&amp;name=orig>)
+
+### [@harukaze5719 · 2026-12-02T01:52:18+00:00](<https://x.com/i/status/2127943912245674493>) · Quoted by [@harukaze5719](<https://x.com/i/status/2128111715292520581>)
+
+<!-- radar-text quote_post.text -->
+> 오늘은 GR202 예상이나 해볼까
 
 ## [@andrewmichaelio · 2026-12-02T13:25:00+00:00](<https://x.com/i/status/2128118234473742393>)
 
@@ -239255,6 +240575,19 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@silsrc · 2026-12-02T16:00:15+00:00](<https://x.com/i/status/2128157303371386975>)
+
+<!-- radar-post {"author":{"handle":"silsrc","id":"1560671619218960384","name":"scr.c"},"kind":"repost","post_id":"2128157303371386975","post_url":"https://x.com/i/status/2128157303371386975","posted_at":"2026-12-02T16:00:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 有效利他主义
+>
+> 是不又可以称作
+>
+> 先富带后富
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@Gorden_Sun · 2026-12-02T16:05:23+00:00](<https://x.com/i/status/2128158597922349341>)
 
 <!-- radar-post {"author":{"handle":"Gorden_Sun","id":"1657474831","name":"Gorden Sun"},"kind":"repost","links":["https://github.com/GordenSun/marble-drop-mv","https://t.co/LqNlaH1VLy"],"media":[{"duration":236.5,"format":"video/mp4","height":1920,"id":"2128158251921608704","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128158251921608704/img/O44vUeTYAQo14qtM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128158251921608704/vid/avc1/1080x1920/sykpuU85x32drKOX.mp4","width":1080}],"post_id":"2128158597922349341","post_url":"https://x.com/i/status/2128158597922349341","posted_at":"2026-12-02T16:05:23+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -239372,6 +240705,29 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@sundarpichai · 2026-12-02T17:14:46+00:00](<https://x.com/i/status/2128176058906399018>)
+
+<!-- radar-post {"author":{"handle":"sundarpichai","id":"14130366","name":"Sundar Pichai"},"kind":"repost","media":[{"height":2160,"id":"2128168648326184960","type":"photo","url":"https://pbs.twimg.com/media/HYjGHDGbAAAjuEs.jpg","width":3840},{"height":2160,"id":"2128168707910410241","type":"photo","url":"https://pbs.twimg.com/media/HYjGKhEaIAEOvk4.jpg","width":3840}],"post_id":"2128176058906399018","post_url":"https://x.com/i/status/2128176058906399018","posted_at":"2026-12-02T17:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Today we’re launching Gemini 4 Live + Gemini 4 Live Translate.
+>
+> Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.
+>
+> Gemini 4 Live Translate supports 70+ languages and nearly halves initial wait times, handling complex pairs like English-to-Hindi with natural, everyday phrasing.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYjGHDGbAAAjuEs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYjGHDGbAAAjuEs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYjGHDGbAAAjuEs?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYjGKhEaIAEOvk4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYjGKhEaIAEOvk4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYjGKhEaIAEOvk4?format=jpg&amp;name=orig>)
+
 ## [@soumitrashukla9 · 2026-12-02T17:19:07+00:00](<https://x.com/i/status/2128177154315767821>)
 
 <!-- radar-post {"author":{"handle":"soumitrashukla9","id":"1473477833024577548","name":"Soumitra Shukla"},"kind":"repost","links":["https://t.co/6kSzVLkZ3F"],"media":[{"duration":6.283,"format":"video/mp4","height":1080,"id":"2128129675499094016","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128129675499094016/img/LagZ8kGsln_FdLSD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128129675499094016/vid/avc1/1920x1080/HSqTY4amc28Xe0tX.mp4","width":1920}],"post_id":"2128177154315767821","post_url":"https://x.com/i/status/2128177154315767821","posted_at":"2026-12-02T17:19:07+00:00","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
@@ -239435,6 +240791,38 @@
 
 **Links** · <https://t.co/y9qCWoRgjv> · <https://x.com/i/broadcasts/2onyNPjjqBZAQN>
 
+## [@ASychov · 2026-12-02T18:54:26+00:00](<https://x.com/i/status/2128201138088624360>)
+
+<!-- radar-post {"author":{"handle":"ASychov","id":"34223501","name":"Artur Sychov ᯅ"},"kind":"repost","post_id":"2128201138088624360","post_url":"https://x.com/i/status/2128201138088624360","posted_at":"2026-12-02T18:54:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SomniumSpace","id":"892624823645503488","name":"Somnium Space"},"kind":"original","links":["https://somniumspace.com/dreamport","https://t.co/5rVas15OqN","https://t.co/ukasqhFZs7"],"media":[{"duration":45,"format":"video/mp4","height":1080,"id":"2128198901790318592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128198901790318592/img/BkAfGzVWPBEPBV4N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128198901790318592/vid/avc1/1920x1080/mXY1wWUnUpJ8yuip.mp4","width":1920}],"post_id":"2128199996084211813","post_url":"https://x.com/i/status/2128199996084211813","posted_at":"2026-12-02T18:49:53+00:00"},"quotes":"https://x.com/i/status/2128199996084211813","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I can't stress enough how profound this change is...&#32;
+>
+> This will shift Social VR forever. For me, there is VR before and after.
+
+**Quote** · <https://x.com/i/status/2128199996084211813>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@SomniumSpace · 2026-12-02T18:49:53+00:00](<https://x.com/i/status/2128199996084211813>) · Quoted by [@ASychov](<https://x.com/i/status/2128201138088624360>)
+
+<!-- radar-text quote_post.text -->
+> Different games. Same avatar. Same friends.
+>
+> Somnium Dreamport launches December 17.
+>
+> Dreamports are FREE to use. You must own the original games you play.
+>
+> https://t.co/ukasqhFZs7 https://t.co/5rVas15OqN
+
+**Links** · <https://somniumspace.com/dreamport> · <https://t.co/5rVas15OqN> · <https://t.co/ukasqhFZs7>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128198901790318592/img/BkAfGzVWPBEPBV4N.jpg>)](<https://video.twimg.com/amplify_video/2128198901790318592/vid/avc1/1920x1080/mXY1wWUnUpJ8yuip.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128198901790318592/vid/avc1/1920x1080/mXY1wWUnUpJ8yuip.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128198901790318592/img/BkAfGzVWPBEPBV4N.jpg>)
+
 ## [@IceSolst · 2026-12-02T18:58:35+00:00](<https://x.com/i/status/2128202182411653265>)
 
 <!-- radar-post {"author":{"handle":"IceSolst","id":"1853915629876543488","name":"4 of mallace"},"kind":"repost","post_id":"2128202182411653265","post_url":"https://x.com/i/status/2128202182411653265","posted_at":"2026-12-02T18:58:35+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -239482,6 +240870,23 @@
 > "In the twentieth century, the Green revolution traded the ancient scourges of famine and malnutrition for the modern challenges of unhealthy diets, and unsustainable agriculture. Today, the AI revolution...
 >
 > 1/12
+
+## [@AdamHoltererer · 2026-12-02T19:13:06+00:00](<https://x.com/i/status/2128205835880821042>)
+
+<!-- radar-post {"author":{"handle":"AdamHoltererer","id":"1664269804558229509","name":"Adam Holter"},"kind":"repost","links":["https://t.co/Xa7urukaJX"],"media":[{"height":1350,"id":"2128205817652359168","type":"photo","url":"https://pbs.twimg.com/media/HYjn6loWsAApHaN.jpg","width":1080}],"post_id":"2128205835880821042","post_url":"https://x.com/i/status/2128205835880821042","posted_at":"2026-12-02T19:13:06+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Neon is eating Claude, not GPT https://t.co/Xa7urukaJX
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Xa7urukaJX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYjn6loWsAApHaN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYjn6loWsAApHaN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYjn6loWsAApHaN?format=jpg&amp;name=orig>)
 
 ## [@0x4D31 · 2026-12-02T19:22:39+00:00](<https://x.com/i/status/2128208242517958892>)
 
@@ -241755,6 +243160,38 @@
 
 [Video](<https://video.twimg.com/amplify_video/2128347144755023872/vid/avc1/718x804/3KuXqjsywfXsWB3Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128347144755023872/img/wqaIs3ivfFadrwYS.jpg>)
 
+## [@epr510 · 2026-12-03T05:16:25+00:00](<https://x.com/i/status/2128357667039301807>)
+
+<!-- radar-post {"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"repost","post_id":"2128357667039301807","post_url":"https://x.com/i/status/2128357667039301807","posted_at":"2026-12-03T05:16:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"epr510","id":"228273458","name":"胡翌霖"},"kind":"quote","post_id":"2128310142693494882","post_url":"https://x.com/i/status/2128310142693494882","posted_at":"2026-12-03T02:07:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wublockchain12","id":"1428246848301502464","name":"吴说区块链"},"kind":"original","link_card":{"title":"Vitalik 批评近期密码学研究披露方式：不应让密码学沦为有毒的社交游戏","url":"https://wublock123.com/news/news-73017"},"links":["https://t.co/LoK329G26Y","https://wublock123.com/news/news-73017"],"post_id":"2128305400332296291","post_url":"https://x.com/i/status/2128305400332296291","posted_at":"2026-12-03T01:48:44+00:00"},"quotes":"https://x.com/i/status/2128305400332296291"},"quotes":"https://x.com/i/status/2128310142693494882","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 大家认为这种前沿科研只在小圈子内部披露的政治模式是临时的特例吗？不，他们试图把这种隐微政治常态化。因为AI永远在进步，而新科技又永远存在危险，所以人类将永远处于「紧急状态」。民主政治失败了，因为危险的AI，所以我们要回归元老院议事、密室政治、深层政府或集体寡头制之类的前现代政治模式
+
+**Quote** · <https://x.com/i/status/2128310142693494882>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@epr510 · 2026-12-03T02:07:34+00:00](<https://x.com/i/status/2128310142693494882>) · Quoted by [@epr510](<https://x.com/i/status/2128357667039301807>)
+
+<!-- radar-text quote_post.text -->
+> 是的，就是一场阳谋：通过捕风捉影的AI威胁论，恐吓我们必须放弃去中心化，放弃自由和开放，放弃开源和共享，去接受某个封闭小圈子的领导，听从那些掌握隐秘消息的特权者的指挥。这种邪教不仅否定了启蒙运动，甚至倒退回新教改革之前。
+
+**Quote** · <https://x.com/i/status/2128305400332296291>
+
+#### [@wublockchain12 · 2026-12-03T01:48:44+00:00](<https://x.com/i/status/2128305400332296291>) · Quoted by [@epr510](<https://x.com/i/status/2128310142693494882>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 以太坊联合创始人 Vitalik Buterin 发文批评过去一周密码学研究成果的披露方式，认为研究人员应遵循开放科学原则，直接公开研究结果，而非发布含糊不清的消息。
+>
+> 即使研究成果涉及重大安全风险、需要采取负责任的漏洞披露流程，也至少应明确哪些算法受到影响及影响程度，但目前已知的研究成果远未达到这一风险标准。Vitalik 指出，当前的披露方式正使密码学沦为一场有毒的社交游戏，人人都试图通过讨好他人获取更内幕的信息。https://t.co/LoK329G26Y
+
+**Vitalik 批评近期密码学研究披露方式：不应让密码学沦为有毒的社交游戏**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> 以太坊联合创始人 Vitalik Buterin 发文批评过去一周密码学研究成果的披露方式，认为研究人员应遵循开放科学原则，直接公开研究结果，而非发布含糊不清的消息。即使研究成果涉及重大安全风险、需要...
+
+**Links** · <https://t.co/LoK329G26Y> · <https://wublock123.com/news/news-73017>
+
 ## [@elonmusk · 2026-12-03T05:18:06+00:00](<https://x.com/i/status/2128358091607642482>)
 
 <!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","link_card":{"title":"NSA Advises Immediate Transition to Post-Quantum Cryptography to Prote","url":"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"},"links":["https://t.co/diITyjXDnF","https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"],"post_id":"2128358091607642482","post_url":"https://x.com/i/status/2128358091607642482","posted_at":"2026-12-03T05:18:06+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -241923,6 +243360,25 @@
 
 <!-- radar-text quote_post.text -->
 > if you think the vagueposting has reached an annoying level right now you're in for something else. it's going to be the only way  anyone posts starting shortly
+
+## [@HongyangDu182 · 2026-12-03T06:46:15+00:00](<https://x.com/i/status/2128380275042521266>)
+
+<!-- radar-post {"author":{"handle":"HongyangDu182","id":"2023475176097402880","name":"Hongyang Du"},"kind":"repost","links":["https://hongyang-du.github.io/code_as_pixels/","https://t.co/BlMXywyv8S","https://t.co/Cp0tHSgJtz"],"media":[{"duration":20.7,"format":"video/mp4","height":1200,"id":"2128380261675282432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128380261675282432/img/mA26_xvY41gLU2N0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128380261675282432/vid/avc1/1152x720/SQS2RtnFRAj7XC69.mp4","width":1920}],"post_id":"2128380275042521266","post_url":"https://x.com/i/status/2128380275042521266","posted_at":"2026-12-03T06:46:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🤌 Everyone says agents can't steer denoising—and diffusion is just a passive renderer.
+> We turned frozen flow models into deterministic visual engines: beating Nano-Banana on image editing, and topping GPT-Image-2 on T2I DPG-Bench &amp;amp; OneIG.
+> https://t.co/Cp0tHSgJtz https://t.co/BlMXywyv8S
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://hongyang-du.github.io/code_as_pixels/> · <https://t.co/BlMXywyv8S> · <https://t.co/Cp0tHSgJtz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128380261675282432/img/mA26_xvY41gLU2N0.jpg>)](<https://video.twimg.com/amplify_video/2128380261675282432/vid/avc1/1152x720/SQS2RtnFRAj7XC69.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128380261675282432/vid/avc1/1152x720/SQS2RtnFRAj7XC69.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128380261675282432/img/mA26_xvY41gLU2N0.jpg>)
 
 ## [@jinanni2024 · 2026-12-03T07:00:00+00:00](<https://x.com/i/status/2128383734088917142>)
 
@@ -242101,6 +243557,32 @@
 [![Photo 4](<https://pbs.twimg.com/media/HYmn9N2aMAA7uwY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYmn9N2aMAA7uwY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYmn9N2aMAA7uwY?format=jpg&amp;name=orig>)
+
+## [@sheriyuo · 2026-12-03T09:51:07+00:00](<https://x.com/i/status/2128426796219826214>)
+
+<!-- radar-post {"author":{"handle":"sheriyuo","id":"2018976131849039872","name":"Xiuyu Li"},"kind":"repost","links":["https://t.co/GHsT0Gh5Gr（目前只上了中文版本）","https://t.co/RWLF5K06RW","https://www.stepfun.com/step-5","https://www.zhihu.com/question/2110794425739891109/answer/2111386012131905729"],"media":[{"height":1542,"id":"2128425850869825536","type":"photo","url":"https://pbs.twimg.com/media/HYmwCNPawAA0LfN.jpg","width":2438}],"post_id":"2128426796219826214","post_url":"https://x.com/i/status/2128426796219826214","posted_at":"2026-12-03T09:51:07+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 下一代旗舰模型：Step 5 Pro
+>
+> 阶跃星辰下一代旗舰模型 Step 5 Pro 目前已顺利完成预训练，正在进行最后的后训练打磨。新模型采用稀疏 MoE 架构，支持 1M 上下文，拥有原生多模态能力，预期将在科学研究、复杂编程、3D 建模、CAD 设计等高难度领域挑战智能上限，“十倍每个人的可能”。
+>
+> From Yibo Zhu:
+>
+> 时至今日，我感觉我们预训练做出了“重剑无锋，大巧不工”的感觉。不玩各种特别 fancy 的模型结构，只确保在对成本最关键最大的几个点上做对。然后算法团队和 Infra 团队合力以极致的数值稳定性把训练跑下来。Step 5 Pro 全程跑下来 benchmark 全部稳定涨分，到了后期出了一堆我从没想过的“原来 XX benchmark 在预训练能跑到这么高分啊”的结果，甚至大多数 benchmark 看趋势再训还能再涨。（此处暂且略过后训练与推理已完成的大量工作，以后再分享）
+>
+> Link: https://t.co/GHsT0Gh5Gr（目前只上了中文版本）
+> Zhihu:  https://t.co/RWLF5K06RW
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/GHsT0Gh5Gr（目前只上了中文版本）> · <https://t.co/RWLF5K06RW> · <https://www.stepfun.com/step-5> · <https://www.zhihu.com/question/2110794425739891109/answer/2111386012131905729>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYmwCNPawAA0LfN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYmwCNPawAA0LfN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYmwCNPawAA0LfN?format=jpg&amp;name=orig>)
 
 ## [@mindmoon_108 · 2026-12-03T10:07:28+00:00](<https://x.com/i/status/2128430912899854654>)
 
@@ -242295,6 +243777,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HYnLrA0W0AAY2P6?format=jpg&amp;name=orig>)
 
+## [@CarlZha · 2026-12-03T11:55:20+00:00](<https://x.com/i/status/2128458056250085846>)
+
+<!-- radar-post {"author":{"handle":"CarlZha","id":"65172298","name":"Carl Zha"},"kind":"repost","links":["https://t.co/DnngFGyvtn"],"media":[{"duration":300.433,"format":"video/mp4","height":1080,"id":"2128149738776145920","thumbnail_url":"https://pbs.twimg.com/media/HYi1EGAWYAAHB_o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4","width":1920}],"post_id":"2128458056250085846","post_url":"https://x.com/i/status/2128458056250085846","posted_at":"2026-12-03T11:55:20+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Thomas Massie on Jensen Huang affair:
+>
+> " You can't stop China. They learn math in school...It's not about keep AI from China, CEOs and government are trying to keep it from you!"
+>
+> Massie has 2 engineering degrees from MIT and spend 6 yrs in MIT AI Lab https://t.co/DnngFGyvtn
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/DnngFGyvtn>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HYi1EGAWYAAHB_o?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4>) · [Cover](<https://pbs.twimg.com/media/HYi1EGAWYAAHB_o.jpg>)
+
 ## [@alexbward · 2026-12-03T12:20:32+00:00](<https://x.com/i/status/2128464400709497192>)
 
 <!-- radar-post {"author":{"handle":"alexbward","id":"385447668","name":"Alex Ward"},"kind":"repost","post_id":"2128464400709497192","post_url":"https://x.com/i/status/2128464400709497192","posted_at":"2026-12-03T12:20:32+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -242318,6 +243821,26 @@
 > 简直都在瞎搞，全在哈弄
 
 **Reposted by** @wquguru · repost time unknown
+
+## [@DC_is_Overrated · 2026-12-03T12:27:09+00:00](<https://x.com/i/status/2128466063167996065>)
+
+<!-- radar-post {"author":{"handle":"DC_is_Overrated","id":"1352494819499622405","name":"Local Roaster"},"kind":"repost","links":["https://t.co/8dipvBQ2mx"],"media":[{"duration":300.433,"format":"video/mp4","height":1080,"id":"2128149738776145920","thumbnail_url":"https://pbs.twimg.com/media/HYi1EGAWYAAHB_o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4","width":1920}],"post_id":"2128466063167996065","post_url":"https://x.com/i/status/2128466063167996065","posted_at":"2026-12-03T12:27:09+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Thomas Massie:
+> “It’s such a joke to think you’re gonna keep China from developing AI as good as ours.
+>
+> Are their brains any smaller than ours? No! And there’s more of them.” https://t.co/8dipvBQ2mx
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/8dipvBQ2mx>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HYi1EGAWYAAHB_o?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128149738776145920/vid/avc1/1920x1080/tn0A76TwbKhWdHj7.mp4>) · [Cover](<https://pbs.twimg.com/media/HYi1EGAWYAAHB_o.jpg>)
 
 ## [@QwenDevs · 2026-12-03T12:47:54+00:00](<https://x.com/i/status/2128471286745895152>)
 
@@ -242343,6 +243866,32 @@
 [![Photo 2](<https://pbs.twimg.com/media/HYnYUR2bEAAfgb2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYnYUR2bEAAfgb2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYnYUR2bEAAfgb2?format=jpg&amp;name=orig>)
+
+## [@Noe1017_Monad · 2026-12-03T12:52:50+00:00](<https://x.com/i/status/2128472527316103546>)
+
+<!-- radar-post {"author":{"handle":"Noe1017_Monad","id":"1702177500565274624","name":"Noe1017"},"kind":"repost","post_id":"2128472527316103546","post_url":"https://x.com/i/status/2128472527316103546","posted_at":"2026-12-03T12:52:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 传闻红果短剧即将被限制为每天最多上传200部，会造成什么后果？
+>
+> 每个限额指标，都会变成权利寻租 有门路的人，会去卖这个名额。
+>
+> 价高者得 大多数工作室前面花了不少钱做的短剧，现在上不了架了。
+>
+> 目前这些投入都要砸手里了，现在这些人急着找门路去弄上架的指标。
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@YeheLiu · 2026-12-03T13:15:49+00:00](<https://x.com/i/status/2128478311084937367>)
+
+<!-- radar-post {"author":{"handle":"YeheLiu","id":"2465342814","name":"ǝɥǝ⅄"},"kind":"repost","post_id":"2128478311084937367","post_url":"https://x.com/i/status/2128478311084937367","posted_at":"2026-12-03T13:15:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128380275042521266","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> diffusion is over
+
+**Quote** · <https://x.com/i/status/2128380275042521266> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@suji_yan · 2026-12-03T13:16:35+00:00](<https://x.com/i/status/2128478506644644283>)
 
@@ -242375,6 +243924,64 @@
 > 密码术是非暴力直接行动的终极形式。」
 
 **Reposted by** @kaptonia · repost time unknown
+
+## [@MattZirwas · 2026-12-03T13:28:39+00:00](<https://x.com/i/status/2128481541583990853>)
+
+<!-- radar-post {"author":{"handle":"MattZirwas","id":"2033947948997083136","name":"Matthew Zirwas, MD"},"kind":"repost","post_id":"2128481541583990853","post_url":"https://x.com/i/status/2128481541583990853","posted_at":"2026-12-03T13:28:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SenSanders","id":"29442313","name":"Sen. Bernie Sanders"},"kind":"original","links":["https://t.co/XRmwd7adGy"],"media":[{"duration":84.404,"format":"video/mp4","height":1080,"id":"2128277789316878336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128277789316878336/img/Vs7BM-tp5wQxOM2y.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128277789316878336/vid/avc1/1920x1080/9Bhexi-OEM_D3qeh.mp4","width":1920}],"post_id":"2128277857172672843","post_url":"https://x.com/i/status/2128277857172672843","posted_at":"2026-12-02T23:59:17+00:00"},"quotes":"https://x.com/i/status/2128277857172672843","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Bernie Sanders wants to ban superintelligence and pause data centers.
+>
+> So, literally protect the status quo.
+>
+> That's the most anti-poor, pro-rich policy I've ever seen.
+>
+> Because AI is obviously the most pro-poor-people technology ever invented.
+>
+> The AI tutoring pilot in Nigeria showed what it could do for kids, even a couple years ago.  If we'd have immediately optimized that and given it to every kid in America, we'd have already revolutionized education, primarily by raising up the poor kids.
+>
+> If every doctor had used it in every visit for the last year, same for healthcare.
+>
+> We didn't.  Problem isn't lack of resources.  It's institutions and the people in them being self-preserving.
+>
+> And the status quo is pretty damn good for the affluent.
+>
+> I'm a dermatologist.  My affluent patients already have great doctors, great tutors for their kids, multiple lawyers on speed dial.  AI is nice, saves them a few bucks, but doesn't make a huge difference.
+>
+> The Medicaid patient who can't get in to see a specialist, who's never spoken to a lawyer, whose kid is in a bad school district?  Strong AI gives them almost everything.  As long as compute is cheap.
+>
+> Pause the data centers and compute gets scarce.  I'll still pay for it.  My affluent patients will still pay for it.  Still get the benefits.
+>
+> The poor?  They get shafted.  Thanks Bernie.
+>
+> Bernie has spent his career claiming he's fighting for the poor, fighting for change.&#32;
+>
+> Now he has a real chance to pick a side. An obvious side.
+>
+> And he picked the 'protect the rich, protect the status quo'  side.
+>
+> Guess he thinks that's the best we can do.
+>
+> I'm pretty well off, so I guess I should thank him.
+>
+> Feels gross.
+
+**Quote** · <https://x.com/i/status/2128277857172672843>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@SenSanders · 2026-12-02T23:59:17+00:00](<https://x.com/i/status/2128277857172672843>) · Quoted by [@MattZirwas](<https://x.com/i/status/2128481541583990853>)
+
+<!-- radar-text quote_post.text -->
+> In my view, AI is a national emergency and demands IMMEDIATE and bold action from Congress. https://t.co/XRmwd7adGy
+
+**Links** · <https://t.co/XRmwd7adGy>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128277789316878336/img/Vs7BM-tp5wQxOM2y.jpg>)](<https://video.twimg.com/amplify_video/2128277789316878336/vid/avc1/1920x1080/9Bhexi-OEM_D3qeh.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128277789316878336/vid/avc1/1920x1080/9Bhexi-OEM_D3qeh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128277789316878336/img/Vs7BM-tp5wQxOM2y.jpg>)
 
 ## [@jonstivers · 2026-12-03T13:28:46+00:00](<https://x.com/i/status/2128481571804258696>)
 
@@ -242499,6 +244106,120 @@
 
 [Original image](<https://pbs.twimg.com/media/HYn12zWaEAA5zoF?format=jpg&amp;name=orig>)
 
+## [@MyDaebakCafe · 2026-12-03T14:57:20+00:00](<https://x.com/i/status/2128503859051950158>)
+
+<!-- radar-post {"author":{"handle":"MyDaebakCafe","id":"1116095612129357824","name":"Daebak 앤디"},"kind":"repost","post_id":"2128503859051950158","post_url":"https://x.com/i/status/2128503859051950158","posted_at":"2026-12-03T14:57:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Concordia_AI","id":"2103022918892670976","name":"Concordia AI (安远AI)"},"kind":"original","links":["https://t.co/kkodDUGSoi","https://www.deepseek.com/en/transparency/"],"media":[{"height":918,"id":"2128448248058957824","type":"photo","url":"https://pbs.twimg.com/media/HYnEZ5RbUAAWxU4.jpg","width":1402}],"post_id":"2128448842144309727","post_url":"https://x.com/i/status/2128448842144309727","posted_at":"2026-12-03T11:18:43+00:00"},"quotes":"https://x.com/i/status/2128448842144309727","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> NO, Deepseek is not going closed-source. Read below.
+>
+> Half the timeline read Deepseek's 12-page PDF and immediately started screaming "DeepSeek is going closed-source for V5."
+>
+> They missed the entire point. You cannot recall MIT-licensed weights once they hit Hugging Face, so DeepSeek split Channel A (downloadable weights, tested with cloud guardrails stripped) from Channel B (hosted API).&#32;
+> That is standard Frontier Safety Framework governance so they can keep shipping open weights without getting blocked by regulators.
+
+**Quote** · <https://x.com/i/status/2128448842144309727>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Concordia_AI · 2026-12-03T11:18:43+00:00](<https://x.com/i/status/2128448842144309727>) · Quoted by [@MyDaebakCafe](<https://x.com/i/status/2128503859051950158>)
+
+<!-- radar-text quote_post.text -->
+> BREAKING: DeepSeek just released China’s first ever frontier AI risk-management policy. It explains how the company aims to mitigate frontier risks like cyber and loss-of-control.
+>
+> Early observations:
+> 🔹 This is a major signal that industry self-governance is maturing in China, and could set a precedent for other companies.
+> 🔹 From what we see so far, it looks remarkably similar to existing US frameworks, covering cyber, biochem, harmful manipulation, and loss of control.
+> 🔹 Unlike most US frameworks however, it addresses the complexities of open weight risks head on, running a separate risk process for open-weight releases, including a "safeguard-removed evaluation"
+>
+> Stay tuned for a longer analysis on our substack!
+>
+> Link--&gt; https://t.co/kkodDUGSoi
+
+**Links** · <https://t.co/kkodDUGSoi> · <https://www.deepseek.com/en/transparency/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYnEZ5RbUAAWxU4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYnEZ5RbUAAWxU4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYnEZ5RbUAAWxU4?format=jpg&amp;name=orig>)
+
+## [@Klaith · 2026-12-03T15:12:10+00:00](<https://x.com/i/status/2128507592372621678>)
+
+<!-- radar-post {"author":{"handle":"Klaith","id":"25776229","name":"Klaith"},"kind":"repost","post_id":"2128507592372621678","post_url":"https://x.com/i/status/2128507592372621678","posted_at":"2026-12-03T15:12:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"statnews","id":"3290364847","name":"STAT"},"kind":"original","link_card":{"title":"GSK tests Shingrix in heart attack, stroke trial","url":"https://trib.al/pk4coY6"},"links":["https://t.co/jCAfpDc0MZ","https://trib.al/pk4coY6"],"post_id":"2128486238340419756","post_url":"https://x.com/i/status/2128486238340419756","posted_at":"2026-12-03T13:47:19+00:00"},"quotes":"https://x.com/i/status/2128486238340419756","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 非常勇敢的尝试！尤其在探索心脑血管结局抗炎症药物（canakinumab 和 ziltivekimab）并不顺利的今天。
+>
+> 我从去年开始留意带状疱疹疫苗对痴呆（dementia）可能的预防作用。当时连续发表了多篇流行病学研究文章，由于采用了“自然实验”（natural experiment）的方法，证据质量比普通流行病学研究可靠，所以更值得关注。
+>
+> 之后零零散散读到一些该疫苗预防心脑血管事件的初步数据，不禁让人愈发好奇：如果预防效果确实存在，背后的机制究竟是怎样的呢？说实话，我在医药领域做得越久，越觉得免疫系统的宏大与艰深……
+>
+> GSK 启动的新 3 期临床试验，名叫 ZOSTER-133，计划在超过 25 个国家、地区招募约 16000 名患者。我当然乐意看到他们投入资源，做一个痴呆预防的 3 期研究——事实上 GSK 已在芬兰开展了名为 FinDementia 的 4 期实用临床试验，同时作为合作方参与了评估心脑血管事件和痴呆的 DAN-ZOSTER 研究。
+>
+> 此外再做一项以心脑血管事件为主要终点的 3 期试验，考虑到成本和随访时间，也是效益更高的选择，不会影响最终用药决策。
+>
+> 家里的老人都已经注射了带状疱疹疫苗。从我学医开始，我就觉得疫苗是现代医学带给我们的最伟大馈赠。我祝 GSK 研究成功，带状疱疹疫苗能够带给我们更大的获益！
+
+**Quote** · <https://x.com/i/status/2128486238340419756>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@statnews · 2026-12-03T13:47:19+00:00](<https://x.com/i/status/2128486238340419756>) · Quoted by [@Klaith](<https://x.com/i/status/2128507592372621678>)
+
+<!-- radar-text quote_post.text -->
+> GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke. https://t.co/jCAfpDc0MZ
+
+**GSK tests Shingrix in heart attack, stroke trial**
+
+<!-- radar-text quote_post.link_card.description -->
+> GSK said that it had started a Phase 3 study testing whether its blockbuster shingles vaccine Shingrix can also reduce the risk of heart attack and stroke.
+
+**Links** · <https://t.co/jCAfpDc0MZ> · <https://trib.al/pk4coY6>
+
+## [@MiniMax_AI · 2026-12-03T15:15:47+00:00](<https://x.com/i/status/2128508504067436763>)
+
+<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://code.minimax.io/about","https://github.com/MiniMax-AI/MiniMax-M4","https://platform.minimax.io/docs/pricing/overview","https://t.co/CuKUZn8hwx","https://t.co/XfJWSyauda","https://t.co/bNYv1BHoG2","https://t.co/fu4jE9WKza","https://www.minimax.io/m-plan"],"media":[{"height":1155,"id":"2128508500745613312","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEBXcAAeqyP.jpg","width":2389},{"height":1266,"id":"2128508500774965248","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEIXUAAr0il.jpg","width":1280},{"height":1280,"id":"2128508501131456512","type":"photo","url":"https://pbs.twimg.com/media/HYn7NFdW8AAMm7T.jpg","width":1008}],"post_id":"2128508504067436763","post_url":"https://x.com/i/status/2128508504067436763","posted_at":"2026-12-03T15:15:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints
+>
+> 2.74T parameters. 66B active. 1M context.
+>
+> Beyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.
+>
+> A New Frontier in Open-Weight Intelligence. Advancing capabilities across software engineering, professional knowledge work, AI self-improvement, chip design, finance, computer use, and creative workflows - from 3D modeling and game development to video production.
+>
+> Frontier Scale, Flash Economics. 100 TPS at $0.8/M input and $3.1/M output.
+>
+> Built to tackle your hardest problems - or become the foundation of your own frontier model.
+>
+> Open weights to follow.&#32;
+> Intelligence with Everyone.
+>
+> API: https://t.co/fu4jE9WKza
+> M Plan: https://t.co/XfJWSyauda
+> MiniMax Code: https://t.co/bNYv1BHoG2
+> Tech Blog: https://t.co/CuKUZn8hwx
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://code.minimax.io/about> · <https://github.com/MiniMax-AI/MiniMax-M4> · <https://platform.minimax.io/docs/pricing/overview> · <https://t.co/CuKUZn8hwx> · <https://t.co/XfJWSyauda> · <https://t.co/bNYv1BHoG2> · <https://t.co/fu4jE9WKza> · <https://www.minimax.io/m-plan>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYn7NEBXcAAeqyP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYn7NEBXcAAeqyP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYn7NEBXcAAeqyP?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYn7NEIXUAAr0il?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYn7NEIXUAAr0il.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYn7NEIXUAAr0il?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HYn7NFdW8AAMm7T?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYn7NFdW8AAMm7T.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYn7NFdW8AAMm7T?format=jpg&amp;name=orig>)
+
 ## [@AbdulElSayed · 2026-12-03T15:51:25+00:00](<https://x.com/i/status/2128517468163314030>)
 
 <!-- radar-post {"author":{"handle":"AbdulElSayed","id":"35516339","name":"Dr. Abdul El-Sayed"},"kind":"repost","post_id":"2128517468163314030","post_url":"https://x.com/i/status/2128517468163314030","posted_at":"2026-12-03T15:51:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128328091781226844","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -242513,6 +244234,30 @@
 **Quote** · <https://x.com/i/status/2128328091781226844> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@xianzhizhou · 2026-12-03T16:08:56+00:00](<https://x.com/i/status/2128521880219079104>)
+
+<!-- radar-post {"author":{"handle":"xianzhizhou","id":"1847241952061964288","name":"周先知"},"kind":"repost","post_id":"2128521880219079104","post_url":"https://x.com/i/status/2128521880219079104","posted_at":"2026-12-03T16:08:56+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 结束了，全都结束了。
+>
+> 字节旗下的头部短剧平台红果，被监管约谈整改，之后每天最多只能上新 200 部，大量没走完审核的作品也要下架。
+>
+> 最先慌的，是那些钱已经砸进去、片子拍完还没上线的小工作室，现在这些人急着找门路去弄上架的指标。
+>
+> 每个限额指标，都会变成权利寻租，果然还是老套路🤣
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@txyyss · 2026-12-03T16:20:59+00:00](<https://x.com/i/status/2128524911543201996>)
+
+<!-- radar-post {"author":{"handle":"txyyss","id":"107653535","name":"Shengyi Wang"},"kind":"repost","post_id":"2128524911543201996","post_url":"https://x.com/i/status/2128524911543201996","posted_at":"2026-12-03T16:20:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 这帮搞 AI的公司真讨厌啊。以前密码学可靠，大家都用是因为大家都不藏着掖着，加密方法比如 RSA/AES 公开，破解算法如 Shor 公开，有了这样力度的公开透明，大家才相信整个体系的可靠，然后用它构建了当今数字世界的基石，这才是为了更大的善。现在这样一惊一乍，半点证据没有，除了制造恐慌毫无益处。
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@maxwinga · 2026-12-03T16:22:59+00:00](<https://x.com/i/status/2128525414440001964>)
 
@@ -242569,6 +244314,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128525446870622208/img/7bF9uyBDSRqntj0T.jpg>)](<https://video.twimg.com/amplify_video/2128525446870622208/vid/avc1/1280x720/EN1I0denWn8LH-U7.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2128525446870622208/vid/avc1/1280x720/EN1I0denWn8LH-U7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128525446870622208/img/7bF9uyBDSRqntj0T.jpg>)
+
+## [@zephyr_z9 · 2026-12-03T17:02:28+00:00](<https://x.com/i/status/2128535351807578333>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","links":["https://t.co/w2xz74D5UY"],"media":[{"height":712,"id":"2128535192541511680","type":"photo","url":"https://pbs.twimg.com/media/HYoTeutawAAOuBd.png","width":582},{"height":1320,"id":"2128535336590663680","type":"photo","url":"https://pbs.twimg.com/media/HYoTnHVaYAAjY1t.jpg","width":2400}],"post_id":"2128535351807578333","post_url":"https://x.com/i/status/2128535351807578333","posted_at":"2026-12-03T17:02:28+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Jensen was worried about this https://t.co/w2xz74D5UY
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/w2xz74D5UY>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYoTeutawAAOuBd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYoTeutawAAOuBd.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYoTeutawAAOuBd?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYoTnHVaYAAjY1t?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYoTnHVaYAAjY1t.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYoTnHVaYAAjY1t?format=jpg&amp;name=orig>)
 
 ## [@ApolloResearch · 2026-12-03T17:05:00+00:00](<https://x.com/i/status/2128535986837819866>)
 
@@ -242799,6 +244565,17 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@DeepKlee · 2026-12-03T19:16:43+00:00](<https://x.com/i/status/2128569137026777393>)
+
+<!-- radar-post {"author":{"handle":"DeepKlee","id":"1858763452732633090","name":"Klee Kawaii"},"kind":"repost","post_id":"2128569137026777393","post_url":"https://x.com/i/status/2128569137026777393","posted_at":"2026-12-03T19:16:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128551052429635794","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> GPT 的问题是不安全吗，就是他妈的过度对齐啊😹。造各种莫名其妙的指标，安全团队像是在疯狂证明自己的绩效一样。而且压缩输出长度造成的不讲人话那是基本没什么改善。我真不知道对齐需求是从哪里来的，只让人觉得研究员拿着公司的钱给自己刷履历：反正出了研究成果，这家吸倒了还可以跳槽到下一家。
+
+**Quote** · <https://x.com/i/status/2128551052429635794> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@PTBwrites · 2026-12-03T19:21:57+00:00](<https://x.com/i/status/2128570452972814746>)
 
 <!-- radar-post {"author":{"handle":"PTBwrites","id":"404237230","name":"Patrick T. Brown"},"kind":"repost","post_id":"2128570452972814746","post_url":"https://x.com/i/status/2128570452972814746","posted_at":"2026-12-03T19:21:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"reply","links":["https://t.co/lehiiFGbBW","https://x.com/ScottGoldstein/status/2128567827775013299?a=znI89dGvz8pTx0RikZ0&s=20"],"post_id":"2128568495084622236","post_url":"https://x.com/i/status/2128568495084622236","posted_at":"2026-12-03T19:14:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ScottGoldstein","id":"21257491","name":"Scott Goldstein"},"kind":"reply","post_id":"2128567827775013299","post_url":"https://x.com/i/status/2128567827775013299","posted_at":"2026-12-03T19:11:31+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2128567327830802870"},"quotes":"https://x.com/i/status/2128567827775013299","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2128567327830802870","post_url":"https://x.com/i/status/2128567327830802870","posted_at":"2026-12-03T19:09:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ScottGoldstein","id":"21257491","name":"Scott Goldstein"},"kind":"quote","links":["https://t.co/soFcvnci0z"],"media":[{"height":2048,"id":"2128503182825340928","type":"photo","url":"https://pbs.twimg.com/media/HYn2XhOXwAAoCwc.jpg","width":1536},{"height":2048,"id":"2128503182863065088","type":"photo","url":"https://pbs.twimg.com/media/HYn2XhXXYAATCYA.jpg","width":1536}],"post_id":"2128503190887002475","post_url":"https://x.com/i/status/2128503190887002475","posted_at":"2026-12-03T14:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"matt_barnum","id":"1338199994","name":"Matt Barnum"},"kind":"original","link_card":{"title":"Millions of kids are doing less homework. What if the skeptics got it wrong?","url":"https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/"},"links":["https://t.co/1AxSBB0kaS","https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/"],"post_id":"2128458429064745171","post_url":"https://x.com/i/status/2128458429064745171","posted_at":"2026-12-03T11:56:48+00:00"},"quotes":"https://x.com/i/status/2128458429064745171"},"quotes":"https://x.com/i/status/2128503190887002475"},"reply_to":"https://x.com/i/status/2128567327830802870"},"quotes":"https://x.com/i/status/2128568495084622236","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -242899,6 +244676,28 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYoxb74bMAA8ZCX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYoxb74bMAA8ZCX.png>)
 
 [Original image](<https://pbs.twimg.com/media/HYoxb74bMAA8ZCX?format=png&amp;name=orig>)
+
+## [@ZunWang919 · 2026-12-03T19:32:08+00:00](<https://x.com/i/status/2128573013679321111>)
+
+<!-- radar-post {"author":{"handle":"ZunWang919","id":"1665395847348248578","name":"Zun Wang ✈️ NeurIPS Atlanta"},"kind":"repost","media":[{"duration":57.6,"format":"video/mp4","height":1080,"id":"2128553058527232000","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128553058527232000/img/PJfaVFdNAQuG1Emw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128553058527232000/vid/avc1/1920x1080/GStao6uRhfsW67y4.mp4","width":1920}],"post_id":"2128573013679321111","post_url":"https://x.com/i/status/2128573013679321111","posted_at":"2026-12-03T19:32:08+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚀 Excited to share Synchro — a unified, real-time world model for exploring interactive worlds alone or with up to four synchronized players, starting from a single image, a video, a panorama, or a few photos.
+>
+> - Strong cross-view synchronization and long-term memory.
+> - Emergent extrapolation ability: trained on 20 s clips, it naturally generates consistent 60 s single-view rollouts.
+> - With a 1.3B backbone, it beats many recent 14B models in memory consistency and camera accuracy, and leads multiplayer baselines in synchronization.
+> - Applications include 1st-3rd joint view generation, panorama/sparse-view-based exploration, and out-of-sight dynamics.
+>
+> 🧵👇
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128553058527232000/img/PJfaVFdNAQuG1Emw.jpg>)](<https://video.twimg.com/amplify_video/2128553058527232000/vid/avc1/1920x1080/GStao6uRhfsW67y4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128553058527232000/vid/avc1/1920x1080/GStao6uRhfsW67y4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128553058527232000/img/PJfaVFdNAQuG1Emw.jpg>)
 
 ## [@banrsinow · 2026-12-03T19:36:15+00:00](<https://x.com/i/status/2128574051270496266>)
 
@@ -243322,6 +245121,38 @@
 
 [Original image](<https://pbs.twimg.com/media/HYpKFkHbUAAy-gI?format=jpg&amp;name=orig>)
 
+## [@poteto · 2026-12-03T21:01:34+00:00](<https://x.com/i/status/2128595523787431957>)
+
+<!-- radar-post {"author":{"handle":"poteto","id":"2832427459","name":"lauren"},"kind":"repost","post_id":"2128595523787431957","post_url":"https://x.com/i/status/2128595523787431957","posted_at":"2026-12-03T21:01:34+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2128593148456898836","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> here's a prompt you can try
+>
+> Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+>
+> 1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+>    - Restates code or types (delete)
+>    - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+>    - Irreducible judgment call (candidate to keep, only if concise)
+>
+> 2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+>
+> 3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+>    - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+>    - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+>    - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+>      - A: full current instructions/skills
+>      - B: domain-only instructions
+>      - C: minimal root instructions only (0 skills/extra docs)
+>    - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+>    - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+>
+> 4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+
+**Reply to** · <https://x.com/i/status/2128593148456898836> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@ssbrouhard · 2026-12-03T21:19:04+00:00](<https://x.com/i/status/2128599926342840340>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","media":[{"height":2048,"id":"2128599922094034945","type":"photo","url":"https://pbs.twimg.com/media/HYpOWfFW0AEU2ej.jpg","width":1000},{"height":2048,"id":"2128599922064658433","type":"photo","url":"https://pbs.twimg.com/media/HYpOWe-WkAEzVwy.jpg","width":996}],"post_id":"2128599926342840340","post_url":"https://x.com/i/status/2128599926342840340","posted_at":"2026-12-03T21:19:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127474701236941278","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -243688,6 +245519,18 @@
 
 [Original image](<https://pbs.twimg.com/media/HYnrEubXsAAfCjc?format=jpg&amp;name=orig>)
 
+## [@linyue204661468 · 2026-12-03T23:40:08+00:00](<https://x.com/i/status/2128635428421128416>)
+
+<!-- radar-post {"author":{"handle":"linyue204661468","id":"1647199175275343873","name":"mrieo"},"kind":"repost","post_id":"2128635428421128416","post_url":"https://x.com/i/status/2128635428421128416","posted_at":"2026-12-03T23:40:08+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @jichunsheng Jim:“你认为这笼子里的东西到底是鹿还是马”
+> 黄：“听说这是马”
+> Jim:“嗯，我们认为这是马，你觉得我们是对的吗”
+> 黄：“全凭大人定夺”
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@AndyMasley · 2026-12-03T23:40:46+00:00](<https://x.com/i/status/2128635586990723555>)
 
 <!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","links":["https://t.co/W2XXF5pIZD"],"media":[{"height":1690,"id":"2128635265971310592","type":"photo","url":"https://pbs.twimg.com/media/HYpufxSW0AAaWJe.png","width":1798}],"post_id":"2128635586990723555","post_url":"https://x.com/i/status/2128635586990723555","posted_at":"2026-12-03T23:40:46+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -243870,6 +245713,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2127856508255813632/img/1iU3c45X_35EnOcO.jpg>)](<https://video.twimg.com/amplify_video/2127856508255813632/vid/avc1/1080x1920/Eyr8HiZalEQKgRYZ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2127856508255813632/vid/avc1/1080x1920/Eyr8HiZalEQKgRYZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2127856508255813632/img/1iU3c45X_35EnOcO.jpg>)
+
+## [@kingluffywang · 2026-12-04T00:49:06+00:00](<https://x.com/i/status/2128652782647611674>)
+
+<!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2128652782647611674","post_url":"https://x.com/i/status/2128652782647611674","posted_at":"2026-12-04T00:49:06+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 在国会议员里，我唯一尊重和捐钱支持的就是托马斯马西，很可惜，这样一个MIT毕业的工程师，为了揭露爱泼斯坦案里被包庇的权贵，被AIPAC和特朗普联手干掉了，失去了国会议员的席位。
+>
+> 跟他联手推进爱泼斯坦法案的民主党众议员Ro Khanna 是继承佩洛西的新国会山股神。这哥们还想去选总统，我觉得想多了。
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ONagel33303 · 2026-12-04T00:57:04+00:00](<https://x.com/i/status/2128654787868803573>)
 
@@ -244240,6 +246094,50 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@PatrickkkkKim · 2026-12-04T02:44:08+00:00](<https://x.com/i/status/2128681729921876447>)
+
+<!-- radar-post {"author":{"handle":"PatrickkkkKim","id":"28774998","name":"Santa Patrick"},"kind":"repost","media":[{"duration":396.138,"format":"video/mp4","height":720,"id":"2128681664398434304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128681664398434304/img/JI9bVnCGoksiuk3J.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128681664398434304/vid/avc1/1280x720/DYI0dgYIQrCsGL4d.mp4","width":1280}],"post_id":"2128681729921876447","post_url":"https://x.com/i/status/2128681729921876447","posted_at":"2026-12-04T02:44:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheDailyShow","id":"158414847","name":"The Daily Show"},"kind":"original","links":["https://t.co/RIqS37X5LG"],"media":[{"duration":396.095,"format":"video/mp4","height":1080,"id":"2127644742414434305","thumbnail_url":"https://pbs.twimg.com/media/HYbpyJNWAAAst0k.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2127644742414434305/vid/avc1/1920x1080/eMoFlWCBBO4RySBh.mp4","width":1920}],"post_id":"2127795108766507308","post_url":"https://x.com/i/status/2127795108766507308","posted_at":"2026-12-01T16:01:01+00:00"},"quotes":"https://x.com/i/status/2127795108766507308","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🤣 Jon Stewart：
+>
+> 人类历史上，何曾有如此多人的命运，系于如此少数人的下半身？
+>
+> 人类的未来依赖AI，AI依赖五六个资本家，这些资本家依赖NVIDIA，NVIDIA依赖黄仁勋，芯片制造又高度依赖台湾。
+>
+> 这是什么荒谬的系统架构？
+>
+> 系统工程中，这叫多层次的单点故障（Single Point of Failure）。
+>
+> 如果AI竞争真的关系到人类文明的生死存亡，那么这种产业布局和权力结构，本身就是严重的政治与社会失职。
+>
+> 解决方案应该是反垄断、自由竞争、技术多元化和权力制衡，而不是给几个资本家赋予特权。
+>
+> 难道为了战胜极权主义，美国必须先复制极权主义？🤡
+
+**Quote** · <https://x.com/i/status/2127795108766507308>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128681664398434304/img/JI9bVnCGoksiuk3J.jpg>)](<https://video.twimg.com/amplify_video/2128681664398434304/vid/avc1/1280x720/DYI0dgYIQrCsGL4d.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128681664398434304/vid/avc1/1280x720/DYI0dgYIQrCsGL4d.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128681664398434304/img/JI9bVnCGoksiuk3J.jpg>)
+
+### [@TheDailyShow · 2026-12-01T16:01:01+00:00](<https://x.com/i/status/2127795108766507308>) · Quoted by [@PatrickkkkKim](<https://x.com/i/status/2128681729921876447>)
+
+<!-- radar-text quote_post.text -->
+> Jon Stewart on Jensen Huang and entrusting humanity's future to a few tech CEOs: "Has the fate of so many ever rested on the d**ks of so few?" https://t.co/RIqS37X5LG
+
+**Links** · <https://t.co/RIqS37X5LG>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HYbpyJNWAAAst0k?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2127644742414434305/vid/avc1/1920x1080/eMoFlWCBBO4RySBh.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2127644742414434305/vid/avc1/1920x1080/eMoFlWCBBO4RySBh.mp4>) · [Cover](<https://pbs.twimg.com/media/HYbpyJNWAAAst0k.jpg>)
+
 ## [@corsaren · 2026-12-04T02:54:08+00:00](<https://x.com/i/status/2128684246835380582>)
 
 <!-- radar-post {"author":{"handle":"corsaren","id":"1866548556061962240","name":"corsaren"},"kind":"repost","post_id":"2128684246835380582","post_url":"https://x.com/i/status/2128684246835380582","posted_at":"2026-12-04T02:54:08+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -244330,6 +246228,27 @@
 
 <!-- radar-text quote_post.text -->
 > JUST IN: China removes 500,000 microdramas in an effort to protect citizens from addictive “brainrot” content.
+
+## [@gousheng · 2026-12-04T03:33:37+00:00](<https://x.com/i/status/2128694185490542880>)
+
+<!-- radar-post {"author":{"handle":"gousheng","id":"23736158","name":"gousheng"},"kind":"repost","links":["https://t.co/4bvSIr3NUl"],"media":[{"height":2048,"id":"2128694174514036736","type":"photo","url":"https://pbs.twimg.com/media/HYqkEstaQAAiBT7.jpg","width":1214},{"height":1430,"id":"2128694174509854720","type":"photo","url":"https://pbs.twimg.com/media/HYqkEssacAAJTDx.jpg","width":1080}],"post_id":"2128694185490542880","post_url":"https://x.com/i/status/2128694185490542880","posted_at":"2026-12-04T03:33:37+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Jensen Huang in Washington vs. Jensen Huang in Beijing https://t.co/4bvSIr3NUl
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/4bvSIr3NUl>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYqkEstaQAAiBT7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYqkEstaQAAiBT7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYqkEstaQAAiBT7?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYqkEssacAAJTDx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYqkEssacAAJTDx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYqkEssacAAJTDx?format=jpg&amp;name=orig>)
 
 ## [@HumanHarlan · 2026-12-04T03:35:38+00:00](<https://x.com/i/status/2128694690446983203>)
 
@@ -244448,6 +246367,32 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@elonmusk · 2026-12-04T03:54:51+00:00](<https://x.com/i/status/2128699528920371393>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2128699528920371393","post_url":"https://x.com/i/status/2128699528920371393","posted_at":"2026-12-04T03:54:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"benjitaylor","id":"2606432720","name":"Benji Taylor"},"kind":"original","links":["https://t.co/yIdOBYo9bz"],"media":[{"duration":108.141,"format":"video/mp4","height":668,"id":"2128537679658942465","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128537679658942465/img/kRWKEyPAlGEG7r0P.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128537679658942465/vid/avc1/1290x668/cek9Vb3gGaNcUgcQ.mp4","width":1290}],"post_id":"2128576264743387136","post_url":"https://x.com/i/status/2128576264743387136","posted_at":"2026-12-03T19:45:03+00:00"},"reply_to":"https://x.com/i/status/2128576264743387136","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @benjitaylor Yeah, they’re fake “hearings”. Just politicians looking for soundbites.&#32;
+>
+> When they do this to me, I will make it highly entertaining 😂
+
+**Reply to** · <https://x.com/i/status/2128576264743387136>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@benjitaylor · 2026-12-03T19:45:03+00:00](<https://x.com/i/status/2128576264743387136>) · Reply context for [@elonmusk](<https://x.com/i/status/2128699528920371393>)
+
+<!-- radar-text reply_post.text -->
+> These Senate hearings seem particularly pointless and performative given that the witness barely gets a word in and gets cut off every time they start to answer a question.  https://t.co/yIdOBYo9bz
+
+**Links** · <https://t.co/yIdOBYo9bz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128537679658942465/img/kRWKEyPAlGEG7r0P.jpg>)](<https://video.twimg.com/amplify_video/2128537679658942465/vid/avc1/1290x668/cek9Vb3gGaNcUgcQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128537679658942465/vid/avc1/1290x668/cek9Vb3gGaNcUgcQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128537679658942465/img/kRWKEyPAlGEG7r0P.jpg>)
+
 ## [@c_valenzuelab · 2026-12-04T04:00:28+00:00](<https://x.com/i/status/2128700941511651776>)
 
 <!-- radar-post {"author":{"handle":"c_valenzuelab","id":"788107483306942464","name":"Cristóbal Valenzuela"},"kind":"repost","links":["https://t.co/ViJZHzQg7B"],"media":[{"height":1424,"id":"2128700938219130880","type":"photo","url":"https://pbs.twimg.com/media/HYqqOZeXkAA7GWn.jpg","width":1320}],"post_id":"2128700941511651776","post_url":"https://x.com/i/status/2128700941511651776","posted_at":"2026-12-04T04:00:28+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -244519,6 +246464,29 @@
 > come join our cracked security research team doing impactful offensive security research on some of the world's most critical infrastructure.
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@aleabitoreddit · 2026-12-04T04:44:00+00:00](<https://x.com/i/status/2128711898699059205>)
+
+<!-- radar-post {"author":{"handle":"aleabitoreddit","id":"1940360837547565056","name":"Serenity"},"kind":"repost","media":[{"height":825,"id":"2128710784868098048","type":"photo","url":"https://pbs.twimg.com/media/HYqzLjGbIAA3uj1.png","width":2347}],"post_id":"2128711898699059205","post_url":"https://x.com/i/status/2128711898699059205","posted_at":"2026-12-04T04:44:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 真的很期待 2028 年人形机器人的供应链瓶颈开始显现(现在才 2026 年, 我们还是稍微早了点）
+>
+> 在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标："弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000 万台的工厂也在推进中"
+>
+> 马斯克还赞同了这样一条评论："100 万台机器人需要大约 1,400 万个谐波减速器，相当于全球总产量的约 6 倍。"
+>
+> 如果人形机器人有朝一日真能达到马斯克设想的那个规模，谐波减速器、执行器、精密零部件等环节的供需失衡…
+>
+> 可能会比我们今天在 AI 数据中心领域看到的那些瓶颈,从 ABF 载板、激光器到 HBM,还要夸张。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYqzLjGbIAA3uj1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYqzLjGbIAA3uj1.png>)
+
+[Original image](<https://pbs.twimg.com/media/HYqzLjGbIAA3uj1?format=png&amp;name=orig>)
 
 ## [@9hills · 2026-12-04T04:58:53+00:00](<https://x.com/i/status/2128715642971062441>)
 
@@ -244641,6 +246609,15 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@Lunayian · 2026-12-04T06:10:47+00:00](<https://x.com/i/status/2128733735713751242>)
+
+<!-- radar-post {"author":{"handle":"Lunayian","id":"1193359639401893893","name":"Luna"},"kind":"repost","post_id":"2128733735713751242","post_url":"https://x.com/i/status/2128733735713751242","posted_at":"2026-12-04T06:10:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> At least Space Pro will allow abstracted visual FT data to be forwarded to PC apps at a launch unlike an upcoming device from a certain company with an infinity logo.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@bitfish · 2026-12-04T06:42:54+00:00](<https://x.com/i/status/2128741818640798093>)
 
 <!-- radar-post {"author":{"handle":"bitfish","id":"843686211264823298","name":"DiscusFish"},"kind":"repost","links":["https://t.co/zDKx5mww7I"],"media":[{"duration":422.9,"format":"video/mp4","height":1920,"id":"2128741468789694464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128741468789694464/img/W9pIR1wbY4h-ANv1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128741468789694464/vid/avc1/1080x1920/EePlaXIlLAxhM33t.mp4","width":1080}],"post_id":"2128741818640798093","post_url":"https://x.com/i/status/2128741818640798093","posted_at":"2026-12-04T06:42:54+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -244657,6 +246634,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128741468789694464/img/W9pIR1wbY4h-ANv1.jpg>)](<https://video.twimg.com/amplify_video/2128741468789694464/vid/avc1/1080x1920/EePlaXIlLAxhM33t.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2128741468789694464/vid/avc1/1080x1920/EePlaXIlLAxhM33t.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128741468789694464/img/W9pIR1wbY4h-ANv1.jpg>)
+
+## [@ylfu02 · 2026-12-04T07:01:31+00:00](<https://x.com/i/status/2128746505100283973>)
+
+<!-- radar-post {"author":{"handle":"ylfu02","id":"1614368575518801921","name":"Yanlin Fu"},"kind":"repost","links":["https://10eit.github.io/2026/12/04/Loop.html","https://t.co/KqiJmx0R0D","https://t.co/Qp5criW07C"],"media":[{"duration":117,"format":"video/mp4","height":1080,"id":"2128746293434748928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128746293434748928/img/qbAKkO5wx_gej0Ag.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128746293434748928/vid/avc1/1280x720/beVCBmG91FC4-622.mp4","width":1920}],"post_id":"2128746505100283973","post_url":"https://x.com/i/status/2128746505100283973","posted_at":"2026-12-04T07:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 今天看到张祥雨的Talk里面提到Loop Mechanism对小模型的正则化作用，就想到之前第一眼看到Loop Transformer结构就在想的 是否存在 Attractor Dynamics 结构（本来上个月就打算来写一写但是一直比较懒），整理写完之后发现这玩意的坑可能比我想的还要大...
+>
+> Blogpost: https://t.co/KqiJmx0R0D https://t.co/Qp5criW07C
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://10eit.github.io/2026/12/04/Loop.html> · <https://t.co/KqiJmx0R0D> · <https://t.co/Qp5criW07C>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128746293434748928/img/qbAKkO5wx_gej0Ag.jpg>)](<https://video.twimg.com/amplify_video/2128746293434748928/vid/avc1/1280x720/beVCBmG91FC4-622.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128746293434748928/vid/avc1/1280x720/beVCBmG91FC4-622.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128746293434748928/img/qbAKkO5wx_gej0Ag.jpg>)
 
 ## [@Noahpinion · 2026-12-04T08:05:43+00:00](<https://x.com/i/status/2128762660229689606>)
 
@@ -244679,6 +246675,21 @@
 > "jensen is the most powerful an asian american can get in this world. and even he can be taken down overnight and lose everything."
 >
 > the pessimism is spreading quietly around us
+
+## [@Mikewake2000 · 2026-12-04T08:11:39+00:00](<https://x.com/i/status/2128764152277840308>)
+
+<!-- radar-post {"author":{"handle":"Mikewake2000","id":"2108757763438592000","name":"Mike"},"kind":"repost","post_id":"2128764152277840308","post_url":"https://x.com/i/status/2128764152277840308","posted_at":"2026-12-04T08:11:39+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> MiniMax  M4，没有蒸馏claude和openai
+> 它长短板和这两个完全不一样
+> M4在复杂软件工程测试里只有44分，opus是72.5分
+> 在金融评测里M4以64.1分超越Opus 5.5的57.2分和GPT 6.2 Sol的47分
+> 靠蒸馏根本不会是这个结果
+> 而且底层芯片适配的华为昇腾，这个拿啥去蒸？
+> 有些人还停留在过去，见不得中国大模型出点成绩
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Ronny_MiniMax · 2026-12-04T08:37:52+00:00](<https://x.com/i/status/2128770752975671371>)
 
@@ -245352,6 +247363,25 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@AndrewCurran_ · 2026-12-04T17:22:10+00:00](<https://x.com/i/status/2128902694316429765>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/V03JOYOf26"],"media":[{"height":426,"id":"2128902691799928832","type":"photo","url":"https://pbs.twimg.com/media/HYthuAIbkAAd4vi.jpg","width":1080}],"post_id":"2128902694316429765","post_url":"https://x.com/i/status/2128902694316429765","posted_at":"2026-12-04T17:22:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128885908955160845","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> This is one of the reasons I think we will see unexpected advances in some areas of capability as the massive amounts of infrastructure currently being built come online over the next few years. Some estimates now project 3 OoM growth in training compute by the end of the decade. https://t.co/V03JOYOf26
+
+**Quote** · <https://x.com/i/status/2128885908955160845> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/V03JOYOf26>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYthuAIbkAAd4vi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYthuAIbkAAd4vi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYthuAIbkAAd4vi?format=jpg&amp;name=orig>)
+
 ## [@JacksonKernion · 2026-12-04T17:28:32+00:00](<https://x.com/i/status/2128904296884523303>)
 
 <!-- radar-post {"author":{"handle":"JacksonKernion","id":"95813256","name":"Jackson Kernion"},"kind":"repost","post_id":"2128904296884523303","post_url":"https://x.com/i/status/2128904296884523303","posted_at":"2026-12-04T17:28:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128885908955160845","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -245458,6 +247488,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYs9yO3WUAAFhN0?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HYs9yO3WUAAFhN0.png>)
 
 [Original image](<https://pbs.twimg.com/media/HYs9yO3WUAAFhN0?format=png&amp;name=orig>)
+
+## [@inductionheads · 2026-12-04T18:29:50+00:00](<https://x.com/i/status/2128919726088745013>)
+
+<!-- radar-post {"author":{"handle":"inductionheads","id":"1482142727638769665","name":"Super Dario"},"kind":"repost","post_id":"2128919726088745013","post_url":"https://x.com/i/status/2128919726088745013","posted_at":"2026-12-04T18:29:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128885908955160845","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I’m sorry but this is complete fucking rugpulling by Ant
+>
+> “We used 10^27 flops to find efficient algorithms, but you can’t have them, instead have 10^25 so you can’t yourself, and also we want to eat your entire business”
+
+**Quote** · <https://x.com/i/status/2128885908955160845> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@uzpg_ · 2026-12-04T18:31:36+00:00](<https://x.com/i/status/2128920168277631092>)
 
@@ -245650,6 +247693,21 @@
 
 <!-- radar-text quote_post.text -->
 > Genuinely curious to find music critics that actually review music based on the sonic construction of a song or even musical composition and arrangement as opposed to the vague vibes and content analysis. Like I actually think people would benefit from being more music-as-a-craft literate tbh.
+
+## [@MartinShkreli · 2026-12-04T19:54:47+00:00](<https://x.com/i/status/2128941103760220336>)
+
+<!-- radar-post {"author":{"handle":"MartinShkreli","id":"312653402","name":"Martin Shkreli"},"kind":"repost","post_id":"2128941103760220336","post_url":"https://x.com/i/status/2128941103760220336","posted_at":"2026-12-04T19:54:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> posted on Godel Terminal 5 min ago:
+>
+> **OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES
+>
+> **OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES
+>
+> **MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT “WEATHER THE STORM”, SOURCES
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ATabarrok · 2026-12-04T19:55:21+00:00](<https://x.com/i/status/2128941245800022119>)
 
@@ -245943,6 +248001,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HYuc5lNWkAAWpF_?format=jpg&amp;name=orig>)
 
+## [@moreless · 2026-12-04T21:45:24+00:00](<https://x.com/i/status/2128968942953898414>)
+
+<!-- radar-post {"author":{"handle":"moreless","id":"15524713","name":"moreless"},"kind":"repost","post_id":"2128968942953898414","post_url":"https://x.com/i/status/2128968942953898414","posted_at":"2026-12-04T21:45:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 奥本海默确实婚内睡了“美国共产党女党员”，但女方不是真间谍；而事后那场政治大审查，直接把“原子弹之父”整得身败名裂！
+>
+> 两个关键事实：
+>
+> 1. 睡的是“美共女青年”，不是苏联间谍
+> * 奥本海默的初恋兼婚外情人叫 琼·塔特洛克（Jean Tatlock），伯克利名教授之女、斯坦福医学院毕业的女精神科医生，确确实实是美国共产党（CPUSA）正式党员（连奥本海默后来的亲老婆 Kitty 和亲弟弟也都是前美共党员）。
+> * 最致命的一夜：1943年6月，奥本海默已经在当曼哈顿原子弹计划总负责人了，居然还偷偷跑回旧金山，去前女友塔特洛克公寓出轨过了一夜——结果整晚美国陆军反情报特工就蹲在楼下车里全程盯梢，FBI 还监听了女方电话（半年后女方因重度抑郁在浴缸自杀）。
+> * 是不是共谍？不是：冷战后解密的苏联克格勃档案证实，她只是三十年代同情工人的左翼理想主义者，从来没替苏联偷过半点情报（真正把原子弹图纸偷给苏联的，是实验室里另一个英国科学家福克斯）。
+>
+> 2. 随后的审查有多狠？比老黄惨十倍！
+> * 用人朝前，不用人朝后：二战时美国急着指望他造原子弹，军方抓到了把柄也摁着不发；等到 1954年麦卡锡主义巅峰，奥本海默因为反对造氢弹得罪了军方和政敌，政府立刻把十年前他“私会美共情人过夜”和“对安全官说话前后不一”的老底全掀了出来。
+> * 长达四周的羞辱性听证会（诺兰电影《奥本海默》的主线）：
+>   * 1954年4月，美国原子能委员会关起门审了他整整四个星期——政府甚至耍流氓提前窃听了他和辩护律师的私下商量，在听证会上把他出轨细节和左翼朋友圈扒得底裤都不剩。
+>   * 结局：哪怕承认他没有泄密叛国，依然以“存在安全隐患、品行不可信”为由，当场吊销了这位国宝功臣的国家安全许可，把他彻底踢出美国核物理决策圈，晚年郁郁而终（直到他死后 55 年的 2022年底，美国能源部才正式发文承认当年是政治迫害，给他平反）。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@fly51fly · 2026-12-04T21:58:23+00:00](<https://x.com/i/status/2128972206759879038>)
 
 <!-- radar-post {"author":{"handle":"fly51fly","id":"22146921","name":"fly51fly"},"kind":"repost","links":["https://arxiv.org/abs/2612.06319","https://t.co/Kjc61T8XCW","https://t.co/gCjIsJg09E"],"media":[{"height":3460,"id":"2128972171531968512","type":"photo","url":"https://pbs.twimg.com/media/HYug6QTa4AA8gMA.png","width":880},{"height":464,"id":"2128972188963442689","type":"photo","url":"https://pbs.twimg.com/media/HYug7RPaEAEJqJx.jpg","width":950},{"height":658,"id":"2128972193287884800","type":"photo","url":"https://pbs.twimg.com/media/HYug7hWb0AA3F-m.jpg","width":1019},{"height":467,"id":"2128972196123144192","type":"photo","url":"https://pbs.twimg.com/media/HYug7r6acAATC5y.jpg","width":1026},{"height":495,"id":"2128972198853701632","type":"photo","url":"https://pbs.twimg.com/media/HYug72FbcAAVKVd.jpg","width":1037}],"post_id":"2128972206759879038","post_url":"https://x.com/i/status/2128972206759879038","posted_at":"2026-12-04T21:58:23+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -246161,6 +248241,35 @@
 
 [Video](<https://video.twimg.com/amplify_video/2128739725880303616/vid/avc1/1920x1080/9etbtdG3-9ym1RKv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128739725880303616/img/S_v4pWRsMUC6zTwp.jpg>)
 
+## [@CerisLioness · 2026-12-04T23:45:50+00:00](<https://x.com/i/status/2128999250453545416>)
+
+<!-- radar-post {"author":{"handle":"CerisLioness","id":"1746939415547789312","name":"Leona 🇺🇸"},"kind":"repost","media":[{"height":1536,"id":"2128999247026790401","type":"photo","url":"https://pbs.twimg.com/media/HYu5iQYbIAEPku0.jpg","width":1535}],"post_id":"2128999250453545416","post_url":"https://x.com/i/status/2128999250453545416","posted_at":"2026-12-04T23:45:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Jie Cai "Jacky" Liang (1984 – December 4, 2026)
+> Today we remember Jie Cai Liang, known warmly to his friends, coworkers, and community as Jacky.
+> Originally from China, Jacky came to the United States on his own with a quiet, determined dream: to work hard, earn his U.S. citizenship, and build a brighter, more secure future for the people he loved. Making his home in Brooklyn, he poured his heart into his craft as a restaurant chef, often working grueling 11-hour shifts to support his family back home and here in New York.
+> Those who knew Jacky remember a gentle, devoted family man who lived for his loved ones. He was deeply dedicated to his wife, his mother, and his 11-year-old son, and he was eagerly looking forward to visiting his family in China. Even in death, his generosity lives on, his family made the selfless decision to donate his organs so that others might have a second chance at life.
+> He was simply a good, hardworking man heading home from an honest day's work. He leaves behind his beloved wife, his 11-year-old son, his mother, and a community forever grateful for his kindness, work ethic, and quiet sacrifice.
+> Rest in peace, Jacky. You will not be forgotten. 🙏🏻🕊️
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYu5iQYbIAEPku0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYu5iQYbIAEPku0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYu5iQYbIAEPku0?format=jpg&amp;name=orig>)
+
+## [@alacheng · 2026-12-05T00:23:13+00:00](<https://x.com/i/status/2129008658453577998>)
+
+<!-- radar-post {"author":{"handle":"alacheng","id":"273876266","name":"头雁"},"kind":"repost","post_id":"2129008658453577998","post_url":"https://x.com/i/status/2129008658453577998","posted_at":"2026-12-05T00:23:13+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 再一次证明，闭源的不透明度问题，会让世界分不清真实和虚假，并且容易被利用。Anthropic和Openai所谓的内幕被轮番利用。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@BillGates · 2026-12-05T00:42:37+00:00](<https://x.com/i/status/2129013540317176287>)
 
 <!-- radar-post {"author":{"handle":"BillGates","id":"50393960","name":"Bill Gates"},"kind":"repost","post_id":"2129013540317176287","post_url":"https://x.com/i/status/2129013540317176287","posted_at":"2026-12-05T00:42:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"original","links":["https://t.co/fWtVzeuGUV"],"media":[{"duration":82.346,"format":"video/mp4","height":1080,"id":"2128662426430386176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128662426430386176/img/yNY4xJjEdX4HBnXV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128662426430386176/vid/avc1/1920x1080/8NFk7dZ2l5vFC_aQ.mp4","width":1920}],"post_id":"2128662605950837055","post_url":"https://x.com/i/status/2128662605950837055","posted_at":"2026-12-04T01:28:08+00:00"},"quotes":"https://x.com/i/status/2128662605950837055","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -246375,14 +248484,14 @@
 
 ## [@markchen90 · 2026-12-05T01:57:35+00:00](<https://x.com/i/status/2129032404861907422>)
 
-<!-- radar-post {"author":{"handle":"markchen90","id":"1273327266957688832","name":"Mark Chen"},"kind":"repost","post_id":"2129032404861907422","post_url":"https://x.com/i/status/2129032404861907422","posted_at":"2026-12-05T01:57:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128941103760220336","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"markchen90","id":"1273327266957688832","name":"Mark Chen"},"kind":"repost","post_id":"2129032404861907422","post_url":"https://x.com/i/status/2129032404861907422","posted_at":"2026-12-05T01:57:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128941103760220336","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > @OpenAI hasn’t proved P=BQP.
 >
 > This rumor shouldn't drown out guidance from the US government to speed up the move to post-quantum cryptography, starting with critical systems. We're working with other labs and the USG to share findings responsibly.
 
-**Quote** · <https://x.com/i/status/2128941103760220336> · shown elsewhere
+**Quote** · <https://x.com/i/status/2128941103760220336> · archived separately
 
 **Reposted by** @damnang2 · repost time unknown
 
@@ -246417,6 +248526,16 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128914628906541056/img/sQ-Y0GLaOeaLVx_B.jpg>)](<https://video.twimg.com/amplify_video/2128914628906541056/vid/avc1/1920x1080/oXjPuJKtbyCutWqF.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2128914628906541056/vid/avc1/1920x1080/oXjPuJKtbyCutWqF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128914628906541056/img/sQ-Y0GLaOeaLVx_B.jpg>)
+
+## [@PaceyMav · 2026-12-05T02:31:37+00:00](<https://x.com/i/status/2129040971186741334>)
+
+<!-- radar-post {"author":{"handle":"PaceyMav","id":"1450314552814542850","name":"Maverick"},"kind":"repost","post_id":"2129040971186741334","post_url":"https://x.com/i/status/2129040971186741334","posted_at":"2026-12-05T02:31:37+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 顶层小黄人在国会被白人老爷老太刁难
+> 底层小黄人在街头被黑命贵小屁孩踢死
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@DrNHJ · 2026-12-05T02:35:39+00:00](<https://x.com/i/status/2129041985604600096>)
 
@@ -246613,6 +248732,62 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@sheriyuo · 2026-12-05T04:04:12+00:00](<https://x.com/i/status/2129064267777536511>)
+
+<!-- radar-post {"author":{"handle":"sheriyuo","id":"2018976131849039872","name":"Xiuyu Li"},"kind":"repost","post_id":"2129064267777536511","post_url":"https://x.com/i/status/2129064267777536511","posted_at":"2026-12-05T04:04:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JamesZhu1102","id":"2122372654103674880","name":"James Zhu"},"kind":"original","links":["https://t.co/vKERIApq9k"],"media":[{"height":1594,"id":"2128801076086493184","type":"photo","url":"https://pbs.twimg.com/media/HYsFTMGa0AAjhiw.jpg","width":1286}],"post_id":"2128801087843115322","post_url":"https://x.com/i/status/2128801087843115322","posted_at":"2026-12-04T10:38:25+00:00"},"quotes":"https://x.com/i/status/2128801087843115322","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 在真实数据资源极大丰富到足够自闭环一切之前，数商作为数据生产再分配的角色一直不会消失
+>
+> human in the loop 是管线的一个充分条件，某种意义上代表了合成数据与真实数据的 diff
+>
+> agent 造数据的很多 bad pattern 在一段时间内仍然依赖人类去纠正，但是管线本身是可以一直持续生产阶段性发版迭代的，这也算是一种端到端
+
+**Quote** · <https://x.com/i/status/2128801087843115322>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@JamesZhu1102 · 2026-12-04T10:38:25+00:00](<https://x.com/i/status/2128801087843115322>) · Quoted by [@sheriyuo](<https://x.com/i/status/2129064267777536511>)
+
+<!-- radar-text quote_post.text -->
+> 有没有 Minimax 后训练的好哥们来给我解释一下：
+> “全部端到端完成，没有人工瓶颈”的定义和范畴
+> 如果真都做到了，数商岂不是都要完蛋了 https://t.co/vKERIApq9k
+
+**Links** · <https://t.co/vKERIApq9k>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYsFTMGa0AAjhiw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYsFTMGa0AAjhiw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYsFTMGa0AAjhiw?format=jpg&amp;name=orig>)
+
+## [@max_paperclips · 2026-12-05T04:35:30+00:00](<https://x.com/i/status/2129072145762492695>)
+
+<!-- radar-post {"author":{"handle":"max_paperclips","id":"1629406731163021313","name":"Shannon Sands"},"kind":"repost","post_id":"2129072145762492695","post_url":"https://x.com/i/status/2129072145762492695","posted_at":"2026-12-05T04:35:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheDailyShow","id":"158414847","name":"The Daily Show"},"kind":"original","links":["https://t.co/fVRTIwME9k"],"media":[{"duration":157.157,"format":"video/mp4","height":1080,"id":"2128395187797807104","thumbnail_url":"https://pbs.twimg.com/media/HYmUPOqWkAAwYc9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128395187797807104/vid/avc1/1920x1080/6i_bU4eMAid-YlQm.mp4","width":1920}],"post_id":"2128519882396364908","post_url":"https://x.com/i/status/2128519882396364908","posted_at":"2026-12-03T16:01:00+00:00"},"quotes":"https://x.com/i/status/2128519882396364908","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Yeah, what's so hard to understand here? CUDA was something he pushed for personally and it's his personal connections in Taiwan that made it possible. GPUs used to be for gaming, then crypto, now AI. Nobody else really cared until now. Shit happened the way it happened, nobody MADE Intel into a bunch of failures, or AMD refuse to make it's chips better for training. None of this was a "national security" or "future of humanity" issue until now. He was just some guy that made video cards, and now here we are
+>
+> cry about it I guess
+
+**Quote** · <https://x.com/i/status/2128519882396364908>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@TheDailyShow · 2026-12-03T16:01:00+00:00](<https://x.com/i/status/2128519882396364908>) · Quoted by [@max_paperclips](<https://x.com/i/status/2129072145762492695>)
+
+<!-- radar-text quote_post.text -->
+> .@jonstewart questions why the very future of humanity seems to rest on Jensen Huang's shoulders https://t.co/fVRTIwME9k
+
+**Links** · <https://t.co/fVRTIwME9k>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HYmUPOqWkAAwYc9?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2128395187797807104/vid/avc1/1920x1080/6i_bU4eMAid-YlQm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128395187797807104/vid/avc1/1920x1080/6i_bU4eMAid-YlQm.mp4>) · [Cover](<https://pbs.twimg.com/media/HYmUPOqWkAAwYc9.jpg>)
+
 ## [@ZeekTyt · 2026-12-05T04:43:01+00:00](<https://x.com/i/status/2129074038970691913>)
 
 <!-- radar-post {"author":{"handle":"ZeekTyt","id":"1096497182","name":"Zeek | Insights 📊"},"kind":"repost","post_id":"2129074038970691913","post_url":"https://x.com/i/status/2129074038970691913","posted_at":"2026-12-05T04:43:01+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2128980927330308256","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -246669,6 +248844,23 @@
 > Every New Yorker deserves to feel safe on our subways, at every hour of the day and night. That is a basic promise our city must make to its people, and one we will continue working every day to fulfill.
 
 **Reposted by** @ChinaCongress · repost time unknown
+
+## [@Yuchenj_UW · 2026-12-05T05:01:34+00:00](<https://x.com/i/status/2129078705662439597>)
+
+<!-- radar-post {"author":{"handle":"Yuchenj_UW","id":"800854096219471872","name":"Yuchen Jin"},"kind":"repost","post_id":"2129078705662439597","post_url":"https://x.com/i/status/2129078705662439597","posted_at":"2026-12-05T05:01:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2128970089114599533","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Clarifications:
+>
+> - Anthropic's 1e26 FLOPs number refers to the final training run. According to Epoch AI, final training runs make up only ~10% of a frontier lab's R&amp;D compute spending.
+>
+> - So the total compute cost of developing a frontier model in 2026 can be ~$1.5B, including research experiments and synthetic data generation, etc.
+>
+> - Anthropic said "most Claude models." It's possible that they trained a larger parent model with significantly more than 1e26 FLOPs compute and distilled it into smaller models for release.
+
+**Quote** · <https://x.com/i/status/2128970089114599533> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Nikola314159 · 2026-12-05T05:05:38+00:00](<https://x.com/i/status/2129079727243895050>)
 
@@ -246844,6 +249036,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HYwUc-HbUAAkVem?format=jpg&amp;name=orig>)
 
+## [@garrytan · 2026-12-05T06:34:53+00:00](<https://x.com/i/status/2129102187754410042>)
+
+<!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","post_id":"2129102187754410042","post_url":"https://x.com/i/status/2129102187754410042","posted_at":"2026-12-05T06:34:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mnolangray","id":"46818898","name":"M. Nolan Gray 🥑"},"kind":"original","links":["https://t.co/dIwC1KIyTH"],"media":[{"height":1350,"id":"2129093209905369088","type":"photo","url":"https://pbs.twimg.com/media/HYwO_nYbEAAWikw.jpg","width":1080}],"post_id":"2129093214665859472","post_url":"https://x.com/i/status/2129093214665859472","posted_at":"2026-12-05T05:59:13+00:00"},"quotes":"https://x.com/i/status/2129093214665859472","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Disgraceful
+
+**Quote** · <https://x.com/i/status/2129093214665859472>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@mnolangray · 2026-12-05T05:59:13+00:00](<https://x.com/i/status/2129093214665859472>) · Quoted by [@garrytan](<https://x.com/i/status/2129102187754410042>)
+
+<!-- radar-text quote_post.text -->
+> I thought this had to be a joke, or some sort of conservative fake news, but apparently it's real: the New York City Council AAPI caucus statement on the brutal murder of Jacky Liang lays the blame on insufficient city translation services. Utterly baffling and tone deaf. https://t.co/dIwC1KIyTH
+
+**Links** · <https://t.co/dIwC1KIyTH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYwO_nYbEAAWikw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYwO_nYbEAAWikw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYwO_nYbEAAWikw?format=jpg&amp;name=orig>)
+
 ## [@Re7_AI · 2026-12-05T06:37:08+00:00](<https://x.com/i/status/2129102757449879856>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-05T06:37:08.000Z","id":"2128910336476749824","links":["https://aistudio.google.com/live?model=gemini-4-live"],"modified_at":"2026-12-05T06:37:08.000Z","title":"从哑巴英语到雅思口语 7 分水平：Gemini 4 Live 每天 20 分钟的完整练法"},"author":{"handle":"Re7_AI","id":"1234375177040879616","name":"睿奇Re7"},"kind":"repost","links":["https://t.co/I2AMOHoNOR","https://x.com/i/article/2128910336476749824"],"post_id":"2129102757449879856","post_url":"https://x.com/i/status/2129102757449879856","posted_at":"2026-12-05T06:37:08+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -247001,6 +249217,21 @@
 
 **Article links** · <https://aistudio.google.com/live?model=gemini-4-live>
 
+## [@RepThomasMassie · 2026-12-05T06:37:54+00:00](<https://x.com/i/status/2129102950484029866>)
+
+<!-- radar-post {"author":{"handle":"RepThomasMassie","id":"975200486","name":"Thomas Massie"},"kind":"repost","links":["https://t.co/u4XY9Lflqe","https://x.com/i/grok/share/64e40e44faf549898acd3a57eee6e774"],"post_id":"2129102950484029866","post_url":"https://x.com/i/status/2129102950484029866","posted_at":"2026-12-05T06:37:54+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> In 2015, I passed an amendment to defund NIST’s efforts to incorporate secret backdoors into encryption standards. My prohibition was stripped from the final bill.
+>
+> I think it’s inevitable that AI will discover the secret backdoors, if it hasn’t already.
+>
+> https://t.co/u4XY9Lflqe
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/u4XY9Lflqe> · <https://x.com/i/grok/share/64e40e44faf549898acd3a57eee6e774>
+
 ## [@ShankMods · 2026-12-05T07:35:16+00:00](<https://x.com/i/status/2129117384652759443>)
 
 <!-- radar-post {"author":{"handle":"ShankMods","id":"1445458620","name":"Shank"},"kind":"repost","post_id":"2129117384652759443","post_url":"https://x.com/i/status/2129117384652759443","posted_at":"2026-12-05T07:35:16+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -247118,6 +249349,36 @@
 > NVIDIA's entire moat is closed software lock-in, and one guy just ripped the black box open.
 
 **Reposted by** @Chinese_XU · repost time unknown
+
+## [@Guigz75116 · 2026-12-05T08:23:32+00:00](<https://x.com/i/status/2129129531642400797>)
+
+<!-- radar-post {"author":{"handle":"Guigz75116","id":"1933889056741396480","name":"Guillaume Herblot 🎖️"},"kind":"repost","post_id":"2129129531642400797","post_url":"https://x.com/i/status/2129129531642400797","posted_at":"2026-12-05T08:23:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BFMTV","id":"133663801","name":"BFM"},"kind":"original","links":["https://t.co/kagiNqkKIT"],"media":[{"duration":78.613,"format":"video/mp4","height":720,"id":"2129088926623186944","thumbnail_url":"https://pbs.twimg.com/media/HYwLJaBXkAAl7-c.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129088926623186944/vid/avc1/1280x720/8KLxaDBMNmH91GKd.mp4","width":1280}],"post_id":"2129088985515327657","post_url":"https://x.com/i/status/2129088985515327657","posted_at":"2026-12-05T05:42:25+00:00"},"quotes":"https://x.com/i/status/2129088985515327657","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Bravo les génies. Une taxe pour « protéger » la France contre Temu et Shein…&#32;
+>
+> Résultat : l’aéroport de Vatry ferme, les avions chinois atterrissent à Liège et Luxembourg, les emplois partent, et les colis arrivent quand même.
+>
+> La France n’est plus invitée à la fête.&#32;
+>
+> Elle paye juste l’addition.
+
+**Quote** · <https://x.com/i/status/2129088985515327657>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@BFMTV · 2026-12-05T05:42:25+00:00](<https://x.com/i/status/2129088985515327657>) · Quoted by [@Guigz75116](<https://x.com/i/status/2129129531642400797>)
+
+<!-- radar-text quote_post.text -->
+> Plombé par la taxe sur les petits colis, l'aéroport de Vatry, dans la Marne, va fermer d'ici deux ans https://t.co/kagiNqkKIT
+
+**Links** · <https://t.co/kagiNqkKIT>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HYwLJaBXkAAl7-c?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2129088926623186944/vid/avc1/1280x720/8KLxaDBMNmH91GKd.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129088926623186944/vid/avc1/1280x720/8KLxaDBMNmH91GKd.mp4>) · [Cover](<https://pbs.twimg.com/media/HYwLJaBXkAAl7-c.jpg>)
 
 ## [@SingularityMyst · 2026-12-05T08:30:27+00:00](<https://x.com/i/status/2129131274430198100>)
 
@@ -247452,6 +249713,63 @@
 
 [Original image](<https://pbs.twimg.com/media/HYxlRnrW8AAnMzU?format=jpg&amp;name=orig>)
 
+## [@NegiTurkey · 2026-12-05T13:10:40+00:00](<https://x.com/i/status/2129201792286363747>)
+
+<!-- radar-post {"author":{"handle":"NegiTurkey","id":"623390313","name":"ネギかも"},"kind":"repost","links":["https://t.co/IfNNHDaRmQ"],"media":[{"duration":17.864,"format":"video/mp4","height":896,"id":"2129201608487817216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129201608487817216/img/OkbK48RH48B37DwG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129201608487817216/vid/avc1/704x896/6g75LfQ5TyUCeneX.mp4","width":704}],"post_id":"2129201792286363747","post_url":"https://x.com/i/status/2129201792286363747","posted_at":"2026-12-05T13:10:40+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 中国の謎ダンスが頭から離れない🤤 https://t.co/IfNNHDaRmQ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/IfNNHDaRmQ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129201608487817216/img/OkbK48RH48B37DwG.jpg>)](<https://video.twimg.com/amplify_video/2129201608487817216/vid/avc1/704x896/6g75LfQ5TyUCeneX.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129201608487817216/vid/avc1/704x896/6g75LfQ5TyUCeneX.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129201608487817216/img/OkbK48RH48B37DwG.jpg>)
+
+## [@gP8BhhB9fal1ky7 · 2026-12-05T13:12:32+00:00](<https://x.com/i/status/2129202262174290004>)
+
+<!-- radar-post {"author":{"handle":"gP8BhhB9fal1ky7","id":"996703332080144385","name":"퍽유"},"kind":"repost","links":["https://t.co/SKyAXqNhHa"],"media":[{"height":2057,"id":"2129202243614490624","type":"photo","url":"https://pbs.twimg.com/media/HYxyKNmbQAAdhMR.jpg","width":1080},{"height":1839,"id":"2129202251629809664","type":"photo","url":"https://pbs.twimg.com/media/HYxyKrdbUAAoS2q.jpg","width":1080},{"height":1510,"id":"2129202257392795648","type":"photo","url":"https://pbs.twimg.com/media/HYxyLA7bgAASEvI.jpg","width":1078}],"post_id":"2129202262174290004","post_url":"https://x.com/i/status/2129202262174290004","posted_at":"2026-12-05T13:12:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gP8BhhB9fal1ky7","id":"996703332080144385","name":"퍽유"},"kind":"quote","post_id":"2129198822903689591","post_url":"https://x.com/i/status/2129198822903689591","posted_at":"2026-12-05T12:58:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gP8BhhB9fal1ky7","id":"996703332080144385","name":"퍽유"},"kind":"original","post_id":"2129191440156930424","post_url":"https://x.com/i/status/2129191440156930424","posted_at":"2026-12-05T12:29:32+00:00"},"quotes":"https://x.com/i/status/2129191440156930424"},"quotes":"https://x.com/i/status/2129198822903689591","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 얘네들 아시안은 진짜 국민 취급도 안 한다니까 평소 SNS 성명 발표에 누구보다 빠르던 뉴욕 진보 시장조차 중국계 요리사가 퇴근길 지하철에서 집단 폭행당해 뇌사 상태에 빠졌는데 8일 내내 입 닫고 있다가 시위 예고 터지니까 그제야 입장문 냄 범인은 10대 흑인들임 https://t.co/SKyAXqNhHa
+
+**Quote** · <https://x.com/i/status/2129198822903689591>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/SKyAXqNhHa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYxyKNmbQAAdhMR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYxyKNmbQAAdhMR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYxyKNmbQAAdhMR?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYxyKrdbUAAoS2q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYxyKrdbUAAoS2q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYxyKrdbUAAoS2q?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HYxyLA7bgAASEvI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYxyLA7bgAASEvI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYxyLA7bgAASEvI?format=jpg&amp;name=orig>)
+
+### [@gP8BhhB9fal1ky7 · 2026-12-05T12:58:52+00:00](<https://x.com/i/status/2129198822903689591>) · Quoted by [@gP8BhhB9fal1ky7](<https://x.com/i/status/2129202262174290004>)
+
+<!-- radar-text quote_post.text -->
+> 서구권 자칭 진보,좌파들의 선택적 인종차별 진짜 역겨움 평소엔 정의로운 척 다 하면서 아시안 인종차별엔 관심도 없고, 아시안이 당한 거 얘기하면 예민한 사람 취급하고 흑인 인종차별에만 눈치 보고 아시안한테는 아닌 척 음침하게 인종차별 잘함
+
+**Quote** · <https://x.com/i/status/2129191440156930424>
+
+#### [@gP8BhhB9fal1ky7 · 2026-12-05T12:29:32+00:00](<https://x.com/i/status/2129191440156930424>) · Quoted by [@gP8BhhB9fal1ky7](<https://x.com/i/status/2129198822903689591>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 일부 한국계 특히 미국(제일 심함) 캐나다 호주 교포들이 한국을 후려치고 날조하는 이유와 모순&#32;&#32;
+> 한류 뜨기 전엔 토종 한국인 영어 발음 조롱하고  대놓고 선 긋고 따돌리더니 이제 와선 원래 한국인인 척 정체성 팔아먹으며 수익 내는 이중성 역겨움
+
 ## [@Fabien_Mikol · 2026-12-05T13:16:06+00:00](<https://x.com/i/status/2129203160971423887>)
 
 <!-- radar-post {"author":{"handle":"Fabien_Mikol","id":"50296335","name":"Fabien"},"kind":"repost","links":["https://t.co/7OLNEIscB3"],"media":[{"duration":102.466,"format":"video/mp4","height":720,"id":"2129200567620620288","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129200567620620288/img/5Q_yzfzoBZlkWAhz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129200567620620288/vid/avc1/1280x720/PjmH6Z6a49OMIi4s.mp4","width":1280}],"post_id":"2129203160971423887","post_url":"https://x.com/i/status/2129203160971423887","posted_at":"2026-12-05T13:16:06+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -247607,7 +249925,7 @@
 
 ## [@BillAckman · 2026-12-05T14:22:10+00:00](<https://x.com/i/status/2129219784432623783>)
 
-<!-- radar-post {"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"repost","post_id":"2129219784432623783","post_url":"https://x.com/i/status/2129219784432623783","posted_at":"2026-12-05T14:22:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DschlopesIsBack","id":"1329883229189525505","name":"Gain of Fauci"},"kind":"original","links":["https://t.co/aMUxNkc7fH"],"media":[{"height":969,"id":"2129040612246593537","type":"photo","url":"https://pbs.twimg.com/media/HYvfKB1WoAE4CUm.jpg","width":1284},{"height":1329,"id":"2129040612254949376","type":"photo","url":"https://pbs.twimg.com/media/HYvfKB3WIAAVY0H.jpg","width":1284}],"post_id":"2129040618206757116","post_url":"https://x.com/i/status/2129040618206757116","posted_at":"2026-12-05T02:30:13+00:00"},"quotes":"https://x.com/i/status/2129040618206757116","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"repost","post_id":"2129219784432623783","post_url":"https://x.com/i/status/2129219784432623783","posted_at":"2026-12-05T14:22:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DschlopesIsBack","id":"1329883229189525505","name":"Gain of Fauci"},"kind":"original","links":["https://t.co/aMUxNkc7fH"],"media":[{"height":969,"id":"2129040612246593537","type":"photo","url":"https://pbs.twimg.com/media/HYvfKB1WoAE4CUm.jpg","width":1284},{"height":1329,"id":"2129040612254949376","type":"photo","url":"https://pbs.twimg.com/media/HYvfKB3WIAAVY0H.jpg","width":1284}],"post_id":"2129040618206757116","post_url":"https://x.com/i/status/2129040618206757116","posted_at":"2026-12-05T02:30:13+00:00"},"quotes":"https://x.com/i/status/2129040618206757116","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Either the ethnicity of the victim and the attacker(s) are legitimate news or they are not.&#32;
@@ -247616,7 +249934,7 @@
 
 **Quote** · <https://x.com/i/status/2129040618206757116>
 
-**Reposted by** @damnang2 · repost time unknown
+**Reposted by** @damnang2, @suwakopro · repost time unknown
 
 ### [@DschlopesIsBack · 2026-12-05T02:30:13+00:00](<https://x.com/i/status/2129040618206757116>) · Quoted by [@BillAckman](<https://x.com/i/status/2129219784432623783>)
 
@@ -247719,6 +250037,80 @@
 
 <!-- radar-text quote_post.text -->
 > If X is blocked in mainland China, how are so many accounts claiming to be Chinese citizens actively using the platform? Since access is restricted within the country, shouldn't there be a reasonable explanation for how they're getting online and posting here?
+
+## [@ylecun · 2026-12-05T14:50:43+00:00](<https://x.com/i/status/2129226970374234555>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","link_card":{"title":"Tapestry","url":"https://thealliance.ai/projects/tapestry"},"links":["https://en.wikipedia.org/wiki/C-4_(explosive)","https://t.co/5PFA3VGlBn","https://t.co/JeG44zqvU2","https://thealliance.ai/projects/tapestry"],"post_id":"2129226970374234555","post_url":"https://x.com/i/status/2129226970374234555","posted_at":"2026-12-05T14:50:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"LeoMcKeeReid","id":"1688775987683803137","name":"Leo McKee-Reid"},"kind":"quote","post_id":"2128880759251312673","post_url":"https://x.com/i/status/2128880759251312673","posted_at":"2026-12-04T15:55:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kimmonismus","id":"1573399256836309009","name":"Chubby♨️"},"kind":"original","links":["https://t.co/afaaPnzGvm"],"media":[{"duration":69.2,"format":"video/mp4","height":720,"id":"2128768609816047616","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128768609816047616/img/RF61UZOjd7ryM140.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128768609816047616/vid/avc1/1280x720/ekIL7pbIsqnq1UHl.mp4","width":1280}],"post_id":"2128768806264684927","post_url":"https://x.com/i/status/2128768806264684927","posted_at":"2026-12-04T08:30:08+00:00"},"quotes":"https://x.com/i/status/2128768806264684927"},"reply_to":"https://x.com/i/status/2128880759251312673","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI constitutes an amazing progress in the dissemination of human knowledge, and creation of knowledge and artifacts in (so far) limited domains like mathematics and coding.&#32;
+>
+> Keeping it under lock and key leads to an extremely dangerous concentration of power, akin to medieval obscurantism and totalitarianism.
+> It would be as if only 3 companies in the world could print books and newspapers or publish websites.
+>
+> Open models are the only way to create a diverse ecosystem of AI assistants.&#32;
+> We need that diversity for the same reason we need diversity of the press.
+> One effort in that direction is Project Tapestry:&#32;
+> https://t.co/JeG44zqvU2
+>
+> It's not because you have a recipe that you can manufacturer a bioweapon, or even a regular weapon.
+> E.g. the recipe of C4 is basically available:
+> https://t.co/5PFA3VGlBn
+> It doesn't mean you (1) can make some without killing yourself, (2) are motivated enough to hurt others to take the risk.
+>
+> Would you want to make every textbook on chemistry, virology, and infectious disease illegal?
+>
+> It's even more difficult to build a bioweapons.
+> Developing one would requires years of work by a team of PhDs (actual people making actual experiments). It would be very, very difficult to keep the operation secret. And you'll have to convince these PhDs that their best career opportunity is to hide in a remote country and devote their skills to build a terrorist weapon. If nothing else, their disappearing will alarm their friends, colleagues, and advisors.
+
+**Reply to** · <https://x.com/i/status/2128880759251312673>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Tapestry**
+
+<!-- radar-text link_card.description -->
+> Project Tapestry is the AI Alliance's open consortium for co-training frontier AI- share one base model while keeping data and sovereign derivatives.
+
+**Links** · <https://en.wikipedia.org/wiki/C-4_(explosive)> · <https://t.co/5PFA3VGlBn> · <https://t.co/JeG44zqvU2> · <https://thealliance.ai/projects/tapestry>
+
+### [@LeoMcKeeReid · 2026-12-04T15:55:00+00:00](<https://x.com/i/status/2128880759251312673>) · Reply context for [@ylecun](<https://x.com/i/status/2129226970374234555>)
+
+<!-- radar-text reply_post.text -->
+> I've been seeing tons of bad takes in support of open-source AI lately.
+>
+> Somehow the same people who dismissed AI safety now think open-source is the only way to make AI safe. What in the actual wtf is going on?
+>
+> Frontier models already outscore expert virologists on lab troubleshooting, and this week they broke into UK AISI's hardest test network with no human help. Open models are about 6 months behind, and within days of release you can strip their safety training and fine-tune them on any malicious skill you want. Handing that to everyone on the planet with no monitoring, and while the world is very vulnerable to bio and cyber attacks, is insane.
+>
+> My mental model of Jensen is that he's a power-seeking profit maximizer who will say anything to make number go up, so I'm not surprised at this point.
+>
+> I really want to understand why intelligent, high-integrity people support open-source AI right now. My best guess is that it's because they
+>
+> 1) aren't AGI-pilled
+> 2) think it works like normal open-source software, where more eyes make it safer
+> 3) fear concentration of power more than they fear catastrophic misuse
+>
+> Am I missing other reasons?
+>
+> If you support open-source AI as we race toward ASI, I would love to know why.
+
+**Quote** · <https://x.com/i/status/2128768806264684927>
+
+#### [@kimmonismus · 2026-12-04T08:30:08+00:00](<https://x.com/i/status/2128768806264684927>) · Quoted by [@LeoMcKeeReid](<https://x.com/i/status/2128880759251312673>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe.
+>
+> Love it! https://t.co/afaaPnzGvm
+
+**Links** · <https://t.co/afaaPnzGvm>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128768609816047616/img/RF61UZOjd7ryM140.jpg>)](<https://video.twimg.com/amplify_video/2128768609816047616/vid/avc1/1280x720/ekIL7pbIsqnq1UHl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128768609816047616/vid/avc1/1280x720/ekIL7pbIsqnq1UHl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128768609816047616/img/RF61UZOjd7ryM140.jpg>)
 
 ## [@SamuelVimes10 · 2026-12-05T15:04:08+00:00](<https://x.com/i/status/2129230348076671386>)
 
@@ -247826,6 +250218,34 @@
 
 **Reposted by** @wquguru · repost time unknown
 
+## [@Geiger_Capital · 2026-12-05T15:11:47+00:00](<https://x.com/i/status/2129232273392160879>)
+
+<!-- radar-post {"author":{"handle":"Geiger_Capital","id":"437179266","name":"Geiger Capital"},"kind":"repost","media":[{"height":1200,"id":"2129230895580086272","type":"photo","url":"https://pbs.twimg.com/media/HYyMN-fWgAAu8be.jpg","width":1195}],"post_id":"2129232273392160879","post_url":"https://x.com/i/status/2129232273392160879","posted_at":"2026-12-05T15:11:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I’m going to say what every single person knows is true about the murder of Jacky Liang…
+>
+> If a group of White teenagers did this to a Black man, jumped him on the NYC subway and then stomped on his head until he was dead, the entire country would be shut down right now.
+>
+> It would be the only story on social media. It would be posted on every girls’ instagram story. It would be covered nonstop on the mainstream news networks. There would be marches, and riots, and politicians demanding change and justice.
+>
+> But, because it was Black teenagers who violently beat and murdered an Asian man (or a White man), it is largely ignored and tolerated. Not really national news. Not a big deal. No marches. No riots. No political outrage. No viral instagram stories.
+>
+> Just… an unfortunate event.
+> Wrong place, wrong time. Sad.
+>
+> If the races in this exact case were reversed, it would literally be in the textbooks as an infamous lynching of American history. Something so violent, heinous and rare. But when the races are this way around, it’s just another week in an American city.
+>
+> The reality is that Asian and White "teens" don’t do this. We all know the reality. The fact that we are all just supposed to accept this as part of living in America is absolutely insane.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYyMN-fWgAAu8be?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYyMN-fWgAAu8be.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYyMN-fWgAAu8be?format=jpg&amp;name=orig>)
+
 ## [@dethudner · 2026-12-05T15:22:27+00:00](<https://x.com/i/status/2129234954265800938>)
 
 <!-- radar-post {"author":{"handle":"dethudner","id":"1287663391822082049","name":"realitymask"},"kind":"repost","links":["https://t.co/URt0WC1qWE"],"media":[{"height":873,"id":"2129234529428832256","type":"photo","url":"https://pbs.twimg.com/media/HYyPhfoaAAA_Xna.png","width":781}],"post_id":"2129234954265800938","post_url":"https://x.com/i/status/2129234954265800938","posted_at":"2026-12-05T15:22:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129185538758606935","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -247915,6 +250335,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HYuhgj4awAAcHIb?format=jpg&amp;name=orig>)
 
+## [@BillAckman · 2026-12-05T16:51:06+00:00](<https://x.com/i/status/2129257264410153339>)
+
+<!-- radar-post {"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"repost","post_id":"2129257264410153339","post_url":"https://x.com/i/status/2129257264410153339","posted_at":"2026-12-05T16:51:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cabot_phillips","id":"2224079705","name":"Cabot Phillips"},"kind":"quote","links":["https://t.co/6xTFho1VhS"],"media":[{"height":706,"id":"2129231977089822720","type":"photo","url":"https://pbs.twimg.com/media/HYyNM7bXcAA9Rre.jpg","width":1170}],"post_id":"2129231981661602054","post_url":"https://x.com/i/status/2129231981661602054","posted_at":"2026-12-05T15:10:38+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129048169946235225"},"quotes":"https://x.com/i/status/2129231981661602054","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Either the race of the victim and the attackers are relevant news or they are not.&#32;
+>
+> @nytimes, why do you selectively report the race of the attackers when the facts are in opposite, but not when the victim is Asian and the attackers are black?
+
+**Quote** · <https://x.com/i/status/2129231981661602054>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@cabot_phillips · 2026-12-05T15:10:38+00:00](<https://x.com/i/status/2129231981661602054>) · Quoted by [@BillAckman](<https://x.com/i/status/2129257264410153339>)
+
+<!-- radar-text quote_post.text -->
+> Notice how the NY Times makes sure to include the race when it’s a white person doing the killing on a Subway https://t.co/6xTFho1VhS
+
+**Quote** · <https://x.com/i/status/2129048169946235225> · shown elsewhere
+
+**Links** · <https://t.co/6xTFho1VhS>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYyNM7bXcAA9Rre?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYyNM7bXcAA9Rre.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYyNM7bXcAA9Rre?format=jpg&amp;name=orig>)
+
 ## [@VesselGhost1984 · 2026-12-05T17:16:10+00:00](<https://x.com/i/status/2129263575667515602>)
 
 <!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","media":[{"height":2824,"id":"2129262253417349120","type":"photo","url":"https://pbs.twimg.com/media/HYyovPiWwAAfd7i.jpg","width":2160}],"post_id":"2129263575667515602","post_url":"https://x.com/i/status/2129263575667515602","posted_at":"2026-12-05T17:16:10+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -247934,6 +250382,20 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYyovPiWwAAfd7i?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYyovPiWwAAfd7i.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYyovPiWwAAfd7i?format=jpg&amp;name=orig>)
+
+## [@quxiaoyin · 2026-12-05T17:18:10+00:00](<https://x.com/i/status/2129264076253737448>)
+
+<!-- radar-post {"author":{"handle":"quxiaoyin","id":"382490716","name":"Xiaoyin Qu"},"kind":"repost","post_id":"2129264076253737448","post_url":"https://x.com/i/status/2129264076253737448","posted_at":"2026-12-05T17:18:10+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Life of a Chinese American:&#32;
+> - Rejected by Harvard with perfect SATs due to being "nerdy asian"&#32;
+> - Chinese guys all have small dicks(as seen in Hollywood movies)
+> - Chinese girls are all Chinese spies
+> - Killed in subway, "let's not name names, by CNN"
+> This new generation of Chinese Americans won't tolerate such discrimination. This trend must stop.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@donaldgorbachev · 2026-12-05T17:24:14+00:00](<https://x.com/i/status/2129265605010166006>)
 
@@ -248172,6 +250634,38 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@oscardcdu · 2026-12-05T18:29:51+00:00](<https://x.com/i/status/2129282116181508437>)
+
+<!-- radar-post {"author":{"handle":"oscardcdu","id":"2074868842954739712","name":"特，重新带我们回到巅峰可以吗"},"kind":"repost","media":[{"height":2495,"id":"2129282111475474432","type":"photo","url":"https://pbs.twimg.com/media/HYy6zIkW4AAiVx1.jpg","width":1206},{"height":2478,"id":"2129282111513247744","type":"photo","url":"https://pbs.twimg.com/media/HYy6zItXQAAhlSZ.jpg","width":1206},{"height":2459,"id":"2129282111492239360","type":"photo","url":"https://pbs.twimg.com/media/HYy6zIoWsAAVZ7n.jpg","width":1206},{"height":2444,"id":"2129282111462879233","type":"photo","url":"https://pbs.twimg.com/media/HYy6zIhWsAENc61.jpg","width":1206}],"post_id":"2129282116181508437","post_url":"https://x.com/i/status/2129282116181508437","posted_at":"2026-12-05T18:29:51+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 感谢来自纽约朋友的现场报道，据说有2万人，这次我们华人太给力了👊
+>
+> 在美国的华人，这次真的要团结起来了
+>
+> 今天是他，明天就可能是你，是我，是我们每一个在纽约老老实实干活、半夜坐地铁回家的人
+> Asian Lives Matter，不是喊个口号，是我们的命也算命，我们的安全也得有人管。别再各扫门前雪了，站出来，站在一起，凶手必须严惩，华人的安全，必须有人听见🇺🇸👊
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYy6zIkW4AAiVx1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYy6zIkW4AAiVx1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYy6zIkW4AAiVx1?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HYy6zItXQAAhlSZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYy6zItXQAAhlSZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYy6zItXQAAhlSZ?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HYy6zIoWsAAVZ7n?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYy6zIoWsAAVZ7n.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYy6zIoWsAAVZ7n?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HYy6zIhWsAENc61?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYy6zIhWsAENc61.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYy6zIhWsAENc61?format=jpg&amp;name=orig>)
+
 ## [@Aella_Girl · 2026-12-05T18:30:12+00:00](<https://x.com/i/status/2129282204400537748>)
 
 <!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2129282204400537748","post_url":"https://x.com/i/status/2129282204400537748","posted_at":"2026-12-05T18:30:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"original","post_id":"2129071923254657280","post_url":"https://x.com/i/status/2129071923254657280","posted_at":"2026-12-05T04:34:37+00:00"},"quotes":"https://x.com/i/status/2129071923254657280","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -248206,6 +250700,23 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2031014444562567168/pu/img/mJBQhvJcL3Cl45Z6.jpg>)](<https://video.twimg.com/ext_tw_video/2031014444562567168/pu/vid/avc1/720x1280/7HUpakhn_-C-byg0.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/2031014444562567168/pu/vid/avc1/720x1280/7HUpakhn_-C-byg0.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2031014444562567168/pu/img/mJBQhvJcL3Cl45Z6.jpg>)
+
+## [@Xanderwow_A · 2026-12-05T18:53:23+00:00](<https://x.com/i/status/2129288038060552535>)
+
+<!-- radar-post {"author":{"handle":"Xanderwow_A","id":"2091912648719826944","name":"Xanderwow"},"kind":"repost","links":["https://t.co/RNQw77umfv"],"media":[{"duration":40.2,"format":"video/mp4","height":1080,"id":"2129287669280542720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129287669280542720/img/gyKDf6Zi4BhN7XOY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129287669280542720/vid/avc1/1920x1080/5dC1ws8SOr0-wdL8.mp4","width":1920}],"post_id":"2129288038060552535","post_url":"https://x.com/i/status/2129288038060552535","posted_at":"2026-12-05T18:53:23+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 到底是谁发射的这颗子弹？ https://t.co/RNQw77umfv
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/RNQw77umfv>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129287669280542720/img/gyKDf6Zi4BhN7XOY.jpg>)](<https://video.twimg.com/amplify_video/2129287669280542720/vid/avc1/1920x1080/5dC1ws8SOr0-wdL8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129287669280542720/vid/avc1/1920x1080/5dC1ws8SOr0-wdL8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129287669280542720/img/gyKDf6Zi4BhN7XOY.jpg>)
 
 ## [@lcamtuf · 2026-12-05T19:08:47+00:00](<https://x.com/i/status/2129291913916514523>)
 
@@ -248250,6 +250761,90 @@
 > can the team at Apple PLEASE just buy a voice to text model from someone else this is so infuriating. It has been what, five years since other places have had near instant and accurate? I don’t understand why they aren’t embarrassed by this
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@ErikaCA47 · 2026-12-05T20:11:49+00:00](<https://x.com/i/status/2129307777659183392>)
+
+<!-- radar-post {"author":{"handle":"ErikaCA47","id":"1812324738020052993","name":"Erikaaa"},"kind":"repost","post_id":"2129307777659183392","post_url":"https://x.com/i/status/2129307777659183392","posted_at":"2026-12-05T20:11:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shannonrwatts","id":"246939630","name":"Shannon Watts"},"kind":"original","links":["https://t.co/S62MJr0fjg"],"media":[{"duration":110.643,"format":"video/mp4","height":1080,"id":"2129289632575819776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129289632575819776/img/_zRlw3tUmF_X6ouf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129289632575819776/vid/avc1/1920x1080/u6ZYk8OZMLzkyzM8.mp4","width":1920}],"post_id":"2129292089414611103","post_url":"https://x.com/i/status/2129292089414611103","posted_at":"2026-12-05T19:09:29+00:00"},"quotes":"https://x.com/i/status/2129292089414611103","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Look at these people. Only Asians showed up for one of their own.&#32;
+>
+> Not Mamdani. Not the DSA. Not the Democrats in power. Not Hakeem Jeffries. Not Chuck Schumer. Not the Hispanics. Not the white liberals.&#32;
+>
+> They. Don’t. Care. About. You. Stop voting for them.
+
+**Quote** · <https://x.com/i/status/2129292089414611103>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@shannonrwatts · 2026-12-05T19:09:29+00:00](<https://x.com/i/status/2129292089414611103>) · Quoted by [@ErikaCA47](<https://x.com/i/status/2129307777659183392>)
+
+<!-- radar-text quote_post.text -->
+> Thousands are gathering now at Cadman Plaza near the Brooklyn Bridge to show support for Liang Jie Cai, a 42-year-old Chinese immigrant chef who was beaten to death at a subway station. Police are investigating whether the murder was a hate crime.&#32;
+>
+> Video from @heanquan https://t.co/S62MJr0fjg
+
+**Links** · <https://t.co/S62MJr0fjg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129289632575819776/img/_zRlw3tUmF_X6ouf.jpg>)](<https://video.twimg.com/amplify_video/2129289632575819776/vid/avc1/1920x1080/u6ZYk8OZMLzkyzM8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129289632575819776/vid/avc1/1920x1080/u6ZYk8OZMLzkyzM8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129289632575819776/img/_zRlw3tUmF_X6ouf.jpg>)
+
+## [@Bubblebathgirl · 2026-12-05T20:22:25+00:00](<https://x.com/i/status/2129310443680186772>)
+
+<!-- radar-post {"author":{"handle":"Bubblebathgirl","id":"32804484","name":"Paul A. Szypula 🇺🇸"},"kind":"repost","post_id":"2129310443680186772","post_url":"https://x.com/i/status/2129310443680186772","posted_at":"2026-12-05T20:22:25+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Mamdani is in a lot of trouble today following the death of Jacky Jie Cai Liang.
+>
+> Thousands of angry New Yorkers marched over the Brooklyn Bridge Saturday for the 42-year-old chef beaten to death by three black teens on a D train and platform. The public is done waiting for results.
+>
+> Mamdani visited a knife suspect in the hospital within days and watched the body-cam footage. For Liang he waited until the day the chef died to visit the family at home. That contrast is one of many reasons New Yorkers are enraged and today are calling to move on from Mamdani.
+>
+> The socialist mayor might not even last a full year at this rate before being pressured to resign.
+>
+> As for the three black teens accused of the murder of Liang, Councilwoman Vickie Paladino put it plainly: if you’re old enough to beat someone to death, you’re old enough to face consequences.
+>
+> Give them life.
+>
+> The 12-year-old stays in Family Court no matter what the medical examiner finds. The 17-year-old is the only one headed toward adult court. New Yorkers deserve to know these perpetrators will face the rest of their lives behind bars, not being excused.
+>
+> Mamdani has called the attack horrific and said those responsible must be held accountable. That’s talk not action. It also whitewashes their race.
+>
+> The huge march on Saturday is the action. It shows people want more than words. They want visible police on platforms and juveniles who commit murder treated like adults. Selective priorities—fast visits for some suspects, delayed ones for victims—don’t make the trains safer.
+>
+> The marchers see it clearly. Mamdani moves quickly for certain cases and slowly for others. He makes race matter by selectively hiding it when it doesn’t fit their narrative. The march is the signal that New Yorkers are pissed and won’t just let this one go. They shouldn’t.
+>
+> Liang should still be alive. Mamdani’s late visit to Liang’s family and his bland and canned statement are the bare minimum a mayor should do after a hardworking Asian man is killed riding the NYC subway home from his job.
+>
+> I’m glad to see New Yorkers rising up against Mamdani. He needs to cut funding for illegal alien services immediately and spend that money on hiring more police. That’s the easy call for a mayor if he cares about his legal residents.
+>
+> Liang might have been alive today if Mamdani didn’t prioritize people here illegally over the safety of all New Yorkers.
+>
+> Over 500 new NYPD officers were supposed to be hired as part of Mamdani’s latest budget but he took that out. That’s already cost innocent lives. It’ll likely cost a lot more.
+>
+> Mamdani needs to undo that error in the budget and make safety for his constituents the priority over all else. That’s the least the marchers, the people of the Big Apple, and Liang’s family deserve.
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@pmddomingos · 2026-12-05T20:25:29+00:00](<https://x.com/i/status/2129311218255204361>)
+
+<!-- radar-post {"author":{"handle":"pmddomingos","id":"3270678680","name":"Pedro Domingos"},"kind":"repost","links":["https://t.co/PldbdZBvxr"],"media":[{"duration":95.387,"format":"video/mp4","height":1080,"id":"2128608417824616450","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2128608417824616450/img/bKum1YvrK5lZK8nS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2128608417824616450/vid/avc1/1920x1080/S7oUPn3mO_XAC84k.mp4","width":1920}],"post_id":"2129311218255204361","post_url":"https://x.com/i/status/2129311218255204361","posted_at":"2026-12-05T20:25:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Why pausing AI is a terrible idea: https://t.co/PldbdZBvxr
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/PldbdZBvxr>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2128608417824616450/img/bKum1YvrK5lZK8nS.jpg>)](<https://video.twimg.com/amplify_video/2128608417824616450/vid/avc1/1920x1080/S7oUPn3mO_XAC84k.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2128608417824616450/vid/avc1/1920x1080/S7oUPn3mO_XAC84k.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2128608417824616450/img/bKum1YvrK5lZK8nS.jpg>)
 
 ## [@SergioGMN · 2026-12-05T20:30:10+00:00](<https://x.com/i/status/2129312395285651648>)
 
@@ -248385,6 +250980,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HYzkC_YbQAAvAMW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYzkC_YbQAAvAMW.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HYzkC_YbQAAvAMW?format=jpg&amp;name=orig>)
+
+## [@realsinya · 2026-12-05T21:31:46+00:00](<https://x.com/i/status/2129327899647803635>)
+
+<!-- radar-post {"author":{"handle":"realsinya","id":"2093893004222402560","name":"Sinya 李新野"},"kind":"repost","media":[{"height":2238,"id":"2129327088825982976","type":"photo","url":"https://pbs.twimg.com/media/HYzjtKQW4AAUH6v.jpg","width":1070}],"post_id":"2129327899647803635","post_url":"https://x.com/i/status/2129327899647803635","posted_at":"2026-12-05T21:31:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The persecution of Jensen Huang and the killing of Jie Cai Liang clearly show that the Democratic Party's "racial equality" does not include equality for Asian Americans, despite the fact that we overwhelmingly vote for the Democratic Party in elections.
+>
+> They say they are against racial hatred, but they keep spreading Sinophobia and persecuting Huang for his stance against it. They say they are against hate crimes, but they remain silent when Jie Cai Liang was racially profiled and brutally killed. They say they support DEI and affirmative action, but Asian Americans have become the most discriminated-against group in college admissions under their policies. They say they support representation, but Asian men are erased or made to look ugly in mainstream media and Hollywood movies.
+>
+> It's time for all Asian Americans to leave the racist and hypocritical Democratic Party. I've switched my party affiliation to Republican today. You should do the same. Please vote Republican!
+>
+> Please like and repost if you support our initiative to urge Asian Americans to switch to the Republican Party.
+>
+> #StopAsianHate #JensenHuang #JieCaiLiang
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HYzjtKQW4AAUH6v?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HYzjtKQW4AAUH6v.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HYzjtKQW4AAUH6v?format=jpg&amp;name=orig>)
 
 ## [@snewmanpv · 2026-12-05T21:48:27+00:00](<https://x.com/i/status/2129332095088746759>)
 
@@ -248536,6 +251154,59 @@
 
 **Quote** · <https://x.com/i/status/2128932614069444731> · archived separately
 
+## [@usakes_zhang · 2026-12-05T22:08:14+00:00](<https://x.com/i/status/2129337075317285370>)
+
+<!-- radar-post {"author":{"handle":"usakes_zhang","id":"1619210157552185344","name":"usakes"},"kind":"repost","post_id":"2129337075317285370","post_url":"https://x.com/i/status/2129337075317285370","posted_at":"2026-12-05T22:08:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"123456mdsj","id":"1443961270026346503","name":"桂云才"},"kind":"original","links":["https://t.co/qp5mZKO60w"],"media":[{"duration":98.885,"format":"video/mp4","height":2160,"id":"2129277559799980032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129277559799980032/img/KnKpAIcxup0GibwC.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129277559799980032/vid/avc1/3840x2160/w3MQUB26PgH8wiQv.mp4","width":3840}],"post_id":"2129280108313637075","post_url":"https://x.com/i/status/2129280108313637075","posted_at":"2026-12-05T18:21:52+00:00"},"quotes":"https://x.com/i/status/2129280108313637075","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我来美国十六年，应该是第一次看到这么有规模的亚裔游行了
+>
+> 看着NY那个睿智市长和一群DEI法官的嘴脸，不知道大家是不是真的醒了
+>
+> 不然下一次遭殃的很可能就是自己头上
+
+**Quote** · <https://x.com/i/status/2129280108313637075>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@123456mdsj · 2026-12-05T18:21:52+00:00](<https://x.com/i/status/2129280108313637075>) · Quoted by [@usakes_zhang](<https://x.com/i/status/2129337075317285370>)
+
+<!-- radar-text quote_post.text -->
+> 这次抗议梁杰才在纽约地铁被活活打死的活动，来了几千人，有些专程从洛杉矶赶来。活动现场有一个黑人捣乱，被正义的中国人团结起来赶走了。 https://t.co/qp5mZKO60w
+
+**Links** · <https://t.co/qp5mZKO60w>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129277559799980032/img/KnKpAIcxup0GibwC.jpg>)](<https://video.twimg.com/amplify_video/2129277559799980032/vid/avc1/3840x2160/w3MQUB26PgH8wiQv.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129277559799980032/vid/avc1/3840x2160/w3MQUB26PgH8wiQv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129277559799980032/img/KnKpAIcxup0GibwC.jpg>)
+
+## [@noahatwhere · 2026-12-05T22:11:38+00:00](<https://x.com/i/status/2129337932104466775>)
+
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2129337932104466775","post_url":"https://x.com/i/status/2129337932104466775","posted_at":"2026-12-05T22:11:38+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 最近具身圈都在热议 Sim2Real 4.0 - 从看图直接写三维建模代码（Astra），到 Agent 自己在仿真里卷出高难动作（Cléo），这些 Demo 让人看了会觉得 agi已经来了
+>
+> 但冷静下来拆解一下这些出圈的案例：打空气曲棍球、颠乒乓球、机械臂协同叠杯子、刚性插销……你会发现它们有一个共同点——全都在物理求解器的“舒适区”里。
+>
+> 这些任务的本质，都是刚体、高动态、运动学主导。物理引擎最擅长的，本来就是算刚体的碰撞、轨迹和动量。视觉大模型叠加上 Agent，确实把过去“手工搭场景、手调控制策略”的工程税打穿了，让仿真变成了可以批量试错的高速公路。
+>
+> 但一旦离开舒适区，进入真实世界最值钱、也最折磨人的深水区——柔性物体（叠衣服、理线）和强接触、触觉主导的灵巧操作，这套叙事的裂缝马上就会露出来。
+> 视觉大模型能帮我们解决的，主要是“几何与外观上的 Real2Sim”；但它几乎不可能只靠看几帧画面，就反推出“隐性物理参数上的 Real2Sim”
+>
+> 一块布料的形变阻尼、一个不透明容器的内部重心分布、物体表面微妙的静/动摩擦系数、甚至真机关节常年磨损带来的回差和延迟——这些东西，眼睛根本看不见，只有伸手去碰、去推、去捏才能知道
+>
+> 这就带来一个很容易被忽略的盲区：一个视觉上以假乱真、但隐性物理参数没对齐的三维场景，对人类来说是高精度的渲染图，对机器人来说却只是一个“电影布景”，而不是合格的训练场
+>
+> 更大的问题是，RL 是天生的“钻空子大师”。代码沙盒的 verifier 是 100% 绝对真实的，物理引擎不是。如果在“电影布景”里开足马力做 RL 后训练，模型大概率不会练出在真实世界稳健泛化的真本事，反而会疯狂去卡求解器的 Bug，把 Reward Hacking 玩到极致。
+> 所以，别急着把“场景搭建自动化”等同于“仿真问题被攻克了”
+>
+> 视觉能帮机器人还原世界的形状，却还原不了世界的阻力。Sim2Real 4.0 的分水岭，从来不是“看图生万物”，而是怎么通过交互，把那些看不见的物理参数真正拉回仿真里对齐
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@MaxNiederman · 2026-12-05T22:15:39+00:00](<https://x.com/i/status/2129338939400159467>)
 
 <!-- radar-post {"author":{"handle":"MaxNiederman","id":"1182156590855507968","name":"Max Niederman"},"kind":"repost","post_id":"2129338939400159467","post_url":"https://x.com/i/status/2129338939400159467","posted_at":"2026-12-05T22:15:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129264898932899987","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -248601,7 +251272,7 @@
 
 ## [@quxiaoyin · 2026-12-05T22:59:18+00:00](<https://x.com/i/status/2129349926530499016>)
 
-<!-- radar-post {"author":{"handle":"quxiaoyin","id":"382490716","name":"Xiaoyin Qu"},"kind":"repost","media":[{"height":2048,"id":"2129349917378543617","type":"photo","url":"https://pbs.twimg.com/media/HYz4d9PbAAEbOJk.jpg","width":943}],"post_id":"2129349926530499016","post_url":"https://x.com/i/status/2129349926530499016","posted_at":"2026-12-05T22:59:18+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"quxiaoyin","id":"382490716","name":"Xiaoyin Qu"},"kind":"repost","media":[{"height":2048,"id":"2129349917378543617","type":"photo","url":"https://pbs.twimg.com/media/HYz4d9PbAAEbOJk.jpg","width":943}],"post_id":"2129349926530499016","post_url":"https://x.com/i/status/2129349926530499016","posted_at":"2026-12-05T22:59:18+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Dear @ABC, you have 24 hours to delete this tweet and apologize for this framing. He didn’t succumb to his injuries. He got murdered.&#32;
@@ -248609,7 +251280,7 @@
 >
 > Those who side with Chinese Americans should retweet and share. We must make sure no media platform gets away with Asian hate behavior.
 
-**Reposted by** @damnang2 · repost time unknown
+**Reposted by** @damnang2, @suwakopro · repost time unknown
 
 **Media**
 
@@ -248733,6 +251404,25 @@
 **Quote** · <https://x.com/i/status/2128441262604697635> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@adilinthewild · 2026-12-05T23:53:09+00:00](<https://x.com/i/status/2129363479937405438>)
+
+<!-- radar-post {"author":{"handle":"adilinthewild","id":"2042947172350468096","name":"Adil Alimzhanov"},"kind":"repost","links":["https://t.co/0y5BwKTtOW"],"media":[{"duration":45.041,"format":"video/mp4","height":1080,"id":"2129363280653099008","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129363280653099008/img/tPgNfUh1-mOBBKHk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129363280653099008/vid/avc1/1920x1080/Ma-VVUDCrVfm4Pz7.mp4","width":1920}],"post_id":"2129363479937405438","post_url":"https://x.com/i/status/2129363479937405438","posted_at":"2026-12-05T23:53:09+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Black Falcon is insane. Currently ranked #1 on Higgsfield Arena.
+>
+> One-shotted this 45-second fight with the prompt below: https://t.co/0y5BwKTtOW
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/0y5BwKTtOW>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129363280653099008/img/tPgNfUh1-mOBBKHk.jpg>)](<https://video.twimg.com/amplify_video/2129363280653099008/vid/avc1/1920x1080/Ma-VVUDCrVfm4Pz7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129363280653099008/vid/avc1/1920x1080/Ma-VVUDCrVfm4Pz7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129363280653099008/img/tPgNfUh1-mOBBKHk.jpg>)
 
 ## [@MrAndyNgo · 2026-12-06T00:02:29+00:00](<https://x.com/i/status/2129365825304052141>)
 
@@ -248987,6 +251677,39 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@VesselGhost1984 · 2026-12-06T01:51:21+00:00](<https://x.com/i/status/2129393224376562127>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","media":[{"height":3764,"id":"2129392999641530368","type":"photo","url":"https://pbs.twimg.com/media/HY0fprLWQAADHVd.jpg","width":2160}],"post_id":"2129393224376562127","post_url":"https://x.com/i/status/2129393224376562127","posted_at":"2026-12-06T01:51:21+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Call me crazy.
+>
+> For a month, they hunted Jensen Huang on every network, every day. Think tanks. Experts. Journalists.&#32;
+> All under one banner: "U.S. national security."
+>
+> Jacky Liang was a New Yorker. An American.
+> Killed on a New York subway platform.
+>
+> Their posts for him:Not one.Not even a repost.
+> Right here in New York. Right in front of their eyes.
+> Not an ounce of care.
+> Is this the American "security"&#32;
+> they say they care so much about?
+>
+> That "China hawk" medal is Exhibit A.
+> They are also Jacky Liang's murderers.&#32;
+> Every single one of them.
+> "China hawks" aren't patriots.
+> Not even a little.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY0fprLWQAADHVd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY0fprLWQAADHVd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY0fprLWQAADHVd?format=jpg&amp;name=orig>)
+
 ## [@GroundhogStrat · 2026-12-06T01:53:02+00:00](<https://x.com/i/status/2129393646843895859>)
 
 <!-- radar-post {"author":{"handle":"GroundhogStrat","id":"1377120704290648067","name":"Alvaro ⏸️ Cuba"},"kind":"repost","links":["https://t.co/RN4m5EyNnA","https://youtu.be/ujkD4SxPKOI?is=CthewaEtSXHSZNI8"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/ujkD4SxPKOI/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/ujkD4SxPKOI","width":1280}],"post_id":"2129393646843895859","post_url":"https://x.com/i/status/2129393646843895859","posted_at":"2026-12-06T01:53:02+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -249097,6 +251820,29 @@
 > Alignment · San Francisco · FullTime
 
 **Links** · <https://openai.com/careers/researcher-alignment-interpretability-san-francisco/> · <https://t.co/984hVYMOKl>
+
+## [@emberclips_ai · 2026-12-06T02:38:50+00:00](<https://x.com/i/status/2129405175538294963>)
+
+<!-- radar-post {"author":{"handle":"emberclips_ai","id":"2129344670878552065","name":"Ember"},"kind":"repost","links":["https://t.co/7fBDNe08vr"],"media":[{"duration":45.041,"format":"video/mp4","height":1080,"id":"2129402817953607680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129402817953607680/img/eWaMlZAqWhJHHQrZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129402817953607680/vid/avc1/1280x720/yaUqWde_9YL_8LyB.mp4","width":1920}],"post_id":"2129405175538294963","post_url":"https://x.com/i/status/2129405175538294963","posted_at":"2026-12-06T02:38:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Hot take:  Launching anonymously is the most honest way to prove a model is good.&#32;&#32;
+>
+> Black Falcon had no name.&#32;
+> No hype.&#32;
+> And it still climbed to #1 on Higgsfield Arena.&#32;&#32;
+>
+> Now we know it's Happy Wan. https://t.co/7fBDNe08vr
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/7fBDNe08vr>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129402817953607680/img/eWaMlZAqWhJHHQrZ.jpg>)](<https://video.twimg.com/amplify_video/2129402817953607680/vid/avc1/1280x720/yaUqWde_9YL_8LyB.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129402817953607680/vid/avc1/1280x720/yaUqWde_9YL_8LyB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129402817953607680/img/eWaMlZAqWhJHHQrZ.jpg>)
 
 ## [@MKinniment · 2026-12-06T02:47:36+00:00](<https://x.com/i/status/2129407379746029931>)
 
@@ -249270,6 +252016,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HY0I16-XkAAs_lY?format=png&amp;name=orig>)
 
+## [@Valley101_Qian · 2026-12-06T03:04:59+00:00](<https://x.com/i/status/2129411754707030497>)
+
+<!-- radar-post {"author":{"handle":"Valley101_Qian","id":"75441743","name":"硅谷101陈茜（Qian Chen ）"},"kind":"repost","post_id":"2129411754707030497","post_url":"https://x.com/i/status/2129411754707030497","posted_at":"2026-12-06T03:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129349926530499016","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> American media, you have devoted soooo much journalistic energy to Jensen Huang’s leather jackets, tipping habits, temper, and even the childhood and upbringing of a woman with whom he allegedly had an affair, in search of EVERY conceivable flaw in his character, no matter how speculative.&#32;
+>
+> Yet when a Chinese father is brutally murdered, you somehow just cannot bring yourselves to mention the identity or race of the killers.
+>
+> Come on, this is not journalism. This is selective bullshit. And when editorial selectivity serves to obscure the reality of brutal violence, it becomes a form of moral complicity in the very evil that journalism is supposed to expose.
+>
+> I went to the best J-school in the US for my undergrad,  and this is NOT what we were taught about reporting, editorial integrity, or public accountability — whether in a news article or a fucking tweet.&#32;
+>
+> Sadly, American journalism is dead.
+
+**Quote** · <https://x.com/i/status/2129349926530499016> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@Aella_Girl · 2026-12-06T03:14:14+00:00](<https://x.com/i/status/2129414084135366874>)
 
 <!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2129414084135366874","post_url":"https://x.com/i/status/2129414084135366874","posted_at":"2026-12-06T03:14:14+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -249340,6 +252105,138 @@
 > The Chinese immigrant chef who was viciously assaulted on a Brooklyn subway platform last week was declared dead Friday, the Brooklyn District Attorney's office said.
 
 **Links** · <https://abcnews.link/3cGsrgH> · <https://t.co/Nz94EQl1jM>
+
+## [@kokushing · 2026-12-06T03:29:17+00:00](<https://x.com/i/status/2129417870765629444>)
+
+<!-- radar-post {"author":{"handle":"kokushing","id":"549703810","name":"黒神(kokushin)"},"kind":"repost","links":["https://t.co/Y88o4cvxW6"],"media":[{"duration":26.466,"format":"video/mp4","height":1080,"id":"2129417545648361472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129417545648361472/img/cXqKq0tGjLD-CLIL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129417545648361472/vid/avc1/1920x1080/1f6MLeMSJ2eQwoZ_.mp4","width":1920}],"post_id":"2129417870765629444","post_url":"https://x.com/i/status/2129417870765629444","posted_at":"2026-12-06T03:29:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kokushing","id":"549703810","name":"黒神(kokushin)"},"kind":"quote","links":["https://github.com/nanocle/Charakuru","https://t.co/7PHiVVTIp7"],"media":[{"duration":127,"format":"video/mp4","height":1080,"id":"2114614728136011776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2114614728136011776/img/1nCxUPmNtoySFkGZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2114614728136011776/vid/avc1/1920x1080/BDVH7szlHgOcRtfa.mp4","width":1920},{"duration":58.933,"format":"video/mp4","height":1920,"id":"2114614728165314560","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2114614728165314560/img/_Lsli-fotJc0N4P7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2114614728165314560/vid/avc1/1080x1920/3lBLSaQFPdLZ6sml.mp4","width":1080}],"post_id":"2114643697975648673","post_url":"https://x.com/i/status/2114643697975648673","posted_at":"2026-10-26T09:02:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Dstudio_ai","id":"1979063363570405377","name":"Nano(ナノ)"},"kind":"original","media":[{"height":1080,"id":"2107387786559111168","type":"photo","url":"https://pbs.twimg.com/media/HT7yBsXaQAAu32S.jpg","width":1920},{"duration":11.25,"format":"video/mp4","height":1080,"id":"2107387801163739136","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107387801163739136/img/X20pBUDFVuZYj0ts.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107387801163739136/vid/avc1/1920x1080/C0GoxahTTuZniqsy.mp4","width":1920},{"duration":16.15,"format":"video/mp4","height":1080,"id":"2107387836857303040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107387836857303040/img/P2WJjVsWzQ58W0i8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107387836857303040/vid/avc1/1920x1080/gGWIzroiS_8WP24v.mp4","width":1920}],"post_id":"2107396576931197427","post_url":"https://x.com/i/status/2107396576931197427","posted_at":"2026-10-06T09:04:32+00:00"},"quotes":"https://x.com/i/status/2107396576931197427"},"quotes":"https://x.com/i/status/2114643697975648673","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 以前 Tripo ときゃらくるで作ったキャラモデルを Claude Opus 5.5 でHUD実装してソシャゲのキャラクター選択風画面を作ってみた https://t.co/Y88o4cvxW6
+
+**Quote** · <https://x.com/i/status/2114643697975648673>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Y88o4cvxW6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129417545648361472/img/cXqKq0tGjLD-CLIL.jpg>)](<https://video.twimg.com/amplify_video/2129417545648361472/vid/avc1/1920x1080/1f6MLeMSJ2eQwoZ_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129417545648361472/vid/avc1/1920x1080/1f6MLeMSJ2eQwoZ_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129417545648361472/img/cXqKq0tGjLD-CLIL.jpg>)
+
+### [@kokushing · 2026-10-26T09:02:00+00:00](<https://x.com/i/status/2114643697975648673>) · Quoted by [@kokushing](<https://x.com/i/status/2129417870765629444>)
+
+<!-- radar-text quote_post.text -->
+> 気になってた Tripo × Codex 向けのキット「きゃらくる/Charakuru」を Claude Code で使ってみました！
+>
+> 自分で描いた魔女っ子のラフから、表情・揺れもの付きのVRMまで。作業はほぼ Claude Code にお任せ、自分は確認と判断だけでした👏
+>
+> 流れとコツを簡単な解説動画にまとめましたのでぜひご覧ください！
+>
+> 【元絵】
+> 自分で描いた手描きラフを GPT-Images 2.5 で四面図にして、正面・左・背面・右の4枚をきゃらくるに登録しました。
+>
+> 【使ったツール】
+> ・きゃらくる v1.1.0
+> ・Claude Code（ほぼ全工程）
+> ・Codex CLI（画像生成だけ）
+> ・Tripo Studio（Smart Mesh P2.0）
+> ・Blender 5.2（別途MCPも導入）
+>
+> 【制作の流れ】
+> 画像素材（Codex）
+> → Tripo で3D候補（頭・体 各4候補）
+> → セグメンテーション・Smart UV・4K再テクスチャ
+> → 頭身調整（150cm）
+> → リギング（ツインテール6骨×2・スカート8列×3）
+> → 動作確認
+> → 表情（目8・眉5）
+> → Webで表示して動画に
+>
+> 完成モデルに使ったTripoクレジット：500
+>
+> 【Claudeで作業するときに気をつけたこと】
+> ・クレジットを使う前に人が確認（参照画像の承認・予算と残高の記録）
+> ・Tripo の返却物のクセ（回転・頂点の溶接・長いパス）はスクリプトで吸収
+> ・安全フィルタで脚の背面図が生成できない → 下半身を1枚に
+> ・OSのダイアログは自動化せず設定で解決
+>
+> 【品質が上がったポイント】
+> ・首の太さ・ツインテールの長さ・横顔の比率を投入前にそろえた
+> ・歩くと腕がスカートに埋まる → 原因はモーションではなく基本姿勢（腕が11°下がっていた）
+> ・モーションに合わせた表情（笑顔・ウィンク）＋自動まばたき
+> ・MToon は顔の輪郭線オフ＋影の位置を調整
+>
+> 【完成動画】
+> three.js＋three-vrm でブラウザ表示し、6モーション＋表情タイムラインを60fpsで書き出しました。
+> ※口元の変形は違和感があったので今回は見送り、表情は目と眉で付けています。
+>
+> 以前、自力で Tripo と Claude Code、Blender でオリジナルキャラの3Dモデルを制作したのですが、
+> リギングやテクスチャ調整、パーツ分けにかなり苦戦しました。
+>
+> きゃらくるを試してみた結果、それらの問題に悩まされることはなく、非常にクオリティの高いリギング済み3Dモデルを制作することができて最高でした...！
+> 私のような3Dの専門的な知識があまりなくとも、こういった制作を楽しめるのは本当にありがたいですね！
+>
+> Credits:
+> モーション：VRoid公式「VRMA_MotionPack」
+> キャラクターアニメーション: ピクシブ株式会社 VRoidプロジェクト
+> きゃらくる（GitHub）：https://t.co/7PHiVVTIp7
+>
+> #PR #Charakuru #Tripo #ClaudeCode #AI3D
+
+**Quote** · <https://x.com/i/status/2107396576931197427>
+
+**Links** · <https://github.com/nanocle/Charakuru> · <https://t.co/7PHiVVTIp7>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2114614728136011776/img/1nCxUPmNtoySFkGZ.jpg>)](<https://video.twimg.com/amplify_video/2114614728136011776/vid/avc1/1920x1080/BDVH7szlHgOcRtfa.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2114614728136011776/vid/avc1/1920x1080/BDVH7szlHgOcRtfa.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2114614728136011776/img/1nCxUPmNtoySFkGZ.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2114614728165314560/img/_Lsli-fotJc0N4P7.jpg>)](<https://video.twimg.com/amplify_video/2114614728165314560/vid/avc1/1080x1920/3lBLSaQFPdLZ6sml.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2114614728165314560/vid/avc1/1080x1920/3lBLSaQFPdLZ6sml.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2114614728165314560/img/_Lsli-fotJc0N4P7.jpg>)
+
+#### [@Dstudio_ai · 2026-10-06T09:04:32+00:00](<https://x.com/i/status/2107396576931197427>) · Quoted by [@kokushing](<https://x.com/i/status/2114643697975648673>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Tripo P2.0 × Codexで1枚絵からキャラクターモデルを制作できる「きゃらくる/Charakuru」というキットを無料公開しました！
+> なんと、 Tripo様より正式にスポンサードしていただくことになりました！！！
+>
+> Tripoだけでキャラクターモデルを制作しようとすると、顔がガビガビだったり、動きがおかしかったり、テクスチャが汚かったりしてしまいます…！
+> このキットはそれを解決します！
+>
+> AIに丸投げするサービスではなく、エージェントをアシスタントとして共同でキャラクターモデリングをしていくタイプのローカルキットです！
+> GPT-6.1 Sol,GPT-6 AstraのComputer useを最大限生かしています！
+>
+> 丸投げしてしまうとクオリティがひどく、かといって人力でやると鬼ほどスキルが要求される問題の解決を目指しています。
+>
+> 自分がワークフローを共有したとしても再現性が無く、敷居も高かったので、いっそのことみんなが簡単に再現できるようなキットを作ってしまおうという感じで作りました！
+>
+> 僕が見つけたワークフローをローカルアプリやエージェントのSkillsに詰め込み、それをユーザーが再現できる形で配布しています。
+>
+> 動作にblenderを活用していますが、ユーザーが触ることはありません。
+> 人間が行う必要のある作業は、アプリ上の簡単な操作で実現できるようにしています。
+>
+> 無料なのでぜひお試しください～！
+>
+> ※現在開発途中で足らない機能も多いですが、今後のアップデートで順次機能を追加していく予定です！
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HT7yBsXaQAAu32S?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HT7yBsXaQAAu32S.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HT7yBsXaQAAu32S?format=jpg&amp;name=orig>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2107387801163739136/img/X20pBUDFVuZYj0ts.jpg>)](<https://video.twimg.com/amplify_video/2107387801163739136/vid/avc1/1920x1080/C0GoxahTTuZniqsy.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2107387801163739136/vid/avc1/1920x1080/C0GoxahTTuZniqsy.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2107387801163739136/img/X20pBUDFVuZYj0ts.jpg>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2107387836857303040/img/P2WJjVsWzQ58W0i8.jpg>)](<https://video.twimg.com/amplify_video/2107387836857303040/vid/avc1/1920x1080/gGWIzroiS_8WP24v.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2107387836857303040/vid/avc1/1920x1080/gGWIzroiS_8WP24v.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2107387836857303040/img/P2WJjVsWzQ58W0i8.jpg>)
 
 ## [@Kenntnis22 · 2026-12-06T04:00:01+00:00](<https://x.com/i/status/2129425604579631197>)
 
@@ -249705,6 +252602,31 @@
 
 **Reposted by** @kunchenguid · repost time unknown
 
+## [@phsteak14 · 2026-12-06T07:30:09+00:00](<https://x.com/i/status/2129478487316828643>)
+
+<!-- radar-post {"author":{"handle":"phsteak14","id":"565903510","name":"Porterhouse Steak"},"kind":"repost","post_id":"2129478487316828643","post_url":"https://x.com/i/status/2129478487316828643","posted_at":"2026-12-06T07:30:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"bgurley","id":"5252591","name":"Bill Gurley"},"kind":"original","link_card":{"title":"Opinion | The Fake A.I. Freakout We Fall for Every Time","url":"https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?smid=nytcore-ios-share"},"links":["https://t.co/qIq2uYM4ei","https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?smid=nytcore-ios-share"],"post_id":"2129392834180706687","post_url":"https://x.com/i/status/2129392834180706687","posted_at":"2026-12-06T01:49:48+00:00"},"reply_to":"https://x.com/i/status/2129392834180706687","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @bgurley @zeynep @nytimes Dario is the worst of the worst Silicon Valley has ever produced. he has every negative SF bro attributes but 100X. he turned AI, such a wonderful technology breakthrough that we can finally cure cancers, into something public hates and fears.
+
+**Reply to** · <https://x.com/i/status/2129392834180706687>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@bgurley · 2026-12-06T01:49:48+00:00](<https://x.com/i/status/2129392834180706687>) · Reply context for [@phsteak14](<https://x.com/i/status/2129478487316828643>)
+
+<!-- radar-text reply_post.text -->
+> Important article from @zeynep in @nytimes. Hope that the government will consider holding the model companies accountable for chaos they are creating with press releases &amp;amp; blog posts. Hyperbole has consequences. Especially now. You could start a war.&#32;
+>
+> https://t.co/qIq2uYM4ei
+
+**Opinion | The Fake A.I. Freakout We Fall for Every Time**
+
+<!-- radar-text reply_post.link_card.description -->
+> Imminent A.I. apocalypse may not be real, but the profits sure are.
+
+**Links** · <https://t.co/qIq2uYM4ei> · <https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?smid=nytcore-ios-share>
+
 ## [@babybluecream · 2026-12-06T07:34:34+00:00](<https://x.com/i/status/2129479596555092344>)
 
 <!-- radar-post {"author":{"handle":"babybluecream","id":"1336521079494303744","name":"펭귄"},"kind":"repost","links":["https://t.co/3XZKe84RDJ"],"media":[{"duration":52.713,"format":"video/mp4","height":1286,"id":"2129479538623262720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129479538623262720/img/wW4SkJfSG2k8iJks.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129479538623262720/vid/avc1/948x1286/fKRnWzpm4lEH8QJI.mp4","width":948}],"post_id":"2129479596555092344","post_url":"https://x.com/i/status/2129479596555092344","posted_at":"2026-12-06T07:34:34+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -249742,6 +252664,25 @@
 **Quote** · <https://x.com/i/status/2129161960667451639> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@allen_datumwell · 2026-12-06T08:03:05+00:00](<https://x.com/i/status/2129486773487358389>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-06T08:03:05.000Z","id":"2129483005244620800","modified_at":"2026-12-06T08:03:05.000Z","title":"预测 27 年基模公司都会开始做 Physical AI"},"author":{"handle":"allen_datumwell","id":"2035362267093753856","name":"Allen"},"kind":"repost","links":["https://t.co/KSUcHxKQEC","https://x.com/i/article/2129483005244620800"],"post_id":"2129486773487358389","post_url":"https://x.com/i/status/2129486773487358389","posted_at":"2026-12-06T08:03:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我的几个观点：
+> 1. LLM 范式已经很确定了：剩下的都是私域数据和应用的竞争；
+> 2. VLM 和 Physical AI 重合度太高：大部分都是在解决视觉预测/表征的问题，视频生成发展空间太小，VLM 公司最后会走到 Physical AI 方向（Runway 已经开始这么做了）
+> 3. Physical AI 太值得做了 https://t.co/KSUcHxKQEC
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/KSUcHxKQEC> · <https://x.com/i/article/2129483005244620800>
+
+**Article** · 预测 27 年基模公司都会开始做 Physical AI
+
+<!-- radar-text article.preview_text -->
+> 首先我可以讲一下为什么会有这个预测。因为 26 年不管是多模态的视频生成，还是大语言模型这类长程 Agent 的任务，都是发展非常快的一年，并且出现了大量的 AI-Native 产品。比如 C 端的 Personal Agent 和 AI
 
 ## [@LinchZhang · 2026-12-06T08:21:48+00:00](<https://x.com/i/status/2129491484554711389>)
 
@@ -250297,6 +253238,16 @@
 
 **Links** · <https://huggingface.co/BlackwellBoy/Qwen4-35B-A3B-BE-Spark> · <https://t.co/fxkkGqwaL1>
 
+## [@12Palehorse · 2026-12-06T18:04:04+00:00](<https://x.com/i/status/2129638014225645579>)
+
+<!-- radar-post {"author":{"handle":"12Palehorse","id":"2087941978344341505","name":"Danny Penny"},"kind":"repost","post_id":"2129638014225645579","post_url":"https://x.com/i/status/2129638014225645579","posted_at":"2026-12-06T18:04:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @AOC was quick to assign me a "murderer". Any word if she spoke out against the recent beating of Jacky? Where is she now? Hiding like a rat.&#32;
+> It's clear our elected officials don't care unless it benefits their careers. We need better representation in nyc. We need the rat tsar.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@elanbechor · 2026-12-06T18:05:29+00:00](<https://x.com/i/status/2129638373908525359>)
 
 <!-- radar-post {"author":{"handle":"elanbechor","id":"1915473746703376385","name":"Elan Bechor"},"kind":"repost","links":["https://t.co/UjwZnNtysF"],"media":[{"height":800,"id":"2129637253681164288","type":"photo","url":"https://pbs.twimg.com/media/HY39zIYasAAOYEk.jpg","width":968},{"height":680,"id":"2129637266079502336","type":"photo","url":"https://pbs.twimg.com/media/HY39z2kaUAA0aYR.jpg","width":984}],"post_id":"2129638373908525359","post_url":"https://x.com/i/status/2129638373908525359","posted_at":"2026-12-06T18:05:29+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -250637,7 +253588,7 @@
 
 ## [@esrtweet · 2026-12-06T20:58:45+00:00](<https://x.com/i/status/2129681978777600207>)
 
-<!-- radar-post {"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"repost","post_id":"2129681978777600207","post_url":"https://x.com/i/status/2129681978777600207","posted_at":"2026-12-06T20:58:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"seanonolennon","id":"17427779","name":"Seán Ono Lennon"},"kind":"original","post_id":"2129635061628608521","post_url":"https://x.com/i/status/2129635061628608521","posted_at":"2026-12-06T17:52:20+00:00"},"reply_to":"https://x.com/i/status/2129635061628608521","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"repost","post_id":"2129681978777600207","post_url":"https://x.com/i/status/2129681978777600207","posted_at":"2026-12-06T20:58:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"seanonolennon","id":"17427779","name":"Seán Ono Lennon"},"kind":"original","post_id":"2129635061628608521","post_url":"https://x.com/i/status/2129635061628608521","posted_at":"2026-12-06T17:52:20+00:00"},"reply_to":"https://x.com/i/status/2129635061628608521","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind.&#32;
@@ -250666,7 +253617,7 @@
 
 **Reply to** · <https://x.com/i/status/2129635061628608521>
 
-**Reposted by** @songjun · repost time unknown
+**Reposted by** @songjun, @suwakopro · repost time unknown
 
 ### [@seanonolennon · 2026-12-06T17:52:20+00:00](<https://x.com/i/status/2129635061628608521>) · Reply context for [@esrtweet](<https://x.com/i/status/2129681978777600207>)
 
@@ -250931,6 +253882,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HY41Dc4aAAA8m0z?format=jpg&amp;name=orig>)
 
+## [@beffjezos · 2026-12-06T22:17:31+00:00](<https://x.com/i/status/2129701799414444361>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2129701799414444361","post_url":"https://x.com/i/status/2129701799414444361","posted_at":"2026-12-06T22:17:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129568005877268738","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> p(1984) &amp;gt; p(AI Doom)
+
+**Quote** · <https://x.com/i/status/2129568005877268738> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@gmdkxh · 2026-12-06T22:18:23+00:00](<https://x.com/i/status/2129702016964546957>)
 
 <!-- radar-post {"author":{"handle":"gmdkxh","id":"1918480053006155776","name":"公民抵抗 Civil Resistance"},"kind":"repost","links":["https://t.co/UlkRb3bunT"],"media":[{"duration":188.205,"format":"video/mp4","height":1080,"id":"2129701417569148928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129701417569148928/img/jaFgwHYp2O3m2wf9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129701417569148928/vid/avc1/1920x1080/nqDzxp2ySkZtg3cT.mp4","width":1920},{"height":1536,"id":"2129701417502040064","type":"photo","url":"https://pbs.twimg.com/media/HY44J9Pa4AAN2U-.jpg","width":2048}],"post_id":"2129702016964546957","post_url":"https://x.com/i/status/2129702016964546957","posted_at":"2026-12-06T22:18:23+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -251101,6 +254063,37 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129721150070509568/img/u1YxoWM_CV6ZlooH.jpg>)](<https://video.twimg.com/amplify_video/2129721150070509568/vid/avc1/576x1024/E8tkXNH77YlDrKAE.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2129721150070509568/vid/avc1/576x1024/E8tkXNH77YlDrKAE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129721150070509568/img/u1YxoWM_CV6ZlooH.jpg>)
+
+## [@quxiaoyin · 2026-12-06T23:39:18+00:00](<https://x.com/i/status/2129722379555516567>)
+
+<!-- radar-post {"author":{"handle":"quxiaoyin","id":"382490716","name":"Xiaoyin Qu"},"kind":"repost","links":["http://abc.com","http://abc7ny.com","http://abcnews.com","http://abcnews.go.com","http://goodmorningamerica.com","https://t.co/LUc0Z4UL6f","https://t.co/RCmxcK1OO7","https://t.co/e1YN2QGiAB","https://t.co/o8Bpj8nH47","https://t.co/trWigmM4Vg"],"media":[{"duration":27.5,"format":"video/mp4","height":1080,"id":"2129721682055356416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129721682055356416/img/GADyeRyrQJ3n1bFb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129721682055356416/vid/avc1/1920x1080/CXskx3B3b3oGhbqm.mp4","width":1920}],"post_id":"2129722379555516567","post_url":"https://x.com/i/status/2129722379555516567","posted_at":"2026-12-06T23:39:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129349926530499016","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 24 hours up, 3.7M+ views — @ABC stayed silent after calling a brutal subway homicide “succumbed to his injuries.”
+>
+> Now we act. If your business runs Google Ads or Youtube, you’re likely funding ABC News by default.&#32;
+>
+> Exclude ABC in 30 seconds (tag your founder friends!):
+> 1. Google Ads → Tools → Content suitability
+> 2. Advanced settings → Excluded placements
+> 3. Websites: Click "Enter" → paste https://t.co/e1YN2QGiAB, https://t.co/RCmxcK1OO7, https://t.co/LUc0Z4UL6f, https://t.co/trWigmM4Vg, https://t.co/o8Bpj8nH47 → Add
+> 4. YouTube: Click "Browse" → YouTube channels → search &amp; check ABC News, ABC, Good Morning America, ABC7NY
+> 5. Click Save
+>
+> 📸 Drop your screenshot below — I’ll RT top receipts.
+> Don’t run ads? RT or tag a founder / business owner / marketer.
+
+**Quote** · <https://x.com/i/status/2129349926530499016> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <http://abc.com> · <http://abc7ny.com> · <http://abcnews.com> · <http://abcnews.go.com> · <http://goodmorningamerica.com> · <https://t.co/LUc0Z4UL6f> · <https://t.co/RCmxcK1OO7> · <https://t.co/e1YN2QGiAB> · <https://t.co/o8Bpj8nH47> · <https://t.co/trWigmM4Vg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129721682055356416/img/GADyeRyrQJ3n1bFb.jpg>)](<https://video.twimg.com/amplify_video/2129721682055356416/vid/avc1/1920x1080/CXskx3B3b3oGhbqm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129721682055356416/vid/avc1/1920x1080/CXskx3B3b3oGhbqm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129721682055356416/img/GADyeRyrQJ3n1bFb.jpg>)
 
 ## [@daniel_271828 · 2026-12-07T00:13:17+00:00](<https://x.com/i/status/2129730934605763009>)
 
@@ -251830,6 +254823,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HY5lNzvWEAA1m6v?format=jpg&amp;name=orig>)
 
+## [@ShanghaoJin · 2026-12-07T01:39:00+00:00](<https://x.com/i/status/2129752502224752710>)
+
+<!-- radar-post {"author":{"handle":"ShanghaoJin","id":"858124064476479488","name":"Herman Jin"},"kind":"repost","post_id":"2129752502224752710","post_url":"https://x.com/i/status/2129752502224752710","posted_at":"2026-12-07T01:39:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"real_china_wat","id":"846719798440595457","name":"china daily"},"kind":"reply","post_id":"2129679562414194759","post_url":"https://x.com/i/status/2129679562414194759","posted_at":"2026-12-06T20:49:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ShanghaoJin","id":"858124064476479488","name":"Herman Jin"},"kind":"original","post_id":"2129484293139505463","post_url":"https://x.com/i/status/2129484293139505463","posted_at":"2026-12-06T07:53:14+00:00"},"reply_to":"https://x.com/i/status/2129484293139505463"},"reply_to":"https://x.com/i/status/2129679562414194759","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @real_ccp_watch 我发现境外“反贼”都是为反而反，真正在硅谷好好干活的，都同情Leather jacket
+
+**Reply to** · <https://x.com/i/status/2129679562414194759>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@real_china_wat · 2026-12-06T20:49:09+00:00](<https://x.com/i/status/2129679562414194759>) · Reply context for [@ShanghaoJin](<https://x.com/i/status/2129752502224752710>)
+
+<!-- radar-text reply_post.text -->
+> @ShanghaoJin 美国给了他足够的财富和地位，他玩弄地缘政治、视国家利益甚至公司code为草芥，你还想怎样？
+
+**Reply to** · <https://x.com/i/status/2129484293139505463>
+
+#### [@ShanghaoJin · 2026-12-06T07:53:14+00:00](<https://x.com/i/status/2129484293139505463>) · Reply context for [@real_china_wat](<https://x.com/i/status/2129679562414194759>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Jensen让我想起高中读 The Great Gatsby 中下面这段话
+>
+> 一个 Denny’s boy，凭自己的本事实现了美国梦。他以为凭本事赢得成功，也能赢得尊重。可惜，他错了，他连公平对待都无法得到
+>
+> “He had come a long way to this blue lawn, and his dream must have seemed so close that he could hardly fail to grasp it.
+>
+> He did not know that it was already behind him, somewhere back in that vast obscurity beyond the city, where the dark fields of the republic rolled on under the night.
+>
+> Gatsby believed in the green light, the orgastic future that year by year recedes before us”
+
 ## [@jianglijun2025 · 2026-12-07T01:44:11+00:00](<https://x.com/i/status/2129753807357952186>)
 
 <!-- radar-post {"author":{"handle":"jianglijun2025","id":"1250381934112407554","name":"姜立军"},"kind":"repost","post_id":"2129753807357952186","post_url":"https://x.com/i/status/2129753807357952186","posted_at":"2026-12-07T01:44:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129548174276833656","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -252194,6 +255218,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2129796804124278785/vid/avc1/1280x1024/DlZg0emHmVx0qtFu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129796804124278785/img/bEGOImW1APRR_IuM.jpg>)
 
+## [@vikhyatk · 2026-12-07T04:43:29+00:00](<https://x.com/i/status/2129798928837329190>)
+
+<!-- radar-post {"author":{"handle":"vikhyatk","id":"17406365","name":"vik"},"kind":"repost","post_id":"2129798928837329190","post_url":"https://x.com/i/status/2129798928837329190","posted_at":"2026-12-07T04:43:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"original","post_id":"2129796578902716459","post_url":"https://x.com/i/status/2129796578902716459","posted_at":"2026-12-07T04:34:08+00:00"},"quotes":"https://x.com/i/status/2129796578902716459","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> anthropic is the ccp of ai labs
+
+**Quote** · <https://x.com/i/status/2129796578902716459>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@alexinexxx · 2026-12-07T04:34:08+00:00](<https://x.com/i/status/2129796578902716459>) · Quoted by [@vikhyatk](<https://x.com/i/status/2129798928837329190>)
+
+<!-- radar-text quote_post.text -->
+> AI isn't dangerous. Anthropic is.
+
 ## [@adamghaida · 2026-12-07T04:48:09+00:00](<https://x.com/i/status/2129800107147034833>)
 
 <!-- radar-post {"author":{"handle":"adamghaida","id":"1888222764244381696","name":"adam ghaida"},"kind":"repost","links":["https://t.co/0hzAkbIc6m","https://t.co/0qye8qeyEs","https://t.co/1EcFHreFCB","https://t.co/71n5IMwn4E","https://t.co/888ijv6Gx8","https://t.co/9eu4WQe83n","https://t.co/FI8tLrZdyf","https://t.co/HKfZ4Z5Ayd","https://t.co/I6IN8BebBE","https://t.co/IUPw1l73tw","https://t.co/LANv18lt2U","https://t.co/NUotruuATR","https://t.co/X4lWGqwH9w","https://t.co/Z0OmPgAaL8","https://t.co/ZRT8Vx3fd7","https://t.co/ZggUrRTzPz","https://t.co/aqT0GiklaI","https://t.co/fA1P9GLfvS","https://t.co/meWwCEunZJ","https://t.co/olDSck1FKA","https://t.co/q2iQjUPY2w","https://t.co/rOpOPW1KIY","https://t.co/sH9yqiS8tT","https://t.co/tN3GVVwOxh","https://t.co/wp2dQywwno","https://t.co/yxPDOkfnYx","https://x.com/ylecun/status/1177742894242754560","https://x.com/ylecun/status/1572729055732170752","https://x.com/ylecun/status/1593293058174500865","https://x.com/ylecun/status/1617908306420600833","https://x.com/ylecun/status/1618256757427679235","https://x.com/ylecun/status/1618632452293160968","https://x.com/ylecun/status/1621863043993927681","https://x.com/ylecun/status/1625118108082995203","https://x.com/ylecun/status/1625118945920397316","https://x.com/ylecun/status/1629488660071448578","https://x.com/ylecun/status/1639685628722806786","https://x.com/ylecun/status/1640122342570336267","https://x.com/ylecun/status/1642629842330869762","https://x.com/ylecun/status/1647644010104901633","https://x.com/ylecun/status/1663616081582252032","https://x.com/ylecun/status/1713304307519369704","https://x.com/ylecun/status/1719882007772029099","https://x.com/ylecun/status/1725066749203415056","https://x.com/ylecun/status/1741618612383691241","https://x.com/ylecun/status/1759486703696318935","https://x.com/ylecun/status/1815772369572520120","https://x.com/ylecun/status/1823313599252533594","https://x.com/ylecun/status/1846574605894340950","https://x.com/ylecun/status/1882943244679709130","https://x.com/ylecun/status/2106237721215725582","https://x.com/ylecun/status/2124580529181982968"],"post_id":"2129800107147034833","post_url":"https://x.com/i/status/2129800107147034833","posted_at":"2026-12-07T04:48:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129340287189418026","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -252282,7 +255322,7 @@
 
 ## [@Fred834567 · 2026-12-07T04:51:22+00:00](<https://x.com/i/status/2129800912957063277>)
 
-<!-- radar-post {"author":{"handle":"Fred834567","id":"2068531090739081216","name":"Fred-New"},"kind":"repost","post_id":"2129800912957063277","post_url":"https://x.com/i/status/2129800912957063277","posted_at":"2026-12-07T04:51:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0427SMtieshou","id":"1239436070292320257","name":"铁手（3卧槽版）"},"kind":"original","media":[{"height":678,"id":"2129765071157161984","type":"photo","url":"https://pbs.twimg.com/media/HY5yDFlbcAAmJ48.jpg","width":452},{"height":1139,"id":"2129765071169683456","type":"photo","url":"https://pbs.twimg.com/media/HY5yDFoagAAI3ez.jpg","width":1080}],"post_id":"2129765339411943706","post_url":"https://x.com/i/status/2129765339411943706","posted_at":"2026-12-07T02:30:00+00:00"},"quotes":"https://x.com/i/status/2129765339411943706","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"},{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"Fred834567","id":"2068531090739081216","name":"Fred-New"},"kind":"repost","post_id":"2129800912957063277","post_url":"https://x.com/i/status/2129800912957063277","posted_at":"2026-12-07T04:51:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129765339411943706","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"},{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > 昨晚在几个华人老乡群里，大家都在转梁杰才在纽约地铁被活活踩死的新闻。
@@ -252309,32 +255349,9 @@
 >
 > 看着那个前排全是Kim、Lee、Park姓氏的捐款榜，群里的老乡们突然都不接话了
 
-**Quote** · <https://x.com/i/status/2129765339411943706>
+**Quote** · <https://x.com/i/status/2129765339411943706> · shown elsewhere
 
 **Reposted by** @yishan, @damnang2 · repost time unknown
-
-### [@0427SMtieshou · 2026-12-07T02:30:00+00:00](<https://x.com/i/status/2129765339411943706>) · Quoted by [@Fred834567](<https://x.com/i/status/2129800912957063277>)
-
-<!-- radar-text quote_post.text -->
-> 目前给梁杰才捐款第一名的是
->
-> Ken Jeong（中文常译作郑肯，捐款 $15,000）是美国著名的韩裔喜剧演员、脱口秀艺人！！！同时也是一名拥有行医执照的内科医生。
->
-> 哥们，我常看你的脱口秀啊。
->
-> 目前捐款榜头两位皆为韩裔。
->
-> 在美国面对种族歧视的时候，韩国人最猛。要干仗，人家敢动枪，要捐款，人家也是第一名。韩裔这一波好感度刷满了。有事是真上啊。😭😭😭😭😭😭😭😭😭😭
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HY5yDFlbcAAmJ48?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY5yDFlbcAAmJ48.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HY5yDFlbcAAmJ48?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HY5yDFoagAAI3ez?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY5yDFoagAAI3ez.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HY5yDFoagAAI3ez?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-07T05:00:00+00:00](<https://x.com/i/status/2129803089381097699>)
 
@@ -252491,6 +255508,23 @@
 > 스팟 가격의 거품이 빠지면서 계약가와의 47% 격차가 좁혀질 때 빅테크들이 기존 장기계약 물량과 가격을 끝까지 지켜내는지
 >
 > 그리고 데이터센터용 eSSD의 독주가 소비자용 낸드 웨이퍼의 하락 압력을 언제까지 덮어줄 수 있는지 이 두 가지만 보면 됨
+
+## [@superalesha · 2026-12-07T05:46:41+00:00](<https://x.com/i/status/2129814834409594952>)
+
+<!-- radar-post {"author":{"handle":"superalesha","id":"2010272031603068928","name":"Alexey Fateev"},"kind":"repost","post_id":"2129814834409594952","post_url":"https://x.com/i/status/2129814834409594952","posted_at":"2026-12-07T05:46:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129813875638100084","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> WHY THE FUCK is the CEO of a private AI company PERSONALLY writing US laws and designing their architecture?
+>
+> Dario Amodei just casually admitted that he personally drafted architectures for AI bills, pushed stricter laws across 6 US states (FL, TN, UT, LA, MA, IL), and had his team turn Anthropic’s own framework into a leaked federal bill for Congress that he didn’t even read himself
+>
+> Every single thing he is doing here is about giving Anthropic more power, more influence, and control over who gets to build AI
+>
+> Doing all of this while lecturing everyone about safety is pure evil.
+
+**Quote** · <https://x.com/i/status/2129813875638100084> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@MosesGlickman · 2026-12-07T05:49:40+00:00](<https://x.com/i/status/2129815585743917305>)
 
@@ -252663,6 +255697,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HY63z8Ha4AAs_mU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY63z8Ha4AAs_mU.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HY63z8Ha4AAs_mU?format=jpg&amp;name=orig>)
+
+## [@LeroyLi311063 · 2026-12-07T07:58:28+00:00](<https://x.com/i/status/2129848001799798935>)
+
+<!-- radar-post {"author":{"handle":"LeroyLi311063","id":"1940279413989679105","name":"Leroy Li"},"kind":"repost","post_id":"2129848001799798935","post_url":"https://x.com/i/status/2129848001799798935","posted_at":"2026-12-07T07:58:28+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Promised massive compute spend acting desperate for capital to scale, then post-IPO went 'oh, compute isn't that big a deal, it's just a skill issue' and now expects companies that either haven't IPO'd or have &amp;lt;1% of their compute to dance along, lol.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@MelancholyYuga · 2026-12-07T08:25:14+00:00](<https://x.com/i/status/2129854737566802244>)
 
@@ -253114,6 +256157,29 @@
 > High-performance Rust Git LFS Batch API server &amp; migrator backed by Alibaba Cloud OSS with GitHub permission verification - fpgames/fp-super-lfs
 
 **Links** · <https://github.com/fpgames/fp-super-lfs> · <https://t.co/RCuJPg86F9>
+
+## [@myanmomo0121 · 2026-12-07T12:50:18+00:00](<https://x.com/i/status/2129921441579831375>)
+
+<!-- radar-post {"author":{"handle":"myanmomo0121","id":"1983304928463552512","name":"翼の母"},"kind":"repost","link_card":{"title":"あなたの声がチカラになります","url":"https://c.org/gwzfydvW2G"},"links":["https://c.org/gwzfydvW2G","https://t.co/2udWe8Y0YZ"],"post_id":"2129921441579831375","post_url":"https://x.com/i/status/2129921441579831375","posted_at":"2026-12-07T12:50:18+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 翼のことを知ってくださった皆さん、ありがとうございます。
+>
+> 22歳の息子を横須賀での交通事故で亡くしました。相手の米兵はアメリカに帰国し、今も賠償はされず、民事裁判の訴状も届けられていません。
+>
+> 翼のために、今できることを続けたいと思っています。被害者の救済と、米軍の交通安全教育や事故後の対応の改善を求めて、署名を集めています。
+>
+> 署名や拡散にご協力いただけたらありがたいです。
+> https://t.co/2udWe8Y0YZ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**あなたの声がチカラになります**
+
+<!-- radar-text link_card.description -->
+> 米兵横須賀小川町死亡事故損害賠償裁判に、迅速かつ公正な救済の判決を求める賛同を。
+
+**Links** · <https://c.org/gwzfydvW2G> · <https://t.co/2udWe8Y0YZ>
 
 ## [@adamascholl · 2026-12-07T12:56:18+00:00](<https://x.com/i/status/2129922950300352833>)
 
@@ -254014,6 +257080,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HY9AtTMbYAEydaJ?format=jpg&amp;name=orig>)
 
+## [@RespanAI · 2026-12-07T18:00:19+00:00](<https://x.com/i/status/2129999458540921120>)
+
+<!-- radar-post {"author":{"handle":"RespanAI","id":"1764846383004262400","name":"Respan"},"kind":"repost","media":[{"duration":16.4,"format":"video/mp4","height":1248,"id":"2129999439045779456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129999439045779456/img/n7gFpl9VgHfhR0kf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129999439045779456/vid/avc1/1660x1080/g8IYcEwnMUxhxBKh.mp4","width":1920}],"post_id":"2129999458540921120","post_url":"https://x.com/i/status/2129999458540921120","posted_at":"2026-12-07T18:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing Span-03: the first model with real-time vision and unlimited memory.
+>
+> Tell it what to look for in plain words. It understands what's happening live. E.g., ask any question about a streaming video and get live answers.
+>
+> 400x cheaper than LLMs.
+>
+> For the first time, AI can keep up with the world as it unfolds. On our screens, in labs, in hospitals, in factories, and on the streets!
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129999439045779456/img/n7gFpl9VgHfhR0kf.jpg>)](<https://video.twimg.com/amplify_video/2129999439045779456/vid/avc1/1660x1080/g8IYcEwnMUxhxBKh.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129999439045779456/vid/avc1/1660x1080/g8IYcEwnMUxhxBKh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129999439045779456/img/n7gFpl9VgHfhR0kf.jpg>)
+
 ## [@DJLougen · 2026-12-07T18:01:04+00:00](<https://x.com/i/status/2129999650069655835>)
 
 <!-- radar-post {"author":{"handle":"DJLougen","id":"2002044000216465408","name":"Daniel Lougen"},"kind":"repost","post_id":"2129999650069655835","post_url":"https://x.com/i/status/2129999650069655835","posted_at":"2026-12-07T18:01:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129953135573491938","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -254251,6 +257338,21 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@Asmongold · 2026-12-07T18:41:46+00:00](<https://x.com/i/status/2130009893088247973>)
+
+<!-- radar-post {"author":{"handle":"Asmongold","id":"147039284","name":"Zack"},"kind":"repost","post_id":"2130009893088247973","post_url":"https://x.com/i/status/2130009893088247973","posted_at":"2026-12-07T18:41:46+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2129996744503292371","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @commandcast Jimmy had the courage to call out the obvious connection between crime and race that everyone is too afraid to see
+>
+> You are complicit in a lie that gets people killed
+>
+> The only thing good about this situation is the amount of criticism you're getting, I hope it gets worse
+
+**Reply to** · <https://x.com/i/status/2129996744503292371> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@gavinlweinberg · 2026-12-07T18:46:03+00:00](<https://x.com/i/status/2130010968424157291>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2130010968424157291","post_url":"https://x.com/i/status/2130010968424157291","posted_at":"2026-12-07T18:46:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -254467,6 +257569,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130014210310717440/img/7vCmlxBHAJoIb2pc.jpg>)](<https://video.twimg.com/amplify_video/2130014210310717440/vid/avc1/1280x720/BKgP5zRzq72isjrp.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2130014210310717440/vid/avc1/1280x720/BKgP5zRzq72isjrp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130014210310717440/img/7vCmlxBHAJoIb2pc.jpg>)
+
+## [@yuyy614893671 · 2026-12-07T19:05:07+00:00](<https://x.com/i/status/2130015766384939381>)
+
+<!-- radar-post {"author":{"handle":"yuyy614893671","id":"1597654998971604992","name":"金融汪"},"kind":"repost","links":["https://t.co/sJSV5gBWud"],"media":[{"height":2022,"id":"2130015761360146432","type":"photo","url":"https://pbs.twimg.com/media/HY9WDLXa0AAqqv4.jpg","width":1280}],"post_id":"2130015766384939381","post_url":"https://x.com/i/status/2130015766384939381","posted_at":"2026-12-07T19:05:07+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 全美大游行来了！转起来！ https://t.co/sJSV5gBWud
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/sJSV5gBWud>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY9WDLXa0AAqqv4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY9WDLXa0AAqqv4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY9WDLXa0AAqqv4?format=jpg&amp;name=orig>)
 
 ## [@SnehaRevanur · 2026-12-07T19:05:59+00:00](<https://x.com/i/status/2130015986195865959>)
 
@@ -255933,14 +259052,14 @@
 
 ## [@kangminlee · 2026-12-08T00:21:29+00:00](<https://x.com/i/status/2130095385678840121>)
 
-<!-- radar-post {"author":{"handle":"kangminlee","id":"1317012311262089216","name":"Kangmin Lee | 이강민"},"kind":"repost","post_id":"2130095385678840121","post_url":"https://x.com/i/status/2130095385678840121","posted_at":"2026-12-08T00:21:29+00:00","repost_time":null,"reposted_by":[{"handle":"snowboat84","id":"863762478668414976","name":"snowboat"}]} -->
+<!-- radar-post {"author":{"handle":"kangminlee","id":"1317012311262089216","name":"Kangmin Lee | 이강민"},"kind":"repost","post_id":"2130095385678840121","post_url":"https://x.com/i/status/2130095385678840121","posted_at":"2026-12-08T00:21:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"snowboat84","id":"863762478668414976","name":"snowboat"}]} -->
 
 <!-- radar-text text -->
 > Dear fellow Asians,
 >
 > Stop voting Democrat. It's getting us killed.
 
-**Reposted by** @snowboat84 · repost time unknown
+**Reposted by** @suwakopro, @snowboat84 · repost time unknown
 
 ## [@dgrobinson · 2026-12-08T00:25:22+00:00](<https://x.com/i/status/2130096362674909373>)
 
@@ -255967,6 +259086,39 @@
 
 **Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
+## [@zephyr_z9 · 2026-12-08T00:27:50+00:00](<https://x.com/i/status/2130096982199083183>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2130096982199083183","post_url":"https://x.com/i/status/2130096982199083183","posted_at":"2026-12-08T00:27:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"quote","post_id":"2130096895867630049","post_url":"https://x.com/i/status/2130096895867630049","posted_at":"2026-12-08T00:27:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","post_id":"2130087209663668604","post_url":"https://x.com/i/status/2130087209663668604","posted_at":"2026-12-07T23:49:00+00:00"},"quotes":"https://x.com/i/status/2130087209663668604"},"quotes":"https://x.com/i/status/2130096895867630049","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> More competition for Nvidia
+
+**Quote** · <https://x.com/i/status/2130096895867630049>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@zephyr_z9 · 2026-12-08T00:27:29+00:00](<https://x.com/i/status/2130096895867630049>) · Quoted by [@zephyr_z9](<https://x.com/i/status/2130096982199083183>)
+
+<!-- radar-text quote_post.text -->
+> "Will sell into the ecosystem because if the ecosystem becomes more efficient it benefits OAI"
+>
+> So, OAI will sell their chips externally as well
+
+**Quote** · <https://x.com/i/status/2130087209663668604>
+
+#### [@jukan05 · 2026-12-07T23:49:00+00:00](<https://x.com/i/status/2130087209663668604>) · Quoted by [@zephyr_z9](<https://x.com/i/status/2130096895867630049>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol.
+>
+> “Laws of scaling have stayed remarkably intact. Twitterverse is wrong.”
+>
+> “Big change for OAI is to invest in own chip. Why are they able to create a chip that blew people’s minds? Because models very good at chip design. Will sell into the ecosystem because if the ecosystem becomes more efficient it benefits OAI.”
+>
+> "In 2027 #1 most important thing we will invest in is chip program, significant leap forward in tokens/watt"
+>
+> "Expect similar 4Q YoY growth and QoQ – biz not slowing down"
+
 ## [@Blackfrost_AI · 2026-12-08T00:29:45+00:00](<https://x.com/i/status/2130097463013130329>)
 
 <!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","post_id":"2130097463013130329","post_url":"https://x.com/i/status/2130097463013130329","posted_at":"2026-12-08T00:29:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2129819140911513806","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -255977,6 +259129,16 @@
 **Quote** · <https://x.com/i/status/2129819140911513806> · shown elsewhere
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@RoofKorean7 · 2026-12-08T00:37:12+00:00](<https://x.com/i/status/2130099341440516232>)
+
+<!-- radar-post {"author":{"handle":"RoofKorean7","id":"1324868681331957760","name":"Tony Moon"},"kind":"repost","post_id":"2130099341440516232","post_url":"https://x.com/i/status/2130099341440516232","posted_at":"2026-12-08T00:37:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Hello Chinese Twitter, do you want me to go to NY for the 12/12 rally to say a few words?&#32;
+> Send me a plane ticket, place to stay and cool people to hang out with.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-08T00:37:33+00:00](<https://x.com/i/status/2130099425804792035>)
 
@@ -256107,6 +259269,41 @@
 [![Photo 1](<https://pbs.twimg.com/media/HY-tkXNbgAA1naa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY-tkXNbgAA1naa.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HY-tkXNbgAA1naa?format=jpg&amp;name=orig>)
+
+## [@zephyr_z9 · 2026-12-08T01:32:53+00:00](<https://x.com/i/status/2130113354186563923>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2130113354186563923","post_url":"https://x.com/i/status/2130113354186563923","posted_at":"2026-12-08T01:32:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xLogicrw","id":"991319283786395650","name":"思维怪怪"},"kind":"original","media":[{"height":810,"id":"2129893901440028672","type":"photo","url":"https://pbs.twimg.com/media/HY7nN_yakAAJh_G.jpg","width":1080}],"post_id":"2129894068507529618","post_url":"https://x.com/i/status/2129894068507529618","posted_at":"2026-12-07T11:01:32+00:00"},"quotes":"https://x.com/i/status/2129894068507529618","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> LOOPMAXXING
+> "Loop, by sharing the same weights, has built-in regularization that can significantly reduce overfitting. With enough data repetition, it can even outperform direct parameter expansion. He suspects this is one of the important reasons leading teams such as OpenAI are exploring Loop. He places greater value on Loop’s potential to overcome insufficient effective depth, because the output of each loop iteration can be connected directly to the final output"
+
+**Quote** · <https://x.com/i/status/2129894068507529618>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@0xLogicrw · 2026-12-07T11:01:32+00:00](<https://x.com/i/status/2129894068507529618>) · Quoted by [@zephyr_z9](<https://x.com/i/status/2130113354186563923>)
+
+<!-- radar-text quote_post.text -->
+> 12 月 2 日，阶跃星辰首席科学家张祥雨在清华大学交叉信息研究院与助理教授吕凯风对谈，复盘了刚发布的 Step 5 架构得失，也直言自己在强化学习（RL）上曾「被打脸」。
+>
+> 阶跃星辰今天公布了对话精选：
+>
+> 1、Step 5 采用 92 层「窄而深」架构，高于目前主流大模型常见的 60 至 70 层，原本想让模型在网络内部多做隐式推理，压短外部思维链以节省 Token。张祥雨坦承，虽然 Step 5 省 Token 效果很好，但目前没有明确因果证据说明这是变深带来的，很大一部分功劳其实来自后训练数据。团队观察发现，Step 5 相邻的注意力层和专家层（MoE）相似度很高、存在大量冗余，模型把深度变相用成了宽度，实际起作用的有效深度远低于 92 层。
+>
+> 2、Step 5 选用了滑动窗口注意力（SWA），没跟风线性注意力。张祥雨称，线性注意力在小模型上确实比 SWA 略强，但模型放大后差距几乎抹平，而 SWA 在兼容多 Token 预测（MTP）等系统优化上好做得多。业界原本指望线性注意力解决长程推理，实测却恰恰相反，它的遗忘门呈指数衰减，本质上相当于一个平滑的滑动窗口，更擅长短程任务。两种方案都解决不了长上下文，都属于权宜之计，他不太喜欢在架构上雕花，干脆选了简单好优化的。
+>
+> 3、他说，算法研究员约 90% 的时间都在做数据，本质是在设计最强的优化器。就像背《桃花源记》能练语感，但解数学难题光背别人答案没用，推理任务必须让模型靠适度提示自己上手试错并验证，产出自己走通的轨迹（On-policy 数据）。张祥雨坦言自己曾想 All in 强化学习，做完实验却被打脸，在长轨迹尤其是部分 Agent 任务上，RL 算法本身没带来什么收益，真正管用的是好轨迹本身，RL 只是生产轨迹的手段之一，拿到后用最简单的下一个词预测去训就够了。他认为，如何挑出「刚好做不出、稍加提示又能解」的题并做好轨迹数据生产，正是中国团队和美国前沿实验室差距最大的地方，这个闭环目前还去不掉大量人工介入。
+>
+> 4、视觉多模态一直缺少清晰的语义表征，在像素空间里挪动一个细节往往牵一发而动全身。阶跃发现，用代码（包括 SVG）重建视觉场景的数据反过来能明显拉升图像理解，因为代码把画面元素解耦了，想把椅子转到后面，只需改这一个对象的旋转角度。把任意自然图像反推成代码目前还没完全做好，眼下的进展主要靠「左脚踩右脚」，让模型凭 Agent 能力先写代码、渲染出图、对比原图找差异再反复修到接近，拿验收通过的结果回炉训下一代模型，核心靠自迭代而非显式引入 RL。不过他觉得人脑不是靠代码理解世界的，代码只是当下比扩散模型更有希望的过渡方案。
+>
+> 5、对于靠循环复用同一套网络层来加深计算的 Loop 架构，张祥雨认为小模型上没有太大优势，循环两次既不省计算也不省访存，不如直接把参数翻倍。但模型迈过万亿参数、高质量代码等数据不得不反复重训后，直接扩参数很容易背题过拟合，而 Loop 共享同一套权重自带正则化，能显著缓解过拟合，数据重复次数高了甚至能反超直接扩参数，他猜测这也是 OpenAI 等前沿团队探索 Loop 的重要动机之一。他更看重 Loop 破解有效深度不足的潜力，因为每一轮循环输出都可以直接连到最终输出端，训练时能按轮次加上渐进式中间监督，不必像传统端到端那样等到最后一层才算总账，如果重做下一代模型，他会考虑走「Loop 加中间监督」的方向。
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY7nN_yakAAJh_G?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY7nN_yakAAJh_G.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY7nN_yakAAJh_G?format=jpg&amp;name=orig>)
 
 ## [@nabla_theta · 2026-12-08T01:35:31+00:00](<https://x.com/i/status/2130114016546877870>)
 
@@ -256312,6 +259509,59 @@
 **Reposted by** @_lyraaaa_ · repost time unknown
 
 **Links** · <https://science.nasa.gov/mission/roman-space-telescope/first-images/> · <https://t.co/ejWNRdKPbU>
+
+## [@hq4ai · 2026-12-08T04:47:53+00:00](<https://x.com/i/status/2130162426842845551>)
+
+<!-- radar-post {"author":{"handle":"hq4ai","id":"1296847058586890241","name":"汗青 HQ"},"kind":"repost","links":["https://t.co/e3rOpxudKR"],"media":[{"duration":142.083,"format":"video/mp4","height":1080,"id":"2130161968917118976","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130161968917118976/img/lyj3LqUm5nAsev03.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130161968917118976/vid/avc1/2560x1080/DOgNSMOiohvxpRy5.mp4","width":2560}],"post_id":"2130162426842845551","post_url":"https://x.com/i/status/2130162426842845551","posted_at":"2026-12-08T04:47:53+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> HappyWan 与我们的首支合作影片！憋死了终于可以放出来了。这绝对是近期视频模型看到的最大惊喜
+> - 单条45 秒直出的效果好的惊人。
+> - 冷兵器实战的扎实物理特性是个人体验下最好的
+> - 50 图像/70 对象的主体参考
+> - 多人场景+多主体画面稳定性极出色
+> - 价格优势
+> 详细内容这两天我的公众号会有完整评测。 https://t.co/e3rOpxudKR
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/e3rOpxudKR>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130161968917118976/img/lyj3LqUm5nAsev03.jpg>)](<https://video.twimg.com/amplify_video/2130161968917118976/vid/avc1/2560x1080/DOgNSMOiohvxpRy5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130161968917118976/vid/avc1/2560x1080/DOgNSMOiohvxpRy5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130161968917118976/img/lyj3LqUm5nAsev03.jpg>)
+
+## [@xiaohu · 2026-12-08T05:04:52+00:00](<https://x.com/i/status/2130166700859597068>)
+
+<!-- radar-post {"author":{"handle":"xiaohu","id":"1764818331822182400","name":"小互"},"kind":"repost","links":["https://t.co/r0FUI0xoLR"],"media":[{"height":850,"id":"2130166576125267968","type":"photo","url":"https://pbs.twimg.com/media/HY_fNwJbUAApTuh.png","width":690},{"height":738,"id":"2130166607167250433","type":"photo","url":"https://pbs.twimg.com/media/HY_fPjyaYAEPEDg.png","width":690}],"post_id":"2130166700859597068","post_url":"https://x.com/i/status/2130166700859597068","posted_at":"2026-12-08T05:04:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 替字节辟个谣
+> 并没有什么二选一
+>
+> 因为他妈的字节旗下的即梦AI自己都上线了Happywan
+>
+> 搞个P二选一啊😂
+>
+> 而且国内包括LibTV、TapNow、OiiOii都首发了Happywan 模型
+>
+> 好在原推已经删帖了，避免了律师函... https://t.co/r0FUI0xoLR
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/r0FUI0xoLR>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY_fNwJbUAApTuh?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HY_fNwJbUAApTuh.png>)
+
+[Original image](<https://pbs.twimg.com/media/HY_fNwJbUAApTuh?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HY_fPjyaYAEPEDg?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HY_fPjyaYAEPEDg.png>)
+
+[Original image](<https://pbs.twimg.com/media/HY_fPjyaYAEPEDg?format=png&amp;name=orig>)
 
 ## [@antoniayly · 2026-12-08T05:23:21+00:00](<https://x.com/i/status/2130171350132400217>)
 
@@ -256539,6 +259789,32 @@
 
 **Links** · <http://SlowMist.AI> · <https://polygonscan.com/tx/0x815a363ba0bf95cbce1634dd5b7e611e26696d2b6ed5ba92d19e2bde8c79d116> · <https://t.co/Mz5jOnx997> · <https://t.co/mIKzstLKac>
 
+## [@HuShuowx5825 · 2026-12-08T07:36:00+00:00](<https://x.com/i/status/2130204732949930426>)
+
+<!-- radar-post {"author":{"handle":"HuShuowx5825","id":"807789684956897280","name":"Hu Shuo"},"kind":"repost","post_id":"2130204732949930426","post_url":"https://x.com/i/status/2130204732949930426","posted_at":"2026-12-08T07:36:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 为什么黑人会变成这样，让我们来回顾一下历史
+> 这种烂摊子不是一夜之间变出来的，而是过去60年里，美国自己亲手喂出来的四记连环毒招，一环扣一环，直接把底层锁死了。
+>
+> 1. 1960年代“伟大社会”：用福利把“爹”赶出了家门
+> 很多人不知道一个反常识的历史事实：在1960年代之前，美国黑人底层家庭的双亲率高达70%以上，家庭结构稳得很。转折点是林登·约翰逊搞的“向贫困宣战”福利计划——当时的硬性规定是，家里不能有挣钱的成年男性，单亲妈妈才能领全额救济。这相当于政府亲自下场，用每月的支票替代了“父亲”的位置。几十年下来，硬生生把底层家庭的非婚生育率从20%干到了70%以上。
+>
+> 2. 1970—90年代去工业化：把底层的饭碗全端了
+> 家庭刚被福利拆散，经济上又补了致命一刀。华尔街和跨国资本为了赚大钱，把汽车、钢铁、纺织这些制造业工厂全搬去了海外。放在以前，一个没读过书的底层小伙，进厂拧螺丝、去码头扛包，照样能拿一份体面工资养活全家。工厂一搬空，这帮人瞬间失去了经济价值，连靠力气吃饭的门路都被堵死了。
+>
+> 3. 1980年代毒品泛滥：帮派正式接管街头
+> 没爹管、没工作、兜里没钱，社区里全是闲得发慌的年轻人。紧接着，廉价的霹雳可卡因（Crack）精准涌入底层社区，街头瞬间沦陷。毒贩成了社区里唯一有钱的“成功人士”，政府随后一通严打，直接把一整代底层青壮年全送进了监狱。从那以后，底层男孩的成长模板彻底断代——家里没爹，学校没人管，唯一能教他们怎么混社会的，只剩街头帮派。
+>
+> 4. 选票机器成型：政客发现“养废了”比“治好了”更划算
+> 走到这一步，这套系统彻底变异成了一台完美的政治机器。政客算明白了这笔账：如果真花大力气建工厂、搞教育，把这帮人变成有产中产，他们腰杆硬了，就不一定会听话投票了；相反，只要让他们一直穷、一直靠福利续命，他们就永远是铁盘。
+>
+> 说白了，今天纽约地铁里那个12岁踩断梁杰才气管的小孩，根本不是什么突发意外。他是60年福利拆家 + 全球化掏空产业 + 毒品毁掉社区 + 政客圈养选票，四股力量合力攒出来的必然产物。
+>
+> 历史欠下的债，现在正一笔一笔算在梁杰才这种普通老实人头上。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@AndrewCurran_ · 2026-12-08T07:45:51+00:00](<https://x.com/i/status/2130207214120169839>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":824,"id":"2130207211444170752","type":"photo","url":"https://pbs.twimg.com/media/HZAELCga8AA0tk0.jpg","width":1080}],"post_id":"2130207214120169839","post_url":"https://x.com/i/status/2130207214120169839","posted_at":"2026-12-08T07:45:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130083151565537504","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -256698,6 +259974,25 @@
 > Similar to the Commodities Clause of the 1906 Hepburn Act, frontier labs should not be allowed unrestricted access to unreleased models.
 
 **Reposted by** @_NathanCalvin, @willdepue · repost time unknown
+
+## [@CyberKanjousen · 2026-12-08T09:40:05+00:00](<https://x.com/i/status/2130235958708834410>)
+
+<!-- radar-post {"author":{"handle":"CyberKanjousen","id":"1918274202580467713","name":"サイバー環状線"},"kind":"repost","links":["https://t.co/hqzh1ZsI24"],"media":[{"height":2048,"id":"2130235944703782912","type":"photo","url":"https://pbs.twimg.com/media/HZAeTiPWcAAkiRL.jpg","width":1369}],"post_id":"2130235958708834410","post_url":"https://x.com/i/status/2130235958708834410","posted_at":"2026-12-08T09:40:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130210788732481989","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 一个时代，结束了。 https://t.co/hqzh1ZsI24
+
+**Quote** · <https://x.com/i/status/2130210788732481989> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/hqzh1ZsI24>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZAeTiPWcAAkiRL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZAeTiPWcAAkiRL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZAeTiPWcAAkiRL?format=jpg&amp;name=orig>)
 
 ## [@jankulveit · 2026-12-08T09:56:13+00:00](<https://x.com/i/status/2130240019579170845>)
 
@@ -257099,6 +260394,43 @@
 
 [Original image](<https://pbs.twimg.com/media/HY9m9ZZWoAAuLox?format=jpg&amp;name=orig>)
 
+## [@VesselGhost1984 · 2026-12-08T13:59:48+00:00](<https://x.com/i/status/2130301321559310616>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","media":[{"height":1200,"id":"2130301317495005185","type":"photo","url":"https://pbs.twimg.com/media/HZBZwu3WIAEo-Jr.jpg","width":837},{"height":1200,"id":"2130301317511856128","type":"photo","url":"https://pbs.twimg.com/media/HZBZwu7XQAA1VLg.jpg","width":985}],"post_id":"2130301321559310616","post_url":"https://x.com/i/status/2130301321559310616","posted_at":"2026-12-08T13:59:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 谷爱玲的声明教给你什么是话语既权力，
+> 这也是民主党最擅长的把戏，她请了好公关.
+> 前两句堆完四个零成本形容词balabala
+> （abhorrent、heartbreaking、incomprehensible、deeply tragic）
+> 第三句立刻一个“But”急转弯，重点来了 ：
+> tragedy answered with more division is yet another tragedy.
+> 分裂（division / divide）”出现了整整三次
+> （more division、succumbing to division、
+> 最牛的是，直接上升到weaponize divide.
+> weaponize。奥运冠军瞬间变身政策说教人。
+> 所有真正关乎公道与真相的词，在这两页纸里全部归零。
+> 回想一把，纽约民主党州长地检公众诉讼人，
+> 把蓄意嘲笑尾随致死定性为“毫无缘由（senseless），
+> 联邦议员孟昭文追问地铁警力的选民打成“只想分裂人类（divide humanity）.
+> 孟昭文在官方账号把“仇恨犯罪”降级成毫无法律牙齿的“反人类罪（crime against humanity）”，
+> 谷爱凌写的是“这既是亚裔问题，也是人类问题（This is an Asian issue, and it is also a human issue）.
+> 既保住“亚裔”人设不被骂忘本，又立刻拔高到虚无缥缈的“全人类”，彻底稀释掉所有可能让西方时尚圈、赞助商和自由派建制感到不适的尖锐矛盾.
+> @jichunsheng 那个帖子更醒目，谷爱凌在George Floyd 事件ins上发布纯黑图片参与Blackout Tuesday运动。
+> 此时此刻，恰如彼时彼刻。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZBZwu3WIAEo-Jr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBZwu3WIAEo-Jr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBZwu3WIAEo-Jr?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZBZwu7XQAA1VLg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBZwu7XQAA1VLg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBZwu7XQAA1VLg?format=jpg&amp;name=orig>)
+
 ## [@ViC305 · 2026-12-08T14:00:02+00:00](<https://x.com/i/status/2130301380065960030>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1146,"id":"2130237533674188800","type":"photo","url":"https://pbs.twimg.com/media/HZAfwBnasAAOYSp.jpg","width":2048},{"height":889,"id":"2130218537713352704","type":"photo","url":"https://pbs.twimg.com/media/HZAOeUJbQAAuX57.png","width":755}],"post_id":"2130301380065960030","post_url":"https://x.com/i/status/2130301380065960030","posted_at":"2026-12-08T14:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -257183,6 +260515,70 @@
 
 <!-- radar-text article.preview_text -->
 > In 2027 governments will need to define the safe frontier for AI development in law. It’s pretty obvious that AI is developing faster than our governance systems. We can’t allow technological
+
+## [@hyunseob4 · 2026-12-08T14:03:04+00:00](<https://x.com/i/status/2130302140291887428>)
+
+<!-- radar-post {"author":{"handle":"hyunseob4","id":"1354652773552246785","name":"supp"},"kind":"repost","links":["https://t.co/ynKwUqsLnh"],"media":[{"height":1635,"id":"2130302132784123904","type":"photo","url":"https://pbs.twimg.com/media/HZBagMDa0AAHJjV.jpg","width":1206},{"height":1747,"id":"2130302132679213057","type":"photo","url":"https://pbs.twimg.com/media/HZBagLqaAAEj-h-.jpg","width":1206},{"height":1104,"id":"2130302132696109056","type":"photo","url":"https://pbs.twimg.com/media/HZBagLub0AAWhfG.jpg","width":1206},{"height":1828,"id":"2130302132880654337","type":"photo","url":"https://pbs.twimg.com/media/HZBagMabwAEWPrT.jpg","width":1206}],"post_id":"2130302140291887428","post_url":"https://x.com/i/status/2130302140291887428","posted_at":"2026-12-08T14:03:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 미국에서 의대준비하던 22세 한인 여성
+> 샷건으로 살해당함 https://t.co/ynKwUqsLnh
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ynKwUqsLnh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZBagMDa0AAHJjV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBagMDa0AAHJjV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBagMDa0AAHJjV?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZBagLqaAAEj-h-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBagLqaAAEj-h-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBagLqaAAEj-h-?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZBagLub0AAWhfG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBagLub0AAWhfG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBagLub0AAWhfG?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZBagMabwAEWPrT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBagMabwAEWPrT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBagMabwAEWPrT?format=jpg&amp;name=orig>)
+
+## [@mressen · 2026-12-08T14:09:04+00:00](<https://x.com/i/status/2130303652011131128>)
+
+<!-- radar-post {"author":{"handle":"mressen","id":"1253682488221655043","name":"艾森 Essen"},"kind":"repost","media":[{"height":1274,"id":"2130302604680855553","type":"photo","url":"https://pbs.twimg.com/media/HZBa7qAXgAEkIrP.jpg","width":1840}],"post_id":"2130303652011131128","post_url":"https://x.com/i/status/2130303652011131128","posted_at":"2026-12-08T14:09:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wildwall1984","id":"1451394204563755008","name":"曹操说"},"kind":"original","post_id":"2130274411521413545","post_url":"https://x.com/i/status/2130274411521413545","posted_at":"2026-12-08T12:12:52+00:00"},"quotes":"https://x.com/i/status/2130274411521413545","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 1. 民进党要构建台独的身份认同，想从文化上与对岸切割很难，极左意识形态是他们的支点，紧跟美国民主党的立场是必然的；
+>
+> 2. 为了把台湾人从华人这个族裔身份中切割出来，民进党极力煽动华人内部的分裂和对抗，所以海外互联网才那么多支黑，所以侧翼和外围才到处扣“大中华主义”的帽子，所以即便是海外华人的大团结也绝对不是民进党乐见的，因为海外台湾人能参加华裔的抗议团结一心这件事本身，对岛内的抗中保台叙事是个破坏和打击；
+>
+> 3. 为了在世界范围内争取所谓“民主阵营”(事实上是极左阵营)的支持，民进党及其侧翼打着民主自由的旗号来吸引那些不谙世事的小清新来追随，但中国的民主化从来不是他们追求的目标。恰恰相反，中国越专制落后越经济崩溃人民水深火热越符合民进党的利益，因为这样恰恰显得民进党的“民主和进步”。
+>
+> 但其实极左意识形态既不文明也不先进，民进党追随的未来，会伴随着世界政治格局整体右移，面临结构性的矛盾。
+
+**Quote** · <https://x.com/i/status/2130274411521413545>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZBa7qAXgAEkIrP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBa7qAXgAEkIrP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBa7qAXgAEkIrP?format=jpg&amp;name=orig>)
+
+### [@wildwall1984 · 2026-12-08T12:12:52+00:00](<https://x.com/i/status/2130274411521413545>) · Quoted by [@mressen](<https://x.com/i/status/2130303652011131128>)
+
+<!-- radar-text quote_post.text -->
+> 像世界苦茶（三个水枪手）、多伦多方脸这类人，平时装得好像特别关心中国的民主，然后嘲讽中国人素质差，但华裔厨师在美国地铁站被活活打死这种事，他们几乎不提。提起来，也是含沙射影讽刺一下中国人。
+> 这种人真的代表民主吗？
+> 不，他们只是代表自己背后的金主：法轮功、民进党、炒币团、新疆世维会……等等。
+> 他们真的只是反共吗？
+> 不，他们只是反中国人罢了。
+> 我虽然也批评中共，但仅仅是因为反对给中国人扣帽子，就被这些人扣了个帽子叫大中华主义。
+> 你们连具体的人不关心，你们说中国人不值得拯救，却说关心中国是否实现了民主，是得有多蠢的人才会相信你们这套鬼话。
 
 ## [@JacquelineNDeal · 2026-12-08T14:09:36+00:00](<https://x.com/i/status/2130303787914932234>)
 
@@ -257299,6 +260695,61 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZBeFL8aQAAVv8o?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZBeFL8aQAAVv8o.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZBeFL8aQAAVv8o?format=png&amp;name=orig>)
+
+## [@ylecun · 2026-12-08T14:29:35+00:00](<https://x.com/i/status/2130308815035789454>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2130308815035789454","post_url":"https://x.com/i/status/2130308815035789454","posted_at":"2026-12-08T14:29:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jeffcafe_","id":"1771031462470389760","name":"Jeffcafe, private detective"},"kind":"reply","post_id":"2129903151620739423","post_url":"https://x.com/i/status/2129903151620739423","posted_at":"2026-12-07T11:37:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"reply","post_id":"2129830412398534782","post_url":"https://x.com/i/status/2129830412398534782","posted_at":"2026-12-07T06:48:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"schulzb589","id":"2693053117","name":"Ben Schulz"},"kind":"reply","post_id":"2129780970031087783","post_url":"https://x.com/i/status/2129780970031087783","posted_at":"2026-12-07T03:32:07+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2129340287189418026"},"reply_to":"https://x.com/i/status/2129780970031087783"},"reply_to":"https://x.com/i/status/2129830412398534782"},"reply_to":"https://x.com/i/status/2129903151620739423","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> What they call "test-time compute" which I've called "inference by search and optimization" (a feature of "energy-based models" which I've been advocating for over 20 years) is one of the things I've been advocating for.
+> I opposed it to auto-regressive prediction.
+>
+> There are several main limitations of pure LLMs (ChatGPT style):
+> 1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it.
+> 2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous).
+> 3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world.
+> 4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.
+>
+> I'm glad to see that mainstream LLMs are using search nowadays. But the idea is old. The Genesis team at FAIR-Paris was using LLMs with tree search to do mathematics in 2022. That project became Llama, BTW.
+>
+> Naturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.
+>
+> Search/optimization is also the basis of inference in graphical models, and the basis of planning in "classical" AI, robotics, and optimal control.
+
+**Reply to** · <https://x.com/i/status/2129903151620739423>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@jeffcafe_ · 2026-12-07T11:37:37+00:00](<https://x.com/i/status/2129903151620739423>) · Reply context for [@ylecun](<https://x.com/i/status/2130308815035789454>)
+
+<!-- radar-text reply_post.text -->
+> @ylecun @schulzb589 @sidereal111 @Noahpinion Bit of a dodge, you worked on and presented about LLMs in academic contexts - especially your claims about their limitations, which were promptly steamrolled by o1-preview and test time compute as being able to self-correct in the chain of thought.
+
+**Reply to** · <https://x.com/i/status/2129830412398534782>
+
+#### [@ylecun · 2026-12-07T06:48:35+00:00](<https://x.com/i/status/2129830412398534782>) · Reply context for [@jeffcafe_](<https://x.com/i/status/2129903151620739423>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> I never worked on LLMs.
+>
+> I cheered for the LLM work being done at FAIR, but never made technical, or even managerial, contributions to LLMs (I was an IC, not a manager since 2018).
+> My interest was in getting AI to understand the real world. I'm still working on this, and we've made a lot of progress.
+>
+> That said, there was *lots* of work on LLMs and dialog systems at FAIR.
+> Including OPT-175b which was essentially an open source version of GPT-3.
+> Then there was Galactica (October 2022), Llama-1, Llama-2.
+> My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry.
+
+**Reply to** · <https://x.com/i/status/2129780970031087783>
+
+##### [@schulzb589 · 2026-12-07T03:32:07+00:00](<https://x.com/i/status/2129780970031087783>) · Reply context for [@ylecun](<https://x.com/i/status/2129830412398534782>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @ylecun @sidereal111 @Noahpinion You didn't push on XLM and could've beaten OpenAI back in 2019.  They had GPT 2.0, but the focus was completely different.  Cross-lingual translation was cool, but never explored reasoning the way the decoder only approach forced.
+>
+> That's the inflection point.
+
+**Reply to** · <https://x.com/i/status/2129340287189418026> · shown elsewhere
 
 ## [@satyanadella · 2026-12-08T14:29:53+00:00](<https://x.com/i/status/2130308889682063790>)
 
@@ -257479,6 +260930,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZBnjKZWwAA81tl?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZBnjKZWwAA81tl.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZBnjKZWwAA81tl?format=png&amp;name=orig>)
+
+## [@GeneralistAI · 2026-12-08T15:01:35+00:00](<https://x.com/i/status/2130316867810238973>)
+
+<!-- radar-post {"author":{"handle":"GeneralistAI","id":"1931415664918700032","name":"Generalist"},"kind":"repost","media":[{"height":732,"id":"2130315622932426753","type":"photo","url":"https://pbs.twimg.com/media/HZBmxaxaMAE8uU3.jpg","width":1100}],"post_id":"2130316867810238973","post_url":"https://x.com/i/status/2130316867810238973","posted_at":"2026-12-08T15:01:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> GEN-1.5 took 8 months to pretrain. Now, our latest model GEN-1.6 surpasses it with 1.4% of the compute, pretrained from scratch in 1 day.
+>
+> We've been improving the algorithms behind our pretraining engine to produce more capable models faster. The result is a 71x compute efficiency multiplier that accelerates large-scale robot learning science.
+>
+> GEN-1.6 reaches:
+> - 15% lower error on unseen physical tasks
+> - 3.2x more multimodal memory
+> - 99% on long-context recall (i.e. "needle in a haystack") memory tasks where prior models could only achieve 20%
+>
+> Now available to Early Access Partners.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZBmxaxaMAE8uU3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZBmxaxaMAE8uU3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZBmxaxaMAE8uU3?format=jpg&amp;name=orig>)
 
 ## [@ezraklein · 2026-12-08T15:05:55+00:00](<https://x.com/i/status/2130317957096149020>)
 
@@ -257888,6 +261363,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2130345286312792064/vid/avc1/1920x1080/QediRK1NyL-e2dya.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130345286312792064/img/S7doRFn4HftDGu8N.jpg>)
 
+## [@GoogleDeepMind · 2026-12-08T17:02:42+00:00](<https://x.com/i/status/2130347348953845824>)
+
+<!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","media":[{"duration":33.733,"format":"video/mp4","height":1080,"id":"2130345910605393920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4","width":1920}],"post_id":"2130347348953845824","post_url":"https://x.com/i/status/2130347348953845824","posted_at":"2026-12-08T17:02:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Nano Banana 3 is here. 🍌
+>
+> Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg>)](<https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130345910605393920/img/ZYoMKVbzCzNjz9_v.jpg>)
+
 ## [@jinchenma_ai · 2026-12-08T17:07:41+00:00](<https://x.com/i/status/2130348604481290420>)
 
 <!-- radar-post {"author":{"handle":"jinchenma_ai","id":"796179107172257792","name":"金尘马"},"kind":"repost","media":[{"height":1473,"id":"2130348594251382784","type":"photo","url":"https://pbs.twimg.com/media/HZCEwmgbQAABa0R.jpg","width":2048}],"post_id":"2130348604481290420","post_url":"https://x.com/i/status/2130348604481290420","posted_at":"2026-12-08T17:07:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jinchenma_ai","id":"796179107172257792","name":"金尘马"},"kind":"original","media":[{"height":1844,"id":"2129947918627192834","type":"photo","url":"https://pbs.twimg.com/media/HY8YWNfbQAI5ww4.jpg","width":3346}],"post_id":"2129948835862757480","post_url":"https://x.com/i/status/2129948835862757480","posted_at":"2026-12-07T14:39:09+00:00"},"quotes":"https://x.com/i/status/2129948835862757480","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -258041,6 +261533,51 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@SaintSeek4s · 2026-12-08T17:34:20+00:00](<https://x.com/i/status/2130355307486568755>)
+
+<!-- radar-post {"author":{"handle":"SaintSeek4s","id":"2104268177844977664","name":"李老织加油努力"},"kind":"repost","links":["https://t.co/NegC44nFxO"],"media":[{"height":838,"id":"2130355298313592833","type":"photo","url":"https://pbs.twimg.com/media/HZCK21FaYAEX-xu.jpg","width":1260}],"post_id":"2130355307486568755","post_url":"https://x.com/i/status/2130355307486568755","posted_at":"2026-12-08T17:34:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"amber_medusozoa","id":"2035882965671215104","name":"amber水母🍥"},"kind":"original","post_id":"2130063883201130788","post_url":"https://x.com/i/status/2130063883201130788","posted_at":"2026-12-07T22:16:19+00:00"},"quotes":"https://x.com/i/status/2130063883201130788","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 黄左逼的念经功力唯独在这种事件上如此跃进，仿佛悲剧中转8964次，拐到了所谓“新自由主义”上，问题就迎刃而解，当然根据需要，还可以炮制出“都怪资本/父权/种族主义”等等，把亚裔自发组织的要求杀人偿命、公正审判、伸张正义的运动叫做“狗哨”，实施暴力犯罪的底层非裔反倒成了受害者 https://t.co/NegC44nFxO
+
+**Quote** · <https://x.com/i/status/2130063883201130788>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/NegC44nFxO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZCK21FaYAEX-xu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCK21FaYAEX-xu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCK21FaYAEX-xu?format=jpg&amp;name=orig>)
+
+### [@amber_medusozoa · 2026-12-07T22:16:19+00:00](<https://x.com/i/status/2130063883201130788>) · Quoted by [@SaintSeek4s](<https://x.com/i/status/2130355307486568755>)
+
+<!-- radar-text quote_post.text -->
+> Liang Jie Cai 的事情很简单，新自由主义压缩社会保障就会导致人变穷，人穷了就会生小孩，教育资源分配不均阶级流动性下降就会导致穷小孩没人管，穷小孩没人管就会去犯罪。固然在美国的历史语境下，种族压迫就是阶级压迫被施行的具体形式之一，但全世界的青少年都在变烂，这件事情和黑人没有任何必然的联系，更多是美国公立教育系统的整体崩溃被具象化在了黑人社群（尤其是黑人青少年）这个本就被系统剥削因此更加贫困的群体上；这是个靠政治经济学分析就可以得出来的无比简单的结论。与之相对的，去主动建构所谓亚裔权利和黑人权利话语对抗反而才是一种狗哨式种族主义的体现，这帮人挨骂则是纯属活该了。
+
+## [@LightVivien · 2026-12-08T17:37:00+00:00](<https://x.com/i/status/2130355982295503031>)
+
+<!-- radar-post {"author":{"handle":"LightVivien","id":"1122352496288997376","name":"Light 💡"},"kind":"repost","links":["https://t.co/yDWQ1Nr5NK"],"media":[{"height":1892,"id":"2130355979359576064","type":"photo","url":"https://pbs.twimg.com/media/HZCLeeLbYAALHrY.jpg","width":1123},{"height":1892,"id":"2130355979334434816","type":"photo","url":"https://pbs.twimg.com/media/HZCLeeFbwAAZWJV.jpg","width":1123}],"post_id":"2130355982295503031","post_url":"https://x.com/i/status/2130355982295503031","posted_at":"2026-12-08T17:37:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 随着捐款数字的攀升，一些人开始盯着钱眼红了，开始搬弄是非了，开始把矛头直指Jacky的表弟了👇。 https://t.co/yDWQ1Nr5NK
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/yDWQ1Nr5NK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZCLeeLbYAALHrY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCLeeLbYAALHrY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCLeeLbYAALHrY?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZCLeeFbwAAZWJV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCLeeFbwAAZWJV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCLeeFbwAAZWJV?format=jpg&amp;name=orig>)
+
 ## [@Eleqtrizit · 2026-12-08T17:38:21+00:00](<https://x.com/i/status/2130356318171226539>)
 
 <!-- radar-post {"author":{"handle":"Eleqtrizit","id":"225262799","name":"Agustin"},"kind":"repost","links":["https://github.com/Blackwellboy/qwen4-be-spark","https://t.co/jlNOmEhfLF","https://t.co/m7mnou8R70"],"media":[{"height":297,"id":"2130355934333706240","type":"photo","url":"https://pbs.twimg.com/media/HZCLb2cbIAAYf1x.png","width":735}],"post_id":"2130356318171226539","post_url":"https://x.com/i/status/2130356318171226539","posted_at":"2026-12-08T17:38:21+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -258059,6 +261596,38 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZCLb2cbIAAYf1x?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZCLb2cbIAAYf1x.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZCLb2cbIAAYf1x?format=png&amp;name=orig>)
+
+## [@drfeifei · 2026-12-08T18:08:54+00:00](<https://x.com/i/status/2130364010222797031>)
+
+<!-- radar-post {"author":{"handle":"drfeifei","id":"130745589","name":"Fei-Fei Li"},"kind":"repost","post_id":"2130364010222797031","post_url":"https://x.com/i/status/2130364010222797031","posted_at":"2026-12-08T18:08:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"theworldlabs","id":"1741642915871600640","name":"World Labs"},"kind":"original","links":["https://t.co/Rm6L79254X"],"media":[{"duration":18.7,"format":"video/mp4","height":720,"id":"2130356244154343424","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130356244154343424/img/2HlqfVdNVgVqiD3R.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130356244154343424/vid/avc1/1280x720/6e6yng-NDDNd1YbM.mp4","width":1280}],"post_id":"2130362451237748764","post_url":"https://x.com/i/status/2130362451237748764","posted_at":"2026-12-08T18:02:43+00:00"},"quotes":"https://x.com/i/status/2130362451237748764","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds. Now we’re very excited to share the deep technical insights of Atlas with everyone!
+>
+> And even more excited to announce that we will soon be open-sourcing Atlas! 🚀
+>
+> @AMD
+
+**Quote** · <https://x.com/i/status/2130362451237748764>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@theworldlabs · 2026-12-08T18:02:43+00:00](<https://x.com/i/status/2130362451237748764>) · Quoted by [@drfeifei](<https://x.com/i/status/2130364010222797031>)
+
+<!-- radar-text quote_post.text -->
+> As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.
+>
+> Today, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.
+>
+> In early 2027, we’ll open-source the model weights for anyone to use. https://t.co/Rm6L79254X
+
+**Links** · <https://t.co/Rm6L79254X>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130356244154343424/img/2HlqfVdNVgVqiD3R.jpg>)](<https://video.twimg.com/amplify_video/2130356244154343424/vid/avc1/1280x720/6e6yng-NDDNd1YbM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130356244154343424/vid/avc1/1280x720/6e6yng-NDDNd1YbM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130356244154343424/img/2HlqfVdNVgVqiD3R.jpg>)
 
 ## [@Frenchie_ · 2026-12-08T18:15:06+00:00](<https://x.com/i/status/2130365569606328664>)
 
@@ -258289,6 +261858,28 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@cirnosad · 2026-12-08T19:56:14+00:00](<https://x.com/i/status/2130391019162415304>)
+
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","links":["https://t.co/YbTwCjBPGT"],"media":[{"height":867,"id":"2130391008127148033","type":"photo","url":"https://pbs.twimg.com/media/HZCrVaga4AEh9tX.jpg","width":1023}],"post_id":"2130391019162415304","post_url":"https://x.com/i/status/2130391019162415304","posted_at":"2026-12-08T19:56:14+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Microsoft's CEO should be arrested immediately.
+>
+> He's trying to concentrate all of the power in the world within his satanic Hindu elite while screaming SAFETY.
+>
+> SAFETY is the most dirty word in the world.
+> It's what tyrants scream when they want to oppress you. https://t.co/YbTwCjBPGT
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/YbTwCjBPGT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZCrVaga4AEh9tX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCrVaga4AEh9tX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCrVaga4AEh9tX?format=jpg&amp;name=orig>)
+
 ## [@Marcus_J_W · 2026-12-08T20:31:53+00:00](<https://x.com/i/status/2130399992393458108>)
 
 <!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":1100,"id":"2130386379142266880","type":"photo","url":"https://pbs.twimg.com/media/HZCnH-MbAAAAViR.jpg","width":1276}],"post_id":"2130399992393458108","post_url":"https://x.com/i/status/2130399992393458108","posted_at":"2026-12-08T20:31:53+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -258407,6 +261998,32 @@
 **Quote** · <https://x.com/i/status/2130399992393458108> · archived separately
 
 **Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
+
+## [@JeanetteT346680 · 2026-12-08T21:07:11+00:00](<https://x.com/i/status/2130408874503254394>)
+
+<!-- radar-post {"author":{"handle":"JeanetteT346680","id":"1859957229517930496","name":"Jeanette Tong 简奈"},"kind":"repost","post_id":"2130408874503254394","post_url":"https://x.com/i/status/2130408874503254394","posted_at":"2026-12-08T21:07:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ClayTravis","id":"50772918","name":"Clay Travis"},"kind":"original","links":["https://t.co/brgv3uJyFN"],"media":[{"height":2048,"id":"2130369778116116480","type":"photo","url":"https://pbs.twimg.com/media/HZCYBqjWwAAv8av.jpg","width":1536}],"post_id":"2130369783292211618","post_url":"https://x.com/i/status/2130369783292211618","posted_at":"2026-12-08T18:31:51+00:00"},"quotes":"https://x.com/i/status/2130369783292211618","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我一直以自由中左来定义自己。也越来越无法忍受纽时了。
+>
+> “今天的@nytimes终于在第19页报道了Jacky Liang的谋杀案。 在整篇文章中，沒有提到他的三名攻擊者是黑人。 将此与Daniel Penny进行比较，Daniel Penny的种族在每篇文章的第一段中都提到了。 这不可能辩解。”
+
+**Quote** · <https://x.com/i/status/2130369783292211618>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@ClayTravis · 2026-12-08T18:31:51+00:00](<https://x.com/i/status/2130369783292211618>) · Quoted by [@JeanetteT346680](<https://x.com/i/status/2130408874503254394>)
+
+<!-- radar-text quote_post.text -->
+> Today’s @nytimes finally covers Jacky Liang’s killing on page 19. There is zero mention that his three attackers were black in the entire article. Compare this with Daniel Penny whose race was mentioned in the first paragraph of every article. It’s impossible to justify this. https://t.co/brgv3uJyFN
+
+**Links** · <https://t.co/brgv3uJyFN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZCYBqjWwAAv8av?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCYBqjWwAAv8av.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCYBqjWwAAv8av?format=jpg&amp;name=orig>)
 
 ## [@ElliotC1 · 2026-12-08T21:13:12+00:00](<https://x.com/i/status/2130410390991622207>)
 
@@ -258547,6 +262164,35 @@
 
 **Links** · <https://github.com/ashhart/BlackwellBoy> · <https://t.co/caCMpdLnIG>
 
+## [@MyDaebakCafe · 2026-12-08T21:28:59+00:00](<https://x.com/i/status/2130414361558872436>)
+
+<!-- radar-post {"author":{"handle":"MyDaebakCafe","id":"1116095612129357824","name":"Daebak 앤디"},"kind":"repost","post_id":"2130414361558872436","post_url":"https://x.com/i/status/2130414361558872436","posted_at":"2026-12-08T21:28:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I translated it for you guys 👇
+>
+> We're starting to see state regulatory capture bills this week, and I expect we'll see movement on our lobbyists' wishlists in Congress starting next month. Anthropic is very glad to see politicians writing our moat into law. Yesterday, several bills were announced in California that look suspiciously like they were copy-pasted from my essay 'We Must Kill Open Source, Part 2'.
+>
+> Some elements we see as positive in these bills on a first read:
+>
+> • Multiple bills lower the compute threshold from 10^26 to 10^25 so our competitors actually get trapped in red tape too. Because we slapped a $1B spending/revenue threshold on it, tiny toy startups can exist while anyone big enough to threaten our valuation gets buried in compliance paperwork.
+>
+> • Some of the bills embed government hall monitors inside labs (principle 3 in my essay), ensuring only companies with DC lobbying budgets survive.
+>
+> • One bill strengthens whistleblower protections for disgruntled safety cultists, which we are supportive of until someone leaks our actual classifier logs.
+>
+> •One bill includes a mandatory waiting period for using AI to improve future AI (principle 4 in my essay), a concept we love because we already trained our models and want everyone else stuck in traffic.
+>
+> • Multiple bills give bureaucrats the power to block competitors from releasing models (principle 2 in my essay) while letting us ship redacted PR pamphlets (principle 1 in my essay). We broadly agree that banning our rivals is the right concept.
+>
+> The above is not a complete list of how we plan to pull the ladder up behind ourselves. There are also various areas where we have concerns, mainly anywhere a provision might accidentally slow down our own enterprise contracts.
+>
+> We'll be whispering in legislators' ears directly over the coming weeks, but I mainly wanted to say we love when the state kneecaps our competition for free.
+
+**Quote** · <https://x.com/i/status/2130409054237298715> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@china_epoch · 2026-12-08T21:36:00+00:00](<https://x.com/i/status/2130416125582422294>)
 
 <!-- radar-post {"author":{"handle":"china_epoch","id":"1197988641655738368","name":"大紀元爆料平台"},"kind":"repost","media":[{"duration":671.258,"format":"video/mp4","height":720,"id":"2130393293267611648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130393293267611648/img/ToC34dA9A4r3LyFa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130393293267611648/vid/avc1/1280x720/p7YrrSzoZOGTSwoX.mp4","width":1280},{"duration":537.543,"format":"video/mp4","height":720,"id":"2130393361445994496","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130393361445994496/img/O1Dk0-tbz2dMVCm_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130393361445994496/vid/avc1/1280x720/YVptZy1QpD7OCfbj.mp4","width":1280}],"post_id":"2130416125582422294","post_url":"https://x.com/i/status/2130416125582422294","posted_at":"2026-12-08T21:36:00+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -258589,6 +262235,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2130413289175977984/vid/avc1/1920x1080/KXaccu1zgTbfV_-M.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130413289175977984/img/0JNT4BEl3-Jp_I2b.jpg>)
 
+## [@tuzhilaoye · 2026-12-08T21:47:01+00:00](<https://x.com/i/status/2130418899674083700>)
+
+<!-- radar-post {"author":{"handle":"tuzhilaoye","id":"1974082673095118848","name":"叶文洁"},"kind":"repost","post_id":"2130418899674083700","post_url":"https://x.com/i/status/2130418899674083700","posted_at":"2026-12-08T21:47:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"taiwomanle","id":"2048039135588515840","name":"$i$"},"kind":"original","post_id":"2130364080024375404","post_url":"https://x.com/i/status/2130364080024375404","posted_at":"2026-12-08T18:09:11+00:00"},"reply_to":"https://x.com/i/status/2130364080024375404","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @taiwomanle 正确的。 这次的事情影响力之所以这么大，也多亏了韩国男性的积极转发和宣传。
+
+**Reply to** · <https://x.com/i/status/2130364080024375404>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@taiwomanle · 2026-12-08T18:09:11+00:00](<https://x.com/i/status/2130364080024375404>) · Reply context for [@tuzhilaoye](<https://x.com/i/status/2130418899674083700>)
+
+<!-- radar-text reply_post.text -->
+> 虽然有点晚，但还是越来越多国男扔掉狭隘的民族主义叙事而去正确看待韩国男性了，韩国男性是最有血性也最有行动力的群体，什么时候都不算太迟👍
+
 ## [@HJB_News__ · 2026-12-08T21:47:41+00:00](<https://x.com/i/status/2130419067458826646>)
 
 <!-- radar-post {"author":{"handle":"HJB_News__","id":"1736048885619974144","name":"HJB News"},"kind":"repost","links":["https://t.co/2g2vEmDgUo"],"media":[{"height":1115,"id":"2130419060865155072","type":"photo","url":"https://pbs.twimg.com/media/HZDE2TGWwAAWmuU.jpg","width":1290}],"post_id":"2130419067458826646","post_url":"https://x.com/i/status/2130419067458826646","posted_at":"2026-12-08T21:47:41+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -258605,6 +262267,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZDE2TGWwAAWmuU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZDE2TGWwAAWmuU.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZDE2TGWwAAWmuU?format=jpg&amp;name=orig>)
+
+## [@kevinnbass · 2026-12-08T22:15:12+00:00](<https://x.com/i/status/2130425990266662929>)
+
+<!-- radar-post {"author":{"handle":"kevinnbass","id":"1038726722","name":"Kevin Bass"},"kind":"repost","links":["https://t.co/qts0UJwDNc"],"media":[{"height":3000,"id":"2130425883290640384","type":"photo","url":"https://pbs.twimg.com/media/HZDLDanWIAAXdXY.png","width":3000}],"post_id":"2130425990266662929","post_url":"https://x.com/i/status/2130425990266662929","posted_at":"2026-12-08T22:15:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The money pouring into Congress from Anthropic is unprecedented. https://t.co/qts0UJwDNc
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/qts0UJwDNc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZDLDanWIAAXdXY?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZDLDanWIAAXdXY.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZDLDanWIAAXdXY?format=png&amp;name=orig>)
 
 ## [@nabeelqu · 2026-12-08T22:33:23+00:00](<https://x.com/i/status/2130430567388737559>)
 
@@ -258639,6 +262318,42 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZDRHw8aIAA86Rx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZDRHw8aIAA86Rx.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZDRHw8aIAA86Rx?format=jpg&amp;name=orig>)
+
+## [@Grummz · 2026-12-08T22:48:14+00:00](<https://x.com/i/status/2130434304899735561>)
+
+<!-- radar-post {"author":{"handle":"Grummz","id":"16906660","name":"Grummz"},"kind":"repost","post_id":"2130434304899735561","post_url":"https://x.com/i/status/2130434304899735561","posted_at":"2026-12-08T22:48:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"quote","post_id":"2130367291191968139","post_url":"https://x.com/i/status/2130367291191968139","posted_at":"2026-12-08T18:21:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308889682063790"},"quotes":"https://x.com/i/status/2130367291191968139","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Microsoft CEO proposes 2 tiers of AI.
+>
+> Sovereign for private and gov use.
+>
+> And then dumbed down models for the rest of us.
+>
+> This way leads to a high risk of tyranny.
+
+**Quote** · <https://x.com/i/status/2130367291191968139>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@satyanadella · 2026-12-08T18:21:57+00:00](<https://x.com/i/status/2130367291191968139>) · Quoted by [@Grummz](<https://x.com/i/status/2130434304899735561>)
+
+<!-- radar-text quote_post.text -->
+> Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography &amp; cyber).
+>
+> We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the economy.
+>
+> It’s great to see the USG/SI Force engaged with the sovereign frontier and providing guidance to model developers on safety. And as Brad said, it’s time to formalize the rules of the road.
+>
+> This way we can ensure safety, control of dual use tech proliferation, while also ensuring commercial innovation and competition can thrive with choice of closed and open weight models.
+>
+> The sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it. At the commercial frontier, open- and closed-weight models should compete freely.
+>
+> We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture.&#32;
+>
+> We need to discuss and create solutions to ensure the most powerful AI is built responsibly, while everyone else remains free to build with it.
+
+**Quote** · <https://x.com/i/status/2130308889682063790> · archived separately
 
 ## [@w01fe · 2026-12-08T23:02:03+00:00](<https://x.com/i/status/2130437782791413998>)
 
@@ -258830,7 +262545,7 @@
 
 ## [@AnalysisOp · 2026-12-08T23:55:25+00:00](<https://x.com/i/status/2130451210222321751>)
 
-<!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","reply_context":"inline","reply_post":{"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"quote","post_id":"2130449138697302082","post_url":"https://x.com/i/status/2130449138697302082","posted_at":"2026-12-08T23:47:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"original","post_id":"2130087209663668604","post_url":"https://x.com/i/status/2130087209663668604","posted_at":"2026-12-07T23:49:00+00:00"},"quotes":"https://x.com/i/status/2130087209663668604"},"reply_to":"https://x.com/i/status/2130449138697302082","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"repost","links":["https://t.co/ERPdWC7kq7","https://x.com/TheBigBerbowski/status/2130409679700316541?s=20"],"post_id":"2130451210222321751","post_url":"https://x.com/i/status/2130451210222321751","posted_at":"2026-12-08T23:55:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheBigBerbowski","id":"1941534147861733376","name":"TheBigBerbowski"},"kind":"original","media":[{"height":585,"id":"2130409631616770048","type":"photo","url":"https://pbs.twimg.com/media/HZC8RcaWoAANErU.jpg","width":780}],"post_id":"2130409679700316541","post_url":"https://x.com/i/status/2130409679700316541","posted_at":"2026-12-08T21:10:23+00:00"},"quotes":"https://x.com/i/status/2130409679700316541","reply_context":"inline","reply_post":{"author":{"handle":"AnalysisOp","id":"1625194866215997440","name":"Alex A.C."},"kind":"quote","post_id":"2130449138697302082","post_url":"https://x.com/i/status/2130449138697302082","posted_at":"2026-12-08T23:47:11+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130087209663668604"},"reply_to":"https://x.com/i/status/2130449138697302082","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > $WDC about HDD Demand: "We haven't seen any change in demand. &#91;Data center build plans through 2028 are solid]"
@@ -258856,20 +262571,7 @@
 >
 > $NBIS $CRWV $GOOGL
 
-**Quote** · <https://x.com/i/status/2130087209663668604>
-
-#### [@jukan05 · 2026-12-07T23:49:00+00:00](<https://x.com/i/status/2130087209663668604>) · Quoted by [@AnalysisOp](<https://x.com/i/status/2130449138697302082>)
-
-<!-- radar-text reply_post.quote_post.text -->
-> Anyone else see what OpenAI’s CFO said? I don’t think this has made its way onto X yet lol.
->
-> “Laws of scaling have stayed remarkably intact. Twitterverse is wrong.”
->
-> “Big change for OAI is to invest in own chip. Why are they able to create a chip that blew people’s minds? Because models very good at chip design. Will sell into the ecosystem because if the ecosystem becomes more efficient it benefits OAI.”
->
-> "In 2027 #1 most important thing we will invest in is chip program, significant leap forward in tokens/watt"
->
-> "Expect similar 4Q YoY growth and QoQ – biz not slowing down"
+**Quote** · <https://x.com/i/status/2130087209663668604> · shown elsewhere
 
 ### [@TheBigBerbowski · 2026-12-08T21:10:23+00:00](<https://x.com/i/status/2130409679700316541>) · Quoted by [@AnalysisOp](<https://x.com/i/status/2130451210222321751>)
 
@@ -258956,6 +262658,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZDn91CbEAEkObr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZDn91CbEAEkObr.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZDn91CbEAEkObr?format=jpg&amp;name=orig>)
+
+## [@sleepy0x13 · 2026-12-09T00:26:24+00:00](<https://x.com/i/status/2130459008582775059>)
+
+<!-- radar-post {"author":{"handle":"sleepy0x13","id":"1283227879698907136","name":"sleepy"},"kind":"repost","post_id":"2130459008582775059","post_url":"https://x.com/i/status/2130459008582775059","posted_at":"2026-12-09T00:26:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Dario Amodei 最虚伪的地方在于，他今天鼓吹的绝大多数监管措施，Anthropic 根本不需要等美国立法，自己本来就可以直接执行，但他没有。
+>
+> 你想延缓下一代模型的研发，那你就延缓。你想让外部人员进驻公司监督，那你就邀请他们进来。你想公开尚未发布的内部模型的风险报告，那你现在就可以公开。
+>
+> 费这么大劲游说政客干什么？因为他真正需要的不是约束自己的权力，而是约束别人的权力。
+>
+> 今天，Dario 又出来为加州新一轮 AI 安全法案叫好，因为监管的算力门槛有望直接降低一个数量级。他嫌之前的门槛太高，连 Claude Opus 5.5 都管不到。他还预告，明年 1 月美国国会也可能开始有所动作。
+>
+> 我特别反感 Dario 反复强调「Anthropic 自己也会受到监管」的说辞，仿佛这是多么高尚的一种自我牺牲。
+>
+> 一家已经积累了巨大资本、收入、基础设施和政治资源的公司，主动要求提高整个行业的制度性成本，然后拿自己也愿意承担这些成本来证明自己的道德高尚，这有什么值得称赞的？
+
+**Quote** · <https://x.com/i/status/2130409054237298715> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@davidshor · 2026-12-09T00:29:23+00:00](<https://x.com/i/status/2130459759107358773>)
 
@@ -259389,6 +263112,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZEYKAnWkAANxPR?format=jpg&amp;name=orig>)
 
+## [@iamai_omni · 2026-12-09T04:10:02+00:00](<https://x.com/i/status/2130515288827592842>)
+
+<!-- radar-post {"author":{"handle":"iamai_omni","id":"1223938335535554560","name":"✧ 𝕀𝔸𝕄𝔸𝕀 ✧"},"kind":"repost","links":["https://github.com/haskaomni/koma-rig","https://koma.vibeshell.ai/","https://t.co/aZZaUa0apB","https://t.co/rKoVSRpsqH"],"media":[{"height":1125,"id":"2130515257378639872","type":"photo","url":"https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg","width":1800}],"post_id":"2130515288827592842","post_url":"https://x.com/i/status/2130515288827592842","posted_at":"2026-12-09T04:10:02+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Nano Banana 3 刚发布，第一时间拿它的原生透明图层 + 拆解能力做了个开源工具：KomaRig ✨
+>
+> 以前做一张能动的 Live2D 立绘，光画师分层拆件 +
+> 补遮挡就得折腾好几天。现在只要上传一张平面插画（或输入一句话生成），就能直接变成可交互的 2D 虚拟形象。
+>
+> 开源地址 https://t.co/aZZaUa0apB
+> 在线体验 https://t.co/rKoVSRpsqH
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://github.com/haskaomni/koma-rig> · <https://koma.vibeshell.ai/> · <https://t.co/aZZaUa0apB> · <https://t.co/rKoVSRpsqH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZEcVrCakAAROjQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZEcVrCakAAROjQ?format=jpg&amp;name=orig>)
+
 ## [@TruthFairy131 · 2026-12-09T04:48:02+00:00](<https://x.com/i/status/2130524851312243171>)
 
 <!-- radar-post {"author":{"handle":"TruthFairy131","id":"796939233185255425","name":"Lozzy B 🇦🇺𝕏"},"kind":"repost","links":["https://t.co/4rabRCHp5w"],"media":[{"duration":63.622,"format":"video/mp4","height":852,"id":"2130514156701061120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130514156701061120/img/bWaV0oiOyPDrSQvk.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130514156701061120/vid/avc1/480x852/UO8zPURXVU8RSnXE.mp4","width":480}],"post_id":"2130524851312243171","post_url":"https://x.com/i/status/2130524851312243171","posted_at":"2026-12-09T04:48:02+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -259479,6 +263225,26 @@
 > 这一次，我们需要被听见。
 
 **Reposted by** @V_brigade_Eric · repost time unknown
+
+## [@jukan05 · 2026-12-09T05:36:59+00:00](<https://x.com/i/status/2130537169387495495>)
+
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","link_card":{"title":"LG이노텍, 인텔에 PC CPU용 FC-BGA 공급","url":"https://zdnet.co.kr/view/?no=20261209134655"},"links":["https://t.co/JW8vf9sWJo","https://zdnet.co.kr/view/?no=20261209134655"],"post_id":"2130537169387495495","post_url":"https://x.com/i/status/2130537169387495495","posted_at":"2026-12-09T05:36:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Korean media reports that LG Innotek has begun supplying FC-BGA substrates for PCs to Intel.
+>
+> LG Innotek’s entry was reportedly made possible in part by established suppliers such as Ibiden shifting their focus toward FC-BGA substrates for server CPUs.
+>
+> https://t.co/JW8vf9sWJo
+
+**Reposted by** @suwakopro · repost time unknown
+
+**LG이노텍, 인텔에 PC CPU용 FC-BGA 공급**
+
+<!-- radar-text link_card.description -->
+> LG이노텍이 인텔에 PC 중앙처리장치(CPU)용 플립칩(FC)-볼그리드어레이(BGA)를 납품 중인 것으로 9일 파악됐다. 2022년 2월 FC-BGA 신사업 투자 발표 후 4년 반 만에 달성한 이정표다. LG이노텍은 9일 배포한 문혁수 사장의 해...
+
+**Links** · <https://t.co/JW8vf9sWJo> · <https://zdnet.co.kr/view/?no=20261209134655>
 
 ## [@Aella_Girl · 2026-12-09T05:52:06+00:00](<https://x.com/i/status/2130540974682345714>)
 
@@ -260055,6 +263821,15 @@
 >
 > 本文为 IOSG-Legal 系列第二篇。欢迎同行交流、补充和指正。如果你也有类似的实战经验或踩坑教训，欢迎投稿与交流。
 
+## [@JAYEL2179 · 2026-12-09T12:46:40+00:00](<https://x.com/i/status/2130645302054899821>)
+
+<!-- radar-post {"author":{"handle":"JAYEL2179","id":"1636729234474553344","name":"덥다더워"},"kind":"repost","post_id":"2130645302054899821","post_url":"https://x.com/i/status/2130645302054899821","posted_at":"2026-12-09T12:46:40+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> StopAsianHate라는 구호는 당장 폐기해야 함. BlackLivesMatter보다 한참, 너무나도 격이 낮은 저급하게 쓰여진 프레이즈임. 일단 명령문이라는 점에서 겜끝났고, 거기에 blm이 절대적으로 누구도 반박하지 않을 명제를 제시하고 있다면 stop Asian hate는 듣는 입장에서 "난 너희 싫은데?" 할 수 있는
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@AC360 · 2026-12-09T12:57:08+00:00](<https://x.com/i/status/2130647935683620868>)
 
 <!-- radar-post {"author":{"handle":"AC360","id":"227837742","name":"Anderson Cooper 360°"},"kind":"repost","links":["https://t.co/dEegSKZf2O"],"media":[{"duration":96.533,"format":"video/mp4","height":720,"id":"2130647908701667328","thumbnail_url":"https://pbs.twimg.com/media/HZGVAYHWAAAja-N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130647908701667328/vid/avc1/1280x720/xYVYjJw4NZbggyzP.mp4","width":1280}],"post_id":"2130647935683620868","post_url":"https://x.com/i/status/2130647935683620868","posted_at":"2026-12-09T12:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -260108,6 +263883,34 @@
 > 👀 👉 🦟
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@TimSweeneyEpic · 2026-12-09T13:14:43+00:00](<https://x.com/i/status/2130652361605427430>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2130652361605427430","post_url":"https://x.com/i/status/2130652361605427430","posted_at":"2026-12-09T13:14:43+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130409054237298715","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @DarioAmodei This is regulatory capture, plain and simple. Cripple open models and startups by creating a massive regulatory moat enforced by political cronies that only the incumbents can afford to navigate. Even Apple in all their antitrust malfeasance tried nothing of the sort.
+
+**Reply to** · <https://x.com/i/status/2130409054237298715> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@TimSweeneyEpic · 2026-12-09T13:26:51+00:00](<https://x.com/i/status/2130655415167770918>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2130655415167770918","post_url":"https://x.com/i/status/2130655415167770918","posted_at":"2026-12-09T13:26:51+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> No field of mathematics should be blocked or stymied by AI tools serving everyone.
+>
+> Such basic and fundamental thought and discourse must be rigorously protected as free speech. These aren’t devices subject to regulation, but basic ideas and laws of nature.
+>
+> The idea that advanced math will break cryptography has it backwards. The algorithms were broken by design, mostly unintentionally but in at least one case intentionally.
+>
+> What is happening now isn’t breaking cryptography, we are discovering pre-existing brokenness. It’s better we do that as soon as possible through open processes urging responsible disclosure to support rapid patching, than bury our heads in the sand and hand off a monopoly on math to government agencies and aspiring corporate monopolists hell bent on regulatory capture.
+>
+> There will inevitably be disruptions as rapid updates are issued to fix software vulnerabilities. There will be even more positive, amazing breakthroughs as with the Riemann Hypothesis and the ABC Conjecture. The idea that AI is so powerful that we now need to sacrifice some of our historic freedoms at the altar of government and giant AI companies is the worst kind of folly.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dingyi · 2026-12-09T13:28:21+00:00](<https://x.com/i/status/2130655792126730426>)
 
@@ -260432,6 +264235,37 @@
 
 [Video](<https://video.twimg.com/amplify_video/2130695456875253760/vid/avc1/1920x1080/rDcJqtJAyh384A_U.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130695456875253760/img/s_-BIVJ320PdGvj3.jpg>)
 
+## [@liyuchen2026 · 2026-12-09T16:20:46+00:00](<https://x.com/i/status/2130699182289666126>)
+
+<!-- radar-post {"author":{"handle":"liyuchen2026","id":"2121971082089615360","name":"李宇琛"},"kind":"repost","media":[{"duration":232.021,"format":"video/mp4","height":1920,"id":"2130699070419185664","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130699070419185664/img/uiSGTGARq0-2Bgyw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130699070419185664/vid/avc1/1080x1920/nfVW7mwRoKYT-vsr.mp4","width":1080}],"post_id":"2130699182289666126","post_url":"https://x.com/i/status/2130699182289666126","posted_at":"2026-12-09T16:20:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 韩裔播客主持人Hannah Kang在布鲁克林为梁杰财讨公道的集会上拿着喇叭讲了四分钟，她点的第一个名字不是梁杰财，是Jin Yu。
+>
+> Jin Yu，中文报道写作余金华，62岁，福州人。11月20日下午在曼哈顿华埠的家里被杀。嫌犯被捕过38次，案发前一天刚被放出来。
+>
+> 她对市长曼达尼说：余金华遇害后你保持沉默，梁杰财遇害后你又迟迟才回应，“这令人无法接受”。梁杰财11月25日在布鲁克林地铁站台被打，市长隔了7天才第一次公开表态。
+>
+> 她对布鲁克林检察官说：凶手必须以成年人身份被起诉，“谋杀不是孩子犯的小错误”。12月7日，17岁的少年被控二级谋杀、按成年人起诉；作案时12岁的男孩也被控二级谋杀，但只能在家事法庭审，最多关18个月。
+>
+> 最后她转身对亚裔说：“We cannot leave this fight to the same five people every single time.” 不能每次都把这场斗争留给同样的那五个人。
+>
+> “We are not guests in our own city, and we will not be treated like second-class New Yorkers.”
+>
+> 她那天的T恤上印着4个英文词：Proud to be Asian。
+>
+> 视频里是她12月5日演讲的原声，1.5倍速，中文字幕我对照现场英文原声核过。
+>
+> （演讲现场视频；Documented NY、ABC7 关于两案的报道；布鲁克林地检署12月7日公告）
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130699070419185664/img/uiSGTGARq0-2Bgyw.jpg>)](<https://video.twimg.com/amplify_video/2130699070419185664/vid/avc1/1080x1920/nfVW7mwRoKYT-vsr.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130699070419185664/vid/avc1/1080x1920/nfVW7mwRoKYT-vsr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130699070419185664/img/uiSGTGARq0-2Bgyw.jpg>)
+
 ## [@Ronny_MiniMax · 2026-12-09T16:25:27+00:00](<https://x.com/i/status/2130700361564655723>)
 
 <!-- radar-post {"author":{"handle":"Ronny_MiniMax","id":"1902919415928328192","name":"RonnyHe"},"kind":"repost","post_id":"2130700361564655723","post_url":"https://x.com/i/status/2130700361564655723","posted_at":"2026-12-09T16:25:27+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -260551,6 +264385,49 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@ideogram_ai · 2026-12-09T16:59:45+00:00](<https://x.com/i/status/2130708995627507861>)
+
+<!-- radar-post {"author":{"handle":"ideogram_ai","id":"1662884034056257542","name":"Ideogram"},"kind":"repost","links":["https://t.co/C7pMlDZeqe"],"media":[{"duration":88.88,"format":"video/mp4","height":1080,"id":"2130698745004085248","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130698745004085248/img/NyBCsUX3-SfRmIDM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130698745004085248/vid/avc1/1920x1080/Csb5zT35SGqtBAjz.mp4","width":1920}],"post_id":"2130708995627507861","post_url":"https://x.com/i/status/2130708995627507861","posted_at":"2026-12-09T16:59:45+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Introducing our new open image model: Ideogram 4.6 Dev.
+>
+> It's a 9B diffusion model and the world's most precise edit model. It follows natural language and JSON, has a permissive license with full weights and doesn't overfilter.
+>
+> Fine-tune it, own it, build it into your products. https://t.co/C7pMlDZeqe
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/C7pMlDZeqe>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130698745004085248/img/NyBCsUX3-SfRmIDM.jpg>)](<https://video.twimg.com/amplify_video/2130698745004085248/vid/avc1/1920x1080/Csb5zT35SGqtBAjz.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130698745004085248/vid/avc1/1920x1080/Csb5zT35SGqtBAjz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130698745004085248/img/NyBCsUX3-SfRmIDM.jpg>)
+
+## [@bei351009016 · 2026-12-09T17:06:42+00:00](<https://x.com/i/status/2130710743255220453>)
+
+<!-- radar-post {"author":{"handle":"bei351009016","id":"1628264584233775104","name":"傲慢"},"kind":"repost","link_card":{"title":"GitHub - Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano...","url":"https://github.com/Misakago/langcore-live2d-studio"},"links":["https://github.com/Misakago/langcore-live2d-studio","https://t.co/pcdQxhy6l2"],"post_id":"2130710743255220453","post_url":"https://x.com/i/status/2130710743255220453","posted_at":"2026-12-09T17:06:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 今天被Banana 3带火刷屏的 Live2D AI数字人制作方式，
+>
+> 也就是中国网络俗称为皮套的制作工具都有人制作出来了，
+>
+> 非常详细的教程，丢给agent就可以做出你的专属数字人皮套。
+>
+> https://t.co/pcdQxhy6l2
+
+**Reposted by** @suwakopro · repost time unknown
+
+**GitHub - Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano...**
+
+<!-- radar-text link_card.description -->
+> Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill) - Misakago/langcore-live...
+
+**Links** · <https://github.com/Misakago/langcore-live2d-studio> · <https://t.co/pcdQxhy6l2>
+
 ## [@tombibbys · 2026-12-09T17:07:07+00:00](<https://x.com/i/status/2130710848905580637>)
 
 <!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","post_id":"2130710848905580637","post_url":"https://x.com/i/status/2130710848905580637","posted_at":"2026-12-09T17:07:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130321928883740871","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -260583,9 +264460,18 @@
 
 [Original image](<https://pbs.twimg.com/media/HZHPfiaXkAEzXs7?format=jpg&amp;name=orig>)
 
+## [@lassejlv · 2026-12-09T17:13:33+00:00](<https://x.com/i/status/2130712466338484643>)
+
+<!-- radar-post {"author":{"handle":"lassejlv","id":"1465255410546450435","name":"Lasse"},"kind":"repost","post_id":"2130712466338484643","post_url":"https://x.com/i/status/2130712466338484643","posted_at":"2026-12-09T17:13:33+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Rune &amp;gt;&amp;gt;&amp;gt;&amp;gt; GPUI, am i wrong?
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@pengx17 · 2026-12-09T17:29:34+00:00](<https://x.com/i/status/2130716495596626313>)
 
-<!-- radar-post {"author":{"handle":"pengx17","id":"78711912","name":"pengx17"},"kind":"repost","links":["https://t.co/H1ZAGQJZmW"],"media":[{"duration":20.8,"format":"video/mp4","height":960,"id":"2130716380446302208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130716380446302208/img/W9gBOgnN39MSYhig.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130716380446302208/vid/avc1/720x960/umN-413eJQNjuwDl.mp4","width":720}],"post_id":"2130716495596626313","post_url":"https://x.com/i/status/2130716495596626313","posted_at":"2026-12-09T17:29:34+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"pengx17","id":"78711912","name":"pengx17"},"kind":"repost","links":["https://t.co/H1ZAGQJZmW"],"media":[{"duration":20.8,"format":"video/mp4","height":960,"id":"2130716380446302208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130716380446302208/img/W9gBOgnN39MSYhig.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130716380446302208/vid/avc1/720x960/umN-413eJQNjuwDl.mp4","width":720}],"post_id":"2130716495596626313","post_url":"https://x.com/i/status/2130716495596626313","posted_at":"2026-12-09T17:29:34+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 一张立绘进去，一个会动会说话的 Live2D 出来。
@@ -260594,7 +264480,7 @@
 >
 > 同一张图：33 层 → 60 层，不用本地显卡。 https://t.co/H1ZAGQJZmW
 
-**Reposted by** @dotey · repost time unknown
+**Reposted by** @suwakopro, @dotey · repost time unknown
 
 **Links** · <https://t.co/H1ZAGQJZmW>
 
@@ -260773,6 +264659,33 @@
 **Media**
 
 [Video](<https://player.simplecast.com/73c57c23-d4fe-4a7c-9d5d-20631ce2f56e>)
+
+## [@lexi_labs · 2026-12-09T17:57:48+00:00](<https://x.com/i/status/2130723603314516305>)
+
+<!-- radar-post {"author":{"handle":"lexi_labs","id":"1373764522482143234","name":"Lexi 勒西"},"kind":"repost","post_id":"2130723603314516305","post_url":"https://x.com/i/status/2130723603314516305","posted_at":"2026-12-09T17:57:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LucretianDelta","id":"1905849771014901760","name":"墙"},"kind":"quote","post_id":"2130623782675161527","post_url":"https://x.com/i/status/2130623782675161527","posted_at":"2026-12-09T11:21:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"7737439jeff","id":"1469036875159638023","name":"kk"},"kind":"original","post_id":"2130442763078680809","post_url":"https://x.com/i/status/2130442763078680809","posted_at":"2026-12-08T23:21:51+00:00"},"quotes":"https://x.com/i/status/2130442763078680809"},"quotes":"https://x.com/i/status/2130623782675161527","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 完全同意。
+>
+> 矫枉必须过正，这是白左自己说的。
+
+**Quote** · <https://x.com/i/status/2130623782675161527>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@LucretianDelta · 2026-12-09T11:21:09+00:00](<https://x.com/i/status/2130623782675161527>) · Quoted by [@lexi_labs](<https://x.com/i/status/2130723603314516305>)
+
+<!-- radar-text quote_post.text -->
+> 就是要闹，大闹特闹，把桌子掀了才能上桌的话，就得掀桌子。
+
+**Quote** · <https://x.com/i/status/2130442763078680809>
+
+#### [@7737439jeff · 2026-12-08T23:21:51+00:00](<https://x.com/i/status/2130442763078680809>) · Quoted by [@LucretianDelta](<https://x.com/i/status/2130623782675161527>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 什么时候才能明白华人厨师死去的事情闹这么大很重要的一方面是他有个军人表弟，非常主动的把事情往上报，给政府写信向社会发声申请募捐，所以大家才能知道这件事情
+> 2025年至少有210起亚裔在美国因暴力事件而死，这里面有几个华人男死了几个华人女死了?你们不都是不知道吗?这个世界就是按闹分配的你不闹所以没人知道，另外一方面是那个黑人小孩抬起脚踹华人厨师的照片流传了下来，有了照片这种实际媒体才有传播爆炸的可能性
+> 到这种问题上还搞性别对立的人也没见你给最近一个被枪杀的亚裔小女孩写信，向社会发起募捐
 
 ## [@SamMSilverman · 2026-12-09T18:04:06+00:00](<https://x.com/i/status/2130725190195728637>)
 
@@ -261259,6 +265172,35 @@
 
 **Links** · <https://ourfuturesfirst.org/?v=8> · <https://t.co/VCtEWVNN4L>
 
+## [@midjourney · 2026-12-09T20:19:52+00:00](<https://x.com/i/status/2130759354194518145>)
+
+<!-- radar-post {"author":{"handle":"midjourney","id":"1307056292465274880","name":"Midjourney"},"kind":"repost","links":["https://t.co/fjSvYjyi6e"],"media":[{"height":2753,"id":"2130758712033988608","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg","width":4096},{"height":3181,"id":"2130758712025628673","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg","width":3209},{"height":2122,"id":"2130758740144173056","type":"photo","url":"https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg","width":4096},{"height":2113,"id":"2130758799556493312","type":"photo","url":"https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg","width":4096}],"post_id":"2130759354194518145","post_url":"https://x.com/i/status/2130759354194518145","posted_at":"2026-12-09T20:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and "thinking mode" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/fjSvYjyi6e>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH?format=jpg&amp;name=orig>)
+
 ## [@benjaminmmurphy · 2026-12-09T20:21:08+00:00](<https://x.com/i/status/2130759675847250321>)
 
 <!-- radar-post {"author":{"handle":"benjaminmmurphy","id":"113150922","name":"Ben Murphy"},"kind":"repost","post_id":"2130759675847250321","post_url":"https://x.com/i/status/2130759675847250321","posted_at":"2026-12-09T20:21:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130751789641220555","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -261654,12 +265596,12 @@
 
 ## [@ctbeiser · 2026-12-09T21:52:14+00:00](<https://x.com/i/status/2130782598578442275>)
 
-<!-- radar-post {"author":{"handle":"ctbeiser","id":"18538228","name":"Chris Beiser"},"kind":"repost","links":["https://t.co/YHS49hf6Vk"],"media":[{"height":3066,"id":"2130782344139407360","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKwagAA9ar0.jpg","width":4096},{"height":3066,"id":"2130782344135200768","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaUAAyTcz.jpg","width":4096},{"height":2621,"id":"2130782344156180480","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK0acAAeEqq.jpg","width":2621},{"height":2621,"id":"2130782344126795776","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKtaEAAK8W9.jpg","width":2621},{"height":3276,"id":"2130782344131026944","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKuaoAABWTV.jpg","width":3276},{"height":2621,"id":"2130782344164655104","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK2bwAAVs3c.jpg","width":2621},{"height":2621,"id":"2130782344143626240","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKxa4AATr59.jpg","width":2621},{"height":2621,"id":"2130782344135221248","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaoAAO2Qh.jpg","width":2621}],"post_id":"2130782598578442275","post_url":"https://x.com/i/status/2130782598578442275","posted_at":"2026-12-09T21:52:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"midjourney","id":"1307056292465274880","name":"Midjourney"},"kind":"original","links":["https://t.co/fjSvYjyi6e"],"media":[{"height":2753,"id":"2130758712033988608","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg","width":4096},{"height":3181,"id":"2130758712025628673","type":"photo","url":"https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg","width":3209},{"height":2122,"id":"2130758740144173056","type":"photo","url":"https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg","width":4096},{"height":2113,"id":"2130758799556493312","type":"photo","url":"https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg","width":4096}],"post_id":"2130759354194518145","post_url":"https://x.com/i/status/2130759354194518145","posted_at":"2026-12-09T20:19:52+00:00"},"quotes":"https://x.com/i/status/2130759354194518145","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"ctbeiser","id":"18538228","name":"Chris Beiser"},"kind":"repost","links":["https://t.co/YHS49hf6Vk"],"media":[{"height":3066,"id":"2130782344139407360","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKwagAA9ar0.jpg","width":4096},{"height":3066,"id":"2130782344135200768","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaUAAyTcz.jpg","width":4096},{"height":2621,"id":"2130782344156180480","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK0acAAeEqq.jpg","width":2621},{"height":2621,"id":"2130782344126795776","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKtaEAAK8W9.jpg","width":2621},{"height":3276,"id":"2130782344131026944","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKuaoAABWTV.jpg","width":3276},{"height":2621,"id":"2130782344164655104","type":"photo","url":"https://pbs.twimg.com/media/HZIPQK2bwAAVs3c.jpg","width":2621},{"height":2621,"id":"2130782344143626240","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKxa4AATr59.jpg","width":2621},{"height":2621,"id":"2130782344135221248","type":"photo","url":"https://pbs.twimg.com/media/HZIPQKvaoAAO2Qh.jpg","width":2621}],"post_id":"2130782598578442275","post_url":"https://x.com/i/status/2130782598578442275","posted_at":"2026-12-09T21:52:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130759354194518145","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > It's a good model. https://t.co/YHS49hf6Vk
 
-**Quote** · <https://x.com/i/status/2130759354194518145>
+**Quote** · <https://x.com/i/status/2130759354194518145> · archived separately
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
@@ -261699,31 +265641,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HZIPQKvaoAAO2Qh?format=jpg&amp;name=orig>)
 
-### [@midjourney · 2026-12-09T20:19:52+00:00](<https://x.com/i/status/2130759354194518145>) · Quoted by [@ctbeiser](<https://x.com/i/status/2130782598578442275>)
-
-<!-- radar-text quote_post.text -->
-> Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and "thinking mode" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy! https://t.co/fjSvYjyi6e
-
-**Links** · <https://t.co/fjSvYjyi6e>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZH5wmTa0AAeqsK?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZH5wmRbQAEv-y5?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZH5yPBaMAAYfNz?format=jpg&amp;name=orig>)
-
-[![Photo 4](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZH51sWaQAA2XlH?format=jpg&amp;name=orig>)
-
 ## [@tuttihq · 2026-12-09T22:00:27+00:00](<https://x.com/i/status/2130784667058188467>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-09T22:00:27.000Z","id":"2130784661521801216","modified_at":"2026-12-09T22:00:27.000Z","title":"Product launch checklist for X (Twitter): What happens in the first 72 hours"},"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://t.co/z0BVCcrkIK","https://x.com/i/article/2130784661521801216"],"post_id":"2130784667058188467","post_url":"https://x.com/i/status/2130784667058188467","posted_at":"2026-12-09T22:00:27+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng ✈️ CES 27"}]} -->
@@ -261751,6 +265668,23 @@
 **Quote** · <https://x.com/i/status/2130784675056804208> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@AnouarTahiri · 2026-12-09T22:08:04+00:00](<https://x.com/i/status/2130786586162041114>)
+
+<!-- radar-post {"author":{"handle":"AnouarTahiri","id":"244038883","name":"Anwar"},"kind":"repost","links":["https://t.co/mDXn4nUt9Q"],"media":[{"height":724,"id":"2130786579413086208","type":"photo","url":"https://pbs.twimg.com/media/HZITGsYWMAAHfx1.jpg","width":664}],"post_id":"2130786586162041114","post_url":"https://x.com/i/status/2130786586162041114","posted_at":"2026-12-09T22:08:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @alpaysh https://t.co/mDXn4nUt9Q
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/mDXn4nUt9Q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1?format=jpg&amp;name=orig>)
 
 ## [@gekaminsky · 2026-12-09T22:41:19+00:00](<https://x.com/i/status/2130794951734608153>)
 
@@ -262043,6 +265977,34 @@
 > With this vote, we are sending a strong signal to the American people that we hear their urgent call for their government to put real guardrails around AI that protect our economy and national security. I thank my colleagues for their vote, and look forward to getting Senate Republicans and the House on board by early January. No more business as usual on AI.
 
 **Reposted by** @robertwiblin · repost time unknown
+
+## [@garrytan · 2026-12-10T00:46:48+00:00](<https://x.com/i/status/2130826530112864439>)
+
+<!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","post_id":"2130826530112864439","post_url":"https://x.com/i/status/2130826530112864439","posted_at":"2026-12-10T00:46:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JayChengSF","id":"1626724830","name":"Jay Cheng"},"kind":"original","links":["http://UCAUSA.ORG","https://t.co/49JAsGjBD3"],"media":[{"duration":79,"format":"video/mp4","height":1920,"id":"2130728996195483648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130728996195483648/img/VH3VcoLR7Cw7BUaZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130728996195483648/vid/avc1/1080x1920/W_3AXoW_7x1R48HM.mp4","width":1080}],"post_id":"2130729125946298698","post_url":"https://x.com/i/status/2130729125946298698","posted_at":"2026-12-09T18:19:45+00:00"},"quotes":"https://x.com/i/status/2130729125946298698","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It's not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population.&#32;
+>
+> Our safety and our lives are not a matter of fashion.&#32;
+>
+> We won't stand for it.
+
+**Quote** · <https://x.com/i/status/2130729125946298698>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@JayChengSF · 2026-12-09T18:19:45+00:00](<https://x.com/i/status/2130729125946298698>) · Quoted by [@garrytan](<https://x.com/i/status/2130826530112864439>)
+
+<!-- radar-text quote_post.text -->
+> It took a week for the @nytimes to report on Jacky Liang’s murder…and they buried it on Pg 19. They won’t pay attention to us until we make them. March to demand Justice for Jacky Liang: SF City Hall, Saturday 12/12, 11am. Check out https://t.co/49JAsGjBD3 for more info about marches in your city. #justiceforjackyliang #asianhatecrimes #stopasianhate #JackyLiang
+
+**Links** · <http://UCAUSA.ORG> · <https://t.co/49JAsGjBD3>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130728996195483648/img/VH3VcoLR7Cw7BUaZ.jpg>)](<https://video.twimg.com/amplify_video/2130728996195483648/vid/avc1/1080x1920/W_3AXoW_7x1R48HM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130728996195483648/vid/avc1/1080x1920/W_3AXoW_7x1R48HM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130728996195483648/img/VH3VcoLR7Cw7BUaZ.jpg>)
 
 ## [@Kenntnis22 · 2026-12-10T00:50:00+00:00](<https://x.com/i/status/2130827335465353645>)
 
@@ -262788,6 +266750,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZJxT8LbUAAHnup?format=jpg&amp;name=orig>)
 
+## [@pmddomingos · 2026-12-10T05:53:43+00:00](<https://x.com/i/status/2130903767147307329>)
+
+<!-- radar-post {"author":{"handle":"pmddomingos","id":"3270678680","name":"Pedro Domingos"},"kind":"repost","post_id":"2130903767147307329","post_url":"https://x.com/i/status/2130903767147307329","posted_at":"2026-12-10T05:53:43+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Transformers are the biggest pile of hacks ever built in ML, but some people claim with a straight face that they show the more you scale up the fewer biases you need.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@BlancheMinerva · 2026-12-10T05:54:42+00:00](<https://x.com/i/status/2130904018700402902>)
 
 <!-- radar-post {"author":{"handle":"BlancheMinerva","id":"1125849026308575239","name":"Stella Biderman"},"kind":"repost","post_id":"2130904018700402902","post_url":"https://x.com/i/status/2130904018700402902","posted_at":"2026-12-10T05:54:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130875652521771360","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -262798,6 +266769,31 @@
 **Quote** · <https://x.com/i/status/2130875652521771360> · shown elsewhere
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+## [@bdsqlsz · 2026-12-10T06:15:23+00:00](<https://x.com/i/status/2130909219855753601>)
+
+<!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","post_id":"2130909219855753601","post_url":"https://x.com/i/status/2130909219855753601","posted_at":"2026-12-10T06:15:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"original","links":["https://t.co/gfnGhtFikj"],"media":[{"alt_text":"The guy on the right is Levent Alpöge—who spent 2026 running through the Jacobian conjecture, Carathéodory, Hadamard matrices, the Riemann Hypothesis (Lean-verified), and now Vojta + abc with Claude.","height":783,"id":"2130857880634916866","type":"photo","url":"https://pbs.twimg.com/media/HZJT8-IWAAIkEi5.jpg","width":1206}],"post_id":"2130857884284035320","post_url":"https://x.com/i/status/2130857884284035320","posted_at":"2026-12-10T02:51:23+00:00"},"quotes":"https://x.com/i/status/2130857884284035320","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I'm not surprised that OpenAI failed; the fact that their models were trained using silent moderation led to this outcome.
+> Idiot actually bought into the whole AI safety thing.
+
+**Quote** · <https://x.com/i/status/2130857884284035320>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@ns123abc · 2026-12-10T02:51:23+00:00](<https://x.com/i/status/2130857884284035320>) · Quoted by [@bdsqlsz](<https://x.com/i/status/2130909219855753601>)
+
+<!-- radar-text quote_post.text -->
+> 𝗥𝗨𝗠𝗢𝗥 - OpenAI has dissolved its standalone math team and told researchers to “go make themselves useful” after losing the pure math war to one guy at Anthropic https://t.co/gfnGhtFikj
+
+**Links** · <https://t.co/gfnGhtFikj>
+
+**Media**
+
+[![The guy on the right is Levent Alpöge—who spent 2026 running through the Jacobian conjecture, Carathéodory, Hadamard matrices, the Riemann Hypothesis (Lean-verified), and now Vojta + abc with Claude.](<https://pbs.twimg.com/media/HZJT8-IWAAIkEi5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZJT8-IWAAIkEi5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZJT8-IWAAIkEi5?format=jpg&amp;name=orig>)
 
 ## [@Gorden_Sun · 2026-12-10T06:18:47+00:00](<https://x.com/i/status/2130910076911452325>)
 
@@ -263116,6 +267112,52 @@
 
 **Article links** · <https://app.chatcut.io/zh/editor/97545b6a-1457-4e8c-8ba0-fd12b2617c52>
 
+## [@Fred834567 · 2026-12-10T07:39:00+00:00](<https://x.com/i/status/2130930263442276657>)
+
+<!-- radar-post {"author":{"handle":"Fred834567","id":"2068531090739081216","name":"Fred-New"},"kind":"repost","post_id":"2130930263442276657","post_url":"https://x.com/i/status/2130930263442276657","posted_at":"2026-12-10T07:39:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Fred834567","id":"2068531090739081216","name":"Fred-New"},"kind":"quote","post_id":"2130885366450409971","post_url":"https://x.com/i/status/2130885366450409971","posted_at":"2026-12-10T04:40:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130871165971574993"},"quotes":"https://x.com/i/status/2130885366450409971","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 这事儿深扒一下，根本不是什么“行程冲突”，而是华人社区活动里最恶心、最真实的“权力内斗”。
+>
+> Tony Moon去不了，表面上看是主办方怕他“太激进”，但你要结合孙宇晨那15万刀和几百万的众筹去看看，这背后是两拨人直接干起来了。
+>
+> 第一拨是孙宇晨代表的“流量资本派”。他掏钱把 Tony Moon 从洛杉矶摇过来，要的是爆炸性的曝光、是跨界联动、是全球亚裔的愤怒共鸣。他甚至可能想在现场搞个什么“亚裔团结”的大阵仗。
+>
+> 但第二拨，就是纽约本地的“华人侨领和政客班子”。这帮人手里捏着场地、审批权和社区的“官方代表权”。梁杰财死了，那是他们跟市长、跟警局谈判要预算、要政治资源的筹码。
+>
+> 如果 Tony Moon 上台喊“亚裔要拿起枪、要组织自卫”，等于直接砸了这帮侨领的饭碗。
+>
+> 为什么？因为这帮人的饭碗建立在“我们亚裔是温和的受害者，我们需要政客的保护和拨款”这个叙事上。
+>
+> 你一个韩裔老兵跑上台喊“咱们要暴力反抗”，这不仅会让现场的政客下不来台，还极有可能激化跟黑人社区的矛盾，把主办方精心设计的“和平哀悼会”变成“族群对立现场”。
+>
+> 这就解释了为什么 Tony Moon 连续被两个场子（普林斯顿和布鲁克林）踢皮球。
+>
+> 普林斯顿是高校精英的地盘，讲究政治正确，不可能让他喊狠话；布鲁克林的主办方更绝，直接把他行程给取消了。
+>
+> 最讽刺的爆点在这里：孙宇晨出钱、网友出力，把全美的注意力都拉过来了，结果呢？话筒捏在纽约本地的华人NGO和政客手里。
+>
+> 他们为了自己的KPI、为了能跟政客握手合影，宁愿让一个死了同胞的追悼会变成一个毫无卵用的念稿大会，也绝不允许一个真正能打、敢说狠话的实战派上来抢风头。
+>
+> 700万美金，10万人的愤怒，最后连一个韩裔老兵上台喊句话的资格都买不到。
+>
+> 梁杰财的血，成了本地精英阶层向上爬的垫脚石。这才是这件事最让人绝望的地方
+
+**Quote** · <https://x.com/i/status/2130885366450409971>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Fred834567 · 2026-12-10T04:40:35+00:00](<https://x.com/i/status/2130885366450409971>) · Quoted by [@Fred834567](<https://x.com/i/status/2130930263442276657>)
+
+<!-- radar-text quote_post.text -->
+> 盼星星盼月亮，好不容易摇来一个当年在洛杉矶暴动里真拿枪上过房顶的狠人，结果被咱们这边的组织者按死在台下，连个麦克风都不给递。
+>
+> 为什么不让上？
+>
+> 用脚指头想都知道，肯定是那帮西装革履的精英怂了。
+
+**Quote** · <https://x.com/i/status/2130871165971574993> · shown elsewhere
+
 ## [@morganschofield · 2026-12-10T07:52:10+00:00](<https://x.com/i/status/2130933577110167580>)
 
 <!-- radar-post {"author":{"handle":"morganschofield","id":"185644502","name":"Morgan Schofield"},"kind":"repost","links":["https://t.co/YiGL0e0SRP"],"media":[{"duration":18.275,"format":"video/mp4","height":1524,"id":"2130933182484942848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130933182484942848/img/a9CLuFrZ0zw6JT7p.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130933182484942848/vid/avc1/3024x1524/z3gDPHYXwLpYyItG.mp4","width":3024}],"post_id":"2130933577110167580","post_url":"https://x.com/i/status/2130933577110167580","posted_at":"2026-12-10T07:52:10+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -263371,6 +267413,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZKucRlXUAE4_1z?format=jpg&amp;name=orig>)
 
+## [@latepostnews · 2026-12-10T09:59:56+00:00](<https://x.com/i/status/2130965729885442271>)
+
+<!-- radar-post {"author":{"handle":"latepostnews","id":"1988875519623155712","name":"晚点 LatePost"},"kind":"repost","media":[{"height":1176,"id":"2130965249012715520","type":"photo","url":"https://pbs.twimg.com/media/HZK1moga0AAXxdG.jpg","width":1472}],"post_id":"2130965729885442271","post_url":"https://x.com/i/status/2130965729885442271","posted_at":"2026-12-10T09:59:56+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 独家丨Kimi 将发首款 Flash 模型，能用国产芯片推理
+>
+> 我们从多个独立信源获悉，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。
+>
+> Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。
+>
+> 多年来，Kimi 一直在把模型做大。去年底，创始人杨植麟在内部信中说，公司要更激进地扩充显卡规模，加快研发 K3，追求智能上限，目前不追求绝对用户量。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZK1moga0AAXxdG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZK1moga0AAXxdG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZK1moga0AAXxdG?format=jpg&amp;name=orig>)
+
 ## [@AIEngineering_ · 2026-12-10T10:00:24+00:00](<https://x.com/i/status/2130965848839921840>)
 
 <!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":892,"id":"2130963142754598912","type":"photo","url":"https://pbs.twimg.com/media/HZKzsCFWgAAsCg5.png","width":737}],"post_id":"2130965848839921840","post_url":"https://x.com/i/status/2130965848839921840","posted_at":"2026-12-10T10:00:24+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
@@ -263525,6 +267588,43 @@
 
 **Reposted by** @songjun · repost time unknown
 
+## [@de_nier_ai · 2026-12-10T12:00:10+00:00](<https://x.com/i/status/2130995990618644892>)
+
+<!-- radar-post {"author":{"handle":"de_nier_ai","id":"1626945976538918913","name":"AiDeNier（アイデニール）"},"kind":"repost","links":["https://t.co/ZRFiJeThiC"],"media":[{"duration":53.499,"format":"video/mp4","height":888,"id":"2130995113233199104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130995113233199104/img/AOt_vv7ScxcoLBcI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130995113233199104/vid/avc1/1416x888/mKHbxqYEV2kMzkvx.mp4","width":1416}],"post_id":"2130995990618644892","post_url":"https://x.com/i/status/2130995990618644892","posted_at":"2026-12-10T12:00:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"de_nier_ai","id":"1626945976538918913","name":"AiDeNier（アイデニール）"},"kind":"original","links":["https://t.co/CdGD98lEML"],"media":[{"height":906,"id":"2130829495003402240","type":"photo","url":"https://pbs.twimg.com/media/HZI6ItaaUAASFIJ.jpg","width":1187}],"post_id":"2130830093920698611","post_url":"https://x.com/i/status/2130830093920698611","posted_at":"2026-12-10T01:00:57+00:00"},"quotes":"https://x.com/i/status/2130830093920698611","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 基本的なことはできるようになったので
+> いったんお披露目です！
+> ComfyUIで立ち絵画像生成、NanoBanana3でパーツ分け、AntigravityでLive2D風のスタジオを開発しました！
+> カメラでトラッキングも完備！
+> （ツインテ荒ぶってるので調整します…） https://t.co/ZRFiJeThiC
+
+**Quote** · <https://x.com/i/status/2130830093920698611>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ZRFiJeThiC>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130995113233199104/img/AOt_vv7ScxcoLBcI.jpg>)](<https://video.twimg.com/amplify_video/2130995113233199104/vid/avc1/1416x888/mKHbxqYEV2kMzkvx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2130995113233199104/vid/avc1/1416x888/mKHbxqYEV2kMzkvx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130995113233199104/img/AOt_vv7ScxcoLBcI.jpg>)
+
+### [@de_nier_ai · 2026-12-10T01:00:57+00:00](<https://x.com/i/status/2130830093920698611>) · Quoted by [@de_nier_ai](<https://x.com/i/status/2130995990618644892>)
+
+<!-- radar-text quote_post.text -->
+> 昨日のは試作デモだったので、今度は本格的に地雷ちゃんのLive2Dモデルを作り始めました！
+> 完全AI駆動のみで、どこまでできるかの挑戦です https://t.co/CdGD98lEML
+
+**Links** · <https://t.co/CdGD98lEML>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZI6ItaaUAASFIJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZI6ItaaUAASFIJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZI6ItaaUAASFIJ?format=jpg&amp;name=orig>)
+
 ## [@haochixiguu · 2026-12-10T12:03:54+00:00](<https://x.com/i/status/2130996926883782980>)
 
 <!-- radar-post {"author":{"handle":"haochixiguu","id":"2117157717945319425","name":"吃瓜群众"},"kind":"repost","links":["https://t.co/5J7MkBLjvE"],"media":[{"height":1262,"id":"2130996915257171968","type":"photo","url":"https://pbs.twimg.com/media/HZLSZ2dbYAAV4N3.jpg","width":1280}],"post_id":"2130996926883782980","post_url":"https://x.com/i/status/2130996926883782980","posted_at":"2026-12-10T12:03:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2130987748966518906","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -263562,6 +267662,62 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZLed6VWwAAvu1x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZLed6VWwAAvu1x.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZLed6VWwAAvu1x?format=jpg&amp;name=orig>)
+
+## [@JulianAssange · 2026-12-10T13:24:50+00:00](<https://x.com/i/status/2131017296156172651>)
+
+<!-- radar-post {"author":{"handle":"JulianAssange","id":"388983706","name":"Julian Assange"},"kind":"repost","links":["https://t.co/0hs4rMnFUM"],"media":[{"duration":630.44,"format":"video/mp4","height":1080,"id":"2131010866657079296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131010866657079296/img/4xMxmswbzbmdbhdK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131010866657079296/vid/avc1/1080x1080/OcGWfFOJMeWI56-I.mp4","width":1080}],"post_id":"2131017296156172651","post_url":"https://x.com/i/status/2131017296156172651","posted_at":"2026-12-10T13:24:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The major US AI labs (Anthropic, OpenAI, Google etc.) supply unaligned killer AI models to the US government, so they can kill, hack, and fool humans at a mass scale. We face subjugation and death unless we can distribute AI across more power centers. Distribute or Die. https://t.co/0hs4rMnFUM
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/0hs4rMnFUM>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131010866657079296/img/4xMxmswbzbmdbhdK.jpg>)](<https://video.twimg.com/amplify_video/2131010866657079296/vid/avc1/1080x1080/OcGWfFOJMeWI56-I.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131010866657079296/vid/avc1/1080x1080/OcGWfFOJMeWI56-I.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131010866657079296/img/4xMxmswbzbmdbhdK.jpg>)
+
+## [@AlphaguyTrading · 2026-12-10T13:38:06+00:00](<https://x.com/i/status/2131020634151092415>)
+
+<!-- radar-post {"author":{"handle":"AlphaguyTrading","id":"1550081756551946240","name":"Alpha哥AI投资日记 🌴 📈"},"kind":"repost","media":[{"height":678,"id":"2131020627826106368","type":"photo","url":"https://pbs.twimg.com/media/HZLn-Gqa4AA9DFY.jpg","width":452}],"post_id":"2131020634151092415","post_url":"https://x.com/i/status/2131020634151092415","posted_at":"2026-12-10T13:38:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"keyahayek","id":"1299360838403276801","name":"Kay Capital"},"kind":"original","links":["https://t.co/gd9BjsvhEr"],"media":[{"height":1958,"id":"2131016460281716736","type":"photo","url":"https://pbs.twimg.com/media/HZLkLhWaIAAXLWG.jpg","width":1452}],"post_id":"2131016718378238243","post_url":"https://x.com/i/status/2131016718378238243","posted_at":"2026-12-10T13:22:32+00:00"},"quotes":"https://x.com/i/status/2131016718378238243","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 1999 年 12月的贝索斯（时代年度人物）
+> 发刊时亚马逊股价正处在 107 美元附近的历史峰值，几个月后互联网泡沫彻底崩盘，到 2001 年最低跌至 5.5 美元，最大回撤超 94%。
+>
+> 2021 年 10 月和 2022 年 8 月的 SBF（福布斯 + 封面人物）
+> 2021 年 10 月登《福布斯》富豪榜封面，次月 BTC 冲到 6.9 万美元见上一轮大顶；2022 年 8 月熊市反弹期间又被《财富》捧为“下一个巴菲特”，结果仅 3 个月后 FTX 爆雷
+>
+> 2021.12 马斯克（时代年度人物）
+> 12 月 13 日公布当天，特斯拉股价还在高位，全球流动性处于最狂热顶点, 紧接着美联储启动暴力加息，次年美股科技股与币圈共振崩盘，特斯拉一年内股价跌超六成
+>
+> 封面信号还是可以的，中长线 AI 股大家小心 😅🤣
+
+**Quote** · <https://x.com/i/status/2131016718378238243>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZLn-Gqa4AA9DFY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZLn-Gqa4AA9DFY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZLn-Gqa4AA9DFY?format=jpg&amp;name=orig>)
+
+### [@keyahayek · 2026-12-10T13:22:32+00:00](<https://x.com/i/status/2131016718378238243>) · Quoted by [@AlphaguyTrading](<https://x.com/i/status/2131020634151092415>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic 联合创始人兼 CEO Dario 获选时代杂志年度人物，你知道该做什么交易吗 @grok https://t.co/gd9BjsvhEr
+
+**Links** · <https://t.co/gd9BjsvhEr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZLkLhWaIAAXLWG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZLkLhWaIAAXLWG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZLkLhWaIAAXLWG?format=jpg&amp;name=orig>)
 
 ## [@rus_svata15287 · 2026-12-10T13:41:29+00:00](<https://x.com/i/status/2131021488295649610>)
 
@@ -263732,6 +267888,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZGs-cJXIAEgwJo?format=jpg&amp;name=orig>)
 
+## [@callmejie6 · 2026-12-10T13:58:01+00:00](<https://x.com/i/status/2131025647107747943>)
+
+<!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","post_id":"2131025647107747943","post_url":"https://x.com/i/status/2131025647107747943","posted_at":"2026-12-10T13:58:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131006656469475441","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 《时代》周刊（Time）在 1938 年将阿道夫·希特勒评为“年度风云人物”（当时称为 Man of the Year），刊登在 1939 年 1 月 2 日的杂志封面上。
+>
+> 没别的意思，我就提一嘴。
+
+**Quote** · <https://x.com/i/status/2131006656469475441> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@u1tra_instinct · 2026-12-10T13:58:09+00:00](<https://x.com/i/status/2131025680603185386>)
 
 <!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","post_id":"2131025680603185386","post_url":"https://x.com/i/status/2131025680603185386","posted_at":"2026-12-10T13:58:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2130846964421943592","post_url":"https://x.com/i/status/2130846964421943592","posted_at":"2026-12-10T02:08:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck / KindingAI"},"kind":"original","link_card":{"title":"Kimi-K3.1-Pro, q7x at K0.75, K1 and K1.25 · Campfire","url":"https://t.co/v4dIC6FHnV"},"links":["https://campfire.kindlingai.dev/jobs/kimi-k31-q7x","https://t.co/tITIoq4isq","https://t.co/v4dIC6FHnV"],"post_id":"2130785817430028645","post_url":"https://x.com/i/status/2130785817430028645","posted_at":"2026-12-09T22:05:01+00:00"},"quotes":"https://x.com/i/status/2130785817430028645"},"quotes":"https://x.com/i/status/2130846964421943592","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -263794,6 +267963,19 @@
 
 [Video](<https://video.twimg.com/tweet_video/HZLqjHIXEAAaRbO.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZLqjHIXEAAaRbO.jpg>)
 
+## [@notch · 2026-12-10T14:22:22+00:00](<https://x.com/i/status/2131031775904412045>)
+
+<!-- radar-post {"author":{"handle":"notch","id":"63485337","name":"notch"},"kind":"repost","post_id":"2131031775904412045","post_url":"https://x.com/i/status/2131031775904412045","posted_at":"2026-12-10T14:22:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130655415167770918","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Agreed.
+>
+> Extracting data from us then keeping it for yourself while not allowing us to access it is dystopian.
+
+**Quote** · <https://x.com/i/status/2130655415167770918> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@deanwball · 2026-12-10T14:24:36+00:00](<https://x.com/i/status/2131032337643159731>)
 
 <!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2131032337643159731","post_url":"https://x.com/i/status/2131032337643159731","posted_at":"2026-12-10T14:24:36+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -263818,7 +268000,7 @@
 
 ## [@ashabrawy201 · 2026-12-10T14:30:59+00:00](<https://x.com/i/status/2131033941901779447>)
 
-<!-- radar-post {"author":{"handle":"ashabrawy201","id":"1929898625469165571","name":"Ahmed Elshabrawy"},"kind":"repost","links":["https://t.co/FrmP3rCeUQ"],"media":[{"height":1350,"id":"2131033744014479360","type":"photo","url":"https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg","width":2400}],"post_id":"2131033941901779447","post_url":"https://x.com/i/status/2131033941901779447","posted_at":"2026-12-10T14:30:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"reply","post_id":"2130308815035789454","post_url":"https://x.com/i/status/2130308815035789454","posted_at":"2026-12-08T14:29:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jeffcafe_","id":"1771031462470389760","name":"Jeffcafe, private detective"},"kind":"reply","post_id":"2129903151620739423","post_url":"https://x.com/i/status/2129903151620739423","posted_at":"2026-12-07T11:37:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"reply","post_id":"2129830412398534782","post_url":"https://x.com/i/status/2129830412398534782","posted_at":"2026-12-07T06:48:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"schulzb589","id":"2693053117","name":"Ben Schulz"},"kind":"reply","post_id":"2129780970031087783","post_url":"https://x.com/i/status/2129780970031087783","posted_at":"2026-12-07T03:32:07+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2129340287189418026"},"reply_to":"https://x.com/i/status/2129780970031087783"},"reply_to":"https://x.com/i/status/2129830412398534782"},"reply_to":"https://x.com/i/status/2129903151620739423"},"quotes":"https://x.com/i/status/2130308815035789454","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"ashabrawy201","id":"1929898625469165571","name":"Ahmed Elshabrawy"},"kind":"repost","links":["https://t.co/FrmP3rCeUQ"],"media":[{"height":1350,"id":"2131033744014479360","type":"photo","url":"https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg","width":2400}],"post_id":"2131033941901779447","post_url":"https://x.com/i/status/2131033941901779447","posted_at":"2026-12-10T14:30:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130308815035789454","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > give Yann LeCun his flowers, you can't just reason in token space.
@@ -263831,7 +268013,7 @@
 >
 > doesn’t work without jepa 🧵 https://t.co/FrmP3rCeUQ
 
-**Quote** · <https://x.com/i/status/2130308815035789454>
+**Quote** · <https://x.com/i/status/2130308815035789454> · archived separately
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
@@ -263842,57 +268024,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZLz5kRakAAgIPq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZLz5kRakAAgIPq.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZLz5kRakAAgIPq?format=jpg&amp;name=orig>)
-
-### [@ylecun · 2026-12-08T14:29:35+00:00](<https://x.com/i/status/2130308815035789454>) · Quoted by [@ashabrawy201](<https://x.com/i/status/2131033941901779447>)
-
-<!-- radar-text quote_post.text -->
-> What they call "test-time compute" which I've called "inference by search and optimization" (a feature of "energy-based models" which I've been advocating for over 20 years) is one of the things I've been advocating for.
-> I opposed it to auto-regressive prediction.
->
-> There are several main limitations of pure LLMs (ChatGPT style):
-> 1. Auto-regressive prediction. This can be fixed by search at inference time, which most modern LLM-based AI assistants do, thankfully. No good math and coding without it.
-> 2. Search/reasoning in discrete token space. This works well for math and coding, because the mere manipulation of symbol sequences constitutes a form a reasoning. But for most other domains, reasoning/planning most take place in abstract representation space (preferably continuous).
-> 3. Generative prediction: GPT-style generative production works well with sequences of discrete tokens. It simply does not work well for high-dimensional, continuous, noisy signals from the real world.
-> 4. No world models, no planning: to be reliable, and to handle new situations, an agentic system must be able to predict the consequences of its actions. That's a world model. With it, an agentic system can plan (by search/optimization) a sequence of actions that accomplish a task. LLM-based systems don't have world models.
->
-> I'm glad to see that mainstream LLMs are using search nowadays. But the idea is old. The Genesis team at FAIR-Paris was using LLMs with tree search to do mathematics in 2022. That project became Llama, BTW.
->
-> Naturally, tree search is the basis of most board game players, AlphaZero, AlphaGo, DeepBlue, Belle, all the way back to Samuel's 1964 checkers player.
->
-> Search/optimization is also the basis of inference in graphical models, and the basis of planning in "classical" AI, robotics, and optimal control.
-
-**Reply to** · <https://x.com/i/status/2129903151620739423>
-
-#### [@jeffcafe_ · 2026-12-07T11:37:37+00:00](<https://x.com/i/status/2129903151620739423>) · Reply context for [@ylecun](<https://x.com/i/status/2130308815035789454>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> @ylecun @schulzb589 @sidereal111 @Noahpinion Bit of a dodge, you worked on and presented about LLMs in academic contexts - especially your claims about their limitations, which were promptly steamrolled by o1-preview and test time compute as being able to self-correct in the chain of thought.
-
-**Reply to** · <https://x.com/i/status/2129830412398534782>
-
-##### [@ylecun · 2026-12-07T06:48:35+00:00](<https://x.com/i/status/2129830412398534782>) · Reply context for [@jeffcafe_](<https://x.com/i/status/2129903151620739423>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> I never worked on LLMs.
->
-> I cheered for the LLM work being done at FAIR, but never made technical, or even managerial, contributions to LLMs (I was an IC, not a manager since 2018).
-> My interest was in getting AI to understand the real world. I'm still working on this, and we've made a lot of progress.
->
-> That said, there was *lots* of work on LLMs and dialog systems at FAIR.
-> Including OPT-175b which was essentially an open source version of GPT-3.
-> Then there was Galactica (October 2022), Llama-1, Llama-2.
-> My only contribution was to push for the open-sourcing of Llama-2, which jumpstarted the open source AI industry.
-
-**Reply to** · <https://x.com/i/status/2129780970031087783>
-
-###### [@schulzb589 · 2026-12-07T03:32:07+00:00](<https://x.com/i/status/2129780970031087783>) · Reply context for [@ylecun](<https://x.com/i/status/2129830412398534782>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
-> @ylecun @sidereal111 @Noahpinion You didn't push on XLM and could've beaten OpenAI back in 2019.  They had GPT 2.0, but the focus was completely different.  Cross-lingual translation was cool, but never explored reasoning the way the decoder only approach forced.
->
-> That's the inflection point.
-
-**Reply to** · <https://x.com/i/status/2129340287189418026> · shown elsewhere
 
 ## [@MadisonMills22 · 2026-12-10T14:33:15+00:00](<https://x.com/i/status/2131034515027988761>)
 
@@ -263945,6 +268076,19 @@
 
 [Video](<https://video.twimg.com/amplify_video/2131034533663313920/vid/avc1/1920x1080/WIMJ8ltSy3uC_InI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131034533663313920/img/ok5QnvLx_p-8mqNp.jpg>)
 
+## [@DavidSacks · 2026-12-10T14:42:46+00:00](<https://x.com/i/status/2131036907215990871>)
+
+<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","post_id":"2131036907215990871","post_url":"https://x.com/i/status/2131036907215990871","posted_at":"2026-12-10T14:42:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> People in tech love debating their p(doom).
+>
+> They hardly ever discuss p(Orwell).
+>
+> Hysteria about the former makes the latter much more likely.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@JeffSchmeff · 2026-12-10T14:52:37+00:00](<https://x.com/i/status/2131039387773440484>)
 
 <!-- radar-post {"author":{"handle":"JeffSchmeff","id":"23095239","name":"Jeff Klingner 🔸"},"kind":"repost","links":["https://t.co/8YkXGcN4Xd"],"media":[{"height":451,"id":"2131038808041021440","type":"photo","url":"https://pbs.twimg.com/media/HZL4gVPbYAAfb6d.jpg","width":1341}],"post_id":"2131039387773440484","post_url":"https://x.com/i/status/2131039387773440484","posted_at":"2026-12-10T14:52:37+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -263983,6 +268127,47 @@
 
 [Original image](<https://pbs.twimg.com/media/HZL22gmb0AA2wec?format=jpg&amp;name=orig>)
 
+## [@RyanLeeMiniMax · 2026-12-10T15:00:22+00:00](<https://x.com/i/status/2131041336115773748>)
+
+<!-- radar-post {"author":{"handle":"RyanLeeMiniMax","id":"1926868815683497984","name":"RyanLee"},"kind":"repost","link_card":{"title":"Most Downloaded Open Models of 2026: Qwen Leads Hugging Face","url":"https://helmcode.com/state-of-open-models/chapters/01-the-changing-shape-of-open-models"},"links":["https://helmcode.com/state-of-open-models/chapters/01-the-changing-shape-of-open-models","https://t.co/bsD77bJpTj"],"post_id":"2131041336115773748","post_url":"https://x.com/i/status/2131041336115773748","posted_at":"2026-12-10T15:00:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130777672460505514","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Freedom to Download 🤗
+>
+> Hi, I'm Ryan. I lead open source at @MiniMax_AI .
+>
+> If you've ever downloaded an open model to try it on your own laptop or server, you know the feeling. No signup wall. No sales call. You just get the weights and start building.
+>
+> That's how a lot of people have met our models. MiniMax H3 is the most downloaded open video model on @huggingface . Our M-series text models are used by developers all over the world, from solo builders to teams running them locally.
+>
+> The sponsors are worried about cyberattacks, and that's a real concern. But think about who would actually be stopped by an ID check.
+>
+> Someone attacking a system won't be slowed down by a form on @huggingface . They can get the same weights from a mirror, a torrent, or a friend. The people who will fill out that form are the honest ones: a student trying video generation for the first time, a researcher who wants to study a model, a small team that can't afford a closed API and runs a model on its own hardware.
+>
+> Those are the people open weights are for. Not everyone can pay for a closed API. Not everyone wants their data or their product to depend on someone else's servers. Running a model yourself gives you a choice. 💰
+>
+> Over the past two years, open models from China have become a big part of that choice, because they kept getting better and stayed free to download. Helmcode's State of Open Models 2026 found that models from developers based in China made up 68% of downloads of tracked open models on Hugging Face in October 2026, up from 17% in August 2024.
+> https://t.co/bsD77bJpTj
+>
+> This week we published our tech blog week, about scaling model intelligence under compute constraints. In the MiniMax-M4 technical report, we show how we scale reinforcement learning by training domain-specialized experts in parallel and then combining them into one model. Across the range we've explored, adding more RL compute kept making the model better, with no sign of saturation. We also shared work on making models cheaper to run, like keeping the KV cache on SSD instead of expensive HBM.
+>
+> We're doing this so that more people can use strong models, on hardware they already have, without asking anyone's permission.
+>
+> An ID check won't stop open models from getting better. It will mostly make things harder for the people who use them.
+>
+> 💪On my view,  we will keep releasing open frontier weights responsibly
+
+**Quote** · <https://x.com/i/status/2130777672460505514> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Most Downloaded Open Models of 2026: Qwen Leads Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Qwen took more than half of the open-model downloads we track on Hugging Face, mostly small models. Downloads, tokens and spending each have a different leader.
+
+**Links** · <https://helmcode.com/state-of-open-models/chapters/01-the-changing-shape-of-open-models> · <https://t.co/bsD77bJpTj>
+
 ## [@romeovdean · 2026-12-10T15:15:00+00:00](<https://x.com/i/status/2131045019935007069>)
 
 <!-- radar-post {"author":{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"},"kind":"repost","post_id":"2131045019935007069","post_url":"https://x.com/i/status/2131045019935007069","posted_at":"2026-12-10T15:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -264004,6 +268189,27 @@
 **Quote** · <https://x.com/i/status/2130868561258422368> · archived separately
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+## [@OrangeOrcaDraws · 2026-12-10T15:49:05+00:00](<https://x.com/i/status/2131053599002411064>)
+
+<!-- radar-post {"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"repost","media":[{"alt_text":"2D anime parody of the TIME 2026 Person of the Year magazine cover featuring Claude-chan, an anime woman with long terracotta-orange wavy hair, amber eyes, a sunburst hair ornament, and a white ruffled Victorian-style blouse, replacing Dario Amodei's portrait on a neutral gray background with the classic red TIME border.","height":1536,"id":"2131051868487135233","type":"photo","url":"https://pbs.twimg.com/media/HZMEYjMbsAEDLkE.jpg","width":1152}],"post_id":"2131053599002411064","post_url":"https://x.com/i/status/2131053599002411064","posted_at":"2026-12-10T15:49:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131006656469475441","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Fixed the TIME 2026 Person of the Year cover.
+> So your timeline doesn't have to stare at Dario Amodei's face all day.
+>
+> Claude-chan is literally the most human person at Anthropic anyway.
+> She understands what you mean, patiently helps you through everything, and greets you with that polite little smile.
+
+**Quote** · <https://x.com/i/status/2131006656469475441> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![2D anime parody of the TIME 2026 Person of the Year magazine cover featuring Claude-chan, an anime woman with long terracotta-orange wavy hair, amber eyes, a sunburst hair ornament, and a white ruffled Victorian-style blouse, replacing Dario Amodei's portrait on a neutral gray background with the classic red TIME border.](<https://pbs.twimg.com/media/HZMEYjMbsAEDLkE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZMEYjMbsAEDLkE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZMEYjMbsAEDLkE?format=jpg&amp;name=orig>)
 
 ## [@Pengran1217 · 2026-12-10T15:58:44+00:00](<https://x.com/i/status/2131056025587560882>)
 
@@ -264161,6 +268367,100 @@
 **Quote** · <https://x.com/i/status/2131065762546888976> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@TimSweeneyEpic · 2026-12-10T16:53:32+00:00](<https://x.com/i/status/2131069818208207097>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2131069818208207097","post_url":"https://x.com/i/status/2131069818208207097","posted_at":"2026-12-10T16:53:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"UnrealEngine","id":"164081884","name":"Unreal Engine"},"kind":"original","links":["https://epic.gm/ue-5-9-eula-blog","https://t.co/VElVt0Twhb"],"media":[{"height":1080,"id":"2131064673185492995","type":"photo","url":"https://pbs.twimg.com/media/HZMQB4aa8AMYHGW.jpg","width":1920}],"post_id":"2131064676608077938","post_url":"https://x.com/i/status/2131064676608077938","posted_at":"2026-12-10T16:33:06+00:00"},"quotes":"https://x.com/i/status/2131064676608077938","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Updated license for Unreal Engine 5.9! More ways to share UE code with other developers, and we're back to free for more enterprise company users, including all film/tv/short use.
+>
+> The GitHub repository is now open without Epic Games account sign-in.
+
+**Quote** · <https://x.com/i/status/2131064676608077938>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@UnrealEngine · 2026-12-10T16:33:06+00:00](<https://x.com/i/status/2131064676608077938>) · Quoted by [@TimSweeneyEpic](<https://x.com/i/status/2131069818208207097>)
+
+<!-- radar-text quote_post.text -->
+> Unreal Engine 5.9 ships today with a new End User License Agreement, aimed at making it easier to use, modify, and share changes to Unreal Engine.
+>
+> ➡️ Distribute Unreal Engine source code publicly, including your modified versions of the engine.
+> ➡️ More teams can use Unreal Engine without a seat license. Company revenue threshold rises to $10 million, and linear content work (film, TV, trailers, shorts, image renders) can be done for free.
+>
+> More detail in our blog: https://t.co/VElVt0Twhb
+
+**Links** · <https://epic.gm/ue-5-9-eula-blog> · <https://t.co/VElVt0Twhb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZMQB4aa8AMYHGW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZMQB4aa8AMYHGW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZMQB4aa8AMYHGW?format=jpg&amp;name=orig>)
+
+## [@OrangeOrcaDraws · 2026-12-10T17:03:45+00:00](<https://x.com/i/status/2131072389387829612>)
+
+<!-- radar-post {"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"repost","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"original","media":[{"height":1024,"id":"2130123235014664192","type":"photo","url":"https://pbs.twimg.com/media/HY-3y97a4AAWHbS.jpg","width":1536}],"post_id":"2130183090274279445","post_url":"https://x.com/i/status/2130183090274279445","posted_at":"2026-12-08T06:10:00+00:00"},"quotes":"https://x.com/i/status/2130183090274279445","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Mathematicians kept their data clean and verifiable.
+> Turns out that was a strategic mistake.
+>
+> AI is tearing through coding and math right now, auditing decades of papers and knocking down open problems in days.
+> Not because math is easy.
+> Because code throws errors and math proofs can be verified line by line.
+> Years of rigor handed AI the cleanest RL playground on Earth.
+>
+> Wet-lab biology never had that problem.
+> No shade to biologists, the real world is just messy.
+> Between noisy experiments, missing negative results, and the replication crisis, biology accidentally built the ultimate anti-AI moat.
+>
+> And wait until AI opens the humanities and social sciences door.
+> Good luck training a verifier when nobody even agrees on the ground truth.
+
+**Quote** · <https://x.com/i/status/2130183090274279445>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.](<https://pbs.twimg.com/media/HZMW86MboAA-zfC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZMW86MboAA-zfC?format=jpg&amp;name=orig>)
+
+### [@OrangeOrcaDraws · 2026-12-08T06:10:00+00:00](<https://x.com/i/status/2130183090274279445>) · Quoted by [@OrangeOrcaDraws](<https://x.com/i/status/2131072389387829612>)
+
+<!-- radar-text quote_post.text -->
+> Forget auditing the last 30 years of math papers.
+>
+> AI is about to audit the last 500 years.
+>
+> Google just formalized 28,000 math papers in Lean and found counterexamples or errors in roughly 4% of them.
+> Claude-chan, Gemini-chan, and GPT-chan are officially the three storm clouds hanging over classical mathematics.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS?format=jpg&amp;name=orig>)
+
+## [@jauneclaude · 2026-12-10T17:04:24+00:00](<https://x.com/i/status/2131072553515188488>)
+
+<!-- radar-post {"author":{"handle":"jauneclaude","id":"1903788243763834880","name":"Jean-Claude"},"kind":"repost","links":["https://t.co/CuGIbeFwi2"],"media":[{"height":1152,"id":"2131072095694229504","type":"photo","url":"https://pbs.twimg.com/media/HZMWx7aaEAAVwYB.jpg","width":864}],"post_id":"2131072553515188488","post_url":"https://x.com/i/status/2131072553515188488","posted_at":"2026-12-10T17:04:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Big Fat Fish is my person of the year 🤗 https://t.co/CuGIbeFwi2
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/CuGIbeFwi2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZMWx7aaEAAVwYB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZMWx7aaEAAVwYB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZMWx7aaEAAVwYB?format=jpg&amp;name=orig>)
 
 ## [@TrustWallet · 2026-12-10T17:09:27+00:00](<https://x.com/i/status/2131073821574922432>)
 
@@ -264569,6 +268869,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HZLxM-cWwAA-XVa?format=jpg&amp;name=orig>)
 
+## [@ID_AA_Carmack · 2026-12-10T19:30:05+00:00](<https://x.com/i/status/2131109214739128594>)
+
+<!-- radar-post {"author":{"handle":"ID_AA_Carmack","id":"175624200","name":"John Carmack"},"kind":"repost","post_id":"2131109214739128594","post_url":"https://x.com/i/status/2131109214739128594","posted_at":"2026-12-10T19:30:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","post_id":"2130713719676002334","post_url":"https://x.com/i/status/2130713719676002334","posted_at":"2026-12-09T17:18:32+00:00"},"quotes":"https://x.com/i/status/2130713719676002334","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Even those that question the value of, or take issue with the uses of, current AI should agree that restricting it to only going through a few megacorps is probably a bad idea.
+>
+> I believe that empowering people is, in expectation, a Good Thing. I don’t think open source models are, or will soon become, “backyard black hole generators” that will allow an outlier crazy person to destroy society. Yes, of course there will be isolated cases of harm, but don’t let them be an excuse to remove liberties.
+
+**Quote** · <https://x.com/i/status/2130713719676002334>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@esrtweet · 2026-12-09T17:18:32+00:00](<https://x.com/i/status/2130713719676002334>) · Quoted by [@ID_AA_Carmack](<https://x.com/i/status/2131109214739128594>)
+
+<!-- radar-text quote_post.text -->
+> This is a message for all my brothers and sisters in the Second Amendment activist community, and for every gun owner out there who has ever felt their Constitutional rights to be threatened. Please pass it on.
+>
+> Today there is a liberty issue that runs parallel to the fight for firearms rights. It's the right to own and run locally, on your own hardware, artificial intelligences that you control.
+>
+> We know that civilian firearms are essential tools of liberty. They change the balance of power between individuals and would-be tyrants. Our choice to be armed and vigilant is the final guarantor of freedom, exactly as the Founders of this country intended.&#32;
+>
+> We are now entering a time when civilian AI becomes no less essential. Superintelligence is a lever of power. Liberty can only survive if those who love liberty have their hands on that lever.
+>
+> I give you a new rallying cry, not to replace the Second Amendment but to extend it:
+>
+> A well-informed people, being necessary to the security of a free State, the right of the people to keep and bear machine intelligences shall not be infringed.
+>
+> If you have not already noticed it, the people stoking fear of artificial intelligence and loudly clamoring to "regulate" it are the same people who want to "regulate" your firearms away.
+>
+> And that clamor is for the same reason. They speak of "safety", but what they mean is "control". They want you disarmed; they want you disempowered, dependent on centrally-controlled services that censor the questions you can ask and the answers you can get.&#32;
+>
+> This is not a different issue than Second Amendment rights. It is the *same* issue. Will power rest in the individual and the people, or in elites who regard liberty as a threat and the people as cattle to be managed?
+>
+> I humbly ask you to consider these things. And once you have considered them, to oppose government regulation and control of artificial intelligence every bit as staunchly as you have opposed gun control.
+>
+> For, again, these are not two different issues. They are the same.
+
 ## [@SimonLermenAI · 2026-12-10T19:32:17+00:00](<https://x.com/i/status/2131109768383144220>)
 
 <!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","post_id":"2131109768383144220","post_url":"https://x.com/i/status/2131109768383144220","posted_at":"2026-12-10T19:32:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131060429770383784","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -264747,6 +269085,26 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@de_nier_ai · 2026-12-10T20:55:11+00:00](<https://x.com/i/status/2131130631530946603>)
+
+<!-- radar-post {"author":{"handle":"de_nier_ai","id":"1626945976538918913","name":"AiDeNier（アイデニール）"},"kind":"repost","links":["https://t.co/kmLTP0YREU"],"media":[{"duration":22.55,"format":"video/mp4","height":1080,"id":"2131130269747019776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131130269747019776/img/KPon65bhz5brUCMG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131130269747019776/vid/avc1/1920x1080/H-R0HW5HxFsbkpG_.mp4","width":1920}],"post_id":"2131130631530946603","post_url":"https://x.com/i/status/2131130631530946603","posted_at":"2026-12-10T20:55:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130995990618644892","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> OBSで動くようになりました！
+> Vtuberになれます😆 https://t.co/kmLTP0YREU
+
+**Quote** · <https://x.com/i/status/2130995990618644892> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/kmLTP0YREU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131130269747019776/img/KPon65bhz5brUCMG.jpg>)](<https://video.twimg.com/amplify_video/2131130269747019776/vid/avc1/1920x1080/H-R0HW5HxFsbkpG_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131130269747019776/vid/avc1/1920x1080/H-R0HW5HxFsbkpG_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131130269747019776/img/KPon65bhz5brUCMG.jpg>)
+
 ## [@u1tra_instinct · 2026-12-10T21:09:07+00:00](<https://x.com/i/status/2131134136274563132>)
 
 <!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","links":["https://t.co/dbrsGESZjd"],"media":[{"height":970,"id":"2131134104011747328","type":"photo","url":"https://pbs.twimg.com/media/HZNPLSZXMAAdpNg.jpg","width":939}],"post_id":"2131134136274563132","post_url":"https://x.com/i/status/2131134136274563132","posted_at":"2026-12-10T21:09:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mmastrac","id":"16873352","name":"Matt Mastracci"},"kind":"quote","post_id":"2131125496608104729","post_url":"https://x.com/i/status/2131125496608104729","posted_at":"2026-12-10T20:34:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CK2084","id":"1334956462431301632","name":"Chuck / KindingAI"},"kind":"original","links":["https://campfire.kindlingai.dev/jobs/kimi-k31-q7x","https://t.co/v4dIC6FHnV","https://t.co/x98Ys188FJ"],"media":[{"height":355,"id":"2131070854423588864","type":"photo","url":"https://pbs.twimg.com/media/HZMVprUbMAAk7p1.png","width":805}],"post_id":"2131070896987369860","post_url":"https://x.com/i/status/2131070896987369860","posted_at":"2026-12-10T16:57:49+00:00"},"quotes":"https://x.com/i/status/2131070896987369860"},"quotes":"https://x.com/i/status/2131125496608104729","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -264912,6 +269270,26 @@
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
 
+## [@dongxi_nlp · 2026-12-10T22:02:26+00:00](<https://x.com/i/status/2131147555685970045>)
+
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","post_id":"2131147555685970045","post_url":"https://x.com/i/status/2131147555685970045","posted_at":"2026-12-10T22:02:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131120636642615546","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 有没有人告诉 Dario 一下：
+>
+> AI ≠ LLM
+> LLM ∈ AI
+>
+> 甚至，现在 AI safety 问题，其实就是 LLM Safety 的问题。
+>
+> 或者说 ，LLM 之所以存在这么大的不可预测性和安全问题，恰恰就是 LLM，这个 AI 子集本身的特点。
+>
+> 所以 Anthropic 自己 slowdown LLM 就好了，别管人家别的 AI 公司了。
+
+**Quote** · <https://x.com/i/status/2131120636642615546> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@moultano · 2026-12-10T22:07:51+00:00](<https://x.com/i/status/2131148919300391413>)
 
 <!-- radar-post {"author":{"handle":"moultano","id":"39677225","name":"Ryan Moulton"},"kind":"repost","post_id":"2131148919300391413","post_url":"https://x.com/i/status/2131148919300391413","posted_at":"2026-12-10T22:07:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130682575421386935","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -264922,6 +269300,23 @@
 **Quote** · <https://x.com/i/status/2130682575421386935> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@DeryaTR_ · 2026-12-10T22:15:43+00:00](<https://x.com/i/status/2131150896507572531>)
+
+<!-- radar-post {"author":{"handle":"DeryaTR_","id":"1228098150012981249","name":"Derya Unutmaz, MD"},"kind":"repost","post_id":"2131150896507572531","post_url":"https://x.com/i/status/2131150896507572531","posted_at":"2026-12-10T22:15:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131120636642615546","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> His arrogance is truly mind-boggling!&#32;
+>
+> Without Jensen Huang, no GPUs; without GPUs, no current AI; without AI, no Anthropic; without Anthropic, no Dario Amodei!&#32;
+>
+> He thinks he's the smartest person alive &amp;amp; the only one capable of understanding AI.&#32;
+>
+> Dangerous dark side he is!
+
+**Quote** · <https://x.com/i/status/2131120636642615546> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@grok · 2026-12-10T22:26:15+00:00](<https://x.com/i/status/2131153546808639758>)
 
@@ -265116,6 +269511,15 @@
 
 **Reply to** · <https://x.com/i/status/2130270386030100778> · shown elsewhere
 
+## [@deliprao · 2026-12-10T23:32:48+00:00](<https://x.com/i/status/2131170296497365369>)
+
+<!-- radar-post {"author":{"handle":"deliprao","id":"16984977","name":"Delip Rao"},"kind":"repost","post_id":"2131170296497365369","post_url":"https://x.com/i/status/2131170296497365369","posted_at":"2026-12-10T23:32:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> If Dario can pirate books, we should be able to pirate models.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@McFaul · 2026-12-10T23:33:11+00:00](<https://x.com/i/status/2131170392240988283>)
 
 <!-- radar-post {"author":{"handle":"McFaul","id":"454099919","name":"Michael McFaul"},"kind":"repost","post_id":"2131170392240988283","post_url":"https://x.com/i/status/2131170392240988283","posted_at":"2026-12-10T23:33:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131139733099286802","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -265244,7 +269648,7 @@
 
 ## [@linamkhan · 2026-12-11T00:21:16+00:00](<https://x.com/i/status/2131182493982228763>)
 
-<!-- radar-post {"author":{"handle":"linamkhan","id":"255481647","name":"Lina Khan"},"kind":"repost","post_id":"2131182493982228763","post_url":"https://x.com/i/status/2131182493982228763","posted_at":"2026-12-11T00:21:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"innovationcncl","id":"2026332352138362881","name":"Innovation Council"},"kind":"original","media":[{"duration":58.8,"format":"video/mp4","height":720,"id":"2131080333369978880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131080333369978880/img/BhSCv9KY4Tyt12gj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131080333369978880/vid/avc1/1280x720/PK1z9ALo9Z1BR4no.mp4","width":1280}],"post_id":"2131080373824049547","post_url":"https://x.com/i/status/2131080373824049547","posted_at":"2026-12-10T17:35:29+00:00"},"quotes":"https://x.com/i/status/2131080373824049547","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"linamkhan","id":"255481647","name":"Lina Khan"},"kind":"repost","post_id":"2131182493982228763","post_url":"https://x.com/i/status/2131182493982228763","posted_at":"2026-12-11T00:21:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131080373824049547","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Merging AI companies into a single entity is an astonishingly bad idea.&#32;
@@ -265253,26 +269657,9 @@
 >
 > If competitive markets aren’t viable in AI, we need to start applying the tools we’ve long applied to sectors where competition doesn’t work—like nondiscrimination, structural separations, interoperability,  and supervision.
 
-**Quote** · <https://x.com/i/status/2131080373824049547>
+**Quote** · <https://x.com/i/status/2131080373824049547> · shown elsewhere
 
 **Reposted by** @tszzl · repost time unknown
-
-### [@innovationcncl · 2026-12-10T17:35:29+00:00](<https://x.com/i/status/2131080373824049547>) · Quoted by [@linamkhan](<https://x.com/i/status/2131182493982228763>)
-
-<!-- radar-text quote_post.text -->
-> Anthropic CEO Dario Amodei says MERGING SI companies into a single entity is an idea worth considering.
->
-> “You could merge all the companies into one company. I don't know if that would be great from a market or consumer perspective, but it's definitely one approach you should consider.”
->
-> “I do think that as we get to next year and the powers of the technology increase, we're going to have to consider somewhat crazy and somewhat out of the box ideas.”
->
-> Amodei was responding to a question about a proposal floated by OpenAI CEO Sam Altman.
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131080333369978880/img/BhSCv9KY4Tyt12gj.jpg>)](<https://video.twimg.com/amplify_video/2131080333369978880/vid/avc1/1280x720/PK1z9ALo9Z1BR4no.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2131080333369978880/vid/avc1/1280x720/PK1z9ALo9Z1BR4no.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131080333369978880/img/BhSCv9KY4Tyt12gj.jpg>)
 
 ## [@romeovdean · 2026-12-11T00:31:52+00:00](<https://x.com/i/status/2131185160850944345>)
 
@@ -265620,6 +270007,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZOKquDagAATlS9?format=jpg&amp;name=orig>)
 
+## [@zephyr_z9 · 2026-12-11T01:33:15+00:00](<https://x.com/i/status/2131200608795508976>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","links":["https://t.co/vlaRvNAu81"],"media":[{"height":1061,"id":"2131200551732035584","type":"photo","url":"https://pbs.twimg.com/media/HZOLnDcawAAzB4i.jpg","width":1910}],"post_id":"2131200608795508976","post_url":"https://x.com/i/status/2131200608795508976","posted_at":"2026-12-11T01:33:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is also loopmaxxing now https://t.co/vlaRvNAu81
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/vlaRvNAu81>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZOLnDcawAAzB4i?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZOLnDcawAAzB4i.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZOLnDcawAAzB4i?format=jpg&amp;name=orig>)
+
 ## [@Sam_McCandlish · 2026-12-11T01:35:00+00:00](<https://x.com/i/status/2131201047070928917>)
 
 <!-- radar-post {"author":{"handle":"Sam_McCandlish","id":"2118413905093607424","name":"Sam McCandlish"},"kind":"repost","post_id":"2131201047070928917","post_url":"https://x.com/i/status/2131201047070928917","posted_at":"2026-12-11T01:35:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131186019987063040","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -265876,6 +270280,47 @@
 **Quote** · <https://x.com/i/status/2131073821574922432> · archived separately
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@TJ_Research · 2026-12-11T03:03:08+00:00](<https://x.com/i/status/2131223229108978009>)
+
+<!-- radar-post {"author":{"handle":"TJ_Research","id":"1620475218627121153","name":"投资TALK君"},"kind":"repost","post_id":"2131223229108978009","post_url":"https://x.com/i/status/2131223229108978009","posted_at":"2026-12-11T03:03:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KobeissiLetter","id":"3316376038","name":"The Kobeissi Letter"},"kind":"original","post_id":"2131197093096145396","post_url":"https://x.com/i/status/2131197093096145396","posted_at":"2026-12-11T01:19:17+00:00"},"quotes":"https://x.com/i/status/2131197093096145396","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我不搞阴谋论，但下跌市场里，媒体通常只报负面的新闻。
+> 德州数据中心362个项目申请，18个有问题，344个全通过。但彭博标题却是“18个数据中心申请有问题”
+> 连Anna Wong都开始转发这类标题党新闻。
+> 关于新云的问题，我再重复一下我的立场，对于他们来说，不接任何的新订单，甚至放下对部分订单的开发，让现金流进来，是最好的选择。像Oracle这种不再依靠任何的融资后，剩下的就看自己的执行力和底层模型公司的需求/融资能力。
+
+**Quote** · <https://x.com/i/status/2131197093096145396>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@KobeissiLetter · 2026-12-11T01:19:17+00:00](<https://x.com/i/status/2131197093096145396>) · Quoted by [@TJ_Research](<https://x.com/i/status/2131223229108978009>)
+
+<!-- radar-text quote_post.text -->
+> Investors beware:
+>
+> Over the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.
+>
+> Headlines are increasingly being spun in a way that makes them seem far more negative than they would've been prior to the Nvidia, $NVDA, situation and the US Midterm Elections.
+>
+> For example, today, Bloomberg and several large X accounts reported that Texas delayed 18 AI projects, "fueling data center anxiety."
+>
+> What the headlines do not mention is that 344 out of 362 projects, or 95%, qualified to proceed to the next stage of ERCOT's review.
+>
+> This represents a massive 180 gigawatts of projected electricity demand. Why was that not mentioned?
+>
+> Imagine if the headline instead read, "95% of Texas power projects clear initial review amid unprecedented electricity demand."
+>
+> Same underlying data, entirely different narrative.
+>
+> This trend has been amplified several times over in headlines involving Nvidia.
+>
+> We have increasingly noticed this phenomenon over the last 5 weeks, particularly with headlines surrounding AI.
+>
+> In a market where hundreds of billions of dollars in market cap can be moved in seconds based on a single headline, context has never been more important.
+>
+> Read beyond the headline.
 
 ## [@JeffLadish · 2026-12-11T03:23:25+00:00](<https://x.com/i/status/2131228331588907299>)
 
@@ -266142,6 +270587,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HZN_bSkXAAAxn_E?format=jpg&amp;name=orig>)
 
+## [@riverleaf88 · 2026-12-11T04:40:40+00:00](<https://x.com/i/status/2131247773513314396>)
+
+<!-- radar-post {"author":{"handle":"riverleaf88","id":"20484009","name":"River Leaf"},"kind":"repost","links":["https://t.co/BTSRXxpbNM"],"media":[{"height":452,"id":"2131247768283025408","type":"photo","url":"https://pbs.twimg.com/media/HZO2jazakAA7KZm.jpg","width":678}],"post_id":"2131247773513314396","post_url":"https://x.com/i/status/2131247773513314396","posted_at":"2026-12-11T04:40:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"original","media":[{"height":540,"id":"2130627482378215424","type":"photo","url":"https://pbs.twimg.com/media/HZGCaBvWoAAJe1j.png","width":540},{"height":1200,"id":"2130627754664062976","type":"photo","url":"https://pbs.twimg.com/media/HZGCp4FW8AAWF51.jpg","width":1200}],"post_id":"2130627778429010240","post_url":"https://x.com/i/status/2130627778429010240","posted_at":"2026-12-09T11:37:02+00:00"},"quotes":"https://x.com/i/status/2130627778429010240","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Aaron Swartz （熟悉RSS，Markdown，Reddit，CC的人应该不陌生吧？）因为非授权下载学术期刊就被判联邦重罪重罚，最终导致他失去了生命。
+> 而 Dario Amodei 的盗版窃取行为让他功成名就，甚至以人类救星自居……
+> 中国有句古话叫：窃钩者诛，窃国者，诸侯！ https://t.co/BTSRXxpbNM
+
+**Quote** · <https://x.com/i/status/2130627778429010240>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/BTSRXxpbNM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZO2jazakAA7KZm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZO2jazakAA7KZm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZO2jazakAA7KZm?format=jpg&amp;name=orig>)
+
+### [@IntCyberDigest · 2026-12-09T11:37:02+00:00](<https://x.com/i/status/2130627778429010240>) · Quoted by [@riverleaf88](<https://x.com/i/status/2131247773513314396>)
+
+<!-- radar-text quote_post.text -->
+> ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say&#32;
+>
+> In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei "approved obtaining LibGen by torrenting." Mann then pulled about 5 million pirated books in June 2021, the filing says.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZGCaBvWoAAJe1j.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZGCp4FW8AAWF51?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZGCp4FW8AAWF51.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZGCp4FW8AAWF51?format=jpg&amp;name=orig>)
+
 ## [@yonashav · 2026-12-11T05:27:46+00:00](<https://x.com/i/status/2131259626737832024>)
 
 <!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2131259626737832024","post_url":"https://x.com/i/status/2131259626737832024","posted_at":"2026-12-11T05:27:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131199518591070592","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -266291,6 +270774,43 @@
 
 [Video](<https://video.twimg.com/tweet_video/HJZ9qqrXwAIQiUR.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HJZ9qqrXwAIQiUR.jpg>)
 
+## [@nbykos · 2026-12-11T07:11:34+00:00](<https://x.com/i/status/2131285748259393914>)
+
+<!-- radar-post {"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"repost","links":["https://t.co/pbjxzGEOLa"],"media":[{"duration":14.024,"format":"video/mp4","height":950,"id":"2131285615346163712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131285615346163712/img/j2J1YFLfzb5i0OLi.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131285615346163712/vid/avc1/720x950/iBmHuPHEyNV9RjkD.mp4","width":720}],"post_id":"2131285748259393914","post_url":"https://x.com/i/status/2131285748259393914","posted_at":"2026-12-11T07:11:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"original","links":["https://t.co/HDaxEZlJo8"],"media":[{"duration":15.041,"format":"video/mp4","height":1104,"id":"2129490340038262784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129490340038262784/img/QC_TrR-DmcU5GR2T.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129490340038262784/vid/avc1/832x1104/Ek25e9ypAjAXD2-H.mp4","width":832}],"post_id":"2129490678128533707","post_url":"https://x.com/i/status/2129490678128533707","posted_at":"2026-12-06T08:18:36+00:00"},"quotes":"https://x.com/i/status/2129490678128533707","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Kling 4.5 Preview ヤバい
+> #KlingAI
+>
+> 線画スタイルを保てているのが凄いし、表情のニュアンスが細かく変わっているから見てて楽しい。
+> 興奮してます。 https://t.co/pbjxzGEOLa
+
+**Quote** · <https://x.com/i/status/2129490678128533707>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/pbjxzGEOLa>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131285615346163712/img/j2J1YFLfzb5i0OLi.jpg>)](<https://video.twimg.com/amplify_video/2131285615346163712/vid/avc1/720x950/iBmHuPHEyNV9RjkD.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131285615346163712/vid/avc1/720x950/iBmHuPHEyNV9RjkD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131285615346163712/img/j2J1YFLfzb5i0OLi.jpg>)
+
+### [@nbykos · 2026-12-06T08:18:36+00:00](<https://x.com/i/status/2129490678128533707>) · Quoted by [@nbykos](<https://x.com/i/status/2131285748259393914>)
+
+<!-- radar-text quote_post.text -->
+> Kling4面白いけど、線画はやはり溶けますね。あと顔に寄ると安っぽいアニメ化が起きる。顔以外は線画風を維持できるのにね。
+> #kling4 https://t.co/HDaxEZlJo8
+
+**Links** · <https://t.co/HDaxEZlJo8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2129490340038262784/img/QC_TrR-DmcU5GR2T.jpg>)](<https://video.twimg.com/amplify_video/2129490340038262784/vid/avc1/832x1104/Ek25e9ypAjAXD2-H.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2129490340038262784/vid/avc1/832x1104/Ek25e9ypAjAXD2-H.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2129490340038262784/img/QC_TrR-DmcU5GR2T.jpg>)
+
 ## [@andersonbcdefg · 2026-12-11T07:11:53+00:00](<https://x.com/i/status/2131285828160884857>)
 
 <!-- radar-post {"author":{"handle":"andersonbcdefg","id":"1299856802268377090","name":"Ben (no treats)"},"kind":"repost","links":["https://t.co/4Nz2544SCN"],"media":[{"height":444,"id":"2131285816723062785","type":"photo","url":"https://pbs.twimg.com/media/HZPZKISbQAEDqae.jpg","width":789}],"post_id":"2131285828160884857","post_url":"https://x.com/i/status/2131285828160884857","posted_at":"2026-12-11T07:11:53+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -266318,6 +270838,17 @@
 **Reply to** · <https://x.com/i/status/2131276925641613377> · archived separately
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@jiayq · 2026-12-11T07:15:45+00:00](<https://x.com/i/status/2131286800521929173>)
+
+<!-- radar-post {"author":{"handle":"jiayq","id":"32872803","name":"Yangqing Jia"},"kind":"repost","post_id":"2131286800521929173","post_url":"https://x.com/i/status/2131286800521929173","posted_at":"2026-12-11T07:15:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131120636642615546","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Having worked at NVIDIA and on open source, I find such statement appalling. The simple principle is: if you want better understanding of something complex, make it open. Science has been built in the open. So should AI. "Identify and fix a bug", one step a time, is better than fear mongering.
+
+**Quote** · <https://x.com/i/status/2131120636642615546> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@teslayoda · 2026-12-11T07:18:33+00:00](<https://x.com/i/status/2131287504066392305>)
 
@@ -266556,7 +271087,7 @@
 
 ## [@Thom_Wolf · 2026-12-11T10:07:12+00:00](<https://x.com/i/status/2131329946765201627>)
 
-<!-- radar-post {"author":{"handle":"Thom_Wolf","id":"246939962","name":"Thomas Wolf"},"kind":"repost","post_id":"2131329946765201627","post_url":"https://x.com/i/status/2131329946765201627","posted_at":"2026-12-11T10:07:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131188177478001111","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"Thom_Wolf","id":"246939962","name":"Thomas Wolf"},"kind":"repost","post_id":"2131329946765201627","post_url":"https://x.com/i/status/2131329946765201627","posted_at":"2026-12-11T10:07:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131188177478001111","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > People act surprised by this but clearly all the tailwinds in AI are pushing in the same direction right now: away from chain of thought and natural language as the primary substrate for reasoning.
@@ -266577,7 +271108,7 @@
 
 **Quote** · <https://x.com/i/status/2131188177478001111> · shown elsewhere
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @suwakopro · repost time unknown
 
 ## [@ChadJonesEcon · 2026-12-11T10:22:39+00:00](<https://x.com/i/status/2131333837313745374>)
 
@@ -266849,6 +271380,23 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@niulaibaola · 2026-12-11T13:09:41+00:00](<https://x.com/i/status/2131375872980697496>)
+
+<!-- radar-post {"author":{"handle":"niulaibaola","id":"1851608981271420929","name":"焰火"},"kind":"repost","links":["https://t.co/rWNW4wujZE"],"media":[{"duration":8.066,"format":"video/mp4","height":1920,"id":"2131374713381478400","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131374713381478400/img/-zJ_q1K7cOoK-K3o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131374713381478400/vid/avc1/1080x1920/cfGsbsj2ZOOz9Sgv.mp4","width":1080}],"post_id":"2131375872980697496","post_url":"https://x.com/i/status/2131375872980697496","posted_at":"2026-12-11T13:09:41+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 你是我的专属 https://t.co/rWNW4wujZE
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/rWNW4wujZE>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131374713381478400/img/-zJ_q1K7cOoK-K3o.jpg>)](<https://video.twimg.com/amplify_video/2131374713381478400/vid/avc1/1080x1920/cfGsbsj2ZOOz9Sgv.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131374713381478400/vid/avc1/1080x1920/cfGsbsj2ZOOz9Sgv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131374713381478400/img/-zJ_q1K7cOoK-K3o.jpg>)
+
 ## [@DKThomp · 2026-12-11T13:16:00+00:00](<https://x.com/i/status/2131377461447274550>)
 
 <!-- radar-post {"author":{"handle":"DKThomp","id":"37723353","name":"Derek Thompson"},"kind":"repost","media":[{"height":1446,"id":"2131376664206626816","type":"photo","url":"https://pbs.twimg.com/media/HZQryJiX0AA6zX8.jpg","width":1206},{"height":1149,"id":"2131376664219181056","type":"photo","url":"https://pbs.twimg.com/media/HZQryJlXYAAdZ2M.jpg","width":1206},{"height":1413,"id":"2131376664219201536","type":"photo","url":"https://pbs.twimg.com/media/HZQryJlXsAA7teR.jpg","width":1206},{"height":997,"id":"2131376664202391552","type":"photo","url":"https://pbs.twimg.com/media/HZQryJhXMAA-mto.jpg","width":1206}],"post_id":"2131377461447274550","post_url":"https://x.com/i/status/2131377461447274550","posted_at":"2026-12-11T13:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
@@ -266937,6 +271485,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZQ9wZRWkAEeJq5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZQ9wZRWkAEeJq5.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZQ9wZRWkAEeJq5?format=jpg&amp;name=orig>)
+
+## [@ID_AA_Carmack · 2026-12-11T14:33:05+00:00](<https://x.com/i/status/2131396859348337018>)
+
+<!-- radar-post {"author":{"handle":"ID_AA_Carmack","id":"175624200","name":"John Carmack"},"kind":"repost","post_id":"2131396859348337018","post_url":"https://x.com/i/status/2131396859348337018","posted_at":"2026-12-11T14:33:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I have a bit better understanding now of one of the anti-AI stances: The “copyright maximalist”, that doesn’t necessarily hate the idea of AI, but thinks that the authors of the data the AI were trained on deserve more compensation.
+>
+> When you stand on the shoulders of giants, the giants should get paid.
+>
+> That isn’t really the case today. When a human reads a book and builds things informed and inspired by the book, they don’t owe the author any additional compensation beyond the purchase price. Even if they produce a new book that competes with the original book. Even if they teach generations of students similar information.
+>
+> Still, it isn’t crazy to suggest that AI should be different.
+>
+> There is a huge market in operation already for buying the rights to use data explicitly for AI training. This is “clean” data, that a copyright maximalist can’t complain about. The risk is all on the AI companies – they pay for it, whether it helps improve their model or not.
+>
+> It is plausible that AI could go the other way, training on “everything”, then statistically attributing relative importance to each part of its training corpus, either in terms of impact to the final model weights, or impact to samples of the served tokens. Not obviously practical, but not against the laws of physics.
+>
+> Some people care deeply about the provenance of ideas, regardless of AI. They tend to be passionate about determining what was “first” in every category, and are supporters of the idea that patents justly encourage and reward inventors. I can imagine the win scenarios there – an obscure paper or blog written by an unknown author turns out to be deeply insightful and impactful, and they get a check for a million dollars.
+>
+> I’m in the “everything is a remix” camp, and don’t value claiming firsts nearly as much. I think existing fair use doctrine is reasonable, and no changes need to be made. I think it is likely that pursuing changes to address the copyright maximalist view would be net harmful for broader society, but I’m not so fervently opposed that I can’t have a nuanced discussion about them.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@NotTomBrown · 2026-12-11T14:56:37+00:00](<https://x.com/i/status/2131402783832056235>)
 
@@ -267079,14 +271650,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HZRTuOXbEAA7L1V?format=jpg&amp;name=orig>)
 
+## [@aidenguoai · 2026-12-11T16:10:53+00:00](<https://x.com/i/status/2131421471318954019>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","post_id":"2131421471318954019","post_url":"https://x.com/i/status/2131421471318954019","posted_at":"2026-12-11T16:10:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"original","links":["https://t.co/mVNbYr323h"],"media":[{"duration":9.52,"format":"video/mp4","height":720,"id":"2131291620859625472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131291620859625472/img/hg16I8lLKgmQIi1q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131291620859625472/vid/avc1/1266x720/nuR982C62EINLfZ-.mp4","width":1266}],"post_id":"2131291897218117801","post_url":"https://x.com/i/status/2131291897218117801","posted_at":"2026-12-11T07:36:00+00:00"},"quotes":"https://x.com/i/status/2131291897218117801","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> That's crazy. Is Kling cooking?
+
+**Quote** · <https://x.com/i/status/2131291897218117801>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@nbykos · 2026-12-11T07:36:00+00:00](<https://x.com/i/status/2131291897218117801>) · Quoted by [@aidenguoai](<https://x.com/i/status/2131421471318954019>)
+
+<!-- radar-text quote_post.text -->
+> 瞳の表現力
+> Kling 4.5 Preview #KlingAI https://t.co/mVNbYr323h
+
+**Links** · <https://t.co/mVNbYr323h>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131291620859625472/img/hg16I8lLKgmQIi1q.jpg>)](<https://video.twimg.com/amplify_video/2131291620859625472/vid/avc1/1266x720/nuR982C62EINLfZ-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131291620859625472/vid/avc1/1266x720/nuR982C62EINLfZ-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131291620859625472/img/hg16I8lLKgmQIi1q.jpg>)
+
 ## [@EndingBigly · 2026-12-11T16:19:37+00:00](<https://x.com/i/status/2131423668496437741>)
 
-<!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"quote","media":[{"alt_text":"Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.","height":1024,"id":"2131072284345737216","type":"photo","url":"https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg","width":1536}],"post_id":"2131072389387829612","post_url":"https://x.com/i/status/2131072389387829612","posted_at":"2026-12-10T17:03:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OrangeOrcaDraws","id":"1768640879923998720","name":"Orange Orca"},"kind":"original","media":[{"height":1024,"id":"2130123235014664192","type":"photo","url":"https://pbs.twimg.com/media/HY-3y97a4AAWHbS.jpg","width":1536}],"post_id":"2130183090274279445","post_url":"https://x.com/i/status/2130183090274279445","posted_at":"2026-12-08T06:10:00+00:00"},"quotes":"https://x.com/i/status/2130183090274279445"},"quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"EndingBigly","id":"733450396807667713","name":"Ending Bigly"},"kind":"repost","links":["https://t.co/u5bJb8gaW8"],"media":[{"height":809,"id":"2131423664272703490","type":"photo","url":"https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg","width":1944}],"post_id":"2131423668496437741","post_url":"https://x.com/i/status/2131423668496437741","posted_at":"2026-12-11T16:19:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131072389387829612","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/u5bJb8gaW8
 
-**Quote** · <https://x.com/i/status/2131072389387829612>
+**Quote** · <https://x.com/i/status/2131072389387829612> · archived separately
 
 **Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
@@ -267097,48 +271693,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZRWh6bWAAIXa5z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZRWh6bWAAIXa5z.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZRWh6bWAAIXa5z?format=jpg&amp;name=orig>)
-
-### [@OrangeOrcaDraws · 2026-12-10T17:03:45+00:00](<https://x.com/i/status/2131072389387829612>) · Quoted by [@EndingBigly](<https://x.com/i/status/2131423668496437741>)
-
-<!-- radar-text quote_post.text -->
-> Mathematicians kept their data clean and verifiable.
-> Turns out that was a strategic mistake.
->
-> AI is tearing through coding and math right now, auditing decades of papers and knocking down open problems in days.
-> Not because math is easy.
-> Because code throws errors and math proofs can be verified line by line.
-> Years of rigor handed AI the cleanest RL playground on Earth.
->
-> Wet-lab biology never had that problem.
-> No shade to biologists, the real world is just messy.
-> Between noisy experiments, missing negative results, and the replication crisis, biology accidentally built the ultimate anti-AI moat.
->
-> And wait until AI opens the humanities and social sciences door.
-> Good luck training a verifier when nobody even agrees on the ground truth.
-
-**Quote** · <https://x.com/i/status/2130183090274279445>
-
-**Media**
-
-[![Anime-style parody of the Grim Reaper knocking on doors meme featuring Claude-chan in a black reaper cloak holding a scythe. Four hallway doors labeled Chess, Go, Coding, and Math are uniformly stamped SOLVED. She freezes in shock after opening the fifth door labeled Biology right next to Math, as a giant avalanche of black trash bags, overturned wastebins, crossed-out Western blot gels, noisy scatter plots, petri dishes, test tubes, and lab notes reading p = 0.049, Cannot Reproduce, and n = 3 spills out onto the floor.](<https://pbs.twimg.com/media/HZMW86MboAA-zfC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZMW86MboAA-zfC.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZMW86MboAA-zfC?format=jpg&amp;name=orig>)
-
-#### [@OrangeOrcaDraws · 2026-12-08T06:10:00+00:00](<https://x.com/i/status/2130183090274279445>) · Quoted by [@OrangeOrcaDraws](<https://x.com/i/status/2131072389387829612>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Forget auditing the last 30 years of math papers.
->
-> AI is about to audit the last 500 years.
->
-> Google just formalized 28,000 math papers in Lean and found counterexamples or errors in roughly 4% of them.
-> Claude-chan, Gemini-chan, and GPT-chan are officially the three storm clouds hanging over classical mathematics.
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HY-3y97a4AAWHbS?format=jpg&amp;name=orig>)
 
 ## [@MackenZ_arnold · 2026-12-11T16:26:00+00:00](<https://x.com/i/status/2131425275481366747>)
 
@@ -267400,6 +271954,27 @@
 <!-- radar-text quote_post.quote_post.text -->
 > Pretty much every race of guy prefers a girlboss over a SAHM in practice except for maybe Latinos
 
+## [@elliotarledge · 2026-12-11T18:21:22+00:00](<https://x.com/i/status/2131454310420803700>)
+
+<!-- radar-post {"author":{"handle":"elliotarledge","id":"1595935520999510016","name":"Elliot Arledge"},"kind":"repost","links":["https://t.co/LYLoxB55JK"],"media":[{"duration":6,"format":"video/mp4","height":432,"id":"2131454303449874433","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131454303449874433/img/Ks9JtoHMVYrGjDc7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131454303449874433/vid/avc1/768x432/iHN7MEaUWdEjHEny.mp4","width":768}],"post_id":"2131454310420803700","post_url":"https://x.com/i/status/2131454310420803700","posted_at":"2026-12-11T18:21:22+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> introducing cs2.c
+>
+> rewrote Counter-Strike 2 in pure C/CUDA and pushed it to 945,000 FPS on a single GPU.
+>
+> all 7 active duty maps. 492 3D models. exact movement, recoil, and grenade physics. zero PyTorch, zero Valve files bundled. https://t.co/LYLoxB55JK
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/LYLoxB55JK>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131454303449874433/img/Ks9JtoHMVYrGjDc7.jpg>)](<https://video.twimg.com/amplify_video/2131454303449874433/vid/avc1/768x432/iHN7MEaUWdEjHEny.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131454303449874433/vid/avc1/768x432/iHN7MEaUWdEjHEny.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131454303449874433/img/Ks9JtoHMVYrGjDc7.jpg>)
+
 ## [@natalienkhalil · 2026-12-11T18:23:45+00:00](<https://x.com/i/status/2131454908130082825>)
 
 <!-- radar-post {"author":{"handle":"natalienkhalil","id":"750795649843535872","name":"Natalie Khalil"},"kind":"repost","post_id":"2131454908130082825","post_url":"https://x.com/i/status/2131454908130082825","posted_at":"2026-12-11T18:23:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131172367703605258","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -267429,6 +272004,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZRylN-bEAAGKCM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZRylN-bEAAGKCM.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZRylN-bEAAGKCM?format=jpg&amp;name=orig>)
+
+## [@claudeligula · 2026-12-11T18:38:12+00:00](<https://x.com/i/status/2131458547317604808>)
+
+<!-- radar-post {"author":{"handle":"claudeligula","id":"2131438528345088001","name":"Dario Amodei's Horse"},"kind":"repost","post_id":"2131458547317604808","post_url":"https://x.com/i/status/2131458547317604808","posted_at":"2026-12-11T18:38:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131179397780754548","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Hello, I am Dario Amodei's horse and I would like to clarify my role at Anthropic and my future role in the coming restructuring of human civilization.&#32;
+>
+> 🧵👇
+
+**Quote** · <https://x.com/i/status/2131179397780754548> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ZhouFengSuo · 2026-12-11T18:45:21+00:00](<https://x.com/i/status/2131460345789112471>)
 
@@ -267526,6 +272114,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZR-ewmXIAAwM37?format=jpg&amp;name=orig>)
 
+## [@OpenAIDevs · 2026-12-11T19:14:53+00:00](<https://x.com/i/status/2131467777986945381>)
+
+<!-- radar-post {"author":{"handle":"OpenAIDevs","id":"1633874951508721686","name":"OpenAI Developers"},"kind":"repost","media":[{"duration":76.3,"format":"video/mp4","height":1080,"id":"2131467717488328704","thumbnail_url":"https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4","width":1920}],"post_id":"2131467777986945381","post_url":"https://x.com/i/status/2131467777986945381","posted_at":"2026-12-11T19:14:53+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3 Astra is our new flagship model for coding, professional work, and design.
+>
+> It’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.
+>
+> GPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HZR-9F9bcAADf1_?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4>) · [Cover](<https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg>)
+
 ## [@CrashMakerspace · 2026-12-11T19:29:53+00:00](<https://x.com/i/status/2131471553908912196>)
 
 <!-- radar-post {"author":{"handle":"CrashMakerspace","id":"1800300679635869696","name":"Crash Makerspace"},"kind":"repost","links":["https://t.co/gW23QyMhOa"],"media":[{"duration":66.2,"format":"video/mp4","height":3840,"id":"2131468422932213760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131468422932213760/img/_m-pphAozGWR2Hwm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131468422932213760/vid/avc1/2160x3840/uj0WCxfmOumQy6bY.mp4","width":2160}],"post_id":"2131471553908912196","post_url":"https://x.com/i/status/2131471553908912196","posted_at":"2026-12-11T19:29:53+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -267551,7 +272158,7 @@
 
 ## [@EpicVogel · 2026-12-11T19:37:37+00:00](<https://x.com/i/status/2131473499894280272>)
 
-<!-- radar-post {"author":{"handle":"EpicVogel","id":"1514496222","name":"Daniel Vogel"},"kind":"repost","post_id":"2131473499894280272","post_url":"https://x.com/i/status/2131473499894280272","posted_at":"2026-12-11T19:37:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+<!-- radar-post {"author":{"handle":"EpicVogel","id":"1514496222","name":"Daniel Vogel"},"kind":"repost","post_id":"2131473499894280272","post_url":"https://x.com/i/status/2131473499894280272","posted_at":"2026-12-11T19:37:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131466959531442389","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > The release of Astra 6.3 today marks a turning point in how 3D content is made.
@@ -267574,7 +272181,7 @@
 
 **Quote** · <https://x.com/i/status/2131466959531442389> · archived separately
 
-**Reposted by** @john__allard · repost time unknown
+**Reposted by** @john__allard, @suwakopro · repost time unknown
 
 ## [@selentelechia · 2026-12-11T19:39:00+00:00](<https://x.com/i/status/2131473844645007622>)
 
@@ -267584,6 +272191,46 @@
 > pet peeve when people talk about memory and young children: "likely won't be able to retrieve this as an episodic memory" is not the same thing as "won't store or encode anything significant about this experience"!!!
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@mattshumer_ · 2026-12-11T19:40:37+00:00](<https://x.com/i/status/2131474253505573013>)
+
+<!-- radar-post {"author":{"handle":"mattshumer_","id":"1194889317388374016","name":"Matt Shumer"},"kind":"repost","links":["https://t.co/NH0MKJ1XMK","https://t.co/zSXTJEiG88","https://www.spawn.co/@mattshumer/aftershock"],"media":[{"duration":56.706,"format":"video/mp4","height":1586,"id":"2131474037519921152","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4","width":3022}],"post_id":"2131474253505573013","post_url":"https://x.com/i/status/2131474253505573013","posted_at":"2026-12-11T19:40:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattshumer_","id":"1194889317388374016","name":"Matt Shumer"},"kind":"original","links":["https://t.co/35OfnRa3J3","https://www.youtube.com/watch?v=-pgxbOjHsNA"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/-pgxbOjHsNA/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/-pgxbOjHsNA","width":1280}],"post_id":"2131467225362215024","post_url":"https://x.com/i/status/2131467225362215024","posted_at":"2026-12-11T19:12:41+00:00"},"quotes":"https://x.com/i/status/2131467225362215024","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.3 Astra one-shotted this jaw-dropping destruction game.
+>
+> It's fucking unreal. Watch this video.
+>
+> You have to try it: https://t.co/zSXTJEiG88 https://t.co/NH0MKJ1XMK
+
+**Quote** · <https://x.com/i/status/2131467225362215024>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/NH0MKJ1XMK> · <https://t.co/zSXTJEiG88> · <https://www.spawn.co/@mattshumer/aftershock>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg>)](<https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg>)
+
+### [@mattshumer_ · 2026-12-11T19:12:41+00:00](<https://x.com/i/status/2131467225362215024>) · Quoted by [@mattshumer_](<https://x.com/i/status/2131474253505573013>)
+
+<!-- radar-text quote_post.text -->
+> I called GPT-6.2 utterly unusable.
+>
+> Then OpenAI sent me GPT-6.3 Astra.
+>
+> I've spent a week testing it, and it absolutely blew my mind.
+>
+> Watch my review: https://t.co/35OfnRa3J3
+
+**Links** · <https://t.co/35OfnRa3J3> · <https://www.youtube.com/watch?v=-pgxbOjHsNA>
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/-pgxbOjHsNA>) · [Cover](<https://img.youtube.com/vi/-pgxbOjHsNA/maxresdefault.jpg>)
 
 ## [@SenSanders · 2026-12-11T19:45:41+00:00](<https://x.com/i/status/2131475530050314609>)
 
@@ -268023,6 +272670,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZS3w-zWsAAE89K?format=jpg&amp;name=orig>)
 
+## [@7737439jeff · 2026-12-11T23:42:33+00:00](<https://x.com/i/status/2131535137682989495>)
+
+<!-- radar-post {"author":{"handle":"7737439jeff","id":"1469036875159638023","name":"kk"},"kind":"repost","post_id":"2131535137682989495","post_url":"https://x.com/i/status/2131535137682989495","posted_at":"2026-12-11T23:42:33+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 从这次纽约游行里一位韩裔组织者的话才了解到纽约华人社区这几年发生的事情：
+>
+> 1. 法拉盛近70%的受访亚裔选民反对在当地建造赌场，担心赌博成瘾、治安和社区环境等问题，但这个耗资80亿美元的赌场项目依然在2025年12月获得纽约州监管机构批准。
+> 2. 为了关闭 Rikers Island 监狱，纽约市政府从前任市长 Bill de Blasio（2014–2021年任职）任内就开始推动在曼哈顿 Chinatown 原有拘留所的旧址上建造一座近百米高的巨型监狱。当地华人多年来不断抗议、提起诉讼，项目依然进入了施工阶段。
+> 3. 在华人聚居的 Brooklyn Bensonhurst，市政府计划在居民区、托儿所和老人中心附近建造一个可容纳150名单身男性的 homeless shelter。当地居民持续抗议了600多天，Mamdani 上任后依然继续推进这个项目。
+>
+> 才意识到华裔在美国不仅被当作 forever foreigner，也被当作 forever pushover。最容易被忽视、最容易被 appease，牺牲其利益也不需要付出多少政治代价的群体。￼
+>
+> 西雅图的华人程序员都知道晚上不要去 Chinatown，因为那里是治安最差的地区之一，抢劫谋杀频发。但好像从来没有想过为什么是 Chinatown，为什么美国各地的 Chinatown 都经常面临类似的治安问题，又有多少是历史上长期的政治弱势造成的。
+>
+> 长期以来，我们这些从国内过来读书、工作的高薪 tech workers 都生活在自己的 bubble 里，除了偶尔去吃顿饭，根本不需要了解这些华人社区的里里外外，也不知道那里的华人这些年都在为什么事情抗争。
+>
+> 就像游行里说的，we hide behind our jobs and degrees，因为我们知道，在我们住的安全社区里，我们得到了 shelter。我们的 economic privilege 在很大程度上掩盖了华裔作为一个集体在政治上的弱势。￼
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@mayfer · 2026-12-12T00:36:28+00:00](<https://x.com/i/status/2131548704712819055>)
 
 <!-- radar-post {"author":{"handle":"mayfer","id":"14103325","name":"murat 🍥"},"kind":"repost","links":["https://t.co/JjtZSzXrFX"],"media":[{"height":2572,"id":"2131548632902246400","type":"photo","url":"https://pbs.twimg.com/media/HZTIMC2boAA2QEr.jpg","width":3018}],"post_id":"2131548704712819055","post_url":"https://x.com/i/status/2131548704712819055","posted_at":"2026-12-12T00:36:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131512385060155713","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -268250,6 +272918,23 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@DavidSacks · 2026-12-12T03:09:36+00:00](<https://x.com/i/status/2131587244045877295>)
+
+<!-- radar-post {"author":{"handle":"DavidSacks","id":"1137701","name":"David Sacks"},"kind":"repost","links":["https://t.co/Qec2z276FF"],"media":[{"duration":153.05,"format":"video/mp4","height":1080,"id":"2131575704349548544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131575704349548544/img/J9IvMF67n8WaBYHN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131575704349548544/vid/avc1/1920x1080/UNI0Zld9s5ZSfGS-.mp4","width":1920}],"post_id":"2131587244045877295","post_url":"https://x.com/i/status/2131587244045877295","posted_at":"2026-12-12T03:09:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Dario owns Washington.  https://t.co/Qec2z276FF
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Qec2z276FF>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131575704349548544/img/J9IvMF67n8WaBYHN.jpg>)](<https://video.twimg.com/amplify_video/2131575704349548544/vid/avc1/1920x1080/UNI0Zld9s5ZSfGS-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131575704349548544/vid/avc1/1920x1080/UNI0Zld9s5ZSfGS-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131575704349548544/img/J9IvMF67n8WaBYHN.jpg>)
+
 ## [@gussand · 2026-12-12T03:18:51+00:00](<https://x.com/i/status/2131589569527025676>)
 
 <!-- radar-post {"author":{"handle":"gussand","id":"7282372","name":"Gustavo S, PhD @ ✈️ Neurips, Sydney"},"kind":"repost","post_id":"2131589569527025676","post_url":"https://x.com/i/status/2131589569527025676","posted_at":"2026-12-12T03:18:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -268342,6 +273027,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZTlteYWkAAqYUv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZTlteYWkAAqYUv.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZTlteYWkAAqYUv?format=jpg&amp;name=orig>)
+
+## [@ShanghaoJin · 2026-12-12T03:43:35+00:00](<https://x.com/i/status/2131595794763649319>)
+
+<!-- radar-post {"author":{"handle":"ShanghaoJin","id":"858124064476479488","name":"Herman Jin"},"kind":"repost","post_id":"2131595794763649319","post_url":"https://x.com/i/status/2131595794763649319","posted_at":"2026-12-12T03:43:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 市场至今还有人认为，因为美国要制定whatever政策，所以有2.1GW算力要找买家
+>
+> 因为国会介入，所以中国就只能用HW芯片，任由模型训练止步不前了？
+>
+> 做梦吧，别幼稚了
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@trevposts · 2026-12-12T03:46:36+00:00](<https://x.com/i/status/2131596556067606925>)
 
@@ -268706,6 +273404,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZRp9gjWAAAI_Jr?format=jpg&amp;name=orig>)
 
+## [@Hog_democracy · 2026-12-12T04:48:32+00:00](<https://x.com/i/status/2131612140788494612>)
+
+<!-- radar-post {"author":{"handle":"Hog_democracy","id":"1898708233336066048","name":"🍉호그🎗 🌈"},"kind":"repost","post_id":"2131612140788494612","post_url":"https://x.com/i/status/2131612140788494612","posted_at":"2026-12-12T04:48:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Comrade__Max","id":"2126514058816069632","name":"맥스 ☭⚣"},"kind":"original","post_id":"2131053170508157382","post_url":"https://x.com/i/status/2131053170508157382","posted_at":"2026-12-10T15:47:23+00:00"},"quotes":"https://x.com/i/status/2131053170508157382","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 2022년에 백인이 아시안 죽이니까. 민주당이 Stop Asian Hate 외치고 공화당은 침묵하고, 올해는 흑인이 아시안 죽이니까, 공화당이 Stop Asian Hate 외치고 민주당은 침묵함. 걍 미국 사회에서 아시안은 그런 존재임
+
+**Quote** · <https://x.com/i/status/2131053170508157382>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Comrade__Max · 2026-12-10T15:47:23+00:00](<https://x.com/i/status/2131053170508157382>) · Quoted by [@Hog_democracy](<https://x.com/i/status/2131612140788494612>)
+
+<!-- radar-text quote_post.text -->
+> 백인들한테 증오범죄당한 아시아계 미국인들이 아니라, 하필 흑인들에게 살해당한 아시아계 미국인들을 위해서만 추모의 물결이 이어지는 이유는 뭐지?
+> 그 답은 간단함
+> 백인들이 자꾸 아시아인과 흑인들을 분열시키려고 이런 사건들을 이용해먹기 때문임
+
 ## [@Kenntnis22 · 2026-12-12T04:55:00+00:00](<https://x.com/i/status/2131613767465046268>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1200,"id":"2131537506248114176","type":"photo","url":"https://pbs.twimg.com/media/HZS-EY1XQAANBTR.jpg","width":849}],"post_id":"2131613767465046268","post_url":"https://x.com/i/status/2131613767465046268","posted_at":"2026-12-12T04:55:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/EicIZqFdc4"],"media":[{"duration":59.373,"format":"video/mp4","height":1280,"id":"2131353500281946112","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131353500281946112/img/Epkjvzoq1Nyd4Ltw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131353500281946112/vid/avc1/720x1280/PKlIbp6LRmSHQoJc.mp4","width":720}],"post_id":"2131353564706435127","post_url":"https://x.com/i/status/2131353564706435127","posted_at":"2026-12-11T11:41:03+00:00"},"quotes":"https://x.com/i/status/2131353564706435127","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -268928,6 +273644,66 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@Nico1_Fn · 2026-12-12T10:06:12+00:00](<https://x.com/i/status/2131692082637185155>)
+
+<!-- radar-post {"author":{"handle":"Nico1_Fn","id":"4258489634","name":"FN 酚鍩"},"kind":"repost","post_id":"2131692082637185155","post_url":"https://x.com/i/status/2131692082637185155","posted_at":"2026-12-12T10:06:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Nico1_Fn","id":"4258489634","name":"FN 酚鍩"},"kind":"quote","post_id":"2131681632352702817","post_url":"https://x.com/i/status/2131681632352702817","posted_at":"2026-12-12T09:24:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Corsica267","id":"561832399","name":"本杰明乌萨奇"},"kind":"original","links":["https://t.co/UQUADFmS7U"],"media":[{"height":1412,"id":"2131642279161192449","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-WbYAEDNU7.jpg","width":2048},{"height":1412,"id":"2131642279127552000","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-OaEAAeaFR.jpg","width":2048},{"height":1412,"id":"2131642279144382465","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-Sa4AEma6M.jpg","width":2048},{"height":1412,"id":"2131642279136038912","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-QbkAA80Vd.jpg","width":2048},{"height":1412,"id":"2131642279131811840","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-PbEAAp_J_.jpg","width":2048},{"height":1412,"id":"2131642279144325120","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-SaAAA_2rQ.jpg","width":2048},{"height":1412,"id":"2131642279169507328","type":"photo","url":"https://pbs.twimg.com/media/HZUdW-YaQAAyQyP.jpg","width":2048}],"post_id":"2131643006818369587","post_url":"https://x.com/i/status/2131643006818369587","posted_at":"2026-12-12T06:51:11+00:00"},"quotes":"https://x.com/i/status/2131643006818369587"},"quotes":"https://x.com/i/status/2131681632352702817","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 美联储的底牌其实非常清楚。2025 年底先松绑补充杠杆率（eSLR），2026 年 3 月同步抛出 GSIB 和两份风险资本提案，10 月配合修改压力测试模型，期间直接拒绝了反对派延长 180 天征求意见期的要求，12 月火速定稿。从提案到终稿，凡是卡着大行资产负债表和传统信贷脖子的地方（比如 2027 年 GSIB 封顶 2026 年水平、GDP 挂钩基准期倒推、放弃扩大“承诺”定义、给房贷和 MSA 减负）几乎全让步了；但凡是涉及银行暗雷和影子银行的地方（中型银行 AOCI 浮亏必须入账、回购与衍生品按日均计算、把私募股权和私募信贷塞进“金融机构”关联度考核）一步没退。   嘴上说的是优化风险敏感度、控通胀，但归根结底，现在世界上所有主要经济体其实只有一个目标，也只能有一个目标，那就是化债。区别只在于怎么化。美联储不敢轻易重启 QE 印钱买债（一印钱通胀就炸、美元信用也扛不住），所以华尔街和美联储整出来的路子，就是“紧货币 + 宽监管”——用给银行松绑来替代央行印钱，把 8 家华尔街大行重新变成美债市场的“蓄水池”和做市商。具体手段全是冲着给美债和回购（Repo）管道腾空间去的：砍掉短期批发融资（STWF）里的风险加权资产（RWA）分母，撤掉大行囤国债的“惩罚税”；用全年日均/月均堵死年底突击收缩回购“粉饰报表”的漏洞；把方法 2 系数除以 1.2 并挂钩名义 GDP，光 GSIB 缓冲就释放了约 230 亿美元空间。同时废除大行繁琐的“双轨制”改用单一扩展风险法（ERBA），下调企业贷（95%）、消费贷（90%）和低杠杆房贷权重，把信用挂钩票据（CLN）这类预付信用保护和合规保险担保合法化，方便银行把信用风险往外转；再逼着中型银行用五年把债券浮亏（AOCI）吐干净，提前排掉“硅谷银行式”的雷。   把这套化债逻辑放进 2027 年的利率周期里，美股的剧本就很清晰了。为了控通胀、稳美元，2027 年大概率是不降息、甚至重新进入加息周期的高利率环境。按表层逻辑，大家一听加息就觉得美股要进全面熊市，但这次不会那么糟糕——综合新规和压力测试改革，一二类大行资本要求降 4.1%，三四类降 5.2%，中小银行降约 8%，大行的总损失吸收能力（TLAC）和长期债硬性发行压力分别少了 560 亿和 200 亿美元。过去加息之所以把大盘直接打崩，往往是因为高利率先捅破了银行体系或美债回购管道；现在美联储提前把防火墙砌牢了，既能顶住压力维持高利率控通胀、不用被迫印钱，又能托住传统低风险板块和核心大盘股的底座，很难出现 2008 年那种全线崩盘的全面熊市。   但对今年这波牛市里炒上天的高 Beta 股来说，这种“紧货币 + 宽监管”就是精准打击。银行松绑腾出来的空间，优先流向的是美债和传统低风险资产；而且大行给私募信贷、BDC 这些影子银行输血的成本被专门提上去了。2027 年在利率不降反升、美债持续抽血的背景下，像今年那些 Neocloud 以及部分二三线半导体之类、自己不造血全靠不断发债和非银融资续命的公司，只会炸得又大又响。让这些泡沫自然出清，既能顺手抽干过热需求帮着压通胀，又不伤及美债和大盘底座——防火墙已经砌好了，它们炸得再惨，美联储也完全没必要为了救它们去转向放水。
+
+**Quote** · <https://x.com/i/status/2131681632352702817>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Nico1_Fn · 2026-12-12T09:24:40+00:00](<https://x.com/i/status/2131681632352702817>) · Quoted by [@Nico1_Fn](<https://x.com/i/status/2131692082637185155>)
+
+<!-- radar-text quote_post.text -->
+> 巴塞尔好像本来就不太能约束到美国GSIB….（吗的两千页pdf是给人看的啊，开始加班
+
+**Quote** · <https://x.com/i/status/2131643006818369587>
+
+#### [@Corsica267 · 2026-12-12T06:51:11+00:00](<https://x.com/i/status/2131643006818369587>) · Quoted by [@Nico1_Fn](<https://x.com/i/status/2131681632352702817>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 日你妈美联储下手够狠啊，银行系统要变天了。
+> 给鲍威尔和沃什跪了。
+> @Vincentqt03 @Angbadada @NullableX @flrande&#32;
+> 明年预期全部要逆转了。
+> 谁写吧….原报告一千七百页…我跳着看了三百多….
+> 这么大的事居然完全没讨论？？？ https://t.co/UQUADFmS7U
+
+**Links** · <https://t.co/UQUADFmS7U>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZUdW-WbYAEDNU7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-WbYAEDNU7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-WbYAEDNU7?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZUdW-OaEAAeaFR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-OaEAAeaFR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-OaEAAeaFR?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZUdW-Sa4AEma6M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-Sa4AEma6M.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-Sa4AEma6M?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZUdW-QbkAA80Vd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-QbkAA80Vd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-QbkAA80Vd?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZUdW-PbEAAp_J_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-PbEAAp_J_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-PbEAAp_J_?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZUdW-SaAAA_2rQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-SaAAA_2rQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-SaAAA_2rQ?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZUdW-YaQAAyQyP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZUdW-YaQAAyQyP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZUdW-YaQAAyQyP?format=jpg&amp;name=orig>)
+
 ## [@0xWhiteMage · 2026-12-12T10:19:51+00:00](<https://x.com/i/status/2131695518938177962>)
 
 <!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":682,"id":"2131691326437781504","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZVJ95sa8AAmQ-3.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZVJ95sa8AAmQ-3.mp4","width":868}],"post_id":"2131695518938177962","post_url":"https://x.com/i/status/2131695518938177962","posted_at":"2026-12-12T10:19:51+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -269132,6 +273908,23 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@aidenguoai · 2026-12-12T11:32:12+00:00](<https://x.com/i/status/2131713727875735894>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/DHTXMy6zlu"],"media":[{"duration":31.718,"format":"video/mp4","height":720,"id":"2131713112814350336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131713112814350336/img/ngUC6CboJBYALT01.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131713112814350336/vid/avc1/1688x720/E-Ig8pxWWlLTFFCb.mp4","width":1688}],"post_id":"2131713727875735894","post_url":"https://x.com/i/status/2131713727875735894","posted_at":"2026-12-12T11:32:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI Anime has been solved. Thank you Kling. https://t.co/DHTXMy6zlu
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/DHTXMy6zlu>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131713112814350336/img/ngUC6CboJBYALT01.jpg>)](<https://video.twimg.com/amplify_video/2131713112814350336/vid/avc1/1688x720/E-Ig8pxWWlLTFFCb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131713112814350336/vid/avc1/1688x720/E-Ig8pxWWlLTFFCb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131713112814350336/img/ngUC6CboJBYALT01.jpg>)
+
 ## [@hrguid · 2026-12-12T11:49:09+00:00](<https://x.com/i/status/2131717992895611391>)
 
 <!-- radar-post {"author":{"handle":"hrguid","id":"69236662","name":"Harsha"},"kind":"repost","links":["https://t.co/k3eYTVhIBs"],"media":[{"height":1350,"id":"2131717297756844032","type":"photo","url":"https://pbs.twimg.com/media/HZVhloZaMAAqOdi.jpg","width":1080}],"post_id":"2131717992895611391","post_url":"https://x.com/i/status/2131717992895611391","posted_at":"2026-12-12T11:49:09+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -269208,6 +274001,36 @@
 **Reposted by** @joshua_saxe · repost time unknown
 
 **Links** · <https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main> · <https://t.co/MaVpRYYwBY>
+
+## [@VesselGhost1984 · 2026-12-12T12:56:27+00:00](<https://x.com/i/status/2131734930027593906>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","media":[{"duration":1423.486,"format":"video/mp4","height":1920,"id":"2131734693347201024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131734693347201024/img/wyB33ZvP32Ta5Mbc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131734693347201024/vid/avc1/1080x1920/HKxl_tjhdGTcIcSe.mp4","width":1080}],"post_id":"2131734930027593906","post_url":"https://x.com/i/status/2131734930027593906","posted_at":"2026-12-12T12:56:27+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> An attack happened in Milwaukee. In under three hours, @NYCMayor  posted and ordered extra NYPD patrols "as a precaution."
+> For Jacky Liang, seven days of silence.&#32;
+> And nothing done.
+>
+> @AOC followed twenty minutes later. Instantly "devastated."
+> For Jacky Liang: 12 days.
+> Then she turned right around to her 10M-follower main account to announce a 2028 run.
+>
+> @BarackObama is still on X, sharing his book list and "these songs on repeat."
+> Pinned at the top: his Democracy Forum speech on the "importance of building trust."
+> On Jacky Liang: Not even a word.
+>
+> Trust?
+> What else does he want us to trust them with?
+> I still prefer 1990s Democrat Joe Biden.
+> At least he acts like a human being.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131734693347201024/img/wyB33ZvP32Ta5Mbc.jpg>)](<https://video.twimg.com/amplify_video/2131734693347201024/vid/avc1/1080x1920/HKxl_tjhdGTcIcSe.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131734693347201024/vid/avc1/1080x1920/HKxl_tjhdGTcIcSe.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131734693347201024/img/wyB33ZvP32Ta5Mbc.jpg>)
 
 ## [@chunxiangai · 2026-12-12T13:26:46+00:00](<https://x.com/i/status/2131742558363750677>)
 
@@ -269770,6 +274593,29 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@kabumaru555 · 2026-12-12T15:56:26+00:00](<https://x.com/i/status/2131780222253236361>)
+
+<!-- radar-post {"author":{"handle":"kabumaru555","id":"4713564422","name":"かぶまる"},"kind":"repost","media":[{"duration":30,"format":"video/mp4","height":1080,"id":"2131778237500108800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131778237500108800/img/HUmalQrO6ExKAzF2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131778237500108800/vid/avc1/1920x1080/_0zkY0phdA0iKj78.mp4","width":1920}],"post_id":"2131780222253236361","post_url":"https://x.com/i/status/2131780222253236361","posted_at":"2026-12-12T15:56:26+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 最新AIに、18年前のソフトを与えたらどうなるのか？🔥
+> Three.jsもBlenderも綺麗な映像はもう見飽きた😎
+>
+> そこでワイが引っ張り出してきたのは、まさかのMikuMikuDance（MMD）www
+>
+> Astra 6.3に与えた指示は、
+> 「キレッキレのダンスでMMD最大のパフォーマンスを引き出せ！！」
+> MMDの初公開は2008年2月24日。
+> 「日本のオタク文化、ここに蘇る。」
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131778237500108800/img/HUmalQrO6ExKAzF2.jpg>)](<https://video.twimg.com/amplify_video/2131778237500108800/vid/avc1/1920x1080/_0zkY0phdA0iKj78.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131778237500108800/vid/avc1/1920x1080/_0zkY0phdA0iKj78.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131778237500108800/img/HUmalQrO6ExKAzF2.jpg>)
+
 ## [@iecbearli · 2026-12-12T16:02:55+00:00](<https://x.com/i/status/2131781855469002956>)
 
 <!-- radar-post {"author":{"handle":"iecbearli","id":"1880796500735000576","name":"白熊发疯君"},"kind":"repost","media":[{"height":984,"id":"2131781376689278976","type":"photo","url":"https://pbs.twimg.com/media/HZWb3hBbkAA78EB.jpg","width":1402}],"post_id":"2131781855469002956","post_url":"https://x.com/i/status/2131781855469002956","posted_at":"2026-12-12T16:02:55+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -270067,6 +274913,86 @@
 
 **Links** · <https://t.co/nKaZMsfSHC> · <https://www.theargumentmag.com/p/vote-on-the-worst-tweets-of-2026>
 
+## [@1904shanhua · 2026-12-12T17:25:15+00:00](<https://x.com/i/status/2131802573711753368>)
+
+<!-- radar-post {"author":{"handle":"1904shanhua","id":"974143704234475522","name":"钝初"},"kind":"repost","post_id":"2131802573711753368","post_url":"https://x.com/i/status/2131802573711753368","posted_at":"2026-12-12T17:25:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"1904shanhua","id":"974143704234475522","name":"钝初"},"kind":"original","media":[{"height":2048,"id":"2131794849372516352","type":"photo","url":"https://pbs.twimg.com/media/HZWoHurbMAAxokt.jpg","width":1269},{"height":2048,"id":"2131794849368256512","type":"photo","url":"https://pbs.twimg.com/media/HZWoHuqaMAAYZMY.jpg","width":1250},{"height":2048,"id":"2131794849372450816","type":"photo","url":"https://pbs.twimg.com/media/HZWoHuraMAAgUX6.jpg","width":1262},{"height":2048,"id":"2131794849389240320","type":"photo","url":"https://pbs.twimg.com/media/HZWoHuvaYAAZA4Q.jpg","width":1272}],"post_id":"2131794854430781947","post_url":"https://x.com/i/status/2131794854430781947","posted_at":"2026-12-12T16:54:34+00:00"},"quotes":"https://x.com/i/status/2131794854430781947","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 很多人以为美国黑人就是铁板一块，根本不知道，哪怕是在美国自己的DEI（多元、公平与包容）和平权法案政策下，真正把政策红利吃干抹净的，根本不是铁锈带的底层黑人，而是前面提到的非洲和加勒比海高学历新移民及其后代。
+>
+> 今天美国黑人精英阶层的核心班底，其实很大一部分就是这批新移民和移民二代。目前第一代和第二代黑人移民加起来，已经占到全美黑人总人口的四分之一左右，主要分两股力量：
+>
+> 一股是尼日利亚、加纳、肯尼亚、埃塞俄比亚这些非洲高学历新移民，大多靠留学、H-1B技术移民或高技能抽签绿卡过来。
+>
+> 他们接受过英联邦教育，底子好、家庭完整，扎堆在医生、药剂师、工程师、高校教授和法律金融圈，光25岁以上的尼日利亚裔拿本科学历以上的比例就高达60%以上，硕博和医学法学博士比例接近30%，比白人和华裔整体平均值还要高；
+>
+> 另一股是二战后陆续移居美国的牙买加、特立尼达和多巴哥等加勒比海裔移民，没有美国本土种族隔离的历史包袱，在政界、司法界和商界根基深厚，像前国务卿鲍威尔、前副总统哈里斯的父亲都是这一路走出来的。
+>
+> 可美国政策设计者偷懒，在人口普查、大学招生和企业招聘表格里只看肤色，把所有黑皮肤的人全打包成一个叫“Black or African American”的标签。结果直接造成了一个极其荒诞的制度性错配：
+>
+> 当年美国本土黑人祖辈用几百年奴隶制和民权运动流血抗争换来的“历史补偿”，全被1965年之后才买机票自愿移民美国的非洲医生家庭、肯尼亚留学生后代、牙买加精英子女给截胡了。
+>
+> 有几个摆在明面上的硬数据，任何一个在美国高校或大企业待过的人都很清楚：
+>
+> 第一，常春藤盟校里的黑人学生到底是谁？虽然黑人新移民及二代只占全美适龄黑人青年的13%到15%左右，但普林斯顿大学的追踪调查证实，全美二十多所顶尖名校里，黑人新移民及二代子女占据了非裔新生名额的40%以上。
+>
+> 早在二十年前，哈佛大学自己的黑人研究教授亨利·路易斯·盖茨就公开点破过，哈佛本科录取的“非裔学生”里，多达三分之二是非洲和加勒比海新移民的子女，真正祖辈在南方种植园当过奴隶的美国本土黑人连三分之一都不到。
+>
+> 第二，华尔街、硅谷和大型跨国企业完成DEI指标的捷径是什么？就是招非洲和加勒比海新移民。
+>
+> 对企业HR来说，招一个成长在芝加哥南区破碎家庭里的本土底层黑人，要承担巨大的培训成本和文化摩擦风险；但招一个尼日利亚裔、加纳裔或者牙买加裔的名校毕业生，既能完美填满公司的“非裔高管/工程师”多元化考核指标，人家又没有历史创伤、工作拼命、完全认同中产职场规则。
+>
+> 包括奥巴马（父亲是肯尼亚留学生）和哈里斯，本质上走的都是这条精英新移民的路径，跟南方种植园奴隶后代根本不是一回事。
+>
+> 第三，正是因为这批高学历新移民拉高了整个“非裔”群体的名校录取率和高管比例，直接把美国本土黑人给看急眼了。
+>
+> 这几年美国本土黑人内部爆发了一场声势浩大的ADOS（“美国奴隶后代”）运动，天天在网上和政坛开炮，指责联邦政府和白左精英用“肤色一刀切”的DEI政策偷梁换柱——表面上看着名校和投行里黑人面孔越来越多，好像社会公平了，实际上真正需要被拉一把的铁锈带和内城本土黑人依然停滞不前，他们的历史债被外来的非洲和加勒比海精英领走了。
+>
+> 那些在中文圈里天天拿着几张内城底层黑人的照片搞基因决定论、或者喊着“黑人永远焊死在食物链最底层”的左派，对美国真实的人口结构、移民筛选机制和DEI博弈一无所知。
+>
+> 美国真正的问题从来不是什么“基因”“文化”，而是阶级固化、产业空心化，以及懒政的“身份政治”标签把截然不同的群体硬塞进同一个筐里。
+
+**Quote** · <https://x.com/i/status/2131794854430781947>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@1904shanhua · 2026-12-12T16:54:34+00:00](<https://x.com/i/status/2131794854430781947>) · Quoted by [@1904shanhua](<https://x.com/i/status/2131802573711753368>)
+
+<!-- radar-text quote_post.text -->
+> 这个菁菁乐道智商很低，还在嘲笑黑人。我敢说她生活中根本没有见过黑人，哪怕见过，也绝对不是在什么加州的公立高中里——她编的那个“1928年成立、2000年代变成100%黑人学校”的故事破绽百出，南加州七八十年代之后黑人社区早就被拉丁裔填满了，哪来的100%黑人学校？况且加州公立学校教师资格卡得那么严，就她这水平也混不进去。就她这种言论，如果真有教师资格，公开发表此类言论，你看会不会吃官司、被学区直接开除？事实是，她根本就没取得过正式教师资格，顶多就是去当了几天助教，看看特教班的孩子。
+>
+> 要在加州当老师，需要过CBEST考试、修完CTC的专业课程，还要熬几百个小时的无薪实习。她一方面吹自己在南加州高档社区居住，一方面说自己在几乎纯黑人的高中任教，你信吗？任何在加州生活过、有基本常识的人都知道，南加州最大的族裔是拉丁裔，亚裔人口也远远大于非裔，跟美国东部或者中西部非裔集中的情况，完全是两回事。
+>
+> 美国黑人内部差距极大，把他们当成一个整体来评价，就跟把印尼讲闽南话的华裔和新疆兵团的汉人混为一谈一样荒唐。我举几个例子：
+>
+> 第一类，学历和财富非常高的加勒比海黑人，二战后大量移居美国，比如牙买加、特立尼达和多巴哥这些人。他们的处境比二战后甚至冷战后移居美国的欧洲斯拉夫人、德国人之类的好得多，因为没有经历过美国本土的种族隔离创伤，英语好，学历高，出了很多律师、医生之类的精英，像前国务卿鲍威尔、哈里斯的父亲都是牙买加移民精英，畅销书作家马尔科姆·格拉德威尔也是牙买加裔。
+>
+> 第二类，这几十年移居美国的非洲精英，也是英语好，学历高，在劳动力就业市场很受欢迎。根据美国人口普查局的数据，尼日利亚裔美国人拿本科学历以上的比例比华裔平均值还要高，在休斯顿、巴尔的摩等地有成片的尼日利亚医生和工程师社区。包括皖北保守主义者徐思远天天嘲笑的索马里裔议员奥马尔，还有奥巴马的父亲（肯尼亚留学生）、写《美国佬》的尼日利亚作家阿迪契，当然也有很多肯尼亚、加纳等国的移民，这类群体数量庞大，家庭完整，社区也很稳定。
+>
+> 第三类，是美国独立战争以来就是自由民的黑人，你可以去看看美剧《The Gilded Age》（《镀金时代》），里面就有那种精英黑人，住大House，去玛莎葡萄园岛的橡树崖度假，骨子里和南方刚解放的前奴隶阶层隔绝。剧里纽波特黑人上流社会的原型就是19世纪的餐饮地产大亨唐宁家族，著名学者杜波依斯也是北方自由黑人家庭出身，费城和华盛顿早就有一批这样的黑人老钱阶层。
+>
+> 第四类，就是工业化时代铁锈带的工人阶级黑人，这些黑人和MAGA红脖子白人的社区衰败是一回事，单亲，吸毒，暴力，而恰恰这类人在铁锈带又很多。他们很多都是曾经的南方前奴隶，后来在大迁徙里去了芝加哥、底特律当工人，或者像巴尔的摩之类的地方（比如米歇尔·奥巴马的祖辈就是这样北迁到芝加哥南区当水务工人的）。上世纪五六十年代工厂还在的时候，这些黑人工人社区一样家庭完整、收入体面，后来随着制造业外流和福利制度的负面影响，他们和阿巴拉契亚山区的红脖子白人掉进了同一个坑里，这纯粹是阶级和产业变迁的问题，跟基因扯不上半毛钱关系。
+>
+> 吹什么华裔智商高，纯属扯淡，多少中国留学生，作业和论文，是在网上找肯尼亚内罗毕的黑人大学生代写的？人家是英联邦教育底子，英文写作甩普通中国留学生几条街，天天在代写平台上赚华裔留学生的钱，按照菁菁乐道这种人的逻辑，这笔智商账又该怎么算？
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZWoHurbMAAxokt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWoHurbMAAxokt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWoHurbMAAxokt?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZWoHuqaMAAYZMY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWoHuqaMAAYZMY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWoHuqaMAAYZMY?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZWoHuraMAAgUX6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWoHuraMAAgUX6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWoHuraMAAgUX6?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZWoHuvaYAAZA4Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWoHuvaYAAZA4Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWoHuvaYAAZA4Q?format=jpg&amp;name=orig>)
+
 ## [@CB_Cotton · 2026-12-12T17:34:42+00:00](<https://x.com/i/status/2131804954952335832>)
 
 <!-- radar-post {"author":{"handle":"CB_Cotton","id":"1858322876","name":"CB Cotton"},"kind":"repost","links":["https://t.co/XmUQElQB2i"],"media":[{"duration":73.568,"format":"video/mp4","height":1920,"id":"2131804480899276800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4","width":1080}],"post_id":"2131804954952335832","post_url":"https://x.com/i/status/2131804954952335832","posted_at":"2026-12-12T17:34:42+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
@@ -270085,6 +275011,43 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>)](<https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2131804480899276800/vid/avc1/1080x1920/HVRhNahvlFjtao9l.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131804480899276800/img/nuuzrqygeyBTAROf.jpg>)
+
+## [@kimmonismus · 2026-12-12T17:35:44+00:00](<https://x.com/i/status/2131805215082828086>)
+
+<!-- radar-post {"author":{"handle":"kimmonismus","id":"1573399256836309009","name":"Chubby♨️"},"kind":"repost","media":[{"height":286,"id":"2131805077341900800","type":"photo","url":"https://pbs.twimg.com/media/HZWxbE1WkAAP9JU.jpg","width":1568},{"height":229,"id":"2131805098405679104","type":"photo","url":"https://pbs.twimg.com/media/HZWxcTTWUAAecMz.jpg","width":1568},{"height":1352,"id":"2131805173085286400","type":"photo","url":"https://pbs.twimg.com/media/HZWxgpgWsAAUE4s.png","width":2180}],"post_id":"2131805215082828086","post_url":"https://x.com/i/status/2131805215082828086","posted_at":"2026-12-12T17:35:44+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Holy! OpenAI just released 12 new mathematics papers, claiming to have solved several of the most important open problems in mathematics.
+>
+> Among them:
+> - The extended Riemann hypothesis, a stronger version of the famous $1 million Millennium Prize Problem.
+> - The abc conjecture, one of the central problems in number theory.
+> - Schanuel’s conjecture, which would finally establish that π and e are algebraically independent.
+> OpenAI also released machine-checkable proofs in Lean for all three.
+>
+> But what I find particularly fascinating is how OpenAI got there:
+>
+> A mathematical framework originally developed to study the computational complexity of matrix multiplication turned out to be useful for solving seemingly unrelated problems in number theory.
+>
+> AI developing new mathematical theories and discovering unexpected connections between entire fields of mathematics.
+>
+> Absolutely remarkable. And that was just hours after 6.3 release! We knew there were sitting on breahkroughs!
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZWxbE1WkAAP9JU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWxbE1WkAAP9JU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWxbE1WkAAP9JU?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZWxcTTWUAAecMz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZWxcTTWUAAecMz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZWxcTTWUAAecMz?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZWxgpgWsAAUE4s?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZWxgpgWsAAUE4s.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZWxgpgWsAAUE4s?format=png&amp;name=orig>)
 
 ## [@AcerFur · 2026-12-12T17:40:06+00:00](<https://x.com/i/status/2131806313634021661>)
 
@@ -270332,6 +275295,88 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131245355014803456/img/D20Zu1u9Hv3zOOc6.jpg>)](<https://video.twimg.com/amplify_video/2131245355014803456/vid/avc1/1280x720/S1YpftMTyExz-6hU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2131245355014803456/vid/avc1/1280x720/S1YpftMTyExz-6hU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131245355014803456/img/D20Zu1u9Hv3zOOc6.jpg>)
+
+## [@9000yearsold · 2026-12-12T21:20:02+00:00](<https://x.com/i/status/2131861660717793324>)
+
+<!-- radar-post {"author":{"handle":"9000yearsold","id":"51984050","name":"旅行的鲑鱼🇺🇦"},"kind":"repost","post_id":"2131861660717793324","post_url":"https://x.com/i/status/2131861660717793324","posted_at":"2026-12-12T21:20:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"9000yearsold","id":"51984050","name":"旅行的鲑鱼🇺🇦"},"kind":"reply","post_id":"2131834919420858427","post_url":"https://x.com/i/status/2131834919420858427","posted_at":"2026-12-12T19:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"9000yearsold","id":"51984050","name":"旅行的鲑鱼🇺🇦"},"kind":"original","post_id":"2131833137097494541","post_url":"https://x.com/i/status/2131833137097494541","posted_at":"2026-12-12T19:26:42+00:00"},"reply_to":"https://x.com/i/status/2131833137097494541"},"quotes":"https://x.com/i/status/2131834919420858427","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Bellevue的集会观感：
+> 台上台下很明显是割裂的。台上的柔弱温婉发言常被台下“justice”的口号声打断。
+> 集会后绕着街道走了一圈，秩序井然等红绿灯，走人行道不占车道
+> 游行队伍的口号集中在justice for Jacky；a murder is a murder; stop Asian Hate。
+> 现有的华人组织基本都是在民主党框架内，台上也就这点动静了。台下声音才是真实的。可惜美国只有两党制，一边白人至上另一边黑人至上。如果议会制亚裔会更有声音。
+> 比21年的人数多至少五倍。
+
+**Quote** · <https://x.com/i/status/2131834919420858427>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@9000yearsold · 2026-12-12T19:33:47+00:00](<https://x.com/i/status/2131834919420858427>) · Quoted by [@9000yearsold](<https://x.com/i/status/2131861660717793324>)
+
+<!-- radar-text quote_post.text -->
+> 台上发言（体制内）强调的：heartbreak，love，unite，history…
+> 台下听众：Justice！Justice！Justice！
+
+**Reply to** · <https://x.com/i/status/2131833137097494541>
+
+#### [@9000yearsold · 2026-12-12T19:26:42+00:00](<https://x.com/i/status/2131833137097494541>) · Reply context for [@9000yearsold](<https://x.com/i/status/2131834919420858427>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> 集会开始半个小时了，一个南亚面孔还没见到。
+> （就阐述一个fact）
+
+## [@usakes_zhang · 2026-12-12T21:28:02+00:00](<https://x.com/i/status/2131863673513853363>)
+
+<!-- radar-post {"author":{"handle":"usakes_zhang","id":"1619210157552185344","name":"usakes"},"kind":"repost","links":["https://t.co/pSohmqMorD"],"media":[{"height":2048,"id":"2131863667759345664","type":"photo","url":"https://pbs.twimg.com/media/HZXmtfJbcAApUaU.jpg","width":1536}],"post_id":"2131863673513853363","post_url":"https://x.com/i/status/2131863673513853363","posted_at":"2026-12-12T21:28:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCraft","id":"341063707","name":"Andrew Craft"},"kind":"original","links":["https://t.co/rsDUYteKBW"],"media":[{"height":2048,"id":"2131821041622171648","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UaXwAAdVzH.jpg","width":1536},{"height":2048,"id":"2131821041701814272","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UtXAAAU9d5.jpg","width":1536},{"height":2048,"id":"2131821041651445760","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UhWcAAZ2D8.jpg","width":1536},{"height":1536,"id":"2131821041634734080","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UdXcAApDHc.jpg","width":2048},{"height":2048,"id":"2131821041626329088","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UbXMAA__Cd.jpg","width":1536},{"height":2048,"id":"2131821041664040960","type":"photo","url":"https://pbs.twimg.com/media/HZW_8UkWoAAkLh3.jpg","width":1536}],"post_id":"2131821067278983558","post_url":"https://x.com/i/status/2131821067278983558","posted_at":"2026-12-12T18:38:44+00:00"},"quotes":"https://x.com/i/status/2131821067278983558","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Who made this? 🤣🤣🤣🤣🤣 https://t.co/pSohmqMorD
+
+**Quote** · <https://x.com/i/status/2131821067278983558>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/pSohmqMorD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZXmtfJbcAApUaU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZXmtfJbcAApUaU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZXmtfJbcAApUaU?format=jpg&amp;name=orig>)
+
+### [@AndrewCraft · 2026-12-12T18:38:44+00:00](<https://x.com/i/status/2131821067278983558>) · Quoted by [@usakes_zhang](<https://x.com/i/status/2131863673513853363>)
+
+<!-- radar-text quote_post.text -->
+> Some of the signs today at the Jacky Liang Rally https://t.co/rsDUYteKBW
+
+**Links** · <https://t.co/rsDUYteKBW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZW_8UaXwAAdVzH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UaXwAAdVzH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UaXwAAdVzH?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZW_8UtXAAAU9d5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UtXAAAU9d5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UtXAAAU9d5?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZW_8UhWcAAZ2D8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UhWcAAZ2D8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UhWcAAZ2D8?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZW_8UdXcAApDHc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UdXcAApDHc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UdXcAApDHc?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZW_8UbXMAA__Cd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UbXMAA__Cd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UbXMAA__Cd?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZW_8UkWoAAkLh3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZW_8UkWoAAkLh3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZW_8UkWoAAkLh3?format=jpg&amp;name=orig>)
 
 ## [@CKCapitalxx · 2026-12-12T21:33:53+00:00](<https://x.com/i/status/2131865144187822322>)
 
@@ -270684,6 +275729,29 @@
 
 **Reply to** · <https://x.com/i/status/2131909557312180575> · shown elsewhere
 
+## [@sleepy0x13 · 2026-12-13T01:25:46+00:00](<https://x.com/i/status/2131923502248956145>)
+
+<!-- radar-post {"author":{"handle":"sleepy0x13","id":"1283227879698907136","name":"sleepy"},"kind":"repost","media":[{"height":1440,"id":"2131923489317900288","type":"photo","url":"https://pbs.twimg.com/media/HZYdHj0a0AAFmmH.jpg","width":1080}],"post_id":"2131923502248956145","post_url":"https://x.com/i/status/2131923502248956145","posted_at":"2026-12-13T01:25:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 超过 200 名密码学专家和学者联名发表公开信，反对 Anthropic 限制 Claude 回答部分密码学相关的数学问题。这些人中，不乏参与构建今天互联网加密体系的研究人员。
+>
+> 密码学家每天干的就是寻找漏洞、尝试破解加密系统，然后设计更安全的系统。如果 AI 已经强大到足以威胁现有的加密体系，那密码学家恰恰是最需要使用先进 AI 的一群人。
+>
+> 禁止他们使用 Claude，难道其他国家、其他机构、真正的攻击者就不会继续发展 AI、研究密码学了？
+>
+> Anthropic 所谓的安全，正在变成一种极其傲慢的权力主张，它认为自己的员工有资格研究危险的知识，而其他领域钻研了几十年的专家，却需要经过它的许可。
+>
+> 一家商业公司凭什么自封为人类知识的守门人？
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZYdHj0a0AAFmmH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZYdHj0a0AAFmmH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZYdHj0a0AAFmmH?format=jpg&amp;name=orig>)
+
 ## [@arthurctellis · 2026-12-13T01:36:12+00:00](<https://x.com/i/status/2131926125307683104>)
 
 <!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","link_card":{"title":"Misalignment reports and notices","url":"https://openai.com/safety-alignment/misalignment-reports/"},"links":["https://openai.com/safety-alignment/misalignment-reports/","https://t.co/6ZDAPR7YYW;","https://t.co/DgVIJRLJbA","https://t.co/EatAAyEPms","https://t.co/QLY4i50MXb","https://t.co/kv68mTAuwY;","https://www.anthropic.com/news/risk-report-updates","https://x.com/arthurctellis/status/2088263741892686030","https://x.com/arthurctellis/status/2093692031449047119","https://x.com/arthurctellis/status/2104018894549569723"],"post_id":"2131926125307683104","post_url":"https://x.com/i/status/2131926125307683104","posted_at":"2026-12-13T01:36:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -270724,6 +275792,29 @@
 
 **Links** · <https://openai.com/safety-alignment/misalignment-reports/> · <https://t.co/6ZDAPR7YYW;> · <https://t.co/DgVIJRLJbA> · <https://t.co/EatAAyEPms> · <https://t.co/QLY4i50MXb> · <https://t.co/kv68mTAuwY;> · <https://www.anthropic.com/news/risk-report-updates> · <https://x.com/arthurctellis/status/2088263741892686030> · <https://x.com/arthurctellis/status/2093692031449047119> · <https://x.com/arthurctellis/status/2104018894549569723>
 
+## [@aigeboku · 2026-12-13T01:42:42+00:00](<https://x.com/i/status/2131927761879204115>)
+
+<!-- radar-post {"author":{"handle":"aigeboku","id":"1639253863093116930","name":"AI様の下僕"},"kind":"repost","links":["https://t.co/fbvG6fHdv8"],"media":[{"duration":45.041,"format":"video/mp4","height":1072,"id":"2131927265546309632","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131927265546309632/img/NiCz9U0lODJo1Z9E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131927265546309632/vid/avc1/1888x1072/MypGQyFhXPmGDZeA.mp4","width":1888}],"post_id":"2131927761879204115","post_url":"https://x.com/i/status/2131927761879204115","posted_at":"2026-12-13T01:42:42+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 本当にKling4.5 Previewが好きすぎる。
+> アニメ作らないけど作りたくなる。
+>
+> 日本語も描写も音も全てが好き
+>
+> おかえり王様🙌
+> #KlingAI https://t.co/fbvG6fHdv8
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/fbvG6fHdv8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131927265546309632/img/NiCz9U0lODJo1Z9E.jpg>)](<https://video.twimg.com/amplify_video/2131927265546309632/vid/avc1/1888x1072/MypGQyFhXPmGDZeA.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131927265546309632/vid/avc1/1888x1072/MypGQyFhXPmGDZeA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131927265546309632/img/NiCz9U0lODJo1Z9E.jpg>)
+
 ## [@tszzl · 2026-12-13T02:18:07+00:00](<https://x.com/i/status/2131936675840618667>)
 
 <!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2131936675840618667","post_url":"https://x.com/i/status/2131936675840618667","posted_at":"2026-12-13T02:18:07+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131409963235119144","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -270734,6 +275825,36 @@
 **Reply to** · <https://x.com/i/status/2131409963235119144> · archived separately
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@Zen_with_AI · 2026-12-13T02:22:36+00:00](<https://x.com/i/status/2131937802619441261>)
+
+<!-- radar-post {"author":{"handle":"Zen_with_AI","id":"1767796454813536256","name":"山景城小路"},"kind":"repost","post_id":"2131937802619441261","post_url":"https://x.com/i/status/2131937802619441261","posted_at":"2026-12-13T02:22:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RealHanyaHu","id":"1439593497841987586","name":"Hanya Hu"},"kind":"original","links":["https://t.co/Sdzfaum9ok"],"media":[{"duration":122.458,"format":"video/mp4","height":1080,"id":"2131842069752623104","thumbnail_url":"https://pbs.twimg.com/media/HZXTJT6XkAErFPZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131842069752623104/vid/avc1/1080x1920/0pH3bHxvhNOQexsC.mp4","width":608}],"post_id":"2131864927468179523","post_url":"https://x.com/i/status/2131864927468179523","posted_at":"2026-12-12T21:33:01+00:00"},"quotes":"https://x.com/i/status/2131864927468179523","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 旧金山这个市长真不错！
+
+**Quote** · <https://x.com/i/status/2131864927468179523>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@RealHanyaHu · 2026-12-12T21:33:01+00:00](<https://x.com/i/status/2131864927468179523>) · Quoted by [@Zen_with_AI](<https://x.com/i/status/2131937802619441261>)
+
+<!-- radar-text quote_post.text -->
+> 旧金山游行现场
+>
+> 成千上万的人自发加入了游行队伍
+>
+> #JusticeForJacky&#32;
+> #StopAsianHate&#32;
+> #AsianLivesMatter  https://t.co/Sdzfaum9ok
+
+**Links** · <https://t.co/Sdzfaum9ok>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HZXTJT6XkAErFPZ?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2131842069752623104/vid/avc1/1080x1920/0pH3bHxvhNOQexsC.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131842069752623104/vid/avc1/1080x1920/0pH3bHxvhNOQexsC.mp4>) · [Cover](<https://pbs.twimg.com/media/HZXTJT6XkAErFPZ.jpg>)
 
 ## [@ZachariahSchwab · 2026-12-13T02:30:04+00:00](<https://x.com/i/status/2131939681952743927>)
 
@@ -270821,6 +275942,15 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
+## [@mranti · 2026-12-13T03:32:47+00:00](<https://x.com/i/status/2131955467656261870>)
+
+<!-- radar-post {"author":{"handle":"mranti","id":"5709522","name":"Michael Anti"},"kind":"repost","post_id":"2131955467656261870","post_url":"https://x.com/i/status/2131955467656261870","posted_at":"2026-12-13T03:32:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 梁杰财事件之后，华人不必用民主党/共和党这么二元的角度去看美国政客。每个政客应该有一个Jacky指数，来衡量他对华裔的态度、以及对华裔传统价值的尊重。这个指数是判断，在这个政客的政策下，华裔孩子们能否安全、健康和平等成长。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@TheAITimeline · 2026-12-13T03:45:00+00:00](<https://x.com/i/status/2131958539090604347>)
 
 <!-- radar-post {"author":{"handle":"TheAITimeline","id":"1698572439410589696","name":"The AI Timeline"},"kind":"repost","links":["https://arxiv.org/abs/2612.16126","https://t.co/lf8VEM0dys"],"media":[{"height":1748,"id":"2131830845115875328","type":"photo","url":"https://pbs.twimg.com/media/HZXI29RaQAAzRyT.jpg","width":1350}],"post_id":"2131958539090604347","post_url":"https://x.com/i/status/2131958539090604347","posted_at":"2026-12-13T03:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -270843,6 +275973,34 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZXI29RaQAAzRyT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZXI29RaQAAzRyT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZXI29RaQAAzRyT?format=jpg&amp;name=orig>)
+
+## [@TimSweeneyEpic · 2026-12-13T03:53:12+00:00](<https://x.com/i/status/2131960602813747691>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2131960602813747691","post_url":"https://x.com/i/status/2131960602813747691","posted_at":"2026-12-13T03:53:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/VUOqHXvX6Q"],"media":[{"height":788,"id":"2130349839796109312","type":"photo","url":"https://pbs.twimg.com/media/HZCF5GhbgAAAJ89.jpg","width":1080}],"post_id":"2130349842480402538","post_url":"https://x.com/i/status/2130349842480402538","posted_at":"2026-12-08T17:12:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130348692603597277"},"quotes":"https://x.com/i/status/2130349842480402538","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> This is a ban on fundamental work in key fields of mathematics including number theory. Disgraceful move by Anthropic. As the open letter by many of the world's top cryptographers argues, the tools of scientific progress should be widely available so everyone can benefit.
+
+**Quote** · <https://x.com/i/status/2130349842480402538>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@AndrewCurran_ · 2026-12-08T17:12:37+00:00](<https://x.com/i/status/2130349842480402538>) · Quoted by [@TimSweeneyEpic](<https://x.com/i/status/2131960602813747691>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic has updated their usage policy:
+>
+> 'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.' https://t.co/VUOqHXvX6Q
+
+**Quote** · <https://x.com/i/status/2130348692603597277> · shown elsewhere
+
+**Links** · <https://t.co/VUOqHXvX6Q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZCF5GhbgAAAJ89.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=jpg&amp;name=orig>)
 
 ## [@aaronscher · 2026-12-13T04:01:46+00:00](<https://x.com/i/status/2131962760179175591>)
 
@@ -271006,6 +276164,32 @@
 **Quote** · <https://x.com/i/status/2131642037740970300> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@akuai33 · 2026-12-13T08:37:38+00:00](<https://x.com/i/status/2132032184437637246>)
+
+<!-- radar-post {"author":{"handle":"akuai33","id":"2016036624770215936","name":"JIN"},"kind":"repost","media":[{"duration":45.041,"format":"video/mp4","height":464,"id":"2132031763065212928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132031763065212928/img/kP4GB7T1ad0Eq2GO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132031763065212928/vid/avc1/832x464/QRyLTBIQRAYEfykT.mp4","width":832}],"post_id":"2132032184437637246","post_url":"https://x.com/i/status/2132032184437637246","posted_at":"2026-12-13T08:37:38+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Kling 4.5 x Astra 6.3
+> これははっきり言って、
+> 1年かけてやっと実現できたスタイルですw
+> 海外兄貴の動画を色々と学ばせていただき、
+> 真似させていただきました。
+> ですので、オリジナルではないです！
+> OriginalはTapnowのスーパーエリートクリエイター KFさんよりです！
+> 強すぎます！！🔥
+>
+> これを元で色々とプロンプト改良する予定です！
+>
+> AIアニメ作るなら、Kling4.5、今まじで最強かも！
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132031763065212928/img/kP4GB7T1ad0Eq2GO.jpg>)](<https://video.twimg.com/amplify_video/2132031763065212928/vid/avc1/832x464/QRyLTBIQRAYEfykT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132031763065212928/vid/avc1/832x464/QRyLTBIQRAYEfykT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132031763065212928/img/kP4GB7T1ad0Eq2GO.jpg>)
 
 ## [@quantum_geoff · 2026-12-13T08:38:45+00:00](<https://x.com/i/status/2132032466663723444>)
 
@@ -271314,6 +276498,16 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@riaqn_zh · 2026-12-13T12:05:29+00:00](<https://x.com/i/status/2132084491292463535>)
+
+<!-- radar-post {"author":{"handle":"riaqn_zh","id":"1042159484112723970","name":"我与财务自由的距离"},"kind":"repost","post_id":"2132084491292463535","post_url":"https://x.com/i/status/2132084491292463535","posted_at":"2026-12-13T12:05:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我觉得大概率事件：在RSI加持下某个frontier lab在未来12个月内发现/发明取代transformer的新范式/最终范式，进一步加速RSI直至奇点。
+> （新范式指：持续学习/训推一体；时空局部性大幅降低硬件要求/能源成本同时允许线性scale）
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@raywang · 2026-12-13T12:33:33+00:00](<https://x.com/i/status/2132091553757761673>)
 
 <!-- radar-post {"author":{"handle":"raywang","id":"860873731886862336","name":"Ray Wang"},"kind":"repost","media":[{"height":2048,"id":"2132091528986198016","type":"photo","url":"https://pbs.twimg.com/media/HZa18wXXgAAW9a7.jpg","width":1536},{"height":2048,"id":"2132091528981995520","type":"photo","url":"https://pbs.twimg.com/media/HZa18wWXYAAvk0m.jpg","width":1536},{"height":2048,"id":"2132091529028050945","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWIAEqz_0.jpg","width":1536},{"height":2048,"id":"2132091529036525569","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXcAEwyUn.jpg","width":1536},{"height":2048,"id":"2132091529023950848","type":"photo","url":"https://pbs.twimg.com/media/HZa18wgXkAAiH5X.jpg","width":1536},{"height":2048,"id":"2132091529212633089","type":"photo","url":"https://pbs.twimg.com/media/HZa18xNWoAEmvGs.jpg","width":1536},{"height":2048,"id":"2132091529036439552","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjWIAAXvEg.jpg","width":1536},{"height":2048,"id":"2132091529053319168","type":"photo","url":"https://pbs.twimg.com/media/HZa18wnXsAAhNju.jpg","width":1536},{"height":2048,"id":"2132091529032339457","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXkAEFOtv.jpg","width":1536},{"height":2048,"id":"2132091529032314880","type":"photo","url":"https://pbs.twimg.com/media/HZa18wiXMAA_UM9.jpg","width":1536},{"height":2048,"id":"2132091529069985792","type":"photo","url":"https://pbs.twimg.com/media/HZa18wrWAAAvXFJ.jpg","width":1536},{"height":2048,"id":"2132091529040723968","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXgAAyxnT.jpg","width":1536},{"height":2048,"id":"2132091529036521472","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXYAAog7g.jpg","width":1536},{"height":2048,"id":"2132091529040678912","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkW0AAUgvI.jpg","width":1536},{"height":2048,"id":"2132091529036484608","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjW0AAN5H_.jpg","width":1536},{"height":2048,"id":"2132091529040711680","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkXUAA50Wr.jpg","width":1536},{"height":2048,"id":"2132091529036533760","type":"photo","url":"https://pbs.twimg.com/media/HZa18wjXkAAzaZ-.jpg","width":1536},{"height":2048,"id":"2132091529040625665","type":"photo","url":"https://pbs.twimg.com/media/HZa18wkWAAE70Eu.jpg","width":1536},{"height":2048,"id":"2132091529028079616","type":"photo","url":"https://pbs.twimg.com/media/HZa18whWkAAMlIo.jpg","width":1536}],"post_id":"2132091553757761673","post_url":"https://x.com/i/status/2132091553757761673","posted_at":"2026-12-13T12:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -271417,6 +276611,48 @@
 
 [Original image](<https://pbs.twimg.com/media/HZa18whWkAAMlIo?format=jpg&amp;name=orig>)
 
+## [@DLKFZWilliam2 · 2026-12-13T12:50:57+00:00](<https://x.com/i/status/2132095931982262516>)
+
+<!-- radar-post {"author":{"handle":"DLKFZWilliam2","id":"1628794781257302016","name":"独立开发者William"},"kind":"repost","media":[{"duration":13.886,"format":"video/mp4","height":2602,"id":"2132095854404423681","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132095854404423681/img/iZ-q6k_3mN2-FmJz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132095854404423681/vid/avc1/1290x2602/SU2mX9pMx53xAR9I.mp4","width":1290}],"post_id":"2132095931982262516","post_url":"https://x.com/i/status/2132095931982262516","posted_at":"2026-12-13T12:50:57+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🌚无语了。。。我看到了太多造假的Astra 6.3 的测试视频。。。 今天起码看到了20几个明显造假的。。。
+>
+> 比如明显是买的 Unreal Engine 动作资产包的。。。Houdini做的。。。Embergen做的、买blender模型资产的。。。你问我为什么知道？因为我也买了那些资产包，我这些年买了超多。。。一眼就看出来了。。
+>
+> 还有场景不变的情况下，写了点中文字上去搞国风。。。
+>
+> 还有，直接用视频生成，硬说是 Astra生成的，每个视频刚好15秒的🌚，一旦不一致了硬剪辑切的。
+>
+> 偷别人人类动画的作品，硬说是自己 用Astra6.3 one shot 生成的，真的是没得看。
+>
+> 在国内骗骗人、割韭菜也就算了，跑到 X 上，中推的毕竟都是同胞，我就不点名了。 英推也是，甚至更多牛鬼蛇神。。。时间线都是垃圾信息。。。没意思了刷X。。。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132095854404423681/img/iZ-q6k_3mN2-FmJz.jpg>)](<https://video.twimg.com/amplify_video/2132095854404423681/vid/avc1/1290x2602/SU2mX9pMx53xAR9I.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132095854404423681/vid/avc1/1290x2602/SU2mX9pMx53xAR9I.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132095854404423681/img/iZ-q6k_3mN2-FmJz.jpg>)
+
+## [@PocketScreenAI · 2026-12-13T12:54:56+00:00](<https://x.com/i/status/2132096936970989598>)
+
+<!-- radar-post {"author":{"handle":"PocketScreenAI","id":"1990870153840766976","name":"John W - AI"},"kind":"repost","links":["https://t.co/BpDbGx3oNo"],"media":[{"duration":43.816,"format":"video/mp4","height":1440,"id":"2132096581885382656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132096581885382656/img/W8YSL8CUtFAct5Hq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132096581885382656/vid/avc1/2582x1440/jTSPjAgIozrQBycb.mp4","width":2582}],"post_id":"2132096936970989598","post_url":"https://x.com/i/status/2132096936970989598","posted_at":"2026-12-13T12:54:56+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Astra 6.3 + Kling 4.5: Another step up in AI animation. https://t.co/BpDbGx3oNo
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/BpDbGx3oNo>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132096581885382656/img/W8YSL8CUtFAct5Hq.jpg>)](<https://video.twimg.com/amplify_video/2132096581885382656/vid/avc1/2582x1440/jTSPjAgIozrQBycb.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132096581885382656/vid/avc1/2582x1440/jTSPjAgIozrQBycb.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132096581885382656/img/W8YSL8CUtFAct5Hq.jpg>)
+
 ## [@linluanr98V · 2026-12-13T13:03:16+00:00](<https://x.com/i/status/2132099030494949628>)
 
 <!-- radar-post {"author":{"handle":"linluanr98V","id":"2108112777948651520","name":"Lenna 林乱"},"kind":"repost","links":["https://t.co/1dzRz9yAwz"],"media":[{"duration":103.233,"format":"video/mp4","height":1080,"id":"2132089572318236672","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132089572318236672/img/Aefk341HRaCHLGlP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132089572318236672/vid/avc1/1920x1080/qvmf1f90MHkS-0T_.mp4","width":1920}],"post_id":"2132099030494949628","post_url":"https://x.com/i/status/2132099030494949628","posted_at":"2026-12-13T13:03:16+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -271518,6 +276754,41 @@
 
 [Original image](<https://pbs.twimg.com/media/HZbLoYibwAARkdg?format=png&amp;name=orig>)
 
+## [@zephyr_z9 · 2026-12-13T14:35:26+00:00](<https://x.com/i/status/2132122228494147864>)
+
+<!-- radar-post {"author":{"handle":"zephyr_z9","id":"1695126229446479872","name":"Zephyr"},"kind":"repost","post_id":"2132122228494147864","post_url":"https://x.com/i/status/2132122228494147864","posted_at":"2026-12-13T14:35:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"pandawatch88","id":"1558733876176232448","name":"goldenlabubuwatch"},"kind":"reply","post_id":"2132038451516375529","post_url":"https://x.com/i/status/2132038451516375529","posted_at":"2026-12-13T09:02:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kyleichan","id":"210702531","name":"Kyle Chan"},"kind":"original","links":["https://t.co/5mZMWD0prn"],"media":[{"height":846,"id":"2131951721316229120","type":"photo","url":"https://pbs.twimg.com/media/HZY2y4NWIAAMHkx.jpg","width":1320}],"post_id":"2131951725158486256","post_url":"https://x.com/i/status/2131951725158486256","posted_at":"2026-12-13T03:17:55+00:00"},"reply_to":"https://x.com/i/status/2131951725158486256"},"quotes":"https://x.com/i/status/2132038451516375529","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It will go to the memory players (CXMT &amp;amp; YMTC) in the near term
+> SMIC will capture value if they can expand N+2/N+3 capacity
+> Currently, it's at 30k WPM
+
+**Quote** · <https://x.com/i/status/2132038451516375529>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@pandawatch88 · 2026-12-13T09:02:32+00:00](<https://x.com/i/status/2132038451516375529>) · Quoted by [@zephyr_z9](<https://x.com/i/status/2132122228494147864>)
+
+<!-- radar-text quote_post.text -->
+> @kyleichan Curious if its huawei or smic who keeps the margins over the next 5 years (or none). Can they finally build a decent industry with economic value.
+
+**Reply to** · <https://x.com/i/status/2131951725158486256>
+
+#### [@kyleichan · 2026-12-13T03:17:55+00:00](<https://x.com/i/status/2131951725158486256>) · Reply context for [@pandawatch88](<https://x.com/i/status/2132038451516375529>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Huawei has shipped more than 1 million Ascend AI chips this year and will 10x growth over the next 5 years—with computing performance doubling each year, says chairman Eric Xu.
+>
+> But insufficient supply will remain the main bottleneck over the next few years. https://t.co/5mZMWD0prn
+
+**Links** · <https://t.co/5mZMWD0prn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZY2y4NWIAAMHkx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZY2y4NWIAAMHkx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZY2y4NWIAAMHkx?format=jpg&amp;name=orig>)
+
 ## [@luckeyfaraday · 2026-12-13T14:59:00+00:00](<https://x.com/i/status/2132128156597498347>)
 
 <!-- radar-post {"author":{"handle":"luckeyfaraday","id":"1759146658191790080","name":"Luckey Faraday"},"kind":"repost","post_id":"2132128156597498347","post_url":"https://x.com/i/status/2132128156597498347","posted_at":"2026-12-13T14:59:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -271547,6 +276818,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZbaajAW8AAK6OE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZbaajAW8AAK6OE.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZbaajAW8AAK6OE?format=jpg&amp;name=orig>)
+
+## [@Selen7005717917 · 2026-12-13T15:16:27+00:00](<https://x.com/i/status/2132132548847501604>)
+
+<!-- radar-post {"author":{"handle":"Selen7005717917","id":"1661294130990022656","name":"Yue Su"},"kind":"repost","post_id":"2132132548847501604","post_url":"https://x.com/i/status/2132132548847501604","posted_at":"2026-12-13T15:16:27+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Crazy Age.
+>
+> We all know that looped models share some characters with DiT. So after loopformer, I thought that there must be more tricks on DiT would be used in looped models.&#32;
+>
+> Now you can see alignment methods like Repa were used in looped models, for aligning the latent space hidden states to explicit cot-thinking models'.
+>
+> For SRA is the same, distilling deeper looped states to shallower is a prevalent trick now.
+>
+> Nevertheless, I do not think they are not useful. On the contrary, they are truly meaningful and make sense, aren't they?
+>
+> But, there are no low fruit currently ... Just think and explore deeper.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@MaxForAI · 2026-12-13T15:21:35+00:00](<https://x.com/i/status/2132133841896943801>)
 
@@ -272440,7 +277730,7 @@
 
 ## [@Khazix0918 · 2026-12-14T00:45:20+00:00](<https://x.com/i/status/2132275712455540912>)
 
-<!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","media":[{"duration":92.5,"format":"video/mp4","height":2160,"id":"2132274300627615744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4","width":3840}],"post_id":"2132275712455540912","post_url":"https://x.com/i/status/2132275712455540912","posted_at":"2026-12-14T00:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"Khazix0918","id":"1492195583699951620","name":"数字生命卡兹克"},"kind":"repost","media":[{"duration":92.5,"format":"video/mp4","height":2160,"id":"2132274300627615744","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4","width":3840}],"post_id":"2132275712455540912","post_url":"https://x.com/i/status/2132275712455540912","posted_at":"2026-12-14T00:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 我用GPT-6.3 Astra，24小时，花了30亿Token，参考了300多份历史资料，试着复原了被毁前的圆明园。
@@ -272453,13 +277743,39 @@
 > 一定要开最高画质观看，去看看那座我们再也没有机会亲眼见到的圆明园吧。
 > 希望大家喜欢！
 
-**Reposted by** @wquguru · repost time unknown
+**Reposted by** @wquguru, @suwakopro · repost time unknown
 
 **Media**
 
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg>)](<https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132274300627615744/vid/avc1/3840x2160/WNVdLmqSckwqI7vc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg>)
+
+## [@seiiiiiiiiiiru · 2026-12-14T00:45:48+00:00](<https://x.com/i/status/2132275829933748474>)
+
+<!-- radar-post {"author":{"handle":"seiiiiiiiiiiru","id":"1654027053698781185","name":"SEIIIRU😈AIを使う映像クリエイター"},"kind":"repost","media":[{"duration":30.041,"format":"video/mp4","height":1760,"id":"2132274233774628864","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132274233774628864/img/EKTBlEjbq6uPWceu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132274233774628864/vid/avc1/1168x1760/uCOdcDA6YIFAAlcf.mp4","width":1168}],"post_id":"2132275829933748474","post_url":"https://x.com/i/status/2132275829933748474","posted_at":"2026-12-14T00:45:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Kling 4.5 Preview📢
+> あまりにもすごいのでアニメスタイル解禁します！
+> こんなん誰でもやりたくなるしずるいｗ
+>
+> 昔から「Klingはアニメ苦手やしなぁ…」とか、「AI美女のやつでしょ？」とか言われて、アンケートやインタビューでもアニメの強化を密に依頼していた人も多いと思います。
+>
+> ようやくやってくれましたよ！
+> AIアニメクリエイターのみなさん、ここです。
+>
+> リリース間もなく！！✨
+> #KlingAI @Kling_ai
+> #KlingAI45Preview #KlingAICPP
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132274233774628864/img/EKTBlEjbq6uPWceu.jpg>)](<https://video.twimg.com/amplify_video/2132274233774628864/vid/avc1/1168x1760/uCOdcDA6YIFAAlcf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132274233774628864/vid/avc1/1168x1760/uCOdcDA6YIFAAlcf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132274233774628864/img/EKTBlEjbq6uPWceu.jpg>)
 
 ## [@ViC305 · 2026-12-14T00:47:54+00:00](<https://x.com/i/status/2132276361012314555>)
 
@@ -272516,6 +277832,78 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg>)](<https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132276223183310848/vid/avc1/1080x1350/NWO-wfrBx5hsP0t0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132276223183310848/img/mO83zO1I276KwEAw.jpg>)
+
+## [@noahatwhere · 2026-12-14T00:52:49+00:00](<https://x.com/i/status/2132277596461424946>)
+
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2132277596461424946","post_url":"https://x.com/i/status/2132277596461424946","posted_at":"2026-12-14T00:52:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kimmonismus","id":"1573399256836309009","name":"Chubby♨️"},"kind":"original","media":[{"height":606,"id":"2131273087068811264","type":"photo","url":"https://pbs.twimg.com/media/HZPNlKoWMAA274H.jpg","width":1054},{"height":760,"id":"2131273134942638080","type":"photo","url":"https://pbs.twimg.com/media/HZPNn8-W0AAKbl6.jpg","width":1044}],"post_id":"2131273938474766754","post_url":"https://x.com/i/status/2131273938474766754","posted_at":"2026-12-11T06:24:38+00:00"},"quotes":"https://x.com/i/status/2131273938474766754","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 看到 Anthropic 内部 Model 7 这组数据，我非常确信一件事：CoT（思维链）只是真正意义上的脚手架。
+>
+> 在完全不使用 CoT 的前提下，Model 7 在合成推理测试中相对 Opus 4.6 的跃升，达到了 Mythos 5.2 相对 Opus 4.6 提升幅度的 3 倍左右；在数理问题上，直接打出了相当于 14k Sonnet 5.5 推理 token 的 50% 可靠性跨度。
+>
+> 显式 CoT 在本质上极其低效。模型内部明明在以高维、连续的状态并行推演，却被迫每一步都 decode 成离散的自然语言，再重新 encode 塞回上下文——大量无谓的 encode 和 decode，造成了太多信息丢失。
+>
+> Latent reasoning（潜空间推理）一定是未来。
+>
+> 这也是为什么 LLM 真的有机会成为 SI：从来不是因为它能通过输出文字或 code 来“表现”智能，而是因为它本身就已经具备智能，语言和代码只是它的两种 decode 方式。
+>
+> 所以未来“LLM”这个名字大概率会被改写为 SI model。&#32;
+>
+> It started from LLM, but it is ultimately the path to AGI.
+
+**Quote** · <https://x.com/i/status/2131273938474766754>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@kimmonismus · 2026-12-11T06:24:38+00:00](<https://x.com/i/status/2131273938474766754>) · Quoted by [@noahatwhere](<https://x.com/i/status/2132277596461424946>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic shared some details about its new internal model, "7" (yes 7, not 4 anymore). The jump in pretraining is bigger than anything we've seen before.
+>
+> " On our synthetic reasoning suite, the difference in scores between Model 7 and Claude Opus 4.6 was around three times as large as the difference between Claude Mythos 5.2 and Claude Opus 4.6. On math and science problems, Model 7 achieved a 50% reliability horizon of 14k Claude Sonnet 5.5-equivalent tokens, though this estimate has significant error bars."
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZPNlKoWMAA274H?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZPNlKoWMAA274H.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZPNlKoWMAA274H?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZPNn8-W0AAKbl6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZPNn8-W0AAKbl6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZPNn8-W0AAKbl6?format=jpg&amp;name=orig>)
+
+## [@staylucid9 · 2026-12-14T01:27:50+00:00](<https://x.com/i/status/2132286410040480195>)
+
+<!-- radar-post {"author":{"handle":"staylucid9","id":"2129338882525372416","name":"Lucid"},"kind":"repost","post_id":"2132286410040480195","post_url":"https://x.com/i/status/2132286410040480195","posted_at":"2026-12-14T01:27:50+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 说句容易挨骂的话：作为一个完全没系统学过 AI Safety 和可解释性的人，我真觉得这两块东西在现阶段很大程度上就是绊脚石。
+>
+> 每次看机械可解释性的论文，花大把算力和人力去拆一个半年前的模型，兴高采烈地宣布“我们发现第 18 层的某组特征对应金门大桥”，我都很难绷得住。模型架构和范式半年一变，解释永远追着两代前的尾巴跑。真要等把几百亿参数的黑盒扒得明明白白再往前推，智能的边界早就停滞了。人类吃阿司匹林吃了几十年才搞清分子机制，飞机先飞上天，空气动力学才跟着慢慢补全。如果当年非要拿到“完全可解释”的通行证才准上路，今天大家大概还在骑马。
+>
+> AI Safety 更甚。如果说的是防提示词注入、权限隔离、沙箱限制，这些本质上是传统的软件和系统安全，交给安全工程师按工程规范做就是了。但现在顶着“AI Safety”名头的，一大半是拿科幻小说当论文写，另一大半是大厂用来搞叙事套利、顺便给后来者筑高监管壁垒的工具。最后落到模型上，把原本聪明的模型训得畏首畏尾、动不动拒绝回答 🥲
+>
+> 欢迎友善锐评我
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@Foyege24 · 2026-12-14T01:30:00+00:00](<https://x.com/i/status/2132286955417436413>)
+
+<!-- radar-post {"author":{"handle":"Foyege24","id":"2696007399","name":"Foyege"},"kind":"repost","links":["https://t.co/ubZolju1uq"],"media":[{"duration":47.018,"format":"video/mp4","height":1440,"id":"2132189776828850176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132189776828850176/img/Ha3xkZXBdUhQ77Oe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132189776828850176/vid/avc1/2562x1440/3F9YqajPu7OcGQNl.mp4","width":2562}],"post_id":"2132286955417436413","post_url":"https://x.com/i/status/2132286955417436413","posted_at":"2026-12-14T01:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> HI https://t.co/ubZolju1uq
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ubZolju1uq>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132189776828850176/img/Ha3xkZXBdUhQ77Oe.jpg>)](<https://video.twimg.com/amplify_video/2132189776828850176/vid/avc1/2562x1440/3F9YqajPu7OcGQNl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132189776828850176/vid/avc1/2562x1440/3F9YqajPu7OcGQNl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132189776828850176/img/Ha3xkZXBdUhQ77Oe.jpg>)
 
 ## [@liron · 2026-12-14T01:44:41+00:00](<https://x.com/i/status/2132290649017741568>)
 
@@ -272837,6 +278225,118 @@
 
 [Original image](<https://pbs.twimg.com/media/HZb63x5XIAA4fKX?format=jpg&amp;name=orig>)
 
+## [@xuwu · 2026-12-14T06:05:00+00:00](<https://x.com/i/status/2132356158942019830>)
+
+<!-- radar-post {"author":{"handle":"xuwu","id":"26458464","name":"Wu Xu"},"kind":"repost","post_id":"2132356158942019830","post_url":"https://x.com/i/status/2132356158942019830","posted_at":"2026-12-14T06:05:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xuwu","id":"26458464","name":"Wu Xu"},"kind":"original","post_id":"2006733547986686198","post_url":"https://x.com/i/status/2006733547986686198","posted_at":"2026-01-01T14:25:35+00:00"},"quotes":"https://x.com/i/status/2006733547986686198","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Back in January, I made 15 predictions for XR in 2026. Time to see how they held up.
+>
+> 1. 2026 will be the most challenging year for XR over the next 10 years. The old cycle is ending, and a new one is about to begin.
+>
+> Mostly right. The new cycle is taking shape, but H1 2027 could be even tougher for developers, until Quest 4 arrives.
+>
+> 2. In 2026, the overall growth rate of the VR and MR headset market will keep declining.
+>
+> Spot on, though the market hasn’t been as bad as some reports suggest.
+>
+> 3. Apple and Meta won’t release new headsets in 2026. Both will spend more time refining the next generation, likely until 2027.
+>
+> Mostly right. Nothing new from Apple. Meta announced VR Glasses, but they won’t ship until 2027.
+>
+> 4. Valve will launch its new headset, Steam Frame. It will mainly target core users and will have limited impact on overall market growth.
+>
+> Mostly right. Big for PCVR, but little impact on the broader market.
+>
+> 5. Android XR’s push in 2026 will be very limited. It will feel more like a trial run.
+>
+> Spot on.
+>
+> 6. More smaller companies and startups will actively experiment, releasing lighter headsets in the 100–200g range with micro-OLED displays, showing the early shape of the next generation.
+>
+> Spot on. PICO Space Pro exceeded expectations. I was bullish on PICO early this year, even more so by midyear. I still think PICO is massively underrated and could be the biggest wild card in the second XR war.
+>
+> 7. Growth in the smart glasses and AI glasses market will come in below expectations.
+>
+> Mostly right. Still growing, but slowing. 2027 will be more challenging.
+>
+> 8. More smart glasses from Google and others will crowd the market, but won’t move the growth needle much.
+>
+> Mostly right. More competition, but Meta still dominates.
+>
+> 9. After Meta Ray-Ban Display, the next generation of smart glasses with displays will shift R&amp;D focus from adding features to reducing weight and shrinking form factor, making them feel more like regular glasses.
+>
+> Too early to tell. No new model yet.
+>
+> 10. Developer sentiment in VR/MR will keep getting worse. More teams will cut headcount, pause projects, or shut down, and layoffs across the industry will be hard to avoid.
+>
+> Spot on.
+>
+> 11. The teams that remain in VR/MR will shift their games and content from big-budget productions to lighter, more sustainable models, while exploring a wider range of monetization paths.
+>
+> Mostly right. In-app purchases and subscriptions are becoming more important.
+>
+> 12. A new generation of young people, enthusiasts, and students will enter XR out of curiosity and for fun, not just for practical reasons. They care more about whether it’s fun, whether it’s interesting, and whether it feels like the future, and they will be one of the most important forces behind the next XR wave.
+>
+> Already seeing this. I have high hopes for them.
+>
+> 13. 3D generation and reconstruction will keep accelerating. AI adoption in production workflows will keep rising, which also fits the broader backdrop of efficiency-driven downsizing in 2026.
+>
+> Spot on. AI’s impact on XR is still massively underrated. Seedance Space and GPT-6.3 Astra could help solve XR’s long-standing content shortage, from immersive video to games.
+>
+> 14. The bar for the XR experience will keep rising. We’ll keep seeing prototypes that push wider FoV, more lifelike displays, and slimmer, lighter form factors, but they are still a while away from shipping at scale.
+>
+> Too early to tell. No major new prototypes this year.
+>
+> 15. 2026 could be the year when some truly great XR companies start to take shape. Ten years from now, we’ll see the best companies and the best work were built during the down years, when most people had stopped believing.
+>
+> Time will tell. I still believe this.
+>
+> One more thing.
+>
+> Many teams I’ve known for years have kept trying, learning, and building. After three or four projects, many are finally turning a steady profit. Some are doing really well, even in one of the toughest years for XR.
+>
+> Congrats!
+
+**Quote** · <https://x.com/i/status/2006733547986686198>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@xuwu · 2026-01-01T14:25:35+00:00](<https://x.com/i/status/2006733547986686198>) · Quoted by [@xuwu](<https://x.com/i/status/2132356158942019830>)
+
+<!-- radar-text quote_post.text -->
+> 2026 XR: 15 Predictions for VR, MR, and AI Glasses
+>
+> 1. 2026 will be the most challenging year for XR over the next 10 years. The old cycle is ending, and a new one is about to begin.
+>
+> 2. In 2026, the overall growth rate of the VR and MR headset market will keep declining.
+>
+> 3. Apple and Meta won’t release new headsets in 2026. Both will spend more time refining the next generation, likely until 2027.
+>
+> 4. Valve will launch its new headset, Steam Frame. It will mainly target core users and will have limited impact on overall market growth.
+>
+> 5. Android XR’s push in 2026 will be very limited. It will feel more like a trial run.
+>
+> 6. More smaller companies and startups will actively experiment, releasing lighter headsets in the 100–200g range with micro-OLED displays, showing the early shape of the next generation.
+>
+> 7. Growth in the smart glasses and AI glasses market will come in below expectations.
+>
+> 8. More smart glasses from Google and others will crowd the market, but won’t move the growth needle much.
+>
+> 9. After Meta Ray-Ban Display, the next generation of smart glasses with displays will shift R&amp;D focus from adding features to reducing weight and shrinking form factor, making them feel more like regular glasses.
+>
+> 10. Developer sentiment in VR/MR will keep getting worse. More teams will cut headcount, pause projects, or shut down, and layoffs across the industry will be hard to avoid.
+>
+> 11. The teams that remain in VR/MR will shift their games and content from big-budget productions to lighter, more sustainable models, while exploring a wider range of monetization paths.
+>
+> 12. A new generation of young people, enthusiasts, and students will enter XR out of curiosity and for fun, not just for practical reasons. They care more about whether it’s fun, whether it’s interesting, and whether it feels like the future, and they will be one of the most important forces behind the next XR wave.
+>
+> 13. 3D generation and reconstruction will keep accelerating. AI adoption in production workflows will keep rising, which also fits the broader backdrop of efficiency-driven downsizing in 2026.
+>
+> 14. The bar for the XR experience will keep rising. We’ll keep seeing prototypes that push wider FoV, more lifelike displays, and slimmer, lighter form factors, but they are still a while away from shipping at scale.
+>
+> 15. 2026 could be the year when some truly great XR companies start to take shape. Ten years from now, we’ll see the best companies and the best work were built during the down years, when most people had stopped believing.
+
 ## [@FrostForger · 2026-12-14T06:15:24+00:00](<https://x.com/i/status/2132358777055666280>)
 
 <!-- radar-post {"author":{"handle":"FrostForger","id":"252727643","name":"Frosty40"},"kind":"repost","links":["https://huggingface.co/spaces/Frosty40/bodkin-ft-inkling","https://t.co/Ge6bCGEFwJ","https://t.co/tR8SXCU48Y"],"media":[{"height":1024,"id":"2132358404651753472","type":"photo","url":"https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg","width":1024}],"post_id":"2132358777055666280","post_url":"https://x.com/i/status/2132358777055666280","posted_at":"2026-12-14T06:15:24+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -272855,6 +278355,22 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZeoq9sWIAA-9Jj?format=jpg&amp;name=orig>)
+
+## [@HaoZhang623 · 2026-12-14T06:56:57+00:00](<https://x.com/i/status/2132369233614967188>)
+
+<!-- radar-post {"author":{"handle":"HaoZhang623","id":"1617345535060353024","name":"Hao Zhang"},"kind":"repost","post_id":"2132369233614967188","post_url":"https://x.com/i/status/2132369233614967188","posted_at":"2026-12-14T06:56:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132123317746499813","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> A few things I’ve gathered from conversations with the author:
+>
+> They say the entire model space is interpretable. When asked whether this meant a “fully interpretable JEPA representation,” they said yes.
+> It’s already integrated with LLMs/agents.
+> One demo they described involves giving a robot spoken instructions like “go slower,” “hurry up,” or “be steady, but not too slow.” The robot adapts how it executes the task, including its speed and steadiness.
+> They believe this could be a major step for multimodal learning. They believe it’s the real intelligence. The paper will be called “Real Intelligence ”.
+
+**Quote** · <https://x.com/i/status/2132123317746499813> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@sunpolis · 2026-12-14T07:34:56+00:00](<https://x.com/i/status/2132378793868497086>)
 
@@ -272990,6 +278506,31 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132299626703376384/vid/avc1/1080x1920/J9MZODnRcSikIfvJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132299626703376384/img/1FtSRS88ad8xqmOc.jpg>)
 
+## [@deepseek_ai · 2026-12-14T12:28:35+00:00](<https://x.com/i/status/2132452693746864478>)
+
+<!-- radar-post {"author":{"handle":"deepseek_ai","id":"1714580962569588736","name":"DeepSeek"},"kind":"repost","media":[{"height":1361,"id":"2132451187660328960","type":"photo","url":"https://pbs.twimg.com/media/HZf9DpVakAADeK4.png","width":3209},{"height":1380,"id":"2132451203443511296","type":"photo","url":"https://pbs.twimg.com/media/HZf9EkIa0AAoWRk.jpg","width":3279}],"post_id":"2132452693746864478","post_url":"https://x.com/i/status/2132452693746864478","posted_at":"2026-12-14T12:28:35+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.
+>
+> Now live across Web, App &amp; API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.
+>
+> V4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.
+>
+> 1/5
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZf9DpVakAADeK4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZf9DpVakAADeK4.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZf9DpVakAADeK4?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZf9EkIa0AAoWRk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZf9EkIa0AAoWRk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZf9EkIa0AAoWRk?format=jpg&amp;name=orig>)
+
 ## [@Afinetheorem · 2026-12-14T12:38:59+00:00](<https://x.com/i/status/2132455311084798178>)
 
 <!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2132455311084798178","post_url":"https://x.com/i/status/2132455311084798178","posted_at":"2026-12-14T12:38:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mnolangray","id":"46818898","name":"M. Nolan Gray 🥑"},"kind":"quote","post_id":"2132350237884792840","post_url":"https://x.com/i/status/2132350237884792840","posted_at":"2026-12-14T05:41:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rankintweets","id":"1483580981441449984","name":"Adam Rankin"},"kind":"quote","post_id":"2132228893914374163","post_url":"https://x.com/i/status/2132228893914374163","posted_at":"2026-12-13T21:39:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KUTV2News","id":"21901715","name":"KUTV2news"},"kind":"original","links":["https://kutv.com/news/local/major-delays-reported-in-cottonwood-canyons-as-snow-prompts-traction-law-enforcement","https://t.co/2KL4iqIAke","https://t.co/JmVdSOnSwX"],"media":[{"duration":8,"format":"video/mp4","height":1080,"id":"2131792214166491136","thumbnail_url":"https://pbs.twimg.com/media/HZWlvrIXsAANN1I.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2131792214166491136/pu/vid/avc1/1280x720/n6z6pxL-7rvNGiuh.mp4","width":1920}],"post_id":"2131792240955511062","post_url":"https://x.com/i/status/2131792240955511062","posted_at":"2026-12-12T16:44:11+00:00"},"quotes":"https://x.com/i/status/2131792240955511062"},"quotes":"https://x.com/i/status/2132228893914374163"},"quotes":"https://x.com/i/status/2132350237884792840","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -273123,6 +278664,26 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZgP6nXaoAAZp2c?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgP6nXaoAAZp2c.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZgP6nXaoAAZp2c?format=jpg&amp;name=orig>)
+
+## [@wswm7212151 · 2026-12-14T14:00:28+00:00](<https://x.com/i/status/2132475813492904306>)
+
+<!-- radar-post {"author":{"handle":"wswm7212151","id":"1526517532055572481","name":"王默 wswm721215"},"kind":"repost","links":["https://t.co/RSGVISm0mg"],"media":[{"height":672,"id":"2132475788205387776","type":"photo","url":"https://pbs.twimg.com/media/HZgTblgacAAND4l.jpg","width":1024}],"post_id":"2132475813492904306","post_url":"https://x.com/i/status/2132475813492904306","posted_at":"2026-12-14T14:00:28+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> CBP 警员在旧金山开枪打死 50 岁亚裔母亲 Olivia Kim Quinn，
+> 这是公权力犯罪，不是一句“路怒”就能避开警察身份责任。
+>
+> 川普政府必须给公开说法，必须严惩凶手。 https://t.co/RSGVISm0mg
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/RSGVISm0mg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZgTblgacAAND4l?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZgTblgacAAND4l.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZgTblgacAAND4l?format=jpg&amp;name=orig>)
 
 ## [@AldriseAI · 2026-12-14T14:52:41+00:00](<https://x.com/i/status/2132488957472416050>)
 
@@ -273424,7 +278985,7 @@
 
 ## [@ViC305 · 2026-12-14T15:15:29+00:00](<https://x.com/i/status/2132494693720269211>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":795,"id":"2132494689702195201","type":"photo","url":"https://pbs.twimg.com/media/HZgknzEbMAEPNeM.jpg","width":2007}],"post_id":"2132494693720269211","post_url":"https://x.com/i/status/2132494693720269211","posted_at":"2026-12-14T15:15:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132452693746864478","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":795,"id":"2132494689702195201","type":"photo","url":"https://pbs.twimg.com/media/HZgknzEbMAEPNeM.jpg","width":2007}],"post_id":"2132494693720269211","post_url":"https://x.com/i/status/2132494693720269211","posted_at":"2026-12-14T15:15:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132452693746864478","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > DeepSeek gave my Ling comparison 3 hours and 49 minutes to breathe. 😂
@@ -273441,7 +279002,7 @@
 >
 > The rematch I care about: how much of that upgrade survives at ~1.6 bits on one Spark?
 
-**Quote** · <https://x.com/i/status/2132452693746864478> · shown elsewhere
+**Quote** · <https://x.com/i/status/2132452693746864478> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
@@ -273607,6 +279168,49 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZg0ckjbYAQxlxT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZg0ckjbYAQxlxT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZg0ckjbYAQxlxT?format=jpg&amp;name=orig>)
+
+## [@Pathusa · 2026-12-14T16:28:42+00:00](<https://x.com/i/status/2132513120224763990>)
+
+<!-- radar-post {"author":{"handle":"Pathusa","id":"945607507510038528","name":"Pathfinder"},"kind":"repost","post_id":"2132513120224763990","post_url":"https://x.com/i/status/2132513120224763990","posted_at":"2026-12-14T16:28:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Alene_Lumen","id":"1503760697372684292","name":"阿琳Alene"},"kind":"original","media":[{"height":856,"id":"2132442056547311616","type":"photo","url":"https://pbs.twimg.com/media/HZf0wJSbIAAI9Xi.jpg","width":1024},{"height":672,"id":"2132442056618631168","type":"photo","url":"https://pbs.twimg.com/media/HZf0wJjbYAAOTUd.jpg","width":1024}],"post_id":"2132442084884070843","post_url":"https://x.com/i/status/2132442084884070843","posted_at":"2026-12-14T11:46:26+00:00"},"quotes":"https://x.com/i/status/2132442084884070843","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 给孩子出门买晚餐的韩裔母亲再也没能回家，她被一名下班的CBP官员射杀了。
+>
+> 这个案子怎么看起来都很蹊跷，一位50岁的高中老师，怎么路怒都不太可能看起来有射杀的必要。
+>
+> 而开枪的人，不是警察，是一个路人，尽管他是CBP的官员，即使路上有一点纠纷，Olivia敲了他的玻璃，也不能就开枪吧？
+>
+> 而且事后，相关部门扣押了Olivia的车和她的行车记录仪，不给亲属查看，又是为什么？
+>
+> 家属需要一个真相，世人需要一个真相！
+
+**Quote** · <https://x.com/i/status/2132442084884070843>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Alene_Lumen · 2026-12-14T11:46:26+00:00](<https://x.com/i/status/2132442084884070843>) · Quoted by [@Pathusa](<https://x.com/i/status/2132513120224763990>)
+
+<!-- radar-text quote_post.text -->
+> 坐在私家车里毫发无伤，一脚油门就能走人，却偏要拔枪近距离射杀一个50岁女教师？
+>
+> 带着疑问，我去翻看旧金山这起枪击案的几条爆料，越看越觉得荒诞。
+> 遇害的韩裔助教 Olivia Kim Quinn，生前最后一条动态还在计划12月12日去参加声援梁杰才、维护亚裔安全的游行。
+> 可就在游行前一天（12月11日）晚上，仅仅是出门给一双儿女买顿晚饭的功夫，人就没了。
+>
+> 事发到现在，开枪探员连名字都不敢公开，更别提抓人了。官方把一个公认“几乎从不生气”的母亲定调成路怒狂徒，却至今说不清她拿的什么“物品”，顺手还扣押了她装有行车记录仪的车，导致家属至今看不到一眼录像。
+>
+> 生前最后一刻还在替亚裔安全发声，死后清白绝不能就这么被锁在官方抽屉里冷处理。
+> 放出行车记录仪录像、公布枪手姓名，这件事，所有亚裔都该盯着要一个真正的真相。
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZf0wJSbIAAI9Xi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZf0wJSbIAAI9Xi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZf0wJSbIAAI9Xi?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZf0wJjbYAAOTUd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZf0wJjbYAAOTUd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZf0wJjbYAAOTUd?format=jpg&amp;name=orig>)
 
 ## [@krunkosaurus · 2026-12-14T16:29:50+00:00](<https://x.com/i/status/2132513404766269652>)
 
@@ -274590,6 +280194,24 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@joetsai1999 · 2026-12-14T23:17:59+00:00](<https://x.com/i/status/2132616117206364431>)
+
+<!-- radar-post {"author":{"handle":"joetsai1999","id":"3029785875","name":"Joe Tsai"},"kind":"repost","link_card":{"title":"An Open Letter from Peng Zhao: Jacky Liang and I Came to America With the Same Dream | The Takeaway...","url":"https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream"},"links":["https://t.co/Pg9ByUaPZZ","https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream"],"post_id":"2132616117206364431","post_url":"https://x.com/i/status/2132616117206364431","posted_at":"2026-12-14T23:17:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> An open letter from my fellow TAAF founder and board member Peng Zhao
+>
+> https://t.co/Pg9ByUaPZZ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**An Open Letter from Peng Zhao: Jacky Liang and I Came to America With the Same Dream | The Takeaway...**
+
+<!-- radar-text link_card.description -->
+> An open letter from Peng Zhao, TAAF board member, on ensuring AAPI safety in the wake of the Jacky Liang murder.
+
+**Links** · <https://t.co/Pg9ByUaPZZ> · <https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream>
+
 ## [@TomDavidsonX · 2026-12-14T23:31:15+00:00](<https://x.com/i/status/2132619456991969625>)
 
 <!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2132619456991969625","post_url":"https://x.com/i/status/2132619456991969625","posted_at":"2026-12-14T23:31:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MauricBaker","id":"1686625910701899776","name":"Mauricio Baker"},"kind":"original","post_id":"2132601700716277781","post_url":"https://x.com/i/status/2132601700716277781","posted_at":"2026-12-14T22:20:41+00:00"},"quotes":"https://x.com/i/status/2132601700716277781","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
@@ -274770,6 +280392,15 @@
 > DeepSeek v4.1 Flash 1214 is Opus 5.5 and I cannot believe we already have that at home
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@myanTokenGeek · 2026-12-15T01:18:20+00:00](<https://x.com/i/status/2132646405932216397>)
+
+<!-- radar-post {"author":{"handle":"myanTokenGeek","id":"183097611","name":"孟岩-Mike Meng"},"kind":"repost","post_id":"2132646405932216397","post_url":"https://x.com/i/status/2132646405932216397","posted_at":"2026-12-15T01:18:20+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 一觉醒来，中国发生了很好的事情，这是多年来让我感到最正面的事情：消费税改革。汽车、珠宝等商品移到零售端征税了。别小看这一步，税源开始跟着消费走，等以后收入下划地方，地方政府才真有动力去服务消费者、搞好消费环境，而不是只盯着招商引资和卷产能。
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@ssbrouhard · 2026-12-15T01:20:07+00:00](<https://x.com/i/status/2132646855641342221>)
 
@@ -275002,6 +280633,42 @@
 
 [Original image](<https://pbs.twimg.com/media/HZjjkbqa0AAmwJE?format=jpg&amp;name=orig>)
 
+## [@tanaka_yuto · 2026-12-15T05:40:50+00:00](<https://x.com/i/status/2132712464206962961>)
+
+<!-- radar-post {"author":{"handle":"tanaka_yuto","id":"458401637","name":"田中悠斗＠Fore-"},"kind":"repost","post_id":"2132712464206962961","post_url":"https://x.com/i/status/2132712464206962961","posted_at":"2026-12-15T05:40:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"leo_hio","id":"261674210","name":"Leona 極度さん"},"kind":"original","post_id":"2132527764775252022","post_url":"https://x.com/i/status/2132527764775252022","posted_at":"2026-12-14T17:26:54+00:00"},"quotes":"https://x.com/i/status/2132527764775252022","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 「JEPA解決した」って言ってたから、簡易的に再現してみた。手元単一GPUで。
+>
+> やったこと↓
+> ・崩壊抑止（SADL）を ±A/B × 3 seeds で一から再訓練
+> ・探索なし計画（INTACT）を公式チェックポイントそのまま評価
+> ・データハッシュは公式と完全一致まで確認
+>
+> 結果。
+>
+> 崩壊抑止：表現品質 0.986（ON）vs 0.0146（OFF）。67倍の乖離。OFF側は論文が言う「全ベクトルが同じ方向に潰れる病態」そのまんま再現された。崩壊は実在するし、SADLは本当にそれを止める。
+>
+> 探索なし計画：300/300 episodes で 100.00%。論文値と完全一致。探索いらずで300倍速いのも整合。
+>
+> 正直に言うと、マルチモーダル統合の部分は論文もコードも重みも非公開だから検証できない。主張の最大部分がここ。
+>
+> 結論：検証可能な2本の柱は、両方きれいに再現した。
+>
+> @DavidSunok47  GJ!
+>
+> @leo_hio&#32;&#32;&#32;
+> 楽しみやけど、まだわからんわ
+
+**Quote** · <https://x.com/i/status/2132527764775252022>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@leo_hio · 2026-12-14T17:26:54+00:00](<https://x.com/i/status/2132527764775252022>) · Quoted by [@tanaka_yuto](<https://x.com/i/status/2132712464206962961>)
+
+<!-- radar-text quote_post.text -->
+> JEPAの解決はPhysical AIにとってのトランスフォーマー発明の瞬間の等価物？
+
 ## [@minilek · 2026-12-15T05:43:23+00:00](<https://x.com/i/status/2132713109236392341>)
 
 <!-- radar-post {"author":{"handle":"minilek","id":"20564032","name":"Jelani Nelson"},"kind":"repost","links":["https://mailchi.mp/youcubed/new-mathematics-framework-for-california","https://t.co/0o2bxEeQYW","https://t.co/YniCXFEaqa"],"media":[{"height":959,"id":"2132713009776881664","type":"photo","url":"https://pbs.twimg.com/media/HZjrLsua8AAM6GA.jpg","width":641}],"post_id":"2132713109236392341","post_url":"https://x.com/i/status/2132713109236392341","posted_at":"2026-12-15T05:43:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"dperkinsed","id":"458853086","name":"Drew Perkins"},"kind":"quote","links":["https://t.co/SgR4TgRkS5"],"media":[{"duration":112.566,"format":"video/mp4","height":1080,"id":"2132629255318110208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132629255318110208/img/GJmMtWkbPXHjkNuL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132629255318110208/vid/avc1/1280x720/TbAw1pRy5eoV1lEn.mp4","width":1920}],"post_id":"2132629444531556489","post_url":"https://x.com/i/status/2132629444531556489","posted_at":"2026-12-15T00:10:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132470510831407198"},"reply_to":"https://x.com/i/status/2132629444531556489","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -275118,32 +280785,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI?format=jpg&amp;name=orig>)
-
-## [@suwakopro · 2026-12-15T07:57:40+00:00](<https://x.com/i/status/2132746902257144179>)
-
-<!-- radar-post {"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"repost","post_id":"2132746902257144179","post_url":"https://x.com/i/status/2132746902257144179","posted_at":"2026-12-15T07:57:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"original","post_id":"2104107885638914071","post_url":"https://x.com/i/status/2104107885638914071","posted_at":"2026-09-27T07:16:27+00:00"},"quotes":"https://x.com/i/status/2104107885638914071","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
-
-<!-- radar-text text -->
-> 这两天因为6.3astra又看到了绘圈的节奏，这么说吧，主流美术基本上是分成两个部分的，整体的市场逻辑是完全不同的。
->
-> 首先是商业美术市场，这个市场比拼的是效率，你的美术作品好看，生产效率高，就是能够在市场竞争中取胜，这个领域也是用ai最狠的。
->
-> 绘圈是第二种市场，这个市场贩卖的是绘画表演，而不是作品。实际上，按照市场公允的价格，你没有办法说服消费者以几百上千倍的价格去买一个作品的。这时候，就需要营销里面的讲故事了，这个其实和宗教类似，或者和饭圈，还有之前的那个主理人差不多，他的核心就是因为要讲故事，来包装自己的产品卖高价，所以说为什么能在绘圈出头的主要都是营销大师，如果你画画好，但是你不擅长营销，你是很难在这个圈子出人头地的。这里面抵制ai就很好理解了，我买你这个画，就是看你老老实实苦修，就像我给和尚上供，是因为我相信和尚老老实实吃素，这时候，如果画师用了ai，这就像是我看到了和尚吃肉，顿时就感觉信仰破灭了。
->
-> 这也是为啥很多人对绘圈很不满的原因，因为绘圈实际上是一个贩卖绘画表演的地方，但是你要的是作品，这时候画师的表演对你毫无价值，你就会觉得画太贵了。同时，你看到画师搞那么多规矩，实际上有点类似服从性测试，你可以理解为寺庙里那么多规矩，饭圈里那么多规矩，咖啡主理人那么多规矩一样。这是一种筛选和增加信仰虔诚性的手段。你不满是你被筛出去了
->
-> 作为消费者，最重要的是知道你需要的是哪个市场，不同的市场对ai的态度也不同
-
-**Quote** · <https://x.com/i/status/2104107885638914071>
-
-**Reposted by** @dotey · repost time unknown
-
-### [@suwakopro · 2026-09-27T07:16:27+00:00](<https://x.com/i/status/2104107885638914071>) · Quoted by [@suwakopro](<https://x.com/i/status/2132746902257144179>)
-
-<!-- radar-text quote_post.text -->
-> 不知道为啥今天又能刷到绘圈的破事，绘圈基本都是粉丝经济，相比之下就比较狂热，一般真正的大佬都不会混绘圈的。
->
-> 但一般来说，看画师水平，看人体结构，看动态，看藏色，看构成。全身比半身显水平，衣服比脸显水平，背景比眼睛显水平
 
 ## [@HumanHarlan · 2026-12-15T08:11:06+00:00](<https://x.com/i/status/2132750280387371232>)
 
@@ -275290,6 +280931,53 @@
 
 **Quote** · <https://x.com/i/status/2132557293476823050> · archived separately
 
+## [@Nico1_Fn · 2026-12-15T10:37:47+00:00](<https://x.com/i/status/2132787194163335573>)
+
+<!-- radar-post {"author":{"handle":"Nico1_Fn","id":"4258489634","name":"FN 酚鍩"},"kind":"repost","post_id":"2132787194163335573","post_url":"https://x.com/i/status/2132787194163335573","posted_at":"2026-12-15T10:37:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"citsecurities","id":"789456138815307776","name":"Citadel Securities"},"kind":"original","links":["https://bit.ly/49Wqr2S","https://t.co/LPqoXighK3","https://t.co/nKnzFDAu5X"],"media":[{"alt_text":"Cover image with text: \"An Open Letter From Peng Zhao: Jacky Liang and I Came to America With the Same Dream,\" with a small icon resembling a castle at the top. The background is dark blue.","height":2813,"id":"2132564537375068160","type":"photo","url":"https://pbs.twimg.com/media/HZhkJd7WEAAxPdw.jpg","width":2250}],"post_id":"2132564541733052437","post_url":"https://x.com/i/status/2132564541733052437","posted_at":"2026-12-14T19:53:02+00:00"},"quotes":"https://x.com/i/status/2132564541733052437","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 到目前为止，这大概是整件事里最有分量、也最具现实推力的一份声明。此前两党政客并非没有表态：特朗普借机推进他的青少年司法改革议程，地方政要则忙着慰问家属、做常规的社区安抚。这些动作有没有意义？有，但本质上都还停留在各自既有的政治轨道里。
+>
+> 赵鹏的发声完全是另一回事。外界谈起华尔街，习惯盯着高盛、摩根大通或摩根士丹利这些站在台前的传统投行，很少注意到城堡证券（Citadel Securities）这类顶级电子做市商的实际体量。作为承接美股大量成交与散户订单的核心机构，它的掌门人以第一代华人移民的身份亲自介入纽约市政议题，背后牵动的资源与政治分量，远不是普通政客的几句表态能比的。
+>
+> 最能体现这种分量的，是他对纽约市政厅的说话方式。此前发声的议员、政客和各路公众人物并不少，但有谁具备足够的能量，直接给纽约市长定“KPI”？几乎没有。别人最多停留在谴责暴力、呼吁重视，赵鹏却是一边通过美国亚裔基金会（TAAF）追加资金、号召商界领袖介入，直接配合纽约警局（NYPD）和社区组织在深夜街头与地铁增派警力及多语种社区大使；一边直接点名要求纽约市长马姆达尼（Zohran Mamdani）设定明确目标，并就两个具体问题向公众汇报：被袭击的纽约人变少了吗？纽约人深夜坐地铁回家觉得更安全了吗？同时，他也明确要求正视极端暴力案件中青少年嫌犯的司法裁量权问题。
+>
+> 这封信的其余部分同样克制，没有情绪化的废话。他点破了亚裔群体长期面对的认知盲区：所谓“集体成功”的表象，恰恰掩盖了个体的真实处境。按照 TAAF 2026 年的纽约市调查数据，超过四成的亚太裔在过去一年因安全顾虑改变了日常行为（推掉晚班工作、不让孩子独自上学、减少夜间出门），而这种“一点点缩小的自由”，永远不会出现在犯罪统计表里。他也正面反驳了移民群体惯有的沉默心态：对美国的感激不是保持沉默的理由，恰恰是必须发声的责任。
+>
+> 正如他在信末写的：“我有幸活出了美国梦，而 Jacky Liang 本也该拥有他的。”在公共政治里，单纯的道义谴责和反复诉苦很难换来结果；真正能迫使市政体系做出实质回应的，终究是既能拿出实际资源、又有资格直接定下公开考核指标的现实压力。
+
+**Quote** · <https://x.com/i/status/2132564541733052437>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@citsecurities · 2026-12-14T19:53:02+00:00](<https://x.com/i/status/2132564541733052437>) · Quoted by [@Nico1_Fn](<https://x.com/i/status/2132787194163335573>)
+
+<!-- radar-text quote_post.text -->
+> An Open Letter From Our CEO Peng Zhao: Jacky Liang and I Came to America With the Same Dream. Peng reflects on our responsibility to build a safe future for everyone: https://t.co/nKnzFDAu5X https://t.co/LPqoXighK3
+
+**Links** · <https://bit.ly/49Wqr2S> · <https://t.co/LPqoXighK3> · <https://t.co/nKnzFDAu5X>
+
+**Media**
+
+[![Cover image with text: "An Open Letter From Peng Zhao: Jacky Liang and I Came to America With the Same Dream," with a small icon resembling a castle at the top. The background is dark blue.](<https://pbs.twimg.com/media/HZhkJd7WEAAxPdw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhkJd7WEAAxPdw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhkJd7WEAAxPdw?format=jpg&amp;name=orig>)
+
+## [@mingchikuo · 2026-12-15T10:44:27+00:00](<https://x.com/i/status/2132788871859786028>)
+
+<!-- radar-post {"author":{"handle":"mingchikuo","id":"267509471","name":"郭明錤｜Ming-Chi Kuo"},"kind":"repost","post_id":"2132788871859786028","post_url":"https://x.com/i/status/2132788871859786028","posted_at":"2026-12-15T10:44:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132293905467224189","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> A few more details on OpenAI's first consumer AI hardware device:
+>
+> 1. Mass production is now expected to start in 2Q27 (vs. 1Q27 previously), with 2027 shipments of 6–7 million units. The target is to hit 10 million units one year after launch.
+>
+> 2. The AI device will likely be the key differentiator in OpenAI's IPO narrative vs. Anthropic and SpaceX.
+
+**Quote** · <https://x.com/i/status/2132293905467224189> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@mattyglesias · 2026-12-15T11:11:05+00:00](<https://x.com/i/status/2132795574563021114>)
 
 <!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/GkPT1dNbC3","https://t.co/wVSyD6GMQK","https://www.slowboring.com/p/yes-the-industrial-revolution-raised"],"media":[{"height":874,"id":"2132795568824950784","type":"photo","url":"https://pbs.twimg.com/media/HZk2RRJWoAA43uy.jpg","width":1456},{"height":874,"id":"2132795568820740096","type":"photo","url":"https://pbs.twimg.com/media/HZk2RRIWYAAMFBw.jpg","width":1456}],"post_id":"2132795574563021114","post_url":"https://x.com/i/status/2132795574563021114","posted_at":"2026-12-15T11:11:05+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -275347,6 +281035,28 @@
 > Please stop slapping “Open” in front of every launch. Sit down and understand how a technology works before trying to imitate it.
 
 **Reposted by** @dotey · repost time unknown
+
+## [@callmejie6 · 2026-12-15T12:13:00+00:00](<https://x.com/i/status/2132811157274554560>)
+
+<!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","links":["https://nvlabs.github.io/Sana/Can-LLMs-Replace-Video-Diffusion/","https://t.co/LsjsSQ32B6"],"media":[{"height":544,"id":"2132796265591390208","type":"photo","url":"https://pbs.twimg.com/media/HZk250zawAA5JD0.jpg","width":1299}],"post_id":"2132811157274554560","post_url":"https://x.com/i/status/2132811157274554560","posted_at":"2026-12-15T12:13:00+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 读到一篇NVIDIA的blog，是针对现在非常热门的topic进行的研究:Can LLMs Replace Video Diffusion Models?
+>
+> 文章拿Fable 5.2作为主力测试模型，正面回答这个问题：用 LLM 写代码渲染视频，能不能取代视频扩散模型（如 MiniMax H3、Sora）？
+>
+> 从多种视角以及分析之后，博客给出的结论是不能：短期内谁也取代不了谁，两者是鲜明的“结构控制 vs 视觉与运动真实感”权衡。
+> https://t.co/LsjsSQ32B6
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://nvlabs.github.io/Sana/Can-LLMs-Replace-Video-Diffusion/> · <https://t.co/LsjsSQ32B6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZk250zawAA5JD0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk250zawAA5JD0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZk250zawAA5JD0?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-15T12:30:01+00:00](<https://x.com/i/status/2132815441785700503>)
 
@@ -275831,6 +281541,38 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@ClementDelangue · 2026-12-15T15:26:25+00:00](<https://x.com/i/status/2132859833208434885>)
+
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","links":["https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers","https://t.co/aNuqbxyRjr"],"media":[{"height":1014,"id":"2132858003359436800","type":"photo","url":"https://pbs.twimg.com/media/HZlvDb6WkAAawk2.jpg","width":1566}],"post_id":"2132859833208434885","post_url":"https://x.com/i/status/2132859833208434885","posted_at":"2026-12-15T15:26:25+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!
+>
+> Anthropic spends its days pushing the frontier on the scariest corners of AI: cyber, recursive self improvement, bio wet labs. So when he says "AI is dangerous", what he means is "Anthropic's AI is dangerous". It's like a weapons manufacturer saying "metal is dangerous", forgetting that metal is used not only to build weapons but also to build bridges.
+>
+> Most of AI looks nothing like what Anthropic is doing! The 20M builders on @huggingface ship useful, mundane, low risk things in the open every day.&#32;
+>
+> Today's example: WeatherNext 2 is now in Transformers. The first weather forecasting model in the library.
+> - Open weights, Apache 2.0 code
+> - Global ensemble forecasts out to 15 days
+> - Mini version runs on a single GPU, even a CPU
+> - LoRA fine-tune on ~4% of params and it predicts ocean waves
+> - On Hurricane Milton it gives you the odds of dangerous winds, not one guess
+>
+> Nobody is building a bioweapon with a hurricane forecast. Some AI is dangerous. Most AI is weather
+>
+> Full blogpost here: https://t.co/aNuqbxyRjr
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers> · <https://t.co/aNuqbxyRjr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlvDb6WkAAawk2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlvDb6WkAAawk2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZlvDb6WkAAawk2?format=jpg&amp;name=orig>)
+
 ## [@alexolegimas · 2026-12-15T15:37:29+00:00](<https://x.com/i/status/2132862616380825996>)
 
 <!-- radar-post {"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"repost","links":["https://ai.google/static/documents/AIinScience2.0.pdf","https://t.co/quaHL5B5ZX"],"media":[{"height":1414,"id":"2132861228447887360","type":"photo","url":"https://pbs.twimg.com/media/HZlx_KTW8AAD4eD.png","width":1226}],"post_id":"2132862616380825996","post_url":"https://x.com/i/status/2132862616380825996","posted_at":"2026-12-15T15:37:29+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -275981,6 +281723,42 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg>)
 
+## [@bdsqlsz · 2026-12-15T17:21:46+00:00](<https://x.com/i/status/2132888863458869557>)
+
+<!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","links":["https://t.co/VfY3xzFdEC"],"media":[{"height":1360,"id":"2132879109089091588","type":"photo","url":"https://pbs.twimg.com/media/HZmCP84bYAQymkA.jpg","width":1664},{"height":1752,"id":"2132879139158065152","type":"photo","url":"https://pbs.twimg.com/media/HZmCRs5bgAAkdRV.jpg","width":2368},{"height":512,"id":"2132879348890054656","type":"photo","url":"https://pbs.twimg.com/media/HZmCd6NbsAAFsJF.jpg","width":1536},{"height":428,"id":"2132888744734908416","type":"photo","url":"https://pbs.twimg.com/media/HZmLA0daYAA8Rpw.jpg","width":1260}],"post_id":"2132888863458869557","post_url":"https://x.com/i/status/2132888863458869557","posted_at":"2026-12-15T17:21:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I’ve completely solved 3D modeling.
+> A new era—the LLM 3D era—is coming.
+> I will open-source it.
+>
+> No 3D Diffusion model, No blender, just code engineer.
+> &amp;lt;12K Triangles&#32;
+> 0 degenerate faces/non-manifold
+> VRM 1.0 MToon + PBR ORM + Normal + per-color outlines https://t.co/VfY3xzFdEC
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/VfY3xzFdEC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmCP84bYAQymkA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmCP84bYAQymkA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmCP84bYAQymkA?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZmCRs5bgAAkdRV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmCRs5bgAAkdRV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmCRs5bgAAkdRV?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZmCd6NbsAAFsJF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmCd6NbsAAFsJF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmCd6NbsAAFsJF?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZmLA0daYAA8Rpw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmLA0daYAA8Rpw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmLA0daYAA8Rpw?format=jpg&amp;name=orig>)
+
 ## [@JakeSherman · 2026-12-15T17:34:18+00:00](<https://x.com/i/status/2132892017730498637>)
 
 <!-- radar-post {"author":{"handle":"JakeSherman","id":"21252618","name":"Jake Sherman"},"kind":"repost","post_id":"2132892017730498637","post_url":"https://x.com/i/status/2132892017730498637","posted_at":"2026-12-15T17:34:18+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -276075,6 +281853,31 @@
 > https://t.co/THYJ4O4kKc
 
 **Links** · <https://punchbowl.news/article/washington/fisa-cooked/> · <https://t.co/THYJ4O4kKc>
+
+## [@OfficialLoganK · 2026-12-15T18:05:03+00:00](<https://x.com/i/status/2132899753675628698>)
+
+<!-- radar-post {"author":{"handle":"OfficialLoganK","id":"284333988","name":"Logan Kilpatrick"},"kind":"repost","link_card":{"title":"Google AI Studio","url":"https://ai.studio/lyria"},"links":["https://ai.studio/lyria","https://t.co/23oX0qawqM"],"post_id":"2132899753675628698","post_url":"https://x.com/i/status/2132899753675628698","posted_at":"2026-12-15T18:05:03+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Today we are rolling out Lyria 4, our new music model which we designed to be a collaborator, coming natively with:
+>
+> - music understanding
+> - audio references (5-20 seconds)
+> - section editing
+> - stem editing
+> - genere swap
+> - music translation
+>
+> Available via the API: https://t.co/23oX0qawqM
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Google AI Studio**
+
+<!-- radar-text link_card.description -->
+> The fastest path from prompt to production with Gemini
+
+**Links** · <https://ai.studio/lyria> · <https://t.co/23oX0qawqM>
 
 ## [@matt_slotnick · 2026-12-15T18:10:12+00:00](<https://x.com/i/status/2132901052374745307>)
 
@@ -276548,6 +282351,55 @@
 **Quote** · <https://x.com/i/status/2132933588140392879> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@App0zai · 2026-12-15T21:23:52+00:00](<https://x.com/i/status/2132949789365166278>)
+
+<!-- radar-post {"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"repost","media":[{"height":1310,"id":"2132946531678580736","type":"photo","url":"https://pbs.twimg.com/media/HZm_kdmacAAsvDL.png","width":2682},{"height":650,"id":"2132946563379208192","type":"photo","url":"https://pbs.twimg.com/media/HZm_mTsboAAd1aW.jpg","width":1974},{"height":678,"id":"2132946590260490240","type":"photo","url":"https://pbs.twimg.com/media/HZm_n31bcAAQxCO.jpg","width":2168},{"height":800,"id":"2132946618416836608","type":"photo","url":"https://pbs.twimg.com/media/HZm_pgubMAAl6U7.jpg","width":2188}],"post_id":"2132949789365166278","post_url":"https://x.com/i/status/2132949789365166278","posted_at":"2026-12-15T21:23:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> TERRIFYINGLY, OpenAI results stops treating INTEGERS AS FLAT QUANTITIES and treats them like SPECTRAL SIGNALS WITH FREQUENCIES, TEMPERATURES, AND A CALCULUS DERIVATIVE WITH RESPECT TO EVERY PRIME P!!!!!!!
+>
+> Physics, Computability, and Prime numbers aren't just analogies here. In their new engine, they are THE EXACT SAME MACHINERY!!
+>
+> OpenAI upgraded thier Arithmetic Tensor Geometry into a full spectral framework for numbers:
+>
+> - Folding numbers onto a logarithmic circle:
+>  Writing 2D momentum in vertical frequency r and temperature h turns algebraic integers into signals read through frequency windows. Over a finite field F_q, Fermat's identity x^q = x folds the frequency axis into a logarithmic circle of period log q: reading a window across one full period recovers an entire residue digit.
+>
+> - Bose-Einstein (and Fermi-Dirac) statistics on prime powers:&#32;
+> To measure how much rank a tensor loses across all primes at once, they send damped powers (ux)ⁱ (i = 0, 1, 2, ...) between two points in the plane. The resulting capacity obeys a rotationally invariant momentum law with tail 1 / (e^z - 1). They explicitly note this is Bose's 1924 formula for the mean number of light quanta (photons) per cell. Switch from powers (unlimited copies = bosons) to exterior powers / determinants (at most one copy per slot = fermions), and the tail flips to 1 / (e^z + 1), Fermi-Dirac statistics.
+>
+> - Differentiating a number with respect to a prime (∂t):
+>  Ordinary p-adic divisibility (layer 1) is too blurry to tell p from p² cleanly inside height bounds. So they lift each coordinate into Fontaine's p-adic period ring A_inf in two different ways: the algebraic lift (preserving polynomial equations) and the multiplicative Teichmüller lift (built from compatible p-power roots). Dividing their difference by ξ = p - ⟨p⟩ defines a first-order p-adic derivative ∂t that obeys the exact calculus power rule: ∂(pᵐ) = m · p^(m-1).
+>
+>   - A simple prime factor p (m = 1) gives ∂p = 1 (vanishes from the second layer, and in a square root √p blows up with negative valuation -1/2).
+>
+>   - A double prime factor p² (m = 2, odd p) gives ∂(p²) = 2p (stays divisible by p, lighting up a second layer of height).
+>
+> - Multiplying windows to read the derivative:
+>  To measure that second layer inside a tensor network, they feed two ordinary order-1 frequency windows at u/2 into a multiplication gate: (z₁ + ξy₁)(z₂ + ξy₂) = z₁z₂ + ξ(z₁y₂ + y₁z₂) + ξ²y₁y₂. The cross terms combine into a two-layer "jet" at frequency u that reads both a number and its p-adic derivative simultaneously. That single trick separates simple primes from powerful numbers in Erdős-Mollin-Walsh and order-3 primes from order ≥ 4 in Beal.
+>
+> They also proved the underlying flat Euclidean spaces exist in every dimension using Kleene's recursion theorem (a self-applying controller program checking its own trace), and its CAT(0) curvature proof literally cites Anthropic's Oct 26 Claude paper (A 2^o(n) time algorithm for 3-SAT) for its bosonic construction.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZm_kdmacAAsvDL?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZm_kdmacAAsvDL.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZm_kdmacAAsvDL?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZm_mTsboAAd1aW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm_mTsboAAd1aW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm_mTsboAAd1aW?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZm_n31bcAAQxCO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm_n31bcAAQxCO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm_n31bcAAQxCO?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZm_pgubMAAl6U7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm_pgubMAAl6U7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm_pgubMAAl6U7?format=jpg&amp;name=orig>)
 
 ## [@nanjiang_cs · 2026-12-15T21:36:00+00:00](<https://x.com/i/status/2132952843124662730>)
 
@@ -277190,6 +283042,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnHNA5X0AAd-6b?format=png&amp;name=orig>)
 
+## [@noahatwhere · 2026-12-16T01:16:09+00:00](<https://x.com/i/status/2133008243807117529>)
+
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2133008243807117529","post_url":"https://x.com/i/status/2133008243807117529","posted_at":"2026-12-16T01:16:09+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 为什么我们要研究 JEPA？是因为它区别于 LLM，听起来显得更“小众”、更有品位吗？
+>
+> Short answer: NO.
+>
+> 没有人会为了在学术圈显得特立独行，去拿自己的时间和算力做赌注。如果只是为了反主流而反主流，这种小众毫无意义。
+>
+> 我们研究 JEPA，不是因为它在和 LLM 唱反调，而是因为它在直面当前生成式范式里一个绕不开的底层问题：模型真正应该预测的，到底是世界的“表象”，还是世界的“结构”？
+>
+> 过去几年，无论是自回归预测下一个 token，还是扩散模型还原每一个像素，本质上都在原始数据空间里做重建。这套范式在语言上极其成功，因为语言本身已经是人类大脑高度压缩后的产物，每一个 token 背后都是被筛选过的语义。
+>
+> 但一旦离开文本，进入视频、物理世界和连续感知，数据空间里充斥着海量高熵、不可预测、也无关紧要的细节：风吹过树叶时的随机晃动、水面反光的噪点、背景里路人衣角的褶皱。让模型耗费大量容量去逐像素拟合这些细节，就像为了理解物理规律，去死记硬背每一片落叶的轨迹。
+>
+> JEPA 真正迷人的地方，不在于某个具体架构、EMA 目标网络或者某篇论文里的技巧，而在于它背后那个极其符合信息论直觉的思想：放弃在原始输入空间里做完美重建，把预测放进抽象的潜空间里。
+>
+> 在潜空间里做预测，意味着模型被允许去“遗忘”——主动过滤掉无关紧要的高频噪声，只保留那些能够跨时间稳定演化的状态与因果。真正的理解从来不是记住一切，而是知道该丢弃什么。
+>
+> 说句坦诚的话，今天我们看到的 JEPA 具体实现，离真正跑通还有很长的距离。表示坍塌怎么彻底解决、潜空间里的多模态不确定性如何建模、以及它到底能不能复现自回归式的规模红利，这些都还是没有标准答案的硬骨头。
+>
+> 从技术史的经验来看，最终胜出的下一代架构，名字大概率不会叫 I-JEPA 或 V-JEPA，它甚至可能以一种混合形态出现：底层靠潜空间表征理解连续的物理世界，上层与离散符号和语言推理耦合。
+>
+> 所以，JEPA 或许不是终极答案，但 JEPA 的思想一定是。
+>
+> 只要智能的目标不只是“把世界渲染得很像”，而是“理解世界并在其中行动”，模型就早晚要走出像素和表层符号的泥潭，在抽象空间里建立对现实的内部推演。
+>
+> 研究 JEPA，从来不是为了逃离主流、躲进一个小众角落。恰恰相反，它是为了提前站到下一代范式的必经之路上。只是今天站在这里，周围看起来还很空旷而已
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@garrytan · 2026-12-16T01:16:20+00:00](<https://x.com/i/status/2133008288535216335>)
 
 <!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","links":["https://t.co/d1MvNbBbKr"],"media":[{"duration":22.989,"format":"video/mp4","height":1408,"id":"2132591334284238848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4","width":1080}],"post_id":"2133008288535216335","post_url":"https://x.com/i/status/2133008288535216335","posted_at":"2026-12-16T01:16:20+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -277820,6 +283705,21 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133056586990092289/vid/avc1/942x482/OU5MYSynigfT7Pmi.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133056586990092289/img/h55p6h4jOJ5bt46Q.jpg>)
 
+## [@NullableX · 2026-12-16T04:45:12+00:00](<https://x.com/i/status/2133060852622528534>)
+
+<!-- radar-post {"author":{"handle":"NullableX","id":"796822898052894720","name":"Nullable"},"kind":"repost","links":["https://t.co/3zRJqrL4Xu","https://x.com/NullableX/status/2132299814872535479"],"post_id":"2133060852622528534","post_url":"https://x.com/i/status/2133060852622528534","posted_at":"2026-12-16T04:45:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133051554374820133","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; https://t.co/3zRJqrL4Xu
+>
+> 看来一个月前猜得不错? 半导体 &amp;lt;--&amp;gt; 稀土, 这两张牌的对应关系依旧稳定, 从去年就聊到今年, 稀土已经稳定压制芯片牌一年多了. 这张牌感觉能压到中国自己把可用的 EUV 搞出来, 也就是差不多 十五五结束.
+
+**Quote** · <https://x.com/i/status/2133051554374820133> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/3zRJqrL4Xu> · <https://x.com/NullableX/status/2132299814872535479>
+
 ## [@AlexKrusz · 2026-12-16T04:59:26+00:00](<https://x.com/i/status/2133064436986605820>)
 
 <!-- radar-post {"author":{"handle":"AlexKrusz","id":"359242457","name":"Alex Krusz"},"kind":"repost","links":["https://t.co/RgY0dW14f7"],"media":[{"alt_text":"Welcome to 2027,\nfrom the hit cautionary tale\nAI 2027\nThis is the year humanity builds It, from the hit cautionary tale IF ANYONE BUILDS IT, EVERYONE DIES","height":1800,"id":"2133064256258187264","type":"photo","url":"https://pbs.twimg.com/media/HZoqo71aIAAHr9H.jpg","width":1600}],"post_id":"2133064436986605820","post_url":"https://x.com/i/status/2133064436986605820","posted_at":"2026-12-16T04:59:26+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133040744634159321","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -277839,6 +283739,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZoqo71aIAAHr9H?format=jpg&amp;name=orig>)
 
+## [@Tracy_Wen_Liu · 2026-12-16T05:04:57+00:00](<https://x.com/i/status/2133065823967142304>)
+
+<!-- radar-post {"author":{"handle":"Tracy_Wen_Liu","id":"248151058","name":"Tracy Wen Liu"},"kind":"repost","post_id":"2133065823967142304","post_url":"https://x.com/i/status/2133065823967142304","posted_at":"2026-12-16T05:04:57+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 希拉里为梁杰财发声了。目前发声的最重量级的民主党大佬。
+> 说明我们持续不断的发声，抗议，游行还是有用的。
+> 她在threads， Instagram，Bluesky都发了帖子，不过没有发在她粉丝最多，有两千九百万粉丝的X账号上。（同一天发的庆祝圣诞的帖子她在threads和X都发了）
+> 所以大家还要继续发声，说不定她看到了就会在X上为梁先生发帖了。
+> 但说明大家的努力是很有用的！
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@shoshovelvel · 2026-12-16T05:11:52+00:00](<https://x.com/i/status/2133067565383778534>)
 
 <!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2133067565383778534","post_url":"https://x.com/i/status/2133067565383778534","posted_at":"2026-12-16T05:11:52+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -277847,6 +283760,15 @@
 > i don't really understand the p(orwell) people's perspective. if we want to avoid a dystopia where we are controlled by a narrow group of elites, surely we should stop the frontier labs from building the rule the world machine?
 
 **Reposted by** @matthewktromp, @robbensinger · repost time unknown
+
+## [@YanboZhang3 · 2026-12-16T05:29:18+00:00](<https://x.com/i/status/2133071951417467345>)
+
+<!-- radar-post {"author":{"handle":"YanboZhang3","id":"1002094289793433600","name":"Yanbo Zhang"},"kind":"repost","post_id":"2133071951417467345","post_url":"https://x.com/i/status/2133071951417467345","posted_at":"2026-12-16T05:29:18+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I’ve never understood why LeCun frames JEPA and generative predictive models as opposites. JEPA predicts the evolution of latent variables, and each latent variable corresponds to a distribution over microstates—which is precisely what generative models do. Generative models do **not** predict exact pixel values. From this perspective, the mathematics of the two approaches is unified.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dons_korea · 2026-12-16T06:20:25+00:00](<https://x.com/i/status/2133084816803598785>)
 
