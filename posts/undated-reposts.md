@@ -276310,6 +276310,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE?format=jpg&amp;name=orig>)
 
+## [@AI__Alex · 2026-12-16T01:28:13+00:00](<https://x.com/i/status/2133011281976459641>)
+
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy https://t.co/Chxk5PZiZ9
+
+**Reply to** · <https://x.com/i/status/2133002531492225092> · link only
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/Chxk5PZiZ9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
