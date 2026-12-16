@@ -276661,6 +276661,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)
 
+## [@nick_field90 · 2026-12-16T01:21:35+00:00](<https://x.com/i/status/2133009611355775311>)
+
+<!-- radar-post {"author":{"handle":"nick_field90","id":"635860598","name":"Nick Field"},"kind":"repost","links":["https://puck.news/washington/2026/12/rubio-and-el-sayed-are-up-vance-is-down-in-new-poll?cio_msg=24912&cio_send=23170&utm_campaign=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&utm_content=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&utm_medium=newsletter&utm_source=puck-cio","https://t.co/1Qhi8ECLVF","https://t.co/4r5EuVefdT"],"media":[{"height":472,"id":"2133009349475770368","type":"photo","url":"https://pbs.twimg.com/media/HZn4s8IXIAAZJz-.png","width":804}],"post_id":"2133009611355775311","post_url":"https://x.com/i/status/2133009611355775311","posted_at":"2026-12-16T01:21:35+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> The best way for Democrats to win back working-class voters in 2028 is to be the anti-AI, anti-Silicon Valley, anti-data center party https://t.co/1Qhi8ECLVF https://t.co/4r5EuVefdT
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · [https://puck.news/washington/2026/12/rubio-and-el-sayed-are-up-vance-is-down-in-new-poll?cio_msg=24912&amp;cio_send=23170&amp;utm_campaign=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&amp;utm_content=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&amp;utm_medium=newsletter&amp;utm_source=puck-cio](<https://puck.news/washington/2026/12/rubio-and-el-sayed-are-up-vance-is-down-in-new-poll?cio_msg=24912&amp;cio_send=23170&amp;utm_campaign=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&amp;utm_content=The+Best+%26+The+Brightest+-+SUBSCRIBERS+%2812%2F15%2F26%29&amp;utm_medium=newsletter&amp;utm_source=puck-cio>) · <https://t.co/1Qhi8ECLVF> · <https://t.co/4r5EuVefdT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZn4s8IXIAAZJz-?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZn4s8IXIAAZJz-.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZn4s8IXIAAZJz-?format=png&amp;name=orig>)
+
 ## [@sama · 2026-12-16T01:22:52+00:00](<https://x.com/i/status/2133009933968740546>)
 
 <!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"2133009933968740546","post_url":"https://x.com/i/status/2133009933968740546","posted_at":"2026-12-16T01:22:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","links":["https://t.co/7sJ1N9znXq"],"media":[{"height":1378,"id":"2133009483769024512","type":"photo","url":"https://pbs.twimg.com/media/HZn40waXkAArS7s.jpg","width":1614}],"post_id":"2133009566463848936","post_url":"https://x.com/i/status/2133009566463848936","posted_at":"2026-12-16T01:21:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saltyAom","id":"1014472751883563008","name":"SaltyAom"},"kind":"quote","post_id":"2132770998869237791","post_url":"https://x.com/i/status/2132770998869237791","posted_at":"2026-12-15T09:33:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132580140375040288"},"reply_to":"https://x.com/i/status/2132770998869237791"},"reply_to":"https://x.com/i/status/2133009566463848936","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
