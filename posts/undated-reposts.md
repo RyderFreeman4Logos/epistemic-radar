@@ -276613,6 +276613,45 @@
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
 
+## [@CyberKanjousen · 2026-12-16T02:21:00+00:00](<https://x.com/i/status/2133024563239797021>)
+
+<!-- radar-post {"author":{"handle":"CyberKanjousen","id":"1918274202580467713","name":"サイバー環状線"},"kind":"repost","links":["https://t.co/U6aib6q6Yg"],"media":[{"height":1512,"id":"2132927705767096321","type":"photo","url":"https://pbs.twimg.com/media/HZmucpnWMAEkcx2.jpg","width":1320},{"height":1594,"id":"2132927705758703617","type":"photo","url":"https://pbs.twimg.com/media/HZmucplWIAEh9rA.jpg","width":1320},{"height":1679,"id":"2132927705699995650","type":"photo","url":"https://pbs.twimg.com/media/HZmucpXWUAIuzrh.jpg","width":1320},{"height":1604,"id":"2132927705733607424","type":"photo","url":"https://pbs.twimg.com/media/HZmucpfXMAA4GZW.jpg","width":1320},{"height":1516,"id":"2132927705750335488","type":"photo","url":"https://pbs.twimg.com/media/HZmucpjWcAABvJn.jpg","width":1320},{"height":1647,"id":"2132927705729421313","type":"photo","url":"https://pbs.twimg.com/media/HZmucpeXUAECY7P.jpg","width":1320}],"post_id":"2133024563239797021","post_url":"https://x.com/i/status/2133024563239797021","posted_at":"2026-12-16T02:21:00+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
+
+<!-- radar-text text -->
+> 当你迷茫的时候，不妨看看大主播「冤种小徐」说的一番题外话：
+>
+> 如果是我的话，我恐怕一辈子都无法理解一个一本毕业的工科生为什么毕业后要去卖鸡蛋灌饼吧…… https://t.co/U6aib6q6Yg
+
+**Reposted by** @ec12edfae2cb221 · repost time unknown
+
+**Links** · <https://t.co/U6aib6q6Yg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmucpnWMAEkcx2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucpnWMAEkcx2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucpnWMAEkcx2?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZmucplWIAEh9rA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucplWIAEh9rA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucplWIAEh9rA?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZmucpXWUAIuzrh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucpXWUAIuzrh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucpXWUAIuzrh?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZmucpfXMAA4GZW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucpfXMAA4GZW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucpfXMAA4GZW?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZmucpjWcAABvJn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucpjWcAABvJn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucpjWcAABvJn?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZmucpeXUAECY7P?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmucpeXUAECY7P.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmucpeXUAECY7P?format=jpg&amp;name=orig>)
+
 ## [@SlowMist_Team · 2026-12-16T02:57:57+00:00](<https://x.com/i/status/2133033864549568907>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","link_card":{"title":"UnPhishable 教學","url":"https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"},"links":["https://t.co/GqfOpIrnzh","https://www.youtube.com/playlist?list=PLb8_heJ8gT_Q"],"post_id":"2133033864549568907","post_url":"https://x.com/i/status/2133033864549568907","posted_at":"2026-12-16T02:57:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132995504741220535","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
