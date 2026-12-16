@@ -276896,6 +276896,23 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@aman_gif · 2026-12-16T03:01:23+00:00](<https://x.com/i/status/2133034728747942305>)
+
+<!-- radar-post {"author":{"handle":"aman_gif","id":"364804401","name":"nama"},"kind":"repost","links":["https://t.co/6ShjfthZkU"],"media":[{"height":702,"id":"2133034596304355329","type":"photo","url":"https://pbs.twimg.com/media/HZoPqf5XAAE3EZJ.jpg","width":3162}],"post_id":"2133034728747942305","post_url":"https://x.com/i/status/2133034728747942305","posted_at":"2026-12-16T03:01:23+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> i love that you can still generate with midjourney v1 https://t.co/6ShjfthZkU
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/6ShjfthZkU>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoPqf5XAAE3EZJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoPqf5XAAE3EZJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoPqf5XAAE3EZJ?format=jpg&amp;name=orig>)
+
 ## [@robbensinger · 2026-12-16T03:08:56+00:00](<https://x.com/i/status/2133036626687434754>)
 
 <!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2133036626687434754","post_url":"https://x.com/i/status/2133036626687434754","posted_at":"2026-12-16T03:08:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
