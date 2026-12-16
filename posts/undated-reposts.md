@@ -77097,7 +77097,7 @@
 
 ## [@Kenntnis22 · 2026-06-11T10:44:12+00:00](<https://x.com/i/status/2065022282016203163>)
 
-<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2065022282016203163","post_url":"https://x.com/i/status/2065022282016203163","posted_at":"2026-06-11T10:44:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuyuesanren","id":"49216398","name":"五岳散人"},"kind":"original","post_id":"2064540656446603720","post_url":"https://x.com/i/status/2064540656446603720","posted_at":"2026-06-10T04:17:03+00:00"},"quotes":"https://x.com/i/status/2064540656446603720","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2065022282016203163","post_url":"https://x.com/i/status/2065022282016203163","posted_at":"2026-06-11T10:44:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuyuesanren","id":"49216398","name":"五岳散人"},"kind":"original","observed_variants":{"posted_at":["2026-06-10T04:17:03+00:00"],"text":["@emoemo222 您难道没读过历史？\n\n选举权最开始就是全民的？还不是先给有产者、然后给男人、最后给女人，最终全体公民都有\n\n以中国的环境，先有某个权利—哪怕是动物权利—都是进步的基础与全民权利意识的改善\n\n我党都比你们明白，死活不松这个口，你们还替他们变相的阻拦\n\n也是真挺让人无语凝噎的"]},"post_id":"2064540656446603720","post_url":"https://x.com/i/status/2064540656446603720","posted_at":"2026-06-10T02:50:24+00:00"},"quotes":"https://x.com/i/status/2064540656446603720","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 散人老师回复那位代表一种很典型的逻辑颠倒和好高骛远心理，一看就是从来不参加社会活动，也不完全不了解社会运动，一生只在键盘上幻想现实世界如何如何。
@@ -77122,18 +77122,22 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
-### [@wuyuesanren · 2026-06-10T04:17:03+00:00](<https://x.com/i/status/2064540656446603720>) · Quoted by [@Kenntnis22](<https://x.com/i/status/2065022282016203163>)
+### [@wuyuesanren · 2026-06-10T02:50:24+00:00](<https://x.com/i/status/2064540656446603720>) · Quoted by [@Kenntnis22](<https://x.com/i/status/2065022282016203163>)
 
 <!-- radar-text quote_post.text -->
-> @emoemo222 您难道没读过历史？
+> 有人问为什么中国迟迟不能有个关于防止虐待动物的立法
 >
-> 选举权最开始就是全民的？还不是先给有产者、然后给男人、最后给女人，最终全体公民都有
+> 其实这个立法已经在人大推动、提案，从2006年开始到今天二十年了。就是过不去人大这道坎
 >
-> 以中国的环境，先有某个权利—哪怕是动物权利—都是进步的基础与全民权利意识的改善
+> 为什么？
 >
-> 我党都比你们明白，死活不松这个口，你们还替他们变相的阻拦
+> 所有人都同意”虐待是坏事”，但这部法真正的内容不是”保护动物”，动物又不会拨打110。这部法会凭空造出一个受保护的新主体：公民可以围绕它组织起来、并据此要求国家机构出面。这玩意儿本质上是一张公民社会的牌照
 >
-> 也是真挺让人无语凝噎的
+> 明白了么？这就是不能立法的根源。而且这个法会给老百姓一个提示：连动物都不能虐待，我他妈是个人啊
+>
+> 所以，这也正好回答了很多人的一个反问：人权都没法保护，为什么要保护动物权益？因为人权保护并不能一蹴而就，而是要渐渐走向文明、意识到自己有这个权利
+>
+> 防止虐待动物的法律正好就是可以看得到的文明的方向。这也就是这种反问的无知之处——如果反问的人不是坏的话
 
 ## [@HughLangley · 2026-06-11T18:52:27+00:00](<https://x.com/i/status/2065145153417887919>)
 
@@ -277826,6 +277830,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)
+
+## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
+
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
+>
+> It is my view that Anthropic is not sufficiently trustworthy to be holding the power it does in the world. I believe the technology that Anthropic is building is endangering life on this planet, could yield to wide-scale loss of human life. I think Anthropic is neither acting in integrity nor behaving in a trustworthy way. I am deeply concerned. I believe the crisis we are facing is fundamentally a crisis of human integrity, of being willing to look directly and reckon with what we are involved with, and make difficult choices.
+>
+> In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
