@@ -278001,6 +278001,21 @@
 
 **Links** · <https://t.co/nTmxKyLOG1> · <https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>
 
+## [@csaiporg · 2026-12-16T15:24:53+00:00](<https://x.com/i/status/2133221836704080099>)
+
+<!-- radar-post {"author":{"handle":"csaiporg","id":"2055099164422246400","name":"Center for Shared AI Prosperity"},"kind":"repost","post_id":"2133221836704080099","post_url":"https://x.com/i/status/2133221836704080099","posted_at":"2026-12-16T15:24:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> This got us thinking about where the American electorate actually stands on AI.
+>
+> Using @danrobinson's open-source data, we surveyed nearly 12,000 Americans and mapped their views against 56 people shaping the AI debate.
+>
+> A few things stood out. 🧵
+
+**Quote** · <https://x.com/i/status/2128218138923995171> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
+
 ## [@redp314 · 2026-12-16T16:05:59+00:00](<https://x.com/i/status/2133232180314669119>)
 
 <!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":90.768,"format":"video/mp4","height":1080,"id":"2133232076316966913","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4","width":1920}],"post_id":"2133232180314669119","post_url":"https://x.com/i/status/2133232180314669119","posted_at":"2026-12-16T16:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -278017,6 +278032,35 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)
+
+## [@davidshor · 2026-12-16T16:47:40+00:00](<https://x.com/i/status/2133242670134808904>)
+
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/22WN18DClg"],"media":[{"height":1080,"id":"2133240074313555968","type":"photo","url":"https://pbs.twimg.com/media/HZrKi5IWYAAhGDa.jpg","width":2530},{"height":1284,"id":"2133240077769756672","type":"photo","url":"https://pbs.twimg.com/media/HZrKjGAX0AAM0kK.jpg","width":2560},{"height":1222,"id":"2133240081242628096","type":"photo","url":"https://pbs.twimg.com/media/HZrKjS8XoAAR5jd.jpg","width":2566}],"post_id":"2133242670134808904","post_url":"https://x.com/i/status/2133242670134808904","posted_at":"2026-12-16T16:47:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> We partnered with @csaiporg to ask these scales measuring opinion on AI to representative sample of ~11k voters.
+>
+> The first finding is that the White House and it's political allies in tech are out of step with public opinion to a degree that I have genuinely never seen before https://t.co/22WN18DClg
+
+**Quote** · <https://x.com/i/status/2128218138923995171> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/22WN18DClg>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrKi5IWYAAhGDa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrKi5IWYAAhGDa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrKi5IWYAAhGDa?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZrKjGAX0AAM0kK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrKjGAX0AAM0kK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrKjGAX0AAM0kK?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZrKjS8XoAAR5jd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrKjS8XoAAR5jd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrKjS8XoAAR5jd?format=jpg&amp;name=orig>)
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
