@@ -275588,7 +275588,7 @@
 
 ## [@tombibbys · 2026-12-15T15:18:50+00:00](<https://x.com/i/status/2132857925530268053>)
 
-<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/QBNd3F3GWV"],"media":[{"duration":170.166,"format":"video/mp4","height":1080,"id":"2112193566076289024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112193566076289024/img/7NGHghxbMrSqaqm9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112193566076289024/vid/avc1/1920x1080/RRrxeIO7TqBjA3sG.mp4","width":1920}],"post_id":"2132857925530268053","post_url":"https://x.com/i/status/2132857925530268053","posted_at":"2026-12-15T15:18:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"original","post_id":"2132809234962149704","post_url":"https://x.com/i/status/2132809234962149704","posted_at":"2026-12-15T12:05:21+00:00"},"quotes":"https://x.com/i/status/2132809234962149704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/QBNd3F3GWV"],"media":[{"duration":170.166,"format":"video/mp4","height":1080,"id":"2112193566076289024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112193566076289024/img/7NGHghxbMrSqaqm9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112193566076289024/vid/avc1/1920x1080/RRrxeIO7TqBjA3sG.mp4","width":1920}],"post_id":"2132857925530268053","post_url":"https://x.com/i/status/2132857925530268053","posted_at":"2026-12-15T15:18:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"quote","post_id":"2132809234962149704","post_url":"https://x.com/i/status/2132809234962149704","posted_at":"2026-12-15T12:05:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"quotes":"https://x.com/i/status/2132809234962149704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Back in September, @So8res said Dario Amodei was pretending to care about x-risk to prevent safety-conscious researchers from leaving.
@@ -275612,6 +275612,8 @@
 
 <!-- radar-text quote_post.text -->
 > Anthropic leadership is now saying AI does not pose extinction risk. Dario, Daniela, and now Jack Clark. I think this is pretty bad. They clearly led people to believe they believed in x-risk for years, only to drop the mask on the verge of RSI and superintelligence.
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
 
 ## [@MackenZ_arnold · 2026-12-15T15:21:25+00:00](<https://x.com/i/status/2132858573503844651>)
 
