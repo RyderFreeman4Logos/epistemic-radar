@@ -277147,6 +277147,38 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132849613593825280/vid/avc1/632x590/fY6VJBQx8chYhdDT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132849613593825280/img/yHMd1cmfILm0BlMU.jpg>)
 
+## [@nikolaj2030 · 2026-12-16T01:37:16+00:00](<https://x.com/i/status/2133013560683012254>)
+
+<!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2133013560683012254","post_url":"https://x.com/i/status/2133013560683012254","posted_at":"2026-12-16T01:37:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vitrupo","id":"1371310867346681858","name":"vitrupo"},"kind":"original","links":["https://t.co/RsAp7keYxe","https://www.youtube.com/watch?v=4JYEDaWYfY0&t=66s"],"media":[{"duration":42.366,"format":"video/mp4","height":720,"id":"2132873068414705664","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132873068414705664/img/i1ITXWHrJarhhvGx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132873068414705664/vid/avc1/960x720/wG21yP49anxKALvs.mp4","width":960},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/4JYEDaWYfY0/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/4JYEDaWYfY0","width":1280}],"post_id":"2132873087947546705","post_url":"https://x.com/i/status/2132873087947546705","posted_at":"2026-12-15T16:19:05+00:00"},"quotes":"https://x.com/i/status/2132873087947546705","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> If AI companies fully automate their research in 2027, this would probably not just be the last Christmas during which we can get good sleep, but the last Christmas in general.
+
+**Quote** · <https://x.com/i/status/2132873087947546705>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@vitrupo · 2026-12-15T16:19:05+00:00](<https://x.com/i/status/2132873087947546705>) · Quoted by [@nikolaj2030](<https://x.com/i/status/2133013560683012254>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic co-founder Jack Clark says next year will feel like "10 times this year".
+>
+> "So get some sleep over Christmas. I'm gonna do the same."
+>
+> "We now have signs that AI is about to do to science and robotics what it has done within coding, as in it is going to revolutionize the field."
+>
+> Source: Sky News https://t.co/RsAp7keYxe
+
+**Links** · <https://t.co/RsAp7keYxe> · [https://www.youtube.com/watch?v=4JYEDaWYfY0&amp;t=66s](<https://www.youtube.com/watch?v=4JYEDaWYfY0&amp;t=66s>)
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132873068414705664/img/i1ITXWHrJarhhvGx.jpg>)](<https://video.twimg.com/amplify_video/2132873068414705664/vid/avc1/960x720/wG21yP49anxKALvs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132873068414705664/vid/avc1/960x720/wG21yP49anxKALvs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132873068414705664/img/i1ITXWHrJarhhvGx.jpg>)
+
+[Video](<https://www.youtube.com/embed/4JYEDaWYfY0>) · [Cover](<https://img.youtube.com/vi/4JYEDaWYfY0/maxresdefault.jpg>)
+
 ## [@CyberKanjousen · 2026-12-16T02:21:00+00:00](<https://x.com/i/status/2133024563239797021>)
 
 <!-- radar-post {"author":{"handle":"CyberKanjousen","id":"1918274202580467713","name":"サイバー環状線"},"kind":"repost","links":["https://t.co/U6aib6q6Yg"],"media":[{"height":1512,"id":"2132927705767096321","type":"photo","url":"https://pbs.twimg.com/media/HZmucpnWMAEkcx2.jpg","width":1320},{"height":1594,"id":"2132927705758703617","type":"photo","url":"https://pbs.twimg.com/media/HZmucplWIAEh9rA.jpg","width":1320},{"height":1679,"id":"2132927705699995650","type":"photo","url":"https://pbs.twimg.com/media/HZmucpXWUAIuzrh.jpg","width":1320},{"height":1604,"id":"2132927705733607424","type":"photo","url":"https://pbs.twimg.com/media/HZmucpfXMAA4GZW.jpg","width":1320},{"height":1516,"id":"2132927705750335488","type":"photo","url":"https://pbs.twimg.com/media/HZmucpjWcAABvJn.jpg","width":1320},{"height":1647,"id":"2132927705729421313","type":"photo","url":"https://pbs.twimg.com/media/HZmucpeXUAECY7P.jpg","width":1320}],"post_id":"2133024563239797021","post_url":"https://x.com/i/status/2133024563239797021","posted_at":"2026-12-16T02:21:00+00:00","repost_time":null,"reposted_by":[{"handle":"ec12edfae2cb221","id":"10324092","name":"王依依棺材馅儿"}]} -->
@@ -277831,9 +277863,43 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)
 
+## [@dwarkesh_sp · 2026-12-16T16:44:52+00:00](<https://x.com/i/status/2133241964183306327>)
+
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2133241964183306327","post_url":"https://x.com/i/status/2133241964183306327","posted_at":"2026-12-16T16:44:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"original","post_id":"2133241293480542492","post_url":"https://x.com/i/status/2133241293480542492","posted_at":"2026-12-16T16:42:12+00:00"},"quotes":"https://x.com/i/status/2133241293480542492","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> "US Admiral William D. Leahy assured President Truman that the atomic bomb 'will never go off, and I speak as an expert in explosives.'
+>
+> But the viability of a nuclear chain reaction was a question for physicists, not admirals, and the consequences of that physics were no less real for being counterintuitive.&#32;
+>
+> So it is with AGI."
+>
+> @damonjbinder
+
+**Quote** · <https://x.com/i/status/2133241293480542492>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@dwarkesh_sp · 2026-12-16T16:42:12+00:00](<https://x.com/i/status/2133241293480542492>) · Quoted by [@dwarkesh_sp](<https://x.com/i/status/2133241964183306327>)
+
+<!-- radar-text quote_post.text -->
+> A phenomenon we've seen in predictions made by mathematicians over the last few years:
+>
+> Experts in a field are often quite bad at understanding the true production function of progress in their domain, and anticipating how future AIs would fit into that production function.&#32;
+>
+> They're bad at thinking about questions like, "Even with diminishing returns, how much faster would progress in your field be if there were a million of *you* thinking 100 times faster, living on a server?"
+>
+> I know that the production function of mathematics is unusually dependent on pure thought, and thus amenable to huge serial time speedups. 
+>
+> But this is not a point that most *mathematicians* thought was obvious a year or two ago.&#32;
+>
+> So why not think there will be similar surprises in many other fields? It's likely that many other fields also have a production function that is surprisingly elastic to more automated labor, but the subject matter experts simply don't see this coming.
+>
+> Keep this in mind when thinking about how crazy progress over the next year or two could be in material science, biology, robotics production, surveillance, etc etc.
+
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
-<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
@@ -277842,7 +277908,7 @@
 >
 > In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
 
 **Media**
 
