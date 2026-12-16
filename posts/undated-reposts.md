@@ -276961,6 +276961,63 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@Kenntnis22 · 2026-12-16T01:00:02+00:00](<https://x.com/i/status/2133004187478929605>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":672,"id":"2132954924929503232","type":"photo","url":"https://pbs.twimg.com/media/HZnHNA5X0AAd-6b.png","width":717}],"post_id":"2133004187478929605","post_url":"https://x.com/i/status/2133004187478929605","posted_at":"2026-12-16T01:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 《卖淫的母亲和她的三个大学生女儿》
+>
+> 间接得知这个新闻震惊到无以复加。
+>
+> 我们需要真正的作家和编剧（而不是在作协和文联唱歌跳舞的娼妓）来写这个故事，请把它写成小说、改编成电影。
+>
+> 这种题材在中国大陆难有出头之日，但可以把版权卖给韩国，我们太需要把它拍成最震撼人心的作品❗
+>
+> ------
+>
+> 有关这个人间惨剧，原报道出自《南方周末》，但原报道已被删除，请参考以下表述：
+>
+> ------
+>
+> 一直到快要死的时候，这个母亲的求救电话是给另一个熟客打的，从头到尾都没想到联系自己的三个女儿。
+>
+> 53岁的女子，因为超时，把50元的嫖资提高到150元，被58岁的嫖客当场杀害。
+>
+> 而这位女子在嫖客施暴的时候，给另一个熟客打电话呼救。熟客赶过来的时候，发现女子已经死亡。
+>
+> 这个女子有三个女儿：老大 211 硕士、老二 985 硕士、老三 211 在读博士；她们从小大体知道母亲的谋生方式，一家人对外统一伪装母亲是做服装批发。
+>
+> 按说这三位都是社会的精英，不说功成名就，也应该衣食无忧了。为什么还要让自己的老母亲卖淫为生？
+>
+> 后来被采访的时候，这三个女儿还深感自责。但实际上能继承母亲的高额遗产，感觉还会松口气，脱离了原生家庭，以后终于不用担风险了……
+>
+> 两个女儿学拉丁舞五六年，需要高额培训费。市区买房（用于女儿上学），需要大笔资金。三个女儿大学期间的学费和生活费。大女儿后面成家买房，找的母亲借钱（默认不用还）。
+>
+> 直到这个母亲死去之前，每个月还给读博的小女儿1000元的生活费，其他另外再给。
+>
+> 这个母亲曾许诺，只要好好读书，出人头地，她们（女儿）不用担心钱的问题，她来提供物质条件。
+>
+> 真的感觉到很悲哀。
+>
+> 她们受益于母亲换来的资源，同时又羞耻、恐惧这件事暴露，影响自己的学业、工作、家庭声誉。于是形成一种默契：只要差钱了，就找母亲要，即便自立了，还心安理得接受老母亲的供养，但是回避直面母亲这份工作背后的风险与困境。
+>
+> 母亲的惨死，看似是和嫖客发生争执，但和这三个吸血鬼、白眼狼女儿是紧密相关的。
+>
+> 这也是为什么母亲在濒临绝境的时候，第一时间是给自己的熟客打电话，而不是给自己的任何一个女儿打求救电话，她到死亡的时候还不愿意牵扯到女儿，真是溢出的母爱给了一群狗屎！
+>
+> 如果真的有一点人性，就不会让母亲这么大年龄，还去卖淫来供养她们。因为母亲是有百万存款和房子养老的，如果不是为了攒钱给女儿，母亲早就可以退休养老了。
+>
+> * 有关该事件的描述援引：知乎 @ Will.Liu（有轻微改动）
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnHNA5X0AAd-6b?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZnHNA5X0AAd-6b.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZnHNA5X0AAd-6b?format=png&amp;name=orig>)
+
 ## [@garrytan · 2026-12-16T01:16:20+00:00](<https://x.com/i/status/2133008288535216335>)
 
 <!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","links":["https://t.co/d1MvNbBbKr"],"media":[{"duration":22.989,"format":"video/mp4","height":1408,"id":"2132591334284238848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4","width":1080}],"post_id":"2133008288535216335","post_url":"https://x.com/i/status/2133008288535216335","posted_at":"2026-12-16T01:16:20+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -277069,6 +277126,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
+
+## [@Kenntnis22 · 2026-12-16T01:35:00+00:00](<https://x.com/i/status/2133012987292057960>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":18.266,"format":"video/mp4","height":590,"id":"2132849613593825280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132849613593825280/img/yHMd1cmfILm0BlMU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132849613593825280/vid/avc1/632x590/fY6VJBQx8chYhdDT.mp4","width":632}],"post_id":"2133012987292057960","post_url":"https://x.com/i/status/2133012987292057960","posted_at":"2026-12-16T01:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 韩国：一个兼职学生，人生第一次打工，第一天就把饮料洒在了客人衣服上。
+>
+> 有位客人说：“别责怪那孩子，第一次打工肯定吓坏了。请在那孩子下班的时候，请他/她吃最好吃的面包吧。”
+>
+> 然后，那位客人留下面包钱就走了。旁边的客人也塞了钱，让闯祸的服务生下班打车回家🥹
+>
+> 韩国网友感叹：这样的人才是真正的大人啊❗️
+>
+> 这才是心智成熟、有教养的大人该有的样子❗️
+>
+> 真的十分優しい🥹
+>
+> 我们也要在微不足道的小事上，向视频中的两位大叔学习🫡
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132849613593825280/img/yHMd1cmfILm0BlMU.jpg>)](<https://video.twimg.com/amplify_video/2132849613593825280/vid/avc1/632x590/fY6VJBQx8chYhdDT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132849613593825280/vid/avc1/632x590/fY6VJBQx8chYhdDT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132849613593825280/img/yHMd1cmfILm0BlMU.jpg>)
 
 ## [@CyberKanjousen · 2026-12-16T02:21:00+00:00](<https://x.com/i/status/2133024563239797021>)
 
@@ -277207,6 +277291,47 @@
 
 <!-- radar-text reply_post.text -->
 > i can't picture fast takeoff. maybe it's a failure of imagination and RSI is too much of a sci-fi concept in my head. everything around me is screaming that 2027 will be the most radically different year in history but it's so foggy when i try to imagine it. it doesn't seem real
+
+## [@Kenntnis22 · 2026-12-16T02:45:00+00:00](<https://x.com/i/status/2133030604312559956>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/yCa1bxDTqz","https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd"],"media":[{"height":792,"id":"2132974983966056449","type":"photo","url":"https://pbs.twimg.com/media/HZnZcmoXYAE63eV.jpg","width":967},{"height":1200,"id":"2132974983957696512","type":"photo","url":"https://pbs.twimg.com/media/HZnZcmmX0AAaNPK.jpg","width":965}],"post_id":"2133030604312559956","post_url":"https://x.com/i/status/2133030604312559956","posted_at":"2026-12-16T02:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> “东升西降”还不够，还要“让中国马克思主义全球化”❓澳洲前总理陆克文在《外交事务》发文解析中国的全球新秩序野心
+>
+> 11月，深圳 APEC 会议期间，中国领导人首次主持了中美俄三个核大国领导人的三方峰会。北京认为此次峰会验证了其所称的“东升西降”。
+>
+> 澳大利亚前总理陆克文（Kevin Rudd）在《外交事务》（Foreign Affairs）2027年1/2月号发文《中国的新世界秩序》（China’s New World Order）指出，北京认为美国正在衰弱，对自身全球角色“陷入无可挽回的分裂”，又与盟友裂痕加深，因此“现在是比以往任何时候都更用力推动”新秩序的时机。他无意预测成败，只描述这一“就摆在明面上”的愿景。
+>
+> 习近平早已抛弃邓小平“韬光养晦”的方针，73岁的他按中国政治家的标准“正值盛年”，可能还有15年政治生涯。其构想的世界新秩序由三部分构成：
+>
+> 第一是以“不对称依赖”为原则的经济秩序：世界依赖中国这个“全能工厂”，中国却不再依赖世界。习近平2020年4月的讲话已明确认可这一概念。联合国工业发展组织保守估计，2024年中国占全球制造业增加值的32%，超过美日德韩总和。中国1.2万亿美元贸易顺差为世界经济史之最，且可能继续扩大。陆克文称，北京的非官方主旋律是：“有规模，中国就能胜出。”
+>
+> 第二是“渐进式芬兰化”的安全秩序：小国保留形式上的独立，却约束外交与安全政策以免触怒中国。2020年澳大利亚呼吁独立调查新冠病毒源头，北京随即制裁130亿美元澳大利亚出口，并提出14项要求。陆克文写道，这些行动并未演变为重大军事攻击，“但确实构成了对其政治主权的攻击”。
+>
+> 台湾是这一安全秩序中“迄今最关键的一环”。陆克文认为习近平在台湾问题上是现实主义者，明白台湾政坛任何一方都无法在“一国两制”基础上实现和平统一；他很可能执政到2040年代初，因此“若威慑进一步削弱，中国在2049年前试图以军事手段解决台湾问题的可能性大于不可能”。若美国拒绝以武力保卫台湾而台湾失守，“美国治下的和平”将彻底终结。
+>
+> 第三是长期的多边秩序，以全球发展、安全、文明和治理四大倡议为支柱，陆克文称之为“让中国马克思主义全球化”：“全球南方”取代“全球北方”成为国际体系新轴心，国家主导取代市场主导的发展模式，国家主权优先于普世人权。这些倡议看似抽象，但“中共是认真对待其全球马克思主义事业的”。
+>
+> 陆克文提醒，人工智能可能颠覆上述分析。他也认为，现有秩序虽有裂痕，“但尚未破裂”，包括美国在内的各国仍有决定性的能动性。习近平受过的马克思主义辩证法训练足以让他明白，中国的行动正在引发美国、西方及其他部分国家的结构性反弹，未来的全球秩序“尚未注定”。
+>
+> * 以上内容系转述陆克文文章，陆克文观点不代表本账号立场。
+>
+> * 原文链接：https://t.co/yCa1bxDTqz
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/yCa1bxDTqz> · <https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnZcmoXYAE63eV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnZcmoXYAE63eV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnZcmoXYAE63eV?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZnZcmmX0AAaNPK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnZcmmX0AAaNPK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnZcmmX0AAaNPK?format=jpg&amp;name=orig>)
 
 ## [@loyal · 2026-12-16T02:50:53+00:00](<https://x.com/i/status/2133032083480355182>)
 
