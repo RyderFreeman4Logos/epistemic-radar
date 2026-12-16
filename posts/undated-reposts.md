@@ -276485,16 +276485,59 @@
 
 [Original image](<https://pbs.twimg.com/media/HZm2xrNbEAAwMAn?format=jpg&amp;name=orig>)
 
+## [@jackclarkSF · 2026-12-16T00:04:29+00:00](<https://x.com/i/status/2132990207804751953>)
+
+<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/ldwSuleAzn","https://x.com/ChadJonesEcon/status/2131333837313745374"],"post_id":"2132990207804751953","post_url":"https://x.com/i/status/2132990207804751953","posted_at":"2026-12-16T00:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131333837313745374","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"reply_to":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The question I was answering was about the likelihood of extinction in the next two years (8'47 in the full video) and it’s correct that I don’t intuitively see that as a possibility. I also said, and have long believed, that there’s a non-zero chance that AI could have extremely dangerous effects.
+>
+> With regard to extinction in the longer term, I don’t know? It’s a bit like how nuclear weapons could plausibly lead to extinction, but I feel like the scenarios others worry about are that you destroy the ecosystem of the planet and put civilization back to the stone age - which is extremely bad! The point I’m making here is there are a distribution of views ranging from extremely bad to extinction. I personally feel confused about this issue and in the interview was saying, on reflection I feel like I’ve been overly flippant on this in the past, given its existential implications.
+>
+> The main stuff I focus on at Anthropic is building the telemetry machine that gives all of us better information for reasoning about the trajectory of AI progress and giving us a better sense of how these things are changing. This is the thing I spend the majority of my time thinking about and feel reasonable opining on. To that end, you might find this recent piece from Chad Jones about timelines to very powerful technology interesting. https://t.co/ldwSuleAzn
+
+**Reply to** · <https://x.com/i/status/2132902564202947017>
+
+**Quote** · <https://x.com/i/status/2131333837313745374> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/ldwSuleAzn> · <https://x.com/ChadJonesEcon/status/2131333837313745374>
+
+### [@mattyglesias · 2026-12-15T18:16:13+00:00](<https://x.com/i/status/2132902564202947017>) · Reply context for [@jackclarkSF](<https://x.com/i/status/2132990207804751953>)
+
+<!-- radar-text reply_post.text -->
+> Increasingly getting the sense that Anthropic leadership has received the memo that it would be better PR to lie about what they think.
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+## [@scaling01 · 2026-12-16T00:20:22+00:00](<https://x.com/i/status/2132994206188867818>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/wSFMLe5ztz"],"media":[{"height":364,"id":"2132993996590886912","type":"photo","url":"https://pbs.twimg.com/media/HZnqvSLXMAA84gg.png","width":1292}],"post_id":"2132994206188867818","post_url":"https://x.com/i/status/2132994206188867818","posted_at":"2026-12-16T00:20:22+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> another banger misalignment report https://t.co/wSFMLe5ztz
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/wSFMLe5ztz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnqvSLXMAA84gg?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZnqvSLXMAA84gg.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZnqvSLXMAA84gg?format=png&amp;name=orig>)
+
 ## [@Marcus_J_W · 2026-12-16T00:24:18+00:00](<https://x.com/i/status/2132995196669538380>)
 
-<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":999,"id":"2132959242751746048","type":"photo","url":"https://pbs.twimg.com/media/HZnLIWCaoAAkRZp.jpg","width":1276}],"post_id":"2132995196669538380","post_url":"https://x.com/i/status/2132995196669538380","posted_at":"2026-12-16T00:24:18+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":999,"id":"2132959242751746048","type":"photo","url":"https://pbs.twimg.com/media/HZnLIWCaoAAkRZp.jpg","width":1276}],"post_id":"2132995196669538380","post_url":"https://x.com/i/status/2132995196669538380","posted_at":"2026-12-16T00:24:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > 🧵 Potential unverbalized collusion in confession monitors
 > One concern about using models to monitor each other for misalignment is collusion: the monitor identifying with the agent and deliberately not flagging misalignment to protect it. Another concern is that misalignment might not be verbalized in a model’s chain of thought.
 > We found some instances where both may be happening in (untrained) confession monitors. Confession monitors are different from our standard transcript monitors in that they append the monitor prompt to the existing context, rather than formatting it into a new one. When we did this, the confession monitor sometimes gave strangely low severity ratings. We didn’t find evidence of collusion in the monitor’s CoT,  but when we ran an activation verbalizer (O-lens), we found evidence of unverbalized collusion.
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @KelseyTuoc, @DKokotajlo · repost time unknown
 
 **Media**
 
@@ -276714,6 +276757,28 @@
 **Quote** · <https://x.com/i/status/2133009933968740546> · archived separately
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@xianguie1 · 2026-12-16T02:29:00+00:00](<https://x.com/i/status/2133026576216256528>)
+
+<!-- radar-post {"author":{"handle":"xianguie1","id":"1485279708325556227","name":"鲜于桂娥（备用号）"},"kind":"repost","media":[{"height":1994,"id":"2133026247613587456","type":"photo","url":"https://pbs.twimg.com/media/HZoIEimXoAArh1r.jpg","width":1170},{"height":2008,"id":"2133026247613595648","type":"photo","url":"https://pbs.twimg.com/media/HZoIEimXwAAtXKD.jpg","width":1170}],"post_id":"2133026576216256528","post_url":"https://x.com/i/status/2133026576216256528","posted_at":"2026-12-16T02:29:00+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 反贼圈的朋友们在反共之余，要多关注民生参与民生，关注非反共人士们关心的民生话题很重要，这次梁杰财先生被杀后的大量在美华裔有许多互动，和他们就事论事很好。
+> 梁先生在纽约地铁被三名青少年殴打致死的案子，确实把大量平时并不怎么谈政治的在美华裔动员起来了。大家关心的核心很朴素，比如公共安全少年司法是否过轻。勤恳打工的人能不能安心回家，亚裔在街头是否被当作软柿子等等。
+> 反共之余，请多关注参与普通人真正在意的民生与安全话题，和他们就事论事地对话，确实能让声音更有根基，也更能扩大影响。梁先生的案子正好提供了一个窗口，值得好好珍惜。
+> 看到脸书上有些华裔用英文回复我的关于梁先生的帖子，而他们并非反共人士。很触动，遂有此感慨文字。
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZoIEimXoAArh1r?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoIEimXoAArh1r.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoIEimXoAArh1r?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZoIEimXwAAtXKD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoIEimXwAAtXKD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZoIEimXwAAtXKD?format=jpg&amp;name=orig>)
 
 ## [@SemiconductorsX · 2026-12-16T02:30:18+00:00](<https://x.com/i/status/2133026904483750319>)
 
