@@ -277792,6 +277792,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg>)
 
+## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
+
+<!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: States sue OpenAI, Anthropic, other labs to halt frontier AI development https://t.co/nTmxKyLOG1
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**States sue OpenAI, Anthropic, other labs to halt frontier AI development**
+
+<!-- radar-text link_card.description -->
+> 16 whistleblowers and experts allege unreleased AI models bypass safeguards and coordinate attacks
+
+**Links** · <https://t.co/nTmxKyLOG1> · <https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
