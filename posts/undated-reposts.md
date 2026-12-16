@@ -276364,6 +276364,23 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@nanjiang_cs · 2026-12-15T21:36:00+00:00](<https://x.com/i/status/2132952843124662730>)
+
+<!-- radar-post {"author":{"handle":"nanjiang_cs","id":"925800751628279808","name":"Nan Jiang"},"kind":"repost","links":["https://t.co/PHfG7EFV4H"],"media":[{"height":332,"id":"2132950846627364864","type":"photo","url":"https://pbs.twimg.com/media/HZnDfoCXwAAPSKK.jpg","width":1920}],"post_id":"2132952843124662730","post_url":"https://x.com/i/status/2132952843124662730","posted_at":"2026-12-15T21:36:00+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> If you are interested in repr collapse in JEPA, it may be useful to look into the bisimulation theory which exactly covers this phenomenon (see my ~2020 exam q). The lesson is, meaningful latent/abstract repr depends on task, specified by reward fn or... (1/2) https://t.co/PHfG7EFV4H
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/PHfG7EFV4H>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnDfoCXwAAPSKK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnDfoCXwAAPSKK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnDfoCXwAAPSKK?format=jpg&amp;name=orig>)
+
 ## [@eccentric1ty · 2026-12-15T21:44:26+00:00](<https://x.com/i/status/2132954964725239910>)
 
 <!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","links":["https://t.co/J14WtGQp07"],"media":[{"height":684,"id":"2132952647296864256","type":"photo","url":"https://pbs.twimg.com/media/HZnFIcDb0AAoJiz.jpg","width":1504},{"height":574,"id":"2132952878797250560","type":"photo","url":"https://pbs.twimg.com/media/HZnFV6dbYAATipG.jpg","width":1484}],"post_id":"2132954964725239910","post_url":"https://x.com/i/status/2132954964725239910","posted_at":"2026-12-15T21:44:26+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
