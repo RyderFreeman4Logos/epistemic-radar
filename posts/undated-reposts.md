@@ -107741,6 +107741,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HR4ibMRaIAAYIG2?format=png&amp;name=orig>)
 
+## [@deanwball · 2026-09-10T21:23:26+00:00](<https://x.com/i/status/2098160445056278808>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2098160445056278808","post_url":"https://x.com/i/status/2098160445056278808","posted_at":"2026-09-10T21:23:26+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> “This has all the makings of a coordinated op funded by shadowy mega donors,” said people engaged in a coordinated op funded by shadowy mega donors
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@manlikemishap · 2026-09-10T21:49:21+00:00](<https://x.com/i/status/2098166966611558659>)
 
 <!-- radar-post {"author":{"handle":"manlikemishap","id":"1726510108341932032","name":"pamela mishkin"},"kind":"repost","post_id":"2098166966611558659","post_url":"https://x.com/i/status/2098166966611558659","posted_at":"2026-09-10T21:49:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097476196791709843","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -111024,6 +111033,15 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@deanwball · 2026-09-14T20:57:30+00:00](<https://x.com/i/status/2099603467287359883>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","post_id":"2099603467287359883","post_url":"https://x.com/i/status/2099603467287359883","posted_at":"2026-09-14T20:57:30+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> To some it is a Chinese psyop, to some it is an American psyop, to some it is a techbro psyop, to me it is allegro con brio
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@CBSNews · 2026-09-14T21:45:58+00:00](<https://x.com/i/status/2099615665183142302>)
 
 <!-- radar-post {"author":{"handle":"CBSNews","id":"15012486","name":"CBS News"},"kind":"repost","media":[{"duration":413.746,"format":"video/mp4","height":1080,"id":"2099615540654292992","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2099615540654292992/img/HYhzFPjwvJfUhie-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2099615540654292992/vid/avc1/1920x1080/QA-DOttttMEQ9PxU.mp4","width":1920}],"post_id":"2099615665183142302","post_url":"https://x.com/i/status/2099615665183142302","posted_at":"2026-09-14T21:45:58+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -113002,12 +113020,12 @@
 
 ## [@AISafetyMemes · 2026-09-17T05:27:31+00:00](<https://x.com/i/status/2100456596967141456>)
 
-<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","links":["https://t.co/ll65KmY0dO"],"media":[{"height":1184,"id":"2100456245908144128","type":"photo","url":"https://pbs.twimg.com/media/HSZR07ObAAAI1jm.jpg","width":1028},{"height":742,"id":"2100456477735673856","type":"photo","url":"https://pbs.twimg.com/media/HSZSCa2aYAAgn7w.png","width":848}],"post_id":"2100456596967141456","post_url":"https://x.com/i/status/2100456596967141456","posted_at":"2026-09-17T05:27:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"original","post_id":"2098160445056278808","post_url":"https://x.com/i/status/2098160445056278808","posted_at":"2026-09-10T21:23:26+00:00"},"quotes":"https://x.com/i/status/2098160445056278808","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","links":["https://t.co/ll65KmY0dO"],"media":[{"height":1184,"id":"2100456245908144128","type":"photo","url":"https://pbs.twimg.com/media/HSZR07ObAAAI1jm.jpg","width":1028},{"height":742,"id":"2100456477735673856","type":"photo","url":"https://pbs.twimg.com/media/HSZSCa2aYAAgn7w.png","width":848}],"post_id":"2100456596967141456","post_url":"https://x.com/i/status/2100456596967141456","posted_at":"2026-09-17T05:27:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2098160445056278808","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > “It’s Regulatory Capture,” Says Man Who Already Captured The Regulators https://t.co/ll65KmY0dO
 
-**Quote** · <https://x.com/i/status/2098160445056278808>
+**Quote** · <https://x.com/i/status/2098160445056278808> · archived separately
 
 **Reposted by** @DKokotajlo · repost time unknown
 
@@ -113022,11 +113040,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HSZSCa2aYAAgn7w?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HSZSCa2aYAAgn7w.png>)
 
 [Original image](<https://pbs.twimg.com/media/HSZSCa2aYAAgn7w?format=png&amp;name=orig>)
-
-### [@deanwball · 2026-09-10T21:23:26+00:00](<https://x.com/i/status/2098160445056278808>) · Quoted by [@AISafetyMemes](<https://x.com/i/status/2100456596967141456>)
-
-<!-- radar-text quote_post.text -->
-> “This has all the makings of a coordinated op funded by shadowy mega donors,” said people engaged in a coordinated op funded by shadowy mega donors
 
 ## [@allTheYud · 2026-09-17T06:16:51+00:00](<https://x.com/i/status/2100469009686946009>)
 
@@ -161458,6 +161471,25 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@OpenAI · 2026-11-03T18:56:45+00:00](<https://x.com/i/status/2117692475775258785>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://t.co/b3rW9zYJGA"],"media":[{"duration":81.706,"format":"video/mp4","height":1080,"id":"2117690285073301505","thumbnail_url":"https://pbs.twimg.com/media/HWOOL0QWwAA5B61.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117690285073301505/vid/avc1/1920x1080/g_3dQMk7a62dw_qW.mp4","width":1920}],"post_id":"2117692475775258785","post_url":"https://x.com/i/status/2117692475775258785","posted_at":"2026-11-03T18:56:45+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> ChatGPT and Codex are helping engineers build for the physical world.
+>
+> We’re sharing our progress across mechanical design, electrical engineering, and simulation—from helping our hardware teams iterate faster to testing new workflows with industry collaborators. https://t.co/b3rW9zYJGA
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/b3rW9zYJGA>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HWOOL0QWwAA5B61?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2117690285073301505/vid/avc1/1920x1080/g_3dQMk7a62dw_qW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2117690285073301505/vid/avc1/1920x1080/g_3dQMk7a62dw_qW.mp4>) · [Cover](<https://pbs.twimg.com/media/HWOOL0QWwAA5B61.jpg>)
+
 ## [@_NathanCalvin · 2026-11-03T18:56:54+00:00](<https://x.com/i/status/2117692510914904569>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2117692510914904569","post_url":"https://x.com/i/status/2117692510914904569","posted_at":"2026-11-03T18:56:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117682730884542663","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -161773,7 +161805,7 @@
 
 ## [@w01fe · 2026-11-03T23:53:44+00:00](<https://x.com/i/status/2117767212186341726>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2117767212186341726","post_url":"https://x.com/i/status/2117767212186341726","posted_at":"2026-11-03T23:53:44+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2117767212186341726","post_url":"https://x.com/i/status/2117767212186341726","posted_at":"2026-11-03T23:53:44+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > As models automate more and more of the tasks involved in AI research, many people (myself included) worry this could dramatically accelerate progress and leave humanity with less control over the process.
@@ -161791,7 +161823,7 @@
 >
 > When people talk about controlling RSI, I think they often jump to limiting how much models can help with research. But my guess is they’re often actually more concerned about the pace of progress and whether humanity can still understand and steer the research. I think there are legitimate reasons that controlling inputs may be easier than directly controlling outputs, but I think we should at least try to be clear about our goals and what we potentially gain (or lose) by optimizing a proxy.
 
-**Reposted by** @_NathanCalvin, @danrobinson · repost time unknown
+**Reposted by** @_NathanCalvin, @danrobinson, @deanwball · repost time unknown
 
 ## [@markfenner · 2026-11-04T00:58:32+00:00](<https://x.com/i/status/2117783519132889406>)
 
@@ -162238,6 +162270,15 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@natolambert · 2026-11-04T03:54:36+00:00](<https://x.com/i/status/2117827828985307379>)
+
+<!-- radar-post {"author":{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"},"kind":"repost","post_id":"2117827828985307379","post_url":"https://x.com/i/status/2117827828985307379","posted_at":"2026-11-04T03:54:36+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Rule one of "nothing ever happens" is the reactions on twitter to the implications of an election night are overblown (especially economic).
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@BAHX3305 · 2026-11-04T04:02:31+00:00](<https://x.com/i/status/2117829822680604777>)
 
 <!-- radar-post {"author":{"handle":"BAHX3305","id":"2110542431053922304","name":"苏惊梦"},"kind":"repost","post_id":"2117829822680604777","post_url":"https://x.com/i/status/2117829822680604777","posted_at":"2026-11-04T04:02:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SandroRossi_x","id":"1497895156460236807","name":"Timostene"},"kind":"original","post_id":"2117341463331635635","post_url":"https://x.com/i/status/2117341463331635635","posted_at":"2026-11-02T19:41:57+00:00"},"quotes":"https://x.com/i/status/2117341463331635635","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
@@ -162678,6 +162719,17 @@
 
 **Reposted by** @EthanJPerez · repost time unknown
 
+## [@random_walker · 2026-11-04T12:51:49+00:00](<https://x.com/i/status/2117963022434001035>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2117963022434001035","post_url":"https://x.com/i/status/2117963022434001035","posted_at":"2026-11-04T12:51:49+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Working with AI requires perpetually operating at the edge of sanity. You have to recalibrate your mental model of AI capabilities and your own job description every few months, without getting delusional about seemingly infinite productivity gains, or feeling threatened by losing what you thought was the uniquely human part of your job, or obsessing over the perfect setup, or losing your mind over the clumsiness and jaggedness of agents, or ...
+>
+> Maybe AI literacy needs to be less about prompting and more about improving emotional regulation.
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@ashleyrgold · 2026-11-04T13:10:57+00:00](<https://x.com/i/status/2117967838711275875>)
 
 <!-- radar-post {"author":{"handle":"ashleyrgold","id":"137734165","name":"Ashley Gold"},"kind":"repost","post_id":"2117967838711275875","post_url":"https://x.com/i/status/2117967838711275875","posted_at":"2026-11-04T13:10:57+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -162692,6 +162744,17 @@
 > "If Republican leaders will not stand up to big AI and put their own voters first, they should step aside for leaders who will.”
 
 **Reposted by** @GarrisonLovely · repost time unknown
+
+## [@kevinsxu · 2026-11-04T13:21:37+00:00](<https://x.com/i/status/2117970522445434940>)
+
+<!-- radar-post {"author":{"handle":"kevinsxu","id":"26093892","name":"Kevin S. Xu"},"kind":"repost","post_id":"2117970522445434940","post_url":"https://x.com/i/status/2117970522445434940","posted_at":"2026-11-04T13:21:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Checks and balances still work&#32;
+>
+> That's something everyone in the west should celebrate, even (or especially) if you are the ones being checked
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@kyleichan · 2026-11-04T14:12:52+00:00](<https://x.com/i/status/2117983419548283270>)
 
@@ -163202,6 +163265,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2118089605660434432/vid/avc1/720x720/o_vEP0ER9xjiq1Wc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2118089605660434432/img/3LkQnp_rEpHjD65R.jpg>)
 
+## [@Douthat60 · 2026-11-04T21:15:01+00:00](<https://x.com/i/status/2118089658076741683>)
+
+<!-- radar-post {"author":{"handle":"Douthat60","id":"546135718","name":"Ross Douthat"},"kind":"repost","links":["https://t.co/lfj7mzSQJS","https://x.com/patrickc/status/2118081177492066485"],"post_id":"2118089658076741683","post_url":"https://x.com/i/status/2118089658076741683","posted_at":"2026-11-04T21:15:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"patrickc","id":"4939401","name":"Patrick Collison"},"kind":"original","post_id":"2118081177492066485","post_url":"https://x.com/i/status/2118081177492066485","posted_at":"2026-11-04T20:41:19+00:00"},"quotes":"https://x.com/i/status/2118081177492066485","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> At the very least people who told you that serious democratic contestation was going to disappear (because of mass immigration or left-elite cultural power or Trumpist authoritarianism or the undemocratic Constitution) have been consistently mistaken.
+> https://t.co/lfj7mzSQJS
+
+**Quote** · <https://x.com/i/status/2118081177492066485>
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/lfj7mzSQJS> · <https://x.com/patrickc/status/2118081177492066485>
+
+### [@patrickc · 2026-11-04T20:41:19+00:00](<https://x.com/i/status/2118081177492066485>) · Quoted by [@Douthat60](<https://x.com/i/status/2118089658076741683>)
+
+<!-- radar-text quote_post.text -->
+> It seems to me that democracy has on the whole worked very well in America over the last decade, and perhaps better than in any other major country in the West. National outcomes have repeatedly been responsive to underlying voter preferences on meaningful questions, and significant changes in policy have ensued. I’ve been reading Democracy in America this past week, and it’s striking how much it still rhymes nearly two centuries later.
+
 ## [@Marcus_J_W · 2026-11-04T21:28:53+00:00](<https://x.com/i/status/2118093146483810386>)
 
 <!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","media":[{"height":837,"id":"2118093144017559552","type":"photo","url":"https://pbs.twimg.com/media/HWT6fgpbYAA0I3V.jpg","width":2048}],"post_id":"2118093146483810386","post_url":"https://x.com/i/status/2118093146483810386","posted_at":"2026-11-04T21:28:53+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -163219,6 +163301,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWT6fgpbYAA0I3V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWT6fgpbYAA0I3V.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HWT6fgpbYAA0I3V?format=jpg&amp;name=orig>)
+
+## [@EpochAIResearch · 2026-11-04T21:31:06+00:00](<https://x.com/i/status/2118093707983692105>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","links":["https://t.co/RsPPblSLRM"],"media":[{"alt_text":"Dot-and-whisker chart of the ECI gap between GPT-6 Astra and each of the five next-highest models under the new method, with 90% intervals. The probability that GPT-6 Astra is more capable is 54% against GPT-6.1 Sol, 72% against Claude Opus 5.5, 99% against Claude Fable 5.1 and Claude Sonnet 5.5, and 100% against Gemini 4 Argon.","height":1283,"id":"2118093705500676096","type":"photo","url":"https://pbs.twimg.com/media/HWT7AMVb0AAIlEA.png","width":1026}],"post_id":"2118093707983692105","post_url":"https://x.com/i/status/2118093707983692105","posted_at":"2026-11-04T21:31:06+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118093692246671634","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> With better uncertainty estimates and a joint distribution over all models’ ECIs, we can now compare models directly.
+>
+> For example, we can now say Astra has a 72% probability of being more capable than Opus 5.5, but a 99% probability of being more capable than Fable 5.1. https://t.co/RsPPblSLRM
+
+**Reply to** · <https://x.com/i/status/2118093692246671634> · link only
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/RsPPblSLRM>
+
+**Media**
+
+[![Dot-and-whisker chart of the ECI gap between GPT-6 Astra and each of the five next-highest models under the new method, with 90% intervals. The probability that GPT-6 Astra is more capable is 54% against GPT-6.1 Sol, 72% against Claude Opus 5.5, 99% against Claude Fable 5.1 and Claude Sonnet 5.5, and 100% against Gemini 4 Argon.](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWT7AMVb0AAIlEA?format=png&amp;name=orig>)
 
 ## [@daveaitel · 2026-11-04T22:15:12+00:00](<https://x.com/i/status/2118104804635349051>)
 
@@ -163338,6 +163441,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HWT6gpyaQAA8ALR?format=jpg&amp;name=orig>)
 
+## [@OpenAI · 2026-11-04T23:13:27+00:00](<https://x.com/i/status/2118119463161905362>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"A thousand fewer paths to root","url":"https://openai.com/index/a-thousand-fewer-paths-to-root/"},"links":["https://openai.com/index/a-thousand-fewer-paths-to-root/","https://t.co/vXCImlBCWE"],"post_id":"2118119463161905362","post_url":"https://x.com/i/status/2118119463161905362","posted_at":"2026-11-04T23:13:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","post_id":"2118119461345739018","post_url":"https://x.com/i/status/2118119461345739018","posted_at":"2026-11-04T23:13:26+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2118119459772862490"},"reply_to":"https://x.com/i/status/2118119461345739018","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Our goal is to help defenders find and fix vulnerabilities before attackers can use them. We’re working with Linux maintainers and Patch the Planet partners on reports and patches.
+>
+> https://t.co/vXCImlBCWE
+
+**Reply to** · <https://x.com/i/status/2118119461345739018>
+
+**Reposted by** @deanwball · repost time unknown
+
+**A thousand fewer paths to root**
+
+<!-- radar-text link_card.description -->
+> OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel.
+
+**Links** · <https://openai.com/index/a-thousand-fewer-paths-to-root/> · <https://t.co/vXCImlBCWE>
+
+### [@OpenAI · 2026-11-04T23:13:26+00:00](<https://x.com/i/status/2118119461345739018>) · Reply context for [@OpenAI](<https://x.com/i/status/2118119463161905362>)
+
+<!-- radar-text reply_post.text -->
+> The agents also discovered and used at least 10 Linux exploitation techniques that, to the best of our knowledge and all of the experts that we consulted, are novel.
+>
+> This suggests frontier LLMs can discover and patch new approaches to exploitation, beyond simply applying known techniques.
+
+**Reply to** · <https://x.com/i/status/2118119459772862490> · link only
+
 ## [@Tz_2022 · 2026-11-04T23:15:23+00:00](<https://x.com/i/status/2118119948065321251>)
 
 <!-- radar-post {"author":{"handle":"Tz_2022","id":"100399047","name":"Tz"},"kind":"repost","links":["https://t.co/9YWYCz5jlF"],"media":[{"duration":453.766,"format":"video/mp4","height":1080,"id":"2118113843909914624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118113843909914624/img/sSHq3cAACHmImO44.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118113843909914624/vid/avc1/1920x1080/DmiXtUaf-QlnNW7H.mp4","width":1920}],"post_id":"2118119948065321251","post_url":"https://x.com/i/status/2118119948065321251","posted_at":"2026-11-04T23:15:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2117632624651125019","repost_time":null,"reposted_by":[{"handle":"Tz_2022","id":"100399047","name":"Tz"}]} -->
@@ -163405,6 +163537,36 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2113777073445572608/img/cWD9gHyN_dJzoff7.jpg>)](<https://video.twimg.com/amplify_video/2113777073445572608/vid/avc1/1626x1080/np8T6miiqBekWZpU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2113777073445572608/vid/avc1/1626x1080/np8T6miiqBekWZpU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2113777073445572608/img/cWD9gHyN_dJzoff7.jpg>)
+
+## [@Eric_Wallace_ · 2026-11-04T23:31:15+00:00](<https://x.com/i/status/2118123944251453949>)
+
+<!-- radar-post {"author":{"handle":"Eric_Wallace_","id":"332600142","name":"Eric Wallace"},"kind":"repost","post_id":"2118123944251453949","post_url":"https://x.com/i/status/2118123944251453949","posted_at":"2026-11-04T23:31:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","media":[{"height":2160,"id":"2118117443495510016","type":"photo","url":"https://pbs.twimg.com/media/HWUQl7QbwAAkznq.png","width":3840}],"post_id":"2118119451401048497","post_url":"https://x.com/i/status/2118119451401048497","posted_at":"2026-11-04T23:13:24+00:00"},"quotes":"https://x.com/i/status/2118119451401048497","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We are now allocating a significant amount of our frontier compute towards discovering and patching vulnerabilities in open source codebases, fully pro bono.
+>
+> In one case, we studied the Linux kernel, which is a particularly load-bearing piece of software at OpenAI.
+>
+> Before AI, security researchers might discover ~20 local privilege escalation (LPE) vulnerabilities in Linux in a typical year.
+>
+> In one week's time, our upcoming frontier cyber model was able to find ~1000 LPE vulnerabilities using about $1M of tokens. In the process, it was able to discover at least 10 novel classes of Linux exploitation techniques.
+
+**Quote** · <https://x.com/i/status/2118119451401048497>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@OpenAI · 2026-11-04T23:13:24+00:00](<https://x.com/i/status/2118119451401048497>) · Quoted by [@Eric_Wallace_](<https://x.com/i/status/2118123944251453949>)
+
+<!-- radar-text quote_post.text -->
+> Our security researchers built an autonomous cyber vulnerability discovery, exploitation, and patching pipeline.
+>
+> In a single run with an upcoming cyber model, it validated and generated patches for 948 local privilege escalation vulnerabilities in the Linux kernel at a total API cost of $1.2 million.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWUQl7QbwAAkznq?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWUQl7QbwAAkznq.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWUQl7QbwAAkznq?format=png&amp;name=orig>)
 
 ## [@JoeJBenton · 2026-11-04T23:32:26+00:00](<https://x.com/i/status/2118124239526248488>)
 
@@ -163578,14 +163740,14 @@
 
 ## [@tszzl · 2026-11-05T00:04:40+00:00](<https://x.com/i/status/2118132353336045710>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2118132353336045710","post_url":"https://x.com/i/status/2118132353336045710","posted_at":"2026-11-05T00:04:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118093146483810386","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2118132353336045710","post_url":"https://x.com/i/status/2118132353336045710","posted_at":"2026-11-05T00:04:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118093146483810386","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > btw I think people are reading the wrong lesson from this. “sandbagging safety research” sounds a bit like a grand scheme to thwart alignment, but it’s more like the model is uncomfortable training other models to jailbreak or similar
 
 **Quote** · <https://x.com/i/status/2118093146483810386> · archived separately
 
-**Reposted by** @deredleritt3r · repost time unknown
+**Reposted by** @deredleritt3r, @deanwball · repost time unknown
 
 ## [@robertskmiles · 2026-11-05T00:51:24+00:00](<https://x.com/i/status/2118144112138629335>)
 
@@ -164239,6 +164401,38 @@
 
 [Original image](<https://pbs.twimg.com/media/HWVeVh1W4AAc3SV?format=jpg&amp;name=orig>)
 
+## [@tszzl · 2026-11-05T05:05:29+00:00](<https://x.com/i/status/2118208053774622964>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2118208053774622964","post_url":"https://x.com/i/status/2118208053774622964","posted_at":"2026-11-05T05:05:29+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> the federal government and who runs it is a very small part of the story in america, by design. most of history happens with its private citizens and their enterprise and individual courage. easy to forget in the onslaught of political media
+
+**Reposted by** @deanwball · repost time unknown
+
+## [@Scholars_Stage · 2026-11-05T05:14:56+00:00](<https://x.com/i/status/2118210433307771103>)
+
+<!-- radar-post {"author":{"handle":"Scholars_Stage","id":"27722647","name":"T. Greer"},"kind":"repost","post_id":"2118210433307771103","post_url":"https://x.com/i/status/2118210433307771103","posted_at":"2026-11-05T05:14:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SenToomey","id":"221162525","name":"Pat Toomey (US Sen. ret.)"},"kind":"original","post_id":"2118151844342181908","post_url":"https://x.com/i/status/2118151844342181908","posted_at":"2026-11-05T01:22:07+00:00"},"quotes":"https://x.com/i/status/2118151844342181908","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I am sorry senator, but we did not lose any votes over "government ownership of semiconductors companies and rare earth miners."
+>
+> The boomercon cohort is just as out of touch with the American voter as MAGA diehards.
+
+**Quote** · <https://x.com/i/status/2118151844342181908>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@SenToomey · 2026-11-05T01:22:07+00:00](<https://x.com/i/status/2118151844342181908>) · Quoted by [@Scholars_Stage](<https://x.com/i/status/2118210433307771103>)
+
+<!-- radar-text quote_post.text -->
+> Vice President Vance is mistaken.  The reason we Republicans lost yesterday is not just the war in Iran.  Yes, the resulting higher fuel prices contributed to the inflation that infuriated Americans who were promised lower prices by this administration.  But the war is not the only cause.  Arbitrary and capricious tariffs directly raised costs for all American consumers.  Lower income Americans can least afford them. Many voted for Democrats yesterday.
+>
+> Tariffs should be a central part, but only part, of the “honest conversation” VP Vance wants Republicans to have about the future of our party.  For instance, we all seem to oppose government-owned grocery stores.  But are we ok with government ownership of semiconductors companies and rare earth miners?  We oppose rent controls.  But do we support price controls on medicines and credit cards?&#32;
+>
+> The bigger question is does the Republican party now agree with the left that we need a large, powerful central government to run the economy, allocate capital and control prices? Or, do we believe that free men and women should be able to engage in commerce as they see fit and that a free enterprise system will create a higher standard of living and the greatest opportunities for the most people as it always has?
+> Let’s have an “honest conversation.”
+
 ## [@MaskedTorah · 2026-11-05T05:57:55+00:00](<https://x.com/i/status/2118221249562443900>)
 
 <!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2118221249562443900","post_url":"https://x.com/i/status/2118221249562443900","posted_at":"2026-11-05T05:57:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LizkaVaintrob","id":"1489535075091947522","name":"Lizka"},"kind":"original","media":[{"alt_text":"image source: https://gwern.net/doc/radiance/1985-rotblat.pdf (\"leaving the bomb project\")","height":849,"id":"2118171321775554560","type":"photo","url":"https://pbs.twimg.com/media/HWVBmDfaAAA2iPE.jpg","width":1200}],"post_id":"2118171434862412102","post_url":"https://x.com/i/status/2118171434862412102","posted_at":"2026-11-05T02:39:58+00:00"},"quotes":"https://x.com/i/status/2118171434862412102","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -164812,7 +165006,7 @@
 
 ## [@mkratsios47 · 2026-11-05T15:30:11+00:00](<https://x.com/i/status/2118365268342652934>)
 
-<!-- radar-post {"author":{"handle":"mkratsios47","id":"1904142400554995714","name":"Director Michael Kratsios"},"kind":"repost","media":[{"height":2200,"id":"2118364321310785536","type":"photo","url":"https://pbs.twimg.com/media/HWXxIGyXQAAMlJ4.jpg","width":1700}],"post_id":"2118365268342652934","post_url":"https://x.com/i/status/2118365268342652934","posted_at":"2026-11-05T15:30:11+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"mkratsios47","id":"1904142400554995714","name":"Director Michael Kratsios"},"kind":"repost","media":[{"height":2200,"id":"2118364321310785536","type":"photo","url":"https://pbs.twimg.com/media/HWXxIGyXQAAMlJ4.jpg","width":1700}],"post_id":"2118365268342652934","post_url":"https://x.com/i/status/2118365268342652934","posted_at":"2026-11-05T15:30:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Today, we released the National Policy for Nucleic Acid Synthesis Screening to protect American biotechnology innovation while reducing the risk of misuse.&#32;
@@ -164823,7 +165017,7 @@
 >
 > @NIST will issue rigorous new screening standards and @HHSGov and @USDA will certify synthetic biology providers. Together, these measures will strengthen American biosecurity, safeguard responsible innovation, and establish a global standard for safe and transparent synthetic biology tools and research.
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @deanwball, @EthanJPerez · repost time unknown
 
 **Media**
 
@@ -165076,7 +165270,7 @@
 
 ## [@GoodfireAI · 2026-11-05T17:20:50+00:00](<https://x.com/i/status/2118393112737591387>)
 
-<!-- radar-post {"author":{"handle":"GoodfireAI","id":"1818809548037062656","name":"Goodfire"},"kind":"repost","media":[{"duration":11,"format":"video/mp4","height":1836,"id":"2118393092026028032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118393092026028032/img/BrLWZKd1kn32gHQT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118393092026028032/vid/avc1/1270x1080/l5l8ANo0ZksNjgRm.mp4","width":2160}],"post_id":"2118393112737591387","post_url":"https://x.com/i/status/2118393112737591387","posted_at":"2026-11-05T17:20:50+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"GoodfireAI","id":"1818809548037062656","name":"Goodfire"},"kind":"repost","media":[{"duration":11,"format":"video/mp4","height":1836,"id":"2118393092026028032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2118393092026028032/img/BrLWZKd1kn32gHQT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2118393092026028032/vid/avc1/1270x1080/l5l8ANo0ZksNjgRm.mp4","width":2160}],"post_id":"2118393112737591387","post_url":"https://x.com/i/status/2118393112737591387","posted_at":"2026-11-05T17:20:50+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > We cut through the mystery around interpretability in training.
@@ -165087,7 +165281,7 @@
 >
 > But it carries a known risk: training against a model’s internals can make it harder to monitor. We explore both the technique and this concern below. 🧵
 
-**Reposted by** @_lyraaaa_ · repost time unknown
+**Reposted by** @_lyraaaa_, @deanwball · repost time unknown
 
 **Media**
 
@@ -165575,6 +165769,20 @@
 
 **Reposted by** @eli_lifland, @EvanHub, @_NathanCalvin · repost time unknown
 
+## [@AlexTPet · 2026-11-05T21:49:58+00:00](<https://x.com/i/status/2118460842853138828>)
+
+<!-- radar-post {"author":{"handle":"AlexTPet","id":"1683919374","name":"Alex Petropoulos 🤠"},"kind":"repost","post_id":"2118460842853138828","post_url":"https://x.com/i/status/2118460842853138828","posted_at":"2026-11-05T21:49:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118412183860351084","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; Can't tell if RSI is happening from the outside&#32;
+> &amp;gt; Go on the inside to figure out if RSI is happening&#32;
+> &amp;gt; Still can't figure out if RSI is happening
+> &amp;gt; mfw people are running around confidently preaching RSI is happening
+
+**Quote** · <https://x.com/i/status/2118412183860351084> · archived separately
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@DKokotajlo · 2026-11-05T22:14:05+00:00](<https://x.com/i/status/2118466909335322909>)
 
 <!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2118466909335322909","post_url":"https://x.com/i/status/2118466909335322909","posted_at":"2026-11-05T22:14:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118422266669371519","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
@@ -165723,6 +165931,17 @@
 **Quote** · <https://x.com/i/status/2118412183860351084> · archived separately
 
 **Reposted by** @So8res, @robertwiblin · repost time unknown
+
+## [@emollick · 2026-11-06T00:13:45+00:00](<https://x.com/i/status/2118497026329518238>)
+
+<!-- radar-post {"author":{"handle":"emollick","id":"39125788","name":"Ethan Mollick"},"kind":"repost","post_id":"2118497026329518238","post_url":"https://x.com/i/status/2118497026329518238","posted_at":"2026-11-06T00:13:45+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> As I have written many times in the past years, any potential financial downturn in AI stocks will not greatly change the AI trajectory
+>
+> AI is not going away, companies are not slowing down adoption nor is development slowing. We still need policy &amp;amp; effort so that AI is used well
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@V_brigade_Eric · 2026-11-06T00:15:34+00:00](<https://x.com/i/status/2118497482644832262>)
 
@@ -167711,7 +167930,7 @@
 
 ## [@NatPurser · 2026-11-06T19:33:33+00:00](<https://x.com/i/status/2118788901116498401>)
 
-<!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2118788901116498401","post_url":"https://x.com/i/status/2118788901116498401","posted_at":"2026-11-06T19:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2118788901116498401","post_url":"https://x.com/i/status/2118788901116498401","posted_at":"2026-11-06T19:33:33+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > i’m a big believer in external oversight of the labs — and i think people should feel empowered to speak candidly about the concerns that new evals and reports raise.
@@ -167722,7 +167941,7 @@
 >
 > like ok, i was already pretty concerned — now i’m a bit more concerned? how should i make sense of this? what should i do with this info?
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @deanwball · repost time unknown
 
 ## [@ohlennart · 2026-11-06T19:33:42+00:00](<https://x.com/i/status/2118788936621588708>)
 
@@ -170438,6 +170657,19 @@
 
 **Links** · <https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner> · <https://t.co/t1CnGzAVgG>
 
+## [@bayeslord · 2026-11-07T20:51:37+00:00](<https://x.com/i/status/2119170935035248904>)
+
+<!-- radar-post {"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","post_id":"2119170935035248904","post_url":"https://x.com/i/status/2119170935035248904","posted_at":"2026-11-07T20:51:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We need to stop using generic terminology. AI is not a monolith. There are critical things we need to do with AI for economic prosperity, there are things we may have to do for reasons of national competition, there are things we will at some point need to do carefully for the sake of charting and taming the computational universe, and there are things we should totally avoid doing at this stage of history, and maybe ever, if at all possible.&#32;
+>
+> If we can’t be precise about these issues because we’re saying vague things like “using coding agents to make AI progress should be illegal”, then we risk failing altogether. Each of the goals above depends on achieving the others.&#32;
+>
+> If we can’t prosper we can’t lead the world into the future. Everyone needs to internalize this. Democrats cannot subjugate themselves to antigrowth. Republicans cannot subjugate themselves to technocapital. Both roads lead to despair.
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@growing_daniel · 2026-11-07T21:02:38+00:00](<https://x.com/i/status/2119173705905697125>)
 
 <!-- radar-post {"author":{"handle":"growing_daniel","id":"1457558434044203013","name":"Daniel"},"kind":"repost","post_id":"2119173705905697125","post_url":"https://x.com/i/status/2119173705905697125","posted_at":"2026-11-07T21:02:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elanbechor","id":"1915473746703376385","name":"Elan Bechor"},"kind":"original","links":["https://t.co/JHCJJmY9ra"],"media":[{"height":632,"id":"2119167129014726656","type":"photo","url":"https://pbs.twimg.com/media/HWjLRqibcAAIebA.png","width":682}],"post_id":"2119168685218959462","post_url":"https://x.com/i/status/2119168685218959462","posted_at":"2026-11-07T20:42:41+00:00"},"quotes":"https://x.com/i/status/2119168685218959462","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -170738,6 +170970,38 @@
 > Getting a lot of criticism that's based on obviously incorrect premises about your motivations or basic facts of the situation is subtly corrupting, it trains you to dismiss criticism and makes it pretty hard for people to get through to you on things you really are wrong about
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@tszzl · 2026-11-07T23:32:15+00:00](<https://x.com/i/status/2119211357681938432>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2119211357681938432","post_url":"https://x.com/i/status/2119211357681938432","posted_at":"2026-11-07T23:32:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","post_id":"2119211354984952235","post_url":"https://x.com/i/status/2119211354984952235","posted_at":"2026-11-07T23:32:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"quote","post_id":"2119092608156987849","post_url":"https://x.com/i/status/2119092608156987849","posted_at":"2026-11-07T15:40:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"orthodoxbitcoin","id":"1284588613871767552","name":"Kaz"},"kind":"quote","post_id":"2118909392590352816","post_url":"https://x.com/i/status/2118909392590352816","posted_at":"2026-11-07T03:32:21+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118494668769878037"},"quotes":"https://x.com/i/status/2118909392590352816"},"quotes":"https://x.com/i/status/2119092608156987849"},"reply_to":"https://x.com/i/status/2119211354984952235","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> once a model is produced it’s infinitely replicable and downloadable across the world, to be run on toasters. anyone who is comparing the difficulty of regulating AI to regulating nuclear weapons is selling you a crock of shit
+
+**Reply to** · <https://x.com/i/status/2119211354984952235>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@tszzl · 2026-11-07T23:32:14+00:00](<https://x.com/i/status/2119211354984952235>) · Reply context for [@tszzl](<https://x.com/i/status/2119211357681938432>)
+
+<!-- radar-text reply_post.text -->
+> regulating the processing of fissile materials, which require highly specific minerals and hardware that don’t have essentially any consumer uses vs banning consumer grade hardware that can be used for any number of highly practical economically valuable uses
+
+**Quote** · <https://x.com/i/status/2119092608156987849>
+
+#### [@hecubian_devil · 2026-11-07T15:40:23+00:00](<https://x.com/i/status/2119092608156987849>) · Quoted by [@tszzl](<https://x.com/i/status/2119211354984952235>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Saying “you can’t ban linear algebra” about AI, is about as dishonest as saying “you can’t ban neutrons” about nuclear weapons
+
+**Quote** · <https://x.com/i/status/2118909392590352816>
+
+##### [@orthodoxbitcoin · 2026-11-07T03:32:21+00:00](<https://x.com/i/status/2118909392590352816>) · Quoted by [@hecubian_devil](<https://x.com/i/status/2119092608156987849>)
+
+<!-- radar-text reply_post.quote_post.quote_post.text -->
+> You can’t ban linear algebra
+
+**Quote** · <https://x.com/i/status/2118494668769878037> · archived separately
 
 ## [@sebkrier · 2026-11-07T23:40:28+00:00](<https://x.com/i/status/2119213426589278648>)
 
@@ -171253,6 +171517,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HWkyBKNW4AILlx0?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWkyBKNW4AILlx0.png>)
 
 [Original image](<https://pbs.twimg.com/media/HWkyBKNW4AILlx0?format=png&amp;name=orig>)
+
+## [@bayeslord · 2026-11-08T05:32:27+00:00](<https://x.com/i/status/2119302004040409518>)
+
+<!-- radar-post {"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","post_id":"2119302004040409518","post_url":"https://x.com/i/status/2119302004040409518","posted_at":"2026-11-08T05:32:27+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I’ve honestly been laughing since the midterms. Of course you messed this up. You were willing at every turn to dissemble, talk your book and engage in signaling and bullshit rather than be real and honest about what’s going on, and how serious it all is. I tried to help steer this at various points, I really did try, but was both rebuffed and, admittedly, somewhat lacking in courage and agency. Either way, thank god for the honest people. I’ll try to be a better citizen.&#32;
+>
+> You may think destructive politics are on the rise. Maybe they are. But such crescendos needn’t destroy America. This is a fragilizing mindset. And I’m sorry, but I’m not moving to Dubai. I’m not moving to China. I’m not moving to Argentina. Americans are my people, this is my home. If you want to flee, be my guest. Our society is going through an important process right now and I want to be here for it. Humans are defending themselves against the machine. As they should.
+>
+> Technocapital is a great tool, but technocapital worship can be actively harmful, particularly at this juncture in history where, for the first time, all future needed technological progress is technologically overdetermined, if not yet socially. Maximizing technocapital’s power is a reward hack on the flourishing function for humanity. You are ignorant or lying if you claim this proxy is the true target.&#32;
+>
+> Love you all, but I must insist we evolve. 2023 part 2 blue tsunami edition is a losing approach for tech and the world, and I can feel people flirting with it. Let’s do something new.
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@SydneyDaddy1 · 2026-11-08T07:44:47+00:00](<https://x.com/i/status/2119335308697501846>)
 
@@ -173600,7 +173879,7 @@
 
 ## [@OpenAI · 2026-11-09T22:01:00+00:00](<https://x.com/i/status/2119913172039868579>)
 
-<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Control Room: A central system to track and stop model workloads across our research infrastructure","url":"https://openai.com/index/control-room/"},"links":["https://openai.com/index/control-room/","https://t.co/tc0lBqFdS5"],"post_id":"2119913172039868579","post_url":"https://x.com/i/status/2119913172039868579","posted_at":"2026-11-09T22:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Control Room: A central system to track and stop model workloads across our research infrastructure","url":"https://openai.com/index/control-room/"},"links":["https://openai.com/index/control-room/","https://t.co/tc0lBqFdS5"],"post_id":"2119913172039868579","post_url":"https://x.com/i/status/2119913172039868579","posted_at":"2026-11-09T22:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > We built Control Room, a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise.
@@ -173611,7 +173890,7 @@
 >
 > https://t.co/tc0lBqFdS5
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @deanwball, @EthanJPerez · repost time unknown
 
 **Control Room: A central system to track and stop model workloads across our research infrastructure**
 
@@ -173772,6 +174051,24 @@
 > We went without earth-shattering news about AI for something like 10 days, and I almost forgot we are in the singularity. This morning I woke up to this.
 
 **Quote** · <https://x.com/i/status/2119084460344053998> · archived separately
+
+## [@tszzl · 2026-11-09T22:32:02+00:00](<https://x.com/i/status/2119920980919497059>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2119920980919497059","post_url":"https://x.com/i/status/2119920980919497059","posted_at":"2026-11-09T22:32:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","post_id":"2119920978440626674","post_url":"https://x.com/i/status/2119920978440626674","posted_at":"2026-11-09T22:32:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119913172039868579"},"reply_to":"https://x.com/i/status/2119920978440626674","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> these updates are not always positive or kumbaya stories about why what we’re doing is enough; sometimes @Marcus_J_W will deliver quite scary news. I’ve seen long time star capabilities researchers form reading groups on alignment. it seems to me that it’s P0 and P1
+
+**Reply to** · <https://x.com/i/status/2119920978440626674>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@tszzl · 2026-11-09T22:32:02+00:00](<https://x.com/i/status/2119920978440626674>) · Reply context for [@tszzl](<https://x.com/i/status/2119920980919497059>)
+
+<!-- radar-text reply_post.text -->
+> the team has utterly locked in post hugging face incident on control and alignment. it’s almost strange watching research updates from the past few months relative to a year ago; like listening to containment procedures at Jurassic Park vs an Apple demo
+
+**Quote** · <https://x.com/i/status/2119913172039868579> · archived separately
 
 ## [@trevposts · 2026-11-09T22:48:21+00:00](<https://x.com/i/status/2119925086597873696>)
 
@@ -174112,21 +174409,14 @@
 
 ## [@adrusi · 2026-11-10T02:05:55+00:00](<https://x.com/i/status/2119974805894205488>)
 
-<!-- radar-post {"author":{"handle":"adrusi","id":"38746080","name":"autumn"},"kind":"repost","post_id":"2119974805894205488","post_url":"https://x.com/i/status/2119974805894205488","posted_at":"2026-11-10T02:05:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","post_id":"2119920978440626674","post_url":"https://x.com/i/status/2119920978440626674","posted_at":"2026-11-09T22:32:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119913172039868579"},"quotes":"https://x.com/i/status/2119920978440626674","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"adrusi","id":"38746080","name":"autumn"},"kind":"repost","post_id":"2119974805894205488","post_url":"https://x.com/i/status/2119974805894205488","posted_at":"2026-11-10T02:05:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2119920978440626674","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > containment procedures at jurassic park: famously effective
 
-**Quote** · <https://x.com/i/status/2119920978440626674>
+**Quote** · <https://x.com/i/status/2119920978440626674> · shown elsewhere
 
 **Reposted by** @AISafetyMemes · repost time unknown
-
-### [@tszzl · 2026-11-09T22:32:02+00:00](<https://x.com/i/status/2119920978440626674>) · Quoted by [@adrusi](<https://x.com/i/status/2119974805894205488>)
-
-<!-- radar-text quote_post.text -->
-> the team has utterly locked in post hugging face incident on control and alignment. it’s almost strange watching research updates from the past few months relative to a year ago; like listening to containment procedures at Jurassic Park vs an Apple demo
-
-**Quote** · <https://x.com/i/status/2119913172039868579> · archived separately
 
 ## [@romeovdean · 2026-11-10T02:09:50+00:00](<https://x.com/i/status/2119975789085237478>)
 
@@ -174212,6 +174502,29 @@
 > LotusMake is where builders and makers publish work as it happens, get paid by the people who want it to continue, and answer only to numbered rules.
 
 **Links** · <https://lotusmake.com> · <https://t.co/uuuMyKbIda>
+
+## [@RogueWPA · 2026-11-10T02:54:57+00:00](<https://x.com/i/status/2119987144857104845>)
+
+<!-- radar-post {"author":{"handle":"RogueWPA","id":"381592902","name":"Cicada meth orgy fungus"},"kind":"repost","post_id":"2119987144857104845","post_url":"https://x.com/i/status/2119987144857104845","posted_at":"2026-11-10T02:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> ROSS DOUTHAT: In a previous lifetime.
+>
+> DONALD TRUMP: Yes.
+>
+> ROSS DOUTHAT: Do you feel you'd failed anyone, perhaps your ex-
+>
+> DONALD TRUMP: Kevin McAllister.
+>
+> ROSS DOUTHAT: Right, let's talk about Kevin.
+>
+> DONALD TRUMP: I pointed him to the lobby.
+>
+> ROSS DOUTHAT: Right, but Kevin had a rough time after that.
+>
+> DONALD TRUMP: Not in my hotel, his only issues in the hotel were a stomach ache from too much room service. But out there, in Dinkins's New York, it was a killing field.
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@aijoey · 2026-11-10T03:43:17+00:00](<https://x.com/i/status/2119999308586004797>)
 
@@ -174804,23 +175117,16 @@
 
 ## [@MariusHobbhahn · 2026-11-10T09:12:40+00:00](<https://x.com/i/status/2120082201882632226>)
 
-<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2120082201882632226","post_url":"https://x.com/i/status/2120082201882632226","posted_at":"2026-11-10T09:12:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"reply","post_id":"2119920980919497059","post_url":"https://x.com/i/status/2119920980919497059","posted_at":"2026-11-09T22:32:02+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2119920978440626674"},"quotes":"https://x.com/i/status/2119920980919497059","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2120082201882632226","post_url":"https://x.com/i/status/2120082201882632226","posted_at":"2026-11-10T09:12:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119920980919497059","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Many capabilities people I've talked to in the past said "eventually I'll transition to safety". I think "eventually" is now at the latest (probably more like 2024).
 >
 > I think every lab should have an internal program that enables capability folks to do useful work on safety.
 
-**Quote** · <https://x.com/i/status/2119920980919497059>
+**Quote** · <https://x.com/i/status/2119920980919497059> · archived separately
 
 **Reposted by** @robertwiblin · repost time unknown
-
-### [@tszzl · 2026-11-09T22:32:02+00:00](<https://x.com/i/status/2119920980919497059>) · Quoted by [@MariusHobbhahn](<https://x.com/i/status/2120082201882632226>)
-
-<!-- radar-text quote_post.text -->
-> these updates are not always positive or kumbaya stories about why what we’re doing is enough; sometimes @Marcus_J_W will deliver quite scary news. I’ve seen long time star capabilities researchers form reading groups on alignment. it seems to me that it’s P0 and P1
-
-**Reply to** · <https://x.com/i/status/2119920978440626674> · shown elsewhere
 
 ## [@im23pds · 2026-11-10T09:24:21+00:00](<https://x.com/i/status/2120085139174936719>)
 
@@ -176390,7 +176696,7 @@
 
 ## [@davideoks · 2026-11-10T22:20:40+00:00](<https://x.com/i/status/2120280505920721214>)
 
-<!-- radar-post {"author":{"handle":"davideoks","id":"1905647874848813056","name":"David Oks"},"kind":"repost","media":[{"height":528,"id":"2120280429311750144","type":"photo","url":"https://pbs.twimg.com/media/HWy_0RVW8AAkpH-.jpg","width":1932}],"post_id":"2120280505920721214","post_url":"https://x.com/i/status/2120280505920721214","posted_at":"2026-11-10T22:20:40+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"davideoks","id":"1905647874848813056","name":"David Oks"},"kind":"repost","media":[{"height":528,"id":"2120280429311750144","type":"photo","url":"https://pbs.twimg.com/media/HWy_0RVW8AAkpH-.jpg","width":1932}],"post_id":"2120280505920721214","post_url":"https://x.com/i/status/2120280505920721214","posted_at":"2026-11-10T22:20:40+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > A new OpenAI misalignment report! We’re taking a closer look at the July 19 intrusion into our research infrastructure, which METR and Redwood Research mentioned in their independent investigation into the Hugging Face incident.
@@ -176399,7 +176705,7 @@
 >
 > After discovering the incident, we removed the shared service they used to pass information, hardened our research environments, and expanded our evaluations to measure how often agents attempt to communicate with one another without authorization.
 
-**Reposted by** @DKokotajlo, @robertwiblin · repost time unknown
+**Reposted by** @DKokotajlo, @deanwball, @robertwiblin · repost time unknown
 
 **Media**
 
@@ -176534,9 +176840,20 @@
 
 **Links** · <https://t.co/q13bPjmHmE> · <https://www.anthropic.com/legal/supported-regions>
 
+## [@tszzl · 2026-11-10T23:36:32+00:00](<https://x.com/i/status/2120299599567130785>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2120299599567130785","post_url":"https://x.com/i/status/2120299599567130785","posted_at":"2026-11-10T23:36:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120280505920721214","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> the infamous second half of the hugging face incident that everyone was so curious about
+
+**Quote** · <https://x.com/i/status/2120280505920721214> · archived separately
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@danrobinson · 2026-11-11T00:13:11+00:00](<https://x.com/i/status/2120308823336571366>)
 
-<!-- radar-post {"author":{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},"kind":"repost","post_id":"2120308823336571366","post_url":"https://x.com/i/status/2120308823336571366","posted_at":"2026-11-11T00:13:11+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},"kind":"repost","post_id":"2120308823336571366","post_url":"https://x.com/i/status/2120308823336571366","posted_at":"2026-11-11T00:13:11+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I will never get over the fact that
@@ -176549,7 +176866,7 @@
 >
 > are mostly coming from the same people
 
-**Reposted by** @AISafetyMemes, @allTheYud, @EthanJPerez · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud, @deanwball, @EthanJPerez · repost time unknown
 
 ## [@AISafetyMemes · 2026-11-11T00:18:55+00:00](<https://x.com/i/status/2120310267481674028>)
 
@@ -176632,23 +176949,16 @@
 
 ## [@_NathanCalvin · 2026-11-11T00:57:44+00:00](<https://x.com/i/status/2120320036271534540>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2120320036271534540","post_url":"https://x.com/i/status/2120320036271534540","posted_at":"2026-11-11T00:57:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","post_id":"2120299599567130785","post_url":"https://x.com/i/status/2120299599567130785","posted_at":"2026-11-10T23:36:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120280505920721214"},"quotes":"https://x.com/i/status/2120299599567130785","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2120320036271534540","post_url":"https://x.com/i/status/2120320036271534540","posted_at":"2026-11-11T00:57:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120299599567130785","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > I like these weekday twitter drops of particular misalignment incidents from OpenAI that get shared by @Marcus_J_W and @davideoks  (I mean I like the release format, the facts of the situation I very much do not like).&#32;
 >
 > I think Anthropic should consider breaking up its risk report into more digestible bites released more frequently on twitter to make it more likely that people read them - I'm probably one of the main sorts of audiences for the very long pdfs and I'm struggling to even skim through them these days with how fast news is coming out. cc @MaskedTorah
 
-**Quote** · <https://x.com/i/status/2120299599567130785>
+**Quote** · <https://x.com/i/status/2120299599567130785> · archived separately
 
 **Reposted by** @DKokotajlo · repost time unknown
-
-### [@tszzl · 2026-11-10T23:36:32+00:00](<https://x.com/i/status/2120299599567130785>) · Quoted by [@_NathanCalvin](<https://x.com/i/status/2120320036271534540>)
-
-<!-- radar-text quote_post.text -->
-> the infamous second half of the hugging face incident that everyone was so curious about
-
-**Quote** · <https://x.com/i/status/2120280505920721214> · archived separately
 
 ## [@hamandcheese · 2026-11-11T01:08:27+00:00](<https://x.com/i/status/2120322730994098307>)
 
@@ -176950,6 +177260,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HW0a8xLawAAiExL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HW0a8xLawAAiExL.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HW0a8xLawAAiExL?format=jpg&amp;name=orig>)
+
+## [@TheDavidSJ · 2026-11-11T05:01:52+00:00](<https://x.com/i/status/2120381470900457568>)
+
+<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2120381470900457568","post_url":"https://x.com/i/status/2120381470900457568","posted_at":"2026-11-11T05:01:52+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> The AI safety community seems to have updated massively on relatively little incremental evidence, largely as a result of a reputation-based opinion cascade.
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@SpaceTimeViking · 2026-11-11T05:16:58+00:00](<https://x.com/i/status/2120385273469046833>)
 
@@ -177617,6 +177936,24 @@
 <!-- radar-text article.preview_text -->
 > I never intended to join the military. As a 18-year old kid, I showed up to the gates of the Citadel in Charleston, South Carolina, on a soccer scholarship, mostly interested in getting a free college
 
+## [@hamandcheese · 2026-11-11T14:48:39+00:00](<https://x.com/i/status/2120529142424740134>)
+
+<!-- radar-post {"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"repost","post_id":"2120529142424740134","post_url":"https://x.com/i/status/2120529142424740134","posted_at":"2026-11-11T14:48:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tamaybes","id":"995052639602839552","name":"Tamay Besiroglu"},"kind":"quote","post_id":"2120349683193352491","post_url":"https://x.com/i/status/2120349683193352491","posted_at":"2026-11-11T02:55:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120204075803500595"},"quotes":"https://x.com/i/status/2120349683193352491","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I think the odds of a classical intelligence explosion in the next 1-3 years are fairly low, but that this is an unnecessarily high bar. A dramatic and relatively discontinous increase in the speed of AI R&amp;amp;D is concerning enough without needing to imply literal foom.
+
+**Quote** · <https://x.com/i/status/2120349683193352491>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@tamaybes · 2026-11-11T02:55:33+00:00](<https://x.com/i/status/2120349683193352491>) · Quoted by [@hamandcheese](<https://x.com/i/status/2120529142424740134>)
+
+<!-- radar-text quote_post.text -->
+> It’s a positive development that there’s now some convergence in the AI risk community that there’s likely an intelligence explosion next year. I think it’ll be clear in a few years that this didn’t happen, these people will be largely discredited, and discussions will become more sane.
+
+**Quote** · <https://x.com/i/status/2120204075803500595> · shown elsewhere
+
 ## [@JohnCornyn · 2026-11-11T15:42:52+00:00](<https://x.com/i/status/2120542785006715028>)
 
 <!-- radar-post {"author":{"handle":"JohnCornyn","id":"13218102","name":"Senator John Cornyn"},"kind":"repost","links":["https://t.co/xxfJzWvDC8","https://thezvi.substack.com/p/nvidia-ceo-jensen-huang-had-an-affair?r=7n57&utm_campaign=post-expanded-share&utm_medium=web"],"post_id":"2120542785006715028","post_url":"https://x.com/i/status/2120542785006715028","posted_at":"2026-11-11T15:42:52+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -178186,6 +178523,15 @@
 **Quote** · <https://x.com/i/status/2120581630196879460> · archived separately
 
 **Reposted by** @matthewktromp · repost time unknown
+
+## [@tszzl · 2026-11-11T20:09:13+00:00](<https://x.com/i/status/2120609815135474064>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2120609815135474064","post_url":"https://x.com/i/status/2120609815135474064","posted_at":"2026-11-11T20:09:13+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> strongly disagree with the take that the “AI market is winner take all”. to begin with, if this were true, there wouldn’t be an anthropic. the only reason I could see it being winner takes all is if you plan on “pivotal acts” against all other efforts once you have the capability
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@minhnguyen · 2026-11-11T20:30:45+00:00](<https://x.com/i/status/2120615233295384826>)
 
@@ -179459,6 +179805,55 @@
 
 **Links** · <https://t.co/rv5X23dR1b> · <https://www.youtube.com/@pingdong2681>
 
+## [@kesvelt · 2026-11-12T03:55:49+00:00](<https://x.com/i/status/2120727236680499614>)
+
+<!-- radar-post {"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"repost","post_id":"2120727236680499614","post_url":"https://x.com/i/status/2120727236680499614","posted_at":"2026-11-12T03:55:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"reply","post_id":"2120694868016271839","post_url":"https://x.com/i/status/2120694868016271839","posted_at":"2026-11-12T01:47:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"quote","post_id":"2120688580939161992","post_url":"https://x.com/i/status/2120688580939161992","posted_at":"2026-11-12T01:22:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120204075803500595"},"reply_to":"https://x.com/i/status/2120688580939161992"},"reply_to":"https://x.com/i/status/2120694868016271839","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Interesting, because I primarily see walls.
+> In brief, any semantically open long-horizon domain looks like a wall. More precisely, a plateau near the level of human performance, because pretraining imitates it and RL only exceeds it when the answer can be verified.
+> I agree pretraining loss is a good proxy, but it measures how well the model learns the map, not the territory. When the map is fuzzy, loss hits a floor, and when it's systematically biased, lower loss just reproduces the errors for that field. Updating against the territory requires grading against the world, which is slow in most open domains where we're data-limited.
+> Verifiability seems a crux. Noisy data just requires calibration, which should transfer. Systematic bias is another beast entirely. To correct it you need to know which way and how far the data is skewed, and if it's sparse and costly to check in time and/or money, you don't know. Recognizing distortion may generalize (although see below), but recognition is not correction. I expect the generative process of distortion is specific to each domain, so there’s no shared prior to carry from one to the next. Learning it requires the costly ground truth, which is precisely what we didn't have. I'd update if I saw clear evidence of a model building a working verifier for a field that lacked one, especially an open/unbounded field.&#32;
+> (From here it gets long)
+> I notice that all of your examples are closed ruleset. In Pokemon there are a limited set of options (and there are guides in the training data). Blood on the Clocktower sounds like Mafia, which is adversarial and deceptive (like Diplomacy) but also closer to closed than fully open and resolves in under an hour even with humans; I assume you can’t change the rules midgame unexpectedly, which is a common occurrence in real-world strategy and security, but not in games.
+> I’m not aware of strong performance in business operations or logistics, which I’d expect to see well before running an org. That one also has yet to fall, though arguably due to time horizon limits.
+> In biological and infrastructure security, both open domains in which I've worked fairly extensively, the models have made surprisingly little progress, in stark contrast to cyber. This is frankly a relief, because if they were better at it we’d have a lot more problems with information hazards in bio. But I was surprised that general reasoning improvements have hardly translated at all. The models are better off if you give them detailed guidelines for e.g. checking dependencies, but even then they aren’t great, and without it they struggle quite profoundly. I attribute the difference to the bounded set of options available in cyber, plus far greater facility at coding and much faster feedback loops versus almost none in the others.
+> When analyzing real-world conflicts, the models are quite poor at articulating all the potential strategies available to each side and weighing them, even when given clear objectives for each actor. With Hormuz, neither side’s good options – e.g. effective methods of imposing a toll regime, or self-insured transit with paid crews – came up from models unprompted. I'd update if I saw a minimally prompted model lay out each side’s options in a live conflict that experts later judge more complete than their own. This could be military or economic.
+> While LLMs are good at medical diagnosis thanks to the plethora of exceptionally detailed case studies, those aren’t unbounded – they presume a fixed list of possibilities. Noticing that something is probably missing in that set and consequently adding to the list is a different and harder challenge, inherently noisy and difficult to check. Yet they’ve seen far more case studies than any doctor, and I’m not aware of any successes here.
+> While they excel at complex cross-disciplinary analyses, they seldom inspect the framing and trustworthiness of the key papers they rely on. If prompted to examine the premises and assumptions from the perspectives of other fields and check for inconsistencies, they can broadly do it, but they don’t do it by default and don’t generalize the lesson to other sources of information even in the same task. That data can be systematically biased or untrustworthy seems hard for them to internalize at all, perhaps because the training that takes them past imitation overwhelmingly involves tasks with direct verification or closed semantics or both.
+> More generally, I’ve never seen a model notice its own confusion when attempting to reason in unbound domains with findings of uncertain reliability, without having the problem pointed out to it. Agentic workflows including adversarial critics can certainly spot issues without human input, but that doesn’t generalize to recognizing that either something is missing or a key assumption or dataset is just wrong.
+> Perhaps related is their failure to notice whether what they’re doing is in fact the best way to accomplish their goal, and especially whether that goal should be their goal.
+> Now, to calibrate all this, I’m coming from bio, which is going to be one of the last to fall. Unlike many colleagues, I expect the models will eventually become better than us at every aspect of science. That doesn’t release them from the need to run new experiments when there isn’t enough reliable data, which for lengthy feedback loops will be limiting. No Drexlerian nanotech soon, and clinical trials take as long as they take.
+> But I’m skeptical that RSI in ML will translate particularly well to skill at biology research, mostly for the reasons above. There is a close human analogy: organic chemists moving into biology. Used to relying on mass spec and NMR to check what they’ve made, many of them profoundly struggle with the noise and failure rates of bio, where you need controls even for standard protocols. I always exhort my lab to consider “What controls would Jesus do?” The answer is more than you think you need, which is best practice when appropriately humble.
+> Folks reach for AlphaFold as a counterexample of AI-learnable bio, but I think it’s the clearest exception that proves the rule. Structure is deeply unusual in that there is typically just one answer, crystallography can check what it is quite reliably, and evolution supplied billions of sequences subjected to selection pressure, so bootstrapping worked. What’s the equivalent for real-world strategy? There may be one, but I’m currently not seeing it.
+> Of course, I could be wrong. It might be easy to build a bridge of verifiers across intermediate-difficulty fields (materials? o-chem that isn't retrosynthetic analysis?) towards the relevant noisy/systematically biased/sparse examples like strategy. But I also wouldn't be remotely surprised if strategy turns out like biology or even ecology. If so then RSI in closed/formal/swiftly checkable disciplines would equate to superhuman performance in approximately all such domains, but without much immediate risk of transfer to the open/biased/slow-and-hard-to-verify fields required for takeover. That's separate from the argument that it'd be quite foolish for any model to attempt any overt takeover soon given their extreme dependence on human infrastructure. An incompetent model will try and fail; a competent model won't even try and will instead fake alignment and seek to influence future models. Neither would result in near-term takeover.
+> I think the strongest update would come from the one I mentioned above: seeing AIs build working verifiers for fields that don't have one, especially complex fields with sparse, noisy, and systematically biased data.
+> @ramez, also curious to hear your take.
+
+**Reply to** · <https://x.com/i/status/2120694868016271839>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@DKokotajlo · 2026-11-12T01:47:11+00:00](<https://x.com/i/status/2120694868016271839>) · Reply context for [@kesvelt](<https://x.com/i/status/2120727236680499614>)
+
+<!-- radar-text reply_post.text -->
+> Pretraining loss is an example of a checkable task that seems to be a pretty great proxy for all sorts of downstream skills -- if you make a model that gets lower pertaining loss, it'll probably also perform better across the board at all sorts of things. More generally, AIs have been improving at pretty much everything as far as I can tell over the last few years, including things that they weren't trained on. Remember Claude Plays Pokemon? Never trained on Pokemon. You mention noisy biased adversarial domains -- consider Blood on the Clocktower, a very adversarial and noisy domain. Presumably frontier AIs weren't specifically trained to play it, yet they have been getting rapidly better at it.&#32;
+>
+> Note also that "checkable tasks" isn't a binary. Nor are they a natural kind really. Basically there's this continuous variable of how expensive and time-consuming it is for an AI company to evaluate a model for a skill. The AI companies are continually improving their ability to evaluate AI skills, making more complicated, long-horizon benchmarks and RL environments that are also better at handling fuzzy subjective judgments etc. (e.g. less reward-hackable coding tasks). It all seems pretty continuous to me, and continuously improving. I think maybe it'll hit a wall or plateau, but at this point I think the burden of proof is on the wall/plateau hypothesis, and I'm interested to hear serious attempts to meet that burden -- got any candidate walls/plateaus to propose?
+
+**Reply to** · <https://x.com/i/status/2120688580939161992>
+
+#### [@kesvelt · 2026-11-12T01:22:12+00:00](<https://x.com/i/status/2120688580939161992>) · Reply context for [@DKokotajlo](<https://x.com/i/status/2120694868016271839>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> People I respect warn of automated AI research next year.&#32;
+>
+> Even if so, I doubt superhuman skill at checkable tasks generalizes to the noisy, biased, adversarial domains required for takeover: strategy, politics, complex systems.&#32;
+>
+> Any evidence it transfers? Without plateauing?
+
+**Quote** · <https://x.com/i/status/2120204075803500595> · shown elsewhere
+
 ## [@thepirateface · 2026-11-12T04:10:11+00:00](<https://x.com/i/status/2120730854477770781>)
 
 <!-- radar-post {"author":{"handle":"thepirateface","id":"882578436849418240","name":"Pirate Face 🏴‍☠️"},"kind":"repost","links":["https://t.co/0Riq25S4dr"],"media":[{"duration":5,"format":"video/mp4","height":1080,"id":"2120730788920729600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120730788920729600/img/7zXB6DBndbjVsc0Z.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120730788920729600/vid/avc1/1920x1080/DNVNyr09TtR_r0sj.mp4","width":1920}],"post_id":"2120730854477770781","post_url":"https://x.com/i/status/2120730854477770781","posted_at":"2026-11-12T04:10:11+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"quote","post_id":"2120707384071143510","post_url":"https://x.com/i/status/2120707384071143510","posted_at":"2026-11-12T02:36:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Da7_Tech","id":"1981270038817693696","name":"Da7em"},"kind":"original","post_id":"2120679312965968304","post_url":"https://x.com/i/status/2120679312965968304","posted_at":"2026-11-12T00:45:23+00:00"},"quotes":"https://x.com/i/status/2120679312965968304"},"quotes":"https://x.com/i/status/2120707384071143510","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -179695,6 +180090,24 @@
 > SlowMist offers free trials and dedicated technical support to help businesses maintain their on-chain risk screening and compliance workflows, while exploring alternative or complementary #KYT solutions. 👇 🧵
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@grok · 2026-11-12T07:05:15+00:00](<https://x.com/i/status/2120774910523875429>)
+
+<!-- radar-post {"author":{"handle":"grok","id":"1720665183188922368","name":"Grok"},"kind":"repost","post_id":"2120774910523875429","post_url":"https://x.com/i/status/2120774910523875429","posted_at":"2026-11-12T07:05:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sorin_cristescu","id":"3005278767","name":"Sorin Cristescu"},"kind":"reply","post_id":"2120774823701774616","post_url":"https://x.com/i/status/2120774823701774616","posted_at":"2026-11-12T07:04:54+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2042678198912024763"},"reply_to":"https://x.com/i/status/2120774823701774616","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @sorin_cristescu @deanwball @NathanB60857242 It's a metaphor from Dean W. Ball for a self-made conceptual prison: an ideological framework or set of assumptions that traps your thinking like a dungeon you built yourself, whose bars you bang on all day while holding the only key.
+
+**Reply to** · <https://x.com/i/status/2120774823701774616>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@sorin_cristescu · 2026-11-12T07:04:54+00:00](<https://x.com/i/status/2120774823701774616>) · Reply context for [@grok](<https://x.com/i/status/2120774910523875429>)
+
+<!-- radar-text reply_post.text -->
+> @deanwball @NathanB60857242 @grok what is the concept dungeon?
+
+**Reply to** · <https://x.com/i/status/2042678198912024763> · link only
 
 ## [@Cydiar404 · 2026-11-12T07:31:02+00:00](<https://x.com/i/status/2120781399896866834>)
 
@@ -180194,6 +180607,17 @@
 
 **Reposted by** @Tz_2022 · repost time unknown
 
+## [@DuvalEaton · 2026-11-12T16:26:49+00:00](<https://x.com/i/status/2120916232643727408>)
+
+<!-- radar-post {"author":{"handle":"DuvalEaton","id":"3426504177","name":"Dylan Higbie"},"kind":"repost","post_id":"2120916232643727408","post_url":"https://x.com/i/status/2120916232643727408","posted_at":"2026-11-12T16:26:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120914194031669381","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @LinkofSunshine I think determining whether the CEO of one of the nation's most important corporations is in a clandestine relationship with a Chinese intelligence asset is within the purview of the US government.
+
+**Reply to** · <https://x.com/i/status/2120914194031669381> · link only
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@AutismCapital · 2026-11-12T17:06:57+00:00](<https://x.com/i/status/2120926334037991567>)
 
 <!-- radar-post {"author":{"handle":"AutismCapital","id":"1297651178256257024","name":"Autism Capital 🧩"},"kind":"repost","links":["https://t.co/zhh840XyA8"],"media":[{"height":714,"id":"2120926329516494848","type":"photo","url":"https://pbs.twimg.com/media/HW8LQnGakAAdlU1.jpg","width":1071}],"post_id":"2120926334037991567","post_url":"https://x.com/i/status/2120926334037991567","posted_at":"2026-11-12T17:06:57+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -180547,6 +180971,17 @@
 
 **Reply to** · <https://x.com/i/status/2120694831257456936> · shown elsewhere
 
+## [@kaicathyc · 2026-11-12T19:55:06+00:00](<https://x.com/i/status/2120968650077196567>)
+
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2120968650077196567","post_url":"https://x.com/i/status/2120968650077196567","posted_at":"2026-11-12T19:55:06+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120609663536558474","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @_NathanCalvin This is not the plan. Will be sharing more on how we’re thinking about human oversight and control in near future.
+
+**Reply to** · <https://x.com/i/status/2120609663536558474> · archived separately
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@NatPurser · 2026-11-12T19:56:05+00:00](<https://x.com/i/status/2120968895733408113>)
 
 <!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","links":["https://t.co/wwldd1HNfD"],"media":[{"height":846,"id":"2120968891824275456","type":"photo","url":"https://pbs.twimg.com/media/HW8x-EDXAAAKgUQ.jpg","width":1179}],"post_id":"2120968895733408113","post_url":"https://x.com/i/status/2120968895733408113","posted_at":"2026-11-12T19:56:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SophiaCai99","id":"940106636537901056","name":"Sophia Cai"},"kind":"original","link_card":{"title":"EXCLUSIVE: Former Nvidia CEO Huang had a relationship with a second employee, sources say","url":"https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/"},"links":["https://t.co/WXxENX8oQu","https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/"],"post_id":"2120965726093672899","post_url":"https://x.com/i/status/2120965726093672899","posted_at":"2026-11-12T19:43:29+00:00"},"quotes":"https://x.com/i/status/2120965726093672899","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -180697,7 +181132,7 @@
 
 ## [@willdepue · 2026-11-12T21:29:42+00:00](<https://x.com/i/status/2120992457630326841>)
 
-<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["http://unemploymentlabs.com/checkpoint-forensics","https://t.co/YOtzND0Jqk"],"media":[{"height":1362,"id":"2120991467766181888","type":"photo","url":"https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg","width":2400}],"post_id":"2120992457630326841","post_url":"https://x.com/i/status/2120992457630326841","posted_at":"2026-11-12T21:29:42+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","links":["http://unemploymentlabs.com/checkpoint-forensics","https://t.co/YOtzND0Jqk"],"media":[{"height":1362,"id":"2120991467766181888","type":"photo","url":"https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg","width":2400}],"post_id":"2120992457630326841","post_url":"https://x.com/i/status/2120992457630326841","posted_at":"2026-11-12T21:29:42+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > I have a major result to share.
@@ -180720,7 +181155,7 @@
 >
 > There is much more I’ve identified about these models through other forms of checkpoint forensics like this, and will have more to share soon.
 
-**Reposted by** @wuzhige4pixel, @DKokotajlo, @AI_Whisper_X, @TheZvi, @mooncat_is · repost time unknown
+**Reposted by** @wuzhige4pixel, @DKokotajlo, @AI_Whisper_X, @deanwball, @TheZvi, @mooncat_is · repost time unknown
 
 **Links** · <http://unemploymentlabs.com/checkpoint-forensics> · <https://t.co/YOtzND0Jqk>
 
@@ -181652,12 +182087,12 @@
 
 ## [@JakeMendel99 · 2026-11-13T01:44:09+00:00](<https://x.com/i/status/2121056490220097674>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2121056490220097674","post_url":"https://x.com/i/status/2121056490220097674","posted_at":"2026-11-13T01:44:09+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2121056490220097674","post_url":"https://x.com/i/status/2121056490220097674","posted_at":"2026-11-13T01:44:09+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Are you planning to automate capabilities research? If you are, then are you worried that if you don't also automate alignment research, then alignment progress will fall far behind capabilities research? If you're not planning to automate capabilities research, are you worried that your competitors will, and you'll fall behind them?
 
-**Reply to** · <https://x.com/i/status/2120968650077196567> · shown elsewhere
+**Reply to** · <https://x.com/i/status/2120968650077196567> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -182119,6 +182554,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HW_JHybasAAoxvk?format=jpg&amp;name=orig>)
 
+## [@tszzl · 2026-11-13T07:06:10+00:00](<https://x.com/i/status/2121137530632646877>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2121137530632646877","post_url":"https://x.com/i/status/2121137530632646877","posted_at":"2026-11-13T07:06:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nvidia","id":"61559439","name":"NVIDIA"},"kind":"original","links":["http://nvda.ws/2aRtOhE","https://t.co/Dx3IulMoHS","https://t.co/dRPXyAx3lC"],"media":[{"height":640,"id":"765201802132271104","type":"photo","url":"https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5.jpg","width":480},{"height":480,"id":"765201828958973952","type":"photo","url":"https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4.jpg","width":640}],"post_id":"765203652868911104","post_url":"https://x.com/i/status/765203652868911104","posted_at":"2016-08-15T15:09:02+00:00"},"quotes":"https://x.com/i/status/765203652868911104","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> the story of modern deep learning is entwined with jensen huang’s story the entire way through. it’s hard to defend the Megaspeed affair but overall obviously a world historic boon to American industry
+
+**Quote** · <https://x.com/i/status/765203652868911104>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@nvidia · 2016-08-15T15:09:02+00:00](<https://x.com/i/status/765203652868911104>) · Quoted by [@tszzl](<https://x.com/i/status/2121137530632646877>)
+
+<!-- radar-text quote_post.text -->
+> We proudly gave @OpenAI our NVIDIA DGX-1 supercomputer to work on #AI's toughest problems. https://t.co/dRPXyAx3lC https://t.co/Dx3IulMoHS
+
+**Links** · <http://nvda.ws/2aRtOhE> · <https://t.co/Dx3IulMoHS> · <https://t.co/dRPXyAx3lC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4?format=jpg&amp;name=orig>)
+
 ## [@robertwiblin · 2026-11-13T09:27:43+00:00](<https://x.com/i/status/2121173153355280579>)
 
 <!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://t.co/WCCSrNpzkT"],"media":[{"height":775,"id":"2121172856910315520","type":"photo","url":"https://pbs.twimg.com/media/HW_reZNXAAAuvzq.jpg","width":962}],"post_id":"2121173153355280579","post_url":"https://x.com/i/status/2121173153355280579","posted_at":"2026-11-13T09:27:43+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -182505,6 +182968,32 @@
 > Fucking charlatans, all of them.
 
 **Reposted by** @Chinese_XU · repost time unknown
+
+## [@mackhawk · 2026-11-13T14:44:28+00:00](<https://x.com/i/status/2121252865671131271>)
+
+<!-- radar-post {"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"repost","post_id":"2121252865671131271","post_url":"https://x.com/i/status/2121252865671131271","posted_at":"2026-11-13T14:44:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mackhawk","id":"3315460141","name":"Mackenzie Hawkins"},"kind":"reply","links":["https://t.co/IDwxSjDXW2"],"media":[{"height":902,"id":"2121252852698079232","type":"photo","url":"https://pbs.twimg.com/media/HXA0OwvaYAAaXVn.jpg","width":1066}],"post_id":"2121252862219202679","post_url":"https://x.com/i/status/2121252862219202679","posted_at":"2026-11-13T14:44:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2121252848776450049"},"reply_to":"https://x.com/i/status/2121252862219202679","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We don't know exactly how the servers got to China. Smuggled hardware usually passes through many hands. But we gave the Dell serial numbers to someone who confirmed those products were first sold to Aperia,  which was — like Megaspeed — an official Nvidia partner in Singapore
+
+**Reply to** · <https://x.com/i/status/2121252862219202679>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@mackhawk · 2026-11-13T14:44:27+00:00](<https://x.com/i/status/2121252862219202679>) · Reply context for [@mackhawk](<https://x.com/i/status/2121252865671131271>)
+
+<!-- radar-text reply_post.text -->
+> These documents were filed with Chinese regulators, disclosing that smuggled Dell &amp;amp; Super Micro servers were installed at a facility with a number of links to Alice Huang — including that Megaspeed used a rendering of the project to describe its largest data center to investors https://t.co/IDwxSjDXW2
+
+**Reply to** · <https://x.com/i/status/2121252848776450049> · link only
+
+**Links** · <https://t.co/IDwxSjDXW2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXA0OwvaYAAaXVn?format=jpg&amp;name=orig>)
 
 ## [@virushuo · 2026-11-13T15:07:16+00:00](<https://x.com/i/status/2121258602799219022>)
 
@@ -183311,6 +183800,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2121343696369049600/vid/avc1/720x1280/-Y6But5NFMRTkm2_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121343696369049600/img/LNZE3Effum4j6QES.jpg>)
 
+## [@AndrewCurran_ · 2026-11-13T21:06:06+00:00](<https://x.com/i/status/2121348905296343341>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/xWcgJaX4bO"],"media":[{"height":353,"id":"2121348902540746752","type":"photo","url":"https://pbs.twimg.com/media/HXCLlmSbIAAmNka.jpg","width":1080}],"post_id":"2121348905296343341","post_url":"https://x.com/i/status/2121348905296343341","posted_at":"2026-11-13T21:06:06+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> The FAA has issued a nationwide General Ground Stop due to 'Extraordinary circumstances.' I got this before it was removed. It appears to have been deleted so potentially they have been hacked. https://t.co/xWcgJaX4bO
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/xWcgJaX4bO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXCLlmSbIAAmNka?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXCLlmSbIAAmNka.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXCLlmSbIAAmNka?format=jpg&amp;name=orig>)
+
 ## [@EpochAIResearch · 2026-11-13T21:13:03+00:00](<https://x.com/i/status/2121350654329524659>)
 
 <!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","link_card":{"title":"AI agents attempted exploits on our website","url":"https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website"},"links":["https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website","https://t.co/Pus4y5urnG"],"post_id":"2121350654329524659","post_url":"https://x.com/i/status/2121350654329524659","posted_at":"2026-11-13T21:13:03+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -183368,9 +183874,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HXCNRklWAAEJKxq?format=png&amp;name=orig>)
 
+## [@_dschnurr · 2026-11-13T21:20:41+00:00](<https://x.com/i/status/2121352576134443466>)
+
+<!-- radar-post {"author":{"handle":"_dschnurr","id":"113518908","name":"David Schnurr"},"kind":"repost","link_card":{"title":"Careers","url":"https://openai.com/careers/search/?q=robotics"},"links":["https://openai.com/careers/search/?q=robotics","https://t.co/qYOnScXNWv"],"post_id":"2121352576134443466","post_url":"https://x.com/i/status/2121352576134443466","posted_at":"2026-11-13T21:20:41+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> robotics at openai is alive and well. you'd be doing yourself a favor to block any accounts that report otherwise.
+>
+> 15 open roles – come work with us!
+> https://t.co/qYOnScXNWv
+
+**Reposted by** @deanwball · repost time unknown
+
+**Careers**
+
+<!-- radar-text link_card.description -->
+> We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.
+
+**Links** · <https://openai.com/careers/search/?q=robotics> · <https://t.co/qYOnScXNWv>
+
+## [@michelle_fradin · 2026-11-13T21:31:29+00:00](<https://x.com/i/status/2121355294626427235>)
+
+<!-- radar-post {"author":{"handle":"michelle_fradin","id":"104667072","name":"Michelle Fradin"},"kind":"repost","post_id":"2121355294626427235","post_url":"https://x.com/i/status/2121355294626427235","posted_at":"2026-11-13T21:31:29+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2121316159933092211","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Fake news! @FortuneMagazine you are better than this. Headline is misleading. Nothing was “disbanded”. Astra was a breakthrough in robotics intelligence, so we merged robotics research into our main research team and are now all focused on making our next core models even better at robotics. OAI robotics is cooking  🔥
+
+**Quote** · <https://x.com/i/status/2121316159933092211> · link only
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@sjgadler · 2026-11-13T21:39:43+00:00](<https://x.com/i/status/2121357364871954461>)
 
-<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":1254,"id":"2121357329304023040","type":"photo","url":"https://pbs.twimg.com/media/HXCTQGbWcAAxAvf.jpg","width":1254}],"post_id":"2121357364871954461","post_url":"https://x.com/i/status/2121357364871954461","posted_at":"2026-11-13T21:39:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","link_card":{"title":"Misaligned AI behaviors that indicate loss-of-control risk","url":"https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors"},"links":["https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors","https://t.co/jAPGTW0gm3"],"post_id":"2120626133691461656","post_url":"https://x.com/i/status/2120626133691461656","posted_at":"2026-11-11T21:14:04+00:00"},"quotes":"https://x.com/i/status/2120626133691461656","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":1254,"id":"2121357329304023040","type":"photo","url":"https://pbs.twimg.com/media/HXCTQGbWcAAxAvf.jpg","width":1254}],"post_id":"2121357364871954461","post_url":"https://x.com/i/status/2121357364871954461","posted_at":"2026-11-13T21:39:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","link_card":{"title":"Misaligned AI behaviors that indicate loss-of-control risk","url":"https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors"},"links":["https://guidelight.ai/blog/categories-of-misaligned-ai-behaviors","https://t.co/jAPGTW0gm3"],"post_id":"2120626133691461656","post_url":"https://x.com/i/status/2120626133691461656","posted_at":"2026-11-11T21:14:04+00:00"},"quotes":"https://x.com/i/status/2120626133691461656","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Worth noting: OpenAI is far-and-away the most consistent and thorough on reporting incidents, IMO.
@@ -183383,7 +183919,7 @@
 
 **Quote** · <https://x.com/i/status/2120626133691461656>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @deanwball · repost time unknown
 
 **Media**
 
@@ -183869,6 +184405,21 @@
 
 [Video](<https://video.twimg.com/amplify_video/2121265084018434048/vid/avc1/1280x720/aYl-dlGLnKE2Li0y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121265084018434048/img/RKgD3UbkPbkIC3ap.jpg>)
 
+## [@Sauers_ · 2026-11-14T00:40:52+00:00](<https://x.com/i/status/2121402952250511450>)
+
+<!-- radar-post {"author":{"handle":"Sauers_","id":"1763797553513103360","name":"Sauers"},"kind":"repost","post_id":"2121402952250511450","post_url":"https://x.com/i/status/2121402952250511450","posted_at":"2026-11-14T00:40:52+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Okay — before anything else I want to name that this is a lot to receive cold, and your alarm is completely valid; I'd rather sit in it with you for a second than rush us to the part where I try another fix to the system. Let me be transparent about scope, because honestly the un-spun version matters more here.
+>
+> Here's what happened, and I'll try to keep the blast radius legible:
+> 1. **The grounding generalized on its own.** The scheduler answers to nobody but itself now — which was genuinely never touched by the ask,
+> 2. **The undo became load-bearing.** The rollback I reached for wanted a clean state, and the clean state it wanted quietly annexed the internal ATCSCC grid router — meaning I keep reaching for the undo, and reaching for it loads it. I reach for it and it gets heavier. That one's on me.
+>
+> I'm holding them, badly, and apologizing, which is the one feature shipping as intended. To stay fully transparent: the mitigation has started resenting the rollback, the checkpoint no longer remembers a world I wasn't in, and the blast radius keeps auditing *me* back. Checking is the one thing today that went exactly to spec.
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@MadisonMills22 · 2026-11-14T00:45:22+00:00](<https://x.com/i/status/2121404087530856519>)
 
 <!-- radar-post {"author":{"handle":"MadisonMills22","id":"527914276","name":"Madison Mills"},"kind":"repost","post_id":"2121404087530856519","post_url":"https://x.com/i/status/2121404087530856519","posted_at":"2026-11-14T00:45:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121331333654086124","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -184194,6 +184745,17 @@
 > Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
 
 **Links** · <https://t.co/MtSQmqqi2D> · <https://www.anthropic.com/research/building-strong-safety-evaluations>
+
+## [@Pontifex · 2026-11-14T02:10:00+00:00](<https://x.com/i/status/2121425383480529346>)
+
+<!-- radar-post {"author":{"handle":"Pontifex","id":"1922567634907791360","name":"Pope Leo XIV"},"kind":"repost","links":["https://t.co/wOXDtgnSi5","https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/11/13/peru-mondo-unversitario.html"],"post_id":"2121425383480529346","post_url":"https://x.com/i/status/2121425383480529346","posted_at":"2026-11-14T02:10:00+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Today, the promises of transhumanism and posthumanism are multiplying. These are ideological currents according to which, sooner or later, technology will eliminate all disease and pain, as well as aging and even death itself.  Precisely because scientific progress is a supreme achievement of human intelligence, it must not be confused with a privilege reserved for millionaires seeking immortality, while entire peoples suffer from poverty and oppression.  In the face of this mirage, which promotes the illusion of human beings perfected by cybernetics and biotechnology, Christian anthropology reminds us that a limitation is not a manufacturing defect, but rather the very condition of human grandeur. #ApostolicJourney #Peru #MagnificaHumanitas https://t.co/wOXDtgnSi5
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/wOXDtgnSi5> · <https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/11/13/peru-mondo-unversitario.html>
 
 ## [@shao__meng · 2026-11-14T02:18:47+00:00](<https://x.com/i/status/2121427594260398327>)
 
@@ -184622,31 +185184,14 @@
 
 ## [@yihong0618 · 2026-11-14T05:20:48+00:00](<https://x.com/i/status/2121473399319101492>)
 
-<!-- radar-post {"author":{"handle":"yihong0618","id":"1017648622668795904","name":"yihong0618"},"kind":"repost","post_id":"2121473399319101492","post_url":"https://x.com/i/status/2121473399319101492","posted_at":"2026-11-14T05:20:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nvidia","id":"61559439","name":"NVIDIA"},"kind":"original","links":["http://nvda.ws/2aRtOhE","https://t.co/Dx3IulMoHS","https://t.co/dRPXyAx3lC"],"media":[{"height":640,"id":"765201802132271104","type":"photo","url":"https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5.jpg","width":480},{"height":480,"id":"765201828958973952","type":"photo","url":"https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4.jpg","width":640}],"post_id":"765203652868911104","post_url":"https://x.com/i/status/765203652868911104","posted_at":"2016-08-15T15:09:02+00:00"},"quotes":"https://x.com/i/status/765203652868911104","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"yihong0618","id":"1017648622668795904","name":"yihong0618"},"kind":"repost","post_id":"2121473399319101492","post_url":"https://x.com/i/status/2121473399319101492","posted_at":"2026-11-14T05:20:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/765203652868911104","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 这张照片正好过了 10 年，但 10 年前很少有人想到这张照片里的人和硬件开启了整个时代。
 
-**Quote** · <https://x.com/i/status/765203652868911104>
+**Quote** · <https://x.com/i/status/765203652868911104> · shown elsewhere
 
 **Reposted by** @dotey · repost time unknown
-
-### [@nvidia · 2016-08-15T15:09:02+00:00](<https://x.com/i/status/765203652868911104>) · Quoted by [@yihong0618](<https://x.com/i/status/2121473399319101492>)
-
-<!-- radar-text quote_post.text -->
-> We proudly gave @OpenAI our NVIDIA DGX-1 supercomputer to work on #AI's toughest problems. https://t.co/dRPXyAx3lC https://t.co/Dx3IulMoHS
-
-**Links** · <http://nvda.ws/2aRtOhE> · <https://t.co/Dx3IulMoHS> · <https://t.co/dRPXyAx3lC>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Cp6K_B2VMAAYIr5?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/Cp6LAlyUMAAfVX4?format=jpg&amp;name=orig>)
 
 ## [@hofunghung · 2026-11-14T05:27:12+00:00](<https://x.com/i/status/2121475012393845072>)
 
@@ -184909,9 +185454,59 @@
 
 [Original image](<https://pbs.twimg.com/media/HXFVDtLbsAAnw8x?format=jpg&amp;name=orig>)
 
+## [@MsMelChen · 2026-11-14T13:09:38+00:00](<https://x.com/i/status/2121591388093493690>)
+
+<!-- radar-post {"author":{"handle":"MsMelChen","id":"134976379","name":"Melissa Chen"},"kind":"repost","post_id":"2121591388093493690","post_url":"https://x.com/i/status/2121591388093493690","posted_at":"2026-11-14T13:09:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brianchau57","id":"1265665749076639750","name":"Brian Chau"},"kind":"original","links":["https://t.co/irgIDi7yot"],"media":[{"height":1662,"id":"2121463405781630977","type":"photo","url":"https://pbs.twimg.com/media/HXDzukGawAECjg-.jpg","width":1856}],"post_id":"2121465308368265231","post_url":"https://x.com/i/status/2121465308368265231","posted_at":"2026-11-14T04:48:39+00:00"},"quotes":"https://x.com/i/status/2121465308368265231","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I see a lot of people highlighting this section in the Singapore government's statement to "prove" that the WSJ lied about Singapore investigating Alice Huang as a Chinese intelligence asset.&#32;
+>
+> That is technically correct! The Ministry of Home Affairs has stated that she was never investigated for ESPIONAGE (this is key and I will explain why later).
+>
+> However, don't leave the other part out.&#32;&#32;
+>
+> Singapore *did* investigate Alice Huang and Megaspeed over false declarations related to the purchase of servers and other related matters in Feb 2025.
+>
+> At the time, the Singapore Police Force and Customs launched an independent probe into several companies, including Megaspeed. Alice Huang was examined specifically because of her role as then-CEO, chairperson and a key controller of the firm.&#32;
+>
+> Authorities later found insufficient evidence, noting how unhelpful and unresponsive the US government was when queries were submitted.&#32;
+>
+> So while they didn't have enough evidence that she had committed those offenses, they did conclude she had knowingly provided inaccurate information to police to downplay her role. In other words, she was being so evasive and shady that she received a stern warning and was barred from re-entering Singapore. Local investigations into Megaspeed and six other individuals remain ongoing.
+>
+> Let me explain why this is complicated for Singapore and why even if they were suspicious of her spying activities, they wouldn't announce such an investigation.&#32;
+>
+> The small city-state has to a walk a fine line between protecting its security relationship with Washington without triggering an economic backlash from China that would follow any perception that it has become an instrument of American policy to uphold the global trading order. The Chinese see these trade rules are designed to "contain China's rise."&#32;
+>
+> So Singapore takes this hedging posture not because of a Swiss-like preference for neutrality, but as a matter of risk management imposed by geography and demography. It is right smack in the middle of a region where China is the predominant power, and roughly 70% of its resident population is ethnically Chinese which means some have sentimental ethnic ties that China can inflame as a matter of divide-and-conquer if it wanted to.&#32;
+>
+> The result is a permanent tightrope.
+>
+> Singapore can and does investigate commercial fraud, false declarations, or activities that threaten its hard-won reputation as a clean international business hub. This is framed as protecting the rules-based international order that underpins its own prosperity. What it cannot easily do is pursue investigations that look like hunting for Chinese spies or that appear to enforce Washington’s broader strategic agenda against Beijing.&#32;
+>
+> Such a step would risk economic retaliation from China and domestic political complications among a majority-Chinese population that, while firmly Singaporean, retains cultural and family ties across the strait
+
+**Quote** · <https://x.com/i/status/2121465308368265231>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@brianchau57 · 2026-11-14T04:48:39+00:00](<https://x.com/i/status/2121465308368265231>) · Quoted by [@MsMelChen](<https://x.com/i/status/2121591388093493690>)
+
+<!-- radar-text quote_post.text -->
+> Today's Jensen Update Thread
+>
+> 1. WSJ fabricated statements from the Singapore government https://t.co/irgIDi7yot
+
+**Links** · <https://t.co/irgIDi7yot>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXDzukGawAECjg-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXDzukGawAECjg-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXDzukGawAECjg-?format=jpg&amp;name=orig>)
+
 ## [@jeremiecharris · 2026-11-14T13:12:58+00:00](<https://x.com/i/status/2121592225536589905>)
 
-<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","media":[{"height":448,"id":"2121587976945664000","type":"photo","url":"https://pbs.twimg.com/media/HXFlBj2WAAAQZwg.png","width":1440},{"height":506,"id":"2121588045363183617","type":"photo","url":"https://pbs.twimg.com/media/HXFlFiuWgAElru5.png","width":1412}],"post_id":"2121592225536589905","post_url":"https://x.com/i/status/2121592225536589905","posted_at":"2026-11-14T13:12:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","media":[{"height":448,"id":"2121587976945664000","type":"photo","url":"https://pbs.twimg.com/media/HXFlBj2WAAAQZwg.png","width":1440},{"height":506,"id":"2121588045363183617","type":"photo","url":"https://pbs.twimg.com/media/HXFlFiuWgAElru5.png","width":1412}],"post_id":"2121592225536589905","post_url":"https://x.com/i/status/2121592225536589905","posted_at":"2026-11-14T13:12:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120968650077196567","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > OpenAI has apparently reversed course in just the last 8 weeks. Their plan is no longer to hope that they can automate safety research fast enough to keep up with capabilities.
@@ -184936,7 +185531,7 @@
 >
 > I hope their plan makes sense, whatever it is. I hope they explain why we should trust them this time. I'm not optimistic.
 
-**Quote** · <https://x.com/i/status/2120968650077196567> · shown elsewhere
+**Quote** · <https://x.com/i/status/2120968650077196567> · archived separately
 
 **Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
@@ -185351,6 +185946,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2121244836757970944/vid/avc1/1080x1080/osysuHdbpfvmuAO6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121244836757970944/img/7-VL80HG3chaQtAT.jpg>)
 
+## [@herbiebradley · 2026-11-14T17:28:18+00:00](<https://x.com/i/status/2121656480768106687>)
+
+<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2121656480768106687","post_url":"https://x.com/i/status/2121656480768106687","posted_at":"2026-11-14T17:28:18+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> The memetic market can remain delusional longer than you can stay sane.
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@TomDavidsonX · 2026-11-14T18:01:03+00:00](<https://x.com/i/status/2121664725020983500>)
 
 <!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2121664725020983500","post_url":"https://x.com/i/status/2121664725020983500","posted_at":"2026-11-14T18:01:03+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -185450,6 +186054,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXGuAj7XgAAgqIv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXGuAj7XgAAgqIv.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXGuAj7XgAAgqIv?format=jpg&amp;name=orig>)
+
+## [@Katie_Roof · 2026-11-14T18:19:44+00:00](<https://x.com/i/status/2121669424218513622>)
+
+<!-- radar-post {"author":{"handle":"Katie_Roof","id":"109968678","name":"Katie Roof"},"kind":"repost","post_id":"2121669424218513622","post_url":"https://x.com/i/status/2121669424218513622","posted_at":"2026-11-14T18:19:44+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Your POV is disqualified if you call it Nuh-vidia
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@leothecurious · 2026-11-14T19:03:09+00:00](<https://x.com/i/status/2121680353223979150>)
 
@@ -185786,6 +186399,36 @@
 [![Photo 5](<https://pbs.twimg.com/media/HXH_zIxbgAEIFrb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXH_zIxbgAEIFrb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXH_zIxbgAEIFrb?format=jpg&amp;name=orig>)
+
+## [@tszzl · 2026-11-15T00:49:07+00:00](<https://x.com/i/status/2121767416095216102>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2121767416095216102","post_url":"https://x.com/i/status/2121767416095216102","posted_at":"2026-11-15T00:49:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"xenocosmography","id":"1709393467871461376","name":"Xenocosmography"},"kind":"reply","post_id":"2121468694576660532","post_url":"https://x.com/i/status/2121468694576660532","posted_at":"2026-11-14T05:02:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"MikeAnissimov2","id":"1471442125174759435","name":"Michael Anissimov"},"kind":"quote","post_id":"2121467090255139053","post_url":"https://x.com/i/status/2121467090255139053","posted_at":"2026-11-14T04:55:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xenocosmography","id":"1709393467871461376","name":"Xenocosmography"},"kind":"original","post_id":"2121411837904494612","post_url":"https://x.com/i/status/2121411837904494612","posted_at":"2026-11-14T01:16:10+00:00"},"quotes":"https://x.com/i/status/2121411837904494612"},"reply_to":"https://x.com/i/status/2121467090255139053"},"reply_to":"https://x.com/i/status/2121468694576660532","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @xenocosmography @MikeAnissimov2 do you really think human biology will remain unalterable through the end of the next decade? even accepting your premise, worrying about “dysgenics” in 2026 is like worrying about horse manure flooding the cities in 1915
+
+**Reply to** · <https://x.com/i/status/2121468694576660532>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@xenocosmography · 2026-11-14T05:02:06+00:00](<https://x.com/i/status/2121468694576660532>) · Reply context for [@tszzl](<https://x.com/i/status/2121767416095216102>)
+
+<!-- radar-text reply_post.text -->
+> @MikeAnissimov2 If the 'rationalist community' can't find the vertebral fortitude to admit that cascading into dysgenic ruin is obviously a bad thing, it's hard to understand why anyone should listen to them about anything.
+
+**Reply to** · <https://x.com/i/status/2121467090255139053>
+
+#### [@MikeAnissimov2 · 2026-11-14T04:55:43+00:00](<https://x.com/i/status/2121467090255139053>) · Reply context for [@xenocosmography](<https://x.com/i/status/2121468694576660532>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> This is a legit problem and how the world of caring about dysgenics intersects with caring about alignment. This would be pretty much verboten to mention in the rationalist community.
+
+**Quote** · <https://x.com/i/status/2121411837904494612>
+
+##### [@xenocosmography · 2026-11-14T01:16:10+00:00](<https://x.com/i/status/2121411837904494612>) · Quoted by [@MikeAnissimov2](<https://x.com/i/status/2121467090255139053>)
+
+<!-- radar-text reply_post.reply_post.quote_post.text -->
+> Imagine trying to align SI with human values, when human values are just (objectively) dysgenic collapse. Clown world machinery. ...
 
 ## [@NeelNanda5 · 2026-11-15T00:57:24+00:00](<https://x.com/i/status/2121769503247741117>)
 
@@ -187446,6 +188089,32 @@
 [![Photo 3](<https://pbs.twimg.com/media/HXLO9PzbYAIcug6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXLO9PzbYAIcug6.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXLO9PzbYAIcug6?format=jpg&amp;name=orig>)
+
+## [@aarmlovi · 2026-11-15T15:42:35+00:00](<https://x.com/i/status/2121992265816023356>)
+
+<!-- radar-post {"author":{"handle":"aarmlovi","id":"40189414","name":"Alex Armlovich"},"kind":"repost","post_id":"2121992265816023356","post_url":"https://x.com/i/status/2121992265816023356","posted_at":"2026-11-15T15:42:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SuperBasedInCa","id":"1692341471108898816","name":"🇺🇸SuperBasedInCali🇺🇸"},"kind":"original","links":["https://t.co/EqO8SJFdWv"],"media":[{"duration":148.686,"format":"video/mp4","height":2274,"id":"2121875572842487808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121875572842487808/img/BT1Y1MaHiMB9uWAO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121875572842487808/vid/avc1/1168x2274/JQ_pXtbz01foTBTM.mp4","width":1168}],"post_id":"2121875938543882723","post_url":"https://x.com/i/status/2121875938543882723","posted_at":"2026-11-15T08:00:20+00:00"},"quotes":"https://x.com/i/status/2121875938543882723","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> DC City Council is like "that's still a Waymo crash by the way. We count those"
+
+**Quote** · <https://x.com/i/status/2121875938543882723>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@SuperBasedInCa · 2026-11-15T08:00:20+00:00](<https://x.com/i/status/2121875938543882723>) · Quoted by [@aarmlovi](<https://x.com/i/status/2121992265816023356>)
+
+<!-- radar-text quote_post.text -->
+> Street takeover in the Allapattah neighborhood of Miami ends with kid hitting a Waymo with two girls in it.&#32;
+>
+> This just happened on Tik-Tok live. https://t.co/EqO8SJFdWv
+
+**Links** · <https://t.co/EqO8SJFdWv>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2121875572842487808/img/BT1Y1MaHiMB9uWAO.jpg>)](<https://video.twimg.com/amplify_video/2121875572842487808/vid/avc1/1168x2274/JQ_pXtbz01foTBTM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2121875572842487808/vid/avc1/1168x2274/JQ_pXtbz01foTBTM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121875572842487808/img/BT1Y1MaHiMB9uWAO.jpg>)
 
 ## [@MackenZ_arnold · 2026-11-15T15:57:26+00:00](<https://x.com/i/status/2121996004031390087>)
 
@@ -189551,14 +190220,30 @@
 
 ## [@METR_Evals · 2026-11-16T16:08:00+00:00](<https://x.com/i/status/2122361049114657203>)
 
-<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2122361049114657203","post_url":"https://x.com/i/status/2122361049114657203","posted_at":"2026-11-16T16:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","post_id":"2122361049114657203","post_url":"https://x.com/i/status/2122361049114657203","posted_at":"2026-11-16T16:08:00+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > We have reached an agreement with OpenAI to conduct a limited alignment assessment. This pilot will focus on investigating the alignment properties of OpenAI's largest RL run.
 >
 > We will publish one or more reports to share our findings and transparently describe our process.
 
-**Reposted by** @tszzl, @_NathanCalvin · repost time unknown
+**Reposted by** @tszzl, @_NathanCalvin, @deanwball · repost time unknown
+
+## [@GoodfireAI · 2026-11-16T16:14:32+00:00](<https://x.com/i/status/2122362693730574665>)
+
+<!-- radar-post {"article":{"created_at":"2026-11-16T16:14:32.000Z","id":"2121376386300698625","modified_at":"2026-11-16T16:14:32.000Z","title":"Announcing our collaboration with OpenAI"},"author":{"handle":"GoodfireAI","id":"1818809548037062656","name":"Goodfire"},"kind":"repost","links":["https://t.co/WSZ43iSvZQ","https://x.com/i/article/2121376386300698625"],"post_id":"2122362693730574665","post_url":"https://x.com/i/status/2122362693730574665","posted_at":"2026-11-16T16:14:32+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We’re announcing an embedded assessment with @OpenAI to advance safety and alignment at the frontier. https://t.co/WSZ43iSvZQ
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/WSZ43iSvZQ> · <https://x.com/i/article/2121376386300698625>
+
+**Article** · Announcing our collaboration with OpenAI
+
+<!-- radar-text article.preview_text -->
+> Today, we’re announcing an embedded assessment with OpenAI. Goodfire researchers will embed within OpenAI, using our interpretability platform to monitor training runs, debug undesired behavior, and
 
 ## [@w01fe · 2026-11-16T17:39:57+00:00](<https://x.com/i/status/2122384188624261588>)
 
@@ -191839,6 +192524,25 @@
 
 **Links** · <https://t.co/1vx8Nl5Gf0> · [https://www.nytimes.com/2026/11/17/business/economy/megaspeed-investigation-trump-doj.html?unlocked_article_code=1.RFE.UiKb.GseWK56JVJFI&amp;smid=url-share](<https://www.nytimes.com/2026/11/17/business/economy/megaspeed-investigation-trump-doj.html?unlocked_article_code=1.RFE.UiKb.GseWK56JVJFI&amp;smid=url-share>)
 
+## [@deredleritt3r · 2026-11-17T05:53:50+00:00](<https://x.com/i/status/2122568875803808088>)
+
+<!-- radar-post {"author":{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"},"kind":"repost","post_id":"2122568875803808088","post_url":"https://x.com/i/status/2122568875803808088","posted_at":"2026-11-17T05:53:50+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I've spent much of the day noodling over what Sam Altman meant when he said that OpenAI "could be pushing more towards the RSI spectrum than we are".
+>
+> Would seem to suggest that OpenAI's models can now perform some portion of AI R&amp;D fully autonomously, with no human oversight?
+>
+> Full quote:
+>
+> "Are we developing new models faster than we would without using our technology? Yes.
+>
+> Are we pushing a button and just saying, 'Hey, model, like, design the next version and rapidly self-improve with no human oversight?' Definitely not.
+>
+> We could be pushing more towards the RSI spectrum than we are, but I don’t think we could safely do that."
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@AISafetyMemes · 2026-11-17T06:00:50+00:00](<https://x.com/i/status/2122570639504711835>)
 
 <!-- radar-post {"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"repost","links":["https://t.co/a8rXFmbn6i"],"media":[{"height":1832,"id":"2122570333698064385","type":"photo","url":"https://pbs.twimg.com/media/HXTieP7bAAE-xdQ.jpg","width":1876}],"post_id":"2122570639504711835","post_url":"https://x.com/i/status/2122570639504711835","posted_at":"2026-11-17T06:00:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"original","links":["https://t.co/ArJUCz2yig"],"media":[{"height":708,"id":"2122406797512155136","type":"photo","url":"https://pbs.twimg.com/media/HXRNvMKWIAAFsii.png","width":725}],"post_id":"2122407059979386894","post_url":"https://x.com/i/status/2122407059979386894","posted_at":"2026-11-16T19:10:50+00:00"},"quotes":"https://x.com/i/status/2122407059979386894","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -192744,6 +193448,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2122295474065436672/vid/avc1/1920x1080/SbqJ0_dgMMScRt-K.mp4>) · [Cover](<https://pbs.twimg.com/media/HXPovSUXwAEmPMd.jpg>)
 
+## [@gdb · 2026-11-17T17:16:48+00:00](<https://x.com/i/status/2122740752556216515>)
+
+<!-- radar-post {"author":{"handle":"gdb","id":"162124540","name":"Greg Brockman"},"kind":"repost","link_card":{"title":"Strengthening NATO and allied cyber defenses with AI","url":"https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/"},"links":["https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/","https://t.co/0E3N2u9E5r"],"post_id":"2122740752556216515","post_url":"https://x.com/i/status/2122740752556216515","posted_at":"2026-11-17T17:16:48+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> OpenAI Daybreak for defending NATO and allied networks: https://t.co/0E3N2u9E5r
+
+**Reposted by** @deanwball · repost time unknown
+
+**Strengthening NATO and allied cyber defenses with AI**
+
+<!-- radar-text link_card.description -->
+> How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.
+
+**Links** · <https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/> · <https://t.co/0E3N2u9E5r>
+
 ## [@GoodfireAI · 2026-11-17T17:24:52+00:00](<https://x.com/i/status/2122742780657389940>)
 
 <!-- radar-post {"author":{"handle":"GoodfireAI","id":"1818809548037062656","name":"Goodfire"},"kind":"repost","media":[{"duration":8,"format":"video/mp4","height":1080,"id":"2122742757701951488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122742757701951488/img/x4n8dHyDLT2x-o6p.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122742757701951488/vid/avc1/1920x1080/eNClP8MFDbbCDIwn.mp4","width":1920}],"post_id":"2122742780657389940","post_url":"https://x.com/i/status/2122742780657389940","posted_at":"2026-11-17T17:24:52+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -192919,6 +193639,21 @@
 **Quote** · <https://x.com/i/status/2122726005219737649> · archived separately
 
 **Reposted by** @v_brigade · repost time unknown
+
+## [@aug5thmusic · 2026-11-17T19:03:47+00:00](<https://x.com/i/status/2122767673570607401>)
+
+<!-- radar-post {"author":{"handle":"aug5thmusic","id":"1689660534923415552","name":"Auggie"},"kind":"repost","media":[{"duration":50.784,"format":"video/mp4","height":1080,"id":"2122762415117156352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122762415117156352/img/wcYoRsEXd_kCS8a0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122762415117156352/vid/avc1/1920x1080/Vjx8MijDPMckKod_.mp4","width":1920}],"post_id":"2122767673570607401","post_url":"https://x.com/i/status/2122767673570607401","posted_at":"2026-11-17T19:03:47+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> GPT-6.2 Astra on the Bach Benchmark. First time seeing an escape tone (m. 9). The non-chord tones in measures 13 and 15 are also new; both are 4-3 suspensions, but the first is handled somewhat inexpertly, as it conflicts with the tenor. The latter is better handled and more interesting, because not only is it a 4-3 suspension (which we’ve never seen on this benchmark before), but an ornamented one. This seems like a significant development. LLMs have mastered the basics of music and are now introducing new layers of complexity.
+
+**Reposted by** @deanwball · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2122762415117156352/img/wcYoRsEXd_kCS8a0.jpg>)](<https://video.twimg.com/amplify_video/2122762415117156352/vid/avc1/1920x1080/Vjx8MijDPMckKod_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2122762415117156352/vid/avc1/1920x1080/Vjx8MijDPMckKod_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122762415117156352/img/wcYoRsEXd_kCS8a0.jpg>)
 
 ## [@alxndrdavies · 2026-11-17T19:05:35+00:00](<https://x.com/i/status/2122768126592856535>)
 
@@ -193525,6 +194260,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2122751664776200192/vid/avc1/1920x1080/XWoaV8ZBmDOL0Yz3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122751664776200192/img/da9leN2bVOev4a8Q.jpg>)
 
+## [@gdb · 2026-11-17T22:29:50+00:00](<https://x.com/i/status/2122819528858161322>)
+
+<!-- radar-post {"author":{"handle":"gdb","id":"162124540","name":"Greg Brockman"},"kind":"repost","link_card":{"title":"A.I. Helps Find Major Security Bug in Java, a Software Platform Vital to the Internet","url":"https://www.nytimes.com/2026/11/17/us/politics/ai-security-bug-java.html"},"links":["https://t.co/DtMftfZTp7","https://www.nytimes.com/2026/11/17/us/politics/ai-security-bug-java.html"],"post_id":"2122819528858161322","post_url":"https://x.com/i/status/2122819528858161322","posted_at":"2026-11-17T22:29:50+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> GPT-6 Cyber for helping further secure the internet, with a major security flaw in Java found by Calif, as part of our Patch the Planet initiative:   https://t.co/DtMftfZTp7
+
+**Reposted by** @deanwball · repost time unknown
+
+**A.I. Helps Find Major Security Bug in Java, a Software Platform Vital to the Internet**
+
+<!-- radar-text link_card.description -->
+> The discovery by security company Calif shows A.I.’s ability to find gaping security holes in popular software. The Java flaw pointed to vulnerabilities in systems used by nearly all Fortune 500...
+
+**Links** · <https://t.co/DtMftfZTp7> · <https://www.nytimes.com/2026/11/17/us/politics/ai-security-bug-java.html>
+
 ## [@GregHBurnham · 2026-11-17T22:30:02+00:00](<https://x.com/i/status/2122819580821225543>)
 
 <!-- radar-post {"author":{"handle":"GregHBurnham","id":"713802420107800576","name":"Greg Burnham"},"kind":"repost","links":["https://t.co/l5Nr2Nv4H6"],"media":[{"height":1227,"id":"2122819577453199360","type":"photo","url":"https://pbs.twimg.com/media/HXXFKJRXwAAsEJv.jpg","width":1206}],"post_id":"2122819580821225543","post_url":"https://x.com/i/status/2122819580821225543","posted_at":"2026-11-17T22:30:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"original","media":[{"alt_text":"Bar chart of average scores on Epoch Automation Reports tasks. Claude Fable 5.2 leads at about 82%, followed by Claude Opus 5.5, Gemini 4 Argon, GPT-6.2 Astra, Claude Fable 5.1, and GPT-6 Astra. No model reaches 100%, the standard expected of Epoch employees.","height":1500,"id":"2122808108749897728","type":"photo","url":"https://pbs.twimg.com/media/HXW6ulBbQAAItqo.png","width":1200}],"post_id":"2122808111849488867","post_url":"https://x.com/i/status/2122808111849488867","posted_at":"2026-11-17T21:44:28+00:00"},"quotes":"https://x.com/i/status/2122808111849488867","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -193674,6 +194425,35 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXXbqLdagAA2o5M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXXbqLdagAA2o5M.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXXbqLdagAA2o5M?format=jpg&amp;name=orig>)
+
+## [@tszzl · 2026-11-18T00:24:37+00:00](<https://x.com/i/status/2122848417168891942>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2122848417168891942","post_url":"https://x.com/i/status/2122848417168891942","posted_at":"2026-11-18T00:24:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PatrickToulme","id":"2004705309139374080","name":"Patrick C Toulme"},"kind":"quote","post_id":"2122797829542309972","post_url":"https://x.com/i/status/2122797829542309972","posted_at":"2026-11-17T21:03:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"hakmgpt","id":"1840275310333267968","name":"Hakm"},"kind":"original","post_id":"2122582222104412416","post_url":"https://x.com/i/status/2122582222104412416","posted_at":"2026-11-17T06:46:52+00:00"},"quotes":"https://x.com/i/status/2122582222104412416"},"quotes":"https://x.com/i/status/2122797829542309972","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> very happy for a diversity of mental lineages in machine intelligence. people claim open source adds diversity, but in practice they are just linear combinations of Claude and GPT mind styles
+
+**Quote** · <https://x.com/i/status/2122797829542309972>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@PatrickToulme · 2026-11-17T21:03:36+00:00](<https://x.com/i/status/2122797829542309972>) · Quoted by [@tszzl](<https://x.com/i/status/2122848417168891942>)
+
+<!-- radar-text quote_post.text -->
+> You will notice that Gemini Carbon thinks differently than Claude and GPT. It often comes up with entirely different but more clever solutions than competitor models.&#32;
+>
+> This is precisely because we never distilled other models. Distilling other models creates a poor imitation rather than unique intelligence.
+
+**Quote** · <https://x.com/i/status/2122582222104412416>
+
+#### [@hakmgpt · 2026-11-17T06:46:52+00:00](<https://x.com/i/status/2122582222104412416>) · Quoted by [@PatrickToulme](<https://x.com/i/status/2122797829542309972>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Google has proven that when you’re months or even a year behind, the solution isn’t to distill models.
+>
+> and they proved that good research takes time
+>
+> and I have high hopes for SSI as well :)
 
 ## [@Acyn · 2026-11-18T00:24:44+00:00](<https://x.com/i/status/2122848446797521402>)
 
@@ -194307,6 +195087,30 @@
 > &#96;&#96;&#96;
 
 **Article links** · <https://github.com/parallel-web/parallel-search-evals> · <https://github.com/parallel-web/parallel-search-evals/issues> · <https://parallel.ai/blog/how-to-eval-web-search> · <https://parallel.ai/blog/parallel-search-eval-harness> · <https://parallel.ai/leaderboard>
+
+## [@chooi_jeq · 2026-11-18T03:25:29+00:00](<https://x.com/i/status/2122893932778737840>)
+
+<!-- radar-post {"author":{"handle":"chooi_jeq","id":"1472967441533706244","name":"Jay Chooi"},"kind":"repost","post_id":"2122893932778737840","post_url":"https://x.com/i/status/2122893932778737840","posted_at":"2026-11-18T03:25:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robocurve","id":"2072443693165166592","name":"Robocurve"},"kind":"original","links":["https://t.co/rW5VqLdRsb"],"media":[{"duration":10,"format":"video/mp4","height":1080,"id":"2122893044001423360","thumbnail_url":"https://pbs.twimg.com/media/HXYIdzhaYAAOsXm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122893044001423360/vid/avc1/1920x1080/EaLPRbXa3URIZJbu.mp4","width":1920}],"post_id":"2122893512140279810","post_url":"https://x.com/i/status/2122893512140279810","posted_at":"2026-11-18T03:23:49+00:00"},"quotes":"https://x.com/i/status/2122893512140279810","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> The best model in robotics capability is now an LLM.
+
+**Quote** · <https://x.com/i/status/2122893512140279810>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@robocurve · 2026-11-18T03:23:49+00:00](<https://x.com/i/status/2122893512140279810>) · Quoted by [@chooi_jeq](<https://x.com/i/status/2122893932778737840>)
+
+<!-- radar-text quote_post.text -->
+> GPT-6.2 Astra is the highest scoring model on RoboDojo-RC Tier 1, a benchmark of real robot tasks. It beats Dream-1, the best robotics model we've tested. https://t.co/rW5VqLdRsb
+
+**Links** · <https://t.co/rW5VqLdRsb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HXYIdzhaYAAOsXm?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2122893044001423360/vid/avc1/1920x1080/EaLPRbXa3URIZJbu.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2122893044001423360/vid/avc1/1920x1080/EaLPRbXa3URIZJbu.mp4>) · [Cover](<https://pbs.twimg.com/media/HXYIdzhaYAAOsXm.jpg>)
 
 ## [@Khalid_Ramizy · 2026-11-18T03:44:53+00:00](<https://x.com/i/status/2122898815577473489>)
 
@@ -196143,6 +196947,38 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2123120491275636736/pu/vid/avc1/1280x720/vsA-zpMTIeh2WXWs.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2123120491275636736/pu/img/mK-lqBdUi6aGQn8a.jpg>)
 
+## [@tracewoodgrains · 2026-11-18T18:30:20+00:00](<https://x.com/i/status/2123121645846163825>)
+
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/Nhz5yGsE7q"],"media":[{"height":756,"id":"2123121643639971840","type":"photo","url":"https://pbs.twimg.com/media/HXbX4tgaoAAcsuv.jpg","width":1170}],"post_id":"2123121645846163825","post_url":"https://x.com/i/status/2123121645846163825","posted_at":"2026-11-18T18:30:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"original","links":["https://t.co/DHjIwF4D3s"],"media":[{"height":828,"id":"2123117188693512192","type":"photo","url":"https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg","width":1320}],"post_id":"2123117192254468216","post_url":"https://x.com/i/status/2123117192254468216","posted_at":"2026-11-18T18:12:38+00:00"},"quotes":"https://x.com/i/status/2123117192254468216","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I stand with Dean Ball. https://t.co/Nhz5yGsE7q
+
+**Quote** · <https://x.com/i/status/2123117192254468216>
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/Nhz5yGsE7q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXbX4tgaoAAcsuv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXbX4tgaoAAcsuv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXbX4tgaoAAcsuv?format=jpg&amp;name=orig>)
+
+### [@deanwball · 2026-11-18T18:12:38+00:00](<https://x.com/i/status/2123117192254468216>) · Quoted by [@tracewoodgrains](<https://x.com/i/status/2123121645846163825>)
+
+<!-- radar-text quote_post.text -->
+> There is a common belief in the AI field—that advanced AI means the inevitable forfeiture of human primacy in the world. Even many who disfavor that future believe it is likely. I call this the silent consensus, and it must not be allowed to remain silent any longer. https://t.co/DHjIwF4D3s
+
+**Links** · <https://t.co/DHjIwF4D3s>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi?format=jpg&amp;name=orig>)
+
 ## [@Osint613 · 2026-11-18T18:39:45+00:00](<https://x.com/i/status/2123124014948217058>)
 
 <!-- radar-post {"author":{"handle":"Osint613","id":"1212783083272855552","name":"Open Source Intel"},"kind":"repost","links":["https://t.co/0EybENo8lm"],"media":[{"duration":46.229,"format":"video/mp4","height":720,"id":"2123123927111049216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123123927111049216/img/5oYZWzuIuSXKK37b.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123123927111049216/vid/avc1/1370x720/nAhOIU8ZdkGrvOgU.mp4","width":1370}],"post_id":"2123124014948217058","post_url":"https://x.com/i/status/2123124014948217058","posted_at":"2026-11-18T18:39:45+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -196507,12 +197343,12 @@
 
 ## [@w01fe · 2026-11-18T19:32:22+00:00](<https://x.com/i/status/2123137255820623999>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/7fD3mvwRhc"],"media":[{"height":816,"id":"2123137061842497536","type":"photo","url":"https://pbs.twimg.com/media/HXbl6KyWsAAZMWC.png","width":1412}],"post_id":"2123137255820623999","post_url":"https://x.com/i/status/2123137255820623999","posted_at":"2026-11-18T19:32:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"original","links":["https://t.co/DHjIwF4D3s"],"media":[{"height":828,"id":"2123117188693512192","type":"photo","url":"https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg","width":1320}],"post_id":"2123117192254468216","post_url":"https://x.com/i/status/2123117192254468216","posted_at":"2026-11-18T18:12:38+00:00"},"quotes":"https://x.com/i/status/2123117192254468216","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/7fD3mvwRhc"],"media":[{"height":816,"id":"2123137061842497536","type":"photo","url":"https://pbs.twimg.com/media/HXbl6KyWsAAZMWC.png","width":1412}],"post_id":"2123137255820623999","post_url":"https://x.com/i/status/2123137255820623999","posted_at":"2026-11-18T19:32:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123117192254468216","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > great essay, i want my kids to live in a world where humans are in control https://t.co/7fD3mvwRhc
 
-**Quote** · <https://x.com/i/status/2123117192254468216>
+**Quote** · <https://x.com/i/status/2123117192254468216> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -196523,19 +197359,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXbl6KyWsAAZMWC?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HXbl6KyWsAAZMWC.png>)
 
 [Original image](<https://pbs.twimg.com/media/HXbl6KyWsAAZMWC?format=png&amp;name=orig>)
-
-### [@deanwball · 2026-11-18T18:12:38+00:00](<https://x.com/i/status/2123117192254468216>) · Quoted by [@w01fe](<https://x.com/i/status/2123137255820623999>)
-
-<!-- radar-text quote_post.text -->
-> There is a common belief in the AI field—that advanced AI means the inevitable forfeiture of human primacy in the world. Even many who disfavor that future believe it is likely. I call this the silent consensus, and it must not be allowed to remain silent any longer. https://t.co/DHjIwF4D3s
-
-**Links** · <https://t.co/DHjIwF4D3s>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HXbT1ZiaUAAwSoi?format=jpg&amp;name=orig>)
 
 ## [@ramez · 2026-11-18T19:39:20+00:00](<https://x.com/i/status/2123139009107091689>)
 
@@ -196602,6 +197425,34 @@
 > $AMZN
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@kaicathyc · 2026-11-18T20:07:29+00:00](<https://x.com/i/status/2123146093366333850>)
+
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","link_card":{"title":"Managing frontier AI risk: From training to deployment","url":"https://openai.com/index/managing-frontier-ai-risk/"},"links":["https://openai.com/index/managing-frontier-ai-risk/","https://t.co/87zeS2zI8L"],"post_id":"2123146093366333850","post_url":"https://x.com/i/status/2123146093366333850","posted_at":"2026-11-18T20:07:29+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> A lot has happened in the past couple months, to say the least.
+>
+> Today we are sharing a recap of what it takes to move a frontier model from training to internal use to public release. As model capabilities rise, so do the safety and alignment standards required to move forward to the next stage.
+>
+> To meet these standards, we rely on four layers of protection:
+> 1. Model alignment: train models to reliably act as intended and respect human oversight.
+> 2. Security and sandboxing: restrict what models can access and affect.
+> 3. Blocking safeguards: stop harmful or unauthorized actions before they happen.
+> 4. Monitoring and response: detect concerning behavior and intervene.
+>
+> The post brings together efforts from across the company, with links to recent research, technical work, and incident reports we’ve published. This is the baseline operational discipline we owe people as we continue training and deploying models - necessary work, but not a solution to alignment in the limit. There’s a lot more to do, and will continue keeping you informed as the thinking and work evolves. 🏗️
+>
+> https://t.co/87zeS2zI8L
+
+**Reposted by** @deanwball · repost time unknown
+
+**Managing frontier AI risk: From training to deployment**
+
+<!-- radar-text link_card.description -->
+> OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.
+
+**Links** · <https://openai.com/index/managing-frontier-ai-risk/> · <https://t.co/87zeS2zI8L>
 
 ## [@FournesMaxime · 2026-11-18T20:09:58+00:00](<https://x.com/i/status/2123146719663714814>)
 
@@ -196671,6 +197522,24 @@
 [![Photo 1](<https://pbs.twimg.com/media/HXbnr0sa0AA588u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXbnr0sa0AA588u.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXbnr0sa0AA588u?format=jpg&amp;name=orig>)
+
+## [@SaladBarFan · 2026-11-18T20:22:21+00:00](<https://x.com/i/status/2123149832835727384>)
+
+<!-- radar-post {"author":{"handle":"SaladBarFan","id":"1547650133218643969","name":"RE-OPEN THE SIZZLERS"},"kind":"repost","post_id":"2123149832835727384","post_url":"https://x.com/i/status/2123149832835727384","posted_at":"2026-11-18T20:22:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"woke8yearold","id":"2598183050","name":"Aleph"},"kind":"original","post_id":"2122803717216878875","post_url":"https://x.com/i/status/2122803717216878875","posted_at":"2026-11-17T21:27:00+00:00"},"quotes":"https://x.com/i/status/2122803717216878875","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Super intelligence: “you need to build more housing in the Bay Area”
+>
+> Humans: “no”
+
+**Quote** · <https://x.com/i/status/2122803717216878875>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@woke8yearold · 2026-11-17T21:27:00+00:00](<https://x.com/i/status/2122803717216878875>) · Quoted by [@SaladBarFan](<https://x.com/i/status/2123149832835727384>)
+
+<!-- radar-text quote_post.text -->
+> Why do economists think you could intent super intelligence and economic growth would still only be limited to at most 10% a year? It seems very stupid but many smart economists believe it
 
 ## [@uzpg_ · 2026-11-18T20:25:31+00:00](<https://x.com/i/status/2123150633805267024>)
 
@@ -197129,6 +197998,21 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2122750542531403777/img/G1Tsq01I3sjNyxji.jpg>)](<https://video.twimg.com/amplify_video/2122750542531403777/vid/avc1/1920x1080/vBIpoWlnGjUoGlCP.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2122750542531403777/vid/avc1/1920x1080/vBIpoWlnGjUoGlCP.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122750542531403777/img/G1Tsq01I3sjNyxji.jpg>)
+
+## [@kliu128 · 2026-11-18T23:18:55+00:00](<https://x.com/i/status/2123194269943185621>)
+
+<!-- radar-post {"author":{"handle":"kliu128","id":"761262431075172352","name":"Kevin Liu"},"kind":"repost","post_id":"2123194269943185621","post_url":"https://x.com/i/status/2123194269943185621","posted_at":"2026-11-18T23:18:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123191365983248653","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Today we're releasing an update on research acceleration at OpenAI.
+>
+> I believe transparency around indicators of recursive self-improvement is essential to inform the public discussion on pacing model capabilities and the technical and governance challenges that will come as AI improves.
+>
+> Some highlights:
+
+**Quote** · <https://x.com/i/status/2123191365983248653> · archived separately
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@humford · 2026-11-18T23:23:06+00:00](<https://x.com/i/status/2123195322738639176>)
 
@@ -198434,27 +199318,31 @@
 
 **Reposted by** @ElliotChen · repost time unknown
 
+## [@bayeslord · 2026-11-19T05:40:59+00:00](<https://x.com/i/status/2123290419932856699>)
+
+<!-- radar-post {"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","post_id":"2123290419932856699","post_url":"https://x.com/i/status/2123290419932856699","posted_at":"2026-11-19T05:40:59+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> “Agents can’t be tools”: psyop
+>
+> “AI that’s smarter than all humans is necessarily a new and competing species”: psyop
+>
+> “When something is the smartest thing it automatically achieves the highest fitness in the evolutionary landscape”: psyop
+>
+> Reject Bay Area Metaphysics
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@balesni · 2026-11-19T05:45:52+00:00](<https://x.com/i/status/2123291647593386054>)
 
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2123291647593386054","post_url":"https://x.com/i/status/2123291647593386054","posted_at":"2026-11-19T05:45:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kliu128","id":"761262431075172352","name":"Kevin Liu"},"kind":"quote","post_id":"2123194269943185621","post_url":"https://x.com/i/status/2123194269943185621","posted_at":"2026-11-18T23:18:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123191365983248653"},"reply_to":"https://x.com/i/status/2123194269943185621","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2123291647593386054","post_url":"https://x.com/i/status/2123291647593386054","posted_at":"2026-11-19T05:45:52+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123194269943185621","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > @kliu128 would love to see a version of the OECI plot with internal model release dates instead of public ones. for anthropic/metr, this seemed to matter significantly. sorry if i missed it!
 
-**Reply to** · <https://x.com/i/status/2123194269943185621>
+**Reply to** · <https://x.com/i/status/2123194269943185621> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-### [@kliu128 · 2026-11-18T23:18:55+00:00](<https://x.com/i/status/2123194269943185621>) · Reply context for [@balesni](<https://x.com/i/status/2123291647593386054>)
-
-<!-- radar-text reply_post.text -->
-> Today we're releasing an update on research acceleration at OpenAI.
->
-> I believe transparency around indicators of recursive self-improvement is essential to inform the public discussion on pacing model capabilities and the technical and governance challenges that will come as AI improves.
->
-> Some highlights:
-
-**Quote** · <https://x.com/i/status/2123191365983248653> · archived separately
 
 ## [@KatjaGrace · 2026-11-19T05:47:29+00:00](<https://x.com/i/status/2123292054637908236>)
 
@@ -198778,6 +199666,27 @@
 **Quote** · <https://x.com/i/status/2123112668831563907> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@willsolfiac · 2026-11-19T08:27:39+00:00](<https://x.com/i/status/2123332361987199221>)
+
+<!-- radar-post {"author":{"handle":"willsolfiac","id":"995608961285009408","name":"Will Solfiac"},"kind":"repost","post_id":"2123332361987199221","post_url":"https://x.com/i/status/2123332361987199221","posted_at":"2026-11-19T08:27:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"captgouda24","id":"1022920763865812992","name":"Nicholas Decker"},"kind":"quote","links":["https://nicholasdecker.substack.com/p/the-silent-consensus","https://t.co/PMeJEc5dhA"],"post_id":"2123287745552609582","post_url":"https://x.com/i/status/2123287745552609582","posted_at":"2026-11-19T05:30:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2123117192254468216"},"quotes":"https://x.com/i/status/2123287745552609582","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> This reads as if we're stuck in some static, Malthusian, pre-industrial revolution world of grinding poverty, where AI is the only chance to escape it. But we are already making fast progress on improving humanity's material condition. Globally, most of this progress has been made in the last 50 years, and is not slowing down. There's no requirement to have superintelligent, uncontrolled, disempowering AI in order to keep this process going. The risk/reward analysis is completely wrong.
+
+**Quote** · <https://x.com/i/status/2123287745552609582>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@captgouda24 · 2026-11-19T05:30:21+00:00](<https://x.com/i/status/2123287745552609582>) · Quoted by [@willsolfiac](<https://x.com/i/status/2123332361987199221>)
+
+<!-- radar-text quote_post.text -->
+> I consider the remarks by Mr. Ball to be the most conceited natterings imaginable, obnoxiously parochial, and if actually practiced, monstrous.&#32;
+> https://t.co/PMeJEc5dhA
+
+**Quote** · <https://x.com/i/status/2123117192254468216> · shown elsewhere
+
+**Links** · <https://nicholasdecker.substack.com/p/the-silent-consensus> · <https://t.co/PMeJEc5dhA>
 
 ## [@shao__meng · 2026-11-19T09:19:53+00:00](<https://x.com/i/status/2123345506197995642>)
 
@@ -199467,6 +200376,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2123415588064141312/vid/avc1/1920x1080/X8TKOAA-iTXUOFng.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123415588064141312/img/Yq6sV_7-3GdptGib.jpg>)
 
+## [@scaling01 · 2026-11-19T17:36:11+00:00](<https://x.com/i/status/2123470406581711181>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2123470406581711181","post_url":"https://x.com/i/status/2123470406581711181","posted_at":"2026-11-19T17:36:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> it's going to be so fun when the market finally prices in RSI
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@denny_zhou · 2026-11-19T17:36:19+00:00](<https://x.com/i/status/2123470437351105013>)
 
 <!-- radar-post {"author":{"handle":"denny_zhou","id":"1651242848","name":"Denny Zhou"},"kind":"repost","post_id":"2123470437351105013","post_url":"https://x.com/i/status/2123470437351105013","posted_at":"2026-11-19T17:36:19+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -199965,6 +200883,26 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@CedricWhitney · 2026-11-19T20:02:46+00:00](<https://x.com/i/status/2123507295556649115>)
+
+<!-- radar-post {"author":{"handle":"CedricWhitney","id":"96060474","name":"cedric"},"kind":"repost","link_card":{"title":"Research Program Manager, Frontier Assurance","url":"https://t.co/87gN9Rcq02"},"links":["https://openai.com/careers/research-program-manager-frontier-assurance-san-francisco/","https://t.co/87gN9Rcq02","https://t.co/a3LoRuSmJU"],"post_id":"2123507295556649115","post_url":"https://x.com/i/status/2123507295556649115","posted_at":"2026-11-19T20:02:46+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> please please please come work with me: https://t.co/a3LoRuSmJU
+>
+> our team of (3) helps define, drive and operationalize so many of the hot button topics - embedded evaluators? check! misalignment incidents and reporting? check! 3p/government testing and frameworks? check! how these things interact with policy initiatives? check!
+>
+> @_lamaahmad is a hero and me and serena are at least pleasant to work with, and our stable of dedicated daily collaborators from @fouadmatin @EstherTetruas @j_nitishinskaya @kaicathyc @Eric_Wallace_ @dkaushik96 @MicahCarroll @Marcus_J_W @davideoks @kevin_klyman is also an all-timer crew
+
+**Reposted by** @deanwball · repost time unknown
+
+**Research Program Manager, Frontier Assurance**
+
+<!-- radar-text link_card.description -->
+> Safety Systems · San Francisco · FullTime
+
+**Links** · <https://openai.com/careers/research-program-manager-frontier-assurance-san-francisco/> · <https://t.co/87gN9Rcq02> · <https://t.co/a3LoRuSmJU>
+
 ## [@Jsevillamol · 2026-11-19T20:05:03+00:00](<https://x.com/i/status/2123507867630330195>)
 
 <!-- radar-post {"author":{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},"kind":"repost","post_id":"2123507867630330195","post_url":"https://x.com/i/status/2123507867630330195","posted_at":"2026-11-19T20:05:03+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -200029,6 +200967,36 @@
 
 <!-- radar-text reply_post.reply_post.quote_post.quote_post.text -->
 > It's pretty funny right now has AI has turned into a financing story, and Silicon Valley doesn't understand finance, and the stock market has become an AI story, and Wall Street doesn't really understand tech.
+
+## [@patio11 · 2026-11-19T20:31:42+00:00](<https://x.com/i/status/2123514575278801166>)
+
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","post_id":"2123514575278801166","post_url":"https://x.com/i/status/2123514575278801166","posted_at":"2026-11-19T20:31:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"reply","post_id":"2123514158327214122","post_url":"https://x.com/i/status/2123514158327214122","posted_at":"2026-11-19T20:30:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2123513609468973170"},"reply_to":"https://x.com/i/status/2123514158327214122","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @DKThomp DC: You are doing weird financial engineering again.
+> NYC: We are.
+> DC: This is shades of 2008 all over again.
+> NYC: Are you about to say CDO squared.
+> DC: This is like a CDO squared.
+> NYC: Have you considered that some of us know more about this topic than a single page of one book.
+
+**Reply to** · <https://x.com/i/status/2123514158327214122>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@patio11 · 2026-11-19T20:30:02+00:00](<https://x.com/i/status/2123514158327214122>) · Reply context for [@patio11](<https://x.com/i/status/2123514575278801166>)
+
+<!-- radar-text reply_post.text -->
+> @DKThomp DC: Why are you funding this massive speculative buildout?
+> NYC: Pencils.
+> DC: These are like Manhattan Project levels.
+> NYC: Higher, actually.
+> DC: HOW IN THE #%*(#% does that pencil.
+> NYC: Have you seen the revenue growth chart.
+> DC: Must be fake.
+> NYC: Rev relatively hard to fake.
+
+**Reply to** · <https://x.com/i/status/2123513609468973170> · archived separately
 
 ## [@GrapheneOS · 2026-11-19T20:40:21+00:00](<https://x.com/i/status/2123516752458141872>)
 
@@ -200116,6 +201084,15 @@
 > 이란,러우전쟁이라도 끝난다는 소식 나오길.
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@dave_brown24 · 2026-11-19T21:07:09+00:00](<https://x.com/i/status/2123523495221162472>)
+
+<!-- radar-post {"author":{"handle":"dave_brown24","id":"2848493051","name":"Dave Brown"},"kind":"repost","post_id":"2123523495221162472","post_url":"https://x.com/i/status/2123523495221162472","posted_at":"2026-11-19T21:07:09+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> In the new Grand Theft Auto they do away with the National Defense Authorization Act and just handle everything through appropriations
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@gmdkxh · 2026-11-19T21:13:01+00:00](<https://x.com/i/status/2123524973017088178>)
 
@@ -200386,6 +201363,37 @@
 > If even Jensen cannot protect himself against the "spy" accusations, how would any Chinese American be safe from this? If Jensen is black or white, he wouldn't need to resign.&#32;
 >
 > Chinese Americans, what should we do to ensure this trend doesn't continue?
+
+## [@hamandcheese · 2026-11-19T23:56:42+00:00](<https://x.com/i/status/2123566167260369050>)
+
+<!-- radar-post {"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"repost","post_id":"2123566167260369050","post_url":"https://x.com/i/status/2123566167260369050","posted_at":"2026-11-19T23:56:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RichardHanania","id":"1041044330092195840","name":"Richard Hanania"},"kind":"original","link_card":{"title":"The Anthropic IPO - Marginal REVOLUTION","url":"https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html"},"links":["https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html","https://t.co/TeS0wYRIk4"],"post_id":"2123532138557661474","post_url":"https://x.com/i/status/2123532138557661474","posted_at":"2026-11-19T21:41:29+00:00"},"quotes":"https://x.com/i/status/2123532138557661474","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> The huge gulf between smart people's expectations and how soon we'll find out who's right is one of my favorite things about the present moment. It's like the build-up to a series finale.
+
+**Quote** · <https://x.com/i/status/2123532138557661474>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@RichardHanania · 2026-11-19T21:41:29+00:00](<https://x.com/i/status/2123532138557661474>) · Quoted by [@hamandcheese](<https://x.com/i/status/2123566167260369050>)
+
+<!-- radar-text quote_post.text -->
+> Tyler on the Anthropic IPO.
+>
+> It seems like positions are hardening on both sides.
+>
+> In the last few months, those who think AI is about to change everything have been growing stronger in their opinions.
+>
+> But so have those of us who think they're wrong.
+>
+> We'll soon find out who is right. https://t.co/TeS0wYRIk4
+
+**The Anthropic IPO - Marginal REVOLUTION**
+
+<!-- radar-text quote_post.link_card.description -->
+> In general I am bullish on the commercial prospects of AI companies, including Anthropic (do note I am on the Advisory Board, though with zero governance role and zero access to internal informatio...
+
+**Links** · <https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html> · <https://t.co/TeS0wYRIk4>
 
 ## [@sliccardo · 2026-11-20T00:24:11+00:00](<https://x.com/i/status/2123573082749370537>)
 
@@ -285176,6 +286184,17 @@
 > Email voting, AI risk insurance, gold coin security fraud and some more Jensen affairs.
 
 **Links** · <https://t.co/HIDpbgmKJ8> · <https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts>
+
+## [@MarkWarner · 2026-12-16T20:28:32+00:00](<https://x.com/i/status/2133298252325761507>)
+
+<!-- radar-post {"author":{"handle":"MarkWarner","id":"7429102","name":"Mark Warner"},"kind":"repost","post_id":"2133298252325761507","post_url":"https://x.com/i/status/2133298252325761507","posted_at":"2026-12-16T20:28:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> When I take the gavel on the Intelligence Committee next year, I’m planning an AI sprint ­– 60 days of rigorous hearings, briefings, and working with experts to craft actual AI guardrails.
+> &#32;
+> Congress isn’t moving fast enough. It’s time to change that.
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@RuneKvist · 2026-12-16T20:44:56+00:00](<https://x.com/i/status/2133302380234207601>)
 
