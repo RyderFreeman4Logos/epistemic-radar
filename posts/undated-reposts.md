@@ -275263,6 +275263,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132806725178642432/vid/avc1/1920x1080/cFZGpnh4MGgnf1td.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132806725178642432/img/fE38rBf1Zx3-r8h-.jpg>)
 
+## [@wshuyi · 2026-12-15T12:31:25+00:00](<https://x.com/i/status/2132815793645834405>)
+
+<!-- radar-post {"author":{"handle":"wshuyi","id":"20567308","name":"Wang Shuyi"},"kind":"repost","links":["https://t.co/n9V2SedtRo"],"media":[{"duration":456.666,"format":"video/mp4","height":1080,"id":"2132813176463044608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132813176463044608/img/1qwax8_4MnraI6P5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4","width":1920}],"post_id":"2132815793645834405","post_url":"https://x.com/i/status/2132815793645834405","posted_at":"2026-12-15T12:31:25+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 我让 AI 给马志明、杨少华的《地理图》配动画，差点儿把包袱给抢了。地图上的光点得跟着地名跑，可有一块招牌，早亮一秒都不行。您先听一遍贯口，咱们再把画面拆开，看看动画怎么给相声捧哏。 https://t.co/n9V2SedtRo
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/n9V2SedtRo>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132813176463044608/img/1qwax8_4MnraI6P5.jpg>)](<https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132813176463044608/img/1qwax8_4MnraI6P5.jpg>)
+
 ## [@PODChinaSeattle · 2026-12-15T13:32:17+00:00](<https://x.com/i/status/2132831110526644492>)
 
 <!-- radar-post {"author":{"handle":"PODChinaSeattle","id":"1797370433106518016","name":"西雅图中国民主党"},"kind":"repost","post_id":"2132831110526644492","post_url":"https://x.com/i/status/2132831110526644492","posted_at":"2026-12-15T13:32:17+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -276310,6 +276327,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnsGr6bIAAYjgE?format=jpg&amp;name=orig>)
 
+## [@garrytan · 2026-12-16T01:16:20+00:00](<https://x.com/i/status/2133008288535216335>)
+
+<!-- radar-post {"author":{"handle":"garrytan","id":"11768582","name":"Garry Tan"},"kind":"repost","links":["https://t.co/d1MvNbBbKr"],"media":[{"duration":22.989,"format":"video/mp4","height":1408,"id":"2132591334284238848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4","width":1080}],"post_id":"2133008288535216335","post_url":"https://x.com/i/status/2133008288535216335","posted_at":"2026-12-16T01:16:20+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Why did CBS do this?&#32;
+>
+> Our Asian American community doesn’t deserve this.&#32;
+>
+> The victim’s family doesn’t deserve this.  https://t.co/d1MvNbBbKr
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/d1MvNbBbKr>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)
+
 ## [@AI__Alex · 2026-12-16T01:28:13+00:00](<https://x.com/i/status/2133011281976459641>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -276328,6 +276366,37 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
+
+## [@MagicLizi · 2026-12-16T02:59:13+00:00](<https://x.com/i/status/2133034181924196817>)
+
+<!-- radar-post {"author":{"handle":"MagicLizi","id":"1448486272394166272","name":"神奇的梨子"},"kind":"repost","post_id":"2133034181924196817","post_url":"https://x.com/i/status/2133034181924196817","posted_at":"2026-12-16T02:59:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133024996100608140","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 感性的来说，游戏好玩是一个特别自我的东西。
+>
+> 就像我觉得影之刃作为一个动作游戏在战斗系统的敌我交互上，是远远是达不到我心目中好的动作游戏标准的（我甚至极端的表达过我觉战斗有些不好玩，但是演出确实牛逼），最后他就是拿到了最佳动作游戏，说明确实更多人喜欢他
+>
+> 我觉得游戏创作很像一个作者（一个团队），拿着自己的作品去找一群能够欣赏自己品味和经历的同频者，同频者最后成为了游戏的玩家伴随着游戏一起成长，最后变得越来越好，大家是相互成就的
+>
+> 回到 xQC 和 土豆姐 直播做游戏这个事情上，我觉得恰好反映了游戏创作本身不仅仅只是一个工程问题，大家因为直播有趣关注了直播的产物，真要我说 游戏 本体是否足够好玩可能没那么重要，因为直播本身可能也是游戏的一环，大家在屏幕前一起玩了这个大型 Vibe Gaming 的游戏
+>
+> 我最近也思考了很多关于 AI 做游戏的问题
+>
+> 虽然我们现在能非常轻松的让 Astra 6.3 一天搓 100个 精美的小游戏出来，这些游戏可能非常好看也能在短期内抓住我们的眼球，甚至有些游戏确实还挺杀时间的...
+>
+> 但对我来说，最精美的东西并不一定是最好的
+>
+> 至少到今天为止，我觉得无论开发者是否用AI来辅助制作游戏或者任何媒体形式的内容
+>
+> 真正能够打动人的，能被长期留下去的有独立风格的作品依然还是那些被人类开发者认真的用自己的品味和经历打磨过的部分。
+>
+> 虽然可能在AI看起来这事儿有些笨拙..
+>
+> 但现在能感动我的始终还是能独立坐在我对面的那个血肉之躯和他背后的故事。
+
+**Reply to** · <https://x.com/i/status/2133024996100608140> · archived separately
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
