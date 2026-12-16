@@ -276350,7 +276350,7 @@
 
 ## [@AI__Alex · 2026-12-16T01:28:13+00:00](<https://x.com/i/status/2133011281976459641>)
 
-<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"reply","post_id":"2133002531492225092","post_url":"https://x.com/i/status/2133002531492225092","posted_at":"2026-12-16T00:53:27+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133002061365362792"},"reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"reply","post_id":"2133002531492225092","post_url":"https://x.com/i/status/2133002531492225092","posted_at":"2026-12-16T00:53:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"reply","post_id":"2133002061365362792","post_url":"https://x.com/i/status/2133002061365362792","posted_at":"2026-12-16T00:51:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"reply","post_id":"2132999108193648727","post_url":"https://x.com/i/status/2132999108193648727","posted_at":"2026-12-16T00:39:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"reply","post_id":"2132998556491595985","post_url":"https://x.com/i/status/2132998556491595985","posted_at":"2026-12-16T00:37:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"},"kind":"reply","post_id":"2132997951303950423","post_url":"https://x.com/i/status/2132997951303950423","posted_at":"2026-12-16T00:35:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"reply","post_id":"2132997338096599401","post_url":"https://x.com/i/status/2132997338096599401","posted_at":"2026-12-16T00:32:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132995954169250187"},"reply_to":"https://x.com/i/status/2132997338096599401"},"reply_to":"https://x.com/i/status/2132997951303950423"},"reply_to":"https://x.com/i/status/2132998556491595985"},"reply_to":"https://x.com/i/status/2132999108193648727"},"reply_to":"https://x.com/i/status/2133002061365362792"},"reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy https://t.co/Chxk5PZiZ9
@@ -276372,7 +276372,42 @@
 <!-- radar-text reply_post.text -->
 > @AI__Alex lmao, a true master baiter i am. XD  thankyou for the kind words.
 
-**Reply to** · <https://x.com/i/status/2133002061365362792> · link only
+**Reply to** · <https://x.com/i/status/2133002061365362792>
+
+#### [@AI__Alex · 2026-12-16T00:51:35+00:00](<https://x.com/i/status/2133002061365362792>) · Reply context for [@Blackwellboy](<https://x.com/i/status/2133002531492225092>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @Blackwellboy I'm waiting in eager anticipation for the next BWB expose. Your execution on these is a work of art. It's not often one gets to admire and appreciate a true master baiter at work. It's an interesting elite skillset
+
+**Reply to** · <https://x.com/i/status/2132999108193648727>
+
+##### [@Blackwellboy · 2026-12-16T00:39:51+00:00](<https://x.com/i/status/2132999108193648727>) · Reply context for [@AI__Alex](<https://x.com/i/status/2133002061365362792>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @AI__Alex yeah i mean making a list of what is wrong with there numbers, ill be "that guy" again, already took a bullet to bring out the mia and ash and zuri shit lol - maybe ill have to again loll
+
+**Reply to** · <https://x.com/i/status/2132998556491595985>
+
+###### [@AI__Alex · 2026-12-16T00:37:39+00:00](<https://x.com/i/status/2132998556491595985>) · Reply context for [@Blackwellboy](<https://x.com/i/status/2132999108193648727>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> @Blackwellboy Fraud is fraud! People who misrepresent numbers, even via the smallest technicality, are committing a type of fraud, plain and simple...
+
+**Reply to** · <https://x.com/i/status/2132997951303950423>
+
+###### [@Blackwellboy · 2026-12-16T00:35:15+00:00](<https://x.com/i/status/2132997951303950423>) · Reply context for [@AI__Alex](<https://x.com/i/status/2132998556491595985>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @AI__Alex it may be my fault for following people i didnt know but i didnt want to miss out on good builders/creators and what they are doing , but yeah too many im seeing are just  for follows and likes its horrible
+
+**Reply to** · <https://x.com/i/status/2132997338096599401>
+
+###### [@AI__Alex · 2026-12-16T00:32:49+00:00](<https://x.com/i/status/2132997338096599401>) · Reply context for [@Blackwellboy](<https://x.com/i/status/2132997951303950423>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @Blackwellboy Be sure to post the receipts... Name and shame!
+
+**Reply to** · <https://x.com/i/status/2132995954169250187> · archived separately
 
 ## [@MagicLizi · 2026-12-16T02:59:13+00:00](<https://x.com/i/status/2133034181924196817>)
 
