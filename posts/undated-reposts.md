@@ -276769,6 +276769,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZmucpeXUAECY7P?format=jpg&amp;name=orig>)
 
+## [@ansonyuu · 2026-12-16T02:22:18+00:00](<https://x.com/i/status/2133024892044062805>)
+
+<!-- radar-post {"author":{"handle":"ansonyuu","id":"1236408342295146496","name":"anson"},"kind":"repost","post_id":"2133024892044062805","post_url":"https://x.com/i/status/2133024892044062805","posted_at":"2026-12-16T02:22:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132926162313920640","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> a kind of secular god-fearingness that comes from knowing anything and everything you've ever done can be examined under the gaze of ai
+
+**Quote** · <https://x.com/i/status/2132926162313920640> · shown elsewhere
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@app_sail · 2026-12-16T02:25:28+00:00](<https://x.com/i/status/2133025689855209925>)
 
 <!-- radar-post {"author":{"handle":"app_sail","id":"3151608288","name":"Asa"},"kind":"repost","post_id":"2133025689855209925","post_url":"https://x.com/i/status/2133025689855209925","posted_at":"2026-12-16T02:25:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127327465060343811","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
