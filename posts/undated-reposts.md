@@ -276661,6 +276661,39 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)
 
+## [@sama · 2026-12-16T01:22:52+00:00](<https://x.com/i/status/2133009933968740546>)
+
+<!-- radar-post {"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"repost","post_id":"2133009933968740546","post_url":"https://x.com/i/status/2133009933968740546","posted_at":"2026-12-16T01:22:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sama","id":"1605","name":"Sam Altman"},"kind":"reply","links":["https://t.co/7sJ1N9znXq"],"media":[{"height":1378,"id":"2133009483769024512","type":"photo","url":"https://pbs.twimg.com/media/HZn40waXkAArS7s.jpg","width":1614}],"post_id":"2133009566463848936","post_url":"https://x.com/i/status/2133009566463848936","posted_at":"2026-12-16T01:21:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saltyAom","id":"1014472751883563008","name":"SaltyAom"},"kind":"quote","post_id":"2132770998869237791","post_url":"https://x.com/i/status/2132770998869237791","posted_at":"2026-12-15T09:33:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132580140375040288"},"reply_to":"https://x.com/i/status/2132770998869237791"},"reply_to":"https://x.com/i/status/2133009566463848936","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!
+
+**Reply to** · <https://x.com/i/status/2133009566463848936>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@sama · 2026-12-16T01:21:24+00:00](<https://x.com/i/status/2133009566463848936>) · Reply context for [@sama](<https://x.com/i/status/2133009933968740546>)
+
+<!-- radar-text reply_post.text -->
+> @saltyAom https://t.co/7sJ1N9znXq
+
+**Reply to** · <https://x.com/i/status/2132770998869237791>
+
+**Links** · <https://t.co/7sJ1N9znXq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZn40waXkAArS7s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZn40waXkAArS7s.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZn40waXkAArS7s?format=jpg&amp;name=orig>)
+
+#### [@saltyAom · 2026-12-15T09:33:25+00:00](<https://x.com/i/status/2132770998869237791>) · Reply context for [@sama](<https://x.com/i/status/2133009566463848936>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Listen, I dislike Sam Altman for making RAM price goes nut as the next guys but this is exactly what technology should be
+
+**Quote** · <https://x.com/i/status/2132580140375040288> · shown elsewhere
+
 ## [@AI__Alex · 2026-12-16T01:28:13+00:00](<https://x.com/i/status/2133011281976459641>)
 
 <!-- radar-post {"author":{"handle":"AI__Alex","id":"1699659503942430721","name":"Local AI Alex"},"kind":"repost","links":["https://t.co/Chxk5PZiZ9"],"media":[{"height":1712,"id":"2133011270685327360","type":"photo","url":"https://pbs.twimg.com/media/HZn6cxMagAAXNo8.jpg","width":1152}],"post_id":"2133011281976459641","post_url":"https://x.com/i/status/2133011281976459641","posted_at":"2026-12-16T01:28:13+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133002531492225092","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -276733,6 +276766,36 @@
 **Quote** · <https://x.com/i/status/2127327465060343811> · archived separately
 
 **Reposted by** @wquguru · repost time unknown
+
+## [@mindmoon_108 · 2026-12-16T02:26:30+00:00](<https://x.com/i/status/2133025947762954485>)
+
+<!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133025947762954485","post_url":"https://x.com/i/status/2133025947762954485","posted_at":"2026-12-16T02:26:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133009933968740546","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> AI로 메모리 혁신을 이뤄서 램 가격을 잡겠다는 샘 알트먼.
+> 제가 해보고 있는데요. 아직은 시간이 남은 것 같습니다.
+
+**Quote** · <https://x.com/i/status/2133009933968740546> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
+
+## [@SemiconductorsX · 2026-12-16T02:30:18+00:00](<https://x.com/i/status/2133026904483750319>)
+
+<!-- radar-post {"author":{"handle":"SemiconductorsX","id":"731152829289762816","name":"Semiconductor Insider"},"kind":"repost","post_id":"2133026904483750319","post_url":"https://x.com/i/status/2133026904483750319","posted_at":"2026-12-16T02:30:18+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Google’s TPU v10 could be the first AI chip to mix Intel EMIB + TSMC CoWoS in one package
+>
+> DigiTimes (via supply-chain sources) + a recent MediaTek patent point to a hybrid design: silicon bridges buried in the substrate connect HBM moved off the interposer, while compute dies stay on a CoWoS-L RDL interposer.
+>
+> Goal: free up scarce, expensive interposer space for more compute dies and ease CoWoS capacity pressure.
+>
+> MediaTek (key TPU design partner) already filed the concept. Google is also reportedly asking TSMC for an EMIB-like option.
+>
+> Rival packaging techs, one package. Cost, yield, and capacity all in play for 2028–29.
+> $GOOGL $INTC $TSM
+
+**Reposted by** @damnang2 · repost time unknown
 
 ## [@SlowMist_Team · 2026-12-16T02:57:57+00:00](<https://x.com/i/status/2133033864549568907>)
 
@@ -276836,6 +276899,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZoTr4maQAE1V-8?format=jpg&amp;name=orig>)
+
+## [@caproninsights · 2026-12-16T04:00:57+00:00](<https://x.com/i/status/2133049717655290229>)
+
+<!-- radar-post {"author":{"handle":"caproninsights","id":"1833952478552858624","name":"Capron Insights"},"kind":"repost","post_id":"2133049717655290229","post_url":"https://x.com/i/status/2133049717655290229","posted_at":"2026-12-16T04:00:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133046446173876473","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> I think @damnang2 is right that memory costs aren't coming down soon, and thats still overtly bullish for suppliers.
+>
+> 1.) Samsung reportedly raised fourth quarter DRAM contract prices about 20% from the prior quarter, led by HBM and server DRAM.&#32;
+> 2.) TrendForce expects overall DRAM contract prices, including HBM, to rise 15% to 20% this quarter.
+> 3.) Micron's $MU CEO said on Dec 1 that supply should be tighter in 2027 and 2028 than it was this year, and more than 75% of Micron's 2027 output is already committed.&#32;
+> 4.) Morgan Stanley $MS also expects Micron's HBM prices to roughly double when those contracts reset early next year.
+>
+> Just to name a few things.&#32;
+>
+> @sama may be right that AI eventually helps make cheaper RAM. But for now the economics favor the producers. And I don’t see an overwhelming urge or reason to focus his resources on it currently.&#32;
+>
+> New capacity doesn't really ramp until 2028, and buyers are already locking up next year's supply at higher prices.
+>
+> Personally I think we’ve got a while
+
+**Quote** · <https://x.com/i/status/2133046446173876473> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
 
 ## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
 
