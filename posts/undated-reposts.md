@@ -275660,6 +275660,26 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@mathsboi42 · 2026-12-15T16:54:55+00:00](<https://x.com/i/status/2132882104266469670>)
+
+<!-- radar-post {"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"repost","links":["https://t.co/cpT9YdZjOe"],"media":[{"duration":0,"format":"video/mp4","height":390,"id":"2132882098046238720","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZmE97nWAAAXKyP.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZmE97nWAAAXKyP.mp4","width":480}],"post_id":"2132882104266469670","post_url":"https://x.com/i/status/2132882104266469670","posted_at":"2026-12-15T16:54:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132612939320553826","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> “don’t worry there will be humans in the loop!”
+> meanwhile humans in the loop: https://t.co/cpT9YdZjOe
+
+**Quote** · <https://x.com/i/status/2132612939320553826> · shown elsewhere
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/cpT9YdZjOe>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HZmE97nWAAAXKyP.jpg>)](<https://video.twimg.com/tweet_video/HZmE97nWAAAXKyP.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HZmE97nWAAAXKyP.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZmE97nWAAAXKyP.jpg>)
+
 ## [@ivanfioravanti · 2026-12-15T17:20:01+00:00](<https://x.com/i/status/2132888421504802932>)
 
 <!-- radar-post {"author":{"handle":"ivanfioravanti","id":"43874767","name":"Ivan Fioravanti"},"kind":"repost","links":["https://developers.openai.com/showcase/vesper-house","https://t.co/Tf9xbeFDgT"],"media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2132888071645364225","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888071645364225/img/RHat9uW_TUgKQtGE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888071645364225/vid/avc1/1920x1080/0WxEcaWf4c73MCh5.mp4","width":1920},{"duration":50,"format":"video/mp4","height":720,"id":"2132888352638599168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4","width":1280}],"post_id":"2132888421504802932","post_url":"https://x.com/i/status/2132888421504802932","posted_at":"2026-12-15T17:20:01+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -276202,6 +276222,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnFV6dbYAATipG?format=jpg&amp;name=orig>)
 
+## [@ZHANGJIE81315 · 2026-12-15T21:53:01+00:00](<https://x.com/i/status/2132957124942831927>)
+
+<!-- radar-post {"author":{"handle":"ZHANGJIE81315","id":"1645583272670552064","name":"張 傑"},"kind":"repost","media":[{"duration":84.6,"format":"video/mp4","height":700,"id":"2132957051248873473","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132957051248873473/img/fcYcuolRN0Es4ycH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132957051248873473/vid/avc1/1280x700/yACQliJB8cw5wsql.mp4","width":1280}],"post_id":"2132957124942831927","post_url":"https://x.com/i/status/2132957124942831927","posted_at":"2026-12-15T21:53:01+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 突發🚨
+>
+> 今日G20峰會期間，中國民主黨全委會成員在場外集結抗議，呼聲傳入會議內場。現場消息指，中共黨魁習近平聞聲後神情凝重，隨即起身向身旁的中共外長王毅低聲交代後事，並神色落寞地提前離場。
+>
+> 目前官方尚未對此回應，突發動向引發外界高度關注！
+>
+> #G20 #抗議獨裁者習近平 #中國民主黨全國委員會
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132957051248873473/img/fcYcuolRN0Es4ycH.jpg>)](<https://video.twimg.com/amplify_video/2132957051248873473/vid/avc1/1280x700/yACQliJB8cw5wsql.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132957051248873473/vid/avc1/1280x700/yACQliJB8cw5wsql.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132957051248873473/img/fcYcuolRN0Es4ycH.jpg>)
+
 ## [@MySoloCrew · 2026-12-15T21:58:51+00:00](<https://x.com/i/status/2132958594060431520>)
 
 <!-- radar-post {"author":{"handle":"MySoloCrew","id":"14519161","name":"solocrew"},"kind":"repost","post_id":"2132958594060431520","post_url":"https://x.com/i/status/2132958594060431520","posted_at":"2026-12-15T21:58:51+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132940783993172469","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -276508,7 +276549,7 @@
 
 ## [@jackclarkSF · 2026-12-16T00:04:29+00:00](<https://x.com/i/status/2132990207804751953>)
 
-<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/ldwSuleAzn","https://x.com/ChadJonesEcon/status/2131333837313745374"],"post_id":"2132990207804751953","post_url":"https://x.com/i/status/2132990207804751953","posted_at":"2026-12-16T00:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131333837313745374","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"reply_to":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/ldwSuleAzn","https://x.com/ChadJonesEcon/status/2131333837313745374"],"post_id":"2132990207804751953","post_url":"https://x.com/i/status/2132990207804751953","posted_at":"2026-12-16T00:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131333837313745374","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"reply_to":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > The question I was answering was about the likelihood of extinction in the next two years (8'47 in the full video) and it’s correct that I don’t intuitively see that as a possibility. I also said, and have long believed, that there’s a non-zero chance that AI could have extremely dangerous effects.
@@ -276521,7 +276562,7 @@
 
 **Quote** · <https://x.com/i/status/2131333837313745374> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/ldwSuleAzn> · <https://x.com/ChadJonesEcon/status/2131333837313745374>
 
@@ -277038,31 +277079,16 @@
 
 ## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
 
-<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Intelligence_ai","id":"1938019865841016832","name":"Intelligence (DesignArena)"},"kind":"original","links":["https://t.co/kRafretCTy"],"media":[{"duration":29.7,"format":"video/mp4","height":1080,"id":"2132995235936628736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4","width":1920}],"post_id":"2132995321836052915","post_url":"https://x.com/i/status/2132995321836052915","posted_at":"2026-12-16T00:24:48+00:00"},"quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > A national security expert told me yesterday he's more worried about side channel attacks than about AI "just" breaking encryption.
 >
 > A lot of the systems we use to secure and order the world implicitly rely on nobody having the time or attention to analyze every tiny signal.
 
-**Quote** · <https://x.com/i/status/2132995321836052915>
+**Quote** · <https://x.com/i/status/2132995321836052915> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-### [@Intelligence_ai · 2026-12-16T00:24:48+00:00](<https://x.com/i/status/2132995321836052915>) · Quoted by [@calebwatney](<https://x.com/i/status/2133054863781109978>)
-
-<!-- radar-text quote_post.text -->
-> GPT-6.3 Astra can guess your phone password from a video.
->
-> In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries. https://t.co/kRafretCTy
-
-**Links** · <https://t.co/kRafretCTy>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132995235936628736/img/ArmXB97lpdgHe3Q1.jpg>)
 
 ## [@JoelDeTeves · 2026-12-16T04:32:33+00:00](<https://x.com/i/status/2133057669963608501>)
 
