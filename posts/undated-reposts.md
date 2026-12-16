@@ -277607,6 +277607,19 @@
 
 **Reposted by** @matthewktromp, @robbensinger · repost time unknown
 
+## [@VitalikButerin · 2026-12-16T07:14:22+00:00](<https://x.com/i/status/2133098391324459202>)
+
+<!-- radar-post {"author":{"handle":"VitalikButerin","id":"295218901","name":"vitalik.eth"},"kind":"repost","post_id":"2133098391324459202","post_url":"https://x.com/i/status/2133098391324459202","posted_at":"2026-12-16T07:14:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133084070946930989","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> There are countermeasures, but the problem is that anything defensive is bottlenecked by wide adoption but anything offensive can be deployed haphazardly
+>
+> Hopefully it's clearer now why making top-end AI capabilities progress even faster is not in fact the pro-freedom position.
+
+**Quote** · <https://x.com/i/status/2133084070946930989> · archived separately
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
 ## [@tts8964 · 2026-12-16T07:35:17+00:00](<https://x.com/i/status/2133103658024009825>)
 
 <!-- radar-post {"author":{"handle":"tts8964","id":"1735984288074764288","name":"s-Tracy"},"kind":"repost","links":["https://t.co/N7Jvl0AZPY","https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?utm_source=chatgpt.com#page=1"],"media":[{"height":336,"id":"2133103652105814016","type":"photo","url":"https://pbs.twimg.com/media/HZpOeEzbAAAnxqT.jpg","width":520}],"post_id":"2133103658024009825","post_url":"https://x.com/i/status/2133103658024009825","posted_at":"2026-12-16T07:35:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PraiseGod1998","id":"1609543438202019840","name":"✝️✝️🇺🇸 🇺🇸 💛Bella💙"},"kind":"original","post_id":"2133067896490451279","post_url":"https://x.com/i/status/2133067896490451279","posted_at":"2026-12-16T05:13:11+00:00"},"quotes":"https://x.com/i/status/2133067896490451279","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
