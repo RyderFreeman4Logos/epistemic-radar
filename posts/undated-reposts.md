@@ -278875,6 +278875,15 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@glassesgin · 2026-12-13T16:18:27+00:00](<https://x.com/i/status/2132148151188324600>)
+
+<!-- radar-post {"author":{"handle":"glassesgin","id":"2749187870","name":"Sideways Revali"},"kind":"repost","post_id":"2132148151188324600","post_url":"https://x.com/i/status/2132148151188324600","posted_at":"2026-12-13T16:18:27+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> I'm trying rly hard not to rt any videos from rightwing accs on here but it's funny how when the news broke out the online left immediately went "oh man racists are gonna take advantage of that, so Asians better pipe down a lil" instead being loud enough to drown out the racists
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@DrJavierDeLaHe1 · 2026-12-13T16:27:52+00:00](<https://x.com/i/status/2132150521712746993>)
 
 <!-- radar-post {"author":{"handle":"DrJavierDeLaHe1","id":"1277446291673567233","name":"Javier De La Hera"},"kind":"repost","post_id":"2132150521712746993","post_url":"https://x.com/i/status/2132150521712746993","posted_at":"2026-12-13T16:27:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kevinschawinski","id":"242844365","name":"Kevin Schawinski"},"kind":"original","links":["https://t.co/daF4bS5IYb"],"media":[{"duration":166.966,"format":"video/mp4","height":1080,"id":"2130727616868999168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2130727616868999168/img/ibzSuRkbacza-o0N.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2130727616868999168/vid/avc1/1920x1080/G14C2iaSskNIDXI0.mp4","width":1920}],"post_id":"2131724037826957599","post_url":"https://x.com/i/status/2131724037826957599","posted_at":"2026-12-12T12:13:10+00:00"},"quotes":"https://x.com/i/status/2131724037826957599","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -283758,6 +283767,23 @@
 >
 > @timburchett is a no on the FISA rule.
 
+## [@bbkk23333 · 2026-12-15T15:47:44+00:00](<https://x.com/i/status/2132865198763790351>)
+
+<!-- radar-post {"author":{"handle":"bbkk23333","id":"1964335711521558531","name":"沐雨喵🏳️‍⚧️~"},"kind":"repost","links":["https://t.co/aK2COPKGPW"],"media":[{"height":594,"id":"2132865192099020800","type":"photo","url":"https://pbs.twimg.com/media/HZl1l4DbgAAJv4b.jpg","width":960}],"post_id":"2132865198763790351","post_url":"https://x.com/i/status/2132865198763790351","posted_at":"2026-12-15T15:47:44+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 分封制喵 https://t.co/aK2COPKGPW
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/aK2COPKGPW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZl1l4DbgAAJv4b?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZl1l4DbgAAJv4b.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZl1l4DbgAAJv4b?format=jpg&amp;name=orig>)
+
 ## [@tenobrus · 2026-12-15T16:22:41+00:00](<https://x.com/i/status/2132873992117903473>)
 
 <!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","post_id":"2132873992117903473","post_url":"https://x.com/i/status/2132873992117903473","posted_at":"2026-12-15T16:22:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
@@ -286147,6 +286173,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg>)
 
+## [@dPUfXU3zgQ4882 · 2026-12-16T10:09:25+00:00](<https://x.com/i/status/2133142444363731230>)
+
+<!-- radar-post {"author":{"handle":"dPUfXU3zgQ4882","id":"2041167232009420800","name":"小蛋糕绒布球"},"kind":"repost","post_id":"2133142444363731230","post_url":"https://x.com/i/status/2133142444363731230","posted_at":"2026-12-16T10:09:25+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 媚男凭什么被认为是一个负面标签？作品媚自己客户本身就是天经地义的事，媚男说明作品创作者尊重消费者，说明作者有职业道德。所以媚男应该是褒义词才对，如果一个好作品媚男，我们可以说“这部作品不但优秀还媚男”，如果一部烂作媚男，我们可以说“虽然这部作品不好，但是它最起码媚男”。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -286162,6 +286197,62 @@
 > 16 whistleblowers and experts allege unreleased AI models bypass safeguards and coordinate attacks
 
 **Links** · <https://t.co/nTmxKyLOG1> · <https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai>
+
+## [@Yuhang__Hu · 2026-12-16T12:37:24+00:00](<https://x.com/i/status/2133179684955521316>)
+
+<!-- radar-post {"author":{"handle":"Yuhang__Hu","id":"1241216545579294720","name":"Yuhang Hu"},"kind":"repost","media":[{"duration":64.233,"format":"video/mp4","height":1080,"id":"2133179534866522112","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133179534866522112/img/6ZWBLToTA3NC7mnu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133179534866522112/vid/avc1/1920x1080/TBvfJW3JEF-Xyb8Z.mp4","width":1920}],"post_id":"2133179684955521316","post_url":"https://x.com/i/status/2133179684955521316","posted_at":"2026-12-16T12:37:24+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> We’re living through one of the most exciting moments in the history of technology.
+>
+> AI is advancing at an extraordinary pace. But as intelligence moves beyond the screen and into the physical world, we’re only beginning to discover what’s possible.
+>
+> There is still so much to explore, so much we don’t understand, and so much that has yet to be invented.
+>
+> At AheadForm, we believe the next frontier of AI will be shaped by curious minds, bold ideas, and those who aren’t afraid to challenge what’s possible.
+>
+> We're officially launching the **AheadForm Research Internship Program**. Join us in exploring the frontiers of AI, robotics, and human–robot interaction.
+>
+> There's never been a better time to build the future.
+>
+> AheadForm — Build Ahead.
+>
+> Featuring our real Origin F1 robot. No CGI.
+>
+> #AheadForm #Robotics #AI #EmbodiedAI #HumanoidRobots #ResearchInternship
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133179534866522112/img/6ZWBLToTA3NC7mnu.jpg>)](<https://video.twimg.com/amplify_video/2133179534866522112/vid/avc1/1920x1080/TBvfJW3JEF-Xyb8Z.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133179534866522112/vid/avc1/1920x1080/TBvfJW3JEF-Xyb8Z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133179534866522112/img/6ZWBLToTA3NC7mnu.jpg>)
+
+## [@bdsqlsz · 2026-12-16T12:48:32+00:00](<https://x.com/i/status/2133182488088563807>)
+
+<!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","links":["https://t.co/tbv4RrjmMz"],"media":[{"duration":28.452,"format":"video/mp4","height":1080,"id":"2133171095159341056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4","width":1920}],"post_id":"2133182488088563807","post_url":"https://x.com/i/status/2133182488088563807","posted_at":"2026-12-16T12:48:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132888863458869557","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Trust me—I'm an AI researcher building an AI 3D Mahjong game from scratch.
+>
+> 2 months learning engines, shaders, 3D &amp;amp; animation. Zero clipping via Nedo + NVIDIA's latest mocap.
+>
+> I'll open-source tech details.&#32;
+>
+> Free add wishlist to support me thanks—Steam page is live 👇 https://t.co/tbv4RrjmMz
+
+**Quote** · <https://x.com/i/status/2132888863458869557> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/tbv4RrjmMz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)
 
 ## [@JeremiahDJohns · 2026-12-16T13:55:24+00:00](<https://x.com/i/status/2133199317381104091>)
 
