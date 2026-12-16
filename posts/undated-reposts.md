@@ -274909,6 +274909,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HZkDbDjaUAAIzVn?format=jpg&amp;name=orig>)
 
+## [@avalonwarren · 2026-12-15T07:35:52+00:00](<https://x.com/i/status/2132741414819963364>)
+
+<!-- radar-post {"author":{"handle":"avalonwarren","id":"1540043352","name":"AVAL0N"},"kind":"repost","media":[{"height":1661,"id":"2132741401305911297","type":"photo","url":"https://pbs.twimg.com/media/HZkFATabkAEGjIs.jpg","width":2048},{"height":1536,"id":"2132741401305849856","type":"photo","url":"https://pbs.twimg.com/media/HZkFATaaoAA4FBI.jpg","width":2048}],"post_id":"2132741414819963364","post_url":"https://x.com/i/status/2132741414819963364","posted_at":"2026-12-15T07:35:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132577032668401793","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Today marks Day 22 of Elliot’s hunger strike outside Anthropic calling for a ban on recursive self-improvement!&#32;
+>
+> Anthropic itself has said that full RSI “might increase the risks of humans losing control over AI systems.” Just a few days ago, it revised its own catastrophic risk assessment for automated AI research from “low” to “uncertain,” saying it can no longer confidently claim the risk is low.&#32;
+>
+> I believe in humanity &amp; the extraordinary future AI could help us create. I just want us to get there safely 🤍 extra grateful for Elliot and all the unsung heroes doing everything they can to hold these companies accountable &amp; advocate for our future
+
+**Quote** · <https://x.com/i/status/2132577032668401793> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZkFATabkAEGjIs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkFATabkAEGjIs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZkFATabkAEGjIs?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZkFATaaoAA4FBI?format=jpg&amp;name=orig>)
+
 ## [@suwakopro · 2026-12-15T07:57:40+00:00](<https://x.com/i/status/2132746902257144179>)
 
 <!-- radar-post {"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"repost","post_id":"2132746902257144179","post_url":"https://x.com/i/status/2132746902257144179","posted_at":"2026-12-15T07:57:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},"kind":"original","post_id":"2104107885638914071","post_url":"https://x.com/i/status/2104107885638914071","posted_at":"2026-09-27T07:16:27+00:00"},"quotes":"https://x.com/i/status/2104107885638914071","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -275187,6 +275212,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132813176463044608/img/1qwax8_4MnraI6P5.jpg>)](<https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132813176463044608/vid/avc1/1920x1080/5fhFIG_cXt6LonNk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132813176463044608/img/1qwax8_4MnraI6P5.jpg>)
+
+## [@jeremiecharris · 2026-12-15T13:08:37+00:00](<https://x.com/i/status/2132825153424007402>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2132825153424007402","post_url":"https://x.com/i/status/2132825153424007402","posted_at":"2026-12-15T13:08:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Nope, this right here is where I get off the bus
+>
+> In the past, I've spoken with Dario and Jack about AI risk quite a bit.
+>
+> Their views were tonally, substantively different from their (supposed) views here.
+>
+> I don't believe that they (or Daniela) believe what they're saying now.
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@PODChinaSeattle · 2026-12-15T13:32:17+00:00](<https://x.com/i/status/2132831110526644492>)
 
@@ -275522,6 +275564,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132848663009394688/vid/avc1/1168x720/53apIhOTn4Kywjlz.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132848663009394688/img/5jfsFhb0Mzv2CY4V.jpg>)
 
+## [@theojaffee · 2026-12-15T15:13:09+00:00](<https://x.com/i/status/2132856492936274397>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2132856492936274397","post_url":"https://x.com/i/status/2132856492936274397","posted_at":"2026-12-15T15:13:09+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Not a fan of the recent taqiyya from Anthropic leadership on x-risk. Either they've updated on evidence in the last six months, in which case they should explain what changed their minds, or they're just lying
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@MehdiTheBeard · 2026-12-15T15:14:30+00:00](<https://x.com/i/status/2132856834792861704>)
 
 <!-- radar-post {"author":{"handle":"MehdiTheBeard","id":"1551063715","name":"Mehdi El-Amine"},"kind":"repost","post_id":"2132856834792861704","post_url":"https://x.com/i/status/2132856834792861704","posted_at":"2026-12-15T15:14:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -275532,6 +275585,33 @@
 **Quote** · <https://x.com/i/status/2131477896707362877> · archived separately
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@tombibbys · 2026-12-15T15:18:50+00:00](<https://x.com/i/status/2132857925530268053>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/QBNd3F3GWV"],"media":[{"duration":170.166,"format":"video/mp4","height":1080,"id":"2112193566076289024","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112193566076289024/img/7NGHghxbMrSqaqm9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112193566076289024/vid/avc1/1920x1080/RRrxeIO7TqBjA3sG.mp4","width":1920}],"post_id":"2132857925530268053","post_url":"https://x.com/i/status/2132857925530268053","posted_at":"2026-12-15T15:18:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"original","post_id":"2132809234962149704","post_url":"https://x.com/i/status/2132809234962149704","posted_at":"2026-12-15T12:05:21+00:00"},"quotes":"https://x.com/i/status/2132809234962149704","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Back in September, @So8res said Dario Amodei was pretending to care about x-risk to prevent safety-conscious researchers from leaving.
+>
+> Seems like he may have been right.
+> https://t.co/QBNd3F3GWV
+
+**Quote** · <https://x.com/i/status/2132809234962149704>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/QBNd3F3GWV>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2112193566076289024/img/7NGHghxbMrSqaqm9.jpg>)](<https://video.twimg.com/amplify_video/2112193566076289024/vid/avc1/1920x1080/RRrxeIO7TqBjA3sG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2112193566076289024/vid/avc1/1920x1080/RRrxeIO7TqBjA3sG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2112193566076289024/img/7NGHghxbMrSqaqm9.jpg>)
+
+### [@SimonLermenAI · 2026-12-15T12:05:21+00:00](<https://x.com/i/status/2132809234962149704>) · Quoted by [@tombibbys](<https://x.com/i/status/2132857925530268053>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic leadership is now saying AI does not pose extinction risk. Dario, Daniela, and now Jack Clark. I think this is pretty bad. They clearly led people to believe they believed in x-risk for years, only to drop the mask on the verge of RSI and superintelligence.
 
 ## [@MackenZ_arnold · 2026-12-15T15:21:25+00:00](<https://x.com/i/status/2132858573503844651>)
 
@@ -275975,6 +276055,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)
 
+## [@peterwildeford · 2026-12-15T18:50:42+00:00](<https://x.com/i/status/2132911241198768158>)
+
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2132911241198768158","post_url":"https://x.com/i/status/2132911241198768158","posted_at":"2026-12-15T18:50:42+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132876231322333273","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> PRESIDENT TRUMP: "The United States totally rejects any attempt to construct a globalist regime to restrict or overregulate superintelligence. I mean, we can do it ourselves or we can do it as a group. We can do it with one or two other countries that are really leaders. But there could be some regulation that we're going to need to put on the SI.
+>
+> And we can address issues in a very collaborative form, or a cease and desist power, where you have to immediately get out, on a case-by-case basis if we need and as it develops, because it's developing rapidly.
+>
+> I mean, I saw things two, three days ago—I saw things that a month ago you wouldn't have seen. The level of speed is incredible. These are brilliant people that do it. I would say we have to protect our brilliant geniuses—we don't have too many of them, there aren't too many of them in the world—but we also have to be careful of them.
+>
+> So we can address issues on a case-by-case basis, and we will be doing that, and we'll be dealing with some of the people sitting around the table. And I think initially, certainly initially, it'll be China and the United States will be talking as to whether or not we want to, together, put on some guardrails. Could be we'll do it separately or we could do it together, and there'll be others that will want to be involved in that."
+
+**Quote** · <https://x.com/i/status/2132876231322333273> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@JakeSherman · 2026-12-15T18:52:55+00:00](<https://x.com/i/status/2132911800345923584>)
 
 <!-- radar-post {"author":{"handle":"JakeSherman","id":"21252618","name":"Jake Sherman"},"kind":"repost","post_id":"2132911800345923584","post_url":"https://x.com/i/status/2132911800345923584","posted_at":"2026-12-15T18:52:55+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -276023,6 +276120,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZmlG3qXkAAITYT?format=jpg&amp;name=orig>)
+
+## [@dwarkesh_sp · 2026-12-15T19:15:56+00:00](<https://x.com/i/status/2132917593954799908>)
+
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2132917593954799908","post_url":"https://x.com/i/status/2132917593954799908","posted_at":"2026-12-15T19:15:56+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I notice that it's very hard to predict AI progress based on ex ante intuitions about "verifiability".
+>
+> For example, I have no idea why making a cool music video is more verifiable than writing a great short story.
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@robertwrighter · 2026-12-15T19:31:47+00:00](<https://x.com/i/status/2132921581877764473>)
 
@@ -276097,6 +276205,15 @@
 
 **Reposted by** @METR_Evals · repost time unknown
 
+## [@StefanFSchubert · 2026-12-15T20:02:08+00:00](<https://x.com/i/status/2132929221320224913>)
+
+<!-- radar-post {"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"repost","post_id":"2132929221320224913","post_url":"https://x.com/i/status/2132929221320224913","posted_at":"2026-12-15T20:02:08+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @dwarkesh_sp @ATabarrok Yes, we generally understand AI progress less (and are worse at predicting it) than some of the discourse suggests
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@kei_ng1 · 2026-12-15T20:02:20+00:00](<https://x.com/i/status/2132929271933157680>)
 
 <!-- radar-post {"author":{"handle":"kei_ng1","id":"1100058422869979136","name":"Kei"},"kind":"repost","post_id":"2132929271933157680","post_url":"https://x.com/i/status/2132929271933157680","posted_at":"2026-12-15T20:02:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132923286137020797","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -276107,6 +276224,48 @@
 **Quote** · <https://x.com/i/status/2132923286137020797> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@mehdirhasan · 2026-12-15T20:22:34+00:00](<https://x.com/i/status/2132934363201331459>)
+
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","links":["https://t.co/s0wJesG37A"],"media":[{"height":2048,"id":"2132934359279611904","type":"photo","url":"https://pbs.twimg.com/media/HZm0f74WMAAjYXH.jpg","width":1115}],"post_id":"2132934363201331459","post_url":"https://x.com/i/status/2132934363201331459","posted_at":"2026-12-15T20:22:34+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> ‘Hey Mehdi, why have you gone full AI doomer?’
+>
+> My Twitter timeline rn: https://t.co/s0wJesG37A
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/s0wJesG37A>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH?format=jpg&amp;name=orig>)
+
+## [@RatOrthodox · 2026-12-15T20:33:58+00:00](<https://x.com/i/status/2132937230910169443>)
+
+<!-- radar-post {"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","links":["https://t.co/WriYzdCpUi"],"media":[{"height":1237,"id":"2132937204561596416","type":"photo","url":"https://pbs.twimg.com/media/HZm3FjYb0AAmjp9.jpg","width":1271},{"duration":27.12,"format":"video/mp4","height":1920,"id":"2132937204586700800","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132937204586700800/img/mE8deRWalyBtP2qu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132937204586700800/vid/avc1/1080x1920/M8BKCdHeMVpqkdeT.mp4","width":1080}],"post_id":"2132937230910169443","post_url":"https://x.com/i/status/2132937230910169443","posted_at":"2026-12-15T20:33:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131179360136876146","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I guess in light of recent commentary by Jack Clark, I should once again quote tweet this perfectly timed to be prescient article from… four days ago. https://t.co/WriYzdCpUi
+
+**Quote** · <https://x.com/i/status/2131179360136876146> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/WriYzdCpUi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZm3FjYb0AAmjp9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm3FjYb0AAmjp9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZm3FjYb0AAmjp9?format=jpg&amp;name=orig>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2132937204586700800/img/mE8deRWalyBtP2qu.jpg>)](<https://video.twimg.com/amplify_video/2132937204586700800/vid/avc1/1080x1920/M8BKCdHeMVpqkdeT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132937204586700800/vid/avc1/1080x1920/M8BKCdHeMVpqkdeT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132937204586700800/img/mE8deRWalyBtP2qu.jpg>)
 
 ## [@julianboolean_ · 2026-12-15T20:46:21+00:00](<https://x.com/i/status/2132940345650667940>)
 
@@ -276132,6 +276291,17 @@
 > Hearing frontier companies start to say they won’t do “full” recursive self-improvement, and now I’m wondering if that just means they’ll keep a human in the loop somewhere who hits a button to “continue” every now and then
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@JeffLadish · 2026-12-15T21:07:35+00:00](<https://x.com/i/status/2132945690292822335>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2132945690292822335","post_url":"https://x.com/i/status/2132945690292822335","posted_at":"2026-12-15T21:07:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Extremely disappointing. @jackclarkSF where is this coming from? We've had many conversations about this, and I've never once heard this view from you
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@anomalyco · 2026-12-15T21:16:39+00:00](<https://x.com/i/status/2132947973566824599>)
 
@@ -276387,6 +276557,23 @@
 
 [Video](<https://player.simplecast.com/2e1c9b3a-9393-48a6-a18c-3a96bcdc2e6d>)
 
+## [@ElliotC1 · 2026-12-15T22:31:46+00:00](<https://x.com/i/status/2132966877613961398>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":1795,"id":"2132966868067729408","type":"photo","url":"https://pbs.twimg.com/media/HZnSEMjawAAod-P.jpg","width":2356}],"post_id":"2132966877613961398","post_url":"https://x.com/i/status/2132966877613961398","posted_at":"2026-12-15T22:31:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132577032668401793","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 23 hunger striking outside @AnthropicAI until they put an x-risk warning in Claude. It's becoming increasingly difficult to stand up, though remaining upright and walking for short periods are still possible. I haven't been this skinny (154lbs, 6'0") since middle school. I now spend about 95% of my time laying down.
+
+**Quote** · <https://x.com/i/status/2132577032668401793> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnSEMjawAAod-P?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnSEMjawAAod-P.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnSEMjawAAod-P?format=jpg&amp;name=orig>)
+
 ## [@clintgibler · 2026-12-15T22:38:07+00:00](<https://x.com/i/status/2132968472053444716>)
 
 <!-- radar-post {"author":{"handle":"clintgibler","id":"720576770","name":"Clint Gibler"},"kind":"repost","post_id":"2132968472053444716","post_url":"https://x.com/i/status/2132968472053444716","posted_at":"2026-12-15T22:38:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","links":["https://openai.com/index/dynamic-weird-machine-programming/","https://t.co/wkwXckNGVt"],"media":[{"height":1098,"id":"2132960471305113600","type":"photo","url":"https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg","width":1674}],"post_id":"2132963443158511930","post_url":"https://x.com/i/status/2132963443158511930","posted_at":"2026-12-15T22:18:08+00:00"},"quotes":"https://x.com/i/status/2132963443158511930","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -276420,6 +276607,28 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZnMP2wXUAA4cVe?format=jpg&amp;name=orig>)
+
+## [@DavidSKrueger · 2026-12-15T23:16:05+00:00](<https://x.com/i/status/2132978030440255521>)
+
+<!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2132978030440255521","post_url":"https://x.com/i/status/2132978030440255521","posted_at":"2026-12-15T23:16:05+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> In the last 5 days, I've heard from 3 different sources something along the lines of "right wing tech billionaires don't want AI handover and are kinda freaking out."
+>
+> The current AI race is in virtually nobody's interest.
+
+**Reposted by** @robbensinger · repost time unknown
+
+## [@peterwildeford · 2026-12-15T23:19:08+00:00](<https://x.com/i/status/2132978797763002539>)
+
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2132978797763002539","post_url":"https://x.com/i/status/2132978797763002539","posted_at":"2026-12-15T23:19:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132963828644106476","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Seems great
+
+**Quote** · <https://x.com/i/status/2132963828644106476> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@JerusalemDemsas · 2026-12-15T23:26:55+00:00](<https://x.com/i/status/2132980753529188413>)
 
@@ -276673,6 +276882,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132591334284238848/vid/avc1/1080x1408/onbtoh_yr-AJm2_N.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132591334284238848/img/R-7oiwOGD7CeE_bc.jpg>)
+
+## [@tombibbys · 2026-12-16T01:17:45+00:00](<https://x.com/i/status/2133008647777046619>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/reyEBhOsmi"],"media":[{"duration":73.152,"format":"video/mp4","height":2160,"id":"2133008521247465472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133008521247465472/img/pSSnd0oCFru7AsWc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133008521247465472/vid/avc1/3840x2160/Eh_pl5U8YmHLwpGd.mp4","width":3840}],"post_id":"2133008647777046619","post_url":"https://x.com/i/status/2133008647777046619","posted_at":"2026-12-16T01:17:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I FUCKING LOVE HUMANITY.&#32;
+>
+> Our survival is non-negotiable. https://t.co/reyEBhOsmi
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/reyEBhOsmi>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133008521247465472/img/pSSnd0oCFru7AsWc.jpg>)](<https://video.twimg.com/amplify_video/2133008521247465472/vid/avc1/3840x2160/Eh_pl5U8YmHLwpGd.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133008521247465472/vid/avc1/3840x2160/Eh_pl5U8YmHLwpGd.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133008521247465472/img/pSSnd0oCFru7AsWc.jpg>)
 
 ## [@nick_field90 · 2026-12-16T01:21:35+00:00](<https://x.com/i/status/2133009611355775311>)
 
@@ -276954,17 +277182,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HZoPqf5XAAE3EZJ?format=jpg&amp;name=orig>)
 
-## [@robbensinger · 2026-12-16T03:08:56+00:00](<https://x.com/i/status/2133036626687434754>)
-
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2133036626687434754","post_url":"https://x.com/i/status/2133036626687434754","posted_at":"2026-12-16T03:08:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> Why on earth did you cut the context that you and Clark were only discussing human extinction in the next two years? THAT SEEMS PRETTY DIFFERENT, NO? 'Human extinction is for-sure at least three years away' is a PRETTY DIFFERENT message from what viewers will take away!
-
-**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
-
-**Reposted by** @allTheYud · repost time unknown
-
 ## [@blakeyoh · 2026-12-16T03:21:01+00:00](<https://x.com/i/status/2133039669998686694>)
 
 <!-- radar-post {"author":{"handle":"blakeyoh","id":"1912691962127282176","name":"kxb"},"kind":"repost","links":["https://t.co/8lXjiECyBM"],"media":[{"height":976,"id":"2133038792651018240","type":"photo","url":"https://pbs.twimg.com/media/HZoTewgXkAA0bKV.jpg","width":1154}],"post_id":"2133039669998686694","post_url":"https://x.com/i/status/2133039669998686694","posted_at":"2026-12-16T03:21:01+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -277138,12 +277355,12 @@
 
 ## [@shoshovelvel · 2026-12-16T05:11:52+00:00](<https://x.com/i/status/2133067565383778534>)
 
-<!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2133067565383778534","post_url":"https://x.com/i/status/2133067565383778534","posted_at":"2026-12-16T05:11:52+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2133067565383778534","post_url":"https://x.com/i/status/2133067565383778534","posted_at":"2026-12-16T05:11:52+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > i don't really understand the p(orwell) people's perspective. if we want to avoid a dystopia where we are controlled by a narrow group of elites, surely we should stop the frontier labs from building the rule the world machine?
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
