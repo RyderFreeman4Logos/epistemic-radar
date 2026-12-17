@@ -291607,14 +291607,14 @@
 
 ## [@ONagel33303 · 2026-12-17T05:13:27+00:00](<https://x.com/i/status/2133430350735147016>)
 
-<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/kDS54vImhZ"],"media":[{"height":1350,"id":"2133430317633753089","type":"photo","url":"https://pbs.twimg.com/media/HZt3kgub0AE2cR4.jpg","width":1080}],"post_id":"2133430350735147016","post_url":"https://x.com/i/status/2133430350735147016","posted_at":"2026-12-17T05:13:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133320766494265628","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/kDS54vImhZ"],"media":[{"height":1350,"id":"2133430317633753089","type":"photo","url":"https://pbs.twimg.com/media/HZt3kgub0AE2cR4.jpg","width":1080}],"post_id":"2133430350735147016","post_url":"https://x.com/i/status/2133430350735147016","posted_at":"2026-12-17T05:13:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133320766494265628","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/kDS54vImhZ
 
 **Quote** · <https://x.com/i/status/2133320766494265628> · shown elsewhere
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/kDS54vImhZ>
 
@@ -291771,6 +291771,50 @@
 > DeepSeek-V4.1-Flash-1214 for 4x DGX Sparks. Contribute to MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks development by creating an account on GitHub.
 
 **Links** · <https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks> · <https://t.co/s3RcU7ggbD>
+
+## [@V_brigade_Eric · 2026-12-17T12:02:40+00:00](<https://x.com/i/status/2133533333628084466>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/qqHMTLuNnV"],"media":[{"duration":43.633,"format":"video/mp4","height":720,"id":"2133533287591374848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4","width":1280}],"post_id":"2133533333628084466","post_url":"https://x.com/i/status/2133533333628084466","posted_at":"2026-12-17T12:02:40+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 不幸的是，对X上整天得意洋洋的粉红、自干五、以及台湾亲共党……来说，无论你们嘴里批判的其它国家如何腐朽、如何没落、如何分裂、如何冲突……
+>
+> 只要还在天天揭天天吵，就还好。
+>
+> 只有伟光正的党国，已经在一片禁评删帖的岁月静好中，彻底烂掉了，偶尔掀开一道缝，才能闻见那腐气冲天的尸臭。 https://t.co/qqHMTLuNnV
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Links** · <https://t.co/qqHMTLuNnV>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg>)](<https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg>)
+
+## [@V_brigade_Eric · 2026-12-17T12:35:22+00:00](<https://x.com/i/status/2133541561812275623>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/CWXyLlYsgH"],"media":[{"duration":134.631,"format":"video/mp4","height":720,"id":"2133541484259581952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4","width":1280}],"post_id":"2133541561812275623","post_url":"https://x.com/i/status/2133541561812275623","posted_at":"2026-12-17T12:35:22+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 不说的话，乍一看，还以为是哪个西方国家的特种部队。
+>
+> 结果，是地球上对女性最残酷最暗无天日连名字都要被抹去的地方——阿富汗伊斯兰酋长国。
+>
+> 一处文明的马里亚纳海沟，在美军遗留的海量装备武装下，在东方神秘大国的事实承认和经贸支持下，竟日益人模狗样，支棱起来了。
+>
+> 可悲。 https://t.co/CWXyLlYsgH
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Links** · <https://t.co/CWXyLlYsgH>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
