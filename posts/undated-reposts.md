@@ -13163,10 +13163,12 @@
 
 ## [@tomekkorbak · 2024-05-05T17:48:29+00:00](<https://x.com/i/status/1787177560666689609>)
 
-<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","link_card":{"title":"The Reversal Curse: LLMs trained on \"A is B\" fail to learn...","url":"https://arxiv.org/abs/2309.12288"},"links":["https://arxiv.org/abs/2309.12288","https://t.co/kMHeyLIzCq"],"post_id":"1787177560666689609","post_url":"https://x.com/i/status/1787177560666689609","posted_at":"2024-05-05T17:48:29+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","link_card":{"title":"The Reversal Curse: LLMs trained on \"A is B\" fail to learn...","url":"https://arxiv.org/abs/2309.12288"},"links":["https://arxiv.org/abs/2309.12288","https://t.co/kMHeyLIzCq"],"post_id":"1787177560666689609","post_url":"https://x.com/i/status/1787177560666689609","posted_at":"2024-05-05T17:48:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"reply","links":["https://arxiv.org/abs/2310.13548","https://t.co/Zf35CBzHkp"],"post_id":"1787177205266513965","post_url":"https://x.com/i/status/1787177205266513965","posted_at":"2024-05-05T17:47:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"original","post_id":"1787176634954523110","post_url":"https://x.com/i/status/1787176634954523110","posted_at":"2024-05-05T17:44:48+00:00"},"reply_to":"https://x.com/i/status/1787176634954523110"},"reply_to":"https://x.com/i/status/1787177205266513965","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > @MrinankSharma @megtong_ @AnthropicAI On Wednesday, during the afternoon poster session, @balesni, @OwainEvans_UK  and I are presenting The Reversal Curse: LLMs trained on “A is B” fail to learn “B is A”. That’s poster #48. Drop by to learn about a surprising blindspot of LLMs. 🧐https://t.co/kMHeyLIzCq
+
+**Reply to** · <https://x.com/i/status/1787177205266513965>
 
 **Reposted by** @balesni · repost time unknown
 
@@ -13176,6 +13178,20 @@
 > We expose a surprising failure of generalization in auto-regressive large language models (LLMs). If a model is trained on a sentence of the form "A is B", it will not automatically generalize to...
 
 **Links** · <https://arxiv.org/abs/2309.12288> · <https://t.co/kMHeyLIzCq>
+
+### [@tomekkorbak · 2024-05-05T17:47:04+00:00](<https://x.com/i/status/1787177205266513965>) · Reply context for [@tomekkorbak](<https://x.com/i/status/1787177560666689609>)
+
+<!-- radar-text reply_post.text -->
+> On Tuesday, I’m presenting Towards Understanding Sycophancy in Language Models, awesome work led by @MrinankSharma and @megtong_ and others at @AnthropicAI. Check out poster #129 at 10:45am to learn how human feedback contributes to LLM sycophancy. https://t.co/Zf35CBzHkp
+
+**Reply to** · <https://x.com/i/status/1787176634954523110>
+
+**Links** · <https://arxiv.org/abs/2310.13548> · <https://t.co/Zf35CBzHkp>
+
+#### [@tomekkorbak · 2024-05-05T17:44:48+00:00](<https://x.com/i/status/1787176634954523110>) · Reply context for [@tomekkorbak](<https://x.com/i/status/1787177205266513965>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> I'm in Vienna for #ICLR2024! DM me if you'd like to chat about LLMs and AI safety, in particular RLHF and dangerous capability evaluations. I'll be co-presenting three awesome papers! 🧵
 
 ## [@ClassicalTheis · 2024-05-07T00:10:48+00:00](<https://x.com/i/status/1787636162053497290>)
 
