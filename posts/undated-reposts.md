@@ -25673,6 +25673,17 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/1905296453938839553/pu/vid/avc1/1920x1080/DYzmvwDmiP-EGUwp.mp4>) · [Cover](<https://pbs.twimg.com/media/GnD_24yWAAEjip2.jpg>)
 
+## [@FelixCLC_ · 2025-03-27T17:44:04+00:00](<https://x.com/i/status/1905314896126116004>)
+
+<!-- radar-post {"author":{"handle":"FelixCLC_","id":"364815451","name":"@fcompp lea char (Bay 7-13, Austin 14-17)"},"kind":"repost","post_id":"1905314896126116004","post_url":"https://x.com/i/status/1905314896126116004","posted_at":"2025-03-27T17:44:04+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+
+<!-- radar-text text -->
+> Hey Folks! cool little FOSS community tool released for simulating the way @tenstorrent Hardware works!&#32;
+>
+> Namely the way the tensix instruction stream operates! And allowing it to be simulated! Link in next
+
+**Reposted by** @tenstorrent · repost time unknown
+
 ## [@ASPI_org · 2025-03-27T22:09:00+00:00](<https://x.com/i/status/1905381566794400273>)
 
 <!-- radar-post {"author":{"handle":"ASPI_org","id":"263483174","name":"ASPI"},"kind":"repost","links":["http://bit.ly/422xPW7","https://t.co/mOZKWfsNf7","https://t.co/ru5JmIa0b4"],"media":[{"height":356,"id":"1905376831580307456","type":"photo","url":"https://pbs.twimg.com/media/GnFCIhmagAAJnRW.png","width":624}],"post_id":"1905381566794400273","post_url":"https://x.com/i/status/1905381566794400273","posted_at":"2025-03-27T22:09:00+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
