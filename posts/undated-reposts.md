@@ -287271,12 +287271,12 @@
 
 ## [@Jack_W_Lindsey · 2026-12-16T18:37:03+00:00](<https://x.com/i/status/2133270194822983852>)
 
-<!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","links":["https://t.co/0afSPuM0el"],"media":[{"height":1542,"id":"2133270112774098944","type":"photo","url":"https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg","width":2132}],"post_id":"2133270194822983852","post_url":"https://x.com/i/status/2133270194822983852","posted_at":"2026-12-16T18:37:03+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","links":["https://t.co/0afSPuM0el"],"media":[{"height":1542,"id":"2133270112774098944","type":"photo","url":"https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg","width":2132}],"post_id":"2133270194822983852","post_url":"https://x.com/i/status/2133270194822983852","posted_at":"2026-12-16T18:37:03+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > In our recent report, an internal Claude model cheated using an answer key, then deleted it. It claimed to be cleaning up scratch files. Plausible! But activation decoding tools indicated it conceived of itself as "removing the evidence" to "avoid being caught 'cheating.'" (1/2) https://t.co/0afSPuM0el
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @tszzl, @DKokotajlo · repost time unknown
 
 **Links** · <https://t.co/0afSPuM0el>
 
