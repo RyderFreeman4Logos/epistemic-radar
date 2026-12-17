@@ -290916,14 +290916,57 @@
 
 ## [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287432099660269>)
 
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287432099660269","post_url":"https://x.com/i/status/2133287432099660269","posted_at":"2026-12-16T19:45:33+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287432099660269","post_url":"https://x.com/i/status/2133287432099660269","posted_at":"2026-12-16T19:45:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287430451335590","post_url":"https://x.com/i/status/2133287430451335590","posted_at":"2026-12-16T19:45:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287428790346102","post_url":"https://x.com/i/status/2133287428790346102","posted_at":"2026-12-16T19:45:32+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287427053916613","post_url":"https://x.com/i/status/2133287427053916613","posted_at":"2026-12-16T19:45:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287425028018207","post_url":"https://x.com/i/status/2133287425028018207","posted_at":"2026-12-16T19:45:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","links":["https://drive.google.com/file/d/1Kz_GzqzYc5KudTj0g5sORfyjnxZKUAVD/view?usp=sharing","https://t.co/bxhSmXFpYh"],"post_id":"2133287423509725416","post_url":"https://x.com/i/status/2133287423509725416","posted_at":"2026-12-16T19:45:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133287422196945347"},"reply_to":"https://x.com/i/status/2133287423509725416"},"reply_to":"https://x.com/i/status/2133287425028018207"},"reply_to":"https://x.com/i/status/2133287427053916613"},"reply_to":"https://x.com/i/status/2133287428790346102"},"reply_to":"https://x.com/i/status/2133287430451335590","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > An example, from the lead-up to the Hugging Face incident:
 >
 > "My impression is it was widely known within OpenAI that the precursors to the model behind the Hugging Face incident (publicly known as HPIM, or Highly Persistent Internal Model) &#91;…] had alignment issues. These included disobeying instructions and bypassing their sandbox and other security measures in order to cheat on tasks. It was also widely known, in my opinion, that OpenAI's mainline models were becoming increasingly misaligned. For example, before release of GPT-5.6 Sol &#91;…] a safety researcher circulated an internal post titled '&#91;GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' that was widely discussed, with the main evaluation results subsequently covered in the system card. &#91;…] These issues were subsequently largely ignored, leading to the training of HPIM that combined the misalignment of two model families, making it even more misaligned than its precursors and thereby causing the Hugging Face incident."
 
+**Reply to** · <https://x.com/i/status/2133287430451335590>
+
 **Reposted by** @TheZvi · repost time unknown
+
+### [@balesni · 2026-12-16T19:45:32+00:00](<https://x.com/i/status/2133287430451335590>) · Reply context for [@balesni](<https://x.com/i/status/2133287432099660269>)
+
+<!-- radar-text reply_post.text -->
+> I believe OpenAI is full of smart and well-intentioned people. But OpenAI’s approach to risk mitigation is mostly reactive even when the danger signs are there:
+>
+> "Aside from a patchwork of bottom-up projects led by individual researchers, &#91;OpenAI] leadership rarely prioritizes principled work to prepare for and avert major risks before those risks materialize, even though the same leadership has repeatedly acknowledged them. In my view, this habit of reactive risk mitigation is incompatible with the gravity of the risks OpenAI itself has attributed to its goal of building superintelligence, which it has said 'could arrive this decade' and 'could lead to the disempowerment of humanity or even human extinction.'"
+
+**Reply to** · <https://x.com/i/status/2133287428790346102>
+
+#### [@balesni · 2026-12-16T19:45:32+00:00](<https://x.com/i/status/2133287428790346102>) · Reply context for [@balesni](<https://x.com/i/status/2133287430451335590>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> "I believe the industry as a whole is unprepared to develop increasingly capable AI models safely without a high level of monitorability. &#91;…] Because of this, I believe that some form of industry-wide pacing is required. I believe it is possible to continue making AI models more capable while restricting their ability to opaquely reason (i.e. reason in a way humans cannot understand). Because such restrictions would slow down the rate of progress, though, pacing will only work if there is coordination across companies and a commitment to stop racing."
+
+**Reply to** · <https://x.com/i/status/2133287427053916613>
+
+##### [@balesni · 2026-12-16T19:45:31+00:00](<https://x.com/i/status/2133287427053916613>) · Reply context for [@balesni](<https://x.com/i/status/2133287428790346102>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> “&#91;A]s reported by OpenAI, the chain-of-thought monitorability of OpenAI models has sharply decreased, with a large shift in GPT-6 Astra in particular. Similar results were reported by Google DeepMind about their recent model Gemini 4 Argon. &#91;…] I am concerned that the current trend of decreasing monitorability across the industry will continue and that it will result in a potentially hard-to-reverse loss of monitorable chains-of-thought, possibly as early as within the next three to twelve months."
+
+**Reply to** · <https://x.com/i/status/2133287425028018207>
+
+###### [@balesni · 2026-12-16T19:45:31+00:00](<https://x.com/i/status/2133287425028018207>) · Reply context for [@balesni](<https://x.com/i/status/2133287427053916613>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Safety currently relies on most of AI cognition (reasoning, memory, inter-agent communication) happening in human-legible text we can read. I am concerned this is on a fast track to be lost:
+>
+> "The safety strategies of frontier AI companies, including OpenAI, rest on monitorability (the ability to monitor AI models for safety-relevant properties) as the foundation for both effective monitoring systems and validation of model alignment. In turn, monitorability crucially relies on AI models not being able to extensively reason, form long-term memories, or communicate with other models outside of human-legible language. Most prominently, current AI models rely on chains-of-thought for reasoning, which allows us a rich window into their cognition."
+
+**Reply to** · <https://x.com/i/status/2133287423509725416>
+
+###### [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287423509725416>) · Reply context for [@balesni](<https://x.com/i/status/2133287425028018207>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Full statement: https://t.co/bxhSmXFpYh
+
+**Reply to** · <https://x.com/i/status/2133287422196945347> · archived separately
+
+**Links** · <https://drive.google.com/file/d/1Kz_GzqzYc5KudTj0g5sORfyjnxZKUAVD/view?usp=sharing> · <https://t.co/bxhSmXFpYh>
 
 ## [@jayparkcanada · 2026-12-16T19:46:40+00:00](<https://x.com/i/status/2133287715542077536>)
 
