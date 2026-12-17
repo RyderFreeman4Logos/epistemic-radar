@@ -290133,6 +290133,23 @@
 
 **Reposted by** @spiritbuun · repost time unknown
 
+## [@radshaan · 2026-12-17T02:21:47+00:00](<https://x.com/i/status/2133387147621421528>)
+
+<!-- radar-post {"author":{"handle":"radshaan","id":"899443081581408256","name":"Ishan"},"kind":"repost","links":["https://t.co/yhhNrVSdIV"],"media":[{"height":579,"id":"2133387145054470144","type":"photo","url":"https://pbs.twimg.com/media/HZtQTiVbQAAAAzz.jpg","width":1320}],"post_id":"2133387147621421528","post_url":"https://x.com/i/status/2133387147621421528","posted_at":"2026-12-17T02:21:47+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> He got a lot of flak for this at the time but he was basically right https://t.co/yhhNrVSdIV
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Links** · <https://t.co/yhhNrVSdIV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZtQTiVbQAAAAzz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZtQTiVbQAAAAzz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZtQTiVbQAAAAzz?format=jpg&amp;name=orig>)
+
 ## [@michaelhpage · 2026-12-17T02:52:49+00:00](<https://x.com/i/status/2133394960091390413>)
 
 <!-- radar-post {"author":{"handle":"michaelhpage","id":"235592114","name":"page"},"kind":"repost","post_id":"2133394960091390413","post_url":"https://x.com/i/status/2133394960091390413","posted_at":"2026-12-17T02:52:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133344473501553096","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
