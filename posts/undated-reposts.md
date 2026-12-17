@@ -255675,7 +255675,7 @@
 
 ## [@diz__zee · 2026-12-06T04:25:26+00:00](<https://x.com/i/status/2129431999442198890>)
 
-<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"dizzee"},"kind":"repost","links":["https://t.co/lR33r1gooH"],"media":[{"duration":14.26,"format":"video/mp4","height":586,"id":"2129431974192484352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129431974192484352/img/JlUCNl5M8o0fMHOa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129431974192484352/vid/avc1/930x586/PlpGjRh5-8ksQBlA.mp4","width":930}],"post_id":"2129431999442198890","post_url":"https://x.com/i/status/2129431999442198890","posted_at":"2026-12-06T04:25:26+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/lR33r1gooH"],"media":[{"duration":14.26,"format":"video/mp4","height":586,"id":"2129431974192484352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2129431974192484352/img/JlUCNl5M8o0fMHOa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2129431974192484352/vid/avc1/930x586/PlpGjRh5-8ksQBlA.mp4","width":930}],"post_id":"2129431999442198890","post_url":"https://x.com/i/status/2129431999442198890","posted_at":"2026-12-06T04:25:26+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > ilya and dwarkesh start to feel the christmas cheer https://t.co/lR33r1gooH
