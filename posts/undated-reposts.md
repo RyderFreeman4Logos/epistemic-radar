@@ -49459,6 +49459,52 @@
 
 **Links** · <https://t.co/lbxgP11I4I> · <https://www.anthropic.com/research/AI-assistance-coding-skills>
 
+## [@liron · 2026-02-01T15:25:51+00:00](<https://x.com/i/status/2017982735629853177>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","post_id":"2017982735629853177","post_url":"https://x.com/i/status/2017982735629853177","posted_at":"2026-02-01T15:25:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"quote","links":["https://t.co/JZ5KAaS8iW"],"media":[{"height":1024,"id":"1990131990205452288","type":"photo","url":"https://pbs.twimg.com/media/G55egDxWUAA5zm4.jpg","width":1024}],"post_id":"1990132093452513524","post_url":"https://x.com/i/status/1990132093452513524","posted_at":"2025-11-16T18:57:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"},"kind":"original","post_id":"1990116666194456651","post_url":"https://x.com/i/status/1990116666194456651","posted_at":"2025-11-16T17:56:02+00:00"},"quotes":"https://x.com/i/status/1990116666194456651"},"quotes":"https://x.com/i/status/1990132093452513524","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I think it's time to update that I was overrating the complexity class NP.
+>
+> Finding efficiently-verifiable solutions indicates high intelligence, but real-world optimization has more non-efficient-verifiability to it than I expected.
+>
+> What complexity class captures this — PSPACE?
+
+**Quote** · <https://x.com/i/status/1990132093452513524>
+
+**Reposted by** @liron · repost time unknown
+
+### [@liron · 2025-11-16T18:57:20+00:00](<https://x.com/i/status/1990132093452513524>) · Quoted by [@liron](<https://x.com/i/status/2017982735629853177>)
+
+<!-- radar-text quote_post.text -->
+> Hear me out, 100% serious: https://t.co/JZ5KAaS8iW
+
+**Quote** · <https://x.com/i/status/1990116666194456651>
+
+**Links** · <https://t.co/JZ5KAaS8iW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G55egDxWUAA5zm4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G55egDxWUAA5zm4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G55egDxWUAA5zm4?format=jpg&amp;name=orig>)
+
+#### [@karpathy · 2025-11-16T17:56:02+00:00](<https://x.com/i/status/1990116666194456651>) · Quoted by [@liron](<https://x.com/i/status/1990132093452513524>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Sharing an interesting recent conversation on AI's impact on the economy.
+>
+> AI has been compared to various historical precedents: electricity, industrial revolution, etc., I think the strongest analogy is that of AI as a new computing paradigm (Software 2.0) because both are fundamentally about the automation of digital information processing.
+>
+> If you were to forecast the impact of computing on the job market in ~1980s, the most predictive feature of a task/job you'd look at is to what extent the algorithm of it is fixed, i.e. are you just mechanically transforming information according to rote, easy to specify rules (e.g. typing, bookkeeping, human calculators, etc.)? Back then, this was the class of programs that the computing capability of that era allowed us to write (by hand, manually).
+>
+> With AI now, we are able to write new programs that we could never hope to write by hand before. We do it by specifying objectives (e.g. classification accuracy, reward functions), and we search the program space via gradient descent to find neural networks that work well against that objective. This is my Software 2.0 blog post from a while ago. In this new programming paradigm then, the new most predictive feature to look at is verifiability. If a task/job is verifiable, then it is optimizable directly or via reinforcement learning, and a neural net can be trained to work extremely well. It's about to what extent an AI can "practice" something. The environment has to be resettable (you can start a new attempt), efficient (a lot attempts can be made), and rewardable (there is some automated process to reward any specific attempt that was made).
+>
+> The more a task/job is verifiable, the more amenable it is to automation in the new programming paradigm. If it is not verifiable, it has to fall out from neural net magic of generalization fingers crossed, or via weaker means like imitation. This is what's driving the "jagged" frontier of progress in LLMs. Tasks that are verifiable progress rapidly, including possibly beyond the ability of top experts (e.g. math, code, amount of time spent watching videos, anything that looks like puzzles with correct answers), while many others lag by comparison (creative, strategic, tasks that combine real-world knowledge, state, context and common sense).&#32;
+>
+> Software 1.0 easily automates what you can specify.
+> Software 2.0 easily automates what you can verify.
+
 ## [@moritzthuening · 2026-02-01T20:22:31+00:00](<https://x.com/i/status/2018057396765991217>)
 
 <!-- radar-post {"author":{"handle":"moritzthuening","id":"793798022","name":"Moritz Thüning"},"kind":"repost","links":["https://t.co/GSZM9Gshoh"],"media":[{"height":2048,"id":"2018057366797721601","type":"photo","url":"https://pbs.twimg.com/media/HAGUe6RWoAEFycP.jpg","width":1536},{"height":2048,"id":"2018057366818725888","type":"photo","url":"https://pbs.twimg.com/media/HAGUe6WXIAAEmHW.jpg","width":1536},{"height":2048,"id":"2018057366801891328","type":"photo","url":"https://pbs.twimg.com/media/HAGUe6SWQAASFry.jpg","width":1536}],"post_id":"2018057396765991217","post_url":"https://x.com/i/status/2018057396765991217","posted_at":"2026-02-01T20:22:31+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
@@ -138925,6 +138971,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HUvmWEtWwAEpb_T?format=jpg&amp;name=orig>)
 
+## [@DavidDeutschOxf · 2026-10-16T10:58:16+00:00](<https://x.com/i/status/2111049077701877884>)
+
+<!-- radar-post {"author":{"handle":"DavidDeutschOxf","id":"841709695","name":"David Deutsch"},"kind":"repost","links":["https://chatgpt.com/s/cx_6ad201b0822081918ddf7d9ed3e4ed96","https://t.co/8n11AnQM0f"],"post_id":"2111049077701877884","post_url":"https://x.com/i/status/2111049077701877884","posted_at":"2026-10-16T10:58:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"original","links":["https://t.co/2nimF0KrjO"],"media":[{"height":2048,"id":"2110714631027122176","type":"photo","url":"https://pbs.twimg.com/media/HUrDxhyXYAApuwV.jpg","width":942},{"height":2048,"id":"2110714631014567936","type":"photo","url":"https://pbs.twimg.com/media/HUrDxhvX0AApQxx.jpg","width":942},{"height":2048,"id":"2110714631022862336","type":"photo","url":"https://pbs.twimg.com/media/HUrDxhxWYAAbXyX.jpg","width":942},{"height":2048,"id":"2110714631018749953","type":"photo","url":"https://pbs.twimg.com/media/HUrDxhwXoAEOFi0.jpg","width":942}],"post_id":"2110714659288617429","post_url":"https://x.com/i/status/2110714659288617429","posted_at":"2026-10-15T12:49:24+00:00"},"quotes":"https://x.com/i/status/2110714659288617429","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I checked this and my version, on the highest available depth, gave the same answer. https://t.co/8n11AnQM0f I am cancelling my subscription. @sama @OpenAI @gdb
+
+**Quote** · <https://x.com/i/status/2110714659288617429>
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://chatgpt.com/s/cx_6ad201b0822081918ddf7d9ed3e4ed96> · <https://t.co/8n11AnQM0f>
+
+### [@liron · 2026-10-15T12:49:24+00:00](<https://x.com/i/status/2110714659288617429>) · Quoted by [@DavidDeutschOxf](<https://x.com/i/status/2111049077701877884>)
+
+<!-- radar-text quote_post.text -->
+> GPT is epistemically compromised. https://t.co/2nimF0KrjO
+
+**Links** · <https://t.co/2nimF0KrjO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HUrDxhyXYAApuwV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUrDxhyXYAApuwV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUrDxhyXYAApuwV?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HUrDxhvX0AApQxx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUrDxhvX0AApQxx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUrDxhvX0AApQxx?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HUrDxhxWYAAbXyX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUrDxhxWYAAbXyX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUrDxhxWYAAbXyX?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HUrDxhwXoAEOFi0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUrDxhwXoAEOFi0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUrDxhwXoAEOFi0?format=jpg&amp;name=orig>)
+
 ## [@KeystoneCN · 2026-10-16T12:01:00+00:00](<https://x.com/i/status/2111064866488266872>)
 
 <!-- radar-post {"author":{"handle":"KeystoneCN","id":"1497471251497234433","name":"Keystone 中文"},"kind":"repost","media":[{"duration":148.584,"format":"video/mp4","height":1080,"id":"2111034116582088704","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2111034116582088704/img/Kyyi7S5DnY7Rhdse.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2111034116582088704/vid/avc1/1440x1080/FEgnWKRwZ3P3gzqP.mp4","width":1440}],"post_id":"2111064866488266872","post_url":"https://x.com/i/status/2111064866488266872","posted_at":"2026-10-16T12:01:00+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -140082,6 +140166,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HU1xqo2acAAALYX?format=jpg&amp;name=orig>)
 
+## [@liron · 2026-10-17T16:14:19+00:00](<https://x.com/i/status/2111491003907531106>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/BX60EWnC9K"],"media":[{"duration":60.76,"format":"video/mp4","height":720,"id":"2111487833999335424","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2111487833999335424/img/tWWdH2dRi9rQnDhH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2111487833999335424/vid/avc1/1280x720/y1UNI7UauWcS28p7.mp4","width":1280}],"post_id":"2111491003907531106","post_url":"https://x.com/i/status/2111491003907531106","posted_at":"2026-10-17T16:14:19+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Ladies and gentleman, @bhorowitz's latest argument:
+>
+> 💁‍♂️ Bill Gates “induced” COVID via his pandemic preparation efforts. Similarly, Anthropic "manifests" human extinction from ASI because the very act of worrying drives them to create AI that thinks it's smarter than us. https://t.co/BX60EWnC9K
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/BX60EWnC9K>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2111487833999335424/img/tWWdH2dRi9rQnDhH.jpg>)](<https://video.twimg.com/amplify_video/2111487833999335424/vid/avc1/1280x720/y1UNI7UauWcS28p7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2111487833999335424/vid/avc1/1280x720/y1UNI7UauWcS28p7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2111487833999335424/img/tWWdH2dRi9rQnDhH.jpg>)
+
 ## [@MainCaseZ · 2026-10-17T16:57:48+00:00](<https://x.com/i/status/2111501948340085179>)
 
 <!-- radar-post {"author":{"handle":"MainCaseZ","id":"1655026129894535168","name":"Main CaseZ·張"},"kind":"repost","link_card":{"title":"Tutti — brand campaigns for creators on 𝕏","url":"https://tutti.so/join?ref=Q9DG2X"},"links":["https://t.co/L3CMgS9TX7","https://tutti.so/join?ref=Q9DG2X"],"post_id":"2111501948340085179","post_url":"https://x.com/i/status/2111501948340085179","posted_at":"2026-10-17T16:57:48+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng Liu"}]} -->
@@ -140160,6 +140263,32 @@
 > @NVIDIAAI @NVIDIARTXSpark @nvidia
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@MisfitPatriot · 2026-10-17T20:48:40+00:00](<https://x.com/i/status/2111560046886662160>)
+
+<!-- radar-post {"author":{"handle":"MisfitPatriot","id":"1587609797192466434","name":"The Misfit Patriot"},"kind":"repost","post_id":"2111560046886662160","post_url":"https://x.com/i/status/2111560046886662160","posted_at":"2026-10-17T20:48:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DrEliDavid","id":"801203059359678464","name":"Dr. Eli David"},"kind":"original","links":["https://t.co/CNWd1M1iiE"],"media":[{"duration":15.317,"format":"video/mp4","height":924,"id":"2111435027900698624","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2111435027900698624/img/-3qYc8GwyarVdxIX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2111435027900698624/vid/avc1/1644x924/yWIPUzk3UmIr2ky6.mp4","width":1644}],"post_id":"2111478964023615872","post_url":"https://x.com/i/status/2111478964023615872","posted_at":"2026-10-17T15:26:29+00:00"},"quotes":"https://x.com/i/status/2111478964023615872","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I’m just gonna come right out and say it, because everyone knows it’s true.&#32;
+>
+> What’s happening in France right now, is a genocide.
+
+**Quote** · <https://x.com/i/status/2111478964023615872>
+
+**Reposted by** @liron · repost time unknown
+
+### [@DrEliDavid · 2026-10-17T15:26:29+00:00](<https://x.com/i/status/2111478964023615872>) · Quoted by [@MisfitPatriot](<https://x.com/i/status/2111560046886662160>)
+
+<!-- radar-text quote_post.text -->
+> The cycle of violence in France must stop. Israel is calling on BOTH sides to show restraint, and engage in negotiations for a two-state solution. https://t.co/CNWd1M1iiE
+
+**Links** · <https://t.co/CNWd1M1iiE>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2111435027900698624/img/-3qYc8GwyarVdxIX.jpg>)](<https://video.twimg.com/amplify_video/2111435027900698624/vid/avc1/1644x924/yWIPUzk3UmIr2ky6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2111435027900698624/vid/avc1/1644x924/yWIPUzk3UmIr2ky6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2111435027900698624/img/-3qYc8GwyarVdxIX.jpg>)
 
 ## [@elonmusk · 2026-10-18T00:11:04+00:00](<https://x.com/i/status/2111610981046452541>)
 
@@ -142944,6 +143073,54 @@
 [![Photo 3](<https://pbs.twimg.com/media/HVF5ruObAAE0XxR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVF5ruObAAE0XxR.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVF5ruObAAE0XxR?format=jpg&amp;name=orig>)
+
+## [@liron · 2026-10-20T18:12:31+00:00](<https://x.com/i/status/2112607915194409391>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"duration":53.541,"format":"video/mp4","height":1620,"id":"2112607362716487681","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2112607362716487681/img/J4KB-SNPR4JsFzBp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2112607362716487681/vid/avc1/1080x1620/-nC7r-uAumjCI55j.mp4","width":1080}],"post_id":"2112607915194409391","post_url":"https://x.com/i/status/2112607915194409391","posted_at":"2026-10-20T18:12:31+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> NEW: “AI Chernobyl” Will Scare Trump and Xi To Order An Immediate Pause
+>
+> The famously charismatic AI policy duo of @JeremieCHarris and @Harris_Edouard, physicists and cofounders of Gladstone AI, joined me on Doom Debates to discuss their Trump–Xi handshake deal scenario and the exact degree to which Yudkowsky is right.
+>
+> Ed &amp; Jeremie expect we'll see an AI warning shot that finally scares Trump and Xi to negotiate an AI slowdown. In the meantime, the US better get various enforcement tools ready to make a future deal stick.
+>
+> Their background is impressive:
+>
+> 👉 They pivoted their careers around the AI threat in 2016, long before ChatGPT brought AI into the mainstream
+>
+> 👉 They’ve built relationships with senior government decisionmakers without a prior national security background
+>
+> 👉 They have an incredible talent for communicating about this with the average Joe (Rogan)
+>
+> Topics covered:
+> ⬜ The GPT-3 wake-up call
+> ⬜ AI risk outside the EA community
+> ⬜ The Harris brothers' backgrounds
+> ⬜ Yudkowsky and quantum many-worlds
+> ⬜ SharpestMinds and leaving academia
+> ⬜ Briefing the US Government
+> ⬜ How Gladstone AI pays the bills
+> ⬜ The Trump-Xi phone call
+> ⬜ AI Chernobyl
+> ⬜ Verifying China's AI slowdown
+> ⬜ Espionage and lab security
+> ⬜ Offensive operations and deterrence
+> ⬜ The US-China AI lead
+> ⬜ Why a treaty won't happen
+> ⬜ Warning shots and extinction
+> ⬜ What's Your P(Doom)™?
+> ⬜ PauseAI and movement politics
+>
+> It's a uniquely fascinating episode about the geopolitics of saving humanity from ASI. Highly recommended! 👇
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2112607362716487681/img/J4KB-SNPR4JsFzBp.jpg>)](<https://video.twimg.com/amplify_video/2112607362716487681/vid/avc1/1080x1620/-nC7r-uAumjCI55j.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2112607362716487681/vid/avc1/1080x1620/-nC7r-uAumjCI55j.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2112607362716487681/img/J4KB-SNPR4JsFzBp.jpg>)
 
 ## [@ResilientCyber · 2026-10-20T18:37:46+00:00](<https://x.com/i/status/2112614267598045239>)
 
@@ -147716,6 +147893,17 @@
 **Quote** · <https://x.com/i/status/2113516292238147954> · shown elsewhere
 
 **Reposted by** @joshua_saxe · repost time unknown
+
+## [@jeremiecharris · 2026-10-23T16:15:45+00:00](<https://x.com/i/status/2113665689391116305>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2113665689391116305","post_url":"https://x.com/i/status/2113665689391116305","posted_at":"2026-10-23T16:15:45+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> In case anyone's wondering, the expectation at the frontier labs is basically this:
+>
+> 1) We grit our teeth as the world slogs its way through the cyber apocalypse. (They've been expecting it for years, and calling it the "vulnpocalypse" internally.)
+
+**Reposted by** @liron · repost time unknown
 
 ## [@gmiller · 2026-10-23T16:58:58+00:00](<https://x.com/i/status/2113676568405168366>)
 
@@ -152603,6 +152791,48 @@
 
 [Original image](<https://pbs.twimg.com/media/HVqO6aiXcAAq7Xi?format=jpg&amp;name=orig>)
 
+## [@liron · 2026-10-27T20:03:05+00:00](<https://x.com/i/status/2115172451554373979>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"duration":75.333,"format":"video/mp4","height":1620,"id":"2115163045789908992","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115163045789908992/img/LWHu_bthN6Qft-_f.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115163045789908992/vid/avc1/1080x1620/Md92ZWIyyx5YyUcx.mp4","width":1080}],"post_id":"2115172451554373979","post_url":"https://x.com/i/status/2115172451554373979","posted_at":"2026-10-27T20:03:05+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> 🌶️ NEW: Cybersecurity Expert @ZackKorman Claims P(Doom) &lt; 1%!
+>
+> AI is breaking out of sandboxes and launching increasingly powerful cyberattacks. Are we just in a temporary offense-favoring phase… or is cybersecurity the first front in humanity's desperate battle for survival against AGI?
+>
+> Zack Korman is the cofounder of Embroidery, an enterprise cybersecurity company that monitors autonomous AI agents and detects dangerous or unauthorized behavior.
+>
+> He was previously a self-described "doomer" who was reading Nick Bostrom at Oxford in 2016, but his views have shifted in recent years. Now he expects security failures to give humanity plenty of opportunities to learn, fight back, and stop risky superintelligence development if necessary.
+>
+> In this spicy episode, Zack and I clash on whether sandboxing and AI monitoring are hopeless strategies against ASI, whether competing superintelligences would keep each other in check, whether to expect instrumental convergence, and more.
+>
+> Our views are polar opposites, yet we had a good-faith object-level discussion about the structure of our beliefs and even passed each other's Ideological Turing Test!
+>
+> We cover:
+> ⬜ Zack's journey from law to AI security
+> ⬜ Why Zack stopped being a doomer
+> ⬜ What's Your P(Doom)?™
+> ⬜ Believing in ASI
+> ⬜ AI without tools
+> ⬜ Warning shots and time to react
+> ⬜ Country of geniuses in a datacenter
+> ⬜ Can we sandbox AI?
+> ⬜ Monitoring and layers of defense
+> ⬜ The case for accelerating
+> ⬜ Who presses the stop button?
+> ⬜ Humans, bacteria, and the limits of power
+>
+> Come to Doom Debates for the spicy dunks 🌶️&#32;
+> Stay for the productive exchange of ideas 🎓
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115163045789908992/img/LWHu_bthN6Qft-_f.jpg>)](<https://video.twimg.com/amplify_video/2115163045789908992/vid/avc1/1080x1620/Md92ZWIyyx5YyUcx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2115163045789908992/vid/avc1/1080x1620/Md92ZWIyyx5YyUcx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115163045789908992/img/LWHu_bthN6Qft-_f.jpg>)
+
 ## [@cristianoamon · 2026-10-27T20:09:48+00:00](<https://x.com/i/status/2115174142022664475>)
 
 <!-- radar-post {"author":{"handle":"cristianoamon","id":"234930762","name":"Cristiano R. Amon"},"kind":"repost","links":["https://t.co/aGKkUAsCeP","https://www.qualcomm.com/news/releases/2026/10/anduril-and-qualcomm-unveil-bluechip-to-rebuild-american-compute"],"media":[{"height":379,"id":"2115174127539720192","type":"photo","url":"https://pbs.twimg.com/media/HVqbqY4aEAAJLeZ.png","width":814}],"post_id":"2115174142022664475","post_url":"https://x.com/i/status/2115174142022664475","posted_at":"2026-10-27T20:09:48+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
@@ -153631,6 +153861,25 @@
 
 **Links** · <https://t.co/VtoLogqedD> · <https://tweetsoku.news/?p=524824>
 
+## [@ZackKorman · 2026-10-28T09:53:55+00:00](<https://x.com/i/status/2115381537675845744>)
+
+<!-- radar-post {"author":{"handle":"ZackKorman","id":"2279635218","name":"Zack Korman"},"kind":"repost","links":["https://t.co/iaISsmJirS"],"media":[{"height":548,"id":"2115380909885009921","type":"photo","url":"https://pbs.twimg.com/media/HVtXutJWsAEn0k5.jpg","width":988}],"post_id":"2115381537675845744","post_url":"https://x.com/i/status/2115381537675845744","posted_at":"2026-10-28T09:53:55+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I went on Doom Debates, a youtube show where I debate with a doomer, and they made this amazing thumbnail for the episode.
+>
+> This is me not worrying about extinction while the robots take over, it seems. https://t.co/iaISsmJirS
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/iaISsmJirS>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5?format=jpg&amp;name=orig>)
+
 ## [@divagr1925 · 2026-10-28T10:44:47+00:00](<https://x.com/i/status/2115394340357116169>)
 
 <!-- radar-post {"author":{"handle":"divagr1925","id":"1930581594705924096","name":"div (fp32)"},"kind":"repost","links":["https://t.co/aA7sAX8sDe"],"media":[{"duration":13.52,"format":"video/mp4","height":720,"id":"2115390746090237952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115390746090237952/img/O2d_O9rEssR_l5qF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115390746090237952/vid/avc1/1280x720/re3aWl-8X1nw-xGd.mp4","width":1280}],"post_id":"2115394340357116169","post_url":"https://x.com/i/status/2115394340357116169","posted_at":"2026-10-28T10:44:47+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -154191,6 +154440,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HSV77h5XAAA3CrT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HSV77h5XAAA3CrT.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HSV77h5XAAA3CrT?format=jpg&amp;name=orig>)
+
+## [@cooperssmith · 2026-10-28T16:07:51+00:00](<https://x.com/i/status/2115475642653266100>)
+
+<!-- radar-post {"author":{"handle":"cooperssmith","id":"1828499588061237248","name":"Cooper"},"kind":"repost","links":["https://t.co/UEwp4E9FOL"],"media":[{"height":350,"id":"2115475640010817536","type":"photo","url":"https://pbs.twimg.com/media/HVut4uXWQAA8ydN.jpg","width":1170}],"post_id":"2115475642653266100","post_url":"https://x.com/i/status/2115475642653266100","posted_at":"2026-10-28T16:07:51+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Not your average True Crime slop @liron https://t.co/UEwp4E9FOL
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/UEwp4E9FOL>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVut4uXWQAA8ydN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVut4uXWQAA8ydN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVut4uXWQAA8ydN?format=jpg&amp;name=orig>)
 
 ## [@dwarkeshpodcast · 2026-10-28T16:30:00+00:00](<https://x.com/i/status/2115481217126875328>)
 
@@ -154888,14 +155154,14 @@
 
 ## [@ONagel33303 · 2026-10-29T04:03:31+00:00](<https://x.com/i/status/2115655747652681803>)
 
-<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":38.499,"format":"video/mp4","height":1080,"id":"2115655706846347265","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115655706846347265/img/z7InOboDs9yVBTVP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115655706846347265/vid/avc1/1920x1080/7098r_mxLz-RdGsF.mp4","width":1920}],"post_id":"2115655747652681803","post_url":"https://x.com/i/status/2115655747652681803","posted_at":"2026-10-29T04:03:31+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","media":[{"duration":38.499,"format":"video/mp4","height":1080,"id":"2115655706846347265","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115655706846347265/img/z7InOboDs9yVBTVP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115655706846347265/vid/avc1/1920x1080/7098r_mxLz-RdGsF.mp4","width":1920}],"post_id":"2115655747652681803","post_url":"https://x.com/i/status/2115655747652681803","posted_at":"2026-10-29T04:03:31+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Microsoft CEO @satyanadella is no longer a believer in alignment by default:&#32;
 >
 > “I used to always think that alignment will just fall out. I no longer believe that. So I think this alignment thing may be a harder, different problem."
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @liron, @_NathanCalvin · repost time unknown
 
 **Media**
 
