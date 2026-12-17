@@ -284506,7 +284506,7 @@
 
 ## [@SamJWasserman · 2026-12-15T17:12:48+00:00](<https://x.com/i/status/2132886606516506681>)
 
-<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","post_id":"2132886606516506681","post_url":"https://x.com/i/status/2132886606516506681","posted_at":"2026-12-15T17:12:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lorenzofrankel","id":"1670849086562398208","name":"Lorenzo"},"kind":"original","post_id":"2132883902217802035","post_url":"https://x.com/i/status/2132883902217802035","posted_at":"2026-12-15T17:02:04+00:00"},"quotes":"https://x.com/i/status/2132883902217802035","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","post_id":"2132886606516506681","post_url":"https://x.com/i/status/2132886606516506681","posted_at":"2026-12-15T17:12:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lorenzofrankel","id":"1670849086562398208","name":"Lorenzo"},"kind":"quote","post_id":"2132883902217802035","post_url":"https://x.com/i/status/2132883902217802035","posted_at":"2026-12-15T17:02:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132883392769491448"},"quotes":"https://x.com/i/status/2132883902217802035","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Have had the best time so far working with Lorenzo and the team at Venice. 2027 will be an incredible year for all, we are only bound by our drive and imagination... lets push both together.
@@ -284529,6 +284529,8 @@
 > A true artist with deep filmmaking experience, Sam is exactly who we needed to help us build this. With the Venice Artists Division, he and I are going all in on creating a brand-new, AI-native filmmaking ecosystem with artists at the center.
 >
 > What you've all seen these past months at Venice is just the beginning. We have way more in store.
+
+**Quote** · <https://x.com/i/status/2132883392769491448> · archived separately
 
 ## [@ivanfioravanti · 2026-12-15T17:20:01+00:00](<https://x.com/i/status/2132888421504802932>)
 
@@ -287221,6 +287223,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=orig>)
+
+## [@edurdias · 2026-12-16T17:03:46+00:00](<https://x.com/i/status/2133246720637341938>)
+
+<!-- radar-post {"author":{"handle":"edurdias","id":"31044111","name":"Eduardo Dias"},"kind":"repost","links":["https://t.co/A6Fhwvx1oC"],"media":[{"height":880,"id":"2133246713565511680","type":"photo","url":"https://pbs.twimg.com/media/HZrQlWRXgAAebEg.jpg","width":2048}],"post_id":"2133246720637341938","post_url":"https://x.com/i/status/2133246720637341938","posted_at":"2026-12-16T17:03:46+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132869189526512018","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> I ran 13 decision-model deployments on one DGX Spark: 4,168 requests each, 0 failures.
+>
+> Single-shot latency lies. At 1 question/200 tokens, GLiDE-2B beats Nemotron 3.5 Decision 8B NVFP4: 40.3 vs 57.5 ms. At 3 questions/2k tokens: 658 vs 272 ms. The ranking flips. https://t.co/A6Fhwvx1oC
+
+**Quote** · <https://x.com/i/status/2132869189526512018> · shown elsewhere
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/A6Fhwvx1oC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrQlWRXgAAebEg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrQlWRXgAAebEg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrQlWRXgAAebEg?format=jpg&amp;name=orig>)
 
 ## [@NVIDIARTXSpark · 2026-12-16T17:29:37+00:00](<https://x.com/i/status/2133253226602618968>)
 
