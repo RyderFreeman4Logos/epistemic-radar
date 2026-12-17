@@ -287432,7 +287432,7 @@
 
 ## [@hilbertspaess · 2026-12-16T22:45:41+00:00](<https://x.com/i/status/2133332766368600541>)
 
-<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":2000,"id":"2133330905351782400","type":"photo","url":"https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg","width":2000}],"post_id":"2133332766368600541","post_url":"https://x.com/i/status/2133332766368600541","posted_at":"2026-12-16T22:45:41+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":2000,"id":"2133330905351782400","type":"photo","url":"https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg","width":2000}],"post_id":"2133332766368600541","post_url":"https://x.com/i/status/2133332766368600541","posted_at":"2026-12-16T22:45:41+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > In my experience the leaders still at OpenAI just want to release models quickly. They don't understand the big picture, or don't want to think about it. Look at these quotes about Head of Safety Mia Glaese:
@@ -287443,7 +287443,7 @@
 >
 > &gt; "a safety researcher circulated an internal post titled '&#91;GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' … It is my understanding that the VP of Research of Alignment and Safety &#91;Mia] then told this researcher that they would not be promoted, in part, due to sharing this post."
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @eli_lifland, @DKokotajlo · repost time unknown
 
 **Media**
 
