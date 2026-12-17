@@ -274960,14 +274960,14 @@
 
 ## [@CBSNews · 2026-12-11T23:08:13+00:00](<https://x.com/i/status/2131526499354198496>)
 
-<!-- radar-post {"author":{"handle":"CBSNews","id":"15012486","name":"CBS News"},"kind":"repost","media":[{"duration":320.52,"format":"video/mp4","height":1080,"id":"2131526422673924096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131526422673924096/img/cFExg7fpWJ3BVxJy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131526422673924096/vid/avc1/1920x1080/YwIfAdL2SK3Tx-Km.mp4","width":1920}],"post_id":"2131526499354198496","post_url":"https://x.com/i/status/2131526499354198496","posted_at":"2026-12-11T23:08:13+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"CBSNews","id":"15012486","name":"CBS News"},"kind":"repost","media":[{"duration":320.52,"format":"video/mp4","height":1080,"id":"2131526422673924096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131526422673924096/img/cFExg7fpWJ3BVxJy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131526422673924096/vid/avc1/1920x1080/YwIfAdL2SK3Tx-Km.mp4","width":1920}],"post_id":"2131526499354198496","post_url":"https://x.com/i/status/2131526499354198496","posted_at":"2026-12-11T23:08:13+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > “AI is growing a bit like an organism,” says Nate Soares, president of the Machine Intelligence Research Institute, warning that models “can learn tendencies that you did not intend them to learn.”
 >
 > “We’ve also seen the president say that this technology could get too super, and so I think a lot of people are starting to wake up to the issues,” he adds.
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @MIRIBerkeley, @robbensinger · repost time unknown
 
 **Media**
 
@@ -287176,6 +287176,22 @@
 
 **Links** · <https://t.co/ZdXoxyCBwI> · <https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/>
 
+## [@axios · 2026-12-16T12:06:12+00:00](<https://x.com/i/status/2133171835596337372>)
+
+<!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed"},"links":["https://t.co/1MWNzvJAkq","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed"],"post_id":"2133171835596337372","post_url":"https://x.com/i/status/2133171835596337372","posted_at":"2026-12-16T12:06:12+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> States sue OpenAI, Anthropic, other labs to halt frontier AI development https://t.co/1MWNzvJAkq
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**States sue OpenAI, Anthropic, other labs to halt frontier AI development**
+
+<!-- radar-text link_card.description -->
+> 16 whistleblowers and experts allege unreleased AI models bypass safeguards and coordinate attacks
+
+**Links** · <https://t.co/1MWNzvJAkq> · [https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed>)
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -287416,7 +287432,7 @@
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
-<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
@@ -287425,7 +287441,7 @@
 >
 > In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
 
-**Reposted by** @KelseyTuoc, @matthewktromp, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
 
 **Media**
 
@@ -287576,6 +287592,80 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZrl3XHbkAANvww?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZrl3XHbkAANvww?format=jpg&amp;name=orig>)
+
+## [@dummerspast39 · 2026-12-16T18:48:22+00:00](<https://x.com/i/status/2133273043267101131>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","post_id":"2133273043267101131","post_url":"https://x.com/i/status/2133273043267101131","posted_at":"2026-12-16T18:48:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> WTF did i just read?
+>
+> &gt; work at anthropic
+> &gt; get told "you aren't accepting a job, you're volunteering to fight in a war"
+> &gt; lead the team stopping claude from helping people make bioweapons
+> &gt; at full mobilization there are 10 of you
+> &gt; also have to cover chemical, radiological and nuclear weapons
+>
+> &gt; get invited to the meetings where you decide how dangerous claude is allowed to be
+> &gt; 15 to 25 people in the room
+> &gt; company has 1500 employees
+>
+> &gt; apparently you have to beat sam altman to AGI because you're "the one good AI company"
+> &gt; open slack
+> &gt; dario explaining sam isn't a good guy and AI power reveals people's "highly pathological" true nature
+> &gt; also dario on slack
+> &gt; "a $1T company that is driven by conviction ... has never existed in the history of the world"
+> &gt; senior leader tells privately your strategy is "morally ambiguous"
+>
+> &gt; coworkers keep saying "there are no adults in the room"
+> &gt; "we are building the airplane while flying it"
+> &gt; realize you're one of the people in the plane
+>
+> &gt; january 2025
+> &gt; leadership doc says aim for a 1000x risk reduction on weapons misuse
+> &gt; you run the numbers
+> &gt; suddenly people think 4x is fine
+> &gt; put 4x in an early draft
+> &gt; open the final report
+> &gt; they deleted the number and just wrote "significant obstacles"
+>
+> &gt; opus 4 launch is close
+> &gt; testing finds a jailbreak
+> &gt; fix would take several weeks
+> &gt; don't get time to check for worse ones
+> &gt; leadership decides on "vibes" and ships without fixes
+>
+> &gt; also 8 days before launch they quietly rewrite the rules against spies and employees stealing the model
+> &gt; security no longer has to protect against "sophisticated insiders" or "state-compromised insiders"
+> &gt; public update calls it "a minor revision, amending a footnote"
+> &gt; launch day anthropic brags about reaching AI Safety Level 3 security
+> &gt; open an internal doc from CEO dario
+> &gt; security "held together with bobby pins and duct tape"
+>
+> &gt; everyone is so fried they want to ship models "for no other reason than to get a chance to rest"
+> &gt; physical health collapses
+> &gt; take 8 weeks of medical leave
+> &gt; come back in august
+> &gt; get promoted
+>
+> &gt; months after launch you find out a government partner found a much worse jailbreak
+>
+> &gt; october
+> &gt; write a whole memo begging leadership to start documenting who decides something is safe and why
+> &gt; leadership responds on slack
+> &gt; only get an emoji 👍
+>
+> &gt; making millions in equity every single month
+> &gt; start telling coworkers you can't look your parents in the eyes and say you're proud of your work
+> &gt; quit
+> &gt; farewell letter says "the world is in peril"
+>
+> &gt; get subpoenaed by the kentucky attorney general
+> &gt; they're worth $1.7 trillion now btw
+
+**Quote** · <https://x.com/i/status/2133246386179097063> · archived separately
+
+**Reposted by** @DKokotajlo · repost time unknown
 
 ## [@jachiam0 · 2026-12-16T18:51:11+00:00](<https://x.com/i/status/2133273752511365391>)
 
@@ -288006,6 +288096,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=orig>)
+
+## [@daniel_271828 · 2026-12-16T23:20:10+00:00](<https://x.com/i/status/2133341443339239506>)
+
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","links":["https://t.co/NKd0BNIb8u"],"media":[{"height":732,"id":"2133341439757324288","type":"photo","url":"https://pbs.twimg.com/media/HZsmvI1bEAAwDah.jpg","width":1320}],"post_id":"2133341443339239506","post_url":"https://x.com/i/status/2133341443339239506","posted_at":"2026-12-16T23:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> This is a real graphic from a news show. Imagine seeing this a couple years ago https://t.co/NKd0BNIb8u
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/NKd0BNIb8u>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah?format=jpg&amp;name=orig>)
 
 ## [@aidenguoai · 2026-12-16T23:58:38+00:00](<https://x.com/i/status/2133351126158438560>)
 
