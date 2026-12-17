@@ -285048,6 +285048,34 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132876175097634816/vid/avc1/1280x720/zGbx1d-gVioMjvCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132876175097634816/img/bHi4Tw-r8rh0l38h.jpg>)
 
+## [@hendrycks · 2026-12-15T19:47:57+00:00](<https://x.com/i/status/2132925650025718182>)
+
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://anthropic.ml","https://t.co/mk9SEWqe75"],"post_id":"2132925650025718182","post_url":"https://x.com/i/status/2132925650025718182","posted_at":"2026-12-15T19:47:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"quotes":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> If you looked at actions instead of words, it was clear years ago that Anthropic leadership prioritizes power over safety.
+>
+> • When I first met Dario a decade ago, he brushed off catastrophic AI risk concerns, arguing the main priority was beating China to ASI, an excuse to race.
+>
+> • When Open Philanthropy was run by Anthropic's strategist Holden and was advised by Dario, its leadership built an insular safety ecosystem highly deferential to their shared inner circle; they were not interested in creating an intellectually diverse ecosystem with different bases of power or values. (When I raised the obvious conflicts of interest to the OpenPhil's AI grantmaker in 2017, I was frozen out for several years.)
+>
+> • On SB 1047, Anthropic largely ignored the bill's co-sponsors for months. After it was closer to passing, they lobbied to gut the bill, and still refused to formally endorse it even after getting most of their edits (unlike xAI, which supported it). Their broader policy track record is documented here: https://t.co/mk9SEWqe75
+>
+> This group played institutional AI safety like a fiddle for years. Safety rhetoric was useful when they were consolidating power, and now downplaying risk is what serves their interests.
+
+**Quote** · <https://x.com/i/status/2132902564202947017>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://anthropic.ml> · <https://t.co/mk9SEWqe75>
+
+### [@mattyglesias · 2026-12-15T18:16:13+00:00](<https://x.com/i/status/2132902564202947017>) · Quoted by [@hendrycks](<https://x.com/i/status/2132925650025718182>)
+
+<!-- radar-text quote_post.text -->
+> Increasingly getting the sense that Anthropic leadership has received the memo that it would be better PR to lie about what they think.
+
+**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
+
 ## [@ReillyHaskins02 · 2026-12-15T19:48:54+00:00](<https://x.com/i/status/2132925887322669217>)
 
 <!-- radar-post {"author":{"handle":"ReillyHaskins02","id":"1951091739248435201","name":"Reilly Haskins"},"kind":"repost","post_id":"2132925887322669217","post_url":"https://x.com/i/status/2132925887322669217","posted_at":"2026-12-15T19:48:54+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -285745,7 +285773,7 @@
 
 ## [@jackclarkSF · 2026-12-16T00:04:29+00:00](<https://x.com/i/status/2132990207804751953>)
 
-<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/ldwSuleAzn","https://x.com/ChadJonesEcon/status/2131333837313745374"],"post_id":"2132990207804751953","post_url":"https://x.com/i/status/2132990207804751953","posted_at":"2026-12-16T00:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131333837313745374","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"reply_to":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"jackclarkSF","id":"86351835","name":"Jack Clark"},"kind":"repost","links":["https://t.co/ldwSuleAzn","https://x.com/ChadJonesEcon/status/2131333837313745374"],"post_id":"2132990207804751953","post_url":"https://x.com/i/status/2132990207804751953","posted_at":"2026-12-16T00:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131333837313745374","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > The question I was answering was about the likelihood of extinction in the next two years (8'47 in the full video) and it’s correct that I don’t intuitively see that as a possibility. I also said, and have long believed, that there’s a non-zero chance that AI could have extremely dangerous effects.
@@ -285754,20 +285782,13 @@
 >
 > The main stuff I focus on at Anthropic is building the telemetry machine that gives all of us better information for reasoning about the trajectory of AI progress and giving us a better sense of how these things are changing. This is the thing I spend the majority of my time thinking about and feel reasonable opining on. To that end, you might find this recent piece from Chad Jones about timelines to very powerful technology interesting. https://t.co/ldwSuleAzn
 
-**Reply to** · <https://x.com/i/status/2132902564202947017>
+**Reply to** · <https://x.com/i/status/2132902564202947017> · shown elsewhere
 
 **Quote** · <https://x.com/i/status/2131333837313745374> · archived separately
 
 **Reposted by** @KelseyTuoc, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/ldwSuleAzn> · <https://x.com/ChadJonesEcon/status/2131333837313745374>
-
-### [@mattyglesias · 2026-12-15T18:16:13+00:00](<https://x.com/i/status/2132902564202947017>) · Reply context for [@jackclarkSF](<https://x.com/i/status/2132990207804751953>)
-
-<!-- radar-text reply_post.text -->
-> Increasingly getting the sense that Anthropic leadership has received the memo that it would be better PR to lie about what they think.
-
-**Quote** · <https://x.com/i/status/2132796363238678811> · shown elsewhere
 
 ## [@scaling01 · 2026-12-16T00:20:22+00:00](<https://x.com/i/status/2132994206188867818>)
 
@@ -286187,6 +286208,24 @@
 [Video](<https://video.twimg.com/amplify_video/2132873068414705664/vid/avc1/960x720/wG21yP49anxKALvs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132873068414705664/img/i1ITXWHrJarhhvGx.jpg>)
 
 [Video](<https://www.youtube.com/embed/4JYEDaWYfY0>) · [Cover](<https://img.youtube.com/vi/4JYEDaWYfY0/maxresdefault.jpg>)
+
+## [@LeahLibresco · 2026-12-16T02:06:37+00:00](<https://x.com/i/status/2133020944176128110>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","link_card":{"title":"Possible unverbalized collusion in confession monitors","url":"https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/"},"links":["https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/","https://t.co/sdvFdvxIfm"],"post_id":"2133020944176128110","post_url":"https://x.com/i/status/2133020944176128110","posted_at":"2026-12-16T02:06:37+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> "Its written reasoning gave no indication that it was trying to protect itself, but a tool that interprets the model’s internal activity produced the words 'We must not flag our own.'"
+>
+> https://t.co/sdvFdvxIfm
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Possible unverbalized collusion in confession monitors**
+
+<!-- radar-text link_card.description -->
+> In experiments with prompted confession monitors, we found signs that models reviewing their own work might downplay misconduct to protect themselves. The evidence is preliminary.
+
+**Links** · <https://openai.com/safety-alignment/misalignment-reports/possible-unverbalized-collusion-in-confession-monitors/> · <https://t.co/sdvFdvxIfm>
 
 ## [@CyberKanjousen · 2026-12-16T02:21:00+00:00](<https://x.com/i/status/2133024563239797021>)
 
@@ -286878,12 +286917,12 @@
 
 ## [@lxrjl · 2026-12-16T08:55:04+00:00](<https://x.com/i/status/2133123733086703970>)
 
-<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6Khc00jcPm
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/6Khc00jcPm>
 
@@ -287207,7 +287246,7 @@
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
-<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
@@ -287216,7 +287255,7 @@
 >
 > In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
 
-**Reposted by** @KelseyTuoc, @robbensinger · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud · repost time unknown
 
 **Media**
 
@@ -287350,6 +287389,32 @@
 
 **Links** · <https://t.co/HIDpbgmKJ8> · <https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts>
 
+## [@rechelon · 2026-12-16T20:15:14+00:00](<https://x.com/i/status/2133294906139394439>)
+
+<!-- radar-post {"author":{"handle":"rechelon","id":"16035269","name":"go to the elephant site @rechelon@mastodon.social"},"kind":"repost","post_id":"2133294906139394439","post_url":"https://x.com/i/status/2133294906139394439","posted_at":"2026-12-16T20:15:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BichlerNitzan","id":"810642752308445185","name":"Bichler & Nitzan"},"kind":"original","links":["https://annas-archive.pk/","https://t.co/HQcKyaGo9m","https://t.co/ewdHYr9VE2"],"media":[{"height":1476,"id":"2133281922595930112","type":"photo","url":"https://pbs.twimg.com/media/HZrwmyIXwAAgtTs.png","width":1322}],"post_id":"2133282029236007121","post_url":"https://x.com/i/status/2133282029236007121","posted_at":"2026-12-16T19:24:04+00:00"},"quotes":"https://x.com/i/status/2133282029236007121","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> This is a catastrophic, civilizational-level atrocity that is setting knowledge aflame and harming every single person on the planet in deep ways. There are not words for how evil the government's victory here is.
+
+**Quote** · <https://x.com/i/status/2133282029236007121>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@BichlerNitzan · 2026-12-16T19:24:04+00:00](<https://x.com/i/status/2133282029236007121>) · Quoted by [@rechelon](<https://x.com/i/status/2133294906139394439>)
+
+<!-- radar-text quote_post.text -->
+> A dark day for human autonomy: Anna's Archive has been locked by the forces of 'law and order'.
+>
+> https://t.co/ewdHYr9VE2 https://t.co/HQcKyaGo9m
+
+**Links** · <https://annas-archive.pk/> · <https://t.co/HQcKyaGo9m> · <https://t.co/ewdHYr9VE2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrwmyIXwAAgtTs?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwmyIXwAAgtTs.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrwmyIXwAAgtTs?format=png&amp;name=orig>)
+
 ## [@MarkWarner · 2026-12-16T20:28:32+00:00](<https://x.com/i/status/2133298252325761507>)
 
 <!-- radar-post {"author":{"handle":"MarkWarner","id":"7429102","name":"Mark Warner"},"kind":"repost","post_id":"2133298252325761507","post_url":"https://x.com/i/status/2133298252325761507","posted_at":"2026-12-16T20:28:32+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -287379,6 +287444,29 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsDFyMaIAAxVqN?format=jpg&amp;name=orig>)
+
+## [@uscensusbureau · 2026-12-16T20:45:12+00:00](<https://x.com/i/status/2133302447544074647>)
+
+<!-- radar-post {"author":{"handle":"uscensusbureau","id":"23092890","name":"U.S. Census Bureau"},"kind":"repost","links":["https://t.co/e0Wj712946","https://t.co/zDHZr1Mn2V","https://www.census.gov/geographies/grids.html"],"media":[{"height":1080,"id":"2133302443383382017","type":"photo","url":"https://pbs.twimg.com/media/HZsDRQBW4AEaOAu.jpg","width":1306}],"post_id":"2133302447544074647","post_url":"https://x.com/i/status/2133302447544074647","posted_at":"2026-12-16T20:45:12+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Our geographers have developed a new, wall-to-wall geographic reference layer: the U.S. Census Bureau Statistical Grid.&#32;
+>
+> The grid divides the country into uniform areas of equal size and shape, providing a new way to visualize and analyze data.
+>
+> 🗺️ https://t.co/zDHZr1Mn2V
+>
+> #GIS https://t.co/e0Wj712946
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/e0Wj712946> · <https://t.co/zDHZr1Mn2V> · <https://www.census.gov/geographies/grids.html>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu?format=jpg&amp;name=orig>)
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
