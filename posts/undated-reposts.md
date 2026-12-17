@@ -287078,6 +287078,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133151847817031680/vid/avc1/1080x1080/jM3A8xI7l709umCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133151847817031680/img/FEkch-vSV39kPBrc.jpg>)
 
+## [@ajaeger74 · 2026-12-16T11:34:38+00:00](<https://x.com/i/status/2133163889453834704>)
+
+<!-- radar-post {"author":{"handle":"ajaeger74","id":"540193316","name":"𝔸𝕟𝕕𝕚 𝕁𝕒𝕖𝕘𝕖𝕣📯📸"},"kind":"repost","links":["https://t.co/FH075gyjlY"],"media":[{"alt_text":"old picture of Jensen and Lori Huang","height":416,"id":"2133163744045731840","type":"photo","url":"https://pbs.twimg.com/media/HZqFH4uWkAA6Vcb.png","width":608}],"post_id":"2133163889453834704","post_url":"https://x.com/i/status/2133163889453834704","posted_at":"2026-12-16T11:34:38+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> I have to say, I’m really impressed by how Lori is handling the whole thing.
+>
+> Like and RT if you agree! https://t.co/FH075gyjlY
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/FH075gyjlY>
+
+**Media**
+
+[![old picture of Jensen and Lori Huang](<https://pbs.twimg.com/media/HZqFH4uWkAA6Vcb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZqFH4uWkAA6Vcb.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZqFH4uWkAA6Vcb?format=png&amp;name=orig>)
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -287485,6 +287504,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=orig>)
 
+## [@alexandr_wang · 2026-12-16T22:01:36+00:00](<https://x.com/i/status/2133321672648524212>)
+
+<!-- radar-post {"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"repost","links":["https://t.co/Y8QrRTKB7v"],"media":[{"duration":563.916,"format":"video/mp4","height":720,"id":"2133321297577078784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4","width":1280}],"post_id":"2133321672648524212","post_url":"https://x.com/i/status/2133321672648524212","posted_at":"2026-12-16T22:01:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 🚨 MODEL LAUNCH 🚨&#32;
+>
+> 1/ muse video 2 &amp;amp; muse image 2 are here!
+>
+> the model now generates, extends &amp;amp; edits, with audio made alongside the picture. taking video generation from single clips to whole stories.
+>
+> check out this video that @henrydaubrez made: https://t.co/Y8QrRTKB7v
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Y8QrRTKB7v>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg>)](<https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg>)
+
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
 <!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133327367779303834","post_url":"https://x.com/i/status/2133327367779303834","posted_at":"2026-12-16T22:24:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"original","post_id":"2133304419655819456","post_url":"https://x.com/i/status/2133304419655819456","posted_at":"2026-12-16T20:53:03+00:00"},"quotes":"https://x.com/i/status/2133304419655819456","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -287538,6 +287580,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsdJ9HbAAATP_u?format=jpg&amp;name=orig>)
+
+## [@aidenguoai · 2026-12-16T23:58:38+00:00](<https://x.com/i/status/2133351126158438560>)
+
+<!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/ABjnzYphN4"],"media":[{"duration":130.9,"format":"video/mp4","height":2160,"id":"2133350308793171968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4","width":5064}],"post_id":"2133351126158438560","post_url":"https://x.com/i/status/2133351126158438560","posted_at":"2026-12-16T23:58:38+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The SOTA of AI Anime.
+>
+> Seira - The Beginning
+>
+> Created @Atelier452 https://t.co/ABjnzYphN4
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ABjnzYphN4>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
