@@ -294981,6 +294981,57 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@tuttihq · 2026-12-17T21:43:24+00:00](<https://x.com/i/status/2133679479868600596>)
+
+<!-- radar-post {"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://brand.tutti.so","https://t.co/E10RgANbpP","https://t.co/Yt4iG4hZxx"],"media":[{"height":1402,"id":"2133679453209600002","type":"photo","url":"https://pbs.twimg.com/media/HZxaKHEboAIAwHE.jpg","width":1122},{"height":1402,"id":"2133679456451788800","type":"photo","url":"https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy.jpg","width":1122},{"height":1402,"id":"2133679460008517632","type":"photo","url":"https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_.jpg","width":1122},{"height":1402,"id":"2133679463405850624","type":"photo","url":"https://pbs.twimg.com/media/HZxaKtDaEAAlBDt.jpg","width":1122},{"height":1402,"id":"2133679466975240192","type":"photo","url":"https://pbs.twimg.com/media/HZxaK6WaoAAEj_9.jpg","width":1122},{"height":1402,"id":"2133679470246793216","type":"photo","url":"https://pbs.twimg.com/media/HZxaLGiakAAdpti.jpg","width":1122},{"height":1402,"id":"2133679473698680832","type":"photo","url":"https://pbs.twimg.com/media/HZxaLTZaMAALDw7.jpg","width":1122},{"height":1402,"id":"2133679476928360448","type":"photo","url":"https://pbs.twimg.com/media/HZxaLfbbMAANDZf.jpg","width":1122}],"post_id":"2133679479868600596","post_url":"https://x.com/i/status/2133679479868600596","posted_at":"2026-12-17T21:43:24+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> From May through November 2026, 2,584 creators took part in 128 Tutti campaigns. 1,830 took part in more than one.
+>
+> Campaign posts, quotes and replies got 127.8M public views on X, including repeat views.
+>
+> Launching a product?
+> We make you heard (on 𝕏)
+> https://t.co/E10RgANbpP https://t.co/Yt4iG4hZxx
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://brand.tutti.so> · <https://t.co/E10RgANbpP> · <https://t.co/Yt4iG4hZxx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxaKHEboAIAwHE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaKHEboAIAwHE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaKHEboAIAwHE?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZxaKtDaEAAlBDt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaKtDaEAAlBDt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaKtDaEAAlBDt?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZxaK6WaoAAEj_9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaK6WaoAAEj_9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaK6WaoAAEj_9?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZxaLGiakAAdpti?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaLGiakAAdpti.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaLGiakAAdpti?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZxaLTZaMAALDw7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaLTZaMAALDw7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaLTZaMAALDw7?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
