@@ -288907,7 +288907,7 @@
 
 ## [@kriegman · 2026-12-16T13:56:39+00:00](<https://x.com/i/status/2133199628984045596>)
 
-<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"reply","post_id":"2132859112035852701","post_url":"https://x.com/i/status/2132859112035852701","posted_at":"2026-12-15T15:23:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"quote","post_id":"2132853524518129945","post_url":"https://x.com/i/status/2132853524518129945","posted_at":"2026-12-15T15:01:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"original","post_id":"2132848448927941080","post_url":"https://x.com/i/status/2132848448927941080","posted_at":"2026-12-15T14:41:11+00:00"},"quotes":"https://x.com/i/status/2132848448927941080"},"reply_to":"https://x.com/i/status/2132853524518129945"},"quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"reply","post_id":"2132859112035852701","post_url":"https://x.com/i/status/2132859112035852701","posted_at":"2026-12-15T15:23:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"quote","post_id":"2132853524518129945","post_url":"https://x.com/i/status/2132853524518129945","posted_at":"2026-12-15T15:01:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"quote","post_id":"2132848448927941080","post_url":"https://x.com/i/status/2132848448927941080","posted_at":"2026-12-15T14:41:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132381478931894285"},"quotes":"https://x.com/i/status/2132848448927941080"},"reply_to":"https://x.com/i/status/2132853524518129945"},"quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I'm not a top expert in the field, but I spent years building and training these models, I understand how they are designed and the process of training them, and I've kept up with the research.
@@ -288978,6 +288978,8 @@
 > The losers?
 >
 > YOU.
+
+**Quote** · <https://x.com/i/status/2132381478931894285> · archived separately
 
 ## [@Exit_Liquidity2 · 2026-12-16T15:11:16+00:00](<https://x.com/i/status/2133218410456588621>)
 
@@ -289817,7 +289819,7 @@
 
 ## [@robinhanson · 2026-12-16T20:29:29+00:00](<https://x.com/i/status/2133298489434280279>)
 
-<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","post_id":"2133298489434280279","post_url":"https://x.com/i/status/2133298489434280279","posted_at":"2026-12-16T20:29:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/rmPnfR2SZq"],"media":[{"height":645,"id":"2133209531190804480","type":"photo","url":"https://pbs.twimg.com/media/HZquxDIbAAAtoWn.png","width":1272}],"post_id":"2133209605446770709","post_url":"https://x.com/i/status/2133209605446770709","posted_at":"2026-12-16T14:36:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/a8xWCYkGYV"],"media":[{"height":790,"id":"2133208719500718080","type":"photo","url":"https://pbs.twimg.com/media/HZquBzWbMAAlPIA.jpg","width":2376}],"post_id":"2133208812941447605","post_url":"https://x.com/i/status/2133208812941447605","posted_at":"2026-12-16T14:33:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133207925263065231"},"reply_to":"https://x.com/i/status/2133208812941447605"},"quotes":"https://x.com/i/status/2133209605446770709","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","post_id":"2133298489434280279","post_url":"https://x.com/i/status/2133298489434280279","posted_at":"2026-12-16T20:29:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/rmPnfR2SZq"],"media":[{"height":645,"id":"2133209531190804480","type":"photo","url":"https://pbs.twimg.com/media/HZquxDIbAAAtoWn.png","width":1272}],"post_id":"2133209605446770709","post_url":"https://x.com/i/status/2133209605446770709","posted_at":"2026-12-16T14:36:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/a8xWCYkGYV"],"media":[{"height":790,"id":"2133208719500718080","type":"photo","url":"https://pbs.twimg.com/media/HZquBzWbMAAlPIA.jpg","width":2376}],"post_id":"2133208812941447605","post_url":"https://x.com/i/status/2133208812941447605","posted_at":"2026-12-16T14:33:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://glyphmachina.com","https://t.co/OFQqtoGzek","https://t.co/uLkhomkLHn"],"media":[{"height":938,"id":"2133207635415773184","type":"photo","url":"https://pbs.twimg.com/media/HZqtCs0bsAANSiW.jpg","width":2604}],"post_id":"2133207925263065231","post_url":"https://x.com/i/status/2133207925263065231","posted_at":"2026-12-16T14:29:37+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133204927363330327"},"reply_to":"https://x.com/i/status/2133207925263065231"},"reply_to":"https://x.com/i/status/2133208812941447605"},"quotes":"https://x.com/i/status/2133209605446770709","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > People used to sue each other far more often than today, as using courts was far cheaper, and you mostly didn't need lawyers.
@@ -289846,7 +289848,7 @@
 <!-- radar-text quote_post.reply_post.text -->
 > The trouble is that this handwriting (called court hand) is very hard to read, for humans and machines alike. So the OCR process frequently produces garbled text. In this case, Shakespeare's name became "Thakespere" and "Scakespere" https://t.co/a8xWCYkGYV
 
-**Reply to** · <https://x.com/i/status/2133207925263065231> · link only
+**Reply to** · <https://x.com/i/status/2133207925263065231>
 
 **Links** · <https://t.co/a8xWCYkGYV>
 
@@ -289855,6 +289857,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA?format=jpg&amp;name=orig>)
+
+##### [@ResObscura · 2026-12-16T14:29:37+00:00](<https://x.com/i/status/2133207925263065231>) · Reply context for [@ResObscura](<https://x.com/i/status/2133208812941447605>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> The archive (https://t.co/OFQqtoGzek) allows text search within millions of pages of legal records produced in premodern England. Among them was this, a lawsuit against Shakespeare and a group of other actors. https://t.co/uLkhomkLHn
+
+**Reply to** · <https://x.com/i/status/2133204927363330327> · shown elsewhere
+
+**Links** · <https://glyphmachina.com> · <https://t.co/OFQqtoGzek> · <https://t.co/uLkhomkLHn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqtCs0bsAANSiW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqtCs0bsAANSiW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqtCs0bsAANSiW?format=jpg&amp;name=orig>)
 
 ## [@MackenZ_arnold · 2026-12-16T20:33:01+00:00](<https://x.com/i/status/2133299381092626876>)
 
@@ -290688,6 +290705,52 @@
 
 **Reposted by** @kaptonia · repost time unknown
 
+## [@SlowMist_Team · 2026-12-17T03:42:59+00:00](<https://x.com/i/status/2133407582056505816>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://etherscan.io/tx/0x17b31d96eb362de0db0c39adc5ee1bd549ffe014a1789f89888ca2a55c915cb6","https://scan.initia.xyz/interwoven-1/txs/B64042D2157C3ECD8D4CA0D2E36B82531970E000A56FDEB2B32663A0726C8F21","https://t.co/Mz5jOnx997","https://t.co/ugigVRlcD6","https://t.co/yaVDq8Kg7P"],"post_id":"2133407582056505816","post_url":"https://x.com/i/status/2133407582056505816","posted_at":"2026-12-17T03:42:59+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨
+>
+> 💸 @initia Loss: ~3.47M USDC
+>
+> 🔍 Root Cause: Initia’s Move VM allowed a borrowed enum field to remain readable after its variant changed, causing type confusion. copyable_any::unpack decoded the resulting value as a ConstructorRef that had never been issued for the target account, and object::generate_signer used it to create signers for eight accounts without their authorization.
+>
+> 📌 Attacker: 0xf206d92e23036fd89a7afbf2e5534f98d2aa941a
+> 📌 Victim: Eight Initia accounts. The largest debits were from 0x8fab978be089b9f3b0cc9334ae275583b5cdb3d0454f7596aca2734050f0d0e1 and 0xfd6a07594842ac5d7501ff55243aff06e4f991f320828be05a4590970145e90a.
+> 📌 Attack Entry Point: 0xf206d92e23036fd89a7afbf2e5534f98d2aa941a::m::f.
+>
+> Powered by https://t.co/Mz5jOnx997
+> Tx:&#32;
+> https://t.co/ugigVRlcD6
+> https://t.co/yaVDq8Kg7P
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x17b31d96eb362de0db0c39adc5ee1bd549ffe014a1789f89888ca2a55c915cb6> · <https://scan.initia.xyz/interwoven-1/txs/B64042D2157C3ECD8D4CA0D2E36B82531970E000A56FDEB2B32663A0726C8F21> · <https://t.co/Mz5jOnx997> · <https://t.co/ugigVRlcD6> · <https://t.co/yaVDq8Kg7P>
+
+## [@SlowMist_Team · 2026-12-17T03:58:09+00:00](<https://x.com/i/status/2133411401456853314>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://arbiscan.io/tx/0x4316456f1cd6a3ec9cc52c7360f9d7641ef55f15debaf07774498da975529f28","https://t.co/0MnryYCQzO","https://t.co/Mz5jOnx997"],"post_id":"2133411401456853314","post_url":"https://x.com/i/status/2133411401456853314","posted_at":"2026-12-17T03:58:09+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨&#32;
+>
+> 💸 CosmicSignatureGameV3 Loss: 12.39 ETH
+>
+> 🔍 Root Cause: bidWithEth(int256,string,uint256) → _extendMainPrizeTime() in CosmicSignatureGameV3 adds one increment to an already-expired mainPrizeTime without rebasing to block.timestamp (no post-bid check that mainPrizeTime &gt; block.timestamp); a post-expiry bid leaves the deadline in the past, so the new last bidder immediately passes claimMainPrize() and receives the main prize.&#32;
+>
+> 📌 Attacker: 0x194Ed91AF11A0884bcd0Ae8B66BF75572726F7fC&#32;
+> 📌 Victim: 0x6a714ae7b5b6ea520f6bca23d2e609c4fd5863f2&#32;
+> 📌 Vulnerable Contract: 0xc1b97e1b0bac86248653b18706dbc5c8898c5c06&#32;
+>
+> Powered by https://t.co/Mz5jOnx997
+> Tx: https://t.co/0MnryYCQzO
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <https://arbiscan.io/tx/0x4316456f1cd6a3ec9cc52c7360f9d7641ef55f15debaf07774498da975529f28> · <https://t.co/0MnryYCQzO> · <https://t.co/Mz5jOnx997>
+
 ## [@ManifoldMarkets · 2026-12-17T04:14:25+00:00](<https://x.com/i/status/2133415493268869422>)
 
 <!-- radar-post {"author":{"handle":"ManifoldMarkets","id":"1466559813752606725","name":"Manifold"},"kind":"repost","post_id":"2133415493268869422","post_url":"https://x.com/i/status/2133415493268869422","posted_at":"2026-12-17T04:14:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"HQNewsNow","id":"3315264553","name":"Headquarters"},"kind":"original","links":["https://t.co/njoMQF4TTW"],"media":[{"height":1365,"id":"2133250191775948800","type":"photo","url":"https://pbs.twimg.com/media/HZrTvznW4AAMrwl.jpg","width":1024},{"height":1365,"id":"2133250191771799552","type":"photo","url":"https://pbs.twimg.com/media/HZrTvzmXkAAP7V9.jpg","width":1024}],"post_id":"2133250193780834518","post_url":"https://x.com/i/status/2133250193780834518","posted_at":"2026-12-16T17:17:34+00:00"},"quotes":"https://x.com/i/status/2133250193780834518","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -290742,6 +290805,50 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=orig>)
+
+## [@bnjmn_marie · 2026-12-17T06:30:33+00:00](<https://x.com/i/status/2133449754222764164>)
+
+<!-- radar-post {"author":{"handle":"bnjmn_marie","id":"1136844645491589120","name":"Benjamin Marie"},"kind":"repost","links":["https://kaitchup.substack.com/p/qwen4-35b-a3b-reasoning-effort-thinking-modes","https://t.co/7rHnwVLm5z","https://t.co/9xkEapUkPK"],"media":[{"height":390,"id":"2133449548097798144","type":"photo","url":"https://pbs.twimg.com/media/HZuJD3yWQAA2JIA.jpg","width":1272}],"post_id":"2133449754222764164","post_url":"https://x.com/i/status/2133449754222764164","posted_at":"2026-12-17T06:30:33+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> For agents, Qwen4 Xhigh thinking is really much better than High.
+>
+> But it costs ~70% more tokens (and tool calls).
+>
+> Performance for all thinking modes, on agentic and non-agentic tasks:
+> https://t.co/9xkEapUkPK https://t.co/7rHnwVLm5z
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://kaitchup.substack.com/p/qwen4-35b-a3b-reasoning-effort-thinking-modes> · <https://t.co/7rHnwVLm5z> · <https://t.co/9xkEapUkPK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZuJD3yWQAA2JIA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZuJD3yWQAA2JIA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZuJD3yWQAA2JIA?format=jpg&amp;name=orig>)
+
+## [@ciruai · 2026-12-17T07:30:22+00:00](<https://x.com/i/status/2133464806443405650>)
+
+<!-- radar-post {"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"repost","links":["https://RCS.ciru.ai","https://t.co/LpyT359RYy"],"post_id":"2133464806443405650","post_url":"https://x.com/i/status/2133464806443405650","posted_at":"2026-12-17T07:30:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"LukaRadisic","id":"2504397611","name":"Luka Radisic"},"kind":"reply","post_id":"2133454750121382303","post_url":"https://x.com/i/status/2133454750121382303","posted_at":"2026-12-17T06:50:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133398203534049745"},"reply_to":"https://x.com/i/status/2133454750121382303","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> @LukaRadisic @0xBakeer Yes you can
+>
+> https://t.co/LpyT359RYy
+
+**Reply to** · <https://x.com/i/status/2133454750121382303>
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://RCS.ciru.ai> · <https://t.co/LpyT359RYy>
+
+### [@LukaRadisic · 2026-12-17T06:50:24+00:00](<https://x.com/i/status/2133454750121382303>) · Reply context for [@ciruai](<https://x.com/i/status/2133464806443405650>)
+
+<!-- radar-text reply_post.text -->
+> @ciruai @0xBakeer 256GB?
+
+**Reply to** · <https://x.com/i/status/2133398203534049745> · link only
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
