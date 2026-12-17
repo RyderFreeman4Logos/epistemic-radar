@@ -289288,6 +289288,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZnG-spWoAA1ahi?format=jpg&amp;name=orig>)
 
+## [@Dilingzhen99 · 2026-12-16T07:28:22+00:00](<https://x.com/i/status/2133101917329080615>)
+
+<!-- radar-post {"author":{"handle":"Dilingzhen99","id":"1551064800318214145","name":"FRAME ZERO（第零帧）"},"kind":"repost","links":["https://t.co/l8kgqnLmRp"],"media":[{"duration":45.041,"format":"video/mp4","height":720,"id":"2133101678983544832","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133101678983544832/img/3CWFGi3WbqeYs4qC.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133101678983544832/vid/avc1/1268x720/xthXNGEFBfjcfp80.mp4","width":1268}],"post_id":"2133101917329080615","post_url":"https://x.com/i/status/2133101917329080615","posted_at":"2026-12-16T07:28:22+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 中国美術史を駆け抜けた一匹のエビ
+> 水墨画、染付、刺繍、影絵、切り絵、青緑山水
+> 六つの世界を旅する、小さな命
+> その壮大な冒険の理由は
+> たったひとつ
+> 食べられたくない🦐
+>
+> 🎬Kling 4.5 Preview生成
+>
+> #動画生成AI #AIアート  #中国美術 #水墨画 #ショートフィルム #生成AI https://t.co/l8kgqnLmRp
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/l8kgqnLmRp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133101678983544832/img/3CWFGi3WbqeYs4qC.jpg>)](<https://video.twimg.com/amplify_video/2133101678983544832/vid/avc1/1268x720/xthXNGEFBfjcfp80.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133101678983544832/vid/avc1/1268x720/xthXNGEFBfjcfp80.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133101678983544832/img/3CWFGi3WbqeYs4qC.jpg>)
+
 ## [@tts8964 · 2026-12-16T07:35:17+00:00](<https://x.com/i/status/2133103658024009825>)
 
 <!-- radar-post {"author":{"handle":"tts8964","id":"1735984288074764288","name":"s-Tracy"},"kind":"repost","links":["https://t.co/N7Jvl0AZPY","https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?utm_source=chatgpt.com#page=1"],"media":[{"height":336,"id":"2133103652105814016","type":"photo","url":"https://pbs.twimg.com/media/HZpOeEzbAAAnxqT.jpg","width":520}],"post_id":"2133103658024009825","post_url":"https://x.com/i/status/2133103658024009825","posted_at":"2026-12-16T07:35:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PraiseGod1998","id":"1609543438202019840","name":"✝️✝️🇺🇸 🇺🇸 💛Bella💙"},"kind":"original","post_id":"2133067896490451279","post_url":"https://x.com/i/status/2133067896490451279","posted_at":"2026-12-16T05:13:11+00:00"},"quotes":"https://x.com/i/status/2133067896490451279","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -293187,6 +293213,48 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=orig>)
+
+## [@ameliax111 · 2026-12-17T11:21:29+00:00](<https://x.com/i/status/2133522968538144971>)
+
+<!-- radar-post {"author":{"handle":"ameliax111","id":"1506844866713559043","name":"Ameliayu 余一"},"kind":"repost","media":[{"duration":33.173,"format":"video/mp4","height":1676,"id":"2133522200758194176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133522200758194176/img/ewyBTHb_0dteCkZm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133522200758194176/vid/avc1/2560x1676/o_37PjWkV3xrMLh_.mp4","width":2560}],"post_id":"2133522968538144971","post_url":"https://x.com/i/status/2133522968538144971","posted_at":"2026-12-17T11:21:29+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> Made a quick video for Manus landing at #10 on The Brex 25, and ended up falling in love with our own video annotation feature.
+> Click. Note. Done.
+> Special thanks to宝玉老师 @dotey for suggesting this, and Manus PM Chenran @Nin19536  build it the next day.&#32;
+> Anything else you wish Manus could do? Drop it below～
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133522200758194176/img/ewyBTHb_0dteCkZm.jpg>)](<https://video.twimg.com/amplify_video/2133522200758194176/vid/avc1/2560x1676/o_37PjWkV3xrMLh_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133522200758194176/vid/avc1/2560x1676/o_37PjWkV3xrMLh_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133522200758194176/img/ewyBTHb_0dteCkZm.jpg>)
+
+## [@Dilingzhen99 · 2026-12-17T11:25:54+00:00](<https://x.com/i/status/2133524080674689456>)
+
+<!-- radar-post {"author":{"handle":"Dilingzhen99","id":"1551064800318214145","name":"FRAME ZERO（第零帧）"},"kind":"repost","media":[{"duration":45.041,"format":"video/mp4","height":1072,"id":"2133521705863954432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133521705863954432/img/QQQWRhecPcYd15Qg.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133521705863954432/vid/avc1/1888x1072/_bS-EoFJ0oG3tY_Y.mp4","width":1888}],"post_id":"2133524080674689456","post_url":"https://x.com/i/status/2133524080674689456","posted_at":"2026-12-17T11:25:54+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 《差一掌》🫸🚪🫷
+> 两位门神，做了很多很多年的搭档
+> 他们挡得住妖魔鬼怪，却跨不过一道小小的门缝
+> 每次赶走小鬼，都想和对方击个掌
+> 每一次，都差那么一点点
+> 直到这个除夕，一个小女孩发现了他们的秘密
+> 他们守了人间那么多年的团圆🏮 🧨
+> 今年，也该轮到他们了🫸🫷
+>
+> #AIAnimation #ChineseFolklore #门神 #FrameZero
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133521705863954432/img/QQQWRhecPcYd15Qg.jpg>)](<https://video.twimg.com/amplify_video/2133521705863954432/vid/avc1/1888x1072/_bS-EoFJ0oG3tY_Y.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133521705863954432/vid/avc1/1888x1072/_bS-EoFJ0oG3tY_Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133521705863954432/img/QQQWRhecPcYd15Qg.jpg>)
 
 ## [@UnslothAI · 2026-12-17T12:25:55+00:00](<https://x.com/i/status/2133539182903754816>)
 
