@@ -260518,7 +260518,7 @@
 
 ## [@davidmanheim · 2026-12-07T06:43:02+00:00](<https://x.com/i/status/2129829015074857181>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2129829015074857181","post_url":"https://x.com/i/status/2129829015074857181","posted_at":"2026-12-07T06:43:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129780817027379486","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2129829015074857181","post_url":"https://x.com/i/status/2129829015074857181","posted_at":"2026-12-07T06:43:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2129780817027379486","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > "a truly global, verifiable pause that included China... we should do it. I think the chances of that happening are very low,"
