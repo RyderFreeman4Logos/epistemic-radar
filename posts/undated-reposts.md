@@ -272554,7 +272554,7 @@
 
 ## [@ben_j_todd · 2026-12-10T21:30:25+00:00](<https://x.com/i/status/2131139496431473074>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","post_id":"2131139496431473074","post_url":"https://x.com/i/status/2131139496431473074","posted_at":"2026-12-10T21:30:25+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","post_id":"2131139496431473074","post_url":"https://x.com/i/status/2131139496431473074","posted_at":"2026-12-10T21:30:25+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > We seem on track for Hugging Face x1000 in ~12 months. Given this, here's the best plan for AI risk I've heard recently:
@@ -272566,7 +272566,7 @@
 >
 > This plan also greatly helps to decentralise power (preventing a single company from racing through RSI and dominating the economy), and gives society far more time to wake up and adapt to all the other risks.
 
-**Reposted by** @eli_lifland, @KatjaGrace · repost time unknown
+**Reposted by** @eli_lifland, @KatjaGrace, @robertwiblin · repost time unknown
 
 ## [@ElencticAI · 2026-12-10T21:31:21+00:00](<https://x.com/i/status/2131139733099286802>)
 
@@ -289828,12 +289828,12 @@
 
 ## [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287422196945347>)
 
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Because of my past work on safety at OpenAI, in November I was compelled to give a sworn statement as part of a lawsuit against OpenAI and other US and foreign leading AI companies by four US state Attorneys General.   Today, my statement goes public and includes information I wasn’t able to share earlier. See the link to the full statement and a small number of the excerpts below:
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287432099660269>)
 
@@ -290460,14 +290460,14 @@
 
 ## [@Actuallykeltan · 2026-12-16T22:03:52+00:00](<https://x.com/i/status/2133322244432830532>)
 
-<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/8rWbw2gXWD"],"media":[{"height":548,"id":"2133322238200012800","type":"photo","url":"https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg","width":1141}],"post_id":"2133322244432830532","post_url":"https://x.com/i/status/2133322244432830532","posted_at":"2026-12-16T22:03:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"reply","links":["https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing","https://riag.ri.gov/ai","https://substack.com/home/post/p-229590797","https://t.co/IehIk6mCV0","https://t.co/JUJIEAsETK","https://t.co/Y2VqrlFKwa"],"post_id":"2133246389547377120","post_url":"https://x.com/i/status/2133246389547377120","posted_at":"2026-12-16T17:02:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133246389547377120","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/8rWbw2gXWD"],"media":[{"height":548,"id":"2133322238200012800","type":"photo","url":"https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg","width":1141}],"post_id":"2133322244432830532","post_url":"https://x.com/i/status/2133322244432830532","posted_at":"2026-12-16T22:03:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"reply","links":["https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing","https://riag.ri.gov/ai","https://substack.com/home/post/p-229590797","https://t.co/IehIk6mCV0","https://t.co/JUJIEAsETK","https://t.co/Y2VqrlFKwa"],"post_id":"2133246389547377120","post_url":"https://x.com/i/status/2133246389547377120","posted_at":"2026-12-16T17:02:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133246389547377120","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I hear this kind of extreme exhaustion is common in the labs https://t.co/8rWbw2gXWD
 
 **Quote** · <https://x.com/i/status/2133246389547377120>
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/8rWbw2gXWD>
 
@@ -290608,12 +290608,12 @@
 
 ## [@daniel_271828 · 2026-12-16T23:20:10+00:00](<https://x.com/i/status/2133341443339239506>)
 
-<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","links":["https://t.co/NKd0BNIb8u"],"media":[{"height":732,"id":"2133341439757324288","type":"photo","url":"https://pbs.twimg.com/media/HZsmvI1bEAAwDah.jpg","width":1320}],"post_id":"2133341443339239506","post_url":"https://x.com/i/status/2133341443339239506","posted_at":"2026-12-16T23:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"daniel_271828","id":"766076479222456320","name":"Daniel Eth (yes, Eth is my actual last name)"},"kind":"repost","links":["https://t.co/NKd0BNIb8u"],"media":[{"height":732,"id":"2133341439757324288","type":"photo","url":"https://pbs.twimg.com/media/HZsmvI1bEAAwDah.jpg","width":1320}],"post_id":"2133341443339239506","post_url":"https://x.com/i/status/2133341443339239506","posted_at":"2026-12-16T23:20:10+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > This is a real graphic from a news show. Imagine seeing this a couple years ago https://t.co/NKd0BNIb8u
 
-**Reposted by** @MIRIBerkeley · repost time unknown
+**Reposted by** @MIRIBerkeley, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/NKd0BNIb8u>
 
