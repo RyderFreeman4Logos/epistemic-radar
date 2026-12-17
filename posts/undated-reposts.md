@@ -288369,12 +288369,12 @@
 
 ## [@lxrjl · 2026-12-16T08:55:04+00:00](<https://x.com/i/status/2133123733086703970>)
 
-<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6Khc00jcPm
 
-**Reposted by** @AISafetyMemes, @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @DKokotajlo, @allTheYud, @TheZvi · repost time unknown
 
 **Links** · <https://t.co/6Khc00jcPm>
 
@@ -288790,6 +288790,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)
+
+## [@kyoag · 2026-12-16T13:03:23+00:00](<https://x.com/i/status/2133186223686525014>)
+
+<!-- radar-post {"author":{"handle":"kyoag","id":"1741159101239803904","name":"Attorney General Russell Coleman"},"kind":"repost","links":["https://t.co/4rk885lUQO","https://t.co/DSkxIm4SZM","https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=2034"],"media":[{"height":1080,"id":"2133184489195008000","type":"photo","url":"https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg","width":1920}],"post_id":"2133186223686525014","post_url":"https://x.com/i/status/2133186223686525014","posted_at":"2026-12-16T13:03:23+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Artificial Intelligence is new, but the law isn't. Today, we’re asking for increased safety measures before the next system is built. AI can revolutionize our lives and our economy, but it cannot come at the expense of public safety.
+>
+> More: https://t.co/DSkxIm4SZM https://t.co/4rk885lUQO
+
+**Reposted by** @TheZvi · repost time unknown
+
+**Links** · <https://t.co/4rk885lUQO> · <https://t.co/DSkxIm4SZM> · [https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034](<https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=orig>)
 
 ## [@vtaohu · 2026-12-16T13:28:59+00:00](<https://x.com/i/status/2133192667815125110>)
 
@@ -289208,31 +289227,16 @@
 
 ## [@TimSchnabel · 2026-12-16T16:08:32+00:00](<https://x.com/i/status/2133232820583575904>)
 
-<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","links":["https://t.co/XMV88T4RpD","https://x.com/TimSchnabel/status/2124889374898724977"],"post_id":"2133232820583575904","post_url":"https://x.com/i/status/2133232820583575904","posted_at":"2026-12-16T16:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kyoag","id":"1741159101239803904","name":"Attorney General Russell Coleman"},"kind":"original","links":["https://t.co/4rk885lUQO","https://t.co/DSkxIm4SZM","https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=2034"],"media":[{"height":1080,"id":"2133184489195008000","type":"photo","url":"https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg","width":1920}],"post_id":"2133186223686525014","post_url":"https://x.com/i/status/2133186223686525014","posted_at":"2026-12-16T13:03:23+00:00"},"quotes":"https://x.com/i/status/2133186223686525014","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","links":["https://t.co/XMV88T4RpD","https://x.com/TimSchnabel/status/2124889374898724977"],"post_id":"2133232820583575904","post_url":"https://x.com/i/status/2133232820583575904","posted_at":"2026-12-16T16:08:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133186223686525014","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I'm still making my way through the filings, but my sense thus far is that it's a serious case with thoughtful claims, drawing on well-established common-law doctrines, similar to the Irreplaceable litigation. And just as with that litigation, how the companies react will be very telling. If they actually want to take coordinated action to address the risks they keep highlighting, either this suit by the AGs or the Irreplaceable litigation would give them a forum to do so in an antitrust-compliant manner. Let's see if they take advantage of the opportunity or just try to get the cases dismissed. (Cf. https://t.co/XMV88T4RpD )
 
-**Quote** · <https://x.com/i/status/2133186223686525014>
+**Quote** · <https://x.com/i/status/2133186223686525014> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/XMV88T4RpD> · <https://x.com/TimSchnabel/status/2124889374898724977>
-
-### [@kyoag · 2026-12-16T13:03:23+00:00](<https://x.com/i/status/2133186223686525014>) · Quoted by [@TimSchnabel](<https://x.com/i/status/2133232820583575904>)
-
-<!-- radar-text quote_post.text -->
-> Artificial Intelligence is new, but the law isn't. Today, we’re asking for increased safety measures before the next system is built. AI can revolutionize our lives and our economy, but it cannot come at the expense of public safety.
->
-> More: https://t.co/DSkxIm4SZM https://t.co/4rk885lUQO
-
-**Links** · <https://t.co/4rk885lUQO> · <https://t.co/DSkxIm4SZM> · [https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034](<https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034>)
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=orig>)
 
 ## [@ns123abc · 2026-12-16T16:19:53+00:00](<https://x.com/i/status/2133235678435484051>)
 
@@ -289336,7 +289340,7 @@
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
-<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
@@ -289345,7 +289349,7 @@
 >
 > In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
 
-**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @KelseyTuoc, @matthewktromp, @DKokotajlo, @robbensinger, @allTheYud, @TheZvi · repost time unknown
 
 **Media**
 
@@ -289778,6 +289782,17 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287432099660269>)
+
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287432099660269","post_url":"https://x.com/i/status/2133287432099660269","posted_at":"2026-12-16T19:45:33+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> An example, from the lead-up to the Hugging Face incident:
+>
+> "My impression is it was widely known within OpenAI that the precursors to the model behind the Hugging Face incident (publicly known as HPIM, or Highly Persistent Internal Model) &#91;…] had alignment issues. These included disobeying instructions and bypassing their sandbox and other security measures in order to cheat on tasks. It was also widely known, in my opinion, that OpenAI's mainline models were becoming increasingly misaligned. For example, before release of GPT-5.6 Sol &#91;…] a safety researcher circulated an internal post titled '&#91;GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' that was widely discussed, with the main evaluation results subsequently covered in the system card. &#91;…] These issues were subsequently largely ignored, leading to the training of HPIM that combined the misalignment of two model families, making it even more misaligned than its precursors and thereby causing the Hugging Face incident."
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@jayparkcanada · 2026-12-16T19:46:40+00:00](<https://x.com/i/status/2133287715542077536>)
 
 <!-- radar-post {"author":{"handle":"jayparkcanada","id":"2014927937976279040","name":"Jay Park"},"kind":"repost","post_id":"2133287715542077536","post_url":"https://x.com/i/status/2133287715542077536","posted_at":"2026-12-16T19:46:40+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -289851,6 +289866,32 @@
 **Quote** · <https://x.com/i/status/2132966877613961398> · archived separately
 
 **Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
+
+## [@joaosump · 2026-12-16T20:14:24+00:00](<https://x.com/i/status/2133294693593059449>)
+
+<!-- radar-post {"author":{"handle":"joaosump","id":"1401231534024278016","name":"Vieirowski"},"kind":"repost","post_id":"2133294693593059449","post_url":"https://x.com/i/status/2133294693593059449","posted_at":"2026-12-16T20:14:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"MiaAI_lab","id":"1550009227493752834","name":"Mia"},"kind":"original","media":[{"height":1720,"id":"2133231498736132096","type":"photo","url":"https://pbs.twimg.com/media/HZrCvunXYAA1kWv.jpg","width":2640}],"post_id":"2133231716005204140","post_url":"https://x.com/i/status/2133231716005204140","posted_at":"2026-12-16T16:04:09+00:00"},"reply_to":"https://x.com/i/status/2133231716005204140","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> You cannot say that a 1.55bpw has 99% quality of an almost 3bpw quant just by looking at short evals like you did, this is NOT where the fewer bits would show anyway and is very misleading. Fewer bits start to show in long reasoning tasks and there are a lot of downsides for lower bits (like token usage and etc). I did a lot of work in different quants of DS4 to know that and as much as I don't like threejs benchies as a quality comparison, the variance between different quants of the same model are very telling... give those two quants the same hard threejs tasks and compare the output and you will see there is a lot of difference
+
+**Reply to** · <https://x.com/i/status/2133231716005204140>
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+### [@MiaAI_lab · 2026-12-16T16:04:09+00:00](<https://x.com/i/status/2133231716005204140>) · Reply context for [@joaosump](<https://x.com/i/status/2133294693593059449>)
+
+<!-- radar-text reply_post.text -->
+> GOOD NEWS for single DGX Spark users! 💫
+>
+> You will soon be able to run DeepSeek V4.1 Flash 1214 with ~99% of the 2-Spark quality! I'm kinda mind-blown tbh 🤯
+>
+> Configuration is not final. Coming soon.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrCvunXYAA1kWv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrCvunXYAA1kWv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrCvunXYAA1kWv?format=jpg&amp;name=orig>)
 
 ## [@rechelon · 2026-12-16T20:15:14+00:00](<https://x.com/i/status/2133294906139394439>)
 
