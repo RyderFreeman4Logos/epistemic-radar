@@ -264958,6 +264958,40 @@
 <!-- radar-text quote_post.text -->
 > I'm afraid I have Opinions about SB 27
 
+## [@tobyordoxford · 2026-12-08T10:30:14+00:00](<https://x.com/i/status/2130248581319705002>)
+
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","links":["https://t.co/zLrePKKYb2","https://x.com/tobyordoxford/status/2093277602349777131"],"post_id":"2130248581319705002","post_url":"https://x.com/i/status/2130248581319705002","posted_at":"2026-12-08T10:30:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"original","links":["https://t.co/jZPrEgOCYm"],"media":[{"height":1126,"id":"2093277108101410817","type":"photo","url":"https://pbs.twimg.com/media/HQzQcGzXcAEreHw.png","width":1450}],"post_id":"2093277602349777131","post_url":"https://x.com/i/status/2093277602349777131","posted_at":"2026-08-28T10:00:46+00:00"},"quotes":"https://x.com/i/status/2093277602349777131","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> I strongly endorse the proposal for leading labs to limit recursive self-improvement (RSI) by imposing a 'waiting period' before newly trained systems can be used on AI R&amp;D.
+> Anthropic is self-imposing a 14-day period and suggesting an industry-wide rule of 60 to 90 days.
+> In my paper on the mathematics of RSI I found a key parameter that had been neglected in most work on RSI. This is the generation time — the time it takes a system to build a better system. AI capabilities can only explode towards infinity in a finite time if the generation time shrinks quickly towards zero.
+> Deliberate 'waiting periods' before a new model can be used in RSI would add 14 (or 90) days to this generation time, preventing it from shrinking to zero and avoiding the vertical asymptote in capabilities.
+> This isn't a solution to the dangers of RSI — things could still proceed too quickly — but it fundamentally addresses one of the chief ways things could spiral out of control, and would be a good part of a set of policies for governing RSI.
+> It would provide policymakers with a simple tuneable parameter (days of waiting time) that could be adjusted to regulate the speed of an intelligence explosion.
+> https://t.co/zLrePKKYb2
+
+**Quote** · <https://x.com/i/status/2093277602349777131>
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://t.co/zLrePKKYb2> · <https://x.com/tobyordoxford/status/2093277602349777131>
+
+### [@tobyordoxford · 2026-08-28T10:00:46+00:00](<https://x.com/i/status/2093277602349777131>) · Quoted by [@tobyordoxford](<https://x.com/i/status/2130248581319705002>)
+
+<!-- radar-text quote_post.text -->
+> New paper:
+> I explore the maths of the most explosive possibilities of Recursive Self-Improvement (RSI), trying to understand exactly what features allow intelligence to grow towards a vertical asymptote (a mathematical singularity).
+> 🧵 https://t.co/jZPrEgOCYm
+
+**Links** · <https://t.co/jZPrEgOCYm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HQzQcGzXcAEreHw?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HQzQcGzXcAEreHw.png>)
+
+[Original image](<https://pbs.twimg.com/media/HQzQcGzXcAEreHw?format=png&amp;name=orig>)
+
 ## [@yizhishayu999 · 2026-12-08T10:36:24+00:00](<https://x.com/i/status/2130250135036977280>)
 
 <!-- radar-post {"author":{"handle":"yizhishayu999","id":"1793266749229727746","name":"一只鲨鱼"},"kind":"repost","links":["https://t.co/9P6sUX80sR"],"media":[{"height":298,"id":"2130249932259127296","type":"photo","url":"https://pbs.twimg.com/media/HZArBt8a8AAbEYW.jpg","width":1224}],"post_id":"2130250135036977280","post_url":"https://x.com/i/status/2130250135036977280","posted_at":"2026-12-08T10:36:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130239404962943089","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
@@ -268378,6 +268412,18 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2130582785484259329/img/EpFv1OhsnvIw8dp7.jpg>)](<https://video.twimg.com/amplify_video/2130582785484259329/vid/avc1/1920x1080/l1FCgDvaPkfam1L8.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2130582785484259329/vid/avc1/1920x1080/l1FCgDvaPkfam1L8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2130582785484259329/img/EpFv1OhsnvIw8dp7.jpg>)
+
+## [@tobyordoxford · 2026-12-09T09:01:07+00:00](<https://x.com/i/status/2130588543915639063>)
+
+<!-- radar-post {"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"repost","post_id":"2130588543915639063","post_url":"https://x.com/i/status/2130588543915639063","posted_at":"2026-12-09T09:01:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2130438526068260896","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> A useful round-up by Ben Todd of AI progress in areas that are not automatically verifiable.
+> While they aren't improving as on these as quickly as in verifiable areas, there is still a lot of progress.
+
+**Quote** · <https://x.com/i/status/2130438526068260896> · archived separately
+
+**Reposted by** @robertwiblin · repost time unknown
 
 ## [@Sumanth_077 · 2026-12-09T11:28:47+00:00](<https://x.com/i/status/2130625704396197984>)
 
@@ -294156,6 +294202,33 @@
 
 **Links** · <https://t.co/54yVJruezC> · <https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy>
 
+## [@FakePsyho · 2026-12-17T15:16:11+00:00](<https://x.com/i/status/2133582032429002943>)
+
+<!-- radar-post {"author":{"handle":"FakePsyho","id":"593047872","name":"Psyho"},"kind":"repost","media":[{"height":732,"id":"2133579247440551937","type":"photo","url":"https://pbs.twimg.com/media/HZv_BXfW4AEIbFj.png","width":1057}],"post_id":"2133582032429002943","post_url":"https://x.com/i/status/2133582032429002943","posted_at":"2026-12-17T15:16:11+00:00","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+
+<!-- radar-text text -->
+> Another data point showing how crazy AI progress has been over the past few months.
+>
+> I'm currently revisiting the AWTF2026 contest (you might be able to guess why), the one where I went to Japan and liveblogged/commentated on the match. The same one where OpenAI participated with their custom agent and obliterated every human competitor.
+>
+> Originally, the contest lasted for 34h and humans were allowed to use AI models. The best public models at the time were gpt 5.5 and opus 4.8. That was July.
+>
+> I tested Astra 6.3 xhigh running for 12h with only 4 CPUs for local testing:
+> - it passed the best solution from that contest (both human and OpenAI's) after 13 minutes
+> - it passed the best post-contest solution (from Rafbill) after 25 minutes
+> - it ended with ~100x better score than OpenAI's&#32;
+> - it was clear that it still had significant room for improvement if it had more time
+>
+> Remember, the contest was only 5 months ago and OpenAI had developed a custom system specifically for this contest. Today, your publicly available model completely crushes it for a tiny fraction of that cost.
+
+**Reposted by** @deredleritt3r · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZv_BXfW4AEIbFj?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZv_BXfW4AEIbFj.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZv_BXfW4AEIbFj?format=png&amp;name=orig>)
+
 ## [@TimSweeneyEpic · 2026-12-17T15:17:56+00:00](<https://x.com/i/status/2133582474831909148>)
 
 <!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2133582474831909148","post_url":"https://x.com/i/status/2133582474831909148","posted_at":"2026-12-17T15:17:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexisrolland","id":"30678696","name":"Alexis ROLLAND"},"kind":"quote","link_card":{"title":"Comfy-Org/Comfy-Tatami · Hugging Face","url":"https://huggingface.co/Comfy-Org/Comfy-Tatami"},"links":["https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material","https://huggingface.co/Comfy-Org/Comfy-Tatami","https://t.co/X0GkSetXHD","https://t.co/dpOm6YL9uv"],"post_id":"2133307244985147838","post_url":"https://x.com/i/status/2133307244985147838","posted_at":"2026-12-16T21:04:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ComfyUI","id":"1672990618526846976","name":"ComfyUI"},"kind":"original","media":[{"duration":7.041,"format":"video/mp4","height":1080,"id":"2133300326853902336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4","width":1920}],"post_id":"2133300358457999598","post_url":"https://x.com/i/status/2133300358457999598","posted_at":"2026-12-16T20:36:54+00:00"},"quotes":"https://x.com/i/status/2133300358457999598"},"quotes":"https://x.com/i/status/2133307244985147838","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294209,6 +294282,32 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg>)](<https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg>)
+
+## [@jasoncrawford · 2026-12-17T15:30:30+00:00](<https://x.com/i/status/2133585637219725556>)
+
+<!-- radar-post {"author":{"handle":"jasoncrawford","id":"3140391","name":"Jason Crawford"},"kind":"repost","post_id":"2133585637219725556","post_url":"https://x.com/i/status/2133585637219725556","posted_at":"2026-12-17T15:30:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"original","post_id":"2133497845458370869","post_url":"https://x.com/i/status/2133497845458370869","posted_at":"2026-12-17T09:41:39+00:00"},"quotes":"https://x.com/i/status/2133497845458370869","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+
+<!-- radar-text text -->
+> I think this totalizing view of the situation is a mistake, and all of humanity should not abandon all other pursuits in order to focus on AI.
+
+**Quote** · <https://x.com/i/status/2133497845458370869>
+
+**Reposted by** @ZilanQian · repost time unknown
+
+### [@ben_j_todd · 2026-12-17T09:41:39+00:00](<https://x.com/i/status/2133497845458370869>) · Quoted by [@jasoncrawford](<https://x.com/i/status/2133585637219725556>)
+
+<!-- radar-text quote_post.text -->
+> If you think we probably have ASI in 2028, it doesn't make sense to donate to malaria nets. Even if your only goal is to fight global poverty, it's dominated by a strategy like:
+>
+> 1. Invest your money for 2 years
+> 2. Ask ASI how you can best tackle global poverty
+> 3. Use ASI to scale projects doing that
+>
+> At a minimum, you could do greatly-accelerated vaccine research.&#32;
+>
+> Picking something now suggests you don't actually believe in ASI, which could quickly do thousands of years of cause prioritisation research, or even AGI, which will greatly increase labour available for altruistic projects.
+>
+> There are probably even better strategies (like funding lobbyists to get low income countries a cut of AI gains, if not preventing AI risks that could also destroy these countries) but this should be a baseline to beat.
 
 ## [@tombibbys · 2026-12-17T15:38:46+00:00](<https://x.com/i/status/2133587715744788721>)
 
