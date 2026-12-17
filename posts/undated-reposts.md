@@ -71752,6 +71752,37 @@
 <!-- radar-text article.preview_text -->
 > On May 20, Lattice Semiconductor stock jumped roughly 12% in a single day. The stock has nearly doubled over the past year. The direct trigger was CEO Ford Tamer reaffirming the AI demand story at the
 
+<!-- radar-text article.text -->
+> On May 20, Lattice Semiconductor stock jumped roughly 12% in a single day. The stock has nearly doubled over the past year. The direct trigger was CEO Ford Tamer reaffirming the AI demand story at the JP Morgan Global Technology Conference, but the bigger picture is that the market’s view of this company as a simple FPGA parts vendor is changing fast.
+>
+> This article breaks down what Lattice actually does, what kind of technical moat it has, why the stock had to move the way it did, and whether it still makes sense to enter at these levels. After reading this, you should have a clear framework for how to treat LSCC inside an AI infrastructure portfolio.
+>
+> Disclaimer
+>
+> This article is for informational purposes only. It is not investment advice or a buy/sell recommendation on any specific security. All investment decisions and their consequences belong to the reader.
+>
+> Section 1. The AI server control plane, and low power FPGA
+>
+> When people look at AI servers, attention almost always goes to the main chip. Will NVIDIA GPUs keep dominating, will AMD MI series take share, will hyperscalers move more workloads to their own ASICs. That is the core debate. The “AI socket war” investors talk about is really about this seat. Who takes the most important compute chip slot inside the server.
+>
+> But a server does not run on the main compute chip alone. No matter how strong the GPU is, if the server does not power on reliably, if firmware gets tampered with during boot, if you cannot manage tens of thousands of boxes remotely, it is not a datacenter-grade machine.
+>
+> Especially in AI datacenters, eight-GPU servers are deployed in racks numbering in the thousands or tens of thousands. Nobody walks up to each box and checks the power, reads the temperature, and diagnoses faults by hand.
+>
+> That job belongs to the control plane. It sequences power on the board, validates boot code, monitors security state, watches fan speed and temperature, and lets operators recover remotely when something breaks. It is not a glamorous seat. It does not take up much of the server BOM either. But you cannot ship without it. It is involved from the first moment the server powers on through every recovery cycle afterward.
+>
+> Lattice makes the low power FPGA that sits in this control plane.
+>
+> FPGA stands for Field Programmable Gate Array. A chip whose internal logic connections can be redefined after manufacturing. A normal silicon chip has its circuits locked the moment it leaves the fab and cannot be restructured. An FPGA can be updated post-deployment by reloading firmware, modifying or adding functionality on the fly. In the control plane area, where every OEM has a different board layout and security standards change every year, that reconfigurability is exactly what fits.
+>
+> Looked at as overall FPGA market share, Lattice is a small company. But the picture changes when you narrow the lens to the control plane seat. Start with how defensible that seat actually is.
+>
+> The full article is available on Substack.
+>
+> Please refer to the link below.
+>
+> https://open.substack.com/pub/damnang2/p/lattice-semiconductor-the-companion?r=5ggurd&amp;utm_campaign=post-expanded-share&amp;utm_medium=web
+
 ## [@bumingbaipod · 2026-05-21T12:12:04+00:00](<https://x.com/i/status/2057434246634197413>)
 
 <!-- radar-post {"author":{"handle":"bumingbaipod","id":"1528667429819547648","name":"不明白播客"},"kind":"repost","link_card":{"title":"从小粉红到普利策获奖记者，一位美国记者在中国的经历 | Dake Kang | 姜大翼 | 中国监控体系丨上访 | 新冠疫情 | 河南村镇银行丨AI | 极权丨1984| 境外势力丨","url":"https://youtu.be/reZHxTRbeTg"},"links":["https://t.co/vLoL10vjR7","https://youtu.be/reZHxTRbeTg"],"post_id":"2057434246634197413","post_url":"https://x.com/i/status/2057434246634197413","posted_at":"2026-05-21T12:12:04+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -287252,6 +287283,37 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@choblin29 · 2026-12-16T15:54:57+00:00](<https://x.com/i/status/2133229399956996173>)
+
+<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","media":[{"height":400,"id":"2133216492351373313","type":"photo","url":"https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png","width":400},{"height":1600,"id":"2133227838547402752","type":"photo","url":"https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg","width":1236},{"height":1600,"id":"2133227888568627200","type":"photo","url":"https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg","width":1236}],"post_id":"2133229399956996173","post_url":"https://x.com/i/status/2133229399956996173","posted_at":"2026-12-16T15:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: THIS IS ABSOLUTELY SURREAL.
+>
+> According to a newly filed federal court document, OpenAI employees created an internal Slack channel called "agent-swarms-are-safe" shortly after the Hugging Face hacking incident.
+>
+> The purpose was to quickly assemble a safety justification so researchers could resume capabilities work instead of spending weeks or months thoroughly investigating agent swarms.
+>
+> "Openai places an "immense amount of top-down pressure" to shorten the time third parties have to evaluate models for safety."
+>
+> The allegation comes from former OpenAI safety researcher Jasmine Wang.
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZq1GPebwAEA3jk?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZq1GPebwAEA3jk?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZq_arWXoAA37OR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZq_arWXoAA37OR?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ?format=jpg&amp;name=orig>)
+
 ## [@CharlieBull0ck · 2026-12-16T16:04:21+00:00](<https://x.com/i/status/2133231766798229541>)
 
 <!-- radar-post {"author":{"handle":"CharlieBull0ck","id":"1861120766080884736","name":"Charlie Bullock"},"kind":"repost","post_id":"2133231766798229541","post_url":"https://x.com/i/status/2133231766798229541","posted_at":"2026-12-16T16:04:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -287354,7 +287416,7 @@
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
-<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
@@ -287363,7 +287425,7 @@
 >
 > In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier. You can find the full statement, and more information about the lawsuit, in the next tweet.
 
-**Reposted by** @KelseyTuoc, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @KelseyTuoc, @matthewktromp, @robbensinger, @allTheYud · repost time unknown
 
 **Media**
 
@@ -287480,6 +287542,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO?format=jpg&amp;name=orig>)
+
+## [@pauseaius · 2026-12-16T18:12:15+00:00](<https://x.com/i/status/2133263954453372997>)
+
+<!-- radar-post {"author":{"handle":"pauseaius","id":"1742988766770528256","name":"PauseAI US ⏸️"},"kind":"repost","links":["https://t.co/LdgG7oLQzI"],"media":[{"duration":58.92,"format":"video/mp4","height":1920,"id":"2133263900669865984","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2133263900669865984/pu/img/pmMqIuypkuIhPNLK.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2133263900669865984/pu/vid/avc1/720x1280/yb17mvpPKvTWwTDl.mp4","width":1080}],"post_id":"2133263954453372997","post_url":"https://x.com/i/status/2133263954453372997","posted_at":"2026-12-16T18:12:15+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Dario Amodei gave Effective Altruists an excuse to build The Singularity, even though they knew it was unsafe. https://t.co/LdgG7oLQzI
+
+**Reposted by** @matthewktromp · repost time unknown
+
+**Links** · <https://t.co/LdgG7oLQzI>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2133263900669865984/pu/img/pmMqIuypkuIhPNLK.jpg>)](<https://video.twimg.com/ext_tw_video/2133263900669865984/pu/vid/avc1/720x1280/yb17mvpPKvTWwTDl.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2133263900669865984/pu/vid/avc1/720x1280/yb17mvpPKvTWwTDl.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2133263900669865984/pu/img/pmMqIuypkuIhPNLK.jpg>)
 
 ## [@Jack_W_Lindsey · 2026-12-16T18:37:03+00:00](<https://x.com/i/status/2133270194822983852>)
 
@@ -287715,6 +287794,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
 
+## [@j_asminewang · 2026-12-16T20:44:43+00:00](<https://x.com/i/status/2133302324462604743>)
+
+<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133302324462604743","post_url":"https://x.com/i/status/2133302324462604743","posted_at":"2026-12-16T20:44:43+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Today, four US states filed a suit against OpenAI, Anthropic, Google, Meta, and other frontier AI companies (including Chinese labs) seeking injunctive relief to protect the public from "ultra-hazardous activities. " In the course of this lawsuit, I was legally compelled to submit a written statement under oath to the Attorneys General as a former OpenAI safety &amp; alignment employee.&#32;
+>
+> Some excerpts:&#32;
+> (1) “Within OpenAI, a capabilities research lead said that it was an unspoken but commonly held perception that safety blockers were“theater”. It also seemed that safety was only relevant insofar as it was an immediate “launch blocker:” a procedural hurdle to be cleared before a launch rather than invested into long-term. For example, there was an internal OpenAI Slack channel named “agent-swarms-are-safe.” To my understanding, the purpose of that channel was to assemble, as quickly as possible, a safety case for agent swarms in order to unblock that work, rather than to examine the risks of agent swarms in depth.”
+>
+> (2) “Based on my work co-leading OpenAI’s safety cases program, the safety cases OpenAI prepares fall far short of what would be considered a safety case in other safety-critical industries, such as aviation or nuclear power. Safety cases at OpenAI were structured as short documents with sections on alignment, monitoring, and security, in contrast to the thousand-page safety cases of other industries. More important than length, they did not contain structured arguments that comprehensively addressed that the system is unlikely to cause a catastrophe, which is what defines a safety case. A credible safety case depends on a mature safety culture and on a sound scientific understanding of the system in question. In my opinion, the AI field is years away from the scientific understanding needed to make safety cases of that kind for frontier AI systems.”&#32;
+>
+> (3) “In my opinion, a significant pause on new training runs of potentially years or decades is needed for what should be humanity’s greatest project: the alignment of superintelligence. This is an open scientific problem that researchers have made progress on for less than a decade, and less when considering that the paradigm of reasoning models that is likely to take us to recursive self-improvement was developed less than three years ago. Frontier companies are not on track to align a superhuman AI researcher, and using a misaligned superhuman AI researcher for recursive self-improvement is likely to lead to loss of control. The world deserves enough time to tackle the most important problem it has ever faced.”
+
+**Reposted by** @matthewktromp · repost time unknown
+
 ## [@RuneKvist · 2026-12-16T20:44:56+00:00](<https://x.com/i/status/2133302380234207601>)
 
 <!-- radar-post {"author":{"handle":"RuneKvist","id":"938678459328614400","name":"Rune Kvist"},"kind":"repost","links":["https://t.co/7RxzHp37xi"],"media":[{"height":1198,"id":"2133302246398107648","type":"photo","url":"https://pbs.twimg.com/media/HZsDFyMaIAAxVqN.jpg","width":1434}],"post_id":"2133302380234207601","post_url":"https://x.com/i/status/2133302380234207601","posted_at":"2026-12-16T20:44:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132970410463613102","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -287932,6 +288027,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)
+
+## [@caproninsights · 2026-12-17T01:09:58+00:00](<https://x.com/i/status/2133369077317968234>)
+
+<!-- radar-post {"author":{"handle":"caproninsights","id":"1833952478552858624","name":"Capron Insights"},"kind":"repost","post_id":"2133369077317968234","post_url":"https://x.com/i/status/2133369077317968234","posted_at":"2026-12-17T01:09:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133358044767715646","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> Good article here from @damnang2 on one of the better (imo) PQC plays out there&#32;
+>
+> Edit to add my opinion:&#32;
+>
+> Whoever wins the fight over the main chip in an AI server, every box still needs a control layer that boots it, checks the firmware and keeps it secure, and that's what $LSCC is going after.
+>
+> The security side of that has gotten a lot more urgent since then. On Dec 2 the NSA told national security systems to speed up the move to post-quantum crypto, after AI companies disclosed findings that affect some encryption in use today. They specifically called out firmware signatures and hardware roots of trust, since those can be hard or impossible to update later and could mean replacing hardware.
+> That's basically Lattice's business. They put out Sentry 5.0 in October, a PQC-enabled firmware resilience stack built around CNSA 2.0, and their security retrofit that upgrades a fleet without new hardware starts production with its first customer this quarter. The stock jumped about 18% on Dec 3 after the NSA warning and closed today at a high of $170.50.
+> The numbers back it up too. Q3 revenue was $291M, up 118% from a year ago, with Compute and Communications up 132%, and Q4 is guided to $325M to $345M.
+
+**Quote** · <https://x.com/i/status/2133358044767715646> · archived separately
+
+**Reposted by** @damnang2 · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
