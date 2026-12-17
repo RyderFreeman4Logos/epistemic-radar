@@ -294039,6 +294039,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133521705863954432/vid/avc1/1888x1072/_bS-EoFJ0oG3tY_Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133521705863954432/img/QQQWRhecPcYd15Qg.jpg>)
 
+## [@tibetdotcom · 2026-12-17T11:39:35+00:00](<https://x.com/i/status/2133527525469106443>)
+
+<!-- radar-post {"author":{"handle":"tibetdotcom","id":"592844810","name":"圖伯特之頁"},"kind":"repost","link_card":{"title":"CTA Official Site in Chinese","url":"https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/"},"links":["https://t.co/eokzOcaZD3","https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/"],"post_id":"2133527525469106443","post_url":"https://x.com/i/status/2133527525469106443","posted_at":"2026-12-17T11:39:35+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 藏人行政中央第十七屆噶廈於今天（ 12 月 17 日）在印度首都新德里召開常設策略規劃小組第九次會議。此次會議為期三天，由司政邊巴次仁主持，相關部門及機構的顧問與小組成員出席會議，就策略規劃及相關事務進行討論.....  全文請參閱：https://t.co/eokzOcaZD3
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**CTA Official Site in Chinese**
+
+<!-- radar-text link_card.description -->
+> 藏人行政中央第十七届噶厦于今天（12 月 17 日）在印度首都新德里召开常设策略规划小组第九次会议，为期三天的会议由司政边巴次仁主持，来自相关部门及机构的顾问和小组成员出席会议，就有关策略规划及相关事务展开讨论。 出席会议的顾问及小组成员包括：安全部部长贡嘎扎西、前部长丹巴次仁、达赖喇嘛尊者前特使格桑坚赞、「国际声援图伯特运动」副主席兼研究与监督部门主管布琼次仁、达赖喇嘛尊者公室华人事务秘书...
+
+**Links** · <https://t.co/eokzOcaZD3> · <https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/>
+
 ## [@UnslothAI · 2026-12-17T12:25:55+00:00](<https://x.com/i/status/2133539182903754816>)
 
 <!-- radar-post {"author":{"handle":"UnslothAI","id":"1730159888402395136","name":"Unsloth AI"},"kind":"repost","links":["https://github.com/unslothai/unsloth","https://t.co/34ASOV2Miy","https://t.co/aZWYAtakBP","https://t.co/sZJxzeReHH","https://unsloth.ai/docs/models/qwen4/train"],"media":[{"height":4096,"id":"2133537501742809089","type":"photo","url":"https://pbs.twimg.com/media/HZvZDcpawAErQ1g.jpg","width":3739}],"post_id":"2133539182903754816","post_url":"https://x.com/i/status/2133539182903754816","posted_at":"2026-12-17T12:25:55+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
