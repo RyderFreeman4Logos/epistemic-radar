@@ -262781,7 +262781,7 @@
 
 ## [@davidmanheim · 2026-12-07T20:16:43+00:00](<https://x.com/i/status/2130033788298420580>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2130033788298420580","post_url":"https://x.com/i/status/2130033788298420580","posted_at":"2026-12-07T20:16:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2130031801590849676","post_url":"https://x.com/i/status/2130031801590849676","posted_at":"2026-12-07T20:08:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2130031492898386343","post_url":"https://x.com/i/status/2130031492898386343","posted_at":"2026-12-07T20:07:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2129979270097481789","post_url":"https://x.com/i/status/2129979270097481789","posted_at":"2026-12-07T16:40:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129976879734215001","post_url":"https://x.com/i/status/2129976879734215001","posted_at":"2026-12-07T16:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129975791459184713","post_url":"https://x.com/i/status/2129975791459184713","posted_at":"2026-12-07T16:26:16+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129975596780564976","post_url":"https://x.com/i/status/2129975596780564976","posted_at":"2026-12-07T16:25:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"reply","post_id":"2129975099071553896","post_url":"https://x.com/i/status/2129975099071553896","posted_at":"2026-12-07T16:23:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129973208686477823","post_url":"https://x.com/i/status/2129973208686477823","posted_at":"2026-12-07T16:16:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129829015074857181"},"reply_to":"https://x.com/i/status/2129973208686477823"},"reply_to":"https://x.com/i/status/2129975099071553896"},"reply_to":"https://x.com/i/status/2129975596780564976"},"reply_to":"https://x.com/i/status/2129975791459184713"},"reply_to":"https://x.com/i/status/2129976879734215001"},"reply_to":"https://x.com/i/status/2129979270097481789"},"reply_to":"https://x.com/i/status/2130031492898386343"},"reply_to":"https://x.com/i/status/2130031801590849676","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2130033788298420580","post_url":"https://x.com/i/status/2130033788298420580","posted_at":"2026-12-07T20:16:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2130031801590849676","post_url":"https://x.com/i/status/2130031801590849676","posted_at":"2026-12-07T20:08:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2130031492898386343","post_url":"https://x.com/i/status/2130031492898386343","posted_at":"2026-12-07T20:07:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"teortaxesTex","id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)"},"kind":"reply","post_id":"2129979270097481789","post_url":"https://x.com/i/status/2129979270097481789","posted_at":"2026-12-07T16:40:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129976879734215001","post_url":"https://x.com/i/status/2129976879734215001","posted_at":"2026-12-07T16:30:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129975791459184713","post_url":"https://x.com/i/status/2129975791459184713","posted_at":"2026-12-07T16:26:16+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129975596780564976","post_url":"https://x.com/i/status/2129975596780564976","posted_at":"2026-12-07T16:25:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"reply","post_id":"2129975099071553896","post_url":"https://x.com/i/status/2129975099071553896","posted_at":"2026-12-07T16:23:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"quirkyllama","id":"64954895","name":"🐐QuirkyLlama"},"kind":"reply","post_id":"2129973208686477823","post_url":"https://x.com/i/status/2129973208686477823","posted_at":"2026-12-07T16:16:00+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2129829015074857181"},"reply_to":"https://x.com/i/status/2129973208686477823"},"reply_to":"https://x.com/i/status/2129975099071553896"},"reply_to":"https://x.com/i/status/2129975596780564976"},"reply_to":"https://x.com/i/status/2129975791459184713"},"reply_to":"https://x.com/i/status/2129976879734215001"},"reply_to":"https://x.com/i/status/2129979270097481789"},"reply_to":"https://x.com/i/status/2130031492898386343"},"reply_to":"https://x.com/i/status/2130031801590849676","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > @quirkyllama @teortaxesTex The atheist said to the theist; "I just believe in one fewer god than you," and I'll tell you approximately the same thing; "I trust a couple fewer people with ASI than you."
@@ -293824,6 +293824,103 @@
 
 [Original image](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=orig>)
 
+## [@kingluffywang · 2026-12-17T11:09:23+00:00](<https://x.com/i/status/2133519925419389388>)
+
+<!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2133519925419389388","post_url":"https://x.com/i/status/2133519925419389388","posted_at":"2026-12-17T11:09:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"quote","links":["https://t.co/tpVI8KrYE4","https://x.com/garrytan/status/2133008288535216335?s=20"],"post_id":"2133231621851525444","post_url":"https://x.com/i/status/2133231621851525444","posted_at":"2026-12-16T16:03:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133008288535216335"},"quotes":"https://x.com/i/status/2133231621851525444","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 我是哥伦比亚广播公司新闻部（CBS News）的高级社交媒体制片人。我的工作就是掌控画框。画框之内是新闻，画框之外是背景，而背景是很昂贵的。
+> 周一，一名被控杀害杰基·梁（Jacky Liang）的青少年走进了布鲁克林的一家法庭。杰基·梁是一名厨师，终年42岁。他于11月25日在地铁站遇袭，12月4日离世。事发时他刚下班，正准备去表亲家。他每天长时间工作，只为供养远在广东老家村庄里75岁的母亲和11岁的儿子。当记者赶到村里时，他的母亲仍被蒙在鼓里。村干部担心她的身体受不了。她没有智能手机。有那么一段时间，她是全地球上唯一幸免于我们配文的人。法庭外，人群在守候，摄像机也已就位。
+> 被告的一名亲属走过人群时竖起了中指。NBC拍到了，拿手机的路人拍到了，唯独我们没拍到。我们在那条人行道上拉了最紧的特写镜头。我们离新闻现场太近了，近到错过了新闻本身。
+> 我们拍到的，只是一名手拿报纸的女性对此作出的反应。当天下午2点15分，我们发出了这段视频，并配文：“一名女子冲向了布鲁克林厨师杰基·梁遇害案嫌疑人的家属。”
+> “冲向了”。三个字。三个字，就把悲痛写成了攻击性。这就是高效的新闻业。
+> 我们部门有个公式：裁掉起因，播出结果，再把结果配文成起因。起因在画框之外。画框之外，是美国媒体界最有权势的地方。我们把所有缘由都藏在画框之外。
+> 接着，互联网做了它最擅长的事：放出了广角全景。很快，一条“社区注释”（Community Note）就开始给一家电视新闻网做事实核查。一个既没薪水也没拿过艾美奖的志愿者，打败了一整栋摆满艾美奖杯的大楼。我们对这种情况有个专门的词：我们称之为“不公平”。
+> 当晚10点11分，我们加了一条编者按，将此归功于“补充报道”。我爱死这个词了。所谓“补充报道”，就是指8个小时后，X平台上的某个陌生人免费替我们干了采访的活，而我们顺手署上了自己的名字。编者按承认竖中指在先，但没有删掉原配文。删帖等于认罪，加注则是产品功能。
+> 8个小时。这就是真相穿过我们大楼所需的时间。毕竟，它得先过安检。
+> 别把我说成反派。操控画框是项团队运动，整个联盟都全员出动了。
+> 根据媒体研究中心（Media Research Center）的数据，ABC、CBS和NBC一直把11月25日的袭击案压在晚间新闻之外，直到他12月4日离世。整整9天。昏迷不醒的男人只是地方新闻，躺进太平间的男人才配得上一个专题板块。我们在等它“升级”。
+> ABC报道称他“因伤不治”（succumbed to his injuries）。“不治”——听起来就像他和一段楼梯进行了一场漫长的搏斗，最终败下阵来。是伤势要了他的命，没谁造成过这些伤势。在我们这行，这句话堪称杰作：句子里有受害者，却没有指向任何人的动词。
+> 《纽约》杂志（New York Magazine）发了条关于“种族等级制度”的帖文，随后删掉，解释说这条推文“缺乏充分的上下文背景”。“缺乏充分的上下文背景”。我在工位上读到这句话，瞬间感到自己被理解了。整个行业在同一周里耗尽了背景库存，而每一家媒体都怪包装没做好。
+> 与此同时，近16万名陌生人捐出了1230万美元，好把他的家人接到纽约。众筹平台GoFundMe称这是其史上十大筹款项目之一。总统表示，他和习近平共同协助将受害者家属接到了这里。地球上最有权势的两个男人把一个悲痛的家庭送过太平洋的速度，都比三大电视网把这条新闻送上晚间播报要快。互联网给了他捐款，我们给了他一个被动动词。
+> 请理解，这都不是什么新鲜事。每个新闻编辑部都有一座名人堂，我们的叫“画框堂”。
+> 1992年，NBC的《日界线》（Dateline）节目在一辆皮卡车上暗装了燃烧装置，以确保碰撞测试看起来足够危险。NBC新闻部总裁引咎辞职。那辆卡车得到了一次电视直播道歉。杰基·梁得到了一条编者按。
+> 2004年，CBS基于几份无法核实真伪的文件做了一期报道。丹·拉瑟（Dan Rather）出面在电视上道歉，一名制片人被解雇。那些文件至今未能证实为真。
+> 2012年，NBC剪辑了一段911报警录音，让一名报警男子听起来像是主动提及了陌生人的种族——其实那是接线员问他的。NBC解雇了一名制片人。那次剪辑只删掉了一个问题。搭建一个画框，只需要删掉一个问题。
+> 2013年，《60分钟》播出一期班加西事件报道，随后撤稿。2019年，一段经过剪辑的肯塔基州青少年视频传遍全国，CNN和《华盛顿邮报》后来不得不与他的诉讼达成和解。2020年，CNN让记者站在熊熊燃烧的街道前，屏幕下方打着字幕：“烈焰熊熊，但总体和平”。2024年，《60分钟》剪辑了一段采访回答，2025年，我们的母公司为此支付了1600万美元才摆平官司。接着，BBC把一场演讲的两段话拼接成了一句话，结果丢掉了自己的总裁。
+> 这就是传统。剪掉录像，留着配文，用小一号的字号道歉。
+> 一次剪辑值1600万美元。这次剪辑是免费的。买单的是受害者家属。
+> 2025年，盖洛普（Gallup）民调询问美国民众对大众媒体的信任度。只有28%的人表示“非常信任”或“相当信任”。而在1976年，这个数字是72%。我们花了50年把这个国家裁出画框，而这个国家终于察觉了。如今他们用手机看广角全景，我们反倒说他们“被误导了”。
+
+**Quote** · <https://x.com/i/status/2133231621851525444>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@gothburz · 2026-12-16T16:03:46+00:00](<https://x.com/i/status/2133231621851525444>) · Quoted by [@kingluffywang](<https://x.com/i/status/2133519925419389388>)
+
+<!-- radar-text quote_post.text -->
+> I am a Senior Social Producer at CBS News. My job is the frame. Whatever is inside the frame is news. Whatever is outside it is context, and context is expensive.
+>
+> On Monday a teenager accused of killing Jacky Liang walked into a Brooklyn courtroom. Jacky Liang was a chef. He was 42. He was attacked in a subway station on November 25 and died on December 4. He was on his way to his cousin's place after a shift. He worked long hours to support his 75 year old mother and his 11 year old son back in a village in Guangdong. When reporters reached the village, his mother still had not been told. Officials were worried about her health. She does not own a smartphone. For a while she was the only person on earth spared our caption. Outside the court, a crowd was waiting. So were the cameras.
+>
+> A relative of the accused walked past the crowd and raised a middle finger. NBC caught it. Strangers with phones caught it. Ours didn't. We had the tightest shot on that sidewalk. We were so close to the story we missed it.
+>
+> What we did catch was a woman with a newspaper reacting. At 2:15 that afternoon we posted it with our caption: "a woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang."
+>
+> Went after. 3 words. Grief became aggression in 3 words. That is efficient journalism.
+>
+> We have a formula in my department. Crop the cause. Air the effect. Caption the effect as the cause. The cause was out of frame. Out of frame is the most powerful place in American media. Out of frame is where we keep the reasons.
+>
+> Then the internet did what the internet does. It posted the wide shot. Soon a Community Note was fact checking a television network. A volunteer with no salary and no Emmy beat a building full of Emmys. We have a word for that. We call it unfair.
+>
+> At 10:11 that night we added an editor's note. It credited "additional reporting." I love that phrase. Additional reporting means a stranger on X did our reporting for free, 8 hours later, and we put our name on it. The note admitted the middle finger came 1st. It did not delete the caption. Deleting is a confession. A note is a feature.
+>
+> 8 hours. That is how long the truth takes to get through our building. It has to clear security.
+>
+> Don't make me the villain here. Framing is a team sport, and the whole league showed up.
+>
+> According to the Media Research Center, ABC, CBS and NBC kept the November 25 attack off their evening newscasts until he died on December 4. 9 days. A man in a coma is a local story. A man in a morgue is a segment. We waited for the upgrade.
+>
+> ABC reported that he "succumbed to his injuries." Succumbed. As if he lost a long battle with a staircase. The injuries did it. Nobody did the injuries. In my business that sentence is a masterpiece. It has a victim and no verb pointing at anyone.
+>
+> New York Magazine posted something about a "racial hierarchy," took it down, and explained that the tweet "lacked sufficient context." Lacked sufficient context. I read that at my desk and felt seen. The whole industry ran out of context in the same week, and every outlet blamed the packaging.
+>
+> Meanwhile nearly 160,000 strangers gave 12.3 million dollars to bring his family to New York. GoFundMe called it 1 of the 10 largest campaigns it has ever hosted. The President said he and Xi Jinping helped get the family here. The 2 most powerful men on earth moved a grieving family across the Pacific faster than 3 networks moved the story onto the evening news. The internet gave him money. We gave him a passive verb.
+>
+> Please understand, none of this is new. Every newsroom has a hall of fame. Ours is a hall of frames.
+>
+> In 1992 NBC's Dateline rigged a pickup truck with incendiary devices to make sure the crash test looked dangerous enough. The president of NBC News resigned. The truck got an on air apology. Jacky Liang got an editor's note.
+>
+> In 2004 CBS built a story on documents it could not authenticate. Dan Rather went on air and apologized. A producer was fired. The documents never were authenticated.
+>
+> In 2012 NBC trimmed a 911 call so a man seemed to volunteer a stranger's race. The dispatcher had asked him. NBC fired a producer. The trim took out 1 question. 1 question is all a frame needs.
+>
+> In 2013 60 Minutes ran a Benghazi report and then retracted it. In 2019 a clipped video of a Kentucky teenager went national, and CNN and The Washington Post later settled his lawsuits. In 2020 CNN stood a reporter in front of a burning street under the words "fiery but mostly peaceful." In 2024 60 Minutes edited an interview answer, and in 2025 our parent company paid 16 million dollars to make the lawsuit go away. Then the BBC stitched 2 parts of a speech into 1 sentence and lost its Director General.
+>
+> That is the tradition. Cut the tape. Keep the caption. Apologize in a smaller font.
+>
+> 16 million dollars for 1 edit. This edit was free. The family pays for it.
+>
+> Gallup asked Americans in 2025 how much they trust the mass media. 28% said a great deal or a fair amount. In 1976 it was 72%. We spent 50 years cropping the country out of the frame, and the country noticed. Now they watch the wide shot on their phones and we call them misinformed.
+>
+> That evening the president of Y Combinator was asking, "Why did CBS do this?" He wrote, "The victim's family doesn't deserve this." He is right, so we have decided not to see it. Seeing it would put him in frame.
+>
+> Here is the part nobody outside the building understands. Jacky Liang's name was in our caption. The crowd on that sidewalk was there for him. The woman with the newspaper was there for him. A chef was dead, and the people who showed up for him got cast as the threat. That was the story. All of it was out of frame.
+>
+> His family donated his organs. They said, "We hope his life can go on." It is the only sentence in this whole story that needed no editor's note.
+>
+> A junior editor asked me Tuesday if we could just post the wide angle. I told her the wide angle shows too much. She asked too much of what. I said the truth, mostly. She stopped asking. She edits the weather now. The weather has no frame. It just happens to everyone.
+>
+> They promoted me this morning. Director of Composition.
+>
+> Every story has 2 sides. We pick the closer 1.
+>
+> https://t.co/tpVI8KrYE4
+
+**Quote** · <https://x.com/i/status/2133008288535216335> · archived separately
+
+**Links** · <https://t.co/tpVI8KrYE4> · <https://x.com/garrytan/status/2133008288535216335?s=20>
+
 ## [@indeed_100 · 2026-12-17T11:17:41+00:00](<https://x.com/i/status/2133522014367334451>)
 
 <!-- radar-post {"author":{"handle":"indeed_100","id":"395990149","name":"inde3d100"},"kind":"repost","post_id":"2133522014367334451","post_url":"https://x.com/i/status/2133522014367334451","posted_at":"2026-12-17T11:17:41+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -293991,6 +294088,107 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133562916460974080/img/iCqti3gGP3bPjk3P.jpg>)](<https://video.twimg.com/amplify_video/2133562916460974080/vid/avc1/1920x1080/h2gRCgxTFZjkOttI.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133562916460974080/vid/avc1/1920x1080/h2gRCgxTFZjkOttI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133562916460974080/img/iCqti3gGP3bPjk3P.jpg>)
+
+## [@xuwu · 2026-12-17T14:13:12+00:00](<https://x.com/i/status/2133566181625974811>)
+
+<!-- radar-post {"author":{"handle":"xuwu","id":"26458464","name":"Wu Xu"},"kind":"repost","post_id":"2133566181625974811","post_url":"https://x.com/i/status/2133566181625974811","posted_at":"2026-12-17T14:13:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"markgurman","id":"15958614","name":"Mark Gurman"},"kind":"original","links":["https://t.co/hc8i2WPUqn","https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA"],"media":[{"alt_text":"Card: Vision Pro Is Disappearing From Apple Stores. Pickup orders pulled at 99% of US stores. New online orders won't arrive until February.","height":1350,"id":"2133261545278767104","type":"photo","url":"https://pbs.twimg.com/media/HZreEqtXgAALA_m.jpg","width":1080}],"post_id":"2133261548348977530","post_url":"https://x.com/i/status/2133261548348977530","posted_at":"2026-12-16T18:02:41+00:00"},"quotes":"https://x.com/i/status/2133261548348977530","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Mark, haven’t your sources told you that the next-gen Vision Pro is about to enter internal review at Apple?
+
+**Quote** · <https://x.com/i/status/2133261548348977530>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@markgurman · 2026-12-16T18:02:41+00:00](<https://x.com/i/status/2133261548348977530>) · Quoted by [@xuwu](<https://x.com/i/status/2133566181625974811>)
+
+<!-- radar-text quote_post.text -->
+> NEW: Apple scales back Vision Pro sales with demand virtually non-existent. The product is unavailable for in-store pickup at 99% of US Apple Stores and new online home delivery orders are postponed until February. These are telltale signs of a product on the rocks.
+>
+> https://t.co/hc8i2WPUqn
+
+**Links** · <https://t.co/hc8i2WPUqn> · <https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA>
+
+**Media**
+
+[![Card: Vision Pro Is Disappearing From Apple Stores. Pickup orders pulled at 99% of US stores. New online orders won't arrive until February.](<https://pbs.twimg.com/media/HZreEqtXgAALA_m?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZreEqtXgAALA_m.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZreEqtXgAALA_m?format=jpg&amp;name=orig>)
+
+## [@TimSweeneyEpic · 2026-12-17T15:17:56+00:00](<https://x.com/i/status/2133582474831909148>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2133582474831909148","post_url":"https://x.com/i/status/2133582474831909148","posted_at":"2026-12-17T15:17:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexisrolland","id":"30678696","name":"Alexis ROLLAND"},"kind":"quote","link_card":{"title":"Comfy-Org/Comfy-Tatami · Hugging Face","url":"https://huggingface.co/Comfy-Org/Comfy-Tatami"},"links":["https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material","https://huggingface.co/Comfy-Org/Comfy-Tatami","https://t.co/X0GkSetXHD","https://t.co/dpOm6YL9uv"],"post_id":"2133307244985147838","post_url":"https://x.com/i/status/2133307244985147838","posted_at":"2026-12-16T21:04:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ComfyUI","id":"1672990618526846976","name":"ComfyUI"},"kind":"original","media":[{"duration":7.041,"format":"video/mp4","height":1080,"id":"2133300326853902336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4","width":1920}],"post_id":"2133300358457999598","post_url":"https://x.com/i/status/2133300358457999598","posted_at":"2026-12-16T20:36:54+00:00"},"quotes":"https://x.com/i/status/2133300358457999598"},"quotes":"https://x.com/i/status/2133307244985147838","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> An amazing new open-weights material generation model trained on the Quixel MegaScans library that Epic opened up for generative AI training last month.
+>
+> Awesome, near-infinite materials for free! Thanks to Alexis Rolland and the ComfyUI team.
+
+**Quote** · <https://x.com/i/status/2133307244985147838>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@alexisrolland · 2026-12-16T21:04:16+00:00](<https://x.com/i/status/2133307244985147838>) · Quoted by [@TimSweeneyEpic](<https://x.com/i/status/2133582474831909148>)
+
+<!-- radar-text quote_post.text -->
+> Old habits die hard. When Epic Games made the Quixel Megascans library free last month and opened it up for AI training, I couldn't help myself. I had to go back to material estimation and try to push past what we built at Ubisoft La Forge.
+>
+> Today we're releasing Comfy Tatami, the first open-weight model fine-tuned fully in-house at Comfy, free for commercial use. Give it one texture image and it returns a set of PBR maps: base color, normal, height, ambient occlusion and roughness.
+>
+> Under the hood, Comfy Tatami is a set of fine-tunes of the Marigold V2 LoRAs on Qwen-Image-Edit-2509, trained on Megascans and MatSynth materials.
+> Model: https://t.co/X0GkSetXHD
+> Blog post: https://t.co/dpOm6YL9uv
+
+**Quote** · <https://x.com/i/status/2133300358457999598>
+
+**Comfy-Org/Comfy-Tatami · Hugging Face**
+
+<!-- radar-text quote_post.link_card.description -->
+> Machine learning model. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material> · <https://huggingface.co/Comfy-Org/Comfy-Tatami> · <https://t.co/X0GkSetXHD> · <https://t.co/dpOm6YL9uv>
+
+#### [@ComfyUI · 2026-12-16T20:36:54+00:00](<https://x.com/i/status/2133300358457999598>) · Quoted by [@alexisrolland](<https://x.com/i/status/2133307244985147838>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Introducing Comfy Tatami, our first in-house open-weight model.
+>
+> Model highlights:
+>
+> → One texture in, PBR material out
+> → Base color, normal, height, roughness + AO maps
+> → Text to Material and Image to Material workflows
+> → Native Seamless Tiling nodes, for tileable outputs
+> → Ready for Blender, Unreal, or any 3D pipeline
+>
+> Click the link below to try Comfy Tatami today ⬇️
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg>)](<https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg>)
+
+## [@AnthropicAI · 2026-12-17T17:21:04+00:00](<https://x.com/i/status/2133613460378243115>)
+
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/Yfx1KLsmJ2","https://www.anthropic.com/conjectures"],"media":[{"duration":19.7,"format":"video/mp4","height":1080,"id":"2133612376008114176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4","width":1920}],"post_id":"2133613460378243115","post_url":"https://x.com/i/status/2133613460378243115","posted_at":"2026-12-17T17:21:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.
+>
+> We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.
+>
+> https://t.co/Yfx1KLsmJ2
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Yfx1KLsmJ2> · <https://www.anthropic.com/conjectures>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
