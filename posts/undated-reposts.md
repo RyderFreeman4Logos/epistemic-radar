@@ -288035,6 +288035,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=orig>)
 
+## [@DMSabatini · 2026-12-16T21:46:08+00:00](<https://x.com/i/status/2133317781177176333>)
+
+<!-- radar-post {"author":{"handle":"DMSabatini","id":"986185758","name":"David M. Sabatini"},"kind":"repost","links":["https://t.co/GT5TlmDSSB"],"media":[{"height":616,"id":"2133317367522353152","type":"photo","url":"https://pbs.twimg.com/media/HZsQ18xXYAAHSur.png","width":676}],"post_id":"2133317781177176333","post_url":"https://x.com/i/status/2133317781177176333","posted_at":"2026-12-16T21:46:08+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> We unfortunately have to retract a paper published in Science in 2018. Please see my statement below about the matter. We expect an official retraction notice from Science later this week. https://t.co/GT5TlmDSSB
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/GT5TlmDSSB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsQ18xXYAAHSur?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZsQ18xXYAAHSur.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZsQ18xXYAAHSur?format=png&amp;name=orig>)
+
 ## [@alexandr_wang · 2026-12-16T22:01:36+00:00](<https://x.com/i/status/2133321672648524212>)
 
 <!-- radar-post {"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"repost","links":["https://t.co/Y8QrRTKB7v"],"media":[{"duration":563.916,"format":"video/mp4","height":720,"id":"2133321297577078784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4","width":1280}],"post_id":"2133321672648524212","post_url":"https://x.com/i/status/2133321672648524212","posted_at":"2026-12-16T22:01:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
