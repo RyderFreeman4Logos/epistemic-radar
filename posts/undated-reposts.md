@@ -215912,7 +215912,7 @@
 
 ## [@diz__zee · 2026-11-23T21:33:25+00:00](<https://x.com/i/status/2124979660094091403>)
 
-<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"dizzee"},"kind":"repost","links":["https://t.co/X4wcPBBBSU"],"media":[{"duration":0,"format":"video/mp4","height":702,"id":"2124979624983556096","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HX1xtdYWcAAbbdH.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HX1xtdYWcAAbbdH.mp4","width":720}],"post_id":"2124979660094091403","post_url":"https://x.com/i/status/2124979660094091403","posted_at":"2026-11-23T21:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/X4wcPBBBSU"],"media":[{"duration":0,"format":"video/mp4","height":702,"id":"2124979624983556096","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HX1xtdYWcAAbbdH.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HX1xtdYWcAAbbdH.mp4","width":720}],"post_id":"2124979660094091403","post_url":"https://x.com/i/status/2124979660094091403","posted_at":"2026-11-23T21:33:25+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/X4wcPBBBSU
