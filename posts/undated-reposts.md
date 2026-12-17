@@ -293551,6 +293551,99 @@
 
 [Original image](<https://pbs.twimg.com/media/HZttsDja8AAQTZs?format=jpg&amp;name=orig>)
 
+## [@RnaudBertrand · 2026-12-17T06:10:25+00:00](<https://x.com/i/status/2133444688791400631>)
+
+<!-- radar-post {"author":{"handle":"RnaudBertrand","id":"43061739","name":"Arnaud Bertrand"},"kind":"repost","links":["https://arnaudbertrand.substack.com/p/breaking-the-cocoon-what-chinas-ai?r=4r0pw&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true","https://t.co/QRgocKA7vU","https://t.co/TBCZrTENnf","https://t.co/WaRgbA3Qx5","https://t.co/aKsPSMGaG0","https://t.co/etEbAMKS4i","https://t.co/wL5ft1YI7Z","https://www.anthropic.com/constitution","https://www.axios.com/2025/06/24/elon-musk-grok-ai-bias-political-influence","https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm","https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm","https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/xxxcgcxjpfzsx/fzsxllqy/202505/t20250528_520173.html"],"media":[{"height":1920,"id":"2133444542447992832","type":"photo","url":"https://pbs.twimg.com/media/HZuEggSbwAA4XmB.jpg","width":1080}],"post_id":"2133444688791400631","post_url":"https://x.com/i/status/2133444688791400631","posted_at":"2026-12-17T06:10:25+00:00","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+
+<!-- radar-text text -->
+> Did you know that China is already on its 17th round of AI rules?&#32;
+>
+> This is unfortunately quite typical: we're having considerable debate in the West on how to legislate AI, yet we don't even bother to look at the most comprehensive body of AI regulations already out there.
+>
+> I actually checked: stunningly no-one out there has done the work of putting all China's AI rules together in plain English to see what they say about how China sees the future of AI, what it fears, and what it's trying to prevent.
+>
+> So that's exactly what I did over the past 2 weeks.
+>
+> Probably the most fascinating thing I uncovered is how China's thinking has evolved over time, since its original 2017 "New Generation AI Development" plan (https://t.co/aKsPSMGaG0).
+>
+> China's goal, back in 2023 and 2024, was to have a big unified "Artificial Intelligence Law", much like what the EU developed with its "AI Act". And then, in 2025, it suddenly shelved that idea (https://t.co/QRgocKA7vU).
+>
+> Why? My read is that the closer China looked at AI, the more it realized just how far it would reach, and that a single law could never capture it: AI is the kind of change that ends up rewriting ALL laws.
+>
+> And that’s exactly what’s happening: if we do the tally, as of now, AI has already found its way into China’s rules on cybersecurity, education, justice, health and jobs.&#32;
+>
+> In essence, what China is quietly undertaking is the rewriting of its entire legal system for the age of AI, one law at a time.
+>
+> And it does so, in large parts, to prevent dangers that barely register on our own radars, or even not at all.
+>
+> If you distill China's AI rules to their essence, it's a story of trying to prevent two dispossessions.&#32;
+>
+> The first is AI dispossessing us of our relationships. I detail this in a chapter I titled "Breaking the cocoon": what China seems to be terrified by isn't so much that AI might fail us (by, say, going rogue - although it is of course afraid of this too) but that it might become exactly what we'd love it to be and spin a comfortable cocoon around us.
+>
+> At the end of the day, much of this is almost philosophical, stemming from a theory of the human being.&#32;
+>
+> In China's collectivist culture, our humanity lies in the space between people. The quality it sees as the very definition of a human being, 仁 (rén), usually translated as “benevolence” or “humaneness”, is written with a person (亻) next to the number two (二). A dictionary compiled nearly 2,000 years ago defines it as “closeness, made of person and two” (仁，亲也，从人，从二, rén, qīn yě, cóng rén, cóng èr).&#32;
+>
+> In other words, in Chinese, humanity takes two. As such, an AI that spins a comfortable cocoon around us, cutting humans off from each other, takes away something essential: the very space where our humanity is supposed to live.
+>
+> A good example of China's "cocoon-breaking" legislation is its rules on AI companions (https://t.co/WaRgbA3Qx5), in force since July 2026. They insist, among other things, that AI companions should not "excessively cater to users, induce emotional dependence or addiction, or damage their real-world relationships." Furthermore, these AIs "must not use replacing social interaction, controlling user psychology, or inducing addiction as a goal of the service."
+>
+> This matters a lot because, on our end, what we're terrified by is a machine that takes what we have by outdoing us. We tend to see our humanity as something we have, that we each carry inside: our intelligence, our reason, our soul, our inalienable rights. As Descartes put it: “I think, therefore I am.” Or, even more to the point, we literally named our species after it: Homo sapiens, Latin for “wise man”.&#32;
+>
+> If the Chinese tradition is closer to the truth, we may therefore be guarding the wrong door. If our humanity lives between us, if it is not something we intrinsically have but something we do with others, then AI can take it away by simply making it unnecessary.&#32;
+>
+> A machine that, bit by bit, takes away the messiness and friction of dealing with other humans. It may feel like progress: suddenly you don’t have to wait for anyone to call back, put up with anyone’s bad mood or ever hear that you’re wrong. AI assistants or companions are always available, always patient, always helpful and always on your side.
+>
+> Which sounds wonderful until, one day, we wake up and realize that we no longer need each other for anything. Not so much a problem if our own individualistic theory of human beings is the most correct, a big problem if humanity really does take two.
+>
+> That's why AI legislation is so profound: it is, at the end of the day, an immensely consequential bet on what a human being is.
+>
+> The second dispossession that China is terrified by is AI’s owners taking the place of a society’s own thinking: whoever builds the models deciding, a little more each year, what hundreds of millions of people believe.
+>
+> With the internet, and the building of the so-called "Great Firewall", China saw very early-on that the digital sphere was sovereign space, and was the first major power to champion the concept of "digital sovereignty".
+>
+> With AI, although it doesn't use that very term, you're starting to see emerge what could be called "cognitive sovereignty": the defense of a nation's right to its own thinking.
+>
+> This stems, in part, from China's Marxist core: as Marx and Engels explained in The German Ideology, the class owning the means of material production “has control at the same time over the means of mental production.”
+>
+> What is AI if not, in a very literal way, the most powerful means of mental production ever built? Even if you take away the Marxist "class" vocabulary, it's obvious that whoever controls the models will ultimately control how entire societies think.
+>
+> There doesn't even necessarily need to be malign intent: if you simply care about your own identity as a nation - and China, the longest continuous civilization in history, cares deeply - you don't want to outsource your society's thinking to an AI that doesn't share your history, your values or your way of seeing the world.
+>
+> This matters not only for China. I joked with my daughters the other night that, to know if Napoleon won a specific battle, you just need to look if any streets or public buildings are named after it in Paris. Gare d'Austerlitz: yup, he won that one. Any “Gare de Waterloo”? Definitely not: that one’s in England.&#32;
+>
+> The point is that every people, if they care about their identity as a nation, should want to remain sovereign over how they see themselves and the world. If the French want to remain French, they may think twice before outsourcing their society's thinking to Anglo-Saxon AI models, unless they want a Gare de Waterloo in Paris one day.
+>
+> It even goes beyond a country v country thing. If AI is a means of mental production, then for a Marxist the real question is who owns it: if “capital” does in an unfettered way, then it could be the ultimate tool for bending society's entire superstructure (law, politics, culture, religion, ideology, etc.) in ways that are self-serving to AI's owners.
+>
+> This isn’t theory, it’s already underway: Musk announced in June 2025 (https://t.co/wL5ft1YI7Z) that he would use Grok “to rewrite the entire corpus of human knowledge, adding missing information and deleting errors... then retrain on that.” This is quite literally the world’s richest man announcing he gets to decide what counts as history and knowledge.
+>
+> In a less blunt way, the same goes for other major US labs. Take the "constitution" that Anthropic wrote for Claude (https://t.co/TBCZrTENnf). In it you can read things like the instruction that, to judge “the legitimacy of a given attempt to use or gain power”, Claude should first ask whether it was acquired “through methods widely recognized as fair (building better products, forming voluntary alliances, winning elections)”.&#32;
+>
+> It’s a very particular theory of legitimacy, presented as common sense. It judges power first by how it was obtained, before asking what it’s used for. And it puts “building better products” on the same footing as “winning elections”: by the standard of American capitalism, commercial success confers legitimacy “to use or gain power”.&#32;
+>
+> Which, you’ll recognize, is something relatively scary to read in the constitution of an AI whose own commercial success, by that very logic, legitimates it gaining power.
+>
+> It's easy to see why China, which understands - and has always understood, throughout its history - legitimacy in a radically different way would not want its society's thinking shaped by that logic.&#32;
+>
+> In Chinese political theory, legitimacy is something earned over the long-run by serving the people, and commercial success has never been part of the equation, quite the contrary: the traditional social order ranked merchants at the very bottom of society, behind scholars, farmers and artisans (士农工商, shì nóng gōng shāng). Anthropic's constitution, by traditional Confucian standards, is therefore nothing short of an abomination: the merchant class writing the rules of the world.
+>
+> Long story short, and I genuinely didn't expect writing my article would lead me there, I realized that AI legislation is us, maybe for the first time in history, asking politicians to answer some of the deepest philosophical questions, on what a human being is, how a society thinks and who should get to shape that.
+>
+> That may, in the end, be the only “AI race” that matters: everyone is sprinting toward artificial intelligence, but the real lead will ultimately go to whoever had the most human wisdom.
+>
+> I detail all of this, and much more, in what unexpectedly turned out to be one of the most intellectually stimulating pieces I've written. Read it here: https://t.co/etEbAMKS4i
+
+**Reposted by** @yishan · repost time unknown
+
+**Links** · [https://arnaudbertrand.substack.com/p/breaking-the-cocoon-what-chinas-ai?r=4r0pw&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true](<https://arnaudbertrand.substack.com/p/breaking-the-cocoon-what-chinas-ai?r=4r0pw&amp;utm_campaign=post&amp;utm_medium=web&amp;showWelcomeOnShare=true>) · <https://t.co/QRgocKA7vU> · <https://t.co/TBCZrTENnf> · <https://t.co/WaRgbA3Qx5> · <https://t.co/aKsPSMGaG0> · <https://t.co/etEbAMKS4i> · <https://t.co/wL5ft1YI7Z> · <https://www.anthropic.com/constitution> · <https://www.axios.com/2025/06/24/elon-musk-grok-ai-bias-political-influence> · <https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm> · <https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm> · <https://www.moj.gov.cn/pub/sfbgw/zwgkztzl/xxxcgcxjpfzsx/fzsxllqy/202505/t20250528_520173.html>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZuEggSbwAA4XmB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZuEggSbwAA4XmB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZuEggSbwAA4XmB?format=jpg&amp;name=orig>)
+
 ## [@coolish · 2026-12-17T06:28:01+00:00](<https://x.com/i/status/2133449115992506742>)
 
 <!-- radar-post {"author":{"handle":"coolish","id":"28754022","name":"paulwei"},"kind":"repost","links":["https://t.co/xW4Efe3EP9"],"media":[{"duration":300.778,"format":"video/mp4","height":4368,"id":"2133445522824556544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4","width":3840}],"post_id":"2133449115992506742","post_url":"https://x.com/i/status/2133449115992506742","posted_at":"2026-12-17T06:28:01+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -294684,41 +294777,38 @@
 
 **Links** · <https://anthropic.com/conjectures> · <https://t.co/FZnf3gPGIy>
 
-## [@_NathanCalvin · 2026-12-17T18:50:44+00:00](<https://x.com/i/status/2133636027172495407>)
+## [@superwuster · 2026-12-17T18:23:41+00:00](<https://x.com/i/status/2133629220953673916>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","media":[{"height":536,"id":"2133633662847438848","type":"photo","url":"https://pbs.twimg.com/media/HZwwgwrWUAAsW3s.png","width":1414}],"post_id":"2133636027172495407","post_url":"https://x.com/i/status/2133636027172495407","posted_at":"2026-12-17T18:50:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"original","links":["https://t.co/qWBtLATbwk"],"media":[{"height":536,"id":"2133553223411642368","type":"photo","url":"https://pbs.twimg.com/media/HZvnWkbXMAAZGy4.png","width":1414}],"post_id":"2133553272300704040","post_url":"https://x.com/i/status/2133553272300704040","posted_at":"2026-12-17T13:21:54+00:00"},"quotes":"https://x.com/i/status/2133553272300704040","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"superwuster","id":"14636374","name":"Tim Wu"},"kind":"repost","link_card":{"title":"Exclusive: Advocacy groups ask California court to freeze frontier AI models","url":"https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"},"links":["https://t.co/4kuhMy2xIo","https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"],"post_id":"2133629220953673916","post_url":"https://x.com/i/status/2133629220953673916","posted_at":"2026-12-17T18:23:41+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
-> The FT reports that Google co-founder Sergei Brin is warning internally that winning the race to RSI and AGI is an "existential threat" to Google that justifies any drastic measure or cost. That perspective is terrifying and deeply at odds with the comments has Demis Hassabis made about the dangers of RSI.
+> This strikes me as an interesting way to for the US achieve a pause in frontier AI without self-evidently violating the antitrust law.   Its court-mediated AI pacing
 >
-> It's unclear whether the FT's language about "any drastic measure or cost" is a direct quote, but if it is then it is worth noting that while Google has the right to decide which costs they themselves should be willing to pay in pursuit of this race, they absolutely must not be allowed to externalize those costs recklessly onto the rest of society.&#32;
+> https://t.co/4kuhMy2xIo
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Exclusive: Advocacy groups ask California court to freeze frontier AI models**
+
+<!-- radar-text link_card.description -->
+> The injunction seeks to halt AI R&amp;D automation over catastrophic safety risks
+
+**Links** · <https://t.co/4kuhMy2xIo> · [https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a](<https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a>)
+
+## [@kelmgren · 2026-12-17T18:42:13+00:00](<https://x.com/i/status/2133633882125939123>)
+
+<!-- radar-post {"author":{"handle":"kelmgren","id":"270036749","name":"Karson Elmgren"},"kind":"repost","links":["https://riag.ri.gov/ai","https://t.co/Z3sC4k7G8i"],"post_id":"2133633882125939123","post_url":"https://x.com/i/status/2133633882125939123","posted_at":"2026-12-17T18:42:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Really useful to have this information out in the open. Industry self-regulation is not working. I recommend reading the whole thread.
 >
-> Do everyday people consent to risks being imposed on them as part of the costs that must be paid in this all out race to superhuman AI? A race that as Microsoft President Brad Smith accurately describes has "no clear finish line and is being run without rules."&#32;
->
-> I am grateful that the 4 bipartisan state AGs bringing suit against the frontier AI industry for their hazardous practices are also including Google. Under Brin's leadership they seem every bit as committed to the most reckless practices at OpenAI and Anthropic, but lack the decency to even speak clearly and publicly at all about the risks those practices are generating.
+> Source: https://t.co/Z3sC4k7G8i
 
-**Quote** · <https://x.com/i/status/2133553272300704040>
+**Quote** · <https://x.com/i/status/2133309244091019528> · archived separately
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @_NathanCalvin · repost time unknown
 
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s?format=png&amp;name=orig>)
-
-### [@bradrcarson · 2026-12-17T13:21:54+00:00](<https://x.com/i/status/2133553272300704040>) · Quoted by [@_NathanCalvin](<https://x.com/i/status/2133636027172495407>)
-
-<!-- radar-text quote_post.text -->
-> A generally disconcerting article in the @FT regarding Google's efforts in AI. 1/2 https://t.co/qWBtLATbwk
-
-**Links** · <https://t.co/qWBtLATbwk>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=orig>)
+**Links** · <https://riag.ri.gov/ai> · <https://t.co/Z3sC4k7G8i>
 
 ## [@CFGeek · 2026-12-17T19:02:53+00:00](<https://x.com/i/status/2133639084828705049>)
 
@@ -294794,6 +294884,41 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg>)](<https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg>)
+
+## [@saprmarks · 2026-12-17T20:27:18+00:00](<https://x.com/i/status/2133660330526228907>)
+
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Based on my experience leading a safety team at Anthropic and speaking to safety researchers across the AI industry, AI is moving too fast for safety to keep up. I think governments should urgently act to slow AI development down.
+>
+> Many people find this unintuitive. Why slow down? Why not just be safer? In a new post, I explain my perspective.
+>
+> https://t.co/XJZzEpZAhQ
+>
+> (This is all my personal opinion, not speaking for my employer.)
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Why I like input controls for pacing AI development — LessWrong**
+
+<!-- radar-text link_card.description -->
+> This post is based off of a document I wrote in November for my colleagues at Anthropic, revised for a public audience. These are my personal views,…
+
+**Links** · <https://t.co/XJZzEpZAhQ> · <https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development>
+
+## [@mealreplacer · 2026-12-17T20:54:17+00:00](<https://x.com/i/status/2133667118143168699>)
+
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133667118143168699","post_url":"https://x.com/i/status/2133667118143168699","posted_at":"2026-12-17T20:54:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133636027172495407","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Thinking about RSI from the lens of what it means for your company is deeply unserious and irresponsible, as is justifying "any drastic measure or cost" on this basis.
+>
+> AGI company leaders have completely lost the plot.
+
+**Quote** · <https://x.com/i/status/2133636027172495407> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
