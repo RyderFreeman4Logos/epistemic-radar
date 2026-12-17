@@ -295032,6 +295032,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf?format=jpg&amp;name=orig>)
 
+## [@TedNordhaus · 2026-12-17T22:08:40+00:00](<https://x.com/i/status/2133685838751932671>)
+
+<!-- radar-post {"author":{"handle":"TedNordhaus","id":"2489298668","name":"Ted Nordhaus"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&utm_medium=ios","https://t.co/QT2T7YMPuC"],"post_id":"2133685838751932671","post_url":"https://x.com/i/status/2133685838751932671","posted_at":"2026-12-17T22:08:40+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Endorse.  p(doom) is stupid. Misaligned humans, not misaligned agents, are the primary risk vector. Excellent analysis from @joshua_saxe. https://t.co/QT2T7YMPuC
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · [https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&amp;utm_medium=ios](<https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&amp;utm_medium=ios>) · <https://t.co/QT2T7YMPuC>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
