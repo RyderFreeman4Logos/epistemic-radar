@@ -291624,6 +291624,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZt3kgub0AE2cR4?format=jpg&amp;name=orig>)
 
+## [@coolish · 2026-12-17T06:28:01+00:00](<https://x.com/i/status/2133449115992506742>)
+
+<!-- radar-post {"author":{"handle":"coolish","id":"28754022","name":"paulwei"},"kind":"repost","links":["https://t.co/xW4Efe3EP9"],"media":[{"duration":300.778,"format":"video/mp4","height":4368,"id":"2133445522824556544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4","width":3840}],"post_id":"2133449115992506742","post_url":"https://x.com/i/status/2133449115992506742","posted_at":"2026-12-17T06:28:01+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 第一人称视角体验 “星际穿越” 电影
+> 主角 Cooper 穿越黑洞的过程。
+>
+> 5分钟，9022帧，4K，与原片逐帧同步。
+>
+> 由 GPT-6.3 Astra 耗时 50 个小时完成，
+> 额度花费约 260 美金。 https://t.co/xW4Efe3EP9
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/xW4Efe3EP9>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg>)](<https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg>)
+
 ## [@bnjmn_marie · 2026-12-17T06:30:33+00:00](<https://x.com/i/status/2133449754222764164>)
 
 <!-- radar-post {"author":{"handle":"bnjmn_marie","id":"1136844645491589120","name":"Benjamin Marie"},"kind":"repost","links":["https://kaitchup.substack.com/p/qwen4-35b-a3b-reasoning-effort-thinking-modes","https://t.co/7rHnwVLm5z","https://t.co/9xkEapUkPK"],"media":[{"height":390,"id":"2133449548097798144","type":"photo","url":"https://pbs.twimg.com/media/HZuJD3yWQAA2JIA.jpg","width":1272}],"post_id":"2133449754222764164","post_url":"https://x.com/i/status/2133449754222764164","posted_at":"2026-12-17T06:30:33+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -291815,6 +291838,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)
+
+## [@ponyodong · 2026-12-17T13:06:47+00:00](<https://x.com/i/status/2133549469228769455>)
+
+<!-- radar-post {"author":{"handle":"ponyodong","id":"4502885712","name":"波妞PONYO"},"kind":"repost","links":["https://t.co/qMhg73tzDL"],"media":[{"duration":188.875,"format":"video/mp4","height":1080,"id":"2133548777168658432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133548777168658432/img/NzkeAszuZoRdRnem.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133548777168658432/vid/avc1/1920x1080/TnRNauGH0QDG_V8g.mp4","width":1920}],"post_id":"2133549469228769455","post_url":"https://x.com/i/status/2133549469228769455","posted_at":"2026-12-17T13:06:47+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> Wait, I can make a whole series with this?! That just opened up a whole new world for me. 🤯
+>
+> All four acts made with Kling 4.5 Preview. https://t.co/qMhg73tzDL
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/qMhg73tzDL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133548777168658432/img/NzkeAszuZoRdRnem.jpg>)](<https://video.twimg.com/amplify_video/2133548777168658432/vid/avc1/1920x1080/TnRNauGH0QDG_V8g.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133548777168658432/vid/avc1/1920x1080/TnRNauGH0QDG_V8g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133548777168658432/img/NzkeAszuZoRdRnem.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
