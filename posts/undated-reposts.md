@@ -293256,7 +293256,7 @@
 
 ## [@NeoAIForecast · 2026-12-17T03:09:51+00:00](<https://x.com/i/status/2133399246460293375>)
 
-<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/4JaF25H5nO","https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"],"post_id":"2133399246460293375","post_url":"https://x.com/i/status/2133399246460293375","posted_at":"2026-12-17T03:09:51+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","link_card":{"title":"Hydra: Multi-agent reinforcement learning for research","url":"https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"},"links":["https://t.co/4JaF25H5nO","https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"],"post_id":"2133399246460293375","post_url":"https://x.com/i/status/2133399246460293375","posted_at":"2026-12-17T03:09:51+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Perplexity just released Hydra 1 Flash with MIT open weights and an Apache 2.0 harness
@@ -293268,6 +293268,11 @@
 > https://t.co/4JaF25H5nO
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+**Hydra: Multi-agent reinforcement learning for research**
+
+<!-- radar-text link_card.description -->
+> Training multi-agent systems for open-ended research on the live web.
 
 **Links** · <https://t.co/4JaF25H5nO> · <https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research>
 
@@ -294371,6 +294376,119 @@
 
 [Original image](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=orig>)
 
+## [@ViC305 · 2026-12-17T16:55:00+00:00](<https://x.com/i/status/2133606901271449841>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://t.co/M7S0oWe1OL"],"media":[{"duration":32,"format":"video/mp4","height":1350,"id":"2133604178681573376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133604178681573376/img/5wIqHl0r5eH16jEA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133604178681573376/vid/avc1/1080x1350/t9rCiZmyJ37hNG-O.mp4","width":1080}],"post_id":"2133606901271449841","post_url":"https://x.com/i/status/2133606901271449841","posted_at":"2026-12-17T16:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Today, @mr_r0b0t and I are launching 𝗥𝗘𝗫𝗟𝟯, an open-source inference engine built specifically for @NVIDIAAI’s GB10.
+>
+> We wanted to make it possible for you to run a model on your DGX Spark exactly the way we benchmarked it on ours.
+>
+> So we built the recipes directly into the engine.
+>
+> 𝗢𝘃𝗲𝗿 𝟮.𝟱 𝗺𝗼𝗻𝘁𝗵𝘀 𝗶𝗻 𝘁𝗵𝗲 𝗺𝗮𝗸𝗶𝗻𝗴.
+>
+> Written from scratch in Rust and CUDA, REXL3 originally started as a GB10-exclusive inference engine. As development progressed, we began testing it on other NVIDIA GPUs and were impressed by what we were able to achieve on consumer RTX hardware as well.
+>
+> From day one, we made a deliberate decision to support ONE quantization format.
+>
+> 𝗘𝗫𝗟𝟯.
+>
+> After quantizing and evaluating hundreds of models, I firmly believe EXL3 from @turboderp_ offers the best combination of model fidelity, compression and flexibility available today.
+>
+> We’ve designed our entire engine around maximizing its potential.
+>
+> 𝗪𝗵𝘆 𝗥𝗘𝗫𝗟𝟯?
+>
+> • Purpose-built CUDA kernels optimized for GB10
+> • Native MTP, DFlash2 and DSpark speculative decoding
+> • Up to 1,048,576 tokens of context
+> • Native multi-node tensor parallelism over RoCE
+> • Hardware-validated inference recipes
+> • Bit-exact speculative decoding and prefix cache verification
+> • Vision, tool calling and structured outputs
+> • OpenAI-compatible API
+> • Zero Python or PyTorch dependencies during inference
+>
+> 𝗢𝘃𝗲𝗿 𝟯𝟯 𝗺𝗼𝗱𝗲𝗹𝘀 𝘀𝘂𝗽𝗽𝗼𝗿𝘁𝗲𝗱 across our builds, including some of the most capable open-weight models available today.
+>
+> • Qwen4-35B-A3B
+> • Qwen3.8-Flash-Next
+> • DeepSeek-V4.1-Flash 1017 &amp; 1214
+> • GLM-5.3 Full &amp; Flash across multiple TP configurations
+> • The entire @Blackfrost_AI specialized cybersecurity lineup, including Zero-Cool-Mini, CYBER-FROST and RED-SNOW
+>
+> And many more.
+>
+> 𝗪𝗲 𝘄𝗮𝗻𝘁𝗲𝗱 𝘁𝗼 𝗺𝗮𝗸𝗲 𝗹𝗼𝗰𝗮𝗹 𝗶𝗻𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝗲𝗮𝘀𝗶𝗲𝗿.
+>
+> Anyone who has spent hours searching Hugging Face for the right quant, finding a compatible speculative drafter, calculating memory requirements and experimenting with launch flags will appreciate this.
+>
+> We’ve done that work for you.
+>
+> REXL3 v0.1.4 ships with 13 hardware-validated recipes across 8 model families.
+>
+> Choose a recipe and REXL3 downloads and verifies the exact quantization, draft model and serving configuration we tested on real hardware.
+>
+> Prefer your own EXL3 quants? You can load those too.
+>
+> We’ve also developed our own end-to-end workflow covering original model weights → quantization → validation → inference.
+>
+> I’ll be sharing a dedicated walkthrough of that soon.
+>
+> 𝗧𝗵𝗲 𝗽𝗲𝗼𝗽𝗹𝗲 𝗯𝗲𝗵𝗶𝗻𝗱 𝗥𝗘𝗫𝗟𝟯.
+>
+> For the first month, it was just @mr_r0b0t and me developing REXL3. We then invited a small group of incredibly talented developers and collaborators from the local AI community to join us.
+>
+> I want to personally thank each of them.
+>
+> @justinn_builds
+> @Blackfrost_AI
+> @NeoAIForecast
+> @cfontes
+> @Blackwellboy
+> @WescheNex1q
+> @aijoey
+> @0xWhiteMage&#32;
+> @ExileAI_0&#32;
+> @SixZzshOtRipZz
+>
+> From identifying bugs and testing new architectures to implementing features and pushing the limits of what we thought was possible, your contributions have helped shape REXL3 into the engine it is today.
+>
+> We’re incredibly grateful for the time, expertise and dedication each of you has invested in this project.
+>
+> 𝗧𝗵𝗶𝘀 𝗶𝘀 𝗷𝘂𝘀𝘁 𝘁𝗵𝗲 𝗯𝗲𝗴𝗶𝗻𝗻𝗶𝗻𝗴.
+>
+> We’ll continue releasing new optimizations, expanding hardware compatibility, supporting new model architectures and publishing additional validated recipes.
+>
+> We're incredibly proud of what we've built and excited to finally put it in the hands of the local AI community.
+>
+> REXL3 is live.
+>
+> https://t.co/M7S0oWe1OL
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://t.co/M7S0oWe1OL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133604178681573376/img/5wIqHl0r5eH16jEA.jpg>)](<https://video.twimg.com/amplify_video/2133604178681573376/vid/avc1/1080x1350/t9rCiZmyJ37hNG-O.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133604178681573376/vid/avc1/1080x1350/t9rCiZmyJ37hNG-O.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133604178681573376/img/5wIqHl0r5eH16jEA.jpg>)
+
+## [@NeoAIForecast · 2026-12-17T16:57:35+00:00](<https://x.com/i/status/2133607551979905129>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","post_id":"2133607551979905129","post_url":"https://x.com/i/status/2133607551979905129","posted_at":"2026-12-17T16:57:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> REXL3 is here!!!
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
 ## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","media":[{"height":2700,"id":"2133610472922320896","type":"photo","url":"https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg","width":2160}],"post_id":"2133611397388869897","post_url":"https://x.com/i/status/2133611397388869897","posted_at":"2026-12-17T17:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -294410,6 +294528,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A?format=jpg&amp;name=orig>)
+
+## [@0xWhiteMage · 2026-12-17T17:16:51+00:00](<https://x.com/i/status/2133612401094443252>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","post_id":"2133612401094443252","post_url":"https://x.com/i/status/2133612401094443252","posted_at":"2026-12-17T17:16:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 𝗚𝗕𝟭𝟬 𝗳𝗶𝗻𝗮𝗹𝗹𝘆 𝗵𝗮𝘀 𝗮𝗻 𝗲𝗻𝗴𝗶𝗻𝗲 𝗯𝘂𝗶𝗹𝘁 𝗳𝗼𝗿 𝗶𝘁.
+>
+> REXL3 is out today from @ViC305 and @mr_r0b0t. Open source, written from scratch in Rust and CUDA for the chip in every DGX Spark.
+>
+> I've had the pleasure of watching them cook it. What stood out to me ⤵️
+>
+> &gt; Recipes are built in. Pick one and it pulls the exact EXL3 quant, draft model and config they validated on real hardware!
+>
+> &gt; Linked boxes are first class. Native multi-node tensor parallelism over RoCE, with GLM-5.3 Full &amp; Flash, Deepseek V4.1 Flash 1017 &amp; 1214, etc, supported across multiple TP configurations.
+>
+> &gt; Zero Python or PyTorch at inference.
+>
+> Seeing the sheer amount of work that goes into this day after day... I've got so much respect for their tenacity.
+>
+> Give it a try! Repo in the reply 👇
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
 
 ## [@AnthropicAI · 2026-12-17T17:21:04+00:00](<https://x.com/i/status/2133613460378243115>)
 
