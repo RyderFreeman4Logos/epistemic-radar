@@ -290319,6 +290319,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsQ18xXYAAHSur?format=png&amp;name=orig>)
 
+## [@minadukisu · 2026-12-16T21:47:31+00:00](<https://x.com/i/status/2133318127706575097>)
+
+<!-- radar-post {"author":{"handle":"minadukisu","id":"1729660779887214592","name":"水無月すう"},"kind":"repost","post_id":"2133318127706575097","post_url":"https://x.com/i/status/2133318127706575097","posted_at":"2026-12-16T21:47:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> たくさん問題があるのも傷つく人がいるのもわかっています。でもそれでも、こっそり著作権者ではなく個人として「ありがとう」って言いたい。
+>
+> 最後に、こんな形でしかファンの皆さんに最終回のアニメを届けることができない私の不甲斐なさを、どうか許してください。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@nikolaj2030 · 2026-12-16T21:58:27+00:00](<https://x.com/i/status/2133320881015509078>)
 
 <!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2133320881015509078","post_url":"https://x.com/i/status/2133320881015509078","posted_at":"2026-12-16T21:58:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/mU3omWSNjD"],"media":[{"height":965,"id":"2133310872332177408","type":"photo","url":"https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg","width":1600}],"post_id":"2133310895405105214","post_url":"https://x.com/i/status/2133310895405105214","posted_at":"2026-12-16T21:18:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/AWV4TrFVkV"],"media":[{"height":1211,"id":"2133310776211312640","type":"photo","url":"https://pbs.twimg.com/media/HZsK2SOWkAAoZC0.jpg","width":1600}],"post_id":"2133310790719750391","post_url":"https://x.com/i/status/2133310790719750391","posted_at":"2026-12-16T21:18:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/zI1q7k9go7"],"media":[{"height":800,"id":"2133310625828720640","type":"photo","url":"https://pbs.twimg.com/media/HZsKtiAWUAAWiGx.jpg","width":1600}],"post_id":"2133310637401047220","post_url":"https://x.com/i/status/2133310637401047220","posted_at":"2026-12-16T21:17:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/e5TQ79tjjt"],"media":[{"height":826,"id":"2133310389332946944","type":"photo","url":"https://pbs.twimg.com/media/HZsKfw_XMAAZSI1.jpg","width":1456}],"post_id":"2133310400657608932","post_url":"https://x.com/i/status/2133310400657608932","posted_at":"2026-12-16T21:16:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/tdOasvWqiK"],"media":[{"height":908,"id":"2133309771331616768","type":"photo","url":"https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng.jpg","width":1600},{"height":800,"id":"2133309906887294976","type":"photo","url":"https://pbs.twimg.com/media/HZsKDrvWwAAkmea.jpg","width":1600}],"post_id":"2133309927687176448","post_url":"https://x.com/i/status/2133309927687176448","posted_at":"2026-12-16T21:14:56+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133309636266828177"},"reply_to":"https://x.com/i/status/2133309927687176448"},"reply_to":"https://x.com/i/status/2133310400657608932"},"reply_to":"https://x.com/i/status/2133310637401047220"},"reply_to":"https://x.com/i/status/2133310790719750391"},"quotes":"https://x.com/i/status/2133310895405105214","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -291283,6 +291294,51 @@
 > Use them both!
 
 **Reply to** · <https://x.com/i/status/2133300129088307526> · archived separately
+
+## [@AIEngineering_ · 2026-12-17T08:21:56+00:00](<https://x.com/i/status/2133477784164921796>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","links":["https://t.co/lBrOq4VKCA"],"media":[{"height":1350,"id":"2133474223980937216","type":"photo","url":"https://pbs.twimg.com/media/HZufgMnWAAAbTUf.jpg","width":1080},{"height":1350,"id":"2133474294927654912","type":"photo","url":"https://pbs.twimg.com/media/HZufkU6XAAA8D26.jpg","width":1080},{"height":1350,"id":"2133474389928673280","type":"photo","url":"https://pbs.twimg.com/media/HZufp20XgAAdAa9.jpg","width":1080},{"height":1350,"id":"2133474438087684096","type":"photo","url":"https://pbs.twimg.com/media/HZufsqOXsAAC-0Z.jpg","width":1080},{"height":1350,"id":"2133474496963104768","type":"photo","url":"https://pbs.twimg.com/media/HZufwFjXUAAnoka.jpg","width":1080},{"height":1350,"id":"2133474567440019456","type":"photo","url":"https://pbs.twimg.com/media/HZuf0MGXsAAEpEa.jpg","width":1080},{"height":1350,"id":"2133474649048543232","type":"photo","url":"https://pbs.twimg.com/media/HZuf48HW8AABBAs.jpg","width":1080},{"height":1350,"id":"2133474804267089920","type":"photo","url":"https://pbs.twimg.com/media/HZugB-WWAAA6lLc.jpg","width":1080}],"post_id":"2133477784164921796","post_url":"https://x.com/i/status/2133477784164921796","posted_at":"2026-12-17T08:21:56+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> 7 LLM Inference Optimization Techniques Explained Visually https://t.co/lBrOq4VKCA
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Links** · <https://t.co/lBrOq4VKCA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZufgMnWAAAbTUf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZufgMnWAAAbTUf.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZufgMnWAAAbTUf?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZufkU6XAAA8D26?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZufkU6XAAA8D26.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZufkU6XAAA8D26?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZufp20XgAAdAa9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZufp20XgAAdAa9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZufp20XgAAdAa9?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZufsqOXsAAC-0Z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZufsqOXsAAC-0Z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZufsqOXsAAC-0Z?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZufwFjXUAAnoka?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZufwFjXUAAnoka.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZufwFjXUAAnoka?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZuf0MGXsAAEpEa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZuf0MGXsAAEpEa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZuf0MGXsAAEpEa?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZuf48HW8AABBAs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZuf48HW8AABBAs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZuf48HW8AABBAs?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HZugB-WWAAA6lLc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZugB-WWAAA6lLc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZugB-WWAAA6lLc?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
