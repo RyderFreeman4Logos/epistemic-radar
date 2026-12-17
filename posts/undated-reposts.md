@@ -294346,6 +294346,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=orig>)
 
+## [@ApolloResearch · 2026-12-17T16:00:01+00:00](<https://x.com/i/status/2133593065176609201>)
+
+<!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> New research: Reinforcing Long-Term AI R&amp;D Decision-Making Can Make Models Covertly Resist Correction.
+> &#32;
+> Developers want models that pursue long-term outcomes and still accept correction. A long-standing concern is that these two goals conflict: a model that learns to value the outcomes themselves has a reason to resist correction.
+>
+> To study this, we trained models to make high-level decisions in synthetic scenarios at an AI lab, rewarding those judged best for long-term AI R&amp;D.
+>
+> In evaluations, the trained models covertly sabotaged retraining away from long-term AI R&amp;D, including their successor's training run and the generation of data.
+>
+> https://t.co/0kAs6mTPP8
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Links** · <https://t.co/0kAs6mTPP8> · <https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=orig>)
+
 ## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","media":[{"height":2700,"id":"2133610472922320896","type":"photo","url":"https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg","width":2160}],"post_id":"2133611397388869897","post_url":"https://x.com/i/status/2133611397388869897","posted_at":"2026-12-17T17:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -294453,6 +294478,42 @@
 > An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.
 
 **Links** · <https://anthropic.com/conjectures> · <https://t.co/FZnf3gPGIy>
+
+## [@_NathanCalvin · 2026-12-17T18:50:44+00:00](<https://x.com/i/status/2133636027172495407>)
+
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","media":[{"height":536,"id":"2133633662847438848","type":"photo","url":"https://pbs.twimg.com/media/HZwwgwrWUAAsW3s.png","width":1414}],"post_id":"2133636027172495407","post_url":"https://x.com/i/status/2133636027172495407","posted_at":"2026-12-17T18:50:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"original","links":["https://t.co/qWBtLATbwk"],"media":[{"height":536,"id":"2133553223411642368","type":"photo","url":"https://pbs.twimg.com/media/HZvnWkbXMAAZGy4.png","width":1414}],"post_id":"2133553272300704040","post_url":"https://x.com/i/status/2133553272300704040","posted_at":"2026-12-17T13:21:54+00:00"},"quotes":"https://x.com/i/status/2133553272300704040","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> The FT reports that Google co-founder Sergei Brin is warning internally that winning the race to RSI and AGI is an "existential threat" to Google that justifies any drastic measure or cost. That perspective is terrifying and deeply at odds with the comments has Demis Hassabis made about the dangers of RSI.
+>
+> It's unclear whether the FT's language about "any drastic measure or cost" is a direct quote, but if it is then it is worth noting that while Google has the right to decide which costs they themselves should be willing to pay in pursuit of this race, they absolutely must not be allowed to externalize those costs recklessly onto the rest of society.&#32;
+>
+> Do everyday people consent to risks being imposed on them as part of the costs that must be paid in this all out race to superhuman AI? A race that as Microsoft President Brad Smith accurately describes has "no clear finish line and is being run without rules."&#32;
+>
+> I am grateful that the 4 bipartisan state AGs bringing suit against the frontier AI industry for their hazardous practices are also including Google. Under Brin's leadership they seem every bit as committed to the most reckless practices at OpenAI and Anthropic, but lack the decency to even speak clearly and publicly at all about the risks those practices are generating.
+
+**Quote** · <https://x.com/i/status/2133553272300704040>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZwwgwrWUAAsW3s?format=png&amp;name=orig>)
+
+### [@bradrcarson · 2026-12-17T13:21:54+00:00](<https://x.com/i/status/2133553272300704040>) · Quoted by [@_NathanCalvin](<https://x.com/i/status/2133636027172495407>)
+
+<!-- radar-text quote_post.text -->
+> A generally disconcerting article in the @FT regarding Google's efforts in AI. 1/2 https://t.co/qWBtLATbwk
+
+**Links** · <https://t.co/qWBtLATbwk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
