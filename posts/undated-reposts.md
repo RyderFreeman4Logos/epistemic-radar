@@ -292934,27 +292934,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=orig>)
 
-## [@V_brigade_Eric · 2026-12-17T12:02:40+00:00](<https://x.com/i/status/2133533333628084466>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/qqHMTLuNnV"],"media":[{"duration":43.633,"format":"video/mp4","height":720,"id":"2133533287591374848","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4","width":1280}],"post_id":"2133533333628084466","post_url":"https://x.com/i/status/2133533333628084466","posted_at":"2026-12-17T12:02:40+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 不幸的是，对X上整天得意洋洋的粉红、自干五、以及台湾亲共党……来说，无论你们嘴里批判的其它国家如何腐朽、如何没落、如何分裂、如何冲突……
->
-> 只要还在天天揭天天吵，就还好。
->
-> 只有伟光正的党国，已经在一片禁评删帖的岁月静好中，彻底烂掉了，偶尔掀开一道缝，才能闻见那腐气冲天的尸臭。 https://t.co/qqHMTLuNnV
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Links** · <https://t.co/qqHMTLuNnV>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg>)](<https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133533287591374848/vid/avc1/1280x720/2mXfIzxZfIl0N_m8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133533287591374848/img/m7SR1pJboX4aeZyG.jpg>)
-
 ## [@UnslothAI · 2026-12-17T12:25:55+00:00](<https://x.com/i/status/2133539182903754816>)
 
 <!-- radar-post {"author":{"handle":"UnslothAI","id":"1730159888402395136","name":"Unsloth AI"},"kind":"repost","links":["https://github.com/unslothai/unsloth","https://t.co/34ASOV2Miy","https://t.co/aZWYAtakBP","https://t.co/sZJxzeReHH","https://unsloth.ai/docs/models/qwen4/train"],"media":[{"height":4096,"id":"2133537501742809089","type":"photo","url":"https://pbs.twimg.com/media/HZvZDcpawAErQ1g.jpg","width":3739}],"post_id":"2133539182903754816","post_url":"https://x.com/i/status/2133539182903754816","posted_at":"2026-12-17T12:25:55+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -292978,29 +292957,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g?format=jpg&amp;name=orig>)
-
-## [@V_brigade_Eric · 2026-12-17T12:35:22+00:00](<https://x.com/i/status/2133541561812275623>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/CWXyLlYsgH"],"media":[{"duration":134.631,"format":"video/mp4","height":720,"id":"2133541484259581952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4","width":1280}],"post_id":"2133541561812275623","post_url":"https://x.com/i/status/2133541561812275623","posted_at":"2026-12-17T12:35:22+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 不说的话，乍一看，还以为是哪个西方国家的特种部队。
->
-> 结果，是地球上对女性最残酷最暗无天日连名字都要被抹去的地方——阿富汗伊斯兰酋长国。
->
-> 一处文明的马里亚纳海沟，在美军遗留的海量装备武装下，在东方神秘大国的事实承认和经贸支持下，竟日益人模狗样，支棱起来了。
->
-> 可悲。 https://t.co/CWXyLlYsgH
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Links** · <https://t.co/CWXyLlYsgH>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133541484259581952/vid/avc1/1280x720/vanCWW62ZFGY2vHu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133541484259581952/img/7DFjnQoKJ1lkR34c.jpg>)
 
 ## [@ponyodong · 2026-12-17T13:06:47+00:00](<https://x.com/i/status/2133549469228769455>)
 
