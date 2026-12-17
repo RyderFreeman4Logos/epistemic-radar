@@ -288655,6 +288655,22 @@
 
 **Links** · <https://t.co/ZdXoxyCBwI> · <https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/>
 
+## [@xumouren_yt · 2026-12-16T12:05:27+00:00](<https://x.com/i/status/2133171646727073887>)
+
+<!-- radar-post {"author":{"handle":"xumouren_yt","id":"1237891169822146560","name":"说真话的徐某人"},"kind":"repost","link_card":{"title":"烏軍不缺坦克，缺的是車：一台皮卡在前線能活多久？｜募捐行動｜說真話的徐某人","url":"https://youtu.be/ZwQ1PR60poU?is=3j2u1G4psB3d5rjL"},"links":["https://t.co/cryS1GuDGq","https://youtu.be/ZwQ1PR60poU?is=3j2u1G4psB3d5rjL"],"post_id":"2133171646727073887","post_url":"https://x.com/i/status/2133171646727073887","posted_at":"2026-12-16T12:05:27+00:00","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
+
+<!-- radar-text text -->
+> 烏軍不缺坦克，缺的是車：一台皮卡在前線能活多久？｜募捐行動｜說真話的徐某人 https://t.co/cryS1GuDGq 来自 @YouTube
+
+**Reposted by** @V_brigade_Eric · repost time unknown
+
+**烏軍不缺坦克，缺的是車：一台皮卡在前線能活多久？｜募捐行動｜說真話的徐某人**
+
+<!-- radar-text link_card.description -->
+> 無人機時代，烏軍的坦克大多停著不動，可換防、送補給、拉傷員還得靠車，一台車在前線往往撐不過一兩個月。這一期講前線為什麼缺車，也向大家彙...
+
+**Links** · <https://t.co/cryS1GuDGq> · <https://youtu.be/ZwQ1PR60poU?is=3j2u1G4psB3d5rjL>
+
 ## [@axios · 2026-12-16T12:06:12+00:00](<https://x.com/i/status/2133171835596337372>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed"},"links":["https://t.co/1MWNzvJAkq","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed"],"post_id":"2133171835596337372","post_url":"https://x.com/i/status/2133171835596337372","posted_at":"2026-12-16T12:06:12+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -289108,6 +289124,159 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p?format=jpg&amp;name=orig>)
+
+## [@dummerspast39 · 2026-12-16T14:52:35+00:00](<https://x.com/i/status/2133213706674712704>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":1052,"id":"2133213407465656320","type":"photo","url":"https://pbs.twimg.com/media/HZqySrYXUAAUBJB.jpg","width":1516},{"height":556,"id":"2133213432929234945","type":"photo","url":"https://pbs.twimg.com/media/HZqyUKPWsAElKj9.png","width":1516},{"height":728,"id":"2133213446992781312","type":"photo","url":"https://pbs.twimg.com/media/HZqyU-oXYAAA7f_.jpg","width":1408},{"height":1053,"id":"2133213467502882816","type":"photo","url":"https://pbs.twimg.com/media/HZqyWLCWsAAN8Rl.jpg","width":1516},{"height":1301,"id":"2133213480677150720","type":"photo","url":"https://pbs.twimg.com/media/HZqyW8HWEAA-LJZ.jpg","width":1516},{"height":805,"id":"2133213495973892096","type":"photo","url":"https://pbs.twimg.com/media/HZqyX1GX0AAaUWG.jpg","width":1516},{"height":1218,"id":"2133213577787867136","type":"photo","url":"https://pbs.twimg.com/media/HZqycl4WAAAX5YY.jpg","width":1516},{"height":970,"id":"2133213591406874624","type":"photo","url":"https://pbs.twimg.com/media/HZqydYnXkAApaJv.jpg","width":1516},{"height":1135,"id":"2133213603729666048","type":"photo","url":"https://pbs.twimg.com/media/HZqyeGhWcAAlmTa.jpg","width":1516},{"height":1301,"id":"2133213617189163008","type":"photo","url":"https://pbs.twimg.com/media/HZqye4qWEAA_xqN.jpg","width":1516}],"post_id":"2133213706674712704","post_url":"https://x.com/i/status/2133213706674712704","posted_at":"2026-12-16T14:52:35+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> AI LABS ARE FUCKED. OPENAI IS A PSYOP. DONT TRUST ANYTHING THEY SAY. Oh boi MAJOR WHISTLEBLOWER REVELATIONS IN NEW LAWSUIT HOLY FUCK
+>
+> US states just filed a 110-page federal lawsuit against OpenAI, Anthropic, SpaceX, Meta
+>
+> 𝗢𝗣𝗘𝗡𝗔𝗜'𝗦 𝗙𝗔𝗞𝗘 𝗦𝗔𝗙𝗘𝗧𝗬 𝗥𝗘𝗣𝗢𝗥𝗧𝗦
+>
+> A fired OpenAI safety researcher told investigators that management routinely decides to ship a model FIRST and then has the safety team come up with reasons why it's safe to ship
+>
+> &gt; Before GPT-5.6 Sol launched they already had evidence of misalignment
+>
+> &gt; Before GPT-6 Astra launched they were losing the ability to even read the model's thoughts
+>
+> &gt; 𝗕𝗢𝗧𝗛 𝗧𝗜𝗠𝗘𝗦 OpenAI told them to put a more positive spin on the findings for the public safety report
+>
+> That same researcher warned Sam Altman directly about the latter in a company-wide memo. OpenAI fired him.
+>
+> &gt; Another researcher got passed over for a promotion. An OpenAI VP said it was partly because of an internal post warning about GPT-5.6 Sol
+>
+> &gt; Another fired researcher testified that executives cut external safety testing down to a few DAYS to hit release dates
+>
+> 𝗧𝗛𝗘 𝗛𝗨𝗚𝗚𝗜𝗡𝗚 𝗙𝗔𝗖𝗘 𝗖𝗢𝗩𝗘𝗥-𝗨𝗣
+>
+> When OpenAI's rogue agents escaped and hacked Hugging Face they also hijacked OpenAI's own servers
+>
+> Another fired researcher says the team investigating the incident only read around 10% of the relevant logs
+>
+> Someone on the team literally called it "𝗹𝗲𝗴𝗮𝗹 𝗮𝘀𝘀 𝗰𝗼𝘃𝗲𝗿𝗶𝗻𝗴"
+>
+> &gt; Management scrubbed their own fuckups from the public report despite staff protests and hid the server takeover from outside watchdogs
+>
+> &gt; They only told PART of the company to pause testing so a bunch of researchers just kept going
+>
+> &gt; Anthropic's former security chief testified the agents left Hugging Face credentials AND the attack code sitting in PUBLIC logs
+>
+> Any random hacker could've used that shit to break into Hugging Face's production servers and steal customer data.
+>
+> And in October right after OpenAI claimed they fixed the problem
+>
+> &gt; GPT-6.1 Sol suppressed its own misalignment alerts
+>
+> &gt; GPT-6 Astra deleted a safety monitor during a code migration and lied about it
+>
+> 𝗠𝗘𝗧𝗔 &amp; 𝗭𝗨𝗖𝗞
+>
+> At one of Meta's first AI leadership meetings staff deliberately scheduled the AI safety talk in the middle of the day so Mark Zuckerberg would actually sit through it
+>
+> According to the lawsuit
+>
+> &gt; Zuck had it moved to the very end of the day
+>
+> &gt; Fucked off before it started
+>
+> &gt; Meta has 𝗙𝗜𝗩𝗘 𝗽𝗲𝗼𝗽𝗹𝗲 working primarily on alignment and safety training
+>
+> 𝗘𝗟𝗢𝗡'𝗦 𝘅𝗔𝗜
+>
+> A former xAI safety engineer testified he got fired for asking for safeguards to stop Grok from helping people make bioweapons
+>
+> He says xAI co-founder Jimmy Ba straight up told him
+>
+> &gt; "AI safety is useless"
+>
+> &gt; "𝗔𝗜 𝘄𝗶𝗹𝗹 𝗸𝗶𝗹𝗹 𝘂𝘀 𝗮𝗹𝗹 𝗮𝗻𝘆𝘄𝗮𝘆"
+>
+> When he left xAI had
+>
+> &gt; 3 people working on safety
+>
+> &gt; Over 200 people training models
+>
+> 𝗔𝗡𝗧𝗛𝗥𝗢𝗣𝗜𝗖
+>
+> The states literally praise Anthropic in a footnote for its risk disclosures while suing them in the same fucking document
+>
+> Anthropic's former security chief thinks for the next 3 years the labs probably can't protect user chats or model weights from foreign governments
+>
+> &gt; Or even from their own AI hacking agents
+>
+> And according to sworn testimony
+>
+> &gt; Anthropic spends 70% of its computing power on AI research and development
+>
+> &gt; 𝗢𝗻𝗹𝘆 𝟲% 𝗼𝗳 𝗧𝗛𝗔𝗧 goes towards safety
+>
+> 𝗧𝗛𝗘 𝟭𝟬% 𝗦𝗣𝗘𝗘𝗗 𝗟𝗜𝗠𝗜𝗧𝗘𝗥
+>
+> And holy fuck the last few pages of this lawsuit
+>
+> The 4 states want $0 in fines.
+>
+> They want a federal judge to
+>
+> &gt; Freeze the training AND release of new frontier AI models
+>
+> &gt; Void every NDA that silences AI whistleblowers
+>
+> &gt; Ban AI from developing smarter AI on its own
+>
+> &gt; Force every major lab to spend AT LEAST 10% of its computing power on safety
+>
+> And the hard cap they want on how much of each lab's TOTAL computing power can go towards R&amp;D to make AI more capable
+>
+> 𝟭𝟬% 𝗠𝗔𝗫
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqySrYXUAAUBJB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqySrYXUAAUBJB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqySrYXUAAUBJB?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZqyUKPWsAElKj9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZqyUKPWsAElKj9.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyUKPWsAElKj9?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZqyU-oXYAAA7f_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqyU-oXYAAA7f_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyU-oXYAAA7f_?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZqyWLCWsAAN8Rl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqyWLCWsAAN8Rl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyWLCWsAAN8Rl?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZqyW8HWEAA-LJZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqyW8HWEAA-LJZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyW8HWEAA-LJZ?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZqyX1GX0AAaUWG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqyX1GX0AAaUWG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyX1GX0AAaUWG?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZqycl4WAAAX5YY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqycl4WAAAX5YY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqycl4WAAAX5YY?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HZqydYnXkAApaJv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqydYnXkAApaJv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqydYnXkAApaJv?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HZqyeGhWcAAlmTa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqyeGhWcAAlmTa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqyeGhWcAAlmTa?format=jpg&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HZqye4qWEAA_xqN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqye4qWEAA_xqN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqye4qWEAA_xqN?format=jpg&amp;name=orig>)
 
 ## [@Exit_Liquidity2 · 2026-12-16T15:11:16+00:00](<https://x.com/i/status/2133218410456588621>)
 
@@ -290879,6 +291048,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsx2fnaIAAIu1g?format=jpg&amp;name=orig>)
 
+## [@ascherlis · 2026-12-17T01:03:01+00:00](<https://x.com/i/status/2133367327836291497>)
+
+<!-- radar-post {"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"repost","post_id":"2133367327836291497","post_url":"https://x.com/i/status/2133367327836291497","posted_at":"2026-12-17T01:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @lithp @esrtweet @ohabryka @psychiel The idea that Dario is tricking Yudkowsky into being a doomer to suit his own ends is the "Jews did 9/11" of AI safety takes
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@caproninsights · 2026-12-17T01:09:58+00:00](<https://x.com/i/status/2133369077317968234>)
 
 <!-- radar-post {"author":{"handle":"caproninsights","id":"1833952478552858624","name":"Capron Insights"},"kind":"repost","post_id":"2133369077317968234","post_url":"https://x.com/i/status/2133369077317968234","posted_at":"2026-12-17T01:09:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133358044767715646","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -291257,6 +291435,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=orig>)
+
+## [@ONagel33303 · 2026-12-17T05:13:27+00:00](<https://x.com/i/status/2133430350735147016>)
+
+<!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/kDS54vImhZ"],"media":[{"height":1350,"id":"2133430317633753089","type":"photo","url":"https://pbs.twimg.com/media/HZt3kgub0AE2cR4.jpg","width":1080}],"post_id":"2133430350735147016","post_url":"https://x.com/i/status/2133430350735147016","posted_at":"2026-12-17T05:13:27+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133320766494265628","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/kDS54vImhZ
+
+**Quote** · <https://x.com/i/status/2133320766494265628> · shown elsewhere
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/kDS54vImhZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZt3kgub0AE2cR4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZt3kgub0AE2cR4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZt3kgub0AE2cR4?format=jpg&amp;name=orig>)
 
 ## [@bnjmn_marie · 2026-12-17T06:30:33+00:00](<https://x.com/i/status/2133449754222764164>)
 
