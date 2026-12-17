@@ -267970,10 +267970,12 @@
 
 ## [@AnouarTahiri · 2026-12-09T22:08:04+00:00](<https://x.com/i/status/2130786586162041114>)
 
-<!-- radar-post {"author":{"handle":"AnouarTahiri","id":"244038883","name":"Anwar"},"kind":"repost","links":["https://t.co/mDXn4nUt9Q"],"media":[{"height":724,"id":"2130786579413086208","type":"photo","url":"https://pbs.twimg.com/media/HZITGsYWMAAHfx1.jpg","width":664}],"post_id":"2130786586162041114","post_url":"https://x.com/i/status/2130786586162041114","posted_at":"2026-12-09T22:08:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"AnouarTahiri","id":"244038883","name":"Anwar"},"kind":"repost","links":["https://t.co/mDXn4nUt9Q"],"media":[{"height":724,"id":"2130786579413086208","type":"photo","url":"https://pbs.twimg.com/media/HZITGsYWMAAHfx1.jpg","width":664}],"post_id":"2130786586162041114","post_url":"https://x.com/i/status/2130786586162041114","posted_at":"2026-12-09T22:08:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alpaysh","id":"1798789277918351360","name":"Alps"},"kind":"original","links":["https://t.co/hmUEcbx4Ne"],"media":[{"height":888,"id":"2130783964017418240","type":"photo","url":"https://pbs.twimg.com/media/HZIQudRbYAAaBUL.jpg","width":906}],"post_id":"2130784467723964514","post_url":"https://x.com/i/status/2130784467723964514","posted_at":"2026-12-09T21:59:39+00:00"},"reply_to":"https://x.com/i/status/2130784467723964514","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > @alpaysh https://t.co/mDXn4nUt9Q
+
+**Reply to** · <https://x.com/i/status/2130784467723964514>
 
 **Reposted by** @suwakopro · repost time unknown
 
@@ -267984,6 +267986,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZITGsYWMAAHfx1?format=jpg&amp;name=orig>)
+
+### [@alpaysh · 2026-12-09T21:59:39+00:00](<https://x.com/i/status/2130784467723964514>) · Reply context for [@AnouarTahiri](<https://x.com/i/status/2130786586162041114>)
+
+<!-- radar-text reply_post.text -->
+> Jensen in love was top tier&amp;gt;&amp;gt;&amp;gt;&amp;gt; https://t.co/hmUEcbx4Ne
+
+**Links** · <https://t.co/hmUEcbx4Ne>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZIQudRbYAAaBUL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZIQudRbYAAaBUL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZIQudRbYAAaBUL?format=jpg&amp;name=orig>)
 
 ## [@gekaminsky · 2026-12-09T22:41:19+00:00](<https://x.com/i/status/2130794951734608153>)
 
