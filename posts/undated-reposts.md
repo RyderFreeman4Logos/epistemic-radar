@@ -294720,6 +294720,45 @@
 
 [Original image](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=orig>)
 
+## [@CFGeek · 2026-12-17T19:02:53+00:00](<https://x.com/i/status/2133639084828705049>)
+
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2133639084828705049","post_url":"https://x.com/i/status/2133639084828705049","posted_at":"2026-12-17T19:02:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aievalforum","id":"1986848589973495814","name":"AI Evaluator Forum"},"kind":"reply","media":[{"height":1800,"id":"2133632525876776960","type":"photo","url":"https://pbs.twimg.com/media/HZwvelIa0AAcY3b.jpg","width":3200}],"post_id":"2133632607627907163","post_url":"https://x.com/i/status/2133632607627907163","posted_at":"2026-12-17T18:37:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"aievalforum","id":"1986848589973495814","name":"AI Evaluator Forum"},"kind":"original","links":["http://aievaluatorforum.org/aef-one/1-1","https://t.co/Hm2dhCoQzv"],"post_id":"2133632606063452305","post_url":"https://x.com/i/status/2133632606063452305","posted_at":"2026-12-17T18:37:08+00:00"},"reply_to":"https://x.com/i/status/2133632606063452305"},"quotes":"https://x.com/i/status/2133632607627907163","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> You should consider giving feedback! Third-party evaluation is changing fast and becoming high-stakes. I want to make sure our standards reflect that.
+
+**Quote** · <https://x.com/i/status/2133632607627907163>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+### [@aievalforum · 2026-12-17T18:37:09+00:00](<https://x.com/i/status/2133632607627907163>) · Quoted by [@CFGeek](<https://x.com/i/status/2133639084828705049>)
+
+<!-- radar-text quote_post.text -->
+> The proposal includes updates to lab access requirements, publication and redaction rights, conflict resolution, and independence criteria. It reflects the Forum’s learnings since adopting the current AEF-1.0 standard in December 2025.
+>
+> Your feedback helps us raise the bar for rigorous and independent AI evaluations, which are more essential than ever.&#32;
+>
+> See the website for more info, including the full change log and how to submit comments.
+
+**Reply to** · <https://x.com/i/status/2133632606063452305>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwvelIa0AAcY3b?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwvelIa0AAcY3b.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwvelIa0AAcY3b?format=jpg&amp;name=orig>)
+
+#### [@aievalforum · 2026-12-17T18:37:08+00:00](<https://x.com/i/status/2133632606063452305>) · Reply context for [@aievalforum](<https://x.com/i/status/2133632607627907163>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Based on lessons learned over the past year, the AI Evaluator Forum has published a draft update to our AEF-1 standard, which outlines minimum operating conditions for credible and independent third-party evaluations of AI models and systems.&#32;
+>
+> The AEF-1.1 discussion draft is open for public feedback through January 21st.
+>
+> https://t.co/Hm2dhCoQzv
+
+**Links** · <http://aievaluatorforum.org/aef-one/1-1> · <https://t.co/Hm2dhCoQzv>
+
 ## [@matthuang · 2026-12-17T19:31:08+00:00](<https://x.com/i/status/2133646195335872515>)
 
 <!-- radar-post {"author":{"handle":"matthuang","id":"44322763","name":"Matt Huang"},"kind":"repost","post_id":"2133646195335872515","post_url":"https://x.com/i/status/2133646195335872515","posted_at":"2026-12-17T19:31:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brendan_j_ryan","id":"779042629","name":"Brendan Ryan"},"kind":"original","links":["https://t.co/gydkxL8PdI"],"media":[{"duration":38.872,"format":"video/mp4","height":1350,"id":"2133641475132952576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4","width":1080}],"post_id":"2133641583207543184","post_url":"https://x.com/i/status/2133641583207543184","posted_at":"2026-12-17T19:12:49+00:00"},"quotes":"https://x.com/i/status/2133641583207543184","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
