@@ -287551,6 +287551,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=orig>)
 
+## [@ns123abc · 2026-12-16T16:19:53+00:00](<https://x.com/i/status/2133235678435484051>)
+
+<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":700,"id":"2133235675285630976","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1eXMAAs4ul.jpg","width":500},{"height":1350,"id":"2133235675335905280","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg","width":1161}],"post_id":"2133235678435484051","post_url":"https://x.com/i/status/2133235678435484051","posted_at":"2026-12-16T16:19:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133181605690683397","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> 🚨 BREAKING: Open-weights vs. closed-lab civil war has officially begun
+>
+> Jeff Dean, Yann LeCun, Andrew Ng, a16z, Hugging Face, Unsloth, DHH, George Hotz, NVIDIA VPs &amp; 1,719 academic gods just went to war with Congress over the TRACE Act (H.R. 11301) to protect open models.&#32;
+>
+> Congress introduced the TRACE Act, a bipartisan House bill that would force KYC to download foreign open-weight models AND any US fine-tune derived from them.
+>
+> Your name, affiliation, verified email, phone number &amp; IP logging would be required even over CLI and API (plus government ID to upload).&#32;
+>
+> $50k fine per violation for platforms and $10k for fake user information.&#32;
+>
+> OpenAI &amp; Anthropic are completely silent, while the entire open-source ecosystem fights back:
+>
+> “We must not surrender those freedoms in the name of protecting them.”
+
+**Quote** · <https://x.com/i/status/2133181605690683397> · shown elsewhere
+
+**Reposted by** @songjun · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrGi1eXMAAs4ul?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrGi1eXMAAs4ul.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrGi1eXMAAs4ul?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi?format=jpg&amp;name=orig>)
+
 ## [@davidshor · 2026-12-16T16:47:40+00:00](<https://x.com/i/status/2133242670134808904>)
 
 <!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","links":["https://t.co/22WN18DClg"],"media":[{"height":1080,"id":"2133240074313555968","type":"photo","url":"https://pbs.twimg.com/media/HZrKi5IWYAAhGDa.jpg","width":2530},{"height":1284,"id":"2133240077769756672","type":"photo","url":"https://pbs.twimg.com/media/HZrKjGAX0AAM0kK.jpg","width":2560},{"height":1222,"id":"2133240081242628096","type":"photo","url":"https://pbs.twimg.com/media/HZrKjS8XoAAR5jd.jpg","width":2566}],"post_id":"2133242670134808904","post_url":"https://x.com/i/status/2133242670134808904","posted_at":"2026-12-16T16:47:40+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -288575,6 +288608,17 @@
 **Quote** · <https://x.com/i/status/2132856801871667201> · archived separately
 
 **Reposted by** @spiritbuun · repost time unknown
+
+## [@tonywu111225528 · 2026-12-17T03:20:05+00:00](<https://x.com/i/status/2133401820018155779>)
+
+<!-- radar-post {"author":{"handle":"tonywu111225528","id":"1894017437512974336","name":"游吟诗人赵全有"},"kind":"repost","post_id":"2133401820018155779","post_url":"https://x.com/i/status/2133401820018155779","posted_at":"2026-12-17T03:20:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2127095771166343206","repost_time":null,"reposted_by":[{"handle":"kaptonia","id":"1675212653940056065","name":"Aelia Capitolina"}]} -->
+
+<!-- radar-text text -->
+> 道路异常艰难 前景极其广阔 一直在电报群默默关注平台成长。扎实走好每一步。
+
+**Quote** · <https://x.com/i/status/2127095771166343206> · archived separately
+
+**Reposted by** @kaptonia · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
