@@ -290911,6 +290911,22 @@
 
 **Reposted by** @robbensinger, @allTheYud · repost time unknown
 
+## [@LiYuan6 · 2026-12-17T01:37:15+00:00](<https://x.com/i/status/2133375941166715159>)
+
+<!-- radar-post {"author":{"handle":"LiYuan6","id":"394797065","name":"Li Yuan袁莉"},"kind":"repost","link_card":{"title":"Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ (Gift Article)","url":"https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html?unlocked_article_code=1.YlE.LHtE.9Uop3-DPBMiF&smid=url-share"},"links":["https://t.co/LkZJHEVWZ7","https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html?unlocked_article_code=1.YlE.LHtE.9Uop3-DPBMiF&smid=url-share"],"post_id":"2133375941166715159","post_url":"https://x.com/i/status/2133375941166715159","posted_at":"2026-12-17T01:37:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+
+<!-- radar-text text -->
+> I wrote about why Chinese AI firms are willing to pay so much for Nvidia chips, why replacing them with Chinese alternatives would be so difficult, and what losing access to Nvidia chips and overseas computing power would mean for the firms &amp;amp;Chinese A.I. https://t.co/LkZJHEVWZ7
+
+**Reposted by** @ChenggangXu2024 · repost time unknown
+
+**Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ (Gift Article)**
+
+<!-- radar-text link_card.description -->
+> With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.
+
+**Links** · <https://t.co/LkZJHEVWZ7> · [https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html?unlocked_article_code=1.YlE.LHtE.9Uop3-DPBMiF&amp;smid=url-share](<https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html?unlocked_article_code=1.YlE.LHtE.9Uop3-DPBMiF&amp;smid=url-share>)
+
 ## [@RobertJALA · 2026-12-17T01:39:37+00:00](<https://x.com/i/status/2133376538015912030>)
 
 <!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["http://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/rdh2ac1pLt"],"media":[{"duration":41,"format":"video/mp4","height":1080,"id":"2133375338667188224","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133375338667188224/img/4qEnrDa64PqLSVy4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133375338667188224/vid/avc1/1920x1080/-U7PiDWK-dCpHCJS.mp4","width":1920}],"post_id":"2133376538015912030","post_url":"https://x.com/i/status/2133376538015912030","posted_at":"2026-12-17T01:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
