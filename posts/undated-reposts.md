@@ -288272,6 +288272,29 @@
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
+## [@IntCyberDigest · 2026-12-16T07:15:00+00:00](<https://x.com/i/status/2133098550850363413>)
+
+<!-- radar-post {"author":{"handle":"IntCyberDigest","id":"1831435289341894656","name":"International Cyber Digest"},"kind":"repost","links":["https://t.co/U7iwePNZCA"],"media":[{"height":1700,"id":"2132954657563508738","type":"photo","url":"https://pbs.twimg.com/media/HZnG9c4WgAILSB1.jpg","width":1200},{"height":1700,"id":"2132954678975438848","type":"photo","url":"https://pbs.twimg.com/media/HZnG-spWoAA1ahi.jpg","width":1200}],"post_id":"2133098550850363413","post_url":"https://x.com/i/status/2133098550850363413","posted_at":"2026-12-16T07:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Someone put a Raspberry Pi inside a 1950s rotary phone, and every number you dial reaches an AI resident of a made-up town with a murder mystery.
+>
+> The characters can remember previous conversations, develop relationships and share stories about one another. https://t.co/U7iwePNZCA
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/U7iwePNZCA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnG9c4WgAILSB1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnG9c4WgAILSB1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnG9c4WgAILSB1?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZnG-spWoAA1ahi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnG-spWoAA1ahi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnG-spWoAA1ahi?format=jpg&amp;name=orig>)
+
 ## [@tts8964 · 2026-12-16T07:35:17+00:00](<https://x.com/i/status/2133103658024009825>)
 
 <!-- radar-post {"author":{"handle":"tts8964","id":"1735984288074764288","name":"s-Tracy"},"kind":"repost","links":["https://t.co/N7Jvl0AZPY","https://www.hennepinattorney.org/-/media/cao/news/2026/December/signed-color-complaint.pdf?utm_source=chatgpt.com#page=1"],"media":[{"height":336,"id":"2133103652105814016","type":"photo","url":"https://pbs.twimg.com/media/HZpOeEzbAAAnxqT.jpg","width":520}],"post_id":"2133103658024009825","post_url":"https://x.com/i/status/2133103658024009825","posted_at":"2026-12-16T07:35:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"PraiseGod1998","id":"1609543438202019840","name":"✝️✝️🇺🇸 🇺🇸 💛Bella💙"},"kind":"original","post_id":"2133067896490451279","post_url":"https://x.com/i/status/2133067896490451279","posted_at":"2026-12-16T05:13:11+00:00"},"quotes":"https://x.com/i/status/2133067896490451279","repost_time":null,"reposted_by":[{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"}]} -->
@@ -289067,6 +289090,25 @@
 
 **Quote** · <https://x.com/i/status/2132381478931894285> · archived separately
 
+## [@drjoshcsimmons · 2026-12-16T14:24:35+00:00](<https://x.com/i/status/2133206660693049519>)
+
+<!-- radar-post {"author":{"handle":"drjoshcsimmons","id":"1741290050204352512","name":"Dr. J"},"kind":"repost","links":["https://t.co/sNUUoIJdjw"],"media":[{"height":1558,"id":"2133206358451429376","type":"photo","url":"https://pbs.twimg.com/media/HZqr4XwaIAAaP1p.jpg","width":2466}],"post_id":"2133206660693049519","post_url":"https://x.com/i/status/2133206660693049519","posted_at":"2026-12-16T14:24:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Bombshell: 30% of academic papers lied.
+>
+> Nearly 30% of the most-cited academic papers in the humanities, social sciences, and psychology contained fabricated data, misrepresented sources, or obvious stats errors. https://t.co/sNUUoIJdjw
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/sNUUoIJdjw>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqr4XwaIAAaP1p?format=jpg&amp;name=orig>)
+
 ## [@Exit_Liquidity2 · 2026-12-16T15:11:16+00:00](<https://x.com/i/status/2133218410456588621>)
 
 <!-- radar-post {"author":{"handle":"Exit_Liquidity2","id":"113764531","name":"Exit Liquidity"},"kind":"repost","post_id":"2133218410456588621","post_url":"https://x.com/i/status/2133218410456588621","posted_at":"2026-12-16T15:11:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TobanWiebe","id":"944928224","name":"Toban Wiebe"},"kind":"original","post_id":"2132912848171143518","post_url":"https://x.com/i/status/2132912848171143518","posted_at":"2026-12-15T18:57:05+00:00"},"quotes":"https://x.com/i/status/2132912848171143518","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -289337,6 +289379,17 @@
 **Quote** · <https://x.com/i/status/2133245112713109840> · shown elsewhere
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@mattyglesias · 2026-12-16T17:00:32+00:00](<https://x.com/i/status/2133245908120653983>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","post_id":"2133245908120653983","post_url":"https://x.com/i/status/2133245908120653983","posted_at":"2026-12-16T17:00:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133242670134808904","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> I somehow ended up very in touch with mass public opinion on AI.
+
+**Quote** · <https://x.com/i/status/2133242670134808904> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
 
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
@@ -289866,6 +289919,18 @@
 **Quote** · <https://x.com/i/status/2132966877613961398> · archived separately
 
 **Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
+
+## [@MatthewPauly13 · 2026-12-16T20:08:57+00:00](<https://x.com/i/status/2133293323255251222>)
+
+<!-- radar-post {"author":{"handle":"MatthewPauly13","id":"1293044091844874240","name":"Matthew Pauly, Whistleblower. Pls press bell"},"kind":"repost","post_id":"2133293323255251222","post_url":"https://x.com/i/status/2133293323255251222","posted_at":"2026-12-16T20:08:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133235678435484051","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 👋 Call to Action - please sign, far more than freedom of expression is at stake… the ability of the citizen journalist, the citizen advocate to use AI to expose government corruption.&#32;
+> 👉 If we lose access to free unregulated open source models (and the concept of open source code goes further back than 1970) our ability to shape our future and protect any semblance of freedoms will Evaporate.
+
+**Quote** · <https://x.com/i/status/2133235678435484051> · archived separately
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@joaosump · 2026-12-16T20:14:24+00:00](<https://x.com/i/status/2133294693593059449>)
 
@@ -290430,6 +290495,51 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@JackYuan35 · 2026-12-16T22:13:58+00:00](<https://x.com/i/status/2133324784452927636>)
+
+<!-- radar-post {"author":{"handle":"JackYuan35","id":"4250973988","name":"Jack Yuan"},"kind":"repost","links":["https://t.co/6OmSzfVbFO"],"media":[{"height":1040,"id":"2133324779742748672","type":"photo","url":"https://pbs.twimg.com/media/HZsXlZca4AAzgO8.jpg","width":2000},{"height":1062,"id":"2133324779705057280","type":"photo","url":"https://pbs.twimg.com/media/HZsXlZTbwAAdixK.jpg","width":2000}],"post_id":"2133324784452927636","post_url":"https://x.com/i/status/2133324784452927636","posted_at":"2026-12-16T22:13:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JackYuan35","id":"4250973988","name":"Jack Yuan"},"kind":"original","links":["https://scienceaudit.ai","https://t.co/S4xQIwHZNn","https://t.co/S9tX8XRqmh"],"media":[{"height":1400,"id":"2133324769978384384","type":"photo","url":"https://pbs.twimg.com/media/HZsXk1EagAAJQC8.jpg","width":2000}],"post_id":"2133324776257306981","post_url":"https://x.com/i/status/2133324776257306981","posted_at":"2026-12-16T22:13:56+00:00"},"reply_to":"https://x.com/i/status/2133324776257306981","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Only 79 out of 10,192 have a journal notice so far. Journals are WAY slower than the AI checking.
+>
+> Nature Communications has the most at 1,101, then PLOS ONE 553, Scientific Reports 384 and eLife 209
+>
+> Would be cool to see if there will be many social sciences paper audited…. https://t.co/6OmSzfVbFO
+
+**Reply to** · <https://x.com/i/status/2133324776257306981>
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/6OmSzfVbFO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsXlZca4AAzgO8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsXlZca4AAzgO8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsXlZca4AAzgO8?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZsXlZTbwAAdixK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsXlZTbwAAdixK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsXlZTbwAAdixK?format=jpg&amp;name=orig>)
+
+### [@JackYuan35 · 2026-12-16T22:13:56+00:00](<https://x.com/i/status/2133324776257306981>) · Reply context for [@JackYuan35](<https://x.com/i/status/2133324784452927636>)
+
+<!-- radar-text reply_post.text -->
+> 10,192 scientific papers got flagged for inconsistencies by AI in the last 30 days alone.&#32;
+>
+> 68% is medicine, biology and neuroscience.
+>
+> I am doing a live audit of X and other AI trackers.
+> https://t.co/S4xQIwHZNn https://t.co/S9tX8XRqmh
+
+**Links** · <https://scienceaudit.ai> · <https://t.co/S4xQIwHZNn> · <https://t.co/S9tX8XRqmh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsXk1EagAAJQC8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsXk1EagAAJQC8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsXk1EagAAJQC8?format=jpg&amp;name=orig>)
+
 ## [@David_Kasten · 2026-12-16T22:15:41+00:00](<https://x.com/i/status/2133325214574330138>)
 
 <!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -290675,6 +290785,19 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)
+
+## [@justinwangx · 2026-12-17T00:03:06+00:00](<https://x.com/i/status/2133352250311573874>)
+
+<!-- radar-post {"author":{"handle":"justinwangx","id":"1416097217052618752","name":"Justin"},"kind":"repost","post_id":"2133352250311573874","post_url":"https://x.com/i/status/2133352250311573874","posted_at":"2026-12-17T00:03:06+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133242670134808904","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> results from 10k+ american voters on our ai survey, from @davidshor and @csaiporg&#32;
+>
+> cool results! thanks for doing this
+
+**Quote** · <https://x.com/i/status/2133242670134808904> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
 
 ## [@RoliumGens · 2026-12-17T00:03:53+00:00](<https://x.com/i/status/2133352445812101158>)
 
