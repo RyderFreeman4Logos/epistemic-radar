@@ -287097,6 +287097,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZqFH4uWkAA6Vcb?format=png&amp;name=orig>)
 
+## [@audreyt · 2026-12-16T11:58:34+00:00](<https://x.com/i/status/2133169915679109490>)
+
+<!-- radar-post {"author":{"handle":"audreyt","id":"7403862","name":"⿻ Audrey Tang 唐鳳"},"kind":"repost","link_card":{"title":"New campaign pushes for a global citizens’ assembly on AI","url":"https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/"},"links":["https://t.co/ZdXoxyCBwI","https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/"],"post_id":"2133169915679109490","post_url":"https://x.com/i/status/2133169915679109490","posted_at":"2026-12-16T11:58:34+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We want you🫵
+> for the Global Citizens’ Assembly on AI.🌏
+>
+> Our pace-setting initiative is counting down to liftoff.🚀
+>
+> It’s an all-hands-on-deck movement giving humanity a genuine voice in the international order.🗣️
+>
+> Read more &amp;amp; join the campaign!🔽
+>
+> LLAP🖖
+> https://t.co/ZdXoxyCBwI
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**New campaign pushes for a global citizens’ assembly on AI**
+
+<!-- radar-text link_card.description -->
+> Under the proposal, 1,000 people chosen by lot from around the world would consider how fast AI should develop and what safeguards it needs. AI companies would be expected to respond publicly.
+
+**Links** · <https://t.co/ZdXoxyCBwI> · <https://www.democracywithoutborders.org/46406/new-campaign-pushes-for-a-global-citizens-assembly-on-ai/>
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -287204,6 +287230,19 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@CharlieBull0ck · 2026-12-16T16:04:21+00:00](<https://x.com/i/status/2133231766798229541>)
+
+<!-- radar-post {"author":{"handle":"CharlieBull0ck","id":"1861120766080884736","name":"Charlie Bullock"},"kind":"repost","post_id":"2133231766798229541","post_url":"https://x.com/i/status/2133231766798229541","posted_at":"2026-12-16T16:04:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> It feels like there are a number of big neon signs cropping up everywhere flashing "we need to slow the heck down starting yesterday" at us in big block capital letters.&#32;
+>
+> This lawsuit seems really good; excellent work from the state AG's involved. We really need strong legislation, but until we get strong legislation I think lawsuits like these are one of the best ways to finally start addressing the crisis and stop careening towards this cliff.
+
+**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@redp314 · 2026-12-16T16:05:59+00:00](<https://x.com/i/status/2133232180314669119>)
 
 <!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":90.768,"format":"video/mp4","height":1080,"id":"2133232076316966913","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4","width":1920}],"post_id":"2133232180314669119","post_url":"https://x.com/i/status/2133232180314669119","posted_at":"2026-12-16T16:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -287220,6 +287259,34 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)
+
+## [@TimSchnabel · 2026-12-16T16:08:32+00:00](<https://x.com/i/status/2133232820583575904>)
+
+<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","links":["https://t.co/XMV88T4RpD","https://x.com/TimSchnabel/status/2124889374898724977"],"post_id":"2133232820583575904","post_url":"https://x.com/i/status/2133232820583575904","posted_at":"2026-12-16T16:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kyoag","id":"1741159101239803904","name":"Attorney General Russell Coleman"},"kind":"original","links":["https://t.co/4rk885lUQO","https://t.co/DSkxIm4SZM","https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=2034"],"media":[{"height":1080,"id":"2133184489195008000","type":"photo","url":"https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg","width":1920}],"post_id":"2133186223686525014","post_url":"https://x.com/i/status/2133186223686525014","posted_at":"2026-12-16T13:03:23+00:00"},"quotes":"https://x.com/i/status/2133186223686525014","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I'm still making my way through the filings, but my sense thus far is that it's a serious case with thoughtful claims, drawing on well-established common-law doctrines, similar to the Irreplaceable litigation. And just as with that litigation, how the companies react will be very telling. If they actually want to take coordinated action to address the risks they keep highlighting, either this suit by the AGs or the Irreplaceable litigation would give them a forum to do so in an antitrust-compliant manner. Let's see if they take advantage of the opportunity or just try to get the cases dismissed. (Cf. https://t.co/XMV88T4RpD )
+
+**Quote** · <https://x.com/i/status/2133186223686525014>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/XMV88T4RpD> · <https://x.com/TimSchnabel/status/2124889374898724977>
+
+### [@kyoag · 2026-12-16T13:03:23+00:00](<https://x.com/i/status/2133186223686525014>) · Quoted by [@TimSchnabel](<https://x.com/i/status/2133232820583575904>)
+
+<!-- radar-text quote_post.text -->
+> Artificial Intelligence is new, but the law isn't. Today, we’re asking for increased safety measures before the next system is built. AI can revolutionize our lives and our economy, but it cannot come at the expense of public safety.
+>
+> More: https://t.co/DSkxIm4SZM https://t.co/4rk885lUQO
+
+**Links** · <https://t.co/4rk885lUQO> · <https://t.co/DSkxIm4SZM> · [https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034](<https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&amp;prId=2034>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqX_abXcAAkH_W?format=jpg&amp;name=orig>)
 
 ## [@davidshor · 2026-12-16T16:47:40+00:00](<https://x.com/i/status/2133242670134808904>)
 
@@ -287327,6 +287394,71 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@gabriel_weil · 2026-12-16T17:46:31+00:00](<https://x.com/i/status/2133257477462348015>)
+
+<!-- radar-post {"author":{"handle":"gabriel_weil","id":"480095801","name":"Gabriel Weil"},"kind":"repost","links":["https://t.co/xvZWmifmNV"],"media":[{"height":995,"id":"2133256906122661888","type":"photo","url":"https://pbs.twimg.com/media/HZrZ2ogXEAARlhe.jpg","width":804},{"height":870,"id":"2133257084271460352","type":"photo","url":"https://pbs.twimg.com/media/HZraBAKWAAAR2a-.png","width":739}],"post_id":"2133257477462348015","post_url":"https://x.com/i/status/2133257477462348015","posted_at":"2026-12-16T17:46:31+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> It's great to see state AG's embracing the application of the Abnormally Dangerous Activities doctrine to frontier AI development, as I have called for years. https://t.co/xvZWmifmNV
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/xvZWmifmNV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrZ2ogXEAARlhe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrZ2ogXEAARlhe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrZ2ogXEAARlhe?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZraBAKWAAAR2a-?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZraBAKWAAAR2a-.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZraBAKWAAAR2a-?format=png&amp;name=orig>)
+
+## [@sjgadler · 2026-12-16T17:59:06+00:00](<https://x.com/i/status/2133260643658830074>)
+
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":842,"id":"2133260526583169024","type":"photo","url":"https://pbs.twimg.com/media/HZrdJXxaQAAEev2.jpg","width":1542}],"post_id":"2133260643658830074","post_url":"https://x.com/i/status/2133260643658830074","posted_at":"2026-12-16T17:59:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","links":["https://t.co/anUoXfe8YB"],"media":[{"height":842,"id":"2133258308337512448","type":"photo","url":"https://pbs.twimg.com/media/HZrbIQKbsAAlVcO.jpg","width":1542}],"post_id":"2133260358672691428","post_url":"https://x.com/i/status/2133260358672691428","posted_at":"2026-12-16T17:57:58+00:00"},"quotes":"https://x.com/i/status/2133260358672691428","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I’ve never worked harder than in these months post-Hugging Face.
+>
+> Everyone can see the problems ahead now. But what exactly should AI companies do?
+>
+> Today we’re releasing Guidelight’s v2 standards. And we need your help.
+>
+> These standards are our best answers so far, after months of research and feedback from people inside and outside the AI companies. But I bet they can be even better.
+>
+> If you’re up for it, open up the topic you know best (alignment, control, or transparency) and tell me one thing you’d like to be different, or one thing you’d be especially sad if we removed. The standards are still in Public Preview, and so the input is super helpful.&#32;
+>
+> I’ve cleared my calendar to read the feedback personally; please don’t go easy on us! And if you know somebody who should consider these ideas, please show this to them.
+
+**Quote** · <https://x.com/i/status/2133260358672691428>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrdJXxaQAAEev2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrdJXxaQAAEev2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrdJXxaQAAEev2?format=jpg&amp;name=orig>)
+
+### [@GuidelightAI · 2026-12-16T17:57:58+00:00](<https://x.com/i/status/2133260358672691428>) · Quoted by [@sjgadler](<https://x.com/i/status/2133260643658830074>)
+
+<!-- radar-text quote_post.text -->
+> What should AI companies be doing today to reduce the dangers ahead?
+>
+> After months of research and input from many dozens of experts, Guidelight’s v2 standards are out today in Public Preview.
+>
+> We hope you’ll build on them, borrow from them, and help us improve them. https://t.co/anUoXfe8YB
+
+**Links** · <https://t.co/anUoXfe8YB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrbIQKbsAAlVcO?format=jpg&amp;name=orig>)
+
 ## [@Jack_W_Lindsey · 2026-12-16T18:37:03+00:00](<https://x.com/i/status/2133270194822983852>)
 
 <!-- radar-post {"author":{"handle":"Jack_W_Lindsey","id":"1081396966410670080","name":"Jack Lindsey"},"kind":"repost","links":["https://t.co/0afSPuM0el"],"media":[{"height":1542,"id":"2133270112774098944","type":"photo","url":"https://pbs.twimg.com/media/HZrl3XHbkAANvww.jpg","width":2132}],"post_id":"2133270194822983852","post_url":"https://x.com/i/status/2133270194822983852","posted_at":"2026-12-16T18:37:03+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -287346,7 +287478,7 @@
 
 ## [@jachiam0 · 2026-12-16T18:51:11+00:00](<https://x.com/i/status/2133273752511365391>)
 
-<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2133273752511365391","post_url":"https://x.com/i/status/2133273752511365391","posted_at":"2026-12-16T18:51:11+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2133273752511365391","post_url":"https://x.com/i/status/2133273752511365391","posted_at":"2026-12-16T18:51:11+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I support the AI Whistleblower Protection Act, and I believe it’s in the best interest of the American people to pass it as soon as possible.
@@ -287367,7 +287499,7 @@
 >
 > And given the pace of progress in the field—and the broader acceleration crisis I believe that progress will create—it’s urgent to act now.
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
 
 ## [@ChrisPainterYup · 2026-12-16T19:35:00+00:00](<https://x.com/i/status/2133284778757755299>)
 
@@ -287408,6 +287540,63 @@
 
 **Links** · <https://t.co/HIDpbgmKJ8> · <https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts>
 
+## [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287422196945347>)
+
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Because of my past work on safety at OpenAI, in November I was compelled to give a sworn statement as part of a lawsuit against OpenAI and other US and foreign leading AI companies by four US state Attorneys General.   Today, my statement goes public and includes information I wasn’t able to share earlier. See the link to the full statement and a small number of the excerpts below:
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@scaling01 · 2026-12-16T19:51:55+00:00](<https://x.com/i/status/2133289037251154203>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/jexKPrTq8R"],"media":[{"height":215,"id":"2133288823773593600","type":"photo","url":"https://pbs.twimg.com/media/HZr24fBWAAAQ8J_.jpg","width":1343}],"post_id":"2133289037251154203","post_url":"https://x.com/i/status/2133289037251154203","posted_at":"2026-12-16T19:51:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","media":[{"height":866,"id":"2133275353959333888","type":"photo","url":"https://pbs.twimg.com/media/HZrqocDXgAAz7zt.png","width":531}],"post_id":"2133282974716018736","post_url":"https://x.com/i/status/2133282974716018736","posted_at":"2026-12-16T19:27:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133282974716018736","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> the whole lawsuit seems very interesting
+>
+> here's some new info about Muse Wonder models, displaying increased rates of reward hacking and reasoning about how to avoid detection of their reward hacking https://t.co/jexKPrTq8R
+
+**Quote** · <https://x.com/i/status/2133282974716018736>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/jexKPrTq8R>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_?format=jpg&amp;name=orig>)
+
+### [@scaling01 · 2026-12-16T19:27:50+00:00](<https://x.com/i/status/2133282974716018736>) · Quoted by [@scaling01](<https://x.com/i/status/2133289037251154203>)
+
+<!-- radar-text quote_post.text -->
+> this seems overblown and reads more like someone who got one-shot by AI doomerism
+>
+> - he was legally required to give testimony for a government lawsuit seeking to restrict AI development
+>
+> - he reported about no actual safety incident or security breach
+>
+> - in a previous article he wrote: "I went into work, day after day after day, thinking that an attack could kill the people I love" (mind you, this is about early 2025, when AI related risks were practically zero)
+>
+> - he left Anthropic on February 9th, 2026, so everything he reports is outdated. there's no evidence that Anthropic's current policies or models are reckless or unsafe
+>
+> - he admits that he considered the deployment risk low at the time and did not raise concerns in May 2025
+>
+>  - he explicitly states that he does not believe the catastrophic harms he describes are imminent
+>
+> - he publicly celebrated the very safeguards he's now questioning in this article (see screenshot)
+
+**Quote** · <https://x.com/i/status/2133246386179097063> · archived separately
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt?format=png&amp;name=orig>)
+
 ## [@rechelon · 2026-12-16T20:15:14+00:00](<https://x.com/i/status/2133294906139394439>)
 
 <!-- radar-post {"author":{"handle":"rechelon","id":"16035269","name":"go to the elephant site @rechelon@mastodon.social"},"kind":"repost","post_id":"2133294906139394439","post_url":"https://x.com/i/status/2133294906139394439","posted_at":"2026-12-16T20:15:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BichlerNitzan","id":"810642752308445185","name":"Bichler & Nitzan"},"kind":"original","links":["https://annas-archive.pk/","https://t.co/HQcKyaGo9m","https://t.co/ewdHYr9VE2"],"media":[{"height":1476,"id":"2133281922595930112","type":"photo","url":"https://pbs.twimg.com/media/HZrwmyIXwAAgtTs.png","width":1322}],"post_id":"2133282029236007121","post_url":"https://x.com/i/status/2133282029236007121","posted_at":"2026-12-16T19:24:04+00:00"},"quotes":"https://x.com/i/status/2133282029236007121","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -287444,6 +287633,65 @@
 > Congress isn’t moving fast enough. It’s time to change that.
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@MackenZ_arnold · 2026-12-16T20:33:01+00:00](<https://x.com/i/status/2133299381092626876>)
+
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","media":[{"height":276,"id":"2133296190623997953","type":"photo","url":"https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg","width":1342}],"post_id":"2133299381092626876","post_url":"https://x.com/i/status/2133299381092626876","posted_at":"2026-12-16T20:33:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"quote","post_id":"2133283649286209951","post_url":"https://x.com/i/status/2133283649286209951","posted_at":"2026-12-16T19:30:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"quote","media":[{"height":1394,"id":"2133281655725109248","type":"photo","url":"https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png","width":1248}],"post_id":"2133281816329269304","post_url":"https://x.com/i/status/2133281816329269304","posted_at":"2026-12-16T19:23:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541"},"quotes":"https://x.com/i/status/2133281816329269304"},"quotes":"https://x.com/i/status/2133283649286209951","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> And it's not just OpenAI. A former Meta employee claims the same.&#32;
+>
+> I feel like we're on track for an Enron moment. Making up justifications after the fact, changing policies after you've already violated them -- that'd be a giant red flag in any financial context! It degrades your honesty and invites more secrecy and line blurring.
+
+**Quote** · <https://x.com/i/status/2133283649286209951>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZr9lSrWYAEj8oo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZr9lSrWYAEj8oo?format=jpg&amp;name=orig>)
+
+### [@codytfenwick · 2026-12-16T19:30:31+00:00](<https://x.com/i/status/2133283649286209951>) · Quoted by [@MackenZ_arnold](<https://x.com/i/status/2133299381092626876>)
+
+<!-- radar-text quote_post.text -->
+> Wow:
+>
+> “…safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made.
+>
+> … I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them.&#32;
+>
+> … safety researchers were asked to frame this evidence in a more positive light for the system card.”
+
+**Quote** · <https://x.com/i/status/2133281816329269304>
+
+#### [@tomekkorbak · 2026-12-16T19:23:14+00:00](<https://x.com/i/status/2133281816329269304>) · Quoted by [@codytfenwick](<https://x.com/i/status/2133283649286209951>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Today, the Attorneys General of four states sued major frontier labs to immediately halt AI development. I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing. Some excerpts below.
+>
+> “The independent investigation of the Hugging Face incident lasted between July 29 and August 16, 2026. I was the main technical point of contact for this engagement, answering METR staff’s technical questions and gathering data for their review. In my opinion, METR’s ability to assess the incident was impaired by: (i) the narrow date range, which excluded the earliest activity of OpenAI agents on the message board; (ii) the initially limited access to relevant data; (iii) the siloing of internal discussion, which deprived METR of feedback from researchers familiar with the incident; and (iv) limitations of time, staffing and access. These impairments resulted from OpenAI’s decisions on scope and access, which were the subject of difficult negotiations with METR, and from OpenAI’s initial opposition to METR writing its own report.
+>
+> “Additionally, OpenAI defined the scope of the investigation as June 26, 2026 through July 13, 2026. Based on my knowledge of the incident, this scope was too narrow. For example, it excluded the earliest activity of OpenAI agents using the “message board” (...) which dates back to at least May 2026. Similarly, the investigation excluded very notable events from July 19 when AI agents gained administrator access to OpenAI's own research infrastructure. When OpenAI was negotiating the scope of the investigation, I suggested extending the scope of the investigation to cover a wider range of dates. My suggestion was not acted upon”
+>
+> “Having witnessed both the METR investigation and OpenAI’s internal investigation of the Hugging Face incident, it is my belief that the METR investigation was more thorough and produced a report of greater scientific value than OpenAI’s internal investigation. This is despite the limitations to time, staffing and access that METR faced. I think there are a number of reasons for this discrepancy in quality, including: 1) how and what OpenAI prioritizes; 2) how much researchers can focus on a single problem; 3) researchers’ expertise; and 4) perhaps most importantly, the corporate profit incentives that come into play internally.”
+>
+> “Based on my experience at OpenAI, I believe the effectiveness of third-party auditing is undercut by the current model of engagement, specifically voluntary arrangements in which an auditor is hired to do a specific job, the parameters of which are predefined by the company. It is very difficult to anticipate all of the questions that should be asked, or all of the data that should be examined. Predetermining both of these inevitably leads to key safety issues being missed or falling outside the scope of the engagement.”
+>
+> “Moreover, based on my direct experience of the two METR engagements, the company under audit should not be allowed to decide what is audited and what information the auditor should have access to. There is an inherent conflict of interest in allowing the company to do so. I believe strongly that the solution is to mandate auditors embed within these companies, such that they have continuous, employee level access to what is happening.
+>
+> “Overall, based on OpenAI’s public statements, the implementation of its commitments so far, and my own experience inside the company, my assessment is that OpenAI is unlikely to voluntarily fulfill Sam Altman’s commitment to giving auditors ‘employee-like access’ and will instead continue the practices of gatekeeping auditors, such that OpenAI remains in control of what the auditors see, what questions they answer, and what they can publish.”
+>
+> “In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made. This typically involves asking safety researchers to write a justification in the system cards of deployed models, or through requests to reframe the evidence of risks to make it easier to justify a launch. Moreover, in my experience, I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them. Examples of this include the handling of evidence of misalignment of GPT-5.6 Sol before its launch and evidence of low chain-of-thought monitorability of GPT-6 Astra before its launch. In both cases, safety researchers were asked to frame this evidence in a more positive light for the system card.”
+
+**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
 
 ## [@RuneKvist · 2026-12-16T20:44:56+00:00](<https://x.com/i/status/2133302380234207601>)
 
@@ -287486,6 +287734,67 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsDRQBW4AEaOAu?format=jpg&amp;name=orig>)
+
+## [@tomekkorbak · 2026-12-16T20:47:33+00:00](<https://x.com/i/status/2133303038639243292>)
+
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","media":[{"height":828,"id":"2133303034344243200","type":"photo","url":"https://pbs.twimg.com/media/HZsDzphaAAA5dSA.jpg","width":895}],"post_id":"2133303038639243292","post_url":"https://x.com/i/status/2133303038639243292","posted_at":"2026-12-16T20:47:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jcyhc_ai","id":"1698607819149418496","name":"John (Yueh-Han) Chen"},"kind":"quote","links":["https://t.co/ffQFclqVNd"],"media":[{"height":684,"id":"2133290782320885760","type":"photo","url":"https://pbs.twimg.com/media/HZr4qfLaAAACB-8.jpg","width":1448}],"post_id":"2133291217844858949","post_url":"https://x.com/i/status/2133291217844858949","posted_at":"2026-12-16T20:00:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"askalphaxiv","id":"1722422481942884352","name":"alphaXiv"},"kind":"original","links":["https://t.co/klV7gLUuvI","https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026"],"media":[{"height":954,"id":"2132785530215731200","type":"photo","url":"https://pbs.twimg.com/media/HZktI8aaEAAYp5Q.jpg","width":1199}],"post_id":"2132872059026063794","post_url":"https://x.com/i/status/2132872059026063794","posted_at":"2026-12-15T16:15:00+00:00"},"quotes":"https://x.com/i/status/2132872059026063794"},"quotes":"https://x.com/i/status/2133291217844858949","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> particularly proud of this work. within 9 months of publication, 4 frontier labs adopted our eval and it proved to be a great canary when the failure mode it was designed to anticipate started materializing. i was hoping for a somewhat longer interval between these two developments.
+
+**Quote** · <https://x.com/i/status/2133291217844858949>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsDzphaAAA5dSA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsDzphaAAA5dSA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsDzphaAAA5dSA?format=jpg&amp;name=orig>)
+
+### [@jcyhc_ai · 2026-12-16T20:00:35+00:00](<https://x.com/i/status/2133291217844858949>) · Quoted by [@tomekkorbak](<https://x.com/i/status/2133303038639243292>)
+
+<!-- radar-text quote_post.text -->
+> happy that my work CoT-Control was selected as one of the top 100 AI papers of 2026 from @askalphaxiv : )
+>
+> Congrats to my mentor @tomekkorbak and several amazing co-authors!! https://t.co/ffQFclqVNd
+
+**Quote** · <https://x.com/i/status/2132872059026063794>
+
+**Links** · <https://t.co/ffQFclqVNd>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZr4qfLaAAACB-8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZr4qfLaAAACB-8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZr4qfLaAAACB-8?format=jpg&amp;name=orig>)
+
+#### [@askalphaxiv · 2026-12-15T16:15:00+00:00](<https://x.com/i/status/2132872059026063794>) · Quoted by [@jcyhc_ai](<https://x.com/i/status/2133291217844858949>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> The Top 100 AI Papers of 2026
+>
+> With 42,000 papers hitting arXiv in October alone and ever-growing GPU budgets, a lot of people see this as the end for AI research outside of frontier labs.&#32;
+>
+> We disagree.
+>
+> It can be tempting to believe there are only a few fundamental problems left, and that pursuing them outside frontier labs is futile. Some draw on the interstellar paradox: a spacecraft launched today might well be overtaken by one launched years from now. So why bother ever launching one?
+>
+> Well if we are going to make analogies with the night sky, as @hardmaru reminded our audience at NeurIPS, there are countless stars in the universe, and much of the beauty of research lies in deciding which ones to pursue. In 2026, that gave us Recursive Language Models, scaling laws for looped LLMs, Meta-Harness, limits of CoT controllability, Base Models Can Reason, Finetuning with Sampling, and much more!
+>
+> We put together 100 papers across 10 areas of AI, informed by alphaXiv readership volume, conversations with researchers, and just our own favorites.
+>
+> For those new to AI research, we hope this serves as a starting point for finding problems worth spending time on.
+>
+> https://t.co/klV7gLUuvI
+
+**Links** · <https://t.co/klV7gLUuvI> · <https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZktI8aaEAAYp5Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZktI8aaEAAYp5Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZktI8aaEAAYp5Q?format=jpg&amp;name=orig>)
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
