@@ -294720,6 +294720,42 @@
 
 [Original image](<https://pbs.twimg.com/media/HZvnWkbXMAAZGy4?format=png&amp;name=orig>)
 
+## [@matthuang · 2026-12-17T19:31:08+00:00](<https://x.com/i/status/2133646195335872515>)
+
+<!-- radar-post {"author":{"handle":"matthuang","id":"44322763","name":"Matt Huang"},"kind":"repost","post_id":"2133646195335872515","post_url":"https://x.com/i/status/2133646195335872515","posted_at":"2026-12-17T19:31:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"brendan_j_ryan","id":"779042629","name":"Brendan Ryan"},"kind":"original","links":["https://t.co/gydkxL8PdI"],"media":[{"duration":38.872,"format":"video/mp4","height":1350,"id":"2133641475132952576","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4","width":1080}],"post_id":"2133641583207543184","post_url":"https://x.com/i/status/2133641583207543184","posted_at":"2026-12-17T19:12:49+00:00"},"quotes":"https://x.com/i/status/2133641583207543184","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> From @patrickc on agentic commerce and Tempo/MPP:
+>
+> "Agentic commerce in the sense that you're talking about it is actually, I think, a boring thing to predict, just because we know the answer. It's definitely going to happen.
+>
+> I think the more interesting thing to predict is agentic commerce in the sense of agents acting with some autonomy. Like you buying the, you know, whatever, a new lamp — your agent will definitely help you with that. But there's also a question of, well, to what degree will your agent decide, when you ask a question — you know, you're researching where to go on vacation — will it ever buy data of its own volition, and maybe not even tell you, in order to provide you with a better answer? And how &#91;do] we think about that? Will it ever surprise you by just, you know, "I came up with an idea that I think would improve your life, and I went and spent $50 on it, and here's the result."
+>
+> And, you know, those are kind of personal life examples. There's also business parallels to this. Like today — well, depends a little on how you define it — but very little spend at Stripe in a corporate sense is autonomously initiated by agents. But probably there will be in the not overly distant future. And what's that medium-term equilibrium in terms of the decision authority of agents, and what exactly gets supervised in each instance by humans?
+>
+> And we launched a blockchain in partnership with Paradigm this year called Tempo, which is designed to be the world's highest-throughput blockchain, with dedicated support for stablecoins, which &#91;we] are obviously big believers in. And Tempo has been doing really well over the last couple of months. One of the use cases for Tempo is machine-to-machine transactions where there is not a human involved.
+>
+> And that I actually feel quite — again, the kind of human-initiated agentic commerce, easy to predict. The machine agentic commerce feels much more, much, much fuzzier to me. And it reminds me of just early internet stuff, where a lot of the use cases today are tinkering. But there's clearly something there."
+
+**Quote** · <https://x.com/i/status/2133641583207543184>
+
+**Reposted by** @danrobinson · repost time unknown
+
+### [@brendan_j_ryan · 2026-12-17T19:12:49+00:00](<https://x.com/i/status/2133641583207543184>) · Quoted by [@matthuang](<https://x.com/i/status/2133646195335872515>)
+
+<!-- radar-text quote_post.text -->
+> &amp;gt; “The machine agentic commerce feels much more, fuzzier to me. And it reminds me of just early internet stuff, where a lot of the use cases today are tinkering. But there's clearly something there.”
+>
+> Machine payments!! https://t.co/gydkxL8PdI
+
+**Links** · <https://t.co/gydkxL8PdI>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg>)](<https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
