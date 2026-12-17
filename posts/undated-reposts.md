@@ -284464,6 +284464,72 @@
 
 [Video](<https://video.twimg.com/tweet_video/HZmE97nWAAAXKyP.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZmE97nWAAAXKyP.jpg>)
 
+## [@PavloMolchanov · 2026-12-15T16:58:37+00:00](<https://x.com/i/status/2132883034290745518>)
+
+<!-- radar-post {"author":{"handle":"PavloMolchanov","id":"2368348172","name":"Pavlo Molchanov @ NVIDIA 💙 🇺🇦"},"kind":"repost","post_id":"2132883034290745518","post_url":"https://x.com/i/status/2132883034290745518","posted_at":"2026-12-15T16:58:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132245429672927303","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Great summary even before we officially announced the work! Community is amazing.
+
+**Quote** · <https://x.com/i/status/2132245429672927303> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+## [@SamJWasserman · 2026-12-15T17:00:02+00:00](<https://x.com/i/status/2132883392769491448>)
+
+<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","media":[{"duration":6.5,"format":"video/mp4","height":1080,"id":"2132634709981270016","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132634709981270016/img/KEJ9gLS0P7WrVfM8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4","width":1920},{"duration":6.5,"format":"video/mp4","height":1080,"id":"2132634709981270016","thumbnail_url":"https://pbs.twimg.com/media/HZmYL3lasAAmPEx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4","width":1920}],"post_id":"2132883392769491448","post_url":"https://x.com/i/status/2132883392769491448","posted_at":"2026-12-15T17:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Big Announcement!
+>
+> I've officially joined @VeniceAI full time as Executive Producer, building out our new Artists Division alongside the legend @lorenzofrankel. Together, we're on a mission to usher in a new golden age of storytelling.
+>
+> I've long admired Venice for their unwavering commitment to artistic freedom. Of all the companies I'd met with, Venice was the only one that fully shared my vision for the future of filmmaking AND was willing to take the risks necessary to get there. I believe that during a moment of disruption like this, the absolute last thing you should do is follow the playbook of the very industry being disrupted. We have a very small window of time to shape what comes next. To take big swings, bet on artists and trust that audiences are hungry for something fresh, original and unexpected.
+>
+> Our philosophy is simple… Find the most talented, innovative artists in the world. Champion them. Give them the resources and creative freedom to bring their visions to life. Great films will follow. For me, this is the perfect convergence of my lifelong love of storytelling, my entire career in filmmaking, my obsession with AI and tech, and this incredibly unique moment in time. Some things just feel meant to be.
+>
+> Thank you to @ErikVoorhees, @jesseproudman, @austinvirts, Lorenzo and the entire Venice team for believing in me and sharing this vision. Couldn't be more excited to build this next chapter together.
+>
+> I don't say this lightly… This is my dream job. More to come soon. Let's Go!
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132634709981270016/img/KEJ9gLS0P7WrVfM8.jpg>)](<https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132634709981270016/img/KEJ9gLS0P7WrVfM8.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/media/HZmYL3lasAAmPEx?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132634709981270016/vid/avc1/1920x1080/d6esNRoI8pB3YnrH.mp4>) · [Cover](<https://pbs.twimg.com/media/HZmYL3lasAAmPEx.jpg>)
+
+## [@SamJWasserman · 2026-12-15T17:12:48+00:00](<https://x.com/i/status/2132886606516506681>)
+
+<!-- radar-post {"author":{"handle":"SamJWasserman","id":"1944528500565905408","name":"Sam Wasserman"},"kind":"repost","post_id":"2132886606516506681","post_url":"https://x.com/i/status/2132886606516506681","posted_at":"2026-12-15T17:12:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lorenzofrankel","id":"1670849086562398208","name":"Lorenzo"},"kind":"original","post_id":"2132883902217802035","post_url":"https://x.com/i/status/2132883902217802035","posted_at":"2026-12-15T17:02:04+00:00"},"quotes":"https://x.com/i/status/2132883902217802035","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Have had the best time so far working with Lorenzo and the team at Venice. 2027 will be an incredible year for all, we are only bound by our drive and imagination... lets push both together.
+
+**Quote** · <https://x.com/i/status/2132883902217802035>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+### [@lorenzofrankel · 2026-12-15T17:02:04+00:00](<https://x.com/i/status/2132883902217802035>) · Quoted by [@SamJWasserman](<https://x.com/i/status/2132886606516506681>)
+
+<!-- radar-text quote_post.text -->
+> Beyond STOKED to welcome @SamJWasserman to Venice as Executive Producer, joining me to build and scale our new Artists Division.
+>
+> So why are we calling it "Artists Division" and not "Venice Originals" or "Venice Studios" etc.?
+>
+> The answer is quite simple: this new era for cinema is not about a company, but about YOU.&#32;
+>
+> We are here to be your platform for unrestricted creative freedom and help bring your visions to life.
+>
+> A true artist with deep filmmaking experience, Sam is exactly who we needed to help us build this. With the Venice Artists Division, he and I are going all in on creating a brand-new, AI-native filmmaking ecosystem with artists at the center.
+>
+> What you've all seen these past months at Venice is just the beginning. We have way more in store.
+
 ## [@ivanfioravanti · 2026-12-15T17:20:01+00:00](<https://x.com/i/status/2132888421504802932>)
 
 <!-- radar-post {"author":{"handle":"ivanfioravanti","id":"43874767","name":"Ivan Fioravanti"},"kind":"repost","links":["https://developers.openai.com/showcase/vesper-house","https://t.co/Tf9xbeFDgT"],"media":[{"duration":58,"format":"video/mp4","height":1080,"id":"2132888071645364225","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888071645364225/img/RHat9uW_TUgKQtGE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888071645364225/vid/avc1/1920x1080/0WxEcaWf4c73MCh5.mp4","width":1920},{"duration":50,"format":"video/mp4","height":720,"id":"2132888352638599168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132888352638599168/img/bTUQnOkwIw3_GoBS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132888352638599168/vid/avc1/1280x720/C0I9IeLWTK3dqD7-.mp4","width":1280}],"post_id":"2132888421504802932","post_url":"https://x.com/i/status/2132888421504802932","posted_at":"2026-12-15T17:20:01+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -284690,6 +284756,32 @@
 > Ahead of the Christmas Season this is an important step toward durable peace and reconciliation for all Venezuelans.&#32;&#32;
 >
 > We remain committed to Venezuela’s stabilization, economic recovery, and democratic transition.
+
+## [@NVIDIAAI · 2026-12-15T18:30:14+00:00](<https://x.com/i/status/2132906093114478830>)
+
+<!-- radar-post {"author":{"handle":"NVIDIAAI","id":"740238495952736256","name":"NVIDIA AI"},"kind":"repost","post_id":"2132906093114478830","post_url":"https://x.com/i/status/2132906093114478830","posted_at":"2026-12-15T18:30:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenRouter","id":"1681349314797240320","name":"OpenRouter"},"kind":"original","links":["https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b","https://t.co/01jG3Fz8NZ","https://t.co/m9dn7Av5lO"],"media":[{"height":2560,"id":"2132853377117638656","type":"photo","url":"https://pbs.twimg.com/media/HZlq2J0W0AAa1W2.jpg","width":2560}],"post_id":"2132853510706213022","post_url":"https://x.com/i/status/2132853510706213022","posted_at":"2026-12-15T15:01:18+00:00"},"quotes":"https://x.com/i/status/2132853510706213022","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Thank you to everyone building with Nemotron! 💚
+
+**Quote** · <https://x.com/i/status/2132853510706213022>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+### [@OpenRouter · 2026-12-15T15:01:18+00:00](<https://x.com/i/status/2132853510706213022>) · Quoted by [@NVIDIAAI](<https://x.com/i/status/2132906093114478830>)
+
+<!-- radar-text quote_post.text -->
+> Across paid and free tokens, NVIDIA models continue to lead in American open-weight on OpenRouter as competitors like Amazon's Ergo emerge.
+>
+> Try an NVIDIA model today: https://t.co/m9dn7Av5lO https://t.co/01jG3Fz8NZ
+
+**Links** · <https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b> · <https://t.co/01jG3Fz8NZ> · <https://t.co/m9dn7Av5lO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZlq2J0W0AAa1W2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZlq2J0W0AAa1W2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZlq2J0W0AAa1W2?format=jpg&amp;name=orig>)
 
 ## [@morluto · 2026-12-15T18:33:19+00:00](<https://x.com/i/status/2132906867282346313>)
 
@@ -285016,6 +285108,65 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZm0f74WMAAjYXH?format=jpg&amp;name=orig>)
+
+## [@PavloMolchanov · 2026-12-15T20:22:41+00:00](<https://x.com/i/status/2132934389621535228>)
+
+<!-- radar-post {"author":{"handle":"PavloMolchanov","id":"2368348172","name":"Pavlo Molchanov @ NVIDIA 💙 🇺🇦"},"kind":"repost","links":["http://local.ai","https://catalog.ngc.nvidia.com/orgs/nim/nvidia/containers/nemotron-3.5-decision-8b","https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/","https://github.com/NVIDIA/model-distillation-finetuning-recipes","https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4","https://t.co/TgTDQcSnip","https://t.co/TyErZ7kbRn","https://t.co/UDDOxG1sZd","https://t.co/mm2JvpjxHf","https://t.co/wpHNXrRWuT"],"media":[{"duration":56,"format":"video/mp4","height":676,"id":"2132932460279439360","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132932460279439360/img/d653x-jXtDA14yWM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132932460279439360/vid/avc1/1200x676/rnfrvEc7tUt5IEBf.mp4","width":1200}],"post_id":"2132934389621535228","post_url":"https://x.com/i/status/2132934389621535228","posted_at":"2026-12-15T20:22:41+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 🚀 Nemotron 3.5 Decision - NVIDIA's first decision model. Open US model, 8B, one forward pass: no generated text, a probability per option, ~18 ms.
+>
+> Agents make dozens of choices per task: which tool, is it safe, escalate? LLMs write a paragraph for each. Decision just decides. Many details in the post.
+>
+> 🟢 Lowest latency of any 5-10B model on the Decision Index (Hugging Face)
+> 🟢 On the speed-accuracy frontier of EXO Labs' https://t.co/mm2JvpjxHf benchmark on DGX Spark
+> 🟢 Two modes - one read of the context for all questions, or one per question for accuracy
+> 🟢 Probabilities, not text - send low-confidence calls to a bigger model or a human
+> 🟢 Based on Nemotron-Labs-Diffusion (NLD), our diffusion LLM - every answer slot is filled at once, under a custom attention mask
+> 🟢 🇺🇸 Open weights (NVFP4, BF16), fine-tuning recipes, NIM, vLLM and SGLang
+>
+> 📰 Blog: https://t.co/TgTDQcSnip
+> 🤗 HF: https://t.co/UDDOxG1sZd
+> 🛠️ Recipes: https://t.co/wpHNXrRWuT
+> 📦 NIM: https://t.co/TyErZ7kbRn
+>
+> Details below 👇
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <http://local.ai> · <https://catalog.ngc.nvidia.com/orgs/nim/nvidia/containers/nemotron-3.5-decision-8b> · <https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/> · <https://github.com/NVIDIA/model-distillation-finetuning-recipes> · <https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4> · <https://t.co/TgTDQcSnip> · <https://t.co/TyErZ7kbRn> · <https://t.co/UDDOxG1sZd> · <https://t.co/mm2JvpjxHf> · <https://t.co/wpHNXrRWuT>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132932460279439360/img/d653x-jXtDA14yWM.jpg>)](<https://video.twimg.com/amplify_video/2132932460279439360/vid/avc1/1200x676/rnfrvEc7tUt5IEBf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132932460279439360/vid/avc1/1200x676/rnfrvEc7tUt5IEBf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132932460279439360/img/d653x-jXtDA14yWM.jpg>)
+
+## [@PavloMolchanov · 2026-12-15T20:22:41+00:00](<https://x.com/i/status/2132934391316062607>)
+
+<!-- radar-post {"author":{"handle":"PavloMolchanov","id":"2368348172","name":"Pavlo Molchanov @ NVIDIA 💙 🇺🇦"},"kind":"repost","media":[{"height":900,"id":"2132932738357559296","type":"photo","url":"https://pbs.twimg.com/media/HZmzBleagAAPziZ.jpg","width":1600}],"post_id":"2132934391316062607","post_url":"https://x.com/i/status/2132934391316062607","posted_at":"2026-12-15T20:22:41+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132934389621535228","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 2/ Why this matters ⁉️
+>
+> 📈 Decision models already reached over 20% of all requests on OpenRouter, from mid-September to late October 2026. Agents ask small questions at every step - which tool, is it safe, is it done - and most are choices from a short, known list.
+>
+> To choose you don't need to write - you need a probability per option. You give Nemotron Decision:
+> 🔸 State - your context: a ticket, a document, a tool call, a reasoning trace. Text or JSON
+> 🔸 Questions - as many as you need
+> 🔸 Options - a list, yes / no, or a score on a rubric
+>
+> You get a probability for every option - no text to parse, easy to threshold. The options live in the prompt, so one model covers many decisions without a task-specific head.
+
+**Reply to** · <https://x.com/i/status/2132934389621535228> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmzBleagAAPziZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmzBleagAAPziZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmzBleagAAPziZ?format=jpg&amp;name=orig>)
 
 ## [@RatOrthodox · 2026-12-15T20:33:58+00:00](<https://x.com/i/status/2132937230910169443>)
 
@@ -286822,6 +286973,70 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@ViC305 · 2026-12-16T10:55:00+00:00](<https://x.com/i/status/2133153915726172171>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":14,"format":"video/mp4","height":1350,"id":"2133099023326445568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133099023326445568/img/OY20j8XCdlHwoYcQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133099023326445568/vid/avc1/1080x1350/VNeHQJzcWdF7PlnT.mp4","width":1080}],"post_id":"2133153915726172171","post_url":"https://x.com/i/status/2133153915726172171","posted_at":"2026-12-16T10:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I went looking for 211 BILLION missing parameters in DeepSeek Flash 1214. 🐋
+>
+> Artificial Analysis says 552B.
+> Hugging Face says 763B.
+>
+> Who's right?
+>
+> Both.
+>
+> While my SAGE-EXL3 quant was cooking, I checked all 48 weight files.
+>
+> 551.9B → Backbone
+> 196.6B → Engram lookup tables
+> 14.2B → MTP draft model
+> 0.5B → Vision + adapter
+>
+> Total → 763.2B parameters.
+>
+> Here's where things get interesting…
+>
+> Those two Engram lookup tables alone occupy 202.8 GB at their original precision, including scales.
+>
+> My DGX Spark has 128 GB of unified memory.
+>
+> And I haven't even gotten to the backbone yet. 👨🏻‍🍳
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133099023326445568/img/OY20j8XCdlHwoYcQ.jpg>)](<https://video.twimg.com/amplify_video/2133099023326445568/vid/avc1/1080x1350/VNeHQJzcWdF7PlnT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133099023326445568/vid/avc1/1080x1350/VNeHQJzcWdF7PlnT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133099023326445568/img/OY20j8XCdlHwoYcQ.jpg>)
+
+## [@yb2698 · 2026-12-16T10:58:11+00:00](<https://x.com/i/status/2133154716951420958>)
+
+<!-- radar-post {"author":{"handle":"yb2698","id":"1551513431915864066","name":"younes"},"kind":"repost","links":["https://huggingface.co/spaces/harness-hub/harness-leaderboard","https://t.co/wzs2arAc9p"],"media":[{"duration":12,"format":"video/mp4","height":1080,"id":"2133151847817031680","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133151847817031680/img/FEkch-vSV39kPBrc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133151847817031680/vid/avc1/1080x1080/jM3A8xI7l709umCL.mp4","width":1080}],"post_id":"2133154716951420958","post_url":"https://x.com/i/status/2133154716951420958","posted_at":"2026-12-16T10:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Which harness is your favorite coding harness?&#32;
+>
+> Releasing to the community the @huggingface Harness Arena! ⚔️&#32;
+>
+> You are allowed one vote per day, all harnesses that are categorized in the Harness Lens are welcome!&#32;
+>
+> Most popular ones that are not yet in the leaderboard will be considered to be evaluated 🔥&#32;
+>
+>  https://t.co/wzs2arAc9p
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/spaces/harness-hub/harness-leaderboard> · <https://t.co/wzs2arAc9p>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133151847817031680/img/FEkch-vSV39kPBrc.jpg>)](<https://video.twimg.com/amplify_video/2133151847817031680/vid/avc1/1080x1080/jM3A8xI7l709umCL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133151847817031680/vid/avc1/1080x1080/jM3A8xI7l709umCL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133151847817031680/img/FEkch-vSV39kPBrc.jpg>)
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -286975,6 +287190,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrKjS8XoAAR5jd?format=jpg&amp;name=orig>)
 
+## [@yeahfortommy · 2026-12-16T16:59:18+00:00](<https://x.com/i/status/2133245593837568080>)
+
+<!-- radar-post {"author":{"handle":"yeahfortommy","id":"1730304397500956672","name":"Tommy"},"kind":"repost","post_id":"2133245593837568080","post_url":"https://x.com/i/status/2133245593837568080","posted_at":"2026-12-16T16:59:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133245112713109840","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Long awaited. Use your Hermes Agent for anything &amp;amp; everything from ANYWHERE&#32;
+>
+> Hermes Agent for mobile on all app stores :-)
+
+**Quote** · <https://x.com/i/status/2133245112713109840> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
 ## [@MrinankSharma · 2026-12-16T17:02:26+00:00](<https://x.com/i/status/2133246386179097063>)
 
 <!-- radar-post {"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"repost","media":[{"height":984,"id":"2133245596773298176","type":"photo","url":"https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png","width":1680}],"post_id":"2133246386179097063","post_url":"https://x.com/i/status/2133246386179097063","posted_at":"2026-12-16T17:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -286993,6 +287221,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZrPkV5WsAAy8Lm?format=png&amp;name=orig>)
+
+## [@NVIDIARTXSpark · 2026-12-16T17:29:37+00:00](<https://x.com/i/status/2133253226602618968>)
+
+<!-- radar-post {"author":{"handle":"NVIDIARTXSpark","id":"1853898859455348736","name":"NVIDIA RTX Spark"},"kind":"repost","post_id":"2133253226602618968","post_url":"https://x.com/i/status/2133253226602618968","posted_at":"2026-12-16T17:29:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133245112713109840","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> First 1.0.0, now mobile. Big week, @NousResearch! 👏
+
+**Quote** · <https://x.com/i/status/2133245112713109840> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+## [@NeoAIForecast · 2026-12-16T17:36:17+00:00](<https://x.com/i/status/2133254902688457209>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","post_id":"2133254902688457209","post_url":"https://x.com/i/status/2133254902688457209","posted_at":"2026-12-16T17:36:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133245112713109840","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> It’s time!
+>
+> Taking your agents on the go has never been easier!
+
+**Quote** · <https://x.com/i/status/2133245112713109840> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
 
 ## [@Jack_W_Lindsey · 2026-12-16T18:37:03+00:00](<https://x.com/i/status/2133270194822983852>)
 
