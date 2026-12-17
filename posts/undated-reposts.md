@@ -290764,6 +290764,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZscuskasAEI7-o?format=jpg&amp;name=orig>)
 
+## [@Kenntnis22 · 2026-12-16T22:51:09+00:00](<https://x.com/i/status/2133334141840003462>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-16T22:51:09.000Z","id":"2133327707886800896","modified_at":"2026-12-16T23:13:19.000Z","title":"特朗普以后，美国还能回到过去吗❓"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/TbfHnTN8ts","https://x.com/i/article/2133327707886800896"],"post_id":"2133334141840003462","post_url":"https://x.com/i/status/2133334141840003462","posted_at":"2026-12-16T22:51:09+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/TbfHnTN8ts
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/TbfHnTN8ts> · <https://x.com/i/article/2133327707886800896>
+
+**Article** · 特朗普以后，美国还能回到过去吗❓
+
+<!-- radar-text article.preview_text -->
+> 后特朗普时代美国外交政策走向研判
+>
+> 内容提要
+
 ## [@HumanHarlan · 2026-12-16T22:54:09+00:00](<https://x.com/i/status/2133334898249539628>)
 
 <!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2133334898249539628","post_url":"https://x.com/i/status/2133334898249539628","posted_at":"2026-12-16T22:54:09+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -291435,6 +291453,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=orig>)
+
+## [@Kenntnis22 · 2026-12-17T05:00:00+00:00](<https://x.com/i/status/2133426964731994600>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2133426964731994600","post_url":"https://x.com/i/status/2133426964731994600","posted_at":"2026-12-17T05:00:00+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133334141840003462","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 美国民众原则上支持国际参与，但对成本高度敏感。
+>
+> 民意常被用来证明美国正在走向孤立主义，这一说法与调查数据不符。里根研究所2026年11月的调查显示，73%的受访者认为美国留在北约是重要的，只有26%主张减少在欧洲的驻军。
+>
+> 芝加哥全球事务委员会的调查也表明，近六成美国人支持美国积极参与世界事务，这一比例五十年来相当稳定。还有研究发现，平均80%的精英受访者低估了公众对国际主义政策的支持。
+>
+> 但是，一旦外交政策影响日常生活，民众的态度就会明显变化。中期选举出口民调显示，63%的选民认为对伊朗动武是错误决定；另有选前调查显示，81%的美国人认为这场战争推高了生活成本。在预算取舍上，72%的受访者主张增加医疗支出，主张增加国防支出的只有24%。
+>
+> 卡内基国际和平基金会的斯蒂芬·韦特海姆（Stephen Wertheim）从历史角度解释了这种反差。在他看来，冷战后美国的全球主导地位建立在一项国内政治默契之上：只要民众几乎感受不到负担，美国就可以继续主导世界。如今威胁上升，负担加重，“美国首要地位所要求的，与美国公民愿意提供的，二者之间已经裂开一道鸿沟”。他还强调，特朗普的执政只是原因之一，并非必要原因；即使没有特朗普，美国也会重新考虑自身的国际角色。
+
+**Quote** · <https://x.com/i/status/2133334141840003462> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
 
 ## [@ONagel33303 · 2026-12-17T05:13:27+00:00](<https://x.com/i/status/2133430350735147016>)
 
