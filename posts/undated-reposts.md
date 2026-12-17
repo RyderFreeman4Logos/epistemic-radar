@@ -289997,12 +289997,12 @@
 
 ## [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287422196945347>)
 
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Because of my past work on safety at OpenAI, in November I was compelled to give a sworn statement as part of a lawsuit against OpenAI and other US and foreign leading AI companies by four US state Attorneys General.   Today, my statement goes public and includes information I wasn’t able to share earlier. See the link to the full statement and a small number of the excerpts below:
 
-**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
+**Reposted by** @matthewktromp, @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287432099660269>)
 
