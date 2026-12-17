@@ -4196,7 +4196,7 @@
 
 ## [@labenz · 2023-01-07T14:49:09+00:00](<https://x.com/i/status/1611736703219245056>)
 
-<!-- radar-post {"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"repost","post_id":"1611736703219245056","post_url":"https://x.com/i/status/1611736703219245056","posted_at":"2023-01-07T14:49:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"reply","links":["https://t.co/L0co1SZIHb"],"media":[{"height":299,"id":"1611736260564975617","type":"photo","url":"https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt.png","width":627}],"post_id":"1611736453511356416","post_url":"https://x.com/i/status/1611736453511356416","posted_at":"2023-01-07T14:48:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1611735974844764165"},"reply_to":"https://x.com/i/status/1611736453511356416","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+<!-- radar-post {"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"repost","post_id":"1611736703219245056","post_url":"https://x.com/i/status/1611736703219245056","posted_at":"2023-01-07T14:49:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"reply","links":["https://t.co/L0co1SZIHb"],"media":[{"height":299,"id":"1611736260564975617","type":"photo","url":"https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt.png","width":627}],"post_id":"1611736453511356416","post_url":"https://x.com/i/status/1611736453511356416","posted_at":"2023-01-07T14:48:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"reply","links":["https://t.co/xQdzeDqjyN"],"media":[{"height":301,"id":"1611735529837547520","type":"photo","url":"https://pbs.twimg.com/media/Fl4I7M_X0AAM3Sj.png","width":483}],"post_id":"1611735974844764165","post_url":"https://x.com/i/status/1611735974844764165","posted_at":"2023-01-07T14:46:15+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1611735424531136512"},"reply_to":"https://x.com/i/status/1611735974844764165"},"reply_to":"https://x.com/i/status/1611736453511356416","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > My biggest recommendation to everyone - including those who've been in AI for years, is to *spend some real time with ChatGPT*
@@ -4216,7 +4216,7 @@
 >
 > I don't know where he's getting this, but I tried it, fully expecting an acceptable answer, and I got one. https://t.co/L0co1SZIHb
 
-**Reply to** · <https://x.com/i/status/1611735974844764165> · link only
+**Reply to** · <https://x.com/i/status/1611735974844764165>
 
 **Links** · <https://t.co/L0co1SZIHb>
 
@@ -4225,6 +4225,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt.png>)
 
 [Original image](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt?format=png&amp;name=orig>)
+
+#### [@labenz · 2023-01-07T14:46:15+00:00](<https://x.com/i/status/1611735974844764165>) · Reply context for [@labenz](<https://x.com/i/status/1611736453511356416>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> OK, but … did you try this with ChatGPT?&#32;&#32;
+>
+> I did, and it had no problem explaining this to me.  I encourage any doubters to try it for themselves, with any phrasing you like. https://t.co/xQdzeDqjyN
+
+**Reply to** · <https://x.com/i/status/1611735424531136512> · link only
+
+**Links** · <https://t.co/xQdzeDqjyN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Fl4I7M_X0AAM3Sj?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Fl4I7M_X0AAM3Sj.png>)
+
+[Original image](<https://pbs.twimg.com/media/Fl4I7M_X0AAM3Sj?format=png&amp;name=orig>)
 
 ## [@Ukraine · 2023-01-14T19:49:18+00:00](<https://x.com/i/status/1614348954472448000>)
 
@@ -226382,7 +226399,7 @@
 
 ## [@slessans · 2026-11-25T17:20:01+00:00](<https://x.com/i/status/2125640662586642518>)
 
-<!-- radar-post {"author":{"handle":"slessans","id":"140661732","name":"Scott Cory"},"kind":"repost","post_id":"2125640662586642518","post_url":"https://x.com/i/status/2125640662586642518","posted_at":"2026-11-25T17:20:01+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"slessans","id":"140661732","name":"Scott Lessans"},"kind":"repost","post_id":"2125640662586642518","post_url":"https://x.com/i/status/2125640662586642518","posted_at":"2026-11-25T17:20:01+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > prediction: there is going to be increasing amounts of cope from roboticists over the next 6 months as the field grapples with the fact that general purpose foundation models will eat robotics too, but by end of next year it will be impossible to deny
