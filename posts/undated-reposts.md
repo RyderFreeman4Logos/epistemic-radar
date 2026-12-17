@@ -293896,6 +293896,35 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@SimonLermenAI · 2026-12-17T10:26:18+00:00](<https://x.com/i/status/2133509083760050189>)
+
+<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","media":[{"height":578,"id":"2133506515340242944","type":"photo","url":"https://pbs.twimg.com/media/HZu83zTWMAAj47Z.png","width":1596},{"height":470,"id":"2133506556863868928","type":"photo","url":"https://pbs.twimg.com/media/HZu86N_WcAATjAr.png","width":1342},{"height":374,"id":"2133506629865734144","type":"photo","url":"https://pbs.twimg.com/media/HZu8-d8WgAASkLQ.jpg","width":1502}],"post_id":"2133509083760050189","post_url":"https://x.com/i/status/2133509083760050189","posted_at":"2026-12-17T10:26:18+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> I'm probably one of the premier researchers  in the world on the topic of AI-powered surveillance. Last year, I worked on a project on AI being used to de-anonymize people online, this year we ran a human study on AI dossiers that beat human investigators. Two years ago, I helped run a human study on AI profiling being used for spear phishing. My research was cited in the Anthropic vs DoW mass-surveillance conflict earlier this year.
+>
+> According to the people who discovered yesterday that they really care about P(Orwell), I must therefore oppose all regulation on frontier AI and must be in favour of accelerating AI even at the risk of human extinction to avert P(Orwell).&#32;
+>
+> The only problem is that this makes no sense whatsoever. Unchecked explosive AI development by delusional AI corporations is the biggest threat towards Orwell (and human extinction). No, running Qwen-7B on your home GPU won't protect you.
+>
+> papers in next tweet.
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZu83zTWMAAj47Z?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZu83zTWMAAj47Z.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZu83zTWMAAj47Z?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZu86N_WcAATjAr?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZu86N_WcAATjAr.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZu86N_WcAATjAr?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZu8-d8WgAASkLQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZu8-d8WgAASkLQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZu8-d8WgAASkLQ?format=jpg&amp;name=orig>)
+
 ## [@kingluffywang · 2026-12-17T11:09:23+00:00](<https://x.com/i/status/2133519925419389388>)
 
 <!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2133519925419389388","post_url":"https://x.com/i/status/2133519925419389388","posted_at":"2026-12-17T11:09:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"quote","links":["https://t.co/tpVI8KrYE4","https://x.com/garrytan/status/2133008288535216335?s=20"],"post_id":"2133231621851525444","post_url":"https://x.com/i/status/2133231621851525444","posted_at":"2026-12-16T16:03:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133008288535216335"},"quotes":"https://x.com/i/status/2133231621851525444","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294177,6 +294206,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133562916460974080/vid/avc1/1920x1080/h2gRCgxTFZjkOttI.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133562916460974080/img/iCqti3gGP3bPjk3P.jpg>)
 
+## [@Actuallykeltan · 2026-12-17T14:11:17+00:00](<https://x.com/i/status/2133565699390099691>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/awOQpsfOeG"],"media":[{"height":717,"id":"2133565690926010368","type":"photo","url":"https://pbs.twimg.com/media/HZvysRibEAA0Ami.jpg","width":1200}],"post_id":"2133565699390099691","post_url":"https://x.com/i/status/2133565699390099691","posted_at":"2026-12-17T14:11:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133496427452174806","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> It appears Elliot got his first lab employee note https://t.co/awOQpsfOeG
+
+**Quote** · <https://x.com/i/status/2133496427452174806> · shown elsewhere
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/awOQpsfOeG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvysRibEAA0Ami?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvysRibEAA0Ami.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZvysRibEAA0Ami?format=jpg&amp;name=orig>)
+
 ## [@xuwu · 2026-12-17T14:13:12+00:00](<https://x.com/i/status/2133566181625974811>)
 
 <!-- radar-post {"author":{"handle":"xuwu","id":"26458464","name":"Wu Xu"},"kind":"repost","post_id":"2133566181625974811","post_url":"https://x.com/i/status/2133566181625974811","posted_at":"2026-12-17T14:13:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"markgurman","id":"15958614","name":"Mark Gurman"},"kind":"original","links":["https://t.co/hc8i2WPUqn","https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA"],"media":[{"alt_text":"Card: Vision Pro Is Disappearing From Apple Stores. Pickup orders pulled at 99% of US stores. New online orders won't arrive until February.","height":1350,"id":"2133261545278767104","type":"photo","url":"https://pbs.twimg.com/media/HZreEqtXgAALA_m.jpg","width":1080}],"post_id":"2133261548348977530","post_url":"https://x.com/i/status/2133261548348977530","posted_at":"2026-12-16T18:02:41+00:00"},"quotes":"https://x.com/i/status/2133261548348977530","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294366,6 +294414,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=orig>)
+
+## [@donnydonny · 2026-12-17T15:42:21+00:00](<https://x.com/i/status/2133588619898286128>)
+
+<!-- radar-post {"author":{"handle":"donnydonny","id":"15041281","name":"Donald Shaw"},"kind":"repost","links":["https://t.co/YbcJxC3Rek"],"media":[{"height":938,"id":"2133587498722861056","type":"photo","url":"https://pbs.twimg.com/media/HZwGhp6XIAA_JKh.png","width":2620}],"post_id":"2133588619898286128","post_url":"https://x.com/i/status/2133588619898286128","posted_at":"2026-12-17T15:42:21+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> In May, the Congressional Progressive Caucus adopted an official position to oppose FISA warrantless surveillance extensions “of any length” without significant reforms.
+>
+> Last night, 59 CPC members voted to extend it without a warrant requirement. Just 33 voted against. https://t.co/YbcJxC3Rek
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/YbcJxC3Rek>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwGhp6XIAA_JKh?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZwGhp6XIAA_JKh.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZwGhp6XIAA_JKh?format=png&amp;name=orig>)
 
 ## [@ApolloResearch · 2026-12-17T16:00:01+00:00](<https://x.com/i/status/2133593065176609201>)
 
@@ -294569,27 +294636,6 @@
 **Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
 
 **Reposted by** @mr_r0b0t · repost time unknown
-
-## [@AnthropicAI · 2026-12-17T17:21:04+00:00](<https://x.com/i/status/2133613460378243115>)
-
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/Yfx1KLsmJ2","https://www.anthropic.com/conjectures"],"media":[{"duration":19.7,"format":"video/mp4","height":1080,"id":"2133612376008114176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4","width":1920}],"post_id":"2133613460378243115","post_url":"https://x.com/i/status/2133613460378243115","posted_at":"2026-12-17T17:21:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
-
-<!-- radar-text text -->
-> We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.
->
-> We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.
->
-> https://t.co/Yfx1KLsmJ2
-
-**Reposted by** @suwakopro · repost time unknown
-
-**Links** · <https://t.co/Yfx1KLsmJ2> · <https://www.anthropic.com/conjectures>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)
 
 ## [@WildKratts722 · 2026-12-17T17:27:02+00:00](<https://x.com/i/status/2133614962010366306>)
 
