@@ -273746,7 +273746,7 @@
 
 ## [@davidmanheim · 2026-12-10T19:06:08+00:00](<https://x.com/i/status/2131103185955594403>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2131103185955594403","post_url":"https://x.com/i/status/2131103185955594403","posted_at":"2026-12-10T19:06:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097023014697091552","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2131103185955594403","post_url":"https://x.com/i/status/2131103185955594403","posted_at":"2026-12-10T19:06:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097023014697091552","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > "Obviously I was right all along, and changing my mind is because the facts changed, unpredictably. No one who got to the conclusion that AI was going to be dangerous before me should be trusted."
@@ -293824,6 +293824,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=orig>)
 
+## [@mindmoon_108 · 2026-12-17T10:06:10+00:00](<https://x.com/i/status/2133504015258575251>)
+
+<!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133504015258575251","post_url":"https://x.com/i/status/2133504015258575251","posted_at":"2026-12-17T10:06:10+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> 메모리 회사 주가하락 요인에는 빅테크의 Capex 축소 전망도 있지만 중국 메모리 업체들 CXMT,YMTC가 엄청난 증설로 메모리를 쏟아내 가격이 폭락할거라는 전망. 다운 사이클을 맞아 과거처럼 치킨 게임할거라는 공포가 있다.
+>
+> 그러나 범용 디램,낸드 가격은 공급을 늘릴 수 있다고 생각하나 처음부터 고객과 설계부터 검증까지 같이 한 eSSD,HBM을 비롯해 cHBM,HBF,CXL,3D stacked DRAM등 제품은 대체하기 쉽지 않다 생각한다.
+>
+> 고객사의 시스템 아키텍처에 맞춰 설계 단계부터 성능 최적화, 신뢰성 검증까지 함께 진행한 제품을 단순히 가격이 저렴하다는 이유로 다른 업체 제품으로 대체할 수 있을까?
+>
+> 공급사를 변경하면서 발생하는 재설계 비용과 검증 기간, 제품 출시 지연 리스크까지 고려해야 한다.
+>
+> 삼성전자와 SK하이닉스가 주요 고객사와 가까운 해외 거점을 확대하려는 이유 중 하나도 여기에 있다고 생각한다.
+>
+> 메모리 업체들이 고객사의 차세대 시스템 설계에 깊숙이 관여할수록 메모리의 Commodity적 성격은 점차 약해질 것이다.
+>
+> 아마 마이크론 컨콜에서 이런 얘기가 나오지 않을듯 싶다.
+
+**Reposted by** @damnang2 · repost time unknown
+
 ## [@kingluffywang · 2026-12-17T11:09:23+00:00](<https://x.com/i/status/2133519925419389388>)
 
 <!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2133519925419389388","post_url":"https://x.com/i/status/2133519925419389388","posted_at":"2026-12-17T11:09:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"quote","links":["https://t.co/tpVI8KrYE4","https://x.com/garrytan/status/2133008288535216335?s=20"],"post_id":"2133231621851525444","post_url":"https://x.com/i/status/2133231621851525444","posted_at":"2026-12-16T16:03:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133008288535216335"},"quotes":"https://x.com/i/status/2133231621851525444","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294115,6 +294136,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HZreEqtXgAALA_m?format=jpg&amp;name=orig>)
 
+## [@SEALSQcorp · 2026-12-17T14:19:25+00:00](<https://x.com/i/status/2133567748932501554>)
+
+<!-- radar-post {"author":{"handle":"SEALSQcorp","id":"1645777602248835072","name":"SEALSQ"},"kind":"repost","link_card":{"title":"SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas, Accelerating Its “Made...","url":"https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy"},"links":["https://t.co/54yVJruezC","https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy"],"post_id":"2133567748932501554","post_url":"https://x.com/i/status/2133567748932501554","posted_at":"2026-12-17T14:19:25+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> SEALSQ plans to establish its U.S. headquarters in Dallas, Texas, advancing its “Made in USA” semiconductor strategy.
+>
+> A step toward expanding U.S. engineering capabilities and strengthening the North American post-quantum semiconductor ecosystem.
+>
+> 🔗 https://t.co/54yVJruezC
+
+**Reposted by** @damnang2 · repost time unknown
+
+**SEALSQ Announces Plans to Redomicile Its U.S. Subsidiary to Dallas, Texas, Accelerating Its “Made...**
+
+<!-- radar-text link_card.description -->
+> SEALSQ announces its plan to redomicile its U.S. subsidiary to Dallas, enhancing its semiconductor strategy and supporting domestic manufacturing initiatives.
+
+**Links** · <https://t.co/54yVJruezC> · <https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy>
+
 ## [@TimSweeneyEpic · 2026-12-17T15:17:56+00:00](<https://x.com/i/status/2133582474831909148>)
 
 <!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2133582474831909148","post_url":"https://x.com/i/status/2133582474831909148","posted_at":"2026-12-17T15:17:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexisrolland","id":"30678696","name":"Alexis ROLLAND"},"kind":"quote","link_card":{"title":"Comfy-Org/Comfy-Tatami · Hugging Face","url":"https://huggingface.co/Comfy-Org/Comfy-Tatami"},"links":["https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material","https://huggingface.co/Comfy-Org/Comfy-Tatami","https://t.co/X0GkSetXHD","https://t.co/dpOm6YL9uv"],"post_id":"2133307244985147838","post_url":"https://x.com/i/status/2133307244985147838","posted_at":"2026-12-16T21:04:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ComfyUI","id":"1672990618526846976","name":"ComfyUI"},"kind":"original","media":[{"duration":7.041,"format":"video/mp4","height":1080,"id":"2133300326853902336","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4","width":1920}],"post_id":"2133300358457999598","post_url":"https://x.com/i/status/2133300358457999598","posted_at":"2026-12-16T20:36:54+00:00"},"quotes":"https://x.com/i/status/2133300358457999598"},"quotes":"https://x.com/i/status/2133307244985147838","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294189,6 +294230,46 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=orig>)
+
+## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
+
+<!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","media":[{"height":2700,"id":"2133610472922320896","type":"photo","url":"https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg","width":2160}],"post_id":"2133611397388869897","post_url":"https://x.com/i/status/2133611397388869897","posted_at":"2026-12-17T17:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> POV: ALL-IN FULL PORT $ANT &amp; get assigned, get Santa to score my old book to help me make a shopping list for Monday 🎄
+>
+> On Nov 17–18 I sold 96 names, basically my whole book, to go all in on the $ANT IPO. I've tracked every one of them against the price I sold at, through the Dec 16 close.
+>
+> Same stretch: $SMH −5.9%, $QQQ −3.1%, $VOO −4.7%. $SMH is still 35% below its June high. That's an AI bear market.
+>
+> 🎄 NICE (closed above my sale price on 10+ of 19 sessions)
+> $CBRS +35.5%
+> $CSCO +23.6%
+> $WDC +20.7%
+> $P +20.3%
+> $LSRCY +16.5%
+> $MU +13.7%
+> $BE +12.3%
+> $STX +10.0%
+> $DPC +9.6%
+> $MRVL +9.4%
+> $HWM +6.3%
+> $DRAM +5.7%
+> $SKHY +4.8%
+> $DELL +3.1%
+> $SLOIF +1.9%
+> $EME +1.1%
+> Average +12.2% while $SMH fell 5.9%.
+>
+> Two on the list are fakes: $MOD is up 83.6% because Samsung is buying it for $267.35 cash, and $VECO is merging into $ACLS. Deals, not leadership.
+
+**Reposted by** @damnang2 · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwba7eWkAAIj7A?format=jpg&amp;name=orig>)
 
 ## [@AnthropicAI · 2026-12-17T17:21:04+00:00](<https://x.com/i/status/2133613460378243115>)
 
