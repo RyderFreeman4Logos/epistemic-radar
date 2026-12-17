@@ -35912,7 +35912,7 @@
 
 ## [@davidmanheim · 2025-09-21T15:10:49+00:00](<https://x.com/i/status/1969781366985298081>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"1969781366985298081","post_url":"https://x.com/i/status/1969781366985298081","posted_at":"2025-09-21T15:10:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"reply","post_id":"1969778449746207006","post_url":"https://x.com/i/status/1969778449746207006","posted_at":"2025-09-21T14:59:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","post_id":"1969422205139157136","post_url":"https://x.com/i/status/1969422205139157136","posted_at":"2025-09-20T15:23:38+00:00"},"reply_to":"https://x.com/i/status/1969422205139157136"},"quotes":"https://x.com/i/status/1969778449746207006","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"1969781366985298081","post_url":"https://x.com/i/status/1969781366985298081","posted_at":"2025-09-21T15:10:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},"kind":"reply","post_id":"1969778449746207006","post_url":"https://x.com/i/status/1969778449746207006","posted_at":"2025-09-21T14:59:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","post_id":"1969422205139157136","post_url":"https://x.com/i/status/1969422205139157136","posted_at":"2025-09-20T15:23:38+00:00"},"reply_to":"https://x.com/i/status/1969422205139157136"},"quotes":"https://x.com/i/status/1969778449746207006","repost_time":null,"reposted_by":[{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"}]} -->
 
 <!-- radar-text text -->
 > In case people didn't already know that some people working at AI labs, actively developing AI would prefer a multilateral end to AGI development, rather than continuing to build it, due to the risk of global catastrophe or extinction:
@@ -293034,6 +293034,26 @@
 > DeepSeek-V4.1-Flash-1214 for 4x DGX Sparks. Contribute to MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks development by creating an account on GitHub.
 
 **Links** · <https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks> · <https://t.co/s3RcU7ggbD>
+
+## [@tszzl · 2026-12-17T09:28:22+00:00](<https://x.com/i/status/2133494503009059055>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2133494503009059055","post_url":"https://x.com/i/status/2133494503009059055","posted_at":"2026-12-17T09:28:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"petergostev","id":"1934694242414215168","name":"Peter Gostev"},"kind":"quote","post_id":"2133324352670019911","post_url":"https://x.com/i/status/2133324352670019911","posted_at":"2026-12-16T22:12:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133274059878138294"},"reply_to":"https://x.com/i/status/2133324352670019911","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @petergostev it would have been a bad mistake to not release GPT 5.6 Sol
+
+**Reply to** · <https://x.com/i/status/2133324352670019911>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@petergostev · 2026-12-16T22:12:15+00:00](<https://x.com/i/status/2133324352670019911>) · Reply context for [@tszzl](<https://x.com/i/status/2133494503009059055>)
+
+<!-- radar-text reply_post.text -->
+> Isn't this is the evidence for 'boy cry wolf'? GPT-5.6-Sol 'the most misaligned model yet'? 'Opus 4 launched with a known jailbreak'?
+>
+> So what did this lead to? Pretty much nothing at all. People working on safety need to calibrate on what's actually important, this isn't.
+
+**Quote** · <https://x.com/i/status/2133274059878138294> · archived separately
 
 ## [@NeoAIForecast · 2026-12-17T09:36:00+00:00](<https://x.com/i/status/2133496425237635244>)
 
