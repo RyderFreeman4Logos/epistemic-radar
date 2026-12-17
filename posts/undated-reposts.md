@@ -285378,6 +285378,21 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@matthew_d_white · 2026-12-15T21:19:24+00:00](<https://x.com/i/status/2132948665946005574>)
+
+<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White (NeurIPS SYD)"},"kind":"repost","links":["https://openintelligence.foundation/protect-open-models/","https://t.co/SveFVD9vv3"],"post_id":"2132948665946005574","post_url":"https://x.com/i/status/2132948665946005574","posted_at":"2026-12-15T21:19:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> CALL TO ACTION: 𝗦𝗶𝗴𝗻 𝘁𝗼𝗱𝗮𝘆.
+>
+> My friends, we can’t sit idly by while the TRACE Act threatens open models and free speech. Andrew Ng, Ion Stoica, DHH, Sebastian Raschka, Eric S. Raymond and I along with others have signed @open_intel_fdn’s letter to protect open models and freedom of speech.&#32;
+>
+> https://t.co/SveFVD9vv3
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://openintelligence.foundation/protect-open-models/> · <https://t.co/SveFVD9vv3>
+
 ## [@App0zai · 2026-12-15T21:23:52+00:00](<https://x.com/i/status/2132949789365166278>)
 
 <!-- radar-post {"author":{"handle":"App0zai","id":"2093041387793240064","name":"Appozai"},"kind":"repost","media":[{"height":1310,"id":"2132946531678580736","type":"photo","url":"https://pbs.twimg.com/media/HZm_kdmacAAsvDL.png","width":2682},{"height":650,"id":"2132946563379208192","type":"photo","url":"https://pbs.twimg.com/media/HZm_mTsboAAd1aW.jpg","width":1974},{"height":678,"id":"2132946590260490240","type":"photo","url":"https://pbs.twimg.com/media/HZm_n31bcAAQxCO.jpg","width":2168},{"height":800,"id":"2132946618416836608","type":"photo","url":"https://pbs.twimg.com/media/HZm_pgubMAAl6U7.jpg","width":2188}],"post_id":"2132949789365166278","post_url":"https://x.com/i/status/2132949789365166278","posted_at":"2026-12-15T21:23:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -288134,6 +288149,46 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)
+
+## [@RoliumGens · 2026-12-17T00:03:53+00:00](<https://x.com/i/status/2133352445812101158>)
+
+<!-- radar-post {"author":{"handle":"RoliumGens","id":"1878457555174760448","name":"Vasko"},"kind":"repost","links":["https://huggingface.co/Akahsizrr/voltron-1.4-mini","https://huggingface.co/Akahsizrr/voltron-1.4-mini-GGUF","https://t.co/AUqaTIpVY9","https://t.co/Q7sYsjrozf"],"media":[{"duration":26.368,"format":"video/mp4","height":1080,"id":"2133351316919287808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133351316919287808/img/mQNfvd9wmSQamTCj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133351316919287808/vid/avc1/1920x1080/6TTUz4DY4PJdqEsg.mp4","width":1920}],"post_id":"2133352445812101158","post_url":"https://x.com/i/status/2133352445812101158","posted_at":"2026-12-17T00:03:53+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Introducing Voltron 1.4 🔥:&#32;
+>
+> Voltron 1.4 is a big step forward in pushing small open-weights further.&#32;
+>
+> It delivers significantly better performances on code, and mathematics.
+>
+> This is the result of a lot of RSI, better data curation, but not only.
+>
+> I have figured out a way to turn an LLM into an n-gram, with my own n-gram architecture based on a novel branch of mathematics.&#32;
+>
+> This means I have turned qwen 3.8 27B into a 27B n-gram, which you can use from the SSD at inference.&#32;
+>
+> The model keep its speed, and the n-gram adds only 2.5GB on the SSD.
+>
+> This is a major step forward towards making smaller models better, and a research paper as well as the recipe to replicate this will be released in the following days.
+>
+> Next stops :&#32;
+> - Inference engine&#32;
+> - Voltron 1.5&#32;
+>
+> See you soon!&#32;
+>
+> 🤗Open-weight : https://t.co/AUqaTIpVY9
+> 🔥GGUF : https://t.co/Q7sYsjrozf
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://huggingface.co/Akahsizrr/voltron-1.4-mini> · <https://huggingface.co/Akahsizrr/voltron-1.4-mini-GGUF> · <https://t.co/AUqaTIpVY9> · <https://t.co/Q7sYsjrozf>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133351316919287808/img/mQNfvd9wmSQamTCj.jpg>)](<https://video.twimg.com/amplify_video/2133351316919287808/vid/avc1/1920x1080/6TTUz4DY4PJdqEsg.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133351316919287808/vid/avc1/1920x1080/6TTUz4DY4PJdqEsg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133351316919287808/img/mQNfvd9wmSQamTCj.jpg>)
 
 ## [@caproninsights · 2026-12-17T01:09:58+00:00](<https://x.com/i/status/2133369077317968234>)
 
