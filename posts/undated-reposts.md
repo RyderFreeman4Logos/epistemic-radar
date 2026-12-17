@@ -293230,6 +293230,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZotlc4W8AAjp_j?format=jpg&amp;name=orig>)
 
+## [@indeed_100 · 2026-12-17T11:17:41+00:00](<https://x.com/i/status/2133522014367334451>)
+
+<!-- radar-post {"author":{"handle":"indeed_100","id":"395990149","name":"inde3d100"},"kind":"repost","post_id":"2133522014367334451","post_url":"https://x.com/i/status/2133522014367334451","posted_at":"2026-12-17T11:17:41+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> @getinfinitary is absolutely the best i have used. And i have tried all over again all of the most popular. Was always going back to the terminal. Now mr. Kun won me over and it should win you over too!
+
+**Reposted by** @kunchenguid · repost time unknown
+
 ## [@ameliax111 · 2026-12-17T11:21:29+00:00](<https://x.com/i/status/2133522968538144971>)
 
 <!-- radar-post {"author":{"handle":"ameliax111","id":"1506844866713559043","name":"Ameliayu 余一"},"kind":"repost","media":[{"duration":33.173,"format":"video/mp4","height":1676,"id":"2133522200758194176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133522200758194176/img/ewyBTHb_0dteCkZm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133522200758194176/vid/avc1/2560x1676/o_37PjWkV3xrMLh_.mp4","width":2560}],"post_id":"2133522968538144971","post_url":"https://x.com/i/status/2133522968538144971","posted_at":"2026-12-17T11:21:29+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -293350,6 +293359,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg>)](<https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg>)
+
+## [@dascapytal · 2026-12-17T13:48:54+00:00](<https://x.com/i/status/2133560070042763430>)
+
+<!-- radar-post {"author":{"handle":"dascapytal","id":"1599590781232197632","name":"DasCapytal"},"kind":"repost","links":["https://t.co/O1Icg6hFZJ"],"media":[{"height":2220,"id":"2133559523927568384","type":"photo","url":"https://pbs.twimg.com/media/HZvtFTrasAAn2_q.jpg","width":2220}],"post_id":"2133560070042763430","post_url":"https://x.com/i/status/2133560070042763430","posted_at":"2026-12-17T13:48:54+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> 😳 hes done it again @kunchenguid&#32;&#32;
+>
+> end game harness @getinfinitary https://t.co/O1Icg6hFZJ
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Links** · <https://t.co/O1Icg6hFZJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvtFTrasAAn2_q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvtFTrasAAn2_q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZvtFTrasAAn2_q?format=jpg&amp;name=orig>)
 
 ## [@autonomous_labs · 2026-12-17T14:02:17+00:00](<https://x.com/i/status/2133563435506192698>)
 
