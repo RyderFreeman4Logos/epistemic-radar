@@ -289899,14 +289899,14 @@
 
 ## [@David_Kasten · 2026-12-16T22:15:41+00:00](<https://x.com/i/status/2133325214574330138>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This sort of thing is chilling to read, if you’re familiar with the reasons that most industrial accidents happen
 
 **Quote** · <https://x.com/i/status/2133322244432830532> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @matthewktromp, @allTheYud · repost time unknown
 
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
