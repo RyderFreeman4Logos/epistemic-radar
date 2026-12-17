@@ -21117,6 +21117,28 @@
 
 [Original image](<https://pbs.twimg.com/media/GfjZQ7yW4AAOKTx?format=png&amp;name=orig>)
 
+## [@bubbleboi · 2024-12-25T21:09:14+00:00](<https://x.com/i/status/1872026840740635062>)
+
+<!-- radar-post {"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble boi"},"kind":"repost","post_id":"1872026840740635062","post_url":"https://x.com/i/status/1872026840740635062","posted_at":"2024-12-25T21:09:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble boi"},"kind":"original","post_id":"1872001642012570008","post_url":"https://x.com/i/status/1872001642012570008","posted_at":"2024-12-25T19:29:06+00:00"},"quotes":"https://x.com/i/status/1872001642012570008","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+
+<!-- radar-text text -->
+> Being on an H1B in America is just slavery. You can work, get taxed, can own property, and whenever the government or even worst your employer sees no use for you, your kicked out. You could have literally spent more time living in America than your native country too.&#32;
+>
+> One thing the far right people actually do get right is that H1Bs are just cheaper labor for tech companies and I don’t blame Indians or anyone for taking the deal it’s better than the alternative. But even worst though as it limits freedom of workers to change their job incredibly and incredibly skews the job market.&#32;
+>
+> Get rid of H1Bs entirely and just replace it with a system to get a green card. Siriam or whatever his name is isn’t talking about this at all because he just wants more H1Bs, I agree having country quota is dumb but what’s even dumber is having this huge underclass of indentured servants for big tech companies. They need a path to citizenship.
+
+**Quote** · <https://x.com/i/status/1872001642012570008>
+
+**Reposted by** @nullchinchilla · repost time unknown
+
+### [@bubbleboi · 2024-12-25T19:29:06+00:00](<https://x.com/i/status/1872001642012570008>) · Quoted by [@bubbleboi](<https://x.com/i/status/1872026840740635062>)
+
+<!-- radar-text quote_post.text -->
+> I have an immigration idea. Hear me out, no H1Bs you just give people a green card.&#32;
+>
+> Thank me later.
+
 ## [@heguisen · 2024-12-26T02:02:24+00:00](<https://x.com/i/status/1872100620674732409>)
 
 <!-- radar-post {"author":{"handle":"heguisen","id":"1520046284","name":"Chris Horton 何貴森"},"kind":"repost","link_card":{"title":"When the CCP Thought Taiwan Should Be Independent","url":"https://thediplomat.com/2022/05/when-the-ccp-thought-taiwan-should-be-independent/"},"links":["https://t.co/2GNq8q4Gjo","https://thediplomat.com/2022/05/when-the-ccp-thought-taiwan-should-be-independent/"],"post_id":"1872100620674732409","post_url":"https://x.com/i/status/1872100620674732409","posted_at":"2024-12-26T02:02:24+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
