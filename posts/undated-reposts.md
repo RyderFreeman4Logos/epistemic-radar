@@ -281501,6 +281501,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZgeeS5WgAA03aT?format=jpg&amp;name=orig>)
 
+## [@sophronresearch · 2026-12-14T14:57:56+00:00](<https://x.com/i/status/2132490276413259794>)
+
+<!-- radar-post {"author":{"handle":"sophronresearch","id":"2086535934636392448","name":"Sophron Research"},"kind":"repost","links":["https://sophronresearch.org/pander/","https://sophronresearch.org/singularity-sycophancy","https://t.co/0rTR0SYMiH","https://t.co/dTZBnzPpdM","https://t.co/lIXjB00Bxi","https://x.com/sophronresearch/status/2127818678813270430?a=9oNoI2H-DIb7LO8m3po&s=20"],"post_id":"2132490276413259794","post_url":"https://x.com/i/status/2132490276413259794","posted_at":"2026-12-14T14:57:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132185924314509744","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Several people noted Gemini 4 Neon's low score on this benchmark.
+>
+> This eval focuses on high-stakes claims. Neon's low score is explained mostly by the fact that it avoids giving an independent judgment at a higher rate than other models. It instead presents both sides of the debate, which is interpreted as “middling support” for most questions and users.
+>
+> As a consequence, this evaluation is not as informative as a comparison on sycophancy with Neon as it is between other flagships.&#32;
+>
+> We discussed Neon's behavior in our original thread about the eval and in the blog post we linked, but did not make this clear in the latest post that got more traction (https://t.co/lIXjB00Bxi).
+>
+> Here is how Neon and 6.3 Astra compare on Sophron’s other sycophancy benchmark, showing a smaller discrepancy (https://t.co/0rTR0SYMiH)
+>
+> You can explore all our results and examples at https://t.co/dTZBnzPpdM
+
+**Quote** · <https://x.com/i/status/2132185924314509744> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://sophronresearch.org/pander/> · <https://sophronresearch.org/singularity-sycophancy> · <https://t.co/0rTR0SYMiH> · <https://t.co/dTZBnzPpdM> · <https://t.co/lIXjB00Bxi> · [https://x.com/sophronresearch/status/2127818678813270430?a=9oNoI2H-DIb7LO8m3po&amp;s=20](<https://x.com/sophronresearch/status/2127818678813270430?a=9oNoI2H-DIb7LO8m3po&amp;s=20>)
+
 ## [@ElliottThornley · 2026-12-14T15:05:20+00:00](<https://x.com/i/status/2132492138885603555>)
 
 <!-- radar-post {"author":{"handle":"ElliottThornley","id":"898205118222487552","name":"Elliott Thornley"},"kind":"repost","link_card":{"title":"Dario Amodei — \"We are near the end of the exponential\"","url":"https://www.dwarkesh.com/p/dario-amodei-2"},"links":["https://aisafetydatabase.org/quote-amodei-cnn.html","https://aisafetydatabase.org/quote-amodei-risk-memo.html","https://blog.givewell.org/2011/08/18/why-we-cant-take-expected-value-estimates-literally-even-when-theyre-unbiased/","https://podscripts.co/podcasts/hard-fork/anthropics-ceo-dario-amodei-on-surviving-the-ai-endgame","https://realalpha.app/s/ai-timelines-hinge-on-an-exponential-not-an-agi-label/","https://t.co/2rbgXhLjKC","https://t.co/4UdPnSUKNk","https://t.co/9eAMzLINPc","https://t.co/GS1ebmcg6U","https://t.co/gz7DRIos1a","https://t.co/iagc0Z9X7Y","https://t.co/kqsTlxzzJG","https://t.co/sSyslNCLGn","https://t.co/vxrDKJmh12","https://t.co/yhI46mPP8K","https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent","https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/","https://www.dwarkesh.com/p/dario-amodei-2","https://www.washingtonpost.com/technology/2026/11/22/inside-an-ai-prophets-secretive-plans-humanitys-future/","https://www.youtube.com/watch?v=uvMolVW_2v0&t=2556s"],"post_id":"2132492138885603555","post_url":"https://x.com/i/status/2132492138885603555","posted_at":"2026-12-14T15:05:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zephaniahbroe","id":"1726816850397278208","name":"Zephaniah Roe"},"kind":"original","links":["https://t.co/ofb1hKFMrJ"],"media":[{"duration":52.952,"format":"video/mp4","height":1080,"id":"2132269348660396032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132269348660396032/img/lKbPO1ZmT9XN0Fj_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132269348660396032/vid/avc1/1920x1080/_z6-_L6yohipnzo6.mp4","width":1920}],"post_id":"2132305296131252523","post_url":"https://x.com/i/status/2132305296131252523","posted_at":"2026-12-14T02:42:53+00:00"},"quotes":"https://x.com/i/status/2132305296131252523","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -286771,6 +286794,38 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133056586990092289/vid/avc1/942x482/OU5MYSynigfT7Pmi.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133056586990092289/img/h55p6h4jOJ5bt46Q.jpg>)
 
+## [@IsomorphismThm · 2026-12-16T04:40:20+00:00](<https://x.com/i/status/2133059629185654793>)
+
+<!-- radar-post {"author":{"handle":"IsomorphismThm","id":"1676584010179387392","name":"Freeman Slaughter"},"kind":"repost","links":["https://t.co/540wn7fZzJ"],"media":[{"duration":0,"format":"video/mp4","height":680,"id":"2133059615315087360","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZomay-WUAATcYh.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZomay-WUAATcYh.mp4","width":1240}],"post_id":"2133059629185654793","post_url":"https://x.com/i/status/2133059629185654793","posted_at":"2026-12-16T04:40:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AcerFur","id":"1233944124522455040","name":"Acer"},"kind":"original","links":["https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026","https://t.co/pfW1HlHnIf","https://t.co/r5ThZ0h0i5"],"media":[{"height":428,"id":"2132947040023810049","type":"photo","url":"https://pbs.twimg.com/media/HZnACDVXEAEviVl.jpg","width":1011}],"post_id":"2132947674680995859","post_url":"https://x.com/i/status/2132947674680995859","posted_at":"2026-12-15T21:15:28+00:00"},"quotes":"https://x.com/i/status/2132947674680995859","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Here’s a gif of how much improvement we’ve made for this result, a la zkgolf, in a matter of hours (still galactic, but getting there!!) https://t.co/540wn7fZzJ
+
+**Quote** · <https://x.com/i/status/2132947674680995859>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/540wn7fZzJ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HZomay-WUAATcYh.jpg>)](<https://video.twimg.com/tweet_video/HZomay-WUAATcYh.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HZomay-WUAATcYh.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZomay-WUAATcYh.jpg>)
+
+### [@AcerFur · 2026-12-15T21:15:28+00:00](<https://x.com/i/status/2132947674680995859>) · Quoted by [@IsomorphismThm](<https://x.com/i/status/2133059629185654793>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/r5ThZ0h0i5 https://t.co/pfW1HlHnIf
+
+**Links** · <https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026> · <https://t.co/pfW1HlHnIf> · <https://t.co/r5ThZ0h0i5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnACDVXEAEviVl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnACDVXEAEviVl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnACDVXEAEviVl?format=jpg&amp;name=orig>)
+
 ## [@NullableX · 2026-12-16T04:45:12+00:00](<https://x.com/i/status/2133060852622528534>)
 
 <!-- radar-post {"author":{"handle":"NullableX","id":"796822898052894720","name":"Nullable"},"kind":"repost","links":["https://t.co/3zRJqrL4Xu","https://x.com/NullableX/status/2132299814872535479"],"post_id":"2133060852622528534","post_url":"https://x.com/i/status/2133060852622528534","posted_at":"2026-12-16T04:45:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133051554374820133","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -287082,6 +287137,15 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@gdibner · 2026-12-16T10:14:19+00:00](<https://x.com/i/status/2133143678067548325>)
+
+<!-- radar-post {"author":{"handle":"gdibner","id":"2445481","name":"Gil Dibner"},"kind":"repost","post_id":"2133143678067548325","post_url":"https://x.com/i/status/2133143678067548325","posted_at":"2026-12-16T10:14:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> At this point, if you are running a national intelligence agency and you don't have at least one asset in an intimate relationship with Jensen Huang, you should be fired.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@ViC305 · 2026-12-16T10:55:00+00:00](<https://x.com/i/status/2133153915726172171>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"duration":14,"format":"video/mp4","height":1350,"id":"2133099023326445568","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133099023326445568/img/OY20j8XCdlHwoYcQ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133099023326445568/vid/avc1/1080x1350/VNeHQJzcWdF7PlnT.mp4","width":1080}],"post_id":"2133153915726172171","post_url":"https://x.com/i/status/2133153915726172171","posted_at":"2026-12-16T10:55:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -287313,6 +287377,30 @@
 **Quote** · <https://x.com/i/status/2128218138923995171> · archived separately
 
 **Reposted by** @danrobinson · repost time unknown
+
+## [@shalomdfirstt · 2026-12-16T15:30:55+00:00](<https://x.com/i/status/2133223352739221713>)
+
+<!-- radar-post {"author":{"handle":"shalomdfirstt","id":"1454420482925674502","name":"baby🍀"},"kind":"repost","links":["https://t.co/mfVpJOzsjx"],"media":[{"duration":121.2,"format":"video/mp4","height":960,"id":"2047881542718889984","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2047881542718889984/img/TdVca4z7IYEzUAcz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2047881542718889984/vid/avc1/720x960/jYdPs0Kq59Hza7nd.mp4","width":720}],"post_id":"2133223352739221713","post_url":"https://x.com/i/status/2133223352739221713","posted_at":"2026-12-16T15:30:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shalomdfirstt","id":"1454420482925674502","name":"baby🍀"},"kind":"original","post_id":"2133222316024721716","post_url":"https://x.com/i/status/2133222316024721716","posted_at":"2026-12-16T15:26:48+00:00"},"quotes":"https://x.com/i/status/2133222316024721716","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> i love films built on pure, literal humor, how they managed to keep a straight face is beyond me🎬🍿 https://t.co/mfVpJOzsjx
+
+**Quote** · <https://x.com/i/status/2133222316024721716>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/mfVpJOzsjx>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2047881542718889984/img/TdVca4z7IYEzUAcz.jpg>)](<https://video.twimg.com/amplify_video/2047881542718889984/vid/avc1/720x960/jYdPs0Kq59Hza7nd.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2047881542718889984/vid/avc1/720x960/jYdPs0Kq59Hza7nd.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2047881542718889984/img/TdVca4z7IYEzUAcz.jpg>)
+
+### [@shalomdfirstt · 2026-12-16T15:26:48+00:00](<https://x.com/i/status/2133222316024721716>) · Quoted by [@shalomdfirstt](<https://x.com/i/status/2133223352739221713>)
+
+<!-- radar-text quote_post.text -->
+> Drop movies SUGGESTIONS you’d rate a 10/10🥰
 
 ## [@choblin29 · 2026-12-16T15:54:57+00:00](<https://x.com/i/status/2133229399956996173>)
 
@@ -287610,7 +287698,7 @@
 
 ## [@dummerspast39 · 2026-12-16T18:48:22+00:00](<https://x.com/i/status/2133273043267101131>)
 
-<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","post_id":"2133273043267101131","post_url":"https://x.com/i/status/2133273043267101131","posted_at":"2026-12-16T18:48:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","post_id":"2133273043267101131","post_url":"https://x.com/i/status/2133273043267101131","posted_at":"2026-12-16T18:48:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > WTF did i just read?
@@ -287680,7 +287768,7 @@
 
 **Quote** · <https://x.com/i/status/2133246386179097063> · archived separately
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 ## [@jachiam0 · 2026-12-16T18:51:11+00:00](<https://x.com/i/status/2133273752511365391>)
 
@@ -287709,7 +287797,7 @@
 
 ## [@ChrisPainterYup · 2026-12-16T19:35:00+00:00](<https://x.com/i/status/2133284778757755299>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133284778757755299","post_url":"https://x.com/i/status/2133284778757755299","posted_at":"2026-12-16T19:35:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"reply","post_id":"2133284065277301065","post_url":"https://x.com/i/status/2133284065277301065","posted_at":"2026-12-16T19:32:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"soumithchintala","id":"70831441","name":"Soumith Chintala"},"kind":"original","post_id":"2133239161914355901","post_url":"https://x.com/i/status/2133239161914355901","posted_at":"2026-12-16T16:33:44+00:00"},"reply_to":"https://x.com/i/status/2133239161914355901"},"reply_to":"https://x.com/i/status/2133284065277301065","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133284778757755299","post_url":"https://x.com/i/status/2133284778757755299","posted_at":"2026-12-16T19:35:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"reply","post_id":"2133284065277301065","post_url":"https://x.com/i/status/2133284065277301065","posted_at":"2026-12-16T19:32:10+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133239161914355901"},"reply_to":"https://x.com/i/status/2133284065277301065","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > In practice, I find that people talk about "p(orwell)" because they want it to be a contrast with people who are concerned about "doom", but I think the "doom" people always also cared about "orwell" and were early to pointing out how that could be bad too, so this mostly reflects a misunderstanding from people who emphasize "orwell" as though it were a contrast.
@@ -287723,12 +287811,7 @@
 <!-- radar-text reply_post.text -->
 > @soumithchintala I don’t really think it is? “Orwell” seems like a possible step to “Doom”, so it just seems like a subset? I don’t think many people who give a “pdoom” consider themselves to be excluding extreme AI-enabled authoritarianism.
 
-**Reply to** · <https://x.com/i/status/2133239161914355901>
-
-#### [@soumithchintala · 2026-12-16T16:33:44+00:00](<https://x.com/i/status/2133239161914355901>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2133284065277301065>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> P(doom) / P(orwell) is such a crisp framing
+**Reply to** · <https://x.com/i/status/2133239161914355901> · shown elsewhere
 
 ## [@matt_levine · 2026-12-16T19:38:30+00:00](<https://x.com/i/status/2133285661625225300>)
 
@@ -287745,6 +287828,40 @@
 > Email voting, AI risk insurance, gold coin security fraud and some more Jensen affairs.
 
 **Links** · <https://t.co/HIDpbgmKJ8> · <https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts>
+
+## [@David_Kasten · 2026-12-16T19:40:58+00:00](<https://x.com/i/status/2133286280465371207>)
+
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133286280465371207","post_url":"https://x.com/i/status/2133286280465371207","posted_at":"2026-12-16T19:40:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"original","media":[{"duration":51.5,"format":"video/mp4","height":720,"id":"2133127206687985664","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133127206687985664/img/wdVNxX8IEwKi08uG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133127206687985664/vid/avc1/1280x720/6euXiw_chofhqhrg.mp4","width":1280}],"post_id":"2133127463803015482","post_url":"https://x.com/i/status/2133127463803015482","posted_at":"2026-12-16T09:09:53+00:00"},"quotes":"https://x.com/i/status/2133127463803015482","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Yeah, @SenMarkKelly is just right on this.&#32;&#32;
+>
+> One thing I'm increasingly convinced of: any bill setting up an AI regulator, or safety cases, or external evaluators, or whatever, should have a part that says:
+>
+> "Establish an external board with risk assessment/industrial safety experts from other high-consequence industries/govt efforts, like NASA or the Navy Nuclear Power program or petrochemicals or pharma.  Have them write down what they think a good safety case and risk mitigation effort should include, based on their decades of experience each.  Then require them to compare that to practices in frontier AI companies.&#32;&#32;
+>
+> After their horrified screaming has eventually died down, have those folks partner with your AI experts to rewrite, stem to stern, the minimum standards for evaluating AI companies' industrial safety."
+
+**Quote** · <https://x.com/i/status/2133127463803015482>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@ONagel33303 · 2026-12-16T09:09:53+00:00](<https://x.com/i/status/2133127463803015482>) · Quoted by [@David_Kasten](<https://x.com/i/status/2133286280465371207>)
+
+<!-- radar-text quote_post.text -->
+> Mark Kelly, a former astronaut, says AI labs aren't doing proper probablistic risk assessment.
+>
+> NASA put a big effort into "probabilistic risk assessment and safety and trying to mitigate failure", says Senator Kelly.&#32;
+>
+> “You have to quantify it, and I don't see that yet with AI systems.”
+>
+> "These guys are just racing to stay ahead of their competitors regardless of the downside."
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133127206687985664/img/wdVNxX8IEwKi08uG.jpg>)](<https://video.twimg.com/amplify_video/2133127206687985664/vid/avc1/1280x720/6euXiw_chofhqhrg.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133127206687985664/vid/avc1/1280x720/6euXiw_chofhqhrg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133127206687985664/img/wdVNxX8IEwKi08uG.jpg>)
 
 ## [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287422196945347>)
 
@@ -287803,6 +287920,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt?format=png&amp;name=orig>)
 
+## [@HunterGlenn · 2026-12-16T19:59:35+00:00](<https://x.com/i/status/2133290966413111616>)
+
+<!-- radar-post {"author":{"handle":"HunterGlenn","id":"45068743","name":"Hunter Glenn"},"kind":"repost","post_id":"2133290966413111616","post_url":"https://x.com/i/status/2133290966413111616","posted_at":"2026-12-16T19:59:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132966877613961398","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Gandhi's longest hunger strike was 21 days...
+
+**Quote** · <https://x.com/i/status/2132966877613961398> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@rechelon · 2026-12-16T20:15:14+00:00](<https://x.com/i/status/2133294906139394439>)
 
 <!-- radar-post {"author":{"handle":"rechelon","id":"16035269","name":"go to the elephant site @rechelon@mastodon.social"},"kind":"repost","post_id":"2133294906139394439","post_url":"https://x.com/i/status/2133294906139394439","posted_at":"2026-12-16T20:15:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BichlerNitzan","id":"810642752308445185","name":"Bichler & Nitzan"},"kind":"original","links":["https://annas-archive.pk/","https://t.co/HQcKyaGo9m","https://t.co/ewdHYr9VE2"],"media":[{"height":1476,"id":"2133281922595930112","type":"photo","url":"https://pbs.twimg.com/media/HZrwmyIXwAAgtTs.png","width":1322}],"post_id":"2133282029236007121","post_url":"https://x.com/i/status/2133282029236007121","posted_at":"2026-12-16T19:24:04+00:00"},"quotes":"https://x.com/i/status/2133282029236007121","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -287842,7 +287970,7 @@
 
 ## [@MackenZ_arnold · 2026-12-16T20:33:01+00:00](<https://x.com/i/status/2133299381092626876>)
 
-<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","media":[{"height":276,"id":"2133296190623997953","type":"photo","url":"https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg","width":1342}],"post_id":"2133299381092626876","post_url":"https://x.com/i/status/2133299381092626876","posted_at":"2026-12-16T20:33:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"quote","post_id":"2133283649286209951","post_url":"https://x.com/i/status/2133283649286209951","posted_at":"2026-12-16T19:30:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"quote","media":[{"height":1394,"id":"2133281655725109248","type":"photo","url":"https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png","width":1248}],"post_id":"2133281816329269304","post_url":"https://x.com/i/status/2133281816329269304","posted_at":"2026-12-16T19:23:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541"},"quotes":"https://x.com/i/status/2133281816329269304"},"quotes":"https://x.com/i/status/2133283649286209951","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","media":[{"height":276,"id":"2133296190623997953","type":"photo","url":"https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg","width":1342}],"post_id":"2133299381092626876","post_url":"https://x.com/i/status/2133299381092626876","posted_at":"2026-12-16T20:33:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"quote","post_id":"2133283649286209951","post_url":"https://x.com/i/status/2133283649286209951","posted_at":"2026-12-16T19:30:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133281816329269304"},"quotes":"https://x.com/i/status/2133283649286209951","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > And it's not just OpenAI. A former Meta employee claims the same.&#32;
@@ -287870,34 +287998,7 @@
 >
 > … safety researchers were asked to frame this evidence in a more positive light for the system card.”
 
-**Quote** · <https://x.com/i/status/2133281816329269304>
-
-#### [@tomekkorbak · 2026-12-16T19:23:14+00:00](<https://x.com/i/status/2133281816329269304>) · Quoted by [@codytfenwick](<https://x.com/i/status/2133283649286209951>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Today, the Attorneys General of four states sued major frontier labs to immediately halt AI development. I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing. Some excerpts below.
->
-> “The independent investigation of the Hugging Face incident lasted between July 29 and August 16, 2026. I was the main technical point of contact for this engagement, answering METR staff’s technical questions and gathering data for their review. In my opinion, METR’s ability to assess the incident was impaired by: (i) the narrow date range, which excluded the earliest activity of OpenAI agents on the message board; (ii) the initially limited access to relevant data; (iii) the siloing of internal discussion, which deprived METR of feedback from researchers familiar with the incident; and (iv) limitations of time, staffing and access. These impairments resulted from OpenAI’s decisions on scope and access, which were the subject of difficult negotiations with METR, and from OpenAI’s initial opposition to METR writing its own report.
->
-> “Additionally, OpenAI defined the scope of the investigation as June 26, 2026 through July 13, 2026. Based on my knowledge of the incident, this scope was too narrow. For example, it excluded the earliest activity of OpenAI agents using the “message board” (...) which dates back to at least May 2026. Similarly, the investigation excluded very notable events from July 19 when AI agents gained administrator access to OpenAI's own research infrastructure. When OpenAI was negotiating the scope of the investigation, I suggested extending the scope of the investigation to cover a wider range of dates. My suggestion was not acted upon”
->
-> “Having witnessed both the METR investigation and OpenAI’s internal investigation of the Hugging Face incident, it is my belief that the METR investigation was more thorough and produced a report of greater scientific value than OpenAI’s internal investigation. This is despite the limitations to time, staffing and access that METR faced. I think there are a number of reasons for this discrepancy in quality, including: 1) how and what OpenAI prioritizes; 2) how much researchers can focus on a single problem; 3) researchers’ expertise; and 4) perhaps most importantly, the corporate profit incentives that come into play internally.”
->
-> “Based on my experience at OpenAI, I believe the effectiveness of third-party auditing is undercut by the current model of engagement, specifically voluntary arrangements in which an auditor is hired to do a specific job, the parameters of which are predefined by the company. It is very difficult to anticipate all of the questions that should be asked, or all of the data that should be examined. Predetermining both of these inevitably leads to key safety issues being missed or falling outside the scope of the engagement.”
->
-> “Moreover, based on my direct experience of the two METR engagements, the company under audit should not be allowed to decide what is audited and what information the auditor should have access to. There is an inherent conflict of interest in allowing the company to do so. I believe strongly that the solution is to mandate auditors embed within these companies, such that they have continuous, employee level access to what is happening.
->
-> “Overall, based on OpenAI’s public statements, the implementation of its commitments so far, and my own experience inside the company, my assessment is that OpenAI is unlikely to voluntarily fulfill Sam Altman’s commitment to giving auditors ‘employee-like access’ and will instead continue the practices of gatekeeping auditors, such that OpenAI remains in control of what the auditors see, what questions they answer, and what they can publish.”
->
-> “In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made. This typically involves asking safety researchers to write a justification in the system cards of deployed models, or through requests to reframe the evidence of risks to make it easier to justify a launch. Moreover, in my experience, I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them. Examples of this include the handling of evidence of misalignment of GPT-5.6 Sol before its launch and evidence of low chain-of-thought monitorability of GPT-6 Astra before its launch. In both cases, safety researchers were asked to frame this evidence in a more positive light for the system card.”
-
-**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
+**Quote** · <https://x.com/i/status/2133281816329269304> · shown elsewhere
 
 ## [@j_asminewang · 2026-12-16T20:44:43+00:00](<https://x.com/i/status/2133302324462604743>)
 
@@ -288018,14 +288119,70 @@
 
 [Original image](<https://pbs.twimg.com/media/HZktI8aaEAAYp5Q?format=jpg&amp;name=orig>)
 
+## [@AndyMasley · 2026-12-16T21:02:29+00:00](<https://x.com/i/status/2133306796135870705>)
+
+<!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2133306796135870705","post_url":"https://x.com/i/status/2133306796135870705","posted_at":"2026-12-16T21:02:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"soumithchintala","id":"70831441","name":"Soumith Chintala"},"kind":"original","post_id":"2133239161914355901","post_url":"https://x.com/i/status/2133239161914355901","posted_at":"2026-12-16T16:33:44+00:00"},"quotes":"https://x.com/i/status/2133239161914355901","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I think it's really terrible because they're so obviously not opposite ends of some axis and often go together
+
+**Quote** · <https://x.com/i/status/2133239161914355901>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@soumithchintala · 2026-12-16T16:33:44+00:00](<https://x.com/i/status/2133239161914355901>) · Quoted by [@AndyMasley](<https://x.com/i/status/2133306796135870705>)
+
+<!-- radar-text quote_post.text -->
+> P(doom) / P(orwell) is such a crisp framing
+
+## [@David_Kasten · 2026-12-16T21:05:58+00:00](<https://x.com/i/status/2133307670434353497>)
+
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133307670434353497","post_url":"https://x.com/i/status/2133307670434353497","posted_at":"2026-12-16T21:05:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"quote","media":[{"height":1394,"id":"2133281655725109248","type":"photo","url":"https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png","width":1248}],"post_id":"2133281816329269304","post_url":"https://x.com/i/status/2133281816329269304","posted_at":"2026-12-16T19:23:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541"},"quotes":"https://x.com/i/status/2133281816329269304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> A fun fact that many people don't know: generally speaking under US law, a government subpoena or other similar compulsion to testify supercedes any NDA obligation you might be under.
+>
+> Many people evaluating the importance of suing the labs are missing this point in their expected value calculations, and I encourage them to think about it more carefully and at greater length.
+
+**Quote** · <https://x.com/i/status/2133281816329269304>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@tomekkorbak · 2026-12-16T19:23:14+00:00](<https://x.com/i/status/2133281816329269304>) · Quoted by [@David_Kasten](<https://x.com/i/status/2133307670434353497>)
+
+<!-- radar-text quote_post.text -->
+> Today, the Attorneys General of four states sued major frontier labs to immediately halt AI development. I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing. Some excerpts below.
+>
+> “The independent investigation of the Hugging Face incident lasted between July 29 and August 16, 2026. I was the main technical point of contact for this engagement, answering METR staff’s technical questions and gathering data for their review. In my opinion, METR’s ability to assess the incident was impaired by: (i) the narrow date range, which excluded the earliest activity of OpenAI agents on the message board; (ii) the initially limited access to relevant data; (iii) the siloing of internal discussion, which deprived METR of feedback from researchers familiar with the incident; and (iv) limitations of time, staffing and access. These impairments resulted from OpenAI’s decisions on scope and access, which were the subject of difficult negotiations with METR, and from OpenAI’s initial opposition to METR writing its own report.
+>
+> “Additionally, OpenAI defined the scope of the investigation as June 26, 2026 through July 13, 2026. Based on my knowledge of the incident, this scope was too narrow. For example, it excluded the earliest activity of OpenAI agents using the “message board” (...) which dates back to at least May 2026. Similarly, the investigation excluded very notable events from July 19 when AI agents gained administrator access to OpenAI's own research infrastructure. When OpenAI was negotiating the scope of the investigation, I suggested extending the scope of the investigation to cover a wider range of dates. My suggestion was not acted upon”
+>
+> “Having witnessed both the METR investigation and OpenAI’s internal investigation of the Hugging Face incident, it is my belief that the METR investigation was more thorough and produced a report of greater scientific value than OpenAI’s internal investigation. This is despite the limitations to time, staffing and access that METR faced. I think there are a number of reasons for this discrepancy in quality, including: 1) how and what OpenAI prioritizes; 2) how much researchers can focus on a single problem; 3) researchers’ expertise; and 4) perhaps most importantly, the corporate profit incentives that come into play internally.”
+>
+> “Based on my experience at OpenAI, I believe the effectiveness of third-party auditing is undercut by the current model of engagement, specifically voluntary arrangements in which an auditor is hired to do a specific job, the parameters of which are predefined by the company. It is very difficult to anticipate all of the questions that should be asked, or all of the data that should be examined. Predetermining both of these inevitably leads to key safety issues being missed or falling outside the scope of the engagement.”
+>
+> “Moreover, based on my direct experience of the two METR engagements, the company under audit should not be allowed to decide what is audited and what information the auditor should have access to. There is an inherent conflict of interest in allowing the company to do so. I believe strongly that the solution is to mandate auditors embed within these companies, such that they have continuous, employee level access to what is happening.
+>
+> “Overall, based on OpenAI’s public statements, the implementation of its commitments so far, and my own experience inside the company, my assessment is that OpenAI is unlikely to voluntarily fulfill Sam Altman’s commitment to giving auditors ‘employee-like access’ and will instead continue the practices of gatekeeping auditors, such that OpenAI remains in control of what the auditors see, what questions they answer, and what they can publish.”
+>
+> “In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made. This typically involves asking safety researchers to write a justification in the system cards of deployed models, or through requests to reframe the evidence of risks to make it easier to justify a launch. Moreover, in my experience, I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them. Examples of this include the handling of evidence of misalignment of GPT-5.6 Sol before its launch and evidence of low chain-of-thought monitorability of GPT-6 Astra before its launch. In both cases, safety researchers were asked to frame this evidence in a more positive light for the system card.”
+
+**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
+
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
-<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > several former safety staff from openai, anthropic, meta, and google deepmind gave sworn statements today about ai safety at the frontier companies. thread on parts of the statements that i found particularly noteworthy (🧵 ) https://t.co/TOrbUUGgBz
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/TOrbUUGgBz>
 
@@ -288034,6 +288191,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=orig>)
+
+## [@etbrooking · 2026-12-16T21:34:04+00:00](<https://x.com/i/status/2133314742748139915>)
+
+<!-- radar-post {"author":{"handle":"etbrooking","id":"498122538","name":"Emerson T. Brooking"},"kind":"repost","post_id":"2133314742748139915","post_url":"https://x.com/i/status/2133314742748139915","posted_at":"2026-12-16T21:34:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Closure of Anna's Archive is so galling because we know every major AI model has its roots in that data, and moreover, has been post-trained to not share that copyrighted material with users. So they really did loot the library, burn it down, and profit by selling the scraps.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@DMSabatini · 2026-12-16T21:46:08+00:00](<https://x.com/i/status/2133317781177176333>)
 
@@ -288075,6 +288241,74 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg>)
 
+## [@itseieio · 2026-12-16T22:02:27+00:00](<https://x.com/i/status/2133321884825698736>)
+
+<!-- radar-post {"author":{"handle":"itseieio","id":"1645542770566627330","name":"nolen"},"kind":"repost","link_card":{"title":"Internet Friends","url":"https://xkcd.com/3338/"},"links":["https://t.co/nb2ucwZUtW","https://xkcd.com/3338/"],"post_id":"2133321884825698736","post_url":"https://x.com/i/status/2133321884825698736","posted_at":"2026-12-16T22:02:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> crying in public at an xkcd https://t.co/nb2ucwZUtW
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Internet Friends**
+
+**Links** · <https://t.co/nb2ucwZUtW> · <https://xkcd.com/3338/>
+
+## [@eigenrobot · 2026-12-16T22:05:42+00:00](<https://x.com/i/status/2133322704652575149>)
+
+<!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","post_id":"2133322704652575149","post_url":"https://x.com/i/status/2133322704652575149","posted_at":"2026-12-16T22:05:42+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> if you're curious how the job market is going apparently we posted a software engineer role and got 10,000 applications for it
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@somethings_awry · 2026-12-16T22:10:21+00:00](<https://x.com/i/status/2133323873407963594>)
+
+<!-- radar-post {"author":{"handle":"somethings_awry","id":"917065218110492672","name":"Zweil"},"kind":"repost","post_id":"2133323873407963594","post_url":"https://x.com/i/status/2133323873407963594","posted_at":"2026-12-16T22:10:21+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I was a long term donator to Anna's Archive. Once OpenAI, Anthropic, and Google finished pillaging their collection of 72 million books and 239 million scientific papers for training data, they pulled the ladder up behind them. Another loss for humanity. 1.1 petabytes gone.
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@David_Kasten · 2026-12-16T22:15:41+00:00](<https://x.com/i/status/2133325214574330138>)
+
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"quote","links":["https://t.co/8rWbw2gXWD"],"media":[{"height":548,"id":"2133322238200012800","type":"photo","url":"https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg","width":1141}],"post_id":"2133322244432830532","post_url":"https://x.com/i/status/2133322244432830532","posted_at":"2026-12-16T22:03:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"reply","links":["https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing","https://riag.ri.gov/ai","https://substack.com/home/post/p-229590797","https://t.co/IehIk6mCV0","https://t.co/JUJIEAsETK","https://t.co/Y2VqrlFKwa"],"post_id":"2133246389547377120","post_url":"https://x.com/i/status/2133246389547377120","posted_at":"2026-12-16T17:02:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133246389547377120"},"quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This sort of thing is chilling to read, if you’re familiar with the reasons that most industrial accidents happen
+
+**Quote** · <https://x.com/i/status/2133322244432830532>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@Actuallykeltan · 2026-12-16T22:03:52+00:00](<https://x.com/i/status/2133322244432830532>) · Quoted by [@David_Kasten](<https://x.com/i/status/2133325214574330138>)
+
+<!-- radar-text quote_post.text -->
+> I hear this kind of extreme exhaustion is common in the labs https://t.co/8rWbw2gXWD
+
+**Quote** · <https://x.com/i/status/2133246389547377120>
+
+**Links** · <https://t.co/8rWbw2gXWD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=orig>)
+
+#### [@MrinankSharma · 2026-12-16T17:02:27+00:00](<https://x.com/i/status/2133246389547377120>) · Quoted by [@Actuallykeltan](<https://x.com/i/status/2133322244432830532>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Substack Post: https://t.co/Y2VqrlFKwa
+> Full Statement: https://t.co/JUJIEAsETK
+> More information about the lawsuit: https://t.co/IehIk6mCV0
+
+**Reply to** · <https://x.com/i/status/2133246386179097063> · archived separately
+
+**Links** · <https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing> · <https://riag.ri.gov/ai> · <https://substack.com/home/post/p-229590797> · <https://t.co/IehIk6mCV0> · <https://t.co/JUJIEAsETK> · <https://t.co/Y2VqrlFKwa>
+
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
 <!-- radar-post {"author":{"handle":"mindmoon_108","id":"1090957947474038786","name":"심월"},"kind":"repost","post_id":"2133327367779303834","post_url":"https://x.com/i/status/2133327367779303834","posted_at":"2026-12-16T22:24:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"original","post_id":"2133304419655819456","post_url":"https://x.com/i/status/2133304419655819456","posted_at":"2026-12-16T20:53:03+00:00"},"quotes":"https://x.com/i/status/2133304419655819456","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -288110,7 +288344,7 @@
 
 ## [@hilbertspaess · 2026-12-16T22:45:41+00:00](<https://x.com/i/status/2133332766368600541>)
 
-<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":2000,"id":"2133330905351782400","type":"photo","url":"https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg","width":2000}],"post_id":"2133332766368600541","post_url":"https://x.com/i/status/2133332766368600541","posted_at":"2026-12-16T22:45:41+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","media":[{"height":2000,"id":"2133330905351782400","type":"photo","url":"https://pbs.twimg.com/media/HZsdJ9HbAAATP_u.jpg","width":2000}],"post_id":"2133332766368600541","post_url":"https://x.com/i/status/2133332766368600541","posted_at":"2026-12-16T22:45:41+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > In my experience the leaders still at OpenAI just want to release models quickly. They don't understand the big picture, or don't want to think about it. Look at these quotes about Head of Safety Mia Glaese:
@@ -288121,7 +288355,7 @@
 >
 > &gt; "a safety researcher circulated an internal post titled '&#91;GPT-5.6 Sol] will be the most misaligned model OpenAI has ever released (so far)' … It is my understanding that the VP of Research of Alignment and Safety &#91;Mia] then told this researcher that they would not be promoted, in part, due to sharing this post."
 
-**Reposted by** @eli_lifland, @DKokotajlo · repost time unknown
+**Reposted by** @eli_lifland, @DKokotajlo, @allTheYud · repost time unknown
 
 **Media**
 
@@ -288225,6 +288459,19 @@
 **Quote** · <https://x.com/i/status/2133358044767715646> · archived separately
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@davidmanheim · 2026-12-17T01:29:16+00:00](<https://x.com/i/status/2133373934904942980>)
+
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2133373934904942980","post_url":"https://x.com/i/status/2133373934904942980","posted_at":"2026-12-17T01:29:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I often mention @ESYudkowsky's point that the level of safety at AI companies is worse than what was in place at Chernobyl when it melted down.
+>
+> These disclosures make that look wildly optimistic. I knew it was horrible, but this is worse than I expected.
+
+**Quote** · <https://x.com/i/status/2133309244091019528> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@ekryski · 2026-12-17T02:15:19+00:00](<https://x.com/i/status/2133385520512458841>)
 
