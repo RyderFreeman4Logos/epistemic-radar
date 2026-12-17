@@ -294169,6 +294169,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133300326853902336/vid/avc1/1920x1080/GQYTae8kObv5LcVr.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133300326853902336/img/VwLy4oMdJFpIhEK-.jpg>)
 
+## [@tombibbys · 2026-12-17T15:38:46+00:00](<https://x.com/i/status/2133587715744788721>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/SxN0qdlTrW"],"media":[{"height":2377,"id":"2133586431930974208","type":"photo","url":"https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q.jpg","width":2618}],"post_id":"2133587715744788721","post_url":"https://x.com/i/status/2133587715744788721","posted_at":"2026-12-17T15:38:46+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> There are billions of people on this planet who have no idea that their lives are in danger.
+>
+> If they were told that a few companies are on track to build machines that are smarter than all humans and could kill everyone, what would they say?
+>
+> We have a duty to protect them. https://t.co/SxN0qdlTrW
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/SxN0qdlTrW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q?format=jpg&amp;name=orig>)
+
 ## [@AnthropicAI · 2026-12-17T17:21:04+00:00](<https://x.com/i/status/2133613460378243115>)
 
 <!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://t.co/Yfx1KLsmJ2","https://www.anthropic.com/conjectures"],"media":[{"duration":19.7,"format":"video/mp4","height":1080,"id":"2133612376008114176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4","width":1920}],"post_id":"2133613460378243115","post_url":"https://x.com/i/status/2133613460378243115","posted_at":"2026-12-17T17:21:04+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294189,6 +294210,26 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)
+
+## [@jareddk · 2026-12-17T17:36:21+00:00](<https://x.com/i/status/2133617308648251404>)
+
+<!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","link_card":{"title":"Introducing Claude Conjectures","url":"https://anthropic.com/conjectures"},"links":["https://anthropic.com/conjectures","https://t.co/FZnf3gPGIy"],"post_id":"2133617308648251404","post_url":"https://x.com/i/status/2133617308648251404","posted_at":"2026-12-17T17:36:21+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> Over the past two months, our biology team at Anthropic has worked alongside teams of Claude agents to generate tens of thousands of candidate discoveries from publicly available genomic data, including one that may explain why sharks have such a good sense of smell and one that suggests that cells could inherit the sequence of a protein without inheriting a gene for it.
+>
+> Today, we’re releasing several hundred of the most promising candidates as Claude Conjectures. There are far more ideas here than we can pursue ourselves, so we’re also providing up to $100M in grants for scientists to investigate them. And if that goes well, I hope we can expand our grants program in the future!
+>
+> This work builds on a ton of prior scientific research, and biologists outside Anthropic helped shape it with their feedback along the way. I’m excited to see what we can learn from it together: https://t.co/FZnf3gPGIy
+
+**Reposted by** @mooncat_is · repost time unknown
+
+**Introducing Claude Conjectures**
+
+<!-- radar-text link_card.description -->
+> An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.
+
+**Links** · <https://anthropic.com/conjectures> · <https://t.co/FZnf3gPGIy>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
