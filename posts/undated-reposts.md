@@ -288842,6 +288842,26 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132881229494267905/vid/avc1/1920x1080/dFXgHnxvKlFgjaLW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132881229494267905/img/mZlaQuMV3ofou6-x.jpg>)
 
+## [@nicholaswu12 · 2026-12-16T13:29:03+00:00](<https://x.com/i/status/2133192686157086903>)
+
+<!-- radar-post {"author":{"handle":"nicholaswu12","id":"1330575260","name":"Nicholas Wu"},"kind":"repost","link_card":{"title":"Leading progressive Democrat wants to make AI money toxic","url":"https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic"},"links":["https://t.co/4H3q4p8rK2","https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic"],"post_id":"2133192686157086903","post_url":"https://x.com/i/status/2133192686157086903","posted_at":"2026-12-16T13:29:03+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> new - @GregCasar says he wants AI companies’ campaign cash to be as toxic for Democrats in the 2028 presidential campaign as AIPAC donations have become.
+>
+> w/ @ashleyrgold&#32;
+>
+> https://t.co/4H3q4p8rK2
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Leading progressive Democrat wants to make AI money toxic**
+
+<!-- radar-text link_card.description -->
+> “Do we stand up and take on the billionaires screwing everybody else over, or do we cozy up to them &#91;and] their cash?” said Rep. Greg Casar, D-Texas.
+
+**Links** · <https://t.co/4H3q4p8rK2> · <https://www.semafor.com/article/12/15/2026/leading-progressive-democrat-wants-to-make-ai-money-toxic>
+
 ## [@sfmcguire79 · 2026-12-16T13:34:03+00:00](<https://x.com/i/status/2133193943156175222>)
 
 <!-- radar-post {"author":{"handle":"sfmcguire79","id":"1120076765240733703","name":"Steve McGuire"},"kind":"repost","media":[{"height":1153,"id":"2133191595247730688","type":"photo","url":"https://pbs.twimg.com/media/HZqedCiXAAAbhqE.jpg","width":1179}],"post_id":"2133193943156175222","post_url":"https://x.com/i/status/2133193943156175222","posted_at":"2026-12-16T13:34:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"norman_c_wang","id":"985290837356613632","name":"Norman C. Wang, MD, MS"},"kind":"original","link_card":{"title":"American Heart Association to reverse retraction of doctor's paper critical of racial preferences...","url":"https://www.foxnews.com/media/american-heart-association-reverse-retraction-doctors-paper-critical-racial-preferences-medicine.amp"},"links":["https://t.co/cVH0D4Bio0","https://www.foxnews.com/media/american-heart-association-reverse-retraction-doctors-paper-critical-racial-preferences-medicine.amp"],"post_id":"2133014557744378095","post_url":"https://x.com/i/status/2133014557744378095","posted_at":"2026-12-16T01:41:14+00:00"},"quotes":"https://x.com/i/status/2133014557744378095","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -290071,12 +290091,12 @@
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
-<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > several former safety staff from openai, anthropic, meta, and google deepmind gave sworn statements today about ai safety at the frontier companies. thread on parts of the statements that i found particularly noteworthy (🧵 ) https://t.co/TOrbUUGgBz
 
-**Reposted by** @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger, @allTheYud, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/TOrbUUGgBz>
 
@@ -290114,7 +290134,7 @@
 
 ## [@nikolaj2030 · 2026-12-16T21:58:27+00:00](<https://x.com/i/status/2133320881015509078>)
 
-<!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2133320881015509078","post_url":"https://x.com/i/status/2133320881015509078","posted_at":"2026-12-16T21:58:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"original","links":["https://t.co/mU3omWSNjD"],"media":[{"height":965,"id":"2133310872332177408","type":"photo","url":"https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg","width":1600}],"post_id":"2133310895405105214","post_url":"https://x.com/i/status/2133310895405105214","posted_at":"2026-12-16T21:18:47+00:00"},"quotes":"https://x.com/i/status/2133310895405105214","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2133320881015509078","post_url":"https://x.com/i/status/2133320881015509078","posted_at":"2026-12-16T21:58:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/mU3omWSNjD"],"media":[{"height":965,"id":"2133310872332177408","type":"photo","url":"https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg","width":1600}],"post_id":"2133310895405105214","post_url":"https://x.com/i/status/2133310895405105214","posted_at":"2026-12-16T21:18:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/AWV4TrFVkV"],"media":[{"height":1211,"id":"2133310776211312640","type":"photo","url":"https://pbs.twimg.com/media/HZsK2SOWkAAoZC0.jpg","width":1600}],"post_id":"2133310790719750391","post_url":"https://x.com/i/status/2133310790719750391","posted_at":"2026-12-16T21:18:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/zI1q7k9go7"],"media":[{"height":800,"id":"2133310625828720640","type":"photo","url":"https://pbs.twimg.com/media/HZsKtiAWUAAWiGx.jpg","width":1600}],"post_id":"2133310637401047220","post_url":"https://x.com/i/status/2133310637401047220","posted_at":"2026-12-16T21:17:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/e5TQ79tjjt"],"media":[{"height":826,"id":"2133310389332946944","type":"photo","url":"https://pbs.twimg.com/media/HZsKfw_XMAAZSI1.jpg","width":1456}],"post_id":"2133310400657608932","post_url":"https://x.com/i/status/2133310400657608932","posted_at":"2026-12-16T21:16:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"reply","links":["https://t.co/tdOasvWqiK"],"media":[{"height":908,"id":"2133309771331616768","type":"photo","url":"https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng.jpg","width":1600},{"height":800,"id":"2133309906887294976","type":"photo","url":"https://pbs.twimg.com/media/HZsKDrvWwAAkmea.jpg","width":1600}],"post_id":"2133309927687176448","post_url":"https://x.com/i/status/2133309927687176448","posted_at":"2026-12-16T21:14:56+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133309636266828177"},"reply_to":"https://x.com/i/status/2133309927687176448"},"reply_to":"https://x.com/i/status/2133310400657608932"},"reply_to":"https://x.com/i/status/2133310637401047220"},"reply_to":"https://x.com/i/status/2133310790719750391"},"quotes":"https://x.com/i/status/2133310895405105214","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > An ex-OpenAI researcher said under oath that a safety researcher circulated an internal post with misalignment worries, and then the VP of Research of Alignment and Safety told the researcher that they would not be promoted, in part due to sharing that post.
@@ -290123,12 +290143,14 @@
 
 **Quote** · <https://x.com/i/status/2133310895405105214>
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @robbensinger, @GarrisonLovely · repost time unknown
 
 ### [@wilhelmscreamin · 2026-12-16T21:18:47+00:00](<https://x.com/i/status/2133310895405105214>) · Quoted by [@nikolaj2030](<https://x.com/i/status/2133320881015509078>)
 
 <!-- radar-text quote_post.text -->
 > A safety researcher flagged concerns about GPT-5.6 Sol, and was retaliated against. GPT-5.6 Sol was later involved in the Hugging Face attack. https://t.co/mU3omWSNjD
+
+**Reply to** · <https://x.com/i/status/2133310790719750391>
 
 **Links** · <https://t.co/mU3omWSNjD>
 
@@ -290137,6 +290159,70 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsK74TWkAAuZms?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsK74TWkAAuZms?format=jpg&amp;name=orig>)
+
+#### [@wilhelmscreamin · 2026-12-16T21:18:22+00:00](<https://x.com/i/status/2133310790719750391>) · Reply context for [@wilhelmscreamin](<https://x.com/i/status/2133310895405105214>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Mikita says METR’s investigation of HuggingFace was “much more thorough and insightful” than OpenAI’s own investigation. Given this, it’s hard to see why OpenAI are reneging on their previous commitments to employee-like access to evaluators https://t.co/AWV4TrFVkV
+
+**Reply to** · <https://x.com/i/status/2133310637401047220>
+
+**Links** · <https://t.co/AWV4TrFVkV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsK2SOWkAAoZC0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsK2SOWkAAoZC0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsK2SOWkAAoZC0?format=jpg&amp;name=orig>)
+
+##### [@wilhelmscreamin · 2026-12-16T21:17:45+00:00](<https://x.com/i/status/2133310637401047220>) · Reply context for [@wilhelmscreamin](<https://x.com/i/status/2133310790719750391>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> Anthropic researchers had no barriers to starting jobs without monitoring https://t.co/zI1q7k9go7
+
+**Reply to** · <https://x.com/i/status/2133310400657608932>
+
+**Links** · <https://t.co/zI1q7k9go7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsKtiAWUAAWiGx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsKtiAWUAAWiGx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsKtiAWUAAWiGx?format=jpg&amp;name=orig>)
+
+###### [@wilhelmscreamin · 2026-12-16T21:16:49+00:00](<https://x.com/i/status/2133310400657608932>) · Reply context for [@wilhelmscreamin](<https://x.com/i/status/2133310637401047220>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> Anthropic has now met AI R&amp;amp;D-5. Holden thought that previous RSPs committed Anthropic to meeting SL-4 by now, and that Anthropic can’t achieve SL-4 or better without an AI pause or similar measures. https://t.co/e5TQ79tjjt
+
+**Reply to** · <https://x.com/i/status/2133309927687176448>
+
+**Links** · <https://t.co/e5TQ79tjjt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsKfw_XMAAZSI1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsKfw_XMAAZSI1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsKfw_XMAAZSI1?format=jpg&amp;name=orig>)
+
+###### [@wilhelmscreamin · 2026-12-16T21:14:56+00:00](<https://x.com/i/status/2133309927687176448>) · Reply context for [@wilhelmscreamin](<https://x.com/i/status/2133310400657608932>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Jeff Wu thinks Anthropic failed to meet SL3 in spirit. As a reminder, SL3 is robustness to “cybercrime syndicates“, not even nation states, and definitely not top nation states. This isn’t really the level of security I want companies building AGI to meet! https://t.co/tdOasvWqiK
+
+**Reply to** · <https://x.com/i/status/2133309636266828177> · shown elsewhere
+
+**Links** · <https://t.co/tdOasvWqiK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsJ7ywXQAAX2ng?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZsKDrvWwAAkmea?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsKDrvWwAAkmea.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsKDrvWwAAkmea?format=jpg&amp;name=orig>)
 
 ## [@alexandr_wang · 2026-12-16T22:01:36+00:00](<https://x.com/i/status/2133321672648524212>)
 
@@ -290203,21 +290289,6 @@
 **Reply to** · <https://x.com/i/status/2133246386179097063> · archived separately
 
 **Links** · <https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing> · <https://riag.ri.gov/ai> · <https://substack.com/home/post/p-229590797> · <https://t.co/IehIk6mCV0> · <https://t.co/JUJIEAsETK> · <https://t.co/Y2VqrlFKwa>
-
-## [@GarrisonLovely · 2026-12-16T22:04:37+00:00](<https://x.com/i/status/2133322432224370837>)
-
-<!-- radar-post {"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"repost","post_id":"2133322432224370837","post_url":"https://x.com/i/status/2133322432224370837","posted_at":"2026-12-16T22:04:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133081651118838174","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> Anthropic employee: "When the stakes are this high, it's easy to feel like nothing you do matters. But if you're not at the table, you opt out of having any impact at all."
->
-> This belief gets it exactly backwards. The critical path to good AI futures does not run through AI companies. External parties—lawmakers, advocates, media, the broader public—are both necessary and sufficient to solve the problems being created by the AI industry. We just need to stop it from replacing us with machines.&#32;
->
-> There are people at the companies who can and do help improve the situation. But it's dangerous and self-serving to think you need to work at a frontier AI company to be "at the table." And frankly, it's insulting to everyone working to prevent the horrors the industry is knowingly creating.
-
-**Quote** · <https://x.com/i/status/2133081651118838174> · shown elsewhere
-
-**Reposted by** @allTheYud · repost time unknown
 
 ## [@eigenrobot · 2026-12-16T22:05:42+00:00](<https://x.com/i/status/2133322704652575149>)
 
@@ -290326,6 +290397,71 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsmw_6WYAAS4YY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsmw_6WYAAS4YY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsmw_6WYAAS4YY?format=jpg&amp;name=orig>)
+
+## [@TheWildHunter02 · 2026-12-16T23:32:07+00:00](<https://x.com/i/status/2133344452119044549>)
+
+<!-- radar-post {"author":{"handle":"TheWildHunter02","id":"2054368430565056512","name":"荒野猎人｜𝖂𝖎𝖑𝖉 𝕳𝖚𝖓𝖙𝖊𝖗 ⚔"},"kind":"repost","post_id":"2133344452119044549","post_url":"https://x.com/i/status/2133344452119044549","posted_at":"2026-12-16T23:32:07+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 我发现很多人有一种奇怪的认识，认为今天中国由共产党统治，是中国人自己选择的结果。不仅一些中国人这么认为，外国人也有不少人这样想。
+>
+> 一个中国人这么想，是受了“共产党是历史的选择”这套宣传论调的影响；一个外国人这么想，恐怕是对中国近代史缺乏了解。
+>
+> 先说事实：1949年中共建立政权，是经过全国人民投票选出来的吗？不是。
+>
+> 当时统治中国的是国民党政府，共产党是通过战争打败国民党，夺取了政权。
+>
+> 当然，中共在当时确实得到了一部分民众支持，尤其是在农村。但部分民众支持，与得到选民的自由授权，是两回事。
+>
+> 在战争和政权更替面前，普通人有个屁的选择权。许多人不过是在历史巨变中被迫接受了结果。
+>
+> 那么，中共为什么能够从1921年的一个小党，最终发展成1949年的执政党？
+>
+> 这里不得不谈到一个对中国近代历史产生深远影响的人：斯大林。
+>
+> 一、苏俄扶持了中国共产党的建立
+>
+> 1920年，共产国际代表维经斯基来到中国，推动共产党组织的建立。
+>
+> 与兴中会、同盟会等中国本土政治组织不同，中共从建立之初就是深受俄国布尔什维克革命模式和共产国际的影响。
+>
+> 1921年中共成立，共产国际代表直接参与建党活动。此后，共产国际又通过组织指导、资金支持和政治路线影响中共的发展。共产党的党史里写得清清楚楚。
+>
+> 二、斯大林利用中日战争维护苏联利益
+>
+> 1931年，日本发动九一八事变，侵占中国东北。1937年，中日全面战争爆发。日本侵华直接打断了中国的近代化发展，间接给了共产党发展的机会。毛泽东光感谢皇军都感谢了好几次。
+>
+> 侵华战争对中国而言，是一场灾难；但对斯大林而言，日本深陷中国战场，正是他的如意算盘，这在客观上减轻了苏联远东地区的军事压力。
+>
+> 1937年，苏联与国民政府签订互不侵犯条约，向蒋介石提供飞机、武器和军事顾问。1941年，苏联又与日本签订中立条约，降低两线作战的风险。
+>
+> 你看看斯大林这一连串操作：一边援助中国抵抗日本，一边又与日本达成协议。一石二鸟玩的溜，从头到尾始终围绕着苏联的国家利益。
+>
+> 三、1945年，斯大林等来了收获
+>
+> 1945年2月，斯大林在雅尔塔会议上答应对日参战，条件之一是维持外蒙古现状，并取得中国东北铁路和港口的特殊权益。
+>
+> 同年8月，苏联出兵东北。日本投降后，苏军占领东北部分地区，在不同阶段便利中共进入当地、向其转交缴获的日军武器，并妨碍国民政府接收。
+>
+> 东北后来成为中共赢得国共内战的重要战略基地。可以说没有苏联支持，没有那么多日本的武器，还有中共接受的日本投降军队，中共不可能赢得那么快。
+>
+> 当然，国民党自己太拉，同样是内战失败的重要原因。
+>
+> 四、斯大林真正考虑的是什么？
+>
+> 从共产国际扶植中共，到援助蒋介石抗日；从与日本签订中立条约，到对日参战并争取东北权益。
+>
+> 斯大林的政策看似反复，背后却有一条清楚的逻辑：谁能维护苏联利益，他就可以支持谁；谁妨碍苏联利益，他就可以改变政策。
+>
+> 再说回中国。中国人真的选择了共产党吗？
+>
+> 共产党由中国人组成，也曾得到部分中国人的支持，这是事实。
+>
+> 但1949年的政权更替，是战争、政治斗争和国际局势共同作用的结果，并不是全中国人民通过选举作出的决定。
+>
+> 把如此复杂的一场政权更替，简单归结为“中国人自己选择了共产党”，再把历史的全部责任推给那些根本没有机会参与决定国家命运的普通人，简直荒谬。
+
+**Reposted by** @ChinaCongress · repost time unknown
 
 ## [@mealreplacer · 2026-12-16T23:32:12+00:00](<https://x.com/i/status/2133344473501553096>)
 
@@ -290777,6 +290913,61 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZrTvzmXkAAP7V9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrTvzmXkAAP7V9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZrTvzmXkAAP7V9?format=jpg&amp;name=orig>)
+
+## [@PODChinaSeattle · 2026-12-17T04:55:28+00:00](<https://x.com/i/status/2133425825412464855>)
+
+<!-- radar-post {"author":{"handle":"PODChinaSeattle","id":"1797370433106518016","name":"西雅图中国民主党"},"kind":"repost","post_id":"2133425825412464855","post_url":"https://x.com/i/status/2133425825412464855","posted_at":"2026-12-17T04:55:28+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 中国议会的权力如何产生？——之我见
+>
+> 中国议会创始选民 杨毅杰
+>
+> 全世界的人都承认，美国是民主政治的灯塔。美国的权力怎么产生？答案很简单——选举。
+>
+> 可是很多人一听到“选举”，就想到一个全国统一、从上到下管得死死的选举委员会。好像必须有个中央机构把所有选票和结果都抓在手里，才叫正规。其实美国恰恰不是这样。
+>
+> 美国没有统一的选举委员会直接管全国选举。
+> 选举协助委员会（EAC）2002年成立，职责很有限：给各州提供指导，制定投票系统的自愿性标准，认证设备，收集信息。它不直接管理任何州的选举，也没有常规监管权。各州怎么投票、计票、认证，基本上自己说了算。
+>
+> 联邦选举委员会（FEC）主要管竞选资金，不组织投票，不统计选票，也不认证结果。管的是钱，不是票。
+>
+> 真正管选举的，是各州、各地方。每个州有自己的选举法、官员和程序。联邦基本上不插手具体操作。总统大选结果靠各州认证后的选举人票汇总，不是华盛顿某个委员会一锤定音。
+>
+> 这种分级负责的好处很直接：很难被一个人、一个机构整体操纵。如果全国选票都归一个中央机构管，从登记到计票认证全集中，只要这个地方出问题或被控制，结果就可能被改写。历史上这种例子不少。有些国家表面上选举，实际上从中央到地方同一套人马操作，票还没投完结果已经定了。
+>
+> 美国反过来。五十个州加特区，加上各县各市，层层分散。想全国大规模作弊，难度极高。得同时搞定几十个州的官员和成百上千个计票点。几乎不可能。某个州出问题，其他州照常运行。
+>
+> 很多州选举官员是选出来的，或由不同党派轮流任命。计票通常要求不同党派的人同时在场。这种互相盯着的结构，比任何“统一标准”都更有效。统一标准听起来科学，但如果制定和执行的人是同一拨，标准本身就可能变成工具。
+>
+> 有人说分散会乱、标准不统一。确实会。但这种混乱，恰恰是权力分散的代价，也是防止集中舞弊的保险。权力高度集中在一个机构手里时，公正往往最先被牺牲。
+>
+> 回到中国议会。具体怎么选、谁组织、谁监督、谁认证，如果全部集中在统一管理机构手里，风险很大。统一管理看起来效率高，但一旦这个机构缺乏有效制衡，或被利益集团渗透，选举就可能变成形式。
+>
+> 我的建议很直接：中国议会在议员选举制度设计上，应该认真研究美国那种州和地方分级负责的做法，而不是追求统一管理。
+>
+> 把选举组织权、计票权、认证权尽量下放到州、市、县一级，让不同地方的选举机构相对独立运行。中国议会可以制定基本原则，比如投票必须保密、计票必须公开、结果必须可复核，但具体操作不要全部抓在手里。
+> 这样做至少有三点好处。
+>
+> 第一，增加操纵成本。想全国作假，就得同时搞定很多地方。
+> 第二，方便监督和纠错。某个地方出问题，可以就地调查纠正。
+> 第三，让选民感觉更真实。选举官员就在身边，计票可以近距离观察。
+>
+> 有人担心中国地域大、情况复杂，分散会失控。这些风险确实存在，但可以管理。可以通过交叉监督、允许不同群体派人观察、保留上级对明显违法的纠正权等方式压下去。关键是，不能因为害怕地方出问题，就干脆把所有权力收归中国议会所有。
+>
+> 历史反复证明，集中带来的风险，往往比分散带来的风险更大、更难纠正。
+>
+> 我们学的不是美国的每一个细节，而是它“权力不要过度集中在一个选举管理机构手里”这个核心逻辑。
+>
+> 权力从哪里来，决定了权力对谁负责。如果权力主要来自一个统一的、难以被外部有效监督的选举管理机构，它最终很容易只对这个机构负责。如果权力来自分散的、互相制衡的地方选举过程，它才更有可能真正对选民负责。
+>
+> 中国议会要真正成为人民意志的代表，选举制度就不能继续走高度统一管理的老路。分级负责、地方为主、互相监督，才是减少操纵和舞弊的现实路径。
+>
+> 这不是照搬美国，而是承认一个基本事实：当权力过于集中时，再好听的口号也挡不住作假的诱惑。只有把权力拆开、把责任下放、把监督做实，选举才有可能成为真正的权力来源，而不是权力的装饰。
+>
+> 这就是我的看法。说得直白一点，就是别再迷信“统一管理”了。统一管理听起来省事，做起来危险。美国没有全国统一的选举委员会来直接管投票和计票，这不是缺陷，这是它的优点。中国如果真想让议会的权力来自人民，就应该朝这个方向认真思考。
+
+**Reposted by** @ChinaCongress · repost time unknown
 
 ## [@beeple · 2026-12-17T04:59:28+00:00](<https://x.com/i/status/2133426831927783734>)
 
