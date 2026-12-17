@@ -148077,6 +148077,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HVRyQV1a4AADITf?format=jpg&amp;name=orig>)
 
+## [@stevegraham · 2026-10-23T01:19:57+00:00](<https://x.com/i/status/2113440254237827095>)
+
+<!-- radar-post {"author":{"handle":"stevegraham","id":"1831053750456274944","name":"Stevie Graham (new account)"},"kind":"repost","post_id":"2113440254237827095","post_url":"https://x.com/i/status/2113440254237827095","posted_at":"2026-10-23T01:19:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neonmodder123","id":"1955547625798631424","name":"neon"},"kind":"original","link_card":{"title":"GitHub - EthanArbuckle/fairplay-decrypt: Offline FairPlay App Store IPA decryption with independent...","url":"https://github.com/EthanArbuckle/fairplay-decrypt"},"links":["https://github.com/EthanArbuckle/fairplay-decrypt","https://t.co/qNHBWMJneb"],"post_id":"2112906262044094970","post_url":"https://x.com/i/status/2112906262044094970","posted_at":"2026-10-21T13:58:03+00:00"},"quotes":"https://x.com/i/status/2112906262044094970","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> WOW! It’s finally happened! Full offline static decryption of FairPlay encrypted AppStore apps. The broader implications of this are huge. The FairPlay components are insanely obfuscated and have been the subject of research for years. It actually might finally be completely over
+
+**Quote** · <https://x.com/i/status/2112906262044094970>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@neonmodder123 · 2026-10-21T13:58:03+00:00](<https://x.com/i/status/2112906262044094970>) · Quoted by [@stevegraham](<https://x.com/i/status/2113440254237827095>)
+
+<!-- radar-text quote_post.text -->
+> HOLY SHIT?!! https://t.co/qNHBWMJneb
+
+**GitHub - EthanArbuckle/fairplay-decrypt: Offline FairPlay App Store IPA decryption with independent...**
+
+<!-- radar-text quote_post.link_card.description -->
+> Offline FairPlay App Store IPA decryption with independent key derivation - EthanArbuckle/fairplay-decrypt
+
+**Links** · <https://github.com/EthanArbuckle/fairplay-decrypt> · <https://t.co/qNHBWMJneb>
+
 ## [@wfithian · 2026-10-23T01:51:36+00:00](<https://x.com/i/status/2113448221301502215>)
 
 <!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2113448221301502215","post_url":"https://x.com/i/status/2113448221301502215","posted_at":"2026-10-23T01:51:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113437710065311970","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
