@@ -274834,6 +274834,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2131500339186814976/vid/avc1/1920x1080/nFLISetuGWsnqKCR.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131500339186814976/img/VIIvJUvP-gKN2b7F.jpg>)
 
+## [@NateSilver538 · 2026-12-11T21:29:47+00:00](<https://x.com/i/status/2131501725202665506>)
+
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2131501725202665506","post_url":"https://x.com/i/status/2131501725202665506","posted_at":"2026-12-11T21:29:47+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131363619136819224","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Well, we've never before had a technology that is 1a) this powerful, 1b) advancing this quickly, 1c) developed almost entirely by the private sector, and yet 2) so unregulated.
+
+**Quote** · <https://x.com/i/status/2131363619136819224> · shown elsewhere
+
+**Reposted by** @robertwiblin · repost time unknown
+
 ## [@alphalein · 2026-12-11T21:30:03+00:00](<https://x.com/i/status/2131501791179395166>)
 
 <!-- radar-post {"author":{"handle":"alphalein","id":"374525583","name":"Lei Wang"},"kind":"repost","media":[{"height":1706,"id":"2131501777384325120","type":"photo","url":"https://pbs.twimg.com/media/HZSdkscbQAA-gxG.jpg","width":1279},{"height":1706,"id":"2131501777312960512","type":"photo","url":"https://pbs.twimg.com/media/HZSdksLaUAAfikl.jpg","width":1279},{"height":1707,"id":"2131501777308844032","type":"photo","url":"https://pbs.twimg.com/media/HZSdksKbgAAD8ih.jpg","width":1280}],"post_id":"2131501791179395166","post_url":"https://x.com/i/status/2131501791179395166","posted_at":"2026-12-11T21:30:03+00:00","repost_time":null,"reposted_by":[{"handle":"mtrainier2020","id":"1141738094485315584","name":"Rainier"}]} -->
@@ -285359,14 +285370,14 @@
 
 ## [@julianboolean_ · 2026-12-15T20:46:21+00:00](<https://x.com/i/status/2132940345650667940>)
 
-<!-- radar-post {"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"repost","post_id":"2132940345650667940","post_url":"https://x.com/i/status/2132940345650667940","posted_at":"2026-12-15T20:46:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"original","post_id":"1959381746207912263","post_url":"https://x.com/i/status/1959381746207912263","posted_at":"2025-08-23T22:26:26+00:00"},"quotes":"https://x.com/i/status/1959381746207912263","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"repost","post_id":"2132940345650667940","post_url":"https://x.com/i/status/2132940345650667940","posted_at":"2026-12-15T20:46:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"julianboolean_","id":"1677449576427520003","name":"Julian"},"kind":"original","post_id":"1959381746207912263","post_url":"https://x.com/i/status/1959381746207912263","posted_at":"2025-08-23T22:26:26+00:00"},"quotes":"https://x.com/i/status/1959381746207912263","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > the biggest lesson I've learned from the last year is that this tweet was completely wrong
 
 **Quote** · <https://x.com/i/status/1959381746207912263>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @robertwiblin · repost time unknown
 
 ### [@julianboolean_ · 2025-08-23T22:26:26+00:00](<https://x.com/i/status/1959381746207912263>) · Quoted by [@julianboolean_](<https://x.com/i/status/2132940345650667940>)
 
@@ -285594,6 +285605,15 @@
 **Reply to** · <https://x.com/i/status/2132940783993172469> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@RatOrthodox · 2026-12-15T22:01:19+00:00](<https://x.com/i/status/2132959212770824278>)
+
+<!-- radar-post {"author":{"handle":"RatOrthodox","id":"1360367297500741642","name":"Brangus🔍⏹️"},"kind":"repost","post_id":"2132959212770824278","post_url":"https://x.com/i/status/2132959212770824278","posted_at":"2026-12-15T22:01:19+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> i have an idea! seems like the anthropic leadership isn't sufficiently x-risk pilled. maybe the most x-risk pilled employees should split off and start their own more x-risk pilled capabilities lab.
+
+**Reposted by** @robertwiblin · repost time unknown
 
 ## [@fdrmg · 2026-12-15T22:05:29+00:00](<https://x.com/i/status/2132960262420681117>)
 
@@ -285966,6 +285986,32 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132981338441748480/vid/avc1/1080x1350/yv_Hn6dFD8VdLBNJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132981338441748480/img/Rw5Q5yj26mix9dJD.jpg>)
+
+## [@eccentric1ty · 2026-12-15T23:49:21+00:00](<https://x.com/i/status/2132986399305724199>)
+
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2132986399305724199","post_url":"https://x.com/i/status/2132986399305724199","posted_at":"2026-12-15T23:49:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adonis_singh","id":"1591379820658696192","name":"adi"},"kind":"quote","links":["https://t.co/SBWTzB4luO"],"media":[{"height":1373,"id":"2132931000619368449","type":"photo","url":"https://pbs.twimg.com/media/HZmxcb5WAAEgJwB.png","width":2016}],"post_id":"2132931253859139717","post_url":"https://x.com/i/status/2132931253859139717","posted_at":"2026-12-15T20:10:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132907661876142081"},"quotes":"https://x.com/i/status/2132931253859139717","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> The way AI takeover starts is by a massive swarm of automated AI researchers at an AI company misleading the comparatively tiny number of humans watching them about what they're up to
+
+**Quote** · <https://x.com/i/status/2132931253859139717>
+
+**Reposted by** @robertwiblin · repost time unknown
+
+### [@adonis_singh · 2026-12-15T20:10:13+00:00](<https://x.com/i/status/2132931253859139717>) · Quoted by [@eccentric1ty](<https://x.com/i/status/2132986399305724199>)
+
+<!-- radar-text quote_post.text -->
+> this is very mind bending https://t.co/SBWTzB4luO
+
+**Quote** · <https://x.com/i/status/2132907661876142081> · archived separately
+
+**Links** · <https://t.co/SBWTzB4luO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmxcb5WAAEgJwB?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZmxcb5WAAEgJwB.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZmxcb5WAAEgJwB?format=png&amp;name=orig>)
 
 ## [@jackclarkSF · 2026-12-16T00:04:29+00:00](<https://x.com/i/status/2132990207804751953>)
 
@@ -286861,7 +286907,7 @@
 
 ## [@calebwatney · 2026-12-16T04:21:24+00:00](<https://x.com/i/status/2133054863781109978>)
 
-<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","post_id":"2133054863781109978","post_url":"https://x.com/i/status/2133054863781109978","posted_at":"2026-12-16T04:21:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132995321836052915","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > A national security expert told me yesterday he's more worried about side channel attacks than about AI "just" breaking encryption.
@@ -286870,7 +286916,7 @@
 
 **Quote** · <https://x.com/i/status/2132995321836052915> · shown elsewhere
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@JoelDeTeves · 2026-12-16T04:32:33+00:00](<https://x.com/i/status/2133057669963608501>)
 
@@ -287740,7 +287786,7 @@
 
 ## [@choblin29 · 2026-12-16T15:54:57+00:00](<https://x.com/i/status/2133229399956996173>)
 
-<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","media":[{"height":400,"id":"2133216492351373313","type":"photo","url":"https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png","width":400},{"height":1600,"id":"2133227838547402752","type":"photo","url":"https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg","width":1236},{"height":1600,"id":"2133227888568627200","type":"photo","url":"https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg","width":1236}],"post_id":"2133229399956996173","post_url":"https://x.com/i/status/2133229399956996173","posted_at":"2026-12-16T15:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","media":[{"height":400,"id":"2133216492351373313","type":"photo","url":"https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png","width":400},{"height":1600,"id":"2133227838547402752","type":"photo","url":"https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg","width":1236},{"height":1600,"id":"2133227888568627200","type":"photo","url":"https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg","width":1236}],"post_id":"2133229399956996173","post_url":"https://x.com/i/status/2133229399956996173","posted_at":"2026-12-16T15:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > 🚨BREAKING: THIS IS ABSOLUTELY SURREAL.
@@ -287753,7 +287799,7 @@
 >
 > The allegation comes from former OpenAI safety researcher Jasmine Wang.
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @robertwiblin · repost time unknown
 
 **Media**
 
