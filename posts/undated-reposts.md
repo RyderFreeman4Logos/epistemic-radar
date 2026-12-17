@@ -286306,7 +286306,7 @@
 
 ## [@hendrycks · 2026-12-15T19:47:57+00:00](<https://x.com/i/status/2132925650025718182>)
 
-<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://anthropic.ml","https://t.co/mk9SEWqe75"],"post_id":"2132925650025718182","post_url":"https://x.com/i/status/2132925650025718182","posted_at":"2026-12-15T19:47:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"quotes":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","links":["https://anthropic.ml","https://t.co/mk9SEWqe75"],"post_id":"2132925650025718182","post_url":"https://x.com/i/status/2132925650025718182","posted_at":"2026-12-15T19:47:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"quote","post_id":"2132902564202947017","post_url":"https://x.com/i/status/2132902564202947017","posted_at":"2026-12-15T18:16:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132796363238678811"},"quotes":"https://x.com/i/status/2132902564202947017","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > If you looked at actions instead of words, it was clear years ago that Anthropic leadership prioritizes power over safety.
@@ -286321,7 +286321,7 @@
 
 **Quote** · <https://x.com/i/status/2132902564202947017>
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://anthropic.ml> · <https://t.co/mk9SEWqe75>
 
@@ -288674,12 +288674,12 @@
 
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
-<!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > BREAKING: States sue OpenAI, Anthropic, other labs to halt frontier AI development https://t.co/nTmxKyLOG1
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @robbensinger, @GarrisonLovely · repost time unknown
 
 **States sue OpenAI, Anthropic, other labs to halt frontier AI development**
 
@@ -288907,7 +288907,7 @@
 
 ## [@kriegman · 2026-12-16T13:56:39+00:00](<https://x.com/i/status/2133199628984045596>)
 
-<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"reply","post_id":"2132859112035852701","post_url":"https://x.com/i/status/2132859112035852701","posted_at":"2026-12-15T15:23:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132853524518129945"},"quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"repost","post_id":"2133199628984045596","post_url":"https://x.com/i/status/2133199628984045596","posted_at":"2026-12-16T13:56:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"reply","post_id":"2132859112035852701","post_url":"https://x.com/i/status/2132859112035852701","posted_at":"2026-12-15T15:23:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kriegman","id":"278243464","name":"Zac Kriegman"},"kind":"quote","post_id":"2132853524518129945","post_url":"https://x.com/i/status/2132853524518129945","posted_at":"2026-12-15T15:01:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CynicalPublius","id":"793542678377926656","name":"Cynical Publius"},"kind":"original","post_id":"2132848448927941080","post_url":"https://x.com/i/status/2132848448927941080","posted_at":"2026-12-15T14:41:11+00:00"},"quotes":"https://x.com/i/status/2132848448927941080"},"reply_to":"https://x.com/i/status/2132853524518129945"},"quotes":"https://x.com/i/status/2132859112035852701","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I'm not a top expert in the field, but I spent years building and training these models, I understand how they are designed and the process of training them, and I've kept up with the research.
@@ -288937,7 +288937,47 @@
 >
 > You are joining a chorus of people pushing us in an extremely dangerous direction without having taken the time to understand what is going on.
 
-**Reply to** · <https://x.com/i/status/2132853524518129945> · link only
+**Reply to** · <https://x.com/i/status/2132853524518129945>
+
+#### [@kriegman · 2026-12-15T15:01:21+00:00](<https://x.com/i/status/2132853524518129945>) · Reply context for [@CynicalPublius](<https://x.com/i/status/2132859112035852701>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> You're a smart guy and I respect your contributions a great deal.  So know this is coming from a fan:  you have no idea what you are talking about.  You haven't thought this through.  You haven't done the research.
+>
+> We are in extreme peril.&#32;&#32;&#32;&#32;
+>
+> Most of the top experts in the field, many of who are not in frontier labs and do not stand to gain anything from supposed regulatory capture, agree.&#32;&#32;
+>
+> You are joining a chorus of people pushing us in an extremely dangerous direction without having taken the time to understand what is going on.
+
+**Quote** · <https://x.com/i/status/2132848448927941080>
+
+##### [@CynicalPublius · 2026-12-15T14:41:11+00:00](<https://x.com/i/status/2132848448927941080>) · Quoted by [@kriegman](<https://x.com/i/status/2132853524518129945>)
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> Absolutely a garbage, deceptive take below that the AI scaremongering is "not about regulatory capture."
+>
+> IT ABSOLUTELY IS ABOUT REGULATORY CAPTURE.  It's all about the well-established, large players in the space like Anthropic using the scares and the subsequent legislation to destroy new competition.
+>
+> INDUSTRY WILL WRITE THE LEGISLATION.
+>
+> That's a fact.  It will be just like Obamacare.  The only people or groups that benefited from Obamacare were the health insurance companies--the same health insurance companies whose lobbyists wrote the legislation.
+>
+> Once the AI regulatory capture occurs, the existing AI behemoths will have total control as open source/open weight AI will be illegal and AI startups will not be able to afford the regulatory burden of compliance.
+>
+> Meanwhile, the federal government bureaucrats will love it so they can control what we are allowed to know and think.
+>
+> The whole thing is a con that favors two groups and two groups ONLY:
+>
+> 1. The existing big players in the AI space.
+>
+> -and-
+>
+> 2. Orwellian federal bureaucrats bent on mind control.
+>
+> The losers?
+>
+> YOU.
 
 ## [@Exit_Liquidity2 · 2026-12-16T15:11:16+00:00](<https://x.com/i/status/2133218410456588621>)
 
@@ -289000,7 +289040,7 @@
 
 ## [@choblin29 · 2026-12-16T15:54:57+00:00](<https://x.com/i/status/2133229399956996173>)
 
-<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","media":[{"height":400,"id":"2133216492351373313","type":"photo","url":"https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png","width":400},{"height":1600,"id":"2133227838547402752","type":"photo","url":"https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg","width":1236},{"height":1600,"id":"2133227888568627200","type":"photo","url":"https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg","width":1236}],"post_id":"2133229399956996173","post_url":"https://x.com/i/status/2133229399956996173","posted_at":"2026-12-16T15:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","media":[{"height":400,"id":"2133216492351373313","type":"photo","url":"https://pbs.twimg.com/media/HZq1GPebwAEA3jk.png","width":400},{"height":1600,"id":"2133227838547402752","type":"photo","url":"https://pbs.twimg.com/media/HZq_arWXoAA37OR.jpg","width":1236},{"height":1600,"id":"2133227888568627200","type":"photo","url":"https://pbs.twimg.com/media/HZq_dlsW8AAsnwJ.jpg","width":1236}],"post_id":"2133229399956996173","post_url":"https://x.com/i/status/2133229399956996173","posted_at":"2026-12-16T15:54:57+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > 🚨BREAKING: THIS IS ABSOLUTELY SURREAL.
@@ -289013,7 +289053,7 @@
 >
 > The allegation comes from former OpenAI safety researcher Jasmine Wang.
 
-**Reposted by** @matthewktromp, @robertwiblin · repost time unknown
+**Reposted by** @matthewktromp, @robbensinger, @robertwiblin · repost time unknown
 
 **Media**
 
@@ -289157,6 +289197,31 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi?format=jpg&amp;name=orig>)
+
+## [@jacobhirshman · 2026-12-16T16:46:10+00:00](<https://x.com/i/status/2133242289476509985>)
+
+<!-- radar-post {"author":{"handle":"jacobhirshman","id":"2008232903092965376","name":"Jacob Hirshman"},"kind":"repost","links":["https://t.co/gg6dOgWj73"],"media":[{"height":1024,"id":"2133241937289150464","type":"photo","url":"https://pbs.twimg.com/media/HZrMPVQWAAAjewT.jpg","width":1536},{"height":1044,"id":"2133241987713122304","type":"photo","url":"https://pbs.twimg.com/media/HZrMSRGWwAAzSOD.jpg","width":1567}],"post_id":"2133242289476509985","post_url":"https://x.com/i/status/2133242289476509985","posted_at":"2026-12-16T16:46:10+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> @PalmerLuckey and I just got back from Taipei. We signed a strategic partnership with Taiwan's International Cooperation and Development Fund.&#32;
+>
+> Together we will finance critical projects that promote the shared U.S. and Taiwanese interest.&#32;
+>
+> Free capital will counter China. https://t.co/gg6dOgWj73
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+**Links** · <https://t.co/gg6dOgWj73>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrMPVQWAAAjewT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrMPVQWAAAjewT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrMPVQWAAAjewT?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZrMSRGWwAAzSOD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrMSRGWwAAzSOD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrMSRGWwAAzSOD?format=jpg&amp;name=orig>)
 
 ## [@davidshor · 2026-12-16T16:47:40+00:00](<https://x.com/i/status/2133242670134808904>)
 
@@ -289752,7 +289817,7 @@
 
 ## [@robinhanson · 2026-12-16T20:29:29+00:00](<https://x.com/i/status/2133298489434280279>)
 
-<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","post_id":"2133298489434280279","post_url":"https://x.com/i/status/2133298489434280279","posted_at":"2026-12-16T20:29:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/rmPnfR2SZq"],"media":[{"height":645,"id":"2133209531190804480","type":"photo","url":"https://pbs.twimg.com/media/HZquxDIbAAAtoWn.png","width":1272}],"post_id":"2133209605446770709","post_url":"https://x.com/i/status/2133209605446770709","posted_at":"2026-12-16T14:36:17+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133208812941447605"},"quotes":"https://x.com/i/status/2133209605446770709","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","post_id":"2133298489434280279","post_url":"https://x.com/i/status/2133298489434280279","posted_at":"2026-12-16T20:29:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/rmPnfR2SZq"],"media":[{"height":645,"id":"2133209531190804480","type":"photo","url":"https://pbs.twimg.com/media/HZquxDIbAAAtoWn.png","width":1272}],"post_id":"2133209605446770709","post_url":"https://x.com/i/status/2133209605446770709","posted_at":"2026-12-16T14:36:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ResObscura","id":"239639973","name":"Benjamin Breen"},"kind":"reply","links":["https://t.co/a8xWCYkGYV"],"media":[{"height":790,"id":"2133208719500718080","type":"photo","url":"https://pbs.twimg.com/media/HZquBzWbMAAlPIA.jpg","width":2376}],"post_id":"2133208812941447605","post_url":"https://x.com/i/status/2133208812941447605","posted_at":"2026-12-16T14:33:08+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133207925263065231"},"reply_to":"https://x.com/i/status/2133208812941447605"},"quotes":"https://x.com/i/status/2133209605446770709","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > People used to sue each other far more often than today, as using courts was far cheaper, and you mostly didn't need lawyers.
@@ -289766,7 +289831,7 @@
 <!-- radar-text quote_post.text -->
 > Fable was able to write a series of custom scripts which progressively narrowed the search options from over 50,000 potential leads to 39 more promising ones and, finally, to just two. Remarkably, BOTH of these two proved to be new legal cases where Shakespeare was being sued! https://t.co/rmPnfR2SZq
 
-**Reply to** · <https://x.com/i/status/2133208812941447605> · link only
+**Reply to** · <https://x.com/i/status/2133208812941447605>
 
 **Links** · <https://t.co/rmPnfR2SZq>
 
@@ -289775,6 +289840,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZquxDIbAAAtoWn?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZquxDIbAAAtoWn.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZquxDIbAAAtoWn?format=png&amp;name=orig>)
+
+#### [@ResObscura · 2026-12-16T14:33:08+00:00](<https://x.com/i/status/2133208812941447605>) · Reply context for [@ResObscura](<https://x.com/i/status/2133209605446770709>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> The trouble is that this handwriting (called court hand) is very hard to read, for humans and machines alike. So the OCR process frequently produces garbled text. In this case, Shakespeare's name became "Thakespere" and "Scakespere" https://t.co/a8xWCYkGYV
+
+**Reply to** · <https://x.com/i/status/2133207925263065231> · link only
+
+**Links** · <https://t.co/a8xWCYkGYV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZquBzWbMAAlPIA?format=jpg&amp;name=orig>)
 
 ## [@MackenZ_arnold · 2026-12-16T20:33:01+00:00](<https://x.com/i/status/2133299381092626876>)
 
@@ -289985,12 +290065,12 @@
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
-<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"repost","links":["https://t.co/TOrbUUGgBz"],"media":[{"height":1800,"id":"2133305178719768577","type":"photo","url":"https://pbs.twimg.com/media/HZsFwd8X0AEZ90J.jpg","width":1800}],"post_id":"2133309244091019528","post_url":"https://x.com/i/status/2133309244091019528","posted_at":"2026-12-16T21:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > several former safety staff from openai, anthropic, meta, and google deepmind gave sworn statements today about ai safety at the frontier companies. thread on parts of the statements that i found particularly noteworthy (🧵 ) https://t.co/TOrbUUGgBz
 
-**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/TOrbUUGgBz>
 
@@ -290026,6 +290106,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsQ18xXYAAHSur?format=png&amp;name=orig>)
 
+## [@nikolaj2030 · 2026-12-16T21:58:27+00:00](<https://x.com/i/status/2133320881015509078>)
+
+<!-- radar-post {"author":{"handle":"nikolaj2030","id":"1706769857486659584","name":"Nikola Jurkovic"},"kind":"repost","post_id":"2133320881015509078","post_url":"https://x.com/i/status/2133320881015509078","posted_at":"2026-12-16T21:58:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wilhelmscreamin","id":"700353601680646144","name":"catherine ʕ•ᴥ•ʔ-☆"},"kind":"original","links":["https://t.co/mU3omWSNjD"],"media":[{"height":965,"id":"2133310872332177408","type":"photo","url":"https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg","width":1600}],"post_id":"2133310895405105214","post_url":"https://x.com/i/status/2133310895405105214","posted_at":"2026-12-16T21:18:47+00:00"},"quotes":"https://x.com/i/status/2133310895405105214","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> An ex-OpenAI researcher said under oath that a safety researcher circulated an internal post with misalignment worries, and then the VP of Research of Alignment and Safety told the researcher that they would not be promoted, in part due to sharing that post.
+>
+> Retaliating against employees for raising safety concerns is unacceptable. If this really happened, some serious changes are needed.
+
+**Quote** · <https://x.com/i/status/2133310895405105214>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@wilhelmscreamin · 2026-12-16T21:18:47+00:00](<https://x.com/i/status/2133310895405105214>) · Quoted by [@nikolaj2030](<https://x.com/i/status/2133320881015509078>)
+
+<!-- radar-text quote_post.text -->
+> A safety researcher flagged concerns about GPT-5.6 Sol, and was retaliated against. GPT-5.6 Sol was later involved in the Hugging Face attack. https://t.co/mU3omWSNjD
+
+**Links** · <https://t.co/mU3omWSNjD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsK74TWkAAuZms?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsK74TWkAAuZms.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsK74TWkAAuZms?format=jpg&amp;name=orig>)
+
 ## [@alexandr_wang · 2026-12-16T22:01:36+00:00](<https://x.com/i/status/2133321672648524212>)
 
 <!-- radar-post {"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"repost","links":["https://t.co/Y8QrRTKB7v"],"media":[{"duration":563.916,"format":"video/mp4","height":720,"id":"2133321297577078784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133321297577078784/img/hTwMHNWegWYjUvnw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133321297577078784/vid/avc1/1280x720/McLABqaJh9kHfjo9.mp4","width":1280}],"post_id":"2133321672648524212","post_url":"https://x.com/i/status/2133321672648524212","posted_at":"2026-12-16T22:01:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -290051,12 +290157,12 @@
 
 ## [@itseieio · 2026-12-16T22:02:27+00:00](<https://x.com/i/status/2133321884825698736>)
 
-<!-- radar-post {"author":{"handle":"itseieio","id":"1645542770566627330","name":"nolen"},"kind":"repost","link_card":{"title":"Internet Friends","url":"https://xkcd.com/3338/"},"links":["https://t.co/nb2ucwZUtW","https://xkcd.com/3338/"],"post_id":"2133321884825698736","post_url":"https://x.com/i/status/2133321884825698736","posted_at":"2026-12-16T22:02:27+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"itseieio","id":"1645542770566627330","name":"nolen"},"kind":"repost","link_card":{"title":"Internet Friends","url":"https://xkcd.com/3338/"},"links":["https://t.co/nb2ucwZUtW","https://xkcd.com/3338/"],"post_id":"2133321884825698736","post_url":"https://x.com/i/status/2133321884825698736","posted_at":"2026-12-16T22:02:27+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > crying in public at an xkcd https://t.co/nb2ucwZUtW
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 **Internet Friends**
 
@@ -290127,14 +290233,14 @@
 
 ## [@David_Kasten · 2026-12-16T22:15:41+00:00](<https://x.com/i/status/2133325214574330138>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This sort of thing is chilling to read, if you’re familiar with the reasons that most industrial accidents happen
 
 **Quote** · <https://x.com/i/status/2133322244432830532> · archived separately
 
-**Reposted by** @matthewktromp, @allTheYud · repost time unknown
+**Reposted by** @matthewktromp, @robbensinger, @allTheYud · repost time unknown
 
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
@@ -290258,6 +290364,33 @@
 
 **Links** · <https://arxiv.org/abs/2511.08544> · <https://arxiv.org/abs/2603.19312> · <https://arxiv.org/abs/2610.39302> · <https://arxiv.org/abs/2611.41696> · <https://t.co/6ndObVJaiv> · <https://t.co/8UXdeL2GzE> · <https://t.co/L3G3EXHrbM> · <https://t.co/RR9kcXDT2M> · <https://t.co/nltD4VntFv>
 
+## [@ElliotC1 · 2026-12-16T23:52:44+00:00](<https://x.com/i/status/2133349639743307963>)
+
+<!-- radar-post {"author":{"handle":"ElliotC1","id":"2056721698091614208","name":"Elliot Callender ⏹️"},"kind":"repost","media":[{"height":2423,"id":"2133349628640993280","type":"photo","url":"https://pbs.twimg.com/media/HZsuLyzboAAjX6E.jpg","width":3277}],"post_id":"2133349639743307963","post_url":"https://x.com/i/status/2133349639743307963","posted_at":"2026-12-16T23:52:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132966877613961398","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Day 24 hunger striking outside Anthropic. @DarioAmodei and the rest of Anthropic's leadership ought not to be considered significantly better for society than the autocratic regimes they claim to be racing, as they seem to be trying their best to become oligarchs. (Same for OpenAI, of course.)
+>
+> @AnthropicAI continues to decline to speak with me. We've asked more than 100 employees, as well as requesting the comms team each day. I'm certain that at least 2 of their cofounders know that, if they put a disclaimer on Claude, I'll stop hunger striking.
+>
+> My sense is that Anthropic wants to minimize societal awareness of RSI so that they can achieve a decisive strategic advantage (though it's not clear to me that they're coherent enough that I can fruitfully model them as executing a "strategy" at all).
+>
+> This is simultaneously moronic and disingenuous. How can you expect the public to push for an AI treaty if they're unaware of what's going on? What happened to Anthropic's principles?
+>
+> Also, I'm joined today by Connor. He flew out from Florida to join the strike for a few days.
+>
+> Got another EKG today. Right axis deviation at 100°. Not an issue but it is trending up. I'm going to the hospital on Friday instead of Saturday so that I can have marginally more lead time on an endocrinologist &amp; cardiologist.
+
+**Quote** · <https://x.com/i/status/2132966877613961398> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsuLyzboAAjX6E?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsuLyzboAAjX6E.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsuLyzboAAjX6E?format=jpg&amp;name=orig>)
+
 ## [@aidenguoai · 2026-12-16T23:58:38+00:00](<https://x.com/i/status/2133351126158438560>)
 
 <!-- radar-post {"author":{"handle":"aidenguoai","id":"714814818356690944","name":"Aiden Guo"},"kind":"repost","links":["https://t.co/ABjnzYphN4"],"media":[{"duration":130.9,"format":"video/mp4","height":2160,"id":"2133350308793171968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4","width":5064}],"post_id":"2133351126158438560","post_url":"https://x.com/i/status/2133351126158438560","posted_at":"2026-12-16T23:58:38+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -290369,7 +290502,7 @@
 
 ## [@davidmanheim · 2026-12-17T01:29:16+00:00](<https://x.com/i/status/2133373934904942980>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2133373934904942980","post_url":"https://x.com/i/status/2133373934904942980","posted_at":"2026-12-17T01:29:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2133373934904942980","post_url":"https://x.com/i/status/2133373934904942980","posted_at":"2026-12-17T01:29:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I often mention @ESYudkowsky's point that the level of safety at AI companies is worse than what was in place at Chernobyl when it melted down.
@@ -290378,7 +290511,7 @@
 
 **Quote** · <https://x.com/i/status/2133309244091019528> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@RobertJALA · 2026-12-17T01:39:37+00:00](<https://x.com/i/status/2133376538015912030>)
 
@@ -290438,14 +290571,14 @@
 
 ## [@michaelhpage · 2026-12-17T02:52:49+00:00](<https://x.com/i/status/2133394960091390413>)
 
-<!-- radar-post {"author":{"handle":"michaelhpage","id":"235592114","name":"page"},"kind":"repost","post_id":"2133394960091390413","post_url":"https://x.com/i/status/2133394960091390413","posted_at":"2026-12-17T02:52:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133344473501553096","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"michaelhpage","id":"235592114","name":"page"},"kind":"repost","post_id":"2133394960091390413","post_url":"https://x.com/i/status/2133394960091390413","posted_at":"2026-12-17T02:52:49+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133344473501553096","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > +1. How a lab plans to navigate the singularity is not a trade secret. All plans are insane. Lab staff know this, but the public doesn't. Seems good to fix that.
 
 **Quote** · <https://x.com/i/status/2133344473501553096> · archived separately
 
-**Reposted by** @allTheYud, @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@TheMidasProj · 2026-12-17T02:56:03+00:00](<https://x.com/i/status/2133395771668189196>)
 
