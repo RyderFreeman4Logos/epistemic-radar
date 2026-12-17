@@ -287187,14 +287187,14 @@
 
 ## [@redp314 · 2026-12-16T16:05:59+00:00](<https://x.com/i/status/2133232180314669119>)
 
-<!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":90.768,"format":"video/mp4","height":1080,"id":"2133232076316966913","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4","width":1920}],"post_id":"2133232180314669119","post_url":"https://x.com/i/status/2133232180314669119","posted_at":"2026-12-16T16:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":90.768,"format":"video/mp4","height":1080,"id":"2133232076316966913","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4","width":1920}],"post_id":"2133232180314669119","post_url":"https://x.com/i/status/2133232180314669119","posted_at":"2026-12-16T16:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > i used claude opus 5.5 to recreate OpenAI's Skydive on my Galaxy Z Fold 8, completely locally: i talk, the phone uses itself.&#32;
 > a 4B vision model on the NPU, open a restaurant 0.28 s, photos 0.34 s, menu ~1 s, "what's the cheapest ramen on this menu?" answered from the photo
 > no cloud API, no screen sent to a server, nothing leaves the phone. how it gets this fast: •most commands never touch the model: it reads Android's screen layout and taps directly •the 4B model (Microsoft's Sico-GUI) only wakes up when it doesn't know the screen •speech-to-text is FluidVoice's model on the phone, ~0.1 s per command •it can't pay for anything, and "stop" cancels before it sends
 
-**Reposted by** @AgentSparko · repost time unknown
+**Reposted by** @AgentSparko, @songjun · repost time unknown
 
 **Media**
 
