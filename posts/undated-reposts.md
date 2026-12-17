@@ -226723,7 +226723,7 @@
 
 ## [@diz__zee · 2026-11-25T23:44:49+00:00](<https://x.com/i/status/2125737503936123220>)
 
-<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/GG4U7GfWGf"],"media":[{"duration":32.419,"format":"video/mp4","height":888,"id":"1932582605993414656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1932582605993414656/img/Jq8ixttbsF4duB9E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1932582605993414656/vid/avc1/948x720/IqASMiaz_BNiOWl8.mp4","width":1170}],"observed_variants":{"author.name":["dizzee"]},"post_id":"2125737503936123220","post_url":"https://x.com/i/status/2125737503936123220","posted_at":"2026-11-25T23:44:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2125721625211392048","post_url":"https://x.com/i/status/2125721625211392048","posted_at":"2026-11-25T22:41:44+00:00"},"quotes":"https://x.com/i/status/2125721625211392048","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/GG4U7GfWGf"],"media":[{"duration":32.419,"format":"video/mp4","height":888,"id":"1932582605993414656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1932582605993414656/img/Jq8ixttbsF4duB9E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1932582605993414656/vid/avc1/948x720/IqASMiaz_BNiOWl8.mp4","width":1170}],"post_id":"2125737503936123220","post_url":"https://x.com/i/status/2125737503936123220","posted_at":"2026-11-25T23:44:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2125721625211392048","post_url":"https://x.com/i/status/2125721625211392048","posted_at":"2026-11-25T22:41:44+00:00"},"quotes":"https://x.com/i/status/2125721625211392048","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > how frontier lab employees are posting in november 2026: https://t.co/GG4U7GfWGf
@@ -291970,6 +291970,35 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133350308793171968/vid/avc1/5064x2160/QRRfjt5-EDNvcIY2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133350308793171968/img/bLqdyDSSLRx-O9ng.jpg>)
+
+## [@Finding8964 · 2026-12-17T00:00:00+00:00](<https://x.com/i/status/2133351468186955887>)
+
+<!-- radar-post {"author":{"handle":"Finding8964","id":"1761861143780528128","name":"𝓕𝓲𝓷𝓭𝓲𝓷𝓰"},"kind":"repost","links":["https://t.co/j2tEIlav7g","https://x.com/threerights1/status/2132321824633479610/video/1"],"media":[{"duration":33.413,"format":"video/mp4","height":720,"id":"2132321319400136705","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132321319400136705/img/uYcpf34PNTTjz_QG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132321319400136705/vid/avc1/1278x720/CzvE1h-LfMyllseK.mp4","width":1278}],"post_id":"2133351468186955887","post_url":"https://x.com/i/status/2133351468186955887","posted_at":"2026-12-17T00:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 摆不完的阔气，弄不完的权！
+> 吃不完的珍馐，花不完的钱！
+> 听不完的颂歌，收不完的礼！
+> 享不完的富贵，过不完的年！
+> 可这盛世跟老百姓有一毛钱关系？
+> 钱是老百姓交的税，
+> 苦是老百姓自己受的罪，
+> 舞是他们在人民大会堂外跳的，
+> 脸是他们替主子贴的金。
+> 一群靠纳税人养着的寄生虫，
+> 饿不死，羞不死，只会跳舞拍马屁。
+> 太平？太平你妈的太平！
+> 这叫朱门酒肉臭，路有冻死骨！ https://t.co/j2tEIlav7g
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/j2tEIlav7g> · <https://x.com/threerights1/status/2132321824633479610/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132321319400136705/img/uYcpf34PNTTjz_QG.jpg>)](<https://video.twimg.com/amplify_video/2132321319400136705/vid/avc1/1278x720/CzvE1h-LfMyllseK.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132321319400136705/vid/avc1/1278x720/CzvE1h-LfMyllseK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132321319400136705/img/uYcpf34PNTTjz_QG.jpg>)
 
 ## [@justinwangx · 2026-12-17T00:03:06+00:00](<https://x.com/i/status/2133352250311573874>)
 
