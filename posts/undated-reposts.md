@@ -288255,6 +288255,44 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133232076316966913/vid/avc1/1920x1080/F4Bx47QNF2BbkBS1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133232076316966913/img/Hx0yZpP-unk7wKaG.jpg>)
 
+## [@VesselGhost1984 · 2026-12-16T16:06:41+00:00](<https://x.com/i/status/2133232353925267892>)
+
+<!-- radar-post {"author":{"handle":"VesselGhost1984","id":"320716790","name":"Leo Underwood"},"kind":"repost","post_id":"2133232353925267892","post_url":"https://x.com/i/status/2133232353925267892","posted_at":"2026-12-16T16:06:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liambyrnemp","id":"27212119","name":"Liam Byrne MP"},"kind":"original","media":[{"height":1024,"id":"2133161279497850880","type":"photo","url":"https://pbs.twimg.com/media/HZqC4bkWUAANcJS.jpg","width":791},{"height":1024,"id":"2133161359357403136","type":"photo","url":"https://pbs.twimg.com/media/HZqC9FEWYAA8Z2f.jpg","width":791}],"post_id":"2133162259912253872","post_url":"https://x.com/i/status/2133162259912253872","posted_at":"2026-12-16T11:28:09+00:00"},"quotes":"https://x.com/i/status/2133162259912253872","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic doesn't just work the room in Washington. It works London too.
+> In September, Dario Amodei called for "embedded third-party evaluators" from METR.
+>
+> In December, Parliament asked to see METR's full, unredacted report on Anthropic.
+> Anthropic said no. The reason: it "could accelerate other AI developers."Same letter: "We continue to value our partnership with the UK Government."
+>
+> They do.They hired it.
+> Former Prime Minister Rishi Sunak. Senior adviser.Matt Clifford, author of Britain's AI Opportunities Action Plan.
+>  Joined while still chair of the government's ARIA (Advanced Research and Invention Agency).Logan Graham, former special adviser to the Prime Minister. 
+> Now at Anthropic too.
+
+**Quote** · <https://x.com/i/status/2133162259912253872>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@liambyrnemp · 2026-12-16T11:28:09+00:00](<https://x.com/i/status/2133162259912253872>) · Quoted by [@VesselGhost1984](<https://x.com/i/status/2133232353925267892>)
+
+<!-- radar-text quote_post.text -->
+> The Business, Innovation, Science and Trade Committee  is today recalling Pip White,&#32;
+> @AnthropicAI 's Head of UK and Ireland, for evidence in Parliament on February 2nd after the company’s “refusal to comply with reasonable Parliamentary oversight of your safety procedures now means it is essential that Parliament has opportunity to seek evidence from you again.”
+>
+> 👀16 December 2026 letter to Anthropic ⬇️plus, the 11 December 2026 letter from Anthropic.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqC4bkWUAANcJS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqC4bkWUAANcJS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqC4bkWUAANcJS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZqC9FEWYAA8Z2f?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqC9FEWYAA8Z2f.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqC9FEWYAA8Z2f?format=jpg&amp;name=orig>)
+
 ## [@TimSchnabel · 2026-12-16T16:08:32+00:00](<https://x.com/i/status/2133232820583575904>)
 
 <!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","links":["https://t.co/XMV88T4RpD","https://x.com/TimSchnabel/status/2124889374898724977"],"post_id":"2133232820583575904","post_url":"https://x.com/i/status/2133232820583575904","posted_at":"2026-12-16T16:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"kyoag","id":"1741159101239803904","name":"Attorney General Russell Coleman"},"kind":"original","links":["https://t.co/4rk885lUQO","https://t.co/DSkxIm4SZM","https://www.kentucky.gov/Pages/Activity-stream.aspx?n=AttorneyGeneral&prId=2034"],"media":[{"height":1080,"id":"2133184489195008000","type":"photo","url":"https://pbs.twimg.com/media/HZqX_abXcAAkH_W.jpg","width":1920}],"post_id":"2133186223686525014","post_url":"https://x.com/i/status/2133186223686525014","posted_at":"2026-12-16T13:03:23+00:00"},"quotes":"https://x.com/i/status/2133186223686525014","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -289472,6 +289510,23 @@
 **Quote** · <https://x.com/i/status/2127095771166343206> · archived separately
 
 **Reposted by** @kaptonia · repost time unknown
+
+## [@beeple · 2026-12-17T04:59:28+00:00](<https://x.com/i/status/2133426831927783734>)
+
+<!-- radar-post {"author":{"handle":"beeple","id":"34097500","name":"beeple"},"kind":"repost","links":["https://t.co/J7O5zdWf5m"],"media":[{"height":2240,"id":"2133426784926351360","type":"photo","url":"https://pbs.twimg.com/media/HZt0W4XWwAAucgg.jpg","width":1792}],"post_id":"2133426831927783734","post_url":"https://x.com/i/status/2133426831927783734","posted_at":"2026-12-17T04:59:28+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> JENSEN HUANG FUCKBOT 2042 https://t.co/J7O5zdWf5m
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/J7O5zdWf5m>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZt0W4XWwAAucgg?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
