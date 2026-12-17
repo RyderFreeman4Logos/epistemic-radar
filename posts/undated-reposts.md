@@ -285489,7 +285489,7 @@
 
 ## [@matthew_d_white · 2026-12-15T21:19:24+00:00](<https://x.com/i/status/2132948665946005574>)
 
-<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White (NeurIPS SYD)"},"kind":"repost","links":["https://openintelligence.foundation/protect-open-models/","https://t.co/SveFVD9vv3"],"post_id":"2132948665946005574","post_url":"https://x.com/i/status/2132948665946005574","posted_at":"2026-12-15T21:19:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White"},"kind":"repost","links":["https://openintelligence.foundation/protect-open-models/","https://t.co/SveFVD9vv3"],"post_id":"2132948665946005574","post_url":"https://x.com/i/status/2132948665946005574","posted_at":"2026-12-15T21:19:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > CALL TO ACTION: 𝗦𝗶𝗴𝗻 𝘁𝗼𝗱𝗮𝘆.
