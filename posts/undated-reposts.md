@@ -294839,6 +294839,23 @@
 
 **Links** · <https://t.co/4kuhMy2xIo> · [https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a](<https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a>)
 
+## [@shawmakesmagic · 2026-12-17T18:30:13+00:00](<https://x.com/i/status/2133630863736975521>)
+
+<!-- radar-post {"author":{"handle":"shawmakesmagic","id":"1830340867737178112","name":"Shaw"},"kind":"repost","links":["https://t.co/Vf7nsc2chy"],"media":[{"height":1443,"id":"2133630797152231424","type":"photo","url":"https://pbs.twimg.com/media/HZwt59IXoAArRDx.jpg","width":1179}],"post_id":"2133630863736975521","post_url":"https://x.com/i/status/2133630863736975521","posted_at":"2026-12-17T18:30:13+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> You’re only as secure as your poorest backend dev https://t.co/Vf7nsc2chy
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/Vf7nsc2chy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwt59IXoAArRDx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwt59IXoAArRDx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwt59IXoAArRDx?format=jpg&amp;name=orig>)
+
 ## [@kelmgren · 2026-12-17T18:42:13+00:00](<https://x.com/i/status/2133633882125939123>)
 
 <!-- radar-post {"author":{"handle":"kelmgren","id":"270036749","name":"Karson Elmgren"},"kind":"repost","links":["https://riag.ri.gov/ai","https://t.co/Z3sC4k7G8i"],"post_id":"2133633882125939123","post_url":"https://x.com/i/status/2133633882125939123","posted_at":"2026-12-17T18:42:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
