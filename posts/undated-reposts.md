@@ -235736,7 +235736,7 @@
 
 ## [@davidmanheim · 2026-11-28T18:22:20+00:00](<https://x.com/i/status/2126743511705772345>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2126743511705772345","post_url":"https://x.com/i/status/2126743511705772345","posted_at":"2026-11-28T18:22:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126741760735138163","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2126743511705772345","post_url":"https://x.com/i/status/2126743511705772345","posted_at":"2026-11-28T18:22:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2126741760735138163","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Important point about what AI companies are planning for when they build ASI:
@@ -292820,12 +292820,116 @@
 
 ## [@ascherlis · 2026-12-17T01:03:01+00:00](<https://x.com/i/status/2133367327836291497>)
 
-<!-- radar-post {"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"repost","post_id":"2133367327836291497","post_url":"https://x.com/i/status/2133367327836291497","posted_at":"2026-12-17T01:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"repost","post_id":"2133367327836291497","post_url":"https://x.com/i/status/2133367327836291497","posted_at":"2026-12-17T01:03:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"reply","post_id":"2133366739442569243","post_url":"https://x.com/i/status/2133366739442569243","posted_at":"2026-12-17T01:00:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"reply","post_id":"2133366413108846937","post_url":"https://x.com/i/status/2133366413108846937","posted_at":"2026-12-17T00:59:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lithp","id":"11104692","name":"David Salamon"},"kind":"reply","links":["https://t.co/bUxOa8Hxf6","https://x.com/innovationcncl/status/2132163586323874082"],"post_id":"2133351774874657095","post_url":"https://x.com/i/status/2133351774874657095","posted_at":"2026-12-17T00:01:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"innovationcncl","id":"2026332352138362881","name":"Innovation Council"},"kind":"original","links":["https://t.co/Zlywgt8f4Q"],"media":[{"duration":83.016,"format":"video/mp4","height":1080,"id":"2132163223914758145","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132163223914758145/img/TKrlEyx-QGp-9U6n.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132163223914758145/vid/avc1/1920x1080/LRqKRnPFadI0W1SU.mp4","width":1920}],"post_id":"2132163586323874082","post_url":"https://x.com/i/status/2132163586323874082","posted_at":"2026-12-13T17:19:47+00:00"},"quotes":"https://x.com/i/status/2132163586323874082","reply_context":"inline","reply_post":{"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"reply","post_id":"2133344963421520269","post_url":"https://x.com/i/status/2133344963421520269","posted_at":"2026-12-16T23:34:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"reply","post_id":"2133342880135545277","post_url":"https://x.com/i/status/2133342880135545277","posted_at":"2026-12-16T23:25:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ohabryka","id":"450679540","name":"Oliver Habryka"},"kind":"reply","post_id":"2133337310414729637","post_url":"https://x.com/i/status/2133337310414729637","posted_at":"2026-12-16T23:03:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"psychiel","id":"1832668178","name":"Mariven"},"kind":"quote","links":["https://t.co/GIpsuU1AC5"],"media":[{"height":1073,"id":"2133278710824611840","type":"photo","url":"https://pbs.twimg.com/media/HZrtr1WasAAjwTU.jpg","width":1097}],"post_id":"2133285626799956380","post_url":"https://x.com/i/status/2133285626799956380","posted_at":"2026-12-16T19:38:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"esrtweet","id":"147346374","name":"Eric S. Raymond"},"kind":"original","link_card":{"title":"AI Alignment Forum","url":"https://t.co/zcZt7UPPbT"},"links":["https://t.co/5h1x6ZcRRB","https://t.co/zcZt7UPPbT","https://www.alignmentforum.org/"],"post_id":"2132976775676178711","post_url":"https://x.com/i/status/2132976775676178711","posted_at":"2026-12-15T23:11:06+00:00"},"quotes":"https://x.com/i/status/2132976775676178711"},"reply_to":"https://x.com/i/status/2133285626799956380"},"reply_to":"https://x.com/i/status/2133337310414729637"},"reply_to":"https://x.com/i/status/2133342880135545277"},"reply_to":"https://x.com/i/status/2133344963421520269"},"reply_to":"https://x.com/i/status/2133351774874657095"},"reply_to":"https://x.com/i/status/2133366413108846937"},"reply_to":"https://x.com/i/status/2133366739442569243","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @lithp @esrtweet @ohabryka @psychiel The idea that Dario is tricking Yudkowsky into being a doomer to suit his own ends is the "Jews did 9/11" of AI safety takes
 
+**Reply to** · <https://x.com/i/status/2133366739442569243>
+
 **Reposted by** @allTheYud · repost time unknown
+
+### [@ascherlis · 2026-12-17T01:00:41+00:00](<https://x.com/i/status/2133366739442569243>) · Reply context for [@ascherlis](<https://x.com/i/status/2133367327836291497>)
+
+<!-- radar-text reply_post.text -->
+> @lithp @esrtweet @ohabryka @psychiel Bluntly, you have no idea what's going on in any of these groups and are operating at the level of resolution of an American who doesn't understand why Sunnis get in wars with Shiites if "they're all pagans anyway"
+
+**Reply to** · <https://x.com/i/status/2133366413108846937>
+
+#### [@ascherlis · 2026-12-17T00:59:23+00:00](<https://x.com/i/status/2133366413108846937>) · Reply context for [@ascherlis](<https://x.com/i/status/2133366739442569243>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @lithp @esrtweet @ohabryka @psychiel Yeah, this is a stupid fucking theory, the LW team is dramatically more anti-Anthropic than tpot is.
+
+**Reply to** · <https://x.com/i/status/2133351774874657095>
+
+##### [@lithp · 2026-12-17T00:01:13+00:00](<https://x.com/i/status/2133351774874657095>) · Reply context for [@ascherlis](<https://x.com/i/status/2133366413108846937>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @ascherlis @esrtweet @ohabryka @psychiel For context, a lot of tpot thinks LW/AF/EAs are acting as Anthropic's useful idiots. That seems broadly right to me. If you wanted to nip prohibition in the bud, and the bootleggers are funding the Baptists, doesn't it make sense to go after both?
+> https://t.co/bUxOa8Hxf6
+
+**Reply to** · <https://x.com/i/status/2133344963421520269>
+
+**Quote** · <https://x.com/i/status/2132163586323874082>
+
+**Links** · <https://t.co/bUxOa8Hxf6> · <https://x.com/innovationcncl/status/2132163586323874082>
+
+###### [@ascherlis · 2026-12-16T23:34:09+00:00](<https://x.com/i/status/2133344963421520269>) · Reply context for [@lithp](<https://x.com/i/status/2133351774874657095>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> @esrtweet @ohabryka @psychiel You're mad at Anthropic so you're going after LW/AF?
+>
+> Consider that the world contains factions other than "esr" and "everyone esr dislikes".
+
+**Reply to** · <https://x.com/i/status/2133342880135545277>
+
+###### [@esrtweet · 2026-12-16T23:25:52+00:00](<https://x.com/i/status/2133342880135545277>) · Reply context for [@ascherlis](<https://x.com/i/status/2133344963421520269>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> No the rejection had nothing to do with this, Oliver. It's Anthropic's power grab that did it, starting with the attempt to destroy Jensen Huang and continuing with the FACE and TRACE bills.
+>
+> Pengram is still shitty and bogus, but that's a mere triviality compared to the attack on everybody's liberty.
+
+**Reply to** · <https://x.com/i/status/2133337310414729637>
+
+###### [@ohabryka · 2026-12-16T23:03:44+00:00](<https://x.com/i/status/2133337310414729637>) · Reply context for [@esrtweet](<https://x.com/i/status/2133342880135545277>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> @psychiel (His current crusade started after LW rejected a post of his for being AI slop. He then tried to deny this but is IMO likely not being honest. It’s all very sad.)
+
+**Reply to** · <https://x.com/i/status/2133285626799956380>
+
+###### [@psychiel · 2026-12-16T19:38:22+00:00](<https://x.com/i/status/2133285626799956380>) · Reply context for [@ohabryka](<https://x.com/i/status/2133337310414729637>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> People really just make stuff up online
+> If you actually look, many of the top dozen AF posts are *inarguably* valuable.  Even if you dismiss the insular stuff, and say e.g. List of Lethalities is valueless bc you wrongly think it's wrong—AI 2027? SolidGoldMagikarp? Simulators??? https://t.co/GIpsuU1AC5
+
+**Quote** · <https://x.com/i/status/2132976775676178711>
+
+**Links** · <https://t.co/GIpsuU1AC5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrtr1WasAAjwTU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZrtr1WasAAjwTU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZrtr1WasAAjwTU?format=jpg&amp;name=orig>)
+
+###### [@esrtweet · 2026-12-15T23:11:06+00:00](<https://x.com/i/status/2132976775676178711>) · Quoted by [@psychiel](<https://x.com/i/status/2133285626799956380>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> https://t.co/5h1x6ZcRRB
+>
+> A few hours ago, after I described AI safety theory as a sterile circle jerk, some {negative epithet deleted} who I can't be bothered to track down accused me of not knowing about all of the valuable work alignment researchers have done because I hadn't read what happening on the AI alignment forum.
+>
+> So yeah. I'm a rationalist. I believe in engaging the strongest versions of an opponent's argument rather than the weakest. I try to never turn down an opportunity to gather new evidence.&#32;
+>
+> So I went and skimmed the top dozen articles on the AI Alignment Forum. And you know what? Dear reader, if you still cherish any hope that "alignment theory" is anything other than a sterile intellectual circle jerk that has never produced anything of value, I'm not going to argue the point.&#32;
+>
+> I'm just going to invite you to look for yourself.
+
+**AI Alignment Forum**
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.link_card.description -->
+> A community blog devoted to technical AI alignment research
+
+**Links** · <https://t.co/5h1x6ZcRRB> · <https://t.co/zcZt7UPPbT> · <https://www.alignmentforum.org/>
+
+###### [@innovationcncl · 2026-12-13T17:19:47+00:00](<https://x.com/i/status/2132163586323874082>) · Quoted by [@lithp](<https://x.com/i/status/2133351774874657095>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> 🚨 Shopify CEO @tobi Lütke calls effective altruism a cult that "brain fried people into this modern religion around AI doom."
+>
+> "It's very well-financed... It's in the process of taking over Washington." https://t.co/Zlywgt8f4Q
+
+**Links** · <https://t.co/Zlywgt8f4Q>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132163223914758145/img/TKrlEyx-QGp-9U6n.jpg>)](<https://video.twimg.com/amplify_video/2132163223914758145/vid/avc1/1920x1080/LRqKRnPFadI0W1SU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132163223914758145/vid/avc1/1920x1080/LRqKRnPFadI0W1SU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132163223914758145/img/TKrlEyx-QGp-9U6n.jpg>)
 
 ## [@caproninsights · 2026-12-17T01:09:58+00:00](<https://x.com/i/status/2133369077317968234>)
 
@@ -292848,7 +292952,7 @@
 
 ## [@davidmanheim · 2026-12-17T01:29:16+00:00](<https://x.com/i/status/2133373934904942980>)
 
-<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim ✈️ DC Dec 13-16"},"kind":"repost","post_id":"2133373934904942980","post_url":"https://x.com/i/status/2133373934904942980","posted_at":"2026-12-17T01:29:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2133373934904942980","post_url":"https://x.com/i/status/2133373934904942980","posted_at":"2026-12-17T01:29:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133309244091019528","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I often mention @ESYudkowsky's point that the level of safety at AI companies is worse than what was in place at Chernobyl when it melted down.
