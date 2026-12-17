@@ -291340,6 +291340,56 @@
 
 [Original image](<https://pbs.twimg.com/media/HZugB-WWAAA6lLc?format=jpg&amp;name=orig>)
 
+## [@MiaAI_lab · 2026-12-17T08:39:17+00:00](<https://x.com/i/status/2133482149160395062>)
+
+<!-- radar-post {"author":{"handle":"MiaAI_lab","id":"1550009227493752834","name":"Mia"},"kind":"repost","link_card":{"title":"GitHub - MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks: DeepSeek-V4.1-Flash-1214 for 4x DGX...","url":"https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks"},"links":["https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks","https://t.co/s3RcU7ggbD"],"post_id":"2133482149160395062","post_url":"https://x.com/i/status/2133482149160395062","posted_at":"2026-12-17T08:39:17+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Yet another massive update ⚡️
+>
+> DeepSeek V4.1 Flash 1214 on 4x DGX Spark, v1.5
+>
+> Cold prefill: up to 54% faster (!)
+>
+> - 16K: +43.4% to 13800 tok/s
+> - 32K: +50.1% 14500 tok/s
+> - 64K: +50.9% 15000 tok/s
+> - 128K: +54.0% 15000 tok/s
+> - 195K needle test in 14.2 s
+> - Same exact output, no weight change
+> - Faster attention + MoE kernels, less waiting between GPUs
+> - Adopts several prefill techniques from @majewskizby's awesome ds41-fast
+>
+> Tokens go brrrr MUCH smoother 🏃‍♀️‍➡️
+>
+> This might even be bigger than the prefill improvements. You will feel it INSTANTELY when working with multiple streams.
+>
+> Text now streams smoothly even with 8 users at once, with no pauses over 100 ms. Long prompts no longer freeze other stream replies. The worst pause dropped by more than half.
+>
+> With 16 users, big pauses are 71% rarer.
+>
+> Details: worst gap at C=4 mixed 223 → 91 ms (p99 191 → 88), at C=8 174 → 77–95 ms, and 71% fewer &gt;100 ms gaps at C=16
+>
+> Reliability, vision &amp; more (mostly from PRs)
+>
+> - Cached images no longer block short requests
+> - Dropped connections free slots right away and keep live prefixes
+> - And much more
+>
+> Thanks for all the issues &amp; PRs! Lots of these changes (not all) are coming to the 2 Spark recipe. More to come, stay tuned!
+>
+> Get it here:
+> https://t.co/s3RcU7ggbD
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**GitHub - MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks: DeepSeek-V4.1-Flash-1214 for 4x DGX...**
+
+<!-- radar-text link_card.description -->
+> DeepSeek-V4.1-Flash-1214 for 4x DGX Sparks. Contribute to MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks development by creating an account on GitHub.
+
+**Links** · <https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks> · <https://t.co/s3RcU7ggbD>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
