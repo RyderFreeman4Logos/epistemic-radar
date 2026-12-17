@@ -293920,7 +293920,7 @@
 
 ## [@berryxia · 2026-12-17T13:28:37+00:00](<https://x.com/i/status/2133554964052201543>)
 
-<!-- radar-post {"author":{"handle":"berryxia","id":"431617343","name":"Berryxia.AI"},"kind":"repost","links":["https://t.co/BDd2Sp2GbH"],"media":[{"duration":45,"format":"video/mp4","height":1080,"id":"2133554646795108352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133554646795108352/img/FE5QAnaovPqcxzYU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133554646795108352/vid/avc1/1920x1080/quS0BxmBRWedPtah.mp4","width":1920}],"post_id":"2133554964052201543","post_url":"https://x.com/i/status/2133554964052201543","posted_at":"2026-12-17T13:28:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"berryxia","id":"431617343","name":"Berryxia.AI"},"kind":"original","links":["https://t.co/d4tDzUXci1"],"media":[{"duration":45.541,"format":"video/mp4","height":1072,"id":"2133141971829235712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4","width":1888}],"post_id":"2133390514334703894","post_url":"https://x.com/i/status/2133390514334703894","posted_at":"2026-12-17T02:35:09+00:00"},"quotes":"https://x.com/i/status/2133390514334703894","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+<!-- radar-post {"author":{"handle":"berryxia","id":"431617343","name":"Berryxia.AI"},"kind":"repost","links":["https://t.co/BDd2Sp2GbH"],"media":[{"duration":45,"format":"video/mp4","height":1080,"id":"2133554646795108352","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133554646795108352/img/FE5QAnaovPqcxzYU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133554646795108352/vid/avc1/1920x1080/quS0BxmBRWedPtah.mp4","width":1920}],"post_id":"2133554964052201543","post_url":"https://x.com/i/status/2133554964052201543","posted_at":"2026-12-17T13:28:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"berryxia","id":"431617343","name":"Berryxia.AI"},"kind":"original","links":["https://t.co/d4tDzUXci1","https://x.com/splucksp/status/2133142294559944797/video/1"],"media":[{"duration":45.541,"format":"video/mp4","height":1072,"id":"2133141971829235712","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4","width":1888}],"post_id":"2133390514334703894","post_url":"https://x.com/i/status/2133390514334703894","posted_at":"2026-12-17T02:35:09+00:00"},"quotes":"https://x.com/i/status/2133390514334703894","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
 
 <!-- radar-text text -->
 > 兄弟们，这几天爆火的视频。
@@ -293946,7 +293946,7 @@
 >
 > 做的要好了👇 https://t.co/d4tDzUXci1
 
-**Links** · <https://t.co/d4tDzUXci1>
+**Links** · <https://t.co/d4tDzUXci1> · <https://x.com/splucksp/status/2133142294559944797/video/1>
 
 **Media**
 
