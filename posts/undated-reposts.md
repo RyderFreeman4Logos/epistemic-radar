@@ -287490,6 +287490,35 @@
 
 [Original image](<https://pbs.twimg.com/media/HZn6cxMagAAXNo8?format=jpg&amp;name=orig>)
 
+## [@servasyy_ai · 2026-12-16T01:30:49+00:00](<https://x.com/i/status/2133011934090059990>)
+
+<!-- radar-post {"author":{"handle":"servasyy_ai","id":"1998968758422179840","name":"huangserva"},"kind":"repost","links":["https://t.co/kawE6U4Adb"],"media":[{"duration":65.766,"format":"video/mp4","height":1080,"id":"2133011736836141056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133011736836141056/img/j7GaeFu9cMV45Dzt.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133011736836141056/vid/avc1/1920x1080/ZUnSvAIdD_BmlNde.mp4","width":1920}],"post_id":"2133011934090059990","post_url":"https://x.com/i/status/2133011934090059990","posted_at":"2026-12-16T01:30:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132999634813608144","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 自媒体的话果然不能信！！
+>
+> 谷歌新出 Lyria 4 被吹爆，吓得我赶紧去把 Suno 停订了。
+>
+> 结果用同一套词曲拉平音量一听：
+>
+> 就这？跟 Suno 差距还是太大了。
+>
+> Suno 一开口那股劲儿和戏腔味直接让人起鸡皮疙瘩，像能火的热歌；Lyria 4 听着是干净，但又平又木像念词，光前奏就空跑了 28 秒。
+>
+> 并排对比👇 https://t.co/kawE6U4Adb
+
+**Quote** · <https://x.com/i/status/2132999634813608144> · shown elsewhere
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/kawE6U4Adb>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133011736836141056/img/j7GaeFu9cMV45Dzt.jpg>)](<https://video.twimg.com/amplify_video/2133011736836141056/vid/avc1/1920x1080/ZUnSvAIdD_BmlNde.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133011736836141056/vid/avc1/1920x1080/ZUnSvAIdD_BmlNde.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133011736836141056/img/j7GaeFu9cMV45Dzt.jpg>)
+
 ## [@Kenntnis22 · 2026-12-16T01:35:00+00:00](<https://x.com/i/status/2133012987292057960>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"duration":18.266,"format":"video/mp4","height":590,"id":"2132849613593825280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132849613593825280/img/yHMd1cmfILm0BlMU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132849613593825280/vid/avc1/632x590/fY6VJBQx8chYhdDT.mp4","width":632}],"post_id":"2133012987292057960","post_url":"https://x.com/i/status/2133012987292057960","posted_at":"2026-12-16T01:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -288340,12 +288369,12 @@
 
 ## [@lxrjl · 2026-12-16T08:55:04+00:00](<https://x.com/i/status/2133123733086703970>)
 
-<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","links":["https://t.co/6Khc00jcPm"],"media":[{"height":1254,"id":"2133123726648442880","type":"photo","url":"https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg","width":1254}],"post_id":"2133123733086703970","post_url":"https://x.com/i/status/2133123733086703970","posted_at":"2026-12-16T08:55:04+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/6Khc00jcPm
 
-**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @DKokotajlo, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/6Khc00jcPm>
 
@@ -288354,6 +288383,35 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZpgukTWgAAXwPL?format=jpg&amp;name=orig>)
+
+## [@DLKFZWilliam2 · 2026-12-16T09:09:05+00:00](<https://x.com/i/status/2133127263289835704>)
+
+<!-- radar-post {"author":{"handle":"DLKFZWilliam2","id":"1628794781257302016","name":"独立开发者William"},"kind":"repost","media":[{"duration":45.866,"format":"video/mp4","height":1920,"id":"2133127201612546049","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133127201612546049/img/N5AVxQ_Rwtn1xDFw.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133127201612546049/vid/avc1/886x1920/pQ6nfQJsRl1qssR1.mp4","width":886}],"post_id":"2133127263289835704","post_url":"https://x.com/i/status/2133127263289835704","posted_at":"2026-12-16T09:09:05+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 最近看到有人传“Astra 6.3 能破解打码的内容”，我第一反应就是不可能。
+>
+> 马赛克本质上是一个不可逆的“多对一”信息销毁过程——把一整块像素压缩成一个色块，甚至直接用图案覆盖。原始信息已经没了，按照数据处理不等式，不管模型多强，都不可能凭空把丢失的信息“还原”出来。
+>
+> 马赛克的算法（像素块均值降采样）是把一个区块里几十上百个像素的数值求平均，压缩成 1 个色块。这就像 10 + 90 和 50 + 50 的平均值都是 50——你只拿到结果 50，在数学上永远不可能反推出原来是哪一对数字。
+>
+> 特别是很多软件自带的很多打码工具更直接，是用固定花纹或纯色直接覆盖原像素，连均值信息都没留下
+>
+> 网上那些看着像“还原”的切片，我个人认为，要么是假的。要么只是 AI 在根据上下文做概率脑补（猜），而不是真正意义上的重构。
+>
+> 当然，我自己一直保持着开放的心态。我半信半疑地也自己试了一下。我自己直接上了 Astra 6.3 Max 强度 实测了一把，录屏如下：结果完全无法重构。
+>
+> AI 圈现在流量焦虑太重，很多都是噱头。甚至我看很多是 AI 做出来的类似科普视频的动画，包括之前那个骰子视频也是的。我感觉只是用AI做出了与视频相关的动画去科普原理和很酷炫的动画。
+>
+> 酷炫不代表这个东西就是真实的、正确的。
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133127201612546049/img/N5AVxQ_Rwtn1xDFw.jpg>)](<https://video.twimg.com/amplify_video/2133127201612546049/vid/avc1/886x1920/pQ6nfQJsRl1qssR1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133127201612546049/vid/avc1/886x1920/pQ6nfQJsRl1qssR1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133127201612546049/img/N5AVxQ_Rwtn1xDFw.jpg>)
 
 ## [@crazyMLguy · 2026-12-16T09:23:32+00:00](<https://x.com/i/status/2133130897079795800>)
 
@@ -289316,6 +289374,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrQlWRXgAAebEg?format=jpg&amp;name=orig>)
 
+## [@Xian0063 · 2026-12-16T17:10:50+00:00](<https://x.com/i/status/2133248496304328925>)
+
+<!-- radar-post {"author":{"handle":"Xian0063","id":"1905149794173222912","name":"Xian | 弦"},"kind":"repost","links":["https://t.co/7YgNKK94hs"],"media":[{"duration":54.633,"format":"video/mp4","height":1080,"id":"2133248233065553920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133248233065553920/img/lGyssqK5e9hTMbSq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133248233065553920/vid/avc1/1920x1080/K2QFRT5BNTEwlalW.mp4","width":1920}],"post_id":"2133248496304328925","post_url":"https://x.com/i/status/2133248496304328925","posted_at":"2026-12-16T17:10:50+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 我用 Codex 写了一个 60 秒的东方奇幻短片《归灯》
+>
+> 飞了一盏鱼灯，它穿过山川、芦苇、古镇、工业时代和现代都市。
+>
+> 世界走过了千年，而思念找到了归途。
+>
+> 整个视频由代码构建，使用 C++ 和 Metal 完成三维建模、光影、水面反射、粒子运动和镜头调度。 https://t.co/7YgNKK94hs
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/7YgNKK94hs>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133248233065553920/img/lGyssqK5e9hTMbSq.jpg>)](<https://video.twimg.com/amplify_video/2133248233065553920/vid/avc1/1920x1080/K2QFRT5BNTEwlalW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133248233065553920/vid/avc1/1920x1080/K2QFRT5BNTEwlalW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133248233065553920/img/lGyssqK5e9hTMbSq.jpg>)
+
 ## [@NVIDIARTXSpark · 2026-12-16T17:29:37+00:00](<https://x.com/i/status/2133253226602618968>)
 
 <!-- radar-post {"author":{"handle":"NVIDIARTXSpark","id":"1853898859455348736","name":"NVIDIA RTX Spark"},"kind":"repost","post_id":"2133253226602618968","post_url":"https://x.com/i/status/2133253226602618968","posted_at":"2026-12-16T17:29:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133245112713109840","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -289762,14 +289843,14 @@
 
 ## [@HunterGlenn · 2026-12-16T19:59:35+00:00](<https://x.com/i/status/2133290966413111616>)
 
-<!-- radar-post {"author":{"handle":"HunterGlenn","id":"45068743","name":"Hunter Glenn"},"kind":"repost","post_id":"2133290966413111616","post_url":"https://x.com/i/status/2133290966413111616","posted_at":"2026-12-16T19:59:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132966877613961398","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"HunterGlenn","id":"45068743","name":"Hunter Glenn"},"kind":"repost","post_id":"2133290966413111616","post_url":"https://x.com/i/status/2133290966413111616","posted_at":"2026-12-16T19:59:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132966877613961398","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Gandhi's longest hunger strike was 21 days...
 
 **Quote** · <https://x.com/i/status/2132966877613961398> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 ## [@rechelon · 2026-12-16T20:15:14+00:00](<https://x.com/i/status/2133294906139394439>)
 
