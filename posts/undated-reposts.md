@@ -290462,6 +290462,99 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsFwd8X0AEZ90J?format=jpg&amp;name=orig>)
 
+## [@sergeantsref · 2026-12-16T21:24:52+00:00](<https://x.com/i/status/2133312429006196752>)
+
+<!-- radar-post {"author":{"handle":"sergeantsref","id":"1795209683285815296","name":"Sgt Sref"},"kind":"repost","links":["https://t.co/4MmlrVXmty"],"media":[{"height":1344,"id":"2133311323479986176","type":"photo","url":"https://pbs.twimg.com/media/HZsLWI9X0AA-QDa.jpg","width":896},{"height":1239,"id":"2133311388399349761","type":"photo","url":"https://pbs.twimg.com/media/HZsLZ6zWsAE4UH9.jpg","width":826},{"height":1344,"id":"2133311425732894720","type":"photo","url":"https://pbs.twimg.com/media/HZsLcF4XYAA_KS9.jpg","width":896},{"height":1344,"id":"2133311455311138816","type":"photo","url":"https://pbs.twimg.com/media/HZsLd0EXkAAho5y.jpg","width":896},{"height":1344,"id":"2133311634579857409","type":"photo","url":"https://pbs.twimg.com/media/HZsLoP5XIAE_W-u.jpg","width":896},{"height":1344,"id":"2133311680679448576","type":"photo","url":"https://pbs.twimg.com/media/HZsLq7oXEAAqHVW.jpg","width":896},{"height":1344,"id":"2133311710156955649","type":"photo","url":"https://pbs.twimg.com/media/HZsLspcWIAEIcUE.jpg","width":896},{"height":1344,"id":"2133311745741430784","type":"photo","url":"https://pbs.twimg.com/media/HZsLuuAWIAAAKA8.jpg","width":896},{"height":1344,"id":"2133311780306690049","type":"photo","url":"https://pbs.twimg.com/media/HZsLwuxWIAEy-F1.jpg","width":896},{"height":1344,"id":"2133311822476259328","type":"photo","url":"https://pbs.twimg.com/media/HZsLzL3WsAA99Vx.jpg","width":896},{"height":1344,"id":"2133311875483832320","type":"photo","url":"https://pbs.twimg.com/media/HZsL2RVWEAA1Cek.jpg","width":896},{"height":1344,"id":"2133311929728782336","type":"photo","url":"https://pbs.twimg.com/media/HZsL5baWUAA4TKC.jpg","width":896},{"height":1344,"id":"2133311956060667904","type":"photo","url":"https://pbs.twimg.com/media/HZsL69gXAAAcSe9.jpg","width":896},{"height":1344,"id":"2133312014931943425","type":"photo","url":"https://pbs.twimg.com/media/HZsL-Y0XYAEvO-V.jpg","width":896},{"height":1344,"id":"2133312046816980992","type":"photo","url":"https://pbs.twimg.com/media/HZsMAPmWcAA6P_5.jpg","width":896},{"height":1344,"id":"2133312186034339840","type":"photo","url":"https://pbs.twimg.com/media/HZsMIWOWwAAwJAH.jpg","width":896},{"height":1344,"id":"2133312229395054593","type":"photo","url":"https://pbs.twimg.com/media/HZsMK3wWwAEjOGG.jpg","width":896},{"height":1344,"id":"2133312277088489472","type":"photo","url":"https://pbs.twimg.com/media/HZsMNpbW0AAlWF3.jpg","width":896},{"height":1344,"id":"2133312346189615104","type":"photo","url":"https://pbs.twimg.com/media/HZsMRq2WUAAOaUg.jpg","width":896},{"height":1344,"id":"2133312390569627649","type":"photo","url":"https://pbs.twimg.com/media/HZsMUQLXkAEpSqJ.jpg","width":896}],"post_id":"2133312429006196752","post_url":"https://x.com/i/status/2133312429006196752","posted_at":"2026-12-16T21:24:52+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> --home https://t.co/4MmlrVXmty
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://t.co/4MmlrVXmty>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsLWI9X0AA-QDa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLWI9X0AA-QDa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLWI9X0AA-QDa?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZsLZ6zWsAE4UH9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLZ6zWsAE4UH9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLZ6zWsAE4UH9?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZsLcF4XYAA_KS9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLcF4XYAA_KS9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLcF4XYAA_KS9?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZsLd0EXkAAho5y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLd0EXkAAho5y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLd0EXkAAho5y?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZsLoP5XIAE_W-u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLoP5XIAE_W-u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLoP5XIAE_W-u?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZsLq7oXEAAqHVW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLq7oXEAAqHVW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLq7oXEAAqHVW?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZsLspcWIAEIcUE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLspcWIAEIcUE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLspcWIAEIcUE?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HZsLuuAWIAAAKA8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLuuAWIAAAKA8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLuuAWIAAAKA8?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HZsLwuxWIAEy-F1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLwuxWIAEy-F1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLwuxWIAEy-F1?format=jpg&amp;name=orig>)
+
+[![Photo 10](<https://pbs.twimg.com/media/HZsLzL3WsAA99Vx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsLzL3WsAA99Vx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsLzL3WsAA99Vx?format=jpg&amp;name=orig>)
+
+[![Photo 11](<https://pbs.twimg.com/media/HZsL2RVWEAA1Cek?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsL2RVWEAA1Cek.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsL2RVWEAA1Cek?format=jpg&amp;name=orig>)
+
+[![Photo 12](<https://pbs.twimg.com/media/HZsL5baWUAA4TKC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsL5baWUAA4TKC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsL5baWUAA4TKC?format=jpg&amp;name=orig>)
+
+[![Photo 13](<https://pbs.twimg.com/media/HZsL69gXAAAcSe9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsL69gXAAAcSe9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsL69gXAAAcSe9?format=jpg&amp;name=orig>)
+
+[![Photo 14](<https://pbs.twimg.com/media/HZsL-Y0XYAEvO-V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsL-Y0XYAEvO-V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsL-Y0XYAEvO-V?format=jpg&amp;name=orig>)
+
+[![Photo 15](<https://pbs.twimg.com/media/HZsMAPmWcAA6P_5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMAPmWcAA6P_5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMAPmWcAA6P_5?format=jpg&amp;name=orig>)
+
+[![Photo 16](<https://pbs.twimg.com/media/HZsMIWOWwAAwJAH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMIWOWwAAwJAH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMIWOWwAAwJAH?format=jpg&amp;name=orig>)
+
+[![Photo 17](<https://pbs.twimg.com/media/HZsMK3wWwAEjOGG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMK3wWwAEjOGG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMK3wWwAEjOGG?format=jpg&amp;name=orig>)
+
+[![Photo 18](<https://pbs.twimg.com/media/HZsMNpbW0AAlWF3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMNpbW0AAlWF3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMNpbW0AAlWF3?format=jpg&amp;name=orig>)
+
+[![Photo 19](<https://pbs.twimg.com/media/HZsMRq2WUAAOaUg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMRq2WUAAOaUg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMRq2WUAAOaUg?format=jpg&amp;name=orig>)
+
+[![Photo 20](<https://pbs.twimg.com/media/HZsMUQLXkAEpSqJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsMUQLXkAEpSqJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsMUQLXkAEpSqJ?format=jpg&amp;name=orig>)
+
 ## [@etbrooking · 2026-12-16T21:34:04+00:00](<https://x.com/i/status/2133314742748139915>)
 
 <!-- radar-post {"author":{"handle":"etbrooking","id":"498122538","name":"Emerson T. Brooking"},"kind":"repost","post_id":"2133314742748139915","post_url":"https://x.com/i/status/2133314742748139915","posted_at":"2026-12-16T21:34:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -291066,6 +291159,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HZsx2fnaIAAIu1g?format=jpg&amp;name=orig>)
 
+## [@timelessosos · 2026-12-17T00:45:47+00:00](<https://x.com/i/status/2133362989730562427>)
+
+<!-- radar-post {"author":{"handle":"timelessosos","id":"2121475699706134528","name":"Timeless 札记"},"kind":"repost","links":["https://t.co/3xfz4zGkR6"],"media":[{"duration":6.041,"format":"video/mp4","height":1920,"id":"2133197457601560577","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133197457601560577/img/NCHkUpEmZoCuLZPc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133197457601560577/vid/avc1/1088x1920/LHPi9PfUcWO7ppp4.mp4","width":1088}],"post_id":"2133362989730562427","post_url":"https://x.com/i/status/2133362989730562427","posted_at":"2026-12-17T00:45:47+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> 昼出耘田夜绩麻，村庄儿女各当家。
+> By day they weed the fields, by night they spin hemp. In the village, each has a share of the work.
+>
+> ——南宋·范成大《四时田园杂兴》
+>
+> 💬 简记：白天下田除草，夜里搓麻线，村里的男女各自忙着手头的活儿。 https://t.co/3xfz4zGkR6
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://t.co/3xfz4zGkR6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133197457601560577/img/NCHkUpEmZoCuLZPc.jpg>)](<https://video.twimg.com/amplify_video/2133197457601560577/vid/avc1/1088x1920/LHPi9PfUcWO7ppp4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133197457601560577/vid/avc1/1088x1920/LHPi9PfUcWO7ppp4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133197457601560577/img/NCHkUpEmZoCuLZPc.jpg>)
+
 ## [@ascherlis · 2026-12-17T01:03:01+00:00](<https://x.com/i/status/2133367327836291497>)
 
 <!-- radar-post {"author":{"handle":"ascherlis","id":"184435221","name":"Adam Scherlis"},"kind":"repost","post_id":"2133367327836291497","post_url":"https://x.com/i/status/2133367327836291497","posted_at":"2026-12-17T01:03:01+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -291297,6 +291412,23 @@
 **Quote** · <https://x.com/i/status/2127095771166343206> · archived separately
 
 **Reposted by** @kaptonia · repost time unknown
+
+## [@Xixi_1108 · 2026-12-17T03:40:10+00:00](<https://x.com/i/status/2133406876964417664>)
+
+<!-- radar-post {"author":{"handle":"Xixi_1108","id":"883702978175057920","name":"Keke"},"kind":"repost","links":["https://t.co/N257jvIeQW"],"media":[{"duration":65.086,"format":"video/mp4","height":1080,"id":"2133405846558097408","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133405846558097408/img/hPM4N7iqx1YEC7PK.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133405846558097408/vid/avc1/1920x1080/8IWWjEfRR2XGKGUD.mp4","width":1920}],"post_id":"2133406876964417664","post_url":"https://x.com/i/status/2133406876964417664","posted_at":"2026-12-17T03:40:10+00:00","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/N257jvIeQW
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://t.co/N257jvIeQW>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133405846558097408/img/hPM4N7iqx1YEC7PK.jpg>)](<https://video.twimg.com/amplify_video/2133405846558097408/vid/avc1/1920x1080/8IWWjEfRR2XGKGUD.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133405846558097408/vid/avc1/1920x1080/8IWWjEfRR2XGKGUD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133405846558097408/img/hPM4N7iqx1YEC7PK.jpg>)
 
 ## [@SlowMist_Team · 2026-12-17T03:42:59+00:00](<https://x.com/i/status/2133407582056505816>)
 
