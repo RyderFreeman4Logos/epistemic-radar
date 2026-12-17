@@ -279638,17 +279638,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2131927265546309632/vid/avc1/1888x1072/MypGQyFhXPmGDZeA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131927265546309632/img/NiCz9U0lODJo1Z9E.jpg>)
 
-## [@tszzl · 2026-12-13T02:18:07+00:00](<https://x.com/i/status/2131936675840618667>)
-
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2131936675840618667","post_url":"https://x.com/i/status/2131936675840618667","posted_at":"2026-12-13T02:18:07+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131409963235119144","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
-
-<!-- radar-text text -->
-> @DKokotajlo disagree. unmonitorable models should be banned (or ideally, some more holistic measure of danger). don’t write into law things that may be short term precluded by technological advances that may make cot monitoring seem quaint
-
-**Reply to** · <https://x.com/i/status/2131409963235119144> · archived separately
-
-**Reposted by** @joshua_saxe, @deanwball · repost time unknown
-
 ## [@Zen_with_AI · 2026-12-13T02:22:36+00:00](<https://x.com/i/status/2131937802619441261>)
 
 <!-- radar-post {"author":{"handle":"Zen_with_AI","id":"1767796454813536256","name":"山景城小路"},"kind":"repost","post_id":"2131937802619441261","post_url":"https://x.com/i/status/2131937802619441261","posted_at":"2026-12-13T02:22:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RealHanyaHu","id":"1439593497841987586","name":"Hanya Hu"},"kind":"original","links":["https://t.co/Sdzfaum9ok"],"media":[{"duration":122.458,"format":"video/mp4","height":1080,"id":"2131842069752623104","thumbnail_url":"https://pbs.twimg.com/media/HZXTJT6XkAErFPZ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131842069752623104/vid/avc1/1080x1920/0pH3bHxvhNOQexsC.mp4","width":608}],"post_id":"2131864927468179523","post_url":"https://x.com/i/status/2131864927468179523","posted_at":"2026-12-12T21:33:01+00:00"},"quotes":"https://x.com/i/status/2131864927468179523","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -290830,7 +290819,7 @@
 
 ## [@ciruai · 2026-12-17T07:30:22+00:00](<https://x.com/i/status/2133464806443405650>)
 
-<!-- radar-post {"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"repost","links":["https://RCS.ciru.ai","https://t.co/LpyT359RYy"],"post_id":"2133464806443405650","post_url":"https://x.com/i/status/2133464806443405650","posted_at":"2026-12-17T07:30:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"LukaRadisic","id":"2504397611","name":"Luka Radisic"},"kind":"reply","post_id":"2133454750121382303","post_url":"https://x.com/i/status/2133454750121382303","posted_at":"2026-12-17T06:50:24+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133398203534049745"},"reply_to":"https://x.com/i/status/2133454750121382303","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+<!-- radar-post {"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"repost","links":["https://RCS.ciru.ai","https://t.co/LpyT359RYy"],"post_id":"2133464806443405650","post_url":"https://x.com/i/status/2133464806443405650","posted_at":"2026-12-17T07:30:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"LukaRadisic","id":"2504397611","name":"Luka Radisic"},"kind":"reply","post_id":"2133454750121382303","post_url":"https://x.com/i/status/2133454750121382303","posted_at":"2026-12-17T06:50:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"reply","post_id":"2133398203534049745","post_url":"https://x.com/i/status/2133398203534049745","posted_at":"2026-12-17T03:05:43+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133300129088307526"},"reply_to":"https://x.com/i/status/2133398203534049745"},"reply_to":"https://x.com/i/status/2133454750121382303","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
 
 <!-- radar-text text -->
 > @LukaRadisic @0xBakeer Yes you can
@@ -290848,7 +290837,16 @@
 <!-- radar-text reply_post.text -->
 > @ciruai @0xBakeer 256GB?
 
-**Reply to** · <https://x.com/i/status/2133398203534049745> · link only
+**Reply to** · <https://x.com/i/status/2133398203534049745>
+
+#### [@ciruai · 2026-12-17T03:05:43+00:00](<https://x.com/i/status/2133398203534049745>) · Reply context for [@LukaRadisic](<https://x.com/i/status/2133454750121382303>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @0xBakeer Get an m5 ultra and have 763B at 130tps and qwen 4 at 400tps
+>
+> Use them both!
+
+**Reply to** · <https://x.com/i/status/2133300129088307526> · archived separately
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
