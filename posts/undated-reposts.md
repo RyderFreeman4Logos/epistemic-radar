@@ -272941,6 +272941,55 @@
 
 **Reposted by** @deanwball · repost time unknown
 
+## [@Leviwoyun · 2026-12-11T05:39:35+00:00](<https://x.com/i/status/2131262601262707034>)
+
+<!-- radar-post {"author":{"handle":"Leviwoyun","id":"1697428664970031104","name":"Levi 卧云"},"kind":"repost","links":["http://muse.ai","https://github.com/WoYun520/orca-mira-plugins","https://orca.dev/plugins","https://t.co/2bm7GFb6FR","https://t.co/tjeFeeHlvN","https://t.co/uHlbs0y9TZ"],"media":[{"height":446,"id":"2131262592278548480","type":"photo","url":"https://pbs.twimg.com/media/HZPECSfXUAAkvEp.jpg","width":924},{"height":734,"id":"2131260824010330112","type":"photo","url":"https://pbs.twimg.com/media/HZPCbXLXkAAsCLl.png","width":506},{"height":730,"id":"2131261269378301953","type":"photo","url":"https://pbs.twimg.com/media/HZPC1STXgAExnHS.png","width":492},{"height":1260,"id":"2131262448791425024","type":"photo","url":"https://pbs.twimg.com/media/HZPD579XkAANrPd.jpg","width":2400}],"post_id":"2131262601262707034","post_url":"https://x.com/i/status/2131262601262707034","posted_at":"2026-12-11T05:39:35+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 或许这就是开源的意义，我的 orca 对接 grokbot 插件已通过官方审核🎉，成功收录于 Orca 社区插件
+>
+> 现在你可以通过 https://t.co/2bm7GFb6FR Orca官方社区插件，或者 Orca 里的插件市场，搜索Grok Bot (Unofficial)下载
+>
+> 也看到有社区大佬 ccyet 基于我的项目做的一个「低开销性能 + 安全加固」衍生版，图 3
+>
+> Orca 和 Mirasim 的 5 款实用插件合集更新到 v1.2.0 了，全部开源免费，一行命令直接装完
+>
+> 这波大更新吸收了ccyet 的低开销优化，把内存、Token 消耗和响应速度都压了一大截，还顺手补上了微信 Bot
+>
+> 1️⃣ Grok Bot（v0.7.0）：云端 Bot 直接搬进侧边栏，长连接直连响应快了一倍，查历史支持增量拉取，没新消息时省下 158 倍上下文 Token，凭证改走系统钥匙串加密存储
+>
+> 2️⃣ Muse 双引擎版（v0.8.0）：直连网页版 https://t.co/uHlbs0y9TZ 不碰客户端，中英文界面都能用，空闲 10 分钟自动回收无头浏览器省出 300MB 内存，内嵌视频直接播放，单次同步流量缩减 43 倍
+>
+> 3️⃣ 微信 Bot（v0.1.0 新增）：基于腾讯开源 iLink 协议，侧边栏扫码就能连，出门在外用手机微信直接给家里的 Orca 派任务、收结果
+>
+> 4️⃣ 产物预览台：自动捞出 AI 刚生成的图片、视频、HTML 和 Markdown，在右侧栏直接预览、一键打回重写
+>
+> 5️⃣ 空间清理台：三档风险分级扫缓存和大文件，默认只移入废纸篓防误删，底部状态栏实时盯磁盘余量
+>
+> GitHub 仓库👉https://t.co/tjeFeeHlvN
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://muse.ai> · <https://github.com/WoYun520/orca-mira-plugins> · <https://orca.dev/plugins> · <https://t.co/2bm7GFb6FR> · <https://t.co/tjeFeeHlvN> · <https://t.co/uHlbs0y9TZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZPECSfXUAAkvEp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZPECSfXUAAkvEp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZPECSfXUAAkvEp?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZPCbXLXkAAsCLl?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZPCbXLXkAAsCLl.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZPCbXLXkAAsCLl?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZPC1STXgAExnHS?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZPC1STXgAExnHS.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZPC1STXgAExnHS?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZPD579XkAANrPd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZPD579XkAANrPd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZPD579XkAANrPd?format=jpg&amp;name=orig>)
+
 ## [@alperortac · 2026-12-11T06:01:39+00:00](<https://x.com/i/status/2131268153464271016>)
 
 <!-- radar-post {"author":{"handle":"alperortac","id":"337886525","name":"Alper Ortac"},"kind":"repost","post_id":"2131268153464271016","post_url":"https://x.com/i/status/2131268153464271016","posted_at":"2026-12-11T06:01:39+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
