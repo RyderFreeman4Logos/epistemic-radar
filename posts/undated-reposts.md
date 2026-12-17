@@ -288173,12 +288173,12 @@
 
 ## [@shoshovelvel · 2026-12-16T05:11:52+00:00](<https://x.com/i/status/2133067565383778534>)
 
-<!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2133067565383778534","post_url":"https://x.com/i/status/2133067565383778534","posted_at":"2026-12-16T05:11:52+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"shoshovelvel","id":"1845792478890491904","name":"shovel"},"kind":"repost","post_id":"2133067565383778534","post_url":"https://x.com/i/status/2133067565383778534","posted_at":"2026-12-16T05:11:52+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > i don't really understand the p(orwell) people's perspective. if we want to avoid a dystopia where we are controlled by a narrow group of elites, surely we should stop the frontier labs from building the rule the world machine?
 
-**Reposted by** @matthewktromp, @DKokotajlo, @robbensinger, @allTheYud · repost time unknown
+**Reposted by** @matthewktromp, @DKokotajlo, @robbensinger, @allTheYud, @GarrisonLovely · repost time unknown
 
 ## [@shoshovelvel · 2026-12-16T05:14:45+00:00](<https://x.com/i/status/2133068292072124500>)
 
