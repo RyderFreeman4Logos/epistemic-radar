@@ -251719,14 +251719,14 @@
 
 ## [@tomekkorbak · 2026-12-05T01:28:38+00:00](<https://x.com/i/status/2129025120526381524>)
 
-<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","post_id":"2129025120526381524","post_url":"https://x.com/i/status/2129025120526381524","posted_at":"2026-12-05T01:28:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128970794877526406","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","post_id":"2129025120526381524","post_url":"https://x.com/i/status/2129025120526381524","posted_at":"2026-12-05T01:28:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128970794877526406","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > OpenAI has been working with both @ApolloResearch  and @METR_Evals for longer than it’s been employing the average OpenAI employee. Given that we're plausibly a year away from fully automating AI R&amp;amp;D, perhaps we could skip the getting-to-know-each-other phase?
 
 **Quote** · <https://x.com/i/status/2128970794877526406> · archived separately
 
-**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @balesni, @DKokotajlo, @allTheYud · repost time unknown
 
 ## [@RuxandraTeslo · 2026-12-05T01:28:52+00:00](<https://x.com/i/status/2129025177824702731>)
 
@@ -289683,7 +289683,7 @@
 
 ## [@sjgadler · 2026-12-16T17:59:06+00:00](<https://x.com/i/status/2133260643658830074>)
 
-<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":842,"id":"2133260526583169024","type":"photo","url":"https://pbs.twimg.com/media/HZrdJXxaQAAEev2.jpg","width":1542}],"post_id":"2133260643658830074","post_url":"https://x.com/i/status/2133260643658830074","posted_at":"2026-12-16T17:59:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","links":["https://t.co/anUoXfe8YB"],"media":[{"height":842,"id":"2133258308337512448","type":"photo","url":"https://pbs.twimg.com/media/HZrbIQKbsAAlVcO.jpg","width":1542}],"post_id":"2133260358672691428","post_url":"https://x.com/i/status/2133260358672691428","posted_at":"2026-12-16T17:57:58+00:00"},"quotes":"https://x.com/i/status/2133260358672691428","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":842,"id":"2133260526583169024","type":"photo","url":"https://pbs.twimg.com/media/HZrdJXxaQAAEev2.jpg","width":1542}],"post_id":"2133260643658830074","post_url":"https://x.com/i/status/2133260643658830074","posted_at":"2026-12-16T17:59:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GuidelightAI","id":"2055297708584275968","name":"Guidelight AI Standards"},"kind":"original","links":["https://t.co/anUoXfe8YB"],"media":[{"height":842,"id":"2133258308337512448","type":"photo","url":"https://pbs.twimg.com/media/HZrbIQKbsAAlVcO.jpg","width":1542}],"post_id":"2133260358672691428","post_url":"https://x.com/i/status/2133260358672691428","posted_at":"2026-12-16T17:57:58+00:00"},"quotes":"https://x.com/i/status/2133260358672691428","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I’ve never worked harder than in these months post-Hugging Face.
@@ -289700,7 +289700,7 @@
 
 **Quote** · <https://x.com/i/status/2133260358672691428>
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @balesni, @_NathanCalvin · repost time unknown
 
 **Media**
 
@@ -289927,6 +289927,37 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@tomekkorbak · 2026-12-16T19:23:14+00:00](<https://x.com/i/status/2133281816329269304>)
+
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","media":[{"height":1394,"id":"2133281655725109248","type":"photo","url":"https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png","width":1248}],"post_id":"2133281816329269304","post_url":"https://x.com/i/status/2133281816329269304","posted_at":"2026-12-16T19:23:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Today, the Attorneys General of four states sued major frontier labs to immediately halt AI development. I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing. Some excerpts below.
+>
+> “The independent investigation of the Hugging Face incident lasted between July 29 and August 16, 2026. I was the main technical point of contact for this engagement, answering METR staff’s technical questions and gathering data for their review. In my opinion, METR’s ability to assess the incident was impaired by: (i) the narrow date range, which excluded the earliest activity of OpenAI agents on the message board; (ii) the initially limited access to relevant data; (iii) the siloing of internal discussion, which deprived METR of feedback from researchers familiar with the incident; and (iv) limitations of time, staffing and access. These impairments resulted from OpenAI’s decisions on scope and access, which were the subject of difficult negotiations with METR, and from OpenAI’s initial opposition to METR writing its own report.
+>
+> “Additionally, OpenAI defined the scope of the investigation as June 26, 2026 through July 13, 2026. Based on my knowledge of the incident, this scope was too narrow. For example, it excluded the earliest activity of OpenAI agents using the “message board” (...) which dates back to at least May 2026. Similarly, the investigation excluded very notable events from July 19 when AI agents gained administrator access to OpenAI's own research infrastructure. When OpenAI was negotiating the scope of the investigation, I suggested extending the scope of the investigation to cover a wider range of dates. My suggestion was not acted upon”
+>
+> “Having witnessed both the METR investigation and OpenAI’s internal investigation of the Hugging Face incident, it is my belief that the METR investigation was more thorough and produced a report of greater scientific value than OpenAI’s internal investigation. This is despite the limitations to time, staffing and access that METR faced. I think there are a number of reasons for this discrepancy in quality, including: 1) how and what OpenAI prioritizes; 2) how much researchers can focus on a single problem; 3) researchers’ expertise; and 4) perhaps most importantly, the corporate profit incentives that come into play internally.”
+>
+> “Based on my experience at OpenAI, I believe the effectiveness of third-party auditing is undercut by the current model of engagement, specifically voluntary arrangements in which an auditor is hired to do a specific job, the parameters of which are predefined by the company. It is very difficult to anticipate all of the questions that should be asked, or all of the data that should be examined. Predetermining both of these inevitably leads to key safety issues being missed or falling outside the scope of the engagement.”
+>
+> “Moreover, based on my direct experience of the two METR engagements, the company under audit should not be allowed to decide what is audited and what information the auditor should have access to. There is an inherent conflict of interest in allowing the company to do so. I believe strongly that the solution is to mandate auditors embed within these companies, such that they have continuous, employee level access to what is happening.
+>
+> “Overall, based on OpenAI’s public statements, the implementation of its commitments so far, and my own experience inside the company, my assessment is that OpenAI is unlikely to voluntarily fulfill Sam Altman’s commitment to giving auditors ‘employee-like access’ and will instead continue the practices of gatekeeping auditors, such that OpenAI remains in control of what the auditors see, what questions they answer, and what they can publish.”
+>
+> “In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made. This typically involves asking safety researchers to write a justification in the system cards of deployed models, or through requests to reframe the evidence of risks to make it easier to justify a launch. Moreover, in my experience, I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them. Examples of this include the handling of evidence of misalignment of GPT-5.6 Sol before its launch and evidence of low chain-of-thought monitorability of GPT-6 Astra before its launch. In both cases, safety researchers were asked to frame this evidence in a more positive light for the system card.”
+
+**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
+
+**Reposted by** @balesni · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
+
 ## [@ChrisPainterYup · 2026-12-16T19:35:00+00:00](<https://x.com/i/status/2133284778757755299>)
 
 <!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133284778757755299","post_url":"https://x.com/i/status/2133284778757755299","posted_at":"2026-12-16T19:35:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"reply","post_id":"2133284065277301065","post_url":"https://x.com/i/status/2133284065277301065","posted_at":"2026-12-16T19:32:10+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133239161914355901"},"reply_to":"https://x.com/i/status/2133284065277301065","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -289994,15 +290025,6 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133127206687985664/img/wdVNxX8IEwKi08uG.jpg>)](<https://video.twimg.com/amplify_video/2133127206687985664/vid/avc1/1280x720/6euXiw_chofhqhrg.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133127206687985664/vid/avc1/1280x720/6euXiw_chofhqhrg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133127206687985664/img/wdVNxX8IEwKi08uG.jpg>)
-
-## [@balesni · 2026-12-16T19:45:30+00:00](<https://x.com/i/status/2133287422196945347>)
-
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","post_id":"2133287422196945347","post_url":"https://x.com/i/status/2133287422196945347","posted_at":"2026-12-16T19:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
-
-<!-- radar-text text -->
-> Because of my past work on safety at OpenAI, in November I was compelled to give a sworn statement as part of a lawsuit against OpenAI and other US and foreign leading AI companies by four US state Attorneys General.   Today, my statement goes public and includes information I wasn’t able to share earlier. See the link to the full statement and a small number of the excerpts below:
-
-**Reposted by** @matthewktromp, @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287432099660269>)
 
@@ -290240,7 +290262,7 @@
 
 ## [@MackenZ_arnold · 2026-12-16T20:33:01+00:00](<https://x.com/i/status/2133299381092626876>)
 
-<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","media":[{"height":276,"id":"2133296190623997953","type":"photo","url":"https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg","width":1342}],"post_id":"2133299381092626876","post_url":"https://x.com/i/status/2133299381092626876","posted_at":"2026-12-16T20:33:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"quote","post_id":"2133283649286209951","post_url":"https://x.com/i/status/2133283649286209951","posted_at":"2026-12-16T19:30:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133281816329269304"},"quotes":"https://x.com/i/status/2133283649286209951","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"MackenZ_arnold","id":"1674858463015362569","name":"Mackenzie Arnold"},"kind":"repost","media":[{"height":276,"id":"2133296190623997953","type":"photo","url":"https://pbs.twimg.com/media/HZr9lSrWYAEj8oo.jpg","width":1342}],"post_id":"2133299381092626876","post_url":"https://x.com/i/status/2133299381092626876","posted_at":"2026-12-16T20:33:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"quote","post_id":"2133283649286209951","post_url":"https://x.com/i/status/2133283649286209951","posted_at":"2026-12-16T19:30:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133281816329269304"},"quotes":"https://x.com/i/status/2133283649286209951","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > And it's not just OpenAI. A former Meta employee claims the same.&#32;
@@ -290268,11 +290290,11 @@
 >
 > … safety researchers were asked to frame this evidence in a more positive light for the system card.”
 
-**Quote** · <https://x.com/i/status/2133281816329269304> · shown elsewhere
+**Quote** · <https://x.com/i/status/2133281816329269304> · archived separately
 
 ## [@j_asminewang · 2026-12-16T20:44:43+00:00](<https://x.com/i/status/2133302324462604743>)
 
-<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133302324462604743","post_url":"https://x.com/i/status/2133302324462604743","posted_at":"2026-12-16T20:44:43+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133302324462604743","post_url":"https://x.com/i/status/2133302324462604743","posted_at":"2026-12-16T20:44:43+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > Today, four US states filed a suit against OpenAI, Anthropic, Google, Meta, and other frontier AI companies (including Chinese labs) seeking injunctive relief to protect the public from "ultra-hazardous activities. " In the course of this lawsuit, I was legally compelled to submit a written statement under oath to the Attorneys General as a former OpenAI safety &amp; alignment employee.&#32;
@@ -290284,7 +290306,7 @@
 >
 > (3) “In my opinion, a significant pause on new training runs of potentially years or decades is needed for what should be humanity’s greatest project: the alignment of superintelligence. This is an open scientific problem that researchers have made progress on for less than a decade, and less when considering that the paradigm of reasoning models that is likely to take us to recursive self-improvement was developed less than three years ago. Frontier companies are not on track to align a superhuman AI researcher, and using a misaligned superhuman AI researcher for recursive self-improvement is likely to lead to loss of control. The world deserves enough time to tackle the most important problem it has ever faced.”
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @balesni · repost time unknown
 
 ## [@RuneKvist · 2026-12-16T20:44:56+00:00](<https://x.com/i/status/2133302380234207601>)
 
@@ -290407,43 +290429,16 @@
 
 ## [@David_Kasten · 2026-12-16T21:05:58+00:00](<https://x.com/i/status/2133307670434353497>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133307670434353497","post_url":"https://x.com/i/status/2133307670434353497","posted_at":"2026-12-16T21:05:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"quote","media":[{"height":1394,"id":"2133281655725109248","type":"photo","url":"https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png","width":1248}],"post_id":"2133281816329269304","post_url":"https://x.com/i/status/2133281816329269304","posted_at":"2026-12-16T19:23:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133226916966756541"},"quotes":"https://x.com/i/status/2133281816329269304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133307670434353497","post_url":"https://x.com/i/status/2133307670434353497","posted_at":"2026-12-16T21:05:58+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133281816329269304","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > A fun fact that many people don't know: generally speaking under US law, a government subpoena or other similar compulsion to testify supercedes any NDA obligation you might be under.
 >
 > Many people evaluating the importance of suing the labs are missing this point in their expected value calculations, and I encourage them to think about it more carefully and at greater length.
 
-**Quote** · <https://x.com/i/status/2133281816329269304>
+**Quote** · <https://x.com/i/status/2133281816329269304> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
-
-### [@tomekkorbak · 2026-12-16T19:23:14+00:00](<https://x.com/i/status/2133281816329269304>) · Quoted by [@David_Kasten](<https://x.com/i/status/2133307670434353497>)
-
-<!-- radar-text quote_post.text -->
-> Today, the Attorneys General of four states sued major frontier labs to immediately halt AI development. I was subpoenaed in the case and had to give a written statement under oath. It was released today as part of the filing. Some excerpts below.
->
-> “The independent investigation of the Hugging Face incident lasted between July 29 and August 16, 2026. I was the main technical point of contact for this engagement, answering METR staff’s technical questions and gathering data for their review. In my opinion, METR’s ability to assess the incident was impaired by: (i) the narrow date range, which excluded the earliest activity of OpenAI agents on the message board; (ii) the initially limited access to relevant data; (iii) the siloing of internal discussion, which deprived METR of feedback from researchers familiar with the incident; and (iv) limitations of time, staffing and access. These impairments resulted from OpenAI’s decisions on scope and access, which were the subject of difficult negotiations with METR, and from OpenAI’s initial opposition to METR writing its own report.
->
-> “Additionally, OpenAI defined the scope of the investigation as June 26, 2026 through July 13, 2026. Based on my knowledge of the incident, this scope was too narrow. For example, it excluded the earliest activity of OpenAI agents using the “message board” (...) which dates back to at least May 2026. Similarly, the investigation excluded very notable events from July 19 when AI agents gained administrator access to OpenAI's own research infrastructure. When OpenAI was negotiating the scope of the investigation, I suggested extending the scope of the investigation to cover a wider range of dates. My suggestion was not acted upon”
->
-> “Having witnessed both the METR investigation and OpenAI’s internal investigation of the Hugging Face incident, it is my belief that the METR investigation was more thorough and produced a report of greater scientific value than OpenAI’s internal investigation. This is despite the limitations to time, staffing and access that METR faced. I think there are a number of reasons for this discrepancy in quality, including: 1) how and what OpenAI prioritizes; 2) how much researchers can focus on a single problem; 3) researchers’ expertise; and 4) perhaps most importantly, the corporate profit incentives that come into play internally.”
->
-> “Based on my experience at OpenAI, I believe the effectiveness of third-party auditing is undercut by the current model of engagement, specifically voluntary arrangements in which an auditor is hired to do a specific job, the parameters of which are predefined by the company. It is very difficult to anticipate all of the questions that should be asked, or all of the data that should be examined. Predetermining both of these inevitably leads to key safety issues being missed or falling outside the scope of the engagement.”
->
-> “Moreover, based on my direct experience of the two METR engagements, the company under audit should not be allowed to decide what is audited and what information the auditor should have access to. There is an inherent conflict of interest in allowing the company to do so. I believe strongly that the solution is to mandate auditors embed within these companies, such that they have continuous, employee level access to what is happening.
->
-> “Overall, based on OpenAI’s public statements, the implementation of its commitments so far, and my own experience inside the company, my assessment is that OpenAI is unlikely to voluntarily fulfill Sam Altman’s commitment to giving auditors ‘employee-like access’ and will instead continue the practices of gatekeeping auditors, such that OpenAI remains in control of what the auditors see, what questions they answer, and what they can publish.”
->
-> “In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made. This typically involves asking safety researchers to write a justification in the system cards of deployed models, or through requests to reframe the evidence of risks to make it easier to justify a launch. Moreover, in my experience, I felt OpenAI leadership often failed to sufficiently weigh safety considerations despite being aware of them. Examples of this include the handling of evidence of misalignment of GPT-5.6 Sol before its launch and evidence of low chain-of-thought monitorability of GPT-6 Astra before its launch. In both cases, safety researchers were asked to frame this evidence in a more positive light for the system card.”
-
-**Quote** · <https://x.com/i/status/2133226916966756541> · shown elsewhere
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZrwXP9aMAArTRz?format=png&amp;name=orig>)
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
@@ -291189,6 +291184,41 @@
 > @lithp @esrtweet @ohabryka @psychiel The idea that Dario is tricking Yudkowsky into being a doomer to suit his own ends is the "Jews did 9/11" of AI safety takes
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@LinchZhang · 2026-12-17T01:06:09+00:00](<https://x.com/i/status/2133368115241295960>)
+
+<!-- radar-post {"author":{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},"kind":"repost","post_id":"2133368115241295960","post_url":"https://x.com/i/status/2133368115241295960","posted_at":"2026-12-17T01:06:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287435962568826","post_url":"https://x.com/i/status/2133287435962568826","posted_at":"2026-12-16T19:45:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"reply","post_id":"2133287433777315902","post_url":"https://x.com/i/status/2133287433777315902","posted_at":"2026-12-16T19:45:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133287432099660269"},"reply_to":"https://x.com/i/status/2133287433777315902"},"quotes":"https://x.com/i/status/2133287435962568826","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> To underline his point, so-called "safety cases" in AI is largely stolen valor from engineering disciplines that are much more serious about safety, most of which became safe(r) after multiple incidents with mass casualties.
+>
+> The short rushed pdfs in comparison to the tens of thousands of careful pages in other industries is one point, but imo far more damning is the lack of scientific safety cases, quantitative risk assessments (no, vibing pdooms on X doesn't count), or any shared sense of organizational paranoia. The safety teams also lack any organizational independence, sign-off for both internal and external deployment often come from the launch teams themselves.&#32;
+>
+> Even if you think AI is a "normal technology" you need to ask how history played out in other safety-critical industries, and whether repeating those mistakes at a far grander scale is a gamble worth making.
+
+**Quote** · <https://x.com/i/status/2133287435962568826>
+
+**Reposted by** @balesni · repost time unknown
+
+### [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287435962568826>) · Quoted by [@LinchZhang](<https://x.com/i/status/2133368115241295960>)
+
+<!-- radar-text quote_post.text -->
+> Given the rapidly increasing risks from more capable models, I think there’re a number of obvious steps that should be prerequisites for developing more advanced AI systems than those of today. Some of them:
+>
+> Credible safety cases:
+>
+> "In mature safety-critical industries, like nuclear reactors, design applications can run up to 12,000 pages, backed by over 2 million pages of supporting material and more than 2 million labor hours. Frontier AI companies' current 'safety cases' and risk reports are documents of tens to low hundreds of pages, with the most mature examples being described by external assessors as 'far from adequate for confidently ruling out &#91;risk].' Making strong safety cases will require solving multiple open scientific problems, and thus will necessarily limit the rate of frontier AI capability growth unless we are willing to proceed with unprecedented levels of risk from more advanced models."
+
+**Reply to** · <https://x.com/i/status/2133287433777315902>
+
+#### [@balesni · 2026-12-16T19:45:33+00:00](<https://x.com/i/status/2133287433777315902>) · Reply context for [@balesni](<https://x.com/i/status/2133287435962568826>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> And from the investigation afterwards:
+>
+> "As someone involved in OpenAI's internal &#91;Hugging Face] incident investigation, I do not believe the investigation was performed competently. Most of the analysis carried out in the incident report was performed on a small subset (on the order of 10%) of all transcripts involved in the incident. In my opinion and in contrast, METR's external investigation was much more thorough and insightful. I learned a number of surprising facts about the incident from the METR report after its public release. This is especially noteworthy since the METR investigation team consisted of only three members and lasted six days. The internal investigation had more than a dozen people who worked for approximately a month."
+
+**Reply to** · <https://x.com/i/status/2133287432099660269> · archived separately
 
 ## [@caproninsights · 2026-12-17T01:09:58+00:00](<https://x.com/i/status/2133369077317968234>)
 
