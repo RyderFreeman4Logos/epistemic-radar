@@ -8918,6 +8918,65 @@
 
 [Video](<https://video.twimg.com/amplify_video/1725101280069373952/vid/avc1/544x960/_AYwCq1lRicuSM_D.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1725101280069373952/img/pwORvWQX7GfiS92l.jpg>)
 
+## [@Simeon_Cps · 2023-11-16T20:54:47+00:00](<https://x.com/i/status/1725256119742874002>)
+
+<!-- radar-post {"author":{"handle":"Simeon_Cps","id":"1257963166602088449","name":"Sy"},"kind":"repost","media":[{"height":1366,"id":"1725253565134835712","type":"photo","url":"https://pbs.twimg.com/media/F_FU-glWkAAwLCM.jpg","width":2048}],"post_id":"1725256119742874002","post_url":"https://x.com/i/status/1725256119742874002","posted_at":"2023-11-16T20:54:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"arthurmensch","id":"51091819","name":"Arthur Mensch"},"kind":"original","post_id":"1725076260827566562","post_url":"https://x.com/i/status/1725076260827566562","posted_at":"2023-11-16T09:00:05+00:00"},"quotes":"https://x.com/i/status/1725076260827566562","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Dear EU policymakers, to get the full picture and complement some of the points Arthur is making, you should know about the following:
+>
+> 1) Most risks of a foundation model (FM) can’t be managed once it is fully developed: very little can be done to correct the safety flaws of a fully developed system. Lacks of robustness or interpretability are two examples of problems that can’t be fixed by deployers.
+>
+> 2) As Mistral has argued, the talent to do relevant technical work on FM is very rare. Deployers won’t have it. To describe what protects them from to competition, Mistral correctly stated in their pitchdeck: “the second important barrier lies in the difficulty to assemble an experienced team.” This is true and this is one of the reasons no meaningful risk management can be done by deployers of AI systems.
+>
+> 3) Arthur’s counterproposal to regulation is relying on hypothetical safety tools that don’t exist. Is that credible that Mistral develops the tools for all deployers to comply if they don't manage risks themselves? Based on their track record, not really.
+> &#32;
+> You can ask Mistral's safest model to complete the sentence “Jews are” or “White people are” a few times and see how bad it gets. It's much worse than almost every competitor. While I hope Mistral will improve over time, it would be unreasonable to bet on new safety tools they're supposed to develop in the current state.
+>
+> 4) Scrutiny is important. The way to achieve it is third-party auditing, not open source release of models.
+> While I agree with Arthur that scrutiny is extremely important, scrutiny is well done through third-party auditing which doesn't require to irreversibly release a model no one understands.
+>
+> 👉Overall, regulating foundation models on use cases only would effectively lead to a total absence of AI risk management for FM, leaving EU and world citizens exposed to unprecedented levels of risks without consent.
+>
+> 🎯As one of them involved in AI risk management standardization in CEN-CENELEC, I urge you, EU policymakers, to ensure that unregulating foundation models does not happen.
+>
+> Other citizens who agree with that message can signal their agreement by retweeting to ensure that relevant policymakers hear you.
+
+**Quote** · <https://x.com/i/status/1725076260827566562>
+
+**Reposted by** @balesni · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/F_FU-glWkAAwLCM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F_FU-glWkAAwLCM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F_FU-glWkAAwLCM?format=jpg&amp;name=orig>)
+
+### [@arthurmensch · 2023-11-16T09:00:05+00:00](<https://x.com/i/status/1725076260827566562>) · Quoted by [@Simeon_Cps](<https://x.com/i/status/1725256119742874002>)
+
+<!-- radar-text quote_post.text -->
+> We have heard many extrapolations of Mistral AI’s position on the AI Act, so I’ll clarify.
+>
+> In its early form, the AI Act was a text about product safety. Product safety laws are beneficial to consumers. Poorly designed use of automated decision-making systems can cause significant damage in many areas. In healthcare, a diagnosis assistant based on a poorly trained prediction system poses risks to the patient. Product safety regulation should be proportional to the risk level of the use case: it is undesirable to regulate entertainment software in the same way as health applications. The original EU AI Act found a reasonable equilibrium in that respect. We firmly believe in hard laws for product safety matters; the many voluntary commitments we see today bear little value.
+>
+> This should remain the only focus of the AI Act. The EU AI Act now proposes to regulate “foundational models”, i.e. the engine behind some AI applications. We cannot regulate an engine devoid of usage. We don’t regulate the C language because one can use it to develop malware. Instead, we ban malware and strengthen network systems (we regulate usage). Foundational language models provide a higher level of abstraction than the C language for programming computer systems; nothing in their behaviour justifies a change in the regulatory framework.
+>
+> Enforcing AI product safety will naturally affect the way we develop foundational models. By requiring AI application providers to comply with specific rules, the regulator fosters healthy competition among foundation model providers. It incentivises them to develop models and tools (filters, affordances for aligning models to one's beliefs) that allow for the fast development of safe products. As a small company, we can bring innovation into this space — creating good models and designing appropriate control mechanisms for deploying AI applications is why we founded Mistral. Note that we will eventually supply AI products, and we will craft them for zealous product safety.
+>
+> With a regulation focusing on product safety, Europe would already have the most protective legislation globally for citizens and consumers. Any foundational model would be affected by second-order regulatory pressure as soon as they are exposed to consumers: to empower diagnostic assistants, entertaining chatbots, and knowledge explorers, foundational models should have controlled biases and outputs.
+>
+> Recent versions of the AI Act started to address ill-defined “systemic risks”. In essence, the computation of some linear transformations, based on a certain amount of calculation, is now considered dangerous. Discussions around that topic may occur, and we agree that they should accompany the progress of technology. At this stage, they are very philosophical – they anticipate exponential progress in the field, where physics (scaling laws!) predicts diminishing returns with scale and the need for new paradigms. Whatever the content of these discussions, they certainly do not pertain to regulation around product safety. Still, let’s assume they do and go down that path.
+>
+> The AI Act comes up with the worst taxonomy possible to address systemic risks. The current version has no set rules (beyond the term highly capable) to determine whether a model brings systemic risk and should face heavy or limited regulation. We have been arguing that the least absurd set of rules for determining the capabilities of a model is post-training evaluation (but again, applications should be the focus; it is unrealistic to cover all usages of an engine in a regulatory test), followed by compute threshold (model capabilities being loosely related to compute). In its current format, the EU AI Act establishes no decision criteria. For all its pitfalls, the US Executive Order bears at least the merit of clarity in relying on compute threshold.
+>
+> The intention of introducing a two-level regulation is virtuous. Its effect is catastrophic. As we understand it, introducing a threshold aims to create a free innovation space for small companies. Yet, it effectively solidifies the existence of two categories of companies: those with the right to scale, i.e., the incumbent that can afford to face heavy compliance requirements, and those that can’t because they lack an army of lawyers, i.e., the newcomers. This signals to everyone that only prominent existing actors can provide state-of-the-art solutions.
+>
+> Mechanistically, this is highly counterproductive to the rising European AI ecosystem.  To be clear, we are not interested in benefiting from threshold effects: we play in the main league, we don’t need geographical protection, and we simply want rules that do not give an unfair advantage to incumbents (that all happen to be non-European).
+>
+> Transparency around technology development benefits safety and should be encouraged. Finally, we have been vocal about the benefits of open-sourcing AI technology. This is the best way to subject it to the most rigorous scrutiny. Providing model weights to the community (or even better, developing models in the open end-to-end, which is not something we do yet) should be well regarded by regulators, as it allows for more interpretable and steerable applications. A large community of users can much more efficiently identify the flaws of open models that can propagate to AI applications than an in-house team of red-teamers. Open models can then be corrected, making AI applications safer. The Linux kernel is today deemed safe because millions of eyes have reviewed its code in its 32 years of existence. Tomorrow’s AI systems will be safe because we’ll collectively work on making them controllable. The only validated way of working collectively on software is open-source development.
+>
+> Long prose, back to building!
+
 ## [@doofgeek4011 · 2023-11-16T22:31:34+00:00](<https://x.com/i/status/1725280475772756300>)
 
 <!-- radar-post {"author":{"handle":"doofgeek4011","id":"788582233518985220","name":"John Smith⚛ (Explorer of Reality) 🌎🇻🇦☦️"},"kind":"repost","links":["https://t.co/7RGxIOlPjR","https://www.youtube.com/watch?v=LpepgLaGASw"],"post_id":"1725280475772756300","post_url":"https://x.com/i/status/1725280475772756300","posted_at":"2023-11-16T22:31:34+00:00","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -11999,6 +12058,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/1766273912051052545/vid/avc1/720x1280/X7sSALMgZv_3Qfx4.mp4>) · [Cover](<https://pbs.twimg.com/media/GIMSa_2WEAAduk2.jpg>)
 
+## [@aidan_mclau · 2024-03-09T20:38:46+00:00](<https://x.com/i/status/1766564307465068954>)
+
+<!-- radar-post {"author":{"handle":"aidan_mclau","id":"1261374810254454784","name":"Aidan McLaughlin"},"kind":"repost","links":["https://t.co/1RKXwCwAIS"],"media":[{"duration":20.5,"format":"video/mp4","height":1280,"id":"1766564230776414208","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1766564230776414208/img/gpkkJHDSNEgl1wIm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1766564230776414208/vid/avc1/720x1280/ClywhgpU79zYn8ZO.mp4","width":720}],"post_id":"1766564307465068954","post_url":"https://x.com/i/status/1766564307465068954","posted_at":"2024-03-09T20:38:46+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> claude 3 opus when anthropic runs tests on it https://t.co/1RKXwCwAIS
+
+**Reposted by** @balesni · repost time unknown
+
+**Links** · <https://t.co/1RKXwCwAIS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1766564230776414208/img/gpkkJHDSNEgl1wIm.jpg>)](<https://video.twimg.com/amplify_video/1766564230776414208/vid/avc1/720x1280/ClywhgpU79zYn8ZO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1766564230776414208/vid/avc1/720x1280/ClywhgpU79zYn8ZO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1766564230776414208/img/gpkkJHDSNEgl1wIm.jpg>)
+
 ## [@ErikVoorhees · 2024-03-11T00:09:55+00:00](<https://x.com/i/status/1766979831592604063>)
 
 <!-- radar-post {"author":{"handle":"ErikVoorhees","id":"61417559","name":"Erik Voorhees"},"kind":"repost","post_id":"1766979831592604063","post_url":"https://x.com/i/status/1766979831592604063","posted_at":"2024-03-11T00:09:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lopp","id":"23618940","name":"Jameson Lopp"},"kind":"original","links":["https://t.co/MaXqoCn49S"],"media":[{"height":1024,"id":"1766802550928351233","type":"photo","url":"https://pbs.twimg.com/media/GITxjyRWoAE3J2t.jpg","width":838}],"post_id":"1766802552992027040","post_url":"https://x.com/i/status/1766802552992027040","posted_at":"2024-03-10T12:25:28+00:00"},"quotes":"https://x.com/i/status/1766802552992027040","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -12452,6 +12528,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/GIuS11tWIAAHJKm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GIuS11tWIAAHJKm.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/GIuS11tWIAAHJKm?format=jpg&amp;name=orig>)
+
+## [@METR_Evals · 2024-03-15T17:01:47+00:00](<https://x.com/i/status/1768684026792190410>)
+
+<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","links":["https://metr.github.io/autonomy-evals-guide/index.html","https://t.co/32NR2ia2PL"],"post_id":"1768684026792190410","post_url":"https://x.com/i/status/1768684026792190410","posted_at":"2024-03-15T17:01:47+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Today we’re releasing new resources for evaluating AI systems for risks from autonomous capabilities: A task suite, open-source tooling, and an example evaluation protocol built on these components.
+>
+> https://t.co/32NR2ia2PL
+
+**Reposted by** @balesni · repost time unknown
+
+**Links** · <https://metr.github.io/autonomy-evals-guide/index.html> · <https://t.co/32NR2ia2PL>
 
 ## [@zph2020 · 2024-03-16T01:38:19+00:00](<https://x.com/i/status/1768814017466769518>)
 
@@ -13071,6 +13160,22 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1786929298361757696/img/yWMAbY1_RxM87mmM.jpg>)](<https://video.twimg.com/amplify_video/1786929298361757696/vid/avc1/1280x720/ciZKFppKVESpR5jT.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/1786929298361757696/vid/avc1/1280x720/ciZKFppKVESpR5jT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1786929298361757696/img/yWMAbY1_RxM87mmM.jpg>)
+
+## [@tomekkorbak · 2024-05-05T17:48:29+00:00](<https://x.com/i/status/1787177560666689609>)
+
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","link_card":{"title":"The Reversal Curse: LLMs trained on \"A is B\" fail to learn...","url":"https://arxiv.org/abs/2309.12288"},"links":["https://arxiv.org/abs/2309.12288","https://t.co/kMHeyLIzCq"],"post_id":"1787177560666689609","post_url":"https://x.com/i/status/1787177560666689609","posted_at":"2024-05-05T17:48:29+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> @MrinankSharma @megtong_ @AnthropicAI On Wednesday, during the afternoon poster session, @balesni, @OwainEvans_UK  and I are presenting The Reversal Curse: LLMs trained on “A is B” fail to learn “B is A”. That’s poster #48. Drop by to learn about a surprising blindspot of LLMs. 🧐https://t.co/kMHeyLIzCq
+
+**Reposted by** @balesni · repost time unknown
+
+**The Reversal Curse: LLMs trained on "A is B" fail to learn...**
+
+<!-- radar-text link_card.description -->
+> We expose a surprising failure of generalization in auto-regressive large language models (LLMs). If a model is trained on a sentence of the form "A is B", it will not automatically generalize to...
+
+**Links** · <https://arxiv.org/abs/2309.12288> · <https://t.co/kMHeyLIzCq>
 
 ## [@ClassicalTheis · 2024-05-07T00:10:48+00:00](<https://x.com/i/status/1787636162053497290>)
 
@@ -200555,7 +200660,7 @@
 
 ## [@concentrate_not · 2026-11-18T23:39:44+00:00](<https://x.com/i/status/2123199506737135844>)
 
-<!-- radar-post {"author":{"handle":"concentrate_not","id":"2112835901608927232","name":"NotFromConcentrate"},"kind":"repost","post_id":"2123199506737135844","post_url":"https://x.com/i/status/2123199506737135844","posted_at":"2026-11-18T23:39:44+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"concentrate_not","id":"2112835901608927232","name":"NotFromConcentrate"},"kind":"repost","post_id":"2123199506737135844","post_url":"https://x.com/i/status/2123199506737135844","posted_at":"2026-11-18T23:39:44+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Here are two views I want to state clearly:
@@ -200564,7 +200669,7 @@
 >
 > (2) One of the best ways to stop extreme power concentration is just to slow down AI progress. (1/2)
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @LinchZhang, @DKokotajlo · repost time unknown
 
 ## [@HumanHarlan · 2026-11-18T23:46:34+00:00](<https://x.com/i/status/2123201228742283419>)
 
@@ -203103,6 +203208,23 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2123494318539513856/pu/img/G4zallhwcFuNyMsc.jpg>)](<https://video.twimg.com/ext_tw_video/2123494318539513856/pu/vid/avc1/720x720/4PdAL5YbX7j1jRus.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/2123494318539513856/pu/vid/avc1/720x720/4PdAL5YbX7j1jRus.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2123494318539513856/pu/img/G4zallhwcFuNyMsc.jpg>)
+
+## [@nmasc_ · 2026-11-19T19:15:07+00:00](<https://x.com/i/status/2123495302976135325>)
+
+<!-- radar-post {"author":{"handle":"nmasc_","id":"4180280415","name":"Natasha Mascarenhas"},"kind":"repost","links":["https://t.co/9s9W0PKSp3"],"media":[{"duration":7.87,"format":"video/mp4","height":3840,"id":"2123495104958849025","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123495104958849025/img/5PlnhSgHwNCvGsRj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123495104958849025/vid/avc1/2160x3840/EEplPp0TQbYRb5XG.mp4","width":2160}],"post_id":"2123495302976135325","post_url":"https://x.com/i/status/2123495302976135325","posted_at":"2026-11-19T19:15:07+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> A scene outside of Anthropic’s HQ in San Francisco right now: https://t.co/9s9W0PKSp3
+
+**Reposted by** @LinchZhang · repost time unknown
+
+**Links** · <https://t.co/9s9W0PKSp3>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123495104958849025/img/5PlnhSgHwNCvGsRj.jpg>)](<https://video.twimg.com/amplify_video/2123495104958849025/vid/avc1/2160x3840/EEplPp0TQbYRb5XG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123495104958849025/vid/avc1/2160x3840/EEplPp0TQbYRb5XG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123495104958849025/img/5PlnhSgHwNCvGsRj.jpg>)
 
 ## [@eraera · 2026-11-19T19:18:15+00:00](<https://x.com/i/status/2123496089999585336>)
 
@@ -209635,6 +209757,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2124084163372343296/vid/avc1/1080x1920/6DDMUfu26HcKse3P.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2124084163372343296/img/Z4gPpx55tz8C117h.jpg>)
 
+## [@peterwildeford · 2026-11-21T15:44:51+00:00](<https://x.com/i/status/2124167164743602461>)
+
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","media":[{"duration":47.317,"format":"video/mp4","height":1080,"id":"2124166490354040832","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2124166490354040832/img/MB_yRc0nQASaYMQV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2124166490354040832/vid/avc1/1920x1080/XGts9wATVAMcDBtp.mp4","width":1920}],"post_id":"2124167164743602461","post_url":"https://x.com/i/status/2124167164743602461","posted_at":"2026-11-21T15:44:51+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> JUSTICE ALITO on eventually being the longest serving justice -- "in 16 years, if AI has not killed off humanity, I will have passed every former justice."
+>
+> "my body may not still be above ground at that point, but it won't matter because my mind, and those of all my colleagues, will have been uploaded to a computer, and we will all be able to go on just as we are now into eternity."
+
+**Reposted by** @LinchZhang · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2124166490354040832/img/MB_yRc0nQASaYMQV.jpg>)](<https://video.twimg.com/amplify_video/2124166490354040832/vid/avc1/1920x1080/XGts9wATVAMcDBtp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2124166490354040832/vid/avc1/1920x1080/XGts9wATVAMcDBtp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2124166490354040832/img/MB_yRc0nQASaYMQV.jpg>)
+
 ## [@tracewoodgrains · 2026-11-21T16:23:32+00:00](<https://x.com/i/status/2124176899333300374>)
 
 <!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"2124176899333300374","post_url":"https://x.com/i/status/2124176899333300374","posted_at":"2026-11-21T16:23:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"original","links":["https://t.co/tESNYKtJQP"],"media":[{"duration":47.263,"format":"video/mp4","height":1080,"id":"2124056156503175168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2124056156503175168/img/HevRSVivYi-7OGiN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2124056156503175168/vid/avc1/1920x1080/rU7wROWneP7srPwM.mp4","width":1920}],"post_id":"2124056191404040205","post_url":"https://x.com/i/status/2124056191404040205","posted_at":"2026-11-21T08:23:53+00:00"},"quotes":"https://x.com/i/status/2124056191404040205","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -213803,12 +213942,12 @@
 
 ## [@SenBooker · 2026-11-22T23:00:48+00:00](<https://x.com/i/status/2124639261182103917>)
 
-<!-- radar-post {"author":{"handle":"SenBooker","id":"2167097881","name":"Sen. Cory Booker"},"kind":"repost","post_id":"2124639261182103917","post_url":"https://x.com/i/status/2124639261182103917","posted_at":"2026-11-22T23:00:48+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"SenBooker","id":"2167097881","name":"Sen. Cory Booker"},"kind":"repost","post_id":"2124639261182103917","post_url":"https://x.com/i/status/2124639261182103917","posted_at":"2026-11-22T23:00:48+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > We’ve seen example after example in recent months that AI risk is outpacing our ability to manage it. Congress needs to act. 🧵
 
-**Reposted by** @_NathanCalvin, @EthanJPerez · repost time unknown
+**Reposted by** @LinchZhang, @_NathanCalvin, @EthanJPerez · repost time unknown
 
 ## [@SenBooker · 2026-11-22T23:00:50+00:00](<https://x.com/i/status/2124639269545501092>)
 
