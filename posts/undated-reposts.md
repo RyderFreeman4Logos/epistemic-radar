@@ -288533,6 +288533,32 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@RobertJALA · 2026-12-17T01:39:37+00:00](<https://x.com/i/status/2133376538015912030>)
+
+<!-- radar-post {"author":{"handle":"RobertJALA","id":"2566464318","name":"Robert Aldridge"},"kind":"repost","links":["http://github.com/Aldrise/aldrise-qwen4-spark","https://t.co/rdh2ac1pLt"],"media":[{"duration":41,"format":"video/mp4","height":1080,"id":"2133375338667188224","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133375338667188224/img/4qEnrDa64PqLSVy4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133375338667188224/vid/avc1/1920x1080/-U7PiDWK-dCpHCJS.mp4","width":1920}],"post_id":"2133376538015912030","post_url":"https://x.com/i/status/2133376538015912030","posted_at":"2026-12-17T01:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Shipping ALDRISE Engine V8.2 for Qwen4-35B-A3B today — stripping out every last millisecond of non-GPU overhead on 1x DGX Spark, plus unified TP=1..4 scaling from a single binary:
+> • Pure C++17 + CUDA 13 bare-metal stack (0 Docker, 0 Python in the text path)
+> • 414.9 tok/s single-stream code decode &amp; 437.4 tok/s 8-stream on 1x Spark (551.9 tok/s pure code / 502.5 E2E on TP=4)
+> • 15,828 tok/s @ 64K &amp; 11,555 tok/s @ 1M cold prefill on 1x Spark
+> • 357M tok/s Grace ARMv9 NEON chat tokenizer (67x faster — encodes 1M chat tokens bit-for-bit in 2.8 ms, keeping warm 50-turn agent TTFT flat at ~57 ms out to 434K context)
+> • 16-segment L2-resident 0-ULP lm_head bounds + single-kernel QSA Top-512 long-context selector (242–254 tok/s @ 12K–47K ctx on 1x Spark)
+> And yes — if you actually run a 35B-A3B model at TP=4 across 4 Sparks you are slightly insane, we ported back our multi-Spark RoCE v2 runtime so one binary runs on 1, 2, 3, or 4 Sparks with zero extra shard files, so if you want 552 tok/s go right ahead.
+> Shoutout as well to community contributors GottZ (first-token chat logprobs) and @Blackwellboy!
+>
+> https://t.co/rdh2ac1pLt
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <http://github.com/Aldrise/aldrise-qwen4-spark> · <https://t.co/rdh2ac1pLt>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133375338667188224/img/4qEnrDa64PqLSVy4.jpg>)](<https://video.twimg.com/amplify_video/2133375338667188224/vid/avc1/1920x1080/-U7PiDWK-dCpHCJS.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133375338667188224/vid/avc1/1920x1080/-U7PiDWK-dCpHCJS.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133375338667188224/img/4qEnrDa64PqLSVy4.jpg>)
+
 ## [@ekryski · 2026-12-17T02:15:19+00:00](<https://x.com/i/status/2133385520512458841>)
 
 <!-- radar-post {"author":{"handle":"ekryski","id":"258956663","name":"Eric Kryski"},"kind":"repost","post_id":"2133385520512458841","post_url":"https://x.com/i/status/2133385520512458841","posted_at":"2026-12-17T02:15:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132856801871667201","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
