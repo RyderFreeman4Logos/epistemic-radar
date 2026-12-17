@@ -285733,6 +285733,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2132871486809493504/vid/avc1/1920x1080/EyCx2RC0axgWV3ya.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132871486809493504/img/0ZweP6g59FNpYads.jpg>)
 
+## [@MaxTorchbearer · 2026-12-15T22:25:24+00:00](<https://x.com/i/status/2132965274387357963>)
+
+<!-- radar-post {"author":{"handle":"MaxTorchbearer","id":"1756735571941003265","name":"Max"},"kind":"repost","links":["https://t.co/mxY0SWojI2"],"media":[{"height":1343,"id":"2132965268657696768","type":"photo","url":"https://pbs.twimg.com/media/HZnQnGSWcAARYTK.jpg","width":2048}],"post_id":"2132965274387357963","post_url":"https://x.com/i/status/2132965274387357963","posted_at":"2026-12-15T22:25:24+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> ranking mistakes that cost you years. https://t.co/mxY0SWojI2
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/mxY0SWojI2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZnQnGSWcAARYTK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnQnGSWcAARYTK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZnQnGSWcAARYTK?format=jpg&amp;name=orig>)
+
 ## [@HudsonInstitute · 2026-12-15T22:29:02+00:00](<https://x.com/i/status/2132966187612946788>)
 
 <!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://china-insider.simplecast.com/episodes/china-insider-us-tariffs-on-china-and-whats-really-at-stake-international-human-rights-day-and-human-rights-in-us-china-diplomacy-and-a-record-seizure-of-chinese-drug-precursor-chemicals","https://t.co/aEfh1ztrOo"],"media":[{"height":200,"type":"video","url":"https://player.simplecast.com/2e1c9b3a-9393-48a6-a18c-3a96bcdc2e6d","width":444}],"post_id":"2132966187612946788","post_url":"https://x.com/i/status/2132966187612946788","posted_at":"2026-12-15T22:29:02+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
