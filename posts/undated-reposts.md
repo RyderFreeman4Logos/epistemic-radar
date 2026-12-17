@@ -287749,7 +287749,7 @@
 
 ## [@ChrisPainterYup · 2026-12-16T02:35:04+00:00](<https://x.com/i/status/2133028102636970081>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133028102636970081","post_url":"https://x.com/i/status/2133028102636970081","posted_at":"2026-12-16T02:35:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"netcapgirl","id":"1425124199128084480","name":"sophie"},"kind":"original","post_id":"2133007101308064060","post_url":"https://x.com/i/status/2133007101308064060","posted_at":"2026-12-16T01:11:36+00:00"},"reply_to":"https://x.com/i/status/2133007101308064060","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2133028102636970081","post_url":"https://x.com/i/status/2133028102636970081","posted_at":"2026-12-16T02:35:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"netcapgirl","id":"1425124199128084480","name":"sophie"},"kind":"original","post_id":"2133007101308064060","post_url":"https://x.com/i/status/2133007101308064060","posted_at":"2026-12-16T01:11:36+00:00"},"reply_to":"https://x.com/i/status/2133007101308064060","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > Here is what I imagine a takeoff that's bad for humanity would actually look like and feel like, from an average person's actual point of view:
@@ -287761,7 +287761,7 @@
 
 **Reply to** · <https://x.com/i/status/2133007101308064060>
 
-**Reposted by** @dwarkesh_sp · repost time unknown
+**Reposted by** @dwarkesh_sp, @AISafetyMemes · repost time unknown
 
 ### [@netcapgirl · 2026-12-16T01:11:36+00:00](<https://x.com/i/status/2133007101308064060>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2133028102636970081>)
 
