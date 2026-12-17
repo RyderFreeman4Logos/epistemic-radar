@@ -287669,7 +287669,7 @@
 
 ## [@jachiam0 · 2026-12-16T18:51:11+00:00](<https://x.com/i/status/2133273752511365391>)
 
-<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2133273752511365391","post_url":"https://x.com/i/status/2133273752511365391","posted_at":"2026-12-16T18:51:11+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2133273752511365391","post_url":"https://x.com/i/status/2133273752511365391","posted_at":"2026-12-16T18:51:11+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I support the AI Whistleblower Protection Act, and I believe it’s in the best interest of the American people to pass it as soon as possible.
@@ -287690,7 +287690,7 @@
 >
 > And given the pace of progress in the field—and the broader acceleration crisis I believe that progress will create—it’s urgent to act now.
 
-**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
+**Reposted by** @EvanHub, @DKokotajlo, @_NathanCalvin · repost time unknown
 
 ## [@ChrisPainterYup · 2026-12-16T19:35:00+00:00](<https://x.com/i/status/2133284778757755299>)
 
