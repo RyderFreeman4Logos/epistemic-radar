@@ -224854,7 +224854,7 @@
 
 ## [@diz__zee · 2026-11-25T23:44:49+00:00](<https://x.com/i/status/2125737503936123220>)
 
-<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"dizzee"},"kind":"repost","links":["https://t.co/GG4U7GfWGf"],"media":[{"duration":32.419,"format":"video/mp4","height":888,"id":"1932582605993414656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1932582605993414656/img/Jq8ixttbsF4duB9E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1932582605993414656/vid/avc1/948x720/IqASMiaz_BNiOWl8.mp4","width":1170}],"post_id":"2125737503936123220","post_url":"https://x.com/i/status/2125737503936123220","posted_at":"2026-11-25T23:44:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2125721625211392048","post_url":"https://x.com/i/status/2125721625211392048","posted_at":"2026-11-25T22:41:44+00:00"},"quotes":"https://x.com/i/status/2125721625211392048","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"diz__zee","id":"1696974036343930880","name":"jollee"},"kind":"repost","links":["https://t.co/GG4U7GfWGf"],"media":[{"duration":32.419,"format":"video/mp4","height":888,"id":"1932582605993414656","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1932582605993414656/img/Jq8ixttbsF4duB9E.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1932582605993414656/vid/avc1/948x720/IqASMiaz_BNiOWl8.mp4","width":1170}],"observed_variants":{"author.name":["dizzee"]},"post_id":"2125737503936123220","post_url":"https://x.com/i/status/2125737503936123220","posted_at":"2026-11-25T23:44:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"original","post_id":"2125721625211392048","post_url":"https://x.com/i/status/2125721625211392048","posted_at":"2026-11-25T22:41:44+00:00"},"quotes":"https://x.com/i/status/2125721625211392048","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > how frontier lab employees are posting in november 2026: https://t.co/GG4U7GfWGf
@@ -285705,6 +285705,34 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@JonathanAnomaly · 2026-12-15T22:19:24+00:00](<https://x.com/i/status/2132963762177286395>)
+
+<!-- radar-post {"author":{"handle":"JonathanAnomaly","id":"1552292309697527810","name":"Jonathan Anomaly"},"kind":"repost","post_id":"2132963762177286395","post_url":"https://x.com/i/status/2132963762177286395","posted_at":"2026-12-15T22:19:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"peterboghossian","id":"75927392","name":"Peter Boghossian"},"kind":"original","links":["https://t.co/uMobB8keZu"],"media":[{"duration":64.533,"format":"video/mp4","height":1080,"id":"2132871486809493504","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132871486809493504/img/0ZweP6g59FNpYads.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132871486809493504/vid/avc1/1920x1080/EyCx2RC0axgWV3ya.mp4","width":1920}],"post_id":"2132882629288419795","post_url":"https://x.com/i/status/2132882629288419795","posted_at":"2026-12-15T16:57:00+00:00"},"quotes":"https://x.com/i/status/2132882629288419795","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> Easily the most fun podcast I’ve been on this year
+
+**Quote** · <https://x.com/i/status/2132882629288419795>
+
+**Reposted by** @sentientist · repost time unknown
+
+### [@peterboghossian · 2026-12-15T16:57:00+00:00](<https://x.com/i/status/2132882629288419795>) · Quoted by [@JonathanAnomaly](<https://x.com/i/status/2132963762177286395>)
+
+<!-- radar-text quote_post.text -->
+> Eugenics: Should the state sponsor it? Ban it? Or let parents decide?
+>
+> I asked philosopher @JonathanAnomaly to defend Eugenics.
+>
+> In collaboration with @HeterodoxCentre https://t.co/uMobB8keZu
+
+**Links** · <https://t.co/uMobB8keZu>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132871486809493504/img/0ZweP6g59FNpYads.jpg>)](<https://video.twimg.com/amplify_video/2132871486809493504/vid/avc1/1920x1080/EyCx2RC0axgWV3ya.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132871486809493504/vid/avc1/1920x1080/EyCx2RC0axgWV3ya.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132871486809493504/img/0ZweP6g59FNpYads.jpg>)
+
 ## [@HudsonInstitute · 2026-12-15T22:29:02+00:00](<https://x.com/i/status/2132966187612946788>)
 
 <!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","links":["https://china-insider.simplecast.com/episodes/china-insider-us-tariffs-on-china-and-whats-really-at-stake-international-human-rights-day-and-human-rights-in-us-china-diplomacy-and-a-record-seizure-of-chinese-drug-precursor-chemicals","https://t.co/aEfh1ztrOo"],"media":[{"height":200,"type":"video","url":"https://player.simplecast.com/2e1c9b3a-9393-48a6-a18c-3a96bcdc2e6d","width":444}],"post_id":"2132966187612946788","post_url":"https://x.com/i/status/2132966187612946788","posted_at":"2026-12-15T22:29:02+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
@@ -287188,6 +287216,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133133150658428928/vid/avc1/1280x720/QImxSSNtL1kwh4kx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133133150658428928/img/T4oqwbun1RJkJZKq.jpg>)
 
+## [@bei351009016 · 2026-12-16T10:07:19+00:00](<https://x.com/i/status/2133141917739409655>)
+
+<!-- radar-post {"author":{"handle":"bei351009016","id":"1628264584233775104","name":"傲慢"},"kind":"repost","links":["https://t.co/Zi60tUj3Uh"],"media":[{"duration":43.708,"format":"video/mp4","height":1648,"id":"2133035922363158528","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133035922363158528/img/1v4derdhUlhO0znv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133035922363158528/vid/avc1/1248x1648/GEG5-kdf4viWpUGL.mp4","width":1248}],"post_id":"2133141917739409655","post_url":"https://x.com/i/status/2133141917739409655","posted_at":"2026-12-16T10:07:19+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Kling 4.5在动漫领域是不是无敌了，
+>
+> 感觉最近看的国漫没有一个能有这种画面表现力的。 https://t.co/Zi60tUj3Uh
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/Zi60tUj3Uh>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133035922363158528/img/1v4derdhUlhO0znv.jpg>)](<https://video.twimg.com/amplify_video/2133035922363158528/vid/avc1/1248x1648/GEG5-kdf4viWpUGL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133035922363158528/vid/avc1/1248x1648/GEG5-kdf4viWpUGL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133035922363158528/img/1v4derdhUlhO0znv.jpg>)
+
 ## [@dPUfXU3zgQ4882 · 2026-12-16T10:09:25+00:00](<https://x.com/i/status/2133142444363731230>)
 
 <!-- radar-post {"author":{"handle":"dPUfXU3zgQ4882","id":"2041167232009420800","name":"小蛋糕绒布球"},"kind":"repost","post_id":"2133142444363731230","post_url":"https://x.com/i/status/2133142444363731230","posted_at":"2026-12-16T10:09:25+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -287331,6 +287378,77 @@
 
 **Links** · <https://t.co/1MWNzvJAkq> · [https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed](<https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai?utm_campaign=mrf-utm_source=x&amp;utm_medium=organic_social&amp;utm_campaign=editorial&amp;utm_source=twitter&amp;utm_medium=social&amp;mrfcid=202612166b1d6e64ae1e1f4fcfcdb7ed>)
 
+## [@injoylin · 2026-12-16T12:11:05+00:00](<https://x.com/i/status/2133173062493425943>)
+
+<!-- radar-post {"author":{"handle":"injoylin","id":"779170572","name":"injoylin(集美貌和才华一身，散帅气和钱财一生)"},"kind":"repost","post_id":"2133173062493425943","post_url":"https://x.com/i/status/2133173062493425943","posted_at":"2026-12-16T12:11:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 深度长文！解析NVIDIA禁卖低端卡的危害（全网独家）
+>
+> 懂不懂什么叫“算力电表倒转”？
+> 美国AI巨头借钱梭哈买NV新卡，三年后倾销洋垃圾卖给东大，回本七八成，相当于白嫖用三年。
+>
+> 原来是大船靠岸的局面，把中国锁死在“买办算力”的温柔乡里。
+>
+> 可惜华盛顿没有耐心，在东大Token上瘾的巅峰期突然断供，逼着全行业砸锅卖铁搞起了“自给自足”。
+>
+> 在英伟达领先国内5到6年的绝对代际优势下，美国原本握着一套无解的“算力永动机”策略：
+>
+> 1. 精准打击上游，放养模型应用
+> 真正该死死按住的，是中国的卡厂和内存厂。至于模型厂和应用厂？根本不重要，甚至他们越卷，越是美国的超级帮手。
+>
+> 2. 淘汰卡倾销，实现“算力电表倒转”
+> 把三年前的淘汰卡、阉割卡拾掇拾掇卖给大陆。哪怕是三年前的旧世代，依然吊打国产卡。
+>
+> 这招有多狠？美国AI巨头可以放心大胆地借钱梭哈买最新卡，用满三年后二手翻新卖给东大，还能回本七七八八——相当于白用三年顶级算力，只付电费和利息！ 拿着几倍的算力优势，还有高残值兜底，美国公司要是还打不过，那真可以自刎归天了。
+>
+> 3. 借中国开源之花，献英伟达生态之佛
+> 大力支持中国开源模型。只要这些模型跑在NV的生态上，开源越强，NV就能把卡卖给欧日韩等西方国家。像Qwen、DeepSeek这种小而美的模型，养活了全球无数本地部署业务，让全世界彻底离不开CUDA。
+>
+> 4. 新时代的“衬衫换飞机”
+> 看看今年内存和计算卡的疯狂涨价，中国高端芯片进口巨亏。东大靠海量廉价商品赚来的外汇，美国只需要炒一轮内存+算力卡就能狠狠抽水回来，既平抑了美国通胀，又让华尔街赚得盆满钵满。
+>
+> 这套阳谋的核心，全在于“预期管理”。
+> 只要中国企业相信“虽然买不到最顶级的卡，但次一级的合规卡永远有通道”，就没有任何一家理性的商业公司，敢冒着“同行用NV赢家通吃，你用国产卡半死不活”的风险去当小白鼠。国产卡就永远只能吃一点边角料，永远不可能开启数据迭代的飞轮。
+>
+> ---
+>
+> 然而，华盛顿却在最关键的时刻，来了个180度大转弯，把这条路彻底堵死了。
+>
+> 你要么一开始就彻底“绝罚”大陆，让东大压根摸不着现代AI的边；要么就老老实实倾销旧卡，把国产算力按死在摇篮里。
+>
+> 结果老美干了一半，先是极其“友情”地给了转型期，零零碎碎卖了一批卡，把整个中国市场的胃口彻底吊了起来——大家已经用爽了Token，AI已经成了水电煤一样的基础设施。
+>
+> 就在这个节骨眼上，你突然拔网线，连阉割推理卡都不让卖了。
+>
+> 这下好了，原本“少扶持、且听龙吟”的局面，瞬间变成了残酷的市场倒逼。国内巨头没得选，哪怕勒紧裤腰带，也得从别的业务里挤出溢价去喂养国产半导体。
+>
+> 某头部视频大厂现在正猛猛采购国产卡，你以为它是自愿的？有H200谁会去买性能差一截、价格还更贵的国产卡？
+>
+> 很多“美友”天天还在吹：北美御三家99分卖10块钱，国内60分也卖10块钱，赢麻了。
+>
+> 醒醒吧，个人用户去薅十几个美国账号的羊毛，对国运没有任何影响。OpenAI和Anthropic赚钱的大头是企业级原价API！国内大规模基建级的并发需求，你总不能靠几万个中转站账号去扛吧？
+>
+> ---
+>
+> 因为没得选，国内最恐怖的“全产业链数据飞轮”已经转起来了：
+>
+> 应用端：&#32;
+> 以头部Agent和开源模型为代表，海量的企业级API和用户真实交互轨迹正在疯狂跑通，根本不用再去买二手数据。
+>
+> 算力端：&#32;
+> 国产卡正在万卡集群上硬着头皮部署。以前绝对不可能发生的魔幻一幕正在上演——DeepSeek等顶尖模型团队，正在亲自下场帮华为改算子、做底层优化、喂真实报错反馈。 只要NV还能正常卖，华为想摸到NV一代差的尾灯，简直比登天还难；但现在，是被逼着一起把路走通。
+>
+> 全产业链闭环： 模型应用厂 -&gt;  算力卡商 -&gt;  内存厂 -&gt;  晶圆厂 -&gt;  光刻机与光学材料上游。
+>
+> 半导体是皇冠上的明珠，它最核心的壁垒从来不是图纸，而是后期海量调试与上下游的共生反馈。光刻机离开晶圆厂的海量数据反馈，难道卖给火星人去迭代？现在，这条原本断裂的反馈链，正被高溢价的市场订单一层层焊死、打通。
+>
+> 作为一名坚定的“美吹”，看着老黄这一轮的窘境，我只能感叹：顶级商业阳谋，对那帮只顾着眼前党争的政客来说，实在太超纲了。
+>
+> 俱往矣。牌桌已经掀翻，至于明天的故事怎么写，谁又能说得准呢？
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@axios · 2026-12-16T12:17:01+00:00](<https://x.com/i/status/2133174556995080504>)
 
 <!-- radar-post {"author":{"handle":"axios","id":"800707492346925056","name":"Axios"},"kind":"repost","link_card":{"title":"States sue OpenAI, Anthropic, other labs to halt frontier AI development","url":"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"},"links":["https://t.co/nTmxKyLOG1","https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"],"post_id":"2133174556995080504","post_url":"https://x.com/i/status/2133174556995080504","posted_at":"2026-12-16T12:17:01+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -287402,6 +287520,147 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg>)
+
+## [@vtaohu · 2026-12-16T13:28:59+00:00](<https://x.com/i/status/2133192667815125110>)
+
+<!-- radar-post {"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"repost","post_id":"2133192667815125110","post_url":"https://x.com/i/status/2133192667815125110","posted_at":"2026-12-16T13:28:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"howard_xhc","id":"1265711967819509760","name":"Howard Xiao"},"kind":"quote","links":["https://t.co/o2io8qk0pC","https://weiweiwu007.github.io/c2s/"],"post_id":"2132883741907595696","post_url":"https://x.com/i/status/2132883741907595696","posted_at":"2026-12-15T17:01:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GordonWetzstein","id":"107572196","name":"Gordon Wetzstein"},"kind":"original","links":["https://t.co/ala0Wm8iWD"],"media":[{"duration":20,"format":"video/mp4","height":1080,"id":"2132881229494267905","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132881229494267905/img/mZlaQuMV3ofou6-x.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132881229494267905/vid/avc1/1920x1080/dFXgHnxvKlFgjaLW.mp4","width":1920}],"post_id":"2132882309527548066","post_url":"https://x.com/i/status/2132882309527548066","posted_at":"2026-12-15T16:55:44+00:00"},"quotes":"https://x.com/i/status/2132882309527548066"},"quotes":"https://x.com/i/status/2132883741907595696","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 扩散模型先生成低频结构，再生成高频细节，这个现象大家很早就知道了。连「前期降低分辨率，后期用稀疏 Attention」这个加速思路，去年的 Jenga 就已经做过了。
+>
+> Stanford 的 Gordon Wetzstein 团队今年围绕这个问题连续做了三篇工作，5 月的 SPEED，以及 12 月 7 日同一天提交的 Coarse-to-Sparse 和 Spectral Tracing。
+>
+> 把三篇放在一起读，可以看到一条很清晰的研究思路。后两篇分别解决了第一篇留下的两个问题。三种方法都可以直接用于已有的预训练模型，无需额外训练。
+>
+> &#91;SPEED：什么时候需要更高的分辨率？]
+>
+> 自然图像的功率谱近似服从幂律，低频能量强，高频能量弱。而高斯白噪声在各个频率上的平均能量相同。
+>
+> 所以在去噪早期，高频部分基本还是纯噪声。这时候就算给模型一个很大的 latent，它也没多少高频细节可以生成。
+>
+> SPEED 先统计数据集的平均功率谱，再推导每个频率从什么时候开始值得计算。根据采样定理，知道当前需要表示的最高频率，就知道需要多大的分辨率。
+>
+> 比如提前设好 64² → 128² → 256² 三个 latent 尺寸，具体在哪一步升分辨率，由公式算出来。
+>
+> 升分辨率时也有个巧妙的处理。把当前 latent 变换到频域，保留已经去噪的低频系数，给新增的高频部分填入对应噪声水平的高斯噪声，再变换回来，重新对齐 timestep。
+>
+> 后面两篇都沿用了这个操作。
+>
+> &#91;Coarse-to-Sparse：升到完整分辨率之后怎么办？]
+>
+> SPEED 的加速收益主要集中在去噪前期。一旦升到完整分辨率，每一步的计算量就回到了原来的水平。
+>
+> 作者进一步观察到，去噪后期虽然需要大量 token 来表示细节，但每个 token 需要关注的范围却在缩小。
+>
+> 于是，同一个功率谱可以用来回答两个问题。
+>
+> 哪些频率已经需要开始计算了？这决定了当前需要多少 token。
+>
+> 哪些频率已经恢复得足够确定了？作者通过 Wiener Filter 分析剩余的不确定性，用已经恢复的最高频率对应的一个波长，来设置 Attention Window 的大小。
+>
+> 这样，随着去噪进行，分辨率逐渐提高，Attention 逐渐局部化。视频还可以分别统计空间和时间频谱，独立调节空间分辨率、帧数和三维注意力窗口。
+>
+> 论文有一组消融很能说明问题。FLUX 3 生成 4096² 图像，同样跑 50 步，SPEED 去噪需要 62.3 秒，换成 C2S 的分辨率调度需要 45.9 秒，再加入动态 Attention Window 后降到 19 秒，HPSv3 基本持平。
+>
+> &#91;Spectral Tracing：为什么每张图都要在同一步升分辨率？]
+>
+> SPEED 和 C2S 还有一个共同假设，所有样本共享数据集的平均功率谱。
+>
+> 但画一片雾气笼罩的湖面，和画一面能看清砖缝的墙，需要的高频信息显然不同。前者可以在低分辨率多算几步，后者应该更早升分辨率，给细节留出更多去噪时间。
+>
+> Spectral Tracing 尝试在生成过程中，实时估计每个样本自己的频谱。
+>
+> 这里有个难点。当前只有一个 64² 的 latent，怎么知道未来 256² 的 latent 会有多少高频信息？
+>
+> 作者复用 DiT 每一步已有的干净图像预测，通过互功率谱估计已经可靠恢复的低频能量，再利用提前统计好的跨频率相关性，推断尚未观测到的高频能量。这样每一步都可以重新决定下一步需要多大的分辨率，无需额外跑一次 DiT。
+>
+> 在 FLUX.2 Klein 生成 2048² 图像的实验中，作者按照生成图像的平均频谱能量分组。能量最低的 5% 加速了 5.45 倍，最高的 5% 加速了 3.94 倍。
+>
+> 在相近的平均耗时下，它和调过参数的 SPEED 整体质量相当。更值得关注的是，模型现在可以根据每张图的内容分配计算量了。
+>
+> &#91;三篇工作放在一起看]
+>
+> SPEED 用频谱决定什么时候增加 token。
+>
+> C2S 进一步用频谱决定每个 token 需要和多少其他 token 交互。
+>
+> Spectral Tracing 则把数据集共享的分辨率调度，变成了每个样本在线估计的调度。
+>
+> 这里还留下一个问题。Spectral Tracing 目前只追踪空间频率，生成视频时仍然保持固定帧数。C2S 虽然考虑了时间频率，但所有视频共享同一套调度。
+>
+> 对于视频生成，除了估计每个样本需要多少空间和时间分辨率，还可以进一步考虑运动方向。一个快速移动的物体，在相邻帧中的对应位置可能相距很远。这时候即使算对了 Attention Window 的大小，窗口中心放在哪里，仍然会影响模型能否找到同一个物体。
+>
+> 频谱能量可以帮助我们判断需要多少计算。至于这些计算具体应该分配到哪些时空位置，还有不少值得研究的地方。
+
+**Quote** · <https://x.com/i/status/2132883741907595696>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@howard_xhc · 2026-12-15T17:01:25+00:00](<https://x.com/i/status/2132883741907595696>) · Quoted by [@vtaohu](<https://x.com/i/status/2133192667815125110>)
+
+<!-- radar-text quote_post.text -->
+> Diffusion on natural data does more than spectral autoregression (well known thanks to @sedielem). It also induces attention localization.
+> Coarse-to-Sparse, as the name suggests, exploits both through principled, analytically derived spatiotemporal resolution and attention schedules.
+> ✅Across models (@ideogram_ai, @bfl_ai, WAN, LingBot).&#32;
+> ✅Across training regimes (training-free, post-, pre-training).
+> ✅Faster than one-step generation.
+> Had an amazing time leading this project together with @weiweiwu007!
+> Check it out: https://t.co/o2io8qk0pC
+
+**Quote** · <https://x.com/i/status/2132882309527548066>
+
+**Links** · <https://t.co/o2io8qk0pC> · <https://weiweiwu007.github.io/c2s/>
+
+#### [@GordonWetzstein · 2026-12-15T16:55:44+00:00](<https://x.com/i/status/2132882309527548066>) · Quoted by [@howard_xhc](<https://x.com/i/status/2132883741907595696>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Can diffusion generate faster than a single denoising step?
+>
+> Yes, even without additional training!
+>
+> Introducing Coarse-to-Sparse Diffusion (C2S), a principled framework that progressively increases resolution and localizes attention during denoising.
+>
+> 🔊Sound on. 1/6 https://t.co/ala0Wm8iWD
+
+**Links** · <https://t.co/ala0Wm8iWD>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132881229494267905/img/mZlaQuMV3ofou6-x.jpg>)](<https://video.twimg.com/amplify_video/2132881229494267905/vid/avc1/1920x1080/dFXgHnxvKlFgjaLW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132881229494267905/vid/avc1/1920x1080/dFXgHnxvKlFgjaLW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132881229494267905/img/mZlaQuMV3ofou6-x.jpg>)
+
+## [@sfmcguire79 · 2026-12-16T13:34:03+00:00](<https://x.com/i/status/2133193943156175222>)
+
+<!-- radar-post {"author":{"handle":"sfmcguire79","id":"1120076765240733703","name":"Steve McGuire"},"kind":"repost","media":[{"height":1153,"id":"2133191595247730688","type":"photo","url":"https://pbs.twimg.com/media/HZqedCiXAAAbhqE.jpg","width":1179}],"post_id":"2133193943156175222","post_url":"https://x.com/i/status/2133193943156175222","posted_at":"2026-12-16T13:34:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"norman_c_wang","id":"985290837356613632","name":"Norman C. Wang, MD, MS"},"kind":"original","link_card":{"title":"American Heart Association to reverse retraction of doctor's paper critical of racial preferences...","url":"https://www.foxnews.com/media/american-heart-association-reverse-retraction-doctors-paper-critical-racial-preferences-medicine.amp"},"links":["https://t.co/cVH0D4Bio0","https://www.foxnews.com/media/american-heart-association-reverse-retraction-doctors-paper-critical-racial-preferences-medicine.amp"],"post_id":"2133014557744378095","post_url":"https://x.com/i/status/2133014557744378095","posted_at":"2026-12-16T01:41:14+00:00"},"quotes":"https://x.com/i/status/2133014557744378095","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> LFG! Congrats to Dr. Wang, who has suffered (and continues to suffer) years of personal and professional consequences for daring to challenge affirmative action in medical education.
+>
+> “The American Heart Association is reversing its retraction of a cardiologist's research criticizing affirmative action in medical training, acknowledging it mischaracterized his work and apologizing to the physician after years of legal battles.”
+
+**Quote** · <https://x.com/i/status/2133014557744378095>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZqedCiXAAAbhqE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZqedCiXAAAbhqE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZqedCiXAAAbhqE?format=jpg&amp;name=orig>)
+
+### [@norman_c_wang · 2026-12-16T01:41:14+00:00](<https://x.com/i/status/2133014557744378095>) · Quoted by [@sfmcguire79](<https://x.com/i/status/2133193943156175222>)
+
+<!-- radar-text quote_post.text -->
+> An update on my 2020 JAHA paper
+> https://t.co/cVH0D4Bio0
+
+**American Heart Association to reverse retraction of doctor's paper critical of racial preferences...**
+
+<!-- radar-text quote_post.link_card.description -->
+> The American Heart Association is reversing its retraction of a cardiologist's research on affirmative action in medical training, calling the retraction erroneous after a legal battle.
+
+**Links** · <https://t.co/cVH0D4Bio0> · <https://www.foxnews.com/media/american-heart-association-reverse-retraction-doctors-paper-critical-racial-preferences-medicine.amp>
 
 ## [@JeremiahDJohns · 2026-12-16T13:55:24+00:00](<https://x.com/i/status/2133199317381104091>)
 
@@ -288476,6 +288735,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZsmvI1bEAAwDah?format=jpg&amp;name=orig>)
+
+## [@randall_balestr · 2026-12-16T23:49:16+00:00](<https://x.com/i/status/2133348767394861320>)
+
+<!-- radar-post {"author":{"handle":"randall_balestr","id":"1246070462679040000","name":"Randall Balestriero"},"kind":"repost","link_card":{"title":"LeJEPA: Provable and Scalable Self-Supervised Learning Without the...","url":"https://t.co/RR9kcXDT2M"},"links":["https://arxiv.org/abs/2511.08544","https://arxiv.org/abs/2603.19312","https://arxiv.org/abs/2610.39302","https://arxiv.org/abs/2611.41696","https://t.co/6ndObVJaiv","https://t.co/8UXdeL2GzE","https://t.co/L3G3EXHrbM","https://t.co/RR9kcXDT2M","https://t.co/nltD4VntFv"],"post_id":"2133348767394861320","post_url":"https://x.com/i/status/2133348767394861320","posted_at":"2026-12-16T23:49:16+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The ~3 papers you need to read to understand how JEPA got solved this week, all co-authored by @ylecun himself, all used by @DavidSunok47 in their latest public papers:
+>
+> - LeJEPA and the SIGReg anti-collapse regularizer: https://t.co/nltD4VntFv a.k.a solving the dimensional collapse in JEPAs. The loss is so stable that it works out of the box on any architecture type (transformer or not) and at any scale! For example, Fig. 12 shows a very small model (4M parameters) trained only on a few thousand images beating the SOTA image encoders pretrained on billions of images
+>
+> - LeWorldModel: https://t.co/L3G3EXHrbM a.k.a using SIGReg to train a JEPA to do world modeling, and test-time planning, all from pixels, end-to-end. The recipe enabled *again* a very small encoder trained on a single GPU to solve complicated tasks via planning, e.g. picking up a cube, moving an object, ...
+>
+> - Platonic Reasoning and bringing JEPAs to LLM land: https://t.co/6ndObVJaiv and https://t.co/8UXdeL2GzE a.k.a. solving multimodal AI from unimodal JEPAs. SIGReg-based JEPAs trained on different modalities suddenly produce embeddings that are only one rotation away from each other. As a result, a SIGReg-based JEPA on text with only 109M parameters was able to outperform the latest LLMs of up to 284B parameters in terms of alignment and retrieval. Your language model can now reason about images and videos, even though it only ever learned to read text
+>
+> Hundreds of other papers paved the way for this, of course—turns out you didn't need a $10B cluster, just a good regularizer. (You can ship your now-unused GPUs to our team for "verification.")
+
+**Reposted by** @suwakopro · repost time unknown
+
+**LeJEPA: Provable and Scalable Self-Supervised Learning Without the...**
+
+<!-- radar-text link_card.description -->
+> Learning manipulable representations of the world and its dynamics is central to AI. Joint-Embedding Predictive Architectures (JEPAs) offer a promising blueprint, but lack of practical guidance...
+
+**Links** · <https://arxiv.org/abs/2511.08544> · <https://arxiv.org/abs/2603.19312> · <https://arxiv.org/abs/2610.39302> · <https://arxiv.org/abs/2611.41696> · <https://t.co/6ndObVJaiv> · <https://t.co/8UXdeL2GzE> · <https://t.co/L3G3EXHrbM> · <https://t.co/RR9kcXDT2M> · <https://t.co/nltD4VntFv>
 
 ## [@aidenguoai · 2026-12-16T23:58:38+00:00](<https://x.com/i/status/2133351126158438560>)
 
