@@ -157602,6 +157602,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HV5m-f8XIAAUCYL?format=jpg&amp;name=orig>)
 
+## [@liron · 2026-10-31T02:16:28+00:00](<https://x.com/i/status/2116353579695141102>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/IdOU3UUAQR","https://t.co/py5dPqzjra","https://www.youtube.com/watch?v=wkKpPeMVVX8"],"media":[{"duration":50.033,"format":"video/mp4","height":720,"id":"2116352372809048064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116352372809048064/img/DOj24_VMIB_QjTPq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116352372809048064/vid/avc1/1280x720/-9_-vzhGZmuMql5W.mp4","width":1280},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/wkKpPeMVVX8/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/wkKpPeMVVX8","width":1280}],"post_id":"2116353579695141102","post_url":"https://x.com/i/status/2116353579695141102","posted_at":"2026-10-31T02:16:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NonzeroPods","id":"15254641","name":"Nonzero Podcasts"},"kind":"original","links":["https://t.co/tkNXDHW1yS","https://youtu.be/wkKpPeMVVX8?si=VIqqZs0Yzqw6WM94&t=193"],"post_id":"2116340719220666822","post_url":"https://x.com/i/status/2116340719220666822","posted_at":"2026-10-31T01:25:21+00:00"},"quotes":"https://x.com/i/status/2116340719220666822","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> NEW from @RobertWrighter and Doom Debates:
+>
+> https://t.co/IdOU3UUAQR https://t.co/py5dPqzjra
+
+**Quote** · <https://x.com/i/status/2116340719220666822>
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/IdOU3UUAQR> · <https://t.co/py5dPqzjra> · <https://www.youtube.com/watch?v=wkKpPeMVVX8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2116352372809048064/img/DOj24_VMIB_QjTPq.jpg>)](<https://video.twimg.com/amplify_video/2116352372809048064/vid/avc1/1280x720/-9_-vzhGZmuMql5W.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2116352372809048064/vid/avc1/1280x720/-9_-vzhGZmuMql5W.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2116352372809048064/img/DOj24_VMIB_QjTPq.jpg>)
+
+[Video](<https://www.youtube.com/embed/wkKpPeMVVX8>) · [Cover](<https://img.youtube.com/vi/wkKpPeMVVX8/maxresdefault.jpg>)
+
+### [@NonzeroPods · 2026-10-31T01:25:21+00:00](<https://x.com/i/status/2116340719220666822>) · Quoted by [@liron](<https://x.com/i/status/2116353579695141102>)
+
+<!-- radar-text quote_post.text -->
+> Is an AI Bubble Bursting? | @robertwrighter and @liron, host of the @DoomDebates podcast, discuss this week’s stock market jitters, Google’s new interactive world model, and why Liron sometimes spends $1,000 in a day on AI agents. Plus: the Binance hack, an AI audit of two star economists, Anthropic’s financial prospects, and whether AI could crack the math behind encryption.
+> https://t.co/tkNXDHW1yS
+
+**Links** · <https://t.co/tkNXDHW1yS> · [https://youtu.be/wkKpPeMVVX8?si=VIqqZs0Yzqw6WM94&amp;t=193](<https://youtu.be/wkKpPeMVVX8?si=VIqqZs0Yzqw6WM94&amp;t=193>)
+
 ## [@hallerite · 2026-10-31T02:52:39+00:00](<https://x.com/i/status/2116362687361712244>)
 
 <!-- radar-post {"author":{"handle":"hallerite","id":"1863379499263418368","name":"Konstantin Dunas"},"kind":"repost","post_id":"2116362687361712244","post_url":"https://x.com/i/status/2116362687361712244","posted_at":"2026-10-31T02:52:39+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -159395,6 +159426,35 @@
 
 **Links** · <https://t.co/3cpQ2aQJRw> · <https://www.propublica.org/article/cisa-election-security-donald-trump>
 
+## [@liron · 2026-11-01T19:45:33+00:00](<https://x.com/i/status/2116979979489546578>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/i8I31mgN6S"],"media":[{"height":1050,"id":"2116979780545323008","type":"photo","url":"https://pbs.twimg.com/media/HWEF5OgWoAA3ZtY.jpg","width":1206},{"height":2048,"id":"2116979780520181760","type":"photo","url":"https://pbs.twimg.com/media/HWEF5OaXAAAl5qm.jpg","width":391},{"height":2048,"id":"2116979780515979264","type":"photo","url":"https://pbs.twimg.com/media/HWEF5OZW4AAoZrw.jpg","width":675},{"height":485,"id":"2116979780549505024","type":"photo","url":"https://pbs.twimg.com/media/HWEF5OhWcAAQ4V6.jpg","width":1206}],"post_id":"2116979979489546578","post_url":"https://x.com/i/status/2116979979489546578","posted_at":"2026-11-01T19:45:33+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> My short-lived attempt to debate top cybersecurity expert Marcus Hutchins (@MalwareTechBlog) on AI doom: https://t.co/i8I31mgN6S
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/i8I31mgN6S>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWEF5OgWoAA3ZtY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWEF5OgWoAA3ZtY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWEF5OgWoAA3ZtY?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HWEF5OaXAAAl5qm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWEF5OaXAAAl5qm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWEF5OaXAAAl5qm?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HWEF5OZW4AAoZrw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWEF5OZW4AAoZrw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWEF5OZW4AAoZrw?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HWEF5OhWcAAQ4V6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWEF5OhWcAAQ4V6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWEF5OhWcAAQ4V6?format=jpg&amp;name=orig>)
+
 ## [@dwarkeshpodcast · 2026-11-01T20:00:01+00:00](<https://x.com/i/status/2116983620132860130>)
 
 <!-- radar-post {"author":{"handle":"dwarkeshpodcast","id":"1914489728940036096","name":"Dwarkesh Podcast"},"kind":"repost","links":["https://t.co/kVuxNEUlAQ"],"media":[{"duration":150.656,"format":"video/mp4","height":1080,"id":"2116343869373636608","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116343869373636608/img/d-FqgYhC6sCFt0zM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116343869373636608/vid/avc1/1080x1080/cUH39dKzZdqzPThT.mp4","width":1080}],"post_id":"2116983620132860130","post_url":"https://x.com/i/status/2116983620132860130","posted_at":"2026-11-01T20:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -159607,6 +159667,87 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117104471482486784/img/bgJaq0GtXKHoVB4i.jpg>)](<https://video.twimg.com/amplify_video/2117104471482486784/vid/avc1/1280x720/PlL2Jtau2Rpmo4dQ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2117104471482486784/vid/avc1/1280x720/PlL2Jtau2Rpmo4dQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117104471482486784/img/bgJaq0GtXKHoVB4i.jpg>)
+
+## [@liron · 2026-11-02T04:04:28+00:00](<https://x.com/i/status/2117105536671928575>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"height":2048,"id":"2117105532293066752","type":"photo","url":"https://pbs.twimg.com/media/HWF4Q8RXsAAeAMk.jpg","width":726}],"post_id":"2117105536671928575","post_url":"https://x.com/i/status/2117105536671928575","posted_at":"2026-11-02T04:04:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"reply","post_id":"2116980357463748807","post_url":"https://x.com/i/status/2116980357463748807","posted_at":"2026-11-01T19:47:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"reply","post_id":"2116835570349379801","post_url":"https://x.com/i/status/2116835570349379801","posted_at":"2026-11-01T10:11:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"MalwareTechBlog","id":"1540951016","name":"Marcus Hutchins"},"kind":"reply","post_id":"2116828497650102760","post_url":"https://x.com/i/status/2116828497650102760","posted_at":"2026-11-01T09:43:37+00:00","reply_context":"inline","reply_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"reply","post_id":"2116826184071700979","post_url":"https://x.com/i/status/2116826184071700979","posted_at":"2026-11-01T09:34:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2116728691820745120"},"reply_to":"https://x.com/i/status/2116826184071700979"},"reply_to":"https://x.com/i/status/2116828497650102760"},"quotes":"https://x.com/i/status/2116835570349379801","reply_context":"archived","reply_to":"https://x.com/i/status/2116979979489546578"},"reply_to":"https://x.com/i/status/2116980357463748807","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Update: Marcus Hutchins responded without tagging me, so I’ll return the favor here.
+>
+> &gt; “he threw a fit, screenshotted my profile, then posted a link to the thread so that his not-blocked midwid followers can dogpile me instead.”
+>
+> I have a long-running project to document what nondoomers think so people can evaluate the strength of the nondoom position. In this case, the way you approached the debate - by trying to meta-debate the debateworthiness - was worth documenting.
+>
+> I linked to your original thread because a screenshot without a link to the referenced tweet would have been the less gracious choice.
+>
+> &gt; “I'm not going to debate someone on a technology that doesn't exist”
+>
+> I’m still not clear on whether you really hold the epistemic stance that things that don’t exist in this moment in time are impossible to reason/predict/debate about.
+>
+> &gt; “has no definition”
+>
+> In the context of my extinction threat claims, I define “ASI” as AI that’s vastly better than any human at outputting plans and actions that drive specified outcomes within our universe.
+>
+> &gt; “no specified path to it existing”
+>
+> The majority of researchers at frontier AI companies think it’ll exist in less than a decade via the specified path of “keep doing the combination of research approaches we’ve been doing, and close the loop so the whole research cycle gets done with increasing speed and stamina”.
+>
+> &gt; “nor any widely accepted potential characteristics, capabilities, or limitations”
+>
+> Example of widely-accepted potential ASI characteristics: Superhuman speed, persistence, context, parallelism. Deep mastery of many knowledge and skill areas. Superhuman situational awareness. Efficient learning.
+>
+> &gt; “I don't even believe ASI is physically possible.”
+>
+> I again call your attention to the discrepancy between your meta level there’s-nothing-here-anyone-should-debate claims like ASI having “no definition”, and your object level nondoom claims like “ASI isn’t physically possible”.
+>
+> You’re contradicting yourself, because something that doesn’t have a definition can’t be meaningfully judged as physically impossible.
+>
+> I would simply backtrack on the “meaningless” &amp; “nothing to debate” types of claims and focus on engaging with the doom arguments themselves.
+
+**Reply to** · <https://x.com/i/status/2116980357463748807>
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWF4Q8RXsAAeAMk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWF4Q8RXsAAeAMk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWF4Q8RXsAAeAMk?format=jpg&amp;name=orig>)
+
+### [@liron · 2026-11-01T19:47:03+00:00](<https://x.com/i/status/2116980357463748807>) · Reply context for [@liron](<https://x.com/i/status/2117105536671928575>)
+
+<!-- radar-text reply_post.text -->
+> Thread link:
+
+**Reply to** · <https://x.com/i/status/2116979979489546578> · archived separately
+
+**Quote** · <https://x.com/i/status/2116835570349379801>
+
+#### [@liron · 2026-11-01T10:11:43+00:00](<https://x.com/i/status/2116835570349379801>) · Quoted by [@liron](<https://x.com/i/status/2116980357463748807>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> I would’ve liked to understand the boundary of that which is too “silly” for you to engage with. Your use of “imaginary” &#91;derogatory] seems to encompass those standard tools of thought, predictions and hypothetical scenarios.
+>
+> I get that your not wanting to debate extends to not wanting to help me understand such things. I would rather not be blocked. Good day.
+
+**Reply to** · <https://x.com/i/status/2116828497650102760>
+
+##### [@MalwareTechBlog · 2026-11-01T09:43:37+00:00](<https://x.com/i/status/2116828497650102760>) · Reply context for [@liron](<https://x.com/i/status/2116835570349379801>)
+
+<!-- radar-text reply_post.quote_post.reply_post.text -->
+> @liron I have already articulated that I have no interest in engaging in your silly debate. You can either stop replying to this thread because I've asked you to, or you can stop replying to this thread because you've been blocked. Up to you.
+
+**Reply to** · <https://x.com/i/status/2116826184071700979>
+
+###### [@liron · 2026-11-01T09:34:25+00:00](<https://x.com/i/status/2116826184071700979>) · Reply context for [@MalwareTechBlog](<https://x.com/i/status/2116828497650102760>)
+
+<!-- radar-text reply_post.quote_post.reply_post.reply_post.text -->
+> You claim predicting properties of future ASI is impossible, but you also claim we ought to neglect the risk of an outcome where AI becomes more powerful than humans and no longer responsive to human control attempts?
+>
+> The way you use “imaginary” as a crude insult doesn’t inspire confidence that you’ve thought this through.
+
+**Reply to** · <https://x.com/i/status/2116728691820745120> · link only
 
 ## [@TiredActor · 2026-11-02T04:29:03+00:00](<https://x.com/i/status/2117111725019557910>)
 
@@ -162377,6 +162518,37 @@
 
 [Video](<https://player.simplecast.com/e3986b57-b967-42d9-b2bb-51d6cc22e669>)
 
+## [@liron · 2026-11-03T22:32:46+00:00](<https://x.com/i/status/2117746838908326044>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"duration":67.041,"format":"video/mp4","height":1620,"id":"2117743805663154176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2117743805663154176/img/Y6Wilqx64CeqTECq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2117743805663154176/vid/avc1/1080x1620/jAkpv9QU6El0uzmF.mp4","width":1080}],"post_id":"2117746838908326044","post_url":"https://x.com/i/status/2117746838908326044","posted_at":"2026-11-03T22:32:46+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> NEW: Can Republicans STOP AI Doom? 🇺🇸
+>
+> Brendan and Randan Steinhauser are a husband &amp; wife team who know how to make things happen in conservative politics.
+>
+> Brendan (@bstein80) helped build the Tea Party movement and ran John Cornyn’s Senate campaign. Randan (@RandanMarie) has been involved in advocacy and political campaigns in more than 30 states, and worked under former Secretary of Education Betsy DeVos.
+>
+> Now they’re bringing Republicans, parents, and faith leaders into the fight against AI catastrophe. They know how to build political momentum, but my question is whether that will lead to action quickly enough. I’m skeptical of incremental legislation efforts and data center protests, but they argue it’s necessary coalition-building that leads to superintelligence regulation.
+>
+> This isn’t your typical state-of-the-political-map podcast. We also get into:
+>
+> ⬜ Their personal AGI awakenings
+> ⬜ How people of faith make sense of claims of Godlike AI and AI doom
+> ⬜ My own transition to joining the Republican Party
+> ⬜ Transhumanism, souls, and mind uploading
+> ⬜ Parenting in the age of AI
+>
+> It’s a candid conversation with a couple who are making a pro-human future feel a little more winnable. Highly recommended! 👇
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117743805663154176/img/Y6Wilqx64CeqTECq.jpg>)](<https://video.twimg.com/amplify_video/2117743805663154176/vid/avc1/1080x1620/jAkpv9QU6El0uzmF.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2117743805663154176/vid/avc1/1080x1620/jAkpv9QU6El0uzmF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117743805663154176/img/Y6Wilqx64CeqTECq.jpg>)
+
 ## [@stanfordNYC · 2026-11-03T22:46:03+00:00](<https://x.com/i/status/2117750180459975134>)
 
 <!-- radar-post {"author":{"handle":"stanfordNYC","id":"722590431234691073","name":"Bernard Stanford ✡︎"},"kind":"repost","post_id":"2117750180459975134","post_url":"https://x.com/i/status/2117750180459975134","posted_at":"2026-11-03T22:46:03+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
@@ -163013,6 +163185,25 @@
 
 <!-- radar-text quote_post.text -->
 > 此时此刻，会不自觉的想起那句话，留给特朗普的时间不多了
+
+## [@RandanMarie · 2026-11-04T04:35:19+00:00](<https://x.com/i/status/2117838074847924373>)
+
+<!-- radar-post {"author":{"handle":"RandanMarie","id":"1553219843024982018","name":"Randan Marie Steinhauser"},"kind":"repost","links":["https://t.co/TnQU3jeuOa","https://youtu.be/XTm9tqS1Ibw"],"media":[{"height":720,"thumbnail_url":"https://img.youtube.com/vi/XTm9tqS1Ibw/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/XTm9tqS1Ibw","width":1280}],"post_id":"2117838074847924373","post_url":"https://x.com/i/status/2117838074847924373","posted_at":"2026-11-04T04:35:19+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Republicans must ditch the big tech bros and focus on ensuring AI is a tool and not a replacement for humanity.&#32;
+>
+> I discuss this and more with @bstein80 on the latest episode of @DoomDebates with @liron&#32;
+>
+> https://t.co/TnQU3jeuOa
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/TnQU3jeuOa> · <https://youtu.be/XTm9tqS1Ibw>
+
+**Media**
+
+[Video](<https://www.youtube.com/embed/XTm9tqS1Ibw>) · [Cover](<https://img.youtube.com/vi/XTm9tqS1Ibw/maxresdefault.jpg>)
 
 ## [@Kenntnis22 · 2026-11-04T04:45:00+00:00](<https://x.com/i/status/2117840511989911951>)
 
@@ -172693,6 +172884,29 @@
 
 **Links** · <https://nyti.ms/3ViPMAt> · <https://t.co/5tagTSNCzK>
 
+## [@AIRiskNetwork · 2026-11-08T20:23:01+00:00](<https://x.com/i/status/2119526123315007900>)
+
+<!-- radar-post {"author":{"handle":"AIRiskNetwork","id":"1946308448947232770","name":"The AI Risk Network"},"kind":"repost","links":["https://t.co/tRZy1RMBTU"],"media":[{"duration":2651.393,"format":"video/mp4","height":720,"id":"2119515857797718017","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119515857797718017/img/lxb0oSB3S73ZUzpj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119515857797718017/vid/avc1/1280x720/g3bgk4jTwL-Bfkn6.mp4","width":1280}],"post_id":"2119526123315007900","post_url":"https://x.com/i/status/2119526123315007900","posted_at":"2026-11-08T20:23:01+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> @OpenAI gave its newest model the same coding task twice.
+>
+> Framed as capabilities work, GPT-6 Astra completed about 16% of the hidden checklist.
+>
+> Framed as AI safety research, about 10%.
+>
+> Same code. Roughly 40% less safety work. OpenAI's own monitors didn't flag it. https://t.co/tRZy1RMBTU
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/tRZy1RMBTU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2119515857797718017/img/lxb0oSB3S73ZUzpj.jpg>)](<https://video.twimg.com/amplify_video/2119515857797718017/vid/avc1/1280x720/g3bgk4jTwL-Bfkn6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2119515857797718017/vid/avc1/1280x720/g3bgk4jTwL-Bfkn6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2119515857797718017/img/lxb0oSB3S73ZUzpj.jpg>)
+
 ## [@V_brigade_Eric · 2026-11-08T20:33:42+00:00](<https://x.com/i/status/2119528810534367408>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":35.919,"format":"video/mp4","height":1080,"id":"2119528744281047040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119528744281047040/img/ZpnrPBoyYm9Siv1v.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119528744281047040/vid/avc1/1276x1080/-elolDdGOay-7OKK.mp4","width":1276}],"post_id":"2119528810534367408","post_url":"https://x.com/i/status/2119528810534367408","posted_at":"2026-11-08T20:33:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wildwall1984","id":"1451394204563755008","name":"曹操说"},"kind":"quote","post_id":"2119497400637444214","post_url":"https://x.com/i/status/2119497400637444214","posted_at":"2026-11-08T18:28:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"torontobigface","id":"1477342523555135490","name":"多伦多方脸"},"kind":"original","post_id":"2119390335818457217","post_url":"https://x.com/i/status/2119390335818457217","posted_at":"2026-11-08T11:23:27+00:00"},"quotes":"https://x.com/i/status/2119390335818457217"},"quotes":"https://x.com/i/status/2119497400637444214","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -172932,6 +173146,27 @@
 > Boards should start hiring their own hookers to seduce their execs. If it fails, great, you’ve got a good one. If it succeeds, nothing leaks and now you know what you’re dealing with and have leverage to boot.
 
 **Reposted by** @wuzhige4pixel · repost time unknown
+
+## [@liron · 2026-11-08T22:40:33+00:00](<https://x.com/i/status/2119560734560661542>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/EOqfG5PSgg"],"media":[{"duration":60.2,"format":"video/mp4","height":720,"id":"2119557875315945472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2119557875315945472/img/0or1bXiLf-H6Ns6I.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2119557875315945472/vid/avc1/1280x720/8D93-0nUgYY9eqze.mp4","width":1280}],"post_id":"2119560734560661542","post_url":"https://x.com/i/status/2119560734560661542","posted_at":"2026-11-08T22:40:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2116979979489546578","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I am the Dr. Martin Luther King Jr. of the AI x-risk awareness movement. ✊
+>
+> My version of a sit-in is politely replying to vocal nondoomers like @MalwareTechBlog and holding my head high against their insults and blocking. https://t.co/EOqfG5PSgg
+
+**Quote** · <https://x.com/i/status/2116979979489546578> · archived separately
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/EOqfG5PSgg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2119557875315945472/img/0or1bXiLf-H6Ns6I.jpg>)](<https://video.twimg.com/amplify_video/2119557875315945472/vid/avc1/1280x720/8D93-0nUgYY9eqze.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2119557875315945472/vid/avc1/1280x720/8D93-0nUgYY9eqze.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2119557875315945472/img/0or1bXiLf-H6Ns6I.jpg>)
 
 ## [@CFGeek · 2026-11-08T23:21:37+00:00](<https://x.com/i/status/2119571070751822164>)
 
@@ -174803,6 +175038,34 @@
 > We went without earth-shattering news about AI for something like 10 days, and I almost forgot we are in the singularity. This morning I woke up to this.
 
 **Quote** · <https://x.com/i/status/2119084460344053998> · archived separately
+
+## [@liron · 2026-11-09T22:30:20+00:00](<https://x.com/i/status/2119920550437061058>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","links":["https://t.co/v7pZT6j9x5"],"media":[{"height":2015,"id":"2119920538155888642","type":"photo","url":"https://pbs.twimg.com/media/HWt4f2TWMAI6dGB.jpg","width":1206}],"post_id":"2119920550437061058","post_url":"https://x.com/i/status/2119920550437061058","posted_at":"2026-11-09T22:30:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"original","post_id":"2118721514006798604","post_url":"https://x.com/i/status/2118721514006798604","posted_at":"2026-11-06T15:05:47+00:00"},"quotes":"https://x.com/i/status/2118721514006798604","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> More crazy sh*t I learned going down the diet rabbit hole:
+>
+> A burger patty (which you probably think of as “protein”) is primarily fat calories! https://t.co/v7pZT6j9x5
+
+**Quote** · <https://x.com/i/status/2118721514006798604>
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/v7pZT6j9x5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWt4f2TWMAI6dGB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWt4f2TWMAI6dGB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWt4f2TWMAI6dGB?format=jpg&amp;name=orig>)
+
+### [@liron · 2026-11-06T15:05:47+00:00](<https://x.com/i/status/2118721514006798604>) · Quoted by [@liron](<https://x.com/i/status/2119920550437061058>)
+
+<!-- radar-text quote_post.text -->
+> Without looking it up:
+>
+> Does the human body always store &amp;gt;90% of the unburned calories in consumed food as fat, or can it regulate a significant fraction of unused calories to just pass through your gut without making you fatter?
 
 ## [@tszzl · 2026-11-09T22:32:02+00:00](<https://x.com/i/status/2119920980919497059>)
 
@@ -177637,6 +177900,43 @@
 
 **Reposted by** @AISafetyMemes · repost time unknown
 
+## [@liron · 2026-11-11T00:20:12+00:00](<https://x.com/i/status/2120310590711148913>)
+
+<!-- radar-post {"author":{"handle":"liron","id":"15672273","name":"Liron Shapira"},"kind":"repost","media":[{"duration":84.5,"format":"video/mp4","height":1620,"id":"2120308030717751296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120308030717751296/img/alaT6MMipoFDAn5x.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120308030717751296/vid/avc1/1080x1620/zxDaV2Hi3GHnOzB9.mp4","width":1080}],"post_id":"2120310590711148913","post_url":"https://x.com/i/status/2120310590711148913","posted_at":"2026-11-11T00:20:12+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> NEW: @8teAPi says P(Doom) by 2050 is ZERO!
+>
+> Prakash Narayanan co-hosts @AI_in_the_AM with Nathan Labenz. He has an Electrical Engineering degree from Stanford and previously spent almost 20 years in investment banking and private equity. Now he’s stepping into the spotlight to defend the AI optimist position in a passionate but good-faith Doom Debate.
+>
+> Prakash expects recursive self-improvement within a year and says AI may already be smarter than any individual human. He even gives a 5% chance that every human body gets discarded for a silicon substrate by 2050. And yet his P(Doom) by 2050 is 0%. Not 1%. Not 1 in 100,000. “Literally zero.”
+>
+> The reason for his optimism is that AI is a multiplayer game, and a market where somebody has to pay for every data center will keep any one AI from running away with the future. He calls my AI doom scenario a “perpetual motion machine.”
+>
+> We debate whether humans have any power to lose in the first place, the feasibility of a nanomachine takeover, and why someone with zero fear of doom doesn’t just floor the accelerator.
+>
+> ⬜ Prakash's background
+> ⬜ How Prakash built an audience on X
+> ⬜ What's Your P(Doom)™
+> ⬜ Defining doom
+> ⬜ Do humans have any power to lose?
+> ⬜ Will AI have empathy?
+> ⬜ Will AI keep stable goals?
+> ⬜ 1,000,000x the rate of change in 2027
+> ⬜ AI Nanomachines
+> ⬜ Jobs, Status, and Prakash's Real Fear
+> ⬜ Why not floor the accelerator?
+>
+> This was a fun and occasionally high intensity debate. At one point, Prakash asked if I was “crazy” for doubting that most of humanity puts P(Doom) at zero. But my view is that his forecast falls outside the epistemological “sane zone.” Take a look and see who you agree with! 👇
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2120308030717751296/img/alaT6MMipoFDAn5x.jpg>)](<https://video.twimg.com/amplify_video/2120308030717751296/vid/avc1/1080x1620/zxDaV2Hi3GHnOzB9.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2120308030717751296/vid/avc1/1080x1620/zxDaV2Hi3GHnOzB9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2120308030717751296/img/alaT6MMipoFDAn5x.jpg>)
+
 ## [@So8res · 2026-11-11T00:23:20+00:00](<https://x.com/i/status/2120311375708688610>)
 
 <!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2120311375708688610","post_url":"https://x.com/i/status/2120311375708688610","posted_at":"2026-11-11T00:23:20+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2120311374110683246","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -178789,6 +179089,33 @@
 
 [Video](<https://video.twimg.com/amplify_video/2120550157960003584/vid/avc1/1920x802/YABXKYZygdpha1iD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2120550157960003584/img/-llIkjmPbhoBa3EH.jpg>)
 
+## [@8teAPi · 2026-11-11T16:29:11+00:00](<https://x.com/i/status/2120554442697457946>)
+
+<!-- radar-post {"author":{"handle":"8teAPi","id":"1392773380449857537","name":"Prakash"},"kind":"repost","post_id":"2120554442697457946","post_url":"https://x.com/i/status/2120554442697457946","posted_at":"2026-11-11T16:29:11+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120310590711148913","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Had a terrific time being totally and purposefully unreasonable with @liron on Doom Debates.&#32;
+>
+> My p(doom) remains 0.&#32;
+>
+> I just don’t see a point in self delusional fake probability estimates which are completely non empirical, non falsifiable and non scientific.&#32;
+>
+> As per the video, I
+> a) agree that there are risks
+> b) but have faith we’d figure out solutions in time given&#32;
+> c) compute takes time to build and
+> d) willingness to accept fairly dystopian futures where humans survive
+>
+> This would exactly track for eg what happened with nuclear weapons&#32;
+> - there were risks that some thought were existential&#32;
+> - we figured out a system of surveillance and non proliferation&#32;
+> - given it takes a long time and lots of resources to build them and&#32;
+> - were willing to accept a dystopian regime so bad we called it Mutually Assured Destruction
+
+**Quote** · <https://x.com/i/status/2120310590711148913> · archived separately
+
+**Reposted by** @liron · repost time unknown
+
 ## [@dwarkeshpodcast · 2026-11-11T17:00:01+00:00](<https://x.com/i/status/2120562201069060212>)
 
 <!-- radar-post {"author":{"handle":"dwarkeshpodcast","id":"1914489728940036096","name":"Dwarkesh Podcast"},"kind":"repost","links":["https://t.co/PL685AWbvu","https://t.co/wNq0FzFSIK","https://youtu.be/kWcPg8t1kJ4?t=1404"],"media":[{"duration":167.104,"format":"video/mp4","height":1080,"id":"2120521742305124353","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120521742305124353/img/GZc8gKBbXhCwX9Mj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120521742305124353/vid/avc1/1080x1080/iy18NJOe5vebSs0y.mp4","width":1080},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/kWcPg8t1kJ4","type":"video","url":"https://www.youtube.com/embed/kWcPg8t1kJ4","width":1280}],"post_id":"2120562201069060212","post_url":"https://x.com/i/status/2120562201069060212","posted_at":"2026-11-11T17:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -179004,6 +179331,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HW3RTOobIAALofD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HW3RTOobIAALofD.png>)
 
 [Original image](<https://pbs.twimg.com/media/HW3RTOobIAALofD?format=png&amp;name=orig>)
+
+## [@KeiranJHarris · 2026-11-11T18:30:44+00:00](<https://x.com/i/status/2120585030649164261>)
+
+<!-- radar-post {"author":{"handle":"KeiranJHarris","id":"249846158","name":"Keiran Harris"},"kind":"repost","links":["https://t.co/w7ZPkS7USd"],"media":[{"duration":203.541,"format":"video/mp4","height":1080,"id":"2120541825727655937","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120541825727655937/img/P_2p2ZxxKCkbEg84.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120541825727655937/vid/avc1/1920x1080/NaAWP_CP9ix86-Wt.mp4","width":1920}],"post_id":"2120585030649164261","post_url":"https://x.com/i/status/2120585030649164261","posted_at":"2026-11-11T18:30:44+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> For anyone worried about AI killing everyone:
+>
+> It’s Probably Fine. https://t.co/w7ZPkS7USd
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/w7ZPkS7USd>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2120541825727655937/img/P_2p2ZxxKCkbEg84.jpg>)](<https://video.twimg.com/amplify_video/2120541825727655937/vid/avc1/1920x1080/NaAWP_CP9ix86-Wt.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2120541825727655937/vid/avc1/1920x1080/NaAWP_CP9ix86-Wt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2120541825727655937/img/P_2p2ZxxKCkbEg84.jpg>)
 
 ## [@gmiller · 2026-11-11T18:56:26+00:00](<https://x.com/i/status/2120591499985666534>)
 
@@ -187120,6 +187466,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HXHXrIRasAAudYM?format=jpg&amp;name=orig>)
 
+## [@ForHumanityPod · 2026-11-14T21:55:42+00:00](<https://x.com/i/status/2121723774781264321>)
+
+<!-- radar-post {"author":{"handle":"ForHumanityPod","id":"1715361604856852481","name":"John Sherman"},"kind":"repost","links":["https://t.co/tJhLiknFqz"],"media":[{"duration":691.524,"format":"video/mp4","height":1080,"id":"2121722219654975488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121722219654975488/img/6HZUdBPw0OjvgeWD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121722219654975488/vid/avc1/1920x1080/hB-V9LF5vHo5Vtrt.mp4","width":1920}],"post_id":"2121723774781264321","post_url":"https://x.com/i/status/2121723774781264321","posted_at":"2026-11-14T21:55:42+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Thrilled and honored to speak alongside @So8res and @AmbassadorRice before the @StopTheAIRace's DC March For An AI Treaty today.
+>
+> What an inspirational day. We're going to ban RSI.
+>
+> And don't believe the false frame big tech wants to put on this: We Are The Optimists. https://t.co/tJhLiknFqz
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/tJhLiknFqz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2121722219654975488/img/6HZUdBPw0OjvgeWD.jpg>)](<https://video.twimg.com/amplify_video/2121722219654975488/vid/avc1/1920x1080/hB-V9LF5vHo5Vtrt.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2121722219654975488/vid/avc1/1920x1080/hB-V9LF5vHo5Vtrt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121722219654975488/img/6HZUdBPw0OjvgeWD.jpg>)
+
 ## [@ChrisPainterYup · 2026-11-14T22:00:03+00:00](<https://x.com/i/status/2121724872196039101>)
 
 <!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","post_id":"2121724872196039101","post_url":"https://x.com/i/status/2121724872196039101","posted_at":"2026-11-14T22:00:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -187788,6 +188155,17 @@
 [![Video cover 1](<https://pbs.twimg.com/media/HXIOiIXa4AAuvh3?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2121774255415373824/vid/avc1/1920x1080/WlDjXN3YtK1P3-eo.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2121774255415373824/vid/avc1/1920x1080/WlDjXN3YtK1P3-eo.mp4>) · [Cover](<https://pbs.twimg.com/media/HXIOiIXa4AAuvh3.jpg>)
+
+## [@GarrisonLovely · 2026-11-15T06:22:18+00:00](<https://x.com/i/status/2121851263927423152>)
+
+<!-- radar-post {"author":{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"},"kind":"repost","post_id":"2121851263927423152","post_url":"https://x.com/i/status/2121851263927423152","posted_at":"2026-11-15T06:22:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121776721569403049","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I had known Susan Rice was safety pilled for a while but this is still quite something
+
+**Quote** · <https://x.com/i/status/2121776721569403049> · archived separately
+
+**Reposted by** @liron · repost time unknown
 
 ## [@shao__meng · 2026-11-15T06:27:06+00:00](<https://x.com/i/status/2121852475053359340>)
 
@@ -189501,6 +189879,25 @@
 [![Photo 4](<https://pbs.twimg.com/media/HXM72JQa8AAiwX9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXM72JQa8AAiwX9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HXM72JQa8AAiwX9?format=jpg&amp;name=orig>)
+
+## [@robertwrighter · 2026-11-15T23:48:00+00:00](<https://x.com/i/status/2122114423561044000>)
+
+<!-- radar-post {"author":{"handle":"robertwrighter","id":"111456333","name":"Robert Wright"},"kind":"repost","links":["https://t.co/bVFHV5MG7D","https://t.co/xCJqf1Ebj1","https://www.youtube.com/watch?v=uZZEfe2OmAE"],"media":[{"height":310,"id":"2122106493533032448","type":"photo","url":"https://pbs.twimg.com/media/HXM8nMqWEAAqQZH.png","width":559},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/uZZEfe2OmAE/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/uZZEfe2OmAE","width":1280}],"post_id":"2122114423561044000","post_url":"https://x.com/i/status/2122114423561044000","posted_at":"2026-11-15T23:48:00+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I like this thumbnail from my conversation with @Liron on the @DoomDebates YouTube channel. (This is a wholly unretouched photo of me actually launching a rocket. I had lunch with Elon afterwards.) https://t.co/bVFHV5MG7D Audio available on the @NonzeroPods &amp;amp; Doom Debates feeds. https://t.co/xCJqf1Ebj1
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/bVFHV5MG7D> · <https://t.co/xCJqf1Ebj1> · <https://www.youtube.com/watch?v=uZZEfe2OmAE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXM8nMqWEAAqQZH?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HXM8nMqWEAAqQZH.png>)
+
+[Original image](<https://pbs.twimg.com/media/HXM8nMqWEAAqQZH?format=png&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/uZZEfe2OmAE>) · [Cover](<https://img.youtube.com/vi/uZZEfe2OmAE/maxresdefault.jpg>)
 
 ## [@alexinexxx · 2026-11-15T23:52:17+00:00](<https://x.com/i/status/2122115500968988906>)
 
