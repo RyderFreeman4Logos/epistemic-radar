@@ -294527,6 +294527,50 @@
 
 [Original image](<https://pbs.twimg.com/media/HZwGhp6XIAA_JKh?format=png&amp;name=orig>)
 
+## [@MiaAI_lab · 2026-12-17T15:46:16+00:00](<https://x.com/i/status/2133589604024422503>)
+
+<!-- radar-post {"author":{"handle":"MiaAI_lab","id":"1550009227493752834","name":"Mia"},"kind":"repost","media":[{"height":675,"id":"2133589596575248384","type":"photo","url":"https://pbs.twimg.com/media/HZwIbxBWMAAl8fu.jpg","width":1199}],"post_id":"2133589604024422503","post_url":"https://x.com/i/status/2133589604024422503","posted_at":"2026-12-17T15:46:16+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Rejoice DGX Spark owners! 💫
+>
+> You can now run DeepSeek V4.1 Flash one ONE DGX Spark! The BEST open-weights model on only one unit, with high quality!
+>
+> How is this even possible?
+>
+> Well, the quant is not a flat 1.55-bit.&#32;
+>
+> The experts that get used the most get more bits (1.0 to 2.5 bits each). That works out to 1.55 bpw stored, and around 1.81 bpw in actual use.
+>
+> Everything else stays high precision:
+> Attention, dense and head layers kept high
+> Vision in BF16. The ~189 GB Engram memory tables are untouched in FP8.
+>
+> What you get:
+> - 1M context and KV, with up to 4 streams
+> - DSpark &amp; VISION enabled!
+>
+> Performance, prose, thinking on, non-greedy
+> - 34 tok/s single stream
+> - 49 tok/s on 2 concurrent streams
+> - 60 tok/s on 4 concurrent streams
+>
+> Prefill is remarkably good!
+> - 2000-2145 up to 128k
+> - 1750 tok/s @ 256k
+>
+> This is the BEST model you can run on one DGX Spark in terms of intelligence, and is the one I recommend!
+>
+> Link below.
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwIbxBWMAAl8fu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwIbxBWMAAl8fu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwIbxBWMAAl8fu?format=jpg&amp;name=orig>)
+
 ## [@ApolloResearch · 2026-12-17T16:00:01+00:00](<https://x.com/i/status/2133593065176609201>)
 
 <!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
