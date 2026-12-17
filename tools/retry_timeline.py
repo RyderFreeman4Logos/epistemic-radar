@@ -9,9 +9,11 @@ import tomllib
 from collections import Counter
 from contextlib import closing
 from datetime import date, datetime, timedelta
+from itertools import groupby
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from tools.replay_timeline import verified_page_bytes
 from tools.sync_corpus import START, TIMEZONE, checked_id, digest
 from tools.watch_scope import watch_starts
 
@@ -219,45 +221,104 @@ def requeue(bot, config, identity, *options):
     return "rejected"
 
 
+def empty_cycle(evidence, blobs, verified):
+    """An accumulated scan gap alone does not prove that this response looped."""
+    scan, outcome = evidence.get("scan") or {}, evidence.get("outcome") or {}
+    if not isinstance(scan, dict) or not isinstance(outcome, dict):
+        return None
+    request = outcome.get("request_cursor")
+    if not (evidence.get("provider") == "fx-twitter-v2"
+            and evidence.get("reason") == "cursor_or_coverage_gap"
+            and outcome.get("http_status") == 200
+            and isinstance(request, str) and request
+            and scan.get("next_cursor") == request and scan.get("ended") is False
+            and type(scan.get("pages")) is int and scan["pages"] > 0
+            and isinstance(scan.get("gaps"), list) and "cursor_cycle" in scan["gaps"]):
+        return None
+    sha, size = outcome.get("raw_digest"), outcome.get("raw_bytes")
+    if not isinstance(sha, str) or type(size) is not int:
+        raise ValueError("missing raw response metadata")
+    if size > 8192:
+        return None
+    if (sha, size) not in verified:
+        page = json.loads(verified_page_bytes(blobs, sha, size))
+        verified[sha, size] = (page["cursor"].get("bottom")
+                               if isinstance(page, dict) and isinstance(page.get("cursor"), dict)
+                               and page.get("code") == 200 and page.get("results") == [] else None)
+    return request if verified[sha, size] == request else None
+
+
 def repeated_history(archive, eligible):
-    """Check only already due historical gaps, using the window/attempt/page keys."""
+    """Return probe deadlines for proven loops. None defers an inconclusive check one tick."""
     if not eligible:
-        return set()
+        return {}
+    # Never hold a read transaction while checking files. Bound each history to
+    # the nine most recent attempts and stop on any page or change in scan depth.
     query = """
-        SELECT w.id FROM json_each(?) due
-        CROSS JOIN daily_windows w ON w.id=due.key AND w.attempts=due.value
-        WHERE (SELECT count(*) FROM daily_attempts a
-               WHERE a.window_id=w.id AND a.attempt BETWEEN w.attempts-2 AND w.attempts
-                 AND a.started_at>=w.utc_end AND a.finished_at IS NOT NULL AND a.pages=0
-                 AND json_extract(a.evidence,'$.provider')='fx-twitter-v2'
-                 AND json_extract(a.evidence,'$.reason')='cursor_or_coverage_gap'
-                 AND json_extract(a.evidence,'$.outcome.http_status')=200
-                 AND json_type(a.evidence,'$.outcome.request_cursor')='text'
-                 AND 'cursor_cycle' IN (SELECT value FROM json_each(a.evidence,'$.scan.gaps'))
-              )=3
-          AND EXISTS (
+        SELECT w.id, a.attempt, a.started_at, a.finished_at, a.pages, a.evidence, w.utc_end,
+          EXISTS (
               SELECT 1 FROM daily_attempts h CROSS JOIN daily_pages p
-              WHERE h.window_id=w.id AND h.attempt<w.attempts-2 AND h.started_at>=w.utc_end
+              WHERE h.window_id=w.id AND h.attempt<w.attempts AND h.started_at>=w.utc_end
                 AND p.window_id=h.window_id AND p.attempt=h.attempt AND p.page=1
                 AND json_extract(p.evidence,'$.provider')='fx-twitter-v2'
                 AND json_extract(p.evidence,'$.page.http_status')=200
                 AND json_type(p.evidence,'$.page.request_cursor')='null'
           )
+        FROM json_each(?) due
+        CROSS JOIN daily_windows w ON w.id=due.key AND w.attempts=due.value
+        CROSS JOIN daily_attempts a ON a.window_id=w.id AND a.attempt BETWEEN w.attempts-8 AND w.attempts
+        ORDER BY w.id,a.attempt DESC
     """
-    return {identity for (identity,) in ranking_rows(archive, query, eligible, "History")}
+    rows = ranking_rows(archive, query, eligible, "History")
+    held = dict.fromkeys(eligible)
+    verified = {}
+    for key, group in groupby(rows, key=lambda row: row[0]):
+        attempts = list(group)
+        if attempts[0][1] != eligible[key]:
+            continue
+        depth, tails = None, []
+        try:
+            for offset, (_, n, start, end, pages, raw, close, head) in enumerate(attempts):
+                if not head or n != eligible[key] - offset or pages or start < close or end is None:
+                    break
+                evidence = json.loads(raw) if raw else {}
+                if not isinstance(evidence, dict):
+                    break
+                cursor = empty_cycle(evidence, archive.parent / "blobs", verified)
+                if cursor is None:
+                    # A failed transport or interruption in between empty responses
+                    # does not establish forward progress. Never suppress a new error.
+                    if offset and (not evidence.get("reason") or evidence["reason"] in (
+                            "interrupted", "provider_http_failure", "timeline_transport")):
+                        continue
+                    break
+                if depth is not None and evidence["scan"]["pages"] != depth:
+                    break
+                depth = evidence["scan"]["pages"]
+                tails.append(cursor)
+                if len(tails) == 3:
+                    break
+        except (OSError, ValueError):
+            continue
+        # An overlap replay can rotate the token without moving the page boundary.
+        if len(tails) == 3:
+            held[key] = attempts[0][3] + 7 * 86400
+        elif len(tails) == 2 and tails[0] == tails[1]:
+            held[key] = attempts[0][3] + 3 * 86400
+        else:
+            del held[key]
+    return held
 
 
-def history_batch(history, repeated, today_count):
-    """Reserve the oldest eligible probe, lending unfilled slots to today's backlog."""
-    if not repeated:
-        return history
-    ordinary, probes = [], []
-    for row in sorted(history):
-        (probes if row[1] in repeated else ordinary).append(row)
-    slots = BATCH_SIZE - min(today_count, BATCH_SIZE // 2)
-    ordinary = ordinary[:slots - 1]
-    limit = 1 if today_count > BATCH_SIZE // 2 else slots - len(ordinary)
-    return ordinary + probes[:limit]
+def history_batch(history, deadlines, today_count, now):
+    """Only an otherwise unused slot may probe an old stalled tail."""
+    ordinary = [row for row in history if row[1] not in deadlines]
+    if len(ordinary) + today_count < BATCH_SIZE:
+        probe = min(((deadlines[row[1]], row) for row in history
+                     if deadlines.get(row[1]) is not None and deadlines[row[1]] <= now), default=None)
+        if probe:
+            ordinary.append(probe[1])
+    return ordinary
 
 
 def retry_batch(cycles, current, history, *, first_pages=(), stale=None):
@@ -352,7 +413,7 @@ def run(args):
         if at is not None and at <= now:
             queue = current if is_today else history
             queue.append((at, checked_id(identity), reason))
-            if not is_today and reason == "cursor_or_coverage_gap" and status == 200 and attempts >= 4:
+            if fx and not is_today and reason == "cursor_or_coverage_gap" and status == 200 and attempts >= 3:
                 eligible_gaps[identity] = attempts
             if is_today and first_page:
                 first_pages.add(identity)
@@ -368,7 +429,12 @@ def run(args):
         limit = extra_capacity(archive, now, native_budget) if stale else 0
         repairs, fresh, backfill = catchup_batch(cycles, current, stale, limit)
     else:
-        history = history_batch(history, repeated_history(archive, eligible_gaps), len(cycles) + len(current))
+        deadlines = repeated_history(archive, eligible_gaps)
+        history = history_batch(history, deadlines, len(cycles) + len(current), now)
+        if deadlines:
+            print(f"Radar closed Fx tails: verified={sum(t is not None for t in deadlines.values())} "
+                  f"unverified={sum(t is None for t in deadlines.values())} "
+                  f"probe={sum(key in deadlines for _, key, _ in history)}")
         repairs, fresh, backfill = retry_batch(cycles, current, history, first_pages=first_pages, stale=stale)
     for identity in repairs:
         outcome = "preview" if args.dry_run else requeue(

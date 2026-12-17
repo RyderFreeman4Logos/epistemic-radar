@@ -69,16 +69,25 @@ The journal fields `selected_today` and `selected_history` count selected
 windows, including repairs. The results field records whether the collector
 accepted them. A successful page fetch needs its own receipt.
 
-For earlier dates, the timer checks for a verified post-close Fx first page
-followed by three consecutive post-close HTTP 200 cursor cycles with zero
-new pages on the last three attempts. It reserves one slot for the oldest
-eligible window in this group. Other historical retries get the remaining
-history slots. When more than four current-day retries are due, the timer
-lends unused slots to today. Otherwise it can fill them with further
-cycle retries. Each optional ranking query has a one-second lock wait and a
-two-second SQLite progress deadline. On contention or interruption the timer
-discards partial rankings for that queue and uses its normal retry order.
-Eligibility and cooldown checks are always required.
+For closed Fx dates with a verified post-close homepage, the timer checks
+up to nine recent attempts before requeueing an exhausted HTTP 200 cursor
+gap. A stalled response must have zero saved pages and a matching request
+and scan cursor. The timer also verifies the retained response size and
+SHA-256, an empty result list, and the same bottom cursor. Only small
+responses up to 8 KiB qualify. It stops looking back when pages or scan
+depth change. An intervening interruption or transient failure cannot prove
+progress. A new failure still follows its own retry policy.
+
+Two such responses for the same cursor delay the next probe for three days
+from the latest failure. Three at the same depth delay it for seven days,
+even if an overlap replay rotates the token. After that, at most one probe
+can use a spare slot in a normal batch, oldest deadline first. A busy
+evidence query or unreadable supporting blob defers the affected candidate
+until the next check. Queries have a one-second lock wait and two-second
+progress deadline. The journal reports verified holds, inconclusive checks
+and selected probes separately. Nothing resets a closed cursor, removes
+history or marks a gap complete. Current-day repairs and closed dates
+missing a verified head keep their normal eligibility.
 
 The timer runs every five minutes with `--adaptive`. The quarter-hour run
 keeps the full mixed batch above. Between quarter hours, only overdue Fx
