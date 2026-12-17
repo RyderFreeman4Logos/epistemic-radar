@@ -4088,6 +4088,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/1601057056521330689/vid/1280x720/5AnvzYoCiTp79jD0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1601057056521330689/img/z4XhDEQcAmpKZgNQ.jpg>)
 
+## [@robbensinger · 2022-12-14T00:44:06+00:00](<https://x.com/i/status/1602826730036568065>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"1602826730036568065","post_url":"https://x.com/i/status/1602826730036568065","posted_at":"2022-12-14T00:44:06+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Thread for examples of alignment research MIRI has said relatively positive stuff about:
+>
+> ("Relatively" because our overall view of the field is that not much progress has been made, and it's not clear how we can change that going forward. But there's still better vs. worse.)
+
+**Reposted by** @balesni · repost time unknown
+
 ## [@ggreenwald · 2022-12-16T22:10:30+00:00](<https://x.com/i/status/1603875242308427789>)
 
 <!-- radar-post {"author":{"handle":"ggreenwald","id":"16076032","name":"Glenn Greenwald"},"kind":"repost","post_id":"1603875242308427789","post_url":"https://x.com/i/status/1603875242308427789","posted_at":"2022-12-16T22:10:30+00:00","repost_time":null,"reposted_by":[{"handle":"frankoz0311","id":"2323865516","name":"Frank Wu"}]} -->
@@ -4109,6 +4120,23 @@
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
 **Links** · <https://ngocn2.org/article/2022-12-19-white-paper-movement-arrested-those-young/> · <https://t.co/7GWNhy1xmS>
+
+## [@JacquesThibs · 2022-12-20T01:56:35+00:00](<https://x.com/i/status/1605019297532694528>)
+
+<!-- radar-post {"author":{"handle":"JacquesThibs","id":"14730936","name":"Jacques"},"kind":"repost","links":["https://t.co/JPambc0cuD"],"media":[{"duration":12.341,"format":"video/mp4","height":1028,"id":"1605019101000335360","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1605019101000335360/pu/img/VewqxPKQosMeGFam.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1605019101000335360/pu/vid/1344x720/wuI8DkdQw-kIeYW0.mp4","width":1920}],"post_id":"1605019297532694528","post_url":"https://x.com/i/status/1605019297532694528","posted_at":"2022-12-20T01:56:35+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Here's @ESYudkowsky and some guy who finally gets the core of ai alignment: https://t.co/JPambc0cuD
+
+**Reposted by** @balesni · repost time unknown
+
+**Links** · <https://t.co/JPambc0cuD>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1605019101000335360/pu/img/VewqxPKQosMeGFam.jpg>)](<https://video.twimg.com/ext_tw_video/1605019101000335360/pu/vid/1344x720/wuI8DkdQw-kIeYW0.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1605019101000335360/pu/vid/1344x720/wuI8DkdQw-kIeYW0.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1605019101000335360/pu/img/VewqxPKQosMeGFam.jpg>)
 
 ## [@genderandlabor · 2022-12-20T07:51:58+00:00](<https://x.com/i/status/1605108736715935744>)
 
@@ -4165,6 +4193,55 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1608485596082884608/pu/img/jY22-GJDARvRPNjr.jpg>)](<https://video.twimg.com/ext_tw_video/1608485596082884608/pu/vid/1908x1080/ygNann9vx1wroVxE.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/1608485596082884608/pu/vid/1908x1080/ygNann9vx1wroVxE.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1608485596082884608/pu/img/jY22-GJDARvRPNjr.jpg>)
+
+## [@labenz · 2023-01-07T14:49:09+00:00](<https://x.com/i/status/1611736703219245056>)
+
+<!-- radar-post {"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"repost","post_id":"1611736703219245056","post_url":"https://x.com/i/status/1611736703219245056","posted_at":"2023-01-07T14:49:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"labenz","id":"19636275","name":"Nathan Labenz"},"kind":"reply","links":["https://t.co/L0co1SZIHb"],"media":[{"height":299,"id":"1611736260564975617","type":"photo","url":"https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt.png","width":627}],"post_id":"1611736453511356416","post_url":"https://x.com/i/status/1611736453511356416","posted_at":"2023-01-07T14:48:09+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1611735974844764165"},"reply_to":"https://x.com/i/status/1611736453511356416","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> My biggest recommendation to everyone - including those who've been in AI for years, is to *spend some real time with ChatGPT*
+>
+> The intuitions, conclusions, and projections you'd have formed by using LLMs as recently as 13 months ago (pre-Instruct release) are totally obsolete!
+
+**Reply to** · <https://x.com/i/status/1611736453511356416>
+
+**Reposted by** @balesni · repost time unknown
+
+### [@labenz · 2023-01-07T14:48:09+00:00](<https://x.com/i/status/1611736453511356416>) · Reply context for [@labenz](<https://x.com/i/status/1611736703219245056>)
+
+<!-- radar-text reply_post.text -->
+> This is not a one-off either.  Later in the interview Gary says:
+>
+> "it’s easy to trip GPT up with things like you say, 'this cow died. When will it be alive again?'"&#32;&#32;
+>
+> I don't know where he's getting this, but I tried it, fully expecting an acceptable answer, and I got one. https://t.co/L0co1SZIHb
+
+**Reply to** · <https://x.com/i/status/1611735974844764165> · link only
+
+**Links** · <https://t.co/L0co1SZIHb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt.png>)
+
+[Original image](<https://pbs.twimg.com/media/Fl4JlvKXgAE2mMt?format=png&amp;name=orig>)
+
+## [@Ukraine · 2023-01-14T19:49:18+00:00](<https://x.com/i/status/1614348954472448000>)
+
+<!-- radar-post {"author":{"handle":"Ukraine","id":"732521058507620356","name":"Ukraine / Україна"},"kind":"repost","links":["https://t.co/6kCBeR7AtI"],"media":[{"height":720,"id":"1614348948394631170","type":"photo","url":"https://pbs.twimg.com/media/FmdR0LyWYAIRWNZ.jpg","width":1280}],"post_id":"1614348954472448000","post_url":"https://x.com/i/status/1614348954472448000","posted_at":"2023-01-14T19:49:18+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Russian terrorism must be defeated. https://t.co/6kCBeR7AtI
+
+**Reposted by** @balesni · repost time unknown
+
+**Links** · <https://t.co/6kCBeR7AtI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FmdR0LyWYAIRWNZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FmdR0LyWYAIRWNZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FmdR0LyWYAIRWNZ?format=jpg&amp;name=orig>)
 
 ## [@davidericstan · 2023-01-18T10:04:47+00:00](<https://x.com/i/status/1615651408857993218>)
 
@@ -4452,6 +4529,15 @@
 > 在击落了一枚来自中国的高空气球后，华盛顿日前又披露了更多细节以证实此前的间谍指控。美国方面称，这枚气球是中国大规模全球监控计划的一个组成部分，而北京则反唇相讥称美国在发动“信息战”。德语媒体继续关注这一话题。
 
 **Links** · <https://p.dw.com/p/4NL1P> · <https://t.co/TyeyowZDaN>
+
+## [@AsaCoopStick · 2023-02-10T19:25:07+00:00](<https://x.com/i/status/1624127338702323713>)
+
+<!-- radar-post {"author":{"handle":"AsaCoopStick","id":"946056863048699905","name":"Asa Cooper Stickland"},"kind":"repost","post_id":"1624127338702323713","post_url":"https://x.com/i/status/1624127338702323713","posted_at":"2023-02-10T19:25:07+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> I'm kind of late to mention this but I'm doing the SERI MATS program in Berkeley atm (with @OwainEvans_UK @balesni + a bunch of other cool people) working on evaluating large language models for dangerous capabilities. If you're in the area, feel free to reach out!
+
+**Reposted by** @balesni · repost time unknown
 
 ## [@royalsociety · 2023-02-13T12:10:05+00:00](<https://x.com/i/status/1625105026333933568>)
 
@@ -5162,6 +5248,15 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1638952518138093568/pu/img/DJki0HxpJPac-NAV.jpg>)](<https://video.twimg.com/ext_tw_video/1638952518138093568/pu/vid/720x724/49Sl4yyZmIEGRZvZ.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/1638952518138093568/pu/vid/720x724/49Sl4yyZmIEGRZvZ.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1638952518138093568/pu/img/DJki0HxpJPac-NAV.jpg>)
+
+## [@ben_levinstein · 2023-03-23T19:19:47+00:00](<https://x.com/i/status/1638983900218130433>)
+
+<!-- radar-post {"author":{"handle":"ben_levinstein","id":"1340337260793880577","name":"Ben Levinstein"},"kind":"repost","post_id":"1638983900218130433","post_url":"https://x.com/i/status/1638983900218130433","posted_at":"2023-03-23T19:19:47+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> So weird people think GPT-4 is *actually intelligent* just because it's good at coding, common sense, math, writing, image manipulation, Fermi estimation, art history, biology, social reasoning, creative tasks, game playing, and stuff like that. Just a parlor trick, really.
+
+**Reposted by** @balesni · repost time unknown
 
 ## [@JeffLadish · 2023-03-23T20:26:28+00:00](<https://x.com/i/status/1639000684002680833>)
 
