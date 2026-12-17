@@ -294407,6 +294407,33 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg>)
 
+## [@WildKratts722 · 2026-12-17T17:27:02+00:00](<https://x.com/i/status/2133614962010366306>)
+
+<!-- radar-post {"author":{"handle":"WildKratts722","id":"1939363804917137408","name":"Shi Minglei"},"kind":"repost","media":[{"height":902,"id":"2133614955828060160","type":"photo","url":"https://pbs.twimg.com/media/HZwff3mXoAAwSds.jpg","width":1244}],"post_id":"2133614962010366306","post_url":"https://x.com/i/status/2133614962010366306","posted_at":"2026-12-17T17:27:02+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
+
+<!-- radar-text text -->
+> 【突发：杭州访民李青庇护申请今日被拒，现面临被遣返的风险】
+>
+> 李青目前被关押在宾夕法尼亚州的莫沙农谷处理中心（Moshannon Valley Processing Center）。
+>
+> 李青原是杭州雅马哈工人，因接触有害粉尘患严重职业病自2008年起维权。2012年遭暴徒持刀行凶致手臂粉碎性骨折，多次被拘禁判刑。
+>
+> 她的丈夫戴国军同样是访民，2013年在北京上访遭警察殴打致重伤；2014年离奇“溺亡”于浅水河，遗体在未获家属同意下被强行火化。
+>
+> 由于持续上访和参与维权声援，李青多次遭到地方政府维稳人员的拦截、非法拘禁（如被关押在“黑监狱”）、行政拘留甚至刑事拘留（常被涉及“寻衅滋事”等罪名）。这些经历也常被海外人权组织作为中国基层维权者处境的案例加以记录和报道。
+>
+> 2023年李青抵美后持续在中使馆外抗议。2026年9月她在谢锋官邸外抗议时被捕（否认袭警）；法官释放后，2026年10月13日，李青按规定前往纽约曼哈顿的美国移民及海关执法局（ICE）例行报到时被当场拘留，随后被转押至宾夕法尼亚州的莫沙农谷处理中心（Moshannon Valley Processing Center）羁押至今。
+>
+> 依据《联合国禁止酷刑公约》（CAT）第3条“不推回原则”，面临酷刑风险者不应遣返，李青一旦被遣返，生命安全堪忧。
+
+**Reposted by** @wanghandd · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwff3mXoAAwSds?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwff3mXoAAwSds.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwff3mXoAAwSds?format=jpg&amp;name=orig>)
+
 ## [@jareddk · 2026-12-17T17:36:21+00:00](<https://x.com/i/status/2133617308648251404>)
 
 <!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","link_card":{"title":"Introducing Claude Conjectures","url":"https://anthropic.com/conjectures"},"links":["https://anthropic.com/conjectures","https://t.co/FZnf3gPGIy"],"post_id":"2133617308648251404","post_url":"https://x.com/i/status/2133617308648251404","posted_at":"2026-12-17T17:36:21+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
