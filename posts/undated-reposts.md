@@ -288154,6 +288154,19 @@
 
 **Reposted by** @damnang2 · repost time unknown
 
+## [@ekryski · 2026-12-17T02:15:19+00:00](<https://x.com/i/status/2133385520512458841>)
+
+<!-- radar-post {"author":{"handle":"ekryski","id":"258956663","name":"Eric Kryski"},"kind":"repost","post_id":"2133385520512458841","post_url":"https://x.com/i/status/2133385520512458841","posted_at":"2026-12-17T02:15:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132856801871667201","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+
+<!-- radar-text text -->
+> Have now independently verified that @spiritbuun's Qwen4 quant is the best one out there right now. Better than EXLR8, plain EXL3, GGUF, some of the GGUF variants and our own AURA quant @waffuruai.
+>
+> I have a few more ablations running to see if we can improve on it but so far Buun's KFC is #1. 🏆 👏
+
+**Quote** · <https://x.com/i/status/2132856801871667201> · archived separately
+
+**Reposted by** @spiritbuun · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
