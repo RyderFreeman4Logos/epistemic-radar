@@ -294223,6 +294223,22 @@
 
 **Links** · <https://t.co/54yVJruezC> · <https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy>
 
+## [@AndyMasley · 2026-12-17T14:39:47+00:00](<https://x.com/i/status/2133572873629442391>)
+
+<!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2133572873629442391","post_url":"https://x.com/i/status/2133572873629442391","posted_at":"2026-12-17T14:39:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"eigen_paul","id":"1827664240431259649","name":"eigenpaul"},"kind":"original","post_id":"2133365764451152028","post_url":"https://x.com/i/status/2133365764451152028","posted_at":"2026-12-17T00:56:48+00:00"},"quotes":"https://x.com/i/status/2133365764451152028","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> "The main thing about the steam engines is all the water"
+
+**Quote** · <https://x.com/i/status/2133365764451152028>
+
+**Reposted by** @john__allard · repost time unknown
+
+### [@eigen_paul · 2026-12-17T00:56:48+00:00](<https://x.com/i/status/2133365764451152028>) · Quoted by [@AndyMasley](<https://x.com/i/status/2133572873629442391>)
+
+<!-- radar-text quote_post.text -->
+> imagine reading steam engine twitter all week in 1780 and then walking through the village and everyone is just milking cows like nothing is happening
+
 ## [@FakePsyho · 2026-12-17T15:16:11+00:00](<https://x.com/i/status/2133582032429002943>)
 
 <!-- radar-post {"author":{"handle":"FakePsyho","id":"593047872","name":"Psyho"},"kind":"repost","media":[{"height":732,"id":"2133579247440551937","type":"photo","url":"https://pbs.twimg.com/media/HZv_BXfW4AEIbFj.png","width":1057}],"post_id":"2133582032429002943","post_url":"https://x.com/i/status/2133582032429002943","posted_at":"2026-12-17T15:16:11+00:00","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
