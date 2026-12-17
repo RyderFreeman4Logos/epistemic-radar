@@ -5605,6 +5605,30 @@
 
 [Original image](<https://pbs.twimg.com/media/Fsj4aB_XgAI-Ayi?format=jpg&amp;name=orig>)
 
+## [@laurolangosco · 2023-04-01T12:50:08+00:00](<https://x.com/i/status/1642147334984196097>)
+
+<!-- radar-post {"author":{"handle":"laurolangosco","id":"4546891097","name":"Lauro"},"kind":"repost","post_id":"1642147334984196097","post_url":"https://x.com/i/status/1642147334984196097","posted_at":"2023-04-01T12:50:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AravSrinivas","id":"759894532649545732","name":"Aravind Srinivas"},"kind":"original","links":["https://t.co/2tg1MEKNlI"],"media":[{"height":536,"id":"1642054622427893760","type":"photo","url":"https://pbs.twimg.com/media/Fsm_-qeaUAAEqcG.jpg","width":1440}],"post_id":"1642054650559107072","post_url":"https://x.com/i/status/1642054650559107072","posted_at":"2023-04-01T06:41:51+00:00"},"quotes":"https://x.com/i/status/1642054650559107072","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> If this doesn't convince you we need a moratorium I don't know what will
+
+**Quote** · <https://x.com/i/status/1642054650559107072>
+
+**Reposted by** @balesni · repost time unknown
+
+### [@AravSrinivas · 2023-04-01T06:41:51+00:00](<https://x.com/i/status/1642054650559107072>) · Quoted by [@laurolangosco](<https://x.com/i/status/1642147334984196097>)
+
+<!-- radar-text quote_post.text -->
+> Italy banning chatGPT makes sense now. https://t.co/2tg1MEKNlI
+
+**Links** · <https://t.co/2tg1MEKNlI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Fsm_-qeaUAAEqcG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Fsm_-qeaUAAEqcG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Fsm_-qeaUAAEqcG?format=jpg&amp;name=orig>)
+
 ## [@nntaleb · 2023-04-02T16:57:21+00:00](<https://x.com/i/status/1642571936642334721>)
 
 <!-- radar-post {"author":{"handle":"nntaleb","id":"381289719","name":"Nassim Nicholas Taleb"},"kind":"repost","post_id":"1642571936642334721","post_url":"https://x.com/i/status/1642571936642334721","posted_at":"2023-04-02T16:57:21+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -5626,6 +5650,23 @@
 > More details:
 
 **Reposted by** @leopoldasch · repost time unknown
+
+## [@elonmusk · 2023-04-04T23:15:03+00:00](<https://x.com/i/status/1643391764064256000>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","links":["https://t.co/Vmg4yJm22Y"],"media":[{"height":334,"id":"1643391761358921728","type":"photo","url":"https://pbs.twimg.com/media/Fs6AGZKaIAABI3d.jpg","width":511}],"post_id":"1643391764064256000","post_url":"https://x.com/i/status/1643391764064256000","posted_at":"2023-04-04T23:15:03+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Summary of argument against AI safety https://t.co/Vmg4yJm22Y
+
+**Reposted by** @balesni · repost time unknown
+
+**Links** · <https://t.co/Vmg4yJm22Y>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Fs6AGZKaIAABI3d?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/Fs6AGZKaIAABI3d.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/Fs6AGZKaIAABI3d?format=jpg&amp;name=orig>)
 
 ## [@RajaXg · 2023-04-05T02:32:14+00:00](<https://x.com/i/status/1643441386459652097>)
 
@@ -5908,6 +5949,17 @@
 > Forward gradient learning computes a noisy directional gradient and is a biologically plausible alternative to backprop for learning deep neural networks. However, the standard forward gradient...
 
 **Links** · <https://arxiv.org/abs/2210.03310> · <https://t.co/8MgcRVbRkO> · <https://t.co/P9KVcZvSBu>
+
+## [@edavidds · 2023-05-05T20:45:23+00:00](<https://x.com/i/status/1654588119340183553>)
+
+<!-- radar-post {"author":{"handle":"edavidds","id":"3225961429","name":"Eric Schmidt 🇺🇦"},"kind":"repost","post_id":"1654588119340183553","post_url":"https://x.com/i/status/1654588119340183553","posted_at":"2023-05-05T20:45:23+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> The mood I hate the most is this idea that AI safetyists are merely techno-pessimists. No. You’re pattern-matching wrong. You’re thinking about this based on vibes. Look closer. The people who spearheaded this are lifelong techno-optimists, and often libertarian.
+>
+> Wise up, fast!
+
+**Reposted by** @balesni · repost time unknown
 
 ## [@hamandcheese · 2023-05-08T19:59:54+00:00](<https://x.com/i/status/1655663839503941633>)
 
@@ -7622,6 +7674,33 @@
 
 **Links** · <https://t.co/hMlhzBMbdL> · <https://www.techtransparencyproject.org/articles/under-antitrust-pressure-amazon-taps-bork-legacy>
 
+## [@tomekkorbak · 2023-09-04T13:26:58+00:00](<https://x.com/i/status/1698689110943170694>)
+
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","post_id":"1698689110943170694","post_url":"https://x.com/i/status/1698689110943170694","posted_at":"2023-09-04T13:26:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"original","links":["https://t.co/X3VLimRkqx"],"media":[{"height":642,"id":"1698683182554685440","type":"photo","url":"https://pbs.twimg.com/media/F5LvWsIaIAADIKZ.jpg","width":1037}],"post_id":"1698683186090537015","post_url":"https://x.com/i/status/1698683186090537015","posted_at":"2023-09-04T13:03:26+00:00"},"quotes":"https://x.com/i/status/1698683186090537015","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> Pretraining data contain lots of information about human weaknesses, reward model implementations and red-teaming procedures. Can LMs generalise to using this knowledge to reward-hack or cheat on evals? In the paper we show that some LMs seem to have a similar capabilities.
+
+**Quote** · <https://x.com/i/status/1698683186090537015>
+
+**Reposted by** @balesni · repost time unknown
+
+### [@OwainEvans_UK · 2023-09-04T13:03:26+00:00](<https://x.com/i/status/1698683186090537015>) · Quoted by [@tomekkorbak](<https://x.com/i/status/1698689110943170694>)
+
+<!-- radar-text quote_post.text -->
+> Could a language model become aware it's a language model (spontaneously)?
+> Could it be aware it’s deployed publicly vs in training?
+>
+> Our new paper defines situational awareness for LLMs &amp;amp; shows that “out-of-context” reasoning improves with model size. https://t.co/X3VLimRkqx
+
+**Links** · <https://t.co/X3VLimRkqx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/F5LvWsIaIAADIKZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F5LvWsIaIAADIKZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F5LvWsIaIAADIKZ?format=jpg&amp;name=orig>)
+
 ## [@KPMithrandir · 2023-09-06T01:30:47+00:00](<https://x.com/i/status/1699233652985471084>)
 
 <!-- radar-post {"author":{"handle":"KPMithrandir","id":"1674786849859194881","name":"Random Guy"},"kind":"repost","post_id":"1699233652985471084","post_url":"https://x.com/i/status/1699233652985471084","posted_at":"2023-09-06T01:30:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1699217145404764629","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
@@ -7700,6 +7779,42 @@
 [![Photo 3](<https://pbs.twimg.com/media/F5qpgixWoAAVXk0?format=png&amp;name=small>)](<https://pbs.twimg.com/media/F5qpgixWoAAVXk0.png>)
 
 [Original image](<https://pbs.twimg.com/media/F5qpgixWoAAVXk0?format=png&amp;name=orig>)
+
+## [@IAPonomarenko · 2023-09-14T10:42:17+00:00](<https://x.com/i/status/1702271544150340013>)
+
+<!-- radar-post {"author":{"handle":"IAPonomarenko","id":"262219168","name":"Illia Ponomarenko 🇺🇦"},"kind":"repost","post_id":"1702271544150340013","post_url":"https://x.com/i/status/1702271544150340013","posted_at":"2023-09-14T10:42:17+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> So you’re telling me Ukraine has destroyed a submarine, a landing ship, and an missile defense system in occupied Crimea within the last 48 hours, and almighty Putin again did not commit a global nuclear holocaust over Ukraine defending itself?
+> WEIRD.
+
+**Reposted by** @balesni · repost time unknown
+
+## [@tegmark · 2023-09-14T17:36:25+00:00](<https://x.com/i/status/1702375763431870691>)
+
+<!-- radar-post {"author":{"handle":"tegmark","id":"2530947115","name":"Max Tegmark"},"kind":"repost","post_id":"1702375763431870691","post_url":"https://x.com/i/status/1702375763431870691","posted_at":"2023-09-14T17:36:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EU_Commission","id":"157981564","name":"European Commission"},"kind":"original","links":["https://t.co/t7UA9rgN1H"],"media":[{"alt_text":"President von der Leyen addressing the European Parliament and standing in the hemicycle. ","height":800,"id":"1701872327376465920","type":"photo","url":"https://pbs.twimg.com/media/F55D3WZXcAANEyi.jpg","width":1200}],"post_id":"1702295053668946148","post_url":"https://x.com/i/status/1702295053668946148","posted_at":"2023-09-14T12:15:42+00:00"},"quotes":"https://x.com/i/status/1702295053668946148","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+
+<!-- radar-text text -->
+> It would have been sooooo shocking to read this just 6 months ago - it’s wild how fast things are changing!
+
+**Quote** · <https://x.com/i/status/1702295053668946148>
+
+**Reposted by** @balesni · repost time unknown
+
+### [@EU_Commission · 2023-09-14T12:15:42+00:00](<https://x.com/i/status/1702295053668946148>) · Quoted by [@tegmark](<https://x.com/i/status/1702375763431870691>)
+
+<!-- radar-text quote_post.text -->
+> Mitigating the risk of extinction from AI should be a global priority.&#32;
+>
+> And Europe should lead the way, building a new global AI framework built on three pillars: guardrails, governance and guiding innovation ↓ https://t.co/t7UA9rgN1H
+
+**Links** · <https://t.co/t7UA9rgN1H>
+
+**Media**
+
+[![President von der Leyen addressing the European Parliament and standing in the hemicycle.](<https://pbs.twimg.com/media/F55D3WZXcAANEyi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F55D3WZXcAANEyi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F55D3WZXcAANEyi?format=jpg&amp;name=orig>)
 
 ## [@jordanteague · 2023-09-18T17:59:30+00:00](<https://x.com/i/status/1703831125850800284>)
 
@@ -13361,10 +13476,12 @@
 
 ## [@camrobjones · 2024-05-15T15:29:34+00:00](<https://x.com/i/status/1790766481438912797>)
 
-<!-- radar-post {"author":{"handle":"camrobjones","id":"917856030","name":"Cameron Jones"},"kind":"repost","post_id":"1790766481438912797","post_url":"https://x.com/i/status/1790766481438912797","posted_at":"2024-05-15T15:29:34+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+<!-- radar-post {"author":{"handle":"camrobjones","id":"917856030","name":"Cameron Jones"},"kind":"repost","post_id":"1790766481438912797","post_url":"https://x.com/i/status/1790766481438912797","posted_at":"2024-05-15T15:29:34+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/1790766479446614031","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > Reasonable people will disagree about what constitutes passing the TT. I think the more urgent implication of these findings is that people cannot reliably determine whether current AI models are human after a 5 minute conversation dedicated to figuring this out.
+
+**Reply to** · <https://x.com/i/status/1790766479446614031> · link only
 
 **Reposted by** @balesni · repost time unknown
 
@@ -15175,18 +15292,272 @@
 
 ## [@Mylovanov · 2024-07-17T21:02:58+00:00](<https://x.com/i/status/1813680818117832901>)
 
-<!-- radar-post {"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"repost","links":["https://t.co/XSX1RM7G73","https://x.com/Mylovanov/status/1681923726130987008"],"post_id":"1813680818117832901","post_url":"https://x.com/i/status/1813680818117832901","posted_at":"2024-07-17T21:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","post_id":"1681923726130987008","post_url":"https://x.com/i/status/1681923726130987008","posted_at":"2023-07-20T07:07:19+00:00"},"quotes":"https://x.com/i/status/1681923726130987008","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+<!-- radar-post {"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"repost","links":["https://t.co/XSX1RM7G73","https://x.com/Mylovanov/status/1681923726130987008"],"post_id":"1813680818117832901","post_url":"https://x.com/i/status/1813680818117832901","posted_at":"2024-07-17T21:02:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","post_id":"1681923726130987008","post_url":"https://x.com/i/status/1681923726130987008","posted_at":"2023-07-20T07:07:19+00:00"},"quotes":"https://x.com/i/status/1681923726130987008","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/Yn1vhdEAFw","https://x.com/Mylovanov/status/1681338933408325632"],"post_id":"1813680815731040675","post_url":"https://x.com/i/status/1813680815731040675","posted_at":"2024-07-17T21:02:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","post_id":"1681338933408325632","post_url":"https://x.com/i/status/1681338933408325632","posted_at":"2023-07-18T16:23:34+00:00"},"quotes":"https://x.com/i/status/1681338933408325632","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/s4lNPajz0v","https://x.com/Mylovanov/status/1742290564857368834"],"post_id":"1813680812984000594","post_url":"https://x.com/i/status/1813680812984000594","posted_at":"2024-07-17T21:02:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","links":["https://t.co/zdU0S90Yps"],"media":[{"height":720,"id":"1742286180341723137","type":"photo","url":"https://pbs.twimg.com/media/GC3YDMxXMAEB3qr.jpg","width":1280}],"post_id":"1742290564857368834","post_url":"https://x.com/i/status/1742290564857368834","posted_at":"2024-01-02T21:03:35+00:00"},"quotes":"https://x.com/i/status/1742290564857368834","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/0s45pLEK9z","https://x.com/Mylovanov/status/1797729862905684143"],"post_id":"1813680810689773761","post_url":"https://x.com/i/status/1813680810689773761","posted_at":"2024-07-17T21:02:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","links":["https://t.co/z4d2WgDUGI"],"media":[{"height":720,"id":"1797720539584237568","type":"photo","url":"https://pbs.twimg.com/media/GPLJTldXkAAj_BZ.jpg","width":1280}],"post_id":"1797729862905684143","post_url":"https://x.com/i/status/1797729862905684143","posted_at":"2024-06-03T20:39:34+00:00"},"quotes":"https://x.com/i/status/1797729862905684143","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/nO5IhC8xOk","https://x.com/Mylovanov/status/1654832907855228934"],"post_id":"1813680807514398804","post_url":"https://x.com/i/status/1813680807514398804","posted_at":"2024-07-17T21:02:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","links":["https://t.co/ZjShXTBKeW"],"media":[{"duration":15.394,"format":"video/mp4","height":640,"id":"1654778340685824001","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1654778340685824001/pu/img/1iBEZYgklcRainx9.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1654778340685824001/pu/vid/320x640/4EkuGgl9iTLb6t76.mp4","width":320}],"post_id":"1654832907855228934","post_url":"https://x.com/i/status/1654832907855228934","posted_at":"2023-05-06T12:58:05+00:00"},"quotes":"https://x.com/i/status/1654832907855228934","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/Wpdb7kkk7R","https://x.com/Mylovanov/status/1790112332024090697"],"post_id":"1813680805266313720","post_url":"https://x.com/i/status/1813680805266313720","posted_at":"2024-07-17T21:02:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"quote","post_id":"1790112332024090697","post_url":"https://x.com/i/status/1790112332024090697","posted_at":"2024-05-13T20:10:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ZelenskyyUa","id":"1120633726478823425","name":"Volodymyr Zelenskyy / Володимир Зеленський"},"kind":"original","media":[{"duration":272.48,"format":"video/mp4","height":1080,"id":"1790079170120167424","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/1790079170120167424/pu/img/TqnqT4YNbrYXkhtA.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/1790079170120167424/pu/vid/avc1/1280x720/Nfvegu5651nsVz8w.mp4","width":1920}],"post_id":"1790079700452176265","post_url":"https://x.com/i/status/1790079700452176265","posted_at":"2024-05-13T18:00:33+00:00"},"quotes":"https://x.com/i/status/1790079700452176265"},"quotes":"https://x.com/i/status/1790112332024090697","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/oJpcgyixyo","https://x.com/Mylovanov/status/1790861522710802704"],"post_id":"1813680802632466444","post_url":"https://x.com/i/status/1813680802632466444","posted_at":"2024-07-17T21:02:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","links":["https://t.co/aO0hV1XcKE"],"media":[{"height":1280,"id":"1790861402468491264","type":"photo","url":"https://pbs.twimg.com/media/GNpq9QgXoAAc6ol.jpg","width":960},{"height":1280,"id":"1790861402468421632","type":"photo","url":"https://pbs.twimg.com/media/GNpq9QgWkAA2z9m.jpg","width":960}],"post_id":"1790861522710802704","post_url":"https://x.com/i/status/1790861522710802704","posted_at":"2024-05-15T21:47:14+00:00"},"quotes":"https://x.com/i/status/1790861522710802704","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","links":["https://t.co/26ZmGqvetb","https://x.com/Mylovanov/status/1710206658670891364"],"post_id":"1813680799209930922","post_url":"https://x.com/i/status/1813680799209930922","posted_at":"2024-07-17T21:02:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","links":["https://t.co/rG0rT8Vk6E"],"media":[{"height":1421,"id":"1710206652308144128","type":"photo","url":"https://pbs.twimg.com/media/F7vf46NWQAAGu1p.jpg","width":1290},{"height":1278,"id":"1710206652455006208","type":"photo","url":"https://pbs.twimg.com/media/F7vf46wXMAAuev4.jpg","width":1278}],"post_id":"1710206658670891364","post_url":"https://x.com/i/status/1710206658670891364","posted_at":"2023-10-06T08:13:36+00:00"},"quotes":"https://x.com/i/status/1710206658670891364","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"reply","post_id":"1813680796944986152","post_url":"https://x.com/i/status/1813680796944986152","posted_at":"2024-07-17T21:02:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Mylovanov","id":"743683514","name":"Tymofiy Mylovanov"},"kind":"original","link_card":{"title":"Russia’s retreat from Crimea makes a mockery of the West's escalation fears","url":"https://www.atlanticcouncil.org/blogs/ukrainealert/russias-retreat-from-crimea-makes-a-mockery-of-the-wests-escalation-fears/"},"links":["https://t.co/ALyM9Bk1By","https://www.atlanticcouncil.org/blogs/ukrainealert/russias-retreat-from-crimea-makes-a-mockery-of-the-wests-escalation-fears/"],"post_id":"1813680794558427462","post_url":"https://x.com/i/status/1813680794558427462","posted_at":"2024-07-17T21:02:52+00:00"},"reply_to":"https://x.com/i/status/1813680794558427462"},"reply_to":"https://x.com/i/status/1813680796944986152"},"reply_to":"https://x.com/i/status/1813680799209930922"},"reply_to":"https://x.com/i/status/1813680802632466444"},"reply_to":"https://x.com/i/status/1813680805266313720"},"reply_to":"https://x.com/i/status/1813680807514398804"},"reply_to":"https://x.com/i/status/1813680810689773761"},"reply_to":"https://x.com/i/status/1813680812984000594"},"reply_to":"https://x.com/i/status/1813680815731040675","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > A year ago, Russia pulled out of the grain deal and threatened to attack any ship carrying Ukrainian grain. Today, its ships are hiding from Ukrainian armed forces, and shipping routes are almost back to normal. 10/
 >
 > https://t.co/XSX1RM7G73
 
+**Reply to** · <https://x.com/i/status/1813680815731040675>
+
 **Quote** · <https://x.com/i/status/1681923726130987008>
 
 **Reposted by** @balesni · repost time unknown
 
 **Links** · <https://t.co/XSX1RM7G73> · <https://x.com/Mylovanov/status/1681923726130987008>
+
+### [@Mylovanov · 2024-07-17T21:02:57+00:00](<https://x.com/i/status/1813680815731040675>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680818117832901>)
+
+<!-- radar-text reply_post.text -->
+> Ukraine has been methodically, continuously, and systematically pressuring the entire peninsula since nearly the start of the Russian invasion. 9/
+>
+> https://t.co/Yn1vhdEAFw
+
+**Reply to** · <https://x.com/i/status/1813680812984000594>
+
+**Quote** · <https://x.com/i/status/1681338933408325632>
+
+**Links** · <https://t.co/Yn1vhdEAFw> · <https://x.com/Mylovanov/status/1681338933408325632>
+
+#### [@Mylovanov · 2024-07-17T21:02:57+00:00](<https://x.com/i/status/1813680812984000594>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680815731040675>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Zelensky has said that isolation of Crimea is the way forward to get leverage and win the war 8/
+>
+> https://t.co/s4lNPajz0v
+
+**Reply to** · <https://x.com/i/status/1813680810689773761>
+
+**Quote** · <https://x.com/i/status/1742290564857368834>
+
+**Links** · <https://t.co/s4lNPajz0v> · <https://x.com/Mylovanov/status/1742290564857368834>
+
+##### [@Mylovanov · 2024-07-17T21:02:56+00:00](<https://x.com/i/status/1813680810689773761>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680812984000594>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> And it is working 7/
+>
+> https://t.co/0s45pLEK9z
+
+**Reply to** · <https://x.com/i/status/1813680807514398804>
+
+**Quote** · <https://x.com/i/status/1797729862905684143>
+
+**Links** · <https://t.co/0s45pLEK9z> · <https://x.com/Mylovanov/status/1797729862905684143>
+
+###### [@Mylovanov · 2024-07-17T21:02:55+00:00](<https://x.com/i/status/1813680807514398804>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680810689773761>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> But Ukraine is out there not just for the Black Sea Fleet, but the entire Crimea. Remember the Kerch Bridge? Attacks on shipyards? A hit with the UK missiles on the Russian Black Sea Fleet headquarters? Drones striking planes and airfields? 6/&#32;
+>
+> https://t.co/nO5IhC8xOk
+
+**Reply to** · <https://x.com/i/status/1813680805266313720>
+
+**Quote** · <https://x.com/i/status/1654832907855228934>
+
+**Links** · <https://t.co/nO5IhC8xOk> · <https://x.com/Mylovanov/status/1654832907855228934>
+
+###### [@Mylovanov · 2024-07-17T21:02:55+00:00](<https://x.com/i/status/1813680805266313720>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680807514398804>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> AC: the West's fear of escalation is Putin's most effective weapon, potentially setting the stage for a Russian victory
+>
+> "Escalation management" has failed and may paradoxically increase the risk of a wider war by failing to decisively stop Putin now 5/ https://t.co/Wpdb7kkk7R
+
+**Reply to** · <https://x.com/i/status/1813680802632466444>
+
+**Quote** · <https://x.com/i/status/1790112332024090697>
+
+**Links** · <https://t.co/Wpdb7kkk7R> · <https://x.com/Mylovanov/status/1790112332024090697>
+
+###### [@Mylovanov · 2024-07-17T21:02:54+00:00](<https://x.com/i/status/1813680802632466444>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680805266313720>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> AC: Contrary to fears of extreme retaliation, Putin has responded to defeats in the Black Sea by quietly ordering warships to retreat
+>
+> This retreat and Crimea's symbolic importance expose the emptiness of Moscow's "red lines" and nuclear threats 4/ https://t.co/oJpcgyixyo
+
+**Reply to** · <https://x.com/i/status/1813680799209930922>
+
+**Quote** · <https://x.com/i/status/1790861522710802704>
+
+**Links** · <https://t.co/oJpcgyixyo> · <https://x.com/Mylovanov/status/1790861522710802704>
+
+###### [@Mylovanov · 2024-07-17T21:02:53+00:00](<https://x.com/i/status/1813680799209930922>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680802632466444>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> AC: In just over two years, Ukraine has managed to sink or damage 1/3 of Russia's Black Sea Fleet, which initially consisted of 74 warships
+>
+> By March 2024, the fleet had become "functionally inactive" according to the British Ministry of Defense. 3/
+>
+> https://t.co/26ZmGqvetb
+
+**Reply to** · <https://x.com/i/status/1813680796944986152>
+
+**Quote** · <https://x.com/i/status/1710206658670891364>
+
+**Links** · <https://t.co/26ZmGqvetb> · <https://x.com/Mylovanov/status/1710206658670891364>
+
+###### [@Mylovanov · 2024-07-17T21:02:53+00:00](<https://x.com/i/status/1813680796944986152>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680799209930922>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> 2. Russia understands force and doesn't retaliate when its red lines are crossed, but publicly admitting it humiliates Putin.
+>
+> This is crucial. Ukraine should cross the red line quietly, so if Russia admits it, Putin looks bad. That’s the way forward 2/
+
+**Reply to** · <https://x.com/i/status/1813680794558427462>
+
+###### [@Mylovanov · 2024-07-17T21:02:52+00:00](<https://x.com/i/status/1813680794558427462>) · Reply context for [@Mylovanov](<https://x.com/i/status/1813680796944986152>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Russia withdraws its last Black Sea Fleet ship, quietly accepting defeat in the sea warfare against Ukraine
+>
+> Two immediate implications:&#32;
+>
+> 1. Ukraine can successfully pressure Crimea, making it key leverage to end the war 1/
+>
+> https://t.co/ALyM9Bk1By
+
+**Russia’s retreat from Crimea makes a mockery of the West's escalation fears**
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.link_card.description -->
+> The Russian Navy's quiet retreat from Crimea highlights the emptiness of Putin's red lines and the self-defeating folly of Western escalation management, writes Peter Dickinson.
+
+**Links** · <https://t.co/ALyM9Bk1By> · <https://www.atlanticcouncil.org/blogs/ukrainealert/russias-retreat-from-crimea-makes-a-mockery-of-the-wests-escalation-fears/>
+
+###### [@Mylovanov · 2023-10-06T08:13:36+00:00](<https://x.com/i/status/1710206658670891364>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680799209930922>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> Wed: Russia withdraws the core of its Black Sea Fleet from Crimea in response to successful Ukrainian attacks, WSJ
+>
+> Thursday: Russia’ll set up a naval base  in a break away Georgian Abkhazia controlled by Russia&#32;
+>
+> What does it mean?
+>
+> 1. Russia can and will be contained 1/ https://t.co/rG0rT8Vk6E
+
+**Links** · <https://t.co/rG0rT8Vk6E>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/F7vf46NWQAAGu1p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F7vf46NWQAAGu1p.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F7vf46NWQAAGu1p?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/F7vf46wXMAAuev4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F7vf46wXMAAuev4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/F7vf46wXMAAuev4?format=jpg&amp;name=orig>)
+
+###### [@Mylovanov · 2024-05-15T21:47:14+00:00](<https://x.com/i/status/1790861522710802704>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680802632466444>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> As we speak, Ukraine is attacking Russians in Crimea with Western-supplied missiles. We'll know the results in the morning, but yesterday’s attack was very successful, according to the Russians themselves. 1/ https://t.co/aO0hV1XcKE
+
+**Links** · <https://t.co/aO0hV1XcKE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GNpq9QgXoAAc6ol?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GNpq9QgXoAAc6ol.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GNpq9QgXoAAc6ol?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/GNpq9QgWkAA2z9m?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GNpq9QgWkAA2z9m.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GNpq9QgWkAA2z9m?format=jpg&amp;name=orig>)
+
+###### [@Mylovanov · 2024-05-13T20:10:13+00:00](<https://x.com/i/status/1790112332024090697>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680805266313720>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> The US de-escalation doctrine has failed
+>
+> Russia’s attempts to escalate the conflict in Ukraine are becoming increasingly evident.  It has launched a new offensive north of Kharkiv, while Zelensky now warns of significant activity further north in Sumy and Chernyhiv 1/
+
+**Quote** · <https://x.com/i/status/1790079700452176265>
+
+###### [@ZelenskyyUa · 2024-05-13T18:00:33+00:00](<https://x.com/i/status/1790079700452176265>) · Quoted by [@Mylovanov](<https://x.com/i/status/1790112332024090697>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.quote_post.text -->
+> Our forces continue to counter Russian attacks in the Kharkiv region. This direction has been reinforced, particularly in Vovchansk and border areas in general. Brigadier General Mykhailo Drapatyi is in charge of this direction and is currently on the ground. He is being provided with all of the necessary firepower and forces.
+>
+> Our results are improving. We are destroying the enemy's infantry and armored vehicles. I appreciate all of our warriors who strictly adhere to orders, hold their positions, and make every effort to stabilize the situation.
+>
+> At the same time, we can clearly see how the enemy acts and their intent to stretch our forces thin. Clearly, we do not divert the necessary assistance and provision from Donetsk directions, particularly Kramatorsk and Pokrovsk directions. We remain vigilant in the Kupyansk direction as well. We can also see enemy activity in the Sumy and Chernihiv regions, including subversion groups and shelling. We respond properly with fire.
+>
+> Our task is crystal clear: to thwart Russia’s attempt to expand the war. It is up to everyone in positions from Chernihiv to Vovchansk, Kharkiv to Donetsk, to fulfill it. The occupiers must not have a single safe location on Ukrainian soil. And in the Ukrainian skies. I thank our warriors for downing the Russian Su-25 in the Donetsk region. Great job, 110th Mechanized Brigade warriors!
+>
+> I also thank all regional authorities in border and frontline areas, as well as local communities and National Police officers who ensure people's evacuation and assistance under constant Russian strikes. We must do everything possible to ensure that the occupier loses, not the Ukrainians.
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1790079170120167424/pu/img/TqnqT4YNbrYXkhtA.jpg>)](<https://video.twimg.com/ext_tw_video/1790079170120167424/pu/vid/avc1/1280x720/Nfvegu5651nsVz8w.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1790079170120167424/pu/vid/avc1/1280x720/Nfvegu5651nsVz8w.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1790079170120167424/pu/img/TqnqT4YNbrYXkhtA.jpg>)
+
+###### [@Mylovanov · 2023-05-06T12:58:05+00:00](<https://x.com/i/status/1654832907855228934>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680807514398804>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.quote_post.text -->
+> In the long, Russia won’t be able to defend Crimea. This is an example why.&#32;
+>
+> Today, there were explosions in the North of Crimea. People started leaving. Russia was forced to block the Kerch bridge.&#32;
+>
+> But there is a broader implication. What is it? 1/
+>
+>  https://t.co/ZjShXTBKeW
+
+**Links** · <https://t.co/ZjShXTBKeW>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/1654778340685824001/pu/img/1iBEZYgklcRainx9.jpg>)](<https://video.twimg.com/ext_tw_video/1654778340685824001/pu/vid/320x640/4EkuGgl9iTLb6t76.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/1654778340685824001/pu/vid/320x640/4EkuGgl9iTLb6t76.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/1654778340685824001/pu/img/1iBEZYgklcRainx9.jpg>)
+
+###### [@Mylovanov · 2024-06-03T20:39:34+00:00](<https://x.com/i/status/1797729862905684143>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680810689773761>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> The Economist: In Crimea, Ukraine is beating Russia. It is becoming a death trap for the Kremlin’s forces.
+>
+> Ukraine success in Crimea provides lessons about how Ukraine can succeed elsewhere.&#32;
+>
+> Those lessons are straightforward, really:&#32;
+>
+> 1. Saturate Ukraine with weapons 1/ https://t.co/z4d2WgDUGI
+
+**Links** · <https://t.co/z4d2WgDUGI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GPLJTldXkAAj_BZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GPLJTldXkAAj_BZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GPLJTldXkAAj_BZ?format=jpg&amp;name=orig>)
+
+##### [@Mylovanov · 2024-01-02T21:03:35+00:00](<https://x.com/i/status/1742290564857368834>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680812984000594>)
+
+<!-- radar-text reply_post.reply_post.quote_post.text -->
+> The Economist interviews Zelensky and depicts him as a more serious, even angry, a departure from his earlier lightness and humor
+>
+> But the main insight of the interview is Zelensky's strategy to win the war through isolation of Crimea 1/ https://t.co/zdU0S90Yps
+
+**Links** · <https://t.co/zdU0S90Yps>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GC3YDMxXMAEB3qr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GC3YDMxXMAEB3qr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GC3YDMxXMAEB3qr?format=jpg&amp;name=orig>)
+
+#### [@Mylovanov · 2023-07-18T16:23:34+00:00](<https://x.com/i/status/1681338933408325632>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680815731040675>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> There are three developments in Ukraine.&#32;
+>
+> 1.  Fighting has intensified, with Russians attacking in the direction of Kupiansk
+>
+> 2. Russia pulled out from the grain deal, while Zelensky stated Ukraine can continue shipping w/o Russian approval
+>
+> 3. Ukraine puts pressure on Crimea 1/
 
 ### [@Mylovanov · 2023-07-20T07:07:19+00:00](<https://x.com/i/status/1681923726130987008>) · Quoted by [@Mylovanov](<https://x.com/i/status/1813680818117832901>)
 
@@ -16029,12 +16400,19 @@
 
 ## [@ocean9956 · 2024-08-10T21:32:56+00:00](<https://x.com/i/status/1822385667373941071>)
 
-<!-- radar-post {"author":{"handle":"ocean9956","id":"1615456105953476609","name":"ocean 🇩🇪🇺🇦🇮🇱🇪🇺🎗️"},"kind":"repost","post_id":"1822385667373941071","post_url":"https://x.com/i/status/1822385667373941071","posted_at":"2024-08-10T21:32:56+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
+<!-- radar-post {"author":{"handle":"ocean9956","id":"1615456105953476609","name":"ocean 🇩🇪🇺🇦🇮🇱🇪🇺🎗️"},"kind":"repost","post_id":"1822385667373941071","post_url":"https://x.com/i/status/1822385667373941071","posted_at":"2024-08-10T21:32:56+00:00","reply_context":"inline","reply_post":{"author":{"handle":"secretsqrl123","id":"1520175957709045762","name":"david D."},"kind":"original","post_id":"1822384384453791894","post_url":"https://x.com/i/status/1822384384453791894","posted_at":"2024-08-10T21:27:50+00:00"},"reply_to":"https://x.com/i/status/1822384384453791894","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
 
 <!-- radar-text text -->
 > @secretsqrl123 that's no longer "boiling the frog" but putting it straight in the microwave
 
+**Reply to** · <https://x.com/i/status/1822384384453791894>
+
 **Reposted by** @balesni · repost time unknown
+
+### [@secretsqrl123 · 2024-08-10T21:27:50+00:00](<https://x.com/i/status/1822384384453791894>) · Reply context for [@ocean9956](<https://x.com/i/status/1822385667373941071>)
+
+<!-- radar-text reply_post.text -->
+> airfields all over russia getting hit tonight
 
 ## [@RadioFreeAsia · 2024-08-13T17:01:32+00:00](<https://x.com/i/status/1823404533453603281>)
 
