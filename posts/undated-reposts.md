@@ -288314,6 +288314,36 @@
 
 **Links** · <https://t.co/nb2ucwZUtW> · <https://xkcd.com/3338/>
 
+## [@Actuallykeltan · 2026-12-16T22:03:52+00:00](<https://x.com/i/status/2133322244432830532>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/8rWbw2gXWD"],"media":[{"height":548,"id":"2133322238200012800","type":"photo","url":"https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg","width":1141}],"post_id":"2133322244432830532","post_url":"https://x.com/i/status/2133322244432830532","posted_at":"2026-12-16T22:03:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"reply","links":["https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing","https://riag.ri.gov/ai","https://substack.com/home/post/p-229590797","https://t.co/IehIk6mCV0","https://t.co/JUJIEAsETK","https://t.co/Y2VqrlFKwa"],"post_id":"2133246389547377120","post_url":"https://x.com/i/status/2133246389547377120","posted_at":"2026-12-16T17:02:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133246389547377120","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I hear this kind of extreme exhaustion is common in the labs https://t.co/8rWbw2gXWD
+
+**Quote** · <https://x.com/i/status/2133246389547377120>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/8rWbw2gXWD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=orig>)
+
+### [@MrinankSharma · 2026-12-16T17:02:27+00:00](<https://x.com/i/status/2133246389547377120>) · Quoted by [@Actuallykeltan](<https://x.com/i/status/2133322244432830532>)
+
+<!-- radar-text quote_post.text -->
+> Substack Post: https://t.co/Y2VqrlFKwa
+> Full Statement: https://t.co/JUJIEAsETK
+> More information about the lawsuit: https://t.co/IehIk6mCV0
+
+**Reply to** · <https://x.com/i/status/2133246386179097063> · archived separately
+
+**Links** · <https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing> · <https://riag.ri.gov/ai> · <https://substack.com/home/post/p-229590797> · <https://t.co/IehIk6mCV0> · <https://t.co/JUJIEAsETK> · <https://t.co/Y2VqrlFKwa>
+
 ## [@eigenrobot · 2026-12-16T22:05:42+00:00](<https://x.com/i/status/2133322704652575149>)
 
 <!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","post_id":"2133322704652575149","post_url":"https://x.com/i/status/2133322704652575149","posted_at":"2026-12-16T22:05:42+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -288334,40 +288364,14 @@
 
 ## [@David_Kasten · 2026-12-16T22:15:41+00:00](<https://x.com/i/status/2133325214574330138>)
 
-<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"quote","links":["https://t.co/8rWbw2gXWD"],"media":[{"height":548,"id":"2133322238200012800","type":"photo","url":"https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg","width":1141}],"post_id":"2133322244432830532","post_url":"https://x.com/i/status/2133322244432830532","posted_at":"2026-12-16T22:03:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MrinankSharma","id":"1147066404824322049","name":"mrinank"},"kind":"reply","links":["https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing","https://riag.ri.gov/ai","https://substack.com/home/post/p-229590797","https://t.co/IehIk6mCV0","https://t.co/JUJIEAsETK","https://t.co/Y2VqrlFKwa"],"post_id":"2133246389547377120","post_url":"https://x.com/i/status/2133246389547377120","posted_at":"2026-12-16T17:02:27+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133246389547377120"},"quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","post_id":"2133325214574330138","post_url":"https://x.com/i/status/2133325214574330138","posted_at":"2026-12-16T22:15:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133322244432830532","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > This sort of thing is chilling to read, if you’re familiar with the reasons that most industrial accidents happen
 
-**Quote** · <https://x.com/i/status/2133322244432830532>
+**Quote** · <https://x.com/i/status/2133322244432830532> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
-
-### [@Actuallykeltan · 2026-12-16T22:03:52+00:00](<https://x.com/i/status/2133322244432830532>) · Quoted by [@David_Kasten](<https://x.com/i/status/2133325214574330138>)
-
-<!-- radar-text quote_post.text -->
-> I hear this kind of extreme exhaustion is common in the labs https://t.co/8rWbw2gXWD
-
-**Quote** · <https://x.com/i/status/2133246389547377120>
-
-**Links** · <https://t.co/8rWbw2gXWD>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZsVRddaYAASJKB.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZsVRddaYAASJKB?format=jpg&amp;name=orig>)
-
-#### [@MrinankSharma · 2026-12-16T17:02:27+00:00](<https://x.com/i/status/2133246389547377120>) · Quoted by [@Actuallykeltan](<https://x.com/i/status/2133322244432830532>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> Substack Post: https://t.co/Y2VqrlFKwa
-> Full Statement: https://t.co/JUJIEAsETK
-> More information about the lawsuit: https://t.co/IehIk6mCV0
-
-**Reply to** · <https://x.com/i/status/2133246386179097063> · archived separately
-
-**Links** · <https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view?usp=sharing> · <https://riag.ri.gov/ai> · <https://substack.com/home/post/p-229590797> · <https://t.co/IehIk6mCV0> · <https://t.co/JUJIEAsETK> · <https://t.co/Y2VqrlFKwa>
 
 ## [@mindmoon_108 · 2026-12-16T22:24:14+00:00](<https://x.com/i/status/2133327367779303834>)
 
