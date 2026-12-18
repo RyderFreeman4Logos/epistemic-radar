@@ -285061,7 +285061,7 @@
 
 ## [@0xWhiteMage · 2026-12-10T09:04:31+00:00](<https://x.com/i/status/2130951785250742730>)
 
-<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":636,"id":"2130951607164813313","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4","width":824}],"post_id":"2130951785250742730","post_url":"https://x.com/i/status/2130951785250742730","posted_at":"2026-12-10T09:04:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"original","media":[{"alt_text":"The GB10 Cheat Sheet, part 1 of 2, for DGX Spark or any GB10 box. I, fix the stuck clock: install chrony, turn off rtcsync; stuck at 611 MHz, unplug AC 5 min; a warm reboot won't clear it. II, cap clocks: sudo nvidia-smi -lgc 0,2200 runs 12°C cooler with decode only 1% slower; resets on reboot, so use al-engr.com's gb10-clocklock boot unit; cap P-cores at 2808 to 3000 MHz. III, free up memory: boot to multi-user.target; shrink the display reservation to 0.5 GB to free up to 1.5 GB; disable bluetooth, cups and snapd, plus dgx-dashboard on DGX OS; drop caches and compact memory before a load to grow large free blocks from about 25 to 80 GiB. Full commands in the reply.","height":1200,"id":"2130573910882263040","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg","width":960},{"alt_text":"The GB10 Cheat Sheet, part 2 of 2. IV, load models faster: set read_ahead_kb to 8192 on your NVMe drive (check its name with lsblk) and model loads take about half the time on kernel 6.17; resets on reboot. V, don't hang, don't break: install earlyoom with EARLYOOM_ARGS=\"-m 5,3 -s 100,100\"; never apt purge \u002d\u002dauto-remove the desktop, it pulls 1,078 packages including Spark ones. VI, keep it healthy: update to NVIDIA's October 2026 firmware or your maker's latest, which fixes fans stopping on idle headless boxes; fans need airflow only, no fan hacks. Sources: @christopherowen, @agjs, @NullBurn, al-engr.com, Adithya Rajendran, NVIDIA docs and dev forum.","height":1200,"id":"2130573910844506112","type":"photo","url":"https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg","width":960}],"post_id":"2130578445302178285","post_url":"https://x.com/i/status/2130578445302178285","posted_at":"2026-12-09T08:21:00+00:00"},"quotes":"https://x.com/i/status/2130578445302178285","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":636,"id":"2130951607164813313","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4","width":824}],"post_id":"2130951785250742730","post_url":"https://x.com/i/status/2130951785250742730","posted_at":"2026-12-10T09:04:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2130578445302178285","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > 𝗢𝗻𝗲 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗮𝗽𝗽𝗹𝗶𝗲𝘀 𝘁𝗵𝗲 𝘄𝗵𝗼𝗹𝗲 𝗚𝗕𝟭𝟬 𝗰𝗵𝗲𝗮𝘁 𝘀𝗵𝗲𝗲𝘁.
@@ -285092,7 +285092,7 @@
 >
 > Which tweak should I add next? 🤔
 
-**Quote** · <https://x.com/i/status/2130578445302178285>
+**Quote** · <https://x.com/i/status/2130578445302178285> · shown elsewhere
 
 **Reposted by** @AgentSparko · repost time unknown
 
@@ -285101,24 +285101,6 @@
 [![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg>)](<https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4>)
 
 [Video](<https://video.twimg.com/tweet_video/HZKpMkqbQAEPIKR.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HZKpMkqbQAEPIKR.jpg>)
-
-### [@0xWhiteMage · 2026-12-09T08:21:00+00:00](<https://x.com/i/status/2130578445302178285>) · Quoted by [@0xWhiteMage](<https://x.com/i/status/2130951785250742730>)
-
-<!-- radar-text quote_post.text -->
-> 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸 𝗮𝗻𝗱 𝗚𝗕𝟭𝟬 𝗼𝘄𝗻𝗲𝗿𝘀:
-> your Ultimate CHEAT SHEET with every system tweak to optimise your DGX Spark or GB10 👇
->
-> (save this before your next update)
-
-**Media**
-
-[![The GB10 Cheat Sheet, part 1 of 2, for DGX Spark or any GB10 box. I, fix the stuck clock: install chrony, turn off rtcsync; stuck at 611 MHz, unplug AC 5 min; a warm reboot won't clear it. II, cap clocks: sudo nvidia-smi -lgc 0,2200 runs 12°C cooler with decode only 1% slower; resets on reboot, so use al-engr.com's gb10-clocklock boot unit; cap P-cores at 2808 to 3000 MHz. III, free up memory: boot to multi-user.target; shrink the display reservation to 0.5 GB to free up to 1.5 GB; disable bluetooth, cups and snapd, plus dgx-dashboard on DGX OS; drop caches and compact memory before a load to grow large free blocks from about 25 to 80 GiB. Full commands in the reply.](<https://pbs.twimg.com/media/HZFRrwXaIAAg26w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZFRrwXaIAAg26w.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZFRrwXaIAAg26w?format=jpg&amp;name=orig>)
-
-[![The GB10 Cheat Sheet, part 2 of 2. IV, load models faster: set read_ahead_kb to 8192 on your NVMe drive (check its name with lsblk) and model loads take about half the time on kernel 6.17; resets on reboot. V, don't hang, don't break: install earlyoom with EARLYOOM_ARGS="-m 5,3 -s 100,100"; never apt purge --auto-remove the desktop, it pulls 1,078 packages including Spark ones. VI, keep it healthy: update to NVIDIA's October 2026 firmware or your maker's latest, which fixes fans stopping on idle headless boxes; fans need airflow only, no fan hacks. Sources: @christopherowen, @agjs, @NullBurn, al-engr.com, Adithya Rajendran, NVIDIA docs and dev forum.](<https://pbs.twimg.com/media/HZFRrwOaAAA5Guo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZFRrwOaAAA5Guo.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZFRrwOaAAA5Guo?format=jpg&amp;name=orig>)
 
 ## [@SmokeAwayyy · 2026-12-10T09:14:06+00:00](<https://x.com/i/status/2130954197541794174>)
 
@@ -311899,12 +311881,14 @@
 
 ## [@JerusalemDemsas · 2026-12-18T18:45:02+00:00](<https://x.com/i/status/2133996981823705309>)
 
-<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/MheYQjl5rW"],"media":[{"height":948,"id":"2133996692470898688","type":"photo","url":"https://pbs.twimg.com/media/HZ16r3aWIAAqJKA.jpg","width":1498}],"post_id":"2133996981823705309","post_url":"https://x.com/i/status/2133996981823705309","posted_at":"2026-12-18T18:45:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/MheYQjl5rW"],"media":[{"height":948,"id":"2133996692470898688","type":"photo","url":"https://pbs.twimg.com/media/HZ16r3aWIAAqJKA.jpg","width":1498}],"post_id":"2133996981823705309","post_url":"https://x.com/i/status/2133996981823705309","posted_at":"2026-12-18T18:45:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"reply","links":["https://t.co/ggQURmSadP"],"media":[{"height":1164,"id":"2133996460446203904","type":"photo","url":"https://pbs.twimg.com/media/HZ16eXDWQAAy9Hx.jpg","width":1488}],"post_id":"2133996979382272244","post_url":"https://x.com/i/status/2133996979382272244","posted_at":"2026-12-18T18:45:02+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133996976639299729"},"reply_to":"https://x.com/i/status/2133996979382272244","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > When asked what they're worried about, voters indicate that deepfakes, misinfo, hacks, and financial fraud are of higher concern than X-risk and mass unemployment.
 >
 > Still -- nearly 30% very concerned about human extinction or loss of control is wild! https://t.co/MheYQjl5rW
+
+**Reply to** · <https://x.com/i/status/2133996979382272244>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -311915,6 +311899,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA?format=jpg&amp;name=orig>)
+
+### [@JerusalemDemsas · 2026-12-18T18:45:02+00:00](<https://x.com/i/status/2133996979382272244>) · Reply context for [@JerusalemDemsas](<https://x.com/i/status/2133996981823705309>)
+
+<!-- radar-text reply_post.text -->
+> Lots of stuff matters more but AI now more important to voters than climate change, education, foreign policy, and LGBT issues. https://t.co/ggQURmSadP
+
+**Reply to** · <https://x.com/i/status/2133996976639299729> · shown elsewhere
+
+**Links** · <https://t.co/ggQURmSadP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ16eXDWQAAy9Hx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16eXDWQAAy9Hx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ16eXDWQAAy9Hx?format=jpg&amp;name=orig>)
 
 ## [@SenPeterWelch · 2026-12-18T18:45:46+00:00](<https://x.com/i/status/2133997163847795056>)
 
@@ -312008,10 +312007,12 @@
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
-<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
+
+**Reply to** · <https://x.com/i/status/2134008790962053435>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -312022,6 +312023,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX?format=png&amp;name=orig>)
+
+### [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008790962053435>) · Reply context for [@hoofnagle](<https://x.com/i/status/2134008792954392857>)
+
+<!-- radar-text reply_post.text -->
+> 5: Some worry that testing shuts out disadvantaged students. In 2018 alone, 22,613 applicants earned a guaranteed place at UC through their test scores and not on grades alone, including thousands of low-income and first-generation students. Admissions testing gives students a chance to demonstrate their ability even if circumstances would otherwise exclude them.
+
+**Reply to** · <https://x.com/i/status/2134008788965613604> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm?format=png&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
 
@@ -312062,10 +312076,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011590790008958","post_url":"https://x.com/i/status/2134011590790008958","posted_at":"2026-12-18T19:43:05+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011590790008958","post_url":"https://x.com/i/status/2134011590790008958","posted_at":"2026-12-18T19:43:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > I’m normally an optimist about technology. Technology has massively improved the world. But it only goes well because we can correct errors: things go wrong, we root cause them and learn how to fix them. And these mechanisms are rapidly breaking down for AIs as they get smarter
+
+**Reply to** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -312082,10 +312098,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:11+00:00](<https://x.com/i/status/2134011614433317272>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011614433317272","post_url":"https://x.com/i/status/2134011614433317272","posted_at":"2026-12-18T19:43:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011614433317272","post_url":"https://x.com/i/status/2134011614433317272","posted_at":"2026-12-18T19:43:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011602773201112","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > Nobody at AI labs knows how to deeply align models. Our alignment methods boil down to patching everything we can see. I don’t expect this to scale. Worse, if we patch every small issue there’s no clear warning before disaster. And we’re going too fast to listen to subtle doubts
+
+**Reply to** · <https://x.com/i/status/2134011602773201112> · archived separately
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -312102,7 +312120,7 @@
 
 ## [@JerusalemDemsas · 2026-12-18T19:45:41+00:00](<https://x.com/i/status/2134012242651681151>)
 
-<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/EgBikKMH0f"],"media":[{"height":1184,"id":"2134012214210183168","type":"photo","url":"https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B.jpg","width":1240}],"post_id":"2134012242651681151","post_url":"https://x.com/i/status/2134012242651681151","posted_at":"2026-12-18T19:45:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"original","links":["https://t.co/GzbryQ3zCN"],"media":[{"height":960,"id":"2133996309132525568","type":"photo","url":"https://pbs.twimg.com/media/HZ16VjXWwAAHSv2.jpg","width":1496}],"post_id":"2133996976639299729","post_url":"https://x.com/i/status/2133996976639299729","posted_at":"2026-12-18T18:45:01+00:00"},"quotes":"https://x.com/i/status/2133996976639299729","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/EgBikKMH0f"],"media":[{"height":1184,"id":"2134012214210183168","type":"photo","url":"https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B.jpg","width":1240}],"post_id":"2134012242651681151","post_url":"https://x.com/i/status/2134012242651681151","posted_at":"2026-12-18T19:45:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"reply","links":["https://t.co/GzbryQ3zCN"],"media":[{"height":960,"id":"2133996309132525568","type":"photo","url":"https://pbs.twimg.com/media/HZ16VjXWwAAHSv2.jpg","width":1496}],"post_id":"2133996976639299729","post_url":"https://x.com/i/status/2133996976639299729","posted_at":"2026-12-18T18:45:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"original","links":["https://t.co/iB3VYRCH7c"],"media":[{"height":936,"id":"2133996172347871232","type":"photo","url":"https://pbs.twimg.com/media/HZ16NlzWkAAmz-W.jpg","width":1518}],"post_id":"2133996974156509218","post_url":"https://x.com/i/status/2133996974156509218","posted_at":"2026-12-18T18:45:01+00:00"},"reply_to":"https://x.com/i/status/2133996974156509218"},"quotes":"https://x.com/i/status/2133996976639299729","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > To put this another way -- the number of people using chatbots several times a day has gone up by more than 32% in a little over a year! https://t.co/EgBikKMH0f
@@ -312124,6 +312142,8 @@
 <!-- radar-text quote_post.text -->
 > I'm pretty shocked by how often everyone is using chatbots now, truly an incredibly fast transformation of the digital space. https://t.co/GzbryQ3zCN
 
+**Reply to** · <https://x.com/i/status/2133996974156509218>
+
 **Links** · <https://t.co/GzbryQ3zCN>
 
 **Media**
@@ -312131,6 +312151,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2?format=jpg&amp;name=orig>)
+
+#### [@JerusalemDemsas · 2026-12-18T18:45:01+00:00](<https://x.com/i/status/2133996974156509218>) · Reply context for [@JerusalemDemsas](<https://x.com/i/status/2133996976639299729>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Six months ago, AI was anyone's game, but in @TheArgumentMag's newest poll, voters increasingly trust Democrats on the issue. https://t.co/iB3VYRCH7c
+
+**Links** · <https://t.co/iB3VYRCH7c>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ16NlzWkAAmz-W?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16NlzWkAAmz-W.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ16NlzWkAAmz-W?format=jpg&amp;name=orig>)
 
 ## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
 
