@@ -304027,6 +304027,43 @@
 >
 > Korea’s birth rate makes a lot of sense when you see how hostile their status game is to big families.
 
+## [@FeitengLi · 2026-12-16T15:19:30+00:00](<https://x.com/i/status/2133220479670374670>)
+
+<!-- radar-post {"author":{"handle":"FeitengLi","id":"796724898454499328","name":"Feiteng"},"kind":"repost","links":["https://github.com/lifeiteng/FTQ","https://huggingface.co/FIT17/Qwen4-35B-A3B-FTQ-GGUF","https://t.co/UhUtXK4JGw","https://t.co/a8u9SuoxjG"],"media":[{"height":941,"id":"2133220448519225345","type":"photo","url":"https://pbs.twimg.com/media/HZq4shWWgAE7Hy2.jpg","width":1672},{"height":590,"id":"2133220162102804481","type":"photo","url":"https://pbs.twimg.com/media/HZq4b2XWwAE-31O.jpg","width":1080}],"post_id":"2133220479670374670","post_url":"https://x.com/i/status/2133220479670374670","posted_at":"2026-12-16T15:19:30+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 正式开源 #FTQ（Flexible Trellis Quantization），为本地 AI 推理设计的全新量化格式：建模精度全方位超越 GGUF 同时支持更加广泛的模型维度
+>
+> 模型量化拥有更大的自由度：
+> - 1–8 bpw，步进 0.125，共 57 档
+> - 同一张量内支持混合位宽
+> - 原生支持非规则张量形状
+> - 支持 CPU、Apple Metal 和 NVIDIA CUDA
+>
+> 同时发布基于 FTQ 量化的 #Qwen4-35B-A3B，包含 MTP 的文本主模型仅 10.02 GiB。
+>
+> 我们也维护了支持 FTQ 的 llama.cpp 分支，后续将持续适配更多推理引擎。
+>
+> 🔗 GitHub
+> https://t.co/UhUtXK4JGw
+>
+> 🤗 Hugging Face
+> https://t.co/a8u9SuoxjG
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://github.com/lifeiteng/FTQ> · <https://huggingface.co/FIT17/Qwen4-35B-A3B-FTQ-GGUF> · <https://t.co/UhUtXK4JGw> · <https://t.co/a8u9SuoxjG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZq4shWWgAE7Hy2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZq4shWWgAE7Hy2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZq4shWWgAE7Hy2?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZq4b2XWwAE-31O?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZq4b2XWwAE-31O.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZq4b2XWwAE-31O?format=jpg&amp;name=orig>)
+
 ## [@csaiporg · 2026-12-16T15:24:53+00:00](<https://x.com/i/status/2133221836704080099>)
 
 <!-- radar-post {"author":{"handle":"csaiporg","id":"2055099164422246400","name":"Center for Shared AI Prosperity"},"kind":"repost","post_id":"2133221836704080099","post_url":"https://x.com/i/status/2133221836704080099","posted_at":"2026-12-16T15:24:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2128218138923995171","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -307695,6 +307732,40 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@shellywangcat · 2026-12-17T10:46:51+00:00](<https://x.com/i/status/2133514254431199543>)
+
+<!-- radar-post {"author":{"handle":"shellywangcat","id":"1869646832961511424","name":"Shelly"},"kind":"repost","links":["https://t.co/9PyD4uCxXp"],"media":[{"duration":7,"format":"video/mp4","height":1920,"id":"2133513994887634944","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133513994887634944/img/w36zC7sJ9sBbSdGY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133513994887634944/vid/avc1/1440x1920/f04rvrcjHMNaWE5l.mp4","width":1440}],"post_id":"2133514254431199543","post_url":"https://x.com/i/status/2133514254431199543","posted_at":"2026-12-17T10:46:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liuyu1268","id":"1791354606435307520","name":"心心（Liu Yu）"},"kind":"original","links":["https://t.co/g6tO6vFw27"],"media":[{"duration":7.105,"format":"video/mp4","height":960,"id":"2132714051134181376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4","width":720}],"post_id":"2132717297114484890","post_url":"https://x.com/i/status/2132717297114484890","posted_at":"2026-12-15T06:00:02+00:00"},"quotes":"https://x.com/i/status/2132717297114484890","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 来个手版本的。现在的小孩学习是真的有福了 https://t.co/9PyD4uCxXp
+
+**Quote** · <https://x.com/i/status/2132717297114484890>
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/9PyD4uCxXp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133513994887634944/img/w36zC7sJ9sBbSdGY.jpg>)](<https://video.twimg.com/amplify_video/2133513994887634944/vid/avc1/1440x1920/f04rvrcjHMNaWE5l.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133513994887634944/vid/avc1/1440x1920/f04rvrcjHMNaWE5l.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133513994887634944/img/w36zC7sJ9sBbSdGY.jpg>)
+
+### [@liuyu1268 · 2026-12-15T06:00:02+00:00](<https://x.com/i/status/2132717297114484890>) · Quoted by [@shellywangcat](<https://x.com/i/status/2133514254431199543>)
+
+<!-- radar-text quote_post.text -->
+> 巧记英语（2）各种“走路”方式英语表达
+>
+>  #巧记英语 #心心英语 https://t.co/g6tO6vFw27
+
+**Links** · <https://t.co/g6tO6vFw27>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg>)](<https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg>)
+
 ## [@ViC305 · 2026-12-17T11:00:01+00:00](<https://x.com/i/status/2133517565670674551>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://huggingface.co/vcruz305/DSV4.1-Flash-1214-SAGE-REXL3-1.55bpw","https://t.co/Aut8F87UKy"],"media":[{"duration":18,"format":"video/mp4","height":1350,"id":"2133463604452311041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133463604452311041/img/z4ZS2Y8q7Ry7rOxB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133463604452311041/vid/avc1/1080x1350/ZsVWEAqDNpaZv06P.mp4","width":1080}],"post_id":"2133517565670674551","post_url":"https://x.com/i/status/2133517565670674551","posted_at":"2026-12-17T11:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -307933,6 +308004,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g?format=jpg&amp;name=orig>)
+
+## [@carlquintanilla · 2026-12-17T12:50:43+00:00](<https://x.com/i/status/2133545427299336574>)
+
+<!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://t.co/WYRyTPzAk1","https://t.co/sCm4egm972","https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?smid=nytcore-ios-share"],"media":[{"height":1558,"id":"2133545422446612480","type":"photo","url":"https://pbs.twimg.com/media/HZvgQfkXUAATWbG.jpg","width":1179}],"post_id":"2133545427299336574","post_url":"https://x.com/i/status/2133545427299336574","posted_at":"2026-12-17T12:50:43+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Six-byline alert: 🚨&#32;
+>
+> “.. no person who got in the way of Nvidia’s sales was too small to target.
+>
+> .. Jensen Huang .. conducted a yearslong campaign to dilute the U.S. policy of imposing robust controls on America’s advanced A.I. chips.”
+>
+> @nytimes $NVDA&#32;
+> https://t.co/WYRyTPzAk1 https://t.co/sCm4egm972
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <https://t.co/WYRyTPzAk1> · <https://t.co/sCm4egm972> · <https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?smid=nytcore-ios-share>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvgQfkXUAATWbG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvgQfkXUAATWbG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZvgQfkXUAATWbG?format=jpg&amp;name=orig>)
 
 ## [@ponyodong · 2026-12-17T13:06:47+00:00](<https://x.com/i/status/2133549469228769455>)
 
@@ -308487,6 +308582,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZwT9_9XwAAr4L_?format=jpg&amp;name=orig>)
 
+## [@UFO2002616 · 2026-12-17T16:43:43+00:00](<https://x.com/i/status/2133604060104434040>)
+
+<!-- radar-post {"author":{"handle":"UFO2002616","id":"740186560423809024","name":"Heithon"},"kind":"repost","post_id":"2133604060104434040","post_url":"https://x.com/i/status/2133604060104434040","posted_at":"2026-12-17T16:43:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"original","links":["https://t.co/ACoSiEoYS8"],"media":[{"duration":20,"format":"video/mp4","height":720,"id":"2133394953644679168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133394953644679168/img/Tx_eAkXy-vXm3o7r.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133394953644679168/vid/avc1/1280x720/8hLTce80l2qPG81o.mp4","width":1280}],"post_id":"2133401467201687582","post_url":"https://x.com/i/status/2133401467201687582","posted_at":"2026-12-17T03:18:41+00:00"},"reply_to":"https://x.com/i/status/2133401467201687582","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> @alexandr_wang 其他公司的老大都是等网友做片，只有我们王哥坚持亲自出片
+
+**Reply to** · <https://x.com/i/status/2133401467201687582>
+
+**Reposted by** @wquguru · repost time unknown
+
+### [@alexandr_wang · 2026-12-17T03:18:41+00:00](<https://x.com/i/status/2133401467201687582>) · Reply context for [@UFO2002616](<https://x.com/i/status/2133604060104434040>)
+
+<!-- radar-text reply_post.text -->
+> he who controls the spice controls the timeline
+>
+> (muse video 2 is the spice) https://t.co/ACoSiEoYS8
+
+**Links** · <https://t.co/ACoSiEoYS8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133394953644679168/img/Tx_eAkXy-vXm3o7r.jpg>)](<https://video.twimg.com/amplify_video/2133394953644679168/vid/avc1/1280x720/8hLTce80l2qPG81o.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133394953644679168/vid/avc1/1280x720/8hLTce80l2qPG81o.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133394953644679168/img/Tx_eAkXy-vXm3o7r.jpg>)
+
 ## [@hendrycks · 2026-12-17T16:45:12+00:00](<https://x.com/i/status/2133604435553362385>)
 
 <!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","post_id":"2133604435553362385","post_url":"https://x.com/i/status/2133604435553362385","posted_at":"2026-12-17T16:45:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133600105773011081","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -308832,6 +308953,47 @@
 
 [Original image](<https://pbs.twimg.com/media/HZwZJ0SXQAAUGS1?format=jpg&amp;name=orig>)
 
+## [@bakkermichiel · 2026-12-17T17:07:55+00:00](<https://x.com/i/status/2133610150887911658>)
+
+<!-- radar-post {"author":{"handle":"bakkermichiel","id":"1384425704","name":"Michiel Bakker"},"kind":"repost","links":["http://automatedauditing.ai","https://t.co/QqzPKawaAS"],"media":[{"duration":47,"format":"video/mp4","height":1080,"id":"2133607551849648128","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133607551849648128/img/q2dMLy3Dx8Ex3OK6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133607551849648128/vid/avc1/1920x1080/QMOfGGIhffZ1C1dn.mp4","width":1920}],"post_id":"2133610150887911658","post_url":"https://x.com/i/status/2133610150887911658","posted_at":"2026-12-17T17:07:55+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> New proposal: Automated Auditing of Frontier AI
+>
+> Anthropic plans to wait 14 days before using each new frontier model to improve the next one and wants a longer rule like this in law. That's a great development! But once it is law, how do we know that every lab is sticking to it?
+>
+> Our white paper proposes a new approach that complements existing embedded auditing: automated auditing. Led by the incredible @CathGeWang, @joshuacyyang and @WuTheFWasThat, with contributors from Anthropic, OpenAI, Hugging Face, AI safety non-profits (inc AVERI, CIP, GovAI, OpenMined, Redwood), and academia (inc MIT, Oxford, Stanford).
+>
+> I am very excited about the recent developments towards independent human auditors inside the labs and we should rapidly expand human oversight! But access is opening up slowly and auditors (thus far) don’t get access to the most valuable IP. Automated audits can extend and support their work, and they get better as AI gets better.
+>
+> Our proposal: Independent auditors deploy AI auditors, which are AI agents (or swarms) that work inside a secure, tamper-evident environment at the lab so proprietary IP and records never have to leave. Only redacted findings come out, automatically and continuously. That gives outsiders a check on the lab's safety and governance claims (eg that labs are sticking to pacing agreements).
+>
+> Hardware-based tools like trusted execution environments could let both sides trust this: the lab checks that nothing else gets out and the outside auditors that the lab doesn’t interfere. That same setup could make audits possible across labs or even across countries.
+>
+> In the white paper we introduce a framework, the long-term vision and a set of minimum requirements for credible automated auditing:
+>
+> 1. Complete and tamper-evident logging (we also need those for human audits!)
+> 2. Protected access to evidence
+> 3. Reliable AI auditors (we should build evals for auditing and make models better at it)
+> 4. Findings that can be reviewed and challenged by human auditors
+> 5. Independence from the company (eg an open-weight or competing lab's model as auditor)
+>
+> To be clear, we don't think current models are good enough to automate frontier AI auditing, and this should never replace human auditors or become an excuse to limit their access. But we do think we should urgently get the infrastructure in place to do this, build evals, and start the first pilots.
+>
+> Part of why I really care about this: as labs automate their R&amp;D, power will concentrate in the hands of a very small group of people. Auditing is probably the most important mechanism we have to maintain democratic oversight.
+>
+> See https://t.co/QqzPKawaAS for the full proposal, list of all authors, and a mailing list to get involved.
+
+**Reposted by** @robertwiblin · repost time unknown
+
+**Links** · <http://automatedauditing.ai> · <https://t.co/QqzPKawaAS>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133607551849648128/img/q2dMLy3Dx8Ex3OK6.jpg>)](<https://video.twimg.com/amplify_video/2133607551849648128/vid/avc1/1920x1080/QMOfGGIhffZ1C1dn.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133607551849648128/vid/avc1/1920x1080/QMOfGGIhffZ1C1dn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133607551849648128/img/q2dMLy3Dx8Ex3OK6.jpg>)
+
 ## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
 
 <!-- radar-post {"author":{"handle":"Future_Ripples","id":"2082166640767123456","name":"Steve"},"kind":"repost","media":[{"height":2700,"id":"2133610472922320896","type":"photo","url":"https://pbs.twimg.com/media/HZwba7eWkAAIj7A.jpg","width":2160}],"post_id":"2133611397388869897","post_url":"https://x.com/i/status/2133611397388869897","posted_at":"2026-12-17T17:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
@@ -309134,7 +309296,7 @@
 
 ## [@saprmarks · 2026-12-17T20:27:18+00:00](<https://x.com/i/status/2133660330526228907>)
 
-<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Based on my experience leading a safety team at Anthropic and speaking to safety researchers across the AI industry, AI is moving too fast for safety to keep up. I think governments should urgently act to slow AI development down.
@@ -309145,7 +309307,7 @@
 >
 > (This is all my personal opinion, not speaking for my employer.)
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @EvanHub, @balesni, @DKokotajlo, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @EvanHub, @balesni, @DKokotajlo, @robertwiblin, @EthanJPerez · repost time unknown
 
 **Why I like input controls for pacing AI development — LessWrong**
 
