@@ -294981,6 +294981,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@airkatakana · 2026-12-17T21:00:02+00:00](<https://x.com/i/status/2133668565764956174>)
+
+<!-- radar-post {"author":{"handle":"airkatakana","id":"3116760553","name":"Air Katakana"},"kind":"repost","links":["https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit?usp=sharing","https://drive.google.com/drive/folders/1dgm4pnK2iTZ2Xui4gzg61sSYj4ktS5__?usp=sharing","https://drive.google.com/drive/folders/1iIPWZBfqB4mI4UWUDdWKTmVVzQAVYCsy?usp=drive_link","https://t.co/UdgMMJl15r","https://t.co/kABok5mgnw","https://t.co/r6xm61CpyV"],"post_id":"2133668565764956174","post_url":"https://x.com/i/status/2133668565764956174","posted_at":"2026-12-17T21:00:02+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> if this scheduled post has been sent, then i have been detained or killed. please contact as many media sources as possible. please see these 3 links:
+>
+> https://t.co/UdgMMJl15r
+>
+> https://t.co/r6xm61CpyV
+>
+> https://t.co/kABok5mgnw
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit?usp=sharing> · <https://drive.google.com/drive/folders/1dgm4pnK2iTZ2Xui4gzg61sSYj4ktS5__?usp=sharing> · <https://drive.google.com/drive/folders/1iIPWZBfqB4mI4UWUDdWKTmVVzQAVYCsy?usp=drive_link> · <https://t.co/UdgMMJl15r> · <https://t.co/kABok5mgnw> · <https://t.co/r6xm61CpyV>
+
 ## [@tuttihq · 2026-12-17T21:43:24+00:00](<https://x.com/i/status/2133679479868600596>)
 
 <!-- radar-post {"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://brand.tutti.so","https://t.co/E10RgANbpP","https://t.co/Yt4iG4hZxx"],"media":[{"height":1402,"id":"2133679453209600002","type":"photo","url":"https://pbs.twimg.com/media/HZxaKHEboAIAwHE.jpg","width":1122},{"height":1402,"id":"2133679456451788800","type":"photo","url":"https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy.jpg","width":1122},{"height":1402,"id":"2133679460008517632","type":"photo","url":"https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_.jpg","width":1122},{"height":1402,"id":"2133679463405850624","type":"photo","url":"https://pbs.twimg.com/media/HZxaKtDaEAAlBDt.jpg","width":1122},{"height":1402,"id":"2133679466975240192","type":"photo","url":"https://pbs.twimg.com/media/HZxaK6WaoAAEj_9.jpg","width":1122},{"height":1402,"id":"2133679470246793216","type":"photo","url":"https://pbs.twimg.com/media/HZxaLGiakAAdpti.jpg","width":1122},{"height":1402,"id":"2133679473698680832","type":"photo","url":"https://pbs.twimg.com/media/HZxaLTZaMAALDw7.jpg","width":1122},{"height":1402,"id":"2133679476928360448","type":"photo","url":"https://pbs.twimg.com/media/HZxaLfbbMAANDZf.jpg","width":1122}],"post_id":"2133679479868600596","post_url":"https://x.com/i/status/2133679479868600596","posted_at":"2026-12-17T21:43:24+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
