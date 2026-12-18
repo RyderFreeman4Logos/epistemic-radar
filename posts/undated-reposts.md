@@ -308040,7 +308040,7 @@
 
 ## [@GlennLuk · 2026-12-17T12:21:29+00:00](<https://x.com/i/status/2133538066954649865>)
 
-<!-- radar-post {"author":{"handle":"GlennLuk","id":"111782814","name":"Glenn"},"kind":"repost","post_id":"2133538066954649865","post_url":"https://x.com/i/status/2133538066954649865","posted_at":"2026-12-17T12:21:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","media":[{"height":1366,"id":"2133368655740104704","type":"photo","url":"https://pbs.twimg.com/media/HZs_fURXcAAhIWu.jpg","width":4096}],"post_id":"2133371807805624704","post_url":"https://x.com/i/status/2133371807805624704","posted_at":"2026-12-17T01:20:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/TRUUBNNqnz"],"media":[{"height":1298,"id":"2132910397057335296","type":"photo","url":"https://pbs.twimg.com/media/HZmetJpXAAAeN6v.jpg","width":1732}],"post_id":"2132913185137262684","post_url":"https://x.com/i/status/2132913185137262684","posted_at":"2026-12-15T18:58:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"quote","post_id":"2132607433767895185","post_url":"https://x.com/i/status/2132607433767895185","posted_at":"2026-12-14T22:43:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"reply","post_id":"2132596163870109800","post_url":"https://x.com/i/status/2132596163870109800","posted_at":"2026-12-14T21:58:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2132594997040168961"},"quotes":"https://x.com/i/status/2132596163870109800"},"quotes":"https://x.com/i/status/2132607433767895185"},"quotes":"https://x.com/i/status/2132913185137262684"},"quotes":"https://x.com/i/status/2133371807805624704","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+<!-- radar-post {"author":{"handle":"GlennLuk","id":"111782814","name":"Glenn"},"kind":"repost","post_id":"2133538066954649865","post_url":"https://x.com/i/status/2133538066954649865","posted_at":"2026-12-17T12:21:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","media":[{"height":1366,"id":"2133368655740104704","type":"photo","url":"https://pbs.twimg.com/media/HZs_fURXcAAhIWu.jpg","width":4096}],"post_id":"2133371807805624704","post_url":"https://x.com/i/status/2133371807805624704","posted_at":"2026-12-17T01:20:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/TRUUBNNqnz"],"media":[{"height":1298,"id":"2132910397057335296","type":"photo","url":"https://pbs.twimg.com/media/HZmetJpXAAAeN6v.jpg","width":1732}],"post_id":"2132913185137262684","post_url":"https://x.com/i/status/2132913185137262684","posted_at":"2026-12-15T18:58:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"quote","post_id":"2132607433767895185","post_url":"https://x.com/i/status/2132607433767895185","posted_at":"2026-12-14T22:43:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"reply","post_id":"2132596163870109800","post_url":"https://x.com/i/status/2132596163870109800","posted_at":"2026-12-14T21:58:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/o8whxar9Rk"],"media":[{"height":1302,"id":"2129765541657104384","type":"photo","url":"https://pbs.twimg.com/media/HY5yeeVW0AAUr_I.jpg","width":2308}],"post_id":"2129767271602270647","post_url":"https://x.com/i/status/2129767271602270647","posted_at":"2026-12-07T02:37:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AssaadRazzouk","id":"401775393","name":"Assaad Razzouk"},"kind":"original","media":[{"height":2536,"id":"2129624753447305216","type":"photo","url":"https://pbs.twimg.com/media/HY3ybhYbAAAUbqW.jpg","width":4027}],"post_id":"2129624923136213301","post_url":"https://x.com/i/status/2129624923136213301","posted_at":"2026-12-06T17:12:02+00:00"},"quotes":"https://x.com/i/status/2129624923136213301"},"quotes":"https://x.com/i/status/2129767271602270647","reply_context":"inline","reply_post":{"author":{"handle":"PhiPho","id":"1879471618327736320","name":"PhiPho"},"kind":"reply","post_id":"2132594997040168961","post_url":"https://x.com/i/status/2132594997040168961","posted_at":"2026-12-14T21:54:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/dGktY1FUh0"],"media":[{"height":1005,"id":"2132538298828472320","type":"photo","url":"https://pbs.twimg.com/media/HZhMSLuWQAAOa_s.jpg","width":2057}],"post_id":"2132538955547459639","post_url":"https://x.com/i/status/2132538955547459639","posted_at":"2026-12-14T18:11:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/bAft4dWnXt"],"media":[{"height":1600,"id":"2132297244619513856","type":"photo","url":"https://pbs.twimg.com/media/HZdxC-0XIAAAlZG.jpg","width":3360}],"post_id":"2132299135676289183","post_url":"https://x.com/i/status/2132299135676289183","posted_at":"2026-12-14T02:18:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/3ZMuDMyOH1"],"media":[{"height":660,"id":"2132272622373072896","type":"photo","url":"https://pbs.twimg.com/media/HZdapxzWcAAxJXL.jpg","width":1070}],"post_id":"2132272625145573792","post_url":"https://x.com/i/status/2132272625145573792","posted_at":"2026-12-14T00:33:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/YizTxkEiYn"],"media":[{"height":1003,"id":"2131879827418296320","type":"photo","url":"https://pbs.twimg.com/media/HZX1aGkWsAAcvOD.jpg","width":1200}],"post_id":"2131879836419514485","post_url":"https://x.com/i/status/2131879836419514485","posted_at":"2026-12-12T22:32:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SawyerMerritt","id":"243013409","name":"Sawyer Merritt"},"kind":"original","links":["https://t.co/LXxGi8idQk"],"media":[{"height":1003,"id":"2131866188690968576","type":"photo","url":"https://pbs.twimg.com/media/HZXpAOWXUAA-zSD.jpg","width":1200}],"post_id":"2131866193086800088","post_url":"https://x.com/i/status/2131866193086800088","posted_at":"2026-12-12T21:38:03+00:00"},"quotes":"https://x.com/i/status/2131866193086800088"},"quotes":"https://x.com/i/status/2131879836419514485"},"quotes":"https://x.com/i/status/2132272625145573792"},"quotes":"https://x.com/i/status/2132299135676289183"},"reply_to":"https://x.com/i/status/2132538955547459639"},"reply_to":"https://x.com/i/status/2132594997040168961"},"quotes":"https://x.com/i/status/2132596163870109800"},"quotes":"https://x.com/i/status/2132607433767895185"},"quotes":"https://x.com/i/status/2132913185137262684"},"quotes":"https://x.com/i/status/2133371807805624704","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
 
 <!-- radar-text text -->
 > It might be a bit tricky for some to wrap their heads around, but one of the key objectives of China investing in new coal capacity is to ultimately reduce coal usage.
@@ -308156,7 +308156,129 @@
 >
 > Coal is flat (down slightly).
 
-**Reply to** · <https://x.com/i/status/2132594997040168961> · link only
+**Reply to** · <https://x.com/i/status/2132594997040168961>
+
+**Quote** · <https://x.com/i/status/2129767271602270647>
+
+###### [@PhiPho · 2026-12-14T21:54:03+00:00](<https://x.com/i/status/2132594997040168961>) · Reply context for [@JessePeltan](<https://x.com/i/status/2132596163870109800>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.text -->
+> @JessePeltan @tphuang China replaced oil with EVs powered by coal.
+
+**Reply to** · <https://x.com/i/status/2132538955547459639>
+
+###### [@JessePeltan · 2026-12-14T18:11:22+00:00](<https://x.com/i/status/2132538955547459639>) · Reply context for [@PhiPho](<https://x.com/i/status/2132594997040168961>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.reply_post.text -->
+> "oil consumption never goes down" https://t.co/dGktY1FUh0
+
+**Quote** · <https://x.com/i/status/2132299135676289183>
+
+**Links** · <https://t.co/dGktY1FUh0>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZhMSLuWQAAOa_s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZhMSLuWQAAOa_s.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZhMSLuWQAAOa_s?format=jpg&amp;name=orig>)
+
+###### [@JessePeltan · 2026-12-14T02:18:24+00:00](<https://x.com/i/status/2132299135676289183>) · Quoted by [@JessePeltan](<https://x.com/i/status/2132538955547459639>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.reply_post.quote_post.text -->
+> 5 GW of solar can power 1 million Cybercabs, saving &amp;gt;2 billion gallons of fuel per year.
+>
+> solar + EVs + autonomy will crater oil demand https://t.co/bAft4dWnXt
+
+**Quote** · <https://x.com/i/status/2132272625145573792>
+
+**Links** · <https://t.co/bAft4dWnXt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZdxC-0XIAAAlZG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZdxC-0XIAAAlZG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZdxC-0XIAAAlZG?format=jpg&amp;name=orig>)
+
+###### [@JessePeltan · 2026-12-14T00:33:04+00:00](<https://x.com/i/status/2132272625145573792>) · Quoted by [@JessePeltan](<https://x.com/i/status/2132299135676289183>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.reply_post.quote_post.quote_post.text -->
+> Tesla succeeding means the U.S. won’t spend $1 trillion/year on oil anymore
+>
+> That’s all this is about.
+>
+> The American people are their cash cow, and they will play dirty to keep it that way. https://t.co/3ZMuDMyOH1
+
+**Quote** · <https://x.com/i/status/2131879836419514485>
+
+**Links** · <https://t.co/3ZMuDMyOH1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZdapxzWcAAxJXL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZdapxzWcAAxJXL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZdapxzWcAAxJXL?format=jpg&amp;name=orig>)
+
+###### [@JessePeltan · 2026-12-12T22:32:16+00:00](<https://x.com/i/status/2131879836419514485>) · Quoted by [@JessePeltan](<https://x.com/i/status/2132272625145573792>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.reply_post.quote_post.quote_post.quote_post.text -->
+> When you read stuff like this, remember that every robotaxi displaces the oil demand of ~10 cars
+>
+> …and the solvency of petrostates depends entirely on stopping electric vehicles. https://t.co/YizTxkEiYn
+
+**Quote** · <https://x.com/i/status/2131866193086800088>
+
+**Links** · <https://t.co/YizTxkEiYn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZX1aGkWsAAcvOD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZX1aGkWsAAcvOD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZX1aGkWsAAcvOD?format=jpg&amp;name=orig>)
+
+###### [@SawyerMerritt · 2026-12-12T21:38:03+00:00](<https://x.com/i/status/2131866193086800088>) · Quoted by [@JessePeltan](<https://x.com/i/status/2131879836419514485>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.reply_post.reply_post.quote_post.quote_post.quote_post.quote_post.text -->
+> Imagine thinking saving lives is not a "tangible benefit."
+>
+> Absolute garbage article https://t.co/LXxGi8idQk
+
+**Links** · <https://t.co/LXxGi8idQk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZXpAOWXUAA-zSD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZXpAOWXUAA-zSD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZXpAOWXUAA-zSD?format=jpg&amp;name=orig>)
+
+###### [@JessePeltan · 2026-12-07T02:37:41+00:00](<https://x.com/i/status/2129767271602270647>) · Quoted by [@JessePeltan](<https://x.com/i/status/2132596163870109800>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.quote_post.text -->
+> China is rapidly electrifying transport, including heavy trucks.
+>
+> Electricity consumption is also growing rapidly, but coal is falling because solar (and wind) are growing even faster than consumption.
+>
+> This is a good strategy and should be widely implemented. https://t.co/o8whxar9Rk
+
+**Quote** · <https://x.com/i/status/2129624923136213301>
+
+**Links** · <https://t.co/o8whxar9Rk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY5yeeVW0AAUr_I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY5yeeVW0AAUr_I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY5yeeVW0AAUr_I?format=jpg&amp;name=orig>)
+
+###### [@AssaadRazzouk · 2026-12-06T17:12:02+00:00](<https://x.com/i/status/2129624923136213301>) · Quoted by [@JessePeltan](<https://x.com/i/status/2129767271602270647>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.quote_post.quote_post.text -->
+> Remember when heavy trucks were "impossible" to electrify? In China, e-heavy trucks hit 57% of sales in October, and November points to massive 67% share. They delete 250,000 barrels of diesel/day ($9B a year at today's prices), with just 8% of the fleet electrified - and deployment is accelerating
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HY3ybhYbAAAUbqW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HY3ybhYbAAAUbqW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HY3ybhYbAAAUbqW?format=jpg&amp;name=orig>)
 
 ## [@UnslothAI · 2026-12-17T12:25:55+00:00](<https://x.com/i/status/2133539182903754816>)
 
