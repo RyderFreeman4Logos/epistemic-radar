@@ -295572,6 +295572,17 @@
 
 **Links** · <https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/> · <https://t.co/efbyFWU5WF>
 
+## [@ErvinZhuang · 2026-12-18T01:24:04+00:00](<https://x.com/i/status/2133735011216175442>)
+
+<!-- radar-post {"author":{"handle":"ErvinZhuang","id":"862612366898245632","name":"Ervin Zhuang"},"kind":"repost","post_id":"2133735011216175442","post_url":"https://x.com/i/status/2133735011216175442","posted_at":"2026-12-18T01:24:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133407300060950929","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> @wquguru 我前两一阵就在想，以前学校考试的名词解释是为了我们能与人沟通。现在学好名词解释可以和AI沟通了
+
+**Reply to** · <https://x.com/i/status/2133407300060950929> · archived separately
+
+**Reposted by** @wquguru · repost time unknown
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
