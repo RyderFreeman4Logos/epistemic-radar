@@ -287234,6 +287234,25 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@josusanmartin · 2026-12-15T16:53:11+00:00](<https://x.com/i/status/2132881667069014469>)
+
+<!-- radar-post {"author":{"handle":"josusanmartin","id":"14076760","name":"Josu San Martin"},"kind":"repost","media":[{"height":548,"id":"2132881550337290240","type":"photo","url":"https://pbs.twimg.com/media/HZmEeDPWsAAvt5F.jpg","width":1894}],"post_id":"2132881667069014469","post_url":"https://x.com/i/status/2132881667069014469","posted_at":"2026-12-15T16:53:11+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> I just helped a friend recover 150k USDC he had lost 4 years ago because of a passphrase!! I failed to help him back then.
+>
+> The funniest thing is that while trying to unsuccessfully brute-force the passphrase, I just told Neon to get creative and "Let's assume the user is stupid".
+>
+> See how happy Neon was.
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZmEeDPWsAAvt5F?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmEeDPWsAAvt5F.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZmEeDPWsAAvt5F?format=jpg&amp;name=orig>)
+
 ## [@mathsboi42 · 2026-12-15T16:54:55+00:00](<https://x.com/i/status/2132882104266469670>)
 
 <!-- radar-post {"author":{"handle":"mathsboi42","id":"1779566434148085760","name":"Mathsboi42🏳️‍🌈"},"kind":"repost","links":["https://t.co/cpT9YdZjOe"],"media":[{"duration":0,"format":"video/mp4","height":390,"id":"2132882098046238720","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HZmE97nWAAAXKyP.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HZmE97nWAAAXKyP.mp4","width":480}],"post_id":"2132882104266469670","post_url":"https://x.com/i/status/2132882104266469670","posted_at":"2026-12-15T16:54:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132612939320553826","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -294364,6 +294383,38 @@
 
 **Links** · <https://t.co/54yVJruezC> · <https://www.sealsq.com/investors/news-releases/sealsq-announces-plans-to-redomicile-its-u.s.-subsidiary-to-dallas-texas-accelerating-its-made-in-usa-semiconductor-strategy>
 
+## [@coldniko · 2026-12-17T14:37:25+00:00](<https://x.com/i/status/2133572278445363316>)
+
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","post_id":"2133572278445363316","post_url":"https://x.com/i/status/2133572278445363316","posted_at":"2026-12-17T14:37:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alibaba_cloud","id":"3421843274","name":"Alibaba Cloud"},"kind":"original","links":["https://t.co/gESSTwukHA","https://t.co/gie0AaFYlc","https://youtu.be/H0TlUk_OuzE"],"media":[{"height":1080,"id":"2133496507467022336","type":"photo","url":"https://pbs.twimg.com/media/HZuzxREbwAAVDLE.jpg","width":1920},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/H0TlUk_OuzE/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/H0TlUk_OuzE","width":1280}],"post_id":"2133496535673716943","post_url":"https://x.com/i/status/2133496535673716943","posted_at":"2026-12-17T09:36:27+00:00"},"quotes":"https://x.com/i/status/2133496535673716943","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Amazing talk with Steve from @alibaba_cloud &amp;amp; Thank you for the opportunity to see China for the first time!
+
+**Quote** · <https://x.com/i/status/2133496535673716943>
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+### [@alibaba_cloud · 2026-12-17T09:36:27+00:00](<https://x.com/i/status/2133496535673716943>) · Quoted by [@coldniko](<https://x.com/i/status/2133572278445363316>)
+
+<!-- radar-text quote_post.text -->
+> One developer. One inference engine. Built with AI agents.
+>
+> @coldniko, solo maintainer of Strata and Qwen Ambassador, on why big open models belong on the hardware you already own.
+>
+> Watch here: https://t.co/gESSTwukHA
+>
+> #AlibabaCloud #Qwen https://t.co/gie0AaFYlc
+
+**Links** · <https://t.co/gESSTwukHA> · <https://t.co/gie0AaFYlc> · <https://youtu.be/H0TlUk_OuzE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZuzxREbwAAVDLE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZuzxREbwAAVDLE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZuzxREbwAAVDLE?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/H0TlUk_OuzE>) · [Cover](<https://img.youtube.com/vi/H0TlUk_OuzE/maxresdefault.jpg>)
+
 ## [@AndyMasley · 2026-12-17T14:39:47+00:00](<https://x.com/i/status/2133572873629442391>)
 
 <!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2133572873629442391","post_url":"https://x.com/i/status/2133572873629442391","posted_at":"2026-12-17T14:39:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"eigen_paul","id":"1827664240431259649","name":"eigenpaul"},"kind":"original","post_id":"2133365764451152028","post_url":"https://x.com/i/status/2133365764451152028","posted_at":"2026-12-17T00:56:48+00:00"},"quotes":"https://x.com/i/status/2133365764451152028","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
@@ -294956,6 +295007,18 @@
 <!-- radar-text quote_post.text -->
 > SITUATION DETECTED: Anthropic co-founder Jack Clark told people to "get some sleep" over Christmas, warning 2027 will feel 10x faster than 2026 and people will look back on this as a demarcation point between historical eras and one of the defining moments in human history.
 
+## [@mr_r0b0t · 2026-12-17T17:43:12+00:00](<https://x.com/i/status/2133619033090216029>)
+
+<!-- radar-post {"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"repost","post_id":"2133619033090216029","post_url":"https://x.com/i/status/2133619033090216029","posted_at":"2026-12-17T17:43:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133619030506553517","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This couldn’t have happened without the tireless input and efforts from @ViC305, @turboderp_, @Blackfrost_AI, @justinn_builds, @NeoAIForecast, @cfontes, @Blackwellboy, @WescheNex1q, @aijoey, @0xWhiteMage, @ExileAI_0, and @SixZzshOtRipZz
+> Huge love and thanks to each of you!
+
+**Reply to** · <https://x.com/i/status/2133619030506553517> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@aaronscher · 2026-12-17T17:49:57+00:00](<https://x.com/i/status/2133620732014002271>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2133620732014002271","post_url":"https://x.com/i/status/2133620732014002271","posted_at":"2026-12-17T17:49:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133509083760050189","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -295314,7 +295377,7 @@
 
 ## [@Blackfrost_AI · 2026-12-17T23:10:33+00:00](<https://x.com/i/status/2133701413150851509>)
 
-<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost_AI | Cybersecurity AI Models, API & Private Hosting","url":"http://Blackfrostai.com"},"links":["http://Blackfrostai.com","https://t.co/WXQLJRJdzI"],"post_id":"2133701413150851509","post_url":"https://x.com/i/status/2133701413150851509","posted_at":"2026-12-17T23:10:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133619033090216029","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost_AI | Cybersecurity AI Models, API & Private Hosting","url":"http://Blackfrostai.com"},"links":["http://Blackfrostai.com","https://t.co/WXQLJRJdzI"],"post_id":"2133701413150851509","post_url":"https://x.com/i/status/2133701413150851509","posted_at":"2026-12-17T23:10:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133619033090216029","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > I wanna give a big congratulations to this entire team because what they put together was designed to enhance local AI and it did just that
@@ -295325,7 +295388,7 @@
 >
 > Stay Frosty
 
-**Quote** · <https://x.com/i/status/2133619033090216029> · shown elsewhere
+**Quote** · <https://x.com/i/status/2133619033090216029> · archived separately
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
