@@ -310312,6 +310312,15 @@
 
 **Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
 
+## [@foldingmachiner · 2026-12-17T23:58:51+00:00](<https://x.com/i/status/2133713568818487314>)
+
+<!-- radar-post {"author":{"handle":"foldingmachiner","id":"737022907805667328","name":"Some Guy On The Internet ⏹️"},"kind":"repost","post_id":"2133713568818487314","post_url":"https://x.com/i/status/2133713568818487314","posted_at":"2026-12-17T23:58:51+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> Hey everyone it's Our Most Aligned Model Yet, we fixed the bizarre misaligned behaviors that the lesswrong people predicted. How did we make this happen? Uh, we, uh, selected for a more aligned persona! Haha, what do you mean "how does that work?" Basically we have no idea. But it might have something to do with the fact that we did (midtraining intervention that basically amounts to training on test) Also we're doing lots of high compute reinforcement learning. (model is more capable and exhibits new more concerning bizarre misaligned behaviors that the lesswrong people predicted) we have no idea why this is happening but we're pretty sure it's because we pretrained on lesswrong and has nothing to do with the high compute RL. What do you mean, "what happens if they start faking alignment?" That won't happen. Well, yes, we did see that it can happen in theory, but that's because of pretraining data that incentivized the AI to act like a consequentialist, which is not at all something that could happen from our large amounts of high compute RL
+
+**Reposted by** @DKokotajlo · repost time unknown
+
 ## [@w01fe · 2026-12-18T00:09:36+00:00](<https://x.com/i/status/2133716271439155328>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2133716271439155328","post_url":"https://x.com/i/status/2133716271439155328","posted_at":"2026-12-18T00:09:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -310688,6 +310697,15 @@
 > 🔔 Hit follow and hit the notification bell, because a rename is due.
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@ollama · 2026-12-18T02:23:13+00:00](<https://x.com/i/status/2133749898701054000>)
+
+<!-- radar-post {"author":{"handle":"ollama","id":"1688410127378829312","name":"ollama"},"kind":"repost","post_id":"2133749898701054000","post_url":"https://x.com/i/status/2133749898701054000","posted_at":"2026-12-18T02:23:13+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> ❤️ open models must win.
+
+**Reposted by** @0xBakeer · repost time unknown
 
 ## [@BoringBiz_ · 2026-12-18T02:26:55+00:00](<https://x.com/i/status/2133750830578667717>)
 
@@ -311179,6 +311197,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZzd1y_agAALn4M?format=jpg&amp;name=orig>)
 
+## [@coldniko · 2026-12-18T07:19:50+00:00](<https://x.com/i/status/2133824543429169398>)
+
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.34","https://t.co/IyzJ4GCnbu","https://t.co/iY7fjoiQny"],"media":[{"height":1152,"id":"2133824537624023040","type":"photo","url":"https://pbs.twimg.com/media/HZzeHIoXkAAlUZY.jpg","width":2048}],"post_id":"2133824543429169398","post_url":"https://x.com/i/status/2133824543429169398","posted_at":"2026-12-18T07:19:50+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Qwen4-35B-A3B now runs on @AMD laptops and mini pc’s without dedicated GPU 👀
+>
+> - Performance improvements across all setups
+> - More robust engine and loading
+> - Lots of issues fixed
+>
+> More at: https://t.co/IyzJ4GCnbu https://t.co/iY7fjoiQny
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://github.com/Niko1221/Strata/releases/tag/v0.2.34> · <https://t.co/IyzJ4GCnbu> · <https://t.co/iY7fjoiQny>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzeHIoXkAAlUZY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzeHIoXkAAlUZY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzeHIoXkAAlUZY?format=jpg&amp;name=orig>)
+
 ## [@ring_hyacinth · 2026-12-18T07:24:02+00:00](<https://x.com/i/status/2133825599965909496>)
 
 <!-- radar-post {"author":{"handle":"ring_hyacinth","id":"1515128158835691526","name":"Ring Hyacinth"},"kind":"repost","links":["https://simonxxooxxoo.github.io/jinsha-submerged-sun/","https://t.co/AEhY6KmqIf"],"media":[{"duration":468.16,"format":"video/mp4","height":1080,"id":"2133811319208083456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133811319208083456/vid/avc1/1920x1080/7x9JryqIdn_89qX3.mp4","width":1920}],"post_id":"2133825599965909496","post_url":"https://x.com/i/status/2133825599965909496","posted_at":"2026-12-18T07:24:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -311552,6 +311593,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA?format=jpg&amp;name=orig>)
 
+## [@MistralAI · 2026-12-18T18:58:44+00:00](<https://x.com/i/status/2134000429050495338>)
+
+<!-- radar-post {"author":{"handle":"MistralAI","id":"1667249535519805451","name":"Mistral"},"kind":"repost","links":["https://t.co/OVU8TqJVkc","https://x.com/0xBakeer/status/2133820960138563824"],"post_id":"2134000429050495338","post_url":"https://x.com/i/status/2134000429050495338","posted_at":"2026-12-18T18:58:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133820960138563824","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Yesterday, we introduced you to Mistral 5, aka the NemoChonks 😺😺
+>
+> Today, you've been introducing us to their talents 🐾
+>
+> A collection of favorites from our incredible community 🧵👇
+>
+> https://t.co/OVU8TqJVkc
+
+**Quote** · <https://x.com/i/status/2133820960138563824> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Links** · <https://t.co/OVU8TqJVkc> · <https://x.com/0xBakeer/status/2133820960138563824>
+
 ## [@xereeto · 2026-12-18T18:59:30+00:00](<https://x.com/i/status/2134000622005584068>)
 
 <!-- radar-post {"author":{"handle":"xereeto","id":"430255134","name":"kaylee ⏩"},"kind":"repost","post_id":"2134000622005584068","post_url":"https://x.com/i/status/2134000622005584068","posted_at":"2026-12-18T18:59:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"baym","id":"15639858","name":"Michael Baym"},"kind":"quote","post_id":"2133952661582127344","post_url":"https://x.com/i/status/2133952661582127344","posted_at":"2026-12-18T15:48:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133613477864284239"},"quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -311634,12 +311694,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @allTheYud, @danrobinson · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @DKokotajlo, @allTheYud, @danrobinson · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
