@@ -295889,6 +295889,39 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@Kenntnis22 · 2026-12-18T00:35:00+00:00](<https://x.com/i/status/2133722663612997942>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":2712,"id":"2133613034912301056","type":"photo","url":"https://pbs.twimg.com/media/HZwdwDoXQAAbCay.jpg","width":1220},{"height":2712,"id":"2133613065035730944","type":"photo","url":"https://pbs.twimg.com/media/HZwdxz2WUAA1mda.jpg","width":1220},{"height":2712,"id":"2133613100628664320","type":"photo","url":"https://pbs.twimg.com/media/HZwdz4cXYAAgiUS.jpg","width":1220},{"height":1567,"id":"2133614684683083776","type":"photo","url":"https://pbs.twimg.com/media/HZwfQFgXoAAsLFT.jpg","width":720}],"post_id":"2133722663612997942","post_url":"https://x.com/i/status/2133722663612997942","posted_at":"2026-12-18T00:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 文联干部跳舞视频几乎在所有平台集体翻车，评论区不是骂声，就是嘲讽。
+>
+> 有网友说：“我吃不上肉是我没本事，我认。不过麻烦吃上肉的，不要吧唧嘴。怎么就那么高兴呢？”
+>
+> 有网友阴阳怪气：“看他们这么幸福，我就算累死也值啊。”
+>
+> 面对汹涌的舆论，有网友指出了问题所在：“本质还是想骂大象，但不敢，只好对着稻草人指桑骂槐。”
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwdwDoXQAAbCay?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwdwDoXQAAbCay.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwdwDoXQAAbCay?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZwdxz2WUAA1mda?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwdxz2WUAA1mda.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwdxz2WUAA1mda?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZwdz4cXYAAgiUS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwdz4cXYAAgiUS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwdz4cXYAAgiUS?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZwfQFgXoAAsLFT?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwfQFgXoAAsLFT.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwfQFgXoAAsLFT?format=jpg&amp;name=orig>)
+
 ## [@marcoarment · 2026-12-18T00:40:11+00:00](<https://x.com/i/status/2133723970650444150>)
 
 <!-- radar-post {"author":{"handle":"marcoarment","id":"14231571","name":"Marco Arment"},"kind":"repost","link_card":{"title":"GitHub - marcoarment/flame: Forecast's modifications to the LAME MP3 encoder","url":"https://github.com/marcoarment/flame"},"links":["https://atp.fm/722","https://github.com/marcoarment/flame","https://t.co/pfAADjZF8U","https://t.co/wZjrMBrdrn"],"post_id":"2133723970650444150","post_url":"https://x.com/i/status/2133723970650444150","posted_at":"2026-12-18T00:40:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -296067,6 +296100,51 @@
 **Reply to** · <https://x.com/i/status/2133407300060950929> · archived separately
 
 **Reposted by** @wquguru · repost time unknown
+
+## [@Kenntnis22 · 2026-12-18T01:35:00+00:00](<https://x.com/i/status/2133737763581350012>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/U0vdtCsE6u","https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/"],"media":[{"height":746,"id":"2133684281926946816","type":"photo","url":"https://pbs.twimg.com/media/HZxejLcXEAAZbz_.jpg","width":1491},{"height":820,"id":"2133684603667771392","type":"photo","url":"https://pbs.twimg.com/media/HZxe16BWcAAiknU.jpg","width":1483}],"post_id":"2133737763581350012","post_url":"https://x.com/i/status/2133737763581350012","posted_at":"2026-12-18T01:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 没有美国，欧洲还能并肩作战吗？北约正面临“碎片化”风险
+>
+> 今年5月，美国把驻欧洲的旅级战斗队从4个削减到3个。6月，国防部长赫格塞思（Pete Hegseth）宣布再对美国在欧兵力态势进行为期六个月的审查。美国欧洲司令部也宣布削减承诺投入北约的战机、加油机和舰艇。没有美国，欧洲该怎么防卫？
+>
+> 布鲁塞尔自由大学安全、外交与战略中心（CSDS）主任、埃尔卡诺皇家研究所（Elcano Royal Institute）布鲁塞尔办公室主任路易斯·西蒙（Luis Simón），12月17日在美国防务网站《岩上战争》（War on the Rocks）发表《欧洲的黏合剂：北约3.0与碎片化风险》（Europe’s Glue: NATO 3.0 and the Risk of Fragmentation）指出，关键问题不在于欧洲能否在没有美国的情况下作战，而在于欧洲“能否一起作战”。
+>
+> 西蒙援引学术研究称，不对称同盟比对称同盟更团结、更持久，因为对称同盟中的盟友总在互相提防、计较相对地位，法德近期围绕“未来空战系统”（Future Combat Air System）的争执就是一例。北约的凝聚力，恰恰建立在美国的存在与领导之上。
+>
+> 耐人寻味的是，最积极准备“没有美国的战争”的，反而是美国最亲密的盟友：波罗的海国家、北欧国家和波兰。这些前线盟友是在为一个自己想要避免的“美国缺席”做准备，法国则看到了推进其长期追求的战略自主的机会。
+>
+> 西蒙指出，加油机、战略运输等支援能力较易补足，指挥控制、太空资产和全战区情报融合则难以替代。欧洲既无公认的领导者，也没有哪个国家能提供全套战略支援能力，由各国首都逐项谈判的委员会难以有效决策，战时尤其致命。他写道：“在统一的欧洲国家出现之前，美国作为欧洲的军事整合者纵然糟糕，其他选项却只会更糟。”
+>
+> 路易斯·西蒙认为，美国缺席将使北约在三个层面面临碎片化：
+>
+> 地理上：从塔林到伦敦的北欧地区或可形成相对连贯的威慑架构；中欧的凝聚力主要取决于德波合作；南欧最难，罗马尼亚、保加利亚和黑海构成欧洲的“软肋”，法国与土耳其、希腊与土耳其摩擦不断。失去全战区视野，俄罗斯就能在一处集结兵力，在别处施压。
+>
+> 作战方式方面：欧洲应追求的“速胜、前沿取胜”战略恰恰最依赖整合，否则消耗战很可能成为默认选项，而这可能正中俄罗斯下怀，因为俄罗斯的战时经济早已动员，欧洲的优势只是潜在的。
+>
+> 核武器与常规方面：欧洲可能形成美英和法国主导的两条“核—常规链条”，若两者无法衔接，俄罗斯可能试探盟国之间的缝隙。
+>
+> 西蒙与北约总部前资深文职官员迪亚哥·鲁伊斯·帕尔默（Diego Ruiz Palmer）建议，组建由法国、德国和波兰分别牵头的三个集团军级司令部，并整合空中和海上指挥机构；同时把美国绑定在战略层面的整合角色上。盟军欧洲最高司令一职将继续由美国人担任，前提是该职位不沦为“空壳”。
+>
+> 美国《2026年国防战略》（2026 National Defense Strategy）提出美国在北约扮演“关键但更有限”的角色，充当北约的“黏合剂”正契合这一精神。在最坏的情况下，强有力的次区域层级将成为欧洲的退路，支撑起一个“碎片化、次优，但但愿仍能运转的威慑架构”。
+>
+> * 原文链接：https://t.co/U0vdtCsE6u
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/U0vdtCsE6u> · <https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxejLcXEAAZbz_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxejLcXEAAZbz_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxejLcXEAAZbz_?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZxe16BWcAAiknU?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxe16BWcAAiknU.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxe16BWcAAiknU?format=jpg&amp;name=orig>)
 
 ## [@JeffLadish · 2026-12-18T02:32:42+00:00](<https://x.com/i/status/2133752285205512608>)
 
