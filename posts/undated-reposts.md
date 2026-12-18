@@ -83100,7 +83100,7 @@
 **Transluce Careers**
 
 <!-- radar-text link_card.description -->
-> Transluce is a fast-moving research lab building the public tech stack for understanding and debugging AI systems. We build world-class, AI-backed analysis tools and use these to set industry...
+> Transluce is a nonprofit research lab dedicated to public understanding and oversight of AI. We put what we learn in the hands of labs, policymakers &amp; the public. Learn more about us at transluce.org...
 
 **Links** · <https://jobs.gem.com/transluce/am9icG9zdDoq-FKTd-JXCK4eCHw1wzGA> · <https://t.co/z0LwupGoe9>
 
@@ -294380,6 +294380,32 @@
 <!-- radar-text quote_post.text -->
 > imagine reading steam engine twitter all week in 1780 and then walking through the village and everyone is just milking cows like nothing is happening
 
+## [@aaronscher · 2026-12-17T15:13:25+00:00](<https://x.com/i/status/2133581337437053032>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","link_card":{"title":"The Closing Window: How Governments Could Lose Their Ability to...","url":"https://arxiv.org/abs/2608.05173"},"links":["http://intelligence.org/agreementshort","https://arxiv.org/abs/2507.10618","https://arxiv.org/abs/2511.10783","https://arxiv.org/abs/2606.19262","https://arxiv.org/abs/2606.28694","https://arxiv.org/abs/2608.05173","https://t.co/P4kDjpppIN","https://t.co/U6omhvmS1J","https://t.co/YgIsUbrnHI","https://t.co/jY5dYGKLGv","https://t.co/nOvJXSzaz8","https://t.co/tsx2HR44fv"],"post_id":"2133581337437053032","post_url":"https://x.com/i/status/2133581337437053032","posted_at":"2026-12-17T15:13:25+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> As AI policy gets more attention, it's easy to forget the work that's already been done. Here are 5 papers from my team in the past 2 years that you might not be aware of but are quite good IMO:
+>
+> 1. The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI. Lists the most likely points of no return for AI governance. https://t.co/jY5dYGKLGv&#32;
+>
+> 2. An International Agreement to Prevent the Premature Creation of Artificial Superintelligence. A comprehensive plan for an international halt on AI escalation. https://t.co/nOvJXSzaz8. One pager: https://t.co/U6omhvmS1J
+>
+> 3. Compute Requirements for Algorithmic Innovation in Frontier AI Models. Ever wondered how much compute was needed to invent the transformer? This paper is the closest thing to answering that kind of question, even though it is flawed in various ways. https://t.co/P4kDjpppIN
+>
+> 4. Detecting Hidden ML Training With Zero-Overhead Telemetry. Technical work on how governments could verify what chips are doing by looking at their power draw or similar. https://t.co/YgIsUbrnHI
+>
+> 5. Verifying Restrictions on Frontier AI Research. Early work trying to figure out “if we needed to ban or restrict AI research as part of an international agreement, how would we check that everyone was following the rules?” Seems hard but here are all the decent options I thought of. https://t.co/tsx2HR44fv
+
+**Reposted by** @robbensinger · repost time unknown
+
+**The Closing Window: How Governments Could Lose Their Ability to...**
+
+<!-- radar-text link_card.description -->
+> As AI capabilities advance, AI systems will pose greater risks to national security and potentially humanity as a whole. Governments may eventually conclude that these risks warrant restraining AI...
+
+**Links** · <http://intelligence.org/agreementshort> · <https://arxiv.org/abs/2507.10618> · <https://arxiv.org/abs/2511.10783> · <https://arxiv.org/abs/2606.19262> · <https://arxiv.org/abs/2606.28694> · <https://arxiv.org/abs/2608.05173> · <https://t.co/P4kDjpppIN> · <https://t.co/U6omhvmS1J> · <https://t.co/YgIsUbrnHI> · <https://t.co/jY5dYGKLGv> · <https://t.co/nOvJXSzaz8> · <https://t.co/tsx2HR44fv>
+
 ## [@FakePsyho · 2026-12-17T15:16:11+00:00](<https://x.com/i/status/2133582032429002943>)
 
 <!-- radar-post {"author":{"handle":"FakePsyho","id":"593047872","name":"Psyho"},"kind":"repost","media":[{"height":732,"id":"2133579247440551937","type":"photo","url":"https://pbs.twimg.com/media/HZv_BXfW4AEIbFj.png","width":1057}],"post_id":"2133582032429002943","post_url":"https://x.com/i/status/2133582032429002943","posted_at":"2026-12-17T15:16:11+00:00","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
@@ -294595,6 +294621,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=orig>)
+
+## [@hendrycks · 2026-12-17T16:45:12+00:00](<https://x.com/i/status/2133604435553362385>)
+
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","post_id":"2133604435553362385","post_url":"https://x.com/i/status/2133604435553362385","posted_at":"2026-12-17T16:45:12+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @robertwiblin At a different event this week an Anthropic policy person was saying how mechanistic interpretability is nearly solved (they can label a lot of neurons) so their models are extremely aligned, and not to worry about RSI because Dario’s top focus is pacing.
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@ViC305 · 2026-12-17T16:55:00+00:00](<https://x.com/i/status/2133606901271449841>)
 
@@ -294821,6 +294856,37 @@
 
 **Links** · <https://anthropic.com/conjectures> · <https://t.co/FZnf3gPGIy>
 
+## [@JayShooster · 2026-12-17T17:42:56+00:00](<https://x.com/i/status/2133618962533658994>)
+
+<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2133618962533658994","post_url":"https://x.com/i/status/2133618962533658994","posted_at":"2026-12-17T17:42:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","post_id":"2132865850202034391","post_url":"https://x.com/i/status/2132865850202034391","posted_at":"2026-12-15T15:50:20+00:00"},"quotes":"https://x.com/i/status/2132865850202034391","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I don’t want 2027 to feel 10x faster.
+>
+> I don’t know anyone who wants this.&#32;
+>
+> And so Anthropic leadership acts like this is being caused by an inevitable force of nature when they actually are more personally responsible for this happening than anyone else in the world.
+
+**Quote** · <https://x.com/i/status/2132865850202034391>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@MTSlive · 2026-12-15T15:50:20+00:00](<https://x.com/i/status/2132865850202034391>) · Quoted by [@JayShooster](<https://x.com/i/status/2133618962533658994>)
+
+<!-- radar-text quote_post.text -->
+> SITUATION DETECTED: Anthropic co-founder Jack Clark told people to "get some sleep" over Christmas, warning 2027 will feel 10x faster than 2026 and people will look back on this as a demarcation point between historical eras and one of the defining moments in human history.
+
+## [@aaronscher · 2026-12-17T17:49:57+00:00](<https://x.com/i/status/2133620732014002271>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2133620732014002271","post_url":"https://x.com/i/status/2133620732014002271","posted_at":"2026-12-17T17:49:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133509083760050189","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I agree with Simon that continued frontier AI development is a much greater threat to personal liberties than the vast majority of potential AI regulation.
+
+**Quote** · <https://x.com/i/status/2133509083760050189> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@superwuster · 2026-12-17T18:23:41+00:00](<https://x.com/i/status/2133629220953673916>)
 
 <!-- radar-post {"author":{"handle":"superwuster","id":"14636374","name":"Tim Wu"},"kind":"repost","link_card":{"title":"Exclusive: Advocacy groups ask California court to freeze frontier AI models","url":"https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"},"links":["https://t.co/4kuhMy2xIo","https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"],"post_id":"2133629220953673916","post_url":"https://x.com/i/status/2133629220953673916","posted_at":"2026-12-17T18:23:41+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -294946,6 +295012,26 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133641475132952576/vid/avc1/1080x1350/JHI4QMundkx6Ra0g.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133641475132952576/img/QLw7n1kuTJw_ZUal.jpg>)
 
+## [@MLNow · 2026-12-17T19:47:47+00:00](<https://x.com/i/status/2133650385802023219>)
+
+<!-- radar-post {"author":{"handle":"MLNow","id":"16634635","name":"Mission Local"},"kind":"repost","link_card":{"title":"‘Late stage’: Anthropic hunger striker is down 28 pounds, and weaker","url":"https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/"},"links":["https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/","https://t.co/xLg5DTfHtP"],"post_id":"2133650385802023219","post_url":"https://x.com/i/status/2133650385802023219","posted_at":"2026-12-17T19:47:47+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Elliot Callender has been on hunger strike outside Anthropic's San Francisco headquarters for 24 days. He's down from 182 to 154 pounds, and a clinic said it was unequipped to care for him.
+>
+> New from @brandonphooo:
+>
+> https://t.co/xLg5DTfHtP
+
+**Reposted by** @robbensinger · repost time unknown
+
+**‘Late stage’: Anthropic hunger striker is down 28 pounds, and weaker**
+
+<!-- radar-text link_card.description -->
+> Down 28 pounds, 22-year-old Elliot Callender aims to go for 40 days without eating until Anthropic meets his demands.
+
+**Links** · <https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/> · <https://t.co/xLg5DTfHtP>
+
 ## [@saprmarks · 2026-12-17T20:27:18+00:00](<https://x.com/i/status/2133660330526228907>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -294997,6 +295083,24 @@
 **Reposted by** @wuzhige4pixel · repost time unknown
 
 **Links** · <https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit?usp=sharing> · <https://drive.google.com/drive/folders/1dgm4pnK2iTZ2Xui4gzg61sSYj4ktS5__?usp=sharing> · <https://drive.google.com/drive/folders/1iIPWZBfqB4mI4UWUDdWKTmVVzQAVYCsy?usp=drive_link> · <https://t.co/UdgMMJl15r> · <https://t.co/kABok5mgnw> · <https://t.co/r6xm61CpyV>
+
+## [@Actuallykeltan · 2026-12-17T21:37:09+00:00](<https://x.com/i/status/2133677906111139983>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/BqLNRytEpw"],"media":[{"height":2048,"id":"2133677899018596352","type":"photo","url":"https://pbs.twimg.com/media/HZxYvpQa8AAfrfI.jpg","width":1210}],"post_id":"2133677906111139983","post_url":"https://x.com/i/status/2133677906111139983","posted_at":"2026-12-17T21:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Hang in there Elliot,
+> We’re thinking of you. https://t.co/BqLNRytEpw
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/BqLNRytEpw>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxYvpQa8AAfrfI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxYvpQa8AAfrfI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxYvpQa8AAfrfI?format=jpg&amp;name=orig>)
 
 ## [@tuttihq · 2026-12-17T21:43:24+00:00](<https://x.com/i/status/2133679479868600596>)
 
