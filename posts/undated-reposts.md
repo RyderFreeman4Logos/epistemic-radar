@@ -295889,6 +295889,28 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@marcoarment · 2026-12-18T00:40:11+00:00](<https://x.com/i/status/2133723970650444150>)
+
+<!-- radar-post {"author":{"handle":"marcoarment","id":"14231571","name":"Marco Arment"},"kind":"repost","link_card":{"title":"GitHub - marcoarment/flame: Forecast's modifications to the LAME MP3 encoder","url":"https://github.com/marcoarment/flame"},"links":["https://atp.fm/722","https://github.com/marcoarment/flame","https://t.co/pfAADjZF8U","https://t.co/wZjrMBrdrn"],"post_id":"2133723970650444150","post_url":"https://x.com/i/status/2133723970650444150","posted_at":"2026-12-18T00:40:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I made Fable, Neon, Astra, and a Mac Studio work together to DRAMATICALLY improve the 35-year-old MP3 format.
+>
+> Introducing FLAME: higher-quality MP3 encoding than I thought possible, even at 64–96 kbps.
+>
+> https://t.co/pfAADjZF8U
+>
+> Story in ATP at 2:07:31: https://t.co/wZjrMBrdrn
+
+**Reposted by** @deanwball · repost time unknown
+
+**GitHub - marcoarment/flame: Forecast's modifications to the LAME MP3 encoder**
+
+<!-- radar-text link_card.description -->
+> Forecast's modifications to the LAME MP3 encoder. Contribute to marcoarment/flame development by creating an account on GitHub.
+
+**Links** · <https://atp.fm/722> · <https://github.com/marcoarment/flame> · <https://t.co/pfAADjZF8U> · <https://t.co/wZjrMBrdrn>
+
 ## [@maxwelltani · 2026-12-18T00:53:51+00:00](<https://x.com/i/status/2133727406502609332>)
 
 <!-- radar-post {"author":{"handle":"maxwelltani","id":"2381386813","name":"Max Tani"},"kind":"repost","post_id":"2133727406502609332","post_url":"https://x.com/i/status/2133727406502609332","posted_at":"2026-12-18T00:53:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"stevennelson10","id":"47893782","name":"Steven Nelson"},"kind":"original","link_card":{"title":"Exclusive | ‘Hot’ Israeli spy sparks White House espionage scare after ‘10/10’ honeypot flirted...","url":"https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/"},"links":["https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/","https://t.co/efbyFWU5WF"],"post_id":"2133645897473065191","post_url":"https://x.com/i/status/2133645897473065191","posted_at":"2026-12-17T19:29:57+00:00"},"quotes":"https://x.com/i/status/2133645897473065191","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
