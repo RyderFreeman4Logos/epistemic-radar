@@ -294108,6 +294108,57 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@ViC305 · 2026-12-17T11:00:01+00:00](<https://x.com/i/status/2133517565670674551>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://huggingface.co/vcruz305/DSV4.1-Flash-1214-SAGE-REXL3-1.55bpw","https://t.co/Aut8F87UKy"],"media":[{"duration":18,"format":"video/mp4","height":1350,"id":"2133463604452311041","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133463604452311041/img/z4ZS2Y8q7Ry7rOxB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133463604452311041/vid/avc1/1080x1350/ZsVWEAqDNpaZv06P.mp4","width":1080}],"post_id":"2133517565670674551","post_url":"https://x.com/i/status/2133517565670674551","posted_at":"2026-12-17T11:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 🎉 I squeezed DeepSeek V4.1 Flash 1214 onto ONE 128GB NVIDIA DGX Spark. 🐋
+>
+> At just 1.55 bits per expert weight, my SAGE-EXL3 quant achieved 99.48% Top-1 agreement on GPQA/STEM and 96.50% on Code making it the highest quality quantization of deepseek for one spark that you can find! 🚀
+>
+> So how often does my quant predict the exact same next token as DeepSeek’s official FP8/FP4 release?
+>
+> 🧬 GPQA/STEM — 99.48%
+> 💻 Code — 96.50%
+> 🧠 Reasoning — 96.22%
+> 📐 Math — 95.61%
+> 🛠️ SWE Patch — 94.95%
+>
+> And the result I’m probably most excited about?
+>
+> On Reasoning, our largest evaluation category, 11,301 out of 11,745 next-token predictions matched the original.
+>
+> Across all 11 categories and 44,230 evaluated tokens, we achieved:
+>
+> 🎯 93.19% Top-1 agreement
+> 📉 0.0573 mean KLD
+>
+> For those curious about how I got everything to fit on a single Spark:
+>
+> 💾 202.76 GB of Engram tables kept on SSD in their native FP8 precision, with selected rows converted to BF16 on demand.
+>
+> 🟢 108.52 GiB GPU-resident text weights
+> 🟢 5.54 GiB Q4 KV cache
+> 🟢 5 GiB activation reserve
+> 🟢 262,144 tokens of context
+>
+> All on a single DGX Spark.
+>
+> 🤗 https://t.co/Aut8F87UKy
+>
+> The single-Spark recipe is coming soon… and I’ve got a BIG surprise to go with it. 👀
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/vcruz305/DSV4.1-Flash-1214-SAGE-REXL3-1.55bpw> · <https://t.co/Aut8F87UKy>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133463604452311041/img/z4ZS2Y8q7Ry7rOxB.jpg>)](<https://video.twimg.com/amplify_video/2133463604452311041/vid/avc1/1080x1350/ZsVWEAqDNpaZv06P.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133463604452311041/vid/avc1/1080x1350/ZsVWEAqDNpaZv06P.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133463604452311041/img/z4ZS2Y8q7Ry7rOxB.jpg>)
+
 ## [@kingluffywang · 2026-12-17T11:09:23+00:00](<https://x.com/i/status/2133519925419389388>)
 
 <!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2133519925419389388","post_url":"https://x.com/i/status/2133519925419389388","posted_at":"2026-12-17T11:09:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"quote","links":["https://t.co/tpVI8KrYE4","https://x.com/garrytan/status/2133008288535216335?s=20"],"post_id":"2133231621851525444","post_url":"https://x.com/i/status/2133231621851525444","posted_at":"2026-12-16T16:03:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133008288535216335"},"quotes":"https://x.com/i/status/2133231621851525444","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
