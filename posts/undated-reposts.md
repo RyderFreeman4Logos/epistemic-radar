@@ -295967,6 +295967,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxQc10X0AA6wrV?format=jpg&amp;name=orig>)
 
+## [@geoffreyirving · 2026-12-18T01:14:16+00:00](<https://x.com/i/status/2133732548132090053>)
+
+<!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2133732548132090053","post_url":"https://x.com/i/status/2133732548132090053","posted_at":"2026-12-18T01:14:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremygillen1","id":"1267279403974717440","name":"Jeremy Gillen"},"kind":"original","link_card":{"title":"Current Research Threads in Agent Foundations at Resolution | Resolution","url":"https://resolution.org/post/agent-foundations-agenda"},"links":["https://resolution.org/post/agent-foundations-agenda","https://t.co/XmXkdJpYih"],"post_id":"2133677320145953022","post_url":"https://x.com/i/status/2133677320145953022","posted_at":"2026-12-17T21:34:49+00:00"},"quotes":"https://x.com/i/status/2133677320145953022","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Research agenda for the Resolution Agent Foundations team! The full agenda is wonderfully detailed, and @jeremygillen1's thread has a nice overview, so I will focus on (1) why AF research is practical and (2) how it is already connecting to other divisions within Resolution. 🧵
+
+**Quote** · <https://x.com/i/status/2133677320145953022>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@jeremygillen1 · 2026-12-17T21:34:49+00:00](<https://x.com/i/status/2133677320145953022>) · Quoted by [@geoffreyirving](<https://x.com/i/status/2133732548132090053>)
+
+<!-- radar-text quote_post.text -->
+> We put together a research agenda for the agent foundations team!&#32;
+> https://t.co/XmXkdJpYih
+>
+> Agent foundations is about understanding minds at a level of abstraction such that the we can reason about mental objects like belief, value, concepts, interpretation, explanation, etc.
+
+**Current Research Threads in Agent Foundations at Resolution | Resolution**
+
+<!-- radar-text quote_post.link_card.description -->
+> By Sam Eisenstat, Scott Garrabrant, Abram Demski, Nisan Stiennon, Kaarel Hänni, William Brewer, and Jeremy Gillen
+
+**Links** · <https://resolution.org/post/agent-foundations-agenda> · <https://t.co/XmXkdJpYih>
+
 ## [@ErvinZhuang · 2026-12-18T01:24:04+00:00](<https://x.com/i/status/2133735011216175442>)
 
 <!-- radar-post {"author":{"handle":"ErvinZhuang","id":"862612366898245632","name":"Ervin Zhuang"},"kind":"repost","post_id":"2133735011216175442","post_url":"https://x.com/i/status/2133735011216175442","posted_at":"2026-12-18T01:24:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133407300060950929","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -295977,6 +296003,45 @@
 **Reply to** · <https://x.com/i/status/2133407300060950929> · archived separately
 
 **Reposted by** @wquguru · repost time unknown
+
+## [@JeffLadish · 2026-12-18T02:32:42+00:00](<https://x.com/i/status/2133752285205512608>)
+
+<!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2133752285205512608","post_url":"https://x.com/i/status/2133752285205512608","posted_at":"2026-12-18T02:32:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ruben_bloom","id":"3468328158","name":"Ruben Bloom (Ruby)"},"kind":"original","post_id":"2133717089349476790","post_url":"https://x.com/i/status/2133717089349476790","posted_at":"2026-12-18T00:12:51+00:00"},"quotes":"https://x.com/i/status/2133717089349476790","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This all seems accurate to me
+
+**Quote** · <https://x.com/i/status/2133717089349476790>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@ruben_bloom · 2026-12-18T00:12:51+00:00](<https://x.com/i/status/2133717089349476790>) · Quoted by [@JeffLadish](<https://x.com/i/status/2133752285205512608>)
+
+<!-- radar-text quote_post.text -->
+> I feel like various pieces of the Anthropic machine have clicked into place for me recently:
+>
+> 1. Staunch staunch exceptionalism: Anthropic is the best, most principled, driven by the correct values, hardworking, altruistic, their own culture's superiority etc. "First 1T company driven by conviction"
+> 1a. Exceptionalism about the leadership (open, honest, motivated by the right things). They're the ones who left OpenAI over safety.&#32;
+> 1b. A list of costly sacrifices they made that prove how genuine they are about their values.
+> 1c. "We're so safety-minded that we wouldn't do anything dangerous because of who we are and how much we care" (see Daniela interview).
+>
+> 2. Belief that all competitors are less responsible and untrustworthy, so Anthropic has to win.
+> 2a. The argument that of "if we don't, someone worse will" so they have to.
+> 2b. The race is inevitable. True pause is unviable. There isn't political will and others couldn't be trusted even if they agreed to slow down or stop.
+> 2c. "There's no safety from second place" + "race to the top"
+> (in combination, there's no choice but to race and to be in the lead).
+> 2d. Anthropic losing would be very very bad, e.g. authoritarian China fears. Sam Altman is very terrible.
+>
+> 3. Constant urgency demanding working extremely hard. They're at war. There's no time. (this makes it hard to pull back and reflect).
+>
+> 4. A culture that means employees fear speaking their own opinions publicly for one reason or another.
+> 4a. it's better for the world for Anthropic to have a unified voice so employees shouldn't just speak out.
+> 4b. If people don't speak easily to the outside world, it's easier to speak freely internally (don't risk contradicting official story, don't risk leaking sensitive information.
+> 4c. Anthropic and Anthropic employees have a lot of sensitive information so they have to be very careful what they say.
+>
+> 5. It doesn't make much sense for most staff to engage with people on the outside.
+> 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
+> 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
