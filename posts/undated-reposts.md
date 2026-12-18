@@ -295164,6 +295164,37 @@
 
 **Links** · <https://docs.google.com/document/d/1UY-1vfmm29OcTA-WUMXc_cw-Uvdng8eI_K7ceNntHUI/edit?usp=sharing> · <https://drive.google.com/drive/folders/1dgm4pnK2iTZ2Xui4gzg61sSYj4ktS5__?usp=sharing> · <https://drive.google.com/drive/folders/1iIPWZBfqB4mI4UWUDdWKTmVVzQAVYCsy?usp=drive_link> · <https://t.co/UdgMMJl15r> · <https://t.co/kABok5mgnw> · <https://t.co/r6xm61CpyV>
 
+## [@fly51fly · 2026-12-17T21:18:23+00:00](<https://x.com/i/status/2133673183601701312>)
+
+<!-- radar-post {"author":{"handle":"fly51fly","id":"22146921","name":"fly51fly"},"kind":"repost","links":["https://arxiv.org/abs/2612.26987","https://t.co/9AIFjwwCxh","https://t.co/jHRGkSwzza"],"media":[{"height":4096,"id":"2133673156149956608","type":"photo","url":"https://pbs.twimg.com/media/HZxUbksa0AAd7jx.jpg","width":848},{"height":465,"id":"2133673165993975808","type":"photo","url":"https://pbs.twimg.com/media/HZxUcJXaoAAN7gP.jpg","width":1031},{"height":227,"id":"2133673169907236864","type":"photo","url":"https://pbs.twimg.com/media/HZxUcX8aQAADloF.jpg","width":886},{"height":369,"id":"2133673174109974528","type":"photo","url":"https://pbs.twimg.com/media/HZxUcnma8AAPUMh.jpg","width":892}],"post_id":"2133673183601701312","post_url":"https://x.com/i/status/2133673183601701312","posted_at":"2026-12-17T21:18:23+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> &#91;LG] Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning
+> T Chen &#91;PearsEVO] (2026)
+> https://t.co/9AIFjwwCxh https://t.co/jHRGkSwzza
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.26987> · <https://t.co/9AIFjwwCxh> · <https://t.co/jHRGkSwzza>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxUbksa0AAd7jx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxUbksa0AAd7jx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxUbksa0AAd7jx?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZxUcJXaoAAN7gP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxUcJXaoAAN7gP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxUcJXaoAAN7gP?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZxUcX8aQAADloF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxUcX8aQAADloF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxUcX8aQAADloF?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZxUcnma8AAPUMh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxUcnma8AAPUMh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxUcnma8AAPUMh?format=jpg&amp;name=orig>)
+
 ## [@Actuallykeltan · 2026-12-17T21:37:09+00:00](<https://x.com/i/status/2133677906111139983>)
 
 <!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/BqLNRytEpw"],"media":[{"height":2048,"id":"2133677899018596352","type":"photo","url":"https://pbs.twimg.com/media/HZxYvpQa8AAfrfI.jpg","width":1210}],"post_id":"2133677906111139983","post_url":"https://x.com/i/status/2133677906111139983","posted_at":"2026-12-17T21:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
