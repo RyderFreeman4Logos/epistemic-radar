@@ -295498,6 +295498,34 @@
 
 **Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
 
+## [@maxwelltani · 2026-12-18T00:53:51+00:00](<https://x.com/i/status/2133727406502609332>)
+
+<!-- radar-post {"author":{"handle":"maxwelltani","id":"2381386813","name":"Max Tani"},"kind":"repost","post_id":"2133727406502609332","post_url":"https://x.com/i/status/2133727406502609332","posted_at":"2026-12-18T00:53:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"stevennelson10","id":"47893782","name":"Steven Nelson"},"kind":"original","link_card":{"title":"Exclusive | ‘Hot’ Israeli spy sparks White House espionage scare after ‘10/10’ honeypot flirted...","url":"https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/"},"links":["https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/","https://t.co/efbyFWU5WF"],"post_id":"2133645897473065191","post_url":"https://x.com/i/status/2133645897473065191","posted_at":"2026-12-17T19:29:57+00:00"},"quotes":"https://x.com/i/status/2133645897473065191","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Being so swagless that an attractive woman talking to you raises national security concerns…brutal
+
+**Quote** · <https://x.com/i/status/2133645897473065191>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+### [@stevennelson10 · 2026-12-17T19:29:57+00:00](<https://x.com/i/status/2133645897473065191>) · Quoted by [@maxwelltani](<https://x.com/i/status/2133727406502609332>)
+
+<!-- radar-text quote_post.text -->
+> SCOOP: An Israeli 'honeypot' spy operation targeting a White House aide was foiled last year, five sources close to the incident told me
+>
+> The 'known foreign intelligence asset' was 'the hottest woman you’ve ever seen', US officials said, but her cover was blown when an embassy worker recognized her out with WH aide
+>
+> 'The unfortunate event raised the need to heighten alert among inexperienced US officials traveling abroad that they are targets of foreign intelligence services,' one official said
+> https://t.co/efbyFWU5WF
+
+**Exclusive | ‘Hot’ Israeli spy sparks White House espionage scare after ‘10/10’ honeypot flirted...**
+
+<!-- radar-text quote_post.link_card.description -->
+> Long before Nvidia CEO Jensen Huang’s wandering eye sparked a national security scare, the Trump White House was grappling with the dangers of foreign "honeypots."
+
+**Links** · <https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/> · <https://t.co/efbyFWU5WF>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
