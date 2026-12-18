@@ -311684,6 +311684,23 @@
 <!-- radar-text article.preview_text -->
 > 2026年12月17日，英国首相伯纳姆在下议院宣布：政府将在本届议会内立法，以“民族与地区参议院”取代上议院。白金汉宫随即罕见表态，称正与政府商讨细节，并关注上议院在经验和立法审查上的长处如何保全。上一次上议院
 
+## [@Yorkslrehlker · 2026-12-18T13:40:02+00:00](<https://x.com/i/status/2133920225728839706>)
+
+<!-- radar-post {"author":{"handle":"Yorkslrehlker","id":"1838622195058380802","name":"Christian 🏴󠁧󠁢󠁥󠁮󠁧󠁿🇸🇪"},"kind":"repost","links":["https://t.co/IKBTxEYcO5"],"media":[{"height":1650,"id":"2133920214588719104","type":"photo","url":"https://pbs.twimg.com/media/HZ01IRGWAAA1KlB.jpg","width":1320}],"post_id":"2133920225728839706","post_url":"https://x.com/i/status/2133920225728839706","posted_at":"2026-12-18T13:40:02+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> Chinese X has been a revelation. https://t.co/IKBTxEYcO5
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**Links** · <https://t.co/IKBTxEYcO5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ01IRGWAAA1KlB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ01IRGWAAA1KlB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ01IRGWAAA1KlB?format=jpg&amp;name=orig>)
+
 ## [@IvanaDGreco · 2026-12-18T14:12:20+00:00](<https://x.com/i/status/2133928352679665821>)
 
 <!-- radar-post {"author":{"handle":"IvanaDGreco","id":"1516908700748890113","name":"Ivana Greco"},"kind":"repost","links":["https://t.co/P8HlcOufJq"],"media":[{"height":776,"id":"2133928341409300480","type":"photo","url":"https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png","width":1632}],"post_id":"2133928352679665821","post_url":"https://x.com/i/status/2133928352679665821","posted_at":"2026-12-18T14:12:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -312007,7 +312024,7 @@
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
-<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
@@ -312029,13 +312046,26 @@
 <!-- radar-text reply_post.text -->
 > 5: Some worry that testing shuts out disadvantaged students. In 2018 alone, 22,613 applicants earned a guaranteed place at UC through their test scores and not on grades alone, including thousands of low-income and first-generation students. Admissions testing gives students a chance to demonstrate their ability even if circumstances would otherwise exclude them.
 
-**Reply to** · <https://x.com/i/status/2134008788965613604> · link only
+**Reply to** · <https://x.com/i/status/2134008788965613604>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm?format=png&amp;name=orig>)
+
+#### [@hoofnagle · 2026-12-18T19:31:57+00:00](<https://x.com/i/status/2134008788965613604>) · Reply context for [@hoofnagle](<https://x.com/i/status/2134008790962053435>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> 4: As a result, grades no longer distinguish between students needing remedial instruction and those ready for college level work. At UCSD, the high school math GPA difference between students who need the lowest level remedial math class and students who are ready for calculus is just 0.09—from 3.65 to 3.74.
+
+**Reply to** · <https://x.com/i/status/2134008787128422738> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN?format=png&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
 
@@ -312285,6 +312315,24 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
+
+<!-- radar-post {"author":{"handle":"prime_cai","id":"842765835102044160","name":"Prime (Shengqu) Cai"},"kind":"repost","links":["https://t.co/bnZhMPpHQr","https://x.com/prime_cai/status/2059774832766755154"],"post_id":"2134054047544226189","post_url":"https://x.com/i/status/2134054047544226189","posted_at":"2026-12-18T22:31:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134046764919611537","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> Glad I'm on the same page:
+> https://t.co/bnZhMPpHQr
+> I think in general there are two problems:
+> 1. Rollout traces become a mess.
+> 2. Gradient SNR sucks.
+> So I've been bearish on anything that uses weakly conditioned diffusion as the main information tower. I don't think any actual SoTA models do that anymore, which is good.
+
+**Quote** · <https://x.com/i/status/2134046764919611537> · archived separately
+
+**Reposted by** @willdepue · repost time unknown
+
+**Links** · <https://t.co/bnZhMPpHQr> · <https://x.com/prime_cai/status/2059774832766755154>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
