@@ -294037,6 +294037,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZu8-d8WgAASkLQ?format=jpg&amp;name=orig>)
 
+## [@HumanHarlan · 2026-12-17T10:30:33+00:00](<https://x.com/i/status/2133510150548074844>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2133510150548074844","post_url":"https://x.com/i/status/2133510150548074844","posted_at":"2026-12-17T10:30:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133388556156403941","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Not sure why the e/accs are making such a fuss about this. It's basically just this:
+>
+> Person: Where is your proof that AI will kill us?
+>
+> Nate: We can't wait for proof because then it'll be too late. We have to use what we know to make predictions. That's science.
+>
+> Person: That sounds like faith, not science.
+>
+> Nate: No, it's very normal in computer science to make predictions about the output of a system before running it and getting proof. I'd be happy to get into the science.
+>
+> Person: But why is the prediction that AI will kill us?
+>
+> Nate: &#91;starts to answer but the clip is edited to cut off mid-sentence so we don't hear the answer]
+
+**Quote** · <https://x.com/i/status/2133388556156403941> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@kingluffywang · 2026-12-17T11:09:23+00:00](<https://x.com/i/status/2133519925419389388>)
 
 <!-- radar-post {"author":{"handle":"kingluffywang","id":"1377660360862351514","name":"北美王路飞"},"kind":"repost","post_id":"2133519925419389388","post_url":"https://x.com/i/status/2133519925419389388","posted_at":"2026-12-17T11:09:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"quote","links":["https://t.co/tpVI8KrYE4","https://x.com/garrytan/status/2133008288535216335?s=20"],"post_id":"2133231621851525444","post_url":"https://x.com/i/status/2133231621851525444","posted_at":"2026-12-16T16:03:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133008288535216335"},"quotes":"https://x.com/i/status/2133231621851525444","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -294737,10 +294760,12 @@
 
 ## [@hendrycks · 2026-12-17T16:45:12+00:00](<https://x.com/i/status/2133604435553362385>)
 
-<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","post_id":"2133604435553362385","post_url":"https://x.com/i/status/2133604435553362385","posted_at":"2026-12-17T16:45:12+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"hendrycks","id":"68538286","name":"Dan Hendrycks"},"kind":"repost","post_id":"2133604435553362385","post_url":"https://x.com/i/status/2133604435553362385","posted_at":"2026-12-17T16:45:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133600105773011081","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > @robertwiblin At a different event this week an Anthropic policy person was saying how mechanistic interpretability is nearly solved (they can label a lot of neurons) so their models are extremely aligned, and not to worry about RSI because Dario’s top focus is pacing.
+
+**Reply to** · <https://x.com/i/status/2133600105773011081> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
 
@@ -295472,6 +295497,23 @@
 > Image-Text-to-Text model with 321B parameters. Download, explore files and run it on Hugging Face.
 
 **Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
+
+## [@So8res · 2026-12-18T01:02:29+00:00](<https://x.com/i/status/2133729581253505448>)
+
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","links":["https://t.co/HGnZa71ZOh"],"media":[{"duration":50.3,"format":"video/mp4","height":2160,"id":"2133726058348191745","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4","width":3840}],"post_id":"2133729581253505448","post_url":"https://x.com/i/status/2133729581253505448","posted_at":"2026-12-18T01:02:29+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I love chatting with folks who follow the AI news and react with common sense. It was a fun interview. https://t.co/HGnZa71ZOh
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/HGnZa71ZOh>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg>)](<https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
