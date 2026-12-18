@@ -296185,6 +296185,27 @@
 > 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
 > 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
+## [@orbuch · 2026-12-18T04:27:08+00:00](<https://x.com/i/status/2133781081489129817>)
+
+<!-- radar-post {"author":{"handle":"orbuch","id":"432171732","name":"Ryan Orbuch"},"kind":"repost","links":["https://t.co/j29npsVBtc"],"media":[{"duration":29.5,"format":"video/mp4","height":900,"id":"2133780949813075968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL\u002d\u002d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4","width":1600}],"post_id":"2133781081489129817","post_url":"https://x.com/i/status/2133781081489129817","posted_at":"2026-12-18T04:27:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133329653511401622","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> As someone who likes both whales and computers this seems like a good time to share that I’ve tracked down the longest-standing unknown whale call in the Pacific!&#32;
+>
+> Listen to a candidate new species of beaked whale, hidden for 15 years in 90TB of ocean hydrophone data: https://t.co/j29npsVBtc
+
+**Quote** · <https://x.com/i/status/2133329653511401622> · shown elsewhere
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/j29npsVBtc>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL--.jpg>)](<https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL--.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
