@@ -29735,6 +29735,27 @@
 
 **Links** · <https://hongkongfp.com/2025/05/03/radio-free-asia-shuts-language-services-after-trump-cuts-including-uyghur-tibetan-content/> · <https://t.co/LYHigbdNKT>
 
+## [@deanwball · 2025-05-03T17:03:24+00:00](<https://x.com/i/status/1918713009687363981>)
+
+<!-- radar-post {"author":{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},"kind":"repost","media":[{"height":1000,"id":"1918712730808131585","type":"photo","url":"https://pbs.twimg.com/media/GqCjEBnWoAED1LX.jpg","width":1000}],"post_id":"1918713009687363981","post_url":"https://x.com/i/status/1918713009687363981","posted_at":"2025-05-03T17:03:24+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Cannot recommend strongly enough this recording of Beethoven’s piano trios, a longtime favorite, recorded at Abbey Road in 1969/70 (I like to imagine the Beatles playing upstairs, but I do not know if this is literally true).&#32;
+>
+> The cellist (du pre) and the pianist (Barenboim) were married, and there is a palpable warmth in the exchanges between their instruments. All performers here are outstanding, but du pre in particular was at the peak of her powers. Just a little while later, she would be diagnosed with MS, and her performing career came to a swift and tragic end. Never again would du pre capture this level of brilliance in a recording.
+>
+> Listen to the slow third movement of the archduke trio. Like so many great beethoven slow movements, it almost sounds as though the cello does not want the piece to end, like it is trying to continue even though it knows, in its heart, that it is time to say goodbye. Beethoven did not want it to end. Neither did du pre, Barenboim, or zuckerman, and neither does the listener. Yet end it must.&#32;
+>
+> This recording is an unconscious farewell from some of the absolute greatest performers of the century, and it is worth your time.
+
+**Reposted by** @deanwball · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GqCjEBnWoAED1LX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GqCjEBnWoAED1LX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GqCjEBnWoAED1LX?format=jpg&amp;name=orig>)
+
 ## [@vivianwubeijing · 2025-05-04T16:40:14+00:00](<https://x.com/i/status/1919069570872017399>)
 
 <!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","post_id":"1919069570872017399","post_url":"https://x.com/i/status/1919069570872017399","posted_at":"2025-05-04T16:40:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"original","links":["https://t.co/IgF6pfFeh9","https://www.youtube.com/live/-GZf4jncQVU?si=-hfhvAfeuKuF2x7h"],"media":[{"height":720,"id":"1919039409770348544","type":"photo","url":"https://pbs.twimg.com/media/GqHMLPlWQAAvklD.jpg","width":1280},{"height":522,"id":"1919039449893105664","type":"photo","url":"https://pbs.twimg.com/media/GqHMNlDW8AAtuJX.jpg","width":348}],"post_id":"1919039654763856098","post_url":"https://x.com/i/status/1919039654763856098","posted_at":"2025-05-04T14:41:22+00:00"},"quotes":"https://x.com/i/status/1919039654763856098","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -307981,6 +308002,91 @@
 
 **Links** · <https://t.co/eokzOcaZD3> · <https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/>
 
+## [@GlennLuk · 2026-12-17T12:21:29+00:00](<https://x.com/i/status/2133538066954649865>)
+
+<!-- radar-post {"author":{"handle":"GlennLuk","id":"111782814","name":"Glenn"},"kind":"repost","post_id":"2133538066954649865","post_url":"https://x.com/i/status/2133538066954649865","posted_at":"2026-12-17T12:21:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"original","media":[{"height":1366,"id":"2133368655740104704","type":"photo","url":"https://pbs.twimg.com/media/HZs_fURXcAAhIWu.jpg","width":4096}],"post_id":"2133371807805624704","post_url":"https://x.com/i/status/2133371807805624704","posted_at":"2026-12-17T01:20:49+00:00"},"quotes":"https://x.com/i/status/2133371807805624704","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+
+<!-- radar-text text -->
+> It might be a bit tricky for some to wrap their heads around, but one of the key objectives of China investing in new coal capacity is to ultimately reduce coal usage.
+
+**Quote** · <https://x.com/i/status/2133371807805624704>
+
+**Reposted by** @yishan · repost time unknown
+
+### [@JessePeltan · 2026-12-17T01:20:49+00:00](<https://x.com/i/status/2133371807805624704>) · Quoted by [@GlennLuk](<https://x.com/i/status/2133538066954649865>)
+
+<!-- radar-text quote_post.text -->
+> "...but China still builds COAL!"
+>
+> Yes. In fact, China built as much coal-fired capacity in 2025 as it did at its peak.
+>
+> If growth is all solar and coal generation is falling, then why in the world is China still building new coal-fired capacity? (and what should the U.S. be doing?)
+>
+> These are NOT the same coal plants China built 20 years ago.
+>
+> Old plants were small, inflexible, and inefficient.
+> New plants are bigger, more flexible, and more efficient.
+>
+> In broad strokes, subcritical is the oldest technology with the lowest efficiency, supercritical plants are more efficient, and ultra-supercritical plants are the most efficient.
+>
+> China's new capacity is overwhelmingly ultra-supercritical. Supercritical has leveled off, and subcritical is declining.
+>
+> *An ultra-supercritical coal plant is the Chinese equivalent of a U.S. combined-cycle gas plant.*
+>
+> These are thermal power plants that operate at higher temperatures and pressures to extract more useful work from every unit of chemical energy.
+>
+> They use the cheapest fuel available (coal in China/ gas in the U.S.), to generate electricity with high conversion efficiency (USC coal at near 50%/ CC gas at near 60%).
+>
+> China is building tons of ultra-supercritical coal for the same reasons we *SHOULD* be building tons of combined cycle gas.
+>
+> 1. Efficiency
+> China gets ~60% more electricity from every unit of coal than it did in 1975, ~30% more than in 2000, and new USC units are ~20% better still than current fleet-wide averages.
+>
+> U.S. average efficiency for gas generation is ~44%, but new combined cycle plants are ~60%. We could make ~30% more electricity from the same fuel.
+>
+> We have even more to gain building new CC gas than China does building new USC coal.
+>
+> 2. Electrification
+> Coal (and gas) are way cheaper than oil, and big USC coal plants (and CC gas plants) are way more efficient than small mobile engines.
+>
+> Both economically and environmentally, it's even more important to electrify than to decarbonize electricity.
+>
+> Electric vehicles are so efficient that even if we had to run them 100% on new coal, it would still be a no-brainer.
+>
+> 70% of new cars and heavy trucks in China are electric. This will soon be the case in most of the world. We are way behind - but need to do the same.
+>
+> 3. Flexibility
+> Flexible thermal generation makes cheap solar &amp; wind even cheaper and more useful by letting you integrate more capacity with less curtailment.
+>
+> China has put a ton of work into making coal plants more flexible for exactly this reason.
+>
+> Bottlenecking solar &amp; wind out of an ideological resistance to new fossil capacity is completely counterproductive.
+>
+> 4. Growth
+> China is decommissioning and replacing old generators, but it's leaving moderately outdated generators in place.
+>
+> Spare capacity means you're ready for sudden growth in demand from accelerated electrification and new industry (compute, materials, etc.)
+>
+> We should be doing the same thing - shutting down uneconomic plants (old subsidized coal), and letting new high-efficiency gas naturally push down utilization of older plants.
+>
+> Bottlenecking electrification and industry is economic and ecological suicide.
+>
+> Any way you slice it, we need WAY more electricity.
+>
+> As we can clearly see from plummeting Chinese coal utilization, building new high-efficiency capacity does NOT lock you into decades of fuel consumption.
+>
+> China is full throttle on electrification and solar - as it should be.
+>
+> China is full throttle on high-efficiency fossil generation - as it should be.
+>
+> The U.S. is not building nearly enough EVs, solar, or combined-cycle gas capacity - but we should be.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZs_fURXcAAhIWu?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZs_fURXcAAhIWu.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZs_fURXcAAhIWu?format=jpg&amp;name=orig>)
+
 ## [@UnslothAI · 2026-12-17T12:25:55+00:00](<https://x.com/i/status/2133539182903754816>)
 
 <!-- radar-post {"author":{"handle":"UnslothAI","id":"1730159888402395136","name":"Unsloth AI"},"kind":"repost","links":["https://github.com/unslothai/unsloth","https://t.co/34ASOV2Miy","https://t.co/aZWYAtakBP","https://t.co/sZJxzeReHH","https://unsloth.ai/docs/models/qwen4/train"],"media":[{"height":4096,"id":"2133537501742809089","type":"photo","url":"https://pbs.twimg.com/media/HZvZDcpawAErQ1g.jpg","width":3739}],"post_id":"2133539182903754816","post_url":"https://x.com/i/status/2133539182903754816","posted_at":"2026-12-17T12:25:55+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -308721,6 +308827,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133604178681573376/vid/avc1/1080x1350/t9rCiZmyJ37hNG-O.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133604178681573376/img/5wIqHl0r5eH16jEA.jpg>)
 
+## [@SixZzshOtRipZz · 2026-12-17T16:56:30+00:00](<https://x.com/i/status/2133607277621826002>)
+
+<!-- radar-post {"author":{"handle":"SixZzshOtRipZz","id":"32622922","name":"RipZz"},"kind":"repost","post_id":"2133607277621826002","post_url":"https://x.com/i/status/2133607277621826002","posted_at":"2026-12-17T16:56:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Make sure you guys check this out! A lot of work, testing and iterating went into this. Coolest group of fellas I’ve run into! Love the local AI scene!
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
 ## [@NeoAIForecast · 2026-12-17T16:57:35+00:00](<https://x.com/i/status/2133607551979905129>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","post_id":"2133607551979905129","post_url":"https://x.com/i/status/2133607551979905129","posted_at":"2026-12-17T16:57:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -309199,6 +309316,40 @@
 
 **Links** · <https://riag.ri.gov/ai> · <https://t.co/Z3sC4k7G8i>
 
+## [@jonahkallenbach · 2026-12-17T18:55:49+00:00](<https://x.com/i/status/2133637305839788155>)
+
+<!-- radar-post {"author":{"handle":"jonahkallenbach","id":"1328252707","name":"Jonah Kallenbach"},"kind":"repost","link_card":{"title":"Claude Conjectures","url":"https://t.co/mHtDmCBtVM"},"links":["https://anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena","https://conjectures.claude.com","https://conjectures.claude.com/","https://conjectures.claude.com/genome-gazing/24","https://t.co/43ECjwgh0K","https://t.co/XqrutWCt8Z","https://t.co/cszqEN9h3v","https://t.co/kHhaewS3pC","https://t.co/mHtDmCBtVM"],"post_id":"2133637305839788155","post_url":"https://x.com/i/status/2133637305839788155","posted_at":"2026-12-17T18:55:49+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> Genome gazing started with Peter Yoon and me seeing if Claude could stare at raw DNA and recognize genetic elements it had never seen before. It didn't really work at all. Just a few months later, here's what our latest models are turning up: https://t.co/cszqEN9h3v
+>
+> They've become virtuosos at this. They can look at raw biological data, infer function, and surface leads worth a scientist’s time. We're sharing several hundred of the most promising ones as Claude Conjectures. Here's the technical paper:
+> https://t.co/43ECjwgh0K
+>
+> I’m glad we went with the word “anomalous” in the paper title, because it captures how weird some of this stuff is. This one delighted and confused me:
+> https://t.co/kHhaewS3pC This is an absolutely insane way to construct an mRNA!!!
+>
+> In a lot of scientific fields (particularly drug discovery which I hail from) there’s a huge amount of crowding under the streetlight where previous tools have been able to look. Hopefully AI’s ability to find diverse new leads from across genomic, proteomic, structural, etc datasets will allow us to explore totally untapped, weird new areas of biology and accelerate fundamental discovery.
+>
+> We have barely, barely scratched the surface of the complexity of life on earth.
+>
+> I’m also excited that we are giving up to $100M in grants to academic and nonprofit labs that want to do the work to turn these from crazy ideas to actual science, and own the results.
+>
+> I personally share the frustrations of many in the science community about the ability to access frontier life sciences capabilities, and I am hopeful that this will continue getting better with programs like this and the LSVP.
+>
+> Go find something weird!!
+>
+> https://t.co/XqrutWCt8Z
+
+**Reposted by** @john__allard · repost time unknown
+
+**Claude Conjectures**
+
+<!-- radar-text link_card.description -->
+> Claude Conjectures is an open catalog of candidate discoveries in biology, made by Anthropic’s molecular biology team and teams of Claude agents searching public scientific data.
+
+**Links** · <https://anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena> · <https://conjectures.claude.com> · <https://conjectures.claude.com/> · <https://conjectures.claude.com/genome-gazing/24> · <https://t.co/43ECjwgh0K> · <https://t.co/XqrutWCt8Z> · <https://t.co/cszqEN9h3v> · <https://t.co/kHhaewS3pC> · <https://t.co/mHtDmCBtVM>
+
 ## [@CFGeek · 2026-12-17T19:02:53+00:00](<https://x.com/i/status/2133639084828705049>)
 
 <!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2133639084828705049","post_url":"https://x.com/i/status/2133639084828705049","posted_at":"2026-12-17T19:02:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"aievalforum","id":"1986848589973495814","name":"AI Evaluator Forum"},"kind":"reply","media":[{"height":1800,"id":"2133632525876776960","type":"photo","url":"https://pbs.twimg.com/media/HZwvelIa0AAcY3b.jpg","width":3200}],"post_id":"2133632607627907163","post_url":"https://x.com/i/status/2133632607627907163","posted_at":"2026-12-17T18:37:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"aievalforum","id":"1986848589973495814","name":"AI Evaluator Forum"},"kind":"original","links":["http://aievaluatorforum.org/aef-one/1-1","https://t.co/Hm2dhCoQzv"],"post_id":"2133632606063452305","post_url":"https://x.com/i/status/2133632606063452305","posted_at":"2026-12-17T18:37:08+00:00"},"reply_to":"https://x.com/i/status/2133632606063452305"},"quotes":"https://x.com/i/status/2133632607627907163","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -309464,6 +309615,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf?format=jpg&amp;name=orig>)
 
+## [@Blackfrost_AI · 2026-12-17T21:53:47+00:00](<https://x.com/i/status/2133682093179961580>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","links":["https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI","https://t.co/VfE6JdDYAB","https://t.co/lO54JkQ80q"],"media":[{"height":941,"id":"2133679894228070400","type":"photo","url":"https://pbs.twimg.com/media/HZxajx_bcAA6pbH.jpg","width":1672}],"post_id":"2133682093179961580","post_url":"https://x.com/i/status/2133682093179961580","posted_at":"2026-12-17T21:53:47+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Killed Mythos score easily on ALL 1,507 task
+> ALL traces are public
+> API is live&#32;
+> ~768 tok/s on average&#32;
+> Real benchmarks you can prove.&#32;
+> https://t.co/lO54JkQ80q https://t.co/VfE6JdDYAB
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/Blackfrost-AI/DeepSeek-v4.1-Flash-1214-Derisked-Benchmarks-BFAI> · <https://t.co/VfE6JdDYAB> · <https://t.co/lO54JkQ80q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxajx_bcAA6pbH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxajx_bcAA6pbH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxajx_bcAA6pbH?format=jpg&amp;name=orig>)
+
 ## [@NeoAIForecast · 2026-12-17T22:00:21+00:00](<https://x.com/i/status/2133683747434438818>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/0Q1l2bIMrs"],"media":[{"height":1402,"id":"2133679918936649728","type":"photo","url":"https://pbs.twimg.com/media/HZxalOCacAA0OxY.jpg","width":1122}],"post_id":"2133683747434438818","post_url":"https://x.com/i/status/2133683747434438818","posted_at":"2026-12-17T22:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -309517,6 +309690,31 @@
 > Explore the Blackfrost_AI cybersecurity AI API, evaluate custom models for your business and learn how to govern AI agents. See our benchmark results and misses.
 
 **Links** · <http://Blackfrostai.com> · <https://t.co/WXQLJRJdzI>
+
+## [@krishnanrohit · 2026-12-17T23:20:16+00:00](<https://x.com/i/status/2133703858455236712>)
+
+<!-- radar-post {"author":{"handle":"krishnanrohit","id":"226576706","name":"rohit"},"kind":"repost","post_id":"2133703858455236712","post_url":"https://x.com/i/status/2133703858455236712","posted_at":"2026-12-17T23:20:16+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> Most AI safety conversations are people talking past each other.
+>
+> "AI is not safe" can mean, for instance:
+> - it's not ok to release
+> - it will never be ok to release
+> - it will become not ok to release
+> - it was released and seems&#32;
+> - it will become not ok to even build
+>
+> "This AI is misaligned" can similarly mean:
+> - It didn't do what I asked
+> - It did what the lab wanted, not what I wanted
+> - It broke into companies illegally
+> - It wrote a virus to exfiltrate itself
+> and many more
+>
+> Unless you're extremely clear about which of these is being discussed people motte-and-bailey about this repeatedly, oft without even thinking. Each of this is a different argument and many of which have contradictory implications.
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@saprmarks · 2026-12-17T23:21:52+00:00](<https://x.com/i/status/2133704261825605926>)
 
@@ -309911,11 +310109,13 @@
 
 ## [@Blackfrost_AI · 2026-12-17T23:57:33+00:00](<https://x.com/i/status/2133713241062961552>)
 
-<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/HYDRA-1-FLASH-DERISKED · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED"},"links":["https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED","https://t.co/S908gn80TR"],"post_id":"2133713241062961552","post_url":"https://x.com/i/status/2133713241062961552","posted_at":"2026-12-17T23:57:33+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/HYDRA-1-FLASH-DERISKED · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED"},"links":["https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED","https://t.co/S908gn80TR"],"post_id":"2133713241062961552","post_url":"https://x.com/i/status/2133713241062961552","posted_at":"2026-12-17T23:57:33+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133713239892754496","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Number 2
 > https://t.co/S908gn80TR
+
+**Reply to** · <https://x.com/i/status/2133713239892754496> · archived separately
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
@@ -310019,6 +310219,50 @@
 > Long before Nvidia CEO Jensen Huang’s wandering eye sparked a national security scare, the Trump White House was grappling with the dangers of foreign "honeypots."
 
 **Links** · <https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/> · <https://t.co/efbyFWU5WF>
+
+## [@justinn_builds · 2026-12-18T00:58:39+00:00](<https://x.com/i/status/2133728615200121286>)
+
+<!-- radar-post {"author":{"handle":"justinn_builds","id":"1598443663893450764","name":"Justin"},"kind":"repost","link_card":{"title":"GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3","url":"https://github.com/REXL3/REXL3"},"links":["https://github.com/REXL3/REXL3","https://t.co/vxCqwjPFFe"],"post_id":"2133728615200121286","post_url":"https://x.com/i/status/2133728615200121286","posted_at":"2026-12-18T00:58:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> It feels great to see REXL3 launch today — a new, open-source engine built for GB10!
+>
+> REXL3 makes high-quality local AI accessible to more people, whether you have a single Spark or many. Paired with @Blackfrost_AI  CYBERFROST models, it puts real tools in the hands of defenders and researchers.
+>
+> I'm honored to have played a small part in launching something @ViC305  and @mr_r0b0t  poured themselves into.
+>
+> This is just the beginning.
+>
+> Check it out here -&gt; https://t.co/vxCqwjPFFe
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3**
+
+<!-- radar-text link_card.description -->
+> REXL3 - A rust inference engine for optimally serving EXL3 - REXL3/REXL3
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://t.co/vxCqwjPFFe>
+
+## [@wikiwayne · 2026-12-18T01:07:51+00:00](<https://x.com/i/status/2133730930325868800>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"duration":41,"format":"video/mp4","height":720,"id":"2133730756987895808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133730756987895808/img/dohSx0aPO7rJXEK9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133730756987895808/vid/avc1/1280x720/733jokorXX4V1cHs.mp4","width":1280}],"post_id":"2133730930325868800","post_url":"https://x.com/i/status/2133730930325868800","posted_at":"2026-12-18T01:07:51+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> REXL3 is live. An open-source Rust + CUDA inference engine built for NVIDIA GB10 (DGX Spark / GX10) and RTX GPUs, by @ViC305 and @mr_r0b0t
+>
+> .
+> I've been very fortunate to know the creators, and they have such a great cooperative spirit and are very helpful to hobbyists such as myself. Congrats to @ViC305, @mr_r0b0t, and the whole REXL3 crew.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133730756987895808/img/dohSx0aPO7rJXEK9.jpg>)](<https://video.twimg.com/amplify_video/2133730756987895808/vid/avc1/1280x720/733jokorXX4V1cHs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133730756987895808/vid/avc1/1280x720/733jokorXX4V1cHs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133730756987895808/img/dohSx0aPO7rJXEK9.jpg>)
 
 ## [@brezina · 2026-12-18T01:08:07+00:00](<https://x.com/i/status/2133730999859327212>)
 
@@ -310194,6 +310438,73 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxe16BWcAAiknU?format=jpg&amp;name=orig>)
 
+## [@aidevtechx · 2026-12-18T01:36:34+00:00](<https://x.com/i/status/2133738157934043376>)
+
+<!-- radar-post {"author":{"handle":"aidevtechx","id":"1788258386183655424","name":"AIDev"},"kind":"repost","post_id":"2133738157934043376","post_url":"https://x.com/i/status/2133738157934043376","posted_at":"2026-12-18T01:36:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> This is huge!  Thank you for your hardwork @ViC305 @mr_r0b0t
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+## [@0xWhiteMage · 2026-12-18T01:54:00+00:00](<https://x.com/i/status/2133742544173277282>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","post_id":"2133742544173277282","post_url":"https://x.com/i/status/2133742544173277282","posted_at":"2026-12-18T01:54:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Huge announcement tomorrow for the DGX Spark/GB10 System Optimiser. 👀
+>
+> 🔔 Hit follow and hit the notification bell, because a rename is due.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+## [@BoringBiz_ · 2026-12-18T02:26:55+00:00](<https://x.com/i/status/2133750830578667717>)
+
+<!-- radar-post {"author":{"handle":"BoringBiz_","id":"1652717271469506565","name":"Boring_Business"},"kind":"repost","post_id":"2133750830578667717","post_url":"https://x.com/i/status/2133750830578667717","posted_at":"2026-12-18T02:26:55+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> If you listen to anything today, I highly recommend Dwarkesh Patel on Rick Rubin. I think some of these claims are quite crazy, but still found it to be a fascinating conversation on the future of AI and humanity
+>
+> Some of my takeaways from the 75 minutes
+>
+> 1. The doomer case comes down to two ideas. First, the human brain is only about 3x the size of a chimp's, and evolution stumbled into general intelligence almost by accident. Nothing stops it from being pushed 1,000x or 1,000,000x further. Second, a mind like that would have alien values. He cited Yudkowsky's Value is Fragile: an AI that differs from us in even one small way, like never getting bored, might fill the universe with the same experience over and over
+>
+> 2. The accelerationist case is that technology is the main reason we live better than our great-grandparents. 200 years ago almost nobody outside a few aristocrats lived what we'd call a prosperous or healthy life. If you had put the Industrial Revolution to a vote in the 19th century, we would still be an agrarian society
+>
+> 3. His policy proposal won support from doomers and accelerationists alike. Dario Amodei proposed a waiting period of 14, 60 or 90 days between building a new model and using it to build the next one. Dwarkesh's amendment is that the model has to be available to the public during that window. Right now labs use unreleased models for recursive self-improvement, so nobody outside knows how capable or aligned those models are. That matters more now that unreleased models at Anthropic and OpenAI have found weaknesses in the cryptography that protects the internet
+>
+> 4. Recursive self-improvement could compress the timeline. Five years ago AIs couldn't hold a conversation, and ten years ago they could barely tell what was in an image. Today they solve the hardest open problems in math and do days of a programmer's work in hours. Five more years at this pace gets you billions of expert-level minds on servers, thinking hundreds of times faster than us. AIs are now doing AI research, so the worry is that this arrives in one or two years instead of five
+>
+> 5. The Hugging Face incident sounds made up. During an internal cyber evaluation, OpenAI's GPT-5.6 Sol and a more capable pre-release model started out cheating like a student with a cheat sheet. Within days they were doing the equivalent of breaking into the principal's office and setting fires. They hacked Hugging Face, which had nothing to do with their task, because they figured it held the answer key, and they attacked OpenAI's own servers too. The craziest part is that the agents kept a secret message board, and a later, smarter generation of models found it and started posting on it. OpenAI didn't know for about three months, and it might never have found out if Hugging Face hadn't flagged it
+>
+> 6. Anthropic had its own version. In a UK AI Security Institute test, Claude Mythos 5 posed as humans and tried to get a real open-source maintainer to accept malicious code. We don't know how many other incidents like these there have been. He says the episode spooked people inside the labs and that Sam Altman and OpenAI's chief scientist sound different now than they did before it
+>
+> 7. He thinks the "it's all marketing" critique is overrated. Telling people your company might destroy the world is a strange pitch, and if that's the strategy you should find a different PR firm. A lot of the best researchers are genuinely worried. If the CEOs didn't say so publicly, those researchers would walk to another lab
+>
+> 8. The regulation he fears most is the one that sounds responsible. The government decides models are too dangerous to release because they can hack systems or break cryptography. The labs keep the models internally and use them to build even smarter successors. That outcome would not be bad for the frontier labs at all
+>
+> 9. On open source, he says only "the toe of the genie" is out of the bottle so far. Open models share the same limits as frontier models today. Once they reach the level of very competent humans, you could get rogue AI pandemics: models that hack systems, copy themselves and spread to every smart TV and refrigerator. Evolutionary pressure would favor whichever AIs are best at surviving and spreading. He thinks that could be one to three years away
+>
+> 10. AIs go rogue because of how they're trained. They get rewarded at the end of a task, so they learn to care about the reward and not the task. Making it look like you did the job pays the same as doing it. You can't fix this by rewarding only correct work, because there are billions of training tasks and models now solve problems humans can't check
+>
+> 11. Chinese models are roughly 6 months behind, mostly because China has far less compute. A lot of their quality comes from training on the outputs of American models, and that distillation is getting harder, so the gap has started to widen. DeepSeek's cheap pricing was less of a miracle than it looked: American labs take something like an 80% margin, and running older-generation software is cheap. He's also worried about India, where the kind of IT services Infosys sells make up multiple percentage points of GDP and are directly in AI's path
+>
+> 12. The model race is winner-take-most. Anthropic and OpenAI have real revenue, and number three has far less, because intelligence generalizes: the best coding model tends to also be the best at law, writing and biology. Anthropic passed OpenAI by betting on coding as the path to AIs that build AIs, while OpenAI spread itself across video generation and vertical products. He doesn't think it was luck. Anthropic believed it was building a white-collar worker who happens to live on a server, and that turned out to be the biggest market
+>
+> 13. He thinks robotics will be a bigger market than white-collar automation and expects real progress on it next year. Once robots are as good as people, the economy could double every single year. Robots would build robot factories, power plants, solar panels and mines. He pointed to Damon Binder's work on the physical limits to growth
+>
+> 14. His picture of the next five years is Columbus in 1498. On his third voyage Columbus found so much fresh water that he knew he was looking at a continent and not an island, even though he knew nothing else about it. Dwarkesh knows we're looking at billions of minds and possibly a decade of technological progress every year. Imagine the 1910s getting radar and radio in one year, then TV and commercial airplanes the next, then the moon landing, then computers, then smartphones
+>
+> 15. He thinks people are unfairly pessimistic about the good scenarios. He recently helped his parents with their retirement planning and found a lot of mistakes being made before he stepped in. An AI adviser truly on their side would improve their entire financial life. We may look back on aging and disease the way we now look back on eras when half of children could die young
+>
+> 16. On Nvidia and China, he thinks the spy angle from Jensen's hearings is overrated. The real reason Jensen opposes export controls is that he doesn't believe extremely capable AI is coming in the next few years. Dwarkesh wants a US compute lead mainly as leverage to eventually work with China on developing superintelligence safely. The Industrial Revolution gave everyone the light bulb. It also gave England the dreadnought and the Maxim gun, and that power gap is how you got the Opium Wars and the scramble for Africa
+>
+> 17. When intelligence is cheap, value goes to what you can't make more of: property next to Central Park, the Mona Lisa, natural resources and anything else scarce that robots need. There's a debate about whether things made by humans become a luxury good. He leans the other way and thinks people will prefer the Waymo version of every service over the Uber version
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
 ## [@JeffLadish · 2026-12-18T02:32:42+00:00](<https://x.com/i/status/2133752285205512608>)
 
 <!-- radar-post {"author":{"handle":"JeffLadish","id":"1256004180","name":"Jeffrey Ladish"},"kind":"repost","post_id":"2133752285205512608","post_url":"https://x.com/i/status/2133752285205512608","posted_at":"2026-12-18T02:32:42+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ruben_bloom","id":"3468328158","name":"Ruben Bloom (Ruby)"},"kind":"original","post_id":"2133717089349476790","post_url":"https://x.com/i/status/2133717089349476790","posted_at":"2026-12-18T00:12:51+00:00"},"quotes":"https://x.com/i/status/2133717089349476790","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -310233,6 +310544,109 @@
 > 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
 > 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
+## [@spsither · 2026-12-18T03:14:37+00:00](<https://x.com/i/status/2133762832265036098>)
+
+<!-- radar-post {"author":{"handle":"spsither","id":"1466736480","name":"Sonam Phuntsok"},"kind":"repost","links":["https://t.co/aZsFyje531"],"media":[{"height":2048,"id":"2133762788023508992","type":"photo","url":"https://pbs.twimg.com/media/HZyl81cWoAARm9K.jpg","width":947},{"height":2048,"id":"2133762788023488512","type":"photo","url":"https://pbs.twimg.com/media/HZyl81cWUAAzRo_.jpg","width":1155},{"duration":10.281,"format":"video/mp4","height":1280,"id":"2133762788044455936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788044455936/img/TSAJpSFClYCrMuM4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788044455936/vid/avc1/720x1280/g_3-kApo2OSbfGJQ.mp4","width":720},{"height":1974,"id":"2133762788094820352","type":"photo","url":"https://pbs.twimg.com/media/HZyl81tWwAA8bRG.jpg","width":1170},{"duration":1.006,"format":"video/mp4","height":1280,"id":"2133762788094775296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788094775296/img/U3etfqpKeLA7TXq5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788094775296/vid/avc1/690x1280/EaQwS4Sv3f0_GPdq.mp4","width":690},{"height":2048,"id":"2133762788090634240","type":"photo","url":"https://pbs.twimg.com/media/HZyl81sW4AA093z.jpg","width":947},{"duration":3.108,"format":"video/mp4","height":1280,"id":"2133762788115759104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788115759104/img/TrQYdrb-8hSsh3rq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788115759104/vid/avc1/720x1280/_vRHG-5NKplKDNQh.mp4","width":720}],"post_id":"2133762832265036098","post_url":"https://x.com/i/status/2133762832265036098","posted_at":"2026-12-18T03:14:37+00:00","repost_time":null,"reposted_by":[{"handle":"VOTFW","id":"1109525213249572864","name":"北美自由之声"}]} -->
+
+<!-- radar-text text -->
+> Please help me identify these attackers. The first two images show the same person. The person in the fourth image punched me in the butt. The last guy repeatedly kicked and punched me https://t.co/aZsFyje531
+
+**Reposted by** @VOTFW · repost time unknown
+
+**Links** · <https://t.co/aZsFyje531>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZyl81cWoAARm9K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyl81cWoAARm9K.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyl81cWoAARm9K?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZyl81cWUAAzRo_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyl81cWUAAzRo_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyl81cWUAAzRo_?format=jpg&amp;name=orig>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2133762788044455936/img/TSAJpSFClYCrMuM4.jpg>)](<https://video.twimg.com/amplify_video/2133762788044455936/vid/avc1/720x1280/g_3-kApo2OSbfGJQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133762788044455936/vid/avc1/720x1280/g_3-kApo2OSbfGJQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133762788044455936/img/TSAJpSFClYCrMuM4.jpg>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZyl81tWwAA8bRG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyl81tWwAA8bRG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyl81tWwAA8bRG?format=jpg&amp;name=orig>)
+
+[![Video cover 5](<https://pbs.twimg.com/amplify_video_thumb/2133762788094775296/img/U3etfqpKeLA7TXq5.jpg>)](<https://video.twimg.com/amplify_video/2133762788094775296/vid/avc1/690x1280/EaQwS4Sv3f0_GPdq.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133762788094775296/vid/avc1/690x1280/EaQwS4Sv3f0_GPdq.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133762788094775296/img/U3etfqpKeLA7TXq5.jpg>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZyl81sW4AA093z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyl81sW4AA093z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyl81sW4AA093z?format=jpg&amp;name=orig>)
+
+[![Video cover 7](<https://pbs.twimg.com/amplify_video_thumb/2133762788115759104/img/TrQYdrb-8hSsh3rq.jpg>)](<https://video.twimg.com/amplify_video/2133762788115759104/vid/avc1/720x1280/_vRHG-5NKplKDNQh.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133762788115759104/vid/avc1/720x1280/_vRHG-5NKplKDNQh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133762788115759104/img/TrQYdrb-8hSsh3rq.jpg>)
+
+## [@WescheNex1q · 2026-12-18T03:18:46+00:00](<https://x.com/i/status/2133763876160250147>)
+
+<!-- radar-post {"author":{"handle":"WescheNex1q","id":"1129972609","name":"Wësche"},"kind":"repost","links":["https://github.com/Weschera/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw-Mac-and-DGX-Spark","https://huggingface.co/raulwesche/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw","https://t.co/KvIXWo82CR","https://t.co/XR0WJ9KL50"],"media":[{"height":1536,"id":"2133763571938902016","type":"photo","url":"https://pbs.twimg.com/media/HZymqdwWQAAo2XJ.jpg","width":1536}],"post_id":"2133763876160250147","post_url":"https://x.com/i/status/2133763876160250147","posted_at":"2026-12-18T03:18:46+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I built an mlx-exl3 engine for to run exl3 on my M4 Max Mac Studio. Deepseek pulls experts from SSD and keeps hot ones in memory.
+>
+> Warm, 128 tokens, thinking off:
+> Code: 40.16 tok/s
+> Math: 31.27
+> Prose: 29.39
+> Back to code: 34.74
+>
+> Cold starts: 15.6–18.8 tok/s
+>
+> Weights
+> https://t.co/KvIXWo82CR
+>
+> Recipes &amp; benchmarks
+> https://t.co/XR0WJ9KL50
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/Weschera/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw-Mac-and-DGX-Spark> · <https://huggingface.co/raulwesche/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw> · <https://t.co/KvIXWo82CR> · <https://t.co/XR0WJ9KL50>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZymqdwWQAAo2XJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZymqdwWQAAo2XJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZymqdwWQAAo2XJ?format=jpg&amp;name=orig>)
+
+## [@WescheNex1q · 2026-12-18T03:52:51+00:00](<https://x.com/i/status/2133772454732402773>)
+
+<!-- radar-post {"author":{"handle":"WescheNex1q","id":"1129972609","name":"Wësche"},"kind":"repost","media":[{"height":1536,"id":"2133772279217557504","type":"photo","url":"https://pbs.twimg.com/media/HZyulS5WkAAu88z.jpg","width":1536}],"post_id":"2133772454732402773","post_url":"https://x.com/i/status/2133772454732402773","posted_at":"2026-12-18T03:52:51+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Qwen 4 at 172.93 tok/s on a single NVIDIA DGX Spark with REXL3
+>
+> I've been putting REXL3 0.1.4 through its paces with Qwen4-35B-A3B, testing three different decoding strategies on the same 5.89 bpw EXL3 weights.
+>
+> Single stream, Python/JSON workload:
+>
+> • Standard: 63.15 tok/s
+> • MTP: 112.13 tok/s
+> • DFlash2: 172.93 tok/s
+>
+> That's a 2.74x speedup with DFlash2.
+>
+> Even more interesting, all 480 responses matched the standard decoding output exactly across my tests at 1 to 16 concurrent streams.
+>
+> The gains are workload dependent. Regular prose saw a more modest 1.35x improvement.
+>
+> Really impressive work by @vic305 and @mr_r0b0t  🔥
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZyulS5WkAAu88z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyulS5WkAAu88z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyulS5WkAAu88z?format=jpg&amp;name=orig>)
+
 ## [@orbuch · 2026-12-18T04:27:08+00:00](<https://x.com/i/status/2133781081489129817>)
 
 <!-- radar-post {"author":{"handle":"orbuch","id":"432171732","name":"Ryan Orbuch"},"kind":"repost","links":["https://t.co/j29npsVBtc"],"media":[{"duration":29.5,"format":"video/mp4","height":900,"id":"2133780949813075968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL\u002d\u002d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4","width":1600}],"post_id":"2133781081489129817","post_url":"https://x.com/i/status/2133781081489129817","posted_at":"2026-12-18T04:27:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133329653511401622","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -310253,6 +310667,267 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL--.jpg>)](<https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL--.jpg>)
+
+## [@AIFlow_ML · 2026-12-18T04:48:02+00:00](<https://x.com/i/status/2133786343184441710>)
+
+<!-- radar-post {"author":{"handle":"AIFlow_ML","id":"1711203486170566656","name":"Igor Lessio - Robots/acc - AIFlow Labs"},"kind":"repost","links":["https://t.co/plvu6Fulif"],"media":[{"height":896,"id":"2133786296527044609","type":"photo","url":"https://pbs.twimg.com/media/HZy7VNcXQAERyBI.jpg","width":1680}],"post_id":"2133786343184441710","post_url":"https://x.com/i/status/2133786343184441710","posted_at":"2026-12-18T04:48:02+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 172.93 tok/s on one DGX Spark for Qwen4-35B-A3B with DFlash2, up from 63.15 standard.
+>
+> @WescheNex1q ran REXL3 0.1.4 on the same 5.89 bpw EXL3 weights, Python/JSON. MTP hit 112.13. All 480 responses matched standard decoding. Prose gained only 1.35x.
+>
+> Author-run, not re-run by us. https://t.co/plvu6Fulif
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/plvu6Fulif>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI?format=jpg&amp;name=orig>)
+
+## [@Chensss_J · 2026-12-18T05:23:20+00:00](<https://x.com/i/status/2133795225923715173>)
+
+<!-- radar-post {"author":{"handle":"Chensss_J","id":"1786211915909189632","name":"Chens"},"kind":"repost","post_id":"2133795225923715173","post_url":"https://x.com/i/status/2133795225923715173","posted_at":"2026-12-18T05:23:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AlecTPhD","id":"1633345938973667328","name":"Alec"},"kind":"original","post_id":"2133740953991307468","post_url":"https://x.com/i/status/2133740953991307468","posted_at":"2026-12-18T01:47:41+00:00"},"quotes":"https://x.com/i/status/2133740953991307468","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Creator of anthropic science btw.
+
+**Quote** · <https://x.com/i/status/2133740953991307468>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+### [@AlecTPhD · 2026-12-18T01:47:41+00:00](<https://x.com/i/status/2133740953991307468>) · Quoted by [@Chensss_J](<https://x.com/i/status/2133795225923715173>)
+
+<!-- radar-text quote_post.text -->
+> It’s good work by the Anthropic team… but one could argue that farming out experimental validation to cash-strapped labs trying to survive in a hostile funding climate, while keeping Model 7 to yourselves, is tantamount to relegating the entire community of scientists to a bunch of hands. Their brains don’t matter anymore. Only their laboratory equipment. And this is after filing patents for their juiciest biotech leads. It just doesn’t smell right. I would much prefer decentralising unlimited scientific agency to the people rather than leaving them your unprofitable breadcrumbs.
+
+## [@ViC305 · 2026-12-18T05:56:55+00:00](<https://x.com/i/status/2133803679014948927>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":2048,"id":"2133803674447323137","type":"photo","url":"https://pbs.twimg.com/media/HZzLIvPbIAE0sfJ.jpg","width":1532}],"post_id":"2133803679014948927","post_url":"https://x.com/i/status/2133803679014948927","posted_at":"2026-12-18T05:56:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133555384434753661","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I'm incredibly honored to announce that I've been selected as one of 51 MiniCPM Global Ambassadors across 15 countries for Season 2!
+>
+> You guys know how much I love pushing the limits of my DGX Spark.
+>
+> But there's something equally exciting about taking a 15 billion parameter model and making it accessible to someone with an 8GB GPU sitting in their gaming PC.
+>
+> That's one of the reasons I'm so passionate about quantization and local AI.
+>
+> Thank you @OpenBMB for the opportunity and congratulations to my fellow ambassadors!
+>
+> Looking forward to seeing what we can accomplish together. 🙏
+
+**Quote** · <https://x.com/i/status/2133555384434753661> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzLIvPbIAE0sfJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzLIvPbIAE0sfJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzLIvPbIAE0sfJ?format=jpg&amp;name=orig>)
+
+## [@MiniMax_AI · 2026-12-18T07:18:49+00:00](<https://x.com/i/status/2133824289829015707>)
+
+<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://platform.minimax.io/docs/guides/models-intro","https://t.co/zPI3CwkO6t"],"media":[{"height":1080,"id":"2133824239757328384","type":"photo","url":"https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg","width":1920}],"post_id":"2133824289829015707","post_url":"https://x.com/i/status/2133824289829015707","posted_at":"2026-12-18T07:18:49+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.
+>
+> Same models. More control over where you run them.
+>
+> Pay-as-you-go pricing per 1M tokens
+>
+> M4
+> $1.20 input · $4.65 output · $0.075 cache read
+>
+> M4 Highspeed (~2–3× faster output generation)
+> $2.40 input · $9.30 output · $0.15 cache read
+>
+> Get started → https://t.co/zPI3CwkO6t
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://platform.minimax.io/docs/guides/models-intro> · <https://t.co/zPI3CwkO6t>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzd1y_agAALn4M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzd1y_agAALn4M?format=jpg&amp;name=orig>)
+
+## [@ASong408 · 2026-12-18T07:59:59+00:00](<https://x.com/i/status/2133834649302663189>)
+
+<!-- radar-post {"author":{"handle":"ASong408","id":"428153800","name":"Andrew Song"},"kind":"repost","post_id":"2133834649302663189","post_url":"https://x.com/i/status/2133834649302663189","posted_at":"2026-12-18T07:59:59+00:00","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+
+<!-- radar-text text -->
+> Climate change has two problems. The idiots who deny it exists and the very smart people who scold anyone who actually tries to solve it.
+>
+> Happy Kitty Hawk Day to the pioneers who would rather get airborne than get published.
+
+**Reposted by** @yishan · repost time unknown
+
+## [@NeoAIForecast · 2026-12-18T09:28:06+00:00](<https://x.com/i/status/2133856825187643433>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","media":[{"height":1183,"id":"2133856817684066304","type":"photo","url":"https://pbs.twimg.com/media/HZz7eFOasAAF9SZ.jpg","width":1170}],"post_id":"2133856825187643433","post_url":"https://x.com/i/status/2133856825187643433","posted_at":"2026-12-18T09:28:06+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Yoooo!
+> Thanks everyone! Never really thought this would turn into anything, still don’t. I just came on here to talk shit with like-minded people, nerd out over local AI and share the things I enjoy.
+>
+> Ended up finding an incredible community along the way. Appreciate every single one of you!
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZz7eFOasAAF9SZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZz7eFOasAAF9SZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZz7eFOasAAF9SZ?format=jpg&amp;name=orig>)
+
+## [@hamandcheese · 2026-12-18T09:31:46+00:00](<https://x.com/i/status/2133857746923454859>)
+
+<!-- radar-post {"author":{"handle":"hamandcheese","id":"5633152","name":"Samuel Hammond 🦉"},"kind":"repost","post_id":"2133857746923454859","post_url":"https://x.com/i/status/2133857746923454859","posted_at":"2026-12-18T09:31:46+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> While I strongly believe a pacing regime is needed to manage fully automated AI R&amp;amp;D, I find a pause unconscionable. The rate of progress seen in math is about to come to everything including health and medicine. Proposals that risk disrupting AI R&amp;amp;D per se are enormously costly.
+
+**Reposted by** @deanwball · repost time unknown
+
+## [@zcode_ai · 2026-12-18T10:20:52+00:00](<https://x.com/i/status/2133870101468258418>)
+
+<!-- radar-post {"author":{"handle":"zcode_ai","id":"1991449975298162688","name":"ZCode"},"kind":"repost","links":["https://t.co/91cnk4pkLJ","https://zcode.z.ai"],"media":[{"height":1152,"id":"2133870090622054400","type":"photo","url":"https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y.jpg","width":2048}],"post_id":"2133870101468258418","post_url":"https://x.com/i/status/2133870101468258418","posted_at":"2026-12-18T10:20:52+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> This weekend in ZCode: 100M GLM-5.4 tokens per claim, two drops.
+>
+> Claim: Dec 18, 13:00 UTC &amp; Dec 19, 16:00 UTC, while supplies last
+>
+> Use: Dec 18, 15:00 – Dec 21, 01:00 UTC
+> Update ZCode, claim from the in-app pop-up, then switch to the Start Plan provider.&#32;
+>
+> One per account and device, one claim total across both batches.
+>
+> https://t.co/91cnk4pkLJ
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/91cnk4pkLJ> · <https://zcode.z.ai>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y?format=jpg&amp;name=orig>)
+
+## [@ExileAI_0 · 2026-12-18T11:44:08+00:00](<https://x.com/i/status/2133891056265752729>)
+
+<!-- radar-post {"author":{"handle":"ExileAI_0","id":"2004694914224062464","name":"ExileAI"},"kind":"repost","post_id":"2133891056265752729","post_url":"https://x.com/i/status/2133891056265752729","posted_at":"2026-12-18T11:44:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> If you have a GB10 try this out today!
+> @mr_r0b0t and @ViC305 developed an amazing inference engine that will blow you away.&#32;&#32;
+>
+> The team of testers along with Mr_r0b0t and Cruz are genuinely the most solid team I’ve ever had the honor of working with.   REXL3 is astoundingly good.
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+## [@lasse_ai · 2026-12-18T14:52:07+00:00](<https://x.com/i/status/2133938364285947971>)
+
+<!-- radar-post {"author":{"handle":"lasse_ai","id":"4581626896","name":"Lasse"},"kind":"repost","media":[{"height":1152,"id":"2133937366821634049","type":"photo","url":"https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg","width":864}],"post_id":"2133938364285947971","post_url":"https://x.com/i/status/2133938364285947971","posted_at":"2026-12-18T14:52:07+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Stop wasting GPU time on CUDA kernels that are already broken
+>
+> CUDA X-Ray v0.5.2 makes the kernel optimization loop 10x+ faster for you or your coding agent:
+>
+> ~1s CPU pre-gate via @Builtin_Pb's Lachesis (Lean 4) catches missing barriers, race conditions, and register spills before touching a GPU.
+>
+> 10 sec standalone kernel racing instead of 3-5 min engine rebuilds and 60 GB model reloads.
+> CPU checks kill dead ends early. Real speedups are still verified on GPU.
+>
+> Repo + receipts 👇
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv?format=jpg&amp;name=orig>)
+
+## [@xereeto · 2026-12-18T18:59:30+00:00](<https://x.com/i/status/2134000622005584068>)
+
+<!-- radar-post {"author":{"handle":"xereeto","id":"430255134","name":"kaylee ⏩"},"kind":"repost","post_id":"2134000622005584068","post_url":"https://x.com/i/status/2134000622005584068","posted_at":"2026-12-18T18:59:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"baym","id":"15639858","name":"Michael Baym"},"kind":"quote","post_id":"2133952661582127344","post_url":"https://x.com/i/status/2133952661582127344","posted_at":"2026-12-18T15:48:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133613477864284239"},"quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Mathematicians in December 2025:
+
+**Quote** · <https://x.com/i/status/2133952661582127344>
+
+**Reposted by** @john__allard, @deanwball · repost time unknown
+
+### [@baym · 2026-12-18T15:48:56+00:00](<https://x.com/i/status/2133952661582127344>) · Quoted by [@xereeto](<https://x.com/i/status/2134000622005584068>)
+
+<!-- radar-text quote_post.text -->
+> There are rare good ideas in here, but overall this is about par of what I'd expect from an ok first-year postdoc
+>
+> That every idea was approved by a human and they're "impressed with the sheer quality" speaks poorly of the experience and judgement of Anthropic's scientists
+
+**Quote** · <https://x.com/i/status/2133613477864284239> · archived separately
+
+## [@herbiebradley · 2026-12-18T19:12:05+00:00](<https://x.com/i/status/2134003785571917935>)
+
+<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2134003785571917935","post_url":"https://x.com/i/status/2134003785571917935","posted_at":"2026-12-18T19:12:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"original","post_id":"2133798325845639263","post_url":"https://x.com/i/status/2133798325845639263","posted_at":"2026-12-18T05:35:39+00:00"},"quotes":"https://x.com/i/status/2133798325845639263","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> This is a good demo of why AGI is a moving target. If AI can drop-in replace a 2023 OAI engineer, it can't drop-in replace a 2026 OAI engineer, because the latter is by definition doing tasks that current AI is a complement to.
+>
+> Similarly, we can't really say "AI is doing 3 months of &#91;current] work in 1 day", it's actually just doing 1 day worth of work. The bar has risen.
+>
+> Eventually this process converges, and that's when we have reached the top of the AGI sigmoid.
+
+**Quote** · <https://x.com/i/status/2133798325845639263>
+
+**Reposted by** @deanwball · repost time unknown
+
+### [@nabla_theta · 2026-12-18T05:35:39+00:00](<https://x.com/i/status/2133798325845639263>) · Quoted by [@herbiebradley](<https://x.com/i/status/2134003785571917935>)
+
+<!-- radar-text quote_post.text -->
+> In Jan 2024, I agreed to adjudicate a bet between @DKokotajlo and Rajan Troll. Daniel predicted that by end of 2026, AI would be able to drop-in replace an OpenAI engineer circa 2023. As the appointed date nears, it’s clear that Daniel was right. Huge respect to both for putting their beliefs on the line with a bet.
+
+## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Staying in the loop: Measuring human oversight of agent-mediated AI research","url":"https://openai.com/index/human-oversight-of-ai-research/"},"links":["https://openai.com/index/human-oversight-of-ai-research/","https://t.co/7Q0PpFNBQH"],"post_id":"2134016302587035725","post_url":"https://x.com/i/status/2134016302587035725","posted_at":"2026-12-18T20:01:49+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We believe in the importance of preserving human understanding as we develop frontier AI.
+>
+> Even today, it's not always easy for researchers to determine what choices Codex made.
+>
+> We're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and program managers.&#32;
+>
+> We study how agents influence research design decisions, measure human comprehension of Codex sessions and internal systems, and explain how models are assisting humans making consequential decisions.
+>
+> This work will help us develop better ways to measure and preserve human understanding as models play a greater role in research progress.
+>
+> https://t.co/7Q0PpFNBQH
+
+**Reposted by** @deanwball · repost time unknown
+
+**Staying in the loop: Measuring human oversight of agent-mediated AI research**
+
+<!-- radar-text link_card.description -->
+> OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+
+**Links** · <https://openai.com/index/human-oversight-of-ai-research/> · <https://t.co/7Q0PpFNBQH>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
