@@ -286,6 +286,10 @@ class ReplyContextTest(unittest.TestCase):
             found = self.export(roots, fetch_context=True, context_depth=0)
             with patch("tools.reply_context.LOOKUP", "never requery"):
                 self.assertEqual(self.export(roots, fetch_context=True), found)
+                self.assertEqual(
+                    self.export(roots + [article_post(full=True)], fetch_context=True),
+                    found,
+                )
             fetch.assert_not_called()
         self.assertEqual(found["6"]["article"]["text"], "Opening\n\nEnd")
         self.assertEqual(found["6"]["article"]["preview_text"], "Opening")
@@ -330,6 +334,8 @@ class ReplyContextTest(unittest.TestCase):
         wrong_remote["article"]["id"] = "43"
         echoed = article_post("8", full=True)
         echoed["article"]["content"]["blocks"].pop()
+        echoed["article"]["preview_text"] = "Opening changed"
+        echoed["article"]["content"]["blocks"][0]["text"] = "Opening changed"
 
         def respond(key, **kwargs):
             if key == "5":

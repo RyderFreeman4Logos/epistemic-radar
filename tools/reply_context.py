@@ -60,18 +60,21 @@ def needs_article(post):
 
 def matches_article(post, status):
     # public_status has already checked the status ID and public visibility.
-    return (
-        status["author"]["id"] == post["author"]["id"]
-        and timeline.obj(status.get("article")).get("id") == post["article"]["id"]
+    return status["author"]["id"] == post["author"]["id"] and (
+        status.get("article") is None
+        or timeline.obj(status.get("article")).get("id") == post["article"]["id"]
     )
 
 
 def add_article_body(post, status):
     """Supplement only the article, preserving the timeline post and preview."""
-    article = timeline.public_article(status["article"])
+    article = timeline.public_article(timeline.obj(status.get("article")))
     text = article.get("text")
     target = post["article"]
-    if not text or text.strip() == target["preview_text"].strip():
+    if not text or text.strip() in (
+        target["preview_text"].strip(),
+        article.get("preview_text", "").strip(),
+    ):
         return False
     target["text"] = text
     timeline.merge_attachments(target, article)
@@ -96,14 +99,11 @@ def pinned(directory, actors, days, posts, dated, protected):
         key, actor = row["id"], row["author"]["id"]
         if key in protected:
             continue
-        if (
-            key in posts
-            and needs_article(posts[key])
-            and row.get("article")
-            and not matches_article(posts[key], row)
-        ):
-            raise ValueError("conflicting public article snapshot")
         linked.setdefault(key, []).append(row)
+        if key in dated and key in posts and posts[key].get("article", {}).get("id"):
+            if not matches_article(posts[key], row):
+                raise ValueError("conflicting public article snapshot")
+            continue
         if actor not in actors:
             continue
         record = timeline.record(row, actor, path.stem, 0, actors[actor])
@@ -380,11 +380,14 @@ def enrich(
             rows.append(status)
 
         post = posts.get(key, {})
+        if not level and post.get("article", {}).get("text"):
+            # A later full timeline must not turn a saved article into a tweet edit.
+            if key in hits:
+                timeline.verified_page_bytes(archive.parent / "blobs", *hits[key])
+            return
         article = not level and needs_article(post)
         if article:
             for row in rows:
-                if not row.get("article"):
-                    continue
                 if not matches_article(post, row) or add_article_body(post, row):
                     return
 

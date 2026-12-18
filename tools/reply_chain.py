@@ -304,8 +304,10 @@ def _audio_body(row):
         parts.append(f"附文标题是《{title}》。")
     if text := _speech(article.get("text")):
         parts.append(f"附文写道，“{text}”")
-    elif text := _speech(article.get("preview_text")):
-        parts.append(f"附文仅有预览，正文未取得。预览写道，“{text}”")
+    elif not article.get("text") and article.get("preview_text"):
+        parts.append("附文仅有预览，正文未取得。")
+        if text := _speech(article["preview_text"]):
+            parts.append(f"预览写道，“{text}”")
     attachments = {}
     for item in (row, article):
         for media in item.get("media", ()):

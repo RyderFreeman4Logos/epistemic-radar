@@ -205,6 +205,10 @@ class ReplyChainTest(unittest.TestCase):
             output = self.cli(url(1), "--format", fmt)
             self.assertIn("仅有预览，正文未取得", output)
             self.assertIn("开头", output)
+        article = {"preview_text": "https://example.org/preview"}
+        self.assertIn("正文未取得", "".join(chain._audio_body({"article": article})))
+        article["text"] = "https://example.org/body"
+        self.assertNotIn("正文未取得", "".join(chain._audio_body({"article": article})))
 
     def test_article_image_accessibility_without_url_or_markup_in_audio(self):
         photo = "https://pbs.twimg.com/media/Light-1.jpg"
