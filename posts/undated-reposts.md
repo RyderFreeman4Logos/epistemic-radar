@@ -295498,23 +295498,6 @@
 
 **Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
 
-## [@So8res · 2026-12-18T01:02:29+00:00](<https://x.com/i/status/2133729581253505448>)
-
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","links":["https://t.co/HGnZa71ZOh"],"media":[{"duration":50.3,"format":"video/mp4","height":2160,"id":"2133726058348191745","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4","width":3840}],"post_id":"2133729581253505448","post_url":"https://x.com/i/status/2133729581253505448","posted_at":"2026-12-18T01:02:29+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> I love chatting with folks who follow the AI news and react with common sense. It was a fun interview. https://t.co/HGnZa71ZOh
-
-**Reposted by** @robbensinger · repost time unknown
-
-**Links** · <https://t.co/HGnZa71ZOh>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg>)](<https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133726058348191745/vid/avc1/3840x2160/GTVjO0TAjWqYfqKf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133726058348191745/img/vETLhscnYBUZPPQL.jpg>)
-
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
