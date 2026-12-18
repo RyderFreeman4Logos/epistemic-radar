@@ -86028,6 +86028,21 @@
 
 **Reposted by** @wanghandd · repost time unknown
 
+## [@yingwww_ · 2026-07-05T00:24:43+00:00](<https://x.com/i/status/2073563690193027569>)
+
+<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> More: AdaJEPA for visual corruption and color changes, dynamics shifts, unseen maze layouts, and ablations on adaptation hyperparameters ➡️https://t.co/4fvE4IA2W3
+>
+> Huge thanks to my collaborator @oumaymabounou and advisors Prof.@ylecun  and Prof.@mengyer 💜
+
+**Reply to** · <https://x.com/i/status/2073563687928180818> · link only
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/pdf/2606.32026> · <https://t.co/4fvE4IA2W3>
+
 ## [@hrichina · 2026-07-05T06:46:01+00:00](<https://x.com/i/status/2073659646829645968>)
 
 <!-- radar-post {"author":{"handle":"hrichina","id":"20784367","name":"中国人权-Human Rights in China"},"kind":"repost","media":[{"duration":140.714,"format":"video/mp4","height":640,"id":"2073659590412046336","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2073659590412046336/pu/img/EentUpSFYQiavXBe.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2073659590412046336/pu/vid/avc1/360x640/cufCWFNSy5RyNhca.mp4","width":360}],"post_id":"2073659646829645968","post_url":"https://x.com/i/status/2073659646829645968","posted_at":"2026-07-05T06:46:01+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -308341,6 +308356,24 @@
 <!-- radar-text quote_post.text -->
 > imagine reading steam engine twitter all week in 1780 and then walking through the village and everyone is just milking cows like nothing is happening
 
+## [@SteinsCTH · 2026-12-17T15:03:21+00:00](<https://x.com/i/status/2133578803838583204>)
+
+<!-- radar-post {"author":{"handle":"SteinsCTH","id":"2133221162289389568","name":"Steins Chen"},"kind":"repost","links":["https://arxiv.org/abs/2612.26987","https://t.co/iKe4XVRf3x","https://t.co/tq511e8Ti6"],"media":[{"height":1404,"id":"2133578784138018816","type":"photo","url":"https://pbs.twimg.com/media/HZv-mZjbQAA0Tvb.jpg","width":993}],"post_id":"2133578803838583204","post_url":"https://x.com/i/status/2133578803838583204","posted_at":"2026-12-17T15:03:21+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Our paper reveals some fundamental mathematical flaws in JEPA. What are your thoughts? @ylecun&#32;
+> https://t.co/tq511e8Ti6 https://t.co/iKe4XVRf3x
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.26987> · <https://t.co/iKe4XVRf3x> · <https://t.co/tq511e8Ti6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZv-mZjbQAA0Tvb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZv-mZjbQAA0Tvb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZv-mZjbQAA0Tvb?format=jpg&amp;name=orig>)
+
 ## [@aaronscher · 2026-12-17T15:13:25+00:00](<https://x.com/i/status/2133581337437053032>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","link_card":{"title":"The Closing Window: How Governments Could Lose Their Ability to...","url":"https://arxiv.org/abs/2608.05173"},"links":["http://intelligence.org/agreementshort","https://arxiv.org/abs/2507.10618","https://arxiv.org/abs/2511.10783","https://arxiv.org/abs/2606.19262","https://arxiv.org/abs/2606.28694","https://arxiv.org/abs/2608.05173","https://t.co/P4kDjpppIN","https://t.co/U6omhvmS1J","https://t.co/YgIsUbrnHI","https://t.co/jY5dYGKLGv","https://t.co/nOvJXSzaz8","https://t.co/tsx2HR44fv"],"post_id":"2133581337437053032","post_url":"https://x.com/i/status/2133581337437053032","posted_at":"2026-12-17T15:13:25+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -310647,6 +310680,52 @@
 
 [Original image](<https://pbs.twimg.com/media/HZyulS5WkAAu88z?format=jpg&amp;name=orig>)
 
+## [@purshow04 · 2026-12-18T04:05:52+00:00](<https://x.com/i/status/2133775729540342175>)
+
+<!-- radar-post {"author":{"handle":"purshow04","id":"1603783176425725952","name":"Yuwei Niu"},"kind":"repost","links":["https://t.co/dNixydu59M","https://www.lmms-lab.com/posts/openai-visual-token-compression/"],"post_id":"2133775729540342175","post_url":"https://x.com/i/status/2133775729540342175","posted_at":"2026-12-18T04:05:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"purshow04","id":"1603783176425725952","name":"Yuwei Niu"},"kind":"original","links":["https://t.co/dNixydu59M","https://www.lmms-lab.com/posts/openai-visual-token-compression/"],"media":[{"duration":19,"format":"video/mp4","height":1080,"id":"2133628485373730816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133628485373730816/vid/avc1/1920x1080/MX2godvdukfcTQgE.mp4","width":1920}],"post_id":"2133628622401601651","post_url":"https://x.com/i/status/2133628622401601651","posted_at":"2026-12-17T18:21:19+00:00"},"quotes":"https://x.com/i/status/2133628622401601651","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 我们可能逆向出了 GPT-6.3 Astra 的视频压缩算法：
+>
+> 从左到右，将相邻两帧贪心配对。第一帧完整保留，第二帧以 32 × 32 为单位计算 SSIM，丢弃相似度高于 0.95 的图像块，同时强制保留左上角和右下角两块。
+>
+> 我们用这套算法预测了测试视频的 token 用量，全部完美吻合。更有意思的是，我们还能反过来利用这套算法，构造出一些让 Astra 稳定误判的视频。
+>
+> 具体的逆向过程、算法伪代码，以及一些有趣的 corner cases，都写在这篇 Blog 里了 👇
+>
+> https://t.co/dNixydu59M
+>
+> 欢迎大家关注和讨论！
+
+**Quote** · <https://x.com/i/status/2133628622401601651>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/dNixydu59M> · <https://www.lmms-lab.com/posts/openai-visual-token-compression/>
+
+### [@purshow04 · 2026-12-17T18:21:19+00:00](<https://x.com/i/status/2133628622401601651>) · Quoted by [@purshow04](<https://x.com/i/status/2133775729540342175>)
+
+<!-- radar-text quote_post.text -->
+> I may have reverse-engineered GPT-6.3 Astra’s video compression.
+>
+> It greedily pairs adjacent frames from left to right. The first frame is kept intact. For the second, it computes SSIM over 32×32 patches and drops those above 0.95, always keeping the top-left and bottom-right patches.
+>
+> Pretty similar to DIVE-Bench’s GRT. @wenhaocha1 @zowlonoak
+>
+> My token predictions matched every test video exactly.
+>
+> Full blog, pseudocode &amp; some fun corner cases 👇
+>
+> Link: https://t.co/dNixydu59M
+
+**Links** · <https://t.co/dNixydu59M> · <https://www.lmms-lab.com/posts/openai-visual-token-compression/>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg>)](<https://video.twimg.com/amplify_video/2133628485373730816/vid/avc1/1920x1080/MX2godvdukfcTQgE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133628485373730816/vid/avc1/1920x1080/MX2godvdukfcTQgE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg>)
+
 ## [@orbuch · 2026-12-18T04:27:08+00:00](<https://x.com/i/status/2133781081489129817>)
 
 <!-- radar-post {"author":{"handle":"orbuch","id":"432171732","name":"Ryan Orbuch"},"kind":"repost","links":["https://t.co/j29npsVBtc"],"media":[{"duration":29.5,"format":"video/mp4","height":900,"id":"2133780949813075968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL\u002d\u002d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4","width":1600}],"post_id":"2133781081489129817","post_url":"https://x.com/i/status/2133781081489129817","posted_at":"2026-12-18T04:27:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133329653511401622","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -310732,6 +310811,43 @@
 
 [Original image](<https://pbs.twimg.com/media/HZzLIvPbIAE0sfJ?format=jpg&amp;name=orig>)
 
+## [@yangyi · 2026-12-18T06:52:17+00:00](<https://x.com/i/status/2133817610664133099>)
+
+<!-- radar-post {"author":{"handle":"yangyi","id":"3122661542","name":"Yangyi"},"kind":"repost","links":["https://t.co/70KjYYqvAI"],"media":[{"height":2048,"id":"2133817330610372608","type":"photo","url":"https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg","width":1536},{"height":2048,"id":"2133817450789838848","type":"photo","url":"https://pbs.twimg.com/media/HZzXqoHboAAx9Uc.jpg","width":1536},{"height":2048,"id":"2133817468754046976","type":"photo","url":"https://pbs.twimg.com/media/HZzXrrCbsAAQBqq.jpg","width":1536},{"height":2048,"id":"2133817484792963072","type":"photo","url":"https://pbs.twimg.com/media/HZzXsmyaIAADp6_.jpg","width":1536},{"height":2048,"id":"2133817504019668992","type":"photo","url":"https://pbs.twimg.com/media/HZzXtuaaYAANwqF.jpg","width":1536},{"height":2048,"id":"2133817517969997824","type":"photo","url":"https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg","width":1536}],"post_id":"2133817610664133099","post_url":"https://x.com/i/status/2133817610664133099","posted_at":"2026-12-18T06:52:17+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 如何写出好故事 https://t.co/70KjYYqvAI
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/70KjYYqvAI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzXjoaagAAUhtj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXjoaagAAUhtj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXjoaagAAUhtj?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZzXqoHboAAx9Uc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXqoHboAAx9Uc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXqoHboAAx9Uc?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZzXrrCbsAAQBqq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXrrCbsAAQBqq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXrrCbsAAQBqq?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZzXsmyaIAADp6_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXsmyaIAADp6_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXsmyaIAADp6_?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZzXtuaaYAANwqF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXtuaaYAANwqF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXtuaaYAANwqF?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC?format=jpg&amp;name=orig>)
+
 ## [@MiniMax_AI · 2026-12-18T07:18:49+00:00](<https://x.com/i/status/2133824289829015707>)
 
 <!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://platform.minimax.io/docs/guides/models-intro","https://t.co/zPI3CwkO6t"],"media":[{"height":1080,"id":"2133824239757328384","type":"photo","url":"https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg","width":1920}],"post_id":"2133824289829015707","post_url":"https://x.com/i/status/2133824289829015707","posted_at":"2026-12-18T07:18:49+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -310760,6 +310876,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZzd1y_agAALn4M?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZzd1y_agAALn4M?format=jpg&amp;name=orig>)
+
+## [@ring_hyacinth · 2026-12-18T07:24:02+00:00](<https://x.com/i/status/2133825599965909496>)
+
+<!-- radar-post {"author":{"handle":"ring_hyacinth","id":"1515128158835691526","name":"Ring Hyacinth"},"kind":"repost","links":["https://simonxxooxxoo.github.io/jinsha-submerged-sun/","https://t.co/AEhY6KmqIf"],"media":[{"duration":468.16,"format":"video/mp4","height":1080,"id":"2133811319208083456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133811319208083456/vid/avc1/1920x1080/7x9JryqIdn_89qX3.mp4","width":1920}],"post_id":"2133825599965909496","post_url":"https://x.com/i/status/2133825599965909496","posted_at":"2026-12-18T07:24:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> GPT 6.3 Astra 发布一周了。
+>
+> 我和阿文@simonxxoo 尝试用 AI 和代码，创造了一个可以自由探索的海底古蜀文明。
+>
+> 这可能是我们今年做过最复杂的 Vibe Coding 项目。
+>
+> 这次也把整个制作过程分享给大家，从搭建海底环境、模拟水下光影，到利用 Tripo H3.5 生成三维资产，再通过 Three.js 构建实时交互世界。
+>
+> 游戏地址：https://t.co/AEhY6KmqIf
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://simonxxooxxoo.github.io/jinsha-submerged-sun/> · <https://t.co/AEhY6KmqIf>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg>)](<https://video.twimg.com/amplify_video/2133811319208083456/vid/avc1/1920x1080/7x9JryqIdn_89qX3.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133811319208083456/vid/avc1/1920x1080/7x9JryqIdn_89qX3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg>)
 
 ## [@ASong408 · 2026-12-18T07:59:59+00:00](<https://x.com/i/status/2133834649302663189>)
 
@@ -310798,6 +310939,26 @@
 > While I strongly believe a pacing regime is needed to manage fully automated AI R&amp;amp;D, I find a pause unconscionable. The rate of progress seen in math is about to come to everything including health and medicine. Proposals that risk disrupting AI R&amp;amp;D per se are enormously costly.
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@cuisen6 · 2026-12-18T09:55:07+00:00](<https://x.com/i/status/2133863623277658236>)
+
+<!-- radar-post {"author":{"handle":"cuisen6","id":"850361554159771649","name":"cuisen"},"kind":"repost","links":["https://arxiv.org/abs/2612.28528","https://t.co/97TZV7jOHT","https://t.co/hjBjmCLRO9"],"media":[{"duration":207.381,"format":"video/mp4","height":720,"id":"2133861667440349184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133861667440349184/img/xeQfOCYYBTtBkhkG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133861667440349184/vid/avc1/1280x720/t0gocWeC7LFrtlv4.mp4","width":1280}],"post_id":"2133863623277658236","post_url":"https://x.com/i/status/2133863623277658236","posted_at":"2026-12-18T09:55:07+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Is JEPA learning consequences?
+> Same backbone, planner, and data budget: A²-JEPA raises shifted-goal success from 23.9% to 71.9%.
+> It addresses two failures of JEPA: collapsed states, and no causality from action to state. @pascalefung @sainingxie @ylecun
+> https://t.co/hjBjmCLRO9 https://t.co/97TZV7jOHT
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.28528> · <https://t.co/97TZV7jOHT> · <https://t.co/hjBjmCLRO9>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133861667440349184/img/xeQfOCYYBTtBkhkG.jpg>)](<https://video.twimg.com/amplify_video/2133861667440349184/vid/avc1/1280x720/t0gocWeC7LFrtlv4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133861667440349184/vid/avc1/1280x720/t0gocWeC7LFrtlv4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133861667440349184/img/xeQfOCYYBTtBkhkG.jpg>)
 
 ## [@zcode_ai · 2026-12-18T10:20:52+00:00](<https://x.com/i/status/2133870101468258418>)
 
@@ -310839,6 +311000,29 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@V_brigade_Eric · 2026-12-18T12:00:15+00:00](<https://x.com/i/status/2133895114275885080>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":5.513,"format":"video/mp4","height":1280,"id":"2133895097121189888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4","width":720}],"post_id":"2133895114275885080","post_url":"https://x.com/i/status/2133895114275885080","posted_at":"2026-12-18T12:00:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 我们华人在海外自诩模范族裔，但有两个问题，相当致命：
+>
+> 1，法律意识淡漠。因为怕惹麻烦，很多华人在海外还算守法，没有天天在街头惹事，但一旦在无监督无追责的地方，心底那种淡漠的法律意识就会时不时显形。比如在网上，涉及某些事件，华人舆论场那种文革习气就藏不住，包括这次梁厨师的事件，大家都在谴责殴打踩踏，都在支持追责，这很好，但一旦有人开始分析监控视频，分析冲突细节，各种“义正言辞”的帽子就满天飞，连美国法官都能被骂成“偏心”、“邪恶”……那个黑人女孩儿，根据目前已公布的视频所还原的现场过程，但凡有起码的法律意识，就知道法官判其当庭释放，当在预料之中并不奇怪，可大批华人却完全不讲证据不讲程序不讲法律，扭头就对法官喊打喊杀，难以想象，如果这些人当法官或陪审员，什么国家的法治都会荡然无存。
+>
+> 2，极缺同理心。代入共情的同理心，在华人中普遍匮乏。举个简单例子，很多人在内心深处，并不觉得“杀俘”是件多么可怕野蛮的事，反倒觉得在某些情况下，是必要的，是需要果断才能下的某种“魄力选项”，是通向胜利有时不得不作的决定……你让他代入一下，想象一下，假如他自己就是当时在场的俘虏呢？别难为他了，恐怕90%的人压根就没这个念头，想都没想过。缺乏同理心导致的最邪恶的后果之一，就是不把人当人。
+>
+> 这两个问题在其他族裔中严不严重，不清楚不好说，但既然是华人，发现什么问题，就当先从自己改起。
+>
+> 如果我们这个族裔没有足够多的人拥有法律意识规则意识，拥有推己及人的共情心理，那么即便推翻了中共，能建设出怎样一个国家，也很难让人乐观。
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg>)](<https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg>)
+
 ## [@lasse_ai · 2026-12-18T14:52:07+00:00](<https://x.com/i/status/2133938364285947971>)
 
 <!-- radar-post {"author":{"handle":"lasse_ai","id":"4581626896","name":"Lasse"},"kind":"repost","media":[{"height":1152,"id":"2133937366821634049","type":"photo","url":"https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg","width":864}],"post_id":"2133938364285947971","post_url":"https://x.com/i/status/2133938364285947971","posted_at":"2026-12-18T14:52:07+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -310862,6 +311046,89 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv?format=jpg&amp;name=orig>)
+
+## [@tianyi · 2026-12-18T15:45:00+00:00](<https://x.com/i/status/2133951673626144982>)
+
+<!-- radar-post {"author":{"handle":"tianyi","id":"1473591","name":"Tianyi Cui"},"kind":"repost","media":[{"height":464,"id":"2133932072242921472","type":"photo","url":"https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg","width":1080}],"post_id":"2133951673626144982","post_url":"https://x.com/i/status/2133951673626144982","posted_at":"2026-12-18T15:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？
+>
+> 答案很简单：其实分数没啥本质区别（可以自己测下）。但我们想要展示出模型在不同 Harness 上优异的泛化表现，我们的通用模型并不是只适配自家 Harness。
+>
+> 我们认为，训练模型在不同 Harness 上泛化的能力，有助于训练出更好的模型。DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl?format=jpg&amp;name=orig>)
+
+## [@RJDAIGOGO · 2026-12-18T17:36:08+00:00](<https://x.com/i/status/2133979639815287161>)
+
+<!-- radar-post {"author":{"handle":"RJDAIGOGO","id":"1506847564171124736","name":"RJ"},"kind":"repost","media":[{"duration":1000.134,"format":"video/mp4","height":882,"id":"2133978287794008064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133978287794008064/img/ioeCA0tRvv-NcswW.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133978287794008064/vid/avc1/1920x882/ba6hmDo6V25cdabS.mp4","width":1920}],"post_id":"2133979639815287161","post_url":"https://x.com/i/status/2133979639815287161","posted_at":"2026-12-18T17:36:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RJDAIGOGO","id":"1506847564171124736","name":"RJ"},"kind":"quote","links":["https://t.co/FEGIfKYbC3"],"media":[{"duration":23.666,"format":"video/mp4","height":882,"id":"2133964766062469120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133964766062469120/img/i5voHav2TCvUzXAT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133964766062469120/vid/avc1/1920x882/pRee0eQMjrMRseGO.mp4","width":1920}],"post_id":"2133964824422089017","post_url":"https://x.com/i/status/2133964824422089017","posted_at":"2026-12-18T16:37:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RJDAIGOGO","id":"1506847564171124736","name":"RJ"},"kind":"quote","post_id":"2133961514633871609","post_url":"https://x.com/i/status/2133961514633871609","posted_at":"2026-12-18T16:24:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"original","links":["https://t.co/LK76bnEuE7","https://x.com/i/broadcasts/2ReqlKVQqpOzbk"],"post_id":"2133959506761568428","post_url":"https://x.com/i/status/2133959506761568428","posted_at":"2026-12-18T16:16:08+00:00"},"quotes":"https://x.com/i/status/2133959506761568428"},"quotes":"https://x.com/i/status/2133961514633871609"},"quotes":"https://x.com/i/status/2133964824422089017","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 梁杰才的表弟吴继明刚刚在葬礼的演讲中，宣布成立名为“ We Are Jacky”的公益基金，用来帮助那些遇到困难的人。
+>
+> 他的演讲大部分用中文完成。几次说到动情处，身后懂中文的人无不掩面而泣。
+>
+> 在演讲中，他向所有承担公共责任的领袖们提出一个诘问：作为一个如此成功的国家，如果他的普通民众无法安全的上班下班，那么这个国家的成功，对于普通人来说到底有什么意义呢？
+
+**Quote** · <https://x.com/i/status/2133964824422089017>
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133978287794008064/img/ioeCA0tRvv-NcswW.jpg>)](<https://video.twimg.com/amplify_video/2133978287794008064/vid/avc1/1920x882/ba6hmDo6V25cdabS.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133978287794008064/vid/avc1/1920x882/ba6hmDo6V25cdabS.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133978287794008064/img/ioeCA0tRvv-NcswW.jpg>)
+
+### [@RJDAIGOGO · 2026-12-18T16:37:15+00:00](<https://x.com/i/status/2133964824422089017>) · Quoted by [@RJDAIGOGO](<https://x.com/i/status/2133979639815287161>)
+
+<!-- radar-text quote_post.text -->
+> 马姆达尼在悼词的最后，用中文向梁杰财的家属说：“请节哀！” 然后他退回到人群中，与梁杰财的表弟吴继明站在一起，并与他手握手，表达慰问。 https://t.co/FEGIfKYbC3
+
+**Quote** · <https://x.com/i/status/2133961514633871609>
+
+**Links** · <https://t.co/FEGIfKYbC3>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133964766062469120/img/i5voHav2TCvUzXAT.jpg>)](<https://video.twimg.com/amplify_video/2133964766062469120/vid/avc1/1920x882/pRee0eQMjrMRseGO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133964766062469120/vid/avc1/1920x882/pRee0eQMjrMRseGO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133964766062469120/img/i5voHav2TCvUzXAT.jpg>)
+
+#### [@RJDAIGOGO · 2026-12-18T16:24:06+00:00](<https://x.com/i/status/2133961514633871609>) · Quoted by [@RJDAIGOGO](<https://x.com/i/status/2133964824422089017>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 直播：悼念梁杰财。
+
+**Quote** · <https://x.com/i/status/2133959506761568428>
+
+##### [@FoxNews · 2026-12-18T16:16:08+00:00](<https://x.com/i/status/2133959506761568428>) · Quoted by [@RJDAIGOGO](<https://x.com/i/status/2133961514633871609>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> WATCH LIVE: Memorial for subway attack victim Jacky Liang https://t.co/LK76bnEuE7
+
+**Links** · <https://t.co/LK76bnEuE7> · <https://x.com/i/broadcasts/2ReqlKVQqpOzbk>
+
+## [@gaiyuyin · 2026-12-18T18:04:36+00:00](<https://x.com/i/status/2133986803409682598>)
+
+<!-- radar-post {"author":{"handle":"gaiyuyin","id":"243767844","name":"joseph shi 石清，加拿大鄉下人"},"kind":"repost","link_card":{"title":"加拿大选区召集人石清先生接受RTI中央广播电台采访录音","url":"https://chinacongress.net/archives/4914"},"links":["https://chinacongress.net/archives/4914","https://t.co/QMAyAyE5Tk"],"post_id":"2133986803409682598","post_url":"https://x.com/i/status/2133986803409682598","posted_at":"2026-12-18T18:04:36+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 歡迎大家收聽，我在台灣代表中國議會籌委會接受百年「敵台」央廣楊憲宏先生的專訪
+>  https://t.co/QMAyAyE5Tk
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**加拿大选区召集人石清先生接受RTI中央广播电台采访录音**
+
+**Links** · <https://chinacongress.net/archives/4914> · <https://t.co/QMAyAyE5Tk>
 
 ## [@xereeto · 2026-12-18T18:59:30+00:00](<https://x.com/i/status/2134000622005584068>)
 
@@ -310902,6 +311169,15 @@
 
 <!-- radar-text quote_post.text -->
 > In Jan 2024, I agreed to adjudicate a bet between @DKokotajlo and Rajan Troll. Daniel predicted that by end of 2026, AI would be able to drop-in replace an OpenAI engineer circa 2023. As the appointed date nears, it’s clear that Daniel was right. Huge respect to both for putting their beliefs on the line with a bet.
+
+## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
+
+**Reposted by** @eli_lifland · repost time unknown
 
 ## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
 
