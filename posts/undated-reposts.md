@@ -301298,7 +301298,7 @@
 
 ## [@matthew_d_white · 2026-12-15T21:19:24+00:00](<https://x.com/i/status/2132948665946005574>)
 
-<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White"},"kind":"repost","links":["https://openintelligence.foundation/protect-open-models/","https://t.co/SveFVD9vv3"],"post_id":"2132948665946005574","post_url":"https://x.com/i/status/2132948665946005574","posted_at":"2026-12-15T21:19:24+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White"},"kind":"repost","links":["https://openintelligence.foundation/protect-open-models/","https://t.co/SveFVD9vv3"],"post_id":"2132948665946005574","post_url":"https://x.com/i/status/2132948665946005574","posted_at":"2026-12-15T21:19:24+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
 
 <!-- radar-text text -->
 > CALL TO ACTION: 𝗦𝗶𝗴𝗻 𝘁𝗼𝗱𝗮𝘆.
@@ -301307,7 +301307,7 @@
 >
 > https://t.co/SveFVD9vv3
 
-**Reposted by** @AgentSparko · repost time unknown
+**Reposted by** @Chinese_XU, @AgentSparko · repost time unknown
 
 **Links** · <https://openintelligence.foundation/protect-open-models/> · <https://t.co/SveFVD9vv3>
 
@@ -303522,6 +303522,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133179534866522112/vid/avc1/1920x1080/TBvfJW3JEF-Xyb8Z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133179534866522112/img/6ZWBLToTA3NC7mnu.jpg>)
 
+## [@JeffDean · 2026-12-16T12:45:02+00:00](<https://x.com/i/status/2133181605690683397>)
+
+<!-- radar-post {"author":{"handle":"JeffDean","id":"911297187664949248","name":"Jeff Dean"},"kind":"repost","post_id":"2133181605690683397","post_url":"https://x.com/i/status/2133181605690683397","posted_at":"2026-12-16T12:45:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132948665946005574","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> I signed this.  I believe strongly that open models are an important piece of the AI ecosystem.
+
+**Quote** · <https://x.com/i/status/2132948665946005574> · archived separately
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@bdsqlsz · 2026-12-16T12:48:32+00:00](<https://x.com/i/status/2133182488088563807>)
 
 <!-- radar-post {"author":{"handle":"bdsqlsz","id":"3821540542","name":"青龍聖者"},"kind":"repost","links":["https://t.co/tbv4RrjmMz"],"media":[{"duration":28.452,"format":"video/mp4","height":1080,"id":"2133171095159341056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133171095159341056/img/HCMwdmDmKuabmPEO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133171095159341056/vid/avc1/1920x1080/32m_amchWZB8z-IH.mp4","width":1920}],"post_id":"2133182488088563807","post_url":"https://x.com/i/status/2133182488088563807","posted_at":"2026-12-16T12:48:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132888863458869557","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -304205,7 +304216,7 @@
 
 ## [@ns123abc · 2026-12-16T16:19:53+00:00](<https://x.com/i/status/2133235678435484051>)
 
-<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":700,"id":"2133235675285630976","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1eXMAAs4ul.jpg","width":500},{"height":1350,"id":"2133235675335905280","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg","width":1161}],"post_id":"2133235678435484051","post_url":"https://x.com/i/status/2133235678435484051","posted_at":"2026-12-16T16:19:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133181605690683397","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ns123abc","id":"1087640384975577089","name":"NIK"},"kind":"repost","media":[{"height":700,"id":"2133235675285630976","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1eXMAAs4ul.jpg","width":500},{"height":1350,"id":"2133235675335905280","type":"photo","url":"https://pbs.twimg.com/media/HZrGi1qWUAAX_Zi.jpg","width":1161}],"post_id":"2133235678435484051","post_url":"https://x.com/i/status/2133235678435484051","posted_at":"2026-12-16T16:19:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133181605690683397","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > 🚨 BREAKING: Open-weights vs. closed-lab civil war has officially begun
@@ -304222,7 +304233,7 @@
 >
 > “We must not surrender those freedoms in the name of protecting them.”
 
-**Quote** · <https://x.com/i/status/2133181605690683397> · shown elsewhere
+**Quote** · <https://x.com/i/status/2133181605690683397> · archived separately
 
 **Reposted by** @songjun · repost time unknown
 
@@ -308125,6 +308136,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HZvZDcpawAErQ1g?format=jpg&amp;name=orig>)
 
+## [@JackYuan35 · 2026-12-17T12:30:00+00:00](<https://x.com/i/status/2133540212085317820>)
+
+<!-- radar-post {"author":{"handle":"JackYuan35","id":"4250973988","name":"Jack Yuan"},"kind":"repost","media":[{"duration":8.5,"format":"video/mp4","height":1350,"id":"2133474481528360960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133474481528360960/img/QqxDMtHSaO_YhaEv.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133474481528360960/vid/avc1/1080x1350/aUvTRbc9pqLwh8Df.mp4","width":1080}],"post_id":"2133540212085317820","post_url":"https://x.com/i/status/2133540212085317820","posted_at":"2026-12-17T12:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> In 2019, Brown University said "HIV drug could treat Alzheimer's".
+>
+> It got ~1400 citations on @Nature, and the lab got an additional 750K from the Alzheimer's Association and 16 Million from NIH to investigate follow up studies.&#32;
+>
+> However, I found that the papers themselves included statistically impossible numbers for the key inflammatory marker --- Il-6
+>
+> The female mice's numbers are the male mice's numbers: 27 of 38 identical to the last digit. The other 11 differ in only 1-3 digits.&#32;
+>
+> Without just the males' numbers the drug's effect is not significant (p = 0.03 becomes 0.06).
+>
+> When the drug was tried in 12 people with early Alzheimer's (2025), Il-6 didn't change and memory didn't improve.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133474481528360960/img/QqxDMtHSaO_YhaEv.jpg>)](<https://video.twimg.com/amplify_video/2133474481528360960/vid/avc1/1080x1350/aUvTRbc9pqLwh8Df.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133474481528360960/vid/avc1/1080x1350/aUvTRbc9pqLwh8Df.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133474481528360960/img/QqxDMtHSaO_YhaEv.jpg>)
+
 ## [@carlquintanilla · 2026-12-17T12:50:43+00:00](<https://x.com/i/status/2133545427299336574>)
 
 <!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://t.co/WYRyTPzAk1","https://t.co/sCm4egm972","https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?smid=nytcore-ios-share"],"media":[{"height":1558,"id":"2133545422446612480","type":"photo","url":"https://pbs.twimg.com/media/HZvgQfkXUAATWbG.jpg","width":1179}],"post_id":"2133545427299336574","post_url":"https://x.com/i/status/2133545427299336574","posted_at":"2026-12-17T12:50:43+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -309298,6 +309334,60 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@jansramek · 2026-12-17T17:51:02+00:00](<https://x.com/i/status/2133621004387881106>)
+
+<!-- radar-post {"author":{"handle":"jansramek","id":"607238967","name":"Jan Sramek 🇺🇲 🌁 ⛰️"},"kind":"repost","links":["https://t.co/aTMXCTRnIc"],"media":[{"height":1125,"id":"2133620718835515392","type":"photo","url":"https://pbs.twimg.com/media/HZwkvUeawAAQ9r_.jpg","width":2000},{"height":1362,"id":"2133620738846564352","type":"photo","url":"https://pbs.twimg.com/media/HZwkwfBbIAAE2Ng.png","width":1532}],"post_id":"2133621004387881106","post_url":"https://x.com/i/status/2133621004387881106","posted_at":"2026-12-17T17:51:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> California can still build big things, part 2!
+>
+> Tuesday: Solano County rezones 1,300 acres for America’s largest shipyard.
+>
+> Today: Suisun City clears a major step and issues the Environmental Report for the Solano Foundry, a 40M sqft manufacturing park, and 174,000 new homes.
+>
+> 🇺🇸 https://t.co/aTMXCTRnIc
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/aTMXCTRnIc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwkvUeawAAQ9r_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwkvUeawAAQ9r_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwkvUeawAAQ9r_?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZwkwfBbIAAE2Ng?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZwkwfBbIAAE2Ng.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZwkwfBbIAAE2Ng?format=png&amp;name=orig>)
+
+## [@bnjmn_marie · 2026-12-17T18:00:12+00:00](<https://x.com/i/status/2133623309052899834>)
+
+<!-- radar-post {"author":{"handle":"bnjmn_marie","id":"1136844645491589120","name":"Benjamin Marie"},"kind":"repost","post_id":"2133623309052899834","post_url":"https://x.com/i/status/2133623309052899834","posted_at":"2026-12-17T18:00:12+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> How much memory does a 262k-token context take on the new Mistral 5 models?
+>
+> Very few.
+>
+> Mistral 5 Nano: ~1.3 GB&#32;
+> Mistral 5 Flash: ~2.0 GB (+~0.3 GB for the MTP draft layer)
+>
+> Why so small?&#32;
+> Both are hybrids. Most layers use GDP linear attention, which keeps a fixed-size state however long the context gets.&#32;
+>
+> Only 8 layers (Nano) and 12 (Flash) are full attention, and only those grow with context.
+>
+> Each full-attention layer stores, per token:&#32;
+> - K and V: one KV head × 256 dims each = 512 values&#32;
+> - a 128-dim key for the sparse-attention indexer In FP8 that's 640 bytes per token per layer.
+>
+> Nano: 262,144 tokens × 8 layers × 640 B = 1.34 GB Flash: 262,144 × 12 × 640 B = 2.01 GB
+>
+> Sparse attention (top 2,048 tokens per query) cuts compute, not memory: every token's K and V still have to be stored.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@superwuster · 2026-12-17T18:23:41+00:00](<https://x.com/i/status/2133629220953673916>)
 
 <!-- radar-post {"author":{"handle":"superwuster","id":"14636374","name":"Tim Wu"},"kind":"repost","link_card":{"title":"Exclusive: Advocacy groups ask California court to freeze frontier AI models","url":"https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"},"links":["https://t.co/4kuhMy2xIo","https://www.axios.com/2026/12/17/california-court-ai-freeze-injunction?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612176b1d6e64ae1e1f4fcfcdb97a"],"post_id":"2133629220953673916","post_url":"https://x.com/i/status/2133629220953673916","posted_at":"2026-12-17T18:23:41+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -310241,6 +310331,49 @@
 
 **Links** · <https://atp.fm/722> · <https://github.com/marcoarment/flame> · <https://t.co/pfAADjZF8U> · <https://t.co/wZjrMBrdrn>
 
+## [@w01fe · 2026-12-18T00:51:09+00:00](<https://x.com/i/status/2133726727754911869>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/KGdAidAats","https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&s=20"],"post_id":"2133726727754911869","post_url":"https://x.com/i/status/2133726727754911869","posted_at":"2026-12-18T00:51:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I’ve seen a lot of great analysis lately on the merits of various AI pacing proposals for making the world safer (e.g. https://t.co/KGdAidAats), but a lot less on the political side and what constraints the legislative and regulatory process puts on what we can do on short timescales.
+>
+> In particular, if you believe (like I do) that an intelligence explosion is possible in the next 6 months, and the most likely way to improve outcomes in those worlds is through California regulation like AB 1 and SB 27, how should that feed into which proposals seem best?
+>
+> I spent some time trying to learn about this over the past few days and thought I’d share in case it’s useful to others (but reader beware, not my area of expertise, corrections very welcome!).
+>
+> One thing I think I was missing in the discussion of compute caps is how long it would take to get some of the alternatives working, even if we all agreed on what we wanted and CA passed a law tomorrow.
+>
+> Say you want a capability speed limit, i.e. a limit on model capabilities that increases over time. You need to specify how capabilities are measured, when, and by whom.
+>
+> There are basically two options.
+>
+> 1️⃣ Write the details into the bill. This allows things to take effect from day 1. It’s inflexible, there are a bunch of constraints on how you can draft it and now all the technical details are political, which seems pretty fraught. You also want to be really confident you’ve come up with something hard to game, since fixing a loophole might require passing another law.
+>
+> 2️⃣ Leave them to the regulator. This allows for flexibility, but the rough guess I heard was 3 months after passage at the earliest and more likely 6 before the relevant team (e.g. at Cal OES, CA’s Office of Emergency Services) could staff up and really get going on rulemaking. Under the normal process they’d draft standards, put them out for public comment, revise and adopt them. And If you want third parties involved, you might also have to put out a call for orgs, select and potentially accredit them. A lot of this is serial, though there are ways to speed parts up.
+>
+> SB 27 currently takes the first approach for deployment lags and compute caps, which are relatively straightforward to specify so they could kick in on day 1.
+>
+> In contrast, even with pretty unprecedented speed and political will, my understanding is it could take the better part of a year to get a full safety gating regime working, with a regulator setting safety standards and independent evaluators with enough access to check them.
+>
+> A few examples of things that seem harder to write directly into a bill 👇
+>
+> 🔹 Perplexity. You can’t just say “0.7 bits per byte.” On what dataset? Measured how, by whom, with what protocol? A public dataset seems potentially very gameable, and even government procurement of a private dataset could be slow. I don’t know of an existing standard we could just point to, but this one seems potentially on the inside edge of doable.
+>
+> 🔹 Capability evals seem much harder. You might hope you could just write something like “Epoch will measure ECI” into the bill. But the basket of evals needs to keep evolving, and if Epoch can effectively change the legal standard by changing which evals go into the Epoch Capabilities Index, you potentially run into private delegation issues.
+>
+> 🔹 Security. Requiring labs to pass a pen test before training above X threshold would mean specifying which firms qualify, what access they get, how many people, how much time, what AI models they can use to help, etc. Unclear to me whether any existing standard works for this.
+>
+> I am excited about SB 27, and think even if you ultimately prefer other pacing mechanisms, you should also be excited about it as a potential short-term stopgap.
+>
+> Its provisions such as compute caps could take effect on day 1, and ultimately be dialed down by Cal OES (or even scoped as explicitly temporary in law) as we learn more about how paced development is proceeding and capacity builds for rulemaking and third party auditing over the course of 2027.
+
+**Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/KGdAidAats> · [https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&amp;s=20](<https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&amp;s=20>)
+
 ## [@maxwelltani · 2026-12-18T00:53:51+00:00](<https://x.com/i/status/2133727406502609332>)
 
 <!-- radar-post {"author":{"handle":"maxwelltani","id":"2381386813","name":"Max Tani"},"kind":"repost","post_id":"2133727406502609332","post_url":"https://x.com/i/status/2133727406502609332","posted_at":"2026-12-18T00:53:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"stevennelson10","id":"47893782","name":"Steven Nelson"},"kind":"original","link_card":{"title":"Exclusive | ‘Hot’ Israeli spy sparks White House espionage scare after ‘10/10’ honeypot flirted...","url":"https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/"},"links":["https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/","https://t.co/efbyFWU5WF"],"post_id":"2133645897473065191","post_url":"https://x.com/i/status/2133645897473065191","posted_at":"2026-12-17T19:29:57+00:00"},"quotes":"https://x.com/i/status/2133645897473065191","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -310742,6 +310875,27 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133628485373730816/vid/avc1/1920x1080/MX2godvdukfcTQgE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133628485373730816/img/XzsMTRvqIBcLpL41.jpg>)
 
+## [@LeahLibresco · 2026-12-18T04:18:01+00:00](<https://x.com/i/status/2133778786382446736>)
+
+<!-- radar-post {"author":{"handle":"LeahLibresco","id":"47753898","name":"Leah Libresco Sargeant"},"kind":"repost","link_card":{"title":"Our Researchers Reflect on a Year of Grantmaking - The GiveWell Blog","url":"https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/"},"links":["https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/","https://t.co/LBKg16ISBD"],"post_id":"2133778786382446736","post_url":"https://x.com/i/status/2133778786382446736","posted_at":"2026-12-18T04:18:01+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> What @GiveWell buys:&#32;
+>
+> "$214 million to Gavi
+> -which will support malaria vaccine procurement across 31 countries. We estimate this grant could increase Gavi’s malaria vaccine funding by about 20% from 2026 to 2030 and avert roughly 40,000 to 60,000 deaths"
+>
+> https://t.co/LBKg16ISBD
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Our Researchers Reflect on a Year of Grantmaking - The GiveWell Blog**
+
+<!-- radar-text link_card.description -->
+> In 2026, we have made more than $1 billion in grants, up from around $420 million in 2025, and we expect to make millions more before the end of our
+
+**Links** · <https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/> · <https://t.co/LBKg16ISBD>
+
 ## [@orbuch · 2026-12-18T04:27:08+00:00](<https://x.com/i/status/2133781081489129817>)
 
 <!-- radar-post {"author":{"handle":"orbuch","id":"432171732","name":"Ryan Orbuch"},"kind":"repost","links":["https://t.co/j29npsVBtc"],"media":[{"duration":29.5,"format":"video/mp4","height":900,"id":"2133780949813075968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL\u002d\u002d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4","width":1600}],"post_id":"2133781081489129817","post_url":"https://x.com/i/status/2133781081489129817","posted_at":"2026-12-18T04:27:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133329653511401622","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -310783,6 +310937,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZy7VNcXQAERyBI?format=jpg&amp;name=orig>)
+
+## [@brezina · 2026-12-18T04:58:25+00:00](<https://x.com/i/status/2133788956185788539>)
+
+<!-- radar-post {"author":{"handle":"brezina","id":"24041126","name":"Matt Brezina 🌳 🌊"},"kind":"repost","media":[{"height":1429,"id":"2133788952259858432","type":"photo","url":"https://pbs.twimg.com/media/HZy9vy0aEAAKiHg.jpg","width":2048},{"height":359,"id":"2133788952255729664","type":"photo","url":"https://pbs.twimg.com/media/HZy9vyzbEAA5Vq2.jpg","width":656}],"post_id":"2133788956185788539","post_url":"https://x.com/i/status/2133788956185788539","posted_at":"2026-12-18T04:58:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133730999859327212","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 79% of San Francisco Fire Department responses are medical.  Less than 4% are for fires.
+>
+> San Francisco sends sixty-foot articulating ladder trucks to drug overdoses.
+>
+> I don’t know about you, but if I’m having a heart attack, I want the guy on the right getting to me as fast as he can.
+>
+> @DanielLurie SFFD city department is the #1 taxpayer-funded obstruction to safe streets.  What do you say we right-size their equipment to the city in which they operate and the job we ask them to do?
+
+**Quote** · <https://x.com/i/status/2133730999859327212> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZy9vy0aEAAKiHg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZy9vy0aEAAKiHg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZy9vy0aEAAKiHg?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZy9vyzbEAA5Vq2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZy9vyzbEAA5Vq2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZy9vyzbEAA5Vq2?format=jpg&amp;name=orig>)
 
 ## [@Chensss_J · 2026-12-18T05:23:20+00:00](<https://x.com/i/status/2133795225923715173>)
 
@@ -310918,6 +311099,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133811319208083456/vid/avc1/1920x1080/7x9JryqIdn_89qX3.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133811319208083456/img/A3MaeuWPRQ0kEr8O.jpg>)
 
+## [@CarlZha · 2026-12-18T07:41:35+00:00](<https://x.com/i/status/2133830017549496646>)
+
+<!-- radar-post {"author":{"handle":"CarlZha","id":"65172298","name":"Carl Zha"},"kind":"repost","links":["https://t.co/8A5CRkLu3Y"],"media":[{"duration":131.8,"format":"video/mp4","height":720,"id":"2133743399127937025","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133743399127937025/img/x7IIUBlvgDzMI4Bd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133743399127937025/vid/avc1/1280x720/xbzTUg42vQG34_Q1.mp4","width":1280}],"post_id":"2133830017549496646","post_url":"https://x.com/i/status/2133830017549496646","posted_at":"2026-12-18T07:41:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Chinese people use smuggled Nvidia chips to turn Chinese traditional fairy tale into Disney style musical in English
+>
+> 100% American cultural victory https://t.co/8A5CRkLu3Y
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/8A5CRkLu3Y>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133743399127937025/img/x7IIUBlvgDzMI4Bd.jpg>)](<https://video.twimg.com/amplify_video/2133743399127937025/vid/avc1/1280x720/xbzTUg42vQG34_Q1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133743399127937025/vid/avc1/1280x720/xbzTUg42vQG34_Q1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133743399127937025/img/x7IIUBlvgDzMI4Bd.jpg>)
+
 ## [@ASong408 · 2026-12-18T07:59:59+00:00](<https://x.com/i/status/2133834649302663189>)
 
 <!-- radar-post {"author":{"handle":"ASong408","id":"428153800","name":"Andrew Song"},"kind":"repost","post_id":"2133834649302663189","post_url":"https://x.com/i/status/2133834649302663189","posted_at":"2026-12-18T07:59:59+00:00","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
@@ -310928,6 +311128,35 @@
 > Happy Kitty Hawk Day to the pioneers who would rather get airborne than get published.
 
 **Reposted by** @yishan · repost time unknown
+
+## [@AIEngineering_ · 2026-12-18T08:25:57+00:00](<https://x.com/i/status/2133841184829108728>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":880,"id":"2133835810625536000","type":"photo","url":"https://pbs.twimg.com/media/HZzoXT1XwAAz1Df.png","width":842}],"post_id":"2133841184829108728","post_url":"https://x.com/i/status/2133841184829108728","posted_at":"2026-12-18T08:25:57+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> This might be the most useful Claude Code guide on GitHub!
+>
+> This community-maintained repository covers everything from configuring Claude Code to orchestrating complex development workflows.
+>
+> Here's what you'll find:
+>
+> • Practical examples of subagents, skills, hooks, and MCP integrations.
+> • Best practices for managing context, memory, and CLAUDE.md files.
+> • Workflows for planning, coding, testing and reviewing code.
+> • Examples of using Claude Code alongside Codex, Gemini and other models.
+> • Over 80 practical tips covering debugging, session management and token usage.
+>
+> It also brings together workflow recommendations from Boris Cherny, Andrej Karpathy and other experienced developers.
+>
+> A solid reference for anyone looking to get more out of Claude Code beyond its default setup.
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzoXT1XwAAz1Df?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZzoXT1XwAAz1Df.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZzoXT1XwAAz1Df?format=png&amp;name=orig>)
 
 ## [@NeoAIForecast · 2026-12-18T09:28:06+00:00](<https://x.com/i/status/2133856825187643433>)
 
@@ -311016,29 +311245,6 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
-## [@V_brigade_Eric · 2026-12-18T12:00:15+00:00](<https://x.com/i/status/2133895114275885080>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":5.513,"format":"video/mp4","height":1280,"id":"2133895097121189888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4","width":720}],"post_id":"2133895114275885080","post_url":"https://x.com/i/status/2133895114275885080","posted_at":"2026-12-18T12:00:15+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
-
-<!-- radar-text text -->
-> 我们华人在海外自诩模范族裔，但有两个问题，相当致命：
->
-> 1，法律意识淡漠。因为怕惹麻烦，很多华人在海外还算守法，没有天天在街头惹事，但一旦在无监督无追责的地方，心底那种淡漠的法律意识就会时不时显形。比如在网上，涉及某些事件，华人舆论场那种文革习气就藏不住，包括这次梁厨师的事件，大家都在谴责殴打踩踏，都在支持追责，这很好，但一旦有人开始分析监控视频，分析冲突细节，各种“义正言辞”的帽子就满天飞，连美国法官都能被骂成“偏心”、“邪恶”……那个黑人女孩儿，根据目前已公布的视频所还原的现场过程，但凡有起码的法律意识，就知道法官判其当庭释放，当在预料之中并不奇怪，可大批华人却完全不讲证据不讲程序不讲法律，扭头就对法官喊打喊杀，难以想象，如果这些人当法官或陪审员，什么国家的法治都会荡然无存。
->
-> 2，极缺同理心。代入共情的同理心，在华人中普遍匮乏。举个简单例子，很多人在内心深处，并不觉得“杀俘”是件多么可怕野蛮的事，反倒觉得在某些情况下，是必要的，是需要果断才能下的某种“魄力选项”，是通向胜利有时不得不作的决定……你让他代入一下，想象一下，假如他自己就是当时在场的俘虏呢？别难为他了，恐怕90%的人压根就没这个念头，想都没想过。缺乏同理心导致的最邪恶的后果之一，就是不把人当人。
->
-> 这两个问题在其他族裔中严不严重，不清楚不好说，但既然是华人，发现什么问题，就当先从自己改起。
->
-> 如果我们这个族裔没有足够多的人拥有法律意识规则意识，拥有推己及人的共情心理，那么即便推翻了中共，能建设出怎样一个国家，也很难让人乐观。
-
-**Reposted by** @ChinaCongress · repost time unknown
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg>)](<https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg>)
-
 ## [@EddeDre · 2026-12-18T12:22:44+00:00](<https://x.com/i/status/2133900772400365704>)
 
 <!-- radar-post {"author":{"handle":"EddeDre","id":"105887906","name":"EddeDre"},"kind":"repost","post_id":"2133900772400365704","post_url":"https://x.com/i/status/2133900772400365704","posted_at":"2026-12-18T12:22:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133810874934857920","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -311049,6 +311255,25 @@
 **Quote** · <https://x.com/i/status/2133810874934857920> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@IvanaDGreco · 2026-12-18T14:12:20+00:00](<https://x.com/i/status/2133928352679665821>)
+
+<!-- radar-post {"author":{"handle":"IvanaDGreco","id":"1516908700748890113","name":"Ivana Greco"},"kind":"repost","links":["https://t.co/P8HlcOufJq"],"media":[{"height":776,"id":"2133928341409300480","type":"photo","url":"https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png","width":1632}],"post_id":"2133928352679665821","post_url":"https://x.com/i/status/2133928352679665821","posted_at":"2026-12-18T14:12:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is incredible reporting from the New York Times on the No Surprises Act. Each paragraph I was like: "can this get worse"? YES IT GOT WORSE.
+>
+> Here is an arbitrator awarding multi-million dollar payouts based on what appear to be absurd errors. https://t.co/P8HlcOufJq
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/P8HlcOufJq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7?format=png&amp;name=orig>)
 
 ## [@iGottZ · 2026-12-18T14:26:30+00:00](<https://x.com/i/status/2133931919687471563>)
 
@@ -311185,6 +311410,25 @@
 
 **Links** · <https://chinacongress.net/archives/4914> · <https://t.co/QMAyAyE5Tk>
 
+## [@JerusalemDemsas · 2026-12-18T18:45:02+00:00](<https://x.com/i/status/2133996981823705309>)
+
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/MheYQjl5rW"],"media":[{"height":948,"id":"2133996692470898688","type":"photo","url":"https://pbs.twimg.com/media/HZ16r3aWIAAqJKA.jpg","width":1498}],"post_id":"2133996981823705309","post_url":"https://x.com/i/status/2133996981823705309","posted_at":"2026-12-18T18:45:02+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> When asked what they're worried about, voters indicate that deepfakes, misinfo, hacks, and financial fraud are of higher concern than X-risk and mass unemployment.
+>
+> Still -- nearly 30% very concerned about human extinction or loss of control is wild! https://t.co/MheYQjl5rW
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/MheYQjl5rW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ16r3aWIAAqJKA?format=jpg&amp;name=orig>)
+
 ## [@xereeto · 2026-12-18T18:59:30+00:00](<https://x.com/i/status/2134000622005584068>)
 
 <!-- radar-post {"author":{"handle":"xereeto","id":"430255134","name":"kaylee ⏩"},"kind":"repost","post_id":"2134000622005584068","post_url":"https://x.com/i/status/2134000622005584068","posted_at":"2026-12-18T18:59:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"baym","id":"15639858","name":"Michael Baym"},"kind":"quote","post_id":"2133952661582127344","post_url":"https://x.com/i/status/2133952661582127344","posted_at":"2026-12-18T15:48:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133613477864284239"},"quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -311225,14 +311469,77 @@
 <!-- radar-text quote_post.text -->
 > In Jan 2024, I agreed to adjudicate a bet between @DKokotajlo and Rajan Troll. Daniel predicted that by end of 2026, AI would be able to drop-in replace an OpenAI engineer circa 2023. As the appointed date nears, it’s clear that Daniel was right. Huge respect to both for putting their beliefs on the line with a bet.
 
+## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
+
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/xly42ocKYd> · <https://ucstudentsuccess.org/satin6slides/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX?format=png&amp;name=orig>)
+
+## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
+
+<!-- radar-post {"author":{"handle":"ArmandDoma","id":"25913049","name":"Armand Domalewski"},"kind":"repost","post_id":"2134011281137127471","post_url":"https://x.com/i/status/2134011281137127471","posted_at":"2026-12-18T19:41:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sarahkliff","id":"19734832","name":"Sarah Kliff"},"kind":"original","links":["https://t.co/cTPrFKhc7Q"],"media":[{"height":665,"id":"2133940800715190272","type":"photo","url":"https://pbs.twimg.com/media/HZ1H2iZXcAAl7b6.jpg","width":1199}],"post_id":"2133940851961135463","post_url":"https://x.com/i/status/2133940851961135463","posted_at":"2026-12-18T15:02:00+00:00"},"quotes":"https://x.com/i/status/2133940851961135463","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> the problem with the political narrative that the only villains in the US healthcare system are insurers is that you end up letting other actors get away with murder that ultimately all of us have to pay for, either via premiums or taxes
+
+**Quote** · <https://x.com/i/status/2133940851961135463>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@sarahkliff · 2026-12-18T15:02:00+00:00](<https://x.com/i/status/2133940851961135463>) · Quoted by [@ArmandDoma](<https://x.com/i/status/2134011281137127471>)
+
+<!-- radar-text quote_post.text -->
+> In April, @msk and I wrote a story about how a doctor earned $440,000 for a single breast reduction.
+>
+> The question we got the most from @nytimes readers was: who the heck decided that was the right price?
+>
+> We've spent the last eight months working on an answer. (1/1) https://t.co/cTPrFKhc7Q
+
+**Links** · <https://t.co/cTPrFKhc7Q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ1H2iZXcAAl7b6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ1H2iZXcAAl7b6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ1H2iZXcAAl7b6?format=jpg&amp;name=orig>)
+
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @eli_lifland, @ZilanQian · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @danrobinson · repost time unknown
+
+## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011590790008958","post_url":"https://x.com/i/status/2134011590790008958","posted_at":"2026-12-18T19:43:05+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I’m normally an optimist about technology. Technology has massively improved the world. But it only goes well because we can correct errors: things go wrong, we root cause them and learn how to fix them. And these mechanisms are rapidly breaking down for AIs as they get smarter
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@NeelNanda5 · 2026-12-18T19:43:11+00:00](<https://x.com/i/status/2134011614433317272>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011614433317272","post_url":"https://x.com/i/status/2134011614433317272","posted_at":"2026-12-18T19:43:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Nobody at AI labs knows how to deeply align models. Our alignment methods boil down to patching everything we can see. I don’t expect this to scale. Worse, if we patch every small issue there’s no clear warning before disaster. And we’re going too fast to listen to subtle doubts
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
 
@@ -311244,6 +311551,38 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
+
+## [@JerusalemDemsas · 2026-12-18T19:45:41+00:00](<https://x.com/i/status/2134012242651681151>)
+
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","links":["https://t.co/EgBikKMH0f"],"media":[{"height":1184,"id":"2134012214210183168","type":"photo","url":"https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B.jpg","width":1240}],"post_id":"2134012242651681151","post_url":"https://x.com/i/status/2134012242651681151","posted_at":"2026-12-18T19:45:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"original","links":["https://t.co/GzbryQ3zCN"],"media":[{"height":960,"id":"2133996309132525568","type":"photo","url":"https://pbs.twimg.com/media/HZ16VjXWwAAHSv2.jpg","width":1496}],"post_id":"2133996976639299729","post_url":"https://x.com/i/status/2133996976639299729","posted_at":"2026-12-18T18:45:01+00:00"},"quotes":"https://x.com/i/status/2133996976639299729","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> To put this another way -- the number of people using chatbots several times a day has gone up by more than 32% in a little over a year! https://t.co/EgBikKMH0f
+
+**Quote** · <https://x.com/i/status/2133996976639299729>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/EgBikKMH0f>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2IzWZXwAAmb5B?format=jpg&amp;name=orig>)
+
+### [@JerusalemDemsas · 2026-12-18T18:45:01+00:00](<https://x.com/i/status/2133996976639299729>) · Quoted by [@JerusalemDemsas](<https://x.com/i/status/2134012242651681151>)
+
+<!-- radar-text quote_post.text -->
+> I'm pretty shocked by how often everyone is using chatbots now, truly an incredibly fast transformation of the digital space. https://t.co/GzbryQ3zCN
+
+**Links** · <https://t.co/GzbryQ3zCN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ16VjXWwAAHSv2?format=jpg&amp;name=orig>)
 
 ## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
 
@@ -311288,6 +311627,47 @@
 > METR maintains Hawk, an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a...
 
 **Links** · <https://metr.org/blog/2026-12-17-hawk/> · <https://t.co/PY139ZHYCU>
+
+## [@Friedrich4th · 2026-12-18T21:08:58+00:00](<https://x.com/i/status/2134033203216445813>)
+
+<!-- radar-post {"author":{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"},"kind":"repost","post_id":"2134033203216445813","post_url":"https://x.com/i/status/2134033203216445813","posted_at":"2026-12-18T21:08:58+00:00","repost_time":null,"reposted_by":[{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"}]} -->
+
+<!-- radar-text text -->
+> RT @heanquan: #上海工部局总董公告
+>
+> 沪民自治 · 万国议会！
+>
+> 上海工部局将于2027年正式启动“一国一席”（One Nation, One Seat）国际董事志愿者招募。&#32;
+>
+> 👉每个国家仅限唯一一席，席满即止！ 👈
+>
+> 不限行业背景，只要您拥有公民身份、非中国出…
+
+**Reposted by** @Friedrich4th · repost time unknown
+
+## [@berber_jin1 · 2026-12-18T21:41:47+00:00](<https://x.com/i/status/2134041459494171132>)
+
+<!-- radar-post {"author":{"handle":"berber_jin1","id":"982150212587159552","name":"Berber Jin"},"kind":"repost","post_id":"2134041459494171132","post_url":"https://x.com/i/status/2134041459494171132","posted_at":"2026-12-18T21:41:47+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> scoop: openai's research chief mark chen is reassuming  oversight of the company's safety team after a turbulent few months under mia glaese
+>
+> glaese drew intense scrutiny from staff after playing a role in firing three researchers a few weeks ago
+>
+> story below with w/ @ZeffMax
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@janleike · 2026-12-18T21:48:25+00:00](<https://x.com/i/status/2134043129854714321>)
+
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is a more and more common sentiment among my colleagues on alignment and safety research
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
