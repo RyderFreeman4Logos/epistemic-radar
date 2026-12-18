@@ -295202,7 +295202,7 @@
 
 ## [@saprmarks · 2026-12-17T20:27:18+00:00](<https://x.com/i/status/2133660330526228907>)
 
-<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Based on my experience leading a safety team at Anthropic and speaking to safety researchers across the AI industry, AI is moving too fast for safety to keep up. I think governments should urgently act to slow AI development down.
@@ -295213,7 +295213,7 @@
 >
 > (This is all my personal opinion, not speaking for my employer.)
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @EvanHub, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @EvanHub, @DKokotajlo, @EthanJPerez · repost time unknown
 
 **Why I like input controls for pacing AI development — LessWrong**
 
