@@ -295939,6 +295939,34 @@
 
 **Links** · <https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/> · <https://t.co/efbyFWU5WF>
 
+## [@brezina · 2026-12-18T01:08:07+00:00](<https://x.com/i/status/2133730999859327212>)
+
+<!-- radar-post {"author":{"handle":"brezina","id":"24041126","name":"Matt Brezina 🌳 🌊"},"kind":"repost","post_id":"2133730999859327212","post_url":"https://x.com/i/status/2133730999859327212","posted_at":"2026-12-18T01:08:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"berkie1","id":"28259514","name":"Jonathan Berk"},"kind":"original","links":["https://t.co/Fx5rnLiqtr"],"media":[{"height":1076,"id":"2133668779880075264","type":"photo","url":"https://pbs.twimg.com/media/HZxQc10X0AA6wrV.jpg","width":1022}],"post_id":"2133669031802777931","post_url":"https://x.com/i/status/2133669031802777931","posted_at":"2026-12-17T21:01:53+00:00"},"quotes":"https://x.com/i/status/2133669031802777931","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Really well researched article on the absurdity of American Fire trucks and how their size shapes American streets for the worse.
+>
+> Fires are less than 4% of calls.  Giant trucks cost $12 per mile to operate (vs 12c/mile for an EMT SUV), and the fire trucks have gotten so big and expensive they don’t even fit in fire stations!
+>
+> Make it stop!
+
+**Quote** · <https://x.com/i/status/2133669031802777931>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@berkie1 · 2026-12-17T21:01:53+00:00](<https://x.com/i/status/2133669031802777931>) · Quoted by [@brezina](<https://x.com/i/status/2133730999859327212>)
+
+<!-- radar-text quote_post.text -->
+> "What if, instead of changing our cities to accommodate expansively expensive juggernauts, we learned how to build fire trucks for the cities and types of emergencies we have now?" @voxdotcom https://t.co/Fx5rnLiqtr
+
+**Links** · <https://t.co/Fx5rnLiqtr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxQc10X0AA6wrV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxQc10X0AA6wrV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxQc10X0AA6wrV?format=jpg&amp;name=orig>)
+
 ## [@ErvinZhuang · 2026-12-18T01:24:04+00:00](<https://x.com/i/status/2133735011216175442>)
 
 <!-- radar-post {"author":{"handle":"ErvinZhuang","id":"862612366898245632","name":"Ervin Zhuang"},"kind":"repost","post_id":"2133735011216175442","post_url":"https://x.com/i/status/2133735011216175442","posted_at":"2026-12-18T01:24:04+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133407300060950929","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
