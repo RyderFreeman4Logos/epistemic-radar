@@ -312024,7 +312024,7 @@
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
-<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","links":["https://t.co/GStyzPCN6Z"],"media":[{"height":1080,"id":"2134007946984267776","type":"photo","url":"https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg","width":1920}],"post_id":"2134008787128422738","post_url":"https://x.com/i/status/2134008787128422738","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008785069019508"},"reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
@@ -312059,13 +312059,28 @@
 <!-- radar-text reply_post.reply_post.text -->
 > 4: As a result, grades no longer distinguish between students needing remedial instruction and those ready for college level work. At UCSD, the high school math GPA difference between students who need the lowest level remedial math class and students who are ready for calculus is just 0.09—from 3.65 to 3.74.
 
-**Reply to** · <https://x.com/i/status/2134008787128422738> · link only
+**Reply to** · <https://x.com/i/status/2134008787128422738>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN?format=png&amp;name=orig>)
+
+##### [@hoofnagle · 2026-12-18T19:31:57+00:00](<https://x.com/i/status/2134008787128422738>) · Reply context for [@hoofnagle](<https://x.com/i/status/2134008788965613604>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> 3: The status quo is not fair because grades are inflated and because essays can be written by coaches and even by AI. For the past five years, at least a quarter of the Berkeley applicants had a 4.0 unweighted GPA. https://t.co/GStyzPCN6Z
+
+**Reply to** · <https://x.com/i/status/2134008785069019508> · link only
+
+**Links** · <https://t.co/GStyzPCN6Z>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H?format=jpg&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
 
