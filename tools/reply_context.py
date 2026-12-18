@@ -48,6 +48,36 @@ def public_status(raw, expected=None):
     return row
 
 
+def needs_article(post):
+    article = post.get("article", {})
+    return (
+        timeline.numeric_id(article.get("id"))
+        and timeline.numeric_id(post["author"].get("id"))
+        and bool(article.get("preview_text"))
+        and not article.get("text")
+    )
+
+
+def matches_article(post, status):
+    # public_status has already checked the status ID and public visibility.
+    return (
+        status["author"]["id"] == post["author"]["id"]
+        and timeline.obj(status.get("article")).get("id") == post["article"]["id"]
+    )
+
+
+def add_article_body(post, status):
+    """Supplement only the article, preserving the timeline post and preview."""
+    article = timeline.public_article(status["article"])
+    text = article.get("text")
+    target = post["article"]
+    if not text or text.strip() == target["preview_text"].strip():
+        return False
+    target["text"] = text
+    timeline.merge_attachments(target, article)
+    return True
+
+
 def pinned(directory, actors, days, posts, dated, protected):
     """Only an approved account can add a top-level post. Others require a live edge."""
     linked = {}
@@ -66,6 +96,13 @@ def pinned(directory, actors, days, posts, dated, protected):
         key, actor = row["id"], row["author"]["id"]
         if key in protected:
             continue
+        if (
+            key in posts
+            and needs_article(posts[key])
+            and row.get("article")
+            and not matches_article(posts[key], row)
+        ):
+            raise ValueError("conflicting public article snapshot")
         linked.setdefault(key, []).append(row)
         if actor not in actors:
             continue
@@ -124,6 +161,14 @@ def evidence_fields(post):
 def merge_public_post(previous, candidate):
     if previous is None or previous == candidate:
         return candidate
+    article_id = previous.get("article", {}).get("id")
+    if (
+        article_id
+        and "article" in candidate
+        and candidate["article"].get("id") != article_id
+    ):
+        candidate = candidate.copy()
+        del candidate["article"]
     before = evidence_fields(previous)
     merged = timeline.merge_post(previous, candidate)
     after = evidence_fields(merged)
@@ -197,14 +242,22 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
     remote = state.setdefault("remote", {})
     retry = state.setdefault("retry", {})
     ready = []
-    for key in candidates:
+    for key, article in candidates.items():
         # Give new missing bodies priority. Reserve some service for previews
         # whose own parents might only be visible at the status endpoint.
-        if key in remote or key in protected or retry.get(key, 0) > time.time():
+        if (
+            (key in remote and not article)
+            or key in protected
+            or retry.get(key, 0) > time.time()
+        ):
+            continue
+        if article and not needs_article(posts[key]):
             continue
         ready.append(key)
     missing, previews = [], []
-    for key in sorted(ready, key=lambda k: (retry.get(k, 0), -int(k))):
+    for key in sorted(
+        ready, key=lambda k: (not candidates[k], retry.get(k, 0), -int(k))
+    ):
         (previews if has_body(posts.get(key)) else missing).append(key)
     ordered = (
         missing[: REQUESTS - 1] + previews[:1] + missing[REQUESTS - 1 :] + previews[1:]
@@ -235,6 +288,13 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
         state["next_request"] = now + max(INTERVAL, after)
         status = public_status(raw, key) if code == 200 and raw else None
         existing = posts.get(key, {}).get("author", {}).get("id")
+        if status and candidates[key]:
+            if not matches_article(posts[key], status):
+                status = None
+            elif not add_article_body(posts[key], status):
+                retry[key] = int(now) + max(21600, after)
+                save_index(index, state)
+                continue
         if status and existing in (None, status["author"]["id"]):
             folder = directory / "ancestors"
             folder.mkdir(mode=0o700, exist_ok=True)
@@ -251,7 +311,8 @@ def fetch_missing(db, directory, index, state, candidates, posts, protected):
             remote[key] = [sha, len(raw)]
             retry.pop(key, None)
             state["later"].pop(key, None)
-            merge_evidence(posts, protected, key, [status], state["conflicts"])
+            if not candidates[key]:
+                merge_evidence(posts, protected, key, [status], state["conflicts"])
             recovered += 1
         elif code in (401, 403, 404, 410, 451, 200):
             # No alternative endpoints or repeated probing of private statuses.
@@ -302,7 +363,7 @@ def enrich(
     limit = time.monotonic() + seconds
     checked = 0
     processed = set()
-    candidates = set()
+    candidates = {}  # ID -> whether the request is for a root article only.
     roots = (dated.keys() | reposts.keys()) - protected
 
     def resolve(key, level):
@@ -318,9 +379,17 @@ def enrich(
                 raise ValueError("invalid retained public ancestor")
             rows.append(status)
 
-        # Even an inline preview with text can omit its own quotes or replies.
-        # A verified top-level timeline row needs no additional status request.
-        if not rows and key not in hits and (level or not has_body(posts.get(key))):
+        post = posts.get(key, {})
+        article = not level and needs_article(post)
+        if article:
+            for row in rows:
+                if not row.get("article"):
+                    continue
+                if not matches_article(post, row) or add_article_body(post, row):
+                    return
+
+        # Inline previews can omit edges. A root can independently lack its article.
+        if key not in hits and (article or not rows and (level or not has_body(post))):
             if later.get(key, 0) <= now:
                 if checked >= max_lookups or time.monotonic() >= limit:
                     return
@@ -338,18 +407,27 @@ def enrich(
                     if ref:
                         denied[key] = True
             if key not in hits and key not in denied and level:
-                candidates.add(key)
+                candidates[key] = False
         # Re-read prior positive evidence even after budgets run out, including
         # when the author has since entered the watch list.
         if key in hits:
             raw = timeline.verified_page_bytes(archive.parent / "blobs", *hits[key])
             status = public_status(raw, key)
-            if status:
+            if status and article and matches_article(post, status):
+                if add_article_body(post, status):
+                    return
+                hits.pop(key)
+                later[key] = now + 21600
+            elif status and not article:
                 rows.append(status)
             else:
                 hits.pop(key)
                 later[key] = now + 21600
                 denied[key] = True
+        if article:
+            if key not in denied:
+                candidates[key] = True
+            return
         # A manually pinned conflict is an input error and must fail closed.
         # For discovered data quarantine the conflicting observation, not the
         # entire rolling archive. Its original digest is retained in the index.

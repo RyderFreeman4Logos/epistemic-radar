@@ -200,6 +200,12 @@ They can only be included along reachable edges, even for a watched author.
 More remote hops wait for subsequent runs. No extra daemon runs, and the
 resolver never writes to the timeline database.
 
+A top-level post with an identified X Article preview can also use these
+lookups. The post, public author and article IDs must match. Retained article
+bodies take precedence over a new request. A verified preview without a body
+can use the shared preview slot and waits six hours after another preview.
+Body recovery preserves the original post and never counts as page coverage.
+
 Both compact replay and the local reader follow replies and quotes through
 20 hops by default. Set `RADAR_CONTEXT_DEPTH` for the publisher or pass
 `--context-depth` to replay. Values 0 through 64 are valid. Depth zero keeps

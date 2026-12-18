@@ -156,6 +156,8 @@ def render_post(post, lines, path=""):
         article = row["article"].copy()
         title = single_line(article.get("title", "Article"))
         lines.extend([f"**Article** · {title}" if "title" in article else "**Article**", ""])
+        if article.get("preview_text") and not article.get("text"):
+            lines.extend(["**Preview only · full text unavailable**", ""])
         text_section(article, "preview_text", path + "article.", lines)
         text_section(article, "text", path + "article.", lines)
         links_section("Article links", article.get("links"), lines)

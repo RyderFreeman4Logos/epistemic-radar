@@ -268,6 +268,8 @@ def _markdown_body(row):
         lines.extend(
             [f"**文章 · {md.single_line(article.get('title', '无标题'))}**", ""]
         )
+        if article.get("preview_text") and not article.get("text"):
+            lines.extend(["仅有预览，正文未取得。", ""])
         quote(article.get("text") or article.get("preview_text"))
         md.links_section("文章链接", article.get("links"), lines)
         md.media_section("文章媒体", article.get("media", ()), lines)
@@ -300,8 +302,10 @@ def _audio_body(row):
     article = row.get("article", {})
     if title := _speech(article.get("title")):
         parts.append(f"附文标题是《{title}》。")
-    if text := _speech(article.get("text") or article.get("preview_text")):
+    if text := _speech(article.get("text")):
         parts.append(f"附文写道，“{text}”")
+    elif text := _speech(article.get("preview_text")):
+        parts.append(f"附文仅有预览，正文未取得。预览写道，“{text}”")
     attachments = {}
     for item in (row, article):
         for media in item.get("media", ()):

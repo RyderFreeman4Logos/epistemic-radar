@@ -24,6 +24,14 @@ def post(uid, actor, parent=None, text=None):
     return row
 
 
+def article_post(uid="6", *, full=False):
+    row = post(uid, "11", text="https://x.com/i/article/42")
+    row["article"] = {"id": "42", "title": "Sample", "preview_text": "Opening"}
+    if full:
+        row["article"]["content"] = {"blocks": [{"text": "Opening"}, {"text": "End"}]}
+    return row
+
+
 class ReplyContextTest(unittest.TestCase):
     def setUp(self):
         temp = TemporaryDirectory()
@@ -264,6 +272,106 @@ class ReplyContextTest(unittest.TestCase):
             db.execute(
                 "CREATE TABLE daily_capture_work(source_id PRIMARY KEY, state TEXT)"
             )
+
+    def test_root_article_prefers_verified_retained_text_and_keeps_coverage(self):
+        self.enable_queue()
+        row = article_post(full=True)
+        row["text"] = "unrelated replacement status text"
+        row["article"]["preview_text"] = "different preview"
+        self.store_row(row)
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("UPDATE observations SET status='partial'")
+        roots = [article_post(), post("7", "11"), article_post("8", full=True)]
+        with patch("tools.context_fetch.fetch_status") as fetch:
+            found = self.export(roots, fetch_context=True, context_depth=0)
+            with patch("tools.reply_context.LOOKUP", "never requery"):
+                self.assertEqual(self.export(roots, fetch_context=True), found)
+            fetch.assert_not_called()
+        self.assertEqual(found["6"]["article"]["text"], "Opening\n\nEnd")
+        self.assertEqual(found["6"]["article"]["preview_text"], "Opening")
+        self.assertIn("https://x.com/i/article/42", found["6"]["links"])
+        self.assertEqual(found["6"]["text"], roots[0]["text"])
+        catalog = json.loads((self.root / "export/catalog.json").read_bytes())
+        day = next(e for e in catalog["days"] if e["date"] == "2026-12-14")
+        self.assertEqual(day["rows"], 3)
+        self.assertEqual(day["coverage"]["complete_windows"], 0)
+
+    def test_root_article_remote_body_after_retained_preview_survives_replay(self):
+        self.enable_queue()
+        self.store_row(article_post())
+        roots = [article_post()]
+        raw = json.dumps({"code": 200, "tweet": article_post(full=True)}).encode()
+        with patch(
+            "tools.context_fetch.fetch_status", return_value=(200, raw, 0)
+        ) as fetch:
+            self.assertNotIn("text", self.export(roots)["6"]["article"])
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(found["6"]["article"]["text"], "Opening\n\nEnd")
+            self.assertEqual(self.export(roots, fetch_context=True), found)
+            self.assertEqual(self.export(roots), found)
+            fetch.assert_called_once()
+            self.assertEqual(fetch.call_args.args, ("6",))
+
+    def test_root_article_unavailable_or_mismatched_stays_preview_only(self):
+        self.enable_queue()
+        wrong_author = dict(
+            article_post("1", full=True), author={"id": "22", "protected": False}
+        )
+        wrong_article = article_post("2", full=True)
+        wrong_article["article"]["id"] = "43"
+        private = article_post("3", full=True)
+        private["author"]["protected"] = True
+        self.store_row(wrong_author)
+        self.store_row(wrong_article)
+        self.store_row(private)
+        self.store_row(article_post("10", full=True), expected="4")
+        roots = [article_post(str(i)) for i in range(1, 9)]
+        wrong_remote = article_post("7", full=True)
+        wrong_remote["article"]["id"] = "43"
+        echoed = article_post("8", full=True)
+        echoed["article"]["content"]["blocks"].pop()
+
+        def respond(key, **kwargs):
+            if key == "5":
+                return 404, None, 0
+            row = {"6": article_post(), "7": wrong_remote, "8": echoed}[key]
+            return 200, json.dumps({"code": 200, "status": row}).encode(), 0
+
+        with (
+            patch("tools.context_fetch.fetch_status", side_effect=respond) as fetch,
+            patch("tools.reply_context.INTERVAL", 0),
+        ):
+            found = self.export(roots, fetch_context=True)
+            self.assertEqual(self.export(roots, fetch_context=True), found)
+            self.assertEqual(fetch.call_count, 4)
+        for row in found.values():
+            self.assertEqual(row["article"], article_post()["article"])
+            self.assertIn("https://x.com/i/article/42", row["links"])
+        data = (self.root / "export/2026-12-14.md").read_text()
+        self.assertEqual(data.count("Preview only"), 8)
+        self.assertNotIn("radar-text article.text", data)
+
+    def test_articles_share_request_budget_and_producer_exclusions(self):
+        self.enable_queue()
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("INSERT INTO sources VALUES('9','x','9')")
+            db.execute("INSERT INTO daily_capture_work VALUES('9','queued')")
+        with (
+            patch(
+                "tools.context_fetch.fetch_status", return_value=(429, None, 3600)
+            ) as fetch,
+            patch("tools.reply_context.REQUESTS", 1),
+        ):
+            roots = [
+                article_post("9"),
+                article_post("8"),
+                post("7", "11"),
+                article_post("6"),
+            ]
+            self.export(roots, fetch_context=True)
+            self.export(roots, fetch_context=True)
+            fetch.assert_called_once()
+            self.assertEqual(fetch.call_args.args, ("8",))
 
     def test_preview_can_itself_reply_quote_and_be_quoted_across_observations(self):
         self.store_row(post("1", "95"))

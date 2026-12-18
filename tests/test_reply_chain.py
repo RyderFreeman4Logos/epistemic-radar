@@ -199,6 +199,13 @@ class ReplyChainTest(unittest.TestCase):
             self.assertEqual(text.count("乙文"), 1)
             self.assertIn("循环", text)
 
+    def test_preview_only_article_is_identified_in_both_reading_formats(self):
+        self.store([post(1, "小李", "原帖", article={"preview_text": "开头"})])
+        for fmt in ("markdown", "audio"):
+            output = self.cli(url(1), "--format", fmt)
+            self.assertIn("仅有预览，正文未取得", output)
+            self.assertIn("开头", output)
+
     def test_article_image_accessibility_without_url_or_markup_in_audio(self):
         photo = "https://pbs.twimg.com/media/Light-1.jpg"
         self.store(
