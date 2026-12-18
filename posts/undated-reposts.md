@@ -291126,6 +291126,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HZrKjS8XoAAR5jd?format=jpg&amp;name=orig>)
 
+## [@sergeilkp · 2026-12-16T16:49:24+00:00](<https://x.com/i/status/2133243103452746155>)
+
+<!-- radar-post {"author":{"handle":"sergeilkp","id":"824105144241491968","name":"Sergei Pond"},"kind":"repost","link_card":{"title":"Empirical C2 edge cases from an 80-RCT spot-check: unlabeled row/2×2 total denominators, GEE rates,...","url":"https://github.com/rpinho/rct-arithmetic-consistency-audit-2026/issues/1"},"links":["https://github.com/rpinho/rct-arithmetic-consistency-audit-2026/issues/1","https://t.co/RuMRb8VQZR"],"post_id":"2133243103452746155","post_url":"https://x.com/i/status/2133243103452746155","posted_at":"2026-12-16T16:49:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"rpinho_sci","id":"2112278721507864576","name":"Ricardo Pinho"},"kind":"original","links":["https://t.co/jSq51PiEgr"],"media":[{"duration":11.98,"format":"video/mp4","height":720,"id":"2133198000818135040","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133198000818135040/img/U52iALVliFDM7s2P.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133198000818135040/vid/avc1/1280x720/BzCASOcRt9xzX28Z.mp4","width":1280}],"post_id":"2133198187334623675","post_url":"https://x.com/i/status/2133198187334623675","posted_at":"2026-12-16T13:50:55+00:00"},"reply_to":"https://x.com/i/status/2133198187334623675","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Really nice, transparent repo—ran your exact pipeline (with Google Gemini Neon) on 80 random PMC OA RCTs and reproduced your raw flag rate (10/37 = 27.0% vs. 27.2%). Opened a constructive GitHub issue (anonymized to match your no-naming policy) noting two C2 edge cases (unlabeled row/2×2 total denominators &amp; double-rounding) that accounted for 6/10 flagged papers: https://t.co/RuMRb8VQZR
+
+**Reply to** · <https://x.com/i/status/2133198187334623675>
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Empirical C2 edge cases from an 80-RCT spot-check: unlabeled row/2×2 total denominators, GEE rates,...**
+
+<!-- radar-text link_card.description -->
+> First, kudos on an unusually clean, transparent, and reproducible audit repo (FREEZE.md, disclosed post-hoc amendments, synthetic/seeded controls, and careful caveats in REPORT.md). To check behavi...
+
+**Links** · <https://github.com/rpinho/rct-arithmetic-consistency-audit-2026/issues/1> · <https://t.co/RuMRb8VQZR>
+
+### [@rpinho_sci · 2026-12-16T13:50:55+00:00](<https://x.com/i/status/2133198187334623675>) · Reply context for [@sergeilkp](<https://x.com/i/status/2133243103452746155>)
+
+<!-- radar-text reply_post.text -->
+> I audited 31,545 recent clinical trials and found that roughly 1 in 5 checkable papers print numbers that cannot arithmetically exist. https://t.co/jSq51PiEgr
+
+**Links** · <https://t.co/jSq51PiEgr>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133198000818135040/img/U52iALVliFDM7s2P.jpg>)](<https://video.twimg.com/amplify_video/2133198000818135040/vid/avc1/1280x720/BzCASOcRt9xzX28Z.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133198000818135040/vid/avc1/1280x720/BzCASOcRt9xzX28Z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133198000818135040/img/U52iALVliFDM7s2P.jpg>)
+
 ## [@yeahfortommy · 2026-12-16T16:59:18+00:00](<https://x.com/i/status/2133245593837568080>)
 
 <!-- radar-post {"author":{"handle":"yeahfortommy","id":"1730304397500956672","name":"Tommy"},"kind":"repost","post_id":"2133245593837568080","post_url":"https://x.com/i/status/2133245593837568080","posted_at":"2026-12-16T16:59:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133245112713109840","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -292106,6 +292137,23 @@
 **Quote** · <https://x.com/i/status/2133281816329269304> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@dnncha · 2026-12-16T21:08:15+00:00](<https://x.com/i/status/2133308246790160615>)
+
+<!-- radar-post {"author":{"handle":"dnncha","id":"18150286","name":"Donncha"},"kind":"repost","media":[{"duration":15,"format":"video/mp4","height":960,"id":"2133308093802946561","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133308093802946561/img/dTeN3JF63WiXelIA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133308093802946561/vid/avc1/960x960/5SEy8aSVIbcmWfZ6.mp4","width":960}],"post_id":"2133308246790160615","post_url":"https://x.com/i/status/2133308246790160615","posted_at":"2026-12-16T21:08:15+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> A 2023 Journal of Clinical Investigation study (IF 15.9) contains literal 0.987654, 1.098712, and 0.9123454 across 19 main Source Data sheets spanning 8 unrelated lab instruments.
+>
+> How we know it is keyboard mashing: digits step to adjacent keys 47.2% of the time (expected 18%, p = 3.2e-297), switch hot keys at Fig. 4, while human qPCR in Fig. 9C of the same Excel file is flat (p = 0.825).
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133308093802946561/img/dTeN3JF63WiXelIA.jpg>)](<https://video.twimg.com/amplify_video/2133308093802946561/vid/avc1/960x960/5SEy8aSVIbcmWfZ6.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133308093802946561/vid/avc1/960x960/5SEy8aSVIbcmWfZ6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133308093802946561/img/dTeN3JF63WiXelIA.jpg>)
 
 ## [@wilhelmscreamin · 2026-12-16T21:12:13+00:00](<https://x.com/i/status/2133309244091019528>)
 
@@ -294741,6 +294789,49 @@
 
 [Original image](<https://pbs.twimg.com/media/HZwBgciaEAAAj-k?format=jpg&amp;name=orig>)
 
+## [@HowToPrompt__ · 2026-12-17T16:05:55+00:00](<https://x.com/i/status/2133594548274335945>)
+
+<!-- radar-post {"author":{"handle":"HowToPrompt__","id":"1478392249675300868","name":"How To Prompt"},"kind":"repost","media":[{"height":1036,"id":"2133594509015646208","type":"photo","url":"https://pbs.twimg.com/media/HZwM5tSaAAAB7bg.jpg","width":944}],"post_id":"2133594548274335945","post_url":"https://x.com/i/status/2133594548274335945","posted_at":"2026-12-17T16:05:55+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> ETH Zurich made fake 64-bit math run 83x faster than real 64-bit hardware on NVIDIA's B300.
+>
+> Yes, you read that right. Emulated precision just demolished native silicon.
+>
+> There is a quiet crisis happening inside modern GPUs.
+>
+> Scientific simulations need ultra-precise FP64 math. But modern AI GPUs are built for low-precision formats like FP4, FP6, and FP8, leaving native FP64 throughput starved.
+>
+> To get around this, researchers use "Ozaki Scheme II," a math trick that breaks massive FP64 matrix multiplications into smaller, low-precision chunks using modular arithmetic, then stitches the exact answer back together.
+>
+> The catch? Designing these schemes for each GPU format was a manual guessing game.
+>
+> Torsten Hoefler's team at ETH Zurich just turned the entire problem into a combinatorial optimization program.
+>
+> Instead of hand-crafting hacks, their solver automatically finds the exact set of moduli and low-precision matrix multiplications (GEMMs) that gets the job done in the fewest possible steps—for any format, accumulator, or matrix dimension.
+>
+> When they aimed it at modern GPUs, the solver spat out:
+>
+> - The first-ever FP6 schemes for emulating FP64.
+> - An FP8 scheme that uses fewer GEMMs than any method ever published.
+> - An FP4 scheme mathematically proven to use the fewest GEMMs possible in its class.
+>
+> Then they ran their INT8, FP8, and FP4 schemes on three NVIDIA Blackwell GPUs.
+>
+> Every single one beat native FP64 hardware, hitting up to an 83x speedup on the B300.
+>
+> Chipmakers ripped out 64-bit silicon to chase AI.
+>
+> Pure math just gave it back, 83 times faster.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwM5tSaAAAB7bg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwM5tSaAAAB7bg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwM5tSaAAAB7bg?format=jpg&amp;name=orig>)
+
 ## [@elikowaz · 2026-12-17T16:36:39+00:00](<https://x.com/i/status/2133602285137883646>)
 
 <!-- radar-post {"author":{"handle":"elikowaz","id":"56696857","name":"Eli Kowaz - איליי קואז"},"kind":"repost","links":["https://t.co/1Ef0OLPWvI"],"media":[{"height":853,"id":"2133602279328563200","type":"photo","url":"https://pbs.twimg.com/media/HZwT9_9XwAAr4L_.jpg","width":1280}],"post_id":"2133602285137883646","post_url":"https://x.com/i/status/2133602285137883646","posted_at":"2026-12-17T16:36:39+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -294899,6 +294990,209 @@
 > What hurricanes and volcanoes teach us about the American Dream
 
 **Links** · <https://t.co/n08o2ThlEI> · <https://www.theargumentmag.com/p/people-should-move-before-the-hurricane>
+
+## [@needmorevram · 2026-12-17T17:02:29+00:00](<https://x.com/i/status/2133608784136491475>)
+
+<!-- radar-post {"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"repost","link_card":{"title":"mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face","url":"https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"},"links":["https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview","https://t.co/NuUBTG7prK"],"post_id":"2133608784136491475","post_url":"https://x.com/i/status/2133608784136491475","posted_at":"2026-12-17T17:02:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","post_id":"2133608782043431062","post_url":"https://x.com/i/status/2133608782043431062","posted_at":"2026-12-17T17:02:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/uqUvWMLmSB"],"media":[{"height":900,"id":"2133608696689086464","type":"photo","url":"https://pbs.twimg.com/media/HZwZzifWUAADWl2.jpg","width":1600}],"post_id":"2133608778490945709","post_url":"https://x.com/i/status/2133608778490945709","posted_at":"2026-12-17T17:02:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/hcOl4AVocz"],"media":[{"height":900,"id":"2133608621250396160","type":"photo","url":"https://pbs.twimg.com/media/HZwZvJdXQAA23U4.jpg","width":1600}],"post_id":"2133608776045330569","post_url":"https://x.com/i/status/2133608776045330569","posted_at":"2026-12-17T17:02:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/TfAzfD66p2"],"media":[{"height":900,"id":"2133608598081048576","type":"photo","url":"https://pbs.twimg.com/media/HZwZtzJXEAA_ghS.jpg","width":1600}],"post_id":"2133608773272895886","post_url":"https://x.com/i/status/2133608773272895886","posted_at":"2026-12-17T17:02:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/sVYKXgd5Ls"],"media":[{"height":900,"id":"2133608534478667776","type":"photo","url":"https://pbs.twimg.com/media/HZwZqGNXwAAwe8e.jpg","width":1600}],"post_id":"2133608770316181710","post_url":"https://x.com/i/status/2133608770316181710","posted_at":"2026-12-17T17:02:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/VZySSHIlPK"],"media":[{"height":900,"id":"2133608489133953024","type":"photo","url":"https://pbs.twimg.com/media/HZwZndSWUAA0rQc.jpg","width":1600}],"post_id":"2133608767350550682","post_url":"https://x.com/i/status/2133608767350550682","posted_at":"2026-12-17T17:02:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"reply","links":["https://t.co/rJV7ERwhTB"],"media":[{"height":900,"id":"2133608338449428482","type":"photo","url":"https://pbs.twimg.com/media/HZwZer8W8AIx7zE.jpg","width":1600}],"post_id":"2133608764842315859","post_url":"https://x.com/i/status/2133608764842315859","posted_at":"2026-12-17T17:02:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"needmorevram","id":"2013366788348588032","name":"Need More VRAM"},"kind":"original","links":["https://t.co/Shpa3tGDxf"],"media":[{"height":900,"id":"2133607979911954432","type":"photo","url":"https://pbs.twimg.com/media/HZwZJ0SXQAAUGS1.jpg","width":1600}],"post_id":"2133608762409644228","post_url":"https://x.com/i/status/2133608762409644228","posted_at":"2026-12-17T17:02:24+00:00"},"reply_to":"https://x.com/i/status/2133608762409644228"},"reply_to":"https://x.com/i/status/2133608764842315859"},"reply_to":"https://x.com/i/status/2133608767350550682"},"reply_to":"https://x.com/i/status/2133608770316181710"},"reply_to":"https://x.com/i/status/2133608773272895886"},"reply_to":"https://x.com/i/status/2133608776045330569"},"reply_to":"https://x.com/i/status/2133608778490945709"},"reply_to":"https://x.com/i/status/2133608782043431062","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 95.2B total. 6.7B active. Just 63.3 GB of weights.
+>
+> Mistral and NVIDIA have delivered one of the most interesting open-weight releases of December.
+>
+> And this is only Nano. Imagine what Flash has in store.
+>
+> https://t.co/NuUBTG7prK
+
+**Reply to** · <https://x.com/i/status/2133608782043431062>
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Machine learning model. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview> · <https://t.co/NuUBTG7prK>
+
+### [@needmorevram · 2026-12-17T17:02:28+00:00](<https://x.com/i/status/2133608782043431062>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608784136491475>)
+
+<!-- radar-text reply_post.text -->
+> The architecture deserves some attention too.
+>
+> • 512 routed experts, top-10 routing
+> • 1M context window
+> • Vision input
+> • MXFP4 weights
+> • 3-token MTP
+> • Adjustable reasoning effort
+> • Trained from scratch on 21T tokens with NVIDIA
+>
+> Runs on a single H100 or H200.
+
+**Reply to** · <https://x.com/i/status/2133608778490945709>
+
+#### [@needmorevram · 2026-12-17T17:02:27+00:00](<https://x.com/i/status/2133608778490945709>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608782043431062>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> There are still areas where Inkling 2 Small leads.
+>
+> • HLE-Diamond: 28.7 vs Nano's 24.6
+> • Omniscience Accuracy: 33.8 vs 19.7
+>
+> Meanwhile, Nano achieves an 82.4 non-hallucination score against Inkling's 73.3.
+>
+> Remember, this is still a preview. https://t.co/uqUvWMLmSB
+
+**Reply to** · <https://x.com/i/status/2133608776045330569>
+
+**Links** · <https://t.co/uqUvWMLmSB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZzifWUAADWl2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZzifWUAADWl2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZzifWUAADWl2?format=jpg&amp;name=orig>)
+
+##### [@needmorevram · 2026-12-17T17:02:27+00:00](<https://x.com/i/status/2133608776045330569>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608778490945709>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> The defensive cybersecurity results are wild.
+>
+> Nano vs GLM-5.3-Flash (preliminary)
+>
+> • Cyber Index: 64.4 vs 49.9
+> • CWE-Bench: 68.3 vs 55.8
+> • DeepsecBench: 41.6 vs 19.9
+> • CyberGym: 83.2 vs 74.0
+>
+> A 29% higher Cyber Index score with considerably fewer parameters. https://t.co/hcOl4AVocz
+
+**Reply to** · <https://x.com/i/status/2133608773272895886>
+
+**Links** · <https://t.co/hcOl4AVocz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZvJdXQAA23U4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZvJdXQAA23U4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZvJdXQAA23U4?format=jpg&amp;name=orig>)
+
+###### [@needmorevram · 2026-12-17T17:02:26+00:00](<https://x.com/i/status/2133608773272895886>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608776045330569>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Agentic coding against GLM-5.3-Flash, both using Mistral Vibe.
+>
+> • Coding Agent Index: 31.1 vs 36.8
+> • SWE-Atlas-QnA: 48.4 vs 57.3
+> • FrontierCode 2.0: 19.2 vs 18.8
+>
+> Nano trails GLM overall but edges it out on FrontierCode with 6.7B active parameters versus 18B. https://t.co/TfAzfD66p2
+
+**Reply to** · <https://x.com/i/status/2133608770316181710>
+
+**Links** · <https://t.co/TfAzfD66p2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZtzJXEAA_ghS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZtzJXEAA_ghS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZtzJXEAA_ghS?format=jpg&amp;name=orig>)
+
+###### [@needmorevram · 2026-12-17T17:02:26+00:00](<https://x.com/i/status/2133608770316181710>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608773272895886>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Scientific reasoning is another major win.
+>
+> CritPt v2 Hard
+> • Nano: 40.0
+> • Inkling 2 Small: 35.0
+> • Qwen3.8 Flash Next: 24.5
+> • Qwen4: 13.5
+>
+> Terminal-Bench-Science
+> • Nano: 18.1
+> • Qwen3.8 Flash Next: 7.1
+> • Inkling 2 Small: 5.7
+> • Qwen4: 5.2 https://t.co/sVYKXgd5Ls
+
+**Reply to** · <https://x.com/i/status/2133608767350550682>
+
+**Links** · <https://t.co/sVYKXgd5Ls>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZqGNXwAAwe8e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZqGNXwAAwe8e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZqGNXwAAwe8e?format=jpg&amp;name=orig>)
+
+###### [@needmorevram · 2026-12-17T17:02:25+00:00](<https://x.com/i/status/2133608767350550682>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608770316181710>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The automation and terminal benchmarks are impressive.
+>
+> AutomationBench-AA
+> • Nano: 70.2
+> • Qwen4: 57.9
+> • Qwen3.8 Flash Next: 55.9
+> • Inkling 2 Small: 45.6
+>
+> Terminal-Bench 4.1
+> • Nano: 32.8
+> • Qwen3.8 Flash Next: 24.2
+> • Qwen4: 21.2
+> • Inkling 2 Small: 13.6 https://t.co/VZySSHIlPK
+
+**Reply to** · <https://x.com/i/status/2133608764842315859>
+
+**Links** · <https://t.co/VZySSHIlPK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZndSWUAA0rQc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZndSWUAA0rQc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZndSWUAA0rQc?format=jpg&amp;name=orig>)
+
+###### [@needmorevram · 2026-12-17T17:02:24+00:00](<https://x.com/i/status/2133608764842315859>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608767350550682>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Artificial Analysis Intelligence Index v5.0.2
+>
+> • NemoChonk Nano (Max): 35.7
+> • Inkling 2 Small: 30.7
+> • Qwen3.8-Flash-Next: 28.2
+> • Qwen4-35B-A3B: 24.7
+>
+> Nano beats Inkling 2 Small with roughly one-sixth of its total parameters. https://t.co/rJV7ERwhTB
+
+**Reply to** · <https://x.com/i/status/2133608762409644228>
+
+**Links** · <https://t.co/rJV7ERwhTB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZer8W8AIx7zE?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZer8W8AIx7zE.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZer8W8AIx7zE?format=jpg&amp;name=orig>)
+
+###### [@needmorevram · 2026-12-17T17:02:24+00:00](<https://x.com/i/status/2133608762409644228>) · Reply context for [@needmorevram](<https://x.com/i/status/2133608764842315859>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Mistral just dropped a bomb. 💣
+>
+> Mistral 5 Nano (NemoChonk) is a 95.2B MoE with just 6.7B active parameters.
+>
+> It's already outperforming Inkling 2 Small, Qwen4-35B-A3B and Qwen3.8-Flash-Next on the Artificial Analysis Intelligence Index.
+>
+> Let's break it down. 🧵 https://t.co/Shpa3tGDxf
+
+**Links** · <https://t.co/Shpa3tGDxf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwZJ0SXQAAUGS1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwZJ0SXQAAUGS1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwZJ0SXQAAUGS1?format=jpg&amp;name=orig>)
 
 ## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
 
