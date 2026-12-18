@@ -294513,6 +294513,23 @@
 >
 > There are probably even better strategies (like funding lobbyists to get low income countries a cut of AI gains, if not preventing AI risks that could also destroy these countries) but this should be a baseline to beat.
 
+## [@TheStalwart · 2026-12-17T15:33:24+00:00](<https://x.com/i/status/2133586365069906066>)
+
+<!-- radar-post {"author":{"handle":"TheStalwart","id":"14096763","name":"Joe Weisenthal"},"kind":"repost","links":["https://t.co/4oyycPip9s"],"media":[{"height":302,"id":"2133586261151526912","type":"photo","url":"https://pbs.twimg.com/media/HZwFZnmXMAAQ-4U.jpg","width":880}],"post_id":"2133586365069906066","post_url":"https://x.com/i/status/2133586365069906066","posted_at":"2026-12-17T15:33:24+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Ahh lol. Citi says the sharp drop in Initial Jobless Claims reported this morning may reflect states having taken down their unemployment insurance websites due to cyber attacks. https://t.co/4oyycPip9s
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/4oyycPip9s>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwFZnmXMAAQ-4U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwFZnmXMAAQ-4U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwFZnmXMAAQ-4U?format=jpg&amp;name=orig>)
+
 ## [@tombibbys · 2026-12-17T15:38:46+00:00](<https://x.com/i/status/2133587715744788721>)
 
 <!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/SxN0qdlTrW"],"media":[{"height":2377,"id":"2133586431930974208","type":"photo","url":"https://pbs.twimg.com/media/HZwFjjzWwAAx-0Q.jpg","width":2618}],"post_id":"2133587715744788721","post_url":"https://x.com/i/status/2133587715744788721","posted_at":"2026-12-17T15:38:46+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -294621,6 +294638,51 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZv5TB9XAAAgpYn?format=jpg&amp;name=orig>)
+
+## [@StatisticUrban · 2026-12-17T16:05:01+00:00](<https://x.com/i/status/2133594323254178108>)
+
+<!-- radar-post {"author":{"handle":"StatisticUrban","id":"1225449881982177280","name":"Hunter📈🌈📊"},"kind":"repost","post_id":"2133594323254178108","post_url":"https://x.com/i/status/2133594323254178108","posted_at":"2026-12-17T16:05:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"horvick","id":"82783164","name":"John Horvick"},"kind":"original","links":["https://t.co/CBlkNE84K9"],"media":[{"height":828,"id":"2133581980394721280","type":"photo","url":"https://pbs.twimg.com/media/HZwBgciaEAAAj-k.jpg","width":1240}],"post_id":"2133582038074876280","post_url":"https://x.com/i/status/2133582038074876280","posted_at":"2026-12-17T15:16:12+00:00"},"quotes":"https://x.com/i/status/2133582038074876280","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Something went badly wrong in Oregon in 2020. Decades of previously-solid growth, gone. And the state began dropping in tons of other metrics too, often fast.
+>
+> For example, it's now 50 out of 50 for K-12 education outcomes. Dead last.
+
+**Quote** · <https://x.com/i/status/2133582038074876280>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@horvick · 2026-12-17T15:16:12+00:00](<https://x.com/i/status/2133582038074876280>) · Quoted by [@StatisticUrban](<https://x.com/i/status/2133594323254178108>)
+
+<!-- radar-text quote_post.text -->
+> The US Census released new state population estimates this morning.
+>
+> Oregon's population declined by 4,654. Oregon is one of 18 states that lost people this year. https://t.co/CBlkNE84K9
+
+**Links** · <https://t.co/CBlkNE84K9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwBgciaEAAAj-k?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwBgciaEAAAj-k.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwBgciaEAAAj-k?format=jpg&amp;name=orig>)
+
+## [@elikowaz · 2026-12-17T16:36:39+00:00](<https://x.com/i/status/2133602285137883646>)
+
+<!-- radar-post {"author":{"handle":"elikowaz","id":"56696857","name":"Eli Kowaz - איליי קואז"},"kind":"repost","links":["https://t.co/1Ef0OLPWvI"],"media":[{"height":853,"id":"2133602279328563200","type":"photo","url":"https://pbs.twimg.com/media/HZwT9_9XwAAr4L_.jpg","width":1280}],"post_id":"2133602285137883646","post_url":"https://x.com/i/status/2133602285137883646","posted_at":"2026-12-17T16:36:39+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: Defense Minister Liberman ordered illegal outposts in Areas A and B evacuated and asked the Shin Bet for its list of Jewish extremists to hold in administrative detention. https://t.co/1Ef0OLPWvI
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/1Ef0OLPWvI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwT9_9XwAAr4L_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwT9_9XwAAr4L_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwT9_9XwAAr4L_?format=jpg&amp;name=orig>)
 
 ## [@hendrycks · 2026-12-17T16:45:12+00:00](<https://x.com/i/status/2133604435553362385>)
 
@@ -294743,6 +294805,24 @@
 **Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@JerusalemDemsas · 2026-12-17T17:01:39+00:00](<https://x.com/i/status/2133608575251423742>)
+
+<!-- radar-post {"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"repost","link_card":{"title":"People should move before the hurricane hits","url":"https://www.theargumentmag.com/p/people-should-move-before-the-hurricane"},"links":["https://t.co/n08o2ThlEI","https://www.theargumentmag.com/p/people-should-move-before-the-hurricane"],"post_id":"2133608575251423742","post_url":"https://x.com/i/status/2133608575251423742","posted_at":"2026-12-17T17:01:39+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> "when you build a school in rural Alabama that equips a little girl to grow up and get a job in Birmingham, have you brought opportunity to her or helped her move to opportunity?"
+>
+> https://t.co/n08o2ThlEI
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**People should move before the hurricane hits**
+
+<!-- radar-text link_card.description -->
+> What hurricanes and volcanoes teach us about the American Dream
+
+**Links** · <https://t.co/n08o2ThlEI> · <https://www.theargumentmag.com/p/people-should-move-before-the-hurricane>
 
 ## [@Future_Ripples · 2026-12-17T17:12:52+00:00](<https://x.com/i/status/2133611397388869897>)
 
@@ -295034,7 +295114,7 @@
 
 ## [@saprmarks · 2026-12-17T20:27:18+00:00](<https://x.com/i/status/2133660330526228907>)
 
-<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","link_card":{"title":"Why I like input controls for pacing AI development — LessWrong","url":"https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"},"links":["https://t.co/XJZzEpZAhQ","https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"],"post_id":"2133660330526228907","post_url":"https://x.com/i/status/2133660330526228907","posted_at":"2026-12-17T20:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Based on my experience leading a safety team at Anthropic and speaking to safety researchers across the AI industry, AI is moving too fast for safety to keep up. I think governments should urgently act to slow AI development down.
@@ -295045,7 +295125,7 @@
 >
 > (This is all my personal opinion, not speaking for my employer.)
 
-**Reposted by** @EvanHub, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @EvanHub, @EthanJPerez · repost time unknown
 
 **Why I like input controls for pacing AI development — LessWrong**
 
@@ -295102,6 +295182,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxYvpQa8AAfrfI?format=jpg&amp;name=orig>)
 
+## [@AndrewCurran_ · 2026-12-17T21:37:25+00:00](<https://x.com/i/status/2133677973274550337>)
+
+<!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/8oiJmNq3oA"],"media":[{"height":900,"id":"2133677970514681856","type":"photo","url":"https://pbs.twimg.com/media/HZxYzzmaoAAXeI8.jpg","width":1080}],"post_id":"2133677973274550337","post_url":"https://x.com/i/status/2133677973274550337","posted_at":"2026-12-17T21:37:25+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> The Ethereum Foundation has independently discovered a 'devastating attack' on elliptic curve cryptography, which they have not released yet.
+> Ethereum Foundation researcher Justin Drake: https://t.co/8oiJmNq3oA
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/8oiJmNq3oA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxYzzmaoAAXeI8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxYzzmaoAAXeI8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxYzzmaoAAXeI8?format=jpg&amp;name=orig>)
+
 ## [@tuttihq · 2026-12-17T21:43:24+00:00](<https://x.com/i/status/2133679479868600596>)
 
 <!-- radar-post {"author":{"handle":"tuttihq","id":"2067314739709935616","name":"Tutti"},"kind":"repost","links":["https://brand.tutti.so","https://t.co/E10RgANbpP","https://t.co/Yt4iG4hZxx"],"media":[{"height":1402,"id":"2133679453209600002","type":"photo","url":"https://pbs.twimg.com/media/HZxaKHEboAIAwHE.jpg","width":1122},{"height":1402,"id":"2133679456451788800","type":"photo","url":"https://pbs.twimg.com/media/HZxaKTJbgAAL6Gy.jpg","width":1122},{"height":1402,"id":"2133679460008517632","type":"photo","url":"https://pbs.twimg.com/media/HZxaKgZa4AA4Xv_.jpg","width":1122},{"height":1402,"id":"2133679463405850624","type":"photo","url":"https://pbs.twimg.com/media/HZxaKtDaEAAlBDt.jpg","width":1122},{"height":1402,"id":"2133679466975240192","type":"photo","url":"https://pbs.twimg.com/media/HZxaK6WaoAAEj_9.jpg","width":1122},{"height":1402,"id":"2133679470246793216","type":"photo","url":"https://pbs.twimg.com/media/HZxaLGiakAAdpti.jpg","width":1122},{"height":1402,"id":"2133679473698680832","type":"photo","url":"https://pbs.twimg.com/media/HZxaLTZaMAALDw7.jpg","width":1122},{"height":1402,"id":"2133679476928360448","type":"photo","url":"https://pbs.twimg.com/media/HZxaLfbbMAANDZf.jpg","width":1122}],"post_id":"2133679479868600596","post_url":"https://x.com/i/status/2133679479868600596","posted_at":"2026-12-17T21:43:24+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
@@ -295153,6 +295251,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxaLfbbMAANDZf?format=jpg&amp;name=orig>)
 
+## [@NeoAIForecast · 2026-12-17T22:00:21+00:00](<https://x.com/i/status/2133683747434438818>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/0Q1l2bIMrs"],"media":[{"height":1402,"id":"2133679918936649728","type":"photo","url":"https://pbs.twimg.com/media/HZxalOCacAA0OxY.jpg","width":1122}],"post_id":"2133683747434438818","post_url":"https://x.com/i/status/2133683747434438818","posted_at":"2026-12-17T22:00:21+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Nemotron 3.5 Super VL putting up some seriously impressive numbers on a single DGX Spark running REXL3 v0.1.4!
+>
+> 3.85 bpw EXL3 MixedK, 1M configured context and thinking enabled. https://t.co/0Q1l2bIMrs
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/0Q1l2bIMrs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxalOCacAA0OxY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxalOCacAA0OxY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxalOCacAA0OxY?format=jpg&amp;name=orig>)
+
 ## [@TedNordhaus · 2026-12-17T22:08:40+00:00](<https://x.com/i/status/2133685838751932671>)
 
 <!-- radar-post {"author":{"handle":"TedNordhaus","id":"2489298668","name":"Ted Nordhaus"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&utm_medium=ios","https://t.co/QT2T7YMPuC"],"post_id":"2133685838751932671","post_url":"https://x.com/i/status/2133685838751932671","posted_at":"2026-12-17T22:08:40+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -295163,6 +295280,104 @@
 **Reposted by** @joshua_saxe · repost time unknown
 
 **Links** · [https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&amp;utm_medium=ios](<https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=222a5&amp;utm_medium=ios>) · <https://t.co/QT2T7YMPuC>
+
+## [@Blackfrost_AI · 2026-12-17T23:10:33+00:00](<https://x.com/i/status/2133701413150851509>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost_AI | Cybersecurity AI Models, API & Private Hosting","url":"http://Blackfrostai.com"},"links":["http://Blackfrostai.com","https://t.co/WXQLJRJdzI"],"post_id":"2133701413150851509","post_url":"https://x.com/i/status/2133701413150851509","posted_at":"2026-12-17T23:10:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133619033090216029","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I wanna give a big congratulations to this entire team because what they put together was designed to enhance local AI and it did just that
+>
+> I have been using REXL3 for quite some time on my DGX SPARK while getting speeds that are close to 100 tokens per second if not more on some models.&#32;
+>
+> This is a monumental victory for you guys and I want to say congratulations and also please check your https://t.co/WXQLJRJdzI accounts. I have added $1500 of API credits each For @mr_r0b0t and @ViC305. I encourage both of you too continue your research and development and I thank you for your contribution to local AI.
+>
+> Stay Frosty
+
+**Quote** · <https://x.com/i/status/2133619033090216029> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Blackfrost_AI | Cybersecurity AI Models, API &amp; Private Hosting**
+
+<!-- radar-text link_card.description -->
+> Explore the Blackfrost_AI cybersecurity AI API, evaluate custom models for your business and learn how to govern AI agents. See our benchmark results and misses.
+
+**Links** · <http://Blackfrostai.com> · <https://t.co/WXQLJRJdzI>
+
+## [@NeoAIForecast · 2026-12-17T23:26:15+00:00](<https://x.com/i/status/2133705363866460568>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/xuysS0Sxwi"],"media":[{"height":1402,"id":"2133703069607350272","type":"photo","url":"https://pbs.twimg.com/media/HZxvoxAbUAAHVlY.jpg","width":1122}],"post_id":"2133705363866460568","post_url":"https://x.com/i/status/2133705363866460568","posted_at":"2026-12-17T23:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Putting @OpenBMB  MiniCPM-V-4.7-35B-A3B through its paces on REXL3 v0.1.4! Single Spark!
+>
+> EXL3 6.08 bpw + DSpark 6.00 bpw, 256K configured context and thinking enabled.
+>
+> The coding and tool calling results are seriously impressive on this model!! https://t.co/xuysS0Sxwi
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/xuysS0Sxwi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY?format=jpg&amp;name=orig>)
+
+## [@wikiwayne · 2026-12-17T23:32:00+00:00](<https://x.com/i/status/2133706809043271814>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":3320,"id":"2133699286441291777","type":"photo","url":"https://pbs.twimg.com/media/HZxsMjnWcAExnEK.jpg","width":2484}],"post_id":"2133706809043271814","post_url":"https://x.com/i/status/2133706809043271814","posted_at":"2026-12-17T23:32:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Got my official MiniCPM S2 Ambassador card from @OpenBMB, and honestly, pixel-art WikiWayne goes pretty hard.
+>
+> I'm kicking off a weekly series testing MiniCPM on real local AI hardware (my GX10 and Mac mini), starting with on-device OCR and practical open-source workflows.
+>
+> If there's a MiniCPM model, task, or benchmark you want me to put through its paces locally, drop it below.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxsMjnWcAExnEK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxsMjnWcAExnEK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxsMjnWcAExnEK?format=jpg&amp;name=orig>)
+
+## [@Blackfrost_AI · 2026-12-17T23:57:33+00:00](<https://x.com/i/status/2133713239892754496>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/Nano-95B-A7B-DERISKED · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/Nano-95B-A7B-DERISKED"},"links":["https://huggingface.co/Blackfrost-Research/Nano-95B-A7B-DERISKED","https://t.co/h8F4DoMW9T"],"post_id":"2133713239892754496","post_url":"https://x.com/i/status/2133713239892754496","posted_at":"2026-12-17T23:57:33+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Number 1&#32;
+> https://t.co/h8F4DoMW9T
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Blackfrost-Research/Nano-95B-A7B-DERISKED · Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Image-Text-to-Text model. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/Blackfrost-Research/Nano-95B-A7B-DERISKED> · <https://t.co/h8F4DoMW9T>
+
+## [@Blackfrost_AI · 2026-12-17T23:57:33+00:00](<https://x.com/i/status/2133713241062961552>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/HYDRA-1-FLASH-DERISKED · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED"},"links":["https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED","https://t.co/S908gn80TR"],"post_id":"2133713241062961552","post_url":"https://x.com/i/status/2133713241062961552","posted_at":"2026-12-17T23:57:33+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Number 2
+> https://t.co/S908gn80TR
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Blackfrost-Research/HYDRA-1-FLASH-DERISKED · Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Image-Text-to-Text model with 321B parameters. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
