@@ -23,7 +23,7 @@ cat -- "$cfg/radar-watch-keys.txt" > "$replay_dir/keys"
 if [ -f "$cfg/radar-extra-watch-keys.txt" ]; then
   cat -- "$cfg/radar-extra-watch-keys.txt" >> "$replay_dir/keys"
 fi
-(cd -- "$root" && timeout 900s python3 -m tools.replay_timeline --compact \
+(cd -- "$root" && timeout 1800s python3 -m tools.replay_timeline --compact \
     --archive "${XDG_STATE_HOME:-$HOME/.local/state}/telegram-archive-bot/archive.sqlite" \
     --reply-store "$(dirname -- "$checkout")/replies" --fetch-context --context-depth "${RADAR_CONTEXT_DEPTH:-20}" \
     --checkpoint-dir "$(dirname -- "$checkout")" \

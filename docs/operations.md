@@ -135,7 +135,10 @@ retry state and DA09 working snapshots stay with the producer.
 Install `systemd/epistemic-radar-corpus.timer` in the user systemd directory.
 It waits two minutes after each publish run finishes before starting the next
 one. Each run commits changed archive files and pushes unpublished commits.
-A cold replay has a 15-minute limit within the 20-minute systemd start timeout.
+Install `systemd/epistemic-radar-corpus.service.d/replay-timeout.conf` alongside
+the service in its matching drop-in directory. This allows a 30-minute replay
+within a 35-minute systemd start timeout. The SQLite read still has its own
+240-second deadline. The cold scan verifies retained blobs after closing it.
 The publisher replaces only changed files. After verifying the remote commit,
 it asks Git to pack loose objects in the private local checkout when the
 count reaches 512. Git drops redundant loose copies on a later maintenance
@@ -152,7 +155,7 @@ checkout at `~/.local/state/epistemic-radar/publish.replay.gz`. It rechecks
 the size and SHA-256 of every input page, parses new pages and rebuilds the
 Markdown from the combined records. A damaged checkpoint, removed input,
 new local date or parser change triggers a full replay. The checkpoint is
-optional and limited to 128 MiB of uncompressed JSON. If a date drops out of
+optional and limited to 192 MiB of uncompressed JSON. If a date drops out of
 the current catalog, the publisher removes the corresponding tracked date
 file from the new revision. Earlier versions remain available in Git.
 
