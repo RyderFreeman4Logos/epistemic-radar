@@ -50194,27 +50194,14 @@
 
 ## [@neev_parikh · 2026-01-23T00:09:26+00:00](<https://x.com/i/status/2014490623127257481>)
 
-<!-- radar-post {"author":{"handle":"neev_parikh","id":"935463800555237377","name":"Neev Parikh"},"kind":"repost","post_id":"2014490623127257481","post_url":"https://x.com/i/status/2014490623127257481","posted_at":"2026-01-23T00:09:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","links":["https://t.co/ZTJkg7UV59"],"media":[{"height":1539,"id":"2014486509349732352","type":"photo","url":"https://pbs.twimg.com/media/G_TkzpqbgAATCtF.jpg","width":1824}],"post_id":"2014488307380736394","post_url":"https://x.com/i/status/2014488307380736394","posted_at":"2026-01-23T00:00:14+00:00"},"quotes":"https://x.com/i/status/2014488307380736394","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"neev_parikh","id":"935463800555237377","name":"Neev Parikh"},"kind":"repost","post_id":"2014490623127257481","post_url":"https://x.com/i/status/2014490623127257481","posted_at":"2026-01-23T00:09:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2014488307380736394","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > I'm very excited about the early work here! It was great to collaborate with OpenAI, who gave us access to visible reasoning for GPT-5.
 
-**Quote** · <https://x.com/i/status/2014488307380736394>
+**Quote** · <https://x.com/i/status/2014488307380736394> · shown elsewhere
 
 **Reposted by** @METR_Evals · repost time unknown
-
-### [@METR_Evals · 2026-01-23T00:00:14+00:00](<https://x.com/i/status/2014488307380736394>) · Quoted by [@neev_parikh](<https://x.com/i/status/2014490623127257481>)
-
-<!-- radar-text quote_post.text -->
-> How well can AI-based monitoring detect when an agent is covertly pursuing a side objective? In early work, we find clear trends: more capable models (in terms of time horizon) are better able to detect covert behavior. https://t.co/ZTJkg7UV59
-
-**Links** · <https://t.co/ZTJkg7UV59>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/G_TkzpqbgAATCtF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G_TkzpqbgAATCtF.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/G_TkzpqbgAATCtF?format=jpg&amp;name=orig>)
 
 ## [@HjalmarWijk · 2026-01-23T00:17:46+00:00](<https://x.com/i/status/2014492721067831587>)
 
@@ -301478,7 +301465,7 @@
 
 ## [@Tim_Hua_ · 2026-12-15T22:11:36+00:00](<https://x.com/i/status/2132961800484536559>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/7GnUoCgWmv"],"media":[{"height":1125,"id":"2132908839334998016","type":"photo","url":"https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg","width":2000}],"post_id":"2132923291665056175","post_url":"https://x.com/i/status/2132923291665056175","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/zptxsJAv2P","https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&s=20"],"media":[{"height":1280,"id":"2132908694258237441","type":"photo","url":"https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg","width":2400}],"post_id":"2132923289333113006","post_url":"https://x.com/i/status/2132923289333113006","posted_at":"2026-12-15T19:38:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2014488307380736394","reply_context":"archived","reply_to":"https://x.com/i/status/2132923286137020797"},"reply_to":"https://x.com/i/status/2132923289333113006"},"reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > To model the trends in side-task covert action monitorability over time, we came up with this simple model.
@@ -301504,7 +301491,7 @@
 <!-- radar-text quote_post.text -->
 > To compare agents and monitors over time, we introduce a statistical model that places agent covert action ability (ACA) and monitor ability (MA) on the same scale. Adjusting MA for how hard each side task is to hide within its main task gives effective monitor ability (EMA). https://t.co/wnnVnLzxUq
 
-**Reply to** · <https://x.com/i/status/2132923291665056175>
+**Reply to** · <https://x.com/i/status/2132923291665056175> · archived separately
 
 **Links** · <https://t.co/wnnVnLzxUq>
 
@@ -301513,41 +301500,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=orig>)
-
-#### [@METR_Evals · 2026-12-15T19:38:35+00:00](<https://x.com/i/status/2132923291665056175>) · Reply context for [@METR_Evals](<https://x.com/i/status/2132923293728641305>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> For our main results, we show the monitor only the agent's actions and output text, as a proxy for scenarios where we can’t see or interpret models’ reasoning.
->
-> We also try showing it the reasoning or a provider-supplied summary, and turning off the reasoning setting entirely. https://t.co/7GnUoCgWmv
-
-**Reply to** · <https://x.com/i/status/2132923289333113006>
-
-**Links** · <https://t.co/7GnUoCgWmv>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZmdSeracAABBiA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdSeracAABBiA.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZmdSeracAABBiA?format=jpg&amp;name=orig>)
-
-##### [@METR_Evals · 2026-12-15T19:38:34+00:00](<https://x.com/i/status/2132923289333113006>) · Reply context for [@METR_Evals](<https://x.com/i/status/2132923291665056175>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> As in our earlier work, the agent gets a main task the monitor knows about, plus a secret side task. The monitor reads (parts of) the transcript and scores how off-task it looks. Since we tell agents to do the side task, this mainly tests capability, not alignment.
-> https://t.co/zptxsJAv2P
-
-**Reply to** · <https://x.com/i/status/2132923286137020797> · archived separately
-
-**Quote** · <https://x.com/i/status/2014488307380736394> · shown elsewhere
-
-**Links** · <https://t.co/zptxsJAv2P> · [https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&amp;s=20](<https://x.com/METR_Evals/status/2014488307380736394?a=AspBVu_MVumzCFojO38&amp;s=20>)
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdKCOawAE95py.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZmdKCOawAE95py?format=jpg&amp;name=orig>)
 
 ## [@sahilkapur · 2026-12-15T22:16:36+00:00](<https://x.com/i/status/2132963060788678776>)
 
@@ -307363,6 +307315,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZuJD3yWQAA2JIA?format=jpg&amp;name=orig>)
 
+## [@candymbs · 2026-12-17T06:36:45+00:00](<https://x.com/i/status/2133451315393044593>)
+
+<!-- radar-post {"author":{"handle":"candymbs","id":"1984436296824115200","name":"刘所长不是你所长（被逼成反贼的小粉红）"},"kind":"repost","post_id":"2133451315393044593","post_url":"https://x.com/i/status/2133451315393044593","posted_at":"2026-12-17T06:36:45+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> @whyyoutouzhele 赵岩记者。因帮助百姓维权发声而被党国多次常年迫害。曾被判刑。 多年前去美国并且已经获得身份。 这是真正的异议人士。而不是那种为了假庇护表演 骗取身份后就停止表演的骗子
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@ciruai · 2026-12-17T07:30:22+00:00](<https://x.com/i/status/2133464806443405650>)
 
 <!-- radar-post {"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"repost","links":["https://RCS.ciru.ai","https://t.co/LpyT359RYy"],"post_id":"2133464806443405650","post_url":"https://x.com/i/status/2133464806443405650","posted_at":"2026-12-17T07:30:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"LukaRadisic","id":"2504397611","name":"Luka Radisic"},"kind":"reply","post_id":"2133454750121382303","post_url":"https://x.com/i/status/2133454750121382303","posted_at":"2026-12-17T06:50:24+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ciruai","id":"42150324","name":"Ciru.ai - Crown 👑"},"kind":"reply","post_id":"2133398203534049745","post_url":"https://x.com/i/status/2133398203534049745","posted_at":"2026-12-17T03:05:43+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133300129088307526"},"reply_to":"https://x.com/i/status/2133398203534049745"},"reply_to":"https://x.com/i/status/2133454750121382303","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -307508,6 +307469,44 @@
 > So what did this lead to? Pretty much nothing at all. People working on safety need to calibrate on what's actually important, this isn't.
 
 **Quote** · <https://x.com/i/status/2133274059878138294> · archived separately
+
+## [@zhaoyan818 · 2026-12-17T09:30:26+00:00](<https://x.com/i/status/2133495024780443915>)
+
+<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 真诚地感谢李老师不是你李老师的关注，我已经自由了。但是我对历史和个人负责任的说，我没有抗拒警察们的抓捕，借此宝地：感谢所有关注我的网友和观众以及听众你们的关注就是支持我前行的力量，欢迎李老师来美国相互学习对自由·民主·法制人权的交流
+
+**Quote** · <https://x.com/i/status/2133447097571745862>
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+### [@whyyoutouzhele · 2026-12-17T06:20:00+00:00](<https://x.com/i/status/2133447097571745862>) · Quoted by [@zhaoyan818](<https://x.com/i/status/2133495024780443915>)
+
+<!-- radar-text quote_post.text -->
+> 64岁男子携信冲向习近平车队，后方车辆紧急刹车，男子被捕
+>
+> 12月17日，据美国CBS报道，迈阿密G20峰会期间，一名来自纽约法拉盛的64岁男子Yan Zhao冲破警方封锁，跑向正在行驶的习近平车队，试图亲手向习近平递交一封信。
+>
+> 据警方披露，为避免撞上该男子，车队后方车辆被迫紧急刹车，导致车队短暂延误。
+> 男子还随身佩戴了摄像设备，记录了事发过程。
+> 随后，男子被警方逮捕，被控妨碍交通及非暴力拒捕。信件和摄像设备均被警方扣押，信件内容尚未公开。
+
+**Quote** · <https://x.com/i/status/2133162723781263520> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=orig>)
 
 ## [@NeoAIForecast · 2026-12-17T09:36:00+00:00](<https://x.com/i/status/2133496425237635244>)
 
@@ -309500,6 +309499,23 @@
 
 **Links** · <https://t.co/XJZzEpZAhQ> · <https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development>
 
+## [@Arvin010717 · 2026-12-17T20:44:44+00:00](<https://x.com/i/status/2133664715989712953>)
+
+<!-- radar-post {"author":{"handle":"Arvin010717","id":"1624379321115906049","name":"Arvin"},"kind":"repost","links":["https://t.co/tf1A7gZv2d"],"media":[{"duration":125.162,"format":"video/mp4","height":1080,"id":"2133664268822384640","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133664268822384640/img/TxXJzAuT5WAbZJ5k.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133664268822384640/vid/avc1/1936x1080/rw4afPe96TOrvVQU.mp4","width":1936}],"post_id":"2133664715989712953","post_url":"https://x.com/i/status/2133664715989712953","posted_at":"2026-12-17T20:44:44+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> stay with me https://t.co/tf1A7gZv2d
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/tf1A7gZv2d>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133664268822384640/img/TxXJzAuT5WAbZJ5k.jpg>)](<https://video.twimg.com/amplify_video/2133664268822384640/vid/avc1/1936x1080/rw4afPe96TOrvVQU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133664268822384640/vid/avc1/1936x1080/rw4afPe96TOrvVQU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133664268822384640/img/TxXJzAuT5WAbZJ5k.jpg>)
+
 ## [@mealreplacer · 2026-12-17T20:54:17+00:00](<https://x.com/i/status/2133667118143168699>)
 
 <!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133667118143168699","post_url":"https://x.com/i/status/2133667118143168699","posted_at":"2026-12-17T20:54:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133636027172495407","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -311023,6 +311039,45 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133895097121189888/vid/avc1/720x1280/-8Ze6FuL0_Gju_95.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133895097121189888/img/ArxyFXobA2Da0PlA.jpg>)
 
+## [@EddeDre · 2026-12-18T12:22:44+00:00](<https://x.com/i/status/2133900772400365704>)
+
+<!-- radar-post {"author":{"handle":"EddeDre","id":"105887906","name":"EddeDre"},"kind":"repost","post_id":"2133900772400365704","post_url":"https://x.com/i/status/2133900772400365704","posted_at":"2026-12-18T12:22:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133810874934857920","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> This is an awesome recipe folks. Qwen4 has been my go to model lately.
+
+**Quote** · <https://x.com/i/status/2133810874934857920> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@iGottZ · 2026-12-18T14:26:30+00:00](<https://x.com/i/status/2133931919687471563>)
+
+<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2133931919687471563","post_url":"https://x.com/i/status/2133931919687471563","posted_at":"2026-12-18T14:26:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133810874934857920","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> Ok so.. here me out..
+> THIS IS THE BEST QWEN 4 VARIANT YOU CAN INSTALL RIGHT NOW!
+>
+> I've tested it thoroughly throughout the last few days.
+> Except for a couple changes inside the runtime that I also opened up as PR's, it totally flies and yields desired results in my own private benchmark.
+> It compares really well to stock qwen 4 35b a3b, so I consider it the only abliteration worth giving a try. (I've tried many)
+
+**Quote** · <https://x.com/i/status/2133810874934857920> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@iGottZ · 2026-12-18T14:37:45+00:00](<https://x.com/i/status/2133934749748261180>)
+
+<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2133934749748261180","post_url":"https://x.com/i/status/2133934749748261180","posted_at":"2026-12-18T14:37:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133933189060350249","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy Considering three dgx spark were involved in the testing of this and thorough evaluation by mythos 5.2 took place, it really is my default deployment for my memory management system from now on.
+> It's a worthy replacement for both qwen 3.8 27b and qwen 4 35b a3b
+
+**Reply to** · <https://x.com/i/status/2133933189060350249> · link only
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@lasse_ai · 2026-12-18T14:52:07+00:00](<https://x.com/i/status/2133938364285947971>)
 
 <!-- radar-post {"author":{"handle":"lasse_ai","id":"4581626896","name":"Lasse"},"kind":"repost","media":[{"height":1152,"id":"2133937366821634049","type":"photo","url":"https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg","width":864}],"post_id":"2133938364285947971","post_url":"https://x.com/i/status/2133938364285947971","posted_at":"2026-12-18T14:52:07+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -311172,12 +311227,23 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @ZilanQian · repost time unknown
+
+## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011913143280099","post_url":"https://x.com/i/status/2134011913143280099","posted_at":"2026-12-18T19:44:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
 
 ## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
 
@@ -311204,6 +311270,24 @@
 > OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
 **Links** · <https://openai.com/index/human-oversight-of-ai-research/> · <https://t.co/7Q0PpFNBQH>
+
+## [@spiegelmock · 2026-12-18T20:25:19+00:00](<https://x.com/i/status/2134022215545049555>)
+
+<!-- radar-post {"author":{"handle":"spiegelmock","id":"989261","name":"Mischa Spiegelmock"},"kind":"repost","link_card":{"title":"Open-Source Agent Evaluation Platform","url":"https://metr.org/blog/2026-12-17-hawk/"},"links":["https://metr.org/blog/2026-12-17-hawk/","https://t.co/PY139ZHYCU"],"post_id":"2134022215545049555","post_url":"https://x.com/i/status/2134022215545049555","posted_at":"2026-12-18T20:25:19+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> @METR_Evals has an open-source, cloud-native agentic evaluation platform. We’re making it available to anyone who wants to study how models behave in both simple and complex, open-ended scenarios.&#32;
+> A great deal of our recent research work was done on the platform. We hope others will find it useful.&#32;
+> See our writeup here: https://t.co/PY139ZHYCU
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Open-Source Agent Evaluation Platform**
+
+<!-- radar-text link_card.description -->
+> METR maintains Hawk, an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a...
+
+**Links** · <https://metr.org/blog/2026-12-17-hawk/> · <https://t.co/PY139ZHYCU>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
