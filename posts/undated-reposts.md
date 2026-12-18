@@ -295967,6 +295967,70 @@
 
 [Original image](<https://pbs.twimg.com/media/HZxQc10X0AA6wrV?format=jpg&amp;name=orig>)
 
+## [@wil_da_beast630 · 2026-12-18T01:13:13+00:00](<https://x.com/i/status/2133732283236413782>)
+
+<!-- radar-post {"author":{"handle":"wil_da_beast630","id":"1011008340367953920","name":"Wilfred Reilly"},"kind":"repost","post_id":"2133732283236413782","post_url":"https://x.com/i/status/2133732283236413782","posted_at":"2026-12-18T01:13:13+00:00","reply_context":"inline","reply_post":{"author":{"handle":"MeghanEMurphy","id":"285916664","name":"Meghan Murphy"},"kind":"reply","post_id":"2133689991700062584","post_url":"https://x.com/i/status/2133689991700062584","posted_at":"2026-12-17T22:25:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wil_da_beast630","id":"1011008340367953920","name":"Wilfred Reilly"},"kind":"reply","post_id":"2133687881684410644","post_url":"https://x.com/i/status/2133687881684410644","posted_at":"2026-12-17T22:16:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"MeghanEMurphy","id":"285916664","name":"Meghan Murphy"},"kind":"quote","links":["https://t.co/lblhfCuv9A","https://x.com/ClueCultComm/status/2133406141774491715"],"post_id":"2133423305579184424","post_url":"https://x.com/i/status/2133423305579184424","posted_at":"2026-12-17T04:45:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ClueCultComm","id":"1082339233409519616","name":"Clueless Cultural Commentor"},"kind":"reply","post_id":"2133406141774491715","post_url":"https://x.com/i/status/2133406141774491715","posted_at":"2026-12-17T03:37:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robkhenderson","id":"266806337","name":"Rob Henderson"},"kind":"original","links":["https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms","https://t.co/S1L2LFOu8R","https://t.co/StCI8YaHXc"],"media":[{"height":1199,"id":"2133403840057610240","type":"photo","url":"https://pbs.twimg.com/media/HZtffUEWkAAyjLX.jpg","width":1003}],"post_id":"2133403844201603073","post_url":"https://x.com/i/status/2133403844201603073","posted_at":"2026-12-17T03:28:07+00:00"},"reply_to":"https://x.com/i/status/2133403844201603073"},"quotes":"https://x.com/i/status/2133406141774491715"},"reply_to":"https://x.com/i/status/2133423305579184424"},"reply_to":"https://x.com/i/status/2133687881684410644"},"reply_to":"https://x.com/i/status/2133689991700062584","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> Come ON, Meghan.&#32;
+>
+> This was at least an arguable feminist point when "sex work" mostly meant street prostitution with a pimp named Yellabone. Today, there are 2M US creator accounts just on OnlyFans.&#32;
+>
+> Virtually every woman on OF or Pornhub is a swinger type who has a "blue checked" account with hers as the primary name, or is under self-signed contract to a "legitimate" and definitely legal company. The usual Aella-to-Deb-Soh estimate of trafficking, in any real sense, is maaaaybe 1% of sex work...concentrated at the lower end.
+>
+> Again: it's fine to just say "I dislike porn. That's weirdo shit."
+
+**Reply to** · <https://x.com/i/status/2133689991700062584>
+
+**Reposted by** @sentientist · repost time unknown
+
+### [@MeghanEMurphy · 2026-12-17T22:25:10+00:00](<https://x.com/i/status/2133689991700062584>) · Reply context for [@wil_da_beast630](<https://x.com/i/status/2133732283236413782>)
+
+<!-- radar-text reply_post.text -->
+> @wil_da_beast630 Most porn is prolly filmed trafficking tbh
+
+**Reply to** · <https://x.com/i/status/2133687881684410644>
+
+#### [@wil_da_beast630 · 2026-12-17T22:16:47+00:00](<https://x.com/i/status/2133687881684410644>) · Reply context for [@MeghanEMurphy](<https://x.com/i/status/2133689991700062584>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> MegMurph: you know it's cool to just say "I personally think," right?&#32;
+>
+> Probably 95% of modern porn is produced by fully consenting swingers on OF and PornHub, there is no shared female view of it at all, statistically, and 28-40% of the people who access porn are women (who prefer freakier stuff than men).
+>
+> I'm not...even getting into "No normal bidnesswoman would want to be called dirty named during rough sex :)."
+
+**Reply to** · <https://x.com/i/status/2133423305579184424>
+
+##### [@MeghanEMurphy · 2026-12-17T04:45:27+00:00](<https://x.com/i/status/2133423305579184424>) · Reply context for [@wil_da_beast630](<https://x.com/i/status/2133687881684410644>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Women view porn as disgusting and abusive. When men say things like this, they are arguing that men are amoral. You have eyes—surely you can see that pornography degrades women? Surely you understand that most women don't enjoy being called abusive names while being subject to painful sexual acts at the hands of men they aren't attracted to?  https://t.co/lblhfCuv9A
+
+**Quote** · <https://x.com/i/status/2133406141774491715>
+
+**Links** · <https://t.co/lblhfCuv9A> · <https://x.com/ClueCultComm/status/2133406141774491715>
+
+###### [@ClueCultComm · 2026-12-17T03:37:15+00:00](<https://x.com/i/status/2133406141774491715>) · Quoted by [@MeghanEMurphy](<https://x.com/i/status/2133423305579184424>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> @robkhenderson This is entirely unsurprising. Women view porn as a threat to their monopoly on the sexual marketplace.
+
+**Reply to** · <https://x.com/i/status/2133403844201603073>
+
+###### [@robkhenderson · 2026-12-17T03:28:07+00:00](<https://x.com/i/status/2133403844201603073>) · Reply context for [@ClueCultComm](<https://x.com/i/status/2133406141774491715>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.reply_post.text -->
+> Compared with men, women are twice as likely to say porn should be banned entirely: https://t.co/StCI8YaHXc https://t.co/S1L2LFOu8R
+
+**Links** · <https://manhattan.institute/article/the-wide-open-middle-survey-analysis-of-american-voters-following-the-2026-midterms> · <https://t.co/S1L2LFOu8R> · <https://t.co/StCI8YaHXc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZtffUEWkAAyjLX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZtffUEWkAAyjLX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZtffUEWkAAyjLX?format=jpg&amp;name=orig>)
+
 ## [@geoffreyirving · 2026-12-18T01:14:16+00:00](<https://x.com/i/status/2133732548132090053>)
 
 <!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","post_id":"2133732548132090053","post_url":"https://x.com/i/status/2133732548132090053","posted_at":"2026-12-18T01:14:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"jeremygillen1","id":"1267279403974717440","name":"Jeremy Gillen"},"kind":"original","link_card":{"title":"Current Research Threads in Agent Foundations at Resolution | Resolution","url":"https://resolution.org/post/agent-foundations-agenda"},"links":["https://resolution.org/post/agent-foundations-agenda","https://t.co/XmXkdJpYih"],"post_id":"2133677320145953022","post_url":"https://x.com/i/status/2133677320145953022","posted_at":"2026-12-17T21:34:49+00:00"},"quotes":"https://x.com/i/status/2133677320145953022","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
