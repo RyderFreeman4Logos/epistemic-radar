@@ -308011,6 +308011,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133521705863954432/vid/avc1/1888x1072/_bS-EoFJ0oG3tY_Y.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133521705863954432/img/QQQWRhecPcYd15Qg.jpg>)
 
+## [@RohitSpacebot · 2026-12-17T11:39:09+00:00](<https://x.com/i/status/2133527415687348248>)
+
+<!-- radar-post {"author":{"handle":"RohitSpacebot","id":"1490007760234512385","name":"Rohit Pandey"},"kind":"repost","post_id":"2133527415687348248","post_url":"https://x.com/i/status/2133527415687348248","posted_at":"2026-12-17T11:39:09+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133334898249539628","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @HumanHarlan If every human could memorize 1000 5-digit numbers, we could hold an Astra 6.3 in our collective consciousness
+
+**Reply to** · <https://x.com/i/status/2133334898249539628> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@tibetdotcom · 2026-12-17T11:39:35+00:00](<https://x.com/i/status/2133527525469106443>)
 
 <!-- radar-post {"author":{"handle":"tibetdotcom","id":"592844810","name":"圖伯特之頁"},"kind":"repost","link_card":{"title":"CTA Official Site in Chinese","url":"https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/"},"links":["https://t.co/eokzOcaZD3","https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/"],"post_id":"2133527525469106443","post_url":"https://x.com/i/status/2133527525469106443","posted_at":"2026-12-17T11:39:35+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -308239,6 +308250,42 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg>)](<https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2133141971829235712/vid/avc1/1888x1072/o2LYdcQEm3WAg-Lk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133141971829235712/img/0cE__inDlUmLRctB.jpg>)
+
+## [@groupoiid · 2026-12-17T13:41:29+00:00](<https://x.com/i/status/2133558202105295034>)
+
+<!-- radar-post {"author":{"handle":"groupoiid","id":"2052016950780309507","name":"infty"},"kind":"repost","links":["https://t.co/kiT67MHajm"],"media":[{"height":552,"id":"2133558097549402113","type":"photo","url":"https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg","width":1596}],"post_id":"2133558202105295034","post_url":"https://x.com/i/status/2133558202105295034","posted_at":"2026-12-17T13:41:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edfrenkel","id":"52381876","name":"Edward Frenkel"},"kind":"original","post_id":"1958899460164976912","post_url":"https://x.com/i/status/1958899460164976912","posted_at":"2025-08-22T14:30:00+00:00"},"quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/kiT67MHajm
+
+**Quote** · <https://x.com/i/status/1958899460164976912>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/kiT67MHajm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZvrySAXIAEkwuk?format=jpg&amp;name=orig>)
+
+### [@edfrenkel · 2025-08-22T14:30:00+00:00](<https://x.com/i/status/1958899460164976912>) · Quoted by [@groupoiid](<https://x.com/i/status/2133558202105295034>)
+
+<!-- radar-text quote_post.text -->
+> This is an unwise statement that can only make people confused about what LLMs can or cannot do. Let me tell you something: Math is NOT about solving this kind of ad hoc optimization problems. Yeah, by scraping available data and then clustering it, LLMs can sometimes solve some very minor math problems. It's an achievement, and I applaud you for that. But let's be honest: this is NOT the REAL Math. Not by 10,000 miles.
+>
+> REAL Math is about concepts and ideas - things like "schemes" introduced by the great Alexander Grothendieck, who revolutionized algebraic geometry; the Atiyah-Singer Index Theorem; or the Langlands Program, tying together Number Theory, Analysis, Geometry, and Quantum Physics. That's the REAL Math. Can LLMs do that? Of course not.
+>
+> So, please, STOP confusing people - especially, given the atrocious state of our math education.
+>
+> LLMs give us great tools, which I appreciate very much. Useful stuff! Go ahead and use them AS TOOLS (just as we use calculators to crunch numbers or cameras to render portraits and landscapes), an enhancement of human abilities, and STOP pretending that LLMs are somehow capable of replicating everything that human beings can do.
+>
+> In this one area, mathematics, LLMs are no match to human mathematicians. Period. Not to mention many other areas.
+>
+> Calling on my friend @ericweinstein and @GaryMarcus, who has been one of the few sane expert voices on these matters lately. 🙏
+>
+> h/t @hellheff
 
 ## [@dascapytal · 2026-12-17T13:48:54+00:00](<https://x.com/i/status/2133560070042763430>)
 
@@ -310726,6 +310773,64 @@
 > 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
 > 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
+## [@Kenntnis22 · 2026-12-18T02:35:00+00:00](<https://x.com/i/status/2133752862924763225>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2133752862924763225","post_url":"https://x.com/i/status/2133752862924763225","posted_at":"2026-12-18T02:35:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133593064526455232","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 我不评论，我就讲讲朝鲜🇰🇵：
+>
+> 朝鲜中央通讯社和《劳动新闻》经常宣传在火灾、洪水、爆炸等灾害中，优先抢救或保护金日成、金正日、金正恩的肖像、画像、半身像、纪念碑等，这被宣传成是“忠诚”和“英雄行为”的体现。
+>
+> 官方还曾明确把保护这些物品列为灾难时的首要任务之一，并表彰为此牺牲的人；同时，未能保护肖像可能面临处罚。
+>
+> 1. 2004年龙川火车站爆炸案：
+>
+> 朝鲜中央通讯社报道称，许多遇难者在最后时刻“英勇”抢救领导人肖像，并明确写道“许多人先疏散了肖像，再寻找家人或抢救家当”。有教师等人被报道“怀里抱着肖像去世”。当时国际媒体直接引用了这些报道。 
+>
+> 2. 2006年洪水与2008年《劳动新闻》指导：
+>
+> 官方曾大篇幅赞扬在洪水中抢救肖像而牺牲的人（如林业研究所官员、矿工等）。2008年《劳动新闻》刊登灾难时公民行为规则，明确要求在地震等自然灾害中，第一件事就是保护领袖肖像、画像和半身塑像，并保证其完好。 
+>
+> 3. 2023年台风“卡努”来临前：
+>
+> 《劳动新闻》指示，人民的“首要关注点”是确保领袖肖像、画像、半身塑像、马赛克、壁画和纪念碑等的安全。
+>
+> 4. 其他英雄宣传：
+>
+> 2012年，平壤当局公开表彰一名14岁少女在洪水中为救领袖肖像而溺亡（获金正日青年荣誉奖，学校更名）。
+>
+> 2019年，平壤当局公开表彰货船沉没时优先抢救肖像的工程师。
+>
+> 2024年洪水期间，据朝鲜官方公开报道，有居民在疏散时优先收拾金日成、金正日肖像（甚至有人冒风险返回被淹房屋取回），有人先问肖像安全再问家人。官方调查未能保护肖像者并处罚，同时派干部检查肖像状况。 
+>
+> 朝鲜每户家庭和单位必须悬挂金日成、金正日、金正恩肖像，损坏或未能妥善保护被视为严重政治问题，可能受罚。相反，为保护肖像冒险甚至牺牲则被塑造为最高忠诚的典范。这是朝鲜个人崇拜体系的核心组成部分，官方媒体长期以此强化意识形态。
+
+**Quote** · <https://x.com/i/status/2133593064526455232> · shown elsewhere
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+## [@JimmyHooverDC · 2026-12-18T02:42:16+00:00](<https://x.com/i/status/2133754694199611874>)
+
+<!-- radar-post {"author":{"handle":"JimmyHooverDC","id":"630833298","name":"Jimmy Hoover"},"kind":"repost","media":[{"height":1380,"id":"2133754203507953664","type":"photo","url":"https://pbs.twimg.com/media/HZyeJJoWkAAFHDy.jpg","width":2278}],"post_id":"2133754694199611874","post_url":"https://x.com/i/status/2133754694199611874","posted_at":"2026-12-18T02:42:16+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Is the No. 1 show on Apple right now written by AI?
+>
+> My wife and I were watching Season 2 of "Stick" when the therapist uttered to Owen Wilson's character: "That's not a character flaw, Pryce. That's a survival story that never got updated."
+>
+> I ran the whole scene through Pangram and it returned a 100 percent "possibly AI" result, while acknowledging it was too short to be certain.&#32;
+>
+> See below. Warning: spoiler
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZyeJJoWkAAFHDy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZyeJJoWkAAFHDy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZyeJJoWkAAFHDy?format=jpg&amp;name=orig>)
+
 ## [@spsither · 2026-12-18T03:14:37+00:00](<https://x.com/i/status/2133762832265036098>)
 
 <!-- radar-post {"author":{"handle":"spsither","id":"1466736480","name":"Sonam Phuntsok"},"kind":"repost","links":["https://t.co/aZsFyje531"],"media":[{"height":2048,"id":"2133762788023508992","type":"photo","url":"https://pbs.twimg.com/media/HZyl81cWoAARm9K.jpg","width":947},{"height":2048,"id":"2133762788023488512","type":"photo","url":"https://pbs.twimg.com/media/HZyl81cWUAAzRo_.jpg","width":1155},{"duration":10.281,"format":"video/mp4","height":1280,"id":"2133762788044455936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788044455936/img/TSAJpSFClYCrMuM4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788044455936/vid/avc1/720x1280/g_3-kApo2OSbfGJQ.mp4","width":720},{"height":1974,"id":"2133762788094820352","type":"photo","url":"https://pbs.twimg.com/media/HZyl81tWwAA8bRG.jpg","width":1170},{"duration":1.006,"format":"video/mp4","height":1280,"id":"2133762788094775296","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788094775296/img/U3etfqpKeLA7TXq5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788094775296/vid/avc1/690x1280/EaQwS4Sv3f0_GPdq.mp4","width":690},{"height":2048,"id":"2133762788090634240","type":"photo","url":"https://pbs.twimg.com/media/HZyl81sW4AA093z.jpg","width":947},{"duration":3.108,"format":"video/mp4","height":1280,"id":"2133762788115759104","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133762788115759104/img/TrQYdrb-8hSsh3rq.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133762788115759104/vid/avc1/720x1280/_vRHG-5NKplKDNQh.mp4","width":720}],"post_id":"2133762832265036098","post_url":"https://x.com/i/status/2133762832265036098","posted_at":"2026-12-18T03:14:37+00:00","repost_time":null,"reposted_by":[{"handle":"VOTFW","id":"1109525213249572864","name":"北美自由之声"}]} -->
@@ -311256,6 +311361,24 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@Kenntnis22 · 2026-12-18T12:46:04+00:00](<https://x.com/i/status/2133906642160828607>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2133884727983505408","modified_at":"1970-01-01T00:00:00.000Z","title":"英国工党政府要改上议院为间接民选的参议院，他是怎么想的？"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/47uiR4s61h","https://x.com/i/article/2133884727983505408"],"post_id":"2133906642160828607","post_url":"https://x.com/i/status/2133906642160828607","posted_at":"2026-12-18T12:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/47uiR4s61h
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/47uiR4s61h> · <https://x.com/i/article/2133884727983505408>
+
+**Article** · 英国工党政府要改上议院为间接民选的参议院，他是怎么想的？
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 2026年12月17日，英国首相伯纳姆在下议院宣布：政府将在本届议会内立法，以“民族与地区参议院”取代上议院。白金汉宫随即罕见表态，称正与政府商讨细节，并关注上议院在经验和立法审查上的长处如何保全。上一次上议院
+
 ## [@IvanaDGreco · 2026-12-18T14:12:20+00:00](<https://x.com/i/status/2133928352679665821>)
 
 <!-- radar-post {"author":{"handle":"IvanaDGreco","id":"1516908700748890113","name":"Ivana Greco"},"kind":"repost","links":["https://t.co/P8HlcOufJq"],"media":[{"height":776,"id":"2133928341409300480","type":"photo","url":"https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png","width":1632}],"post_id":"2133928352679665821","post_url":"https://x.com/i/status/2133928352679665821","posted_at":"2026-12-18T14:12:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -311451,7 +311574,7 @@
 
 ## [@herbiebradley · 2026-12-18T19:12:05+00:00](<https://x.com/i/status/2134003785571917935>)
 
-<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2134003785571917935","post_url":"https://x.com/i/status/2134003785571917935","posted_at":"2026-12-18T19:12:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"original","post_id":"2133798325845639263","post_url":"https://x.com/i/status/2133798325845639263","posted_at":"2026-12-18T05:35:39+00:00"},"quotes":"https://x.com/i/status/2133798325845639263","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2134003785571917935","post_url":"https://x.com/i/status/2134003785571917935","posted_at":"2026-12-18T19:12:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133798325845639263","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > This is a good demo of why AGI is a moving target. If AI can drop-in replace a 2023 OAI engineer, it can't drop-in replace a 2026 OAI engineer, because the latter is by definition doing tasks that current AI is a complement to.
@@ -311460,14 +311583,9 @@
 >
 > Eventually this process converges, and that's when we have reached the top of the AGI sigmoid.
 
-**Quote** · <https://x.com/i/status/2133798325845639263>
+**Quote** · <https://x.com/i/status/2133798325845639263> · shown elsewhere
 
 **Reposted by** @deanwball · repost time unknown
-
-### [@nabla_theta · 2026-12-18T05:35:39+00:00](<https://x.com/i/status/2133798325845639263>) · Quoted by [@herbiebradley](<https://x.com/i/status/2134003785571917935>)
-
-<!-- radar-text quote_post.text -->
-> In Jan 2024, I agreed to adjudicate a bet between @DKokotajlo and Rajan Troll. Daniel predicted that by end of 2026, AI would be able to drop-in replace an OpenAI engineer circa 2023. As the appointed date nears, it’s clear that Daniel was right. Huge respect to both for putting their beliefs on the line with a bet.
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
@@ -311516,12 +311634,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @danrobinson · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @allTheYud, @danrobinson · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
@@ -311531,6 +311649,17 @@
 > I’m normally an optimist about technology. Technology has massively improved the world. But it only goes well because we can correct errors: things go wrong, we root cause them and learn how to fix them. And these mechanisms are rapidly breaking down for AIs as they get smarter
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@NeelNanda5 · 2026-12-18T19:43:08+00:00](<https://x.com/i/status/2134011602773201112>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011602773201112","post_url":"https://x.com/i/status/2134011602773201112","posted_at":"2026-12-18T19:43:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011590790008958","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Models are getting better and better at hiding their thinking, planning and deception. We’re rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It’s like doing airplane safety but the plane may be trying to trick you
+
+**Reply to** · <https://x.com/i/status/2134011590790008958> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:11+00:00](<https://x.com/i/status/2134011614433317272>)
 
