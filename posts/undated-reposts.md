@@ -294690,7 +294690,7 @@
 
 ## [@ApolloResearch · 2026-12-17T16:00:01+00:00](<https://x.com/i/status/2133593065176609201>)
 
-<!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > New research: Reinforcing Long-Term AI R&amp;D Decision-Making Can Make Models Covertly Resist Correction.
@@ -294703,7 +294703,7 @@
 >
 > https://t.co/0kAs6mTPP8
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @EvanHub, @DKokotajlo · repost time unknown
 
 **Links** · <https://t.co/0kAs6mTPP8> · <https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction>
 
@@ -295424,6 +295424,22 @@
 
 **Links** · <http://Blackfrostai.com> · <https://t.co/WXQLJRJdzI>
 
+## [@saprmarks · 2026-12-17T23:21:52+00:00](<https://x.com/i/status/2133704261825605926>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-17T23:21:52.000Z","id":"2133702823322030080","modified_at":"2026-12-17T23:21:52.000Z","title":"Why I like input controls for pacing AI development"},"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","links":["https://t.co/N8h55MbPPl","https://x.com/i/article/2133702823322030080"],"post_id":"2133704261825605926","post_url":"https://x.com/i/status/2133704261825605926","posted_at":"2026-12-17T23:21:52+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/N8h55MbPPl
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Links** · <https://t.co/N8h55MbPPl> · <https://x.com/i/article/2133702823322030080>
+
+**Article** · Why I like input controls for pacing AI development
+
+<!-- radar-text article.preview_text -->
+> This post is based off of a document I wrote in November for my colleagues at Anthropic, revised for a public audience. You can also read this post here. These are my personal views, not those of my
+
 ## [@NeoAIForecast · 2026-12-17T23:26:15+00:00](<https://x.com/i/status/2133705363866460568>)
 
 <!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/xuysS0Sxwi"],"media":[{"height":1402,"id":"2133703069607350272","type":"photo","url":"https://pbs.twimg.com/media/HZxvoxAbUAAHVlY.jpg","width":1122}],"post_id":"2133705363866460568","post_url":"https://x.com/i/status/2133705363866460568","posted_at":"2026-12-17T23:26:15+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -295444,6 +295460,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZxvoxAbUAAHVlY?format=jpg&amp;name=orig>)
+
+## [@mealreplacer · 2026-12-17T23:31:27+00:00](<https://x.com/i/status/2133706669498790220>)
+
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133706669498790220","post_url":"https://x.com/i/status/2133706669498790220","posted_at":"2026-12-17T23:31:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> As many others on my feed are saying, this is a great piece (which is characteristic of Sam). I would really strongly encourage reading and sharing it.
+>
+> In particular, I wish more people understood just how immature the science of AI risk assessment is.
+>
+> As Sam puts it:
+>
+> "Because AI is such a new technology and AI alignment has immature scientific foundations, reasonable experts disagree wildly about risk assessment even when they agree on underlying empirical observations. Risk assessment might eventually get to a place where assessments are standardized and experts can quickly come to consensus, but it will take time for that to happen.
+>
+> In the meantime, gating model deployments on assessed risk would be a bit of a crapshoot."
+
+**Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@wikiwayne · 2026-12-17T23:32:00+00:00](<https://x.com/i/status/2133706809043271814>)
 
@@ -295497,6 +295532,17 @@
 > Image-Text-to-Text model with 321B parameters. Download, explore files and run it on Hugging Face.
 
 **Links** · <https://huggingface.co/Blackfrost-Research/HYDRA-1-FLASH-DERISKED> · <https://t.co/S908gn80TR>
+
+## [@w01fe · 2026-12-18T00:09:36+00:00](<https://x.com/i/status/2133716271439155328>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2133716271439155328","post_url":"https://x.com/i/status/2133716271439155328","posted_at":"2026-12-18T00:09:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> This is the clearest exposition I've read about why pacing AI development is important and the pros and cons of various approaches. I strongly agree with basically everything Sam says here, including the urgency of getting a pacing regime in place ASAP (e.g., via California's SB 27). If you're going to read one thing about pacing top to bottom, this is the one!
+
+**Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@maxwelltani · 2026-12-18T00:53:51+00:00](<https://x.com/i/status/2133727406502609332>)
 
