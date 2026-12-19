@@ -315520,10 +315520,12 @@
 
 ## [@joshcmorrison · 2026-12-19T04:11:11+00:00](<https://x.com/i/status/2134139458362511660>)
 
-<!-- radar-post {"author":{"handle":"joshcmorrison","id":"1424362488695595009","name":"Josh Morrison"},"kind":"repost","post_id":"2134139458362511660","post_url":"https://x.com/i/status/2134139458362511660","posted_at":"2026-12-19T04:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"joshcmorrison","id":"1424362488695595009","name":"Josh Morrison"},"kind":"repost","post_id":"2134139458362511660","post_url":"https://x.com/i/status/2134139458362511660","posted_at":"2026-12-19T04:11:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134132324094857504","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > @deanwball this is why the fda should publish its backlog of investigational new drug applications from failed candidates
+
+**Reply to** · <https://x.com/i/status/2134132324094857504> · archived separately
 
 **Reposted by** @deanwball · repost time unknown
 
