@@ -312549,6 +312549,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9?format=png&amp;name=orig>)
 
+## [@mealreplacer · 2026-12-18T17:01:54+00:00](<https://x.com/i/status/2133971026182881520>)
+
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133971026182881520","post_url":"https://x.com/i/status/2133971026182881520","posted_at":"2026-12-18T17:01:54+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It's actually very annoying how correct Daniel Kokotajlo has been. That is extremely not what I wanted. I can't quite put into words how much I wanted the skeptics to be correct
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@realWeZZard · 2026-12-18T17:10:48+00:00](<https://x.com/i/status/2133973264565440593>)
 
 <!-- radar-post {"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","post_id":"2133973264565440593","post_url":"https://x.com/i/status/2133973264565440593","posted_at":"2026-12-18T17:10:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133960979360985268","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -313401,7 +313410,7 @@
 
 ## [@dummerspast39 · 2026-12-18T20:23:26+00:00](<https://x.com/i/status/2134021743765508577>)
 
-<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > 🚨 BREAKING: OpenAI disclosed that it's losing control of its AI research. Its internal models are changing how new models are trained without telling the researchers in charge.
@@ -313410,7 +313419,7 @@
 >
 > OpenAI wanted to find out if its researchers even knew what their own AI agents were doing, so they gave 94 of them a multiple choice test. They could skip any question they weren't sure about. Even on the questions they chose to answer, they only got 45% right. A random number generator would average 33%.
 
-**Reposted by** @AISafetyMemes · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 **Media**
 
@@ -313463,7 +313472,7 @@
 
 ## [@hecubian_devil · 2026-12-18T20:48:15+00:00](<https://x.com/i/status/2134027986903212131>)
 
-<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2134027986903212131","post_url":"https://x.com/i/status/2134027986903212131","posted_at":"2026-12-18T20:48:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2134027986903212131","post_url":"https://x.com/i/status/2134027986903212131","posted_at":"2026-12-18T20:48:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > We’re seeing more lab employees quitting out of concern that the industry is fundamentally unsafe
@@ -313480,7 +313489,7 @@
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud · repost time unknown
 
 ## [@0interestrates · 2026-12-18T20:52:54+00:00](<https://x.com/i/status/2134029160335196280>)
 
@@ -313669,6 +313678,41 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @KelseyTuoc, @robbensinger, @TheZvi, @EthanJPerez · repost time unknown
+
+## [@philip_dowdell · 2026-12-18T22:17:17+00:00](<https://x.com/i/status/2134050393134940226>)
+
+<!-- radar-post {"author":{"handle":"philip_dowdell","id":"1984380334096695297","name":"Philip Dowdell🔸"},"kind":"repost","links":["https://t.co/W78rjxA8do"],"media":[{"height":286,"id":"2134048173404323840","type":"photo","url":"https://pbs.twimg.com/media/HZ2pgc1WAAAk8fS.jpg","width":951},{"height":267,"id":"2134048223060705280","type":"photo","url":"https://pbs.twimg.com/media/HZ2pjV0WQAARDeQ.jpg","width":964},{"height":531,"id":"2134048344376815617","type":"photo","url":"https://pbs.twimg.com/media/HZ2pqZwXMAEjHlg.jpg","width":970},{"height":880,"id":"2134050085772107777","type":"photo","url":"https://pbs.twimg.com/media/HZ2rPw9WoAErd36.jpg","width":951},{"height":430,"id":"2134050172774518785","type":"photo","url":"https://pbs.twimg.com/media/HZ2rU1EWEAEIBvw.jpg","width":943}],"post_id":"2134050393134940226","post_url":"https://x.com/i/status/2134050393134940226","posted_at":"2026-12-18T22:17:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134041459494171132","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Notably, Mia Glaese retaliated against staff who supported auditing,  shortened third party access, and delayed METR's Hugging Face incident investigation according to the testimonies of former OpenAI employees in the lawsuit filed by 4 state Attorney Generals earlier this week. https://t.co/W78rjxA8do
+
+**Quote** · <https://x.com/i/status/2134041459494171132> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/W78rjxA8do>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2pgc1WAAAk8fS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2pgc1WAAAk8fS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2pgc1WAAAk8fS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ2pjV0WQAARDeQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2pjV0WQAARDeQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2pjV0WQAARDeQ?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ2pqZwXMAEjHlg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2pqZwXMAEjHlg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2pqZwXMAEjHlg?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZ2rPw9WoAErd36?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2rPw9WoAErd36.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2rPw9WoAErd36?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZ2rU1EWEAEIBvw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2rU1EWEAEIBvw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2rU1EWEAEIBvw?format=jpg&amp;name=orig>)
 
 ## [@zhijianliu · 2026-12-18T22:18:47+00:00](<https://x.com/i/status/2134050771385937970>)
 
@@ -314176,6 +314220,20 @@
 
 **Links** · <https://t.co/1o6nNtjejT> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
+## [@hd_nvim · 2026-12-19T02:43:52+00:00](<https://x.com/i/status/2134117484579946941>)
+
+<!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","post_id":"2134117484579946941","post_url":"https://x.com/i/status/2134117484579946941","posted_at":"2026-12-19T02:43:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> New programming language trends&#32;
+>
+> * Algebraic effect&#32;
+> * No runtime gc
+> * Formal verification&#32;
+> * Compile 10x faster than Rust, maybe Go as well
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@Sam_McCandlish · 2026-12-19T02:49:29+00:00](<https://x.com/i/status/2134118897267728668>)
 
 <!-- radar-post {"author":{"handle":"Sam_McCandlish","id":"2118413905093607424","name":"Sam McCandlish"},"kind":"repost","link_card":{"title":"Expanding our safeguards on AI research","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},"links":["https://t.co/ywj7R3N8Be","https://www.anthropic.com/news/expanding-safeguards-ai-research"],"post_id":"2134118897267728668","post_url":"https://x.com/i/status/2134118897267728668","posted_at":"2026-12-19T02:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -314622,6 +314680,19 @@
 > i'm not really ever one to refer to companies as "evil", but today has cemented the feeling i've had for a long time, which is that Anthropic genuinely is deeply evil
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@wfithian · 2026-12-19T06:15:49+00:00](<https://x.com/i/status/2134170819827814543>)
+
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2134170819827814543","post_url":"https://x.com/i/status/2134170819827814543","posted_at":"2026-12-19T06:15:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134095297093734606","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> &gt; Lots of AI safety experts prefer a pause but don’t say so publicly, because they’re worried about being written off and/or think the political will isn’t there yet.&#32;
+>
+> 100% right but this is frankly a mass delusion on the part of the experts. Every time someone tells me a pause is “politically toxic” I see three more polls saying the average voter wants to ban all neural networks and then nuke SF from orbit to be safe.
+
+**Reply to** · <https://x.com/i/status/2134095297093734606> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@chaotictransfem · 2026-12-19T06:29:23+00:00](<https://x.com/i/status/2134174235614445916>)
 
