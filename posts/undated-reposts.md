@@ -314380,6 +314380,25 @@
 
 **Quote** · <https://x.com/i/status/2134113722394406930> · shown elsewhere
 
+## [@anthonyronning · 2026-12-19T03:53:28+00:00](<https://x.com/i/status/2134134997829534008>)
+
+<!-- radar-post {"author":{"handle":"anthonyronning","id":"1890869592391626752","name":"Anthony Ronning"},"kind":"repost","links":["https://t.co/zYlZLYuRzl"],"media":[{"height":740,"id":"2134134598363975680","type":"photo","url":"https://pbs.twimg.com/media/HZ34HC5bEAA4kEn.png","width":510}],"post_id":"2134134997829534008","post_url":"https://x.com/i/status/2134134997829534008","posted_at":"2026-12-19T03:53:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
+
+<!-- radar-text text -->
+> enough is enough https://t.co/zYlZLYuRzl
+
+**Quote** · <https://x.com/i/status/2134127849896558614> · archived separately
+
+**Reposted by** @Zhongxing_Sun · repost time unknown
+
+**Links** · <https://t.co/zYlZLYuRzl>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ34HC5bEAA4kEn?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ34HC5bEAA4kEn.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ34HC5bEAA4kEn?format=png&amp;name=orig>)
+
 ## [@joshcmorrison · 2026-12-19T04:11:11+00:00](<https://x.com/i/status/2134139458362511660>)
 
 <!-- radar-post {"author":{"handle":"joshcmorrison","id":"1424362488695595009","name":"Josh Morrison"},"kind":"repost","post_id":"2134139458362511660","post_url":"https://x.com/i/status/2134139458362511660","posted_at":"2026-12-19T04:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -314782,6 +314801,34 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=orig>)
+
+## [@SlowMist_Team · 2026-12-19T08:27:00+00:00](<https://x.com/i/status/2134203836457783770>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://etherscan.io/tx/0x2d909aa7eb7ff098a452cf9185cb21958fee6ada42ebf14e6d7af176c7a94fc6","https://etherscan.io/tx/0x374992939e993607f34e942c1ff30ac543eeb797d0524e73b6825ada5e2bc45d","https://etherscan.io/tx/0x44781b633ed5c93ee4c60f07fd2898fecbb06d76cc52c4678600f36477a38e3a","https://etherscan.io/tx/0xc46b5748297ce8a9feca9b76af6d2061295ba3c29112a5ad1673adda6a4f6d42","https://etherscan.io/tx/0xcb98d898f5f84d8deda40b41b00462710c1caefaf497ff77fe12f881ccb52d73","https://etherscan.io/tx/0xe373bf994d567fc13b8bde160f593009075773729c08e92db9df3d265cd2f53a","https://t.co/CJtt1v1T7X","https://t.co/Mz5jOnwBjz","https://t.co/NKfVW0wbSL","https://t.co/VupQXrFpdg","https://t.co/rZJliqbKN3","https://t.co/xWSfhgJMLT","https://t.co/yq5WlJwUYN"],"post_id":"2134203836457783770","post_url":"https://x.com/i/status/2134203836457783770","posted_at":"2026-12-19T08:27:00+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨
+>
+> 💸 @Panoptic_xyz Loss: ~$404.5k
+>
+> 🔍 Root Cause: PanopticPoolV2._settleOptions() stored an estimated uncollected fee accumulator in s_options, while SFPM only updated s_accountPremiumGross with fees actually collected from Uniswap V3. Using dust swaps and direct SFPM pokes on the shared Uniswap V3 range to round collected fees below that estimate, the attacker triggered an unchecked subtraction underflow in _getPremia() that was cast to an unsigned value in _calculateAccumulatedFeesBatch(), inflating shortPremia collateral to bypass RiskEngineV2.isAccountSolvent() and drain the vault.
+>
+> 📌 Attacker: 0xadaa9de625c73ec8565290497a532ce9af2fa798, 0xB929C7215c0ec8EbAD5fBf73b1Da63bccfFf1896
+> 📌 Victim (PanopticPoolV2): 0x00000000000011a63e9ade4c4983f3da97d2ca9d
+> 📌 Vulnerable Contracts: CollateralTrackerV2 USDC 0xc8aa087fd264e23c007a121d0d56ecbd1d284e05 / WETH 0x2970437595f3dc16983c2c5818af6a9b59565b2d
+>
+> Powered by https://t.co/Mz5jOnwBjz
+> Tx:&#32;
+> https://t.co/xWSfhgJMLT
+> https://t.co/CJtt1v1T7X
+> https://t.co/rZJliqbKN3
+> https://t.co/VupQXrFpdg
+> https://t.co/yq5WlJwUYN
+> https://t.co/NKfVW0wbSL
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x2d909aa7eb7ff098a452cf9185cb21958fee6ada42ebf14e6d7af176c7a94fc6> · <https://etherscan.io/tx/0x374992939e993607f34e942c1ff30ac543eeb797d0524e73b6825ada5e2bc45d> · <https://etherscan.io/tx/0x44781b633ed5c93ee4c60f07fd2898fecbb06d76cc52c4678600f36477a38e3a> · <https://etherscan.io/tx/0xc46b5748297ce8a9feca9b76af6d2061295ba3c29112a5ad1673adda6a4f6d42> · <https://etherscan.io/tx/0xcb98d898f5f84d8deda40b41b00462710c1caefaf497ff77fe12f881ccb52d73> · <https://etherscan.io/tx/0xe373bf994d567fc13b8bde160f593009075773729c08e92db9df3d265cd2f53a> · <https://t.co/CJtt1v1T7X> · <https://t.co/Mz5jOnwBjz> · <https://t.co/NKfVW0wbSL> · <https://t.co/VupQXrFpdg> · <https://t.co/rZJliqbKN3> · <https://t.co/xWSfhgJMLT> · <https://t.co/yq5WlJwUYN>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
