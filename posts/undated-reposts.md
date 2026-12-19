@@ -312006,6 +312006,23 @@
 
 **Links** · <https://intelligence.org/2026/12/17/digital-agents-can-act-through-humans-and-robots/> · <https://t.co/2pB4hbJk4u>
 
+## [@GoogleDeepMind · 2026-12-18T16:33:49+00:00](<https://x.com/i/status/2133963958016999919>)
+
+<!-- radar-post {"author":{"handle":"GoogleDeepMind","id":"4783690002","name":"Google DeepMind"},"kind":"repost","media":[{"height":1063,"id":"2133956303047344128","type":"photo","url":"https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png","width":1920}],"post_id":"2133963958016999919","post_url":"https://x.com/i/status/2133963958016999919","posted_at":"2026-12-18T16:33:49+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> We’re dropping Gemini Helium.
+>
+> Built for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9?format=png&amp;name=orig>)
+
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
 <!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":710,"id":"2133660344962965504","type":"photo","url":"https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z.jpg","width":1272}],"post_id":"2133660347018162522","post_url":"https://x.com/i/status/2133660347018162522","posted_at":"2026-12-17T20:27:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133660330526228907"},"reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -312264,6 +312281,64 @@
 > That every idea was approved by a human and they're "impressed with the sheer quality" speaks poorly of the experience and judgement of Anthropic's scientists
 
 **Quote** · <https://x.com/i/status/2133613477864284239> · archived separately
+
+## [@ViC305 · 2026-12-18T19:01:03+00:00](<https://x.com/i/status/2134001008972095752>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://huggingface.co/vcruz305/Ergo-SAGE-REXL3-2.96bpw","https://t.co/3NAqNXihaw"],"media":[{"duration":14,"format":"video/mp4","height":1350,"id":"2134000990022164481","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134000990022164481/img/lBIdqsPeSdGvFlvm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134000990022164481/vid/avc1/1080x1350/mv5x1lW2ukiZxRXn.mp4","width":1080}],"post_id":"2134001008972095752","post_url":"https://x.com/i/status/2134001008972095752","posted_at":"2026-12-18T19:01:03+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I shaved 1.8 TERABYTES off Amazon's 1.1 trillion parameter AI model.
+>
+> And it STILL won't fit entirely in memory on THREE NVIDIA DGX Sparks. 🤯
+>
+> Meet my Amazon Ergo 2.96 bpw SAGE-EXL3 quant.
+>
+> 📦 Weight file sizes
+>
+> BF16        → 2,215.74 GB
+> MXFP4      → 626.06 GB
+> SAGE-EXL3 → 417.73 GB
+>
+> That's an 81.15% reduction from BF16.
+>
+> So how much fidelity did we retain?
+>
+> I evaluated the quant against the original BF16 checkpoint across 11 categories and two independent evaluation sets.
+>
+> 🧠 Thinking OFF
+> • 96.31% Top-1 agreement
+> • 0.01861 mean KLD
+>
+> 🧠 Thinking ON
+> • 96.02% Top-1 agreement
+> • 0.02004 mean KLD
+>
+> Those are assistant-token measurements, meaning how often the quant and original model selected the same next token.
+>
+> The hardware target?
+>
+> 4 × DGX Sparks with enough projected memory for the full 1M context window using INT8 KV cache.
+>
+> That's a memory estimate. Actual serving benchmarks still need to be validated.
+>
+> 1,105,550,000,000 parameters.
+>
+> 417.73 GB.
+>
+> I love quantization. Rexl3 recipe coming soon!! And the Deepseek v4.1 1214 recipe is almost done!! I rather release something of quality then be the first to release a crappy recipe that ruins your experience!&#32;
+>
+> 🤗 Model card:
+> https://t.co/3NAqNXihaw
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/vcruz305/Ergo-SAGE-REXL3-2.96bpw> · <https://t.co/3NAqNXihaw>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134000990022164481/img/lBIdqsPeSdGvFlvm.jpg>)](<https://video.twimg.com/amplify_video/2134000990022164481/vid/avc1/1080x1350/mv5x1lW2ukiZxRXn.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134000990022164481/vid/avc1/1080x1350/mv5x1lW2ukiZxRXn.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134000990022164481/img/lBIdqsPeSdGvFlvm.jpg>)
 
 ## [@herbiebradley · 2026-12-18T19:12:05+00:00](<https://x.com/i/status/2134003785571917935>)
 
@@ -312749,6 +312824,29 @@
 
 **Reposted by** @KelseyTuoc, @TheZvi, @EthanJPerez · repost time unknown
 
+## [@zhijianliu · 2026-12-18T22:18:47+00:00](<https://x.com/i/status/2134050771385937970>)
+
+<!-- radar-post {"author":{"handle":"zhijianliu","id":"935720735707926528","name":"Zhijian Liu"},"kind":"repost","post_id":"2134050771385937970","post_url":"https://x.com/i/status/2134050771385937970","posted_at":"2026-12-18T22:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"original","links":["http://dev.meta.ai","http://dev.meta.ai/platform/models/download/muse-glimmer-1-5","https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/G3uoRmwR8M","https://t.co/gNcopvc1bS","https://t.co/yHdY7CZmZE"],"post_id":"2134033548860620803","post_url":"https://x.com/i/status/2134033548860620803","posted_at":"2026-12-18T21:10:21+00:00"},"quotes":"https://x.com/i/status/2134033548860620803","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Muse Glimmer 1.5 ships with our DFlash 2 drafters ⚡
+>
+> It decodes at up to 270 tok/s on a single RTX 5090. Huge congrats to @alexandr_wang and the Meta team!
+
+**Quote** · <https://x.com/i/status/2134033548860620803>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+### [@alexandr_wang · 2026-12-18T21:10:21+00:00](<https://x.com/i/status/2134033548860620803>) · Quoted by [@zhijianliu](<https://x.com/i/status/2134050771385937970>)
+
+<!-- radar-text quote_post.text -->
+> 3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on https://t.co/G3uoRmwR8M and hugging face under apache 2.0. huge thanks to the teams across meta who built this!
+>
+> more on our research → https://t.co/yHdY7CZmZE&#32;
+> download the weights → https://t.co/gNcopvc1bS
+
+**Links** · <http://dev.meta.ai> · <http://dev.meta.ai/platform/models/download/muse-glimmer-1-5> · <https://research.meta.ai/blog/muse-glimmer-1-5> · <https://t.co/G3uoRmwR8M> · <https://t.co/gNcopvc1bS> · <https://t.co/yHdY7CZmZE>
+
 ## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
 
 <!-- radar-post {"author":{"handle":"prime_cai","id":"842765835102044160","name":"Prime (Shengqu) Cai"},"kind":"repost","links":["https://t.co/bnZhMPpHQr","https://x.com/prime_cai/status/2059774832766755154"],"post_id":"2134054047544226189","post_url":"https://x.com/i/status/2134054047544226189","posted_at":"2026-12-18T22:31:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134046764919611537","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -312837,6 +312935,36 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ2_2nXasAAMKaW?format=png&amp;name=orig>)
 
+## [@_weiping · 2026-12-18T23:51:09+00:00](<https://x.com/i/status/2134074016571027905>)
+
+<!-- radar-post {"author":{"handle":"_weiping","id":"1273059094325153793","name":"Wei Ping"},"kind":"repost","links":["https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B","https://t.co/0HEyw1NB8E"],"media":[{"height":2870,"id":"2134067682609868802","type":"photo","url":"https://pbs.twimg.com/media/HZ27QCSaMAI_byB.jpg","width":3360}],"post_id":"2134074016571027905","post_url":"https://x.com/i/status/2134074016571027905","posted_at":"2026-12-18T23:51:09+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 🚀 Introducing Nemotron Cascade 3 🚀
+>
+> Cascade-3-30B-A3B is a 30B-parameter MoE model that delivers best-in-class agentic coding performance with just 3B active parameters per token.
+>
+> 📚 To get there, we massively scaled environments and data for agentic coding, building nearly 1M environments and tasks across software engineering (SWE), terminal use, front-end coding, cybersecurity, and 3D creation.&#32;
+>
+> 🧠 Cascade-3 builds on our earlier work, Nemotron-Cascade (Best Paper Award at NeurIPS 2026) and Nemotron-Cascade 2 work. It is post-trained with Cascade RL and MOPD.
+>
+> 🤗 Model weights and more results:
+> https://t.co/0HEyw1NB8E
+>
+> We’re preparing to release the training data, along with a technical report explaining how we curated the data and trained the model!
+>
+> Stay tuned!
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B> · <https://t.co/0HEyw1NB8E>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ27QCSaMAI_byB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ27QCSaMAI_byB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ27QCSaMAI_byB?format=jpg&amp;name=orig>)
+
 ## [@w01fe · 2026-12-19T00:21:59+00:00](<https://x.com/i/status/2134081778587779340>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2134081778587779340","post_url":"https://x.com/i/status/2134081778587779340","posted_at":"2026-12-19T00:21:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133995384284533234","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -312847,6 +312975,27 @@
 **Quote** · <https://x.com/i/status/2133995384284533234> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@wikiwayne · 2026-12-19T00:45:39+00:00](<https://x.com/i/status/2134087733924487563>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":675,"id":"2134087726328696832","type":"photo","url":"https://pbs.twimg.com/media/HZ3Neu9X0AAU39K.jpg","width":1200}],"post_id":"2134087733924487563","post_url":"https://x.com/i/status/2134087733924487563","posted_at":"2026-12-19T00:45:39+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 2,200 FOLLOWERS!!
+>
+> Five days ago we hit 2,000. Today we skipped right past 2,100 and we're rolling out the confetti cannons, the stadium fireworks, and a literal championship trophy for 2,200.
+>
+> Yes, I am going to celebrate every single hundred like we just won the Super Bowl, because 2,200 real people hanging out with a guy in Harlingen, Texas testing models, breaking local AI hardware, and building bots is legitimately wild.
+>
+> Thank you for every reply, bookmark, quote, and "wait, how did you make that?" Now let's keep building.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
