@@ -186588,7 +186588,7 @@
 
 ## [@llm_wizard · 2026-11-11T09:58:52+00:00](<https://x.com/i/status/2120456215582986746>)
 
-<!-- radar-post {"author":{"handle":"llm_wizard","id":"1401910925288955913","name":"Chris 🇨🇦 @ NeurIPS 2026 🦘"},"kind":"repost","post_id":"2120456215582986746","post_url":"https://x.com/i/status/2120456215582986746","posted_at":"2026-11-11T09:58:52+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"llm_wizard","id":"1401910925288955913","name":"Joe Nemotron (Chris 🇨🇦)"},"kind":"repost","post_id":"2120456215582986746","post_url":"https://x.com/i/status/2120456215582986746","posted_at":"2026-11-11T09:58:52+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > We gotta have a conversation about hill climbing vs benchmarking vs benchmaxxing
