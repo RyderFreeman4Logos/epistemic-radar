@@ -314380,6 +314380,18 @@
 
 **Quote** · <https://x.com/i/status/2134113722394406930> · shown elsewhere
 
+## [@poetengineer__ · 2026-12-19T03:53:16+00:00](<https://x.com/i/status/2134134948831400440>)
+
+<!-- radar-post {"author":{"handle":"poetengineer__","id":"926984278579216384","name":"Kat ⊷ the Poet Engineer"},"kind":"repost","post_id":"2134134948831400440","post_url":"https://x.com/i/status/2134134948831400440","posted_at":"2026-12-19T03:53:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> "Much of the danger comes from the risk of discoveries spreading"
+> literally made me sick
+
+**Quote** · <https://x.com/i/status/2134127849896558614> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@anthonyronning · 2026-12-19T03:53:28+00:00](<https://x.com/i/status/2134134997829534008>)
 
 <!-- radar-post {"author":{"handle":"anthonyronning","id":"1890869592391626752","name":"Anthony Ronning"},"kind":"repost","links":["https://t.co/zYlZLYuRzl"],"media":[{"height":740,"id":"2134134598363975680","type":"photo","url":"https://pbs.twimg.com/media/HZ34HC5bEAA4kEn.png","width":510}],"post_id":"2134134997829534008","post_url":"https://x.com/i/status/2134134997829534008","posted_at":"2026-12-19T03:53:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"Zhongxing_Sun","id":"1539902297500962816","name":"Zhongxing Sun"}]} -->
@@ -314892,6 +314904,55 @@
 **Reposted by** @evilcos · repost time unknown
 
 **Links** · <http://SlowMist.AI> · <https://etherscan.io/tx/0x2d909aa7eb7ff098a452cf9185cb21958fee6ada42ebf14e6d7af176c7a94fc6> · <https://etherscan.io/tx/0x374992939e993607f34e942c1ff30ac543eeb797d0524e73b6825ada5e2bc45d> · <https://etherscan.io/tx/0x44781b633ed5c93ee4c60f07fd2898fecbb06d76cc52c4678600f36477a38e3a> · <https://etherscan.io/tx/0xc46b5748297ce8a9feca9b76af6d2061295ba3c29112a5ad1673adda6a4f6d42> · <https://etherscan.io/tx/0xcb98d898f5f84d8deda40b41b00462710c1caefaf497ff77fe12f881ccb52d73> · <https://etherscan.io/tx/0xe373bf994d567fc13b8bde160f593009075773729c08e92db9df3d265cd2f53a> · <https://t.co/CJtt1v1T7X> · <https://t.co/Mz5jOnwBjz> · <https://t.co/NKfVW0wbSL> · <https://t.co/VupQXrFpdg> · <https://t.co/rZJliqbKN3> · <https://t.co/xWSfhgJMLT> · <https://t.co/yq5WlJwUYN>
+
+## [@AIEngineering_ · 2026-12-19T08:39:14+00:00](<https://x.com/i/status/2134206914758087060>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","links":["https://t.co/CsZXcUdCGC"],"media":[{"height":1350,"id":"2134204887378370560","type":"photo","url":"https://pbs.twimg.com/media/HZ44CZ4XIAAk_1r.jpg","width":1080},{"height":1350,"id":"2134204906311487488","type":"photo","url":"https://pbs.twimg.com/media/HZ44DgaXkAACX_L.jpg","width":1080},{"height":1350,"id":"2134204970169757696","type":"photo","url":"https://pbs.twimg.com/media/HZ44HOTXcAAQv2e.jpg","width":1080},{"height":1350,"id":"2134205010338521088","type":"photo","url":"https://pbs.twimg.com/media/HZ44Jj8WIAAXxcb.jpg","width":1080},{"height":1350,"id":"2134205055792230400","type":"photo","url":"https://pbs.twimg.com/media/HZ44MNRWsAAqb__.jpg","width":1080},{"height":1350,"id":"2134205102118387712","type":"photo","url":"https://pbs.twimg.com/media/HZ44O52XwAA5Hqv.jpg","width":1080},{"height":1350,"id":"2134205190022496256","type":"photo","url":"https://pbs.twimg.com/media/HZ44UBUWAAA6PKk.jpg","width":1080},{"height":1350,"id":"2134205238655496192","type":"photo","url":"https://pbs.twimg.com/media/HZ44W2fWsAAPZCn.jpg","width":1080},{"height":1350,"id":"2134205289612148736","type":"photo","url":"https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw.jpg","width":1080}],"post_id":"2134206914758087060","post_url":"https://x.com/i/status/2134206914758087060","posted_at":"2026-12-19T08:39:14+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> 8 LLM Post-Training Techniques Explained Visually https://t.co/CsZXcUdCGC
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Links** · <https://t.co/CsZXcUdCGC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ44CZ4XIAAk_1r?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44CZ4XIAAk_1r.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44CZ4XIAAk_1r?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ44DgaXkAACX_L?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44DgaXkAACX_L.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44DgaXkAACX_L?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ44HOTXcAAQv2e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44HOTXcAAQv2e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44HOTXcAAQv2e?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZ44Jj8WIAAXxcb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44Jj8WIAAXxcb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44Jj8WIAAXxcb?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZ44MNRWsAAqb__?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44MNRWsAAqb__.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44MNRWsAAqb__?format=jpg&amp;name=orig>)
+
+[![Photo 6](<https://pbs.twimg.com/media/HZ44O52XwAA5Hqv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44O52XwAA5Hqv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44O52XwAA5Hqv?format=jpg&amp;name=orig>)
+
+[![Photo 7](<https://pbs.twimg.com/media/HZ44UBUWAAA6PKk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44UBUWAAA6PKk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44UBUWAAA6PKk?format=jpg&amp;name=orig>)
+
+[![Photo 8](<https://pbs.twimg.com/media/HZ44W2fWsAAPZCn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44W2fWsAAPZCn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44W2fWsAAPZCn?format=jpg&amp;name=orig>)
+
+[![Photo 9](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
