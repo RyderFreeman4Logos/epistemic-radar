@@ -288299,7 +288299,7 @@
 
 ## [@minhnguyen · 2026-12-11T03:23:31+00:00](<https://x.com/i/status/2131228356243050558>)
 
-<!-- radar-post {"author":{"handle":"minhnguyen","id":"969181169408385025","name":"Minh Nhat Nguyen @ NeurIPS 🦘"},"kind":"repost","post_id":"2131228356243050558","post_url":"https://x.com/i/status/2131228356243050558","posted_at":"2026-12-11T03:23:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131188641116381487","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+<!-- radar-post {"author":{"handle":"minhnguyen","id":"969181169408385025","name":"Minh Nhat Nguyen"},"kind":"repost","post_id":"2131228356243050558","post_url":"https://x.com/i/status/2131228356243050558","posted_at":"2026-12-11T03:23:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2131188641116381487","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
 
 <!-- radar-text text -->
 > i read this, then i open my university admin emails. and it feels like i'm talking to an 1840s Qing Dynasty official who's blissfully unaware of british industrialisation right before the century of humiliation.
