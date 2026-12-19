@@ -314278,27 +314278,14 @@
 
 ## [@transkatgirl · 2026-12-19T03:39:49+00:00](<https://x.com/i/status/2134131564355412284>)
 
-<!-- radar-post {"author":{"handle":"transkatgirl","id":"2963358137","name":"kat"},"kind":"repost","post_id":"2134131564355412284","post_url":"https://x.com/i/status/2134131564355412284","posted_at":"2026-12-19T03:39:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","links":["https://t.co/MMgqWGQdzR"],"media":[{"height":556,"id":"2134113719357722624","type":"photo","url":"https://pbs.twimg.com/media/HZ3lHuia0AAlUfi.jpg","width":1080}],"post_id":"2134113722394406930","post_url":"https://x.com/i/status/2134113722394406930","posted_at":"2026-12-19T02:28:55+00:00"},"quotes":"https://x.com/i/status/2134113722394406930","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"transkatgirl","id":"2963358137","name":"kat"},"kind":"repost","post_id":"2134131564355412284","post_url":"https://x.com/i/status/2134131564355412284","posted_at":"2026-12-19T03:39:49+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134113722394406930","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > "Of all tyrannies, a tyranny sincerely exercised for the good of its victims may be the most oppressive. It would be better to live under robber barons than under omnipotent moral busybodies. The robber baron’s cruelty may sometimes sleep, his cupidity may at some point be satiated; but those who torment us for our own good will torment us without end for they do so with the approval of their own conscience. They may be more likely to go to Heaven yet at the same time likelier to make a Hell of earth. This very kindness stings with intolerable insult."
 
-**Quote** · <https://x.com/i/status/2134113722394406930>
+**Quote** · <https://x.com/i/status/2134113722394406930> · shown elsewhere
 
 **Reposted by** @_lyraaaa_ · repost time unknown
-
-### [@AndrewCurran_ · 2026-12-19T02:28:55+00:00](<https://x.com/i/status/2134113722394406930>) · Quoted by [@transkatgirl](<https://x.com/i/status/2134131564355412284>)
-
-<!-- radar-text quote_post.text -->
-> Anthropic just announced they are expanding Claude's guardrails with regard to AI research, and starting with the next Opus they will be blocking Claude from helping with any research at all on pretraining. https://t.co/MMgqWGQdzR
-
-**Links** · <https://t.co/MMgqWGQdzR>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi?format=jpg&amp;name=orig>)
 
 ## [@beffjezos · 2026-12-19T03:51:25+00:00](<https://x.com/i/status/2134134483632689452>)
 
@@ -314654,6 +314641,15 @@
 > remember when it wasn't adversarial?
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@ClementDelangue · 2026-12-19T06:44:23+00:00](<https://x.com/i/status/2134178008927748568>)
+
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2134178008927748568","post_url":"https://x.com/i/status/2134178008927748568","posted_at":"2026-12-19T06:44:23+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Sorry to be blunt Sam but I believe it’s a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You’re hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you’ll see that at some point.
+
+**Reposted by** @songjun · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
