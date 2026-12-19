@@ -313001,6 +313001,22 @@
 
 **Links** · <https://t.co/bnZhMPpHQr> · <https://x.com/prime_cai/status/2059774832766755154>
 
+## [@randall_balestr · 2026-12-18T22:37:58+00:00](<https://x.com/i/status/2134055600245846019>)
+
+<!-- radar-post {"author":{"handle":"randall_balestr","id":"1246070462679040000","name":"Randall Balestriero"},"kind":"repost","link_card":{"title":"Joint Embedding Predictive Architectures Focus on Slow Features","url":"https://arxiv.org/abs/2211.10831"},"links":["https://arxiv.org/abs/2211.10831","https://t.co/ftCbCMLs6Z"],"post_id":"2134055600245846019","post_url":"https://x.com/i/status/2134055600245846019","posted_at":"2026-12-18T22:37:58+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> @yx3st @ylecun Actually this was pointed out in https://t.co/ftCbCMLs6Z about 4 years ago, but yes it is hard to navigate all the papers for people just getting started with JEPAs
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Joint Embedding Predictive Architectures Focus on Slow Features**
+
+<!-- radar-text link_card.description -->
+> Many common methods for learning a world model for pixel-based environments use generative architectures trained with pixel-level reconstruction objectives. Recently proposed Joint Embedding...
+
+**Links** · <https://arxiv.org/abs/2211.10831> · <https://t.co/ftCbCMLs6Z>
+
 ## [@aaronscher · 2026-12-18T23:33:56+00:00](<https://x.com/i/status/2134069685901836783>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2134069685901836783","post_url":"https://x.com/i/status/2134069685901836783","posted_at":"2026-12-18T23:33:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"original","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00"},"quotes":"https://x.com/i/status/2134021743765508577","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
