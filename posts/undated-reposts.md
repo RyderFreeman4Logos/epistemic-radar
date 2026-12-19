@@ -316184,6 +316184,28 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@josusanmartin · 2026-12-19T17:25:47+00:00](<https://x.com/i/status/2134339422610989095>)
+
+<!-- radar-post {"author":{"handle":"josusanmartin","id":"14076760","name":"Josu San Martin"},"kind":"repost","link_card":{"title":"Do AI Agent Swarms Work? Swarm Scaling Laws | Paradigm","url":"https://www.paradigm.xyz/writing/swarm-scaling-laws"},"links":["https://t.co/8QqxDXgnMq","https://www.paradigm.xyz/writing/swarm-scaling-laws"],"post_id":"2134339422610989095","post_url":"https://x.com/i/status/2134339422610989095","posted_at":"2026-12-19T17:25:47+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Six months ago, I mostly stopped doing challenges to focus on reseraching AI autoresearch.
+>
+> Today, @danrobinson and I are sharing the results of that work: an article distilling months of research, and nanoclimb, an autoresearch harness that outperformed every comparable tool we benchmarked.
+>
+> Grateful to @paradigm and Dan for the opportunity to work on this.
+>
+> https://t.co/8QqxDXgnMq
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Do AI Agent Swarms Work? Swarm Scaling Laws | Paradigm**
+
+<!-- radar-text link_card.description -->
+> Paradigm ran over $75,000 of experiments with swarms of up to 128 agents on automated research, showing that relays outperform solos and swarms can scale superlinearly on hard targets. We're releas...
+
+**Links** · <https://t.co/8QqxDXgnMq> · <https://www.paradigm.xyz/writing/swarm-scaling-laws>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
