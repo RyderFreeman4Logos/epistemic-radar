@@ -314734,7 +314734,7 @@
 
 ## [@wfithian · 2026-12-19T06:15:49+00:00](<https://x.com/i/status/2134170819827814543>)
 
-<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2134170819827814543","post_url":"https://x.com/i/status/2134170819827814543","posted_at":"2026-12-19T06:15:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134095297093734606","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2134170819827814543","post_url":"https://x.com/i/status/2134170819827814543","posted_at":"2026-12-19T06:15:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134095297093734606","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > &gt; Lots of AI safety experts prefer a pause but don’t say so publicly, because they’re worried about being written off and/or think the political will isn’t there yet.&#32;
@@ -314743,7 +314743,7 @@
 
 **Reply to** · <https://x.com/i/status/2134095297093734606> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @KatjaGrace · repost time unknown
 
 ## [@chaotictransfem · 2026-12-19T06:29:23+00:00](<https://x.com/i/status/2134174235614445916>)
 
