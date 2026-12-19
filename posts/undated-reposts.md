@@ -316210,6 +316210,40 @@
 
 **Links** · <https://t.co/I82tOzunzd> · <https://www.projectmordecai.org/>
 
+## [@0xWhiteMage · 2026-12-19T15:43:46+00:00](<https://x.com/i/status/2134313751855898720>)
+
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":50,"format":"video/mp4","height":1350,"id":"2134313594930274304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4","width":1080}],"post_id":"2134313751855898720","post_url":"https://x.com/i/status/2134313751855898720","posted_at":"2026-12-19T15:43:46+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸, 𝗥𝗧𝗫, 𝗠𝗮𝗰, 𝗮𝗻𝗱 𝗔𝗠𝗗 𝗻𝗼𝘄 𝘀𝗵𝗮𝗿𝗲 𝗼𝗻𝗲 𝗹𝗼𝗰𝗮𝗹 𝗔𝗜 𝗼𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗿.
+>
+> I'm renaming DGX Spark/GB10 System Optimiser to Local AI System Optimiser.
+>
+> One guided command detects your hardware, measures real speed, and undoes every tweak ⤵️
+>
+> ✅ 𝗕𝗲𝗻𝗰𝗵: (S/O to @DGXRaj for the idea!)
+> &gt; Detects inference engines already serving on your machine (Ollama, llama.cpp, LM Studio, vLLM) and measures through the engine's own API
+> &gt; Applies one tweak at a time, logs tokens/s and memory deltas, and can auto-revert anything that regresses past your threshold
+>
+> 🩺 𝗗𝗼𝗰𝘁𝗼𝗿:
+> &gt; Read-only preflight for GPU inventory, memory pressure, PCIe link state, driver mismatches, and bench deltas across GB10, RTX 20 to 50, Apple Silicon, AMD, and generic Linux
+> &gt; Refuses wrong-platform tweaks and never overwrites your own config files
+>
+> 🛫 𝗛𝗲𝗮𝗱𝗿𝗼𝗼𝗺:
+> &gt; Raises Linux vm.max_map_count to 1,048,576 by default and promotes Apple Silicon GPU memory limits to an explicit opt-in with boot persistence
+>
+> If you're already on sparktuner, nothing breaks. I don't own an RTX rig, a Mac, and an AMD box to test every path myself, so if you run bench on yours and drop the results in an issue, I'll use real numbers to decide what gets promoted.
+>
+> Repo and install steps in the reply 👇
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg>)](<https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg>)
+
 ## [@davidmanheim · 2026-12-19T15:48:02+00:00](<https://x.com/i/status/2134314824108757232>)
 
 <!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2134314824108757232","post_url":"https://x.com/i/status/2134314824108757232","posted_at":"2026-12-19T15:48:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
