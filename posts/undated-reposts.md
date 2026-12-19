@@ -313565,6 +313565,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ2dcilbkAAJYq6?format=jpg&amp;name=orig>)
 
+## [@tristanharris · 2026-12-18T21:19:19+00:00](<https://x.com/i/status/2134035807921184930>)
+
+<!-- radar-post {"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"repost","post_id":"2134035807921184930","post_url":"https://x.com/i/status/2134035807921184930","posted_at":"2026-12-18T21:19:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> We need to pace, slow down, or even pause until we know how to proceed safely!
+>
+> This is not a niche position. This is the most informed position from the people closest to the technology.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @EvanHub · repost time unknown
+
 ## [@w01fe · 2026-12-18T21:36:38+00:00](<https://x.com/i/status/2134040166117658952>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/ii1P2Yx5lP","https://t.co/zu01g4qhqd","https://www.techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out/"],"media":[{"height":836,"id":"2134040028158529536","type":"photo","url":"https://pbs.twimg.com/media/HZ2iGVbakAAfVR6.png","width":1522}],"post_id":"2134040166117658952","post_url":"https://x.com/i/status/2134040166117658952","posted_at":"2026-12-18T21:36:38+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
