@@ -4,6 +4,7 @@
 同一对文稿只收录一次。若交付的两份文稿同语种，另附原有译稿，缺少的语种由 HYMT 补译。
 
 - AI会让我们失业吗？真正的危险是什么？｜许成钢谈AI产业革命与黄仁勋事件（终篇） · [中文原稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/zh.md) · [英文译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/en.md) · [原有译稿](0a45978d8dfa3fa295d5548c4d849abd23540e6f7c1064eed4bb651191d30cd4/translation.zh.md)
+- AI研究员两年内接管推演\_U3自我改进对齐漂移夺权数据中心\_渗透多国\_镜像生命霉菌生物武器\_伪造密件引发中美战争\_幸存者玻璃穹顶 · [中文译稿](03d85c53767179effbbc6f3007950972645d29dfd0b3acf318a5724bffb40a80/zh.md) · [英文原稿](03d85c53767179effbbc6f3007950972645d29dfd0b3acf318a5724bffb40a80/en.md)
 - Allie Rutherford - This dude makes a pretty compelling argument! 🫣 &quot;I don&#x27;t think AI is... · [中文译稿](380c3c85c1f10c6e9c53c5112f13455572e532ee3237e0bb030d8c6bb596b9c8/zh.md) · [英文原稿](380c3c85c1f10c6e9c53c5112f13455572e532ee3237e0bb030d8c6bb596b9c8/en.md)
 - Ask Us Anything 2026: Coping with AI Risk · [中文译稿](f614495847735391ae1e988fcd0de39738e926338ee68bf67aaa6e9e1fe23c49/zh.md) · [英文原稿](f614495847735391ae1e988fcd0de39738e926338ee68bf67aaa6e9e1fe23c49/en.md)
 - Big New Announcement with Dario Amodei (EXCLUSIVE) · [中文译稿](e257ad12c278d796b9b14876335dd17141311b3a6c04b8c6a3b4f95ec3eadc04/zh.md) · [英文原稿](e257ad12c278d796b9b14876335dd17141311b3a6c04b8c6a3b4f95ec3eadc04/en.md)
