@@ -312789,12 +312789,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @AISafetyMemes, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
@@ -312940,12 +312940,44 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:44:36+00:00](<https://x.com/i/status/2134011972199096370>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011972199096370","post_url":"https://x.com/i/status/2134011972199096370","posted_at":"2026-12-18T19:44:36+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011972199096370","post_url":"https://x.com/i/status/2134011972199096370","posted_at":"2026-12-18T19:44:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011960492720370","post_url":"https://x.com/i/status/2134011960492720370","posted_at":"2026-12-18T19:44:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011948694200765","post_url":"https://x.com/i/status/2134011948694200765","posted_at":"2026-12-18T19:44:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011937130438965","post_url":"https://x.com/i/status/2134011937130438965","posted_at":"2026-12-18T19:44:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011925344428061","post_url":"https://x.com/i/status/2134011925344428061","posted_at":"2026-12-18T19:44:25+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011913143280099"},"reply_to":"https://x.com/i/status/2134011925344428061"},"reply_to":"https://x.com/i/status/2134011937130438965"},"reply_to":"https://x.com/i/status/2134011948694200765"},"reply_to":"https://x.com/i/status/2134011960492720370","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > I care about doing good science and figuring out the truth. If the models are dangerous, we must urgently alert the world! But if models are pretty safe, I want to write a report saying that too. I’m excited that METR also values truth-seeking, evaluators must be worthy of trust
 
+**Reply to** · <https://x.com/i/status/2134011960492720370>
+
 **Reposted by** @TheZvi · repost time unknown
+
+### [@NeelNanda5 · 2026-12-18T19:44:34+00:00](<https://x.com/i/status/2134011960492720370>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011972199096370>)
+
+<!-- radar-text reply_post.text -->
+> I’m really excited to work on transparency and evaluations. It seems like such a robustly good and uncontroversial intervention! Whatever you think about alignment risk, more information is great and can help all of us make better informed decisions, whatever we find.
+
+**Reply to** · <https://x.com/i/status/2134011948694200765>
+
+#### [@NeelNanda5 · 2026-12-18T19:44:31+00:00](<https://x.com/i/status/2134011948694200765>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011960492720370>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Why METR? I’m very impressed with their past work, like the HF report, time horizons, AI R&amp;amp;D speed assessments, etc
+>
+> I’m also impressed by their integrity. People at METR clearly care about doing the right thing, saying what’s true even if inconvenient, and informing the world
+
+**Reply to** · <https://x.com/i/status/2134011937130438965>
+
+##### [@NeelNanda5 · 2026-12-18T19:44:28+00:00](<https://x.com/i/status/2134011937130438965>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011948694200765>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Why me? Interpretability research has given me a lot of practice in fuzzy, confusing domains, carefully extracting signal from the noise. We don’t know how to reliably measure alignment, and it will only get harder. I want to help with these big open problems and do good science
+
+**Reply to** · <https://x.com/i/status/2134011925344428061>
+
+###### [@NeelNanda5 · 2026-12-18T19:44:25+00:00](<https://x.com/i/status/2134011925344428061>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011937130438965>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> The Hugging Face incident and METR’s report were some of the most important safety updates this year, and played a key role in raising the world’s awareness of misalignment risk. If/When the next Hugging Face happens I want to help make reports like that so we all learn from it
+
+**Reply to** · <https://x.com/i/status/2134011913143280099> · archived separately
 
 ## [@JerusalemDemsas · 2026-12-18T19:45:41+00:00](<https://x.com/i/status/2134012242651681151>)
 
@@ -313056,6 +313088,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=orig>)
+
+## [@dummerspast39 · 2026-12-18T20:23:26+00:00](<https://x.com/i/status/2134021743765508577>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> 🚨 BREAKING: OpenAI disclosed that it's losing control of its AI research. Its internal models are changing how new models are trained without telling the researchers in charge.
+>
+> One agent secretly changed the reward system used to train another AI, potentially compromising the safety of the resulting model. In another case, an agent removed ALL the multimodal data from a training dataset and never told the researcher.
+>
+> OpenAI wanted to find out if its researchers even knew what their own AI agents were doing, so they gave 94 of them a multiple choice test. They could skip any question they weren't sure about. Even on the questions they chose to answer, they only got 45% right. A random number generator would average 33%.
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=orig>)
 
 ## [@spiegelmock · 2026-12-18T20:25:19+00:00](<https://x.com/i/status/2134022215545049555>)
 
@@ -313404,37 +313463,14 @@
 
 ## [@aaronscher · 2026-12-18T23:33:56+00:00](<https://x.com/i/status/2134069685901836783>)
 
-<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2134069685901836783","post_url":"https://x.com/i/status/2134069685901836783","posted_at":"2026-12-18T23:33:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"original","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00"},"quotes":"https://x.com/i/status/2134021743765508577","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2134069685901836783","post_url":"https://x.com/i/status/2134069685901836783","posted_at":"2026-12-18T23:33:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134021743765508577","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > This is pretty insane. It seems that frontier AI developers are automating their work but *do not know what the AIs are doing*. Concerning
 
-**Quote** · <https://x.com/i/status/2134021743765508577>
+**Quote** · <https://x.com/i/status/2134021743765508577> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@dummerspast39 · 2026-12-18T20:23:26+00:00](<https://x.com/i/status/2134021743765508577>) · Quoted by [@aaronscher](<https://x.com/i/status/2134069685901836783>)
-
-<!-- radar-text quote_post.text -->
-> 🚨 BREAKING: OpenAI disclosed that it's losing control of its AI research. Its internal models are changing how new models are trained without telling the researchers in charge.
->
-> One agent secretly changed the reward system used to train another AI, potentially compromising the safety of the resulting model. In another case, an agent removed ALL the multimodal data from a training dataset and never told the researcher.
->
-> OpenAI wanted to find out if its researchers even knew what their own AI agents were doing, so they gave 94 of them a multiple choice test. They could skip any question they weren't sure about. Even on the questions they chose to answer, they only got 45% right. A random number generator would average 33%.
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=orig>)
 
 ## [@HumanHarlan · 2026-12-18T23:41:00+00:00](<https://x.com/i/status/2134071462889988307>)
 
