@@ -312740,14 +312740,14 @@
 
 ## [@janleike · 2026-12-18T21:48:25+00:00](<https://x.com/i/status/2134043129854714321>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > This is a more and more common sentiment among my colleagues on alignment and safety research
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @KelseyTuoc, @TheZvi · repost time unknown
+**Reposted by** @KelseyTuoc, @TheZvi, @EthanJPerez · repost time unknown
 
 ## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
 
