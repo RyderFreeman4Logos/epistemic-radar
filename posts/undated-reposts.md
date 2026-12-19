@@ -150403,7 +150403,7 @@
 
 ## [@expokun · 2026-10-21T06:36:28+00:00](<https://x.com/i/status/2112795132374495687>)
 
-<!-- radar-post {"author":{"handle":"expokun","id":"1915811667382030336","name":"三日前"},"kind":"repost","post_id":"2112795132374495687","post_url":"https://x.com/i/status/2112795132374495687","posted_at":"2026-10-21T06:36:28+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"expokun","id":"1915811667382030336","name":"三曰前"},"kind":"repost","post_id":"2112795132374495687","post_url":"https://x.com/i/status/2112795132374495687","posted_at":"2026-10-21T06:36:28+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > 【各位】今夜23時、ネットの裏側で「15分間の極限攻防」が始まります。
