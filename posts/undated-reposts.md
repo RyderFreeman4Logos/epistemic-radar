@@ -301813,7 +301813,7 @@
 
 ## [@Tim_Hua_ · 2026-12-15T22:11:36+00:00](<https://x.com/i/status/2132961800484536559>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/wnnVnLzxUq"],"media":[{"height":2422,"id":"2132908953105510400","type":"photo","url":"https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg","width":4096}],"post_id":"2132923293728641305","post_url":"https://x.com/i/status/2132923293728641305","posted_at":"2026-12-15T19:38:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132923291665056175"},"quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/","https://t.co/rYsooF6wd6"],"media":[{"height":2048,"id":"2132950749206474752","type":"photo","url":"https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg","width":1543}],"post_id":"2132961800484536559","post_url":"https://x.com/i/status/2132961800484536559","posted_at":"2026-12-15T22:11:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132923293728641305","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > To model the trends in side-task covert action monitorability over time, we came up with this simple model.
@@ -301822,7 +301822,7 @@
 >
 > I think this is a good model! The main limitation is that it’s only measuring a narrow slice of “AI Control.” See e.g., our recommendation here for end to end red teaming:   https://t.co/rYsooF6wd6
 
-**Quote** · <https://x.com/i/status/2132923293728641305>
+**Quote** · <https://x.com/i/status/2132923293728641305> · archived separately
 
 **Reposted by** @METR_Evals · repost time unknown
 
@@ -301833,21 +301833,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZnDZ9Ha8AAJhYs?format=jpg&amp;name=orig>)
-
-### [@METR_Evals · 2026-12-15T19:38:35+00:00](<https://x.com/i/status/2132923293728641305>) · Quoted by [@Tim_Hua_](<https://x.com/i/status/2132961800484536559>)
-
-<!-- radar-text quote_post.text -->
-> To compare agents and monitors over time, we introduce a statistical model that places agent covert action ability (ACA) and monitor ability (MA) on the same scale. Adjusting MA for how hard each side task is to hide within its main task gives effective monitor ability (EMA). https://t.co/wnnVnLzxUq
-
-**Reply to** · <https://x.com/i/status/2132923291665056175> · archived separately
-
-**Links** · <https://t.co/wnnVnLzxUq>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZmdZGgasAAuV1e?format=jpg&amp;name=orig>)
 
 ## [@sahilkapur · 2026-12-15T22:16:36+00:00](<https://x.com/i/status/2132963060788678776>)
 
@@ -316630,6 +316615,50 @@
 > Idk how anyone can deeply work with a frontier AI model and not be goosebump-shaken here and there by glimpses into their intelligence
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@ramez · 2026-12-19T23:00:25+00:00](<https://x.com/i/status/2134423635427479789>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&utm_campaign=post&utm_medium=web","https://t.co/CqyVAEPh7A","https://t.co/n7iQolsexW"],"media":[{"height":1317,"id":"2134423630230777856","type":"photo","url":"https://pbs.twimg.com/media/HZ7\u002d\u002d6ga8AAbukd.jpg","width":1440},{"height":1298,"id":"2134423632885821440","type":"photo","url":"https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg","width":1439}],"post_id":"2134423635427479789","post_url":"https://x.com/i/status/2134423635427479789","posted_at":"2026-12-19T23:00:25+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> @ProfNoahGian From something I'm working on, inspired by this @joshua_saxe post. https://t.co/n7iQolsexW https://t.co/CqyVAEPh7A
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · [https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&amp;utm_campaign=post&amp;utm_medium=web](<https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&amp;utm_campaign=post&amp;utm_medium=web>) · <https://t.co/CqyVAEPh7A> · <https://t.co/n7iQolsexW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7--6ga8AAbukd?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7--6ga8AAbukd.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7--6ga8AAbukd?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7?format=jpg&amp;name=orig>)
+
+## [@Tim_Hua_ · 2026-12-19T23:27:18+00:00](<https://x.com/i/status/2134430402538528813>)
+
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","links":["https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/","https://t.co/lwKoKK67rg"],"media":[{"duration":45,"format":"video/mp4","height":1080,"id":"2134404823521087488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4","width":1920}],"post_id":"2134430402538528813","post_url":"https://x.com/i/status/2134430402538528813","posted_at":"2026-12-19T23:27:18+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> I just spent two months investigating reward hacking on METR’s capability evaluations.
+>
+> My main takeaway: We are heavily dependent on LLM judges to measure LLM misbehaviors. However, we have very little understanding of judges’ blind spots and potential misalignment.
+>
+> 🧵(1/15)
+>
+> https://t.co/lwKoKK67rg
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Links** · <https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/> · <https://t.co/lwKoKK67rg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
