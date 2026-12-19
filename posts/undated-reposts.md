@@ -313353,12 +313353,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @AISafetyMemes, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @AISafetyMemes, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @robertwiblin, @EthanJPerez · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
@@ -313493,14 +313493,14 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011913143280099","post_url":"https://x.com/i/status/2134011913143280099","posted_at":"2026-12-18T19:44:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011913143280099","post_url":"https://x.com/i/status/2134011913143280099","posted_at":"2026-12-18T19:44:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @METR_Evals, @TheZvi · repost time unknown
+**Reposted by** @METR_Evals, @TheZvi, @robertwiblin · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:44:36+00:00](<https://x.com/i/status/2134011972199096370>)
 
