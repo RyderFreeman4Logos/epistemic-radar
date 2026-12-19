@@ -305005,14 +305005,14 @@
 
 ## [@scaling01 · 2026-12-16T19:51:55+00:00](<https://x.com/i/status/2133289037251154203>)
 
-<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/jexKPrTq8R"],"media":[{"height":215,"id":"2133288823773593600","type":"photo","url":"https://pbs.twimg.com/media/HZr24fBWAAAQ8J_.jpg","width":1343}],"post_id":"2133289037251154203","post_url":"https://x.com/i/status/2133289037251154203","posted_at":"2026-12-16T19:51:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","media":[{"height":866,"id":"2133275353959333888","type":"photo","url":"https://pbs.twimg.com/media/HZrqocDXgAAz7zt.png","width":531}],"post_id":"2133282974716018736","post_url":"https://x.com/i/status/2133282974716018736","posted_at":"2026-12-16T19:27:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063"},"quotes":"https://x.com/i/status/2133282974716018736","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/jexKPrTq8R"],"media":[{"height":215,"id":"2133288823773593600","type":"photo","url":"https://pbs.twimg.com/media/HZr24fBWAAAQ8J_.jpg","width":1343}],"post_id":"2133289037251154203","post_url":"https://x.com/i/status/2133289037251154203","posted_at":"2026-12-16T19:51:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133282974716018736","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > the whole lawsuit seems very interesting
 >
 > here's some new info about Muse Wonder models, displaying increased rates of reward hacking and reasoning about how to avoid detection of their reward hacking https://t.co/jexKPrTq8R
 
-**Quote** · <https://x.com/i/status/2133282974716018736>
+**Quote** · <https://x.com/i/status/2133282974716018736> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -305023,33 +305023,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZr24fBWAAAQ8J_?format=jpg&amp;name=orig>)
-
-### [@scaling01 · 2026-12-16T19:27:50+00:00](<https://x.com/i/status/2133282974716018736>) · Quoted by [@scaling01](<https://x.com/i/status/2133289037251154203>)
-
-<!-- radar-text quote_post.text -->
-> this seems overblown and reads more like someone who got one-shot by AI doomerism
->
-> - he was legally required to give testimony for a government lawsuit seeking to restrict AI development
->
-> - he reported about no actual safety incident or security breach
->
-> - in a previous article he wrote: "I went into work, day after day after day, thinking that an attack could kill the people I love" (mind you, this is about early 2025, when AI related risks were practically zero)
->
-> - he left Anthropic on February 9th, 2026, so everything he reports is outdated. there's no evidence that Anthropic's current policies or models are reckless or unsafe
->
-> - he admits that he considered the deployment risk low at the time and did not raise concerns in May 2025
->
->  - he explicitly states that he does not believe the catastrophic harms he describes are imminent
->
-> - he publicly celebrated the very safeguards he's now questioning in this article (see screenshot)
-
-**Quote** · <https://x.com/i/status/2133246386179097063> · archived separately
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZrqocDXgAAz7zt?format=png&amp;name=orig>)
 
 ## [@HunterGlenn · 2026-12-16T19:59:35+00:00](<https://x.com/i/status/2133290966413111616>)
 
@@ -312560,6 +312533,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ16NlzWkAAmz-W?format=jpg&amp;name=orig>)
 
+## [@wtgowers · 2026-12-18T19:59:45+00:00](<https://x.com/i/status/2134015783164604455>)
+
+<!-- radar-post {"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"repost","post_id":"2134015783164604455","post_url":"https://x.com/i/status/2134015783164604455","posted_at":"2026-12-18T19:59:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> A thread that's worth reading in full.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@OpenAI · 2026-12-18T20:01:49+00:00](<https://x.com/i/status/2134016302587035725>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Staying in the loop: Measuring human oversight of agent-mediated AI research","url":"https://openai.com/index/human-oversight-of-ai-research/"},"links":["https://openai.com/index/human-oversight-of-ai-research/","https://t.co/7Q0PpFNBQH"],"post_id":"2134016302587035725","post_url":"https://x.com/i/status/2134016302587035725","posted_at":"2026-12-18T20:01:49+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -312585,6 +312569,32 @@
 > OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
 **Links** · <https://openai.com/index/human-oversight-of-ai-research/> · <https://t.co/7Q0PpFNBQH>
+
+## [@eriskiiii · 2026-12-18T20:17:22+00:00](<https://x.com/i/status/2134020217797779707>)
+
+<!-- radar-post {"author":{"handle":"eriskiiii","id":"1980885990211457024","name":"Eris"},"kind":"repost","post_id":"2134020217797779707","post_url":"https://x.com/i/status/2134020217797779707","posted_at":"2026-12-18T20:17:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","links":["https://t.co/8ylccIn1dE"],"media":[{"height":1384,"id":"2134015290170298368","type":"photo","url":"https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs.jpg","width":1080}],"post_id":"2134015293332885731","post_url":"https://x.com/i/status/2134015293332885731","posted_at":"2026-12-18T19:57:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011913143280099"},"quotes":"https://x.com/i/status/2134015293332885731","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Interp is moving just fine, nobody wants to apply it though. All people want to do is find interp methods, nobody actually wants to *use* them to edit the models lmao. Literally just start applying the methods we already have. It's engineering time, not time for even more pointless research.
+
+**Quote** · <https://x.com/i/status/2134015293332885731>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@AndrewCurran_ · 2026-12-18T19:57:48+00:00](<https://x.com/i/status/2134015293332885731>) · Quoted by [@eriskiiii](<https://x.com/i/status/2134020217797779707>)
+
+<!-- radar-text quote_post.text -->
+> Neel Nanda has left Google to join METR. He says we are not on track to solve interpretability before we hit superintelligence. I agree, and have said so many times. https://t.co/8ylccIn1dE
+
+**Quote** · <https://x.com/i/status/2134011913143280099> · archived separately
+
+**Links** · <https://t.co/8ylccIn1dE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=orig>)
 
 ## [@spiegelmock · 2026-12-18T20:25:19+00:00](<https://x.com/i/status/2134022215545049555>)
 
@@ -312807,6 +312817,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)
+
+## [@w01fe · 2026-12-19T00:21:59+00:00](<https://x.com/i/status/2134081778587779340>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2134081778587779340","post_url":"https://x.com/i/status/2134081778587779340","posted_at":"2026-12-19T00:21:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133995384284533234","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Another Owain banger
+
+**Quote** · <https://x.com/i/status/2133995384284533234> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
