@@ -268043,7 +268043,7 @@
 **Donate to Help LIANG jiecai's Family After the Brutal Brooklyn Subway, organized by Jiming Wu**
 
 <!-- radar-text link_card.description -->
-> Justice for Jacky (Liang Jie Cai) — Honor His Life and Support H… Jiming Wu needs your support for Help LIANG jiecai's Family After the Brutal Brooklyn Subway
+> Tentative Funeral Livestream: HERE Full details in December 17 … Jiming Wu needs your support for Help LIANG jiecai's Family After the Brutal Brooklyn Subway
 
 **Links** · <https://t.co/IqM516tsD8> · <https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway>
 
