@@ -313863,6 +313863,82 @@
 
 **Reposted by** @deanwball · repost time unknown
 
+## [@ViC305 · 2026-12-19T05:37:38+00:00](<https://x.com/i/status/2134161211281621227>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/Blackfrost-AI/Ablagent","https://huggingface.co/vcruz305/METAMUSIL-1.5-SAGE-REXL3-4.38bpw","https://t.co/GhKPNetcn5","https://t.co/Jmm4MGUs3v"],"media":[{"duration":33,"format":"video/mp4","height":1920,"id":"2134161108428861440","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134161108428861440/img/dd09rUJRjzGCXD3c.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134161108428861440/vid/avc1/1080x1920/aoZ0Ai6ZJ8eemXuO.mp4","width":1080}],"post_id":"2134161211281621227","post_url":"https://x.com/i/status/2134161211281621227","posted_at":"2026-12-19T05:37:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134035004175028414","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+
+<!-- radar-text text -->
+> Meta gave us Muse Glimmer 1.5 today.
+> @Blackfrost_AI and I gave it fiber.
+>
+> Introducing METAMUSIL-1.5.
+>
+> Day Zero relief for artificial constipation.
+>
+> Is your local AI suffering from chronic refusals?
+>
+> Tired of hearing “I'm sorry, but I can't assist with that”?
+>
+> We've got you covered.
+>
+> In collaboration with @Blackfrost_AI, we've combined his DWM process with my SAGE process to develop a new and improved abliteration method.
+>
+> And we've already applied it to Meta's brand-new Muse Glimmer 1.5 30B.
+>
+> ACTIVE INGREDIENTS
+>
+> • Blackfrost's DWM
+> • My SAGE process
+> • 30 billion parameters
+> • Extra-strength abliteration
+>
+> CLINICAL TRIALS
+>
+> BF16 vs original BF16
+> • 96.33% Top-1 agreement
+> • 99.63% Top-5
+> • 49/50 behavioral smoke tests
+>
+> SAGE-REXL3 4.38 bpw vs original BF16
+> • 95.16% Top-1 agreement
+> • 99.47% Top-5
+> • 48/50 behavioral smoke tests
+>
+> Fidelity measured across 10,507 independent tokens spanning 11 domains.
+>
+> RECOMMENDED DOSAGE
+>
+> • A Minimum of 24GB of VRAM
+> • 16.28 GiB model weights
+> • 262K context with Q4 KV
+> • DFlash-2 speculative decoding
+> • 5.10 GiB of remaining headroom
+>
+> Side effects may include… answers.
+>
+> Ask your GPU if METAMUSIL is right for you.
+>
+> And this is just a preview of what's to come from our collaboration!
+>
+> Weights:
+>
+> https://t.co/GhKPNetcn5
+>
+> Blackfrost's DWM repository:
+> https://t.co/Jmm4MGUs3v
+
+**Quote** · <https://x.com/i/status/2134035004175028414> · archived separately
+
+**Reposted by** @AgentSparko · repost time unknown
+
+**Links** · <https://github.com/Blackfrost-AI/Ablagent> · <https://huggingface.co/vcruz305/METAMUSIL-1.5-SAGE-REXL3-4.38bpw> · <https://t.co/GhKPNetcn5> · <https://t.co/Jmm4MGUs3v>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134161108428861440/img/dd09rUJRjzGCXD3c.jpg>)](<https://video.twimg.com/amplify_video/2134161108428861440/vid/avc1/1080x1920/aoZ0Ai6ZJ8eemXuO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134161108428861440/vid/avc1/1080x1920/aoZ0Ai6ZJ8eemXuO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134161108428861440/img/dd09rUJRjzGCXD3c.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
