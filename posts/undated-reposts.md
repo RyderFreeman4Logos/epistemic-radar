@@ -314158,7 +314158,7 @@
 
 ## [@Kenntnis22 · 2026-12-19T01:50:58+00:00](<https://x.com/i/status/2134104169845813725>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-19T01:50:58.000Z","id":"2134091601316126720","modified_at":"2026-12-19T01:54:03.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-19T01:50:58.000Z","id":"2134091601316126720","links":["https://agenda500.barcelona.cat/en/detall/santa-llucia-fair_1346175546.html","https://amsterdamlightfestival.com/","https://barcelona.cat/ca/nadal/els-reis-dorient/la-cavalcada-de-reis","https://christmas.orchardroad.org/","https://christmasland.ntpc.gov.tw/","https://hydeparkwinterwonderland.com/","https://ja.kyoto.travel/event/single.php?event_id=5148","https://news.seoul.go.kr/culture/archives/535603","https://noel.strasbourg.eu/en/homepage","https://parisjetaime.com/eng/paris-show-exhibition/137605/31-december-champs-elysees","https://southbank.london/whats-on/winter-market","https://sp.jorudan.co.jp/illumi/news/jrd_261201_9.html","https://tfl.gov.uk/","https://tokyo-nighttime-project.jp/","https://www.at-nagasaki.jp/","https://www.barcelona.cat/nadal/en/new-years-bell-ringing","https://www.berlin.de/en/events/3303144-2842498-silvester-am-brandenburger-tor-2026.en.html","https://www.berlin.de/weihnachtsmarkt/3235772-3496862-weihnachtsmarkt-am-gendarmenmarkt.html","https://www.brussels.be/newyear","https://www.busan.go.kr/","https://www.chinatown.or.jp/","https://www.chineseparade.com/","https://www.chion-in.or.jp/special/joya","https://www.comune.milano.it/","https://www.discoverhongkong.com/","https://www.discoverhongkong.com/eng/what-s-new/events/new-year-countdown.html","https://www.edinburghshogmanay.com/","https://www.esmadrid.com/agenda/cabalgata-reyes","https://www.esmadrid.com/agenda/mercado-de-navidad-de-la-plaza-mayor","https://www.esmadrid.com/agenda/nochevieja-puerta-del-sol","https://www.grandparkla.org/","https://www.iamsterdam.com/","https://www.london.gov.uk/events/london-new-years-eve-2026","https://www.macaotourism.gov.mo/","https://www.marunouchi.com/","https://www.nyctourism.com/","https://www.plaisirsdhiver.be/en","https://www.riverhongbao.sg/","https://www.rockefellercenter.com/","https://www.sftravel.com/","https://www.smartshanghai.com/articles/activities/shanghai-christmas-markets-2026","https://www.suedtirol.info/","https://www.taiwan.net.tw/","https://www.tatnews.org/","https://www.thedistillerywintervillage.com/","https://www.thekallang.com.sg/","https://www.timessquarenyc.org/times-square-new-years-eve/nye-faq","https://www.tivoli.dk/","https://www.tokyo-midtown.com/","https://www.toronto.ca/newyearseve","https://www.travel.taipei/","https://www.turismoroma.it/","https://www.ura.gov.sg/","https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-s-set-to-preside-at-liturgies-throughout-christmas.html","https://www.visitbruges.be/","https://www.visitcopenhagen.com/","https://www.visitlondon.com/","https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london","https://www.visitmaastricht.com/","https://www.visitzuidlimburg.nl/","https://www.welcome.city.yokohama.jp/","https://www.wien.info/","https://www.wien.info/de/musik-buehne/silvester"],"modified_at":"2026-12-19T01:54:03.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/NOhvuFJ1GF
@@ -314169,14 +314169,817 @@
 
 **Article** · 从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > 年底去哪玩❓
 > 一、欧洲
 > 欧洲的跨年大活动多半要提前买票或实名预约，需要抢票的要抓紧了，没抢到的也没关系，玩的地方可太多了，免费、免预约的活动还有很多。
 > 伦敦
 > 泰晤士河跨年烟花【须购票】
+
+<!-- radar-text article.text -->
+> 年底去哪玩❓
+>
+> 一、欧洲
+>
+> 欧洲的跨年大活动多半要提前买票或实名预约，需要抢票的要抓紧了，没抢到的也没关系，玩的地方可太多了，免费、免预约的活动还有很多。
+>
+> 伦敦
+>
+> 泰晤士河跨年烟花【须购票】
+>
+> 时间：12月31日，观赏区20:00开放，午夜放烟花，活动到次日00:30前后结束。
+>
+> 地段：维多利亚堤岸（Victoria Embankment）一带的封闭观赏区，正对伦敦眼；最靠前的A区在威斯敏斯特桥和金禧人行桥之间。
+>
+> 看点：伦敦眼和泰晤士河上空的午夜烟花。
+>
+> 参加：只能通过伦敦市政府指定的 Ticketmaster 购票，票价约20至55英镑，出场后不能再进。 伦敦市政府活动页 （点击）
+>
+> 提醒：票一般在10至11月就卖完。没票进不了观赏区，周边道路也会封闭，不如在家看BBC直播。
+>
+> 海德公园冬季仙境 Winter Wonderland【需预约，高峰时段购票】
+>
+> 时间：2026年11月19日至2027年1月3日，圣诞节当天闭园。
+>
+> 地段：海德公园东侧，最近的地铁站是 Hyde Park Corner 和 Marble Arch。
+>
+> 看点：圣诞集市、游乐设施、溜冰场和马戏表演。
+>
+> 参加：所有时段都要先在官网预约入场时间，非高峰时段免费，高峰时段收费。官网 （点击）
+>
+> 伦敦大型圣诞集市【免费入场】
+>
+> 南岸中心冬季集市（Southbank Centre Winter Market）：2026年11月2日至2027年1月3日，12月25日和31日休市，摊位约11:00至22:00。地点在泰晤士河南岸伦敦眼旁的皇后步道（Queen’s Walk），从 Waterloo 站步行可到。South Bank 官方指南 （点击）
+>
+> 莱斯特广场圣诞集市（Leicester Square Christmas Market）：约10月31日至1月3日，和广场上的溜冰场 Skate Leicester Square 同期，在西区莱斯特广场（Leicester Square 站）。
+>
+> 考文特花园圣诞季（Covent Garden Christmas）：11月12日点亮广场巨型圣诞树和灯饰，集市约到1月2日，地点在考文特花园广场（Covent Garden 站）。
+>
+> 非常有用：多数集市12月25日关闭，26日重新开放；各家日期说法不一，出发前看官网。Visit London 圣诞集市汇总 （点击）
+>
+> 特拉法加广场春节庆典【免费·2027年日期待公布】
+>
+> 往年：春节后的某个周日举行，2026年是2月22日12:00至18:00，有舞台演出和舞龙舞狮。
+>
+> 地段：特拉法加广场（Trafalgar Square），以及唐人街 Gerrard Street 一带。
+>
+> 关注：Visit London 春节页面（点击）和主办方伦敦华埠商会的公告。
+>
+> 伦敦交通提醒：12月25日伦敦交通局（TfL）全网停运，包括地铁、公交、Overground 和伊丽莎白线；24日傍晚起各线路陆续收车；26日只开有限班次。TfL 官网 （点击）
+>
+> 爱丁堡
+>
+> 爱丁堡跨年节 Hogmanay【须购票】
+>
+> 时间：12月29日至1月1日。31日的街头派对约20:00开门，次日01:00前后结束，午夜在爱丁堡城堡上空放烟花。
+>
+> 地段：街头派对在王子街（Princes Street）一带的封闭区域；花园音乐会在王子街花园（Princes Street Gardens）。
+>
+> 看点：城堡烟花；花园音乐会的主秀是电子乐队 Underworld。
+>
+> 参加：在官网（点击）购票。街头派对票约39英镑，EH邮编居民有优惠；花园音乐会79英镑起。今年6月26日开售。
+>
+> 提醒：没票的话，可以去卡尔顿山（Calton Hill）这类高处远眺城堡烟花。
+>
+> 巴黎
+>
+> 香榭丽舍大道跨年夜【免费】
+>
+> 时间：12月31日，大道19:00起对行人开放；23:50凯旋门开始灯光投影，午夜放烟花。
+>
+> 地段：香榭丽舍大道（Avenue des Champs-Élysées），从协和广场（Place de la Concorde）一侧进入。
+>
+> 参加：免费，不用报名。巴黎旅游局活动页 （点击）
+>
+> 提醒：入口有安检，不要带酒和玻璃瓶；往年周边部分地铁站会临时关闭。
+>
+> 巴黎圣诞集市【免费入场】
+>
+> 香榭丽舍圣诞集市：2026年11月22日至2027年1月4日，在协和广场和圆点广场（Rond-Point）之间的花园里。
+>
+> 杜乐丽花园圣诞集市：11月14日至1月3日，卢浮宫西侧。
+>
+> 巴黎圣母院前圣诞集市：11月26日至12月27日，在圣母院对岸的 René-Viviani 广场。
+>
+> 13区春节游行【免费·2027年日期待公布】
+>
+> 往年：2026年在3月1日12:00至17:00举行。
+>
+> 地段：巴黎13区唐人街，舞龙队沿 Avenue de Choisy 和 Avenue d’Ivry 一带巡游。
+>
+> 关注：有消息说2027年可能在2月7日（周日），以巴黎13区区政府公告为准。
+>
+> 柏林
+>
+> 勃兰登堡门跨年派对 Yeah 27【需预约·免费】
+>
+> 时间：12月31日，20:00入场，21:00开始，午夜放烟花。
+>
+> 地段：勃兰登堡门西侧的3月18日广场（Platz des 18. März）。
+>
+> 看点：爱的大游行（Love Parade）创始人 Dr. Motte 打碟，午夜烟花由德国电视一台（ARD）和二台（ZDF）直播。
+>
+> 参加：免费，但要线上实名预约。12月15日10:00起在 yeah27.berlin 开放预约，每次最多2张，现场约容纳2万人。柏林市政府活动页 （点击）
+>
+> 提醒：柏林官网有的旧页面还写着“日期待确认”，以德新社12月14日的报道和预约网站为准；不要买转售票。同一晚胜利纪念柱（Siegessäule）一带另有大型派对，18:00开始，票务规则还没查到官方说明。
+>
+> 御林广场圣诞集市 WeihnachtsZauber【购票·2欧元】
+>
+> 时间：11月23日至12月31日；周日至周四11:00至22:00，周五、周六到23:00；12月24日11:00至18:00；31日以跨年烟花收尾。
+>
+> 地段：米特区御林广场（Gendarmenmarkt），地铁 Stadtmitte 站。
+>
+> 参加：门票2欧元。工作日中午免费，但官网和柏林旅游局给的时段不一样（11至14点或12至14点），24至26日和31日不免费。柏林市政府集市页 （点击）
+>
+> 维也纳
+>
+> 市政厅广场圣诞集市 Christkindlmarkt【免费】
+>
+> 时间：11月13日至12月26日，10:00至22:00，24日到18:30。
+>
+> 地段：市政厅广场（Rathausplatz），地铁U2线 Rathaus 站，或有轨电车1、D、71路。
+>
+> 链接：维也纳旅游局 （点击）
+>
+> 维也纳跨年小径 Silvesterpfad【免费·2026年节目单待公布】
+>
+> 时间：12月31日约14:00至次日02:00。
+>
+> 地段：内城7个点位加普拉特公园（Prater），共8处，步行串联。
+>
+> 看点：各点位有音乐舞台和小吃摊；午夜按传统响起圣斯蒂芬大教堂的普默林大钟，接着放《蓝色多瑙河》，市民在街头跳华尔兹。
+>
+> 链接：维也纳旅游局跨年页 （点击）
+>
+> 提醒：维也纳爱乐乐团新年音乐会（1月1日，金色大厅）的门票年初就抽签分完了，可以看电视直播。
+>
+> 斯特拉斯堡
+>
+> 斯特拉斯堡圣诞集市【免费】
+>
+> 时间：11月27日至12月24日，11:30至21:00，24日到18:00；克莱贝尔广场的大圣诞树会亮到1月初。
+>
+> 地段：老城（大岛）多处广场，主场是克莱贝尔广场（Place Kléber）和大教堂周边。
+>
+> 看点：法国历史最悠久的圣诞集市之一，号称“圣诞之都”。
+>
+> 参加：免费。官网 （点击）
+>
+> 提醒：老城入口设有安检，集市期间开车进不去。
+>
+> 阿姆斯特丹
+>
+> 阿姆斯特丹灯光节 Amsterdam Light Festival【步行免费，游船购票】
+>
+> 时间：2026年11月26日至2027年1月17日，第15届。
+>
+> 地段：市中心运河沿线，今年换了新路线，以官网地图为准；游船多从中央车站和 Damrak 码头出发。
+>
+> 参加：沿运河步行看灯免费；坐游船要买票，约24欧元起，航程约75分钟。灯光节官网 （点击）
+>
+> 阿姆斯特丹跨年【免费·未查到官方烟花表演】
+>
+> 规定：荷兰《安全新年法》2026年8月1日生效，个人不得购买、持有和燃放烟花，只有持许可证的专业表演可以放。
+>
+> 地段：本地指南列出的公共庆祝地点有博物馆广场（Museumplein）和 Sloterplas 湖。
+>
+> 提醒：今年有没有官方烟花表演，还没查到市政府公告。禁令不等于没人放，街头仍可能有违法燃放，注意儿童和宠物。I amsterdam （点击）
+>
+> 马斯特里赫特
+>
+> 马斯特里赫特圣诞集市 Magisch Maastricht【免费入场】
+>
+> 时间：2026年11月27日至12月27日，礼品摊位约到22:00关门。
+>
+> 地段：老城弗莱特霍夫广场（Vrijthof）。
+>
+> 看点：荷兰最受欢迎的圣诞集市之一，有溜冰场和摩天轮，游乐项目单独收费。Visit Maastricht （点击）
+>
+> 法尔肯堡
+>
+> 法尔肯堡洞穴圣诞集市【购票】
+>
+> 时间：据旅游攻略，两处洞穴集市今年最后一天是12月30日，开幕日期待官方确认。
+>
+> 地段：马斯特里赫特附近的小城法尔肯堡（Valkenburg），集市开在 Gemeentegrot 和 Fluweelengrot 两个天然洞穴里。
+>
+> 参加：往年洞穴集市收门票，以法尔肯堡官方渠道为准。南林堡旅游局 （点击）
+>
+> 哥本哈根
+>
+> 趣伏里公园圣诞季 Christmas in Tivoli【购票】
+>
+> 时间：2026年11月13日至2027年1月3日；12月24日是否开放各方说法不一。
+>
+> 地段：市中心趣伏里公园（Vesterbrogade 3），中央车站对面。
+>
+> 看点：全园圣诞灯饰、圣诞摊位和游乐设施；跨年夜开到午夜，园内有自己的烟花表演，含在门票里。
+>
+> 参加：要买入园票。趣伏里官网 （点击）
+>
+> 哥本哈根市区圣诞集市【免费】
+>
+> 新港（Nyhavn）：彩色老房子运河边的集市，往年从11月中旬办到12月下旬，2026年日期未公布。
+>
+> 市政厅广场：据报道为12月11日至20日。
+>
+> Nytorv 广场：11月6日至12月21日。
+>
+> 提醒：Højbro Plads 集市据报道今年取消。Visit Copenhagen （点击）
+>
+> 市政厅广场跨年【免费】
+>
+> 时间：12月31日午夜。
+>
+> 地段：市政厅广场（Rådhuspladsen），是哥本哈根跨年人最多的地方。
+>
+> 看点：午夜市政厅钟声报时，随后全城烟花。
+>
+> 提醒：丹麦只在12月31日和1月1日允许个人放烟花，广场上的烟花多是人群里自己点的，离燃放点远一点，最好戴护目镜。
+>
+> 布鲁塞尔
+>
+> 布鲁塞尔冬季奇观 Winter Wonders【免费入场】
+>
+> 时间：2026年11月27日至2027年1月3日，每天12:00至22:00；12月24日、31日和1月3日提前到18:00收市。
+>
+> 地段：市中心大广场（Grand-Place）、证券交易所（Bourse）、圣凯瑟琳广场（Place Sainte-Catherine）和 De Brouckère 广场一带，共200多个木屋摊位；De Brouckère 广场有摩天轮和溜冰场。
+>
+> 看点：大广场市政厅塔楼上的灯光投影秀《Birth》，11月27日至1月2日每晚18:00至22:00，约每20分钟一场，24日和31日停演。
+>
+> 参加：免费入场，部分游乐项目收费。官网 （点击）
+>
+> 布鲁塞尔原子球塔跨年烟花【免费】
+>
+> 时间：12月31日21:00起有DJ演出，午夜倒数后放烟花。
+>
+> 地段：原子球塔（Atomium，Place de l’Atomium，Laeken），地铁6号线 Heysel 站。
+>
+> 参加：免费，据第三方攻略不用报名。布鲁塞尔市政府跨年页 （点击）
+>
+> 提醒：近几年跨年夜布鲁塞尔市区曾发生骚乱和破坏，散场后尽快离开，避开聚集冲突的人群。
+>
+> 布鲁日
+>
+> 布鲁日圣诞集市【免费】
+>
+> 时间：2026年11月20日至2027年1月3日，当地旅游局尚未最终确认；跨年夜摊位据报道营业到凌晨3点。
+>
+> 地段：老城大市集广场（Markt）和 Simon Stevinplein；溜冰场大多数来源说在 Koning Albert I 公园。
+>
+> 看点：中世纪老城配圣诞灯饰，整个“冬日光辉”（Winter Glow）灯光活动会持续到1月底以后。Visit Bruges （点击）
+>
+> 博尔扎诺
+>
+> 博尔扎诺圣诞集市 Christkindlmarkt【免费】
+>
+> 时间：2026年11月26日开幕（当天17:00至22:30），办到2027年1月6日，今年是第35届。
+>
+> 地段：博尔扎诺（Bolzano/Bozen）老城瓦尔特广场（Piazza Walther）。
+>
+> 看点：意大利规模最大、最有名的圣诞集市，德意混合风格；附近的梅拉诺（Merano）集市同期举办，也是11月26日至1月6日。
+>
+> 链接：南蒂罗尔旅游局 （点击）
+>
+> 罗马
+>
+> 罗马纳沃纳广场圣诞集市【免费】
+>
+> 时间：罗马旅游局列为2026年12月5日至2027年1月6日，开幕日期各方说法不一；1月6日主显节（当地叫 Befana 节）是高潮。
+>
+> 地段：纳沃纳广场（Piazza Navona）。Turismo Roma （点击）
+>
+> 罗马马克西穆斯竞技场跨年音乐会【免费·细节待公布】
+>
+> 时间：12月31日晚。
+>
+> 地段：古罗马大竞技场遗址（Circo Massimo）。
+>
+> 参加：罗马市政府已确认继续免费，不用买票；演出阵容和入场安排还没公布。跨年夜地铁延长运营，末班凌晨2:30从总站发车。
+>
+> 梵蒂冈圣诞弥撒与教宗降福【弥撒需申请门票，降福免费】
+>
+> 时间：教宗良十四世于12月24日晚在圣伯多禄大殿主持圣诞夜弥撒（梵蒂冈新闻网11月公布为22:00开始）；25日10:00圣诞日弥撒，中午在大殿中央阳台发表“致罗马城和全世界”降福（Urbi et Orbi）。
+>
+> 地段：梵蒂冈圣伯多禄大殿和圣伯多禄广场。
+>
+> 参加：进殿参加弥撒要免费门票，名额极少，向教宗府管理处（Prefettura della Casa Pontificia）申请；广场上的降福不用票，没票也可以在广场大屏幕看弥撒。梵蒂冈新闻网 （点击）
+>
+> 提醒：网上有人加价转卖“教宗弥撒门票”，官方门票是免费的。
+>
+> 米兰
+>
+> 米兰大教堂广场跨年音乐会【免费·据报需预约】
+>
+> 时间：12月31日晚，米兰七年来首次恢复大教堂广场跨年演出。
+>
+> 地段：米兰大教堂广场（Piazza del Duomo）。
+>
+> 参加：免费。当地媒体报道演出者有 Fresh Mula、Paola e Chiara、Rkomi、Rose Villain，并称需要预约；预约入口以米兰市政府公告为准。米兰市政府 （点击）
+>
+> 马德里
+>
+> 马德里太阳门广场跨年敲钟【免费·限流】
+>
+> 时间：12月31日午夜，跟着皇家邮政大楼的钟声吃十二颗葡萄，全国电视直播。
+>
+> 地段：太阳门广场（Puerta del Sol）。
+>
+> 参加：免费，有安检和限流。去年广场限容1.5万人，21:00清场，22:00分入口重新放人，满员即关；Sol 地铁站18:00起关闭。今年安排等市政府公布。马德里旅游局 esMadrid （点击）
+>
+> 提醒：12月30日晚有“预演葡萄”（Preúvas）彩排，流程一样，适合不想在跨年夜挤的人。警方建议随身带身份证件。
+>
+> 马德里马约尔广场圣诞集市【免费】
+>
+> 时间：约11月27日至12月31日；周日至周四10:00至21:00，周五、周六和节前夜到22:00。
+>
+> 地段：马约尔广场（Plaza Mayor），地铁 Sol 或 Ópera 站。
+>
+> 看点：马德里最大的圣诞集市，以耶稣诞生场景摆件和圣诞装饰为主。esMadrid （点击）
+>
+> 马德里三王节游行 Cabalgata de Reyes【免费】
+>
+> 时间：2027年1月5日（周二）18:00出发，21:00前后到达终点，全程约3小时。
+>
+> 地段：从 San Juan de la Cruz 广场出发，沿卡斯蒂利亚纳大道（Paseo de la Castellana）和 Paseo de Recoletos 到西贝莱斯广场（Plaza de Cibeles）。
+>
+> 参加：沿途免费观看，不用预约；上一届设有免费看台，16:00开放。esMadrid （点击）
+>
+> 巴塞罗那
+>
+> 巴塞罗那圣露西亚集市 Fira de Santa Llúcia【免费】
+>
+> 时间：2026年11月27日至12月23日（一说11月28日开幕），每天10:00至21:00。
+>
+> 地段：哥特区巴塞罗那主教座堂前广场一带。
+>
+> 看点：西班牙历史最悠久的圣诞集市之一，可追溯到1786年，主卖耶稣诞生场景摆件和圣诞植物。巴塞罗那市政府活动页 （点击）
+>
+> 巴塞罗那跨年秀【免费·待公布】
+>
+> 往年：12月31日在蒙特惠奇山脚的玛丽亚·克里斯蒂娜大道（Avinguda Maria Cristina，西班牙广场旁）办免费跨年秀，有音乐、无人机和烟花，约00:10结束。
+>
+> 2027年：场地可能调整，官方节目单还没公布。另有西班牙村（Poble Espanyol）的收费跨年派对，45欧元起。巴塞罗那市政府圣诞页 （点击）
+>
+> 巴塞罗那三王节游行 Cavalcada de Reis【免费·路线待公布】
+>
+> 时间：2027年1月5日。
+>
+> 往年：三王下午乘船抵达港口，傍晚从城堡公园（Parc de la Ciutadella）出发巡游，上一届终点在蒙特惠奇魔幻喷泉。2027年路线等市政府公布。巴塞罗那市政府三王节页 （点击）
+>
+> 二、北美
+>
+> 北美的跨年活动大多免费、不用报名，难点是早到占位和进出管制；春节游行则集中在2月，旧金山游行刚好落在元宵节当天。
+>
+> 纽约
+>
+> 时代广场跨年落球【免费·无需门票】
+>
+> 时间：12月31日，往年下午3点左右开放观看区，午夜落球。
+>
+> 地段：时报广场（Times Square）一带，观看区沿第七大道和百老汇向北排开；入口检查点设在第六大道和第八大道的45街、49街、52街、56街路口。
+>
+> 看点：午夜水晶球落下和漫天彩纸；美国广播公司（ABC）跨年直播节目由乡村歌手 Lainey Wilson 领衔。
+>
+> 参加：免费，没有任何门票。时代广场官方问答页 （点击）
+>
+> 提醒：不能带包和酒，现场没有厕所，离开就回不去。网上卖的“全通道票”“贵宾观礼位”都是骗局。
+>
+> 洛克菲勒中心圣诞树【免费】
+>
+> 时间：12月2日已点灯，每天5:00至午夜亮灯，展出到2027年1月9日。
+>
+> 地段：洛克菲勒中心广场，第五大道和第六大道之间的48街至51街。
+>
+> 参加：看树免费，树下溜冰场要买票。洛克菲勒中心官网 （点击）
+>
+> 提醒：傍晚会排队限流，清晨去人最少。
+>
+> 曼哈顿唐人街春节活动【免费·游行日期待公布】
+>
+> 2月6日（正月初一）：罗斯福公园（Sara D. Roosevelt Park）有新年燃炮仪式。
+>
+> 春节游行：往年在春节后的一个周日，由美国华埠促进会（Better Chinatown USA）主办，2027年日期待公布。
+>
+> 关注：纽约市旅游局 （点击）
+>
+> 多伦多
+>
+> 多伦多跨年倒数【免费】
+>
+> 时间：12月31日晚，午夜放烟花。
+>
+> 地段：安大略湖滨水区，官方推荐的观赏点是 HTO Park（339 Queens Quay W）。市政厅前的内森·菲利普斯广场（Nathan Phillips Square）今年不放烟花，但有“灯光嘉年华”溜冰活动。
+>
+> 参加：免费。多伦多市政府跨年页 （点击）
+>
+> 酿酒厂区冬季村 Distillery Winter Village【部分时段购票】
+>
+> 时间：2026年11月12日至2027年1月3日，圣诞节当天关闭。
+>
+> 地段：Distillery District，55 Mill St。
+>
+> 参加：周五至周日16:00以后、12月的周四16:00以后要买票（16加元起），其余时段免费。官网 （点击）
+>
+> 温哥华
+>
+> 跨年：据本地媒体报道，今年市中心没有跨年烟花。
+>
+> 春节游行【免费·待官方确认】：非官方消息称初定2月7日（周日）11:00，从唐人街千禧门（Millennium Gate，Pender Street）出发，以主办方温哥华中华文化中心的公告为准。
+>
+> 旧金山
+>
+> 旧金山跨年烟花【免费】
+>
+> 时间：12月31日午夜，约15分钟。
+>
+> 地段：从渡轮大厦（Ferry Building）以南、14号码头（Pier 14）附近的驳船上发射；最佳观看位置在 Embarcadero 沿岸、渡轮大厦以南。坐 BART 或 Muni 到 Embarcadero 站。
+>
+> 参加：免费。细节由市政府在12月确认。旧金山旅游局 （点击）
+>
+> 旧金山春节游行【免费观看，看台购票】
+>
+> 时间：2027年2月20日（周六，元宵节）17:15开始。
+>
+> 地段：从 Second Street 与 Market Street 路口出发，穿过市中心到唐人街一带。
+>
+> 看点：北美规模最大的春节夜间游行之一，压轴是长百余英尺的金龙。
+>
+> 参加：沿街观看免费；看台座位在官网（点击）购票。
+>
+> 旧金山唐人街花市【免费】
+>
+> 时间：2027年1月30日至31日（周六、周日）。
+>
+> 地段：都板街（Grant Avenue），Clay Street 至 Broadway 之间。
+>
+> 洛杉矶
+>
+> NYELA 跨年【待公布】
+>
+> 往年：12月31日在市中心大公园（Grand Park，200 N Grand Ave）举办免费跨年，有音乐舞台和市政厅外墙投影。2027届信息还没发布。
+>
+> 关注：Grand Park 官网 （点击）
+>
+> 三、日本
+>
+> 东京今年唯一的大型官方跨年活动在台场，免费但要抽签，报名已截止；长崎灯会从除夕开到2月21日，是这段时间日本最大的春节活动。
+>
+> 东京
+>
+> 东京跨年 TOKYO NEW YEAR’S EVE ‘26/27【已截止·免费抽签】
+>
+> 时间：12月31日。前导活动17:30至21:15；正式场22:15入场，23:30开演，次日00:10结束。
+>
+> 地段：港区台场海滨公园（お台場海浜公園）。
+>
+> 看点：1000架无人机表演、烟花、“东京水上交响乐”大型喷泉秀，Hello Kitty 和初音未来登场，乐队“新しい学校のリーダーズ”演出。
+>
+> 参加：免费，但须事先报名抽签。报名期为11月20日至12月10日，约6000个名额，现已截止。没抽中可以看 YouTube 直播。东京夜间项目官网 （点击）
+>
+> 提醒：东京迪士尼今年没有跨年活动；新宿的“Happy New Year Tokyo”倒数今年不再举办。
+>
+> 丸之内灯饰【免费】
+>
+> 时间：2026年11月12日至2027年2月14日。仲通り每天16:00至23:00亮灯，12月延长到24:00；行幸通り只亮到12月25日。
+>
+> 地段：东京站丸之内一侧，大手町到有乐町之间的丸之内仲通り。
+>
+> 链接：丸之内官网 （点击）
+>
+> 东京中城圣诞灯饰【免费】
+>
+> 时间：11月26日至12月25日，17:00至23:00。
+>
+> 地段：六本木东京中城（Tokyo Midtown）草坪广场一带。
+>
+> 链接：东京中城官网（点击）
+>
+> 京都
+>
+> 知恩院除夜之钟【购票·现场售券，24日截止】
+>
+> 时间：12月31日，22:00左右钟楼法事，22:20左右开始撞钟，24:15左右结束。
+>
+> 地段：东山区知恩院大钟楼。
+>
+> 看点：约17位僧人合力撞响日本最大的梵钟之一；游客只能观看，不能亲手撞钟。
+>
+> 参加：需买参拜券，每人3000日元，小学生以下免费。12月7日至24日每天9:00至16:00在知恩院友禅苑受付现场发售，只收现金，共400张，售完即止，不接受电话和邮件预约。知恩院官网 （点击）
+>
+> 八坂神社跨年参拜“をけら詣り”【免费】
+>
+> 时间：12月31日15:00大祓式，19:00除夜祭；之后约19:30至1月1日5:00左右是“をけら詣り”。
+>
+> 地段：东山区祇园，四条通东端的八坂神社。
+>
+> 看点：灯笼里的“をけら火”彻夜燃烧，参拜者用火绳引火带回家祈福；元旦凌晨起接着是初诣人潮。
+>
+> 参加：免费。京都观光Navi （点击）
+>
+> 北山圣诞公园 Kyoto Kitayama Christmas Park 2026【免费】
+>
+> 时间：12月11日至25日；市集在周五、24日和25日15:00至21:00，周六11:00至21:00。
+>
+> 地段：左京区下鸭半木町1-4（Re.Nova 北山），地铁乌丸线北山站步行约1分钟。
+>
+> 参加：免费入场。活动报道 （点击）
+>
+> 横滨
+>
+> 横滨中华街“2027春節燈花”【免费】
+>
+> 时间：2026年11月1日至2027年2月20日，每晚亮灯。
+>
+> 地段：横滨中华街街区，港未来线元町・中华街站。
+>
+> 看点：整条中华街挂满灯饰；春节当周往年有舞狮、祭神游行等活动，2027年日程待公布。
+>
+> 链接：横滨市观光官网 （点击）、横滨中华街官网 （点击）
+>
+> 长崎
+>
+> 长崎灯会 Nagasaki Lantern Festival【免费】
+>
+> 时间：2027年2月5日（除夕）至2月21日，共17天。
+>
+> 地段：长崎市中心的新地中华街、滨町拱廊商店街、观光通拱廊和中央公园等会场。
+>
+> 看点：约1.5万盏中式灯笼和大型灯彩；往年周末有“皇帝巡游”“妈祖巡游”，2027年日程待公布。
+>
+> 参加：免费。日期来自多家旅游网站，正式安排以长崎市官方观光网站“あっと!ながさき” （点击）公告为准。
+>
+> 提醒：灯会期间长崎市区酒店紧张，宜尽早订房。
+>
+> 四、韩国
+>
+> 首尔和釜山的跨年活动全部免费、不用报名；首尔把这段时间的活动统一打包成“2026首尔冬季庆典”（12月11日至1月31日）。
+>
+> 首尔
+>
+> 普信阁跨年敲钟【免费·无需报名】
+>
+> 时间：12月31日23:15至次日00:25，午夜敲响33下。
+>
+> 地段：钟路区普信阁，地铁1号线钟阁站。
+>
+> 看点：首尔最有代表性的跨年仪式；今年配合2027丁未“红羊年”做了建筑外墙投影。
+>
+> 参加：免费，不用报名。首尔市政府冬季庆典公告 （点击）
+>
+> 提醒：往年钟路一带会交通管制，午夜前后钟阁站可能临时不停车，可从光化门站或钟路3街站步行。
+>
+> 光化门广场跨年倒数 Seoul Light【免费】
+>
+> 时间：12月31日22:00至次日00:30。
+>
+> 地段：光化门广场。
+>
+> 看点：灯光投影和倒数演出，与普信阁敲钟步行可达。
+>
+> 光化门圣诞市集【免费】
+>
+> 时间：12月11日至1月10日；周日至周四17:30至22:00，周五、周六到22:30。
+>
+> 地段：光化门广场南侧和世宗路公园。
+>
+> 其他冬季庆典活动【免费】
+>
+> 首尔广场溜冰场：12月18日至2027年2月9日，首尔市厅前首尔广场。
+>
+> 汉江浪漫圣诞市集：12月24日至27日，14:00至21:00，纛岛汉江公园。
+>
+> 东大门设计广场（DDP）跨年倒数：12月31日，有外墙灯光秀和烟花。
+>
+> 光化门新年“福”主题演出：2027年1月2日14:00。
+>
+> 春节古宫免费开放【待公布】
+>
+> 往年：2026年春节期间，景福宫等古宫和宗庙免费开放。
+>
+> 2027年：等国家遗产厅公布，春节为2月6日，连假前后会有消息。
+>
+> 釜山
+>
+> 广安里跨年无人机秀【免费】
+>
+> 时间：12月31日23:50开始。
+>
+> 地段：广安里海水浴场，正对广安大桥。
+>
+> 看点：3000架无人机加激光表演，迎接新年。
+>
+> 龙头山公园跨年敲钟【免费】
+>
+> 时间：12月31日，20:00起有音乐会；23:00至次日00:30为敲钟仪式，其中23:55至00:17为倒数和烟花。
+>
+> 地段：中区龙头山公园，地铁1号线南浦站7号出口。
+>
+> 链接：釜山市政府官网 （点击）
+>
+> 五、中国（内地与港澳）
+>
+> 香港维港跨年烟花今年恢复，规模是历年最大；内地城市的跨年和春节安排多数还没公布，消息一般通过官方微信公众号发布，文中写明了该关注哪个账号。
+>
+> 香港
+>
+> 维港跨年烟花 BOCHK Hong Kong New Year Countdown 2027【免费】
+>
+> 时间：12月31日午夜，烟花持续15分钟。
+>
+> 地段：维多利亚港两岸。旅发局推荐8个观赏点，包括西九文化区、尖沙咀香港文化中心外广场、星光大道、尖沙咀海滨长廊和中环海滨长廊等。
+>
+> 看点：23艘船和趸船在约1.3公里海面上发射5万多枚烟花；首次加入机器人舞蹈表演。文化中心观景台有暖场演出，中环皇后像广场有倒数灯光秀。
+>
+> 参加：免费，不用报名。香港旅游发展局活动页 （点击）
+>
+> 提醒：上一届跨年烟花取消，今年恢复，人会很多。傍晚起尖沙咀和中环一带陆续封路，坐港铁并提早到场。
+>
+> 香港春节活动【免费·2027年安排待公布】
+>
+> 往年：年初一晚上在尖沙咀有新春花车巡游，年初二晚上在维港放贺岁烟花。2027年年初一是2月6日，年初二是2月7日。
+>
+> 年宵花市：往年在铜锣湾维多利亚公园，从除夕前约一周开到年初一凌晨。
+>
+> 关注：香港旅游发展局 （点击）
+>
+> 澳门
+>
+> 跨年：今年没有查到政府主办的跨年烟花。
+>
+> 跨年演唱会【购票】：“更好2027”江苏卫视跨年演唱会，12月31日19:30，路氹银河综艺馆，属于商业演出。
+>
+> 春节：澳门旅游局往年有新春花车巡游和烟花，2027年安排待公布。澳门旅游局 （点击）
+>
+> 哈尔滨
+>
+> 第28届哈尔滨冰雪大世界【购票】
+>
+> 时间：12月16日已经开园。冰雪季一般持续到2月，闭园时间看气温，上一季就因回暖在2月中旬临时闭园。
+>
+> 地段：松北区，松花江北岸太阳岛西侧。
+>
+> 看点：园区125万平方米，用冰雪40万立方米，有1000多处冰雪景观和约100条冰滑梯；今年主题是“冰雪逐梦 浪漫之约”。
+>
+> 参加：要买门票。本季票价没有查到官方公告，上一季成人票是328元。请只在官方微信公众号或官方小程序购票。
+>
+> 提醒：夜间气温常在零下25度以下，手机电量掉得很快，记得带充电宝、穿防寒靴。
+>
+> 北京
+>
+> 跨年【待公布】：2027年的市级跨年安排还没公布。往年大钟寺和居庸关长城的敲钟活动是邀请制；公众可以去的联动点位有蓝色港湾、首钢园、华熙LIVE·五棵松和宛平城。
+>
+> 北京环球度假区冬季活动【购票】：2026年11月20日至2027年1月3日，在通州区，需买园区门票。
+>
+> 春节庙会【待公布】：地坛、龙潭等庙会往年从初一开到初七，8:30至17:00。关注“北京文旅”等官方公众号。
+>
+> 上海
+>
+> 跨年：今年没有看到官方外滩倒数或烟花的消息，去年也没有。去年跨年夜外滩约有5.8万人，20:00到次日01:00实行交通管制。如果要去外滩，留意“上海市公安局”官方账号发布的管制通告。
+>
+> 豫园灯会【待公布】：2026年是1月26日亮灯，持续36天，并延伸到外滩和外滩金融中心。2027年安排等豫园官方公众号发布。
+>
+> 宝莱纳北外滩圣诞市集（Paulaner Christkindlmarkt）：上海办得最久的德式圣诞市集，今年第20届。12月4日至27日的周五至周日开放，另加12月24日和25日；地点在虹口区东大名路500号（北外滩）。往年收门票（去年50元，可抵餐饮），今年票价以宝莱纳官方公众号为准。
+>
+> 新天地英式圣诞市集：12月23日至27日，黄浦区太仓路181弄新天地，免费入场。
+>
+> 外滩源圣诞市集：去年是11月26日至12月28日，今年日期还没查到官方公布。外滩源在苏州河南岸，宝莱纳在苏州河北岸，网上统称“外滩圣诞市集”，买票前看清地点。
+>
+> 上海迪士尼冬季庆典：2026年11月19日至2027年2月20日，圣诞限定装扮12月1日至1月3日，需买乐园门票。
+>
+> 链接：SmartShanghai 2026上海圣诞市集汇总 （点击）
+>
+> 提醒：上海的圣诞市集多由商场和餐厅主办，日期常临时调整，去之前看主办方公众号。
+>
+> 六、台湾
+>
+> 台北跨年和台湾灯会都免费、不用报名；2027台湾灯会在苗栗，元宵节当晚点灯。
+>
+> 台北
+>
+> 2027台北最High新年城跨年晚会【免费】
+>
+> 时间：12月31日19:00至次日01:00。
+>
+> 地段：信义区台北市政府前市民广场，另有3个外围舞台。
+>
+> 看点：A-Lin、YENA、卢广仲、5566、戴爱玲、八三夭、孙盛希、麋先生、Gummy B 等演出；午夜台北101放6分钟烟花，主题“一起点亮未来”。
+>
+> 参加：免费，不用报名。台北市政府 YouTube 频道和台北旅游网 Facebook 粉丝专页同步直播。台北旅游网 （点击）
+>
+> 提醒：往年31日信义区分三个阶段实施交通管制，今年的管制公告还没发布，请搭捷运前往。想拍101烟花全景可以上象山步道，要很早去占位。
+>
+> 新北
+>
+> 新北欢乐耶诞城【免费】
+>
+> 时间：11月13日至12月27日；灯光17:30至23:00，市集11:00至22:00。
+>
+> 地段：板桥车站一带，包括新北市民广场、板桥站前广场、万坪都会公园和府中广场。
+>
+> 看点：今年以卡娜赫拉小动物为主题的大型圣诞灯饰。
+>
+> 链接：新北欢乐耶诞城官网 （点击）
+>
+> 苗栗
+>
+> 2027台湾灯会【免费】
+>
+> 时间：2027年2月20日（元宵节）至3月7日；2月20日19:00点灯。
+>
+> 地段：苗栗县后龙镇高铁苗栗站特定区（高铁苗栗站地址为高铁三路268号）。
+>
+> 看点：主题“山海之间，慢城光苗”，主灯和各县市灯区。
+>
+> 参加：免费。台湾交通部观光署 （点击）
+>
+> 提醒：坐高铁到苗栗站下车即到，灯会期间留意高铁加开班次。
+>
+> 七、新加坡
+>
+> 新加坡跨年有两大烟花点：滨海湾和加冷，都可以免费看；春节公共假期是2月6日和7日，8日周一补假。
+>
+> 滨海湾跨年 Marina Bay Singapore Countdown 2027【免费】
+>
+> 时间：12月31日，烟花分四个篇章，从22:30开始一直到午夜。
+>
+> 地段：滨海湾沿岸一带。
+>
+> 看点：今年主题是“Resonance（共鸣）”，配合 PACX Nights 夜间活动，并首次做网络直播。
+>
+> 参加：免费，部分付费活动另计。主办方是新加坡市区重建局（新闻稿编号 pr26-82）。市区重建局官网 （点击）
+>
+> 提醒：各观赏区满员即封闭，要提早到。
+>
+> 加冷跨年 The Kallang Countdown 2027【免费观赏，演唱会购票】
+>
+> 时间：12月31日。烟花共35分钟，分四段：21:00、23:00、23:17和午夜。
+>
+> 地段：加冷新加坡体育城。主要免费观赏区是 OCBC Square，在室内体育馆和 Kallang Wave Mall 之间。
+>
+> 看点：新加坡历来最长的跨年烟花秀，另有1000个漂浮发光球。
+>
+> 参加：看烟花免费。带票演唱会据博客消息由韩国男团 HIGHLIGHT 领衔，票价28或38新元起；请只在官方公布的售票渠道购买。The Kallang 官网 （点击）
+>
+> 提醒：水上运动中心一带的栅栏边最先坐满，要早到。
+>
+> 乌节路圣诞灯饰 Christmas on A Great Street【免费】
+>
+> 时间：2026年11月17日至2027年1月3日；12月24日平安夜有街头派对。
+>
+> 地段：乌节路从东陵路（Tanglin Road）到多美歌（Dhoby Ghaut）共3.1公里。平安夜派对期间，Paterson Road 到 Bideford Road 路口之间从18:00封路到次日02:00。
+>
+> 链接：乌节路圣诞官网 （点击）
+>
+> 牛车水春节灯饰与“春到河畔”【免费·2027年安排待公布】
+>
+> 牛车水：每年春节前有大型主灯饰和街头市集，2027羊年的主灯设计来自设计比赛，亮灯日期待公布。
+>
+> 春到河畔（River Hongbao）：新加坡最大的春节嘉年华，2027年日期和地点待公布。官网 （点击）
+>
+> 八、泰国
+>
+> 曼谷今年最大的跨年活动在湄南河畔的 ICONSIAM，连办5天；耀华力路春节庆典今年2月因国丧停办，2027年是否恢复还要等公告。
+>
+> 曼谷
+>
+> 神奇泰国跨年 Amazing Thailand Countdown 2027【免费】
+>
+> 时间：2026年12月27日至31日，31日午夜放烟花。
+>
+> 地段：曼谷吴哥拉吉湄南河西岸，ICONSIAM 河畔公园（River Park）。可坐轻轨金线到 Charoen Nakhon 站，或坐船到 ICONSIAM 码头。
+>
+> 看点：31日午夜沿湄南河1400米烟花，使用糯米制成的环保烟花；每晚有无人机表演，200多位艺人登台。
+>
+> 参加：据活动资料免费入场。主办方是泰国国家旅游局和 ICONSIAM。泰国国家旅游局新闻网（点击）
+>
+> 提醒：曼谷其他热门跨年点如 CentralWorld 和 One Bangkok，今年细节还没有查到官方确认。
+>
+> 耀华力路春节庆典【待公布】
+>
+> 往年：曼谷唐人街耀华力路（Yaowarat Road）在春节期间封街举办庆典，有舞龙舞狮和街头美食。
+>
+> 2026年：庆典因国丧取消，街上灯笼照挂。
+>
+> 2027年：是否恢复和具体日期待公布，关注泰国国家旅游局 （点击）。
+>
+> 出门前的安全与避坑清单
+>
+> 跨年和春节是人最多、骗局也最多的时候，下面几条在所有城市都适用。
+>
+> 只认官方入口。免费活动不卖票，纽约时代广场的“VIP观礼位”、柏林勃兰登堡门的转售票都别买；要买票的活动，只在官网写明的售票平台买。
+>
+> 提前看封路和停运。伦敦12月25日公共交通全部停运；首尔、台北、香港跨年夜都会封路，部分地铁站临时不停车。
+>
+> 选有出口的位置。到场先找好撤离路线，和同行的人约定走散后的集合点；带孩子的给孩子身上放一张写着联系电话的卡片。
+>
+> 轻装过安检。大包、酒、玻璃瓶、自拍杆和无人机，多数会场都不让带。
+>
+> 防寒防掉电。哈尔滨夜里常在零下25度以下，柏林、首尔、多伦多夜间也在零度左右或更低；手机低温掉电快，带充电宝。
+>
+> 防电话诈骗。春节前后冒充使领馆、海关、快递和警方的电话诈骗高发。接到这类电话先挂断，再从官方网站查号码回拨核实，不要转账、不要透露验证码。
+
+**Article links** · <https://agenda500.barcelona.cat/en/detall/santa-llucia-fair_1346175546.html> · <https://amsterdamlightfestival.com/> · <https://barcelona.cat/ca/nadal/els-reis-dorient/la-cavalcada-de-reis> · <https://christmas.orchardroad.org/> · <https://christmasland.ntpc.gov.tw/> · <https://hydeparkwinterwonderland.com/> · <https://ja.kyoto.travel/event/single.php?event_id=5148> · <https://news.seoul.go.kr/culture/archives/535603> · <https://noel.strasbourg.eu/en/homepage> · <https://parisjetaime.com/eng/paris-show-exhibition/137605/31-december-champs-elysees> · <https://southbank.london/whats-on/winter-market> · <https://sp.jorudan.co.jp/illumi/news/jrd_261201_9.html> · <https://tfl.gov.uk/> · <https://tokyo-nighttime-project.jp/> · <https://www.at-nagasaki.jp/> · <https://www.barcelona.cat/nadal/en/new-years-bell-ringing> · <https://www.berlin.de/en/events/3303144-2842498-silvester-am-brandenburger-tor-2026.en.html> · <https://www.berlin.de/weihnachtsmarkt/3235772-3496862-weihnachtsmarkt-am-gendarmenmarkt.html> · <https://www.brussels.be/newyear> · <https://www.busan.go.kr/> · <https://www.chinatown.or.jp/> · <https://www.chineseparade.com/> · <https://www.chion-in.or.jp/special/joya> · <https://www.comune.milano.it/> · <https://www.discoverhongkong.com/> · <https://www.discoverhongkong.com/eng/what-s-new/events/new-year-countdown.html> · <https://www.edinburghshogmanay.com/> · <https://www.esmadrid.com/agenda/cabalgata-reyes> · <https://www.esmadrid.com/agenda/mercado-de-navidad-de-la-plaza-mayor> · <https://www.esmadrid.com/agenda/nochevieja-puerta-del-sol> · <https://www.grandparkla.org/> · <https://www.iamsterdam.com/> · <https://www.london.gov.uk/events/london-new-years-eve-2026> · <https://www.macaotourism.gov.mo/> · <https://www.marunouchi.com/> · <https://www.nyctourism.com/> · <https://www.plaisirsdhiver.be/en> · <https://www.riverhongbao.sg/> · <https://www.rockefellercenter.com/> · <https://www.sftravel.com/> · <https://www.smartshanghai.com/articles/activities/shanghai-christmas-markets-2026> · <https://www.suedtirol.info/> · <https://www.taiwan.net.tw/> · <https://www.tatnews.org/> · <https://www.thedistillerywintervillage.com/> · <https://www.thekallang.com.sg/> · <https://www.timessquarenyc.org/times-square-new-years-eve/nye-faq> · <https://www.tivoli.dk/> · <https://www.tokyo-midtown.com/> · <https://www.toronto.ca/newyearseve> · <https://www.travel.taipei/> · <https://www.turismoroma.it/> · <https://www.ura.gov.sg/> · <https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-s-set-to-preside-at-liturgies-throughout-christmas.html> · <https://www.visitbruges.be/> · <https://www.visitcopenhagen.com/> · <https://www.visitlondon.com/> · <https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london> · <https://www.visitmaastricht.com/> · <https://www.visitzuidlimburg.nl/> · <https://www.welcome.city.yokohama.jp/> · <https://www.wien.info/> · <https://www.wien.info/de/musik-buehne/silvester>
 
 ## [@wirelessben · 2026-12-19T02:00:32+00:00](<https://x.com/i/status/2134106579091742922>)
 
@@ -314781,10 +315584,12 @@
 
 ## [@ClementDelangue · 2026-12-19T06:44:23+00:00](<https://x.com/i/status/2134178008927748568>)
 
-<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2134178008927748568","post_url":"https://x.com/i/status/2134178008927748568","posted_at":"2026-12-19T06:44:23+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"ClementDelangue","id":"186420551","name":"clem 🤗"},"kind":"repost","post_id":"2134178008927748568","post_url":"https://x.com/i/status/2134178008927748568","posted_at":"2026-12-19T06:44:23+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
 
 <!-- radar-text text -->
 > Sorry to be blunt Sam but I believe it’s a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You’re hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you’ll see that at some point.
+
+**Reply to** · <https://x.com/i/status/2134118897267728668> · archived separately
 
 **Reposted by** @songjun · repost time unknown
 
