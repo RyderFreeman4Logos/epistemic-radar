@@ -314090,25 +314090,6 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
-## [@V_brigade_Eric · 2026-12-19T01:44:05+00:00](<https://x.com/i/status/2134102437971857639>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":34.496,"format":"video/mp4","height":720,"id":"2134102414940839936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4","width":1280}],"post_id":"2134102437971857639","post_url":"https://x.com/i/status/2134102437971857639","posted_at":"2026-12-19T01:44:05+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 提到达赖喇嘛就封杀沙丘3，没什么比这更能清楚的昭示，反对运动该如何对待中国当局的了。
->
-> 达赖多次在公开场合反对西藏独立建国，表示愿意留在中国版图内，展示出愿意接触谈判的开放立场，甚至宣称自己是个马克思主义者……如果这样一个人，提一句都要跳起脚封杀整部电影，那只能说明，中国共产党及其当局，在相当长一段时间内，都是不可谈判的贱民，是只听得懂拳头的贱货，在陷入内外交困左右难支的绝境前，这帮垃圾不会有任何诚意与任何反对派妥协。
->
-> 以上，话糙理不糙。反对派只有抛弃所有温良恭俭让的改良幻想，坚决抗争，方有出路。
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg>)](<https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg>)
-
 ## [@Kenntnis22 · 2026-12-19T01:50:58+00:00](<https://x.com/i/status/2134104169845813725>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-19T01:50:58.000Z","id":"2134091601316126720","modified_at":"2026-12-19T01:54:03.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -314650,6 +314631,73 @@
 > Sorry to be blunt Sam but I believe it’s a very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands. You’re hurting legitimate research and businesses while bad guys are bypassing your safeguards easily. I hope you’ll see that at some point.
 
 **Reposted by** @songjun · repost time unknown
+
+## [@bozhou_ai · 2026-12-19T07:02:26+00:00](<https://x.com/i/status/2134182552034533416>)
+
+<!-- radar-post {"author":{"handle":"bozhou_ai","id":"1717726640040783872","name":"泊舟"},"kind":"repost","links":["http://ipqc.cc","https://t.co/a2NTkQ3R3q，看下面几个东西："],"media":[{"height":3364,"id":"2134182400083324928","type":"photo","url":"https://pbs.twimg.com/media/HZ4jleLbcAADRZ9.jpg","width":2560}],"post_id":"2134182552034533416","post_url":"https://x.com/i/status/2134182552034533416","posted_at":"2026-12-19T07:02:26+00:00","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 问怎么找梯子的人实在太多了。
+>
+> 我整理了一份新手避坑攻略，国内平台发不出去，只能发这里了。
+>
+> 一、先分清外面的两种加速器
+>
+> 一种是买节点订阅（常说的机场）：买的是节点地址，需要自己装小火箭（Shadowrocket）或 Clash 导入才能用。节点多、价格便宜、好配国内外分流，长期用划算。
+>
+> 还有一种是纯加速器（一键客户端）：下载点一下就能连。上手零门槛，但价格通常偏贵，不少海外大牌在国内晚高峰也容易断连。
+>
+> 二、去哪里找？
+>
+> 最优质的肯定是认识的人，或者信任的人推荐的机场，这里面水太深了，能少走很多坑
+>
+> Google：搜 机场推荐、Clash 节点实测、Best VPN for China，跳过排最前面带广告标的推广页，挑近三个月有测速记录的评测看。
+>
+> GitHub：搜 Clash、机场评测 或 proxy 相关仓库，看最近更新时间和 Issues 里的用户反馈，长期不维护或者有人喊跑路的直接避开。
+>
+> X 上直接问 Grok：自己一条条翻很容易撞进返佣软文，直接丢给 Grok 扫近两个月的真实讨论省事得多。
+> 问 Grok 可以直接复制这句：
+>
+> 帮我搜近 60 天 X 上真实用户讨论较多、国内可用的机场或加速器，整理 3-5 个候选，排除明显带返佣链接的推广帖。说明是买订阅配小火箭/Clash 还是一键直连、有没有月付、晚高峰稳不稳、连 Claude/ChatGPT 容不容易弹验证，以及最近被吐槽最多的问题。
+>
+> 三、挑的时候看哪几个维度？
+>
+> 付钱方式：新试一家先买月付，别一上来就买年付或永久，防小机场跑路。
+>
+> 地区分布：看有没有自己需要的地区，用 Claude、ChatGPT、Gemini 通常要美、日、新、台这类支持地区。
+>
+> IP 质量：共享太脏的机房 IP 动不动弹人机验证，严重的还会连累账号风控。
+>
+> 晚高峰表现：白天测基本都快，晚上 8 点到 11 点不卡顿、不丢包才算稳。
+>
+> 设备和分流：确认能不能覆盖手机和电脑（iOS、Android、macOS、Windows），支不支持国内直连、海外走代理。
+>
+> 真实口碑：返佣高的服务商软文满天飞，买前顺手搜一下 品牌名 + 跑路 或 品牌名 + 断流。
+>
+> 四、买完怎么测？
+> 直接用免费开源的检测站 https://t.co/a2NTkQ3R3q，看下面几个东西：
+>
+> 1. IP 纯净度评分：看出口 IP 有没有进黑名单，是不是高危共享机房段。
+>
+> 2. AI 网络环境：测当前节点访问 Claude、ChatGPT、Gemini 的地区支持和风险状态。
+>
+> 3. 泄露与分流：查 WebRTC、DNS 有没有把本地真实 IP 漏出去，核对国内和海外分流是否生效。
+>
+> 4. 终端出口核对：写代码跑 Claude Code 这类终端工具，还能用站里的 /cli 命令确认终端和浏览器走的是不是同一个出口。
+>
+> 如果低于 50 分建议直接换一家，因为你的节点大概率是那种万人骑
+>
+> 收藏一下，下次自己换节点或者身边朋友再问，直接转这篇就行。
+
+**Reposted by** @Pluvio9yte · repost time unknown
+
+**Links** · <http://ipqc.cc> · <https://t.co/a2NTkQ3R3q，看下面几个东西：>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
