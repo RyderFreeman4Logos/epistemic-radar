@@ -163614,7 +163614,7 @@
 
 ## [@calebwatney · 2026-10-30T14:33:50+00:00](<https://x.com/i/status/2116176759993307579>)
 
-<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","links":["https://t.co/r9Vj9z8c06"],"media":[{"height":818,"id":"2116176311630647296","type":"photo","url":"https://pbs.twimg.com/media/HV4rJLjXUAAtHdr.png","width":1454}],"post_id":"2116176759993307579","post_url":"https://x.com/i/status/2116176759993307579","posted_at":"2026-10-30T14:33:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rSanti97","id":"2402225466","name":"Santi Ruiz"},"kind":"original","link_card":{"title":"How to Give Money + Should You Quit Your Job?","url":"https://t.co/dHjM10Is3L"},"links":["https://t.co/dHjM10Is3L","https://t.co/jjRNEPPCuH","https://www.statecraft.pub/p/how-to-give-money-should-you-quit"],"post_id":"2116161789641605377","post_url":"https://x.com/i/status/2116161789641605377","posted_at":"2026-10-30T13:34:21+00:00"},"quotes":"https://x.com/i/status/2116161789641605377","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"calebwatney","id":"467844200","name":"Caleb Watney"},"kind":"repost","links":["https://t.co/r9Vj9z8c06"],"media":[{"height":818,"id":"2116176311630647296","type":"photo","url":"https://pbs.twimg.com/media/HV4rJLjXUAAtHdr.png","width":1454}],"post_id":"2116176759993307579","post_url":"https://x.com/i/status/2116176759993307579","posted_at":"2026-10-30T14:33:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"rSanti97","id":"2402225466","name":"Santi Ruiz"},"kind":"original","link_card":{"title":"How to Give Money + Should You Quit Your Job?","url":"https://www.statecraft.pub/p/how-to-give-money-should-you-quit"},"links":["https://t.co/dHjM10Is3L","https://t.co/jjRNEPPCuH","https://www.statecraft.pub/p/how-to-give-money-should-you-quit"],"post_id":"2116161789641605377","post_url":"https://x.com/i/status/2116161789641605377","posted_at":"2026-10-30T13:34:21+00:00"},"quotes":"https://x.com/i/status/2116161789641605377","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > You should maybe quit your job to work on the most important problems https://t.co/r9Vj9z8c06
@@ -311793,7 +311793,7 @@
 
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
-<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":710,"id":"2133660344962965504","type":"photo","url":"https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z.jpg","width":1272}],"post_id":"2133660347018162522","post_url":"https://x.com/i/status/2133660347018162522","posted_at":"2026-12-17T20:27:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133660330526228907"},"reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Safety case based pacing is not enough!
@@ -311830,7 +311830,22 @@
 >
 > Here are some reasons:
 
-**Reply to** · <https://x.com/i/status/2133660347018162522> · link only
+**Reply to** · <https://x.com/i/status/2133660347018162522>
+
+##### [@saprmarks · 2026-12-17T20:27:22+00:00](<https://x.com/i/status/2133660347018162522>) · Reply context for [@saprmarks](<https://x.com/i/status/2133660359311712596>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> My post is about "input controls"—policies that place limits on the factors of production for AI progress like compute, human labor, or AI itself. Compute caps and "waiting periods" for AI R&amp;D are two common examples.
+>
+> Input controls aim to slow the pace of AI R&amp;D, ideally without slowing down safety and security work.
+
+**Reply to** · <https://x.com/i/status/2133660330526228907> · archived separately
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z?format=jpg&amp;name=orig>)
 
 ## [@RJDAIGOGO · 2026-12-18T17:36:08+00:00](<https://x.com/i/status/2133979639815287161>)
 
@@ -312035,7 +312050,7 @@
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
-<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","links":["https://t.co/GStyzPCN6Z"],"media":[{"height":1080,"id":"2134007946984267776","type":"photo","url":"https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg","width":1920}],"post_id":"2134008787128422738","post_url":"https://x.com/i/status/2134008787128422738","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1621,"id":"2134007813223727104","type":"photo","url":"https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd.png","width":1876}],"post_id":"2134008785069019508","post_url":"https://x.com/i/status/2134008785069019508","posted_at":"2026-12-18T19:31:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008783118696686"},"reply_to":"https://x.com/i/status/2134008785069019508"},"reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","links":["https://t.co/GStyzPCN6Z"],"media":[{"height":1080,"id":"2134007946984267776","type":"photo","url":"https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg","width":1920}],"post_id":"2134008787128422738","post_url":"https://x.com/i/status/2134008787128422738","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1621,"id":"2134007813223727104","type":"photo","url":"https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd.png","width":1876}],"post_id":"2134008785069019508","post_url":"https://x.com/i/status/2134008785069019508","posted_at":"2026-12-18T19:31:56+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"original","links":["https://t.co/PV4uvNA3so"],"media":[{"height":1080,"id":"2134007689583935488","type":"photo","url":"https://pbs.twimg.com/media/HZ2Er-2aQAAictM.jpg","width":1920}],"post_id":"2134008783118696686","post_url":"https://x.com/i/status/2134008783118696686","posted_at":"2026-12-18T19:31:56+00:00"},"reply_to":"https://x.com/i/status/2134008783118696686"},"reply_to":"https://x.com/i/status/2134008785069019508"},"reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
@@ -312098,13 +312113,28 @@
 <!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
 > 2: Contrary to popular conception, the population of well-prepared students has not significantly declined. Between 2019 and 2026, the median 11th grade math score in California decreased by only 0.06 standard deviations. The top tier has fully recovered. Students ready for UC classes are out there.
 
-**Reply to** · <https://x.com/i/status/2134008783118696686> · link only
+**Reply to** · <https://x.com/i/status/2134008783118696686>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd?format=png&amp;name=orig>)
+
+###### [@hoofnagle · 2026-12-18T19:31:56+00:00](<https://x.com/i/status/2134008783118696686>) · Reply context for [@hoofnagle](<https://x.com/i/status/2134008785069019508>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Why UC should reinstate the SAT in 6 slides&#32;
+>
+> 1: We have to choose well. At most UC campuses, the majority of applicants are rejected. Equity requires fair consideration of all UC applicants. https://t.co/PV4uvNA3so
+
+**Links** · <https://t.co/PV4uvNA3so>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2Er-2aQAAictM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2Er-2aQAAictM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2Er-2aQAAictM?format=jpg&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
 
@@ -312348,6 +312378,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2iGVbakAAfVR6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2iGVbakAAfVR6.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2iGVbakAAfVR6?format=png&amp;name=orig>)
+
+## [@dealignai · 2026-12-18T21:37:09+00:00](<https://x.com/i/status/2134040292915544457>)
+
+<!-- radar-post {"author":{"handle":"dealignai","id":"1749759735379939328","name":"dealign.ai"},"kind":"repost","links":["https://github.com/jjang-ai/janght-cuda","https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT1.4","https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT3.0","https://osaurus.ai/","https://t.co/1cPoHIWbxq","https://t.co/4lVntxUylh","https://t.co/6tUrgaUG5V","https://t.co/CVdmZjmkHd","https://t.co/ljHNHrc5RM","https://vmlx.net/"],"media":[{"height":1152,"id":"2134040289224634368","type":"photo","url":"https://pbs.twimg.com/media/HZ2iVh-bMAAsVia.jpg","width":2048}],"post_id":"2134040292915544457","post_url":"https://x.com/i/status/2134040292915544457","posted_at":"2026-12-18T21:37:09+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> My DeepSeek 1214 Uncensored for 1x and 2x dgx spark owners. Comparison against Mia-AI’s runtime.
+>
+> Really exciting big improvements on model capabilty are on the way, with even bigger improvements coming for @LyberAI CyberSeek version.
+>
+> 1x dgx spark (or 128gb macs): https://t.co/ljHNHrc5RM
+>
+> 2x dgx spark (or 256gb macs): https://t.co/CVdmZjmkHd
+>
+> DGX spark / rtx pro easy to use run “recipe” package: https://t.co/6tUrgaUG5V
+>
+> For Macs, the easiest way to run them is using https://t.co/1cPoHIWbxq or if you are looking for a pure server, you can use https://t.co/4lVntxUylh
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://github.com/jjang-ai/janght-cuda> · <https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT1.4> · <https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT3.0> · <https://osaurus.ai/> · <https://t.co/1cPoHIWbxq> · <https://t.co/4lVntxUylh> · <https://t.co/6tUrgaUG5V> · <https://t.co/CVdmZjmkHd> · <https://t.co/ljHNHrc5RM> · <https://vmlx.net/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia?format=jpg&amp;name=orig>)
 
 ## [@berber_jin1 · 2026-12-18T21:41:47+00:00](<https://x.com/i/status/2134041459494171132>)
 
