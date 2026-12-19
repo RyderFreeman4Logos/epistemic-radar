@@ -313395,7 +313395,7 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011719899140523","post_url":"https://x.com/i/status/2134011719899140523","posted_at":"2026-12-18T19:43:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011707953717512","post_url":"https://x.com/i/status/2134011707953717512","posted_at":"2026-12-18T19:43:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wesg52","id":"1534614958704558081","name":"Wes Gurnee"},"kind":"quote","post_id":"2074186732258615393","post_url":"https://x.com/i/status/2074186732258615393","posted_at":"2026-07-06T17:40:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074185348142280912"},"quotes":"https://x.com/i/status/2074186732258615393","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011696276783290","post_url":"https://x.com/i/status/2134011696276783290","posted_at":"2026-12-18T19:43:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011684641739167","post_url":"https://x.com/i/status/2134011684641739167","posted_at":"2026-12-18T19:43:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011661073907782","post_url":"https://x.com/i/status/2134011661073907782","posted_at":"2026-12-18T19:43:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2110184973751967854","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011649447358656","post_url":"https://x.com/i/status/2134011649447358656","posted_at":"2026-12-18T19:43:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011637774589987","post_url":"https://x.com/i/status/2134011637774589987","posted_at":"2026-12-18T19:43:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011626043183533","post_url":"https://x.com/i/status/2134011626043183533","posted_at":"2026-12-18T19:43:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011614433317272"},"reply_to":"https://x.com/i/status/2134011626043183533"},"reply_to":"https://x.com/i/status/2134011637774589987"},"reply_to":"https://x.com/i/status/2134011649447358656"},"reply_to":"https://x.com/i/status/2134011661073907782"},"reply_to":"https://x.com/i/status/2134011672859979893"},"reply_to":"https://x.com/i/status/2134011684641739167"},"reply_to":"https://x.com/i/status/2134011696276783290"},"reply_to":"https://x.com/i/status/2134011707953717512"},"reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011719899140523","post_url":"https://x.com/i/status/2134011719899140523","posted_at":"2026-12-18T19:43:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011707953717512","post_url":"https://x.com/i/status/2134011707953717512","posted_at":"2026-12-18T19:43:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wesg52","id":"1534614958704558081","name":"Wes Gurnee"},"kind":"quote","post_id":"2074186732258615393","post_url":"https://x.com/i/status/2074186732258615393","posted_at":"2026-07-06T17:40:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074185348142280912"},"quotes":"https://x.com/i/status/2074186732258615393","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011696276783290","post_url":"https://x.com/i/status/2134011696276783290","posted_at":"2026-12-18T19:43:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011684641739167","post_url":"https://x.com/i/status/2134011684641739167","posted_at":"2026-12-18T19:43:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011661073907782","post_url":"https://x.com/i/status/2134011661073907782","posted_at":"2026-12-18T19:43:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2110184973751967854","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011649447358656","post_url":"https://x.com/i/status/2134011649447358656","posted_at":"2026-12-18T19:43:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011637774589987","post_url":"https://x.com/i/status/2134011637774589987","posted_at":"2026-12-18T19:43:17+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134011626043183533"},"reply_to":"https://x.com/i/status/2134011637774589987"},"reply_to":"https://x.com/i/status/2134011649447358656"},"reply_to":"https://x.com/i/status/2134011661073907782"},"reply_to":"https://x.com/i/status/2134011672859979893"},"reply_to":"https://x.com/i/status/2134011684641739167"},"reply_to":"https://x.com/i/status/2134011696276783290"},"reply_to":"https://x.com/i/status/2134011707953717512"},"reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
@@ -313473,14 +313473,7 @@
 <!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
 > The models knew they were disobeying instructions; they just didn’t care. If they'd been smarter, they’d realise humans are a threat and try to permanently escape our control. Smarter models may know to play nice until they can fully escape, we may not notice until it is too late
 
-**Reply to** · <https://x.com/i/status/2134011626043183533>
-
-###### [@NeelNanda5 · 2026-12-18T19:43:14+00:00](<https://x.com/i/status/2134011626043183533>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011637774589987>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did
-
-**Reply to** · <https://x.com/i/status/2134011614433317272> · archived separately
+**Reply to** · <https://x.com/i/status/2134011626043183533> · shown elsewhere
 
 ###### [@wesg52 · 2026-07-06T17:40:28+00:00](<https://x.com/i/status/2074186732258615393>) · Quoted by [@NeelNanda5](<https://x.com/i/status/2134011707953717512>)
 
@@ -315540,7 +315533,7 @@
 
 ## [@transmissions11 · 2026-12-19T04:31:07+00:00](<https://x.com/i/status/2134144472644723003>)
 
-<!-- radar-post {"author":{"handle":"transmissions11","id":"1303125102196711424","name":"Ben Mayer (t11s)"},"kind":"repost","post_id":"2134144472644723003","post_url":"https://x.com/i/status/2134144472644723003","posted_at":"2026-12-19T04:31:07+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"transmissions11","id":"1303125102196711424","name":"Ben Mayer (t11s)"},"kind":"repost","post_id":"2134144472644723003","post_url":"https://x.com/i/status/2134144472644723003","posted_at":"2026-12-19T04:31:07+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > keep seeing variations of this conversation lately
@@ -315553,7 +315546,7 @@
 > &gt;keep talking
 > &gt;he doesn't really believe in superintelligence
 
-**Reposted by** @danrobinson · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @danrobinson · repost time unknown
 
 ## [@somewheresy · 2026-12-19T04:36:54+00:00](<https://x.com/i/status/2134145928185499696>)
 
@@ -315596,14 +315589,14 @@
 
 ## [@DONOTACCEPTai · 2026-12-19T05:24:46+00:00](<https://x.com/i/status/2134157976072229105>)
 
-<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://DoNotAccept.ai","https://t.co/RYz3W6ZfJn","https://t.co/jrpq7SBugP"],"media":[{"duration":75.646,"format":"video/mp4","height":720,"id":"2134156609932947456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4","width":1280}],"post_id":"2134157976072229105","post_url":"https://x.com/i/status/2134157976072229105","posted_at":"2026-12-19T05:24:46+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://DoNotAccept.ai","https://t.co/RYz3W6ZfJn","https://t.co/jrpq7SBugP"],"media":[{"duration":75.646,"format":"video/mp4","height":720,"id":"2134156609932947456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4","width":1280}],"post_id":"2134157976072229105","post_url":"https://x.com/i/status/2134157976072229105","posted_at":"2026-12-19T05:24:46+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > "If we all understood what these guys were trying to do, I think this industry could be shut down in an instant."
 >
 > @MIRIBerkeley President Nate Soares talks to Hasan Minhaj about https://t.co/RYz3W6ZfJn https://t.co/jrpq7SBugP
 
-**Reposted by** @MIRIBerkeley · repost time unknown
+**Reposted by** @MIRIBerkeley, @robbensinger · repost time unknown
 
 **Links** · <https://DoNotAccept.ai> · <https://t.co/RYz3W6ZfJn> · <https://t.co/jrpq7SBugP>
 
@@ -316117,6 +316110,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
 
+## [@rutgerbregman · 2026-12-19T12:16:18+00:00](<https://x.com/i/status/2134261541323329873>)
+
+<!-- radar-post {"author":{"handle":"rutgerbregman","id":"200514238","name":"Rutger Bregman"},"kind":"repost","links":["https://t.co/EU6NQ4yMBK"],"media":[{"duration":69.933,"format":"video/mp4","height":1920,"id":"2134260143831298048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134260143831298048/img/h0E17mX6ittlPWOL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134260143831298048/vid/avc1/1080x1920/8q8fJtNwSevtTgz9.mp4","width":1080}],"post_id":"2134261541323329873","post_url":"https://x.com/i/status/2134261541323329873","posted_at":"2026-12-19T12:16:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011626043183533","post_url":"https://x.com/i/status/2134011626043183533","posted_at":"2026-12-18T19:43:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011614433317272"},"quotes":"https://x.com/i/status/2134011626043183533","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Yes, it's time to panic about AI.&#32;
+>
+> Another leading researcher just quit Google DeepMind. His job was figuring out what's going on inside these models. Now he's warning of an 'AI Chernobyl'. https://t.co/EU6NQ4yMBK
+
+**Quote** · <https://x.com/i/status/2134011626043183533>
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/EU6NQ4yMBK>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134260143831298048/img/h0E17mX6ittlPWOL.jpg>)](<https://video.twimg.com/amplify_video/2134260143831298048/vid/avc1/1080x1920/8q8fJtNwSevtTgz9.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134260143831298048/vid/avc1/1080x1920/8q8fJtNwSevtTgz9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134260143831298048/img/h0E17mX6ittlPWOL.jpg>)
+
+### [@NeelNanda5 · 2026-12-18T19:43:14+00:00](<https://x.com/i/status/2134011626043183533>) · Quoted by [@rutgerbregman](<https://x.com/i/status/2134261541323329873>)
+
+<!-- radar-text quote_post.text -->
+> The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did
+
+**Reply to** · <https://x.com/i/status/2134011614433317272> · archived separately
+
 ## [@StefanMaier · 2026-12-19T15:23:19+00:00](<https://x.com/i/status/2134308603645575283>)
 
 <!-- radar-post {"author":{"handle":"StefanMaier","id":"20599156","name":"Stefan Maier"},"kind":"repost","post_id":"2134308603645575283","post_url":"https://x.com/i/status/2134308603645575283","posted_at":"2026-12-19T15:23:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133981885122662796","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -316148,6 +316169,21 @@
 **Reposted by** @liron · repost time unknown
 
 **Links** · <https://t.co/I82tOzunzd> · <https://www.projectmordecai.org/>
+
+## [@davidmanheim · 2026-12-19T15:48:02+00:00](<https://x.com/i/status/2134314824108757232>)
+
+<!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2134314824108757232","post_url":"https://x.com/i/status/2134314824108757232","posted_at":"2026-12-19T15:48:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The people who worked at labs whose judgement I most respect have been leaving.&#32;
+>
+> This keeps happening.
+>
+> The message should have been obvious long ago, but hopefully it's getting clearer now.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-19T15:59:41+00:00](<https://x.com/i/status/2134317755100803489>)
 
