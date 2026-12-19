@@ -312617,10 +312617,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
+
+**Reply to** · <https://x.com/i/status/2134011731576082642> · link only
 
 **Reposted by** @robbensinger · repost time unknown
 
@@ -312899,6 +312901,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia?format=jpg&amp;name=orig>)
 
+## [@michaeljswalker · 2026-12-18T21:40:05+00:00](<https://x.com/i/status/2134041032299872423>)
+
+<!-- radar-post {"author":{"handle":"michaeljswalker","id":"2721106954","name":"Michael Walker"},"kind":"repost","post_id":"2134041032299872423","post_url":"https://x.com/i/status/2134041032299872423","posted_at":"2026-12-18T21:40:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I don’t know how anyone can read a thread like this and still think AI x-risk concerns are just the product of deception and/or delusion. It’s the people building AI - not their bosses - who are most consistently sounding the alarm. We should listen!
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@dgrobinson · 2026-12-18T21:41:21+00:00](<https://x.com/i/status/2134041353504080107>)
 
 <!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","post_id":"2134041353504080107","post_url":"https://x.com/i/status/2134041353504080107","posted_at":"2026-12-18T21:41:21+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134041351062741154","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -312925,14 +312938,14 @@
 
 ## [@janleike · 2026-12-18T21:48:25+00:00](<https://x.com/i/status/2134043129854714321>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > This is a more and more common sentiment among my colleagues on alignment and safety research
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @KelseyTuoc, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @TheZvi, @EthanJPerez · repost time unknown
 
 ## [@zhijianliu · 2026-12-18T22:18:47+00:00](<https://x.com/i/status/2134050771385937970>)
 
@@ -313024,12 +313037,12 @@
 
 ## [@HumanHarlan · 2026-12-18T23:41:00+00:00](<https://x.com/i/status/2134071462889988307>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/1ow1eskHi1"],"media":[{"duration":118.5,"format":"video/mp4","height":720,"id":"2134070253718261760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4","width":720}],"post_id":"2134071462889988307","post_url":"https://x.com/i/status/2134071462889988307","posted_at":"2026-12-18T23:41:00+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/1ow1eskHi1"],"media":[{"duration":118.5,"format":"video/mp4","height":720,"id":"2134070253718261760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4","width":720}],"post_id":"2134071462889988307","post_url":"https://x.com/i/status/2134071462889988307","posted_at":"2026-12-18T23:41:00+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > .@So8res: "And so this is the danger; that we don't know how to hit the narrow target for one of these utopias that people like to imagine." https://t.co/1ow1eskHi1
 
-**Reposted by** @MIRIBerkeley · repost time unknown
+**Reposted by** @MIRIBerkeley, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/1ow1eskHi1>
 
@@ -313119,6 +313132,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=orig>)
+
+## [@wirelessben · 2026-12-19T02:00:32+00:00](<https://x.com/i/status/2134106579091742922>)
+
+<!-- radar-post {"author":{"handle":"wirelessben","id":"46970328","name":"The Wonder Ears ✍️"},"kind":"repost","post_id":"2134106579091742922","post_url":"https://x.com/i/status/2134106579091742922","posted_at":"2026-12-19T02:00:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100806165173289441","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Excellent refutation of ESR, two months before Claude/Alpöge solved the Mt  Everest of mathematics.
+
+**Quote** · <https://x.com/i/status/2100806165173289441> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
