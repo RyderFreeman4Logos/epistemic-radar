@@ -313773,7 +313773,7 @@
 
 ## [@NeelNanda5 · 2026-12-19T00:33:47+00:00](<https://x.com/i/status/2134084744745017442>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134065257505014016","post_url":"https://x.com/i/status/2134065257505014016","posted_at":"2026-12-18T23:16:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134026542175109567"},"reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134065257505014016","post_url":"https://x.com/i/status/2134065257505014016","posted_at":"2026-12-18T23:16:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134026542175109567","post_url":"https://x.com/i/status/2134026542175109567","posted_at":"2026-12-18T20:42:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011578966216936"},"reply_to":"https://x.com/i/status/2134026542175109567"},"reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Nah, this is a common claim, but after spending a long time chatting with METR people I'm confident they are independent, and are totally fine annoying Anthropic if that's what it takes to accurately inform the public
@@ -313796,7 +313796,14 @@
 <!-- radar-text reply_post.reply_post.text -->
 > @jbro_1776 I am not joining Anthropic. I'm joining METR, a non-profit, at a significant pay cut, because the work is important
 
-**Reply to** · <https://x.com/i/status/2134026542175109567> · link only
+**Reply to** · <https://x.com/i/status/2134026542175109567>
+
+##### [@jbro_1776 · 2026-12-18T20:42:30+00:00](<https://x.com/i/status/2134026542175109567>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134065257505014016>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @NeelNanda5 when do you start at anthropic?
+
+**Reply to** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 ## [@wikiwayne · 2026-12-19T00:45:39+00:00](<https://x.com/i/status/2134087733924487563>)
 
