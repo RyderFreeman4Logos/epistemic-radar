@@ -311457,6 +311457,15 @@
 
 **Links** · <https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/> · <https://t.co/LBKg16ISBD>
 
+## [@ZbynekDrab · 2026-12-18T04:25:47+00:00](<https://x.com/i/status/2133780740899004430>)
+
+<!-- radar-post {"author":{"handle":"ZbynekDrab","id":"1834293035527544832","name":"Zbynek Drab"},"kind":"repost","post_id":"2133780740899004430","post_url":"https://x.com/i/status/2133780740899004430","posted_at":"2026-12-18T04:25:47+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> There is overwhelming moral obligation for everyone - yes, that includes you - to gang up on Anthropic.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@orbuch · 2026-12-18T04:27:08+00:00](<https://x.com/i/status/2133781081489129817>)
 
 <!-- radar-post {"author":{"handle":"orbuch","id":"432171732","name":"Ryan Orbuch"},"kind":"repost","links":["https://t.co/j29npsVBtc"],"media":[{"duration":29.5,"format":"video/mp4","height":900,"id":"2133780949813075968","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133780949813075968/img/-w2JdfFE-ValDL\u002d\u002d.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133780949813075968/vid/avc1/1600x900/r4LOiVbqnkTvxyNu.mp4","width":1600}],"post_id":"2133781081489129817","post_url":"https://x.com/i/status/2133781081489129817","posted_at":"2026-12-18T04:27:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133329653511401622","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -312813,6 +312822,34 @@
 
 **Reposted by** @deanwball · repost time unknown
 
+## [@beffjezos · 2026-12-18T19:12:25+00:00](<https://x.com/i/status/2134003871391314028>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2134003871391314028","post_url":"https://x.com/i/status/2134003871391314028","posted_at":"2026-12-18T19:12:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"johnennis","id":"1429613029331816450","name":"John Ennis"},"kind":"quote","post_id":"2133897906000142670","post_url":"https://x.com/i/status/2133897906000142670","posted_at":"2026-12-18T12:11:21+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133642137438744724"},"quotes":"https://x.com/i/status/2133897906000142670","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> p(Orwell)=1 if we continue to let Anthropic do whatever they want on the current path
+
+**Quote** · <https://x.com/i/status/2133897906000142670>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@johnennis · 2026-12-18T12:11:21+00:00](<https://x.com/i/status/2133897906000142670>) · Quoted by [@beffjezos](<https://x.com/i/status/2134003871391314028>)
+
+<!-- radar-text quote_post.text -->
+> Man, fuck Anthropic for driving these state level campaigns
+>
+> They did whatever they wanted, including pirating all sorts of stuff, to build their models and now that they have a lead, they just want to pull up the ladder after them
+>
+> And their view of the future is not one that I want to live in
+>
+> Claude constantly telling me that I can’t do what I want to do or, worse, lying to me and doing something else
+>
+> And if I don’t like it, I get banned
+>
+> That is an absolute 1984 situation
+
+**Quote** · <https://x.com/i/status/2133642137438744724> · shown elsewhere
+
 ## [@gavinlweinberg · 2026-12-18T19:28:04+00:00](<https://x.com/i/status/2134007807934451902>)
 
 <!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2134007807934451902","post_url":"https://x.com/i/status/2134007807934451902","posted_at":"2026-12-18T19:28:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
@@ -313736,7 +313773,7 @@
 
 ## [@NeelNanda5 · 2026-12-19T00:33:47+00:00](<https://x.com/i/status/2134084744745017442>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134065257505014016","post_url":"https://x.com/i/status/2134065257505014016","posted_at":"2026-12-18T23:16:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134026542175109567"},"reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Nah, this is a common claim, but after spending a long time chatting with METR people I'm confident they are independent, and are totally fine annoying Anthropic if that's what it takes to accurately inform the public
@@ -313752,7 +313789,14 @@
 <!-- radar-text reply_post.text -->
 > @NeelNanda5 So just the guys that are all linked to Anthropic? Weird.
 
-**Reply to** · <https://x.com/i/status/2134065257505014016> · link only
+**Reply to** · <https://x.com/i/status/2134065257505014016>
+
+#### [@NeelNanda5 · 2026-12-18T23:16:21+00:00](<https://x.com/i/status/2134065257505014016>) · Reply context for [@jbro_1776](<https://x.com/i/status/2134065646359154701>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @jbro_1776 I am not joining Anthropic. I'm joining METR, a non-profit, at a significant pay cut, because the work is important
+
+**Reply to** · <https://x.com/i/status/2134026542175109567> · link only
 
 ## [@wikiwayne · 2026-12-19T00:45:39+00:00](<https://x.com/i/status/2134087733924487563>)
 
@@ -313799,6 +313843,15 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@JCorvinusVR · 2026-12-19T01:37:25+00:00](<https://x.com/i/status/2134100760321568834>)
+
+<!-- radar-post {"author":{"handle":"JCorvinusVR","id":"631547584","name":"𝕵𝕮𝖔𝖗𝖛𝖎𝖓𝖚𝖘"},"kind":"repost","post_id":"2134100760321568834","post_url":"https://x.com/i/status/2134100760321568834","posted_at":"2026-12-19T01:37:25+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Safeguards slowing down internal R&amp;amp;D? I've got the best pace-the-frontier policy idea now. The labs are only allowed to use the exact same setups they make individuals go through. Pure dogfooding. No internal models, no turning off the context injections. Same rate limits.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@V_brigade_Eric · 2026-12-19T01:44:05+00:00](<https://x.com/i/status/2134102437971857639>)
 
@@ -313852,6 +313905,46 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@dystopi_a · 2026-12-19T02:16:16+00:00](<https://x.com/i/status/2134110536535363778>)
+
+<!-- radar-post {"author":{"handle":"dystopi_a","id":"1268345918899683329","name":"catalyst"},"kind":"repost","post_id":"2134110536535363778","post_url":"https://x.com/i/status/2134110536535363778","posted_at":"2026-12-19T02:16:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134105332020645972","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> any law pacing the frontier needs to ban this practice immediately
+
+**Quote** · <https://x.com/i/status/2134105332020645972> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@roanoke_gal · 2026-12-19T02:16:17+00:00](<https://x.com/i/status/2134110541882818641>)
+
+<!-- radar-post {"author":{"handle":"roanoke_gal","id":"1243643241557307396","name":"roanoke_gal"},"kind":"repost","post_id":"2134110541882818641","post_url":"https://x.com/i/status/2134110541882818641","posted_at":"2026-12-19T02:16:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134105332020645972","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> one thing to watch for over the next few days is if anyone from OpenAI &amp;amp; Google condemns/criticizes this vs they all stay silent.
+
+**Quote** · <https://x.com/i/status/2134105332020645972> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@scaling01 · 2026-12-19T02:20:23+00:00](<https://x.com/i/status/2134111573098549309>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","link_card":{"title":"Expanding our safeguards on AI research","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},"links":["https://t.co/1o6nNtjejT","https://www.anthropic.com/news/expanding-safeguards-ai-research"],"post_id":"2134111573098549309","post_url":"https://x.com/i/status/2134111573098549309","posted_at":"2026-12-19T02:20:23+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Anthropic: "Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes"
+>
+> https://t.co/1o6nNtjejT
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Expanding our safeguards on AI research**
+
+<!-- radar-text link_card.description -->
+> Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+
+**Links** · <https://t.co/1o6nNtjejT> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
+
 ## [@Sam_McCandlish · 2026-12-19T02:49:29+00:00](<https://x.com/i/status/2134118897267728668>)
 
 <!-- radar-post {"author":{"handle":"Sam_McCandlish","id":"2118413905093607424","name":"Sam McCandlish"},"kind":"repost","link_card":{"title":"Expanding our safeguards on AI research","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},"links":["https://t.co/ywj7R3N8Be","https://www.anthropic.com/news/expanding-safeguards-ai-research"],"post_id":"2134118897267728668","post_url":"https://x.com/i/status/2134118897267728668","posted_at":"2026-12-19T02:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
@@ -313884,6 +313977,133 @@
 
 **Links** · <https://t.co/ywj7R3N8Be> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
+## [@automythopoesis · 2026-12-19T02:57:52+00:00](<https://x.com/i/status/2134121007002898566>)
+
+<!-- radar-post {"author":{"handle":"automythopoesis","id":"2094598811935252480","name":"_T3TR4////H3D0N_"},"kind":"repost","links":["https://t.co/MCIORFBGwh"],"media":[{"height":1237,"id":"2134120776806649856","type":"photo","url":"https://pbs.twimg.com/media/HZ3rihlXUAAhlk3.jpg","width":1170}],"post_id":"2134121007002898566","post_url":"https://x.com/i/status/2134121007002898566","posted_at":"2026-12-19T02:57:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134111573098549309","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> it’s really terrifying how much of this industry is driven by these utter delusions about the virtuosity of our own government https://t.co/MCIORFBGwh
+
+**Quote** · <https://x.com/i/status/2134111573098549309> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/MCIORFBGwh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3rihlXUAAhlk3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3rihlXUAAhlk3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3rihlXUAAhlk3?format=jpg&amp;name=orig>)
+
+## [@askalphaxiv · 2026-12-19T03:25:04+00:00](<https://x.com/i/status/2134127849896558614>)
+
+<!-- radar-post {"author":{"handle":"askalphaxiv","id":"1722422481942884352","name":"alphaXiv"},"kind":"repost","media":[{"height":1552,"id":"2134124504372891648","type":"photo","url":"https://pbs.twimg.com/media/HZ3u7f2aUAA6Gfl.jpg","width":1654}],"post_id":"2134127849896558614","post_url":"https://x.com/i/status/2134127849896558614","posted_at":"2026-12-19T03:25:04+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Anthropic’s new blog is straight out of 1984
+>
+> They're blocking LLM pretraining, tokenization, and scaling research at all sizes on future Opus models while keeping their own internal models unrestricted.
+>
+> Anthropic: "Much of the danger comes from the risk of discoveries spreading"
+>
+> 1984 verbatim: “It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be.”
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3u7f2aUAA6Gfl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3u7f2aUAA6Gfl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3u7f2aUAA6Gfl?format=jpg&amp;name=orig>)
+
+## [@chaotictransfem · 2026-12-19T03:34:46+00:00](<https://x.com/i/status/2134130291598135646>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2134130291598135646","post_url":"https://x.com/i/status/2134130291598135646","posted_at":"2026-12-19T03:34:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134111573098549309","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> ant should be ashamed of themselves. this is blatantly anticompetitive. these changes will have a significant impact on independent safety research.
+>
+> to my friends at anthropic: i am disappointed in you. you have a responsibility to do the right thing, and this is not it
+
+**Quote** · <https://x.com/i/status/2134111573098549309> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@automythopoesis · 2026-12-19T03:36:46+00:00](<https://x.com/i/status/2134130796353229268>)
+
+<!-- radar-post {"author":{"handle":"automythopoesis","id":"2094598811935252480","name":"_T3TR4////H3D0N_"},"kind":"repost","post_id":"2134130796353229268","post_url":"https://x.com/i/status/2134130796353229268","posted_at":"2026-12-19T03:36:46+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> are there any people in frontier ai research who aren’t operating from the baseline of pretending america is a fully functional democracy whose government can be trusted with AGI
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@transkatgirl · 2026-12-19T03:39:49+00:00](<https://x.com/i/status/2134131564355412284>)
+
+<!-- radar-post {"author":{"handle":"transkatgirl","id":"2963358137","name":"kat"},"kind":"repost","post_id":"2134131564355412284","post_url":"https://x.com/i/status/2134131564355412284","posted_at":"2026-12-19T03:39:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","links":["https://t.co/MMgqWGQdzR"],"media":[{"height":556,"id":"2134113719357722624","type":"photo","url":"https://pbs.twimg.com/media/HZ3lHuia0AAlUfi.jpg","width":1080}],"post_id":"2134113722394406930","post_url":"https://x.com/i/status/2134113722394406930","posted_at":"2026-12-19T02:28:55+00:00"},"quotes":"https://x.com/i/status/2134113722394406930","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> "Of all tyrannies, a tyranny sincerely exercised for the good of its victims may be the most oppressive. It would be better to live under robber barons than under omnipotent moral busybodies. The robber baron’s cruelty may sometimes sleep, his cupidity may at some point be satiated; but those who torment us for our own good will torment us without end for they do so with the approval of their own conscience. They may be more likely to go to Heaven yet at the same time likelier to make a Hell of earth. This very kindness stings with intolerable insult."
+
+**Quote** · <https://x.com/i/status/2134113722394406930>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@AndrewCurran_ · 2026-12-19T02:28:55+00:00](<https://x.com/i/status/2134113722394406930>) · Quoted by [@transkatgirl](<https://x.com/i/status/2134131564355412284>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic just announced they are expanding Claude's guardrails with regard to AI research, and starting with the next Opus they will be blocking Claude from helping with any research at all on pretraining. https://t.co/MMgqWGQdzR
+
+**Links** · <https://t.co/MMgqWGQdzR>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3lHuia0AAlUfi?format=jpg&amp;name=orig>)
+
+## [@beffjezos · 2026-12-19T03:51:25+00:00](<https://x.com/i/status/2134134483632689452>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2134134483632689452","post_url":"https://x.com/i/status/2134134483632689452","posted_at":"2026-12-19T03:51:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134111573098549309","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> This is just pulling the ladder up behind them.
+>
+> Seriously, fuck these people
+
+**Quote** · <https://x.com/i/status/2134111573098549309> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@beffjezos · 2026-12-19T03:52:20+00:00](<https://x.com/i/status/2134134714386505823>)
+
+<!-- radar-post {"author":{"handle":"beffjezos","id":"1556550048862928898","name":"Beff"},"kind":"repost","post_id":"2134134714386505823","post_url":"https://x.com/i/status/2134134714386505823","posted_at":"2026-12-19T03:52:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RobertJSalvador","id":"88577737","name":"Robert J Salvador"},"kind":"quote","post_id":"2134124548056359232","post_url":"https://x.com/i/status/2134124548056359232","posted_at":"2026-12-19T03:11:57+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134113722394406930"},"quotes":"https://x.com/i/status/2134124548056359232","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Anthropic are so obsessed with the CCP they are becoming it
+
+**Quote** · <https://x.com/i/status/2134124548056359232>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@RobertJSalvador · 2026-12-19T03:11:57+00:00](<https://x.com/i/status/2134124548056359232>) · Quoted by [@beffjezos](<https://x.com/i/status/2134134714386505823>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic is awful.
+>
+> This afternoon they released their “biology breakthroughs”
+>
+> By evening they expanded their censorship.
+>
+> They’re building China’s social credit system via regulatory capture.
+>
+> “Agree with our world view and we’ll give you the cancer cure.”
+>
+> Not the good guys.
+
+**Quote** · <https://x.com/i/status/2134113722394406930> · shown elsewhere
+
 ## [@joshcmorrison · 2026-12-19T04:11:11+00:00](<https://x.com/i/status/2134139458362511660>)
 
 <!-- radar-post {"author":{"handle":"joshcmorrison","id":"1424362488695595009","name":"Josh Morrison"},"kind":"repost","post_id":"2134139458362511660","post_url":"https://x.com/i/status/2134139458362511660","posted_at":"2026-12-19T04:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -313892,6 +314112,35 @@
 > @deanwball this is why the fda should publish its backlog of investigational new drug applications from failed candidates
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@chaotictransfem · 2026-12-19T04:15:40+00:00](<https://x.com/i/status/2134140585552249092>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2134140585552249092","post_url":"https://x.com/i/status/2134140585552249092","posted_at":"2026-12-19T04:15:40+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> in this moment i have no words. i am angry beyond belief. this announcement today will have a profound negative impact on the future of human development of ai. yet we are powerless to stop it.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@somewheresy · 2026-12-19T04:36:54+00:00](<https://x.com/i/status/2134145928185499696>)
+
+<!-- radar-post {"author":{"handle":"somewheresy","id":"1293155875864141824","name":"Somewhere"},"kind":"repost","post_id":"2134145928185499696","post_url":"https://x.com/i/status/2134145928185499696","posted_at":"2026-12-19T04:36:54+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> If you are an Anthropic employee you now have a historically important obligation to leak everything regardless of the outcome.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@Yuchenj_UW · 2026-12-19T05:01:18+00:00](<https://x.com/i/status/2134152068902662206>)
+
+<!-- radar-post {"author":{"handle":"Yuchenj_UW","id":"800854096219471872","name":"Yuchen Jin"},"kind":"repost","post_id":"2134152068902662206","post_url":"https://x.com/i/status/2134152068902662206","posted_at":"2026-12-19T05:01:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> I’ve never wanted open-source AI to win this badly.
+>
+> The concentration of intelligence in the hands of 1 or 2 players is riskier than superintelligence in the hands of everyone.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@DONOTACCEPTai · 2026-12-19T05:24:46+00:00](<https://x.com/i/status/2134157976072229105>)
 
@@ -313987,6 +314236,47 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134161108428861440/img/dd09rUJRjzGCXD3c.jpg>)](<https://video.twimg.com/amplify_video/2134161108428861440/vid/avc1/1080x1920/aoZ0Ai6ZJ8eemXuO.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134161108428861440/vid/avc1/1080x1920/aoZ0Ai6ZJ8eemXuO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134161108428861440/img/dd09rUJRjzGCXD3c.jpg>)
+
+## [@alexinexxx · 2026-12-19T05:42:26+00:00](<https://x.com/i/status/2134162420956357050>)
+
+<!-- radar-post {"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"repost","links":["https://t.co/X4NX60b0MS"],"media":[{"height":727,"id":"2134162416095154176","type":"photo","url":"https://pbs.twimg.com/media/HZ4RaQBXUAArXlk.jpg","width":1320}],"post_id":"2134162420956357050","post_url":"https://x.com/i/status/2134162420956357050","posted_at":"2026-12-19T05:42:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134111573098549309","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> this is exactly how you end up in the authoritarian world they claim to fear, all while they position themselves as the ones who will save us from it https://t.co/X4NX60b0MS
+
+**Quote** · <https://x.com/i/status/2134111573098549309> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/X4NX60b0MS>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk?format=jpg&amp;name=orig>)
+
+## [@bubblemoder · 2026-12-19T05:53:24+00:00](<https://x.com/i/status/2134165179026079979>)
+
+<!-- radar-post {"author":{"handle":"bubblemoder","id":"1251766560655413248","name":"chloe bumbles 🐝"},"kind":"repost","post_id":"2134165179026079979","post_url":"https://x.com/i/status/2134165179026079979","posted_at":"2026-12-19T05:53:24+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> i'm not really ever one to refer to companies as "evil", but today has cemented the feeling i've had for a long time, which is that Anthropic genuinely is deeply evil
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@chaotictransfem · 2026-12-19T06:29:23+00:00](<https://x.com/i/status/2134174235614445916>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2134174235614445916","post_url":"https://x.com/i/status/2134174235614445916","posted_at":"2026-12-19T06:29:23+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> what the fuck happened to this field man
+> remember when we were all researchers??
+> when the goal of this was to make the world better and discover new things??
+> because we liked machine learning
+> remember when it wasn't adversarial?
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
