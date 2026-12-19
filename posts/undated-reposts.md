@@ -316117,6 +316117,20 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
 
+## [@StefanMaier · 2026-12-19T15:23:19+00:00](<https://x.com/i/status/2134308603645575283>)
+
+<!-- radar-post {"author":{"handle":"StefanMaier","id":"20599156","name":"Stefan Maier"},"kind":"repost","post_id":"2134308603645575283","post_url":"https://x.com/i/status/2134308603645575283","posted_at":"2026-12-19T15:23:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133981885122662796","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> The German engineering super power seems to be back!
+> Happy that more about AI / local LLMs happens in EU / Germany right now!
+>
+> Now a bit less regulation and it could work out...
+
+**Quote** · <https://x.com/i/status/2133981885122662796> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@OptiMiserJoe · 2026-12-19T15:42:05+00:00](<https://x.com/i/status/2134313325185905076>)
 
 <!-- radar-post {"author":{"handle":"OptiMiserJoe","id":"1795527966966882304","name":"SubatomicArticles"},"kind":"repost","links":["https://t.co/I82tOzunzd","https://www.projectmordecai.org/"],"post_id":"2134313325185905076","post_url":"https://x.com/i/status/2134313325185905076","posted_at":"2026-12-19T15:42:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133822698040246749","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
@@ -316156,6 +316170,19 @@
 > AI safety, alignment and interpretability are genuinely important, and we should be investing heavily in them. But equating the current state of AI development to a Chernobyl moment, wrapped in existential alarmism, feels like a massive exaggeration. We need serious scientific scrutiny, not fearmongering.
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+## [@cyb3rops · 2026-12-19T16:12:45+00:00](<https://x.com/i/status/2134321043904799041>)
+
+<!-- radar-post {"author":{"handle":"cyb3rops","id":"1538299243","name":"Florian Roth ⚡️"},"kind":"repost","post_id":"2134321043904799041","post_url":"https://x.com/i/status/2134321043904799041","posted_at":"2026-12-19T16:12:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133981885122662796","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> China apparently needed a small army of Bond girls with LinkedIn Premium to secure NVIDIA GPUs somewhere in Asia.
+>
+> Meanwhile, the French built a better model and we Germans got it running on what looks like a gold-plated FRITZ!Box.
+
+**Quote** · <https://x.com/i/status/2133981885122662796> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
