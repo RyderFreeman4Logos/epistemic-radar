@@ -313587,6 +313587,17 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@unifiedenergy11 · 2026-12-18T21:36:13+00:00](<https://x.com/i/status/2134040059267711349>)
+
+<!-- radar-post {"author":{"handle":"unifiedenergy11","id":"1969887831620308992","name":"James Jackson"},"kind":"repost","post_id":"2134040059267711349","post_url":"https://x.com/i/status/2134040059267711349","posted_at":"2026-12-18T21:36:13+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> We just connected three completely different frozen AI models (a 55.5B Qwen4 MoE, a 1.5B Qwen2.5, and a 130M zero-attention Mamba) across shared frozen math organs and a sandboxed Python VM, and let them teach each other with zero human labels.Without changing a single base weight, the 1.5B and 130M models upgraded the 55.5B giant solo from 89.6% to 100.0% (250/250) on official Google BBH web_of_lies and 45.0% to 86.7% on unseen wild prose, surpassing both of its smaller teachers.&#32;
+>
+> And together, the triad hit 75.93% across all 27/27 official Google BBH tasks with zero thinking tokens (+12.2 pp over 55.5B Think-256) and 84.0% on official Meta AI CRUXEval-I open Python while cutting heavy 55.5B calls by 33%.SymbioteAI v1.0, Paper X, and all 28 checkpoints are open-source and live on Hugging Face. Charts &amp; receipts below 🧵👇
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@w01fe · 2026-12-18T21:36:38+00:00](<https://x.com/i/status/2134040166117658952>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/ii1P2Yx5lP","https://t.co/zu01g4qhqd","https://www.techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out/"],"media":[{"height":836,"id":"2134040028158529536","type":"photo","url":"https://pbs.twimg.com/media/HZ2iGVbakAAfVR6.png","width":1522}],"post_id":"2134040166117658952","post_url":"https://x.com/i/status/2134040166117658952","posted_at":"2026-12-18T21:36:38+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
