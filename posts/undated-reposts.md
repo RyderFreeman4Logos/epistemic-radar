@@ -313564,6 +313564,28 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg>)
 
+## [@Kenntnis22 · 2026-12-19T01:50:58+00:00](<https://x.com/i/status/2134104169845813725>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2134091601316126720","modified_at":"1970-01-01T00:00:00.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/NOhvuFJ1GF
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/NOhvuFJ1GF> · <https://x.com/i/article/2134091601316126720>
+
+**Article** · 从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 年底去哪玩❓
+> 一、欧洲
+> 欧洲的跨年大活动多半要提前买票或实名预约，需要抢票的要抓紧了，没抢到的也没关系，玩的地方可太多了，免费、免预约的活动还有很多。
+> 伦敦
+> 泰晤士河跨年烟花【须购票】
+
 ## [@wirelessben · 2026-12-19T02:00:32+00:00](<https://x.com/i/status/2134106579091742922>)
 
 <!-- radar-post {"author":{"handle":"wirelessben","id":"46970328","name":"The Wonder Ears ✍️"},"kind":"repost","post_id":"2134106579091742922","post_url":"https://x.com/i/status/2134106579091742922","posted_at":"2026-12-19T02:00:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100806165173289441","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
