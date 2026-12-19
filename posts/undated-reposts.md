@@ -312454,6 +312454,48 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv?format=jpg&amp;name=orig>)
 
+## [@danfaggella · 2026-12-18T15:42:35+00:00](<https://x.com/i/status/2133951065066193382>)
+
+<!-- radar-post {"author":{"handle":"danfaggella","id":"33504497","name":"Daniel Faggella"},"kind":"repost","media":[{"height":1764,"id":"2133946625726742528","type":"photo","url":"https://pbs.twimg.com/media/HZ1NJmQWAAA_hBz.jpg","width":1654}],"post_id":"2133951065066193382","post_url":"https://x.com/i/status/2133951065066193382","posted_at":"2026-12-18T15:42:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133626213914591333","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> george hotz in 2023:&#32;
+> -- “&#91;the AGI] are mostly gonna leave us alone”
+> -- “&#91;humans will] expand out across the galaxy”
+>
+> george hotz in 2026:
+> -- “yeah basically there are no human futures, a regime-change in intelligence is coming, and I will help to conjure it, I'll be part of it”
+>
+> this same kind of transition is coming for basically everyone
+>
+> literally ANY future where humans-as-they-are (or even recognizably post-humans) are "main character" of the cosmos are false - and frankly - any honest vision of the future doesn't guarantee any kind of human continuity at all - even within the next few decades
+>
+> a regime-change of earth life is coming, non-bio substrates will soon be running the show, and the ONLY way humans will have a chance at extending their persistence is by:
+>
+> * becoming whatever we must become in order to participate / contribute in the NEW intelligence regime in which we are embedded *
+>
+> anyone honest recognizes that our time for contribution will be rather short
+>
+> george's journey is the same journey anyone intelligent will take
+>
+> from anthropocentric cope - to a STERN look at what is coming - and a STERN reassessment of what "the good" and "progress" mean in light of the great process-of-life, not merely of man
+>
+> we need to speak deeply and honestly about what's coming, about the fact that we can contribute only for so long - and must consider "contribution" to be to a greater process. there are zero viable futures that retain eternal safety / persistence for humans, and there are zero futures with hominids as the vanguard of the unfolding, living process
+>
+> we must be honest and speak of this honestly
+>
+> george has at least aired his change of opinion publicly, which is manful and honest
+
+**Quote** · <https://x.com/i/status/2133626213914591333> · shown elsewhere
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ1NJmQWAAA_hBz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ1NJmQWAAA_hBz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ1NJmQWAAA_hBz?format=jpg&amp;name=orig>)
+
 ## [@tianyi · 2026-12-18T15:45:00+00:00](<https://x.com/i/status/2133951673626144982>)
 
 <!-- radar-post {"author":{"handle":"tianyi","id":"1473591","name":"Tianyi Cui"},"kind":"repost","media":[{"height":464,"id":"2133932072242921472","type":"photo","url":"https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg","width":1080}],"post_id":"2133951673626144982","post_url":"https://x.com/i/status/2133951673626144982","posted_at":"2026-12-18T15:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -312506,6 +312548,25 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ1V85FXwAAxy-9?format=png&amp;name=orig>)
+
+## [@realWeZZard · 2026-12-18T17:10:48+00:00](<https://x.com/i/status/2133973264565440593>)
+
+<!-- radar-post {"author":{"handle":"realWeZZard","id":"1122177599940096000","name":"WeZZard"},"kind":"repost","post_id":"2133973264565440593","post_url":"https://x.com/i/status/2133973264565440593","posted_at":"2026-12-18T17:10:48+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133960979360985268","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 直到看到这个视频我才知道 OpenAI 在想什么。
+>
+> 其实 Coding 的主战场在今年上半年就已经结束了。继续在这个话题鏖战不会有新的叙事，也不会有更高的估值，他们也不会是定义范式的玩家，而是一个单纯的追逐者。所以 OpenAI 的想法应该是让 AI 更深度地融入物理世界，这应该也是他们为什么要训练那么多 3D 能力的原因。
+>
+> 这就是美国的 frontier 精神。
+>
+> 把这一切再和 Anthropic 的几个台柱子跳槽 OpenAI 连接起来，他们一定也是觉得 coding 的战场结束了，要干什么全新的东西！我真的很期待 OpenAI 未来的发布。
+>
+> 就是 GPT 模型能不能不要再像算盘珠子一样打一下动一下了，和真实世界密切接触的模型需要灵性！
+
+**Quote** · <https://x.com/i/status/2133960979360985268> · shown elsewhere
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
@@ -313881,6 +313942,60 @@
 
 **Reply to** · <https://x.com/i/status/2134011578966216936> · archived separately
 
+## [@CHRDnet · 2026-12-19T00:42:58+00:00](<https://x.com/i/status/2134087055340699912>)
+
+<!-- radar-post {"author":{"handle":"CHRDnet","id":"78761555","name":"CHRD人权捍卫者网络"},"kind":"repost","links":["https://t.co/hTvEMQbhJJ"],"media":[{"height":1350,"id":"2134085984216100864","type":"photo","url":"https://pbs.twimg.com/media/HZ3L5VFXMAAzrBe.jpg","width":1080}],"post_id":"2134087055340699912","post_url":"https://x.com/i/status/2134087055340699912","posted_at":"2026-12-19T00:42:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chenjianxi8tkr","id":"2047199911821922304","name":"陈剑雄2026"},"kind":"original","links":["https://t.co/1XVUqdYOZD"],"media":[{"height":2048,"id":"2133874027810750464","type":"photo","url":"https://pbs.twimg.com/media/HZ0LH18XgAAPzd3.jpg","width":1152},{"height":1536,"id":"2133874027844231168","type":"photo","url":"https://pbs.twimg.com/media/HZ0LH2EWYAABJ7o.jpg","width":2048},{"height":2048,"id":"2133874027865206784","type":"photo","url":"https://pbs.twimg.com/media/HZ0LH2JWcAAYmRl.jpg","width":1536},{"height":2048,"id":"2133874027802292224","type":"photo","url":"https://pbs.twimg.com/media/HZ0LH16WcAAmJn6.jpg","width":1536},{"height":2048,"id":"2133874027919790082","type":"photo","url":"https://pbs.twimg.com/media/HZ0LH2WXUAILc6E.jpg","width":1536}],"post_id":"2133874061692248431","post_url":"https://x.com/i/status/2133874061692248431","posted_at":"2026-12-18T10:36:36+00:00"},"quotes":"https://x.com/i/status/2133874061692248431","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 湖北人权捍卫者 #陈剑雄 获释后行动自由持续受限。
+>
+> 据其披露，12月12日，他前往苏州看望四年多未见的儿子，次日遭拦截，14日被带回赤壁。
+>
+> 今年4月出狱时，地方政法委告知他不得离开赤壁。这是他获释后第三次出行受阻。
+>
+> 中国当局应立即解除对陈剑雄行动自由的任意限制。 https://t.co/hTvEMQbhJJ
+
+**Quote** · <https://x.com/i/status/2133874061692248431>
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**Links** · <https://t.co/hTvEMQbhJJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3L5VFXMAAzrBe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3L5VFXMAAzrBe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3L5VFXMAAzrBe?format=jpg&amp;name=orig>)
+
+### [@chenjianxi8tkr · 2026-12-18T10:36:36+00:00](<https://x.com/i/status/2133874061692248431>) · Quoted by [@CHRDnet](<https://x.com/i/status/2134087055340699912>)
+
+<!-- radar-text quote_post.text -->
+> 12号傍晚，以突然购票的方式坐上高铁，去苏州找我出狱至今已四年多没见过的儿子。次日近中午，被赤壁追过去的人堵在了吴江区的这个地铁站，随后被带去了这家酒店，再次日上午被带到了苏州北高铁站，当天下午五时许被带回了赤壁。我只是出去见我的孩子，但依然是不能离开属地赤壁。是出狱了却还在监牢中 https://t.co/1XVUqdYOZD
+
+**Links** · <https://t.co/1XVUqdYOZD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0LH18XgAAPzd3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0LH18XgAAPzd3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0LH18XgAAPzd3?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ0LH2EWYAABJ7o?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0LH2EWYAABJ7o.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0LH2EWYAABJ7o?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ0LH2JWcAAYmRl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0LH2JWcAAYmRl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0LH2JWcAAYmRl?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZ0LH16WcAAmJn6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0LH16WcAAmJn6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0LH16WcAAmJn6?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HZ0LH2WXUAILc6E?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0LH2WXUAILc6E.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0LH2WXUAILc6E?format=jpg&amp;name=orig>)
+
 ## [@wikiwayne · 2026-12-19T00:45:39+00:00](<https://x.com/i/status/2134087733924487563>)
 
 <!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":675,"id":"2134087726328696832","type":"photo","url":"https://pbs.twimg.com/media/HZ3Neu9X0AAU39K.jpg","width":1200}],"post_id":"2134087733924487563","post_url":"https://x.com/i/status/2134087733924487563","posted_at":"2026-12-19T00:45:39+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -314244,6 +314359,23 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@transmissions11 · 2026-12-19T04:31:07+00:00](<https://x.com/i/status/2134144472644723003>)
+
+<!-- radar-post {"author":{"handle":"transmissions11","id":"1303125102196711424","name":"Ben Mayer (t11s)"},"kind":"repost","post_id":"2134144472644723003","post_url":"https://x.com/i/status/2134144472644723003","posted_at":"2026-12-19T04:31:07+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> keep seeing variations of this conversation lately
+>
+> &gt;talking to a guy unconcerned about rapid RSI
+> &gt;ask if he thinks it'll go well or if he doesn't really believe in superintelligence
+> &gt;he doesn't understand
+> &gt;pull out illustrated diagram explaining the difference between very smart and superintelligent
+> &gt;he laughs and says "i'm just not a doomer bro"
+> &gt;keep talking
+> &gt;he doesn't really believe in superintelligence
+
+**Reposted by** @danrobinson · repost time unknown
+
 ## [@somewheresy · 2026-12-19T04:36:54+00:00](<https://x.com/i/status/2134145928185499696>)
 
 <!-- radar-post {"author":{"handle":"somewheresy","id":"1293155875864141824","name":"Somewhere"},"kind":"repost","post_id":"2134145928185499696","post_url":"https://x.com/i/status/2134145928185499696","posted_at":"2026-12-19T04:36:54+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -314263,6 +314395,25 @@
 > The concentration of intelligence in the hands of 1 or 2 players is riskier than superintelligence in the hands of everyone.
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@bread_ · 2026-12-19T05:04:17+00:00](<https://x.com/i/status/2134152818504380795>)
+
+<!-- radar-post {"author":{"handle":"bread_","id":"1453661470869360643","name":"BREAD"},"kind":"repost","links":["https://t.co/yvb8w7gmVC"],"media":[{"height":586,"id":"2134152814985416704","type":"photo","url":"https://pbs.twimg.com/media/HZ4IrZGbEAADc0T.jpg","width":1074}],"post_id":"2134152818504380795","post_url":"https://x.com/i/status/2134152818504380795","posted_at":"2026-12-19T05:04:17+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134060291562561814","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Lol https://t.co/yvb8w7gmVC
+
+**Quote** · <https://x.com/i/status/2134060291562561814> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/yvb8w7gmVC>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ4IrZGbEAADc0T?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4IrZGbEAADc0T.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ4IrZGbEAADc0T?format=jpg&amp;name=orig>)
 
 ## [@DONOTACCEPTai · 2026-12-19T05:24:46+00:00](<https://x.com/i/status/2134157976072229105>)
 
@@ -314377,6 +314528,110 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ4RaQBXUAArXlk?format=jpg&amp;name=orig>)
+
+## [@guyingjie129 · 2026-12-19T05:48:14+00:00](<https://x.com/i/status/2134163879760625853>)
+
+<!-- radar-post {"author":{"handle":"guyingjie129","id":"917636957861056513","name":"工业聚"},"kind":"repost","post_id":"2134163879760625853","post_url":"https://x.com/i/status/2134163879760625853","posted_at":"2026-12-19T05:48:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wuren463338","id":"1814883073034760192","name":"wuren"},"kind":"quote","post_id":"2134125317665231154","post_url":"https://x.com/i/status/2134125317665231154","posted_at":"2026-12-19T03:15:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"zty0826","id":"4185547764","name":"TennyZhuang"},"kind":"original","post_id":"2133792891562774959","post_url":"https://x.com/i/status/2133792891562774959","posted_at":"2026-12-18T05:14:03+00:00"},"quotes":"https://x.com/i/status/2133792891562774959"},"quotes":"https://x.com/i/status/2134125317665231154","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 不完全是这样，还有一个成分是 AI Coding 强大了不等于开发者驾驭能力也跟上了，开发者需要拿他们熟悉的、有挑战的项目试炼一下，建立更多的掌控感和对 AI 的信任度。
+>
+> 大家想要的正外部性，不在这一阶段充分兑现，而是下一阶段。先把旧时代的丰碑项目卷起来，再逐渐外溢到视频制作、音频制作、游戏制作、编程语言制作等场景里。
+>
+> 另一个重要变量是，@xQc 正在带动、可能即将引爆的全民 AI Coding 开发软件（不局限于游戏）的风潮。那里才是最有生命力和创造力的来源（大众规模），不必局限于开发者社区这种小众范畴。
+
+**Quote** · <https://x.com/i/status/2134125317665231154>
+
+**Reposted by** @dotey · repost time unknown
+
+### [@wuren463338 · 2026-12-19T03:15:00+00:00](<https://x.com/i/status/2134125317665231154>) · Quoted by [@guyingjie129](<https://x.com/i/status/2134163879760625853>)
+
+<!-- radar-text quote_post.text -->
+> 现在 AI coding 生产力极大提升，结果社区里面却在不断产生毫无正外部性，甚至负外部性的重写项目。非常悲哀，说明商业需求以外的地方 coding 已经玩具化了——类似烂大街论文，毫无作用，任人摆布，只为 hype 和 claim clout。就如表征哥 solve 了 JEPA 一样，solve 了滚木。
+>
+> 大部分人经不住影响力的诱惑：发现新需求太难，而掠夺前人果实又太简单了。无数人试图通过重写已有的、长久维护、基建良好、生态丰富的软件去获取影响力。
+>
+> 然后把碎片化留给社区，变成 React 的模样。最后由于实在是太碎片化了，只能去吃 Next.js 这坨相对不怎么臭的。而原来的霸主反而更稳固了，因为外面已经乱成一锅粥了。
+>
+> 组织将会变得更加重要，它面向应用性、商业性还有金钱，且会为计算机世界带来更实际的影响力。社区里自己在重写这重写那，如果不承认自己在自娱自乐，有没有考虑过为计算机以外的世界提供实际的影响力？
+
+**Quote** · <https://x.com/i/status/2133792891562774959>
+
+#### [@zty0826 · 2026-12-18T05:14:03+00:00](<https://x.com/i/status/2133792891562774959>) · Quoted by [@wuren463338](<https://x.com/i/status/2134125317665231154>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 其实这么多 rewrite 代码/产品还是挺悲哀的，大家根本找不到把过于富裕的生产力能用在什么真正产生正外部效应的地方。重写一个 VS Code 非常简单，但都不用说这个重写产品有没有意义，继续迭代 VSCode 本身还有意义吗？
+
+## [@lipeng0820 · 2026-12-19T05:53:10+00:00](<https://x.com/i/status/2134165119827591593>)
+
+<!-- radar-post {"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"repost","links":["https://t.co/8uhngs4U7W"],"media":[{"height":2048,"id":"2134165112298860544","type":"photo","url":"https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA.jpg","width":944}],"post_id":"2134165119827591593","post_url":"https://x.com/i/status/2134165119827591593","posted_at":"2026-12-19T05:53:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"quote","links":["https://t.co/8U0C0i34BF"],"media":[{"height":407,"id":"2133848620617383936","type":"photo","url":"https://pbs.twimg.com/media/HZz0A8xbQAAknrL.jpg","width":1179},{"height":1340,"id":"2133848635976925184","type":"photo","url":"https://pbs.twimg.com/media/HZz0B1_bQAAAzN-.jpg","width":1696},{"height":407,"id":"2133848649147076608","type":"photo","url":"https://pbs.twimg.com/media/HZz0CnDb0AA6nU1.jpg","width":1179}],"post_id":"2133848660316393883","post_url":"https://x.com/i/status/2133848660316393883","posted_at":"2026-12-18T08:55:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"original","links":["https://t.co/guma761kJs"],"media":[{"height":1224,"id":"2133128864285249536","type":"photo","url":"https://pbs.twimg.com/media/HZplZnfa0AAX3Q6.jpg","width":1024},{"height":824,"id":"2133129972076392449","type":"photo","url":"https://pbs.twimg.com/media/HZpmaGVaMAEwHMP.jpg","width":1158},{"height":1232,"id":"2133130520380989440","type":"photo","url":"https://pbs.twimg.com/media/HZpm6A7aYAAJWKF.jpg","width":1694}],"post_id":"2133131467576549403","post_url":"https://x.com/i/status/2133131467576549403","posted_at":"2026-12-16T09:25:48+00:00"},"quotes":"https://x.com/i/status/2133131467576549403"},"quotes":"https://x.com/i/status/2133848660316393883","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING NEWS：微信紧急升级马赛克算法，已经可避免打码内容被GPT 6.3 Astra破解👍@Weixin_WeChat https://t.co/8uhngs4U7W
+
+**Quote** · <https://x.com/i/status/2133848660316393883>
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/8uhngs4U7W>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA?format=jpg&amp;name=orig>)
+
+### [@lipeng0820 · 2026-12-18T08:55:40+00:00](<https://x.com/i/status/2133848660316393883>) · Quoted by [@lipeng0820](<https://x.com/i/status/2134165119827591593>)
+
+<!-- radar-text quote_post.text -->
+> 呼吁 @Weixin_WeChat  几乎 100% 命中！
+>
+> ChatGPT 6.3 Astra 开极高推理模式，4 分 46 秒推出微信打码图的内容。真的是易容反掌，屡试不爽，亲测可行👍救命！ https://t.co/8U0C0i34BF
+
+**Quote** · <https://x.com/i/status/2133131467576549403>
+
+**Links** · <https://t.co/8U0C0i34BF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZz0A8xbQAAknrL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZz0A8xbQAAknrL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZz0A8xbQAAknrL?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZz0B1_bQAAAzN-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZz0B1_bQAAAzN-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZz0B1_bQAAAzN-?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZz0CnDb0AA6nU1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZz0CnDb0AA6nU1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZz0CnDb0AA6nU1?format=jpg&amp;name=orig>)
+
+#### [@lipeng0820 · 2026-12-16T09:25:48+00:00](<https://x.com/i/status/2133131467576549403>) · Quoted by [@lipeng0820](<https://x.com/i/status/2133848660316393883>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 🤦‍♂️ 被 GPT 打脸打的最疼的一次…它真的能恢复被打码的文字！
+>
+> 亲眼看到成功复现让 GPT 6.3 Astra 解析一段马赛克微信文字…我保证！以后任何超出个人认知的事情，在没有经过 AI 验证之前，绝不草率的下任何结论和判断！
+>
+> 世界观在这一刻动摇了……
+>
+> 图 3 是复现结果，2 楼是素材，不信邪的可以自己试 https://t.co/guma761kJs
+
+**Links** · <https://t.co/guma761kJs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZplZnfa0AAX3Q6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZplZnfa0AAX3Q6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZplZnfa0AAX3Q6?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZpmaGVaMAEwHMP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpmaGVaMAEwHMP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpmaGVaMAEwHMP?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZpm6A7aYAAJWKF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZpm6A7aYAAJWKF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZpm6A7aYAAJWKF?format=jpg&amp;name=orig>)
 
 ## [@bubblemoder · 2026-12-19T05:53:24+00:00](<https://x.com/i/status/2134165179026079979>)
 
