@@ -316487,6 +316487,24 @@
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
+## [@LiuZiyin10 · 2026-12-19T16:12:28+00:00](<https://x.com/i/status/2134320974652997768>)
+
+<!-- radar-post {"author":{"handle":"LiuZiyin10","id":"1564732433785704448","name":"Liu Ziyin"},"kind":"repost","link_card":{"title":"Topological Invariance and Breakdown in Learning","url":"https://arxiv.org/abs/2510.02670"},"links":["https://arxiv.org/abs/2510.02670","https://t.co/XOwL8TiUvM"],"post_id":"2134320974652997768","post_url":"https://x.com/i/status/2134320974652997768","posted_at":"2026-12-19T16:12:28+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> In a recent neurips 2026 paper, we proved that the learning dynamics of a broad class of learning algorithms can be universally characterized as transitions between different topological phases, just like physical matter.
+>
+> https://t.co/XOwL8TiUvM
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Topological Invariance and Breakdown in Learning**
+
+<!-- radar-text link_card.description -->
+> We prove that for a broad class of permutation-equivariant learning rules (including SGD, Adam, and others), the training process induces a bi-Lipschitz mapping between neurons and strongly...
+
+**Links** · <https://arxiv.org/abs/2510.02670> · <https://t.co/XOwL8TiUvM>
+
 ## [@cyb3rops · 2026-12-19T16:12:45+00:00](<https://x.com/i/status/2134321043904799041>)
 
 <!-- radar-post {"author":{"handle":"cyb3rops","id":"1538299243","name":"Florian Roth ⚡️"},"kind":"repost","post_id":"2134321043904799041","post_url":"https://x.com/i/status/2134321043904799041","posted_at":"2026-12-19T16:12:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133981885122662796","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
