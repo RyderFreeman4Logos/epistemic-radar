@@ -2,6 +2,8 @@
 
 公开推文归档与研究参考资料库。使用现有 [Telegram Archive Bot](https://github.com/RyderFreeman4Logos/telegram-archive-bot) 采集指定账号，按美国洛杉矶日期发布。
 
+在[节目与文档目录](podcasts/README.md)按标题阅读中英文全文。[发布说明](docs/podcasts.md)介绍如何核对交付文件和增量更新。
+
 从[推文目录](posts/README.md)选择日期。每天一份 UTF-8 Markdown，每条推文有原帖链接、作者、发布时间、可取得的全长正文，以及采集时可见的回复、引用和媒体上下文。
 
 ```sh

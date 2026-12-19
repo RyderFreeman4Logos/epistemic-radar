@@ -1,0 +1,11 @@
+[Unit]
+Description=Publish bilingual programme transcripts to Epistemic Radar
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/rd/epistemic-radar
+Environment=PATH=%h/.local/share/epistemic-radar/podcasts-venv/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/rd/epistemic-radar/tools/publish-podcasts.sh
+TimeoutStartSec=75min
+Nice=5
+UMask=0077
