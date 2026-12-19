@@ -314620,6 +314620,17 @@
 <!-- radar-text quote_post.quote_post.text -->
 > 其实这么多 rewrite 代码/产品还是挺悲哀的，大家根本找不到把过于富裕的生产力能用在什么真正产生正外部效应的地方。重写一个 VS Code 非常简单，但都不用说这个重写产品有没有意义，继续迭代 VSCode 本身还有意义吗？
 
+## [@alexinexxx · 2026-12-19T05:48:44+00:00](<https://x.com/i/status/2134164005476618296>)
+
+<!-- radar-post {"author":{"handle":"alexinexxx","id":"1467597934917300224","name":"alexine 🏴‍☠️"},"kind":"repost","post_id":"2134164005476618296","post_url":"https://x.com/i/status/2134164005476618296","posted_at":"2026-12-19T05:48:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> this makes me sick. the fact that they feel comfortable saying this publicly tells you a lot about the kind of world we’re entering..
+
+**Quote** · <https://x.com/i/status/2134127849896558614> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@lipeng0820 · 2026-12-19T05:53:10+00:00](<https://x.com/i/status/2134165119827591593>)
 
 <!-- radar-post {"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"repost","links":["https://t.co/8uhngs4U7W"],"media":[{"height":2048,"id":"2134165112298860544","type":"photo","url":"https://pbs.twimg.com/media/HZ4T3MKa8AAIAFA.jpg","width":944}],"post_id":"2134165119827591593","post_url":"https://x.com/i/status/2134165119827591593","posted_at":"2026-12-19T05:53:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"quote","links":["https://t.co/8U0C0i34BF"],"media":[{"height":407,"id":"2133848620617383936","type":"photo","url":"https://pbs.twimg.com/media/HZz0A8xbQAAknrL.jpg","width":1179},{"height":1340,"id":"2133848635976925184","type":"photo","url":"https://pbs.twimg.com/media/HZz0B1_bQAAAzN-.jpg","width":1696},{"height":407,"id":"2133848649147076608","type":"photo","url":"https://pbs.twimg.com/media/HZz0CnDb0AA6nU1.jpg","width":1179}],"post_id":"2133848660316393883","post_url":"https://x.com/i/status/2133848660316393883","posted_at":"2026-12-18T08:55:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lipeng0820","id":"1073868204","name":"SimbaLee"},"kind":"original","links":["https://t.co/guma761kJs"],"media":[{"height":1224,"id":"2133128864285249536","type":"photo","url":"https://pbs.twimg.com/media/HZplZnfa0AAX3Q6.jpg","width":1024},{"height":824,"id":"2133129972076392449","type":"photo","url":"https://pbs.twimg.com/media/HZpmaGVaMAEwHMP.jpg","width":1158},{"height":1232,"id":"2133130520380989440","type":"photo","url":"https://pbs.twimg.com/media/HZpm6A7aYAAJWKF.jpg","width":1694}],"post_id":"2133131467576549403","post_url":"https://x.com/i/status/2133131467576549403","posted_at":"2026-12-16T09:25:48+00:00"},"quotes":"https://x.com/i/status/2133131467576549403"},"quotes":"https://x.com/i/status/2133848660316393883","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -314697,6 +314708,27 @@
 
 <!-- radar-text text -->
 > i'm not really ever one to refer to companies as "evil", but today has cemented the feeling i've had for a long time, which is that Anthropic genuinely is deeply evil
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@llm_wizard · 2026-12-19T06:09:49+00:00](<https://x.com/i/status/2134169309962203563>)
+
+<!-- radar-post {"author":{"handle":"llm_wizard","id":"1401910925288955913","name":"Chris 🇨🇦 @ NeurIPS 2026 🦘"},"kind":"repost","post_id":"2134169309962203563","post_url":"https://x.com/i/status/2134169309962203563","posted_at":"2026-12-19T06:09:49+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Anthropic is trying to make an extremely dangerous bet on behalf of humanity - that they, and only they, are the correct stewards for intelligence.
+>
+> That they, and only they, can prevent AI from becoming a net negative.
+>
+> That they, and only they, should have the ability to research and study the most capable intelligence systems.
+>
+> This has never been how science has worked, never been how humanity has flourished.&#32;
+>
+> I will not stop until every human has access to open, truly open, frontier intelligence.
+>
+> This is *our* challenge to get through. We need all the help we can get. We need everyone, from every walk of life, to help steward these systems into a bright future.
+>
+> Open Source AI Must Win.
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
@@ -314801,6 +314833,37 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=orig>)
+
+## [@snowclipsed · 2026-12-19T07:19:26+00:00](<https://x.com/i/status/2134186833244221684>)
+
+<!-- radar-post {"author":{"handle":"snowclipsed","id":"876014904016199680","name":"snow"},"kind":"repost","post_id":"2134186833244221684","post_url":"https://x.com/i/status/2134186833244221684","posted_at":"2026-12-19T07:19:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"StefanoErmon","id":"1145851147","name":"Stefano Ermon"},"kind":"original","link_card":{"title":"Expanding our safeguards on AI research","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},"links":["https://t.co/JtyOCEDmts","https://www.anthropic.com/news/expanding-safeguards-ai-research"],"post_id":"2134144679306481854","post_url":"https://x.com/i/status/2134144679306481854","posted_at":"2026-12-19T04:31:56+00:00"},"quotes":"https://x.com/i/status/2134144679306481854","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> anthropic’s current move is essentially the most misanthropic move they have done so far. knowledge transfer through network effects is perhaps one of the biggest contributors to human technological progress.&#32;
+>
+> if you’ve ever wondered why for the longest time we as a species we have appeared as technologically stagnant, and then suddenly took off around the industrial revolution, it’s likely cause intergenerational knowledge transfer has been highly inefficient because of us having extremely small networks and high mortality rates within those networks for a majority of the hominins lifespan. similarly, when global trade was established it acted as a knowledge transfer and iteration accelerator because of the network effects.&#32;
+>
+> effectively, even just severing that network to be one way (since anthropic will still benefit from public research) is extremely stagnating to the pace of humanity.
+
+**Quote** · <https://x.com/i/status/2134144679306481854>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@StefanoErmon · 2026-12-19T04:31:56+00:00](<https://x.com/i/status/2134144679306481854>) · Quoted by [@snowclipsed](<https://x.com/i/status/2134186833244221684>)
+
+<!-- radar-text quote_post.text -->
+> “Much of the danger comes from the risk of discoveries spreading.”
+>
+> The spread of discoveries is the point of science. Never been a stronger argument for open models and open research.
+>
+> https://t.co/JtyOCEDmts
+
+**Expanding our safeguards on AI research**
+
+<!-- radar-text quote_post.link_card.description -->
+> Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+
+**Links** · <https://t.co/JtyOCEDmts> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
 ## [@SlowMist_Team · 2026-12-19T08:27:00+00:00](<https://x.com/i/status/2134203836457783770>)
 
