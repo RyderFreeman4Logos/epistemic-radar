@@ -309710,7 +309710,7 @@
 
 ## [@JayShooster · 2026-12-17T17:42:56+00:00](<https://x.com/i/status/2133618962533658994>)
 
-<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2133618962533658994","post_url":"https://x.com/i/status/2133618962533658994","posted_at":"2026-12-17T17:42:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","post_id":"2132865850202034391","post_url":"https://x.com/i/status/2132865850202034391","posted_at":"2026-12-15T15:50:20+00:00"},"quotes":"https://x.com/i/status/2132865850202034391","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"JayShooster","id":"436922469","name":"Jay Shooster"},"kind":"repost","post_id":"2133618962533658994","post_url":"https://x.com/i/status/2133618962533658994","posted_at":"2026-12-17T17:42:56+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132865850202034391","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I don’t want 2027 to feel 10x faster.
@@ -309719,14 +309719,9 @@
 >
 > And so Anthropic leadership acts like this is being caused by an inevitable force of nature when they actually are more personally responsible for this happening than anyone else in the world.
 
-**Quote** · <https://x.com/i/status/2132865850202034391>
+**Quote** · <https://x.com/i/status/2132865850202034391> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@MTSlive · 2026-12-15T15:50:20+00:00](<https://x.com/i/status/2132865850202034391>) · Quoted by [@JayShooster](<https://x.com/i/status/2133618962533658994>)
-
-<!-- radar-text quote_post.text -->
-> SITUATION DETECTED: Anthropic co-founder Jack Clark told people to "get some sleep" over Christmas, warning 2027 will feel 10x faster than 2026 and people will look back on this as a demarcation point between historical eras and one of the defining moments in human history.
 
 ## [@mr_r0b0t · 2026-12-17T17:43:12+00:00](<https://x.com/i/status/2133619033090216029>)
 
@@ -313862,6 +313857,25 @@
 > @deanwball this is why the fda should publish its backlog of investigational new drug applications from failed candidates
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@DONOTACCEPTai · 2026-12-19T05:24:46+00:00](<https://x.com/i/status/2134157976072229105>)
+
+<!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://DoNotAccept.ai","https://t.co/RYz3W6ZfJn","https://t.co/jrpq7SBugP"],"media":[{"duration":75.646,"format":"video/mp4","height":720,"id":"2134156609932947456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4","width":1280}],"post_id":"2134157976072229105","post_url":"https://x.com/i/status/2134157976072229105","posted_at":"2026-12-19T05:24:46+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> "If we all understood what these guys were trying to do, I think this industry could be shut down in an instant."
+>
+> @MIRIBerkeley President Nate Soares talks to Hasan Minhaj about https://t.co/RYz3W6ZfJn https://t.co/jrpq7SBugP
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://DoNotAccept.ai> · <https://t.co/RYz3W6ZfJn> · <https://t.co/jrpq7SBugP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg>)](<https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg>)
 
 ## [@ViC305 · 2026-12-19T05:37:38+00:00](<https://x.com/i/status/2134161211281621227>)
 
