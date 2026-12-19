@@ -316091,6 +316091,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=orig>)
 
+## [@minimalvavisco · 2026-12-19T10:47:58+00:00](<https://x.com/i/status/2134239310152958045>)
+
+<!-- radar-post {"author":{"handle":"minimalvavisco","id":"1922922548347498496","name":"Malvavisc0"},"kind":"repost","post_id":"2134239310152958045","post_url":"https://x.com/i/status/2134239310152958045","posted_at":"2026-12-19T10:47:58+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> the tell is when you stop noticing the model. been running AEON4-35B-A3B-LIBERATED from @SpaceTimeViking on my own desk and it reads like a collaborator, not a chatbot. that's the whole pitch for local AI.
+
+**Reposted by** @SpaceTimeViking · repost time unknown
+
 ## [@roanoke_gal · 2026-12-19T11:13:50+00:00](<https://x.com/i/status/2134245819297738881>)
 
 <!-- radar-post {"author":{"handle":"roanoke_gal","id":"1243643241557307396","name":"roanoke_gal"},"kind":"repost","links":["https://t.co/8LGmvtOVpy"],"media":[{"height":109,"id":"2134245758488436736","type":"photo","url":"https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B.png","width":814}],"post_id":"2134245819297738881","post_url":"https://x.com/i/status/2134245819297738881","posted_at":"2026-12-19T11:13:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134105332020645972","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
