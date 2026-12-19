@@ -313852,10 +313852,12 @@
 
 ## [@randall_balestr · 2026-12-18T22:37:58+00:00](<https://x.com/i/status/2134055600245846019>)
 
-<!-- radar-post {"author":{"handle":"randall_balestr","id":"1246070462679040000","name":"Randall Balestriero"},"kind":"repost","link_card":{"title":"Joint Embedding Predictive Architectures Focus on Slow Features","url":"https://arxiv.org/abs/2211.10831"},"links":["https://arxiv.org/abs/2211.10831","https://t.co/ftCbCMLs6Z"],"post_id":"2134055600245846019","post_url":"https://x.com/i/status/2134055600245846019","posted_at":"2026-12-18T22:37:58+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"randall_balestr","id":"1246070462679040000","name":"Randall Balestriero"},"kind":"repost","link_card":{"title":"Joint Embedding Predictive Architectures Focus on Slow Features","url":"https://arxiv.org/abs/2211.10831"},"links":["https://arxiv.org/abs/2211.10831","https://t.co/ftCbCMLs6Z"],"post_id":"2134055600245846019","post_url":"https://x.com/i/status/2134055600245846019","posted_at":"2026-12-18T22:37:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yx3st","id":"2282286349","name":"Yunjiang"},"kind":"reply","post_id":"2134053025350300088","post_url":"https://x.com/i/status/2134053025350300088","posted_at":"2026-12-18T22:27:44+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133998738184011891"},"reply_to":"https://x.com/i/status/2134053025350300088","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > @yx3st @ylecun Actually this was pointed out in https://t.co/ftCbCMLs6Z about 4 years ago, but yes it is hard to navigate all the papers for people just getting started with JEPAs
+
+**Reply to** · <https://x.com/i/status/2134053025350300088>
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
@@ -313865,6 +313867,13 @@
 > Many common methods for learning a world model for pixel-based environments use generative architectures trained with pixel-level reconstruction objectives. Recently proposed Joint Embedding...
 
 **Links** · <https://arxiv.org/abs/2211.10831> · <https://t.co/ftCbCMLs6Z>
+
+### [@yx3st · 2026-12-18T22:27:44+00:00](<https://x.com/i/status/2134053025350300088>) · Reply context for [@randall_balestr](<https://x.com/i/status/2134055600245846019>)
+
+<!-- radar-text reply_post.text -->
+> @randall_balestr @ylecun But I think the paper is indeed pointing out something obvious that people including practitioners may be ignoring
+
+**Reply to** · <https://x.com/i/status/2133998738184011891> · archived separately
 
 ## [@peterwildeford · 2026-12-18T22:51:52+00:00](<https://x.com/i/status/2134059097703989350>)
 
