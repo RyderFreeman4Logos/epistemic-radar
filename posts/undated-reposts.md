@@ -312233,6 +312233,46 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ01IRGWAAA1KlB?format=jpg&amp;name=orig>)
 
+## [@dashengmedia · 2026-12-18T14:03:56+00:00](<https://x.com/i/status/2133926240939606513>)
+
+<!-- radar-post {"author":{"handle":"dashengmedia","id":"1704484082397102080","name":"大声"},"kind":"repost","links":["https://t.co/oJL6EOhyWi","https://youtu.be/ba9u2ftBVm8?si=N-PvfWRxHGqL0h8B"],"media":[{"height":942,"id":"2133925969157050368","type":"photo","url":"https://pbs.twimg.com/media/HZ06XOiWUAAXU1R.jpg","width":1670},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/ba9u2ftBVm8","type":"video","url":"https://www.youtube.com/embed/ba9u2ftBVm8","width":1280}],"post_id":"2133926240939606513","post_url":"https://x.com/i/status/2133926240939606513","posted_at":"2026-12-18T14:03:56+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+
+<!-- radar-text text -->
+> 有人寧死不屈，有人出賣至親。1949年中共建政後，中國的讀書人經歷了怎樣一場思想改造和人格考驗？《大聲》推出全新系列《過來人》——韓秀口述中國現代人物史。
+>
+> 老舍曾經講故事給她聽，沈從文是她早期小說的第一位讀者。許多今天出現在中國文學史上的人物，曾經是她生活中真實存在的人。
+>
+> 老舍在生命的最後時刻，究竟經歷了什麼？
+>
+> 沈從文為什麼不再寫小說？為什麼直到他去世七年後，妻子張兆和才向韓秀坦言，自己終於讀懂了丈夫當年被迫寫下的檢查？
+>
+> 錢鍾書、楊絳夫婦為什麼讓文學史家夏志清如此失望？韓秀又為何談到中共的統戰任務？
+>
+> 還有一位名牌高中的語文老師，如何在反右運動中出賣摯友，又在文革中告發親弟弟，多年以後竟然依然津津樂道。
+>
+> 毛澤東可以發動一場政治運動，但究竟是誰讓它得以實施？
+>
+> 知識、教養與才華，究竟能在多大程度上保護一個人的獨立人格和良知？
+>
+> 《過來人》第一集，八十歲的美國華文作家韓秀與吳薇談她所認識的中國讀書人。
+>
+> 🎬 中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳
+> https://t.co/oJL6EOhyWi
+>
+> #韓秀 #過來人 #大聲
+
+**Reposted by** @ChenggangXu2024 · repost time unknown
+
+**Links** · <https://t.co/oJL6EOhyWi> · <https://youtu.be/ba9u2ftBVm8?si=N-PvfWRxHGqL0h8B>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ06XOiWUAAXU1R?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ06XOiWUAAXU1R.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ06XOiWUAAXU1R?format=jpg&amp;name=orig>)
+
+[Video](<https://www.youtube.com/embed/ba9u2ftBVm8>) · [Cover](<https://img.youtube.com/vi/ba9u2ftBVm8>)
+
 ## [@IvanaDGreco · 2026-12-18T14:12:20+00:00](<https://x.com/i/status/2133928352679665821>)
 
 <!-- radar-post {"author":{"handle":"IvanaDGreco","id":"1516908700748890113","name":"Ivana Greco"},"kind":"repost","links":["https://t.co/P8HlcOufJq"],"media":[{"height":776,"id":"2133928341409300480","type":"photo","url":"https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png","width":1632}],"post_id":"2133928352679665821","post_url":"https://x.com/i/status/2133928352679665821","posted_at":"2026-12-18T14:12:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -312251,6 +312291,41 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ08hT3XAAANyR7?format=png&amp;name=orig>)
+
+## [@vivianwubeijing · 2026-12-18T14:13:23+00:00](<https://x.com/i/status/2133928617709097058>)
+
+<!-- radar-post {"author":{"handle":"vivianwubeijing","id":"54153012","name":"Vivian Wu"},"kind":"repost","link_card":{"title":"中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜《過來人》韓秀口述中國現代人物史①","url":"https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"},"links":["https://t.co/i54Q6zghIs","https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS"],"post_id":"2133928617709097058","post_url":"https://x.com/i/status/2133928617709097058","posted_at":"2026-12-18T14:13:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133926240939606513","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+
+<!-- radar-text text -->
+> 我一直在想，苦難真的使人清醒嗎？讀書真的使人明智嗎？一個人的知識、教養和才華，與他的獨立人格和道德勇氣，究竟有多大的關係？十二月初，我去了八十歲的作家韓秀老師家中。她把整整一個星期的時間留給了我。為了這次訪問，集中讀了許多她的作品。愈讀愈覺得，我們大大低估了韓秀作為一位歷史見證人的價值。
+>
+> 老舍給她講過故事，沈從文讀過她的小說。許多我們從歷史書、文學史上認識的人，曾經是她生活中真實存在的人。
+>
+> 見過那些人、經歷過那些事、走過那個年代的中國土地的人，許多已經離世。仍然健在，又擁有如此豐富的記憶、文學家的觀察力，以及自由講述和獨立評價歷史的條件與勇氣的人，還有多少？
+>
+> 於是，我和韓秀老師商量，除了記錄她自己極為特殊的一生，我們一起來做一部中國現代人物史。從那些名滿天下的人，到那些從未有機會留下自己聲音的普通人。
+>
+> 讀季風新近出版的《歡笑歲月：韓秀日記》，看到她寫的一句話，我心頭一動。
+>
+> 「故事是有生命的，如果不能大聲地講出來，故事是會死亡、會消失、會永遠消失的。」
+>
+> 巧了。三年前，我創辦《大聲》，就是這個意思。
+>
+> 《過來人》——韓秀口述中國現代人物史
+>
+> 第一集｜中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳
+> https://t.co/i54Q6zghIs
+
+**Quote** · <https://x.com/i/status/2133926240939606513> · archived separately
+
+**Reposted by** @ChenggangXu2024 · repost time unknown
+
+**中共如何改造了中國的讀書人？老舍、沈從文、錢鍾書和楊絳｜《過來人》韓秀口述中國現代人物史①**
+
+<!-- radar-text link_card.description -->
+> 1949年中共建政後，中國的讀書人經歷了怎樣一場前所未有的思想改造和人格考驗？《大聲》推出系列人物口述史《過來人》。第一集，八十歲的美...
+
+**Links** · <https://t.co/i54Q6zghIs> · <https://youtu.be/ba9u2ftBVm8?si=HZeSKB1jVhULYYTS>
 
 ## [@iGottZ · 2026-12-18T14:26:30+00:00](<https://x.com/i/status/2133931919687471563>)
 
@@ -312487,6 +312562,27 @@
 **加拿大选区召集人石清先生接受RTI中央广播电台采访录音**
 
 **Links** · <https://chinacongress.net/archives/4914> · <https://t.co/QMAyAyE5Tk>
+
+## [@OwainEvans_UK · 2026-12-18T18:38:41+00:00](<https://x.com/i/status/2133995384284533234>)
+
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","links":["https://t.co/aLA7MxOqBF"],"media":[{"height":930,"id":"2133995381495410688","type":"photo","url":"https://pbs.twimg.com/media/HZ15fjpbsAANbcM.jpg","width":1692}],"post_id":"2133995384284533234","post_url":"https://x.com/i/status/2133995384284533234","posted_at":"2026-12-18T18:38:41+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> New paper:
+> Train a model via RL with biased rewards, and black &amp;amp; whitebox monitors usually catch it.
+> Add an LLM quality judge that grades the model’s explanations (but not CoT), and monitors mostly fail!
+>
+> Our hypothesis: to fool the judge, the model learns to fool itself. https://t.co/aLA7MxOqBF
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Links** · <https://t.co/aLA7MxOqBF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ15fjpbsAANbcM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ15fjpbsAANbcM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ15fjpbsAANbcM?format=jpg&amp;name=orig>)
 
 ## [@JerusalemDemsas · 2026-12-18T18:45:02+00:00](<https://x.com/i/status/2133996981823705309>)
 
@@ -313577,12 +313673,12 @@
 
 ## [@w01fe · 2026-12-19T00:21:59+00:00](<https://x.com/i/status/2134081778587779340>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2134081778587779340","post_url":"https://x.com/i/status/2134081778587779340","posted_at":"2026-12-19T00:21:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133995384284533234","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2134081778587779340","post_url":"https://x.com/i/status/2134081778587779340","posted_at":"2026-12-19T00:21:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133995384284533234","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Another Owain banger
 
-**Quote** · <https://x.com/i/status/2133995384284533234> · shown elsewhere
+**Quote** · <https://x.com/i/status/2133995384284533234> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -313683,6 +313779,38 @@
 **Quote** · <https://x.com/i/status/2100806165173289441> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@Sam_McCandlish · 2026-12-19T02:49:29+00:00](<https://x.com/i/status/2134118897267728668>)
+
+<!-- radar-post {"author":{"handle":"Sam_McCandlish","id":"2118413905093607424","name":"Sam McCandlish"},"kind":"repost","link_card":{"title":"Expanding our safeguards on AI research","url":"https://www.anthropic.com/news/expanding-safeguards-ai-research"},"links":["https://t.co/ywj7R3N8Be","https://www.anthropic.com/news/expanding-safeguards-ai-research"],"post_id":"2134118897267728668","post_url":"https://x.com/i/status/2134118897267728668","posted_at":"2026-12-19T02:49:29+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+>
+> Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+>
+> I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+>
+> In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+>
+> If compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+>
+> To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
+>
+> Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.
+>
+> In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
+>
+> I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Expanding our safeguards on AI research**
+
+<!-- radar-text link_card.description -->
+> Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.
+
+**Links** · <https://t.co/ywj7R3N8Be> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
 ## [@joshcmorrison · 2026-12-19T04:11:11+00:00](<https://x.com/i/status/2134139458362511660>)
 
