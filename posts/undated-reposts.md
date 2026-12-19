@@ -86017,18 +86017,37 @@
 
 ## [@yingwww_ · 2026-07-05T00:24:43+00:00](<https://x.com/i/status/2073563690193027569>)
 
-<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/hvjumaWMTo"],"media":[{"duration":8.416,"format":"video/mp4","height":452,"id":"2073560704846839808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4","width":460},{"duration":5,"format":"video/mp4","height":452,"id":"2073560704402313216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4","width":460}],"post_id":"2073563687928180818","post_url":"https://x.com/i/status/2073563687928180818","posted_at":"2026-07-05T00:24:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2073563683654078857"},"reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > More: AdaJEPA for visual corruption and color changes, dynamics shifts, unseen maze layouts, and ablations on adaptation hyperparameters ➡️https://t.co/4fvE4IA2W3
 >
 > Huge thanks to my collaborator @oumaymabounou and advisors Prof.@ylecun  and Prof.@mengyer 💜
 
-**Reply to** · <https://x.com/i/status/2073563687928180818> · link only
+**Reply to** · <https://x.com/i/status/2073563687928180818>
 
 **Reposted by** @TaNGSoFT · repost time unknown
 
 **Links** · <https://arxiv.org/pdf/2606.32026> · <https://t.co/4fvE4IA2W3>
+
+### [@yingwww_ · 2026-07-05T00:24:42+00:00](<https://x.com/i/status/2073563687928180818>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563690193027569>)
+
+<!-- radar-text reply_post.text -->
+> We train a decoder for the frozen WM to visualize planning (blue frozen, red AdaJEPA). OOD data is often imagined as the closest training-domain structure. After adaptation, rollouts still decode reasonably, suggesting AdaJEPA refines while staying near learned latent manifold. https://t.co/hvjumaWMTo
+
+**Reply to** · <https://x.com/i/status/2073563683654078857> · link only
+
+**Links** · <https://t.co/hvjumaWMTo>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg>)](<https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg>)](<https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg>)
 
 ## [@hrichina · 2026-07-05T06:46:01+00:00](<https://x.com/i/status/2073659646829645968>)
 
@@ -133799,7 +133818,7 @@
 
 ## [@miaoyuJF · 2026-10-04T16:02:49+00:00](<https://x.com/i/status/2106777066787991672>)
 
-<!-- radar-post {"author":{"handle":"miaoyuJF","id":"1028284174929674246","name":"于淼"},"kind":"repost","link_card":{"title":"【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）","url":"https://jfbooks.org/products/9786269332502"},"links":["https://jfbooks.org/products/9786269332502","https://t.co/sFLnNGutae"],"post_id":"2106777066787991672","post_url":"https://x.com/i/status/2106777066787991672","posted_at":"2026-10-04T16:02:49+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"},{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
+<!-- radar-post {"author":{"handle":"miaoyuJF","id":"1028284174929674246","name":"于淼"},"kind":"repost","link_card":{"title":"【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）预售3周到货","url":"https://jfbooks.org/products/9786269332502"},"links":["https://jfbooks.org/products/9786269332502","https://t.co/sFLnNGutae"],"post_id":"2106777066787991672","post_url":"https://x.com/i/status/2106777066787991672","posted_at":"2026-10-04T16:02:49+00:00","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"},{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
 
 <!-- radar-text text -->
 > 向一直支持季风书园的读者诸君，报告一个好消息：季风出版正式启航了。
@@ -133826,7 +133845,7 @@
 
 **Reposted by** @lilaoshizuikeai, @ChenggangXu2024 · repost time unknown
 
-**【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）**
+**【季风出版】如果墙能说话：她在国安牢狱的1154天（成蕾）预售3周到货**
 
 <!-- radar-text link_card.description -->
 > 風有聲，鳴自由。 在此向一直支持我們的讀者諸君報告好消息：季風出版已正式成立。2026年10月5日，季風出版將推出第一本新書，澳籍華裔記者成蕾的自傳《如果牆能說話：她在國安牢獄的1154天》。 牆存在的所有意義，就是為了被打破的那一天。 當國家機器無情輾來，生而為人，如何保住岌岌可危的最後一點精神獨立與尊嚴？ 2020年8月，成蕾被中國國家安全局人員蒙面帶走，以涉嫌「間諜」罪投入監牢，理由是...
@@ -307465,7 +307484,7 @@
 
 ## [@zhaoyan818 · 2026-12-17T09:30:26+00:00](<https://x.com/i/status/2133495024780443915>)
 
-<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":36.2,"format":"video/mp4","height":720,"id":"2133066299391746048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4","width":1280}],"post_id":"2133162723781263520","post_url":"https://x.com/i/status/2133162723781263520","posted_at":"2026-12-16T11:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/Qoq87HUwaP"],"media":[{"duration":60.19,"format":"video/mp4","height":720,"id":"2132999186798755840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4","width":1280}],"post_id":"2132999576944578808","post_url":"https://x.com/i/status/2132999576944578808","posted_at":"2026-12-16T00:41:43+00:00"},"quotes":"https://x.com/i/status/2132999576944578808"},"quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 真诚地感谢李老师不是你李老师的关注，我已经自由了。但是我对历史和个人负责任的说，我没有抗拒警察们的抓捕，借此宝地：感谢所有关注我的网友和观众以及听众你们的关注就是支持我前行的力量，欢迎李老师来美国相互学习对自由·民主·法制人权的交流
@@ -307485,7 +307504,7 @@
 > 男子还随身佩戴了摄像设备，记录了事发过程。
 > 随后，男子被警方逮捕，被控妨碍交通及非暴力拒捕。信件和摄像设备均被警方扣押，信件内容尚未公开。
 
-**Quote** · <https://x.com/i/status/2133162723781263520> · link only
+**Quote** · <https://x.com/i/status/2133162723781263520>
 
 **Media**
 
@@ -307500,6 +307519,37 @@
 [![Photo 3](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=orig>)
+
+#### [@whyyoutouzhele · 2026-12-16T11:30:00+00:00](<https://x.com/i/status/2133162723781263520>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133447097571745862>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 特朗普为赴习近平晚宴结束记者会：“我不想让他等”
+>
+> 12月16日，特朗普在持续了一个多小时的G20峰会闭幕记者会上突然宣布：
+> “我现在得走了，你们知道为什么吗？我要和习主席共进晚餐，我不想让他等。”
+> 随后，特朗普亲自在门口迎接习近平，笑着问候：“我的朋友，你好吗？”两人握手合影后，特朗普轻拍习近平的后背，一同走入室内。
+
+**Quote** · <https://x.com/i/status/2132999576944578808>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)
+
+##### [@whyyoutouzhele · 2026-12-16T00:41:43+00:00](<https://x.com/i/status/2132999576944578808>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133162723781263520>)
+
+<!-- radar-text quote_post.quote_post.quote_post.text -->
+> “谁上习概”
+> G20峰会上，当习近平发言时，川普再度昏昏欲睡 https://t.co/Qoq87HUwaP
+
+**Links** · <https://t.co/Qoq87HUwaP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)
 
 ## [@NeoAIForecast · 2026-12-17T09:36:00+00:00](<https://x.com/i/status/2133496425237635244>)
 
@@ -311960,12 +312010,12 @@
 
 ## [@SenPeterWelch · 2026-12-18T18:45:46+00:00](<https://x.com/i/status/2133997163847795056>)
 
-<!-- radar-post {"author":{"handle":"SenPeterWelch","id":"1410590874","name":"Senator Peter Welch"},"kind":"repost","links":["https://t.co/cZnIkWMgFC"],"media":[{"duration":88.671,"format":"video/mp4","height":1920,"id":"2133997109502222336","thumbnail_url":"https://pbs.twimg.com/media/HZ17HF7XsAAKI-b.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133997109502222336/vid/avc1/1080x1920/yPcW9XeMteqt8zR6.mp4","width":1080}],"post_id":"2133997163847795056","post_url":"https://x.com/i/status/2133997163847795056","posted_at":"2026-12-18T18:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"SenPeterWelch","id":"1410590874","name":"Senator Peter Welch"},"kind":"repost","links":["https://t.co/cZnIkWMgFC"],"media":[{"duration":88.671,"format":"video/mp4","height":1920,"id":"2133997109502222336","thumbnail_url":"https://pbs.twimg.com/media/HZ17HF7XsAAKI-b.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133997109502222336/vid/avc1/1080x1920/yPcW9XeMteqt8zR6.mp4","width":1080}],"post_id":"2133997163847795056","post_url":"https://x.com/i/status/2133997163847795056","posted_at":"2026-12-18T18:45:46+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > “A 10-25% chance of catastrophe for human civilization.” https://t.co/cZnIkWMgFC
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @DKokotajlo, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/cZnIkWMgFC>
 
@@ -312405,6 +312455,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2iVh-bMAAsVia?format=jpg&amp;name=orig>)
+
+## [@dgrobinson · 2026-12-18T21:41:21+00:00](<https://x.com/i/status/2134041353504080107>)
+
+<!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","post_id":"2134041353504080107","post_url":"https://x.com/i/status/2134041353504080107","posted_at":"2026-12-18T21:41:21+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134041351062741154","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> "In addition to embedded evaluators, policymakers should require every company developing frontier AI to build and staff a powerful, well-resourced internal team that is solely focused on challenging the safety arguments in favor of each high-stakes training run or model launch."
+
+**Reply to** · <https://x.com/i/status/2134041351062741154> · shown elsewhere
+
+**Reposted by** @DKokotajlo · repost time unknown
 
 ## [@berber_jin1 · 2026-12-18T21:41:47+00:00](<https://x.com/i/status/2134041459494171132>)
 
