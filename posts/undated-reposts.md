@@ -307904,7 +307904,7 @@
 
 ## [@shellywangcat · 2026-12-17T10:46:51+00:00](<https://x.com/i/status/2133514254431199543>)
 
-<!-- radar-post {"author":{"handle":"shellywangcat","id":"1869646832961511424","name":"Shelly"},"kind":"repost","links":["https://t.co/9PyD4uCxXp"],"media":[{"duration":7,"format":"video/mp4","height":1920,"id":"2133513994887634944","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133513994887634944/img/w36zC7sJ9sBbSdGY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133513994887634944/vid/avc1/1440x1920/f04rvrcjHMNaWE5l.mp4","width":1440}],"post_id":"2133514254431199543","post_url":"https://x.com/i/status/2133514254431199543","posted_at":"2026-12-17T10:46:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liuyu1268","id":"1791354606435307520","name":"心心（Liu Yu）"},"kind":"original","links":["https://t.co/g6tO6vFw27"],"media":[{"duration":7.105,"format":"video/mp4","height":960,"id":"2132714051134181376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4","width":720}],"post_id":"2132717297114484890","post_url":"https://x.com/i/status/2132717297114484890","posted_at":"2026-12-15T06:00:02+00:00"},"quotes":"https://x.com/i/status/2132717297114484890","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"shellywangcat","id":"1869646832961511424","name":"Shelly"},"kind":"repost","links":["https://t.co/9PyD4uCxXp"],"media":[{"duration":7,"format":"video/mp4","height":1920,"id":"2133513994887634944","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133513994887634944/img/w36zC7sJ9sBbSdGY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133513994887634944/vid/avc1/1440x1920/f04rvrcjHMNaWE5l.mp4","width":1440}],"post_id":"2133514254431199543","post_url":"https://x.com/i/status/2133514254431199543","posted_at":"2026-12-17T10:46:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liuyu1268","id":"1791354606435307520","name":"心心（Liu Yu）"},"kind":"quote","links":["https://t.co/g6tO6vFw27"],"media":[{"duration":7.105,"format":"video/mp4","height":960,"id":"2132714051134181376","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4","width":720}],"post_id":"2132717297114484890","post_url":"https://x.com/i/status/2132717297114484890","posted_at":"2026-12-15T06:00:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"liuyu1268","id":"1791354606435307520","name":"心心（Liu Yu）"},"kind":"original","links":["https://t.co/KOb2tRjze5"],"media":[{"duration":25.766,"format":"video/mp4","height":960,"id":"1918596929417617408","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1918596929417617408/img/FE5_ZkTxO_bGNp78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1918596929417617408/vid/avc1/720x960/XYWQd7Mjx5eJOs76.mp4","width":720}],"post_id":"1918596994420945258","post_url":"https://x.com/i/status/1918596994420945258","posted_at":"2025-05-03T09:22:23+00:00"},"quotes":"https://x.com/i/status/1918596994420945258"},"quotes":"https://x.com/i/status/2132717297114484890","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
 
 <!-- radar-text text -->
 > 来个手版本的。现在的小孩学习是真的有福了 https://t.co/9PyD4uCxXp
@@ -307928,6 +307928,8 @@
 >
 >  #巧记英语 #心心英语 https://t.co/g6tO6vFw27
 
+**Quote** · <https://x.com/i/status/1918596994420945258>
+
 **Links** · <https://t.co/g6tO6vFw27>
 
 **Media**
@@ -307935,6 +307937,22 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg>)](<https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132714051134181376/vid/avc1/720x960/1q-cQr26Wxzt97gc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132714051134181376/img/sBKm9WQ0t1ZuafwT.jpg>)
+
+#### [@liuyu1268 · 2025-05-03T09:22:23+00:00](<https://x.com/i/status/1918596994420945258>) · Quoted by [@liuyu1268](<https://x.com/i/status/2132717297114484890>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> 速记单词（1）
+> 动物加上Y 本性全暴露。
+>
+> #英语学习 #速记单词 #英语 #心心英语 #LearnEnglish #ESL #English https://t.co/KOb2tRjze5
+
+**Links** · <https://t.co/KOb2tRjze5>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/1918596929417617408/img/FE5_ZkTxO_bGNp78.jpg>)](<https://video.twimg.com/amplify_video/1918596929417617408/vid/avc1/720x960/XYWQd7Mjx5eJOs76.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/1918596929417617408/vid/avc1/720x960/XYWQd7Mjx5eJOs76.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/1918596929417617408/img/FE5_ZkTxO_bGNp78.jpg>)
 
 ## [@ViC305 · 2026-12-17T11:00:01+00:00](<https://x.com/i/status/2133517565670674551>)
 
