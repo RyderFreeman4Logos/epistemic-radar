@@ -127850,6 +127850,37 @@
 >
 > 完
 
+## [@dgrobinson · 2026-09-28T01:34:35+00:00](<https://x.com/i/status/2104384240431374737>)
+
+<!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","post_id":"2104384240431374737","post_url":"https://x.com/i/status/2104384240431374737","posted_at":"2026-09-28T01:34:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"reply","post_id":"2104272640357626005","post_url":"https://x.com/i/status/2104272640357626005","posted_at":"2026-09-27T18:11:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ericneyman","id":"1520538457","name":"Eric Neyman"},"kind":"quote","post_id":"2104264519350731063","post_url":"https://x.com/i/status/2104264519350731063","posted_at":"2026-09-27T17:38:51+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2104080195485389259"},"reply_to":"https://x.com/i/status/2104264519350731063"},"quotes":"https://x.com/i/status/2104272640357626005","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> 💯 "I'm not convinced that racing to RSI is actually a prisoners dilemma - I think it might actually just be insane and hubristic in the way it naively appears to normal people such that additional unilateral restraint is in fact rational and moral."
+
+**Quote** · <https://x.com/i/status/2104272640357626005>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+### [@_NathanCalvin · 2026-09-27T18:11:07+00:00](<https://x.com/i/status/2104272640357626005>) · Quoted by [@dgrobinson](<https://x.com/i/status/2104384240431374737>)
+
+<!-- radar-text quote_post.text -->
+> I'm not convinced that racing to RSI is actually a prisoners dilemma - I think it might actually just be insane and hubristic in the way it naively appears to normal people such that additional unilateral restraint is in fact rational and moral.&#32;
+>
+> The bar for believing your activities in the not too distant future might cause mass casualties or extinction but that you should proceed anyway should be very high, and I don't think Anthropic has met that bar (I think some of the cold war arms races were also not individually rational either!).&#32;
+>
+> I was more sympathetic to them continuing to race at earlier times but as we are getting closer it just seems harder and harder to justify.&#32;
+>
+> Anyway I obviously believe that "they should just slow or stop unilaterally" is not a plan - we need to address competitive dynamics and not make leave this up to their choice. But I do think when Dario says ~"I agree with Jacob Coxon that the thing I am doing is gambling with everyones lives" the appropriate reaction is not "ah that makes sense, classic arms race" its "WTF why are you doing that."
+
+**Reply to** · <https://x.com/i/status/2104264519350731063>
+
+#### [@ericneyman · 2026-09-27T17:38:51+00:00](<https://x.com/i/status/2104264519350731063>) · Reply context for [@_NathanCalvin](<https://x.com/i/status/2104272640357626005>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> I see many AI safety people reacting positively to this. I think it's funny, but the skit doesn't convey that Dario's position makes a lot of sense. It's a classic arms-race situation, where everyone would be better off if everyone slowed down/paused.
+
+**Quote** · <https://x.com/i/status/2104080195485389259> · shown elsewhere
+
 ## [@HumanHarlan · 2026-09-28T02:27:05+00:00](<https://x.com/i/status/2104397455190294853>)
 
 <!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/2QEfV56rSh"],"media":[{"height":1148,"id":"2104396232148062208","type":"photo","url":"https://pbs.twimg.com/media/HTRROTvbEAAfJXw.jpg","width":2040}],"post_id":"2104397455190294853","post_url":"https://x.com/i/status/2104397455190294853","posted_at":"2026-09-28T02:27:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},"kind":"original","links":["https://ifanyonebuildsit.com/march","https://t.co/2gcqsqjCLg","https://t.co/EDVszzGtSH"],"media":[{"height":1291,"id":"2077231617891020800","type":"photo","url":"https://pbs.twimg.com/media/HNPPJpyasAACqhZ.jpg","width":2294}],"post_id":"2077231637893664798","post_url":"https://x.com/i/status/2077231637893664798","posted_at":"2026-07-15T03:19:50+00:00"},"quotes":"https://x.com/i/status/2077231637893664798","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
