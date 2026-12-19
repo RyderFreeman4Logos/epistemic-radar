@@ -312606,14 +312606,14 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:11+00:00](<https://x.com/i/status/2134011614433317272>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011614433317272","post_url":"https://x.com/i/status/2134011614433317272","posted_at":"2026-12-18T19:43:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011602773201112","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011614433317272","post_url":"https://x.com/i/status/2134011614433317272","posted_at":"2026-12-18T19:43:11+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011602773201112","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > Nobody at AI labs knows how to deeply align models. Our alignment methods boil down to patching everything we can see. I don’t expect this to scale. Worse, if we patch every small issue there’s no clear warning before disaster. And we’re going too fast to listen to subtle doubts
 
 **Reply to** · <https://x.com/i/status/2134011602773201112> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @wuzhige4pixel · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
@@ -312826,6 +312826,33 @@
 
 **Reposted by** @Friedrich4th · repost time unknown
 
+## [@AIatMeta · 2026-12-18T21:16:08+00:00](<https://x.com/i/status/2134035004175028414>)
+
+<!-- radar-post {"author":{"handle":"AIatMeta","id":"1034844617261248512","name":"AI at Meta"},"kind":"repost","links":["https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/uSRQVjUGNF"],"media":[{"height":2160,"id":"2134034888265510912","type":"photo","url":"https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk.jpg","width":2160},{"height":2019,"id":"2134034912089182208","type":"photo","url":"https://pbs.twimg.com/media/HZ2dcilbkAAJYq6.jpg","width":1801}],"post_id":"2134035004175028414","post_url":"https://x.com/i/status/2134035004175028414","posted_at":"2026-12-18T21:16:08+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU.
+>
+> Muse Glimmer 1.5 is built on the same efficient architecture of Muse Glimmer 1.0 and is fully retrained to reach performance previously only possible with hundreds of billions of parameters. It marks a major leap in agentic and coding capability, reasons more efficiently with fewer tool calls, and runs faster on local hardware, making it the best locally deployable model of its size.
+>
+> We’re releasing Muse Glimmer 1.5 under Apache 2.0 along with muse-inference, an open source local inference package optimized for Muse Glimmer 1.5.
+>
+> Learn more on our research blog: https://t.co/uSRQVjUGNF
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://research.meta.ai/blog/muse-glimmer-1-5> · <https://t.co/uSRQVjUGNF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2dbJ1bMAAxlXk?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ2dcilbkAAJYq6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2dcilbkAAJYq6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2dcilbkAAJYq6?format=jpg&amp;name=orig>)
+
 ## [@w01fe · 2026-12-18T21:36:38+00:00](<https://x.com/i/status/2134040166117658952>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/ii1P2Yx5lP","https://t.co/zu01g4qhqd","https://www.techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out/"],"media":[{"height":836,"id":"2134040028158529536","type":"photo","url":"https://pbs.twimg.com/media/HZ2iGVbakAAfVR6.png","width":1522}],"post_id":"2134040166117658952","post_url":"https://x.com/i/status/2134040166117658952","posted_at":"2026-12-18T21:36:38+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -312929,6 +312956,19 @@
 > download the weights → https://t.co/gNcopvc1bS
 
 **Links** · <http://dev.meta.ai> · <http://dev.meta.ai/platform/models/download/muse-glimmer-1-5> · <https://research.meta.ai/blog/muse-glimmer-1-5> · <https://t.co/G3uoRmwR8M> · <https://t.co/gNcopvc1bS> · <https://t.co/yHdY7CZmZE>
+
+## [@matthew_d_white · 2026-12-18T22:21:02+00:00](<https://x.com/i/status/2134051336643805307>)
+
+<!-- radar-post {"author":{"handle":"matthew_d_white","id":"2375883943","name":"Matt White"},"kind":"repost","post_id":"2134051336643805307","post_url":"https://x.com/i/status/2134051336643805307","posted_at":"2026-12-18T22:21:02+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Dear friends,
+>
+> I hate to be the bearer of bad news but there is more troubling legislation being proposed that could have a chilling effect on the U.S. open model ecosystem and further centralize intelligence behind the APIs of the incumbent labs.
+>
+> (1/6)
+
+**Reposted by** @songjun · repost time unknown
 
 ## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
 
