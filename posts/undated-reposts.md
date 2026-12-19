@@ -291777,7 +291777,7 @@
 **谷歌10年**
 
 <!-- radar-text link_card.description -->
-> 2026 年 10 月 10 日，是我在谷歌工作满 10 年的日子。10 年的时间，无论从怎样的角度来总结，都会顾此失彼。于是不妨以平铺直叙的方式，记录下心中的所思所想。 我是 2004 年进入清华计算机系学习的。谷歌对于我这样在 2000 年代成长起来的程序员来说，意义远远大于一个普通的“IT 大公司”。我还记得 Gmail 开放 Beta 注册时，在那个免费邮箱容量普遍只有 30–100 M
+> 2026 年 12 月 12 日，是我在谷歌工作满 10 年的日子。10 年的时间，无论从怎样的角度来总结，都会顾此失彼。于是不妨以平铺直叙的方式，记录下心中的所思所想。 我是 2004 年进入清华计算机系学习的。谷歌对于我这样在 2000 年代成长起来的程序员来说，意义远远大于一个普通的“IT 大公司”。我还记得 Gmail 开放 Beta 注册时，在那个免费邮箱容量普遍只有 30–100 M
 
 **Links** · <https://blog.yiyu.me/2026/12/12/10years-at-google/> · <https://t.co/OazbzwsyL1>
 
@@ -312154,7 +312154,7 @@
 
 ## [@Kenntnis22 · 2026-12-18T12:46:04+00:00](<https://x.com/i/status/2133906642160828607>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2133884727983505408","modified_at":"1970-01-01T00:00:00.000Z","title":"英国工党政府要改上议院为间接民选的参议院，他是怎么想的？"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/47uiR4s61h","https://x.com/i/article/2133884727983505408"],"post_id":"2133906642160828607","post_url":"https://x.com/i/status/2133906642160828607","posted_at":"2026-12-18T12:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-18T12:46:04.000Z","id":"2133884727983505408","modified_at":"2026-12-18T12:46:04.000Z","title":"英国工党政府要改上议院为间接民选的参议院，他是怎么想的？"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/47uiR4s61h","https://x.com/i/article/2133884727983505408"],"post_id":"2133906642160828607","post_url":"https://x.com/i/status/2133906642160828607","posted_at":"2026-12-18T12:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/47uiR4s61h
@@ -313560,7 +313560,7 @@
 
 ## [@zhijianliu · 2026-12-18T22:18:47+00:00](<https://x.com/i/status/2134050771385937970>)
 
-<!-- radar-post {"author":{"handle":"zhijianliu","id":"935720735707926528","name":"Zhijian Liu"},"kind":"repost","post_id":"2134050771385937970","post_url":"https://x.com/i/status/2134050771385937970","posted_at":"2026-12-18T22:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"original","links":["http://dev.meta.ai","http://dev.meta.ai/platform/models/download/muse-glimmer-1-5","https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/G3uoRmwR8M","https://t.co/gNcopvc1bS","https://t.co/yHdY7CZmZE"],"post_id":"2134033548860620803","post_url":"https://x.com/i/status/2134033548860620803","posted_at":"2026-12-18T21:10:21+00:00"},"quotes":"https://x.com/i/status/2134033548860620803","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"zhijianliu","id":"935720735707926528","name":"Zhijian Liu"},"kind":"repost","post_id":"2134050771385937970","post_url":"https://x.com/i/status/2134050771385937970","posted_at":"2026-12-18T22:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["http://dev.meta.ai","http://dev.meta.ai/platform/models/download/muse-glimmer-1-5","https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/G3uoRmwR8M","https://t.co/gNcopvc1bS","https://t.co/yHdY7CZmZE"],"post_id":"2134033548860620803","post_url":"https://x.com/i/status/2134033548860620803","posted_at":"2026-12-18T21:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["https://t.co/EHappkzutv"],"media":[{"height":1273,"id":"2134033327203971072","type":"photo","url":"https://pbs.twimg.com/media/HZ2cASbWcAADD3-.jpg","width":2143},{"height":1189,"id":"2134033348649504769","type":"photo","url":"https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY.jpg","width":1898}],"post_id":"2134033545391681651","post_url":"https://x.com/i/status/2134033545391681651","posted_at":"2026-12-18T21:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"original","links":["https://t.co/6WOxDPBeVE"],"media":[{"height":2019,"id":"2134033162766311424","type":"photo","url":"https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq.jpg","width":1801}],"post_id":"2134033542409601057","post_url":"https://x.com/i/status/2134033542409601057","posted_at":"2026-12-18T21:10:19+00:00"},"reply_to":"https://x.com/i/status/2134033542409601057"},"reply_to":"https://x.com/i/status/2134033545391681651"},"quotes":"https://x.com/i/status/2134033548860620803","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Muse Glimmer 1.5 ships with our DFlash 2 drafters ⚡
@@ -313579,7 +313579,45 @@
 > more on our research → https://t.co/yHdY7CZmZE&#32;
 > download the weights → https://t.co/gNcopvc1bS
 
+**Reply to** · <https://x.com/i/status/2134033545391681651>
+
 **Links** · <http://dev.meta.ai> · <http://dev.meta.ai/platform/models/download/muse-glimmer-1-5> · <https://research.meta.ai/blog/muse-glimmer-1-5> · <https://t.co/G3uoRmwR8M> · <https://t.co/gNcopvc1bS> · <https://t.co/yHdY7CZmZE>
+
+#### [@alexandr_wang · 2026-12-18T21:10:20+00:00](<https://x.com/i/status/2134033545391681651>) · Reply context for [@alexandr_wang](<https://x.com/i/status/2134033548860620803>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> 2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supported hardware. that gives it room for a big repo and a long tool history. https://t.co/EHappkzutv
+
+**Reply to** · <https://x.com/i/status/2134033542409601057>
+
+**Links** · <https://t.co/EHappkzutv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2cASbWcAADD3-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2cASbWcAADD3-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2cASbWcAADD3-?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY?format=jpg&amp;name=orig>)
+
+##### [@alexandr_wang · 2026-12-18T21:10:19+00:00](<https://x.com/i/status/2134033542409601057>) · Reply context for [@alexandr_wang](<https://x.com/i/status/2134033545391681651>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> 🚨 OPEN MODEL ALERT 🚨&#32;
+>
+> 1/ muse glimmer 1.5 is here as our next open model!
+>
+> same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. https://t.co/6WOxDPBeVE
+
+**Links** · <https://t.co/6WOxDPBeVE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq?format=jpg&amp;name=orig>)
 
 ## [@matthew_d_white · 2026-12-18T22:21:02+00:00](<https://x.com/i/status/2134051336643805307>)
 
@@ -313881,7 +313919,7 @@
 
 ## [@Kenntnis22 · 2026-12-19T01:50:58+00:00](<https://x.com/i/status/2134104169845813725>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2134091601316126720","modified_at":"1970-01-01T00:00:00.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-19T01:50:58.000Z","id":"2134091601316126720","modified_at":"2026-12-19T01:54:03.000Z","title":"从圣诞到元宵：2026—2027 全球主要城市节庆活动情况汇总（持续更新）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/NOhvuFJ1GF","https://x.com/i/article/2134091601316126720"],"post_id":"2134104169845813725","post_url":"https://x.com/i/status/2134104169845813725","posted_at":"2026-12-19T01:50:58+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/NOhvuFJ1GF
