@@ -312392,6 +312392,44 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@coolish · 2026-12-18T14:50:48+00:00](<https://x.com/i/status/2133938032248320032>)
+
+<!-- radar-post {"author":{"handle":"coolish","id":"28754022","name":"paulwei"},"kind":"repost","links":["https://t.co/tF4DR3UXKT"],"media":[{"height":545,"id":"2133937166627840000","type":"photo","url":"https://pbs.twimg.com/media/HZ1EjAXbIAAX05u.jpg","width":1473}],"post_id":"2133938032248320032","post_url":"https://x.com/i/status/2133938032248320032","posted_at":"2026-12-18T14:50:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Rainmaker1973","id":"177101260","name":"Massimo"},"kind":"original","links":["https://t.co/ZNtbchDMnt"],"media":[{"duration":300.778,"format":"video/mp4","height":4368,"id":"2133445522824556544","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4","width":3840}],"post_id":"2133924007648936106","post_url":"https://x.com/i/status/2133924007648936106","posted_at":"2026-12-18T13:55:04+00:00"},"quotes":"https://x.com/i/status/2133924007648936106","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 感谢 Massimo @Rainmaker1973 的转发支持。
+>
+> 这是 @elonmusk 口中 “X上最好的账号之一”，
+> 我也常看他来刺激灵感。 https://t.co/tF4DR3UXKT
+
+**Quote** · <https://x.com/i/status/2133924007648936106>
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/tF4DR3UXKT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ1EjAXbIAAX05u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ1EjAXbIAAX05u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ1EjAXbIAAX05u?format=jpg&amp;name=orig>)
+
+### [@Rainmaker1973 · 2026-12-18T13:55:04+00:00](<https://x.com/i/status/2133924007648936106>) · Quoted by [@coolish](<https://x.com/i/status/2133938032248320032>)
+
+<!-- radar-text quote_post.text -->
+> The scene depicting the passage through the black hole in Interstellar
+> was reportedly recreated from a first-person perspective with AI.
+>
+> Wild. https://t.co/ZNtbchDMnt
+
+**Links** · <https://t.co/ZNtbchDMnt>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg>)](<https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133445522824556544/vid/avc1/2160x2456/0S-PQdtQ4aPm1gGR.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133445522824556544/img/DEn9MW9ALT5UOFdF.jpg>)
+
 ## [@lasse_ai · 2026-12-18T14:52:07+00:00](<https://x.com/i/status/2133938364285947971>)
 
 <!-- radar-post {"author":{"handle":"lasse_ai","id":"4581626896","name":"Lasse"},"kind":"repost","media":[{"height":1152,"id":"2133937366821634049","type":"photo","url":"https://pbs.twimg.com/media/HZ1EuqJWAAEkwTv.jpg","width":864}],"post_id":"2133938364285947971","post_url":"https://x.com/i/status/2133938364285947971","posted_at":"2026-12-18T14:52:07+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -313877,6 +313915,45 @@
 > Italian Job literally outsmarted them all.
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@shitunote · 2026-12-19T01:19:30+00:00](<https://x.com/i/status/2134096250794582417>)
+
+<!-- radar-post {"author":{"handle":"shitunote","id":"1888068903794102272","name":"马识途"},"kind":"repost","links":["https://t.co/2vqRPZJJOT"],"media":[{"duration":60,"format":"video/mp4","height":720,"id":"2134095704394186752","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134095704394186752/img/v57S0ma6JzFP6D5D.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134095704394186752/vid/avc1/1280x720/YdyJRssbI3BZKRei.mp4","width":1280}],"post_id":"2134096250794582417","post_url":"https://x.com/i/status/2134096250794582417","posted_at":"2026-12-19T01:19:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"shitunote","id":"1888068903794102272","name":"马识途"},"kind":"original","links":["https://t.co/FM4SOPLdgL","https://x.com/WaFFsdzAiNop/status/2133036441475101088/video/1"],"media":[{"duration":61.801,"format":"video/mp4","height":1080,"id":"2133035407893819392","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133035407893819392/img/JlVAot3GGi4G5eYL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133035407893819392/vid/avc1/1920x1080/57D_3lqx7Yh-YAt5.mp4","width":1920}],"post_id":"2133364650268053975","post_url":"https://x.com/i/status/2133364650268053975","posted_at":"2026-12-17T00:52:23+00:00"},"quotes":"https://x.com/i/status/2133364650268053975","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 复现的版本&#32;
+> 画面差不多&#32;
+> 音乐新做的
+>
+> 音乐不一样
+> 感觉也不一样了 https://t.co/2vqRPZJJOT
+
+**Quote** · <https://x.com/i/status/2133364650268053975>
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/2vqRPZJJOT>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134095704394186752/img/v57S0ma6JzFP6D5D.jpg>)](<https://video.twimg.com/amplify_video/2134095704394186752/vid/avc1/1280x720/YdyJRssbI3BZKRei.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134095704394186752/vid/avc1/1280x720/YdyJRssbI3BZKRei.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134095704394186752/img/v57S0ma6JzFP6D5D.jpg>)
+
+### [@shitunote · 2026-12-17T00:52:23+00:00](<https://x.com/i/status/2133364650268053975>) · Quoted by [@shitunote](<https://x.com/i/status/2134096250794582417>)
+
+<!-- radar-text quote_post.text -->
+> 这个视频太美了！&#32;
+> 一个叫 像素诗人公子慕辰 抖音/视频号做的
+> 我准备复现一下 💪 https://t.co/FM4SOPLdgL
+
+**Links** · <https://t.co/FM4SOPLdgL> · <https://x.com/WaFFsdzAiNop/status/2133036441475101088/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133035407893819392/img/JlVAot3GGi4G5eYL.jpg>)](<https://video.twimg.com/amplify_video/2133035407893819392/vid/avc1/1920x1080/57D_3lqx7Yh-YAt5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133035407893819392/vid/avc1/1920x1080/57D_3lqx7Yh-YAt5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133035407893819392/img/JlVAot3GGi4G5eYL.jpg>)
 
 ## [@BillAckman · 2026-12-19T01:34:30+00:00](<https://x.com/i/status/2134100024854282680>)
 
