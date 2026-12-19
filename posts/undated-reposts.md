@@ -72144,7 +72144,7 @@
 **New Compute Partnership with Anthropic**
 
 <!-- radar-text link_card.description -->
-> SpaceXSI has signed an agreement with Anthropic to provide access to Colossus 1.
+> SpaceXSI has signed an agreement with Anthropic to provide access to Colossus I.
 
 **Links** · <https://t.co/5H0ODEAwOg> · <https://x.ai/news/anthropic-compute-partnership>
 
