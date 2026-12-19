@@ -316115,6 +316115,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
 
+## [@OptiMiserJoe · 2026-12-19T15:42:05+00:00](<https://x.com/i/status/2134313325185905076>)
+
+<!-- radar-post {"author":{"handle":"OptiMiserJoe","id":"1795527966966882304","name":"SubatomicArticles"},"kind":"repost","links":["https://t.co/I82tOzunzd","https://www.projectmordecai.org/"],"post_id":"2134313325185905076","post_url":"https://x.com/i/status/2134313325185905076","posted_at":"2026-12-19T15:42:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133822698040246749","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> I grew up Christian. Some of my thinking about AI has been influenced by my experiences grappling with Christian theology.&#32;
+> And the recently-launched Project Mordecai looks at AI explicitly through a Christian lens. https://t.co/I82tOzunzd
+> I contest the claim that Christian thought has been unfairly ignored.
+> One specific lesson I drew from Christianity is that many humans are quite okay with the idea of living in a world cultivated by a benevolent deity with humanity's interests at heart. Even someone as violently allergic to paternalism as I can recognize many opportunities for a just God to nudge the human experience in healthier directions.
+> Nonetheless, the lessons only stretch so far. Much of Christian theology and epistemology has been held back by the need to explain why, if the world is so cultivated, it does not actually look that way. And the Christian conception of heaven is depressingly vague, despite Christians having had millennia to imagine it.
+> 3/10, there are better schools of thought to study.
+
+**Reply to** · <https://x.com/i/status/2133822698040246749> · archived separately
+
+**Reposted by** @liron · repost time unknown
+
+**Links** · <https://t.co/I82tOzunzd> · <https://www.projectmordecai.org/>
+
 ## [@NeelNanda5 · 2026-12-19T15:59:41+00:00](<https://x.com/i/status/2134317755100803489>)
 
 <!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134317755100803489","post_url":"https://x.com/i/status/2134317755100803489","posted_at":"2026-12-19T15:59:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ysbhalgat","id":"4903766958","name":"Yash Bhalgat"},"kind":"quote","post_id":"2134234415148531892","post_url":"https://x.com/i/status/2134234415148531892","posted_at":"2026-12-19T10:28:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936"},"quotes":"https://x.com/i/status/2134234415148531892","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
