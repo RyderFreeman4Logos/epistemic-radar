@@ -311852,10 +311852,12 @@
 
 ## [@patio11 · 2026-12-18T09:57:36+00:00](<https://x.com/i/status/2133864249344798784>)
 
-<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","link_card":{"title":"The Full Story of the FAA's Hiring Scandal","url":"https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"},"links":["https://t.co/8c01bz4t1Y","https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"],"post_id":"2133864249344798784","post_url":"https://x.com/i/status/2133864249344798784","posted_at":"2026-12-18T09:57:36+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","link_card":{"title":"The Full Story of the FAA's Hiring Scandal","url":"https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"},"links":["https://t.co/8c01bz4t1Y","https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"],"post_id":"2133864249344798784","post_url":"https://x.com/i/status/2133864249344798784","posted_at":"2026-12-18T09:57:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"quote","links":["https://t.co/zey5yReZoO"],"media":[{"height":1180,"id":"2133590925096206336","type":"photo","url":"https://pbs.twimg.com/media/HZwJpGJbQAAlL1v.jpg","width":939},{"height":1042,"id":"2133590925112963072","type":"photo","url":"https://pbs.twimg.com/media/HZwJpGNa8AA38zP.jpg","width":943}],"post_id":"2133590929143702014","post_url":"https://x.com/i/status/2133590929143702014","posted_at":"2026-12-17T15:51:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EricM_Katz","id":"872421781","name":"Eric Katz"},"kind":"original","link_card":{"title":"Trump Pushed a Payout for White FAA Applicants Who Claimed Discrimination","url":"https://www.washingtonsun.com/whitehouse/trump-discrimination-lawsuit-faa-white-applicants"},"links":["https://t.co/LvnXk2SYn2","https://www.washingtonsun.com/whitehouse/trump-discrimination-lawsuit-faa-white-applicants"],"post_id":"2133580434105610260","post_url":"https://x.com/i/status/2133580434105610260","posted_at":"2026-12-17T15:09:50+00:00"},"quotes":"https://x.com/i/status/2133580434105610260"},"reply_to":"https://x.com/i/status/2133590929143702014","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > @tracewoodgrains I will, optimistically, assume people not familiar with this story or your reporting on it ( https://t.co/8c01bz4t1Y ) may not be aware of the following facts:
+
+**Reply to** · <https://x.com/i/status/2133590929143702014>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -311865,6 +311867,41 @@
 > Inside a decade of struggle to bring a scandal to light
 
 **Links** · <https://t.co/8c01bz4t1Y> · <https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring>
+
+### [@tracewoodgrains · 2026-12-17T15:51:32+00:00](<https://x.com/i/status/2133590929143702014>) · Reply context for [@patio11](<https://x.com/i/status/2133864249344798784>)
+
+<!-- radar-text reply_post.text -->
+> Anyone can take the questionnaire for themselves and see, beyond question, that it was indefensible. This is a case of the FAA having done something genuinely terrible, and it’s a black mark against Democrats that only Republicans would fix it. https://t.co/zey5yReZoO
+
+**Quote** · <https://x.com/i/status/2133580434105610260>
+
+**Links** · <https://t.co/zey5yReZoO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwJpGJbQAAlL1v?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwJpGJbQAAlL1v.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwJpGJbQAAlL1v?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZwJpGNa8AA38zP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZwJpGNa8AA38zP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZwJpGNa8AA38zP?format=jpg&amp;name=orig>)
+
+#### [@EricM_Katz · 2026-12-17T15:09:50+00:00](<https://x.com/i/status/2133580434105610260>) · Quoted by [@tracewoodgrains](<https://x.com/i/status/2133590929143702014>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> NEW: FAA recently paid out $68M to white job applicants who said they were discriminated against.&#32;
+>
+> It only settled after Trump and Sean Duffy directly intervened, overruling legal advice. "This is exactly the kind of thing we should settle," Trump said.
+>
+> https://t.co/LvnXk2SYn2
+
+**Trump Pushed a Payout for White FAA Applicants Who Claimed Discrimination**
+
+<!-- radar-text reply_post.quote_post.link_card.description -->
+> Government lawyers advised the administration not to settle — it did anyway.
+
+**Links** · <https://t.co/LvnXk2SYn2> · <https://www.washingtonsun.com/whitehouse/trump-discrimination-lawsuit-faa-white-applicants>
 
 ## [@zcode_ai · 2026-12-18T10:20:52+00:00](<https://x.com/i/status/2133870101468258418>)
 
@@ -313569,6 +313606,20 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=orig>)
+
+## [@iGottZ · 2026-12-19T01:04:42+00:00](<https://x.com/i/status/2134092524939558955>)
+
+<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2134092524939558955","post_url":"https://x.com/i/status/2134092524939558955","posted_at":"2026-12-19T01:04:42+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> oh and let's not forget abliterated / uncensored (1 / 5 / 10 concurrency):
+> orcarouter abliterated GGUF, llama.cpp: 58 / 133 / 190
+> AtomicChat Uncensored Q4_K_M, llama.cpp: 54 / 115 / 162
+> AtomicChat Uncensored BF16, SGLang recipe: 50 / 126 / 166
+> on my load none answered more objectively than stock. AtomicChat made up more and broke format more, orcarouter stayed close to stock.
+> Italian Job literally outsmarted them all.
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@BillAckman · 2026-12-19T01:34:30+00:00](<https://x.com/i/status/2134100024854282680>)
 
