@@ -313373,14 +313373,14 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:08+00:00](<https://x.com/i/status/2134011602773201112>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011602773201112","post_url":"https://x.com/i/status/2134011602773201112","posted_at":"2026-12-18T19:43:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011590790008958","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011602773201112","post_url":"https://x.com/i/status/2134011602773201112","posted_at":"2026-12-18T19:43:08+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011590790008958","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > Models are getting better and better at hiding their thinking, planning and deception. We’re rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It’s like doing airplane safety but the plane may be trying to trick you
 
 **Reply to** · <https://x.com/i/status/2134011590790008958> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @TheZvi · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:11+00:00](<https://x.com/i/status/2134011614433317272>)
 
