@@ -312016,6 +312016,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl?format=jpg&amp;name=orig>)
 
+## [@OptiMiserJoe · 2026-12-18T16:26:04+00:00](<https://x.com/i/status/2133962009205145919>)
+
+<!-- radar-post {"author":{"handle":"OptiMiserJoe","id":"1795527966966882304","name":"SubatomicArticles"},"kind":"repost","link_card":{"title":"Digital Agents Can Act Through Humans and Robots - Machine Intelligence Research Institute","url":"https://intelligence.org/2026/12/17/digital-agents-can-act-through-humans-and-robots/"},"links":["https://intelligence.org/2026/12/17/digital-agents-can-act-through-humans-and-robots/","https://t.co/2pB4hbJk4u"],"post_id":"2133962009205145919","post_url":"https://x.com/i/status/2133962009205145919","posted_at":"2026-12-18T16:26:04+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> "AIs are stuck in computers." They'll be able to act through hired or manipulated humans, and by controlling machines.&#32;
+> https://t.co/2pB4hbJk4u
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Digital Agents Can Act Through Humans and Robots - Machine Intelligence Research Institute**
+
+<!-- radar-text link_card.description -->
+> View the official memo here.
+
+**Links** · <https://intelligence.org/2026/12/17/digital-agents-can-act-through-humans-and-robots/> · <https://t.co/2pB4hbJk4u>
+
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
 <!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":710,"id":"2133660344962965504","type":"photo","url":"https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z.jpg","width":1272}],"post_id":"2133660347018162522","post_url":"https://x.com/i/status/2133660347018162522","posted_at":"2026-12-17T20:27:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133660330526228907"},"reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -312604,6 +312621,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ2Vw-VbUAAClHG?format=jpg&amp;name=orig>)
 
+## [@m_bourgon · 2026-12-18T20:56:28+00:00](<https://x.com/i/status/2134030056892895275>)
+
+<!-- radar-post {"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"repost","link_card":{"title":"The OG AI safety group siding with OpenAI","url":"https://www.politico.com/newsletters/decoded-by-politico/2026/12/18/the-og-ai-safety-group-siding-with-openai-01220243"},"links":["https://t.co/gWoParrtG5","https://www.politico.com/newsletters/decoded-by-politico/2026/12/18/the-og-ai-safety-group-siding-with-openai-01220243"],"post_id":"2134030056892895275","post_url":"https://x.com/i/status/2134030056892895275","posted_at":"2026-12-18T20:56:28+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> Had a fun time chatting with @BrendanBordelon for POLITICO Decoded, out today. Boy, that headline sure is a stretch though 😅
+>
+> Podcast link below 👇
+>
+> https://t.co/gWoParrtG5
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**The OG AI safety group siding with OpenAI**
+
+<!-- radar-text link_card.description -->
+> Decoded by POLITICO spoke with Malo Bourgon, CEO of the Machine Intelligence Research Institute, about his push to convince Washington and the international community to pause frontier AI development.
+
+**Links** · <https://t.co/gWoParrtG5> · <https://www.politico.com/newsletters/decoded-by-politico/2026/12/18/the-og-ai-safety-group-siding-with-openai-01220243>
+
 ## [@Friedrich4th · 2026-12-18T21:08:58+00:00](<https://x.com/i/status/2134033203216445813>)
 
 <!-- radar-post {"author":{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"},"kind":"repost","post_id":"2134033203216445813","post_url":"https://x.com/i/status/2134033203216445813","posted_at":"2026-12-18T21:08:58+00:00","repost_time":null,"reposted_by":[{"handle":"Friedrich4th","id":"1137214474044051457","name":"佛瑞德里希4th😷"}]} -->
@@ -312753,6 +312790,23 @@
 [![Photo 3](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=orig>)
+
+## [@HumanHarlan · 2026-12-18T23:41:00+00:00](<https://x.com/i/status/2134071462889988307>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/1ow1eskHi1"],"media":[{"duration":118.5,"format":"video/mp4","height":720,"id":"2134070253718261760","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4","width":720}],"post_id":"2134071462889988307","post_url":"https://x.com/i/status/2134071462889988307","posted_at":"2026-12-18T23:41:00+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
+
+<!-- radar-text text -->
+> .@So8res: "And so this is the danger; that we don't know how to hit the narrow target for one of these utopias that people like to imagine." https://t.co/1ow1eskHi1
+
+**Reposted by** @MIRIBerkeley · repost time unknown
+
+**Links** · <https://t.co/1ow1eskHi1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
