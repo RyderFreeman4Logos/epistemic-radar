@@ -307410,12 +307410,114 @@
 
 ## [@candymbs · 2026-12-17T06:36:45+00:00](<https://x.com/i/status/2133451315393044593>)
 
-<!-- radar-post {"author":{"handle":"candymbs","id":"1984436296824115200","name":"刘所长不是你所长（被逼成反贼的小粉红）"},"kind":"repost","post_id":"2133451315393044593","post_url":"https://x.com/i/status/2133451315393044593","posted_at":"2026-12-17T06:36:45+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"candymbs","id":"1984436296824115200","name":"刘所长不是你所长（被逼成反贼的小粉红）"},"kind":"repost","post_id":"2133451315393044593","post_url":"https://x.com/i/status/2133451315393044593","posted_at":"2026-12-17T06:36:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":36.2,"format":"video/mp4","height":720,"id":"2133066299391746048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4","width":1280}],"post_id":"2133162723781263520","post_url":"https://x.com/i/status/2133162723781263520","posted_at":"2026-12-16T11:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/Qoq87HUwaP"],"media":[{"duration":60.19,"format":"video/mp4","height":720,"id":"2132999186798755840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4","width":1280}],"post_id":"2132999576944578808","post_url":"https://x.com/i/status/2132999576944578808","posted_at":"2026-12-16T00:41:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/dPoxQhXToF"],"media":[{"duration":23.8,"format":"video/mp4","height":720,"id":"2123259675093372929","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4","width":1280},{"duration":8.066,"format":"video/mp4","height":1280,"id":"2123259718424752128","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4","width":720}],"post_id":"2123259971844317252","post_url":"https://x.com/i/status/2123259971844317252","posted_at":"2026-11-19T03:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/id110LcpII"],"media":[{"duration":91.933,"format":"video/mp4","height":720,"id":"2123040558826377216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4","width":1280},{"duration":108.033,"format":"video/mp4","height":720,"id":"2123040558838902784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4","width":1280},{"duration":38.7,"format":"video/mp4","height":720,"id":"2123040558864056320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4","width":1280}],"post_id":"2123048578897875285","post_url":"https://x.com/i/status/2123048578897875285","posted_at":"2026-11-18T13:40:00+00:00"},"quotes":"https://x.com/i/status/2123048578897875285"},"quotes":"https://x.com/i/status/2123259971844317252"},"quotes":"https://x.com/i/status/2132999576944578808"},"quotes":"https://x.com/i/status/2133162723781263520"},"reply_to":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > @whyyoutouzhele 赵岩记者。因帮助百姓维权发声而被党国多次常年迫害。曾被判刑。 多年前去美国并且已经获得身份。 这是真正的异议人士。而不是那种为了假庇护表演 骗取身份后就停止表演的骗子
 
+**Reply to** · <https://x.com/i/status/2133447097571745862>
+
 **Reposted by** @Reborn_in_Dawn · repost time unknown
+
+### [@whyyoutouzhele · 2026-12-17T06:20:00+00:00](<https://x.com/i/status/2133447097571745862>) · Reply context for [@candymbs](<https://x.com/i/status/2133451315393044593>)
+
+<!-- radar-text reply_post.text -->
+> 64岁男子携信冲向习近平车队，后方车辆紧急刹车，男子被捕
+>
+> 12月17日，据美国CBS报道，迈阿密G20峰会期间，一名来自纽约法拉盛的64岁男子Yan Zhao冲破警方封锁，跑向正在行驶的习近平车队，试图亲手向习近平递交一封信。
+>
+> 据警方披露，为避免撞上该男子，车队后方车辆被迫紧急刹车，导致车队短暂延误。
+> 男子还随身佩戴了摄像设备，记录了事发过程。
+> 随后，男子被警方逮捕，被控妨碍交通及非暴力拒捕。信件和摄像设备均被警方扣押，信件内容尚未公开。
+
+**Quote** · <https://x.com/i/status/2133162723781263520>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=orig>)
+
+#### [@whyyoutouzhele · 2026-12-16T11:30:00+00:00](<https://x.com/i/status/2133162723781263520>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133447097571745862>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> 特朗普为赴习近平晚宴结束记者会：“我不想让他等”
+>
+> 12月16日，特朗普在持续了一个多小时的G20峰会闭幕记者会上突然宣布：
+> “我现在得走了，你们知道为什么吗？我要和习主席共进晚餐，我不想让他等。”
+> 随后，特朗普亲自在门口迎接习近平，笑着问候：“我的朋友，你好吗？”两人握手合影后，特朗普轻拍习近平的后背，一同走入室内。
+
+**Quote** · <https://x.com/i/status/2132999576944578808>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)
+
+##### [@whyyoutouzhele · 2026-12-16T00:41:43+00:00](<https://x.com/i/status/2132999576944578808>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133162723781263520>)
+
+<!-- radar-text reply_post.quote_post.quote_post.text -->
+> “谁上习概”
+> G20峰会上，当习近平发言时，川普再度昏昏欲睡 https://t.co/Qoq87HUwaP
+
+**Quote** · <https://x.com/i/status/2123259971844317252>
+
+**Links** · <https://t.co/Qoq87HUwaP>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)
+
+###### [@whyyoutouzhele · 2026-11-19T03:40:00+00:00](<https://x.com/i/status/2123259971844317252>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2132999576944578808>)
+
+<!-- radar-text reply_post.quote_post.quote_post.quote_post.text -->
+> 11月19日上午，习近平在深圳APEC领导人会议上念稿时，特朗普疑似当场打瞌睡。 https://t.co/dPoxQhXToF
+
+**Quote** · <https://x.com/i/status/2123048578897875285>
+
+**Links** · <https://t.co/dPoxQhXToF>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)
+
+###### [@whyyoutouzhele · 2026-11-18T13:40:00+00:00](<https://x.com/i/status/2123048578897875285>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2123259971844317252>)
+
+<!-- radar-text reply_post.quote_post.quote_post.quote_post.quote_post.text -->
+> 11月18日，特朗普抵达在中国深圳举行的APEC峰会。在APEC欢迎晚宴合影环节，习近平夫妇与特朗普握手合影。随后，普京步入现场与特朗普握手致意。最后，与会各国领导人齐聚，共同进行大合影留念。 https://t.co/id110LcpII
+
+**Links** · <https://t.co/id110LcpII>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)
 
 ## [@ciruai · 2026-12-17T07:30:22+00:00](<https://x.com/i/status/2133464806443405650>)
 
@@ -307565,114 +307667,14 @@
 
 ## [@zhaoyan818 · 2026-12-17T09:30:26+00:00](<https://x.com/i/status/2133495024780443915>)
 
-<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":36.2,"format":"video/mp4","height":720,"id":"2133066299391746048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4","width":1280}],"post_id":"2133162723781263520","post_url":"https://x.com/i/status/2133162723781263520","posted_at":"2026-12-16T11:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/Qoq87HUwaP"],"media":[{"duration":60.19,"format":"video/mp4","height":720,"id":"2132999186798755840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4","width":1280}],"post_id":"2132999576944578808","post_url":"https://x.com/i/status/2132999576944578808","posted_at":"2026-12-16T00:41:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/dPoxQhXToF"],"media":[{"duration":23.8,"format":"video/mp4","height":720,"id":"2123259675093372929","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4","width":1280},{"duration":8.066,"format":"video/mp4","height":1280,"id":"2123259718424752128","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4","width":720}],"post_id":"2123259971844317252","post_url":"https://x.com/i/status/2123259971844317252","posted_at":"2026-11-19T03:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/id110LcpII"],"media":[{"duration":91.933,"format":"video/mp4","height":720,"id":"2123040558826377216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4","width":1280},{"duration":108.033,"format":"video/mp4","height":720,"id":"2123040558838902784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4","width":1280},{"duration":38.7,"format":"video/mp4","height":720,"id":"2123040558864056320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4","width":1280}],"post_id":"2123048578897875285","post_url":"https://x.com/i/status/2123048578897875285","posted_at":"2026-11-18T13:40:00+00:00"},"quotes":"https://x.com/i/status/2123048578897875285"},"quotes":"https://x.com/i/status/2123259971844317252"},"quotes":"https://x.com/i/status/2132999576944578808"},"quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 真诚地感谢李老师不是你李老师的关注，我已经自由了。但是我对历史和个人负责任的说，我没有抗拒警察们的抓捕，借此宝地：感谢所有关注我的网友和观众以及听众你们的关注就是支持我前行的力量，欢迎李老师来美国相互学习对自由·民主·法制人权的交流
 
-**Quote** · <https://x.com/i/status/2133447097571745862>
+**Quote** · <https://x.com/i/status/2133447097571745862> · shown elsewhere
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
-
-### [@whyyoutouzhele · 2026-12-17T06:20:00+00:00](<https://x.com/i/status/2133447097571745862>) · Quoted by [@zhaoyan818](<https://x.com/i/status/2133495024780443915>)
-
-<!-- radar-text quote_post.text -->
-> 64岁男子携信冲向习近平车队，后方车辆紧急刹车，男子被捕
->
-> 12月17日，据美国CBS报道，迈阿密G20峰会期间，一名来自纽约法拉盛的64岁男子Yan Zhao冲破警方封锁，跑向正在行驶的习近平车队，试图亲手向习近平递交一封信。
->
-> 据警方披露，为避免撞上该男子，车队后方车辆被迫紧急刹车，导致车队短暂延误。
-> 男子还随身佩戴了摄像设备，记录了事发过程。
-> 随后，男子被警方逮捕，被控妨碍交通及非暴力拒捕。信件和摄像设备均被警方扣押，信件内容尚未公开。
-
-**Quote** · <https://x.com/i/status/2133162723781263520>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZtX6dtbYAAuR7p?format=png&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZtX75ubIAAwOHL?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZtX9w9bsAASzzy?format=png&amp;name=orig>)
-
-#### [@whyyoutouzhele · 2026-12-16T11:30:00+00:00](<https://x.com/i/status/2133162723781263520>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133447097571745862>)
-
-<!-- radar-text quote_post.quote_post.text -->
-> 特朗普为赴习近平晚宴结束记者会：“我不想让他等”
->
-> 12月16日，特朗普在持续了一个多小时的G20峰会闭幕记者会上突然宣布：
-> “我现在得走了，你们知道为什么吗？我要和习主席共进晚餐，我不想让他等。”
-> 随后，特朗普亲自在门口迎接习近平，笑着问候：“我的朋友，你好吗？”两人握手合影后，特朗普轻拍习近平的后背，一同走入室内。
-
-**Quote** · <https://x.com/i/status/2132999576944578808>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg>)
-
-##### [@whyyoutouzhele · 2026-12-16T00:41:43+00:00](<https://x.com/i/status/2132999576944578808>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2133162723781263520>)
-
-<!-- radar-text quote_post.quote_post.quote_post.text -->
-> “谁上习概”
-> G20峰会上，当习近平发言时，川普再度昏昏欲睡 https://t.co/Qoq87HUwaP
-
-**Quote** · <https://x.com/i/status/2123259971844317252>
-
-**Links** · <https://t.co/Qoq87HUwaP>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)
-
-###### [@whyyoutouzhele · 2026-11-19T03:40:00+00:00](<https://x.com/i/status/2123259971844317252>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2132999576944578808>)
-
-<!-- radar-text quote_post.quote_post.quote_post.quote_post.text -->
-> 11月19日上午，习近平在深圳APEC领导人会议上念稿时，特朗普疑似当场打瞌睡。 https://t.co/dPoxQhXToF
-
-**Quote** · <https://x.com/i/status/2123048578897875285>
-
-**Links** · <https://t.co/dPoxQhXToF>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)
-
-[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)
-
-###### [@whyyoutouzhele · 2026-11-18T13:40:00+00:00](<https://x.com/i/status/2123048578897875285>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2123259971844317252>)
-
-<!-- radar-text quote_post.quote_post.quote_post.quote_post.quote_post.text -->
-> 11月18日，特朗普抵达在中国深圳举行的APEC峰会。在APEC欢迎晚宴合影环节，习近平夫妇与特朗普握手合影。随后，普京步入现场与特朗普握手致意。最后，与会各国领导人齐聚，共同进行大合影留念。 https://t.co/id110LcpII
-
-**Links** · <https://t.co/id110LcpII>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)
-
-[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)
-
-[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)
 
 ## [@NeoAIForecast · 2026-12-17T09:36:00+00:00](<https://x.com/i/status/2133496425237635244>)
 
@@ -313185,6 +313187,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ16NlzWkAAmz-W?format=jpg&amp;name=orig>)
 
+## [@billythalheimer · 2026-12-18T19:49:47+00:00](<https://x.com/i/status/2134013273293136326>)
+
+<!-- radar-post {"author":{"handle":"billythalheimer","id":"1364555841752432643","name":"Billy Thalheimer"},"kind":"repost","post_id":"2134013273293136326","post_url":"https://x.com/i/status/2134013273293136326","posted_at":"2026-12-18T19:49:47+00:00","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Overheard as I'm walking through the office from the finance team:
+>
+> "We have this new bank Erebor, and its just super easy to work with and we can do fast wires and its awesome"
+>
+> Thank you for the speed unlock @ereborbank! 🚀
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
 ## [@wtgowers · 2026-12-18T19:59:45+00:00](<https://x.com/i/status/2134015783164604455>)
 
 <!-- radar-post {"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"repost","post_id":"2134015783164604455","post_url":"https://x.com/i/status/2134015783164604455","posted_at":"2026-12-18T19:59:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -313718,6 +313733,26 @@
 **Quote** · <https://x.com/i/status/2133995384284533234> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@NeelNanda5 · 2026-12-19T00:33:47+00:00](<https://x.com/i/status/2134084744745017442>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Nah, this is a common claim, but after spending a long time chatting with METR people I'm confident they are independent, and are totally fine annoying Anthropic if that's what it takes to accurately inform the public
+>
+> I would not quit my job to go and join an Anthropic PR campaign, and if I discover that I am wrong I will quit
+
+**Reply to** · <https://x.com/i/status/2134065646359154701>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@jbro_1776 · 2026-12-18T23:17:53+00:00](<https://x.com/i/status/2134065646359154701>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134084744745017442>)
+
+<!-- radar-text reply_post.text -->
+> @NeelNanda5 So just the guys that are all linked to Anthropic? Weird.
+
+**Reply to** · <https://x.com/i/status/2134065257505014016> · link only
 
 ## [@wikiwayne · 2026-12-19T00:45:39+00:00](<https://x.com/i/status/2134087733924487563>)
 
