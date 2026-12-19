@@ -313495,6 +313495,36 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=orig>)
 
+## [@BillAckman · 2026-12-19T01:34:30+00:00](<https://x.com/i/status/2134100024854282680>)
+
+<!-- radar-post {"author":{"handle":"BillAckman","id":"880412538625810432","name":"Bill Ackman"},"kind":"repost","post_id":"2134100024854282680","post_url":"https://x.com/i/status/2134100024854282680","posted_at":"2026-12-19T01:34:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> This is a frightening must read.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+## [@V_brigade_Eric · 2026-12-19T01:44:05+00:00](<https://x.com/i/status/2134102437971857639>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":34.496,"format":"video/mp4","height":720,"id":"2134102414940839936","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4","width":1280}],"post_id":"2134102437971857639","post_url":"https://x.com/i/status/2134102437971857639","posted_at":"2026-12-19T01:44:05+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 提到达赖喇嘛就封杀沙丘3，没什么比这更能清楚的昭示，反对运动该如何对待中国当局的了。
+>
+> 达赖多次在公开场合反对西藏独立建国，表示愿意留在中国版图内，展示出愿意接触谈判的开放立场，甚至宣称自己是个马克思主义者……如果这样一个人，提一句都要跳起脚封杀整部电影，那只能说明，中国共产党及其当局，在相当长一段时间内，都是不可谈判的贱民，是只听得懂拳头的贱货，在陷入内外交困左右难支的绝境前，这帮垃圾不会有任何诚意与任何反对派妥协。
+>
+> 以上，话糙理不糙。反对派只有抛弃所有温良恭俭让的改良幻想，坚决抗争，方有出路。
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg>)](<https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134102414940839936/vid/avc1/1280x720/-rhZfkAKG1-r7RGp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134102414940839936/img/58oiWncF91EfzIqs.jpg>)
+
 ## [@wirelessben · 2026-12-19T02:00:32+00:00](<https://x.com/i/status/2134106579091742922>)
 
 <!-- radar-post {"author":{"handle":"wirelessben","id":"46970328","name":"The Wonder Ears ✍️"},"kind":"repost","post_id":"2134106579091742922","post_url":"https://x.com/i/status/2134106579091742922","posted_at":"2026-12-19T02:00:32+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2100806165173289441","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
