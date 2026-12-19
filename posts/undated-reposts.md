@@ -21895,7 +21895,7 @@
 
 ## [@bubbleboi · 2024-12-25T21:09:14+00:00](<https://x.com/i/status/1872026840740635062>)
 
-<!-- radar-post {"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble boi"},"kind":"repost","post_id":"1872026840740635062","post_url":"https://x.com/i/status/1872026840740635062","posted_at":"2024-12-25T21:09:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble boi"},"kind":"original","post_id":"1872001642012570008","post_url":"https://x.com/i/status/1872001642012570008","posted_at":"2024-12-25T19:29:06+00:00"},"quotes":"https://x.com/i/status/1872001642012570008","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
+<!-- radar-post {"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble pop"},"kind":"repost","post_id":"1872026840740635062","post_url":"https://x.com/i/status/1872026840740635062","posted_at":"2024-12-25T21:09:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bubbleboi","id":"878311861384613888","name":"bubble pop"},"kind":"original","post_id":"1872001642012570008","post_url":"https://x.com/i/status/1872001642012570008","posted_at":"2024-12-25T19:29:06+00:00"},"quotes":"https://x.com/i/status/1872001642012570008","repost_time":null,"reposted_by":[{"handle":"nullchinchilla","id":"1210296081570877440","name":"Eric Tung"}]} -->
 
 <!-- radar-text text -->
 > Being on an H1B in America is just slavery. You can work, get taxed, can own property, and whenever the government or even worst your employer sees no use for you, your kicked out. You could have literally spent more time living in America than your native country too.&#32;
@@ -312817,6 +312817,25 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134070253718261760/vid/avc1/720x720/ZNH6wNHY0x-zJ87Q.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134070253718261760/img/uqg8Adhawv45YpCr.jpg>)
+
+## [@matthuang · 2026-12-18T23:46:13+00:00](<https://x.com/i/status/2134072774167801912>)
+
+<!-- radar-post {"author":{"handle":"matthuang","id":"44322763","name":"Matt Huang"},"kind":"repost","links":["https://t.co/MrLdQNLWSQ"],"media":[{"height":572,"id":"2134072743444525056","type":"photo","url":"https://pbs.twimg.com/media/HZ2_2nXasAAMKaW.png","width":1548}],"post_id":"2134072774167801912","post_url":"https://x.com/i/status/2134072774167801912","posted_at":"2026-12-18T23:46:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134060291562561814","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Some research on agent swarms! https://t.co/MrLdQNLWSQ
+
+**Quote** · <https://x.com/i/status/2134060291562561814> · archived separately
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/MrLdQNLWSQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2_2nXasAAMKaW?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2_2nXasAAMKaW.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2_2nXasAAMKaW?format=png&amp;name=orig>)
 
 ## [@w01fe · 2026-12-19T00:21:59+00:00](<https://x.com/i/status/2134081778587779340>)
 
