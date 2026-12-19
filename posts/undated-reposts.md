@@ -308573,7 +308573,7 @@
 
 ## [@groupoiid · 2026-12-17T13:41:29+00:00](<https://x.com/i/status/2133558202105295034>)
 
-<!-- radar-post {"author":{"handle":"groupoiid","id":"2052016950780309507","name":"infty"},"kind":"repost","links":["https://t.co/kiT67MHajm"],"media":[{"height":552,"id":"2133558097549402113","type":"photo","url":"https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg","width":1596}],"post_id":"2133558202105295034","post_url":"https://x.com/i/status/2133558202105295034","posted_at":"2026-12-17T13:41:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edfrenkel","id":"52381876","name":"Edward Frenkel"},"kind":"original","post_id":"1958899460164976912","post_url":"https://x.com/i/status/1958899460164976912","posted_at":"2025-08-22T14:30:00+00:00"},"quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"groupoiid","id":"2052016950780309507","name":"infty"},"kind":"repost","links":["https://t.co/kiT67MHajm"],"media":[{"height":552,"id":"2133558097549402113","type":"photo","url":"https://pbs.twimg.com/media/HZvrySAXIAEkwuk.jpg","width":1596}],"post_id":"2133558202105295034","post_url":"https://x.com/i/status/2133558202105295034","posted_at":"2026-12-17T13:41:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edfrenkel","id":"52381876","name":"Edward Frenkel"},"kind":"quote","post_id":"1958899460164976912","post_url":"https://x.com/i/status/1958899460164976912","posted_at":"2025-08-22T14:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SebastienBubeck","id":"452384386","name":"Sebastien Bubeck"},"kind":"original","links":["https://t.co/eNEGqyZG0L"],"media":[{"height":1008,"id":"1958195954525560832","type":"photo","url":"https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ.png","width":2036}],"post_id":"1958198661139009862","post_url":"https://x.com/i/status/1958198661139009862","posted_at":"2025-08-20T16:05:17+00:00"},"quotes":"https://x.com/i/status/1958198661139009862"},"quotes":"https://x.com/i/status/1958899460164976912","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/kiT67MHajm
@@ -308606,6 +308606,25 @@
 > Calling on my friend @ericweinstein and @GaryMarcus, who has been one of the few sane expert voices on these matters lately. 🙏
 >
 > h/t @hellheff
+
+**Quote** · <https://x.com/i/status/1958198661139009862>
+
+#### [@SebastienBubeck · 2025-08-20T16:05:17+00:00](<https://x.com/i/status/1958198661139009862>) · Quoted by [@edfrenkel](<https://x.com/i/status/1958899460164976912>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Claim: gpt-5-pro can prove new interesting mathematics.
+>
+> Proof: I took a convex optimization paper with a clean open problem in it and asked gpt-5-pro to work on it. It proved a better bound than what is in the paper, and I checked the proof it's correct.
+>
+> Details below. https://t.co/eNEGqyZG0L
+
+**Links** · <https://t.co/eNEGqyZG0L>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ.png>)
+
+[Original image](<https://pbs.twimg.com/media/Gyzo2H4aYAAbbHQ?format=png&amp;name=orig>)
 
 ## [@dascapytal · 2026-12-17T13:48:54+00:00](<https://x.com/i/status/2133560070042763430>)
 
@@ -313305,6 +313324,26 @@
 
 **Reposted by** @songjun · repost time unknown
 
+## [@OpenAI · 2026-12-18T22:30:17+00:00](<https://x.com/i/status/2134053666172940345>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"From better models to faster inference with Etched","url":"https://openai.com/index/faster-inference-with-etched/"},"links":["https://openai.com/index/faster-inference-with-etched/","https://t.co/ExPKZ017wQ"],"post_id":"2134053666172940345","post_url":"https://x.com/i/status/2134053666172940345","posted_at":"2026-12-18T22:30:17+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.
+>
+> These early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.
+>
+> https://t.co/ExPKZ017wQ
+
+**Reposted by** @deanwball · repost time unknown
+
+**From better models to faster inference with Etched**
+
+<!-- radar-text link_card.description -->
+> OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+
+**Links** · <https://openai.com/index/faster-inference-with-etched/> · <https://t.co/ExPKZ017wQ>
+
 ## [@hecubian_devil · 2026-12-18T22:31:04+00:00](<https://x.com/i/status/2134053862726348901>)
 
 <!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2134053862726348901","post_url":"https://x.com/i/status/2134053862726348901","posted_at":"2026-12-18T22:31:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"original","links":["https://t.co/EDyZObeba5"],"media":[{"height":1292,"id":"2133916214267105280","type":"photo","url":"https://pbs.twimg.com/media/HZ0xfavWUAA3nMJ.jpg","width":2295}],"post_id":"2133916636772180199","post_url":"https://x.com/i/status/2133916636772180199","posted_at":"2026-12-18T13:25:47+00:00"},"quotes":"https://x.com/i/status/2133916636772180199","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -313535,6 +313574,15 @@
 **Quote** · <https://x.com/i/status/2100806165173289441> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@joshcmorrison · 2026-12-19T04:11:11+00:00](<https://x.com/i/status/2134139458362511660>)
+
+<!-- radar-post {"author":{"handle":"joshcmorrison","id":"1424362488695595009","name":"Josh Morrison"},"kind":"repost","post_id":"2134139458362511660","post_url":"https://x.com/i/status/2134139458362511660","posted_at":"2026-12-19T04:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @deanwball this is why the fda should publish its backlog of investigational new drug applications from failed candidates
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
