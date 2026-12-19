@@ -314335,7 +314335,7 @@
 
 ## [@iGottZ · 2026-12-19T01:04:42+00:00](<https://x.com/i/status/2134092524939558955>)
 
-<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2134092524939558955","post_url":"https://x.com/i/status/2134092524939558955","posted_at":"2026-12-19T01:04:42+00:00","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2134092524939558955","post_url":"https://x.com/i/status/2134092524939558955","posted_at":"2026-12-19T01:04:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"reply","post_id":"2134089476565602811","post_url":"https://x.com/i/status/2134089476565602811","posted_at":"2026-12-19T00:52:35+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134083260833783950"},"reply_to":"https://x.com/i/status/2134089476565602811","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > oh and let's not forget abliterated / uncensored (1 / 5 / 10 concurrency):
@@ -314345,7 +314345,33 @@
 > on my load none answered more objectively than stock. AtomicChat made up more and broke format more, orcarouter stayed close to stock.
 > Italian Job literally outsmarted them all.
 
+**Reply to** · <https://x.com/i/status/2134089476565602811>
+
 **Reposted by** @Blackwellboy · repost time unknown
+
+### [@iGottZ · 2026-12-19T00:52:35+00:00](<https://x.com/i/status/2134089476565602811>) · Reply context for [@iGottZ](<https://x.com/i/status/2134092524939558955>)
+
+<!-- radar-text reply_post.text -->
+> Well. I don't glaze unless I have a reason.
+>
+> Qwen4-35B-A3B on one DGX Spark, single stream tok/s (short prompts unless noted):
+>
+> SGLang + piconv NVFP4 + DFlash2: 95 (runs top-4 experts, not the model as shipped)
+> same, FP8 KV: 96
+> llama.cpp Q4_K_M + MTP: 60, without MTP 55
+> llama.cpp Q8 + MTP: 50, without 49
+> FreeToken + MTP: 50 (DFlash gave "!!!!" output, no logprobs)
+> stock SGLang, RadixArk NVFP4, 8 experts: 48
+> vLLM official FP8 + MTP: 29
+> vLLM + Looped T=3: 25 (no gain)
+> Swift FP8 on vLLM: quality run only
+> prestonlogan Hibana, TensorFold-FITQ: read only, no logprobs, so no use to us
+> Italian Job V8.1: 126 decode, no logprobs
+> Italian Job V8.2 + our logprobs patch: 285 Python, 199 JSON, 108 prose. in production since Dec 18, 1M context.
+>
+> what decided it for me was logprobs, prefill, decode and if it can withstand my private data annotation benchmark.
+
+**Reply to** · <https://x.com/i/status/2134083260833783950> · shown elsewhere
 
 ## [@shitunote · 2026-12-19T01:19:30+00:00](<https://x.com/i/status/2134096250794582417>)
 
