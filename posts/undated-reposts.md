@@ -313625,6 +313625,17 @@
 
 **Links** · <https://arxiv.org/abs/2211.10831> · <https://t.co/ftCbCMLs6Z>
 
+## [@peterwildeford · 2026-12-18T22:51:52+00:00](<https://x.com/i/status/2134059097703989350>)
+
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","post_id":"2134059097703989350","post_url":"https://x.com/i/status/2134059097703989350","posted_at":"2026-12-18T22:51:52+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134057179275493702","repost_time":null,"reposted_by":[{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"}]} -->
+
+<!-- radar-text text -->
+> TRUMP on AI/SI: "We'll work on it in a very bipartisan way. And we're also working on it with China. I had a long dinner with President Xi, after the G20, and we talked about that. ... And there is a good chance we'll do guardrails together with China."
+
+**Quote** · <https://x.com/i/status/2134057179275493702> · archived separately
+
+**Reposted by** @So8res · repost time unknown
+
 ## [@aaronscher · 2026-12-18T23:33:56+00:00](<https://x.com/i/status/2134069685901836783>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2134069685901836783","post_url":"https://x.com/i/status/2134069685901836783","posted_at":"2026-12-18T23:33:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134021743765508577","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
