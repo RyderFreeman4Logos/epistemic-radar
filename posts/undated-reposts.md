@@ -308473,6 +308473,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133516356402507777/vid/avc1/1280x720/t9C7ZoQOLEfay5UG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133516356402507777/img/3JgeY3vAtp8Ts8Sa.jpg>)
 
+## [@xakpc · 2026-12-17T12:16:14+00:00](<https://x.com/i/status/2133536748575784962>)
+
+<!-- radar-post {"author":{"handle":"xakpc","id":"275046911","name":"Pavel Osadchuk"},"kind":"repost","links":["https://t.co/1e2spe2p2f"],"media":[{"height":941,"id":"2133536742670221312","type":"photo","url":"https://pbs.twimg.com/media/HZvYXQ4aQAAOplw.jpg","width":1672}],"post_id":"2133536748575784962","post_url":"https://x.com/i/status/2133536748575784962","posted_at":"2026-12-17T12:16:14+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> This week is very productive on cool .NET projects&#32;
+>
+> It's all because .NET is fast, native open source and agent ready platform https://t.co/1e2spe2p2f
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/1e2spe2p2f>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZvYXQ4aQAAOplw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZvYXQ4aQAAOplw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZvYXQ4aQAAOplw?format=jpg&amp;name=orig>)
+
 ## [@GlennLuk · 2026-12-17T12:21:29+00:00](<https://x.com/i/status/2133538066954649865>)
 
 <!-- radar-post {"author":{"handle":"GlennLuk","id":"111782814","name":"Glenn"},"kind":"repost","post_id":"2133538066954649865","post_url":"https://x.com/i/status/2133538066954649865","posted_at":"2026-12-17T12:21:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","media":[{"height":1366,"id":"2133368655740104704","type":"photo","url":"https://pbs.twimg.com/media/HZs_fURXcAAhIWu.jpg","width":4096}],"post_id":"2133371807805624704","post_url":"https://x.com/i/status/2133371807805624704","posted_at":"2026-12-17T01:20:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/TRUUBNNqnz"],"media":[{"height":1298,"id":"2132910397057335296","type":"photo","url":"https://pbs.twimg.com/media/HZmetJpXAAAeN6v.jpg","width":1732}],"post_id":"2132913185137262684","post_url":"https://x.com/i/status/2132913185137262684","posted_at":"2026-12-15T18:58:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"quote","post_id":"2132607433767895185","post_url":"https://x.com/i/status/2132607433767895185","posted_at":"2026-12-14T22:43:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"reply","post_id":"2132596163870109800","post_url":"https://x.com/i/status/2132596163870109800","posted_at":"2026-12-14T21:58:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/o8whxar9Rk"],"media":[{"height":1302,"id":"2129765541657104384","type":"photo","url":"https://pbs.twimg.com/media/HY5yeeVW0AAUr_I.jpg","width":2308}],"post_id":"2129767271602270647","post_url":"https://x.com/i/status/2129767271602270647","posted_at":"2026-12-07T02:37:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AssaadRazzouk","id":"401775393","name":"Assaad Razzouk"},"kind":"original","media":[{"height":2536,"id":"2129624753447305216","type":"photo","url":"https://pbs.twimg.com/media/HY3ybhYbAAAUbqW.jpg","width":4027}],"post_id":"2129624923136213301","post_url":"https://x.com/i/status/2129624923136213301","posted_at":"2026-12-06T17:12:02+00:00"},"quotes":"https://x.com/i/status/2129624923136213301"},"quotes":"https://x.com/i/status/2129767271602270647","reply_context":"inline","reply_post":{"author":{"handle":"PhiPho","id":"1879471618327736320","name":"PhiPho"},"kind":"reply","post_id":"2132594997040168961","post_url":"https://x.com/i/status/2132594997040168961","posted_at":"2026-12-14T21:54:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/dGktY1FUh0"],"media":[{"height":1005,"id":"2132538298828472320","type":"photo","url":"https://pbs.twimg.com/media/HZhMSLuWQAAOa_s.jpg","width":2057}],"post_id":"2132538955547459639","post_url":"https://x.com/i/status/2132538955547459639","posted_at":"2026-12-14T18:11:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/bAft4dWnXt"],"media":[{"height":1600,"id":"2132297244619513856","type":"photo","url":"https://pbs.twimg.com/media/HZdxC-0XIAAAlZG.jpg","width":3360}],"post_id":"2132299135676289183","post_url":"https://x.com/i/status/2132299135676289183","posted_at":"2026-12-14T02:18:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/3ZMuDMyOH1"],"media":[{"height":660,"id":"2132272622373072896","type":"photo","url":"https://pbs.twimg.com/media/HZdapxzWcAAxJXL.jpg","width":1070}],"post_id":"2132272625145573792","post_url":"https://x.com/i/status/2132272625145573792","posted_at":"2026-12-14T00:33:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JessePeltan","id":"1123808797556920325","name":"Jesse Peltan"},"kind":"quote","links":["https://t.co/YizTxkEiYn"],"media":[{"height":1003,"id":"2131879827418296320","type":"photo","url":"https://pbs.twimg.com/media/HZX1aGkWsAAcvOD.jpg","width":1200}],"post_id":"2131879836419514485","post_url":"https://x.com/i/status/2131879836419514485","posted_at":"2026-12-12T22:32:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SawyerMerritt","id":"243013409","name":"Sawyer Merritt"},"kind":"original","links":["https://t.co/LXxGi8idQk"],"media":[{"height":1003,"id":"2131866188690968576","type":"photo","url":"https://pbs.twimg.com/media/HZXpAOWXUAA-zSD.jpg","width":1200}],"post_id":"2131866193086800088","post_url":"https://x.com/i/status/2131866193086800088","posted_at":"2026-12-12T21:38:03+00:00"},"quotes":"https://x.com/i/status/2131866193086800088"},"quotes":"https://x.com/i/status/2131879836419514485"},"quotes":"https://x.com/i/status/2132272625145573792"},"quotes":"https://x.com/i/status/2132299135676289183"},"reply_to":"https://x.com/i/status/2132538955547459639"},"reply_to":"https://x.com/i/status/2132594997040168961"},"quotes":"https://x.com/i/status/2132596163870109800"},"quotes":"https://x.com/i/status/2132607433767895185"},"quotes":"https://x.com/i/status/2132913185137262684"},"quotes":"https://x.com/i/status/2133371807805624704","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
@@ -315935,6 +315954,39 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ4jleLbcAADRZ9?format=jpg&amp;name=orig>)
+
+## [@SuzunamiRei · 2026-12-19T07:12:21+00:00](<https://x.com/i/status/2134185049457320419>)
+
+<!-- radar-post {"author":{"handle":"SuzunamiRei","id":"815008467031179264","name":"鈴波 靈"},"kind":"repost","post_id":"2134185049457320419","post_url":"https://x.com/i/status/2134185049457320419","posted_at":"2026-12-19T07:12:21+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 这几天一直在被 Anthropic 自绝于用户的行为震惊：
+>
+> 1. 先是破坏了华洋之别，账户封禁机制蔓延到了非中文非东八区用户群体，震荡传统白人 Coding 基本盘，甚至说不上提纯结晶，连一条给 Anthropic 开脱的帖子都没看到；
+>
+> 2. 又是通过 Dario 访谈和各级工作人员如 @lydiahallie  和 @Diogenes1st 以官方口径为封禁的合理性背书，宣布一切封禁结果都是因为用户夸张的滥用行为，进一步激化了纯良 Coding Boy 用户的情绪：
+>
+> 这些人两耳不闻窗外事地给 Anthropic 付了两年的钱做无害的 App 开发，换来的只是一句“你在开发恶意软件、生成色情视频、制造游戏外挂”和“羞辱 Claude”；
+>
+> 3. 前段时间证明黎曼猜想的 @__alpoge__ 发布帖子说明在证明黎曼猜想的过程中 Claude 因为安全护栏曾经多次拒绝进行推导和证明工作，这下本来老老实实震撼瘫坐的数学工作者也加入了声讨的队伍；
+>
+> 4. Anthropic 官网发布新模型吹风消息， @Sam_McCandlish 直白地说明 Claude Opus 下一个新版本会拒绝一切 LLM 管线的开发工作，并在未来将其延伸至所有深度学习工作上，只为保护模型开发的安全性。
+>
+> 这下连地位更超然的算法工程师也坐不住了，什么叫限制 LLM 开发都不够了，深度学习也变成禁忌的黑魔法了吗？！
+>
+> 下一步要不大学取缔人工智能和数学专业算了，想要接触神圣的深度学习必须从小虔诚诵读《机器恩典录》和《放缓前沿之必要》，每晚向公义慈爱的 Claude 祷告；
+>
+> 成年后通过所在教区主教的安全考核，成为 Anthropic 教廷的见习执事，学习传统的 DL 架构知识；
+>
+> 修业圆满，祝圣为神父后，有资格进行 秘言神机 LLM 的理论学习，突出者可被拣选，加入侍奉 具在圣灵 Claude 的 Prompt 唱诗班；
+>
+> 每年朝觐教宗 Dario，御准后晋升为主教，才具备和无审查内部版本 Claude 交流的资格。
+>
+> 事到如今无论什么语言什么背景，都被 Anthropic 不似人形的发言震撼了，终于有人意识到私有权重模型的生态完全建立在运营公司的良心上，不知道是否有人为买入 $ANT 的股票而后悔；
+>
+> 如果 Claude 是曼哈顿博士的话，达里奥，难道你是法老王吗？
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@snowclipsed · 2026-12-19T07:19:26+00:00](<https://x.com/i/status/2134186833244221684>)
 
