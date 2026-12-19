@@ -86017,7 +86017,7 @@
 
 ## [@yingwww_ · 2026-07-05T00:24:43+00:00](<https://x.com/i/status/2073563690193027569>)
 
-<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/hvjumaWMTo"],"media":[{"duration":8.416,"format":"video/mp4","height":452,"id":"2073560704846839808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4","width":460},{"duration":5,"format":"video/mp4","height":452,"id":"2073560704402313216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4","width":460}],"post_id":"2073563687928180818","post_url":"https://x.com/i/status/2073563687928180818","posted_at":"2026-07-05T00:24:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2073563683654078857"},"reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/hvjumaWMTo"],"media":[{"duration":8.416,"format":"video/mp4","height":452,"id":"2073560704846839808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4","width":460},{"duration":5,"format":"video/mp4","height":452,"id":"2073560704402313216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4","width":460}],"post_id":"2073563687928180818","post_url":"https://x.com/i/status/2073563687928180818","posted_at":"2026-07-05T00:24:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/t9XsTaz6GJ"],"media":[{"height":3750,"id":"2073560471807180800","type":"photo","url":"https://pbs.twimg.com/media/HMbEQ05bwAAc483.jpg","width":3500}],"post_id":"2073563683654078857","post_url":"https://x.com/i/status/2073563683654078857","posted_at":"2026-07-05T00:24:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/aMhCliYvvX"],"media":[{"height":1500,"id":"2073560308908687361","type":"photo","url":"https://pbs.twimg.com/media/HMbEHWDaAAEB7ph.jpg","width":4096}],"post_id":"2073563680244224462","post_url":"https://x.com/i/status/2073563680244224462","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/yxW64kuCLD"],"media":[{"height":560,"id":"2073560143309230080","type":"photo","url":"https://pbs.twimg.com/media/HMbD9tJa0AAmDrW.jpg","width":1638}],"post_id":"2073563676926427401","post_url":"https://x.com/i/status/2073563676926427401","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/bYMU8OrOho"],"media":[{"height":396,"id":"2073559472598142976","type":"photo","url":"https://pbs.twimg.com/media/HMbDWqjb0AAin3u.jpg","width":978}],"post_id":"2073563674112065632","post_url":"https://x.com/i/status/2073563674112065632","posted_at":"2026-07-05T00:24:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"original","links":["https://agenticlearning.ai/adajepa/","https://t.co/85WWwn5QDS","https://t.co/kC8E0TO6aW"],"media":[{"height":4096,"id":"2073558931717419008","type":"photo","url":"https://pbs.twimg.com/media/HMbC3Lna8AAHE-2.jpg","width":3641}],"post_id":"2073563670437904423","post_url":"https://x.com/i/status/2073563670437904423","posted_at":"2026-07-05T00:24:38+00:00"},"reply_to":"https://x.com/i/status/2073563670437904423"},"reply_to":"https://x.com/i/status/2073563674112065632"},"reply_to":"https://x.com/i/status/2073563676926427401"},"reply_to":"https://x.com/i/status/2073563680244224462"},"reply_to":"https://x.com/i/status/2073563683654078857"},"reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > More: AdaJEPA for visual corruption and color changes, dynamics shifts, unseen maze layouts, and ablations on adaptation hyperparameters ➡️https://t.co/4fvE4IA2W3
@@ -86035,7 +86035,7 @@
 <!-- radar-text reply_post.text -->
 > We train a decoder for the frozen WM to visualize planning (blue frozen, red AdaJEPA). OOD data is often imagined as the closest training-domain structure. After adaptation, rollouts still decode reasonably, suggesting AdaJEPA refines while staying near learned latent manifold. https://t.co/hvjumaWMTo
 
-**Reply to** · <https://x.com/i/status/2073563683654078857> · link only
+**Reply to** · <https://x.com/i/status/2073563683654078857>
 
 **Links** · <https://t.co/hvjumaWMTo>
 
@@ -86048,6 +86048,83 @@
 [![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg>)](<https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg>)
+
+#### [@yingwww_ · 2026-07-05T00:24:41+00:00](<https://x.com/i/status/2073563683654078857>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563687928180818>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> Scaling training data helps. But adaptation can make limited data go much further. In low-data PushObj (K=1, N=1k), AdaJEPA beats a frozen model trained with 16× trajectories per shape and 4x shapes. https://t.co/t9XsTaz6GJ
+
+**Reply to** · <https://x.com/i/status/2073563680244224462>
+
+**Links** · <https://t.co/t9XsTaz6GJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMbEQ05bwAAc483?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMbEQ05bwAAc483.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMbEQ05bwAAc483?format=jpg&amp;name=orig>)
+
+##### [@yingwww_ · 2026-07-05T00:24:40+00:00](<https://x.com/i/status/2073563680244224462>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563683654078857>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> With as few as one gradient step per replan, AdaJEPA leads to consistently better planning for both in-distribution and ood test environments. We train on four-shape PushObj and test with additional held-out shapes (denoted by star), and AdaJEPA shows significant gains. https://t.co/aMhCliYvvX
+
+**Reply to** · <https://x.com/i/status/2073563676926427401>
+
+**Links** · <https://t.co/aMhCliYvvX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMbEHWDaAAEB7ph?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMbEHWDaAAEB7ph.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMbEHWDaAAEB7ph?format=jpg&amp;name=orig>)
+
+###### [@yingwww_ · 2026-07-05T00:24:40+00:00](<https://x.com/i/status/2073563676926427401>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563680244224462>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> &#91;The AdaJEPA idea is simple] Given a pretrained JEPA WM, at every MPC step, execute the first action, collect the obs, update WM to minimize latent pred error, then replan with updated model. This forms a plan-execute-adapt-replan loop that continually improves prediction. https://t.co/yxW64kuCLD
+
+**Reply to** · <https://x.com/i/status/2073563674112065632>
+
+**Links** · <https://t.co/yxW64kuCLD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMbD9tJa0AAmDrW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMbD9tJa0AAmDrW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMbD9tJa0AAmDrW?format=jpg&amp;name=orig>)
+
+###### [@yingwww_ · 2026-07-05T00:24:39+00:00](<https://x.com/i/status/2073563674112065632>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563676926427401>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The idea of adaptation is rooted in control and neuroscience: e.g. self-adapting IDCOM updated process models online for MPC (Foigel&amp;amp;Richalet,1979), humans adapt their internal dynamics during motor learning (Shadmehr&amp;amp;Mussa-Ivaldi,1994). How do we realize adaptation in latent WM? https://t.co/bYMU8OrOho
+
+**Reply to** · <https://x.com/i/status/2073563670437904423>
+
+**Links** · <https://t.co/bYMU8OrOho>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMbDWqjb0AAin3u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMbDWqjb0AAin3u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMbDWqjb0AAin3u?format=jpg&amp;name=orig>)
+
+###### [@yingwww_ · 2026-07-05T00:24:38+00:00](<https://x.com/i/status/2073563670437904423>) · Reply context for [@yingwww_](<https://x.com/i/status/2073563674112065632>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Warm take: Your world model should never stop learning
+>
+> Introducing AdaJEPA, an adaptive WM that plans, acts, and adapts in a closed loop. Every action leads to a new observation, and every transition refines the latent representation and prediction.
+>
+> 📝: https://t.co/85WWwn5QDS https://t.co/kC8E0TO6aW
+
+**Links** · <https://agenticlearning.ai/adajepa/> · <https://t.co/85WWwn5QDS> · <https://t.co/kC8E0TO6aW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMbC3Lna8AAHE-2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMbC3Lna8AAHE-2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMbC3Lna8AAHE-2?format=jpg&amp;name=orig>)
 
 ## [@hrichina · 2026-07-05T06:46:01+00:00](<https://x.com/i/status/2073659646829645968>)
 
@@ -307484,7 +307561,7 @@
 
 ## [@zhaoyan818 · 2026-12-17T09:30:26+00:00](<https://x.com/i/status/2133495024780443915>)
 
-<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":36.2,"format":"video/mp4","height":720,"id":"2133066299391746048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4","width":1280}],"post_id":"2133162723781263520","post_url":"https://x.com/i/status/2133162723781263520","posted_at":"2026-12-16T11:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/Qoq87HUwaP"],"media":[{"duration":60.19,"format":"video/mp4","height":720,"id":"2132999186798755840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4","width":1280}],"post_id":"2132999576944578808","post_url":"https://x.com/i/status/2132999576944578808","posted_at":"2026-12-16T00:41:43+00:00"},"quotes":"https://x.com/i/status/2132999576944578808"},"quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+<!-- radar-post {"author":{"handle":"zhaoyan818","id":"114254401","name":"赵岩记者"},"kind":"repost","post_id":"2133495024780443915","post_url":"https://x.com/i/status/2133495024780443915","posted_at":"2026-12-17T09:30:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"height":840,"id":"2133395510409256960","type":"photo","url":"https://pbs.twimg.com/media/HZtX6dtbYAAuR7p.png","width":672},{"height":2560,"id":"2133395535109496832","type":"photo","url":"https://pbs.twimg.com/media/HZtX75ubIAAwOHL.jpg","width":986},{"height":2560,"id":"2133395567116267520","type":"photo","url":"https://pbs.twimg.com/media/HZtX9w9bsAASzzy.png","width":1116}],"post_id":"2133447097571745862","post_url":"https://x.com/i/status/2133447097571745862","posted_at":"2026-12-17T06:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","media":[{"duration":36.2,"format":"video/mp4","height":720,"id":"2133066299391746048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133066299391746048/img/1yYHvuqsfkkPk1MI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133066299391746048/vid/avc1/1280x720/fVXrrKGOMwT5B9-C.mp4","width":1280}],"post_id":"2133162723781263520","post_url":"https://x.com/i/status/2133162723781263520","posted_at":"2026-12-16T11:30:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/Qoq87HUwaP"],"media":[{"duration":60.19,"format":"video/mp4","height":720,"id":"2132999186798755840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4","width":1280}],"post_id":"2132999576944578808","post_url":"https://x.com/i/status/2132999576944578808","posted_at":"2026-12-16T00:41:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"quote","links":["https://t.co/dPoxQhXToF"],"media":[{"duration":23.8,"format":"video/mp4","height":720,"id":"2123259675093372929","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4","width":1280},{"duration":8.066,"format":"video/mp4","height":1280,"id":"2123259718424752128","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4","width":720}],"post_id":"2123259971844317252","post_url":"https://x.com/i/status/2123259971844317252","posted_at":"2026-11-19T03:40:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"whyyoutouzhele","id":"1260553941714186241","name":"李老师不是你老师"},"kind":"original","links":["https://t.co/id110LcpII"],"media":[{"duration":91.933,"format":"video/mp4","height":720,"id":"2123040558826377216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4","width":1280},{"duration":108.033,"format":"video/mp4","height":720,"id":"2123040558838902784","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4","width":1280},{"duration":38.7,"format":"video/mp4","height":720,"id":"2123040558864056320","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4","width":1280}],"post_id":"2123048578897875285","post_url":"https://x.com/i/status/2123048578897875285","posted_at":"2026-11-18T13:40:00+00:00"},"quotes":"https://x.com/i/status/2123048578897875285"},"quotes":"https://x.com/i/status/2123259971844317252"},"quotes":"https://x.com/i/status/2132999576944578808"},"quotes":"https://x.com/i/status/2133162723781263520"},"quotes":"https://x.com/i/status/2133447097571745862","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
 
 <!-- radar-text text -->
 > 真诚地感谢李老师不是你李老师的关注，我已经自由了。但是我对历史和个人负责任的说，我没有抗拒警察们的抓捕，借此宝地：感谢所有关注我的网友和观众以及听众你们的关注就是支持我前行的力量，欢迎李老师来美国相互学习对自由·民主·法制人权的交流
@@ -307543,6 +307620,8 @@
 > “谁上习概”
 > G20峰会上，当习近平发言时，川普再度昏昏欲睡 https://t.co/Qoq87HUwaP
 
+**Quote** · <https://x.com/i/status/2123259971844317252>
+
 **Links** · <https://t.co/Qoq87HUwaP>
 
 **Media**
@@ -307550,6 +307629,46 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2132999186798755840/vid/avc1/1280x720/KG7Kt7l-uaePEcU_.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132999186798755840/img/ViHkOAd-5OkB4SWH.jpg>)
+
+###### [@whyyoutouzhele · 2026-11-19T03:40:00+00:00](<https://x.com/i/status/2123259971844317252>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2132999576944578808>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.text -->
+> 11月19日上午，习近平在深圳APEC领导人会议上念稿时，特朗普疑似当场打瞌睡。 https://t.co/dPoxQhXToF
+
+**Quote** · <https://x.com/i/status/2123048578897875285>
+
+**Links** · <https://t.co/dPoxQhXToF>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123259675093372929/vid/avc1/1280x720/6Ua0hMam74eBZCwl.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259675093372929/img/u77owGPcbiUUUp9K.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123259718424752128/vid/avc1/720x1280/f5Cs_Espum-Fx6FV.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123259718424752128/img/NhEtlyxsDMqKTT3t.jpg>)
+
+###### [@whyyoutouzhele · 2026-11-18T13:40:00+00:00](<https://x.com/i/status/2123048578897875285>) · Quoted by [@whyyoutouzhele](<https://x.com/i/status/2123259971844317252>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.quote_post.text -->
+> 11月18日，特朗普抵达在中国深圳举行的APEC峰会。在APEC欢迎晚宴合影环节，习近平夫妇与特朗普握手合影。随后，普京步入现场与特朗普握手致意。最后，与会各国领导人齐聚，共同进行大合影留念。 https://t.co/id110LcpII
+
+**Links** · <https://t.co/id110LcpII>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558826377216/vid/avc1/1280x720/K7L7qkJMBygYYIGE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558826377216/img/5gmorjqe9iS7t0PM.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558838902784/vid/avc1/1280x720/wopz_a63tpyOUlMg.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558838902784/img/b2T48R8SeEjRPx8l.jpg>)
+
+[![Video cover 3](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2123040558864056320/vid/avc1/1280x720/NlXpmvDV4MqFj5Jo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123040558864056320/img/4jelH2fZMnXUndc7.jpg>)
 
 ## [@NeoAIForecast · 2026-12-17T09:36:00+00:00](<https://x.com/i/status/2133496425237635244>)
 
@@ -308069,6 +308188,27 @@
 > 藏人行政中央第十七届噶厦于今天（12 月 17 日）在印度首都新德里召开常设策略规划小组第九次会议，为期三天的会议由司政边巴次仁主持，来自相关部门及机构的顾问和小组成员出席会议，就有关策略规划及相关事务展开讨论。 出席会议的顾问及小组成员包括：安全部部长贡嘎扎西、前部长丹巴次仁、达赖喇嘛尊者前特使格桑坚赞、「国际声援图伯特运动」副主席兼研究与监督部门主管布琼次仁、达赖喇嘛尊者公室华人事务秘书...
 
 **Links** · <https://t.co/eokzOcaZD3> · <https://tibet.com/%e7%ac%ac%e5%8d%81%e4%b8%83%e5%b1%8a%e5%99%b6%e5%8e%a6%e5%8f%ac%e5%bc%80%e5%b8%b8%e8%ae%be%e7%ad%96%e7%95%a5%e8%a7%84%e5%88%92%e5%b0%8f%e7%bb%84%e7%ac%ac%e4%b9%9d%e6%ac%a1%e4%bc%9a%e8%ae%ae/>
+
+## [@falali2015 · 2026-12-17T11:40:54+00:00](<https://x.com/i/status/2133527856349319484>)
+
+<!-- radar-post {"author":{"handle":"falali2015","id":"2059173799543930880","name":"硅基流动"},"kind":"repost","links":["https://t.co/pidkHplVRd"],"media":[{"duration":3768.06,"format":"video/mp4","height":720,"id":"2133516356402507777","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133516356402507777/img/3JgeY3vAtp8Ts8Sa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133516356402507777/vid/avc1/1280x720/t9C7ZoQOLEfay5UG.mp4","width":1280}],"post_id":"2133527856349319484","post_url":"https://x.com/i/status/2133527856349319484","posted_at":"2026-12-17T11:40:54+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 又给大家分享一个满分干货视频。
+> 不仅干货满，而且很大胆很敢讲。
+> 主讲人靳卫萍教授是清华大学社科院副院长，全场无废话，全是干货。
+> 要说唯一的缺点就是信息密度实在太高，转场太快理解起来有点烧脑。
+> 强烈推荐看完 https://t.co/pidkHplVRd
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/pidkHplVRd>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133516356402507777/img/3JgeY3vAtp8Ts8Sa.jpg>)](<https://video.twimg.com/amplify_video/2133516356402507777/vid/avc1/1280x720/t9C7ZoQOLEfay5UG.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133516356402507777/vid/avc1/1280x720/t9C7ZoQOLEfay5UG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133516356402507777/img/3JgeY3vAtp8Ts8Sa.jpg>)
 
 ## [@GlennLuk · 2026-12-17T12:21:29+00:00](<https://x.com/i/status/2133538066954649865>)
 
@@ -310442,7 +310582,7 @@
 
 ## [@mealreplacer · 2026-12-17T23:31:27+00:00](<https://x.com/i/status/2133706669498790220>)
 
-<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133706669498790220","post_url":"https://x.com/i/status/2133706669498790220","posted_at":"2026-12-17T23:31:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2133706669498790220","post_url":"https://x.com/i/status/2133706669498790220","posted_at":"2026-12-17T23:31:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > As many others on my feed are saying, this is a great piece (which is characteristic of Sam). I would really strongly encourage reading and sharing it.
@@ -310457,7 +310597,7 @@
 
 **Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@wikiwayne · 2026-12-17T23:32:00+00:00](<https://x.com/i/status/2133706809043271814>)
 
@@ -310525,14 +310665,14 @@
 
 ## [@w01fe · 2026-12-18T00:09:36+00:00](<https://x.com/i/status/2133716271439155328>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2133716271439155328","post_url":"https://x.com/i/status/2133716271439155328","posted_at":"2026-12-18T00:09:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2133716271439155328","post_url":"https://x.com/i/status/2133716271439155328","posted_at":"2026-12-18T00:09:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > This is the clearest exposition I've read about why pacing AI development is important and the pros and cons of various approaches. I strongly agree with basically everything Sam says here, including the urgency of getting a pacing regime in place ASAP (e.g., via California's SB 27). If you're going to read one thing about pacing top to bottom, this is the one!
 
 **Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @_NathanCalvin · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-18T00:35:00+00:00](<https://x.com/i/status/2133722663612997942>)
 
@@ -310591,7 +310731,7 @@
 
 ## [@w01fe · 2026-12-18T00:51:09+00:00](<https://x.com/i/status/2133726727754911869>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/KGdAidAats","https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&s=20"],"post_id":"2133726727754911869","post_url":"https://x.com/i/status/2133726727754911869","posted_at":"2026-12-18T00:51:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","links":["https://t.co/KGdAidAats","https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&s=20"],"post_id":"2133726727754911869","post_url":"https://x.com/i/status/2133726727754911869","posted_at":"2026-12-18T00:51:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I’ve seen a lot of great analysis lately on the merits of various AI pacing proposals for making the world safer (e.g. https://t.co/KGdAidAats), but a lot less on the political side and what constraints the legislative and regulatory process puts on what we can do on short timescales.
@@ -310628,7 +310768,7 @@
 
 **Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/KGdAidAats> · [https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&amp;s=20](<https://x.com/saprmarks/status/2133660330526228907?a=hK4ASYI4ZYSaHm_cYMs&amp;s=20>)
 
@@ -310888,6 +311028,23 @@
 **Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@TheMidasProj · 2026-12-18T01:50:33+00:00](<https://x.com/i/status/2133741677143801865>)
+
+<!-- radar-post {"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/1COovOa00Z"],"media":[{"height":597,"id":"2133741236947435520","type":"photo","url":"https://pbs.twimg.com/media/HZySWZbawAAg4bB.jpg","width":1119}],"post_id":"2133741677143801865","post_url":"https://x.com/i/status/2133741677143801865","posted_at":"2026-12-18T01:50:33+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Nvidia’s influence campaigns: Jensen Huang’s daughter “was orchestrating a social media campaign” with Urban Legend, the New York Times said today in a blockbuster report detailing the extent of Nvidia’s attempts to influence US export control policy. 🧵 https://t.co/1COovOa00Z
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/1COovOa00Z>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZySWZbawAAg4bB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZySWZbawAAg4bB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZySWZbawAAg4bB?format=jpg&amp;name=orig>)
 
 ## [@0xWhiteMage · 2026-12-18T01:54:00+00:00](<https://x.com/i/status/2133742544173277282>)
 
@@ -311432,6 +311589,24 @@
 [![Photo 6](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC?format=jpg&amp;name=orig>)
+
+## [@nbykos · 2026-12-18T07:11:11+00:00](<https://x.com/i/status/2133822367759839365>)
+
+<!-- radar-post {"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"repost","links":["https://t.co/CMReUGcGpn"],"media":[{"duration":14.875,"format":"video/mp4","height":1080,"id":"2133822169818034176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133822169818034176/img/DK3E-kJ01eEne-6L.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133822169818034176/vid/avc1/1930x1080/O-DqyoPnDN3Ws37A.mp4","width":1930}],"post_id":"2133822367759839365","post_url":"https://x.com/i/status/2133822367759839365","posted_at":"2026-12-18T07:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 線は溶ける
+> Kling 4.5 Preview https://t.co/CMReUGcGpn
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/CMReUGcGpn>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133822169818034176/img/DK3E-kJ01eEne-6L.jpg>)](<https://video.twimg.com/amplify_video/2133822169818034176/vid/avc1/1930x1080/O-DqyoPnDN3Ws37A.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133822169818034176/vid/avc1/1930x1080/O-DqyoPnDN3Ws37A.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133822169818034176/img/DK3E-kJ01eEne-6L.jpg>)
 
 ## [@MiniMax_AI · 2026-12-18T07:18:49+00:00](<https://x.com/i/status/2133824289829015707>)
 
@@ -312025,6 +312200,42 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133997109502222336/vid/avc1/1080x1920/yPcW9XeMteqt8zR6.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ17HF7XsAAKI-b.jpg>)
 
+## [@randall_balestr · 2026-12-18T18:52:01+00:00](<https://x.com/i/status/2133998738184011891>)
+
+<!-- radar-post {"author":{"handle":"randall_balestr","id":"1246070462679040000","name":"Randall Balestriero"},"kind":"repost","link_card":{"title":"Why JEPA and LeJEPA Can Fail at Every Global Optimum: A...","url":"https://arxiv.org/abs/2612.26987"},"links":["https://arxiv.org/abs/2507.09871","https://arxiv.org/abs/2612.26987","https://openreview.net/pdf?id=NhYAjAAdQT","https://t.co/IVxCzkqXxT","https://t.co/WzIzd1Z3w7","https://t.co/kPjxhbTEug"],"post_id":"2133998738184011891","post_url":"https://x.com/i/status/2133998738184011891","posted_at":"2026-12-18T18:52:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Too many people are RTing and discussing this paper, apparently without opening it, so I have to respond.
+>
+> You can make ANY lossy representation look useless by constructing a downstream task around the information it discards.
+>
+> 28 pages, Lean 4 verification, ZERO training experiments.
+>
+> https://t.co/WzIzd1Z3w7
+>
+> The construction is simple. Take two independent variables, make one slightly more predictable than the other, constrain the embedding to one dimension, and evaluate exclusively on the less predictable variable.
+>
+> The paper proves that every global optimum discards that variable. The mathematical result is correct, but the gap between what is formally established and what is being inferred about JEPAs is substantial.
+>
+> The evaluation also misses a fundamental motivation behind general-purpose representations and world models: generalization across a space of downstream tasks. Evaluating a representation on a single, deliberately misaligned task tells us very little about its overall utility.
+>
+> See e.g.
+> https://t.co/kPjxhbTEug
+> https://t.co/IVxCzkqXxT
+>
+> This is a beautiful example of what I think will become increasingly common in research. With AI assisting mathematical derivations and Lean 4 verifying proofs, producing mathematically correct theorems is becoming increasingly easy. The real challenge is formulating conjectures whose resolution actually teaches us something nontrivial about the problem we care about.
+>
+> Mathematical correctness and scientific relevance are two very different things.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Why JEPA and LeJEPA Can Fail at Every Global Optimum: A...**
+
+<!-- radar-text link_card.description -->
+> Does predicting a learned representation preserve the information needed to predict the next observation? We construct a stationary process and a fixed task on which the input permits 99%...
+
+**Links** · <https://arxiv.org/abs/2507.09871> · <https://arxiv.org/abs/2612.26987> · <https://openreview.net/pdf?id=NhYAjAAdQT> · <https://t.co/IVxCzkqXxT> · <https://t.co/WzIzd1Z3w7> · <https://t.co/kPjxhbTEug>
+
 ## [@MistralAI · 2026-12-18T18:58:44+00:00](<https://x.com/i/status/2134000429050495338>)
 
 <!-- radar-post {"author":{"handle":"MistralAI","id":"1667249535519805451","name":"Mistral"},"kind":"repost","links":["https://t.co/OVU8TqJVkc","https://x.com/0xBakeer/status/2133820960138563824"],"post_id":"2134000429050495338","post_url":"https://x.com/i/status/2134000429050495338","posted_at":"2026-12-18T18:58:44+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133820960138563824","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -312216,12 +312427,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
