@@ -311813,6 +311813,22 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133861667440349184/vid/avc1/1280x720/t0gocWeC7LFrtlv4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133861667440349184/img/xeQfOCYYBTtBkhkG.jpg>)
 
+## [@patio11 · 2026-12-18T09:57:36+00:00](<https://x.com/i/status/2133864249344798784>)
+
+<!-- radar-post {"author":{"handle":"patio11","id":"20844341","name":"Patrick McKenzie"},"kind":"repost","link_card":{"title":"The Full Story of the FAA's Hiring Scandal","url":"https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"},"links":["https://t.co/8c01bz4t1Y","https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring"],"post_id":"2133864249344798784","post_url":"https://x.com/i/status/2133864249344798784","posted_at":"2026-12-18T09:57:36+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> @tracewoodgrains I will, optimistically, assume people not familiar with this story or your reporting on it ( https://t.co/8c01bz4t1Y ) may not be aware of the following facts:
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**The Full Story of the FAA's Hiring Scandal**
+
+<!-- radar-text link_card.description -->
+> Inside a decade of struggle to bring a scandal to light
+
+**Links** · <https://t.co/8c01bz4t1Y> · <https://www.tracingwoodgrains.com/p/the-full-story-of-the-faas-hiring>
+
 ## [@zcode_ai · 2026-12-18T10:20:52+00:00](<https://x.com/i/status/2133870101468258418>)
 
 <!-- radar-post {"author":{"handle":"zcode_ai","id":"1991449975298162688","name":"ZCode"},"kind":"repost","links":["https://t.co/91cnk4pkLJ","https://zcode.z.ai"],"media":[{"height":1152,"id":"2133870090622054400","type":"photo","url":"https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y.jpg","width":2048}],"post_id":"2133870101468258418","post_url":"https://x.com/i/status/2133870101468258418","posted_at":"2026-12-18T10:20:52+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -311838,6 +311854,167 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ0HiqxbsAAnP0y?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:42:15+00:00](<https://x.com/i/status/2133875483091652732>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133875379743952898","type":"photo","url":"https://pbs.twimg.com/media/HZ0MWiSXEAIqWGm.jpg","width":1086}],"post_id":"2133875483091652732","post_url":"https://x.com/i/status/2133875483091652732","posted_at":"2026-12-18T10:42:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"original","post_id":"2133874931628650632","post_url":"https://x.com/i/status/2133874931628650632","posted_at":"2026-12-18T10:40:03+00:00"},"reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 朱承志（@a13887665440），76岁，湖南邵阳人。早年因锰矿合伙官司败诉、进京上访被关押40天走上维权路。2012年拍下李旺阳医院死亡现场影像、拒签“不再关注”保证书被捕；2018年赴苏州祭奠林昭被抓，后被以“寻衅滋事罪”判刑三年半。
+>
+> 12月11日，他在云南文山州富宁县被湖南警方跨省抓捕，再以涉嫌“煽动颠覆国家政权罪”刑事拘留。被抓前两周，他还在为当年的矿山官司跑云南省高院。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632>
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0MWiSXEAIqWGm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0MWiSXEAIqWGm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0MWiSXEAIqWGm?format=jpg&amp;name=orig>)
+
+### [@Cyberxinfang · 2026-12-18T10:40:03+00:00](<https://x.com/i/status/2133874931628650632>) · Reply context for [@Cyberxinfang](<https://x.com/i/status/2133875483091652732>)
+
+<!-- radar-text reply_post.text -->
+> 11月下旬至今，多名维权人士先后被抓捕、刑事拘留、正式批捕或截访关押。他们当中有76岁的老人，有为集体土地打了二十多年官司的失地村民，也有接种疫苗致残后为病友发声的居民。我们记录他们此刻的处境，并关注事件后续。
+
+## [@Cyberxinfang · 2026-12-18T10:44:15+00:00](<https://x.com/i/status/2133875986294771773>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133875954648817664","type":"photo","url":"https://pbs.twimg.com/media/HZ0M3_-XIAAb8P1.jpg","width":1086}],"post_id":"2133875986294771773","post_url":"https://x.com/i/status/2133875986294771773","posted_at":"2026-12-18T10:44:15+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 王秀英，福建失地农民，为村民小组集体土地登记争议维权二十多年，历经一审、二审与再审，公开发表过《福建省福安市失地农民维权宣言》，实名举报霞浦县、宁德市及福建省三级法院法官。&#32;&#32;
+>
+> 今年8月前后她在北京房山区租房，一边打工一边上访，因信访记录多次被警察盘查。11月9日被以涉嫌“寻衅滋事罪”刑拘，羁押第37天的12月16日被正式批准逮捕，现关押在北京市房山区看守所。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0M3_-XIAAb8P1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0M3_-XIAAb8P1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0M3_-XIAAb8P1?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:44:39+00:00](<https://x.com/i/status/2133876086685548848>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133876071724396544","type":"photo","url":"https://pbs.twimg.com/media/HZ0M-0HWsAAN6qW.jpg","width":1086}],"post_id":"2133876086685548848","post_url":"https://x.com/i/status/2133876086685548848","posted_at":"2026-12-18T10:44:39+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 钱大龙，北京朝阳区居民。2021年接种第三针科兴新冠疫苗后脑梗死、半身瘫痪，落下肢体二级残疾，官方鉴定为“偶合”。此后他收集病例、参与起草倡议书要求设立专项救济基金；今年5月被派出所连续传唤近40小时期间肋骨骨折，后被取保候审。
+>
+> 11月22日他在网上帮常州维权人士杨丽解决北京协和医院看病缴费问题，次日遭人上门寻衅发生纠纷反被警方拘留。12月12日本该获释，却被以涉嫌“妨害公务罪”正式批捕，羁押于北京市朝阳区看守所。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0M-0HWsAAN6qW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0M-0HWsAAN6qW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0M-0HWsAAN6qW?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:44:57+00:00](<https://x.com/i/status/2133876164699500824>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133876148970876928","type":"photo","url":"https://pbs.twimg.com/media/HZ0NDT4WcAAq6XP.jpg","width":1086}],"post_id":"2133876164699500824","post_url":"https://x.com/i/status/2133876164699500824","posted_at":"2026-12-18T10:44:57+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 沈爱斌，江苏无锡人，退伍军人、原锡山区城管大队长。2009年起为无锡访民提供法律帮助，五次组织人员救出被关在宾馆、党校“学习班”里的访民，三次获刑共坐牢7年，2025年4月30日刑满。同年10月陪访民到派出所索要传唤证时在大厅被打成双侧鼻骨骨折，三天后反被以“寻衅滋事罪”抓捕，此后处在取保候审中。
+>
+> 12月10日国际人权日他在网上发出三封控告信控告无锡司法人员；次日上午被无锡警方上门强制传唤带走，随后被行政拘留10天。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0NDT4WcAAq6XP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0NDT4WcAAq6XP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0NDT4WcAAq6XP?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:45:35+00:00](<https://x.com/i/status/2133876320845373588>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","links":["https://t.co/asb4mdW6Am"],"media":[{"height":1448,"id":"2133876308937416704","type":"photo","url":"https://pbs.twimg.com/media/HZ0NMnzWIAAR0Ig.jpg","width":1086}],"post_id":"2133876320845373588","post_url":"https://x.com/i/status/2133876320845373588","posted_at":"2026-12-18T10:45:35+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 顾学星，江苏无锡锡山区羊尖镇人。因房屋遭违法拆迁，一直没有拿到安置补偿，走上上访路后多次被锡山公安分局拘留。
+>
+> 12月1日上午11点左右，顾学星坐火车刚抵达北京南站，在出站口被无锡市委驻京办工作人员和羊尖派出所民警当场截住、强行带走，此后失联。 https://t.co/asb4mdW6Am
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Links** · <https://t.co/asb4mdW6Am>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0NMnzWIAAR0Ig?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0NMnzWIAAR0Ig.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0NMnzWIAAR0Ig?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:45:51+00:00](<https://x.com/i/status/2133876390844084248>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","links":["https://t.co/08dtq2f12U"],"media":[{"height":1448,"id":"2133876377162063872","type":"photo","url":"https://pbs.twimg.com/media/HZ0NQl9XoAAYTJO.jpg","width":1086}],"post_id":"2133876390844084248","post_url":"https://x.com/i/status/2133876390844084248","posted_at":"2026-12-18T10:45:51+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 尤建英，江苏无锡梁溪区上访者，此前已因上访被采取取保候审措施。
+>
+> 12月1日，尤建英在北京南站被户籍地村委会人员和派出所民警截住，强行带到无锡驻京办的京华饭店关押。 https://t.co/08dtq2f12U
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Links** · <https://t.co/08dtq2f12U>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0NQl9XoAAYTJO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0NQl9XoAAYTJO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0NQl9XoAAYTJO?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T10:46:20+00:00](<https://x.com/i/status/2133876510717042788>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133876452076535810","type":"photo","url":"https://pbs.twimg.com/media/HZ0NU9CXwAIhFL5.jpg","width":1086}],"post_id":"2133876510717042788","post_url":"https://x.com/i/status/2133876510717042788","posted_at":"2026-12-18T10:46:20+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 吕动力，60岁，陕西宝鸡千阳县人。1999年注册公司兼并停产国营农机厂；2003年拒绝时任千阳县委书记要求把公司转给其朋友后，公司被夺、本人获刑入狱。2009年出狱后上访至今，每年全国两会期间都被关在千阳县宾馆，并被公安部列入不准出境人员名单。
+>
+> 11月20日他从深圳回北京，在北京西站被抓，被北京市公安局房山分局以涉嫌“寻衅滋事罪”刑事拘留。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0NU9CXwAIhFL5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0NU9CXwAIhFL5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0NU9CXwAIhFL5?format=jpg&amp;name=orig>)
+
+## [@Cyberxinfang · 2026-12-18T11:00:44+00:00](<https://x.com/i/status/2133880135828783349>)
+
+<!-- radar-post {"author":{"handle":"Cyberxinfang","id":"2002139647305265153","name":"赛博信访局"},"kind":"repost","media":[{"height":1448,"id":"2133880113984835584","type":"photo","url":"https://pbs.twimg.com/media/HZ0QqGtWEAA6yIj.jpg","width":1086}],"post_id":"2133880135828783349","post_url":"https://x.com/i/status/2133880135828783349","posted_at":"2026-12-18T11:00:44+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2133874931628650632","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
+
+<!-- radar-text text -->
+> 尹旭安，52岁，湖北大冶人。2007年起参与维权，曾两度入狱共坐牢8年，患有极高危高血压、多发性脑梗死等多种危重疾病。2025年8月他转诊北京阜外医院途中，被大冶当局从救护车上劫持后失踪；今年11月求救信传出，外界才知他被无手续单间关押在黄石市宇祥精神病医院逾460天，不准外出就医。
+>
+> 其近八旬的父亲向医院申请出院、向黄石市卫健委申请查处均受阻；12月7日，黄石市政府以“签收期限尚未满60日”“未提交证据证明属于紧急情况”为由，决定不予受理行政复议。
+
+**Reply to** · <https://x.com/i/status/2133874931628650632> · shown elsewhere
+
+**Reposted by** @lilaoshizuikeai · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0QqGtWEAA6yIj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0QqGtWEAA6yIj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0QqGtWEAA6yIj?format=jpg&amp;name=orig>)
 
 ## [@ExileAI_0 · 2026-12-18T11:44:08+00:00](<https://x.com/i/status/2133891056265752729>)
 
@@ -312617,14 +312794,23 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
 
-**Reply to** · <https://x.com/i/status/2134011731576082642> · link only
+**Reply to** · <https://x.com/i/status/2134011731576082642>
 
 **Reposted by** @robbensinger · repost time unknown
+
+### [@NeelNanda5 · 2026-12-18T19:43:39+00:00](<https://x.com/i/status/2134011731576082642>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011743152353780>)
+
+<!-- radar-text reply_post.text -->
+> It’ll get MUCH worse with recursive self-improvement: AIs automating AI research, accelerating without limit, no humans needed. AI research is already transformed: no one writes code any more
+>
+> Math research sped up 100x, how long until AI dramatically accelerates? We’re not ready
+
+**Reply to** · <https://x.com/i/status/2134011719899140523> · link only
 
 ## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
 
@@ -312790,6 +312976,46 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2Vw-VbUAAClHG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2Vw-VbUAAClHG.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2Vw-VbUAAClHG?format=jpg&amp;name=orig>)
+
+## [@hecubian_devil · 2026-12-18T20:48:15+00:00](<https://x.com/i/status/2134027986903212131>)
+
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2134027986903212131","post_url":"https://x.com/i/status/2134027986903212131","posted_at":"2026-12-18T20:48:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> We’re seeing more lab employees quitting out of concern that the industry is fundamentally unsafe
+>
+> One thing this reveals: workers are realizing the limits of individual agency to solve these collective problems. “Doing my job really well” isn’t enough to avert catastrophe!
+>
+> The logical next step is for employees with these kinds of concerns—and these kinds of frustrations when hitting the limits of individual agency—is to organize. If you are in a lab right now, one of the most powerful interventions you can make is to talk to your coworkers, come up with shared concerns/demands, and start building *collective* agency.&#32;
+>
+> Quitting also probably gets less useful on the margin as it loses novelty and the ability to command media attention, whereas organizing is hugely neglected and has incredible potential for impact.&#32;
+>
+> Lab workers have tremendous power right now but they won’t forever. While they have it, they should use it to demand the things that humanity needs but which only coordination can achieve: first and foremost, more time.&#32;
+>
+> You can reach me at cassie@concernedaistaff.org to learn more and explore your options!
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@0interestrates · 2026-12-18T20:52:54+00:00](<https://x.com/i/status/2134029160335196280>)
+
+<!-- radar-post {"author":{"handle":"0interestrates","id":"1322297149887979520","name":"rahul"},"kind":"repost","links":["https://t.co/c39AzQbLZ3"],"media":[{"height":820,"id":"2134029030227910656","type":"photo","url":"https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f.jpg","width":1192}],"post_id":"2134029160335196280","post_url":"https://x.com/i/status/2134029160335196280","posted_at":"2026-12-18T20:52:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; what I'd expect from an ok first-year postdoc https://t.co/c39AzQbLZ3
+
+**Quote** · <https://x.com/i/status/2133952661582127344> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/c39AzQbLZ3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f?format=jpg&amp;name=orig>)
 
 ## [@m_bourgon · 2026-12-18T20:56:28+00:00](<https://x.com/i/status/2134030056892895275>)
 
@@ -312982,6 +313208,30 @@
 > (1/6)
 
 **Reposted by** @songjun · repost time unknown
+
+## [@hecubian_devil · 2026-12-18T22:31:04+00:00](<https://x.com/i/status/2134053862726348901>)
+
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2134053862726348901","post_url":"https://x.com/i/status/2134053862726348901","posted_at":"2026-12-18T22:31:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"StefanFSchubert","id":"2797975647","name":"Stefan Schubert"},"kind":"original","links":["https://t.co/EDyZObeba5"],"media":[{"height":1292,"id":"2133916214267105280","type":"photo","url":"https://pbs.twimg.com/media/HZ0xfavWUAA3nMJ.jpg","width":2295}],"post_id":"2133916636772180199","post_url":"https://x.com/i/status/2133916636772180199","posted_at":"2026-12-18T13:25:47+00:00"},"quotes":"https://x.com/i/status/2133916636772180199","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Crazy how @lxeagle17 is holding up half the sky on public AI sentiment polling. More folks need to get in there
+
+**Quote** · <https://x.com/i/status/2133916636772180199>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@StefanFSchubert · 2026-12-18T13:25:47+00:00](<https://x.com/i/status/2133916636772180199>) · Quoted by [@hecubian_devil](<https://x.com/i/status/2134053862726348901>)
+
+<!-- radar-text quote_post.text -->
+> Multiple surveys confirm that Americans increasingly trust the Democrats more on AI https://t.co/EDyZObeba5
+
+**Links** · <https://t.co/EDyZObeba5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0xfavWUAA3nMJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0xfavWUAA3nMJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0xfavWUAA3nMJ?format=jpg&amp;name=orig>)
 
 ## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
 
