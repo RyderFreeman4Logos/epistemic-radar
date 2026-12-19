@@ -316178,6 +316178,23 @@
 
 **Reply to** · <https://x.com/i/status/2134011614433317272> · archived separately
 
+## [@ASFleischman · 2026-12-19T12:56:48+00:00](<https://x.com/i/status/2134271733901263124>)
+
+<!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","links":["https://t.co/q4lFw5P6XV"],"media":[{"height":1751,"id":"2134271677995380738","type":"photo","url":"https://pbs.twimg.com/media/HZ50yIUXcAI8_y3.jpg","width":1218}],"post_id":"2134271733901263124","post_url":"https://x.com/i/status/2134271733901263124","posted_at":"2026-12-19T12:56:48+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> squirrel in a food desert https://t.co/q4lFw5P6XV
+
+**Reposted by** @sentientist · repost time unknown
+
+**Links** · <https://t.co/q4lFw5P6XV>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=orig>)
+
 ## [@StefanMaier · 2026-12-19T15:23:19+00:00](<https://x.com/i/status/2134308603645575283>)
 
 <!-- radar-post {"author":{"handle":"StefanMaier","id":"20599156","name":"Stefan Maier"},"kind":"repost","post_id":"2134308603645575283","post_url":"https://x.com/i/status/2134308603645575283","posted_at":"2026-12-19T15:23:19+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133981885122662796","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
