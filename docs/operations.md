@@ -3,7 +3,7 @@
 The canonical writer is the existing `telegram-archive-bot.service` user unit.
 Its SQLite database and CAS move and restore together. The publisher reads
 successful timeline pages in a read-only SQLite transaction, verifies the
-retained responses, and writes searchable post records to a private Git checkout.
+retained responses, and writes searchable post records to the public Git checkout.
 
 ## Collection
 
@@ -127,7 +127,7 @@ latest queue counts with
 
 ## GitHub updates
 
-`tools/publish-corpus.sh` verifies that the destination is private and publishes
+`tools/publish-corpus.sh` verifies that the destination is `PUBLIC/main` and publishes
 one Markdown file per date under `posts/`, plus a date index, a small JSON catalog, and undated reposts.
 The publisher checkout is `~/.local/state/epistemic-radar/publish`. Raw responses,
 retry state and DA09 working snapshots stay with the producer.

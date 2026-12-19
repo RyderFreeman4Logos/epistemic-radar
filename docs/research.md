@@ -1,7 +1,7 @@
 # Research with the archive
 
-Start from the [date index](../posts/README.md) in the private GitHub
-connector. Pin the commit, date, and file hash from [`posts/catalog.json`](../posts/catalog.json) at the start of the discussion.
+Start from the [date index](../posts/README.md) in the public GitHub
+repository. Pin the commit, date, and file hash from [`posts/catalog.json`](../posts/catalog.json) at the start of the discussion.
 Use the same commit for follow-ups and cite the post URLs. Resolve dates in
 America/Los_Angeles. To search available text locally:
 

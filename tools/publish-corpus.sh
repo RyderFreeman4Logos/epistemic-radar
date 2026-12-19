@@ -9,7 +9,7 @@ cfg="${XDG_CONFIG_HOME:-$HOME/.config}/telegram-archive-bot"
 mkdir -p -- "$(dirname -- "$checkout")"
 exec 9>"$checkout.lock"
 flock -n 9 || exit 0
-test "$(gh repo view "$repo" --json visibility,defaultBranchRef --jq '[.visibility, .defaultBranchRef.name] | join("/")')" = PRIVATE/main
+test "$(gh repo view "$repo" --json visibility,defaultBranchRef --jq '[.visibility, .defaultBranchRef.name] | join("/")')" = PUBLIC/main
 if [ ! -d "$checkout/.git" ]; then
   git clone --single-branch --branch main "https://github.com/$repo.git" "$checkout"
 fi
