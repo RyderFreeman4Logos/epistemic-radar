@@ -316096,6 +316096,47 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=orig>)
 
+## [@roanoke_gal · 2026-12-19T11:13:50+00:00](<https://x.com/i/status/2134245819297738881>)
+
+<!-- radar-post {"author":{"handle":"roanoke_gal","id":"1243643241557307396","name":"roanoke_gal"},"kind":"repost","links":["https://t.co/8LGmvtOVpy"],"media":[{"height":109,"id":"2134245758488436736","type":"photo","url":"https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B.png","width":814}],"post_id":"2134245819297738881","post_url":"https://x.com/i/status/2134245819297738881","posted_at":"2026-12-19T11:13:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134105332020645972","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> lol astra not pulling any punches https://t.co/8LGmvtOVpy
+
+**Quote** · <https://x.com/i/status/2134105332020645972> · archived separately
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/8LGmvtOVpy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
+
+## [@NeelNanda5 · 2026-12-19T15:59:41+00:00](<https://x.com/i/status/2134317755100803489>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134317755100803489","post_url":"https://x.com/i/status/2134317755100803489","posted_at":"2026-12-19T15:59:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ysbhalgat","id":"4903766958","name":"Yash Bhalgat"},"kind":"quote","post_id":"2134234415148531892","post_url":"https://x.com/i/status/2134234415148531892","posted_at":"2026-12-19T10:28:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936"},"quotes":"https://x.com/i/status/2134234415148531892","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I don't think we're in an AI Chernobyl moment right now, I think that a future AI incident, eg Hugging Face but much worse, could be an AI Chernobyl in the sense that it catalyses enormous backlash and knee jerk regulation against the industry. And the current pace of the industry will not leave us enough time to get safety and security right and reliably prevent this
+>
+> Even accelerationists should care about avoiding this. You don't achieve the greatest speed in the long-term by always pushing as hard as you possibly can and sacrificing safety wherever you can possibly get away with it
+
+**Quote** · <https://x.com/i/status/2134234415148531892>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@ysbhalgat · 2026-12-19T10:28:31+00:00](<https://x.com/i/status/2134234415148531892>) · Quoted by [@NeelNanda5](<https://x.com/i/status/2134317755100803489>)
+
+<!-- radar-text quote_post.text -->
+> Sorry I don't buy this @NeelNanda5 😅&#32;
+>
+> AI safety, alignment and interpretability are genuinely important, and we should be investing heavily in them. But equating the current state of AI development to a Chernobyl moment, wrapped in existential alarmism, feels like a massive exaggeration. We need serious scientific scrutiny, not fearmongering.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
