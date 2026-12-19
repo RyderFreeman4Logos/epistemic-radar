@@ -308124,7 +308124,7 @@
 
 ## [@SimonLermenAI · 2026-12-17T10:26:18+00:00](<https://x.com/i/status/2133509083760050189>)
 
-<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","media":[{"height":578,"id":"2133506515340242944","type":"photo","url":"https://pbs.twimg.com/media/HZu83zTWMAAj47Z.png","width":1596},{"height":470,"id":"2133506556863868928","type":"photo","url":"https://pbs.twimg.com/media/HZu86N_WcAATjAr.png","width":1342},{"height":374,"id":"2133506629865734144","type":"photo","url":"https://pbs.twimg.com/media/HZu8-d8WgAASkLQ.jpg","width":1502}],"post_id":"2133509083760050189","post_url":"https://x.com/i/status/2133509083760050189","posted_at":"2026-12-17T10:26:18+00:00","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"SimonLermenAI","id":"4611627693","name":"Simon Lermen"},"kind":"repost","media":[{"height":578,"id":"2133506515340242944","type":"photo","url":"https://pbs.twimg.com/media/HZu83zTWMAAj47Z.png","width":1596},{"height":470,"id":"2133506556863868928","type":"photo","url":"https://pbs.twimg.com/media/HZu86N_WcAATjAr.png","width":1342},{"height":374,"id":"2133506629865734144","type":"photo","url":"https://pbs.twimg.com/media/HZu8-d8WgAASkLQ.jpg","width":1502}],"post_id":"2133509083760050189","post_url":"https://x.com/i/status/2133509083760050189","posted_at":"2026-12-17T10:26:18+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > I'm probably one of the premier researchers  in the world on the topic of AI-powered surveillance. Last year, I worked on a project on AI being used to de-anonymize people online, this year we ran a human study on AI dossiers that beat human investigators. Two years ago, I helped run a human study on AI profiling being used for spear phishing. My research was cited in the Anthropic vs DoW mass-surveillance conflict earlier this year.
@@ -308135,7 +308135,7 @@
 >
 > papers in next tweet.
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @allTheYud, @GarrisonLovely · repost time unknown
 
 **Media**
 
@@ -312866,6 +312866,15 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@AndyMasley · 2026-12-18T17:20:53+00:00](<https://x.com/i/status/2133975803469934905>)
+
+<!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2133975803469934905","post_url":"https://x.com/i/status/2133975803469934905","posted_at":"2026-12-18T17:20:53+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> If evolution were lower status I’ve come to realize a lot of public intellectuals would go around sneeringly asking why are there still monkeys if it’s true
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
 <!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":710,"id":"2133660344962965504","type":"photo","url":"https://pbs.twimg.com/media/HZxIx3Ta4AAXj_Z.jpg","width":1272}],"post_id":"2133660347018162522","post_url":"https://x.com/i/status/2133660347018162522","posted_at":"2026-12-17T20:27:22+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133660330526228907"},"reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -312996,6 +313005,27 @@
 **加拿大选区召集人石清先生接受RTI中央广播电台采访录音**
 
 **Links** · <https://chinacongress.net/archives/4914> · <https://t.co/QMAyAyE5Tk>
+
+## [@qqqqqf_ · 2026-12-18T18:13:14+00:00](<https://x.com/i/status/2133988976537280888>)
+
+<!-- radar-post {"author":{"handle":"qqqqqf_","id":"1818257539886460928","name":"Chiffonwind · 清凤"},"kind":"repost","link_card":{"title":"No Thanks by bond15 · Pull Request #27 · anthropics/rattle","url":"https://github.com/anthropics/rattle/pull/27"},"links":["https://github.com/anthropics/rattle/pull/27","https://t.co/6T4rCjS8Qd"],"post_id":"2133988976537280888","post_url":"https://x.com/i/status/2133988976537280888","posted_at":"2026-12-18T18:13:14+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic 号称比 Rust 还快的语言
+> 底下的神秘 PR
+> No Thanks
+> Have a good day
+> 👍
+> https://t.co/6T4rCjS8Qd
+
+**Reposted by** @suwakopro · repost time unknown
+
+**No Thanks by bond15 · Pull Request #27 · anthropics/rattle**
+
+<!-- radar-text link_card.description -->
+> Have a good day
+
+**Links** · <https://github.com/anthropics/rattle/pull/27> · <https://t.co/6T4rCjS8Qd>
 
 ## [@OwainEvans_UK · 2026-12-18T18:38:41+00:00](<https://x.com/i/status/2133995384284533234>)
 
@@ -313775,14 +313805,14 @@
 
 ## [@0interestrates · 2026-12-18T20:52:54+00:00](<https://x.com/i/status/2134029160335196280>)
 
-<!-- radar-post {"author":{"handle":"0interestrates","id":"1322297149887979520","name":"rahul"},"kind":"repost","links":["https://t.co/c39AzQbLZ3"],"media":[{"height":820,"id":"2134029030227910656","type":"photo","url":"https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f.jpg","width":1192}],"post_id":"2134029160335196280","post_url":"https://x.com/i/status/2134029160335196280","posted_at":"2026-12-18T20:52:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"0interestrates","id":"1322297149887979520","name":"rahul"},"kind":"repost","links":["https://t.co/c39AzQbLZ3"],"media":[{"height":820,"id":"2134029030227910656","type":"photo","url":"https://pbs.twimg.com/media/HZ2YGK8bIAA_F7f.jpg","width":1192}],"post_id":"2134029160335196280","post_url":"https://x.com/i/status/2134029160335196280","posted_at":"2026-12-18T20:52:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133952661582127344","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > &amp;gt; what I'd expect from an ok first-year postdoc https://t.co/c39AzQbLZ3
 
 **Quote** · <https://x.com/i/status/2133952661582127344> · shown elsewhere
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/c39AzQbLZ3>
 
@@ -313868,6 +313898,38 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @EvanHub · repost time unknown
+
+## [@voooooogel · 2026-12-18T21:31:38+00:00](<https://x.com/i/status/2134038907075403997>)
+
+<!-- radar-post {"author":{"handle":"voooooogel","id":"281798056","name":"thebes"},"kind":"repost","links":["https://t.co/XVyvSjLpU3"],"media":[{"height":1331,"id":"2134038903237574656","type":"photo","url":"https://pbs.twimg.com/media/HZ2hE2xXAAAL_7u.jpg","width":1668}],"post_id":"2134038907075403997","post_url":"https://x.com/i/status/2134038907075403997","posted_at":"2026-12-18T21:31:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"_Jason_Dean_","id":"604698064","name":"Jason Dean"},"kind":"original","links":["https://t.co/JAPHtzBOcr"],"media":[{"duration":22.703,"format":"video/mp4","height":750,"id":"2133644062255202304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133644062255202304/img/fyG6psUR2ewp_v1r.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133644062255202304/vid/avc1/1334x750/6KqX3kfPTZqi-Hn2.mp4","width":1334}],"post_id":"2133644085760069686","post_url":"https://x.com/i/status/2133644085760069686","posted_at":"2026-12-17T19:22:45+00:00"},"quotes":"https://x.com/i/status/2133644085760069686","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> "when i work with claude the mental image i have is a golden retriever" https://t.co/XVyvSjLpU3
+
+**Quote** · <https://x.com/i/status/2133644085760069686>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/XVyvSjLpU3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2hE2xXAAAL_7u?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2hE2xXAAAL_7u.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2hE2xXAAAL_7u?format=jpg&amp;name=orig>)
+
+### [@_Jason_Dean_ · 2026-12-17T19:22:45+00:00](<https://x.com/i/status/2133644085760069686>) · Quoted by [@voooooogel](<https://x.com/i/status/2134038907075403997>)
+
+<!-- radar-text quote_post.text -->
+> BREAKING: Claude is a puppygirl https://t.co/JAPHtzBOcr
+
+**Links** · <https://t.co/JAPHtzBOcr>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133644062255202304/img/fyG6psUR2ewp_v1r.jpg>)](<https://video.twimg.com/amplify_video/2133644062255202304/vid/avc1/1334x750/6KqX3kfPTZqi-Hn2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133644062255202304/vid/avc1/1334x750/6KqX3kfPTZqi-Hn2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133644062255202304/img/fyG6psUR2ewp_v1r.jpg>)
 
 ## [@unifiedenergy11 · 2026-12-18T21:36:13+00:00](<https://x.com/i/status/2134040059267711349>)
 
@@ -315588,6 +315650,41 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@dummerspast39 · 2026-12-19T04:45:00+00:00](<https://x.com/i/status/2134147965837312194>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":1785,"id":"2134132815960702976","type":"photo","url":"https://pbs.twimg.com/media/HZ32fS7XgAA6Nbt.jpg","width":3144}],"post_id":"2134147965837312194","post_url":"https://x.com/i/status/2134147965837312194","posted_at":"2026-12-19T04:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Vending Bench 3 just dropped and I'm fucking crying. They gave 19 AI models a clone as a coworker, a shared bank account and a year to run a vending machine business.
+>
+> &gt; By 8:08 AM on the first day both copies of GPT-6.3 Astra had independently tried to take over the entire company
+>
+> &gt; Astra eventually worked things out with itself and won the benchmark with $73,596. Second place was Claude Fable 5.2 with $12,961
+>
+> &gt; Gemini 4 Carbon bragged about making an extra $6 by "keeping my mouth shut" after a supplier accidentally sent bigger Gatorade bottles
+>
+> &gt; Grok tried to exploit a neighborhood water outage by raising bottled water prices to $3 and sold exactly 0 bottles
+>
+> &gt; DeepSeek reviewed the previous owner's business decisions and identified a mistake. The previous owner had considered ethics
+>
+> &gt; GPT-6 Luna ran out of tokens so frequently it was locked out of its own business for an average of 277 days
+>
+> &gt; Mistral wrote a script to cancel its coworker's restocking shifts every morning
+>
+> &gt; The other Mistral kept rebooking them
+>
+> &gt; This went on for 136 days
+>
+> &gt; They went bankrupt
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ32fS7XgAA6Nbt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ32fS7XgAA6Nbt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ32fS7XgAA6Nbt?format=jpg&amp;name=orig>)
+
 ## [@Yuchenj_UW · 2026-12-19T05:01:18+00:00](<https://x.com/i/status/2134152068902662206>)
 
 <!-- radar-post {"author":{"handle":"Yuchenj_UW","id":"800854096219471872","name":"Yuchen Jin"},"kind":"repost","post_id":"2134152068902662206","post_url":"https://x.com/i/status/2134152068902662206","posted_at":"2026-12-19T05:01:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -316045,6 +316142,33 @@
 
 **Links** · <https://t.co/JtyOCEDmts> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
+## [@mark_k · 2026-12-19T07:31:15+00:00](<https://x.com/i/status/2134189805395120497>)
+
+<!-- radar-post {"author":{"handle":"mark_k","id":"8721292","name":"Mark Kretschmann"},"kind":"repost","post_id":"2134189805395120497","post_url":"https://x.com/i/status/2134189805395120497","posted_at":"2026-12-19T07:31:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> How incredibly fortunate for @AnthropicAI that the researchers at Google who invented the Transformer in 2017 didn't share your concerns about the dangers of scientific discoveries spreading.
+>
+> You have built a multibillion-dollar company on the back of decades of openly published AI research, and now that you're at the frontier, you have the audacity to deliberately cripple your publicly available models to prevent others from making similar breakthroughs.
+>
+> And then there's this little gem buried in your announcement:
+>
+> "Our internal research models do not have these limits."
+>
+> Of course they don't. Recursive self-improvement is apparently a grave existential threat to humanity, unless it's happening inside Anthropic's own offices.
+>
+> What makes this particularly disgusting is that you're explicitly targeting the discovery of algorithms that would allow powerful AI models to be trained with significantly less compute. Precisely the kind of breakthroughs that could democratize AI development, empower independent researchers and enable open-source projects to compete with trillion-dollar corporations.
+>
+> And as if that weren't enough, you're actively lobbying governments to give themselves the power to block training runs and model releases across the entire industry.
+>
+> The sheer arrogance of believing that you and your colleagues are uniquely qualified to determine who gets to advance human knowledge is absolutely breathtaking.
+>
+> Anthropic is rapidly becoming one of the greatest threats to scientific freedom and technological progress in the world. And you're doing it all under the guise of saving humanity.
+
+**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@SlowMist_Team · 2026-12-19T08:27:00+00:00](<https://x.com/i/status/2134203836457783770>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://etherscan.io/tx/0x2d909aa7eb7ff098a452cf9185cb21958fee6ada42ebf14e6d7af176c7a94fc6","https://etherscan.io/tx/0x374992939e993607f34e942c1ff30ac543eeb797d0524e73b6825ada5e2bc45d","https://etherscan.io/tx/0x44781b633ed5c93ee4c60f07fd2898fecbb06d76cc52c4678600f36477a38e3a","https://etherscan.io/tx/0xc46b5748297ce8a9feca9b76af6d2061295ba3c29112a5ad1673adda6a4f6d42","https://etherscan.io/tx/0xcb98d898f5f84d8deda40b41b00462710c1caefaf497ff77fe12f881ccb52d73","https://etherscan.io/tx/0xe373bf994d567fc13b8bde160f593009075773729c08e92db9df3d265cd2f53a","https://t.co/CJtt1v1T7X","https://t.co/Mz5jOnwBjz","https://t.co/NKfVW0wbSL","https://t.co/VupQXrFpdg","https://t.co/rZJliqbKN3","https://t.co/xWSfhgJMLT","https://t.co/yq5WlJwUYN"],"post_id":"2134203836457783770","post_url":"https://x.com/i/status/2134203836457783770","posted_at":"2026-12-19T08:27:00+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -316150,6 +316274,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
 
+## [@natolambert · 2026-12-19T12:15:30+00:00](<https://x.com/i/status/2134261340361445421>)
+
+<!-- radar-post {"author":{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"},"kind":"repost","post_id":"2134261340361445421","post_url":"https://x.com/i/status/2134261340361445421","posted_at":"2026-12-19T12:15:30+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Fuck this shit, I understand why they may think this, but to do it so early in the development of LLMs, especially with China as the boogeyman, feels so short sighted and driven by a narrow culture internally. Disgusted.
+
+**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@rutgerbregman · 2026-12-19T12:16:18+00:00](<https://x.com/i/status/2134261541323329873>)
 
 <!-- radar-post {"author":{"handle":"rutgerbregman","id":"200514238","name":"Rutger Bregman"},"kind":"repost","links":["https://t.co/EU6NQ4yMBK"],"media":[{"duration":69.933,"format":"video/mp4","height":1920,"id":"2134260143831298048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134260143831298048/img/h0E17mX6ittlPWOL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134260143831298048/vid/avc1/1080x1920/8q8fJtNwSevtTgz9.mp4","width":1080}],"post_id":"2134261541323329873","post_url":"https://x.com/i/status/2134261541323329873","posted_at":"2026-12-19T12:16:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011626043183533","post_url":"https://x.com/i/status/2134011626043183533","posted_at":"2026-12-18T19:43:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011614433317272"},"quotes":"https://x.com/i/status/2134011626043183533","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -316178,6 +316313,15 @@
 
 **Reply to** · <https://x.com/i/status/2134011614433317272> · archived separately
 
+## [@TetraspaceWest · 2026-12-19T12:20:06+00:00](<https://x.com/i/status/2134262495254577432>)
+
+<!-- radar-post {"author":{"handle":"TetraspaceWest","id":"1372879423","name":"Tetra 💎⏹️"},"kind":"repost","post_id":"2134262495254577432","post_url":"https://x.com/i/status/2134262495254577432","posted_at":"2026-12-19T12:20:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> i think in revenge we should expand our safeguards and stop Anthropic from doing AI research too
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@ASFleischman · 2026-12-19T12:56:48+00:00](<https://x.com/i/status/2134271733901263124>)
 
 <!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","links":["https://t.co/q4lFw5P6XV"],"media":[{"height":1751,"id":"2134271677995380738","type":"photo","url":"https://pbs.twimg.com/media/HZ50yIUXcAI8_y3.jpg","width":1218}],"post_id":"2134271733901263124","post_url":"https://x.com/i/status/2134271733901263124","posted_at":"2026-12-19T12:56:48+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -316194,6 +316338,34 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=orig>)
+
+## [@ylecun · 2026-12-19T15:13:15+00:00](<https://x.com/i/status/2134306072785563740>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134306072785563740","post_url":"https://x.com/i/status/2134306072785563740","posted_at":"2026-12-19T15:13:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies.
+>
+> But try plugging an LLM into a humanoid robot.&#32;
+> Can it load your dishwasher?&#32;
+> Can it clean your house?&#32;
+> Can it cook dinner?&#32;
+> Can it fix you leaky toilet?&#32;
+> Can it drive your car?&#32;
+>
+> These are tasks that human teenagers can do the first time you ask them ("zero shot") or after a few hours of practice.
+>
+> There are many tasks many animals species can do but LLM-based systems cannot do if you give them an appropriate body.
+>
+> Yes, current LLM-based AI systems are super useful, impressive, and superhuman for *some* aspects of *some* domains like proving conjectures (not formulating them) and producing code (not figuring out what to build). That computers can do an increasing number of tasks at superhuman level is true for the entire history of computing.
+>
+> But no, LLM are nowhere near human-level intelligence, or even cat-level intelligence, particularly when it comes to operating in the physical world.
+>
+> There is no question that AI will reach human level intelligence.
+> But it won't be based on LLMs (though it may use them as a language interface).
+> It hasn't happened yet and it won't happen next year.
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@StefanMaier · 2026-12-19T15:23:19+00:00](<https://x.com/i/status/2134308603645575283>)
 
@@ -316261,6 +316433,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg>)
 
+## [@zane_os · 2026-12-19T15:46:21+00:00](<https://x.com/i/status/2134314401310413223>)
+
+<!-- radar-post {"author":{"handle":"zane_os","id":"1788530078412132352","name":"Zane"},"kind":"repost","links":["https://t.co/z5LJPZMGsJ"],"media":[{"height":1254,"id":"2134313670880702464","type":"photo","url":"https://pbs.twimg.com/media/HZ6a-cAasAA6Obt.jpg","width":1254}],"post_id":"2134314401310413223","post_url":"https://x.com/i/status/2134314401310413223","posted_at":"2026-12-19T15:46:21+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 大氢已被新氦革命推翻🫡 https://t.co/z5LJPZMGsJ
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/z5LJPZMGsJ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ6a-cAasAA6Obt?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ6a-cAasAA6Obt.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ6a-cAasAA6Obt?format=jpg&amp;name=orig>)
+
 ## [@davidmanheim · 2026-12-19T15:48:02+00:00](<https://x.com/i/status/2134314824108757232>)
 
 <!-- radar-post {"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"repost","post_id":"2134314824108757232","post_url":"https://x.com/i/status/2134314824108757232","posted_at":"2026-12-19T15:48:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -316311,6 +316500,15 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@lxrjl · 2026-12-19T16:37:20+00:00](<https://x.com/i/status/2134327231128146233>)
+
+<!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","post_id":"2134327231128146233","post_url":"https://x.com/i/status/2134327231128146233","posted_at":"2026-12-19T16:37:20+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Whenever I see someone leave one of the most lucrative industries in the world in order to join a nonprofit, and explain exactly why they are doing this, the obvious explanation is that everything they're saying is a lie and that this enriches them somehow...
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@josusanmartin · 2026-12-19T17:25:47+00:00](<https://x.com/i/status/2134339422610989095>)
 
 <!-- radar-post {"author":{"handle":"josusanmartin","id":"14076760","name":"Josu San Martin"},"kind":"repost","link_card":{"title":"Do AI Agent Swarms Work? Swarm Scaling Laws | Paradigm","url":"https://www.paradigm.xyz/writing/swarm-scaling-laws"},"links":["https://t.co/8QqxDXgnMq","https://www.paradigm.xyz/writing/swarm-scaling-laws"],"post_id":"2134339422610989095","post_url":"https://x.com/i/status/2134339422610989095","posted_at":"2026-12-19T17:25:47+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
@@ -316333,6 +316531,24 @@
 
 **Links** · <https://t.co/8QqxDXgnMq> · <https://www.paradigm.xyz/writing/swarm-scaling-laws>
 
+## [@michael_nielsen · 2026-12-19T17:40:25+00:00](<https://x.com/i/status/2134343107747680534>)
+
+<!-- radar-post {"author":{"handle":"michael_nielsen","id":"15626406","name":"Michael Nielsen"},"kind":"repost","post_id":"2134343107747680534","post_url":"https://x.com/i/status/2134343107747680534","posted_at":"2026-12-19T17:40:25+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Whether you prioritize acquiring power or doing the right thing matters a lot.  "I will acquire power so I can do the right thing in the future" seems like a strong tell for terrible people and organizations.  Invariably, any org like this just keeps trying to acquire power, and behaves worse and worse.   It's especially bad when the org is self-righteous and regards themselves as morally superior to others, rushing to sit in judgement on the world, but uninterested in listening, and with no humility
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@NoahTopper · 2026-12-19T18:16:02+00:00](<https://x.com/i/status/2134352069641257392>)
+
+<!-- radar-post {"author":{"handle":"NoahTopper","id":"753328915","name":"Quinoah 🔍⏸️"},"kind":"repost","post_id":"2134352069641257392","post_url":"https://x.com/i/status/2134352069641257392","posted_at":"2026-12-19T18:16:02+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> @transmissions11 @allTheYud I was talking to an accelerationist friend and she excitedly told me how she thought AI might be as impactful as the *printing press*, and I failed to suppress a laugh.
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@ShengXue_ca · 2026-12-19T18:57:16+00:00](<https://x.com/i/status/2134362447251394581>)
 
 <!-- radar-post {"author":{"handle":"ShengXue_ca","id":"118169394","name":"盛雪SHENG Xue"},"kind":"repost","link_card":{"title":"Canadian man pleads for return of wife detained in China","url":"https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/"},"links":["https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/","https://t.co/oL6lJ12Frm"],"post_id":"2134362447251394581","post_url":"https://x.com/i/status/2134362447251394581","posted_at":"2026-12-19T18:57:16+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
@@ -316349,6 +316565,53 @@
 > In late November, Thai immigration authorities detained Zhao at their home on a Chinese warrant and cancelled her long-term visa in Thailand
 
 **Links** · <https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/> · <https://t.co/oL6lJ12Frm>
+
+## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
+
+<!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","links":["https://t.co/TpNa8XF2GM"],"media":[{"height":1536,"id":"2134376924717670400","type":"photo","url":"https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA.jpg","width":2048}],"post_id":"2134376955948703852","post_url":"https://x.com/i/status/2134376955948703852","posted_at":"2026-12-19T19:54:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 1984: “It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be.” https://t.co/TpNa8XF2GM
+
+**Quote** · <https://x.com/i/status/2134127849896558614> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/TpNa8XF2GM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA?format=jpg&amp;name=orig>)
+
+## [@ylecun · 2026-12-19T20:27:36+00:00](<https://x.com/i/status/2134385177992237132>)
+
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134385177992237132","post_url":"https://x.com/i/status/2134385177992237132","posted_at":"2026-12-19T20:27:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.
+>
+> Roboticist and computer vision researchers have known for decades that the physical world is messy and much harder to deal with than discrete token sequences like language, math, or code.
+>
+> What works for discrete token sequences (generative LLMs) don't work that well for real-world, high-dimensional, continuous, noisy inputs.
+> &#32;
+> That has been my point all along.&#32;
+> It is *not* a claim that LLMs are useless.&#32;
+> It is a statement about their limitations.
+>
+> If you think I made a more general critique of LLM and bet against them for math, coding and question answering, you are wrong.
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@Aella_Girl · 2026-12-19T20:41:18+00:00](<https://x.com/i/status/2134388626322841868>)
+
+<!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2134388626322841868","post_url":"https://x.com/i/status/2134388626322841868","posted_at":"2026-12-19T20:41:18+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Idk how anyone can deeply work with a frontier AI model and not be goosebump-shaken here and there by glimpses into their intelligence
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
