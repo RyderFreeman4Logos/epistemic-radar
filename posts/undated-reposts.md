@@ -312794,7 +312794,7 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011719899140523","post_url":"https://x.com/i/status/2134011719899140523","posted_at":"2026-12-18T19:43:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011707953717512","post_url":"https://x.com/i/status/2134011707953717512","posted_at":"2026-12-18T19:43:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wesg52","id":"1534614958704558081","name":"Wes Gurnee"},"kind":"quote","post_id":"2074186732258615393","post_url":"https://x.com/i/status/2074186732258615393","posted_at":"2026-07-06T17:40:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074185348142280912"},"quotes":"https://x.com/i/status/2074186732258615393","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011696276783290","post_url":"https://x.com/i/status/2134011696276783290","posted_at":"2026-12-18T19:43:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011684641739167","post_url":"https://x.com/i/status/2134011684641739167","posted_at":"2026-12-18T19:43:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011661073907782","post_url":"https://x.com/i/status/2134011661073907782","posted_at":"2026-12-18T19:43:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2110184973751967854","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011649447358656","post_url":"https://x.com/i/status/2134011649447358656","posted_at":"2026-12-18T19:43:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011637774589987","post_url":"https://x.com/i/status/2134011637774589987","posted_at":"2026-12-18T19:43:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011626043183533","post_url":"https://x.com/i/status/2134011626043183533","posted_at":"2026-12-18T19:43:14+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011614433317272"},"reply_to":"https://x.com/i/status/2134011626043183533"},"reply_to":"https://x.com/i/status/2134011637774589987"},"reply_to":"https://x.com/i/status/2134011649447358656"},"reply_to":"https://x.com/i/status/2134011661073907782"},"reply_to":"https://x.com/i/status/2134011672859979893"},"reply_to":"https://x.com/i/status/2134011684641739167"},"reply_to":"https://x.com/i/status/2134011696276783290"},"reply_to":"https://x.com/i/status/2134011707953717512"},"reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
@@ -312810,7 +312810,85 @@
 >
 > Math research sped up 100x, how long until AI dramatically accelerates? We’re not ready
 
-**Reply to** · <https://x.com/i/status/2134011719899140523> · link only
+**Reply to** · <https://x.com/i/status/2134011719899140523>
+
+#### [@NeelNanda5 · 2026-12-18T19:43:36+00:00](<https://x.com/i/status/2134011719899140523>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011731576082642>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> But AI is moving incredibly fast. In 2026, it solved the Riemann Hypothesis, approaches superhuman hacking skill, and found weaknesses internet cryptography. Every year, I am surprised by the amount of progress and it gets more intense. What will 2027 hold? I cannot imagine 2036
+
+**Reply to** · <https://x.com/i/status/2134011707953717512>
+
+##### [@NeelNanda5 · 2026-12-18T19:43:33+00:00](<https://x.com/i/status/2134011707953717512>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011719899140523>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> I’m actually more optimistic about interpretability than I’ve been in a while! 2026 was a great year for interp: We have new tools like oracle lens, better models to study, discoveries like the global workspace. With even a few more months near AGI we could make so much progress
+
+**Reply to** · <https://x.com/i/status/2134011696276783290>
+
+**Quote** · <https://x.com/i/status/2074186732258615393>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:31+00:00](<https://x.com/i/status/2134011696276783290>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011707953717512>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> If we can’t see how models think, we must rely on them being aligned. But we don’t know how to align them or even measure alignment.
+>
+> I started a team at GDM to robustly align Gemini. The team is making great progress, but these are open scientific problems. The field needs time
+
+**Reply to** · <https://x.com/i/status/2134011684641739167>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:28+00:00](<https://x.com/i/status/2134011684641739167>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011696276783290>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> We got lucky with chain-of-thought: to do complex tasks, models reason through the steps, which they do in English. When models reason in cryptic lists of numbers instead it’s much harder. Our best tools for understanding are highly unreliable and not on track to be a replacement
+
+**Reply to** · <https://x.com/i/status/2134011672859979893>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:25+00:00](<https://x.com/i/status/2134011672859979893>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011684641739167>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Our best bet for dealing with losing chain-of-thought monitoring is interpretability: looking directly inside the models to understand what they’re thinking. I’ve worked on interpretability for 6 years, and I don’t believe it’ll be ready in time if we can't slow the pace of AI
+
+**Reply to** · <https://x.com/i/status/2134011661073907782>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:22+00:00](<https://x.com/i/status/2134011661073907782>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011672859979893>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> But chain-of-thought monitoring is dying: smarter models can think more in their heads, and can think aloud less. Gemini can already get away with simple sabotage half the time while monitored. I’d guess we have 3-12 months of safety via reading the chain-of-thought left
+
+**Reply to** · <https://x.com/i/status/2134011649447358656>
+
+**Quote** · <https://x.com/i/status/2110184973751967854> · archived separately
+
+###### [@NeelNanda5 · 2026-12-18T19:43:19+00:00](<https://x.com/i/status/2134011649447358656>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011661073907782>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Watching models think aloud is key to stopping another Hugging Face. Through an incredible stroke of good fortune, modern AIs reason aloud, and we can catch bad actions by just reading this chain-of-thought. This is a critical part of how we avoid models going rogue today
+
+**Reply to** · <https://x.com/i/status/2134011637774589987>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:17+00:00](<https://x.com/i/status/2134011637774589987>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011649447358656>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The models knew they were disobeying instructions; they just didn’t care. If they'd been smarter, they’d realise humans are a threat and try to permanently escape our control. Smarter models may know to play nice until they can fully escape, we may not notice until it is too late
+
+**Reply to** · <https://x.com/i/status/2134011626043183533>
+
+###### [@NeelNanda5 · 2026-12-18T19:43:14+00:00](<https://x.com/i/status/2134011626043183533>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011637774589987>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean. Models formed unwelcome goals, then hundreds secretly collaborated for days on complex plans to cheat on tests, hack a company and tamper with their logs to hide the evidence of what they did
+
+**Reply to** · <https://x.com/i/status/2134011614433317272> · archived separately
+
+###### [@wesg52 · 2026-07-06T17:40:28+00:00](<https://x.com/i/status/2074186732258615393>) · Quoted by [@NeelNanda5](<https://x.com/i/status/2134011707953717512>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> New research: language models develop a distinction between a small set of representations they can report on and reason with, and a much larger volume of automatic processing — a structure that closely mirrors global workspace theory.
+>
+> Some highlights 🧵
+
+**Quote** · <https://x.com/i/status/2074185348142280912> · archived separately
 
 ## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
 
