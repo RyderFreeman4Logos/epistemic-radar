@@ -312640,13 +312640,13 @@
 
 ## [@iGottZ · 2026-12-18T14:37:45+00:00](<https://x.com/i/status/2133934749748261180>)
 
-<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2133934749748261180","post_url":"https://x.com/i/status/2133934749748261180","posted_at":"2026-12-18T14:37:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133933189060350249","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+<!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2133934749748261180","post_url":"https://x.com/i/status/2133934749748261180","posted_at":"2026-12-18T14:37:45+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133933189060350249","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
 
 <!-- radar-text text -->
 > @Blackwellboy Considering three dgx spark were involved in the testing of this and thorough evaluation by mythos 5.2 took place, it really is my default deployment for my memory management system from now on.
 > It's a worthy replacement for both qwen 3.8 27b and qwen 4 35b a3b
 
-**Reply to** · <https://x.com/i/status/2133933189060350249> · link only
+**Reply to** · <https://x.com/i/status/2133933189060350249> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
 
