@@ -311446,6 +311446,37 @@
 > 5a. People on the outside don't have the same information and therefore aren't competent to judge on the important questions. They weren't all the all hands or read the internal memo, etc.
 > 5b. Many or most outside people are inflammatory and bad faith, so it's not worth engaging with them.
 
+## [@CSElmendorf · 2026-12-18T02:34:10+00:00](<https://x.com/i/status/2133752655667515392>)
+
+<!-- radar-post {"author":{"handle":"CSElmendorf","id":"53256034","name":"Chris Elmendorf"},"kind":"repost","post_id":"2133752655667515392","post_url":"https://x.com/i/status/2133752655667515392","posted_at":"2026-12-18T02:34:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"mottsmith","id":"18338334","name":"mottsmith"},"kind":"original","link_card":{"title":"Here’s how LA’s new mayor says she’ll get people off the streets and into housing faster and cheaper","url":"https://laist.com/news/housing-homelessness/los-angeles-mayor-nithya-raman-homeless-housing-time-limited-subsidy-tls-program"},"links":["https://laist.com/news/housing-homelessness/los-angeles-mayor-nithya-raman-homeless-housing-time-limited-subsidy-tls-program","https://t.co/BgeWYVh48J"],"post_id":"2133740071169970267","post_url":"https://x.com/i/status/2133740071169970267","posted_at":"2026-12-18T01:44:10+00:00"},"quotes":"https://x.com/i/status/2133740071169970267","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Speedy evictions are really important for low-income housing supply.&#32;
+>
+> Cities that subsidize tenant lawyers should probably condition subsidy on preliminary merits assessment.
+
+**Quote** · <https://x.com/i/status/2133740071169970267>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@mottsmith · 2026-12-18T01:44:10+00:00](<https://x.com/i/status/2133740071169970267>) · Quoted by [@CSElmendorf](<https://x.com/i/status/2133752655667515392>)
+
+<!-- radar-text quote_post.text -->
+> L.A. has made it economically perilous for landlords to rent to tenants with shaky credit.
+>
+> Now @MayorOfLA wants to expand the City's two-year rent subsidy program to get those same landlords to take a chance on thousands of people coming out of homelessness.
+>
+> This could potentially work at scale, but not without a crucial fix.  🧵👇
+>
+> https://t.co/BgeWYVh48J
+
+**Here’s how LA’s new mayor says she’ll get people off the streets and into housing faster and cheaper**
+
+<!-- radar-text quote_post.link_card.description -->
+> Covering unhoused people’s rent for two years is not a new idea. But Raman says her renewed focus on the program will speed homelessness reductions.
+
+**Links** · <https://laist.com/news/housing-homelessness/los-angeles-mayor-nithya-raman-homeless-housing-time-limited-subsidy-tls-program> · <https://t.co/BgeWYVh48J>
+
 ## [@Kenntnis22 · 2026-12-18T02:35:00+00:00](<https://x.com/i/status/2133752862924763225>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2133752862924763225","post_url":"https://x.com/i/status/2133752862924763225","posted_at":"2026-12-18T02:35:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133593064526455232","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -316250,6 +316281,23 @@
 > Paradigm ran over $75,000 of experiments with swarms of up to 128 agents on automated research, showing that relays outperform solos and swarms can scale superlinearly on hard targets. We're releas...
 
 **Links** · <https://t.co/8QqxDXgnMq> · <https://www.paradigm.xyz/writing/swarm-scaling-laws>
+
+## [@ShengXue_ca · 2026-12-19T18:57:16+00:00](<https://x.com/i/status/2134362447251394581>)
+
+<!-- radar-post {"author":{"handle":"ShengXue_ca","id":"118169394","name":"盛雪SHENG Xue"},"kind":"repost","link_card":{"title":"Canadian man pleads for return of wife detained in China","url":"https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/"},"links":["https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/","https://t.co/oL6lJ12Frm"],"post_id":"2134362447251394581","post_url":"https://x.com/i/status/2134362447251394581","posted_at":"2026-12-19T18:57:16+00:00","repost_time":null,"reposted_by":[{"handle":"Terenceshen","id":"258314028","name":"Terence Shen 公子沈"}]} -->
+
+<!-- radar-text text -->
+> Canadian man pleads for return of wife detained in China
+> https://t.co/oL6lJ12Frm
+
+**Reposted by** @Terenceshen · repost time unknown
+
+**Canadian man pleads for return of wife detained in China**
+
+<!-- radar-text link_card.description -->
+> In late November, Thai immigration authorities detained Zhao at their home on a Chinese warrant and cancelled her long-term visa in Thailand
+
+**Links** · <https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/> · <https://t.co/oL6lJ12Frm>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
