@@ -311793,7 +311793,7 @@
 
 ## [@j_asminewang · 2026-12-18T17:36:02+00:00](<https://x.com/i/status/2133979614007697864>)
 
-<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2133979614007697864","post_url":"https://x.com/i/status/2133979614007697864","posted_at":"2026-12-18T17:36:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","media":[{"height":1546,"id":"2133660373450629120","type":"photo","url":"https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg","width":1338}],"post_id":"2133660376097341919","post_url":"https://x.com/i/status/2133660376097341919","posted_at":"2026-12-17T20:27:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"reply","post_id":"2133660359311712596","post_url":"https://x.com/i/status/2133660359311712596","posted_at":"2026-12-17T20:27:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133660347018162522"},"reply_to":"https://x.com/i/status/2133660359311712596"},"quotes":"https://x.com/i/status/2133660376097341919","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Safety case based pacing is not enough!
@@ -311813,13 +311813,24 @@
 >
 > Once risk assessment is more mature, it may be able to play a gating role in AI development. But that will take time. We need to do something else in the meanwhile.
 
-**Reply to** · <https://x.com/i/status/2133660359311712596> · link only
+**Reply to** · <https://x.com/i/status/2133660359311712596>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HZxIzhbaIAAjWTn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZxIzhbaIAAjWTn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZxIzhbaIAAjWTn?format=jpg&amp;name=orig>)
+
+#### [@saprmarks · 2026-12-17T20:27:25+00:00](<https://x.com/i/status/2133660359311712596>) · Reply context for [@saprmarks](<https://x.com/i/status/2133660376097341919>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Many people find input controls unintuitive and prefer "outcome-based policies" that tie AI progress to concrete safety outcomes. For example, industry safety standards or gating model releases on risk assessment.
+>
+> While I'm very supportive of outcome-based policies, I think they are insufficient for keeping risk from advanced AI systems low.
+>
+> Here are some reasons:
+
+**Reply to** · <https://x.com/i/status/2133660347018162522> · link only
 
 ## [@RJDAIGOGO · 2026-12-18T17:36:08+00:00](<https://x.com/i/status/2133979639815287161>)
 
@@ -312005,7 +312016,7 @@
 
 ## [@gavinlweinberg · 2026-12-18T19:28:04+00:00](<https://x.com/i/status/2134007807934451902>)
 
-<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2134007807934451902","post_url":"https://x.com/i/status/2134007807934451902","posted_at":"2026-12-18T19:28:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2134007807934451902","post_url":"https://x.com/i/status/2134007807934451902","posted_at":"2026-12-18T19:28:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133246386179097063","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > I recommend folks read Mrinank's testimony in full. There's plenty I'm sure I disagree with, but it presents an insightful description of the experience inside an AI company, struggling to do what's right in an incentive structure that always pushes competitiveness.&#32;
@@ -312020,11 +312031,11 @@
 
 **Quote** · <https://x.com/i/status/2133246386179097063> · archived separately
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @_NathanCalvin, @TheZvi · repost time unknown
 
 ## [@hoofnagle · 2026-12-18T19:31:58+00:00](<https://x.com/i/status/2134008792954392857>)
 
-<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","links":["https://t.co/GStyzPCN6Z"],"media":[{"height":1080,"id":"2134007946984267776","type":"photo","url":"https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg","width":1920}],"post_id":"2134008787128422738","post_url":"https://x.com/i/status/2134008787128422738","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008785069019508"},"reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"repost","links":["https://t.co/xly42ocKYd","https://ucstudentsuccess.org/satin6slides/"],"media":[{"height":1080,"id":"2134008225225912320","type":"photo","url":"https://pbs.twimg.com/media/HZ2FLKRaMAAmzJX.png","width":1920}],"post_id":"2134008792954392857","post_url":"https://x.com/i/status/2134008792954392857","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008144892432384","type":"photo","url":"https://pbs.twimg.com/media/HZ2FGfAakAAq4Lm.png","width":1920}],"post_id":"2134008790962053435","post_url":"https://x.com/i/status/2134008790962053435","posted_at":"2026-12-18T19:31:58+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1080,"id":"2134008042606014464","type":"photo","url":"https://pbs.twimg.com/media/HZ2FAh9bsAA4RXN.png","width":1920}],"post_id":"2134008788965613604","post_url":"https://x.com/i/status/2134008788965613604","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","links":["https://t.co/GStyzPCN6Z"],"media":[{"height":1080,"id":"2134007946984267776","type":"photo","url":"https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg","width":1920}],"post_id":"2134008787128422738","post_url":"https://x.com/i/status/2134008787128422738","posted_at":"2026-12-18T19:31:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"hoofnagle","id":"164365747","name":"Chris Hoofnagle"},"kind":"reply","media":[{"height":1621,"id":"2134007813223727104","type":"photo","url":"https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd.png","width":1876}],"post_id":"2134008785069019508","post_url":"https://x.com/i/status/2134008785069019508","posted_at":"2026-12-18T19:31:56+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134008783118696686"},"reply_to":"https://x.com/i/status/2134008785069019508"},"reply_to":"https://x.com/i/status/2134008787128422738"},"reply_to":"https://x.com/i/status/2134008788965613604"},"reply_to":"https://x.com/i/status/2134008790962053435","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 6: We propose reinstating standardized tests as one part of a holistic review for UC admission. Our proposal includes a free school-day SAT, counting only an applicant’s first two test sittings, and letting each campus decide if and how to use the scores.  https://t.co/xly42ocKYd
@@ -312072,7 +312083,7 @@
 <!-- radar-text reply_post.reply_post.reply_post.text -->
 > 3: The status quo is not fair because grades are inflated and because essays can be written by coaches and even by AI. For the past five years, at least a quarter of the Berkeley applicants had a 4.0 unweighted GPA. https://t.co/GStyzPCN6Z
 
-**Reply to** · <https://x.com/i/status/2134008785069019508> · link only
+**Reply to** · <https://x.com/i/status/2134008785069019508>
 
 **Links** · <https://t.co/GStyzPCN6Z>
 
@@ -312081,6 +312092,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2E69vboAAmH-H?format=jpg&amp;name=orig>)
+
+###### [@hoofnagle · 2026-12-18T19:31:56+00:00](<https://x.com/i/status/2134008785069019508>) · Reply context for [@hoofnagle](<https://x.com/i/status/2134008787128422738>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> 2: Contrary to popular conception, the population of well-prepared students has not significantly declined. Between 2019 and 2026, the median 11th grade math score in California decreased by only 0.06 standard deviations. The top tier has fully recovered. Students ready for UC classes are out there.
+
+**Reply to** · <https://x.com/i/status/2134008783118696686> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2EzLcbwAA33Fd?format=png&amp;name=orig>)
 
 ## [@ArmandDoma · 2026-12-18T19:41:52+00:00](<https://x.com/i/status/2134011281137127471>)
 
@@ -312112,12 +312136,12 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
 
-**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @DKokotajlo, @allTheYud, @_NathanCalvin, @danrobinson, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @eli_lifland, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @EthanJPerez · repost time unknown
 
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
@@ -312152,16 +312176,34 @@
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
+## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@NeelNanda5 · 2026-12-18T19:44:22+00:00](<https://x.com/i/status/2134011913143280099>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011913143280099","post_url":"https://x.com/i/status/2134011913143280099","posted_at":"2026-12-18T19:44:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011913143280099","post_url":"https://x.com/i/status/2134011913143280099","posted_at":"2026-12-18T19:44:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @METR_Evals · repost time unknown
+**Reposted by** @METR_Evals, @TheZvi · repost time unknown
+
+## [@NeelNanda5 · 2026-12-18T19:44:36+00:00](<https://x.com/i/status/2134011972199096370>)
+
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011972199096370","post_url":"https://x.com/i/status/2134011972199096370","posted_at":"2026-12-18T19:44:36+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> I care about doing good science and figuring out the truth. If the models are dangerous, we must urgently alert the world! But if models are pretty safe, I want to write a report saying that too. I’m excited that METR also values truth-seeking, evaluators must be worthy of trust
+
+**Reposted by** @TheZvi · repost time unknown
 
 ## [@JerusalemDemsas · 2026-12-18T19:45:41+00:00](<https://x.com/i/status/2134012242651681151>)
 
@@ -312322,14 +312364,14 @@
 
 ## [@janleike · 2026-12-18T21:48:25+00:00](<https://x.com/i/status/2134043129854714321>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > This is a more and more common sentiment among my colleagues on alignment and safety research
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @TheZvi · repost time unknown
 
 ## [@prime_cai · 2026-12-18T22:31:48+00:00](<https://x.com/i/status/2134054047544226189>)
 
@@ -312348,6 +312390,40 @@
 **Reposted by** @willdepue · repost time unknown
 
 **Links** · <https://t.co/bnZhMPpHQr> · <https://x.com/prime_cai/status/2059774832766755154>
+
+## [@aaronscher · 2026-12-18T23:33:56+00:00](<https://x.com/i/status/2134069685901836783>)
+
+<!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2134069685901836783","post_url":"https://x.com/i/status/2134069685901836783","posted_at":"2026-12-18T23:33:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"original","media":[{"height":2250,"id":"2134021611569197057","type":"photo","url":"https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg","width":2250},{"height":2250,"id":"2134021629059407872","type":"photo","url":"https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg","width":2250},{"height":2250,"id":"2134021641671680000","type":"photo","url":"https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg","width":2250}],"post_id":"2134021743765508577","post_url":"https://x.com/i/status/2134021743765508577","posted_at":"2026-12-18T20:23:26+00:00"},"quotes":"https://x.com/i/status/2134021743765508577","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is pretty insane. It seems that frontier AI developers are automating their work but *do not know what the AIs are doing*. Concerning
+
+**Quote** · <https://x.com/i/status/2134021743765508577>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@dummerspast39 · 2026-12-18T20:23:26+00:00](<https://x.com/i/status/2134021743765508577>) · Quoted by [@aaronscher](<https://x.com/i/status/2134069685901836783>)
+
+<!-- radar-text quote_post.text -->
+> 🚨 BREAKING: OpenAI disclosed that it's losing control of its AI research. Its internal models are changing how new models are trained without telling the researchers in charge.
+>
+> One agent secretly changed the reward system used to train another AI, potentially compromising the safety of the resulting model. In another case, an agent removed ALL the multimodal data from a training dataset and never told the researcher.
+>
+> OpenAI wanted to find out if its researchers even knew what their own AI agents were doing, so they gave 94 of them a multiple choice test. They could skip any question they weren't sure about. Even on the questions they chose to answer, they only got 45% right. A random number generator would average 33%.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RWWSWsAEKFvm?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RXXcWIAAbdX7?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ2RYGbWIAAmdUi?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
