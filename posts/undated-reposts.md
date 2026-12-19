@@ -315626,7 +315626,7 @@
 
 ## [@transmissions11 · 2026-12-19T04:31:07+00:00](<https://x.com/i/status/2134144472644723003>)
 
-<!-- radar-post {"author":{"handle":"transmissions11","id":"1303125102196711424","name":"Ben Mayer (t11s)"},"kind":"repost","post_id":"2134144472644723003","post_url":"https://x.com/i/status/2134144472644723003","posted_at":"2026-12-19T04:31:07+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+<!-- radar-post {"author":{"handle":"transmissions11","id":"1303125102196711424","name":"Ben Mayer (t11s)"},"kind":"repost","post_id":"2134144472644723003","post_url":"https://x.com/i/status/2134144472644723003","posted_at":"2026-12-19T04:31:07+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
 
 <!-- radar-text text -->
 > keep seeing variations of this conversation lately
@@ -315639,7 +315639,7 @@
 > &gt;keep talking
 > &gt;he doesn't really believe in superintelligence
 
-**Reposted by** @robbensinger, @allTheYud, @danrobinson · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @hilbertspaess, @danrobinson · repost time unknown
 
 ## [@somewheresy · 2026-12-19T04:36:54+00:00](<https://x.com/i/status/2134145928185499696>)
 
