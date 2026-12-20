@@ -317447,27 +317447,6 @@
 >
 > i get that using llms is fun but a lot of you are spending an enormous amount of money to produce software that will never get used
 
-## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
-
-<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2134373450894770679","post_url":"https://x.com/i/status/2134373450894770679","posted_at":"2026-12-19T19:41:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134264158728134723","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> @ Fable 5.2 Medium inside Claude Code:  "Assemble a full list, with two-sentence summaries of each, of all of the posts from the Less Wrong sequences that are about this question.  Thoroughly research this and look at the Wiki summaries of Sequences and of posts.  &#91;esrtweet URL]."
->
-> Output:
->
-> "I created the list as a page: Sequences posts on the moral-realism dilemma for AI alignment. It has 74 posts, each with a link, a date and a two-sentence summary, plus four more named in a sentence.
->
-> The argument being answered. Either there is an objective best morality or there is not. If there is, a superior intelligence will discover it and act on it, so the orthogonality thesis is false. If there is not, there is nothing to align an AI to, and “alignment” is one moral faction promoted over the others. Raymond adds that AI safety theorists would have noticed this long ago if the field were serious.
->
-> That last claim is false as a matter of record. The dilemma is the main subject of the 2008 Metaethics sequence, and the first horn is a position Eliezer Yudkowsky himself held from 1996 to about 2002 and then wrote eight posts retracting. The posts below are the ones that bear on it: 74 with summaries, plus four more named at the end of section 1..."
->
-> (Rest below.)
-
-**Reply to** · <https://x.com/i/status/2134264158728134723> · shown elsewhere
-
-**Reposted by** @robbensinger · repost time unknown
-
 ## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
 
 <!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","links":["https://t.co/TpNa8XF2GM"],"media":[{"height":1536,"id":"2134376924717670400","type":"photo","url":"https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA.jpg","width":2048}],"post_id":"2134376955948703852","post_url":"https://x.com/i/status/2134376955948703852","posted_at":"2026-12-19T19:54:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -317913,6 +317892,15 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134432287534329856/img/bT4BGr2uyF_VkaLY.jpg>)](<https://video.twimg.com/amplify_video/2134432287534329856/vid/avc1/1080x966/rJWKkfSsOay0d5c2.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134432287534329856/vid/avc1/1080x966/rJWKkfSsOay0d5c2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134432287534329856/img/bT4BGr2uyF_VkaLY.jpg>)
+
+## [@CatFoxBassett1 · 2026-12-19T23:45:02+00:00](<https://x.com/i/status/2134434867349955047>)
+
+<!-- radar-post {"author":{"handle":"CatFoxBassett1","id":"987177634739060736","name":"Cat Fox Bassett 🐭🐿️🦝🐱"},"kind":"repost","post_id":"2134434867349955047","post_url":"https://x.com/i/status/2134434867349955047","posted_at":"2026-12-19T23:45:02+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I just encountered a real-life fabulist, and I feel shaken.  A nurse I’m acquainted with mentioned that a recently widowed doctor friend was lonely and asked if I’d go out with him.  I said not romantically, but I’d be happy to have lunch with him as a friend if he needed company.  He called me today.  Oh boy… 1/2
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
 
@@ -319204,6 +319192,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ92YuNbwAAIMvW?format=jpg&amp;name=orig>)
 
+## [@inerati · 2026-12-20T07:47:25+00:00](<https://x.com/i/status/2134556262851600545>)
+
+<!-- radar-post {"author":{"handle":"inerati","id":"1594369855230279681","name":"liz"},"kind":"repost","post_id":"2134556262851600545","post_url":"https://x.com/i/status/2134556262851600545","posted_at":"2026-12-20T07:47:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"quote","post_id":"2134554424664084769","post_url":"https://x.com/i/status/2134554424664084769","posted_at":"2026-12-20T07:40:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"original","post_id":"1838651927305031798","post_url":"https://x.com/i/status/1838651927305031798","posted_at":"2024-09-24T18:49:14+00:00"},"quotes":"https://x.com/i/status/1838651927305031798"},"quotes":"https://x.com/i/status/2134554424664084769","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> i’ve come around to this and I ABSOLUTELY HATE IT. please god let us get back to a world where i can argue about immigration policy and taxes and whatnot and have it feel important.
+
+**Quote** · <https://x.com/i/status/2134554424664084769>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@tenobrus · 2026-12-20T07:40:07+00:00](<https://x.com/i/status/2134554424664084769>) · Quoted by [@inerati](<https://x.com/i/status/2134556262851600545>)
+
+<!-- radar-text quote_post.text -->
+> i'm glad we've finally reached the point where everyone else has come around on this too and i can completely stop bothering to engage w pointless discussions about irrelevant topics like "immigration policy", "declining birthrates", "economic inequality",  and "climate change"
+
+**Quote** · <https://x.com/i/status/1838651927305031798>
+
+#### [@tenobrus · 2024-09-24T18:49:14+00:00](<https://x.com/i/status/1838651927305031798>) · Quoted by [@tenobrus](<https://x.com/i/status/2134554424664084769>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> my politics are that artificial intelligence is the only morally or politically important topic right now and that literally everything else is aesthetics. a distraction.
+
 ## [@CCCCC1009CCC · 2026-12-20T08:52:09+00:00](<https://x.com/i/status/2134572553335369926>)
 
 <!-- radar-post {"author":{"handle":"CCCCC1009CCC","id":"2044905492116283392","name":"Chi-Chih Chang"},"kind":"repost","post_id":"2134572553335369926","post_url":"https://x.com/i/status/2134572553335369926","posted_at":"2026-12-20T08:52:09+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134555253643378765","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -319243,6 +319254,55 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8?format=png&amp;name=orig>)
+
+## [@0xyouyu · 2026-12-20T09:16:00+00:00](<https://x.com/i/status/2134578553479995879>)
+
+<!-- radar-post {"author":{"handle":"0xyouyu","id":"232697044","name":"有鱼"},"kind":"repost","media":[{"height":1230,"id":"2134259250675453952","type":"photo","url":"https://pbs.twimg.com/media/HZ5pew8aEAAiu12.jpg","width":948},{"height":872,"id":"2134259277066121216","type":"photo","url":"https://pbs.twimg.com/media/HZ5pgTQbsAAKV12.jpg","width":1324}],"post_id":"2134578553479995879","post_url":"https://x.com/i/status/2134578553479995879","posted_at":"2026-12-20T09:16:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 1953年，加州理工学院31岁的地球化学家为了测出地球的真实年龄，连续几年对着陨石样本做铅同位素实验，结果机器里的数据次次爆表报废。
+>
+> 哪怕他把实验室擦得一尘不染，空气、自来水、烧杯甚至自己的头发丝里，全飘着高到离谱的剧毒铅尘。
+>
+> 那时候，克莱尔·帕特森原本只想安安静静搞科研。为了堵死空气里无孔不入的铅污染，他把自己关进地下室，自己动手敲出了人类历史上最早的一批超净实验室——用酸煮遍每一个玻璃瓶、给通风口装上多层滤网、进门必须全副武装。
+>
+> 1956年，靠着这间死磕出来的无铅实验室，帕特森测出了全人类教科书至今还在用的精确数字：地球年龄为45.5亿年。
+>
+> 任务完成了，可他脑子里的疑团却越来越大：这满世界挡都挡不住的铅，到底是从哪儿冒出来的？
+>
+> 他跑去深海抽海水，又扛着钻机杀到格陵兰岛和南极，把几千年前封冻的冰芯一根根挖出来化验。
+>
+> 数据一对比，帕特森背脊发凉。
+>
+> 在1920年代之前的几千年里，地球冰层和深海里的铅含量几乎为零；偏偏从1923年汽车开始大规模加注“含铅汽油”起，大气和冰层里的铅浓度像火箭一样垂直飙升了几百倍。
+>
+> 为了防发动机爆震，乙基公司和石油巨头往汽油里猛加四乙基铅，每天把成千上万吨剧毒铅尘直接排进全球孩子的肺里。更黑心的是，石油行业花重金养着一批权威医学专家，天天在报纸上宣称：空气里这点铅纯属“天然正常”，对人体毫无害处。
+>
+> 1965年，帕特森把铁证写成论文公开发表，直接捅破了石油化工巨头百亿美元的钱袋子。
+>
+> 报复来得又快又狠。
+>
+> 美国石油协会立刻撤掉了他全部科研经费；乙基公司高管直接找上加州理工学院校董会，施压要求立刻开除帕特森；连美国公共卫生署都撕毁了他的研究合同；1971年国家研究委员会召开大气铅污染评估会，业内大佬联手把全球最懂铅的帕特森直接踢出了专家名单。
+>
+> 可这个穿白衬衫、戴黑框眼镜的瘦老头压根没怂。
+>
+> 1966年美国国会参议院听证会上，帕特森孤身一人走上证人席，把格陵兰冰芯和人体骨骼含铅数据啪地拍在桌上，正面迎战石油巨头雇来的王牌毒理学家基霍。基霍拿不出任何反驳实据，当场语塞。
+>
+> 整整二十多年，帕特森顶着断粮、孤立和人身攻击，一步步逼着美国环保局从1970年代开始强制削减含铅汽油，到1986年基本清空、1996年彻底禁售，随后席卷全球。仅仅十几年间，美国儿童血液里的平均含铅量暴跌了超过80%，无数代人免于大脑损伤和智商滑坡。
+>
+> 1995年帕特森去世时，教科书上很少提他的名字，但今天加油站牌子上那两个字——“无铅”，全是他一个人拿后半辈子死磕出来的。
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ5pew8aEAAiu12?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ5pew8aEAAiu12.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ5pew8aEAAiu12?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12?format=jpg&amp;name=orig>)
 
 ## [@ViC305 · 2026-12-20T11:00:05+00:00](<https://x.com/i/status/2134604746191499356>)
 
