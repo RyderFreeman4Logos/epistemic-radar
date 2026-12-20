@@ -317740,6 +317740,30 @@
 
 **Article links** · <https://amti.csis.org/> · <https://carnegieendowment.org/> · <https://chinapower.csis.org/> · <https://chinapower.csis.org/category/economics/> · <https://chinapower.csis.org/military/> · <https://chinapower.csis.org/survey-experts-us-china-relations-2026/> · <https://committees.parliament.uk/work/9660/> · <https://commonslibrary.parliament.uk/> · <https://commonslibrary.parliament.uk/research-briefings/cbp-9254/> · <https://core.ac.uk/> · <https://crsreports.congress.gov/> · <https://crsreports.congress.gov/product/pdf/IF/IF10119> · <https://crsreports.congress.gov/product/pdf/IF/IF10275> · <https://crsreports.congress.gov/product/pdf/IF/IF10607> · <https://crsreports.congress.gov/product/pdf/IF/IF11284> · <https://crsreports.congress.gov/product/pdf/IF/IF11667> · <https://crsreports.congress.gov/product/pdf/IF/IF11719> · <https://crsreports.congress.gov/product/pdf/IF/IF11737> · <https://crsreports.congress.gov/product/pdf/IF/IF12481> · <https://crsreports.congress.gov/product/pdf/R/R49319> · <https://data.worldbank.org/> · <https://doaj.org/> · <https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html> · <https://epthinktank.eu/> · <https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/> · <https://guides.library.harvard.edu/c.php?g=310680> · <https://hansard.parliament.uk/> · <https://ideas.repec.org/> · <https://jamestown.org/> · <https://journals.openedition.org/chinaperspectives/> · <https://journals.sagepub.com/home/cca> · <https://lordslibrary.parliament.uk/> · <https://lordslibrary.parliament.uk/uk-china-relations/> · <https://merics.org/> · <https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations> · <https://merics.org/en/industrial-policy-and-technology> · <https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical> · <https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf> · <https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf> · <https://openknowledge.worldbank.org/> · <https://scholar.google.com/> · <https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf> · <https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf> · <https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf> · <https://unctad.org/> · <https://unpaywall.org/> · <https://www.adb.org/> · <https://www.brookings.edu/> · <https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf> · <https://www.cecc.gov/> · <https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad> · <https://www.chathamhouse.org/> · <https://www.csis.org/programs/china-power-project/analysis> · <https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf> · <https://www.europarl.europa.eu/thinktank> · <https://www.imf.org/en/countries/CHN> · <https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china> · <https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions> · <https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation> · <https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028> · <https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation> · <https://www.iss.europa.eu/> · <https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf> · <https://www.lowyinstitute.org/> · <https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c> · <https://www.prcleader.org/> · <https://www.rand.org/> · <https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html> · <https://www.rand.org/pubs/research_reports/RRA3739-1.html> · <https://www.rand.org/pubs/research_reports/RRA4012-1.html> · <https://www.rand.org/pubs/research_reports/RRA4104-2.html> · <https://www.rand.org/pubs/research_reports/RRA4254-2.html> · <https://www.rand.org/pubs/research_reports/RRA5044-1.html> · <https://www.ssrn.com/> · <https://www.uscc.gov/> · <https://www.uscc.gov/annual-report/2026-annual-report-congress> · <https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review> · <https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review> · <https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf> · <https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf> · <https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026> · <https://www.worldbank.org/china> · <https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update> · <https://www.wto.org/>
 
+## [@lu_sichu · 2026-12-20T00:50:51+00:00](<https://x.com/i/status/2134451429431742482>)
+
+<!-- radar-post {"author":{"handle":"lu_sichu","id":"1395491096168484871","name":"Sichu(unaligned/reward hacked/illegal neuralese)"},"kind":"repost","links":["https://millenniumproblems.bio/","https://t.co/fVICg7ecVm","https://t.co/g4SveVtQVB"],"media":[{"height":964,"id":"2134451417569964033","type":"photo","url":"https://pbs.twimg.com/media/HZ8YQWaWMAEAQHO.jpg","width":827}],"post_id":"2134451429431742482","post_url":"https://x.com/i/status/2134451429431742482","posted_at":"2026-12-20T00:50:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"fahad_s_ali","id":"2112318187551522816","name":"Fahad Ali"},"kind":"original","post_id":"2134401126535770409","post_url":"https://x.com/i/status/2134401126535770409","posted_at":"2026-12-19T21:30:58+00:00"},"quotes":"https://x.com/i/status/2134401126535770409","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/g4SveVtQVB https://t.co/fVICg7ecVm
+
+**Quote** · <https://x.com/i/status/2134401126535770409>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://millenniumproblems.bio/> · <https://t.co/fVICg7ecVm> · <https://t.co/g4SveVtQVB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ8YQWaWMAEAQHO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ8YQWaWMAEAQHO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ8YQWaWMAEAQHO?format=jpg&amp;name=orig>)
+
+### [@fahad_s_ali · 2026-12-19T21:30:58+00:00](<https://x.com/i/status/2134401126535770409>) · Quoted by [@lu_sichu](<https://x.com/i/status/2134451429431742482>)
+
+<!-- radar-text quote_post.text -->
+> AI bros are claiming  "&amp;lt; 2 years to bio RH lol" which really begs the question, what is the life sciences equivalent of the Riemann hypothesis? How do you engage seriously with a proposition that is both ill-defined and non-falsifiable?
+
 ## [@sunshinepu76741 · 2026-12-20T00:54:16+00:00](<https://x.com/i/status/2134452287204647312>)
 
 <!-- radar-post {"author":{"handle":"sunshinepu76741","id":"1642503133216612352","name":"彭硕 SHUO PENG"},"kind":"repost","media":[{"height":4000,"id":"2134450370579714048","type":"photo","url":"https://pbs.twimg.com/media/HZ8XTaEa0AATPFx.jpg","width":1848},{"height":645,"id":"2134450409490325504","type":"photo","url":"https://pbs.twimg.com/media/HZ8XVrBboAAzCSb.jpg","width":1327},{"height":4000,"id":"2134450577870602240","type":"photo","url":"https://pbs.twimg.com/media/HZ8XfeSawAARb-f.jpg","width":1848}],"post_id":"2134452287204647312","post_url":"https://x.com/i/status/2134452287204647312","posted_at":"2026-12-20T00:54:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2132667444292722855","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -317820,6 +317844,24 @@
 [![Video cover 1](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg>)
+
+## [@dingyi · 2026-12-20T01:56:00+00:00](<https://x.com/i/status/2134467824014004471>)
+
+<!-- radar-post {"author":{"handle":"dingyi","id":"50683","name":"Ding"},"kind":"repost","link_card":{"title":"Darkline — PDFs, handled.","url":"https://anoma.ly/darkline/"},"links":["https://anoma.ly/darkline/","https://t.co/EtoJoYVUAV"],"post_id":"2134467824014004471","post_url":"https://x.com/i/status/2134467824014004471","posted_at":"2026-12-20T01:56:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Rust 写的原生应用，支持 macOS、Windows、Linux，甚至能直接在网页里打开用。
+>
+> https://t.co/EtoJoYVUAV
+
+**Reposted by** @dotey · repost time unknown
+
+**Darkline — PDFs, handled.**
+
+<!-- radar-text link_card.description -->
+> Free forever. Native on desktop, zero install in your browser. 100% local: never phones home or uploads documents. Full agent control via CLI/MCP. No AI built in.
+
+**Links** · <https://anoma.ly/darkline/> · <https://t.co/EtoJoYVUAV>
 
 ## [@Kenntnis22 · 2026-12-20T02:02:10+00:00](<https://x.com/i/status/2134469374559871328>)
 
