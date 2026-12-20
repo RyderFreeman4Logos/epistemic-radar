@@ -316752,6 +316752,19 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@Pett_K · 2026-12-19T17:49:23+00:00](<https://x.com/i/status/2134345362533986790>)
+
+<!-- radar-post {"author":{"handle":"Pett_K","id":"1446942841","name":"Ben Baselet (He-Man)"},"kind":"repost","links":["https://petti.kapsi.fi/bench/site/","https://t.co/zLlvC84QJM"],"post_id":"2134345362533986790","post_url":"https://x.com/i/status/2134345362533986790","posted_at":"2026-12-19T17:49:23+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2132875788433449435","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @AldriseAI According to my stupid humble benchmarks so far (interactive use "comfortable to use speed") The Italian Job takes the crown. Easily. And gets the Dell ProMax GB10 box way hotter than other models. Aldrise is one helluva performer! https://t.co/zLlvC84QJM
+
+**Reply to** · <https://x.com/i/status/2132875788433449435> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://petti.kapsi.fi/bench/site/> · <https://t.co/zLlvC84QJM>
+
 ## [@NoahTopper · 2026-12-19T18:16:02+00:00](<https://x.com/i/status/2134352069641257392>)
 
 <!-- radar-post {"author":{"handle":"NoahTopper","id":"753328915","name":"Quinoah 🔍⏸️"},"kind":"repost","post_id":"2134352069641257392","post_url":"https://x.com/i/status/2134352069641257392","posted_at":"2026-12-19T18:16:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134144472644723003","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -316863,14 +316876,23 @@
 
 ## [@trq212 · 2026-12-19T19:39:48+00:00](<https://x.com/i/status/2134373150502842773>)
 
-<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"zeeg","id":"15732699","name":"David Cramer"},"kind":"original","post_id":"2134360917555200122","post_url":"https://x.com/i/status/2134360917555200122","posted_at":"2026-12-19T18:51:11+00:00"},"reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
 
 <!-- radar-text text -->
 > @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.
 
-**Reply to** · <https://x.com/i/status/2134360917555200122> · link only
+**Reply to** · <https://x.com/i/status/2134360917555200122>
 
 **Reposted by** @wquguru · repost time unknown
+
+### [@zeeg · 2026-12-19T18:51:11+00:00](<https://x.com/i/status/2134360917555200122>) · Reply context for [@trq212](<https://x.com/i/status/2134373150502842773>)
+
+<!-- radar-text reply_post.text -->
+> is anyone building anything that isnt a toy anymore?
+>
+> games, programming languages, personal tools
+>
+> i get that using llms is fun but a lot of you are spending an enormous amount of money to produce software that will never get used
 
 ## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
 
@@ -317708,6 +317730,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg>)](<https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg>)
+
+## [@NVIDIAAI · 2026-12-20T01:18:18+00:00](<https://x.com/i/status/2134458337437864235>)
+
+<!-- radar-post {"author":{"handle":"NVIDIAAI","id":"740238495952736256","name":"NVIDIA AI"},"kind":"repost","links":["https://t.co/ff2GYvvuUv"],"media":[{"duration":24.665,"format":"video/mp4","height":1152,"id":"2134458110874177536","thumbnail_url":"https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4","width":2048}],"post_id":"2134458337437864235","post_url":"https://x.com/i/status/2134458337437864235","posted_at":"2026-12-20T01:18:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> Trying to restrict research confuses us. https://t.co/ff2GYvvuUv
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://t.co/ff2GYvvuUv>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
