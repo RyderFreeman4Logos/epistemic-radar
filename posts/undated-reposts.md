@@ -314166,7 +314166,7 @@
 
 ## [@zhijianliu · 2026-12-18T22:18:47+00:00](<https://x.com/i/status/2134050771385937970>)
 
-<!-- radar-post {"author":{"handle":"zhijianliu","id":"935720735707926528","name":"Zhijian Liu"},"kind":"repost","post_id":"2134050771385937970","post_url":"https://x.com/i/status/2134050771385937970","posted_at":"2026-12-18T22:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["http://dev.meta.ai","http://dev.meta.ai/platform/models/download/muse-glimmer-1-5","https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/G3uoRmwR8M","https://t.co/gNcopvc1bS","https://t.co/yHdY7CZmZE"],"post_id":"2134033548860620803","post_url":"https://x.com/i/status/2134033548860620803","posted_at":"2026-12-18T21:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["https://t.co/EHappkzutv"],"media":[{"height":1273,"id":"2134033327203971072","type":"photo","url":"https://pbs.twimg.com/media/HZ2cASbWcAADD3-.jpg","width":2143},{"height":1189,"id":"2134033348649504769","type":"photo","url":"https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY.jpg","width":1898}],"post_id":"2134033545391681651","post_url":"https://x.com/i/status/2134033545391681651","posted_at":"2026-12-18T21:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"original","links":["https://t.co/6WOxDPBeVE"],"media":[{"height":2019,"id":"2134033162766311424","type":"photo","url":"https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq.jpg","width":1801}],"post_id":"2134033542409601057","post_url":"https://x.com/i/status/2134033542409601057","posted_at":"2026-12-18T21:10:19+00:00"},"reply_to":"https://x.com/i/status/2134033542409601057"},"reply_to":"https://x.com/i/status/2134033545391681651"},"quotes":"https://x.com/i/status/2134033548860620803","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"zhijianliu","id":"935720735707926528","name":"Zhijian Liu"},"kind":"repost","post_id":"2134050771385937970","post_url":"https://x.com/i/status/2134050771385937970","posted_at":"2026-12-18T22:18:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["http://dev.meta.ai","http://dev.meta.ai/platform/models/download/muse-glimmer-1-5","https://research.meta.ai/blog/muse-glimmer-1-5","https://t.co/G3uoRmwR8M","https://t.co/gNcopvc1bS","https://t.co/yHdY7CZmZE"],"post_id":"2134033548860620803","post_url":"https://x.com/i/status/2134033548860620803","posted_at":"2026-12-18T21:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexandr_wang","id":"615818451","name":"Alexandr Wang"},"kind":"reply","links":["https://t.co/EHappkzutv"],"media":[{"height":1273,"id":"2134033327203971072","type":"photo","url":"https://pbs.twimg.com/media/HZ2cASbWcAADD3-.jpg","width":2143},{"height":1189,"id":"2134033348649504769","type":"photo","url":"https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY.jpg","width":1898}],"post_id":"2134033545391681651","post_url":"https://x.com/i/status/2134033545391681651","posted_at":"2026-12-18T21:10:20+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134033542409601057"},"reply_to":"https://x.com/i/status/2134033545391681651"},"quotes":"https://x.com/i/status/2134033548860620803","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Muse Glimmer 1.5 ships with our DFlash 2 drafters ⚡
@@ -314194,7 +314194,7 @@
 <!-- radar-text quote_post.reply_post.text -->
 > 2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supported hardware. that gives it room for a big repo and a long tool history. https://t.co/EHappkzutv
 
-**Reply to** · <https://x.com/i/status/2134033542409601057>
+**Reply to** · <https://x.com/i/status/2134033542409601057> · shown elsewhere
 
 **Links** · <https://t.co/EHappkzutv>
 
@@ -314207,23 +314207,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2cBiUXUAEW5RY?format=jpg&amp;name=orig>)
-
-##### [@alexandr_wang · 2026-12-18T21:10:19+00:00](<https://x.com/i/status/2134033542409601057>) · Reply context for [@alexandr_wang](<https://x.com/i/status/2134033545391681651>)
-
-<!-- radar-text quote_post.reply_post.reply_post.text -->
-> 🚨 OPEN MODEL ALERT 🚨&#32;
->
-> 1/ muse glimmer 1.5 is here as our next open model!
->
-> same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. https://t.co/6WOxDPBeVE
-
-**Links** · <https://t.co/6WOxDPBeVE>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq?format=jpg&amp;name=orig>)
 
 ## [@matthew_d_white · 2026-12-18T22:21:02+00:00](<https://x.com/i/status/2134051336643805307>)
 
