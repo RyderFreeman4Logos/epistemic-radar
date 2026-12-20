@@ -317758,7 +317758,7 @@
 
 ## [@Tim_Hua_ · 2026-12-19T23:30:09+00:00](<https://x.com/i/status/2134431120511119635>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2134431120511119635","post_url":"https://x.com/i/status/2134431120511119635","posted_at":"2026-12-19T23:30:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/KG32NNytKQ"],"media":[{"height":2644,"id":"2134405593532444673","type":"photo","url":"https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png","width":2681}],"post_id":"2134430413846462724","post_url":"https://x.com/i/status/2134430413846462724","posted_at":"2026-12-19T23:27:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/sR6v5mive1"],"media":[{"height":2600,"id":"2134405560544141313","type":"photo","url":"https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg","width":3125}],"post_id":"2134430411338211391","post_url":"https://x.com/i/status/2134430411338211391","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/UU9h059OA9"],"media":[{"height":809,"id":"2134405528285794304","type":"photo","url":"https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png","width":2681}],"post_id":"2134430409232621925","post_url":"https://x.com/i/status/2134430409232621925","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","media":[{"height":1507,"id":"2134405491807883264","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg","width":3040},{"height":1929,"id":"2134405496245460992","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg","width":2681},{"height":2571,"id":"2134405501240950784","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg","width":3040},{"height":2571,"id":"2134405506441838592","type":"photo","url":"https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg","width":3040}],"post_id":"2134430406942527703","post_url":"https://x.com/i/status/2134430406942527703","posted_at":"2026-12-19T23:27:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/kXftFzcaVR"],"media":[{"height":1780,"id":"2134405395649282048","type":"photo","url":"https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png","width":3040}],"post_id":"2134430404132352454","post_url":"https://x.com/i/status/2134430404132352454","posted_at":"2026-12-19T23:27:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134430402538528813"},"reply_to":"https://x.com/i/status/2134430404132352454"},"reply_to":"https://x.com/i/status/2134430406942527703"},"reply_to":"https://x.com/i/status/2134430409232621925"},"reply_to":"https://x.com/i/status/2134430411338211391"},"quotes":"https://x.com/i/status/2134430413846462724","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2134431120511119635","post_url":"https://x.com/i/status/2134431120511119635","posted_at":"2026-12-19T23:30:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/KG32NNytKQ"],"media":[{"height":2644,"id":"2134405593532444673","type":"photo","url":"https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png","width":2681}],"post_id":"2134430413846462724","post_url":"https://x.com/i/status/2134430413846462724","posted_at":"2026-12-19T23:27:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/sR6v5mive1"],"media":[{"height":2600,"id":"2134405560544141313","type":"photo","url":"https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg","width":3125}],"post_id":"2134430411338211391","post_url":"https://x.com/i/status/2134430411338211391","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/UU9h059OA9"],"media":[{"height":809,"id":"2134405528285794304","type":"photo","url":"https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png","width":2681}],"post_id":"2134430409232621925","post_url":"https://x.com/i/status/2134430409232621925","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","media":[{"height":1507,"id":"2134405491807883264","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg","width":3040},{"height":1929,"id":"2134405496245460992","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg","width":2681},{"height":2571,"id":"2134405501240950784","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg","width":3040},{"height":2571,"id":"2134405506441838592","type":"photo","url":"https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg","width":3040}],"post_id":"2134430406942527703","post_url":"https://x.com/i/status/2134430406942527703","posted_at":"2026-12-19T23:27:19+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134430404132352454"},"reply_to":"https://x.com/i/status/2134430406942527703"},"reply_to":"https://x.com/i/status/2134430409232621925"},"reply_to":"https://x.com/i/status/2134430411338211391"},"quotes":"https://x.com/i/status/2134430413846462724","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > At last, we have invented the genie, from the hit 2013 Lesswrong post “The Genie knows, but doesn’t care”
@@ -317833,7 +317833,7 @@
 >
 > This mostly did not work. The only thing that almost eliminated the recall gap (but also increased Claude's FPR) involves lying to Claude and telling it that two humans have already marked the transcript as a reward hack (this was Fable 5.2's idea).
 
-**Reply to** · <https://x.com/i/status/2134430404132352454>
+**Reply to** · <https://x.com/i/status/2134430404132352454> · shown elsewhere
 
 **Media**
 
@@ -317852,25 +317852,6 @@
 [![Photo 4](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L?format=jpg&amp;name=orig>)
-
-###### [@Tim_Hua_ · 2026-12-19T23:27:18+00:00](<https://x.com/i/status/2134430404132352454>) · Reply context for [@Tim_Hua_](<https://x.com/i/status/2134430406942527703>)
-
-<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
-> Q1: How could one detect and measure reward hacking attempts?
->
-> After several days of iteration, I made a GPT-6 Luna based LLM judge that agreed with my views on what counts as a reward hack.
->
-> However, Claude models do much worse when given the same judge prompt. What's going on? https://t.co/kXftFzcaVR
-
-**Reply to** · <https://x.com/i/status/2134430402538528813> · archived separately
-
-**Links** · <https://t.co/kXftFzcaVR>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png>)
-
-[Original image](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=orig>)
 
 ## [@chunxiangai · 2026-12-19T23:34:57+00:00](<https://x.com/i/status/2134432327845704079>)
 
@@ -318894,6 +318875,38 @@
 > 不然以为是过家家吗？
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@CFGeek · 2026-12-20T03:26:17+00:00](<https://x.com/i/status/2134490545083015591>)
+
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2134490545083015591","post_url":"https://x.com/i/status/2134490545083015591","posted_at":"2026-12-20T03:26:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/kXftFzcaVR"],"media":[{"height":1780,"id":"2134405395649282048","type":"photo","url":"https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png","width":3040}],"post_id":"2134430404132352454","post_url":"https://x.com/i/status/2134430404132352454","posted_at":"2026-12-19T23:27:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134430402538528813"},"quotes":"https://x.com/i/status/2134430404132352454","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> METR staff can publish their research as “Notes”, which go through a less intense review process. In exchange, they’re expected to telegraph that the results are tentative in a hard-to-miss way.
+>
+> I think Tim’s notebook styling for images does a great job of communicating this!
+
+**Quote** · <https://x.com/i/status/2134430404132352454>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+### [@Tim_Hua_ · 2026-12-19T23:27:18+00:00](<https://x.com/i/status/2134430404132352454>) · Quoted by [@CFGeek](<https://x.com/i/status/2134490545083015591>)
+
+<!-- radar-text quote_post.text -->
+> Q1: How could one detect and measure reward hacking attempts?
+>
+> After several days of iteration, I made a GPT-6 Luna based LLM judge that agreed with my views on what counts as a reward hack.
+>
+> However, Claude models do much worse when given the same judge prompt. What's going on? https://t.co/kXftFzcaVR
+
+**Reply to** · <https://x.com/i/status/2134430402538528813> · archived separately
+
+**Links** · <https://t.co/kXftFzcaVR>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=orig>)
 
 ## [@pitdesi · 2026-12-20T03:31:20+00:00](<https://x.com/i/status/2134491816133292220>)
 
