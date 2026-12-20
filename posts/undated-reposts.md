@@ -256070,7 +256070,7 @@
 
 ## [@IceSolst · 2026-12-02T18:58:35+00:00](<https://x.com/i/status/2128202182411653265>)
 
-<!-- radar-post {"author":{"handle":"IceSolst","id":"1853915629876543488","name":"4 of mallace"},"kind":"repost","post_id":"2128202182411653265","post_url":"https://x.com/i/status/2128202182411653265","posted_at":"2026-12-02T18:58:35+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"IceSolst","id":"1853915629876543488","name":"SolstOnSecurity"},"kind":"repost","post_id":"2128202182411653265","post_url":"https://x.com/i/status/2128202182411653265","posted_at":"2026-12-02T18:58:35+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > Twitter is where academics, unemployed schizos, charlatans, and industry leading experts all combine in a free for all PvP arena, and you don’t know who is who
