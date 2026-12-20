@@ -319413,6 +319413,15 @@
 
 **Links** · <https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED> · <https://t.co/PkUbizD3qq> · <https://t.co/mUQQWcrlp3>
 
+## [@woj_zaremba · 2026-12-20T11:39:37+00:00](<https://x.com/i/status/2134614694430449913>)
+
+<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Arithmetic tensor geometry is a Move 37.
+
+**Reposted by** @deanwball · repost time unknown
+
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
 <!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":96.621,"format":"video/mp4","height":3840,"id":"2134622346220904448","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4","width":2160}],"post_id":"2134637189506236817","post_url":"https://x.com/i/status/2134637189506236817","posted_at":"2026-12-20T13:09:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -319521,6 +319530,15 @@
 **Reposted by** @suwakopro · repost time unknown
 
 **Links** · <https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html> · <https://t.co/KvvnL9PdRD>
+
+## [@NateSilver538 · 2026-12-20T18:12:28+00:00](<https://x.com/i/status/2134713558906831207>)
+
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134713558906831207","post_url":"https://x.com/i/status/2134713558906831207","posted_at":"2026-12-20T18:12:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The Woke 1.0 side of the AI debate was the "AI ethics"/stochastic people, they were/are dismissive of AI risk. The rationalists are semi-notoriously unwoke &amp;amp; non virtue-signaly. EAs could be described as woke but not in a way that correlates with how that term is usually used.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
