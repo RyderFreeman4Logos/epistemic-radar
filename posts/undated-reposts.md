@@ -173681,7 +173681,7 @@
 
 ## [@xioxio1238472 · 2026-11-05T15:59:09+00:00](<https://x.com/i/status/2118372555010814453>)
 
-<!-- radar-post {"author":{"handle":"xioxio1238472","id":"1776318978467700737","name":"小小的酸柠檬 殷双苗"},"kind":"repost","media":[{"height":450,"id":"2118372140588347392","type":"photo","url":"https://pbs.twimg.com/media/HWX4PP3aMAA7Q4b.jpg","width":800}],"post_id":"2118372555010814453","post_url":"https://x.com/i/status/2118372555010814453","posted_at":"2026-11-05T15:59:09+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+<!-- radar-post {"author":{"handle":"xioxio1238472","id":"1776318978467700737","name":"殷双苗"},"kind":"repost","media":[{"height":450,"id":"2118372140588347392","type":"photo","url":"https://pbs.twimg.com/media/HWX4PP3aMAA7Q4b.jpg","width":800}],"post_id":"2118372555010814453","post_url":"https://x.com/i/status/2118372555010814453","posted_at":"2026-11-05T15:59:09+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
 
 <!-- radar-text text -->
 > 为什么独裁者要用十年刑期去压制一个年轻人的声音？
