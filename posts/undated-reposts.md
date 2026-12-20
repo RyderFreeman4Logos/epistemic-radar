@@ -319430,6 +319430,62 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)
 
+## [@satyanadella · 2026-12-20T15:36:03+00:00](<https://x.com/i/status/2134674194805731805>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-20T15:36:02.000Z","id":"2134672896954109952","links":["https://neuralnetworksanddeeplearning.com/","https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1","https://x.com/satyanadella/status/2108931348857827686","https://x.com/satyanadella/status/2129601701812592963"],"modified_at":"2026-12-20T15:36:02.000Z","title":"The asymmetry of fire and new physics of cyber"},"author":{"handle":"satyanadella","id":"20571756","name":"Satya Nadella"},"kind":"repost","links":["https://t.co/Yc8lcgr4lj","https://x.com/i/article/2134672896954109952"],"post_id":"2134674194805731805","post_url":"https://x.com/i/status/2134674194805731805","posted_at":"2026-12-20T15:36:03+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/Yc8lcgr4lj
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/Yc8lcgr4lj> · <https://x.com/i/article/2134672896954109952>
+
+**Article** · The asymmetry of fire and new physics of cyber
+
+<!-- radar-text article.preview_text -->
+> Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”
+> I've been reflecting on that, and I understand his frustration. In fact, it
+
+<!-- radar-text article.text -->
+> Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”
+>
+> I've been reflecting on that, and I understand his frustration. In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?
+>
+> The reality is that there is a new physics of cyber. AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed. The floor for cyberattacks has fallen. Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state. That introduces enormous fragility into the system.
+>
+> At the same time, a business that once had a week to test a critical patch may now have only minutes to get it into production, because attackers may already be exploiting the vulnerability in the wild. An attacker may need to find only one vulnerability. Defenders have to find and fix every one, along with all its variants.
+>
+> Michael Nielsen recently pointed out the remarkable asymmetry between the cost of a match and the hundreds of billions of dollars society spends each year protecting itself from fire. It took us centuries to develop the hearths, fire codes, fire departments, and insurance that keep us largely safe. We don't have that time with AI.
+>
+> And in the worst version of this, some of the most powerful tools we have to fight the fire are expensive technologies that are themselves dual use, as capable of starting fires as putting them out.
+>
+> The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way. Each advance in offensive AI capability brings more attacks, and faster ones.
+>
+> In fact, I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries. As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built.
+>
+> We must fundamentally change the balance between offense and defense to give defenders a structural advantage. That means doing three things.
+>
+> First, we need to give defenders a head start. Those of us developing AI have a responsibility to limit the proliferation of the capabilities that can do the greatest harm. This includes policies that give defenders trusted early access to the most advanced AI capabilities while restricting their use by malicious actors. And governments must also use diplomatic and national security channels to make clear to state actors that attacks will have consequences and take strong enforcement action against cyber criminals.
+>
+> Second, we need to reduce the tax. We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before. Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.
+>
+> The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon. That means building model systems that break free from any single model family but can mix and match models to deliver the best possible defense at the lowest possible cost. Cyber defense is the domain where the cost-to-outcome frontier has the most consequence.
+>
+> Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!  This requires industry standards and market incentives that force an outcome like this.
+>
+> Third, we need a new operating point for our digital estates, one that make them less visible to attackers (through network isolation), less vulnerable (through everything from faster bug finding before and after we ship and faster patching all the way to crypto agility), and compress the response time using AI without introducing a new insider risk in the process.
+>
+> Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure.
+>
+> I see what all this means for our own teams at Microsoft right now who are working tirelessly to isolate environments, find vulnerabilities, deploy patches, working alongside customers on incident response, and building the new platform primitives, model system, and products for cyber defense.
+>
+> I know this is true for all cyber professionals around the world. And I want to thank everyone who is spending this holiday season on the front lines of this relentless fight, keeping us safe.
+>
+> Humanity learned to harness fire by getting better at containing it. This time, we have to build the hearths and the fire codes while the fire is already burning.
+
+**Article links** · <https://neuralnetworksanddeeplearning.com/> · <https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1> · <https://x.com/satyanadella/status/2108931348857827686> · <https://x.com/satyanadella/status/2129601701812592963>
+
 ## [@NatPurser · 2026-12-20T15:53:50+00:00](<https://x.com/i/status/2134678672997028187>)
 
 <!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2134678672997028187","post_url":"https://x.com/i/status/2134678672997028187","posted_at":"2026-12-20T15:53:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lauren_barbato","id":"355741842","name":"Lauren Barbato"},"kind":"reply","links":["https://t.co/6tkwKAnTME"],"media":[{"height":1092,"id":"2133763175803727873","type":"photo","url":"https://pbs.twimg.com/media/HZymTaCXMAEd9xl.jpg","width":1170}],"post_id":"2133763179972796569","post_url":"https://x.com/i/status/2133763179972796569","posted_at":"2026-12-18T03:16:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"daughterofmath","id":"3157746691","name":"J"},"kind":"reply","post_id":"2133685105524879515","post_url":"https://x.com/i/status/2133685105524879515","posted_at":"2026-12-17T22:05:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"amykdebellis","id":"1699830692866064384","name":"Amy DeBellis"},"kind":"quote","links":["https://t.co/v8l75tB1aO"],"media":[{"height":458,"id":"2133629431029665793","type":"photo","url":"https://pbs.twimg.com/media/HZwsqb7XkAEXZ3r.png","width":2035}],"post_id":"2133629659879231955","post_url":"https://x.com/i/status/2133629659879231955","posted_at":"2026-12-17T18:25:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"original","links":["https://t.co/TMqhX7hAKr"],"media":[{"height":633,"id":"2132798737080627200","type":"photo","url":"https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg","width":1390}],"post_id":"2132799348052558092","post_url":"https://x.com/i/status/2132799348052558092","posted_at":"2026-12-15T11:26:04+00:00"},"quotes":"https://x.com/i/status/2132799348052558092"},"reply_to":"https://x.com/i/status/2133629659879231955"},"reply_to":"https://x.com/i/status/2133685105524879515"},"quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -319501,6 +319557,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=orig>)
+
+## [@timrudner · 2026-12-20T16:39:18+00:00](<https://x.com/i/status/2134690113536025064>)
+
+<!-- radar-post {"author":{"handle":"timrudner","id":"4338555809","name":"Tim G. J. Rudner"},"kind":"repost","post_id":"2134690113536025064","post_url":"https://x.com/i/status/2134690113536025064","posted_at":"2026-12-20T16:39:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LuluGNavarro","id":"250211424","name":"Lulu Garcia-Navarro"},"kind":"original","link_card":{"title":"Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech","url":"https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"},"links":["https://t.co/GsFG0HsOig","https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/"],"post_id":"2134649451230691468","post_url":"https://x.com/i/status/2134649451230691468","posted_at":"2026-12-20T13:57:43+00:00"},"quotes":"https://x.com/i/status/2134649451230691468","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> "AI guardrails" we need (at least):
+>
+> - regulation on AI development and deployment (a few good bills making it through the California legislature atm)
+>
+> - new, effective scalable oversight and AI control methods (existing methods fall far short and are not effective)
+
+**Quote** · <https://x.com/i/status/2134649451230691468>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@LuluGNavarro · 2026-12-20T13:57:43+00:00](<https://x.com/i/status/2134649451230691468>) · Quoted by [@timrudner](<https://x.com/i/status/2134690113536025064>)
+
+<!-- radar-text quote_post.text -->
+> If Chalamet on SNL is asking for AI guardrails - we have a problem. (And at my holiday party last night the main conversation was on doomsday prepping).  https://t.co/GsFG0HsOig
+
+**Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech**
+
+<!-- radar-text quote_post.link_card.description -->
+> The star of "Dune" made the appeal in an impassioned speech that included an on-air expletive.
+
+**Links** · <https://t.co/GsFG0HsOig> · <https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/>
 
 ## [@geohotarchive · 2026-12-20T16:39:47+00:00](<https://x.com/i/status/2134690235426455982>)
 
@@ -319692,6 +319775,48 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710?format=jpg&amp;name=orig>)
+
+## [@sliccardo · 2026-12-20T18:02:25+00:00](<https://x.com/i/status/2134711030466912669>)
+
+<!-- radar-post {"author":{"handle":"sliccardo","id":"61822673","name":"Sam Liccardo"},"kind":"repost","post_id":"2134711030466912669","post_url":"https://x.com/i/status/2134711030466912669","posted_at":"2026-12-20T18:02:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"business","id":"34713362","name":"Bloomberg"},"kind":"original","link_card":{"title":"China’s Wang Warns Against Unchecked AI Development, Competition","url":"https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition?taid=6b266953ee45b30001cac79b&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter"},"links":["https://t.co/iX0UTDUUfO","https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition?taid=6b266953ee45b30001cac79b&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter"],"post_id":"2134248392989532578","post_url":"https://x.com/i/status/2134248392989532578","posted_at":"2026-12-19T11:24:03+00:00"},"quotes":"https://x.com/i/status/2134248392989532578","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We urgently need to engage with China on AI safety to protect the future of humanity. As with the USSR during the Cold War, we can’t wait for a political detente; technical experts on both sides of the Pacific must begin talking now, to establish common approaches to model metrics, testing, and verification.  That’s why I introduced bipartisan legislation to break through legal obstacles to enable dialogue between American and Chinese AI safety experts: we can’t afford to wait.
+
+**Quote** · <https://x.com/i/status/2134248392989532578>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@business · 2026-12-19T11:24:03+00:00](<https://x.com/i/status/2134248392989532578>) · Quoted by [@sliccardo](<https://x.com/i/status/2134711030466912669>)
+
+<!-- radar-text quote_post.text -->
+> China's foreign minister warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology. https://t.co/iX0UTDUUfO
+
+**China’s Wang Warns Against Unchecked AI Development, Competition**
+
+<!-- radar-text quote_post.link_card.description -->
+> Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technol...
+
+**Links** · <https://t.co/iX0UTDUUfO> · [https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition?taid=6b266953ee45b30001cac79b&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter](<https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition?taid=6b266953ee45b30001cac79b&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter>)
+
+## [@JacquiHeinrich · 2026-12-20T18:05:47+00:00](<https://x.com/i/status/2134711878953718128>)
+
+<!-- radar-post {"author":{"handle":"JacquiHeinrich","id":"322217657","name":"Jacqui Heinrich"},"kind":"repost","media":[{"duration":200.81,"format":"video/mp4","height":720,"id":"2134711573683867648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134711573683867648/img/4DrNR1OIdrLRmsFf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134711573683867648/vid/avc1/1280x720/BDBOIxChTCqKPoDM.mp4","width":1280}],"post_id":"2134711878953718128","post_url":"https://x.com/i/status/2134711878953718128","posted_at":"2026-12-20T18:05:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I interviewed @NeelNanda5 after his viral resignation from Google Deepmind this week. "I didn't expect anything this dangerous, so soon" he says.&#32;&#32;
+>
+> Nanda says he will be taking a 10x pay cut by leaving - but it's "the right thing to do" - and says his concerns are "mainstream" among his former colleagues working on AI safety. @SundayBriefFNC
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134711573683867648/img/4DrNR1OIdrLRmsFf.jpg>)](<https://video.twimg.com/amplify_video/2134711573683867648/vid/avc1/1280x720/BDBOIxChTCqKPoDM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134711573683867648/vid/avc1/1280x720/BDBOIxChTCqKPoDM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134711573683867648/img/4DrNR1OIdrLRmsFf.jpg>)
 
 ## [@NateSilver538 · 2026-12-20T18:12:28+00:00](<https://x.com/i/status/2134713558906831207>)
 
