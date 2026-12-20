@@ -313124,7 +313124,7 @@
 
 ## [@OwainEvans_UK · 2026-12-18T18:38:41+00:00](<https://x.com/i/status/2133995384284533234>)
 
-<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","links":["https://t.co/aLA7MxOqBF"],"media":[{"height":930,"id":"2133995381495410688","type":"photo","url":"https://pbs.twimg.com/media/HZ15fjpbsAANbcM.jpg","width":1692}],"post_id":"2133995384284533234","post_url":"https://x.com/i/status/2133995384284533234","posted_at":"2026-12-18T18:38:41+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans"},"kind":"repost","links":["https://t.co/aLA7MxOqBF"],"media":[{"height":930,"id":"2133995381495410688","type":"photo","url":"https://pbs.twimg.com/media/HZ15fjpbsAANbcM.jpg","width":1692}],"post_id":"2133995384284533234","post_url":"https://x.com/i/status/2133995384284533234","posted_at":"2026-12-18T18:38:41+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > New paper:
@@ -313133,7 +313133,7 @@
 >
 > Our hypothesis: to fool the judge, the model learns to fool itself. https://t.co/aLA7MxOqBF
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/aLA7MxOqBF>
 
@@ -318733,7 +318733,7 @@
 
 ## [@nabla_theta · 2026-12-20T02:22:48+00:00](<https://x.com/i/status/2134474569117499900>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > lab employee: oh hey you guys are back early
@@ -318744,7 +318744,7 @@
 >
 > embedded evaluator: *loading a pistol and getting back in the datacenter* model's haunted
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @allTheYud, @robertwiblin · repost time unknown
 
 ## [@iamai_omni · 2026-12-20T03:16:23+00:00](<https://x.com/i/status/2134488053280604555>)
 
