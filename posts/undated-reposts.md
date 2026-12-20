@@ -316928,6 +316928,24 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@blackanger · 2026-12-19T16:49:52+00:00](<https://x.com/i/status/2134330384112554252>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-19T16:49:52.000Z","id":"2134329408408403968","modified_at":"2026-12-19T16:52:32.000Z","title":"Rattle 初探：人类不再逐行看代码，Anthropic 为何重造 Rust（上）"},"author":{"handle":"blackanger","id":"7755562","name":"AlexZ 🦀"},"kind":"repost","links":["https://t.co/xPR3ZdVUiN","https://x.com/i/article/2134329408408403968"],"post_id":"2134330384112554252","post_url":"https://x.com/i/status/2134330384112554252","posted_at":"2026-12-19T16:49:52+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/xPR3ZdVUiN
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/xPR3ZdVUiN> · <https://x.com/i/article/2134329408408403968>
+
+**Article** · Rattle 初探：人类不再逐行看代码，Anthropic 为何重造 Rust（上）
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> 11 月 25 日，Anthropic 发了一篇文章，讲他们如何把 Messages API 从 Python 迁移到 Rust。里面有两个数字放在一起看，挺让人意外：Claude 写的 Rust 版本已经通过了约 98%
+
 ## [@josusanmartin · 2026-12-19T17:25:47+00:00](<https://x.com/i/status/2134339422610989095>)
 
 <!-- radar-post {"author":{"handle":"josusanmartin","id":"14076760","name":"Josu San Martin"},"kind":"repost","link_card":{"title":"Do AI Agent Swarms Work? Swarm Scaling Laws | Paradigm","url":"https://www.paradigm.xyz/writing/swarm-scaling-laws"},"links":["https://t.co/8QqxDXgnMq","https://www.paradigm.xyz/writing/swarm-scaling-laws"],"post_id":"2134339422610989095","post_url":"https://x.com/i/status/2134339422610989095","posted_at":"2026-12-19T17:25:47+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
