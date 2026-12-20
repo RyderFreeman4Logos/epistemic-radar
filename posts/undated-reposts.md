@@ -318561,12 +318561,12 @@
 
 ## [@NVIDIAAI · 2026-12-20T01:18:18+00:00](<https://x.com/i/status/2134458337437864235>)
 
-<!-- radar-post {"author":{"handle":"NVIDIAAI","id":"740238495952736256","name":"NVIDIA AI"},"kind":"repost","links":["https://t.co/ff2GYvvuUv"],"media":[{"duration":24.665,"format":"video/mp4","height":1152,"id":"2134458110874177536","thumbnail_url":"https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4","width":2048}],"post_id":"2134458337437864235","post_url":"https://x.com/i/status/2134458337437864235","posted_at":"2026-12-20T01:18:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+<!-- radar-post {"author":{"handle":"NVIDIAAI","id":"740238495952736256","name":"NVIDIA AI"},"kind":"repost","links":["https://t.co/ff2GYvvuUv"],"media":[{"duration":24.665,"format":"video/mp4","height":1152,"id":"2134458110874177536","thumbnail_url":"https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4","width":2048}],"post_id":"2134458337437864235","post_url":"https://x.com/i/status/2134458337437864235","posted_at":"2026-12-20T01:18:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Trying to restrict research confuses us. https://t.co/ff2GYvvuUv
 
-**Reposted by** @songjun · repost time unknown
+**Reposted by** @songjun, @suwakopro · repost time unknown
 
 **Links** · <https://t.co/ff2GYvvuUv>
 
@@ -319510,6 +319510,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=orig>)
+
+## [@geohotarchive · 2026-12-20T16:39:47+00:00](<https://x.com/i/status/2134690235426455982>)
+
+<!-- radar-post {"author":{"handle":"geohotarchive","id":"1001561691698671616","name":"george hotz archive"},"kind":"repost","links":["https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html","https://t.co/KvvnL9PdRD"],"post_id":"2134690235426455982","post_url":"https://x.com/i/status/2134690235426455982","posted_at":"2026-12-20T16:39:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It’s already too late https://t.co/KvvnL9PdRD
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html> · <https://t.co/KvvnL9PdRD>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
