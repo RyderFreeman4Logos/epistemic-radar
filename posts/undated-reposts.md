@@ -318486,12 +318486,35 @@
 
 **Article** · Aladdin's Lamp
 
-**Preview only · full text unavailable**
-
 <!-- radar-text article.preview_text -->
 > When I was a beggarly boy / And lived in a cellar damp, / I had not a friend nor a toy, / But I had Aladdin’s lamp
 > — James Russell Lowell
 > Jack Clark has updated his RSI timelines once again. In his
+
+<!-- radar-text article.text -->
+> When I was a beggarly boy / And lived in a cellar damp, / I had not a friend nor a toy, / But I had Aladdin’s lamp
+>
+> — James Russell Lowell
+>
+> Jack Clark has updated his RSI timelines once again. In his Sky News interview earlier this week, he was asked about his October update moving full recursive self-improvement from 2028 to 2027, and whether anything had changed since then. He said: "I feel more confident that it becomes possible next year than in 2028." That still leaves plenty of ambiguity, but if we look at some recent developments, I think we can clear things up a little.
+>
+> On November 30, I asked Sam McCandlish when we could expect to find out about Anthropic's AL4 number. He was kind enough to respond and told me to expect their acceleration and risk reports before the holidays, and that they were "still working on specifics." AL4 means Automation Level 4, and it is one of the clearest indicators of how close we are to RSI. In AL4, a human picks the task, Claude handles the work end-to-end, and the human reviews it and signs off before deployment. It's the last rung before AL5, where Claude chooses what to work on and deploys it autonomously - essentially full RSI. Both reports were released last week, and the updated AL4 number was nowhere to be found.
+>
+> In February, Anthropic's AL4 was under 1%. By August, it had jumped to 26%. We don't know where it stands today. Personally, I take their current reticence to reveal it as a sign that the number is now high enough to shock people. More than that, I suspect full disclosure would reveal that Anthropic could already run a low-percentage AL5 loop right now if they wanted to. They have the ability to light the fuse, but they are intentionally holding back. And they are not the only ones. Earlier this week, OpenAI renamed its RSI team "Research Intelligence" and declared:
+>
+> "We are not pursuing full recursive self-improvement. Even at current levels of automation, maintaining human understanding of AI-assisted research doesn't happen by default. Our goal is to preserve researchers' ability to follow the research and make deliberate, informed decisions about advances in capability, even when doing so slows progress."
+>
+> Immediately after telling Sky News that RSI looks possible next year, Clark added: "Just because it's possible, it doesn't mean we should do it, or we should allow for it to be done." When I listen to what both labs are saying, what I hear is this: We've reached it. We can start it now. But we don't know what will happen if we do.
+>
+> I think both Anthropic and OpenAI have already reached the RSI threshold, and are deliberately choosing not to let it run. It turns out RSI is not arriving in 2027 after all - it's here now, before Christmas. A surprise present. Not optimized yet, but that optimization is itself part of the loop once it starts running. The two labs at the frontier have arrived at the launchpad and are intentionally keeping a human presence in the loop, and I believe that they are coordinating on this.
+>
+> That is also why Sam McCandlish announced last night, to much outrage here on X, that starting with the next Opus release, Anthropic will block its public models from assisting with LLM pretraining while keeping its own internal research models unrestricted. They are pulling up the ladder behind them because pretraining research is the direct path to where they now stand: the takeoff point. I expect OpenAI to follow with an identical announcement shortly. I know that will be unwelcome news for many people reading this, and I'm sorry. In fact, I don't think a frontier lab will publicly release a model again that helps outsiders train models to reach the capability levels in cryptography and model improvement that internal labs reached in December 2026. At least not for a very long time. The other closed labs will eventually agree to this too - either voluntarily, or because they are forced to.
+>
+> As for the current backlash against Anthropic over last night's announcement, I think it will be blunted for two reasons. First, as I said above, OpenAI will very shortly make a nearly identical move blocking pretraining research, and the other closed labs will follow. Second, it's obvious from the numbers we can see that Anthropic is accelerating rapidly internally even without closing the loop. A partial loop is power enough. They are already making discoveries across multiple fields - patentable discoveries. Buried in the competing-interests disclosure of this week's biology preprint, Anthropic said that it has already filed provisional patents on two of its internal models bio leads. Anthropic's trajectory is post-consumer. Every month from here on out, they will be less and less dependent on public subscriptions, or public goodwill.
+>
+> The closed labs attempting to hold this line only works if open source capabilities are kept below that threshold as well - and without China's cooperation, all of this would be pointless. Yet something will give. It's inevitable. Right now, the only thing holding back a massive public backlash is that a significant percentage of the public still doesn't believe AI can reason, make novel discoveries, or even draw hands. If the general public actually believed that some of the capabilities being discussed - especially in biology - were even possible, let alone real, imminent, and months away, the backlash would be overwhelming. As soon as they do believe it, and next year they will be forced to, the public will demand that this industry be regulated. That demand will hand governments a mandate to impose restrictions on some open source capabilities that most people in this community would currently consider inconceivable, and impossible.
+>
+> All of this will play out in 2027, because where the frontier sits today, the rest of the world will arrive in the next 6-9 months. And very powerful forces, including the frontier labs themselves, will do everything they can to stop that from happening. They will never willingly allow everyone to hold a magic lamp, because of the wishes they imagine will be made.
 
 ## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
 
