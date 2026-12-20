@@ -319001,43 +319001,6 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
 
-## [@V_brigade_Eric · 2026-12-20T12:53:31+00:00](<https://x.com/i/status/2134633295623111064>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":71.993,"format":"video/mp4","height":720,"id":"2134633251147010050","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134633251147010050/img/V8u_O-RvLZXs_BIA.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134633251147010050/vid/avc1/1706x720/B0SxSV0OjjHiLfRD.mp4","width":1706}],"post_id":"2134633295623111064","post_url":"https://x.com/i/status/2134633295623111064","posted_at":"2026-12-20T12:53:31+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 他来了，披着“达赖战袍”的保罗，沙丘里的屠龙者。
->
-> 屠龙少年终成恶龙，看到这句话，你的本能反应是不是先否定和批判少年？
->
-> 保罗登上皇位成为恶龙，但最终，他放弃了皇位走进沙漠自我流放，归来后抨击以自己名义建立的帝国，最终被刺死。这个人物的道德重量与复杂性，远超一般的屠龙者标签。
->
-> 当我们的第一反应是批判屠龙少年，甚至批判少年周围的战友，批判那利益与权力的大网将人异化时，有多少人意识到，那条龙也需要被批判，甚至可能是更根源的始作俑者？
->
-> 龙，塑造了位置，位置塑造了人，而围绕位置和人的一系列规则，其实也出自龙之手。龙拒绝与少年对话，逼其不得不选择屠龙，并去学习和掌握一切必要的“屠龙技”。
->
-> 今日的党国亦是如此，当它不愿与反对它的人对话妥协，堵死那些信奉和平理性非暴力者的成功可能，那它自己，又怎么可能得到一个善的结局呢？
->
-> 而若跳出寻常的政治斗争视角，是不是也可以说，是我们“人民”，在有意无意的召唤屠龙者变身为龙呢？
->
-> 我们对屠龙者这样的角色，赋予了太高的道德期望。
->
-> 吃喝嫖赌、贪财好色、爱慕虚荣……凡人身上的道德污点，我们“人民”总是难以忍受，我们拒绝这样的凡夫俗子，我们内心期待和呼唤一个，坚如磐石深沉如海，对崇高目标有着殉道者般牺牲精神的人，似乎只有这样的人，才能满足我们的道德想象，领导一场人民运动。
->
-> 这样的人有吗？有。但这样的“圣徒”，最终会意识到，在道德上，他比群众更接近于神。
->
-> 既如此，神又有什么理由，不统治与裁决凡人的世界呢？
->
-> 神与龙，其实，一体两面。
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134633251147010050/img/V8u_O-RvLZXs_BIA.jpg>)](<https://video.twimg.com/amplify_video/2134633251147010050/vid/avc1/1706x720/B0SxSV0OjjHiLfRD.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2134633251147010050/vid/avc1/1706x720/B0SxSV0OjjHiLfRD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134633251147010050/img/V8u_O-RvLZXs_BIA.jpg>)
-
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
