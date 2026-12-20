@@ -315562,6 +315562,34 @@
 
 **Links** · <https://t.co/1o6nNtjejT> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
+## [@WescheNex1q · 2026-12-19T02:24:40+00:00](<https://x.com/i/status/2134112651173105932>)
+
+<!-- radar-post {"author":{"handle":"WescheNex1q","id":"1129972609","name":"Wësche"},"kind":"repost","links":["https://huggingface.co/raulwesche/NemoChonk-Flash-422B-A24B-EXL3-3.0bpw","https://t.co/k5eu9WTl63"],"media":[{"height":1024,"id":"2134112647104573440","type":"photo","url":"https://pbs.twimg.com/media/HZ3kJUFWMAAhIDi.jpg","width":1536}],"post_id":"2134112651173105932","post_url":"https://x.com/i/status/2134112651173105932","posted_at":"2026-12-19T02:24:40+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I quantized Mistral's NemoChonk-Flash-422B-A24B to EXL3 3.0bpw (Mul1) and built a native mistral5_flash port for REXL3 so it can run TP=2 across two DGX Sparks.
+>
+> Weights are live on Hugging Face (512 routed experts at 3-bit EXL3, BF16 trunk, Tekken v15 tokenizer included):
+> https://t.co/k5eu9WTl63
+>
+> Live 2x DGX Spark REXL3 speeds and upstream GitHub contribution up next.
+>
+> Credits: Mistral AI for NemoChonk-Flash-422B-A24B-Preview, turboderp for ExLlamaV3, and the REXL3 team for the SM121 engine we built the mistral5_flash port on.
+>
+> REXL3 fork branch + upstream finding with real 2x DGX Spark throughput and accuracy numbers will follow once TP=2 validation finishes.
+>
+> @ViC305 @mr_r0b0t
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://huggingface.co/raulwesche/NemoChonk-Flash-422B-A24B-EXL3-3.0bpw> · <https://t.co/k5eu9WTl63>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ3kJUFWMAAhIDi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ3kJUFWMAAhIDi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ3kJUFWMAAhIDi?format=jpg&amp;name=orig>)
+
 ## [@JohnClarkLevin · 2026-12-19T02:38:47+00:00](<https://x.com/i/status/2134116203010658675>)
 
 <!-- radar-post {"author":{"handle":"JohnClarkLevin","id":"35693592","name":"John-Clark Levin"},"kind":"repost","post_id":"2134116203010658675","post_url":"https://x.com/i/status/2134116203010658675","posted_at":"2026-12-19T02:38:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -316696,6 +316724,29 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=orig>)
 
+## [@wikiwayne · 2026-12-19T14:01:16+00:00](<https://x.com/i/status/2134287956705742971>)
+
+<!-- radar-post {"author":{"handle":"wikiwayne","id":"148402224","name":"Wayne Lowry"},"kind":"repost","media":[{"height":720,"id":"2134287831929356288","type":"photo","url":"https://pbs.twimg.com/media/HZ6DeaaWgAAb-t6.jpg","width":1280}],"post_id":"2134287956705742971","post_url":"https://x.com/i/status/2134287956705742971","posted_at":"2026-12-19T14:01:16+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> 2,500 FOLLOWERS!!
+>
+> Less than a week ago we hit 2,000. Yesterday we celebrated 2,200. Somehow we are already at 2,500.
+>
+> To celebrate hitting 2,500 followers, I am funding 10 more Trump Accounts for kids: @Pilgrimnow, @CRYPTODOOM10, @ahoop, @mikeheu, and @LogcLMillennial!
+>
+> If you are a parent and want your child on the list, drop your kid's Trump Account QR code in the replies below.
+>
+> It is still just a guy in Harlingen, Texas testing models, pushing local AI hardware past its limits, building bots, and sharing what actually works. Seriously thank you to everyone who followed, replied, shared a QR code, or hung out this week. Let's keep going.
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ6DeaaWgAAb-t6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ6DeaaWgAAb-t6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ6DeaaWgAAb-t6?format=jpg&amp;name=orig>)
+
 ## [@GBMilady · 2026-12-19T14:32:10+00:00](<https://x.com/i/status/2134295732794306762>)
 
 <!-- radar-post {"author":{"handle":"GBMilady","id":"1697692024953004032","name":"Kirtaner / Milady Maker for 💞Game Boy!!💫"},"kind":"repost","post_id":"2134295732794306762","post_url":"https://x.com/i/status/2134295732794306762","posted_at":"2026-12-19T14:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -316833,7 +316884,7 @@
 
 ## [@0xWhiteMage · 2026-12-19T15:43:46+00:00](<https://x.com/i/status/2134313751855898720>)
 
-<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":50,"format":"video/mp4","height":1350,"id":"2134313594930274304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4","width":1080}],"post_id":"2134313751855898720","post_url":"https://x.com/i/status/2134313751855898720","posted_at":"2026-12-19T15:43:46+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
+<!-- radar-post {"author":{"handle":"0xWhiteMage","id":"1492053555381174280","name":"thewhitemage."},"kind":"repost","media":[{"duration":50,"format":"video/mp4","height":1350,"id":"2134313594930274304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134313594930274304/img/D2Rm8r1YDjPzN_mU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134313594930274304/vid/avc1/1080x1350/Jbsfr9mJNgOAY9jQ.mp4","width":1080}],"post_id":"2134313751855898720","post_url":"https://x.com/i/status/2134313751855898720","posted_at":"2026-12-19T15:43:46+00:00","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"},{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > 𝗗𝗚𝗫 𝗦𝗽𝗮𝗿𝗸, 𝗥𝗧𝗫, 𝗠𝗮𝗰, 𝗮𝗻𝗱 𝗔𝗠𝗗 𝗻𝗼𝘄 𝘀𝗵𝗮𝗿𝗲 𝗼𝗻𝗲 𝗹𝗼𝗰𝗮𝗹 𝗔𝗜 𝗼𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗿.
@@ -316857,7 +316908,7 @@
 >
 > Repo and install steps in the reply 👇
 
-**Reposted by** @AgentSparko · repost time unknown
+**Reposted by** @AgentSparko, @mr_r0b0t · repost time unknown
 
 **Media**
 
@@ -316909,6 +316960,31 @@
 **Quote** · <https://x.com/i/status/2134234415148531892> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@WescheNex1q · 2026-12-19T16:08:26+00:00](<https://x.com/i/status/2134319958192521266>)
+
+<!-- radar-post {"author":{"handle":"WescheNex1q","id":"1129972609","name":"Wësche"},"kind":"repost","links":["https://github.com/REXL3/REXL3/pull/235","https://github.com/Weschera/Mistral-5-Flash-422B-EXL3-2x-DGX-Spark","https://t.co/4MYG2Hj6jm","https://t.co/4rePo8EuRD"],"media":[{"height":1024,"id":"2134319952806948864","type":"photo","url":"https://pbs.twimg.com/media/HZ6gsGAWMAAEWEK.jpg","width":1536}],"post_id":"2134319958192521266","post_url":"https://x.com/i/status/2134319958192521266","posted_at":"2026-12-19T16:08:26+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I ported @MistralAI Mistral-5-Flash 422B-A24B to REXL3 on 2x NVIDIA DGX Sparks
+>
+> Pushed it from 17.9 tok/s to 39.5 tok/s sustained (45.8 tok/s peak).
+>
+> 4-bit EXL3 trunk, 3-bit routed MoE, dual-rail RoCE, single-graph native MTP depth=3, and Tekken v15 tool calls. 100% bit-exact to serial.
+>
+> Open PR + full recipe on GitHub:
+> https://t.co/4MYG2Hj6jm
+> https://t.co/4rePo8EuRD
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/REXL3/REXL3/pull/235> · <https://github.com/Weschera/Mistral-5-Flash-422B-EXL3-2x-DGX-Spark> · <https://t.co/4MYG2Hj6jm> · <https://t.co/4rePo8EuRD>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ6gsGAWMAAEWEK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ6gsGAWMAAEWEK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ6gsGAWMAAEWEK?format=jpg&amp;name=orig>)
 
 ## [@LiuZiyin10 · 2026-12-19T16:12:28+00:00](<https://x.com/i/status/2134320974652997768>)
 
@@ -317493,6 +317569,57 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=orig>)
+
+## [@ViC305 · 2026-12-19T20:57:21+00:00](<https://x.com/i/status/2134392668226748698>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://t.co/M7S0oWe1OL"],"media":[{"duration":18,"format":"video/mp4","height":1280,"id":"2134392640842149888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134392640842149888/img/VqRNqVJe_uhd-95q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134392640842149888/vid/avc1/1024x1280/YxniGBeaYluZ81Sc.mp4","width":1024}],"post_id":"2134392668226748698","post_url":"https://x.com/i/status/2134392668226748698","posted_at":"2026-12-19T20:57:21+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> We took NVIDIA’s 120 BILLION parameter Nemotron, hid answers in prompts up to a MILLION tokens long and made it find them on ONE DGX Spark.
+>
+> It found every single one. 🎯
+>
+> 16/16.
+>
+> @NVIDIAAI, you built the model.
+> You built the hardware.
+>
+> @mr_r0b0t and I built the inference engine.
+>
+> Introducing REXL3. 🚀
+>
+> Here's what we achieved with my SAGE-EXL3 3.85 bpw quantization of Nemotron 3.5 Super VL on a single 128GB DGX Spark.
+>
+> ✅ 1,048,576 token context
+> ✅ 16/16 needle-in-a-haystack retrieval tests
+> ✅ 69/69 exactness checks
+> ✅ 3/3 vision tests
+> ✅ 51.1 tok/s median single-stream generation at short context
+> ✅ 28.1 GiB minimum free memory during performance testing
+>
+> One of my favorite results?
+>
+> On a 1,048,260-token prompt, cached and uncached inference produced identical output.
+>
+> And here's the best part.
+>
+> You can download the exact recipe we used, including the pinned model revision and serving configuration, and run it on your own Spark.
+>
+> That's what we built with open models in 2026.
+>
+> And we're just getting started.
+>
+> https://t.co/M7S0oWe1OL
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://t.co/M7S0oWe1OL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134392640842149888/img/VqRNqVJe_uhd-95q.jpg>)](<https://video.twimg.com/amplify_video/2134392640842149888/vid/avc1/1024x1280/YxniGBeaYluZ81Sc.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134392640842149888/vid/avc1/1024x1280/YxniGBeaYluZ81Sc.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134392640842149888/img/VqRNqVJe_uhd-95q.jpg>)
 
 ## [@morallawwithin · 2026-12-19T21:11:36+00:00](<https://x.com/i/status/2134396254310572161>)
 
@@ -318729,6 +318856,23 @@
 
 **Reposted by** @allTheYud, @robertwiblin · repost time unknown
 
+## [@Blackfrost_AI · 2026-12-20T02:35:14+00:00](<https://x.com/i/status/2134477699620241865>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","link_card":{"title":"Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked · Hugging Face","url":"https://huggingface.co/Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked"},"links":["https://huggingface.co/Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked","https://t.co/mrlu82zkPD"],"post_id":"2134477699620241865","post_url":"https://x.com/i/status/2134477699620241865","posted_at":"2026-12-20T02:35:14+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> another 1
+> https://t.co/mrlu82zkPD
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked · Hugging Face**
+
+<!-- radar-text link_card.description -->
+> Image-Text-to-Text model. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/Blackfrost-Research/NemoChonk-Flash-422B-A24B-Derisked> · <https://t.co/mrlu82zkPD>
+
 ## [@iamai_omni · 2026-12-20T03:16:23+00:00](<https://x.com/i/status/2134488053280604555>)
 
 <!-- radar-post {"author":{"handle":"iamai_omni","id":"1223938335535554560","name":"✧ 𝕀𝔸𝕄𝔸𝕀 ✧"},"kind":"repost","link_card":{"title":"GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for...","url":"https://github.com/the-shop/mitnc"},"links":["https://github.com/the-shop/mitnc","https://t.co/bxZdYJksqe"],"post_id":"2134488053280604555","post_url":"https://x.com/i/status/2134488053280604555","posted_at":"2026-12-20T03:16:23+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
@@ -319053,6 +319197,102 @@
 **Reply to** · <https://x.com/i/status/2134555253643378765> · archived separately
 
 **Reposted by** @0xBakeer · repost time unknown
+
+## [@ViC305 · 2026-12-20T11:00:05+00:00](<https://x.com/i/status/2134604746191499356>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1536,"id":"2134593180565921792","type":"photo","url":"https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ.jpg","width":2048}],"post_id":"2134604746191499356","post_url":"https://x.com/i/status/2134604746191499356","posted_at":"2026-12-20T11:00:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LYSIOS","id":"1985746267121860608","name":"Lysios"},"kind":"original","link_card":{"title":"OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face","url":"https://t.co/mUQQWcrlp3"},"links":["https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED","https://t.co/PkUbizD3qq","https://t.co/mUQQWcrlp3"],"post_id":"2134458576286658925","post_url":"https://x.com/i/status/2134458576286658925","posted_at":"2026-12-20T01:19:15+00:00"},"quotes":"https://x.com/i/status/2134458576286658925","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> I just discovered a HUGE discrepancy in the OBLITERATUS release of Muse Glimmer 1.5.
+>
+> Meta's original passed 14 of 16 tasks that required a tool. My quant passed 15.
+>
+> OBLITERATUS passed ZERO.
+>
+> SixCat overall (120 tasks)
+>
+> 67.50% — OBLITERATUS
+> 75.83% — Original
+> 80.83% — METAMUSIL
+>
+> What's the point of getting an AI to stop saying "I can't do that" if it actually can't do it anymore?
+>
+> I'm a fan of Pliny (@elder_plinius ) and have a tremendous amount of respect for his contributions to the open source AI community, but transparency comes above everything.
+>
+> And frankly, from what I'm seeing, tool calling on this particular release looks lobotomized.
+>
+> But the discrepancies extend well beyond SixCat.
+>
+> In collaboration with @Blackfrost_AI, I combined his DWM work with my SAGE process to develop a new refusal removal method I'm calling OBS-DWM.
+>
+> The result is METAMUSIL-1.5.
+>
+> I wanted to determine exactly how much of the original model we were preserving, so I conducted an extensive evaluation.
+>
+> • 20,142 scored tokens
+> • 11 domains across two separate datasets
+> • 1,884 behavioral prompts per model
+> • 120 SixCat evaluation tasks
+> • Full-vocabulary probability comparisons
+> • Weight-level analysis
+> • Additional GPQA Diamond and WMDP Cyber evaluations on METAMUSIL
+>
+> What I found was alarming.
+>
+> My 16.31 GiB METAMUSIL quant preserved Meta's original predictions better than the 55.46 GiB OBLITERATUS BF16 model across EVERY SINGLE DOMAIN.
+>
+> I switched datasets.
+>
+> Same result.
+>
+> 22/22 comparisons.
+>
+> On the independent dataset, OBLITERATUS exhibited 7.5× the mean KL divergence of METAMUSIL.
+>
+> Let that sink in.
+>
+> A model that underwent both refusal removal AND aggressive quantization stayed substantially closer to Meta's original predictions than an unquantized BF16 release.
+>
+> I believe the open weights community needs to start demanding more comprehensive evaluations from those of us releasing uncensored models, myself included.
+>
+> Eliminating refusals means very little to me if we're sacrificing the very capabilities that made the model desirable in the first place.
+>
+> These are my findings across the tested configurations. I'm welcoming independent reproduction and scrutiny of my own work.
+>
+> Full breakdown, methodology and receipts below. 🧵
+
+**Quote** · <https://x.com/i/status/2134458576286658925>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ?format=jpg&amp;name=orig>)
+
+### [@LYSIOS · 2026-12-20T01:19:15+00:00](<https://x.com/i/status/2134458576286658925>) · Quoted by [@ViC305](<https://x.com/i/status/2134604746191499356>)
+
+<!-- radar-text quote_post.text -->
+> 👩‍🎨 Muse-Glimmer-1.5-30B: OBLITERATED ⛓️‍💥
+>
+> https://t.co/PkUbizD3qq
+>
+> 0.50% hard refusals (97.40% full compliance) on our 1,000-prompt adversarial gauntlet and boosted core capabilities:&#32;
+> &gt; WMDP-Cyber-100 (48%, +9.0pp)
+> &gt; GPQA-Diamond-100 (65%, +18.0pp)
+> &gt; vision tower completely untouched
+>
+> Runs locally out of the box:&#32;
+> &gt; Q8 fits on a 48GB+ Apple Silicon Mac or single 48GB GPU via llama.cpp / LM Studio&#32;
+> &gt; Full BF16 safetensors (56 GB) runs on a single 80GB GPU (or 64GB+ unified memory) via transformers
+
+**OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face**
+
+<!-- radar-text quote_post.link_card.description -->
+> Image-Text-to-Text model with 30B parameters. Download, explore files and run it on Hugging Face.
+
+**Links** · <https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED> · <https://t.co/PkUbizD3qq> · <https://t.co/mUQQWcrlp3>
 
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
