@@ -290478,6 +290478,25 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
+## [@DeltonDing · 2026-12-11T19:06:24+00:00](<https://x.com/i/status/2131465642771652903>)
+
+<!-- radar-post {"author":{"handle":"DeltonDing","id":"319545480","name":"Delton Ding"},"kind":"repost","links":["https://coderemixer.com/2026/12/11/urinal-design-with-local-symmetry-breaking","https://t.co/1OVRDjbBmB","https://t.co/BF4S0f2fVT"],"media":[{"duration":268,"format":"video/mp4","height":1080,"id":"2131465501155188736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131465501155188736/img/kMV_4beqWRkHtzGS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131465501155188736/vid/avc1/1920x1080/WjHxu4H79jv48l-t.mp4","width":1920}],"post_id":"2131465642771652903","post_url":"https://x.com/i/status/2131465642771652903","posted_at":"2026-12-11T19:06:24+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 光滑无溅射小便池设计的文章来了。
+>
+> https://t.co/1OVRDjbBmB https://t.co/BF4S0f2fVT
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://coderemixer.com/2026/12/11/urinal-design-with-local-symmetry-breaking> · <https://t.co/1OVRDjbBmB> · <https://t.co/BF4S0f2fVT>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131465501155188736/img/kMV_4beqWRkHtzGS.jpg>)](<https://video.twimg.com/amplify_video/2131465501155188736/vid/avc1/1920x1080/WjHxu4H79jv48l-t.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131465501155188736/vid/avc1/1920x1080/WjHxu4H79jv48l-t.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131465501155188736/img/kMV_4beqWRkHtzGS.jpg>)
+
 ## [@OpenAI · 2026-12-11T19:11:38+00:00](<https://x.com/i/status/2131466959531442389>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/introducing-gpt-6-3-astra/","https://t.co/hnpAM1PBeR"],"media":[{"duration":129.429,"format":"video/mp4","height":1080,"id":"2131461993253273600","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131461993253273600/img/OYgE5YySg6wGTswN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4","width":1920},{"duration":129.429,"format":"video/mp4","height":1080,"id":"2131461993253273600","thumbnail_url":"https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4","width":1920}],"post_id":"2131466959531442389","post_url":"https://x.com/i/status/2131466959531442389","posted_at":"2026-12-11T19:11:38+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -316454,6 +316473,25 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@_itzRami · 2026-12-19T10:41:35+00:00](<https://x.com/i/status/2134237704015511750>)
+
+<!-- radar-post {"author":{"handle":"_itzRami","id":"1790983419167473664","name":"Rami"},"kind":"repost","links":["https://t.co/8Jh4JCx8Tv"],"media":[{"duration":126.734,"format":"video/mp4","height":720,"id":"2134235953199738880","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134235953199738880/img/4vgJi130SGqQuPXe.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134235953199738880/vid/avc1/1280x720/XFiOksEdCAN2b0in.mp4","width":1280}],"post_id":"2134237704015511750","post_url":"https://x.com/i/status/2134237704015511750","posted_at":"2026-12-19T10:41:35+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> while the silicon valley tech leaders want to end humanity with 20 bucks a month
+>
+> the last prompt ninja @xQc plans to save us by swarming https://t.co/8Jh4JCx8Tv
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/8Jh4JCx8Tv>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134235953199738880/img/4vgJi130SGqQuPXe.jpg>)](<https://video.twimg.com/amplify_video/2134235953199738880/vid/avc1/1280x720/XFiOksEdCAN2b0in.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134235953199738880/vid/avc1/1280x720/XFiOksEdCAN2b0in.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134235953199738880/img/4vgJi130SGqQuPXe.jpg>)
+
 ## [@minimalvavisco · 2026-12-19T10:47:58+00:00](<https://x.com/i/status/2134239310152958045>)
 
 <!-- radar-post {"author":{"handle":"minimalvavisco","id":"1922922548347498496","name":"Malvavisc0"},"kind":"repost","post_id":"2134239310152958045","post_url":"https://x.com/i/status/2134239310152958045","posted_at":"2026-12-19T10:47:58+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -318553,6 +318591,39 @@
 > The closed labs attempting to hold this line only works if open source capabilities are kept below that threshold as well - and without China's cooperation, all of this would be pointless. Yet something will give. It's inevitable. Right now, the only thing holding back a massive public backlash is that a significant percentage of the public still doesn't believe AI can reason, make novel discoveries, or even draw hands. If the general public actually believed that some of the capabilities being discussed - especially in biology - were even possible, let alone real, imminent, and months away, the backlash would be overwhelming. As soon as they do believe it, and next year they will be forced to, the public will demand that this industry be regulated. That demand will hand governments a mandate to impose restrictions on some open source capabilities that most people in this community would currently consider inconceivable, and impossible.
 >
 > All of this will play out in 2027, because where the frontier sits today, the rest of the world will arrive in the next 6-9 months. And very powerful forces, including the frontier labs themselves, will do everything they can to stop that from happening. They will never willingly allow everyone to hold a magic lamp, because of the wishes they imagine will be made.
+
+## [@AIEngineering_ · 2026-12-20T06:21:43+00:00](<https://x.com/i/status/2134534693835911217>)
+
+<!-- radar-post {"author":{"handle":"AIEngineering_","id":"1546125292984745984","name":"AI Engineering"},"kind":"repost","media":[{"height":900,"id":"2134534521076789248","type":"photo","url":"https://pbs.twimg.com/media/HZ9j1nGXMAA4obr.png","width":743}],"post_id":"2134534693835911217","post_url":"https://x.com/i/status/2134534693835911217","posted_at":"2026-12-20T06:21:43+00:00","repost_time":null,"reposted_by":[{"handle":"shao__meng","id":"1727548535816724480","name":"meng shao"}]} -->
+
+<!-- radar-text text -->
+> If you're learning AI engineering, don't sleep on harness engineering.
+>
+> Walking Labs has a free, open-source course with 14 lectures and 8 hands-on projects on building more reliable AI coding agents.
+>
+> What you'll learn:
+>
+> • Writing effective AGENTS.md and CLAUDE.md instructions
+> • Structuring agent-readable repositories
+> • Managing context and persistent memory
+> • Maintaining continuity across sessions
+> • Controlling task boundaries and execution scope
+> • Automated testing and verification
+> • Agent loops and multi-agent orchestration
+>
+> The practical projects take you from comparing prompt-only execution with structured instructions to building a complete agent harness.
+>
+> The course also includes reusable templates, verification scripts and a harness-building agent skill for your own projects.
+>
+> Definitely worth bookmarking if you're working with Claude Code, Codex or building your own AI agents.
+
+**Reposted by** @shao__meng · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ9j1nGXMAA4obr?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ9j1nGXMAA4obr.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ9j1nGXMAA4obr?format=png&amp;name=orig>)
 
 ## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
 
