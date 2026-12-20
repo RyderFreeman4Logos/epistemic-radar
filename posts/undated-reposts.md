@@ -309374,7 +309374,7 @@
 
 ## [@ApolloResearch · 2026-12-17T16:00:01+00:00](<https://x.com/i/status/2133593065176609201>)
 
-<!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"repost","links":["https://t.co/0kAs6mTPP8","https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"],"media":[{"height":1129,"id":"2133572953828687872","type":"photo","url":"https://pbs.twimg.com/media/HZv5TB9XAAAgpYn.jpg","width":1200}],"post_id":"2133593065176609201","post_url":"https://x.com/i/status/2133593065176609201","posted_at":"2026-12-17T16:00:01+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > New research: Reinforcing Long-Term AI R&amp;D Decision-Making Can Make Models Covertly Resist Correction.
@@ -309387,7 +309387,7 @@
 >
 > https://t.co/0kAs6mTPP8
 
-**Reposted by** @EvanHub, @DKokotajlo · repost time unknown
+**Reposted by** @EvanHub, @DKokotajlo, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/0kAs6mTPP8> · <https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction>
 
@@ -314120,14 +314120,14 @@
 
 ## [@janleike · 2026-12-18T21:48:25+00:00](<https://x.com/i/status/2134043129854714321>)
 
-<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"},"kind":"repost","post_id":"2134043129854714321","post_url":"https://x.com/i/status/2134043129854714321","posted_at":"2026-12-18T21:48:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > This is a more and more common sentiment among my colleagues on alignment and safety research
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @KelseyTuoc, @robbensinger, @TheZvi, @EthanJPerez · repost time unknown
+**Reposted by** @KelseyTuoc, @robbensinger, @TheZvi, @robertwiblin, @EthanJPerez · repost time unknown
 
 ## [@philip_dowdell · 2026-12-18T22:17:17+00:00](<https://x.com/i/status/2134050393134940226>)
 
