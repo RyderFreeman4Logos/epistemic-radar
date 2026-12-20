@@ -314584,6 +314584,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ3Neu9X0AAU39K?format=jpg&amp;name=orig>)
 
+## [@mehdirhasan · 2026-12-19T00:57:38+00:00](<https://x.com/i/status/2134090746827583912>)
+
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134090746827583912","post_url":"https://x.com/i/status/2134090746827583912","posted_at":"2026-12-19T00:57:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tristanharris","id":"5854882","name":"Tristan Harris"},"kind":"quote","post_id":"2134035996220305604","post_url":"https://x.com/i/status/2134035996220305604","posted_at":"2026-12-18T21:20:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133287422196945347"},"quotes":"https://x.com/i/status/2134035996220305604","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I totally get the skepticism, I do, and if it was just Altman and Amodei saying this stuff, I’d be skeptical too.&#32;
+>
+> But are expected to believe that all these dozens of lower-level people, who have quit the AI companies, some of them testifying under oath are…lying? All of them?
+
+**Quote** · <https://x.com/i/status/2134035996220305604>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@tristanharris · 2026-12-18T21:20:04+00:00](<https://x.com/i/status/2134035996220305604>) · Quoted by [@mehdirhasan](<https://x.com/i/status/2134090746827583912>)
+
+<!-- radar-text quote_post.text -->
+> Read directly from the people who worked on safety at the frontier AI companies.
+
+**Quote** · <https://x.com/i/status/2133287422196945347> · archived separately
+
 ## [@iGottZ · 2026-12-19T01:04:42+00:00](<https://x.com/i/status/2134092524939558955>)
 
 <!-- radar-post {"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"repost","post_id":"2134092524939558955","post_url":"https://x.com/i/status/2134092524939558955","posted_at":"2026-12-19T01:04:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"iGottZ","id":"338983241","name":"Jan-Stefan Janetzky"},"kind":"reply","post_id":"2134089476565602811","post_url":"https://x.com/i/status/2134089476565602811","posted_at":"2026-12-19T00:52:35+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134083260833783950"},"reply_to":"https://x.com/i/status/2134089476565602811","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -315735,6 +315755,43 @@
 > Not the good guys.
 
 **Quote** · <https://x.com/i/status/2134113722394406930> · shown elsewhere
+
+## [@AnnaEconomist · 2026-12-19T03:53:02+00:00](<https://x.com/i/status/2134134889871987036>)
+
+<!-- radar-post {"author":{"handle":"AnnaEconomist","id":"1524434400401924097","name":"Anna Wong"},"kind":"repost","post_id":"2134134889871987036","post_url":"https://x.com/i/status/2134134889871987036","posted_at":"2026-12-19T03:53:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Natsecjeff","id":"117767974","name":"FJ"},"kind":"original","link_card":{"title":"Is The AI Takeover Just Six Months Away?","url":"https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"},"links":["https://t.co/0sYYarqKbl","https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA"],"post_id":"2134037999671529714","post_url":"https://x.com/i/status/2134037999671529714","posted_at":"2026-12-18T21:28:02+00:00"},"quotes":"https://x.com/i/status/2134037999671529714","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I read this Atlantic article.&#32;
+>
+> This is all very unsettling.&#32;
+>
+> The last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down.&#32;
+>
+> The price spikes we saw in Bloomberg Price Project of those essential items when people were hoarding during that week before Thanksgiving also gave me early Covid vibes.&#32;
+>
+> I’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.
+>
+> Still, I think economists should treat this scenario seriously.
+
+**Quote** · <https://x.com/i/status/2134037999671529714>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@Natsecjeff · 2026-12-18T21:28:02+00:00](<https://x.com/i/status/2134037999671529714>) · Quoted by [@AnnaEconomist](<https://x.com/i/status/2134134889871987036>)
+
+<!-- radar-text quote_post.text -->
+> The Atlantic: Is The AI Takeover Just Six Months Away?
+>
+> A report envisions an apocalyptic turn of events in 2027.
+>
+> https://t.co/0sYYarqKbl
+
+**Is The AI Takeover Just Six Months Away?**
+
+<!-- radar-text quote_post.link_card.description -->
+> A report envisions an apocalyptic turn of events in 2027.
+
+**Links** · <https://t.co/0sYYarqKbl> · <https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=PZSoMPYofVX1KWa08dWRAoMcncrj_EJMqAdFRoK19IA>
 
 ## [@poetengineer__ · 2026-12-19T03:53:16+00:00](<https://x.com/i/status/2134134948831400440>)
 
@@ -317108,6 +317165,29 @@
 > In late November, Thai immigration authorities detained Zhao at their home on a Chinese warrant and cancelled her long-term visa in Thailand
 
 **Links** · <https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/> · <https://t.co/oL6lJ12Frm>
+
+## [@mehdirhasan · 2026-12-19T18:58:04+00:00](<https://x.com/i/status/2134362647218786382>)
+
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134362647218786382","post_url":"https://x.com/i/status/2134362647218786382","posted_at":"2026-12-19T18:58:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JimVandeHei","id":"244212645","name":"Jim VandeHei"},"kind":"original","link_card":{"title":"\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google","url":"https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"},"links":["https://t.co/WqLaELSlSv","https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"],"post_id":"2134321471660941588","post_url":"https://x.com/i/status/2134321471660941588","posted_at":"2026-12-19T16:14:27+00:00"},"quotes":"https://x.com/i/status/2134321471660941588","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I get the concerns about regulatory capture, I get the questions about evidence vs probabilities, but I just can’t believe all two dozen of these folks are lying/deluded/part of a grand conspiracy. I just don’t think it makes sense or is prudent to just dismiss so many concerns from so many people in a position to know.
+
+**Quote** · <https://x.com/i/status/2134321471660941588>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@JimVandeHei · 2026-12-19T16:14:27+00:00](<https://x.com/i/status/2134321471660941588>) · Quoted by [@mehdirhasan](<https://x.com/i/status/2134362647218786382>)
+
+<!-- radar-text quote_post.text -->
+> 🚨🚨About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since JUNE, an exodus that grew yesterday with the resignation of a top Google leader who warned of an "AI Chernobyl." https://t.co/WqLaELSlSv
+
+**"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google**
+
+<!-- radar-text quote_post.link_card.description -->
+> About two dozen senior safety leaders have exited top U.S. AI companies since June.
+
+**Links** · <https://t.co/WqLaELSlSv> · <https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>
 
 ## [@vivigft5 · 2026-12-19T19:06:07+00:00](<https://x.com/i/status/2134364674254860612>)
 
@@ -318861,6 +318941,27 @@
 > 可以固定训练数据、模型规模和计算预算，比较直接优化去噪轨迹、只优化语义规划，以及分层优化两者这三种方案，观察梯度信噪比、单位 GPU-hour 的奖励增益和组合泛化能力。
 >
 > 如果这条路走得通，未来多模态模型里哪些决策交给 AR，哪些交给 diffusion，可能会比选择哪一种生成范式更重要。
+
+## [@HumanHarlan · 2026-12-20T06:49:53+00:00](<https://x.com/i/status/2134541781366972518>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/jH1dNMfWZJ","https://x.com/latenightercom/status/2134530888813994133/video/1"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134541781366972518","post_url":"https://x.com/i/status/2134541781366972518","posted_at":"2026-12-20T06:49:53+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> "Because we don't all want to FUCKING DIE."
+>
+> Timothée Chalamet on live television just now, going off-script to speak up about the AI situation.
+>
+> "I wanna say one thing. I'm not trying to dampen the mood, but this is a big platform. I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails. I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on it, if those are what the experts are saying. Because we don't all want to fucking die." https://t.co/jH1dNMfWZJ
+
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
+
+**Links** · <https://t.co/jH1dNMfWZJ> · <https://x.com/latenightercom/status/2134530888813994133/video/1>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
