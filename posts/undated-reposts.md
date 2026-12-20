@@ -297447,6 +297447,27 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2131792214166491136/pu/vid/avc1/1280x720/n6z6pxL-7rvNGiuh.mp4>) · [Cover](<https://pbs.twimg.com/media/HZWlvrIXsAANN1I.jpg>)
 
+## [@littIeramblings · 2026-12-14T12:52:00+00:00](<https://x.com/i/status/2132458583417835959>)
+
+<!-- radar-post {"author":{"handle":"littIeramblings","id":"617055739","name":"sarah"},"kind":"repost","links":["https://t.co/uisDKoLXhm"],"media":[{"duration":3943.5,"format":"video/mp4","height":1080,"id":"2132453866884988928","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132453866884988928/img/cTyuzBMSRUor7cBb.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132453866884988928/vid/avc1/1920x1080/F4_8A3UcZg95J3hP.mp4","width":1920}],"post_id":"2132458583417835959","post_url":"https://x.com/i/status/2132458583417835959","posted_at":"2026-12-14T12:52:00+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> I think a pause on frontier AI training is urgent – and possible!
+>
+> I chatted with @wfithian and Wesley Holliday about their proposal for a hardwired AI pause, developed in collaboration with 20+ experts.&#32;
+>
+> watch the full episode here or on a platform of your choice (links below) https://t.co/uisDKoLXhm
+
+**Reposted by** @LinchZhang · repost time unknown
+
+**Links** · <https://t.co/uisDKoLXhm>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2132453866884988928/img/cTyuzBMSRUor7cBb.jpg>)](<https://video.twimg.com/amplify_video/2132453866884988928/vid/avc1/1920x1080/F4_8A3UcZg95J3hP.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2132453866884988928/vid/avc1/1920x1080/F4_8A3UcZg95J3hP.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2132453866884988928/img/cTyuzBMSRUor7cBb.jpg>)
+
 ## [@lanshu · 2026-12-14T13:16:27+00:00](<https://x.com/i/status/2132464736923222474>)
 
 <!-- radar-post {"author":{"handle":"lanshu","id":"1598519155736645632","name":"岚叔"},"kind":"repost","media":[{"duration":123,"format":"video/mp4","height":880,"id":"2132460161457672192","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2132460161457672192/img/nxCCsDW89C9uTTab.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2132460161457672192/vid/avc1/1920x880/g0-67wREWp6IvoRy.mp4","width":1920}],"post_id":"2132464736923222474","post_url":"https://x.com/i/status/2132464736923222474","posted_at":"2026-12-14T13:16:27+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
