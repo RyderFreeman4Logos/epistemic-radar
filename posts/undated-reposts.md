@@ -318907,6 +318907,26 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@pitdesi · 2026-12-20T03:31:20+00:00](<https://x.com/i/status/2134491816133292220>)
+
+<!-- radar-post {"author":{"handle":"pitdesi","id":"6228302","name":"Sheel Mohnot"},"kind":"repost","link_card":{"title":"SF just passed a new rule for grocery store self-checkout counters","url":"https://www.sfgate.com/food/article/sf-grocery-self-checkout-22588437.php"},"links":["https://t.co/e6cpJmB87c","https://www.sfgate.com/food/article/sf-grocery-self-checkout-22588437.php"],"post_id":"2134491816133292220","post_url":"https://x.com/i/status/2134491816133292220","posted_at":"2026-12-20T03:31:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 🤦🏽‍♂ under union pressure, SF supes voted 11-0 to require grocery stores to have 1 employee per 3 self-checkout machines, plus a staffed lane
+>
+> Next up: a task force to figure out why groceries are so expensive. Then we'll raise taxes to subsidize them!
+>
+> https://t.co/e6cpJmB87c
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**SF just passed a new rule for grocery store self-checkout counters**
+
+<!-- radar-text link_card.description -->
+> The rule is set to take effect Jan. 1, 2027. 
+
+**Links** · <https://t.co/e6cpJmB87c> · <https://www.sfgate.com/food/article/sf-grocery-self-checkout-22588437.php>
+
 ## [@AndrewCurran_ · 2026-12-20T06:02:48+00:00](<https://x.com/i/status/2134529934475538477>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-20T06:02:48.000Z","id":"2134508097041543168","modified_at":"2026-12-20T06:02:48.000Z","title":"Aladdin's Lamp"},"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/bW4fDUG5Gz","https://x.com/i/article/2134508097041543168"],"post_id":"2134529934475538477","post_url":"https://x.com/i/status/2134529934475538477","posted_at":"2026-12-20T06:02:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -319198,6 +319218,32 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@jessi_cata · 2026-12-20T09:07:20+00:00](<https://x.com/i/status/2134576371448123811>)
+
+<!-- radar-post {"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"repost","links":["https://stoptherace.ai/","https://t.co/S3TQkjZ9uM","https://t.co/iabtJIm4bt","https://www.bscsbench.com/"],"media":[{"height":850,"id":"2134564475915456512","type":"photo","url":"https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png","width":987}],"post_id":"2134576371448123811","post_url":"https://x.com/i/status/2134576371448123811","posted_at":"2026-12-20T09:07:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Scoring AI 2027, "Late 2026"
+> 1. mainstream conversation: true
+> 2. stock market up 30%: false (more like 7%)
+> 3. stock market led by AI companies: yes, gains concentrated there
+> 4. bad job market for junior software engineers: yes
+> 5. "everything taught by a CS degree": yes (https://t.co/iabtJIm4bt)
+> 6. familiarity with AI considered important job skill: yes
+> 7. 10,000 person anti-AI protest in DC: no, more like 1000 spread across multiple cities (https://t.co/S3TQkjZ9uM)
+>
+> score: 5/7
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://stoptherace.ai/> · <https://t.co/S3TQkjZ9uM> · <https://t.co/iabtJIm4bt> · <https://www.bscsbench.com/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8?format=png&amp;name=orig>)
+
 ## [@ViC305 · 2026-12-20T11:00:05+00:00](<https://x.com/i/status/2134604746191499356>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1536,"id":"2134593180565921792","type":"photo","url":"https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ.jpg","width":2048}],"post_id":"2134604746191499356","post_url":"https://x.com/i/status/2134604746191499356","posted_at":"2026-12-20T11:00:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LYSIOS","id":"1985746267121860608","name":"Lysios"},"kind":"original","link_card":{"title":"OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face","url":"https://t.co/mUQQWcrlp3"},"links":["https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED","https://t.co/PkUbizD3qq","https://t.co/mUQQWcrlp3"],"post_id":"2134458576286658925","post_url":"https://x.com/i/status/2134458576286658925","posted_at":"2026-12-20T01:19:15+00:00"},"quotes":"https://x.com/i/status/2134458576286658925","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -319319,6 +319365,78 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)
+
+## [@NatPurser · 2026-12-20T15:53:50+00:00](<https://x.com/i/status/2134678672997028187>)
+
+<!-- radar-post {"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"repost","post_id":"2134678672997028187","post_url":"https://x.com/i/status/2134678672997028187","posted_at":"2026-12-20T15:53:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lauren_barbato","id":"355741842","name":"Lauren Barbato"},"kind":"reply","links":["https://t.co/6tkwKAnTME"],"media":[{"height":1092,"id":"2133763175803727873","type":"photo","url":"https://pbs.twimg.com/media/HZymTaCXMAEd9xl.jpg","width":1170}],"post_id":"2133763179972796569","post_url":"https://x.com/i/status/2133763179972796569","posted_at":"2026-12-18T03:16:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"daughterofmath","id":"3157746691","name":"J"},"kind":"reply","post_id":"2133685105524879515","post_url":"https://x.com/i/status/2133685105524879515","posted_at":"2026-12-17T22:05:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"amykdebellis","id":"1699830692866064384","name":"Amy DeBellis"},"kind":"quote","links":["https://t.co/v8l75tB1aO"],"media":[{"height":458,"id":"2133629431029665793","type":"photo","url":"https://pbs.twimg.com/media/HZwsqb7XkAEXZ3r.png","width":2035}],"post_id":"2133629659879231955","post_url":"https://x.com/i/status/2133629659879231955","posted_at":"2026-12-17T18:25:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"apbalthazar_","id":"172517165","name":"a. p. balthazar"},"kind":"original","links":["https://t.co/TMqhX7hAKr"],"media":[{"height":633,"id":"2132798737080627200","type":"photo","url":"https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg","width":1390}],"post_id":"2132799348052558092","post_url":"https://x.com/i/status/2132799348052558092","posted_at":"2026-12-15T11:26:04+00:00"},"quotes":"https://x.com/i/status/2132799348052558092"},"reply_to":"https://x.com/i/status/2133629659879231955"},"reply_to":"https://x.com/i/status/2133685105524879515"},"quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> the literary world’s outcry over Pangram has been so black-pilling for me. it sounds like a death rattle.&#32;
+>
+> but it’s not unique to that world. anyone who’s been paying attention to civil society would notice similar signs of atrophy.&#32;
+>
+> there are many thoughtful, intellectually vibrant progressive and left-of-center individuals, but they are not matched by equally vibrant institutions.&#32;
+>
+> solidarity with members of their professional / social circles supersedes their deeper fidelity to the causes they were founded to advance. they rarely engage critics seriously. there’s no self-interrogation over why these institutions are eroding.&#32;
+>
+> it’s convenient to attribute to AI a decline that’s been underway for years, and partially because of these groups’ failure to act as stewards of their work.
+
+**Quote** · <https://x.com/i/status/2133763179972796569>
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+### [@lauren_barbato · 2026-12-18T03:16:00+00:00](<https://x.com/i/status/2133763179972796569>) · Quoted by [@NatPurser](<https://x.com/i/status/2134678672997028187>)
+
+<!-- radar-text quote_post.text -->
+> @daughterofmath @amykdebellis I sent Roxane Gay a polite &amp;amp; hesitant email about this writer on Tuesday after reading their work. 30 minutes later, she posted this on her Threads. The next day, she responds to me, attempting to shame me &amp;amp; said I was ungenerous. I’m slated to have a piece in the Rumpus soon…😳 https://t.co/6tkwKAnTME
+
+**Reply to** · <https://x.com/i/status/2133685105524879515>
+
+**Links** · <https://t.co/6tkwKAnTME>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZymTaCXMAEd9xl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZymTaCXMAEd9xl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZymTaCXMAEd9xl?format=jpg&amp;name=orig>)
+
+#### [@daughterofmath · 2026-12-17T22:05:45+00:00](<https://x.com/i/status/2133685105524879515>) · Reply context for [@lauren_barbato](<https://x.com/i/status/2133763179972796569>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> @amykdebellis McCormack Writing Center (formerly Tin House) hosted a 2026 "Writing Scholar" who publishes lots of AI and managed to win the Georgia Review Prose Prize 2026, which will be published in the upcoming winter edition. And GR knows it, and fired their only judge who can recognize AI
+
+**Reply to** · <https://x.com/i/status/2133629659879231955>
+
+##### [@amykdebellis · 2026-12-17T18:25:26+00:00](<https://x.com/i/status/2133629659879231955>) · Reply context for [@daughterofmath](<https://x.com/i/status/2133685105524879515>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> From the author interview: the lit mag swooning over AI-generated sentences and the AI-prompter pretending he "labored over every word" (likely with an AI-generated answer, too).&#32;
+>
+> Absolutely diabolical https://t.co/v8l75tB1aO
+
+**Quote** · <https://x.com/i/status/2132799348052558092>
+
+**Links** · <https://t.co/v8l75tB1aO>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZwsqb7XkAEXZ3r?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZwsqb7XkAEXZ3r.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZwsqb7XkAEXZ3r?format=png&amp;name=orig>)
+
+###### [@apbalthazar_ · 2026-12-15T11:26:04+00:00](<https://x.com/i/status/2132799348052558092>) · Quoted by [@amykdebellis](<https://x.com/i/status/2133629659879231955>)
+
+<!-- radar-text quote_post.reply_post.reply_post.quote_post.text -->
+> ai slop got published in a tier 3 literary journal again
+> what's the point of submitting writing that isn't even yours? that isn't even human? https://t.co/TMqhX7hAKr
+
+**Links** · <https://t.co/TMqhX7hAKr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
