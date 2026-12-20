@@ -311959,6 +311959,49 @@
 
 [Original image](<https://pbs.twimg.com/media/HZzXuiYbgAATfIC?format=jpg&amp;name=orig>)
 
+## [@robinzh12821176 · 2026-12-18T06:59:41+00:00](<https://x.com/i/status/2133819475208380422>)
+
+<!-- radar-post {"author":{"handle":"robinzh12821176","id":"1453528148109234178","name":"玉帝哥哥"},"kind":"repost","media":[{"height":1481,"id":"2133819452005507072","type":"photo","url":"https://pbs.twimg.com/media/HZzZfHObYAA2Lxe.jpg","width":886}],"post_id":"2133819475208380422","post_url":"https://x.com/i/status/2133819475208380422","posted_at":"2026-12-18T06:59:41+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 突发：华发暴雷，2027经济猝死
+>
+> 珠海华发集团（珠海市属最大国企，国资委持股约93.5%）2026年10月起出现流动性危机，主因信托等非标逾期及银行贷款展期谈判，公开债目前仍按期兑付。
+>
+> 关键时间点：
+>
+> 2025年集团净亏约168.6亿元，华发股份首亏约95亿元；
+> 2026年9月起与银行商谈展期；10月19日超短融认购不足；
+> 10月26日信托逾期报道，离岸债大跌至面值约89%；
+> 10月27日华发股份跌停；
+> 11月初公开债利息兑付，珠海宣布已落地支持超400亿元并统筹近700亿元资源；
+> 11月4日联合资信列入负面观察；11月9日惠誉降级至BB+；
+> 11-12月债价继续下跌，市场取消108笔发债共639亿元。
+>
+> 关键数据：
+>
+> 有息负债约4047亿元，一年内到期约1540-1670亿元，货币资金约520-580亿元，现金短债比约0.34，资产负债率约75%，总资产约7200-7440亿元；珠海全年一般公共预算收入约494亿元。
+>
+> 原因与情况：
+>
+> 地产销售大幅下滑叠加前期高价拿地导致亏损，短债压力大；优先保公开标债，通过非标和银行债务让步争取时间；国资内部推进资产转让和资金协调。
+>
+> 影响：
+>
+> 股债价格大跌、评级下调、城投及地方国企发债受阻，市场对国企兜底预期下降，信用利差扩大。
+>
+> 预测：
+>
+> 2027年到期压力仍大，可能继续展期、资产出售和进一步评级调整；公开债硬违约概率较大，继续发展会导致政府破产。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZzZfHObYAA2Lxe?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZzZfHObYAA2Lxe.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZzZfHObYAA2Lxe?format=jpg&amp;name=orig>)
+
 ## [@nbykos · 2026-12-18T07:11:11+00:00](<https://x.com/i/status/2133822367759839365>)
 
 <!-- radar-post {"author":{"handle":"nbykos","id":"1403548241317093382","name":"NOBU"},"kind":"repost","links":["https://t.co/CMReUGcGpn"],"media":[{"duration":14.875,"format":"video/mp4","height":1080,"id":"2133822169818034176","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133822169818034176/img/DK3E-kJ01eEne-6L.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133822169818034176/vid/avc1/1930x1080/O-DqyoPnDN3Ws37A.mp4","width":1930}],"post_id":"2133822367759839365","post_url":"https://x.com/i/status/2133822367759839365","posted_at":"2026-12-18T07:11:11+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -315727,7 +315770,7 @@
 
 ## [@somewheresy · 2026-12-19T04:36:54+00:00](<https://x.com/i/status/2134145928185499696>)
 
-<!-- radar-post {"author":{"handle":"somewheresy","id":"1293155875864141824","name":"Somewhere"},"kind":"repost","post_id":"2134145928185499696","post_url":"https://x.com/i/status/2134145928185499696","posted_at":"2026-12-19T04:36:54+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"somewheresy","id":"1293155875864141824","name":"⚠️"},"kind":"repost","post_id":"2134145928185499696","post_url":"https://x.com/i/status/2134145928185499696","posted_at":"2026-12-19T04:36:54+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > If you are an Anthropic employee you now have a historically important obligation to leak everything regardless of the outcome.
@@ -316329,6 +316372,21 @@
 [![Photo 9](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=orig>)
+
+## [@xieqianwan642 · 2026-12-19T08:40:28+00:00](<https://x.com/i/status/2134207223773774150>)
+
+<!-- radar-post {"author":{"handle":"xieqianwan642","id":"1785615811312234496","name":"谢千万"},"kind":"repost","post_id":"2134207223773774150","post_url":"https://x.com/i/status/2134207223773774150","posted_at":"2026-12-19T08:40:28+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 说句实话
+>
+> 把孩子生在一个睡不饱的时代
+>
+> 和把孩子生在一个吃不饱的年代
+>
+> 同样的残忍
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
 
 ## [@Miles_Brundage · 2026-12-19T09:04:58+00:00](<https://x.com/i/status/2134213388331053059>)
 
@@ -317075,6 +317133,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V?format=jpg&amp;name=orig>)
 
+## [@realsinya · 2026-12-19T21:55:43+00:00](<https://x.com/i/status/2134407354997465282>)
+
+<!-- radar-post {"author":{"handle":"realsinya","id":"2093893004222402560","name":"Sinya 李新野"},"kind":"repost","post_id":"2134407354997465282","post_url":"https://x.com/i/status/2134407354997465282","posted_at":"2026-12-19T21:55:43+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 说实话，我看黑人犯罪都是按动物世界看的。我在美国十几年，几乎每年都会看到类似纽约一个年轻黑人女性把男朋友和前女友生的女儿掐死或者淹死的新闻。我刚来美国的时候，看到类似新闻还会害怕。而现在每次看到类似的新闻，耳边就会自动传来动物世界解说的声音。
+>
+> 梁杰财被杀，其实就是雄性猴子求偶决斗。黑人雄性9岁性成熟，所以本质上那两个黑人雄性都是成年雄性。18岁那个是猴群中的高级雄性，13岁那个是猴群中的底层雄性。那个大奶子16岁黑人雌性摇动奶子和臀部，触发了两个黑人雄性的择偶决斗开关。高级雄性因为地位稳固，所以比较克制，但是底层雄性为了提高自己在猴群中的地位，就通过屠杀另外一个公猴子（他们觉得华人和他们同类），以提高自己的在种群（的雄性）中的地位。
+>
+> 黑人无法同情梁杰财，他们会觉得这是“Teens doing what teens do”。因为在他们能理解动物思维。刚刚成年的雄性动物会决斗，然后决斗失败者会丧命，在他们心中是再正常不过的事情，根本就不是种族仇杀。这是猴子的道德观，绝大部分白人和汉人（东亚人）无法理解。
+>
+> 所以我觉得，白人和东亚人骂黑人，我也觉得过分了。黑人雌性法官把那个杀梁杰财黑人雌性的黑人雌性释放了，我也觉得合理。两头公牛决斗，然后一头公牛死了，你会把活着的公牛送去审判吗？你是不是能够理解纽约那个黑人法官了。
+>
+> 梁杰财案其实不是种族歧视，我们不要骂黑人。#BlackLivesMatter #JackyLiang
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
 ## [@marksoares · 2026-12-19T22:19:05+00:00](<https://x.com/i/status/2134413233960157263>)
 
 <!-- radar-post {"author":{"handle":"marksoares","id":"1243365604201041920","name":"Mark Soares"},"kind":"repost","links":["https://t.co/8C81il7BoV"],"media":[{"duration":60,"format":"video/mp4","height":720,"id":"2134413116226064384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134413116226064384/img/kHxUC86RjLUdmUm2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134413116226064384/vid/avc1/1280x720/ke2aJDj7OJzKQ0X4.mp4","width":1280}],"post_id":"2134413233960157263","post_url":"https://x.com/i/status/2134413233960157263","posted_at":"2026-12-19T22:19:05+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -317740,6 +317815,25 @@
 
 **Article links** · <https://amti.csis.org/> · <https://carnegieendowment.org/> · <https://chinapower.csis.org/> · <https://chinapower.csis.org/category/economics/> · <https://chinapower.csis.org/military/> · <https://chinapower.csis.org/survey-experts-us-china-relations-2026/> · <https://committees.parliament.uk/work/9660/> · <https://commonslibrary.parliament.uk/> · <https://commonslibrary.parliament.uk/research-briefings/cbp-9254/> · <https://core.ac.uk/> · <https://crsreports.congress.gov/> · <https://crsreports.congress.gov/product/pdf/IF/IF10119> · <https://crsreports.congress.gov/product/pdf/IF/IF10275> · <https://crsreports.congress.gov/product/pdf/IF/IF10607> · <https://crsreports.congress.gov/product/pdf/IF/IF11284> · <https://crsreports.congress.gov/product/pdf/IF/IF11667> · <https://crsreports.congress.gov/product/pdf/IF/IF11719> · <https://crsreports.congress.gov/product/pdf/IF/IF11737> · <https://crsreports.congress.gov/product/pdf/IF/IF12481> · <https://crsreports.congress.gov/product/pdf/R/R49319> · <https://data.worldbank.org/> · <https://doaj.org/> · <https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html> · <https://epthinktank.eu/> · <https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/> · <https://guides.library.harvard.edu/c.php?g=310680> · <https://hansard.parliament.uk/> · <https://ideas.repec.org/> · <https://jamestown.org/> · <https://journals.openedition.org/chinaperspectives/> · <https://journals.sagepub.com/home/cca> · <https://lordslibrary.parliament.uk/> · <https://lordslibrary.parliament.uk/uk-china-relations/> · <https://merics.org/> · <https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations> · <https://merics.org/en/industrial-policy-and-technology> · <https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical> · <https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf> · <https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf> · <https://openknowledge.worldbank.org/> · <https://scholar.google.com/> · <https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf> · <https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf> · <https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf> · <https://unctad.org/> · <https://unpaywall.org/> · <https://www.adb.org/> · <https://www.brookings.edu/> · <https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf> · <https://www.cecc.gov/> · <https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad> · <https://www.chathamhouse.org/> · <https://www.csis.org/programs/china-power-project/analysis> · <https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf> · <https://www.europarl.europa.eu/thinktank> · <https://www.imf.org/en/countries/CHN> · <https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china> · <https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions> · <https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation> · <https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028> · <https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation> · <https://www.iss.europa.eu/> · <https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf> · <https://www.lowyinstitute.org/> · <https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c> · <https://www.prcleader.org/> · <https://www.rand.org/> · <https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html> · <https://www.rand.org/pubs/research_reports/RRA3739-1.html> · <https://www.rand.org/pubs/research_reports/RRA4012-1.html> · <https://www.rand.org/pubs/research_reports/RRA4104-2.html> · <https://www.rand.org/pubs/research_reports/RRA4254-2.html> · <https://www.rand.org/pubs/research_reports/RRA5044-1.html> · <https://www.ssrn.com/> · <https://www.uscc.gov/> · <https://www.uscc.gov/annual-report/2026-annual-report-congress> · <https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review> · <https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review> · <https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf> · <https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf> · <https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026> · <https://www.worldbank.org/china> · <https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update> · <https://www.wto.org/>
 
+## [@DavidFSWD · 2026-12-20T00:30:39+00:00](<https://x.com/i/status/2134446344555401542>)
+
+<!-- radar-post {"author":{"handle":"DavidFSWD","id":"1523017179515568134","name":"fullstack"},"kind":"repost","links":["https://t.co/Tsz1pZw7yZ"],"media":[{"height":676,"id":"2134445630714245120","type":"photo","url":"https://pbs.twimg.com/media/HZ8S_gsbcAADHN2.png","width":1238}],"post_id":"2134446344555401542","post_url":"https://x.com/i/status/2134446344555401542","posted_at":"2026-12-20T00:30:39+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> We're finally getting real AI Safety!
+>
+> Claude refuses to touch a MIT-NO CLAUDE repo! https://t.co/Tsz1pZw7yZ
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/Tsz1pZw7yZ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ8S_gsbcAADHN2?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ8S_gsbcAADHN2.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ8S_gsbcAADHN2?format=png&amp;name=orig>)
+
 ## [@lu_sichu · 2026-12-20T00:50:51+00:00](<https://x.com/i/status/2134451429431742482>)
 
 <!-- radar-post {"author":{"handle":"lu_sichu","id":"1395491096168484871","name":"Sichu(unaligned/reward hacked/illegal neuralese)"},"kind":"repost","links":["https://millenniumproblems.bio/","https://t.co/fVICg7ecVm","https://t.co/g4SveVtQVB"],"media":[{"height":964,"id":"2134451417569964033","type":"photo","url":"https://pbs.twimg.com/media/HZ8YQWaWMAEAQHO.jpg","width":827}],"post_id":"2134451429431742482","post_url":"https://x.com/i/status/2134451429431742482","posted_at":"2026-12-20T00:50:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"fahad_s_ali","id":"2112318187551522816","name":"Fahad Ali"},"kind":"original","post_id":"2134401126535770409","post_url":"https://x.com/i/status/2134401126535770409","posted_at":"2026-12-19T21:30:58+00:00"},"quotes":"https://x.com/i/status/2134401126535770409","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -318055,6 +318149,21 @@
 > 被“抓壮丁”拉来应急那座电厂，目前还只是试运行。
 >
 > 这么多年，同样的问题发生了一次又一次，不纠正考核机制，同样的坑还要再踩多少遍？
+
+## [@nabla_theta · 2026-12-20T02:22:48+00:00](<https://x.com/i/status/2134474569117499900>)
+
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> lab employee: oh hey you guys are back early
+>
+> embedded evaluator: model's haunted
+>
+> lab employee: what?
+>
+> embedded evaluator: *loading a pistol and getting back in the datacenter* model's haunted
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@iamai_omni · 2026-12-20T03:16:23+00:00](<https://x.com/i/status/2134488053280604555>)
 
