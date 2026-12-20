@@ -318076,6 +318076,27 @@
 
 **Links** · <https://github.com/the-shop/mitnc> · <https://t.co/bxZdYJksqe>
 
+## [@V_brigade_Eric · 2026-12-20T04:18:29+00:00](<https://x.com/i/status/2134503680397513153>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/66dsg4RcCL"],"media":[{"duration":162.533,"format":"video/mp4","height":1280,"id":"2134503602794479616","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134503602794479616/img/bUSdo433vEhj9Jqz.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134503602794479616/vid/avc1/720x1280/uGIPI8nWerVFY9_m.mp4","width":720}],"post_id":"2134503680397513153","post_url":"https://x.com/i/status/2134503680397513153","posted_at":"2026-12-20T04:18:29+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 发现另一个令人尴尬的数据排名：人均寿命。
+>
+> 从1901年到2026年，我寻思着中共完成《建国大业》以后，人均寿命应该进这个前20榜单了吧？再不济改革开放以后也能挤一挤。结果没想到，到今天为止，都挤不进去唉！
+>
+> 再回想一下前阵子病猪肉流向千家万户餐桌的“短命”报道……了然矣。 https://t.co/66dsg4RcCL
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Links** · <https://t.co/66dsg4RcCL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134503602794479616/img/bUSdo433vEhj9Jqz.jpg>)](<https://video.twimg.com/amplify_video/2134503602794479616/vid/avc1/720x1280/uGIPI8nWerVFY9_m.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134503602794479616/vid/avc1/720x1280/uGIPI8nWerVFY9_m.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134503602794479616/img/bUSdo433vEhj9Jqz.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
