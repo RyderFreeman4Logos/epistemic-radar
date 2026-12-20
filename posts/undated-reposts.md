@@ -179470,7 +179470,7 @@
 
 ## [@robbensinger · 2026-11-07T23:10:23+00:00](<https://x.com/i/status/2119205854474068317>)
 
-<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2119205854474068317","post_url":"https://x.com/i/status/2119205854474068317","posted_at":"2026-11-07T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"reply","post_id":"2119205624177385915","post_url":"https://x.com/i/status/2119205624177385915","posted_at":"2026-11-07T23:09:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Stock_Johnson_1","id":"2064914900611112960","name":"Stock Johnson"},"kind":"reply","post_id":"2119093086865314090","post_url":"https://x.com/i/status/2119093086865314090","posted_at":"2026-11-07T15:42:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BroylesChaz","id":"469957303","name":"Charlie Broyles"},"kind":"reply","post_id":"2119082948246827386","post_url":"https://x.com/i/status/2119082948246827386","posted_at":"2026-11-07T15:02:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"reply","post_id":"2118962110277484555","post_url":"https://x.com/i/status/2118962110277484555","posted_at":"2026-11-07T07:01:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Stock_Johnson_1","id":"2064914900611112960","name":"Stock Johnson"},"kind":"reply","post_id":"2118959860020568452","post_url":"https://x.com/i/status/2118959860020568452","posted_at":"2026-11-07T06:52:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"reply","links":["https://t.co/OPwz3vJBOI","https://x.com/ohabryka/status/2098501424934248749"],"post_id":"2118830372045889960","post_url":"https://x.com/i/status/2118830372045889960","posted_at":"2026-11-06T22:18:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ohabryka","id":"450679540","name":"Oliver Habryka"},"kind":"original","link_card":{"title":"AI 2027","url":"https://t.co/gxidesJMue"},"links":["http://ai-2027.com","http://ai-2040.com","http://ifanyonebuilds.it","https://t.co/CaTNvafRI7","https://t.co/JbZmSbog25","https://t.co/WMmlDESf7g","https://t.co/YkSOj2urg4","https://t.co/gxidesJMue","https://t.co/lJHJp6ErOx","https://t.co/mAsLNdggQj","https://t.co/nkhTQJnjuS","https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/","https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like","https://www.lesswrong.com/posts/KFJ2LFogYqzfGB3uX/how-ai-takeover-might-happen-in-2-years","https://www.lesswrong.com/posts/a5e9arCnbDac9Doig/it-looks-like-you-re-trying-to-take-over-the-world"],"post_id":"2098501424934248749","post_url":"https://x.com/i/status/2098501424934248749","posted_at":"2026-09-11T19:58:22+00:00"},"quotes":"https://x.com/i/status/2098501424934248749","reply_context":"inline","reply_post":{"author":{"handle":"BroylesChaz","id":"469957303","name":"Charlie Broyles"},"kind":"reply","post_id":"2118779072549441833","post_url":"https://x.com/i/status/2118779072549441833","posted_at":"2026-11-06T18:54:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"quote","post_id":"2118462866479263906","post_url":"https://x.com/i/status/2118462866479263906","posted_at":"2026-11-05T21:58:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118447235289817503"},"reply_to":"https://x.com/i/status/2118462866479263906"},"reply_to":"https://x.com/i/status/2118779072549441833"},"reply_to":"https://x.com/i/status/2118830372045889960"},"reply_to":"https://x.com/i/status/2118959860020568452"},"reply_to":"https://x.com/i/status/2118962110277484555"},"reply_to":"https://x.com/i/status/2119082948246827386"},"reply_to":"https://x.com/i/status/2119093086865314090"},"reply_to":"https://x.com/i/status/2119205624177385915","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2119205854474068317","post_url":"https://x.com/i/status/2119205854474068317","posted_at":"2026-11-07T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"reply","post_id":"2119205624177385915","post_url":"https://x.com/i/status/2119205624177385915","posted_at":"2026-11-07T23:09:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Stock_Johnson_1","id":"2064914900611112960","name":"Stock Johnson"},"kind":"reply","post_id":"2119093086865314090","post_url":"https://x.com/i/status/2119093086865314090","posted_at":"2026-11-07T15:42:17+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BroylesChaz","id":"469957303","name":"Charlie Broyles"},"kind":"reply","post_id":"2119082948246827386","post_url":"https://x.com/i/status/2119082948246827386","posted_at":"2026-11-07T15:02:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2118962110277484555"},"reply_to":"https://x.com/i/status/2119082948246827386"},"reply_to":"https://x.com/i/status/2119093086865314090"},"reply_to":"https://x.com/i/status/2119205624177385915","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
 
 <!-- radar-text text -->
 > @Stock_Johnson_1 @BroylesChaz "Make the agent more driven, more relentless, more creative about finding novel solutions" gets you enormous amounts of wealth at every step along the way, until it kills you at some unknown rung of the ladder.
@@ -179503,80 +179503,7 @@
 > @robbensinger @Stock_Johnson_1 Oof. Feels hopeless.
 > I’m naive in all of this, but I also don’t understand what the motivation would be for such an attack.
 
-**Reply to** · <https://x.com/i/status/2118962110277484555>
-
-###### [@robbensinger · 2026-11-07T07:01:50+00:00](<https://x.com/i/status/2118962110277484555>) · Reply context for [@BroylesChaz](<https://x.com/i/status/2119082948246827386>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
-> This isn't a domain where defenders can realistically win against attackers. They can deploy infectious agents that show no symptoms until a molecular timer suddenly releases a fatal toxin (e.g., botulinum). Even if, for some reason, death is delayed a few days, that only gives defenders a few days to identify the pathogen, model it, develop an effective vaccine, and globally distribute and administer the vaccine. Meanwhile, the attacker has months or years to prepare. The attacker can release a hundred pathogens simultaneously, while only needing one to succeed; the defender needs to succeed in every case.
->
-> This isn't a reason to be a fatalist, or give up; but it's a reason to intervene at the level of "prevent the development of superintelligent bioweapons manufacturers", rather than just praying we can win in a fight. Nip the problem in the bud, rather than gambling with our families' lives.
-
-**Reply to** · <https://x.com/i/status/2118959860020568452>
-
-###### [@Stock_Johnson_1 · 2026-11-07T06:52:53+00:00](<https://x.com/i/status/2118959860020568452>) · Reply context for [@robbensinger](<https://x.com/i/status/2118962110277484555>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> @robbensinger @BroylesChaz Right and one "aligned agent" will build the vaccine this is total bs
-
-**Reply to** · <https://x.com/i/status/2118830372045889960>
-
-###### [@robbensinger · 2026-11-06T22:18:21+00:00](<https://x.com/i/status/2118830372045889960>) · Reply context for [@Stock_Johnson_1](<https://x.com/i/status/2118959860020568452>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> @BroylesChaz Here are some scenarios: https://t.co/OPwz3vJBOI.
->
-> The simplest to consider is just that we build misaligned smarter-than-human AI, it engineers a highly contagious and lethal biological agent, and it releases the agent.
-
-**Reply to** · <https://x.com/i/status/2118779072549441833>
-
-**Quote** · <https://x.com/i/status/2098501424934248749>
-
-**Links** · <https://t.co/OPwz3vJBOI> · <https://x.com/ohabryka/status/2098501424934248749>
-
-###### [@BroylesChaz · 2026-11-06T18:54:30+00:00](<https://x.com/i/status/2118779072549441833>) · Reply context for [@robbensinger](<https://x.com/i/status/2118830372045889960>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> @robbensinger Can you explain how this development leads to our death?
-
-**Reply to** · <https://x.com/i/status/2118462866479263906>
-
-###### [@robbensinger · 2026-11-05T21:58:01+00:00](<https://x.com/i/status/2118462866479263906>) · Reply context for [@BroylesChaz](<https://x.com/i/status/2118779072549441833>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> There's an increasingly strong chance that we all die in the next few years if the government doesn't act.
->
-> I would still guess that it's not too late. I am less and less confident that this will still be true six months from now.
-
-**Quote** · <https://x.com/i/status/2118447235289817503> · archived separately
-
-###### [@ohabryka · 2026-09-11T19:58:22+00:00](<https://x.com/i/status/2098501424934248749>) · Quoted by [@robbensinger](<https://x.com/i/status/2118830372045889960>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.text -->
-> After Jacob Coxon's resignation and extinction warnings, a lot of people are asking 'how could AI possibly kill everyone?' and claiming AI safety researchers have no realistic answer.
->
-> This is false! Here are the 5 best scenarios I know of:
->
-> AI 2027: https://t.co/CaTNvafRI7 (I strongly recommend this one for being realistic, engaging, and if you dig into the appendices, highly detailed)
->
-> Paul Christiano's scenario (Former Head of Safety @ AISI, 2019): https://t.co/nkhTQJnjuS
->
-> Gwern Branwen's scenario (widely known independent AI researcher, 2022): https://t.co/WMmlDESf7g
->
-> Holden Karnofsky's high-level explanation (RSP Lead @ Anthropic, 2022): https://t.co/mAsLNdggQj
->
-> Joshua Clymer's scenario (ex-OpenAI, 2025): https://t.co/lJHJp6ErOx
->
-> (There's also the Sable story from https://t.co/JbZmSbog25, though you'll have to buy the book to read that one.)
->
-> Writing concrete, specific risk scenarios with enormous amounts of detail has been a major research project of many of the most prominent voices in the field! (With the current leaders in effort being https://t.co/YkSOj2urg4 and https://t.co/CaTNvafRI7)
-
-**AI 2027**
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.quote_post.link_card.description -->
-> A research-backed AI scenario forecast.
-
-**Links** · <http://ai-2027.com> · <http://ai-2040.com> · <http://ifanyonebuilds.it> · <https://t.co/CaTNvafRI7> · <https://t.co/JbZmSbog25> · <https://t.co/WMmlDESf7g> · <https://t.co/YkSOj2urg4> · <https://t.co/gxidesJMue> · <https://t.co/lJHJp6ErOx> · <https://t.co/mAsLNdggQj> · <https://t.co/nkhTQJnjuS> · <https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/> · <https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like> · <https://www.lesswrong.com/posts/KFJ2LFogYqzfGB3uX/how-ai-takeover-might-happen-in-2-years> · <https://www.lesswrong.com/posts/a5e9arCnbDac9Doig/it-looks-like-you-re-trying-to-take-over-the-world>
+**Reply to** · <https://x.com/i/status/2118962110277484555> · shown elsewhere
 
 ## [@BethMayBarnes · 2026-11-07T23:15:58+00:00](<https://x.com/i/status/2119207262053126477>)
 
@@ -313814,6 +313741,35 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ2LmZPaUAAGlZs?format=jpg&amp;name=orig>)
+
+## [@moritzthuening · 2026-12-18T20:21:23+00:00](<https://x.com/i/status/2134021227698143353>)
+
+<!-- radar-post {"author":{"handle":"moritzthuening","id":"793798022","name":"Moritz Thüning"},"kind":"repost","media":[{"duration":30,"format":"video/mp4","height":2160,"id":"2134018906238922753","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134018906238922753/img/1f1w6M2lYXyVqAmx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134018906238922753/vid/avc1/3840x2160/0u_8ppe98_lEvdTT.mp4","width":3840}],"post_id":"2134021227698143353","post_url":"https://x.com/i/status/2134021227698143353","posted_at":"2026-12-18T20:21:23+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+
+<!-- radar-text text -->
+> I'm excited to release TT-Fluid, fluid dynamics on @tenstorrent.
+>
+> A $10k Tenstorrent  QuietBox 2 can now run 4x more OpenFOAM simulations per hour than a $26k 192-core CPU server.
+>
+> TT-Fluid is fully open source and runs the entire simulation on Tenstorrent silicon. Point it at your existing OpenFOAM case and open the results in ParaView. Steady and transient flow, turbulence, free-surface water, compressible flow and heat transfer.
+>
+> The 4x is measured on the 8.66M-cell motorbike benchmark against stock OpenFOAM on a dual AMD EPYC 9654 server, with matching drag and the mesh prepared once and cached.
+>
+> Built for agents. Every command speaks JSON, and it ships with an agent skill.
+>
+> This is an early release. I'd love to work with anyone to run it on real cases and push it further.
+>
+> Huge thanks to the OpenFOAM community, and to Roberto Da Vià (ENEA) and Raffaele Ponzini (CINECA) for the motorbike benchmark.
+>
+> Music: 'Undertow' by Scott Buckley, CC BY 4.0.
+
+**Reposted by** @tenstorrent · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134018906238922753/img/1f1w6M2lYXyVqAmx.jpg>)](<https://video.twimg.com/amplify_video/2134018906238922753/vid/avc1/3840x2160/0u_8ppe98_lEvdTT.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134018906238922753/vid/avc1/3840x2160/0u_8ppe98_lEvdTT.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134018906238922753/img/1f1w6M2lYXyVqAmx.jpg>)
 
 ## [@dummerspast39 · 2026-12-18T20:23:26+00:00](<https://x.com/i/status/2134021743765508577>)
 
