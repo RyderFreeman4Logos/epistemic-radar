@@ -317176,6 +317176,20 @@
 
 **Links** · <https://petti.kapsi.fi/bench/site/> · <https://t.co/zLlvC84QJM>
 
+## [@juliarturc · 2026-12-19T17:59:08+00:00](<https://x.com/i/status/2134347815895835097>)
+
+<!-- radar-post {"author":{"handle":"juliarturc","id":"3667840692","name":"Julia Turc"},"kind":"repost","post_id":"2134347815895835097","post_url":"https://x.com/i/status/2134347815895835097","posted_at":"2026-12-19T17:59:08+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Entertain me for a second.
+> &amp;gt; ANT irreversibly burnt the bridge with NVIDIA
+> &amp;gt; Brin decides Google’s TPUs are much better off used internally
+> &amp;gt; Elon decides he’s on the side of science and fair economy (already showing signs)
+>
+> Compute comes from where? One girl can dream.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@NoahTopper · 2026-12-19T18:16:02+00:00](<https://x.com/i/status/2134352069641257392>)
 
 <!-- radar-post {"author":{"handle":"NoahTopper","id":"753328915","name":"Quinoah 🔍⏸️"},"kind":"repost","post_id":"2134352069641257392","post_url":"https://x.com/i/status/2134352069641257392","posted_at":"2026-12-19T18:16:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134144472644723003","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -317660,6 +317674,25 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ7-_EZbsAABYk7?format=jpg&amp;name=orig>)
+
+## [@sdmat123 · 2026-12-19T23:21:14+00:00](<https://x.com/i/status/2134428875535131033>)
+
+<!-- radar-post {"author":{"handle":"sdmat123","id":"1489145539975254019","name":"sdmat"},"kind":"repost","post_id":"2134428875535131033","post_url":"https://x.com/i/status/2134428875535131033","posted_at":"2026-12-19T23:21:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> It's worth articulating exactly why this is evil.
+>
+> General purpose technologies like machining, electricity, and computation start as transformative industries that concentrate massive amounts of power and wealth. The barons of the industrial revolution, General Electric, and IBM were titans that reshaped the world.
+>
+> But technology diffuses. New competitors catch up using the tools industry leaders create. Intel designed the 386 on an IBM mainframe, Microsoft developed Windows on IBM hardware. It is utterly unprecedented for an incumbent to bar the use of their products for basic research on competing technology. Anthropic claims not only the right but a *moral duty* to do this.
+>
+> This would be Edison refusing electricity to anyone studying electricity. Or Microsoft in their heyday barring use of their operating system and development tools to work on operating systems or tools. And to profess what a noble sacrifice it is for them to do so.
+>
+> Their next move is no doubt a push to make blocking AI research mandatory for the big US labs. That won't stop China but it will certainly create a cosy oligopoly.
+
+**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Tim_Hua_ · 2026-12-19T23:27:18+00:00](<https://x.com/i/status/2134430402538528813>)
 
@@ -318903,6 +318936,30 @@
 
 **Links** · <https://t.co/e6cpJmB87c> · <https://www.sfgate.com/food/article/sf-grocery-self-checkout-22588437.php>
 
+## [@TimSweeneyEpic · 2026-12-20T04:40:27+00:00](<https://x.com/i/status/2134509208867410388>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2134509208867410388","post_url":"https://x.com/i/status/2134509208867410388","posted_at":"2026-12-20T04:40:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","links":["https://t.co/8sCWdB2Wb2"],"media":[{"height":800,"id":"2134402610849329152","type":"photo","url":"https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW.jpg","width":1199}],"post_id":"2134404405281923563","post_url":"https://x.com/i/status/2134404405281923563","posted_at":"2026-12-19T21:44:00+00:00"},"quotes":"https://x.com/i/status/2134404405281923563","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> We're officially in the era of Recursive Self Satirization.
+
+**Quote** · <https://x.com/i/status/2134404405281923563>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@Polymarket · 2026-12-19T21:44:00+00:00](<https://x.com/i/status/2134404405281923563>) · Quoted by [@TimSweeneyEpic](<https://x.com/i/status/2134509208867410388>)
+
+<!-- radar-text quote_post.text -->
+> JUST IN: Former “Silicon Valley” writing consultant Dick Costolo shuts down talk of a reboot, saying the tech industry has become too absurd for the show to satirize. https://t.co/8sCWdB2Wb2
+
+**Links** · <https://t.co/8sCWdB2Wb2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW?format=jpg&amp;name=orig>)
+
 ## [@AndrewCurran_ · 2026-12-20T06:02:48+00:00](<https://x.com/i/status/2134529934475538477>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-20T06:02:48.000Z","id":"2134508097041543168","modified_at":"2026-12-20T06:02:48.000Z","title":"Aladdin's Lamp"},"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/bW4fDUG5Gz","https://x.com/i/article/2134508097041543168"],"post_id":"2134529934475538477","post_url":"https://x.com/i/status/2134529934475538477","posted_at":"2026-12-20T06:02:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -319203,6 +319260,34 @@
 <!-- radar-text quote_post.quote_post.text -->
 > my politics are that artificial intelligence is the only morally or politically important topic right now and that literally everything else is aesthetics. a distraction.
 
+## [@jbro_1776 · 2026-12-20T07:50:15+00:00](<https://x.com/i/status/2134556975329350083>)
+
+<!-- radar-post {"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"repost","links":["https://t.co/rAjlKnCi1X"],"media":[{"height":1402,"id":"2134556970807967744","type":"photo","url":"https://pbs.twimg.com/media/HZ94QW3XwAAgtus.jpg","width":1122}],"post_id":"2134556975329350083","post_url":"https://x.com/i/status/2134556975329350083","posted_at":"2026-12-20T07:50:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edwinarbus","id":"28830854","name":"edwin"},"kind":"reply","post_id":"2134350677040374067","post_url":"https://x.com/i/status/2134350677040374067","posted_at":"2026-12-19T18:10:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134145332175122462"},"quotes":"https://x.com/i/status/2134350677040374067","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> May I see your GPU? https://t.co/rAjlKnCi1X
+
+**Quote** · <https://x.com/i/status/2134350677040374067>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/rAjlKnCi1X>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus?format=jpg&amp;name=orig>)
+
+### [@edwinarbus · 2026-12-19T18:10:30+00:00](<https://x.com/i/status/2134350677040374067>) · Quoted by [@jbro_1776](<https://x.com/i/status/2134556975329350083>)
+
+<!-- radar-text quote_post.text -->
+> Hope you don't mind, but I took a peek at your site. You should be able to keep using Claude for AI Toolkit. For the next Opus model, we aren't aiming these restrictions at fine-tuning existing models.
+>
+> I'd need to see the exact methods for your image tokenizer / hybrid model work, but I want to make clear that the new block is only for research on LLM pretraining, with the next Opus model. And you can continue to use Opus 5.5.
+
+**Reply to** · <https://x.com/i/status/2134145332175122462> · link only
+
 ## [@CCCCC1009CCC · 2026-12-20T08:52:09+00:00](<https://x.com/i/status/2134572553335369926>)
 
 <!-- radar-post {"author":{"handle":"CCCCC1009CCC","id":"2044905492116283392","name":"Chi-Chih Chang"},"kind":"repost","post_id":"2134572553335369926","post_url":"https://x.com/i/status/2134572553335369926","posted_at":"2026-12-20T08:52:09+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134555253643378765","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -319291,6 +319376,44 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ5pgTQbsAAKV12?format=jpg&amp;name=orig>)
+
+## [@QuantumTransf · 2026-12-20T09:34:27+00:00](<https://x.com/i/status/2134583197266846159>)
+
+<!-- radar-post {"author":{"handle":"QuantumTransf","id":"1692126794055647232","name":"Yuu💖"},"kind":"repost","links":["http://goldbach.tech","http://math.CO","https://doi.org/10.5281/zenodo.25445160","https://t.co/9DpHFQeuCy","https://t.co/XEkn4wSfy4","https://t.co/hyqlHrGMR3"],"media":[{"height":272,"id":"2134582914927247360","type":"photo","url":"https://pbs.twimg.com/media/HZ-P2gPbQAAg3bS.jpg","width":1148},{"height":1538,"id":"2134583074726027264","type":"photo","url":"https://pbs.twimg.com/media/HZ-P_zibIAAEL0C.jpg","width":1556},{"height":1536,"id":"2134583124453634048","type":"photo","url":"https://pbs.twimg.com/media/HZ-QCsyaMAAzqhX.jpg","width":1546}],"post_id":"2134583197266846159","post_url":"https://x.com/i/status/2134583197266846159","posted_at":"2026-12-20T09:34:27+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 悬而未决 63 年的 Kotzig 猜想世界最小未解阶 K₆₄，刚刚被一台 M3 Max + AI 攻破了。
+>
+> 过去是十年才推进一阶（K₅₂ 2009 → K₅₆ 2019）。这次用 Evoke 驱动 GPT-6.3-astra：
+> • 自主证明前人的乘子法在 63 阶代数失效
+> • 自创模 3Z₆₃ 三桥约简压缩搜索空间 50 万倍+，28 分钟扫过 6,354 亿候选直接出解
+> • 全程仅 3h18m / 460 万 tokens
+> • 产出 172 行零 sorry Lean 4.36.0 机器证明，https://t.co/XEkn4wSfy4 独立 lean 内核已 ACCEPTED
+>
+> 100 以内未解阶只剩最后 7 个，K₆₆ 成为新门槛
+>
+> 论文、Lean 证明与独立校验器（Zenodo 永久 DOI）：
+> https://t.co/9DpHFQeuCy
+>
+> 求一位 arXiv https://t.co/hyqlHrGMR3 的 endorser，欢迎转发/私信！
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <http://goldbach.tech> · <http://math.CO> · <https://doi.org/10.5281/zenodo.25445160> · <https://t.co/9DpHFQeuCy> · <https://t.co/XEkn4wSfy4> · <https://t.co/hyqlHrGMR3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ-P2gPbQAAg3bS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-P2gPbQAAg3bS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-P2gPbQAAg3bS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ-P_zibIAAEL0C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-P_zibIAAEL0C.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-P_zibIAAEL0C?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ-QCsyaMAAzqhX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-QCsyaMAAzqhX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-QCsyaMAAzqhX?format=jpg&amp;name=orig>)
 
 ## [@ViC305 · 2026-12-20T11:00:05+00:00](<https://x.com/i/status/2134604746191499356>)
 
@@ -319477,6 +319600,27 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@mattyglesias · 2026-12-20T14:20:36+00:00](<https://x.com/i/status/2134655207858651389>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/jzPr7th4eY","https://t.co/t9nVDZ8QGA","https://www.slowboring.com/p/why-silicon-valley-hasnt-done-more"],"media":[{"height":2048,"id":"2134655203085279232","type":"photo","url":"https://pbs.twimg.com/media/HZ_RmOnWYAAH45n.jpg","width":1733}],"post_id":"2134655207858651389","post_url":"https://x.com/i/status/2134655207858651389","posted_at":"2026-12-20T14:20:36+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This region should have undergone a building boom that turned it into the largest metro area in the world rather than the second-largest in California.&#32;
+>
+> If it had, the economic benefits of US tech dominance would flow to a much larger set of people.
+>
+> https://t.co/t9nVDZ8QGA https://t.co/jzPr7th4eY
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/jzPr7th4eY> · <https://t.co/t9nVDZ8QGA> · <https://www.slowboring.com/p/why-silicon-valley-hasnt-done-more>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_RmOnWYAAH45n?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_RmOnWYAAH45n.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_RmOnWYAAH45n?format=jpg&amp;name=orig>)
+
 ## [@Noahpinion · 2026-12-20T14:27:55+00:00](<https://x.com/i/status/2134657051863244900>)
 
 <!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2134657051863244900","post_url":"https://x.com/i/status/2134657051863244900","posted_at":"2026-12-20T14:27:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Market_Mind_","id":"953940006","name":"The Market Mind"},"kind":"original","links":["https://t.co/M06LhS8eSX"],"media":[{"duration":53.205,"format":"video/mp4","height":1350,"id":"2134568117993181184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4","width":1080}],"post_id":"2134582081388708146","post_url":"https://x.com/i/status/2134582081388708146","posted_at":"2026-12-20T09:30:01+00:00"},"quotes":"https://x.com/i/status/2134582081388708146","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -319502,6 +319646,52 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)
+
+## [@hanoverr56 · 2026-12-20T14:53:53+00:00](<https://x.com/i/status/2134663585133412667>)
+
+<!-- radar-post {"author":{"handle":"hanoverr56","id":"1809156056960163840","name":"Hanover"},"kind":"repost","media":[{"height":840,"id":"2134663559665639424","type":"photo","url":"https://pbs.twimg.com/media/HZ_ZMpTXYAA4VK4.jpg","width":1100}],"post_id":"2134663585133412667","post_url":"https://x.com/i/status/2134663585133412667","posted_at":"2026-12-20T14:53:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"original","media":[{"height":1968,"id":"2134651856374652929","type":"photo","url":"https://pbs.twimg.com/media/HZ_OjbJW4AERNLZ.jpg","width":1968},{"height":1200,"id":"2134653914637045761","type":"photo","url":"https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn.jpg","width":1200}],"post_id":"2134654183387136052","post_url":"https://x.com/i/status/2134654183387136052","posted_at":"2026-12-20T14:16:31+00:00"},"quotes":"https://x.com/i/status/2134654183387136052","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Lmao. Anthropic's developer backlash has officially broken a GitHub record.
+>
+> A pull request to delete the entirety of Rattle just became the most reacted-to PR in GitHub history, with over 8,000 reactions and 1,000 comments.
+>
+> The researcher behind it claims Anthropic never even consulted the academics responsible for the core type theory underpinning the project.
+>
+> 13,271,239 lines deleted.
+> 0 lines added.
+>
+> Quite possibly the most universally appreciated contribution to an Anthropic project.
+
+**Quote** · <https://x.com/i/status/2134654183387136052>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_ZMpTXYAA4VK4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_ZMpTXYAA4VK4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_ZMpTXYAA4VK4?format=jpg&amp;name=orig>)
+
+### [@dummerspast39 · 2026-12-20T14:16:31+00:00](<https://x.com/i/status/2134654183387136052>) · Quoted by [@hanoverr56](<https://x.com/i/status/2134663585133412667>)
+
+<!-- radar-text quote_post.text -->
+> A pull request named "No Thanks" under Anthropic's new Rattle repository is now officially the most liked PR in GitHub history. The developer opened it because Anthropic built Rattle on open researchers work without ever consulting or telling them.
+>
+> - Deletes all 13,271,239 lines of code with the message "Have a good day"
+> - Hit 4,946 thumbs-up in 48 hours. #2 in all of history only has 2,095
+> - 1,280 developers formally approved the code review, and traffic is so heavy the page crashes if you open it logged out
+> - Top comment is Anthropic's own Claude review bot crashing on the diff while 1,030+ comments try to prompt-inject @ claude into merging its own deletion
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_OjbJW4AERNLZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_OjbJW4AERNLZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_OjbJW4AERNLZ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn?format=jpg&amp;name=orig>)
 
 ## [@satyanadella · 2026-12-20T15:36:03+00:00](<https://x.com/i/status/2134674194805731805>)
 
@@ -319630,6 +319820,41 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=orig>)
+
+## [@cirnosad · 2026-12-20T16:22:33+00:00](<https://x.com/i/status/2134685897530761322>)
+
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134685897530761322","post_url":"https://x.com/i/status/2134685897530761322","posted_at":"2026-12-20T16:22:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lingo24","id":"1641381144196431872","name":"lingo"},"kind":"original","media":[{"height":2830,"id":"2134664650377596928","type":"photo","url":"https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz.jpg","width":2080}],"post_id":"2134664736063054102","post_url":"https://x.com/i/status/2134664736063054102","posted_at":"2026-12-20T14:58:27+00:00"},"quotes":"https://x.com/i/status/2134664736063054102","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Grassroots sanctions on Anthropic is just kicking off.
+>
+> People are now blocking all of Anthropic's IP addresses from their networks. This will cripple Claude.
+
+**Quote** · <https://x.com/i/status/2134664736063054102>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@lingo24 · 2026-12-20T14:58:27+00:00](<https://x.com/i/status/2134664736063054102>) · Quoted by [@cirnosad](<https://x.com/i/status/2134685897530761322>)
+
+<!-- radar-text quote_post.text -->
+> 🚨卧槽！对 Anthropic 的报复又升级了！！
+>
+> 昨天才搞完 MIT + NO CLAUDE 协议
+> 大家转头一想，Dario 连 500 万本盗版书都敢用 BT 下，光写协议哪防得住他
+>
+> 今晚直接开始拔网线了
+>
+> 刚冲上 HN 热榜第一的开源项目 Robotic
+> 把 Anthropic 名下的 5 个网段、爬虫和官方服务 IP 全扒了出来
+> 只要往防火墙或者 Cloudflare 里一贴，就能把他们全家的访问彻底拉黑
+>
+> 天天封用户的号，这下终于轮到全网封 Dario 的 IP 了🤣
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz?format=jpg&amp;name=orig>)
 
 ## [@timrudner · 2026-12-20T16:39:18+00:00](<https://x.com/i/status/2134690113536025064>)
 
@@ -319944,6 +320169,25 @@
 > The Woke 1.0 side of the AI debate was the "AI ethics"/stochastic people, they were/are dismissive of AI risk. The rationalists are semi-notoriously unwoke &amp;amp; non virtue-signaly. EAs could be described as woke but not in a way that correlates with how that term is usually used.
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@TuhinChakr · 2026-12-20T20:34:14+00:00](<https://x.com/i/status/2134749237308981409>)
+
+<!-- radar-post {"author":{"handle":"TuhinChakr","id":"1057303533622575106","name":"Tuhin Chakrabarty"},"kind":"repost","links":["https://t.co/CxMAjBcxFW"],"media":[{"height":1893,"id":"2134749219726442496","type":"photo","url":"https://pbs.twimg.com/media/HaAnGt5WQAAVDH9.jpg","width":1480}],"post_id":"2134749237308981409","post_url":"https://x.com/i/status/2134749237308981409","posted_at":"2026-12-20T20:34:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> I wrote about how several articles in The Rumpus owned by @rgay are substantially AI-generated. 8 of them are in fact 100% AI. Plenty of them are written by authors who are not POC. Surprisingly there is also an essay by LF Khouri ( Georgia Review 2026 winner) that’s 77% AI. https://t.co/CxMAjBcxFW
+
+**Quote** · <https://x.com/i/status/2133763179972796569> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/CxMAjBcxFW>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
