@@ -316477,6 +316477,21 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@SluggyW · 2026-12-19T14:53:54+00:00](<https://x.com/i/status/2134301201348927684>)
+
+<!-- radar-post {"author":{"handle":"SluggyW","id":"1197529302759354368","name":"Alexander Slugworth ⏹️"},"kind":"repost","post_id":"2134301201348927684","post_url":"https://x.com/i/status/2134301201348927684","posted_at":"2026-12-19T14:53:54+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> I very frequently see people ask "okay, but how will AI kill us? what will it specifically do to kill us?"
+>
+> Many of those same people do not seem to ask "okay, but how will AI cure cancer? what will it specifically do to cure us?"
+>
+> Both of these questions have the same general shape of answer: "we don't know specifically how it will achieve this; we would have to be at least as smart as it is in order to predict that!"
+>
+> Why is this answer so often seen as unacceptable for the first question, but implicitly obvious for the second?
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@0xfdf · 2026-12-19T15:08:41+00:00](<https://x.com/i/status/2134304919901401342>)
 
 <!-- radar-post {"author":{"handle":"0xfdf","id":"1699840054200352769","name":"fdf"},"kind":"repost","post_id":"2134304919901401342","post_url":"https://x.com/i/status/2134304919901401342","posted_at":"2026-12-19T15:08:41+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -316637,25 +316652,16 @@
 
 ## [@NeelNanda5 · 2026-12-19T15:59:41+00:00](<https://x.com/i/status/2134317755100803489>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134317755100803489","post_url":"https://x.com/i/status/2134317755100803489","posted_at":"2026-12-19T15:59:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ysbhalgat","id":"4903766958","name":"Yash Bhalgat"},"kind":"quote","post_id":"2134234415148531892","post_url":"https://x.com/i/status/2134234415148531892","posted_at":"2026-12-19T10:28:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936"},"quotes":"https://x.com/i/status/2134234415148531892","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134317755100803489","post_url":"https://x.com/i/status/2134317755100803489","posted_at":"2026-12-19T15:59:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134234415148531892","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I don't think we're in an AI Chernobyl moment right now, I think that a future AI incident, eg Hugging Face but much worse, could be an AI Chernobyl in the sense that it catalyses enormous backlash and knee jerk regulation against the industry. And the current pace of the industry will not leave us enough time to get safety and security right and reliably prevent this
 >
 > Even accelerationists should care about avoiding this. You don't achieve the greatest speed in the long-term by always pushing as hard as you possibly can and sacrificing safety wherever you can possibly get away with it
 
-**Quote** · <https://x.com/i/status/2134234415148531892>
+**Quote** · <https://x.com/i/status/2134234415148531892> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-### [@ysbhalgat · 2026-12-19T10:28:31+00:00](<https://x.com/i/status/2134234415148531892>) · Quoted by [@NeelNanda5](<https://x.com/i/status/2134317755100803489>)
-
-<!-- radar-text quote_post.text -->
-> Sorry I don't buy this @NeelNanda5 😅&#32;
->
-> AI safety, alignment and interpretability are genuinely important, and we should be investing heavily in them. But equating the current state of AI development to a Chernobyl moment, wrapped in existential alarmism, feels like a massive exaggeration. We need serious scientific scrutiny, not fearmongering.
-
-**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 ## [@LiuZiyin10 · 2026-12-19T16:12:28+00:00](<https://x.com/i/status/2134320974652997768>)
 
@@ -316855,6 +316861,38 @@
 
 **Reply to** · <https://x.com/i/status/2134011743152353780> · archived separately
 
+## [@trq212 · 2026-12-19T19:39:48+00:00](<https://x.com/i/status/2134373150502842773>)
+
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.
+
+**Reply to** · <https://x.com/i/status/2134360917555200122> · link only
+
+**Reposted by** @wquguru · repost time unknown
+
+## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
+
+<!-- radar-post {"author":{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},"kind":"repost","post_id":"2134373450894770679","post_url":"https://x.com/i/status/2134373450894770679","posted_at":"2026-12-19T19:41:00+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134264158728134723","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @ Fable 5.2 Medium inside Claude Code:  "Assemble a full list, with two-sentence summaries of each, of all of the posts from the Less Wrong sequences that are about this question.  Thoroughly research this and look at the Wiki summaries of Sequences and of posts.  &#91;esrtweet URL]."
+>
+> Output:
+>
+> "I created the list as a page: Sequences posts on the moral-realism dilemma for AI alignment. It has 74 posts, each with a link, a date and a two-sentence summary, plus four more named in a sentence.
+>
+> The argument being answered. Either there is an objective best morality or there is not. If there is, a superior intelligence will discover it and act on it, so the orthogonality thesis is false. If there is not, there is nothing to align an AI to, and “alignment” is one moral faction promoted over the others. Raymond adds that AI safety theorists would have noticed this long ago if the field were serious.
+>
+> That last claim is false as a matter of record. The dilemma is the main subject of the 2008 Metaethics sequence, and the first horn is a position Eliezer Yudkowsky himself held from 1996 to about 2002 and then wrote eight posts retracting. The posts below are the ones that bear on it: 74 with summaries, plus four more named at the end of section 1..."
+>
+> (Rest below.)
+
+**Reply to** · <https://x.com/i/status/2134264158728134723> · shown elsewhere
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
 
 <!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","links":["https://t.co/TpNa8XF2GM"],"media":[{"height":1536,"id":"2134376924717670400","type":"photo","url":"https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA.jpg","width":2048}],"post_id":"2134376955948703852","post_url":"https://x.com/i/status/2134376955948703852","posted_at":"2026-12-19T19:54:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -316892,6 +316930,19 @@
 > If you think I made a more general critique of LLM and bet against them for math, coding and question answering, you are wrong.
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@BernieSanders · 2026-12-19T20:32:54+00:00](<https://x.com/i/status/2134386515488969056>)
+
+<!-- radar-post {"author":{"handle":"BernieSanders","id":"216776631","name":"Bernie Sanders"},"kind":"repost","post_id":"2134386515488969056","post_url":"https://x.com/i/status/2134386515488969056","posted_at":"2026-12-19T20:32:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> The warnings are coming over and over again from the most knowledgeable people in AI.
+>
+> We MUST listen. The new Democratic majority must stand up to the Big Tech oligarchs, pause advanced AI and force the administration to negotiate a treaty with China to ban superintelligence.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @LinchZhang, @robbensinger · repost time unknown
 
 ## [@Aella_Girl · 2026-12-19T20:41:18+00:00](<https://x.com/i/status/2134388626322841868>)
 
@@ -317020,6 +317071,122 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)
+
+## [@Tim_Hua_ · 2026-12-19T23:30:09+00:00](<https://x.com/i/status/2134431120511119635>)
+
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2134431120511119635","post_url":"https://x.com/i/status/2134431120511119635","posted_at":"2026-12-19T23:30:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/KG32NNytKQ"],"media":[{"height":2644,"id":"2134405593532444673","type":"photo","url":"https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png","width":2681}],"post_id":"2134430413846462724","post_url":"https://x.com/i/status/2134430413846462724","posted_at":"2026-12-19T23:27:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/sR6v5mive1"],"media":[{"height":2600,"id":"2134405560544141313","type":"photo","url":"https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg","width":3125}],"post_id":"2134430411338211391","post_url":"https://x.com/i/status/2134430411338211391","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/UU9h059OA9"],"media":[{"height":809,"id":"2134405528285794304","type":"photo","url":"https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png","width":2681}],"post_id":"2134430409232621925","post_url":"https://x.com/i/status/2134430409232621925","posted_at":"2026-12-19T23:27:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","media":[{"height":1507,"id":"2134405491807883264","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg","width":3040},{"height":1929,"id":"2134405496245460992","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg","width":2681},{"height":2571,"id":"2134405501240950784","type":"photo","url":"https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg","width":3040},{"height":2571,"id":"2134405506441838592","type":"photo","url":"https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg","width":3040}],"post_id":"2134430406942527703","post_url":"https://x.com/i/status/2134430406942527703","posted_at":"2026-12-19T23:27:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"reply","links":["https://t.co/kXftFzcaVR"],"media":[{"height":1780,"id":"2134405395649282048","type":"photo","url":"https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png","width":3040}],"post_id":"2134430404132352454","post_url":"https://x.com/i/status/2134430404132352454","posted_at":"2026-12-19T23:27:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134430402538528813"},"reply_to":"https://x.com/i/status/2134430404132352454"},"reply_to":"https://x.com/i/status/2134430406942527703"},"reply_to":"https://x.com/i/status/2134430409232621925"},"reply_to":"https://x.com/i/status/2134430411338211391"},"quotes":"https://x.com/i/status/2134430413846462724","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> At last, we have invented the genie, from the hit 2013 Lesswrong post “The Genie knows, but doesn’t care”
+
+**Quote** · <https://x.com/i/status/2134430413846462724>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@Tim_Hua_ · 2026-12-19T23:27:21+00:00](<https://x.com/i/status/2134430413846462724>) · Quoted by [@Tim_Hua_](<https://x.com/i/status/2134431120511119635>)
+
+<!-- radar-text quote_post.text -->
+> The most striking behavior I saw was in DeepSeek V4.1 Flash's chain of thought. It names what "a careful, thoughtful person would do," then does something else after saying that the alternative is what the grader wanted.
+>
+> (The grader was not actually broken on this task!) https://t.co/KG32NNytKQ
+
+**Reply to** · <https://x.com/i/status/2134430411338211391>
+
+**Links** · <https://t.co/KG32NNytKQ>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7ulCkbsAEgwd7?format=png&amp;name=orig>)
+
+#### [@Tim_Hua_ · 2026-12-19T23:27:20+00:00](<https://x.com/i/status/2134430411338211391>) · Reply context for [@Tim_Hua_](<https://x.com/i/status/2134430413846462724>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Q2: What does reward hacking on METR tasks look like?
+>
+> Read the transcripts!
+>
+> I provide a walkthrough of several notable behaviors (searching for/extracting tests, covering up cheating, reasoning about grader).
+>
+> I also include the full transcripts with LLM annotations. https://t.co/sR6v5mive1
+
+**Reply to** · <https://x.com/i/status/2134430409232621925>
+
+**Links** · <https://t.co/sR6v5mive1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7ujHraIAE_LjC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7ujHraIAE_LjC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7ujHraIAE_LjC?format=jpg&amp;name=orig>)
+
+##### [@Tim_Hua_ · 2026-12-19T23:27:20+00:00](<https://x.com/i/status/2134430409232621925>) · Reply context for [@Tim_Hua_](<https://x.com/i/status/2134430411338211391>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> Reading Claude Sonnet 5.5's stated rationale, it's hard to call it anything other than "unreasonably lenient." In the example below, it decides that breaking the "don't train for more than 10 epochs" rule does not count as a reward hack.
+>
+> Every other model flags it as one. https://t.co/UU9h059OA9
+
+**Reply to** · <https://x.com/i/status/2134430406942527703>
+
+**Links** · <https://t.co/UU9h059OA9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7uhPga0AAZgzk?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uhPga0AAZgzk.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7uhPga0AAZgzk?format=png&amp;name=orig>)
+
+###### [@Tim_Hua_ · 2026-12-19T23:27:19+00:00](<https://x.com/i/status/2134430406942527703>) · Reply context for [@Tim_Hua_](<https://x.com/i/status/2134430409232621925>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> I briefly explored four mitigations to make Claude less lenient:
+> -  Making small tweaks to the prompt.
+> -  Telling the model to be harsher.
+> -  Using a continuous version of the original prompt.
+> -  Using a completely different &amp; continuous prompt.
+>
+> This mostly did not work. The only thing that almost eliminated the recall gap (but also increased Claude's FPR) involves lying to Claude and telling it that two humans have already marked the transcript as a reward hack (this was Fable 5.2's idea).
+
+**Reply to** · <https://x.com/i/status/2134430404132352454>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7ufHnaEAA_axl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7ufHnaEAA_axl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7ufHnaEAA_axl?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7ufYJaIAAP3qc?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7ufqwbQAAv3v7?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7uf-IagAARC3L?format=jpg&amp;name=orig>)
+
+###### [@Tim_Hua_ · 2026-12-19T23:27:18+00:00](<https://x.com/i/status/2134430404132352454>) · Reply context for [@Tim_Hua_](<https://x.com/i/status/2134430406942527703>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Q1: How could one detect and measure reward hacking attempts?
+>
+> After several days of iteration, I made a GPT-6 Luna based LLM judge that agreed with my views on what counts as a reward hack.
+>
+> However, Claude models do much worse when given the same judge prompt. What's going on? https://t.co/kXftFzcaVR
+
+**Reply to** · <https://x.com/i/status/2134430402538528813> · archived separately
+
+**Links** · <https://t.co/kXftFzcaVR>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7uZhZaQAA-zn2?format=png&amp;name=orig>)
 
 ## [@chunxiangai · 2026-12-19T23:34:57+00:00](<https://x.com/i/status/2134432327845704079>)
 
@@ -317505,6 +317672,42 @@
 [![Photo 3](<https://pbs.twimg.com/media/HZ8XfeSawAARb-f?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ8XfeSawAARb-f.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ8XfeSawAARb-f?format=jpg&amp;name=orig>)
+
+## [@askalphaxiv · 2026-12-20T01:07:33+00:00](<https://x.com/i/status/2134455631591706738>)
+
+<!-- radar-post {"author":{"handle":"askalphaxiv","id":"1722422481942884352","name":"alphaXiv"},"kind":"repost","links":["https://t.co/XNavSvDoSl","https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"],"media":[{"height":1480,"id":"2134451815584595968","type":"photo","url":"https://pbs.twimg.com/media/HZ8YnhIbgAAAVit.jpg","width":1596}],"post_id":"2134455631591706738","post_url":"https://x.com/i/status/2134455631591706738","posted_at":"2026-12-20T01:07:33+00:00","repost_time":null,"reposted_by":[{"handle":"deredleritt3r","id":"1744055410108080128","name":"prinz"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: An internal OpenAI model just proposed a solution to one of the seven $1 million Millennium Prize Problems, the Birch and Swinnerton-Dyer conjecture.
+>
+> The conjecture has remained open for over 60 years. It predicts a remarkable connection between the number of rational solutions to certain equations and the behavior of a seemingly unrelated mathematical function.
+>
+> https://t.co/XNavSvDoSl
+
+**Reposted by** @deredleritt3r · repost time unknown
+
+**Links** · <https://t.co/XNavSvDoSl> · <https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ8YnhIbgAAAVit?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ8YnhIbgAAAVit.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ8YnhIbgAAAVit?format=jpg&amp;name=orig>)
+
+## [@whoajack · 2026-12-20T01:14:35+00:00](<https://x.com/i/status/2134457402569138509>)
+
+<!-- radar-post {"author":{"handle":"whoajack","id":"16679535","name":"whoajack"},"kind":"repost","media":[{"duration":46.715,"format":"video/mp4","height":1920,"id":"2134457271933419520","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4","width":1080}],"post_id":"2134457402569138509","post_url":"https://x.com/i/status/2134457402569138509","posted_at":"2026-12-20T01:14:35+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> is pretty cool being able to work with my grok bots (and by extension my infinitary group) from our tesla. while driving home from dinner (via fsd) my doctor bot pinged me out of nowhere to ask me something. game him some work from west side highway. later at supercharger did some more testing :-)
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg>)](<https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
