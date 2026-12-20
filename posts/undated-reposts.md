@@ -316977,10 +316977,12 @@
 
 ## [@ramez · 2026-12-19T23:00:25+00:00](<https://x.com/i/status/2134423635427479789>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&utm_campaign=post&utm_medium=web","https://t.co/CqyVAEPh7A","https://t.co/n7iQolsexW"],"media":[{"height":1317,"id":"2134423630230777856","type":"photo","url":"https://pbs.twimg.com/media/HZ7\u002d\u002d6ga8AAbukd.jpg","width":1440},{"height":1298,"id":"2134423632885821440","type":"photo","url":"https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg","width":1439}],"post_id":"2134423635427479789","post_url":"https://x.com/i/status/2134423635427479789","posted_at":"2026-12-19T23:00:25+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&utm_campaign=post&utm_medium=web","https://t.co/CqyVAEPh7A","https://t.co/n7iQolsexW"],"media":[{"height":1317,"id":"2134423630230777856","type":"photo","url":"https://pbs.twimg.com/media/HZ7\u002d\u002d6ga8AAbukd.jpg","width":1440},{"height":1298,"id":"2134423632885821440","type":"photo","url":"https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg","width":1439}],"post_id":"2134423635427479789","post_url":"https://x.com/i/status/2134423635427479789","posted_at":"2026-12-19T23:00:25+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134261837650674088","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > @ProfNoahGian From something I'm working on, inspired by this @joshua_saxe post. https://t.co/n7iQolsexW https://t.co/CqyVAEPh7A
+
+**Reply to** · <https://x.com/i/status/2134261837650674088> · shown elsewhere
 
 **Reposted by** @joshua_saxe · repost time unknown
 
