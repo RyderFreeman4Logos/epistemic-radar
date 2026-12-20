@@ -320186,7 +320186,7 @@
 
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
-<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
 
 <!-- radar-text text -->
 > All I want for Christmas is for AI labs to pace for a day.
@@ -320199,7 +320199,7 @@
 >
 > I'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency.
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @DKokotajlo, @hilbertspaess · repost time unknown
 
 **A break from the AI race on Christmas Day**
 
