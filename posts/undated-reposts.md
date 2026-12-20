@@ -316660,6 +316660,442 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)
 
+## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2134430240763969536","links":["https://amti.csis.org/","https://carnegieendowment.org/","https://chinapower.csis.org/","https://chinapower.csis.org/category/economics/","https://chinapower.csis.org/military/","https://chinapower.csis.org/survey-experts-us-china-relations-2026/","https://committees.parliament.uk/work/9660/","https://commonslibrary.parliament.uk/","https://commonslibrary.parliament.uk/research-briefings/cbp-9254/","https://core.ac.uk/","https://crsreports.congress.gov/","https://crsreports.congress.gov/product/pdf/IF/IF10119","https://crsreports.congress.gov/product/pdf/IF/IF10275","https://crsreports.congress.gov/product/pdf/IF/IF10607","https://crsreports.congress.gov/product/pdf/IF/IF11284","https://crsreports.congress.gov/product/pdf/IF/IF11667","https://crsreports.congress.gov/product/pdf/IF/IF11719","https://crsreports.congress.gov/product/pdf/IF/IF11737","https://crsreports.congress.gov/product/pdf/IF/IF12481","https://crsreports.congress.gov/product/pdf/R/R49319","https://data.worldbank.org/","https://doaj.org/","https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html","https://epthinktank.eu/","https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/","https://guides.library.harvard.edu/c.php?g=310680","https://hansard.parliament.uk/","https://ideas.repec.org/","https://jamestown.org/","https://journals.openedition.org/chinaperspectives/","https://journals.sagepub.com/home/cca","https://lordslibrary.parliament.uk/","https://lordslibrary.parliament.uk/uk-china-relations/","https://merics.org/","https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations","https://merics.org/en/industrial-policy-and-technology","https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical","https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf","https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf","https://openknowledge.worldbank.org/","https://scholar.google.com/","https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf","https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf","https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf","https://unctad.org/","https://unpaywall.org/","https://www.adb.org/","https://www.brookings.edu/","https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf","https://www.cecc.gov/","https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad","https://www.chathamhouse.org/","https://www.csis.org/programs/china-power-project/analysis","https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf","https://www.europarl.europa.eu/thinktank","https://www.imf.org/en/countries/CHN","https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china","https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions","https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation","https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028","https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation","https://www.iss.europa.eu/","https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf","https://www.lowyinstitute.org/","https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c","https://www.prcleader.org/","https://www.rand.org/","https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html","https://www.rand.org/pubs/research_reports/RRA3739-1.html","https://www.rand.org/pubs/research_reports/RRA4012-1.html","https://www.rand.org/pubs/research_reports/RRA4104-2.html","https://www.rand.org/pubs/research_reports/RRA4254-2.html","https://www.rand.org/pubs/research_reports/RRA5044-1.html","https://www.ssrn.com/","https://www.uscc.gov/","https://www.uscc.gov/annual-report/2026-annual-report-congress","https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review","https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review","https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf","https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf","https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026","https://www.worldbank.org/china","https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update","https://www.wto.org/"],"modified_at":"1970-01-01T00:00:00.000Z","title":"美国国会议员读的中国报告，你也能读到：免费获取高质量国际研究报告的10个渠道 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/8Wku4Ju3jb","https://x.com/i/article/2134430240763969536"],"post_id":"2134439012530094268","post_url":"https://x.com/i/status/2134439012530094268","posted_at":"2026-12-20T00:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/8Wku4Ju3jb
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/8Wku4Ju3jb> · <https://x.com/i/article/2134430240763969536>
+
+**Article** · 美国国会议员读的中国报告，你也能读到：免费获取高质量国际研究报告的10个渠道
+
+<!-- radar-text article.preview_text -->
+> 先看这里：谁用得上，怎么用
+> 2026年11月18日，美国国会下属的美中经济与安全审查委员会（USCC）发布年度报告，向国会提出30条对华政策建议。几天之内，各种“深度解读”、“付费内参”在社交平台上刷屏。
+
+<!-- radar-text article.text -->
+> 先看这里：谁用得上，怎么用
+>
+> 2026年11月18日，美国国会下属的美中经济与安全审查委员会（USCC）发布年度报告，向国会提出30条对华政策建议。几天之内，各种“深度解读”、“付费内参”在社交平台上刷屏。
+>
+> 但很少有人提到：这份报告的全文、执行摘要和完整建议清单，都挂在委员会官网上，任何人都能免费下载。
+>
+> 美国国会议员案头的中国简报、英国议员辩论前拿到的背景材料、世界银行每年两期的《中国经济简报》（还有中文版），大部分对公众完全开放。难的不是能不能读到，而是知不知道去哪里找。
+>
+> 这篇文章整理了10个免费渠道，分为议会研究机构、智库、国际组织和开放获取四类。每个渠道都会讲清楚四件事：它是什么，擅长哪些中国议题，怎么用最省时间，以及2026年发布了哪些值得读的涉华报告（附原文链接）。
+>
+> 对谁有用？
+>
+> 内容创作者、新闻从业者、自媒体工作者：写中美、中欧、台海、中国政治、中国经济、中国外交、东亚地缘政治等话题时，有可靠出处可以引用。报告里的数据和图表可以帮你增强说服力（记得注明来源）。
+>
+> AI 用户：如果你需要你的AI写出专业水准很高的文章，这些会是非常关键的学习和参考材料。
+>
+> 学生、研究者：写论文、做课题时，找政策文献和背景资料。
+>
+> 海外华人：签证、投资审查、出口管制、跨国镇压等和自己相关的政策，很多在落地之前，就先出现在这些报告的建议里。
+>
+> 外贸、投资和留学相关从业者：提前看清政策风向，不用等别人解读。
+>
+> 想提升专业判断水平的普通读者：看新闻时，可以随时回到原文，看它到底怎么说。
+>
+> 怎么用？
+>
+> 看上面的速览图，按你关心的议题找到对应渠道。
+>
+> 在这个渠道的“2026年值得读”清单里挑一份先读。两页的简报，十分钟就能读完。
+>
+> 把常用的两三个渠道设成邮件订阅，以后新报告会自己找上门，方法见第五部分。
+>
+> 如果时间有限，可以这样挑：想快速搞懂一个议题，读1号和4号的两页简报；想预判美国对华政策走向，读2号；想读深度研究，读5号和7号；想看数据和图表，读6号、8号和9号；想找学术论文，用10号的工具。
+>
+> 这里有现成指令，丢给你自己的AI
+>
+> 这些报告大多是英文PDF，短的两页，长的上百页，正好是AI擅长处理的材料。ChatGPT、Claude、Gemini、DeepSeek、Kimi、豆包等常用AI助手，基本都支持上传PDF。
+>
+> 有两点要注意。第一，先从文中链接下载PDF再上传，不要只丢一个链接给AI：不少官网会拦截AI访问，AI可能只读到网页摘要，读不到全文。第二，如果报告太长就分章节上传，回答会更准。
+>
+> 下面五条指令可以直接复制，方括号里的内容换成你自己的：
+>
+> 让AI帮你挑渠道。把这篇文章整篇复制粘贴给AI（比发链接稳），然后说：「我是&#91;你的身份，比如在英国读国际关系的研究生、做财经内容的博主、在德国做外贸的华人]，最关心&#91;议题]。请从文中10个渠道里挑出最适合我的3个，说明理由，并告诉我每个渠道先读哪一份报告。」
+>
+> 快速读懂一份报告：「这是&#91;机构]发布的&#91;报告名]。请用中文回答四个问题：核心结论是什么，三句话以内；支撑结论的主要论据和关键数据有哪些；报告提出了哪些政策建议；作者的立场和可能的偏向是什么。每一条注明出自第几页。只根据报告内容回答，报告里没有的不要补充，不确定就直接说不确定。」
+>
+> 扫清术语障碍：「把这份报告里的专业术语和英文缩写列成清单，给出常用中文译法和一句话解释，按出现顺序排列。」
+>
+> 对照不同来源：「这是&#91;机构A]和&#91;机构B]关于&#91;议题]的两份报告，比如世界银行和IMF对中国经济增长的预测。请对比两者的主要判断，分别列出共识和分歧，每一条注明出自哪份报告第几页。」
+>
+> 写成自己的内容：「我想根据这份报告写一条帖子。请帮我列提纲：只用报告里的事实和数据，每一条注明页码，方便我核对；涉及作者观点的，写明是谁的观点。」
+>
+> 顺带提醒一句：AI会读错，也会编造。它给出的数字和结论，引用前请按页码回原文核对。把AI当导读，不要当原文。
+>
+> 需要说明的是，这些渠道大多来自美欧官方机构和智库，视角与立场各有不同。本文只介绍获取渠道，不代表认同其中观点，建议多方对照、自行判断。
+>
+> 一、议会研究机构：议员读什么，你就读什么
+>
+> 议会研究机构的报告是写给议员看的，特点是短、准、中性、更新快，最适合用来快速搞懂一个议题的来龙去脉。
+>
+> 1. 美国国会研究服务处（CRS）
+>
+> 官方入口：crsreports.congress.gov，免费，无需注册。
+>
+> 美国国会图书馆下属的研究机构，专门为议员和各委员会提供无党派的政策分析。议员投票、开听证会之前读的背景材料，很多出自这里。
+>
+> 推荐它有三个理由。一是短，In Focus 系列通常只有两页，十分钟读完一个议题。二是新，报告持续修订，每份都标明最新更新日期。三是稳，措辞克制，适合当作“美国官方如何描述这件事”的基准文本。
+>
+> 擅长的中国议题：中美关系、台湾、南海、解放军、中国经济、贸易与关税、出口管制、人权、香港。
+>
+> 使用技巧：
+>
+> 在搜索框输入 China，按日期排序，再用产品类型筛出 In Focus。
+>
+> 记住报告编号。报告修订后编号不变，下次直接搜编号就能拿到最新版。
+>
+> 新手先读“China Primer”（中国入门）系列。
+>
+> 2026年值得读的报告：
+>
+> 台湾：背景与美台关系（Taiwan: Background and U.S. Relations），2026年10月更新
+>
+> 中国入门：美中关系（China Primer: U.S.-China Relations），2026年9月更新
+>
+> 中国外交：国会关注的若干议题（China’s Diplomacy: Selected Issues for Congress），2026年8月
+>
+> 中国入门：南海争端（China Primer: South China Sea Disputes），2026年8月更新
+>
+> 美中贸易关系（U.S.-China Trade Relations），2026年8月更新
+>
+> 中国入门：解放军（China Primer: The People’s Liberation Army），2026年7月更新
+>
+> 台湾：防务与军事问题（Taiwan: Defense and Military Issues），2026年6月更新
+>
+> 中国：核与导弹扩散（China: Nuclear and Missile Proliferation），2026年5月更新
+>
+> 中国经济：当前趋势与问题（China’s Economy: Current Trends and Issues），2026年5月更新，涵盖“十五五”规划
+>
+> 2. 美中经济与安全审查委员会（USCC）
+>
+> 官方入口：uscc.gov，免费，无需注册。
+>
+> 2000年由美国国会设立的两党委员会，12名委员由国会两党领袖任命，任务是评估美中经贸关系对美国国家安全的影响，每年11月向国会提交年度报告和政策建议。
+>
+> 想预判美国国会下一步可能对华做什么，先看它的年度建议。它的立场偏鹰派，但资料扎实、脚注详尽，脚注本身就是一份资料索引。每场听证会的专家书面证词和文字实录也全部公开，相当于免费旁听高水平研讨会。
+>
+> 擅长的中国议题：经贸与产业政策、出口管制与投资审查、科技竞争（半导体、人工智能、生物医药）、军事与安全、台湾、香港、中国对外关系。
+>
+> 使用技巧：
+>
+> 年报篇幅很长，先读执行摘要和建议清单，再按章节下载。
+>
+> 想找某位学者的最新观点，去听证会栏目查他的书面证词。
+>
+> China Bulletin 是定期简报，适合快速补近期动态。
+>
+> 2026年值得读的报告：
+>
+> 2026年度致国会报告（2026 Annual Report to Congress），2026年11月18日发布，30条建议中10条列为优先
+>
+> 执行摘要（Executive Summary，PDF）
+>
+> 2026年建议总清单（PDF），涉及药品供应链多元化、整合经济治国工具以应对规避出口管制、香港特殊贸易待遇、限制采用中国授权技术且带远程监控功能的储能系统进口等
+>
+> 第1章：美中经贸关系年度回顾
+>
+> 第2章：美中安全与外交关系年度回顾
+>
+> China Bulletin，2026年12月9日
+>
+> 同类推荐：美国国会及行政当局中国委员会（CECC，cecc.gov），侧重人权、法治、宗教与跨国压制。2026年6月，它发布了关于中国在海外“长臂压制”的报告，与海外华人关系密切。
+>
+> 3. 英国议会图书馆（下院图书馆和上院图书馆）
+>
+> 官方入口：commonslibrary.parliament.uk 和 lordslibrary.parliament.uk，免费，无需注册。
+>
+> 英国下议院和上议院各自的研究部门，为议员提供无党派背景研究。议会辩论涉华议题之前，图书馆通常会出一份辩论资料包（Debate Pack）。
+>
+> 中英关系、香港（BN(O)签证、《中英联合声明》）、对华投资审查等议题，这里的英国视角讲得最细，美国机构很少覆盖。文风简洁，常附时间线和数据。
+>
+> 擅长的中国议题：中英外交与经贸、香港、台湾、国家安全立法、对华投资审查、人权。
+>
+> 使用技巧：
+>
+> 在下院图书馆搜索 China 或 Hong Kong，按日期排序。
+>
+> 盯住 Debate Pack，它汇集了政府声明、议会问答、新闻和智库观点。
+>
+> 三层资料配合使用：图书馆简报看背景，委员会调查看证据，辩论实录（Hansard）看议员立场。
+>
+> 近期值得读的资料：
+>
+> 中英关系专题页（UK-China relations，上院图书馆），涵盖香港、台湾、南海、制裁等
+>
+> 台湾：历史、政治与英台关系（Taiwan: History, politics and UK relations，下院图书馆），2025年11月
+>
+> 中国与英国经济（China and the UK economy，下院商业与贸易委员会调查），2026年4月至6月取证，口头与书面证据全部公开
+>
+> 4. 欧洲议会研究服务处（EPRS）
+>
+> 官方入口：europarl.europa.eu/thinktank，免费，无需注册。
+>
+> 欧洲议会的内部智库，为议员提供政策研究，产出量很大。
+>
+> 它相当于欧盟对华政策的说明书：电动车反补贴调查、外国补贴条例、关键原材料、经济安全战略等议题的背景和时间线都讲得清楚。产品分级明确，At a glance 两页速览，Briefing 约十页，In-depth analysis 和 Study 是长篇，可以按需选择。
+>
+> 擅长的中国议题：中欧经贸（关税、补贴、市场准入）、稀土与供应链、经济安全工具（反胁迫、投资审查）、人权、中俄关系与乌克兰战争。
+>
+> 使用技巧：
+>
+> 在 Think Tank 搜索框输入 China，按出版类型筛选、按日期排序。
+>
+> 它的博客 epthinktank.eu 常有时间线式长文，适合快速补背景。
+>
+> 近期值得读的资料：
+>
+> 中欧建交50年：里程碑会晤与贸易摩擦（50 years of EU-China relations），2026年1月，涵盖第25届中欧峰会与稀土出口管制
+>
+> 中欧关系50年专题页
+>
+> 中欧关系专题文摘（EU-China relations，Topical Digest），2024年1月，可作背景
+>
+> 二、智库：想读深度，就去这里
+>
+> 智库报告篇幅更长、观点更鲜明，适合深入研究一个问题。下面三家的报告全部免费，而且都长期聚焦中国。
+>
+> 5. 兰德公司（RAND）
+>
+> 官方入口：rand.org，报告全部免费下载 PDF。
+>
+> 美国历史最悠久的政策研究机构之一，长期承接美国国防部门委托研究，对解放军和中国安全政策的研究在业内首屈一指。
+>
+> 它的研究报告没有付费墙，大量使用中文一手资料（官方文件、军队报刊），方法论交代清楚，适合写文章或论文时引用。每份报告的页面上都有 Key Findings（主要发现）和 Recommendations（建议）摘要，先读摘要再决定是否读全文。
+>
+> 擅长的中国议题：解放军与军事现代化、台海与印太安全、国家安全决策、科技与产业政策、太空、中俄与中朝关系。
+>
+> 使用技巧：
+>
+> 长报告通常配一份几页的 Research Brief（研究简报），时间紧就先读简报。
+>
+> 留意报告编号，同一项目的系列报告编号相同、后缀不同，顺着编号能找到整套研究。
+>
+> 2026年值得读的报告：
+>
+> 美中竞争的范围与性质（The Scope and Nature of the U.S.-China Competition），2026年9月，系列研究的第一份
+>
+> 中国对俄朝军事合作的立场及其对美韩同盟的影响，2026年7月
+>
+> 习近平时代中国的技术—产业战略（China’s Techno-Industrial Strategy in the Xi Era），2026年6月
+>
+> 与中国开展太空科研合作的挑战，2026年5月
+>
+> 美国空军如何培养应对中国竞争的知识与技能，2026年4月
+>
+> 解放军“任务式指挥”及其对未来冲突的影响，2026年1月
+>
+> 6. CSIS 中国力量项目（ChinaPower）
+>
+> 官方入口：chinapower.csis.org，免费，无需注册。
+>
+> 美国战略与国际研究中心（CSIS）旗下的中国专题项目，用“问答加数据图表”的形式解读中国实力。
+>
+> 每个专题的标题就是一个问题（比如中国海军如何现代化），读完一篇就回答一个问题。图表多，并注明数据来源，做内容的创作者可以直接看懂、注明出处后引用。每年年初它还会做一次美中关系专家调查，能看到美国中国研究圈的主流判断和分歧。
+>
+> 擅长的中国议题：军力与军事活动、经济与贸易、科技（机器人、人工智能等）、外交与对外关系、社会。
+>
+> 使用技巧：
+>
+> 按军事、经济等分类浏览，比用搜索更高效。
+>
+> CSIS 的亚洲海事透明倡议（amti.csis.org）用卫星图像追踪南海岛礁动态，关心南海的读者可以收藏。
+>
+> 2026年值得读的内容：
+>
+> 专家调查：步入2026年的美中关系（Surveying the Experts: The State of U.S.-China Relations Entering 2026），2026年1月
+>
+> 中国力量项目全部分析：2026年的专题涉及解放军高层人事变动、中国机器人与具身智能产业、中俄海警合作等
+>
+> 7. 墨卡托中国研究中心（MERICS）
+>
+> 官方入口：merics.org，报告免费，订阅简报需填写邮箱。
+>
+> 总部在柏林，是欧洲规模最大的专门研究当代中国的智库，网站有英文和德文两个版本。
+>
+> 美国智库多从安全竞争的角度看中国，MERICS 更关注产业政策、技术和中欧经贸，是理解欧洲对华辩论的重要来源。它对五年规划、科技自立和产业政策的跟踪非常细，每年还会发布 China Forecast，汇总其全球研究网络对中国来年走势的判断。需要注意的是，MERICS 在2021年3月曾被中方列入制裁名单，阅读时可留意其研究立场。
+>
+> 擅长的中国议题：产业政策与“十五五”规划、经济安全、科技（人工智能、机器人、生物科技）、中欧关系、中国政治与治理。
+>
+> 使用技巧：
+>
+> 报告开头一般有 Key findings，先读这一页。
+>
+> China Essentials 是定期简报，适合追踪近期动态。
+>
+> 2026年值得读的报告：
+>
+> 中国的经济安全攻势（China’s Economic Security Offensive，PDF），2026年9月
+>
+> 中欧经济关系进入关键阶段（China Essentials 特刊），2026年10月
+>
+> “十五五”规划专题分析（China Essentials，PDF），2026年2月
+>
+> 产业政策与科技栏目：2026年还发布了中国具身智能与机器人、生物科技，以及欧洲各国如何应对中国科技等系列报告
+>
+> MERICS China Forecast 2026，2025年11月发布
+>
+> 同类推荐（同样免费）：
+>
+> 布鲁金斯学会（brookings.edu）：2026年推出涉华播客 The Beijing Brief，每期附文字稿
+>
+> 卡内基国际和平基金会（carnegieendowment.org）
+>
+> 洛伊研究所（lowyinstitute.org）：亚洲实力指数
+>
+> 查塔姆研究所（chathamhouse.org）
+>
+> 欧盟安全研究所（iss.europa.eu）：2026年3月发布《中国：一个脆弱的强国？》
+>
+> 詹姆斯敦基金会《中国简报》（jamestown.org）
+>
+> 三、国际组织：看中国经济，先看这两家
+>
+> 国际组织的报告建立在与各国政府的正式磋商之上，数据权威、口径统一，是讨论中国经济时最常被引用的第三方基准。
+>
+> 8. 世界银行
+>
+> 官方入口：worldbank.org/china，全部出版物可在开放知识库免费下载。
+>
+> 世界银行中国局定期发布中国经济研究，出版物采用开放许可，可以免费下载和引用。
+>
+> 招牌产品是《中国经济简报》（China Economic Update），每年两期，通常同时发布中英文版，是少有的可以直接读中文原文的国际报告。每期除了宏观形势和增长预测，还有一个专题章节，近年涉及消费、财政、人口、绿色转型等。配套的公开数据库可以直接导出中国的各项指标做图。
+>
+> 擅长的中国议题：宏观经济与增长预测、财政与地方债、消费与收入分配、人口老龄化、减贫与社会保障、绿色转型。
+>
+> 使用技巧：
+>
+> 读简报时，先看开头的要点和增长预测表，再挑专题章节读。
+>
+> 想看全球视角，读每年1月和6月的《全球经济展望》（Global Economic Prospects），部分区域摘要有中文版。
+>
+> 在开放知识库搜索 China 并按日期排序，可以找到工作论文和专题研究。
+>
+> 近期值得读的报告：
+>
+> 《中国经济简报》2026年7月：再平衡增长（PDF），维持2026年增长预测4.4%，预计2027年放缓至4.3%，新闻稿点这里
+>
+> 《中国经济简报》2025年12月：推进改革，增强前景（中文版）（PDF）
+>
+> 《全球经济展望》2026年1月东亚太平洋区域摘要（中文版）（PDF），预计中国增长从2025年的4.9%降至2026年的4.4%和2027年的4.2%
+>
+> 9. 国际货币基金组织（IMF）
+>
+> 官方入口：imf.org/en/countries/CHN，免费，无需注册，新闻稿通常有中文版。
+>
+> IMF 每年与成员国进行一次第四条款磋商（Article IV Consultation），派团实地调研后形成员工报告，经执行董事会讨论后公开。中国内地、香港、澳门各有一份。
+>
+> 这份报告既写明 IMF 的判断和建议，也写明中国当局的回应，能同时看到双方观点。报告后附有大量宏观数据表和多年预测，同期还常发布专题文件（Selected Issues），针对房地产、地方政府债务、消费、产业政策等做深度研究。
+>
+> 擅长的中国议题：宏观政策、财政与地方政府债务、房地产、金融稳定、汇率与国际收支、中国经济对全球的外溢效应。
+>
+> 使用技巧：
+>
+> IMF 通常在年底派团访华，团队结束时发布结束声明，次年初执董会讨论后公开完整报告。想抢先看结论，就留意年底的结束声明。
+>
+> 完整报告先读“员工评估”（Staff Appraisal）一节，几页纸就是全部政策结论。
+>
+> 每年4月和10月的《世界经济展望》会更新中国增长预测，可以与世界银行的数字对照。
+>
+> 近期值得读的报告：
+>
+> 中国2025年第四条款磋商报告（IMF Country Report No. 26/44），2026年2月公开。执董们认为，转向以消费为主导的增长模式应是首要任务，并关注经常账户顺差对贸易伙伴的外溢影响。可先读中文版新闻稿
+>
+> IMF 访华团队结束声明，2025年12月，预测2026年增长4.5%
+>
+> 香港特区2026年第四条款磋商，2026年5月
+>
+> 澳门特区2026年第四条款磋商，2026年9月
+>
+> 同类推荐：经济合作与发展组织（OECD）每年两期《经济展望》都有中国专章，2026年第2期中国章节预计中国增长2026年4.6%、2027年4.3%、2028年4.1%。此外还可以关注亚洲开发银行（adb.org）、联合国贸发会议（unctad.org）和世界贸易组织（wto.org）。
+>
+> 四、开放获取：付费墙后面的论文，很多有合法免费版
+>
+> 10. 开放获取工具箱
+>
+> 开放获取（Open Access）是指由作者或出版方合法公开、任何人都能免费阅读的论文版本。很多付费期刊上的论文，作者会把录用稿放到大学知识库、个人主页或预印本平台上，关键是知道去哪里找。
+>
+> 智库和国际组织的报告回答“政策怎么看”，学术论文回答“为什么会这样”。研究中国政治、经济、社会和外交，两类材料缺一不可。
+>
+> 七个常用工具：
+>
+> Google 学术：综合学术搜索。留意结果右侧的 PDF 链接，再点“所有版本”，常能找到免费版。
+>
+> Unpaywall：浏览器扩展。打开付费论文页面时，如果有合法免费版，页面右侧会出现绿色标签，一点即读。
+>
+> CORE：汇集全球大学知识库和开放获取期刊的全文，适合找英国和欧洲大学的学位论文与工作论文。
+>
+> SSRN：社会科学工作论文和预印本平台，经济、法律、政治学者常在正式发表前上传，部分下载需要免费注册。
+>
+> RePEc / IDEAS：经济学工作论文索引，可以一站检索 IMF、世界银行和各国央行的工作论文。
+>
+> DOAJ：经审核的开放获取期刊目录，可以用来判断一本期刊是否正规，避开“掠夺性期刊”。
+>
+> 哈佛肯尼迪学院 Think Tank Search：一次搜索数百家智库网站，找某个议题的智库报告，比逐个网站搜索快得多。
+>
+> 可以直接读全文的涉华期刊：
+>
+> Journal of Current Chinese Affairs：德国全球与区域研究所（GIGA）主办，完全开放获取，内容涵盖中国政治、社会和对外关系。
+>
+> China Perspectives：法国现代中国研究中心主办，文章大约一年后免费开放，内容涵盖中国大陆、香港和台湾的社会与政治。
+>
+> China Leadership Monitor：季刊，网站免费阅读，聚焦中国高层政治与政策。
+>
+> 遇到付费墙，可以试试这四步：
+>
+> 把论文标题复制到 Google 学术，看右侧有没有 PDF 链接，再点“所有版本”。
+>
+> 装上 Unpaywall 扩展，回到出版社页面，看是否出现绿色标签。
+>
+> 在 CORE 或作者所在大学的知识库里搜标题。
+>
+> 查作者个人主页或 SSRN。仍然找不到，可以礼貌地给作者发邮件索取，大多数学者乐于分享自己的论文。
+>
+> 五、三个省时技巧和一张术语表
+>
+> 第一，用搜索语法直达报告。不用逐个网站翻找，在 Google 搜索框里加几个限定词就够了：
+>
+> 找美国国会研究服务处关于台湾的报告：site:crsreports.congress.gov Taiwan
+>
+> 找兰德关于解放军的 PDF：site:rand.org "People's Liberation Army" filetype:pdf
+>
+> 找欧洲议会关于中国电动车的研究：site:europarl.europa.eu China "electric vehicles"
+>
+> 再配合 Google 的“工具”里的时间筛选，只看过去一年的结果，能过滤掉大量过时材料。
+>
+> 第二，让报告自己找上门。大多数机构都提供邮件订阅，按“中国”话题订阅即可。也可以用 Feedly、Inoreader 等 RSS 阅读器，把多个机构的更新集中到一处，每天花十分钟浏览标题。Google 快讯和 Google 学术快讯可以按关键词或学者姓名推送新内容。
+>
+> 第三，读报告用“三遍法”。第一遍五分钟，只读摘要、主要发现和结论，决定值不值得往下读。第二遍十五分钟，浏览小标题和图表，抓住论证框架。第三遍按需精读与你相关的章节，顺手核对脚注里的原始出处。
+>
+> 最后是一张术语表。读英文报告时，下面这些词出现频率很高，建议存图备用。
+>
+> 引用这些报告时，也请注意几点：
+>
+> 转发或引用时，注明机构、标题、发布日期和链接。
+>
+> 智库报告通常声明只代表作者个人观点，引用时写“某机构研究员认为”，而不是“某机构认为”。
+>
+> 同一议题至少对照两类来源，并参考中方官方表述（外交部发布会、国务院新闻办白皮书、国家统计局数据），再形成自己的判断。
+>
+> 美国国会研究服务处等机构的报告会持续修订，引用前确认你读的是最新版。
+>
+> 写在最后
+>
+> 好的信息源不在于多，而在于可靠、可追溯。这10个渠道建议先收藏，用的时候按议题挑两三个，再配合搜索语法和邮件订阅，就能建起一个属于自己的涉华研究资料库。
+>
+> 如果你还有常用的免费渠道，欢迎在评论区补充。觉得有用，也请转给需要的朋友。
+
+**Article links** · <https://amti.csis.org/> · <https://carnegieendowment.org/> · <https://chinapower.csis.org/> · <https://chinapower.csis.org/category/economics/> · <https://chinapower.csis.org/military/> · <https://chinapower.csis.org/survey-experts-us-china-relations-2026/> · <https://committees.parliament.uk/work/9660/> · <https://commonslibrary.parliament.uk/> · <https://commonslibrary.parliament.uk/research-briefings/cbp-9254/> · <https://core.ac.uk/> · <https://crsreports.congress.gov/> · <https://crsreports.congress.gov/product/pdf/IF/IF10119> · <https://crsreports.congress.gov/product/pdf/IF/IF10275> · <https://crsreports.congress.gov/product/pdf/IF/IF10607> · <https://crsreports.congress.gov/product/pdf/IF/IF11284> · <https://crsreports.congress.gov/product/pdf/IF/IF11667> · <https://crsreports.congress.gov/product/pdf/IF/IF11719> · <https://crsreports.congress.gov/product/pdf/IF/IF11737> · <https://crsreports.congress.gov/product/pdf/IF/IF12481> · <https://crsreports.congress.gov/product/pdf/R/R49319> · <https://data.worldbank.org/> · <https://doaj.org/> · <https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html> · <https://epthinktank.eu/> · <https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/> · <https://guides.library.harvard.edu/c.php?g=310680> · <https://hansard.parliament.uk/> · <https://ideas.repec.org/> · <https://jamestown.org/> · <https://journals.openedition.org/chinaperspectives/> · <https://journals.sagepub.com/home/cca> · <https://lordslibrary.parliament.uk/> · <https://lordslibrary.parliament.uk/uk-china-relations/> · <https://merics.org/> · <https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations> · <https://merics.org/en/industrial-policy-and-technology> · <https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical> · <https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf> · <https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf> · <https://openknowledge.worldbank.org/> · <https://scholar.google.com/> · <https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf> · <https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf> · <https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf> · <https://unctad.org/> · <https://unpaywall.org/> · <https://www.adb.org/> · <https://www.brookings.edu/> · <https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf> · <https://www.cecc.gov/> · <https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad> · <https://www.chathamhouse.org/> · <https://www.csis.org/programs/china-power-project/analysis> · <https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf> · <https://www.europarl.europa.eu/thinktank> · <https://www.imf.org/en/countries/CHN> · <https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china> · <https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions> · <https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation> · <https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028> · <https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation> · <https://www.iss.europa.eu/> · <https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf> · <https://www.lowyinstitute.org/> · <https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c> · <https://www.prcleader.org/> · <https://www.rand.org/> · <https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html> · <https://www.rand.org/pubs/research_reports/RRA3739-1.html> · <https://www.rand.org/pubs/research_reports/RRA4012-1.html> · <https://www.rand.org/pubs/research_reports/RRA4104-2.html> · <https://www.rand.org/pubs/research_reports/RRA4254-2.html> · <https://www.rand.org/pubs/research_reports/RRA5044-1.html> · <https://www.ssrn.com/> · <https://www.uscc.gov/> · <https://www.uscc.gov/annual-report/2026-annual-report-congress> · <https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review> · <https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review> · <https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf> · <https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf> · <https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026> · <https://www.worldbank.org/china> · <https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update> · <https://www.wto.org/>
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
