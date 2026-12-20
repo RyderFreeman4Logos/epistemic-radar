@@ -317405,6 +317405,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA?format=jpg&amp;name=orig>)
 
+## [@arthurctellis · 2026-12-19T20:05:18+00:00](<https://x.com/i/status/2134379566873387048>)
+
+<!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","post_id":"2134379566873387048","post_url":"https://x.com/i/status/2134379566873387048","posted_at":"2026-12-19T20:05:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134152068902662206","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> The Lina Khan-ism of AI policy is really destructive. People really need to appropriately weigh "concentration of power" risks.&#32;
+>
+> We have plenty of examples of where powerful monopolies, duopolies, or oligopolies have either been subject to democratic control or social constraints or  pressures placed on executives by peers, employees, the zeitgeist, etc. These concentrations of power are not always as concentrated as they might seem. Google, Exxon, Boeing, the United States, the FDA, the Fed, the executive branch, Congress, the Democratic party, etc., all have enduring pseudo-monopolies, but are very much subject to diverse constraints.
+>
+>  Machine intelligence will revolutionize the world, but it won't create new laws of social, political, and commercial physics in which only those companies that have the absolute best models or government agencies with access to such models will have power and will be free of relevant constraints.
+>
+> We also have plenty of examples of where concentrations of power have been nakedly good things. The US nuclear monopoly in the 1950s, 1990s US hegemony, the British Empire and its naval prowess in the 19th century, the US dollar, Amazon, Walmart, Apple, etc.
+
+**Quote** · <https://x.com/i/status/2134152068902662206> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
+
 ## [@ylecun · 2026-12-19T20:27:36+00:00](<https://x.com/i/status/2134385177992237132>)
 
 <!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134385177992237132","post_url":"https://x.com/i/status/2134385177992237132","posted_at":"2026-12-19T20:27:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -318780,6 +318797,23 @@
 > The closed labs attempting to hold this line only works if open source capabilities are kept below that threshold as well - and without China's cooperation, all of this would be pointless. Yet something will give. It's inevitable. Right now, the only thing holding back a massive public backlash is that a significant percentage of the public still doesn't believe AI can reason, make novel discoveries, or even draw hands. If the general public actually believed that some of the capabilities being discussed - especially in biology - were even possible, let alone real, imminent, and months away, the backlash would be overwhelming. As soon as they do believe it, and next year they will be forced to, the public will demand that this industry be regulated. That demand will hand governments a mandate to impose restrictions on some open source capabilities that most people in this community would currently consider inconceivable, and impossible.
 >
 > All of this will play out in 2027, because where the frontier sits today, the rest of the world will arrive in the next 6-9 months. And very powerful forces, including the frontier labs themselves, will do everything they can to stop that from happening. They will never willingly allow everyone to hold a magic lamp, because of the wishes they imagine will be made.
+
+## [@latenightercom · 2026-12-20T06:06:36+00:00](<https://x.com/i/status/2134530888813994133>)
+
+<!-- radar-post {"author":{"handle":"latenightercom","id":"1756810535243546624","name":"LateNighter"},"kind":"repost","links":["https://t.co/G3DQILMI9x"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134530888813994133","post_url":"https://x.com/i/status/2134530888813994133","posted_at":"2026-12-20T06:06:36+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+
+<!-- radar-text text -->
+> Timothée Chalamet goes off-script at SNL goodnights, warns of AI threat: "Because we don't all want to fucking die" Watch: https://t.co/G3DQILMI9x
+
+**Reposted by** @LinchZhang · repost time unknown
+
+**Links** · <https://t.co/G3DQILMI9x>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
 
 ## [@AIEngineering_ · 2026-12-20T06:21:43+00:00](<https://x.com/i/status/2134534693835911217>)
 
