@@ -317424,7 +317424,7 @@
 
 ## [@ylecun · 2026-12-19T20:27:36+00:00](<https://x.com/i/status/2134385177992237132>)
 
-<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134385177992237132","post_url":"https://x.com/i/status/2134385177992237132","posted_at":"2026-12-19T20:27:36+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134385177992237132","post_url":"https://x.com/i/status/2134385177992237132","posted_at":"2026-12-19T20:27:36+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134306072785563740","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > What I'm talking about here is the Moravec Paradox, which roboticist Hans Moravec formulated in 1988.
@@ -317438,6 +317438,8 @@
 > It is a statement about their limitations.
 >
 > If you think I made a more general critique of LLM and bet against them for math, coding and question answering, you are wrong.
+
+**Reply to** · <https://x.com/i/status/2134306072785563740> · archived separately
 
 **Reposted by** @suwakopro · repost time unknown
 
