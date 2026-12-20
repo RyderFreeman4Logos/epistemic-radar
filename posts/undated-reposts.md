@@ -316894,23 +316894,14 @@
 
 ## [@trq212 · 2026-12-19T19:39:48+00:00](<https://x.com/i/status/2134373150502842773>)
 
-<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"zeeg","id":"15732699","name":"David Cramer"},"kind":"original","post_id":"2134360917555200122","post_url":"https://x.com/i/status/2134360917555200122","posted_at":"2026-12-19T18:51:11+00:00"},"reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
 
 <!-- radar-text text -->
 > @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.
 
-**Reply to** · <https://x.com/i/status/2134360917555200122>
+**Reply to** · <https://x.com/i/status/2134360917555200122> · link only
 
 **Reposted by** @wquguru · repost time unknown
-
-### [@zeeg · 2026-12-19T18:51:11+00:00](<https://x.com/i/status/2134360917555200122>) · Reply context for [@trq212](<https://x.com/i/status/2134373150502842773>)
-
-<!-- radar-text reply_post.text -->
-> is anyone building anything that isnt a toy anymore?
->
-> games, programming languages, personal tools
->
-> i get that using llms is fun but a lot of you are spending an enormous amount of money to produce software that will never get used
 
 ## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
 
@@ -317294,7 +317285,7 @@
 
 ## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2134430240763969536","links":["https://amti.csis.org/","https://carnegieendowment.org/","https://chinapower.csis.org/","https://chinapower.csis.org/category/economics/","https://chinapower.csis.org/military/","https://chinapower.csis.org/survey-experts-us-china-relations-2026/","https://committees.parliament.uk/work/9660/","https://commonslibrary.parliament.uk/","https://commonslibrary.parliament.uk/research-briefings/cbp-9254/","https://core.ac.uk/","https://crsreports.congress.gov/","https://crsreports.congress.gov/product/pdf/IF/IF10119","https://crsreports.congress.gov/product/pdf/IF/IF10275","https://crsreports.congress.gov/product/pdf/IF/IF10607","https://crsreports.congress.gov/product/pdf/IF/IF11284","https://crsreports.congress.gov/product/pdf/IF/IF11667","https://crsreports.congress.gov/product/pdf/IF/IF11719","https://crsreports.congress.gov/product/pdf/IF/IF11737","https://crsreports.congress.gov/product/pdf/IF/IF12481","https://crsreports.congress.gov/product/pdf/R/R49319","https://data.worldbank.org/","https://doaj.org/","https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html","https://epthinktank.eu/","https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/","https://guides.library.harvard.edu/c.php?g=310680","https://hansard.parliament.uk/","https://ideas.repec.org/","https://jamestown.org/","https://journals.openedition.org/chinaperspectives/","https://journals.sagepub.com/home/cca","https://lordslibrary.parliament.uk/","https://lordslibrary.parliament.uk/uk-china-relations/","https://merics.org/","https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations","https://merics.org/en/industrial-policy-and-technology","https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical","https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf","https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf","https://openknowledge.worldbank.org/","https://scholar.google.com/","https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf","https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf","https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf","https://unctad.org/","https://unpaywall.org/","https://www.adb.org/","https://www.brookings.edu/","https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf","https://www.cecc.gov/","https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad","https://www.chathamhouse.org/","https://www.csis.org/programs/china-power-project/analysis","https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf","https://www.europarl.europa.eu/thinktank","https://www.imf.org/en/countries/CHN","https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china","https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions","https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation","https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028","https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation","https://www.iss.europa.eu/","https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf","https://www.lowyinstitute.org/","https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c","https://www.prcleader.org/","https://www.rand.org/","https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html","https://www.rand.org/pubs/research_reports/RRA3739-1.html","https://www.rand.org/pubs/research_reports/RRA4012-1.html","https://www.rand.org/pubs/research_reports/RRA4104-2.html","https://www.rand.org/pubs/research_reports/RRA4254-2.html","https://www.rand.org/pubs/research_reports/RRA5044-1.html","https://www.ssrn.com/","https://www.uscc.gov/","https://www.uscc.gov/annual-report/2026-annual-report-congress","https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review","https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review","https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf","https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf","https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026","https://www.worldbank.org/china","https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update","https://www.wto.org/"],"modified_at":"1970-01-01T00:00:00.000Z","title":"美国国会议员读的中国报告，你也能读到：免费获取高质量国际研究报告的10个渠道 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/8Wku4Ju3jb","https://x.com/i/article/2134430240763969536"],"post_id":"2134439012530094268","post_url":"https://x.com/i/status/2134439012530094268","posted_at":"2026-12-20T00:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-20T00:01:31.000Z","id":"2134430240763969536","links":["https://amti.csis.org/","https://carnegieendowment.org/","https://chinapower.csis.org/","https://chinapower.csis.org/category/economics/","https://chinapower.csis.org/military/","https://chinapower.csis.org/survey-experts-us-china-relations-2026/","https://committees.parliament.uk/work/9660/","https://commonslibrary.parliament.uk/","https://commonslibrary.parliament.uk/research-briefings/cbp-9254/","https://core.ac.uk/","https://crsreports.congress.gov/","https://crsreports.congress.gov/product/pdf/IF/IF10119","https://crsreports.congress.gov/product/pdf/IF/IF10275","https://crsreports.congress.gov/product/pdf/IF/IF10607","https://crsreports.congress.gov/product/pdf/IF/IF11284","https://crsreports.congress.gov/product/pdf/IF/IF11667","https://crsreports.congress.gov/product/pdf/IF/IF11719","https://crsreports.congress.gov/product/pdf/IF/IF11737","https://crsreports.congress.gov/product/pdf/IF/IF12481","https://crsreports.congress.gov/product/pdf/R/R49319","https://data.worldbank.org/","https://doaj.org/","https://eprs.europarl.europa.eu/home/topics/external-policies/INTTRA/50y-eu-china-relations.html","https://epthinktank.eu/","https://epthinktank.eu/2026/01/08/50-years-of-eu-china-relations-milestone-meetings-and-trade-tensions/","https://guides.library.harvard.edu/c.php?g=310680","https://hansard.parliament.uk/","https://ideas.repec.org/","https://jamestown.org/","https://journals.openedition.org/chinaperspectives/","https://journals.sagepub.com/home/cca","https://lordslibrary.parliament.uk/","https://lordslibrary.parliament.uk/uk-china-relations/","https://merics.org/","https://merics.org/de/kommentar/merics-china-forecast-2026-high-expectations-chinese-innovation-low-expectations","https://merics.org/en/industrial-policy-and-technology","https://merics.org/en/merics-briefs/merics-china-essentials-special-issue-eu-china-economic-relations-enter-critical","https://merics.org/sites/default/files/2026-02/3%202026_MERICS%20China%20Essentials%20EN_0.pdf","https://merics.org/sites/default/files/2026-09/MERICS%20Report-Economic-Security.pdf","https://openknowledge.worldbank.org/","https://scholar.google.com/","https://thedocs.worldbank.org/en/doc/0cb2fc6dd88d4db3816dc0433b5cb49b-0070012026/original/CEU-July-2026-EN.pdf","https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Regional-Highlights-EAP-ZH.pdf","https://thedocs.worldbank.org/en/doc/bde7a629d7a879b27a9f1a76263196e2-0070012025/original/CEU-December-2025-CN.pdf","https://unctad.org/","https://unpaywall.org/","https://www.adb.org/","https://www.brookings.edu/","https://www.brookings.edu/wp-content/uploads/2026/12/20261210-The-Beijing-Brief-ep-20-US-fieldnotes-from-China.pdf","https://www.cecc.gov/","https://www.cecc.gov/media-center/press-releases/cecc-releases-report-prcs-long-arm-repression-abroad","https://www.chathamhouse.org/","https://www.csis.org/programs/china-power-project/analysis","https://www.europarl.europa.eu/EPRS/TD_EU-China_relations_2024_January.pdf","https://www.europarl.europa.eu/thinktank","https://www.imf.org/en/countries/CHN","https://www.imf.org/en/news/articles/2025/12/10/pr-25415-china-imf-staff-completes-2025-article-iv-mission-to-the-peoples-republic-of-china","https://www.imf.org/en/news/articles/2026/05/22/pr26168-hong-kong-sar-imf-executive-board-concludes-2026-article-iv-consultation-discussions","https://www.imf.org/en/news/articles/2026/09/29/pr26311-macao-imf-executive-board-concludes-2026-article-iv-consultation","https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028","https://www.imf.org/zh/news/articles/2026/02/18/pr-26053-china-imf-executive-board-concludes-2025-article-iv-consultation","https://www.iss.europa.eu/","https://www.iss.europa.eu/sites/default/files/2026-03/CP_188.pdf","https://www.lowyinstitute.org/","https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/china_a4b3320c","https://www.prcleader.org/","https://www.rand.org/","https://www.rand.org/nsrd/news/nsrd-upfront/2026/01/chinese-mission-command.html","https://www.rand.org/pubs/research_reports/RRA3739-1.html","https://www.rand.org/pubs/research_reports/RRA4012-1.html","https://www.rand.org/pubs/research_reports/RRA4104-2.html","https://www.rand.org/pubs/research_reports/RRA4254-2.html","https://www.rand.org/pubs/research_reports/RRA5044-1.html","https://www.ssrn.com/","https://www.uscc.gov/","https://www.uscc.gov/annual-report/2026-annual-report-congress","https://www.uscc.gov/annual-report/2026/chapter-1-us-china-economic-and-trade-relations-year-in-review","https://www.uscc.gov/annual-report/2026/chapter-2-us-china-security-and-foreign-affairs-year-in-review","https://www.uscc.gov/sites/default/files/2026-11/2026_Executive_Summary.pdf","https://www.uscc.gov/sites/default/files/2026-11/Comprehensive_List_of_2026_Recommendations.pdf","https://www.uscc.gov/trade-bulletins/china-bulletin-december-9-2026","https://www.worldbank.org/china","https://www.worldbank.org/en/news/press-release/2026/07/07/rebalancing-growth-china-economic-update","https://www.wto.org/"],"modified_at":"2026-12-20T00:03:20.000Z","title":"美国国会议员读的中国报告，你也能读到：免费获取高质量国际研究报告的10个渠道 "},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/8Wku4Ju3jb","https://x.com/i/article/2134430240763969536"],"post_id":"2134439012530094268","post_url":"https://x.com/i/status/2134439012530094268","posted_at":"2026-12-20T00:01:31+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/8Wku4Ju3jb
@@ -317808,6 +317799,199 @@
 [![Video cover 1](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg>)
+
+## [@Kenntnis22 · 2026-12-20T02:02:10+00:00](<https://x.com/i/status/2134469374559871328>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-20T02:02:10.000Z","id":"2134452032522117120","modified_at":"2026-12-20T02:02:10.000Z","title":"管杀不管埋：为完成关停任务，一个县冻了20多天"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/9GdQTOj9ty","https://x.com/i/article/2134452032522117120"],"post_id":"2134469374559871328","post_url":"https://x.com/i/status/2134469374559871328","posted_at":"2026-12-20T02:02:10+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/9GdQTOj9ty
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/9GdQTOj9ty> · <https://x.com/i/article/2134452032522117120>
+
+**Article** · 管杀不管埋：为完成关停任务，一个县冻了20多天
+
+<!-- radar-text article.preview_text -->
+> 老电厂退役，新电厂掉链子，有这么巧吗？
+> 这个冬天，山东阳谷县10多万人的暖气，系在两座电厂身上。
+> 一个叫森泉，二十多年来是全县唯一的热源。今年4月，它被关了。
+
+<!-- radar-text article.text -->
+> 老电厂退役，新电厂掉链子，有这么巧吗？
+>
+> 这个冬天，山东阳谷县10多万人的暖气，系在两座电厂身上。
+>
+> 一个叫森泉，二十多年来是全县唯一的热源。今年4月，它被关了。
+>
+> 另一个叫祥光，投资70多亿元，两台66万千瓦机组，能供2600万平方米，差不多是全县供暖面积的四倍。今年冬天，它点了四次火，第四次才点着。
+>
+> 一个关了，一个点不着火。
+>
+> 11月15日，北方的暖气该热了。阳谷的暖气片是凉的。11月底，还是凉的。12月8日晚上播出的《焦点访谈》里，镜头走进78岁的李桂岑家，老人在屋里穿着棉袄，这个冬天的取暖费，她早就交了。
+>
+> 听上去像一场意外：老电厂退役，新电厂掉链子，赶巧了。
+>
+> 但这不是意外。同一套剧本，过去16年在北方至少演过四次。开头多半是一项要完成的指标，接着就是管杀不管埋：旧的急着拆，新的没建好；关停有人负责，后续没人兜底。等搞出烂摊子了，再下达一份文件纠偏，或者派一个调查组来。中间，是数以万计的北方居民在寒冬中冻得发抖。
+>
+> 1
+>
+> 先说那座被关掉的电厂。
+>
+> 关它，有文件。阳谷县发改局局长张兴仓对央视记者说，“主要是煤炭行业转型升级的要求”：30万千瓦以下的燃煤机组，除了背压机组，“十四五”期间全面关停。
+>
+> “十四五”是2021年到2025年。森泉是2026年4月关的。当地随后报告，“完成了森泉热电燃煤机组淘汰退出”。按日历算，这是一份过了期限才交上去的作业。
+>
+> 接替它的祥光电厂，身世比森泉曲折：2020年开建，2021年4月停工，2024年下半年复工。2026年8月，山东能源集团官网上还写着，要实现祥光电厂“年底前并网投运”。
+>
+> 年底。不是供暖前。
+>
+> 这个时间，县里早就知道。2026年3月13日，祥光电厂给阳谷县发改局发去一份工作计划：1号机组12月31日完成并网。4月，森泉关停。
+>
+> 换句话说，旧热源关停的时间是确定的，新热源投产的时间却不确定。一个不确定的替代方案，就这样成了关停一个确定热源的依据。
+>
+> 既然知道新电厂年底才能并网，他们有没有想过，在那以前谁来保障供暖？
+>
+> 节目追问：发改部门是怎么研判的？局长说：“通过实际情况综合研判，电厂10月底能够投产，施工进度也能证明这个事情，我们做了相对科学的综合研判。”
+>
+> 他拿出的依据，是一份祥光电厂的施工计划，上面写着：“2026年10月31日1号机组通过满负荷试运”。
+>
+> 记者打电话给提供这份材料的工作人员。对方说，这份周计划是2025年6月拿到的。
+>
+> 一份十个月前的周计划，压过了一份几周前刚送来的正式计划。这就是“相对科学”。
+>
+> 局长后来解释：“12月底完工，这是内部的考核要求……但是实际施工进度一直在变，前期没有暴露出这些问题。”
+>
+> 电厂的工期，叫内部考核；关停的期限，叫上级要求。前者可以不当真，后者必须当真。
+>
+> 备用方案也有过。2026年1月，负责供暖管理的县综合行政执法局草拟了一个方案：万一祥光赶不上，就临时上燃气锅炉。方案没有通过。到了11月初，县里确认祥光保证不了热源，又想重新启用森泉，“时间长、困难大”，用不了。
+>
+> 还有几处细节。管供暖的县综合行政执法局，管不着热源的关停和协调。热力公司和祥光电厂之间，连供热协议都没签，山东阳昇发展集团董事长李长锐说，“当时就约定了先保供暖，最后再核定价格”。
+>
+> 管供暖的管不着热源，管热源的只管关停，关停的依据是一份十个月前的周计划。每个部门似乎都有自己的任务，却没有人对新旧热源能否无缝衔接负责。10多万人的冬天，就这样掉进了衔接缝隙里。
+>
+> 祥光电厂原定11月1日并网，11月下旬并网后又因设备故障停机检修。12月7日第四次点火成功，只有一台机组，仍在试运行。12月8日节目播出，当晚山东省发改委、省能源局、省住建厅会同聊城市成立省市联合调查组，要求“依法依规严肃追责问责”。12月11日，中新网报道，多个小区的住宅室温已经稳定在20摄氏度以上。
+>
+> 截至12月20日，我没有查到调查组的结论。
+>
+> 如果只看阳谷，这是一个县的失误。可是把日历往回翻五年，东北的红绿灯也灭过。
+>
+> 2
+>
+> 2021年7月30日，中共中央政治局开会，部署下半年经济工作。关于碳达峰，会议的说法是：“纠正运动式‘减碳’，先立后破”。
+>
+> 记住这个日期。
+>
+> 半个月后，国家发改委公布上半年各地能耗双控“晴雨表”：青海、宁夏、广东等9个省区能耗强度不降反升，一级预警；辽宁等10个省进度不达标，二级预警。文件要求各地“确保完成全年能耗双控目标”。
+>
+> 年底要交卷了。有评论把接下来各地的做法比作“开学前狂补作业”。
+>
+> 9月23日起，东北多地在用电高峰时段拉闸限电。沈阳的红绿灯停了，路口跟着堵了；有商铺点着蜡烛营业；有网友说停电已经三天，手机也没了信号。
+>
+> 9月24日，辽宁辽阳，澎辉铸业有限公司突然限电，排风系统停运，高炉煤气中毒，23人被送进医院。三天后，他们还在医院观察，暂无生命危险。
+>
+> 9月26日，吉林市一家水务公司发通知说，停电要持续到2022年3月，停电停水将成为常态，提醒大家储水。第二天它发通告致歉，说前一天的通知“不准确”，要处理相关责任人。
+>
+> 要公平地说，东北这一轮拉闸不全是为了指标。那年煤价高、电煤紧，辽宁方面说风电骤减、外省送来的电大幅下降，缺口到了“严重级别”，电网为了防止崩溃才拉到了居民头上。但在云南，据第一财经报道，省节能工作领导小组办公室发的通知就叫《关于坚决做好能耗双控有关工作的通知》，黄磷和工业硅两个行业的产量都被砍掉九成。
+>
+> 这一年的年底，中央经济工作会议把话说得更明白：“传统能源逐步退出要建立在新能源安全可靠的替代基础上。”《经济参考报》援引业内人士的话，把这一年的基调概括为“先立后破”。发改委价格监测中心高级经济师刘满平说得更直：“这些论断是对前期运动式减碳、一刀切式停产的纠偏。”
+>
+> 2022年10月，“先立后破”写进了二十大报告：“立足我国能源资源禀赋，坚持先立后破，有计划分步骤实施碳达峰行动。”
+>
+> 从政治局会议到党代会报告，四个字走了一年多。从党代会报告到阳谷县发改局，走了三年半，没走到。
+>
+> 政策层面早已明确纠偏方向，到了基层执行层面，却仍然有人忙着拆旧的，顾不上立新的。指标往下传，纠偏的话却未必真正落地。
+>
+> 而“先立后破”要纠正的那种做法，在更早的一个冬天就有过一个很具体的样子：一群小学生，坐在操场上晒太阳。
+>
+> 3
+>
+> 2017年12月4日上午10点左右，河北曲阳县齐村镇小口头小学。
+>
+> 课间，院子里摆着大约100个小凳子，孩子们几乎人手一个暖宝。上课铃响了，二年级和三年级有两个班没回教室：一个班坐在小凳子上背课文，一个班在操场上跟着老师读英语。
+>
+> 一个四年级的孩子对中国青年报记者说：“教室里没有暖气，手冷！”
+>
+> 教室里没有任何取暖设施，原来的煤炉子拆了。一位老师说，他就带着孩子们在操场上跑步取暖。同在齐村镇的南雅握小学，电暖设备装好了，还没通电，拆下来的炉子和烟筒堆在教室门前；有家长说，孩子的后脚跟冻得皴裂、肿了。
+>
+> 原因是曲阳这一年给全县学校搞“煤改电”。招标开标日是10月12日，离11月15日供暖只剩一个月零三天。县教育局的负责人说：“我们会加班加点，争取早日把电接上。”
+>
+> 同一个冬天，山西。
+>
+> 忻州一名建筑工人夜里在室外烧煤取暖，因为“对大气形成污染”，被警方行政拘留5天。11月29日，当地把这作为首起违反大气污染防治法的案件处理。临汾，一个开三轮车卖散煤的小贩也被行拘。临汾城区划了155平方公里的禁煤区，可一些列入“煤改气”的社区，多日后仍然没有暖气。
+>
+> 那一年为什么这么急？2017年是《大气污染防治行动计划》，也就是“大气十条”的收官考核年。
+>
+> 也要公平地说：那一年的成绩是真的。北京PM2.5年均浓度从2013年的89.5微克每立方米降到58，目标完成。蓝天是真的，操场上那些冻裂的脚后跟也是真的。煤炉拆了，取暖设施却没到位；禁煤令下了，替代热源却没准备好。旧的有人负责拆，新的却没人接上来。最后，为这种管杀不管埋的执行方式付账的，是乡村小学生和烧煤取暖的工人。
+>
+> 就在曲阳的孩子在操场上读英语的同一天，12月4日，环保部向京津冀及周边“2+26”个城市发出一份特急文件：要“坚持以保障群众温暖过冬为第一原则”；煤改气、煤改电工程没完工的，继续用过去的燃煤取暖方式；“工业等领域用气用电必须为民用让路”。十一天后，环保部派出839个组、每组2人，到28个城市挨村核查供暖。
+>
+> 11月29日，烧煤的人被拘留。12月4日，文件说没完工的地方接着烧煤。中间隔了五天。
+>
+> 这份特急函是一次很快的纠偏。但它不是第一次。七年前，国务院办公厅就为同一类事发过紧急通知。那一次，一个县的电，是自己拉掉的。
+>
+> 4
+>
+> 2010年，“十一五”的最后一年，也是节能减排目标的考核年。
+>
+> 河北安平县发改局的账是这样的：全年能耗要同比下降6.6%，上半年只降了0.15%。时间紧，差距大。
+>
+> 办法很简单。从8月底起，安平全县“无差别限电”。据中新网报道，全县98条线路分三批轮流停电，每批一停就是22个小时，从晚上9点停到第二天晚上7点。居民用水也受了影响，水桶和发电机的销量猛涨；医院的检查设备不能随时启动，路口的红绿灯不亮。
+>
+> 按这个思路推下去，最节能的县，是一度电也不用的县。安平朝这个境界，一次迈出了22个小时。
+>
+> 这一次，连官方都看不下去了。中国社科院城市发展与环境研究所所长潘家华说“很荒谬”，有官媒斥为“纯属胡来”，《河北日报》把它归入“染绿的绿色政绩”，跟“绿漆刷荒山”是一回事。国家发改委要求河北核实情况，纠正安平的做法。9月5日，安平全县恢复供电。常务副县长石跃辉在随后的新闻通报会上说，限电政策“考虑不周密、做法简单化”，“对此深表歉意”。发改委也发文，要求各地避免采取停限居民和公共服务单位用电等“错误做法”。
+>
+> 安平打了样板，也挨了点名。一般人会以为，事情到此为止。
+>
+> 没有。年底到了。山西晋城的居民区接到停电14天的计划，后来缩成了1天。11月23日，国务院办公厅发出《关于确保居民生活用电和正常发用电秩序的紧急通知》，话说得很重：少数地区为完成节能减排任务限制居民生活用电，发改委等部门已经“明令禁止这种做法”；可“随着年底临近，还有少数地区为突击完成节能减排目标”，继续这样干，“必须立即纠正”。
+>
+> 明令禁止，禁不住；年底一到，突击照旧。文件一年发一次，年底年年都来。
+>
+> 2010年，红绿灯在安平灭了。2021年，红绿灯在沈阳灭了。中间隔了十一年，隔了一份国务院紧急通知和一份环保部特急函。
+>
+> 5
+>
+> 把这几份文件按时间排在一起：
+>
+> 2010年11月，国务院办公厅：为完成节能任务限制居民用电，“必须立即纠正”。
+>
+> 2017年12月，环保部特急函：“坚持以保障群众温暖过冬为第一原则”。
+>
+> 2021年7月，中共中央政治局：“纠正运动式‘减碳’，先立后破”。
+>
+> 2022年10月，二十大报告：“坚持先立后破”。
+>
+> 2026年4月，阳谷：先破。
+>
+> 文件一份比一份级别高，话一句比一句说得周全。冬天照样冷。
+>
+> 问题出在哪？阳谷的账本里就有答案。关停，有表可填：2026年4月，当地上报“完成了森泉热电燃煤机组淘汰退出”。接续供暖，却没有一张同样严格的验收表格：管供暖的执法局管不着热源，热力公司和新电厂没签协议，备用锅炉的方案没批下来。“关了没有”有人验收，“接上没有”没人验收。
+>
+> 这恰恰是“管杀不管埋”的问题所在：关停旧设备是硬任务，保障替代能力却成了软要求；完成指标有人签字，保障民众过冬却没有人兜底。
+>
+> 在那张表上，挨冻的人不占一格。
+>
+> 还有一个规律：纠偏总是跟在报道后面。2010年，中新网报道安平限电，国家发改委“迅速做出反应”。2017年，中国青年报12月5日报道曲阳的孩子在操场上课，曲阳当天就让11所还没通暖的学校先用炉子等临时办法取暖，第二天教育部要求立即整改。2026年，《焦点访谈》播出当晚，针对阳谷的省市联合调查组就成立了。
+>
+> 三次纠偏，都排在一篇报道后面。那么，报道没有到的地方呢？
+>
+> 清洁取暖没有错，关停小煤电也没有错。错的是顺序。文件上写的是先立后破，到了下面，总是先破；立不起来，就让人先冻着。
+>
+> “十四五”的关停任务，阳谷在2026年4月补交了。“十五五”从2026年开始，到2030年结束。下一个考核年，是2030年。
+>
+> 阳谷的两座电厂，一个关了，一个只有一台机组在试运行。电厂负责人告诉记者，今年冬天的供暖，仍然存在一定不确定性。
+>
+> 如果每次都要等到媒体曝光、民众受冻，才有人想起替代方案和兜底责任，那么问题就不只是执行中的疏漏，而是考核机制本身出了偏差：只考核旧的拆没拆，却不考核新的立没立；只追问任务完成没有，却不追问民众日子过得怎么样。
+>
+> 文件上写的是：先立后破。
+>
+> 阳谷人过的冬天是：破而不立，让你付出代价，再想办法收拾烂摊子。
+>
+> 被“抓壮丁”拉来应急那座电厂，目前还只是试运行。
+>
+> 这么多年，同样的问题发生了一次又一次，不纠正考核机制，同样的坑还要再踩多少遍？
 
 ## [@iamai_omni · 2026-12-20T03:16:23+00:00](<https://x.com/i/status/2134488053280604555>)
 
