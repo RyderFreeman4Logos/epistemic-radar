@@ -319040,6 +319040,46 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ92YuNbwAAIMvW?format=jpg&amp;name=orig>)
 
+## [@CCCCC1009CCC · 2026-12-20T08:52:09+00:00](<https://x.com/i/status/2134572553335369926>)
+
+<!-- radar-post {"author":{"handle":"CCCCC1009CCC","id":"2044905492116283392","name":"Chi-Chih Chang"},"kind":"repost","post_id":"2134572553335369926","post_url":"https://x.com/i/status/2134572553335369926","posted_at":"2026-12-20T08:52:09+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134555253643378765","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> @0xBakeer Love the gallery you build!! Thanks for that!!
+> Using the 3D render is really a good idea for visually comparing the quality of two models.&#32;
+>
+> I will start playing around different quantized models (e.g. 2-bit vs 3-bit) and see the difference!
+
+**Reply to** · <https://x.com/i/status/2134555253643378765> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
+## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
+
+<!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":96.621,"format":"video/mp4","height":3840,"id":"2134622346220904448","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4","width":2160}],"post_id":"2134637189506236817","post_url":"https://x.com/i/status/2134637189506236817","posted_at":"2026-12-20T13:09:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> airline wanted $19.99 for wifi so i coded on the flight offline from my phone instead.
+>
+> pretty sure this is the first full coding session with a frontier model completely local on a phone.
+>
+> ran pi against my own custom engine on the Samsung galaxy z fold 8 NPU.
+> qwen4-35b, ~20 tok/s, airplane mode, 35,000 ft.
+>
+> because the engine is pure c on the hexagon (no llama.cpp, no qnn), it can actually use the npu properly. so now you can do roughly claude code / opus-level work with zero internet.
+>
+> no wifi. no cloud. no lag. nothing leaves the phone.
+>
+> This is the future!
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
