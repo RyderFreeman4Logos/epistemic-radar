@@ -312820,7 +312820,7 @@
 
 ## [@tianyi · 2026-12-18T15:45:00+00:00](<https://x.com/i/status/2133951673626144982>)
 
-<!-- radar-post {"author":{"handle":"tianyi","id":"1473591","name":"Tianyi Cui"},"kind":"repost","media":[{"height":464,"id":"2133932072242921472","type":"photo","url":"https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg","width":1080}],"post_id":"2133951673626144982","post_url":"https://x.com/i/status/2133951673626144982","posted_at":"2026-12-18T15:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"tianyi","id":"1473591","name":"Tianyi Cui"},"kind":"repost","media":[{"height":464,"id":"2133932072242921472","type":"photo","url":"https://pbs.twimg.com/media/HZ0_6eTaQAAcWLl.jpg","width":1080}],"post_id":"2133951673626144982","post_url":"https://x.com/i/status/2133951673626144982","posted_at":"2026-12-18T15:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 最近总有人问我：为啥 DeepSeek V4.1 Flash 1214 模型发布时报告的 benchmark 跑分是用 Claude Code 跑的而不是用 DeepSeek Harness 跑的呢？
@@ -312829,7 +312829,7 @@
 >
 > 我们认为，训练模型在不同 Harness 上泛化的能力，有助于训练出更好的模型。DeepSeek 模型会不断提升泛化性，始终支持所有的主流 Agent Harness，做可良好支持所有 AI 应用的通用模型，绝对不会像某些模型一样只适配自家的 Harness 产品。
 
-**Reposted by** @dotey · repost time unknown
+**Reposted by** @songjun, @dotey · repost time unknown
 
 **Media**
 
