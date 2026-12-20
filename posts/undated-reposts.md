@@ -319304,7 +319304,7 @@
 
 ## [@jessi_cata · 2026-12-20T09:07:20+00:00](<https://x.com/i/status/2134576371448123811>)
 
-<!-- radar-post {"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"repost","links":["https://stoptherace.ai/","https://t.co/S3TQkjZ9uM","https://t.co/iabtJIm4bt","https://www.bscsbench.com/"],"media":[{"height":850,"id":"2134564475915456512","type":"photo","url":"https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png","width":987}],"post_id":"2134576371448123811","post_url":"https://x.com/i/status/2134576371448123811","posted_at":"2026-12-20T09:07:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"repost","links":["https://stoptherace.ai/","https://t.co/S3TQkjZ9uM","https://t.co/iabtJIm4bt","https://www.bscsbench.com/"],"media":[{"height":850,"id":"2134564475915456512","type":"photo","url":"https://pbs.twimg.com/media/HZ9_FNkb0AAxbO8.png","width":987}],"post_id":"2134576371448123811","post_url":"https://x.com/i/status/2134576371448123811","posted_at":"2026-12-20T09:07:20+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Scoring AI 2027, "Late 2026"
@@ -319318,7 +319318,7 @@
 >
 > score: 5/7
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @DKokotajlo · repost time unknown
 
 **Links** · <https://stoptherace.ai/> · <https://t.co/S3TQkjZ9uM> · <https://t.co/iabtJIm4bt> · <https://www.bscsbench.com/>
 
@@ -320188,6 +320188,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=orig>)
+
+## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
+
+<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> All I want for Christmas is for AI labs to pace for a day.
+>
+> Here's a proposal from Nightingale for how this could look: https://t.co/p9UVeH1fkv
+>
+> If there's anything I've learned working in tech, it's that nothing works the first time. I worry we're spending too much time theorizing about how to pace the frontier and not enough time learning from experience. Implementing and verifying pacing across thousand-person research orgs is going to be really hard, and I suspect many of the problems we'll encounter haven't even occurred to us yet.
+>
+> Christmas is admittedly quite soon, but even if we miss it, I think the broader idea of treating pacing itself as an iterative exercise is really important. I'd love to see the labs pick a day to try this together, see what breaks, and iterate.
+>
+> I'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency.
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+**A break from the AI race on Christmas Day**
+
+<!-- radar-text link_card.description -->
+> AI developers are invited to take a break from the AI race on Christmas Day, December 25th, 2026.
+
+**Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
