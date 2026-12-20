@@ -315859,6 +315859,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ4IrZGbEAADc0T?format=jpg&amp;name=orig>)
 
+## [@morallawwithin · 2026-12-19T05:09:38+00:00](<https://x.com/i/status/2134154166687916254>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2134154166687916254","post_url":"https://x.com/i/status/2134154166687916254","posted_at":"2026-12-19T05:09:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ruybxl","id":"2131917926857052160","name":"𓍼"},"kind":"quote","links":["https://t.co/bC7JYyLNbp"],"media":[{"duration":98.081,"format":"video/mp4","height":1280,"id":"2134071696965636096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134071696965636096/img/aGSZJRTxa39jLlP_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134071696965636096/vid/avc1/720x1280/LU_M6ohrickEF9O2.mp4","width":720}],"post_id":"2134071732516651171","post_url":"https://x.com/i/status/2134071732516651171","posted_at":"2026-12-18T23:42:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wakfesyen","id":"2039258598837043201","name":"coya ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐"},"kind":"original","media":[{"height":2048,"id":"2133883094319149056","type":"photo","url":"https://pbs.twimg.com/media/HZ0TXlUasAAgZXr.jpg","width":1536}],"post_id":"2133883100841320781","post_url":"https://x.com/i/status/2133883100841320781","posted_at":"2026-12-18T11:12:31+00:00"},"quotes":"https://x.com/i/status/2133883100841320781"},"quotes":"https://x.com/i/status/2134071732516651171","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Hey kids, this is called “hyperbolic growth,” this is what AI is gonna do
+
+**Quote** · <https://x.com/i/status/2134071732516651171>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+### [@ruybxl · 2026-12-18T23:42:04+00:00](<https://x.com/i/status/2134071732516651171>) · Quoted by [@morallawwithin](<https://x.com/i/status/2134154166687916254>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/bC7JYyLNbp
+
+**Quote** · <https://x.com/i/status/2133883100841320781>
+
+**Links** · <https://t.co/bC7JYyLNbp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134071696965636096/img/aGSZJRTxa39jLlP_.jpg>)](<https://video.twimg.com/amplify_video/2134071696965636096/vid/avc1/720x1280/LU_M6ohrickEF9O2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134071696965636096/vid/avc1/720x1280/LU_M6ohrickEF9O2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134071696965636096/img/aGSZJRTxa39jLlP_.jpg>)
+
+#### [@wakfesyen · 2026-12-18T11:12:31+00:00](<https://x.com/i/status/2133883100841320781>) · Quoted by [@ruybxl](<https://x.com/i/status/2134071732516651171>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> You spend so much of your youth rushing—rushing to figure out your purpose, rushing to be loved, rushing to turn every mistake into a lesson before the pain even fades. Nobody tells you that some chapters are meant to be lived slowly, even the messy ones.&#32;
+> Some nights are supposed to feel heavy because they are teaching you how much weight your heart can hold before it learns to let go. You don't have to be completely healed to start again; you just have to be brave enough to take one honest step forward while carrying everything that tried to keep you behind.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ0TXlUasAAgZXr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ0TXlUasAAgZXr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ0TXlUasAAgZXr?format=jpg&amp;name=orig>)
+
 ## [@DONOTACCEPTai · 2026-12-19T05:24:46+00:00](<https://x.com/i/status/2134157976072229105>)
 
 <!-- radar-post {"author":{"handle":"DONOTACCEPTai","id":"2118796914569134080","name":"Do Not Accept"},"kind":"repost","links":["https://DoNotAccept.ai","https://t.co/RYz3W6ZfJn","https://t.co/jrpq7SBugP"],"media":[{"duration":75.646,"format":"video/mp4","height":720,"id":"2134156609932947456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134156609932947456/img/jWMV79M4Uf9WcPyX.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134156609932947456/vid/avc1/1280x720/SEAeMT0hOvitLOZw.mp4","width":1280}],"post_id":"2134157976072229105","post_url":"https://x.com/i/status/2134157976072229105","posted_at":"2026-12-19T05:24:46+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
