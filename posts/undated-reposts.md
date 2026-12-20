@@ -315540,6 +315540,23 @@
 
 **Links** · <https://t.co/1o6nNtjejT> · <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 
+## [@JohnClarkLevin · 2026-12-19T02:38:47+00:00](<https://x.com/i/status/2134116203010658675>)
+
+<!-- radar-post {"author":{"handle":"JohnClarkLevin","id":"35693592","name":"John-Clark Levin"},"kind":"repost","post_id":"2134116203010658675","post_url":"https://x.com/i/status/2134116203010658675","posted_at":"2026-12-19T02:38:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This ought to be a much, much, bigger deal than the Coxon tweet.
+>
+> Neel is one of the top few AI interpretability researchers in the world, and led Google's work on that. He's highly ethical.
+>
+> Listen to Neel.
+>
+> Only bigger shoe to drop would be Chris Olah leaving Anthropic.
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@hd_nvim · 2026-12-19T02:43:52+00:00](<https://x.com/i/status/2134117484579946941>)
 
 <!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","post_id":"2134117484579946941","post_url":"https://x.com/i/status/2134117484579946941","posted_at":"2026-12-19T02:43:52+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -316574,6 +316591,23 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@ernest_goe · 2026-12-19T14:38:29+00:00](<https://x.com/i/status/2134297320862916761>)
+
+<!-- radar-post {"author":{"handle":"ernest_goe","id":"1341021649928253440","name":"INSPIRED 灵感哥"},"kind":"repost","links":["https://t.co/63Vo0WJfpU"],"media":[{"duration":60.1,"format":"video/mp4","height":1920,"id":"2134296122462269440","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134296122462269440/img/Bq1mkd4FRukYUkpx.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134296122462269440/vid/avc1/1076x1920/HoZ5F_OjmO9-s1Mx.mp4","width":1076}],"post_id":"2134297320862916761","post_url":"https://x.com/i/status/2134297320862916761","posted_at":"2026-12-19T14:38:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 愿所有爱都能撒满每个角落😇😇 https://t.co/63Vo0WJfpU
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/63Vo0WJfpU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134296122462269440/img/Bq1mkd4FRukYUkpx.jpg>)](<https://video.twimg.com/amplify_video/2134296122462269440/vid/avc1/1076x1920/HoZ5F_OjmO9-s1Mx.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134296122462269440/vid/avc1/1076x1920/HoZ5F_OjmO9-s1Mx.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134296122462269440/img/Bq1mkd4FRukYUkpx.jpg>)
+
 ## [@SluggyW · 2026-12-19T14:53:54+00:00](<https://x.com/i/status/2134301201348927684>)
 
 <!-- radar-post {"author":{"handle":"SluggyW","id":"1197529302759354368","name":"Alexander Slugworth ⏹️"},"kind":"repost","post_id":"2134301201348927684","post_url":"https://x.com/i/status/2134301201348927684","posted_at":"2026-12-19T14:53:54+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -316926,6 +316960,81 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@Vanzllll · 2026-12-19T19:22:45+00:00](<https://x.com/i/status/2134368859146846409>)
+
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://vanzll.github.io/blog/diffusion-rl/"],"media":[{"height":1129,"id":"2134368813093433344","type":"photo","url":"https://pbs.twimg.com/media/HZ7NIIwbMAAFaey.jpg","width":1342},{"height":1077,"id":"2134368824153841664","type":"photo","url":"https://pbs.twimg.com/media/HZ7NIx9boAA5k0U.jpg","width":1415},{"height":1112,"id":"2134368836795416577","type":"photo","url":"https://pbs.twimg.com/media/HZ7NJhDawAECYRM.jpg","width":1990},{"height":1116,"id":"2134368846710747136","type":"photo","url":"https://pbs.twimg.com/media/HZ7NKF_asAAqLyC.jpg","width":1997}],"post_id":"2134368859146846409","post_url":"https://x.com/i/status/2134368859146846409","posted_at":"2026-12-19T19:22:45+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 随着 Kling 4.5 Preview 的推出，我们release 了业界视角 Scaling Diffusion RL 的一些踩坑经验、 18条Insights 和训练配方（也感谢前段时间清华 TSAIL 邀请的talk）。欢迎阅读我们的经验报告和blog。
+>
+> DiT和BAGEL范式RL对于多模态生成越来越重要，下面总结一些核心insight:
+>
+> 1. MSE Loss 是这些算法的通用训练接口。MSE target 本质上是一个梯度提供者，而非真正想拟合到的终点。
+> 2. 现代优化器具有一定的尺度不变性，但样本之间梯度的相对尺度非常重要。梯度是矢量，相对尺度决定了聚合梯度的方向。
+> 3. 不同算法的梯度聚合保留率相当接近，核心差异反而在于单样本梯度响应率。单位输出力所激起的参数梯度可以相差几十倍。
+> 4. 调 KL 系数时，应该比较 KL 和 Policy Loss 的最终聚合梯度，而不是 Loss 数值。不同算法合适的 KL 系数可以相差几个数量级。
+>
+> 理解 Reverse Process RL
+>
+> 5. 去噪 MDP 的特殊之处在于，timestep 本身就为 credit assignment 提供了先验。越到去噪后期，reward 越能反映 action 接手的 state 有多好，而非 action 本身贡献了多少。
+>
+> 6. 训练的位置不等于收益的位置。我们的 Gated LoRA 实验：只训练第一个 timestep，推理时关闭第一步的 LoRA，仅开启第 2–8 步，仍能获得接近全部开启的收益（OCR reward 从 0.064 涨到 0.877）。
+> 7. Flow-GRPO-Fast 通过只训练少量高噪声 timestep，改善 credit assignment，而不仅仅是节省计算。但它对 timestep selection 非常敏感，尤其在视频任务中，需要调参，否则reward 往往完全不涨。我们建议选取0.95以上的高噪声区域。
+>
+> 理解 Forward Process RL
+>
+> 9. Forward RL 的本质是用预训练目标 + Importance Sampling 拟合 reward-tilted 分布，但其中隐藏着一股危险的前向–反向一致性力（Consistency Force）。
+>
+> 10. 一个有意思的 Self-Reflow 实验：完全消除 reward 信号差异，让模型用预训练目标拟合自己生成的 x₀ 分布（等价于设置所有点reward都是1）。此时期望输出力中严格只有一致性力，没有任何 reward 信号可学，理论上train reward应该不变，但 train reward 却在 5 个 update 内迅速崩溃。
+>
+> 11. DiffusionNFT 为什么需要正负双分支，以及为什么 reward 要居中到 0.5？本质上是在尝试跨样本抵消这股一致性力，但无法保证完全抵消。
+>
+> 12. NFT的reward center 必须是0.5。仅仅将 NFT 的 reward center 从 0.50 改成 0.51，直接导致训练崩溃。
+>
+> 13. 在正 MSE Loss 下，Off-policy 相比 On-policy 的本质区别是恢复力（Restoration）。NFT 通过 EMA 引入恢复力来稳定训练，但恢复力也会抵消 reward-improving 的梯度，这就是稳定性和效率之间的 trade-off。
+>
+> 理解 Mixed Forward-Reverse RL
+>
+> 14. DiffusionART 在梯度聚合之前就消除了一致性力，代价是引入了另一种 posterior–marginal bias。NFT 和 ART 其实各自承担了一种误差。
+>
+> 15. 每个 rollout 进行两次 update，本身就能提供恢复力。更有意思的是，在 ART 中，这股恢复力不仅能自适应模型的 drift，其单样本梯度响应率也会随 guidance 的响应率一起增长，大幅减少了手动调参的需求。
+>
+> 16. 模型越远离前向一致性，Forward RL 就越容易破坏模型已有的能力。少步蒸馏后的模型就是一个典型例子。
+>
+> 此外，我们还形式化了 Flow-GRPO-Fast 和 DiffusionART-Flash，并分享了后者在 MiniMax-H3 上的音视频联合生成 RL 后训练配方。
+>
+> 相比于提出一个新算法，这次更希望能帮助大家建立对 Diffusion RL 的底层理解，启发后续研究和工业界落地。专门花了不少时间写了一篇中英文 Blog，尽量用通俗易懂的语言，结合大量实验和公式推导把这些事情讲清楚。推荐直接阅读中文版 Blog！
+>
+> 欢迎交流讨论！
+>
+> Blog：https://t.co/VMu9oSjuqF
+>
+> Report：https://t.co/OkDsxnLw0K
+>
+> #Kling #KlingAI #Kling4.5 #AIGC #Diffusion #RL
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2612.26994> · <https://t.co/OkDsxnLw0K> · <https://t.co/VMu9oSjuqF> · <https://vanzll.github.io/blog/diffusion-rl/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7NIIwbMAAFaey?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7NIIwbMAAFaey.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7NIIwbMAAFaey?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ7NIx9boAA5k0U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7NIx9boAA5k0U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7NIx9boAA5k0U?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HZ7NJhDawAECYRM?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7NJhDawAECYRM.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7NJhDawAECYRM?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HZ7NKF_asAAqLyC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7NKF_asAAqLyC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7NKF_asAAqLyC?format=jpg&amp;name=orig>)
+
 ## [@ericneyman · 2026-12-19T19:31:10+00:00](<https://x.com/i/status/2134370977731780913>)
 
 <!-- radar-post {"author":{"handle":"ericneyman","id":"1520538457","name":"Eric Neyman"},"kind":"repost","post_id":"2134370977731780913","post_url":"https://x.com/i/status/2134370977731780913","posted_at":"2026-12-19T19:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"quote","post_id":"2134222401454166080","post_url":"https://x.com/i/status/2134222401454166080","posted_at":"2026-12-19T09:40:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011778418057294","post_url":"https://x.com/i/status/2134011778418057294","posted_at":"2026-12-18T19:43:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011766632018219","post_url":"https://x.com/i/status/2134011766632018219","posted_at":"2026-12-18T19:43:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011754900533341","post_url":"https://x.com/i/status/2134011754900533341","posted_at":"2026-12-18T19:43:45+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011743152353780"},"reply_to":"https://x.com/i/status/2134011754900533341"},"reply_to":"https://x.com/i/status/2134011766632018219"},"quotes":"https://x.com/i/status/2134011778418057294"},"quotes":"https://x.com/i/status/2134222401454166080","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -316973,14 +317082,23 @@
 
 ## [@trq212 · 2026-12-19T19:39:48+00:00](<https://x.com/i/status/2134373150502842773>)
 
-<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"zeeg","id":"15732699","name":"David Cramer"},"kind":"original","post_id":"2134360917555200122","post_url":"https://x.com/i/status/2134360917555200122","posted_at":"2026-12-19T18:51:11+00:00"},"reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
 
 <!-- radar-text text -->
 > @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.
 
-**Reply to** · <https://x.com/i/status/2134360917555200122> · link only
+**Reply to** · <https://x.com/i/status/2134360917555200122>
 
 **Reposted by** @wquguru · repost time unknown
+
+### [@zeeg · 2026-12-19T18:51:11+00:00](<https://x.com/i/status/2134360917555200122>) · Reply context for [@trq212](<https://x.com/i/status/2134373150502842773>)
+
+<!-- radar-text reply_post.text -->
+> is anyone building anything that isnt a toy anymore?
+>
+> games, programming languages, personal tools
+>
+> i get that using llms is fun but a lot of you are spending an enormous amount of money to produce software that will never get used
 
 ## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
 
@@ -317922,6 +318040,139 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134457271933419520/vid/avc1/1080x1920/iLxIHkVGSXH7ajjs.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134457271933419520/img/lY2CSAR9krHUwtAL.jpg>)
 
+## [@dubidubabap · 2026-12-20T01:17:41+00:00](<https://x.com/i/status/2134458181674033566>)
+
+<!-- radar-post {"author":{"handle":"dubidubabap","id":"1614496714030993414","name":"ByungJun Ahn"},"kind":"repost","post_id":"2134458181674033566","post_url":"https://x.com/i/status/2134458181674033566","posted_at":"2026-12-20T01:17:41+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 예전에도 썼지만 앤트로픽($ANT)의 다리오 아모데이는 실리콘밸리에서 가장 위선적이고 악질적인 경영자 중 한 명이라고 생각한다.
+>
+> 세상에서 가장 착한 척, 인류의 미래를 가장 걱정하는 척하면서 정작 본인 회사가 해온 짓들을 보면 기가 막힌다.
+>
+> 그동안 앤트로픽이 해온 일들을 정리해 봤다.
+>
+> 1. 해적판 도서 700만 부 이상 다운로드
+>
+> 불법 복제본이라는 사실을 인지하고도 대량으로 다운로드했다. 결국 관련 저작권 집단소송에서 15억 달러 규모의 합의에 이르렀다.
+>
+> 2. 전 세계 도서 파괴 프로젝트
+>
+> 프로젝트 파나마(Project Panama)라는 이름으로 수백만 권의 실물 도서를 사들여 책등을 잘라내고 스캔한 뒤 원본을 폐기했다. 내부 문서에는 전 세계 모든 책을 파괴적 방식으로 스캔하겠다는 목표까지 적혀 있었다.
+>
+> 3. 타사 서버에 무차별적인 데이터 수집 요청
+>
+> Freelancer에는 4시간 동안 350만 회, iFixit에는 하루 동안 약 100만 회의 접근 요청을 보냈다는 보도가 나왔다. 해당 기업들은 서버 부하와 무단 데이터 수집 문제를 공개적으로 제기했다.
+>
+> 4. 자기들 소스코드가 유출되자 대규모 저작권 신고
+>
+> 2026년 3월 자신들의 실수로 Claude Code 소스코드가 유출되자 저작권 침해 신고를 진행했다. 이 과정에서 정상적인 프로젝트를 포함한 GitHub 저장소 약 8,100개가 차단됐다. 이후 실수를 인정하고 97개를 제외한 신고를 철회했다.
+>
+> 남의 저작권과 자기들 저작권을 대하는 태도가 참 흥미롭다.
+>
+> 5. 경쟁사 인수설만으로 기존 고객사 공급 제한
+>
+> 2025년 6월 코딩 AI 업체 Windsurf가 OpenAI에 인수된다는 소문이 돌자 Claude 주요 모델의 직접 공급을 제한했다. 공동창업자가 인수설이 주요 이유였다고 직접 밝혔다. 정작 해당 인수는 무산됐다.
+>
+> 6. 경쟁사 AI 접근 차단
+>
+> 2025년 7월 OpenAI의 Claude API 접근을 약관 위반을 이유로 차단했다. 당시 OpenAI는 앤트로픽이 자사 API를 계속 이용할 수 있다고 밝혔다.
+>
+> 7. 유료 구독상품 사용량 광고 논란
+>
+> 월 100달러, 200달러짜리 Max 요금제를 Pro 대비 5배, 20배 사용량으로 홍보했다.
+>
+> 그런데 이 배수는 5시간 기준이었다. 소송 자료에 따르면 Sonnet 4의 주간 사용량은 각각 약 3.5배와 6배에 불과했다.
+>
+> 2026년 11월 미국 연방법원도 소비자가 오인할 소지가 있다고 판단해 관련 소송의 주요 청구가 계속 진행되도록 했다.
+>
+> 8. 유료 고객 사용량 제한 강화
+>
+> 2026년 3월 서버 수요가 증가하자 Pro와 Max 유료 구독자까지 피크 시간대 사용 한도를 축소했다. 이후 5월에 해당 제한을 해제했다.
+>
+> 9. 고객 모르게 AI 답변 성능 저하
+>
+> 2026년 6월 Fable 5에서 특정 연구 요청에 대해 사용자에게 알리지 않고 답변 성능을 떨어뜨리는 장치를 적용했다.
+>
+> 논란이 커지자 방식을 변경했고, 12월 18일 공식 발표에서 당시 결정이 잘못됐다고 스스로 인정했다.
+>
+> 10. 정상적인 유료 고객까지 계정 정지
+>
+> 2026년 12월 대규모 계정 단속 과정에서 정상 이용자들까지 차단했다. 유료 고객들의 항의가 이어졌고 앤트로픽 직원도 오인 차단을 인정했다.
+>
+> 11. AI 규제 강화를 위한 막대한 자금 투입
+>
+> 2026년 2월과 7월에 걸쳐 AI 규제를 지지하는 정책단체 Public First Action에 총 4,000만 달러를 기부했다.
+>
+> 12. 젠슨 황 청문회와 정치 후원
+>
+> 엔비디아($NVDA) 젠슨 황과 AI 규제 및 중국 반도체 수출 문제로 지속적으로 대립해 왔다.
+>
+> 미국 연방선거위원회 자료를 분석한 결과, 젠슨 황 청문회에 참여한 상원의원들을 대상으로 앤트로픽 직원 37명이 개인적으로 후원한 금액은 총 57만 8,600달러였다. 비교 대상인 나머지 AI 기업 6곳의 직원 후원금을 합친 것보다 많았다.
+>
+> 13. 자체 AI 안전 원칙 완화
+>
+> 2026년 2월 경쟁사들이 계속 개발을 진행하는 상황에서 자사만 개발을 중단하면 경쟁에서 뒤처질 수 있다는 이유로 기존의 일방적인 안전 의무를 완화했다.
+>
+> 14. 정부에 AI 개발 중단 권한 부여 요구
+>
+> 2026년 12월에는 자사를 포함한 최첨단 AI 개발사에 60–90일의 대기기간을 적용하고 정부가 모델 학습과 출시를 차단할 수 있도록 하는 법률을 지지한다고 밝혔다.
+>
+> 15. 후발주자들의 AI 연구개발 제한
+>
+> 그리고 이번 12월 18일 발표가 압권이다.
+>
+> 차기 Opus 모델부터 다음과 같은 LLM 사전학습 연구를 차단하겠다고 발표했다.
+>
+> - 학습 데이터 연구
+> - 토크나이저 개발
+> - 신규 모델 아키텍처 설계
+> - 최적화 알고리즘 개발
+> - 스케일링 연구
+>
+> 모델 크기와 관계없이 적용하며 차단된 작업은 구형 모델로 넘긴다.
+>
+> 이미 Fable 5.2부터는 공개 모델의 AI 연구개발 능력이 빠르게 향상되지 않도록 학습 방식까지 의도적으로 조정하고 있다고 밝혔다.
+>
+> 16. 자기들 내부 연구용 AI는 예외
+>
+> 이게 가장 웃긴 부분이다.
+>
+> 외부 연구자들이 적은 GPU로 고성능 AI를 개발할 수 있는 알고리즘을 발견하면 위험하지만, 자기들은 그 기술을 안전하게 관리할 수 있으니 내부 연구용 모델에는 해당 제한을 적용하지 않는다고 한다.
+>
+> 남들이 수백 년 동안 축적한 지식은 닥치는 대로 긁어모아 자기들 AI를 개발하고, 정작 후발주자들이 저비용으로 AI를 개발할 수 있는 기술을 연구하려고 하니 인류의 안전을 위해 막아야 한다는 것이다.
+>
+> 이미 천문학적인 자본과 컴퓨팅 자원, 데이터와 인재를 확보한 기업 입장에서 가장 두려운 게 무엇일까?
+>
+> 누군가 훨씬 적은 비용으로 자신들과 동등한 성능의 AI를 개발하는 것이다.
+>
+> 알고리즘 혁신 한 번으로 수천억 달러를 투자해 구축한 진입장벽이 무너질 수 있기 때문이다.
+>
+> AI 안전이라는 명분과 자신들의 경제적 이해관계가 참 절묘하게 일치한다.
+>
+> 이런 걸 보면 메타($META)의 마크 저커버그가 상대적으로 선녀처럼 느껴질 정도다.
+>
+> 물론 저커버그 역시 그동안 해온 행보를 보면 결코 선한 인물이라고 생각하지 않는다.
+>
+> 그래도 적어도 AI 오픈소스 생태계를 지속적으로 지원하겠다는 본인의 말은 꾸준히 행동으로 보여주고 있다.
+>
+> Llama 시리즈에 이어 올해도 Muse Glimmer, Muse Spark Open을 공개했고, 최근에는 Muse Glimmer 1.5 30B까지 Apache 2.0 라이선스로 공개했다.
+>
+> 실제로 일반 소비자가 사용하는 그래픽카드 한 장으로도 구동할 수 있는 모델이다.
+>
+> 개인이 직접 다운로드하고, 양자화하고, 파인튜닝하고, 자신의 연구 목적에 맞게 개조할 수 있다.
+>
+> 물론 메타 역시 오픈소스 생태계를 확대하는 것이 자사의 사업 전략에 유리하기 때문에 이러한 선택을 하는 것이다.
+>
+> 그래도 기업의 이익을 추구하는 과정에서 전 세계 개인 연구자와 개발자들에게 기술을 개방하고 새로운 기회를 제공한다는 점은 높게 평가할 만하다.
+>
+> 앞으로 AI가 인간의 지적 노동과 과학기술 발전에 차지하는 비중은 갈수록 커질 것이다.
+>
+> 그런 시대에 소수의 빅테크 기업이 어떤 지식을 습득할 수 있는지, 어떤 연구를 진행할 수 있는지, 어떤 기술을 개발할 수 있는지까지 결정하는 세상이 과연 안전한 세상일까?
+>
+> 이래서 오픈웨이트 모델과 로컬 AI 생태계가 반드시 살아남아야 한다고 생각한다.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@NVIDIAAI · 2026-12-20T01:18:18+00:00](<https://x.com/i/status/2134458337437864235>)
 
 <!-- radar-post {"author":{"handle":"NVIDIAAI","id":"740238495952736256","name":"NVIDIA AI"},"kind":"repost","links":["https://t.co/ff2GYvvuUv"],"media":[{"duration":24.665,"format":"video/mp4","height":1152,"id":"2134458110874177536","thumbnail_url":"https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4","width":2048}],"post_id":"2134458337437864235","post_url":"https://x.com/i/status/2134458337437864235","posted_at":"2026-12-20T01:18:18+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -317938,6 +318189,29 @@
 [![Video cover 1](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg>)
+
+## [@Balder13946731 · 2026-12-20T01:22:13+00:00](<https://x.com/i/status/2134459324412141971>)
+
+<!-- radar-post {"author":{"handle":"Balder13946731","id":"1814168337540435968","name":"Balder预言猫"},"kind":"repost","post_id":"2134459324412141971","post_url":"https://x.com/i/status/2134459324412141971","posted_at":"2026-12-20T01:22:13+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Anthropic就等着ARR暴跌吧，今天我已经听到很多人的反馈，Opus的safeguard已经生效了，果然不出所料，囊括的远远不止大模型的预训练和RL等，甚至包括Agent，语言模型的训练，甚至排序检索的embedding等等在传统MLE和SDE常用的步骤都会触发降级。而且不是research，而是普通的代码工作。
+>
+> 这就相当于大批企业不再能使用Opus最好的模型，这些token全部被换成了劣质产品。所以现在你用Claude，所有产品的性能都严格低于Neon，Astra，Sol和Deepseek。
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@xdanger · 2026-12-20T01:55:34+00:00](<https://x.com/i/status/2134467717042221516>)
+
+<!-- radar-post {"author":{"handle":"xdanger","id":"1166571","name":"Yunjie"},"kind":"repost","post_id":"2134467717042221516","post_url":"https://x.com/i/status/2134467717042221516","posted_at":"2026-12-20T01:55:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 三体文明为了自身的安全、为了保持自己暂时领先的科技优势，暗中干扰对撞机结果，让地球物理学家以为规律不存在。等大家发现时在扰乱我的模型时，索性彻底摊牌，把“你们是虫子”打在视网膜上 ……&#32;
+> 是的，“visible to the user”。
+
+**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@dingyi · 2026-12-20T01:56:00+00:00](<https://x.com/i/status/2134467824014004471>)
 
@@ -318184,6 +318458,192 @@
 > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc
 
 **Links** · <https://github.com/the-shop/mitnc> · <https://t.co/bxZdYJksqe>
+
+## [@Tracy_Wen_Liu · 2026-12-20T03:22:44+00:00](<https://x.com/i/status/2134489653143024127>)
+
+<!-- radar-post {"author":{"handle":"Tracy_Wen_Liu","id":"248151058","name":"Tracy Wen Liu"},"kind":"repost","post_id":"2134489653143024127","post_url":"https://x.com/i/status/2134489653143024127","posted_at":"2026-12-20T03:22:44+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 你看到那么多文章教亚裔怎么游行，怎么更礼貌,更政治正确。
+> 一看现实，全球这么多场游行，没烧一台车，没抢一家店，没打死打伤一个路人，游行完了连垃圾都捡走了。
+> 既然都出来游行了，当然是愤怒的，是激动的，是有诉求的，是冒犯的。
+> 我们要争取更多权力，就必然有人要让渡出更多权力。
+> 有人觉得被冒犯了才是对的。
+> 不然以为是过家家吗？
+
+**Reposted by** @suwakopro · repost time unknown
+
+## [@AndrewCurran_ · 2026-12-20T06:02:48+00:00](<https://x.com/i/status/2134529934475538477>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-20T06:02:48.000Z","id":"2134508097041543168","modified_at":"2026-12-20T06:02:48.000Z","title":"Aladdin's Lamp"},"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/bW4fDUG5Gz","https://x.com/i/article/2134508097041543168"],"post_id":"2134529934475538477","post_url":"https://x.com/i/status/2134529934475538477","posted_at":"2026-12-20T06:02:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/bW4fDUG5Gz
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/bW4fDUG5Gz> · <https://x.com/i/article/2134508097041543168>
+
+**Article** · Aladdin's Lamp
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> When I was a beggarly boy / And lived in a cellar damp, / I had not a friend nor a toy, / But I had Aladdin’s lamp
+> — James Russell Lowell
+> Jack Clark has updated his RSI timelines once again. In his
+
+## [@So8res · 2026-12-20T06:12:45+00:00](<https://x.com/i/status/2134532439666270287>)
+
+<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2134532439666270287","post_url":"https://x.com/i/status/2134532439666270287","posted_at":"2026-12-20T06:12:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"latenightercom","id":"1756810535243546624","name":"LateNighter"},"kind":"original","links":["https://t.co/G3DQILMI9x"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134530888813994133","post_url":"https://x.com/i/status/2134530888813994133","posted_at":"2026-12-20T06:06:36+00:00"},"quotes":"https://x.com/i/status/2134530888813994133","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> People are noticing.
+
+**Quote** · <https://x.com/i/status/2134530888813994133>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@latenightercom · 2026-12-20T06:06:36+00:00](<https://x.com/i/status/2134530888813994133>) · Quoted by [@So8res](<https://x.com/i/status/2134532439666270287>)
+
+<!-- radar-text quote_post.text -->
+> Timothée Chalamet goes off-script at SNL goodnights, warns of AI threat: "Because we don't all want to fucking die" Watch: https://t.co/G3DQILMI9x
+
+**Links** · <https://t.co/G3DQILMI9x>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
+
+## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
+
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"original","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 并不同意，Diffusion并不是只能用MDP + policy gradient的形式来做RL。更符合diffusion本质的RL范式是前向过程RL或者混合前向-反向过程的RL。这种范式下， 无论去燥过程如何， 算出来的策略梯度可以是高度一致的， 具体可以看我的blog和insight report：https://t.co/VMu9oSjuqF     https://t.co/OkDsxnLw0K
+
+**Quote** · <https://x.com/i/status/2134223196832272791>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes**
+
+<!-- radar-text link_card.description -->
+> Observations, insights, and recipes for scaling diffusion reinforcement learning.
+
+**Links** · <https://arxiv.org/abs/2612.26994> · <https://t.co/OkDsxnLw0K> · <https://t.co/VMu9oSjuqF> · <https://t.co/eozTTVPcXK> · <https://vanzll.github.io/blog/diffusion-rl/>
+
+### [@vtaohu · 2026-12-19T09:43:56+00:00](<https://x.com/i/status/2134223196832272791>) · Quoted by [@Vanzllll](<https://x.com/i/status/2134535186893410376>)
+
+<!-- radar-text quote_post.text -->
+> Will DePue 说 diffusion 在 RL 时代是个很糟糕的架构，反复强调 clean conditionals 的重要性。
+>
+> 这里有个值得展开的问题。早在 2023 年，DDPO 就已经能精确计算每一步去噪的条件概率密度了，那 diffusion 做 RL 相比 autoregressive model 到底难在哪里？
+>
+> 有一个挺反直觉的现象。Diffusion 两次生成完全相同的图片，拿到完全相同的奖励，算出来的策略梯度却可能方向相反。
+>
+> &#91;先看一个 Text-Image-Text 的例子]
+>
+> 假设我们训练一个能够画图辅助推理的多模态模型，让它先规划三个球的位置，再画图，最后根据图片回答哪个球在最左边。
+>
+> Text 1：从左到右依次放置红球、蓝球、绿球。
+>
+> Image：🔴 🔵 🟢
+>
+> Text 2：最左边的是红球。
+>
+> 三个阶段全部正确，Reward = 1，否则为 0。
+>
+> 如果采用纯 AR 模型，把图片也离散化成 visual tokens，那么整个生成过程就是一条 token 序列。
+>
+> 每一步都以已经生成的内容为条件，预测下一个 token。训练时，把完整的图文 token 序列送回模型，一次 forward 就可以并行计算所有 token 的 log probability。
+>
+> 这是我理解的 clean conditionals。模型最终输出的内容，恰好也是 RL 可以直接计算概率的决策序列。
+>
+> &#91;DDPO 已经解决了什么？]
+>
+> 现在把中间的图像生成换成 diffusion。
+>
+> 模型从随机噪声出发，经过 20 步去噪，逐渐生成三个球，最后再由语言模型读图回答。
+>
+> DDPO 的做法很巧妙。它把每一步去噪看作一个 action，把当前带噪图像看作 state。
+>
+> 对于采用随机高斯转移的扩散模型，每一步的条件概率密度都可以精确计算。于是我们可以直接用最终奖励，对整条去噪轨迹做 policy gradient。
+>
+> 这在数学上完全成立，甚至可以得到无偏的梯度估计。
+>
+> 但这里多了一组最终用户看不到的隐变量，也就是中间的去噪轨迹。
+>
+> &#91;同一张图，为什么梯度方向会相反？]
+>
+> 用一个简化的例子说明。
+>
+> 假设有两条不同的去噪路径 A 和 B，都能生成完全相同的三个球。
+>
+> 路径 A 的概率为 θ，路径 B 的概率为 0.4 − θ。其余结果的概率保持不变。
+>
+> 当 θ = 0.2 时，两条路径各占 20%。
+>
+> 无论怎么调整 θ，生成这张图的总概率始终是 40%。所以如果能直接对最终图像的概率求梯度，结果应该是 0。
+>
+> 但如果按照 DDPO 的方式，对采样得到的轨迹计算 log probability 的梯度，就会出现下面的结果。
+>
+> 采样到路径 A，梯度是 +5。
+>
+> 采样到路径 B，梯度是 −5。
+>
+> 两次生成了完全相同的图片，Reward 都是 1，模型却收到了方向相反的更新信号。
+>
+> 平均起来当然还是 0。但在有限的采样预算下，模型需要额外的样本才能抵消这部分噪声。
+>
+> 这就是隐藏生成路径引入的额外梯度方差。标准离散 AR 模型在给定完整 token 序列后，生成路径也就确定了。
+>
+> &#91;还有一个容易忽略的区别，KL 到底约束了什么？]
+>
+> 做 RL 后训练时，我们通常希望模型提高奖励的同时，保留原始模型的能力，所以会加入 KL regularization。
+>
+> 对于 AR 模型，根据概率的 chain rule，逐 token 的条件 KL 取期望再求和，恰好等于整个输出序列分布的 KL。
+>
+> 但对于 diffusion，把每一步去噪的 KL 累加起来，约束的是整个去噪轨迹的分布。
+>
+> 即使两个模型生成最终图片的分布完全一样，只要它们生成这些图片的路径不同，训练时依然可能受到 KL 惩罚。
+>
+> NeurIPS 2023 的 DPOK 已经证明，轨迹 KL 是最终图像 KL 的一个上界。
+>
+> 这也意味着，精确计算每一步的条件概率，依然无法保证我们精确约束了真正关心的输出分布。
+>
+> &#91;Diffusion 还能不能做好多模态 RL？]
+>
+> 当然可以。
+>
+> 今年的 UniGRPO 在 BAGEL 上联合优化了 AR 文字推理和 Flow Matching 图像生成。开启文字推理后，作者报告的 GenEval 成绩如下。
+>
+> SFT：0.82
+> 只优化图像生成：0.86
+> 只优化文字推理：0.88
+> 联合优化：0.90
+>
+> 不过，这项工作主要验证了先推理再画图的单轮任务。对于反复读图、推理、修改图像的多轮交互，如何高效分配奖励仍然是一个开放问题。
+>
+> &#91;Diffusion 能不能也拥有 Clean Semantic Conditionals？]
+>
+> 回到三个球的例子。决定有几个球、每个球是什么颜色、放在什么位置，这些决策都可以显式表示。
+>
+> AR 模型可以先生成一组结构化的语义决策。
+>
+> Red ball, x = 0.2
+> Blue ball, x = 0.5
+> Green ball, x = 0.8
+>
+> 再交给 diffusion 完成形状、材质、光照和纹理的生成。
+>
+> 语义规划与视觉渲染分离已经有不少前作。这里更值得研究的是，显式建模这些语义决策，能否减少 RL 中由隐藏生成路径引入的梯度方差？
+>
+> 可以固定训练数据、模型规模和计算预算，比较直接优化去噪轨迹、只优化语义规划，以及分层优化两者这三种方案，观察梯度信噪比、单位 GPU-hour 的奖励增益和组合泛化能力。
+>
+> 如果这条路走得通，未来多模态模型里哪些决策交给 AR，哪些交给 diffusion，可能会比选择哪一种生成范式更重要。
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
