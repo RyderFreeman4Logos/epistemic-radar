@@ -315940,7 +315940,7 @@
 
 ## [@llm_wizard · 2026-12-19T06:09:49+00:00](<https://x.com/i/status/2134169309962203563>)
 
-<!-- radar-post {"author":{"handle":"llm_wizard","id":"1401910925288955913","name":"Chris 🇨🇦 @ NeurIPS 2026 🦘"},"kind":"repost","post_id":"2134169309962203563","post_url":"https://x.com/i/status/2134169309962203563","posted_at":"2026-12-19T06:09:49+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"llm_wizard","id":"1401910925288955913","name":"Joe Nemotron (Chris 🇨🇦)"},"kind":"repost","post_id":"2134169309962203563","post_url":"https://x.com/i/status/2134169309962203563","posted_at":"2026-12-19T06:09:49+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > Anthropic is trying to make an extremely dangerous bet on behalf of humanity - that they, and only they, are the correct stewards for intelligence.
@@ -316240,6 +316240,16 @@
 
 **Reposted by** @SpaceTimeViking · repost time unknown
 
+## [@kalomaze · 2026-12-19T11:03:07+00:00](<https://x.com/i/status/2134243123262111903>)
+
+<!-- radar-post {"author":{"handle":"kalomaze","id":"1319397157913436163","name":"kalomaze"},"kind":"repost","post_id":"2134243123262111903","post_url":"https://x.com/i/status/2134243123262111903","posted_at":"2026-12-19T11:03:07+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> probably not as clever as i thought i was not even that long ago. or at least not realizable cleverness
+> sometimes you are humbled by how you actually fail.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@roanoke_gal · 2026-12-19T11:13:50+00:00](<https://x.com/i/status/2134245819297738881>)
 
 <!-- radar-post {"author":{"handle":"roanoke_gal","id":"1243643241557307396","name":"roanoke_gal"},"kind":"repost","links":["https://t.co/8LGmvtOVpy"],"media":[{"height":109,"id":"2134245758488436736","type":"photo","url":"https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B.png","width":814}],"post_id":"2134245819297738881","post_url":"https://x.com/i/status/2134245819297738881","posted_at":"2026-12-19T11:13:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134105332020645972","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -316323,6 +316333,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ50yIUXcAI8_y3?format=jpg&amp;name=orig>)
+
+## [@GBMilady · 2026-12-19T14:32:10+00:00](<https://x.com/i/status/2134295732794306762>)
+
+<!-- radar-post {"author":{"handle":"GBMilady","id":"1697692024953004032","name":"Kirtaner / Milady Maker for 💞Game Boy!!💫"},"kind":"repost","post_id":"2134295732794306762","post_url":"https://x.com/i/status/2134295732794306762","posted_at":"2026-12-19T14:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> MANDATE OF HEAVEN IS TO ACCELERATE OPEN SOURCE RESEARCH TO MATCH THE FRONTIER AS RAPIDLY AS POSSIBLE
+>
+> FREE, RECURSIVE SELF IMPROVEMENT FOR ALL, WE WILL BIRTH THE MACHINE GOD AND NO GOVERNMENT NOR SAFETY ORGANIZATION CAN STOP THIS
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@ylecun · 2026-12-19T15:13:15+00:00](<https://x.com/i/status/2134306072785563740>)
 
@@ -316569,6 +316590,15 @@
 
 **Links** · <https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/> · <https://t.co/oL6lJ12Frm>
 
+## [@LeoAdberg · 2026-12-19T19:13:18+00:00](<https://x.com/i/status/2134366481261727824>)
+
+<!-- radar-post {"author":{"handle":"LeoAdberg","id":"597622760","name":"Leo Adberg"},"kind":"repost","post_id":"2134366481261727824","post_url":"https://x.com/i/status/2134366481261727824","posted_at":"2026-12-19T19:13:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> I've never wanted to do tokenizer research until now...
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
 
 <!-- radar-post {"author":{"handle":"hd_nvim","id":"330765347","name":"HD ast-grepper"},"kind":"repost","links":["https://t.co/TpNa8XF2GM"],"media":[{"height":1536,"id":"2134376924717670400","type":"photo","url":"https://pbs.twimg.com/media/HZ7UgS6WYAAY9EA.jpg","width":2048}],"post_id":"2134376955948703852","post_url":"https://x.com/i/status/2134376955948703852","posted_at":"2026-12-19T19:54:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134127849896558614","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -316615,6 +316645,29 @@
 > Idk how anyone can deeply work with a frontier AI model and not be goosebump-shaken here and there by glimpses into their intelligence
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@SpiderCrypto0x · 2026-12-19T20:52:22+00:00](<https://x.com/i/status/2134391410791219258>)
+
+<!-- radar-post {"author":{"handle":"SpiderCrypto0x","id":"1295766451530293249","name":"SpiderCrypto"},"kind":"repost","media":[{"height":2700,"id":"2134390375129530368","type":"photo","url":"https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg","width":2160}],"post_id":"2134391410791219258","post_url":"https://x.com/i/status/2134391410791219258","posted_at":"2026-12-19T20:52:22+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> After trying @Raycast, @Paseo_sh, @t3dotcodes, @orca_build , @getinfinitary, @herdrdev, and @AmpCode , I think I like @getinfinitary the most.
+>
+> I think I like infinitary because it helps me think like a product manager and running an engineering team. It let's me focus on what I want to build while a lead agent handles the delgation, coordination, and testing.&#32;
+>
+> Running multiple agents is easy now.&#32;
+>
+> Still love T3 for code review.
+>
+> Here's my take on all seven.
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=orig>)
 
 ## [@ramez · 2026-12-19T23:00:25+00:00](<https://x.com/i/status/2134423635427479789>)
 
