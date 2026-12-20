@@ -316985,6 +316985,29 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@LeonShenul · 2026-12-19T16:38:34+00:00](<https://x.com/i/status/2134327540164825121>)
+
+<!-- radar-post {"author":{"handle":"LeonShenul","id":"1431131100429041665","name":"Leon Shen"},"kind":"repost","links":["https://t.co/z2ZmS0zr3x"],"media":[{"height":774,"id":"2134327534288318464","type":"photo","url":"https://pbs.twimg.com/media/HZ6nlZOXMAAbtia.jpg","width":1206},{"height":1185,"id":"2134327534279868416","type":"photo","url":"https://pbs.twimg.com/media/HZ6nlZMWQAAmoxp.jpg","width":1206}],"post_id":"2134327540164825121","post_url":"https://x.com/i/status/2134327540164825121","posted_at":"2026-12-19T16:38:34+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 捂嘴的国家就是这么暗黑荒诞
+>
+> 而笃信骗子的傻子就是那么愚蠢而不自知 https://t.co/z2ZmS0zr3x
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Links** · <https://t.co/z2ZmS0zr3x>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ6nlZOXMAAbtia?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ6nlZOXMAAbtia.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ6nlZOXMAAbtia?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ6nlZMWQAAmoxp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ6nlZMWQAAmoxp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ6nlZMWQAAmoxp?format=jpg&amp;name=orig>)
+
 ## [@blackanger · 2026-12-19T16:49:52+00:00](<https://x.com/i/status/2134330384112554252>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-19T16:49:52.000Z","id":"2134329408408403968","links":["https://github.com/anthropics/rattle","https://news.ycombinator.com/item?id=50953345","https://www.reddit.com/r/rust/comments/1yo3172/anthropics_rattle_language/"],"modified_at":"2026-12-19T16:52:32.000Z","title":"Rattle 初探：人类不再逐行看代码，Anthropic 为何重造 Rust（上）"},"author":{"handle":"blackanger","id":"7755562","name":"AlexZ 🦀"},"kind":"repost","links":["https://t.co/xPR3ZdVUiN","https://x.com/i/article/2134329408408403968"],"post_id":"2134330384112554252","post_url":"https://x.com/i/status/2134330384112554252","posted_at":"2026-12-19T16:49:52+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -319000,6 +319023,39 @@
 [![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
 
 [Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
+
+## [@Jaxonrexyu · 2026-12-20T07:43:08+00:00](<https://x.com/i/status/2134555185179476448>)
+
+<!-- radar-post {"author":{"handle":"Jaxonrexyu","id":"1651999796427919360","name":"下帝"},"kind":"repost","media":[{"height":1661,"id":"2134554915490217984","type":"photo","url":"https://pbs.twimg.com/media/HZ92YuNbwAAIMvW.jpg","width":1080}],"post_id":"2134555185179476448","post_url":"https://x.com/i/status/2134555185179476448","posted_at":"2026-12-20T07:43:08+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
+
+<!-- radar-text text -->
+> 教大家一个在国内维权的另类思路：利用习近平来维权！
+>
+> 众所周知在中国维权，打12345解决不了太大的问题。
+>
+> 你可以准备一本《习近平谈治国理政》或相关理论学习读本。不想花钱，也可以咨询当地街道办要一本。
+>
+> 然后，前往有关行政机关时记得打开手机录音留存交流内容。
+>
+> 表明自己是理论学习的积极拥护者，想了解工作人员是否认真落实相关学习要求。
+>
+> 然后问它一个问题：
+>
+> “党的十九大明确提出的全面深化改革总目标是什么？”
+>
+> 99.99%工作人员都回答不上来，就可以去党委组织部举报它，要求核查相关理论学习落实情况。
+>
+> 当然，欠薪、消费纠纷等具体问题，还是要通过劳动监察、市场监管等法定渠道同步投诉，保留录音、书面材料和受理记录，马上就给你解决了。
+>
+> 既然理论学习这么重要，那就不妨认真检查一下，究竟有没有学进去。
+
+**Reposted by** @Reborn_in_Dawn · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ92YuNbwAAIMvW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ92YuNbwAAIMvW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ92YuNbwAAIMvW?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
