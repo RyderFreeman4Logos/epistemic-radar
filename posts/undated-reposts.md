@@ -75906,6 +75906,15 @@
 <!-- radar-text quote_post.text -->
 > Has anyone said useful concise things I should read about the Newsom EO yet
 
+## [@willdepue · 2026-05-23T08:32:09+00:00](<https://x.com/i/status/2058103681124282509>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2058103681124282509","post_url":"https://x.com/i/status/2058103681124282509","posted_at":"2026-05-23T08:32:09+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> i just want to shake people awake. this is it! the computers are speaking! they solve Erdos problems! they think for hours! code is no longer hand-written! wake up! gradient descent on deep neural networks shows no sign of plateau! this is it!
+
+**Reposted by** @willdepue · repost time unknown
+
 ## [@nakamori222 · 2026-05-23T08:37:08+00:00](<https://x.com/i/status/2058104934177063421>)
 
 <!-- radar-post {"author":{"handle":"nakamori222","id":"1761423076850589696","name":"Nakamori"},"kind":"repost","post_id":"2058104934177063421","post_url":"https://x.com/i/status/2058104934177063421","posted_at":"2026-05-23T08:37:08+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -115406,6 +115415,24 @@
 [![Photo 2](<https://pbs.twimg.com/media/HSDvorFbMAAQgsV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HSDvorFbMAAQgsV.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HSDvorFbMAAQgsV?format=jpg&amp;name=orig>)
+
+## [@fchollet · 2026-09-13T01:06:37+00:00](<https://x.com/i/status/2098941385579897285>)
+
+<!-- radar-post {"author":{"handle":"fchollet","id":"68746721","name":"François Chollet"},"kind":"repost","post_id":"2098941385579897285","post_url":"https://x.com/i/status/2098941385579897285","posted_at":"2026-09-13T01:06:37+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> If there really is a high chance of AI leading to the extinction of humanity within years/decades, then the only rational stance towards safety monitoring and research pacing should be stringent, top-down government involvement and universally ratified international treaties. Similar to what we have been doing for a long time with nuclear energy and nuclear weapons non-proliferation.
+>
+> If that's not what we're doing, then we must infer that the risk isn't being seriously considered by anyone involved.
+>
+> There are only two options that make sense here:
+>
+> 1. The near-term species extinction risk is real and we are taking it seriously, with maximally heavy-handed regulation.
+> 2. The extinction risk isn't real, actual risks are mild, so we're only pursuing mild safety measures and self-certification.
+>
+> But you cannot say "yes this is likely to end humanity in your lifetime, and we're going to completely wing it." That is simply not rational.
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@eli_lifland · 2026-09-13T01:37:54+00:00](<https://x.com/i/status/2098949260108870063>)
 
@@ -314128,6 +314155,48 @@
 
 **Reposted by** @songjun · repost time unknown
 
+## [@wfithian · 2026-12-18T22:28:26+00:00](<https://x.com/i/status/2134053201192083610>)
+
+<!-- radar-post {"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"repost","post_id":"2134053201192083610","post_url":"https://x.com/i/status/2134053201192083610","posted_at":"2026-12-18T22:28:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"reply","post_id":"2134051952262582629","post_url":"https://x.com/i/status/2134051952262582629","posted_at":"2026-12-18T22:23:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jacksmith9wn8","id":"2106394998728019968","name":"Butlerian Jihadist"},"kind":"reply","post_id":"2134048590641168800","post_url":"https://x.com/i/status/2134048590641168800","posted_at":"2026-12-18T22:10:07+00:00","reply_context":"inline","reply_post":{"author":{"handle":"wfithian","id":"48735125","name":"Will Fithian"},"kind":"quote","post_id":"2134030208957063547","post_url":"https://x.com/i/status/2134030208957063547","posted_at":"2026-12-18T20:57:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936"},"reply_to":"https://x.com/i/status/2134030208957063547"},"reply_to":"https://x.com/i/status/2134048590641168800"},"reply_to":"https://x.com/i/status/2134051952262582629","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I’m also not sure it’s been explained to Trump that the plan is to build machines that are much smarter and faster than we are, give them robot bodies, and hope they’ll be nice to us forever. For all his many flaws, he actually does seem like the type of guy who would spot the problems with that.
+
+**Reply to** · <https://x.com/i/status/2134051952262582629>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@wfithian · 2026-12-18T22:23:28+00:00](<https://x.com/i/status/2134051952262582629>) · Reply context for [@wfithian](<https://x.com/i/status/2134053201192083610>)
+
+<!-- radar-text reply_post.text -->
+> Trump is undoubtedly an obstacle but I think people widely underestimate the odds that he just cuts the AI bros loose.&#32;
+>
+> He turned on Musk, why should he go down with the ship for the All-In podcasters? Also, they’re rational actors themselves and could change their tune anytime.
+>
+> At some point all the cyberattacks may even start to rattle the stock market. It’s not like he’s a successionist dead-ender, and judging from the Huang affair it’s not at all clear he’s even particularly invested in China hawkery.
+>
+> Besides that, there’s a lot that states can do; Democrats have a supermajority in California and are moving pretty fast now.
+
+**Reply to** · <https://x.com/i/status/2134048590641168800>
+
+#### [@jacksmith9wn8 · 2026-12-18T22:10:07+00:00](<https://x.com/i/status/2134048590641168800>) · Reply context for [@wfithian](<https://x.com/i/status/2134051952262582629>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @wfithian Unfortunately Trump is still president. So you don't have a rational actor in charge. The emphasis must be on accumulating bipartisan consensus to over rule trump. If it can be done for Epstien it can be done for AI
+
+**Reply to** · <https://x.com/i/status/2134030208957063547>
+
+##### [@wfithian · 2026-12-18T20:57:04+00:00](<https://x.com/i/status/2134030208957063547>) · Reply context for [@jacksmith9wn8](<https://x.com/i/status/2134048590641168800>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> This whole thread is a must read from a world-leading interpretability expert, on why he is quitting Google. In brief, the AI industry’s safety efforts are in a shambles and lagging far behind capabilities.&#32;
+>
+> What’s jarring is the limp policy recommendation to “slow the pace,” totally incongruous with the thread’s pervasive tone of desperation and dread. If he believes all he is saying here, wouldn’t any reasonable person conclude that, right now, it’s unsafe for the industry to go on training new models at any speed?
+>
+> So why on earth won’t Nanda join a bipartisan majority of U.S. citizens and call for a pause?
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
 ## [@OpenAI · 2026-12-18T22:30:17+00:00](<https://x.com/i/status/2134053666172940345>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"From better models to faster inference with Etched","url":"https://openai.com/index/faster-inference-with-etched/"},"links":["https://openai.com/index/faster-inference-with-etched/","https://t.co/ExPKZ017wQ"],"post_id":"2134053666172940345","post_url":"https://x.com/i/status/2134053666172940345","posted_at":"2026-12-18T22:30:17+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -314236,6 +314305,15 @@
 **Quote** · <https://x.com/i/status/2134021743765508577> · archived separately
 
 **Reposted by** @robbensinger · repost time unknown
+
+## [@dominicknero · 2026-12-18T23:34:58+00:00](<https://x.com/i/status/2134069944182505539>)
+
+<!-- radar-post {"author":{"handle":"dominicknero","id":"51968169","name":"dom nero"},"kind":"repost","post_id":"2134069944182505539","post_url":"https://x.com/i/status/2134069944182505539","posted_at":"2026-12-18T23:34:58+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Avengers Doomsday is a really meaningful film about how if you are a good person who performs good deeds your entire life, if you then try to do one nice thing for yourself, you will literally end the entire universe. What a powerful message
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@HumanHarlan · 2026-12-18T23:41:00+00:00](<https://x.com/i/status/2134071462889988307>)
 
@@ -316231,6 +316309,17 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ44Z0UXgAAiWYw?format=jpg&amp;name=orig>)
 
+## [@Miles_Brundage · 2026-12-19T09:04:58+00:00](<https://x.com/i/status/2134213388331053059>)
+
+<!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","post_id":"2134213388331053059","post_url":"https://x.com/i/status/2134213388331053059","posted_at":"2026-12-19T09:04:58+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Nothing about frontier AI makes any sense if you start from the premise that catastrophic risks from AI are a fake concern made up to raise money
+>
+> From that false premise, people derive many even falser conclusions (that capabilities will stall, that there are simple fixes, etc.)
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@minimalvavisco · 2026-12-19T10:47:58+00:00](<https://x.com/i/status/2134239310152958045>)
 
 <!-- radar-post {"author":{"handle":"minimalvavisco","id":"1922922548347498496","name":"Malvavisc0"},"kind":"repost","post_id":"2134239310152958045","post_url":"https://x.com/i/status/2134239310152958045","posted_at":"2026-12-19T10:47:58+00:00","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
@@ -316268,6 +316357,49 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B.png>)
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
+
+## [@Benedict_Q · 2026-12-19T12:01:09+00:00](<https://x.com/i/status/2134257728323207667>)
+
+<!-- radar-post {"author":{"handle":"Benedict_Q","id":"331897107","name":"Benedict Quartey"},"kind":"repost","post_id":"2134257728323207667","post_url":"https://x.com/i/status/2134257728323207667","posted_at":"2026-12-19T12:01:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> So disappointing!
+>
+> What would the world look like today if @Google had done this with the Transformer? If @geoffreyhinton , @ilyasut  and Alex had done this with AlexNet? If @drfeifei and her team had done this with ImageNet?
+>
+> What if every professor who took on a PhD student deliberately held them back every time they showed signs of having a brilliant insight that might surpass their own?
+>
+> You built something incredible on the back of humanity’s collective knowledge, with algorithms you didn’t solely invent, yet you choose to pull up the ladder of progress behind you, then go on media tours projecting your fears of the very technology you’re hoarding onto the rest of the world.
+>
+> I find it amusing how we, as humanity, always seem to regress and repeat the mistakes of the past.
+>
+> If history has taught us anything, it’s that having any one group anoint itself the arbiter of what’s best for humanity, and consequently who gets access to knowledge and resources, rarely ends well.
+>
+> From the Catholic Church restricting unauthorized translations of the Bible in 15th-century England to the Spacing Guild monopolizing interstellar travel in Frank Herbert’s Dune. We’ve seen this play out in both history and fiction.
+>
+> A key factor that has propelled humanity forward has been our willingness to share knowledge and our lack of fear of those who come after us doing better than we did.
+>
+> That’s the entire point of science. We make discoveries, openly educate the world about them, in the hope that others will take our work, improve upon it and, in doing so, advance humanity.
+>
+> From a purely capitalist standpoint, all is fair, I guess. But you cannot take that path and then go around preaching about making the world a better place. This has never been how the world gets better.
+>
+> The safety concerns are fair, but this is not the solution.
+>
+> Science has, to a large extent, always banked on there being more good guys than bad guys, and on the good guys being able to use that same knowledge to progressively counter the harm the bad guys can do with it.
+>
+> Now @AnthropicAI wants us to believe they’re the good guys.
+>
+> But what if, in fact, you’re the bad guys?
+>
+> How does the rest of the world protect itself from you?
+>
+> The irony is that everyone is so critical of authoritarian governments, yet so willing to embrace the very principles that make them dangerous. The concentration of power, the control of knowledge and the belief that a select few know what’s best for everyone else.
+>
+> What exactly makes you think you’re immune to the very human tendencies you’re trying to protect us from?
+
+**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@natolambert · 2026-12-19T12:15:30+00:00](<https://x.com/i/status/2134261340361445421>)
 
@@ -316598,10 +316730,12 @@
 
 ## [@NoahTopper · 2026-12-19T18:16:02+00:00](<https://x.com/i/status/2134352069641257392>)
 
-<!-- radar-post {"author":{"handle":"NoahTopper","id":"753328915","name":"Quinoah 🔍⏸️"},"kind":"repost","post_id":"2134352069641257392","post_url":"https://x.com/i/status/2134352069641257392","posted_at":"2026-12-19T18:16:02+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"NoahTopper","id":"753328915","name":"Quinoah 🔍⏸️"},"kind":"repost","post_id":"2134352069641257392","post_url":"https://x.com/i/status/2134352069641257392","posted_at":"2026-12-19T18:16:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134144472644723003","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @transmissions11 @allTheYud I was talking to an accelerationist friend and she excitedly told me how she thought AI might be as impactful as the *printing press*, and I failed to suppress a laugh.
+
+**Reply to** · <https://x.com/i/status/2134144472644723003> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -316622,6 +316756,33 @@
 
 **Links** · <https://nationalpost.com/news/canadian-politics/canadian-man-pleads-for-return-of-wife-detained-in-china/> · <https://t.co/oL6lJ12Frm>
 
+## [@vivigft5 · 2026-12-19T19:06:07+00:00](<https://x.com/i/status/2134364674254860612>)
+
+<!-- radar-post {"author":{"handle":"vivigft5","id":"2104168623229288448","name":"Gordon"},"kind":"repost","post_id":"2134364674254860612","post_url":"https://x.com/i/status/2134364674254860612","posted_at":"2026-12-19T19:06:07+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 致所有计划取消 Anthropic 服务或已被封禁的用户：
+>
+> 你个人就能在 30 天内帮助摧毁 $ANT。
+>
+> 致电你的信用卡公司，以“未提供服务”为由发起拒付争议。
+>
+> 卡组织（Visa/万事达）对商户的拒付率有非常严格的上限。我在 2000 年代末的那家年经常性收入达 5000 万美元的企业，就是被这一点彻底搞垮的。
+>
+> 如果他们在 30 天内有哪怕 1% 的交易被拒付，Visa 和万事达就会强制他们执行整改计划。
+>
+> 美国运通比 Visa 和万事达更不留情面。
+>
+> 而且，每一笔拒付，即使最终未获支持，也会给商户带来一笔固定金额的罚款。
+>
+> 如果 Anthropic 收了你的钱却没有提供服务，就发起拒付。你将为地球上的每一个人做一件好事。
+>
+> Anthropic 必须被摧毁！
+>
+> 转发这条帖子。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@LeoAdberg · 2026-12-19T19:13:18+00:00](<https://x.com/i/status/2134366481261727824>)
 
 <!-- radar-post {"author":{"handle":"LeoAdberg","id":"597622760","name":"Leo Adberg"},"kind":"repost","post_id":"2134366481261727824","post_url":"https://x.com/i/status/2134366481261727824","posted_at":"2026-12-19T19:13:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -316630,6 +316791,35 @@
 > I've never wanted to do tokenizer research until now...
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@ericneyman · 2026-12-19T19:31:10+00:00](<https://x.com/i/status/2134370977731780913>)
+
+<!-- radar-post {"author":{"handle":"ericneyman","id":"1520538457","name":"Eric Neyman"},"kind":"repost","post_id":"2134370977731780913","post_url":"https://x.com/i/status/2134370977731780913","posted_at":"2026-12-19T19:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"quote","post_id":"2134222401454166080","post_url":"https://x.com/i/status/2134222401454166080","posted_at":"2026-12-19T09:40:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011778418057294","post_url":"https://x.com/i/status/2134011778418057294","posted_at":"2026-12-18T19:43:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011766632018219"},"quotes":"https://x.com/i/status/2134011778418057294"},"quotes":"https://x.com/i/status/2134222401454166080","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I only recently came to agree that we should pause frontier AI R&amp;amp;D. But at this point, given the fact that China can steal any model weights and algorithmic secrets we produce, I think it's the right call.
+>
+> Thank you, Congressman Khanna, for staking out a strong position!
+
+**Quote** · <https://x.com/i/status/2134222401454166080>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@RoKhanna · 2026-12-19T09:40:47+00:00](<https://x.com/i/status/2134222401454166080>) · Quoted by [@ericneyman](<https://x.com/i/status/2134370977731780913>)
+
+<!-- radar-text quote_post.text -->
+> We need to pause new AI model development. Humans are losing control with AI continually improving itself. The models &amp;amp; algorithms are vulnerable to a hack by China or bad actors.
+>
+> We need leaders who understand these issues, know the experts to appoint, and will act now.
+
+**Quote** · <https://x.com/i/status/2134011778418057294>
+
+#### [@NeelNanda5 · 2026-12-18T19:43:50+00:00](<https://x.com/i/status/2134011778418057294>) · Quoted by [@RoKhanna](<https://x.com/i/status/2134222401454166080>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> We urgently need to pace. Governments move on much slower timescales than AI development. If we hit RSI there may be very little warning before things get out of control. If we wait until it’s obvious risk is imminent, it’ll be too late. I don’t know how much time we have left
+
+**Reply to** · <https://x.com/i/status/2134011766632018219> · link only
 
 ## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
 
@@ -316700,6 +316890,38 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ7gvNmbwAAq8qP?format=jpg&amp;name=orig>)
+
+## [@morallawwithin · 2026-12-19T21:11:36+00:00](<https://x.com/i/status/2134396254310572161>)
+
+<!-- radar-post {"author":{"handle":"morallawwithin","id":"1615145080750329862","name":"florence ⊮🔸"},"kind":"repost","post_id":"2134396254310572161","post_url":"https://x.com/i/status/2134396254310572161","posted_at":"2026-12-19T21:11:36+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Yeah I’ll start taking this issue seriously once somebody who hasn’t been indoctrinated by the “people who take this seriously” group starts taking it seriously
+
+**Reposted by** @allTheYud · repost time unknown
+
+## [@dongxi_nlp · 2026-12-19T21:39:33+00:00](<https://x.com/i/status/2134403286757429742>)
+
+<!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","links":["https://t.co/OltNjwXN0w"],"media":[{"height":1226,"id":"2134402715069399040","type":"photo","url":"https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V.jpg","width":1170}],"post_id":"2134403286757429742","post_url":"https://x.com/i/status/2134403286757429742","posted_at":"2026-12-19T21:39:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 这个 thread 读的让我感到恶心。
+>
+> 贴出 Neel 的学术污点，2026年年度最恶心论文，用轮子做benchmark，来攻击中国开放模型，哦，当然冠之 AI safety 研究。
+>
+> 这种投机分子的话，为什么要信他半句？ https://t.co/OltNjwXN0w
+
+**Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/OltNjwXN0w>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V?format=jpg&amp;name=orig>)
 
 ## [@ramez · 2026-12-19T23:00:25+00:00](<https://x.com/i/status/2134423635427479789>)
 
