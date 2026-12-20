@@ -219678,7 +219678,7 @@
 
 ## [@rosecolouredosc · 2026-11-22T04:44:16+00:00](<https://x.com/i/status/2124363311651471474>)
 
-<!-- radar-post {"author":{"handle":"rosecolouredosc","id":"1772995766501695488","name":"unjolly si 🐝 MAXCAR 1-2 ❤️‍🩹"},"kind":"repost","post_id":"2124363311651471474","post_url":"https://x.com/i/status/2124363311651471474","posted_at":"2026-11-22T04:44:16+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"rosecolouredosc","id":"1772995766501695488","name":"unjolly si 🐝"},"kind":"repost","post_id":"2124363311651471474","post_url":"https://x.com/i/status/2124363311651471474","posted_at":"2026-11-22T04:44:16+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > arvid lindblad i will mourn your potential 2026 vegas podium forever
@@ -316794,7 +316794,7 @@
 
 ## [@ericneyman · 2026-12-19T19:31:10+00:00](<https://x.com/i/status/2134370977731780913>)
 
-<!-- radar-post {"author":{"handle":"ericneyman","id":"1520538457","name":"Eric Neyman"},"kind":"repost","post_id":"2134370977731780913","post_url":"https://x.com/i/status/2134370977731780913","posted_at":"2026-12-19T19:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"quote","post_id":"2134222401454166080","post_url":"https://x.com/i/status/2134222401454166080","posted_at":"2026-12-19T09:40:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011778418057294","post_url":"https://x.com/i/status/2134011778418057294","posted_at":"2026-12-18T19:43:50+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134011766632018219"},"quotes":"https://x.com/i/status/2134011778418057294"},"quotes":"https://x.com/i/status/2134222401454166080","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"ericneyman","id":"1520538457","name":"Eric Neyman"},"kind":"repost","post_id":"2134370977731780913","post_url":"https://x.com/i/status/2134370977731780913","posted_at":"2026-12-19T19:31:10+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"quote","post_id":"2134222401454166080","post_url":"https://x.com/i/status/2134222401454166080","posted_at":"2026-12-19T09:40:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011778418057294","post_url":"https://x.com/i/status/2134011778418057294","posted_at":"2026-12-18T19:43:50+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011766632018219","post_url":"https://x.com/i/status/2134011766632018219","posted_at":"2026-12-18T19:43:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133660330526228907","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011754900533341","post_url":"https://x.com/i/status/2134011754900533341","posted_at":"2026-12-18T19:43:45+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011743152353780"},"reply_to":"https://x.com/i/status/2134011754900533341"},"reply_to":"https://x.com/i/status/2134011766632018219"},"quotes":"https://x.com/i/status/2134011778418057294"},"quotes":"https://x.com/i/status/2134222401454166080","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > I only recently came to agree that we should pause frontier AI R&amp;amp;D. But at this point, given the fact that China can steal any model weights and algorithmic secrets we produce, I think it's the right call.
@@ -316819,7 +316819,23 @@
 <!-- radar-text quote_post.quote_post.text -->
 > We urgently need to pace. Governments move on much slower timescales than AI development. If we hit RSI there may be very little warning before things get out of control. If we wait until it’s obvious risk is imminent, it’ll be too late. I don’t know how much time we have left
 
-**Reply to** · <https://x.com/i/status/2134011766632018219> · link only
+**Reply to** · <https://x.com/i/status/2134011766632018219>
+
+##### [@NeelNanda5 · 2026-12-18T19:43:47+00:00](<https://x.com/i/status/2134011766632018219>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011778418057294>)
+
+<!-- radar-text quote_post.quote_post.reply_post.text -->
+> Proposals like California’s to cap AI R&amp;amp;D compute and add lags before using models for RSI seem robustly good. If RSI isn’t a big deal this doesn’t matter, if it is then we won’t spiral out of control. We might hit AGI next year, it could be our last chance for serious regulation
+
+**Reply to** · <https://x.com/i/status/2134011754900533341>
+
+**Quote** · <https://x.com/i/status/2133660330526228907> · archived separately
+
+###### [@NeelNanda5 · 2026-12-18T19:43:45+00:00](<https://x.com/i/status/2134011754900533341>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011766632018219>)
+
+<!-- radar-text quote_post.quote_post.reply_post.reply_post.text -->
+> Pacing isn’t stagnation. AI is already going extremely fast, and I’m worried it could get much, much faster. I just want to avoid disaster by keeping the pace under control. AI can be an enormous force for good, we haven’t even had time to explore all the good current AIs can do!
+
+**Reply to** · <https://x.com/i/status/2134011743152353780> · archived separately
 
 ## [@hd_nvim · 2026-12-19T19:54:55+00:00](<https://x.com/i/status/2134376955948703852>)
 
