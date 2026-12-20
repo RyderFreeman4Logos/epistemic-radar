@@ -318493,30 +318493,6 @@
 > — James Russell Lowell
 > Jack Clark has updated his RSI timelines once again. In his
 
-## [@So8res · 2026-12-20T06:12:45+00:00](<https://x.com/i/status/2134532439666270287>)
-
-<!-- radar-post {"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"repost","post_id":"2134532439666270287","post_url":"https://x.com/i/status/2134532439666270287","posted_at":"2026-12-20T06:12:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"latenightercom","id":"1756810535243546624","name":"LateNighter"},"kind":"original","links":["https://t.co/G3DQILMI9x"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134530888813994133","post_url":"https://x.com/i/status/2134530888813994133","posted_at":"2026-12-20T06:06:36+00:00"},"quotes":"https://x.com/i/status/2134530888813994133","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
-
-<!-- radar-text text -->
-> People are noticing.
-
-**Quote** · <https://x.com/i/status/2134530888813994133>
-
-**Reposted by** @robbensinger · repost time unknown
-
-### [@latenightercom · 2026-12-20T06:06:36+00:00](<https://x.com/i/status/2134530888813994133>) · Quoted by [@So8res](<https://x.com/i/status/2134532439666270287>)
-
-<!-- radar-text quote_post.text -->
-> Timothée Chalamet goes off-script at SNL goodnights, warns of AI threat: "Because we don't all want to fucking die" Watch: https://t.co/G3DQILMI9x
-
-**Links** · <https://t.co/G3DQILMI9x>
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
-
-[Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
-
 ## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
 
 <!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"original","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
