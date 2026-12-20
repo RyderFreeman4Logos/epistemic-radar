@@ -316345,9 +316345,26 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@0xfdf · 2026-12-19T15:08:41+00:00](<https://x.com/i/status/2134304919901401342>)
+
+<!-- radar-post {"author":{"handle":"0xfdf","id":"1699840054200352769","name":"fdf"},"kind":"repost","post_id":"2134304919901401342","post_url":"https://x.com/i/status/2134304919901401342","posted_at":"2026-12-19T15:08:41+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> 2022: "Autocomplete; barely coherent English."
+>
+> 2023: "Stochastic parrots; hallucination."
+>
+> 2024: "Scaling is running out, diminishing returns to compute."
+>
+> 2025: "Pattern matching, not reasoning. Agents can't work on long tasks."
+>
+> 2026: "It only works in verifiable domains."
+
+**Reposted by** @mooncat_is · repost time unknown
+
 ## [@ylecun · 2026-12-19T15:13:15+00:00](<https://x.com/i/status/2134306072785563740>)
 
-<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134306072785563740","post_url":"https://x.com/i/status/2134306072785563740","posted_at":"2026-12-19T15:13:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"ylecun","id":"48008938","name":"Yann LeCun"},"kind":"repost","post_id":"2134306072785563740","post_url":"https://x.com/i/status/2134306072785563740","posted_at":"2026-12-19T15:13:15+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jpschroeder","id":"12008842","name":"Justin Schroeder"},"kind":"original","links":["https://t.co/VFpuUJ3H17"],"media":[{"duration":33.333,"format":"video/mp4","height":1200,"id":"2133961160789544960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133961160789544960/img/LM5wGViaGD-Z2aN9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133961160789544960/vid/avc1/960x1200/gm8gTIS27X8ARUWi.mp4","width":960}],"post_id":"2133961531800830323","post_url":"https://x.com/i/status/2133961531800830323","posted_at":"2026-12-18T16:24:10+00:00"},"reply_to":"https://x.com/i/status/2133961531800830323","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies.
@@ -316371,7 +316388,22 @@
 > But it won't be based on LLMs (though it may use them as a language interface).
 > It hasn't happened yet and it won't happen next year.
 
+**Reply to** · <https://x.com/i/status/2133961531800830323>
+
 **Reposted by** @suwakopro · repost time unknown
+
+### [@jpschroeder · 2026-12-18T16:24:10+00:00](<https://x.com/i/status/2133961531800830323>) · Reply context for [@ylecun](<https://x.com/i/status/2134306072785563740>)
+
+<!-- radar-text reply_post.text -->
+> I think it's time to admit that Yann LeCun was wrong. https://t.co/VFpuUJ3H17
+
+**Links** · <https://t.co/VFpuUJ3H17>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133961160789544960/img/LM5wGViaGD-Z2aN9.jpg>)](<https://video.twimg.com/amplify_video/2133961160789544960/vid/avc1/960x1200/gm8gTIS27X8ARUWi.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133961160789544960/vid/avc1/960x1200/gm8gTIS27X8ARUWi.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133961160789544960/img/LM5wGViaGD-Z2aN9.jpg>)
 
 ## [@StefanMaier · 2026-12-19T15:23:19+00:00](<https://x.com/i/status/2134308603645575283>)
 
