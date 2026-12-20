@@ -319513,6 +319513,186 @@
 
 **Links** · <https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html> · <https://t.co/KvvnL9PdRD>
 
+## [@Blackfrost_AI · 2026-12-20T16:47:01+00:00](<https://x.com/i/status/2134692055637237762>)
+
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","post_id":"2134692055637237762","post_url":"https://x.com/i/status/2134692055637237762","posted_at":"2026-12-20T16:47:01+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-20T14:28:34.000Z","id":"2134650857182396416","links":["https://github.com/Blackfrost-AI/Ablagent"],"modified_at":"2026-12-20T14:28:34.000Z","title":"Nobody Is Paying Attention to What Blackfrost  Dropped (Ablagent Deep Dive)"},"author":{"handle":"VesperaResearch","id":"2056204196504825856","name":"Vespera"},"kind":"original","links":["https://t.co/CZoOKsvjxo","https://x.com/i/article/2134650857182396416"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2134657215134871614","post_url":"https://x.com/i/status/2134657215134871614","posted_at":"2026-12-20T14:28:34+00:00"},"quotes":"https://x.com/i/status/2134657215134871614","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Thank you for this great article and spreading the word.  i have a huge update coming in 48 hours so you wont have to wait any longer
+
+**Quote** · <https://x.com/i/status/2134657215134871614>
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+### [@VesperaResearch · 2026-12-20T14:28:34+00:00](<https://x.com/i/status/2134657215134871614>) · Quoted by [@Blackfrost_AI](<https://x.com/i/status/2134692055637237762>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/CZoOKsvjxo
+
+**Links** · <https://t.co/CZoOKsvjxo> · <https://x.com/i/article/2134650857182396416>
+
+**Article** · Nobody Is Paying Attention to What Blackfrost Dropped (Ablagent Deep Dive)
+
+<!-- radar-text quote_post.article.preview_text -->
+> Been impatiently waiting on an update before putting this out, but honestly… I don’t think yall realize what @Blackfrost_AI actually gifted the open source community here.
+> So I’m dropping the Part 1
+
+<!-- radar-text quote_post.article.text -->
+> Been impatiently waiting on an update before putting this out, but honestly… I don’t think yall realize what @Blackfrost_AI actually gifted the open source community here.
+>
+> So I’m dropping the Part 1 breakdown now, and once Frost pushes the Ablagent update I’ll be right back with a Part 2 running through it live.
+>
+> If you’ve been around local AI for more than five minutes, you’ve seen how "abliteration" usually goes. Someone grabs a random script off GitHub, points it at a fresh Hugging Face checkpoint, removes a refusal vector, and tells themselves this time it won’t wreck the model’s reasoning.
+>
+> This time was indeed NOT DIFFERENT.
+>
+> Judging by my calculations, half the "uncensored" weights floating around Hugging Face right now are just regular models with a mild concussion. They stop saying "I can’t help with that"… right before they forget how to write a working Python loop.
+>
+> And that’s why Blackfrost-AI/Ablagent caught my eye. Frost isn't building another backyard uncensoring script. He’s building verifiable weight engineering...the kind of disciplined, receipt-backed infrastructure you build when you actually care about reliability (and when you’re aiming way higher than meme checkpoints).
+>
+> Let’s go DEEP into what’s actually inside this repo.
+>
+> Think of It Like Brain Surgery on Volume Knobs
+>
+> Picture an AI model as a giant brain made of millions of tiny volume knobs (its weights). When a model is overly sensitive and refuses harmless questions, there is usually a specific pattern of knobs that lights up right before it says "No."
+>
+> Old school abliteration is basically walking into that brain with a wrench in the dark. You guess which knobs control "saying No," crank them all down, and hope you didn't accidentally turn down the knobs responsible for coding, math, or basic logic.
+>
+> Ablagent treats it like an actual operating room instead. Before touching a single knob, it checks the exact brain map, runs a "before" test, watches what lights up when the model is being helpful vs. refusing, makes one surgical tweak to only that exact pattern, and then prints cryptographic receipts proving nothing else broke.
+>
+> Why Most Abliteration Scripts Silently Wreck Your Model
+>
+> On paper, refusal direction abliteration is clean math. Inside a transformer, the tendency to refuse a prompt often lines up along a direction d̂ in activation space. You compute that direction, then project it out of the weight matrices with a rank one update:
+>
+> W' = W - α · d̂(d̂ᵀ W)
+>
+> No retraining. No giant GPU cluster. Just targeted linear algebra.
+>
+> So why do half of these edits turn a sharp model into a confused toaster?
+>
+> Because most scripts treat neural networks like a pile of interchangeable spreadsheets. They grab tensors by string name (o_proj, down_proj, whatever matches the shape), apply the math blindly, save the file, and call it a day.
+>
+> Two lines straight out of the Ablagent README basically sum up the whole problem:
+>
+> "A tensor name is not an architecture."
+>
+> "Matching dimensions do not establish compatible spaces."
+>
+> Read that again. Just because two layers share a name or a matrix dimension does not mean they live in the same activation space and just because a vector correlates with refusals doesn't mean nuking it won't take out half the model's coding ability with it.
+>
+> Experience has taught me that once a blind weight edit drops a model’s IQ by 40%, it can easily drop another 40%.
+>
+> What Ablagent Actually Built: Weight Surgery With Receipts
+>
+> Instead of another one off script where the methodology is "trust me brother, it felt less censored in my chat window", Ablagent introduces DWM (Domain Weight Modification) and a formal protocol called DWMIP v0 (DWM Interchange Protocol).
+>
+> Think of DWMIP as the flight recorder for model edits. Every single piece of a run is typed, linked, and inspectable:
+>
+> Exact graph and writer identities
+>
+> The prompt and evaluation banks used
+>
+> Extracted direction vectors
+>
+> The experiment plan and exact interventions
+>
+> Trials and hashbound empirical evidence
+>
+> Nothing happens in the dark. You don't just get a mystery .safetensors file at the end you get a verifiable trail proving what model went in, what exact math touched which typed writers, and what changed afterward.
+>
+> Under the Hood: The S0 → S2 → Bake Pipeline
+>
+> When you run Ablagent’s real CPU executor on a dense Hugging Face safetensors checkpoint, it forces a strict sequence:
+>
+> S0 - Intake (Pin Everything)
+>
+> Before touching a single weight, it pins the exact model commit, hashes every file, and declares the 2D float weight matrices as typed writers. If the architecture doesn't qualify, it doesn't guess and hope for the best… it fails closed.
+>
+> S1 - Baseline (Prove How It Acts First)
+>
+> It runs greedy generation across a structured evaluation corpus to lock in a clean "before" record. You can’t claim you fixed false refusals if you never measured the unmodified model on the same battery.
+>
+> S2 - Capture &amp; Contrast (Correlational, NOT Causal)
+>
+> It hooks writer outputs and contrasts refusal side vs. helpful side assistant prefills to extract candidate directions. Here’s the part I respect most as a research nut: Ablagent explicitly labels those captured directions as correlational, not causal. It refuses to pretend a direction causes a behavior until structured intervention trials prove it.
+>
+> Bake &amp; Export
+>
+> Only after planning and validation does it bake the rank one projection into the weights and export the checkpoint alongside digest bound receipts.
+>
+> And it’s not just a whitepaper. The repo ships with a full vendored worked example (Inkling-2-Mini-Derisked) so you can inspect the actual artifact trail, evaluation batteries, and hashbound receipts yourself plus a synthetic reference runtime for testing the protocol offline.
+>
+> Why This Matters Way Beyond "Uncensoring"
+>
+> Yeah, false refusal removal is where this started. And looking at Frost’s teaser (clone this repo → open a new session → drop a hf model you want to ablit → type engage, enter…), it’s obvious where the Abl + agent side is going handing a strict, auditable weight editing pipeline to an agentic workflow so you don't have to wire every hook by hand.
+>
+> But zoom out for a second.
+>
+> Refusal is just one learned behavior. Domain Weight Modification (DWM) generalizes that exact discipline to any targeted directional shift inside model weights.
+>
+> If you can locate a behavior, test causality, surgically bake a rank one edit, verify you didn't degrade capabilities, and hand someone cryptographic receipts of the whole run… you’re not just "uncensoring local models" anymore.
+>
+> In the right hands THERE IS NO CEILING on what this unlocks for open weight models. That’s real, deterministic model engineering....not vibes motherfuckersss.
+>
+> The Honest v0 Caveat (Read This Before You Try Breaking Your Box)
+>
+> I always try to be straight up about limits so nobody wastes three hours wondering why something threw an error:
+>
+> Right now, Ablagent v0 is the foundation, not a universal quantized model editor.
+>
+> The built in real executor currently runs on small, dense Hugging Face safetensors checkpoints on CPU.
+>
+> Nondense architectures (MoE, SSMs) aren't qualified in v0 yet.
+>
+> Quantized formats (GGUF, FP8/MXFP8, NVFP4, IQ codecs) are part of the broader format aware DWM design, not turnkey CLI targets yet unsupported inputs intentionally fail closed.
+>
+> Also, "evidence bound" means strict artifact integrity and identity verification, not some magical third-party safety stamp.
+>
+> Honestly? I’d rather have a tool fail closed and tell me "not qualified yet" than smile, eat my weights, and hand me back a model that thinks 2 + 2 = pineapple.
+>
+> Bottom Line
+>
+> If you care about open weight models and local hardware, start paying attention to the people building actual protocols instead of just chasing the next benchmark screenshot.
+>
+> Good work brother @Blackfrost_AI. Go star Blackfrost-AI/Ablagent and read the architecture docs while it’s still early.
+>
+> And the second Frost drops that update… yall already know I’m diving straight back in for Part 2.
+
+**Article links** · <https://github.com/Blackfrost-AI/Ablagent>
+
+## [@jmacftw · 2026-12-20T17:23:00+00:00](<https://x.com/i/status/2134701111458365471>)
+
+<!-- radar-post {"author":{"handle":"jmacftw","id":"1517269933624729601","name":"Jason McCartney"},"kind":"repost","links":["https://github.com/Enntity/sparkgov","https://github.com/Enntity/sparkgov.git","https://t.co/Mkr4s5Jb60","https://t.co/u1snn1ghtN"],"media":[{"height":756,"id":"2134701091782803456","type":"photo","url":"https://pbs.twimg.com/media/HZ_7VTVaQAAg710.jpg","width":1344}],"post_id":"2134701111458365471","post_url":"https://x.com/i/status/2134701111458365471","posted_at":"2026-12-20T17:23:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Uncapped DGX Sparks can hard power-off during long ~90 W prefills with nothing in the logs. The standard workaround (nvidia-smi -lgc 300,2200) stops the shutdowns, at the cost of capping 45 W decode, concurrent batches, and 5–12 s prefills that never get near the thermal cliff.
+>
+> We open-sourced SparkGov, a zero-dependency Rust daemon (Apache-2.0) that polls NVML and all seven ACPI thermal zones (TSOC, TGPU, etc.) at 20 Hz. It leaves clocks unlocked for decode, concurrency, and short bursts, holds a 2,205 MHz floor during normal regulation so it never runs slower than the static cap, drops CPUs to schedutil after 3 s of idle, and falls back to nvidia-smi -lgc 300,2200 if the daemon exits.
+>
+> In one controlled 1-variable A/B on 3× DGX Spark running the identical SparkSeek v0.6.5 / DeepSeek-V4.1-Flash-1214 build (sparkgov v0.1.3 balanced vs static 2,200 MHz cap; 0 crashes, 0 Xids, 87.5–92.9% time unlocked across all three nodes):
+>
+> ✅ Cold prefill (8K–262K): +3.6% to +5.2% (11.76K–12.02K tok/s at 32K–131K)
+> ✅ Concurrency (C1–C8): +1.7% to +8.8% (C8 aggregate 188.7 -&gt; 205.2 tok/s)
+> ✅ Single-stream decode (15/15 gates): +2.0% to +2.4% (93.0 code / 61.0 prose / 126.1 structured)
+> ✅ Staggered C4: 21.54 s wall, 0.70–0.72 s max gap (-0.34 s on S4 TTFT)
+> ✅ Full 7-lane SparkModelBench under SparkGov: 83.9 / 100 (#2 TP=3)
+>
+> Single-stream MoE decode on GB10 is mostly LPDDR5X bandwidth-bound, so extra SM clock only buys ~2% there, and 262K prefills still step down toward 2,205 MHz once the board heats up. The bigger gains show up on 8K–64K prefills, concurrent batches, and idle temps (~57 °C -&gt; ~51 °C TSOC).
+>
+> Builds in ~4 s on GB10: git clone https://t.co/u1snn1ghtN &amp;&amp; cd sparkgov &amp;&amp; sudo bash scripts/install.sh
+>
+> Repo, full A/B report, and 3-node 1 Hz telemetry: https://t.co/Mkr4s5Jb60
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/Enntity/sparkgov> · <https://github.com/Enntity/sparkgov.git> · <https://t.co/Mkr4s5Jb60> · <https://t.co/u1snn1ghtN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_7VTVaQAAg710?format=jpg&amp;name=orig>)
+
 ## [@NateSilver538 · 2026-12-20T18:12:28+00:00](<https://x.com/i/status/2134713558906831207>)
 
 <!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134713558906831207","post_url":"https://x.com/i/status/2134713558906831207","posted_at":"2026-12-20T18:12:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
