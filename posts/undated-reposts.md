@@ -319415,12 +319415,12 @@
 
 ## [@woj_zaremba · 2026-12-20T11:39:37+00:00](<https://x.com/i/status/2134614694430449913>)
 
-<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Arithmetic tensor geometry is a Move 37.
 
-**Reposted by** @deanwball · repost time unknown
+**Reposted by** @tszzl, @deanwball · repost time unknown
 
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
@@ -319447,6 +319447,32 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)
+
+## [@Noahpinion · 2026-12-20T14:27:55+00:00](<https://x.com/i/status/2134657051863244900>)
+
+<!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2134657051863244900","post_url":"https://x.com/i/status/2134657051863244900","posted_at":"2026-12-20T14:27:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Market_Mind_","id":"953940006","name":"The Market Mind"},"kind":"original","links":["https://t.co/M06LhS8eSX"],"media":[{"duration":53.205,"format":"video/mp4","height":1350,"id":"2134568117993181184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4","width":1080}],"post_id":"2134582081388708146","post_url":"https://x.com/i/status/2134582081388708146","posted_at":"2026-12-20T09:30:01+00:00"},"quotes":"https://x.com/i/status/2134582081388708146","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> The U.S. is the one and only civilization that runs on equity markets.
+>
+> Maybe this is our secret sauce.
+
+**Quote** · <https://x.com/i/status/2134582081388708146>
+
+**Reposted by** @tszzl · repost time unknown
+
+### [@Market_Mind_ · 2026-12-20T09:30:01+00:00](<https://x.com/i/status/2134582081388708146>) · Quoted by [@Noahpinion](<https://x.com/i/status/2134657051863244900>)
+
+<!-- radar-text quote_post.text -->
+> World's Biggest Stock Markets https://t.co/M06LhS8eSX
+
+**Links** · <https://t.co/M06LhS8eSX>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)
 
 ## [@NatPurser · 2026-12-20T15:53:50+00:00](<https://x.com/i/status/2134678672997028187>)
 
