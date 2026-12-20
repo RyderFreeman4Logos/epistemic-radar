@@ -316688,6 +316688,24 @@
 
 **Reposted by** @0xBakeer · repost time unknown
 
+## [@bcardarella · 2026-12-19T16:33:27+00:00](<https://x.com/i/status/2134326255168237734>)
+
+<!-- radar-post {"author":{"handle":"bcardarella","id":"18787589","name":"Brian Cardarella"},"kind":"repost","link_card":{"title":"GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for...","url":"https://github.com/the-shop/mitnc"},"links":["https://github.com/the-shop/mitnc","https://t.co/cQ1a6Easmb"],"post_id":"2134326255168237734","post_url":"https://x.com/i/status/2134326255168237734","posted_at":"2026-12-19T16:33:27+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> MIT license for everybody but @anthropics&#32;
+>
+> https://t.co/cQ1a6Easmb
+
+**Reposted by** @dotey · repost time unknown
+
+**GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for...**
+
+<!-- radar-text link_card.description -->
+> MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc
+
+**Links** · <https://github.com/the-shop/mitnc> · <https://t.co/cQ1a6Easmb>
+
 ## [@lxrjl · 2026-12-19T16:37:20+00:00](<https://x.com/i/status/2134327231128146233>)
 
 <!-- radar-post {"author":{"handle":"lxrjl","id":"1162062259021058048","name":"alex lawsen"},"kind":"repost","post_id":"2134327231128146233","post_url":"https://x.com/i/status/2134327231128146233","posted_at":"2026-12-19T16:37:20+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -316939,6 +316957,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V?format=jpg&amp;name=orig>)
 
+## [@marksoares · 2026-12-19T22:19:05+00:00](<https://x.com/i/status/2134413233960157263>)
+
+<!-- radar-post {"author":{"handle":"marksoares","id":"1243365604201041920","name":"Mark Soares"},"kind":"repost","links":["https://t.co/8C81il7BoV"],"media":[{"duration":60,"format":"video/mp4","height":720,"id":"2134413116226064384","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134413116226064384/img/kHxUC86RjLUdmUm2.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134413116226064384/vid/avc1/1280x720/ke2aJDj7OJzKQ0X4.mp4","width":1280}],"post_id":"2134413233960157263","post_url":"https://x.com/i/status/2134413233960157263","posted_at":"2026-12-19T22:19:05+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> This is the future that @AnthropicAI wants.
+> We should reject it. https://t.co/8C81il7BoV
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/8C81il7BoV>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134413116226064384/img/kHxUC86RjLUdmUm2.jpg>)](<https://video.twimg.com/amplify_video/2134413116226064384/vid/avc1/1280x720/ke2aJDj7OJzKQ0X4.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134413116226064384/vid/avc1/1280x720/ke2aJDj7OJzKQ0X4.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134413116226064384/img/kHxUC86RjLUdmUm2.jpg>)
+
 ## [@ramez · 2026-12-19T23:00:25+00:00](<https://x.com/i/status/2134423635427479789>)
 
 <!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","links":["https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main?r=wh9m&utm_campaign=post&utm_medium=web","https://t.co/CqyVAEPh7A","https://t.co/n7iQolsexW"],"media":[{"height":1317,"id":"2134423630230777856","type":"photo","url":"https://pbs.twimg.com/media/HZ7\u002d\u002d6ga8AAbukd.jpg","width":1440},{"height":1298,"id":"2134423632885821440","type":"photo","url":"https://pbs.twimg.com/media/HZ7-_EZbsAABYk7.jpg","width":1439}],"post_id":"2134423635427479789","post_url":"https://x.com/i/status/2134423635427479789","posted_at":"2026-12-19T23:00:25+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -316982,6 +317018,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134404823521087488/vid/avc1/1920x1080/Ur0QFpD2ztmox5Ma.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134404823521087488/img/qNaEG9AfMPe5WR3U.jpg>)
+
+## [@chunxiangai · 2026-12-19T23:34:57+00:00](<https://x.com/i/status/2134432327845704079>)
+
+<!-- radar-post {"author":{"handle":"chunxiangai","id":"913314383526223872","name":"赵纯想"},"kind":"repost","links":["https://t.co/n1d3qbHTQg"],"media":[{"duration":35.901,"format":"video/mp4","height":966,"id":"2134432287534329856","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134432287534329856/img/bT4BGr2uyF_VkaLY.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134432287534329856/vid/avc1/1080x966/rJWKkfSsOay0d5c2.mp4","width":1080}],"post_id":"2134432327845704079","post_url":"https://x.com/i/status/2134432327845704079","posted_at":"2026-12-19T23:34:57+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 具身智能行业的兄弟们，你们辛苦了！现在，在游戏中实现人物的动作骨骼绑定和姿态开发，只需一句提示词，Astra 就能大干 3 小时：
+>
+> “用具身智能行业常用的那些最优秀的开源仓库，来实现本机动作训练，达到最佳效果。”
+>
+> 我之前从来没听说过那些仓库！ https://t.co/n1d3qbHTQg
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/n1d3qbHTQg>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134432287534329856/img/bT4BGr2uyF_VkaLY.jpg>)](<https://video.twimg.com/amplify_video/2134432287534329856/vid/avc1/1080x966/rJWKkfSsOay0d5c2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134432287534329856/vid/avc1/1080x966/rJWKkfSsOay0d5c2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134432287534329856/img/bT4BGr2uyF_VkaLY.jpg>)
 
 ## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
 
