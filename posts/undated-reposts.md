@@ -318831,7 +318831,7 @@
 
 ## [@nabla_theta · 2026-12-20T02:22:48+00:00](<https://x.com/i/status/2134474569117499900>)
 
-<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > lab employee: oh hey you guys are back early
@@ -318842,7 +318842,7 @@
 >
 > embedded evaluator: *loading a pistol and getting back in the datacenter* model's haunted
 
-**Reposted by** @allTheYud, @robertwiblin · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud, @robertwiblin · repost time unknown
 
 ## [@Blackfrost_AI · 2026-12-20T02:35:14+00:00](<https://x.com/i/status/2134477699620241865>)
 
