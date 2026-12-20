@@ -319432,6 +319432,51 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg>)
 
+## [@bojie_li · 2026-12-20T14:05:20+00:00](<https://x.com/i/status/2134651367847493648>)
+
+<!-- radar-post {"author":{"handle":"bojie_li","id":"1479100058","name":"Bojie Li"},"kind":"repost","post_id":"2134651367847493648","post_url":"https://x.com/i/status/2134651367847493648","posted_at":"2026-12-20T14:05:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133960979360985268","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> GPT-Live 1.2 和 Skydive 可能是通向通用具身智能的正路。全双工多模态模型也可能是继 reasoning/agentic 模型之后的下一个范式级变革。
+>
+> GPT-Live 1.2 的观察空间是连续的摄像头视频和音频，Skydive 的观察空间是连续的桌面视频和音频。
+>
+> GPT-Live 1.2 的动作空间是语音和工具调用，Skydive 的动作空间是鼠标、键盘操作和显示给人类的视觉标注。
+>
+> 这两个工作的共同点在于用多模态方式实时连续观察世界，支持边看边想/边听边想，实现了异步工具调用，打破了传统 ReAct 看-想-做的循环边界。
+>
+> 2025 年 Pine 能在打电话、computer use 等方面取得一些工程成果，就是因为我们发现 robotics 的一些方法可以用到实时语音和 computer use 上。
+>
+> 它们的根本难题都是需要实时与世界交互：
+> 1）世界不会停下来等模型想完。模型需要在推理过程中持续接收新的 observation，并根据环境变化调整自己的思考；
+> 2）世界也不会停下来等模型做完。模型需要在动作尚未完成的时候持续感知环境，并根据反馈实时修改正在执行的动作（比如话说了一半被打断）。
+>
+> 实时语音、computer use 和 robotics 在很大程度上是同构的。OpenAI 显然已经打通了 full duplex 模型的任督二脉。
+>
+> 要从语音和 computer use 的动作空间进化到三维物理世界，还差一个空间感知、多模态推理和直接输出坐标的能力。GPT-6.3 Astra 在这三方面前进了一大步。这就是为什么它能根据笔杆猜测写了什么，能根据口型猜测说了什么，能重建圆明园 3D 模型，能用 CAD 设计工件，能画电路板。
+>
+> 等 Skydive、GPT-1.2 Live、GPT-6.3 Astra 这些能力 MOPD 训到一个 full duplex 模型里，再做真实世界交互的 RL，就差不多是通用具身模型了。真实机器人数据最稀缺的价值，是让模型学习自己的 action 会给物理世界带来什么变化。
+>
+> 今年上半年不少人问我创业做世界模型是否 make sense。我的回答是，如果你真正相信 scaling law，就不该相信一个小的世界模型能在通用具身任务上干过大的通用模型。
+>
+> 今年国内这些 startup 发的世界模型，基本都是基于 Minimax H3 后训练的。里面到底有多少关于 robotics 的世界知识，很难说。
+>
+> 反倒是 GPT-6 Astra 先训进去了数千万小时的具身世界知识，初步具备了具身任务泛化性。GPT-6.3 Astra 的具身任务泛化性更强了。
+>
+> 今年年中我想去基模公司搞 coding，一些做 coding 的朋友劝我说，他们都是三五年前就开始做了，才做成今天这样，我没做过 coding，现在进来就是跟风。而我现在做的实时交互模型才刚刚进入主流视野，为啥不坚持我自己的方向呢？
+>
+> Reasoning 让模型学会了在行动之前思考。
+>
+> Agentic 让模型学会了通过与环境多轮交互解决问题。
+>
+> Full Duplex 让模型学会了在观察和行动的同时持续思考。
+>
+> 希望未来几年，OpenAI 能引领下一个模型范式，让 agent 能实时感知、理解世界，并与世界实时交互。
+
+**Quote** · <https://x.com/i/status/2133960979360985268> · shown elsewhere
+
+**Reposted by** @dotey · repost time unknown
+
 ## [@Noahpinion · 2026-12-20T14:27:55+00:00](<https://x.com/i/status/2134657051863244900>)
 
 <!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2134657051863244900","post_url":"https://x.com/i/status/2134657051863244900","posted_at":"2026-12-20T14:27:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Market_Mind_","id":"953940006","name":"The Market Mind"},"kind":"original","links":["https://t.co/M06LhS8eSX"],"media":[{"duration":53.205,"format":"video/mp4","height":1350,"id":"2134568117993181184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4","width":1080}],"post_id":"2134582081388708146","post_url":"https://x.com/i/status/2134582081388708146","posted_at":"2026-12-20T09:30:01+00:00"},"quotes":"https://x.com/i/status/2134582081388708146","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
