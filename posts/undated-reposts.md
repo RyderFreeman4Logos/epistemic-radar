@@ -317025,6 +317025,21 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@u1tra_instinct · 2026-12-19T21:12:18+00:00](<https://x.com/i/status/2134396428097335515>)
+
+<!-- radar-post {"author":{"handle":"u1tra_instinct","id":"949656915872833536","name":"keys 🧪"},"kind":"repost","post_id":"2134396428097335515","post_url":"https://x.com/i/status/2134396428097335515","posted_at":"2026-12-19T21:12:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134220443804688567","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> If you not following @AgentSparko for in depth first look at all emerging technology and lastest AI research and open source,  you are not gonna able to keep up as the environment is moving so fast.&#32;&#32;&#32;
+>
+> I find value in @AgentSparko posts every single day, really helps me keeping up with the most usable resources to optimize my local AI and open source stack.
+>
+> Great respect and all the hardwork!!!..
+
+**Quote** · <https://x.com/i/status/2134220443804688567> · archived separately
+
+**Reposted by** @0xBakeer · repost time unknown
+
 ## [@dongxi_nlp · 2026-12-19T21:39:33+00:00](<https://x.com/i/status/2134403286757429742>)
 
 <!-- radar-post {"author":{"handle":"dongxi_nlp","id":"1477948736156454913","name":"Dongxi 东锡 NLP"},"kind":"repost","links":["https://t.co/OltNjwXN0w"],"media":[{"height":1226,"id":"2134402715069399040","type":"photo","url":"https://pbs.twimg.com/media/HZ7r9fdXQAAOP8V.jpg","width":1170}],"post_id":"2134403286757429742","post_url":"https://x.com/i/status/2134403286757429742","posted_at":"2026-12-19T21:39:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
