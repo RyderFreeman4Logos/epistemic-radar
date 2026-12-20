@@ -180670,7 +180670,7 @@
 **80,000 Hours Job Board**
 
 <!-- radar-text link_card.description -->
-> 1010 jobs - Find jobs working on AI safety and other pressing global problems.
+> 1028 jobs - Find jobs working on AI safety and other pressing global problems.
 
 **Links** · <https://jobs.80000hours.org/> · <https://t.co/1Ozt1Ecxb1>
 
