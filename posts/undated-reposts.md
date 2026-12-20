@@ -309962,18 +309962,6 @@
 
 **Reposted by** @robbensinger · repost time unknown
 
-## [@mr_r0b0t · 2026-12-17T17:43:12+00:00](<https://x.com/i/status/2133619033090216029>)
-
-<!-- radar-post {"author":{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"},"kind":"repost","post_id":"2133619033090216029","post_url":"https://x.com/i/status/2133619033090216029","posted_at":"2026-12-17T17:43:12+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133619030506553517","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
-
-<!-- radar-text text -->
-> This couldn’t have happened without the tireless input and efforts from @ViC305, @turboderp_, @Blackfrost_AI, @justinn_builds, @NeoAIForecast, @cfontes, @Blackwellboy, @WescheNex1q, @aijoey, @0xWhiteMage, @ExileAI_0, and @SixZzshOtRipZz
-> Huge love and thanks to each of you!
-
-**Reply to** · <https://x.com/i/status/2133619030506553517> · archived separately
-
-**Reposted by** @Blackwellboy · repost time unknown
-
 ## [@aaronscher · 2026-12-17T17:49:57+00:00](<https://x.com/i/status/2133620732014002271>)
 
 <!-- radar-post {"author":{"handle":"aaronscher","id":"4298500932","name":"Aaron Scher"},"kind":"repost","post_id":"2133620732014002271","post_url":"https://x.com/i/status/2133620732014002271","posted_at":"2026-12-17T17:49:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133509083760050189","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
