@@ -316876,14 +316876,23 @@
 
 ## [@trq212 · 2026-12-19T19:39:48+00:00](<https://x.com/i/status/2134373150502842773>)
 
-<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2134373150502842773","post_url":"https://x.com/i/status/2134373150502842773","posted_at":"2026-12-19T19:39:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"zeeg","id":"15732699","name":"David Cramer"},"kind":"original","post_id":"2134360917555200122","post_url":"https://x.com/i/status/2134360917555200122","posted_at":"2026-12-19T18:51:11+00:00"},"reply_to":"https://x.com/i/status/2134360917555200122","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
 
 <!-- radar-text text -->
 > @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.
 
-**Reply to** · <https://x.com/i/status/2134360917555200122> · link only
+**Reply to** · <https://x.com/i/status/2134360917555200122>
 
 **Reposted by** @wquguru · repost time unknown
+
+### [@zeeg · 2026-12-19T18:51:11+00:00](<https://x.com/i/status/2134360917555200122>) · Reply context for [@trq212](<https://x.com/i/status/2134373150502842773>)
+
+<!-- radar-text reply_post.text -->
+> is anyone building anything that isnt a toy anymore?
+>
+> games, programming languages, personal tools
+>
+> i get that using llms is fun but a lot of you are spending an enormous amount of money to produce software that will never get used
 
 ## [@allTheYud · 2026-12-19T19:41:00+00:00](<https://x.com/i/status/2134373450894770679>)
 
