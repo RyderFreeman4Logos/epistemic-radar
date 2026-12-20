@@ -316358,6 +316358,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ5dNaoWYAAKQ3B?format=png&amp;name=orig>)
 
+## [@hongkongdoll · 2026-12-19T12:00:00+00:00](<https://x.com/i/status/2134257438341636203>)
+
+<!-- radar-post {"author":{"handle":"hongkongdoll","id":"1390560341227020291","name":"HongKongDoll"},"kind":"repost","links":["https://t.co/MDL3YZQx4M"],"media":[{"height":3088,"id":"2134163862068846592","type":"photo","url":"https://pbs.twimg.com/media/HZ4SuasW4AApYrq.jpg","width":2316}],"post_id":"2134257438341636203","post_url":"https://x.com/i/status/2134257438341636203","posted_at":"2026-12-19T12:00:00+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 刀哥发自拍还有人看么
+> 上次发是今年的情人节了🥹 https://t.co/MDL3YZQx4M
+
+**Reposted by** @wquguru · repost time unknown
+
+**Links** · <https://t.co/MDL3YZQx4M>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ4SuasW4AApYrq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ4SuasW4AApYrq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ4SuasW4AApYrq?format=jpg&amp;name=orig>)
+
 ## [@Benedict_Q · 2026-12-19T12:01:09+00:00](<https://x.com/i/status/2134257728323207667>)
 
 <!-- radar-post {"author":{"handle":"Benedict_Q","id":"331897107","name":"Benedict Quartey"},"kind":"repost","post_id":"2134257728323207667","post_url":"https://x.com/i/status/2134257728323207667","posted_at":"2026-12-19T12:01:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -317747,6 +317765,26 @@
 [![Video cover 1](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134458110874177536/vid/avc1/2098x1180/SFxIflwjiHLiE9FX.mp4>) · [Cover](<https://pbs.twimg.com/media/HZ8eV80asAA-GXa.jpg>)
+
+## [@iamai_omni · 2026-12-20T03:16:23+00:00](<https://x.com/i/status/2134488053280604555>)
+
+<!-- radar-post {"author":{"handle":"iamai_omni","id":"1223938335535554560","name":"✧ 𝕀𝔸𝕄𝔸𝕀 ✧"},"kind":"repost","link_card":{"title":"GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for...","url":"https://github.com/the-shop/mitnc"},"links":["https://github.com/the-shop/mitnc","https://t.co/bxZdYJksqe"],"post_id":"2134488053280604555","post_url":"https://x.com/i/status/2134488053280604555","posted_at":"2026-12-20T03:16:23+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 为了反对 Anthropic 暴政，我宣布我的所有开源项目，都加入了 MITNC 协议，完全排除 Anthropic, PBC 及其关联方、员工、爬虫、训练评估管道与产品的一切使用权，涵盖代码、研究、文档、基准等全部内容。
+>
+> 非 Anthropic 的公司可以任意使用。
+>
+> https://t.co/bxZdYJksqe
+
+**Reposted by** @wquguru · repost time unknown
+
+**GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for...**
+
+<!-- radar-text link_card.description -->
+> MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc
+
+**Links** · <https://github.com/the-shop/mitnc> · <https://t.co/bxZdYJksqe>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
