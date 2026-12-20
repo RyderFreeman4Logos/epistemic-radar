@@ -318850,7 +318850,7 @@
 
 ## [@Vanzllll · 2026-12-20T06:23:40+00:00](<https://x.com/i/status/2134535186893410376>)
 
-<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"original","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"Vanzllll","id":"1997477904738091008","name":"Zhenglin (Carlos) Wan"},"kind":"repost","link_card":{"title":"Scaling Diffusion Reinforcement Learning: Observations, Insights, and Recipes","url":"https://t.co/eozTTVPcXK"},"links":["https://arxiv.org/abs/2612.26994","https://t.co/OkDsxnLw0K","https://t.co/VMu9oSjuqF","https://t.co/eozTTVPcXK","https://vanzll.github.io/blog/diffusion-rl/"],"post_id":"2134535186893410376","post_url":"https://x.com/i/status/2134535186893410376","posted_at":"2026-12-20T06:23:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"vtaohu","id":"1120712557021605888","name":"Tao HU"},"kind":"quote","post_id":"2134223196832272791","post_url":"https://x.com/i/status/2134223196832272791","posted_at":"2026-12-19T09:43:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133815372583449071"},"quotes":"https://x.com/i/status/2134223196832272791","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > 并不同意，Diffusion并不是只能用MDP + policy gradient的形式来做RL。更符合diffusion本质的RL范式是前向过程RL或者混合前向-反向过程的RL。这种范式下， 无论去燥过程如何， 算出来的策略梯度可以是高度一致的， 具体可以看我的blog和insight report：https://t.co/VMu9oSjuqF     https://t.co/OkDsxnLw0K
@@ -318975,6 +318975,8 @@
 > 可以固定训练数据、模型规模和计算预算，比较直接优化去噪轨迹、只优化语义规划，以及分层优化两者这三种方案，观察梯度信噪比、单位 GPU-hour 的奖励增益和组合泛化能力。
 >
 > 如果这条路走得通，未来多模态模型里哪些决策交给 AR，哪些交给 diffusion，可能会比选择哪一种生成范式更重要。
+
+**Quote** · <https://x.com/i/status/2133815372583449071> · archived separately
 
 ## [@HumanHarlan · 2026-12-20T06:49:53+00:00](<https://x.com/i/status/2134541781366972518>)
 
