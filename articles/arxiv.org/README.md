@@ -51,6 +51,7 @@
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](ReelCodeBench-Can-Frontier-LLMs-Edit-What-They-Rebuild--8e45880ae0cf7c4b.md)
 - [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [SAM 3: Segment Anything with Concepts](SAM-3-Segment-Anything-with-Concepts--9224dd6f3c1ba769.md)

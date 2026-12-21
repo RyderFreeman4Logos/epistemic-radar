@@ -12,6 +12,7 @@
 - [Qwen4-35B-A3B Ultimate Abliteration &amp; Finetune](Qwen4-35B-A3B-Ultimate-Abliteration-Finetune--a6be49fd62c189bc.md)
 - [Support The Aeon Forge every month](Support-The-Aeon-Forge-every-month--957398d5398781e6.md)
 - [The Aeon Forge](The-Aeon-Forge--8e139a6513b1c0a9.md)
+- [The Aeon Forge](The-Aeon-Forge--6c76cde1d4187b2c.md)
 - [Using LotusMake with Agents](Using-LotusMake-with-Agents--f28fddd7d63b1394.md)
 - [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--7e30278e170ca633.md)
 - [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--6d2af0e328bb71dc.md)
