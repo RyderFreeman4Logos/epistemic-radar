@@ -4,6 +4,7 @@
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
+- [Introducing Nano Banana 3 and a fresh new image experience in Gemini](Introducing-Nano-Banana-3-and-a-fresh-new-image-experience-in-Gemini--a14bb7ee5f1982f8.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
 - [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
