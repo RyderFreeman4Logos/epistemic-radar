@@ -323097,6 +323097,25 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2135057838070214657/pu/vid/avc1/1280x720/KaY7GT3btAr5-3bV.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2135057838070214657/pu/img/WkDkBQJRuXtXB7lR.jpg>)
 
+## [@liamihorne · 2026-12-21T17:05:09+00:00](<https://x.com/i/status/2135059007601889463>)
+
+<!-- radar-post {"author":{"handle":"liamihorne","id":"15411218","name":"Liam Horne"},"kind":"repost","links":["https://nanocode.xyz/","https://t.co/QRc4g3G16x"],"media":[{"height":480,"type":"video","url":"https://nanocode.xyz/","width":480}],"post_id":"2135059007601889463","post_url":"https://x.com/i/status/2135059007601889463","posted_at":"2026-12-21T17:05:09+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> Reminder, if you're building a self-hosted harness/agent manager over the holidays, use nanocode
+>
+> It will save you several days of repeated headaches and millions of tokens you can use on the actual project
+>
+> https://t.co/QRc4g3G16x
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://nanocode.xyz/> · <https://t.co/QRc4g3G16x>
+
+**Media**
+
+[Video](<https://nanocode.xyz/>)
+
 ## [@tombibbys · 2026-12-21T17:14:48+00:00](<https://x.com/i/status/2135061435684163992>)
 
 <!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
