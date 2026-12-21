@@ -6,6 +6,7 @@
 - [Async Attention](Async-Attention--c62e7520f94973c4.md)
 - [Attention Is All You Need](Attention-Is-All-You-Need--a7468c6851652691.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
+- [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
 - [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution](CoEvo-RSI-A-Recursive-Self-Improvement-Framework-for-Long-Horizon-Model-Harness-Co-Evolution--1db4479800890fd3.md)
 - [Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs](Competition-Report-Finding-Universal-Jailbreak-Backdoors-in-Aligned-LLMs--bfe3d89e2dbdb0fe.md)
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)

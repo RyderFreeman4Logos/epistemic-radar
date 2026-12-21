@@ -44,6 +44,7 @@
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
+- [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
 - [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--c9e015605be1a0a9.md)

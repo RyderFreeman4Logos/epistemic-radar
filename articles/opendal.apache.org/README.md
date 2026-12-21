@@ -1,5 +1,6 @@
 # opendal.apache.org
 
+- [BetMul · Contributor No. 0496 | Apache OpenDAL™](BetMul-Contributor-No-0496-Apache-OpenDALTM--474bb2a3180fbf9c.md)
 - [Chitral Verma · Contributor No. 0071 | Apache OpenDAL™](Chitral-Verma-Contributor-No-0071-Apache-OpenDALTM--85e8cdf8487691b4.md)
 - [Contributors | Apache OpenDAL™](Contributors-Apache-OpenDALTM--4b3cfefdacba033b.md)
 - [One Layer, All Storage | Apache OpenDAL™](One-Layer-All-Storage-Apache-OpenDALTM--7db3cb9889136140.md)

@@ -3,4 +3,5 @@
 - [AI detection report](AI-detection-report--56e3c965d28a3e9d.md)
 - [AI detection report](AI-detection-report--337fb1c02c404fc2.md)
 - [AI detection report](AI-detection-report--5b5bbc493678aad0.md)
+- [How well does Pangram perform on humanizers? (Updated August 2025)](How-well-does-Pangram-perform-on-humanizers-Updated-August-2025--6d37775c10f7781e.md)
 - [Pangram Bounty Claimed!](Pangram-Bounty-Claimed--65a08ffe2499292a.md)
