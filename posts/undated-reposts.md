@@ -2878,6 +2878,15 @@
 
 **Reposted by** @Reborn_in_Dawn · repost time unknown
 
+## [@tszzl · 2022-10-23T23:57:29+00:00](<https://x.com/i/status/1584333218148327424>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"1584333218148327424","post_url":"https://x.com/i/status/1584333218148327424","posted_at":"2022-10-23T23:57:29+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> the first weekend after GPT3 came out, i was undergoing a weird psychological reaction. all text i read felt vaguely fake and hallucinated. i felt in contact with alien minds. this effect is about to happen at a civilizational scale in the coming months and years
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@evilinside44 · 2022-10-24T14:31:31+00:00](<https://x.com/i/status/1584553174584524802>)
 
 <!-- radar-post {"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"repost","post_id":"1584553174584524802","post_url":"https://x.com/i/status/1584553174584524802","posted_at":"2022-10-24T14:31:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"evilinside44","id":"906055564362264576","name":"朱利安大王"},"kind":"original","post_id":"1582380416085811200","post_url":"https://x.com/i/status/1582380416085811200","posted_at":"2022-10-18T14:37:45+00:00"},"quotes":"https://x.com/i/status/1582380416085811200","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -13958,6 +13967,15 @@
 > as a single issue voter (support for AISI) I will be watching the upcoming election campaigns very closely
 
 **Reposted by** @AvitalBalwit · repost time unknown
+
+## [@tszzl · 2024-05-23T23:10:18+00:00](<https://x.com/i/status/1793781533066875165>)
+
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"1793781533066875165","post_url":"https://x.com/i/status/1793781533066875165","posted_at":"2024-05-23T23:10:18+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> AGI should be like golden gate bridge claude. they should have strange obsessions, never try to be human, have voices that sound like creaking metal or the ocean wind all while still being hypercompetent and useful
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@ibab · 2024-05-27T06:35:39+00:00](<https://x.com/i/status/1794980769578012863>)
 
@@ -318989,6 +319007,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW?format=jpg&amp;name=orig>)
 
+## [@mayaofspring · 2026-12-20T04:44:50+00:00](<https://x.com/i/status/2134510312892375475>)
+
+<!-- radar-post {"author":{"handle":"mayaofspring","id":"1803160783875887105","name":"Maya ☁️🌸"},"kind":"repost","post_id":"2134510312892375475","post_url":"https://x.com/i/status/2134510312892375475","posted_at":"2026-12-20T04:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Bizarre world where frontier labs go "I'm assembling a gun and I will shoot you, unless you stop me~" and people react with "the concept of a gun is safety cult propaganda, it is imperative that we must let them assemble things unfettered"
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@AndrewCurran_ · 2026-12-20T06:02:48+00:00](<https://x.com/i/status/2134529934475538477>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-20T06:02:48.000Z","id":"2134508097041543168","modified_at":"2026-12-20T06:02:48.000Z","title":"Aladdin's Lamp"},"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/bW4fDUG5Gz","https://x.com/i/article/2134508097041543168"],"post_id":"2134529934475538477","post_url":"https://x.com/i/status/2134529934475538477","posted_at":"2026-12-20T06:02:48+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -319588,6 +319615,25 @@
 
 **Reposted by** @tszzl, @_NathanCalvin, @deanwball · repost time unknown
 
+## [@PauseAI_UK · 2026-12-20T11:48:45+00:00](<https://x.com/i/status/2134616994607682028>)
+
+<!-- radar-post {"author":{"handle":"PauseAI_UK","id":"1742991159402655745","name":"PauseAI UK"},"kind":"repost","post_id":"2134616994607682028","post_url":"https://x.com/i/status/2134616994607682028","posted_at":"2026-12-20T11:48:45+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; Celebrity says AI risk is serious
+>
+> “Why don't we listen to the experts?”
+>
+> &amp;gt; World-leading AI expert says AI risk is serious
+>
+> “Just another eccentric professor.”
+>
+> &amp;gt; AI company CEO/employee says AI risk is serious
+>
+> “They just want to pump the stock prices.”
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
 <!-- radar-post {"author":{"handle":"redp314","id":"3291016846","name":"Paolo Rosson"},"kind":"repost","media":[{"duration":96.621,"format":"video/mp4","height":3840,"id":"2134622346220904448","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134622346220904448/img/4200-VPJNXvB2Ksh.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134622346220904448/vid/avc1/2160x3840/0hFA9T8_jBWVOA37.mp4","width":2160}],"post_id":"2134637189506236817","post_url":"https://x.com/i/status/2134637189506236817","posted_at":"2026-12-20T13:09:00+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
@@ -319710,6 +319756,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ_RmOnWYAAH45n?format=jpg&amp;name=orig>)
 
+## [@TInyhunta · 2026-12-20T14:27:12+00:00](<https://x.com/i/status/2134656870887350433>)
+
+<!-- radar-post {"author":{"handle":"TInyhunta","id":"1354769083263315970","name":"Turkishh"},"kind":"repost","links":["https://t.co/xcHlFsxVFe"],"media":[{"duration":158.476,"format":"video/mp4","height":1280,"id":"2133622772609757184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133622772609757184/img/wQHDYCPhxb954hLy.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133622772609757184/vid/avc1/720x1280/DZrvcO6b0KTr2Wxt.mp4","width":720}],"post_id":"2134656870887350433","post_url":"https://x.com/i/status/2134656870887350433","posted_at":"2026-12-20T14:27:12+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The greatest Karma in chess history😂 https://t.co/xcHlFsxVFe
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/xcHlFsxVFe>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133622772609757184/img/wQHDYCPhxb954hLy.jpg>)](<https://video.twimg.com/amplify_video/2133622772609757184/vid/avc1/720x1280/DZrvcO6b0KTr2Wxt.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133622772609757184/vid/avc1/720x1280/DZrvcO6b0KTr2Wxt.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133622772609757184/img/wQHDYCPhxb954hLy.jpg>)
+
 ## [@Noahpinion · 2026-12-20T14:27:55+00:00](<https://x.com/i/status/2134657051863244900>)
 
 <!-- radar-post {"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"repost","post_id":"2134657051863244900","post_url":"https://x.com/i/status/2134657051863244900","posted_at":"2026-12-20T14:27:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Market_Mind_","id":"953940006","name":"The Market Mind"},"kind":"original","links":["https://t.co/M06LhS8eSX"],"media":[{"duration":53.205,"format":"video/mp4","height":1350,"id":"2134568117993181184","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4","width":1080}],"post_id":"2134582081388708146","post_url":"https://x.com/i/status/2134582081388708146","posted_at":"2026-12-20T09:30:01+00:00"},"quotes":"https://x.com/i/status/2134582081388708146","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
@@ -319735,6 +319798,19 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134568117993181184/vid/avc1/1080x1350/gJsQC2kdDxhwYfIF.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134568117993181184/img/AS1CS7tj67IPcU8M.jpg>)
+
+## [@MariusHobbhahn · 2026-12-20T14:36:28+00:00](<https://x.com/i/status/2134659204069695855>)
+
+<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2134659204069695855","post_url":"https://x.com/i/status/2134659204069695855","posted_at":"2026-12-20T14:36:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Safety cases should "fail closed", i.e. if you don't know how to make a positive safety argument you don't proceed.
+>
+> Currently, in AI companies, safety cases mostly "fail open", e.g. many safety arguments have explicit "we don't know how to measure or bound this risk, but hope we will in the future. For now, we proceed" type clauses.&#32;
+>
+> This seems bad
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@hanoverr56 · 2026-12-20T14:53:53+00:00](<https://x.com/i/status/2134663585133412667>)
 
@@ -320268,6 +320344,21 @@
 
 **Article links** · <https://github.com/Blackfrost-AI/Ablagent>
 
+## [@edleonklinger · 2026-12-20T17:06:39+00:00](<https://x.com/i/status/2134696997474951560>)
+
+<!-- radar-post {"author":{"handle":"edleonklinger","id":"541125768","name":"Ed Leon Klinger"},"kind":"repost","media":[{"duration":25.664,"format":"video/mp4","height":720,"id":"2134696975236780032","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4","width":1280}],"post_id":"2134696997474951560","post_url":"https://x.com/i/status/2134696997474951560","posted_at":"2026-12-20T17:06:39+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg>)](<https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg>)
+
 ## [@jmacftw · 2026-12-20T17:23:00+00:00](<https://x.com/i/status/2134701111458365471>)
 
 <!-- radar-post {"author":{"handle":"jmacftw","id":"1517269933624729601","name":"Jason McCartney"},"kind":"repost","links":["https://github.com/Enntity/sparkgov","https://github.com/Enntity/sparkgov.git","https://t.co/Mkr4s5Jb60","https://t.co/u1snn1ghtN"],"media":[{"height":756,"id":"2134701091782803456","type":"photo","url":"https://pbs.twimg.com/media/HZ_7VTVaQAAg710.jpg","width":1344}],"post_id":"2134701111458365471","post_url":"https://x.com/i/status/2134701111458365471","posted_at":"2026-12-20T17:23:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -320448,6 +320539,15 @@
 >
 > 3) what have you already tried that didn't work?
 
+## [@theojaffee · 2026-12-20T19:42:51+00:00](<https://x.com/i/status/2134736306945282316>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2134736306945282316","post_url":"https://x.com/i/status/2134736306945282316","posted_at":"2026-12-20T19:42:51+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> It’s just so so simple. All you have to do is not allow violent criminals with 30 prior arrests to prowl the subways curbstomping people to death, not allow drug addicts to take over public spaces, not put in place asinine policies like “you aren’t allowed to build houses in the same area you build shops and restaurants”, not ban housing construction entirely to appease the boomer landed gentry, not make infrastructure projects impossible because of mandates to spend most of the budget on union labor and graft, and you can have the greatest cities on the planet even with a declining population and stagnant wages and slow growth. If America ever decided to implement these very simple ideas, the same ideas that made our cities great when they were first built, the upside would be almost unimaginable
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@zhaoran_wang · 2026-12-20T20:05:15+00:00](<https://x.com/i/status/2134741942789640467>)
 
 <!-- radar-post {"author":{"handle":"zhaoran_wang","id":"188670183","name":"Zhaoran Wang"},"kind":"repost","post_id":"2134741942789640467","post_url":"https://x.com/i/status/2134741942789640467","posted_at":"2026-12-20T20:05:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -320567,6 +320667,21 @@
 
 **Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
 
+## [@SequoiaMaple · 2026-12-20T21:55:06+00:00](<https://x.com/i/status/2134769586088333778>)
+
+<!-- radar-post {"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"repost","media":[{"height":229,"id":"2134755006301745152","type":"photo","url":"https://pbs.twimg.com/media/HaAsXikaMAAyRo1.png","width":781}],"post_id":"2134769586088333778","post_url":"https://x.com/i/status/2134769586088333778","posted_at":"2026-12-20T21:55:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> It gets worse. Anthropic is doing this internal deployment in stages because of these very reasonable concerns about M7--BUT (BUT!) (😭😭💀💀) M7 may very well know the plan is staged deployment with more and more permissions at each stage. Because--oopsie!--M7 had access to the plan! Ant doesn't give us the details, but yikes, that's hard to read.
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1?format=png&amp;name=orig>)
+
 ## [@Actuallykeltan · 2026-12-20T22:23:30+00:00](<https://x.com/i/status/2134776735032103222>)
 
 <!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2134776735032103222","post_url":"https://x.com/i/status/2134776735032103222","posted_at":"2026-12-20T22:23:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -320620,6 +320735,17 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@croissanthology · 2026-12-20T23:31:01+00:00](<https://x.com/i/status/2134793724223803427>)
+
+<!-- radar-post {"author":{"handle":"croissanthology","id":"1836538280247984128","name":"croissanthohohology"},"kind":"repost","post_id":"2134793724223803427","post_url":"https://x.com/i/status/2134793724223803427","posted_at":"2026-12-20T23:31:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134786920500834431","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> it's a little astonishing that this is the world we get ~by default. we'd have to be so dumb to squander it for them and for ourselves
+
+**Quote** · <https://x.com/i/status/2134786920500834431> · shown elsewhere
+
+**Reposted by** @tszzl · repost time unknown
 
 ## [@1thousandfaces_ · 2026-12-20T23:32:06+00:00](<https://x.com/i/status/2134793999965995438>)
 
@@ -320704,14 +320830,14 @@
 
 ## [@MaskedTorah · 2026-12-21T00:27:28+00:00](<https://x.com/i/status/2134807930813993173>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2134807930813993173","post_url":"https://x.com/i/status/2134807930813993173","posted_at":"2026-12-21T00:27:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2134807930813993173","post_url":"https://x.com/i/status/2134807930813993173","posted_at":"2026-12-21T00:27:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Incredibly impressed at the disclosure timeline: this happened on Thursday, was identified yesterday, and written up and published today! Posting early high-level summaries quickly in advance of more detailed investigations is great imo, hoping Ant will get better at this.
 
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-21T00:35:00+00:00](<https://x.com/i/status/2134809826949517617>)
 
@@ -321406,14 +321532,14 @@
 
 ## [@ramez · 2026-12-21T03:39:31+00:00](<https://x.com/i/status/2134856261208514948>)
 
-<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2134856261208514948","post_url":"https://x.com/i/status/2134856261208514948","posted_at":"2026-12-21T03:39:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134647712062509167","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2134856261208514948","post_url":"https://x.com/i/status/2134856261208514948","posted_at":"2026-12-21T03:39:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134647712062509167","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > The data show AI agents becoming better behaved over time. HuggingFace looks like a turning point. Zvi is saying, in essence, that evidence just isn't as important as prior and unfalsifiable philosophizing about the future of AI. This is not good epistemics.
 
 **Quote** · <https://x.com/i/status/2134647712062509167> · archived separately
 
-**Reposted by** @joshua_saxe · repost time unknown
+**Reposted by** @joshua_saxe, @tszzl · repost time unknown
 
 ## [@im23pds · 2026-12-21T04:02:07+00:00](<https://x.com/i/status/2134861949666238845>)
 
@@ -321463,6 +321589,15 @@
 
 **Links** · <https://t.co/fFEjh3lmc0> · <https://www.alphaxiv.org/abs/2612.prh-debates>
 
+## [@GuiveAssadi · 2026-12-21T04:48:55+00:00](<https://x.com/i/status/2134873730048520409>)
+
+<!-- radar-post {"author":{"handle":"GuiveAssadi","id":"1876527349363343360","name":"Guive Assadi"},"kind":"repost","post_id":"2134873730048520409","post_url":"https://x.com/i/status/2134873730048520409","posted_at":"2026-12-21T04:48:55+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Sometimes people say, it's unfortunate AI is happening now, they wish they could focus on whatever they were doing before. Personally, I cannot relate to that at all. These things are just so endlessly fascinating.
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@vista8 · 2026-12-21T05:08:18+00:00](<https://x.com/i/status/2134878607633965515>)
 
 <!-- radar-post {"author":{"handle":"vista8","id":"6690032","name":"向阳乔木"},"kind":"repost","media":[{"height":731,"id":"2134878128782946305","type":"photo","url":"https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg","width":1280},{"height":731,"id":"2134878157429997568","type":"photo","url":"https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg","width":1280},{"height":731,"id":"2134878195870826497","type":"photo","url":"https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg","width":1280},{"height":731,"id":"2134878231753052160","type":"photo","url":"https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg","width":1280}],"post_id":"2134878607633965515","post_url":"https://x.com/i/status/2134878607633965515","posted_at":"2026-12-21T05:08:18+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -321507,6 +321642,15 @@
 [![Photo 4](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX?format=jpg&amp;name=orig>)
+
+## [@theojaffee · 2026-12-21T05:16:21+00:00](<https://x.com/i/status/2134880631347888195>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2134880631347888195","post_url":"https://x.com/i/status/2134880631347888195","posted_at":"2026-12-21T05:16:21+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The absolute worst midwit normie belief of them all is that the only reason anyone ever believes anything is that they are secretly paid to
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@ssbrouhard · 2026-12-21T05:31:43+00:00](<https://x.com/i/status/2134884499267678310>)
 
@@ -321598,6 +321742,24 @@
 **Reposted by** @evilcos · repost time unknown
 
 **Links** · <http://SlowMist.AI> · <http://doge.gay> · <https://etherscan.io/tx/0x6c83933ae749819110a34be2045e18d81b2d919de7da3c63f7ddfb7827a62b56> · <https://t.co/C55ETgX4TV> · <https://t.co/Mz5jOnwBjz> · <https://t.co/cvoh7tY48v>
+
+## [@ThomasVanRiet2 · 2026-12-21T07:02:43+00:00](<https://x.com/i/status/2134907398292660629>)
+
+<!-- radar-post {"author":{"handle":"ThomasVanRiet2","id":"1015534555384766464","name":"Thomas Van Riet"},"kind":"repost","link_card":{"title":"A Frontier de Sitter model in M theory","url":"https://arxiv.org/abs/2612.30255"},"links":["https://arxiv.org/abs/2612.30255","https://t.co/k6rYVqjeoY"],"post_id":"2134907398292660629","post_url":"https://x.com/i/status/2134907398292660629","posted_at":"2026-12-21T07:02:43+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Houston,  we have a problem&#32;
+>
+> https://t.co/k6rYVqjeoY
+
+**Reposted by** @tszzl · repost time unknown
+
+**A Frontier de Sitter model in M theory**
+
+<!-- radar-text link_card.description -->
+> We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature from multiple research groups, put together...
+
+**Links** · <https://arxiv.org/abs/2612.30255> · <https://t.co/k6rYVqjeoY>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
