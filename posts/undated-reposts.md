@@ -320043,6 +320043,17 @@
 
 **Reposted by** @Chinese_XU, @dotey · repost time unknown
 
+## [@elonmusk · 2026-12-20T15:24:08+00:00](<https://x.com/i/status/2134671198437159063>)
+
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2134671198437159063","post_url":"https://x.com/i/status/2134671198437159063","posted_at":"2026-12-20T15:24:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134404405281923563","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> True 😂
+
+**Quote** · <https://x.com/i/status/2134404405281923563> · shown elsewhere
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@joelniklaus · 2026-12-20T15:31:48+00:00](<https://x.com/i/status/2134673127364022776>)
 
 <!-- radar-post {"author":{"handle":"joelniklaus","id":"390741977","name":"Joël Niklaus"},"kind":"repost","links":["https://t.co/4k0YVLLrmt","https://www.alphaxiv.org/abs/2609.39827"],"media":[{"duration":58.533,"format":"video/mp4","height":1080,"id":"2134673114332377088","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134673114332377088/img/1VyCAFNct9y9CkSo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134673114332377088/vid/avc1/1920x1080/1cq1LYwg0TjUHboD.mp4","width":1920}],"post_id":"2134673127364022776","post_url":"https://x.com/i/status/2134673127364022776","posted_at":"2026-12-20T15:31:48+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -320718,10 +320729,12 @@
 
 ## [@coldniko · 2026-12-20T21:14:21+00:00](<https://x.com/i/status/2134759332491497830>)
 
-<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/WKhclJ5v0P","https://t.co/lM7Qmve06t"],"media":[{"height":1316,"id":"2134725388370591744","type":"photo","url":"https://pbs.twimg.com/media/HaARbjLWQAAj_RI.jpg","width":2354}],"post_id":"2134759332491497830","post_url":"https://x.com/i/status/2134759332491497830","posted_at":"2026-12-20T21:14:21+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/WKhclJ5v0P","https://t.co/lM7Qmve06t"],"media":[{"height":1316,"id":"2134725388370591744","type":"photo","url":"https://pbs.twimg.com/media/HaARbjLWQAAj_RI.jpg","width":2354}],"post_id":"2134759332491497830","post_url":"https://x.com/i/status/2134759332491497830","posted_at":"2026-12-20T21:14:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"reply","post_id":"2134759329236717623","post_url":"https://x.com/i/status/2134759329236717623","posted_at":"2026-12-20T21:14:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"original","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.36","https://t.co/JtD9txwDuy","https://t.co/KnlrRP0N0h"],"media":[{"height":1800,"id":"2134722989836890112","type":"photo","url":"https://pbs.twimg.com/media/HaAPP78WcAA7xTY.jpg","width":3200}],"post_id":"2134759326036173014","post_url":"https://x.com/i/status/2134759326036173014","posted_at":"2026-12-20T21:14:19+00:00"},"reply_to":"https://x.com/i/status/2134759326036173014"},"reply_to":"https://x.com/i/status/2134759329236717623","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > Support me with a coffee here: https://t.co/lM7Qmve06t https://t.co/WKhclJ5v0P
+
+**Reply to** · <https://x.com/i/status/2134759329236717623>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
@@ -320732,6 +320745,45 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI?format=jpg&amp;name=orig>)
+
+### [@coldniko · 2026-12-20T21:14:20+00:00](<https://x.com/i/status/2134759329236717623>) · Reply context for [@coldniko](<https://x.com/i/status/2134759332491497830>)
+
+<!-- radar-text reply_post.text -->
+> Since I had to move to another structure of managing Strata due to Claude's concerning actions, I would appreciate it if you could find any issues and report them back to me! Thank you 🫡
+>
+> Ps: Why run Glimmer if NemoChonk is faster? 😅
+
+**Reply to** · <https://x.com/i/status/2134759326036173014>
+
+#### [@coldniko · 2026-12-20T21:14:19+00:00](<https://x.com/i/status/2134759326036173014>) · Reply context for [@coldniko](<https://x.com/i/status/2134759329236717623>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> A new update is now live for Mistral's NemoChonk! 👀
+>
+> Supported on Pascal, Volta, RTX20-RTX50, RDNA2, RDNA3, RDNA4, Intel B-series, Strix Halo, DGX Spark and Mac.&#32;
+>
+> NemoChon Nano now runs the fastest on Strata!
+>
+> Read more: https://t.co/KnlrRP0N0h https://t.co/JtD9txwDuy
+
+**Links** · <https://github.com/Niko1221/Strata/releases/tag/v0.2.36> · <https://t.co/JtD9txwDuy> · <https://t.co/KnlrRP0N0h>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAPP78WcAA7xTY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaAPP78WcAA7xTY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaAPP78WcAA7xTY?format=jpg&amp;name=orig>)
+
+## [@blizaine · 2026-12-20T21:16:02+00:00](<https://x.com/i/status/2134759754756956324>)
+
+<!-- radar-post {"author":{"handle":"blizaine","id":"11843872","name":"Blaine Brown"},"kind":"repost","post_id":"2134759754756956324","post_url":"https://x.com/i/status/2134759754756956324","posted_at":"2026-12-20T21:16:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134703129299948019","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 🚨BREAKING: The guy who played the lead in Dune, a story which serves as a warning about centralizing control of the galaxy's most valuable resource; just went on SNL to ask the government to centralize control the world's most valuable resource.
+
+**Quote** · <https://x.com/i/status/2134703129299948019> · shown elsewhere
+
+**Reposted by** @Chinese_XU · repost time unknown
 
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
@@ -320756,6 +320808,23 @@
 > AI developers are invited to take a break from the AI race on Christmas Day, December 25th, 2026.
 
 **Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
+
+## [@WesternLensman · 2026-12-20T21:47:52+00:00](<https://x.com/i/status/2134767768448979039>)
+
+<!-- radar-post {"author":{"handle":"WesternLensman","id":"1674861136498286605","name":"Western Lensman"},"kind":"repost","links":["https://t.co/W64bfY8HKq"],"media":[{"height":2160,"id":"2134767588366286848","type":"photo","url":"https://pbs.twimg.com/media/HaA3z6aXAAA7Gt0.jpg","width":3827}],"post_id":"2134767768448979039","post_url":"https://x.com/i/status/2134767768448979039","posted_at":"2026-12-20T21:47:52+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Nothing to see here. Looks totally organic. https://t.co/W64bfY8HKq
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/W64bfY8HKq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaA3z6aXAAA7Gt0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaA3z6aXAAA7Gt0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaA3z6aXAAA7Gt0?format=jpg&amp;name=orig>)
 
 ## [@SequoiaMaple · 2026-12-20T21:55:06+00:00](<https://x.com/i/status/2134769586088333778>)
 
@@ -322128,6 +322197,79 @@
 > 当政府处于生存模式时，很多底层逻辑就会改变。
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@rna4219 · 2026-12-21T07:38:17+00:00](<https://x.com/i/status/2134916351156527396>)
+
+<!-- radar-post {"author":{"handle":"rna4219","id":"2026591158600871937","name":"ゲノムちゃん"},"kind":"repost","link_card":{"title":"GitHub - RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory...","url":"https://github.com/RNA4219/NemoSand"},"links":["https://github.com/RNA4219/NemoSand","https://t.co/RwMIMtgB3Y"],"post_id":"2134916351156527396","post_url":"https://x.com/i/status/2134916351156527396","posted_at":"2026-12-21T07:38:17+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 新しいオープンウェイトモデル（？）が登場しました。
+>
+> その名も「NemoSand」
+>
+> Mistral 5 Nano（95B-A7B）に、DeepSeek V4.1 FlashのEngramを移植した実験モデルです。
+>
+> ローカルLLMを触れてる方なら誰もがきっと思い浮かぶであろう
+> "もしかしたらEngramが無いモデルにEngramを追加したら性能が上がるんじゃないか？？"
+> という疑問を真っ向から向き合い検証して実装。ある程度の試験を行い、形になりましたので公開です。
+>
+> なんと、追加学習なしで性能が上がりました。
+>
+> ■ ベンチマーク結果（Base → NemoSand）
+>
+> ・HLE-Gold：25.00% → 43.75%
+> ・GPQA-Diamond：75.00% → 81.25%
+> ・MMLU-ProX-JA：68.75% → 81.25%
+> ・AA-Omniscience：18.75% → 15.63%
+>
+> 総合正答率：46.88% → 55.47%
+> 相対性能向上：+18.33%
+> 誤答削減率：16.18%
+> 1正答あたりの所要時間：−5.4%
+>
+> さらに、
+>
+> ・平均生成トークン数が減少
+> ・思考の強制終了回数が減少
+> ・迷いを示す表現が減少
+> ・Prefill時だけの移植でも改善幅の約64%を獲得
+>
+> ちなみに、知識を増やそうとして移植したら、知識問題だけ成績が落ちて推論問題の成績が上がりました。
+>
+> なんで？？？
+>
+> ■ 実験環境
+>
+> ・DGX Spark 1台
+> ・MXFP4
+> ・思考上限2,048トークン固定
+> ・128問×4構成、計512件
+> ・Shuffled対照群あり
+> ・Base比 p=0.0074
+> ・Shuffled比 p=0.0923（有意差未確認）
+>
+> まだ予備実験ですが、異なるLLMの学習済み資産を部品として取り出し、別のLLMに組み込むことで性能を改善できる可能性が見えてきました。
+> 今回は比較的プレーンな組み合わせにしていますが、好きなモデルとEngram層を組み合わせてDIYモデルを作成することで、自分の思い描くパラメータのモデルが作れるようになるかもしれません。
+>
+> 大体95B-A7B MoE + 196Bでサイズは292B！
+>
+> NemoSand-291B-A7B
+>
+> GLM-5.3 Flashより扱いやすいパラメータ感ですね（？）
+>
+> 実装、評価コード、実験データを公開しています。
+> 実験して効果は確実に出ているものの、そんなのありか？とずっと思ってるので追試やフォーク、なんでもいじってもらえると助かります。
+>
+> https://t.co/RwMIMtgB3Y
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**GitHub - RNA4219/NemoSand: Zero-copy cross-tokenizer, cross-architecture Conditional Memory...**
+
+<!-- radar-text link_card.description -->
+> Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -&gt; NemoChonk-Nano-95B) - RNA4219/NemoSand
+
+**Links** · <https://github.com/RNA4219/NemoSand> · <https://t.co/RwMIMtgB3Y>
 
 ## [@Kenntnis22 · 2026-12-21T08:21:14+00:00](<https://x.com/i/status/2134927158153744741>)
 
