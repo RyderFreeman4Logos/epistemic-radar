@@ -12,6 +12,7 @@
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
+- [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)
 - [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--056ff38bd23ad342.md)
 - [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)

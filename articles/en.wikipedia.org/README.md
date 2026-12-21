@@ -3,3 +3,4 @@
 - [2014 Sony Pictures hack - Wikipedia](2014-Sony-Pictures-hack-Wikipedia--802f3432a2de9eef.md)
 - [AlphaFold - Wikipedia](AlphaFold-Wikipedia--099acf8204ef3529.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
+- [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)
