@@ -320828,10 +320828,12 @@
 
 ## [@SequoiaMaple · 2026-12-20T21:55:06+00:00](<https://x.com/i/status/2134769586088333778>)
 
-<!-- radar-post {"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"repost","media":[{"height":229,"id":"2134755006301745152","type":"photo","url":"https://pbs.twimg.com/media/HaAsXikaMAAyRo1.png","width":781}],"post_id":"2134769586088333778","post_url":"https://x.com/i/status/2134769586088333778","posted_at":"2026-12-20T21:55:06+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"repost","media":[{"height":229,"id":"2134755006301745152","type":"photo","url":"https://pbs.twimg.com/media/HaAsXikaMAAyRo1.png","width":781}],"post_id":"2134769586088333778","post_url":"https://x.com/i/status/2134769586088333778","posted_at":"2026-12-20T21:55:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"reply","media":[{"height":559,"id":"2134753564790833153","type":"photo","url":"https://pbs.twimg.com/media/HaArDohbQAEW1io.png","width":864},{"height":484,"id":"2134753952784957440","type":"photo","url":"https://pbs.twimg.com/media/HaAraN6bwAAf_Xt.png","width":855}],"post_id":"2134769583349485827","post_url":"https://x.com/i/status/2134769583349485827","posted_at":"2026-12-20T21:55:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"reply","links":["https://t.co/H5fXpcFchc"],"media":[{"height":754,"id":"2134752583881457664","type":"photo","url":"https://pbs.twimg.com/media/HaAqKiWaAAANrP_.png","width":853},{"height":177,"id":"2134752774684577792","type":"photo","url":"https://pbs.twimg.com/media/HaAqVpJakAAqPjr.png","width":853}],"post_id":"2134769580707086774","post_url":"https://x.com/i/status/2134769580707086774","posted_at":"2026-12-20T21:55:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"reply","media":[{"height":253,"id":"2134750881287704577","type":"photo","url":"https://pbs.twimg.com/media/HaAonbsbEAEJcSz.png","width":840},{"height":469,"id":"2134751592696135681","type":"photo","url":"https://pbs.twimg.com/media/HaApQ15aQAEwXHH.png","width":894}],"post_id":"2134769578119221648","post_url":"https://x.com/i/status/2134769578119221648","posted_at":"2026-12-20T21:55:04+00:00","reply_context":"inline","reply_post":{"author":{"handle":"SequoiaMaple","id":"2066589932508831744","name":"Samantha Stein"},"kind":"reply","media":[{"height":232,"id":"2134750475551637504","type":"photo","url":"https://pbs.twimg.com/media/HaAoP0NaAAAgwHI.png","width":859}],"post_id":"2134769575552299065","post_url":"https://x.com/i/status/2134769575552299065","posted_at":"2026-12-20T21:55:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2134769572922495157"},"reply_to":"https://x.com/i/status/2134769575552299065"},"reply_to":"https://x.com/i/status/2134769578119221648"},"reply_to":"https://x.com/i/status/2134769580707086774"},"reply_to":"https://x.com/i/status/2134769583349485827","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > It gets worse. Anthropic is doing this internal deployment in stages because of these very reasonable concerns about M7--BUT (BUT!) (😭😭💀💀) M7 may very well know the plan is staged deployment with more and more permissions at each stage. Because--oopsie!--M7 had access to the plan! Ant doesn't give us the details, but yikes, that's hard to read.
+
+**Reply to** · <https://x.com/i/status/2134769583349485827>
 
 **Reposted by** @allTheYud · repost time unknown
 
@@ -320840,6 +320842,72 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1?format=png&amp;name=orig>)
+
+### [@SequoiaMaple · 2026-12-20T21:55:05+00:00](<https://x.com/i/status/2134769583349485827>) · Reply context for [@SequoiaMaple](<https://x.com/i/status/2134769586088333778>)
+
+<!-- radar-text reply_post.text -->
+> But I don't feel that great. Because Model 7 agents have already been deployed widely with "broad permissions"--including where M7 could "sabotage safety-critical work" or, ya know, exfiltrate its weights. Oh, and Ant says it probably wouldn't catch this in various circumstances.
+
+**Reply to** · <https://x.com/i/status/2134769580707086774>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaArDohbQAEW1io?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaArDohbQAEW1io.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaArDohbQAEW1io?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaAraN6bwAAf_Xt?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAraN6bwAAf_Xt.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAraN6bwAAf_Xt?format=png&amp;name=orig>)
+
+#### [@SequoiaMaple · 2026-12-20T21:55:04+00:00](<https://x.com/i/status/2134769580707086774>) · Reply context for [@SequoiaMaple](<https://x.com/i/status/2134769583349485827>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> So I definitely get why there's been internal disagreement within Anthropic about deploying Model 7 further internally, and why that further deployment has been paused -- for now. https://t.co/H5fXpcFchc
+
+**Reply to** · <https://x.com/i/status/2134769578119221648>
+
+**Links** · <https://t.co/H5fXpcFchc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAqKiWaAAANrP_?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAqKiWaAAANrP_.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAqKiWaAAANrP_?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaAqVpJakAAqPjr?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAqVpJakAAqPjr.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAqVpJakAAqPjr?format=png&amp;name=orig>)
+
+##### [@SequoiaMaple · 2026-12-20T21:55:04+00:00](<https://x.com/i/status/2134769578119221648>) · Reply context for [@SequoiaMaple](<https://x.com/i/status/2134769580707086774>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Then there's that chart showing how much Model 7 can think without CoT--a massive jump. That matters because the model is darn effective at deceiving monitors that can only look at its actions (not CoT). Model 7 managed to break out of its sandbox *95%* of the time when only monitored for its actions.
+
+**Reply to** · <https://x.com/i/status/2134769575552299065>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAonbsbEAEJcSz?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAonbsbEAEJcSz.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAonbsbEAEJcSz?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaApQ15aQAEwXHH?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaApQ15aQAEwXHH.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaApQ15aQAEwXHH?format=png&amp;name=orig>)
+
+###### [@SequoiaMaple · 2026-12-20T21:55:03+00:00](<https://x.com/i/status/2134769575552299065>) · Reply context for [@SequoiaMaple](<https://x.com/i/status/2134769578119221648>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> Ant has many reasons for this, but one thing that hit me was this "stress test" for rogue internal deployments. Luckily, the monitors mostly caught harmful activity beforehand--but not in FOUR trajectories. In those trajectories, based on real former flaws in an RL sandbox, the model ran a harmful call in *88%* of the replays. Oh, and Ant says it "would not expect a human to intervene in time" to stop them(!) It sounds like they've at least somewhat improved things since then, but this stood out.
+
+**Reply to** · <https://x.com/i/status/2134769572922495157> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAoP0NaAAAgwHI?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaAoP0NaAAAgwHI.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaAoP0NaAAAgwHI?format=png&amp;name=orig>)
 
 ## [@Actuallykeltan · 2026-12-20T22:14:21+00:00](<https://x.com/i/status/2134774434175348901>)
 
@@ -320860,12 +320928,12 @@
 
 ## [@Actuallykeltan · 2026-12-20T22:23:30+00:00](<https://x.com/i/status/2134776735032103222>)
 
-<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2134776735032103222","post_url":"https://x.com/i/status/2134776735032103222","posted_at":"2026-12-20T22:23:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2134776735032103222","post_url":"https://x.com/i/status/2134776735032103222","posted_at":"2026-12-20T22:23:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Timothee Chalamet just took a bigger status risk to warn the world about ASI than Dario Amodei ever has
 
-**Reposted by** @matthewktromp · repost time unknown
+**Reposted by** @matthewktromp, @allTheYud · repost time unknown
 
 ## [@zanehengsperger · 2026-12-20T22:30:01+00:00](<https://x.com/i/status/2134778375894180032>)
 
