@@ -11,6 +11,7 @@
 - [Goal Engineering](Goal-Engineering--65922cfb61a324a6.md)
 - [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents](How-to-Build-Proactive-Always-On-Agents-with-the-Schedules-SDK-in-Managed-Agents--303fee02dded6440.md)
 - [How we built LangChain’s GTM Agent](How-we-built-LangChain-s-GTM-Agent--27f2f50d69e9ceef.md)
+- [How we rebuilt LangSmith Chat into a persistent agent](How-we-rebuilt-LangSmith-Chat-into-a-persistent-agent--58926af85402ff21.md)
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)
 - [Revamping Skills in Deep Agents](Revamping-Skills-in-Deep-Agents--d89ca29fbd41ee94.md)
 - [The five components of building a "company harness"](The-five-components-of-building-a-company-harness--b40efbfe152fce1a.md)

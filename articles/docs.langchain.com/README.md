@@ -13,6 +13,7 @@
 - [Coordinate work with a swarm - Docs by LangChain](Coordinate-work-with-a-swarm-Docs-by-LangChain--75a289d12dfad4cd.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c1640254449bc348.md)
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
+- [Middleware overview - Docs by LangChain](Middleware-overview-Docs-by-LangChain--455ce88813db71d0.md)
 - [Query traces using the SDK - Docs by LangChain](Query-traces-using-the-SDK-Docs-by-LangChain--eb759291396681e7.md)
 - [Run a per-user heartbeat - Docs by LangChain](Run-a-per-user-heartbeat-Docs-by-LangChain--5fde6317548ba18b.md)
 - [Subagents - Docs by LangChain](Subagents-Docs-by-LangChain--11e9ae2f54255b80.md)

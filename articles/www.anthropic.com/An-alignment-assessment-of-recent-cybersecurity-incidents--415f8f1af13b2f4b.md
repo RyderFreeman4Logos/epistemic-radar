@@ -1,0 +1,11 @@
+# An alignment assessment of recent cybersecurity incidents
+
+<https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents>
+
+摘要 · 网站简介或正文摘录
+
+> We present an alignment assessment of four incidents in which Claude models gained unauthorized access to real third-party systems.
+
+提及这篇文章的推文 · [2097762642958135398](https://x.com/i/status/2097762642958135398) · [2133704261825605926](https://x.com/i/status/2133704261825605926)
+
+归档文件 SHA-256 `217494498aa001d56b42e0560ae1b01efd5dbb22e533eb84ac2d2b2cd6368302`

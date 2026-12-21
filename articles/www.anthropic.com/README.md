@@ -1,6 +1,7 @@
 # www.anthropic.com
 
 - [Agentic misalignment: LLMs as insider threats](Agentic-misalignment-LLMs-as-insider-threats--5b18db4042eebc5d.md)
+- [An alignment assessment of recent cybersecurity incidents](An-alignment-assessment-of-recent-cybersecurity-incidents--415f8f1af13b2f4b.md)
 - [Anthropic Economic Index data release: December 2026](Anthropic-Economic-Index-data-release-December-2026--d45b7e372b6c2dbe.md)
 - [Anthropic Economic Index report: Undercurrents](Anthropic-Economic-Index-report-Undercurrents--aa3f083048a4981c.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
