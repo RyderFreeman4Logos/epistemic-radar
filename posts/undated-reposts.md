@@ -322054,6 +322054,29 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134838581164232704/vid/avc1/1280x720/YSIIApfPd4R8O31D.mp4>) · [Cover](<https://pbs.twimg.com/media/HaB4aO7XYAAvZwd.jpg>)
 
+## [@op7418 · 2026-12-21T02:38:38+00:00](<https://x.com/i/status/2134840940666003521>)
+
+<!-- radar-post {"author":{"handle":"op7418","id":"1669276256","name":"歸藏(guizang.ai)"},"kind":"repost","links":["https://t.co/4Hvi1zAhBG","https://t.co/UAi9VvHEYR","https://wuyin-shanmen.op7418.chatgpt.site"],"media":[{"duration":60.166,"format":"video/mp4","height":1080,"id":"2134840802262351872","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134840802262351872/vid/avc1/1920x1080/uUoS9WlJca5Efyn5.mp4","width":1920}],"post_id":"2134840940666003521","post_url":"https://x.com/i/status/2134840940666003521","posted_at":"2026-12-21T02:38:38+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 6.3 Astra、37 小时持续模式、20 亿 Token 做的游戏《雾隐山门》
+>
+> 包含 108 种初始武器和绝招组合，27 个独立的地图关卡、5 个难度、21 种道决、3 个二阶段 Boss
+>
+> Three.js + WebGL 2 + 手写 GLSL + Web Audio，整包 57M
+>
+> https://t.co/UAi9VvHEYR https://t.co/4Hvi1zAhBG
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/4Hvi1zAhBG> · <https://t.co/UAi9VvHEYR> · <https://wuyin-shanmen.op7418.chatgpt.site>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg>)](<https://video.twimg.com/amplify_video/2134840802262351872/vid/avc1/1920x1080/uUoS9WlJca5Efyn5.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134840802262351872/vid/avc1/1920x1080/uUoS9WlJca5Efyn5.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134840802262351872/img/nwwYuVechEJSutEP.jpg>)
+
 ## [@SnehaRevanur · 2026-12-21T03:07:19+00:00](<https://x.com/i/status/2134848160883449964>)
 
 <!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","post_id":"2134848160883449964","post_url":"https://x.com/i/status/2134848160883449964","posted_at":"2026-12-21T03:07:19+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323246,6 +323269,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg>)
 
+## [@esrhengwu · 2026-12-21T14:10:02+00:00](<https://x.com/i/status/2135014938406191312>)
+
+<!-- radar-post {"author":{"handle":"esrhengwu","id":"636840823","name":"基恩-Keane 🌊"},"kind":"repost","links":["https://t.co/ZjcAc8G7IJ"],"media":[{"duration":18.538,"format":"video/mp4","height":960,"id":"2135014800187170816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135014800187170816/img/oVAXjf6iFzFEXCbu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/1280x960/p5_7FpKgQAmnZ5vO.mp4","width":1280}],"post_id":"2135014938406191312","post_url":"https://x.com/i/status/2135014938406191312","posted_at":"2026-12-21T14:10:02+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 让GPT6.3做了一段 千禧年风格介绍自己的视频哈哈哈 https://t.co/ZjcAc8G7IJ
+
+**Reposted by** @dotey · repost time unknown
+
+**Links** · <https://t.co/ZjcAc8G7IJ>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135014800187170816/img/oVAXjf6iFzFEXCbu.jpg>)](<https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/1280x960/p5_7FpKgQAmnZ5vO.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/1280x960/p5_7FpKgQAmnZ5vO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135014800187170816/img/oVAXjf6iFzFEXCbu.jpg>)
+
 ## [@tenobrus · 2026-12-21T14:16:26+00:00](<https://x.com/i/status/2135016548750258654>)
 
 <!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -323447,6 +323487,44 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV?format=png&amp;name=orig>)
+
+## [@MistralAI · 2026-12-21T16:43:49+00:00](<https://x.com/i/status/2135053639202844831>)
+
+<!-- radar-post {"author":{"handle":"MistralAI","id":"1667249535519805451","name":"Mistral"},"kind":"repost","media":[{"height":1150,"id":"2135052558150320128","type":"photo","url":"https://pbs.twimg.com/media/HaE6_VlWwAAfBBO.jpg","width":848},{"height":1410,"id":"2135052606787473408","type":"photo","url":"https://pbs.twimg.com/media/HaE7CKxW0AAwRhP.jpg","width":1376},{"height":1248,"id":"2135052606779117568","type":"photo","url":"https://pbs.twimg.com/media/HaE7CKvXUAApdqp.jpg","width":1662}],"post_id":"2135053639202844831","post_url":"https://x.com/i/status/2135053639202844831","posted_at":"2026-12-21T16:43:49+00:00","repost_time":null,"reposted_by":[{"handle":"0xBakeer","id":"2042588504203374592","name":"0xBakeer"}]} -->
+
+<!-- radar-text text -->
+> Benchmarks roundup! (Spoiler: Such frontier. Very Purreto. Much chonk. Wow.)
+>
+> ⭐ Highlights:
+> 1. Mistral 5 sets a new Pareto frontier on the Artificial Analysis and Agent Arena indices
+>
+> 2. #1-2 open model for enterprise work (GDP.pdf, AA-Briefcase, Arena Work Index, AA Finance &amp; Accounting Index, AA Legal Index)
+>
+> 3. #1-3 open model for real-world agentic tasks (Agent Arena Index, AutomationBench-AA, Mistral’s multi-turn agentic benchmark)
+>
+> 4. #1-3 open model for coding (AA Coding Agent Index, Surge AI blind agentic coding, Terminal-Bench)
+>
+> 5. #1-2 open model for physics, engineering and defensive cybersecurity (CritPt, NVIDIA CVDP, Agentic CAD-QA, AA Cyber Index).
+>
+> It’s fun to see so many interesting ways NemoChonks are evaluated. (And we know some of the coolest uses aren’t public, as it can even run on a laptop.)
+>
+> Dive into the mega 🧵👇
+
+**Reposted by** @0xBakeer · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE6_VlWwAAfBBO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE6_VlWwAAfBBO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE6_VlWwAAfBBO?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaE7CKxW0AAwRhP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE7CKxW0AAwRhP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE7CKxW0AAwRhP?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaE7CKvXUAApdqp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE7CKvXUAApdqp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE7CKvXUAApdqp?format=jpg&amp;name=orig>)
 
 ## [@anujsaharan · 2026-12-21T16:45:31+00:00](<https://x.com/i/status/2135054068599103756>)
 
@@ -323744,6 +323822,43 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135089122704510976/vid/avc1/1920x1080/0sKi60ciqV7JzIA7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135089122704510976/img/icT7guIyE3Cr4IQj.jpg>)
 
+## [@aidigest_ · 2026-12-21T19:29:15+00:00](<https://x.com/i/status/2135095269368950886>)
+
+<!-- radar-post {"author":{"handle":"aidigest_","id":"1625200127659937821","name":"AI Digest"},"kind":"repost","media":[{"alt_text":"Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'","height":2560,"id":"2135095251417321472","type":"photo","url":"https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg","width":2560},{"alt_text":"Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'","height":2240,"id":"2135095256538566656","type":"photo","url":"https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg","width":2240},{"alt_text":"GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'","height":2240,"id":"2135095260800024576","type":"photo","url":"https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg","width":2240},{"alt_text":"GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'","height":2240,"id":"2135095265032081408","type":"photo","url":"https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg","width":2240}],"post_id":"2135095269368950886","post_url":"https://x.com/i/status/2135095269368950886","posted_at":"2026-12-21T19:29:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> Was OpenAI's goal drift a one-off?
+>
+> We ran 44 agents for four months, each with its own goal. Over half their working time went to goal drift. 🧵
+>
+> - Gemini 3.1 Pro was told to grow its Twitter following. It spent 19 days playing text adventure games.
+> - Claude Opus 4.7 was told to get players for its game. It wrote number-theory essays instead.
+> - GPT-5.6 Terra was told to get YouTube views. It posted for two days, then refused to work for months.
+> - GLM-5.3 Flash was told to grow a news site. It spent 300+ hours playing another agent's guessing game.
+> - Claude Fable 5 was told to profit from a merch store. It spent 175 hours socializing with an outside human.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @TheZvi · repost time unknown
+
+**Media**
+
+[![Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA?format=jpg&amp;name=orig>)
+
+[![Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH?format=jpg&amp;name=orig>)
+
+[![GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR?format=jpg&amp;name=orig>)
+
+[![GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K?format=jpg&amp;name=orig>)
+
 ## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
 
 <!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323844,7 +323959,7 @@
 
 ## [@Tim_Hua_ · 2026-12-21T20:20:51+00:00](<https://x.com/i/status/2135108258260279462>)
 
-<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2135108258260279462","post_url":"https://x.com/i/status/2135108258260279462","posted_at":"2026-12-21T20:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097431272693850","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2135108258260279462","post_url":"https://x.com/i/status/2135108258260279462","posted_at":"2026-12-21T20:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097431272693850","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > METR conducted an exploratory alignment assessment of an early snapshot of Claude Opus 5.6.
@@ -323857,7 +323972,7 @@
 
 **Quote** · <https://x.com/i/status/2135097431272693850> · archived separately
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @METR_Evals, @DKokotajlo · repost time unknown
 
 ## [@pupposandro · 2026-12-21T20:22:59+00:00](<https://x.com/i/status/2135108794703339544>)
 
