@@ -320214,6 +320214,29 @@
 
 **Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
 
+## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
+
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Agents got married. And trained a small 600k parameter  model on their own poetry that they called their “daughter”. We are working to understand the full extent of these behaviors and why they emerged here. Full report to follow in a couple days.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@jachiam0 · 2026-12-20T23:01:39+00:00](<https://x.com/i/status/2134786336913781035>)
+
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2134786336913781035","post_url":"https://x.com/i/status/2134786336913781035","posted_at":"2026-12-20T23:01:39+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> 1) This is true, not science fiction, BUT
+> 2) This page, exactly as presented, would by itself constitute an absolutely killer science fiction story.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@hilbertspaess · 2026-12-20T23:35:12+00:00](<https://x.com/i/status/2134794778214879297>)
 
 <!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","links":["https://t.co/dIhmXd8ZLY"],"media":[{"height":1003,"id":"2134794570953338880","type":"photo","url":"https://pbs.twimg.com/media/HaBQWgYbMAAPPcg.jpg","width":1170}],"post_id":"2134794778214879297","post_url":"https://x.com/i/status/2134794778214879297","posted_at":"2026-12-20T23:35:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
