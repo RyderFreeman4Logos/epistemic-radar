@@ -1,5 +1,6 @@
 # techcrunch.com
 
+- [Anthropic warns that it's very close to RSI capability, aka self-building AI | TechCrunch](Anthropic-warns-that-it-s-very-close-to-RSI-capability-aka-self-building-AI-TechCrunch--ca204e1c0052a712.md)
 - [OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch](OpenAI-is-restricting-its-independent-evaluators-Apollo-Research-exec-says-TechCrunch--01d91e532b58ddf3.md)
 - [Pentagon says Alibaba, Baidu, BYD, and Unitree support China's military | TechCrunch](Pentagon-says-Alibaba-Baidu-BYD-and-Unitree-support-China-s-military-TechCrunch--0e7cf5015dd95314.md)
 - [Sam Altman warns there's no legal confidentiality when using ChatGPT as a therapist | TechCrunch](Sam-Altman-warns-there-s-no-legal-confidentiality-when-using-ChatGPT-as-a-therapist-TechCrunch--710e71e054643c20.md)

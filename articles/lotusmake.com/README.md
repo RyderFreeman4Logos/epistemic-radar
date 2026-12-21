@@ -9,4 +9,5 @@
 - [LotusMake](LotusMake--420bae6b0adadd8d.md)
 - [Posts that play](Posts-that-play--d1dd68d5a1f07d66.md)
 - [Qwen4-35B-A3B Ultimate Abliteration &amp; Finetune](Qwen4-35B-A3B-Ultimate-Abliteration-Finetune--a6be49fd62c189bc.md)
+- [Support The Aeon Forge every month](Support-The-Aeon-Forge-every-month--957398d5398781e6.md)
 - [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--7e30278e170ca633.md)

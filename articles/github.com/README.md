@@ -59,6 +59,7 @@
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
 - [TODO list for launch · Issue #53 · seraphis-migration/monero](TODO-list-for-launch-Issue-53-seraphis-migration-monero--9b33d7e3a48509a3.md)
+- [TensorFold/docs/receipts/gb300-models/nemotron-3.5-nvfp4.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-nemotron-3-5-nvfp4-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--959faa4d8e3e51f7.md)
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)

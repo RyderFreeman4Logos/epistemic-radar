@@ -37,6 +37,7 @@
 - [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
+- [hexgrad/Kokoro-82M · Hugging Face](hexgrad-Kokoro-82M-Hugging-Face--464e108a8a04d874.md)
 - [huihui-ai/Huihui-Qwen3.8-27B-abliterated · Hugging Face](huihui-ai-Huihui-Qwen3-8-27B-abliterated-Hugging-Face--5bf5e38e1fac7978.md)
 - [inclusionAI/Ling-3.2-flash · Hugging Face](inclusionAI-Ling-3-2-flash-Hugging-Face--ee9e1979d341ba26.md)
 - [incoai/Inkling-2-Mini-DFlash2 · Hugging Face](incoai-Inkling-2-Mini-DFlash2-Hugging-Face--b7027bab72bf416c.md)
