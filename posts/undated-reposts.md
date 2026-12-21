@@ -320767,12 +320767,19 @@
 
 ## [@theojaffee · 2026-12-20T19:42:51+00:00](<https://x.com/i/status/2134736306945282316>)
 
-<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2134736306945282316","post_url":"https://x.com/i/status/2134736306945282316","posted_at":"2026-12-20T19:42:51+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","post_id":"2134736306945282316","post_url":"https://x.com/i/status/2134736306945282316","posted_at":"2026-12-20T19:42:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"original","post_id":"2134731948572717218","post_url":"https://x.com/i/status/2134731948572717218","posted_at":"2026-12-20T19:25:32+00:00"},"reply_to":"https://x.com/i/status/2134731948572717218","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > It’s just so so simple. All you have to do is not allow violent criminals with 30 prior arrests to prowl the subways curbstomping people to death, not allow drug addicts to take over public spaces, not put in place asinine policies like “you aren’t allowed to build houses in the same area you build shops and restaurants”, not ban housing construction entirely to appease the boomer landed gentry, not make infrastructure projects impossible because of mandates to spend most of the budget on union labor and graft, and you can have the greatest cities on the planet even with a declining population and stagnant wages and slow growth. If America ever decided to implement these very simple ideas, the same ideas that made our cities great when they were first built, the upside would be almost unimaginable
 
+**Reply to** · <https://x.com/i/status/2134731948572717218>
+
 **Reposted by** @tszzl · repost time unknown
+
+### [@theojaffee · 2026-12-20T19:25:32+00:00](<https://x.com/i/status/2134731948572717218>) · Reply context for [@theojaffee](<https://x.com/i/status/2134736306945282316>)
+
+<!-- radar-text reply_post.text -->
+> The main value proposition of the Japan trip isn’t the sushi or temples or whatever, it’s getting to experience functional urban civilization, which does not exist in America. You get to see what cities can become when they don’t restrict growth or tolerate crime or disorder
 
 ## [@zhaoran_wang · 2026-12-20T20:05:15+00:00](<https://x.com/i/status/2134741942789640467>)
 
