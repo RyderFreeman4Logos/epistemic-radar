@@ -322798,6 +322798,29 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@anujsaharan · 2026-12-21T16:45:31+00:00](<https://x.com/i/status/2135054068599103756>)
+
+<!-- radar-post {"author":{"handle":"anujsaharan","id":"123181600","name":"Anuj Saharan"},"kind":"repost","links":["https://t.co/ih4OTrwUGK"],"media":[{"height":1882,"id":"2135054063897305089","type":"photo","url":"https://pbs.twimg.com/media/HaE8W-7aYAETG7w.jpg","width":1438},{"height":539,"id":"2135054066527203328","type":"photo","url":"https://pbs.twimg.com/media/HaE8XIubcAA3TZ8.jpg","width":1024}],"post_id":"2135054068599103756","post_url":"https://x.com/i/status/2135054068599103756","posted_at":"2026-12-21T16:45:31+00:00","repost_time":null,"reposted_by":[{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"}]} -->
+
+<!-- radar-text text -->
+> we randomly pulled forward what i would've considered a whole generation of GPUs just by asking GPT-Ada to pls go brr
+>
+> model written Blackwell kernels outperform the best known Rubin baseline at the moment https://t.co/ih4OTrwUGK
+
+**Reposted by** @dylan522p · repost time unknown
+
+**Links** · <https://t.co/ih4OTrwUGK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE8W-7aYAETG7w?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE8W-7aYAETG7w.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE8W-7aYAETG7w?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
