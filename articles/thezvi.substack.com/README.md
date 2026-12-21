@@ -21,6 +21,7 @@
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--3c6027499179d830.md)
 - [Brand New AI Solves a Millennium Prize](Brand-New-AI-Solves-a-Millennium-Prize--36a70fba822746bb.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
+- [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump](Jensen-Huang-Reinstated-As-Nvidia-CEO-at-Behest-of-President-Trump--f243c5e6ef9594ca.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--9a336fbe91f992b9.md)

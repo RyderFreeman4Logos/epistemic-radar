@@ -1,6 +1,7 @@
 # skydex.org
 
 - [36 nearby ultracool dwarf candidates near the M/L boundary, picked out by motion in WISE | skydex](36-nearby-ultracool-dwarf-candidates-near-the-M-L-boundary-picked-out-by-motion-in-WISE-skydex--01d2fd3863b1189f.md)
+- [Asteroid pushed too hard for sunlight: a dark comet candidate on an Encke-like orbit | skydex](Asteroid-pushed-too-hard-for-sunlight-a-dark-comet-candidate-on-an-Encke-like-orbit-skydex--7dee3ec2b5b5cd00.md)
 - [Candidate first multi-day galaxy-lensed gamma-ray burst: one dying star seen twice 29.23 days apart (6.9σ) | skydex](Candidate-first-multi-day-galaxy-lensed-gamma-ray-burst-one-dying-star-seen-twice-29-23-days-apart-6-9σ-skydex--233450c33543ffa1.md)
 - [Discovering new laws of astrophysics with symbolic regression | skydex](Discovering-new-laws-of-astrophysics-with-symbolic-regression-skydex--2d7e8e2a1722582c.md)
 - [Nearest known neutron-star candidate in a binary, 250 light-years away | skydex](Nearest-known-neutron-star-candidate-in-a-binary-250-light-years-away-skydex--234a17fb1a09af35.md)

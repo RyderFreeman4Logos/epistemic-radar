@@ -15,6 +15,7 @@
 - [Introducing GPT-6.2 Astra and Sol](Introducing-GPT-6-2-Astra-and-Sol--8f6af8c44a4a1bfb.md)
 - [Introducing GPT-Live-1.2 with full-duplex video](Introducing-GPT-Live-1-2-with-full-duplex-video--54074e258ff9ea75.md)
 - [Introducing GPT‑6.3 Astra](Introducing-GPT-6-3-Astra--1a6b30badb691c99.md)
+- [Introducing OpenAI](Introducing-OpenAI--f6a8cf3f8d5d6a89.md)
 - [Introducing Superalignment](Introducing-Superalignment--41000216ddbfc99d.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
