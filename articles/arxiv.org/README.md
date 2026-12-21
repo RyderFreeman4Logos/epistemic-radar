@@ -8,6 +8,7 @@
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
+- [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)

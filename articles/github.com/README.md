@@ -12,6 +12,7 @@
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
 - [GitHub - RuoJi6/ARTEX: Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.](GitHub-RuoJi6-ARTEX-Autumn-27-ARTEX-原始仓库开发者-现继续维护开源版本-Original-repo-developer-of-Autumn--2e945d2f18711190.md)
 - [GitHub - Summer110622/Pixel: Pixel](GitHub-Summer110622-Pixel-Pixel--b5e3eda5db82109e.md)
+- [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--4c989d17723828b3.md)
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--5e9a4d61796460dc.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)

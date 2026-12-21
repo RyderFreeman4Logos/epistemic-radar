@@ -11,6 +11,7 @@
 - [Connect a Managed Agent to Slack - Docs by LangChain](Connect-a-Managed-Agent-to-Slack-Docs-by-LangChain--642e97306c8f4e68.md)
 - [Consolidate memory with dreaming - Docs by LangChain](Consolidate-memory-with-dreaming-Docs-by-LangChain--b750bf74f9616af5.md)
 - [Coordinate work with a swarm - Docs by LangChain](Coordinate-work-with-a-swarm-Docs-by-LangChain--75a289d12dfad4cd.md)
+- [Evaluation concepts - Docs by LangChain](Evaluation-concepts-Docs-by-LangChain--fde9dfb8a7299044.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c1640254449bc348.md)
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
 - [Middleware overview - Docs by LangChain](Middleware-overview-Docs-by-LangChain--455ce88813db71d0.md)

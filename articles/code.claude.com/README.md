@@ -10,5 +10,6 @@
 - [Manage multiple agents with agent view - Claude Code Docs](Manage-multiple-agents-with-agent-view-Claude-Code-Docs--022476a9ca3c1491.md)
 - [Model configuration - Claude Code Docs](Model-configuration-Claude-Code-Docs--26606ff148410b26.md)
 - [Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](Orchestrate-subagents-at-scale-with-dynamic-workflows-Claude-Code-Docs--8516d91b840444ac.md)
+- [Run parallel sessions with worktrees - Claude Code Docs](Run-parallel-sessions-with-worktrees-Claude-Code-Docs--4eb454d140789fa4.md)
 - [Run tool calls from code with Code Mode - Claude Code Docs](Run-tool-calls-from-code-with-Code-Mode-Claude-Code-Docs--1d3085c86f5eeb84.md)
 - [Share session output as artifacts - Claude Code Docs](Share-session-output-as-artifacts-Claude-Code-Docs--8d4cebdf88fd264f.md)
