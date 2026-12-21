@@ -13,3 +13,4 @@
 - [OrcaPod | Hosted AI pentesting and red team harnesses](OrcaPod-Hosted-AI-pentesting-and-red-team-harnesses--273a8a92ee48315c.md)
 - [Qwen4 35B A3B Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Qwen4-35B-A3B-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--ec0c55e0c55b3065.md)
 - [Rent cloud GPUs by the hour | OrcaCompute | OrcaRouter](Rent-cloud-GPUs-by-the-hour-OrcaCompute-OrcaRouter--db75ef33b16615b9.md)
+- [Support — OrcaRouter](Support-OrcaRouter--04a2c9b78ec2ebc3.md)

@@ -1,5 +1,6 @@
 # developers.openai.com
 
+- [Agents | OpenAI API](Agents-OpenAI-API--a86f932d47108584.md)
 - [Building a photorealistic browser game with GPT-6.3 Astra | OpenAI Developers](Building-a-photorealistic-browser-game-with-GPT-6-3-Astra-OpenAI-Developers--b7baee2645b4c725.md)
 - [Changelog | OpenAI API](Changelog-OpenAI-API--49e8d0577a5e1f9d.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
