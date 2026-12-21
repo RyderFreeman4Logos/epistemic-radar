@@ -24,6 +24,7 @@
 - [Language Modelling with Pixels](Language-Modelling-with-Pixels--fff8c3bffc3f7915.md)
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
+- [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--325e7dad5589771d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](Looping-Beyond-Twice-A-Scalable-Recipe-for-Looped-Mixture-of-Experts--aa466e66c91c2ed7.md)
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
