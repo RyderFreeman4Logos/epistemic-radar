@@ -28,6 +28,7 @@
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
 - [GitHub - chingswy/unrender: Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstructio](GitHub-chingswy-unrender-Agent-skill-that-turns-a-photo-into-Blender-Python-code-then-renders-it-photorealistically-in-C--051ceb5e5e73128a.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
+- [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
