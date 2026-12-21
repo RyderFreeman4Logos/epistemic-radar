@@ -315848,6 +315848,19 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@bayeslord · 2026-12-19T04:42:28+00:00](<https://x.com/i/status/2134147328332251243>)
+
+<!-- radar-post {"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","post_id":"2134147328332251243","post_url":"https://x.com/i/status/2134147328332251243","posted_at":"2026-12-19T04:42:28+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> Almost every biologist I see on x dot com says the same thing, something like: "The bottleneck to curing disease is not coming up with new hypotheses, drug candidates, etc.... therefore AI will not be curing cancer or any such nonsense that idiot AI bros (who don't understand biology) think"
+>
+> I'm utterly baffled by this. Have been for a while. Do you really think the big optimizing superintelligent machine won't increasingly be capable of optimizing the other parts of the pipeline? Or inventing entirely new ways of achieving goals? How confident are you that we're at the limits of optimization on all the stages? How confident are you we haven't been doing much of this in a way that will be seen as medieval in a few years? This has happened over generations with humans again and again by the way, so why are the rules different for AI and robotics? Are you sure there's something magical about humans standing at the bench compared to millions of superintelligently guided robots in gigantic automated labs? Which one do you predict will look more magical in ten years, human biologists or AI biologists? Are you sure there aren't a few OOMs left in the tank? Are you sure the limits of simulation are what you think they are? Are you sure you know the true limits of how much better this whole system can get?&#32;
+>
+> Are you sure?
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
 ## [@dummerspast39 · 2026-12-19T04:45:00+00:00](<https://x.com/i/status/2134147965837312194>)
 
 <!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":1785,"id":"2134132815960702976","type":"photo","url":"https://pbs.twimg.com/media/HZ32fS7XgAA6Nbt.jpg","width":3144}],"post_id":"2134147965837312194","post_url":"https://x.com/i/status/2134147965837312194","posted_at":"2026-12-19T04:45:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -318995,12 +319008,12 @@
 
 ## [@mayaofspring · 2026-12-20T04:44:50+00:00](<https://x.com/i/status/2134510312892375475>)
 
-<!-- radar-post {"author":{"handle":"mayaofspring","id":"1803160783875887105","name":"Maya ☁️🌸"},"kind":"repost","post_id":"2134510312892375475","post_url":"https://x.com/i/status/2134510312892375475","posted_at":"2026-12-20T04:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"mayaofspring","id":"1803160783875887105","name":"Maya ☁️🌸"},"kind":"repost","post_id":"2134510312892375475","post_url":"https://x.com/i/status/2134510312892375475","posted_at":"2026-12-20T04:44:50+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Bizarre world where frontier labs go "I'm assembling a gun and I will shoot you, unless you stop me~" and people react with "the concept of a gun is safety cult propaganda, it is imperative that we must let them assemble things unfettered"
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 ## [@AndrewCurran_ · 2026-12-20T06:02:48+00:00](<https://x.com/i/status/2134529934475538477>)
 
@@ -319702,12 +319715,12 @@
 
 ## [@tracewoodgrains · 2026-12-20T14:07:04+00:00](<https://x.com/i/status/2134651805456073025>)
 
-<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/nDcteHhJ0J"],"media":[{"height":995,"id":"2134651800242606081","type":"photo","url":"https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF.jpg","width":1126}],"post_id":"2134651805456073025","post_url":"https://x.com/i/status/2134651805456073025","posted_at":"2026-12-20T14:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/nDcteHhJ0J"],"media":[{"height":995,"id":"2134651800242606081","type":"photo","url":"https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF.jpg","width":1126}],"post_id":"2134651805456073025","post_url":"https://x.com/i/status/2134651805456073025","posted_at":"2026-12-20T14:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > r/mathematics responds to the BSD solution https://t.co/nDcteHhJ0J
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/nDcteHhJ0J>
 
