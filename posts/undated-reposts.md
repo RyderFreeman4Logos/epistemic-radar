@@ -319291,12 +319291,12 @@
 
 ## [@jbro_1776 · 2026-12-20T07:50:15+00:00](<https://x.com/i/status/2134556975329350083>)
 
-<!-- radar-post {"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"repost","links":["https://t.co/rAjlKnCi1X"],"media":[{"height":1402,"id":"2134556970807967744","type":"photo","url":"https://pbs.twimg.com/media/HZ94QW3XwAAgtus.jpg","width":1122}],"post_id":"2134556975329350083","post_url":"https://x.com/i/status/2134556975329350083","posted_at":"2026-12-20T07:50:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"edwinarbus","id":"28830854","name":"edwin"},"kind":"reply","post_id":"2134350677040374067","post_url":"https://x.com/i/status/2134350677040374067","posted_at":"2026-12-19T18:10:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ostrisai","id":"1693123346840551424","name":"Ostris"},"kind":"quote","post_id":"2134145332175122462","post_url":"https://x.com/i/status/2134145332175122462","posted_at":"2026-12-19T04:34:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134118897267728668"},"reply_to":"https://x.com/i/status/2134145332175122462"},"quotes":"https://x.com/i/status/2134350677040374067","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"repost","links":["https://t.co/rAjlKnCi1X"],"media":[{"height":1402,"id":"2134556970807967744","type":"photo","url":"https://pbs.twimg.com/media/HZ94QW3XwAAgtus.jpg","width":1122}],"post_id":"2134556975329350083","post_url":"https://x.com/i/status/2134556975329350083","posted_at":"2026-12-20T07:50:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134350677040374067","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > May I see your GPU? https://t.co/rAjlKnCi1X
 
-**Quote** · <https://x.com/i/status/2134350677040374067>
+**Quote** · <https://x.com/i/status/2134350677040374067> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
 
@@ -319307,22 +319307,6 @@
 [![Photo 1](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ94QW3XwAAgtus?format=jpg&amp;name=orig>)
-
-### [@edwinarbus · 2026-12-19T18:10:30+00:00](<https://x.com/i/status/2134350677040374067>) · Quoted by [@jbro_1776](<https://x.com/i/status/2134556975329350083>)
-
-<!-- radar-text quote_post.text -->
-> Hope you don't mind, but I took a peek at your site. You should be able to keep using Claude for AI Toolkit. For the next Opus model, we aren't aiming these restrictions at fine-tuning existing models.
->
-> I'd need to see the exact methods for your image tokenizer / hybrid model work, but I want to make clear that the new block is only for research on LLM pretraining, with the next Opus model. And you can continue to use Opus 5.5.
-
-**Reply to** · <https://x.com/i/status/2134145332175122462>
-
-#### [@ostrisai · 2026-12-19T04:34:32+00:00](<https://x.com/i/status/2134145332175122462>) · Reply context for [@edwinarbus](<https://x.com/i/status/2134350677040374067>)
-
-<!-- radar-text quote_post.reply_post.text -->
-> I guess this is my last month using Claude since it becomes a $200/month paperweight to me when this is implemented.  What is everyone's current favorite model for AI assisted ML research and development?
-
-**Quote** · <https://x.com/i/status/2134118897267728668> · archived separately
 
 ## [@CCCCC1009CCC · 2026-12-20T08:52:09+00:00](<https://x.com/i/status/2134572553335369926>)
 
