@@ -323636,9 +323636,26 @@
 
 [Video](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)
 
+## [@sprice354_ · 2026-12-21T17:59:26+00:00](<https://x.com/i/status/2135072668462227916>)
+
+<!-- radar-post {"author":{"handle":"sprice354_","id":"1540389281356623872","name":"Sara Price"},"kind":"repost","links":["https://alignment.anthropic.com/training/","https://t.co/JYCh36zuP7"],"post_id":"2135072668462227916","post_url":"https://x.com/i/status/2135072668462227916","posted_at":"2026-12-21T17:59:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Today we are releasing two posts that represent “snapshots” of our current alignment training and evaluation methods. I am very excited about this given these are the most detailed reports any frontier lab has released to date on the techniques used to train and evaluate their models’ alignment. As we discuss in the posts, our methods have changed a lot over time and remain imperfect, so we continue to study ways to better understand and improve them.
+>
+> As many folks have said, alignment is an unsolved science with large areas of uncertainty. So, as we learn more, we hope to continue sharing our findings with the public and increase transparency across the industry.&#32;
+>
+> Check out the new Training Process section of our Alignment Training blog for direct links to the two reports https://t.co/JYCh36zuP7
+
+**Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://alignment.anthropic.com/training/> · <https://t.co/JYCh36zuP7>
+
 ## [@neil_rathi · 2026-12-21T18:00:19+00:00](<https://x.com/i/status/2135072890714546569>)
 
-<!-- radar-post {"author":{"handle":"neil_rathi","id":"1403759668510351364","name":"Neil Rathi"},"kind":"repost","link_card":{"title":"Sharing our current approach to aligning Claude","url":"http://anthropic.com/research/aligning-claude"},"links":["http://anthropic.com/research/aligning-claude","https://t.co/v9pRAcrq82"],"post_id":"2135072890714546569","post_url":"https://x.com/i/status/2135072890714546569","posted_at":"2026-12-21T18:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"neil_rathi","id":"1403759668510351364","name":"Neil Rathi"},"kind":"repost","link_card":{"title":"Sharing our current approach to aligning Claude","url":"http://anthropic.com/research/aligning-claude"},"links":["http://anthropic.com/research/aligning-claude","https://t.co/v9pRAcrq82"],"post_id":"2135072890714546569","post_url":"https://x.com/i/status/2135072890714546569","posted_at":"2026-12-21T18:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > We’re sharing an overview of how we evaluate alignment at Anthropic. 🧵
@@ -323647,7 +323664,7 @@
 >
 > https://t.co/v9pRAcrq82
 
-**Reposted by** @mooncat_is · repost time unknown
+**Reposted by** @mooncat_is, @EthanJPerez · repost time unknown
 
 **Sharing our current approach to aligning Claude**
 
@@ -323655,6 +323672,21 @@
 > We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
 
 **Links** · <http://anthropic.com/research/aligning-claude> · <https://t.co/v9pRAcrq82>
+
+## [@rowankwang · 2026-12-21T18:01:07+00:00](<https://x.com/i/status/2135073093072916820>)
+
+<!-- radar-post {"author":{"handle":"rowankwang","id":"1247990638815203335","name":"rowan"},"kind":"repost","post_id":"2135073093072916820","post_url":"https://x.com/i/status/2135073093072916820","posted_at":"2026-12-21T18:01:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> Today we’re sharing the main alignment interventions we use in each stage of Claude’s training.
+>
+> So far there hasn’t been much transparency into how frontier models are aligned. I hope this report can improve public understanding of what this looks like in practice.
+>
+> 🧵
+
+**Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
+
+**Reposted by** @EthanJPerez · repost time unknown
 
 ## [@dgrobinson · 2026-12-21T18:11:06+00:00](<https://x.com/i/status/2135075604953264636>)
 
@@ -323704,14 +323736,14 @@
 
 ## [@jareddk · 2026-12-21T18:45:10+00:00](<https://x.com/i/status/2135084177964077098>)
 
-<!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","post_id":"2135084177964077098","post_url":"https://x.com/i/status/2135084177964077098","posted_at":"2026-12-21T18:45:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+<!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","post_id":"2135084177964077098","post_url":"https://x.com/i/status/2135084177964077098","posted_at":"2026-12-21T18:45:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > One of the challenges with alignment is that the field is so new and evolves so rapidly that it's hard to establish a scientific consensus for safety standards. We're releasing "snapshots" of our alignment training and evaluation methods to help advance public understanding. As we learn more, we'll continue sharing our findings.
 
 **Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
 
-**Reposted by** @EvanHub · repost time unknown
+**Reposted by** @EvanHub, @EthanJPerez · repost time unknown
 
 ## [@eigenrobot · 2026-12-21T18:50:31+00:00](<https://x.com/i/status/2135085525614686317>)
 
@@ -323944,6 +323976,38 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=orig>)
 
+## [@TrumpWarRoom · 2026-12-21T19:46:40+00:00](<https://x.com/i/status/2135099652806762629>)
+
+<!-- radar-post {"author":{"handle":"TrumpWarRoom","id":"1108472017144201216","name":"Trump War Room"},"kind":"repost","links":["https://t.co/LQayzRedun"],"media":[{"duration":13.589,"format":"video/mp4","height":720,"id":"2135099429136826368","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135099429136826368/img/GWLCq4F6LmPECPi9.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135099429136826368/vid/avc1/1280x720/oVVsHqZ2xFuEXOSE.mp4","width":1280}],"post_id":"2135099652806762629","post_url":"https://x.com/i/status/2135099652806762629","posted_at":"2026-12-21T19:46:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TrumpWarRoom","id":"1108472017144201216","name":"Trump War Room"},"kind":"original","links":["https://t.co/nEiNO6lwG8"],"media":[{"duration":36.687,"format":"video/mp4","height":720,"id":"2135099089050042368","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135099089050042368/img/0KFWiEI-7qxJpeP_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135099089050042368/vid/avc1/1280x720/4lJY_BInDi-zIm0m.mp4","width":1280}],"post_id":"2135099331166519654","post_url":"https://x.com/i/status/2135099331166519654","posted_at":"2026-12-21T19:45:23+00:00"},"quotes":"https://x.com/i/status/2135099331166519654","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> President Trump: "Anthropic co-founder Tom Brown is donating a share of Anthropic to every American child born from 2022 to 2026." https://t.co/LQayzRedun
+
+**Quote** · <https://x.com/i/status/2135099331166519654>
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Links** · <https://t.co/LQayzRedun>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135099429136826368/img/GWLCq4F6LmPECPi9.jpg>)](<https://video.twimg.com/amplify_video/2135099429136826368/vid/avc1/1280x720/oVVsHqZ2xFuEXOSE.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135099429136826368/vid/avc1/1280x720/oVVsHqZ2xFuEXOSE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135099429136826368/img/GWLCq4F6LmPECPi9.jpg>)
+
+### [@TrumpWarRoom · 2026-12-21T19:45:23+00:00](<https://x.com/i/status/2135099331166519654>) · Quoted by [@TrumpWarRoom](<https://x.com/i/status/2135099652806762629>)
+
+<!-- radar-text quote_post.text -->
+> @POTUS: "And we also have to thank a very spectacular man, a great man, in my opinion, @elonmusk, for donating two shares of $SPCX to all active Trump accounts!" https://t.co/nEiNO6lwG8
+
+**Links** · <https://t.co/nEiNO6lwG8>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135099089050042368/img/0KFWiEI-7qxJpeP_.jpg>)](<https://video.twimg.com/amplify_video/2135099089050042368/vid/avc1/1280x720/4lJY_BInDi-zIm0m.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135099089050042368/vid/avc1/1280x720/4lJY_BInDi-zIm0m.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135099089050042368/img/0KFWiEI-7qxJpeP_.jpg>)
+
 ## [@saprmarks · 2026-12-21T19:47:01+00:00](<https://x.com/i/status/2135099743105872045>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135099743105872045","post_url":"https://x.com/i/status/2135099743105872045","posted_at":"2026-12-21T19:47:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -324002,6 +324066,19 @@
 **Quote** · <https://x.com/i/status/2135081400110104873> · archived separately
 
 **Reposted by** @robertwiblin · repost time unknown
+
+## [@willdepue · 2026-12-21T21:52:06+00:00](<https://x.com/i/status/2135131222158254119>)
+
+<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2135131222158254119","post_url":"https://x.com/i/status/2135131222158254119","posted_at":"2026-12-21T21:52:06+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> i don't think the open source world realizes that if we don't figure out reasonable legislation we're happy with on capability controls then much worse versions will be inevitably forced upon it
+>
+> we need sensible open source AI policy, today. "do nothing" will be untenable soon, no matter how much one would want to ignore it
+>
+> you can help! just write and publish your thoughts, whatever they are. we need more people to think seriously about these things
+
+**Reposted by** @EthanJPerez · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
