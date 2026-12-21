@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for linked articles independently of timeline collection
+
+[Timer]
+OnStartupSec=90s
+OnUnitInactiveSec=2min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target
