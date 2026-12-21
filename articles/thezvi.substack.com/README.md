@@ -8,6 +8,7 @@
 - [Being Against Handoverism](Being-Against-Handoverism--014b21c5b90843e0.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
+- [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)

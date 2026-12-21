@@ -8,4 +8,5 @@
 - [Interpreting a recent acceleration in pretraining loss](Interpreting-a-recent-acceleration-in-pretraining-loss--adeed8c7e5a9da3a.md)
 - [METR](METR--45370a5153534152.md)
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](Measuring-AI-Abilities-to-Conceal-and-Detect-Off-Task-Actions--08c52df01bb49d9f.md)
+- [Measuring AI Ability to Complete Long Software Tasks](Measuring-AI-Ability-to-Complete-Long-Software-Tasks--271fc5f73a8304b2.md)
 - [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)

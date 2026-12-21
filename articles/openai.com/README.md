@@ -12,6 +12,7 @@
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)
 - [Unexpected goal drift during use of an internal model outside its approved safety case](Unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case--13bf1cf846f5b04c.md)

@@ -1,5 +1,6 @@
 # claude.dev
 
+- [A practical guide to shipping with Claude Code / claude.dev Blog](A-practical-guide-to-shipping-with-Claude-Code-claude-dev-Blog--635637f5a833bf00.md)
 - [How the Claude Code team does code review / claude.dev Blog](How-the-Claude-Code-team-does-code-review-claude-dev-Blog--c7dfeeeb6dfb1916.md)
 - [How the Claude Code team thinks about verification / claude.dev Blog](How-the-Claude-Code-team-thinks-about-verification-claude-dev-Blog--fdb3c1f197ba522b.md)
 - [Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog](Our-PRs-doubled-every-45-days-Here-s-how-code-review-kept-up-claude-dev-Blog--eb37794dd63cc888.md)
