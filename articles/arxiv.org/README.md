@@ -34,6 +34,7 @@
 - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](MiniMax-Sparse-Attention-2-Hardware-Efficient-Long-Context-Modeling-at-Frontier-Scale--91f94cd222531272.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)
 - [Monitoring Monitorability](Monitoring-Monitorability--4281ab6391b92fb2.md)
+- [Natural Emergent Misalignment from Reward Hacking in Production RL](Natural-Emergent-Misalignment-from-Reward-Hacking-in-Production-RL--a9ad6b9a79d77466.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
 - [Physics](Physics--9c0d1f853638ed11.md)

@@ -5,6 +5,7 @@
 - [Anthropic Economic Index data release: December 2026](Anthropic-Economic-Index-data-release-December-2026--d45b7e372b6c2dbe.md)
 - [Anthropic Economic Index report: Undercurrents](Anthropic-Economic-Index-report-Undercurrents--aa3f083048a4981c.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
+- [Building a C compiler with parallel Claudes](Building-a-C-compiler-with-parallel-Claudes--de02c29beeb748f9.md)
 - [Building effective AI agents](Building-effective-AI-agents--38c43325a50c50c6.md)
 - [Building strong safety evaluations](Building-strong-safety-evaluations--3007f82c38138e35.md)
 - [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis](Claude-has-improved-on-a-longstanding-lower-bound-for-the-fraction-of-zeros-of-the-Riemann-zeta-function-that-satisfy-th--ad55208f067fb11b.md)
