@@ -1,6 +1,7 @@
 # x.ai
 
 - [Firstmate by Kun](Firstmate-by-Kun--da97d08ddc19fd28.md)
+- [Giving every team a data scientist with Grok Bot](Giving-every-team-a-data-scientist-with-Grok-Bot--de0a5e46e19ea127.md)
 - [Infinitary by Kun](Infinitary-by-Kun--40bf71e2bd510ec9.md)
 - [Introducing Grok Bot 1.0](Introducing-Grok-Bot-1-0--e31c17dbbe3f7930.md)
 - [Reverse Engineer Any Video by Kun](Reverse-Engineer-Any-Video-by-Kun--c5d024f680754819.md)
