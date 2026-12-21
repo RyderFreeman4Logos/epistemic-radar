@@ -12,3 +12,4 @@
 - [Qwen4-35B-A3B Ultimate Abliteration &amp; Finetune](Qwen4-35B-A3B-Ultimate-Abliteration-Finetune--a6be49fd62c189bc.md)
 - [Support The Aeon Forge every month](Support-The-Aeon-Forge-every-month--957398d5398781e6.md)
 - [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--7e30278e170ca633.md)
+- [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--6d2af0e328bb71dc.md)

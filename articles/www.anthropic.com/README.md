@@ -24,6 +24,7 @@
 - [Formalizing Fermat's Last Theorem](Formalizing-Fermat-s-Last-Theorem--e94fc2f0f03f5691.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9fa759b72385cdec.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9674175d11a5e150.md)
+- [How we built our multi-agent research system](How-we-built-our-multi-agent-research-system--ea7cfd31aaf21dbe.md)
 - [Improving our alignment and security practices](Improving-our-alignment-and-security-practices--8ed1599eb95bc766.md)
 - [Inside Anthropic &#92; Episode 2](Inside-Anthropic-Episode-2--bb985c0db9262228.md)
 - [Inside Anthropic &#92; Episode 3](Inside-Anthropic-Episode-3--b9686ed72fdb4222.md)
