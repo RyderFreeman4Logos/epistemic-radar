@@ -1,4 +1,5 @@
 # blog.google
 
+- [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)

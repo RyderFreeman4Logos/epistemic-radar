@@ -11,6 +11,7 @@
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
+- [OpenAI and AWS expand partnership at re:Invent](OpenAI-and-AWS-expand-partnership-at-re-Invent--3048bf3e024d45ff.md)
 - [OpenAI and Hugging Face partner to address security incident during model evaluation](OpenAI-and-Hugging-Face-partner-to-address-security-incident-during-model-evaluation--defb5561f78861b8.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
 - [People must remain in control of the future](People-must-remain-in-control-of-the-future--f0ce5b4c1fa8f945.md)

@@ -4,6 +4,7 @@
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--d6bc64c9fcd2f212.md)
 - [AI R&amp;D Is Accelerating Towards Potential RSI in 2027](AI-R-D-Is-Accelerating-Towards-Potential-RSI-in-2027--200100facb4700b7.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--c9394d5351882da3.md)
+- [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--4121a63468c5585a.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)

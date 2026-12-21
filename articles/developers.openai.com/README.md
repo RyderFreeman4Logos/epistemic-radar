@@ -3,6 +3,7 @@
 - [Agents | OpenAI API](Agents-OpenAI-API--a86f932d47108584.md)
 - [Building a photorealistic browser game with GPT-6.3 Astra | OpenAI Developers](Building-a-photorealistic-browser-game-with-GPT-6-3-Astra-OpenAI-Developers--b7baee2645b4c725.md)
 - [Changelog | OpenAI API](Changelog-OpenAI-API--49e8d0577a5e1f9d.md)
+- [ChatKit | OpenAI API](ChatKit-OpenAI-API--837ca799ba009251.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--5c4b950aaeff3364.md)
