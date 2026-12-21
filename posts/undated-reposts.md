@@ -321390,6 +321390,28 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)
 
+## [@callmejie6 · 2026-12-21T04:34:26+00:00](<https://x.com/i/status/2134870082111279154>)
+
+<!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","link_card":{"title":"Debates of the Platonic Representation Hypothesis","url":"https://www.alphaxiv.org/abs/2612.prh-debates"},"links":["https://t.co/fFEjh3lmc0","https://www.alphaxiv.org/abs/2612.prh-debates"],"post_id":"2134870082111279154","post_url":"https://x.com/i/status/2134870082111279154","posted_at":"2026-12-21T04:34:26+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> 柏拉图表征假说要么是错误的，要么是不完整的。我们倾向于相信后者。
+>
+> 这是柏拉图表征假说的提出者在两年后对自己工作的评价。
+>
+> 最近，他们发表了一篇《Debates of the Platonic Representation Hypothesis》，系统梳理了过去两年围绕这一假说的争论。尽管越来越多的研究发现，不同架构、不同模态的神经网络确实共享着某些几何结构，但它们是否正在收敛到一个统一的、反映客观现实的表征空间，依然是一个悬而未决的问题。
+>
+> https://t.co/fFEjh3lmc0
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Debates of the Platonic Representation Hypothesis**
+
+<!-- radar-text link_card.description -->
+> Perhaps the most thrilling aspect of scientific research is debate. When a work stirs dissent, it catalyzes the community to make progress and resolve the disagreement. Such debates have recently...
+
+**Links** · <https://t.co/fFEjh3lmc0> · <https://www.alphaxiv.org/abs/2612.prh-debates>
+
 ## [@ssbrouhard · 2026-12-21T05:31:43+00:00](<https://x.com/i/status/2134884499267678310>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","media":[{"duration":1515.171,"format":"video/mp4","height":720,"id":"2134881786085658625","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4","width":1280}],"post_id":"2134884499267678310","post_url":"https://x.com/i/status/2134884499267678310","posted_at":"2026-12-21T05:31:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134787851237863585","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
