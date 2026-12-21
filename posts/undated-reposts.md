@@ -321275,6 +321275,66 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@HowToPrompt__ · 2026-12-21T01:14:08+00:00](<https://x.com/i/status/2134819675813134789>)
+
+<!-- radar-post {"author":{"handle":"HowToPrompt__","id":"1478392249675300868","name":"How To Prompt"},"kind":"repost","media":[{"height":1206,"id":"2134819586264743936","type":"photo","url":"https://pbs.twimg.com/media/HaBnGlrbQAABbKm.jpg","width":858}],"post_id":"2134819675813134789","post_url":"https://x.com/i/status/2134819675813134789","posted_at":"2026-12-21T01:14:08+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Google DeepMind proved that Transformers are computationally universal.
+>
+> Translation: there EXISTS a tiny, elegant Transformer that solves your task perfectly.
+>
+> They published a paper connecting Transformers directly to the ultimate mathematical law of simplicity: Kolmogorov complexity.
+>
+> Their goal was brutal in its simplicity:
+>
+> Build a training objective that scores a model on two things at once.
+> How well it predicts the data.
+> And how many bits it takes to describe the model itself.
+>
+> First, they proved a wild theoretical result.
+>
+> A Transformer encoder is computationally universal enough to simulate a Turing machine. Using a compiler called ALTA, they mapped arbitrary programs straight into Transformer weights—with the program itself stored as prepended prompt tokens.
+>
+> In theory, the simplest, shortest algorithm already exists inside Transformer space.
+>
+> Then they made the math differentiable with an adaptive Gaussian mixture prior and put it to the test.
+>
+> They trained Transformers on the parity task: look at a binary string and say if it has an odd or even number of 1s.
+>
+> 100,000 training examples (lengths 1 to 20).
+> Tested on longer unseen strings (lengths 21 to 40).
+>
+> All three models hit 100% training accuracy.
+>
+> Then came the out-of-distribution test:
+>
+> - Random start (standard MLE): 56.4%
+> - Random start (new compression objective): 60.4%
+> - Hand-compiled simple rule (same objective): 100%
+>
+> And here is the number that breaks your brain.
+>
+> The hand-compiled solution needed 870 KL bits to describe itself (and 0.0 training loss).
+>
+> The model trained from scratch with Adam needed 2.8 million KL bits, over 3,200x more bloated.
+>
+> The objective wasn't wrong. It immediately recognized the 870-bit solution as vastly better.
+>
+> Adam just couldn't find it from random weights. Instead of discovering the tiny rule, the optimizer collapsed into a messy shortcut that memorized the training data.
+>
+> We spent a decade obsessed with building bigger architectures.
+>
+> The winning algorithms may already sit inside the weights we have. We just don't have the tools to walk our optimizers there.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBnGlrbQAABbKm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBnGlrbQAABbKm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBnGlrbQAABbKm?format=jpg&amp;name=orig>)
+
 ## [@VL2102 · 2026-12-21T01:28:51+00:00](<https://x.com/i/status/2134823379492323328>)
 
 <!-- radar-post {"author":{"handle":"VL2102","id":"1359628943813455872","name":"Yaline"},"kind":"repost","post_id":"2134823379492323328","post_url":"https://x.com/i/status/2134823379492323328","posted_at":"2026-12-21T01:28:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134821501543350363","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
