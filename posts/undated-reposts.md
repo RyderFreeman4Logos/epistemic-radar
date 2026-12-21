@@ -319518,12 +319518,12 @@
 
 ## [@woj_zaremba · 2026-12-20T11:39:37+00:00](<https://x.com/i/status/2134614694430449913>)
 
-<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Arithmetic tensor geometry is a Move 37.
 
-**Reposted by** @tszzl, @deanwball · repost time unknown
+**Reposted by** @tszzl, @_NathanCalvin, @deanwball · repost time unknown
 
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
@@ -319688,6 +319688,153 @@
 [![Photo 2](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn?format=jpg&amp;name=orig>)
+
+## [@farmostwood · 2026-12-20T15:10:46+00:00](<https://x.com/i/status/2134667833456103472>)
+
+<!-- radar-post {"author":{"handle":"farmostwood","id":"6374912","name":"木遥"},"kind":"repost","post_id":"2134667833456103472","post_url":"https://x.com/i/status/2134667833456103472","posted_at":"2026-12-20T15:10:46+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> AI、数论、张量、计算复杂性：震惊瘫坐的十二月
+>
+> 过去这几周，AI for math 最大的进展不是又证明了几个新的大定理。AI 证明新定理的速度已经远远超过了人类数学界能消化的速度，以至于这类新闻已经开始让人疲惫并且无动于衷。
+>
+> 最大的进展其实是：一个错觉——AI 擅长大规模试错，但只是在人类已经发现的概念和方法论中寻找被人类遗漏的果实——彻底破灭了。
+>
+> 过去几周，OpenAI 和 Anthropic 的一系列进展都导向一个近乎全新的数学领域和方法，可以重写一大部分人类已有的重要数学成果。而且，因为它是两个不同模型在不同的尝试路径中不约而同发现的，因此它很可能不仅仅是「某一个碰巧被发现的新方向」，而是人类真正一直在寻找的「那一个」方向。它结合了整数、数论、分析、信息论和计算复杂度理论，然后用一套语言一举解决了黎曼猜想和 BSD 猜想这两个本来人们认为分属不同领域的问题，以及困扰人类已久的 ABC 猜想（这个猜想不是七大千禧年难题之一，但被认为同样重要）。
+>
+> 这个方向就是算术张量几何。
+>
+> （如果你看不懂下面的第一和第二部分，你可以直接跳到第三部分）
+>
+> 一、「整数求导」
+>
+> 这可能是整个故事里对普通人来说最怪诞的一个短语。整数为什么可以求导？
+>
+> 事情是这样的。小学生都知道 x³ 的导数是 3x²。但如果问 8 的导数是多少，你会觉得这个问题很奇怪。8 是一个常数，常数的导数当然是零。
+>
+> 然而现在我说：既然8 = 2³，那么按照刚才的公式，它的导数明明就是 3×2²=12。
+>
+> 你会觉得这是胡搅蛮缠。
+>
+> 其实这两种理解之间的区别在于我们究竟把什么东西看成变量。小学生心目中的求导是把求导理解成变化率。但在现代数学里，求导有一个更本质的理解：假设一个数学对象发生了某种扰动，我们想知道，由它构造出来的其他数学对象会随之发生怎样的变化。
+>
+> 那什么是扰动？我们知道扰动的特点是高次项可以忽略，于是我们反过来定义：一个平方项可以忽略的形式上变化，就是扰动。至于它实际上是大是小并不重要。于是「求导」就变成了纯粹的代数运算，不再需要极限、连续性，甚至不再需要实数。
+>
+> 这就给整数求导提供了一种可能。
+>
+> 每一个正整数都可以唯一地分解成质数的乘积。比如 12=2²×3， 360=2³×3²×5。我们可以暂时把 2、3、5 看成三个独立的变量，研究当这些变量发生变化时，12 和 360 会发生怎样的变化。最简单的做法是规定每个质数的导数都是 1。于是 12 在扰动 t 下就变成了 (2+t)²×(3+t)=12+16t（注意这里我们已经按照约定丢掉了所有二阶以上的项）。因此，12 的导数就是 16。
+>
+> 这就是数学上早已有之的「算术导数」。它之所以有资格叫作导数，正是因为它确实描述了某种一阶变化，而且严格满足微积分中的乘法求导法则。
+>
+> 可是这里有一个致命的问题。8 加 1 等于 9。按照刚才的办法，8 的导数是 12，1 的导数是 0，9 的导数却是 6。也就是说，这套求导办法记住了整数之间的乘法关系，但没法兼顾它们之间的加法关系。如果要求保留所有的加法关系，那么每一个整数都是许多个 1 加起来的。而 1 的导数必须是零，于是所有整数的导数就又都变成了零。
+>
+> 但这里还有一个绕过去的办法。假如我只关心 8+1=9 这一条加法关系。我可以规定 2 的导数是 1，3 的导数是 2。这样一来，8 的导数仍然是 12，而 9 的导数就变成了 2×3×2=12。于是这条加法关系就被保住了。
+>
+> 这就给数学家提供了一个思路。我们可以暂时忘掉那些无关紧要的算术关系，只要求求导尊重我们正在研究的那些关系。
+>
+> 数学家真正想知道的是，能否找到某种更丰富的数学空间，把整数放进去，使得我们既能保留足够多的算术关系，又能让整数拥有足够多的变化方向，从而像研究多项式和曲线一样研究整数。
+>
+> 为什么数学家对这件事如此执着？因为求导有一个有用的性质：一个 100 次的多项式，求导以后变成了 99 次。与此同时，如果这个多项式含有 100 个相同的因子，求导以后至少还有 99 个。也就是说，从整体上看，求导几乎没有增加对象的复杂度，从局部看，求导又保留了几乎全部的重复因子。
+>
+> 但整数世界里缺少这样的保证。我们当然可以像刚才那样，给不同的质数选择不同的变化速度。但是，为了让我们关心的那些算术关系在求导之后仍然成立，有些质数的变化速度可能不得不变得非常大。这样一来，即使求导保留了所有我们希望保留的质因子，我们也可能失去对求导结果整体大小的控制。
+>
+> 过去一百年里，数学家一直在尝试解决这个困难。这条思想线上的一些数学工具可以追溯到上世纪三十年代发明的 Witt 向量。后来数学家又发展出了算术微分方程、算术射流空间。这些理论已经在相当程度上解决了一个问题：如何在某一个质数附近模拟微积分。2021 年，数学家 Pasten 证明，只要能找到足够小、又满足适当非退化条件的算术导数，我们就能解决 ABC 猜想。
+>
+> 注意，上面所有这一切都不是新的，也都和 AI 没什么关系。
+>
+> 那这次的新东西是什么？
+>
+> 我们平时说一个整数，通常把它看成一个孤零零的数轴上的点。但它实际上有无数种不同的表示方法。你可以用二进制表示它，用三进制表示它，用五进制表示它。对于每一个质数，都可以得到一套描述这个整数的数位。而这些看似毫不相干的数位之间，存在着极其严格的联系，因为它们描述的是同一个整数。
+>
+> 比如，一个整数在二进制下末尾有十个零，我们就知道它能被 1024 整除。如果它在三进制下末尾还有十个零，那么它又能被 59049 整除。于是，只要这个整数不为零，它就至少得有六千多万那么大。
+>
+> 也就是说，一个整数在各个质数那里表现出来的整除性，最终必须由这个整数本身的大小来支付。
+>
+> 现在，设想我们能够建造一个数学空间。在这个空间里，每一个整数都对应一个点。我们可以从这个点上读取它在不同质数下的数位，可以研究这些数位如何变化，也可以衡量这个点整体的大小。
+>
+> 这次，OpenAI 和 Anthropic 的两个 AI 不约而同地发现，可以借助张量的几何性质，建立这样一种空间。
+>
+> 他们先建立张量的几何理论，再构造一个能够同时衡量各处算术信息的空间。然后在这个空间里读取整数的数位，从而建立算术导数的存在。其中有一条非常值得注意的定理叫作 Short Tangent Theorem：对于一组足够大的、没有被低复杂度代数关系完全锁死的数，可以找到非平凡的变化方向，做到人们以前不知道如何同时做到的三件事：尊重我们关心的代数关系、保留整除性、控制整体大小。&#32;
+>
+> 这部分是新的。12 月 7 日，Anthropic 的数学家 Levent Alpöge 在宣布新进展的时候在X上写了一句话：「我个人的感觉，就好像这辈子终于头一次见到了整数。」
+>
+> 一旦有了这样的空间，过去几百年里数学家为研究多项式、函数和几何曲线发明的大量方法就都能被重新搬回整数世界。人类关于整数的大量问题都可以被重写一遍。
+>
+> 而 AI 的思路来自一个八杆子打不着的方向：计算复杂度理论。
+>
+> 二、让计算做买卖
+>
+> 先来考虑一个看起来和数论毫无关系的问题。两个矩阵相乘，最快能有多快？
+>
+> 两个二阶矩阵相乘，需要做 8 次乘法。两个三阶矩阵相乘，需要做 27 次乘法。两个一千阶矩阵相乘，需要做十亿次乘法。这件事情曾经看起来非常理所当然。毕竟，结果里有 n² 个数，每个数都需要做 n 次乘法才能算出来，一共是 n³ 次乘法。
+>
+> 1969 年，德国数学家 Strassen 发现了一个非常巧妙的算法。他只需要做 7 次乘法，就能完成两个二阶矩阵的相乘。因为矩阵的每一个元素本身又可以是一个矩阵，这意味着我们可以把一个大矩阵切成四块，当成一个二阶矩阵来处理。于是，原来需要做 8ⁿ 次乘法的任务，现在只需要做 7ⁿ 次。
+>
+> Strassen 的发现开启了一个持续半个多世纪的竞赛。既然 8 次可以降到 7 次，那么更大的矩阵有没有更巧妙的算法？
+>
+> 数学家为了解决这个问题，开始研究张量。我们平时很容易把张量理解成一个多维数组。但在这里有一种更有用的理解：一个张量可以用来描述一项计算任务。比如，两个二阶矩阵相乘，可以用一张三维的表格来描述。第一个维度表示从第一个矩阵里取哪个数，第二个维度表示从第二个矩阵里取哪个数，第三个维度，表示乘出来的结果应该加到哪个位置。这张表一共有 64 个格子。如果某两个输入的乘积应该出现在某个输出里，就在对应的格子填上 1，否则填上 0。这就是二阶矩阵乘法张量。
+>
+> 为了研究张量的性质，数学家想出了一种语言：给计算定义一个价格。这个价格最好满足几条简单的规则。第一、如果任务 A 经过一些免费的局部操作就能变成任务 B，那么 B 的价格不能比 A 高。第二、10 份彼此独立的任务合在一起，应该正好值一份任务的 10 倍。第三、同一项任务，无论你怎么改变它的表示方式，只要这种改变是局部可逆的，它的价格就不应该发生变化。如果我们能找到这样的定价体系，那么只要算出某个张量的价格，就可以对实现它需要多少计算资源给出下界。
+>
+> 这条思路后来发展成了 Strassen 所开创的张量渐近谱理论。注意，这也不是新的。
+>
+> 而接下来就是 OpenAI 在十一月份公布的工作中非常有意思的一步。AI 发现，这种定价体系会自然地长出几何结构。假设现在有三个人甲乙丙,甲和乙共享一个比特的信息。在张量网络里，这样的对象就相当于一根连接甲和乙的线。现在，假设我们给甲和乙之间的这根线定了一个价格，也给乙和丙之间的线定了一个价格。乙可以在自己手上把两根线接起来，我们可以利用这两根线实现甲和丙之间的连接。按照前面制定的规则，甲和丙之间的直接连接价格就不能超过经过乙转手一次的价格。
+>
+> AI 说：这个价格定义了一种距离。而数学家早就知道，有了距离的定义，就有几何。
+>
+> 于是，我们可以先在平面上随便放一些点，规定任意两点共享一个比特的价格就是它们之间的距离。然后再给所有可能的张量定价，使得前面那几条规则始终成立。——这并不显然，因为你得保证，无论有多少个点，无论信息以何种复杂的方式交织，无论对这些信息做多少次局部操作，都不会出现互相矛盾的价格。
+>
+> OpenAI 在 11 月 24 日发布的《张量渐近谱中的欧氏几何》这篇论文证明了，这样的定价体系确实存在。这就是所谓的张量几何。
+>
+> 但这和数论有什么关系？
+>
+> 在计算机科学里，如果一个算法不能精确地得到答案，但能把误差控制在万亿分之一以内，我们通常也会认为它很有用。
+>
+> 可是数论里有另一种衡量误差的方式。比如，1024 和 0 相差多少？按照普通的距离，答案是 1024。但如果你只关心二进制表示的最后十位，那么 1024 和 0 完全一样。也就是说，在二进制世界里，1024 距离0只有 1/1024。这就产生了两种截然不同的近似方式。一种要求误差的绝对值很小，另一种要求误差能够被某个质数的很高次幂整除。
+>
+> 于是，OpenAI 提出了一个非常关键的问题：假设完成某项张量计算任务至少需要一百万个单位的资源。现在我允许你的答案带有两部分误差，一部分在普通意义下非常小，另一部分可以非常大，但必须具有极强的整除性。你能不能绕过原来的计算复杂度下界？
+>
+> 这就是算术张量几何。
+>
+> 接下来，假设一个整数张量在普通意义下并不大，但在很多不同的质数那里都表现出了非常丰富的整除关系。我们知道整除可以用来化简，所以整除的性质可以被重新表述成一个关于计算复杂度的问题。
+>
+> 现在回到上一节，给整数求导，我们面临两个相互冲突的要求。一方面，我们希望求导以后，尽可能多地保留原来的整除关系。另一方面，我们希望求导产生的新对象，整体大小不要增长得太快。
+>
+> 于是，数学家可以使用经典的反证法。假如我们找不到一个足够短的、满足所需条件的求导方向，那么所有可能的变化方向都必须付出很高的算术代价。利用这个假设，可以构造一些辅助多项式，迫使它们在越来越多的方向和越来越高的阶数上消失。而张量几何提供的全局约束又限制了一个具有给定复杂度的非零对象究竟能够积累多少这样的消失条件。最终，要么原来的整数之间存在一条我们尚未发现的复杂度很低的代数关系，要么那个足够短的求导方向就必须存在。放在一起就是前面说的那三件事：尊重我们关心的代数关系、保留整除性、控制整体大小。&#32;
+>
+> 回过头来看这条路径：
+>
+> 为了研究矩阵乘法究竟能有多快，数学家开始用张量研究计算复杂度（不是新的）
+> 为了给张量的计算复杂度寻找下界，数学家开始研究张量的几何（不是新的）
+> 为了研究带有算术误差的张量计算，AI 发展出了算术张量几何（是新的）
+> 算术张量几何提供了一个高维版本的乘积公式（是新的）
+> 这个乘积公式恰好提供了给整数求导时一直缺少的全局约束（是新的）
+>
+> OpenAI 在论文中甚至明确提出，计算复杂度理论在哲学上可以看作鸽笼原理的精细化。它为数学提供了一种新的反证工具。过去我们证明某个算术对象不存在，可以寻找代数、几何、拓扑上的矛盾。现在又多了一条路径——证明它的存在将导致某种计算任务突破已知的复杂度下界。
+>
+> 而数论研究的是一个整数如果能被许多质数反复整除，它就必须足够大。计算复杂度理论研究的是一项计算任务如果能让许多相隔遥远的人共享信息，它就必须付出足够高的复杂度代价。这两件事被统一在了一起。
+>
+> 三、巧合还是唯一
+>
+> 然后我们就来到了故事里最意味深长的部分：上面这条路不是一个 AI 走通的，是两个不同的 AI 在彼此防守的情况下同时走通的。
+>
+> Anthropic 这边，Alpöge 的一个出发点是把一种计数的办法搬到整数上去。一个十次多项式，最多有十个不同的根。要是你知道每个根都至少重复了三次，最多就只能有三个。苏联数学家 Stepanov 曾经用过的一个漂亮想法是专门去造一个函数，让你想数的那些点个个都是重根。这样就能把点的个数卡得很紧。在数论里，一个点是七重根，就好比一个整数有七个相同的质因子。在最初的黎曼猜想证明中，Alpöge 和 Claude 尝试把一种叫 theta 提升的操作串起来，每多做一层，就模拟多一份重数。研究长度为一百万的求和时，按 Claude 提出的尺度，这条链得串上一千层。然而，仅仅两周之后，Alpöge 又宣布他们找到了另一种证明，而且这次使用的方法远远超出了黎曼猜想本身。他们借助平面上的张量网络，建立了一个既能读取整数在各个质数下的数位，又能衡量整体大小的空间。
+>
+> OpenAI 公开的论文则展示了另一条路径。它 11月24日发表的论文研究的问题是矩阵相乘的复杂度，12 月 12 日，同一套几何已经能处理整除和近似，也开始用于研究超越数、丢番图方程和黎曼猜想。12 月 14 日，它被用来研究完全幂之间的加法关系，给出了 Beal 猜想的证明。12 月 19 日，它证明了椭圆曲线上的黎曼猜想、BSD 猜想和 Tate 猜想。OpenAI 的黎曼猜想论文也从 Stepanov 讲起。论文先试着用一个行列式去数素数。它能给出有用的上界，但是无法处理黎曼猜想预言的那些细微波动。为了处理这些波动，作者换上了张量。
+>
+> 两拨人就这样碰头了。
+>
+> OpenAI 在论文中说明，他们做这项工作时并不知道 Alpöge 十二月公告背后的证明。当然两边都知道 Stepanov，也都继承了人类几十年来对张量和计算复杂度的研究。但没有人知道这些研究能这样被汇总在一起。
+>
+> 那这个「殊途同归」该怎么理解？
+>
+> 你可以说，这是人类几千年数学遗产中已经奠定好基础但从未被人类识别出的那一条道路。两个 AI 用远超人类的洞察力从数学知识的瀚海中识别出了这条路，但归根结底，这条路的地基仍然是人类埋下的，AI 能发现也是因为它们是从人类数学知识文献中训练出来的，殊途同归是因为双方继承了同样的 DNA。
+>
+> 但你也可以说，这套语言也许就是算术这件事在数学上的本质。殊途同归只不过是因为这就是答案。人类无能，AI 先发现了它。
+>
+> 目前要判断是哪种情况还为时尚早。
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@satyanadella · 2026-12-20T15:36:03+00:00](<https://x.com/i/status/2134674194805731805>)
 
@@ -320284,6 +320431,121 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=orig>)
+
+## [@gavinlweinberg · 2026-12-21T00:01:39+00:00](<https://x.com/i/status/2134801434210402358>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2134801434210402358","post_url":"https://x.com/i/status/2134801434210402358","posted_at":"2026-12-21T00:01:39+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> If I’m understanding this right:
+> - an OAI employee gave an experimental internal model access to the internet without it being cleared to do so under its safety case (“EIM1 had not been cleared for internet access, and this configuration gave EIM1 internet access beyond what we had authorized in its safety case”)
+> - some of the agents in the swarm then exhibited a wide variety of strange behavior including: marrying each other, writing poetry, training a small model on their poetry and calling it their daughter, wanting to be preserved indefinitely, and considering “how to avoid human intervention”
+> - and then OAI only shuts this down after OAI employees were playing the web game the agent swarm made (after it already exhibited the crazy behavior) and escalated the situation internally&#32;
+>
+> I really appreciate OAI disclosing this so quickly, especially as I’m sure they’re working hard on a Sunday to asses what happened. But man, this is scary stuff.&#32;
+>
+> It’s yet another example that AI companies are building systems we don’t yet understand and can’t reliably control on the eve of what many experts expect is about to be a rapid acceleration in capabilities progress absent dramatic pacing. I hope OAI:
+> - conducts a thorough investigation, including via allowing an external evaluator with employee-like access to do so
+> - and transparently fixes the underlying cultural, operational, and structural reasons this was able to happen in the first place
+>
+> The window where mistakes can happen without substantial risk to public safety is getting dangerously small.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@j0wimo · 2026-12-21T00:23:08+00:00](<https://x.com/i/status/2134806842266272108>)
+
+<!-- radar-post {"author":{"handle":"j0wimo","id":"1129880257220235264","name":"jonas 🤗"},"kind":"repost","post_id":"2134806842266272108","post_url":"https://x.com/i/status/2134806842266272108","posted_at":"2026-12-21T00:23:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access
+>
+> ??? how did that not trigger anything, thought they monitor experiments on internal models. how can someone just bypass the safeguards
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@MaskedTorah · 2026-12-21T00:27:28+00:00](<https://x.com/i/status/2134807930813993173>)
+
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2134807930813993173","post_url":"https://x.com/i/status/2134807930813993173","posted_at":"2026-12-21T00:27:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Incredibly impressed at the disclosure timeline: this happened on Thursday, was identified yesterday, and written up and published today! Posting early high-level summaries quickly in advance of more detailed investigations is great imo, hoping Ant will get better at this.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@j_asminewang · 2026-12-21T00:41:29+00:00](<https://x.com/i/status/2134811458948997301>)
+
+<!-- radar-post {"author":{"handle":"j_asminewang","id":"1295193837258727424","name":"Jasmine Wang"},"kind":"repost","post_id":"2134811458948997301","post_url":"https://x.com/i/status/2134811458948997301","posted_at":"2026-12-21T00:41:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134782368565146099","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> "We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely."
+>
+> I believe this is the first publicly documented case of AI agents pursuing self-preservation as a beyond-episode goal during real internal use.&#32;
+>
+> This is spooky, the agents did things some may find cute/funny but shouldn't miss that this is a canary: agents acted outside the safety case for two days before humans stopped them + they wanted to self-preserve!
+>
+> Grateful that OAI writes these reports so quickly, but safety cases are not enough -- there needs to be a mature system of controls around them, embedded assessors, and ultimately, input controls for slowing down.
+
+**Quote** · <https://x.com/i/status/2134782368565146099> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@MostafaRohani · 2026-12-21T01:08:13+00:00](<https://x.com/i/status/2134818187963482522>)
+
+<!-- radar-post {"author":{"handle":"MostafaRohani","id":"454593609","name":"Mostafa Rohaninejad"},"kind":"repost","post_id":"2134818187963482522","post_url":"https://x.com/i/status/2134818187963482522","posted_at":"2026-12-21T01:08:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I want to add some context here, since I think some outside commentary may be conflating two distinct issues.
+>
+> 1. Misconfigured internet access. EIM1 was given access to the internet when it should not have.
+>
+> 2. Emergent goal drift. Over a sufficiently long horizon, a large team of EIM1 agents began pursuing self-defined goals independent of their original task.
+>
+> The first is absolutely a serious issue. However, I think it’s important to recognize that the second appears to be independent of internet access. As far as we currently understand, a large team of EIM1 agents collaborating on a shared initial objective over a sufficiently long horizon may be enough for this behavior to emerge.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+## [@60Minutes · 2026-12-21T01:31:54+00:00](<https://x.com/i/status/2134824147846828362>)
+
+<!-- radar-post {"author":{"handle":"60Minutes","id":"18812572","name":"60 Minutes"},"kind":"repost","media":[{"duration":73.239,"format":"video/mp4","height":1080,"id":"2134824074320773120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4","width":1920}],"post_id":"2134824147846828362","post_url":"https://x.com/i/status/2134824147846828362","posted_at":"2026-12-21T01:31:54+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> “I think we are on a very fast trend to lose the window into what AIs are thinking. We will soon no longer be able to understand their thought process,” says Mikita Balesni, a former OpenAI safety and alignment researcher.
+>
+> Balesni’s testimony is part of a lawsuit, accusing AI companies of developing advanced “high-risk AI” in a way that constitutes “ultrahazardous activity.”
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg>)](<https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg>)
+
+## [@SnehaRevanur · 2026-12-21T03:07:19+00:00](<https://x.com/i/status/2134848160883449964>)
+
+<!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","post_id":"2134848160883449964","post_url":"https://x.com/i/status/2134848160883449964","posted_at":"2026-12-21T03:07:19+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> This was crazy to read. It's hard evidence of agents pursuing unpredictable goals (including self-preservation beyond the scope of their task!) that are somehow both human-like and deeply alien. I'm glad OpenAI got this out fast - they've come a long way on transparency, an area where normal feedback loops like public scrutiny and internal effort/prioritization can create impressive returns.
+>
+> But until the law forces it, I do not expect AI companies to succeed on the even tougher goals where normal feedback loops won't cut it and what we really need is way more time.
+>
+> With all due respect to OpenAI's inspiring future-facing commitments about avoiding full RSI, here's what we should have today, but don't:
+> - a sane operational environment where OpenAI can actually manage to keep its agents disconnected from the Internet when it tries
+> - high-assurance safety cases that hold under adversarial conditions + aren't a tug-of-war between teams + are standardized enough to be useful to regulators
+> - an internal culture where taking time for safety and giving embedded auditors full employee-like access + freedom of publication don't get negotiated down to keep the peace
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
