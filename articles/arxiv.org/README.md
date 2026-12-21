@@ -32,6 +32,7 @@
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)
 - [Learning to Discover Interesting Mathematics](Learning-to-Discover-Interesting-Mathematics--00e3d6290b277c25.md)
+- [Learning to Reason in Real-Time](Learning-to-Reason-in-Real-Time--8dbc15f55f707ce7.md)
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--325e7dad5589771d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)

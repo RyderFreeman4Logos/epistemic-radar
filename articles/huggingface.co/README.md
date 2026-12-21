@@ -71,6 +71,7 @@
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-3.35bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-3-35bpw-Hugging-Face--8fdf910f343f7c64.md)
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-4.35bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-4-35bpw-Hugging-Face--a56d4d7a354b0336.md)
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-5.10bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-5-10bpw-Hugging-Face--2590d78f6e8f684d.md)
+- [spiritbuun/Qwen4-35B-A3B-EXL3-KFC-3.25bpw · Hugging Face](spiritbuun-Qwen4-35B-A3B-EXL3-KFC-3-25bpw-Hugging-Face--1b36a410e6b5ff0b.md)
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)
