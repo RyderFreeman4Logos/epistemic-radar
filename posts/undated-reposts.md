@@ -319508,12 +319508,23 @@
 
 ## [@tenignull · 2026-12-20T11:17:42+00:00](<https://x.com/i/status/2134609181529243933>)
 
-<!-- radar-post {"author":{"handle":"tenignull","id":"2096095847528239104","name":"tenignull"},"kind":"repost","post_id":"2134609181529243933","post_url":"https://x.com/i/status/2134609181529243933","posted_at":"2026-12-20T11:17:42+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tenignull","id":"2096095847528239104","name":"tenignull"},"kind":"repost","post_id":"2134609181529243933","post_url":"https://x.com/i/status/2134609181529243933","posted_at":"2026-12-20T11:17:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"quote","post_id":"2134533624510709928","post_url":"https://x.com/i/status/2134533624510709928","posted_at":"2026-12-20T06:17:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134459705598894566"},"reply_to":"https://x.com/i/status/2134533624510709928","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @polynoamial i dont get why ppl are freaking out like this, weve only solved two millennium problems this week
 
+**Reply to** · <https://x.com/i/status/2134533624510709928>
+
 **Reposted by** @allTheYud · repost time unknown
+
+### [@polynoamial · 2026-12-20T06:17:28+00:00](<https://x.com/i/status/2134533624510709928>) · Reply context for [@tenignull](<https://x.com/i/status/2134609181529243933>)
+
+<!-- radar-text reply_post.text -->
+> In math, years of steady LLM progress led to a sudden phase transition when performance finally surpassed top humans. LLMs have now solved 3 millennium prize problems in ~3 months.
+>
+> We’re seeing the same steady progress in other domains like robotics, bio, and AI research itself.
+
+**Quote** · <https://x.com/i/status/2134459705598894566> · shown elsewhere
 
 ## [@woj_zaremba · 2026-12-20T11:39:37+00:00](<https://x.com/i/status/2134614694430449913>)
 
@@ -320158,12 +320169,19 @@
 
 ## [@NateSilver538 · 2026-12-20T18:12:28+00:00](<https://x.com/i/status/2134713558906831207>)
 
-<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134713558906831207","post_url":"https://x.com/i/status/2134713558906831207","posted_at":"2026-12-20T18:12:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134713558906831207","post_url":"https://x.com/i/status/2134713558906831207","posted_at":"2026-12-20T18:12:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"original","post_id":"2134712113038045609","post_url":"https://x.com/i/status/2134712113038045609","posted_at":"2026-12-20T18:06:43+00:00"},"reply_to":"https://x.com/i/status/2134712113038045609","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > The Woke 1.0 side of the AI debate was the "AI ethics"/stochastic people, they were/are dismissive of AI risk. The rationalists are semi-notoriously unwoke &amp;amp; non virtue-signaly. EAs could be described as woke but not in a way that correlates with how that term is usually used.
 
+**Reply to** · <https://x.com/i/status/2134712113038045609>
+
 **Reposted by** @allTheYud · repost time unknown
+
+### [@NateSilver538 · 2026-12-20T18:06:43+00:00](<https://x.com/i/status/2134712113038045609>) · Reply context for [@NateSilver538](<https://x.com/i/status/2134713558906831207>)
+
+<!-- radar-text reply_post.text -->
+> Describing people expressing concern about AI x-risk as "virtue signaling" is pretty clearly wrong, at least in most cases, and I think kinda reflects a sloppy understanding of both the subject matter and even more so the evolution of the people and politics around the issue.
 
 ## [@TuhinChakr · 2026-12-20T20:34:14+00:00](<https://x.com/i/status/2134749237308981409>)
 
