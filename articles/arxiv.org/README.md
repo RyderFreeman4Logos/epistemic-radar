@@ -56,6 +56,7 @@
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
+- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)
 - [Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](Watch-Your-Norms-On-Test-Time-Expert-Reduction-in-Multilingual-MoEs--3ef0003c053deda1.md)
 - [Why Do Some Language Models Fake Alignment While Others Don't?](Why-Do-Some-Language-Models-Fake-Alignment-While-Others-Don-t--b50867d0d3738bec.md)
 - [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](Why-JEPA-and-LeJEPA-Can-Fail-at-Every-Global-Optimum-A-Mathematical-Impossibility-Result-for-Predictive-Representation-L--2c7eaae6ebc2fdcd.md)

@@ -59,6 +59,7 @@
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--9a0e474e7a9d4b80.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--21ccf12c6c404d0c.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--8a70864e3922714d.md)
+- [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--e5ee580ef0b5aa66.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--2f96dce95bdd5139.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--876396d4fe56a896.md)
 - [What Also Happened: #NotOnlyHuggingFace](What-Also-Happened-NotOnlyHuggingFace--6e730935622bc332.md)

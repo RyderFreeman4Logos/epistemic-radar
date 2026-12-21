@@ -1,5 +1,6 @@
 # developers.openai.com
 
+- [API deployment checklist | OpenAI API](API-deployment-checklist-OpenAI-API--6518247289c249a9.md)
 - [Agents | OpenAI API](Agents-OpenAI-API--a86f932d47108584.md)
 - [Building a photorealistic browser game with GPT-6.3 Astra | OpenAI Developers](Building-a-photorealistic-browser-game-with-GPT-6-3-Astra-OpenAI-Developers--b7baee2645b4c725.md)
 - [Changelog | OpenAI API](Changelog-OpenAI-API--49e8d0577a5e1f9d.md)

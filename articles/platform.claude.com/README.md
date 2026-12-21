@@ -1,5 +1,6 @@
 # platform.claude.com
 
+- [Claude Opus 5.5 migration guide](Claude-Opus-5-5-migration-guide--b5430c116c97fed3.md)
 - [Claude Platform](Claude-Platform--0140f2ae7b79ddfd.md)
 - [Define outcomes](Define-outcomes--4fbd5b54ebc73b6b.md)
 - [Dreaming with a dynamic workflow | Claude Cookbook](Dreaming-with-a-dynamic-workflow-Claude-Cookbook--f746c421eaa3c698.md)
