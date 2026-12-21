@@ -7,6 +7,7 @@
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
 - [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
+- [Nano Banana 3 brings precise creative control to your images](Nano-Banana-3-brings-precise-creative-control-to-your-images--27ce1697ffd873f2.md)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)
 - [The biggest upgrade to Gemini Live yet](The-biggest-upgrade-to-Gemini-Live-yet--f8f889064aa8048c.md)
 - [Try your Google AI Ultra plan in eligible coding agents](Try-your-Google-AI-Ultra-plan-in-eligible-coding-agents--24af17d4f6e9c01a.md)
