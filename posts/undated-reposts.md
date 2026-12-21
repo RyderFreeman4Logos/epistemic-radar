@@ -322199,6 +322199,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)
 
+## [@sjgadler · 2026-12-21T05:58:52+00:00](<https://x.com/i/status/2134891331160101308>)
+
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":816,"id":"2134887815813160960","type":"photo","url":"https://pbs.twimg.com/media/HaClKEjaYAAkZGA.jpg","width":1682}],"post_id":"2134891331160101308","post_url":"https://x.com/i/status/2134891331160101308","posted_at":"2026-12-21T05:58:52+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> If an employee can circumvent your safety case, you do not have a valid safety case.
+>
+> Appreciative that OpenAI shared this writeup, and so quickly. But man, this really does not inspire confidence.&#32;&#32;&#32;
+>
+> (And to be clear: at least OpenAI is being transparent. Beyond them and Anthropic, other AI companies aren't sharing details about their incidents basically at all! So frustrating.)
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaClKEjaYAAkZGA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaClKEjaYAAkZGA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaClKEjaYAAkZGA?format=jpg&amp;name=orig>)
+
 ## [@SlowMist_Team · 2026-12-21T06:14:35+00:00](<https://x.com/i/status/2134895287760269679>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://bscscan.com/tx/0x883f46ed6861f07b3b69b646f7e6ac60d805b5cfc75aebe1fd28b0fd6db80262","https://t.co/HNUbpNZ8Be","https://t.co/Mz5jOnx997"],"post_id":"2134895287760269679","post_url":"https://x.com/i/status/2134895287760269679","posted_at":"2026-12-21T06:14:35+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
