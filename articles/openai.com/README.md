@@ -18,6 +18,7 @@
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
 - [Possible unverbalized collusion in confession monitors](Possible-unverbalized-collusion-in-confession-monitors--246ca2ae19fef0df.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
+- [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)

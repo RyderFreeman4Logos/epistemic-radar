@@ -1,6 +1,7 @@
 # joshuasaxe181906.substack.com
 
 - [If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?](If-misalignment-is-AI-safety-s-main-problem-why-are-millions-of-superintelligent-agents-doing-so-little-damage--63dd7bcac498a656.md)
+- [If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage?](If-misalignment-is-AI-safety-s-main-problem-why-are-millions-of-superintelligent-agents-doing-so-little-damage--c691a46ea1006698.md)
 - [If the vulnpocalypse is the apocalypse, where are the agentic attacker hordes?](If-the-vulnpocalypse-is-the-apocalypse-where-are-the-agentic-attacker-hordes--b16767e9b73665d4.md)
 - [Solutions to the vulnpocalypse are here. They’re just not evenly distributed](Solutions-to-the-vulnpocalypse-are-here-They-re-just-not-evenly-distributed--f8448df3e9c76446.md)
 - [What I argued in my congressional briefing on AI cybersecurity policy priorities](What-I-argued-in-my-congressional-briefing-on-AI-cybersecurity-policy-priorities--caead68ee27f24a5.md)

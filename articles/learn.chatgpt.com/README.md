@@ -1,5 +1,6 @@
 # learn.chatgpt.com
 
+- [Best practices | ChatGPT Learn](Best-practices-ChatGPT-Learn--cb994b8447c181ac.md)
 - [ChatGPT | ChatGPT Learn](ChatGPT-ChatGPT-Learn--57d0a1ad6ac11a26.md)
 - [Custom instructions with AGENTS.md | ChatGPT Learn](Custom-instructions-with-AGENTS-md-ChatGPT-Learn--780d4cde47dabbdc.md)
 - [GPT-6.3 Astra | ChatGPT Learn](GPT-6-3-Astra-ChatGPT-Learn--a562e65765799550.md)
