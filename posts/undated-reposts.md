@@ -317236,14 +317236,14 @@
 
 ## [@mehdirhasan · 2026-12-19T18:58:04+00:00](<https://x.com/i/status/2134362647218786382>)
 
-<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134362647218786382","post_url":"https://x.com/i/status/2134362647218786382","posted_at":"2026-12-19T18:58:04+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134321471660941588","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134362647218786382","post_url":"https://x.com/i/status/2134362647218786382","posted_at":"2026-12-19T18:58:04+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134321471660941588","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I get the concerns about regulatory capture, I get the questions about evidence vs probabilities, but I just can’t believe all two dozen of these folks are lying/deluded/part of a grand conspiracy. I just don’t think it makes sense or is prudent to just dismiss so many concerns from so many people in a position to know.
 
 **Quote** · <https://x.com/i/status/2134321471660941588> · shown elsewhere
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @wuzhige4pixel, @robbensinger · repost time unknown
 
 ## [@vivigft5 · 2026-12-19T19:06:07+00:00](<https://x.com/i/status/2134364674254860612>)
 
@@ -317877,6 +317877,16 @@
 > I just encountered a real-life fabulist, and I feel shaken.  A nurse I’m acquainted with mentioned that a recently widowed doctor friend was lonely and asked if I’d go out with him.  I said not romantically, but I’d be happy to have lunch with him as a friend if he needed company.  He called me today.  Oh boy… 1/2
 
 **Reposted by** @allTheYud · repost time unknown
+
+## [@mehdirhasan · 2026-12-19T23:59:44+00:00](<https://x.com/i/status/2134438566038016486>)
+
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134438566038016486","post_url":"https://x.com/i/status/2134438566038016486","posted_at":"2026-12-19T23:59:44+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> @HeidyKhlaaf 1) is the movement inherently bad? If the movement is concerned about the end of the world, and they believe there’s evidence that this could cause the end of the world, then what’s the issue?&#32;
+> 2) what evidence or testimony would convince you to be worried?
+
+**Reposted by** @wuzhige4pixel · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
 
@@ -319537,6 +319547,34 @@
 
 **Links** · <https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED> · <https://t.co/PkUbizD3qq> · <https://t.co/mUQQWcrlp3>
 
+## [@scaling01 · 2026-12-20T11:05:13+00:00](<https://x.com/i/status/2134606039760707884>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2134606039760707884","post_url":"https://x.com/i/status/2134606039760707884","posted_at":"2026-12-20T11:05:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","post_id":"2134475836673654918","post_url":"https://x.com/i/status/2134475836673654918","posted_at":"2026-12-20T02:27:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134458337437864235"},"quotes":"https://x.com/i/status/2134475836673654918","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> what a jolly christmas time
+>
+> The Anthropic news has you so cooked that pointing out Jensen has an agenda now counts as anti open source.
+>
+> For Anthropic competitive reasons could explain their actions, but so do safety ones. At least they have been consistent in their safety story.
+>
+> For Jensen it is purely out of competitive reasons and you can't even construct a plausible, consistent alternative story. Nvidia's own ecosystem isn't even fully open source. He says himself that this is about "industries joining the AI revolution". He also paints a picture where there is no longer a place for open models, which is not at all what this recent Anthropic announcement is about. This update did not diminish anyone's ability to do open research.
+>
+> And I've been pretty clear on my stance, that the frontier belongs to closed models and that the gap between open and closed models should remain between 6-12 months to keep the closed labs grounded and the world safe.
+
+**Quote** · <https://x.com/i/status/2134475836673654918>
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+### [@scaling01 · 2026-12-20T02:27:50+00:00](<https://x.com/i/status/2134475836673654918>) · Quoted by [@scaling01](<https://x.com/i/status/2134606039760707884>)
+
+<!-- radar-text quote_post.text -->
+> if you are wondering why Jensen is such a big open-source shill
+>
+> they need it to survive, because the hyperscalers and labs are all moving to custom silicon
+
+**Quote** · <https://x.com/i/status/2134458337437864235> · archived separately
+
 ## [@tenignull · 2026-12-20T11:17:42+00:00](<https://x.com/i/status/2134609181529243933>)
 
 <!-- radar-post {"author":{"handle":"tenignull","id":"2096095847528239104","name":"tenignull"},"kind":"repost","post_id":"2134609181529243933","post_url":"https://x.com/i/status/2134609181529243933","posted_at":"2026-12-20T11:17:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"quote","post_id":"2134533624510709928","post_url":"https://x.com/i/status/2134533624510709928","posted_at":"2026-12-20T06:17:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134459705598894566"},"reply_to":"https://x.com/i/status/2134533624510709928","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -319654,6 +319692,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF?format=jpg&amp;name=orig>)
 
+## [@RJasonHA · 2026-12-20T14:15:08+00:00](<https://x.com/i/status/2134653834630762921>)
+
+<!-- radar-post {"author":{"handle":"RJasonHA","id":"1720851554343989248","name":"Fries"},"kind":"repost","post_id":"2134653834630762921","post_url":"https://x.com/i/status/2134653834630762921","posted_at":"2026-12-20T14:15:08+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Anthropic如今的遭遇让我想起来了9月DeepSeek的研究员刘圣宇那篇《我必须把才华埋在昨天》
+>
+> 尤其那句：“我不信任 Anthropic 或 OpenAI 来做这件事，我尤其不想让 Anthropic 掌握最先进的 AI 或 AGI。说得极端一点，其严重性不亚于让希特勒在盟军之前拿到原子弹技术。”
+>
+> 如今回头看，这个点评额外精准啊！！
+
+**Reposted by** @Chinese_XU · repost time unknown
+
 ## [@mattyglesias · 2026-12-20T14:20:36+00:00](<https://x.com/i/status/2134655207858651389>)
 
 <!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/jzPr7th4eY","https://t.co/t9nVDZ8QGA","https://www.slowboring.com/p/why-silicon-valley-hasnt-done-more"],"media":[{"height":2048,"id":"2134655203085279232","type":"photo","url":"https://pbs.twimg.com/media/HZ_RmOnWYAAH45n.jpg","width":1733}],"post_id":"2134655207858651389","post_url":"https://x.com/i/status/2134655207858651389","posted_at":"2026-12-20T14:20:36+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -319749,7 +319800,7 @@
 
 ## [@farmostwood · 2026-12-20T15:10:46+00:00](<https://x.com/i/status/2134667833456103472>)
 
-<!-- radar-post {"author":{"handle":"farmostwood","id":"6374912","name":"木遥"},"kind":"repost","post_id":"2134667833456103472","post_url":"https://x.com/i/status/2134667833456103472","posted_at":"2026-12-20T15:10:46+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"farmostwood","id":"6374912","name":"木遥"},"kind":"repost","post_id":"2134667833456103472","post_url":"https://x.com/i/status/2134667833456103472","posted_at":"2026-12-20T15:10:46+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > AI、数论、张量、计算复杂性：震惊瘫坐的十二月
@@ -319892,7 +319943,7 @@
 >
 > 目前要判断是哪种情况还为时尚早。
 
-**Reposted by** @dotey · repost time unknown
+**Reposted by** @Chinese_XU, @dotey · repost time unknown
 
 ## [@satyanadella · 2026-12-20T15:36:03+00:00](<https://x.com/i/status/2134674194805731805>)
 
@@ -320490,6 +320541,23 @@
 > Arithmetic Tensor Geometry.
 >
 > Alpha in it.
+
+## [@coldniko · 2026-12-20T21:14:21+00:00](<https://x.com/i/status/2134759332491497830>)
+
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/WKhclJ5v0P","https://t.co/lM7Qmve06t"],"media":[{"height":1316,"id":"2134725388370591744","type":"photo","url":"https://pbs.twimg.com/media/HaARbjLWQAAj_RI.jpg","width":2354}],"post_id":"2134759332491497830","post_url":"https://x.com/i/status/2134759332491497830","posted_at":"2026-12-20T21:14:21+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Support me with a coffee here: https://t.co/lM7Qmve06t https://t.co/WKhclJ5v0P
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://buymeacoffee.com/strataengine> · <https://t.co/WKhclJ5v0P> · <https://t.co/lM7Qmve06t>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaARbjLWQAAj_RI?format=jpg&amp;name=orig>)
 
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
@@ -321171,6 +321239,25 @@
 
 **Article links** · <http://stats.customs.gov.cn/> · <http://www.81.cn/> · <http://www.cninfo.com.cn/> · <http://www.mod.gov.cn/> · <https://amti.csis.org/island-tracker/> · <https://archive.ph/> · <https://bellingcat.gitbook.io/toolkit> · <https://bitwarden.com/> · <https://browser.dataspace.copernicus.eu/> · <https://cset.georgetown.edu/publication/chinas-military-ai-wish-list/> · <https://digitallibrary.un.org/record/3973652> · <https://earthexplorer.usgs.gov/> · <https://fas.org/publication/china-is-building-a-second-nuclear-missile-silo-field/> · <https://github.com/wandergis/coordtransform> · <https://globalfishingwatch.org/map> · <https://globe.adsb.fi/> · <https://globe.adsbexchange.com/> · <https://globe.airplanes.live/> · <https://go.recordedfuture.com/hubfs/reports/ta-2023-0601.pdf> · <https://image.baidu.com/> · <https://lens.google.com/> · <https://m.gmw.cn/2026-12/02/content_1304591258.htm> · <https://m.thepaper.cn/newsDetail_forward_29512129> · <https://map.baidu.com/> · <https://merics.org/en/report/secure-research-and-china-lessons-community-experiences> · <https://opensky-network.org/> · <https://overpass-turbo.eu/> · <https://qgis.org/> · <https://sites.google.com/bellingcat.com/bellingcat-volunteer-community/home> · <https://ssd.eff.org/zh-hans/> · <https://tineye.com/> · <https://unitracker.aspi.org.au/> · <https://web.archive.org/> · <https://weixin.sogou.com/> · <https://worldview.earthdata.nasa.gov/> · <https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/> · <https://www.ccgp.gov.cn/> · <https://www.equasis.org/> · <https://www.flightaware.com/> · <https://www.flightradar24.com/> · <https://www.google.com/earth/about/versions/> · <https://www.gov.cn/zhengce/zhengceku/> · <https://www.gov.uk/government/publications/transnational-repression/what-to-do-if-you-think-you-are-the-victim-of-transnational-repression> · <https://www.gsxt.gov.cn/> · <https://www.invid-project.eu/tools-and-services/invid-verification-plugin/> · <https://www.lloydslist.com/LL1153837/Master-of-cable-cutting-vessel-convicted-in-Taiwan-court> · <https://www.marinetraffic.com/> · <https://www.mnd.gov.tw/> · <https://www.mod.go.jp/js/> · <https://www.msa.gov.cn/> · <https://www.myshiptracking.com/> · <https://www.ncsc.gov.uk/news/advisory-badbazaar-moonshine> · <https://www.news.cn/politics/2023-04/26/c_1129569081.htm> · <https://www.news.cn/politics/20260113/5fe35636f177440eb90777c23e71e0c8/c.html> · <https://www.rfa.org/mandarin/yataibaodao/meiti/jw-09252023105844.html> · <https://www.scspi.org/> · <https://www.stats.gov.cn/> · <https://www.suncalc.org/> · <https://www.tianditu.gov.cn/> · <https://www.torproject.org/> · <https://www.vesselfinder.com/> · <https://yandex.com/images/> · <https://zh.gijn.org/>
 
+## [@SpoxCHN_MaoNing · 2026-12-21T00:57:34+00:00](<https://x.com/i/status/2134815505806684280>)
+
+<!-- radar-post {"author":{"handle":"SpoxCHN_MaoNing","id":"1886969144031240192","name":"Mao Ning 毛宁"},"kind":"repost","links":["https://t.co/0yRPrVmnyU"],"media":[{"duration":15.866,"format":"video/mp4","height":1920,"id":"2134666759965929473","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134666759965929473/img/hkJZXkzYCmPJ603r.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134666759965929473/vid/avc1/1080x1920/fH0R7xqWnavsdq1f.mp4","width":1080}],"post_id":"2134815505806684280","post_url":"https://x.com/i/status/2134815505806684280","posted_at":"2026-12-21T00:57:34+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> The most human-powered rocket ever launched. 🚀❄️
+>
+> No engines. No fuel. Just people crawling on snow, turning the whole launch into pure joy. https://t.co/0yRPrVmnyU
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/0yRPrVmnyU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134666759965929473/img/hkJZXkzYCmPJ603r.jpg>)](<https://video.twimg.com/amplify_video/2134666759965929473/vid/avc1/1080x1920/fH0R7xqWnavsdq1f.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134666759965929473/vid/avc1/1080x1920/fH0R7xqWnavsdq1f.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134666759965929473/img/hkJZXkzYCmPJ603r.jpg>)
+
 ## [@MostafaRohani · 2026-12-21T01:08:13+00:00](<https://x.com/i/status/2134818187963482522>)
 
 <!-- radar-post {"author":{"handle":"MostafaRohani","id":"454593609","name":"Mostafa Rohaninejad"},"kind":"repost","post_id":"2134818187963482522","post_url":"https://x.com/i/status/2134818187963482522","posted_at":"2026-12-21T01:08:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -321302,6 +321389,31 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)
+
+## [@ssbrouhard · 2026-12-21T05:31:43+00:00](<https://x.com/i/status/2134884499267678310>)
+
+<!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","media":[{"duration":1515.171,"format":"video/mp4","height":720,"id":"2134881786085658625","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4","width":1280}],"post_id":"2134884499267678310","post_url":"https://x.com/i/status/2134884499267678310","posted_at":"2026-12-21T05:31:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134787851237863585","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> 784 changes in 6 days 👀
+>
+> I don't know about you, but at some point reading through that many changes starts to feel like reading code.
+>
+> I dropped the "What's New" link into NotebookLM and had it generate this 25 minute audio overview. It does a surprisingly good job of breaking it all down and helping you understand just how big this update is.
+>
+> Astra 6.3 in Codex built the audio reactive visual in C++ and added English captions using Whisper and FFmpeg.&#32;
+>
+> Anyway if you're like me and want to understand what actually changed without reading through 784 changes, give this a listen.
+
+**Quote** · <https://x.com/i/status/2134787851237863585> · shown elsewhere
+
+**Reposted by** @kunchenguid · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
