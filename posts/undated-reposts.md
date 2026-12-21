@@ -320836,6 +320836,19 @@
 
 **Reposted by** @Chinese_XU · repost time unknown
 
+## [@ViC305 · 2026-12-20T21:38:32+00:00](<https://x.com/i/status/2134765419475185942>)
+
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://t.co/Np9RmH8NiR","https://x.com/vic305/status/2133606901271449841?a=wPCLmQe9nS6a5Rfgf9I&s=46"],"post_id":"2134765419475185942","post_url":"https://x.com/i/status/2134765419475185942","posted_at":"2026-12-20T21:38:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> @CryptoWinthorpe This is exactly why @mr_r0b0t and I created REXL3 for GB10s 😁 https://t.co/Np9RmH8NiR
+
+**Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/Np9RmH8NiR> · [https://x.com/vic305/status/2133606901271449841?a=wPCLmQe9nS6a5Rfgf9I&amp;s=46](<https://x.com/vic305/status/2133606901271449841?a=wPCLmQe9nS6a5Rfgf9I&amp;s=46>)
+
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
 <!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -322486,6 +322499,77 @@
 > BREAKING: China’s national legislature, the Standing Committee of the National People’s Congress, will review a draft Artificial Intelligence Law (人工智能法) at its next regular session from December 28 to 31.
 
 **Reposted by** @ZilanQian · repost time unknown
+
+## [@yume_arasaki · 2026-12-21T11:04:59+00:00](<https://x.com/i/status/2134968369065377944>)
+
+<!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/REXL3/REXL3/issues/87","https://github.com/REXL3/REXL3/pull/235","https://github.com/REXL3/REXL3/pull/238","https://github.com/REXL3/REXL3/releases/tag/v0.1.5","https://huggingface.co/r0b0tlab","https://huggingface.co/vcruz305","https://t.co/4LW6nWKnaz","https://t.co/68NMaVAUEg","https://t.co/7gryPGx4hA","https://t.co/BZbOMucVKH","https://t.co/GNq3QIHDy2","https://t.co/QgpVCZncOs","https://t.co/Y8KgRwmEXZ","https://t.co/e93L9mlzUa","https://t.co/ivvuAf3NuL","https://t.co/kHX1gVVULG","https://x.com/ViC305/status/2133606901271449841","https://x.com/WescheNex1q/status/2133772454732402773","https://x.com/WescheNex1q/status/2134839774431072566"],"post_id":"2134968369065377944","post_url":"https://x.com/i/status/2134968369065377944","posted_at":"2026-12-21T11:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133772454732402773","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> The demonstration
+>
+> I'd put the video first. It pays off the opening hook and gives people something immediately entertaining.
+>
+> Same Three.js prompt. Same two DGX Sparks.
+>
+> Top: Mistral 5 Flash 422B running REXL3.
+>
+> Bottom: DeepSeek V4.1 Flash 1214 running TensorFold.
+>
+> Different models and engines. Watch this one for the cities.
+>
+> https://t.co/68NMaVAUEg
+>
+> Get it running
+>
+> Everything you need to get started:
+>
+> REXL3 engine and installation:
+> https://t.co/GNq3QIHDy2
+>
+> Latest release:
+> https://t.co/BZbOMucVKH
+>
+> Cruz's quantizations:
+> https://t.co/4LW6nWKnaz
+>
+> Mr Robot's quantizations:
+> https://t.co/7gryPGx4hA
+>
+> Original announcement:
+> https://t.co/Y8KgRwmEXZ
+>
+> Technical receipts
+>
+> For the fellow nerds:
+>
+> Qwen4 speculative decoding benchmarks:
+> https://t.co/kHX1gVVULG
+>
+> GLM DFlash2 collaboration:
+> https://t.co/QgpVCZncOs
+>
+> Mistral 422B:
+> https://t.co/ivvuAf3NuL
+>
+> Muse-Glimmer:
+> https://t.co/e93L9mlzUa
+
+**Quote** · <https://x.com/i/status/2133772454732402773> · archived separately
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://github.com/REXL3/REXL3> · <https://github.com/REXL3/REXL3/issues/87> · <https://github.com/REXL3/REXL3/pull/235> · <https://github.com/REXL3/REXL3/pull/238> · <https://github.com/REXL3/REXL3/releases/tag/v0.1.5> · <https://huggingface.co/r0b0tlab> · <https://huggingface.co/vcruz305> · <https://t.co/4LW6nWKnaz> · <https://t.co/68NMaVAUEg> · <https://t.co/7gryPGx4hA> · <https://t.co/BZbOMucVKH> · <https://t.co/GNq3QIHDy2> · <https://t.co/QgpVCZncOs> · <https://t.co/Y8KgRwmEXZ> · <https://t.co/e93L9mlzUa> · <https://t.co/ivvuAf3NuL> · <https://t.co/kHX1gVVULG> · <https://x.com/ViC305/status/2133606901271449841> · <https://x.com/WescheNex1q/status/2133772454732402773> · <https://x.com/WescheNex1q/status/2134839774431072566>
+
+## [@NeoAIForecast · 2026-12-21T11:06:33+00:00](<https://x.com/i/status/2134968762617225442>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","post_id":"2134968762617225442","post_url":"https://x.com/i/status/2134968762617225442","posted_at":"2026-12-21T11:06:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134967320208654670","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> REXL3 🦾
+
+**Quote** · <https://x.com/i/status/2134967320208654670> · shown elsewhere
+
+**Reposted by** @mr_r0b0t · repost time unknown
 
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
