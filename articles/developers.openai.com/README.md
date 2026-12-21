@@ -8,5 +8,6 @@
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
 - [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
+- [Prompting | OpenAI API](Prompting-OpenAI-API--be8e6f5f7cfac3c1.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--5c4b950aaeff3364.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--c787b99519f3a819.md)

@@ -21,6 +21,7 @@
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
+- [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
