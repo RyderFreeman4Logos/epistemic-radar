@@ -312569,6 +312569,34 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ01IRGWAAA1KlB?format=jpg&amp;name=orig>)
 
+## [@Remake___ · 2026-12-18T13:44:29+00:00](<https://x.com/i/status/2133921344123535399>)
+
+<!-- radar-post {"author":{"handle":"Remake___","id":"1710138173106601984","name":"Eas0n Bot"},"kind":"repost","media":[{"duration":69.331,"format":"video/mp4","height":1080,"id":"2133915893679955969","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2133915893679955969/img/NIaMSBGbY7yLV5hp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2133915893679955969/vid/avc1/1920x1080/DhHFj2BA64wxjuSk.mp4","width":1920}],"post_id":"2133921344123535399","post_url":"https://x.com/i/status/2133921344123535399","posted_at":"2026-12-18T13:44:29+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 最适合养大肥鱼的 harness: OpenFish 震撼发布
+>
+> 以前养鱼要自己写人设，写完她也只是待在聊天框里，你说一句她回一句。
+>
+> OpenFish 里的她更像一个人：
+>
+> · 不用写人设。怎么称呼你、她叫什么、最爱吃什么，答几个小问题，一整套人设直接生成，每条鱼都不一样
+> · 有自己的一天。到点睡觉，被叫醒会有点气；会饿会累，可以喂她、送她礼物
+> · 点她有反应，连点会生气
+> · 按你当地的天气换衣服，还有衣柜
+> · 自带表情包
+> · 会自己刷抖音、逛 B 站，边看边跟你吐槽
+> · 你不找她，她会先来找你
+> Mac 和 Windows 都能用，还能接到 Telegram、QQ、微信里聊。
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2133915893679955969/img/NIaMSBGbY7yLV5hp.jpg>)](<https://video.twimg.com/amplify_video/2133915893679955969/vid/avc1/1920x1080/DhHFj2BA64wxjuSk.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2133915893679955969/vid/avc1/1920x1080/DhHFj2BA64wxjuSk.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133915893679955969/img/NIaMSBGbY7yLV5hp.jpg>)
+
 ## [@dashengmedia · 2026-12-18T14:03:56+00:00](<https://x.com/i/status/2133926240939606513>)
 
 <!-- radar-post {"author":{"handle":"dashengmedia","id":"1704484082397102080","name":"大声"},"kind":"repost","links":["https://t.co/oJL6EOhyWi","https://youtu.be/ba9u2ftBVm8?si=N-PvfWRxHGqL0h8B"],"media":[{"height":942,"id":"2133925969157050368","type":"photo","url":"https://pbs.twimg.com/media/HZ06XOiWUAAXU1R.jpg","width":1670},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/ba9u2ftBVm8","type":"video","url":"https://www.youtube.com/embed/ba9u2ftBVm8","width":1280}],"post_id":"2133926240939606513","post_url":"https://x.com/i/status/2133926240939606513","posted_at":"2026-12-18T14:03:56+00:00","repost_time":null,"reposted_by":[{"handle":"ChenggangXu2024","id":"1752415575496933376","name":"Chenggang Xu 许成钢"}]} -->
@@ -318914,6 +318942,19 @@
 
 **Links** · <https://t.co/e6cpJmB87c> · <https://www.sfgate.com/food/article/sf-grocery-self-checkout-22588437.php>
 
+## [@cirnosad · 2026-12-20T03:52:34+00:00](<https://x.com/i/status/2134497160293232758>)
+
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134497160293232758","post_url":"https://x.com/i/status/2134497160293232758","posted_at":"2026-12-20T03:52:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134489682612269371","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Boomers love losing. This is why we have to force them out of any kind of power they want to hold on to.
+>
+> It's time to retire Eric, we'll take it from here.
+
+**Quote** · <https://x.com/i/status/2134489682612269371> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@TimSweeneyEpic · 2026-12-20T04:40:27+00:00](<https://x.com/i/status/2134509208867410388>)
 
 <!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2134509208867410388","post_url":"https://x.com/i/status/2134509208867410388","posted_at":"2026-12-20T04:40:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Polymarket","id":"1261335549215989760","name":"Polymarket"},"kind":"original","links":["https://t.co/8sCWdB2Wb2"],"media":[{"height":800,"id":"2134402610849329152","type":"photo","url":"https://pbs.twimg.com/media/HZ7r3bNXMAA_QjW.jpg","width":1199}],"post_id":"2134404405281923563","post_url":"https://x.com/i/status/2134404405281923563","posted_at":"2026-12-19T21:44:00+00:00"},"quotes":"https://x.com/i/status/2134404405281923563","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -319964,6 +320005,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HZk5Jr0XsAAWEnb?format=jpg&amp;name=orig>)
 
+## [@wuyezi0 · 2026-12-20T16:06:12+00:00](<https://x.com/i/status/2134681782985638115>)
+
+<!-- radar-post {"author":{"handle":"wuyezi0","id":"1710802636788658176","name":"yue cat"},"kind":"repost","post_id":"2134681782985638115","post_url":"https://x.com/i/status/2134681782985638115","posted_at":"2026-12-20T16:06:12+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 1.osu中因为一张萝莉bg，最后开始攻击亚洲人。
+> 2.rbwy中因为二次创作的肤色深浅问题，最后开始攻击亚洲人。
+> 3. 药屋少女的呢喃中的剧情问题，最后开始攻击亚洲人。
+>
+> 以上发生在一周内。
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@cirnosad · 2026-12-20T16:22:33+00:00](<https://x.com/i/status/2134685897530761322>)
 
 <!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134685897530761322","post_url":"https://x.com/i/status/2134685897530761322","posted_at":"2026-12-20T16:22:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134664736063054102","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -320298,6 +320352,24 @@
 <!-- radar-text reply_post.text -->
 > Describing people expressing concern about AI x-risk as "virtue signaling" is pretty clearly wrong, at least in most cases, and I think kinda reflects a sloppy understanding of both the subject matter and even more so the evolution of the people and politics around the issue.
 
+## [@zhaoran_wang · 2026-12-20T20:05:15+00:00](<https://x.com/i/status/2134741942789640467>)
+
+<!-- radar-post {"author":{"handle":"zhaoran_wang","id":"188670183","name":"Zhaoran Wang"},"kind":"repost","post_id":"2134741942789640467","post_url":"https://x.com/i/status/2134741942789640467","posted_at":"2026-12-20T20:05:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> the “no claude” license is thinking too small.
+>
+> we need viral copyleft for ai.
+>
+> train on even one line of my code/paper? pick one:
+>
+> → release your entire training dataset
+> → release all your model weights
+>
+> you don’t get to privatize the commons for free.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@TuhinChakr · 2026-12-20T20:34:14+00:00](<https://x.com/i/status/2134749237308981409>)
 
 <!-- radar-post {"author":{"handle":"TuhinChakr","id":"1057303533622575106","name":"Tuhin Chakrabarty"},"kind":"repost","links":["https://t.co/CxMAjBcxFW"],"media":[{"height":1893,"id":"2134749219726442496","type":"photo","url":"https://pbs.twimg.com/media/HaAnGt5WQAAVDH9.jpg","width":1480}],"post_id":"2134749237308981409","post_url":"https://x.com/i/status/2134749237308981409","posted_at":"2026-12-20T20:34:14+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -320454,6 +320526,32 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@cirnosad · 2026-12-21T00:11:26+00:00](<https://x.com/i/status/2134803896640110707>)
+
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134803896640110707","post_url":"https://x.com/i/status/2134803896640110707","posted_at":"2026-12-21T00:11:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"basedjensen","id":"1806872409003495424","name":"Hensen Juang"},"kind":"quote","post_id":"2134737315868405954","post_url":"https://x.com/i/status/2134737315868405954","posted_at":"2026-12-20T19:46:52+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134664736063054102"},"quotes":"https://x.com/i/status/2134737315868405954","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> GENIUS!!!
+>
+> If (anthropic_IP) {
+>   serve_poisoned_page
+> } else {
+>   serve_regular_page
+> }
+>
+> MAKE IT HAPPEN!
+
+**Quote** · <https://x.com/i/status/2134737315868405954>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@basedjensen · 2026-12-20T19:46:52+00:00](<https://x.com/i/status/2134737315868405954>) · Quoted by [@cirnosad](<https://x.com/i/status/2134803896640110707>)
+
+<!-- radar-text quote_post.text -->
+> Actually If you really want to fuck with anthropic what you would do is just silently replace the data with some what believable nonsense when you detect the ua or ip coming from anthropic. Trivially easy to write a varnish or haproxy rule for this
+
+**Quote** · <https://x.com/i/status/2134664736063054102> · shown elsewhere
+
 ## [@j0wimo · 2026-12-21T00:23:08+00:00](<https://x.com/i/status/2134806842266272108>)
 
 <!-- radar-post {"author":{"handle":"j0wimo","id":"1129880257220235264","name":"jonas 🤗"},"kind":"repost","post_id":"2134806842266272108","post_url":"https://x.com/i/status/2134806842266272108","posted_at":"2026-12-21T00:23:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -320528,6 +320626,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg>)](<https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg>)
+
+## [@LVTGW666 · 2026-12-21T01:38:02+00:00](<https://x.com/i/status/2134825692013678901>)
+
+<!-- radar-post {"author":{"handle":"LVTGW666","id":"1447499448649601025","name":"利维坦冲浪里"},"kind":"repost","post_id":"2134825692013678901","post_url":"https://x.com/i/status/2134825692013678901","posted_at":"2026-12-21T01:38:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134795955732123978","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI决定为当前生育率不断走低的碳基小模型做一次表率，结果被天意无情镇压
+
+**Quote** · <https://x.com/i/status/2134795955732123978> · shown elsewhere
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@SnehaRevanur · 2026-12-21T03:07:19+00:00](<https://x.com/i/status/2134848160883449964>)
 
