@@ -321472,6 +321472,51 @@
 
 **Links** · <https://t.co/fFEjh3lmc0> · <https://www.alphaxiv.org/abs/2612.prh-debates>
 
+## [@vista8 · 2026-12-21T05:08:18+00:00](<https://x.com/i/status/2134878607633965515>)
+
+<!-- radar-post {"author":{"handle":"vista8","id":"6690032","name":"向阳乔木"},"kind":"repost","media":[{"height":731,"id":"2134878128782946305","type":"photo","url":"https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg","width":1280},{"height":731,"id":"2134878157429997568","type":"photo","url":"https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg","width":1280},{"height":731,"id":"2134878195870826497","type":"photo","url":"https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg","width":1280},{"height":731,"id":"2134878231753052160","type":"photo","url":"https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg","width":1280}],"post_id":"2134878607633965515","post_url":"https://x.com/i/status/2134878607633965515","posted_at":"2026-12-21T05:08:18+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 一个神级开源项目叫 OpenMAIC （GitHub 已 48.2k Stars），团队来自清华。
+>
+> 近水楼台先得月，他们把清华大学刘知远教授的 AI 通识课改编成了一门免费互动课，里面有大量案例和实操。
+>
+> 课程叫 TAGI《迈向通用的人工智能》，一共两讲， 12 小节、学完约两小时。
+>
+> 看了第一节《1.1 Harness：为大模型拓宽边界》，内容很专业，但又通俗易懂。
+>
+> 比如用让 Agent  “帮我点杯奶茶”，讲清模型和 Harness 怎么分工。
+>
+> 甚至课程还提供了一个“Harness 模拟器” 来帮大家理解 Harness 工作原理。
+>
+> 不仅支持语音输入跟 AI 教授对话，也支持点选问题追问，学习体验跟传统录播课完全不一样。
+>
+> 大家都知道，光听老师讲，学的会比较浅，最好的学习方法应该是 PBL 项目制学习。
+>
+> 当看到第一节课程最后提供了项目实战，就知道这个团队是深入研究过教育方法论的。
+>
+> 下面有视频教大家如何用这个工具。
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaCcWNjbsAES2TC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCcWNjbsAES2TC?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaCcX4RbAAAv94z?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCcX4RbAAAv94z?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaCcaHebgAEcmbA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCcaHebgAEcmbA?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCccNJa0AAd-zX?format=jpg&amp;name=orig>)
+
 ## [@ssbrouhard · 2026-12-21T05:31:43+00:00](<https://x.com/i/status/2134884499267678310>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","media":[{"duration":1515.171,"format":"video/mp4","height":720,"id":"2134881786085658625","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4","width":1280}],"post_id":"2134884499267678310","post_url":"https://x.com/i/status/2134884499267678310","posted_at":"2026-12-21T05:31:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134787851237863585","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
