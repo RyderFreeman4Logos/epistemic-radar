@@ -4,5 +4,6 @@
 - [Best practices for Claude Code - Claude Code Docs](Best-practices-for-Claude-Code-Claude-Code-Docs--9686dc1633cd25c6.md)
 - [Keep Claude working toward a goal - Claude Code Docs](Keep-Claude-working-toward-a-goal-Claude-Code-Docs--bd66aed653a74d7a.md)
 - [Let Claude coordinate ongoing work with Projects - Claude Code Docs](Let-Claude-coordinate-ongoing-work-with-Projects-Claude-Code-Docs--2ab9e30c980da8d5.md)
+- [Manage multiple agents with agent view - Claude Code Docs](Manage-multiple-agents-with-agent-view-Claude-Code-Docs--022476a9ca3c1491.md)
 - [Orchestrate subagents at scale with dynamic workflows - Claude Code Docs](Orchestrate-subagents-at-scale-with-dynamic-workflows-Claude-Code-Docs--8516d91b840444ac.md)
 - [Run tool calls from code with Code Mode - Claude Code Docs](Run-tool-calls-from-code-with-Code-Mode-Claude-Code-Docs--1d3085c86f5eeb84.md)

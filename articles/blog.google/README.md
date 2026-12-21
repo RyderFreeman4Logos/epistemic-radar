@@ -4,5 +4,6 @@
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)
+- [Lyria 4: Evolving music generation into co-production](Lyria-4-Evolving-music-generation-into-co-production--b56d6877563cbbc3.md)
 - [Meet the new Gemini agent, built to stay steps ahead](Meet-the-new-Gemini-agent-built-to-stay-steps-ahead--5326e922b692b09c.md)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](Pushing-the-frontier-of-natural-conversations-with-Gemini-Live-1-and-Gemini-Live-Duplex-1--82c960500bae17b2.md)

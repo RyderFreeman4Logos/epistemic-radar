@@ -12,4 +12,5 @@
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
 - [Query traces using the SDK - Docs by LangChain](Query-traces-using-the-SDK-Docs-by-LangChain--eb759291396681e7.md)
 - [Run a per-user heartbeat - Docs by LangChain](Run-a-per-user-heartbeat-Docs-by-LangChain--5fde6317548ba18b.md)
+- [Subagents - Docs by LangChain](Subagents-Docs-by-LangChain--11e9ae2f54255b80.md)
 - [Work toward a goal over time - Docs by LangChain](Work-toward-a-goal-over-time-Docs-by-LangChain--768ca985bbd23568.md)
