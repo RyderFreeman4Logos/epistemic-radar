@@ -5,6 +5,7 @@
 - [Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](Brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-OpenAI-Hugging-Face-hacking-incide--8e38112b54f32b66.md)
 - [Careers at METR](Careers-at-METR--625249e31f24143f.md)
 - [How an assessor could investigate control and monitoring of internal AI agents](How-an-assessor-could-investigate-control-and-monitoring-of-internal-AI-agents--8728b994e5c14cca.md)
+- [How an assessor could investigate evidence of acceleration from the automation of AI R&amp;D](How-an-assessor-could-investigate-evidence-of-acceleration-from-the-automation-of-AI-R-D--89549af337407dd2.md)
 - [Independent Assessment of AI R&amp;D Acceleration at Anthropic in October 2026](Independent-Assessment-of-AI-R-D-Acceleration-at-Anthropic-in-October-2026--4d8d334a13b7d791.md)
 - [Interpreting a recent acceleration in pretraining loss](Interpreting-a-recent-acceleration-in-pretraining-loss--adeed8c7e5a9da3a.md)
 - [METR](METR--45370a5153534152.md)

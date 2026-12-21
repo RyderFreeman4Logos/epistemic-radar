@@ -1,5 +1,6 @@
 # docs.langchain.com
 
+- [Add custom tools to Managed Agents - Docs by LangChain](Add-custom-tools-to-Managed-Agents-Docs-by-LangChain--d5a50948068283aa.md)
 - [Add identity to Managed Agents - Docs by LangChain](Add-identity-to-Managed-Agents-Docs-by-LangChain--87d80e87e463a711.md)
 - [Add instructions to Managed Agents - Docs by LangChain](Add-instructions-to-Managed-Agents-Docs-by-LangChain--d86abe64a3b1788e.md)
 - [Add memory to Managed Agents - Docs by LangChain](Add-memory-to-Managed-Agents-Docs-by-LangChain--e82e6cab545f8dc7.md)
