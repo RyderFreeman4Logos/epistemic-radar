@@ -24,6 +24,7 @@
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
 - [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw · Hugging Face](Mia-AiLab-NemoChonk-Flash-422B-A24B-Preview-EXL3-1-75bpw-Hugging-Face--ce3f3756a2351772.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)
+- [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--64035e2fd892557f.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Nemotron-Labs-Cascade-3-30B-A3B EXL3-SC for TandemLLM - a 0xBakeer Collection](Nemotron-Labs-Cascade-3-30B-A3B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--e139256264d52803.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)

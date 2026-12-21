@@ -7,6 +7,7 @@
 - [ChatKit | OpenAI API](ChatKit-OpenAI-API--837ca799ba009251.md)
 - [Evaluation best practices | OpenAI API](Evaluation-best-practices-OpenAI-API--8f4f2487ed999b3a.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
+- [Keep the prefix unchanged | OpenAI API](Keep-the-prefix-unchanged-OpenAI-API--d053981e184026ac.md)
 - [MCP servers | OpenAI API](MCP-servers-OpenAI-API--8f086a24d994e466.md)
 - [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
