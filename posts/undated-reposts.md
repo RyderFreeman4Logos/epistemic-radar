@@ -320435,6 +320435,32 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg>)
 
+## [@BioAI_NeuralNet · 2026-12-20T17:17:17+00:00](<https://x.com/i/status/2134699672199385472>)
+
+<!-- radar-post {"author":{"handle":"BioAI_NeuralNet","id":"1652393234184667138","name":"@BioAI_Neuro"},"kind":"repost","links":["https://t.co/biN7M25tJH","https://www.cell.com/neuron/fulltext/S0896-6273(26)00892-5"],"media":[{"height":1412,"id":"2134699564296757248","type":"photo","url":"https://pbs.twimg.com/media/HZ_58ZAW4AAa1cv.jpg","width":1660}],"post_id":"2134699672199385472","post_url":"https://x.com/i/status/2134699672199385472","posted_at":"2026-12-20T17:17:17+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Digital brains in the AI era
+> https://t.co/biN7M25tJH
+>
+> The brain is generating more data than ever before. 🧠
+>
+> AI and machine learning are becoming essential to integrating massive, heterogeneous datasets from anatomy and physiology to behavior into digital brains, brain digital twins, and foundation models. The goal is to understand brain function, improve diagnosis and treatment, and prevent neurological disorders.
+>
+> But two challenges are critical: interoperability and verifiability.
+>
+> Can we build digital brains that are not only powerful, but also reliable and reproducible?
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/biN7M25tJH> · <https://www.cell.com/neuron/fulltext/S0896-6273(26)00892-5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_58ZAW4AAa1cv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_58ZAW4AAa1cv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_58ZAW4AAa1cv?format=jpg&amp;name=orig>)
+
 ## [@jmacftw · 2026-12-20T17:23:00+00:00](<https://x.com/i/status/2134701111458365471>)
 
 <!-- radar-post {"author":{"handle":"jmacftw","id":"1517269933624729601","name":"Jason McCartney"},"kind":"repost","links":["https://github.com/Enntity/sparkgov","https://github.com/Enntity/sparkgov.git","https://t.co/Mkr4s5Jb60","https://t.co/u1snn1ghtN"],"media":[{"height":756,"id":"2134701091782803456","type":"photo","url":"https://pbs.twimg.com/media/HZ_7VTVaQAAg710.jpg","width":1344}],"post_id":"2134701111458365471","post_url":"https://x.com/i/status/2134701111458365471","posted_at":"2026-12-20T17:23:00+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -322313,6 +322339,23 @@
 > 当政府处于生存模式时，很多底层逻辑就会改变。
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@pascalkwanten · 2026-12-21T07:13:38+00:00](<https://x.com/i/status/2134910149210882181>)
+
+<!-- radar-post {"author":{"handle":"pascalkwanten","id":"3339456483","name":"∇ₖPascal ∇ₚKw∀nt∃n (∛) (Πασκάλ)"},"kind":"repost","link_card":{"title":"Arithmetic Tensor Geometry and the Cost of Sharing Information","url":"https://arxiv.org/abs/2612.21913v1"},"links":["https://arxiv.org/abs/2612.21913v1","https://t.co/HshmOl03Fq"],"post_id":"2134910149210882181","post_url":"https://x.com/i/status/2134910149210882181","posted_at":"2026-12-21T07:13:38+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> Arithmetic Tensor Geometry and the Cost of Sharing Information&#32;
+> https://t.co/HshmOl03Fq
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Arithmetic Tensor Geometry and the Cost of Sharing Information**
+
+<!-- radar-text link_card.description -->
+> At the corners of a unit equilateral triangle, three people share information over pairwise wires. Sharing one bit among all three takes two bits of wire capacity. For long strings the cost per...
+
+**Links** · <https://arxiv.org/abs/2612.21913v1> · <https://t.co/HshmOl03Fq>
 
 ## [@rna4219 · 2026-12-21T07:38:17+00:00](<https://x.com/i/status/2134916351156527396>)
 
