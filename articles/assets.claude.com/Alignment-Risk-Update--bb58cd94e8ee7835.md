@@ -1,0 +1,11 @@
+# Alignment Risk Update:
+
+<https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf>
+
+摘要 · 网站简介或正文摘录
+
+> 5.2.2 Inhibiting evaluation-conditioned alignment during alignment evaluations​
+
+提及这篇文章的推文 · [2131186909070385614](https://x.com/i/status/2131186909070385614) · [2131260448183869502](https://x.com/i/status/2131260448183869502) · [2131362425396232203](https://x.com/i/status/2131362425396232203) · [2131404063082524744](https://x.com/i/status/2131404063082524744) · [2131804801318948941](https://x.com/i/status/2131804801318948941) · [2131865152928800817](https://x.com/i/status/2131865152928800817) · [2132107167616360511](https://x.com/i/status/2132107167616360511) · [2133704261825605926](https://x.com/i/status/2133704261825605926) · [2134647712062509167](https://x.com/i/status/2134647712062509167) · [2134712840514834625](https://x.com/i/status/2134712840514834625)
+
+归档文件 SHA-256 `d153173cfb4ad81b9e45d6ad333ec59ce79cbba886fc9d946bde8e623293bad1`

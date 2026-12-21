@@ -1,0 +1,6 @@
+# thezvi.substack.com
+
+- [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)
+- [Slack](Slack--e3fd4a0d5707b498.md)
+- [We Must Pace The Frontier](We-Must-Pace-The-Frontier--2f96dce95bdd5139.md)
+- [We Must Pace The Frontier](We-Must-Pace-The-Frontier--876396d4fe56a896.md)
