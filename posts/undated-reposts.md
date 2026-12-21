@@ -323176,6 +323176,17 @@
 
 **Links** · <https://t.co/TjhNFIi8VK> · <https://x.com/dgrobinson/status/2134041351062741154>
 
+## [@ASFleischman · 2026-12-21T18:12:39+00:00](<https://x.com/i/status/2135075994625032299>)
+
+<!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","post_id":"2135075994625032299","post_url":"https://x.com/i/status/2135075994625032299","posted_at":"2026-12-21T18:12:39+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> In fashion, food, accreditation, and in writing, makers of quality goods want easy ways to distinguish themselves from the knockoffs.
+>
+> The guy who's mad at Pangram is no different than the guy who doesn't want you looking too closely at the Rolax he's selling
+
+**Reposted by** @sentientist · repost time unknown
+
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
 <!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","links":["https://alignment.anthropic.com/training/interventions","https://t.co/rGCwbkUHAH"],"media":[{"height":1240,"id":"2135077912747667456","type":"photo","url":"https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg","width":1820}],"post_id":"2135082296827052402","post_url":"https://x.com/i/status/2135082296827052402","posted_at":"2026-12-21T18:37:42+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
