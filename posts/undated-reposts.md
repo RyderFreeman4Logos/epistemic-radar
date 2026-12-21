@@ -320450,6 +320450,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=orig>)
 
+## [@martin_casado · 2026-12-20T20:44:45+00:00](<https://x.com/i/status/2134751885097885744>)
+
+<!-- radar-post {"author":{"handle":"martin_casado","id":"16591288","name":"martin_casado"},"kind":"repost","links":["https://aleximas.substack.com/p/are-we-approaching-an-intelligence?utm_source=chatgpt.com","https://t.co/PZxAEJbvbb"],"post_id":"2134751885097885744","post_url":"https://x.com/i/status/2134751885097885744","posted_at":"2026-12-20T20:44:45+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> This blog is a good bear case for "RSI":
+>
+> tl;dr
+> - ideas are getting harder to find
+> - progress sped up due to increase in research effort
+> - the current pace requires 4x spend each year
+> - there is no strong sign yet of AI supplying its own research input.
+>
+> https://t.co/PZxAEJbvbb
+
+**Reposted by** @joshua_saxe · repost time unknown
+
+**Links** · <https://aleximas.substack.com/p/are-we-approaching-an-intelligence?utm_source=chatgpt.com> · <https://t.co/PZxAEJbvbb>
+
 ## [@yifanzhang_ · 2026-12-20T20:50:27+00:00](<https://x.com/i/status/2134753318853644450>)
 
 <!-- radar-post {"author":{"handle":"yifanzhang_","id":"1585517096120655872","name":"Yifan Zhang"},"kind":"repost","post_id":"2134753318853644450","post_url":"https://x.com/i/status/2134753318853644450","posted_at":"2026-12-20T20:50:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yifanzhang_","id":"1585517096120655872","name":"Yifan Zhang"},"kind":"original","post_id":"2131941490356256870","post_url":"https://x.com/i/status/2131941490356256870","posted_at":"2026-12-13T02:37:15+00:00"},"quotes":"https://x.com/i/status/2131941490356256870","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -321242,6 +321261,17 @@
 **Quote** · <https://x.com/i/status/2118299658355454117> · archived separately
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@ramez · 2026-12-21T03:39:31+00:00](<https://x.com/i/status/2134856261208514948>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2134856261208514948","post_url":"https://x.com/i/status/2134856261208514948","posted_at":"2026-12-21T03:39:31+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134647712062509167","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+
+<!-- radar-text text -->
+> The data show AI agents becoming better behaved over time. HuggingFace looks like a turning point. Zvi is saying, in essence, that evidence just isn't as important as prior and unfalsifiable philosophizing about the future of AI. This is not good epistemics.
+
+**Quote** · <https://x.com/i/status/2134647712062509167> · archived separately
+
+**Reposted by** @joshua_saxe · repost time unknown
 
 ## [@V_brigade_Eric · 2026-12-21T03:59:49+00:00](<https://x.com/i/status/2134861369891836236>)
 
