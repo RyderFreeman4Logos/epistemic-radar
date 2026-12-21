@@ -11,6 +11,7 @@
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
 - [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)
+- [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--c7238246190fce8b.md)
 - [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--3dd5d1a8d1ed097a.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)

@@ -2,6 +2,7 @@
 
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
+- [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)
 - [Introducing GPT‑6.3 Astra](Introducing-GPT-6-3-Astra--1a6b30badb691c99.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)

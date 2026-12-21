@@ -18,3 +18,4 @@
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
+- [​](article--0202d00ff5e3494e.md)

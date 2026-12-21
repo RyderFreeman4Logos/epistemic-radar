@@ -1,5 +1,6 @@
 # claude.com
 
+- [Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans](Auto-mode-is-now-the-default-in-Claude-Code-for-Pro-Max-Ultra-and-Team-plans--bf86c80d4ed8f877.md)
 - [Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans](Auto-mode-is-now-the-default-in-Claude-Code-for-Pro-Max-Ultra-and-Team-plans--c8eb0e8df1440fbe.md)
 - [Building agents: When to fold subagents into your main agent loop](Building-agents-When-to-fold-subagents-into-your-main-agent-loop--13225fd2d3574734.md)
 - [Building always-on agents: agentic AI architecture](Building-always-on-agents-agentic-AI-architecture--2fce942bef9f44eb.md)
