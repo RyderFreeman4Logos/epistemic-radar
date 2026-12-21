@@ -8,3 +8,4 @@
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
+- [zgcagi/ZGCM-Recurloop-Data · Datasets at Hugging Face](zgcagi-ZGCM-Recurloop-Data-Datasets-at-Hugging-Face--e534803c9ea19931.md)

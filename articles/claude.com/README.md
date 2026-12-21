@@ -2,5 +2,6 @@
 
 - [Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans](Auto-mode-is-now-the-default-in-Claude-Code-for-Pro-Max-Ultra-and-Team-plans--c8eb0e8df1440fbe.md)
 - [Building agents: When to fold subagents into your main agent loop](Building-agents-When-to-fold-subagents-into-your-main-agent-loop--13225fd2d3574734.md)
+- [Don't let infrastructure slow down your agent build](Don-t-let-infrastructure-slow-down-your-agent-build--253cb125cc36537c.md)
 - [How the Claude Code team uses Artifacts](How-the-Claude-Code-team-uses-Artifacts--a7700370014aade4.md)
 - [The AI-native SDLC playbook](The-AI-native-SDLC-playbook--95a2094aeeaf3ba5.md)

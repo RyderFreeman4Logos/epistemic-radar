@@ -1,5 +1,6 @@
 # metr.org
 
+- [A proposal for better informing the public about loss-of-control risks from frontier AI development](A-proposal-for-better-informing-the-public-about-loss-of-control-risks-from-frontier-AI-development--565f62a5409d94fe.md)
 - [Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](Brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-OpenAI-Hugging-Face-hacking-incide--8e38112b54f32b66.md)
 - [Careers at METR](Careers-at-METR--625249e31f24143f.md)
 - [Independent Assessment of AI R&amp;D Acceleration at Anthropic in October 2026](Independent-Assessment-of-AI-R-D-Acceleration-at-Anthropic-in-October-2026--4d8d334a13b7d791.md)
