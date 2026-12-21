@@ -317497,7 +317497,7 @@
 
 ## [@ViC305 · 2026-12-19T20:57:21+00:00](<https://x.com/i/status/2134392668226748698>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://t.co/M7S0oWe1OL"],"media":[{"duration":18,"format":"video/mp4","height":1280,"id":"2134392640842149888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134392640842149888/img/VqRNqVJe_uhd-95q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134392640842149888/vid/avc1/1024x1280/YxniGBeaYluZ81Sc.mp4","width":1024}],"post_id":"2134392668226748698","post_url":"https://x.com/i/status/2134392668226748698","posted_at":"2026-12-19T20:57:21+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://t.co/M7S0oWe1OL"],"media":[{"duration":18,"format":"video/mp4","height":1280,"id":"2134392640842149888","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134392640842149888/img/VqRNqVJe_uhd-95q.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134392640842149888/vid/avc1/1024x1280/YxniGBeaYluZ81Sc.mp4","width":1024}],"post_id":"2134392668226748698","post_url":"https://x.com/i/status/2134392668226748698","posted_at":"2026-12-19T20:57:21+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134061664639328312","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > We took NVIDIA’s 120 BILLION parameter Nemotron, hid answers in prompts up to a MILLION tokens long and made it find them on ONE DGX Spark.
@@ -317535,6 +317535,8 @@
 > And we're just getting started.
 >
 > https://t.co/M7S0oWe1OL
+
+**Reply to** · <https://x.com/i/status/2134061664639328312> · shown elsewhere
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
@@ -319890,7 +319892,7 @@
 
 ## [@Blackfrost_AI · 2026-12-20T16:47:01+00:00](<https://x.com/i/status/2134692055637237762>)
 
-<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","post_id":"2134692055637237762","post_url":"https://x.com/i/status/2134692055637237762","posted_at":"2026-12-20T16:47:01+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-20T14:28:34.000Z","id":"2134650857182396416","links":["https://github.com/Blackfrost-AI/Ablagent"],"modified_at":"2026-12-20T14:28:34.000Z","title":"Nobody Is Paying Attention to What Blackfrost  Dropped (Ablagent Deep Dive)"},"author":{"handle":"VesperaResearch","id":"2056204196504825856","name":"Vespera"},"kind":"original","links":["https://t.co/CZoOKsvjxo","https://x.com/i/article/2134650857182396416"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2134657215134871614","post_url":"https://x.com/i/status/2134657215134871614","posted_at":"2026-12-20T14:28:34+00:00"},"quotes":"https://x.com/i/status/2134657215134871614","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"Blackfrost_AI","id":"2026858943033782273","name":"Blackfrost_SI"},"kind":"repost","post_id":"2134692055637237762","post_url":"https://x.com/i/status/2134692055637237762","posted_at":"2026-12-20T16:47:01+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-12-20T14:28:34.000Z","id":"2134650857182396416","links":["https://github.com/Blackfrost-AI/Ablagent"],"modified_at":"2026-12-20T14:28:34.000Z","title":"Nobody Is Paying Attention to What Blackfrost  Dropped (Ablagent Deep Dive)"},"author":{"handle":"VesperaResearch","id":"2056204196504825856","name":"Vespera"},"kind":"original","links":["https://t.co/CZoOKsvjxo","https://x.com/i/article/2134650857182396416"],"post_id":"2134657215134871614","post_url":"https://x.com/i/status/2134657215134871614","posted_at":"2026-12-20T14:28:34+00:00"},"quotes":"https://x.com/i/status/2134657215134871614","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > Thank you for this great article and spreading the word.  i have a huge update coming in 48 hours so you wont have to wait any longer
