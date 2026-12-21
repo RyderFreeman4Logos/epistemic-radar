@@ -4,6 +4,7 @@
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)
 - [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)
+- [How we measure alignment](How-we-measure-alignment--4a5576f4779c996e.md)
 - [Introducing GPT‑6.3 Astra](Introducing-GPT-6-3-Astra--1a6b30badb691c99.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)

@@ -1,5 +1,6 @@
 # thezvi.substack.com
 
+- [AI #195: Opening Bell](AI-195-Opening-Bell--7a575b049417e226.md)
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--d6bc64c9fcd2f212.md)
 - [AI R&amp;D Is Accelerating Towards Potential RSI in 2027](AI-R-D-Is-Accelerating-Towards-Potential-RSI-in-2027--200100facb4700b7.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)

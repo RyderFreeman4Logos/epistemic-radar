@@ -3,6 +3,7 @@
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
+- [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](Conditional-Memory-via-Scalable-Lookup-A-New-Axis-of-Sparsity-for-Large-Language-Models--a08cdb16dc63ec78.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)

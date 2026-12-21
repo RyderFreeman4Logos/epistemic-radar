@@ -2,6 +2,7 @@
 
 - [180 Billion Parameters, No Refusals, One Desk](180-Billion-Parameters-No-Refusals-One-Desk--20b0aca59b850368.md)
 - [Apply to build here | LotusMake](Apply-to-build-here-LotusMake--c5d9fa0068dbe2dc.md)
+- [Five Open-Weight Models Walk Into a Stress Test: Throwing Out the Launch Charts](Five-Open-Weight-Models-Walk-Into-a-Stress-Test-Throwing-Out-the-Launch-Charts--a34a359a3aa10704.md)
 - [Jordan Newman](Jordan-Newman--9f786cca4ad4236c.md)
 - [LotusMake](LotusMake--420bae6b0adadd8d.md)
 - [angelX, an open-source coding agent](angelX-an-open-source-coding-agent--7e30278e170ca633.md)
