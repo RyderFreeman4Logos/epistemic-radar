@@ -6,3 +6,4 @@
 - [SpaceX Super Intelligence named a Leader in the IDC MarketScape for Agentic Coding and Software Engineering Technologies](SpaceX-Super-Intelligence-named-a-Leader-in-the-IDC-MarketScape-for-Agentic-Coding-and-Software-Engineering-Technologies--88da0f3a77daa00d.md)
 - [The Developer Habits Report: Fall 2026](The-Developer-Habits-Report-Fall-2026--62cfa20d929a233d.md)
 - [The Total Economic Impact™ Of Grok Build](The-Total-Economic-ImpactTM-Of-Grok-Build--999a3f645cb0516f.md)
+- [tinkabot · Bot Marketplace | Grok](tinkabot-Bot-Marketplace-Grok--08640b3fd6f5332f.md)
