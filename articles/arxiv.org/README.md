@@ -71,6 +71,7 @@
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
+- [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
 - [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)

@@ -1,5 +1,6 @@
 # www.orcarouter.ai
 
+- [AI Model Leaderboard — OrcaRouter](AI-Model-Leaderboard-OrcaRouter--e90c19b1c4d2c448.md)
 - [AI Models on OrcaRouter — 200+ LLMs Behind One API](AI-Models-on-OrcaRouter-200-LLMs-Behind-One-API--5fa572cdf1bc123e.md)
 - [AI Models on OrcaRouter — 200+ LLMs Behind One API](AI-Models-on-OrcaRouter-200-LLMs-Behind-One-API--0c3cefb0c548cbc6.md)
 - [ARTEX autonomous pentesting console, hosted | OrcaPod](ARTEX-autonomous-pentesting-console-hosted-OrcaPod--fdafbe48fcfead73.md)
