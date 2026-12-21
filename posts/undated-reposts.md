@@ -319637,6 +319637,23 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@tracewoodgrains · 2026-12-20T14:07:04+00:00](<https://x.com/i/status/2134651805456073025>)
+
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","links":["https://t.co/nDcteHhJ0J"],"media":[{"height":995,"id":"2134651800242606081","type":"photo","url":"https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF.jpg","width":1126}],"post_id":"2134651805456073025","post_url":"https://x.com/i/status/2134651805456073025","posted_at":"2026-12-20T14:07:04+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> r/mathematics responds to the BSD solution https://t.co/nDcteHhJ0J
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/nDcteHhJ0J>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_OgKCb0AEj4xF?format=jpg&amp;name=orig>)
+
 ## [@mattyglesias · 2026-12-20T14:20:36+00:00](<https://x.com/i/status/2134655207858651389>)
 
 <!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/jzPr7th4eY","https://t.co/t9nVDZ8QGA","https://www.slowboring.com/p/why-silicon-valley-hasnt-done-more"],"media":[{"height":2048,"id":"2134655203085279232","type":"photo","url":"https://pbs.twimg.com/media/HZ_RmOnWYAAH45n.jpg","width":1733}],"post_id":"2134655207858651389","post_url":"https://x.com/i/status/2134655207858651389","posted_at":"2026-12-20T14:20:36+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -320609,6 +320626,17 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@VL2102 · 2026-12-21T01:28:51+00:00](<https://x.com/i/status/2134823379492323328>)
+
+<!-- radar-post {"author":{"handle":"VL2102","id":"1359628943813455872","name":"Yaline"},"kind":"repost","post_id":"2134823379492323328","post_url":"https://x.com/i/status/2134823379492323328","posted_at":"2026-12-21T01:28:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134821501543350363","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> A pattern I notice is, this analysis seems completely cogent and correct, and Anthropic/EA ppl say stuff about model welfare that is far more episodic, like they're trying much less hard to reflect on all aspects of the situation and draw any strong conclusion that is warranted
+
+**Quote** · <https://x.com/i/status/2134821501543350363> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@60Minutes · 2026-12-21T01:31:54+00:00](<https://x.com/i/status/2134824147846828362>)
 
