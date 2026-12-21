@@ -13,6 +13,7 @@
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--08a2f7ca52ff1dde.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--1e97ac7ee8e9f30d.md)
+- [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)

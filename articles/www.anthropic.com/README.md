@@ -23,6 +23,7 @@
 - [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
+- [LLMs are making formal software verification feasible at a much larger scale](LLMs-are-making-formal-software-verification-feasible-at-a-much-larger-scale--f6a301346a05e615.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Natural Language Autoencoders](Natural-Language-Autoencoders--2bbe148f9157c849.md)
 - [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
