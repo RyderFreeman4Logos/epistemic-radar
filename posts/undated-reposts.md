@@ -322763,6 +322763,17 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@Ableezz · 2026-12-21T11:25:49+00:00](<https://x.com/i/status/2134973612088086696>)
+
+<!-- radar-post {"author":{"handle":"Ableezz","id":"1586440613817360385","name":"Abdullahi"},"kind":"repost","post_id":"2134973612088086696","post_url":"https://x.com/i/status/2134973612088086696","posted_at":"2026-12-21T11:25:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134579748194172972","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> @robbensinger alot of you doomers do not understand the core technologies, algorithms and concepts behind what makes up an LLM that's why we keep seeing dumb ppl like these, just flow with the hype, sci-fi made it scary so LLMs are definitely scary, please stop, go find something else to do
+
+**Reply to** · <https://x.com/i/status/2134579748194172972> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@gleech · 2026-12-21T11:54:28+00:00](<https://x.com/i/status/2134980822801490087>)
 
 <!-- radar-post {"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"repost","links":["https://nostalgebraist.net/herschel-schoen/","https://t.co/q9JAJUox99"],"post_id":"2134980822801490087","post_url":"https://x.com/i/status/2134980822801490087","posted_at":"2026-12-21T11:54:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"quote","links":["https://t.co/CeYdB6vPfh"],"media":[{"height":1533,"id":"2134980047043743744","type":"photo","url":"https://pbs.twimg.com/media/HaD5CoqW0AARB-p.jpg","width":1373},{"height":1538,"id":"2134980313507917824","type":"photo","url":"https://pbs.twimg.com/media/HaD5SJUXcAAKCVS.jpg","width":1383},{"height":1021,"id":"2134980808385409024","type":"photo","url":"https://pbs.twimg.com/media/HaD5u84WsAAgzEr.jpg","width":1370}],"post_id":"2134980818636296680","post_url":"https://x.com/i/status/2134980818636296680","posted_at":"2026-12-21T11:54:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yudhister","id":"1543810422888730625","name":"yudhister"},"kind":"quote","post_id":"2134809702823514543","post_url":"https://x.com/i/status/2134809702823514543","posted_at":"2026-12-21T00:34:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AtalantaArdenM","id":"1810367935279673345","name":"Atalanta"},"kind":"original","post_id":"2134737544709591487","post_url":"https://x.com/i/status/2134737544709591487","posted_at":"2026-12-20T19:47:46+00:00"},"quotes":"https://x.com/i/status/2134737544709591487"},"quotes":"https://x.com/i/status/2134809702823514543"},"reply_to":"https://x.com/i/status/2134980818636296680","repost_time":null,"reposted_by":[{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
@@ -323261,6 +323272,26 @@
 
 [Video](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)
 
+## [@neil_rathi · 2026-12-21T18:00:19+00:00](<https://x.com/i/status/2135072890714546569>)
+
+<!-- radar-post {"author":{"handle":"neil_rathi","id":"1403759668510351364","name":"Neil Rathi"},"kind":"repost","link_card":{"title":"Sharing our current approach to aligning Claude","url":"http://anthropic.com/research/aligning-claude"},"links":["http://anthropic.com/research/aligning-claude","https://t.co/v9pRAcrq82"],"post_id":"2135072890714546569","post_url":"https://x.com/i/status/2135072890714546569","posted_at":"2026-12-21T18:00:19+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> We’re sharing an overview of how we evaluate alignment at Anthropic. 🧵
+>
+> Along with our parallel post on interventions, this is to my knowledge the most detailed description any lab has published on frontier alignment training, and I’m super happy we’re making it public. I hope this will help us build shared industry best practices, and give external researchers and the public a clearer picture of how alignment works in practice.
+>
+> https://t.co/v9pRAcrq82
+
+**Reposted by** @mooncat_is · repost time unknown
+
+**Sharing our current approach to aligning Claude**
+
+<!-- radar-text link_card.description -->
+> We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.
+
+**Links** · <http://anthropic.com/research/aligning-claude> · <https://t.co/v9pRAcrq82>
+
 ## [@dgrobinson · 2026-12-21T18:11:06+00:00](<https://x.com/i/status/2135075604953264636>)
 
 <!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","links":["https://t.co/TjhNFIi8VK","https://x.com/dgrobinson/status/2134041351062741154"],"post_id":"2135075604953264636","post_url":"https://x.com/i/status/2135075604953264636","posted_at":"2026-12-21T18:11:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134041351062741154","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323339,6 +323370,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=orig>)
 
+## [@wangdan1989 · 2026-12-21T19:17:21+00:00](<https://x.com/i/status/2135092278695977261>)
+
+<!-- radar-post {"author":{"handle":"wangdan1989","id":"98864871","name":"王丹"},"kind":"repost","post_id":"2135092278695977261","post_url":"https://x.com/i/status/2135092278695977261","posted_at":"2026-12-21T19:17:21+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 中国议会公开选举
+>
+> 诚邀有志之士竞选议会议员！
+>
+> 民主需要参与，议会需要代表。
+>
+> 中国议会现面向全体合资格选民，公开征集议员竞选申请。
+>
+> 竞选议员，您将有机会：
+>
+> - 代表选民表达意见；
+> - 参与国家公共事务讨论；
+> - 参与法律、政策及制度建设；
+> - 监督公共权力，维护公民权益；
+> - 为中国民主与宪政建设贡献力量。
+>
+> 报名方式
+>
+> 请填写议员竞选申请表，并发送至中国议会选举委员会邮箱：
+>
+> 📧 ec@congresscenter.org
+>
+> 让选民拥有选择，让议会代表民意！
+>
+> 积极参与民主选举，共同建设更加美好的未来！
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@BenRashkovich · 2026-12-21T19:18:37+00:00](<https://x.com/i/status/2135092595135250533>)
 
 <!-- radar-post {"author":{"handle":"BenRashkovich","id":"1756727591569137664","name":"Ben Rashkovich"},"kind":"repost","links":["https://t.co/khInG1syrx"],"media":[{"height":517,"id":"2135092409016938496","type":"photo","url":"https://pbs.twimg.com/media/HaFfO9oWcAAL2S6.jpg","width":950}],"post_id":"2135092595135250533","post_url":"https://x.com/i/status/2135092595135250533","posted_at":"2026-12-21T19:18:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elicitorg","id":"1313666745631080449","name":"Elicit"},"kind":"original","media":[{"height":1608,"id":"2135069756999053312","type":"photo","url":"https://pbs.twimg.com/media/HaFKocSbsAAnEWV.jpg","width":2526}],"post_id":"2135069760295727114","post_url":"https://x.com/i/status/2135069760295727114","posted_at":"2026-12-21T17:47:53+00:00"},"quotes":"https://x.com/i/status/2135069760295727114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323377,9 +323441,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFKocSbsAAnEWV?format=jpg&amp;name=orig>)
 
+## [@KeiranJHarris · 2026-12-21T19:25:34+00:00](<https://x.com/i/status/2135094344403316759>)
+
+<!-- radar-post {"author":{"handle":"KeiranJHarris","id":"249846158","name":"Keiran Harris"},"kind":"repost","links":["https://t.co/3lGTv5TgSL"],"media":[{"duration":64.266,"format":"video/mp4","height":1080,"id":"2135089122704510976","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135089122704510976/img/icT7guIyE3Cr4IQj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135089122704510976/vid/avc1/1920x1080/0sKi60ciqV7JzIA7.mp4","width":1920}],"post_id":"2135094344403316759","post_url":"https://x.com/i/status/2135094344403316759","posted_at":"2026-12-21T19:25:34+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This might be our last basically normal Christmas. https://t.co/3lGTv5TgSL
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/3lGTv5TgSL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135089122704510976/img/icT7guIyE3Cr4IQj.jpg>)](<https://video.twimg.com/amplify_video/2135089122704510976/vid/avc1/1920x1080/0sKi60ciqV7JzIA7.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135089122704510976/vid/avc1/1920x1080/0sKi60ciqV7JzIA7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135089122704510976/img/icT7guIyE3Cr4IQj.jpg>)
+
 ## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
 
-<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/OcOKawSIRs"],"media":[{"height":1080,"id":"2135085480836227072","type":"photo","url":"https://pbs.twimg.com/media/HaFY7sJWYAAJCC6.png","width":1920}],"post_id":"2135097186740224220","post_url":"https://x.com/i/status/2135097186740224220","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097185549070631"},"reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations.
@@ -323422,7 +323503,7 @@
 >
 > Sonnet 5.6 provides substantially better results than Sonnet 5.5. For cost-sensitive use cases, setting effort to Low reduces costs while still producing stronger results than Sonnet 5.5. https://t.co/fdMQLUbpBi
 
-**Reply to** · <https://x.com/i/status/2135097186740224220>
+**Reply to** · <https://x.com/i/status/2135097186740224220> · shown elsewhere
 
 **Links** · <https://t.co/fdMQLUbpBi>
 
@@ -323440,22 +323521,27 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou?format=png&amp;name=orig>)
 
-##### [@claudeai · 2026-12-21T19:36:52+00:00](<https://x.com/i/status/2135097186740224220>) · Reply context for [@claudeai](<https://x.com/i/status/2135097188522901882>)
+## [@SemiAnalysis_ · 2026-12-21T19:40:05+00:00](<https://x.com/i/status/2135097998149394837>)
 
-<!-- radar-text reply_post.reply_post.reply_post.text -->
-> Opus 5.6 is a substantial improvement on Opus 5.5, particularly in vision and spatial awareness.
+<!-- radar-post {"author":{"handle":"SemiAnalysis_","id":"1745106082790318080","name":"SemiAnalysis"},"kind":"repost","links":["https://t.co/gGAdIcj8vm","https://x.com/claudeai/status/2135097185549070631"],"media":[{"height":1280,"id":"2135097995611852800","type":"photo","url":"https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg","width":1024}],"post_id":"2135097998149394837","post_url":"https://x.com/i/status/2135097998149394837","posted_at":"2026-12-21T19:40:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.
 >
-> Sonnet 5.6 also shows greatly improved intelligence compared to Sonnet 5.5, and is more dependable for high-volume work. https://t.co/OcOKawSIRs
+> Opus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵
+> https://t.co/gGAdIcj8vm
 
-**Reply to** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
 
-**Links** · <https://t.co/OcOKawSIRs>
+**Reposted by** @mooncat_is · repost time unknown
+
+**Links** · <https://t.co/gGAdIcj8vm> · <https://x.com/claudeai/status/2135097185549070631>
 
 **Media**
 
-[![Photo 1](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6.png>)
+[![Photo 1](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg>)
 
-[Original image](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6?format=png&amp;name=orig>)
+[Original image](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=orig>)
 
 ## [@saprmarks · 2026-12-21T19:47:01+00:00](<https://x.com/i/status/2135099743105872045>)
 
