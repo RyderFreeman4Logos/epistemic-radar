@@ -56,6 +56,7 @@
 - [orcarouter/Qwen4-35B-A3B-abliterated · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-Hugging-Face--5d51d01ed1ca1bdc.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-MLX · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-MLX-Hugging-Face--4ad934ec2f09726c.md)
+- [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-4.35bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-4-35bpw-Hugging-Face--a56d4d7a354b0336.md)
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)

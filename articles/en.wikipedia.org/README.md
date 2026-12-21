@@ -3,6 +3,7 @@
 - [2014 Sony Pictures hack - Wikipedia](2014-Sony-Pictures-hack-Wikipedia--802f3432a2de9eef.md)
 - [Aero L-39 Albatros - Wikipedia](Aero-L-39-Albatros-Wikipedia--77d7b52360abdf2c.md)
 - [AlphaFold - Wikipedia](AlphaFold-Wikipedia--099acf8204ef3529.md)
+- [Emergence - Wikipedia](Emergence-Wikipedia--3096cf7722f1af2d.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
 - [Leeroy Jenkins - Wikipedia](Leeroy-Jenkins-Wikipedia--89521682aea21d58.md)
 - [Maniac (miniseries) - Wikipedia](Maniac-miniseries-Wikipedia--5719314bb1016ecc.md)

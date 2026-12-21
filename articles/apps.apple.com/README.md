@@ -1,5 +1,6 @@
 # apps.apple.com
 
+- [Hayabuild: Fast Cloud Builds App - App Store](Hayabuild-Fast-Cloud-Builds-App-App-Store--1dcfbbbaee75955f.md)
 - [Kumomado: Agent Cloud Browser App - App Store](Kumomado-Agent-Cloud-Browser-App-App-Store--4a5f9402673aaf9e.md)
 - [Shipkey: API Keys for Agents App - App Store](Shipkey-API-Keys-for-Agents-App-App-Store--838f2da0f250599d.md)
 - [Shipkey: API Keys for Agents App - App Store](Shipkey-API-Keys-for-Agents-App-App-Store--e72451d9ed760d12.md)
