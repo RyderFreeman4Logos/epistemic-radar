@@ -4,6 +4,7 @@
 - [Chitral Verma · Contributor No. 0071 | Apache OpenDAL™](Chitral-Verma-Contributor-No-0071-Apache-OpenDALTM--85e8cdf8487691b4.md)
 - [Chojan Shang · Contributor No. 0002 | Apache OpenDAL™](Chojan-Shang-Contributor-No-0002-Apache-OpenDALTM--cc44560d22cc8171.md)
 - [Contributors | Apache OpenDAL™](Contributors-Apache-OpenDALTM--4b3cfefdacba033b.md)
+- [Hanchin Hsieh · Contributor No. 0294 | Apache OpenDAL™](Hanchin-Hsieh-Contributor-No-0294-Apache-OpenDALTM--54876e6df23a1009.md)
 - [Jo · Contributor No. 0117 | Apache OpenDAL™](Jo-Contributor-No-0117-Apache-OpenDALTM--613eea30d5366c92.md)
 - [LAN- · Contributor No. 0175 | Apache OpenDAL™](LAN-Contributor-No-0175-Apache-OpenDALTM--873b2135b133dac6.md)
 - [Liu Yuhui · Contributor No. 0397 | Apache OpenDAL™](Liu-Yuhui-Contributor-No-0397-Apache-OpenDALTM--4306fa13e3686993.md)

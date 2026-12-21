@@ -75,6 +75,7 @@
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)
+- [unsloth/DeepSeek-V4.1-Flash-1214-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1214-GGUF-Hugging-Face--9514504dc2ba3d99.md)
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)
 - [unsloth/Qwen4-35B-A3B-GGUF · Hugging Face](unsloth-Qwen4-35B-A3B-GGUF-Hugging-Face--1ceec18528e49475.md)
 - [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-2.27bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-2-27bpw-Hugging-Face--7ce0689d8b05b3d1.md)
