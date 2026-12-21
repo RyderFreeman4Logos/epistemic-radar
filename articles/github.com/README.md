@@ -19,6 +19,7 @@
 - [GitHub - Tencent/LoopForge: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human appro](GitHub-Tencent-LoopForge-Self-hosted-workflows-for-coding-agent-delivery-Orchestrate-CodeBuddy-Codex-and-Claude-Code-wit--438083b2e386d259.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
+- [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
