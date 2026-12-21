@@ -7,6 +7,7 @@
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI and Hugging Face partner to address security incident during model evaluation](OpenAI-and-Hugging-Face-partner-to-address-security-incident-during-model-evaluation--defb5561f78861b8.md)
+- [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
 - [People must remain in control of the future](People-must-remain-in-control-of-the-future--f0ce5b4c1fa8f945.md)
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
