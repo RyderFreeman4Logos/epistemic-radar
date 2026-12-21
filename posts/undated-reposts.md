@@ -320250,27 +320250,6 @@
 
 **Reposted by** @deanwball · repost time unknown
 
-## [@hilbertspaess · 2026-12-20T23:35:12+00:00](<https://x.com/i/status/2134794778214879297>)
-
-<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","links":["https://t.co/dIhmXd8ZLY"],"media":[{"height":1003,"id":"2134794570953338880","type":"photo","url":"https://pbs.twimg.com/media/HaBQWgYbMAAPPcg.jpg","width":1170}],"post_id":"2134794778214879297","post_url":"https://x.com/i/status/2134794778214879297","posted_at":"2026-12-20T23:35:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
-
-<!-- radar-text text -->
-> It should be provably impossible for your agents to autonomously **train a successor** without your knowledge.
->
-> Like we just can’t afford for this to happen with next year’s models. https://t.co/dIhmXd8ZLY
-
-**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
-
-**Reposted by** @wuzhige4pixel · repost time unknown
-
-**Links** · <https://t.co/dIhmXd8ZLY>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg?format=jpg&amp;name=orig>)
-
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
