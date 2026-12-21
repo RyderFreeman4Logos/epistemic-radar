@@ -47,6 +47,7 @@
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
+- [The silent consensus](The-silent-consensus--184d931227f2504d.md)
 - [The silent consensus](The-silent-consensus--9adace783a79978c.md)
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)
 - [Unexpected goal drift during use of an internal model outside its approved safety case](Unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case--13bf1cf846f5b04c.md)

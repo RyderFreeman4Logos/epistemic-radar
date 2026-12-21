@@ -49,6 +49,7 @@
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--9672368b3651f21c.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)
+- [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--4e59af7902ad2607.md)
 - [The Most Forbidden Technique](The-Most-Forbidden-Technique--358750cd554a68c0.md)
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--dfd0c4a9ff48988a.md)

@@ -31,6 +31,7 @@
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
+- [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
 - [GitHub - kindlingai/realmark: Reasoning Independent Pseudo Agentic Load benchmark](GitHub-kindlingai-realmark-Reasoning-Independent-Pseudo-Agentic-Load-benchmark--0d66b26c696ccce1.md)
 - [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)

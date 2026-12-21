@@ -9,6 +9,7 @@
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
 - [Keep the prefix unchanged | OpenAI API](Keep-the-prefix-unchanged-OpenAI-API--d053981e184026ac.md)
 - [MCP servers | OpenAI API](MCP-servers-OpenAI-API--8f086a24d994e466.md)
+- [OpenAI Developers plugin](OpenAI-Developers-plugin--b633eb15d9a505b7.md)
 - [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
 - [Programmatic Tool Calling | OpenAI API](Programmatic-Tool-Calling-OpenAI-API--c21acdb9bc98b95b.md)

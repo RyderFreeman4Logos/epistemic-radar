@@ -2,6 +2,7 @@
 
 - [Donate - Machine Intelligence Research Institute](Donate-Machine-Intelligence-Research-Institute--899fc9f609ce3575.md)
 - [MIRI’s Proposed International Agreement to Prevent the](MIRI-s-Proposed-International-Agreement-to-Prevent-the--d7f606a38baf4a41.md)
+- [MIRI’s Proposed International Agreement to Prevent the](MIRI-s-Proposed-International-Agreement-to-Prevent-the--fffe6b6eca724154.md)
 - [Promising Signals on AI Governance from China - Machine Intelligence Research Institute](Promising-Signals-on-AI-Governance-from-China-Machine-Intelligence-Research-Institute--fb86d646fd47c5c0.md)
 - [The Problem - Machine Intelligence Research Institute](The-Problem-Machine-Intelligence-Research-Institute--1b20b0bef4adc391.md)
 - [The Problem - Machine Intelligence Research Institute](The-Problem-Machine-Intelligence-Research-Institute--141e4a7e4c9dad6c.md)

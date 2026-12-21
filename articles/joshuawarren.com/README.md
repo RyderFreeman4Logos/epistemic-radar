@@ -1,5 +1,6 @@
 # joshuawarren.com
 
+- [Day-0 Qwen4-35B-A3B benchmarks across seven machines: Metal, CUDA, 100GbE RoCEv2, Vulkan, and three eGPUs — Joshua Warren](Day-0-Qwen4-35B-A3B-benchmarks-across-seven-machines-Metal-CUDA-100GbE-RoCEv2-Vulkan-and-three-eGPUs-Joshua-Warren--8ab868cf2b7f0664.md)
 - [Inside NeuralSplice 1.0: LSP1 Shared Memory, OECP-1, CPU Reflex, ANE Conductor, xkv-bridge, and Lean 4 Proofs — Joshua Warren](Inside-NeuralSplice-1-0-LSP1-Shared-Memory-OECP-1-CPU-Reflex-ANE-Conductor-xkv-bridge-and-Lean-4-Proofs-Joshua-Warren--d1bdb1d12595d849.md)
 - [NeuralSplice 1.0: An AI Inside an AI for Every Local Engine and Chip — Joshua Warren](NeuralSplice-1-0-An-AI-Inside-an-AI-for-Every-Local-Engine-and-Chip-Joshua-Warren--046c8b336fe1f937.md)
 - [SelfForge-35B: an open AI that optimizes GPU kernels and trains itself — Joshua Warren](SelfForge-35B-an-open-AI-that-optimizes-GPU-kernels-and-trains-itself-Joshua-Warren--6ff0b33bbe9b8a88.md)
