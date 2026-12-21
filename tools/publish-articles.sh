@@ -36,6 +36,7 @@ scratch=$(mktemp -d "$state/articles.XXXXXXXX")
 trap 'rm -rf -- "$scratch"' EXIT
 trap 'echo "article task failed at script line $LINENO"' ERR
 cd "$root"
+export TMPDIR="$scratch"
 "$python" -B -m tools.capture_articles --snapshot "$start" --checkout "$checkout" --database "$db" \
   --archive "$drafts/radar-articles" --output "$scratch/articles"
 
@@ -69,7 +70,7 @@ fi
 test -s "$scratch/articles/README.md"
 cd "$checkout"
 exec 9>>"$state/publish.lock"
-flock -w 120 9 || exit 0
+flock -w 840 9 || { echo "Timeline publisher busy. Retry next cycle."; exit 0; }
 base=$(snapshot)
 git diff --quiet "$start" "$base" -- articles
 if ! git diff --quiet "$start" "$base" -- posts; then

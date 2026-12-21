@@ -6,7 +6,7 @@ Type=oneshot
 WorkingDirectory=%h/rd/epistemic-radar
 ExecStart=%h/rd/epistemic-radar/tools/publish-articles.sh
 Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
-TimeoutStartSec=8min
+TimeoutStartSec=20min
 MemoryMax=1G
 NoNewPrivileges=true
 Nice=10

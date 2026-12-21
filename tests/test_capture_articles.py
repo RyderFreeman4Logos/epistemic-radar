@@ -101,3 +101,20 @@ class WorkerTests(unittest.TestCase):
         download.side_effect = lambda url, reserve: (url, "text/plain", (title + "\n" + TEXT).encode())
         self.assertEqual(worker.capture(self.db, self.archive), {"saved": 1, "archive-conflict": 1})
         self.assertEqual(path.read_text(), "historical")
+
+    @unittest.skipUnless(find_spec("urllib3") and find_spec("lxml"), "article environment required")
+    @patch("tools.capture_articles.signal")
+    @patch("tools.capture_articles.time.time", return_value=200)
+    @patch("tools.capture_articles.download")
+    def test_redirect_cannot_lock_out_resolver(self, download, now, signals):
+        def unavailable(url, reserve):
+            reserve("fixture.synthetic")
+            reserve("second.synthetic")
+            raise worker.Refused("http-429", 10**17)
+
+        download.side_effect = unavailable
+        worker.capture(self.db, self.archive)
+        cooldown = dict(self.db.execute("SELECT host,until FROM cooldown"))
+        self.assertEqual(cooldown["fixture.synthetic"], 260)
+        self.assertEqual(cooldown["second.synthetic"], 200 + 7 * 86400)
+        self.assertEqual(worker.schedule(self.db, 200 + 7 * 86400), [(URL, 1)])
