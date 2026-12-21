@@ -2,6 +2,7 @@
 
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
+- [GitHub - 0hq/superpro: superpro mode](GitHub-0hq-superpro-superpro-mode--ed23d406587f4922.md)
 - [GitHub - 0xBakeer/llm-demos: Interactive zero-dependency HTML and WebGL2 demos built by local and cloud language models, with prompts and measured run](GitHub-0xBakeer-llm-demos-Interactive-zero-dependency-HTML-and-WebGL2-demos-built-by-local-and-cloud-language-models-wit--16d0335db284df49.md)
 - [GitHub - Blackfrost-AI/Ablagent: Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/refusal-direction](GitHub-Blackfrost-AI-Ablagent-Evidence-first-architecture-aware-DWM-research-runtime-and-DWMIP-protocol-extending-ablite--5d66d83efce80ec1.md)
 - [GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2)](GitHub-Blackwellboy-qwen4-be-spark-Qwen4-35B-Blackwell-Edition-on-one-DGX-Spark-Basalt-DFlash2--b7c4bf822dcea35b.md)
