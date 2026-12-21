@@ -21,6 +21,7 @@
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Natural Language Autoencoders](Natural-Language-Autoencoders--2bbe148f9157c849.md)
+- [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)

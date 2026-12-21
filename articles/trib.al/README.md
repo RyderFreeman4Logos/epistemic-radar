@@ -1,3 +1,4 @@
 # trib.al
 
+- [All the details on Robert Downey Jr.’s ‘Doomsday’ watch, worth half a million dollars](All-the-details-on-Robert-Downey-Jr-s-Doomsday-watch-worth-half-a-million-dollars--935f6693cd192441.md)
 - [America needs AI competition, not Anthropic’s AI cartel](America-needs-AI-competition-not-Anthropic-s-AI-cartel--d0de2cf66cc8d4d9.md)

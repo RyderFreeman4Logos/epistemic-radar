@@ -25,6 +25,7 @@
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
 - [Possible unverbalized collusion in confession monitors](Possible-unverbalized-collusion-in-confession-monitors--246ca2ae19fef0df.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
+- [Priorities and principles for effective third party assessments](Priorities-and-principles-for-effective-third-party-assessments--75bd4cfd04f13714.md)
 - [Research Program Manager, Frontier Assurance](Research-Program-Manager-Frontier-Assurance--6f7b3a849f3bc4fa.md)
 - [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)

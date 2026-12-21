@@ -1,6 +1,7 @@
 # metr.org
 
 - [A proposal for better informing the public about loss-of-control risks from frontier AI development](A-proposal-for-better-informing-the-public-about-loss-of-control-risks-from-frontier-AI-development--565f62a5409d94fe.md)
+- [About METR](About-METR--9ece1a3a9a30d8c1.md)
 - [Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](Brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-OpenAI-Hugging-Face-hacking-incide--8e38112b54f32b66.md)
 - [Careers at METR](Careers-at-METR--625249e31f24143f.md)
 - [How an assessor could investigate control and monitoring of internal AI agents](How-an-assessor-could-investigate-control-and-monitoring-of-internal-AI-agents--8728b994e5c14cca.md)

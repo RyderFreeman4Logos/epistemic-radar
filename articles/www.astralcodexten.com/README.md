@@ -1,3 +1,4 @@
 # www.astralcodexten.com
 
 - [Against Against Handover](Against-Against-Handover--f94b01ac680b34f9.md)
+- [Testing The Multiple Stage Fallacy](Testing-The-Multiple-Stage-Fallacy--a3a84fd180b1b273.md)

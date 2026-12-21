@@ -21,6 +21,7 @@
 - [Brand New AI Solves a Millennium Prize](Brand-New-AI-Solves-a-Millennium-Prize--36a70fba822746bb.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump](Jensen-Huang-Reinstated-As-Nvidia-CEO-at-Behest-of-President-Trump--f243c5e6ef9594ca.md)
+- [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--9a336fbe91f992b9.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
 - [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)

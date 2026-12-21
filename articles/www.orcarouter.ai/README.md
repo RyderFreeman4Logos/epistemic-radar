@@ -7,6 +7,7 @@
 - [DeepSeek V4.1 Flash 1214 (Free) API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Free-API-Pricing-Benchmarks-OrcaRouter--3f3a4034124dbf1b.md)
 - [DeepSeek V4.1 Flash 1214 Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--1efb0c1ff6ea610b.md)
 - [Eval Studio: compare models and agents on real benchmarks](Eval-Studio-compare-models-and-agents-on-real-benchmarks--3aa8385897b781b2.md)
+- [Free AI API Credits &amp; Free AI Models — OrcaRouter Offers](Free-AI-API-Credits-Free-AI-Models-OrcaRouter-Offers--a8dd72afe4e7cfc8.md)
 - [GLM 5.4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-Economy-API-Pricing-Benchmarks-OrcaRouter--740500dbd63557a7.md)
 - [GPT-6.3 Astra API — Pricing &amp; Benchmarks · OrcaRouter](GPT-6-3-Astra-API-Pricing-Benchmarks-OrcaRouter--f20f01c282ff0c65.md)
 - [Inkling 2 Mini Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Inkling-2-Mini-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--e37cd1daee8f6b06.md)
