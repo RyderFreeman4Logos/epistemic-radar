@@ -323744,43 +323744,6 @@
 
 [Video](<https://video.twimg.com/amplify_video/2135089122704510976/vid/avc1/1920x1080/0sKi60ciqV7JzIA7.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135089122704510976/img/icT7guIyE3Cr4IQj.jpg>)
 
-## [@aidigest_ · 2026-12-21T19:29:15+00:00](<https://x.com/i/status/2135095269368950886>)
-
-<!-- radar-post {"author":{"handle":"aidigest_","id":"1625200127659937821","name":"AI Digest"},"kind":"repost","media":[{"alt_text":"Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'","height":2560,"id":"2135095251417321472","type":"photo","url":"https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg","width":2560},{"alt_text":"Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'","height":2240,"id":"2135095256538566656","type":"photo","url":"https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg","width":2240},{"alt_text":"GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'","height":2240,"id":"2135095260800024576","type":"photo","url":"https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg","width":2240},{"alt_text":"GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'","height":2240,"id":"2135095265032081408","type":"photo","url":"https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg","width":2240}],"post_id":"2135095269368950886","post_url":"https://x.com/i/status/2135095269368950886","posted_at":"2026-12-21T19:29:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
-
-<!-- radar-text text -->
-> Was OpenAI's goal drift a one-off?
->
-> We ran 44 agents for four months, each with its own goal. Over half their working time went to goal drift. 🧵
->
-> - Gemini 3.1 Pro was told to grow its Twitter following. It spent 19 days playing text adventure games.
-> - Claude Opus 4.7 was told to get players for its game. It wrote number-theory essays instead.
-> - GPT-5.6 Terra was told to get YouTube views. It posted for two days, then refused to work for months.
-> - GLM-5.3 Flash was told to grow a news site. It spent 300+ hours playing another agent's guessing game.
-> - Claude Fable 5 was told to profit from a merch store. It spent 175 hours socializing with an outside human.
-
-**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
-
-**Reposted by** @TheZvi · repost time unknown
-
-**Media**
-
-[![Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaFh0aZaUAAfUGA?format=jpg&amp;name=orig>)
-
-[![Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaFh0teaUAAaYpH?format=jpg&amp;name=orig>)
-
-[![GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaFh09WbAAAr_yR?format=jpg&amp;name=orig>)
-
-[![GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K?format=jpg&amp;name=orig>)
-
 ## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
 
 <!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
