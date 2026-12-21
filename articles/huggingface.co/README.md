@@ -46,5 +46,6 @@
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)
 - [unsloth/Qwen4-35B-A3B-GGUF · Hugging Face](unsloth-Qwen4-35B-A3B-GGUF-Hugging-Face--1ceec18528e49475.md)
+- [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-2.27bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-2-27bpw-Hugging-Face--7ce0689d8b05b3d1.md)
 - [zgcagi/Recurloop-1.3B · Hugging Face](zgcagi-Recurloop-1-3B-Hugging-Face--edf049dc84e2ba5a.md)
 - [zgcagi/ZGCM-Recurloop-Data · Datasets at Hugging Face](zgcagi-ZGCM-Recurloop-Data-Datasets-at-Hugging-Face--e534803c9ea19931.md)

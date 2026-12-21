@@ -48,3 +48,4 @@
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
+- [suyuan-skill/claude-cleanup/SKILL.md at main · suyuan2022/suyuan-skill](suyuan-skill-claude-cleanup-SKILL-md-at-main-suyuan2022-suyuan-skill--59ad68e95a782acd.md)

@@ -4,3 +4,4 @@
 - [Freeze the Frontier/Rally to Ban RSI · Luma](Freeze-the-Frontier-Rally-to-Ban-RSI-Luma--140b4c245c6a50fb.md)
 - [Insuring Frontier AI: Congressional Staff Lunch Briefing · Luma](Insuring-Frontier-AI-Congressional-Staff-Lunch-Briefing-Luma--f4cf135c2b374779.md)
 - [Shanghai Local AI Meetup · Luma](Shanghai-Local-AI-Meetup-Luma--47bacc9daaac1b3d.md)
+- [公共安全、自我保护与韧性教育｜南湾线下小型圆桌讨论会 · Luma](公共安全-自我保护与韧性教育-南湾线下小型圆桌讨论会-Luma--1892da363b94a4a9.md)
