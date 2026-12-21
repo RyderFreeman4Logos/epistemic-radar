@@ -1,5 +1,7 @@
 # arxiv.org
 
+- [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
+- [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)
 - [Monitoring Monitorability](Monitoring-Monitorability--4281ab6391b92fb2.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)

@@ -1,0 +1,3 @@
+# gist.github.com
+
+- [Watch Your Norms (EMNLP 2026, Eq. 4 token_alpha) — Training-Free, CUDA-Graph-Safe SGLang MoE TopK Hook + Qwen4-35B-A3B-NVFP4 Blackwell Benchmarks](Watch-Your-Norms-EMNLP-2026-Eq-4-token-alpha-Training-Free-CUDA-Graph-Safe-SGLang-MoE-TopK-Hook-Qwen4-35B-A3B-NVFP4-Blac--4d3921fa69c2a08f.md)
