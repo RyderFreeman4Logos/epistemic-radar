@@ -12,6 +12,7 @@
 - [How Block orchestrates Claude Fable across thousands of pull requests](How-Block-orchestrates-Claude-Fable-across-thousands-of-pull-requests--eab494be28572104.md)
 - [How the Claude Code team uses Artifacts](How-the-Claude-Code-team-uses-Artifacts--a7700370014aade4.md)
 - [MCP servers can now ship skills, run tasks, and more with Claude](MCP-servers-can-now-ship-skills-run-tasks-and-more-with-Claude--8befc30ac765ba8a.md)
+- [Plans &amp; pricing | Claude by Anthropic](Plans-pricing-Claude-by-Anthropic--c95df12225846423.md)
 - [Projects redesigned: from folder to conversation](Projects-redesigned-from-folder-to-conversation--60e5719ddad5001d.md)
 - [Run Claude on premises via AWS AI Factories](Run-Claude-on-premises-via-AWS-AI-Factories--ec5f5e52f3dab25a.md)
 - [Seven security projects for defenders to start now](Seven-security-projects-for-defenders-to-start-now--a2f9643b686c8984.md)

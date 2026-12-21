@@ -37,6 +37,7 @@
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--325e7dad5589771d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)
+- [LoopTitan](LoopTitan--b0fa2ab805b61795.md)
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](Looping-Beyond-Twice-A-Scalable-Recipe-for-Looped-Mixture-of-Experts--aa466e66c91c2ed7.md)
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
 - [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](Megatron-LM-Training-Multi-Billion-Parameter-Language-Models-Using-Model-Parallelism--09b3a2927fbd8693.md)

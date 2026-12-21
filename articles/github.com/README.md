@@ -2,6 +2,7 @@
 
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
+- [Fully post-quantum Monero · Issue #167 · monero-project/research-lab](Fully-post-quantum-Monero-Issue-167-monero-project-research-lab--47dca09fed333d79.md)
 - [GitHub - 0hq/superpro: superpro mode](GitHub-0hq-superpro-superpro-mode--ed23d406587f4922.md)
 - [GitHub - 0xBakeer/llm-demos: Interactive zero-dependency HTML and WebGL2 demos built by local and cloud language models, with prompts and measured run](GitHub-0xBakeer-llm-demos-Interactive-zero-dependency-HTML-and-WebGL2-demos-built-by-local-and-cloud-language-models-wit--16d0335db284df49.md)
 - [GitHub - 0xfe-project/eta: Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.](GitHub-0xfe-project-eta-Eta-is-a-self-contained-0-vendor-multi-agent-all-in-one-endomorphic-agent-loop-runtime-harness-a--dd14f899a532ca16.md)
