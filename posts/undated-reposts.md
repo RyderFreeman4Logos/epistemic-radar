@@ -36849,6 +36849,21 @@
 <!-- radar-text reply_post.text -->
 > 一个暴论：大部分程序员是没有生活的。所以也不会好的产品想法。
 
+## [@robbensinger · 2025-09-20T14:10:21+00:00](<https://x.com/i/status/1969403761593631190>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"1969403761593631190","post_url":"https://x.com/i/status/1969403761593631190","posted_at":"2025-09-20T14:10:21+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Ah, gotcha. It's not very predictable. The problem isn't that we know exactly what goal an ASI would have, and it's a malicious one. The problem is that most goals that are indifferent to humans, if you go hard enough on them, result in outcomes as bad as extinction.
+>
+> E.g., an AI that just wants to maximize the number of digits of pi it calculates would have an incentive to gather as many resources as possible, so it can construct and power more computers to calculate more digits. This is bad for us, because we're made of resources and we depend on resource flows to survive.
+>
+> An AI like that would also want to make sure it continues existing, because if it's destroyed then it's very likely that fewer digits of pi will get calculated. This is bad for us, because humans are a potential threat, especially insofar as we could build a second ASI to rival the first.
+>
+> Nothing in this example depends on the fact that it's pi in particular, or a digital goal vs. a physical one, or a single simple goal vs. a hundred complicated goals, or a static goal vs. a changing goal. Most goals in general, in a driven superintelligence, go very badly for us.
+
+**Reposted by** @robbensinger · repost time unknown
+
 ## [@Nowhere__Tokyo · 2025-09-21T02:00:55+00:00](<https://x.com/i/status/1969582582317924811>)
 
 <!-- radar-post {"author":{"handle":"Nowhere__Tokyo","id":"1912308175505879042","name":"飛地·東京 書店"},"kind":"repost","post_id":"1969582582317924811","post_url":"https://x.com/i/status/1969582582317924811","posted_at":"2025-09-21T02:00:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"},"kind":"original","links":["http://play.google.com/books","http://www.elsewherebooks.org.au","https://jidaibooks.com","https://t.co/ImY7Gy3pCZ","https://t.co/Y29xc4S6Ch）操作绕过支付绑定","https://t.co/uHIAY8EYQ6"],"media":[{"height":1200,"id":"1967567599329497088","type":"photo","url":"https://pbs.twimg.com/media/G040TpWaUAAFPqn.jpg","width":800},{"height":1200,"id":"1967567599333728256","type":"photo","url":"https://pbs.twimg.com/media/G040TpXa4AADRNQ.jpg","width":900},{"height":1200,"id":"1967567599547678720","type":"photo","url":"https://pbs.twimg.com/media/G040TqKbgAAUapa.jpg","width":1200}],"post_id":"1967567618367459429","post_url":"https://x.com/i/status/1967567618367459429","posted_at":"2025-09-15T12:34:10+00:00"},"quotes":"https://x.com/i/status/1967567618367459429","repost_time":null,"reposted_by":[{"handle":"wlixiong","id":"99499640","name":"Lixiong Wang 王力雄"}]} -->
@@ -321272,14 +321287,14 @@
 
 ## [@MaskedTorah · 2026-12-21T00:27:28+00:00](<https://x.com/i/status/2134807930813993173>)
 
-<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2134807930813993173","post_url":"https://x.com/i/status/2134807930813993173","posted_at":"2026-12-21T00:27:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2134807930813993173","post_url":"https://x.com/i/status/2134807930813993173","posted_at":"2026-12-21T00:27:28+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Incredibly impressed at the disclosure timeline: this happened on Thursday, was identified yesterday, and written up and published today! Posting early high-level summaries quickly in advance of more detailed investigations is great imo, hoping Ant will get better at this.
 
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
-**Reposted by** @allTheYud, @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @allTheYud, @_NathanCalvin · repost time unknown
 
 ## [@Kenntnis22 · 2026-12-21T00:35:00+00:00](<https://x.com/i/status/2134809826949517617>)
 
@@ -322341,6 +322356,26 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)
 
+## [@bayeslord · 2026-12-21T05:57:27+00:00](<https://x.com/i/status/2134890973989589141>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-21T05:57:27.000Z","id":"2134884958099349504","modified_at":"2026-12-21T13:56:16.000Z","title":"Are we literally cooked?"},"author":{"handle":"bayeslord","id":"1084942466376257537","name":"bayes"},"kind":"repost","links":["https://t.co/gS9F4ZEuQC","https://x.com/i/article/2134884958099349504"],"post_id":"2134890973989589141","post_url":"https://x.com/i/status/2134890973989589141","posted_at":"2026-12-21T05:57:27+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/gS9F4ZEuQC
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/gS9F4ZEuQC> · <https://x.com/i/article/2134884958099349504>
+
+**Article** · Are we literally cooked?
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> Many people say that non-doomers make bad arguments. By now I've heard this claim about a billion times. Is it true?
+> &#32;
+> One typical response to the post's claim from non-doomers is, "The burden of
+
 ## [@sjgadler · 2026-12-21T05:58:52+00:00](<https://x.com/i/status/2134891331160101308>)
 
 <!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","media":[{"height":816,"id":"2134887815813160960","type":"photo","url":"https://pbs.twimg.com/media/HaClKEjaYAAkZGA.jpg","width":1682}],"post_id":"2134891331160101308","post_url":"https://x.com/i/status/2134891331160101308","posted_at":"2026-12-21T05:58:52+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -322695,6 +322730,26 @@
 
 **Links** · <https://nostalgebraist.net/herschel-schoen/> · <https://t.co/q9JAJUox99>
 
+## [@mattyglesias · 2026-12-21T12:21:33+00:00](<https://x.com/i/status/2134987637886726625>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"Writers, just say what you mean","url":"https://www.slowboring.com/p/writers-just-say-what-you-mean"},"links":["https://t.co/Fr101dZpWq","https://www.slowboring.com/p/writers-just-say-what-you-mean"],"post_id":"2134987637886726625","post_url":"https://x.com/i/status/2134987637886726625","posted_at":"2026-12-21T12:21:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134880631347888195","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Yes exacerbated by a ton of “oh I see you are FUNDED by the people who AGREE WITH YOU” reporting that skips any kind of analysis of the direction of causation.&#32;
+>
+> https://t.co/Fr101dZpWq
+
+**Quote** · <https://x.com/i/status/2134880631347888195> · archived separately
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Writers, just say what you mean**
+
+<!-- radar-text link_card.description -->
+> The case for proper opinion columns
+
+**Links** · <https://t.co/Fr101dZpWq> · <https://www.slowboring.com/p/writers-just-say-what-you-mean>
+
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
 <!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135007606792139260","post_url":"https://x.com/i/status/2135007606792139260","posted_at":"2026-12-21T13:40:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134970327952400567","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -322931,6 +322986,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HaE35vPWgAAm0pa?format=jpg&amp;name=orig>)
 
+## [@manaltdan · 2026-12-21T16:43:36+00:00](<https://x.com/i/status/2135053583892529560>)
+
+<!-- radar-post {"author":{"handle":"manaltdan","id":"1083770869514678272","name":"Dan Altman"},"kind":"repost","media":[{"height":684,"id":"2135052768360460288","type":"photo","url":"https://pbs.twimg.com/media/HaE7LkrW8AAY9aV.png","width":679}],"post_id":"2135053583892529560","post_url":"https://x.com/i/status/2135053583892529560","posted_at":"2026-12-21T16:43:36+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+
+<!-- radar-text text -->
+> I’m hiring! We’re looking for someone to join Anthropic and focus on developing our AI safety policy positions as we head into a high-stakes year for AI governance. You’ll drive our work on frontier AI safety legislation and develop new proposals on pacing, the automation of AI R&amp;D, loss of control, independent evaluation, and more. The role will be especially exciting for those who simultaneously enjoy a) red-teaming unconventional policy ideas with safety, alignment, and research colleagues, and b) staring at bill text until their eyes water. Would also appreciate DMs with referrals for great people.
+
+**Reposted by** @EthanJPerez · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaE7LkrW8AAY9aV?format=png&amp;name=orig>)
+
 ## [@anujsaharan · 2026-12-21T16:45:31+00:00](<https://x.com/i/status/2135054068599103756>)
 
 <!-- radar-post {"author":{"handle":"anujsaharan","id":"123181600","name":"Anuj Saharan"},"kind":"repost","links":["https://t.co/ih4OTrwUGK"],"media":[{"height":1882,"id":"2135054063897305089","type":"photo","url":"https://pbs.twimg.com/media/HaE8W-7aYAETG7w.jpg","width":1438},{"height":539,"id":"2135054066527203328","type":"photo","url":"https://pbs.twimg.com/media/HaE8XIubcAA3TZ8.jpg","width":1024}],"post_id":"2135054068599103756","post_url":"https://x.com/i/status/2135054068599103756","posted_at":"2026-12-21T16:45:31+00:00","repost_time":null,"reposted_by":[{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"}]} -->
@@ -322953,6 +323023,46 @@
 [![Photo 2](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=orig>)
+
+## [@ControlAI · 2026-12-21T17:00:37+00:00](<https://x.com/i/status/2135057864817271225>)
+
+<!-- radar-post {"author":{"handle":"ControlAI","id":"1713882508759011328","name":"ControlAI"},"kind":"repost","media":[{"duration":121.216,"format":"video/mp4","height":720,"id":"2135057838070214657","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2135057838070214657/pu/img/WkDkBQJRuXtXB7lR.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2135057838070214657/pu/vid/avc1/1280x720/KaY7GT3btAr5-3bV.mp4","width":1280}],"post_id":"2135057864817271225","post_url":"https://x.com/i/status/2135057864817271225","posted_at":"2026-12-21T17:00:37+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> “It's kind of hard to find a single AI expert that thinks there's no chance of human extinction.”
+>
+> On ABC News, ControlAI’s US Executive Director @NPCollapse explains why top AI scientists are warning that runaway machine intelligence poses a threat to humanity.
+>
+> How we should respond to this danger is clear. We just shouldn’t allow AI companies to continue racing toward it. We need legislation and enforcement.
+>
+> "If Microsoft had a nuclear weapons program, we would shut that down."
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2135057838070214657/pu/img/WkDkBQJRuXtXB7lR.jpg>)](<https://video.twimg.com/ext_tw_video/2135057838070214657/pu/vid/avc1/1280x720/KaY7GT3btAr5-3bV.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2135057838070214657/pu/vid/avc1/1280x720/KaY7GT3btAr5-3bV.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2135057838070214657/pu/img/WkDkBQJRuXtXB7lR.jpg>)
+
+## [@tombibbys · 2026-12-21T17:14:48+00:00](<https://x.com/i/status/2135061435684163992>)
+
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Why do celebrities like Timothée Chalamet feel qualified to share their misinformed views about AI killing everyone?
+>
+> Here's what the actual experts think: https://t.co/9ThScG20rk
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/9ThScG20rk>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg>)](<https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
