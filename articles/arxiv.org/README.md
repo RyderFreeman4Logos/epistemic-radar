@@ -1,5 +1,6 @@
 # arxiv.org
 
+- [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
@@ -75,6 +76,7 @@
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
+- [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
 - [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](Waiting-for-Gödel-Do-Self-Improving-Agents-Improve-at-Improving--f2047e18e75caa8e.md)
