@@ -1,3 +1,4 @@
 # www.nature.com
 
 - [Assembling unregulated DNA segments bypasses synthesis screening: regulate fragments as select agents - Nature Communications](Assembling-unregulated-DNA-segments-bypasses-synthesis-screening-regulate-fragments-as-select-agents-Nature-Communicatio--a7655ef32aa9b504.md)
+- [The pathogenicity of SARS-CoV-2 in hACE2 transgenic mice - Nature](The-pathogenicity-of-SARS-CoV-2-in-hACE2-transgenic-mice-Nature--80fe0accdf98aa2d.md)

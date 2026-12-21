@@ -7,6 +7,7 @@
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
 - [BlackwellBoy/Qwen4-35B-A3B-The-Italian-Job · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-The-Italian-Job-Hugging-Face--3129fe2c3991a1c5.md)
+- [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--08a2f7ca52ff1dde.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)

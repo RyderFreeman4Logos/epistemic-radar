@@ -6,6 +6,7 @@
 - [ChatKit | OpenAI API](ChatKit-OpenAI-API--837ca799ba009251.md)
 - [Evaluation best practices | OpenAI API](Evaluation-best-practices-OpenAI-API--8f4f2487ed999b3a.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
+- [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--5c4b950aaeff3364.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--c787b99519f3a819.md)

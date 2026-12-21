@@ -22,6 +22,7 @@
 - [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
+- [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
 - [The silent consensus](The-silent-consensus--9adace783a79978c.md)
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)
