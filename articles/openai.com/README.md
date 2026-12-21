@@ -15,6 +15,7 @@
 - [Introducing Superalignment](Introducing-Superalignment--41000216ddbfc99d.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
+- [Learning to reason with LLMs](Learning-to-reason-with-LLMs--9edf2bd5938d8386.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
