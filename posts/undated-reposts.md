@@ -318876,6 +318876,15 @@
 >
 > 这么多年，同样的问题发生了一次又一次，不纠正考核机制，同样的坑还要再踩多少遍？
 
+## [@mealreplacer · 2026-12-20T02:09:36+00:00](<https://x.com/i/status/2134471246515707989>)
+
+<!-- radar-post {"author":{"handle":"mealreplacer","id":"1551581042259132418","name":"Julian"},"kind":"repost","post_id":"2134471246515707989","post_url":"https://x.com/i/status/2134471246515707989","posted_at":"2026-12-20T02:09:36+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> why bother considering someone's arguments when you can focus on whether they belong to social groups you think are weird
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@nabla_theta · 2026-12-20T02:22:48+00:00](<https://x.com/i/status/2134474569117499900>)
 
 <!-- radar-post {"author":{"handle":"nabla_theta","id":"1174529814264332289","name":"Leo Gao"},"kind":"repost","post_id":"2134474569117499900","post_url":"https://x.com/i/status/2134474569117499900","posted_at":"2026-12-20T02:22:48+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -322238,6 +322247,25 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@poland_stan · 2026-12-21T05:22:41+00:00](<https://x.com/i/status/2134882227351929312>)
+
+<!-- radar-post {"author":{"handle":"poland_stan","id":"1287837607053991936","name":"Freedom is Not Free 新聞硬邦邦"},"kind":"repost","link_card":{"title":"China's information war targets Taiwan's trust in America","url":"https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/"},"links":["https://t.co/L1dax72RCO","https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/"],"post_id":"2134882227351929312","post_url":"https://x.com/i/status/2134882227351929312","posted_at":"2026-12-21T05:22:41+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
+
+<!-- radar-text text -->
+> Beijing wants Taiwan to doubt that America would stand with it when it matters. Why? Because deterrence depends on whether people believe those commitments will hold.
+>
+> My latest in The Washington Times, drawing on my interview with Puma Shen:
+> https://t.co/L1dax72RCO
+
+**Reposted by** @geleilaoshi · repost time unknown
+
+**China's information war targets Taiwan's trust in America**
+
+<!-- radar-text link_card.description -->
+> China does not necessarily need to defeat the United States militarily to undermine its strategic position in the Indo-Pacific.
+
+**Links** · <https://t.co/L1dax72RCO> · <https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/>
+
 ## [@ssbrouhard · 2026-12-21T05:31:43+00:00](<https://x.com/i/status/2134884499267678310>)
 
 <!-- radar-post {"author":{"handle":"ssbrouhard","id":"1116002978249494529","name":"Stephen Brouhard"},"kind":"repost","media":[{"duration":1515.171,"format":"video/mp4","height":720,"id":"2134881786085658625","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4","width":1280}],"post_id":"2134884499267678310","post_url":"https://x.com/i/status/2134884499267678310","posted_at":"2026-12-21T05:31:43+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134787851237863585","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
@@ -322570,6 +322598,55 @@
 **Quote** · <https://x.com/i/status/2134967320208654670> · shown elsewhere
 
 **Reposted by** @mr_r0b0t · repost time unknown
+
+## [@gleech · 2026-12-21T11:54:28+00:00](<https://x.com/i/status/2134980822801490087>)
+
+<!-- radar-post {"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"repost","links":["https://nostalgebraist.net/herschel-schoen/","https://t.co/q9JAJUox99"],"post_id":"2134980822801490087","post_url":"https://x.com/i/status/2134980822801490087","posted_at":"2026-12-21T11:54:28+00:00","repost_time":null,"reposted_by":[{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
+
+<!-- radar-text text -->
+> You have 4 days to read the best novel of the cybernetics of Christmas at the appropriate time
+>
+> https://t.co/q9JAJUox99
+
+**Reposted by** @hilbertspaess · repost time unknown
+
+**Links** · <https://nostalgebraist.net/herschel-schoen/> · <https://t.co/q9JAJUox99>
+
+## [@TheZvi · 2026-12-21T12:42:50+00:00](<https://x.com/i/status/2134992994931449907>)
+
+<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2134992994931449907","post_url":"https://x.com/i/status/2134992994931449907","posted_at":"2026-12-21T12:42:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134856261208514948","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> No. I am not saying 'evidence is not as important as prior and unfalsifiable philosophizing.'&#32;
+>
+> But this tells me where I failed to communicate well enough, even though it was (checks post) the title of the entire damn post.&#32;
+>
+> I am saying that THIS PARTICULAR form/piece of evidence that people point to does not update us in the direction you think it does.
+>
+> As in, people say:
+> 1. No major physical damage yet caused by misaligned AIs. True.
+> 2. AIs in general more often do the things you want when told to, rather than doing some misaligned thing. True enough.
+>
+> Yes. That is something I/we that are worried about misalignment very centrally predicted, including in several books and many many blog posts, as we explain why this is not reassuring.&#32;
+>
+> Then various people try to say, incorrectly:
+>
+> 3. This particular fact means you shouldn't worry, or should worry far less, about future more capable misaligned AIs.
+> 4. If you don't respond this way, that means you don't respond to evidence in general. Checkmate.
+>
+> And what I'm trying to say is, #3 is just wrong. That's not what that particular piece of evidence means! And #4 is also just wrong. I and others have - in public - many updates both positively and negatively on evidence of behaviors of current LLMs and on other things. Just not much on this particular, expected, thing. Details matter, and big things matter, all the time. I discuss, explore, analyze them all the time. It's kind of a large part of what I do all day. Nor am I trying to have it both ways by updating exclusively on HF.&#32;
+>
+> (I will avoid citing particular parallel other situations, where people made similar claims in a dumber fashion about other topics, to avoid the distraction of people talking about the ways they are disanalogous, but perhaps consider what they would be)
+>
+> I did say all that, many times in many ways, here and over the years, and there are definitely a lot of people who very willfully are refusing to get this point, or who get the point but pretend not to get it, but also I could have centered the claim a lot more, and explained it more explicitly.&#32;
+>
+> It should have been more of THE central point. I should have done what elite writers do and hammer it home 5+ times more explicitly.&#32;
+>
+> Then, when we later see all the 'your reactions to this t-shirt are making a lot of claims already explicitly answered by this t-shirt, which admittedly does have several thousands words on it' reactions to my reaction, we would not be confused in any way.
+
+**Quote** · <https://x.com/i/status/2134856261208514948> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
