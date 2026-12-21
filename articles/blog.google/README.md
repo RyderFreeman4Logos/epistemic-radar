@@ -1,6 +1,7 @@
 # blog.google
 
 - [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
+- [EmbeddingGemma 2: an open, lightweight multimodal embedding model](EmbeddingGemma-2-an-open-lightweight-multimodal-embedding-model--e6e1d2a9f0a4e91a.md)
 - [Intelligent transcription with Gemini 3.5 Transcribe](Intelligent-transcription-with-Gemini-3-5-Transcribe--95b7ebc1937a7b61.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)

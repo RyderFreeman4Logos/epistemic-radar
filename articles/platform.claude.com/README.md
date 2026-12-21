@@ -3,5 +3,6 @@
 - [Claude Platform](Claude-Platform--0140f2ae7b79ddfd.md)
 - [Define outcomes](Define-outcomes--4fbd5b54ebc73b6b.md)
 - [Dreaming with a dynamic workflow | Claude Cookbook](Dreaming-with-a-dynamic-workflow-Claude-Cookbook--f746c421eaa3c698.md)
+- [Effort](Effort--7804d5c8252c0710.md)
 - [Prompting Claude Fable 5.2](Prompting-Claude-Fable-5-2--38b9fa2c486c5d6e.md)
 - [Refusals and fallback](Refusals-and-fallback--990d87c7cf605458.md)

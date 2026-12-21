@@ -29,6 +29,7 @@
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)
 - [Monitoring Monitorability](Monitoring-Monitorability--4281ab6391b92fb2.md)
+- [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
 - [Pixel is All You Need](Pixel-is-All-You-Need--1c9f657a42aa057c.md)
 - [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](Platonic-Reasoning-Open-World-Multimodal-Reasoning-Without-Training-on-Paired-Data--d5b714790ded9681.md)

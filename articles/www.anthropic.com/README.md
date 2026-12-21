@@ -17,6 +17,7 @@
 - [Engineering](Engineering--d03e3ca2752c763a.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
+- [Harness design for long-running apps](Harness-design-for-long-running-apps--9fa759b72385cdec.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9674175d11a5e150.md)
 - [Improving our alignment and security practices](Improving-our-alignment-and-security-practices--8ed1599eb95bc766.md)
 - [Inside Anthropic &#92; Episode 2](Inside-Anthropic-Episode-2--bb985c0db9262228.md)
