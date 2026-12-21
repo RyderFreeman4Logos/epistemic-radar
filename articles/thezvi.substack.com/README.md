@@ -95,3 +95,4 @@
 - [What Happened: OpenAI and HuggingFace](What-Happened-OpenAI-and-HuggingFace--840157e31f152cc1.md)
 - [Write Wedding](Write-Wedding--2b7896dafe5f6814.md)
 - [Write Wedding](Write-Wedding--1b63bff787fe7fdd.md)
+- [Write Wedding](Write-Wedding--4b72715e91e679ef.md)

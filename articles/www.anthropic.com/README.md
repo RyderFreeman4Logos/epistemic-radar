@@ -49,6 +49,7 @@
 - [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
+- [Scenarios for our Economic Future](Scenarios-for-our-Economic-Future--eaff98a3f9771085.md)
 - [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--c9e015605be1a0a9.md)
 - [Statement on the directive to suspend Fable 5 access](Statement-on-the-directive-to-suspend-Fable-5-access--001317287cdd9d97.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
