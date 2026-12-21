@@ -1,6 +1,7 @@
 # langfuse.com
 
 - [Agent Skill - Langfuse](Agent-Skill-Langfuse--595cc01f4bdbc70b.md)
+- [Blog - Langfuse](Blog-Langfuse--6ea6e283349c7b62.md)
 - [Catching conversation signals in Langfuse - Langfuse](Catching-conversation-signals-in-Langfuse-Langfuse--b8961eb8f58a0a7d.md)
 - [Choosing what to evaluate - Langfuse](Choosing-what-to-evaluate-Langfuse--06bb7539582ce0ef.md)
 - [Datasets - Langfuse](Datasets-Langfuse--0a0dfd309c6e4276.md)

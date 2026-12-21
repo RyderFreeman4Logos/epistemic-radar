@@ -59,5 +59,6 @@
 - [Using Claude to find a new dwarf planet candidate in public telescope data](Using-Claude-to-find-a-new-dwarf-planet-candidate-in-public-telescope-data--0f2d1c782b0ce8d4.md)
 - [Wellbeing and AI use: a study of 2,000 Claude users](Wellbeing-and-AI-use-a-study-of-2-000-Claude-users--8010028bca7526e4.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
+- [Writing effective tools for AI agents](Writing-effective-tools-for-AI-agents--b8397818825a87be.md)
 - [​](article--011a07e9560c7b41.md)
 - [​](article--0202d00ff5e3494e.md)
