@@ -34,6 +34,7 @@
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [Scaling Discovery Requires Forgetting](Scaling-Discovery-Requires-Forgetting--b16db32e289347ac.md)
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)

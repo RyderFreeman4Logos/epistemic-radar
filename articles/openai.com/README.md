@@ -8,6 +8,7 @@
 - [Disrupting malicious uses of AI | February 2026](Disrupting-malicious-uses-of-AI-February-2026--e52f4d892bba53fa.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)
 - [GPT-4](GPT-4--9b255e0255d7dd86.md)
+- [GPT‑6.3 Astra 隆重登场](GPT-6-3-Astra-隆重登场--6952ec1b706f36aa.md)
 - [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)
 - [How we measure alignment](How-we-measure-alignment--4a5576f4779c996e.md)
 - [How we monitor internal coding agents for misalignment](How-we-monitor-internal-coding-agents-for-misalignment--0d4c9325e15ebfd9.md)

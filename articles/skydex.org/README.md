@@ -6,5 +6,6 @@
 - [Discovering new laws of astrophysics with symbolic regression | skydex](Discovering-new-laws-of-astrophysics-with-symbolic-regression-skydex--2d7e8e2a1722582c.md)
 - [High-perihelion retrograde Centaur/TNO near Neptune's 1:-1 resonance (i = 136.3 deg, 11.7-yr Rubin + DECam + VST arc) | skydex](High-perihelion-retrograde-Centaur-TNO-near-Neptune-s-1-1-resonance-i-136-3-deg-11-7-yr-Rubin-DECam-VST-arc-skydex--4854879c6426c2bf.md)
 - [Nearest known neutron-star candidate in a binary, 250 light-years away | skydex](Nearest-known-neutron-star-candidate-in-a-binary-250-light-years-away-skydex--234a17fb1a09af35.md)
+- [Novel hot-Jupiter candidate rescued from a Gaia DR4 scanning-law alias | skydex](Novel-hot-Jupiter-candidate-rescued-from-a-Gaia-DR4-scanning-law-alias-skydex--c54fe16b6546b767.md)
 - [Repeating barycentric-locked 865.68 nm (rest) narrowband transient in Gaia DR4 across opposite telescopes | skydex](Repeating-barycentric-locked-865-68-nm-rest-narrowband-transient-in-Gaia-DR4-across-opposite-telescopes-skydex--fae6e929406710ad.md)
 - [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--db5b7d2458440740.md)

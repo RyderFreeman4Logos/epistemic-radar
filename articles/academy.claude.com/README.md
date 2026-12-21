@@ -4,4 +4,5 @@
 - [AI capabilities and limitations · Claude Academy](AI-capabilities-and-limitations-Claude-Academy--fd4cf4064b98b909.md)
 - [Claude Code 101 · Claude Academy](Claude-Code-101-Claude-Academy--ea1f45c694b837ae.md)
 - [Claude Code in action · Claude Academy](Claude-Code-in-action-Claude-Academy--39e2bd8c1f35ea0e.md)
+- [Claude Platform 101 · Claude Academy](Claude-Platform-101-Claude-Academy--8b90e909f79b1693.md)
 - [Introduction to evals · Claude Academy](Introduction-to-evals-Claude-Academy--43674b7b939a03ac.md)
