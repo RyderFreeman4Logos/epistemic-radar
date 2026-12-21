@@ -9,4 +9,5 @@
 - [Novel hot-Jupiter candidate rescued from a Gaia DR4 scanning-law alias | skydex](Novel-hot-Jupiter-candidate-rescued-from-a-Gaia-DR4-scanning-law-alias-skydex--c54fe16b6546b767.md)
 - [Novel warm Jupiter candidate rescued from a Gaia DR4 scanning-law alias | skydex](Novel-warm-Jupiter-candidate-rescued-from-a-Gaia-DR4-scanning-law-alias-skydex--b60495a194fe207a.md)
 - [Repeating barycentric-locked 865.68 nm (rest) narrowband transient in Gaia DR4 across opposite telescopes | skydex](Repeating-barycentric-locked-865-68-nm-rest-narrowband-transient-in-Gaia-DR4-across-opposite-telescopes-skydex--fae6e929406710ad.md)
+- [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--ca6d6f1c817d7f93.md)
 - [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--db5b7d2458440740.md)

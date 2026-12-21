@@ -1,5 +1,6 @@
 # www.dwarkesh.com
 
+- [Anthropic &amp; OpenAI should release their secret internal models](Anthropic-OpenAI-should-release-their-secret-internal-models--09371aa900006e47.md)
 - [Dario Amodei (Anthropic CEO) - Scaling, Alignment, &amp; AI Progress](Dario-Amodei-Anthropic-CEO-Scaling-Alignment-AI-Progress--847756b2b9cfd7c3.md)
 - [Paul Christiano – We could be 12 months away from AIs that can overthrow the government](Paul-Christiano-We-could-be-12-months-away-from-AIs-that-can-overthrow-the-government--5153c90e5459a655.md)
 - [The Rise and Fall of Agent Civilizations](The-Rise-and-Fall-of-Agent-Civilizations--b74188c782fbd754.md)
