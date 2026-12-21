@@ -17,6 +17,7 @@
 - [Improving our alignment and security practices](Improving-our-alignment-and-security-practices--8ed1599eb95bc766.md)
 - [Inside Anthropic &#92; Our new podcast](Inside-Anthropic-Our-new-podcast--e266019935ff5987.md)
 - [Introducing Claude Conjectures](Introducing-Claude-Conjectures--699859a80f98f8df.md)
+- [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)

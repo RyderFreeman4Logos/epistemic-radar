@@ -4,6 +4,7 @@
 - [Careers](Careers--05afaa3d12c96263.md)
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)
+- [GPT-4](GPT-4--9b255e0255d7dd86.md)
 - [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)
 - [How we measure alignment](How-we-measure-alignment--4a5576f4779c996e.md)
 - [How we monitor internal coding agents for misalignment](How-we-monitor-internal-coding-agents-for-misalignment--0d4c9325e15ebfd9.md)

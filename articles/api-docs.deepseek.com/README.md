@@ -1,3 +1,4 @@
 # api-docs.deepseek.com
 
 - [Computer Use | DeepSeek API Docs](Computer-Use-DeepSeek-API-Docs--737996e725a1bb7d.md)
+- [自动电脑操作 | DeepSeek API Docs](自动电脑操作-DeepSeek-API-Docs--0fc8b3f6325898dc.md)

@@ -33,5 +33,6 @@
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-MLX · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-MLX-Hugging-Face--4ad934ec2f09726c.md)
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)
+- [unsloth/Qwen4-35B-A3B-GGUF · Hugging Face](unsloth-Qwen4-35B-A3B-GGUF-Hugging-Face--1ceec18528e49475.md)
 - [zgcagi/Recurloop-1.3B · Hugging Face](zgcagi-Recurloop-1-3B-Hugging-Face--edf049dc84e2ba5a.md)
 - [zgcagi/ZGCM-Recurloop-Data · Datasets at Hugging Face](zgcagi-ZGCM-Recurloop-Data-Datasets-at-Hugging-Face--e534803c9ea19931.md)

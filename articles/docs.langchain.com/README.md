@@ -6,6 +6,7 @@
 - [Add memory to Managed Agents - Docs by LangChain](Add-memory-to-Managed-Agents-Docs-by-LangChain--e82e6cab545f8dc7.md)
 - [Add schedules to Managed Agents - Docs by LangChain](Add-schedules-to-Managed-Agents-Docs-by-LangChain--8c317e4c287d6dab.md)
 - [Add skills to Managed Agents - Docs by LangChain](Add-skills-to-Managed-Agents-Docs-by-LangChain--6ad0cd37e70d2912.md)
+- [Build a Slack watch agent - Docs by LangChain](Build-a-Slack-watch-agent-Docs-by-LangChain--849dbbf02fea58e6.md)
 - [Build adoptable playbooks - Docs by LangChain](Build-adoptable-playbooks-Docs-by-LangChain--107c091f8f631815.md)
 - [Connect a Managed Agent to Slack - Docs by LangChain](Connect-a-Managed-Agent-to-Slack-Docs-by-LangChain--642e97306c8f4e68.md)
 - [Consolidate memory with dreaming - Docs by LangChain](Consolidate-memory-with-dreaming-Docs-by-LangChain--b750bf74f9616af5.md)
