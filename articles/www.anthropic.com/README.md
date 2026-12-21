@@ -49,6 +49,7 @@
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
 - [Usage Policy](Usage-Policy--34cfa2c0e79e6367.md)
+- [Using Claude to find a new dwarf planet candidate in public telescope data](Using-Claude-to-find-a-new-dwarf-planet-candidate-in-public-telescope-data--0f2d1c782b0ce8d4.md)
 - [Wellbeing and AI use: a study of 2,000 Claude users](Wellbeing-and-AI-use-a-study-of-2-000-Claude-users--8010028bca7526e4.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
 - [​](article--011a07e9560c7b41.md)
