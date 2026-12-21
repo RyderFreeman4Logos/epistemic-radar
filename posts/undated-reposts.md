@@ -8486,7 +8486,7 @@
 
 ## [@lidangzzz · 2023-10-14T14:12:52+00:00](<https://x.com/i/status/1713196176420286837>)
 
-<!-- radar-post {"author":{"handle":"lidangzzz","id":"28940967","name":"lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人）"},"kind":"repost","post_id":"1713196176420286837","post_url":"https://x.com/i/status/1713196176420286837","posted_at":"2023-10-14T14:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
+<!-- radar-post {"author":{"handle":"lidangzzz","id":"28940967","name":"lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人）"},"kind":"repost","post_id":"1713196176420286837","post_url":"https://x.com/i/status/1713196176420286837","posted_at":"2023-10-14T14:12:52+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
 
 <!-- radar-text text -->
 > 其实哈马斯就没想打赢以色列。哈马斯的唯一目的，就是保持恐怖主义，挑唆矛盾与仇恨。
@@ -8505,7 +8505,7 @@
 
 ## [@lidangzzz · 2023-10-15T00:16:39+00:00](<https://x.com/i/status/1713348121378349089>)
 
-<!-- radar-post {"author":{"handle":"lidangzzz","id":"28940967","name":"lidang 立党 （劝人卖房/学CS/买SP500/纳100/OpenAI/Anthrop第一人）"},"kind":"repost","post_id":"1713348121378349089","post_url":"https://x.com/i/status/1713348121378349089","posted_at":"2023-10-15T00:16:39+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
+<!-- radar-post {"author":{"handle":"lidangzzz","id":"28940967","name":"lidang 立党 （劝人卖房/学EECS/投资SP500/纳100/OpenAI/ANT第一人）"},"kind":"repost","post_id":"1713348121378349089","post_url":"https://x.com/i/status/1713348121378349089","posted_at":"2023-10-15T00:16:39+00:00","repost_time":null,"reposted_by":[{"handle":"Jessica58342094","id":"1485153157835816962","name":"梧桐"}]} -->
 
 <!-- radar-text text -->
 > 有人在评论区问，你怎么看加沙地带被炸死的平民和孩子？
