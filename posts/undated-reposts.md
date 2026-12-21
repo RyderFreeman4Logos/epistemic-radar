@@ -321434,6 +321434,32 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)
 
+## [@im23pds · 2026-12-21T04:02:07+00:00](<https://x.com/i/status/2134861949666238845>)
+
+<!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/s5FMowDRlp"],"media":[{"height":862,"id":"2134860741421551616","type":"photo","url":"https://pbs.twimg.com/media/HaCMiIlb0AAPu-3.jpg","width":1535},{"height":808,"id":"2134861040030732288","type":"photo","url":"https://pbs.twimg.com/media/HaCMzg_aUAAbE84.jpg","width":1491},{"height":797,"id":"2134861149204275200","type":"photo","url":"https://pbs.twimg.com/media/HaCM53saYAA8W7y.jpg","width":1484}],"post_id":"2134861949666238845","post_url":"https://x.com/i/status/2134861949666238845","posted_at":"2026-12-21T04:02:07+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> .@SlowMist_Team AI 驱动渗透测试服务
+> 以 Cyber AI 对抗 Cyber AI，但我们与AI 又不同，因为 AI 时代，人味很贵。🙃 https://t.co/s5FMowDRlp
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <https://t.co/s5FMowDRlp>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaCMiIlb0AAPu-3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCMiIlb0AAPu-3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCMiIlb0AAPu-3?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaCMzg_aUAAbE84?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCMzg_aUAAbE84.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCMzg_aUAAbE84?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaCM53saYAA8W7y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCM53saYAA8W7y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCM53saYAA8W7y?format=jpg&amp;name=orig>)
+
 ## [@callmejie6 · 2026-12-21T04:34:26+00:00](<https://x.com/i/status/2134870082111279154>)
 
 <!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","link_card":{"title":"Debates of the Platonic Representation Hypothesis","url":"https://www.alphaxiv.org/abs/2612.prh-debates"},"links":["https://t.co/fFEjh3lmc0","https://www.alphaxiv.org/abs/2612.prh-debates"],"post_id":"2134870082111279154","post_url":"https://x.com/i/status/2134870082111279154","posted_at":"2026-12-21T04:34:26+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -321525,6 +321551,72 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2134881786085658625/vid/avc1/1280x720/Dl7QQdb9CDD7k97w.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134881786085658625/img/DWzU1JqW1ZEE5NuG.jpg>)
+
+## [@SlowMist_Team · 2026-12-21T06:14:35+00:00](<https://x.com/i/status/2134895287760269679>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://bscscan.com/tx/0x883f46ed6861f07b3b69b646f7e6ac60d805b5cfc75aebe1fd28b0fd6db80262","https://t.co/HNUbpNZ8Be","https://t.co/Mz5jOnx997"],"post_id":"2134895287760269679","post_url":"https://x.com/i/status/2134895287760269679","posted_at":"2026-12-21T06:14:35+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨&#32;
+> 💸 $MYTH Loss: 777,349.39 USDT
+> 🔍 Root Cause: The victim MYTH/USDT treasury (0x6bbc..., impl 0x502bb2fb...) prices sell(bytes,bytes) (0x36cca485) from the current PancakeRouter.getAmountsOut reserves of pair 0xba279...; the signer-signed 84-byte order covers only (maker, amount, deadline), with no price cap/TWAP. The attacker flash-borrowed 701,600 USDT and called the victim's own buy(bytes,bytes) (0xba67f0f4) to push the spot from 1.760045 to 3.370237 USDT/MYTH, then executed 36 pre-signed sells in slices at the inflated price while only the ~10% fee portion was sold into the pair (X MYTH stayed with the victim), draining the victim's USDT reserve. The victim received 241,346.74 MYTH in return; the attacker repaid 701,670.16 USDT and kept 75,679.23 USDT.&#32;
+>
+> 📌 Attacker: 0x8578F62437EdBf5B37159EBdc7776B9a672a36B7&#32;
+> 📌 Victim: 0x6bbc93b627c1b66f62f175bd907f9222f6fe6335&#32;
+> 📌 Vulnerable Contract: 0x502bb2fbe55a182855c45db1684feb47692364c3&#32;
+>
+> Powered by https://t.co/Mz5jOnx997
+> Tx: https://t.co/HNUbpNZ8Be
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <https://bscscan.com/tx/0x883f46ed6861f07b3b69b646f7e6ac60d805b5cfc75aebe1fd28b0fd6db80262> · <https://t.co/HNUbpNZ8Be> · <https://t.co/Mz5jOnx997>
+
+## [@SlowMist_Team · 2026-12-21T06:47:25+00:00](<https://x.com/i/status/2134903550702702990>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","https://explorer.tac.build/tx/0x6dda86b2e91295b697ac7beac4dc2e3f00e789c20cbb4bdcdaf7407cb7e3e7c2","https://t.co/0x76FrZCht","https://t.co/Mz5jOnx997"],"post_id":"2134903550702702990","post_url":"https://x.com/i/status/2134903550702702990","posted_at":"2026-12-21T06:47:25+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨&#32;
+>
+> 💸 @tacbuild Loss: ~$4.97M
+>
+> 🔍 Root Cause: The &#96;receiveMessage&#96; (0xabe13ef7) function of the TAC CrossChainLayer uses &#96;appLayerContext&#96; (0x8421adc8) to transfer the tokens specified in the message to the address &#96;0x549b26d06079db077a47a17f32fb58e85b584a8c&#96;. with only a SELFBALANCE and merkleProof check; the message root of merkleProof 0x4c986d3b444e3b56953aae14ed5ccd5c6a6d63a31504646af96c8ee16103bbf4 was approved by a 1-of-1 voter consensus (totalVoters=1; sole voter 0x8f1b53b1bf9b24baa2054bd2d8c0b7923abff9df).&#32;
+> It is suspected that the voter’s private key may have been compromised or that the signing service was breached; the exact cause remains under investigation.
+>
+> 📌 Attacker: 0x455d18882b5227f153d2802fe401d6c00aa5a5b8&#32;
+> 📌 Victim: 0x9fee01e948353e0897968a3ea955815aaa49f58d&#32;
+> 📌 Vulnerable Contract: 0x9fee01e948353e0897968a3ea955815aaa49f58d&#32;
+>
+> Powered by https://t.co/Mz5jOnx997
+> Tx: https://t.co/0x76FrZCht
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <https://explorer.tac.build/tx/0x6dda86b2e91295b697ac7beac4dc2e3f00e789c20cbb4bdcdaf7407cb7e3e7c2> · <https://t.co/0x76FrZCht> · <https://t.co/Mz5jOnx997>
+
+## [@SlowMist_Team · 2026-12-21T07:01:04+00:00](<https://x.com/i/status/2134906986147848460>)
+
+<!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","http://doge.gay","https://etherscan.io/tx/0x6c83933ae749819110a34be2045e18d81b2d919de7da3c63f7ddfb7827a62b56","https://t.co/C55ETgX4TV","https://t.co/Mz5jOnwBjz","https://t.co/cvoh7tY48v"],"post_id":"2134906986147848460","post_url":"https://x.com/i/status/2134906986147848460","posted_at":"2026-12-21T07:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 🚨SlowMist TI Alert🚨&#32;
+>
+> 💸 https://t.co/C55ETgX4TV Loss: ~$2.08M
+>
+> 🔍 Root cause: The &#96;joinParty&#96; function in the DogeCoin contract mints a specified number of tokens directly to the specified address &#96;0xD903ECf8f49E7b04F7af4890040B6553ee328580&#96; once the signature verification has passed.
+> It is suspected that the signer's private key may have been compromised, or that the signing service has been breached; the exact cause is currently under investigation.
+>
+> 📌 Attacker: 0xD903ECf8f49E7b04F7af4890040B6553ee328580&#32;
+> 📌 Victim: 0x4206931337dc273a630d328dA6441786BfaD668f&#32;
+> 📌 Vulnerable Contract: 0x4206931337dc273a630d328dA6441786BfaD668f&#32;
+>
+> Powered by https://t.co/Mz5jOnwBjz
+> Tx: https://t.co/cvoh7tY48v
+
+**Reposted by** @evilcos · repost time unknown
+
+**Links** · <http://SlowMist.AI> · <http://doge.gay> · <https://etherscan.io/tx/0x6c83933ae749819110a34be2045e18d81b2d919de7da3c63f7ddfb7827a62b56> · <https://t.co/C55ETgX4TV> · <https://t.co/Mz5jOnwBjz> · <https://t.co/cvoh7tY48v>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
