@@ -320452,6 +320452,15 @@
 
 **Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
 
+## [@Actuallykeltan · 2026-12-20T22:23:30+00:00](<https://x.com/i/status/2134776735032103222>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2134776735032103222","post_url":"https://x.com/i/status/2134776735032103222","posted_at":"2026-12-20T22:23:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Timothee Chalamet just took a bigger status risk to warn the world about ASI than Dario Amodei ever has
+
+**Reposted by** @matthewktromp · repost time unknown
+
 ## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
 
 <!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -320497,29 +320506,14 @@
 
 ## [@meatballtimes · 2026-12-20T23:59:24+00:00](<https://x.com/i/status/2134800870927732888>)
 
-<!-- radar-post {"author":{"handle":"meatballtimes","id":"1595503608514023425","name":"meatball times"},"kind":"repost","post_id":"2134800870927732888","post_url":"https://x.com/i/status/2134800870927732888","posted_at":"2026-12-20T23:59:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","links":["https://t.co/somTfhpMV8"],"media":[{"height":1411,"id":"2134791594830127104","type":"photo","url":"https://pbs.twimg.com/media/HaBNpRdW4AAI9ob.jpg","width":1320}],"post_id":"2134791609094905940","post_url":"https://x.com/i/status/2134791609094905940","posted_at":"2026-12-20T23:22:36+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029"},"quotes":"https://x.com/i/status/2134791609094905940","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"meatballtimes","id":"1595503608514023425","name":"meatball times"},"kind":"repost","post_id":"2134800870927732888","post_url":"https://x.com/i/status/2134800870927732888","posted_at":"2026-12-20T23:59:24+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134791609094905940","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > we are so lucky the first true artificial mind was an LLM. we get an enormous amount of alignment for free because it was trained on the hopes and dreams of all humanity. imagine the inverse, where we'd take a DOTA 2 win-bot and try to teach it to love children. impossible.
 
-**Quote** · <https://x.com/i/status/2134791609094905940>
+**Quote** · <https://x.com/i/status/2134791609094905940> · archived separately
 
 **Reposted by** @mooncat_is · repost time unknown
-
-### [@tszzl · 2026-12-20T23:22:36+00:00](<https://x.com/i/status/2134791609094905940>) · Quoted by [@meatballtimes](<https://x.com/i/status/2134800870927732888>)
-
-<!-- radar-text quote_post.text -->
-> essentially how a Culture Ship Mind behaves. extremely aligned https://t.co/somTfhpMV8
-
-**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
-
-**Links** · <https://t.co/somTfhpMV8>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=orig>)
 
 ## [@gavinlweinberg · 2026-12-21T00:01:39+00:00](<https://x.com/i/status/2134801434210402358>)
 
