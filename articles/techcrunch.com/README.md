@@ -1,5 +1,6 @@
 # techcrunch.com
 
+- [Airbnb limits chores for guests, sparking backlash from hosts | TechCrunch](Airbnb-limits-chores-for-guests-sparking-backlash-from-hosts-TechCrunch--c3b61a30c86bd754.md)
 - [Anthropic warns that it's very close to RSI capability, aka self-building AI | TechCrunch](Anthropic-warns-that-it-s-very-close-to-RSI-capability-aka-self-building-AI-TechCrunch--ca204e1c0052a712.md)
 - [OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch](OpenAI-is-restricting-its-independent-evaluators-Apollo-Research-exec-says-TechCrunch--01d91e532b58ddf3.md)
 - [Pentagon says Alibaba, Baidu, BYD, and Unitree support China's military | TechCrunch](Pentagon-says-Alibaba-Baidu-BYD-and-Unitree-support-China-s-military-TechCrunch--0e7cf5015dd95314.md)
