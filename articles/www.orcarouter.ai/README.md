@@ -3,6 +3,7 @@
 - [ARTEX autonomous pentesting console, hosted | OrcaPod](ARTEX-autonomous-pentesting-console-hosted-OrcaPod--fdafbe48fcfead73.md)
 - [Amazon Ergo 1.0 API — Pricing &amp; Benchmarks · OrcaRouter](Amazon-Ergo-1-0-API-Pricing-Benchmarks-OrcaRouter--b267efc82954f964.md)
 - [Amazon Ergo 1.0 Cyber Post-Trained API — Pricing &amp; Benchmarks · OrcaRouter](Amazon-Ergo-1-0-Cyber-Post-Trained-API-Pricing-Benchmarks-OrcaRouter--ac9e422f877b09a6.md)
+- [DeepSeek V4.1 Flash 1214 (Free) API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Free-API-Pricing-Benchmarks-OrcaRouter--3f3a4034124dbf1b.md)
 - [DeepSeek V4.1 Flash 1214 Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--1efb0c1ff6ea610b.md)
 - [Eval Studio: compare models and agents on real benchmarks](Eval-Studio-compare-models-and-agents-on-real-benchmarks--3aa8385897b781b2.md)
 - [GLM 5.4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-Economy-API-Pricing-Benchmarks-OrcaRouter--740500dbd63557a7.md)

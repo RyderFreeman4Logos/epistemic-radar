@@ -9,6 +9,7 @@
 - [Disrupting a deceptive recruitment operation](Disrupting-a-deceptive-recruitment-operation--8613b98d30c20058.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--7f7a70a676497580.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--678054878ca13d53.md)
+- [Engineering](Engineering--d03e3ca2752c763a.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9674175d11a5e150.md)
