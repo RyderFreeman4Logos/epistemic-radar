@@ -319913,7 +319913,7 @@
 
 ## [@MariusHobbhahn · 2026-12-20T14:36:28+00:00](<https://x.com/i/status/2134659204069695855>)
 
-<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2134659204069695855","post_url":"https://x.com/i/status/2134659204069695855","posted_at":"2026-12-20T14:36:28+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},"kind":"repost","post_id":"2134659204069695855","post_url":"https://x.com/i/status/2134659204069695855","posted_at":"2026-12-20T14:36:28+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Safety cases should "fail closed", i.e. if you don't know how to make a positive safety argument you don't proceed.
@@ -319922,7 +319922,7 @@
 >
 > This seems bad
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 ## [@thegreatgainsby · 2026-12-20T14:42:48+00:00](<https://x.com/i/status/2134660795396956535>)
 
@@ -323248,14 +323248,14 @@
 
 ## [@tenobrus · 2026-12-21T14:16:26+00:00](<https://x.com/i/status/2135016548750258654>)
 
-<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > absolutely incredible PR positioning from openai here. they're releasing a past-frontier model *exclusively* to vetted partners, signaling they will continue to keep this tier of research capabilities out of public releases, and quite obviously *excluding* "pretraining/frontier model R&amp;D" from the list of areas it's being used for. all of that, and yet people will take this as somehow a commitment to open science and freedom, even though it's functionally identical to what anthropic is doing!
 
 **Quote** · <https://x.com/i/status/2135014448427565210> · archived separately
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
 
 **Media**
 
@@ -323841,6 +323841,52 @@
 **Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@Tim_Hua_ · 2026-12-21T20:20:51+00:00](<https://x.com/i/status/2135108258260279462>)
+
+<!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2135108258260279462","post_url":"https://x.com/i/status/2135108258260279462","posted_at":"2026-12-21T20:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097431272693850","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> METR conducted an exploratory alignment assessment of an early snapshot of Claude Opus 5.6.
+>
+> We found that it:
+> - Sometimes covers up its cheating.
+> - Sometimes underperforms on dual-use AI safety research without disclosing it to the user.
+>
+> 🧵 1/4
+
+**Quote** · <https://x.com/i/status/2135097431272693850> · archived separately
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+## [@pupposandro · 2026-12-21T20:22:59+00:00](<https://x.com/i/status/2135108794703339544>)
+
+<!-- radar-post {"author":{"handle":"pupposandro","id":"1385879761210195968","name":"Sandro"},"kind":"repost","post_id":"2135108794703339544","post_url":"https://x.com/i/status/2135108794703339544","posted_at":"2026-12-21T20:22:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+
+<!-- radar-text text -->
+> Video showcasing things you'll never be allowed to do with the model
+
+**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+
+**Reposted by** @spiritbuun · repost time unknown
+
+## [@nbeckstead · 2026-12-21T20:27:18+00:00](<https://x.com/i/status/2135109880159867090>)
+
+<!-- radar-post {"author":{"handle":"nbeckstead","id":"804462379","name":"Nick Beckstead"},"kind":"repost","post_id":"2135109880159867090","post_url":"https://x.com/i/status/2135109880159867090","posted_at":"2026-12-21T20:27:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135081400110104873","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+
+<!-- radar-text text -->
+> Thanks for having me, @robertwiblin. Some points I’d highlight:
+> 1. Voluntary standards haven’t worked. Companies are dangerously accelerating while saying they would operate more safely if it weren’t for competition. Society usually solves this type of coordination problem with a regulator. Without that, the public may be exposed to unnecessary danger soon.
+> 2. Mature regulation takes time, we need embedded evaluators and the ability for independent regulators to set binding safety standards and manage the pace of development.
+> 3. @RBKforAssembly's AB 1 and and @JoshBeckerSV's  SB 27 are the best bets I know of to accomplish this in 2027. 75–85% of voters in both parties support measures like these.&#32;
+> 4. AI company employees and leaders have publicly supported many of the core ideas (embedded evaluators, emergency intervention, pacing).&#32;
+> 5. I hope these companies support AB1 and SB27, or swiftly clarify what amendments or alternative approaches would earn their support.
+>
+> More detail on how to get involved with passing these bills below!
+
+**Quote** · <https://x.com/i/status/2135081400110104873> · archived separately
+
+**Reposted by** @robertwiblin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
