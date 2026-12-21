@@ -320726,6 +320726,25 @@
 
 **Links** · <https://cnn.it/4uaZdiD> · <https://t.co/FHuO2UeAnV>
 
+## [@LottoLabs · 2026-12-20T18:49:14+00:00](<https://x.com/i/status/2134722814326485130>)
+
+<!-- radar-post {"author":{"handle":"LottoLabs","id":"1133860444437770240","name":"Lotto"},"kind":"repost","links":["https://t.co/iVbWoeX7tL"],"media":[{"height":3638,"id":"2134722796924329984","type":"photo","url":"https://pbs.twimg.com/media/HaAPEtSaYAAbXoY.jpg","width":2777}],"post_id":"2134722814326485130","post_url":"https://x.com/i/status/2134722814326485130","posted_at":"2026-12-20T18:49:14+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
+
+<!-- radar-text text -->
+> This thing looks so good
+>
+> 128gb mem + 256gb ram lets goooo https://t.co/iVbWoeX7tL
+
+**Reposted by** @tenstorrent · repost time unknown
+
+**Links** · <https://t.co/iVbWoeX7tL>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaAPEtSaYAAbXoY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaAPEtSaYAAbXoY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaAPEtSaYAAbXoY?format=jpg&amp;name=orig>)
+
 ## [@JPWeiland · 2026-12-20T19:28:52+00:00](<https://x.com/i/status/2134732785093087627>)
 
 <!-- radar-post {"author":{"handle":"JPWeiland","id":"580636088","name":"JWeiland"},"kind":"repost","post_id":"2134732785093087627","post_url":"https://x.com/i/status/2134732785093087627","posted_at":"2026-12-20T19:28:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bryan_johnson","id":"17468569","name":"Bryan Johnson"},"kind":"quote","links":["https://t.co/fHqUPsxgHt"],"media":[{"height":2240,"id":"2134421217763569664","type":"photo","url":"https://pbs.twimg.com/media/HZ78yfXasAA_4RD.jpg","width":1790}],"post_id":"2134421956892246276","post_url":"https://x.com/i/status/2134421956892246276","posted_at":"2026-12-19T22:53:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bryan_johnson","id":"17468569","name":"Bryan Johnson"},"kind":"original","post_id":"2133700884412690729","post_url":"https://x.com/i/status/2133700884412690729","posted_at":"2026-12-17T23:08:27+00:00"},"quotes":"https://x.com/i/status/2133700884412690729"},"quotes":"https://x.com/i/status/2134421956892246276","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
