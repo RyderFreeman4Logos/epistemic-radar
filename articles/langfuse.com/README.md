@@ -9,4 +9,5 @@
 - [Error analysis - Langfuse](Error-analysis-Langfuse--32eab7b1cf717d43.md)
 - [Evaluation - Langfuse](Evaluation-Langfuse--94be908a578ad557.md)
 - [Evaluation of LLM Applications - Langfuse](Evaluation-of-LLM-Applications-Langfuse--ccc3c0e9b463770c.md)
+- [How to evaluate an agent skill - Langfuse](How-to-evaluate-an-agent-skill-Langfuse--39ddb2bd4120eacb.md)
 - [What does a good trace look like? - Langfuse](What-does-a-good-trace-look-like-Langfuse--2c3a8c440f8ef12b.md)

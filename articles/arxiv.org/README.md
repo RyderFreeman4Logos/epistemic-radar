@@ -19,6 +19,7 @@
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
+- [Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation](Gaming-the-Judge-Unfaithful-Chain-of-Thought-Can-Undermine-Agent-Evaluation--2a234917908e0c5c.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
 - [How to evaluate control measures for LLM agents? A trajectory from today to superintelligence](How-to-evaluate-control-measures-for-LLM-agents-A-trajectory-from-today-to-superintelligence--77a79f2c62da3b7c.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)

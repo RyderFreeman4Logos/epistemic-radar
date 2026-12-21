@@ -4,6 +4,7 @@
 - [An alignment assessment of recent cybersecurity incidents](An-alignment-assessment-of-recent-cybersecurity-incidents--415f8f1af13b2f4b.md)
 - [Anthropic Economic Index data release: December 2026](Anthropic-Economic-Index-data-release-December-2026--d45b7e372b6c2dbe.md)
 - [Anthropic Economic Index report: Undercurrents](Anthropic-Economic-Index-report-Undercurrents--aa3f083048a4981c.md)
+- [Anthropic prices initial public offering](Anthropic-prices-initial-public-offering--e308a84a77ae00d8.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
 - [Building a C compiler with parallel Claudes](Building-a-C-compiler-with-parallel-Claudes--de02c29beeb748f9.md)
 - [Building effective AI agents](Building-effective-AI-agents--38c43325a50c50c6.md)
