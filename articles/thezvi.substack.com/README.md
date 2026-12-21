@@ -50,6 +50,7 @@
 - [Slack](Slack--e3fd4a0d5707b498.md)
 - [The Most Forbidden Technique](The-Most-Forbidden-Technique--358750cd554a68c0.md)
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
+- [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--dfd0c4a9ff48988a.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--2f96dce95bdd5139.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--876396d4fe56a896.md)
 - [What Also Happened: #NotOnlyHuggingFace](What-Also-Happened-NotOnlyHuggingFace--6e730935622bc332.md)
