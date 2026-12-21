@@ -231430,7 +231430,7 @@
 
 ## [@AnthropicAI · 2026-11-24T23:05:42+00:00](<https://x.com/i/status/2125365268381929637>)
 
-<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","links":["https://alignment.anthropic.com/2026/neuron-basis-applications/","https://alignment.anthropic.com/2026/neuron-basis-theory/","https://t.co/TORvK0V4bI","https://t.co/cp8AeU8jt2"],"post_id":"2125365268381929637","post_url":"https://x.com/i/status/2125365268381929637","posted_at":"2026-11-24T23:05:42+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},"kind":"repost","link_card":{"title":"Returning to the neuron basis for interpretability, part 1: Answering three objections","url":"https://alignment.anthropic.com/2026/neuron-basis-theory/"},"links":["https://alignment.anthropic.com/2026/neuron-basis-applications/","https://alignment.anthropic.com/2026/neuron-basis-theory/","https://t.co/TORvK0V4bI","https://t.co/cp8AeU8jt2"],"post_id":"2125365268381929637","post_url":"https://x.com/i/status/2125365268381929637","posted_at":"2026-11-24T23:05:42+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > New Anthropic Fellows research: Returning to the neuron basis for interpretability
@@ -231445,6 +231445,11 @@
 > Part 2: https://t.co/TORvK0V4bI
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+**Returning to the neuron basis for interpretability, part 1: Answering three objections**
+
+<!-- radar-text link_card.description -->
+> Neurons are more interpretable than the field assumes: three standard objections to reading a model through its neurons turn out weaker than thought.
 
 **Links** · <https://alignment.anthropic.com/2026/neuron-basis-applications/> · <https://alignment.anthropic.com/2026/neuron-basis-theory/> · <https://t.co/TORvK0V4bI> · <https://t.co/cp8AeU8jt2>
 
@@ -323190,6 +323195,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY?format=jpg&amp;name=orig>)
+
+## [@jareddk · 2026-12-21T18:45:10+00:00](<https://x.com/i/status/2135084177964077098>)
+
+<!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","post_id":"2135084177964077098","post_url":"https://x.com/i/status/2135084177964077098","posted_at":"2026-12-21T18:45:10+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> One of the challenges with alignment is that the field is so new and evolves so rapidly that it's hard to establish a scientific consensus for safety standards. We're releasing "snapshots" of our alignment training and evaluation methods to help advance public understanding. As we learn more, we'll continue sharing our findings.
+
+**Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
+
+**Reposted by** @EvanHub · repost time unknown
 
 ## [@eigenrobot · 2026-12-21T18:50:31+00:00](<https://x.com/i/status/2135085525614686317>)
 
