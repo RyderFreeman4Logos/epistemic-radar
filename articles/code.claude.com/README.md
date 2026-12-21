@@ -6,6 +6,7 @@
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)
 - [Keep Claude working toward a goal - Claude Code Docs](Keep-Claude-working-toward-a-goal-Claude-Code-Docs--bd66aed653a74d7a.md)
+- [Legal and compliance - Claude Code Docs](Legal-and-compliance-Claude-Code-Docs--2d64f2bee337756d.md)
 - [Let Claude coordinate ongoing work with Projects - Claude Code Docs](Let-Claude-coordinate-ongoing-work-with-Projects-Claude-Code-Docs--2ab9e30c980da8d5.md)
 - [Manage multiple agents with agent view - Claude Code Docs](Manage-multiple-agents-with-agent-view-Claude-Code-Docs--022476a9ca3c1491.md)
 - [Model configuration - Claude Code Docs](Model-configuration-Claude-Code-Docs--26606ff148410b26.md)

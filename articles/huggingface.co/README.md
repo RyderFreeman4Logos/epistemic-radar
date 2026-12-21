@@ -50,6 +50,7 @@
 - [meta-models/Muse-Glimmer-1.5-30B · Hugging Face](meta-models-Muse-Glimmer-1-5-30B-Hugging-Face--ff6a9d3ae94fffbf.md)
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [nihui-szyl/h3-ncnn · Hugging Face](nihui-szyl-h3-ncnn-Hugging-Face--58f1cb7bee625b46.md)
+- [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--f468eccc0677261c.md)
 - [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-GGUF-Hugging-Face--cab0446e3971b2de.md)
 - [orcarouter/Flint-v1.1-abliterated · Hugging Face](orcarouter-Flint-v1-1-abliterated-Hugging-Face--7478618be8d6a406.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)

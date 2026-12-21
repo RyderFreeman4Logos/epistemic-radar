@@ -7,3 +7,4 @@
 - [One Layer, All Storage | Apache OpenDAL™](One-Layer-All-Storage-Apache-OpenDALTM--7db3cb9889136140.md)
 - [Yan Tingwang · Contributor No. 0458 | Apache OpenDAL™](Yan-Tingwang-Contributor-No-0458-Apache-OpenDALTM--89282aca19742cb7.md)
 - [ran · Contributor No. 0031 | Apache OpenDAL™](ran-Contributor-No-0031-Apache-OpenDALTM--a2b837a84f1256a2.md)
+- [wangxiaolei · Contributor No. 0054 | Apache OpenDAL™](wangxiaolei-Contributor-No-0054-Apache-OpenDALTM--d9bbd032d7ffa618.md)

@@ -62,6 +62,7 @@
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--e6d49e451a2fbb40.md)
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--a77ab53c09cf9317.md)
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--caff6ede2c1bb588.md)
+- [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--47c73521e570e828.md)
 - [The Most Forbidden Technique](The-Most-Forbidden-Technique--358750cd554a68c0.md)
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--dfd0c4a9ff48988a.md)

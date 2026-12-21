@@ -1,5 +1,6 @@
 # langfuse.com
 
+- [AI is eating the AI engineering loop - Langfuse](AI-is-eating-the-AI-engineering-loop-Langfuse--d21a93614b1e9022.md)
 - [Agent Skill - Langfuse](Agent-Skill-Langfuse--595cc01f4bdbc70b.md)
 - [Blog - Langfuse](Blog-Langfuse--6ea6e283349c7b62.md)
 - [Catching conversation signals in Langfuse - Langfuse](Catching-conversation-signals-in-Langfuse-Langfuse--b8961eb8f58a0a7d.md)
