@@ -2,3 +2,4 @@
 
 - [All the details on Robert Downey Jr.’s ‘Doomsday’ watch, worth half a million dollars](All-the-details-on-Robert-Downey-Jr-s-Doomsday-watch-worth-half-a-million-dollars--935f6693cd192441.md)
 - [America needs AI competition, not Anthropic’s AI cartel](America-needs-AI-competition-not-Anthropic-s-AI-cartel--d0de2cf66cc8d4d9.md)
+- [Chef dies after being beaten to a pulp by boys and girl on NYC subway](Chef-dies-after-being-beaten-to-a-pulp-by-boys-and-girl-on-NYC-subway--b5e1857f5c596091.md)

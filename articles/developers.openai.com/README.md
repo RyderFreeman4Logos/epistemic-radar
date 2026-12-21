@@ -11,6 +11,7 @@
 - [MCP servers | OpenAI API](MCP-servers-OpenAI-API--8f086a24d994e466.md)
 - [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)
 - [Pricing | OpenAI API](Pricing-OpenAI-API--00eaf917ab1113cf.md)
+- [Prompt caching | OpenAI API](Prompt-caching-OpenAI-API--c86beef864f4e446.md)
 - [Prompting | OpenAI API](Prompting-OpenAI-API--be8e6f5f7cfac3c1.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--5c4b950aaeff3364.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--c787b99519f3a819.md)

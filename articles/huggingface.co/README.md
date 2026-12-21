@@ -40,6 +40,7 @@
 - [incoai/Inkling-2-Mini-DFlash2 · Hugging Face](incoai-Inkling-2-Mini-DFlash2-Hugging-Face--b7027bab72bf416c.md)
 - [jongstra/Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX · Hugging Face](jongstra-Muse-Glimmer-1-5-30B-Uncensored-QAD-Q4-MLX-Hugging-Face--0ebfa4e08a066889.md)
 - [kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 · Hugging Face](kindlingai-Kimi-K3-1-Pro-exlr8-k1p5-Hugging-Face--11c19ad6d33a802d.md)
+- [meta-models/Muse-Glimmer-1.5-30B · Hugging Face](meta-models-Muse-Glimmer-1-5-30B-Hugging-Face--ff6a9d3ae94fffbf.md)
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [nihui-szyl/h3-ncnn · Hugging Face](nihui-szyl-h3-ncnn-Hugging-Face--58f1cb7bee625b46.md)
 - [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-GGUF-Hugging-Face--cab0446e3971b2de.md)

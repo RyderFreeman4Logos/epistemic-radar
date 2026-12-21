@@ -26,6 +26,7 @@
 - [GitHub - Tencent/LoopForge: Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human appro](GitHub-Tencent-LoopForge-Self-hosted-workflows-for-coding-agent-delivery-Orchestrate-CodeBuddy-Codex-and-Claude-Code-wit--438083b2e386d259.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
+- [GitHub - chingswy/unrender: Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstructio](GitHub-chingswy-unrender-Agent-skill-that-turns-a-photo-into-Blender-Python-code-then-renders-it-photorealistically-in-C--051ceb5e5e73128a.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)

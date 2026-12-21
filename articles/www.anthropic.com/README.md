@@ -10,6 +10,7 @@
 - [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis](Claude-has-improved-on-a-longstanding-lower-bound-for-the-fraction-of-zeros-of-the-Riemann-zeta-function-that-satisfy-th--ad55208f067fb11b.md)
 - [Claude’s Constitution](Claude-s-Constitution--aca39f813eea9ac6.md)
 - [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--6c790a16de0afd2b.md)
+- [Detecting and preventing distillation attacks](Detecting-and-preventing-distillation-attacks--d3d38ded1c6032b4.md)
 - [Disrupting a deceptive recruitment operation](Disrupting-a-deceptive-recruitment-operation--8613b98d30c20058.md)
 - [Effective context engineering for AI agents](Effective-context-engineering-for-AI-agents--126e07cf0d684e03.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--7f7a70a676497580.md)
