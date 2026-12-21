@@ -7,6 +7,7 @@
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
+- [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--056ff38bd23ad342.md)

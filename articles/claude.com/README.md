@@ -9,6 +9,7 @@
 - [How Anthropic's engineers turn ideas into AI agents](How-Anthropic-s-engineers-turn-ideas-into-AI-agents--ef0258c6c89b6058.md)
 - [How the Claude Code team uses Artifacts](How-the-Claude-Code-team-uses-Artifacts--a7700370014aade4.md)
 - [MCP servers can now ship skills, run tasks, and more with Claude](MCP-servers-can-now-ship-skills-run-tasks-and-more-with-Claude--8befc30ac765ba8a.md)
+- [Seven security projects for defenders to start now](Seven-security-projects-for-defenders-to-start-now--a2f9643b686c8984.md)
 - [Switch to Claude without starting over](Switch-to-Claude-without-starting-over--e1ca3d8b517c4138.md)
 - [The AI-native SDLC playbook](The-AI-native-SDLC-playbook--95a2094aeeaf3ba5.md)
 - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](Updates-to-our-Usage-Policy-and-cyber-safeguards-for-cryptanalysis--bca5bf63b0e2abb5.md)

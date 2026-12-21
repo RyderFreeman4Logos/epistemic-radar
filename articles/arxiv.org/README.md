@@ -1,5 +1,6 @@
 # arxiv.org
 
+- [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)

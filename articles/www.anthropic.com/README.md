@@ -11,6 +11,7 @@
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
+- [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
