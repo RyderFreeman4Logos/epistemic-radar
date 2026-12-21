@@ -8,6 +8,7 @@
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
+- [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
