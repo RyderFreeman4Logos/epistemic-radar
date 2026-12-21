@@ -42,6 +42,7 @@
 - [Statement on the directive to suspend Fable 5 access](Statement-on-the-directive-to-suspend-Fable-5-access--001317287cdd9d97.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
 - [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
+- [The "think" tool for complex tool use](The-think-tool-for-complex-tool-use--4d418dad93eb839e.md)
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)

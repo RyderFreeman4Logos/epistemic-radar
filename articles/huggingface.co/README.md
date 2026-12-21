@@ -20,6 +20,7 @@
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
 - [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw · Hugging Face](Mia-AiLab-NemoChonk-Flash-422B-A24B-Preview-EXL3-1-75bpw-Hugging-Face--ce3f3756a2351772.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
+- [Nemotron-Labs-Cascade-3-30B-A3B EXL3-SC for TandemLLM - a 0xBakeer Collection](Nemotron-Labs-Cascade-3-30B-A3B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--e139256264d52803.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)

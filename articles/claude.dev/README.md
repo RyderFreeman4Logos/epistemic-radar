@@ -8,4 +8,5 @@
 - [Our PRs doubled every 45 days. Here's how code review kept up. / claude.dev Blog](Our-PRs-doubled-every-45-days-Here-s-how-code-review-kept-up-claude-dev-Blog--eb37794dd63cc888.md)
 - [Rethinking Claude Code best practices / claude.dev Blog](Rethinking-Claude-Code-best-practices-claude-dev-Blog--d38ba134a2f93f26.md)
 - [Safely scaling multi-agent teams with Claude Fable 5.2 / claude.dev Blog](Safely-scaling-multi-agent-teams-with-Claude-Fable-5-2-claude-dev-Blog--0f5ec30b7c5fb57a.md)
+- [The new rules of context engineering for Claude 5 generation models / claude.dev Blog](The-new-rules-of-context-engineering-for-Claude-5-generation-models-claude-dev-Blog--1cd5d2f8ba12a464.md)
 - [Unhobbling agent harnesses / claude.dev Blog](Unhobbling-agent-harnesses-claude-dev-Blog--52c6ac1f3c5a3558.md)
