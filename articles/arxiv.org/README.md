@@ -13,6 +13,7 @@
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
 - [Pixel is All You Need](Pixel-is-All-You-Need--1c9f657a42aa057c.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)
 - [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](Why-JEPA-and-LeJEPA-Can-Fail-at-Every-Global-Optimum-A-Mathematical-Impossibility-Result-for-Predictive-Representation-L--2c7eaae6ebc2fdcd.md)

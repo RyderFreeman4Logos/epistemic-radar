@@ -10,6 +10,7 @@
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
 - [People must remain in control of the future](People-must-remain-in-control-of-the-future--f0ce5b4c1fa8f945.md)
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
+- [Possible unverbalized collusion in confession monitors](Possible-unverbalized-collusion-in-confession-monitors--246ca2ae19fef0df.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)

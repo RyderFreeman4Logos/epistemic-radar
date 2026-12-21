@@ -5,6 +5,7 @@
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)
+- [Astra Is Hard to Monitor](Astra-Is-Hard-to-Monitor--dd4dd1125e659660.md)
 - [Being Against Handoverism](Being-Against-Handoverism--014b21c5b90843e0.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
