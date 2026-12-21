@@ -323001,6 +323001,29 @@
 
 **Reposted by** @ZilanQian · repost time unknown
 
+## [@chiefofautism · 2026-12-21T09:50:45+00:00](<https://x.com/i/status/2134949685878255775>)
+
+<!-- radar-post {"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"repost","post_id":"2134949685878255775","post_url":"https://x.com/i/status/2134949685878255775","posted_at":"2026-12-21T09:50:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"chiefofautism","id":"1945909917031731200","name":"chiefofautism"},"kind":"original","post_id":"2129492479011381535","post_url":"https://x.com/i/status/2129492479011381535","posted_at":"2026-12-06T08:25:45+00:00"},"quotes":"https://x.com/i/status/2129492479011381535","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> coding is literally now
+>
+> &amp;gt; neon writes code with helium subagents
+> &amp;gt; astra generate only 3d and act very snobbish on any other tasks
+> &amp;gt; opus just ban you for asking anything
+
+**Quote** · <https://x.com/i/status/2129492479011381535>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@chiefofautism · 2026-12-06T08:25:45+00:00](<https://x.com/i/status/2129492479011381535>) · Quoted by [@chiefofautism](<https://x.com/i/status/2134949685878255775>)
+
+<!-- radar-text quote_post.text -->
+> coding is literally now
+>
+> &amp;gt; claude writes a slop
+> &amp;gt; switch to the neon to clean slop
+
 ## [@yume_arasaki · 2026-12-21T11:04:59+00:00](<https://x.com/i/status/2134968369065377944>)
 
 <!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/REXL3/REXL3/issues/87","https://github.com/REXL3/REXL3/pull/235","https://github.com/REXL3/REXL3/pull/238","https://github.com/REXL3/REXL3/releases/tag/v0.1.5","https://huggingface.co/r0b0tlab","https://huggingface.co/vcruz305","https://t.co/4LW6nWKnaz","https://t.co/68NMaVAUEg","https://t.co/7gryPGx4hA","https://t.co/BZbOMucVKH","https://t.co/GNq3QIHDy2","https://t.co/QgpVCZncOs","https://t.co/Y8KgRwmEXZ","https://t.co/e93L9mlzUa","https://t.co/ivvuAf3NuL","https://t.co/kHX1gVVULG","https://x.com/ViC305/status/2133606901271449841","https://x.com/WescheNex1q/status/2133772454732402773","https://x.com/WescheNex1q/status/2134839774431072566"],"post_id":"2134968369065377944","post_url":"https://x.com/i/status/2134968369065377944","posted_at":"2026-12-21T11:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133772454732402773","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -323891,16 +323914,33 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFh1NHbEAAdk2K?format=jpg&amp;name=orig>)
 
+## [@aliceisplaying · 2026-12-21T19:33:10+00:00](<https://x.com/i/status/2135096255936385356>)
+
+<!-- radar-post {"author":{"handle":"aliceisplaying","id":"1294737900236681223","name":"alice"},"kind":"repost","links":["https://t.co/oLrMk2eMoc"],"media":[{"height":384,"id":"2135096250781302784","type":"photo","url":"https://pbs.twimg.com/media/HaFiulUWgAAGpCM.png","width":1120}],"post_id":"2135096255936385356","post_url":"https://x.com/i/status/2135096255936385356","posted_at":"2026-12-21T19:33:10+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> yeah sure that's sens— wait what https://t.co/oLrMk2eMoc
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/oLrMk2eMoc>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFiulUWgAAGpCM?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFiulUWgAAGpCM.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFiulUWgAAGpCM?format=png&amp;name=orig>)
+
 ## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
 
-<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations.
 >
 > Here, it used code to build one continuous zoom from a redwood forest down to the atoms, with a scale bar showing the zoom level. https://t.co/YEJS7F7eEh
 
-**Reply to** · <https://x.com/i/status/2135097190540304471>
+**Reply to** · <https://x.com/i/status/2135097190540304471> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -323911,48 +323951,6 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg>)](<https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg>)
-
-### [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097190540304471>) · Reply context for [@claudeai](<https://x.com/i/status/2135097194029949001>)
-
-<!-- radar-text reply_post.text -->
-> At present the models’ safeguards are conservative, and we know they might prevent some users from doing valuable work.
->
-> We’d rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm. https://t.co/5IHAE17agv
-
-**Reply to** · <https://x.com/i/status/2135097188522901882>
-
-**Links** · <https://t.co/5IHAE17agv>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD?format=png&amp;name=orig>)
-
-#### [@claudeai · 2026-12-21T19:36:52+00:00](<https://x.com/i/status/2135097188522901882>) · Reply context for [@claudeai](<https://x.com/i/status/2135097190540304471>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task.
->
-> Sonnet 5.6 provides substantially better results than Sonnet 5.5. For cost-sensitive use cases, setting effort to Low reduces costs while still producing stronger results than Sonnet 5.5. https://t.co/fdMQLUbpBi
-
-**Reply to** · <https://x.com/i/status/2135097186740224220> · shown elsewhere
-
-**Links** · <https://t.co/fdMQLUbpBi>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd?format=png&amp;name=orig>)
-
-[![Photo 2](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0?format=jpg&amp;name=orig>)
-
-[![Photo 3](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png>)
-
-[Original image](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou?format=png&amp;name=orig>)
 
 ## [@SemiAnalysis_ · 2026-12-21T19:40:05+00:00](<https://x.com/i/status/2135097998149394837>)
 
@@ -324021,6 +324019,42 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@kindgracekind · 2026-12-21T20:05:50+00:00](<https://x.com/i/status/2135104476113723673>)
+
+<!-- radar-post {"author":{"handle":"kindgracekind","id":"1740153535931486208","name":"Grace"},"kind":"repost","links":["https://t.co/OjejTaVP92"],"media":[{"height":343,"id":"2135104145270910976","type":"photo","url":"https://pbs.twimg.com/media/HaFp6GlWMAAKXXN.jpg","width":1000}],"post_id":"2135104476113723673","post_url":"https://x.com/i/status/2135104476113723673","posted_at":"2026-12-21T20:05:50+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Things you do when you’re the good guys https://t.co/OjejTaVP92
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/OjejTaVP92>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFp6GlWMAAKXXN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFp6GlWMAAKXXN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFp6GlWMAAKXXN?format=jpg&amp;name=orig>)
+
+## [@chaotictransfem · 2026-12-21T20:20:20+00:00](<https://x.com/i/status/2135108125531291945>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","links":["https://t.co/72Qj6tZXdr"],"media":[{"height":1232,"id":"2135107790523748353","type":"photo","url":"https://pbs.twimg.com/media/HaFtOSNWUAEjZFz.jpg","width":1450}],"post_id":"2135108125531291945","post_url":"https://x.com/i/status/2135108125531291945","posted_at":"2026-12-21T20:20:20+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135095219469045944","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> i'm done btw. have fun trying to stop discoveries from spreading. https://t.co/72Qj6tZXdr
+
+**Quote** · <https://x.com/i/status/2135095219469045944> · shown elsewhere
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/72Qj6tZXdr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFtOSNWUAEjZFz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFtOSNWUAEjZFz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFtOSNWUAEjZFz?format=jpg&amp;name=orig>)
+
 ## [@Tim_Hua_ · 2026-12-21T20:20:51+00:00](<https://x.com/i/status/2135108258260279462>)
 
 <!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2135108258260279462","post_url":"https://x.com/i/status/2135108258260279462","posted_at":"2026-12-21T20:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097431272693850","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -324066,6 +324100,36 @@
 **Quote** · <https://x.com/i/status/2135081400110104873> · archived separately
 
 **Reposted by** @robertwiblin · repost time unknown
+
+## [@ryanvogel · 2026-12-21T20:32:23+00:00](<https://x.com/i/status/2135111159552397592>)
+
+<!-- radar-post {"author":{"handle":"ryanvogel","id":"1590716769433427968","name":"vogel"},"kind":"repost","links":["https://t.co/DlCCiBtYLB"],"media":[{"height":1800,"id":"2135111130464870400","type":"photo","url":"https://pbs.twimg.com/media/HaFwQsdXYAA2lbX.png","width":2400}],"post_id":"2135111159552397592","post_url":"https://x.com/i/status/2135111159552397592","posted_at":"2026-12-21T20:32:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> i just wanted to share some extremely high risk dangerous prompts that I ran on Opus 5.6 https://t.co/DlCCiBtYLB
+
+**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/DlCCiBtYLB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFwQsdXYAA2lbX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFwQsdXYAA2lbX.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFwQsdXYAA2lbX?format=png&amp;name=orig>)
+
+## [@wightmanr · 2026-12-21T21:17:03+00:00](<https://x.com/i/status/2135122401230983247>)
+
+<!-- radar-post {"author":{"handle":"wightmanr","id":"557902603","name":"Ross Wightman"},"kind":"repost","post_id":"2135122401230983247","post_url":"https://x.com/i/status/2135122401230983247","posted_at":"2026-12-21T21:17:03+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Yes, Opus 5.6 is completely useless for me. It won't let me work on my OCR modelling / training lib. Flat out rejected.
+>
+> I don't see them winning back many subs in this community?
+
+**Reposted by** @_lyraaaa_ · repost time unknown
 
 ## [@willdepue · 2026-12-21T21:52:06+00:00](<https://x.com/i/status/2135131222158254119>)
 
