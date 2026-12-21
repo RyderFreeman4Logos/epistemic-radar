@@ -10,6 +10,7 @@
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--056ff38bd23ad342.md)
+- [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 · Hugging Face](kindlingai-Kimi-K3-1-Pro-exlr8-k1p5-Hugging-Face--11c19ad6d33a802d.md)

@@ -1,3 +1,4 @@
 # nickbostrom.com
 
 - [Global Policy Volume 10 . Issue 4 . November 2019](Global-Policy-Volume-10-Issue-4-November-2019--ff33b69f71ec348c.md)
+- [T HE S UPERINTELLIGENT W ILL : M OTIVATION AND](T-HE-S-UPERINTELLIGENT-W-ILL-M-OTIVATION-AND--3e1f64166f21d55f.md)

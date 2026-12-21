@@ -8,6 +8,7 @@
 - [GitHub - RuoJi6/ARTEX: Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.](GitHub-RuoJi6-ARTEX-Autumn-27-ARTEX-原始仓库开发者-现继续维护开源版本-Original-repo-developer-of-Autumn--2e945d2f18711190.md)
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--5e9a4d61796460dc.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
+- [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f09487d1ebbc4be2.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f142c2bdfb13f8ee.md)
 - [GitHub - wquguru/cine-director: 顶级视频创意工作者的SKILL（蒸馏版）](GitHub-wquguru-cine-director-顶级视频创意工作者的SKILL-蒸馏版--02e178e01f470994.md)
