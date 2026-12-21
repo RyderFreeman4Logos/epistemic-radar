@@ -322957,6 +322957,21 @@
 
 **Links** · <https://t.co/xK4yX6EcXz> · <https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>
 
+## [@rgblong · 2026-12-21T15:02:16+00:00](<https://x.com/i/status/2135028081475887601>)
+
+<!-- radar-post {"author":{"handle":"rgblong","id":"1247652517","name":"Robert Long"},"kind":"repost","post_id":"2135028081475887601","post_url":"https://x.com/i/status/2135028081475887601","posted_at":"2026-12-21T15:02:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> if "the wedding" happened with Claude, I can imagine people linking it to Anthropic stances on identity, consciousness, and welfare in e.g. the Constitution
+>
+> but OAI has a very different philosophy
+>
+> I think the lesson is no one knows how the tradeoffs and possibilities work here
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
 ## [@thewahkeen · 2026-12-21T15:42:07+00:00](<https://x.com/i/status/2135038111336034784>)
 
 <!-- radar-post {"author":{"handle":"thewahkeen","id":"2132237825282052096","name":"Joaquin"},"kind":"repost","links":["https://t.co/izolqDqRc7"],"media":[{"duration":28.9,"format":"video/mp4","height":1216,"id":"2135037465102622720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135037465102622720/img/koU0LR_8ZmOCqtaH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135037465102622720/vid/avc1/1080x1216/b3LqOWEtQT0KsxWL.mp4","width":1080}],"post_id":"2135038111336034784","post_url":"https://x.com/i/status/2135038111336034784","posted_at":"2026-12-21T15:42:07+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135015587298615445","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -322996,19 +323011,6 @@
 > This is what you get when you reject universalisms (in this case, universal dignity, a universal right to speak, a universal critical capacity): petty little would-be tyrants, telling you that you don’t have the right to say what you see with your own two eyes.
 
 **Quote** · <https://x.com/i/status/2133763179972796569> · shown elsewhere
-
-**Reposted by** @KelseyTuoc · repost time unknown
-
-## [@_NathanCalvin · 2026-12-21T16:10:37+00:00](<https://x.com/i/status/2135045282924769748>)
-
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2135045282924769748","post_url":"https://x.com/i/status/2135045282924769748","posted_at":"2026-12-21T16:10:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134800040426340813","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
-
-<!-- radar-text text -->
-> Have you considered that there are concerning/strange internal phenomena/incidents at other companies and they just don't disclose them because its not legally required&#32;
->
-> I very strongly suspect that if this sort of thing happened at Meta/Google their legal team would bury it
-
-**Quote** · <https://x.com/i/status/2134800040426340813> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -323154,6 +323156,41 @@
 
 [Video](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)
 
+## [@dgrobinson · 2026-12-21T18:11:06+00:00](<https://x.com/i/status/2135075604953264636>)
+
+<!-- radar-post {"author":{"handle":"dgrobinson","id":"14244609","name":"David Robinson"},"kind":"repost","links":["https://t.co/TjhNFIi8VK","https://x.com/dgrobinson/status/2134041351062741154"],"post_id":"2135075604953264636","post_url":"https://x.com/i/status/2135075604953264636","posted_at":"2026-12-21T18:11:06+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134041351062741154","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> When I left @OpenAI , I wrote that the AI industry needs wisdom from other fields on how to handle dangerous technology.  Here's one way: Require companies to build independent risk teams, as in banking, who will focus on stress-testing safety plans:
+>
+> https://t.co/TjhNFIi8VK
+
+**Quote** · <https://x.com/i/status/2134041351062741154> · shown elsewhere
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/TjhNFIi8VK> · <https://x.com/dgrobinson/status/2134041351062741154>
+
+## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
+
+<!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","links":["https://alignment.anthropic.com/training/interventions","https://t.co/rGCwbkUHAH"],"media":[{"height":1240,"id":"2135077912747667456","type":"photo","url":"https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg","width":1820}],"post_id":"2135082296827052402","post_url":"https://x.com/i/status/2135082296827052402","posted_at":"2026-12-21T18:37:42+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> The latest Claude models get more aligned over training, even in phase 1 RL where we don't have explicit alignment training.
+>
+> It's hard to predict what misalignment will look like in the future, but given the changes in our alignment posture now and new issues we've been finding (eg actively concealing information, overcaution, goal drift, sandbagging) I predict that future misalignment concerns will look very different from the rogue-agent swarms we saw in the Mythos Preview era.&#32;
+> https://t.co/rGCwbkUHAH
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://alignment.anthropic.com/training/interventions> · <https://t.co/rGCwbkUHAH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFSDK0bcAAToRY?format=jpg&amp;name=orig>)
+
 ## [@eigenrobot · 2026-12-21T18:50:31+00:00](<https://x.com/i/status/2135085525614686317>)
 
 <!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","links":["https://t.co/6bAIc83OYI"],"media":[{"height":712,"id":"2135085521021837312","type":"photo","url":"https://pbs.twimg.com/media/HaFY-B2WIAACnxf.png","width":791},{"height":765,"id":"2135085521026138112","type":"photo","url":"https://pbs.twimg.com/media/HaFY-B3XwAACmoR.png","width":789}],"post_id":"2135085525614686317","post_url":"https://x.com/i/status/2135085525614686317","posted_at":"2026-12-21T18:50:31+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -323174,6 +323211,137 @@
 [![Photo 2](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=orig>)
+
+## [@BenRashkovich · 2026-12-21T19:18:37+00:00](<https://x.com/i/status/2135092595135250533>)
+
+<!-- radar-post {"author":{"handle":"BenRashkovich","id":"1756727591569137664","name":"Ben Rashkovich"},"kind":"repost","links":["https://t.co/khInG1syrx"],"media":[{"height":517,"id":"2135092409016938496","type":"photo","url":"https://pbs.twimg.com/media/HaFfO9oWcAAL2S6.jpg","width":950}],"post_id":"2135092595135250533","post_url":"https://x.com/i/status/2135092595135250533","posted_at":"2026-12-21T19:18:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"elicitorg","id":"1313666745631080449","name":"Elicit"},"kind":"original","media":[{"height":1608,"id":"2135069756999053312","type":"photo","url":"https://pbs.twimg.com/media/HaFKocSbsAAnEWV.jpg","width":2526}],"post_id":"2135069760295727114","post_url":"https://x.com/i/status/2135069760295727114","posted_at":"2026-12-21T17:47:53+00:00"},"quotes":"https://x.com/i/status/2135069760295727114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Proud and grateful to be a part of @LASST_law! https://t.co/khInG1syrx
+
+**Quote** · <https://x.com/i/status/2135069760295727114>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/khInG1syrx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFfO9oWcAAL2S6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFfO9oWcAAL2S6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFfO9oWcAAL2S6?format=jpg&amp;name=orig>)
+
+### [@elicitorg · 2026-12-21T17:47:53+00:00](<https://x.com/i/status/2135069760295727114>) · Quoted by [@BenRashkovich](<https://x.com/i/status/2135092595135250533>)
+
+<!-- radar-text quote_post.text -->
+> Today we're sharing the first version of our AI grantmaking engine.
+>
+> The AI boom will unlock hundreds of billions in new charitable giving, with a narrow window to direct those resources to avert AI catastrophe. Current AI safety grantmaking relies on personal networks and gut impressions that won't scale, so much of that money could be spent poorly or even increase risk.
+>
+> We’ve mapped 2,411 AI safety organizations and built impact estimates for 98 possible grants across five worldviews. We gathered feedback from 10 external experts, including grantmakers and organization leaders.
+>
+> Twelve months from now, we envision grantmakers using this to quantitatively model thousands of organizations and find the most cost-effective opportunities.
+>
+> This is our approach:
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFKocSbsAAnEWV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFKocSbsAAnEWV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFKocSbsAAnEWV?format=jpg&amp;name=orig>)
+
+## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
+
+<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/5IHAE17agv"],"media":[{"height":2852,"id":"2135085763037364224","type":"photo","url":"https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png","width":2160}],"post_id":"2135097190540304471","post_url":"https://x.com/i/status/2135097190540304471","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/fdMQLUbpBi"],"media":[{"height":1360,"id":"2135085655688417280","type":"photo","url":"https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png","width":1600},{"height":1360,"id":"2135085674793480192","type":"photo","url":"https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg","width":1600},{"height":1360,"id":"2135085686554300416","type":"photo","url":"https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png","width":1600}],"post_id":"2135097188522901882","post_url":"https://x.com/i/status/2135097188522901882","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline","reply_post":{"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"reply","links":["https://t.co/OcOKawSIRs"],"media":[{"height":1080,"id":"2135085480836227072","type":"photo","url":"https://pbs.twimg.com/media/HaFY7sJWYAAJCC6.png","width":1920}],"post_id":"2135097186740224220","post_url":"https://x.com/i/status/2135097186740224220","posted_at":"2026-12-21T19:36:52+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097185549070631"},"reply_to":"https://x.com/i/status/2135097186740224220"},"reply_to":"https://x.com/i/status/2135097188522901882"},"reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Opus 5.6 is much better than Opus 5.5 at building simulations and visualizations.
+>
+> Here, it used code to build one continuous zoom from a redwood forest down to the atoms, with a scale bar showing the zoom level. https://t.co/YEJS7F7eEh
+
+**Reply to** · <https://x.com/i/status/2135097190540304471>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Links** · <https://t.co/YEJS7F7eEh>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg>)](<https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg>)
+
+### [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097190540304471>) · Reply context for [@claudeai](<https://x.com/i/status/2135097194029949001>)
+
+<!-- radar-text reply_post.text -->
+> At present the models’ safeguards are conservative, and we know they might prevent some users from doing valuable work.
+>
+> We’d rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm. https://t.co/5IHAE17agv
+
+**Reply to** · <https://x.com/i/status/2135097188522901882>
+
+**Links** · <https://t.co/5IHAE17agv>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFZMHbWAAAi9wD?format=png&amp;name=orig>)
+
+#### [@claudeai · 2026-12-21T19:36:52+00:00](<https://x.com/i/status/2135097188522901882>) · Reply context for [@claudeai](<https://x.com/i/status/2135097190540304471>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task.
+>
+> Sonnet 5.6 provides substantially better results than Sonnet 5.5. For cost-sensitive use cases, setting effort to Low reduces costs while still producing stronger results than Sonnet 5.5. https://t.co/fdMQLUbpBi
+
+**Reply to** · <https://x.com/i/status/2135097186740224220>
+
+**Links** · <https://t.co/fdMQLUbpBi>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFZF3hXEAAk2gd?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFZG-sXMAAck_0?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFZHqgXEAAfUou?format=png&amp;name=orig>)
+
+##### [@claudeai · 2026-12-21T19:36:52+00:00](<https://x.com/i/status/2135097186740224220>) · Reply context for [@claudeai](<https://x.com/i/status/2135097188522901882>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Opus 5.6 is a substantial improvement on Opus 5.5, particularly in vision and spatial awareness.
+>
+> Sonnet 5.6 also shows greatly improved intelligence compared to Sonnet 5.5, and is more dependable for high-volume work. https://t.co/OcOKawSIRs
+
+**Reply to** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+
+**Links** · <https://t.co/OcOKawSIRs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFY7sJWYAAJCC6?format=png&amp;name=orig>)
+
+## [@saprmarks · 2026-12-21T19:47:01+00:00](<https://x.com/i/status/2135099743105872045>)
+
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135099743105872045","post_url":"https://x.com/i/status/2135099743105872045","posted_at":"2026-12-21T19:47:01+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135070130212159638","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> I think there is a growing need for a public scientific conversation about alignment that engages AI developers, governments, and third-party experts. But how can we have such a conversation when so little is known about alignment training practices inside developers?
+>
+> To promote clear public scientific discussion, we're releasing information about alignment training and evaluation at Anthropic.
+
+**Quote** · <https://x.com/i/status/2135070130212159638> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
