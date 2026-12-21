@@ -322453,6 +322453,131 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@OpenAI · 2026-12-21T14:08:05+00:00](<https://x.com/i/status/2135014448427565210>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+>
+> The first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:
+> - Chip design
+> - Kernel optimization
+> - Software engineering
+> - Animation and game development
+> - Physical engineering
+> - Forecasting and quantitative research
+> - Cosmology
+> - Particle physics
+> …and more.
+>
+> To help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.
+>
+> We named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.
+>
+> Voyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.
+>
+> https://t.co/iAyjKBPaJU
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://openai.com/index/voyager> · <https://t.co/iAyjKBPaJU>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg>)](<https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg>)
+
+## [@OpenAI · 2026-12-21T14:08:06+00:00](<https://x.com/i/status/2135014450201866431>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["http://www.openai.com/index/gpt-ada-physics","https://t.co/9XG0fVJrph"],"media":[{"duration":139.973,"format":"video/mp4","height":1080,"id":"2135011059149025280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4","width":1920}],"post_id":"2135014450201866431","post_url":"https://x.com/i/status/2135014450201866431","posted_at":"2026-12-21T14:08:06+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.
+>
+> GPT-Ada has already been expanding our understanding of the world and the universe.
+>
+> It’s helped physicists make progress on decades-old problems in cosmology and particle physics. Two new preprints describe their discoveries.
+>
+> https://t.co/9XG0fVJrph
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <http://www.openai.com/index/gpt-ada-physics> · <https://t.co/9XG0fVJrph>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg>)](<https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg>)
+
+## [@polynoamial · 2026-12-21T14:19:26+00:00](<https://x.com/i/status/2135017304492564807>)
+
+<!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","links":["https://t.co/FI2fexQ9Ul","https://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20"],"media":[{"height":1023,"id":"2135017232019128320","type":"photo","url":"https://pbs.twimg.com/media/HaEa3FfWgAAPTSp.jpg","width":1760}],"post_id":"2135017304492564807","post_url":"https://x.com/i/status/2135017304492564807","posted_at":"2026-12-21T14:19:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"original","media":[{"height":930,"id":"2008259024182222848","type":"photo","url":"https://pbs.twimg.com/media/G97E8TlaoAAs0mj.jpg","width":1720}],"post_id":"2008277764093157623","post_url":"https://x.com/i/status/2008277764093157623","posted_at":"2026-01-05T20:41:45+00:00"},"quotes":"https://x.com/i/status/2008277764093157623","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.
+>
+> For the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.
+>
+> What surprised me most was the new model’s ability to do interesting, original AI research.
+>
+> A major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.
+>
+> Fortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.
+>
+> But which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.
+>
+> The model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.
+>
+> This change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.
+>
+> I never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.
+>
+> In the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that "LLMs aren’t at that level yet." Less than a year later, they are at that level.
+>
+> I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.
+>
+> I want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.
+>
+> Fine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of &#91;+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of &#91;-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of &#91;+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of &#91;+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.
+>
+> https://t.co/FI2fexQ9Ul
+
+**Quote** · <https://x.com/i/status/2008277764093157623>
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/FI2fexQ9Ul> · [https://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&amp;s=20](<https://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&amp;s=20>)
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaEa3FfWgAAPTSp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaEa3FfWgAAPTSp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaEa3FfWgAAPTSp?format=jpg&amp;name=orig>)
+
+### [@polynoamial · 2026-01-05T20:41:45+00:00](<https://x.com/i/status/2008277764093157623>) · Quoted by [@polynoamial](<https://x.com/i/status/2135017304492564807>)
+
+<!-- radar-text quote_post.text -->
+> I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare.
+>
+> Overall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust them. They'd make mistakes and encounter bugs, but rather than acknowledging it they'd often think it wasn't a big deal or, on occasion, just straight up try to gaslight me into thinking nothing is wrong.
+>
+> In one memorable debugging session with Claude Code I asked it, as a sanity check, what the expected value would be of an "always fold" strategy when the player has $100 in the pot. It told me that according to its algorithm, the EV was -$93. When I pointed out how strange that was, hoping it would realize on its own that there's a bug, it reassured me that $93 was close to $100 so it was probably fine. (Once I prompted it to specifically consider blockers as a potential issue, it acknowledged that the algorithm indeed wasn't accounting for them properly.) Codex was not much better on this, and ran into its own set of (interestingly) distinct bugs and algorithmic mistakes that I had to carefully work through. Fortunately, I was able to work through these because I'm an expert on poker solvers, but I don't think there are many other people that could have succeeded at making this solver by using AI coding tools.
+>
+> The most frustrating experience was making a GUI. After a dozen back-and-forths, neither Codex nor Claude Code were able to make the frontend I requested, though Claude Code's was at least prettier. I'm inexperienced at frontend, so perhaps what I was asking for simply wasn't possible, but if that was the case then I wish they would have *told* me it was difficult or impossible instead of repeatedly making broken implementations or things I didn't request. It highlighted to me how there's still a big difference between working with a human teammate and working with an AI.
+>
+> After the initial implementations were complete and debugged, I asked Codex and Claude Code to create optimized C++ versions. On this, Codex did surprisingly well. Its C++ version was 6x faster than Claude Code's (even after multiple iterations of prompting for further optimizations). Codex's optimizations still weren't as good as what I could make, but then again I spent 6 years of PhD making poker bots. Overall, I thought Codex did an impressive job on this.
+>
+> My final request was asking the AIs if they could come up with novel algorithms that could solve NLTH rivers even faster. Neither succeeded at this, which was not surprising. LLMs are getting better quickly, but developing novel algorithms for this sort of thing is a months-long research project for a human expert. LLMs aren't at that level yet.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj?format=jpg&amp;name=orig>)
+
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
