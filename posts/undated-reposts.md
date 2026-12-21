@@ -312947,6 +312947,15 @@
 
 **Reposted by** @dotey · repost time unknown
 
+## [@jankulveit · 2026-12-18T17:17:39+00:00](<https://x.com/i/status/2133974990643253733>)
+
+<!-- radar-post {"author":{"handle":"jankulveit","id":"2803227620","name":"Jan Kulveit"},"kind":"repost","post_id":"2133974990643253733","post_url":"https://x.com/i/status/2133974990643253733","posted_at":"2026-12-18T17:17:39+00:00","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> How do LLMs represent us, "the User"? We look into it in a new paper from ACS on "Usersonas", user representations in LLMs. A bunch of the results surprised me 🧵
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@AndyMasley · 2026-12-18T17:20:53+00:00](<https://x.com/i/status/2133975803469934905>)
 
 <!-- radar-post {"author":{"handle":"AndyMasley","id":"3221956309","name":"Andy Masley"},"kind":"repost","post_id":"2133975803469934905","post_url":"https://x.com/i/status/2133975803469934905","posted_at":"2026-12-18T17:20:53+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -319495,6 +319504,47 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ-QCsyaMAAzqhX?format=jpg&amp;name=orig>)
 
+## [@HumanHarlan · 2026-12-20T10:39:43+00:00](<https://x.com/i/status/2134599623893491868>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","links":["https://t.co/LBUlLc9YQH"],"media":[{"height":1197,"id":"2134597774754902016","type":"photo","url":"https://pbs.twimg.com/media/HZ-dXdaa8AAg16Q.jpg","width":1197},{"height":1152,"id":"2134597943521148929","type":"photo","url":"https://pbs.twimg.com/media/HZ-dhSHbgAEST-8.jpg","width":1152}],"post_id":"2134599623893491868","post_url":"https://x.com/i/status/2134599623893491868","posted_at":"2026-12-20T10:39:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"quote","post_id":"2134565446372454443","post_url":"https://x.com/i/status/2134565446372454443","posted_at":"2026-12-20T08:23:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tylerpalmer","id":"111447706","name":"Tyler Palmer"},"kind":"quote","post_id":"2134551577235259705","post_url":"https://x.com/i/status/2134551577235259705","posted_at":"2026-12-20T07:28:48+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134530888813994133"},"quotes":"https://x.com/i/status/2134551577235259705"},"quotes":"https://x.com/i/status/2134565446372454443","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I am so sick of the gatekeeping and gaslighting that AI risk denialists do on this website.
+>
+> An AI insider speaks up about the danger? Taylor will dismiss them as brainwashed cultists.
+>
+> An outsider speaks up? Taylor will dismiss them as unqualified. https://t.co/LBUlLc9YQH
+
+**Quote** · <https://x.com/i/status/2134565446372454443>
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/LBUlLc9YQH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ-dXdaa8AAg16Q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-dXdaa8AAg16Q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-dXdaa8AAg16Q?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ-dhSHbgAEST-8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ-dhSHbgAEST-8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ-dhSHbgAEST-8?format=jpg&amp;name=orig>)
+
+### [@TaylorLorenz · 2026-12-20T08:23:55+00:00](<https://x.com/i/status/2134565446372454443>) · Quoted by [@HumanHarlan](<https://x.com/i/status/2134599623893491868>)
+
+<!-- radar-text quote_post.text -->
+> Unfortunately we saw this exact same playbook with social media. Ignorant actors make slopulist comments about vague unproven “dangers” of a new tech, and what they’re ultimately lobbying for is corporate consolidation and mass surveillance. They should stick to reading scripts
+
+**Quote** · <https://x.com/i/status/2134551577235259705>
+
+#### [@tylerpalmer · 2026-12-20T07:28:48+00:00](<https://x.com/i/status/2134551577235259705>) · Quoted by [@TaylorLorenz](<https://x.com/i/status/2134565446372454443>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> i think it’s dangerous for celebrities to speak on subjects they’re not experts in. and i think it’s dangerous for the public to give their activism weight. if you have a platform from making films, speak to the public about making films. that’s what you know and that’s what we trust you on. you don’t call your barber for tax advice, don’t call a movie star for ai advice.
+
+**Quote** · <https://x.com/i/status/2134530888813994133> · archived separately
+
 ## [@ViC305 · 2026-12-20T11:00:05+00:00](<https://x.com/i/status/2134604746191499356>)
 
 <!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","media":[{"height":1536,"id":"2134593180565921792","type":"photo","url":"https://pbs.twimg.com/media/HZ-ZMCuaYAAFusJ.jpg","width":2048}],"post_id":"2134604746191499356","post_url":"https://x.com/i/status/2134604746191499356","posted_at":"2026-12-20T11:00:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LYSIOS","id":"1985746267121860608","name":"Lysios"},"kind":"original","link_card":{"title":"OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face","url":"https://t.co/mUQQWcrlp3"},"links":["https://huggingface.co/OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED","https://t.co/PkUbizD3qq","https://t.co/mUQQWcrlp3"],"post_id":"2134458576286658925","post_url":"https://x.com/i/status/2134458576286658925","posted_at":"2026-12-20T01:19:15+00:00"},"quotes":"https://x.com/i/status/2134458576286658925","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -322353,6 +322403,28 @@
 
 **Links** · <http://SlowMist.AI> · <https://explorer.tac.build/tx/0x6dda86b2e91295b697ac7beac4dc2e3f00e789c20cbb4bdcdaf7407cb7e3e7c2> · <https://t.co/0x76FrZCht> · <https://t.co/Mz5jOnx997>
 
+## [@tutticue · 2026-12-21T06:51:55+00:00](<https://x.com/i/status/2134904680652157113>)
+
+<!-- radar-post {"author":{"handle":"tutticue","id":"2114716561080467456","name":"Tutti Cue"},"kind":"repost","links":["https://t.co/jqkTuVhzPH"],"media":[{"height":580,"id":"2134904417778335744","type":"photo","url":"https://pbs.twimg.com/media/HaC0QbsXAAAA8pG.png","width":609}],"post_id":"2134904680652157113","post_url":"https://x.com/i/status/2134904680652157113","posted_at":"2026-12-21T06:51:55+00:00","repost_time":null,"reposted_by":[{"handle":"yucheng","id":"1413340227687571456","name":"Yucheng \"YC\" Liu | ✈️ CES 27"}]} -->
+
+<!-- radar-text text -->
+> Brand: We only want creators with 100K+ followers.
+> Me：
+> → 1.26M effective views
+> → 6,400 engagements
+> → ~2,000 sign-ups reported by the brand
+> → #1 Product of the Day on Product Hunt https://t.co/jqkTuVhzPH
+
+**Reposted by** @yucheng · repost time unknown
+
+**Links** · <https://t.co/jqkTuVhzPH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaC0QbsXAAAA8pG?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaC0QbsXAAAA8pG.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaC0QbsXAAAA8pG?format=png&amp;name=orig>)
+
 ## [@SlowMist_Team · 2026-12-21T07:01:04+00:00](<https://x.com/i/status/2134906986147848460>)
 
 <!-- radar-post {"author":{"handle":"SlowMist_Team","id":"988385053800517632","name":"SlowMist"},"kind":"repost","links":["http://SlowMist.AI","http://doge.gay","https://etherscan.io/tx/0x6c83933ae749819110a34be2045e18d81b2d919de7da3c63f7ddfb7827a62b56","https://t.co/C55ETgX4TV","https://t.co/Mz5jOnwBjz","https://t.co/cvoh7tY48v"],"post_id":"2134906986147848460","post_url":"https://x.com/i/status/2134906986147848460","posted_at":"2026-12-21T07:01:04+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -322519,6 +322591,17 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@tradegal_ · 2026-12-21T09:33:34+00:00](<https://x.com/i/status/2134945361219219580>)
+
+<!-- radar-post {"author":{"handle":"tradegal_","id":"424726438","name":"Ricki Heicklen"},"kind":"repost","post_id":"2134945361219219580","post_url":"https://x.com/i/status/2134945361219219580","posted_at":"2026-12-21T09:33:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134767131770438125","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+
+<!-- radar-text text -->
+> … and then, kids, the Christmas pause that was supposed to last for just one day miraculously kept going for 8 days and nights, buying safety advocates enough time to institute robust longterm coordination mechanisms and save us from destruction
+
+**Quote** · <https://x.com/i/status/2134767131770438125> · archived separately
+
+**Reposted by** @TheZvi · repost time unknown
+
 ## [@NPC_Observer · 2026-12-21T09:50:02+00:00](<https://x.com/i/status/2134949508706341022>)
 
 <!-- radar-post {"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"repost","post_id":"2134949508706341022","post_url":"https://x.com/i/status/2134949508706341022","posted_at":"2026-12-21T09:50:02+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
@@ -322612,42 +322695,6 @@
 
 **Links** · <https://nostalgebraist.net/herschel-schoen/> · <https://t.co/q9JAJUox99>
 
-## [@TheZvi · 2026-12-21T12:42:50+00:00](<https://x.com/i/status/2134992994931449907>)
-
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2134992994931449907","post_url":"https://x.com/i/status/2134992994931449907","posted_at":"2026-12-21T12:42:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134856261208514948","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
-
-<!-- radar-text text -->
-> No. I am not saying 'evidence is not as important as prior and unfalsifiable philosophizing.'&#32;
->
-> But this tells me where I failed to communicate well enough, even though it was (checks post) the title of the entire damn post.&#32;
->
-> I am saying that THIS PARTICULAR form/piece of evidence that people point to does not update us in the direction you think it does.
->
-> As in, people say:
-> 1. No major physical damage yet caused by misaligned AIs. True.
-> 2. AIs in general more often do the things you want when told to, rather than doing some misaligned thing. True enough.
->
-> Yes. That is something I/we that are worried about misalignment very centrally predicted, including in several books and many many blog posts, as we explain why this is not reassuring.&#32;
->
-> Then various people try to say, incorrectly:
->
-> 3. This particular fact means you shouldn't worry, or should worry far less, about future more capable misaligned AIs.
-> 4. If you don't respond this way, that means you don't respond to evidence in general. Checkmate.
->
-> And what I'm trying to say is, #3 is just wrong. That's not what that particular piece of evidence means! And #4 is also just wrong. I and others have - in public - many updates both positively and negatively on evidence of behaviors of current LLMs and on other things. Just not much on this particular, expected, thing. Details matter, and big things matter, all the time. I discuss, explore, analyze them all the time. It's kind of a large part of what I do all day. Nor am I trying to have it both ways by updating exclusively on HF.&#32;
->
-> (I will avoid citing particular parallel other situations, where people made similar claims in a dumber fashion about other topics, to avoid the distraction of people talking about the ways they are disanalogous, but perhaps consider what they would be)
->
-> I did say all that, many times in many ways, here and over the years, and there are definitely a lot of people who very willfully are refusing to get this point, or who get the point but pretend not to get it, but also I could have centered the claim a lot more, and explained it more explicitly.&#32;
->
-> It should have been more of THE central point. I should have done what elite writers do and hammer it home 5+ times more explicitly.&#32;
->
-> Then, when we later see all the 'your reactions to this t-shirt are making a lot of claims already explicitly answered by this t-shirt, which admittedly does have several thousands words on it' reactions to my reaction, we would not be confused in any way.
-
-**Quote** · <https://x.com/i/status/2134856261208514948> · archived separately
-
-**Reposted by** @allTheYud · repost time unknown
-
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
 <!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135007606792139260","post_url":"https://x.com/i/status/2135007606792139260","posted_at":"2026-12-21T13:40:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134970327952400567","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -322719,6 +322766,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg>)](<https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg>)
+
+## [@tenobrus · 2026-12-21T14:16:26+00:00](<https://x.com/i/status/2135016548750258654>)
+
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> absolutely incredible PR positioning from openai here. they're releasing a past-frontier model *exclusively* to vetted partners, signaling they will continue to keep this tier of research capabilities out of public releases, and quite obviously *excluding* "pretraining/frontier model R&amp;D" from the list of areas it's being used for. all of that, and yet people will take this as somehow a commitment to open science and freedom, even though it's functionally identical to what anthropic is doing!
+
+**Quote** · <https://x.com/i/status/2135014448427565210> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaEaO3yW8AAO5tm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaEaO3yW8AAO5tm?format=jpg&amp;name=orig>)
 
 ## [@polynoamial · 2026-12-21T14:19:26+00:00](<https://x.com/i/status/2135017304492564807>)
 
@@ -322797,6 +322861,24 @@
 **Quote** · <https://x.com/i/status/2134959764945948871> · archived separately
 
 **Reposted by** @Blackwellboy · repost time unknown
+
+## [@David_Kasten · 2026-12-21T14:53:19+00:00](<https://x.com/i/status/2135025830883623101>)
+
+<!-- radar-post {"author":{"handle":"David_Kasten","id":"266564506","name":"dave kasten"},"kind":"repost","link_card":{"title":"SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI","url":"https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"},"links":["https://t.co/xK4yX6EcXz","https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"],"post_id":"2135025830883623101","post_url":"https://x.com/i/status/2135025830883623101","posted_at":"2026-12-21T14:53:19+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> I’m sure that all the VCs who were attacking Anthropic this weekend will similarly denounce OpenAI, right? They’re surely not just talking their books, of course.&#32;
+>
+> https://t.co/xK4yX6EcXz
+
+**Reposted by** @allTheYud · repost time unknown
+
+**SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI**
+
+<!-- radar-text link_card.description -->
+> A handful of AI executives are increasingly deciding who gets access to the highest levels of frontier intelligence and at what price.
+
+**Links** · <https://t.co/xK4yX6EcXz> · <https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>
 
 ## [@anujsaharan · 2026-12-21T16:45:31+00:00](<https://x.com/i/status/2135054068599103756>)
 
