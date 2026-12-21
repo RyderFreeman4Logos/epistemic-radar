@@ -18,6 +18,7 @@
 - [MiniMax M4 API — Pricing &amp; Benchmarks · OrcaRouter](MiniMax-M4-API-Pricing-Benchmarks-OrcaRouter--bf8e4db296e82e6a.md)
 - [OrcaPod | Hosted AI pentesting and red team harnesses](OrcaPod-Hosted-AI-pentesting-and-red-team-harnesses--273a8a92ee48315c.md)
 - [OrcaRouter — Built for Privacy and Security, on every AI Model &amp; API](OrcaRouter-Built-for-Privacy-and-Security-on-every-AI-Model-API--97f2df0a9e58650a.md)
+- [OrcaRouter の AI モデル — 1 つの API で 200 以上の LLM](OrcaRouter-の-AI-モデル-1-つの-API-で-200-以上の-LLM--c6f114eaa1356fe4.md)
 - [Qwen4 35B A3B Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Qwen4-35B-A3B-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--ec0c55e0c55b3065.md)
 - [Rent cloud GPUs by the hour | OrcaCompute | OrcaRouter](Rent-cloud-GPUs-by-the-hour-OrcaCompute-OrcaRouter--db75ef33b16615b9.md)
 - [Support — OrcaRouter](Support-OrcaRouter--04a2c9b78ec2ebc3.md)

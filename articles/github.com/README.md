@@ -33,6 +33,7 @@
 - [GitHub - wquguru/one-exit: Templates to pin Claude and Google Pay to one static residential proxy on Clash Party, Shadowrocket, and FlClash.](GitHub-wquguru-one-exit-Templates-to-pin-Claude-and-Google-Pay-to-one-static-residential-proxy-on-Clash-Party-Shadowrock--2e87b91ba347e1c9.md)
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
+- [Release TandemEngine 0.23.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-23-0-TandemLLM-TandemEngine--1d7179ef06d0d444.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)

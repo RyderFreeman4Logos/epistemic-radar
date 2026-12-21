@@ -15,6 +15,7 @@
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
+- [How to evaluate control measures for LLM agents? A trajectory from today to superintelligence](How-to-evaluate-control-measures-for-LLM-agents-A-trajectory-from-today-to-superintelligence--77a79f2c62da3b7c.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
 - [JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](JIT-Agent-Scaling-Harness-Intelligence-via-Just-in-Time-Harness-Evolution--a7512088b4188821.md)

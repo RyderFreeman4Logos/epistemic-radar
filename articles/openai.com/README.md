@@ -21,6 +21,7 @@
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
 - [OpenAI and AWS expand partnership at re:Invent](OpenAI-and-AWS-expand-partnership-at-re-Invent--3048bf3e024d45ff.md)
 - [OpenAI and Hugging Face partner to address security incident during model evaluation](OpenAI-and-Hugging-Face-partner-to-address-security-incident-during-model-evaluation--defb5561f78861b8.md)
+- [OpenAI announces leadership transition](OpenAI-announces-leadership-transition--fbd2bbd9c0bba501.md)
 - [OpenAI o1 System Card](OpenAI-o1-System-Card--634a76f14937f956.md)
 - [Our agreement with the Department of War](Our-agreement-with-the-Department-of-War--8811c32ed894535e.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
