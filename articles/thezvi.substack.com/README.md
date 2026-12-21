@@ -30,6 +30,7 @@
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--0805e57ded605eb7.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--ab4bca32ba795b5d.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--f128dd9339832a8f.md)
+- [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--1df8315485878c87.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--c59d5cc9e835842c.md)
 - [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)

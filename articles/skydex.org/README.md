@@ -1,5 +1,6 @@
 # skydex.org
 
+- [36 nearby ultracool dwarf candidates near the M/L boundary, picked out by motion in WISE | skydex](36-nearby-ultracool-dwarf-candidates-near-the-M-L-boundary-picked-out-by-motion-in-WISE-skydex--01d2fd3863b1189f.md)
 - [Candidate first multi-day galaxy-lensed gamma-ray burst: one dying star seen twice 29.23 days apart (6.9σ) | skydex](Candidate-first-multi-day-galaxy-lensed-gamma-ray-burst-one-dying-star-seen-twice-29-23-days-apart-6-9σ-skydex--233450c33543ffa1.md)
 - [Discovering new laws of astrophysics with symbolic regression | skydex](Discovering-new-laws-of-astrophysics-with-symbolic-regression-skydex--2d7e8e2a1722582c.md)
 - [Repeating barycentric-locked 865.68 nm (rest) narrowband transient in Gaia DR4 across opposite telescopes | skydex](Repeating-barycentric-locked-865-68-nm-rest-narrowband-transient-in-Gaia-DR4-across-opposite-telescopes-skydex--fae6e929406710ad.md)

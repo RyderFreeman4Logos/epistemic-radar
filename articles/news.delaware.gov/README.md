@@ -1,0 +1,3 @@
+# news.delaware.gov
+
+- [DEPARTMENT OF JUSTICE](DEPARTMENT-OF-JUSTICE--cc6569530d722f42.md)
