@@ -39,6 +39,7 @@
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
+- [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)
 - [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](SpecSched-A-Coordinated-Speculative-Decoding-Control-Plane-for-Multi-Agent-Workflows-on-Edge-GPUs--b7aa824645d71f55.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)

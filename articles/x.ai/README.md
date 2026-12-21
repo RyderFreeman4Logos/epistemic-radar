@@ -1,6 +1,7 @@
 # x.ai
 
 - [Firstmate by Kun](Firstmate-by-Kun--da97d08ddc19fd28.md)
+- [Infinitary by Kun](Infinitary-by-Kun--40bf71e2bd510ec9.md)
 - [Introducing Grok Bot 1.0](Introducing-Grok-Bot-1-0--e31c17dbbe3f7930.md)
 - [Reverse Engineer Any Video by Kun](Reverse-Engineer-Any-Video-by-Kun--c5d024f680754819.md)
 - [dr eggbot v2 by Lauren](dr-eggbot-v2-by-Lauren--4a07373937c1edf8.md)

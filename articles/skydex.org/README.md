@@ -4,6 +4,7 @@
 - [Asteroid pushed too hard for sunlight: a dark comet candidate on an Encke-like orbit | skydex](Asteroid-pushed-too-hard-for-sunlight-a-dark-comet-candidate-on-an-Encke-like-orbit-skydex--7dee3ec2b5b5cd00.md)
 - [Candidate first multi-day galaxy-lensed gamma-ray burst: one dying star seen twice 29.23 days apart (6.9σ) | skydex](Candidate-first-multi-day-galaxy-lensed-gamma-ray-burst-one-dying-star-seen-twice-29-23-days-apart-6-9σ-skydex--233450c33543ffa1.md)
 - [Discovering new laws of astrophysics with symbolic regression | skydex](Discovering-new-laws-of-astrophysics-with-symbolic-regression-skydex--2d7e8e2a1722582c.md)
+- [High-perihelion retrograde Centaur/TNO near Neptune's 1:-1 resonance (i = 136.3 deg, 11.7-yr Rubin + DECam + VST arc) | skydex](High-perihelion-retrograde-Centaur-TNO-near-Neptune-s-1-1-resonance-i-136-3-deg-11-7-yr-Rubin-DECam-VST-arc-skydex--4854879c6426c2bf.md)
 - [Nearest known neutron-star candidate in a binary, 250 light-years away | skydex](Nearest-known-neutron-star-candidate-in-a-binary-250-light-years-away-skydex--234a17fb1a09af35.md)
 - [Repeating barycentric-locked 865.68 nm (rest) narrowband transient in Gaia DR4 across opposite telescopes | skydex](Repeating-barycentric-locked-865-68-nm-rest-narrowband-transient-in-Gaia-DR4-across-opposite-telescopes-skydex--fae6e929406710ad.md)
 - [Skydex | An open index for astronomical discoveries](Skydex-An-open-index-for-astronomical-discoveries--db5b7d2458440740.md)

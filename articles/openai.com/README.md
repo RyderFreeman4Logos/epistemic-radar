@@ -22,6 +22,7 @@
 - [Learning to reason with LLMs](Learning-to-reason-with-LLMs--9edf2bd5938d8386.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
+- [OpenAI Charter](OpenAI-Charter--46dda33895283075.md)
 - [OpenAI Charter](OpenAI-Charter--db6ea3ed5f69a54e.md)
 - [OpenAI Public Benefit Impact Report 2026](OpenAI-Public-Benefit-Impact-Report-2026--3fdfe52b725c4f8d.md)
 - [OpenAI and AWS expand partnership at re:Invent](OpenAI-and-AWS-expand-partnership-at-re-Invent--3048bf3e024d45ff.md)
