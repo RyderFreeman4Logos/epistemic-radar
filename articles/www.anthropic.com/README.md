@@ -8,4 +8,5 @@
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
+- [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)

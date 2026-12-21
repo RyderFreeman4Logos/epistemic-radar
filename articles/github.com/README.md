@@ -1,6 +1,7 @@
 # github.com
 
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
+- [GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2)](GitHub-Blackwellboy-qwen4-be-spark-Qwen4-35B-Blackwell-Edition-on-one-DGX-Spark-Basalt-DFlash2--b7c4bf822dcea35b.md)
 - [GitHub - TandemLLM/TandemEngine: TandemEngine: local inference that drafts and verifies its own tokens, behind an OpenAI-compatible API.](GitHub-TandemLLM-TandemEngine-TandemEngine-local-inference-that-drafts-and-verifies-its-own-tokens-behind-an-OpenAI-comp--5e9a4d61796460dc.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f09487d1ebbc4be2.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f142c2bdfb13f8ee.md)
