@@ -153,3 +153,16 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual(fetch.filename("...", URL), f"pages.synthetic/article--{suffix}.md")
         self.assertNotEqual(fetch.filename(TITLE, URL), fetch.filename(TITLE, URL + "?id=2"))
         self.assertLessEqual(len(fetch.filename("月" * 120, URL).split("/")[-1].encode()), 255)
+
+    def test_plain_single_line_has_bounded_work(self):
+        self.assertLessEqual(len(fetch.plain("[" * 500000)), 8000)
+
+    @patch.object(fetch, "LIMIT", 128)
+    @patch("tools.article_fetch.subprocess.run")
+    def test_pdf_output_is_capped_before_decoding(self, run):
+        def write(args, **kw):
+            self.assertIn("--fsize=129", args)
+            kw["stdout"].write(b"x" * 129)
+        run.side_effect = write
+        with self.assertRaisesRegex(fetch.Refused, "size"):
+            fetch.extract(URL, "application/pdf", b"%PDF-fixture")

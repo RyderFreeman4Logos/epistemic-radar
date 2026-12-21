@@ -9,6 +9,7 @@ import subprocess
 import unicodedata
 import zlib
 from html import unescape
+from tempfile import TemporaryFile
 from urllib.parse import urljoin, urlsplit
 
 from .article_links import canonical
@@ -86,8 +87,8 @@ def download(url, before_request=None):
 
 
 def plain(value):
-    value = unescape(value)
-    value = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', value)
+    value = unescape(value[:8000])
+    value = re.sub(r'!?\[([^\[\]]*)\]\([^()]*\)', r'\1', value)
     value = re.sub(r'https?://\S+|[\x00-\x1f\x7f\u202a-\u202e\u2066-\u2069]', ' ', value)
     return " ".join(value.split()).strip("# >*_-")
 
@@ -107,9 +108,16 @@ def extract(url, mime, data):
     if mime == "application/pdf":
         if not data.startswith(b"%PDF-"):
             raise Refused("invalid-pdf")
-        text = subprocess.run(["pdftotext", "-enc", "UTF-8", "-", "-"], input=data,
-                              stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=20,
-                              check=True).stdout.decode("utf-8")
+        # RLIMIT_FSIZE applies to regular files, not pipes.
+        with TemporaryFile() as output:
+            subprocess.run(["prlimit", "--as=402653184", f"--fsize={LIMIT+1}", "--core=0", "--",
+                            "pdftotext", "-enc", "UTF-8", "-", "-"], input=data, stdout=output,
+                           stderr=subprocess.DEVNULL, timeout=20, check=True)
+            output.seek(0)
+            raw = output.read(LIMIT + 1)
+        if len(raw) > LIMIT:
+            raise Refused("size")
+        text = raw.decode("utf-8")
     elif mime == "text/plain":
         text = data.decode("utf-8")
     else:
@@ -132,7 +140,7 @@ def extract(url, mime, data):
         r"security checkpoint|checking your browser|please enable javascript|captcha challenge", check):
         raise Refused("partial")
     summary = excerpt(description if len(description) >= 65 and description != plain(title) else text)
-    title = plain(title) or next((plain(s) for s in text.splitlines() if plain(s)), "")
+    title = plain(title) or next(filter(None, map(plain, text[:8000].splitlines())), "")
     if not title or not summary:
         raise Refused("empty")
     return title[:150], summary, text.strip()

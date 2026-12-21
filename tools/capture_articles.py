@@ -72,10 +72,14 @@ def capture(db, folder):
     for url, attempts in schedule(db, time.time()):
         if time.monotonic() >= stop:
             break
-        visited = set()
+        # A killed parser must not pin the next run to the same first URL.
+        with db:
+            db.execute("UPDATE pages SET status='fetching',due=? WHERE url=?", (int(time.time()) + 900, url))
+        visited = []
 
         def reserve(host, visited=visited):
             if host in visited:
+                visited.append(host)
                 return
             now = int(time.time())
             row = db.execute("SELECT until FROM cooldown WHERE host=?", (host,)).fetchone()
@@ -83,7 +87,7 @@ def capture(db, folder):
                 raise Refused("cooldown", row[0] - now)
             with db:
                 db.execute("INSERT OR REPLACE INTO cooldown VALUES(?,?)", (host, now + 60))
-            visited.add(host)
+            visited.append(host)
 
         try:
             signal.alarm(30)
@@ -104,14 +108,13 @@ def capture(db, folder):
             signal.alarm(0)
         counts[status] += 1
         now = int(time.time())
-        delay = max(delay, {"http-429": 3600, "http-403": 86400}.get(status, 0))
+        delay = max(min(7 * 86400, delay), {"http-429": 3600, "http-403": 86400}.get(status, 0))
         retry = max(delay, min(86400 * 7, 900 * 4 ** min(attempts, 5)))
         with db:
             db.execute("UPDATE pages SET attempts=attempts+1, due=?,status=? WHERE url=?",
                        (now + retry, status, url))
-            if delay and status.startswith("http-"):
-                db.executemany("UPDATE cooldown SET until=max(until,?) WHERE host=?",
-                               [(now + delay, host) for host in visited])
+            if delay and visited and status.startswith("http-"):
+                db.execute("UPDATE cooldown SET until=max(until,?) WHERE host=?", (now + delay, visited[-1]))
     return counts
 
 
