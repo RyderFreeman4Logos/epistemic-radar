@@ -4,6 +4,7 @@
 - [Careers](Careers--05afaa3d12c96263.md)
 - [Codex for Open Source](Codex-for-Open-Source--b45d4a18b49d9529.md)
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
+- [Control Room: A central system to track and stop model workloads across our research infrastructure](Control-Room-A-central-system-to-track-and-stop-model-workloads-across-our-research-infrastructure--bdeda9dc49a9025e.md)
 - [Disrupting a coordinated model-distillation campaign](Disrupting-a-coordinated-model-distillation-campaign--f2096de87e424680.md)
 - [Disrupting malicious uses of AI | February 2026](Disrupting-malicious-uses-of-AI-February-2026--e52f4d892bba53fa.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)

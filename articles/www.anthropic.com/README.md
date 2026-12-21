@@ -32,6 +32,7 @@
 - [Inside Anthropic &#92; Our new podcast](Inside-Anthropic-Our-new-podcast--e266019935ff5987.md)
 - [Introducing Claude Conjectures](Introducing-Claude-Conjectures--699859a80f98f8df.md)
 - [Introducing Claude Opus 4.5](Introducing-Claude-Opus-4-5--57f01cae307e1cb1.md)
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](Introducing-Claude-Opus-5-6-and-Claude-Sonnet-5-6--5685e97eef09b169.md)
 - [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
 - [Investigating unintended model actions in our evaluations and internal use](Investigating-unintended-model-actions-in-our-evaluations-and-internal-use--e53d362bf380fa3a.md)
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)

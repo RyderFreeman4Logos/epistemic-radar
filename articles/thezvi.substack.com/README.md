@@ -93,3 +93,4 @@
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--876396d4fe56a896.md)
 - [What Also Happened: #NotOnlyHuggingFace](What-Also-Happened-NotOnlyHuggingFace--6e730935622bc332.md)
 - [What Happened: OpenAI and HuggingFace](What-Happened-OpenAI-and-HuggingFace--840157e31f152cc1.md)
+- [Write Wedding](Write-Wedding--2b7896dafe5f6814.md)

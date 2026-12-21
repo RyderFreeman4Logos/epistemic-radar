@@ -6,3 +6,4 @@
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--05da6d8796097ca5.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--5f8296e3470bf808.md)
 - [从人类镜像到自我递归 / AI 加速进化之后，我们的下一站是太空 - Indigo Talk EP53](从人类镜像到自我递归-AI-加速进化之后-我们的下一站是太空-Indigo-Talk-EP53--00079d2c8876e9c1.md)
+- [当软件像牛奶一样便宜，我们还要交付什么 / 与郭宇聊 Agent 时代还有 Vibe Coding 之后的路 - Indigo Talk EP52](当软件像牛奶一样便宜-我们还要交付什么-与郭宇聊-Agent-时代还有-Vibe-Coding-之后的路-Indigo--79a5087960825769.md)
