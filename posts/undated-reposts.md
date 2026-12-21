@@ -320170,6 +320170,28 @@
 
 [Original image](<https://pbs.twimg.com/media/HaAnGt5WQAAVDH9?format=jpg&amp;name=orig>)
 
+## [@yifanzhang_ · 2026-12-20T20:50:27+00:00](<https://x.com/i/status/2134753318853644450>)
+
+<!-- radar-post {"author":{"handle":"yifanzhang_","id":"1585517096120655872","name":"Yifan Zhang"},"kind":"repost","post_id":"2134753318853644450","post_url":"https://x.com/i/status/2134753318853644450","posted_at":"2026-12-20T20:50:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yifanzhang_","id":"1585517096120655872","name":"Yifan Zhang"},"kind":"original","post_id":"2131941490356256870","post_url":"https://x.com/i/status/2131941490356256870","posted_at":"2026-12-13T02:37:15+00:00"},"quotes":"https://x.com/i/status/2131941490356256870","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> It turns out that Information Science is the foundational theory of everything.
+>
+> By understanding Information and Geometry,&#32;
+>
+> we will finally understand Intelligence.
+
+**Quote** · <https://x.com/i/status/2131941490356256870>
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+### [@yifanzhang_ · 2026-12-13T02:37:15+00:00](<https://x.com/i/status/2131941490356256870>) · Quoted by [@yifanzhang_](<https://x.com/i/status/2134753318853644450>)
+
+<!-- radar-text quote_post.text -->
+> Arithmetic Tensor Geometry.
+>
+> Alpha in it.
+
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
 <!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
