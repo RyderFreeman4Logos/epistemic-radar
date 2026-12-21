@@ -322746,16 +322746,97 @@
 
 ## [@gleech · 2026-12-21T11:54:28+00:00](<https://x.com/i/status/2134980822801490087>)
 
-<!-- radar-post {"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"repost","links":["https://nostalgebraist.net/herschel-schoen/","https://t.co/q9JAJUox99"],"post_id":"2134980822801490087","post_url":"https://x.com/i/status/2134980822801490087","posted_at":"2026-12-21T11:54:28+00:00","repost_time":null,"reposted_by":[{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
+<!-- radar-post {"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"repost","links":["https://nostalgebraist.net/herschel-schoen/","https://t.co/q9JAJUox99"],"post_id":"2134980822801490087","post_url":"https://x.com/i/status/2134980822801490087","posted_at":"2026-12-21T11:54:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"gleech","id":"1139858422302748672","name":"gavin leech (low reasoning effort)"},"kind":"quote","links":["https://t.co/CeYdB6vPfh"],"media":[{"height":1533,"id":"2134980047043743744","type":"photo","url":"https://pbs.twimg.com/media/HaD5CoqW0AARB-p.jpg","width":1373},{"height":1538,"id":"2134980313507917824","type":"photo","url":"https://pbs.twimg.com/media/HaD5SJUXcAAKCVS.jpg","width":1383},{"height":1021,"id":"2134980808385409024","type":"photo","url":"https://pbs.twimg.com/media/HaD5u84WsAAgzEr.jpg","width":1370}],"post_id":"2134980818636296680","post_url":"https://x.com/i/status/2134980818636296680","posted_at":"2026-12-21T11:54:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yudhister","id":"1543810422888730625","name":"yudhister"},"kind":"quote","post_id":"2134809702823514543","post_url":"https://x.com/i/status/2134809702823514543","posted_at":"2026-12-21T00:34:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AtalantaArdenM","id":"1810367935279673345","name":"Atalanta"},"kind":"original","post_id":"2134737544709591487","post_url":"https://x.com/i/status/2134737544709591487","posted_at":"2026-12-20T19:47:46+00:00"},"quotes":"https://x.com/i/status/2134737544709591487"},"quotes":"https://x.com/i/status/2134809702823514543"},"reply_to":"https://x.com/i/status/2134980818636296680","repost_time":null,"reposted_by":[{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"}]} -->
 
 <!-- radar-text text -->
 > You have 4 days to read the best novel of the cybernetics of Christmas at the appropriate time
 >
 > https://t.co/q9JAJUox99
 
+**Reply to** · <https://x.com/i/status/2134980818636296680>
+
 **Reposted by** @hilbertspaess · repost time unknown
 
 **Links** · <https://nostalgebraist.net/herschel-schoen/> · <https://t.co/q9JAJUox99>
+
+### [@gleech · 2026-12-21T11:54:27+00:00](<https://x.com/i/status/2134980818636296680>) · Reply context for [@gleech](<https://x.com/i/status/2134980822801490087>)
+
+<!-- radar-text reply_post.text -->
+> not a good year for reading on my end, lots of mind-candy comfort-food
+>
+> though tis also the first time in years I've tackled an all-time rank-S get-fucked monster book: Hegel (actually two, since we started on "Anatomy of Melancholy" yesterday) https://t.co/CeYdB6vPfh
+
+**Quote** · <https://x.com/i/status/2134809702823514543>
+
+**Links** · <https://t.co/CeYdB6vPfh>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaD5CoqW0AARB-p?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaD5CoqW0AARB-p.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaD5CoqW0AARB-p?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaD5SJUXcAAKCVS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaD5SJUXcAAKCVS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaD5SJUXcAAKCVS?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaD5u84WsAAgzEr?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaD5u84WsAAgzEr.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaD5u84WsAAgzEr?format=jpg&amp;name=orig>)
+
+#### [@yudhister · 2026-12-21T00:34:30+00:00](<https://x.com/i/status/2134809702823514543>) · Quoted by [@gleech](<https://x.com/i/status/2134980818636296680>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> favorites this year
+>
+> nonfiction:
+> Between Facts &amp; Norms (Habermas)
+> Polchinski’s autobiography&#32;
+> a draft of Grand Futures (Sandberg)
+> proceedings of the 17th Solvay conference (on biophysics)
+> Interest and Prices (Woodford)
+> Proofs and Refutations (Lakatos)
+>
+> fiction:
+> Ferrante’s quartet
+> “The Alchemist’s Gate” (Chiang)
+> Ulysses
+> Middlemarch
+> The Pale King (Wallace)
+>
+> struggled with Parfit’s On What Matters III&#32;
+>
+> lots of “classics.” did not discover any novel genres this year.  in the mood for more semantic exploration in 2027!
+
+**Quote** · <https://x.com/i/status/2134737544709591487>
+
+##### [@AtalantaArdenM · 2026-12-20T19:47:46+00:00](<https://x.com/i/status/2134737544709591487>) · Quoted by [@yudhister](<https://x.com/i/status/2134809702823514543>)
+
+<!-- radar-text reply_post.quote_post.quote_post.text -->
+> Let me know if there's a book you've read this year that was absolutely brilliant. Looking for recommendations for 2027.
+>
+> The books I liked best in 2026 were:
+>
+> fiction
+> the transit of venus – Shirley hazzard
+> some of the most beautiful prose, not always the most cheerful&#32;
+> snow crash – Neal stephenson
+> totally deserving of its fame, worth a re-read
+> under the frog – Tibor fischer
+> very funny, very teenage, very hard life in communist Hungary&#32;
+>
+> Nonfiction:
+> parallel lives – Phyllis rose
+> most gripping thing I read this year, on five famous victorian marriages&#32;
+> the chrysanthemum and the sword – Ruth benedict
+> The iconic book on Japanese culture, written by a woman who had never been there
+> air guitar – Dave hickey
+> Essays on art from one of the best essayists of the late 20th c
+>
+> And, if you want suggestions for things to avoid, these are the books I liked least:
+> the golden bowl – Henry james
+> yesteryear – Caro claire burke
+> box hill – Adam mars-jones (though the film it inspired, Pillion, is one of my favs of the year)
 
 ## [@mattyglesias · 2026-12-21T12:21:33+00:00](<https://x.com/i/status/2134987637886726625>)
 
