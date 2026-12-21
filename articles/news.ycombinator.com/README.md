@@ -1,3 +1,4 @@
 # news.ycombinator.com
 
+- [Goodbye Google](Goodbye-Google--7d4cf2fe83fee054.md)
 - [Hacker News](Hacker-News--fc482b8d7e7a1da3.md)

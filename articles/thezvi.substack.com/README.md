@@ -94,3 +94,4 @@
 - [What Also Happened: #NotOnlyHuggingFace](What-Also-Happened-NotOnlyHuggingFace--6e730935622bc332.md)
 - [What Happened: OpenAI and HuggingFace](What-Happened-OpenAI-and-HuggingFace--840157e31f152cc1.md)
 - [Write Wedding](Write-Wedding--2b7896dafe5f6814.md)
+- [Write Wedding](Write-Wedding--1b63bff787fe7fdd.md)

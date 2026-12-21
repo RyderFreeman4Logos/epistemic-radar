@@ -1,6 +1,7 @@
 # arxiv.org
 
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
+- [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
