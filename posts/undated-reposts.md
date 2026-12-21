@@ -320867,6 +320867,17 @@
 
 **Reposted by** @matthewktromp · repost time unknown
 
+## [@zanehengsperger · 2026-12-20T22:30:01+00:00](<https://x.com/i/status/2134778375894180032>)
+
+<!-- radar-post {"author":{"handle":"zanehengsperger","id":"1611451855107661835","name":"Zane Hengsperger"},"kind":"repost","post_id":"2134778375894180032","post_url":"https://x.com/i/status/2134778375894180032","posted_at":"2026-12-20T22:30:01+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> my favorite customer is the guy who orders 2 pieces of stainless steel, disappears for 8 months, then comes back and orders 4,000
+>
+> whatever you were working on congrats man
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@NateSilver538 · 2026-12-20T22:35:09+00:00](<https://x.com/i/status/2134779668398252235>)
 
 <!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cameron","id":"250980843","name":"Cameron Winklevoss"},"kind":"quote","post_id":"2134744960234602806","post_url":"https://x.com/i/status/2134744960234602806","posted_at":"2026-12-20T20:17:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SenWarren","id":"970207298","name":"Elizabeth Warren"},"kind":"quote","post_id":"2134685888957563383","post_url":"https://x.com/i/status/2134685888957563383","posted_at":"2026-12-20T16:22:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134636097045250053"},"quotes":"https://x.com/i/status/2134685888957563383"},"quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
