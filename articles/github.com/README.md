@@ -26,6 +26,7 @@
 - [GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC](GitHub-the-shop-mitnc-MIT-NO-CLAUDE-License-MITNC-1-0-MIT-style-permissive-terms-for-everyone-except-Anthropic-PBC--da8a37e0b4973d67.md)
 - [GitHub - walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with a](GitHub-walidboulanouar-freefall-The-1-open-source-alternative-to-OpenAI-Skydive-Talk-it-clicks-Voice-screen-agent-for-ma--fcf3120b668f973d.md)
 - [GitHub - wquguru/cine-director: 顶级视频创意工作者的SKILL（蒸馏版）](GitHub-wquguru-cine-director-顶级视频创意工作者的SKILL-蒸馏版--02e178e01f470994.md)
+- [GitHub - wquguru/one-exit: Templates to pin Claude and Google Pay to one static residential proxy on Clash Party, Shadowrocket, and FlClash.](GitHub-wquguru-one-exit-Templates-to-pin-Claude-and-Google-Pay-to-one-static-residential-proxy-on-Clash-Party-Shadowrock--2e87b91ba347e1c9.md)
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
