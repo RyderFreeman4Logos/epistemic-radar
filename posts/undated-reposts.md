@@ -317875,13 +317875,22 @@
 
 ## [@mehdirhasan · 2026-12-19T23:59:44+00:00](<https://x.com/i/status/2134438566038016486>)
 
-<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134438566038016486","post_url":"https://x.com/i/status/2134438566038016486","posted_at":"2026-12-19T23:59:44+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134438566038016486","post_url":"https://x.com/i/status/2134438566038016486","posted_at":"2026-12-19T23:59:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"HeidyKhlaaf","id":"451240433","name":"Dr Heidy Khlaaf (هايدي خلاف)"},"kind":"reply","post_id":"2134412858968375759","post_url":"https://x.com/i/status/2134412858968375759","posted_at":"2026-12-19T22:17:35+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134362647218786382"},"reply_to":"https://x.com/i/status/2134412858968375759","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > @HeidyKhlaaf 1) is the movement inherently bad? If the movement is concerned about the end of the world, and they believe there’s evidence that this could cause the end of the world, then what’s the issue?&#32;
 > 2) what evidence or testimony would convince you to be worried?
 
+**Reply to** · <https://x.com/i/status/2134412858968375759>
+
 **Reposted by** @wuzhige4pixel · repost time unknown
+
+### [@HeidyKhlaaf · 2026-12-19T22:17:35+00:00](<https://x.com/i/status/2134412858968375759>) · Reply context for [@mehdirhasan](<https://x.com/i/status/2134438566038016486>)
+
+<!-- radar-text reply_post.text -->
+> @mehdirhasan They all self-identify as being explicitly part of these movements (e.g., EA/Rationalism/etc.) whose beliefs, funding, and practices have all been thoroughly documented. Why is it confusing that they are organizing in a manner that they themselves admit to?
+
+**Reply to** · <https://x.com/i/status/2134362647218786382> · archived separately
 
 ## [@Kenntnis22 · 2026-12-20T00:01:31+00:00](<https://x.com/i/status/2134439012530094268>)
 
