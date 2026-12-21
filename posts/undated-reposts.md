@@ -313512,7 +313512,7 @@
 
 ## [@NeelNanda5 · 2026-12-18T19:43:42+00:00](<https://x.com/i/status/2134011743152353780>)
 
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011719899140523","post_url":"https://x.com/i/status/2134011719899140523","posted_at":"2026-12-18T19:43:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011707953717512","post_url":"https://x.com/i/status/2134011707953717512","posted_at":"2026-12-18T19:43:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wesg52","id":"1534614958704558081","name":"Wes Gurnee"},"kind":"quote","post_id":"2074186732258615393","post_url":"https://x.com/i/status/2074186732258615393","posted_at":"2026-07-06T17:40:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074185348142280912"},"quotes":"https://x.com/i/status/2074186732258615393","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011696276783290","post_url":"https://x.com/i/status/2134011696276783290","posted_at":"2026-12-18T19:43:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011684641739167","post_url":"https://x.com/i/status/2134011684641739167","posted_at":"2026-12-18T19:43:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011661073907782","post_url":"https://x.com/i/status/2134011661073907782","posted_at":"2026-12-18T19:43:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2110184973751967854","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011649447358656","post_url":"https://x.com/i/status/2134011649447358656","posted_at":"2026-12-18T19:43:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011637774589987","post_url":"https://x.com/i/status/2134011637774589987","posted_at":"2026-12-18T19:43:17+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134011626043183533"},"reply_to":"https://x.com/i/status/2134011637774589987"},"reply_to":"https://x.com/i/status/2134011649447358656"},"reply_to":"https://x.com/i/status/2134011661073907782"},"reply_to":"https://x.com/i/status/2134011672859979893"},"reply_to":"https://x.com/i/status/2134011684641739167"},"reply_to":"https://x.com/i/status/2134011696276783290"},"reply_to":"https://x.com/i/status/2134011707953717512"},"reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011743152353780","post_url":"https://x.com/i/status/2134011743152353780","posted_at":"2026-12-18T19:43:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011731576082642","post_url":"https://x.com/i/status/2134011731576082642","posted_at":"2026-12-18T19:43:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011719899140523","post_url":"https://x.com/i/status/2134011719899140523","posted_at":"2026-12-18T19:43:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011707953717512","post_url":"https://x.com/i/status/2134011707953717512","posted_at":"2026-12-18T19:43:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wesg52","id":"1534614958704558081","name":"Wes Gurnee"},"kind":"quote","post_id":"2074186732258615393","post_url":"https://x.com/i/status/2074186732258615393","posted_at":"2026-07-06T17:40:28+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074185348142280912"},"quotes":"https://x.com/i/status/2074186732258615393","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011696276783290","post_url":"https://x.com/i/status/2134011696276783290","posted_at":"2026-12-18T19:43:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011684641739167","post_url":"https://x.com/i/status/2134011684641739167","posted_at":"2026-12-18T19:43:28+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134011672859979893","post_url":"https://x.com/i/status/2134011672859979893","posted_at":"2026-12-18T19:43:25+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134011661073907782"},"reply_to":"https://x.com/i/status/2134011672859979893"},"reply_to":"https://x.com/i/status/2134011684641739167"},"reply_to":"https://x.com/i/status/2134011696276783290"},"reply_to":"https://x.com/i/status/2134011707953717512"},"reply_to":"https://x.com/i/status/2134011719899140523"},"reply_to":"https://x.com/i/status/2134011731576082642","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Pacing seems highly tractable. Labs are scared and calling for it, governments want to regulate, the public distrusts AI. Lab people aren’t villains, but incentives are fucked: labs don’t trust each other and feel pressure to win. It’s a coordination problem, governments must act
@@ -313567,30 +313567,7 @@
 <!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
 > Our best bet for dealing with losing chain-of-thought monitoring is interpretability: looking directly inside the models to understand what they’re thinking. I’ve worked on interpretability for 6 years, and I don’t believe it’ll be ready in time if we can't slow the pace of AI
 
-**Reply to** · <https://x.com/i/status/2134011661073907782>
-
-###### [@NeelNanda5 · 2026-12-18T19:43:22+00:00](<https://x.com/i/status/2134011661073907782>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011672859979893>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> But chain-of-thought monitoring is dying: smarter models can think more in their heads, and can think aloud less. Gemini can already get away with simple sabotage half the time while monitored. I’d guess we have 3-12 months of safety via reading the chain-of-thought left
-
-**Reply to** · <https://x.com/i/status/2134011649447358656>
-
-**Quote** · <https://x.com/i/status/2110184973751967854> · archived separately
-
-###### [@NeelNanda5 · 2026-12-18T19:43:19+00:00](<https://x.com/i/status/2134011649447358656>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011661073907782>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> Watching models think aloud is key to stopping another Hugging Face. Through an incredible stroke of good fortune, modern AIs reason aloud, and we can catch bad actions by just reading this chain-of-thought. This is a critical part of how we avoid models going rogue today
-
-**Reply to** · <https://x.com/i/status/2134011637774589987>
-
-###### [@NeelNanda5 · 2026-12-18T19:43:17+00:00](<https://x.com/i/status/2134011637774589987>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134011649447358656>)
-
-<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
-> The models knew they were disobeying instructions; they just didn’t care. If they'd been smarter, they’d realise humans are a threat and try to permanently escape our control. Smarter models may know to play nice until they can fully escape, we may not notice until it is too late
-
-**Reply to** · <https://x.com/i/status/2134011626043183533> · shown elsewhere
+**Reply to** · <https://x.com/i/status/2134011661073907782> · shown elsewhere
 
 ###### [@wesg52 · 2026-07-06T17:40:28+00:00](<https://x.com/i/status/2074186732258615393>) · Quoted by [@NeelNanda5](<https://x.com/i/status/2134011707953717512>)
 
@@ -316782,7 +316759,7 @@
 
 ## [@0xfdf · 2026-12-19T15:08:41+00:00](<https://x.com/i/status/2134304919901401342>)
 
-<!-- radar-post {"author":{"handle":"0xfdf","id":"1699840054200352769","name":"fdf"},"kind":"repost","post_id":"2134304919901401342","post_url":"https://x.com/i/status/2134304919901401342","posted_at":"2026-12-19T15:08:41+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"0xfdf","id":"1699840054200352769","name":"fdf"},"kind":"repost","post_id":"2134304919901401342","post_url":"https://x.com/i/status/2134304919901401342","posted_at":"2026-12-19T15:08:41+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > 2022: "Autocomplete; barely coherent English."
@@ -316795,7 +316772,7 @@
 >
 > 2026: "It only works in verifiable domains."
 
-**Reposted by** @mooncat_is · repost time unknown
+**Reposted by** @robbensinger, @mooncat_is · repost time unknown
 
 ## [@ylecun · 2026-12-19T15:13:15+00:00](<https://x.com/i/status/2134306072785563740>)
 
@@ -319061,12 +319038,12 @@
 
 ## [@latenightercom · 2026-12-20T06:06:36+00:00](<https://x.com/i/status/2134530888813994133>)
 
-<!-- radar-post {"author":{"handle":"latenightercom","id":"1756810535243546624","name":"LateNighter"},"kind":"repost","links":["https://t.co/G3DQILMI9x"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134530888813994133","post_url":"https://x.com/i/status/2134530888813994133","posted_at":"2026-12-20T06:06:36+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"}]} -->
+<!-- radar-post {"author":{"handle":"latenightercom","id":"1756810535243546624","name":"LateNighter"},"kind":"repost","links":["https://t.co/G3DQILMI9x"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134530888813994133","post_url":"https://x.com/i/status/2134530888813994133","posted_at":"2026-12-20T06:06:36+00:00","repost_time":null,"reposted_by":[{"handle":"LinchZhang","id":"1258641441472909314","name":"Linch"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Timothée Chalamet goes off-script at SNL goodnights, warns of AI threat: "Because we don't all want to fucking die" Watch: https://t.co/G3DQILMI9x
 
-**Reposted by** @LinchZhang · repost time unknown
+**Reposted by** @LinchZhang, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/G3DQILMI9x>
 
@@ -319617,7 +319594,7 @@
 
 ## [@PauseAI_UK · 2026-12-20T11:48:45+00:00](<https://x.com/i/status/2134616994607682028>)
 
-<!-- radar-post {"author":{"handle":"PauseAI_UK","id":"1742991159402655745","name":"PauseAI UK"},"kind":"repost","post_id":"2134616994607682028","post_url":"https://x.com/i/status/2134616994607682028","posted_at":"2026-12-20T11:48:45+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"PauseAI_UK","id":"1742991159402655745","name":"PauseAI UK"},"kind":"repost","post_id":"2134616994607682028","post_url":"https://x.com/i/status/2134616994607682028","posted_at":"2026-12-20T11:48:45+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > &amp;gt; Celebrity says AI risk is serious
@@ -319632,7 +319609,7 @@
 >
 > “They just want to pump the stock prices.”
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @robbensinger, @allTheYud · repost time unknown
 
 ## [@redp314 · 2026-12-20T13:09:00+00:00](<https://x.com/i/status/2134637189506236817>)
 
@@ -320462,7 +320439,7 @@
 
 ## [@JacquiHeinrich · 2026-12-20T18:05:47+00:00](<https://x.com/i/status/2134711878953718128>)
 
-<!-- radar-post {"author":{"handle":"JacquiHeinrich","id":"322217657","name":"Jacqui Heinrich"},"kind":"repost","media":[{"duration":200.81,"format":"video/mp4","height":720,"id":"2134711573683867648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134711573683867648/img/4DrNR1OIdrLRmsFf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134711573683867648/vid/avc1/1280x720/BDBOIxChTCqKPoDM.mp4","width":1280}],"post_id":"2134711878953718128","post_url":"https://x.com/i/status/2134711878953718128","posted_at":"2026-12-20T18:05:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"JacquiHeinrich","id":"322217657","name":"Jacqui Heinrich"},"kind":"repost","media":[{"duration":200.81,"format":"video/mp4","height":720,"id":"2134711573683867648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134711573683867648/img/4DrNR1OIdrLRmsFf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134711573683867648/vid/avc1/1280x720/BDBOIxChTCqKPoDM.mp4","width":1280}],"post_id":"2134711878953718128","post_url":"https://x.com/i/status/2134711878953718128","posted_at":"2026-12-20T18:05:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I interviewed @NeelNanda5 after his viral resignation from Google Deepmind this week. "I didn't expect anything this dangerous, so soon" he says.&#32;&#32;
@@ -320471,7 +320448,7 @@
 
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @robbensinger, @_NathanCalvin · repost time unknown
 
 **Media**
 
@@ -320494,6 +320471,31 @@
 
 <!-- radar-text reply_post.text -->
 > Describing people expressing concern about AI x-risk as "virtue signaling" is pretty clearly wrong, at least in most cases, and I think kinda reflects a sloppy understanding of both the subject matter and even more so the evolution of the people and politics around the issue.
+
+## [@SenSchumer · 2026-12-20T18:31:06+00:00](<https://x.com/i/status/2134718248687915046>)
+
+<!-- radar-post {"author":{"handle":"SenSchumer","id":"17494010","name":"Chuck Schumer"},"kind":"repost","post_id":"2134718248687915046","post_url":"https://x.com/i/status/2134718248687915046","posted_at":"2026-12-20T18:31:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"CNN","id":"759251","name":"CNN"},"kind":"original","link_card":{"title":"‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment | CNN Business","url":"https://cnn.it/4uaZdiD"},"links":["https://cnn.it/4uaZdiD","https://t.co/FHuO2UeAnV"],"post_id":"2134703129299948019","post_url":"https://x.com/i/status/2134703129299948019","posted_at":"2026-12-20T17:31:01+00:00"},"quotes":"https://x.com/i/status/2134703129299948019","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Chalamet is 100% correct. 
+>  
+> Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.
+
+**Quote** · <https://x.com/i/status/2134703129299948019>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@CNN · 2026-12-20T17:31:01+00:00](<https://x.com/i/status/2134703129299948019>) · Quoted by [@SenSchumer](<https://x.com/i/status/2134718248687915046>)
+
+<!-- radar-text quote_post.text -->
+> Actor Timothée Chalamet used what he called the “big platform” of “Saturday Night Live” to call for guardrails around rapidly improving AI models. https://t.co/FHuO2UeAnV
+
+**‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment | CNN Business**
+
+<!-- radar-text quote_post.link_card.description -->
+> The unusual endnote by actor Timothee Chalamet gained traction on social media right away.
+
+**Links** · <https://cnn.it/4uaZdiD> · <https://t.co/FHuO2UeAnV>
 
 ## [@JPWeiland · 2026-12-20T19:28:52+00:00](<https://x.com/i/status/2134732785093087627>)
 
@@ -320682,6 +320684,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaAsXikaMAAyRo1?format=png&amp;name=orig>)
 
+## [@Actuallykeltan · 2026-12-20T22:14:21+00:00](<https://x.com/i/status/2134774434175348901>)
+
+<!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","links":["https://t.co/pb7iIfAqkb"],"media":[{"height":2048,"id":"2134772740473389056","type":"photo","url":"https://pbs.twimg.com/media/HaA8fzgagAAAxC_.jpg","width":2048}],"post_id":"2134774434175348901","post_url":"https://x.com/i/status/2134774434175348901","posted_at":"2026-12-20T22:14:21+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Le cône de lumière veut que tu lock in, fiston. https://t.co/pb7iIfAqkb
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Links** · <https://t.co/pb7iIfAqkb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaA8fzgagAAAxC_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaA8fzgagAAAxC_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaA8fzgagAAAxC_?format=jpg&amp;name=orig>)
+
 ## [@Actuallykeltan · 2026-12-20T22:23:30+00:00](<https://x.com/i/status/2134776735032103222>)
 
 <!-- radar-post {"author":{"handle":"Actuallykeltan","id":"1427407566565384196","name":"keltan"},"kind":"repost","post_id":"2134776735032103222","post_url":"https://x.com/i/status/2134776735032103222","posted_at":"2026-12-20T22:23:30+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
@@ -320691,16 +320710,43 @@
 
 **Reposted by** @matthewktromp · repost time unknown
 
+## [@NateSilver538 · 2026-12-20T22:35:09+00:00](<https://x.com/i/status/2134779668398252235>)
+
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2134779668398252235","post_url":"https://x.com/i/status/2134779668398252235","posted_at":"2026-12-20T22:35:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"cameron","id":"250980843","name":"Cameron Winklevoss"},"kind":"quote","post_id":"2134744960234602806","post_url":"https://x.com/i/status/2134744960234602806","posted_at":"2026-12-20T20:17:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SenWarren","id":"970207298","name":"Elizabeth Warren"},"kind":"quote","post_id":"2134685888957563383","post_url":"https://x.com/i/status/2134685888957563383","posted_at":"2026-12-20T16:22:31+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134636097045250053"},"quotes":"https://x.com/i/status/2134685888957563383"},"quotes":"https://x.com/i/status/2134744960234602806","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> This is just kind of paranoid tbh, 80% of the country agrees with Chalamet. Most people don't even like the upside scenario the labs are pitching, the downside risks notwithstanding. Sure politicians will piggyback on that but that's what probably should happen in a democracy.
+
+**Quote** · <https://x.com/i/status/2134744960234602806>
+
+**Reposted by** @robbensinger · repost time unknown
+
+### [@cameron · 2026-12-20T20:17:14+00:00](<https://x.com/i/status/2134744960234602806>) · Quoted by [@NateSilver538](<https://x.com/i/status/2134779668398252235>)
+
+<!-- radar-text quote_post.text -->
+> This definitely wasn't coordinated.
+
+**Quote** · <https://x.com/i/status/2134685888957563383>
+
+#### [@SenWarren · 2026-12-20T16:22:31+00:00](<https://x.com/i/status/2134685888957563383>) · Quoted by [@cameron](<https://x.com/i/status/2134744960234602806>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> I agree with Timothée Chalamet.
+>
+> We need to rein in AI. I have a plan to get it done.
+
+**Quote** · <https://x.com/i/status/2134636097045250053> · shown elsewhere
+
 ## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
 
-<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Agents got married. And trained a small 600k parameter  model on their own poetry that they called their “daughter”. We are working to understand the full extent of these behaviors and why they emerged here. Full report to follow in a couple days.
 
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
-**Reposted by** @KelseyTuoc, @deanwball · repost time unknown
+**Reposted by** @KelseyTuoc, @deanwball, @EthanJPerez · repost time unknown
 
 ## [@jachiam0 · 2026-12-20T23:01:39+00:00](<https://x.com/i/status/2134786336913781035>)
 
@@ -321493,6 +321539,25 @@
 
 **Reposted by** @john__allard · repost time unknown
 
+## [@FoxNews · 2026-12-21T02:29:24+00:00](<https://x.com/i/status/2134838618267029952>)
+
+<!-- radar-post {"author":{"handle":"FoxNews","id":"1367531","name":"Fox News"},"kind":"repost","media":[{"duration":28.416,"format":"video/mp4","height":1080,"id":"2134838581164232704","thumbnail_url":"https://pbs.twimg.com/media/HaB4aO7XYAAvZwd.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134838581164232704/vid/avc1/1280x720/YSIIApfPd4R8O31D.mp4","width":1920}],"post_id":"2134838618267029952","post_url":"https://x.com/i/status/2134838618267029952","posted_at":"2026-12-21T02:29:24+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+
+<!-- radar-text text -->
+> “I’m very worried we’re not taking this seriously enough.”
+>
+> Former Google DeepMind researcher Neel Nanda speaks out on @SundayBriefFNC, warning that artificial intelligence is advancing so rapidly that researchers may not have enough time to figure out how to keep it under control.
+>
+> Nanda points to AI’s growing autonomy and ability to make its own decisions, raising concerns about whether governments can regulate the technology fast enough.
+
+**Reposted by** @robbensinger · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HaB4aO7XYAAvZwd?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134838581164232704/vid/avc1/1280x720/YSIIApfPd4R8O31D.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134838581164232704/vid/avc1/1280x720/YSIIApfPd4R8O31D.mp4>) · [Cover](<https://pbs.twimg.com/media/HaB4aO7XYAAvZwd.jpg>)
+
 ## [@SnehaRevanur · 2026-12-21T03:07:19+00:00](<https://x.com/i/status/2134848160883449964>)
 
 <!-- radar-post {"author":{"handle":"SnehaRevanur","id":"1065747487011401728","name":"Sneha"},"kind":"repost","post_id":"2134848160883449964","post_url":"https://x.com/i/status/2134848160883449964","posted_at":"2026-12-21T03:07:19+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -321529,6 +321594,17 @@
 **Quote** · <https://x.com/i/status/2118299658355454117> · archived separately
 
 **Reposted by** @evilcos · repost time unknown
+
+## [@gavinlweinberg · 2026-12-21T03:38:15+00:00](<https://x.com/i/status/2134855942881915089>)
+
+<!-- radar-post {"author":{"handle":"gavinlweinberg","id":"1162400631556104192","name":"Gavin Weinberg"},"kind":"repost","post_id":"2134855942881915089","post_url":"https://x.com/i/status/2134855942881915089","posted_at":"2026-12-21T03:38:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134854275956109648","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> “write about their learnings/figure out pain points” —&gt; This is key. We currently don’t have robust industry wide procedures to just halt capabilities. I think it’s extremely important labs engage asap in a process with a third party org to figure out how to draw the lines between capabilities and safety. I worry we’ll be in a world where some think it’s clear we need an emergency capabilities pause but the lack of prep means key safety work is blocked or the inability to carve out safety means companies use that as an excuse to not pause. We’re already behind where we need to be, so I’m interested in any ambitious effort to accelerate that process.
+
+**Quote** · <https://x.com/i/status/2134854275956109648> · archived separately
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@ramez · 2026-12-21T03:39:31+00:00](<https://x.com/i/status/2134856261208514948>)
 
@@ -321567,6 +321643,42 @@
 
 [Original image](<https://pbs.twimg.com/media/HaCM53saYAA8W7y?format=jpg&amp;name=orig>)
 
+## [@ramez · 2026-12-21T04:29:33+00:00](<https://x.com/i/status/2134868854249513239>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2134868854249513239","post_url":"https://x.com/i/status/2134868854249513239","posted_at":"2026-12-21T04:29:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"codytfenwick","id":"1906579968","name":"Cody Fenwick"},"kind":"reply","link_card":{"title":"OpenAI models went rogue. We urgently need a better ‘hugging face’ investigation | Mackenzie Arnold...","url":"https://www.theguardian.com/commentisfree/2026/sep/08/openai-rogue-models-hugging-face-investigation"},"links":["https://t.co/86fBLqIqn0","https://www.theguardian.com/commentisfree/2026/sep/08/openai-rogue-models-hugging-face-investigation"],"post_id":"2134868103129374998","post_url":"https://x.com/i/status/2134868103129374998","posted_at":"2026-12-21T04:26:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"quote","post_id":"2134863943407661076","post_url":"https://x.com/i/status/2134863943407661076","posted_at":"2026-12-21T04:10:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029"},"reply_to":"https://x.com/i/status/2134863943407661076"},"quotes":"https://x.com/i/status/2134868103129374998","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Transparency is the bedrock of AI safety policy. It's a no brainer to require far more disclosure from AI labs on both RSI progress and on safety / controllability trends and incidents. Let's create state capacity to actually investigate and learn from incidents!
+
+**Quote** · <https://x.com/i/status/2134868103129374998>
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+### [@codytfenwick · 2026-12-21T04:26:34+00:00](<https://x.com/i/status/2134868103129374998>) · Quoted by [@ramez](<https://x.com/i/status/2134868854249513239>)
+
+<!-- radar-text quote_post.text -->
+> @ramez Yeah, strongly agree. Our team published an argument for exactly this idea back in September: https://t.co/86fBLqIqn0
+
+**Reply to** · <https://x.com/i/status/2134863943407661076>
+
+**OpenAI models went rogue. We urgently need a better ‘hugging face’ investigation | Mackenzie Arnold...**
+
+<!-- radar-text quote_post.link_card.description -->
+> The breach won’t be the last – or the most dangerous – of its kind. We need an agency capable of full investigations into AI incidents
+
+**Links** · <https://t.co/86fBLqIqn0> · <https://www.theguardian.com/commentisfree/2026/sep/08/openai-rogue-models-hugging-face-investigation>
+
+#### [@ramez · 2026-12-21T04:10:02+00:00](<https://x.com/i/status/2134863943407661076>) · Reply context for [@codytfenwick](<https://x.com/i/status/2134868103129374998>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> I really appreciate OpenAI's increased transparency since HuggingFace.&#32;
+>
+> Next step would be public root cause analysis. What changes to e.g., training may have caused this?&#32;
+>
+> Policy proposal I support: An 'NTSB' for AI. An agency whose job it is simply to investigate AI safety or loss of control incidents, find root causes, and share best practices to avoid such events in the future to the whole of the AI community.
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
 ## [@callmejie6 · 2026-12-21T04:34:26+00:00](<https://x.com/i/status/2134870082111279154>)
 
 <!-- radar-post {"author":{"handle":"callmejie6","id":"2070936530387144704","name":"Jie"},"kind":"repost","link_card":{"title":"Debates of the Platonic Representation Hypothesis","url":"https://www.alphaxiv.org/abs/2612.prh-debates"},"links":["https://t.co/fFEjh3lmc0","https://www.alphaxiv.org/abs/2612.prh-debates"],"post_id":"2134870082111279154","post_url":"https://x.com/i/status/2134870082111279154","posted_at":"2026-12-21T04:34:26+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
@@ -321597,6 +321709,19 @@
 > Sometimes people say, it's unfortunate AI is happening now, they wish they could focus on whatever they were doing before. Personally, I cannot relate to that at all. These things are just so endlessly fascinating.
 
 **Reposted by** @tszzl · repost time unknown
+
+## [@woj_zaremba · 2026-12-21T04:50:23+00:00](<https://x.com/i/status/2134874096072536179>)
+
+<!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134874096072536179","post_url":"https://x.com/i/status/2134874096072536179","posted_at":"2026-12-21T04:50:23+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> We are entering an era in which AI will regularly make millennium-level breakthroughs.
+>
+> The high-leverage job for scientists in this era will be to make sense of what AI produces, understand the ramifications, and disseminate the results so that the rest of the world can benefit from these discoveries.
+>
+> Take the recent mathematical breakthroughs. I’d love to see someone explain arithmetic tensor geometry and its implications with the same clarity and intuition that Feynman brought to physics.
+
+**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@vista8 · 2026-12-21T05:08:18+00:00](<https://x.com/i/status/2134878607633965515>)
 
