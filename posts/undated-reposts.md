@@ -95045,9 +95045,9 @@
 
 [Original image](<https://pbs.twimg.com/media/HO01p-zbUAAj9Y_?format=jpg&amp;name=orig>)
 
-## [@MiniMax_AI · 2026-08-04T04:05:12+00:00](<https://x.com/i/status/2084490811652333633>)
+## [@MiniMax__AI · 2026-08-04T04:05:12+00:00](<https://x.com/i/status/2084490811652333633>)
 
-<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md","https://t.co/uBedTiUwqN"],"media":[{"height":1116,"id":"2084490491295637504","type":"photo","url":"https://pbs.twimg.com/media/HO2ZDsdbIAAd5pt.jpg","width":2334}],"post_id":"2084490811652333633","post_url":"https://x.com/i/status/2084490811652333633","posted_at":"2026-08-04T04:05:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RenLeanna","id":"2077309297143529472","name":"Leanna Ren"},"kind":"reply","post_id":"2084124729749934312","post_url":"https://x.com/i/status/2084124729749934312","posted_at":"2026-08-03T03:50:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ostrisai","id":"1693123346840551424","name":"Ostris"},"kind":"quote","post_id":"2084110556374659476","post_url":"https://x.com/i/status/2084110556374659476","posted_at":"2026-08-03T02:54:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ostrisai","id":"1693123346840551424","name":"Ostris"},"kind":"original","link_card":{"title":"MiniMaxAI/MiniMax-H3 · Hugging Face","url":"https://huggingface.co/MiniMaxAI/MiniMax-H3"},"links":["https://huggingface.co/MiniMaxAI/MiniMax-H3","https://t.co/RpQNIuLr8e"],"post_id":"2084104204721996108","post_url":"https://x.com/i/status/2084104204721996108","posted_at":"2026-08-03T02:28:57+00:00"},"quotes":"https://x.com/i/status/2084104204721996108"},"reply_to":"https://x.com/i/status/2084110556374659476"},"quotes":"https://x.com/i/status/2084124729749934312","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax__AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md","https://t.co/uBedTiUwqN"],"media":[{"height":1116,"id":"2084490491295637504","type":"photo","url":"https://pbs.twimg.com/media/HO2ZDsdbIAAd5pt.jpg","width":2334}],"post_id":"2084490811652333633","post_url":"https://x.com/i/status/2084490811652333633","posted_at":"2026-08-04T04:05:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RenLeanna","id":"2077309297143529472","name":"Leanna Ren"},"kind":"reply","post_id":"2084124729749934312","post_url":"https://x.com/i/status/2084124729749934312","posted_at":"2026-08-03T03:50:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ostrisai","id":"1693123346840551424","name":"Ostris"},"kind":"quote","post_id":"2084110556374659476","post_url":"https://x.com/i/status/2084110556374659476","posted_at":"2026-08-03T02:54:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ostrisai","id":"1693123346840551424","name":"Ostris"},"kind":"original","link_card":{"title":"MiniMaxAI/MiniMax-H3 · Hugging Face","url":"https://huggingface.co/MiniMaxAI/MiniMax-H3"},"links":["https://huggingface.co/MiniMaxAI/MiniMax-H3","https://t.co/RpQNIuLr8e"],"post_id":"2084104204721996108","post_url":"https://x.com/i/status/2084104204721996108","posted_at":"2026-08-03T02:28:57+00:00"},"quotes":"https://x.com/i/status/2084104204721996108"},"reply_to":"https://x.com/i/status/2084110556374659476"},"quotes":"https://x.com/i/status/2084124729749934312","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
 
 <!-- radar-text text -->
 > Claims that MiniMax H3 “cannot legally be used” in certain regions are incorrect.😅
@@ -95070,7 +95070,7 @@
 
 [Original image](<https://pbs.twimg.com/media/HO2ZDsdbIAAd5pt?format=jpg&amp;name=orig>)
 
-### [@RenLeanna · 2026-08-03T03:50:31+00:00](<https://x.com/i/status/2084124729749934312>) · Quoted by [@MiniMax_AI](<https://x.com/i/status/2084490811652333633>)
+### [@RenLeanna · 2026-08-03T03:50:31+00:00](<https://x.com/i/status/2084124729749934312>) · Quoted by [@MiniMax__AI](<https://x.com/i/status/2084490811652333633>)
 
 <!-- radar-text quote_post.text -->
 > We put explanations in the license that there are no regional restrictions. However, in the EU we follow conventions similar to LTX and Hunyuan; while in the US, due to local laws and regulations and the ongoing legal situation with Disney, users are required to complete an additional form and sign a waiver.
@@ -320665,6 +320665,15 @@
 **Quote** · <https://x.com/i/status/2134795955732123978> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
+
+## [@gormankind · 2026-12-21T02:24:00+00:00](<https://x.com/i/status/2134837259019149489>)
+
+<!-- radar-post {"author":{"handle":"gormankind","id":"1136066905","name":"Sam Gorman"},"kind":"repost","post_id":"2134837259019149489","post_url":"https://x.com/i/status/2134837259019149489","posted_at":"2026-12-21T02:24:00+00:00","repost_time":null,"reposted_by":[{"handle":"john__allard","id":"1288679982999285761","name":"john allard"}]} -->
+
+<!-- radar-text text -->
+> IBM Bob son or OpenAI internal model trained on agent poetry daughter
+
+**Reposted by** @john__allard · repost time unknown
 
 ## [@SnehaRevanur · 2026-12-21T03:07:19+00:00](<https://x.com/i/status/2134848160883449964>)
 
