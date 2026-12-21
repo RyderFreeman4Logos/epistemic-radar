@@ -52,4 +52,5 @@
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--2f96dce95bdd5139.md)
 - [We Must Pace The Frontier](We-Must-Pace-The-Frontier--876396d4fe56a896.md)
+- [What Also Happened: #NotOnlyHuggingFace](What-Also-Happened-NotOnlyHuggingFace--6e730935622bc332.md)
 - [What Happened: OpenAI and HuggingFace](What-Happened-OpenAI-and-HuggingFace--840157e31f152cc1.md)
