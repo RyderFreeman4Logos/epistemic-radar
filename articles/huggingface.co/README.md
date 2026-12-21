@@ -1,6 +1,7 @@
 # huggingface.co
 
 - [0xBakeer/TandemLLM-Hy4-flash-EXL3-3.5 · Hugging Face](0xBakeer-TandemLLM-Hy4-flash-EXL3-3-5-Hugging-Face--3720302c2aa5101e.md)
+- [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)

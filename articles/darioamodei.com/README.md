@@ -1,5 +1,6 @@
 # darioamodei.com
 
+- [Dario Amodei — Machines of Loving Grace](Dario-Amodei-Machines-of-Loving-Grace--51571460a6fec252.md)
 - [Dario Amodei — The Adolescence of Technology](Dario-Amodei-The-Adolescence-of-Technology--ceea0b558f0af3a9.md)
 - [Dario Amodei — We Must Pace the Frontier](Dario-Amodei-We-Must-Pace-the-Frontier--874a2fd905ea6c7b.md)
 - [Dario Amodei — We Must Pace the Frontier, Part 2](Dario-Amodei-We-Must-Pace-the-Frontier-Part-2--7137582ce07d7867.md)
