@@ -1,6 +1,7 @@
 # lotusmake.com
 
 - [180 Billion Parameters, No Refusals, One Desk](180-Billion-Parameters-No-Refusals-One-Desk--20b0aca59b850368.md)
+- [A Language Made of Ideas: Glyph Map of Meaning, part two](A-Language-Made-of-Ideas-Glyph-Map-of-Meaning-part-two--a2f37da20c91919e.md)
 - [Apply to build here | LotusMake](Apply-to-build-here-LotusMake--c5d9fa0068dbe2dc.md)
 - [Five Open-Weight Models Walk Into a Stress Test: Throwing Out the Launch Charts](Five-Open-Weight-Models-Walk-Into-a-Stress-Test-Throwing-Out-the-Launch-Charts--a34a359a3aa10704.md)
 - [Jordan Newman](Jordan-Newman--9f786cca4ad4236c.md)

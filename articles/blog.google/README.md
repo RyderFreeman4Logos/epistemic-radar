@@ -1,5 +1,6 @@
 # blog.google
 
+- [Advancing frontier cyber defense with Gemini Titanium](Advancing-frontier-cyber-defense-with-Gemini-Titanium--ebba7d7b1d91adf3.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--bbc9f70e777a5d3f.md)
 - [Introducing Gemini Helium](Introducing-Gemini-Helium--d5f66f509930544b.md)
 - [Keeping HTTPS Connections Safe in Chrome](Keeping-HTTPS-Connections-Safe-in-Chrome--e5f2440055eca3d2.md)

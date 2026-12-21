@@ -14,3 +14,4 @@
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)
 - [The five components of building a "company harness"](The-five-components-of-building-a-company-harness--b40efbfe152fce1a.md)
 - [What We’ve Learned Building Proactive Agents](What-We-ve-Learned-Building-Proactive-Agents--ad5b9db8ae2b02cb.md)
+- [What's New in Managed Agents: schedules, per-run configuration, and Slack reactions](What-s-New-in-Managed-Agents-schedules-per-run-configuration-and-Slack-reactions--553466e25356a7bd.md)

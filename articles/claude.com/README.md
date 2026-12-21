@@ -7,6 +7,7 @@
 - [Don't let infrastructure slow down your agent build](Don-t-let-infrastructure-slow-down-your-agent-build--253cb125cc36537c.md)
 - [How Anthropic secures its AI-native software development lifecycle](How-Anthropic-secures-its-AI-native-software-development-lifecycle--f1c8a24bf896d288.md)
 - [How Anthropic's engineers turn ideas into AI agents](How-Anthropic-s-engineers-turn-ideas-into-AI-agents--ef0258c6c89b6058.md)
+- [How Block orchestrates Claude Fable across thousands of pull requests](How-Block-orchestrates-Claude-Fable-across-thousands-of-pull-requests--eab494be28572104.md)
 - [How the Claude Code team uses Artifacts](How-the-Claude-Code-team-uses-Artifacts--a7700370014aade4.md)
 - [MCP servers can now ship skills, run tasks, and more with Claude](MCP-servers-can-now-ship-skills-run-tasks-and-more-with-Claude--8befc30ac765ba8a.md)
 - [Seven security projects for defenders to start now](Seven-security-projects-for-defenders-to-start-now--a2f9643b686c8984.md)

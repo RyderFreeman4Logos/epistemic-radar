@@ -1,5 +1,6 @@
 # huggingface.co
 
+- [0xBakeer/HC-Cascade-v4.0-Qwen4-35B-A3B · Hugging Face](0xBakeer-HC-Cascade-v4-0-Qwen4-35B-A3B-Hugging-Face--0ceafb55cb393281.md)
 - [0xBakeer/TandemLLM-Hy4-flash-EXL3-3.5 · Hugging Face](0xBakeer-TandemLLM-Hy4-flash-EXL3-3-5-Hugging-Face--3720302c2aa5101e.md)
 - [AEON-7/AEON4-35B-A3B-LIBERATED-BF16 · Hugging Face](AEON-7-AEON4-35B-A3B-LIBERATED-BF16-Hugging-Face--e6ee219fa1d8f17a.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
