@@ -6,6 +6,7 @@
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
+- [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](Anatomy-of-a-Frontier-Lab-Agent-Intrusion-A-Technical-Timeline-of-the-July-2026-Incident--8088c1dfd69d5216.md)
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
 - [BlackwellBoy/Qwen4-35B-A3B-BE-NVFP4 · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-NVFP4-Hugging-Face--bcc6be2994f0a89a.md)

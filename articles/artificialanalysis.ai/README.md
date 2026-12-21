@@ -3,3 +3,4 @@
 - [AA-Video-T2V v2.1 排行榜 - 顶级 AI 视频模型 | Artificial Analysis](AA-Video-T2V-v2-1-排行榜-顶级-AI-视频模型-Artificial-Analysis--b7c9f7c06da3f17c.md)
 - [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](OpenAI-s-GPT-6-3-Astra-is-1-point-behind-Claude-Fable-5-2-at-4x-lower-Cost-per-Task--a784a5303c5054c8.md)
 - [Speech to Speech Models and Providers Analysis | Artificial Analysis](Speech-to-Speech-Models-and-Providers-Analysis-Artificial-Analysis--2cf5cad5b777514b.md)
+- [Speech to Text Providers Leaderboard &amp; Comparison | Artificial Analysis](Speech-to-Text-Providers-Leaderboard-Comparison-Artificial-Analysis--d96418135817838d.md)

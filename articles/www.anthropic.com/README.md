@@ -30,6 +30,7 @@
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [LLMs are making formal software verification feasible at a much larger scale](LLMs-are-making-formal-software-verification-feasible-at-a-much-larger-scale--f6a301346a05e615.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
+- [Migrating our Messages API to Rust](Migrating-our-Messages-API-to-Rust--69fbec9981f84b43.md)
 - [Natural Language Autoencoders](Natural-Language-Autoencoders--2bbe148f9157c849.md)
 - [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
