@@ -322500,7 +322500,7 @@
 
 ## [@OpenAI · 2026-12-21T14:08:06+00:00](<https://x.com/i/status/2135014450201866431>)
 
-<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["http://www.openai.com/index/gpt-ada-physics","https://t.co/9XG0fVJrph"],"media":[{"duration":139.973,"format":"video/mp4","height":1080,"id":"2135011059149025280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4","width":1920}],"post_id":"2135014450201866431","post_url":"https://x.com/i/status/2135014450201866431","posted_at":"2026-12-21T14:08:06+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["http://www.openai.com/index/gpt-ada-physics","https://t.co/9XG0fVJrph"],"media":[{"duration":139.973,"format":"video/mp4","height":1080,"id":"2135011059149025280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135011059149025280/img/XHoFFesLgFzdC5kF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135011059149025280/vid/avc1/1920x1080/m8cXb3eiUoIE8u8x.mp4","width":1920}],"post_id":"2135014450201866431","post_url":"https://x.com/i/status/2135014450201866431","posted_at":"2026-12-21T14:08:06+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Partners will be able to use GPT-Ada in Codex, the API, and through our partner platforms. They can also work with our researchers on experiments using models still in development.
@@ -322510,6 +322510,8 @@
 > It’s helped physicists make progress on decades-old problems in cosmology and particle physics. Two new preprints describe their discoveries.
 >
 > https://t.co/9XG0fVJrph
+
+**Reply to** · <https://x.com/i/status/2135014448427565210> · archived separately
 
 **Reposted by** @deanwball · repost time unknown
 
