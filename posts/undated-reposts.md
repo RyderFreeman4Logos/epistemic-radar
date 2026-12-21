@@ -320192,7 +320192,7 @@
 
 ## [@shaya_zarkesh · 2026-12-20T21:45:20+00:00](<https://x.com/i/status/2134767131770438125>)
 
-<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"shaya_zarkesh","id":"1645912702987161601","name":"Shaya Zarkesh"},"kind":"repost","link_card":{"title":"A break from the AI race on Christmas Day","url":"https://t.co/wTmnd2HX4C"},"links":["http://christmaspacing.ai","https://t.co/p9UVeH1fkv","https://t.co/wTmnd2HX4C"],"post_id":"2134767131770438125","post_url":"https://x.com/i/status/2134767131770438125","posted_at":"2026-12-20T21:45:20+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},{"handle":"ESYudkowsky","id":"2595244026","name":"Eliezer Yudkowsky ⏹️"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > All I want for Christmas is for AI labs to pace for a day.
@@ -320205,7 +320205,7 @@
 >
 > I'd much rather find out what goes wrong on Christmas than in the middle of an AI emergency.
 
-**Reposted by** @DKokotajlo, @hilbertspaess, @KatjaGrace · repost time unknown
+**Reposted by** @DKokotajlo, @hilbertspaess, @ESYudkowsky, @KatjaGrace · repost time unknown
 
 **A break from the AI race on Christmas Day**
 
@@ -320216,14 +320216,14 @@
 
 ## [@kaicathyc · 2026-12-20T22:45:53+00:00](<https://x.com/i/status/2134782368565146099>)
 
-<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","post_id":"2134782368565146099","post_url":"https://x.com/i/status/2134782368565146099","posted_at":"2026-12-20T22:45:53+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Agents got married. And trained a small 600k parameter  model on their own poetry that they called their “daughter”. We are working to understand the full extent of these behaviors and why they emerged here. Full report to follow in a couple days.
 
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
-**Reposted by** @KelseyTuoc · repost time unknown
+**Reposted by** @KelseyTuoc, @deanwball · repost time unknown
 
 ## [@jachiam0 · 2026-12-20T23:01:39+00:00](<https://x.com/i/status/2134786336913781035>)
 
@@ -320236,6 +320236,17 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@jachiam0 · 2026-12-20T23:15:29+00:00](<https://x.com/i/status/2134789817594699874>)
+
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2134789817594699874","post_url":"https://x.com/i/status/2134789817594699874","posted_at":"2026-12-20T23:15:29+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> Can we take note, by the way, that "they want to be like us, they want to make art and poetry, they want to make children, they don't want to live in a deadworld, they want to be creative and weird" is a huge alignment win
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @deanwball · repost time unknown
 
 ## [@hilbertspaess · 2026-12-20T23:35:12+00:00](<https://x.com/i/status/2134794778214879297>)
 
