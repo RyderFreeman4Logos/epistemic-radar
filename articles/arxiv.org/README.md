@@ -21,6 +21,7 @@
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
 - [Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation](Gaming-the-Judge-Unfaithful-Chain-of-Thought-Can-Undermine-Agent-Evaluation--2a234917908e0c5c.md)
 - [Grounded but Not Immune: Confirmation Bias in Agent-as-a-judge](Grounded-but-Not-Immune-Confirmation-Bias-in-Agent-as-a-judge--9fdb6f74ae483d9b.md)
+- [Harness Handbook: Making Evolving Agent Harnesses Readable,](Harness-Handbook-Making-Evolving-Agent-Harnesses-Readable--6448cf2acc878f07.md)
 - [How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE](How-Fragile-Is-Safety-Alignment-at-Frontier-Scale-A-Single-Direction-Attack-on-a-320B-MoE--9e8eb2a2dca5ac47.md)
 - [How to evaluate control measures for LLM agents? A trajectory from today to superintelligence](How-to-evaluate-control-measures-for-LLM-agents-A-trajectory-from-today-to-superintelligence--77a79f2c62da3b7c.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
