@@ -321604,6 +321604,47 @@
 
 [Video](<https://video.twimg.com/amplify_video/2134824074320773120/vid/avc1/1920x1080/HJVqYmIw_PZQc1JU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134824074320773120/img/HvnGg05o5FUB2C8m.jpg>)
 
+## [@Kenntnis22 · 2026-12-21T01:35:00+00:00](<https://x.com/i/status/2134824926591045837>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","media":[{"height":1028,"id":"2134786264511459328","type":"photo","url":"https://pbs.twimg.com/media/HaBIzAeWsAAhjBJ.jpg","width":1170},{"height":1091,"id":"2134786265153216513","type":"photo","url":"https://pbs.twimg.com/media/HaBIzC3XIAE2HET.jpg","width":1170},{"height":1199,"id":"2134786264494751744","type":"photo","url":"https://pbs.twimg.com/media/HaBIzAaXwAAWPnh.jpg","width":903},{"height":1200,"id":"2134786264477892609","type":"photo","url":"https://pbs.twimg.com/media/HaBIzAWWgAEc57U.jpg","width":907},{"height":998,"id":"2134786265165815808","type":"photo","url":"https://pbs.twimg.com/media/HaBIzC6XYAA6Zmk.jpg","width":1170}],"post_id":"2134824926591045837","post_url":"https://x.com/i/status/2134824926591045837","posted_at":"2026-12-21T01:35:00+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 华为尊界刹车门水落石出，懂车帝“沉冤得雪”，有人祝贺他，但他只回复了一个字叹息：唉。
+>
+> 有网友说，“他花几百万吹哨，救了一批车主，但没有人感激他，甚至包括车主也不感激他，还有人捂住了他的嘴让他以后不要再说话，你碰到这种情况叹息不❓”
+>
+> 此前，懂车帝因华为尊界刹车踩断事件遭到全网网暴，不断有网友上纲上线给他扣帽子。
+>
+> 网友无奈感叹：“懂车帝赌上命运的全力一击，也只能让对面衣角微脏。”
+>
+> 这种深重的无奈感叹，一时间感染了很多正直的网友。有人不禁感到后背发凉：
+>
+> 懂车帝背靠字节跳动，还有证据在手，完全占理的情况下，要讲句真话尚且如此困难。换成普通人，要维权有多难是可以想象的吗❓
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBIzAeWsAAhjBJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBIzAeWsAAhjBJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBIzAeWsAAhjBJ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaBIzC3XIAE2HET?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBIzC3XIAE2HET.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBIzC3XIAE2HET?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaBIzAaXwAAWPnh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBIzAaXwAAWPnh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBIzAaXwAAWPnh?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HaBIzAWWgAEc57U?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBIzAWWgAEc57U.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBIzAWWgAEc57U?format=jpg&amp;name=orig>)
+
+[![Photo 5](<https://pbs.twimg.com/media/HaBIzC6XYAA6Zmk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBIzC6XYAA6Zmk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBIzC6XYAA6Zmk?format=jpg&amp;name=orig>)
+
 ## [@LVTGW666 · 2026-12-21T01:38:02+00:00](<https://x.com/i/status/2134825692013678901>)
 
 <!-- radar-post {"author":{"handle":"LVTGW666","id":"1447499448649601025","name":"利维坦冲浪里"},"kind":"repost","post_id":"2134825692013678901","post_url":"https://x.com/i/status/2134825692013678901","posted_at":"2026-12-21T01:38:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134795955732123978","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -321660,6 +321701,15 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@CuiMao · 2026-12-21T03:12:48+00:00](<https://x.com/i/status/2134849537630150851>)
+
+<!-- radar-post {"author":{"handle":"CuiMao","id":"1558317849508122629","name":"CuiMao"},"kind":"repost","post_id":"2134849537630150851","post_url":"https://x.com/i/status/2134849537630150851","posted_at":"2026-12-21T03:12:48+00:00","repost_time":null,"reposted_by":[{"handle":"wquguru","id":"1125309529145524224","name":"WquGuru"}]} -->
+
+<!-- radar-text text -->
+> 2027年将会是中登最能翻身的一年，老登进入不了AI世界就让他们活在自己的固执里吧，小登由于没有上下文根本沉淀不出什么，而且你不要觉得小登再沉淀几年就有了，不会的，他们已经没有接触物理世界的机会了，手做报表，手搓PPT慢慢打磨的机会都不会给他们，中登翻身的窗口期就是明年的2027年的AI大爆发，中登是绝版的中登。稀缺性决定了高价值，他们拥有至少10年以上的SFT和RLVR以及丰富的上下文，中登拥有这个时代所有的天时地利人和，金风玉露比相逢，便胜却人间无数。
+
+**Reposted by** @wquguru · repost time unknown
 
 ## [@im23pds · 2026-12-21T03:16:25+00:00](<https://x.com/i/status/2134850450423947630>)
 
@@ -321970,6 +322020,29 @@
 > We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature from multiple research groups, put together...
 
 **Links** · <https://arxiv.org/abs/2612.30255> · <https://t.co/k6rYVqjeoY>
+
+## [@Kenntnis22 · 2026-12-21T08:21:14+00:00](<https://x.com/i/status/2134927158153744741>)
+
+<!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2134927158153744741","post_url":"https://x.com/i/status/2134927158153744741","posted_at":"2026-12-21T08:21:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134814345725116844","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 这项技能可以帮你实现职业转型（毕竟谁不想做梦想的工作呢）
+>
+> 这项技能没有证书门槛，作品就是简历。常见的去处有：
+>
+> •智库和研究机构：研究助理、开源分析员。后文会讲到的南海岛礁追踪、甘肃和新疆导弹发射井的发现，都出自这类机构。
+>
+> •新闻机构：BBC 的 BBC Verify、《纽约时报》的视觉调查组，都有专门的开源调查团队。
+>
+> •商业公司：航运、供应链、制裁合规、风险咨询公司、卫星数据和地理信息公司。发现东海渔船集结的，就是一家商业数据公司。
+>
+> •人权组织和国际组织：相关调查团队。
+>
+> •做自媒体：不少开源调查者从个人账号起步，靠持续发布可核实的分析积累读者和信誉。
+
+**Quote** · <https://x.com/i/status/2134814345725116844> · archived separately
+
+**Reposted by** @22HomoPoliticus · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
