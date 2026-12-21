@@ -259377,9 +259377,9 @@
 
 **Links** · <https://t.co/jCAfpDc0MZ> · <https://trib.al/pk4coY6>
 
-## [@MiniMax_AI · 2026-12-03T15:15:47+00:00](<https://x.com/i/status/2128508504067436763>)
+## [@MiniMax__AI · 2026-12-03T15:15:47+00:00](<https://x.com/i/status/2128508504067436763>)
 
-<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://code.minimax.io/about","https://github.com/MiniMax-AI/MiniMax-M4","https://platform.minimax.io/docs/pricing/overview","https://t.co/CuKUZn8hwx","https://t.co/XfJWSyauda","https://t.co/bNYv1BHoG2","https://t.co/fu4jE9WKza","https://www.minimax.io/m-plan"],"media":[{"height":1155,"id":"2128508500745613312","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEBXcAAeqyP.jpg","width":2389},{"height":1266,"id":"2128508500774965248","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEIXUAAr0il.jpg","width":1280},{"height":1280,"id":"2128508501131456512","type":"photo","url":"https://pbs.twimg.com/media/HYn7NFdW8AAMm7T.jpg","width":1008}],"post_id":"2128508504067436763","post_url":"https://x.com/i/status/2128508504067436763","posted_at":"2026-12-03T15:15:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax__AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://code.minimax.io/about","https://github.com/MiniMax-AI/MiniMax-M4","https://platform.minimax.io/docs/pricing/overview","https://t.co/CuKUZn8hwx","https://t.co/XfJWSyauda","https://t.co/bNYv1BHoG2","https://t.co/fu4jE9WKza","https://www.minimax.io/m-plan"],"media":[{"height":1155,"id":"2128508500745613312","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEBXcAAeqyP.jpg","width":2389},{"height":1266,"id":"2128508500774965248","type":"photo","url":"https://pbs.twimg.com/media/HYn7NEIXUAAr0il.jpg","width":1280},{"height":1280,"id":"2128508501131456512","type":"photo","url":"https://pbs.twimg.com/media/HYn7NFdW8AAMm7T.jpg","width":1008}],"post_id":"2128508504067436763","post_url":"https://x.com/i/status/2128508504067436763","posted_at":"2026-12-03T15:15:47+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints
@@ -317208,26 +317208,14 @@
 
 ## [@mehdirhasan · 2026-12-19T18:58:04+00:00](<https://x.com/i/status/2134362647218786382>)
 
-<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134362647218786382","post_url":"https://x.com/i/status/2134362647218786382","posted_at":"2026-12-19T18:58:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JimVandeHei","id":"244212645","name":"Jim VandeHei"},"kind":"original","link_card":{"title":"\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google","url":"https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"},"links":["https://t.co/WqLaELSlSv","https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"],"post_id":"2134321471660941588","post_url":"https://x.com/i/status/2134321471660941588","posted_at":"2026-12-19T16:14:27+00:00"},"quotes":"https://x.com/i/status/2134321471660941588","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"mehdirhasan","id":"130557513","name":"Mehdi Hasan"},"kind":"repost","post_id":"2134362647218786382","post_url":"https://x.com/i/status/2134362647218786382","posted_at":"2026-12-19T18:58:04+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134321471660941588","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > I get the concerns about regulatory capture, I get the questions about evidence vs probabilities, but I just can’t believe all two dozen of these folks are lying/deluded/part of a grand conspiracy. I just don’t think it makes sense or is prudent to just dismiss so many concerns from so many people in a position to know.
 
-**Quote** · <https://x.com/i/status/2134321471660941588>
+**Quote** · <https://x.com/i/status/2134321471660941588> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@JimVandeHei · 2026-12-19T16:14:27+00:00](<https://x.com/i/status/2134321471660941588>) · Quoted by [@mehdirhasan](<https://x.com/i/status/2134362647218786382>)
-
-<!-- radar-text quote_post.text -->
-> 🚨🚨About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since JUNE, an exodus that grew yesterday with the resignation of a top Google leader who warned of an "AI Chernobyl." https://t.co/WqLaELSlSv
-
-**"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google**
-
-<!-- radar-text quote_post.link_card.description -->
-> About two dozen senior safety leaders have exited top U.S. AI companies since June.
-
-**Links** · <https://t.co/WqLaELSlSv> · <https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain>
 
 ## [@vivigft5 · 2026-12-19T19:06:07+00:00](<https://x.com/i/status/2134364674254860612>)
 
@@ -320225,6 +320213,27 @@
 > AI developers are invited to take a break from the AI race on Christmas Day, December 25th, 2026.
 
 **Links** · <http://christmaspacing.ai> · <https://t.co/p9UVeH1fkv> · <https://t.co/wTmnd2HX4C>
+
+## [@hilbertspaess · 2026-12-20T23:35:12+00:00](<https://x.com/i/status/2134794778214879297>)
+
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","links":["https://t.co/dIhmXd8ZLY"],"media":[{"height":1003,"id":"2134794570953338880","type":"photo","url":"https://pbs.twimg.com/media/HaBQWgYbMAAPPcg.jpg","width":1170}],"post_id":"2134794778214879297","post_url":"https://x.com/i/status/2134794778214879297","posted_at":"2026-12-20T23:35:12+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
+
+<!-- radar-text text -->
+> It should be provably impossible for your agents to autonomously **train a successor** without your knowledge.
+>
+> Like we just can’t afford for this to happen with next year’s models. https://t.co/dIhmXd8ZLY
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @wuzhige4pixel · repost time unknown
+
+**Links** · <https://t.co/dIhmXd8ZLY>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBQWgYbMAAPPcg?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
