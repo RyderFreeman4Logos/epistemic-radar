@@ -9,6 +9,7 @@
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--7899c587f00b33ce.md)
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--5f61bbf93ee0899c.md)
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--51f9e955f755f674.md)
+- [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--0ad74b8a1b62b1c1.md)
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--38c1fe6dc1efd3e8.md)
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--f7b62efac9c29def.md)
 - [Renoise AI: AI Video &amp; Image Suite for Marketers &amp; Creators](Renoise-AI-AI-Video-Image-Suite-for-Marketers-Creators--97ca673153877be4.md)
