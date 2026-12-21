@@ -10,6 +10,7 @@
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](Conditional-Memory-via-Scalable-Lookup-A-New-Axis-of-Sparsity-for-Large-Language-Models--a08cdb16dc63ec78.md)
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)
+- [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)

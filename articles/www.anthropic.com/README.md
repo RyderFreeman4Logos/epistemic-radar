@@ -43,6 +43,7 @@
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
+- [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--c9e015605be1a0a9.md)
 - [Statement on the directive to suspend Fable 5 access](Statement-on-the-directive-to-suspend-Fable-5-access--001317287cdd9d97.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
 - [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
