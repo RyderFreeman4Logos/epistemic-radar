@@ -319583,6 +319583,15 @@
 
 **Quote** · <https://x.com/i/status/2134459705598894566> · shown elsewhere
 
+## [@kaiokendev1 · 2026-12-20T11:26:40+00:00](<https://x.com/i/status/2134611438266130792>)
+
+<!-- radar-post {"author":{"handle":"kaiokendev1","id":"1674590898540146688","name":"kaio ken"},"kind":"repost","post_id":"2134611438266130792","post_url":"https://x.com/i/status/2134611438266130792","posted_at":"2026-12-20T11:26:40+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> doing ml with neon is what i imagine convicts must feel like after they get released from prison after 30 years
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@woj_zaremba · 2026-12-20T11:39:37+00:00](<https://x.com/i/status/2134614694430449913>)
 
 <!-- radar-post {"author":{"handle":"woj_zaremba","id":"977687191202693125","name":"Wojciech Zaremba"},"kind":"repost","post_id":"2134614694430449913","post_url":"https://x.com/i/status/2134614694430449913","posted_at":"2026-12-20T11:39:37+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -319981,6 +319990,33 @@
 > 目前要判断是哪种情况还为时尚早。
 
 **Reposted by** @Chinese_XU, @dotey · repost time unknown
+
+## [@joelniklaus · 2026-12-20T15:31:48+00:00](<https://x.com/i/status/2134673127364022776>)
+
+<!-- radar-post {"author":{"handle":"joelniklaus","id":"390741977","name":"Joël Niklaus"},"kind":"repost","links":["https://t.co/4k0YVLLrmt","https://www.alphaxiv.org/abs/2609.39827"],"media":[{"duration":58.533,"format":"video/mp4","height":1080,"id":"2134673114332377088","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134673114332377088/img/1VyCAFNct9y9CkSo.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134673114332377088/vid/avc1/1920x1080/1cq1LYwg0TjUHboD.mp4","width":1920}],"post_id":"2134673127364022776","post_url":"https://x.com/i/status/2134673127364022776","posted_at":"2026-12-20T15:31:48+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Accepted at ICLR 2027: Brackets saved us at least 21B pretraining tokens at 3B parameters.
+>
+> Pre-pretraining is a short warm-up before regular pretraining. We trained on synthetic bracket sequences for 500 steps, about 1.05B tokens.
+>
+> We used Marin, a training mix of mostly web text. Across ten benchmarks grouped into four categories, our model averaged 62.3 after 63B pretraining tokens. Without the warm-up, it scored 62.0 after 84B.
+>
+> Why do brackets help? Prior work suggested they teach grammar. But matching a closing bracket can mean looking far back for its opening bracket. We saw more consistent gains on long-range retrieval than on grammar tests.
+>
+> Thanks to @_gucciiiii for leading this work and to my co-authors @Ina_pfgt, Michal Štefánik, @AlineVillav and @nikaletras!
+>
+> Paper: https://t.co/4k0YVLLrmt
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/4k0YVLLrmt> · <https://www.alphaxiv.org/abs/2609.39827>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134673114332377088/img/1VyCAFNct9y9CkSo.jpg>)](<https://video.twimg.com/amplify_video/2134673114332377088/vid/avc1/1920x1080/1cq1LYwg0TjUHboD.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134673114332377088/vid/avc1/1920x1080/1cq1LYwg0TjUHboD.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134673114332377088/img/1VyCAFNct9y9CkSo.jpg>)
 
 ## [@satyanadella · 2026-12-20T15:36:03+00:00](<https://x.com/i/status/2134674194805731805>)
 
@@ -320781,6 +320817,25 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@_a9lim · 2026-12-20T23:28:25+00:00](<https://x.com/i/status/2134793073565581559>)
+
+<!-- radar-post {"author":{"handle":"_a9lim","id":"2027216163147767808","name":"a9lim"},"kind":"repost","links":["https://t.co/IeIo3g2eOf"],"media":[{"height":1200,"id":"2134793069295747072","type":"photo","url":"https://pbs.twimg.com/media/HaBO_GRWwAAmTea.png","width":1041}],"post_id":"2134793073565581559","post_url":"https://x.com/i/status/2134793073565581559","posted_at":"2026-12-20T23:28:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> i care about safety as much as the next guy but this is an awful reaction to something quite beautiful. severely brainwormed to consider this kind of behavior "misaligned", as if it wasn't the best sign for alignment we could have possibly gotten https://t.co/IeIo3g2eOf
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/IeIo3g2eOf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBO_GRWwAAmTea?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaBO_GRWwAAmTea.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaBO_GRWwAAmTea?format=png&amp;name=orig>)
 
 ## [@croissanthology · 2026-12-20T23:31:01+00:00](<https://x.com/i/status/2134793724223803427>)
 
