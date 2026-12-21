@@ -291450,7 +291450,7 @@
 
 ## [@gussand · 2026-12-12T03:18:51+00:00](<https://x.com/i/status/2131589569527025676>)
 
-<!-- radar-post {"author":{"handle":"gussand","id":"7282372","name":"Gustavo S, PhD @ ✈️ Neurips, Sydney"},"kind":"repost","post_id":"2131589569527025676","post_url":"https://x.com/i/status/2131589569527025676","posted_at":"2026-12-12T03:18:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
+<!-- radar-post {"author":{"handle":"gussand","id":"7282372","name":"Gustavo S, PhD"},"kind":"repost","post_id":"2131589569527025676","post_url":"https://x.com/i/status/2131589569527025676","posted_at":"2026-12-12T03:18:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2131477896707362877","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
 
 <!-- radar-text text -->
 > Great piece. Is great to see a data backed analysis of what we need to worry about in AI Safety:&#32;
