@@ -3,6 +3,7 @@
 - [0xBakeer/TandemLLM-Hy4-flash-EXL3-3.5 · Hugging Face](0xBakeer-TandemLLM-Hy4-flash-EXL3-3-5-Hugging-Face--3720302c2aa5101e.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
+- [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)

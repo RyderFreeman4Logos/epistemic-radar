@@ -1,5 +1,6 @@
 # www.anthropic.com
 
+- [Building effective AI agents](Building-effective-AI-agents--38c43325a50c50c6.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Improving our alignment and security practices](Improving-our-alignment-and-security-practices--8ed1599eb95bc766.md)

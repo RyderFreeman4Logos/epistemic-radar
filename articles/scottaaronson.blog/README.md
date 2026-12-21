@@ -1,3 +1,4 @@
 # scottaaronson.blog
 
+- [BQP lives another day!](BQP-lives-another-day--f5c905cee3da078c.md)
 - [HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT](HOLY-SHIT-HOLY-SHIT-HOLY-SHIT-HOLY-SHIT--c38f09864b6b0af2.md)
