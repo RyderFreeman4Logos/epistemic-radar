@@ -322950,6 +322950,27 @@
 
 **Links** · <https://t.co/xK4yX6EcXz> · <https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>
 
+## [@thewahkeen · 2026-12-21T15:42:07+00:00](<https://x.com/i/status/2135038111336034784>)
+
+<!-- radar-post {"author":{"handle":"thewahkeen","id":"2132237825282052096","name":"Joaquin"},"kind":"repost","links":["https://t.co/izolqDqRc7"],"media":[{"duration":28.9,"format":"video/mp4","height":1216,"id":"2135037465102622720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135037465102622720/img/koU0LR_8ZmOCqtaH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135037465102622720/vid/avc1/1080x1216/b3LqOWEtQT0KsxWL.mp4","width":1080}],"post_id":"2135038111336034784","post_url":"https://x.com/i/status/2135038111336034784","posted_at":"2026-12-21T15:42:07+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135015587298615445","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We spent over 40B tokens testing GPT-Ada with Higgsfield creative engineers.
+>
+> One of many cool new use cases is that it identified a piano melody just by watching finger movements on a table. https://t.co/izolqDqRc7
+
+**Quote** · <https://x.com/i/status/2135015587298615445> · link only
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/izolqDqRc7>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135037465102622720/img/koU0LR_8ZmOCqtaH.jpg>)](<https://video.twimg.com/amplify_video/2135037465102622720/vid/avc1/1080x1216/b3LqOWEtQT0KsxWL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135037465102622720/vid/avc1/1080x1216/b3LqOWEtQT0KsxWL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135037465102622720/img/koU0LR_8ZmOCqtaH.jpg>)
+
 ## [@hecubian_devil · 2026-12-21T15:43:22+00:00](<https://x.com/i/status/2135038425191330106>)
 
 <!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2135038425191330106","post_url":"https://x.com/i/status/2135038425191330106","posted_at":"2026-12-21T15:43:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -323039,6 +323060,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=orig>)
 
+## [@zoe_bve · 2026-12-21T16:56:21+00:00](<https://x.com/i/status/2135056794070519965>)
+
+<!-- radar-post {"author":{"handle":"zoe_bve","id":"1090125398619406336","name":"paqoe"},"kind":"repost","post_id":"2135056794070519965","post_url":"https://x.com/i/status/2135056794070519965","posted_at":"2026-12-21T16:56:21+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> something like the "shinigami eyes" extension but for general vague credibility &amp;amp; authenticity would make ai/ml twitter so much better to browse . i simply do not care to see posts from grifters or people who "just solved agent memory"
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@ControlAI · 2026-12-21T17:00:37+00:00](<https://x.com/i/status/2135057864817271225>)
 
 <!-- radar-post {"author":{"handle":"ControlAI","id":"1713882508759011328","name":"ControlAI"},"kind":"repost","media":[{"duration":121.216,"format":"video/mp4","height":720,"id":"2135057838070214657","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2135057838070214657/pu/img/WkDkBQJRuXtXB7lR.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2135057838070214657/pu/vid/avc1/1280x720/KaY7GT3btAr5-3bV.mp4","width":1280}],"post_id":"2135057864817271225","post_url":"https://x.com/i/status/2135057864817271225","posted_at":"2026-12-21T17:00:37+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -323078,6 +323108,46 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg>)](<https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg>)
+
+## [@ValsAI · 2026-12-21T17:15:20+00:00](<https://x.com/i/status/2135061568677097765>)
+
+<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":800,"id":"2135047058885165056","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4","width":1600}],"post_id":"2135061568677097765","post_url":"https://x.com/i/status/2135061568677097765","posted_at":"2026-12-21T17:15:20+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> In 2023, Google DeepMind researchers wrote that “we will likely never compile full-fledged language models.”
+>
+> 200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. No training. No gradients. PyTorch wasn’t even installed. It manually set each weight. Its byte-level perplexity on enwik8 was 2.91 (1.54 bits/byte), beating gzip, PPMd and a fixed-weight 2013 LSTM.
+>
+> The agents wired the model’s language circuits into its math solvers. It scored 28.4% on GSM8K and 39% on HumanEval.
+
+**Reposted by** @_lyraaaa_, @deanwball · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)
+
+## [@eigenrobot · 2026-12-21T18:50:31+00:00](<https://x.com/i/status/2135085525614686317>)
+
+<!-- radar-post {"author":{"handle":"eigenrobot","id":"1584642529","name":"eigenrobot"},"kind":"repost","links":["https://t.co/6bAIc83OYI"],"media":[{"height":712,"id":"2135085521021837312","type":"photo","url":"https://pbs.twimg.com/media/HaFY-B2WIAACnxf.png","width":791},{"height":765,"id":"2135085521026138112","type":"photo","url":"https://pbs.twimg.com/media/HaFY-B3XwAACmoR.png","width":789}],"post_id":"2135085525614686317","post_url":"https://x.com/i/status/2135085525614686317","posted_at":"2026-12-21T18:50:31+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> @teodorio gosh https://t.co/6bAIc83OYI
+
+**Reposted by** @deanwball · repost time unknown
+
+**Links** · <https://t.co/6bAIc83OYI>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFY-B2WIAACnxf?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFY-B2WIAACnxf.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFY-B2WIAACnxf?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
