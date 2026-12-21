@@ -322453,6 +322453,15 @@
 
 **Reposted by** @22HomoPoliticus · repost time unknown
 
+## [@NPC_Observer · 2026-12-21T09:50:02+00:00](<https://x.com/i/status/2134949508706341022>)
+
+<!-- radar-post {"author":{"handle":"NPC_Observer","id":"799528216423759872","name":"𝙉𝙋𝘾 𝙊𝙗𝙨𝙚𝙧𝙫𝙚𝙧"},"kind":"repost","post_id":"2134949508706341022","post_url":"https://x.com/i/status/2134949508706341022","posted_at":"2026-12-21T09:50:02+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
+
+<!-- radar-text text -->
+> BREAKING: China’s national legislature, the Standing Committee of the National People’s Congress, will review a draft Artificial Intelligence Law (人工智能法) at its next regular session from December 28 to 31.
+
+**Reposted by** @ZilanQian · repost time unknown
+
 ## [@OpenAI · 2026-12-21T14:08:05+00:00](<https://x.com/i/status/2135014448427565210>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
