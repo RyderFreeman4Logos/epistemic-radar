@@ -321415,25 +321415,6 @@
 
 **Reposted by** @joshua_saxe · repost time unknown
 
-## [@V_brigade_Eric · 2026-12-21T03:59:49+00:00](<https://x.com/i/status/2134861369891836236>)
-
-<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":139.882,"format":"video/mp4","height":720,"id":"2134861291873579009","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4","width":1280}],"post_id":"2134861369891836236","post_url":"https://x.com/i/status/2134861369891836236","posted_at":"2026-12-21T03:59:49+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
-
-<!-- radar-text text -->
-> 都看看，维族人的武装都发展到什么程度了？
->
-> 我们简中许多反贼，还沉迷在商业互吹打打嘴炮的泡泡里，甚至还瞧不起维族人……等中共的高压秩序瓦解时，你们拿什么与人家竞争？拿嘴？
->
-> 我们也已开始在乌克兰尝试成编制的推进工作，同时进一步扩张情报触角。还是之前那句话：造反这条路上，真正依仗的，既不是舆论，也不是主义，而是以夺取政权为核心，高度组织化的反贼集团。
-
-**Reposted by** @v_brigade · repost time unknown
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2134861291873579009/vid/avc1/1280x720/oEdZ-tMTLtaKGgAw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134861291873579009/img/UGYxTfVZyclnp-L6.jpg>)
-
 ## [@im23pds · 2026-12-21T04:02:07+00:00](<https://x.com/i/status/2134861949666238845>)
 
 <!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/s5FMowDRlp"],"media":[{"height":862,"id":"2134860741421551616","type":"photo","url":"https://pbs.twimg.com/media/HaCMiIlb0AAPu-3.jpg","width":1535},{"height":808,"id":"2134861040030732288","type":"photo","url":"https://pbs.twimg.com/media/HaCMzg_aUAAbE84.jpg","width":1491},{"height":797,"id":"2134861149204275200","type":"photo","url":"https://pbs.twimg.com/media/HaCM53saYAA8W7y.jpg","width":1484}],"post_id":"2134861949666238845","post_url":"https://x.com/i/status/2134861949666238845","posted_at":"2026-12-21T04:02:07+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
