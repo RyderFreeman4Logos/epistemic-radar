@@ -1,6 +1,7 @@
 # github.com
 
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
+- [GitHub - 0xBakeer/llm-demos: Interactive zero-dependency HTML and WebGL2 demos built by local and cloud language models, with prompts and measured run](GitHub-0xBakeer-llm-demos-Interactive-zero-dependency-HTML-and-WebGL2-demos-built-by-local-and-cloud-language-models-wit--16d0335db284df49.md)
 - [GitHub - Blackwellboy/qwen4-be-spark: Qwen4 35B Blackwell Edition on one DGX Spark (Basalt + DFlash2)](GitHub-Blackwellboy-qwen4-be-spark-Qwen4-35B-Blackwell-Edition-on-one-DGX-Spark-Basalt-DFlash2--b7c4bf822dcea35b.md)
 - [GitHub - Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all In](GitHub-Niko1221-Strata-Big-AI-models-on-any-consumer-hardware-one-click-install-for-Windows-Linux-Mac-Strata-inference-e--89be4e220d9f6acb.md)
 - [GitHub - REXL3/REXL3: REXL3 - A rust inference engine for optimally serving EXL3](GitHub-REXL3-REXL3-REXL3-A-rust-inference-engine-for-optimally-serving-EXL3--37c1c153b81d14ee.md)
