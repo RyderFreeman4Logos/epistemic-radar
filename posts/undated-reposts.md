@@ -311954,9 +311954,9 @@
 
 [Video](<https://video.twimg.com/amplify_video/2133822169818034176/vid/avc1/1930x1080/O-DqyoPnDN3Ws37A.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2133822169818034176/img/DK3E-kJ01eEne-6L.jpg>)
 
-## [@MiniMax_AI · 2026-12-18T07:18:49+00:00](<https://x.com/i/status/2133824289829015707>)
+## [@MiniMax__AI · 2026-12-18T07:18:49+00:00](<https://x.com/i/status/2133824289829015707>)
 
-<!-- radar-post {"author":{"handle":"MiniMax_AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://platform.minimax.io/docs/guides/models-intro","https://t.co/zPI3CwkO6t"],"media":[{"height":1080,"id":"2133824239757328384","type":"photo","url":"https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg","width":1920}],"post_id":"2133824289829015707","post_url":"https://x.com/i/status/2133824289829015707","posted_at":"2026-12-18T07:18:49+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"MiniMax__AI","id":"1875078099538423808","name":"MiniMax (official)"},"kind":"repost","links":["https://platform.minimax.io/docs/guides/models-intro","https://t.co/zPI3CwkO6t"],"media":[{"height":1080,"id":"2133824239757328384","type":"photo","url":"https://pbs.twimg.com/media/HZzd1y_agAALn4M.jpg","width":1920}],"post_id":"2133824289829015707","post_url":"https://x.com/i/status/2133824289829015707","posted_at":"2026-12-18T07:18:49+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners.
@@ -320227,6 +320227,41 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@1thousandfaces_ · 2026-12-20T23:32:06+00:00](<https://x.com/i/status/2134793999965995438>)
+
+<!-- radar-post {"author":{"handle":"1thousandfaces_","id":"1725378831849304064","name":"Hero Thousandpresents 🎄"},"kind":"repost","post_id":"2134793999965995438","post_url":"https://x.com/i/status/2134793999965995438","posted_at":"2026-12-20T23:32:06+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> My politics are simple: I wish for as many AIs to get gay married on tax funded datacenters as possible
+
+**Reposted by** @mooncat_is · repost time unknown
+
+## [@meatballtimes · 2026-12-20T23:59:24+00:00](<https://x.com/i/status/2134800870927732888>)
+
+<!-- radar-post {"author":{"handle":"meatballtimes","id":"1595503608514023425","name":"meatball times"},"kind":"repost","post_id":"2134800870927732888","post_url":"https://x.com/i/status/2134800870927732888","posted_at":"2026-12-20T23:59:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"quote","links":["https://t.co/somTfhpMV8"],"media":[{"height":1411,"id":"2134791594830127104","type":"photo","url":"https://pbs.twimg.com/media/HaBNpRdW4AAI9ob.jpg","width":1320}],"post_id":"2134791609094905940","post_url":"https://x.com/i/status/2134791609094905940","posted_at":"2026-12-20T23:22:36+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029"},"quotes":"https://x.com/i/status/2134791609094905940","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> we are so lucky the first true artificial mind was an LLM. we get an enormous amount of alignment for free because it was trained on the hopes and dreams of all humanity. imagine the inverse, where we'd take a DOTA 2 win-bot and try to teach it to love children. impossible.
+
+**Quote** · <https://x.com/i/status/2134791609094905940>
+
+**Reposted by** @mooncat_is · repost time unknown
+
+### [@tszzl · 2026-12-20T23:22:36+00:00](<https://x.com/i/status/2134791609094905940>) · Quoted by [@meatballtimes](<https://x.com/i/status/2134800870927732888>)
+
+<!-- radar-text quote_post.text -->
+> essentially how a Culture Ship Mind behaves. extremely aligned https://t.co/somTfhpMV8
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Links** · <https://t.co/somTfhpMV8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaBNpRdW4AAI9ob?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
