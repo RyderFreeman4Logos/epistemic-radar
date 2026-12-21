@@ -319798,6 +319798,36 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@thegreatgainsby · 2026-12-20T14:42:48+00:00](<https://x.com/i/status/2134660795396956535>)
+
+<!-- radar-post {"author":{"handle":"thegreatgainsby","id":"1821455407132377088","name":"The Great Gainsby"},"kind":"repost","post_id":"2134660795396956535","post_url":"https://x.com/i/status/2134660795396956535","posted_at":"2026-12-20T14:42:48+00:00","reply_context":"inline","reply_post":{"author":{"handle":"StockSavvyShay","id":"1096436452576047104","name":"Shay Boloor"},"kind":"original","links":["https://t.co/iDagqlk2FF"],"media":[{"height":587,"id":"2134660538429042688","type":"photo","url":"https://pbs.twimg.com/media/HZ_WcyUbcAAOyx2.jpg","width":543},{"height":562,"id":"2134660538420563969","type":"photo","url":"https://pbs.twimg.com/media/HZ_WcySaEAEwHe9.jpg","width":520}],"post_id":"2134660540396134758","post_url":"https://x.com/i/status/2134660540396134758","posted_at":"2026-12-20T14:41:47+00:00"},"reply_to":"https://x.com/i/status/2134660540396134758","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+
+<!-- radar-text text -->
+> @StockSavvyShay $avgo &amp;gt; $nvda
+
+**Reply to** · <https://x.com/i/status/2134660540396134758>
+
+**Reposted by** @damnang2 · repost time unknown
+
+### [@StockSavvyShay · 2026-12-20T14:41:47+00:00](<https://x.com/i/status/2134660540396134758>) · Reply context for [@thegreatgainsby](<https://x.com/i/status/2134660795396956535>)
+
+<!-- radar-text reply_post.text -->
+> $AVGO has reportedly agreed to backstop most of the tens of billions OpenAI needs to deploy its custom Jalapeño AI chip.
+>
+> Keep in mind Broadcom was already involved in over $145B of AI financing programs this year while generating ~$45B in FCF. https://t.co/iDagqlk2FF
+
+**Links** · <https://t.co/iDagqlk2FF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ_WcyUbcAAOyx2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_WcyUbcAAOyx2.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_WcyUbcAAOyx2?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HZ_WcySaEAEwHe9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_WcySaEAEwHe9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ_WcySaEAEwHe9?format=jpg&amp;name=orig>)
+
 ## [@hanoverr56 · 2026-12-20T14:53:53+00:00](<https://x.com/i/status/2134663585133412667>)
 
 <!-- radar-post {"author":{"handle":"hanoverr56","id":"1809156056960163840","name":"Hanover"},"kind":"repost","media":[{"height":840,"id":"2134663559665639424","type":"photo","url":"https://pbs.twimg.com/media/HZ_ZMpTXYAA4VK4.jpg","width":1100}],"post_id":"2134663585133412667","post_url":"https://x.com/i/status/2134663585133412667","posted_at":"2026-12-20T14:53:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"original","media":[{"height":1968,"id":"2134651856374652929","type":"photo","url":"https://pbs.twimg.com/media/HZ_OjbJW4AERNLZ.jpg","width":1968},{"height":1200,"id":"2134653914637045761","type":"photo","url":"https://pbs.twimg.com/media/HZ_QbOxWkAEa1rn.jpg","width":1200}],"post_id":"2134654183387136052","post_url":"https://x.com/i/status/2134654183387136052","posted_at":"2026-12-20T14:16:31+00:00"},"quotes":"https://x.com/i/status/2134654183387136052","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
