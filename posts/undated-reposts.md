@@ -213,6 +213,31 @@
 
 **Links** · <https://github.com/google-research/google-research/tree/master/stacked_capsule_autoencoders> · <https://t.co/tP5FSq6dqC>
 
+## [@sentientist · 2020-02-16T04:47:36+00:00](<https://x.com/i/status/1228903733313949696>)
+
+<!-- radar-post {"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"repost","links":["https://t.co/cn0hD1QvPb"],"media":[{"height":490,"id":"1228903726103941125","type":"photo","url":"https://pbs.twimg.com/media/EQ3xbYmUUAUjZxl.png","width":558},{"height":455,"id":"1228903726108168192","type":"photo","url":"https://pbs.twimg.com/media/EQ3xbYnU0AAXU5G.png","width":745},{"height":555,"id":"1228903726179471360","type":"photo","url":"https://pbs.twimg.com/media/EQ3xbY4U0AAOlkH.png","width":770}],"post_id":"1228903733313949696","post_url":"https://x.com/i/status/1228903733313949696","posted_at":"2020-02-16T04:47:36+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> Women's greater disgust sensitivity is a very well replicated finding. First screenshot is @charlesmurray's "Human Diversity". Second screenshot shows a difference in 30 nation sample with over 11,000 participants from @joshtybur. Third screenshot shows nations sampled. https://t.co/cn0hD1QvPb
+
+**Reposted by** @sentientist · repost time unknown
+
+**Links** · <https://t.co/cn0hD1QvPb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/EQ3xbYmUUAUjZxl?format=png&amp;name=small>)](<https://pbs.twimg.com/media/EQ3xbYmUUAUjZxl.png>)
+
+[Original image](<https://pbs.twimg.com/media/EQ3xbYmUUAUjZxl?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/EQ3xbYnU0AAXU5G?format=png&amp;name=small>)](<https://pbs.twimg.com/media/EQ3xbYnU0AAXU5G.png>)
+
+[Original image](<https://pbs.twimg.com/media/EQ3xbYnU0AAXU5G?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/EQ3xbY4U0AAOlkH?format=png&amp;name=small>)](<https://pbs.twimg.com/media/EQ3xbY4U0AAOlkH.png>)
+
+[Original image](<https://pbs.twimg.com/media/EQ3xbY4U0AAOlkH?format=png&amp;name=orig>)
+
 ## [@tingchenai · 2020-03-13T17:55:21+00:00](<https://x.com/i/status/1238524061233397760>)
 
 <!-- radar-post {"author":{"handle":"tingchenai","id":"111831289","name":"Ting Chen"},"kind":"repost","links":["https://github.com/google-research/simclr","https://t.co/JTYj9o19m6","https://t.co/zpAxeWC2iX"],"media":[{"height":339,"id":"1238524032640786434","type":"photo","url":"https://pbs.twimg.com/media/ETAfC7NWoAImGev.png","width":613}],"post_id":"1238524061233397760","post_url":"https://x.com/i/status/1238524061233397760","posted_at":"2020-03-13T17:55:21+00:00","repost_time":null,"reposted_by":[{"handle":"geoffreyhinton","id":"1084212657761148928","name":"Geoffrey Hinton"}]} -->
@@ -322462,6 +322487,17 @@
 
 **Reposted by** @ZilanQian · repost time unknown
 
+## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
+
+<!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135007606792139260","post_url":"https://x.com/i/status/2135007606792139260","posted_at":"2026-12-21T13:40:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134970327952400567","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @majewskizby @dealignai that's a great example of how to live and interact in this community. handled like someone who respects oss
+
+**Reply to** · <https://x.com/i/status/2134970327952400567> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
 ## [@OpenAI · 2026-12-21T14:08:05+00:00](<https://x.com/i/status/2135014448427565210>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -322588,6 +322624,18 @@
 [![Photo 1](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj?format=jpg&amp;name=orig>)
+
+## [@JamesTRichmond · 2026-12-21T14:26:33+00:00](<https://x.com/i/status/2135019093325418837>)
+
+<!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135019093325418837","post_url":"https://x.com/i/status/2135019093325418837","posted_at":"2026-12-21T14:26:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134959764945948871","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> great example of inference engines + custom quant unlocking massive weights without renting an H200 :: @blackwellboy attained cloud-tier speeds locally on 256GB unified memory.&#32;
+> high bar to set at year-end: curious what this looks like a year from now.
+
+**Quote** · <https://x.com/i/status/2134959764945948871> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
