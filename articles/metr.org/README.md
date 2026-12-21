@@ -7,3 +7,4 @@
 - [Independent Assessment of AI R&amp;D Acceleration at Anthropic in October 2026](Independent-Assessment-of-AI-R-D-Acceleration-at-Anthropic-in-October-2026--4d8d334a13b7d791.md)
 - [METR](METR--45370a5153534152.md)
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](Measuring-AI-Abilities-to-Conceal-and-Detect-Off-Task-Actions--08c52df01bb49d9f.md)
+- [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)

@@ -1,5 +1,6 @@
 # arxiv.org
 
+- [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)

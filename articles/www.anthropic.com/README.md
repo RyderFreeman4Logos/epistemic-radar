@@ -9,4 +9,5 @@
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
+- [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)

@@ -1,6 +1,7 @@
 # huggingface.co
 
 - [0xBakeer/TandemLLM-Hy4-flash-EXL3-3.5 · Hugging Face](0xBakeer-TandemLLM-Hy4-flash-EXL3-3-5-Hugging-Face--3720302c2aa5101e.md)
+- [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
