@@ -1,3 +1,4 @@
 # www.modelrepublic.org
 
 - [A pro-AI, dark-money group tied to David Sacks appears linked to a new astroturfing campaign — Model Republic](A-pro-AI-dark-money-group-tied-to-David-Sacks-appears-linked-to-a-new-astroturfing-campaign-Model-Republic--4cbd9d0b45c5f13f.md)
+- [Who paid right-wing influencers to promote Nvidia chip sales to China? — Model Republic](Who-paid-right-wing-influencers-to-promote-Nvidia-chip-sales-to-China-Model-Republic--cf8d2b3815fbf581.md)

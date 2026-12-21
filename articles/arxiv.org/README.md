@@ -21,6 +21,7 @@
 - [Pixel is All You Need](Pixel-is-All-You-Need--1c9f657a42aa057c.md)
 - [Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data](Platonic-Reasoning-Open-World-Multimodal-Reasoning-Without-Training-on-Paired-Data--d5b714790ded9681.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [Scaling Discovery Requires Forgetting](Scaling-Discovery-Requires-Forgetting--b16db32e289347ac.md)
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)

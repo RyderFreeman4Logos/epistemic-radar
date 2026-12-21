@@ -7,6 +7,7 @@
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
+- [BlackwellBoy/Qwen4-35B-A3B-BE-NVFP4 · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-NVFP4-Hugging-Face--bcc6be2994f0a89a.md)
 - [BlackwellBoy/Qwen4-35B-A3B-The-Italian-Job · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-The-Italian-Job-Hugging-Face--3129fe2c3991a1c5.md)
 - [Hugging Face – The AI community building the future.](Hugging-Face-The-AI-community-building-the-future--42f7fbc9d1757046.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--08a2f7ca52ff1dde.md)

@@ -27,6 +27,7 @@
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
 - [The political economy of multi-agent governance](The-political-economy-of-multi-agent-governance--42e3253ec9e531e3.md)
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
+- [Wellbeing and AI use: a study of 2,000 Claude users](Wellbeing-and-AI-use-a-study-of-2-000-Claude-users--8010028bca7526e4.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
 - [​](article--011a07e9560c7b41.md)
 - [​](article--0202d00ff5e3494e.md)
