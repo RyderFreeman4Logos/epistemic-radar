@@ -320369,6 +320369,50 @@
 <!-- radar-text reply_post.text -->
 > Describing people expressing concern about AI x-risk as "virtue signaling" is pretty clearly wrong, at least in most cases, and I think kinda reflects a sloppy understanding of both the subject matter and even more so the evolution of the people and politics around the issue.
 
+## [@JPWeiland · 2026-12-20T19:28:52+00:00](<https://x.com/i/status/2134732785093087627>)
+
+<!-- radar-post {"author":{"handle":"JPWeiland","id":"580636088","name":"JWeiland"},"kind":"repost","post_id":"2134732785093087627","post_url":"https://x.com/i/status/2134732785093087627","posted_at":"2026-12-20T19:28:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bryan_johnson","id":"17468569","name":"Bryan Johnson"},"kind":"quote","links":["https://t.co/fHqUPsxgHt"],"media":[{"height":2240,"id":"2134421217763569664","type":"photo","url":"https://pbs.twimg.com/media/HZ78yfXasAA_4RD.jpg","width":1790}],"post_id":"2134421956892246276","post_url":"https://x.com/i/status/2134421956892246276","posted_at":"2026-12-19T22:53:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bryan_johnson","id":"17468569","name":"Bryan Johnson"},"kind":"original","post_id":"2133700884412690729","post_url":"https://x.com/i/status/2133700884412690729","posted_at":"2026-12-17T23:08:27+00:00"},"quotes":"https://x.com/i/status/2133700884412690729"},"quotes":"https://x.com/i/status/2134421956892246276","repost_time":null,"reposted_by":[{"handle":"yishan","id":"14553823","name":"Yishan"}]} -->
+
+<!-- radar-text text -->
+> Millions of people have been suffering in silence with ME/CFS, Long Covid, and POTS, and are routinely gaslight by doctors because the biomarkers are hard to measure and we lack real treatments.
+>
+> It's well past time we fund research to treat these terrible diseases.
+
+**Quote** · <https://x.com/i/status/2134421956892246276>
+
+**Reposted by** @yishan · repost time unknown
+
+### [@bryan_johnson · 2026-12-19T22:53:44+00:00](<https://x.com/i/status/2134421956892246276>) · Quoted by [@JPWeiland](<https://x.com/i/status/2134732785093087627>)
+
+<!-- radar-text quote_post.text -->
+> 1,120 responses&#32;
+> 36% ME/CFS, Long COVID &amp;amp; Post Infectious&#32;
+>
+> Thank you for the responses
+>
+> Back to you in January https://t.co/fHqUPsxgHt
+
+**Quote** · <https://x.com/i/status/2133700884412690729>
+
+**Links** · <https://t.co/fHqUPsxgHt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ78yfXasAA_4RD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ78yfXasAA_4RD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HZ78yfXasAA_4RD?format=jpg&amp;name=orig>)
+
+#### [@bryan_johnson · 2026-12-17T23:08:27+00:00](<https://x.com/i/status/2133700884412690729>) · Quoted by [@bryan_johnson](<https://x.com/i/status/2134421956892246276>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> I’m working on a new project
+>
+> 1) what condition or health issue are you (or a loved one) dealing with?
+>
+> 2) if you don't have a clear diagnosis yet, what are your symptoms?
+>
+> 3) what have you already tried that didn't work?
+
 ## [@zhaoran_wang · 2026-12-20T20:05:15+00:00](<https://x.com/i/status/2134741942789640467>)
 
 <!-- radar-post {"author":{"handle":"zhaoran_wang","id":"188670183","name":"Zhaoran Wang"},"kind":"repost","post_id":"2134741942789640467","post_url":"https://x.com/i/status/2134741942789640467","posted_at":"2026-12-20T20:05:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -320686,6 +320730,25 @@
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@im23pds · 2026-12-21T03:16:25+00:00](<https://x.com/i/status/2134850450423947630>)
+
+<!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","post_id":"2134850450423947630","post_url":"https://x.com/i/status/2134850450423947630","posted_at":"2026-12-21T03:16:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118299658355454117","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
+
+<!-- radar-text text -->
+> 随着 iOS 攻击链和Artex 类AI自动化工具成熟，攻击者拿网站/服务器权限的门槛大幅降低，现在攻击者已经将 Coruna、DarkSword 攻击已经从定点攻击转向平民化攻击，目前我们观测到攻击覆盖军事网站、能源网站、银行网站、儿童诗歌网站、媒体网站、保险网站、门户网站、金融类 App、外卖App 等，趋势严峻..你访问的任何一个站点、App 可能都是存在危险。
+>
+> 请大家务必：
+> ▪️ 收敛暴露面
+> ▪️ 修在野利用漏洞
+> ▪️ 强口令 + MFA
+> ▪️ 更新 iOS 到最新版
+>
+> cc @SlowMist_Team @evilcos @cz_binance @star_okx @ohyishi @Foresight_News @WuBlockchain 🫡
+
+**Quote** · <https://x.com/i/status/2118299658355454117> · archived separately
+
+**Reposted by** @evilcos · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
