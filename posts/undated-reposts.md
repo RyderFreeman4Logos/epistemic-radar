@@ -319819,38 +319819,16 @@
 
 ## [@cirnosad · 2026-12-20T16:22:33+00:00](<https://x.com/i/status/2134685897530761322>)
 
-<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134685897530761322","post_url":"https://x.com/i/status/2134685897530761322","posted_at":"2026-12-20T16:22:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"lingo24","id":"1641381144196431872","name":"lingo"},"kind":"original","media":[{"height":2830,"id":"2134664650377596928","type":"photo","url":"https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz.jpg","width":2080}],"post_id":"2134664736063054102","post_url":"https://x.com/i/status/2134664736063054102","posted_at":"2026-12-20T14:58:27+00:00"},"quotes":"https://x.com/i/status/2134664736063054102","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"cirnosad","id":"1468387185330356226","name":"Korobochka (コロボ) 🇦🇺✝️🇷🇺"},"kind":"repost","post_id":"2134685897530761322","post_url":"https://x.com/i/status/2134685897530761322","posted_at":"2026-12-20T16:22:33+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134664736063054102","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
 
 <!-- radar-text text -->
 > Grassroots sanctions on Anthropic is just kicking off.
 >
 > People are now blocking all of Anthropic's IP addresses from their networks. This will cripple Claude.
 
-**Quote** · <https://x.com/i/status/2134664736063054102>
+**Quote** · <https://x.com/i/status/2134664736063054102> · shown elsewhere
 
 **Reposted by** @suwakopro · repost time unknown
-
-### [@lingo24 · 2026-12-20T14:58:27+00:00](<https://x.com/i/status/2134664736063054102>) · Quoted by [@cirnosad](<https://x.com/i/status/2134685897530761322>)
-
-<!-- radar-text quote_post.text -->
-> 🚨卧槽！对 Anthropic 的报复又升级了！！
->
-> 昨天才搞完 MIT + NO CLAUDE 协议
-> 大家转头一想，Dario 连 500 万本盗版书都敢用 BT 下，光写协议哪防得住他
->
-> 今晚直接开始拔网线了
->
-> 刚冲上 HN 热榜第一的开源项目 Robotic
-> 把 Anthropic 名下的 5 个网段、爬虫和官方服务 IP 全扒了出来
-> 只要往防火墙或者 Cloudflare 里一贴，就能把他们全家的访问彻底拉黑
->
-> 天天封用户的号，这下终于轮到全网封 Dario 的 IP 了🤣
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HZ_aMIhXEAAt9sz?format=jpg&amp;name=orig>)
 
 ## [@timrudner · 2026-12-20T16:39:18+00:00](<https://x.com/i/status/2134690113536025064>)
 
