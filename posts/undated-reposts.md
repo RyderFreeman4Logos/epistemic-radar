@@ -322464,7 +322464,7 @@
 
 ## [@OpenAI · 2026-12-21T14:08:05+00:00](<https://x.com/i/status/2135014448427565210>)
 
-<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
@@ -322488,7 +322488,7 @@
 >
 > https://t.co/iAyjKBPaJU
 
-**Reposted by** @deanwball · repost time unknown
+**Reposted by** @suwakopro, @deanwball · repost time unknown
 
 **Links** · <https://openai.com/index/voyager> · <https://t.co/iAyjKBPaJU>
 
