@@ -12,6 +12,7 @@
 - [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents](How-to-Build-Proactive-Always-On-Agents-with-the-Schedules-SDK-in-Managed-Agents--303fee02dded6440.md)
 - [How we built LangChain’s GTM Agent](How-we-built-LangChain-s-GTM-Agent--27f2f50d69e9ceef.md)
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)
+- [Revamping Skills in Deep Agents](Revamping-Skills-in-Deep-Agents--d89ca29fbd41ee94.md)
 - [The five components of building a "company harness"](The-five-components-of-building-a-company-harness--b40efbfe152fce1a.md)
 - [What We’ve Learned Building Proactive Agents](What-We-ve-Learned-Building-Proactive-Agents--ad5b9db8ae2b02cb.md)
 - [What's New in Managed Agents: schedules, per-run configuration, and Slack reactions](What-s-New-in-Managed-Agents-schedules-per-run-configuration-and-Slack-reactions--553466e25356a7bd.md)

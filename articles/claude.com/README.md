@@ -13,4 +13,5 @@
 - [Seven security projects for defenders to start now](Seven-security-projects-for-defenders-to-start-now--a2f9643b686c8984.md)
 - [Switch to Claude without starting over](Switch-to-Claude-without-starting-over--e1ca3d8b517c4138.md)
 - [The AI-native SDLC playbook](The-AI-native-SDLC-playbook--95a2094aeeaf3ba5.md)
+- [The path to an AI-native SDLC: where and how to start](The-path-to-an-AI-native-SDLC-where-and-how-to-start--a68c2200641f1358.md)
 - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](Updates-to-our-Usage-Policy-and-cyber-safeguards-for-cryptanalysis--bca5bf63b0e2abb5.md)

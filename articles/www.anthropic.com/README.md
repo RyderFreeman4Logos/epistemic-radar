@@ -7,6 +7,7 @@
 - [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis](Claude-has-improved-on-a-longstanding-lower-bound-for-the-fraction-of-zeros-of-the-Riemann-zeta-function-that-satisfy-th--ad55208f067fb11b.md)
 - [Claude’s Constitution](Claude-s-Constitution--aca39f813eea9ac6.md)
 - [Disrupting a deceptive recruitment operation](Disrupting-a-deceptive-recruitment-operation--8613b98d30c20058.md)
+- [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--7f7a70a676497580.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Improving our alignment and security practices](Improving-our-alignment-and-security-practices--8ed1599eb95bc766.md)

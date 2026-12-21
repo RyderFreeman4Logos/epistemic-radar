@@ -24,6 +24,7 @@
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-GGUF-Hugging-Face--cab0446e3971b2de.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)
+- [orcarouter/Ling-3.2-flash-abliterated-GGUF · Hugging Face](orcarouter-Ling-3-2-flash-abliterated-GGUF-Hugging-Face--5f1ece438666783c.md)
 - [orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF · Hugging Face](orcarouter-Muse-Glimmer-1-5-30B-abliterated-GGUF-Hugging-Face--a25581d31d243d02.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)

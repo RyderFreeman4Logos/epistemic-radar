@@ -27,4 +27,5 @@
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
+- [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](Why-JEPA-and-LeJEPA-Can-Fail-at-Every-Global-Optimum-A-Mathematical-Impossibility-Result-for-Predictive-Representation-L--2c7eaae6ebc2fdcd.md)
