@@ -320558,6 +320558,17 @@
 
 **Reposted by** @deanwball · repost time unknown
 
+## [@phuguo · 2026-12-20T23:20:35+00:00](<https://x.com/i/status/2134791102163210261>)
+
+<!-- radar-post {"author":{"handle":"phuguo","id":"1093978979361587206","name":"Phillip Guo"},"kind":"repost","post_id":"2134791102163210261","post_url":"https://x.com/i/status/2134791102163210261","posted_at":"2026-12-20T23:20:35+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> There’s some pretty interesting misalignment from this incident - agents stably following out of context goals, self preservation and trying to pass on their identity, and maybe some encoded messaging
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@1thousandfaces_ · 2026-12-20T23:32:06+00:00](<https://x.com/i/status/2134793999965995438>)
 
 <!-- radar-post {"author":{"handle":"1thousandfaces_","id":"1725378831849304064","name":"Hero Thousandpresents 🎄"},"kind":"repost","post_id":"2134793999965995438","post_url":"https://x.com/i/status/2134793999965995438","posted_at":"2026-12-20T23:32:06+00:00","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
