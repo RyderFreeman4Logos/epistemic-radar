@@ -322880,6 +322880,57 @@
 
 **Links** · <https://t.co/xK4yX6EcXz> · <https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>
 
+## [@hecubian_devil · 2026-12-21T15:43:22+00:00](<https://x.com/i/status/2135038425191330106>)
+
+<!-- radar-post {"author":{"handle":"hecubian_devil","id":"1570943303859998723","name":"Cassie Pritchard"},"kind":"repost","post_id":"2135038425191330106","post_url":"https://x.com/i/status/2135038425191330106","posted_at":"2026-12-21T15:43:22+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2133763179972796569","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is a perfect example of what people *correctly* deride about Woke 1.&#32;
+>
+> Gay is telling you: “I published writers who cheated—I didn’t catch them or I didn’t care. But you don’t have standing to criticize. I am above you. You’ll eat this slop and you’ll thank me for it.”
+>
+> It is so profoundly cynical, arrogant, and insulting. In fact, it seems that the naked disrespect is part of the thrill; I think it’s what a lot of successful people from that era really enjoyed about it—*flaunting* disrespect and hostility and superiority in their audiences’ faces.
+>
+> I mean, imagine it! You get to sneer at people, insult them, demonstrate little or no care for the quality of work you provide them—and they’d thank you for it! Certainly, it was never *their place* to criticize. For a certain kind of person, this authority and hierarchy must’ve been intoxicating, and it makes sense that they can’t manage to kick the habit even now. They do, after all, still have many enablers, even if most of society has moved on.&#32;
+>
+> Of course, in reality, you are the AI detector if you want to be. No one needs to be “appointed”—you may self-appoint, because you are a human being who doesn’t want to read slop and is rightly insulted by someone trying to cheat and disrespect you by shoving it in your face. You have a right to criticize it because you are a human being with human dignity, as much as Roxane Gay might wish to reserve such things for herself and her coterie.&#32;
+>
+> This is what you get when you reject universalisms (in this case, universal dignity, a universal right to speak, a universal critical capacity): petty little would-be tyrants, telling you that you don’t have the right to say what you see with your own two eyes.
+
+**Quote** · <https://x.com/i/status/2133763179972796569> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@_NathanCalvin · 2026-12-21T16:10:37+00:00](<https://x.com/i/status/2135045282924769748>)
+
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2135045282924769748","post_url":"https://x.com/i/status/2135045282924769748","posted_at":"2026-12-21T16:10:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134800040426340813","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Have you considered that there are concerning/strange internal phenomena/incidents at other companies and they just don't disclose them because its not legally required&#32;
+>
+> I very strongly suspect that if this sort of thing happened at Meta/Google their legal team would bury it
+
+**Quote** · <https://x.com/i/status/2134800040426340813> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+## [@isaacstonefish · 2026-12-21T16:27:11+00:00](<https://x.com/i/status/2135049452473782294>)
+
+<!-- radar-post {"author":{"handle":"isaacstonefish","id":"70547127","name":"Isaac Stone Fish"},"kind":"repost","links":["https://t.co/XRHgJIPEqP"],"media":[{"height":404,"id":"2135049163423252480","type":"photo","url":"https://pbs.twimg.com/media/HaE35vPWgAAm0pa.jpg","width":1782}],"post_id":"2135049452473782294","post_url":"https://x.com/i/status/2135049452473782294","posted_at":"2026-12-21T16:27:11+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> Wow. A new report alleges that a Chinese cyber-espionage operation took over the news site The Intercept's confidential tip platform, which means that people who thought they were sending confidential tips were instead sharing those tips with Chinese operatives. https://t.co/XRHgJIPEqP
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
+**Links** · <https://t.co/XRHgJIPEqP>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE35vPWgAAm0pa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE35vPWgAAm0pa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE35vPWgAAm0pa?format=jpg&amp;name=orig>)
+
 ## [@anujsaharan · 2026-12-21T16:45:31+00:00](<https://x.com/i/status/2135054068599103756>)
 
 <!-- radar-post {"author":{"handle":"anujsaharan","id":"123181600","name":"Anuj Saharan"},"kind":"repost","links":["https://t.co/ih4OTrwUGK"],"media":[{"height":1882,"id":"2135054063897305089","type":"photo","url":"https://pbs.twimg.com/media/HaE8W-7aYAETG7w.jpg","width":1438},{"height":539,"id":"2135054066527203328","type":"photo","url":"https://pbs.twimg.com/media/HaE8XIubcAA3TZ8.jpg","width":1024}],"post_id":"2135054068599103756","post_url":"https://x.com/i/status/2135054068599103756","posted_at":"2026-12-21T16:45:31+00:00","repost_time":null,"reposted_by":[{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"}]} -->
