@@ -4,3 +4,4 @@
 - [California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin](California-has-a-solid-plan-to-stop-rogue-AI-It-needs-people-to-fight-for-it-Rob-Wiblin--7cec182dda992f81.md)
 - [George Molsbarger: Founding Pinnacle Sports](George-Molsbarger-Founding-Pinnacle-Sports--1af2af92f45a7e03.md)
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--05da6d8796097ca5.md)
+- [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--5f8296e3470bf808.md)

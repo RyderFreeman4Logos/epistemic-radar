@@ -8,6 +8,7 @@
 - [Evaluation best practices | OpenAI API](Evaluation-best-practices-OpenAI-API--8f4f2487ed999b3a.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
 - [Keep the prefix unchanged | OpenAI API](Keep-the-prefix-unchanged-OpenAI-API--d053981e184026ac.md)
+- [MCP Events – Plugins | OpenAI Developers](MCP-Events-Plugins-OpenAI-Developers--d29e87e06f5c8298.md)
 - [MCP servers | OpenAI API](MCP-servers-OpenAI-API--8f086a24d994e466.md)
 - [OpenAI Developers plugin](OpenAI-Developers-plugin--b633eb15d9a505b7.md)
 - [Persistent reasoning | OpenAI API](Persistent-reasoning-OpenAI-API--312de1adae7b00c4.md)

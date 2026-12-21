@@ -4,4 +4,5 @@
 - [3D school nightmare stealth game inspired by GYLT](3D-school-nightmare-stealth-game-inspired-by-GYLT--3f6b23fb56cfc947.md)
 - [FlashAlign: abliterate any local model without touching a single weight (minimal reference)](FlashAlign-abliterate-any-local-model-without-touching-a-single-weight-minimal-reference--323ef2ff04a9d388.md)
 - [Research directions for selfish mining countermeasures in Monero](Research-directions-for-selfish-mining-countermeasures-in-Monero--56fd894c57915df2.md)
+- [The Eternal Cylinder × After Us Game 3D](The-Eternal-Cylinder-After-Us-Game-3D--431bd653a2bd0e34.md)
 - [Watch Your Norms (EMNLP 2026, Eq. 4 token_alpha) — Training-Free, CUDA-Graph-Safe SGLang MoE TopK Hook + Qwen4-35B-A3B-NVFP4 Blackwell Benchmarks](Watch-Your-Norms-EMNLP-2026-Eq-4-token-alpha-Training-Free-CUDA-Graph-Safe-SGLang-MoE-TopK-Hook-Qwen4-35B-A3B-NVFP4-Blac--4d3921fa69c2a08f.md)

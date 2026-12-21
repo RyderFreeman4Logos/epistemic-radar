@@ -3,5 +3,6 @@
 - [Diversion and resale: estimating compute smuggling to China](Diversion-and-resale-estimating-compute-smuggling-to-China--b43627bee12b29ff.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--22a60fd4283b7830.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--6da68e164d53b298.md)
+- [Epoch Capabilities Index](Epoch-Capabilities-Index--9a43f026840a54ca.md)
 - [Most AI value will come from broad automation, not from R&amp;D](Most-AI-value-will-come-from-broad-automation-not-from-R-D--31d0304bd115b9f2.md)
 - [The plunging price of thought](The-plunging-price-of-thought--8f302a505a0a7677.md)

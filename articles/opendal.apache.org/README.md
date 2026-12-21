@@ -13,5 +13,6 @@
 - [kenwoodjw · Contributor No. 0463 | Apache OpenDAL™](kenwoodjw-Contributor-No-0463-Apache-OpenDALTM--de262c612feb9a3e.md)
 - [leonliuzx · Contributor No. 0684 | Apache OpenDAL™](leonliuzx-Contributor-No-0684-Apache-OpenDALTM--94dab907d714749f.md)
 - [ran · Contributor No. 0031 | Apache OpenDAL™](ran-Contributor-No-0031-Apache-OpenDALTM--a2b837a84f1256a2.md)
+- [tison · Contributor No. 0055 | Apache OpenDAL™](tison-Contributor-No-0055-Apache-OpenDALTM--50e7325dc9678481.md)
 - [wangxiaolei · Contributor No. 0054 | Apache OpenDAL™](wangxiaolei-Contributor-No-0054-Apache-OpenDALTM--d9bbd032d7ffa618.md)
 - [纪华裕 · Contributor No. 0249 | Apache OpenDAL™](纪华裕-Contributor-No-0249-Apache-OpenDALTM--9e8e66e13086cca8.md)

@@ -59,6 +59,7 @@
 - [omlab/VLX-Decide-1.0-27B · Hugging Face](omlab-VLX-Decide-1-0-27B-Hugging-Face--e5945c824b32d040.md)
 - [omlab/VLX-Decide-1.0-2B · Hugging Face](omlab-VLX-Decide-1-0-2B-Hugging-Face--aeb2c0edea55b280.md)
 - [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-GGUF-Hugging-Face--cab0446e3971b2de.md)
+- [orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX · Hugging Face](orcarouter-DeepSeek-V4-1-Flash-1214-abliterated-MLX-Hugging-Face--5721031aeac8e60d.md)
 - [orcarouter/Flint-v1.1-abliterated · Hugging Face](orcarouter-Flint-v1-1-abliterated-Hugging-Face--7478618be8d6a406.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)
 - [orcarouter/Ling-3.2-flash-abliterated · Hugging Face](orcarouter-Ling-3-2-flash-abliterated-Hugging-Face--5cb2309864cdd035.md)

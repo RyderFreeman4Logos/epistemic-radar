@@ -6,3 +6,4 @@
 - [Google Antigravity - Terms of Service](Google-Antigravity-Terms-of-Service--caee9d2256b1a97d.md)
 - [Google Antigravity - Terms of Service](Google-Antigravity-Terms-of-Service--0769b95e20887003.md)
 - [Introducing Google Antigravity on Android and iOS | Google Antigravity Blog](Introducing-Google-Antigravity-on-Android-and-iOS-Google-Antigravity-Blog--3fc99634c5c67d06.md)
+- [MCP Apps](MCP-Apps--317e56fff213bdcc.md)
