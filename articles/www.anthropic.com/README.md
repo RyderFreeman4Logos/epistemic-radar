@@ -11,6 +11,7 @@
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
+- [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)

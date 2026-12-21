@@ -13,5 +13,6 @@
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 · Hugging Face](kindlingai-Kimi-K3-1-Pro-exlr8-k1p5-Hugging-Face--11c19ad6d33a802d.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)
+- [orcarouter/Muse-Glimmer-1.5-30B-abliterated-GGUF · Hugging Face](orcarouter-Muse-Glimmer-1-5-30B-abliterated-GGUF-Hugging-Face--a25581d31d243d02.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [zgcagi/ZGCM-Recurloop-Data · Datasets at Hugging Face](zgcagi-ZGCM-Recurloop-Data-Datasets-at-Hugging-Face--e534803c9ea19931.md)

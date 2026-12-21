@@ -9,4 +9,5 @@
 - [METR](METR--45370a5153534152.md)
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](Measuring-AI-Abilities-to-Conceal-and-Detect-Off-Task-Actions--08c52df01bb49d9f.md)
 - [Measuring AI Ability to Complete Long Software Tasks](Measuring-AI-Ability-to-Complete-Long-Software-Tasks--271fc5f73a8304b2.md)
+- [Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)](Review-of-the-Misalignment-in-high-stakes-settings-section-in-Anthropic-s-Risk-Report-August-2026--c738f5e967e81e8b.md)
 - [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)
