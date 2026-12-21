@@ -32,6 +32,7 @@
 - [Qwen/Qwen3-TTS-12Hz-1.7B-Base · Hugging Face](Qwen-Qwen3-TTS-12Hz-1-7B-Base-Hugging-Face--3c5a5170fdaf0e39.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
+- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF · Hugging Face](SC117-Qwen4-35B-A3B-abliterated-UD-GGUF-Hugging-Face--90f2a1d82c4456b0.md)
 - [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)
 - [State of Open Source on Hugging Face: Fall 2026](State-of-Open-Source-on-Hugging-Face-Fall-2026--10d2162787d225eb.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.00bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-00bpw-Hugging-Face--fb9b8e5c164e479d.md)

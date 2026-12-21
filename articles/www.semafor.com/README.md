@@ -1,5 +1,6 @@
 # www.semafor.com
 
+- [Exclusive: Anti-AI group launches new campaign](Exclusive-Anti-AI-group-launches-new-campaign--b47a675e21aed30b.md)
 - [Exclusive: Bipartisan duo wants to trace AI model use](Exclusive-Bipartisan-duo-wants-to-trace-AI-model-use--4c75b82226e7c5bf.md)
 - [Exclusive: Bipartisan proposal could block AI models](Exclusive-Bipartisan-proposal-could-block-AI-models--3c50d97de7989703.md)
 - [Exclusive: How Nvidia’s Jensen Huang – and Trump – jumped the guardrails](Exclusive-How-Nvidia-s-Jensen-Huang-and-Trump-jumped-the-guardrails--4edadbc22e3b9d22.md)
