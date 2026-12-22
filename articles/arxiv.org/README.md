@@ -3,6 +3,7 @@
 - [$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](τ-bench-A-Benchmark-for-Tool-Agent-User-Interaction-in-Real-World-Domains--9e1bf2cb709d465f.md)
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
+- [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)

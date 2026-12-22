@@ -93,6 +93,7 @@
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--4204414603744d96.md)
 - [Supported Regions Policy](Supported-Regions-Policy--268bf6da4999ba3d.md)
+- [Supported Regions Policy](Supported-Regions-Policy--89e4a5e6eadc110b.md)
 - [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
 - [The "think" tool for complex tool use](The-think-tool-for-complex-tool-use--4d418dad93eb839e.md)
 - [The components of agent memory](The-components-of-agent-memory--f0247d2be6d23fda.md)
