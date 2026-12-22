@@ -7,6 +7,7 @@
 - [Dario Amodei — "We are near the end of the exponential"](Dario-Amodei-We-are-near-the-end-of-the-exponential--3381c5b10e177d61.md)
 - [Jensen Huang – TPU competition, why we should sell chips to China, &amp; Nvidia’s supply chain moat](Jensen-Huang-TPU-competition-why-we-should-sell-chips-to-China-Nvidia-s-supply-chain-moat--2667c9aefba0e069.md)
 - [Paul Christiano – We could be 12 months away from AIs that can overthrow the government](Paul-Christiano-We-could-be-12-months-away-from-AIs-that-can-overthrow-the-government--5153c90e5459a655.md)
+- [Pretraining progress is mostly coming from data](Pretraining-progress-is-mostly-coming-from-data--8a3fcaf7c7bc5106.md)
 - [Ryan Greenblatt – What happens once AI can automate AI research?](Ryan-Greenblatt-What-happens-once-AI-can-automate-AI-research--ac4c4eb6f0c418cd.md)
 - [The Rise and Fall of Agent Civilizations](The-Rise-and-Fall-of-Agent-Civilizations--b74188c782fbd754.md)
 - [What fully automated firms will look like](What-fully-automated-firms-will-look-like--96a7c4b76bcbb903.md)
