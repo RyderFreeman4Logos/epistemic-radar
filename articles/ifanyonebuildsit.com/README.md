@@ -1,5 +1,6 @@
 # ifanyonebuildsit.com
 
+- [Act | If Anyone Builds It, Everyone Dies](Act-If-Anyone-Builds-It-Everyone-Dies--23c31f3e46a0e3d6.md)
 - [March to Stop Superintelligence | If Anyone Builds It, Everyone Dies](March-to-Stop-Superintelligence-If-Anyone-Builds-It-Everyone-Dies--c236923b8d1e17aa.md)
 - [Nanotechnology and Protein Synthesis | If Anyone Builds It, Everyone Dies](Nanotechnology-and-Protein-Synthesis-If-Anyone-Builds-It-Everyone-Dies--22eee1d2c8f1da16.md)
 - [Online Resources | If Anyone Builds It, Everyone Dies | If Anyone Builds It, Everyone Dies](Online-Resources-If-Anyone-Builds-It-Everyone-Dies-If-Anyone-Builds-It-Everyone-Dies--865bb76b76ef80ef.md)
