@@ -1,6 +1,7 @@
 # intelligence.org
 
 - [Donate - Machine Intelligence Research Institute](Donate-Machine-Intelligence-Research-Institute--899fc9f609ce3575.md)
+- [MIRI's 2025 Fundraiser - Machine Intelligence Research Institute](MIRI-s-2025-Fundraiser-Machine-Intelligence-Research-Institute--1cb8ff7053544e01.md)
 - [MIRI’s Proposed International Agreement to Prevent the](MIRI-s-Proposed-International-Agreement-to-Prevent-the--cfe0ba7dc4a3fa4e.md)
 - [MIRI’s Proposed International Agreement to Prevent the](MIRI-s-Proposed-International-Agreement-to-Prevent-the--e78b6a9292156bcf.md)
 - [MIRI’s Proposed International Agreement to Prevent the](MIRI-s-Proposed-International-Agreement-to-Prevent-the--d7f606a38baf4a41.md)

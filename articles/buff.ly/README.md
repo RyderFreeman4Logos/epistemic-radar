@@ -8,6 +8,7 @@
 - [Statement by the Yang-Mills Working Group - November 25, 2026 Update](Statement-by-the-Yang-Mills-Working-Group-November-25-2026-Update--e1f46aa806e198d7.md)
 - [Tailcat: An open-source CLI for Tailscale’s WireGuard®, NAT traversal, and DERP](Tailcat-An-open-source-CLI-for-Tailscale-s-WireGuard-NAT-traversal-and-DERP--0c65aa394a17c952.md)
 - [When AI goes rogue, who should keep it in check? - Harvard Law School](When-AI-goes-rogue-who-should-keep-it-in-check-Harvard-Law-School--a0cfa9706e68c599.md)
+- [‘Rejection Will Have Consequences’: Inside Team Trump’s Takeover of a Chips Giant](Rejection-Will-Have-Consequences-Inside-Team-Trump-s-Takeover-of-a-Chips-Giant--3351e415349b0948.md)
 - [‘We will survive this’: Mixed emotions for families of Hong Kong democrats jailed in landmark national security case](We-will-survive-this-Mixed-emotions-for-families-of-Hong-Kong-democrats-jailed-in-landmark-national-security-case--0cae743a8594b5a0.md)
 - [一拳書館觸國安法：擴大「煽動」邊界，被治理的香港閲讀](一拳書館觸國安法-擴大-煽動-邊界-被治理的香港閲讀--232c208eafa1b284.md)
 - [揭陽「旺旺」虐狗案：香港人跨境聲援動保行動的邊界](揭陽-旺旺-虐狗案-香港人跨境聲援動保行動的邊界--4200676463d2a2df.md)

@@ -18,3 +18,4 @@
 - [Sega v. Accolade - Wikipedia](Sega-v-Accolade-Wikipedia--25f8e15447271cae.md)
 - [Shor's algorithm - Wikipedia](Shor-s-algorithm-Wikipedia--ffa42e5d86b32938.md)
 - [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)
+- [Superforecaster - Wikipedia](Superforecaster-Wikipedia--593eabc165fd6058.md)
