@@ -320948,10 +320948,12 @@
 
 ## [@ViC305 · 2026-12-20T21:38:32+00:00](<https://x.com/i/status/2134765419475185942>)
 
-<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://t.co/Np9RmH8NiR","https://x.com/vic305/status/2133606901271449841?a=wPCLmQe9nS6a5Rfgf9I&s=46"],"post_id":"2134765419475185942","post_url":"https://x.com/i/status/2134765419475185942","posted_at":"2026-12-20T21:38:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"ViC305","id":"45953078","name":"Cruz"},"kind":"repost","links":["https://t.co/Np9RmH8NiR","https://x.com/vic305/status/2133606901271449841?a=wPCLmQe9nS6a5Rfgf9I&s=46"],"post_id":"2134765419475185942","post_url":"https://x.com/i/status/2134765419475185942","posted_at":"2026-12-20T21:38:32+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133606901271449841","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134518281587331395","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > @CryptoWinthorpe This is exactly why @mr_r0b0t and I created REXL3 for GB10s 😁 https://t.co/Np9RmH8NiR
+
+**Reply to** · <https://x.com/i/status/2134518281587331395> · shown elsewhere
 
 **Quote** · <https://x.com/i/status/2133606901271449841> · archived separately
 
@@ -323071,7 +323073,7 @@
 
 ## [@yume_arasaki · 2026-12-21T11:04:59+00:00](<https://x.com/i/status/2134968369065377944>)
 
-<!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/REXL3/REXL3/issues/87","https://github.com/REXL3/REXL3/pull/235","https://github.com/REXL3/REXL3/pull/238","https://github.com/REXL3/REXL3/releases/tag/v0.1.5","https://huggingface.co/r0b0tlab","https://huggingface.co/vcruz305","https://t.co/4LW6nWKnaz","https://t.co/68NMaVAUEg","https://t.co/7gryPGx4hA","https://t.co/BZbOMucVKH","https://t.co/GNq3QIHDy2","https://t.co/QgpVCZncOs","https://t.co/Y8KgRwmEXZ","https://t.co/e93L9mlzUa","https://t.co/ivvuAf3NuL","https://t.co/kHX1gVVULG","https://x.com/ViC305/status/2133606901271449841","https://x.com/WescheNex1q/status/2133772454732402773","https://x.com/WescheNex1q/status/2134839774431072566"],"post_id":"2134968369065377944","post_url":"https://x.com/i/status/2134968369065377944","posted_at":"2026-12-21T11:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133772454732402773","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+<!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/REXL3/REXL3/issues/87","https://github.com/REXL3/REXL3/pull/235","https://github.com/REXL3/REXL3/pull/238","https://github.com/REXL3/REXL3/releases/tag/v0.1.5","https://huggingface.co/r0b0tlab","https://huggingface.co/vcruz305","https://t.co/4LW6nWKnaz","https://t.co/68NMaVAUEg","https://t.co/7gryPGx4hA","https://t.co/BZbOMucVKH","https://t.co/GNq3QIHDy2","https://t.co/QgpVCZncOs","https://t.co/Y8KgRwmEXZ","https://t.co/e93L9mlzUa","https://t.co/ivvuAf3NuL","https://t.co/kHX1gVVULG","https://x.com/ViC305/status/2133606901271449841","https://x.com/WescheNex1q/status/2133772454732402773","https://x.com/WescheNex1q/status/2134839774431072566"],"post_id":"2134968369065377944","post_url":"https://x.com/i/status/2134968369065377944","posted_at":"2026-12-21T11:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133772454732402773","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2134967320208654670","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
 
 <!-- radar-text text -->
 > The demonstration
@@ -323122,6 +323124,8 @@
 >
 > Muse-Glimmer:
 > https://t.co/e93L9mlzUa
+
+**Reply to** · <https://x.com/i/status/2134967320208654670> · shown elsewhere
 
 **Quote** · <https://x.com/i/status/2133772454732402773> · archived separately
 
