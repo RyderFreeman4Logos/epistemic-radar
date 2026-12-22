@@ -64,6 +64,7 @@
 - [GitHub - TryGhost/Ghost: Independent technology for modern publishing, memberships, subscriptions and newsletters.](GitHub-TryGhost-Ghost-Independent-technology-for-modern-publishing-memberships-subscriptions-and-newsletters--a02f510776bea1fe.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
+- [GitHub - ZackO2o/NemoChonk-Nano-95B-DGXSpark: Hyper-Blackwell v8 (33 patches + CUDA 13.5) for NemoChonk-Nano-95B-A7B on single NVIDIA DGX Spark GB10:](GitHub-ZackO2o-NemoChonk-Nano-95B-DGXSpark-Hyper-Blackwell-v8-33-patches-CUDA-13-5-for-NemoChonk-Nano-95B-A7B-on-single--949c0181f78beb60.md)
 - [GitHub - activepieces/activepieces: AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs](GitHub-activepieces-activepieces-AI-Agents-MCPs-AI-Workflow-Automation-400-MCP-servers-for-AI-agents-AI-Automation-AI-Ag--5471379ee4ff0490.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
