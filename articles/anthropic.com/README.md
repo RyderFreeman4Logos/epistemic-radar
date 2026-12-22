@@ -2,6 +2,7 @@
 
 - [Progress on FlashProve: New features and improved efficiency](Progress-on-FlashProve-New-features-and-improved-efficiency--e426f3b8f15ba399.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--14c049cdede82b66.md)
+- [Recursive Self-Improvement and the Pace of AI Progress](Recursive-Self-Improvement-and-the-Pace-of-AI-Progress--c1a8901da6a4581e.md)
 - [Scaling agentic discovery reveals](Scaling-agentic-discovery-reveals--0a071d5eb2d14c95.md)
 - [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--a97621ea9c3a222b.md)
 - [Statement on the comments from Secretary of War Pete Hegseth](Statement-on-the-comments-from-Secretary-of-War-Pete-Hegseth--546a91dd3b4abcb0.md)

@@ -46,6 +46,7 @@
 - [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--056ff38bd23ad342.md)
 - [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--5f104e6eb06f3623.md)
+- [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)

@@ -7,6 +7,7 @@
 - [Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group](Passport-data-of-1-7m-passengers-exposed-in-cyberattack-on-Changi-Airport-Group--4212604c0304db77.md)
 - [Tenstorrent Tech Talk #2 (2025/07/16 17:30〜)](Tenstorrent-Tech-Talk-2-2025-07-16-17-30--5885ff8b3d86231d.md)
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)
+- [The UFLPA’s Tricky New Priority: A Chemical That Seeps into Laptops and Apparel and Disappears](The-UFLPA-s-Tricky-New-Priority-A-Chemical-That-Seeps-into-Laptops-and-Apparel-and-Disappears--7eff5aa9395982bb.md)
 - [To counter China’s coercion of Taiwan, we must track it better | The Strategist](To-counter-China-s-coercion-of-Taiwan-we-must-track-it-better-The-Strategist--49fa718eec130426.md)
 - [“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us](This-Is-A-Five-Alarm-Fire-What-Recursive-Self-Improvement-Means-for-All-of-Us--5000d07a00c2fbb7.md)
 - [“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us](This-Is-A-Five-Alarm-Fire-What-Recursive-Self-Improvement-Means-for-All-of-Us--c1b063e00fc85190.md)

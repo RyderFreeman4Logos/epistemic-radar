@@ -1,6 +1,7 @@
 # alignment.anthropic.com
 
 - [Active concealment of information](Active-concealment-of-information--c4b93d4a72296481.md)
+- [An update on inoculation prompting](An-update-on-inoculation-prompting--7bec9fa0245a1470.md)
 - [Anthropic Residency: Applications open for established technical leaders](Anthropic-Residency-Applications-open-for-established-technical-leaders--e5c38abab29a1269.md)
 - [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--128d9fec8fc1d2ad.md)
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)

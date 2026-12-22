@@ -64,6 +64,7 @@
 - [GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:](GitHub-morluto-rea-Reverse-engineer-anything-Reimagine-everything-RE-anything-from-app-behavior-down-to-native-binaries--458c04cd04ca960b.md)
 - [GitHub - myllmbox/qwen4-35B-A3B-recipe](GitHub-myllmbox-qwen4-35B-A3B-recipe--da97f096f516cf89.md)
 - [GitHub - netease-youdao/LobsterAI: Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser &amp; comp](GitHub-netease-youdao-LobsterAI-Open-source-local-first-desktop-AI-agent-powered-by-DeepSeek-Harness-DSH-native-Office-e--12919814a601b15d.md)
+- [GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references](GitHub-nihui-h3-ncnn-vulkan-ncnn-implementation-of-MiniMax-H3-for-video-and-stereo-audio-generation-from-text-keyframes--2775f1a3524077b9.md)
 - [GitHub - ocx-lab/ocdde: An Open Drug Design Flow Harness](GitHub-ocx-lab-ocdde-An-Open-Drug-Design-Flow-Harness--ec436df1e0559ae5.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
 - [GitHub - openartifactsai/open-artifacts-orca: Open Artifacts plugin for Orca](GitHub-openartifactsai-open-artifacts-orca-Open-Artifacts-plugin-for-Orca--5dc60d9e8f3c0182.md)
