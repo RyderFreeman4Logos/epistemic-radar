@@ -40,6 +40,7 @@
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)
 - [Magical Categories — LessWrong](Magical-Categories-LessWrong--9fe173dd38e93b0d.md)
 - [Math is Subjunctively Objective — LessWrong](Math-is-Subjunctively-Objective-LessWrong--32f21ff94b50d5d0.md)
+- [Meta-Honesty: Firming Up Honesty Around Its Edge-Cases — LessWrong](Meta-Honesty-Firming-Up-Honesty-Around-Its-Edge-Cases-LessWrong--c3459b3e76f8087e.md)
 - [Mirrors and Paintings — LessWrong](Mirrors-and-Paintings-LessWrong--97d5ccf948a17f96.md)
 - [Mixed Reference: The Great Reductionist Project — LessWrong](Mixed-Reference-The-Great-Reductionist-Project-LessWrong--6f50cda75328a36b.md)
 - [Moral Complexities — LessWrong](Moral-Complexities-LessWrong--3602901eb95ced4f.md)
