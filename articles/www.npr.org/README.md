@@ -1,5 +1,6 @@
 # www.npr.org
 
 - ['Bloody Saturday' at Voice of America and other U.S.-funded networks](Bloody-Saturday-at-Voice-of-America-and-other-U-S-funded-networks--e806598eaad9cec8.md)
+- [Is a high-profile critic of the Chinese Communist Party a con man?](Is-a-high-profile-critic-of-the-Chinese-Communist-Party-a-con-man--8f8342b354588478.md)
 - [Trump administration backs off Nvidia H20 chip crackdown after Mar-a-Lago dinner](Trump-administration-backs-off-Nvidia-H20-chip-crackdown-after-Mar-a-Lago-dinner--6cbb83c5d7dc0aad.md)
 - [Trump says Nvidia will hand the U.S. 15% of its H20 chip sales to China](Trump-says-Nvidia-will-hand-the-U-S-15-of-its-H20-chip-sales-to-China--f1622a3b596b1612.md)

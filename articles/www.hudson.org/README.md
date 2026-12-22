@@ -9,3 +9,4 @@
 - [Olivia Enos](Olivia-Enos--256339f0ce2f403d.md)
 - [Prioritizing Political Prisoner Advocacy Across China](Prioritizing-Political-Prisoner-Advocacy-Across-China--83c2e359c07f4c36.md)
 - [Taiwan’s Security Needs for the Next US Administration](Taiwan-s-Security-Needs-for-the-Next-US-Administration--4f4591f29c29b896.md)
+- [The Dangerous Delusion of Quiet Diplomacy with China](The-Dangerous-Delusion-of-Quiet-Diplomacy-with-China--a73411de25c669f6.md)

@@ -48,6 +48,7 @@
 - [Introducing the OpenAI Safety Fellowship](Introducing-the-OpenAI-Safety-Fellowship--8b2b471103716bea.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
+- [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--95be51e5180ad1df.md)
 - [Learning to reason with LLMs](Learning-to-reason-with-LLMs--9edf2bd5938d8386.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)

@@ -14,6 +14,7 @@
 - [How we built LangChain’s GTM Agent](How-we-built-LangChain-s-GTM-Agent--27f2f50d69e9ceef.md)
 - [How we rebuilt LangSmith Chat into a persistent agent](How-we-rebuilt-LangSmith-Chat-into-a-persistent-agent--58926af85402ff21.md)
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)
+- [LangChain Raises $300M Series C at $3B Valuation](LangChain-Raises-300M-Series-C-at-3B-Valuation--cdf9beb5c6bc899b.md)
 - [LangChain: The open agent platform to own your intelligence](LangChain-The-open-agent-platform-to-own-your-intelligence--43e98c38a6c67f47.md)
 - [New context engineering challenges in late 2026](New-context-engineering-challenges-in-late-2026--f5efa1f91d2ffd55.md)
 - [Open SWE: An Open-Source Framework for Internal Coding Agents](Open-SWE-An-Open-Source-Framework-for-Internal-Coding-Agents--a72e6adb098f204f.md)

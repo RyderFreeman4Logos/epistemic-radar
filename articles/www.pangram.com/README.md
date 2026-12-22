@@ -1,5 +1,6 @@
 # www.pangram.com
 
+- [AI detection report](AI-detection-report--74c695a315ca8c93.md)
 - [AI detection report](AI-detection-report--56e3c965d28a3e9d.md)
 - [AI detection report](AI-detection-report--844c14f8b6d3f130.md)
 - [AI detection report](AI-detection-report--4bde873a44003fff.md)
