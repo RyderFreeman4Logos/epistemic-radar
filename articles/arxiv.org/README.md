@@ -140,6 +140,7 @@
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RWKV-7 "Goose" with Expressive Dynamic State Evolution](RWKV-7-Goose-with-Expressive-Dynamic-State-Evolution--4cd8a1c1328a1afe.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](Recursive-Collective-Intelligence-Emergence-on-an-Equal-Budget-Ladder-in-Multi-Agent-LLM-Systems--34eb349a7b52814b.md)
 - [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)
 - [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](ReelCodeBench-Can-Frontier-LLMs-Edit-What-They-Rebuild--8e45880ae0cf7c4b.md)
 - [Reflexion: Language Agents with Verbal Reinforcement Learning](Reflexion-Language-Agents-with-Verbal-Reinforcement-Learning--1df60a1d4afe4bf0.md)

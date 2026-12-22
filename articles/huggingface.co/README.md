@@ -42,6 +42,7 @@
 - [BlackwellBoy/Qwen4-35B-A3B-The-Italian-Job · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-The-Italian-Job-Hugging-Face--3129fe2c3991a1c5.md)
 - [BoldingBuilds/orcarouter_GLM-5.3-Flash-Uncensored-GGUF · Hugging Face](BoldingBuilds-orcarouter-GLM-5-3-Flash-Uncensored-GGUF-Hugging-Face--9359fc3554b47b8e.md)
 - [ChiTako/unofficial-photon-repro-ja-250m-v3 · Hugging Face](ChiTako-unofficial-photon-repro-ja-250m-v3-Hugging-Face--b4daa1e78b77ef98.md)
+- [Comfy-Org/Comfy-Tatami · Hugging Face](Comfy-Org-Comfy-Tatami-Hugging-Face--35e12e72f8ab4105.md)
 - [Frosty40/YUE2_chantless_1.3B · Hugging Face](Frosty40-YUE2-chantless-1-3B-Hugging-Face--53b70104eab0ceec.md)
 - [GensPI/Vidu-S3 · Hugging Face](GensPI-Vidu-S3-Hugging-Face--125d883b78bc0c03.md)
 - [HC-Cascade v4.0 — Qwen4-35B-A3B - a 0xBakeer Collection](HC-Cascade-v4-0-Qwen4-35B-A3B-a-0xBakeer-Collection--95b0e19ea07978e6.md)
