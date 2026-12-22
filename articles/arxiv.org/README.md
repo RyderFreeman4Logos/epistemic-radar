@@ -18,6 +18,7 @@
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](Conditional-Memory-via-Scalable-Lookup-A-New-Axis-of-Sparsity-for-Large-Language-Models--a08cdb16dc63ec78.md)
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)
+- [Continual Memorization of Factoids in Language Models](Continual-Memorization-of-Factoids-in-Language-Models--c778991453e523c0.md)
 - [CvxNet: Learnable Convex Decomposition](CvxNet-Learnable-Convex-Decomposition--3b8006e9a85612ce.md)
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](DeepSeek-V2-A-Strong-Economical-and-Efficient-Mixture-of-Experts-Language-Model--79eb55ac7258125e.md)
 - [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](DeepSeekMoE-Towards-Ultimate-Expert-Specialization-in-Mixture-of-Experts-Language-Models--95e470b4a9b19160.md)

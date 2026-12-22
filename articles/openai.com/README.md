@@ -16,6 +16,7 @@
 - [Disrupting a coordinated model-distillation campaign](Disrupting-a-coordinated-model-distillation-campaign--f2096de87e424680.md)
 - [Disrupting malicious uses of AI | February 2026](Disrupting-malicious-uses-of-AI-February-2026--e52f4d892bba53fa.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)
+- [Estimating worst case frontier risks of open weight LLMs](Estimating-worst-case-frontier-risks-of-open-weight-LLMs--0f2fd836d3e1a5a4.md)
 - [GPT-4](GPT-4--afabd708073ea425.md)
 - [GPT-4](GPT-4--9b255e0255d7dd86.md)
 - [GPT‑6.3 Astra 隆重登场](GPT-6-3-Astra-隆重登场--6952ec1b706f36aa.md)

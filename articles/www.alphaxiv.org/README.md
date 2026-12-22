@@ -1,5 +1,6 @@
 # www.alphaxiv.org
 
 - [Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices](Galactic-Quasi-Polynomial-Quantum-Algorithms-for-Integral-and-Module-Lattices--0836fb979c34edda.md)
+- [La-JEPA: Compact Robot Policies with Latent World Modeling](La-JEPA-Compact-Robot-Policies-with-Latent-World-Modeling--b942059567d55156.md)
 - [Reward Optimization Favors Undetected Violations and Motivated Reasoning](Reward-Optimization-Favors-Undetected-Violations-and-Motivated-Reasoning--bb1978912e81a8a8.md)
 - [Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](Synthetic-Pre-pretraining-Survives-Scale-but-Not-as-a-Grammatical-Prior--e6817d6c7ae0e111.md)

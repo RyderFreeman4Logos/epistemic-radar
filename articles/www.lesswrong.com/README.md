@@ -4,5 +4,6 @@
 - [Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense — LessWrong](Ability-to-solve-long-horizon-tasks-correlates-with-wanting-things-in-the-behaviorist-sense-LessWrong--db629d661ee63c31.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)
 - [Multiple stage fallacy](Multiple-stage-fallacy--36297745551265f8.md)
+- [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)

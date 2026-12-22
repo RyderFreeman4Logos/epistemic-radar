@@ -16,6 +16,7 @@
 - [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](Anatomy-of-a-Frontier-Lab-Agent-Intrusion-A-Technical-Timeline-of-the-July-2026-Incident--8088c1dfd69d5216.md)
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
+- [BlackwellBoy/Qwen4-35B-A3B-BE · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-Hugging-Face--6019fe7f20d7b886.md)
 - [BlackwellBoy/Qwen4-35B-A3B-BE-GGUF · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-GGUF-Hugging-Face--4ee2d6bdaf1c5a33.md)
 - [BlackwellBoy/Qwen4-35B-A3B-BE-NVFP4 · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-NVFP4-Hugging-Face--bcc6be2994f0a89a.md)
 - [BlackwellBoy/Qwen4-35B-A3B-Swift-Getaway · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-Swift-Getaway-Hugging-Face--b6cdf2797bb7300c.md)
