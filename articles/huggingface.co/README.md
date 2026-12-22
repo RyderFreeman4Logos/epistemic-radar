@@ -65,6 +65,7 @@
 - [TensorFold/MiniCPM5-15B-A2.5B-TFQ-4.50 · Hugging Face](TensorFold-MiniCPM5-15B-A2-5B-TFQ-4-50-Hugging-Face--af3f0565904cbcc2.md)
 - [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--5f104e6eb06f3623.md)
+- [WarmBloodAban/Minimax-h3_Singularity · Hugging Face](WarmBloodAban-Minimax-h3-Singularity-Hugging-Face--8a4aa676e0f80f35.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--e8e72353d5f6befb.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
