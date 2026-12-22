@@ -15,6 +15,7 @@
 - [Coordinate work with a swarm - Docs by LangChain](Coordinate-work-with-a-swarm-Docs-by-LangChain--75a289d12dfad4cd.md)
 - [Evaluation concepts - Docs by LangChain](Evaluation-concepts-Docs-by-LangChain--fde9dfb8a7299044.md)
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c1640254449bc348.md)
+- [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--4f5d10bc520b97bc.md)
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
 - [Middleware overview - Docs by LangChain](Middleware-overview-Docs-by-LangChain--455ce88813db71d0.md)
 - [Query traces using the SDK - Docs by LangChain](Query-traces-using-the-SDK-Docs-by-LangChain--eb759291396681e7.md)

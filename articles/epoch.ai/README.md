@@ -1,5 +1,6 @@
 # epoch.ai
 
+- [DeepSWE v1.1 – Benchmark review](DeepSWE-v1-1-Benchmark-review--55432c1f40bf11fb.md)
 - [Diversion and resale: estimating compute smuggling to China](Diversion-and-resale-estimating-compute-smuggling-to-China--b43627bee12b29ff.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--22a60fd4283b7830.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--6da68e164d53b298.md)

@@ -6,6 +6,7 @@
 - [Choose a sandbox environment - Claude Code Docs](Choose-a-sandbox-environment-Claude-Code-Docs--3f4c15772e7f7aaa.md)
 - [Code Review - Claude Code Docs](Code-Review-Claude-Code-Docs--d5ca97ed20f287e1.md)
 - [Configure permissions - Claude Code Docs](Configure-permissions-Claude-Code-Docs--7b0e64d4853401e8.md)
+- [Create custom subagents - Claude Code Docs](Create-custom-subagents-Claude-Code-Docs--7dc93e85c023d968.md)
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)
 - [Glossary - Claude Code Docs](Glossary-Claude-Code-Docs--49f093e833fbd4d1.md)

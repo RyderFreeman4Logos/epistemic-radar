@@ -65,6 +65,7 @@
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Preprint. Under review.](Preprint-Under-review--2e1be351e995d16a.md)
+- [Primer: Searching for Efficient Transformers for Language Modeling](Primer-Searching-for-Efficient-Transformers-for-Language-Modeling--5fb6bb6e22909b97.md)
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
 - [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)

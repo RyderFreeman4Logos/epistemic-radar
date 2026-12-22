@@ -105,6 +105,7 @@
 - [TandemEngine/docs/inkling-2-mini.md at main · TandemLLM/TandemEngine](TandemEngine-docs-inkling-2-mini-md-at-main-TandemLLM-TandemEngine--c8ea456a49116913.md)
 - [TandemEngine/docs/parallel-requests.md at main · TandemLLM/TandemEngine](TandemEngine-docs-parallel-requests-md-at-main-TandemLLM-TandemEngine--44104d27c366168c.md)
 - [TensorFold/docs/receipts/gb300-models/nemotron-3.5-nvfp4.md at ronanlabs/gb300-fleet-v3 · RonanLabsAI/TensorFold](TensorFold-docs-receipts-gb300-models-nemotron-3-5-nvfp4-md-at-ronanlabs-gb300-fleet-v3-RonanLabsAI-TensorFold--959faa4d8e3e51f7.md)
+- [&#91;Bug&#93;: Antigravity account suspended for "violation of Terms of Service" during T3 delegation — is the T3 Antigravity driver an allowed client? · Issu](Bug-Antigravity-account-suspended-for-violation-of-Terms-of-Service-during-T3-delegation-is-the-T3-Antigravity-driver-a--68ce983376d507ac.md)
 - [&#91;PM-37656&#93; Resolve SSH agent caller name via libproc on macOS by lnky102 · Pull Request #20680 · bitwarden/clients](PM-37656-Resolve-SSH-agent-caller-name-via-libproc-on-macOS-by-lnky102-Pull-Request-20680-bitwarden-clients--dbbcc74adde342d5.md)
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
