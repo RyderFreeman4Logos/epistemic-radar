@@ -28,3 +28,4 @@
 - Threat of AI Superintelligence | Lex Fridman Podcast #506 · [中文译稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/zh.md) · [英文原稿](78074150d20ada64c67b487b08a110df75c54a86fe067199c1617ec5437aff83/en.md)
 - Why AI Skeptics and Doomers Need Each Other · [中文译稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/zh.md) · [英文原稿](36aef00a819548305162cb635e188ea25d521bfb7bd1f1c0117ed2fdfa30ab3a/en.md)
 - Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson · [中文译稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/zh.md) · [英文原稿](b6862a8d2467c8ace98fcb7d9d9d3c6b5e65f5999920bcf2ed85f0d31ac3af4f/en.md)
+- 尼克布斯特罗姆超级智能最优时机论文\_暂停与快速推进权衡生存风险和生物学永生\_普通人视角高灾难概率也值得接受\_快速到达AGI再短暂 · [中文译稿](dc6286e0df1c569de06f6a028997de4a80c3251428a57ed1c4ee73f3cf32d58f/zh.md) · [英文原稿](dc6286e0df1c569de06f6a028997de4a80c3251428a57ed1c4ee73f3cf32d58f/en.md)

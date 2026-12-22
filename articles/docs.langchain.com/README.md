@@ -9,7 +9,6 @@
 - [Build a Slack watch agent - Docs by LangChain](Build-a-Slack-watch-agent-Docs-by-LangChain--849dbbf02fea58e6.md)
 - [Build adoptable playbooks - Docs by LangChain](Build-adoptable-playbooks-Docs-by-LangChain--107c091f8f631815.md)
 - [Connect a Managed Agent to Slack - Docs by LangChain](Connect-a-Managed-Agent-to-Slack-Docs-by-LangChain--642e97306c8f4e68.md)
-- [Connect a Managed Agent to Slack - Docs by LangChain](Connect-a-Managed-Agent-to-Slack-Docs-by-LangChain--fcbf99c8a1de7fba.md)
 - [Consolidate memory with dreaming - Docs by LangChain](Consolidate-memory-with-dreaming-Docs-by-LangChain--b750bf74f9616af5.md)
 - [Coordinate work with a swarm - Docs by LangChain](Coordinate-work-with-a-swarm-Docs-by-LangChain--75a289d12dfad4cd.md)
 - [Evaluation concepts - Docs by LangChain](Evaluation-concepts-Docs-by-LangChain--fde9dfb8a7299044.md)
