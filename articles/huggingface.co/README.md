@@ -74,6 +74,7 @@
 - [TensorFold/Qwen4-35B-A3B-TFQ-2.50 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-2-50-Hugging-Face--677566cfc7260bc5.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.05 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-05-Hugging-Face--2af406ba66ebd859.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--5f104e6eb06f3623.md)
+- [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--9ae6986f41ce07a5.md)
 - [WarmBloodAban/Minimax-h3_Singularity · Hugging Face](WarmBloodAban-Minimax-h3-Singularity-Hugging-Face--8a4aa676e0f80f35.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--e8e72353d5f6befb.md)

@@ -2,3 +2,4 @@
 
 - [Goodfire - Interpretability to understand and align AI](Goodfire-Interpretability-to-understand-and-align-AI--dcd57e3366fdcb21.md)
 - [We can and must solve alignment](We-can-and-must-solve-alignment--5815aa3492cda142.md)
+- [You and Your Research Agent: Lessons From Using Agents for Interpretability Research](You-and-Your-Research-Agent-Lessons-From-Using-Agents-for-Interpretability-Research--c90c9caa459ddfc8.md)

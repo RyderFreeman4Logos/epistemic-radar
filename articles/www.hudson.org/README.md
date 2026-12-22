@@ -1,5 +1,6 @@
 # www.hudson.org
 
+- [Embodied AI: How the US Can Beat China to the Next Tech Frontier](Embodied-AI-How-the-US-Can-Beat-China-to-the-Next-Tech-Frontier--d6f84e069a43ea76.md)
 - [Five Fallacies about America’s “China Hawks”](Five-Fallacies-about-America-s-China-Hawks--0a2c7e6ca1b6e448.md)
 - [How US Military Dominance Unravels China’s War Machine](How-US-Military-Dominance-Unravels-China-s-War-Machine--950d1c5900ff1ae4.md)
 - [Human Rights, Washington’s Underused Strategic Weapon Against Beijing](Human-Rights-Washington-s-Underused-Strategic-Weapon-Against-Beijing--0498f10f52c763dd.md)

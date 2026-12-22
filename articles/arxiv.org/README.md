@@ -91,6 +91,7 @@
 - [Risks from Learned Optimization in Advanced Machine Learning Systems](Risks-from-Learned-Optimization-in-Advanced-Machine-Learning-Systems--c4858d4ef280d8e6.md)
 - [RoFormer: Enhanced Transformer with Rotary Position Embedding](RoFormer-Enhanced-Transformer-with-Rotary-Position-Embedding--83213326f5835ccc.md)
 - [Root Mean Square Layer Normalization](Root-Mean-Square-Layer-Normalization--d0023c41add26a80.md)
+- [Rope to Nope and Back Again: A New Hybrid Attention Strategy](Rope-to-Nope-and-Back-Again-A-New-Hybrid-Attention-Strategy--6273045851156cc8.md)
 - [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [SAM 3: Segment Anything with Concepts](SAM-3-Segment-Anything-with-Concepts--9224dd6f3c1ba769.md)

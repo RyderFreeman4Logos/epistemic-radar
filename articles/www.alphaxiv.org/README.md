@@ -1,6 +1,7 @@
 # www.alphaxiv.org
 
 - [Attention Latent Feedback](Attention-Latent-Feedback--32c5f47f23b3c37e.md)
+- [Debates of the Platonic Representation Hypothesis](Debates-of-the-Platonic-Representation-Hypothesis--e30dec2720773fe2.md)
 - [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](Do-Loops-Count-as-Reasoning-Steps-On-the-Nature-of-Recurrence-in-Pretrained-Looped-Language-Models--38ec3b1114b162a1.md)
 - [Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices](Galactic-Quasi-Polynomial-Quantum-Algorithms-for-Integral-and-Module-Lattices--0836fb979c34edda.md)
 - [La-JEPA: Compact Robot Policies with Latent World Modeling](La-JEPA-Compact-Robot-Policies-with-Latent-World-Modeling--b942059567d55156.md)
