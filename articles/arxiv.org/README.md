@@ -5,6 +5,7 @@
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
 - [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
+- [AOI: Turning Failed Trajectories into Training Signals for Autonomous Cloud Diagnosis](AOI-Turning-Failed-Trajectories-into-Training-Signals-for-Autonomous-Cloud-Diagnosis--5a37fac885531225.md)
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](Agentic-Memory-Learning-Unified-Long-Term-and-Short-Term-Memory-Management-for-Large-Language-Model-Agents--f9055c51c24c0dd5.md)

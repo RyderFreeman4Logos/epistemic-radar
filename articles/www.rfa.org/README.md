@@ -28,6 +28,7 @@
 - [UN abruptly cancels Uyghur scholar’s speech at Paris language forum](UN-abruptly-cancels-Uyghur-scholar-s-speech-at-Paris-language-forum--c9864133dc30fdc3.md)
 - [Uncovering injustice: Key stories from RFA Uyghur](Uncovering-injustice-Key-stories-from-RFA-Uyghur--fc938938125980bc.md)
 - [中国程序员翻墙工作被罚上百万元 引发寒蝉效应](中国程序员翻墙工作被罚上百万元-引发寒蝉效应--910d970fd088046f.md)
+- [假钓鱼真监控 菲国逮捕6名中国间谍](假钓鱼真监控-菲国逮捕6名中国间谍--bcba0c897bec623a.md)
 - [公民記者張展失聯前受訪揭獄中不人道對待 強調是基督徒不會離開中國](公民記者張展失聯前受訪揭獄中不人道對待-強調是基督徒不會離開中國--4eecc6005d900e90.md)
 - [因司法不公200美國人在中國被長期囚禁 家人指控有女囚犯被性侵](因司法不公200美國人在中國被長期囚禁-家人指控有女囚犯被性侵--3c5850be5b02aef1.md)
 - [因呼吁欧盟制裁中国消息被外洩 中国人权律师方县桂流亡在英寻庇护](因呼吁欧盟制裁中国消息被外洩-中国人权律师方县桂流亡在英寻庇护--b4b08999717dbb51.md)
