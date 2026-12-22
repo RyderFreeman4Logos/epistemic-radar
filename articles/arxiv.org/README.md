@@ -57,6 +57,7 @@
 - [Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation](Gaming-the-Judge-Unfaithful-Chain-of-Thought-Can-Undermine-Agent-Evaluation--2a234917908e0c5c.md)
 - [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](Gated-Attention-for-Large-Language-Models-Non-linearity-Sparsity-and-Attention-Sink-Free--6e5f2fe43adc47cd.md)
 - [Gated Delta Networks: Improving Mamba2 with Delta Rule](Gated-Delta-Networks-Improving-Mamba2-with-Delta-Rule--696719a93729ed84.md)
+- [Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention](Gated-DeltaNet-2-Decoupling-Erase-and-Write-in-Linear-Attention--93b69d67e028310f.md)
 - [Gemma 2: Improving Open Language Models at a Practical Size](Gemma-2-Improving-Open-Language-Models-at-a-Practical-Size--0c32b54fd7251aad.md)
 - [Grounded but Not Immune: Confirmation Bias in Agent-as-a-judge](Grounded-but-Not-Immune-Confirmation-Bias-in-Agent-as-a-judge--9fdb6f74ae483d9b.md)
 - [Harness Handbook: Making Evolving Agent Harnesses Readable,](Harness-Handbook-Making-Evolving-Agent-Harnesses-Readable--6448cf2acc878f07.md)
