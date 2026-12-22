@@ -61,6 +61,7 @@
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--4774f4e4d6ff2ec4.md)
 - [An Alien Mind: Jakub Pachocki Warns Us](An-Alien-Mind-Jakub-Pachocki-Warns-Us--816f376ba200011f.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)
+- [Anthropic Responsible Scaling Policy v3: Dive Into The Details](Anthropic-Responsible-Scaling-Policy-v3-Dive-Into-The-Details--7c514d41ddff8018.md)
 - [Astra 6.1 Pulled As Insufficiently Aligned](Astra-6-1-Pulled-As-Insufficiently-Aligned--819adf88cb12d5da.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--8f4b54e706122a65.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)

@@ -30,6 +30,7 @@
 - [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
+- [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [The Moral Void — LessWrong](The-Moral-Void-LessWrong--d7642d9961667bc0.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
