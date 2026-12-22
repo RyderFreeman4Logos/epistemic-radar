@@ -12,6 +12,7 @@
 - [Comparing Open-Source AI Agent Frameworks - Langfuse](Comparing-Open-Source-AI-Agent-Frameworks-Langfuse--5d4b0639802906e9.md)
 - [Datasets - Langfuse](Datasets-Langfuse--0a0dfd309c6e4276.md)
 - [Error analysis - Langfuse](Error-analysis-Langfuse--32eab7b1cf717d43.md)
+- [Evaluating proactive agents - Langfuse](Evaluating-proactive-agents-Langfuse--5163f5b725421632.md)
 - [Evaluation - Langfuse](Evaluation-Langfuse--94be908a578ad557.md)
 - [Evaluation of LLM Applications - Langfuse](Evaluation-of-LLM-Applications-Langfuse--ccc3c0e9b463770c.md)
 - [How to evaluate an agent skill - Langfuse](How-to-evaluate-an-agent-skill-Langfuse--39ddb2bd4120eacb.md)

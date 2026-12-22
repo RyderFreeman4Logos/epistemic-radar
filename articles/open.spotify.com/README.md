@@ -3,6 +3,7 @@
 - [168X｜AI、半導體、加密投資](168X-AI-半導體-加密投資--aad420a9df2e65cc.md)
 - [California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin](California-has-a-solid-plan-to-stop-rogue-AI-It-needs-people-to-fight-for-it-Rob-Wiblin--7cec182dda992f81.md)
 - [George Molsbarger: Founding Pinnacle Sports](George-Molsbarger-Founding-Pinnacle-Sports--1af2af92f45a7e03.md)
+- [Master of Deceit, Ep 2: The US, China and spies versus spies](Master-of-Deceit-Ep-2-The-US-China-and-spies-versus-spies--a96adfa033140a96.md)
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--05da6d8796097ca5.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--5f8296e3470bf808.md)
 - [Why Superhuman AI Would Kill Us All - Eliezer Yudkowsky - #1011](Why-Superhuman-AI-Would-Kill-Us-All-Eliezer-Yudkowsky-1011--f3adae5c9b6cf260.md)

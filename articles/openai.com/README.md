@@ -26,6 +26,7 @@
 - [Introducing OpenAI o3 and o4-mini](Introducing-OpenAI-o3-and-o4-mini--bf92f3d905c3de0d.md)
 - [Introducing Superalignment](Introducing-Superalignment--8304aaa7d7d9e410.md)
 - [Introducing Superalignment](Introducing-Superalignment--41000216ddbfc99d.md)
+- [Introducing Superalignment](Introducing-Superalignment--4b8760795bb97466.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
 - [Learning to reason with LLMs](Learning-to-reason-with-LLMs--9edf2bd5938d8386.md)

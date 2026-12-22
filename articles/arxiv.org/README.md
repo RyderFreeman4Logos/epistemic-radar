@@ -22,6 +22,7 @@
 - [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
+- [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)
 - [Fast Transformer Decoding: One Write-Head is All You Need](Fast-Transformer-Decoding-One-Write-Head-is-All-You-Need--5e9c4b0d7e28a9c7.md)
 - [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
