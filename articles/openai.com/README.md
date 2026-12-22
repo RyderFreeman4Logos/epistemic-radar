@@ -92,6 +92,7 @@
 - [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
 - [Research acceleration: The view inside OpenAI](Research-acceleration-The-view-inside-OpenAI--be17d270d974aa3c.md)
 - [Research and releases](Research-and-releases--5df63563d27620fd.md)
+- [Research and releases](Research-and-releases--431d6df5aeacc896.md)
 - [Researcher, Alignment Interpretability](Researcher-Alignment-Interpretability--e148d506675e0f56.md)
 - [Researcher, Recursive Self-Improvement Safety](Researcher-Recursive-Self-Improvement-Safety--9c1dbc9eb88c2cab.md)
 - [Responding to the next frontier of critical cyber capabilities](Responding-to-the-next-frontier-of-critical-cyber-capabilities--605b54423210186e.md)
