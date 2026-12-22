@@ -324085,7 +324085,7 @@
 
 ## [@nbeckstead · 2026-12-21T20:27:18+00:00](<https://x.com/i/status/2135109880159867090>)
 
-<!-- radar-post {"author":{"handle":"nbeckstead","id":"804462379","name":"Nick Beckstead"},"kind":"repost","post_id":"2135109880159867090","post_url":"https://x.com/i/status/2135109880159867090","posted_at":"2026-12-21T20:27:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135081400110104873","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"nbeckstead","id":"804462379","name":"Nick Beckstead"},"kind":"repost","post_id":"2135109880159867090","post_url":"https://x.com/i/status/2135109880159867090","posted_at":"2026-12-21T20:27:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135081400110104873","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Thanks for having me, @robertwiblin. Some points I’d highlight:
@@ -324099,7 +324099,7 @@
 
 **Quote** · <https://x.com/i/status/2135081400110104873> · archived separately
 
-**Reposted by** @robertwiblin · repost time unknown
+**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
 
 ## [@ryanvogel · 2026-12-21T20:32:23+00:00](<https://x.com/i/status/2135111159552397592>)
 
@@ -324130,6 +324130,24 @@
 > I don't see them winning back many subs in this community?
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@ScarboroughNow · 2026-12-21T23:06:06+00:00](<https://x.com/i/status/2135149842238218712>)
+
+<!-- radar-post {"author":{"handle":"ScarboroughNow","id":"21619519","name":"Joe Scarborough"},"kind":"repost","link_card":{"title":"‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race","url":"https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share"},"links":["https://t.co/Mm7Ppdi8oL","https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share"],"post_id":"2135149842238218712","post_url":"https://x.com/i/status/2135149842238218712","posted_at":"2026-12-21T23:06:06+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> "An Insane Gamble"
+> Top AI Researcher tell the Times the technology is moving too fast for humans to catch up.&#32;
+> https://t.co/Mm7Ppdi8oL
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race**
+
+<!-- radar-text link_card.description -->
+> Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.
+
+**Links** · <https://t.co/Mm7Ppdi8oL> · <https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
