@@ -48,6 +48,7 @@
 - [That Tiny Note of Discord — LessWrong](That-Tiny-Note-of-Discord-LessWrong--5bbc4b3316b48097.md)
 - [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
+- [The Meaning of Right — LessWrong](The-Meaning-of-Right-LessWrong--7e5472dc4f53acf9.md)
 - [The Moral Void — LessWrong](The-Moral-Void-LessWrong--d7642d9961667bc0.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)

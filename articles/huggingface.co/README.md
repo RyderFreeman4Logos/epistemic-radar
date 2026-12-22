@@ -103,6 +103,7 @@
 - [anemll/anemll-forge-qwen3.8-27B-TP2-C1 · Hugging Face](anemll-anemll-forge-qwen3-8-27B-TP2-C1-Hugging-Face--4e19c5df43bcff0a.md)
 - [audnai/penclaw-GLM-5.3-abliterated · Hugging Face](audnai-penclaw-GLM-5-3-abliterated-Hugging-Face--33978801f8bc951c.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)
+- [chimingw/Qwen3.8-27B-Uncensored-OrcaRouter-GGUF · Hugging Face](chimingw-Qwen3-8-27B-Uncensored-OrcaRouter-GGUF-Hugging-Face--737a81ab3c8003c4.md)
 - [ciprianv/kimi-k3.1-pro-dspark-flare-gb10-tp16 · Hugging Face](ciprianv-kimi-k3-1-pro-dspark-flare-gb10-tp16-Hugging-Face--564d42e52c962170.md)
 - [ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS · Hugging Face](ciruai-Qwen4-35B-A3B-Ciru-MASTERCLASS-Hugging-Face--b7e47c7c3b7a49c8.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)

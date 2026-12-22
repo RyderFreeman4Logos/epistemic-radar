@@ -129,6 +129,7 @@
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--c7238246190fce8b.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--a1ca098ac96dfa4e.md)
 - [OpenAI and the Wiki Incident](OpenAI-and-the-Wiki-Incident--570012f269d2bb38.md)
+- [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--995af24a0acf8c06.md)
 - [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--3dd5d1a8d1ed097a.md)
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--9672368b3651f21c.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--28bea77cda0b8676.md)

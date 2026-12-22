@@ -58,6 +58,7 @@
 - [GitHub - ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGP](GitHub-ThinkOffApp-tensorfold-iphone-TensorFold-for-iPhone-offline-voice-and-text-chat-running-Qwen4-35B-A3B-on-an-8-GB--387d63775d29c779.md)
 - [GitHub - TryGhost/Ghost: Independent technology for modern publishing, memberships, subscriptions and newsletters.](GitHub-TryGhost-Ghost-Independent-technology-for-modern-publishing-memberships-subscriptions-and-newsletters--a02f510776bea1fe.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
+- [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)
