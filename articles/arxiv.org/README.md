@@ -122,6 +122,7 @@
 - [SpinQuant: LLM quantization with learned rotations](SpinQuant-LLM-quantization-with-learned-rotations--0696b07e02a0029c.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)
+- [The California Report on Frontier AI Policy](The-California-Report-on-Frontier-AI-Policy--81f770a65d38800c.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
 - [The Impact of Positional Encoding on Length Generalization in Transformers](The-Impact-of-Positional-Encoding-on-Length-Generalization-in-Transformers--a13f7641434b811f.md)
 - [The Local Interaction Basis: Identifying Computationally-Relevant and Sparsely Interacting Features in Neural Networks](The-Local-Interaction-Basis-Identifying-Computationally-Relevant-and-Sparsely-Interacting-Features-in-Neural-Networks--947aef39b2ae9fc0.md)

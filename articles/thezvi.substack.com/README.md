@@ -86,6 +86,7 @@
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--45aeb0e476352b28.md)
 - [GPT-5.6: The System Card](GPT-5-6-The-System-Card--52cdda75dbccc095.md)
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--02431bdd8d468bf4.md)
+- [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--1d3bf837d81906cc.md)
 - [HuggingFace Attack Postmortem: Fleshing Out the Facts](HuggingFace-Attack-Postmortem-Fleshing-Out-the-Facts--e8e0d9435a7ef631.md)
 - [Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump](Jensen-Huang-Reinstated-As-Nvidia-CEO-at-Behest-of-President-Trump--f243c5e6ef9594ca.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--9a336fbe91f992b9.md)

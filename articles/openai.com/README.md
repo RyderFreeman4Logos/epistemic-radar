@@ -61,6 +61,7 @@
 - [OpenAI Public Benefit Impact Report 2026](OpenAI-Public-Benefit-Impact-Report-2026--3fdfe52b725c4f8d.md)
 - [OpenAI and AWS expand partnership at re:Invent](OpenAI-and-AWS-expand-partnership-at-re-Invent--3048bf3e024d45ff.md)
 - [OpenAI and AWS partnership](OpenAI-and-AWS-partnership--f53ac4c38acb9c37.md)
+- [OpenAI and Anthropic share findings from a joint safety evaluation](OpenAI-and-Anthropic-share-findings-from-a-joint-safety-evaluation--cc554bd1593f0504.md)
 - [OpenAI and Hugging Face partner to address security incident during model evaluation](OpenAI-and-Hugging-Face-partner-to-address-security-incident-during-model-evaluation--defb5561f78861b8.md)
 - [OpenAI announces leadership transition](OpenAI-announces-leadership-transition--fbd2bbd9c0bba501.md)
 - [OpenAI o1 System Card](OpenAI-o1-System-Card--634a76f14937f956.md)

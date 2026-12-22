@@ -41,6 +41,7 @@
 - [Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw · Hugging Face](Mia-AiLab-GLM-5-3-Flash-EXL3-2-5bpw-Hugging-Face--84ba343ff97ca84b.md)
 - [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw · Hugging Face](Mia-AiLab-NemoChonk-Flash-422B-A24B-Preview-EXL3-1-75bpw-Hugging-Face--ce3f3756a2351772.md)
 - [MicaQuant/DeepSeek-V4.1-Flash-1214-DSpark-MRE · Hugging Face](MicaQuant-DeepSeek-V4-1-Flash-1214-DSpark-MRE-Hugging-Face--4163028edb9aa80b.md)
+- [Morrowmake/Inkling-2-Mini-FITQ-4.70bpw-Morrowmake · Hugging Face](Morrowmake-Inkling-2-Mini-FITQ-4-70bpw-Morrowmake-Hugging-Face--c0a32b4f118271b0.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)
 - [Negix/Foveated-HyperPixel-300M-Base · Hugging Face](Negix-Foveated-HyperPixel-300M-Base-Hugging-Face--a6c26c802f4a8f71.md)
 - [Negix/Foveated-HyperPixel-300M-MiniR1 · Hugging Face](Negix-Foveated-HyperPixel-300M-MiniR1-Hugging-Face--87d3c91154729a14.md)

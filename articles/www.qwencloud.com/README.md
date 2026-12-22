@@ -4,3 +4,4 @@
 - [Qwen-Audio-3.1-Live - QwenCloud](Qwen-Audio-3-1-Live-QwenCloud--5fe2b577d181050b.md)
 - [Qwen-Audio-3.1-Realtime-Flash - QwenCloud](Qwen-Audio-3-1-Realtime-Flash-QwenCloud--551ac919f5b49bc4.md)
 - [Qwen-Audio-3.1-TTS-Flash - QwenCloud](Qwen-Audio-3-1-TTS-Flash-QwenCloud--e83d511c8406f684.md)
+- [Qwen4-Max - QwenCloud](Qwen4-Max-QwenCloud--1f32767702c328c7.md)

@@ -5,6 +5,7 @@
 - [An update on Claude Code quality reports](An-update-on-Claude-Code-quality-reports--0817f4ca347754c5.md)
 - [Anthropic Economic Index data release: December 2026](Anthropic-Economic-Index-data-release-December-2026--d45b7e372b6c2dbe.md)
 - [Anthropic Economic Index report: Undercurrents](Anthropic-Economic-Index-report-Undercurrents--aa3f083048a4981c.md)
+- [Anthropic is donating $20 million to Public First Action](Anthropic-is-donating-20-million-to-Public-First-Action--f3105fa45f2f9c0d.md)
 - [Anthropic prices initial public offering](Anthropic-prices-initial-public-offering--e308a84a77ae00d8.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
 - [Anthropic's core views on AI safety](Anthropic-s-core-views-on-AI-safety--285437f1cd06ab89.md)

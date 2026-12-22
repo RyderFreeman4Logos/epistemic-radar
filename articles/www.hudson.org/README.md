@@ -13,4 +13,5 @@
 - [Taiwan’s Security Needs for the Next US Administration](Taiwan-s-Security-Needs-for-the-Next-US-Administration--4f4591f29c29b896.md)
 - [The Dangerous Delusion of Quiet Diplomacy with China](The-Dangerous-Delusion-of-Quiet-Diplomacy-with-China--a73411de25c669f6.md)
 - [The Great Chinese Data Heist](The-Great-Chinese-Data-Heist--64d513688b5396e8.md)
+- [Trump Should Demand Release of Chinese Political Prisoners as Precondition to Xi’s US Visit](Trump-Should-Demand-Release-of-Chinese-Political-Prisoners-as-Precondition-to-Xi-s-US-Visit--3a361af8ab73077f.md)
 - [Why We Must Prepare for the Chinese Communist Party’s Collapse](Why-We-Must-Prepare-for-the-Chinese-Communist-Party-s-Collapse--4c954bf5408c43cd.md)
