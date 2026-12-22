@@ -7,6 +7,7 @@
 - [March to Stop Superintelligence | If Anyone Builds It, Everyone Dies](March-to-Stop-Superintelligence-If-Anyone-Builds-It-Everyone-Dies--c236923b8d1e17aa.md)
 - [Nanotechnology and Protein Synthesis | If Anyone Builds It, Everyone Dies](Nanotechnology-and-Protein-Synthesis-If-Anyone-Builds-It-Everyone-Dies--22eee1d2c8f1da16.md)
 - [Online Resources | If Anyone Builds It, Everyone Dies | If Anyone Builds It, Everyone Dies](Online-Resources-If-Anyone-Builds-It-Everyone-Dies-If-Anyone-Builds-It-Everyone-Dies--865bb76b76ef80ef.md)
+- [Resources for Chapter 4: You Don’t Get What You Train For | If Anyone Builds It, Everyone Dies](Resources-for-Chapter-4-You-Don-t-Get-What-You-Train-For-If-Anyone-Builds-It-Everyone-Dies--b6583716acd0d1af.md)
 - [The Same Work Can Be Done in Many Different Ways | If Anyone Builds It, Everyone Dies](The-Same-Work-Can-Be-Done-in-Many-Different-Ways-If-Anyone-Builds-It-Everyone-Dies--751b2160c8b82967.md)
 - [We Know What It Looks Like When a Problem Is Being Treated with Respect, And This Isn’t It | If Anyone Builds It, Everyone Dies](We-Know-What-It-Looks-Like-When-a-Problem-Is-Being-Treated-with-Respect-And-This-Isn-t-It-If-Anyone-Builds-It-Everyone-D--8efdfe173a216a6d.md)
 - [What if AI companies only deploy their AIs for non-dangerous actions? | If Anyone Builds It, Everyone Dies](What-if-AI-companies-only-deploy-their-AIs-for-non-dangerous-actions-If-Anyone-Builds-It-Everyone-Dies--3eef07b64522930c.md)

@@ -9,6 +9,7 @@
 - [Catching conversation signals in Langfuse - Langfuse](Catching-conversation-signals-in-Langfuse-Langfuse--b8961eb8f58a0a7d.md)
 - [Choosing what to evaluate - Langfuse](Choosing-what-to-evaluate-Langfuse--06bb7539582ce0ef.md)
 - [Code evaluators - Langfuse](Code-evaluators-Langfuse--44dc49e7878797f9.md)
+- [Comparing Open-Source AI Agent Frameworks - Langfuse](Comparing-Open-Source-AI-Agent-Frameworks-Langfuse--5d4b0639802906e9.md)
 - [Datasets - Langfuse](Datasets-Langfuse--0a0dfd309c6e4276.md)
 - [Error analysis - Langfuse](Error-analysis-Langfuse--32eab7b1cf717d43.md)
 - [Evaluation - Langfuse](Evaluation-Langfuse--94be908a578ad557.md)
