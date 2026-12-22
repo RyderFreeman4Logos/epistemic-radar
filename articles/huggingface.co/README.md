@@ -61,6 +61,7 @@
 - [TensorFold/MiniCPM5-15B-A2.5B-TFQ-4.50 · Hugging Face](TensorFold-MiniCPM5-15B-A2-5B-TFQ-4-50-Hugging-Face--af3f0565904cbcc2.md)
 - [TensorFold/NemoChonk-Nano-95B-A7B-DFlash2 · Hugging Face](TensorFold-NemoChonk-Nano-95B-A7B-DFlash2-Hugging-Face--bc61c95cbcae23d3.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--5f104e6eb06f3623.md)
+- [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)
 - [ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS · Hugging Face](ciruai-Qwen4-35B-A3B-Ciru-MASTERCLASS-Hugging-Face--b7e47c7c3b7a49c8.md)

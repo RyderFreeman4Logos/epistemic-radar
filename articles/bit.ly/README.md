@@ -17,6 +17,7 @@
 - [Key figures in the Umbrella Movement: Where are they now?](Key-figures-in-the-Umbrella-Movement-Where-are-they-now--f9055d94a1a33c6a.md)
 - [Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group](Passport-data-of-1-7m-passengers-exposed-in-cyberattack-on-Changi-Airport-Group--4212604c0304db77.md)
 - [Report on the PRC’s Transnational Repression and Malign Influence in 2025](Report-on-the-PRC-s-Transnational-Repression-and-Malign-Influence-in-2025--44105620013371f3.md)
+- [StatsClaw: An AI-Collaborative Workflow](StatsClaw-An-AI-Collaborative-Workflow--780c7882fa585190.md)
 - [Tenstorrent Tech Talk #2 (2025/07/16 17:30〜)](Tenstorrent-Tech-Talk-2-2025-07-16-17-30--5885ff8b3d86231d.md)
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)
 - [The AI Doc: Or How I Became an Apocaloptimist (2026)](The-AI-Doc-Or-How-I-Became-an-Apocaloptimist-2026--4f27c7e53c2fecae.md)

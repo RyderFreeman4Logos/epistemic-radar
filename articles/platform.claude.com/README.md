@@ -5,6 +5,7 @@
 - [Context engineering: memory, compaction, and tool clearing | Claude Cookbook](Context-engineering-memory-compaction-and-tool-clearing-Claude-Cookbook--3c99cabdd441361f.md)
 - [Define outcomes](Define-outcomes--4fbd5b54ebc73b6b.md)
 - [Dreaming with a dynamic workflow | Claude Cookbook](Dreaming-with-a-dynamic-workflow-Claude-Cookbook--f746c421eaa3c698.md)
+- [Dreams](Dreams--6cbb9e07e2223afd.md)
 - [Effort](Effort--7804d5c8252c0710.md)
 - [Extended thinking](Extended-thinking--5ee636ca2d80b365.md)
 - [Prompting Claude Fable 5.2](Prompting-Claude-Fable-5-2--38b9fa2c486c5d6e.md)

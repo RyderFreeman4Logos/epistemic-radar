@@ -5,4 +5,5 @@
 - [Inside the phony, incestuous web of woke AI ‘watchdogs’ that Anthropic claims will save us from an AI apocalypse](Inside-the-phony-incestuous-web-of-woke-AI-watchdogs-that-Anthropic-claims-will-save-us-from-an-AI-apocalypse--052638602b081d36.md)
 - [Meet Anthropic CEO Dario Amodei’s handpicked super-woke globalists he thinks will save us from an AI apocalypse](Meet-Anthropic-CEO-Dario-Amodei-s-handpicked-super-woke-globalists-he-thinks-will-save-us-from-an-AI-apocalypse--a081edad193d78d7.md)
 - [NYC’s Founders School ‘guarantees’ students will graduate with $1M businesses](NYC-s-Founders-School-guarantees-students-will-graduate-with-1M-businesses--5f749db0accfa6cd.md)
+- [OpenAI and Anthropic oversold AI security breaches to pressure feds into protecting turf: insiders](OpenAI-and-Anthropic-oversold-AI-security-breaches-to-pressure-feds-into-protecting-turf-insiders--7b5bfd0f6918d759.md)
 - [White House put blinders on as China infiltrated our government](White-House-put-blinders-on-as-China-infiltrated-our-government--6d7c95e602888276.md)
