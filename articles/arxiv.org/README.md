@@ -4,6 +4,7 @@
 - [$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](τ-bench-A-Benchmark-for-Tool-Agent-User-Interaction-in-Real-World-Domains--9e1bf2cb709d465f.md)
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
+- [A Frontier de Sitter model in M theory](A-Frontier-de-Sitter-model-in-M-theory--fc98e6e9d565d9f5.md)
 - [A Unified View of Attention and Residual Sinks: Outlier-Driven Rescaling is Essential for Transformer Training](A-Unified-View-of-Attention-and-Residual-Sinks-Outlier-Driven-Rescaling-is-Essential-for-Transformer-Training--8aeedf6c928182e9.md)
 - [A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models](A-2-JEPA-From-Continuation-to-Consequences-Learning-Action-Dynamics-in-JEPA-World-Models--3ab6bcc0d400dede.md)
 - [AI Agents Can Self-Govern](AI-Agents-Can-Self-Govern--dbe19438cbf0a0c1.md)
