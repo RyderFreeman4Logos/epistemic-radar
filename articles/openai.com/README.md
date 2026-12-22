@@ -49,6 +49,7 @@
 - [Responding to the next frontier of critical cyber capabilities](Responding-to-the-next-frontier-of-critical-cyber-capabilities--605b54423210186e.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
+- [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
 - [The silent consensus](The-silent-consensus--184d931227f2504d.md)
