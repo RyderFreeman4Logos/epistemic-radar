@@ -7,6 +7,7 @@
 - [Agent-Reflex:](Agent-Reflex--97067933e5b1bc41.md)
 - [Agentic Backdoors via Pretraining Poisoning](Agentic-Backdoors-via-Pretraining-Poisoning--dc7eb9e8885fba44.md)
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
+- [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](An-International-Agreement-to-Prevent-the-Premature-Creation-of-Artificial-Superintelligence--b74181da0d08d50e.md)
 - [Async Attention](Async-Attention--c62e7520f94973c4.md)
 - [Attention Is All You Need](Attention-Is-All-You-Need--a7468c6851652691.md)
 - [Auditing language models for hidden objectives](Auditing-language-models-for-hidden-objectives--879eca96a905cc03.md)

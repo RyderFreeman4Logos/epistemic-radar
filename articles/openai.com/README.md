@@ -49,6 +49,7 @@
 - [Introducing Superalignment](Introducing-Superalignment--4b8760795bb97466.md)
 - [Introducing gpt-oss](Introducing-gpt-oss--12865e8612c71cb9.md)
 - [Introducing the OpenAI Safety Fellowship](Introducing-the-OpenAI-Safety-Fellowship--8b2b471103716bea.md)
+- [Investigating the consequences of accidentally grading CoT during RL](Investigating-the-consequences-of-accidentally-grading-CoT-during-RL--041cd21ca9d99c2c.md)
 - [Is insurance the answer?](Is-insurance-the-answer--34b8e9b2d1b3fd48.md)
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--95be51e5180ad1df.md)
