@@ -324057,6 +324057,26 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@GovPritzker · 2026-12-21T20:03:36+00:00](<https://x.com/i/status/2135103915024924699>)
+
+<!-- radar-post {"author":{"handle":"GovPritzker","id":"1084817523378454529","name":"Governor JB Pritzker"},"kind":"repost","link_card":{"title":"Illinois’ nation-leading AI regulations take effect Jan. 1","url":"https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/"},"links":["https://t.co/RvZbAuBs9L","https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/"],"post_id":"2135103915024924699","post_url":"https://x.com/i/status/2135103915024924699","posted_at":"2026-12-21T20:03:36+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+
+<!-- radar-text text -->
+> Unregulated AI has proven to be a threat to people, businesses, and society at large. Here in Illinois, we’re doing something about it.&#32;
+> &#32;
+> I’m proud to have passed the strongest AI safety legislation in the nation.
+>
+> https://t.co/RvZbAuBs9L
+
+**Reposted by** @_NathanCalvin · repost time unknown
+
+**Illinois’ nation-leading AI regulations take effect Jan. 1**
+
+<!-- radar-text link_card.description -->
+> Large AI developers like ChatGPT and Claude will be required to give the state an independent annual report documenting the mechanisms they use to address catastrophic risks.
+
+**Links** · <https://t.co/RvZbAuBs9L> · <https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/>
+
 ## [@kindgracekind · 2026-12-21T20:05:50+00:00](<https://x.com/i/status/2135104476113723673>)
 
 <!-- radar-post {"author":{"handle":"kindgracekind","id":"1740153535931486208","name":"Grace"},"kind":"repost","links":["https://t.co/OjejTaVP92"],"media":[{"height":343,"id":"2135104145270910976","type":"photo","url":"https://pbs.twimg.com/media/HaFp6GlWMAAKXXN.jpg","width":1000}],"post_id":"2135104476113723673","post_url":"https://x.com/i/status/2135104476113723673","posted_at":"2026-12-21T20:05:50+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
