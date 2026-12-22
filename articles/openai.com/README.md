@@ -1,6 +1,7 @@
 # openai.com
 
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
+- [Careers](Careers--95ee5d06fcf17ba4.md)
 - [Careers](Careers--05afaa3d12c96263.md)
 - [ChatGPT plugins](ChatGPT-plugins--ee5a3b93c46b48f0.md)
 - [Codex for Open Source](Codex-for-Open-Source--b45d4a18b49d9529.md)

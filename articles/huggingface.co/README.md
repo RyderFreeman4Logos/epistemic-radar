@@ -54,6 +54,7 @@
 - [TensorFold (TensorFold)](TensorFold-TensorFold--d7635835f886dba6.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.00bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-00bpw-Hugging-Face--fb9b8e5c164e479d.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.15bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-15bpw-Hugging-Face--3f5da5aef19c0250.md)
+- [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--bd8a26a4277fab15.md)
 - [TensorFold/Ergo-TFQ-3.00 · Hugging Face](TensorFold-Ergo-TFQ-3-00-Hugging-Face--056ff38bd23ad342.md)
 - [TensorFold/MiniCPM5-15B-A2.5B-TFQ-2.00 · Hugging Face](TensorFold-MiniCPM5-15B-A2-5B-TFQ-2-00-Hugging-Face--225bf0b44f708935.md)
 - [TensorFold/MiniCPM5-15B-A2.5B-TFQ-2.50 · Hugging Face](TensorFold-MiniCPM5-15B-A2-5B-TFQ-2-50-Hugging-Face--e3042d72961ea1bc.md)
