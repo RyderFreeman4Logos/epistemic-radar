@@ -13,6 +13,7 @@
 - [Anthropomorphic Optimism — LessWrong](Anthropomorphic-Optimism-LessWrong--200d5720ba49bd3c.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
+- [Could Anything Be Right? — LessWrong](Could-Anything-Be-Right-LessWrong--f6a3aba938c49ebe.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
 - [Fake Morality — LessWrong](Fake-Morality-LessWrong--61ab2e4e85fe3a0a.md)
