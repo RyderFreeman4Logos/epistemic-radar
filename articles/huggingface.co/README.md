@@ -5,6 +5,7 @@
 - [0xBakeer/TandemLLM-Hy4-flash-EXL3-3.5 · Hugging Face](0xBakeer-TandemLLM-Hy4-flash-EXL3-3-5-Hugging-Face--3720302c2aa5101e.md)
 - [0xBakeer/TandemLLM-NemoChonk-Nano-95B-A7B-EXL3-H2-MXFP4 · Hugging Face](0xBakeer-TandemLLM-NemoChonk-Nano-95B-A7B-EXL3-H2-MXFP4-Hugging-Face--ab9151250af56069.md)
 - [0xBakeer/TandemLLM-Qwen3.8-27B-DFlash2-b16 · Hugging Face](0xBakeer-TandemLLM-Qwen3-8-27B-DFlash2-b16-Hugging-Face--8ca296b134e8fd09.md)
+- [0xBakeer/TandemLLM-Qwen3.8-27B-DFlash2-b8 · Hugging Face](0xBakeer-TandemLLM-Qwen3-8-27B-DFlash2-b8-Hugging-Face--9791c4dd138b0c28.md)
 - [ACE-Music/ACE-Music-V1-Flash · Hugging Face](ACE-Music-ACE-Music-V1-Flash-Hugging-Face--225b05dda41848ae.md)
 - [AEON-7 (Aeon Forge)](AEON-7-Aeon-Forge--419a8b810ecaad68.md)
 - [AEON-7/AEON4-35B-A3B-LIBERATED-BF16 · Hugging Face](AEON-7-AEON4-35B-A3B-LIBERATED-BF16-Hugging-Face--e6ee219fa1d8f17a.md)

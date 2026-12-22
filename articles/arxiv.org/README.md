@@ -37,6 +37,7 @@
 - [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
 - [Distributional AGI Safety](Distributional-AGI-Safety--b25479777072fb1f.md)
+- [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](Dive-into-Claude-Code-The-Design-Space-of-Today-s-and-Future-AI-Agent-Systems--812546635294aabb.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)
 - [Fast Transformer Decoding: One Write-Head is All You Need](Fast-Transformer-Decoding-One-Write-Head-is-All-You-Need--5e9c4b0d7e28a9c7.md)

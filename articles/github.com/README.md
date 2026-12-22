@@ -151,6 +151,7 @@
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
+- [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
 - [Release TandemApp 0.17.0 · TandemLLM/TandemApp](Release-TandemApp-0-17-0-TandemLLM-TandemApp--482a677104edfaae.md)
 - [Release TandemApp 0.20.0 · TandemLLM/TandemApp](Release-TandemApp-0-20-0-TandemLLM-TandemApp--d792dcb43e56ccc3.md)
