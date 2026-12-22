@@ -22,6 +22,7 @@
 - [Claude's new constitution](Claude-s-new-constitution--ed45b16af9c96651.md)
 - [Claude’s Constitution](Claude-s-Constitution--aca39f813eea9ac6.md)
 - [Code execution with MCP for efficient agents](Code-execution-with-MCP-for-efficient-agents--9b88bfec4a46afeb.md)
+- [Commitments on model deprecation and preservation](Commitments-on-model-deprecation-and-preservation--410a986c53616308.md)
 - [Contextual retrieval in AI systems](Contextual-retrieval-in-AI-systems--33d81116743596d4.md)
 - [Dario Amodei on the Department of War discussions](Dario-Amodei-on-the-Department-of-War-discussions--1dfaa948d064af05.md)
 - [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--6c790a16de0afd2b.md)

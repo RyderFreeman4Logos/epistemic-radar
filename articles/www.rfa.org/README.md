@@ -19,5 +19,6 @@
 - [RFA President: RFA’s cancellation a boon to the Chinese Communist Party](RFA-President-RFA-s-cancellation-a-boon-to-the-Chinese-Communist-Party--f7188dbe32c16095.md)
 - [RFA operations may cease following federal grants termination](RFA-operations-may-cease-following-federal-grants-termination--f23a101ff2b0033a.md)
 - [RFA radio transmissions to China, Tibet halted](RFA-radio-transmissions-to-China-Tibet-halted--344848b071f4b0c8.md)
+- [Terror in Rohingya refugee camp as boys kidnapped to fight in Myanmar](Terror-in-Rohingya-refugee-camp-as-boys-kidnapped-to-fight-in-Myanmar--0298aff5b877cf76.md)
 - [公民記者張展失聯前受訪揭獄中不人道對待 強調是基督徒不會離開中國](公民記者張展失聯前受訪揭獄中不人道對待-強調是基督徒不會離開中國--4eecc6005d900e90.md)
 - [因司法不公200美國人在中國被長期囚禁 家人指控有女囚犯被性侵](因司法不公200美國人在中國被長期囚禁-家人指控有女囚犯被性侵--3c5850be5b02aef1.md)
