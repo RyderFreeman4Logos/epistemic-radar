@@ -19,3 +19,4 @@
 - [Shor's algorithm - Wikipedia](Shor-s-algorithm-Wikipedia--ffa42e5d86b32938.md)
 - [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)
 - [Superforecaster - Wikipedia](Superforecaster-Wikipedia--593eabc165fd6058.md)
+- [Vulnerable world hypothesis - Wikipedia](Vulnerable-world-hypothesis-Wikipedia--6749de982de5b456.md)

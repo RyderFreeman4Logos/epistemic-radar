@@ -39,6 +39,7 @@
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--64035e2fd892557f.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Nemotron-Labs-Cascade-3-30B-A3B EXL3-SC for TandemLLM - a 0xBakeer Collection](Nemotron-Labs-Cascade-3-30B-A3B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--e139256264d52803.md)
+- [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
 - [Qwen/Qwen3-TTS-12Hz-1.7B-Base · Hugging Face](Qwen-Qwen3-TTS-12Hz-1-7B-Base-Hugging-Face--3c5a5170fdaf0e39.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Qwen4 - a Qwen Collection](Qwen4-a-Qwen-Collection--9b463ccbad75d48d.md)
