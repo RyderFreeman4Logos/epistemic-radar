@@ -32,6 +32,7 @@
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--f4f4f60bf18fb589.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--a41916e7e7e62b29.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--aa33de30bf99e27d.md)
+- [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--c8d772a9e95f74e0.md)
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--d6bc64c9fcd2f212.md)
 - [AI R&amp;D Is Accelerating Towards Potential RSI in 2027](AI-R-D-Is-Accelerating-Towards-Potential-RSI-in-2027--200100facb4700b7.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--c9394d5351882da3.md)

@@ -8,6 +8,7 @@
 - [Dreams](Dreams--6cbb9e07e2223afd.md)
 - [Effort](Effort--7804d5c8252c0710.md)
 - [Extended thinking](Extended-thinking--5ee636ca2d80b365.md)
+- [Multiagent orchestration](Multiagent-orchestration--babbaaa764e1169e.md)
 - [Prompting Claude Fable 5.2](Prompting-Claude-Fable-5-2--38b9fa2c486c5d6e.md)
 - [Prompting Claude Opus 5](Prompting-Claude-Opus-5--545654c2e6e4a55e.md)
 - [Prompting Claude Opus 5.5](Prompting-Claude-Opus-5-5--72a68f793144bdd2.md)

@@ -18,6 +18,7 @@
 - [Evaluating proactive agents - Langfuse](Evaluating-proactive-agents-Langfuse--5163f5b725421632.md)
 - [Evaluation - Langfuse](Evaluation-Langfuse--94be908a578ad557.md)
 - [Evaluation of LLM Applications - Langfuse](Evaluation-of-LLM-Applications-Langfuse--ccc3c0e9b463770c.md)
+- [Experiments in CI/CD - Langfuse](Experiments-in-CI-CD-Langfuse--a1b960748c686357.md)
 - [How to evaluate an agent skill - Langfuse](How-to-evaluate-an-agent-skill-Langfuse--39ddb2bd4120eacb.md)
 - [LLM Evaluation: Methods and Best Practices - Langfuse](LLM-Evaluation-Methods-and-Best-Practices-Langfuse--17fa7a096f227db0.md)
 - [Link skills to Langfuse traces - Langfuse](Link-skills-to-Langfuse-traces-Langfuse--0c1820b7e8d57a8c.md)
