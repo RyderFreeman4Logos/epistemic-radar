@@ -323059,6 +323059,23 @@
 > &amp;gt; claude writes a slop
 > &amp;gt; switch to the neon to clean slop
 
+## [@TheHewaNetwork · 2026-12-21T11:00:39+00:00](<https://x.com/i/status/2134967276193432030>)
+
+<!-- radar-post {"author":{"handle":"TheHewaNetwork","id":"2133603393830592512","name":"The Hewa Network"},"kind":"repost","links":["https://t.co/F7EHzkMpN3"],"media":[{"height":675,"id":"2134967259839770624","type":"photo","url":"https://pbs.twimg.com/media/HaDtaUnWsAABJ1-.jpg","width":1200}],"post_id":"2134967276193432030","post_url":"https://x.com/i/status/2134967276193432030","posted_at":"2026-12-21T11:00:39+00:00","repost_time":null,"reposted_by":[{"handle":"ccjanetang","id":"1172298755606843393","name":"Jane Tang"}]} -->
+
+<!-- radar-text text -->
+> A sophisticated Chinese cyber-espionage operation targeted U.S. journalists, a Hewa Network investigation has revealed. https://t.co/F7EHzkMpN3
+
+**Reposted by** @ccjanetang · repost time unknown
+
+**Links** · <https://t.co/F7EHzkMpN3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaDtaUnWsAABJ1-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaDtaUnWsAABJ1-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaDtaUnWsAABJ1-?format=jpg&amp;name=orig>)
+
 ## [@Remake___ · 2026-12-21T11:00:45+00:00](<https://x.com/i/status/2134967302097719572>)
 
 <!-- radar-post {"author":{"handle":"Remake___","id":"1710138173106601984","name":"Eas0n Bot"},"kind":"repost","link_card":{"title":"GitHub - Eas00000n/OpenFish: 养一条像人的大肥鱼（也可以换人设）的 personal agent harness","url":"https://github.com/Eas00000n/OpenFish"},"links":["https://github.com/Eas00000n/OpenFish","https://t.co/IhMedzk9p4"],"post_id":"2134967302097719572","post_url":"https://x.com/i/status/2134967302097719572","posted_at":"2026-12-21T11:00:45+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -325168,6 +325185,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaG3vH_aIAAxHS4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaG3vH_aIAAxHS4.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaG3vH_aIAAxHS4?format=jpg&amp;name=orig>)
+
+## [@getinfinitary · 2026-12-22T01:58:11+00:00](<https://x.com/i/status/2135193149463212410>)
+
+<!-- radar-post {"author":{"handle":"getinfinitary","id":"2109510604692275200","name":"Infinitary"},"kind":"repost","post_id":"2135193149463212410","post_url":"https://x.com/i/status/2135193149463212410","posted_at":"2026-12-22T01:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"kunchenguid","id":"1433268230819176451","name":"Kun Chen"}]} -->
+
+<!-- radar-text text -->
+> to use opus 5.6 in infinitary, you don’t need an app update
+>
+> first make sure your claude code cli is up to date and shows the new models in its TUI
+>
+> then go to infinitary settings and click “stop” and start infinitary again, the model catalog should refresh
+>
+> @kunchenguid will improve this experience as soon as his internet is back
+
+**Reposted by** @kunchenguid · repost time unknown
 
 ## [@Cyberxinfang · 2026-12-22T02:06:15+00:00](<https://x.com/i/status/2135195181158724095>)
 
