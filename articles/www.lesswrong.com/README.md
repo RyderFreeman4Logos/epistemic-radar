@@ -1,6 +1,7 @@
 # www.lesswrong.com
 
 - ["Arbitrary" — LessWrong](Arbitrary-LessWrong--6ab5edc214c5d33d.md)
+- ["Hardwired Pause" should likely be your favorite (pause) plan. — LessWrong](Hardwired-Pause-should-likely-be-your-favorite-pause-plan-LessWrong--6faa70cc81845cfd.md)
 - [2-Place and 1-Place Words — LessWrong](2-Place-and-1-Place-Words-LessWrong--187d91644737a017.md)
 - [212](212--6e95ef7d75b2c6fd.md)
 - [A Prodigy of Refutation — LessWrong](A-Prodigy-of-Refutation-LessWrong--0b58181de57f0c28.md)
