@@ -11,6 +11,7 @@
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](Control-Room-A-central-system-to-track-and-stop-model-workloads-across-our-research-infrastructure--bdeda9dc49a9025e.md)
 - [Cyber at the Frontier](Cyber-at-the-Frontier--465b0f5724863d50.md)
 - [Daybreak: Frontier Intelligence for Cyber Defense](Daybreak-Frontier-Intelligence-for-Cyber-Defense--c5765f6b16da380a.md)
+- [Detecting and reducing scheming in AI models](Detecting-and-reducing-scheming-in-AI-models--b3f335edccfc5333.md)
 - [Detecting misbehavior in frontier reasoning models](Detecting-misbehavior-in-frontier-reasoning-models--d4700c15258393ad.md)
 - [Disrupting a coordinated model-distillation campaign](Disrupting-a-coordinated-model-distillation-campaign--f2096de87e424680.md)
 - [Disrupting malicious uses of AI | February 2026](Disrupting-malicious-uses-of-AI-February-2026--e52f4d892bba53fa.md)

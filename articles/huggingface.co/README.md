@@ -47,6 +47,7 @@
 - [OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF · Hugging Face](OS-Software-Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF-Hugging-Face--d4eed9ed9f7fd01a.md)
 - [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
 - [Qwen/Qwen3-TTS-12Hz-1.7B-Base · Hugging Face](Qwen-Qwen3-TTS-12Hz-1-7B-Base-Hugging-Face--3c5a5170fdaf0e39.md)
+- [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--5aec59717dc7a8fc.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Qwen4 - a Qwen Collection](Qwen4-a-Qwen-Collection--9b463ccbad75d48d.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)

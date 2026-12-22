@@ -33,6 +33,7 @@
 - [Inside Anthropic &#92; Episode 3](Inside-Anthropic-Episode-3--b9686ed72fdb4222.md)
 - [Inside Anthropic &#92; Our new podcast](Inside-Anthropic-Our-new-podcast--e266019935ff5987.md)
 - [Introducing Claude Conjectures](Introducing-Claude-Conjectures--699859a80f98f8df.md)
+- [Introducing Claude Fable 5.2 and Claude Mythos 5.2](Introducing-Claude-Fable-5-2-and-Claude-Mythos-5-2--a989f1582084d0cf.md)
 - [Introducing Claude Opus 4.5](Introducing-Claude-Opus-4-5--57f01cae307e1cb1.md)
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](Introducing-Claude-Opus-5-6-and-Claude-Sonnet-5-6--5685e97eef09b169.md)
 - [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
