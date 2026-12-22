@@ -4,4 +4,5 @@
 - [I Can Tolerate Anything Except The Outgroup](I-Can-Tolerate-Anything-Except-The-Outgroup--b0027a2bc4cf290f.md)
 - [Should AI Be Open?](Should-AI-Be-Open--e08bb235cccca5bd.md)
 - [Sort By Controversial](Sort-By-Controversial--4244929d3f32db31.md)
+- [Weak Men Are Superweapons](Weak-Men-Are-Superweapons--a860a17cc2a0f235.md)
 - [Yes, We Have Noticed The Skulls](Yes-We-Have-Noticed-The-Skulls--762f2e7d998e8b3a.md)

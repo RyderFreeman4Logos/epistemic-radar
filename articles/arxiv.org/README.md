@@ -101,6 +101,7 @@
 - [Sparks of Artificial General Intelligence: Early experiments with GPT-4](Sparks-of-Artificial-General-Intelligence-Early-experiments-with-GPT-4--dbd806dd684791bc.md)
 - [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](SpecInfer-Accelerating-Generative-Large-Language-Model-Serving-with-Tree-based-Speculative-Inference-and-Verification--231ec73056258bca.md)
 - [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](SpecSched-A-Coordinated-Speculative-Decoding-Control-Plane-for-Multi-Agent-Workflows-on-Edge-GPUs--b7aa824645d71f55.md)
+- [SpinQuant: LLM quantization with learned rotations](SpinQuant-LLM-quantization-with-learned-rotations--0696b07e02a0029c.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)

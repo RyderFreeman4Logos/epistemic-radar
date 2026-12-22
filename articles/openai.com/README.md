@@ -63,6 +63,7 @@
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
+- [The Hugging Face incident and other third-party impact from misaligned models](The-Hugging-Face-incident-and-other-third-party-impact-from-misaligned-models--2b85bd6c79efe4f3.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
 - [The next generation of game development](The-next-generation-of-game-development--20a821444f3f684f.md)
 - [The silent consensus](The-silent-consensus--184d931227f2504d.md)

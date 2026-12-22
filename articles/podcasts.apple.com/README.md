@@ -12,4 +12,5 @@
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--e6c673c2d450839b.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--04df98492f233ad4.md)
 - [Understanding Abusive Relationships with Deb Lieberman](Understanding-Abusive-Relationships-with-Deb-Lieberman--9381e3678ac7209e.md)
+- [Understanding the Most Viral Chart in Artificial Intelligence](Understanding-the-Most-Viral-Chart-in-Artificial-Intelligence--d35df73284c6237b.md)
 - [谁是“编程随想”？](谁是-编程随想--570b2881e9ad5806.md)

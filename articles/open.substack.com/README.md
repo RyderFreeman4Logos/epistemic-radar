@@ -1,6 +1,7 @@
 # open.substack.com
 
 - [AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](AI-researchers-debate-what-we-should-do-next-Daniel-Kokotajlo-and-Ege-Erdil--dd48b9496b9921fa.md)
+- [Denkwiese | Samuel Nellessen | Substack](Denkwiese-Samuel-Nellessen-Substack--d4a6148c4cbf36be.md)
 - [How a protest succeeds before it wins](How-a-protest-succeeds-before-it-wins--57a16309540422f6.md)
 - [Humanity’s Flight 93 Moment](Humanity-s-Flight-93-Moment--f35b97e29decdb40.md)
 - [The Inference Chip Architecture Map: 12 Companies Sorted by Three Bottlenecks](The-Inference-Chip-Architecture-Map-12-Companies-Sorted-by-Three-Bottlenecks--19e37ea966894a75.md)
