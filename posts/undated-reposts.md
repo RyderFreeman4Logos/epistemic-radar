@@ -320810,6 +320810,15 @@
 <!-- radar-text reply_post.text -->
 > The main value proposition of the Japan trip isn’t the sushi or temples or whatever, it’s getting to experience functional urban civilization, which does not exist in America. You get to see what cities can become when they don’t restrict growth or tolerate crime or disorder
 
+## [@YosarianTwo · 2026-12-20T19:43:59+00:00](<https://x.com/i/status/2134736592707215468>)
+
+<!-- radar-post {"author":{"handle":"YosarianTwo","id":"3116120941","name":"Yosarian2"},"kind":"repost","post_id":"2134736592707215468","post_url":"https://x.com/i/status/2134736592707215468","posted_at":"2026-12-20T19:43:59+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Sometimes debating with certain people on twitter feels like being in a library and some crazy person comes in and yells at everyone "Libraries are WOKE! Libraries are FASCIST! Libraries are RACIST!" without explaining how they arrived at any of those conclusions
+
+**Reposted by** @allTheYud · repost time unknown
+
 ## [@zhaoran_wang · 2026-12-20T20:05:15+00:00](<https://x.com/i/status/2134741942789640467>)
 
 <!-- radar-post {"author":{"handle":"zhaoran_wang","id":"188670183","name":"Zhaoran Wang"},"kind":"repost","post_id":"2134741942789640467","post_url":"https://x.com/i/status/2134741942789640467","posted_at":"2026-12-20T20:05:15+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
@@ -323509,6 +323518,30 @@
 
 **Links** · <https://t.co/xK4yX6EcXz> · <https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models>
 
+## [@maxwinga · 2026-12-21T14:53:20+00:00](<https://x.com/i/status/2135025835769766150>)
+
+<!-- radar-post {"author":{"handle":"maxwinga","id":"1793759663315443712","name":"Max Winga"},"kind":"repost","post_id":"2135025835769766150","post_url":"https://x.com/i/status/2135025835769766150","posted_at":"2026-12-21T14:53:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"maxwinga","id":"1793759663315443712","name":"Max Winga"},"kind":"quote","post_id":"2134672245888811412","post_url":"https://x.com/i/status/2134672245888811412","posted_at":"2026-12-20T15:28:18+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134530907285463515"},"quotes":"https://x.com/i/status/2134672245888811412","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 1/ Has anyone else posting about AI safety noticed a massive uptick in opposition botting recently?
+>
+> I never get this level of engagement on small posts, and ~all the accounts look very botlike on roughly the same message.
+
+**Quote** · <https://x.com/i/status/2134672245888811412>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@maxwinga · 2026-12-20T15:28:18+00:00](<https://x.com/i/status/2134672245888811412>) · Quoted by [@maxwinga](<https://x.com/i/status/2135025835769766150>)
+
+<!-- radar-text quote_post.text -->
+> You don't have to be an expert to be speak out about the extreme danger we're facing.
+>
+> AI companies are trying to build runaway machine intelligence that takes over the world and maybe kills us all.
+>
+> That's nuts and they need to be stopped. Literally every normal person agrees.
+
+**Quote** · <https://x.com/i/status/2134530907285463515> · shown elsewhere
+
 ## [@rgblong · 2026-12-21T15:02:16+00:00](<https://x.com/i/status/2135028081475887601>)
 
 <!-- radar-post {"author":{"handle":"rgblong","id":"1247652517","name":"Robert Long"},"kind":"repost","post_id":"2135028081475887601","post_url":"https://x.com/i/status/2135028081475887601","posted_at":"2026-12-21T15:02:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323831,14 +323864,14 @@
 
 ## [@tombibbys · 2026-12-21T17:14:48+00:00](<https://x.com/i/status/2135061435684163992>)
 
-<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Why do celebrities like Timothée Chalamet feel qualified to share their misinformed views about AI killing everyone?
 >
 > Here's what the actual experts think: https://t.co/9ThScG20rk
 
-**Reposted by** @wuzhige4pixel, @robbensinger · repost time unknown
+**Reposted by** @wuzhige4pixel, @robbensinger, @allTheYud · repost time unknown
 
 **Links** · <https://t.co/9ThScG20rk>
 
@@ -323934,6 +323967,25 @@
 
 **Links** · <https://t.co/TjhNFIi8VK> · <https://x.com/dgrobinson/status/2134041351062741154>
 
+## [@mattyglesias · 2026-12-21T18:11:20+00:00](<https://x.com/i/status/2135075663212167335>)
+
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","links":["https://t.co/ZbNmTGaGRl","https://t.co/ZqIel8zY3J","https://www.slowboring.com/p/my-five-favorite-papers-about-land"],"media":[{"height":1514,"id":"2135075660016091137","type":"photo","url":"https://pbs.twimg.com/media/HaFQACvXgAE9Bbj.jpg","width":1206}],"post_id":"2135075663212167335","post_url":"https://x.com/i/status/2135075663212167335","posted_at":"2026-12-21T18:11:20+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Perhaps the number one black comedy finding in empirical economics
+>
+> https://t.co/ZqIel8zY3J https://t.co/ZbNmTGaGRl
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/ZbNmTGaGRl> · <https://t.co/ZqIel8zY3J> · <https://www.slowboring.com/p/my-five-favorite-papers-about-land>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFQACvXgAE9Bbj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFQACvXgAE9Bbj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFQACvXgAE9Bbj?format=jpg&amp;name=orig>)
+
 ## [@ASFleischman · 2026-12-21T18:12:39+00:00](<https://x.com/i/status/2135075994625032299>)
 
 <!-- radar-post {"author":{"handle":"ASFleischman","id":"3461132476","name":"Andrew Fleischman"},"kind":"repost","post_id":"2135075994625032299","post_url":"https://x.com/i/status/2135075994625032299","posted_at":"2026-12-21T18:12:39+00:00","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -323944,6 +323996,17 @@
 > The guy who's mad at Pangram is no different than the guy who doesn't want you looking too closely at the Rolax he's selling
 
 **Reposted by** @sentientist · repost time unknown
+
+## [@foldingmachiner · 2026-12-21T18:18:13+00:00](<https://x.com/i/status/2135077394537173041>)
+
+<!-- radar-post {"author":{"handle":"foldingmachiner","id":"737022907805667328","name":"Some Guy On The Internet ⏹️"},"kind":"repost","post_id":"2135077394537173041","post_url":"https://x.com/i/status/2135077394537173041","posted_at":"2026-12-21T18:18:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135072890714546569","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Huge kudos to Anthropic for sharing but this is shockingly bad. The plan is no plan. This is the exact same stuff they were doing in 2017, there has been no fundamentally new technique since RLHF
+
+**Quote** · <https://x.com/i/status/2135072890714546569> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@emmons_scott · 2026-12-21T18:23:21+00:00](<https://x.com/i/status/2135078685124571574>)
 
@@ -324360,6 +324423,55 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@alexalbert__ · 2026-12-21T19:51:42+00:00](<https://x.com/i/status/2135100921264971953>)
+
+<!-- radar-post {"author":{"handle":"alexalbert__","id":"1380719534970040322","name":"Alex Albert"},"kind":"repost","links":["https://t.co/sgT4uri9yl"],"media":[{"duration":14.5,"format":"video/mp4","height":1080,"id":"2135099992872529920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135099992872529920/img/_LqYJVkFGEHoAh66.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135099992872529920/vid/avc1/1920x1080/IykxxndiaTY3L2-V.mp4","width":1920},{"duration":112.541,"format":"video/mp4","height":1080,"id":"2135100249622691840","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135100249622691840/vid/avc1/1920x1080/vDYYP5Qy0S2ER_Po.mp4","width":1920}],"post_id":"2135100921264971953","post_url":"https://x.com/i/status/2135100921264971953","posted_at":"2026-12-21T19:51:42+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> left: opus 4.5 (best model at the start of 2026)
+>
+> right: opus 5.6 (best model at the end of 2026)
+>
+> same prompt given to both https://t.co/sgT4uri9yl
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/sgT4uri9yl>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135099992872529920/img/_LqYJVkFGEHoAh66.jpg>)](<https://video.twimg.com/amplify_video/2135099992872529920/vid/avc1/1920x1080/IykxxndiaTY3L2-V.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135099992872529920/vid/avc1/1920x1080/IykxxndiaTY3L2-V.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135099992872529920/img/_LqYJVkFGEHoAh66.jpg>)
+
+[![Video cover 2](<https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg>)](<https://video.twimg.com/amplify_video/2135100249622691840/vid/avc1/1920x1080/vDYYP5Qy0S2ER_Po.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135100249622691840/vid/avc1/1920x1080/vDYYP5Qy0S2ER_Po.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg>)
+
+## [@markerinterface · 2026-12-21T19:54:28+00:00](<https://x.com/i/status/2135101618270126269>)
+
+<!-- radar-post {"author":{"handle":"markerinterface","id":"2125299379443802112","name":"Marker Interface"},"kind":"repost","post_id":"2135101618270126269","post_url":"https://x.com/i/status/2135101618270126269","posted_at":"2026-12-21T19:54:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"My_Geek_Verse","id":"2128460540112744448","name":"Geek Verse"},"kind":"original","links":["https://t.co/2MCVeSN8pB"],"media":[{"duration":131.166,"format":"video/mp4","height":427,"id":"2134867650237108224","thumbnail_url":"https://pbs.twimg.com/media/HaCS6w2a8AA2T61.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134867650237108224/vid/avc1/848x720/Ybd94Ef68aJPPxxe.mp4","width":752}],"post_id":"2134867770580062590","post_url":"https://x.com/i/status/2134867770580062590","posted_at":"2026-12-21T04:25:15+00:00"},"quotes":"https://x.com/i/status/2134867770580062590","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> 30 seconds in, and you forget that you're watching an audition tape
+
+**Quote** · <https://x.com/i/status/2134867770580062590>
+
+**Reposted by** @allTheYud · repost time unknown
+
+### [@My_Geek_Verse · 2026-12-21T04:25:15+00:00](<https://x.com/i/status/2134867770580062590>) · Quoted by [@markerinterface](<https://x.com/i/status/2135101618270126269>)
+
+<!-- radar-text quote_post.text -->
+> Robert Downey Jr.'s screen test for Tony Stark https://t.co/2MCVeSN8pB
+
+**Links** · <https://t.co/2MCVeSN8pB>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HaCS6w2a8AA2T61?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2134867650237108224/vid/avc1/848x720/Ybd94Ef68aJPPxxe.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134867650237108224/vid/avc1/848x720/Ybd94Ef68aJPPxxe.mp4>) · [Cover](<https://pbs.twimg.com/media/HaCS6w2a8AA2T61.jpg>)
+
 ## [@GovPritzker · 2026-12-21T20:03:36+00:00](<https://x.com/i/status/2135103915024924699>)
 
 <!-- radar-post {"author":{"handle":"GovPritzker","id":"1084817523378454529","name":"Governor JB Pritzker"},"kind":"repost","link_card":{"title":"Illinois’ nation-leading AI regulations take effect Jan. 1","url":"https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/"},"links":["https://t.co/RvZbAuBs9L","https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/"],"post_id":"2135103915024924699","post_url":"https://x.com/i/status/2135103915024924699","posted_at":"2026-12-21T20:03:36+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -324497,6 +324609,15 @@
 **Quote** · <https://x.com/i/status/2135017304492564807> · archived separately
 
 **Reposted by** @eli_lifland, @wuzhige4pixel · repost time unknown
+
+## [@HumanHarlan · 2026-12-21T20:40:00+00:00](<https://x.com/i/status/2135113077905645704>)
+
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135113077905645704","post_url":"https://x.com/i/status/2135113077905645704","posted_at":"2026-12-21T20:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> Wake up, people. AI risk is a psyop by a shadowy secret society consisting of Timothee Chalamet,  the two most-cited living scientists in the world, the large majority of surveyed AI researchers, all of the leading AI companies, the Catholic Church, RAND, the secretary-general of the United Nations, the Chancellor of Germany, the President of Finland, a bipartisan group of U.S. senators, a former chairman of the Joint Chiefs of Staff, a former chairman of the Federal Reserve, Stephen Hawking, Elon Musk, Bill Gates, Warren Buffett, Eric Schmidt, Steve Wozniak, Richard Branson, Rishi Sunak, Barack Obama, Marjorie Taylor Greene, Steve Bannon, Josh Hawley, Bernie Sanders, Henry Kissinger, Glenn Beck, Tucker Carlson, Megyn Kelly, Ezra Klein, Nate Silver, Bill Maher, Jon Stewart, Neil deGrasse Tyson, Hank Green, Yuval Noah Harari, James Cameron, Stephen Fry, Mark Ruffalo, Patton Oswalt, Joseph Gordon-Levitt, Grimes, will i am, King Charles, Prince Harry, Meghan Markle, Snoop Dogg, and Alan Turing himself
+
+**Reposted by** @allTheYud · repost time unknown
 
 ## [@wightmanr · 2026-12-21T21:17:03+00:00](<https://x.com/i/status/2135122401230983247>)
 
@@ -325046,6 +325167,25 @@
 > 文/断月河
 
 **Article links** · <https://x.com/whyyoutouzhele/status/2020437451748061479>
+
+## [@saprmarks · 2026-12-22T02:23:18+00:00](<https://x.com/i/status/2135199471374061858>)
+
+<!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135199471374061858","post_url":"https://x.com/i/status/2135199471374061858","posted_at":"2026-12-22T02:23:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135113057034510409","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+
+<!-- radar-text text -->
+> Hi Nathan, this is a good question and I'm happy to clarify!
+>
+> The intent of our filtering was to remove LLM-generated data that aims to influence AI views. For context, prior to filtering, we found some data that seems to have been generated by LLMs steered by humans to influence the views of future AIs trained on the data. Our intent is not to filter out human-written criticism of Anthropic.
+>
+> In the interest of full disclosure, our current filters are not perfectly calibrated, and as a result we sometimes filter data that we ideally wouldn't have—in this "AI propaganda" category as well as the other categories we list. For instance, even though we don't intend to filter AI safety research in general, we noticed that we accidentally filtered out the main body of the Alignment Faking paper because some AI transcripts appeared in the paper. To be clear, excerpts from the paper and discussion about the paper still appeared during training, and our recent models still know the content of the paper.
+>
+> We're working on improving the calibration of our filters, as well as revising our data filtering policy in response to empirical evidence and cases like this that we want to make sure to handle properly.
+>
+> But to say it directly: It is not our intent to filter out criticism of Anthropic generally. Additionally, I wouldn't personally guess that our current pretraining filtering is likely to cause a pro-Anthropic bias by accident, though we don't have experiments on hand right now that test this.
+
+**Reply to** · <https://x.com/i/status/2135113057034510409> · archived separately
+
+**Reposted by** @mooncat_is · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
