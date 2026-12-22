@@ -158,6 +158,7 @@
 - [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](SpecSched-A-Coordinated-Speculative-Decoding-Control-Plane-for-Multi-Agent-Workflows-on-Edge-GPUs--b7aa824645d71f55.md)
 - [SpinQuant: LLM quantization with learned rotations](SpinQuant-LLM-quantization-with-learned-rotations--0696b07e02a0029c.md)
 - [Stress Testing Deliberative Alignment for Anti-Scheming Training](Stress-Testing-Deliberative-Alignment-for-Anti-Scheming-Training--45123408ab8c251d.md)
+- [Structuring Sparsity: Block-Sparse Featurizers Capture Visual Concept Manifolds](Structuring-Sparsity-Block-Sparse-Featurizers-Capture-Visual-Concept-Manifolds--83389a576c8819b2.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Task Priors: Enhancing Model Evaluation by Considering the Entire Space of Downstream Tasks](Task-Priors-Enhancing-Model-Evaluation-by-Considering-the-Entire-Space-of-Downstream-Tasks--407b3c11c5435cb1.md)
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)

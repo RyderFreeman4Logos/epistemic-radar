@@ -62,6 +62,7 @@
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
 - [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)
 - [Value is Fragile — LessWrong](Value-is-Fragile-LessWrong--acb02402de7f2722.md)
+- [What Would You Do Without Morality? — LessWrong](What-Would-You-Do-Without-Morality-LessWrong--33dddfdc58d1972f.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
