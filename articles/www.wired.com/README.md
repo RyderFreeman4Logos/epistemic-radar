@@ -3,3 +3,4 @@
 - [Anthropic Opposes the Extreme AI Liability Bill That OpenAI Backed](Anthropic-Opposes-the-Extreme-AI-Liability-Bill-That-OpenAI-Backed--9aa2554942ad8f66.md)
 - [Inside Anthropic’s First Developer Day, Where AI Agents Took Center Stage](Inside-Anthropic-s-First-Developer-Day-Where-AI-Agents-Took-Center-Stage--0355ae49ceda54e8.md)
 - [One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’](One-of-AI-s-Fiercest-Critics-Says-All-the-Doom-Talk-Is-Meant-to-Distract-Us--61e3a7e76f360cca.md)
+- [Worry About Misuse of AI, Not Superintelligence](Worry-About-Misuse-of-AI-Not-Superintelligence--742d623ff6766c90.md)

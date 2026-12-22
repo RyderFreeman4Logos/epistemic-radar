@@ -89,6 +89,7 @@
 - [Researcher, Recursive Self-Improvement Safety](Researcher-Recursive-Self-Improvement-Safety--9c1dbc9eb88c2cab.md)
 - [Responding to the next frontier of critical cyber capabilities](Responding-to-the-next-frontier-of-critical-cyber-capabilities--605b54423210186e.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
+- [Securing our frontier model training environment](Securing-our-frontier-model-training-environment--71853833e5fa6c7e.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)

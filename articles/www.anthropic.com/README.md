@@ -51,6 +51,7 @@
 - [Introducing Claude Opus 4.5](Introducing-Claude-Opus-4-5--57f01cae307e1cb1.md)
 - [Introducing Claude Opus 4.8](Introducing-Claude-Opus-4-8--5348a7d239028e9b.md)
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](Introducing-Claude-Opus-5-6-and-Claude-Sonnet-5-6--5685e97eef09b169.md)
+- [Introducing The Anthropic Institute](Introducing-The-Anthropic-Institute--a6aa0996df7b73a9.md)
 - [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
 - [Investigating unintended model actions in our evaluations and internal use](Investigating-unintended-model-actions-in-our-evaluations-and-internal-use--e53d362bf380fa3a.md)
 - [Investing in the public benefit](Investing-in-the-public-benefit--a0595c813318ccae.md)
