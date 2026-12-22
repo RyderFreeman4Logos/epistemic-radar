@@ -109,6 +109,7 @@
 - [&#91;Bug&#93;: Antigravity account suspended for "violation of Terms of Service" on the first prompt after a fresh T3-managed install (no proxy) · Issue #4153](Bug-Antigravity-account-suspended-for-violation-of-Terms-of-Service-on-the-first-prompt-after-a-fresh-T3-managed-instal--7375a07bbe36d0ce.md)
 - [&#91;PM-37656&#93; Resolve SSH agent caller name via libproc on macOS by lnky102 · Pull Request #20680 · bitwarden/clients](PM-37656-Resolve-SSH-agent-caller-name-via-libproc-on-macOS-by-lnky102-Pull-Request-20680-bitwarden-clients--dbbcc74adde342d5.md)
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
+- [agent-skills/dumbpipe/SKILL.md at main · RyderFreeman4Logos/agent-skills](agent-skills-dumbpipe-SKILL-md-at-main-RyderFreeman4Logos-agent-skills--35a299a2eb2893e4.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)

@@ -34,6 +34,7 @@
 - [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw · Hugging Face](Mia-AiLab-NemoChonk-Flash-422B-A24B-Preview-EXL3-1-75bpw-Hugging-Face--ce3f3756a2351772.md)
 - [MicaQuant/DeepSeek-V4.1-Flash-1214-DSpark-MRE · Hugging Face](MicaQuant-DeepSeek-V4-1-Flash-1214-DSpark-MRE-Hugging-Face--4163028edb9aa80b.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)
+- [Negix/Foveated-HyperPixel-300M-Base · Hugging Face](Negix-Foveated-HyperPixel-300M-Base-Hugging-Face--a6c26c802f4a8f71.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--64035e2fd892557f.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Nemotron-Labs-Cascade-3-30B-A3B EXL3-SC for TandemLLM - a 0xBakeer Collection](Nemotron-Labs-Cascade-3-30B-A3B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--e139256264d52803.md)

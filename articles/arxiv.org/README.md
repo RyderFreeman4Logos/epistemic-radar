@@ -77,6 +77,7 @@
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [SAM 3: Segment Anything with Concepts](SAM-3-Segment-Anything-with-Concepts--9224dd6f3c1ba769.md)
 - [Scaling Discovery Requires Forgetting](Scaling-Discovery-Requires-Forgetting--b16db32e289347ac.md)
+- [Scaling Forward Gradient With Local Losses](Scaling-Forward-Gradient-With-Local-Losses--19dad128b0b5b20b.md)
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)
 - [Scaling Looped Language Models:](Scaling-Looped-Language-Models--add30c5f03a99af2.md)
 - [Scaling Looped Language Models: Regularization and Efficiency in Depth](Scaling-Looped-Language-Models-Regularization-and-Efficiency-in-Depth--340544e65d6204be.md)

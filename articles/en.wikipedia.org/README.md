@@ -7,6 +7,7 @@
 - [C-4 (explosive) - Wikipedia](C-4-explosive-Wikipedia--3f65b4cba9948d5a.md)
 - [Clean-room design - Wikipedia](Clean-room-design-Wikipedia--65012172ee57251e.md)
 - [Emergence - Wikipedia](Emergence-Wikipedia--3096cf7722f1af2d.md)
+- [Full-employment theorem - Wikipedia](Full-employment-theorem-Wikipedia--5d7a2000ebe7de16.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)
 - [Leeroy Jenkins - Wikipedia](Leeroy-Jenkins-Wikipedia--89521682aea21d58.md)
