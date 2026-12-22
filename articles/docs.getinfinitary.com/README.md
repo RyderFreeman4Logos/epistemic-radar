@@ -1,5 +1,7 @@
 # docs.getinfinitary.com
 
 - [What's new in 0.8.14](What-s-new-in-0-8-14--b671347b29bd077e.md)
+- [What's new in 0.8.15](What-s-new-in-0-8-15--f7f21c5bf9b86e65.md)
+- [What's new in 0.8.16](What-s-new-in-0-8-16--09e11f9fcd66b371.md)
 - [What's new in 0.8.19](What-s-new-in-0-8-19--d102edc2f08fd0a7.md)
 - [What's new in 0.8.20](What-s-new-in-0-8-20--82a8899fdef3450e.md)

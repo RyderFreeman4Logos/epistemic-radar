@@ -20,3 +20,4 @@
 - [Prompting | OpenAI API](Prompting-OpenAI-API--be8e6f5f7cfac3c1.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--5c4b950aaeff3364.md)
 - [Using GPT-6.3 | OpenAI API](Using-GPT-6-3-OpenAI-API--c787b99519f3a819.md)
+- [Vesper House | OpenAI Showcase](Vesper-House-OpenAI-Showcase--ff55224f731ec4ec.md)
