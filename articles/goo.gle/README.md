@@ -1,4 +1,5 @@
 # goo.gle
 
 - [Google at NeurIPS 2026 - Atlanta](Google-at-NeurIPS-2026-Atlanta--5001525e68e252ef.md)
+- [How Policybazaar cut auditing overhead by 92% and accelerated screen delivery by &gt;90% using Chrome DevTools for agents and Modern Web Guidance | Blog](How-Policybazaar-cut-auditing-overhead-by-92-and-accelerated-screen-delivery-by-90-using-Chrome-DevTools-for-agents-and--eab43545e85ddb0d.md)
 - [New Gemini agent integrated in Google Workspace apps | Google Workspace Blog](New-Gemini-agent-integrated-in-Google-Workspace-apps-Google-Workspace-Blog--3581ddca099f42de.md)

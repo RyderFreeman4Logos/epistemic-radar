@@ -38,6 +38,7 @@
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
 - [JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](JIT-Agent-Scaling-Harness-Intelligence-via-Just-in-Time-Harness-Evolution--a7512088b4188821.md)
+- [Joint Embedding Predictive Architectures Focus on Slow Features](Joint-Embedding-Predictive-Architectures-Focus-on-Slow-Features--cc9223be9d12b96a.md)
 - [Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees](Judge-Retrieve-or-Abstain-Uncertainty-Guarded-LLM-Judging-with-Provable-Risk-Guarantees--2b95429ff48d1ca6.md)
 - [Language Modelling with Pixels](Language-Modelling-with-Pixels--fff8c3bffc3f7915.md)
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)

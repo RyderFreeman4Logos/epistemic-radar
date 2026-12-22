@@ -19,6 +19,7 @@
 - [Get started locally - Docs by LangChain](Get-started-locally-Docs-by-LangChain--c8212f2988e101af.md)
 - [Managed Agents - Docs by LangChain](Managed-Agents-Docs-by-LangChain--4f5d10bc520b97bc.md)
 - [Managed Agents patterns - Docs by LangChain](Managed-Agents-patterns-Docs-by-LangChain--6891ea32129ca326.md)
+- [Memory - Docs by LangChain](Memory-Docs-by-LangChain--75ec94809c0bad4b.md)
 - [Middleware overview - Docs by LangChain](Middleware-overview-Docs-by-LangChain--455ce88813db71d0.md)
 - [Query traces using the SDK - Docs by LangChain](Query-traces-using-the-SDK-Docs-by-LangChain--eb759291396681e7.md)
 - [Run a per-user heartbeat - Docs by LangChain](Run-a-per-user-heartbeat-Docs-by-LangChain--5fde6317548ba18b.md)
