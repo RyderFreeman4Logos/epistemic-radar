@@ -324737,6 +324737,29 @@
 
 **Links** · <https://t.co/Mm7Ppdi8oL> · <https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share>
 
+## [@jareddk · 2026-12-22T00:05:04+00:00](<https://x.com/i/status/2135164682017361987>)
+
+<!-- radar-post {"author":{"handle":"jareddk","id":"18786500","name":"Jared Kaplan"},"kind":"repost","post_id":"2135164682017361987","post_url":"https://x.com/i/status/2135164682017361987","posted_at":"2026-12-22T00:05:04+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135163825662177436","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> How AI research gets done is changing quickly. If you looked inside Anthropic today, you’d see that in about half of all the AI R&amp;D we do, AI agents drive the work while a person directs and supervises. A year ago that figure was essentially nil.&#32;
+>
+> I’m happy for AI to help with research so long as it’s not improving faster than people can understand, control, and keep safe. But we’ve found that safety and security work is less automated than capabilities work partly because it’s a lot fuzzier, so it needs time to keep up.
+>
+> To me that means making sure there’s time to study and safeguard each new model before it helps build the next one, and avoiding big jumps in capability from one model to the next. We also want humans making the decisions about how AI develops rather than rubber-stamping an agent.
+>
+> Last month @DarioAmodei said that we’d run an experiment, waiting 14 days before we used new frontier models for capabilities research (other models were still allowed).
+>
+> There are lots of details to iron out, but it largely worked, and we think it contributed to slowing the pace of development.
+>
+> Our blog shares how we did it. We found that a clear policy, a small team that was directly accountable for the pause, and the use of AI agents to help check compliance meant the exercise worked well.
+>
+> We’ve shown that a lab can actually do this. That makes me cautiously optimistic that other labs could follow suit in their own pacing commitments, and that laws requiring these kinds of waits could be feasible.
+
+**Quote** · <https://x.com/i/status/2135163825662177436> · archived separately
+
+**Reposted by** @EvanHub · repost time unknown
+
 ## [@VenelinVidenov · 2026-12-22T00:22:10+00:00](<https://x.com/i/status/2135168987730506029>)
 
 <!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2135168987730506029","post_url":"https://x.com/i/status/2135168987730506029","posted_at":"2026-12-22T00:22:10+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135167709243691090","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -324825,6 +324848,36 @@
 [![Photo 4](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa?format=jpg&amp;name=orig>)
+
+## [@cuellar_mfc · 2026-12-22T01:09:05+00:00](<https://x.com/i/status/2135180794633261181>)
+
+<!-- radar-post {"author":{"handle":"cuellar_mfc","id":"1672130272526237696","name":"Tino Cuéllar"},"kind":"repost","links":["https://t.co/Aimn7wiYXB","https://x.com/DiscussingFilm/status/2134636097045250053"],"post_id":"2135180794633261181","post_url":"https://x.com/i/status/2135180794633261181","posted_at":"2026-12-22T01:09:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DiscussingFilm","id":"780460754910732288","name":"DiscussingFilm"},"kind":"original","links":["https://t.co/qYk26msk96"],"media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2134530634316230656","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4","width":1280}],"post_id":"2134636097045250053","post_url":"https://x.com/i/status/2134636097045250053","posted_at":"2026-12-20T13:04:39+00:00"},"quotes":"https://x.com/i/status/2134636097045250053","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> f you'd asked me a year ago, I’m not sure I would have guessed that I would see this before Christmas 2026! The good news is that lawmakers in Massachusetts, California, and other states are actively considering legislation and trying to work through the details to get this right. Many different perspectives to be taken into account here, but looking forward to seeing a wider conversation next year.
+>
+> https://t.co/Aimn7wiYXB
+
+**Quote** · <https://x.com/i/status/2134636097045250053>
+
+**Reposted by** @EvanHub · repost time unknown
+
+**Links** · <https://t.co/Aimn7wiYXB> · <https://x.com/DiscussingFilm/status/2134636097045250053>
+
+### [@DiscussingFilm · 2026-12-20T13:04:39+00:00](<https://x.com/i/status/2134636097045250053>) · Quoted by [@cuellar_mfc](<https://x.com/i/status/2135180794633261181>)
+
+<!-- radar-text quote_post.text -->
+> Timothée Chalamet goes off-script on SNL, calling for guardrails on AI:
+>
+> “Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying. Because we don’t all wanna die. So please put something in” https://t.co/qYk26msk96
+
+**Links** · <https://t.co/qYk26msk96>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
 
 ## [@Kenntnis22 · 2026-12-22T01:16:08+00:00](<https://x.com/i/status/2135182569318621424>)
 
