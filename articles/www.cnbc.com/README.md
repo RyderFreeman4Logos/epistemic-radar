@@ -6,5 +6,6 @@
 - [Nvidia CEO Jensen Huang declines Senate testimony on AI, China and exports](Nvidia-CEO-Jensen-Huang-declines-Senate-testimony-on-AI-China-and-exports--e61faaf731e334cd.md)
 - [Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer](Nvidia-delays-10-Q-report-investigates-ex-sales-chief-for-relationship-with-customer--ae02abaed30a414e.md)
 - [OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding](OpenAI-shuts-down-experimental-model-after-agents-create-an-AI-daughter-organize-a-wedding--4458afc20c369833.md)
+- [Sam Altman tells OpenAI staffers that military's 'operational decisions' are up to the government](Sam-Altman-tells-OpenAI-staffers-that-military-s-operational-decisions-are-up-to-the-government--ab19dc9eabadb37c.md)
 - [U.S. economy shrank 0.3% in the first quarter as Trump policy uncertainty weighed on businesses](U-S-economy-shrank-0-3-in-the-first-quarter-as-Trump-policy-uncertainty-weighed-on-businesses--868f3ca802e705d0.md)
 - [Warren Buffett, the billionaire sage of investing, dies at age 96](Warren-Buffett-the-billionaire-sage-of-investing-dies-at-age-96--c6aa02070f646969.md)

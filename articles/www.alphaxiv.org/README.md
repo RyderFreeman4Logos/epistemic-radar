@@ -7,3 +7,4 @@
 - [Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](Synthetic-Pre-pretraining-Survives-Scale-but-Not-as-a-Grammatical-Prior--e6817d6c7ae0e111.md)
 - [VP ≠ VNP Over Every Field](VP-VNP-Over-Every-Field--6570149fd5fed7c3.md)
 - [Weight-Space Reading](Weight-Space-Reading--c3ea3f478ae91e01.md)
+- [abc and Vojta conjectures: announced results and Lean statements](abc-and-Vojta-conjectures-announced-results-and-Lean-statements--8b25cad9bab684d1.md)
