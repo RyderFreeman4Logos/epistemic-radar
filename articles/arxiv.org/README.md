@@ -83,6 +83,7 @@
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)
 - [Scaling Looped Language Models:](Scaling-Looped-Language-Models--add30c5f03a99af2.md)
 - [Scaling Looped Language Models: Regularization and Efficiency in Depth](Scaling-Looped-Language-Models-Regularization-and-Efficiency-in-Depth--340544e65d6204be.md)
+- [Scaling Vision Transformers to 22 Billion Parameters](Scaling-Vision-Transformers-to-22-Billion-Parameters--4c6bf300e6d45ea9.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)

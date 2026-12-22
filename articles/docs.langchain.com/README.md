@@ -8,6 +8,7 @@
 - [Add schedules to Managed Agents - Docs by LangChain](Add-schedules-to-Managed-Agents-Docs-by-LangChain--8c317e4c287d6dab.md)
 - [Add schedules to Managed Agents - Docs by LangChain](Add-schedules-to-Managed-Agents-Docs-by-LangChain--3b4dcf356e04a032.md)
 - [Add skills to Managed Agents - Docs by LangChain](Add-skills-to-Managed-Agents-Docs-by-LangChain--6ad0cd37e70d2912.md)
+- [Async subagents - Docs by LangChain](Async-subagents-Docs-by-LangChain--6674cbf2ebf48690.md)
 - [Build a Slack watch agent - Docs by LangChain](Build-a-Slack-watch-agent-Docs-by-LangChain--849dbbf02fea58e6.md)
 - [Build adoptable playbooks - Docs by LangChain](Build-adoptable-playbooks-Docs-by-LangChain--107c091f8f631815.md)
 - [Connect a Managed Agent to Slack - Docs by LangChain](Connect-a-Managed-Agent-to-Slack-Docs-by-LangChain--642e97306c8f4e68.md)

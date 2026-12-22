@@ -15,6 +15,7 @@
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)
 - [The UFLPA’s Tricky New Priority: A Chemical That Seeps into Laptops and Apparel and Disappears](The-UFLPA-s-Tricky-New-Priority-A-Chemical-That-Seeps-into-Laptops-and-Apparel-and-Disappears--7eff5aa9395982bb.md)
 - [To counter China’s coercion of Taiwan, we must track it better | The Strategist](To-counter-China-s-coercion-of-Taiwan-we-must-track-it-better-The-Strategist--49fa718eec130426.md)
+- [Why AI is our ultimate test and greatest invitation](Why-AI-is-our-ultimate-test-and-greatest-invitation--1b8e84cfe3bb0a58.md)
 - [“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us](This-Is-A-Five-Alarm-Fire-What-Recursive-Self-Improvement-Means-for-All-of-Us--5000d07a00c2fbb7.md)
 - [“This Is A Five-Alarm Fire”: What Recursive Self-Improvement Means for All of Us](This-Is-A-Five-Alarm-Fire-What-Recursive-Self-Improvement-Means-for-All-of-Us--c1b063e00fc85190.md)
 - [デモの流れ](デモの流れ--b43c748565a28d1a.md)
