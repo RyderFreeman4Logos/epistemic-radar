@@ -53,6 +53,7 @@
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--00e951ea4fe21530.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--b6605600b2585d24.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--33fc1df13ea371f3.md)
+- [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--8a6e98d36e6e9cb9.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--613cb17fcfb46258.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--104f79c080ee707c.md)
