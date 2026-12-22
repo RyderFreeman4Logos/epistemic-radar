@@ -128,6 +128,7 @@
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
 - [GitHub - openai/jillclimb: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.](GitHub-openai-jillclimb-Experimental-JavaScript-engine-written-in-100-safe-Rust-without-external-dependencies-Supports-v--ab8d6194e37a71de.md)
 - [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
+- [GitHub - openai/openai-agents-js: A lightweight, powerful framework for multi-agent workflows and voice agents](GitHub-openai-openai-agents-js-A-lightweight-powerful-framework-for-multi-agent-workflows-and-voice-agents--66f58f93b5332a65.md)
 - [GitHub - openartifactsai/open-artifacts-orca: Open Artifacts plugin for Orca](GitHub-openartifactsai-open-artifacts-orca-Open-Artifacts-plugin-for-Orca--5dc60d9e8f3c0182.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--a3f3964dc45d2740.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f09487d1ebbc4be2.md)

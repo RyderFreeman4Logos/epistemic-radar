@@ -25,6 +25,7 @@
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
 - [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](Anatomy-of-a-Frontier-Lab-Agent-Intrusion-A-Technical-Timeline-of-the-July-2026-Incident--8088c1dfd69d5216.md)
 - [AngelSlim/DS-V4.1-Flash-DFly2-B6 · Hugging Face](AngelSlim-DS-V4-1-Flash-DFly2-B6-Hugging-Face--d8f5149ef4fc8eec.md)
+- [AngelSlim/Hy4-GGUF · Hugging Face](AngelSlim-Hy4-GGUF-Hugging-Face--14ca8726e08a533a.md)
 - [AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF · Hugging Face](AtomicChat-Muse-Glimmer-1-5-30B-Uncensored-GGUF-Hugging-Face--09fca61342bb1057.md)
 - [Blackfrost-AI/Inkling-2-Mini-Derisked · Hugging Face](Blackfrost-AI-Inkling-2-Mini-Derisked-Hugging-Face--6fe3b9fbb348a7b0.md)
 - [Blackfrost-Research/Inkling-2-Small-Derisked · Hugging Face](Blackfrost-Research-Inkling-2-Small-Derisked-Hugging-Face--a0b98cc194102ce1.md)
