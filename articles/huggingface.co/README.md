@@ -84,6 +84,7 @@
 - [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
 - [PollardWeights/GLM-5.3-Pollard · Hugging Face](PollardWeights-GLM-5-3-Pollard-Hugging-Face--d9459ef0d0fc9ad7.md)
 - [Qwen 3.8 — AEON Ultimate Uncensored - a AEON-7 Collection](Qwen-3-8-AEON-Ultimate-Uncensored-a-AEON-7-Collection--cfe5cbce09aa94e6.md)
+- [Qwen/Qwen-Image-Layered · Hugging Face](Qwen-Qwen-Image-Layered-Hugging-Face--a9526284bdb5edae.md)
 - [Qwen/Qwen3-TTS-12Hz-1.7B-Base · Hugging Face](Qwen-Qwen3-TTS-12Hz-1-7B-Base-Hugging-Face--3c5a5170fdaf0e39.md)
 - [Qwen/Qwen3.8-27B · Hugging Face](Qwen-Qwen3-8-27B-Hugging-Face--ca26bca182f697df.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--5aec59717dc7a8fc.md)

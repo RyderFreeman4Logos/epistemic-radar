@@ -1,5 +1,6 @@
 # x.ai
 
+- [Cadence (by SMF Works) by Michael](Cadence-by-SMF-Works-by-Michael--9b48975ec63114ca.md)
 - [Captain Careful: Beginner's Chief of Staff by Mark](Captain-Careful-Beginner-s-Chief-of-Staff-by-Mark--25cff1b517d9ae36.md)
 - [Commander's Intent by Shagghie](Commander-s-Intent-by-Shagghie--1e0a30b7f713687a.md)
 - [Firstmate by Kun](Firstmate-by-Kun--da97d08ddc19fd28.md)

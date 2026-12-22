@@ -176,6 +176,7 @@
 - [GitHub - wquguru/cine-director: 顶级视频创意工作者的SKILL（蒸馏版）](GitHub-wquguru-cine-director-顶级视频创意工作者的SKILL-蒸馏版--02e178e01f470994.md)
 - [GitHub - wquguru/one-exit: Templates to pin Claude and Google Pay to one static residential proxy on Clash Party, Shadowrocket, and FlClash.](GitHub-wquguru-one-exit-Templates-to-pin-Claude-and-Google-Pay-to-one-static-residential-proxy-on-Clash-Party-Shadowrock--2e87b91ba347e1c9.md)
 - [GitHub - xirtus/soma](GitHub-xirtus-soma--fa3441e722272e20.md)
+- [GitHub - yahorbarkouski/screencap: A lightweight, macOS-native activity memory for you and your agents](GitHub-yahorbarkouski-screencap-A-lightweight-macOS-native-activity-memory-for-you-and-your-agents--9986e729d7582529.md)
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
