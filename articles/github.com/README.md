@@ -66,6 +66,7 @@
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)
 - [GitHub - ZackO2o/NemoChonk-Nano-95B-DGXSpark: Hyper-Blackwell v8 (33 patches + CUDA 13.5) for NemoChonk-Nano-95B-A7B on single NVIDIA DGX Spark GB10:](GitHub-ZackO2o-NemoChonk-Nano-95B-DGXSpark-Hyper-Blackwell-v8-33-patches-CUDA-13-5-for-NemoChonk-Nano-95B-A7B-on-single--949c0181f78beb60.md)
 - [GitHub - activepieces/activepieces: AI Agents &amp; MCPs &amp; AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs](GitHub-activepieces-activepieces-AI-Agents-MCPs-AI-Workflow-Automation-400-MCP-servers-for-AI-agents-AI-Automation-AI-Ag--5471379ee4ff0490.md)
+- [GitHub - anomalyco/darkline: Darkline: a free, native PDF reader and editor](GitHub-anomalyco-darkline-Darkline-a-free-native-PDF-reader-and-editor--5c6ae3485dde4adf.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)

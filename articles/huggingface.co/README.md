@@ -114,6 +114,7 @@
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--5f104e6eb06f3623.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--9ae6986f41ce07a5.md)
 - [TensorFold/Qwen4-35B-A3B-TFQ-4.60 · Hugging Face](TensorFold-Qwen4-35B-A3B-TFQ-4-60-Hugging-Face--c2d1cc50257a17cb.md)
+- [Three-bit MLP vector quantization on the Apple Neural Engine](Three-bit-MLP-vector-quantization-on-the-Apple-Neural-Engine--2b819dd96a2a73f6.md)
 - [WarmBloodAban/Minimax-h3_Singularity · Hugging Face](WarmBloodAban-Minimax-h3-Singularity-Hugging-Face--8a4aa676e0f80f35.md)
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](Welcome-Qwen-4-Cutting-edge-intelligence-on-device--5eca8860eaebf67e.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)

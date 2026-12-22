@@ -181,6 +181,7 @@
 - [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](SpecInfer-Accelerating-Generative-Large-Language-Model-Serving-with-Tree-based-Speculative-Inference-and-Verification--231ec73056258bca.md)
 - [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](SpecSched-A-Coordinated-Speculative-Decoding-Control-Plane-for-Multi-Agent-Workflows-on-Edge-GPUs--b7aa824645d71f55.md)
 - [SpinQuant: LLM quantization with learned rotations](SpinQuant-LLM-quantization-with-learned-rotations--0696b07e02a0029c.md)
+- [Steered LLM Activations are Non-Surjective](Steered-LLM-Activations-are-Non-Surjective--e7d77daeba4ac510.md)
 - [Stress Testing Deliberative Alignment for Anti-Scheming Training](Stress-Testing-Deliberative-Alignment-for-Anti-Scheming-Training--45123408ab8c251d.md)
 - [Structuring Sparsity: Block-Sparse Featurizers Capture Visual Concept Manifolds](Structuring-Sparsity-Block-Sparse-Featurizers-Capture-Visual-Concept-Manifolds--83389a576c8819b2.md)
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)

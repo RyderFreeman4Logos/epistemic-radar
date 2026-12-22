@@ -85,6 +85,7 @@
 - [Thou Art Godshatter — LessWrong](Thou-Art-Godshatter-LessWrong--5413605b24dd9f03.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
+- [Transhumanism as Simplified Humanism — LessWrong](Transhumanism-as-Simplified-Humanism-LessWrong--6b4628dc8aeea830.md)
 - [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)
 - [Value is Fragile — LessWrong](Value-is-Fragile-LessWrong--acb02402de7f2722.md)
 - [What I Think, If Not Why — LessWrong](What-I-Think-If-Not-Why-LessWrong--ae9b7638a18c3d79.md)
