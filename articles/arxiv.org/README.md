@@ -37,6 +37,7 @@
 - [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](DeepSeekMoE-Towards-Ultimate-Expert-Specialization-in-Mixture-of-Experts-Language-Models--95e470b4a9b19160.md)
 - [Defining and Characterizing Reward Hacking](Defining-and-Characterizing-Reward-Hacking--ebb3fd7c23aa1f49.md)
 - [Depth Memory](Depth-Memory--8a1641fb3e1ab57f.md)
+- [Detecting Hidden ML Training With Zero-Overhead Telemetry](Detecting-Hidden-ML-Training-With-Zero-Overhead-Telemetry--438f4d2a686a023a.md)
 - [Distributional AGI Safety](Distributional-AGI-Safety--b25479777072fb1f.md)
 - [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](Dive-into-Claude-Code-The-Design-Space-of-Today-s-and-Future-AI-Agent-Systems--812546635294aabb.md)
 - [Do Sparse Autoencoders Capture Concept Manifolds?](Do-Sparse-Autoencoders-Capture-Concept-Manifolds--4d8b178db62e53da.md)

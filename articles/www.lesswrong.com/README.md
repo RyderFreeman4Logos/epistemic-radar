@@ -15,6 +15,7 @@
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
 - [Fake Morality — LessWrong](Fake-Morality-LessWrong--61ab2e4e85fe3a0a.md)
+- [Fake Optimization Criteria — LessWrong](Fake-Optimization-Criteria-LessWrong--0af77d78863a297c.md)
 - [Fake Utility Functions — LessWrong](Fake-Utility-Functions-LessWrong--677c1223aaa48489.md)
 - [Fighting a Rearguard Action Against the Truth — LessWrong](Fighting-a-Rearguard-Action-Against-the-Truth-LessWrong--121f31e079e72731.md)
 - [Ghosts in the Machine — LessWrong](Ghosts-in-the-Machine-LessWrong--1e1787824a6a7343.md)
