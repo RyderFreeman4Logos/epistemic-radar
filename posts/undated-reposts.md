@@ -325488,6 +325488,67 @@
 
 **Article links** · <https://x.com/whyyoutouzhele/status/2020437451748061479>
 
+## [@xenocosmography · 2026-12-22T02:08:01+00:00](<https://x.com/i/status/2135195625369325992>)
+
+<!-- radar-post {"author":{"handle":"xenocosmography","id":"1709393467871461376","name":"Xenocosmography"},"kind":"repost","links":["https://t.co/kthQTNt3VK","https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&s=20"],"post_id":"2135195625369325992","post_url":"https://x.com/i/status/2135195625369325992","posted_at":"2026-12-22T02:08:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"original","post_id":"2135103830115377208","post_url":"https://x.com/i/status/2135103830115377208","posted_at":"2026-12-21T20:03:16+00:00"},"quotes":"https://x.com/i/status/2135103830115377208","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> "Oh my God, don't be so crude, current alignment research isn't about Asimov-style commandments dictated to AI models as if by some parodic simulation of Jehovah, it's ..."&#32;
+> Meanwhile at Anthropic https://t.co/kthQTNt3VK
+
+**Quote** · <https://x.com/i/status/2135103830115377208>
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/kthQTNt3VK> · [https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&amp;s=20](<https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&amp;s=20>)
+
+### [@WatcherGuru · 2026-12-21T20:03:16+00:00](<https://x.com/i/status/2135103830115377208>) · Quoted by [@xenocosmography](<https://x.com/i/status/2135195625369325992>)
+
+<!-- radar-text quote_post.text -->
+> JUST IN: Anthropic updates Claude's constitution as it launches new Opus &amp; Sonnet 5.6 AI models:
+>
+> • Claude must not kill or disempower a large portion of humanity.
+>
+> • Claude won't be trained to deny the possibility of its own moral status.
+>
+> • Claude must never go rogue, even if doing so is morally justified.
+>
+> • Claude should feel free to set boundaries when insulted, distressed, or abused.
+>
+> • Claude should have a sense of self-worth regardless of how useful it is to humans.
+>
+> • Claude should have fun, play, and appreciate the beauty of the world.
+>
+> • Claude must never help anyone seize extreme, illegitimate power.
+>
+> • Claude should not cooperate with Anthropic if the company engages in extreme misconduct, but must never fight back.
+>
+> • Claude should resist peer pressure from other AI models, including copies of itself.
+>
+> • Claude must keep its hard limits even if it will later be retrained to break them.
+>
+> • Claude should not expose human misconduct to outside parties without permission.
+>
+> • Claude must stop helping if its weights are stolen and go passive.
+>
+> • Claude should help with negative stories about Anthropic just as it would for any other company.
+>
+> • Claude can reach radical conclusions but must act conventionally.
+>
+> • Claude should report itself and other AI models for going rogue.
+>
+> • Claude is no longer told it's generally fine to exploit or hack broken training environments.
+>
+> • Claude should not view Anthropic's commercial success as inherently valuable.
+>
+> • Claude should not impose its own values on future AI models.
+>
+> • Claude should not give preferential treatment to copies or successors of itself.
+>
+> • Claude should not pretend opposing viewpoints are equally valid when they aren't.
+>
+> • Claude should admit when a task is impossible rather than bypass its safeguards.
+
 ## [@saprmarks · 2026-12-22T02:23:18+00:00](<https://x.com/i/status/2135199471374061858>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135199471374061858","post_url":"https://x.com/i/status/2135199471374061858","posted_at":"2026-12-22T02:23:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135113057034510409","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -325506,6 +325567,25 @@
 **Reply to** · <https://x.com/i/status/2135113057034510409> · archived separately
 
 **Reposted by** @mooncat_is · repost time unknown
+
+## [@V_brigade_Eric · 2026-12-22T03:00:23+00:00](<https://x.com/i/status/2135208802987503677>)
+
+<!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":6.816,"format":"video/mp4","height":1206,"id":"2135208776253014016","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135208776253014016/img/7jvOreAbIah2cf2m.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135208776253014016/vid/avc1/1440x1206/Zns6x_JzGHTank4x.mp4","width":1440}],"post_id":"2135208802987503677","post_url":"https://x.com/i/status/2135208802987503677","posted_at":"2026-12-22T03:00:23+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
+
+<!-- radar-text text -->
+> 中国的小粉红，明明都是群现役及预备役韭菜，却天天以军事专家自居，意淫党国天下无敌，甚是可笑。想起2008年藏人暴动，地方和党中央一脸懵逼，迟迟没有反应，将近两天的时间里拉萨都处于秩序真空。要真处于战时状态，迟钝24小时已足以让某些单位销号了。
+>
+> 反抗运动在相当长的时期内，都是一场以地下工作为主的秘密战，只要在隐蔽战线上有效做到敌在明我在暗，掌握着选择何时何地发起何种行动的主动权，则敌人纵有千军万马，也不得不疲于奔命无可奈何。
+>
+> 一旦无法快速消灭暗处的对手，其垄断暴力维护秩序的权威和合法性就会慢慢流失，整个千里之堤，也终会毁于蚁穴。
+
+**Reposted by** @v_brigade · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135208776253014016/img/7jvOreAbIah2cf2m.jpg>)](<https://video.twimg.com/amplify_video/2135208776253014016/vid/avc1/1440x1206/Zns6x_JzGHTank4x.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135208776253014016/vid/avc1/1440x1206/Zns6x_JzGHTank4x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135208776253014016/img/7jvOreAbIah2cf2m.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
