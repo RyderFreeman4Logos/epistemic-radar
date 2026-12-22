@@ -82,6 +82,7 @@
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--5aec59717dc7a8fc.md)
 - [Qwen/Qwen4-35B-A3B · Hugging Face](Qwen-Qwen4-35B-A3B-Hugging-Face--479aad624a0c9377.md)
 - [Qwen4 - a Qwen Collection](Qwen4-a-Qwen-Collection--9b463ccbad75d48d.md)
+- [Qwen4-35B-A3B-BE.basalt · BlackwellBoy/Qwen4-35B-A3B-BE at main](Qwen4-35B-A3B-BE-basalt-BlackwellBoy-Qwen4-35B-A3B-BE-at-main--8b92830a15011958.md)
 - [Recurloop - a zgcagi Collection](Recurloop-a-zgcagi-Collection--c3bb7669322cbb96.md)
 - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF · Hugging Face](SC117-Qwen4-35B-A3B-abliterated-UD-GGUF-Hugging-Face--90f2a1d82c4456b0.md)
 - [ScarletKc/ScarletKc-3.0-Flash-GGUF · Hugging Face](ScarletKc-ScarletKc-3-0-Flash-GGUF-Hugging-Face--1a48ca52276e8f4d.md)
