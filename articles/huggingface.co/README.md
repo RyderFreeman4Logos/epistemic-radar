@@ -23,6 +23,7 @@
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--08a2f7ca52ff1dde.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--1e97ac7ee8e9f30d.md)
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face](ISTA-DASLab-Qwen4-35B-A3B-GSQ-RCO-GGUF-Hugging-Face--1a0b3b89eb0d40e0.md)
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-Hugging-Face--225c6864258067ac.md)
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-GGUF-Hugging-Face--537e9f17bc2e8946.md)
 - [Jiunsong/SuperQwen4-35B-GGUF · Hugging Face](Jiunsong-SuperQwen4-35B-GGUF-Hugging-Face--0c3613e5f6ee2b8f.md)

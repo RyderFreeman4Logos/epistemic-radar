@@ -5,6 +5,7 @@
 - [AlphaFold - Wikipedia](AlphaFold-Wikipedia--099acf8204ef3529.md)
 - [Bootleggers and Baptists - Wikipedia](Bootleggers-and-Baptists-Wikipedia--94b8030e2afe1848.md)
 - [C-4 (explosive) - Wikipedia](C-4-explosive-Wikipedia--3f65b4cba9948d5a.md)
+- [Clean-room design - Wikipedia](Clean-room-design-Wikipedia--65012172ee57251e.md)
 - [Emergence - Wikipedia](Emergence-Wikipedia--3096cf7722f1af2d.md)
 - [Illegal number - Wikipedia](Illegal-number-Wikipedia--6e5f07da02c0cf1a.md)
 - [Kelly criterion - Wikipedia](Kelly-criterion-Wikipedia--ed326e6dee108dc3.md)

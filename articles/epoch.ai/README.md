@@ -6,4 +6,5 @@
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--6da68e164d53b298.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--9a43f026840a54ca.md)
 - [Most AI value will come from broad automation, not from R&amp;D](Most-AI-value-will-come-from-broad-automation-not-from-R-D--31d0304bd115b9f2.md)
+- [Most of OpenAI’s 2024 compute went to experiments](Most-of-OpenAI-s-2024-compute-went-to-experiments--e5457746f2524afb.md)
 - [The plunging price of thought](The-plunging-price-of-thought--8f302a505a0a7677.md)
