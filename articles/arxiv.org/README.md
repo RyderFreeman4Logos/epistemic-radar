@@ -75,6 +75,7 @@
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)
 - [LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics](LeJEPA-Provable-and-Scalable-Self-Supervised-Learning-Without-the-Heuristics--d0dedf1cb660b950.md)
+- [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](LeWorldModel-Stable-End-to-End-Joint-Embedding-Predictive-Architecture-from-Pixels--f1903545f9edce20.md)
 - [Learning to Discover Interesting Mathematics](Learning-to-Discover-Interesting-Mathematics--00e3d6290b277c25.md)
 - [Learning to Reason in Real-Time](Learning-to-Reason-in-Real-Time--8dbc15f55f707ce7.md)
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)

@@ -46,6 +46,7 @@
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
+- [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)
 - [Value is Fragile — LessWrong](Value-is-Fragile-LessWrong--acb02402de7f2722.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
