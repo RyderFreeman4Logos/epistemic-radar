@@ -9,5 +9,6 @@
 - [Barriers to Next-Gen Geothermal](Barriers-to-Next-Gen-Geothermal--81f59256868dcdaf.md)
 - [Breaking the NEPA Litigation Doom Loop](Breaking-the-NEPA-Litigation-Doom-Loop--bead41226234a8cd.md)
 - [Former Economic and National Security Officials’ Endorsement of BAAJA](Former-Economic-and-National-Security-Officials-Endorsement-of-BAAJA--221734f73fc1f67b.md)
+- [How the Permitting Deal Works](How-the-Permitting-Deal-Works--e20c7aec20ccab55.md)
 - [How to Secure the DNA Supply Chain](How-to-Secure-the-DNA-Supply-Chain--4b5e19ca395e5886.md)
 - [How to Stop Environmental Review Harming the Environment | IFP](How-to-Stop-Environmental-Review-Harming-the-Environment-IFP--9722740bd33e5de6.md)

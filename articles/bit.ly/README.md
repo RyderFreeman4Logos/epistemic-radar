@@ -2,6 +2,7 @@
 
 - [Agent Harness Engineering: Build an agent by wrapping an LLM with a harness](Agent-Harness-Engineering-Build-an-agent-by-wrapping-an-LLM-with-a-harness--182370059cfc7f29.md)
 - [Ask Us Anything 2026](Ask-Us-Anything-2026--55ae229c6ff1770b.md)
+- [Battling a dictatorship, building a democracy](Battling-a-dictatorship-building-a-democracy--538fff1093c3516d.md)
 - [Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group](Passport-data-of-1-7m-passengers-exposed-in-cyberattack-on-Changi-Airport-Group--4212604c0304db77.md)
 - [Tenstorrent Tech Talk #2 (2025/07/16 17:30〜)](Tenstorrent-Tech-Talk-2-2025-07-16-17-30--5885ff8b3d86231d.md)
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)

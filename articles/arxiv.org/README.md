@@ -61,6 +61,7 @@
 - [Preprint. Under review.](Preprint-Under-review--2e1be351e995d16a.md)
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
+- [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)
 - [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](ReelCodeBench-Can-Frontier-LLMs-Edit-What-They-Rebuild--8e45880ae0cf7c4b.md)
 - [Risks from Learned Optimization in Advanced Machine Learning Systems](Risks-from-Learned-Optimization-in-Advanced-Machine-Learning-Systems--c4858d4ef280d8e6.md)
 - [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
