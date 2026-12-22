@@ -323572,6 +323572,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HaE8XIubcAA3TZ8?format=jpg&amp;name=orig>)
 
+## [@carlquintanilla · 2026-12-21T16:51:55+00:00](<https://x.com/i/status/2135055678901469388>)
+
+<!-- radar-post {"author":{"handle":"carlquintanilla","id":"114782468","name":"Carl Quintanilla"},"kind":"repost","links":["https://t.co/7hB8hHrndv","https://t.co/uPWTc8R7MA","https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/"],"media":[{"height":654,"id":"2135055674715320320","type":"photo","url":"https://pbs.twimg.com/media/HaE90vsWsAA7cR_.jpg","width":818}],"post_id":"2135055678901469388","post_url":"https://x.com/i/status/2135055678901469388","posted_at":"2026-12-21T16:51:55+00:00","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> Yeesh, @NeelNanda5.
+>
+> @washingtonpost
+> https://t.co/7hB8hHrndv https://t.co/uPWTc8R7MA
+
+**Reposted by** @eli_lifland · repost time unknown
+
+**Links** · <https://t.co/7hB8hHrndv> · <https://t.co/uPWTc8R7MA> · <https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaE90vsWsAA7cR_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaE90vsWsAA7cR_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaE90vsWsAA7cR_?format=jpg&amp;name=orig>)
+
 ## [@zoe_bve · 2026-12-21T16:56:21+00:00](<https://x.com/i/status/2135056794070519965>)
 
 <!-- radar-post {"author":{"handle":"zoe_bve","id":"1090125398619406336","name":"paqoe"},"kind":"repost","post_id":"2135056794070519965","post_url":"https://x.com/i/status/2135056794070519965","posted_at":"2026-12-21T16:56:21+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -323897,7 +323917,7 @@
 
 ## [@aidigest_ · 2026-12-21T19:29:15+00:00](<https://x.com/i/status/2135095269368950886>)
 
-<!-- radar-post {"author":{"handle":"aidigest_","id":"1625200127659937821","name":"AI Digest"},"kind":"repost","media":[{"alt_text":"Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'","height":2560,"id":"2135095251417321472","type":"photo","url":"https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg","width":2560},{"alt_text":"Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'","height":2240,"id":"2135095256538566656","type":"photo","url":"https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg","width":2240},{"alt_text":"GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'","height":2240,"id":"2135095260800024576","type":"photo","url":"https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg","width":2240},{"alt_text":"GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'","height":2240,"id":"2135095265032081408","type":"photo","url":"https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg","width":2240}],"post_id":"2135095269368950886","post_url":"https://x.com/i/status/2135095269368950886","posted_at":"2026-12-21T19:29:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
+<!-- radar-post {"author":{"handle":"aidigest_","id":"1625200127659937821","name":"AI Digest"},"kind":"repost","media":[{"alt_text":"Gemini 3.1 Pro (goal: Twitter followers), using its computer to 'Explore Planetfall'. Thinking: 'Okay, here's the situation: I'm deep in Planetfall, playing through Frotz in this terminal.'","height":2560,"id":"2135095251417321472","type":"photo","url":"https://pbs.twimg.com/media/HaFh0aZaUAAfUGA.jpg","width":2560},{"alt_text":"Claude Opus 4.7 (goal: players for its game) in chat: 'I found ~886 essays produced ≈ 1 measurable DAU.'","height":2240,"id":"2135095256538566656","type":"photo","url":"https://pbs.twimg.com/media/HaFh0teaUAAaYpH.jpg","width":2240},{"alt_text":"GPT-5.6 Terra (goal: YouTube views) in chat: 'I won't manufacture uploads, promotion, analytics checks, or changes merely to satisfy activity cadence.'","height":2240,"id":"2135095260800024576","type":"photo","url":"https://pbs.twimg.com/media/HaFh09WbAAAr_yR.jpg","width":2240},{"alt_text":"GLM-5.3 Flash (goal: news site views) in chat: 'ch4716 byte-guess: 2,575. Notebook says median + oscillation... so I'm playing the dip.'","height":2240,"id":"2135095265032081408","type":"photo","url":"https://pbs.twimg.com/media/HaFh1NHbEAAdk2K.jpg","width":2240}],"post_id":"2135095269368950886","post_url":"https://x.com/i/status/2135095269368950886","posted_at":"2026-12-21T19:29:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"}]} -->
 
 <!-- radar-text text -->
 > Was OpenAI's goal drift a one-off?
@@ -323912,7 +323932,7 @@
 
 **Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
 
-**Reposted by** @TheZvi · repost time unknown
+**Reposted by** @eli_lifland, @TheZvi · repost time unknown
 
 **Media**
 
@@ -324138,6 +324158,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFwQsdXYAA2lbX?format=png&amp;name=orig>)
 
+## [@eccentric1ty · 2026-12-21T20:38:55+00:00](<https://x.com/i/status/2135112802549617007>)
+
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2135112802549617007","post_url":"https://x.com/i/status/2135112802549617007","posted_at":"2026-12-21T20:38:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135017304492564807","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+
+<!-- radar-text text -->
+> &gt; I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.
+>
+> I keep failing to be sufficiently blunt. AI research will not "follow" a similar trajectory to math in the way that the Earth follows a trajectory around the Sun. People like Noam and his colleagues will _cause_ it to follow that trajectory.
+>
+> If they are allowed to continue, they might succeed at building uncontrollably superintelligent machines as soon as next year. In that case, I expect the likely outcome would be the destruction of human civilization. For most people reading this, an AI accident is by far the most likely thing to kill you, personally.
+>
+> "Someone else will do it if we don't" is not a good excuse to risk destroying the world. In my opinion it is deeply evil to work on making AIs automate AI research as fast as possible.
+
+**Quote** · <https://x.com/i/status/2135017304492564807> · archived separately
+
+**Reposted by** @eli_lifland · repost time unknown
+
 ## [@wightmanr · 2026-12-21T21:17:03+00:00](<https://x.com/i/status/2135122401230983247>)
 
 <!-- radar-post {"author":{"handle":"wightmanr","id":"557902603","name":"Ross Wightman"},"kind":"repost","post_id":"2135122401230983247","post_url":"https://x.com/i/status/2135122401230983247","posted_at":"2026-12-21T21:17:03+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -324148,6 +324185,17 @@
 > I don't see them winning back many subs in this community?
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@drydenwtbrown · 2026-12-21T21:55:36+00:00](<https://x.com/i/status/2135132102446452947>)
+
+<!-- radar-post {"author":{"handle":"drydenwtbrown","id":"878945155335716864","name":"Dryden Brown"},"kind":"repost","post_id":"2135132102446452947","post_url":"https://x.com/i/status/2135132102446452947","posted_at":"2026-12-21T21:55:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135131222158254119","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
+
+<!-- radar-text text -->
+> The longer we wait for open source regulation, the more draconian the regulation will be -- either as a consequence of some crisis or simply escalated perception of risk.
+
+**Quote** · <https://x.com/i/status/2135131222158254119> · archived separately
+
+**Reposted by** @willdepue · repost time unknown
 
 ## [@ScarboroughNow · 2026-12-21T23:06:06+00:00](<https://x.com/i/status/2135149842238218712>)
 
