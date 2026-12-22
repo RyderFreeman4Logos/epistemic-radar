@@ -6,3 +6,4 @@
 - [He escaped China. Harassment followed him to a New York courtroom](He-escaped-China-Harassment-followed-him-to-a-New-York-courtroom--5482caa1a62739a1.md)
 - [I was 10 when my father paid a smuggler to take me out of Tibet](I-was-10-when-my-father-paid-a-smuggler-to-take-me-out-of-Tibet--68aaeef1266b0837.md)
 - [New York man pleads guilty to helping run ‘secret Chinese police station’](New-York-man-pleads-guilty-to-helping-run-secret-Chinese-police-station--2bd5a14fa145663b.md)
+- [公民記者張展失聯前受訪揭獄中不人道對待 強調是基督徒不會離開中國](公民記者張展失聯前受訪揭獄中不人道對待-強調是基督徒不會離開中國--4eecc6005d900e90.md)

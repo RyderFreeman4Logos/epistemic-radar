@@ -5,3 +5,4 @@
 - [Vladimir Ilyich Lenin](Vladimir-Ilyich-Lenin--dbb95fdcc1ea4f47.md)
 - [Vladimir Ilyich Lenin](Vladimir-Ilyich-Lenin--94f35e5d1515885b.md)
 - [Vladimir Ilyich Lenin](Vladimir-Ilyich-Lenin--ff91f0c5f629b072.md)
+- [Vladimir Ilyich Lenin](Vladimir-Ilyich-Lenin--6f8d65916decee70.md)

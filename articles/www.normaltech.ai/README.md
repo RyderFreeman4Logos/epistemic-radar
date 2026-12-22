@@ -2,3 +2,4 @@
 
 - [A big-tent or small-tent AI safety movement?](A-big-tent-or-small-tent-AI-safety-movement--53c8fd11227c1302.md)
 - [AI agents can't yet do open-ended AI research](AI-agents-can-t-yet-do-open-ended-AI-research--e1dd159cc98a6a6b.md)
+- [AI safety is not a model property](AI-safety-is-not-a-model-property--0fa6a8a2f830c999.md)

@@ -18,5 +18,6 @@
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
+- [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)

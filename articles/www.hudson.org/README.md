@@ -7,6 +7,7 @@
 - [Human Rights, Washington’s Underused Strategic Weapon Against Beijing](Human-Rights-Washington-s-Underused-Strategic-Weapon-Against-Beijing--0498f10f52c763dd.md)
 - [Michael Sobolik](Michael-Sobolik--a9e65513f8ec1f21.md)
 - [Olivia Enos](Olivia-Enos--256339f0ce2f403d.md)
+- [Presence Is Deterrence: Restore America’s Maritime Patrol in the Taiwan Strait](Presence-Is-Deterrence-Restore-America-s-Maritime-Patrol-in-the-Taiwan-Strait--58c8df8d1f221564.md)
 - [Prioritizing Political Prisoner Advocacy Across China](Prioritizing-Political-Prisoner-Advocacy-Across-China--83c2e359c07f4c36.md)
 - [Taiwan’s Security Needs for the Next US Administration](Taiwan-s-Security-Needs-for-the-Next-US-Administration--4f4591f29c29b896.md)
 - [The Dangerous Delusion of Quiet Diplomacy with China](The-Dangerous-Delusion-of-Quiet-Diplomacy-with-China--a73411de25c669f6.md)
