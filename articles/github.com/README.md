@@ -70,6 +70,7 @@
 - [GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.](GitHub-anthropics-FlashProve-A-research-prototype-for-zero-knowledge-proofs-of-AI-inference-Not-maintained--5378dad3a82e4415.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
+- [GitHub - anthropics/rattle](GitHub-anthropics-rattle--2cfdd45f5f8d537b.md)
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
 - [GitHub - baserow/baserow: Build databases, automations, apps &amp; agents with AI — no code. Open source platform available on cloud and self-hosted. GDPR](GitHub-baserow-baserow-Build-databases-automations-apps-agents-with-AI-no-code-Open-source-platform-available-on-cloud-a--47e36850a4b81d87.md)

@@ -95,6 +95,7 @@
 - [Claude Opus 4.6: System Card Part 1: Mundane Alignment + MW](Claude-Opus-4-6-System-Card-Part-1-Mundane-Alignment-MW--8d2d9c2fc9a6495f.md)
 - [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
+- [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--cbd88fb3054ac636.md)
 - [Danger, AI Scientist, Danger](Danger-AI-Scientist-Danger--8d766d806a375322.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--80e933d14ec94c54.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--9622773e6cac0e9e.md)

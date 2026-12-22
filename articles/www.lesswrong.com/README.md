@@ -16,6 +16,7 @@
 - [By Which It May Be Judged — LessWrong](By-Which-It-May-Be-Judged-LessWrong--c29699195cebdff7.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
+- [Cold Takes — LessWrong](Cold-Takes-LessWrong--4aa7fc7ea7c53cce.md)
 - [Could Anything Be Right? — LessWrong](Could-Anything-Be-Right-LessWrong--f6a3aba938c49ebe.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Detached Lever Fallacy — LessWrong](Detached-Lever-Fallacy-LessWrong--58e24d5683ed9f9b.md)
