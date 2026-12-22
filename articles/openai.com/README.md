@@ -50,6 +50,7 @@
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography--ac4c28c6ab04bee8.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--95be51e5180ad1df.md)
 - [Learning to reason with LLMs](Learning-to-reason-with-LLMs--9edf2bd5938d8386.md)
+- [Managing frontier AI risk: From training to deployment](Managing-frontier-AI-risk-From-training-to-deployment--9fcc06b5f6248614.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI Bio Bug Bounty](OpenAI-Bio-Bug-Bounty--07aa5a8a45a2217e.md)

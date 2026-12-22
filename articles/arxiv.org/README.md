@@ -12,6 +12,7 @@
 - [Auditing language models for hidden objectives](Auditing-language-models-for-hidden-objectives--879eca96a905cc03.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
 - [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
+- [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](BrowseComp-A-Simple-Yet-Challenging-Benchmark-for-Browsing-Agents--075bea511496edda.md)
 - [Challenges with unsupervised LLM knowledge discovery](Challenges-with-unsupervised-LLM-knowledge-discovery--5df9d4afa2e62bf2.md)
 - [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution](CoEvo-RSI-A-Recursive-Self-Improvement-Framework-for-Long-Horizon-Model-Harness-Co-Evolution--1db4479800890fd3.md)
 - [CogView: Mastering Text-to-Image Generation via Transformers](CogView-Mastering-Text-to-Image-Generation-via-Transformers--6ac15cc830282e4c.md)

@@ -19,6 +19,7 @@
 - [New context engineering challenges in late 2026](New-context-engineering-challenges-in-late-2026--f5efa1f91d2ffd55.md)
 - [Open SWE: An Open-Source Framework for Internal Coding Agents](Open-SWE-An-Open-Source-Framework-for-Internal-Coding-Agents--a72e6adb098f204f.md)
 - [Revamping Skills in Deep Agents](Revamping-Skills-in-Deep-Agents--d89ca29fbd41ee94.md)
+- [The Agent Lake](The-Agent-Lake--471145a2ed0d4194.md)
 - [The five components of building a "company harness"](The-five-components-of-building-a-company-harness--b40efbfe152fce1a.md)
 - [What It Actually Takes to Build on the Second Frontier of Intelligence](What-It-Actually-Takes-to-Build-on-the-Second-Frontier-of-Intelligence--7d06ef404ce7a899.md)
 - [What We’ve Learned Building Proactive Agents](What-We-ve-Learned-Building-Proactive-Agents--ad5b9db8ae2b02cb.md)
