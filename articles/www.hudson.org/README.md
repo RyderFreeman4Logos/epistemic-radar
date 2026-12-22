@@ -1,5 +1,6 @@
 # www.hudson.org
 
+- [China Insider | IBM Exits China, CCP Launches Housing Pension System, and Chinese Coast Guard Rams Philippine Ship](China-Insider-IBM-Exits-China-CCP-Launches-Housing-Pension-System-and-Chinese-Coast-Guard-Rams-Philippine-Ship--b4ea752af1c03306.md)
 - [China Insider | The CCP Plays Politics with Paris Olympics, Attempts Peace in the Middle East, and Raises Retirement Ages](China-Insider-The-CCP-Plays-Politics-with-Paris-Olympics-Attempts-Peace-in-the-Middle-East-and-Raises-Retirement-Ages--a7133c300c19c9fc.md)
 - [Embodied AI: How the US Can Beat China to the Next Tech Frontier](Embodied-AI-How-the-US-Can-Beat-China-to-the-Next-Tech-Frontier--d6f84e069a43ea76.md)
 - [Five Fallacies about America’s “China Hawks”](Five-Fallacies-about-America-s-China-Hawks--0a2c7e6ca1b6e448.md)

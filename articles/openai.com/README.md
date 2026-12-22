@@ -67,6 +67,7 @@
 - [OpenWorks](OpenWorks--0abb9854521f4ccc.md)
 - [Our agreement with the Department of War](Our-agreement-with-the-Department-of-War--8811c32ed894535e.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
+- [Our framework for reporting model misalignment](Our-framework-for-reporting-model-misalignment--e85c82fdaf94a540.md)
 - [Our views on AI policy and political advocacy](Our-views-on-AI-policy-and-political-advocacy--7f0ebc98da21d817.md)
 - [Patch the Planet: global response coordination as agents uncover critical vulnerabilities](Patch-the-Planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities--203093066e1251d7.md)
 - [People must remain in control of the future](People-must-remain-in-control-of-the-future--f0ce5b4c1fa8f945.md)

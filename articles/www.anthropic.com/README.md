@@ -8,6 +8,7 @@
 - [Anthropic prices initial public offering](Anthropic-prices-initial-public-offering--e308a84a77ae00d8.md)
 - [Anthropic update on independent evaluators](Anthropic-update-on-independent-evaluators--c3f9aa1e97f35f24.md)
 - [Anthropic's core views on AI safety](Anthropic-s-core-views-on-AI-safety--285437f1cd06ab89.md)
+- [Anthropic's core views on AI safety](Anthropic-s-core-views-on-AI-safety--5fa46de681ff9902.md)
 - [Building a C compiler with parallel Claudes](Building-a-C-compiler-with-parallel-Claudes--de02c29beeb748f9.md)
 - [Building effective AI agents](Building-effective-AI-agents--ffc229d83891918f.md)
 - [Building effective AI agents](Building-effective-AI-agents--38c43325a50c50c6.md)

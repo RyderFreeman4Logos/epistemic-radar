@@ -4,3 +4,4 @@
 - [John Kennedy says Trump is not putting enough pressure on Russia: Full interview](John-Kennedy-says-Trump-is-not-putting-enough-pressure-on-Russia-Full-interview--a6da7a8d495e076a.md)
 - [National Exit Polls: Election 2026 Results](National-Exit-Polls-Election-2026-Results--1ed9c3c13114c6b0.md)
 - [Senator introduces bill to draw red lines to limit AI use by military](Senator-introduces-bill-to-draw-red-lines-to-limit-AI-use-by-military--23f277f9ed8ee674.md)
+- [Two AI researchers leave Anthropic and Google over safety: ‘There are no adults in the room’](Two-AI-researchers-leave-Anthropic-and-Google-over-safety-There-are-no-adults-in-the-room--195106b7b61a31d1.md)

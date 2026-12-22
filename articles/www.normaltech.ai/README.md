@@ -4,3 +4,4 @@
 - [AI agents can't yet do open-ended AI research](AI-agents-can-t-yet-do-open-ended-AI-research--e1dd159cc98a6a6b.md)
 - [AI safety is not a model property](AI-safety-is-not-a-model-property--0fa6a8a2f830c999.md)
 - [Could AI slow science?](Could-AI-slow-science--98615f6e890444b6.md)
+- [Emerging trends in AI agent evaluation](Emerging-trends-in-AI-agent-evaluation--16e6b86c29a3ee26.md)
