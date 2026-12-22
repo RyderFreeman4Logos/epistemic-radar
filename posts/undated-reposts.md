@@ -324131,19 +324131,6 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
-## [@willdepue · 2026-12-21T21:52:06+00:00](<https://x.com/i/status/2135131222158254119>)
-
-<!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2135131222158254119","post_url":"https://x.com/i/status/2135131222158254119","posted_at":"2026-12-21T21:52:06+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
-
-<!-- radar-text text -->
-> i don't think the open source world realizes that if we don't figure out reasonable legislation we're happy with on capability controls then much worse versions will be inevitably forced upon it
->
-> we need sensible open source AI policy, today. "do nothing" will be untenable soon, no matter how much one would want to ignore it
->
-> you can help! just write and publish your thoughts, whatever they are. we need more people to think seriously about these things
-
-**Reposted by** @EthanJPerez · repost time unknown
-
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
 <!-- radar-post {"author":{"handle":"dongatory","id":"428248880","name":"Dong Nguyen"},"kind":"repost","post_id":"432227971173068800","post_url":"https://x.com/i/status/432227971173068800","posted_at":"2014-02-08T19:02:33+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
