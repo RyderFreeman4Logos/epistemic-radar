@@ -79,6 +79,7 @@
 - [WarmBloodAban/Minimax-h3_Singularity · Hugging Face](WarmBloodAban-Minimax-h3-Singularity-Hugging-Face--8a4aa676e0f80f35.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--e8e72353d5f6befb.md)
+- [aakaashj/GLM-5.3-Flash-Uncensored-Aakaash-TFQ3 · Hugging Face](aakaashj-GLM-5-3-Flash-Uncensored-Aakaash-TFQ3-Hugging-Face--b3139528d0fffaac.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
 - [akhilaaa3/qwen4-35b-looped-vs-stock-eval · Datasets at Hugging Face](akhilaaa3-qwen4-35b-looped-vs-stock-eval-Datasets-at-Hugging-Face--1c9416193977035f.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)

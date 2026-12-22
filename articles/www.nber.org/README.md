@@ -4,3 +4,4 @@
 - [Importing Political Polarization? The Electoral Consequences of Rising Trade Exposure](Importing-Political-Polarization-The-Electoral-Consequences-of-Rising-Trade-Exposure--60e3a15fdb61a131.md)
 - [Past Automation and Future AI: How Weak Links Tame the Growth Explosion](Past-Automation-and-Future-AI-How-Weak-Links-Tame-the-Growth-Explosion--20a4635138e79fa5.md)
 - [Populism and the Economics of Globalization](Populism-and-the-Economics-of-Globalization--aab18f846173b83e.md)
+- [When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks](When-Does-Automating-AI-Research-Produce-Explosive-Growth-Feedback-Loops-in-Innovation-Networks--9dbe62891242f266.md)

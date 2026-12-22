@@ -12,6 +12,7 @@
 - [Building effective AI agents](Building-effective-AI-agents--ffc229d83891918f.md)
 - [Building effective AI agents](Building-effective-AI-agents--38c43325a50c50c6.md)
 - [Building strong safety evaluations](Building-strong-safety-evaluations--3007f82c38138e35.md)
+- [Claude discovers a novel enzyme system](Claude-discovers-a-novel-enzyme-system--ef1b3a4772eab837.md)
 - [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis](Claude-has-improved-on-a-longstanding-lower-bound-for-the-fraction-of-zeros-of-the-Riemann-zeta-function-that-satisfy-th--ad55208f067fb11b.md)
 - [Claude’s Constitution](Claude-s-Constitution--aca39f813eea9ac6.md)
 - [Code execution with MCP for efficient agents](Code-execution-with-MCP-for-efficient-agents--9b88bfec4a46afeb.md)

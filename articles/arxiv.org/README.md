@@ -9,6 +9,7 @@
 - [Alignment faking in large language models](Alignment-faking-in-large-language-models--19a35a5cec9d9b80.md)
 - [Async Attention](Async-Attention--c62e7520f94973c4.md)
 - [Attention Is All You Need](Attention-Is-All-You-Need--a7468c6851652691.md)
+- [Auditing language models for hidden objectives](Auditing-language-models-for-hidden-objectives--879eca96a905cc03.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
 - [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
 - [Challenges with unsupervised LLM knowledge discovery](Challenges-with-unsupervised-LLM-knowledge-discovery--5df9d4afa2e62bf2.md)

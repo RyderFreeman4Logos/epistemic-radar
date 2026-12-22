@@ -6,6 +6,7 @@
 - [Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense — LessWrong](Ability-to-solve-long-horizon-tasks-correlates-with-wanting-things-in-the-behaviorist-sense-LessWrong--db629d661ee63c31.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)
+- [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)
 - [Multiple stage fallacy](Multiple-stage-fallacy--36297745551265f8.md)
 - [My Naturalistic Awakening — LessWrong](My-Naturalistic-Awakening-LessWrong--06d7021c41d53cb5.md)
