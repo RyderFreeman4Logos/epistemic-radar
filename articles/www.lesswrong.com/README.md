@@ -9,6 +9,7 @@
 - [Abstracted Idealized Dynamics — LessWrong](Abstracted-Idealized-Dynamics-LessWrong--a72e10593588cc6c.md)
 - [Aiming at the Target — LessWrong](Aiming-at-the-Target-LessWrong--31b7dbb409871e28.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
+- [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)

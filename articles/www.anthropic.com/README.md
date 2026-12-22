@@ -83,6 +83,7 @@
 - [Sharing our current approach to aligning Claude](Sharing-our-current-approach-to-aligning-Claude--c9e015605be1a0a9.md)
 - [Statement on the directive to suspend Fable 5 access](Statement-on-the-directive-to-suspend-Fable-5-access--001317287cdd9d97.md)
 - [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--e258fe41ba82a747.md)
+- [Strengthening our defenses against distillation attacks](Strengthening-our-defenses-against-distillation-attacks--4204414603744d96.md)
 - [Supported Regions Policy](Supported-Regions-Policy--268bf6da4999ba3d.md)
 - [Teaching Claude why](Teaching-Claude-why--b86216cf8bfbd2b7.md)
 - [The "think" tool for complex tool use](The-think-tool-for-complex-tool-use--4d418dad93eb839e.md)

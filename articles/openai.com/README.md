@@ -69,6 +69,7 @@
 - [OpenAI announces leadership transition](OpenAI-announces-leadership-transition--fbd2bbd9c0bba501.md)
 - [OpenAI o1 System Card](OpenAI-o1-System-Card--634a76f14937f956.md)
 - [OpenWorks](OpenWorks--0abb9854521f4ccc.md)
+- [OpenWorks](OpenWorks--0f4cd9cda08fc0ba.md)
 - [Our agreement with the Department of War](Our-agreement-with-the-Department-of-War--8811c32ed894535e.md)
 - [Our decision on Cursor following its acquisition by SpaceX](Our-decision-on-Cursor-following-its-acquisition-by-SpaceX--dacd64b8ccca0019.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
