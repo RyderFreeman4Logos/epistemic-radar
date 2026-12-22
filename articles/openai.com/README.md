@@ -59,6 +59,7 @@
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)
 - [Unexpected goal drift during use of an internal model outside its approved safety case](Unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case--13bf1cf846f5b04c.md)
 - [Update-aware reasoning in an internal OpenAI model](Update-aware-reasoning-in-an-internal-OpenAI-model--8783c39412ff7d91.md)
+- [Weak-to-strong generalization](Weak-to-strong-generalization--7ed926c5bd18f263.md)
 - [Weak-to-strong generalization](Weak-to-strong-generalization--3c2487da42fb53cb.md)
 - [Working with academic communities to build scientific understanding](Working-with-academic-communities-to-build-scientific-understanding--fe7d7660eaaca489.md)
 - [gpt-oss-120b &amp; gpt-oss-20b Model Card](gpt-oss-120b-gpt-oss-20b-Model-Card--fbd6fc5bb3d9bce9.md)
