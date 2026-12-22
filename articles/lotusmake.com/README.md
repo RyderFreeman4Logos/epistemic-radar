@@ -8,6 +8,7 @@
 - [Jordan Newman](Jordan-Newman--9f786cca4ad4236c.md)
 - [Jordan Newman](Jordan-Newman--c26fd237443afcee.md)
 - [LotusMake](LotusMake--420bae6b0adadd8d.md)
+- [LotusMake](LotusMake--ce596299d1380fec.md)
 - [Posts that play](Posts-that-play--d1dd68d5a1f07d66.md)
 - [Qwen4-35B-A3B Ultimate Abliteration &amp; Finetune](Qwen4-35B-A3B-Ultimate-Abliteration-Finetune--a6be49fd62c189bc.md)
 - [Support The Aeon Forge every month](Support-The-Aeon-Forge-every-month--957398d5398781e6.md)

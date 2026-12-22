@@ -5,6 +5,7 @@
 - [Agent Skill - Langfuse](Agent-Skill-Langfuse--595cc01f4bdbc70b.md)
 - [Agent Skill Management - Langfuse](Agent-Skill-Management-Langfuse--ce1e6d07240b0e40.md)
 - [Blog - Langfuse](Blog-Langfuse--6ea6e283349c7b62.md)
+- [Capturing user signals - Langfuse](Capturing-user-signals-Langfuse--449774506e793c22.md)
 - [Catching conversation signals in Langfuse - Langfuse](Catching-conversation-signals-in-Langfuse-Langfuse--b8961eb8f58a0a7d.md)
 - [Choosing what to evaluate - Langfuse](Choosing-what-to-evaluate-Langfuse--06bb7539582ce0ef.md)
 - [Code evaluators - Langfuse](Code-evaluators-Langfuse--44dc49e7878797f9.md)

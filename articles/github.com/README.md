@@ -2,6 +2,7 @@
 
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
+- [FEAT: Added Mistral-5-Flash (mistral5_flash) family port with TP2 EXL3 MoE, RoCE, and MTP by Weschera · Pull Request #235 · REXL3/REXL3](FEAT-Added-Mistral-5-Flash-mistral5-flash-family-port-with-TP2-EXL3-MoE-RoCE-and-MTP-by-Weschera-Pull-Request-235-REXL3--e6f336a5adf91bcd.md)
 - [Farewell · Issue #601 · p-e-w/heretic](Farewell-Issue-601-p-e-w-heretic--6883534b81e937fb.md)
 - [Fully post-quantum Monero · Issue #167 · monero-project/research-lab](Fully-post-quantum-Monero-Issue-167-monero-project-research-lab--47dca09fed333d79.md)
 - [GitHub - 0hq/superpro: superpro mode](GitHub-0hq-superpro-superpro-mode--ed23d406587f4922.md)
