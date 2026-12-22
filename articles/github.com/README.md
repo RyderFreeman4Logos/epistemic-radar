@@ -64,6 +64,7 @@
 - [GitHub - hxddh/s3-turbo-list: High-performance S3-compatible bucket listing, tracing, diffing, checkpoint/resume, and Parquet export tool](GitHub-hxddh-s3-turbo-list-High-performance-S3-compatible-bucket-listing-tracing-diffing-checkpoint-resume-and-Parquet-e--85447fb3080d4a26.md)
 - [GitHub - infinitary-labs/infinitary-apps: Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.](GitHub-infinitary-labs-infinitary-apps-Your-own-AI-studio-with-a-crew-of-AI-agents-Open-source-desktop-app-with-an-iPhon--0ed4f9cdd4a74c5a.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
+- [GitHub - kaptonia/akhuzan-market: 圣山市场 / Akhuzan Market: a USDC escrow storefront built on Eravon and Galeed](GitHub-kaptonia-akhuzan-market-圣山市场-Akhuzan-Market-a-USDC-escrow-storefront-built-on-Eravon-and-Galeed--78c5a9b75b4a84de.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)

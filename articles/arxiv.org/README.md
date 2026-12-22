@@ -72,6 +72,7 @@
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](Natural-Emergent-Misalignment-from-Reward-Hacking-in-Production-RL--a9ad6b9a79d77466.md)
 - [Not All Language Model Features Are One-Dimensionally Linear](Not-All-Language-Model-Features-Are-One-Dimensionally-Linear--344c56ad64fa7750.md)
 - [Not Every Token Deserves Softmax](Not-Every-Token-Deserves-Softmax--e39ce8222808f8db.md)
+- [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--6ada11f74f5ff01a.md)
 - [PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation](PHOTON-Hierarchical-Autoregressive-Modeling-for-Lightspeed-and-Memory-Efficient-Language-Generation--98bb70f10332b41e.md)
 - [Physics](Physics--9c0d1f853638ed11.md)
 - [Physics](Physics--28bacb8b68411b9d.md)

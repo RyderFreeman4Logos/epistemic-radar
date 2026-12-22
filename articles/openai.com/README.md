@@ -30,6 +30,7 @@
 - [How we measure alignment](How-we-measure-alignment--4a5576f4779c996e.md)
 - [How we monitor internal coding agents for misalignment](How-we-monitor-internal-coding-agents-for-misalignment--0d4c9325e15ebfd9.md)
 - [Introducing ChatGPT](Introducing-ChatGPT--60cfe5fed32e34e8.md)
+- [Introducing ChatGPT search](Introducing-ChatGPT-search--37e429728397322a.md)
 - [Introducing GPT-6.2 Astra and Sol](Introducing-GPT-6-2-Astra-and-Sol--8f6af8c44a4a1bfb.md)
 - [Introducing GPT-6.2 Astra and Sol](Introducing-GPT-6-2-Astra-and-Sol--0fb76b8d23388056.md)
 - [Introducing GPT-Live-1.2 with full-duplex video](Introducing-GPT-Live-1-2-with-full-duplex-video--54074e258ff9ea75.md)
