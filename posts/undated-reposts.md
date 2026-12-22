@@ -86323,7 +86323,7 @@
 
 ## [@yingwww_ · 2026-07-05T00:24:43+00:00](<https://x.com/i/status/2073563690193027569>)
 
-<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/hvjumaWMTo"],"media":[{"duration":8.416,"format":"video/mp4","height":452,"id":"2073560704846839808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4","width":460},{"duration":5,"format":"video/mp4","height":452,"id":"2073560704402313216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4","width":460}],"post_id":"2073563687928180818","post_url":"https://x.com/i/status/2073563687928180818","posted_at":"2026-07-05T00:24:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/t9XsTaz6GJ"],"media":[{"height":3750,"id":"2073560471807180800","type":"photo","url":"https://pbs.twimg.com/media/HMbEQ05bwAAc483.jpg","width":3500}],"post_id":"2073563683654078857","post_url":"https://x.com/i/status/2073563683654078857","posted_at":"2026-07-05T00:24:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/aMhCliYvvX"],"media":[{"height":1500,"id":"2073560308908687361","type":"photo","url":"https://pbs.twimg.com/media/HMbEHWDaAAEB7ph.jpg","width":4096}],"post_id":"2073563680244224462","post_url":"https://x.com/i/status/2073563680244224462","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/yxW64kuCLD"],"media":[{"height":560,"id":"2073560143309230080","type":"photo","url":"https://pbs.twimg.com/media/HMbD9tJa0AAmDrW.jpg","width":1638}],"post_id":"2073563676926427401","post_url":"https://x.com/i/status/2073563676926427401","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/bYMU8OrOho"],"media":[{"height":396,"id":"2073559472598142976","type":"photo","url":"https://pbs.twimg.com/media/HMbDWqjb0AAin3u.jpg","width":978}],"post_id":"2073563674112065632","post_url":"https://x.com/i/status/2073563674112065632","posted_at":"2026-07-05T00:24:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"original","links":["https://agenticlearning.ai/adajepa/","https://t.co/85WWwn5QDS","https://t.co/kC8E0TO6aW"],"media":[{"height":4096,"id":"2073558931717419008","type":"photo","url":"https://pbs.twimg.com/media/HMbC3Lna8AAHE-2.jpg","width":3641}],"post_id":"2073563670437904423","post_url":"https://x.com/i/status/2073563670437904423","posted_at":"2026-07-05T00:24:38+00:00"},"reply_to":"https://x.com/i/status/2073563670437904423"},"reply_to":"https://x.com/i/status/2073563674112065632"},"reply_to":"https://x.com/i/status/2073563676926427401"},"reply_to":"https://x.com/i/status/2073563680244224462"},"reply_to":"https://x.com/i/status/2073563683654078857"},"reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang"},"kind":"repost","links":["https://arxiv.org/pdf/2606.32026","https://t.co/4fvE4IA2W3"],"post_id":"2073563690193027569","post_url":"https://x.com/i/status/2073563690193027569","posted_at":"2026-07-05T00:24:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/hvjumaWMTo"],"media":[{"duration":8.416,"format":"video/mp4","height":452,"id":"2073560704846839808","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704846839808/img/EWNkxOVwTwY5iOSV.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704846839808/vid/avc1/460x452/BuRcCL6Yu_WwR36P.mp4","width":460},{"duration":5,"format":"video/mp4","height":452,"id":"2073560704402313216","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2073560704402313216/img/DOuKxAsVVIrSsr0_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2073560704402313216/vid/avc1/460x452/kQpj3iaLWoacKeCe.mp4","width":460}],"post_id":"2073563687928180818","post_url":"https://x.com/i/status/2073563687928180818","posted_at":"2026-07-05T00:24:42+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/t9XsTaz6GJ"],"media":[{"height":3750,"id":"2073560471807180800","type":"photo","url":"https://pbs.twimg.com/media/HMbEQ05bwAAc483.jpg","width":3500}],"post_id":"2073563683654078857","post_url":"https://x.com/i/status/2073563683654078857","posted_at":"2026-07-05T00:24:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/aMhCliYvvX"],"media":[{"height":1500,"id":"2073560308908687361","type":"photo","url":"https://pbs.twimg.com/media/HMbEHWDaAAEB7ph.jpg","width":4096}],"post_id":"2073563680244224462","post_url":"https://x.com/i/status/2073563680244224462","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/yxW64kuCLD"],"media":[{"height":560,"id":"2073560143309230080","type":"photo","url":"https://pbs.twimg.com/media/HMbD9tJa0AAmDrW.jpg","width":1638}],"post_id":"2073563676926427401","post_url":"https://x.com/i/status/2073563676926427401","posted_at":"2026-07-05T00:24:40+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"reply","links":["https://t.co/bYMU8OrOho"],"media":[{"height":396,"id":"2073559472598142976","type":"photo","url":"https://pbs.twimg.com/media/HMbDWqjb0AAin3u.jpg","width":978}],"post_id":"2073563674112065632","post_url":"https://x.com/i/status/2073563674112065632","posted_at":"2026-07-05T00:24:39+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yingwww_","id":"1706062297934733312","name":"Ying Wang @ NeurIPS🐨"},"kind":"original","links":["https://agenticlearning.ai/adajepa/","https://t.co/85WWwn5QDS","https://t.co/kC8E0TO6aW"],"media":[{"height":4096,"id":"2073558931717419008","type":"photo","url":"https://pbs.twimg.com/media/HMbC3Lna8AAHE-2.jpg","width":3641}],"post_id":"2073563670437904423","post_url":"https://x.com/i/status/2073563670437904423","posted_at":"2026-07-05T00:24:38+00:00"},"reply_to":"https://x.com/i/status/2073563670437904423"},"reply_to":"https://x.com/i/status/2073563674112065632"},"reply_to":"https://x.com/i/status/2073563676926427401"},"reply_to":"https://x.com/i/status/2073563680244224462"},"reply_to":"https://x.com/i/status/2073563683654078857"},"reply_to":"https://x.com/i/status/2073563687928180818","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > More: AdaJEPA for visual corruption and color changes, dynamics shifts, unseen maze layouts, and ablations on adaptation hyperparameters ➡️https://t.co/4fvE4IA2W3
@@ -323307,6 +323307,15 @@
 
 **Reposted by** @suwakopro · repost time unknown
 
+## [@Dorialexander · 2026-12-21T13:38:24+00:00](<https://x.com/i/status/2135006977197826319>)
+
+<!-- radar-post {"author":{"handle":"Dorialexander","id":"276508048","name":"Alexander Doria"},"kind":"repost","post_id":"2135006977197826319","post_url":"https://x.com/i/status/2135006977197826319","posted_at":"2026-12-21T13:38:24+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> I feel people should interact with base models more.
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
 <!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135007606792139260","post_url":"https://x.com/i/status/2135007606792139260","posted_at":"2026-12-21T13:40:54+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134970327952400567","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -323398,14 +323407,14 @@
 
 ## [@tenobrus · 2026-12-21T14:16:26+00:00](<https://x.com/i/status/2135016548750258654>)
 
-<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"tenobrus","id":"884616503898910722","name":"Tenobrus"},"kind":"repost","media":[{"height":1699,"id":"2135016541145985024","type":"photo","url":"https://pbs.twimg.com/media/HaEaO3yW8AAO5tm.jpg","width":1206}],"post_id":"2135016548750258654","post_url":"https://x.com/i/status/2135016548750258654","posted_at":"2026-12-21T14:16:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135014448427565210","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > absolutely incredible PR positioning from openai here. they're releasing a past-frontier model *exclusively* to vetted partners, signaling they will continue to keep this tier of research capabilities out of public releases, and quite obviously *excluding* "pretraining/frontier model R&amp;D" from the list of areas it's being used for. all of that, and yet people will take this as somehow a commitment to open science and freedom, even though it's functionally identical to what anthropic is doing!
 
 **Quote** · <https://x.com/i/status/2135014448427565210> · archived separately
 
-**Reposted by** @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @_lyraaaa_, @DKokotajlo, @allTheYud · repost time unknown
 
 **Media**
 
@@ -324593,6 +324602,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFwQsdXYAA2lbX?format=png&amp;name=orig>)
 
+## [@chaotictransfem · 2026-12-21T20:35:49+00:00](<https://x.com/i/status/2135112023721558027>)
+
+<!-- radar-post {"author":{"handle":"chaotictransfem","id":"1288029551495454720","name":"rachel"},"kind":"repost","post_id":"2135112023721558027","post_url":"https://x.com/i/status/2135112023721558027","posted_at":"2026-12-21T20:35:49+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> honestly i'm just not interested in continuing to give my money to a company that thinks that we need to stop academic research and also that has been very upfront that they will continue to add more and more blocks on the thing that i do for work and rely on their models for as my job
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
 ## [@eccentric1ty · 2026-12-21T20:38:55+00:00](<https://x.com/i/status/2135112802549617007>)
 
 <!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2135112802549617007","post_url":"https://x.com/i/status/2135112802549617007","posted_at":"2026-12-21T20:38:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135017304492564807","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
@@ -324619,6 +324637,30 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@leavittron · 2026-12-21T21:13:31+00:00](<https://x.com/i/status/2135121512822964314>)
+
+<!-- radar-post {"author":{"handle":"leavittron","id":"269994694","name":"Matthew Leavitt"},"kind":"repost","post_id":"2135121512822964314","post_url":"https://x.com/i/status/2135121512822964314","posted_at":"2026-12-21T21:13:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KaleighMentzer","id":"1386458881367232512","name":"Kaleigh Mentzer"},"kind":"original","links":["https://t.co/uNsxwZGIFG"],"media":[{"height":1020,"id":"2135109136425844736","type":"photo","url":"https://pbs.twimg.com/media/HaFucoFagAAnErR.jpg","width":1016}],"post_id":"2135109235260502434","post_url":"https://x.com/i/status/2135109235260502434","posted_at":"2026-12-21T20:24:44+00:00"},"quotes":"https://x.com/i/status/2135109235260502434","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> It’s cool that Anthropic released a frontier-grade classifier that tells you whether your research ideas are worth pursuing with other models
+
+**Quote** · <https://x.com/i/status/2135109235260502434>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+### [@KaleighMentzer · 2026-12-21T20:24:44+00:00](<https://x.com/i/status/2135109235260502434>) · Quoted by [@leavittron](<https://x.com/i/status/2135121512822964314>)
+
+<!-- radar-text quote_post.text -->
+> Oh boy here we go https://t.co/uNsxwZGIFG
+
+**Links** · <https://t.co/uNsxwZGIFG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFucoFagAAnErR?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFucoFagAAnErR.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFucoFagAAnErR?format=jpg&amp;name=orig>)
+
 ## [@wightmanr · 2026-12-21T21:17:03+00:00](<https://x.com/i/status/2135122401230983247>)
 
 <!-- radar-post {"author":{"handle":"wightmanr","id":"557902603","name":"Ross Wightman"},"kind":"repost","post_id":"2135122401230983247","post_url":"https://x.com/i/status/2135122401230983247","posted_at":"2026-12-21T21:17:03+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -324629,6 +324671,25 @@
 > I don't see them winning back many subs in this community?
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@treetowntree · 2026-12-21T21:24:17+00:00](<https://x.com/i/status/2135124219751211375>)
+
+<!-- radar-post {"author":{"handle":"treetowntree","id":"2028861948247539712","name":"treetown"},"kind":"repost","links":["https://t.co/4V9TdDND2Q"],"media":[{"height":618,"id":"2135124217289232384","type":"photo","url":"https://pbs.twimg.com/media/HaF8Kcrb0AA3mgj.jpg","width":1273}],"post_id":"2135124219751211375","post_url":"https://x.com/i/status/2135124219751211375","posted_at":"2026-12-21T21:24:17+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Sometimes, Neon tests theories rooted in biology on LLMs, and they work! The more we find out about models, the more parallels between them &amp;amp; their biological counterparts emerge.
+>
+> I worry that limiting a models ability to discuss biology will limit discoveries in other fields. https://t.co/4V9TdDND2Q
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/4V9TdDND2Q>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaF8Kcrb0AA3mgj?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaF8Kcrb0AA3mgj.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaF8Kcrb0AA3mgj?format=jpg&amp;name=orig>)
 
 ## [@drydenwtbrown · 2026-12-21T21:55:36+00:00](<https://x.com/i/status/2135132102446452947>)
 
@@ -324688,6 +324749,65 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=orig>)
+
+## [@Swifter1243 · 2026-12-22T00:51:23+00:00](<https://x.com/i/status/2135176337107153301>)
+
+<!-- radar-post {"author":{"handle":"Swifter1243","id":"901563346222284800","name":"Swifter"},"kind":"repost","links":["https://t.co/Pb4CVIrxyy"],"media":[{"height":830,"id":"2135176304135684096","type":"photo","url":"https://pbs.twimg.com/media/HaGriTTWwAA-m4n.png","width":1175}],"post_id":"2135176337107153301","post_url":"https://x.com/i/status/2135176337107153301","posted_at":"2026-12-22T00:51:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"KlondlkeVR","id":"1566984408695017473","name":"Klondike"},"kind":"quote","post_id":"2135167918119993545","post_url":"https://x.com/i/status/2135167918119993545","posted_at":"2026-12-22T00:17:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134840125804761520"},"reply_to":"https://x.com/i/status/2135167918119993545","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> @KlondlkeVR another programming analogy- a lot of IDEs have this sort of "predictive autocomplete" which suggests what it thinks you're about to type, and it's usually right tbh
+>
+> I think something for BS maps could be really sick https://t.co/Pb4CVIrxyy
+
+**Reply to** · <https://x.com/i/status/2135167918119993545>
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://t.co/Pb4CVIrxyy>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaGriTTWwAA-m4n?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaGriTTWwAA-m4n.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaGriTTWwAA-m4n?format=png&amp;name=orig>)
+
+### [@KlondlkeVR · 2026-12-22T00:17:55+00:00](<https://x.com/i/status/2135167918119993545>) · Reply context for [@Swifter1243](<https://x.com/i/status/2135176337107153301>)
+
+<!-- radar-text reply_post.text -->
+> Saying ai doing mapping for "maybe as throwaway" and then immediately saying ai cover art and music is cringe. How are those not all the same thing? Why is one ok but not the other 2?
+>
+> Suggesting patterns? Why not ask other mappers? Why not try something that doesn’t work and-
+
+**Quote** · <https://x.com/i/status/2134840125804761520> · shown elsewhere
+
+## [@Kekius_Sage · 2026-12-22T00:56:26+00:00](<https://x.com/i/status/2135177608878858353>)
+
+<!-- radar-post {"author":{"handle":"Kekius_Sage","id":"1865780601887895553","name":"Kekius Maximus"},"kind":"repost","links":["https://t.co/c00yRBchIk"],"media":[{"height":1061,"id":"2135177602671190016","type":"photo","url":"https://pbs.twimg.com/media/HaGst4uWIAAy1oz.jpg","width":796},{"height":1410,"id":"2135177602679615489","type":"photo","url":"https://pbs.twimg.com/media/HaGst4wWsAE0o_T.jpg","width":1057},{"height":1391,"id":"2135177602688016384","type":"photo","url":"https://pbs.twimg.com/media/HaGst4yW4AAfMlN.jpg","width":1043},{"height":1039,"id":"2135177602692218880","type":"photo","url":"https://pbs.twimg.com/media/HaGst4zXAAAJUZa.jpg","width":1039}],"post_id":"2135177608878858353","post_url":"https://x.com/i/status/2135177608878858353","posted_at":"2026-12-22T00:56:26+00:00","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+
+<!-- radar-text text -->
+> This paper shows your brain can think in 11 dimensions. https://t.co/c00yRBchIk
+
+**Reposted by** @TaNGSoFT · repost time unknown
+
+**Links** · <https://t.co/c00yRBchIk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaGst4uWIAAy1oz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGst4uWIAAy1oz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaGst4uWIAAy1oz?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaGst4wWsAE0o_T?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGst4wWsAE0o_T.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaGst4wWsAE0o_T?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HaGst4yW4AAfMlN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGst4yW4AAfMlN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaGst4yW4AAfMlN?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaGst4zXAAAJUZa?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-22T01:16:08+00:00](<https://x.com/i/status/2135182569318621424>)
 
