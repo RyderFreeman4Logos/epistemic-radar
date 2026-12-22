@@ -53,6 +53,7 @@
 - [That Tiny Note of Discord — LessWrong](That-Tiny-Note-of-Discord-LessWrong--5bbc4b3316b48097.md)
 - [The Bedrock of Fairness — LessWrong](The-Bedrock-of-Fairness-LessWrong--8f6a22dc9b22fb72.md)
 - [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
+- [The Gift We Give To Tomorrow — LessWrong](The-Gift-We-Give-To-Tomorrow-LessWrong--b75bf2f4e4ff9c34.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [The Magnitude of His Own Folly — LessWrong](The-Magnitude-of-His-Own-Folly-LessWrong--8b45cc2dc99786fe.md)
 - [The Meaning of Right — LessWrong](The-Meaning-of-Right-LessWrong--7e5472dc4f53acf9.md)

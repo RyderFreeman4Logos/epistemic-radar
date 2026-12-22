@@ -128,6 +128,7 @@
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](QuaRot-Outlier-Free-4-Bit-Inference-in-Rotated-LLMs--50944e32342addf1.md)
 - [Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition](Qwen-Image-Layered-Towards-Inherent-Editability-via-Layer-Decomposition--d2eadc54bbd1f650.md)
+- [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RWKV-7 "Goose" with Expressive Dynamic State Evolution](RWKV-7-Goose-with-Expressive-Dynamic-State-Evolution--4cd8a1c1328a1afe.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
 - [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)

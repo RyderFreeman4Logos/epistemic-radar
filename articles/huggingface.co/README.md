@@ -37,6 +37,7 @@
 - [HC-Cascade v4.0 — Qwen4-35B-A3B - a 0xBakeer Collection](HC-Cascade-v4-0-Qwen4-35B-A3B-a-0xBakeer-Collection--95b0e19ea07978e6.md)
 - [How caching works · Hugging Face](How-caching-works-Hugging-Face--796ce2ccb8ba11a4.md)
 - [Hugging Face – The AI community building the future.](Hugging-Face-The-AI-community-building-the-future--42f7fbc9d1757046.md)
+- [Hy-MT3 - a tencent Collection](Hy-MT3-a-tencent-Collection--cb96daa12c067f65.md)
 - [Hy-MT3 - a tencent Collection](Hy-MT3-a-tencent-Collection--4150c1ca1440b22f.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--08a2f7ca52ff1dde.md)
 - [Hy4-flash: EXL3 - a 0xBakeer Collection](Hy4-flash-EXL3-a-0xBakeer-Collection--73f668a3551f134a.md)
