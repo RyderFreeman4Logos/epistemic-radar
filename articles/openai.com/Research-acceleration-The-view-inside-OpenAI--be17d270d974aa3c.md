@@ -1,0 +1,11 @@
+# Research acceleration: The view inside OpenAI
+
+<https://openai.com/index/research-acceleration-view-inside-openai/>
+
+摘要 · 网站简介或正文摘录
+
+> Inside OpenAI, coding agents are reshaping AI research. Explore early data on agent usage, experiment velocity, task complexity, and research acceleration.
+
+提及这篇文章的推文 · [2097733214303645729](https://x.com/i/status/2097733214303645729)
+
+归档文件 SHA-256 `65e85d3ce2d815183a56a8fd2f8af53e4b6fc7e44480209348b4d64c37db6f00`

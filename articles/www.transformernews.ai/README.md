@@ -6,3 +6,4 @@
 - [Jensen Huang should resign](Jensen-Huang-should-resign--7913f29bfe4062b4.md)
 - [The contradictions of Jensen Huang](The-contradictions-of-Jensen-Huang--027c7ecdffafaf84.md)
 - [The “guerilla warrior” who taught OpenAI to fight](The-guerilla-warrior-who-taught-OpenAI-to-fight--27feee0c45dc5fb1.md)
+- [To stop AI cheating, we need to fix shoddy training environments](To-stop-AI-cheating-we-need-to-fix-shoddy-training-environments--79743402a030d4d5.md)

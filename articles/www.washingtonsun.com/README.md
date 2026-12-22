@@ -1,5 +1,6 @@
 # www.washingtonsun.com
 
+- [Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages](Bank-CEOs-NSA-Tell-Congress-That-AI-Driven-Patches-Are-Behind-Outages--ef1dc1363dc90809.md)
 - [Democrats Are Reviewing a Plan to Investigate Corporate America](Democrats-Are-Reviewing-a-Plan-to-Investigate-Corporate-America--29019fbf3bc76b27.md)
 - [Early State Primary Voters Are Deeply Skeptical of AI](Early-State-Primary-Voters-Are-Deeply-Skeptical-of-AI--03472403d8e1aa28.md)
 - [Jamie Dimon Warns Senators of AI’s New Threats to Encryption](Jamie-Dimon-Warns-Senators-of-AI-s-New-Threats-to-Encryption--da7e4400619bc52c.md)

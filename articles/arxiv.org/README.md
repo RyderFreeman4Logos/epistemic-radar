@@ -157,3 +157,4 @@
 - [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](Why-JEPA-and-LeJEPA-Can-Fail-at-Every-Global-Optimum-A-Mathematical-Impossibility-Result-for-Predictive-Representation-L--2c7eaae6ebc2fdcd.md)
 - [Will releasing the weights of future large language models grant widespread access to pandemic agents?](Will-releasing-the-weights-of-future-large-language-models-grant-widespread-access-to-pandemic-agents--35cb2759057e829e.md)
 - [YaRN: Efficient Context Window Extension of Large Language Models](YaRN-Efficient-Context-Window-Extension-of-Large-Language-Models--021ecc8cb34e2fbb.md)
+- [gpt-oss-120b &amp; gpt-oss-20b Model Card](gpt-oss-120b-gpt-oss-20b-Model-Card--a10f26968a03428f.md)

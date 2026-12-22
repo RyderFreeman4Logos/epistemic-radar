@@ -108,6 +108,7 @@
 - [kindlingai/Qwen4-35B-A3B-exlr8-k2-k3-k4 · Hugging Face](kindlingai-Qwen4-35B-A3B-exlr8-k2-k3-k4-Hugging-Face--71e19bfe9b76a591.md)
 - [kindlingai/glm-5.3-exlr8-k2-k3-k4 · Hugging Face](kindlingai-glm-5-3-exlr8-k2-k3-k4-Hugging-Face--90a508413e44211f.md)
 - [kindlingai/glm-5.3-flash-exlr8-k2-k3-k4 at v0.3](kindlingai-glm-5-3-flash-exlr8-k2-k3-k4-at-v0-3--74291b9242340d4e.md)
+- [llmsforall/Millie-2-Q3 · Hugging Face](llmsforall-Millie-2-Q3-Hugging-Face--23b6f66b674b75e8.md)
 - [luka0x12/Lyra-326M-Instruct · Hugging Face](luka0x12-Lyra-326M-Instruct-Hugging-Face--97554d1520037dce.md)
 - [luka0x12/Lyra-326M-base · Hugging Face](luka0x12-Lyra-326M-base-Hugging-Face--7b0a610d01775fd0.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q4_K_M-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q4-K-M-GGUF-Hugging-Face--f41b2fe3702aec1e.md)
