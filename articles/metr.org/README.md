@@ -18,4 +18,5 @@
 - [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](Measuring-the-Impact-of-Early-2025-AI-on-Experienced-Open-Source-Developer-Productivity--ea3e8f6ca91c7dba.md)
 - [Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)](Review-of-the-Misalignment-in-high-stakes-settings-section-in-Anthropic-s-Risk-Report-August-2026--c738f5e967e81e8b.md)
 - [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)
+- [Summary of our gpt-oss methodology review](Summary-of-our-gpt-oss-methodology-review--5f52fed51ead373c.md)
 - [Task-Completion Time Horizons of Frontier AI Models](Task-Completion-Time-Horizons-of-Frontier-AI-Models--16fd3d84c515c939.md)

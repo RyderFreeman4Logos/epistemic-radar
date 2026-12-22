@@ -7,6 +7,7 @@
 - [Anthropic](Anthropic--f34aa5118b56ade9.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--af880437a75f9de7.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--003f7ce33060888b.md)
+- [Product Engineer, Finetuning](Product-Engineer-Finetuning--5aa15f6db7d47516.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)
 - [Research Engineer / Research Scientist, Finetuning](Research-Engineer-Research-Scientist-Finetuning--34b862c240df31ef.md)
 - [Research Engineer/Research Scientist, Computer Use](Research-Engineer-Research-Scientist-Computer-Use--fa5f71eb7cad03f8.md)

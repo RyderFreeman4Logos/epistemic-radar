@@ -17,6 +17,7 @@
 - [Report on the PRC’s Transnational Repression and Malign Influence in 2025](Report-on-the-PRC-s-Transnational-Repression-and-Malign-Influence-in-2025--44105620013371f3.md)
 - [Tenstorrent Tech Talk #2 (2025/07/16 17:30〜)](Tenstorrent-Tech-Talk-2-2025-07-16-17-30--5885ff8b3d86231d.md)
 - [Tenstorrent Tech Talk #3 (2025/09/11 17:30〜)](Tenstorrent-Tech-Talk-3-2025-09-11-17-30--edd119910255602b.md)
+- [The AI Doc: Or How I Became an Apocaloptimist (2026)](The-AI-Doc-Or-How-I-Became-an-Apocaloptimist-2026--4f27c7e53c2fecae.md)
 - [The UFLPA’s Tricky New Priority: A Chemical That Seeps into Laptops and Apparel and Disappears](The-UFLPA-s-Tricky-New-Priority-A-Chemical-That-Seeps-into-Laptops-and-Apparel-and-Disappears--7eff5aa9395982bb.md)
 - [To counter China’s coercion of Taiwan, we must track it better | The Strategist](To-counter-China-s-coercion-of-Taiwan-we-must-track-it-better-The-Strategist--49fa718eec130426.md)
 - [Verify to continue](Verify-to-continue--d10408913cbd09f8.md)
