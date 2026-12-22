@@ -87,6 +87,7 @@
 - [Language Modelling with Pixels](Language-Modelling-with-Pixels--fff8c3bffc3f7915.md)
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)
+- [Latent Feedback Is a Compute and Data Amplifier](Latent-Feedback-Is-a-Compute-and-Data-Amplifier--00073ad318ab8a97.md)
 - [LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics](LeJEPA-Provable-and-Scalable-Self-Supervised-Learning-Without-the-Heuristics--d0dedf1cb660b950.md)
 - [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](LeWorldModel-Stable-End-to-End-Joint-Embedding-Predictive-Architecture-from-Pixels--f1903545f9edce20.md)
 - [Learning to Discover Interesting Mathematics](Learning-to-Discover-Interesting-Mathematics--00e3d6290b277c25.md)
