@@ -187,6 +187,7 @@
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
 - [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](Transformers-are-SSMs-Generalized-Models-and-Efficient-Algorithms-Through-Structured-State-Space-Duality--0c47ea4675bf3dd1.md)
 - [Transformers without Normalization](Transformers-without-Normalization--8af305d28db451e2.md)
+- [Unbundling Multimodal Vision Encoding](Unbundling-Multimodal-Vision-Encoding--6b047681bc25651f.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)
 - [Unsupervised part representation by Flow Capsules](Unsupervised-part-representation-by-Flow-Capsules--049b18761c4bcee8.md)
