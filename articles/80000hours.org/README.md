@@ -1,4 +1,5 @@
 # 80000hours.org
 
 - [Carl Shulman on the economy and national security after AGI (Part 1) | 80,000 Hours](Carl-Shulman-on-the-economy-and-national-security-after-AGI-Part-1-80-000-Hours--79a9f5ec81454c66.md)
+- [Jan Leike on OpenAI's massive push to make superintelligence safe in 4 years or less | 80,000 Hours](Jan-Leike-on-OpenAI-s-massive-push-to-make-superintelligence-safe-in-4-years-or-less-80-000-Hours--78b8b124dc82e737.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead | 80,000 Hours](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead-80-000-Hours--ca2dd507bc71f0d5.md)

@@ -6,4 +6,5 @@
 - [BAAJA Will Unlock Cheaper and Faster Transportation Projects](BAAJA-Will-Unlock-Cheaper-and-Faster-Transportation-Projects--229ddfac3d36b902.md)
 - [BAAJA’s Implications for Permitting Data Centers on Federal Land](BAAJA-s-Implications-for-Permitting-Data-Centers-on-Federal-Land--42b56b66ffd29d40.md)
 - [BAAJA’s Reforms Help Reduce Wildfire Risk](BAAJA-s-Reforms-Help-Reduce-Wildfire-Risk--03c132ba97e0a4d0.md)
+- [Breaking the NEPA Litigation Doom Loop](Breaking-the-NEPA-Litigation-Doom-Loop--bead41226234a8cd.md)
 - [How to Secure the DNA Supply Chain](How-to-Secure-the-DNA-Supply-Chain--4b5e19ca395e5886.md)
