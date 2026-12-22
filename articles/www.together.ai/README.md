@@ -4,3 +4,4 @@
 - [Introducing Hurdle: Run agent evals on your API, skills, and docs](Introducing-Hurdle-Run-agent-evals-on-your-API-skills-and-docs--823791a70272584d.md)
 - [Kimi K3.1 Pro API: Pricing, Benchmarks &amp; Docs | Together AI](Kimi-K3-1-Pro-API-Pricing-Benchmarks-Docs-Together-AI--38b2dccb84ddba55.md)
 - [Qwen3.8 27B API: Pricing, Benchmarks &amp; Docs | Together AI](Qwen3-8-27B-API-Pricing-Benchmarks-Docs-Together-AI--df8462585f4fdcbf.md)
+- [Together Post-Training: RL and SFT for Open Models | Together AI](Together-Post-Training-RL-and-SFT-for-Open-Models-Together-AI--ae3682a4f5f1f737.md)

@@ -5,3 +5,4 @@
 - [Is a new job in Rep. Moran’s office a sign Congress is staffing up on AI?](Is-a-new-job-in-Rep-Moran-s-office-a-sign-Congress-is-staffing-up-on-AI--ca7a77d046d359b6.md)
 - [Jensen Huang should resign](Jensen-Huang-should-resign--7913f29bfe4062b4.md)
 - [The contradictions of Jensen Huang](The-contradictions-of-Jensen-Huang--027c7ecdffafaf84.md)
+- [The “guerilla warrior” who taught OpenAI to fight](The-guerilla-warrior-who-taught-OpenAI-to-fight--27feee0c45dc5fb1.md)

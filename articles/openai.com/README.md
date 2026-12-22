@@ -78,6 +78,7 @@
 - [Perplexity and Intelligence](Perplexity-and-Intelligence--1df8c4ddfaf2f373.md)
 - [Possible unverbalized collusion in confession monitors](Possible-unverbalized-collusion-in-confession-monitors--246ca2ae19fef0df.md)
 - [Preserving human understanding in the age of superintelligence](Preserving-human-understanding-in-the-age-of-superintelligence--af3a85be1b2c1ca2.md)
+- [Previewing GPT-5.6 Sol: a next-generation model](Previewing-GPT-5-6-Sol-a-next-generation-model--238c8d8bf6e82e96.md)
 - [Priorities and principles for effective third party assessments](Priorities-and-principles-for-effective-third-party-assessments--75bd4cfd04f13714.md)
 - [Research Engineer / Research Scientist / AI Systems Engineer, RSI](Research-Engineer-Research-Scientist-AI-Systems-Engineer-RSI--a126fa9a3d4289f3.md)
 - [Research Program Manager, Frontier Assurance](Research-Program-Manager-Frontier-Assurance--6f7b3a849f3bc4fa.md)

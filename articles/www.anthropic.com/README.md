@@ -5,6 +5,7 @@
 - [An update on Claude Code quality reports](An-update-on-Claude-Code-quality-reports--0817f4ca347754c5.md)
 - [Anthropic Economic Index data release: December 2026](Anthropic-Economic-Index-data-release-December-2026--d45b7e372b6c2dbe.md)
 - [Anthropic Economic Index report: Undercurrents](Anthropic-Economic-Index-report-Undercurrents--aa3f083048a4981c.md)
+- [Anthropic files S-1 with the SEC for proposed initial public offering](Anthropic-files-S-1-with-the-SEC-for-proposed-initial-public-offering--9a064d95901e645e.md)
 - [Anthropic is donating $20 million to Public First Action](Anthropic-is-donating-20-million-to-Public-First-Action--f3105fa45f2f9c0d.md)
 - [Anthropic partners with the Gates Foundation](Anthropic-partners-with-the-Gates-Foundation--d6f6970b30183c40.md)
 - [Anthropic prices initial public offering](Anthropic-prices-initial-public-offering--e308a84a77ae00d8.md)
