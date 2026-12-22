@@ -189,6 +189,7 @@
 - [Titans: Learning to Memorize at Test Time](Titans-Learning-to-Memorize-at-Test-Time--d68f2d3cf9bdfb4a.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [Topological Invariance and Breakdown in Learning](Topological-Invariance-and-Breakdown-in-Learning--63a8095e5125e1a7.md)
+- [Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](Toward-a-Science-of-RL-Dynamics-Introducing-Trait-Selection-Decomposition--c1c0a4b3d5aab86e.md)
 - [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)

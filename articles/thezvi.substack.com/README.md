@@ -157,6 +157,7 @@
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--2a159f3d7bb26e19.md)
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--dbdbbd8127414b8d.md)
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--21c1bd3a9e7b641b.md)
+- [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--b91b40b653bdcdca.md)
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--9672368b3651f21c.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--28bea77cda0b8676.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--c28539ef27a42a6b.md)

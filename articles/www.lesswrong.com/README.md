@@ -12,6 +12,7 @@
 - [Aiming at the Target — LessWrong](Aiming-at-the-Target-LessWrong--31b7dbb409871e28.md)
 - [An Alien God — LessWrong](An-Alien-God-LessWrong--78e23d92ec9c3e96.md)
 - [Anthropomorphic Optimism — LessWrong](Anthropomorphic-Optimism-LessWrong--200d5720ba49bd3c.md)
+- [Assessing Kurzweil predictions about 2019: the results — LessWrong](Assessing-Kurzweil-predictions-about-2019-the-results-LessWrong--ec233cebc1dc906f.md)
 - [By Which It May Be Judged — LessWrong](By-Which-It-May-Be-Judged-LessWrong--c29699195cebdff7.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
