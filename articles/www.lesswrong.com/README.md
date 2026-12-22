@@ -74,6 +74,7 @@
 - [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
 - [The Dark Art of Frame-Forcing — LessWrong](The-Dark-Art-of-Frame-Forcing-LessWrong--f9169e55e55f5baf.md)
 - [The Design Space of Minds-In-General — LessWrong](The-Design-Space-of-Minds-In-General-LessWrong--03f7ec4f831584fe.md)
+- [The Fun Theory Sequence — LessWrong](The-Fun-Theory-Sequence-LessWrong--9fda82184437ee5d.md)
 - [The Gift We Give To Tomorrow — LessWrong](The-Gift-We-Give-To-Tomorrow-LessWrong--b75bf2f4e4ff9c34.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [The Magnitude of His Own Folly — LessWrong](The-Magnitude-of-His-Own-Folly-LessWrong--8b45cc2dc99786fe.md)
