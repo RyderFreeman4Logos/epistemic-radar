@@ -69,6 +69,7 @@
 - [GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references](GitHub-nihui-h3-ncnn-vulkan-ncnn-implementation-of-MiniMax-H3-for-video-and-stereo-audio-generation-from-text-keyframes--2775f1a3524077b9.md)
 - [GitHub - ocx-lab/ocdde: An Open Drug Design Flow Harness](GitHub-ocx-lab-ocdde-An-Open-Drug-Design-Flow-Harness--ec436df1e0559ae5.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
+- [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
 - [GitHub - openartifactsai/open-artifacts-orca: Open Artifacts plugin for Orca](GitHub-openartifactsai-open-artifacts-orca-Open-Artifacts-plugin-for-Orca--5dc60d9e8f3c0182.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--a3f3964dc45d2740.md)
 - [GitHub - openartifactsai/open-artifacts: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sl](GitHub-openartifactsai-open-artifacts-Open-agent-and-model-agnostic-artifacts-all-saved-locally-as-plain-files-edit-comm--f09487d1ebbc4be2.md)

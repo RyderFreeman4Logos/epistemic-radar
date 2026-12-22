@@ -14,4 +14,5 @@
 - [Maniac (miniseries) - Wikipedia](Maniac-miniseries-Wikipedia--5719314bb1016ecc.md)
 - [Moravec's paradox - Wikipedia](Moravec-s-paradox-Wikipedia--ef7849371d8c98d3.md)
 - [Project Prevention - Wikipedia](Project-Prevention-Wikipedia--3e6cadf963451b5e.md)
+- [Riemann hypothesis - Wikipedia](Riemann-hypothesis-Wikipedia--4a2dc7c76bbcbd0b.md)
 - [Stag hunt - Wikipedia](Stag-hunt-Wikipedia--4320b456ecd71e02.md)
