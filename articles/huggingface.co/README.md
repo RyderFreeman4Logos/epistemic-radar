@@ -75,6 +75,7 @@
 - [orcarouter/Qwen4-35B-A3B-abliterated · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-Hugging-Face--5d51d01ed1ca1bdc.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-GGUF · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-GGUF-Hugging-Face--e18241903b95ae06.md)
 - [orcarouter/Qwen4-35B-A3B-abliterated-MLX · Hugging Face](orcarouter-Qwen4-35B-A3B-abliterated-MLX-Hugging-Face--4ad934ec2f09726c.md)
+- [raulwesche/Qwen4-35B-A3B-EXL3-2.56bpw · Hugging Face](raulwesche-Qwen4-35B-A3B-EXL3-2-56bpw-Hugging-Face--de6da51965ca4a29.md)
 - [sojufx/Qwen4-35B-A3B-Lean-NVFP4 · Hugging Face](sojufx-Qwen4-35B-A3B-Lean-NVFP4-Hugging-Face--e2dc71b626aac1e9.md)
 - [sophronresearch/pander-score · Datasets at Hugging Face](sophronresearch-pander-score-Datasets-at-Hugging-Face--1dab11f14a199abd.md)
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-3.35bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-3-35bpw-Hugging-Face--8fdf910f343f7c64.md)
