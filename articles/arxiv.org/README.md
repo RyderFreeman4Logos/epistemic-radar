@@ -184,6 +184,7 @@
 - [VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models](VPTQ-Extreme-Low-bit-Vector-Post-Training-Quantization-for-Large-Language-Models--f40724bef4331180.md)
 - [Value Residual Learning](Value-Residual-Learning--6d2dc1bd9365a63e.md)
 - [Verification methods for international AI agreements](Verification-methods-for-international-AI-agreements--1b3d5e4e4ae62d22.md)
+- [Verifying Restrictions on Frontier AI Research](Verifying-Restrictions-on-Frontier-AI-Research--980ec0276fb1b0e6.md)
 - [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](Waiting-for-Gödel-Do-Self-Improving-Agents-Improve-at-Improving--f2047e18e75caa8e.md)
 - [Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](Watch-Your-Norms-On-Test-Time-Expert-Reduction-in-Multilingual-MoEs--3ef0003c053deda1.md)

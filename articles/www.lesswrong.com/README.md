@@ -26,6 +26,7 @@
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
+- [Is Morality Given? — LessWrong](Is-Morality-Given-LessWrong--4d2cc7ed89c3482f.md)
 - [Is Morality Preference? — LessWrong](Is-Morality-Preference-LessWrong--7c3a6b39f94a2be0.md)
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)
 - [Magical Categories — LessWrong](Magical-Categories-LessWrong--9fe173dd38e93b0d.md)
