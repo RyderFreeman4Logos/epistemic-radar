@@ -6,3 +6,4 @@
 - [Will the Future Fund pay a prize for p(AGI before 2043) &lt; 10%?](Will-the-Future-Fund-pay-a-prize-for-p-AGI-before-2043-10--c4db0d0b1f272176.md)
 - [Will the Future Fund pay a prize for p(AGI before 2100) &lt; 30%?](Will-the-Future-Fund-pay-a-prize-for-p-AGI-before-2100-30--a34cc2e8aceea21d.md)
 - [Will the Future Fund pay a prize for p(misalignment x-risk|AGI) &lt; 7%?](Will-the-Future-Fund-pay-a-prize-for-p-misalignment-x-risk-AGI-7--ef94d08846fb439c.md)
+- [Will the worst day in cyber security in 2026 be after 10/21/2026?](Will-the-worst-day-in-cyber-security-in-2026-be-after-10-21-2026--b617408132bd0996.md)

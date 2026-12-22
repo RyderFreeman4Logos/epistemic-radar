@@ -86,6 +86,7 @@
 - [Scaling Looped Language Models: Regularization and Efficiency in Depth](Scaling-Looped-Language-Models-Regularization-and-Efficiency-in-Depth--340544e65d6204be.md)
 - [Scaling Vision Transformers to 22 Billion Parameters](Scaling-Vision-Transformers-to-22-Billion-Parameters--4c6bf300e6d45ea9.md)
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
+- [Scheming AIs: Will AIs fake alignment during training in order to get power?](Scheming-AIs-Will-AIs-fake-alignment-during-training-in-order-to-get-power--ad8b09f4eba993b3.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
 - [Simplified State Space Layers for Sequence Modeling](Simplified-State-Space-Layers-for-Sequence-Modeling--5eb8f64c9014d225.md)

@@ -17,5 +17,6 @@
 - [How to evaluate an agent skill - Langfuse](How-to-evaluate-an-agent-skill-Langfuse--39ddb2bd4120eacb.md)
 - [LLM Evaluation: Methods and Best Practices - Langfuse](LLM-Evaluation-Methods-and-Best-Practices-Langfuse--17fa7a096f227db0.md)
 - [Link skills to Langfuse traces - Langfuse](Link-skills-to-Langfuse-traces-Langfuse--0c1820b7e8d57a8c.md)
+- [Steal our eval setup for chat agents - Langfuse](Steal-our-eval-setup-for-chat-agents-Langfuse--d50c4a707cf7661a.md)
 - [Systematic Evaluation of AI Agents - Langfuse](Systematic-Evaluation-of-AI-Agents-Langfuse--ca3aae7b66c0cd8d.md)
 - [What does a good trace look like? - Langfuse](What-does-a-good-trace-look-like-Langfuse--2c3a8c440f8ef12b.md)
