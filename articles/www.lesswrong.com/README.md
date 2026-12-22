@@ -16,6 +16,7 @@
 - [Could Anything Be Right? — LessWrong](Could-Anything-Be-Right-LessWrong--f6a3aba938c49ebe.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
+- [Efficient Cross-Domain Optimization — LessWrong](Efficient-Cross-Domain-Optimization-LessWrong--29845ca34cb837fb.md)
 - [Fake Morality — LessWrong](Fake-Morality-LessWrong--61ab2e4e85fe3a0a.md)
 - [Fake Optimization Criteria — LessWrong](Fake-Optimization-Criteria-LessWrong--0af77d78863a297c.md)
 - [Fake Utility Functions — LessWrong](Fake-Utility-Functions-LessWrong--677c1223aaa48489.md)

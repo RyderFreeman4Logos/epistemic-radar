@@ -37,6 +37,7 @@
 - [BlackwellBoy/Qwen4-35B-A3B-BE · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-Hugging-Face--6019fe7f20d7b886.md)
 - [BlackwellBoy/Qwen4-35B-A3B-BE-GGUF · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-GGUF-Hugging-Face--4ee2d6bdaf1c5a33.md)
 - [BlackwellBoy/Qwen4-35B-A3B-BE-NVFP4 · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-NVFP4-Hugging-Face--bcc6be2994f0a89a.md)
+- [BlackwellBoy/Qwen4-35B-A3B-BE-Spark · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-BE-Spark-Hugging-Face--3a372af09f9512ff.md)
 - [BlackwellBoy/Qwen4-35B-A3B-Swift-Getaway · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-Swift-Getaway-Hugging-Face--b6cdf2797bb7300c.md)
 - [BlackwellBoy/Qwen4-35B-A3B-The-Italian-Job · Hugging Face](BlackwellBoy-Qwen4-35B-A3B-The-Italian-Job-Hugging-Face--3129fe2c3991a1c5.md)
 - [BoldingBuilds/orcarouter_GLM-5.3-Flash-Uncensored-GGUF · Hugging Face](BoldingBuilds-orcarouter-GLM-5-3-Flash-Uncensored-GGUF-Hugging-Face--9359fc3554b47b8e.md)
