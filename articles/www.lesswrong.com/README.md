@@ -44,6 +44,7 @@
 - [Meta-Honesty: Firming Up Honesty Around Its Edge-Cases — LessWrong](Meta-Honesty-Firming-Up-Honesty-Around-Its-Edge-Cases-LessWrong--c3459b3e76f8087e.md)
 - [Mirrors and Paintings — LessWrong](Mirrors-and-Paintings-LessWrong--97d5ccf948a17f96.md)
 - [Mixed Reference: The Great Reductionist Project — LessWrong](Mixed-Reference-The-Great-Reductionist-Project-LessWrong--6f50cda75328a36b.md)
+- [Models endorse different views on AI policy to different users — LessWrong](Models-endorse-different-views-on-AI-policy-to-different-users-LessWrong--82ba6307a6760cd9.md)
 - [Moral Complexities — LessWrong](Moral-Complexities-LessWrong--3602901eb95ced4f.md)
 - [Moral Error and Moral Disagreement — LessWrong](Moral-Error-and-Moral-Disagreement-LessWrong--f11682c3d968b606.md)
 - [Morality as Fixed Computation — LessWrong](Morality-as-Fixed-Computation-LessWrong--ba35985ddfcf3737.md)

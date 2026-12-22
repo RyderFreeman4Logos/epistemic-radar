@@ -119,6 +119,7 @@
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--e8e72353d5f6befb.md)
 - [aakaashj/GLM-5.3-Flash-Uncensored-Aakaash-TFQ3 · Hugging Face](aakaashj-GLM-5-3-Flash-Uncensored-Aakaash-TFQ3-Hugging-Face--b3139528d0fffaac.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
+- [aj9o9/Qwen3.8-27B-DSpine-b16-GGUF · Hugging Face](aj9o9-Qwen3-8-27B-DSpine-b16-GGUF-Hugging-Face--2e4ce6ac350d5ce3.md)
 - [akhilaaa3/qwen4-35b-looped-vs-stock-eval · Datasets at Hugging Face](akhilaaa3-qwen4-35b-looped-vs-stock-eval-Datasets-at-Hugging-Face--1c9416193977035f.md)
 - [alesha-pro/Looped-Qwen3.8-Flash-Next · Hugging Face](alesha-pro-Looped-Qwen3-8-Flash-Next-Hugging-Face--04b3a6d174689e60.md)
 - [alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF · Hugging Face](alesha-pro-Qwen3-8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF-Hugging-Face--f94c227715628e4b.md)
