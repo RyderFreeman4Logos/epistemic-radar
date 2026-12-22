@@ -104,6 +104,7 @@
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
 - [The Impact of Positional Encoding on Length Generalization in Transformers](The-Impact-of-Positional-Encoding-on-Length-Generalization-in-Transformers--a13f7641434b811f.md)
+- [The Local Interaction Basis: Identifying Computationally-Relevant and Sparsely Interacting Features in Neural Networks](The-Local-Interaction-Basis-Identifying-Computationally-Relevant-and-Sparsely-Interacting-Features-in-Neural-Networks--947aef39b2ae9fc0.md)
 - [The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A"](The-Reversal-Curse-LLMs-trained-on-A-is-B-fail-to-learn-B-is-A--8382b8c91d71fa2a.md)
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
