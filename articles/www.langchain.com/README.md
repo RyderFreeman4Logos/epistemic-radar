@@ -10,6 +10,7 @@
 - [From tasks to goals](From-tasks-to-goals--8f04818f54f6aea1.md)
 - [Goal Engineering](Goal-Engineering--65922cfb61a324a6.md)
 - [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents](How-to-Build-Proactive-Always-On-Agents-with-the-Schedules-SDK-in-Managed-Agents--303fee02dded6440.md)
+- [How we built Agent Builder’s memory | Building memory into your agents](How-we-built-Agent-Builder-s-memory-Building-memory-into-your-agents--afa81dc699d5abdf.md)
 - [How we built LangChain’s GTM Agent](How-we-built-LangChain-s-GTM-Agent--27f2f50d69e9ceef.md)
 - [How we rebuilt LangSmith Chat into a persistent agent](How-we-rebuilt-LangSmith-Chat-into-a-persistent-agent--58926af85402ff21.md)
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)

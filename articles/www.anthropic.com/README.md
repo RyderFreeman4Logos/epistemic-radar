@@ -47,6 +47,7 @@
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [LLMs are making formal software verification feasible at a much larger scale](LLMs-are-making-formal-software-verification-feasible-at-a-much-larger-scale--f6a301346a05e615.md)
+- [Making frontier cybersecurity capabilities available to defenders](Making-frontier-cybersecurity-capabilities-available-to-defenders--fe5168dbfadecfd8.md)
 - [Measurements for understanding the pace of AI development inside frontier labs](Measurements-for-understanding-the-pace-of-AI-development-inside-frontier-labs--044e6af5229b5573.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Migrating our Messages API to Rust](Migrating-our-Messages-API-to-Rust--69fbec9981f84b43.md)

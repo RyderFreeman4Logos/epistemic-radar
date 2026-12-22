@@ -5,5 +5,6 @@
 - [How US Military Dominance Unravels China’s War Machine](How-US-Military-Dominance-Unravels-China-s-War-Machine--950d1c5900ff1ae4.md)
 - [Human Rights, Washington’s Underused Strategic Weapon Against Beijing](Human-Rights-Washington-s-Underused-Strategic-Weapon-Against-Beijing--0498f10f52c763dd.md)
 - [Michael Sobolik](Michael-Sobolik--a9e65513f8ec1f21.md)
+- [Olivia Enos](Olivia-Enos--256339f0ce2f403d.md)
 - [Prioritizing Political Prisoner Advocacy Across China](Prioritizing-Political-Prisoner-Advocacy-Across-China--83c2e359c07f4c36.md)
 - [Taiwan’s Security Needs for the Next US Administration](Taiwan-s-Security-Needs-for-the-Next-US-Administration--4f4591f29c29b896.md)

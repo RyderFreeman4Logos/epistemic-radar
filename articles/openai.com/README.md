@@ -39,6 +39,7 @@
 - [Introducing GPT‑6.3 Astra](Introducing-GPT-6-3-Astra--1a6b30badb691c99.md)
 - [Introducing Images 2.6](Introducing-Images-2-6--9e49ad7916ca6612.md)
 - [Introducing OpenAI](Introducing-OpenAI--f6a8cf3f8d5d6a89.md)
+- [Introducing OpenAI o1](Introducing-OpenAI-o1--e108a617cf6bc64f.md)
 - [Introducing OpenAI o3 and o4-mini](Introducing-OpenAI-o3-and-o4-mini--bf92f3d905c3de0d.md)
 - [Introducing Superalignment](Introducing-Superalignment--8304aaa7d7d9e410.md)
 - [Introducing Superalignment](Introducing-Superalignment--41000216ddbfc99d.md)
