@@ -55,6 +55,7 @@
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)
+- [The next generation of game development](The-next-generation-of-game-development--20a821444f3f684f.md)
 - [The silent consensus](The-silent-consensus--184d931227f2504d.md)
 - [The silent consensus](The-silent-consensus--9adace783a79978c.md)
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)

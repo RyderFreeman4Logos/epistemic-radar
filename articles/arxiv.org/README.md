@@ -59,6 +59,7 @@
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Preprint. Under review.](Preprint-Under-review--2e1be351e995d16a.md)
+- [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
 - [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](ReelCodeBench-Can-Frontier-LLMs-Edit-What-They-Rebuild--8e45880ae0cf7c4b.md)
 - [Risks from Learned Optimization in Advanced Machine Learning Systems](Risks-from-Learned-Optimization-in-Advanced-Machine-Learning-Systems--c4858d4ef280d8e6.md)
