@@ -139,6 +139,7 @@
 - [Release TandemEngine 0.18.2 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-2-TandemLLM-TandemEngine--4cd7b9f2750f2966.md)
 - [Release TandemEngine 0.22.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-22-0-TandemLLM-TandemEngine--8faacfebcdaaf652.md)
 - [Release TandemEngine 0.23.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-23-0-TandemLLM-TandemEngine--1d7179ef06d0d444.md)
+- [Release TandemEngine 0.25.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-25-0-TandemLLM-TandemEngine--0caf61549ffc491a.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)

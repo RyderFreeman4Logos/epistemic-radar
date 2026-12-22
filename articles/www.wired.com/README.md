@@ -4,4 +4,5 @@
 - [Can OpenAI’s ‘Master of Disaster’ Fix AI’s Reputation Crisis?](Can-OpenAI-s-Master-of-Disaster-Fix-AI-s-Reputation-Crisis--08a29f9189944ce8.md)
 - [Inside Anthropic’s First Developer Day, Where AI Agents Took Center Stage](Inside-Anthropic-s-First-Developer-Day-Where-AI-Agents-Took-Center-Stage--0355ae49ceda54e8.md)
 - [One of AI’s Fiercest Critics Says All the Doom Talk Is ‘Meant to Distract Us’](One-of-AI-s-Fiercest-Critics-Says-All-the-Doom-Talk-Is-Meant-to-Distract-Us--61e3a7e76f360cca.md)
+- [OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity](OpenAI-s-President-Gave-Millions-to-Trump-He-Says-It-s-for-Humanity--8b619ea8ebab8ea8.md)
 - [Worry About Misuse of AI, Not Superintelligence](Worry-About-Misuse-of-AI-Not-Superintelligence--742d623ff6766c90.md)
