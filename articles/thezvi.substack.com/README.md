@@ -1,5 +1,6 @@
 # thezvi.substack.com
 
+- [AI #173: AI Pauses](AI-173-AI-Pauses--611e023cda691fba.md)
 - [AI #195: Opening Bell](AI-195-Opening-Bell--7a575b049417e226.md)
 - [AI #195: Opening Bell](AI-195-Opening-Bell--4f1bc804d7f90920.md)
 - [AI #197: Beware the Handover](AI-197-Beware-the-Handover--44fdf71423a37588.md)
