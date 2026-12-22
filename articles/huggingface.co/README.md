@@ -47,6 +47,7 @@
 - [MicaQuant/DeepSeek-V4.1-Flash-1214-DSpark-MRE · Hugging Face](MicaQuant-DeepSeek-V4-1-Flash-1214-DSpark-MRE-Hugging-Face--4163028edb9aa80b.md)
 - [Morrowmake/Inkling-2-Mini-FITQ-4.70bpw-Morrowmake · Hugging Face](Morrowmake-Inkling-2-Mini-FITQ-4-70bpw-Morrowmake-Hugging-Face--c0a32b4f118271b0.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)
+- [NaturalScale (Natural Scale)](NaturalScale-Natural-Scale--31cd6f64980e25a7.md)
 - [Negix/Foveated-HyperPixel-300M-Base · Hugging Face](Negix-Foveated-HyperPixel-300M-Base-Hugging-Face--a6c26c802f4a8f71.md)
 - [Negix/Foveated-HyperPixel-300M-MiniR1 · Hugging Face](Negix-Foveated-HyperPixel-300M-MiniR1-Hugging-Face--87d3c91154729a14.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--64035e2fd892557f.md)

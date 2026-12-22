@@ -61,6 +61,7 @@
 - [Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild](Hy-MT3-More-Accurate-Robust-and-Practical-Multilingual-Translation-Models-in-the-Wild--6826d89e53aa3a3e.md)
 - [Hyper-Connections](Hyper-Connections--0a95634f93c6de0e.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
+- [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](IndexCache-Accelerating-Sparse-Attention-via-Cross-Layer-Index-Reuse--83ebd2c533647e5d.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
 - [It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization](It-s-All-Connected-A-Journey-Through-Test-Time-Memorization-Attentional-Bias-Retention-and-Online-Optimization--1b17ddee7a6b9255.md)
 - [JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](JIT-Agent-Scaling-Harness-Intelligence-via-Just-in-Time-Harness-Evolution--a7512088b4188821.md)
