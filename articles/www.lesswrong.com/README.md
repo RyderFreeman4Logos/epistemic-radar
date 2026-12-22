@@ -34,6 +34,7 @@
 - [The Moral Void — LessWrong](The-Moral-Void-LessWrong--d7642d9961667bc0.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
+- [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
 - [Value is Fragile — LessWrong](Value-is-Fragile-LessWrong--acb02402de7f2722.md)

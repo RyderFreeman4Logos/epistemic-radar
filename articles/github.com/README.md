@@ -57,6 +57,7 @@
 - [GitHub - bohr109/cs329z-learning-notes: Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for build](GitHub-bohr109-cs329z-learning-notes-Unofficial-community-study-wiki-for-Stanford-s-CS-329Z-lecture-guides-field-notes-a--6e1f7f894ebe4b77.md)
 - [GitHub - book-into-code/xiyouji: 用 Rust 重写《西游记》｜逐回可读、逐幕可执行的中文章回小说](GitHub-book-into-code-xiyouji-用-Rust-重写-西游记-逐回可读-逐幕可执行的中文章回小说--4d0d273a8e379337.md)
 - [GitHub - chingswy/unrender: Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstructio](GitHub-chingswy-unrender-Agent-skill-that-turns-a-photo-into-Blender-Python-code-then-renders-it-photorealistically-in-C--051ceb5e5e73128a.md)
+- [GitHub - cyberdaddyleo/workstation-teacher: 教师班主任工作台：给当班主任、也教课的老师。管理课表、进度、作业、成绩、考勤和值日，设计教案和互动课件。用班级大屏展示班级荣誉、成绩汇报、日常班务和月度工作。包含题库、知识库、工作手册和 AI 助手。双击 HTM](GitHub-cyberdaddyleo-workstation-teacher-教师班主任工作台-给当班主任-也教课的老师-管理课表-进度--5e6cb2bc67c5745e.md)
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
