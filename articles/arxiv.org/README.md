@@ -100,6 +100,7 @@
 - [The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A"](The-Reversal-Curse-LLMs-trained-on-A-is-B-fail-to-learn-B-is-A--8382b8c91d71fa2a.md)
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
+- [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
