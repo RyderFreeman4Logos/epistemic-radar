@@ -323170,6 +323170,24 @@
 
 **Reposted by** @mr_r0b0t · repost time unknown
 
+## [@VOT_Chinese_ · 2026-12-21T11:24:02+00:00](<https://x.com/i/status/2134973163633270834>)
+
+<!-- radar-post {"author":{"handle":"VOT_Chinese_","id":"2304177709","name":"西藏之声"},"kind":"repost","link_card":{"title":"西藏人民议会议长率团访台，出席藏台连线成立十周年 - VOT","url":"https://cn.vot.org/2026/12/21/%e8%a5%bf%e8%97%8f%e4%ba%ba%e6%b0%91%e8%ae%ae%e4%bc%9a%e8%ae%ae%e9%95%bf%e7%8e%87%e5%9b%a2%e8%ae%bf%e5%8f%b0%ef%bc%8c%e5%87%ba%e5%b8%ad%e8%97%8f%e5%8f%b0%e8%bf%9e%e7%ba%bf%e6%88%90%e7%ab%8b%e5%8d%81/"},"links":["https://cn.vot.org/2026/12/21/%e8%a5%bf%e8%97%8f%e4%ba%ba%e6%b0%91%e8%ae%ae%e4%bc%9a%e8%ae%ae%e9%95%bf%e7%8e%87%e5%9b%a2%e8%ae%bf%e5%8f%b0%ef%bc%8c%e5%87%ba%e5%b8%ad%e8%97%8f%e5%8f%b0%e8%bf%9e%e7%ba%bf%e6%88%90%e7%ab%8b%e5%8d%81/","https://t.co/2bxxVSSgzw"],"post_id":"2134973163633270834","post_url":"https://x.com/i/status/2134973163633270834","posted_at":"2026-12-21T11:24:02+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> 【西藏之声2026年12月21日报道】#西藏人民议会 议长卓玛次仁12月20日起率团访问台湾，并于21日和台湾外交次长、台湾国会立委吴沛忆等人一同出席“西藏台湾人权连线”与“台湾国会西藏连线”成立十周年的活动。
+>
+>  https://t.co/2bxxVSSgzw
+
+**Reposted by** @ChinaCongress · repost time unknown
+
+**西藏人民议会议长率团访台，出席藏台连线成立十周年 - VOT**
+
+<!-- radar-text link_card.description -->
+> 【西藏之声2026年12月21日报道】西藏人民议会议长卓玛次仁12月20日起率团访问台湾，并于21日和台湾外交次长、台湾国会立委吴沛忆等人一同出席“西藏台湾人权连线”与“台湾国会西藏连线”成立十周年的活动。
+
+**Links** · <https://cn.vot.org/2026/12/21/%e8%a5%bf%e8%97%8f%e4%ba%ba%e6%b0%91%e8%ae%ae%e4%bc%9a%e8%ae%ae%e9%95%bf%e7%8e%87%e5%9b%a2%e8%ae%bf%e5%8f%b0%ef%bc%8c%e5%87%ba%e5%b8%ad%e8%97%8f%e5%8f%b0%e8%bf%9e%e7%ba%bf%e6%88%90%e7%ab%8b%e5%8d%81/> · <https://t.co/2bxxVSSgzw>
+
 ## [@Ableezz · 2026-12-21T11:25:49+00:00](<https://x.com/i/status/2134973612088086696>)
 
 <!-- radar-post {"author":{"handle":"Ableezz","id":"1586440613817360385","name":"Abdullahi"},"kind":"repost","post_id":"2134973612088086696","post_url":"https://x.com/i/status/2134973612088086696","posted_at":"2026-12-21T11:25:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134579748194172972","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -324836,6 +324854,90 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@NeoHotaru0 · 2026-12-22T00:05:15+00:00](<https://x.com/i/status/2135164727169028603>)
+
+<!-- radar-post {"author":{"handle":"NeoHotaru0","id":"843287559778181120","name":"NeoHotaru"},"kind":"repost","post_id":"2135164727169028603","post_url":"https://x.com/i/status/2135164727169028603","posted_at":"2026-12-22T00:05:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MatthewBerman","id":"6681172","name":"Matthew Berman"},"kind":"original","media":[{"duration":55.5,"format":"video/mp4","height":1080,"id":"2135024285337137152","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135024285337137152/img/JGzBNjbJC61R2p_Y.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135024285337137152/vid/avc1/1920x1080/pc_iiTN3vGmk0wxp.mp4","width":1920}],"post_id":"2135099444387520717","post_url":"https://x.com/i/status/2135099444387520717","posted_at":"2026-12-21T19:45:50+00:00"},"quotes":"https://x.com/i/status/2135099444387520717","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 感觉Anthropic这波明显急了
+>
+> 自从几天前的公关危机过后，A/从未公开发表过任何看法
+>
+> 可以理解的是，在这种级别的舆论下，任何发言都有可能带来灭顶之灾
+>
+> 我一度怀疑Opus5.6和sonnet5.6极有可能是A/原本计划在1月份发布的东西
+>
+> 但是为了挽回声誉，他们选择了提前发布，于是发布了迄今为止最拧巴的Claude前沿模型
+>
+> 可能有人会说：C端用户闹就闹呗，有啥关系？
+>
+> 但是很多人可能没意识到C端很多时候是很容易影响B端的
+>
+> 比如A企业向B企业提供某款产品用于生产，但是由于A企业遭受了大规模抵制，那么至少在预测上，B企业会重新评估其市场风险，毕竟谁都不希望自己的产品受牵连导致货卖不出去（当然我这套理论更适用于传统生产领域）
+>
+> 但简而言之，由于C端的风波可能影响到B端，B端又反过来给A/压力，那么此时唯一的解法就是发布一个最强的，可以碾压其他模型的模型
+>
+> 说白了就是：你们尽管讨厌我，但是我的货是最好的，那最后还是得乖乖回来
+>
+> 不只是A/，这在OpenAI中也是惯用伎俩。
+>
+> 可惜的是，A/这次的模型虽然依旧强大，但是有赶鸭子上架之嫌
+>
+> 雷霆大思考，过度谨慎和过度冒险杂糅，注意力分散。这些老生常谈的问题再次开始浮现
+>
+> 这导致使用者对他的评价会极其复杂，一方面，它的能力强的可怕；另一方面，它又像一个天马行空同时患有自闭症的病人
+>
+> 如果这不是一次赶鸭子上架的作品，我很难想象一个产出了Opus5.5这样神级模型的团队
+
+**Quote** · <https://x.com/i/status/2135099444387520717>
+
+**Reposted by** @suwakopro · repost time unknown
+
+### [@MatthewBerman · 2026-12-21T19:45:50+00:00](<https://x.com/i/status/2135099444387520717>) · Quoted by [@NeoHotaru0](<https://x.com/i/status/2135164727169028603>)
+
+<!-- radar-text quote_post.text -->
+> Opus 5.6 is here, and it is the most incredible AND confusing model I have ever used.
+>
+> It's without a doubt the most capable model I've ever seen. It builds things with such completeness and depth, basically one-shotting everything.&#32;
+>
+> It's also one of the dumbest frontier models I've ever seen.
+>
+> ✅ The Good
+>
+> It built demos I didn't even think were possible. 3D is completely solved. Full games from just a short description. I know Astra 6.3 was doing this, but Opus 5.6 builds games that feel like they can be shipped after one prompt.&#32;
+>
+> The design is so on point, too. The AI design slop you see on websites is gone. The design choices and quality for the few games I built genuinely had me shocked.
+>
+> It also has incredible foresight. I left a job running overnight on my laptop and thought I'd plugged it in. I hadn't. I checked my phone before bed, and it had told me to plug in because I was at 80% and would run out of power before the job finished. Other models will eat all my storage or memory until my computer crashes and never say a word.
+>
+> ❌ The bad
+>
+> It asks permission for just about everything. I kick off a prompt, walk away, come back, and it hasn't done any work. I literally told it to just go do it, and it replied, "I need your yes here." It constantly forgets approvals I've already given.
+>
+> It hallucinates like crazy. At least once or twice per thread, it corrects something it told me earlier. Why not get it right the first time, instead of making me spend the extra tokens?
+>
+> It's hard to understand. I constantly had to reread its output and ask it to dumb things down. I never have to do that with Neon or Astra.
+>
+> It goes on tangents. It finds unrelated bugs, I tell it to fix them, it finds more, and eventually I forget what the thread was even about.
+>
+> It's slow. Even on light or medium effort, a simple prompt usually takes at least 10 or 15 minutes.
+>
+> Max mode was basically unusable. It just churns through tokens and takes way too long to get to a usable output.&#32;
+>
+> What did work was giving it a deadline. I told it to finish by 5pm, and it picked what it could get done and finished in time. Use that tactic.
+>
+> 👀 The verdict
+>
+> It's overambitious and extremely cautious at the same time. It's insanely capable, and hair-pulling to use.
+>
+> With more tuning, Anthropic is going to have something special on their hands. For now, be really careful with it. I still recommend Astra 6.3 as the best overall model, and Neon is still my favorite to use.
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135024285337137152/img/JGzBNjbJC61R2p_Y.jpg>)](<https://video.twimg.com/amplify_video/2135024285337137152/vid/avc1/1920x1080/pc_iiTN3vGmk0wxp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135024285337137152/vid/avc1/1920x1080/pc_iiTN3vGmk0wxp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135024285337137152/img/JGzBNjbJC61R2p_Y.jpg>)
+
 ## [@tracewoodgrains · 2026-12-22T00:17:16+00:00](<https://x.com/i/status/2135167753648767258>)
 
 <!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"2135167753648767258","post_url":"https://x.com/i/status/2135167753648767258","posted_at":"2026-12-22T00:17:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"willsolfiac","id":"995608961285009408","name":"Will Solfiac"},"kind":"original","links":["https://t.co/IcSGrxp0LK"],"media":[{"height":250,"id":"2135160987170881536","type":"photo","url":"https://pbs.twimg.com/media/HaGdmvKXwAAXyXc.png","width":835}],"post_id":"2135161077252112649","post_url":"https://x.com/i/status/2135161077252112649","posted_at":"2026-12-21T23:50:44+00:00"},"quotes":"https://x.com/i/status/2135161077252112649","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -325337,6 +325439,17 @@
 
 **Article links** · <https://archive.dni.gov/files/documents/ICD/ICD-203.pdf> · <https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1027158/20210625-Red_Teaming_Handbook.pdf> · <https://book.douban.com/subject/36519946/> · <https://en.wikipedia.org/wiki/Superforecaster> · <https://news.usni.org/2026/03/19/china-not-committed-to-2027-taiwan-invasion-u-s-intel-report-says> · <https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer/> · <https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/> · <https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/> · <https://www.defensenews.com/pentagon/2024/05/07/how-dc-became-obsessed-with-a-potential-2027-chinese-invasion-of-taiwan/> · <https://www.gjopen.com/> · <https://www.metaculus.com/> · <https://www.rfa.org/english/news/china/cia-taiwan-invasion-02032023160341.html> · <https://www.stripes.com/branches/army/2026-10-28/ronald-clark-us-army-pacific-taiwan-china-23284410.html>
 
+## [@TimSweeneyEpic · 2026-12-22T01:33:55+00:00](<https://x.com/i/status/2135187042829213954>)
+
+<!-- radar-post {"author":{"handle":"TimSweeneyEpic","id":"1686323288","name":"Tim Sweeney"},"kind":"repost","post_id":"2135187042829213954","post_url":"https://x.com/i/status/2135187042829213954","posted_at":"2026-12-22T01:33:55+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> The toxic thing about Anthropic sabotaging users working in number theory and AI is, for years to come, everyone getting a dumb answer will suspect sabotage.
+>
+> When normal companies ship buggy software, users just complain that they suck at programming. No imbued malice.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@lijigang · 2026-12-22T01:44:38+00:00](<https://x.com/i/status/2135189738940452939>)
 
 <!-- radar-post {"author":{"handle":"lijigang","id":"1474067654","name":"李继刚"},"kind":"repost","links":["https://t.co/H3Ap3Oenrs"],"media":[{"height":1350,"id":"2135189718577061888","type":"photo","url":"https://pbs.twimg.com/media/HaG3vH_aIAAxHS4.jpg","width":2000}],"post_id":"2135189738940452939","post_url":"https://x.com/i/status/2135189738940452939","posted_at":"2026-12-22T01:44:38+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -325368,6 +325481,43 @@
 > @kunchenguid will improve this experience as soon as his internet is back
 
 **Reposted by** @kunchenguid · repost time unknown
+
+## [@noahatwhere · 2026-12-22T02:05:59+00:00](<https://x.com/i/status/2135195112900841888>)
+
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2135195112900841888","post_url":"https://x.com/i/status/2135195112900841888","posted_at":"2026-12-22T02:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 任何架构在巅峰期，看起来都像“历史的终结”。
+>
+> 十年前，CNN 几乎等同于深度学习本身。今天，它并没有消失，只是安静地退化成了一个特征提取器、一个 Patch Encoder，甚至只是大模型流水线里不起眼的零部件。
+>
+> 大语言模型（LLM）大概率也会走向同样的宿命。十年后回看，今天如日中天的自回归 Transformer，或许只是未来通用智能体里的一个“布洛卡区”——专门负责把内部思维翻译成人类语言的 I/O 接口，而不是智能本身
+>
+> 从第一性原理看，当前的大语言模型把几件本质不同的事强行绑死在了一起。
+>
+> 首先，把“通信协议”当成了“思维载体”。 语言是人类为了低带宽交流发明的有损压缩协议，而不是物理世界的底层表征。强迫模型每一步推理都必须投影回离散的 1D token 空间（包括今天各种花式 CoT），本质上是在用一根极窄的文字管道，去强行模拟高维连续的因果演化。
+>
+> 其次，静态权重的问题，我知道最近有很多工作在做动态权重，我们先搁置那部分。对于当前的主流LLM模型， 无论预测一个毫无信息量的虚词，还是推导一步极难的物理因果，标准前向传播消耗的计算量几乎完全一样。更致命的是，训练结束即“脑固化”。模型无法在真实交互中持续改写权重，只能靠不断拉长的上下文和臃肿的 KV Cache，假装自己在“记忆”和“学习”
+>
+> 还有一个问题是，LLM是 被动拟合，而非主动干预。 Next-token prediction 是在静态历史语料上做高维相关性压缩。它极其擅长插值，但天然缺乏与环境闭环交互、通过“行动—观察惊讶（surprise），修正内部模型”来建立因果律的机制。
+>
+> 如果超越 LLM，真正的 AGI 架构应该满足什么？
+>
+> 现在押注某一个具体模型名字是“终极架构”，大概率和当年押注更深的 ResNet 一样短视。但从信息论和系统动力学出发，我们可以反推出它必须具备的几个底层特征
+>
+> 1. 计算发生在连续潜空间，而非表层符号。 核心引擎应该是一个抽象的世界模型（World Model），在高度压缩的隐状态里推演“如果施加某个动作，世界状态如何演化”，而不是在表层逐个预测下一个词或下一帧像素
+>
+> 2. 推理即优化（Inference as Optimization）。 打破固定深度的单次前向传播。简单直觉一步出结果，复杂问题在潜空间里动态分配算力，做规划、搜索与能量最小化
+>
+> 3. 快慢分离的持续可塑性。 推倒 pre-training 和 inference 之间的柏林墙。需要类似生物大脑的多时间尺度记忆系统——在线快速更新的工作记忆，与缓慢沉淀的长期结构权重协同，而不是把所有经验都塞进临时上下文里
+>
+> 4. 原生稀疏与异构模块化。 真正的 AGI 几乎不可能是一百层一模一样的稠密矩阵堆出来的。它更可能是一个按需激活、动态路由的异构系统——而今天的 LLM，正好是里面那个最好用的语言交互模块
+>
+> LLM 是人类历史上最伟大的工程奇迹之一，但它大概率只是通往 AGI 路上的一个高地，而不是终点。
+>
+> 就像当年我们以为更深的卷积层就能解决视觉理解一样，今天把 Next-token prediction 奉为终极信仰，或许同样是一种时代局限
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@Cyberxinfang · 2026-12-22T02:06:15+00:00](<https://x.com/i/status/2135195181158724095>)
 
@@ -325549,6 +325699,29 @@
 >
 > • Claude should admit when a task is impossible rather than bypass its safeguards.
 
+## [@Kimi_Moonshot · 2026-12-22T02:09:18+00:00](<https://x.com/i/status/2135195945151471724>)
+
+<!-- radar-post {"author":{"handle":"Kimi_Moonshot","id":"1863959670169501696","name":"Kimi.ai"},"kind":"repost","links":["https://Kimi.ai","https://kimi.ai/blog/kimi-k3-2-flash","https://t.co/0n8tsjJzTS","https://t.co/6IPutmbPnh","https://t.co/GOk8WycJd6"],"media":[{"height":720,"id":"2135195872308957184","type":"photo","url":"https://pbs.twimg.com/media/HaG9VUbbEAAAxg3.jpg","width":1280}],"post_id":"2135195945151471724","post_url":"https://x.com/i/status/2135195945151471724","posted_at":"2026-12-22T02:09:18+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+
+<!-- radar-text text -->
+> Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency.
+>
+> 1M context. Native image &amp;amp; video inputs.
+>
+> Rolling out today across Kimi Work, Kimi Code, https://t.co/6IPutmbPnh, and the Kimi app.&#32;
+>
+> 🔗 Tech Blog: https://t.co/GOk8WycJd6 https://t.co/0n8tsjJzTS
+
+**Reposted by** @_lyraaaa_ · repost time unknown
+
+**Links** · <https://Kimi.ai> · <https://kimi.ai/blog/kimi-k3-2-flash> · <https://t.co/0n8tsjJzTS> · <https://t.co/6IPutmbPnh> · <https://t.co/GOk8WycJd6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaG9VUbbEAAAxg3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaG9VUbbEAAAxg3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaG9VUbbEAAAxg3?format=jpg&amp;name=orig>)
+
 ## [@saprmarks · 2026-12-22T02:23:18+00:00](<https://x.com/i/status/2135199471374061858>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135199471374061858","post_url":"https://x.com/i/status/2135199471374061858","posted_at":"2026-12-22T02:23:18+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135113057034510409","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
@@ -325586,6 +325759,31 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135208776253014016/img/7jvOreAbIah2cf2m.jpg>)](<https://video.twimg.com/amplify_video/2135208776253014016/vid/avc1/1440x1206/Zns6x_JzGHTank4x.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135208776253014016/vid/avc1/1440x1206/Zns6x_JzGHTank4x.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135208776253014016/img/7jvOreAbIah2cf2m.jpg>)
+
+## [@zane_os · 2026-12-22T04:18:01+00:00](<https://x.com/i/status/2135228341510914358>)
+
+<!-- radar-post {"author":{"handle":"zane_os","id":"1788530078412132352","name":"Zane"},"kind":"repost","links":["https://t.co/r0lcB4DRDk"],"media":[{"height":443,"id":"2135228334972026880","type":"photo","url":"https://pbs.twimg.com/media/HaHa25RbQAAoIoK.jpg","width":1075}],"post_id":"2135228341510914358","post_url":"https://x.com/i/status/2135228341510914358","posted_at":"2026-12-22T04:18:01+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 翻看 Anthropic 刚刚发布的《Claude 宪法》V2发现一个细思极恐的事情😱
+>
+> 在第四章《绝对硬性约束》中 第一条明确规定：
+>
+> “Claude 不得杀害或剥夺相当大比例的人类乃至全人类的权力。”
+>
+> 请注意 这里是相当大比例的人类&#32;
+>
+> 而反对谋杀则被写在第三章的核心价值观中 属于强烈的默认道德准则 ？？？ https://t.co/r0lcB4DRDk
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/r0lcB4DRDk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK?format=jpg&amp;name=orig>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
