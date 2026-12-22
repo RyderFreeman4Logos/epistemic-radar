@@ -37,6 +37,7 @@
 - [Introducing GPT-Live-1.2 with full-duplex video](Introducing-GPT-Live-1-2-with-full-duplex-video--54074e258ff9ea75.md)
 - [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](Introducing-GPT-6-2-Cyber-and-cyber-critical-models-in-Daybreak--3c9afade59e15c89.md)
 - [Introducing GPT‑6.3 Astra](Introducing-GPT-6-3-Astra--1a6b30badb691c99.md)
+- [Introducing Images 2.6](Introducing-Images-2-6--9e49ad7916ca6612.md)
 - [Introducing OpenAI](Introducing-OpenAI--f6a8cf3f8d5d6a89.md)
 - [Introducing OpenAI o3 and o4-mini](Introducing-OpenAI-o3-and-o4-mini--bf92f3d905c3de0d.md)
 - [Introducing Superalignment](Introducing-Superalignment--8304aaa7d7d9e410.md)

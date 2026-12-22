@@ -10,5 +10,6 @@
 - [Pretraining progress is mostly coming from data](Pretraining-progress-is-mostly-coming-from-data--8a3fcaf7c7bc5106.md)
 - [Ryan Greenblatt – What happens once AI can automate AI research?](Ryan-Greenblatt-What-happens-once-AI-can-automate-AI-research--ac4c4eb6f0c418cd.md)
 - [The Rise and Fall of Agent Civilizations](The-Rise-and-Fall-of-Agent-Civilizations--b74188c782fbd754.md)
+- [The avalanche that hit math is coming for AI development](The-avalanche-that-hit-math-is-coming-for-AI-development--579aa129bfed87fd.md)
 - [What fully automated firms will look like](What-fully-automated-firms-will-look-like--96a7c4b76bcbb903.md)
 - [Why I don’t think AGI is right around the corner](Why-I-don-t-think-AGI-is-right-around-the-corner--083717e0203fbb52.md)

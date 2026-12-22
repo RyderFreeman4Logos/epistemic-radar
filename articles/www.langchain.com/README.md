@@ -14,6 +14,7 @@
 - [How we rebuilt LangSmith Chat into a persistent agent](How-we-rebuilt-LangSmith-Chat-into-a-persistent-agent--58926af85402ff21.md)
 - [Introducing Dynamic Subagents in Deep Agents](Introducing-Dynamic-Subagents-in-Deep-Agents--f27164f724f79fa3.md)
 - [LangChain: The open agent platform to own your intelligence](LangChain-The-open-agent-platform-to-own-your-intelligence--43e98c38a6c67f47.md)
+- [New context engineering challenges in late 2026](New-context-engineering-challenges-in-late-2026--f5efa1f91d2ffd55.md)
 - [Revamping Skills in Deep Agents](Revamping-Skills-in-Deep-Agents--d89ca29fbd41ee94.md)
 - [The five components of building a "company harness"](The-five-components-of-building-a-company-harness--b40efbfe152fce1a.md)
 - [What It Actually Takes to Build on the Second Frontier of Intelligence](What-It-Actually-Takes-to-Build-on-the-Second-Frontier-of-Intelligence--7d06ef404ce7a899.md)

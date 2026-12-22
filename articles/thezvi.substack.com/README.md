@@ -53,6 +53,7 @@
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--83aa90c1cc373481.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--f1667241f9d524ee.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--57eeba6368b1ffe3.md)
+- [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--49a9fbca4ee48d59.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--4774f4e4d6ff2ec4.md)
 - [An Alien Mind: Jakub Pachocki Warns Us](An-Alien-Mind-Jakub-Pachocki-Warns-Us--816f376ba200011f.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)
