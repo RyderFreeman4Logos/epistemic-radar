@@ -324003,16 +324003,38 @@
 
 ## [@coldniko · 2026-12-21T18:34:08+00:00](<https://x.com/i/status/2135081398927265908>)
 
-<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2135081398927265908","post_url":"https://x.com/i/status/2135081398927265908","posted_at":"2026-12-21T18:34:08+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2135081398927265908","post_url":"https://x.com/i/status/2135081398927265908","posted_at":"2026-12-21T18:34:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"original","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.37","https://t.co/rw6wKBZgt3"],"media":[{"height":1800,"id":"2135078453250494464","type":"photo","url":"https://pbs.twimg.com/media/HaFSioWWEAAkUrD.jpg","width":3200}],"post_id":"2135081395479248949","post_url":"https://x.com/i/status/2135081395479248949","posted_at":"2026-12-21T18:34:07+00:00"},"reply_to":"https://x.com/i/status/2135081395479248949","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > Huge thank you to every contributor to Strata. It really shows it's not a product but a community trying to get more out of their hardware 🥳 ...
 >
 > Keep me and my agents going full throttle by buying me a coffee here: https://t.co/lM7Qmve06t
 
+**Reply to** · <https://x.com/i/status/2135081395479248949>
+
 **Reposted by** @Chinese_XU · repost time unknown
 
 **Links** · <https://buymeacoffee.com/strataengine> · <https://t.co/lM7Qmve06t>
+
+### [@coldniko · 2026-12-21T18:34:07+00:00](<https://x.com/i/status/2135081395479248949>) · Reply context for [@coldniko](<https://x.com/i/status/2135081398927265908>)
+
+<!-- radar-text reply_post.text -->
+> Huge update for Qwen4-35B-A3B on Strata 🫡
+>
+> - 200+ PR's and various issues merged with the help of @BlasczykZachary @cobrax91310 @RubenTorney&#32;
+> - Incredible performance boosts on major quants
+> - Redesigned concurrency architecture to support up to 64 users at once on hardware you already own.
+> - My personal favourite is GSQ-RCO Q4_K_S with BF16 Table. It has incredible speed and unmatched quality.
+>
+> Read more: https://t.co/rw6wKBZgt3
+
+**Links** · <https://github.com/Niko1221/Strata/releases/tag/v0.2.37> · <https://t.co/rw6wKBZgt3>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFSioWWEAAkUrD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFSioWWEAAkUrD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFSioWWEAAkUrD?format=jpg&amp;name=orig>)
 
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
