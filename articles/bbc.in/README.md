@@ -2,6 +2,7 @@
 
 - [Barclays cutting 5,000 jobs as it increases reliance on AI](Barclays-cutting-5-000-jobs-as-it-increases-reliance-on-AI--1b9b418179537441.md)
 - [Hong Kong police can now demand phone passwords under national security law](Hong-Kong-police-can-now-demand-phone-passwords-under-national-security-law--8459d9a1d6021529.md)
+- [Jason Arday research paper 'met academic standards' say Queen's University](Jason-Arday-research-paper-met-academic-standards-say-Queen-s-University--70e7d7fa2802c37b.md)
 - [Jason Arday research paper 'met academic standards' say Queen's University](Jason-Arday-research-paper-met-academic-standards-say-Queen-s-University--d8e5446c0954fa0c.md)
 - [家属指ChatGPT致儿子死亡 医生警告使用人工智能有风险 - BBC News 中文](家属指ChatGPT致儿子死亡-医生警告使用人工智能有风险-BBC-News-中文--3813986744fdf502.md)
 - [美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结 - BBC News 中文](美国多地举行悼念集会-遇害厨师梁杰财的家人呼吁团结-BBC-News-中文--6b2dae8ce526520d.md)

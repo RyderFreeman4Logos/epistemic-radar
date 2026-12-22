@@ -43,6 +43,7 @@
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
 - [GitHub - hxddh/s3-turbo-list: High-performance S3-compatible bucket listing, tracing, diffing, checkpoint/resume, and Parquet export tool](GitHub-hxddh-s3-turbo-list-High-performance-S3-compatible-bucket-listing-tracing-diffing-checkpoint-resume-and-Parquet-e--85447fb3080d4a26.md)
+- [GitHub - infinitary-labs/infinitary-apps: Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.](GitHub-infinitary-labs-infinitary-apps-Your-own-AI-studio-with-a-crew-of-AI-agents-Open-source-desktop-app-with-an-iPhon--0ed4f9cdd4a74c5a.md)
 - [GitHub - janestreet/agent_skills: Agent skills](GitHub-janestreet-agent-skills-Agent-skills--eee622834dd50702.md)
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)

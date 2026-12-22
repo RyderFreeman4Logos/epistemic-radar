@@ -2,6 +2,7 @@
 
 - [Active concealment of information](Active-concealment-of-information--c4b93d4a72296481.md)
 - [Anthropic Residency: Applications open for established technical leaders](Anthropic-Residency-Applications-open-for-established-technical-leaders--e5c38abab29a1269.md)
+- [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--128d9fec8fc1d2ad.md)
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)

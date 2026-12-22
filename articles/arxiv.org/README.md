@@ -65,6 +65,7 @@
 - [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)
 - [ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?](ReelCodeBench-Can-Frontier-LLMs-Edit-What-They-Rebuild--8e45880ae0cf7c4b.md)
 - [Risks from Learned Optimization in Advanced Machine Learning Systems](Risks-from-Learned-Optimization-in-Advanced-Machine-Learning-Systems--c4858d4ef280d8e6.md)
+- [Root Mean Square Layer Normalization](Root-Mean-Square-Layer-Normalization--d0023c41add26a80.md)
 - [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [SAM 3: Segment Anything with Concepts](SAM-3-Segment-Anything-with-Concepts--9224dd6f3c1ba769.md)
