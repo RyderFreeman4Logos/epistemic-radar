@@ -9,5 +9,6 @@
 - [Exclusive: Some Nvidia directors continue push to bring Huang back](Exclusive-Some-Nvidia-directors-continue-push-to-bring-Huang-back--1a1450d841440790.md)
 - [Exclusive: The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.](Exclusive-The-right-s-favorite-therapist-says-he-didn-t-use-AI-to-write-columns-Media-outlets-are-taking-his-word-for-it--d5e19d07a27cf386.md)
 - [Lawmakers pan Nvidia’s Huang after classified meeting](Lawmakers-pan-Nvidia-s-Huang-after-classified-meeting--46448983df056ffc.md)
+- [Leading progressive Democrat wants to make AI money toxic](Leading-progressive-Democrat-wants-to-make-AI-money-toxic--27d4d9c8e10617d5.md)
 - [Trump serious about Nvidia stake as White House monitors Huang](Trump-serious-about-Nvidia-stake-as-White-House-monitors-Huang--858d3efd9555460d.md)
 - [View: Britain’s AI testing agency outguns US](View-Britain-s-AI-testing-agency-outguns-US--3ad44041eca6559a.md)

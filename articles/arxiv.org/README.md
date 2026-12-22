@@ -17,6 +17,7 @@
 - [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution](CoEvo-RSI-A-Recursive-Self-Improvement-Framework-for-Long-Horizon-Model-Harness-Co-Evolution--1db4479800890fd3.md)
 - [CogView: Mastering Text-to-Image Generation via Transformers](CogView-Mastering-Text-to-Image-Generation-via-Transformers--6ac15cc830282e4c.md)
 - [Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs](Competition-Report-Finding-Universal-Jailbreak-Backdoors-in-Aligned-LLMs--bfe3d89e2dbdb0fe.md)
+- [Compute Requirements for Algorithmic Innovation in Frontier AI Models](Compute-Requirements-for-Algorithmic-Innovation-in-Frontier-AI-Models--e0b7fc75c69f31a2.md)
 - [Concrete Problems in AI Safety](Concrete-Problems-in-AI-Safety--cd3035dbef6c7b5b.md)
 - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](Conditional-Memory-via-Scalable-Lookup-A-New-Axis-of-Sparsity-for-Large-Language-Models--a08cdb16dc63ec78.md)
 - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](Constitutional-Classifiers-Efficient-Production-Grade-Defenses-against-Universal-Jailbreaks--b4539ad93e56f81e.md)

@@ -51,6 +51,7 @@
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](Introducing-Claude-Opus-5-6-and-Claude-Sonnet-5-6--5685e97eef09b169.md)
 - [Investigating three incidents in our cybersecurity evaluations](Investigating-three-incidents-in-our-cybersecurity-evaluations--8b96329aed14643e.md)
 - [Investigating unintended model actions in our evaluations and internal use](Investigating-unintended-model-actions-in-our-evaluations-and-internal-use--e53d362bf380fa3a.md)
+- [Investing in the public benefit](Investing-in-the-public-benefit--a0595c813318ccae.md)
 - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](Joint-statement-from-Anthropic-and-OpenAI-on-recent-advances-in-cryptography--4dc1b7a8c0508de0.md)
 - [Joint statement on transition to post-quantum cryptography](Joint-statement-on-transition-to-post-quantum-cryptography--f059aa0bec0fcff5.md)
 - [LLMs are making formal software verification feasible at a much larger scale](LLMs-are-making-formal-software-verification-feasible-at-a-much-larger-scale--f6a301346a05e615.md)

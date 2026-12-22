@@ -1,6 +1,7 @@
 # www.theguardian.com
 
 - [AI will help make a Nobel prize-winning discovery within a year, says Anthropic co-founder](AI-will-help-make-a-Nobel-prize-winning-discovery-within-a-year-says-Anthropic-co-founder--45a708568d247bbd.md)
+- [Bitcoin dips to lowest level in two years after encryption warnings stoke fear](Bitcoin-dips-to-lowest-level-in-two-years-after-encryption-warnings-stoke-fear--8900c3b1bc01befb.md)
 - [Burnham must change AI strategy to protect British people and jobs, says Kendall](Burnham-must-change-AI-strategy-to-protect-British-people-and-jobs-says-Kendall--8c63b9b187823d68.md)
 - [Chinese police contacted members of WeChat group after they discussed Melbourne vigil for HungryPanda rider](Chinese-police-contacted-members-of-WeChat-group-after-they-discussed-Melbourne-vigil-for-HungryPanda-rider--52dd1ab7f06af617.md)
 - [Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](Leading-Google-AI-researcher-resigns-warning-of-AI-Chernobyl-and-calling-for-slowdown--ffd356a741eaf93b.md)
