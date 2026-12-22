@@ -90,6 +90,7 @@
 - [Updating the alignment and AI R&amp;D risk assessments from our August Risk Report](Updating-the-alignment-and-AI-R-D-risk-assessments-from-our-August-Risk-Report--88ab0d834e140996.md)
 - [Usage Policy](Usage-Policy--34cfa2c0e79e6367.md)
 - [Using Claude to find a new dwarf planet candidate in public telescope data](Using-Claude-to-find-a-new-dwarf-planet-candidate-in-public-telescope-data--0f2d1c782b0ce8d4.md)
+- [Using Claude to reduce the attack surface of code](Using-Claude-to-reduce-the-attack-surface-of-code--483ab5238e88e578.md)
 - [Wellbeing and AI use: a study of 2,000 Claude users](Wellbeing-and-AI-use-a-study-of-2-000-Claude-users--8010028bca7526e4.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
 - [Where things stand with the Department of War](Where-things-stand-with-the-Department-of-War--d3ae286e89daf459.md)
