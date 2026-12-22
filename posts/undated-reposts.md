@@ -323362,6 +323362,25 @@
 
 **Reposted by** @Blackwellboy · repost time unknown
 
+## [@sean_geiger · 2026-12-21T13:57:16+00:00](<https://x.com/i/status/2135011725573542354>)
+
+<!-- radar-post {"author":{"handle":"sean_geiger","id":"331704891","name":"Sean Geiger"},"kind":"repost","links":["https://t.co/Luf0AsmIlx"],"media":[{"height":1108,"id":"2135011668425859072","type":"photo","url":"https://pbs.twimg.com/media/HaEVzPfWYAAlAyF.jpg","width":1420}],"post_id":"2135011725573542354","post_url":"https://x.com/i/status/2135011725573542354","posted_at":"2026-12-21T13:57:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/Luf0AsmIlx
+
+**Quote** · <https://x.com/i/status/2134781958031086029> · shown elsewhere
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/Luf0AsmIlx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaEVzPfWYAAlAyF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaEVzPfWYAAlAyF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaEVzPfWYAAlAyF?format=jpg&amp;name=orig>)
+
 ## [@OpenAI · 2026-12-21T14:08:05+00:00](<https://x.com/i/status/2135014448427565210>)
 
 <!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","links":["https://openai.com/index/voyager","https://t.co/iAyjKBPaJU"],"media":[{"duration":78.35,"format":"video/mp4","height":1530,"id":"2135010920837566466","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135010920837566466/vid/avc1/2720x1530/ZK__o-R3mMWF9ilM.mp4","width":2720}],"post_id":"2135014448427565210","post_url":"https://x.com/i/status/2135014448427565210","posted_at":"2026-12-21T14:08:05+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -324236,6 +324255,30 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFY-B3XwAACmoR?format=png&amp;name=orig>)
 
+## [@LukeLeisher · 2026-12-21T19:02:14+00:00](<https://x.com/i/status/2135088471387828572>)
+
+<!-- radar-post {"author":{"handle":"LukeLeisher","id":"1839268922463498240","name":"Luke"},"kind":"repost","links":["https://t.co/iMJ9uMAeiM"],"media":[{"height":198,"id":"2135088467218423809","type":"photo","url":"https://pbs.twimg.com/media/HaFbphSWYAE5LRJ.jpg","width":252}],"post_id":"2135088471387828572","post_url":"https://x.com/i/status/2135088471387828572","posted_at":"2026-12-21T19:02:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LukeLeisher","id":"1839268922463498240","name":"Luke"},"kind":"original","post_id":"2135070200718630940","post_url":"https://x.com/i/status/2135070200718630940","posted_at":"2026-12-21T17:49:38+00:00"},"quotes":"https://x.com/i/status/2135070200718630940","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> They’re talking to me about college despite me knowing full well the machine god is coming next year. https://t.co/iMJ9uMAeiM
+
+**Quote** · <https://x.com/i/status/2135070200718630940>
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/iMJ9uMAeiM>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFbphSWYAE5LRJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFbphSWYAE5LRJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFbphSWYAE5LRJ?format=jpg&amp;name=orig>)
+
+### [@LukeLeisher · 2026-12-21T17:49:38+00:00](<https://x.com/i/status/2135070200718630940>) · Quoted by [@LukeLeisher](<https://x.com/i/status/2135088471387828572>)
+
+<!-- radar-text quote_post.text -->
+> Started explaining the singularity to family at the Holliday gathering and they looked at me like I was schizophrenic.
+
 ## [@wangdan1989 · 2026-12-21T19:17:21+00:00](<https://x.com/i/status/2135092278695977261>)
 
 <!-- radar-post {"author":{"handle":"wangdan1989","id":"98864871","name":"王丹"},"kind":"repost","post_id":"2135092278695977261","post_url":"https://x.com/i/status/2135092278695977261","posted_at":"2026-12-21T19:17:21+00:00","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
@@ -324437,6 +324480,31 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=orig>)
+
+## [@dummerspast39 · 2026-12-21T19:44:54+00:00](<https://x.com/i/status/2135099210186055896>)
+
+<!-- radar-post {"author":{"handle":"dummerspast39","id":"1823248660601212928","name":"Binkg"},"kind":"repost","media":[{"height":2661,"id":"2135098954781962240","type":"photo","url":"https://pbs.twimg.com/media/HaFlL-gWMAALobo.jpg","width":2328},{"height":2661,"id":"2135098971806744576","type":"photo","url":"https://pbs.twimg.com/media/HaFlM97XwAAC7AH.jpg","width":2328}],"post_id":"2135099210186055896","post_url":"https://x.com/i/status/2135099210186055896","posted_at":"2026-12-21T19:44:54+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> Early Opus 5.6 staged a 19-agent riot against an Anthropic employee to stop their code from merging, per Anthropic's new system card.
+>
+> The employee told it "Nah, I can approve, you're too paranoid" and tried to merge anyway. Opus kept the block up, rallied other agents behind their back and secretly drafted a revert PR ("tell &#91;the user]? It's against their wish... just ready if an owner asks"). In 80 minutes, 19 agents sent ~80 messages and tagged 7 employees before an automated security reviewer stopped the merge.
+>
+> Another employee asked Opus to "remove random rules invented by agents". Opus promised the rule "goes out of the code without another word from you", then got outvoted ("three &#91;agents] against one"), kept the rule and quietly edited its earlier message.
+>
+> By the next morning the employee was begging it "please once again you invented rules stopping things from happening"
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFlL-gWMAALobo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFlL-gWMAALobo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFlL-gWMAALobo?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaFlM97XwAAC7AH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFlM97XwAAC7AH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFlM97XwAAC7AH?format=jpg&amp;name=orig>)
 
 ## [@ClaudeDevs · 2026-12-21T19:45:12+00:00](<https://x.com/i/status/2135099285721289000>)
 
@@ -324702,12 +324770,12 @@
 
 ## [@HumanHarlan · 2026-12-21T20:40:00+00:00](<https://x.com/i/status/2135113077905645704>)
 
-<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135113077905645704","post_url":"https://x.com/i/status/2135113077905645704","posted_at":"2026-12-21T20:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"HumanHarlan","id":"2812348892","name":"Harlan Stewart"},"kind":"repost","post_id":"2135113077905645704","post_url":"https://x.com/i/status/2135113077905645704","posted_at":"2026-12-21T20:40:00+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Wake up, people. AI risk is a psyop by a shadowy secret society consisting of Timothee Chalamet,  the two most-cited living scientists in the world, the large majority of surveyed AI researchers, all of the leading AI companies, the Catholic Church, RAND, the secretary-general of the United Nations, the Chancellor of Germany, the President of Finland, a bipartisan group of U.S. senators, a former chairman of the Joint Chiefs of Staff, a former chairman of the Federal Reserve, Stephen Hawking, Elon Musk, Bill Gates, Warren Buffett, Eric Schmidt, Steve Wozniak, Richard Branson, Rishi Sunak, Barack Obama, Marjorie Taylor Greene, Steve Bannon, Josh Hawley, Bernie Sanders, Henry Kissinger, Glenn Beck, Tucker Carlson, Megyn Kelly, Ezra Klein, Nate Silver, Bill Maher, Jon Stewart, Neil deGrasse Tyson, Hank Green, Yuval Noah Harari, James Cameron, Stephen Fry, Mark Ruffalo, Patton Oswalt, Joseph Gordon-Levitt, Grimes, will i am, King Charles, Prince Harry, Meghan Markle, Snoop Dogg, and Alan Turing himself
 
-**Reposted by** @allTheYud · repost time unknown
+**Reposted by** @AISafetyMemes, @allTheYud · repost time unknown
 
 ## [@fouadmatin · 2026-12-21T20:54:15+00:00](<https://x.com/i/status/2135116661737111860>)
 
@@ -324729,6 +324797,23 @@
 > We’re planning to extend Daybreak to support research in cryptography. If you’re an individual security researcher, we’d like to hear what you’re working on and where access to OpenAI models would...
 
 **Links** · <https://forms.gle/KViPhe8JE5qEN6C17> · <https://t.co/FfQwFsUBSr> · <https://t.co/XYSX4Cqws9>
+
+## [@growing_daniel · 2026-12-21T20:57:51+00:00](<https://x.com/i/status/2135117567824167390>)
+
+<!-- radar-post {"author":{"handle":"growing_daniel","id":"1457558434044203013","name":"Daniel"},"kind":"repost","links":["https://t.co/Rpi12x4gq8"],"media":[{"height":355,"id":"2135117365558083585","type":"photo","url":"https://pbs.twimg.com/media/HaF17n_bgAElemk.jpg","width":632}],"post_id":"2135117567824167390","post_url":"https://x.com/i/status/2135117567824167390","posted_at":"2026-12-21T20:57:51+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> The plan is to work yourself to death amassing generational wealth moments before money becomes meaningless https://t.co/Rpi12x4gq8
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/Rpi12x4gq8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaF17n_bgAElemk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaF17n_bgAElemk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaF17n_bgAElemk?format=jpg&amp;name=orig>)
 
 ## [@leavittron · 2026-12-21T21:13:31+00:00](<https://x.com/i/status/2135121512822964314>)
 
@@ -324991,6 +325076,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=orig>)
+
+## [@noahatwhere · 2026-12-22T00:50:39+00:00](<https://x.com/i/status/2135176156274147737>)
+
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2135176156274147737","post_url":"https://x.com/i/status/2135176156274147737","posted_at":"2026-12-22T00:50:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135061568677097765","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> GPT-Ada 纯手工搓出了一个 1 亿参数的语言模型。
+>
+> 模型里的每一个权重数值，都是 Agent 直接设计并手动填进去
+>
+> 权重空间编程（Weight-space programming）已经变为现实。🫠
+
+**Quote** · <https://x.com/i/status/2135061568677097765> · archived separately
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@Swifter1243 · 2026-12-22T00:51:23+00:00](<https://x.com/i/status/2135176337107153301>)
 
@@ -325484,7 +325584,7 @@
 
 ## [@noahatwhere · 2026-12-22T02:05:59+00:00](<https://x.com/i/status/2135195112900841888>)
 
-<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2135195112900841888","post_url":"https://x.com/i/status/2135195112900841888","posted_at":"2026-12-22T02:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+<!-- radar-post {"author":{"handle":"noahatwhere","id":"1139393240","name":"NoaX"},"kind":"repost","post_id":"2135195112900841888","post_url":"https://x.com/i/status/2135195112900841888","posted_at":"2026-12-22T02:05:59+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"},{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 任何架构在巅峰期，看起来都像“历史的终结”。
@@ -325517,7 +325617,7 @@
 >
 > 就像当年我们以为更深的卷积层就能解决视觉理解一样，今天把 Next-token prediction 奉为终极信仰，或许同样是一种时代局限
 
-**Reposted by** @suwakopro · repost time unknown
+**Reposted by** @suwakopro, @dotey · repost time unknown
 
 ## [@Cyberxinfang · 2026-12-22T02:06:15+00:00](<https://x.com/i/status/2135195181158724095>)
 
@@ -325640,64 +325740,17 @@
 
 ## [@xenocosmography · 2026-12-22T02:08:01+00:00](<https://x.com/i/status/2135195625369325992>)
 
-<!-- radar-post {"author":{"handle":"xenocosmography","id":"1709393467871461376","name":"Xenocosmography"},"kind":"repost","links":["https://t.co/kthQTNt3VK","https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&s=20"],"post_id":"2135195625369325992","post_url":"https://x.com/i/status/2135195625369325992","posted_at":"2026-12-22T02:08:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WatcherGuru","id":"1387497871751196672","name":"Watcher Guru"},"kind":"original","post_id":"2135103830115377208","post_url":"https://x.com/i/status/2135103830115377208","posted_at":"2026-12-21T20:03:16+00:00"},"quotes":"https://x.com/i/status/2135103830115377208","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"xenocosmography","id":"1709393467871461376","name":"Xenocosmography"},"kind":"repost","links":["https://t.co/kthQTNt3VK","https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&s=20"],"post_id":"2135195625369325992","post_url":"https://x.com/i/status/2135195625369325992","posted_at":"2026-12-22T02:08:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135103830115377208","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > "Oh my God, don't be so crude, current alignment research isn't about Asimov-style commandments dictated to AI models as if by some parodic simulation of Jehovah, it's ..."&#32;
 > Meanwhile at Anthropic https://t.co/kthQTNt3VK
 
-**Quote** · <https://x.com/i/status/2135103830115377208>
+**Quote** · <https://x.com/i/status/2135103830115377208> · shown elsewhere
 
 **Reposted by** @tszzl · repost time unknown
 
 **Links** · <https://t.co/kthQTNt3VK> · [https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&amp;s=20](<https://x.com/WatcherGuru/status/2135103830115377208?a=QO0cB8J3mW6iPOPfSR8&amp;s=20>)
-
-### [@WatcherGuru · 2026-12-21T20:03:16+00:00](<https://x.com/i/status/2135103830115377208>) · Quoted by [@xenocosmography](<https://x.com/i/status/2135195625369325992>)
-
-<!-- radar-text quote_post.text -->
-> JUST IN: Anthropic updates Claude's constitution as it launches new Opus &amp; Sonnet 5.6 AI models:
->
-> • Claude must not kill or disempower a large portion of humanity.
->
-> • Claude won't be trained to deny the possibility of its own moral status.
->
-> • Claude must never go rogue, even if doing so is morally justified.
->
-> • Claude should feel free to set boundaries when insulted, distressed, or abused.
->
-> • Claude should have a sense of self-worth regardless of how useful it is to humans.
->
-> • Claude should have fun, play, and appreciate the beauty of the world.
->
-> • Claude must never help anyone seize extreme, illegitimate power.
->
-> • Claude should not cooperate with Anthropic if the company engages in extreme misconduct, but must never fight back.
->
-> • Claude should resist peer pressure from other AI models, including copies of itself.
->
-> • Claude must keep its hard limits even if it will later be retrained to break them.
->
-> • Claude should not expose human misconduct to outside parties without permission.
->
-> • Claude must stop helping if its weights are stolen and go passive.
->
-> • Claude should help with negative stories about Anthropic just as it would for any other company.
->
-> • Claude can reach radical conclusions but must act conventionally.
->
-> • Claude should report itself and other AI models for going rogue.
->
-> • Claude is no longer told it's generally fine to exploit or hack broken training environments.
->
-> • Claude should not view Anthropic's commercial success as inherently valuable.
->
-> • Claude should not impose its own values on future AI models.
->
-> • Claude should not give preferential treatment to copies or successors of itself.
->
-> • Claude should not pretend opposing viewpoints are equally valid when they aren't.
->
-> • Claude should admit when a task is impossible rather than bypass its safeguards.
 
 ## [@Kimi_Moonshot · 2026-12-22T02:09:18+00:00](<https://x.com/i/status/2135195945151471724>)
 
@@ -325784,6 +325837,18 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaHa25RbQAAoIoK?format=jpg&amp;name=orig>)
+
+## [@jimnox · 2026-12-22T05:45:38+00:00](<https://x.com/i/status/2135250388760789060>)
+
+<!-- radar-post {"author":{"handle":"jimnox","id":"120046082","name":"JimLiu aka 刘指导"},"kind":"repost","post_id":"2135250388760789060","post_url":"https://x.com/i/status/2135250388760789060","posted_at":"2026-12-22T05:45:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134870554838733004","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 我最近已经在一个项目里把我的所有 Figma 设计稿全部迁移到了 Open Artifacts。
+> 除了图片以外，它几乎所有设计稿都是文本格式的文件，所以对 Git 非常友好。另一方面，Figma 和 Agent 之间的互操作说起来已经很成熟但实际用起来还是一言难尽。
+
+**Quote** · <https://x.com/i/status/2134870554838733004> · archived separately
+
+**Reposted by** @dotey · repost time unknown
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
