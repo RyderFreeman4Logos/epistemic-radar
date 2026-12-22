@@ -148,6 +148,7 @@
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
+- [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)

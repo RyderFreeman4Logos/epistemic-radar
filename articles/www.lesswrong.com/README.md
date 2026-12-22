@@ -32,6 +32,7 @@
 - [My Kind of Reflection — LessWrong](My-Kind-of-Reflection-LessWrong--d4a414d5f5ca4f97.md)
 - [My Naturalistic Awakening — LessWrong](My-Naturalistic-Awakening-LessWrong--06d7021c41d53cb5.md)
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
+- [No License To Be Human — LessWrong](No-License-To-Be-Human-LessWrong--c9c6224fb90d662d.md)
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
 - [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Probability is Subjectively Objective — LessWrong](Probability-is-Subjectively-Objective-LessWrong--c68f5eb4a89c75a8.md)

@@ -17,6 +17,7 @@
 - [Attention Residuals](Attention-Residuals--3175baef884b4c2a.md)
 - [Auditing language models for hidden objectives](Auditing-language-models-for-hidden-objectives--879eca96a905cc03.md)
 - [Automated alignment is harder than you think](Automated-alignment-is-harder-than-you-think--cd433a0f193446ce.md)
+- [AutomationBench](AutomationBench--cc36482ad80f90be.md)
 - [Bioinformatics, 2022, 1–14](Bioinformatics-2022-1-14--14424f3025917246.md)
 - [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](BrowseComp-A-Simple-Yet-Challenging-Benchmark-for-Browsing-Agents--075bea511496edda.md)
 - [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety](Chain-of-Thought-Monitorability-A-New-and-Fragile-Opportunity-for-AI-Safety--e2a66d86361bb628.md)
