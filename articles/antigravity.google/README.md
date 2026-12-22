@@ -1,6 +1,7 @@
 # antigravity.google
 
 - [FAQ](FAQ--08466d0b735b8804.md)
+- [FAQ](FAQ--57a55369649a7658.md)
 - [Gemini 4 Hydrogen and Orchestrator | Google Antigravity Blog](Gemini-4-Hydrogen-and-Orchestrator-Google-Antigravity-Blog--226483c2eb286b9a.md)
 - [Google Antigravity](Google-Antigravity--c34584c32a12aace.md)
 - [Google Antigravity - Terms of Service](Google-Antigravity-Terms-of-Service--caee9d2256b1a97d.md)

@@ -5,4 +5,5 @@
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)
 - [Automated subtle emergent misalignment research](Automated-subtle-emergent-misalignment-research--3a143d3580b64e5b.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
+- [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)

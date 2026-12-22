@@ -23,6 +23,7 @@
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--3c6027499179d830.md)
 - [Brand New AI Solves a Millennium Prize](Brand-New-AI-Solves-a-Millennium-Prize--36a70fba822746bb.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
+- [Claude Opus 4.6: System Card Part 1: Mundane Alignment + MW](Claude-Opus-4-6-System-Card-Part-1-Mundane-Alignment-MW--8d2d9c2fc9a6495f.md)
 - [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [Danger, AI Scientist, Danger](Danger-AI-Scientist-Danger--8d766d806a375322.md)

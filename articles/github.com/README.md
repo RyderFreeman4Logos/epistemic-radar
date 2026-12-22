@@ -85,6 +85,7 @@
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
 - [Release TandemApp 0.17.0 · TandemLLM/TandemApp](Release-TandemApp-0-17-0-TandemLLM-TandemApp--482a677104edfaae.md)
+- [Release TandemEngine 0.18.1 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-1-TandemLLM-TandemEngine--7740c163b0d0411b.md)
 - [Release TandemEngine 0.18.2 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-2-TandemLLM-TandemEngine--4cd7b9f2750f2966.md)
 - [Release TandemEngine 0.22.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-22-0-TandemLLM-TandemEngine--8faacfebcdaaf652.md)
 - [Release TandemEngine 0.23.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-23-0-TandemLLM-TandemEngine--1d7179ef06d0d444.md)
