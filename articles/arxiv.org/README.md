@@ -121,6 +121,7 @@
 - [Unsupervised part representation by Flow Capsules](Unsupervised-part-representation-by-Flow-Capsules--049b18761c4bcee8.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)
 - [Using Degeneracy in the Loss Landscape for Mechanistic Interpretability](Using-Degeneracy-in-the-Loss-Landscape-for-Mechanistic-Interpretability--3b3ce02f966ca669.md)
+- [VPTQ: Extreme Low-bit Vector Post-Training Quantization for Large Language Models](VPTQ-Extreme-Low-bit-Vector-Post-Training-Quantization-for-Large-Language-Models--f40724bef4331180.md)
 - [Verification methods for international AI agreements](Verification-methods-for-international-AI-agreements--1b3d5e4e4ae62d22.md)
 - [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](Video-Models-as-Generative-Renderers-Foundations-Interfaces-Systems-and-Beyond--8e5e56b529eb8310.md)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](Waiting-for-Gödel-Do-Self-Improving-Agents-Improve-at-Improving--f2047e18e75caa8e.md)
