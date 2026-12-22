@@ -323737,6 +323737,24 @@
 
 **Reposted by** @sentientist · repost time unknown
 
+## [@emmons_scott · 2026-12-21T18:23:21+00:00](<https://x.com/i/status/2135078685124571574>)
+
+<!-- radar-post {"author":{"handle":"emmons_scott","id":"3254308720","name":"Scott Emmons"},"kind":"repost","link_card":{"title":"An update on inoculation prompting","url":"https://alignment.anthropic.com/training/removing-inoculation-prompting/"},"links":["https://alignment.anthropic.com/training/removing-inoculation-prompting/","https://t.co/UeZx1NRwsQ"],"post_id":"2135078685124571574","post_url":"https://x.com/i/status/2135078685124571574","posted_at":"2026-12-21T18:23:21+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"}]} -->
+
+<!-- radar-text text -->
+> How do we train and align Claude? We just published a bunch of info along with a new “training process” section of the Alignment Blog.
+>
+> The first training process update is a project I led, where we decided to remove our global inoculation prompt from production training: https://t.co/UeZx1NRwsQ
+
+**Reposted by** @EvanHub · repost time unknown
+
+**An update on inoculation prompting**
+
+<!-- radar-text link_card.description -->
+> Inoculation prompting reduces some kinds of bad generalization when training-time hack rates are high, but has no substantial effect at the low hack rates of our current production runs, so we have...
+
+**Links** · <https://alignment.anthropic.com/training/removing-inoculation-prompting/> · <https://t.co/UeZx1NRwsQ>
+
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
 <!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","links":["https://alignment.anthropic.com/training/interventions","https://t.co/rGCwbkUHAH"],"media":[{"height":1240,"id":"2135077912747667456","type":"photo","url":"https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg","width":1820}],"post_id":"2135082296827052402","post_url":"https://x.com/i/status/2135082296827052402","posted_at":"2026-12-21T18:37:42+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
