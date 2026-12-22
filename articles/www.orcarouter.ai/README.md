@@ -15,6 +15,7 @@
 - [GLM 5.4 API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-API-Pricing-Benchmarks-OrcaRouter--4545adbf2dfa14d5.md)
 - [GLM 5.4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-Economy-API-Pricing-Benchmarks-OrcaRouter--740500dbd63557a7.md)
 - [GPT-6.3 Astra API — Pricing &amp; Benchmarks · OrcaRouter](GPT-6-3-Astra-API-Pricing-Benchmarks-OrcaRouter--f20f01c282ff0c65.md)
+- [Hy4 Flash Abliterated / Uncensored API pricing | OrcaRouter](Hy4-Flash-Abliterated-Uncensored-API-pricing-OrcaRouter--69bd3a6de58b701e.md)
 - [Inkling 2 Mini Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Inkling-2-Mini-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--e37cd1daee8f6b06.md)
 - [Kimi K3.1 Pro Abliterated / Uncensored API — Pricing &amp; Benchmarks · OrcaRouter](Kimi-K3-1-Pro-Abliterated-Uncensored-API-Pricing-Benchmarks-OrcaRouter--32335a46171ea299.md)
 - [MiniMax M4 API — Pricing &amp; Benchmarks · OrcaRouter](MiniMax-M4-API-Pricing-Benchmarks-OrcaRouter--bf8e4db296e82e6a.md)

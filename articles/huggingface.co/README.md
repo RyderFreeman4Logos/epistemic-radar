@@ -141,6 +141,7 @@
 - [orcarouter/Flint-v1.1-abliterated · Hugging Face](orcarouter-Flint-v1-1-abliterated-Hugging-Face--7478618be8d6a406.md)
 - [orcarouter/Flint-v1.1-abliterated-GGUF · Hugging Face](orcarouter-Flint-v1-1-abliterated-GGUF-Hugging-Face--708f54ef9dd47989.md)
 - [orcarouter/Flint-v1.1-abliterated-MLX · Hugging Face](orcarouter-Flint-v1-1-abliterated-MLX-Hugging-Face--97ab24b23948a12a.md)
+- [orcarouter/GLM-5.3-Flash-Uncensored-GGUF · Hugging Face](orcarouter-GLM-5-3-Flash-Uncensored-GGUF-Hugging-Face--6b06ac2ad54e2429.md)
 - [orcarouter/GigaChat4-37B-A4B-abliterated · Hugging Face](orcarouter-GigaChat4-37B-A4B-abliterated-Hugging-Face--8e635abf7cc9b90e.md)
 - [orcarouter/Inkling-2-Mini-abliterated-GGUF · Hugging Face](orcarouter-Inkling-2-Mini-abliterated-GGUF-Hugging-Face--173a6e686fb5d7ca.md)
 - [orcarouter/Ling-3.2-flash-abliterated · Hugging Face](orcarouter-Ling-3-2-flash-abliterated-Hugging-Face--5cb2309864cdd035.md)
