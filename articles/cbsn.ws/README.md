@@ -6,3 +6,4 @@
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI](60-Minutes-Transcript-Anthropic-CEO-Dario-Amodei-on-the-promises-and-perils-of-AI--17d164ff5e28aa53.md)
 - [Nvidia CEO Jensen Huang showed "complete disregard for U.S. security interests," lawmaker says](Nvidia-CEO-Jensen-Huang-showed-complete-disregard-for-U-S-security-interests-lawmaker-says--1e4d46c0bb51daec.md)
 - [TikTok could shut down unless Supreme Court blocks or delays U.S. ban](TikTok-could-shut-down-unless-Supreme-Court-blocks-or-delays-U-S-ban--047ef7a8a041b9c1.md)
+- [U.S. immigration authorities are detaining European travelers, weighing on tourism](U-S-immigration-authorities-are-detaining-European-travelers-weighing-on-tourism--68e5d47ae5aa7729.md)

@@ -52,6 +52,7 @@
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
+- [facebook/ActionMeshV2 · Hugging Face](facebook-ActionMeshV2-Hugging-Face--41379d09a029590c.md)
 - [google/mseb_svq · Datasets at Hugging Face](google-mseb-svq-Datasets-at-Hugging-Face--3b6ba930cadf0950.md)
 - [hexgrad/Kokoro-82M · Hugging Face](hexgrad-Kokoro-82M-Hugging-Face--464e108a8a04d874.md)
 - [huihui-ai/Huihui-Qwen3.8-27B-abliterated · Hugging Face](huihui-ai-Huihui-Qwen3-8-27B-abliterated-Hugging-Face--5bf5e38e1fac7978.md)

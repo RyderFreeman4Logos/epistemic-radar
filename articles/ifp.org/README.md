@@ -17,3 +17,4 @@
 - [Project Certainty Fixes in the Manager’s Amendment](Project-Certainty-Fixes-in-the-Manager-s-Amendment--b74fae61d98efb44.md)
 - [Reforming Section 106 of the National Historic Preservation Act](Reforming-Section-106-of-the-National-Historic-Preservation-Act--39455ba204f558a5.md)
 - [Reversing Illegal Permits in Court Under BAAJA](Reversing-Illegal-Permits-in-Court-Under-BAAJA--f0273c4a7d5f969c.md)
+- [We Must End the Litigation Doom Loop](We-Must-End-the-Litigation-Doom-Loop--7e1f1369ddf0e472.md)

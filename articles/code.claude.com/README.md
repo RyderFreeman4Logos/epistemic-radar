@@ -2,6 +2,7 @@
 
 - [Bash sandboxing overview - Claude Code Docs](Bash-sandboxing-overview-Claude-Code-Docs--5f97cd27c4809dad.md)
 - [Best practices for Claude Code - Claude Code Docs](Best-practices-for-Claude-Code-Claude-Code-Docs--9686dc1633cd25c6.md)
+- [Code Review - Claude Code Docs](Code-Review-Claude-Code-Docs--d5ca97ed20f287e1.md)
 - [Configure permissions - Claude Code Docs](Configure-permissions-Claude-Code-Docs--7b0e64d4853401e8.md)
 - [Desktop application - Claude Code Docs](Desktop-application-Claude-Code-Docs--dc0e6ba55835bcff.md)
 - [Get a pull request ready with /ship and /steward - Claude Code Docs](Get-a-pull-request-ready-with-ship-and-steward-Claude-Code-Docs--b85d142ba83615e7.md)

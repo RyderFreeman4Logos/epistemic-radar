@@ -23,6 +23,7 @@
 - [Fast Transformer Decoding: One Write-Head is All You Need](Fast-Transformer-Decoding-One-Write-Head-is-All-You-Need--5e9c4b0d7e28a9c7.md)
 - [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
+- [Forecasting timelines of quantum computing](Forecasting-timelines-of-quantum-computing--3a48afeeca8d495a.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [GLU Variants Improve Transformer](GLU-Variants-Improve-Transformer--7febb7e905af5e40.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
