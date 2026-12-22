@@ -323831,14 +323831,14 @@
 
 ## [@tombibbys · 2026-12-21T17:14:48+00:00](<https://x.com/i/status/2135061435684163992>)
 
-<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"tombibbys","id":"1918293247618891781","name":"Tom Bibby"},"kind":"repost","links":["https://t.co/9ThScG20rk"],"media":[{"duration":112.406,"format":"video/mp4","height":1280,"id":"2135061397457268736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061397457268736/img/k9TbUWlk71OXdGSj.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061397457268736/vid/avc1/720x1280/fThJyC7ffcgnJWgo.mp4","width":720}],"post_id":"2135061435684163992","post_url":"https://x.com/i/status/2135061435684163992","posted_at":"2026-12-21T17:14:48+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Why do celebrities like Timothée Chalamet feel qualified to share their misinformed views about AI killing everyone?
 >
 > Here's what the actual experts think: https://t.co/9ThScG20rk
 
-**Reposted by** @robbensinger · repost time unknown
+**Reposted by** @wuzhige4pixel, @robbensinger · repost time unknown
 
 **Links** · <https://t.co/9ThScG20rk>
 
@@ -323850,7 +323850,7 @@
 
 ## [@ValsAI · 2026-12-21T17:15:20+00:00](<https://x.com/i/status/2135061568677097765>)
 
-<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":800,"id":"2135047058885165056","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4","width":1600}],"post_id":"2135061568677097765","post_url":"https://x.com/i/status/2135061568677097765","posted_at":"2026-12-21T17:15:20+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"ValsAI","id":"1765633660588576768","name":"Vals AI"},"kind":"repost","media":[{"duration":0,"format":"video/mp4","height":800,"id":"2135047058885165056","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4","width":1600}],"post_id":"2135061568677097765","post_url":"https://x.com/i/status/2135061568677097765","posted_at":"2026-12-21T17:15:20+00:00","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"},{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > In 2023, Google DeepMind researchers wrote that “we will likely never compile full-fledged language models.”
@@ -323859,7 +323859,7 @@
 >
 > The agents wired the model’s language circuits into its math solvers. It scored 28.4% on GSM8K and 39% on HumanEval.
 
-**Reposted by** @_lyraaaa_, @deanwball · repost time unknown
+**Reposted by** @_lyraaaa_, @tszzl, @deanwball · repost time unknown
 
 **Media**
 
@@ -324483,7 +324483,7 @@
 
 ## [@eccentric1ty · 2026-12-21T20:38:55+00:00](<https://x.com/i/status/2135112802549617007>)
 
-<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2135112802549617007","post_url":"https://x.com/i/status/2135112802549617007","posted_at":"2026-12-21T20:38:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135017304492564807","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"}]} -->
+<!-- radar-post {"author":{"handle":"eccentric1ty","id":"1684417154467123200","name":"Adam Kaufman"},"kind":"repost","post_id":"2135112802549617007","post_url":"https://x.com/i/status/2135112802549617007","posted_at":"2026-12-21T20:38:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135017304492564807","repost_time":null,"reposted_by":[{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"}]} -->
 
 <!-- radar-text text -->
 > &gt; I think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.
@@ -324496,7 +324496,7 @@
 
 **Quote** · <https://x.com/i/status/2135017304492564807> · archived separately
 
-**Reposted by** @eli_lifland · repost time unknown
+**Reposted by** @eli_lifland, @wuzhige4pixel · repost time unknown
 
 ## [@wightmanr · 2026-12-21T21:17:03+00:00](<https://x.com/i/status/2135122401230983247>)
 
@@ -324537,6 +324537,36 @@
 > Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.
 
 **Links** · <https://t.co/Mm7Ppdi8oL> · <https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share>
+
+## [@VenelinVidenov · 2026-12-22T00:22:10+00:00](<https://x.com/i/status/2135168987730506029>)
+
+<!-- radar-post {"author":{"handle":"VenelinVidenov","id":"1358834558947450889","name":"Venelin Videnov"},"kind":"repost","post_id":"2135168987730506029","post_url":"https://x.com/i/status/2135168987730506029","posted_at":"2026-12-22T00:22:10+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135167709243691090","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy @AnotherWayIn I can’t OOM it with 5 bots doing routine tasks and a huge open code session working at 1M context already compacted 5 times 🙈 did a lot of work with it today btw and it doesn’t let me do a proper benchie 😂 it just eats anything I throw at it.
+
+**Reply to** · <https://x.com/i/status/2135167709243691090> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+## [@grau_marc · 2026-12-22T00:38:28+00:00](<https://x.com/i/status/2135173087469658319>)
+
+<!-- radar-post {"author":{"handle":"grau_marc","id":"290244989","name":"Marc Grau"},"kind":"repost","links":["https://t.co/7PKLQ0fHHB"],"media":[{"height":886,"id":"2135172570232074240","type":"photo","url":"https://pbs.twimg.com/media/HaGoI9bXMAAHSXm.jpg","width":950}],"post_id":"2135173087469658319","post_url":"https://x.com/i/status/2135173087469658319","posted_at":"2026-12-22T00:38:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134959768204968130","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
+
+<!-- radar-text text -->
+> @Blackwellboy I have a feeling I am going to enjoy oceans12 as much as I did blackfold :-) First session handling &amp;gt;500k like a charm, even after a session reload at 400k (which took around 2m20s). https://t.co/7PKLQ0fHHB
+
+**Reply to** · <https://x.com/i/status/2134959768204968130> · archived separately
+
+**Reposted by** @Blackwellboy · repost time unknown
+
+**Links** · <https://t.co/7PKLQ0fHHB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaGoI9bXMAAHSXm?format=jpg&amp;name=orig>)
 
 ## [@Kenntnis22 · 2026-12-22T01:16:08+00:00](<https://x.com/i/status/2135182569318621424>)
 
