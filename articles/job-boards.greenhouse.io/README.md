@@ -2,6 +2,7 @@
 
 - [AI Security Engineer (APAC Remote)](AI-Security-Engineer-APAC-Remote--827cd3cb7bb0dc32.md)
 - [Anthropic](Anthropic--e9ab4be2ca1fc60d.md)
+- [Anthropic](Anthropic--5ac92a5e7868c4bc.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--af880437a75f9de7.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--003f7ce33060888b.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)

@@ -6,4 +6,5 @@
 - [GPT-6.3 Astra | ChatGPT Learn](GPT-6-3-Astra-ChatGPT-Learn--a562e65765799550.md)
 - [Long-running work | ChatGPT Learn](Long-running-work-ChatGPT-Learn--17d5cec3fb7cd340.md)
 - [Long-running work | ChatGPT Learn](Long-running-work-ChatGPT-Learn--61cef20dca58fe48.md)
+- [Meet dots | ChatGPT Learn](Meet-dots-ChatGPT-Learn--237fb4ef695092ee.md)
 - [Prompting GPT-6.2 in Codex | ChatGPT Learn](Prompting-GPT-6-2-in-Codex-ChatGPT-Learn--8df66fba8141355a.md)

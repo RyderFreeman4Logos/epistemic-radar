@@ -13,3 +13,4 @@
 - [The Problem - Machine Intelligence Research Institute](The-Problem-Machine-Intelligence-Research-Institute--141e4a7e4c9dad6c.md)
 - [The Problem - Machine Intelligence Research Institute](The-Problem-Machine-Intelligence-Research-Institute--a11a0e6511192099.md)
 - [Zac Hill - Machine Intelligence Research Institute](Zac-Hill-Machine-Intelligence-Research-Institute--d4f5e1ce3b761d0c.md)
+- [arXiv:2511.10783v3 &#91;cs.CY&#93; 8 May 2026](arXiv-2511-10783v3-cs-CY-8-May-2026--0356f168f9972c16.md)
