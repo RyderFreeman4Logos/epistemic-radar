@@ -6,3 +6,4 @@
 - [Could AI slow science?](Could-AI-slow-science--98615f6e890444b6.md)
 - [Emerging trends in AI agent evaluation](Emerging-trends-in-AI-agent-evaluation--16e6b86c29a3ee26.md)
 - [Steering AI Beyond Automation](Steering-AI-Beyond-Automation--f378e332ab7a141d.md)
+- [The AI-as-Normal-Technology view of loss of control incidents](The-AI-as-Normal-Technology-view-of-loss-of-control-incidents--2e4d7ba6eb1fdeac.md)

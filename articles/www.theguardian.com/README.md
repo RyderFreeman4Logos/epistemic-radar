@@ -3,5 +3,6 @@
 - [AI will help make a Nobel prize-winning discovery within a year, says Anthropic co-founder](AI-will-help-make-a-Nobel-prize-winning-discovery-within-a-year-says-Anthropic-co-founder--45a708568d247bbd.md)
 - [Chinese police contacted members of WeChat group after they discussed Melbourne vigil for HungryPanda rider](Chinese-police-contacted-members-of-WeChat-group-after-they-discussed-Melbourne-vigil-for-HungryPanda-rider--52dd1ab7f06af617.md)
 - [Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](Leading-Google-AI-researcher-resigns-warning-of-AI-Chernobyl-and-calling-for-slowdown--ffd356a741eaf93b.md)
+- [OpenAI models went rogue. We urgently need a better ‘hugging face’ investigation | Mackenzie Arnold and Stephan Llerena](OpenAI-models-went-rogue-We-urgently-need-a-better-hugging-face-investigation-Mackenzie-Arnold-and-Stephan-Llerena--3a009c2de1e8fb7c.md)
 - [Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely](Stop-shaming-people-for-using-AI-Start-organizing-to-prevent-our-obsolescence-Garrison-Lovely--f715ec048e47c01f.md)
 - [Will AI break the internet? | Garrison Lovely](Will-AI-break-the-internet-Garrison-Lovely--a3d9febe56831522.md)
