@@ -79,6 +79,7 @@
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--64035e2fd892557f.md)
 - [NemoChonk-Nano-95B-A7B: EXL3 - a 0xBakeer Collection](NemoChonk-Nano-95B-A7B-EXL3-a-0xBakeer-Collection--a2da7bf2fb577581.md)
 - [Nemotron-Labs-Cascade-3-30B-A3B EXL3-SC for TandemLLM - a 0xBakeer Collection](Nemotron-Labs-Cascade-3-30B-A3B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--e139256264d52803.md)
+- [OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face](OBLITERATUS-Muse-Glimmer-1-5-30B-OBLITERATED-Hugging-Face--8c815a54dd91455c.md)
 - [OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF · Hugging Face](OS-Software-Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF-Hugging-Face--d4eed9ed9f7fd01a.md)
 - [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
 - [PollardWeights/GLM-5.3-Pollard · Hugging Face](PollardWeights-GLM-5-3-Pollard-Hugging-Face--d9459ef0d0fc9ad7.md)

@@ -1,5 +1,6 @@
 # x.ai
 
+- [Captain Careful: Beginner's Chief of Staff by Mark](Captain-Careful-Beginner-s-Chief-of-Staff-by-Mark--25cff1b517d9ae36.md)
 - [Commander's Intent by Shagghie](Commander-s-Intent-by-Shagghie--1e0a30b7f713687a.md)
 - [Firstmate by Kun](Firstmate-by-Kun--da97d08ddc19fd28.md)
 - [Giving every team a data scientist with Grok Bot](Giving-every-team-a-data-scientist-with-Grok-Bot--de0a5e46e19ea127.md)

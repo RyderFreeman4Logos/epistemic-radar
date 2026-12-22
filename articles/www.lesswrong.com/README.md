@@ -89,5 +89,6 @@
 - [Whither Moral Progress? — LessWrong](Whither-Moral-Progress-LessWrong--02bf6cb6b0bc4bd5.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
 - [You Provably Can't Trust Yourself — LessWrong](You-Provably-Can-t-Trust-Yourself-LessWrong--93fe89a4702172b5.md)
+- [&#91;RETRACTED&#93; All I want for Christmas is a mass casualty AI incident — LessWrong](RETRACTED-All-I-want-for-Christmas-is-a-mass-casualty-AI-incident-LessWrong--dbd8086b902d9385.md)
 - [ryan_greenblatt](ryan-greenblatt--09715897de3a4887.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)
