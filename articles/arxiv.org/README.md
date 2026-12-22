@@ -1,5 +1,6 @@
 # arxiv.org
 
+- [$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](τ-bench-A-Benchmark-for-Tool-Agent-User-Interaction-in-Real-World-Domains--9e1bf2cb709d465f.md)
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
 - [AI safety via debate](AI-safety-via-debate--61da2f8e311a2bbf.md)
@@ -113,6 +114,7 @@
 - [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
+- [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](Transformers-are-SSMs-Generalized-Models-and-Efficient-Algorithms-Through-Structured-State-Space-Duality--0c47ea4675bf3dd1.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)
 - [Unsupervised part representation by Flow Capsules](Unsupervised-part-representation-by-Flow-Capsules--049b18761c4bcee8.md)

@@ -11,3 +11,4 @@
 - [之間書評 In-Between Review（原波士頓書評） | Substack](之間書評-In-Between-Review-原波士頓書評-Substack--091c9e7ff0f726d3.md)
 - [他们当初讨论过的问题不仅没有过时，现实甚至比他们在世时更为不堪](他们当初讨论过的问题不仅没有过时-现实甚至比他们在世时更为不堪--3ef5c0f908de3e9a.md)
 - [你不能错过的一场对话：民主的希望与挑战](你不能错过的一场对话-民主的希望与挑战--29254e44ea5cc767.md)
+- [底稿 · Words and Matter | Substack](底稿-Words-and-Matter-Substack--bb57d8178ab55391.md)
