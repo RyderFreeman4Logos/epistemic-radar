@@ -16,6 +16,7 @@
 - [AEON-7/Gemma-4-26B-A4B-it-Uncensored-NVFP4 · Hugging Face](AEON-7-Gemma-4-26B-A4B-it-Uncensored-NVFP4-Hugging-Face--38488c4984e50a63.md)
 - [AEON-7/Inkling-Mythic-Create · Hugging Face](AEON-7-Inkling-Mythic-Create-Hugging-Face--15601d3e9ca271e1.md)
 - [AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-BF16 · Hugging Face](AEON-7-Qwen3-8-27B-AEON-ULTIMATE-UNCENSORED-BF16-Hugging-Face--5185fe5dbfbd7109.md)
+- [AEON-7/Qwen3.8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED · Hugging Face](AEON-7-Qwen3-8-27B-AEON-ULTIMATE-UNCENSORED-NVFP4-MIXED-Hugging-Face--d20b9c140db2948e.md)
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF · Hugging Face](Abiray-Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF-Hugging-Face--04052329c45979aa.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
