@@ -107,6 +107,7 @@
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--a7c51221e42d3a92.md)
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--67eeef78098698d4.md)
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--5f627b55eb427d6d.md)
+- [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--82b31ba41f9a192b.md)
 - [Fable and Mythos 5.2: The System Card](Fable-and-Mythos-5-2-The-System-Card--85f608a19d72a175.md)
 - [GPT-5.6: The System Card](GPT-5-6-The-System-Card--52cdda75dbccc095.md)
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--02431bdd8d468bf4.md)

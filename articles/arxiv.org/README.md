@@ -106,6 +106,7 @@
 - [Misalignment Between Backpropagation and the Hierarchy of Brain Responses to Images](Misalignment-Between-Backpropagation-and-the-Hierarchy-of-Brain-Responses-to-Images--ec03bd3df69a055a.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)
 - [Monitoring Monitorability](Monitoring-Monitorability--4281ab6391b92fb2.md)
+- [Multi-Stream Attention Residuals](Multi-Stream-Attention-Residuals--ea2edef5b65988b1.md)
 - [NASA: Neural Articulated Shape Approximation](NASA-Neural-Articulated-Shape-Approximation--7f846a8fe1ccdd5d.md)
 - [NVIDIA Nemotron 3: Efficient and Open Intelligence](NVIDIA-Nemotron-3-Efficient-and-Open-Intelligence--9b5720367b8eaffc.md)
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](Natural-Emergent-Misalignment-from-Reward-Hacking-in-Production-RL--a9ad6b9a79d77466.md)
