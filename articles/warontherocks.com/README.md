@@ -5,3 +5,4 @@
 - [Exposing China’s Legal Preparations for a Taiwan Invasion](Exposing-China-s-Legal-Preparations-for-a-Taiwan-Invasion--1db1d54a1118efd9.md)
 - [Fornication in America: Trump’s Arch, Rome’s Emperors, and the Meaning of Victory](Fornication-in-America-Trump-s-Arch-Rome-s-Emperors-and-the-Meaning-of-Victory--d6706089bf774167.md)
 - [Guns, Growth, and the German Reinvention of Military Keynesianism](Guns-Growth-and-the-German-Reinvention-of-Military-Keynesianism--7830e1b3d06cbd9d.md)
+- [How Taiwan Activates Beijing’s Chosen Fear](How-Taiwan-Activates-Beijing-s-Chosen-Fear--f2165de29b8dc58b.md)

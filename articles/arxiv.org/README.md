@@ -36,6 +36,7 @@
 - [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](GPTQ-Accurate-Post-Training-Quantization-for-Generative-Pre-trained-Transformers--d01b1de59747d4b8.md)
 - [GPTVQ: The Blessing of Dimensionality for LLM Quantization](GPTVQ-The-Blessing-of-Dimensionality-for-LLM-Quantization--fcd00a928f0b9f68.md)
 - [Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation](Gaming-the-Judge-Unfaithful-Chain-of-Thought-Can-Undermine-Agent-Evaluation--2a234917908e0c5c.md)
+- [Gated Delta Networks: Improving Mamba2 with Delta Rule](Gated-Delta-Networks-Improving-Mamba2-with-Delta-Rule--696719a93729ed84.md)
 - [Gemma 2: Improving Open Language Models at a Practical Size](Gemma-2-Improving-Open-Language-Models-at-a-Practical-Size--0c32b54fd7251aad.md)
 - [Grounded but Not Immune: Confirmation Bias in Agent-as-a-judge](Grounded-but-Not-Immune-Confirmation-Bias-in-Agent-as-a-judge--9fdb6f74ae483d9b.md)
 - [Harness Handbook: Making Evolving Agent Harnesses Readable,](Harness-Handbook-Making-Evolving-Agent-Harnesses-Readable--6448cf2acc878f07.md)
