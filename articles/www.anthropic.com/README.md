@@ -46,6 +46,7 @@
 - [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
 - [Piloting a speed limit on AI self-improvement](Piloting-a-speed-limit-on-AI-self-improvement--dddb47cfb9befdde.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)
+- [Privacy Policy](Privacy-Policy--47b9092320387f1c.md)
 - [Progress on provable inference for large language models](Progress-on-provable-inference-for-large-language-models--43862ef771dfba65.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)

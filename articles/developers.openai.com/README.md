@@ -6,6 +6,7 @@
 - [Changelog | OpenAI API](Changelog-OpenAI-API--49e8d0577a5e1f9d.md)
 - [ChatKit | OpenAI API](ChatKit-OpenAI-API--837ca799ba009251.md)
 - [Codex for Open Source | OpenAI Developers](Codex-for-Open-Source-OpenAI-Developers--304dc43b0d04bd75.md)
+- [Codex for Students](Codex-for-Students--8e8a40cafcee3126.md)
 - [Evaluation best practices | OpenAI API](Evaluation-best-practices-OpenAI-API--8f4f2487ed999b3a.md)
 - [Function calling | OpenAI API](Function-calling-OpenAI-API--90f2bf11e4fb71c8.md)
 - [Keep the prefix unchanged | OpenAI API](Keep-the-prefix-unchanged-OpenAI-API--d053981e184026ac.md)

@@ -5,6 +5,7 @@
 - [Global Boost: vetted creators quote your 𝕏 post | Tutti](Global-Boost-vetted-creators-quote-your-X-post-Tutti--9d92340bcdd8148c.md)
 - [How much better value are mid-tier X creators? 1.5× to 3×, depending on how you count](How-much-better-value-are-mid-tier-X-creators-1-5-to-3-depending-on-how-you-count--9bec4db3294f5f82.md)
 - [How to check an X creator's CPM before you book: 5 steps](How-to-check-an-X-creator-s-CPM-before-you-book-5-steps--48ecc3e519344c61.md)
+- [Product launch checklist for X (Twitter): What happens in the first 72 hours](Product-launch-checklist-for-X-Twitter-What-happens-in-the-first-72-hours--43c6d27dc5621f9c.md)
 - [Twitter (X) influencer marketing for tech brands | Tutti](Twitter-X-influencer-marketing-for-tech-brands-Tutti--d7015fd311ef70d7.md)
 - [What Are Effective Views?](What-Are-Effective-Views--963f299454e4b07d.md)
 - [什么是有效曝光？](什么是有效曝光--37e003d595d722b2.md)
