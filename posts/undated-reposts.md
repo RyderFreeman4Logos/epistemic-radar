@@ -324979,6 +324979,21 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2134530634316230656/pu/vid/avc1/1280x720/K2FuIVI5bgHssf0R.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2134530634316230656/pu/img/uJe7Zjtre9CP40m7.jpg>)
 
+## [@_sholtodouglas · 2026-12-22T01:14:56+00:00](<https://x.com/i/status/2135182264212631947>)
+
+<!-- radar-post {"author":{"handle":"_sholtodouglas","id":"968053955845484545","name":"Sholto Douglas"},"kind":"repost","post_id":"2135182264212631947","post_url":"https://x.com/i/status/2135182264212631947","posted_at":"2026-12-22T01:14:56+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135022576888123876","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+
+<!-- radar-text text -->
+> This is bad policy - it won't help anything.
+>
+> Your focus should be on the guardrails around AI development and what the safe rate of AI progress is - and thinking of policies that directly target that (RSI deployment lags and model testing gates, for example) - both of which make the frontier labs (my!) life harder, but that is a good thing.
+>
+> If NVIDIA were to buy up TSMC/Samsung/SK - sure, that would be concentration of power and I would advocate against that (their governments would never let it happen regardless) - Hugging face is a model distribution layer on top, it doesn't give them any additional control over the marketplace. Stopping this deal hurts the startup ecosystem for no reason.
+
+**Reply to** · <https://x.com/i/status/2135022576888123876> · shown elsewhere
+
+**Reposted by** @KelseyTuoc · repost time unknown
+
 ## [@Kenntnis22 · 2026-12-22T01:16:08+00:00](<https://x.com/i/status/2135182569318621424>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-22T01:16:08.000Z","id":"2134977615182151680","links":["https://archive.dni.gov/files/documents/ICD/ICD-203.pdf","https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1027158/20210625-Red_Teaming_Handbook.pdf","https://book.douban.com/subject/36519946/","https://en.wikipedia.org/wiki/Superforecaster","https://news.usni.org/2026/03/19/china-not-committed-to-2027-taiwan-invasion-u-s-intel-report-says","https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer/","https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/","https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/","https://www.defensenews.com/pentagon/2024/05/07/how-dc-became-obsessed-with-a-potential-2027-chinese-invasion-of-taiwan/","https://www.gjopen.com/","https://www.metaculus.com/","https://www.rfa.org/english/news/china/cia-taiwan-invasion-02032023160341.html","https://www.stripes.com/branches/army/2026-10-28/ronald-clark-us-army-pacific-taiwan-china-23284410.html"],"modified_at":"2026-12-22T01:16:08.000Z","title":"CIA分析师训练手册：普通人需要掌握的情报分析思维（附AI指令）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/uBDVLmnCM7","https://x.com/i/article/2134977615182151680"],"post_id":"2135182569318621424","post_url":"https://x.com/i/status/2135182569318621424","posted_at":"2026-12-22T01:16:08+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
