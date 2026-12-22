@@ -4,3 +4,4 @@
 - [OpenAI: Periodic Summary of Internal Use](OpenAI-Periodic-Summary-of-Internal-Use--3c7212bcbffa8d3e.md)
 - [Preparedness Framework](Preparedness-Framework--ec5d8e7d6a1b2c7c.md)
 - [To:​](To--356ba4229bc2f00d.md)
+- [W EAK - TO -S TRONG G ENERALIZATION : E LICITING](W-EAK-TO-S-TRONG-G-ENERALIZATION-E-LICITING--8798ca598152ce17.md)

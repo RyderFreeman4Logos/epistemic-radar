@@ -3,3 +3,4 @@
 - [Active concealment of information](Active-concealment-of-information--c4b93d4a72296481.md)
 - [AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors](AuditBench-Evaluating-alignment-auditing-techniques-on-models-with-hidden-behaviors--ab060890695f794a.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
+- [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)

@@ -58,6 +58,7 @@
 - [meta-models/Muse-Glimmer-1.5-30B · Hugging Face](meta-models-Muse-Glimmer-1-5-30B-Hugging-Face--ff6a9d3ae94fffbf.md)
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [nihui-szyl/h3-ncnn · Hugging Face](nihui-szyl-h3-ncnn-Hugging-Face--58f1cb7bee625b46.md)
+- [nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4 · Hugging Face](nvidia-NVIDIA-Nemotron-3-5-Lightning-30B-A3B-NVFP4-Hugging-Face--155ce96cbe43e13f.md)
 - [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--f468eccc0677261c.md)
 - [ocxlabs/OpenComplex2 · Hugging Face](ocxlabs-OpenComplex2-Hugging-Face--b9b4896d0585f60a.md)
 - [omlab/VLX-Decide-1.0-27B · Hugging Face](omlab-VLX-Decide-1-0-27B-Hugging-Face--e5945c824b32d040.md)

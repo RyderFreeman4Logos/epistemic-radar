@@ -7,6 +7,7 @@
 - [Changelog](Changelog--fdf3434783f4131d.md)
 - [Claude by Anthropic | The AI for problem solvers](Claude-by-Anthropic-The-AI-for-problem-solvers--c8a57a9722dd23d1.md)
 - [Don't let infrastructure slow down your agent build](Don-t-let-infrastructure-slow-down-your-agent-build--253cb125cc36537c.md)
+- [Download Claude](Download-Claude--b6277ca95d29508b.md)
 - [How Anthropic secures its AI-native software development lifecycle](How-Anthropic-secures-its-AI-native-software-development-lifecycle--f1c8a24bf896d288.md)
 - [How Anthropic's engineers turn ideas into AI agents](How-Anthropic-s-engineers-turn-ideas-into-AI-agents--ef0258c6c89b6058.md)
 - [How Block orchestrates Claude Fable across thousands of pull requests](How-Block-orchestrates-Claude-Fable-across-thousands-of-pull-requests--eab494be28572104.md)
