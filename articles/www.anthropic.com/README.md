@@ -61,6 +61,7 @@
 - [Migrating our Messages API to Rust](Migrating-our-Messages-API-to-Rust--69fbec9981f84b43.md)
 - [Natural Language Autoencoders](Natural-Language-Autoencoders--2bbe148f9157c849.md)
 - [Our compliance framework for California's SB 53](Our-compliance-framework-for-California-s-SB-53--4d535568cbd37c26.md)
+- [Our position on open-weights models](Our-position-on-open-weights-models--688b06fb84f51f17.md)
 - [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
 - [Piloting a speed limit on AI self-improvement](Piloting-a-speed-limit-on-AI-self-improvement--dddb47cfb9befdde.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)

@@ -16,6 +16,7 @@
 - [Multiple stage fallacy](Multiple-stage-fallacy--36297745551265f8.md)
 - [My Naturalistic Awakening — LessWrong](My-Naturalistic-Awakening-LessWrong--06d7021c41d53cb5.md)
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
+- [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)

@@ -159,6 +159,7 @@
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
 - [docs: clarify that MIT covers source code only and protect T3 Code branding by t3dotgg · Pull Request #41898 · pingdotgg/t3code](docs-clarify-that-MIT-covers-source-code-only-and-protect-T3-Code-branding-by-t3dotgg-Pull-Request-41898-pingdotgg-t3cod--440a390a1c24810c.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
+- [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)

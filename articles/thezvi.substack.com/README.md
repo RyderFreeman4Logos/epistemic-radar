@@ -112,6 +112,7 @@
 - [Pivots, Warnings and Revealed Preferences](Pivots-Warnings-and-Revealed-Preferences--3dd5d1a8d1ed097a.md)
 - [RTFB: California Bills AB 1 and SB 27](RTFB-California-Bills-AB-1-and-SB-27--9672368b3651f21c.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--28bea77cda0b8676.md)
+- [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--c28539ef27a42a6b.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--eba056fd0a992f23.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)

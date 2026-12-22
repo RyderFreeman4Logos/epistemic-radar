@@ -70,6 +70,7 @@
 - [Our decision on Cursor following its acquisition by SpaceX](Our-decision-on-Cursor-following-its-acquisition-by-SpaceX--dacd64b8ccca0019.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
 - [Our framework for reporting model misalignment](Our-framework-for-reporting-model-misalignment--e85c82fdaf94a540.md)
+- [Our principles](Our-principles--1bb3fb919ce307f2.md)
 - [Our views on AI policy and political advocacy](Our-views-on-AI-policy-and-political-advocacy--7f0ebc98da21d817.md)
 - [Patch the Planet: global response coordination as agents uncover critical vulnerabilities](Patch-the-Planet-global-response-coordination-as-agents-uncover-critical-vulnerabilities--203093066e1251d7.md)
 - [People must remain in control of the future](People-must-remain-in-control-of-the-future--f0ce5b4c1fa8f945.md)
