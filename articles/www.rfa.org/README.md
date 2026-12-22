@@ -17,6 +17,7 @@
 - [He escaped China. Harassment followed him to a New York courtroom](He-escaped-China-Harassment-followed-him-to-a-New-York-courtroom--5482caa1a62739a1.md)
 - [I was 10 when my father paid a smuggler to take me out of Tibet](I-was-10-when-my-father-paid-a-smuggler-to-take-me-out-of-Tibet--68aaeef1266b0837.md)
 - [Inside the secret, dangerous journey to flee Tibet](Inside-the-secret-dangerous-journey-to-flee-Tibet--e95d6597522d0297.md)
+- [Journalists visiting deported Uyghurs in Xinjiang face Chinese surveillance](Journalists-visiting-deported-Uyghurs-in-Xinjiang-face-Chinese-surveillance--029560c51c768c0b.md)
 - [New York man pleads guilty to helping run ‘secret Chinese police station’](New-York-man-pleads-guilty-to-helping-run-secret-Chinese-police-station--2bd5a14fa145663b.md)
 - [New York woman sentenced in stabbing death of Chinese dissident](New-York-woman-sentenced-in-stabbing-death-of-Chinese-dissident--6f03868d4f734832.md)
 - [RFA President: RFA’s cancellation a boon to the Chinese Communist Party](RFA-President-RFA-s-cancellation-a-boon-to-the-Chinese-Communist-Party--f7188dbe32c16095.md)

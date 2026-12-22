@@ -168,6 +168,7 @@
 - [ai-astro-discovery/tno2 at main · dongzhang84/ai-astro-discovery](ai-astro-discovery-tno2-at-main-dongzhang84-ai-astro-discovery--68a8c98f2c7e66f5.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
+- [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
 - [docs: clarify that MIT covers source code only and protect T3 Code branding by t3dotgg · Pull Request #41898 · pingdotgg/t3code](docs-clarify-that-MIT-covers-source-code-only-and-protect-T3-Code-branding-by-t3dotgg-Pull-Request-41898-pingdotgg-t3cod--440a390a1c24810c.md)
 - [feat(nemochonk): prepare Tandem EXL3 H2 over native MXFP4 for Metal, CUDA and Vulkan by 0xBakeer · Pull Request #10889 · ashhart/TensorFold](feat-nemochonk-prepare-Tandem-EXL3-H2-over-native-MXFP4-for-Metal-CUDA-and-Vulkan-by-0xBakeer-Pull-Request-10889-ashhart--13c1295154da177c.md)
