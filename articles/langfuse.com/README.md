@@ -26,5 +26,6 @@
 - [Observation Types - Langfuse](Observation-Types-Langfuse--36d884bd9087e93d.md)
 - [Steal our eval setup for chat agents - Langfuse](Steal-our-eval-setup-for-chat-agents-Langfuse--d50c4a707cf7661a.md)
 - [Systematic Evaluation of AI Agents - Langfuse](Systematic-Evaluation-of-AI-Agents-Langfuse--ca3aae7b66c0cd8d.md)
+- [User Feedback - Langfuse](User-Feedback-Langfuse--bbedf66ceccb7261.md)
 - [Using TypeSafe's Jev for evals - Langfuse](Using-TypeSafe-s-Jev-for-evals-Langfuse--d591e3f3465763bd.md)
 - [What does a good trace look like? - Langfuse](What-does-a-good-trace-look-like-Langfuse--2c3a8c440f8ef12b.md)

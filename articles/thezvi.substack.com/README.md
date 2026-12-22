@@ -47,6 +47,7 @@
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--4e6d7943ddc13d6a.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--44e5dabc2b81245c.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
+- [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--4774f4e4d6ff2ec4.md)
 - [An Alien Mind: Jakub Pachocki Warns Us](An-Alien-Mind-Jakub-Pachocki-Warns-Us--816f376ba200011f.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)

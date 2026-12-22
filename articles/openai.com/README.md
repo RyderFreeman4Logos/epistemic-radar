@@ -8,6 +8,7 @@
 - [Combatting adversarial distillation](Combatting-adversarial-distillation--5a5ba5d784f0202e.md)
 - [Control Room: A central system to track and stop model workloads across our research infrastructure](Control-Room-A-central-system-to-track-and-stop-model-workloads-across-our-research-infrastructure--bdeda9dc49a9025e.md)
 - [Cyber at the Frontier](Cyber-at-the-Frontier--465b0f5724863d50.md)
+- [Daybreak: Frontier Intelligence for Cyber Defense](Daybreak-Frontier-Intelligence-for-Cyber-Defense--c5765f6b16da380a.md)
 - [Disrupting a coordinated model-distillation campaign](Disrupting-a-coordinated-model-distillation-campaign--f2096de87e424680.md)
 - [Disrupting malicious uses of AI | February 2026](Disrupting-malicious-uses-of-AI-February-2026--e52f4d892bba53fa.md)
 - [Dynamic Weird Machine Programming](Dynamic-Weird-Machine-Programming--cd87ee94e4fbf958.md)

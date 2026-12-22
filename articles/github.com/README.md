@@ -126,6 +126,7 @@
 - [&#96;get_tx_key&#96;/&#96;check_tx_key&#96; doxes sender in 2-out tx · Issue #11586 · monero-project/monero](get-tx-key-check-tx-key-doxes-sender-in-2-out-tx-Issue-11586-monero-project-monero--a7e37a518ea566db.md)
 - [agent-skills/dumbpipe/SKILL.md at main · RyderFreeman4Logos/agent-skills](agent-skills-dumbpipe-SKILL-md-at-main-RyderFreeman4Logos-agent-skills--35a299a2eb2893e4.md)
 - [agent-skills/skills/react-best-practices at main · vercel-labs/agent-skills](agent-skills-skills-react-best-practices-at-main-vercel-labs-agent-skills--e129400458a4118d.md)
+- [agent-skills/skills/web-design-guidelines at main · vercel-labs/agent-skills](agent-skills-skills-web-design-guidelines-at-main-vercel-labs-agent-skills--f3f381153e968b47.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
