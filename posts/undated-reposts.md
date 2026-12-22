@@ -321372,7 +321372,7 @@
 
 ## [@Kenntnis22 · 2026-12-21T00:52:57+00:00](<https://x.com/i/status/2134814345725116844>)
 
-<!-- radar-post {"article":{"created_at":"2026-12-21T00:52:57.000Z","id":"2134740557083914240","links":["http://stats.customs.gov.cn/","http://www.81.cn/","http://www.cninfo.com.cn/","http://www.mod.gov.cn/","https://amti.csis.org/island-tracker/","https://archive.ph/","https://bellingcat.gitbook.io/toolkit","https://bitwarden.com/","https://browser.dataspace.copernicus.eu/","https://cset.georgetown.edu/publication/chinas-military-ai-wish-list/","https://digitallibrary.un.org/record/3973652","https://earthexplorer.usgs.gov/","https://fas.org/publication/china-is-building-a-second-nuclear-missile-silo-field/","https://github.com/wandergis/coordtransform","https://globalfishingwatch.org/map","https://globe.adsb.fi/","https://globe.adsbexchange.com/","https://globe.airplanes.live/","https://go.recordedfuture.com/hubfs/reports/ta-2023-0601.pdf","https://image.baidu.com/","https://lens.google.com/","https://m.gmw.cn/2026-12/02/content_1304591258.htm","https://m.thepaper.cn/newsDetail_forward_29512129","https://map.baidu.com/","https://merics.org/en/report/secure-research-and-china-lessons-community-experiences","https://opensky-network.org/","https://overpass-turbo.eu/","https://qgis.org/","https://sites.google.com/bellingcat.com/bellingcat-volunteer-community/home","https://ssd.eff.org/zh-hans/","https://tineye.com/","https://unitracker.aspi.org.au/","https://web.archive.org/","https://weixin.sogou.com/","https://worldview.earthdata.nasa.gov/","https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/","https://www.ccgp.gov.cn/","https://www.equasis.org/","https://www.flightaware.com/","https://www.flightradar24.com/","https://www.google.com/earth/about/versions/","https://www.gov.cn/zhengce/zhengceku/","https://www.gov.uk/government/publications/transnational-repression/what-to-do-if-you-think-you-are-the-victim-of-transnational-repression","https://www.gsxt.gov.cn/","https://www.invid-project.eu/tools-and-services/invid-verification-plugin/","https://www.lloydslist.com/LL1153837/Master-of-cable-cutting-vessel-convicted-in-Taiwan-court","https://www.marinetraffic.com/","https://www.mnd.gov.tw/","https://www.mod.go.jp/js/","https://www.msa.gov.cn/","https://www.myshiptracking.com/","https://www.ncsc.gov.uk/news/advisory-badbazaar-moonshine","https://www.news.cn/politics/2023-04/26/c_1129569081.htm","https://www.news.cn/politics/20260113/5fe35636f177440eb90777c23e71e0c8/c.html","https://www.rfa.org/mandarin/yataibaodao/meiti/jw-09252023105844.html","https://www.scspi.org/","https://www.stats.gov.cn/","https://www.suncalc.org/","https://www.tianditu.gov.cn/","https://www.torproject.org/","https://www.vesselfinder.com/","https://yandex.com/images/","https://zh.gijn.org/"],"modified_at":"2026-12-21T00:59:01.000Z","title":"你也能做开源情报分析：情报分析师常用工具，普通人也可以自学情报分析研究中国"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/uRl3EHtaGC","https://x.com/i/article/2134740557083914240"],"post_id":"2134814345725116844","post_url":"https://x.com/i/status/2134814345725116844","posted_at":"2026-12-21T00:52:57+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-21T00:52:57.000Z","id":"2134740557083914240","links":["http://stats.customs.gov.cn/","http://www.81.cn/","http://www.cninfo.com.cn/","http://www.mod.gov.cn/","https://amti.csis.org/island-tracker/","https://archive.ph/","https://bellingcat.gitbook.io/toolkit","https://bitwarden.com/","https://browser.dataspace.copernicus.eu/","https://cset.georgetown.edu/publication/chinas-military-ai-wish-list/","https://digitallibrary.un.org/record/3973652","https://earthexplorer.usgs.gov/","https://fas.org/publication/china-is-building-a-second-nuclear-missile-silo-field/","https://github.com/wandergis/coordtransform","https://globalfishingwatch.org/map","https://globe.adsb.fi/","https://globe.adsbexchange.com/","https://globe.airplanes.live/","https://go.recordedfuture.com/hubfs/reports/ta-2023-0601.pdf","https://image.baidu.com/","https://lens.google.com/","https://m.gmw.cn/2026-12/02/content_1304591258.htm","https://m.thepaper.cn/newsDetail_forward_29512129","https://map.baidu.com/","https://merics.org/en/report/secure-research-and-china-lessons-community-experiences","https://opensky-network.org/","https://overpass-turbo.eu/","https://qgis.org/","https://sites.google.com/bellingcat.com/bellingcat-volunteer-community/home","https://ssd.eff.org/zh-hans/","https://tineye.com/","https://unitracker.aspi.org.au/","https://web.archive.org/","https://weixin.sogou.com/","https://worldview.earthdata.nasa.gov/","https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/","https://www.ccgp.gov.cn/","https://www.equasis.org/","https://www.flightaware.com/","https://www.flightradar24.com/","https://www.google.com/earth/about/versions/","https://www.gov.cn/zhengce/zhengceku/","https://www.gov.uk/government/publications/transnational-repression/what-to-do-if-you-think-you-are-the-victim-of-transnational-repression","https://www.gsxt.gov.cn/","https://www.invid-project.eu/tools-and-services/invid-verification-plugin/","https://www.lloydslist.com/LL1153837/Master-of-cable-cutting-vessel-convicted-in-Taiwan-court","https://www.marinetraffic.com/","https://www.mnd.gov.tw/","https://www.mod.go.jp/js/","https://www.msa.gov.cn/","https://www.myshiptracking.com/","https://www.ncsc.gov.uk/news/advisory-badbazaar-moonshine","https://www.news.cn/politics/2023-04/26/c_1129569081.htm","https://www.news.cn/politics/20260113/5fe35636f177440eb90777c23e71e0c8/c.html","https://www.rfa.org/mandarin/yataibaodao/meiti/jw-09252023105844.html","https://www.scspi.org/","https://www.stats.gov.cn/","https://www.suncalc.org/","https://www.tianditu.gov.cn/","https://www.torproject.org/","https://www.vesselfinder.com/","https://yandex.com/images/","https://zh.gijn.org/"],"modified_at":"2026-12-21T22:41:24.000Z","title":"你也能做开源情报分析：情报分析师常用工具，普通人也可以自学情报分析研究中国"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/uRl3EHtaGC","https://x.com/i/article/2134740557083914240"],"post_id":"2134814345725116844","post_url":"https://x.com/i/status/2134814345725116844","posted_at":"2026-12-21T00:52:57+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
 
 <!-- radar-text text -->
 > 普通人也能自学成才，成为开源情报分析师 https://t.co/uRl3EHtaGC
@@ -324533,6 +324533,349 @@
 > Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.
 
 **Links** · <https://t.co/Mm7Ppdi8oL> · <https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html?smid=nytcore-ios-share>
+
+## [@Kenntnis22 · 2026-12-22T01:16:08+00:00](<https://x.com/i/status/2135182569318621424>)
+
+<!-- radar-post {"article":{"created_at":"2026-12-22T01:16:08.000Z","id":"2134977615182151680","links":["https://archive.dni.gov/files/documents/ICD/ICD-203.pdf","https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1027158/20210625-Red_Teaming_Handbook.pdf","https://book.douban.com/subject/36519946/","https://en.wikipedia.org/wiki/Superforecaster","https://news.usni.org/2026/03/19/china-not-committed-to-2027-taiwan-invasion-u-s-intel-report-says","https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer/","https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/","https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/","https://www.defensenews.com/pentagon/2024/05/07/how-dc-became-obsessed-with-a-potential-2027-chinese-invasion-of-taiwan/","https://www.gjopen.com/","https://www.metaculus.com/","https://www.rfa.org/english/news/china/cia-taiwan-invasion-02032023160341.html","https://www.stripes.com/branches/army/2026-10-28/ronald-clark-us-army-pacific-taiwan-china-23284410.html"],"modified_at":"2026-12-22T01:16:08.000Z","title":"CIA分析师训练手册：普通人需要掌握的情报分析思维（附AI指令）"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/uBDVLmnCM7","https://x.com/i/article/2134977615182151680"],"post_id":"2135182569318621424","post_url":"https://x.com/i/status/2135182569318621424","posted_at":"2026-12-22T01:16:08+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
+
+<!-- radar-text text -->
+> 情报分析思维不只在情报机构里有用。从根本上讲，这种思维是远比批判性思维更专业、更具体、也更有科学精神。
+>
+> 你可以想象，用在最重要领域的特殊技能，一定比泛泛而谈的一般技能更有用。掌握这样的技能需要一定训练，等你真的上手接触，你会发现养成这种思维习惯其实并不难。 https://t.co/uBDVLmnCM7
+
+**Reposted by** @22HomoPoliticus · repost time unknown
+
+**Links** · <https://t.co/uBDVLmnCM7> · <https://x.com/i/article/2134977615182151680>
+
+**Article** · CIA分析师训练手册：普通人需要掌握的情报分析思维（附AI指令）
+
+<!-- radar-text article.preview_text -->
+> 2021年3月，时任美军印太司令戴维森（Philip Scot Davidson）在美国参议院作证，说中国武力攻台的威胁“就在未来六年内”。从那以后，“2027”成了谈台海时被引用最多的年份。
+
+<!-- radar-text article.text -->
+> 2021年3月，时任美军印太司令戴维森（Philip Scot Davidson）在美国参议院作证，说中国武力攻台的威胁“就在未来六年内”。从那以后，“2027”成了谈台海时被引用最多的年份。
+>
+> 到了2026年，同一个问题出现了两种说法。3月，美国情报界的一份评估认为，中国并没有决定在2027年攻台。10月底，美国陆军太平洋司令部司令克拉克（Ronald P. Clark）却说，2027这个时间点对美军备战依然有效。
+>
+> 两边说的其实不是同一件事。2023年2月，时任CIA局长伯恩斯（William Joseph Burns）就讲过：情报显示习近平要求解放军在2027年前做好攻台准备，但“这不等于他已经决定动手”。“准备好”和“决定做”是两个问题，混在一起看，就会被不同的标题来回带着走。
+>
+> 把“能力”和“意图”分开，把“我以为”和“有证据”分开，是情报分析员的入门功课。教这门功课的训练材料，CIA就放在官网上，任何人都能免费下载。
+>
+> 这项技能也不靠内部情报。据《华盛顿邮报》2013年报道，在美国情报界资助的一项预测研究里，一群普通志愿者中的“超级预测者”，判断准确度比能看机密情报的分析员高出约30%。他们赢在方法，而不是消息。
+>
+> 本文先讲这套情报分析思维能用在哪里、谁用得上、有什么样的职业前景，再介绍CIA、美国情报界和英国国防部公开的四份免费材料，告诉你先读哪几章、哪些方法拿来就能用，最后给出练手平台、四周自学计划，以及可以直接丢给AI的指令。
+>
+> 先看这里：这套思维能用在哪里？
+>
+> 情报分析说到底是一件事：信息不全、时间不够、还有人故意误导的时候，怎样尽量少判断错。普通人每天面对的，正是这种处境。
+>
+> 看新闻不再被标题带着走
+>
+> 同一件事，不同媒体的标题可能完全相反。分析员的习惯是先过三关：这条说的是能力还是意图；消息来自第一手还是转述；如果它是真的，还应该看到哪些别的迹象。过完这三关，多数“重磅消息”会自己降温。
+>
+> 做重大决定之前，先检查自己的假设
+>
+> 留学、移民、换工作、搬去另一个国家，决定背后往往藏着几条没说出口的假设，比如“那边的政策不会变”、“这行明年还缺人”等等。CIA手册里的“关键假设检验”，就是把这些假设一条条写出来，再问它们不成立时会怎样。花半小时做一次，比事后后悔便宜得多。
+>
+> 一眼看出可疑消息和骗局
+>
+> 家族群里转发的“内部消息”、冒充官方的通知、看起来很专业的投资机会，破绽通常出在信息来源上。“信息质量检验”教你给每条信息标上来源、时间和能否交叉印证，可疑的地方会自己露出来。
+>
+> 写东西、做汇报更让人信服
+>
+> “很可能”、“不排除”、“大概率”，每个人心里对应的概率差得很远。情报界把这些词和百分比一一对应，写分析帖、做工作汇报时照着用，读者知道你有几成把握，你也不容易把话说满。
+>
+> 像解谜一样让人上瘾
+>
+> 预测平台把这套方法变成了比赛：对一个未来事件给出概率，结果揭晓后自动打分，排行榜上能看到自己和全世界的玩家比谁更准。不少人就是从这里入门，最后把爱好变成了工作。
+>
+> 谁用得上？
+>
+> 写时评、做时政和国际内容的创作者：论证更扎实，被人挑错的地方更少。
+>
+> 关心台海、中美关系和国际局势的读者：知道该盯哪些信号，不再被每天的新闻来回拉扯。
+>
+> 学国际关系、新闻、法律、公共政策的学生：提前掌握业内通用的分析框架，写论文、求职面试都用得上。
+>
+> 需要做判断、写报告的职业人士：咨询、风控、合规、市场研究、产品经理、记者，方法可以直接搬进工作。
+>
+> 海外华人：面对移民政策变化、要不要回国、群里转来的各种消息，多一套冷静判断的工具。
+>
+> AI 用户：把这些方法写成指令交给AI，让它替你列假设、找反例、挑毛病。
+>
+> 掌握这项技能可以实现什么样的职业转型？
+>
+> 情报分析思维不只在情报机构里有用。下面这些岗位的招聘要求里，常会写到“结构化分析”、“批判性思维”或“情报分析经验”：
+>
+> 政治与地缘风险分析：咨询公司（如Control Risks、Eurasia Group）和跨国企业的风险部门，研判各国政局、制裁和冲突对业务的影响。懂中文、了解中国的人在这一行有明显优势。
+>
+> 威胁情报与网络安全情报：安全公司（如Recorded Future、谷歌旗下的Mandiant）和大企业的安全团队，追踪黑客组织、诈骗团伙和网络攻击。
+>
+> 平台信任与安全：Meta、OpenAI等公司都有专门团队调查境外操控账号和虚假信息，并定期发布公开报告。
+>
+> 尽职调查与企业调查：调查公司和律所，帮客户查合作方的背景、资金来源和风险。
+>
+> 智库、媒体和非政府组织的研究岗位：写研究报告、做事实核查、做调查报道。
+>
+> 专业预测：在Good Judgment Open这类平台上长期排名靠前的人，有机会被招募为公司认证的“超级预测者”，为政府和企业客户做预测。
+>
+> 政府情报机构的岗位通常要求本国国籍并通过安全审查，移民和双重国籍人士要先查清资格。对多数人来说，更现实的路是先把这套方法带进现有工作，或者在预测平台和公开分析里攒下作品。
+>
+> 第一本：《情报分析心理学》，先弄清你的脑子怎么骗你
+>
+> 作者小理查兹·霍耶尔（Richards J. Heuer Jr.）1951年还在读研究生时被招进CIA，先在行动处干了24年，1975年转到分析部门，1979年退休时负责政治分析部门的方法研究小组。书中多数章节是他1978到1986年间为CIA分析部门写的文章，不少写于退休之后。1999年由CIA情报研究中心结集出版，官网可以免费下载全书PDF。
+>
+> 推荐理由：它不教你怎么收集情报，而是讲人在判断时会犯哪些系统性错误：只看见自己预期看到的东西，第一印象一旦形成就很难改，信息越多越自信却不一定越准。这些毛病不分职业，读的时候会在自己身上一个个认出来。
+>
+> 免费下载：CIA官网图书页面，英文全书PDF。简体中文版《情报分析心理学》2023年由机械工业出版社出版，需付费购买，见豆瓣页面。
+>
+> 不用从头读，先读这五章
+>
+> 第2章，感知：人会按照预期去理解信息，信息越模糊，越容易被套进旧印象。
+>
+> 第5章，你真的需要更多信息吗：书里引用了一个实验，8位有经验的赛马预测员分别用5条、10条、20条、40条信息预测40场比赛。信息越多，平均准确度并没有提高，自信心却一路上升；只有5条信息时，他们的自信和准确度最相称。
+>
+> 第6章，保持开放的头脑：几种跳出思维定式的具体办法。
+>
+> 第8章，竞争性假设分析：全书最实用的一章，下文第二本手册部分会手把手教。
+>
+> 第12章，估计概率时的偏差：越容易想起来的事，我们越觉得它可能发生；先听到的数字，会牵着后面的判断走。
+>
+> 读完能带走的三个习惯
+>
+> 先写下你现在的判断和理由，之后有新信息时回头对照，看自己是不是只挑支持自己的证据。
+>
+> 遇到新证据，先问它能不能区分几种解释。对哪种解释都说得通的证据，再多也没用。
+>
+> 判断时多找能推翻它的证据，而不是只找支持它的证据。一条能推翻某个解释的证据，比十条支持它的证据更有分量。
+>
+> 第二本：《结构化分析技巧入门》，12个拿来就能用的方法
+>
+> 这本手册2009年3月发布，封面署名“美国政府编写”，英文原名A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis，正文只有40多页，官网可以免费下载。它以霍耶尔那本书为思想基础，把思路做成了12个分步骤的方法，分为三类：诊断类帮你检查证据和假设，逆向类专门唱反调，想象类帮你想到没想过的可能。
+>
+> 推荐理由：每个方法都写明什么时候用、有什么价值、具体怎么做。篇幅短，一个周末就能读完，读完马上能用。下表把12个方法和普通人的用法对应起来。
+>
+> 普通人最值得先学的是诊断类的四个。下面把步骤拆开，照着做就行。
+>
+> 关键假设检验：把“理所当然”写下来
+>
+> 写下你要判断的问题，和你目前的结论。
+>
+> 把支撑这个结论的前提全部列出来，包括那些“理所当然”的。
+>
+> 对每条前提问：凭什么这么认为？什么情况下它会不成立？不成立时，结论还剩多少？
+>
+> 把前提分成三类：有把握的、有依据但要留意的、没有依据的。最后一类，就是你的盲区。
+>
+> 手册建议在分析刚开始时就做这一步，一个人或一个小组花一两个小时就够；下结论之前再查一遍也很有用。
+>
+> 手册举的例子是2002年秋天的华盛顿特区连环狙击案。几起枪击之后，办案方很快形成一个判断：凶手是一名单独作案、受过军事训练、开白色厢式货车的白人男子。手册把这句话拆开逐条检验：“男性”、“单独作案”有以往案例支持；“白人”只能算较有可能；“受过军事训练”只是一种可能；“白色厢式货车”虽有目击证词，但光是华盛顿周边马里兰郊区登记的白色厢式货车就有7万多辆。
+>
+> 手册的结论是，如果当时做过这一步，办案方就不会过早把嫌疑范围缩到一个不包含真凶的人群，也会更重视目击者说凶手开的是一辆雪佛兰的线索。最后落网的是一对搭档作案的黑人男子，开的是一辆雪佛兰轿车。这起案例表明，假设前提不成立的时候，推理、调查和分析就会误入歧途。
+>
+> 信息质量检验：先看消息从哪来
+>
+> 把判断所依赖的关键信息列成清单。
+>
+> 给每条标上来源：第一手还是转述？来源有没有利益或立场？
+>
+> 找独立的第二个来源印证，只有一个来源的单独标出来。
+>
+> 检查信息之间是否互相矛盾、是否已经过时。
+>
+> 设想其中最关键的一条是假的，看结论会不会塌房。
+>
+> 反面教材是2003年伊拉克战争前的情报。美国参议院情报委员会和总统任命的大规模杀伤性武器情报能力委员会事后都指出，情报界判断伊拉克拥有大规模杀伤性武器时，过度依赖一个单一而含糊的消息来源，也过于相信含糊的卫星图像迹象。手册专门引用这两份报告，提醒消息来源再多，也代替不了把每个来源查清楚。
+>
+> 指标清单：提前写好“看到什么就修改判断”
+>
+> 写下你关心的几种可能结果，比如局势升级、维持现状、缓和。
+>
+> 为每种结果列出它发生之前通常会出现、而且能公开观察到的信号。
+>
+> 定期对照清单打勾，而不是追每天的标题。
+>
+> 信号的分布变了，就调整判断；没变，就别跟着新闻情绪走。
+>
+> 手册还提到一个好处：意见尖锐对立的时候，先一起商定一份指标清单，争论就从“谁对谁错”变成“这些信号出现了没有”，对事不对人。家里或群里为时事吵起来时，这一招也管用。
+>
+> 竞争性假设分析（ACH）：让证据在几种解释之间比一比
+>
+> 霍耶尔在原书第8章把它分成8步，简化后是这样：
+>
+> 列出所有说得通的解释，至少三个，包括你不喜欢的那个。
+>
+> 列出手头的证据和论据。
+>
+> 画一张表，解释横排，证据竖排，逐格判断这条证据和这个解释是相符、不符还是无关。
+>
+> 删掉对所有解释都说得通的证据，它们没有区分力。
+>
+> 重点数“不符”：不符最少的解释最站得住，而不是相符最多的那个。
+>
+> 检查结论是不是只靠一两条证据撑着，如果那几条是假的会怎样。
+>
+> 下结论时，把其他解释的可能性也一并交代。
+>
+> 列出接下来要留意的信号，一旦出现，就说明事情在往别的方向走。
+>
+> 按手册的说法，ACH一个人也能做，但几个人互相挑刺效果最好；把手头的信息填进矩阵，通常一天之内就能完成。它特别适合有争议的问题，因为表格会把你考虑过哪些解释、为什么排除，都留在纸面上，别人可以逐条检查。
+>
+> 动手试一次：用ACH拆一条传言
+>
+> 假设群里有人转发：“某国下个月起暂停给中国公民发留学签证。”可以先列出四种解释：
+>
+> H1：消息属实，政策确实要变。
+>
+> H2：只针对少数专业，被转述夸大了。
+>
+> H3：旧闻翻炒，说的是几年前的事。
+>
+> H4：纯属捏造，没有任何事实依据。
+>
+> 再把查到的五条证据逐一对照，结果见下表。
+>
+> H3一条“不符”都没有，最站得住，这条消息很可能是旧闻翻炒。H1有两条“不符”，可能性最低。
+>
+> 证据5“转发的人说朋友在使馆工作”对四种解释都说得通，没有区分力，按第4步删掉。它恰恰是这类传言里最唬人的部分。
+>
+> 接下来要盯的信号也很清楚：该国移民部门官网有没有发公告，主流媒体有没有跟进。一旦出现，就回头改判断。整个过程十几分钟，一条吓人的传言就拆开了。
+>
+> 第三份：情报界的概率用语表，把“可能”说清楚
+>
+> 1951年3月，美国第29-51号国家情报评估判断，苏联阵营在当年进攻南斯拉夫“应被视为一种严重的可能性”。几天后，国务院政策规划室主任问谢尔曼·肯特（Sherman Kent）：你们说的“严重的可能性”，到底是几成？肯特自己心里是65比35，倾向于会打；对方却以为可能性要低得多。肯特回去问评估委员会的同事，发现每个人心里的赔率都不一样，最低的是20比80，最高的是80比20。
+>
+> 肯特后来长期主持CIA的国家评估办公室。1964年，他把这段经历写进文章《估计性概率用语》，提议把常用措辞和概率固定下来：几乎肯定约93%，很可能约75%，大致一半约50%，大概不会约30%，几乎肯定不会约7%。这篇文章当年列为机密，1993年才获准公开，全文在CIA官网。
+>
+> 肯特当年没能说服同事采用他的概率对照表。几十年后，美国情报界把这个想法写进了正式规定：2015年1月签署的第203号情报界指令（ICD 203）把七个概率用语和百分比区间一一对应，原文可在美国国家情报总监办公室网站下载。下表是这七个用语。
+>
+> 推荐理由：这是整篇文章里最容易马上用起来的一张表。
+>
+> 写东西时，把“可能”换成表里的词，必要时括号注明百分比。
+>
+> 读别人的分析时，把对方的用词翻成区间，看他到底有几成把握。
+>
+> 发现自己只敢写“不排除”的时候，说明证据还不够，先别急着下结论。
+>
+> 发帖、写报告之前，用这九条自查
+>
+> ICD 203先规定了五条总要求：客观，不受政治考虑影响，及时，基于所有可得的信息来源，遵守分析规范。最后一条又细分为九条，改写成普通人能用的自查清单如下：
+>
+> 说清信息从哪来，以及它们有多可靠。
+>
+> 说清你有几成把握，不确定的地方在哪里。
+>
+> 把事实和你的推断分开写。
+>
+> 交代其他可能的解释，以及为什么你认为它们可能性较低。
+>
+> 说明这件事和读者有什么关系。
+>
+> 论证有条理，前后不矛盾。
+>
+> 如果改变了之前的判断，说明原因；没有改变，也说明为什么。
+>
+> 判断要具体，具体到事后能检验对错。
+>
+> 能用图表说清的，用图表。
+>
+> 第四份：英国国防部《红队手册》，专门给自己的计划挑毛病
+>
+> 2021年6月，英国国防部发展、概念与条令中心（DCDC）发布了第三版《红队手册》（Red Teaming Handbook），全书PDF在英国政府网站免费下载。这一版的重点不再是组建专门的“红队”，而是任何个人或团队都能用的“红队思维”：在计划执行之前，主动找出它会在哪里失败。
+>
+> 推荐理由：CIA的两本材料偏重“判断外面发生了什么”，这本偏重“检查自己的计划和决定”，适合做项目、创业、规划职业和人生的人。全书三个部分：第一部分讲人为什么会判断失误，第二部分是个人随时能用的“红队思维”快速技巧，第三部分是团队用的正式方法，附录有完整示例。普通人读第二部分就够用，第三部分挑着看。
+>
+> 三个马上能用的红队技巧
+>
+> 人人先说一次，资历深的最后说。开会或家庭讨论时，规定每个人都发言一次之后，才允许有人说第二次，领导或长辈最后开口。这能避免大家顺着权威的意见走。手册特别指出，资历浅的成员往往更了解具体情况。
+>
+> “事前验尸法”（pre-mortem）。验尸是在出事之后找死因，预先验尸是在动手之前找“可能的死因”。手册给的步骤，简化后是：
+>
+> 假设计划已经彻底失败。
+>
+> 写清楚“失败”具体是什么样子，比如项目被上级叫停。
+>
+> 找出直接导致失败的原因，两到六个比较合适。
+>
+> 从每个原因往前倒推：是什么导致了它，又是什么导致了那一步，一直推到你自己能控制的某个决定或行动，这就是失败的根源。
+>
+> 针对这些根源修改计划。
+>
+> 结构化自我批评。用一组固定问题检查自己的推理，比如：这个问题有唯一的正确答案，还是取决于未来发展、可能有很多种答案？手册提醒，看法越根深蒂固，越容易只挑符合自己观点的信息，所以这些问题要在下结论前逐条过一遍。
+>
+> 去预测平台练手，看看自己到底准不准
+>
+> 方法读完，最好的练习是给真实的未来事件下判断，再等结果出来打分。
+>
+> Good Judgment Open：由《超预测》（Superforecasting: The Art and Science of Prediction）合著者之一、宾夕法尼亚大学教授泰特洛克（Philip E. Tetlock）参与创办的Good Judgment公司运营，免费注册。题目覆盖国际政治、经济和科技，现在就有台海相关题目，比如“2027年1月1日前，台湾是否会公开指控解放军未经许可登陆东沙群岛”。长期排名靠前的人，有机会被招募为公司认证的超级预测者。
+>
+> Metaculus：免费的预测社区，题目多，讨论区质量高，适合看别人怎样拆解一个问题。
+>
+> 平台用“布里尔分数”给你打分。简单说，你给的概率离实际结果越近，得分越好；把话说满的人，猜错一次就会被重罚。坚持几个月，你会清楚看到自己在哪类问题上过度自信。
+>
+> 四周自学计划，每周三到五小时
+>
+> 第1周：读《情报分析心理学》第2、5章，同时开始记“判断日记”：每天挑一条新闻，写下你的判断和几成把握。
+>
+> 第2周：读《结构化分析技巧入门》的诊断类四个方法，挑一件你正在纠结的事，做一次关键假设检验。
+>
+> 第3周：读霍耶尔原书第8章，用ACH分析一条热门传言或一个新闻争议，把表格画出来。
+>
+> 第4周：在Good Judgment Open注册，回答至少五道题并写下理由；再用概率用语表，改写一篇你写过的文章或报告。
+>
+> 四周之后，回头看第1周的判断日记，对一对哪些判断对了、哪些错了、错在哪个环节。这一步收获最大。
+>
+> 四周之后还想深入，可以读霍耶尔和兰道夫·弗森（Randolph H. Pherson）合著的《Structured Analytic Techniques for Intelligence Analysis》第三版（2020年，CQ Press）。书中收录66种结构化分析技巧，是这一领域常用的教材，需要付费购买。
+>
+> 这里有现成指令，丢给你自己的AI
+>
+> 把下面的指令复制给ChatGPT、Claude、Gemini、DeepSeek等AI，方括号里换成你自己的内容。AI可以带你把步骤走一遍，判断最后要你自己下。
+>
+> 关键假设检验：我的判断是&#91;写下你的结论]。请按照CIA《结构化分析技巧入门》中的关键假设检验方法，列出这个判断依赖的全部前提，包括没有明说的前提；逐条说明它在什么情况下可能不成立，以及不成立时我的结论会怎样变化；最后把这些前提分成“有把握”“需留意”“无依据”三类。
+>
+> 信息质量检验：下面是我看到的一条消息&#91;粘贴原文]。请帮我做信息质量检验：指出它的信息来源是第一手还是转述，哪些细节可以核实、去哪里核实，哪些说法缺少来源。不要替我下真假结论，只给出核查步骤。
+>
+> 竞争性假设分析：我要判断的问题是&#91;写下问题]，手头的证据有&#91;逐条列出]。请用竞争性假设分析（ACH）：先列出至少四个互相竞争的解释，再画一张矩阵，逐格标注相符、不符或无关；删去没有区分力的证据；指出“不符”最少的解释，并说明这个结论最依赖哪几条证据。
+>
+> 指标清单：我关心的问题是&#91;比如某个局势或政策走向]。请列出三到四种可能的发展方向，为每种方向列出五个能从公开渠道观察到的信号，并说明在哪里可以看到这些信号。
+>
+> 唱反调：这是我的计划或观点&#91;粘贴内容]。请你扮演最尖锐的反对者，用“魔鬼代言人”的方法构建最有力的反方论证；再假设一年后这个计划失败了，倒推出三个最可能的失败原因。
+>
+> 改写概率用语：请检查下面这段文字&#91;粘贴内容]，找出所有表示可能性的词，按美国情报界ICD 203的七级概率用语改写（几乎不可能1–5%，非常不可能5–20%，不太可能20–45%，大致一半45–55%，很可能55–80%，非常可能80–95%，几乎肯定95–99%），并指出哪些地方的证据撑不起原来的说法。
+>
+> 用之前，先知道这几件事&#32;
+>
+> 这些方法能减少判断失误，但不能保证判断正确。它们的价值在于让推理过程看得见、改得了。
+>
+> 材料出自美国和英国政府，学的是方法，不必接受其中的立场。书里的例子多是冷战和反恐案例，读的时候可以换成你自己关心的问题。
+>
+> 材料都是英文，可以把PDF交给AI分段翻译，关键术语建议对照原文。
+>
+> AI会编造来源和数据。让AI带你走流程可以，事实部分一定要自己核实。
+>
+> 用这些方法分析公共事件和公众人物没有问题，但不要拿来推测、曝光普通人的私事。
+>
+> 链接汇总
+>
+> 《情报分析心理学》，CIA，1999：https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/
+>
+> 《结构化分析技巧入门》，CIA，2009：https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer/
+>
+> 《估计性概率用语》，肯特，1964：https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/
+>
+> 第203号情报界指令（ICD 203）：https://archive.dni.gov/files/documents/ICD/ICD-203.pdf
+>
+> 《红队手册》第三版，英国国防部，2021：https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1027158/20210625-Red_Teaming_Handbook.pdf
+>
+> CIA情报研究中心的其他免费出版物：https://www.cia.gov/resources/csi/
+>
+> Good Judgment Open：https://www.gjopen.com
+>
+> Metaculus：https://www.metaculus.com
+>
+> 资料核对日期：2026年12月21日。
+
+**Article links** · <https://archive.dni.gov/files/documents/ICD/ICD-203.pdf> · <https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1027158/20210625-Red_Teaming_Handbook.pdf> · <https://book.douban.com/subject/36519946/> · <https://en.wikipedia.org/wiki/Superforecaster> · <https://news.usni.org/2026/03/19/china-not-committed-to-2027-taiwan-invasion-u-s-intel-report-says> · <https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer/> · <https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/> · <https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability/> · <https://www.defensenews.com/pentagon/2024/05/07/how-dc-became-obsessed-with-a-potential-2027-chinese-invasion-of-taiwan/> · <https://www.gjopen.com/> · <https://www.metaculus.com/> · <https://www.rfa.org/english/news/china/cia-taiwan-invasion-02032023160341.html> · <https://www.stripes.com/branches/army/2026-10-28/ronald-clark-us-army-pacific-taiwan-china-23284410.html>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
