@@ -50,6 +50,7 @@
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
+- [Thou Art Godshatter — LessWrong](Thou-Art-Godshatter-LessWrong--5413605b24dd9f03.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
 - [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)

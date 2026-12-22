@@ -1,5 +1,6 @@
 # anthropic.com
 
+- [Introducing Claude Conjectures](Introducing-Claude-Conjectures--dba874626752be32.md)
 - [Progress on FlashProve: New features and improved efficiency](Progress-on-FlashProve-New-features-and-improved-efficiency--e426f3b8f15ba399.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--14c049cdede82b66.md)
 - [Recursive Self-Improvement and the Pace of AI Progress](Recursive-Self-Improvement-and-the-Pace-of-AI-Progress--c1a8901da6a4581e.md)
