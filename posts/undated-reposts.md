@@ -324203,6 +324203,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFSioWWEAAkUrD?format=jpg&amp;name=orig>)
 
+## [@FrankieIsLost · 2026-12-21T18:35:03+00:00](<https://x.com/i/status/2135081632419971320>)
+
+<!-- radar-post {"author":{"handle":"FrankieIsLost","id":"1399513177973350403","name":"frankie"},"kind":"repost","links":["https://t.co/1JwkZ2hCzG"],"media":[{"height":500,"id":"2135081628389326848","type":"photo","url":"https://pbs.twimg.com/media/HaFVbcqbwAAAQkN.jpg","width":692}],"post_id":"2135081632419971320","post_url":"https://x.com/i/status/2135081632419971320","posted_at":"2026-12-21T18:35:03+00:00","repost_time":null,"reposted_by":[{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"}]} -->
+
+<!-- radar-text text -->
+> the illusion of free choice https://t.co/1JwkZ2hCzG
+
+**Reposted by** @danrobinson · repost time unknown
+
+**Links** · <https://t.co/1JwkZ2hCzG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFVbcqbwAAAQkN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFVbcqbwAAAQkN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFVbcqbwAAAQkN?format=jpg&amp;name=orig>)
+
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
 <!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","links":["https://alignment.anthropic.com/training/interventions","https://t.co/rGCwbkUHAH"],"media":[{"height":1240,"id":"2135077912747667456","type":"photo","url":"https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg","width":1820}],"post_id":"2135082296827052402","post_url":"https://x.com/i/status/2135082296827052402","posted_at":"2026-12-21T18:37:42+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
