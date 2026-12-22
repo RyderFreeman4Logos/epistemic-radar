@@ -2,6 +2,7 @@
 
 - ["I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows](I-Know-Better-Than-You-Evaluating-Silent-Instruction-Overrides-Across-15-Frontier-and-Open-Source-Language-Models-in-En--8e1df32a548616f2.md)
 - [$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](τ-bench-A-Benchmark-for-Tool-Agent-User-Interaction-in-Real-World-Domains--9e1bf2cb709d465f.md)
+- [2025-09-25](2025-09-25--f3932d470d814cc0.md)
 - [2026-11-24](2026-11-24--3be0f50cbd50f7c0.md)
 - [A COMPARATIVE REVIEW OF RECENT RESEARCHES IN GEOMETRY.1](A-COMPARATIVE-REVIEW-OF-RECENT-RESEARCHES-IN-GEOMETRY-1--32c069fea67135a1.md)
 - [A Frontier de Sitter model in M theory](A-Frontier-de-Sitter-model-in-M-theory--fc98e6e9d565d9f5.md)
