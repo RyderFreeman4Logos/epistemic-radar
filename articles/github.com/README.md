@@ -210,6 +210,7 @@
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
+- [math/lean/docs/386.md at 82134501e62799757b9ca899d24403885c3dd1bf · openai/math](math-lean-docs-386-md-at-82134501e62799757b9ca899d24403885c3dd1bf-openai-math--dbf76588335ce07e.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)
 - [skills/skills/webapp-testing at main · anthropics/skills](skills-skills-webapp-testing-at-main-anthropics-skills--23fc1b366ccd02bf.md)

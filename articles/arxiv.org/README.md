@@ -22,6 +22,7 @@
 - [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](BrowseComp-A-Simple-Yet-Challenging-Benchmark-for-Browsing-Agents--075bea511496edda.md)
 - [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety](Chain-of-Thought-Monitorability-A-New-and-Fragile-Opportunity-for-AI-Safety--e2a66d86361bb628.md)
 - [Challenges with unsupervised LLM knowledge discovery](Challenges-with-unsupervised-LLM-knowledge-discovery--5df9d4afa2e62bf2.md)
+- [Characterizing Identifiability in Boolean Factor Models](Characterizing-Identifiability-in-Boolean-Factor-Models--a0fa8ccc8f5825dd.md)
 - [CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution](CoEvo-RSI-A-Recursive-Self-Improvement-Framework-for-Long-Horizon-Model-Harness-Co-Evolution--1db4479800890fd3.md)
 - [CogView: Mastering Text-to-Image Generation via Transformers](CogView-Mastering-Text-to-Image-Generation-via-Transformers--6ac15cc830282e4c.md)
 - [Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs](Competition-Report-Finding-Universal-Jailbreak-Backdoors-in-Aligned-LLMs--bfe3d89e2dbdb0fe.md)

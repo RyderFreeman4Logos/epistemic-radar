@@ -28,6 +28,7 @@
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
 - [Invisible Frameworks — LessWrong](Invisible-Frameworks-LessWrong--36f3b086becad39a.md)
+- [Is Fairness Arbitrary? — LessWrong](Is-Fairness-Arbitrary-LessWrong--c39b9c51db06b53c.md)
 - [Is Morality Given? — LessWrong](Is-Morality-Given-LessWrong--4d2cc7ed89c3482f.md)
 - [Is Morality Preference? — LessWrong](Is-Morality-Preference-LessWrong--7c3a6b39f94a2be0.md)
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)

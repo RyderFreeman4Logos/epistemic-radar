@@ -21,6 +21,7 @@
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF · Hugging Face](Abiray-Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF-Hugging-Face--04052329c45979aa.md)
 - [Akahsizrr/voltron-1.4-mini · Hugging Face](Akahsizrr-voltron-1-4-mini-Hugging-Face--a2ca414f05c46320.md)
+- [Akahsizrr/voltron-1.4-mini-GGUF · Hugging Face](Akahsizrr-voltron-1-4-mini-GGUF-Hugging-Face--3ee860d9bc5e228b.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
 - [Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident](Anatomy-of-a-Frontier-Lab-Agent-Intrusion-A-Technical-Timeline-of-the-July-2026-Incident--8088c1dfd69d5216.md)
 - [AngelSlim/DS-V4.1-Flash-DFly2-B6 · Hugging Face](AngelSlim-DS-V4-1-Flash-DFly2-B6-Hugging-Face--d8f5149ef4fc8eec.md)
