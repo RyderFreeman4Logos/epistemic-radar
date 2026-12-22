@@ -323583,6 +323583,24 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@ehab · 2026-12-21T15:23:46+00:00](<https://x.com/i/status/2135033493809717308>)
+
+<!-- radar-post {"author":{"handle":"ehab","id":"244855566","name":"إيهاب"},"kind":"repost","links":["https://t.co/3FtEaPu4tB"],"media":[{"duration":175.722,"format":"video/mp4","height":1280,"id":"2134918655444201473","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134918655444201473/img/yUGTt_rj9iJevZxU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134918655444201473/vid/avc1/720x1280/Z9vCTX1GMRN5cyLp.mp4","width":720}],"post_id":"2135033493809717308","post_url":"https://x.com/i/status/2135033493809717308","posted_at":"2026-12-21T15:23:46+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣
+> قريبا https://t.co/3FtEaPu4tB
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://t.co/3FtEaPu4tB>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2134918655444201473/img/yUGTt_rj9iJevZxU.jpg>)](<https://video.twimg.com/amplify_video/2134918655444201473/vid/avc1/720x1280/Z9vCTX1GMRN5cyLp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2134918655444201473/vid/avc1/720x1280/Z9vCTX1GMRN5cyLp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2134918655444201473/img/yUGTt_rj9iJevZxU.jpg>)
+
 ## [@thewahkeen · 2026-12-21T15:42:07+00:00](<https://x.com/i/status/2135038111336034784>)
 
 <!-- radar-post {"author":{"handle":"thewahkeen","id":"2132237825282052096","name":"Joaquin"},"kind":"repost","links":["https://t.co/izolqDqRc7"],"media":[{"duration":28.9,"format":"video/mp4","height":1216,"id":"2135037465102622720","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135037465102622720/img/koU0LR_8ZmOCqtaH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135037465102622720/vid/avc1/1080x1216/b3LqOWEtQT0KsxWL.mp4","width":1080}],"post_id":"2135038111336034784","post_url":"https://x.com/i/status/2135038111336034784","posted_at":"2026-12-21T15:42:07+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135015587298615445","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -323925,6 +323943,25 @@
 [![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>)
 
 [Video](<https://video.twimg.com/tweet_video/HaE1_POXwAAzGLj.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HaE1_POXwAAzGLj.jpg>)
+
+## [@aditya_bhatt · 2026-12-21T17:31:06+00:00](<https://x.com/i/status/2135065536379666842>)
+
+<!-- radar-post {"author":{"handle":"aditya_bhatt","id":"43854667","name":"Aditya Bhatt 🤖🛹 ✈️ Humanoids 2026"},"kind":"repost","media":[{"duration":32.683,"format":"video/mp4","height":1080,"id":"2135061723291734016","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135061723291734016/img/j_KeS3XYARutYCrr.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135061723291734016/vid/avc1/1920x1080/reLzHVKsPolMODAW.mp4","width":1920}],"post_id":"2135065536379666842","post_url":"https://x.com/i/status/2135065536379666842","posted_at":"2026-12-21T17:31:06+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> 🎉 Excited to finally share the preprint of the craziest project of my PhD, 🛹 The Blind Skateboarder 🛹
+>
+> Watch it pop Ollies on the street then do freestyle tricks. No vision, no motion capture, no force/torque, no current measurements, no touch sensors. Joint angles + IMU are all you need!
+>
+> It doesn't need to be in a lab anymore.  We've done these demos morning to evening, in front of crowds of people.  🧵
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135061723291734016/img/j_KeS3XYARutYCrr.jpg>)](<https://video.twimg.com/amplify_video/2135061723291734016/vid/avc1/1920x1080/reLzHVKsPolMODAW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135061723291734016/vid/avc1/1920x1080/reLzHVKsPolMODAW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135061723291734016/img/j_KeS3XYARutYCrr.jpg>)
 
 ## [@sprice354_ · 2026-12-21T17:59:26+00:00](<https://x.com/i/status/2135072668462227916>)
 
@@ -324654,6 +324691,27 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@fouadmatin · 2026-12-21T20:54:15+00:00](<https://x.com/i/status/2135116661737111860>)
+
+<!-- radar-post {"author":{"handle":"fouadmatin","id":"355920763","name":"fouad"},"kind":"repost","link_card":{"title":"Daybreak for Cryptography (Alpha Interest Form)","url":"https://t.co/XYSX4Cqws9"},"links":["https://forms.gle/KViPhe8JE5qEN6C17","https://t.co/FfQwFsUBSr","https://t.co/XYSX4Cqws9"],"post_id":"2135116661737111860","post_url":"https://x.com/i/status/2135116661737111860","posted_at":"2026-12-21T20:54:15+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> We trust modern cryptography in large part because independent researchers have spent decades on exploratory research. Safeguards can sometimes get in the way of that work.
+>
+> We’re working on a trusted access pilot:
+> Daybreak for Cryptography
+>
+> https://t.co/FfQwFsUBSr
+
+**Reposted by** @deanwball · repost time unknown
+
+**Daybreak for Cryptography (Alpha Interest Form)**
+
+<!-- radar-text link_card.description -->
+> We’re planning to extend Daybreak to support research in cryptography. If you’re an individual security researcher, we’d like to hear what you’re working on and where access to OpenAI models would...
+
+**Links** · <https://forms.gle/KViPhe8JE5qEN6C17> · <https://t.co/FfQwFsUBSr> · <https://t.co/XYSX4Cqws9>
+
 ## [@leavittron · 2026-12-21T21:13:31+00:00](<https://x.com/i/status/2135121512822964314>)
 
 <!-- radar-post {"author":{"handle":"leavittron","id":"269994694","name":"Matthew Leavitt"},"kind":"repost","post_id":"2135121512822964314","post_url":"https://x.com/i/status/2135121512822964314","posted_at":"2026-12-21T21:13:31+00:00","quote_context":"inline","quote_post":{"author":{"handle":"KaleighMentzer","id":"1386458881367232512","name":"Kaleigh Mentzer"},"kind":"original","links":["https://t.co/uNsxwZGIFG"],"media":[{"height":1020,"id":"2135109136425844736","type":"photo","url":"https://pbs.twimg.com/media/HaFucoFagAAnErR.jpg","width":1016}],"post_id":"2135109235260502434","post_url":"https://x.com/i/status/2135109235260502434","posted_at":"2026-12-21T20:24:44+00:00"},"quotes":"https://x.com/i/status/2135109235260502434","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -324688,6 +324746,24 @@
 > I don't see them winning back many subs in this community?
 
 **Reposted by** @_lyraaaa_ · repost time unknown
+
+## [@maximlott · 2026-12-21T21:21:37+00:00](<https://x.com/i/status/2135123547513126953>)
+
+<!-- radar-post {"author":{"handle":"maximlott","id":"72458702","name":"Maxim Lott"},"kind":"repost","link_card":{"title":"Maximum Truth | Substack","url":"https://maximumtruth.org/"},"links":["https://TrackingAI.org","https://maximumtruth.org/","https://t.co/JKJ2jiv285","https://t.co/gLkx2GzQDn"],"post_id":"2135123547513126953","post_url":"https://x.com/i/status/2135123547513126953","posted_at":"2026-12-21T21:21:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+
+<!-- radar-text text -->
+> My top project will be building out my Maximum Truth Substack. It has over 7,000 subscribers. Follow along here! https://t.co/JKJ2jiv285
+>
+> I will also be building out and improving https://t.co/gLkx2GzQDn to monitor AIs, and doing further research on prediction markets. (2/2)
+
+**Reposted by** @deanwball · repost time unknown
+
+**Maximum Truth | Substack**
+
+<!-- radar-text link_card.description -->
+> Join me on a data-driven search for the truth! Click to read Maximum Truth, by Maxim Lott, a Substack publication with thousands of subscribers.
+
+**Links** · <https://TrackingAI.org> · <https://maximumtruth.org/> · <https://t.co/JKJ2jiv285> · <https://t.co/gLkx2GzQDn>
 
 ## [@treetowntree · 2026-12-21T21:24:17+00:00](<https://x.com/i/status/2135124219751211375>)
 
@@ -324759,6 +324835,30 @@
 **Quote** · <https://x.com/i/status/2135163825662177436> · archived separately
 
 **Reposted by** @EvanHub · repost time unknown
+
+## [@tracewoodgrains · 2026-12-22T00:17:16+00:00](<https://x.com/i/status/2135167753648767258>)
+
+<!-- radar-post {"author":{"handle":"tracewoodgrains","id":"1006723260384309249","name":"Jack"},"kind":"repost","post_id":"2135167753648767258","post_url":"https://x.com/i/status/2135167753648767258","posted_at":"2026-12-22T00:17:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"willsolfiac","id":"995608961285009408","name":"Will Solfiac"},"kind":"original","links":["https://t.co/IcSGrxp0LK"],"media":[{"height":250,"id":"2135160987170881536","type":"photo","url":"https://pbs.twimg.com/media/HaGdmvKXwAAXyXc.png","width":835}],"post_id":"2135161077252112649","post_url":"https://x.com/i/status/2135161077252112649","posted_at":"2026-12-21T23:50:44+00:00"},"quotes":"https://x.com/i/status/2135161077252112649","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> "Why do you keep saying we support handover? We said we think it warrants caution and we don't want to make that decision yet!"
+
+**Quote** · <https://x.com/i/status/2135161077252112649>
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+### [@willsolfiac · 2026-12-21T23:50:44+00:00](<https://x.com/i/status/2135161077252112649>) · Quoted by [@tracewoodgrains](<https://x.com/i/status/2135167753648767258>)
+
+<!-- radar-text quote_post.text -->
+> From Claude's new constitution. To me, this is basically AI 2040 Plan A. https://t.co/IcSGrxp0LK
+
+**Links** · <https://t.co/IcSGrxp0LK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaGdmvKXwAAXyXc?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaGdmvKXwAAXyXc.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaGdmvKXwAAXyXc?format=png&amp;name=orig>)
 
 ## [@VenelinVidenov · 2026-12-22T00:22:10+00:00](<https://x.com/i/status/2135168987730506029>)
 
