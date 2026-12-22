@@ -123,6 +123,7 @@
 - [akhilaaa3/qwen4-35b-looped-vs-stock-eval · Datasets at Hugging Face](akhilaaa3-qwen4-35b-looped-vs-stock-eval-Datasets-at-Hugging-Face--1c9416193977035f.md)
 - [alesha-pro/Looped-Qwen3.8-Flash-Next · Hugging Face](alesha-pro-Looped-Qwen3-8-Flash-Next-Hugging-Face--04b3a6d174689e60.md)
 - [alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF · Hugging Face](alesha-pro-Qwen3-8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF-Hugging-Face--f94c227715628e4b.md)
+- [anemll/anemll-forge-qwen3.8-27B · Hugging Face](anemll-anemll-forge-qwen3-8-27B-Hugging-Face--7e184bdade8ded21.md)
 - [anemll/anemll-forge-qwen3.8-27B-TP2-C1 · Hugging Face](anemll-anemll-forge-qwen3-8-27B-TP2-C1-Hugging-Face--4e19c5df43bcff0a.md)
 - [audnai/penclaw-GLM-5.3-abliterated · Hugging Face](audnai-penclaw-GLM-5-3-abliterated-Hugging-Face--33978801f8bc951c.md)
 - [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized · Hugging Face](chatrlabs-Qwen-Image-2-1-Uncensored-Omni-Quantized-Hugging-Face--73107a4be91e4a58.md)

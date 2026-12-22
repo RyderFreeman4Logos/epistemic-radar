@@ -76,6 +76,7 @@
 - [The Meaning of Right — LessWrong](The-Meaning-of-Right-LessWrong--7e5472dc4f53acf9.md)
 - [The Moral Void — LessWrong](The-Moral-Void-LessWrong--d7642d9961667bc0.md)
 - [The Psychological Unity of Humankind — LessWrong](The-Psychological-Unity-of-Humankind-LessWrong--7bb9fcda7d1e0ae4.md)
+- [The Rise of Parasitic AI — LessWrong](The-Rise-of-Parasitic-AI-LessWrong--7cd05804e3f23087.md)
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
