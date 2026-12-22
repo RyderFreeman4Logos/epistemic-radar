@@ -54,6 +54,7 @@
 - [GitHub - apache/opendal: Apache OpenDAL: One Layer, All Storage.](GitHub-apache-opendal-Apache-OpenDAL-One-Layer-All-Storage--077c63ae0ccd48d6.md)
 - [GitHub - ashhart/Cortheon: A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.](GitHub-ashhart-Cortheon-A-lightweight-runtime-that-helps-a-small-local-model-reason-discover-and-complete-work-like-a-fr--3bd0df7699588410.md)
 - [GitHub - bespokeontology/medgemma-mi50-p150a: Pure-C++17 / gfx906 HIP &amp; Blackhole P150A engine for Day-0 MedGemma 2 (26B-A4B &amp; E4B) BF16/--hlut4 + 4-p](GitHub-bespokeontology-medgemma-mi50-p150a-Pure-C-17-gfx906-HIP-Blackhole-P150A-engine-for-Day-0-MedGemma-2-26B-A4B-E4B--19e2a543e93816e9.md)
+- [GitHub - bohr109/cs329z-learning-notes: Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for build](GitHub-bohr109-cs329z-learning-notes-Unofficial-community-study-wiki-for-Stanford-s-CS-329Z-lecture-guides-field-notes-a--6e1f7f894ebe4b77.md)
 - [GitHub - book-into-code/xiyouji: 用 Rust 重写《西游记》｜逐回可读、逐幕可执行的中文章回小说](GitHub-book-into-code-xiyouji-用-Rust-重写-西游记-逐回可读-逐幕可执行的中文章回小说--4d0d273a8e379337.md)
 - [GitHub - chingswy/unrender: Agent skill that turns a photo into Blender Python code, then renders it photorealistically in Cycles. No 3D reconstructio](GitHub-chingswy-unrender-Agent-skill-that-turns-a-photo-into-Blender-Python-code-then-renders-it-photorealistically-in-C--051ceb5e5e73128a.md)
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)

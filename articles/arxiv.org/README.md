@@ -119,6 +119,7 @@
 - [Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals](Scaling-to-Tens-of-Thousands-of-Test-Time-Iterations-with-Loop-Native-Attention-Residuals--cba0ba0b8b0be4e4.md)
 - [Scheming AIs: Will AIs fake alignment during training in order to get power?](Scheming-AIs-Will-AIs-fake-alignment-during-training-in-order-to-get-power--ad8b09f4eba993b3.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
+- [Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training](Self-Jailbreaking-Language-Models-Can-Reason-Themselves-Out-of-Safety-Alignment-After-Benign-Reasoning-Training--06dece32c3955934.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
 - [Simplified State Space Layers for Sequence Modeling](Simplified-State-Space-Layers-for-Sequence-Modeling--5eb8f64c9014d225.md)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)

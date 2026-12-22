@@ -13,6 +13,7 @@
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
+- [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
 - [Is Morality Preference? — LessWrong](Is-Morality-Preference-LessWrong--7c3a6b39f94a2be0.md)
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)
