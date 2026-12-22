@@ -1,5 +1,6 @@
 # www.alphaxiv.org
 
+- [Attention Latent Feedback](Attention-Latent-Feedback--32c5f47f23b3c37e.md)
 - [Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices](Galactic-Quasi-Polynomial-Quantum-Algorithms-for-Integral-and-Module-Lattices--0836fb979c34edda.md)
 - [La-JEPA: Compact Robot Policies with Latent World Modeling](La-JEPA-Compact-Robot-Policies-with-Latent-World-Modeling--b942059567d55156.md)
 - [Reward Optimization Favors Undetected Violations and Motivated Reasoning](Reward-Optimization-Favors-Undetected-Violations-and-Motivated-Reasoning--bb1978912e81a8a8.md)

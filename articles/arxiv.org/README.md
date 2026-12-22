@@ -90,6 +90,7 @@
 - [Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution](Rosetta-Reinforcement-Learning-for-Binary-Decompilation-via-Differential-Execution--965a13de89243fa3.md)
 - [SADL: On the Demand-Supply Geometry of Representation Collapse](SADL-On-the-Demand-Supply-Geometry-of-Representation-Collapse--92ce38d95c613d03.md)
 - [SAM 3: Segment Anything with Concepts](SAM-3-Segment-Anything-with-Concepts--9224dd6f3c1ba769.md)
+- [SageAttention2: Efficient Attention with Thorough Outlier Smoothing and Per-thread INT4 Quantization](SageAttention2-Efficient-Attention-with-Thorough-Outlier-Smoothing-and-Per-thread-INT4-Quantization--1f0a90eda88f60e6.md)
 - [Scaling Discovery Requires Forgetting](Scaling-Discovery-Requires-Forgetting--b16db32e289347ac.md)
 - [Scaling Forward Gradient With Local Losses](Scaling-Forward-Gradient-With-Local-Losses--19dad128b0b5b20b.md)
 - [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](Scaling-Laws-for-End-to-End-LeVJEPA-Pretraining-Compute-and-Data-Efficient-Representation-Learning--7c57ce24cfe85ab5.md)

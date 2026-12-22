@@ -7,3 +7,4 @@
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
+- [Ω 10](Ω-10--58076a2cdec12adc.md)
