@@ -67,6 +67,7 @@
 - [Making frontier cybersecurity capabilities available to defenders](Making-frontier-cybersecurity-capabilities-available-to-defenders--fe5168dbfadecfd8.md)
 - [Managing context on the Claude Developer Platform](Managing-context-on-the-Claude-Developer-Platform--8a8073739e440080.md)
 - [Measurements for understanding the pace of AI development inside frontier labs](Measurements-for-understanding-the-pace-of-AI-development-inside-frontier-labs--044e6af5229b5573.md)
+- [Measuring AI agent autonomy in practice](Measuring-AI-agent-autonomy-in-practice--9f90189258f9cd5e.md)
 - [Measuring model capabilities for pacing the frontier](Measuring-model-capabilities-for-pacing-the-frontier--a01aee818330be8c.md)
 - [Migrating our Messages API to Rust](Migrating-our-Messages-API-to-Rust--69fbec9981f84b43.md)
 - [Natural Language Autoencoders](Natural-Language-Autoencoders--2bbe148f9157c849.md)

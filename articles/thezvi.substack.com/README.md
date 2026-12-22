@@ -128,6 +128,7 @@
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--bd8ee3755f2dc91a.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--1823b8d7e229bdf0.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--78e9a5620ba775fd.md)
+- [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--537674e9aff45268.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--eba056fd0a992f23.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)
