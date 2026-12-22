@@ -83,6 +83,7 @@
 - [GitHub - zgcagi/Recurloop: Recurloop Transformer: Superposition Across Depth and Tokens](GitHub-zgcagi-Recurloop-Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--dbe834ce06649693.md)
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
+- [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
 - [Release TandemApp 0.17.0 · TandemLLM/TandemApp](Release-TandemApp-0-17-0-TandemLLM-TandemApp--482a677104edfaae.md)
 - [Release TandemEngine 0.18.2 · TandemLLM/TandemEngine](Release-TandemEngine-0-18-2-TandemLLM-TandemEngine--4cd7b9f2750f2966.md)
 - [Release TandemEngine 0.22.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-22-0-TandemLLM-TandemEngine--8faacfebcdaaf652.md)

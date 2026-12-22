@@ -2,4 +2,5 @@
 
 - [Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses](Harnesses-That-Improve-Themselves-A-Unifying-Framework-for-Self-Improving-Agent-Harnesses--3ce28d906130c779.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--505db507edcc514c.md)
+- [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](MemRSI-Learning-Self-Improving-Memory-Agents-via-Recursive-Policy-Harness-Evolution--98e4da336eb2cebb.md)
 - [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](Waiting-for-Gödel-Do-Self-Improving-Agents-Improve-at-Improving--83f48decba65a4e6.md)

@@ -8,3 +8,4 @@
 - [BAAJA’s Reforms Help Reduce Wildfire Risk](BAAJA-s-Reforms-Help-Reduce-Wildfire-Risk--03c132ba97e0a4d0.md)
 - [Breaking the NEPA Litigation Doom Loop](Breaking-the-NEPA-Litigation-Doom-Loop--bead41226234a8cd.md)
 - [How to Secure the DNA Supply Chain](How-to-Secure-the-DNA-Supply-Chain--4b5e19ca395e5886.md)
+- [How to Stop Environmental Review Harming the Environment | IFP](How-to-Stop-Environmental-Review-Harming-the-Environment-IFP--9722740bd33e5de6.md)

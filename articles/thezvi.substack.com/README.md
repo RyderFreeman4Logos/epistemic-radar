@@ -19,6 +19,7 @@
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)
 - [Astra Is Hard to Monitor](Astra-Is-Hard-to-Monitor--dd4dd1125e659660.md)
 - [Being Against Handoverism](Being-Against-Handoverism--014b21c5b90843e0.md)
+- [Better Call Sol The Workhorse](Better-Call-Sol-The-Workhorse--b038280869072046.md)
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--3c6027499179d830.md)
 - [Brand New AI Solves a Millennium Prize](Brand-New-AI-Solves-a-Millennium-Prize--36a70fba822746bb.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
