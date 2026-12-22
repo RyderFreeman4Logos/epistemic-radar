@@ -49,6 +49,7 @@
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
+- [GitHub - evilcos/vscode_tasks_command_execute_poc: Arbitrary command execution on Open Folder via .vscode/tasks.json](GitHub-evilcos-vscode-tasks-command-execute-poc-Arbitrary-command-execution-on-Open-Folder-via-vscode-tasks-json--69cc3dfd6215e36b.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
 - [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
 - [GitHub - hxddh/s3-turbo-list: High-performance S3-compatible bucket listing, tracing, diffing, checkpoint/resume, and Parquet export tool](GitHub-hxddh-s3-turbo-list-High-performance-S3-compatible-bucket-listing-tracing-diffing-checkpoint-resume-and-Parquet-e--85447fb3080d4a26.md)
