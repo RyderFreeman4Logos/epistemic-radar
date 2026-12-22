@@ -47,6 +47,7 @@
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
 - [That Tiny Note of Discord — LessWrong](That-Tiny-Note-of-Discord-LessWrong--5bbc4b3316b48097.md)
+- [The Bedrock of Fairness — LessWrong](The-Bedrock-of-Fairness-LessWrong--8f6a22dc9b22fb72.md)
 - [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
 - [The Magnitude of His Own Folly — LessWrong](The-Magnitude-of-His-Own-Folly-LessWrong--8b45cc2dc99786fe.md)
