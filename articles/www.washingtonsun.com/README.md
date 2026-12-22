@@ -6,3 +6,4 @@
 - [Jamie Dimon Warns Senators of AI’s New Threats to Encryption](Jamie-Dimon-Warns-Senators-of-AI-s-New-Threats-to-Encryption--da7e4400619bc52c.md)
 - [Trump Pushed a Payout for White FAA Applicants Who Claimed Discrimination](Trump-Pushed-a-Payout-for-White-FAA-Applicants-Who-Claimed-Discrimination--09b24dcb5796e82d.md)
 - [Unions and Progressive Groups Are Pressing Democrats to Back an AI Moratorium](Unions-and-Progressive-Groups-Are-Pressing-Democrats-to-Back-an-AI-Moratorium--91c4d0d9a6c6ad0b.md)
+- [White House Is Weighing Mass Pardons for Junior Staff](White-House-Is-Weighing-Mass-Pardons-for-Junior-Staff--f23ed983ecd2e608.md)

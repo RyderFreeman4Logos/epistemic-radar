@@ -91,6 +91,7 @@
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Securing our frontier model training environment](Securing-our-frontier-model-training-environment--71853833e5fa6c7e.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
+- [Strengthening NATO and allied cyber defenses with AI](Strengthening-NATO-and-allied-cyber-defenses-with-AI--d47347f1fb8e842f.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
 - [The AI policy window is open. We need to act.](The-AI-policy-window-is-open-We-need-to-act--e551777637171c76.md)
