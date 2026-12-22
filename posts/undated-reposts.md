@@ -322145,6 +322145,25 @@
 
 **Reposted by** @joshua_saxe, @tszzl · repost time unknown
 
+## [@NeoAIForecast · 2026-12-21T03:42:48+00:00](<https://x.com/i/status/2134857090120515626>)
+
+<!-- radar-post {"author":{"handle":"NeoAIForecast","id":"2010894113982607360","name":"Neo"},"kind":"repost","links":["https://t.co/A6YTCTdwQH"],"media":[{"height":2048,"id":"2134857080188329984","type":"photo","url":"https://pbs.twimg.com/media/HaCJNBbaYAAgt-4.jpg","width":1536}],"post_id":"2134857090120515626","post_url":"https://x.com/i/status/2134857090120515626","posted_at":"2026-12-21T03:42:48+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Today’s model churning on REXL3 engine&#32;
+>
+> Metamusil-1.5-sage by Cruz 😂 https://t.co/A6YTCTdwQH
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/A6YTCTdwQH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaCJNBbaYAAgt-4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCJNBbaYAAgt-4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCJNBbaYAAgt-4?format=jpg&amp;name=orig>)
+
 ## [@im23pds · 2026-12-21T04:02:07+00:00](<https://x.com/i/status/2134861949666238845>)
 
 <!-- radar-post {"author":{"handle":"im23pds","id":"2585632027","name":"23pds (山哥)"},"kind":"repost","links":["https://t.co/s5FMowDRlp"],"media":[{"height":862,"id":"2134860741421551616","type":"photo","url":"https://pbs.twimg.com/media/HaCMiIlb0AAPu-3.jpg","width":1535},{"height":808,"id":"2134861040030732288","type":"photo","url":"https://pbs.twimg.com/media/HaCMzg_aUAAbE84.jpg","width":1491},{"height":797,"id":"2134861149204275200","type":"photo","url":"https://pbs.twimg.com/media/HaCM53saYAA8W7y.jpg","width":1484}],"post_id":"2134861949666238845","post_url":"https://x.com/i/status/2134861949666238845","posted_at":"2026-12-21T04:02:07+00:00","repost_time":null,"reposted_by":[{"handle":"evilcos","id":"17552210","name":"Cos(余弦)😶‍🌫️"}]} -->
@@ -323775,6 +323794,48 @@
 
 **Links** · <https://alignment.anthropic.com/training/removing-inoculation-prompting/> · <https://t.co/UeZx1NRwsQ>
 
+## [@Douthat60 · 2026-12-21T18:25:57+00:00](<https://x.com/i/status/2135079343290536261>)
+
+<!-- radar-post {"author":{"handle":"Douthat60","id":"546135718","name":"Ross Douthat"},"kind":"repost","post_id":"2135079343290536261","post_url":"https://x.com/i/status/2135079343290536261","posted_at":"2026-12-21T18:25:57+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jon_stokes","id":"15294170","name":"Jon Stokes"},"kind":"quote","post_id":"2135057573934187007","post_url":"https://x.com/i/status/2135057573934187007","posted_at":"2026-12-21T16:59:27+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"reply","links":["https://t.co/e3XWXpURr9"],"media":[{"height":2160,"id":"2134818610078011393","type":"photo","url":"https://pbs.twimg.com/media/HaBmNxGX0AEVsba.png","width":1620},{"height":1740,"id":"2134818610073788416","type":"photo","url":"https://pbs.twimg.com/media/HaBmNxFXYAA5PO4.png","width":1620}],"post_id":"2134818655602917687","post_url":"https://x.com/i/status/2134818655602917687","posted_at":"2026-12-21T01:10:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"nic_carter","id":"420308365","name":"nic carter"},"kind":"original","post_id":"2134812184798523792","post_url":"https://x.com/i/status/2134812184798523792","posted_at":"2026-12-21T00:44:22+00:00"},"reply_to":"https://x.com/i/status/2134812184798523792"},"quotes":"https://x.com/i/status/2134818655602917687"},"reply_to":"https://x.com/i/status/2135057573934187007","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+
+<!-- radar-text text -->
+> @jon_stokes A Christian perspective precludes the full-extinction-of-humanity scenarios but Christian views on God's sovereignty have historically been entirely compatible with warnings against trying to conjure discarnate intelligences that might be hostile to humankind.
+
+**Reply to** · <https://x.com/i/status/2135057573934187007>
+
+**Reposted by** @DKokotajlo · repost time unknown
+
+### [@jon_stokes · 2026-12-21T16:59:27+00:00](<https://x.com/i/status/2135057573934187007>) · Reply context for [@Douthat60](<https://x.com/i/status/2135079343290536261>)
+
+<!-- radar-text reply_post.text -->
+> This doesn't surprise me at all, &amp;amp; it gets directly at something I've have been unable to get any Christian AI doomers to actually talk about, which is how do you reconcile Christian views on the sovereignty of God w/ fears of an all-powerful silicon demon?
+
+**Quote** · <https://x.com/i/status/2134818655602917687>
+
+#### [@nic_carter · 2026-12-21T01:10:05+00:00](<https://x.com/i/status/2134818655602917687>) · Quoted by [@jon_stokes](<https://x.com/i/status/2135057573934187007>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> I had 6.3 pull together a list of the top 30 AI x-risk people and exactly one of them, Brendan Steinhauser, is a practicing Christian (some had unverified religious affiliations). all of the top 10 most notable doomers are explicitly nonreligious https://t.co/e3XWXpURr9
+
+**Reply to** · <https://x.com/i/status/2134812184798523792>
+
+**Links** · <https://t.co/e3XWXpURr9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaBmNxGX0AEVsba?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaBmNxFXYAA5PO4?format=png&amp;name=orig>)
+
+##### [@nic_carter · 2026-12-21T00:44:22+00:00](<https://x.com/i/status/2134812184798523792>) · Reply context for [@nic_carter](<https://x.com/i/status/2134818655602917687>)
+
+<!-- radar-text reply_post.quote_post.reply_post.text -->
+> is there a single notable AI doomer that is a devout, church-attending Christian. i'm trying to see something
+
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
 <!-- radar-post {"author":{"handle":"kipperrii","id":"777590774959529984","name":"kipply"},"kind":"repost","links":["https://alignment.anthropic.com/training/interventions","https://t.co/rGCwbkUHAH"],"media":[{"height":1240,"id":"2135077912747667456","type":"photo","url":"https://pbs.twimg.com/media/HaFSDK0bcAAToRY.jpg","width":1820}],"post_id":"2135082296827052402","post_url":"https://x.com/i/status/2135082296827052402","posted_at":"2026-12-21T18:37:42+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323969,6 +324030,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaFiulUWgAAGpCM?format=png&amp;name=orig>)
 
+## [@claudeai · 2026-12-21T19:36:51+00:00](<https://x.com/i/status/2135097185549070631>)
+
+<!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/tNNnjtIR6m"],"media":[{"duration":15.56,"format":"video/mp4","height":1080,"id":"2135085291820003328","thumbnail_url":"https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085291820003328/vid/avc1/1920x1080/6ap-jA-BqnbVVixo.mp4","width":1920}],"post_id":"2135097185549070631","post_url":"https://x.com/i/status/2135097185549070631","posted_at":"2026-12-21T19:36:51+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://t.co/tNNnjtIR6m>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/media/HaFlp0zW8AAdUTS?format=jpg&amp;name=small>)](<https://video.twimg.com/amplify_video/2135085291820003328/vid/avc1/1920x1080/6ap-jA-BqnbVVixo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135085291820003328/vid/avc1/1920x1080/6ap-jA-BqnbVVixo.mp4>) · [Cover](<https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg>)
+
 ## [@claudeai · 2026-12-21T19:36:53+00:00](<https://x.com/i/status/2135097194029949001>)
 
 <!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/YEJS7F7eEh"],"media":[{"duration":97.733,"format":"video/mp4","height":1080,"id":"2135085877286113280","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135085877286113280/img/fqT8jkktIHh0ou78.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135085877286113280/vid/avc1/1920x1080/cSN_CWT7QsROSLrK.mp4","width":1920}],"post_id":"2135097194029949001","post_url":"https://x.com/i/status/2135097194029949001","posted_at":"2026-12-21T19:36:53+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135097190540304471","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -323992,7 +324070,7 @@
 
 ## [@SemiAnalysis_ · 2026-12-21T19:40:05+00:00](<https://x.com/i/status/2135097998149394837>)
 
-<!-- radar-post {"author":{"handle":"SemiAnalysis_","id":"1745106082790318080","name":"SemiAnalysis"},"kind":"repost","links":["https://t.co/gGAdIcj8vm","https://x.com/claudeai/status/2135097185549070631"],"media":[{"height":1280,"id":"2135097995611852800","type":"photo","url":"https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg","width":1024}],"post_id":"2135097998149394837","post_url":"https://x.com/i/status/2135097998149394837","posted_at":"2026-12-21T19:40:05+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
+<!-- radar-post {"author":{"handle":"SemiAnalysis_","id":"1745106082790318080","name":"SemiAnalysis"},"kind":"repost","links":["https://t.co/gGAdIcj8vm","https://x.com/claudeai/status/2135097185549070631"],"media":[{"height":1280,"id":"2135097995611852800","type":"photo","url":"https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg","width":1024}],"post_id":"2135097998149394837","post_url":"https://x.com/i/status/2135097998149394837","posted_at":"2026-12-21T19:40:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"mooncat_is","id":"906627822","name":"julia"}]} -->
 
 <!-- radar-text text -->
 > Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.
@@ -324000,7 +324078,7 @@
 > Opus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵
 > https://t.co/gGAdIcj8vm
 
-**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135097185549070631> · archived separately
 
 **Reposted by** @mooncat_is · repost time unknown
 
@@ -324011,6 +324089,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaFkUJUX0AAiUpi?format=jpg&amp;name=orig>)
+
+## [@ClaudeDevs · 2026-12-21T19:45:12+00:00](<https://x.com/i/status/2135099285721289000>)
+
+<!-- radar-post {"author":{"handle":"ClaudeDevs","id":"2024518793679294464","name":"ClaudeDevs"},"kind":"repost","links":["https://support.claude.com/en/articles/19096155","https://t.co/4kcW8Cnlfs","https://t.co/xUvbHC5Y9I"],"media":[{"duration":5.041,"format":"video/mp4","height":1080,"id":"2135098807587336193","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135098807587336193/vid/avc1/1920x1080/z7pyX7gA7Pss7UBo.mp4","width":1920}],"post_id":"2135099285721289000","post_url":"https://x.com/i/status/2135099285721289000","posted_at":"2026-12-21T19:45:12+00:00","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
+
+<!-- radar-text text -->
+> Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️
+>
+> You get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!
+>
+> Terms apply https://t.co/xUvbHC5Y9I https://t.co/4kcW8Cnlfs
+
+**Reposted by** @mr_r0b0t · repost time unknown
+
+**Links** · <https://support.claude.com/en/articles/19096155> · <https://t.co/4kcW8Cnlfs> · <https://t.co/xUvbHC5Y9I>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg>)](<https://video.twimg.com/amplify_video/2135098807587336193/vid/avc1/1920x1080/z7pyX7gA7Pss7UBo.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135098807587336193/vid/avc1/1920x1080/z7pyX7gA7Pss7UBo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg>)
 
 ## [@TrumpWarRoom · 2026-12-21T19:46:40+00:00](<https://x.com/i/status/2135099652806762629>)
 
@@ -324132,12 +324231,12 @@
 
 ## [@pupposandro · 2026-12-21T20:22:59+00:00](<https://x.com/i/status/2135108794703339544>)
 
-<!-- radar-post {"author":{"handle":"pupposandro","id":"1385879761210195968","name":"Sandro"},"kind":"repost","post_id":"2135108794703339544","post_url":"https://x.com/i/status/2135108794703339544","posted_at":"2026-12-21T20:22:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
+<!-- radar-post {"author":{"handle":"pupposandro","id":"1385879761210195968","name":"Sandro"},"kind":"repost","post_id":"2135108794703339544","post_url":"https://x.com/i/status/2135108794703339544","posted_at":"2026-12-21T20:22:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"spiritbuun","id":"2036675692373454848","name":"buun"}]} -->
 
 <!-- radar-text text -->
 > Video showcasing things you'll never be allowed to do with the model
 
-**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135097185549070631> · archived separately
 
 **Reposted by** @spiritbuun · repost time unknown
 
@@ -324161,12 +324260,12 @@
 
 ## [@ryanvogel · 2026-12-21T20:32:23+00:00](<https://x.com/i/status/2135111159552397592>)
 
-<!-- radar-post {"author":{"handle":"ryanvogel","id":"1590716769433427968","name":"vogel"},"kind":"repost","links":["https://t.co/DlCCiBtYLB"],"media":[{"height":1800,"id":"2135111130464870400","type":"photo","url":"https://pbs.twimg.com/media/HaFwQsdXYAA2lbX.png","width":2400}],"post_id":"2135111159552397592","post_url":"https://x.com/i/status/2135111159552397592","posted_at":"2026-12-21T20:32:23+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
+<!-- radar-post {"author":{"handle":"ryanvogel","id":"1590716769433427968","name":"vogel"},"kind":"repost","links":["https://t.co/DlCCiBtYLB"],"media":[{"height":1800,"id":"2135111130464870400","type":"photo","url":"https://pbs.twimg.com/media/HaFwQsdXYAA2lbX.png","width":2400}],"post_id":"2135111159552397592","post_url":"https://x.com/i/status/2135111159552397592","posted_at":"2026-12-21T20:32:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135097185549070631","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
 
 <!-- radar-text text -->
 > i just wanted to share some extremely high risk dangerous prompts that I ran on Opus 5.6 https://t.co/DlCCiBtYLB
 
-**Quote** · <https://x.com/i/status/2135097185549070631> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135097185549070631> · archived separately
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
