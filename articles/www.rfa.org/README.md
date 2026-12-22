@@ -26,6 +26,7 @@
 - [Terror in Rohingya refugee camp as boys kidnapped to fight in Myanmar](Terror-in-Rohingya-refugee-camp-as-boys-kidnapped-to-fight-in-Myanmar--0298aff5b877cf76.md)
 - [UN abruptly cancels Uyghur scholar’s speech at Paris language forum](UN-abruptly-cancels-Uyghur-scholar-s-speech-at-Paris-language-forum--c9864133dc30fdc3.md)
 - [Uncovering injustice: Key stories from RFA Uyghur](Uncovering-injustice-Key-stories-from-RFA-Uyghur--fc938938125980bc.md)
+- [中国程序员翻墙工作被罚上百万元 引发寒蝉效应](中国程序员翻墙工作被罚上百万元-引发寒蝉效应--910d970fd088046f.md)
 - [公民記者張展失聯前受訪揭獄中不人道對待 強調是基督徒不會離開中國](公民記者張展失聯前受訪揭獄中不人道對待-強調是基督徒不會離開中國--4eecc6005d900e90.md)
 - [因司法不公200美國人在中國被長期囚禁 家人指控有女囚犯被性侵](因司法不公200美國人在中國被長期囚禁-家人指控有女囚犯被性侵--3c5850be5b02aef1.md)
 - [曝光：与安德鲁王子有关的中国间谍是商人杨腾波](曝光-与安德鲁王子有关的中国间谍是商人杨腾波--df55cb962d933449.md)
