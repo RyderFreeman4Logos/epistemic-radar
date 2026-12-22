@@ -180,6 +180,7 @@
 - [feat(nemochonk): prepare Tandem EXL3 H2 over native MXFP4 for Metal, CUDA and Vulkan by 0xBakeer · Pull Request #10889 · ashhart/TensorFold](feat-nemochonk-prepare-Tandem-EXL3-H2-over-native-MXFP4-for-Metal-CUDA-and-Vulkan-by-0xBakeer-Pull-Request-10889-ashhart--13c1295154da177c.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
+- [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
 - [math/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf at main · openai/math](math-preprints-The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026-paper-pdf-at-main-openai-mat--6011e1f29a5552a8.md)
 - [skills/skills/frontend-design at main · anthropics/skills](skills-skills-frontend-design-at-main-anthropics-skills--e23d438a42d29f89.md)

@@ -47,6 +47,7 @@
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--4e6d7943ddc13d6a.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--44e5dabc2b81245c.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--5bfdf40443c7027f.md)
+- [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--9308507fe5651fc0.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--613cb17fcfb46258.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--104f79c080ee707c.md)
