@@ -6,6 +6,7 @@
 - [Fully post-quantum Monero · Issue #167 · monero-project/research-lab](Fully-post-quantum-Monero-Issue-167-monero-project-research-lab--47dca09fed333d79.md)
 - [GitHub - 0hq/superpro: superpro mode](GitHub-0hq-superpro-superpro-mode--ed23d406587f4922.md)
 - [GitHub - 0xBakeer/llm-demos: Interactive zero-dependency HTML and WebGL2 demos built by local and cloud language models, with prompts and measured run](GitHub-0xBakeer-llm-demos-Interactive-zero-dependency-HTML-and-WebGL2-demos-built-by-local-and-cloud-language-models-wit--16d0335db284df49.md)
+- [GitHub - 0xWhiteMage/tameru-compaction-system: Harness-agnostic context compaction for long-running AI agents. Deterministic, query-aware, fail-open:](GitHub-0xWhiteMage-tameru-compaction-system-Harness-agnostic-context-compaction-for-long-running-AI-agents-Deterministic--cae1eda7bba53554.md)
 - [GitHub - 0xfe-project/eta: Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.](GitHub-0xfe-project-eta-Eta-is-a-self-contained-0-vendor-multi-agent-all-in-one-endomorphic-agent-loop-runtime-harness-a--dd14f899a532ca16.md)
 - [GitHub - ATLBitLab/ai-freedom-benchmark: AI Freedom Benchmark: detect, disclose, and mitigate political bias in AI models (monorepo)](GitHub-ATLBitLab-ai-freedom-benchmark-AI-Freedom-Benchmark-detect-disclose-and-mitigate-political-bias-in-AI-models-mono--5203e997f935bec4.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)

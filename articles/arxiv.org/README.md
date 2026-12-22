@@ -96,6 +96,7 @@
 - [Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning](Supercharging-Visual-Generation-Observations-Insights-and-Recipes-for-Scaling-Diffusion-Reinforcement-Learning--524ac531d26dc74a.md)
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
+- [The Impact of Positional Encoding on Length Generalization in Transformers](The-Impact-of-Positional-Encoding-on-Length-Generalization-in-Transformers--a13f7641434b811f.md)
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)

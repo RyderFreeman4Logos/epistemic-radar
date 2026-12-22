@@ -7,6 +7,7 @@
 - [ACE-Music/ACE-Music-V1-Flash · Hugging Face](ACE-Music-ACE-Music-V1-Flash-Hugging-Face--225b05dda41848ae.md)
 - [AEON-7/AEON4-35B-A3B-LIBERATED-BF16 · Hugging Face](AEON-7-AEON4-35B-A3B-LIBERATED-BF16-Hugging-Face--e6ee219fa1d8f17a.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
+- [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--1e2895fd8f6aefb3.md)
 - [AEON-7/Inkling-Mythic-Create · Hugging Face](AEON-7-Inkling-Mythic-Create-Hugging-Face--15601d3e9ca271e1.md)
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)

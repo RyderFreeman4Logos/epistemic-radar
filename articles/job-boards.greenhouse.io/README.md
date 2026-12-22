@@ -5,3 +5,4 @@
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--af880437a75f9de7.md)
 - [Forward Deployed Engineer](Forward-Deployed-Engineer--003f7ce33060888b.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)
+- [Research Engineer/Research Scientist, Computer Use](Research-Engineer-Research-Scientist-Computer-Use--fa5f71eb7cad03f8.md)
