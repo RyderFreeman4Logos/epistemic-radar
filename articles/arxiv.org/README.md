@@ -37,6 +37,7 @@
 - [Forecasting timelines of quantum computing](Forecasting-timelines-of-quantum-computing--3a48afeeca8d495a.md)
 - [Forgetting Transformer: Softmax Attention with a Forget Gate](Forgetting-Transformer-Softmax-Attention-with-a-Forget-Gate--f941522c13283c1c.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
+- [GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks](GDPval-Evaluating-AI-Model-Performance-on-Real-World-Economically-Valuable-Tasks--fcfad95390ed93f2.md)
 - [GLU Variants Improve Transformer](GLU-Variants-Improve-Transformer--7febb7e905af5e40.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
 - [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](GPTQ-Accurate-Post-Training-Quantization-for-Generative-Pre-trained-Transformers--d01b1de59747d4b8.md)

@@ -1,5 +1,6 @@
 # www.lesswrong.com
 
+- ["Arbitrary" — LessWrong](Arbitrary-LessWrong--6ab5edc214c5d33d.md)
 - [212](212--6e95ef7d75b2c6fd.md)
 - [A Prodigy of Refutation — LessWrong](A-Prodigy-of-Refutation-LessWrong--0b58181de57f0c28.md)
 - [A lab employee's guide to raising concerns — LessWrong](A-lab-employee-s-guide-to-raising-concerns-LessWrong--20987d0f7237ceff.md)
