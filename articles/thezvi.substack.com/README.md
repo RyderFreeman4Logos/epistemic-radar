@@ -104,6 +104,7 @@
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--5962a705db4f7502.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--45aeb0e476352b28.md)
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--c4468e9bad063fad.md)
+- [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--a7c51221e42d3a92.md)
 - [Fable and Mythos 5.2: The System Card](Fable-and-Mythos-5-2-The-System-Card--85f608a19d72a175.md)
 - [GPT-5.6: The System Card](GPT-5-6-The-System-Card--52cdda75dbccc095.md)
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--02431bdd8d468bf4.md)

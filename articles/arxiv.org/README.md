@@ -164,6 +164,7 @@
 - [Task Priors: Enhancing Model Evaluation by Considering the Entire Space of Downstream Tasks](Task-Priors-Enhancing-Model-Evaluation-by-Considering-the-Entire-Space-of-Downstream-Tasks--407b3c11c5435cb1.md)
 - [Text or Pixels? It Takes Half: On the Token Efficiency of Visual Text Inputs in Multimodal LLMs](Text-or-Pixels-It-Takes-Half-On-the-Token-Efficiency-of-Visual-Text-Inputs-in-Multimodal-LLMs--7513b39b46605d3f.md)
 - [The California Report on Frontier AI Policy](The-California-Report-on-Frontier-AI-Policy--81f770a65d38800c.md)
+- [The Closing Window: How Governments Could Lose Their Ability to Restrain Advanced AI](The-Closing-Window-How-Governments-Could-Lose-Their-Ability-to-Restrain-Advanced-AI--522e5adc172e0cf7.md)
 - [The Cross-Survey Decade: A Call to Action](The-Cross-Survey-Decade-A-Call-to-Action--655d57910df2e937.md)
 - [The Impact of Positional Encoding on Length Generalization in Transformers](The-Impact-of-Positional-Encoding-on-Length-Generalization-in-Transformers--a13f7641434b811f.md)
 - [The Local Interaction Basis: Identifying Computationally-Relevant and Sparsely Interacting Features in Neural Networks](The-Local-Interaction-Basis-Identifying-Computationally-Relevant-and-Sparsely-Interacting-Features-in-Neural-Networks--947aef39b2ae9fc0.md)
