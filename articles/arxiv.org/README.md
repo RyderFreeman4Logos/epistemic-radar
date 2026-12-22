@@ -98,6 +98,7 @@
 - [MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](MemAgent-Reshaping-Long-Context-LLM-with-Multi-Conv-RL-based-Memory-Agent--a3184b5b7fb0c87c.md)
 - [Memory Layers at Scale](Memory-Layers-at-Scale--7a954265a7438db0.md)
 - [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](Millie-2-Streaming-a-177-Billion-Parameter-Language-Model-on-Phones-at-Million-Token-Context--9dda64a37e732276.md)
+- [MiniMax Sparse Attention](MiniMax-Sparse-Attention--cf6cdaedaea4e3e4.md)
 - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](MiniMax-Sparse-Attention-2-Hardware-Efficient-Long-Context-Modeling-at-Frontier-Scale--91f94cd222531272.md)
 - [Misalignment Between Backpropagation and the Hierarchy of Brain Responses to Images](Misalignment-Between-Backpropagation-and-the-Hierarchy-of-Brain-Responses-to-Images--ec03bd3df69a055a.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)
