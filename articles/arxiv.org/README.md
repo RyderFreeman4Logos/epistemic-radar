@@ -43,6 +43,7 @@
 - [Distributional AGI Safety](Distributional-AGI-Safety--b25479777072fb1f.md)
 - [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](Dive-into-Claude-Code-The-Design-Space-of-Today-s-and-Future-AI-Agent-Systems--812546635294aabb.md)
 - [Do Sparse Autoencoders Capture Concept Manifolds?](Do-Sparse-Autoencoders-Capture-Concept-Manifolds--4d8b178db62e53da.md)
+- [Dory1.0-4B: A Looped Normalized-GPT](Dory1-0-4B-A-Looped-Normalized-GPT--482e713fe1afdb6a.md)
 - [Dream-RSI: Recursive Self-Improvement through Evolving Worlds](Dream-RSI-Recursive-Self-Improvement-through-Evolving-Worlds--2f8f18216af63f9f.md)
 - [Evidence and Trends in AI Monitorability](Evidence-and-Trends-in-AI-Monitorability--3cb50b6b657100fd.md)
 - [Extreme Compression of Large Language Models via Additive Quantization](Extreme-Compression-of-Large-Language-Models-via-Additive-Quantization--f99a62fd42c9980c.md)

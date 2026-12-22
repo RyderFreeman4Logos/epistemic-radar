@@ -74,6 +74,7 @@
 - [What Would You Do Without Morality? — LessWrong](What-Would-You-Do-Without-Morality-LessWrong--33dddfdc58d1972f.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
+- [Whither Moral Progress? — LessWrong](Whither-Moral-Progress-LessWrong--02bf6cb6b0bc4bd5.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
 - [You Provably Can't Trust Yourself — LessWrong](You-Provably-Can-t-Trust-Yourself-LessWrong--93fe89a4702172b5.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)
