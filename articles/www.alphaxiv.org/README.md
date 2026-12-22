@@ -6,3 +6,4 @@
 - [Reward Optimization Favors Undetected Violations and Motivated Reasoning](Reward-Optimization-Favors-Undetected-Violations-and-Motivated-Reasoning--bb1978912e81a8a8.md)
 - [Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](Synthetic-Pre-pretraining-Survives-Scale-but-Not-as-a-Grammatical-Prior--e6817d6c7ae0e111.md)
 - [VP ≠ VNP Over Every Field](VP-VNP-Over-Every-Field--6570149fd5fed7c3.md)
+- [Weight-Space Reading](Weight-Space-Reading--c3ea3f478ae91e01.md)

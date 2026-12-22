@@ -21,6 +21,7 @@
 - [GPT-4](GPT-4--afabd708073ea425.md)
 - [GPT-4](GPT-4--9b255e0255d7dd86.md)
 - [GPT-4o mini: advancing cost-efficient intelligence](GPT-4o-mini-advancing-cost-efficient-intelligence--d6914ad5d2793f5a.md)
+- [GPT-6 Astra: A new generation of intelligence](GPT-6-Astra-A-new-generation-of-intelligence--ea74e2fffbc50210.md)
 - [GPT‑6.3 Astra 隆重登场](GPT-6-3-Astra-隆重登场--6952ec1b706f36aa.md)
 - [How much water and electricity does AI use?](How-much-water-and-electricity-does-AI-use--a38d9f2a50d77ff9.md)
 - [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)

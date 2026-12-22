@@ -14,6 +14,7 @@
 - [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis](Claude-has-improved-on-a-longstanding-lower-bound-for-the-fraction-of-zeros-of-the-Riemann-zeta-function-that-satisfy-th--ad55208f067fb11b.md)
 - [Claude’s Constitution](Claude-s-Constitution--aca39f813eea9ac6.md)
 - [Code execution with MCP for efficient agents](Code-execution-with-MCP-for-efficient-agents--9b88bfec4a46afeb.md)
+- [Contextual retrieval in AI systems](Contextual-retrieval-in-AI-systems--33d81116743596d4.md)
 - [Demystifying evals for AI agents](Demystifying-evals-for-AI-agents--6c790a16de0afd2b.md)
 - [Detecting and preventing distillation attacks](Detecting-and-preventing-distillation-attacks--d3d38ded1c6032b4.md)
 - [Discovering cryptographic weaknesses with Claude](Discovering-cryptographic-weaknesses-with-Claude--dbe00c213e2d0ee6.md)

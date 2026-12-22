@@ -62,6 +62,7 @@
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](Looping-Beyond-Twice-A-Scalable-Recipe-for-Looped-Mixture-of-Experts--aa466e66c91c2ed7.md)
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
 - [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](Megatron-LM-Training-Multi-Billion-Parameter-Language-Models-Using-Model-Parallelism--09b3a2927fbd8693.md)
+- [Memory Layers at Scale](Memory-Layers-at-Scale--7a954265a7438db0.md)
 - [Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](Millie-2-Streaming-a-177-Billion-Parameter-Language-Model-on-Phones-at-Million-Token-Context--9dda64a37e732276.md)
 - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](MiniMax-Sparse-Attention-2-Hardware-Efficient-Long-Context-Modeling-at-Frontier-Scale--91f94cd222531272.md)
 - [Mixture-of-Loops Transformer](Mixture-of-Loops-Transformer--4768761055670047.md)

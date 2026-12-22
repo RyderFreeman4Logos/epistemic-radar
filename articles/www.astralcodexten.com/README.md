@@ -4,4 +4,5 @@
 - [Against Against Handover](Against-Against-Handover--f94b01ac680b34f9.md)
 - [An Open Letter To Steven Pinker On AI](An-Open-Letter-To-Steven-Pinker-On-AI--4b6284bac42ae391.md)
 - [Anima, Bicameral](Anima-Bicameral--ea91f14b130c5382.md)
+- [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--8d2259ef57be739a.md)
 - [Testing The Multiple Stage Fallacy](Testing-The-Multiple-Stage-Fallacy--a3a84fd180b1b273.md)
