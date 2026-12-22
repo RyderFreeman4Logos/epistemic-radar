@@ -1,5 +1,6 @@
 # x.ai
 
+- [Commander's Intent by Shagghie](Commander-s-Intent-by-Shagghie--1e0a30b7f713687a.md)
 - [Firstmate by Kun](Firstmate-by-Kun--da97d08ddc19fd28.md)
 - [Giving every team a data scientist with Grok Bot](Giving-every-team-a-data-scientist-with-Grok-Bot--de0a5e46e19ea127.md)
 - [Infinitary by Kun](Infinitary-by-Kun--40bf71e2bd510ec9.md)

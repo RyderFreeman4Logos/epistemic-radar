@@ -95,6 +95,7 @@
 - [LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics](LeJEPA-Provable-and-Scalable-Self-Supervised-Learning-Without-the-Heuristics--d0dedf1cb660b950.md)
 - [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](LeWorldModel-Stable-End-to-End-Joint-Embedding-Predictive-Architecture-from-Pixels--f1903545f9edce20.md)
 - [Learning to Discover Interesting Mathematics](Learning-to-Discover-Interesting-Mathematics--00e3d6290b277c25.md)
+- [Learning to Learn Experiential Knowledge](Learning-to-Learn-Experiential-Knowledge--5c28e7cd2e552bcd.md)
 - [Learning to Reason in Real-Time](Learning-to-Reason-in-Real-Time--8dbc15f55f707ce7.md)
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
 - [LoRA Learns Less and Forgets Less](LoRA-Learns-Less-and-Forgets-Less--4fe853316d06c5ad.md)
