@@ -181,5 +181,6 @@
 - [Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning](Why-JEPA-and-LeJEPA-Can-Fail-at-Every-Global-Optimum-A-Mathematical-Impossibility-Result-for-Predictive-Representation-L--2c7eaae6ebc2fdcd.md)
 - [Will releasing the weights of future large language models grant widespread access to pandemic agents?](Will-releasing-the-weights-of-future-large-language-models-grant-widespread-access-to-pandemic-agents--35cb2759057e829e.md)
 - [YaRN: Efficient Context Window Extension of Large Language Models](YaRN-Efficient-Context-Window-Extension-of-Large-Language-Models--021ecc8cb34e2fbb.md)
+- [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](Your-Agent-Is-Mine-Measuring-Malicious-Intermediary-Attacks-on-the-LLM-Supply-Chain--aff92e5a2fd5f64c.md)
 - [gpt-oss-120b &amp; gpt-oss-20b Model Card](gpt-oss-120b-gpt-oss-20b-Model-Card--a10f26968a03428f.md)
 - [mHC: Manifold-Constrained Hyper-Connections](mHC-Manifold-Constrained-Hyper-Connections--9067e9760b6a9818.md)

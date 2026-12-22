@@ -35,6 +35,7 @@
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
 - [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Probability is Subjectively Objective — LessWrong](Probability-is-Subjectively-Objective-LessWrong--c68f5eb4a89c75a8.md)
+- [Rebelling Within Nature — LessWrong](Rebelling-Within-Nature-LessWrong--566ff979a666fc1b.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
