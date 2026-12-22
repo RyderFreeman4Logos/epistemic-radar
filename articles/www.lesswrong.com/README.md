@@ -12,6 +12,7 @@
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
+- [Fake Utility Functions — LessWrong](Fake-Utility-Functions-LessWrong--677c1223aaa48489.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)

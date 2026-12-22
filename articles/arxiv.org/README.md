@@ -61,6 +61,7 @@
 - [Joint Embedding Predictive Architectures Focus on Slow Features](Joint-Embedding-Predictive-Architectures-Focus-on-Slow-Features--cc9223be9d12b96a.md)
 - [Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees](Judge-Retrieve-or-Abstain-Uncertainty-Guarded-LLM-Judging-with-Provable-Risk-Guarantees--2b95429ff48d1ca6.md)
 - [Kimi Linear: An Expressive, Efficient Attention Architecture](Kimi-Linear-An-Expressive-Efficient-Attention-Architecture--ec66d2361a8725d9.md)
+- [LFM2 Technical Report](LFM2-Technical-Report--e6a1a37f3727ded7.md)
 - [Language Modelling with Pixels](Language-Modelling-with-Pixels--fff8c3bffc3f7915.md)
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)

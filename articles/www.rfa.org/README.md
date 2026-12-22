@@ -13,6 +13,7 @@
 - [EXCLUSIVE: United Front-linked group lauded Yang Tengbo’s ties to David Cameron](EXCLUSIVE-United-Front-linked-group-lauded-Yang-Tengbo-s-ties-to-David-Cameron--2047cad8228a8071.md)
 - [EXPLAINED: The impact of climate change on the Tibetan plateau](EXPLAINED-The-impact-of-climate-change-on-the-Tibetan-plateau--f23334b38c5ccd68.md)
 - [Exclusive: How Chinese nationalism is sending jitters through the Arctic](Exclusive-How-Chinese-nationalism-is-sending-jitters-through-the-Arctic--f79452037cfe7893.md)
+- [Gyalo Thondup, Dalai Lama’s older brother, dies aged 97](Gyalo-Thondup-Dalai-Lama-s-older-brother-dies-aged-97--254137fcececcd1a.md)
 - [He escaped China. Harassment followed him to a New York courtroom](He-escaped-China-Harassment-followed-him-to-a-New-York-courtroom--5482caa1a62739a1.md)
 - [I was 10 when my father paid a smuggler to take me out of Tibet](I-was-10-when-my-father-paid-a-smuggler-to-take-me-out-of-Tibet--68aaeef1266b0837.md)
 - [Inside the secret, dangerous journey to flee Tibet](Inside-the-secret-dangerous-journey-to-flee-Tibet--e95d6597522d0297.md)

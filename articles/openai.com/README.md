@@ -58,6 +58,7 @@
 - [Managing frontier AI risk: From training to deployment](Managing-frontier-AI-risk-From-training-to-deployment--9fcc06b5f6248614.md)
 - [Meet Skydive](Meet-Skydive--d508b7de7adced7d.md)
 - [Memory and new controls for ChatGPT](Memory-and-new-controls-for-ChatGPT--e9af39a26febc220.md)
+- [Misalignment and control reports and notices](Misalignment-and-control-reports-and-notices--af8ada4a6877ba82.md)
 - [On the Navier–Stokes Millennium Prize Problem](On-the-Navier-Stokes-Millennium-Prize-Problem--1d977876014d13d0.md)
 - [OpenAI Bio Bug Bounty](OpenAI-Bio-Bug-Bounty--07aa5a8a45a2217e.md)
 - [OpenAI Charter](OpenAI-Charter--46dda33895283075.md)

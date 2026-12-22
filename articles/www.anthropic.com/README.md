@@ -34,6 +34,7 @@
 - [Effective context engineering for AI agents](Effective-context-engineering-for-AI-agents--6d7ad609a0608e58.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--7f7a70a676497580.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--678054878ca13d53.md)
+- [Emotion concepts in a large language model](Emotion-concepts-in-a-large-language-model--2f22c4fbcfb394f6.md)
 - [Engineering](Engineering--d03e3ca2752c763a.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Excerpts from an internal](Excerpts-from-an-internal--bfb3f6fa76d6f909.md)
