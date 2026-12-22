@@ -194,6 +194,7 @@
 - [Transformers without Normalization](Transformers-without-Normalization--8af305d28db451e2.md)
 - [Unbundling Multimodal Vision Encoding](Unbundling-Multimodal-Vision-Encoding--6b047681bc25651f.md)
 - [UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models](UniCache-Task-and-Type-Aware-KV-Cache-Compression-for-Unified-Multimodal-Models--ad58b2f3e96d6e47.md)
+- [Universal scaling law](Universal-scaling-law--0dbc11359419ac09.md)
 - [Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals](Unlocking-the-Power-of-Loops-in-Pretrained-LLMs-with-Loop-Residuals--a2e38bc087909599.md)
 - [Unsupervised part representation by Flow Capsules](Unsupervised-part-representation-by-Flow-Capsules--049b18761c4bcee8.md)
 - [Useful Memories Become Faulty](Useful-Memories-Become-Faulty--aea421544be65076.md)

@@ -24,6 +24,7 @@
 - [Fake Utility Functions — LessWrong](Fake-Utility-Functions-LessWrong--677c1223aaa48489.md)
 - [Fighting a Rearguard Action Against the Truth — LessWrong](Fighting-a-Rearguard-Action-Against-the-Truth-LessWrong--121f31e079e72731.md)
 - [Ghosts in the Machine — LessWrong](Ghosts-in-the-Machine-LessWrong--1e1787824a6a7343.md)
+- [Goal-Completeness is like Turing-Completeness for AGI — LessWrong](Goal-Completeness-is-like-Turing-Completeness-for-AGI-LessWrong--5f76c19dedc39673.md)
 - [Gradient hacking — LessWrong](Gradient-hacking-LessWrong--849e618ee501297a.md)
 - [Heading Toward Morality — LessWrong](Heading-Toward-Morality-LessWrong--ddc2d3260340dca7.md)
 - [Hot Air Doesn't Disagree — LessWrong](Hot-Air-Doesn-t-Disagree-LessWrong--2d3e2c13a1bc3162.md)
