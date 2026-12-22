@@ -61,6 +61,7 @@
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
 - [GitHub - kindlingai/realmark: Reasoning Independent Pseudo Agentic Load benchmark](GitHub-kindlingai-realmark-Reasoning-Independent-Pseudo-Agentic-Load-benchmark--0d66b26c696ccce1.md)
 - [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
+- [GitHub - langchain-ai/design-agent: Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built o](GitHub-langchain-ai-design-agent-Open-source-design-agent-on-brand-stills-decks-diagrams-charts-and-motion-graphics-from--a992c96088a05028.md)
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
 - [GitHub - macrogrants/MARD1NO-gc-moe: Archived mirror of MARD1NO/gc-moe (HTTP 404 on GitHub as of 2026-12-11) — preserved by Unemployment Labs](GitHub-macrogrants-MARD1NO-gc-moe-Archived-mirror-of-MARD1NO-gc-moe-HTTP-404-on-GitHub-as-of-2026-12-11-preserved-by-Une--8440d67b343d2bbe.md)

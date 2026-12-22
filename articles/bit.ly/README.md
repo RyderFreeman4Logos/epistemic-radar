@@ -7,6 +7,7 @@
 - [Beijing targeted friends of US-based reporter amid campaign against Radio Free Asia, documents reveal - ICIJ](Beijing-targeted-friends-of-US-based-reporter-amid-campaign-against-Radio-Free-Asia-documents-reveal-ICIJ--6e66e2f6c26fa6ba.md)
 - [China’s Robotics Champion Is Going Public. Its PLA Ties and Western Dependence Aren’t.](China-s-Robotics-Champion-Is-Going-Public-Its-PLA-Ties-and-Western-Dependence-Aren-t--eacc2963eba086ea.md)
 - [Clues show Huang Ping was Chinese diplomat directing New York official](Clues-show-Huang-Ping-was-Chinese-diplomat-directing-New-York-official--61ab3dff40ead6ee.md)
+- [DeepMind Institute](DeepMind-Institute--0053f8ec73f854c3.md)
 - [Exclusive: How Chinese nationalism is sending jitters through the Arctic](Exclusive-How-Chinese-nationalism-is-sending-jitters-through-the-Arctic--17eac8352ba73bff.md)
 - [First look: Grok 3 and Box AI, coming soon to Box AI Studio](First-look-Grok-3-and-Box-AI-coming-soon-to-Box-AI-Studio--7cf23d0ad15558c0.md)
 - [Hong Kong journalist to sue Wall Street Journal over sacking](Hong-Kong-journalist-to-sue-Wall-Street-Journal-over-sacking--9bea45ff3aa678db.md)

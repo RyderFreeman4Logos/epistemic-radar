@@ -18,6 +18,7 @@
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](Measuring-AI-Abilities-to-Conceal-and-Detect-Off-Task-Actions--08c52df01bb49d9f.md)
 - [Measuring AI Ability to Complete Long Software Tasks](Measuring-AI-Ability-to-Complete-Long-Software-Tasks--271fc5f73a8304b2.md)
 - [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](Measuring-the-Impact-of-Early-2025-AI-on-Experienced-Open-Source-Developer-Productivity--ea3e8f6ca91c7dba.md)
+- [Open-Source Agent Evaluation Platform](Open-Source-Agent-Evaluation-Platform--49224749992a6030.md)
 - [Our approach to working with AI companies](Our-approach-to-working-with-AI-companies--1d06fc4136d293fb.md)
 - [Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)](Review-of-the-Misalignment-in-high-stakes-settings-section-in-Anthropic-s-Risk-Report-August-2026--c738f5e967e81e8b.md)
 - [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)

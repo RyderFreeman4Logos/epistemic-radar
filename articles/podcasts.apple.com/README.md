@@ -6,3 +6,4 @@
 - [Lina Khan on the Right Way to Regulate AI](Lina-Khan-on-the-Right-Way-to-Regulate-AI--7a3b1e3b13af363e.md)
 - [One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures 2026)](One-of-AI-s-most-careful-thinkers-finally-sounds-the-alarm-Paul-Christiano-The-Hinton-Lectures-2026--e6c673c2d450839b.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead--04df98492f233ad4.md)
+- [谁是“编程随想”？](谁是-编程随想--570b2881e9ad5806.md)

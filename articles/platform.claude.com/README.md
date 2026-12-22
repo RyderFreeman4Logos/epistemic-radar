@@ -2,6 +2,7 @@
 
 - [Claude Opus 5.5 migration guide](Claude-Opus-5-5-migration-guide--b5430c116c97fed3.md)
 - [Claude Platform](Claude-Platform--0140f2ae7b79ddfd.md)
+- [Context engineering: memory, compaction, and tool clearing | Claude Cookbook](Context-engineering-memory-compaction-and-tool-clearing-Claude-Cookbook--3c99cabdd441361f.md)
 - [Define outcomes](Define-outcomes--4fbd5b54ebc73b6b.md)
 - [Dreaming with a dynamic workflow | Claude Cookbook](Dreaming-with-a-dynamic-workflow-Claude-Cookbook--f746c421eaa3c698.md)
 - [Effort](Effort--7804d5c8252c0710.md)

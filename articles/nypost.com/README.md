@@ -2,6 +2,7 @@
 
 - [AI doomsayer’s wild life with OnlyFans star includes birthday sex parties, extreme kinks and ‘Slutcon’](AI-doomsayer-s-wild-life-with-OnlyFans-star-includes-birthday-sex-parties-extreme-kinks-and-Slutcon--a8b0bfae844ed11d.md)
 - [Effective Altruism planted journalist behind TIME’s Dario Amodei ‘Person of the Year’ cover](Effective-Altruism-planted-journalist-behind-TIME-s-Dario-Amodei-Person-of-the-Year-cover--2b1214e439d2e46d.md)
+- [Inside the phony, incestuous web of woke AI ‘watchdogs’ that Anthropic claims will save us from an AI apocalypse](Inside-the-phony-incestuous-web-of-woke-AI-watchdogs-that-Anthropic-claims-will-save-us-from-an-AI-apocalypse--052638602b081d36.md)
 - [Meet Anthropic CEO Dario Amodei’s handpicked super-woke globalists he thinks will save us from an AI apocalypse](Meet-Anthropic-CEO-Dario-Amodei-s-handpicked-super-woke-globalists-he-thinks-will-save-us-from-an-AI-apocalypse--a081edad193d78d7.md)
 - [NYC’s Founders School ‘guarantees’ students will graduate with $1M businesses](NYC-s-Founders-School-guarantees-students-will-graduate-with-1M-businesses--5f749db0accfa6cd.md)
 - [White House put blinders on as China infiltrated our government](White-House-put-blinders-on-as-China-infiltrated-our-government--6d7c95e602888276.md)

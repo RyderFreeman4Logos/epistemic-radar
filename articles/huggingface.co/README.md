@@ -78,6 +78,7 @@
 - [jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF · Hugging Face](jakeatx-Qwen4-35B-A3B-ATX-24GB-4-6bpw-GGUF-Hugging-Face--ac4989424a15a130.md)
 - [jongstra/Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX · Hugging Face](jongstra-Muse-Glimmer-1-5-30B-Uncensored-QAD-Q4-MLX-Hugging-Face--0ebfa4e08a066889.md)
 - [kindlingai/Kimi-K3.1-Pro-exlr8-k1p5 · Hugging Face](kindlingai-Kimi-K3-1-Pro-exlr8-k1p5-Hugging-Face--11c19ad6d33a802d.md)
+- [kindlingai/glm-5.3-exlr8-k2-k3-k4 · Hugging Face](kindlingai-glm-5-3-exlr8-k2-k3-k4-Hugging-Face--90a508413e44211f.md)
 - [kindlingai/glm-5.3-flash-exlr8-k2-k3-k4 at v0.3](kindlingai-glm-5-3-flash-exlr8-k2-k3-k4-at-v0-3--74291b9242340d4e.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q4_K_M-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q4-K-M-GGUF-Hugging-Face--f41b2fe3702aec1e.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q8_0-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q8-0-GGUF-Hugging-Face--69b2dda364098ac9.md)
