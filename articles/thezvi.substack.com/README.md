@@ -63,6 +63,7 @@
 - [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [Danger, AI Scientist, Danger](Danger-AI-Scientist-Danger--8d766d806a375322.md)
+- [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--80e933d14ec94c54.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--45aeb0e476352b28.md)
 - [GPT-5.6: The System Card](GPT-5-6-The-System-Card--52cdda75dbccc095.md)
 - [HuggingFace Attack Postmortem: Fleshing Out the Facts](HuggingFace-Attack-Postmortem-Fleshing-Out-the-Facts--e8e0d9435a7ef631.md)

@@ -1,4 +1,5 @@
 # unsloth.ai
 
+- [DeepSeek-V4.1-Flash-1214: How to Run Locally | Unsloth Documentation](DeepSeek-V4-1-Flash-1214-How-to-Run-Locally-Unsloth-Documentation--466c526c585d8a83.md)
 - [Muse Glimmer 1.5 - How to Run Locally | Unsloth Documentation](Muse-Glimmer-1-5-How-to-Run-Locally-Unsloth-Documentation--10dea3edef057b57.md)
 - [Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation](Qwen4-35B-A3B-How-to-Run-Locally-Unsloth-Documentation--9558f7cddd7195e4.md)

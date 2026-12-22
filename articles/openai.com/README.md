@@ -2,6 +2,7 @@
 
 - [A thousand fewer paths to root](A-thousand-fewer-paths-to-root--86d5c720b5bd89c8.md)
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
+- [Bringing dots to more people in ChatGPT](Bringing-dots-to-more-people-in-ChatGPT--d89450edde032882.md)
 - [Careers](Careers--95ee5d06fcf17ba4.md)
 - [Careers](Careers--05afaa3d12c96263.md)
 - [ChatGPT plugins](ChatGPT-plugins--ee5a3b93c46b48f0.md)

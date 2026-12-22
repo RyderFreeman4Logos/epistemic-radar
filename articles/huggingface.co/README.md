@@ -32,6 +32,7 @@
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-GGUF-Hugging-Face--537e9f17bc2e8946.md)
 - [Jiunsong/SuperQwen4-35B-GGUF · Hugging Face](Jiunsong-SuperQwen4-35B-GGUF-Hugging-Face--0c3613e5f6ee2b8f.md)
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
+- [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--919def4ea5aa64e2.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
 - [Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw · Hugging Face](Mia-AiLab-GLM-5-3-Flash-EXL3-2-5bpw-Hugging-Face--84ba343ff97ca84b.md)
