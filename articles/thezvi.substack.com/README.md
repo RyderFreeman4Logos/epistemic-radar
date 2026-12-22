@@ -2,6 +2,7 @@
 
 - [AI #195: Opening Bell](AI-195-Opening-Bell--7a575b049417e226.md)
 - [AI #195: Opening Bell](AI-195-Opening-Bell--4f1bc804d7f90920.md)
+- [AI #197: Beware the Handover](AI-197-Beware-the-Handover--44fdf71423a37588.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--523824fac2d4bfa1.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--13c5dcd528c72bba.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--1ea2429962814036.md)

@@ -91,6 +91,7 @@
 - [LoopTitan](LoopTitan--b0fa2ab805b61795.md)
 - [Looping Beyond Twice: A Scalable Recipe for Looped Mixture-of-Experts](Looping-Beyond-Twice-A-Scalable-Recipe-for-Looped-Mixture-of-Experts--aa466e66c91c2ed7.md)
 - [MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](MSA-Memory-Sparse-Attention-for-Efficient-End-to-End-Memory-Model-Scaling-to-100M-Tokens--aed3a333d2be9820.md)
+- [Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior](Manifold-Steering-Reveals-the-Shared-Geometry-of-Neural-Network-Representation-and-Behavior--b2789d98153b76fd.md)
 - [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](Megatron-LM-Training-Multi-Billion-Parameter-Language-Models-Using-Model-Parallelism--09b3a2927fbd8693.md)
 - [MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](MemAgent-Reshaping-Long-Context-LLM-with-Multi-Conv-RL-based-Memory-Agent--a3184b5b7fb0c87c.md)
 - [Memory Layers at Scale](Memory-Layers-at-Scale--7a954265a7438db0.md)
