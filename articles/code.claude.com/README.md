@@ -16,3 +16,4 @@
 - [Run tool calls from code with Code Mode - Claude Code Docs](Run-tool-calls-from-code-with-Code-Mode-Claude-Code-Docs--1d3085c86f5eeb84.md)
 - [Share session output as artifacts - Claude Code Docs](Share-session-output-as-artifacts-Claude-Code-Docs--8d4cebdf88fd264f.md)
 - [Test and tune code review with /eval-builder - Claude Code Docs](Test-and-tune-code-review-with-eval-builder-Claude-Code-Docs--481be1d8e70787de.md)
+- [Use Claude Code in the cloud - Claude Code Docs](Use-Claude-Code-in-the-cloud-Claude-Code-Docs--62a093f00266a4f0.md)

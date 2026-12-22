@@ -5,6 +5,7 @@
 - [Global Boost: vetted creators quote your 𝕏 post | Tutti](Global-Boost-vetted-creators-quote-your-X-post-Tutti--9d92340bcdd8148c.md)
 - [How to check an X creator's CPM before you book: 5 steps](How-to-check-an-X-creator-s-CPM-before-you-book-5-steps--48ecc3e519344c61.md)
 - [Twitter (X) influencer marketing for tech brands | Tutti](Twitter-X-influencer-marketing-for-tech-brands-Tutti--d7015fd311ef70d7.md)
+- [What Are Effective Views?](What-Are-Effective-Views--963f299454e4b07d.md)
 - [什么是有效曝光？](什么是有效曝光--37e003d595d722b2.md)
 - [同样的预算，用怎么样的达人组合，能打出最大效果？](同样的预算-用怎么样的达人组合-能打出最大效果--bfbae54c37dd9a09.md)
 - [同样预算，跑一场活动比单买几条帖子回报高多少？](同样预算-跑一场活动比单买几条帖子回报高多少--e13c05d9e6e175ff.md)

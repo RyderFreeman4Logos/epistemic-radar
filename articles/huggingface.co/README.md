@@ -29,6 +29,7 @@
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
+- [Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw · Hugging Face](Mia-AiLab-GLM-5-3-Flash-EXL3-2-5bpw-Hugging-Face--84ba343ff97ca84b.md)
 - [Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-1.75bpw · Hugging Face](Mia-AiLab-NemoChonk-Flash-422B-A24B-Preview-EXL3-1-75bpw-Hugging-Face--ce3f3756a2351772.md)
 - [MicaQuant/DeepSeek-V4.1-Flash-1214-DSpark-MRE · Hugging Face](MicaQuant-DeepSeek-V4-1-Flash-1214-DSpark-MRE-Hugging-Face--4163028edb9aa80b.md)
 - [Muse-Glimmer-1.5-30B: EXL3-SC for TandemLLM - a 0xBakeer Collection](Muse-Glimmer-1-5-30B-EXL3-SC-for-TandemLLM-a-0xBakeer-Collection--2a673c8416d1d97f.md)

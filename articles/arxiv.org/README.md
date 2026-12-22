@@ -24,6 +24,7 @@
 - [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](Fixed-Memory-Long-Context-Semantic-Gravity-Fields-for-Unmodified-Language-Models--cf3e60bbb2762b04.md)
 - [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](FlashLoop-Fast-and-Memory-Efficient-Looped-Transformers-via-Lazy-Updates--d838431f9b5b4e60.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
+- [GLU Variants Improve Transformer](GLU-Variants-Improve-Transformer--7febb7e905af5e40.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)
 - [Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation](Gaming-the-Judge-Unfaithful-Chain-of-Thought-Can-Undermine-Agent-Evaluation--2a234917908e0c5c.md)
 - [Grounded but Not Immune: Confirmation Bias in Agent-as-a-judge](Grounded-but-Not-Immune-Confirmation-Bias-in-Agent-as-a-judge--9fdb6f74ae483d9b.md)

@@ -1,5 +1,6 @@
 # cbsn.ws
 
+- [2025 World Happiness Report shows U.S. in lowest-ever spot on list](2025-World-Happiness-Report-shows-U-S-in-lowest-ever-spot-on-list--13514904bc603ffe.md)
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI](60-Minutes-Transcript-Anthropic-CEO-Dario-Amodei-on-the-promises-and-perils-of-AI--ed0714f409a909c5.md)
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI](60-Minutes-Transcript-Anthropic-CEO-Dario-Amodei-on-the-promises-and-perils-of-AI--e922ae5f7fa32df5.md)
 - [60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI](60-Minutes-Transcript-Anthropic-CEO-Dario-Amodei-on-the-promises-and-perils-of-AI--17d164ff5e28aa53.md)
