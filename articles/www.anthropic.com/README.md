@@ -83,6 +83,7 @@
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--b0e284183065467e.md)
 - [Reasoning models don't always say what they think](Reasoning-models-don-t-always-say-what-they-think--763973bbed381f66.md)
 - [Recursive Self-Improvement](Recursive-Self-Improvement--2c7fd5b2c2616f51.md)
+- [Recursive Self-Improvement and the Pace of AI Progress](Recursive-Self-Improvement-and-the-Pace-of-AI-Progress--47f3947cc1cb7d65.md)
 - [Redesigning source control at Anthropic](Redesigning-source-control-at-Anthropic--ff44501d216cdf26.md)
 - [Response to Governor Newsom's AI working grou](Response-to-Governor-Newsom-s-AI-working-grou--6131dada9eeed197.md)
 - [Scaling Managed Agents with stable interfaces](Scaling-Managed-Agents-with-stable-interfaces--a76463269fe24214.md)
