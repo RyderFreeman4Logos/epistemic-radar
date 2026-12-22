@@ -28,6 +28,7 @@
 - [Moral Error and Moral Disagreement — LessWrong](Moral-Error-and-Moral-Disagreement-LessWrong--f11682c3d968b606.md)
 - [Morality as Fixed Computation — LessWrong](Morality-as-Fixed-Computation-LessWrong--ba35985ddfcf3737.md)
 - [Multiple stage fallacy](Multiple-stage-fallacy--36297745551265f8.md)
+- [My Kind of Reflection — LessWrong](My-Kind-of-Reflection-LessWrong--d4a414d5f5ca4f97.md)
 - [My Naturalistic Awakening — LessWrong](My-Naturalistic-Awakening-LessWrong--06d7021c41d53cb5.md)
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
