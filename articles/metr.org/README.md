@@ -17,3 +17,4 @@
 - [Measuring AI Ability to Complete Long Software Tasks](Measuring-AI-Ability-to-Complete-Long-Software-Tasks--271fc5f73a8304b2.md)
 - [Review of the "Misalignment in high-stakes settings" section in Anthropic's Risk Report (August 2026)](Review-of-the-Misalignment-in-high-stakes-settings-section-in-Anthropic-s-Risk-Report-August-2026--c738f5e967e81e8b.md)
 - [Risk Assessment](Risk-Assessment--afd9e426249c4e3e.md)
+- [Task-Completion Time Horizons of Frontier AI Models](Task-Completion-Time-Horizons-of-Frontier-AI-Models--16fd3d84c515c939.md)

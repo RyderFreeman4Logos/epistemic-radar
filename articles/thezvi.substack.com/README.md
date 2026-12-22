@@ -100,3 +100,4 @@
 - [Write Wedding](Write-Wedding--46bafb148803dc52.md)
 - [Write Wedding](Write-Wedding--00c8ad1b47fd8e1d.md)
 - [Write Wedding](Write-Wedding--65270b31f479dfc6.md)
+- [Write Wedding](Write-Wedding--8e3ccd7382064e26.md)
