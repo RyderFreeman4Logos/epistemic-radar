@@ -49,6 +49,7 @@
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--4e77aaa261204c87.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--613cb17fcfb46258.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--104f79c080ee707c.md)
+- [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--cd45d1b269bcd459.md)
 - [Almost Everybody Likes Astra 6.3](Almost-Everybody-Likes-Astra-6-3--4774f4e4d6ff2ec4.md)
 - [An Alien Mind: Jakub Pachocki Warns Us](An-Alien-Mind-Jakub-Pachocki-Warns-Us--816f376ba200011f.md)
 - [Anthropic Files Its S-1](Anthropic-Files-Its-S-1--ee40d2d91847abd4.md)

@@ -9,5 +9,6 @@
 - [Nectome: All That I Know — LessWrong](Nectome-All-That-I-Know-LessWrong--91d01706985aab45.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [The Hidden Complexity of Wishes — LessWrong](The-Hidden-Complexity-of-Wishes-LessWrong--5b7d1f666203e8c6.md)
+- [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)

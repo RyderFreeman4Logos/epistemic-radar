@@ -7,4 +7,5 @@
 - [Paul Christiano – We could be 12 months away from AIs that can overthrow the government](Paul-Christiano-We-could-be-12-months-away-from-AIs-that-can-overthrow-the-government--5153c90e5459a655.md)
 - [Ryan Greenblatt – What happens once AI can automate AI research?](Ryan-Greenblatt-What-happens-once-AI-can-automate-AI-research--ac4c4eb6f0c418cd.md)
 - [The Rise and Fall of Agent Civilizations](The-Rise-and-Fall-of-Agent-Civilizations--b74188c782fbd754.md)
+- [What fully automated firms will look like](What-fully-automated-firms-will-look-like--96a7c4b76bcbb903.md)
 - [Why I don’t think AGI is right around the corner](Why-I-don-t-think-AGI-is-right-around-the-corner--083717e0203fbb52.md)

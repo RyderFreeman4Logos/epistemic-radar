@@ -26,6 +26,7 @@
 - [GPT‑6.3 Astra 隆重登场](GPT-6-3-Astra-隆重登场--6952ec1b706f36aa.md)
 - [How much water and electricity does AI use?](How-much-water-and-electricity-does-AI-use--a38d9f2a50d77ff9.md)
 - [How we built Intelligent UI in ChatGPT](How-we-built-Intelligent-UI-in-ChatGPT--283c380ffbc44b3f.md)
+- [How we detect frontier model misalignment](How-we-detect-frontier-model-misalignment--964fcb0853dc7408.md)
 - [How we measure alignment](How-we-measure-alignment--4a5576f4779c996e.md)
 - [How we monitor internal coding agents for misalignment](How-we-monitor-internal-coding-agents-for-misalignment--0d4c9325e15ebfd9.md)
 - [Introducing ChatGPT](Introducing-ChatGPT--60cfe5fed32e34e8.md)

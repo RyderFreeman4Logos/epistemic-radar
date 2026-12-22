@@ -7,3 +7,4 @@
 - [Inside Nvidia's "secret agreement" with Beijing, hidden from the U.S. until last week](Inside-Nvidia-s-secret-agreement-with-Beijing-hidden-from-the-U-S-until-last-week--1ecb67748ac1714d.md)
 - [Is there a ticking "underpopulation" bomb?](Is-there-a-ticking-underpopulation-bomb--3f1f1064e55d500e.md)
 - [Kash Patel bought risky chip stock fund the day Trump paused tariffs](Kash-Patel-bought-risky-chip-stock-fund-the-day-Trump-paused-tariffs--069f41b3e08c7a06.md)
+- [Timothée Chalamet calls for AI guardrails during "Saturday Night Live" end speech](Timothée-Chalamet-calls-for-AI-guardrails-during-Saturday-Night-Live-end-speech--96280b23d257eaf6.md)
