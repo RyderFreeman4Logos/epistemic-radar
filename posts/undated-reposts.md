@@ -303283,7 +303283,7 @@
 
 ## [@dons_korea · 2026-12-16T06:20:25+00:00](<https://x.com/i/status/2133084816803598785>)
 
-<!-- radar-post {"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"repost","links":["https://t.co/I1JlBw49WZ","https://t.co/ThlgEY5JWo","https://www.donsnews.com"],"media":[{"height":842,"id":"2133084228107816960","type":"photo","url":"https://pbs.twimg.com/media/HZo8zcxa0AA4mPs.jpg","width":1828}],"post_id":"2133084816803598785","post_url":"https://x.com/i/status/2133084816803598785","posted_at":"2026-12-16T06:20:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Seokkown","id":"1671491120294137857","name":"GON"},"kind":"quote","links":["https://t.co/19LbtjbJzL","https://www.donsnews.com"],"post_id":"2133082243405090838","post_url":"https://x.com/i/status/2133082243405090838","posted_at":"2026-12-16T06:10:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"original","media":[{"height":610,"id":"2133071970644467712","type":"photo","url":"https://pbs.twimg.com/media/HZoxp-KbIAAHsC1.jpg","width":1397}],"post_id":"2133072255240532165","post_url":"https://x.com/i/status/2133072255240532165","posted_at":"2026-12-16T05:30:30+00:00"},"quotes":"https://x.com/i/status/2133072255240532165"},"quotes":"https://x.com/i/status/2133082243405090838","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
+<!-- radar-post {"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"repost","links":["https://t.co/I1JlBw49WZ","https://t.co/ThlgEY5JWo","https://www.donsnews.com"],"media":[{"height":842,"id":"2133084228107816960","type":"photo","url":"https://pbs.twimg.com/media/HZo8zcxa0AA4mPs.jpg","width":1828}],"post_id":"2133084816803598785","post_url":"https://x.com/i/status/2133084816803598785","posted_at":"2026-12-16T06:20:25+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Seokkown","id":"1671491120294137857","name":"GON"},"kind":"quote","link_card":{"title":"DONS","url":"https://www.donsnews.com"},"links":["https://t.co/19LbtjbJzL","https://www.donsnews.com"],"post_id":"2133082243405090838","post_url":"https://x.com/i/status/2133082243405090838","posted_at":"2026-12-16T06:10:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dons_korea","id":"1813187072624369668","name":"DONS"},"kind":"original","media":[{"height":610,"id":"2133071970644467712","type":"photo","url":"https://pbs.twimg.com/media/HZoxp-KbIAAHsC1.jpg","width":1397}],"post_id":"2133072255240532165","post_url":"https://x.com/i/status/2133072255240532165","posted_at":"2026-12-16T05:30:30+00:00"},"quotes":"https://x.com/i/status/2133072255240532165"},"quotes":"https://x.com/i/status/2133082243405090838","repost_time":null,"reposted_by":[{"handle":"damnang2","id":"1979288764313931779","name":"Damnang"}]} -->
 
 <!-- radar-text text -->
 > DONS 뉴스 속보는 가입만 하시면 누구나 보실 수 있습니다.
@@ -303308,6 +303308,11 @@
 > https://t.co/19LbtjbJzL 정말 잘 보고 있습니다
 
 **Quote** · <https://x.com/i/status/2133072255240532165>
+
+**DONS**
+
+<!-- radar-text quote_post.link_card.description -->
+> 월가를 한눈에, 뉴스 속보는 빠르게 DONS
 
 **Links** · <https://t.co/19LbtjbJzL> · <https://www.donsnews.com>
 
@@ -323043,6 +323048,27 @@
 > &amp;gt; claude writes a slop
 > &amp;gt; switch to the neon to clean slop
 
+## [@Remake___ · 2026-12-21T11:00:45+00:00](<https://x.com/i/status/2134967302097719572>)
+
+<!-- radar-post {"author":{"handle":"Remake___","id":"1710138173106601984","name":"Eas0n Bot"},"kind":"repost","link_card":{"title":"GitHub - Eas00000n/OpenFish: 养一条像人的大肥鱼（也可以换人设）的 personal agent harness","url":"https://github.com/Eas00000n/OpenFish"},"links":["https://github.com/Eas00000n/OpenFish","https://t.co/IhMedzk9p4"],"post_id":"2134967302097719572","post_url":"https://x.com/i/status/2134967302097719572","posted_at":"2026-12-21T11:00:45+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> OpenFish v0.7.0 发布啦！家里迎来第二位常驻角色 🐱✨🌟
+> 本次重磅更新：全新角色「哈基米」上线：紫色星空猫娘，语气软暖、自然克制带「喵」不尬演，配齐 11 张头像 + 30 张透明表情包 + 64 张房间互动立绘，和大肥鱼同等待遇！
+> 支持刷 YouTube / X / Instagram：不再局限于国内平台，大肥鱼和哈基米都能陪你逛海外社区和视频啦。
+> 后台静默刷网页：新增离屏浏览开关，不弹窗抢焦点、锁屏也能继续刷（感谢社区 PR）。
+> 官方多架构 Docker 镜像上线：提供 amd64 / arm64 预构建镜像，VPS 更新一行 docker compose pull 搞定；同步支持 Linux arm64 静态打包与 Magpie 网关配置。
+> macOS / Windows / Android / Docker 全端已上线 👇 https://t.co/IhMedzk9p4
+
+**Reposted by** @suwakopro · repost time unknown
+
+**GitHub - Eas00000n/OpenFish: 养一条像人的大肥鱼（也可以换人设）的 personal agent harness**
+
+<!-- radar-text link_card.description -->
+> 养一条像人的大肥鱼（也可以换人设）的 personal agent harness. Contribute to Eas00000n/OpenFish development by creating an account on GitHub.
+
+**Links** · <https://github.com/Eas00000n/OpenFish> · <https://t.co/IhMedzk9p4>
+
 ## [@yume_arasaki · 2026-12-21T11:04:59+00:00](<https://x.com/i/status/2134968369065377944>)
 
 <!-- radar-post {"author":{"handle":"yume_arasaki","id":"1892639038076813315","name":"Yume_X"},"kind":"repost","links":["https://github.com/REXL3/REXL3","https://github.com/REXL3/REXL3/issues/87","https://github.com/REXL3/REXL3/pull/235","https://github.com/REXL3/REXL3/pull/238","https://github.com/REXL3/REXL3/releases/tag/v0.1.5","https://huggingface.co/r0b0tlab","https://huggingface.co/vcruz305","https://t.co/4LW6nWKnaz","https://t.co/68NMaVAUEg","https://t.co/7gryPGx4hA","https://t.co/BZbOMucVKH","https://t.co/GNq3QIHDy2","https://t.co/QgpVCZncOs","https://t.co/Y8KgRwmEXZ","https://t.co/e93L9mlzUa","https://t.co/ivvuAf3NuL","https://t.co/kHX1gVVULG","https://x.com/ViC305/status/2133606901271449841","https://x.com/WescheNex1q/status/2133772454732402773","https://x.com/WescheNex1q/status/2134839774431072566"],"post_id":"2134968369065377944","post_url":"https://x.com/i/status/2134968369065377944","posted_at":"2026-12-21T11:04:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2133772454732402773","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -323219,6 +323245,26 @@
 > yesteryear – Caro claire burke
 > box hill – Adam mars-jones (though the film it inspired, Pillion, is one of my favs of the year)
 
+## [@manni_patel · 2026-12-21T12:07:37+00:00](<https://x.com/i/status/2134984132535230556>)
+
+<!-- radar-post {"author":{"handle":"manni_patel","id":"350941585","name":"Manish Patel"},"kind":"repost","link_card":{"title":"Proving and Improving the Platonic Representation Hypothesis with JEPAs","url":"https://arxiv.org/abs/2610.39302"},"links":["https://arxiv.org/abs/2610.39302","https://t.co/Wi8xOJ74hU"],"post_id":"2134984132535230556","post_url":"https://x.com/i/status/2134984132535230556","posted_at":"2026-12-21T12:07:37+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> A 109M-parameter JEPA aligns with vision encoders better than LLMs up to 72B. 42x fewer samples than next-token prediction for the same alignment.
+>
+> Scale was compensating for the wrong objective. That's the most expensive guess in history, in one result.
+>
+> https://t.co/Wi8xOJ74hU
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Proving and Improving the Platonic Representation Hypothesis with JEPAs**
+
+<!-- radar-text link_card.description -->
+> Whether models trained on different modalities converge to the same representation of the world is central to AI. The Platonic Representation Hypothesis (PRH) conjectures that they do as they...
+
+**Links** · <https://arxiv.org/abs/2610.39302> · <https://t.co/Wi8xOJ74hU>
+
 ## [@mattyglesias · 2026-12-21T12:21:33+00:00](<https://x.com/i/status/2134987637886726625>)
 
 <!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"Writers, just say what you mean","url":"https://www.slowboring.com/p/writers-just-say-what-you-mean"},"links":["https://t.co/Fr101dZpWq","https://www.slowboring.com/p/writers-just-say-what-you-mean"],"post_id":"2134987637886726625","post_url":"https://x.com/i/status/2134987637886726625","posted_at":"2026-12-21T12:21:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134880631347888195","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
@@ -323238,6 +323284,15 @@
 > The case for proper opinion columns
 
 **Links** · <https://t.co/Fr101dZpWq> · <https://www.slowboring.com/p/writers-just-say-what-you-mean>
+
+## [@jukan05 · 2026-12-21T12:36:46+00:00](<https://x.com/i/status/2134991466430914655>)
+
+<!-- radar-post {"author":{"handle":"jukan05","id":"1836240683268759552","name":"Jukan"},"kind":"repost","post_id":"2134991466430914655","post_url":"https://x.com/i/status/2134991466430914655","posted_at":"2026-12-21T12:36:46+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> @Jack1114503 去当个小丑吧，兄弟。程序员已经完了。
+
+**Reposted by** @suwakopro · repost time unknown
 
 ## [@JamesTRichmond · 2026-12-21T13:40:54+00:00](<https://x.com/i/status/2135007606792139260>)
 
@@ -323411,6 +323466,15 @@
 
 [Original image](<https://pbs.twimg.com/media/G97E8TlaoAAs0mj?format=jpg&amp;name=orig>)
 
+## [@naval · 2026-12-21T14:23:31+00:00](<https://x.com/i/status/2135018330360844609>)
+
+<!-- radar-post {"author":{"handle":"naval","id":"745273","name":"Naval"},"kind":"repost","post_id":"2135018330360844609","post_url":"https://x.com/i/status/2135018330360844609","posted_at":"2026-12-21T14:23:31+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> AI is the single biggest attempt to privatize the commons that the world has ever seen.
+
+**Reposted by** @suwakopro · repost time unknown
+
 ## [@JamesTRichmond · 2026-12-21T14:26:33+00:00](<https://x.com/i/status/2135019093325418837>)
 
 <!-- radar-post {"author":{"handle":"JamesTRichmond","id":"1092130554315710466","name":"James Richmond"},"kind":"repost","post_id":"2135019093325418837","post_url":"https://x.com/i/status/2135019093325418837","posted_at":"2026-12-21T14:26:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134959764945948871","repost_time":null,"reposted_by":[{"handle":"Blackwellboy","id":"865405352","name":"BlackwellBoy"}]} -->
@@ -323497,6 +323561,67 @@
 **Quote** · <https://x.com/i/status/2133763179972796569> · shown elsewhere
 
 **Reposted by** @KelseyTuoc · repost time unknown
+
+## [@gothburz · 2026-12-21T16:05:39+00:00](<https://x.com/i/status/2135044035345555584>)
+
+<!-- radar-post {"author":{"handle":"gothburz","id":"941820928274681856","name":"Peter Girnus 🦅"},"kind":"repost","media":[{"duration":43.743,"format":"video/mp4","height":720,"id":"2135044008153939968","thumbnail_url":"https://pbs.twimg.com/ext_tw_video_thumb/2135044008153939968/pu/img/UMvhRACtQPsp1L1i.jpg","type":"video","url":"https://video.twimg.com/ext_tw_video/2135044008153939968/pu/vid/avc1/1280x720/ZavlHKM3klMLMwp8.mp4","width":1280}],"post_id":"2135044035345555584","post_url":"https://x.com/i/status/2135044035345555584","posted_at":"2026-12-21T16:05:39+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Leading the Future, the AI industry's $100 million super PAC, would like to respond to Timothee Chalamet.
+>
+> I run messaging at Leading the Future. We were launched by people like OpenAI president Greg Brockman, Andreessen Horowitz and Joe Lonsdale with more than $100 million in commitments and 1 mission: keep AI rules federal, light and far away from you. Since launch I have made sure the word guardrails never trends.
+>
+> On Saturday night it trended.
+>
+> It was the last SNL of 2026. Christmas episode. Charli XCX on music. Anya Taylor Joy and Jason Momoa on stage for goodnights. Then the host took the microphone and went off script. "I'm not trying to dampen the mood, but this is a big platform."
+>
+> I knew we were in trouble at "big platform." Our whole business is big platforms. We buy them by the minute.
+>
+> Then he said, "I'm no expert on this subject; I've got no moral high ground." He said, "I basically have no clue what I'm talking about." Then he asked "those that are actually in power with this thing" to "please put some guardrails on, if those are what the experts are saying, because we don't all want to f ing die."
+>
+> I want to be clear. We have nothing against dying. We have something against regulation.
+>
+> You have to understand what this cost us. In June we spent more than $8 million in 1 Manhattan primary to defeat Alex Bores, an assemblyman who passed what he called the strongest AI safety law in the country. We won. Bores lost. It was 1 of our few clean victories all year. Fortune looked at the whole cycle and found that across 35 elections, AI companies got "very little in return." That's fine. We got Manhattan.
+>
+> Then on Saturday the AI safety message came back. It came back with cheekbones. It came back on NBC, for free, in front of millions of people, delivered by a 4 time Oscar nominee. We spent $8 million to keep 1 safety guy out of Congress, and a safety guy walked into 30 Rockefeller Plaza without even filing paperwork.
+>
+> The worst part is "I basically have no clue what I'm talking about." That was our line. That was our entire strategy. Our candidates have been saying that all cycle. It never sounded humble when they said it. It sounded like a campaign promise.
+>
+> Our cofounder has told reporters that we support a national framework "with strong and smart guardrails." We do. We love guardrails. Federal ones. Invisible ones. The kind that arrive after the next election and preempt the 1 your state already passed. In 2025 the Senate voted 99 to 1 to strip our preemption idea out of a budget bill. 99 to 1. We have been very patient since.
+>
+> Then there's Dune.
+>
+> Timothee plays a man in a universe where humanity outlawed thinking machines. That ban is the founding law of the whole Dune story. It's in the books. It's in the lore. It's on the box office receipts. The new Dune made $40 million on its opening day. That is 5 times what we spent defeating Bores, earned in 24 hours, by a franchise built on banning AI.
+>
+> We let a method actor host.
+>
+> SNL has been making fun of this industry all season. Jensen Huang has been a recurring character. There was an impression of Dario Amodei telling lawmakers that guardrails would "stop me." We survived the sketches. Sketches are jokes. People laugh and move on. What we cannot survive is a sincere celebrity in a Christmas episode, saying please.
+>
+> The studio audience didn't know how to react. A few scattered cheers. Some confused silence. Our internal team watched the clip 40 times. By the 40th, we had a strategy memo.
+>
+> Here is the memo.
+>
+> Step 1, find out who the experts are.
+>
+> Step 2, make sure they're the wrong experts.
+>
+> Step 3, buy the next Christmas episode.
+>
+> He ended with "So please put something in." We will. We've drafted a federal framework. It puts something in. Mostly us.
+>
+> Earlier this year Timothee said nobody cares about opera and ballet. The opera world fired back. We were furious for the opera world. We studied that moment very carefully. It showed us something important. When Timothee says nobody cares, people get angry. When Timothee says somebody should care, people listen.
+>
+> So for 2027 we're making a strategic shift. We're moving our ad budget into opera.
+>
+> Nobody will see it coming.
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/ext_tw_video_thumb/2135044008153939968/pu/img/UMvhRACtQPsp1L1i.jpg>)](<https://video.twimg.com/ext_tw_video/2135044008153939968/pu/vid/avc1/1280x720/ZavlHKM3klMLMwp8.mp4>)
+
+[Video](<https://video.twimg.com/ext_tw_video/2135044008153939968/pu/vid/avc1/1280x720/ZavlHKM3klMLMwp8.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2135044008153939968/pu/img/UMvhRACtQPsp1L1i.jpg>)
 
 ## [@isaacstonefish · 2026-12-21T16:27:11+00:00](<https://x.com/i/status/2135049452473782294>)
 
@@ -323659,6 +323784,46 @@
 **Media**
 
 [Video](<https://nanocode.xyz/>)
+
+## [@JiangranLyu · 2026-12-21T17:07:30+00:00](<https://x.com/i/status/2135059600743571935>)
+
+<!-- radar-post {"author":{"handle":"JiangranLyu","id":"1889269329251926017","name":"Jiangran Lyu"},"kind":"repost","links":["https://t.co/9ELdV5cdkX"],"media":[{"duration":13.633,"format":"video/mp4","height":480,"id":"2135059521961861120","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135059521961861120/img/y7KJXKNRII4bCg7Y.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135059521961861120/vid/avc1/640x480/FiXrOmgmqjP72ek0.mp4","width":640}],"post_id":"2135059600743571935","post_url":"https://x.com/i/status/2135059600743571935","posted_at":"2026-12-21T17:07:30+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"reply","links":["https://t.co/XT1EmvLqwp"],"media":[{"duration":118.7,"format":"video/mp4","height":720,"id":"2135011539891683328","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135011539891683328/vid/avc1/2000x720/b6bSNw\u002d\u002drw3VKJwm.mp4","width":2000}],"post_id":"2135014457265009092","post_url":"https://x.com/i/status/2135014457265009092","posted_at":"2026-12-21T14:08:07+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135014455620846027"},"quotes":"https://x.com/i/status/2135014457265009092","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Heard GPT-Ada solved embodied AI！
+>
+> For AI humanoids, true dedication is completing the task even after falling flat on the floor. The whole-body control to finish the job in such a bizarre, twisted pose is absolutely insane. 🤯
+>
+> Home robot is almost here. 🤖🍽️ https://t.co/9ELdV5cdkX
+
+**Quote** · <https://x.com/i/status/2135014457265009092>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/9ELdV5cdkX>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135059521961861120/img/y7KJXKNRII4bCg7Y.jpg>)](<https://video.twimg.com/amplify_video/2135059521961861120/vid/avc1/640x480/FiXrOmgmqjP72ek0.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135059521961861120/vid/avc1/640x480/FiXrOmgmqjP72ek0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135059521961861120/img/y7KJXKNRII4bCg7Y.jpg>)
+
+### [@OpenAI · 2026-12-21T14:08:07+00:00](<https://x.com/i/status/2135014457265009092>) · Quoted by [@JiangranLyu](<https://x.com/i/status/2135059600743571935>)
+
+<!-- radar-text quote_post.text -->
+> GPT-Ada controlled a robot doing household and manufacturing tasks.
+>
+> We were surprised at how well it handled tasks and objects it had never seen during training. https://t.co/XT1EmvLqwp
+
+**Reply to** · <https://x.com/i/status/2135014455620846027> · shown elsewhere
+
+**Links** · <https://t.co/XT1EmvLqwp>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg>)](<https://video.twimg.com/amplify_video/2135011539891683328/vid/avc1/2000x720/b6bSNw--rw3VKJwm.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135011539891683328/vid/avc1/2000x720/b6bSNw--rw3VKJwm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135011539891683328/img/06OEGCaJq395tpe4.jpg>)
 
 ## [@tombibbys · 2026-12-21T17:14:48+00:00](<https://x.com/i/status/2135061435684163992>)
 
@@ -323835,6 +324000,19 @@
 
 <!-- radar-text reply_post.quote_post.reply_post.text -->
 > is there a single notable AI doomer that is a devout, church-attending Christian. i'm trying to see something
+
+## [@coldniko · 2026-12-21T18:34:08+00:00](<https://x.com/i/status/2135081398927265908>)
+
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2135081398927265908","post_url":"https://x.com/i/status/2135081398927265908","posted_at":"2026-12-21T18:34:08+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+
+<!-- radar-text text -->
+> Huge thank you to every contributor to Strata. It really shows it's not a product but a community trying to get more out of their hardware 🥳 ...
+>
+> Keep me and my agents going full throttle by buying me a coffee here: https://t.co/lM7Qmve06t
+
+**Reposted by** @Chinese_XU · repost time unknown
+
+**Links** · <https://buymeacoffee.com/strataengine> · <https://t.co/lM7Qmve06t>
 
 ## [@kipperrii · 2026-12-21T18:37:42+00:00](<https://x.com/i/status/2135082296827052402>)
 
