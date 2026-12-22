@@ -12,3 +12,4 @@
 - [How the Permitting Deal Works](How-the-Permitting-Deal-Works--e20c7aec20ccab55.md)
 - [How to Secure the DNA Supply Chain](How-to-Secure-the-DNA-Supply-Chain--4b5e19ca395e5886.md)
 - [How to Stop Environmental Review Harming the Environment | IFP](How-to-Stop-Environmental-Review-Harming-the-Environment-IFP--9722740bd33e5de6.md)
+- [Immigration Detention Is Not a Reason to Oppose the Bipartisan American Affordability and Jobs Act](Immigration-Detention-Is-Not-a-Reason-to-Oppose-the-Bipartisan-American-Affordability-and-Jobs-Act--e756cdd4f92c4f2d.md)
