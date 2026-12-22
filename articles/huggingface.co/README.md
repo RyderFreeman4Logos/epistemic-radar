@@ -99,6 +99,7 @@
 - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF · Hugging Face](SC117-Qwen4-35B-A3B-abliterated-UD-GGUF-Hugging-Face--90f2a1d82c4456b0.md)
 - [ScarletKc/ScarletKc-3.0-Flash-GGUF · Hugging Face](ScarletKc-ScarletKc-3-0-Flash-GGUF-Hugging-Face--1a48ca52276e8f4d.md)
 - [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)
+- [SenseNova-Loop - a sensenova Collection](SenseNova-Loop-a-sensenova-Collection--ef1583cf4b6653ca.md)
 - [State of Open Source on Hugging Face: Fall 2026](State-of-Open-Source-on-Hugging-Face-Fall-2026--10d2162787d225eb.md)
 - [TensorFold (TensorFold)](TensorFold-TensorFold--d7635835f886dba6.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.00bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-00bpw-Hugging-Face--fb9b8e5c164e479d.md)

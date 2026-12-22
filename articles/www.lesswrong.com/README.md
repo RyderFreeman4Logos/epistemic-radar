@@ -64,6 +64,7 @@
 - [Probability is Subjectively Objective — LessWrong](Probability-is-Subjectively-Objective-LessWrong--c68f5eb4a89c75a8.md)
 - [Raised in Technophilia — LessWrong](Raised-in-Technophilia-LessWrong--82da844a3bd259f5.md)
 - [Rebelling Within Nature — LessWrong](Rebelling-Within-Nature-LessWrong--566ff979a666fc1b.md)
+- [Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels — LessWrong](Sandboxed-Agents-Autonomously-Discover-Ways-To-Communicate-Through-Side-Channels-LessWrong--6032b082341076e4.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
 - [Sorting Pebbles Into Correct Heaps — LessWrong](Sorting-Pebbles-Into-Correct-Heaps-LessWrong--e3239ce169f9703f.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)

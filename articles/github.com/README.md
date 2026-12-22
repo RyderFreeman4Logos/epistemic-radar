@@ -83,6 +83,7 @@
 - [GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers ag](GitHub-crewAIInc-crewAI-Framework-for-orchestrating-role-playing-autonomous-AI-agents-By-fostering-collaborative-intelli--715b6bc81ab4b4ff.md)
 - [GitHub - cyberdaddyleo/workstation-teacher: 教师班主任工作台：给当班主任、也教课的老师。管理课表、进度、作业、成绩、考勤和值日，设计教案和互动课件。用班级大屏展示班级荣誉、成绩汇报、日常班务和月度工作。包含题库、知识库、工作手册和 AI 助手。双击 HTM](GitHub-cyberdaddyleo-workstation-teacher-教师班主任工作台-给当班主任-也教课的老师-管理课表-进度--5e6cb2bc67c5745e.md)
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)
+- [GitHub - davidgonmar/depth-memory: Code for the paper Depth Memory](GitHub-davidgonmar-depth-memory-Code-for-the-paper-Depth-Memory--1034eb625b33b3e5.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
 - [GitHub - egbertbouman/youtube-comment-downloader: Simple script for downloading Youtube comments without using the Youtube API](GitHub-egbertbouman-youtube-comment-downloader-Simple-script-for-downloading-Youtube-comments-without-using-the-Youtube--ac7668dd75e7fd3f.md)
