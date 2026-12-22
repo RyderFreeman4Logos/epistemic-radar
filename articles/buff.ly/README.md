@@ -2,5 +2,6 @@
 
 - [ASF Project Spotlight: OpenDAL - The ASF Blog](ASF-Project-Spotlight-OpenDAL-The-ASF-Blog--b924952be7789051.md)
 - [HKFP Lens: Tears, long lines, and an arrest outside court, as 45 democrats jailed over primary election](HKFP-Lens-Tears-long-lines-and-an-arrest-outside-court-as-45-democrats-jailed-over-primary-election--9f1692811bccc804.md)
+- [Hong Kong’s Jimmy Lai trial](Hong-Kong-s-Jimmy-Lai-trial--308adf59ba8d8f2f.md)
 - [‘We will survive this’: Mixed emotions for families of Hong Kong democrats jailed in landmark national security case](We-will-survive-this-Mixed-emotions-for-families-of-Hong-Kong-democrats-jailed-in-landmark-national-security-case--0cae743a8594b5a0.md)
 - [一拳書館觸國安法：擴大「煽動」邊界，被治理的香港閲讀](一拳書館觸國安法-擴大-煽動-邊界-被治理的香港閲讀--232c208eafa1b284.md)
