@@ -1,6 +1,7 @@
 # open.spotify.com
 
 - [168X｜AI、半導體、加密投資](168X-AI-半導體-加密投資--aad420a9df2e65cc.md)
+- [34. Can We Still Make Humane Technology? Aza Raskin on Ethical AI &amp; Tech Design](34-Can-We-Still-Make-Humane-Technology-Aza-Raskin-on-Ethical-AI-Tech-Design--7cb7334ee5b94d4e.md)
 - [California has a solid plan to stop rogue AI. It needs people to fight for it. | Rob Wiblin](California-has-a-solid-plan-to-stop-rogue-AI-It-needs-people-to-fight-for-it-Rob-Wiblin--7cec182dda992f81.md)
 - [George Molsbarger: Founding Pinnacle Sports](George-Molsbarger-Founding-Pinnacle-Sports--1af2af92f45a7e03.md)
 - [Master of Deceit, Ep 2: The US, China and spies versus spies](Master-of-Deceit-Ep-2-The-US-China-and-spies-versus-spies--a96adfa033140a96.md)

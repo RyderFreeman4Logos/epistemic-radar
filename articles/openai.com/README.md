@@ -53,6 +53,7 @@
 - [Research Program Manager, Frontier Assurance](Research-Program-Manager-Frontier-Assurance--6f7b3a849f3bc4fa.md)
 - [Research acceleration: The jagged frontier](Research-acceleration-The-jagged-frontier--4429488f9fb4f9f1.md)
 - [Research and releases](Research-and-releases--5df63563d27620fd.md)
+- [Researcher, Alignment Interpretability](Researcher-Alignment-Interpretability--e148d506675e0f56.md)
 - [Responding to the next frontier of critical cyber capabilities](Responding-to-the-next-frontier-of-critical-cyber-capabilities--605b54423210186e.md)
 - [Safety and alignment in an era of long-horizon models](Safety-and-alignment-in-an-era-of-long-horizon-models--5b3f22b2214d524c.md)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](Staying-in-the-loop-Measuring-human-oversight-of-agent-mediated-AI-research--55ec1bd4e6a6cc10.md)
