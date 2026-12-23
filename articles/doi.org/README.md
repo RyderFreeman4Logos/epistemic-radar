@@ -2,6 +2,7 @@
 
 - [A Cyclic Perfect One-Factorization of K₆₄](A-Cyclic-Perfect-One-Factorization-of-K64--8bb02adb3535aff7.md)
 - [Candidate galaxy counterparts of FASHI DR2 H I sources at low…](Candidate-galaxy-counterparts-of-FASHI-DR2-H-I-sources-at-low--66f041537cd6d1df.md)
+- [Do Sparse Autoencoders Capture Concept Manifolds?](Do-Sparse-Autoencoders-Capture-Concept-Manifolds--d43a7e7d33eb092f.md)
 - [J050141.87+500741.8 (Hermes): images, catalog queries and scripts](J050141-87-500741-8-Hermes-images-catalog-queries-and-scripts--ab3e5f1c1008ee85.md)
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--e8bb7802ddcfef92.md)
 - [Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](Projecting-Assumptions-The-Duality-Between-Sparse-Autoencoders-and-Concept-Geometry--421b4757c4763b01.md)
