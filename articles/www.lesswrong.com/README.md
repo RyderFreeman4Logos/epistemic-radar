@@ -20,6 +20,7 @@
 - [By Which It May Be Judged — LessWrong](By-Which-It-May-Be-Judged-LessWrong--c29699195cebdff7.md)
 - [Can't Unbirth a Child — LessWrong](Can-t-Unbirth-a-Child-LessWrong--319efcd04af72b66.md)
 - [Changing Your Metaethics — LessWrong](Changing-Your-Metaethics-LessWrong--51ded65f68227b25.md)
+- [Claude 4.5 Opus' Soul Document — LessWrong](Claude-4-5-Opus-Soul-Document-LessWrong--638c9ed7d9bf60ea.md)
 - [Cold Takes — LessWrong](Cold-Takes-LessWrong--4aa7fc7ea7c53cce.md)
 - [Could Anything Be Right? — LessWrong](Could-Anything-Be-Right-LessWrong--f6a3aba938c49ebe.md)
 - [Counterarguments to the basic AI x-risk case — LessWrong](Counterarguments-to-the-basic-AI-x-risk-case-LessWrong--ba7983ca5deaaefe.md)
