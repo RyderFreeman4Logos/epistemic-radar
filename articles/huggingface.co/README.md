@@ -124,6 +124,7 @@
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](Welcome-Qwen-4-Cutting-edge-intelligence-on-device--5eca8860eaebf67e.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--1f5abf5e434c2ed6.md)
 - [Welcome to the Training Agents course · Hugging Face](Welcome-to-the-Training-Agents-course-Hugging-Face--e8e72353d5f6befb.md)
+- [XiaomiMiMo/MiMo-V2.6-RL-oss · Datasets at Hugging Face](XiaomiMiMo-MiMo-V2-6-RL-oss-Datasets-at-Hugging-Face--3adeb533a6a8e2ba.md)
 - [aakaashj/GLM-5.3-Flash-Uncensored-Aakaash-TFQ3 · Hugging Face](aakaashj-GLM-5-3-Flash-Uncensored-Aakaash-TFQ3-Hugging-Face--b3139528d0fffaac.md)
 - [abliterated-patch-all/ · huihui-ai/Huihui-Qwen4-35B-A3B-abliterated at main](abliterated-patch-all-huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-at-main--47494e6d7729915e.md)
 - [aj9o9/Qwen3.8-27B-DSpine-b16-GGUF · Hugging Face](aj9o9-Qwen3-8-27B-DSpine-b16-GGUF-Hugging-Face--2e4ce6ac350d5ce3.md)
