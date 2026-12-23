@@ -234,6 +234,7 @@
 - [GitHub - parallel-web/parallel-search-evals](GitHub-parallel-web-parallel-search-evals--9d6f71e3d70f1792.md)
 - [GitHub - pocket-nexus/quickjs-oxide: An independent Rust rewrite of QuickJS targeting semantic feature parity](GitHub-pocket-nexus-quickjs-oxide-An-independent-Rust-rewrite-of-QuickJS-targeting-semantic-feature-parity--456bcbbf88acac5a.md)
 - [GitHub - pppday/CET-Studio: CET Studio · 四六级真题研习室 — 零广告、纸墨答题卡美学的 CET-4/CET-6 真题精讲、精听听写与 Local-First 云同步模考工作台，在校大学生倾心制作](GitHub-pppday-CET-Studio-CET-Studio-四六级真题研习室-零广告-纸墨答题卡美学的-CET-4-CET-6-真题精讲--8655eae02c5e711d.md)
+- [GitHub - primitiveprime/TwinGoldFqt](GitHub-primitiveprime-TwinGoldFqt--63c6c2d8503b5762.md)
 - [GitHub - prinz-ai/accelerando: a chronicle of events leading to the singularity](GitHub-prinz-ai-accelerando-a-chronicle-of-events-leading-to-the-singularity--46a79d6b066a78b2.md)
 - [GitHub - prinz-ai/historical-ciphers: Random work on decrypting historical ciphers and solving other mysteries](GitHub-prinz-ai-historical-ciphers-Random-work-on-decrypting-historical-ciphers-and-solving-other-mysteries--e6595a81bc3d90dc.md)
 - [GitHub - priyankavergadia/fde-cookbook: How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1](GitHub-priyankavergadia-fde-cookbook-How-to-become-a-top-1-Forward-Deployed-Engineer-30-AI-system-design-recipes-with-ru--620b1b5cd92783c4.md)
