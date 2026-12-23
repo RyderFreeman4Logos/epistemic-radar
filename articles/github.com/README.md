@@ -130,6 +130,7 @@
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
 - [GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹](GitHub-livekit-agents-A-framework-for-building-realtime-voice-AI-agents--f45867b00b731122.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
+- [GitHub - lonely-dance-lab/self-media-guide: 自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。](GitHub-lonely-dance-lab-self-media-guide-自媒体创作不完全指南-起号方法论-对标拆解模板和-Agent-Skil--b2dd60ad54a92442.md)
 - [GitHub - macrogrants/MARD1NO-gc-moe: Archived mirror of MARD1NO/gc-moe (HTTP 404 on GitHub as of 2026-12-11) — preserved by Unemployment Labs](GitHub-macrogrants-MARD1NO-gc-moe-Archived-mirror-of-MARD1NO-gc-moe-HTTP-404-on-GitHub-as-of-2026-12-11-preserved-by-Une--8440d67b343d2bbe.md)
 - [GitHub - macrogrants/PaddlePaddle-PaddleFleet: Archived mirror of PaddlePaddle/PaddleFleet (HTTP 404 on GitHub as of 2026-12-11; sourced from survivin](GitHub-macrogrants-PaddlePaddle-PaddleFleet-Archived-mirror-of-PaddlePaddle-PaddleFleet-HTTP-404-on-GitHub-as-of-2026-12--5dd5d4b518b59041.md)
 - [GitHub - macrogrants/alibaba-atrex-kernel-agent: Archived mirror of alibaba/atrex-kernel-agent (HTTP 404 on GitHub as of 2026-12-11; full 228-commit /](GitHub-macrogrants-alibaba-atrex-kernel-agent-Archived-mirror-of-alibaba-atrex-kernel-agent-HTTP-404-on-GitHub-as-of-202--92ff12b95f81d9c6.md)
