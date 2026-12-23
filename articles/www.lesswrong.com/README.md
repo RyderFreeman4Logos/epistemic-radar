@@ -114,5 +114,6 @@
 - [&#91;RETRACTED&#93; All I want for Christmas is a mass casualty AI incident — LessWrong](RETRACTED-All-I-want-for-Christmas-is-a-mass-casualty-AI-incident-LessWrong--dbd8086b902d9385.md)
 - [models may behave differently in graded episodes (a tirade) — LessWrong](models-may-behave-differently-in-graded-episodes-a-tirade-LessWrong--20a40ceac58a9cd0.md)
 - [ryan_greenblatt](ryan-greenblatt--09715897de3a4887.md)
+- [Ω 10](Ω-10--2b9b9b74154dafd2.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)
 - [Ω 5](Ω-5--b9021454d5bb0e52.md)
