@@ -262,6 +262,7 @@
 - [vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw · Hugging Face](vcruz305-LingSante-3-1-Flash-REXL3-SAGE-1-51bpw-Hugging-Face--5aaa1da293c54d4e.md)
 - [vcruz305/METAMUSIL-1.5-SAGE-REXL3-4.38bpw · Hugging Face](vcruz305-METAMUSIL-1-5-SAGE-REXL3-4-38bpw-Hugging-Face--2f18fce83424b1be.md)
 - [vcruz305/Ripple-65B-Preview-DFlash2-SAGE-REXL3 · Hugging Face](vcruz305-Ripple-65B-Preview-DFlash2-SAGE-REXL3-Hugging-Face--57352e52f8767b9e.md)
+- [vcruz305/Ripple-65B-Preview-SAGE-REXL3-2.57bpw · Hugging Face](vcruz305-Ripple-65B-Preview-SAGE-REXL3-2-57bpw-Hugging-Face--f9786badb820f4bd.md)
 - [xai-org (xAI)](xai-org-xAI--7be92a3e8e65b174.md)
 - [zai-org/GLM-5.3-Flash · Hugging Face](zai-org-GLM-5-3-Flash-Hugging-Face--5302786105ea2e93.md)
 - [zgcagi/Recurloop-1.3B · Hugging Face](zgcagi-Recurloop-1-3B-Hugging-Face--edf049dc84e2ba5a.md)
