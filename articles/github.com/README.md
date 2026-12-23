@@ -252,6 +252,7 @@
 - [epistemic-radar/references/wait-but-why-ai-revolution/ai-revolution-zh-base64.md at main · RyderFreeman4Logos/epistemic-radar](epistemic-radar-references-wait-but-why-ai-revolution-ai-revolution-zh-base64-md-at-main-RyderFreeman4Logos-epistemic-ra--98b2fd5aced34507.md)
 - [epistemic-radar/references/wait-but-why-ai-revolution/ai-revolution-zh.md at main · RyderFreeman4Logos/epistemic-radar](epistemic-radar-references-wait-but-why-ai-revolution-ai-revolution-zh-md-at-main-RyderFreeman4Logos-epistemic-radar--0749c73d928d97f7.md)
 - [feat(nemochonk): prepare Tandem EXL3 H2 over native MXFP4 for Metal, CUDA and Vulkan by 0xBakeer · Pull Request #10889 · ashhart/TensorFold](feat-nemochonk-prepare-Tandem-EXL3-H2-over-native-MXFP4-for-Metal-CUDA-and-Vulkan-by-0xBakeer-Pull-Request-10889-ashhart--13c1295154da177c.md)
+- [fix(pm): pin Node 26.15.1 for the JSON.parse memory-corruption fix by unsupportedpastels · Pull Request #171937 · NousResearch/hermes-agent](fix-pm-pin-Node-26-15-1-for-the-JSON-parse-memory-corruption-fix-by-unsupportedpastels-Pull-Request-171937-NousResearch--5c54dced9fc5c00c.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
 - [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
