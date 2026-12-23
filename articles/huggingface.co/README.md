@@ -243,6 +243,7 @@
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)
 - [unsloth/Qwen4-35B-A3B-GGUF · Hugging Face](unsloth-Qwen4-35B-A3B-GGUF-Hugging-Face--e7735a051955d74c.md)
 - [unsloth/Qwen4-35B-A3B-GGUF · Hugging Face](unsloth-Qwen4-35B-A3B-GGUF-Hugging-Face--1ceec18528e49475.md)
+- [vcruz305 (Victor Cruz)](vcruz305-Victor-Cruz--3cc5596ceff07279.md)
 - [vcruz305/CYBER-FROST-3.8-EXL3-SAGE-3.87bpw · Hugging Face](vcruz305-CYBER-FROST-3-8-EXL3-SAGE-3-87bpw-Hugging-Face--3bc1b6824ea17da7.md)
 - [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-2.27bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-2-27bpw-Hugging-Face--7ce0689d8b05b3d1.md)
 - [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-4.24bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-4-24bpw-Hugging-Face--2a802dca7b9fac04.md)

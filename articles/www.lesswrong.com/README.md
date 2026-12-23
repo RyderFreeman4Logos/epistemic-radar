@@ -81,6 +81,7 @@
 - [Raised in Technophilia — LessWrong](Raised-in-Technophilia-LessWrong--82da844a3bd259f5.md)
 - [Rebelling Within Nature — LessWrong](Rebelling-Within-Nature-LessWrong--566ff979a666fc1b.md)
 - [Responsible Scaling Policy v3 — LessWrong](Responsible-Scaling-Policy-v3-LessWrong--73bbacd4ddf6754b.md)
+- [Returning to ARC — LessWrong](Returning-to-ARC-LessWrong--2ae5c77b51410956.md)
 - [Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels — LessWrong](Sandboxed-Agents-Autonomously-Discover-Ways-To-Communicate-Through-Side-Channels-LessWrong--6032b082341076e4.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
 - [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
