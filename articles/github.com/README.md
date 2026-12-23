@@ -239,6 +239,7 @@
 - [GitHub - pandas-dev/pandas: Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data](GitHub-pandas-dev-pandas-Flexible-and-powerful-data-analysis-manipulation-library-for-Python-providing-labeled-data-stru--e2312a11b048c332.md)
 - [GitHub - paradigmxyz/nanoclimb: Automated clean-reset, qualitative plateau-referee, and parallel swarm optimization runner for nanocode](GitHub-paradigmxyz-nanoclimb-Automated-clean-reset-qualitative-plateau-referee-and-parallel-swarm-optimization-runner-fo--892f25f65aaae06a.md)
 - [GitHub - parallel-web/parallel-search-evals](GitHub-parallel-web-parallel-search-evals--9d6f71e3d70f1792.md)
+- [GitHub - petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.](GitHub-petergpt-cpp-3d-styles-Explore-630-animation-styles-and-15-longer-films-Find-a-look-study-a-shot-and-adapt-the-C--99d29584c8426d10.md)
 - [GitHub - pocket-nexus/quickjs-oxide: An independent Rust rewrite of QuickJS targeting semantic feature parity](GitHub-pocket-nexus-quickjs-oxide-An-independent-Rust-rewrite-of-QuickJS-targeting-semantic-feature-parity--456bcbbf88acac5a.md)
 - [GitHub - pppday/CET-Studio: CET Studio · 四六级真题研习室 — 零广告、纸墨答题卡美学的 CET-4/CET-6 真题精讲、精听听写与 Local-First 云同步模考工作台，在校大学生倾心制作](GitHub-pppday-CET-Studio-CET-Studio-四六级真题研习室-零广告-纸墨答题卡美学的-CET-4-CET-6-真题精讲--8655eae02c5e711d.md)
 - [GitHub - primitiveprime/TwinGoldFqt](GitHub-primitiveprime-TwinGoldFqt--63c6c2d8503b5762.md)
