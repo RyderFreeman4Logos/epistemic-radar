@@ -189,6 +189,7 @@
 - [GitHub - nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references](GitHub-nihui-h3-ncnn-vulkan-ncnn-implementation-of-MiniMax-H3-for-video-and-stereo-audio-generation-from-text-keyframes--2775f1a3524077b9.md)
 - [GitHub - ocx-lab/OpenComplex2: OpenComplex2 (OC2) is a generative foundation model that bridges static structure prediction and dynamic ensemble model](GitHub-ocx-lab-OpenComplex2-OpenComplex2-OC2-is-a-generative-foundation-model-that-bridges-static-structure-prediction-a--42780aa39e7aaf5e.md)
 - [GitHub - ocx-lab/ocdde: An Open Drug Design Flow Harness](GitHub-ocx-lab-ocdde-An-Open-Drug-Design-Flow-Harness--ec436df1e0559ae5.md)
+- [GitHub - ocx-lab/ocdde_npu: the NPU version of ocdde](GitHub-ocx-lab-ocdde-npu-the-NPU-version-of-ocdde--40838d1437217f6a.md)
 - [GitHub - oil-oil/xhs-check: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit](GitHub-oil-oil-xhs-check-小红书过审与防限流检查-Agent-Skill-专为-AI-博主打造的视频-字幕与封面--ee0f4ac156ea341f.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
