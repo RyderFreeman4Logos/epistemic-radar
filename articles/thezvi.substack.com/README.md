@@ -110,6 +110,7 @@
 - [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--1ba47ac40b47427e.md)
 - [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--4fa53cc15cb8054a.md)
 - [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--2f2f412d7a9b1ee8.md)
+- [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--347d585241a65bd6.md)
 - [Danger, AI Scientist, Danger](Danger-AI-Scientist-Danger--8d766d806a375322.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--80e933d14ec94c54.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--9622773e6cac0e9e.md)
