@@ -2,6 +2,7 @@
 
 - [End Kidney Deaths Act — National Petition](End-Kidney-Deaths-Act-National-Petition--f3c4e1e77dd2fdce.md)
 - [Pangram False Positive Bounty Submission](Pangram-False-Positive-Bounty-Submission--cc6867b750528601.md)
+- [Personal Statement on AI Risk](Personal-Statement-on-AI-Risk--df02d113697e83d0.md)
 - [Rapid Response Memo: RSI](Rapid-Response-Memo-RSI--dff2c053f152ce67.md)
 - [Why I like input controls](Why-I-like-input-controls--cedbaaa06eb0df56.md)
 - [Yann LeCun’s United Nations Security Council Address](Yann-LeCun-s-United-Nations-Security-Council-Address--4fa50fa35a0eed22.md)

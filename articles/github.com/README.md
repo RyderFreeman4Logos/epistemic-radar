@@ -96,6 +96,7 @@
 - [GitHub - daedlock/hyperbox: Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.](GitHub-daedlock-hyperbox-Hyper-fast-email-client-for-the-modern-human-written-in-Rust-Linux-macOS-and-Windows--7cd36d3ce7e990b7.md)
 - [GitHub - danrobinson/rust-pq](GitHub-danrobinson-rust-pq--194d42490d87a693.md)
 - [GitHub - davidgonmar/depth-memory: Code for the paper Depth Memory](GitHub-davidgonmar-depth-memory-Code-for-the-paper-Depth-Memory--1034eb625b33b3e5.md)
+- [GitHub - davidkinnes/NemoChonk-Nano-95B-DGX-Spark: Run Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview, MXFP4 + MTP3, 512K-1M context) on a single NVID](GitHub-davidkinnes-NemoChonk-Nano-95B-DGX-Spark-Run-Mistral-5-Nano-NemoChonk-Nano-95B-A7B-Preview-MXFP4-MTP3-512K-1M-con--a3ff07c8d9245ef0.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
 - [GitHub - egbertbouman/youtube-comment-downloader: Simple script for downloading Youtube comments without using the Youtube API](GitHub-egbertbouman-youtube-comment-downloader-Simple-script-for-downloading-Youtube-comments-without-using-the-Youtube--ac7668dd75e7fd3f.md)
