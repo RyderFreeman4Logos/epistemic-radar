@@ -87,6 +87,7 @@
 - [OBLITERATUS/Muse-Glimmer-1.5-30B-OBLITERATED · Hugging Face](OBLITERATUS-Muse-Glimmer-1-5-30B-OBLITERATED-Hugging-Face--8c815a54dd91455c.md)
 - [OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF · Hugging Face](OS-Software-Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF-Hugging-Face--d4eed9ed9f7fd01a.md)
 - [Paper page - LoopMax: Aggressive Speculative Decoding for Looped Transformers](Paper-page-LoopMax-Aggressive-Speculative-Decoding-for-Looped-Transformers--0fb5c33cbf93c45d.md)
+- [Paper page - OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](Paper-page-OpenEmbed-A-Family-of-Frontier-Multimodal-Embedding-Models-with-Open-Data-Code-and-Weights--33acdcfe4cef52d5.md)
 - [PollardWeights/GLM-5.3-Pollard · Hugging Face](PollardWeights-GLM-5-3-Pollard-Hugging-Face--d9459ef0d0fc9ad7.md)
 - [Qwen 3.8 — AEON Ultimate Uncensored - a AEON-7 Collection](Qwen-3-8-AEON-Ultimate-Uncensored-a-AEON-7-Collection--cfe5cbce09aa94e6.md)
 - [Qwen/Qwen-Image-Layered · Hugging Face](Qwen-Qwen-Image-Layered-Hugging-Face--a9526284bdb5edae.md)

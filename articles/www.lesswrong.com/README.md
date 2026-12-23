@@ -116,4 +116,5 @@
 - [ryan_greenblatt](ryan-greenblatt--09715897de3a4887.md)
 - [Ω 10](Ω-10--2b9b9b74154dafd2.md)
 - [Ω 10](Ω-10--58076a2cdec12adc.md)
+- [Ω 10](Ω-10--0ae8776958464cfe.md)
 - [Ω 5](Ω-5--b9021454d5bb0e52.md)
