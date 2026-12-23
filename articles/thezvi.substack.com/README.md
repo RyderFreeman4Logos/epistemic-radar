@@ -218,6 +218,7 @@
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--10e9695aac8fd2da.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--8eb136fdce45f9d4.md)
 - [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--d7cfaad53ad0351c.md)
+- [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--38340338163ccc63.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--fed2ed2be991ffb0.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--655321ebb2d5c3ce.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--00045d29acaf27c9.md)
