@@ -244,6 +244,7 @@
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--3cf1f3ce31377adf.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--14356c57ab78b557.md)
 - [Risk Rises For Anthropic’s Model 7](Risk-Rises-For-Anthropic-s-Model-7--eba056fd0a992f23.md)
+- [Scott Alexander’s Against SURA Seems Deeply Confused](Scott-Alexander-s-Against-SURA-Seems-Deeply-Confused--b92a772f4efcab94.md)
 - [Slack](Slack--e3fd4a0d5707b498.md)
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--4e59af7902ad2607.md)
 - [State Attorneys General Sue to Halt AI R&amp;D](State-Attorneys-General-Sue-to-Halt-AI-R-D--3471efe1e9366b62.md)
