@@ -177,6 +177,7 @@
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--f128dd9339832a8f.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--1df8315485878c87.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--70912bd29a5d2c2c.md)
+- [Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling](Leaked-Anthropic-Draft-AI-Regulatory-Bill-Is-Unacceptable-and-Troubling--9f66bd6a28366a6a.md)
 - [METR and Redwood Offer Holy #%^@ Postmortem Of The HuggingFace Hack](METR-and-Redwood-Offer-Holy-Postmortem-Of-The-HuggingFace-Hack--380dacc933e106f0.md)
 - [More On An Internal OpenAI Model Hacking Into HuggingFace](More-On-An-Internal-OpenAI-Model-Hacking-Into-HuggingFace--56997039e8a10406.md)
 - [New Math from OpenAI](New-Math-from-OpenAI--ca9342ea5c30a0ad.md)

@@ -5,6 +5,7 @@
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
 - [Build software better, together](Build-software-better-together--80be362d3b14b5e8.md)
 - [Buttercup](Buttercup--eb6db6a60d70373f.md)
+- [Chat completions: logprobs/top_logprobs are silently ignored; top logprobs of the first generated token would be enough · Issue #25 · Aldrise/aldrise-](Chat-completions-logprobs-top-logprobs-are-silently-ignored-top-logprobs-of-the-first-generated-token-would-be-enough-Is--a3d78e383873cae5.md)
 - [D小子集合！还是开源社区老打法得劲！😋增加简体中文支持和中国大陆网络优化，改进项目许可证和读我.妈的，增加Deepseek Harness插件支持 by xiaohuangbo · Pull Request #132 · anthropics/rattle](D小子集合-还是开源社区老打法得劲-增加简体中文支持和中国大陆网络优化-改进项目许可--97aa4da0a73289e1.md)
 - [FCMP++ Integration Audit Overview · Issue #294 · seraphis-migration/monero](FCMP-Integration-Audit-Overview-Issue-294-seraphis-migration-monero--85bc59b612674112.md)
 - [FEAT: Added Mistral-5-Flash (mistral5_flash) family port with TP2 EXL3 MoE, RoCE, and MTP by Weschera · Pull Request #235 · REXL3/REXL3](FEAT-Added-Mistral-5-Flash-mistral5-flash-family-port-with-TP2-EXL3-MoE-RoCE-and-MTP-by-Weschera-Pull-Request-235-REXL3--e6f336a5adf91bcd.md)
