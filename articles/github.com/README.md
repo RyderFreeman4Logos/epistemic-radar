@@ -330,6 +330,7 @@
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)
+- [Stressnet Monitor / data collection · Issue #495 · seraphis-migration/monero](Stressnet-Monitor-data-collection-Issue-495-seraphis-migration-monero--d496bbf1692a50a4.md)
 - [TODO list for launch · Issue #53 · seraphis-migration/monero](TODO-list-for-launch-Issue-53-seraphis-migration-monero--9b33d7e3a48509a3.md)
 - [TandemApp/docs/chat.md at main · TandemLLM/TandemApp](TandemApp-docs-chat-md-at-main-TandemLLM-TandemApp--fd547c51d97d66a2.md)
 - [TandemEngine/docs/caches.md at main · TandemLLM/TandemEngine](TandemEngine-docs-caches-md-at-main-TandemLLM-TandemEngine--3b2113fe0399986e.md)
