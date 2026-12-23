@@ -38,6 +38,7 @@
 - [Humans Who Are Not Concentrating Are Not General Intelligences — LessWrong](Humans-Who-Are-Not-Concentrating-Are-Not-General-Intelligences-LessWrong--94eca95ad9d176f0.md)
 - [Humans in Funny Suits — LessWrong](Humans-in-Funny-Suits-LessWrong--b6287b190cbf125a.md)
 - [I Did This Without Your Knowledge — LessWrong](I-Did-This-Without-Your-Knowledge-LessWrong--9a2b1c24f3dc78b8.md)
+- [If Mythos actually made Anthropic employees 4x more productive, I would radically shorten my timelines — LessWrong](If-Mythos-actually-made-Anthropic-employees-4x-more-productive-I-would-radically-shorten-my-timelines-LessWrong--d40fdfd671d68b88.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
