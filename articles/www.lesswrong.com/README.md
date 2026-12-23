@@ -106,6 +106,7 @@
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
 - [The genie knows, but doesn't care — LessWrong](The-genie-knows-but-doesn-t-care-LessWrong--3f9d452a71cf67ad.md)
 - [The vast human centipede that is AI Twitter — LessWrong](The-vast-human-centipede-that-is-AI-Twitter-LessWrong--0a27d391164617d9.md)
+- [Thomas Kwa's Shortform — LessWrong](Thomas-Kwa-s-Shortform-LessWrong--255e940a7bc1f8d3.md)
 - [Thou Art Godshatter — LessWrong](Thou-Art-Godshatter-LessWrong--5413605b24dd9f03.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
