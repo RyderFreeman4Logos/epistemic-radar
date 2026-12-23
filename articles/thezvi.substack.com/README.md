@@ -192,6 +192,7 @@
 - [OpenAI Fires Three Safety Researchers](OpenAI-Fires-Three-Safety-Researchers--30221925db63e4f4.md)
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--10e9695aac8fd2da.md)
+- [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--8eb136fdce45f9d4.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--c7238246190fce8b.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--a1ca098ac96dfa4e.md)
 - [OpenAI and the Wiki Incident](OpenAI-and-the-Wiki-Incident--570012f269d2bb38.md)
