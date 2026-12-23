@@ -329,6 +329,7 @@
 - [The Safety Culture at the Labs is Broken](The-Safety-Culture-at-the-Labs-is-Broken--4c865d75ae975dcc.md)
 - [The Safety Culture at the Labs is Broken](The-Safety-Culture-at-the-Labs-is-Broken--b2d55ee413779b06.md)
 - [The Safety Culture at the Labs is Broken](The-Safety-Culture-at-the-Labs-is-Broken--48bb4d6187e2cd3d.md)
+- [The Safety Culture at the Labs is Broken](The-Safety-Culture-at-the-Labs-is-Broken--e2c90dd5620d45df.md)
 - [The Three AI Pills](The-Three-AI-Pills--a0a89f7996bfa7e0.md)
 - [Thoughts on the Survival and Flourishing Fund 2024 Round](Thoughts-on-the-Survival-and-Flourishing-Fund-2024-Round--1c21cd687b568cbd.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--dfd0c4a9ff48988a.md)
