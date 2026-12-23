@@ -152,6 +152,7 @@
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--846b255f69eb2371.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--8f8e7a91481ef8da.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--5962a705db4f7502.md)
+- [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--0a6464c5c53036da.md)
 - [Dario Amodei Downplays Misalignment and Existential AI Risks](Dario-Amodei-Downplays-Misalignment-and-Existential-AI-Risks--45aeb0e476352b28.md)
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--c4468e9bad063fad.md)
 - [Exploring Perplexity and How to Pace the Frontier](Exploring-Perplexity-and-How-to-Pace-the-Frontier--a7c51221e42d3a92.md)
