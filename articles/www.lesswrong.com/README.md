@@ -68,6 +68,7 @@
 - [Rebelling Within Nature — LessWrong](Rebelling-Within-Nature-LessWrong--566ff979a666fc1b.md)
 - [Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels — LessWrong](Sandboxed-Agents-Autonomously-Discover-Ways-To-Communicate-Through-Side-Channels-LessWrong--6032b082341076e4.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
+- [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
 - [Sorting Pebbles Into Correct Heaps — LessWrong](Sorting-Pebbles-Into-Correct-Heaps-LessWrong--e3239ce169f9703f.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
