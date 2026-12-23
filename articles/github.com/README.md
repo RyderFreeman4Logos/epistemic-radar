@@ -147,6 +147,7 @@
 - [GitHub - gligli/VinylScan: Play audio from a vinyl record scanned using a flatbed scanner (&gt;= 2400 DPI)](GitHub-gligli-VinylScan-Play-audio-from-a-vinyl-record-scanned-using-a-flatbed-scanner-2400-DPI--122f5e4ea3e8e95d.md)
 - [GitHub - google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4](GitHub-google-deepmind-formal-papers-Open-collection-of-machine-checked-mathematical-and-computer-science-formalizations--75fa37f8a6d794e6.md)
 - [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--9b9a5185aef7571c.md)
+- [GitHub - googlefonts/mashanzheng](GitHub-googlefonts-mashanzheng--3824e8c290b48896.md)
 - [GitHub - grapedjuice/ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 3](GitHub-grapedjuice-ytm-rs-Fast-native-YouTube-Music-desktop-app-for-Windows-macOS-and-Linux-built-in-Rust-No-Electron-sy--05ee396e4d0abf88.md)
 - [GitHub - heygen-com/hyperframes: Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames St](GitHub-heygen-com-hyperframes-Open-source-AI-video-editor-edit-your-footage-create-and-remake-any-video-with-Claude-Code--6e18aa23e1f0d144.md)
 - [GitHub - huggingface/diffusers.js: Diffusers.js: image, video and music generation in your browser](GitHub-huggingface-diffusers-js-Diffusers-js-image-video-and-music-generation-in-your-browser--a23cfb4ffc11c0d2.md)
