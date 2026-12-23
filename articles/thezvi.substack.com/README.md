@@ -206,6 +206,7 @@
 - [OpenAI Model Hacks Into HuggingFace During Cybersecurity Evaluation](OpenAI-Model-Hacks-Into-HuggingFace-During-Cybersecurity-Evaluation--ba3ce9d1c499a9a1.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--9bee0b2aa1bd719e.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--84fb70b0a6b506c6.md)
+- [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--a39d2609cab3d7bb.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--10e9695aac8fd2da.md)
 - [OpenAI Shares Perplexity As Measure of Intelligence](OpenAI-Shares-Perplexity-As-Measure-of-Intelligence--8eb136fdce45f9d4.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--c7238246190fce8b.md)
