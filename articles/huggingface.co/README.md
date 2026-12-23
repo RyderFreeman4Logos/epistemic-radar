@@ -250,6 +250,7 @@
 - [vcruz305/DSV4.1-Flash-1017-SAGE-EXL3-1.62bpw · Hugging Face](vcruz305-DSV4-1-Flash-1017-SAGE-EXL3-1-62bpw-Hugging-Face--da6f9c3deb3ae72a.md)
 - [vcruz305/DSV4.1-Flash-1214-SAGE-REXL3-1.55bpw · Hugging Face](vcruz305-DSV4-1-Flash-1214-SAGE-REXL3-1-55bpw-Hugging-Face--5888544e6e9a31da.md)
 - [vcruz305/Ergo-SAGE-REXL3-2.96bpw · Hugging Face](vcruz305-Ergo-SAGE-REXL3-2-96bpw-Hugging-Face--dd8444a8221d04ca.md)
+- [vcruz305/Hy4-Flash-SAGE-REXL3-4.84bpw · Hugging Face](vcruz305-Hy4-Flash-SAGE-REXL3-4-84bpw-Hugging-Face--c59fc1d9c33644ab.md)
 - [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-2.27bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-2-27bpw-Hugging-Face--7ce0689d8b05b3d1.md)
 - [vcruz305/Inkling-2-Mini-Derisked-SAGE-REXL3-4.24bpw · Hugging Face](vcruz305-Inkling-2-Mini-Derisked-SAGE-REXL3-4-24bpw-Hugging-Face--2a802dca7b9fac04.md)
 - [vcruz305/Inkling-2-Mini-SAGE-REXL3-2.26bpw · Hugging Face](vcruz305-Inkling-2-Mini-SAGE-REXL3-2-26bpw-Hugging-Face--22ddf252969fd9e1.md)
