@@ -170,6 +170,7 @@
 - [GitHub - langchain-ai/design-agent: Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built o](GitHub-langchain-ai-design-agent-Open-source-design-agent-on-brand-stills-decks-diagrams-charts-and-motion-graphics-from--a992c96088a05028.md)
 - [GitHub - liliMozi/pathfinder: Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field](GitHub-liliMozi-pathfinder-Routes-everyday-questions-into-how-a-practitioner-in-that-field-actually-thinks-10-Dewey-clas--805c9f8e2c8f0414.md)
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
+- [GitHub - linjiejim/headroom: 交互式系统设计课：用能动手调的仿真学架构取舍](GitHub-linjiejim-headroom-交互式系统设计课-用能动手调的仿真学架构取舍--5851e465b7e2372e.md)
 - [GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹](GitHub-livekit-agents-A-framework-for-building-realtime-voice-AI-agents--f45867b00b731122.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
 - [GitHub - lonely-dance-lab/self-media-guide: 自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。](GitHub-lonely-dance-lab-self-media-guide-自媒体创作不完全指南-起号方法论-对标拆解模板和-Agent-Skil--b2dd60ad54a92442.md)
