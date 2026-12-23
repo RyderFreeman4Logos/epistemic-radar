@@ -304,6 +304,7 @@
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
 - [Macrogrants Foundation](Macrogrants-Foundation--8e560a864989fb8d.md)
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
+- [Monero Research Lab Meeting - Wed 02 December 2026, 17:00 UTC · Issue #1500 · monero-project/meta](Monero-Research-Lab-Meeting-Wed-02-December-2026-17-00-UTC-Issue-1500-monero-project-meta--ddc36ffd28901a78.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
 - [Pull requests · ashhart/TensorFold](Pull-requests-ashhart-TensorFold--380b9f021f25d61e.md)
