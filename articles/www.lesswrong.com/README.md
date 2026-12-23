@@ -106,6 +106,7 @@
 - [The Sheer Folly of Callow Youth — LessWrong](The-Sheer-Folly-of-Callow-Youth-LessWrong--8df1b1c2e5452833.md)
 - [The Thing That I Protect — LessWrong](The-Thing-That-I-Protect-LessWrong--cdf9a152192157fc.md)
 - [The Tragedy of Group Selectionism — LessWrong](The-Tragedy-of-Group-Selectionism-LessWrong--512d2bbbf48c5228.md)
+- [The case for countermeasures to memetic spread of misaligned values — LessWrong](The-case-for-countermeasures-to-memetic-spread-of-misaligned-values-LessWrong--21ec85e1dc3a4dbc.md)
 - [The genie knows, but doesn't care — LessWrong](The-genie-knows-but-doesn-t-care-LessWrong--3f9d452a71cf67ad.md)
 - [The vast human centipede that is AI Twitter — LessWrong](The-vast-human-centipede-that-is-AI-Twitter-LessWrong--0a27d391164617d9.md)
 - [Thomas Kwa's Shortform — LessWrong](Thomas-Kwa-s-Shortform-LessWrong--255e940a7bc1f8d3.md)

@@ -64,6 +64,7 @@
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-Hugging-Face--225c6864258067ac.md)
 - [Jiunsong/SuperMuse-Glimmer-1.5-Uncensored-GGUF · Hugging Face](Jiunsong-SuperMuse-Glimmer-1-5-Uncensored-GGUF-Hugging-Face--537e9f17bc2e8946.md)
 - [Jiunsong/SuperQwen4-35B-GGUF · Hugging Face](Jiunsong-SuperQwen4-35B-GGUF-Hugging-Face--0c3613e5f6ee2b8f.md)
+- [LICENSE · tencent/Hy4 at main](LICENSE-tencent-Hy4-at-main--89a184ddc6349784.md)
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--919def4ea5aa64e2.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
