@@ -294,6 +294,7 @@
 - [GitHub · Change is constant. GitHub keeps you ahead. · GitHub](GitHub-Change-is-constant-GitHub-keeps-you-ahead-GitHub--793a92a459802861.md)
 - [Hands-On-AI-Engineering/ai_agents/repo_scout at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-repo-scout-at-main-Sumanth077-Hands-On-AI-Engineering--24d2d2473a008855.md)
 - [Hands-On-AI-Engineering/ai_agents/sms_errand_agent at main · Sumanth077/Hands-On-AI-Engineering](Hands-On-AI-Engineering-ai-agents-sms-errand-agent-at-main-Sumanth077-Hands-On-AI-Engineering--e1987527925f5d01.md)
+- [Macrogrants Foundation](Macrogrants-Foundation--8e560a864989fb8d.md)
 - [Merge editable multi-screen Design prototypes and component import co… · openartifactsai/open-artifacts@fcf3c0b](Merge-editable-multi-screen-Design-prototypes-and-component-import-co-openartifactsai-open-artifacts-fcf3c0b--fd6606ff19f22d6b.md)
 - [Open-source X Recommendation Algorithm · xai-org/x-algorithm@613091d](Open-source-X-Recommendation-Algorithm-xai-org-x-algorithm-613091d--9733f515cdd2578a.md)
 - [Posita-lang](Posita-lang--5f51bcf966eefcd4.md)
