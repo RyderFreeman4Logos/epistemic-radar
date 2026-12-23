@@ -230,6 +230,7 @@
 - [spiritbuun/Muse-Glimmer-1.5-30B-EXL3-KFC-5.10bpw · Hugging Face](spiritbuun-Muse-Glimmer-1-5-30B-EXL3-KFC-5-10bpw-Hugging-Face--2590d78f6e8f684d.md)
 - [spiritbuun/Qwen4-35B-A3B-EXL3-KFC-3.25bpw · Hugging Face](spiritbuun-Qwen4-35B-A3B-EXL3-KFC-3-25bpw-Hugging-Face--1b36a410e6b5ff0b.md)
 - [sriharsha150/roman-carina-wfi04-verified · Datasets at Hugging Face](sriharsha150-roman-carina-wfi04-verified-Datasets-at-Hugging-Face--77599de15c3c944c.md)
+- [strata-engine/Hy4-Flash-Strata · Hugging Face](strata-engine-Hy4-Flash-Strata-Hugging-Face--7401ef1865774c4e.md)
 - [tencent/Hy-MT3-30B-A3B-GGUF · Hugging Face](tencent-Hy-MT3-30B-A3B-GGUF-Hugging-Face--cdd5efafd7ad7506.md)
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)

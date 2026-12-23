@@ -12,6 +12,7 @@
 - [Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense — LessWrong](Ability-to-solve-long-horizon-tasks-correlates-with-wanting-things-in-the-behaviorist-sense-LessWrong--db629d661ee63c31.md)
 - [Abstracted Idealized Dynamics — LessWrong](Abstracted-Idealized-Dynamics-LessWrong--a72e10593588cc6c.md)
 - [Against SURA — LessWrong](Against-SURA-LessWrong--8e0e9a619d56eae7.md)
+- [Against evolution as an analogy for how humans will create AGI — LessWrong](Against-evolution-as-an-analogy-for-how-humans-will-create-AGI-LessWrong--b6bdfa8c49166ea2.md)
 - [Aiming at the Target — LessWrong](Aiming-at-the-Target-LessWrong--31b7dbb409871e28.md)
 - [An Alien God — LessWrong](An-Alien-God-LessWrong--78e23d92ec9c3e96.md)
 - [Anthropomorphic Optimism — LessWrong](Anthropomorphic-Optimism-LessWrong--200d5720ba49bd3c.md)
