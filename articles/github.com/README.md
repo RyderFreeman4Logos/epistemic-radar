@@ -26,6 +26,7 @@
 - [GitHub - AEON-7/vllm-ultimate-dgx-spark: AEON vLLM Ultimate: vLLM 0.35.0 image for DGX Spark (GB10, SM121) with DFlash2 speculative decoding, n-gram,](GitHub-AEON-7-vllm-ultimate-dgx-spark-AEON-vLLM-Ultimate-vLLM-0-35-0-image-for-DGX-Spark-GB10-SM121-with-DFlash2-specula--a3cbba4b5a846602.md)
 - [GitHub - AI4Finance-Foundation/FinRobot: FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models](GitHub-AI4Finance-Foundation-FinRobot-FinRobot-An-Open-Source-AI-Agent-Platform-for-Financial-Applications-using-Large-L--ad9baf90b923d2e7.md)
 - [GitHub - ATLBitLab/ai-freedom-benchmark: AI Freedom Benchmark: detect, disclose, and mitigate political bias in AI models (monorepo)](GitHub-ATLBitLab-ai-freedom-benchmark-AI-Freedom-Benchmark-detect-disclose-and-mitigate-political-bias-in-AI-models-mono--5203e997f935bec4.md)
+- [GitHub - AienTech/dossier: A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.](GitHub-AienTech-dossier-A-self-hosted-job-search-and-resume-builder-app-that-writes-tailored-resumes-and-cover-letters-f--124c64fda88c9677.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
 - [GitHub - Amon0x/noita-eyes](GitHub-Amon0x-noita-eyes--5b67ea0b8d3c2b19.md)
