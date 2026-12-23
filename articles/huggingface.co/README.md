@@ -214,6 +214,7 @@
 - [r0b0tlab (Adam M)](r0b0tlab-Adam-M--d2f373ff6a7dfccc.md)
 - [r0b0tlab/Inkling-2-Mini-DFlash2-EXL3-4.00bpw-SAGE-REXL3 · Hugging Face](r0b0tlab-Inkling-2-Mini-DFlash2-EXL3-4-00bpw-SAGE-REXL3-Hugging-Face--8d80c09413345888.md)
 - [r0b0tlab/Inkling-2-Mini-EXL3-4.09bpw-SAGE-REXL3 · Hugging Face](r0b0tlab-Inkling-2-Mini-EXL3-4-09bpw-SAGE-REXL3-Hugging-Face--1d9f867680d28a30.md)
+- [raulwesche/DeepSeek-V4.1-Flash-1214-EXL3-1.50bpw · Hugging Face](raulwesche-DeepSeek-V4-1-Flash-1214-EXL3-1-50bpw-Hugging-Face--e26884998a7bbbb7.md)
 - [raulwesche/Qwen4-35B-A3B-EXL3-2.56bpw · Hugging Face](raulwesche-Qwen4-35B-A3B-EXL3-2-56bpw-Hugging-Face--de6da51965ca4a29.md)
 - [rexion-ai/rosetta · Hugging Face](rexion-ai-rosetta-Hugging-Face--baa1300c7faf8082.md)
 - [rexion-ai/rosetta-datasets · Datasets at Hugging Face](rexion-ai-rosetta-datasets-Datasets-at-Hugging-Face--dec86e88276c246c.md)
