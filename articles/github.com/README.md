@@ -138,6 +138,7 @@
 - [GitHub - davidkinnes/TensorFold: LLM Inference Engine for Metal, CUDA and Vulkan.](GitHub-davidkinnes-TensorFold-LLM-Inference-Engine-for-Metal-CUDA-and-Vulkan--733c3dd2be829dca.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
+- [GitHub - diegobruegger-prog/cablepeek: Mac app that shows the USB-C link speed next to the port when you plug in](GitHub-diegobruegger-prog-cablepeek-Mac-app-that-shows-the-USB-C-link-speed-next-to-the-port-when-you-plug-in--cd1b66ba7158fbaa.md)
 - [GitHub - docling-project/docling: Get your documents ready for gen AI](GitHub-docling-project-docling-Get-your-documents-ready-for-gen-AI--811ebbb72ff6d0f1.md)
 - [GitHub - egbertbouman/youtube-comment-downloader: Simple script for downloading Youtube comments without using the Youtube API](GitHub-egbertbouman-youtube-comment-downloader-Simple-script-for-downloading-Youtube-comments-without-using-the-Youtube--ac7668dd75e7fd3f.md)
 - [GitHub - esyudkowsky/everything-that-hurt-you: "Everything That Hurt You", a kinetic novel](GitHub-esyudkowsky-everything-that-hurt-you-Everything-That-Hurt-You-a-kinetic-novel--637e501b5dd72bd1.md)
