@@ -102,6 +102,7 @@
 - [Anthropic Responsible Scaling Policy v3: Dive Into The Details](Anthropic-Responsible-Scaling-Policy-v3-Dive-Into-The-Details--7c514d41ddff8018.md)
 - [Anthropic Risk Report: August 2026](Anthropic-Risk-Report-August-2026--69718754c79d4b2d.md)
 - [Anthropic Versus Anthropic](Anthropic-Versus-Anthropic--10a6a291726d7029.md)
+- [Anthropic Versus Anthropic](Anthropic-Versus-Anthropic--a83a490df8ab5ed2.md)
 - [Astra 6.1 Pulled As Insufficiently Aligned](Astra-6-1-Pulled-As-Insufficiently-Aligned--819adf88cb12d5da.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--8f4b54e706122a65.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--b342dbd861986fe5.md)
