@@ -318,6 +318,7 @@
 - [The Pacing of the Frontier](The-Pacing-of-the-Frontier--f0de7df736121bb9.md)
 - [The Quest for Embedded Evaluators](The-Quest-for-Embedded-Evaluators--1b77bb6fde21cf10.md)
 - [The Risk of Gradual Disempowerment from AI](The-Risk-of-Gradual-Disempowerment-from-AI--c59509b7fa5b9f44.md)
+- [The Safety Culture at the Labs is Broken](The-Safety-Culture-at-the-Labs-is-Broken--217e488be97354aa.md)
 - [The Three AI Pills](The-Three-AI-Pills--a0a89f7996bfa7e0.md)
 - [Thoughts on the Survival and Flourishing Fund 2024 Round](Thoughts-on-the-Survival-and-Flourishing-Fund-2024-Round--1c21cd687b568cbd.md)
 - [Trying to Avoid RSI and Misalignment](Trying-to-Avoid-RSI-and-Misalignment--dfd0c4a9ff48988a.md)
