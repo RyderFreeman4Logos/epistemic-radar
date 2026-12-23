@@ -208,6 +208,7 @@
 - [GitHub - relithlab/appkin: Appkin, a self-hosted Android app builder](GitHub-relithlab-appkin-Appkin-a-self-hosted-Android-app-builder--3d46697fcd3feac4.md)
 - [GitHub - remotion-dev/remotion: 🎥 Make videos programmatically with React](GitHub-remotion-dev-remotion-Make-videos-programmatically-with-React--c8e0d0b7ca0f7e40.md)
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--63fed48f5206f0c0.md)
+- [GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text wit](GitHub-saadkamal-opensky-The-best-open-source-alternative-to-OpenAI-Skydive-for-macOS-Windows-and-Linux-Control-your-des--2572ecdc58472abd.md)
 - [GitHub - sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the origin](GitHub-sai2fast-zword-The-reverse-engineering-engine-built-for-AI-agents-Decompile-whole-binaries-in-seconds-every-answe--ae2b904cb84a14c9.md)
 - [GitHub - sharar-project/hibana: Fast Inference for NVIDIA DGX/RTX Spark](GitHub-sharar-project-hibana-Fast-Inference-for-NVIDIA-DGX-RTX-Spark--b040f6fc45f17881.md)
 - [GitHub - shidenggui/easyquotation: 实时获取免费股票行情，支持新浪 / 腾讯(港股) / 集思录](GitHub-shidenggui-easyquotation-实时获取免费股票行情-支持新浪-腾讯-港股-集思录--e9336d914b946797.md)
