@@ -63,6 +63,7 @@
 - [No Universally Compelling Arguments — LessWrong](No-Universally-Compelling-Arguments-LessWrong--736d4a9655e4dec7.md)
 - [Not Taking Over the World — LessWrong](Not-Taking-Over-the-World-LessWrong--2dcad35428bbbd00.md)
 - [Not for the Sake of Happiness (Alone) — LessWrong](Not-for-the-Sake-of-Happiness-Alone-LessWrong--c05ad06eb2819936.md)
+- [Notes on fatalities from AI takeover — LessWrong](Notes-on-fatalities-from-AI-takeover-LessWrong--96ee6e420605160e.md)
 - [On Pretraining Data Filtering — LessWrong](On-Pretraining-Data-Filtering-LessWrong--4d4c903a120332e0.md)
 - [Pretraining data, not verifiability, is why LLMs are especially good at math (and coding) — LessWrong](Pretraining-data-not-verifiability-is-why-LLMs-are-especially-good-at-math-and-coding-LessWrong--8de33954b3f3b4f6.md)
 - [Probability is Subjectively Objective — LessWrong](Probability-is-Subjectively-Objective-LessWrong--c68f5eb4a89c75a8.md)
