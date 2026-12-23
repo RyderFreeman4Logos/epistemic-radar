@@ -103,6 +103,7 @@
 - [Anthropic Risk Report: August 2026](Anthropic-Risk-Report-August-2026--69718754c79d4b2d.md)
 - [Astra 6.1 Pulled As Insufficiently Aligned](Astra-6-1-Pulled-As-Insufficiently-Aligned--819adf88cb12d5da.md)
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--8f4b54e706122a65.md)
+- [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](Astra-6-2-s-Brain-Gets-Smart-But-Its-Head-Gets-Dumb--b342dbd861986fe5.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--589777e34a7d2225.md)
 - [Astra 6.3: The System Card](Astra-6-3-The-System-Card--6759f80523b2f1a1.md)
 - [Astra Is Hard to Monitor](Astra-Is-Hard-to-Monitor--dd4dd1125e659660.md)
