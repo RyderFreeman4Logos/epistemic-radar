@@ -168,6 +168,7 @@
 - [How to Bounded Distrust](How-to-Bounded-Distrust--4d69af5459b1b7d1.md)
 - [HuggingFace Attack Postmortem: Fleshing Out the Facts](HuggingFace-Attack-Postmortem-Fleshing-Out-the-Facts--e8e0d9435a7ef631.md)
 - [Jacob Coxon Warns of Human Extinction and Triggers a Preference Cascade](Jacob-Coxon-Warns-of-Human-Extinction-and-Triggers-a-Preference-Cascade--9970318aaeb0633d.md)
+- [Jensen Huang Really Liked Selling China Advanced AI Chips](Jensen-Huang-Really-Liked-Selling-China-Advanced-AI-Chips--accfdc99034c3112.md)
 - [Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump](Jensen-Huang-Reinstated-As-Nvidia-CEO-at-Behest-of-President-Trump--f243c5e6ef9594ca.md)
 - [Jensen Huang Resigns After Having Another Affair In Addition to the Chinese Spy](Jensen-Huang-Resigns-After-Having-Another-Affair-In-Addition-to-the-Chinese-Spy--8eb8b09a1209b46d.md)
 - [Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](Lack-of-Observed-Active-Damage-From-AI-Misalignment-Is-Not-Evidence-of-Lower-Future-Risk-from-Misalignment--9a336fbe91f992b9.md)
