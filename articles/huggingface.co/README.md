@@ -67,6 +67,7 @@
 - [LICENSE.md · Amazon-FMR/Ergo at main](LICENSE-md-Amazon-FMR-Ergo-at-main--452593f2e5ffa7ce.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--919def4ea5aa64e2.md)
 - [Loop4-HC v3.0 — Qwen4-35B-A3B - a 0xBakeer Collection](Loop4-HC-v3-0-Qwen4-35B-A3B-a-0xBakeer-Collection--9d4628b0e60e3322.md)
+- [METHODOLOGY.md · poseljacob/Inkling-2-Mini-tweet-v5 at main](METHODOLOGY-md-poseljacob-Inkling-2-Mini-tweet-v5-at-main--8f4e477267801d7a.md)
 - [MachinePulseAI/karpo-decision-31B · Hugging Face](MachinePulseAI-karpo-decision-31B-Hugging-Face--fe454cea602fcddd.md)
 - [MemTensor/MemT-1.0-Pro · Hugging Face](MemTensor-MemT-1-0-Pro-Hugging-Face--a1297ee424cd0aab.md)
 - [Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw · Hugging Face](Mia-AiLab-GLM-5-3-Flash-EXL3-2-5bpw-Hugging-Face--84ba343ff97ca84b.md)

@@ -240,6 +240,7 @@
 - [ai-astro-discovery/tno2 at main · dongzhang84/ai-astro-discovery](ai-astro-discovery-tno2-at-main-dongzhang84-ai-astro-discovery--68a8c98f2c7e66f5.md)
 - [awdemos - Overview](awdemos-Overview--d160e4a441f12178.md)
 - [bips/bip-0361.mediawiki at master · bitcoin/bips](bips-bip-0361-mediawiki-at-master-bitcoin-bips--850c49c64cf69b3a.md)
+- [boring-video-studio/skills/boring-video/learn-writing-taste at main · sugarforever/boring-video-studio](boring-video-studio-skills-boring-video-learn-writing-taste-at-main-sugarforever-boring-video-studio--ea0c47ca688d1f07.md)
 - [claude-quickstarts/managed-agents/knowledge-wiki at main · anthropics/claude-quickstarts](claude-quickstarts-managed-agents-knowledge-wiki-at-main-anthropics-claude-quickstarts--bd56daba748359b7.md)
 - [cs329z](cs329z--6d5e4fdbadad7c6a.md)
 - [devrel-demos/agents/repo-walkthrough at main · GoogleCloudPlatform/devrel-demos](devrel-demos-agents-repo-walkthrough-at-main-GoogleCloudPlatform-devrel-demos--df0c238aa9729fa7.md)
