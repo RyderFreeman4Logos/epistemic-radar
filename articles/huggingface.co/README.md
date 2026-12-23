@@ -146,6 +146,7 @@
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [docs/QA-about-License.md · MiniMaxAI/MiniMax-H3 at main](docs-QA-about-License-md-MiniMaxAI-MiniMax-H3-at-main--b8481637147190e2.md)
 - [facebook/ActionMeshV2 · Hugging Face](facebook-ActionMeshV2-Hugging-Face--41379d09a029590c.md)
+- [google/magenta-realtime-3 · Hugging Face](google-magenta-realtime-3-Hugging-Face--4a6a1d649104971a.md)
 - [google/mseb_svq · Datasets at Hugging Face](google-mseb-svq-Datasets-at-Hugging-Face--3b6ba930cadf0950.md)
 - [hexgrad/Kokoro-82M · Hugging Face](hexgrad-Kokoro-82M-Hugging-Face--464e108a8a04d874.md)
 - [huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF · Hugging Face](huihui-ai-Huihui-Qwen3-6-35B-A3B-abliterated-MTP-GGUF-Hugging-Face--cb662e19a1a2b858.md)
