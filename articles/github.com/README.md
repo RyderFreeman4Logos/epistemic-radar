@@ -329,6 +329,7 @@
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)
 - [Release TandemApp 0.16.3 · TandemLLM/TandemApp](Release-TandemApp-0-16-3-TandemLLM-TandemApp--e5da967c9996c9a6.md)
+- [Release TandemApp 0.16.6 · TandemLLM/TandemApp](Release-TandemApp-0-16-6-TandemLLM-TandemApp--69dea8c1342b0fd5.md)
 - [Release TandemApp 0.17.0 · TandemLLM/TandemApp](Release-TandemApp-0-17-0-TandemLLM-TandemApp--482a677104edfaae.md)
 - [Release TandemApp 0.18.0 · TandemLLM/TandemApp](Release-TandemApp-0-18-0-TandemLLM-TandemApp--66aee8f725ae3603.md)
 - [Release TandemApp 0.19.0 · TandemLLM/TandemApp](Release-TandemApp-0-19-0-TandemLLM-TandemApp--c40692a7feb0fdea.md)
