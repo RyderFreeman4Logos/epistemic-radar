@@ -141,6 +141,7 @@
 - [ciprianv/kimi-k3.1-pro-dspark-flare-gb10-tp16 · Hugging Face](ciprianv-kimi-k3-1-pro-dspark-flare-gb10-tp16-Hugging-Face--564d42e52c962170.md)
 - [ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS · Hugging Face](ciruai-Qwen4-35B-A3B-Ciru-MASTERCLASS-Hugging-Face--b7e47c7c3b7a49c8.md)
 - [dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT1.4 · Hugging Face](dealignai-DeepSeek-V4-1-Flash-1214-UNCENSORED-JANGHT1-4-Hugging-Face--b1864bd0a711b01a.md)
+- [dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT3.0 · Hugging Face](dealignai-DeepSeek-V4-1-Flash-1214-UNCENSORED-JANGHT3-0-Hugging-Face--28e6c4a5d684321c.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)
 - [deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face](deepseek-ai-DeepSeek-V4-1-Flash-1214-Hugging-Face--050531955e6e3c09.md)
 - [docs/QA-about-License.md · MiniMaxAI/MiniMax-H3 at main](docs-QA-about-License-md-MiniMaxAI-MiniMax-H3-at-main--b8481637147190e2.md)

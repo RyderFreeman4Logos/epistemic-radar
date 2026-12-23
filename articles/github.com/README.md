@@ -142,6 +142,7 @@
 - [GitHub - openai/evals: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.](GitHub-openai-evals-Evals-is-a-framework-for-evaluating-LLMs-and-LLM-systems-and-an-open-source-registry-of-benchmarks--3140024ab7c63679.md)
 - [GitHub - openai/jillclimb: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.](GitHub-openai-jillclimb-Experimental-JavaScript-engine-written-in-100-safe-Rust-without-external-dependencies-Supports-v--ab8d6194e37a71de.md)
 - [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
+- [GitHub - openai/math](GitHub-openai-math--0c9f63addd2e53de.md)
 - [GitHub - openai/openai-agents-js: A lightweight, powerful framework for multi-agent workflows and voice agents](GitHub-openai-openai-agents-js-A-lightweight-powerful-framework-for-multi-agent-workflows-and-voice-agents--66f58f93b5332a65.md)
 - [GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows](GitHub-openai-openai-agents-python-A-lightweight-powerful-framework-for-multi-agent-workflows--82fcf33f253d184e.md)
 - [GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision](GitHub-openai-whisper-Robust-Speech-Recognition-via-Large-Scale-Weak-Supervision--24d2ebb24ff35b75.md)

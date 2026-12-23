@@ -34,6 +34,7 @@
 - [Heading Toward Morality — LessWrong](Heading-Toward-Morality-LessWrong--ddc2d3260340dca7.md)
 - [Hot Air Doesn't Disagree — LessWrong](Hot-Air-Doesn-t-Disagree-LessWrong--2d3e2c13a1bc3162.md)
 - [How To Get A Friend To Leave An Abusive Relationship — LessWrong](How-To-Get-A-Friend-To-Leave-An-Abusive-Relationship-LessWrong--32ae031d877c868b.md)
+- [Humans Who Are Not Concentrating Are Not General Intelligences — LessWrong](Humans-Who-Are-Not-Concentrating-Are-Not-General-Intelligences-LessWrong--94eca95ad9d176f0.md)
 - [Humans in Funny Suits — LessWrong](Humans-in-Funny-Suits-LessWrong--b6287b190cbf125a.md)
 - [I Did This Without Your Knowledge — LessWrong](I-Did-This-Without-Your-Knowledge-LessWrong--9a2b1c24f3dc78b8.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
