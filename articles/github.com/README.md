@@ -1,6 +1,7 @@
 # github.com
 
 - [Add repo-walkthrough by ykgl · Pull Request #1567 · GoogleCloudPlatform/devrel-demos](Add-repo-walkthrough-by-ykgl-Pull-Request-1567-GoogleCloudPlatform-devrel-demos--3e06e16fa84788df.md)
+- [BIP 363: SHRINCS: a hash-based semi-stateful signature scheme by conduition · Pull Request #2407 · bitcoin/bips](BIP-363-SHRINCS-a-hash-based-semi-stateful-signature-scheme-by-conduition-Pull-Request-2407-bitcoin-bips--1a864cc80c27714d.md)
 - [BOP/en/202411/BOPOverview/README.md at master · BA2Ops/BOP](BOP-en-202411-BOPOverview-README-md-at-master-BA2Ops-BOP--00528c4154872ff1.md)
 - [BOP/en/README.md at master · BA2Ops/BOP](BOP-en-README-md-at-master-BA2Ops-BOP--93d5606703caa5ce.md)
 - [Build software better, together](Build-software-better-together--80be362d3b14b5e8.md)
