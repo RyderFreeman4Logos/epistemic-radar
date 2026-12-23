@@ -249,6 +249,7 @@
 - [epistemic-radar/references/wait-but-why-ai-revolution/ai-revolution-zh.md at main · RyderFreeman4Logos/epistemic-radar](epistemic-radar-references-wait-but-why-ai-revolution-ai-revolution-zh-md-at-main-RyderFreeman4Logos-epistemic-radar--0749c73d928d97f7.md)
 - [feat(nemochonk): prepare Tandem EXL3 H2 over native MXFP4 for Metal, CUDA and Vulkan by 0xBakeer · Pull Request #10889 · ashhart/TensorFold](feat-nemochonk-prepare-Tandem-EXL3-H2-over-native-MXFP4-for-Metal-CUDA-and-Vulkan-by-0xBakeer-Pull-Request-10889-ashhart--13c1295154da177c.md)
 - [formal-math/lattices at main · anthropics/formal-math](formal-math-lattices-at-main-anthropics-formal-math--dba330194981365c.md)
+- [llm-demos/demos/decision-models-arena at main · 0xBakeer/llm-demos](llm-demos-demos-decision-models-arena-at-main-0xBakeer-llm-demos--d2d82c9eb7ba82b2.md)
 - [llm-demos/demos/skyward-marches-mistral-nano at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-mistral-nano-at-main-0xBakeer-llm-demos--b096b9c19139929c.md)
 - [llm-demos/demos/skyward-marches-muse-glimmer at main · 0xBakeer/llm-demos](llm-demos-demos-skyward-marches-muse-glimmer-at-main-0xBakeer-llm-demos--31a3f8a0bcd7cb6c.md)
 - [math/history.md at main · openai/math](math-history-md-at-main-openai-math--8fdb962b6a49acb6.md)
