@@ -194,6 +194,7 @@
 - [More On An Internal OpenAI Model Hacking Into HuggingFace](More-On-An-Internal-OpenAI-Model-Hacking-Into-HuggingFace--56997039e8a10406.md)
 - [New Math from OpenAI](New-Math-from-OpenAI--ca9342ea5c30a0ad.md)
 - [Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy](Nvidia-CEO-Jensen-Huang-Had-an-Affair-With-a-Chinese-Spy--dfcc3fbedaf6986b.md)
+- [Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy](Nvidia-CEO-Jensen-Huang-Had-an-Affair-With-a-Chinese-Spy--02e83d0e438fb1f1.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--513fe9d1df010141.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--d125b680f5d6deae.md)
 - [On Dario’s Second Pacing the Frontier Essay](On-Dario-s-Second-Pacing-the-Frontier-Essay--038b8c67c65972ac.md)

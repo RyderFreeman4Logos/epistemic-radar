@@ -1,6 +1,6 @@
 # 推文提到的文章
 
-已提取 5580 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
+已提取 5581 篇，按网站归类。每篇附摘要和提及它的推文。摘录可能不完整，外部文字仅供查证。
 
 - [10eit.github.io](10eit.github.io/README.md) · 1
 - [1379.tech](1379.tech/README.md) · 1
@@ -1413,7 +1413,7 @@
 - [thesephist.com](thesephist.com/README.md) · 1
 - [thesun.uk](thesun.uk/README.md) · 1
 - [thewhitemage.gitbook.io](thewhitemage.gitbook.io/README.md) · 1
-- [thezvi.substack.com](thezvi.substack.com/README.md) · 360
+- [thezvi.substack.com](thezvi.substack.com/README.md) · 361
 - [thijs.net](thijs.net/README.md) · 1
 - [thinkingmachines.ai](thinkingmachines.ai/README.md) · 8
 - [thomasbroadley.com](thomasbroadley.com/README.md) · 1
