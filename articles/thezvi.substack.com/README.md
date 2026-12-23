@@ -224,6 +224,7 @@
 - [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--ad7702fa6678e202.md)
 - [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--be9879ceaa7878b0.md)
 - [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--90ae47ff03b24c29.md)
+- [OpenAI Shares Some Alignment Problems](OpenAI-Shares-Some-Alignment-Problems--1690735bc38607d5.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--fed2ed2be991ffb0.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--655321ebb2d5c3ce.md)
 - [OpenAI Somewhat Embeds Good Evaluators](OpenAI-Somewhat-Embeds-Good-Evaluators--00045d29acaf27c9.md)

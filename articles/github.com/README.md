@@ -157,6 +157,7 @@
 - [GitHub - kaptonia/eravon: The escrow trade venue](GitHub-kaptonia-eravon-The-escrow-trade-venue--5f7439176bbf82a3.md)
 - [GitHub - kaptonia/galeed: The contract and arbitration protocol](GitHub-kaptonia-galeed-The-contract-and-arbitration-protocol--8d5f68d8d0815953.md)
 - [GitHub - kaptonia/zikaron: The general evidence protocol](GitHub-kaptonia-zikaron-The-general-evidence-protocol--1d2d6d884e1d19a3.md)
+- [GitHub - kevintngo/starglade-astra: Starglade · A 5v5 browser battle arena with ten Pilots, three lanes and bot matches on desktop and mobile.](GitHub-kevintngo-starglade-astra-Starglade-A-5v5-browser-battle-arena-with-ten-Pilots-three-lanes-and-bot-matches-on-des--24ad49f6faa4a811.md)
 - [GitHub - kindlingai/realmark: Reasoning Independent Pseudo Agentic Load benchmark](GitHub-kindlingai-realmark-Reasoning-Independent-Pseudo-Agentic-Load-benchmark--0d66b26c696ccce1.md)
 - [GitHub - kindlingai/realmark: Reasoning Independent Pseudo Agentic Load benchmark](GitHub-kindlingai-realmark-Reasoning-Independent-Pseudo-Agentic-Load-benchmark--e8b7ab2f9962d44d.md)
 - [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
