@@ -140,6 +140,7 @@
 - [GitHub - davidgonmar/depth-memory: Code for the paper Depth Memory](GitHub-davidgonmar-depth-memory-Code-for-the-paper-Depth-Memory--1034eb625b33b3e5.md)
 - [GitHub - davidkinnes/NemoChonk-Nano-95B-DGX-Spark: Run Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview, MXFP4 + MTP3, 512K-1M context) on a single NVID](GitHub-davidkinnes-NemoChonk-Nano-95B-DGX-Spark-Run-Mistral-5-Nano-NemoChonk-Nano-95B-A7B-Preview-MXFP4-MTP3-512K-1M-con--a3ff07c8d9245ef0.md)
 - [GitHub - davidkinnes/TensorFold: LLM Inference Engine for Metal, CUDA and Vulkan.](GitHub-davidkinnes-TensorFold-LLM-Inference-Engine-for-Metal-CUDA-and-Vulkan--733c3dd2be829dca.md)
+- [GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dicta](GitHub-debpalash-VoiceStudio-VoiceStudio-is-the-open-source-fully-local-ElevenLabs-alternative-voice-cloning-voice-desig--d675331075412048.md)
 - [GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models](GitHub-deepseek-ai-DeepInfer-DeepInfer-High-performance-large-scale-inference-framework-for-DeepSeek-models--be38b11f937cd76c.md)
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
 - [GitHub - diegobruegger-prog/cablepeek: Mac app that shows the USB-C link speed next to the port when you plug in](GitHub-diegobruegger-prog-cablepeek-Mac-app-that-shows-the-USB-C-link-speed-next-to-the-port-when-you-plug-in--cd1b66ba7158fbaa.md)
