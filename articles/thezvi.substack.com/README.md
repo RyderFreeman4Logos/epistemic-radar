@@ -40,6 +40,7 @@
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--c8d772a9e95f74e0.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--960c362ab0fc1824.md)
 - [AI #199: Lighting a Fire](AI-199-Lighting-a-Fire--6300e2df5f9cd9ed.md)
+- [AI #81: Alpha Proteo](AI-81-Alpha-Proteo--6bad9190e21abd55.md)
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--2daac62123d15dc9.md)
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--35501e6bc4609961.md)
 - [AI Makes Breakthroughs in Cryptography](AI-Makes-Breakthroughs-in-Cryptography--420cc0abedc31fc0.md)

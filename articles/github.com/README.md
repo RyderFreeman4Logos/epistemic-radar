@@ -24,6 +24,7 @@
 - [GitHub - ATLBitLab/ai-freedom-benchmark: AI Freedom Benchmark: detect, disclose, and mitigate political bias in AI models (monorepo)](GitHub-ATLBitLab-ai-freedom-benchmark-AI-Freedom-Benchmark-detect-disclose-and-mitigate-political-bias-in-AI-models-mono--5203e997f935bec4.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--66c1d7caae5aa9b9.md)
 - [GitHub - Aldrise/aldrise-qwen4-spark](GitHub-Aldrise-aldrise-qwen4-spark--da1c34b6ab7e8908.md)
+- [GitHub - Amon0x/noita-eyes](GitHub-Amon0x-noita-eyes--5b67ea0b8d3c2b19.md)
 - [GitHub - Anemll/anemll-forge](GitHub-Anemll-anemll-forge--9303a504974c046a.md)
 - [GitHub - BXZZcj/Pixel-is-All-You-Need: Code accompanying Pixel is All You Need: pixel-space generative reasoning and generator benchmarks.](GitHub-BXZZcj-Pixel-is-All-You-Need-Code-accompanying-Pixel-is-All-You-Need-pixel-space-generative-reasoning-and-generat--14f7c227477b6d4f.md)
 - [GitHub - Blackfrost-AI/Ablagent: Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/refusal-direction](GitHub-Blackfrost-AI-Ablagent-Evidence-first-architecture-aware-DWM-research-runtime-and-DWMIP-protocol-extending-ablite--5d66d83efce80ec1.md)
