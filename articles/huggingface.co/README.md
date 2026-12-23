@@ -161,6 +161,7 @@
 - [inclusionAI/Qwen3.8-27B-UBTree · Hugging Face](inclusionAI-Qwen3-8-27B-UBTree-Hugging-Face--a974c5065de1625b.md)
 - [incoai/GLM-5.3-Flash-DFlash2 · Hugging Face](incoai-GLM-5-3-Flash-DFlash2-Hugging-Face--4d3d12ef1fecb5a0.md)
 - [incoai/Inkling-2-Mini-DFlash2 · Hugging Face](incoai-Inkling-2-Mini-DFlash2-Hugging-Face--b7027bab72bf416c.md)
+- [incoai/MiniMax-M3.1-Flash-DFlash2 · Hugging Face](incoai-MiniMax-M3-1-Flash-DFlash2-Hugging-Face--7cd7ae161c275287.md)
 - [jakeatx/Qwen4-35B-A3B-ATX-12GB-3.5bpw-GGUF · Hugging Face](jakeatx-Qwen4-35B-A3B-ATX-12GB-3-5bpw-GGUF-Hugging-Face--33d539cf7d0d9614.md)
 - [jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF · Hugging Face](jakeatx-Qwen4-35B-A3B-ATX-24GB-4-6bpw-GGUF-Hugging-Face--ac4989424a15a130.md)
 - [jongstra/Muse-Glimmer-1.5-30B-Uncensored-QAD-Q4-MLX · Hugging Face](jongstra-Muse-Glimmer-1-5-30B-Uncensored-QAD-Q4-MLX-Hugging-Face--0ebfa4e08a066889.md)

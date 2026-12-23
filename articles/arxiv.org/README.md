@@ -183,6 +183,7 @@
 - [Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training](Self-Jailbreaking-Language-Models-Can-Reason-Themselves-Out-of-Safety-Alignment-After-Benign-Reasoning-Training--06dece32c3955934.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
 - [Simplified State Space Layers for Sequence Modeling](Simplified-State-Space-Layers-for-Sequence-Modeling--5eb8f64c9014d225.md)
+- [Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models](Skill-it-A-Data-Driven-Skills-Framework-for-Understanding-and-Training-Language-Models--c70c838497826344.md)
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](Sleeper-Agents-Training-Deceptive-LLMs-that-Persist-Through-Safety-Training--e5c0904211c7d0cc.md)
 - [Sparks of Artificial General Intelligence: Early experiments with GPT-4](Sparks-of-Artificial-General-Intelligence-Early-experiments-with-GPT-4--dbd806dd684791bc.md)
 - [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](SpecInfer-Accelerating-Generative-Large-Language-Model-Serving-with-Tree-based-Speculative-Inference-and-Verification--231ec73056258bca.md)
