@@ -5,6 +5,7 @@
 - [Ask Us Anything 2026](Ask-Us-Anything-2026--55ae229c6ff1770b.md)
 - [Battling a dictatorship, building a democracy](Battling-a-dictatorship-building-a-democracy--538fff1093c3516d.md)
 - [Beijing targeted friends of US-based reporter amid campaign against Radio Free Asia, documents reveal - ICIJ](Beijing-targeted-friends-of-US-based-reporter-amid-campaign-against-Radio-Free-Asia-documents-reveal-ICIJ--6e66e2f6c26fa6ba.md)
+- [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety](Chain-of-Thought-Monitorability-A-New-and-Fragile-Opportunity-for-AI-Safety--b0473310578cd12e.md)
 - [China’s Robotics Champion Is Going Public. Its PLA Ties and Western Dependence Aren’t.](China-s-Robotics-Champion-Is-Going-Public-Its-PLA-Ties-and-Western-Dependence-Aren-t--eacc2963eba086ea.md)
 - [Clues show Huang Ping was Chinese diplomat directing New York official](Clues-show-Huang-Ping-was-Chinese-diplomat-directing-New-York-official--61ab3dff40ead6ee.md)
 - [DeepMind Institute](DeepMind-Institute--0053f8ec73f854c3.md)
