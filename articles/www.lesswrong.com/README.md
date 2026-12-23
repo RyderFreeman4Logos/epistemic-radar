@@ -35,6 +35,7 @@
 - [Hot Air Doesn't Disagree — LessWrong](Hot-Air-Doesn-t-Disagree-LessWrong--2d3e2c13a1bc3162.md)
 - [How To Get A Friend To Leave An Abusive Relationship — LessWrong](How-To-Get-A-Friend-To-Leave-An-Abusive-Relationship-LessWrong--32ae031d877c868b.md)
 - [Humans in Funny Suits — LessWrong](Humans-in-Funny-Suits-LessWrong--b6287b190cbf125a.md)
+- [I Did This Without Your Knowledge — LessWrong](I-Did-This-Without-Your-Knowledge-LessWrong--9a2b1c24f3dc78b8.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)

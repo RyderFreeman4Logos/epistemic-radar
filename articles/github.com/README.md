@@ -139,6 +139,7 @@
 - [GitHub - oil-oil/xhs-check: 小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit](GitHub-oil-oil-xhs-check-小红书过审与防限流检查-Agent-Skill-专为-AI-博主打造的视频-字幕与封面--ee0f4ac156ea341f.md)
 - [GitHub - om-ai-lab/VLX-Decide: A robust decision model for multimodal agents with MoR](GitHub-om-ai-lab-VLX-Decide-A-robust-decision-model-for-multimodal-agents-with-MoR--da9db3b820f4eed3.md)
 - [GitHub - openai/codex: Coding agent that runs in your terminal](GitHub-openai-codex-Coding-agent-that-runs-in-your-terminal--8c3dc2a0187cafcc.md)
+- [GitHub - openai/evals: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.](GitHub-openai-evals-Evals-is-a-framework-for-evaluating-LLMs-and-LLM-systems-and-an-open-source-registry-of-benchmarks--3140024ab7c63679.md)
 - [GitHub - openai/jillclimb: Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.](GitHub-openai-jillclimb-Experimental-JavaScript-engine-written-in-100-safe-Rust-without-external-dependencies-Supports-v--ab8d6194e37a71de.md)
 - [GitHub - openai/math](GitHub-openai-math--a209d5dc0c353563.md)
 - [GitHub - openai/openai-agents-js: A lightweight, powerful framework for multi-agent workflows and voice agents](GitHub-openai-openai-agents-js-A-lightweight-powerful-framework-for-multi-agent-workflows-and-voice-agents--66f58f93b5332a65.md)
