@@ -232,6 +232,7 @@
 - [sriharsha150/roman-carina-wfi04-verified · Datasets at Hugging Face](sriharsha150-roman-carina-wfi04-verified-Datasets-at-Hugging-Face--77599de15c3c944c.md)
 - [strata-engine/Hy4-Flash-Strata · Hugging Face](strata-engine-Hy4-Flash-Strata-Hugging-Face--7401ef1865774c4e.md)
 - [tencent/Hy-MT3-30B-A3B-GGUF · Hugging Face](tencent-Hy-MT3-30B-A3B-GGUF-Hugging-Face--cdd5efafd7ad7506.md)
+- [tencent/Hy4 · Hugging Face](tencent-Hy4-Hugging-Face--f2fa4f4d666a1f43.md)
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)

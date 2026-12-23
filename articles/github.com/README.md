@@ -126,6 +126,7 @@
 - [GitHub - kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver: Independent PHOTON reconstruction and .photon tools.](GitHub-kiyo2010-Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver-Independent-PHOTON-reconstruction-and-photon-tools--d11018510657d9e2.md)
 - [GitHub - knapcio/ds41-fast: Lossless 4x NVIDIA DGX Spark TP4 inference engine for DeepSeek-V4.1-Flash-1214](GitHub-knapcio-ds41-fast-Lossless-4x-NVIDIA-DGX-Spark-TP4-inference-engine-for-DeepSeek-V4-1-Flash-1214--c1b675cad21c0c55.md)
 - [GitHub - langchain-ai/design-agent: Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built o](GitHub-langchain-ai-design-agent-Open-source-design-agent-on-brand-stills-decks-diagrams-charts-and-motion-graphics-from--a992c96088a05028.md)
+- [GitHub - liliMozi/pathfinder: Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, 64 one-screen field](GitHub-liliMozi-pathfinder-Routes-everyday-questions-into-how-a-practitioner-in-that-field-actually-thinks-10-Dewey-clas--805c9f8e2c8f0414.md)
 - [GitHub - limin112/min-skill](GitHub-limin112-min-skill--94e01fcc6f2c36b7.md)
 - [GitHub - livekit/agents: A framework for building realtime voice AI agents 🤖🎙️📹](GitHub-livekit-agents-A-framework-for-building-realtime-voice-AI-agents--f45867b00b731122.md)
 - [GitHub - lonely-dance-lab/ai-video-guide: AI 视频不完全指南：系列文章配套的开源 skill 合集](GitHub-lonely-dance-lab-ai-video-guide-AI-视频不完全指南-系列文章配套的开源-skill-合集--9e94619dce24d468.md)
