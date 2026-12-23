@@ -149,6 +149,7 @@
 - [google/magenta-realtime-3 · Hugging Face](google-magenta-realtime-3-Hugging-Face--4a6a1d649104971a.md)
 - [google/mseb_svq · Datasets at Hugging Face](google-mseb-svq-Datasets-at-Hugging-Face--3b6ba930cadf0950.md)
 - [hexgrad/Kokoro-82M · Hugging Face](hexgrad-Kokoro-82M-Hugging-Face--464e108a8a04d874.md)
+- [higurashi-ai/Haru-4B · Hugging Face](higurashi-ai-Haru-4B-Hugging-Face--5419a8b213cd4f4a.md)
 - [huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF · Hugging Face](huihui-ai-Huihui-Qwen3-6-35B-A3B-abliterated-MTP-GGUF-Hugging-Face--cb662e19a1a2b858.md)
 - [huihui-ai/Huihui-Qwen3.8-27B-abliterated · Hugging Face](huihui-ai-Huihui-Qwen3-8-27B-abliterated-Hugging-Face--5bf5e38e1fac7978.md)
 - [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF · Hugging Face](huihui-ai-Huihui-Qwen3-8-Flash-Next-abliterated-GGUF-Hugging-Face--da38a9a11a57ede2.md)
