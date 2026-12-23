@@ -258,6 +258,7 @@
 - [vcruz305/Inkling-2-Mini-SAGE-REXL3-4.23bpw · Hugging Face](vcruz305-Inkling-2-Mini-SAGE-REXL3-4-23bpw-Hugging-Face--6a16668c9030da4a.md)
 - [vcruz305/Ling-3.2-Air-SAGE-REXL3-5.01bpw · Hugging Face](vcruz305-Ling-3-2-Air-SAGE-REXL3-5-01bpw-Hugging-Face--31c0a31bae3b296b.md)
 - [vcruz305/Ling-3.2-Flash-SAGE-REXL3-1.57bpw · Hugging Face](vcruz305-Ling-3-2-Flash-SAGE-REXL3-1-57bpw-Hugging-Face--e70ab138275d256f.md)
+- [vcruz305/LingSante-3.1-Air-VL-REXL3-SAGE-5.12bpw · Hugging Face](vcruz305-LingSante-3-1-Air-VL-REXL3-SAGE-5-12bpw-Hugging-Face--c80ab372dd20c935.md)
 - [vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw · Hugging Face](vcruz305-LingSante-3-1-Flash-REXL3-SAGE-1-51bpw-Hugging-Face--5aaa1da293c54d4e.md)
 - [xai-org (xAI)](xai-org-xAI--7be92a3e8e65b174.md)
 - [zai-org/GLM-5.3-Flash · Hugging Face](zai-org-GLM-5-3-Flash-Hugging-Face--5302786105ea2e93.md)
