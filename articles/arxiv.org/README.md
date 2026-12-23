@@ -87,6 +87,7 @@
 - [Hyper-Connections](Hyper-Connections--0a95634f93c6de0e.md)
 - [ISO: An RLVR-Native Optimization Stack](ISO-An-RLVR-Native-Optimization-Stack--592edaeef676e3a7.md)
 - [Image Generators are Generalist Vision Learners](Image-Generators-are-Generalist-Vision-Learners--bbbc02fff18505e0.md)
+- [Incompressible Knowledge Probes: Estimating Black-Box](Incompressible-Knowledge-Probes-Estimating-Black-Box--9638a1185aedc1a9.md)
 - [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](IndexCache-Accelerating-Sparse-Attention-via-Cross-Layer-Index-Reuse--83ebd2c533647e5d.md)
 - [Intelligence as a Resource](Intelligence-as-a-Resource--63eb1708354fb216.md)
 - [It's All Connected: A Journey Through Test-Time Memorization, Attentional Bias, Retention, and Online Optimization](It-s-All-Connected-A-Journey-Through-Test-Time-Memorization-Attentional-Bias-Retention-and-Online-Optimization--1b17ddee7a6b9255.md)

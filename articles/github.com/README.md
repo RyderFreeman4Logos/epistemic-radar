@@ -88,6 +88,7 @@
 - [GitHub - deepseek-ai/chat-demo: Chat Demo](GitHub-deepseek-ai-chat-demo-Chat-Demo--4f5074fabe74c921.md)
 - [GitHub - egbertbouman/youtube-comment-downloader: Simple script for downloading Youtube comments without using the Youtube API](GitHub-egbertbouman-youtube-comment-downloader-Simple-script-for-downloading-Youtube-comments-without-using-the-Youtube--ac7668dd75e7fd3f.md)
 - [GitHub - esyudkowsky/everything-that-hurt-you: "Everything That Hurt You", a kinetic novel](GitHub-esyudkowsky-everything-that-hurt-you-Everything-That-Hurt-You-a-kinetic-novel--637e501b5dd72bd1.md)
+- [GitHub - evidentlyai/evidently: Evidently is an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or d](GitHub-evidentlyai-evidently-Evidently-is-an-open-source-ML-and-LLM-observability-framework-Evaluate-test-and-monitor-an--2745cfeaabc5fefe.md)
 - [GitHub - evilcos/vscode_tasks_command_execute_poc: Arbitrary command execution on Open Folder via .vscode/tasks.json](GitHub-evilcos-vscode-tasks-command-execute-poc-Arbitrary-command-execution-on-Open-Folder-via-vscode-tasks-json--69cc3dfd6215e36b.md)
 - [GitHub - forcequitOS/worse_query: A sandbox escape for iOS 26 and 27, again](GitHub-forcequitOS-worse-query-A-sandbox-escape-for-iOS-26-and-27-again--d3d24fc443dd2c61.md)
 - [GitHub - gitroomhq/postiz-app: 📨 The ultimate agentic social media scheduling tool 🤖](GitHub-gitroomhq-postiz-app-The-ultimate-agentic-social-media-scheduling-tool--63daa2753f23acef.md)
