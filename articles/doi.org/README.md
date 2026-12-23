@@ -8,5 +8,6 @@
 - [Open Problems in Mechanistic Interpretability](Open-Problems-in-Mechanistic-Interpretability--e8bb7802ddcfef92.md)
 - [Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](Projecting-Assumptions-The-Duality-Between-Sparse-Autoencoders-and-Concept-Geometry--421b4757c4763b01.md)
 - [StairCut: sizing speculative draft trees on a measured…](StairCut-sizing-speculative-draft-trees-on-a-measured--89e36cda48481503.md)
+- [Structuring Sparsity: Block-Sparse Featurizers Capture Visual Concept Manifolds](Structuring-Sparsity-Block-Sparse-Featurizers-Capture-Visual-Concept-Manifolds--6e2bb760b6f22fba.md)
 - [Three additional transiting planet candidates in the TOI-2215,…](Three-additional-transiting-planet-candidates-in-the-TOI-2215--d7904f3d03da50c5.md)
 - [US foreign policy after Trump](US-foreign-policy-after-Trump--4ddcaeb948d5a4b8.md)

@@ -68,6 +68,7 @@
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--5915e4b981664ced.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--4e6d7943ddc13d6a.md)
 - [AI Research Into Cryptography Is Paused](AI-Research-Into-Cryptography-Is-Paused--44e5dabc2b81245c.md)
+- [AI: Practical Advice for the Worried](AI-Practical-Advice-for-the-Worried--2f810ae1d9da8293.md)
 - [AIs Will Increasingly Fake Alignment](AIs-Will-Increasingly-Fake-Alignment--6045ed52f367f18a.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--5bfdf40443c7027f.md)
 - [Alignment: Fake It Until You Make It](Alignment-Fake-It-Until-You-Make-It--9308507fe5651fc0.md)
