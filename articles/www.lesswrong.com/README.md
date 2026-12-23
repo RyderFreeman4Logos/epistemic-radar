@@ -16,6 +16,7 @@
 - [Against SURA — LessWrong](Against-SURA-LessWrong--8e0e9a619d56eae7.md)
 - [Against evolution as an analogy for how humans will create AGI — LessWrong](Against-evolution-as-an-analogy-for-how-humans-will-create-AGI-LessWrong--b6bdfa8c49166ea2.md)
 - [Aiming at the Target — LessWrong](Aiming-at-the-Target-LessWrong--31b7dbb409871e28.md)
+- [Amputation of Destiny — LessWrong](Amputation-of-Destiny-LessWrong--085204f4a0b1bbdc.md)
 - [An Alien God — LessWrong](An-Alien-God-LessWrong--78e23d92ec9c3e96.md)
 - [Anthropomorphic Optimism — LessWrong](Anthropomorphic-Optimism-LessWrong--200d5720ba49bd3c.md)
 - [Assessing Kurzweil predictions about 2019: the results — LessWrong](Assessing-Kurzweil-predictions-about-2019-the-results-LessWrong--ec233cebc1dc906f.md)

@@ -110,6 +110,7 @@
 - [Being Against Handoverism](Being-Against-Handoverism--91d5aa05468a785c.md)
 - [Being Against Handoverism](Being-Against-Handoverism--3243f746f38e961f.md)
 - [Being Against Handoverism](Being-Against-Handoverism--60547f5f3c7539d8.md)
+- [Being Against Handoverism](Being-Against-Handoverism--acb77dfcc5037cdd.md)
 - [Being Against Handoverism](Being-Against-Handoverism--014b21c5b90843e0.md)
 - [Better Call Sol The Workhorse](Better-Call-Sol-The-Workhorse--b038280869072046.md)
 - [Book Review: If Anyone Builds It, Everyone Dies](Book-Review-If-Anyone-Builds-It-Everyone-Dies--3c6027499179d830.md)
