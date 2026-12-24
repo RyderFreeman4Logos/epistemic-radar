@@ -131630,7 +131630,7 @@
 
 ## [@RoKhanna · 2026-09-10T15:42:01+00:00](<https://x.com/i/status/2098074525313216742>)
 
-<!-- radar-post {"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"repost","post_id":"2098074525313216742","post_url":"https://x.com/i/status/2098074525313216742","posted_at":"2026-09-10T15:42:01+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"repost","post_id":"2098074525313216742","post_url":"https://x.com/i/status/2098074525313216742","posted_at":"2026-09-10T15:42:01+00:00","reply_context":"inline","reply_post":{"author":{"handle":"RoKhanna","id":"771152516","name":"Ro Khanna"},"kind":"quote","media":[{"duration":261.269,"format":"video/mp4","height":1920,"id":"2097753757610074116","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2097753757610074116/img/IHY7pAXfAZxSFU_t.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2097753757610074116/vid/avc1/1080x1920/XqaZ5l7PeFbKXD-J.mp4","width":1080}],"post_id":"2097754129489596612","post_url":"https://x.com/i/status/2097754129489596612","posted_at":"2026-09-09T18:28:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2097476203863224394"},"reply_to":"https://x.com/i/status/2097754129489596612","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > The truth is for too long, too many of us did not give enough weight to the warnings of AI safety activists, thinking the extreme scenarios were science fiction.&#32;
@@ -131641,7 +131641,36 @@
 >
 > I have always believed in transparency when I get a call wrong. I hope more lawmakers  tackle this issue with the seriousness it deserves.
 
+**Reply to** · <https://x.com/i/status/2097754129489596612>
+
 **Reposted by** @lukeprog · repost time unknown
+
+### [@RoKhanna · 2026-09-09T18:28:53+00:00](<https://x.com/i/status/2097754129489596612>) · Reply context for [@RoKhanna](<https://x.com/i/status/2098074525313216742>)
+
+<!-- radar-text reply_post.text -->
+> Anthropic's alignment lead says there’s a 10% chance of AI causing human extinction. The problem is not just misuse, but lack of control. Bluntly, our government has been asleep and is out of touch. Here are 5 things we must do:&#32;
+>
+> ✅ Establish a federal agency like we have for nuclear power and airplanes
+> &#32;
+> ✅ Require pre-certification for containment, including kill switches and human permission for rewriting
+>
+> ✅ Liability for agentic AI on the open network &amp; mandatory insurance
+>
+> ✅ Criminal penalties for the release of models without certification&#32;
+>
+> ✅ Oversight hearings with researchers like Jacob to understand dangers, and whistleblower protections for all AI engineers/researchers
+>
+> We also urgently need to reach an agreement with China on standards for safety, containment, and liability so we do not have a race that is devastating for humanity.
+>
+> It is time now to put humanity's safety before the profits of tech lords.
+
+**Quote** · <https://x.com/i/status/2097476203863224394> · archived separately
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2097753757610074116/img/IHY7pAXfAZxSFU_t.jpg>)](<https://video.twimg.com/amplify_video/2097753757610074116/vid/avc1/1080x1920/XqaZ5l7PeFbKXD-J.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2097753757610074116/vid/avc1/1080x1920/XqaZ5l7PeFbKXD-J.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2097753757610074116/img/IHY7pAXfAZxSFU_t.jpg>)
 
 ## [@Thom_Wolf · 2026-09-10T16:05:39+00:00](<https://x.com/i/status/2098080470235762702>)
 
@@ -358164,6 +358193,15 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@OwainEvans_UK · 2026-12-21T05:17:59+00:00](<https://x.com/i/status/2134881041710227540>)
+
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","post_id":"2134881041710227540","post_url":"https://x.com/i/status/2134881041710227540","posted_at":"2026-12-21T05:17:59+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+
+<!-- radar-text text -->
+> We'd like AIs that really good at teaching humans difficult concepts and skills (like the science and math research they are doing). But if they get much better at that, would they also be more capable of persuading humans? (Plausible but not certain).
+
+**Reposted by** @OwainEvans_UK · repost time unknown
+
 ## [@poland_stan · 2026-12-21T05:22:41+00:00](<https://x.com/i/status/2134882227351929312>)
 
 <!-- radar-post {"author":{"handle":"poland_stan","id":"1287837607053991936","name":"Freedom is Not Free 新聞硬邦邦"},"kind":"repost","link_card":{"title":"China's information war targets Taiwan's trust in America","url":"https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/"},"links":["https://t.co/L1dax72RCO","https://www.washingtontimes.com/news/2026/dec/20/chinas-information-war-targets-taiwans-trust-america/"],"post_id":"2134882227351929312","post_url":"https://x.com/i/status/2134882227351929312","posted_at":"2026-12-21T05:22:41+00:00","repost_time":null,"reposted_by":[{"handle":"geleilaoshi","id":"1265266433665138690","name":"格雷老師 Teacher Grey"}]} -->
@@ -359010,6 +359048,24 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135014800187170816/img/oVAXjf6iFzFEXCbu.jpg>)](<https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/1280x960/p5_7FpKgQAmnZ5vO.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/1280x960/p5_7FpKgQAmnZ5vO.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135014800187170816/img/oVAXjf6iFzFEXCbu.jpg>)
+
+## [@OwainEvans_UK · 2026-12-21T14:11:33+00:00](<https://x.com/i/status/2135015317873017054>)
+
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","link_card":{"title":"Phantom transfer works via extremely subtle semantic cues — LessWrong","url":"https://www.lesswrong.com/posts/NwfGDbRDLsaWpNazH/phantom-transfer-works-via-extremely-subtle-semantic-cues"},"links":["https://t.co/bHzeeHbXVr","https://www.lesswrong.com/posts/NwfGDbRDLsaWpNazH/phantom-transfer-works-via-extremely-subtle-semantic-cues"],"post_id":"2135015317873017054","post_url":"https://x.com/i/status/2135015317873017054","posted_at":"2026-12-21T14:11:33+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134703574026510726","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+
+<!-- radar-text text -->
+> This research was led by @HCasademunt (Astra Fellow at Truthful AI) who had the idea in the first place and designed the experiments. Check out her related work on phantom transfer with collaborators: https://t.co/bHzeeHbXVr
+
+**Quote** · <https://x.com/i/status/2134703574026510726> · archived separately
+
+**Reposted by** @OwainEvans_UK · repost time unknown
+
+**Phantom transfer works via extremely subtle semantic cues — LessWrong**
+
+<!-- radar-text link_card.description -->
+> TL;DR • * We examine the phantom transfer setting from Draganov et al. (2026), a phenomenon where supervised fine-tuning transmits traits  across mo…
+
+**Links** · <https://t.co/bHzeeHbXVr> · <https://www.lesswrong.com/posts/NwfGDbRDLsaWpNazH/phantom-transfer-works-via-extremely-subtle-semantic-cues>
 
 ## [@tenobrus · 2026-12-21T14:16:26+00:00](<https://x.com/i/status/2135016548750258654>)
 
@@ -362995,7 +363051,7 @@
 
 ## [@BharatKChandar · 2026-12-22T07:48:41+00:00](<https://x.com/i/status/2135281355932021067>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2135276873424756736","modified_at":"1970-01-01T00:00:00.000Z","title":"Notes from a workshop on the economics of recursive self-improvement"},"author":{"handle":"BharatKChandar","id":"919964516913373184","name":"Bharat Chandar"},"kind":"repost","links":["https://t.co/Yze9rFs98f","https://x.com/i/article/2135276873424756736"],"post_id":"2135281355932021067","post_url":"https://x.com/i/status/2135281355932021067","posted_at":"2026-12-22T07:48:41+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-12-22T07:48:41.000Z","id":"2135276873424756736","modified_at":"2026-12-22T07:48:41.000Z","title":"Notes from a workshop on the economics of recursive self-improvement"},"author":{"handle":"BharatKChandar","id":"919964516913373184","name":"Bharat Chandar"},"kind":"repost","links":["https://t.co/Yze9rFs98f","https://x.com/i/article/2135276873424756736"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"]},"post_id":"2135281355932021067","post_url":"https://x.com/i/status/2135281355932021067","posted_at":"2026-12-22T07:48:41+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/Yze9rFs98f
@@ -366439,6 +366495,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HaL47i3acAA4NOr?format=jpg&amp;name=orig>)
 
+## [@DeepDishEnjoyer · 2026-12-23T03:03:12+00:00](<https://x.com/i/status/2135571899493089399>)
+
+<!-- radar-post {"author":{"handle":"DeepDishEnjoyer","id":"1598545553327067137","name":"peepeepoopoo"},"kind":"repost","links":["https://t.co/b5myiwnodL"],"media":[{"duration":21.45,"format":"video/mp4","height":720,"id":"2135571840797945857","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135571840797945857/img/CtRJhyuyulOsjeyf.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135571840797945857/vid/avc1/1280x720/4rxKaacoTBakzXW1.mp4","width":1280}],"post_id":"2135571899493089399","post_url":"https://x.com/i/status/2135571899493089399","posted_at":"2026-12-23T03:03:12+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> my ai2027 prediction is that this is what ai safety discourse on twitter will sound like at some point next year, like it won't be a particularly fringe position either https://t.co/b5myiwnodL
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/b5myiwnodL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135571840797945857/img/CtRJhyuyulOsjeyf.jpg>)](<https://video.twimg.com/amplify_video/2135571840797945857/vid/avc1/1280x720/4rxKaacoTBakzXW1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135571840797945857/vid/avc1/1280x720/4rxKaacoTBakzXW1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135571840797945857/img/CtRJhyuyulOsjeyf.jpg>)
+
 ## [@AndrewCurran_ · 2026-12-23T03:09:42+00:00](<https://x.com/i/status/2135573535624249660>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","media":[{"height":544,"id":"2135573532025491456","type":"photo","url":"https://pbs.twimg.com/media/HaMU0AgbEAAmhWp.jpg","width":1080}],"post_id":"2135573535624249660","post_url":"https://x.com/i/status/2135573535624249660","posted_at":"2026-12-23T03:09:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135518032663638274","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -368492,14 +368565,14 @@
 
 ## [@SebPrasanna · 2026-12-23T18:38:09+00:00](<https://x.com/i/status/2135807185724821648>)
 
-<!-- radar-post {"author":{"handle":"SebPrasanna","id":"1933615096506306560","name":"Sebastian Prasanna"},"kind":"repost","links":["https://t.co/AO07MlxmsM"],"media":[{"height":880,"id":"2135805282823651328","type":"photo","url":"https://pbs.twimg.com/media/HaPnlrgbQAAbPGk.jpg","width":1236}],"post_id":"2135807185724821648","post_url":"https://x.com/i/status/2135807185724821648","posted_at":"2026-12-23T18:38:09+00:00","repost_time":null,"reposted_by":[{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"}]} -->
+<!-- radar-post {"author":{"handle":"SebPrasanna","id":"1933615096506306560","name":"Sebastian Prasanna"},"kind":"repost","links":["https://t.co/AO07MlxmsM"],"media":[{"height":880,"id":"2135805282823651328","type":"photo","url":"https://pbs.twimg.com/media/HaPnlrgbQAAbPGk.jpg","width":1236}],"post_id":"2135807185724821648","post_url":"https://x.com/i/status/2135807185724821648","posted_at":"2026-12-23T18:38:09+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"}]} -->
 
 <!-- radar-text text -->
 > New paper: Chain-of-Thought Controllability Evaluations are Underelicited.
 >
 > CoT monitoring relies on models being unable to control their CoT to evade monitors. We find that many current evaluations of this capability, CoT controllability, substantially underestimate it. https://t.co/AO07MlxmsM
 
-**Reposted by** @bshlgrs · repost time unknown
+**Reposted by** @OwainEvans_UK, @bshlgrs · repost time unknown
 
 **Links** · <https://t.co/AO07MlxmsM>
 
@@ -369323,6 +369396,15 @@
 
 **Links** · <https://t.co/8kUyWYBTPP> · <https://www.goodfire.com/research/neuron-based-attention-might-just-work>
 
+## [@NateSilver538 · 2026-12-23T22:30:56+00:00](<https://x.com/i/status/2135865768961282053>)
+
+<!-- radar-post {"author":{"handle":"NateSilver538","id":"16017475","name":"Nate Silver"},"kind":"repost","post_id":"2135865768961282053","post_url":"https://x.com/i/status/2135865768961282053","posted_at":"2026-12-23T22:30:56+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> If the U.S. had virtually any president apart from Trump, the range of federal government responses on AI right now would run from aggressively brokering a slowdown truce between the major labs to issuing executive orders mandating a slowdown to threatening nationalization.
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
 ## [@joellepineau · 2026-12-23T22:38:14+00:00](<https://x.com/i/status/2135867605319868527>)
 
 <!-- radar-post {"author":{"handle":"joellepineau","id":"1098965645079834625","name":"Joelle Pineau"},"kind":"repost","post_id":"2135867605319868527","post_url":"https://x.com/i/status/2135867605319868527","posted_at":"2026-12-23T22:38:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135841878721589325","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -369548,6 +369630,23 @@
 > 第十三章
 > 国家为什么会失败——退出极度受限的巨型治理系统
 
+## [@YafahEdelman · 2026-12-24T01:18:03+00:00](<https://x.com/i/status/2135907823414628860>)
+
+<!-- radar-post {"author":{"handle":"YafahEdelman","id":"2382958098","name":"Yafah Edelman"},"kind":"repost","links":["https://t.co/ZnWTI20Etn"],"media":[{"height":2036,"id":"2135907652756799488","type":"photo","url":"https://pbs.twimg.com/media/HaREsZObgAAuHwD.jpg","width":3840}],"post_id":"2135907823414628860","post_url":"https://x.com/i/status/2135907823414628860","posted_at":"2026-12-24T01:18:03+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> .@EpochAIResearch has published 17 times in the last ten days, covering model capabilities, cyber impacts, RSI modeling, new GPUs, data centers, benchmark reviews, and much much more. This is only possible because of the passion, care, and collaboration of people across the org! https://t.co/ZnWTI20Etn
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/ZnWTI20Etn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaREsZObgAAuHwD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaREsZObgAAuHwD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaREsZObgAAuHwD?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-12-24T01:55:37+00:00](<https://x.com/i/status/2135917278004646000>)
 
 <!-- radar-post {"article":{"created_at":"2026-12-24T01:55:37.000Z","id":"2135514957919735808","modified_at":"2026-12-24T02:04:24.000Z","title":"如何有效复盘和规划：用美军“行动后复盘法”和“逆向规划法”复盘2026、规划2027"},"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","links":["https://t.co/Ji9iarskqw","https://x.com/i/article/2135514957919735808"],"post_id":"2135917278004646000","post_url":"https://x.com/i/status/2135917278004646000","posted_at":"2026-12-24T01:55:37+00:00","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -369692,6 +369791,15 @@
 **Quote** · <https://x.com/i/status/2135746141883121710> · archived separately
 
 **Reposted by** @v_brigade · repost time unknown
+
+## [@adam_karvonen · 2026-12-24T02:42:57+00:00](<https://x.com/i/status/2135929191237288060>)
+
+<!-- radar-post {"author":{"handle":"adam_karvonen","id":"1705275269819367424","name":"Adam Karvonen"},"kind":"repost","post_id":"2135929191237288060","post_url":"https://x.com/i/status/2135929191237288060","posted_at":"2026-12-24T02:42:57+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+
+<!-- radar-text text -->
+> Interesting that a 100x scale up in agent usage has lead to no apparent increase in AI safety research outputs
+
+**Reposted by** @OwainEvans_UK · repost time unknown
 
 ## [@xeophon · 2026-12-24T02:48:59+00:00](<https://x.com/i/status/2135930708933910784>)
 
