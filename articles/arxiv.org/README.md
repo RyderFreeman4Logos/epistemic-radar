@@ -219,6 +219,7 @@
 - [The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning](The-WMDP-Benchmark-Measuring-and-Reducing-Malicious-Use-With-Unlearning--9ace46fca461c3bb.md)
 - [TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving](TheoPhysEval-Assessing-AI-agents-at-autonomous-theoretical-physics-problem-solving--e416f2d60d2b6c1a.md)
 - [Titans: Learning to Memorize at Test Time](Titans-Learning-to-Memorize-at-Test-Time--d68f2d3cf9bdfb4a.md)
+- [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](To-Fool-a-Judge-Fool-Yourself-CoT-and-White-Box-Monitors-Can-Miss-Biases-Learned-via-RL-with-LLM-Judges--2b858ef52ce9d265.md)
 - [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](Tokenizer-Choice-and-the-Measured-AdamW-SGD-Gap-in-Small-Language-Models--f6d8a975719ac1f4.md)
 - [Topological Invariance and Breakdown in Learning](Topological-Invariance-and-Breakdown-in-Learning--63a8095e5125e1a7.md)
 - [Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](Toward-a-Science-of-RL-Dynamics-Introducing-Trait-Selection-Decomposition--c1c0a4b3d5aab86e.md)

@@ -1,5 +1,6 @@
 # alignment.openai.com
 
+- [Eval-production behavior gaps in agent safety and the role of eval-awareness](Eval-production-behavior-gaps-in-agent-safety-and-the-role-of-eval-awareness--acdd58260e1688d8.md)
 - [Measuring Reward-Seeking by Instilling Contrastive Beliefs](Measuring-Reward-Seeking-by-Instilling-Contrastive-Beliefs--8341c02fd1bde797.md)
 - [Misalignment and control reports and notices](Misalignment-and-control-reports-and-notices--6b63359130943835.md)
 - [Suppressing misalignment monitoring alerts and disabling misalignment monitoring](Suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring--21e59764e2364678.md)

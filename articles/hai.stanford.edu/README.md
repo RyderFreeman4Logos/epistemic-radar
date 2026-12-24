@@ -3,3 +3,4 @@
 - [Benchmarking Is Central to AI. But You Might Be Sued for It.](Benchmarking-Is-Central-to-AI-But-You-Might-Be-Sued-for-It--1cd87f3902c45ade.md)
 - [Simulating Human Behavior with AI Agents](Simulating-Human-Behavior-with-AI-Agents--51ae895bf99768b0.md)
 - [Tracking AI’s Real-Time Footprint On The Labor Market](Tracking-AI-s-Real-Time-Footprint-On-The-Labor-Market--dc737ab7b99f7671.md)
+- [Who is Responsible When AI Causes Harm?](Who-is-Responsible-When-AI-Causes-Harm--be4b2b4ede9886e8.md)

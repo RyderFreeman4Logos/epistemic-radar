@@ -3,6 +3,7 @@
 - [AI Security Engineer (APAC Remote)](AI-Security-Engineer-APAC-Remote--827cd3cb7bb0dc32.md)
 - [Anthropic](Anthropic--2dcf3856095cddca.md)
 - [Anthropic](Anthropic--51281beed894c30c.md)
+- [Anthropic](Anthropic--a3ade4571cb4fde7.md)
 - [Anthropic](Anthropic--e9ab4be2ca1fc60d.md)
 - [Anthropic](Anthropic--5ac92a5e7868c4bc.md)
 - [Anthropic](Anthropic--8dda947f0d7d1d2d.md)

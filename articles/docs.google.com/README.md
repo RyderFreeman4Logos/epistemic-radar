@@ -4,6 +4,7 @@
 - [Bitget Exploiter Wallet Balances](Bitget-Exploiter-Wallet-Balances--d13946eaa981b62f.md)
 - [Bottlenecks to Enterprise AI Adoption](Bottlenecks-to-Enterprise-AI-Adoption--4bdf41a6ab34aab8.md)
 - [Burning problems in cybersecurity, hill briefing, nov 2026.pptx](Burning-problems-in-cybersecurity-hill-briefing-nov-2026-pptx--46f5befc423f98d2.md)
+- [COLM 26 SF: Nearby restaurants, bars, museums, etc.](COLM-26-SF-Nearby-restaurants-bars-museums-etc--313a73569c647ad7.md)
 - [End Kidney Deaths Act — National Petition](End-Kidney-Deaths-Act-National-Petition--f3c4e1e77dd2fdce.md)
 - [Open Letter to Paul Nurse](Open-Letter-to-Paul-Nurse--1ca56b6d65b67fa2.md)
 - [Pangram False Positive Bounty Submission](Pangram-False-Positive-Bounty-Submission--cc6867b750528601.md)
