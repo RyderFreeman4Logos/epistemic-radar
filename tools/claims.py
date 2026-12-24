@@ -43,11 +43,11 @@ def instant(value):
     return dt
 
 
-def require(row, *fields):
+def require(row, *fields, where="记录"):
     if not isinstance(row, dict) or any(
         not isinstance(row.get(k), str) or not row[k].strip() for k in fields
     ):
-        raise ValueError(f"记录需要非空文本字段 {fields}")
+        raise ValueError(f"{where} 需要非空文本字段 {fields}")
 
 
 def validate(source):
@@ -64,10 +64,27 @@ def validate(source):
         key = f"{row['id']}@{version}"
         if row["kind"] not in FIELDS or set(row) - COMMON - FIELDS[row["kind"]]:
             raise ValueError(f"{key} 包含未知字段或来源类型")
+        # Check record shapes before resolving links, regardless of source order.
+        optional = NOTES.keys() | {"previous", "evidence", "author", "topic", "sha256", "status"}
+        require(row, *(optional & row.keys()), where=key)
+        if row["kind"] == "claim":
+            require(row, "author", "topic", "definition", "scope", "horizon", "action", where=key)
+        elif row["kind"] == "evidence":
+            if (row.get("status", "published") not in STATUS
+                    or not isinstance(row.get("targets"), list) or not row["targets"]):
+                raise ValueError(f"{key} 证据状态或对象无效")
+            seen = set()
+            for target in row["targets"]:
+                require(target, "author", "topic", "direction", where=key)
+                pair = (target["author"], target["topic"])
+                if (set(target) - {"author", "topic", "direction", "gap"}
+                        or pair in seen or target["direction"] not in DIRECTION
+                        or "gap" in target and target["gap"] not in ("missing_context", "team", "incomplete")):
+                    raise ValueError(f"{key} 证据对象重复或方向、缺口无效")
+                seen.add(pair)
         if (not web_url(row["url"]) or instant(row["archived"]) < instant(row["published"])
                 or "sha256" in row and not re.fullmatch("[a-f0-9]{64}", row["sha256"])):
             raise ValueError(f"{key} 来源或时间无效")
-        require(row, *((NOTES.keys() | {"previous", "evidence", "author", "topic"}) & row.keys()))
         if records.setdefault(key, row) != row:
             raise ValueError(f"{key} 版本冲突")
         origin = (row["url"], row["locator"], row.get("author"), row.get("topic"), version)
@@ -83,7 +100,6 @@ def validate(source):
                     row.get(k) != old.get(k) for k in ("kind", "author", "topic"))):
                 raise ValueError(f"{key} 版本链无效")
         if kind == "claim":
-            require(row, "author", "topic", "definition", "scope", "horizon", "action")
             if row["action"] not in ACTIONS:
                 raise ValueError(f"{key} 判断类型无效")
             if "value" in row or "unit" in row:
@@ -106,20 +122,7 @@ def validate(source):
                         or not any(matches(t, row["author"], row["topic"]) and "gap" not in t
                                    for t in report["targets"])):
                     raise ValueError(f"{key} 无对应证据或缺失上下文")
-        elif kind == "evidence":
-            if (row.get("status", "published") not in STATUS
-                    or not isinstance(row.get("targets"), list) or not row["targets"]):
-                raise ValueError(f"{key} 证据状态或对象无效")
-            seen = set()
-            for target in row["targets"]:
-                require(target, "author", "topic", "direction")
-                pair = (target["author"], target["topic"])
-                if (set(target) - {"author", "topic", "direction", "gap"}
-                        or pair in seen or target["direction"] not in DIRECTION
-                        or "gap" in target and target["gap"] not in {"missing_context", "team", "incomplete"}):
-                    raise ValueError(f"{key} 证据对象重复或方向、缺口无效")
-                seen.add(pair)
-        else:
+        elif kind == "reference":
             require(row, "ref", "author")
             original = records.get(row["ref"])
             if not original or original["kind"] == "reference" or instant(original["published"]) > at:
@@ -129,6 +132,36 @@ def validate(source):
 
 def matches(row, author, topic):
     return (not author or row["author"] == author) and (not topic or row["topic"] == topic)
+
+
+def history(available, direct, author):
+    """Include visible corrections and their cited predecessors, never unrelated responses."""
+    pending = list(direct)
+    editions = defaultdict(list)
+    reports = set()
+    for key, row in available.items():
+        if row["kind"] == "evidence":
+            # Later status changes still apply even without matching targets.
+            if key in direct:
+                reports.add(row["id"])
+            elif row["id"] in reports:
+                pending.append(key)
+        else:
+            editions[row["id"]].append(key)
+            if row.get("ref") in direct and (not author or row["author"] == author):
+                pending.append(key)
+
+    # Editions can point to different, older records. Visit each visible key once.
+    selected = set()
+    while pending:
+        key = pending.pop()
+        if key in selected:
+            continue
+        selected.add(key)
+        row = available[key]
+        pending.extend(editions.pop(row["id"], ()))
+        pending.extend(row[f] for f in ("previous", "evidence") if f in row)
+    return [row for k, row in available.items() if k in selected]
 
 
 def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock="public"):
@@ -158,7 +191,7 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
         if any(row[f] not in available for f in ("evidence", "previous", "ref") if f in row):
             # An archived correction still invalidates the old edition even if its
             # sources have not arrived. Keep its version only, never the missing link.
-            if row["kind"] == "claim" and row["version"] > 1:
+            if row["version"] > 1:
                 incomplete_versions[row["id"]] = row["version"]
             continue
         entry = dict(row, key=key, late=late)
@@ -181,32 +214,14 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
                         entry["change"] = {"amount": row["value"] - old["value"],
                                            "unit": "pp" if row["unit"] == "%" else row["unit"]}
 
-    # Corrections may remove a citation. Keep the visible editions of direct hits
-    # before including dependencies, so a replacement report cannot widen the query.
-    if evidence:
-        linked = {available[k]["id"] for k in selected if available[k]["kind"] == "claim"}
-        selected.update(k for k, row in available.items() if row["id"] in linked)
-    direct = selected.copy()
-    # A later challenge or withdrawal applies to the report itself. Keep the
-    # filtered targets empty and don't follow reposts of these status-only rows.
-    reports = set()
-    for key, row in available.items():
-        if row["kind"] == "evidence" and key in direct:
-            reports.add(row["id"])
-        elif row["id"] in reports:
-            selected.add(key)
-    # Include the cited predecessors for inspection without expanding to unrelated claims.
-    for key, row in reversed(available.items()):
-        if key in selected:
-            selected.update(row[f] for f in ("previous", "evidence") if f in row)
-    items = [row for key, row in available.items()
-             if key in selected or row.get("ref") in direct and (not author or row["author"] == author)]
+    items = history(available, selected, author)
     # A corrected edition remains inspectable but isn't a second independent response.
     updates = defaultdict(list)
-    references = {(row["ref"], row["author"]) for row in items if "ref" in row}
+    references = set()
+    incomplete_references = set()
     latest = {}
     for row in items:
-        if row["kind"] == "claim":
+        if row["kind"] != "evidence":
             if row["id"] in latest:
                 latest[row["id"]]["superseded_by"] = row["key"]
             latest[row["id"]] = row
@@ -218,6 +233,10 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
             row["revision_incomplete"] = True
             if "evidence" in row:
                 incomplete.add((row["evidence"], row["author"], row["topic"]))
+            elif "ref" in row:
+                incomplete_references.add((row["ref"], row["author"]))
+        elif "ref" in row:
+            references.add((row["ref"], row["author"]))
         elif "evidence" in row:
             updates[row["evidence"], row["author"], row["topic"]].append(row["key"])
     for row in items:
@@ -231,8 +250,9 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
                 elif not group and binding in corrected:
                     response["unknown"] = "citation_corrected"
                 elif not group:
-                    repost = (row["key"], target["author"]) in references
-                    response["unknown"] = target.get("gap", "repost" if repost else "no_response")
+                    ref = (row["key"], target["author"])
+                    gap = "incomplete" if ref in incomplete_references else "no_response"
+                    response["unknown"] = target.get("gap", "repost" if ref in references else gap)
                 responses.append(response)
     return {"synthetic": source["synthetic"], "clock": clock, "as_of": as_of,
             "items": items, "responses": responses}
@@ -250,6 +270,10 @@ def markdown(view):
             src += "（截止后补录）"
         lines.extend([f"## {single_line(row['key'])} · {src}", "",
                       f"{single_line(row['summary'])} [{single_line(row['locator'])}](<{literal(row['url'])}>)"])
+        if row.get("revision_incomplete"):
+            lines.append("- 已有勘误，勘误依据尚不全。旧版不计入当前结果。")
+        if "superseded_by" in row:
+            lines.append(f"- 修订见 {row['superseded_by']}，旧版不计入当前结果。")
         if row["kind"] == "claim":
             lines.append(single_line(f"- {row['author']} · {row['topic']} · {ACTIONS[row['action']]}"))
             lines.append(single_line(f"- {row['definition']} · {row['scope']} · {row['horizon']}"))
@@ -258,10 +282,6 @@ def markdown(view):
                     lines.append(f"- {title} · {single_line(row[field])}")
             if "value" in row:
                 lines.append(f"- 数值 {row['value']} {single_line(row['unit'])}")
-            if row.get("revision_incomplete"):
-                lines.append("- 已有勘误，勘误依据尚不全。旧版不计为当前回应。")
-            if "superseded_by" in row:
-                lines.append(f"- 修订见 {row['superseded_by']}，同一回应只计一次。")
             if "previous" in row:
                 lines.append(f"- 前次判断 {row['previous']}")
             if "evidence" in row:

@@ -173,6 +173,66 @@ class ClaimsTest(unittest.TestCase):
                 self.assertEqual(set(other["responses"][0]["claims"]),
                                  {"aside@1", "up@2"} if replacement else {"aside@1"})
 
+    def test_visible_correction_of_predecessor_keeps_original_basis(self):
+        src = sample()
+        start = next(r for r in src["records"] if r["id"] == "start")
+        src["records"].append(dict(start, version=2, published="2026-01-04T12:00Z",
+                                   archived="2026-01-06T12:00Z", value=21, summary="更正为 21%。"))
+        args = {"author": "甲", "evidence": "report", "as_of": "2026-01-05"}
+        old = items(claims.review(src, **args, clock="archive"))
+        self.assertNotIn("start@2", old)
+        self.assertNotIn("superseded_by", old["start@1"])
+        now = items(claims.review(src, **args))
+        self.assertEqual(now["start@1"]["superseded_by"], "start@2")
+        self.assertTrue(now["start@2"]["late"])
+        self.assertEqual(now["up@1"]["change"]["amount"], 25)
+
+    def test_revised_repost_does_not_follow_unrelated_responses(self):
+        src = sample()
+        rows = {r["id"]: r for r in src["records"] if r["version"] == 1}
+        new = dict(rows["report"], id="new", url="https://example.org/new")
+        src["records"].extend([
+            new, dict(rows["up"], id="aside", evidence="new@1", url="https://example.org/aside"),
+            dict(rows["mention"], version=2, ref="new@1", published="2026-01-04T12:00Z",
+                 archived="2026-01-06T12:00Z", summary="转发目标更正。"),
+        ])
+        earlier = claims.review(src, evidence="report", author="丙", clock="archive", as_of="2026-01-05")
+        self.assertEqual(earlier["responses"][0]["unknown"], "repost")
+        self.assertNotIn("mention@2", items(earlier))
+        view = claims.review(src, evidence="report")
+        self.assertEqual(items(view)["mention@1"]["superseded_by"], "mention@2")
+        self.assertEqual(items(view)["mention@2"]["ref"], "new@1")
+        self.assertNotIn("aside@1", items(view))
+        self.assertNotIn("new@1", items(view))
+        self.assertEqual(next(r for r in view["responses"] if r["author"] == "丙")["unknown"], "no_response")
+        other = claims.review(src, evidence="new", author="丙")
+        self.assertEqual(other["responses"][0]["unknown"], "repost")
+        new["archived"] = "2026-01-09T12:00Z"
+        partial = claims.review(src, evidence="report", author="丙", clock="archive", as_of="2026-01-06")
+        self.assertEqual(partial["responses"][0]["unknown"], "incomplete")
+        self.assertNotIn("new@1", json.dumps(partial))
+
+    def test_invalid_sources_raise_value_error_in_either_order(self):
+        for ident, change in [("start", {"author": None}), ("start", {"topic": None}),
+                              ("report", {"status": []}), ("report", {"targets": None}),
+                              ("report", {"targets": 1}), ("report", {"targets": [None]}),
+                              ("report", {"targets": [{}]}), ("report", {"sha256": 1}),
+                              ("report", {"sha256": None}), ("report", {"targets": [
+                                  {"author": "甲", "topic": "jobs", "direction": "unknown", "gap": {}}]})]:
+            rows = {r["id"]: r for r in sample()["records"] if r["version"] == 1}
+            invalid = [rows["up"], rows["start"], rows["report"]]
+            for k, v in change.items():
+                if v is None and k != "sha256":
+                    del rows[ident][k]
+                else:
+                    rows[ident][k] = v
+            for records in (invalid, invalid[::-1]):
+                with (
+                    self.subTest(change=change, first=records[0]["id"]),
+                    self.assertRaisesRegex(ValueError, f"{ident}@1"),
+                ):
+                    claims.validate({"synthetic": True, "records": records})
+
     def test_retraction_is_explicit_no_numeric_inference(self):
         src = sample()
         row = next(row for row in src["records"] if row["id"] == "back")
