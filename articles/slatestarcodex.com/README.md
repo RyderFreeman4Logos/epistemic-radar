@@ -1,5 +1,6 @@
 # slatestarcodex.com
 
+- [A Failure, But Not Of Prediction](A-Failure-But-Not-Of-Prediction--99b7ad7a0da0119e.md)
 - [Book Review: Surfing Uncertainty](Book-Review-Surfing-Uncertainty--880ec12ad6cc88b2.md)
 - [I Can Tolerate Anything Except The Outgroup](I-Can-Tolerate-Anything-Except-The-Outgroup--b0027a2bc4cf290f.md)
 - [Should AI Be Open?](Should-AI-Be-Open--e08bb235cccca5bd.md)

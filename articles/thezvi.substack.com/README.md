@@ -171,6 +171,7 @@
 - [GPT-6.2 Astra and Sol: The System Card](GPT-6-2-Astra-and-Sol-The-System-Card--1d3bf837d81906cc.md)
 - [Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook](Giving-Tuesday-Balsa-Research-Lightcone-Commons-and-My-Current-Outlook--60979be34c495146.md)
 - [How Not To Torture Minds](How-Not-To-Torture-Minds--5d9e48f36fdcb279.md)
+- [How Not To Torture Minds](How-Not-To-Torture-Minds--dd5f9fede7904dcb.md)
 - [How to Bounded Distrust](How-to-Bounded-Distrust--4d69af5459b1b7d1.md)
 - [HuggingFace Attack Postmortem: Fleshing Out the Facts](HuggingFace-Attack-Postmortem-Fleshing-Out-the-Facts--e8e0d9435a7ef631.md)
 - [Jacob Coxon Warns of Human Extinction and Triggers a Preference Cascade](Jacob-Coxon-Warns-of-Human-Extinction-and-Triggers-a-Preference-Cascade--9970318aaeb0633d.md)

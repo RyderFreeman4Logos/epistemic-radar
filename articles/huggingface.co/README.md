@@ -169,6 +169,7 @@
 - [huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF · Hugging Face](huihui-ai-Huihui-Qwen3-8-27B-abliterated-GGUF-Hugging-Face--6bd2fc30196f91f4.md)
 - [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-GGUF · Hugging Face](huihui-ai-Huihui-Qwen3-8-Flash-Next-abliterated-GGUF-Hugging-Face--da38a9a11a57ede2.md)
 - [huihui-ai/Huihui-Qwen4-35B-A3B-abliterated · Hugging Face](huihui-ai-Huihui-Qwen4-35B-A3B-abliterated-Hugging-Face--83c55bbe0d51aa90.md)
+- [inclusionAI/Agent-Venus-35BA3B · Hugging Face](inclusionAI-Agent-Venus-35BA3B-Hugging-Face--ae26978d53758826.md)
 - [inclusionAI/Ling-3.0-flash · Hugging Face](inclusionAI-Ling-3-0-flash-Hugging-Face--2db594a045a4f5ab.md)
 - [inclusionAI/Ling-3.0-flash-UBTree · Hugging Face](inclusionAI-Ling-3-0-flash-UBTree-Hugging-Face--0b90a678c6d468ca.md)
 - [inclusionAI/Ling-3.0-tiny-UBTree · Hugging Face](inclusionAI-Ling-3-0-tiny-UBTree-Hugging-Face--2964e26c9509cdd5.md)

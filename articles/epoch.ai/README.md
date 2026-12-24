@@ -5,6 +5,7 @@
 - [Data on AI chip imports](Data-on-AI-chip-imports--e5b9634101f4e3e6.md)
 - [DeepSWE v1.1 – Benchmark review](DeepSWE-v1-1-Benchmark-review--55432c1f40bf11fb.md)
 - [Diversion and resale: estimating compute smuggling to China](Diversion-and-resale-estimating-compute-smuggling-to-China--b43627bee12b29ff.md)
+- [Epoch Capabilities Index](Epoch-Capabilities-Index--03882fc93ff25d45.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--22a60fd4283b7830.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--6da68e164d53b298.md)
 - [Epoch Capabilities Index](Epoch-Capabilities-Index--9a43f026840a54ca.md)

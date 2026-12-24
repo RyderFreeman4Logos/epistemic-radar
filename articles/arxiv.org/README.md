@@ -170,6 +170,7 @@
 - [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](RRSI-Regularized-Recursive-Self-Improvement-of-Agent-Harnesses--a78bf587c937584f.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](RULER-What-s-the-Real-Context-Size-of-Your-Long-Context-Language-Models--b802642c4cbbd1f2.md)
 - [RWKV-7 "Goose" with Expressive Dynamic State Evolution](RWKV-7-Goose-with-Expressive-Dynamic-State-Evolution--4cd8a1c1328a1afe.md)
+- [Reconciling Modern Deep Learning with Traditional Optimization Analyses: The Intrinsic Learning Rate](Reconciling-Modern-Deep-Learning-with-Traditional-Optimization-Analyses-The-Intrinsic-Learning-Rate--ef84f8deadf5d2c8.md)
 - [Recurloop Transformer: Superposition Across Depth and Tokens](Recurloop-Transformer-Superposition-Across-Depth-and-Tokens--1fef03c544d61448.md)
 - [Recursive Collective Intelligence: Emergence on an Equal-Budget Ladder in Multi-Agent LLM Systems](Recursive-Collective-Intelligence-Emergence-on-an-Equal-Budget-Ladder-in-Multi-Agent-LLM-Systems--34eb349a7b52814b.md)
 - [Reducing malicious use of synthetic media research: Considerations and potential release practices for machine learning](Reducing-malicious-use-of-synthetic-media-research-Considerations-and-potential-release-practices-for-machine-learning--3d54a2c64f2ca287.md)

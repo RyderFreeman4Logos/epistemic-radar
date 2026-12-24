@@ -3,3 +3,4 @@
 - [A 1B Standard Transformer Rivals Evo 2 40B on Variant Effect Prediction](A-1B-Standard-Transformer-Rivals-Evo-2-40B-on-Variant-Effect-Prediction--26a938e8b230e0cc.md)
 - [Architecture Decisions for Marin 535B-A23B](Architecture-Decisions-for-Marin-535B-A23B--354590271719c84b.md)
 - [Expert Parallelism at Hero Scale](Expert-Parallelism-at-Hero-Scale--a856d0a040a9757a.md)
+- [Improving Our LLM Pre-Training Efficiency](Improving-Our-LLM-Pre-Training-Efficiency--6a4eb995687e9725.md)
