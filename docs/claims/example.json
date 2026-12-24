@@ -1,0 +1,249 @@
+{
+  "synthetic": true,
+  "records": [
+    {
+      "id": "start",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-01T12:00:00Z",
+      "archived": "2026-01-01T13:00:00Z",
+      "url": "https://example.org/start/v1",
+      "locator": "第 1 段",
+      "summary": "我估计概率是 20%。",
+      "author": "甲",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2030 年底",
+      "confidence": "20%",
+      "value": 20,
+      "unit": "%",
+      "action": "initial",
+      "assumptions": "岗位净变化可观测。",
+      "condition": "若代表性面板显示持续下降，我会上调。"
+    },
+    {
+      "id": "other",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-01T12:00:00Z",
+      "archived": "2026-01-01T13:00:00Z",
+      "url": "https://example.org/other/v1",
+      "locator": "第 1 段",
+      "summary": "我估计概率是 15%。",
+      "author": "乙",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2030 年底",
+      "confidence": "15%",
+      "value": 15,
+      "unit": "%",
+      "action": "initial"
+    },
+    {
+      "id": "report",
+      "version": 1,
+      "kind": "evidence",
+      "published": "2026-01-02T12:00:00Z",
+      "archived": "2026-01-02T13:00:00Z",
+      "url": "https://example.org/report/v1",
+      "locator": "第 1 段",
+      "summary": "面板研究发现持续下降。",
+      "targets": [
+        {
+          "author": "甲",
+          "topic": "jobs",
+          "direction": "supports"
+        },
+        {
+          "author": "乙",
+          "topic": "jobs",
+          "direction": "supports"
+        },
+        {
+          "author": "甲",
+          "topic": "hiring",
+          "direction": "unknown",
+          "gap": "missing_context"
+        },
+        {
+          "author": "丙",
+          "topic": "jobs",
+          "direction": "unknown"
+        },
+        {
+          "author": "丁",
+          "topic": "jobs",
+          "direction": "unknown",
+          "gap": "team"
+        },
+        {
+          "author": "戊",
+          "topic": "jobs",
+          "direction": "unknown",
+          "gap": "incomplete"
+        }
+      ]
+    },
+    {
+      "id": "mention",
+      "author": "丙",
+      "version": 1,
+      "kind": "reference",
+      "published": "2026-01-03T12:00:00Z",
+      "archived": "2026-01-03T13:00:00Z",
+      "url": "https://example.org/mention/v1",
+      "locator": "第 1 段",
+      "summary": "丙仅转发研究。",
+      "ref": "report@1"
+    },
+    {
+      "id": "up",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-03T12:00:00Z",
+      "archived": "2026-01-05T13:00:00Z",
+      "url": "https://example.org/up/v1",
+      "locator": "第 1 段",
+      "summary": "我上调到 45%。",
+      "author": "甲",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2030 年底",
+      "confidence": "45%",
+      "value": 45,
+      "unit": "%",
+      "action": "revise",
+      "previous": "start@1",
+      "evidence": "report@1",
+      "reason": "面板显示连续三个季度下降。"
+    },
+    {
+      "id": "steady",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-03T12:00:00Z",
+      "archived": "2026-01-03T13:00:00Z",
+      "url": "https://example.org/steady/v1",
+      "locator": "第 1 段",
+      "summary": "维持 15%。",
+      "author": "乙",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2030 年底",
+      "confidence": "15%",
+      "value": 15,
+      "unit": "%",
+      "action": "maintain",
+      "previous": "other@1",
+      "evidence": "report@1",
+      "reason": "面板不含新增职业。"
+    },
+    {
+      "id": "again",
+      "author": "己",
+      "version": 1,
+      "kind": "reference",
+      "published": "2026-01-04T12:00:00Z",
+      "archived": "2026-01-06T13:00:00Z",
+      "url": "https://example.org/again/v1",
+      "locator": "第 1 段",
+      "summary": "另一篇文章引用甲的同一判断。",
+      "ref": "up@1"
+    },
+    {
+      "id": "report",
+      "version": 2,
+      "kind": "evidence",
+      "published": "2026-01-06T12:00:00Z",
+      "archived": "2026-01-06T13:00:00Z",
+      "url": "https://example.org/report/v2",
+      "locator": "第 1 段",
+      "summary": "研究方发现样本偏向正在裁员的公司。",
+      "status": "challenged",
+      "targets": [
+        {
+          "author": "甲",
+          "topic": "jobs",
+          "direction": "weakens"
+        },
+        {
+          "author": "乙",
+          "topic": "jobs",
+          "direction": "weakens"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-07T12:00:00Z",
+      "archived": "2026-01-07T13:00:00Z",
+      "url": "https://example.org/back/v1",
+      "locator": "第 1 段",
+      "summary": "我调回 30%。",
+      "author": "甲",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2030 年底",
+      "confidence": "30%",
+      "value": 30,
+      "unit": "%",
+      "action": "reverse",
+      "previous": "up@1",
+      "evidence": "report@2",
+      "reason": "原样本偏差高估了风险。",
+      "acknowledgment": "我先前高估了样本的代表性。"
+    },
+    {
+      "id": "report",
+      "version": 3,
+      "kind": "evidence",
+      "published": "2026-01-08T12:00:00Z",
+      "archived": "2026-01-08T13:00:00Z",
+      "url": "https://example.org/report/v3",
+      "locator": "第 1 段",
+      "summary": "研究方撤回该报告。",
+      "status": "withdrawn",
+      "targets": [
+        {
+          "author": "甲",
+          "topic": "jobs",
+          "direction": "unknown"
+        },
+        {
+          "author": "乙",
+          "topic": "jobs",
+          "direction": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "version": 1,
+      "kind": "claim",
+      "published": "2026-01-09T12:00:00Z",
+      "archived": "2026-01-09T13:00:00Z",
+      "url": "https://example.org/later/v1",
+      "locator": "第 1 段",
+      "summary": "我对较长期限给 40%。",
+      "author": "乙",
+      "topic": "jobs",
+      "definition": "样本地区净就业人数比基期低至少 10%",
+      "scope": "全行业，含新增职业",
+      "horizon": "2040 年底",
+      "confidence": "40%",
+      "value": 40,
+      "unit": "%",
+      "action": "revise",
+      "previous": "steady@1",
+      "evidence": "report@3",
+      "reason": "撤回后重新界定预测期限，未更新原期限。"
+    }
+  ]
+}

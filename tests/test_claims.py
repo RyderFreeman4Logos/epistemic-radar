@@ -1,0 +1,129 @@
+import io
+import json
+import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+
+from tools import claims
+
+SAMPLES = Path(__file__).resolve().parents[1] / "docs/claims"
+
+
+def sample(name="example"):
+    return json.loads((SAMPLES / f"{name}.json").read_bytes())
+
+
+def items(view):
+    return {row["key"]: row for row in view["items"]}
+
+
+class ClaimsTest(unittest.TestCase):
+    def test_forecast_source_and_instant(self):
+        src = sample("milton")
+        self.assertFalse(src["synthetic"])
+        early = items(claims.review(src, as_of="2024-10-07T02:00:00-07:00"))
+        self.assertEqual(list(early), ["nhc4@1", "obs8@1", "nhc8@1"])
+        self.assertEqual(early["nhc8@1"]["change"], {"amount": 25, "unit": "kt"})
+        self.assertTrue(early["nhc8@1"]["late"])
+        self.assertEqual(claims.review(src, as_of="2024-10-07", clock="archive")["items"], [])
+        self.assertEqual(list(items(claims.review(src, as_of="2024-10-06"))), ["nhc4@1"])
+        latest = items(claims.review(src))["nhc9@1"]
+        self.assertEqual(latest["change"], {"amount": 20, "unit": "kt"})
+        self.assertIn("009.shtml", latest["url"])
+        self.assertIn("08/0600Z", latest["locator"])
+
+    def test_time_travel_late_arrival_and_no_future_information(self):
+        src = sample()
+        public = items(claims.review(src, author="甲", topic="jobs", as_of="2026-01-03"))
+        self.assertEqual(public["up@1"]["change"], {"amount": 25, "unit": "pp"})
+        old = claims.review(src, author="甲", topic="jobs", as_of="2026-01-03", clock="archive")
+        self.assertEqual(list(items(old)), ["start@1", "report@1"])
+        self.assertEqual(old["responses"][0]["unknown"], "no_response")
+        self.assertNotIn("45%", claims.markdown(old))
+        self.assertNotIn("撤回", claims.markdown(old))
+        self.assertIn("up@1", items(claims.review(src, clock="archive", as_of="2026-01-05")))
+
+    def test_evidence_revisions_and_attribution(self):
+        src = sample()
+        view = claims.review(src, evidence="report")
+        responses = {(row["evidence"], row["author"], row["topic"]): row for row in view["responses"]}
+        self.assertEqual(responses["report@1", "乙", "jobs"]["claims"], ["steady@1"])
+        self.assertEqual(responses["report@1", "甲", "jobs"]["claims"], ["up@1"])
+        self.assertEqual(responses["report@2", "乙", "jobs"]["unknown"], "no_response")
+        self.assertEqual(responses["report@3", "甲", "jobs"]["unknown"], "no_response")
+        self.assertEqual(responses["report@1", "甲", "hiring"]["unknown"], "missing_context")
+        for author, gap in zip("丙丁戊", ("repost", "team", "incomplete")):
+            self.assertEqual(responses["report@1", author, "jobs"]["unknown"], gap)
+        rows = items(view)
+        self.assertEqual(rows["back@1"]["change"]["amount"], -15)
+        self.assertEqual(rows["steady@1"]["change"]["amount"], 0)
+        self.assertNotIn("change", rows["later@1"])
+        self.assertTrue(rows["later@1"]["basis_changed"])
+        self.assertEqual(rows["report@3"]["status"], "withdrawn")
+        self.assertIn("mention@1", rows)
+        self.assertIn("again@1", rows)
+        self.assertIn("模拟", claims.markdown(view))
+        src["records"].reverse()
+        src["records"].append(src["records"][0])
+        self.assertEqual(view, claims.review(src, evidence="report"))
+
+    def test_transmission_never_implies_agreement_or_leaks_a_later_repost(self):
+        src = sample()
+        before = claims.review(src, evidence="report", author="丙", as_of="2026-01-02")
+        self.assertEqual(before["responses"][0]["unknown"], "no_response")
+        after = claims.review(src, evidence="report", author="丙", as_of="2026-01-03")
+        self.assertEqual(after["responses"][0]["unknown"], "repost")
+        self.assertEqual(after["responses"][0]["claims"], [])
+        self.assertNotIn("mention@1", items(before))
+        self.assertIn("mention@1", items(after))
+
+    def test_revised_source_is_one_response_and_late_revision_does_not_leak(self):
+        src = sample()
+        first = next(row for row in src["records"] if row["id"] == "up")
+        src["records"].append(dict(first, version=2, published="2026-01-04T12:00Z",
+                                    archived="2026-01-06T12:00Z", summary="勘误后仍为 45%。"))
+        args = {"evidence": "report", "author": "甲", "topic": "jobs", "as_of": "2026-01-05"}
+        past = claims.review(src, **args, clock="archive")
+        self.assertEqual(past["responses"][0]["claims"], ["up@1"])
+        self.assertNotIn("up@2", claims.markdown(past))
+        now = claims.review(src, **args)
+        self.assertEqual(now["responses"][0]["claims"], ["up@2"])
+        self.assertEqual(items(now)["up@1"]["superseded_by"], "up@2")
+        self.assertTrue(items(now)["up@2"]["late"])
+
+    def test_retraction_is_explicit_no_numeric_inference(self):
+        src = sample()
+        row = next(row for row in src["records"] if row["id"] == "back")
+        row.update(action="retract", reason="作者明确撤回结论。")
+        self.assertNotIn("change", items(claims.review(src))["back@1"])
+        self.assertIn("撤回判断", claims.markdown(claims.review(src)))
+
+    def test_only_same_basis_and_explicit_numbers_are_comparable(self):
+        for field in ("scope", "definition", "horizon", "unit", "value"):
+            src = sample()
+            row = next(row for row in src["records"] if row["id"] == "back")
+            if field == "value":
+                row.pop("value")
+                row.pop("unit")
+            else:
+                row[field] = "different"
+            self.assertNotIn("change", items(claims.review(src))["back@1"])
+
+    def test_invalid_sources_are_rejected(self):
+        for change in [{"url": "javascript:void(0)"}, {"published": "2026-01-03"},
+                       {"value": 115}, {"archived": "2025-12-31T01:00Z"},
+                       {"previous": "back@1"}, {"evidence": "report@2"}, {"author": "other"}]:
+            src = sample()
+            row = next(row for row in src["records"] if row["id"] == "up")
+            row.update(change)
+            with self.assertRaises(ValueError):
+                claims.review(src)
+
+    def test_cli(self):
+        with redirect_stdout(io.StringIO()) as buf:
+            claims.main([str(SAMPLES / "example.json"), "--topic", "jobs", "--author", "甲",
+                         "--as-of", "2026-01-06", "--format", "json"])
+        view = json.loads(buf.getvalue())
+        self.assertIn("report@2", items(view))
+        self.assertNotIn("report@3", items(view))
+        self.assertNotIn("乙", buf.getvalue())

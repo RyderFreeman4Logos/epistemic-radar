@@ -1,0 +1,105 @@
+{
+  "synthetic": false,
+  "records": [
+    {
+      "id": "nhc4",
+      "kind": "claim",
+      "version": 1,
+      "published": "2024-10-06T09:00:00Z",
+      "archived": "2026-12-24T02:37:43Z",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al14/al142024.discus.004.shtml",
+      "sha256": "1b362ea9841c72b09ea4181ef3259113cf7ee522644b1f81d0ee50d1aba0fe5f",
+      "locator": "Discussion #4 · FORECAST POSITIONS AND MAX WINDS · 08/0600Z 行",
+      "summary": "第 4 期预报最大风速 90 节，署名 Beven。",
+      "author": "NHC",
+      "topic": "milton",
+      "action": "initial",
+      "definition": "气旋最大持续风速",
+      "scope": "Milton AL142024 全气旋",
+      "horizon": "2024-10-08T06:00:00Z",
+      "value": 90,
+      "unit": "kt",
+      "reason": "最初约 60 小时环境有利于增强，但强度预报分歧较大。"
+    },
+    {
+      "id": "obs8",
+      "kind": "evidence",
+      "version": 1,
+      "published": "2024-10-07T09:00:00Z",
+      "archived": "2026-12-24T02:37:44Z",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al14/al142024.discus.008.shtml",
+      "sha256": "ff9219c02267acb3e31a1ad782821b31e02eb10a477a039410c97bd4b6ce4208",
+      "locator": "Discussion #8 正文第一段",
+      "summary": "卫星强度估测为 80 至 100 节，初始强度上调到 85 节。",
+      "targets": [
+        {
+          "author": "NHC",
+          "topic": "milton",
+          "direction": "supports"
+        }
+      ]
+    },
+    {
+      "id": "nhc8",
+      "kind": "claim",
+      "version": 1,
+      "published": "2024-10-07T09:00:00Z",
+      "archived": "2026-12-24T02:37:44Z",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al14/al142024.discus.008.shtml",
+      "sha256": "ff9219c02267acb3e31a1ad782821b31e02eb10a477a039410c97bd4b6ce4208",
+      "locator": "Discussion #8 · FORECAST POSITIONS AND MAX WINDS · 08/0600Z 行",
+      "summary": "第 8 期预报最大风速 115 节，署名 Beven。",
+      "author": "NHC",
+      "topic": "milton",
+      "action": "revise",
+      "definition": "气旋最大持续风速",
+      "scope": "Milton AL142024 全气旋",
+      "horizon": "2024-10-08T06:00:00Z",
+      "value": 115,
+      "unit": "kt",
+      "reason": "暖水和中等风切变仍有利于增强。",
+      "previous": "nhc4@1",
+      "evidence": "obs8@1"
+    },
+    {
+      "id": "obs9",
+      "kind": "evidence",
+      "version": 1,
+      "published": "2024-10-07T12:00:00Z",
+      "archived": "2026-12-24T02:37:44Z",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al14/al142024.discus.009.shtml",
+      "sha256": "2396c9648231f3001f30811ad033fe600a9772bb89302c43b9dc79943bbe3c02",
+      "locator": "Discussion #9 正文第一段",
+      "summary": "侦察机和下投式探空仪观测到约 945 毫巴的中心气压，比约一小时前低了 9 毫巴。",
+      "targets": [
+        {
+          "author": "NHC",
+          "topic": "milton",
+          "direction": "supports"
+        }
+      ]
+    },
+    {
+      "id": "nhc9",
+      "kind": "claim",
+      "version": 1,
+      "published": "2024-10-07T12:00:00Z",
+      "archived": "2026-12-24T02:37:44Z",
+      "url": "https://www.nhc.noaa.gov/archive/2024/al14/al142024.discus.009.shtml",
+      "sha256": "2396c9648231f3001f30811ad033fe600a9772bb89302c43b9dc79943bbe3c02",
+      "locator": "Discussion #9 · FORECAST POSITIONS AND MAX WINDS · 08/0600Z 行",
+      "summary": "第 9 期预报最大风速 135 节，署名 Blake/Brown。",
+      "author": "NHC",
+      "topic": "milton",
+      "action": "revise",
+      "definition": "气旋最大持续风速",
+      "scope": "Milton AL142024 全气旋",
+      "horizon": "2024-10-08T06:00:00Z",
+      "value": 135,
+      "unit": "kt",
+      "reason": "公告根据新的侦察资料上调强度预报。",
+      "previous": "nhc8@1",
+      "evidence": "obs9@1"
+    }
+  ]
+}
