@@ -1,5 +1,6 @@
 # anthropic.com
 
+- [Alignment Risk Update:](Alignment-Risk-Update--00f921edcb65559f.md)
 - [Introducing Claude Conjectures](Introducing-Claude-Conjectures--dba874626752be32.md)
 - [Progress on FlashProve: New features and improved efficiency](Progress-on-FlashProve-New-features-and-improved-efficiency--e426f3b8f15ba399.md)
 - [Project Glasswing: Securing critical software for the AI era](Project-Glasswing-Securing-critical-software-for-the-AI-era--14c049cdede82b66.md)

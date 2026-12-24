@@ -122,6 +122,7 @@
 - [GitHub - alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in](GitHub-alesha-pro-llm-asm-Beyond-Linux-CUDA-and-the-OS-bare-metal-UEFI-Ring-0-self-evolving-AI-OS-running-Qwen4-35B-A3B--06113cec7a084494.md)
 - [GitHub - alexistb2904/DashHub: Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashb](GitHub-alexistb2904-DashHub-Turn-an-old-Android-or-IOS-phone-tablet-Nest-Hub-or-Chromecast-TV-into-a-free-Stream-Deck-al--6f478a3f6f24803e.md)
 - [GitHub - anomalyco/darkline: Darkline: a free, native PDF reader and editor](GitHub-anomalyco-darkline-Darkline-a-free-native-PDF-reader-and-editor--5c6ae3485dde4adf.md)
+- [GitHub - anomalyco/openmono: OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1.](GitHub-anomalyco-openmono-OpenMono-a-monospace-family-for-code-and-terminals-90-styles-code-ligatures-SIL-OFL-1-1--dbd780c87459973b.md)
 - [GitHub - anthropics/FlashProve: A research prototype for zero-knowledge proofs of AI inference. Not maintained.](GitHub-anthropics-FlashProve-A-research-prototype-for-zero-knowledge-proofs-of-AI-inference-Not-maintained--5378dad3a82e4415.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--c83f714f184f69d0.md)
 - [GitHub - anthropics/rattle](GitHub-anthropics-rattle--496e24f305498e1d.md)
