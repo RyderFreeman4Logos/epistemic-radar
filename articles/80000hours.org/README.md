@@ -1,5 +1,6 @@
 # 80000hours.org
 
+- [Buck Shlegeris on controlling AI that wants to take over – so we can use it anyway | 80,000 Hours](Buck-Shlegeris-on-controlling-AI-that-wants-to-take-over-so-we-can-use-it-anyway-80-000-Hours--080a9293f4907b34.md)
 - [Carl Shulman on the economy and national security after AGI (Part 1) | 80,000 Hours](Carl-Shulman-on-the-economy-and-national-security-after-AGI-Part-1-80-000-Hours--79a9f5ec81454c66.md)
 - [Holden Karnofsky on how AIs might take over even if they’re no smarter than humans, and his 4-part playbook for AI risk | 80,000 Hours](Holden-Karnofsky-on-how-AIs-might-take-over-even-if-they-re-no-smarter-than-humans-and-his-4-part-playbook-for-AI-risk-8--2cf98dfc78d5ae19.md)
 - [Jan Leike on OpenAI's massive push to make superintelligence safe in 4 years or less | 80,000 Hours](Jan-Leike-on-OpenAI-s-massive-push-to-make-superintelligence-safe-in-4-years-or-less-80-000-Hours--78b8b124dc82e737.md)
