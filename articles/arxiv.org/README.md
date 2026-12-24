@@ -123,6 +123,7 @@
 - [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](LiteCa-Memory-Efficient-Feature-Caching-for-Diffusion-Acceleration--c07fc365b3356b1d.md)
 - [Live Imitation: Robot Learning in Minutes](Live-Imitation-Robot-Learning-in-Minutes--51cbd113435580ea.md)
 - [LoRA Learns Less and Forgets Less](LoRA-Learns-Less-and-Forgets-Less--4fe853316d06c5ad.md)
+- [Log analysis is necessary for credible evaluation](Log-analysis-is-necessary-for-credible-evaluation--d7f769b631c45128.md)
 - [LongCat-Flash Technical Report](LongCat-Flash-Technical-Report--2f9e16d8a61db433.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--325e7dad5589771d.md)
 - [LoopD: Diffusion Drafting for Looped Language Models](LoopD-Diffusion-Drafting-for-Looped-Language-Models--9ce999da4100aac3.md)

@@ -2,6 +2,7 @@
 
 - [@elonmusk and @twitter: The problem with social media is misaligned recommendation systems, not free speech](elonmusk-and-twitter-The-problem-with-social-media-is-misaligned-recommendation-systems-not-free-speech--ea1a3b74dc72ff3b.md)
 - [AI, innovation, and welfare: A conversation with Joseph E. Stiglitz](AI-innovation-and-welfare-A-conversation-with-Joseph-E-Stiglitz--8185304cfc8e7d9f.md)
+- [Aligned with whom? Direct and social goals for AI systems](Aligned-with-whom-Direct-and-social-goals-for-AI-systems--ef47ac213699fabb.md)
 - [ChatGPT and the future of work](ChatGPT-and-the-future-of-work--8cd40aac3033bf75.md)
 - [Exploring the impact of language models on cognitive automation with David Autor, ChatGPT, and Claude](Exploring-the-impact-of-language-models-on-cognitive-automation-with-David-Autor-ChatGPT-and-Claude--652a3b3ddb98e8eb.md)
 - [Flipped learning: What is it, and when is it effective?](Flipped-learning-What-is-it-and-when-is-it-effective--8988d6e88dad6439.md)

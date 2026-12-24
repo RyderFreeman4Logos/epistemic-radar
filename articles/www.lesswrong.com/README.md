@@ -41,6 +41,7 @@
 - [Fake Utility Functions — LessWrong](Fake-Utility-Functions-LessWrong--677c1223aaa48489.md)
 - [Fear and hate impair truth-seeking in AI discourse — LessWrong](Fear-and-hate-impair-truth-seeking-in-AI-discourse-LessWrong--f965628f5e811238.md)
 - [Fighting a Rearguard Action Against the Truth — LessWrong](Fighting-a-Rearguard-Action-Against-the-Truth-LessWrong--121f31e079e72731.md)
+- [Fitness-Seekers: Generalizing the Reward-Seeking Threat Model — LessWrong](Fitness-Seekers-Generalizing-the-Reward-Seeking-Threat-Model-LessWrong--6acf2ba7d9bafcce.md)
 - [Fitness-seeking AIs](Fitness-seeking-AIs--a5bd865e51a80693.md)
 - [Ghosts in the Machine — LessWrong](Ghosts-in-the-Machine-LessWrong--1e1787824a6a7343.md)
 - [Goal-Completeness is like Turing-Completeness for AGI — LessWrong](Goal-Completeness-is-like-Turing-Completeness-for-AGI-LessWrong--5f76c19dedc39673.md)

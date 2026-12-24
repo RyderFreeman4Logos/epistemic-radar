@@ -24,6 +24,7 @@
 - [ALDRISE/DeepSeek-V4.1-Flash-1214-ALDRISE-SM121 · Hugging Face](ALDRISE-DeepSeek-V4-1-Flash-1214-ALDRISE-SM121-Hugging-Face--b729fd1929b7ff9f.md)
 - [ALDRISE/Qwen4-35B-A3B-ALDRISE-SM121 · Hugging Face](ALDRISE-Qwen4-35B-A3B-ALDRISE-SM121-Hugging-Face--40f2262082a77bd6.md)
 - [Abiray/Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF · Hugging Face](Abiray-Qwen4-35B-A3B-Uncensored-abliterated-i1-GGUF-Hugging-Face--04052329c45979aa.md)
+- [AceCoder - a TIGER-Lab Collection](AceCoder-a-TIGER-Lab-Collection--1b5729168f365a2c.md)
 - [Akahsizrr/voltron-1.4-mini · Hugging Face](Akahsizrr-voltron-1-4-mini-Hugging-Face--a2ca414f05c46320.md)
 - [Akahsizrr/voltron-1.4-mini-GGUF · Hugging Face](Akahsizrr-voltron-1-4-mini-GGUF-Hugging-Face--3ee860d9bc5e228b.md)
 - [Amazon-FMR/Ergo · Hugging Face](Amazon-FMR-Ergo-Hugging-Face--c3885bfd56234a6b.md)
