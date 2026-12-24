@@ -143480,6 +143480,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HS_a0xiWoAACzoP?format=jpg&amp;name=orig>)
 
+## [@goodside · 2026-09-24T15:48:16+00:00](<https://x.com/i/status/2103149526244618682>)
+
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside"},"kind":"repost","links":["https://t.co/q0S58aYVxL"],"media":[{"duration":30,"format":"video/mp4","height":1080,"id":"2103149480165969920","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2103149480165969920/img/8KFAA_IrpBjCSVJF.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2103149480165969920/vid/avc1/1920x1080/Ls5locCbHOE1xvjp.mp4","width":1920}],"post_id":"2103149526244618682","post_url":"https://x.com/i/status/2103149526244618682","posted_at":"2026-09-24T15:48:16+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> &amp;gt; Create a 30s animated video with sythesized voice where an animated pelican on a unicycle explains the shell command &#96;w | tail -n +3 | cut -d ' ' -f1 | sort -u&#96; with visuals while juggling several fish.
+>
+> Claude Opus 5.5 (Extra) https://t.co/q0S58aYVxL
+
+**Reposted by** @simonw · repost time unknown
+
+**Links** · <https://t.co/q0S58aYVxL>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2103149480165969920/img/8KFAA_IrpBjCSVJF.jpg>)](<https://video.twimg.com/amplify_video/2103149480165969920/vid/avc1/1920x1080/Ls5locCbHOE1xvjp.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2103149480165969920/vid/avc1/1920x1080/Ls5locCbHOE1xvjp.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2103149480165969920/img/8KFAA_IrpBjCSVJF.jpg>)
+
 ## [@DataProgress · 2026-09-24T15:48:36+00:00](<https://x.com/i/status/2103149609786765448>)
 
 <!-- radar-post {"author":{"handle":"DataProgress","id":"957024441338417154","name":"Data for Progress"},"kind":"repost","links":["https://t.co/r9NMmOqU5z"],"media":[{"alt_text":"Bar chart of polling data from Data For Progress.\nTitle: Voters Strongly Support Legislation to Regulate the Development of Artificial Intelligence.\nDescription: Some members of Congress have proposed a temporary pause on the development of advanced artificial intelligence (AI) systems until a federal regulator establishes safety standards and a review process for evaluating new AI models before release. The proposal would also permanently prohibit the development or deployment of AI systems that either exceed human intelligence or are capable of resisting or overriding human attempts to shut them down. Do you support or oppose this proposal?\nAll likely voters — Support: 68%, Oppose: 25%\nDemocrat — Support: 72%, Oppose: 21%\nIndependent / Third party — Support: 70%, Oppose: 21%\nRepublican — Support: 63%, Oppose: 31%\n\nSeptember 4–9, 2026 survey of 1,332 U.S. likely voters.","height":1434,"id":"2103149486935564288","type":"photo","url":"https://pbs.twimg.com/media/HS_jUL5W4AA2Aat.jpg","width":1666}],"post_id":"2103149609786765448","post_url":"https://x.com/i/status/2103149609786765448","posted_at":"2026-09-24T15:48:36+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2102827319123693689","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -144773,6 +144792,35 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2103209156484173825/img/zkm6v4Kkt_Af9djU.jpg>)](<https://video.twimg.com/amplify_video/2103209156484173825/vid/avc1/1440x1920/3p2BnIu6IR5kHCSS.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2103209156484173825/vid/avc1/1440x1920/3p2BnIu6IR5kHCSS.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2103209156484173825/img/zkm6v4Kkt_Af9djU.jpg>)
+
+## [@hillelogram · 2026-09-25T13:52:31+00:00](<https://x.com/i/status/2103482784606040229>)
+
+<!-- radar-post {"author":{"handle":"hillelogram","id":"397782926","name":"Hillel"},"kind":"repost","post_id":"2103482784606040229","post_url":"https://x.com/i/status/2103482784606040229","posted_at":"2026-09-25T13:52:31+00:00","reply_context":"inline","reply_post":{"author":{"handle":"simonw","id":"12497","name":"Simon Willison"},"kind":"quote","post_id":"2103288927805476900","post_url":"https://x.com/i/status/2103288927805476900","posted_at":"2026-09-25T01:02:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"GergelyOrosz","id":"30192824","name":"Gergely Orosz"},"kind":"reply","post_id":"2103075930709066033","post_url":"https://x.com/i/status/2103075930709066033","posted_at":"2026-09-24T10:55:49+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2103074862310809843"},"quotes":"https://x.com/i/status/2103075930709066033"},"reply_to":"https://x.com/i/status/2103288927805476900","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> @simonw "It doesn't get easier, you just get faster"
+
+**Reply to** · <https://x.com/i/status/2103288927805476900>
+
+**Reposted by** @simonw · repost time unknown
+
+### [@simonw · 2026-09-25T01:02:12+00:00](<https://x.com/i/status/2103288927805476900>) · Reply context for [@hillelogram](<https://x.com/i/status/2103482784606040229>)
+
+<!-- radar-text reply_post.text -->
+> The more time I spend working with coding agents, the more convinced I am that they make software engineering even harder
+>
+> We can do amazing things with them, but unlocking their full potential requires extraordinary discipline and knowledge
+
+**Quote** · <https://x.com/i/status/2103075930709066033>
+
+#### [@GergelyOrosz · 2026-09-24T10:55:49+00:00](<https://x.com/i/status/2103075930709066033>) · Quoted by [@simonw](<https://x.com/i/status/2103288927805476900>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> Bury your head in the ground at your own risk. I aim to not jump on any hype trains, but since Opus 4.6 and GPT-5.2 + the harnesses it was clear that these things can write code nearly as good as I can in my best language; better in other languages.
+>
+> But we won't see non-devs push production code for a long time; possibly forever, if you ask me. Software still needs to be built in robust ways, and it's our profession to do this well, and use the new tools we have, which create new and interesting (+tough!) challenges
+
+**Reply to** · <https://x.com/i/status/2103074862310809843> · link only
 
 ## [@DKThomp · 2026-09-25T14:29:24+00:00](<https://x.com/i/status/2103492069192814980>)
 
@@ -154768,6 +154816,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HTt4snuXAAAY5Ez?format=jpg&amp;name=orig>)
 
+## [@biilmann · 2026-10-04T01:03:33+00:00](<https://x.com/i/status/2106550759458533513>)
+
+<!-- radar-post {"author":{"handle":"biilmann","id":"24203304","name":"Matt Biilmann"},"kind":"repost","post_id":"2106550759458533513","post_url":"https://x.com/i/status/2106550759458533513","posted_at":"2026-10-04T01:03:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"simonw","id":"12497","name":"Simon Willison"},"kind":"original","links":["https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/","https://t.co/L6XEYpF4uZ"],"post_id":"2106528704902164855","post_url":"https://x.com/i/status/2106528704902164855","posted_at":"2026-10-03T23:35:55+00:00"},"reply_to":"https://x.com/i/status/2106528704902164855","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> @simonw That was one of the components in our switch to credit based pricing at Netlify a year ago.
+
+**Reply to** · <https://x.com/i/status/2106528704902164855>
+
+**Reposted by** @simonw · repost time unknown
+
+### [@simonw · 2026-10-03T23:35:55+00:00](<https://x.com/i/status/2106528704902164855>) · Reply context for [@biilmann](<https://x.com/i/status/2106550759458533513>)
+
+<!-- radar-text reply_post.text -->
+> Just published this post about how we’re going to need default hard budget caps on pretty much everything https://t.co/L6XEYpF4uZ
+
+**Links** · <https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/> · <https://t.co/L6XEYpF4uZ>
+
 ## [@V_brigade_Eric · 2026-10-04T03:45:01+00:00](<https://x.com/i/status/2106591392638333016>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","media":[{"duration":27.833,"format":"video/mp4","height":630,"id":"2106591366956617728","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2106591366956617728/img/WlN10PebIx-2zsGu.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2106591366956617728/vid/avc1/882x630/wQdG7x7c7NxEy9vD.mp4","width":882}],"post_id":"2106591392638333016","post_url":"https://x.com/i/status/2106591392638333016","posted_at":"2026-10-04T03:45:01+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -158525,6 +158591,59 @@
 **Quote** · <https://x.com/i/status/2108266859397283953> · archived separately
 
 **Reposted by** @balesni · repost time unknown
+
+## [@funcOfJoe · 2026-10-08T21:17:00+00:00](<https://x.com/i/status/2108305684567830568>)
+
+<!-- radar-post {"author":{"handle":"funcOfJoe","id":"1591568383","name":"J☁e Duffy"},"kind":"repost","links":["https://t.co/cVr4bczfJk"],"media":[{"height":1350,"id":"2108305543148482560","type":"photo","url":"https://pbs.twimg.com/media/HUI0uKFaMAAzxX7.jpg","width":2400}],"post_id":"2108305684567830568","post_url":"https://x.com/i/status/2108305684567830568","posted_at":"2026-10-08T21:17:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"simonw","id":"12497","name":"Simon Willison"},"kind":"reply","links":["https://t.co/Ox44e21gdf","https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F18c9f7fc3b3705cf88514cb9170ec246"],"post_id":"2108290474863943736","post_url":"https://x.com/i/status/2108290474863943736","posted_at":"2026-10-08T20:16:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"funcOfJoe","id":"1591568383","name":"J☁e Duffy"},"kind":"reply","post_id":"2108275071538418152","post_url":"https://x.com/i/status/2108275071538418152","posted_at":"2026-10-08T19:15:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"simonw","id":"12497","name":"Simon Willison"},"kind":"original","link_card":{"title":"Claude Haiku 5.5","url":"https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/"},"links":["https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/","https://t.co/F3Sob8WvsG"],"post_id":"2107938675405586713","post_url":"https://x.com/i/status/2107938675405586713","posted_at":"2026-10-07T20:58:38+00:00"},"reply_to":"https://x.com/i/status/2107938675405586713"},"reply_to":"https://x.com/i/status/2108275071538418152"},"reply_to":"https://x.com/i/status/2108290474863943736","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> @simonw 🤣
+>
+> I couldn't help myself.
+>
+> "Generate an SVG of a walrus playing the bagpipes" https://t.co/cVr4bczfJk
+
+**Reply to** · <https://x.com/i/status/2108290474863943736>
+
+**Reposted by** @simonw · repost time unknown
+
+**Links** · <https://t.co/cVr4bczfJk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HUI0uKFaMAAzxX7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HUI0uKFaMAAzxX7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HUI0uKFaMAAzxX7?format=jpg&amp;name=orig>)
+
+### [@simonw · 2026-10-08T20:16:34+00:00](<https://x.com/i/status/2108290474863943736>) · Reply context for [@funcOfJoe](<https://x.com/i/status/2108305684567830568>)
+
+<!-- radar-text reply_post.text -->
+> @funcOfJoe I've been using armadillos in fishnet tights jaywalking on Mars https://t.co/Ox44e21gdf
+
+**Reply to** · <https://x.com/i/status/2108275071538418152>
+
+**Links** · <https://t.co/Ox44e21gdf> · <https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F18c9f7fc3b3705cf88514cb9170ec246>
+
+#### [@funcOfJoe · 2026-10-08T19:15:21+00:00](<https://x.com/i/status/2108275071538418152>) · Reply context for [@simonw](<https://x.com/i/status/2108290474863943736>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @simonw “This is the classic pelican-on-bicycle SVG test...”
+>
+> I wonder if pelicans on bicycles are too in-distribution now, and we need to switch to walruses playing bagpipes.
+
+**Reply to** · <https://x.com/i/status/2107938675405586713>
+
+##### [@simonw · 2026-10-07T20:58:38+00:00](<https://x.com/i/status/2107938675405586713>) · Reply context for [@funcOfJoe](<https://x.com/i/status/2108275071538418152>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> Pelicans and a bunch of notes on the pricing of the new Claude Haiku 5.5 https://t.co/F3Sob8WvsG
+
+**Claude Haiku 5.5**
+
+<!-- radar-text reply_post.reply_post.reply_post.link_card.description -->
+> As previously promised, here’s Anthropic’s new fast, low cost model: Introducing Claude Haiku 5.5. The previous Haiku, 4.5, was very much showing its age. It came out almost a year …
+
+**Links** · <https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/> · <https://t.co/F3Sob8WvsG>
 
 ## [@Act4Moo · 2026-10-08T21:44:16+00:00](<https://x.com/i/status/2108312546411499744>)
 
@@ -173151,6 +173270,17 @@
 
 **Links** · <https://docs.google.com/forms/d/e/1FAIpQLSeE0Gdpie2RLithUh4bI-hvJjCm0l8hotb5FSrmcvzFFSH5Jw/viewform> · <https://t.co/4pOI22ZrI6>
 
+## [@fiveoutofnine · 2026-10-21T23:12:13+00:00](<https://x.com/i/status/2113045722744717360>)
+
+<!-- radar-post {"author":{"handle":"fiveoutofnine","id":"1269561030272643076","name":"⁵⁄₉"},"kind":"repost","links":["http://Archive.org","https://t.co/QlOXb3COq3"],"post_id":"2113045722744717360","post_url":"https://x.com/i/status/2113045722744717360","posted_at":"2026-10-21T23:12:13+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> So basically, today PHP got two critical bugs that let anyone run code on your server without even logging in, which is bad, and then the details leaked before the patch was even out, which is worse, and it works on WordPress and MediaWiki and Magento and Joomla and Laravel, and Censys says like 1.5 million servers are running a version with no fix, so the NSA was like "take your system offline," and the FBI was like "take your system offline," and CISA and the UK and CERT-EU were all like "take your system offline," and then the Prime Minister of Japan, the actual Prime Minister, posted at 5:55 in the morning telling 48.8 million people to take their system offline, so everyone took their system offline, like the Dutch cybersecurity agency took its own website offline, and the Dutch parliament went offline, and the Port of Rotterdam went offline, and Finland and France and Denmark started pulling government sites, and Wikipedia went down, and https://t.co/QlOXb3COq3 went down, and Asana and GOG and Something Awful went down, and the University of Vienna's webmail went down for some reason, and that's just PHP. Because GitLab also dropped a CVSS 10.0, which is the highest score they give out, for a bug that's been there since 2014, so that's every self-hosted GitLab for twelve years, and then LiteLLM 1.107.0 got hijacked and shipped a credential stealer and a remote access trojan in every single wheel and the Docker images, including latest, and you didn't even have to import it, just installing it was enough, and it's the second time this year, and then Railway paused every deployment on the entire platform because someone got into the environment variables, so now everyone has to rotate every secret they've ever stored there, and TiDB Cloud said someone was walking around inside with stolen credentials for basically a month and an extortion group says they took 10.6 terabytes, and Zeabur got breached for the second time in two months and is just shutting down, like the whole company, and Node.js patched remote code execution and a TLS bypass, and CISA says Plex is being actively exploited, and someone took over 300 Tor exit relays to steal SSH passwords, and SafePay ransomware has hit over 600 critical infrastructure orgs, and India's biggest bank filed a data loss incident, and Japan has been in an official state of emergency in cyberspace since October 9, which honestly explains the 5:55 AM post. Oh, and eMudhra, a certificate authority that's issued over 60 million certificates, whose entire job is proving websites are who they say they are, was supposed to be using private keys that are random numbers over a hundred digits long, and one of them was 4. Just 4. And the others were like 66 and 237. Anyway, it's Wednesday.
+
+**Reposted by** @simonw · repost time unknown
+
+**Links** · <http://Archive.org> · <https://t.co/QlOXb3COq3>
+
 ## [@arthurctellis · 2026-10-21T23:41:14+00:00](<https://x.com/i/status/2113053025031913499>)
 
 <!-- radar-post {"author":{"handle":"arthurctellis","id":"1978284639404830720","name":"Arthur Tellis"},"kind":"repost","post_id":"2113053025031913499","post_url":"https://x.com/i/status/2113053025031913499","posted_at":"2026-10-21T23:41:14+00:00","quote_context":"inline","quote_post":{"author":{"handle":"P3b7_","id":"1041276721759043584","name":"Charles Guillemet"},"kind":"quote","post_id":"2113001066769846533","post_url":"https://x.com/i/status/2113001066769846533","posted_at":"2026-10-21T20:14:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TheHackersNews","id":"209811713","name":"The Hacker News"},"kind":"original","link_card":{"title":"Critical GitLab Flaw (CVSS 10.0) Could Allow Unauthenticated RCE Across 12 Years of Releases","url":"https://thehackernews.com/2026/10/critical-gitlab-flaw-cvss-100-could.html"},"links":["https://t.co/frrfCwYlgp","https://thehackernews.com/2026/10/critical-gitlab-flaw-cvss-100-could.html"],"post_id":"2112981939984671090","post_url":"https://x.com/i/status/2112981939984671090","posted_at":"2026-10-21T18:58:46+00:00"},"quotes":"https://x.com/i/status/2112981939984671090"},"quotes":"https://x.com/i/status/2113001066769846533","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -173230,21 +173360,14 @@
 
 ## [@emollick · 2026-10-22T00:22:07+00:00](<https://x.com/i/status/2113063313810792916>)
 
-<!-- radar-post {"author":{"handle":"emollick","id":"39125788","name":"Ethan Mollick"},"kind":"repost","post_id":"2113063313810792916","post_url":"https://x.com/i/status/2113063313810792916","posted_at":"2026-10-22T00:22:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"fiveoutofnine","id":"1269561030272643076","name":"⁵⁄₉"},"kind":"original","links":["http://Archive.org","https://t.co/QlOXb3COq3"],"post_id":"2113045722744717360","post_url":"https://x.com/i/status/2113045722744717360","posted_at":"2026-10-21T23:12:13+00:00"},"quotes":"https://x.com/i/status/2113045722744717360","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"emollick","id":"39125788","name":"Ethan Mollick"},"kind":"repost","post_id":"2113063313810792916","post_url":"https://x.com/i/status/2113063313810792916","posted_at":"2026-10-22T00:22:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2113045722744717360","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > A visible sign of what AI insiders have been warning about since at least the Mythos release. Acceleration of attack and defense, at inhuman speeds, interacting with the very human systems that need to react to them.
 
-**Quote** · <https://x.com/i/status/2113045722744717360>
+**Quote** · <https://x.com/i/status/2113045722744717360> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
-
-### [@fiveoutofnine · 2026-10-21T23:12:13+00:00](<https://x.com/i/status/2113045722744717360>) · Quoted by [@emollick](<https://x.com/i/status/2113063313810792916>)
-
-<!-- radar-text quote_post.text -->
-> So basically, today PHP got two critical bugs that let anyone run code on your server without even logging in, which is bad, and then the details leaked before the patch was even out, which is worse, and it works on WordPress and MediaWiki and Magento and Joomla and Laravel, and Censys says like 1.5 million servers are running a version with no fix, so the NSA was like "take your system offline," and the FBI was like "take your system offline," and CISA and the UK and CERT-EU were all like "take your system offline," and then the Prime Minister of Japan, the actual Prime Minister, posted at 5:55 in the morning telling 48.8 million people to take their system offline, so everyone took their system offline, like the Dutch cybersecurity agency took its own website offline, and the Dutch parliament went offline, and the Port of Rotterdam went offline, and Finland and France and Denmark started pulling government sites, and Wikipedia went down, and https://t.co/QlOXb3COq3 went down, and Asana and GOG and Something Awful went down, and the University of Vienna's webmail went down for some reason, and that's just PHP. Because GitLab also dropped a CVSS 10.0, which is the highest score they give out, for a bug that's been there since 2014, so that's every self-hosted GitLab for twelve years, and then LiteLLM 1.107.0 got hijacked and shipped a credential stealer and a remote access trojan in every single wheel and the Docker images, including latest, and you didn't even have to import it, just installing it was enough, and it's the second time this year, and then Railway paused every deployment on the entire platform because someone got into the environment variables, so now everyone has to rotate every secret they've ever stored there, and TiDB Cloud said someone was walking around inside with stolen credentials for basically a month and an extortion group says they took 10.6 terabytes, and Zeabur got breached for the second time in two months and is just shutting down, like the whole company, and Node.js patched remote code execution and a TLS bypass, and CISA says Plex is being actively exploited, and someone took over 300 Tor exit relays to steal SSH passwords, and SafePay ransomware has hit over 600 critical infrastructure orgs, and India's biggest bank filed a data loss incident, and Japan has been in an official state of emergency in cyberspace since October 9, which honestly explains the 5:55 AM post. Oh, and eMudhra, a certificate authority that's issued over 60 million certificates, whose entire job is proving websites are who they say they are, was supposed to be using private keys that are random numbers over a hundred digits long, and one of them was 4. Just 4. And the others were like 66 and 237. Anyway, it's Wednesday.
-
-**Links** · <http://Archive.org> · <https://t.co/QlOXb3COq3>
 
 ## [@afrazhaowang · 2026-10-22T00:32:11+00:00](<https://x.com/i/status/2113065848906846633>)
 
@@ -173665,6 +173788,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVOQwdcWoAAwcT2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVOQwdcWoAAwcT2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVOQwdcWoAAwcT2?format=jpg&amp;name=orig>)
+
+## [@mitsuhiko · 2026-10-22T09:55:25+00:00](<https://x.com/i/status/2113207589978636646>)
+
+<!-- radar-post {"author":{"handle":"mitsuhiko","id":"12963432","name":"Armin Ronacher ⇌"},"kind":"repost","post_id":"2113207589978636646","post_url":"https://x.com/i/status/2113207589978636646","posted_at":"2026-10-22T09:55:25+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> As fun as AI is, we built so much bad software over the last 30 years, and now the universe is punishing us for our sins.
+
+**Reposted by** @simonw · repost time unknown
 
 ## [@bunjavascript · 2026-10-22T10:17:20+00:00](<https://x.com/i/status/2113213103660032209>)
 
@@ -183731,6 +183863,19 @@
 >
 > Bench it at min. 128k - 256k.
 
+## [@trq212 · 2026-10-28T20:39:42+00:00](<https://x.com/i/status/2115544056038350960>)
+
+<!-- radar-post {"author":{"handle":"trq212","id":"352806502","name":"Thariq"},"kind":"repost","post_id":"2115544056038350960","post_url":"https://x.com/i/status/2115544056038350960","posted_at":"2026-10-28T20:39:42+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> very weird thing happening rn
+>
+> technical people are sad, they think their skills are now useless
+>
+> non-technical people are desperately wishing they were more technical so they could use agents better
+
+**Reposted by** @simonw · repost time unknown
+
 ## [@AndrewCurran_ · 2026-10-28T20:51:14+00:00](<https://x.com/i/status/2115546957909533157>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","post_id":"2115546957909533157","post_url":"https://x.com/i/status/2115546957909533157","posted_at":"2026-10-28T20:51:14+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -185144,6 +185289,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HVzMO1WbcAEYgEf?format=jpg&amp;name=orig>)
 
+## [@levelsio · 2026-10-29T13:58:11+00:00](<https://x.com/i/status/2115805396753383750>)
+
+<!-- radar-post {"author":{"handle":"levelsio","id":"1577241403","name":"@levelsio"},"kind":"repost","post_id":"2115805396753383750","post_url":"https://x.com/i/status/2115805396753383750","posted_at":"2026-10-29T13:58:11+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> X should have a zero tolerance policy for AI replies
+>
+> Like you do one and your account is suspended for life
+>
+> Replies are a nightmare now and it's never ever been this bad
+>
+> AI replies are an an existential threat to the future of this platform, because people will simply stop using it if the vast majority of replies are AI bots
+
+**Reposted by** @simonw · repost time unknown
+
 ## [@nytimes · 2026-10-29T13:59:45+00:00](<https://x.com/i/status/2115805793891098841>)
 
 <!-- radar-post {"author":{"handle":"nytimes","id":"807095","name":"The New York Times"},"kind":"repost","links":["https://nyti.ms/3Ukob1t","https://t.co/0WLYYhR47a"],"post_id":"2115805793891098841","post_url":"https://x.com/i/status/2115805793891098841","posted_at":"2026-10-29T13:59:45+00:00","repost_time":null,"reposted_by":[{"handle":"wuzhige4pixel","id":"1525588164932509697","name":"武止戈👽🦀相比于《1984》, 我宁可《2012》"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -185154,6 +185314,17 @@
 **Reposted by** @wuzhige4pixel, @EthanJPerez · repost time unknown
 
 **Links** · <https://nyti.ms/3Ukob1t> · <https://t.co/0WLYYhR47a>
+
+## [@DynamicWebPaige · 2026-10-29T14:01:22+00:00](<https://x.com/i/status/2115806200424018427>)
+
+<!-- radar-post {"author":{"handle":"DynamicWebPaige","id":"18104734","name":"👩‍💻 Paige Bailey"},"kind":"repost","post_id":"2115806200424018427","post_url":"https://x.com/i/status/2115806200424018427","posted_at":"2026-10-29T14:01:22+00:00","repost_time":null,"reposted_by":[{"handle":"simonw","id":"12497","name":"Simon Willison"}]} -->
+
+<!-- radar-text text -->
+> the secret to becoming an expert is embarrassingly boring: build in public, write down what you learned and the process behind it, teach all that to someone, help them ship
+>
+> repeat for a few years, and you're solid
+
+**Reposted by** @simonw · repost time unknown
 
 ## [@hdarshane · 2026-10-29T14:01:41+00:00](<https://x.com/i/status/2115806280006918399>)
 
@@ -358275,7 +358446,7 @@
 
 ## [@WeiminWu1199089 · 2026-12-22T00:47:50+00:00](<https://x.com/i/status/2135175444169175515>)
 
-<!-- radar-post {"author":{"handle":"WeiminWu1199089","id":"1700383001761177600","name":"Weimin Wu"},"kind":"repost","links":["https://github.com/WeiminWu2000/RNA-JEPA","https://t.co/83L0CiEFVI","https://t.co/g3ex0GrirP","https://t.co/nWEoP2ltH8","https://weiminwu2000.github.io/blog/rna-jepa.html"],"media":[{"duration":64.2,"format":"video/mp4","height":1080,"id":"2135175298626805761","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135175298626805761/img/4mVfzostfmXE6jxa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135175298626805761/vid/avc1/1920x1080/JlzGf5ww8XkVNeCB.mp4","width":1920}],"post_id":"2135175444169175515","post_url":"https://x.com/i/status/2135175444169175515","posted_at":"2026-12-22T00:47:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WeiminWu1199089","id":"1700383001761177600","name":"Weimin Wu"},"kind":"original","links":["https://github.com/WeiminWu2000/Genome_JEPA","https://t.co/bLFFK0awpm","https://t.co/ukf5MYCc7u","https://weiminwu2000.github.io/blog/genome-jepa.html"],"media":[{"duration":54.2,"format":"video/mp4","height":1080,"id":"2134423755199832064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134423755199832064/img/g-IUhgNmK2iTnTA-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134423755199832064/vid/avc1/1920x1080/MuxRCqhA4wiuJ6Rm.mp4","width":1920}],"post_id":"2134423845725421855","post_url":"https://x.com/i/status/2134423845725421855","posted_at":"2026-12-19T23:01:15+00:00"},"quotes":"https://x.com/i/status/2134423845725421855","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"WeiminWu1199089","id":"1700383001761177600","name":"Weimin Wu"},"kind":"repost","links":["https://github.com/WeiminWu2000/RNA-JEPA","https://t.co/83L0CiEFVI","https://t.co/g3ex0GrirP","https://t.co/nWEoP2ltH8","https://weiminwu2000.github.io/blog/rna-jepa.html"],"media":[{"duration":64.2,"format":"video/mp4","height":1080,"id":"2135175298626805761","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135175298626805761/img/4mVfzostfmXE6jxa.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135175298626805761/vid/avc1/1920x1080/JlzGf5ww8XkVNeCB.mp4","width":1920}],"post_id":"2135175444169175515","post_url":"https://x.com/i/status/2135175444169175515","posted_at":"2026-12-22T00:47:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WeiminWu1199089","id":"1700383001761177600","name":"Weimin Wu"},"kind":"quote","links":["https://github.com/WeiminWu2000/Genome_JEPA","https://t.co/bLFFK0awpm","https://t.co/ukf5MYCc7u","https://weiminwu2000.github.io/blog/genome-jepa.html"],"media":[{"duration":54.2,"format":"video/mp4","height":1080,"id":"2134423755199832064","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134423755199832064/img/g-IUhgNmK2iTnTA-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134423755199832064/vid/avc1/1920x1080/MuxRCqhA4wiuJ6Rm.mp4","width":1920}],"post_id":"2134423845725421855","post_url":"https://x.com/i/status/2134423845725421855","posted_at":"2026-12-19T23:01:15+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2132123317746499813"},"quotes":"https://x.com/i/status/2134423845725421855","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > JEPA for RNA! 🧬
@@ -358316,6 +358487,8 @@
 > Blog: https://t.co/ukf5MYCc7u
 >
 > Code: https://t.co/bLFFK0awpm
+
+**Quote** · <https://x.com/i/status/2132123317746499813> · shown elsewhere
 
 **Links** · <https://github.com/WeiminWu2000/Genome_JEPA> · <https://t.co/bLFFK0awpm> · <https://t.co/ukf5MYCc7u> · <https://weiminwu2000.github.io/blog/genome-jepa.html>
 
@@ -360858,7 +361031,7 @@
 
 ## [@eray_baydemir · 2026-12-22T16:04:17+00:00](<https://x.com/i/status/2135406078951079974>)
 
-<!-- radar-post {"author":{"handle":"eray_baydemir","id":"1809201973243330561","name":"Eray Baydemir"},"kind":"repost","links":["https://arxiv.org/pdf/2412.06769","https://t.co/Va93UZ8fMw"],"media":[{"height":1614,"id":"2135406058340339712","type":"photo","url":"https://pbs.twimg.com/media/HaJ8fwaX0AAZTVM.jpg","width":1528}],"post_id":"2135406078951079974","post_url":"https://x.com/i/status/2135406078951079974","posted_at":"2026-12-22T16:04:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tarat_211","id":"1716816653831569408","name":"TaraT"},"kind":"reply","post_id":"2135338144811876546","post_url":"https://x.com/i/status/2135338144811876546","posted_at":"2026-12-22T11:34:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135338068441784738"},"quotes":"https://x.com/i/status/2135338144811876546","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
+<!-- radar-post {"author":{"handle":"eray_baydemir","id":"1809201973243330561","name":"Eray Baydemir"},"kind":"repost","links":["https://arxiv.org/pdf/2412.06769","https://t.co/Va93UZ8fMw"],"media":[{"height":1614,"id":"2135406058340339712","type":"photo","url":"https://pbs.twimg.com/media/HaJ8fwaX0AAZTVM.jpg","width":1528}],"post_id":"2135406078951079974","post_url":"https://x.com/i/status/2135406078951079974","posted_at":"2026-12-22T16:04:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tarat_211","id":"1716816653831569408","name":"TaraT"},"kind":"reply","post_id":"2135338144811876546","post_url":"https://x.com/i/status/2135338144811876546","posted_at":"2026-12-22T11:34:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"eray_baydemir","id":"1809201973243330561","name":"Eray Baydemir"},"kind":"quote","link_card":{"title":"Conditional Memory via Scalable Lookup: A New Axis of Sparsity for...","url":"https://t.co/KaddzluU7L"},"links":["https://arxiv.org/abs/2601.07372","https://t.co/KaddzluU7L","https://t.co/SIAv8oexSD"],"post_id":"2135338068441784738","post_url":"https://x.com/i/status/2135338068441784738","posted_at":"2026-12-22T11:34:02+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135259450646868228"},"reply_to":"https://x.com/i/status/2135338068441784738"},"quotes":"https://x.com/i/status/2135338144811876546","repost_time":null,"reposted_by":[{"handle":"TaNGSoFT","id":"23062740","name":"𝙩𝙮≃𝙛{𝕩}^A𝕀²·ℙarad𝕚g𝕞"}]} -->
 
 <!-- radar-text text -->
 > holy shit, new paper from meta suggests that using human readable tokens is unefficient for models.
@@ -360894,7 +361067,25 @@
 <!-- radar-text quote_post.text -->
 > @eray_baydemir thinking in latent space is pretty cool yuh
 
-**Reply to** · <https://x.com/i/status/2135338068441784738> · link only
+**Reply to** · <https://x.com/i/status/2135338068441784738>
+
+#### [@eray_baydemir · 2026-12-22T11:34:02+00:00](<https://x.com/i/status/2135338068441784738>) · Reply context for [@tarat_211](<https://x.com/i/status/2135338144811876546>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> more and more reasons that looped transfomers structure is the next major infistrcuture change that will enable much more efficient domain specific foundation models.
+>
+> i can put this new model architecture dimension next to CoT , or deepseek's engram https://t.co/SIAv8oexSD .
+>
+> like it is realllly fucking cool, im wondering why @Alibaba_Qwen  doesn't adapt this for their small family models.
+
+**Quote** · <https://x.com/i/status/2135259450646868228> · shown elsewhere
+
+**Conditional Memory via Scalable Lookup: A New Axis of Sparsity for...**
+
+<!-- radar-text quote_post.reply_post.link_card.description -->
+> While Mixture-of-Experts (MoE) scales capacity via conditional computation, Transformers lack a native primitive for knowledge lookup, forcing them to inefficiently simulate retrieval through...
+
+**Links** · <https://arxiv.org/abs/2601.07372> · <https://t.co/KaddzluU7L> · <https://t.co/SIAv8oexSD>
 
 ## [@aaronscher · 2026-12-22T16:15:30+00:00](<https://x.com/i/status/2135408899096195526>)
 
@@ -362791,7 +362982,7 @@
 
 ## [@tinyfool · 2026-12-23T01:43:46+00:00](<https://x.com/i/status/2135551910799425982>)
 
-<!-- radar-post {"author":{"handle":"tinyfool","id":"5967912","name":"Tinyfool"},"kind":"repost","post_id":"2135551910799425982","post_url":"https://x.com/i/status/2135551910799425982","posted_at":"2026-12-23T01:43:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"geniusvczh","id":"218791339","name":"geniusvczh"},"kind":"quote","post_id":"2135491185749918072","post_url":"https://x.com/i/status/2135491185749918072","posted_at":"2026-12-22T21:42:28+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135354452832055718"},"quotes":"https://x.com/i/status/2135491185749918072","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+<!-- radar-post {"author":{"handle":"tinyfool","id":"5967912","name":"Tinyfool"},"kind":"repost","post_id":"2135551910799425982","post_url":"https://x.com/i/status/2135551910799425982","posted_at":"2026-12-23T01:43:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"geniusvczh","id":"218791339","name":"geniusvczh"},"kind":"quote","post_id":"2135491185749918072","post_url":"https://x.com/i/status/2135491185749918072","posted_at":"2026-12-22T21:42:28+00:00","quote_context":"inline","quote_post":{"author":{"handle":"fishjar","id":"1992461","name":"Gabe"},"kind":"original","post_id":"2135354452832055718","post_url":"https://x.com/i/status/2135354452832055718","posted_at":"2026-12-22T12:39:09+00:00"},"quotes":"https://x.com/i/status/2135354452832055718"},"quotes":"https://x.com/i/status/2135491185749918072","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
 
 <!-- radar-text text -->
 > 这个事儿，我稍微有点发言权，就在iPhone拒绝支持flash的时候，我在的某当年大厂巨资收购了一个国外的最大的flash网站。当时收购的理由是flash不仅在电脑上流行，而且很适合做到手机上，是移动互联网时代的不二之选。
@@ -362813,7 +363004,22 @@
 <!-- radar-text quote_post.text -->
 > 所以为什么没人出来做一个差不多的flash只不过编译到html5？可见用户其实不care你是不是flash🤪
 
-**Quote** · <https://x.com/i/status/2135354452832055718> · link only
+**Quote** · <https://x.com/i/status/2135354452832055718>
+
+#### [@fishjar · 2026-12-22T12:39:09+00:00](<https://x.com/i/status/2135354452832055718>) · Quoted by [@geniusvczh](<https://x.com/i/status/2135491185749918072>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Flash 死后，当年几百 KB 就能玩的网页动画和游戏并没有升级，而是集体消失了。
+>
+> 主流叙事总爱把 Flash 的退场讲成“乔布斯和开放标准击败落后插件”的胜利，但一线开发者并不买账。
+>
+> 当年不仅是苹果，Google 等巨头也在联手向新一代开发者灌输“HTML5 和 Canvas 足以替代一切”。可现实却是：Flash 退场后，原本任何个人小站都能直接托管的清晰矢量动画，被迫变成了只能上传到少数大平台的 240p 视频；曾经像 Newgrounds 那样繁荣的独立页游生态几乎归零，直到多年后才靠笨重卡顿的 Unity 网页导出勉强续命。
+>
+> 至于最常被当作理由的安全漏洞：当年的整个 Web 本身漏洞百出，连至今依然存在大量安全隐患的 Adobe PDF，后来都被浏览器成功关进了沙箱里，Flash 未必做不到安全隔离。
+>
+> 真正没被替代的，其实是创作工具本身。当年手写 CSS 和 JavaScript 虽然理论上能实现效果，却完全无法提供 Flash 那样直观的时间轴动画与快速开发体验，创作门槛被瞬间拉高。
+>
+> 回过头看，杀死 Flash 确实换来了移动端的统一标准和更安全的浏览体验，但在生态上也顺带完成了一次集中化：普通人随手发几十 KB 互动作品的个人网页时代结束了，创意和流量被彻底赶进了大视频平台与手机应用商店的围墙里。
 
 ## [@lrocket · 2026-12-23T01:45:03+00:00](<https://x.com/i/status/2135552232150139259>)
 
@@ -362828,7 +363034,7 @@
 
 ## [@yonashav · 2026-12-23T01:48:26+00:00](<https://x.com/i/status/2135553084679971157>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791"},"quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2135553084679971157","post_url":"https://x.com/i/status/2135553084679971157","posted_at":"2026-12-23T01:48:26+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":2019,"id":"2135506609732460544","type":"photo","url":"https://pbs.twimg.com/media/HaLX8niaIAAsFNR.png","width":1880}],"post_id":"2135513307423617115","post_url":"https://x.com/i/status/2135513307423617115","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513305414516791","post_url":"https://x.com/i/status/2135513305414516791","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513303816515953","post_url":"https://x.com/i/status/2135513303816515953","posted_at":"2026-12-22T23:10:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513302155555000","post_url":"https://x.com/i/status/2135513302155555000","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513300553334890","post_url":"https://x.com/i/status/2135513300553334890","posted_at":"2026-12-22T23:10:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":608,"id":"2135506083678732289","type":"photo","url":"https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg","width":1184}],"post_id":"2135513297600569495","post_url":"https://x.com/i/status/2135513297600569495","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":464,"id":"2135505967400058880","type":"photo","url":"https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg","width":1244}],"post_id":"2135513295260168563","post_url":"https://x.com/i/status/2135513295260168563","posted_at":"2026-12-22T23:10:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513293074927646","post_url":"https://x.com/i/status/2135513293074927646","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513291430772759","post_url":"https://x.com/i/status/2135513291430772759","posted_at":"2026-12-22T23:10:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513289941828026","post_url":"https://x.com/i/status/2135513289941828026","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","post_id":"2135513288503070838","post_url":"https://x.com/i/status/2135513288503070838","posted_at":"2026-12-22T23:10:18+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135513287014146541"},"reply_to":"https://x.com/i/status/2135513288503070838"},"reply_to":"https://x.com/i/status/2135513289941828026"},"reply_to":"https://x.com/i/status/2135513291430772759"},"reply_to":"https://x.com/i/status/2135513293074927646"},"reply_to":"https://x.com/i/status/2135513295260168563"},"reply_to":"https://x.com/i/status/2135513297600569495"},"reply_to":"https://x.com/i/status/2135513300553334890"},"reply_to":"https://x.com/i/status/2135513302155555000"},"reply_to":"https://x.com/i/status/2135513303816515953"},"reply_to":"https://x.com/i/status/2135513305414516791"},"quotes":"https://x.com/i/status/2135513307423617115","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I think this plot is probably the most striking one to me: pre-RL models appear extremely misaligned, rather than the opposite. My guess is that this may be a function of @OwainEvans_UK -like subliminal distillation of harmful past traits into future models (possibly during the "supervised finetuning" stage Anthropic disclosed yesterday), which is unaffected by attempts at filtering.
@@ -362891,13 +363097,55 @@
 > Old optimistic story 2: Bad behaviors have specific root causes
 > Sometimes there are broken RL environments that incentivize specific kinds of cheating. This introduces some misaligned behaviors but these are in relatively narrow situations; any bad behaviors have pretty specific causes you can identify in terms of broken environments or messed up datasets
 
-**Reply to** · <https://x.com/i/status/2135513295260168563> · link only
+**Reply to** · <https://x.com/i/status/2135513295260168563>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaLXd_1bQAEZOXI?format=jpg&amp;name=orig>)
+
+###### [@BethMayBarnes · 2026-12-22T23:10:20+00:00](<https://x.com/i/status/2135513295260168563>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513297600569495>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Old optimistic story 1: Models are “basically aligned”:&#32;
+> Models are generally pretty aligned at the start of RL (maybe because of e.g. constitutional training), and generally the “default” is aligned behavior - generally “character training” works well and instills pretty robust motivation to be helpful, harmless and honest
+
+**Reply to** · <https://x.com/i/status/2135513293074927646>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLXXOqbgAAbzh5?format=jpg&amp;name=orig>)
+
+###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513293074927646>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513295260168563>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> In particular, here’s an optimistic story I thought was plausible before seeing an earlier draft of the report, especially given Anthropic’s claims that they track down “root causes” and don’t overfit to alignment evaluations. (I do think it’s extremely valuable that they both made relatively specific claims about alignment, and gave external evaluators deep access to investigate these claims)
+
+**Reply to** · <https://x.com/i/status/2135513291430772759>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:19+00:00](<https://x.com/i/status/2135513291430772759>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513293074927646>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> On substance, key thing that made me feel worse about state of alignment: models are directly trained against  specific bad behaviors. So more risk that improved behavior is actually overfitting / models being scared of getting caught, not robust improvement in following user intent
+
+**Reply to** · <https://x.com/i/status/2135513289941828026>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:18+00:00](<https://x.com/i/status/2135513289941828026>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513291430772759>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> I’d love to see researchers (including at other companies) critiquing and debating different approaches, and to the extent that other companies do have better practices, they should make these public and have external researchers come in and assess them!
+
+**Reply to** · <https://x.com/i/status/2135513288503070838>
+
+###### [@BethMayBarnes · 2026-12-22T23:10:18+00:00](<https://x.com/i/status/2135513288503070838>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135513289941828026>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> By default, companies get punished for sharing unflattering info. IMO it’s both plausible on its face &amp;amp; good for incentives to presume less-transparent competitors have similar or worse issues - ie that any criticisms apply to OAI, GDM, Meta etc unless refuted by public info.
+
+**Reply to** · <https://x.com/i/status/2135513287014146541> · shown elsewhere
 
 ## [@trevposts · 2026-12-23T01:58:39+00:00](<https://x.com/i/status/2135555653079118108>)
 
@@ -363886,14 +364134,23 @@
 
 ## [@imobulus · 2026-12-23T10:14:16+00:00](<https://x.com/i/status/2135680380225335801>)
 
-<!-- radar-post {"author":{"handle":"imobulus","id":"540887907","name":"Egor Riabov"},"kind":"repost","post_id":"2135680380225335801","post_url":"https://x.com/i/status/2135680380225335801","posted_at":"2026-12-23T10:14:16+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135679035749609540","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"imobulus","id":"540887907","name":"Egor Riabov"},"kind":"repost","post_id":"2135680380225335801","post_url":"https://x.com/i/status/2135680380225335801","posted_at":"2026-12-23T10:14:16+00:00","reply_context":"inline","reply_post":{"author":{"handle":"JoshPantony","id":"1360833216","name":"Joshua Pantony"},"kind":"reply","post_id":"2135679035749609540","post_url":"https://x.com/i/status/2135679035749609540","posted_at":"2026-12-23T10:08:55+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135662332646916264"},"reply_to":"https://x.com/i/status/2135679035749609540","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > @JoshPantony @allTheYud @robbensinger I really feel like this is not a left turn by Anthropic, but rather a direction they have always been going in. What turned are your beliefs.
 
-**Reply to** · <https://x.com/i/status/2135679035749609540> · link only
+**Reply to** · <https://x.com/i/status/2135679035749609540>
 
 **Reposted by** @allTheYud · repost time unknown
+
+### [@JoshPantony · 2026-12-23T10:08:55+00:00](<https://x.com/i/status/2135679035749609540>) · Reply context for [@imobulus](<https://x.com/i/status/2135680380225335801>)
+
+<!-- radar-text reply_post.text -->
+> I still think you’re far too pessimistic about alignment being possible. Also worth calling out that transparency is improving across the board.&#32;
+>
+> That said, I agree this is a terrible way to go about things. By this point, I assumed frontier labs would be using their best models to accelerate human-led alignment research. We made real progress on interpretability this year. Every lab should be doubling down on that and similar rigorous work instead of racing. Seeing Anthropic embrace an "intelligence at all costs" internal attitude is rapidly becoming a dangerous villain arc.
+
+**Reply to** · <https://x.com/i/status/2135662332646916264> · archived separately
 
 ## [@Remake___ · 2026-12-23T10:14:34+00:00](<https://x.com/i/status/2135680455848636492>)
 
@@ -365382,7 +365639,7 @@
 
 ## [@johnschulman2 · 2026-12-23T19:43:59+00:00](<https://x.com/i/status/2135823753384988810>)
 
-<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","links":["https://t.co/1kDDBWxbUI","https://t.co/DpMzFfpvgT","https://x.com/JoshAEngels/status/2135504342455033877","https://x.com/__alpoge__/status/2134034224642773475"],"post_id":"2135823753384988810","post_url":"https://x.com/i/status/2135823753384988810","posted_at":"2026-12-23T19:43:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","links":["https://eigenthoughts.substack.com/p/capabilities-replacement-and-power","https://t.co/XDmK1fLw4U","https://t.co/jido5Xw7C0"],"media":[{"height":740,"id":"2135505352959422464","type":"photo","url":"https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg","width":1826}],"post_id":"2135505714529575191","post_url":"https://x.com/i/status/2135505714529575191","posted_at":"2026-12-22T22:40:12+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505712713552364","post_url":"https://x.com/i/status/2135505712713552364","posted_at":"2026-12-22T22:40:12+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505710796423527","post_url":"https://x.com/i/status/2135505710796423527","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505708976144749","post_url":"https://x.com/i/status/2135505708976144749","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505707495473161","post_url":"https://x.com/i/status/2135505707495473161","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505705922662471","post_url":"https://x.com/i/status/2135505705922662471","posted_at":"2026-12-22T22:40:10+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135505704152658390"},"reply_to":"https://x.com/i/status/2135505705922662471"},"reply_to":"https://x.com/i/status/2135505707495473161"},"reply_to":"https://x.com/i/status/2135505708976144749"},"reply_to":"https://x.com/i/status/2135505710796423527"},"reply_to":"https://x.com/i/status/2135505712713552364"},"quotes":"https://x.com/i/status/2135505714529575191","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","links":["https://t.co/1kDDBWxbUI","https://t.co/DpMzFfpvgT","https://x.com/JoshAEngels/status/2135504342455033877","https://x.com/__alpoge__/status/2134034224642773475"],"post_id":"2135823753384988810","post_url":"https://x.com/i/status/2135823753384988810","posted_at":"2026-12-23T19:43:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","links":["https://eigenthoughts.substack.com/p/capabilities-replacement-and-power","https://t.co/XDmK1fLw4U","https://t.co/jido5Xw7C0"],"media":[{"height":740,"id":"2135505352959422464","type":"photo","url":"https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg","width":1826}],"post_id":"2135505714529575191","post_url":"https://x.com/i/status/2135505714529575191","posted_at":"2026-12-22T22:40:12+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505712713552364","post_url":"https://x.com/i/status/2135505712713552364","posted_at":"2026-12-22T22:40:12+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505710796423527","post_url":"https://x.com/i/status/2135505710796423527","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505708976144749","post_url":"https://x.com/i/status/2135505708976144749","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505707495473161","post_url":"https://x.com/i/status/2135505707495473161","posted_at":"2026-12-22T22:40:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505705922662471","post_url":"https://x.com/i/status/2135505705922662471","posted_at":"2026-12-22T22:40:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505704152658390","post_url":"https://x.com/i/status/2135505704152658390","posted_at":"2026-12-22T22:40:10+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505702462660814","post_url":"https://x.com/i/status/2135505702462660814","posted_at":"2026-12-22T22:40:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505700813979954","post_url":"https://x.com/i/status/2135505700813979954","posted_at":"2026-12-22T22:40:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505699291496541","post_url":"https://x.com/i/status/2135505699291496541","posted_at":"2026-12-22T22:40:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505697605407056","post_url":"https://x.com/i/status/2135505697605407056","posted_at":"2026-12-22T22:40:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","post_id":"2135505696149942692","post_url":"https://x.com/i/status/2135505696149942692","posted_at":"2026-12-22T22:40:08+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"original","links":["https://t.co/AwFwJAydSK"],"media":[{"height":740,"id":"2135505363130605568","type":"photo","url":"https://pbs.twimg.com/media/HaLW0DlXYAAtTVq.jpg","width":1826}],"post_id":"2135505693801382202","post_url":"https://x.com/i/status/2135505693801382202","posted_at":"2026-12-22T22:40:07+00:00"},"reply_to":"https://x.com/i/status/2135505693801382202"},"reply_to":"https://x.com/i/status/2135505696149942692"},"reply_to":"https://x.com/i/status/2135505697605407056"},"reply_to":"https://x.com/i/status/2135505699291496541"},"reply_to":"https://x.com/i/status/2135505700813979954"},"reply_to":"https://x.com/i/status/2135505702462660814"},"reply_to":"https://x.com/i/status/2135505704152658390"},"reply_to":"https://x.com/i/status/2135505705922662471"},"reply_to":"https://x.com/i/status/2135505707495473161"},"reply_to":"https://x.com/i/status/2135505708976144749"},"reply_to":"https://x.com/i/status/2135505710796423527"},"reply_to":"https://x.com/i/status/2135505712713552364"},"quotes":"https://x.com/i/status/2135505714529575191","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Great essay on how oursourcing intellectual work will lead to human disempowerment
@@ -365475,7 +365732,90 @@
 >
 > 8/
 
-**Reply to** · <https://x.com/i/status/2135505704152658390> · link only
+**Reply to** · <https://x.com/i/status/2135505704152658390>
+
+###### [@ben_golub · 2026-12-22T22:40:10+00:00](<https://x.com/i/status/2135505704152658390>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505705922662471>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Imagine asking Hume and Smith to set rules for gene editing. They would just be confused, and their views would depend on facts they couldn't know.
+>
+> With AI, that same gulf of knowledge opens in years, not centuries.
+>
+> 7/
+
+**Reply to** · <https://x.com/i/status/2135505702462660814>
+
+###### [@ben_golub · 2026-12-22T22:40:09+00:00](<https://x.com/i/status/2135505702462660814>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505704152658390>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> And that is very close to having all of government done to us.
+>
+> Separating goals from implementation is an illusion.
+>
+> 6/
+
+**Reply to** · <https://x.com/i/status/2135505700813979954>
+
+###### [@ben_golub · 2026-12-22T22:40:09+00:00](<https://x.com/i/status/2135505700813979954>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505702462660814>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> A tempting compromise: humans set the ends while AIs handle the means.
+>
+> But notice: if machines take over economic analyses, regulations, and legal arguments, social science becomes something done to us.
+>
+> 5/
+
+**Reply to** · <https://x.com/i/status/2135505699291496541>
+
+###### [@ben_golub · 2026-12-22T22:40:09+00:00](<https://x.com/i/status/2135505699291496541>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505700813979954>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The capability lens is hard to resist. If we could put 50 Raj Chettys and Robert Halls on every micro and macro question, why wouldn’t we?
+>
+> Treat social science like a factory, and turning down that leap in output looks crazy.
+>
+> 4/
+
+**Reply to** · <https://x.com/i/status/2135505697605407056>
+
+###### [@ben_golub · 2026-12-22T22:40:08+00:00](<https://x.com/i/status/2135505697605407056>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505699291496541>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> The real issue is power: who has a say in the thoughts that shape our lives, and who is merely subject to them?
+>
+> 3/
+
+**Reply to** · <https://x.com/i/status/2135505696149942692>
+
+###### [@ben_golub · 2026-12-22T22:40:08+00:00](<https://x.com/i/status/2135505696149942692>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505697605407056>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> We often think of what AI will do in terms of what it CAN do.
+>
+> My claim: capability is the wrong lens for thinking about replacement.
+>
+> 2/
+
+**Reply to** · <https://x.com/i/status/2135505693801382202>
+
+###### [@ben_golub · 2026-12-22T22:40:07+00:00](<https://x.com/i/status/2135505693801382202>) · Reply context for [@ben_golub](<https://x.com/i/status/2135505696149942692>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Mathematicians are seriously worried about being replaced by AI even in the most creative parts of their work.
+>
+> Modern social science is next, arguably an easier target, with higher stakes.
+>
+> I've written an essay on what this means for society.
+>
+> 1/ https://t.co/AwFwJAydSK
+
+**Links** · <https://t.co/AwFwJAydSK>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLW0DlXYAAtTVq?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLW0DlXYAAtTVq.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLW0DlXYAAtTVq?format=jpg&amp;name=orig>)
 
 ## [@FakePsyho · 2026-12-23T19:44:36+00:00](<https://x.com/i/status/2135823908888559773>)
 
