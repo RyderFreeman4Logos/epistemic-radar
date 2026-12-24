@@ -103,6 +103,7 @@
 - [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
 - [Sorting Pebbles Into Correct Heaps — LessWrong](Sorting-Pebbles-Into-Correct-Heaps-LessWrong--e3239ce169f9703f.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)
+- [Story Imprinting: AI Assistants Absorb Traits from Human Characters They Resemble — LessWrong](Story-Imprinting-AI-Assistants-Absorb-Traits-from-Human-Characters-They-Resemble-LessWrong--e0a5c917cbd4f41e.md)
 - [Sympathetic Minds — LessWrong](Sympathetic-Minds-LessWrong--8941e6c8c60f2f27.md)
 - [Terminal Values and Instrumental Values — LessWrong](Terminal-Values-and-Instrumental-Values-LessWrong--ae43700cd7b0067b.md)
 - [That Tiny Note of Discord — LessWrong](That-Tiny-Note-of-Discord-LessWrong--5bbc4b3316b48097.md)

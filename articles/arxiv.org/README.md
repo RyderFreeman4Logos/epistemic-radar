@@ -114,6 +114,7 @@
 - [LFM2 Technical Report](LFM2-Technical-Report--e6a1a37f3727ded7.md)
 - [Language Modelling with Pixels](Language-Modelling-with-Pixels--fff8c3bffc3f7915.md)
 - [Language Models Can Rewrite Their Own Weights](Language-Models-Can-Rewrite-Their-Own-Weights--03b179946dd0e551.md)
+- [Language Models May Verbatim Complete Text They Were Not Explicitly Trained On](Language-Models-May-Verbatim-Complete-Text-They-Were-Not-Explicitly-Trained-On--d1fd773c3a8d8e9c.md)
 - [Large Language Models are Inconsistent and Biased Evaluators](Large-Language-Models-are-Inconsistent-and-Biased-Evaluators--b8ce364073d400f4.md)
 - [Latent Feedback Is a Compute and Data Amplifier](Latent-Feedback-Is-a-Compute-and-Data-Amplifier--00073ad318ab8a97.md)
 - [LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics](LeJEPA-Provable-and-Scalable-Self-Supervised-Learning-Without-the-Heuristics--d0dedf1cb660b950.md)

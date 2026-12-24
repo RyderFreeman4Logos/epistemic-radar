@@ -126,6 +126,7 @@
 - [Claude Fable 5 and Mythos 5: The System Card](Claude-Fable-5-and-Mythos-5-The-System-Card--6446a1e7f07504c3.md)
 - [Claude Mythos: The System Card](Claude-Mythos-The-System-Card--98d4fc2789ea857c.md)
 - [Claude Opus 4.6: System Card Part 1: Mundane Alignment + MW](Claude-Opus-4-6-System-Card-Part-1-Mundane-Alignment-MW--8d2d9c2fc9a6495f.md)
+- [Claude Opus 5.6 and Sonnet 5.6: The System Card](Claude-Opus-5-6-and-Sonnet-5-6-The-System-Card--2192cb1cca4e0798.md)
 - [Claude Sonnet 4.5: System Card and Alignment](Claude-Sonnet-4-5-System-Card-and-Alignment--59a8b96668c2e9e3.md)
 - [Claude and Levent Alpöge Prove the Riemann Hypothesis](Claude-and-Levent-Alpöge-Prove-the-Riemann-Hypothesis--f5ef53f433a75c15.md)
 - [Congress Roasts Jensen Huang](Congress-Roasts-Jensen-Huang--cbd88fb3054ac636.md)
