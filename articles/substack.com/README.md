@@ -5,7 +5,6 @@
 - [Contra Tracing Woodgrains on Handover](Contra-Tracing-Woodgrains-on-Handover--b89a16bfa2698d79.md)
 - [Dear Frontier AI Lab Employee—Are You OK?](Dear-Frontier-AI-Lab-Employee-Are-You-OK--3787ed3af5de6c4a.md)
 - [FUNDA | Substack](FUNDA-Substack--33cec32918668e9f.md)
-- [Greetings from the Other Side (of the AI Frontier)](Greetings-from-the-Other-Side-of-the-AI-Frontier--ca6895924eb1f5f0.md)
 - [Rescue or Surrogacy? Why Pro-Lifers Disagree About Embryo Adoption](Rescue-or-Surrogacy-Why-Pro-Lifers-Disagree-About-Embryo-Adoption--da632ecb185c72ad.md)
 - [Scanning for Pangram errors](Scanning-for-Pangram-errors--dc8f759980ebf684.md)
 - [Was Alice Huang Beijing’s Asset—or Jensen Huang’s ‘White Glove’?](Was-Alice-Huang-Beijing-s-Asset-or-Jensen-Huang-s-White-Glove--d86a1a460ee3a250.md)

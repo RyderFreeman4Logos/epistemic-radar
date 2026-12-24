@@ -3,5 +3,4 @@
 - [Carl Shulman on the economy and national security after AGI (Part 1) | 80,000 Hours](Carl-Shulman-on-the-economy-and-national-security-after-AGI-Part-1-80-000-Hours--79a9f5ec81454c66.md)
 - [Holden Karnofsky on how AIs might take over even if they’re no smarter than humans, and his 4-part playbook for AI risk | 80,000 Hours](Holden-Karnofsky-on-how-AIs-might-take-over-even-if-they-re-no-smarter-than-humans-and-his-4-part-playbook-for-AI-risk-8--2cf98dfc78d5ae19.md)
 - [Jan Leike on OpenAI's massive push to make superintelligence safe in 4 years or less | 80,000 Hours](Jan-Leike-on-OpenAI-s-massive-push-to-make-superintelligence-safe-in-4-years-or-less-80-000-Hours--78b8b124dc82e737.md)
-- [Max Nadeau on recruiting founders for a new wave of AI safety nonprofits | 80,000 Hours](Max-Nadeau-on-recruiting-founders-for-a-new-wave-of-AI-safety-nonprofits-80-000-Hours--1260a9eafbef39ab.md)
 - [These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead | 80,000 Hours](These-2-bills-are-the-best-AI-regulations-ever-proposed-to-prevent-rogue-AI-Nick-Beckstead-80-000-Hours--ca2dd507bc71f0d5.md)

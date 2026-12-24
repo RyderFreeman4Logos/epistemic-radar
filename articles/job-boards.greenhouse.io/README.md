@@ -11,6 +11,5 @@
 - [Product Engineer, Finetuning](Product-Engineer-Finetuning--5aa15f6db7d47516.md)
 - [Rangeview Inc.](Rangeview-Inc--fccaed5b0bae08c4.md)
 - [Research Engineer / Research Scientist, Finetuning](Research-Engineer-Research-Scientist-Finetuning--34b862c240df31ef.md)
-- [Research Engineer / Scientist, Pretraining Alignment](Research-Engineer-Scientist-Pretraining-Alignment--ede999185fc94c58.md)
 - [Research Engineer/Research Scientist, Computer Use](Research-Engineer-Research-Scientist-Computer-Use--fa5f71eb7cad03f8.md)
 - [Staff+ Research Engineer, RL Data](Staff-Research-Engineer-RL-Data--c541991913da067f.md)

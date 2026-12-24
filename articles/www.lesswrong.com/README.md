@@ -60,7 +60,6 @@
 - [Is Morality Given? — LessWrong](Is-Morality-Given-LessWrong--4d2cc7ed89c3482f.md)
 - [Is Morality Preference? — LessWrong](Is-Morality-Preference-LessWrong--7c3a6b39f94a2be0.md)
 - [It Looks Like You're Trying To Take Over The World — LessWrong](It-Looks-Like-You-re-Trying-To-Take-Over-The-World-LessWrong--74b200e0f0818f91.md)
-- [LESSWRONG](LESSWRONG--42e1c210e78b417a.md)
 - [LESSWRONG](LESSWRONG--654deb1d552511ee.md)
 - [Live disagreements with people around me — LessWrong](Live-disagreements-with-people-around-me-LessWrong--8e01e3334a41766c.md)
 - [Magical Categories — LessWrong](Magical-Categories-LessWrong--9fe173dd38e93b0d.md)

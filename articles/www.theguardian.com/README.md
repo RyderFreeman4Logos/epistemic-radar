@@ -11,4 +11,3 @@
 - [Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely](Stop-shaming-people-for-using-AI-Start-organizing-to-prevent-our-obsolescence-Garrison-Lovely--f715ec048e47c01f.md)
 - [Will AI break the internet? | Garrison Lovely](Will-AI-break-the-internet-Garrison-Lovely--a3d9febe56831522.md)
 - [World ‘may not have time’ to prepare for AI safety risks, says leading researcher](World-may-not-have-time-to-prepare-for-AI-safety-risks-says-leading-researcher--6fcd4cb3a3dd453a.md)
-- [‘If you build something vastly smarter than you, it better be on your side’: can we stop AI from deceiving us?](If-you-build-something-vastly-smarter-than-you-it-better-be-on-your-side-can-we-stop-AI-from-deceiving-us--33393b97fc764010.md)
