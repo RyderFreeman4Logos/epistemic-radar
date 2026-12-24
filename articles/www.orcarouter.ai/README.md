@@ -7,6 +7,7 @@
 - [Amazon Ergo 1.0 API — Pricing &amp; Benchmarks · OrcaRouter](Amazon-Ergo-1-0-API-Pricing-Benchmarks-OrcaRouter--b267efc82954f964.md)
 - [Amazon Ergo 1.0 Cyber Post-Trained API — Pricing &amp; Benchmarks · OrcaRouter](Amazon-Ergo-1-0-Cyber-Post-Trained-API-Pricing-Benchmarks-OrcaRouter--ac9e422f877b09a6.md)
 - [Claude Opus 5.6 API — Pricing &amp; Benchmarks · OrcaRouter](Claude-Opus-5-6-API-Pricing-Benchmarks-OrcaRouter--24581e43fb9a7332.md)
+- [Claude Sonnet 5.6 API — Pricing &amp; Benchmarks · OrcaRouter](Claude-Sonnet-5-6-API-Pricing-Benchmarks-OrcaRouter--476c1db1d60290a1.md)
 - [CyberStrikeAI security testing platform, hosted | OrcaPod](CyberStrikeAI-security-testing-platform-hosted-OrcaPod--f7410c085ae09487.md)
 - [DeepSeek V4.1 Flash 1214 (Free) API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-Free-API-Pricing-Benchmarks-OrcaRouter--3f3a4034124dbf1b.md)
 - [DeepSeek V4.1 Flash 1214 API — Pricing &amp; Benchmarks · OrcaRouter](DeepSeek-V4-1-Flash-1214-API-Pricing-Benchmarks-OrcaRouter--f4445a248f7f0bd8.md)

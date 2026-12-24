@@ -1,5 +1,6 @@
 # grok.com
 
+- [Bringing order to agents: 6,806 PRs in a month for Android](Bringing-order-to-agents-6-806-PRs-in-a-month-for-Android--74ab1698bf80c838.md)
 - [Grok](Grok--64148d628ff58d6a.md)
 - [Grok](Grok--cd560a68164e0221.md)
 - [Grok for Builders | Grok](Grok-for-Builders-Grok--ae82eb23b131c86f.md)

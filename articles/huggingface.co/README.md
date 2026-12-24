@@ -186,6 +186,7 @@
 - [luka0x12/Lyra-326M-base · Hugging Face](luka0x12-Lyra-326M-base-Hugging-Face--7b0a610d01775fd0.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q4_K_M-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q4-K-M-GGUF-Hugging-Face--f41b2fe3702aec1e.md)
 - [lyraaaa/Inkling-2-Mini-Base-Q8_0-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q8-0-GGUF-Hugging-Face--69b2dda364098ac9.md)
+- [merlin-numa/qwen4-35b-a3b-softspace-1t · Hugging Face](merlin-numa-qwen4-35b-a3b-softspace-1t-Hugging-Face--c56c91eef99ae79d.md)
 - [meta-models/Muse-Glimmer-1.5-30B · Hugging Face](meta-models-Muse-Glimmer-1-5-30B-Hugging-Face--ff6a9d3ae94fffbf.md)
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [moeru-ai/Verre-26B-A3B-Preview-1129 · Hugging Face](moeru-ai-Verre-26B-A3B-Preview-1129-Hugging-Face--b1597beabb2b7f73.md)

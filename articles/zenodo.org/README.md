@@ -8,3 +8,4 @@
 - [The Intrinsic Geometry of Electromagnetism is the Poincaré Homology…](The-Intrinsic-Geometry-of-Electromagnetism-is-the-Poincaré-Homology--31bccea53e0d3cc9.md)
 - [The Motion of a Small Charged Black Hole in Electrovacuum: A…](The-Motion-of-a-Small-Charged-Black-Hole-in-Electrovacuum-A--5f36a719b7449f9f.md)
 - [hyperfactor-ipr: zero-ram bijective virtual addressing, iterative…](hyperfactor-ipr-zero-ram-bijective-virtual-addressing-iterative--024483776356329d.md)
+- [softspace-local-ai: 1-trillion-token context, hybrid 2.8t frontier…](softspace-local-ai-1-trillion-token-context-hybrid-2-8t-frontier--0033a8ac4a02e569.md)

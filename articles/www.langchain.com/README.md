@@ -8,6 +8,7 @@
 - [Context Engineering with Deep Agents: How To Remember Without Keeping Everything In Context](Context-Engineering-with-Deep-Agents-How-To-Remember-Without-Keeping-Everything-In-Context--eeb5997da7760442.md)
 - [Continual learning for AI agents](Continual-learning-for-AI-agents--60859e6c24deaa79.md)
 - [Deep Agents: Open Source Agent Harness | LangChain](Deep-Agents-Open-Source-Agent-Harness-LangChain--aaab464a5ffaf950.md)
+- [Everything You Need to Take an Agent to Production](Everything-You-Need-to-Take-an-Agent-to-Production--f1b1f4020bd6c6e8.md)
 - [From tasks to goals](From-tasks-to-goals--8f04818f54f6aea1.md)
 - [Goal Engineering](Goal-Engineering--65922cfb61a324a6.md)
 - [How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents](How-to-Build-Proactive-Always-On-Agents-with-the-Schedules-SDK-in-Managed-Agents--303fee02dded6440.md)
