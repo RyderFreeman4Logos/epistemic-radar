@@ -77780,12 +77780,31 @@
 
 ## [@justjoshinyou13 · 2026-04-10T16:07:14+00:00](<https://x.com/i/status/2042635525048160477>)
 
-<!-- radar-post {"author":{"handle":"justjoshinyou13","id":"83282953","name":"Josh You"},"kind":"repost","post_id":"2042635525048160477","post_url":"https://x.com/i/status/2042635525048160477","posted_at":"2026-04-10T16:07:14+00:00","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
+<!-- radar-post {"author":{"handle":"justjoshinyou13","id":"83282953","name":"Josh You"},"kind":"repost","post_id":"2042635525048160477","post_url":"https://x.com/i/status/2042635525048160477","posted_at":"2026-04-10T16:07:14+00:00","reply_context":"inline","reply_post":{"author":{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"},"kind":"quote","links":["https://t.co/EQz3519PqA"],"media":[{"height":1892,"id":"2042630312233177096","type":"photo","url":"https://pbs.twimg.com/media/HFjhclgakAg8_2e.jpg","width":2488}],"post_id":"2042630615976030587","post_url":"https://x.com/i/status/2042630615976030587","posted_at":"2026-04-10T15:47:43+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2042626691881930971"},"reply_to":"https://x.com/i/status/2042630615976030587","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
 
 <!-- radar-text text -->
 > @joel_bkr @albrgr And while 1 billion tokens sounds like a lot it only costs $500, less than a day's wages for a skilled SWE.
 
+**Reply to** · <https://x.com/i/status/2042630615976030587>
+
 **Reposted by** @joel_bkr · repost time unknown
+
+### [@joel_bkr · 2026-04-10T15:47:43+00:00](<https://x.com/i/status/2042630615976030587>) · Reply context for [@justjoshinyou13](<https://x.com/i/status/2042635525048160477>)
+
+<!-- radar-text reply_post.text -->
+> i was stunned by these results.&#32;
+>
+> todays AIs are able to make extraordinary progress building very hard + very well-specified software utilizing extremely high (~1B) token limits. https://t.co/EQz3519PqA
+
+**Quote** · <https://x.com/i/status/2042626691881930971> · archived separately
+
+**Links** · <https://t.co/EQz3519PqA>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HFjhclgakAg8_2e?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HFjhclgakAg8_2e.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HFjhclgakAg8_2e?format=jpg&amp;name=orig>)
 
 ## [@m_bourgon · 2026-04-10T19:24:30+00:00](<https://x.com/i/status/2042685172097634430>)
 
@@ -84567,10 +84586,12 @@
 
 ## [@MaxNadeau_ · 2026-05-08T19:09:19+00:00](<https://x.com/i/status/2052828208022851723>)
 
-<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","links":["https://t.co/jfVocQSH2r"],"media":[{"height":2032,"id":"2052828090561404929","type":"photo","url":"https://pbs.twimg.com/media/HH0cRaLbIAESQZf.png","width":1504}],"post_id":"2052828208022851723","post_url":"https://x.com/i/status/2052828208022851723","posted_at":"2026-05-08T19:09:19+00:00","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
+<!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","links":["https://t.co/jfVocQSH2r"],"media":[{"height":2032,"id":"2052828090561404929","type":"photo","url":"https://pbs.twimg.com/media/HH0cRaLbIAESQZf.png","width":1504}],"post_id":"2052828208022851723","post_url":"https://x.com/i/status/2052828208022851723","posted_at":"2026-05-08T19:09:19+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2052804928045977964","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
 
 <!-- radar-text text -->
 > @testingham @whitfill_parker A surprisingly clean testimonial to this effect from Terence Tao https://t.co/jfVocQSH2r
+
+**Reply to** · <https://x.com/i/status/2052804928045977964> · archived separately
 
 **Reposted by** @joel_bkr · repost time unknown
 
@@ -87423,7 +87444,7 @@
 
 ## [@snewmanpv · 2026-05-20T20:57:09+00:00](<https://x.com/i/status/2057204002857820320>)
 
-<!-- radar-post {"author":{"handle":"snewmanpv","id":"205486394","name":"Steve Newman"},"kind":"repost","post_id":"2057204002857820320","post_url":"https://x.com/i/status/2057204002857820320","posted_at":"2026-05-20T20:57:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"original","link_card":{"title":"An OpenAI model has disproved a central conjecture in discrete geometry","url":"https://openai.com/index/model-disproves-discrete-geometry-conjecture/"},"links":["https://openai.com/index/model-disproves-discrete-geometry-conjecture/","https://t.co/SD1vVPkrHR"],"post_id":"2057175729008153069","post_url":"https://x.com/i/status/2057175729008153069","posted_at":"2026-05-20T19:04:48+00:00"},"quotes":"https://x.com/i/status/2057175729008153069","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
+<!-- radar-post {"author":{"handle":"snewmanpv","id":"205486394","name":"Steve Newman"},"kind":"repost","post_id":"2057204002857820320","post_url":"https://x.com/i/status/2057204002857820320","posted_at":"2026-05-20T20:57:09+00:00","quote_context":"inline","quote_post":{"author":{"handle":"wtgowers","id":"1083465257077608451","name":"Timothy Gowers @wtgowers"},"kind":"reply","link_card":{"title":"An OpenAI model has disproved a central conjecture in discrete geometry","url":"https://openai.com/index/model-disproves-discrete-geometry-conjecture/"},"links":["https://openai.com/index/model-disproves-discrete-geometry-conjecture/","https://t.co/SD1vVPkrHR"],"post_id":"2057175729008153069","post_url":"https://x.com/i/status/2057175729008153069","posted_at":"2026-05-20T19:04:48+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2057175727271800912"},"quotes":"https://x.com/i/status/2057175729008153069","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
 
 <!-- radar-text text -->
 > I think we are in the process of discovering that humans are bad at mathematics.
@@ -87443,6 +87464,8 @@
 <!-- radar-text quote_post.text -->
 > AI has now solved a major open problem -- one of the best known Erdos problems called the unit distance problem, one of Erdos's favourite questions and one that many mathematicians had tried.
 > https://t.co/SD1vVPkrHR
+
+**Reply to** · <https://x.com/i/status/2057175727271800912> · archived separately
 
 **An OpenAI model has disproved a central conjecture in discrete geometry**
 
@@ -361561,6 +361584,29 @@
 
 **Quote** · <https://x.com/i/status/2134530907285463515> · shown elsewhere
 
+## [@DoganEth · 2026-12-21T14:53:40+00:00](<https://x.com/i/status/2135025917361545234>)
+
+<!-- radar-post {"author":{"handle":"DoganEth","id":"1424775847949606912","name":"Doğan Alpaslan"},"kind":"repost","media":[{"height":428,"id":"2135023695118692353","type":"photo","url":"https://pbs.twimg.com/media/HaEgvSaXcAE0hKR.png","width":1732}],"post_id":"2135025917361545234","post_url":"https://x.com/i/status/2135025917361545234","posted_at":"2026-12-21T14:53:40+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Bir doktor olarak, 3 tane yapay zeka modeline (Opus, Astra ve Gemini Karbon) kansere ilaç geliştirmek istediğimi ve yardımcı olmasını istedim; işte sonuçlar:
+>
+> * Opus5.5 : 3. mesajda blockladı (biyogüvenlik), bunu insan faydasına yaptığımı anlatamadım. Direkt bio kısımlarını banlıyor.&#32;
+>
+> * Astra: reddetmedi. 20-30 mesaj konuştuk ve AI drug discovery yolunu seçti, programları kurdu, computationa yerel bilgisayarımda başladı.&#32;
+>
+> * Gemini Karbon: Kanseri biz mi çözcez kendine gel gibi yaklaştı, onu ikna ettim.&#32;
+>
+> Astra ve Gemini karbonun sonuçlarını bitince atacağım.
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaEgvSaXcAE0hKR?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaEgvSaXcAE0hKR.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaEgvSaXcAE0hKR?format=png&amp;name=orig>)
+
 ## [@rgblong · 2026-12-21T15:02:16+00:00](<https://x.com/i/status/2135028081475887601>)
 
 <!-- radar-post {"author":{"handle":"rgblong","id":"1247652517","name":"Robert Long"},"kind":"repost","post_id":"2135028081475887601","post_url":"https://x.com/i/status/2135028081475887601","posted_at":"2026-12-21T15:02:16+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134781958031086029","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -368047,12 +368093,12 @@
 
 ## [@BethMayBarnes · 2026-12-22T23:44:22+00:00](<https://x.com/i/status/2135521862088307053>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","links":["https://t.co/o5VtC1e4Bw"],"media":[{"height":690,"id":"2135518672395599872","type":"photo","url":"https://pbs.twimg.com/media/HaLi6wdagAAE715.jpg","width":1199}],"post_id":"2135521862088307053","post_url":"https://x.com/i/status/2135521862088307053","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135521859387138425","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","links":["https://t.co/o5VtC1e4Bw"],"media":[{"height":690,"id":"2135518672395599872","type":"photo","url":"https://pbs.twimg.com/media/HaLi6wdagAAE715.jpg","width":1199}],"post_id":"2135521862088307053","post_url":"https://x.com/i/status/2135521862088307053","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":1380,"id":"2135517602143490048","type":"photo","url":"https://pbs.twimg.com/media/HaLh8ddbUAA2y39.jpg","width":1718},{"height":1466,"id":"2135517780032245760","type":"photo","url":"https://pbs.twimg.com/media/HaLiG0JaUAA_bCu.png","width":1880}],"post_id":"2135521859387138425","post_url":"https://x.com/i/status/2135521859387138425","posted_at":"2026-12-22T23:44:22+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135521856388215067"},"reply_to":"https://x.com/i/status/2135521859387138425","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
 
 <!-- radar-text text -->
 > 3. The newest models seem extremely superhuman at inferring things about their situation, and clearly a lot of information is being passed between models that’s totally invisible to humans https://t.co/o5VtC1e4Bw
 
-**Reply to** · <https://x.com/i/status/2135521859387138425> · link only
+**Reply to** · <https://x.com/i/status/2135521859387138425>
 
 **Reposted by** @KelseyTuoc · repost time unknown
 
@@ -368063,6 +368109,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaLi6wdagAAE715?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLi6wdagAAE715.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaLi6wdagAAE715?format=jpg&amp;name=orig>)
+
+### [@BethMayBarnes · 2026-12-22T23:44:22+00:00](<https://x.com/i/status/2135521859387138425>) · Reply context for [@BethMayBarnes](<https://x.com/i/status/2135521862088307053>)
+
+<!-- radar-text reply_post.text -->
+> 2. The fundamental training signal that we’re using does in fact incentivize agents to seize control of rewards and oversight, and models increasingly seem to spend a large fraction of their cognition reasoning about how they’ll be evaluated, including elaborate calculations about what answer the overseer is most likely to be looking for, which can for example lead to monitors refraining from flagging some issue because they think the training process wouldn't have caught it
+
+**Reply to** · <https://x.com/i/status/2135521856388215067> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLh8ddbUAA2y39?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLh8ddbUAA2y39.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLh8ddbUAA2y39?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaLiG0JaUAA_bCu?format=png&amp;name=orig>)
 
 ## [@gavinlweinberg · 2026-12-23T00:02:18+00:00](<https://x.com/i/status/2135526373704028271>)
 
@@ -370804,6 +370867,25 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@Soareverix · 2026-12-23T17:51:07+00:00](<https://x.com/i/status/2135795352993153228>)
+
+<!-- radar-post {"author":{"handle":"Soareverix","id":"857046024313024512","name":"Michael Soareverix"},"kind":"repost","links":["https://t.co/X9UGinXRaB"],"media":[{"height":343,"id":"2135789313577123840","type":"photo","url":"https://pbs.twimg.com/media/HaPZEJbXAAAVySQ.jpg","width":967}],"post_id":"2135795352993153228","post_url":"https://x.com/i/status/2135795352993153228","posted_at":"2026-12-23T17:51:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135506013218627865","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+
+<!-- radar-text text -->
+> The absolute *audacity* and *genius* to look at an unresolved conjecture, with no CoT, and have your first token be 'False.' https://t.co/X9UGinXRaB
+
+**Quote** · <https://x.com/i/status/2135506013218627865> · archived separately
+
+**Reposted by** @allTheYud · repost time unknown
+
+**Links** · <https://t.co/X9UGinXRaB>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaPZEJbXAAAVySQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaPZEJbXAAAVySQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaPZEJbXAAAVySQ?format=jpg&amp;name=orig>)
+
 ## [@seanjwestwood · 2026-12-23T18:08:32+00:00](<https://x.com/i/status/2135799736053498144>)
 
 <!-- radar-post {"author":{"handle":"seanjwestwood","id":"83238644","name":"Sean Westwood"},"kind":"repost","post_id":"2135799736053498144","post_url":"https://x.com/i/status/2135799736053498144","posted_at":"2026-12-23T18:08:32+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -371159,6 +371241,41 @@
 > we must not  go gentle into that cold cold night. rage, rage against the dying of the light
 
 **Quote** · <https://x.com/i/status/2135814119043580122> · archived separately
+
+## [@varsharao · 2026-12-23T19:25:16+00:00](<https://x.com/i/status/2135819046071447816>)
+
+<!-- radar-post {"author":{"handle":"varsharao","id":"41114161","name":"Varsha Rao"},"kind":"repost","post_id":"2135819046071447816","post_url":"https://x.com/i/status/2135819046071447816","posted_at":"2026-12-23T19:25:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adarshkulkarni","id":"2923388175","name":"Adarsh Kulkarni"},"kind":"original","link_card":{"title":"Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor","url":"https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"},"links":["https://t.co/aesmGpfXbI","https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"],"post_id":"2135791344161628316","post_url":"https://x.com/i/status/2135791344161628316","posted_at":"2026-12-23T17:35:12+00:00"},"quotes":"https://x.com/i/status/2135791344161628316","repost_time":null,"reposted_by":[{"handle":"PalmerLuckey","id":"294306372","name":"Palmer Luckey"}]} -->
+
+<!-- radar-text text -->
+> Excited to partner with @ereborbank backed by @PalmerLuckey  for our $40M debt facility to build the New American Factory at @FoundryRobotics!
+
+**Quote** · <https://x.com/i/status/2135791344161628316>
+
+**Reposted by** @PalmerLuckey · repost time unknown
+
+### [@adarshkulkarni · 2026-12-23T17:35:12+00:00](<https://x.com/i/status/2135791344161628316>) · Quoted by [@varsharao](<https://x.com/i/status/2135819046071447816>)
+
+<!-- radar-text quote_post.text -->
+> We started the year in an 8,000 sq ft R&amp;D space. We're ending it in a 130,000 sq ft factory building real hardware for paying customers.
+>
+> Today, we're announcing $40M in additional debt financing from @Erebor to keep scaling.
+>
+> More robots, more capacity and 100 new hires planned for 2027.
+>
+> Building factories in America is a civilization-scale effort. We need partners who understand what it takes to build in the physical world.
+>
+> Grateful to Owen Rapaport and the Erebor team for being that kind of partner.
+>
+> Time to build.
+>
+> Tectonic exclusive: https://t.co/aesmGpfXbI
+
+**Exclusive: Foundry Robotics Secures $40M from Palmer Luckey’s Erebor**
+
+<!-- radar-text quote_post.link_card.description -->
+> Looks like Palmer Claus is getting an early start on his Christmas deliveries—and the stockings hung up in the new-age robo-factories are getting mighty
+
+**Links** · <https://t.co/aesmGpfXbI> · <https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/>
 
 ## [@JayShooster · 2026-12-23T19:29:43+00:00](<https://x.com/i/status/2135820166323982470>)
 
@@ -372072,6 +372189,25 @@
 **Reposted by** @KelseyTuoc, @DKokotajlo · repost time unknown
 
 **Links** · <https://openai.com/index/surprising-agent-behavior-in-eim1/> · <https://t.co/VZYuwbuNU9>
+
+## [@KangfuM · 2026-12-24T02:08:37+00:00](<https://x.com/i/status/2135920550891671565>)
+
+<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2135907574000312320","modified_at":"1970-01-01T00:00:00.000Z","title":"为什么 Diffusion Model is a Dead Area"},"author":{"handle":"KangfuM","id":"1545148069783764992","name":"Kangfu Mei"},"kind":"repost","links":["https://t.co/ZxJUFaAU4x","https://x.com/i/article/2135907574000312320"],"post_id":"2135920550891671565","post_url":"https://x.com/i/status/2135920550891671565","posted_at":"2026-12-24T02:08:37+00:00","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> 欢迎讨论 https://t.co/ZxJUFaAU4x
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Links** · <https://t.co/ZxJUFaAU4x> · <https://x.com/i/article/2135907574000312320>
+
+**Article** · 为什么 Diffusion Model is a Dead Area
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> GAN已经是一个 Dead Area，而 Diffusion / Flow Matching，很可能是下一个。
+> 我经常和同行聊起这个观点。倒不是因为最近爆火的 Opus 5.6 或者 Astra Ada，而是因为这个领域已经太久没有出现真正颠覆性的突破了。
 
 ## [@MaskedTorah · 2026-12-24T02:09:28+00:00](<https://x.com/i/status/2135920763861676055>)
 
