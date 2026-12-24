@@ -191,6 +191,7 @@
 - [lyraaaa/Inkling-2-Mini-Base-Q8_0-GGUF · Hugging Face](lyraaaa-Inkling-2-Mini-Base-Q8-0-GGUF-Hugging-Face--69b2dda364098ac9.md)
 - [merlin-numa/qwen4-35b-a3b-softspace-1t · Hugging Face](merlin-numa-qwen4-35b-a3b-softspace-1t-Hugging-Face--c56c91eef99ae79d.md)
 - [meta-models/Muse-Glimmer-1.5-30B · Hugging Face](meta-models-Muse-Glimmer-1-5-30B-Hugging-Face--ff6a9d3ae94fffbf.md)
+- [mikan-919/Qwen4-35B-A3B-MES-KV · Hugging Face](mikan-919-Qwen4-35B-A3B-MES-KV-Hugging-Face--743219541573c5f7.md)
 - [mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face](mistralai-NemoChonk-Nano-95B-A7B-Preview-Hugging-Face--ecfe77bc504013b9.md)
 - [mlx-community/fish-audio-drama-3-4bit · Hugging Face](mlx-community-fish-audio-drama-3-4bit-Hugging-Face--a374df8002cc8844.md)
 - [mlx-community/whisper-large-v3-turbo · Hugging Face](mlx-community-whisper-large-v3-turbo-Hugging-Face--ae34c169bc2147ca.md)

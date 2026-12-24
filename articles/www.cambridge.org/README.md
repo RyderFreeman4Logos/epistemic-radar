@@ -5,3 +5,4 @@
 - [Institutional Genes](Institutional-Genes--f7849cfba197da10.md)
 - [The Black Death and Mortality: A Reassessment - Fourteenth Century England VI](The-Black-Death-and-Mortality-A-Reassessment-Fourteenth-Century-England-VI--4271ad781dbd502f.md)
 - [What Should We Agree on about the Repugnant Conclusion? | Utilitas | Cambridge Core](What-Should-We-Agree-on-about-the-Repugnant-Conclusion-Utilitas-Cambridge-Core--d8083cfb3120837b.md)
+- [‘Born in the corridors of the OECD’: the forgotten origins of the Club of Rome, transnational networks, and the 1970s in global history* | Journal of](Born-in-the-corridors-of-the-OECD-the-forgotten-origins-of-the-Club-of-Rome-transnational-networks-and-the-1970s-in-glo--563588f31b59f816.md)

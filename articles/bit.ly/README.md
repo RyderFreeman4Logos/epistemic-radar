@@ -18,6 +18,7 @@
 - [International Crackdown on Online Scam Networks Deepens with New U.K. Sanctions](International-Crackdown-on-Online-Scam-Networks-Deepens-with-New-U-K-Sanctions--bf9825f468385d02.md)
 - [Key figures in the Umbrella Movement: Where are they now?](Key-figures-in-the-Umbrella-Movement-Where-are-they-now--f9055d94a1a33c6a.md)
 - [Passport data of 1.7m passengers exposed in cyberattack on Changi Airport Group](Passport-data-of-1-7m-passengers-exposed-in-cyberattack-on-Changi-Airport-Group--4212604c0304db77.md)
+- [Professor Anton Korinek, University of Virginia, on AI's Power to Reshape Labour Productivity and Inequality | Man Group](Professor-Anton-Korinek-University-of-Virginia-on-AI-s-Power-to-Reshape-Labour-Productivity-and-Inequality-Man-Group--eb8a9b4408e7563a.md)
 - [Report on the PRC’s Transnational Repression and Malign Influence in 2025](Report-on-the-PRC-s-Transnational-Repression-and-Malign-Influence-in-2025--44105620013371f3.md)
 - [StatsClaw: An AI-Collaborative Workflow](StatsClaw-An-AI-Collaborative-Workflow--780c7882fa585190.md)
 - [Tenstorrent Tech Talk #2 (2025/07/16 17:30〜)](Tenstorrent-Tech-Talk-2-2025-07-16-17-30--5885ff8b3d86231d.md)
