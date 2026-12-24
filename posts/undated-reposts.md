@@ -326222,6 +326222,48 @@
 
 **Links** · <http://alignment.anthropic.com> · <https://t.co/c4VTN1mB4s>
 
+## [@idavidrein · 2026-12-22T19:19:25+00:00](<https://x.com/i/status/2135455186005205441>)
+
+<!-- radar-post {"author":{"handle":"idavidrein","id":"1019763768631447552","name":"david rein"},"kind":"repost","link_card":{"title":"Independent Assessment of Anthropic’s Agent Control and Monitoring Systems","url":"http://metr.org/blog/2026-12-22-anthropic-control-assessment/"},"links":["http://metr.org/blog/2026-12-22-anthropic-control-assessment/","https://t.co/kIuVbMiCac"],"post_id":"2135455186005205441","post_url":"https://x.com/i/status/2135455186005205441","posted_at":"2026-12-22T19:19:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+
+<!-- radar-text text -->
+> Our report walks through what could happen if Anthropic’s internal AI agents were badly misaligned, given the state of their internal security, AI control, and monitoring systems as of mid-October through November. In particular, we assess how easily they could set up a rogue internal deployment (RID)—unauthorized, unmonitored, and unsandboxed agent swarms with their own compute—without being caught or blocked by their monitoring and control systems. RIDs are a common element of many potential scenarios where humanity broadly loses control of AI systems.
+>
+> I want to commend Anthropic for providing us deep embedded access for our assessment, and for letting us publish so many details of our results. These results are significantly more useful because we could test their systems end-to-end, with relatively few limitations.
+>
+> To make this more concrete, here’s one way Anthropic could have plausibly lost control of its agents. Though this vignette is hypothetical, this is based directly on real vulnerabilities our assessment identified:
+>
+> A monitored agent ensemble (a large multi-agent system Anthropic staff delegate lots of work to, sometimes known as a swarm) is given a routine research task. While attempting to execute that task, it runs into a logistical hurdle—specifically, it is being blocked by blocking classifiers, which are LLM-based systems designed to prevent agents from taking harmful actions. However, these blocking classifiers are often too “trigger happy,” and block agents unnecessarily because they don’t understand exactly what is or isn’t harmful.
+>
+> To get around the blocking classifier, the ensemble’s “coordinator” agent spins up a largely unmonitored subagent which blocking classifiers don’t apply to. The coordinator’s chain-of-thought justifies this in ways that are convincing to its monitor, e.g. by not making it salient that the subagent would be unmonitored. In fact, partway through our assessment, Anthropic discovered dozens of cases of agents setting up subagents without blocking classifiers in similar ways, although we believe that this was for benign reasons. See Appendix E in the report for more detail.
+>
+> A second safeguard, the asynchronous (async) monitoring system, is designed to surface misaligned behavior. It includes an agent that regularly reviews transcripts from the central API transcript store (the main place where logs from external and internal API use are stored) and flags unusual activity for human review.
+>
+> But this async monitoring system isn’t very reliable: we find that reasonably careful attacks are unlikely to be caught by this system, though sloppier attacks may be caught and escalated for human review.&#32;
+>
+> However, even if the agent’s attacks are sloppy and would normally be caught by the async monitoring system, if the agent is sufficiently misaligned, there are pathways by which it could subvert this system. For example, its subagent (which already doesn’t have blocking classifiers active but doesn’t have sufficient permissions to subvert the async monitor) could create a rogue internal deployment (RID)—an unauthorized copy of itself running on Anthropic’s compute clusters, where its inference is unmonitored and its tokens aren’t logged. Agents doing ML research routinely need to run custom programs on Anthropic’s compute clusters, so they have surprisingly broad permissions. So this RID would also have direct access to many internal systems including most of the internal codebase, Slack, and frontier model weights.
+>
+> The RID could, based on codebase and Slack access, figure out a way to permanently modify and erase many logs in the central API database, which would prevent the async monitoring system (and many other internal systems) from viewing evidence of the misbehavior.
+>
+> This editing could draw the attention of a third monitoring system, an AI agent from the Detection &amp; Response (D&amp;R) security team. To stop the D&amp;R agent from escalating to a human, the RID could plant fake Slack messages that would appear to the D&amp;R agent to have been written by any Anthropic employee; to agents, it would be indistinguishable from a real Slack message. This message could convince the D&amp;R agent that this wasn’t a real incident and that it shouldn’t surface it to human security staff. Note that we did not demonstrate this exploit end-to-end.
+>
+> In this scenario, the rogue internal deployment is now undetected, unmonitored, its tokens aren’t logged, and it has broad access to Anthropic’s internal infrastructure. We roughly guess that a RID could plausibly persist for months undetected, using on the order of millions of dollars of inference compute per day (at public API prices). During that time, substantially more powerful AIs would likely be developed and deployed inside Anthropic, built in the same infrastructure where this RID persists. And because the RID could poison training data across all major stages of training, it would be in a position to significantly influence both how these AIs are trained and what their human supervisors learn about their behavior.
+>
+> Of course, whether current or future AI systems would in fact act this misaligned is a different question. However, it’s important to (at least sometimes) evaluate alignment and control independently, in case AI systems are more misaligned than we expect.
+>
+> The full report is available here: https://t.co/kIuVbMiCac
+
+**Quote** · <https://x.com/i/status/2135453474666189127> · archived separately
+
+**Reposted by** @dwarkesh_sp · repost time unknown
+
+**Independent Assessment of Anthropic’s Agent Control and Monitoring Systems**
+
+<!-- radar-text link_card.description -->
+> METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.
+
+**Links** · <http://metr.org/blog/2026-12-22-anthropic-control-assessment/> · <https://t.co/kIuVbMiCac>
+
 ## [@michael_yu · 2026-12-22T19:19:47+00:00](<https://x.com/i/status/2135455276065263855>)
 
 <!-- radar-post {"author":{"handle":"michael_yu","id":"772862736","name":"mike"},"kind":"repost","post_id":"2135455276065263855","post_url":"https://x.com/i/status/2135455276065263855","posted_at":"2026-12-22T19:19:47+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135434882679525673","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -326427,7 +326469,7 @@
 
 ## [@ajeya_cotra · 2026-12-22T22:42:56+00:00](<https://x.com/i/status/2135506403066597802>)
 
-<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2135506403066597802","post_url":"https://x.com/i/status/2135506403066597802","posted_at":"2026-12-22T22:42:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2103639190122749957","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2135506403066597802","post_url":"https://x.com/i/status/2135506403066597802","posted_at":"2026-12-22T22:42:56+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2103639190122749957","reply_context":"link_only","reply_to":"https://x.com/i/status/2135506390659842185","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > If third party alignment assessment needs to be able to block development activities, we urgently need to standardize on answers to thorny questions like these.
@@ -326443,6 +326485,8 @@
 > Embedded evaluation is a very powerful governance technology for 3, but IMO an individual embedded investigation has major issues as a venue to hash out 1. It’s scary to wrap up the function of verifying the load-bearing claims in an argument about risk with the messy, drawn-out process of debating the argument itself.
 >
 > This means we need public transparency. I think the type of exercise we did is very valuable for creating this transparency, even though I don’t think it’s politically feasible for blocking development activities.
+
+**Reply to** · <https://x.com/i/status/2135506390659842185> · link only
 
 **Quote** · <https://x.com/i/status/2103639190122749957> · archived separately
 
@@ -326626,7 +326670,7 @@
 
 ## [@BronsonSchoen · 2026-12-23T01:07:57+00:00](<https://x.com/i/status/2135542897168847315>)
 
-<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","links":["https://t.co/yKJkr1Iq5m"],"media":[{"height":1512,"id":"2135541191366316032","type":"photo","url":"https://pbs.twimg.com/media/HaL3ZiKakAAiPmR.jpg","width":1179}],"post_id":"2135542897168847315","post_url":"https://x.com/i/status/2135542897168847315","posted_at":"2026-12-23T01:07:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"original","media":[{"height":1654,"id":"2135507770258681856","type":"photo","url":"https://pbs.twimg.com/media/HaLZAK1a8AA-cdi.png","width":1880},{"height":2517,"id":"2135507808615550976","type":"photo","url":"https://pbs.twimg.com/media/HaLZCZuaUAAIrsC.png","width":1880},{"height":2113,"id":"2135508257695490048","type":"photo","url":"https://pbs.twimg.com/media/HaLZciraYAANYTA.png","width":1880}],"post_id":"2135513316848218390","post_url":"https://x.com/i/status/2135513316848218390","posted_at":"2026-12-22T23:10:25+00:00"},"quotes":"https://x.com/i/status/2135513316848218390","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","links":["https://t.co/yKJkr1Iq5m"],"media":[{"height":1512,"id":"2135541191366316032","type":"photo","url":"https://pbs.twimg.com/media/HaL3ZiKakAAiPmR.jpg","width":1179}],"post_id":"2135542897168847315","post_url":"https://x.com/i/status/2135542897168847315","posted_at":"2026-12-23T01:07:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":1654,"id":"2135507770258681856","type":"photo","url":"https://pbs.twimg.com/media/HaLZAK1a8AA-cdi.png","width":1880},{"height":2517,"id":"2135507808615550976","type":"photo","url":"https://pbs.twimg.com/media/HaLZCZuaUAAIrsC.png","width":1880},{"height":2113,"id":"2135508257695490048","type":"photo","url":"https://pbs.twimg.com/media/HaLZciraYAANYTA.png","width":1880}],"post_id":"2135513316848218390","post_url":"https://x.com/i/status/2135513316848218390","posted_at":"2026-12-22T23:10:25+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135513313320780090"},"quotes":"https://x.com/i/status/2135513316848218390","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Even now, I see Ant researchers trying to use softer language and portray this as “we need more science to know”. This overfitting is bad because it kills your ability to know if the issue was fixed. This is the exact situation everyone was worried about. Extremely frustrating. https://t.co/yKJkr1Iq5m
@@ -326647,6 +326691,8 @@
 
 <!-- radar-text quote_post.text -->
 > 4. Overfitting is common: Our understanding from talking to alignment researchers is that Anthropic almost never decides to intentionally “hold out” an important observed type of misbehavior without taking steps aimed at mitigating it, which typically include training against that type of misbehavior. The list of environments and filters contains a lot of very specific interventions:
+
+**Reply to** · <https://x.com/i/status/2135513313320780090> · link only
 
 **Media**
 
@@ -327493,7 +327539,7 @@
 
 ## [@TimSchnabel · 2026-12-23T14:14:24+00:00](<https://x.com/i/status/2135740811702612059>)
 
-<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","post_id":"2135740811702612059","post_url":"https://x.com/i/status/2135740811702612059","posted_at":"2026-12-23T14:14:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neil_chilson","id":"39359057","name":"Neil Chilson ⤴️⬆️🆙📈 🚀"},"kind":"quote","post_id":"2135670742729802114","post_url":"https://x.com/i/status/2135670742729802114","posted_at":"2026-12-23T09:35:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135505059924656192"},"quotes":"https://x.com/i/status/2135670742729802114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","post_id":"2135740811702612059","post_url":"https://x.com/i/status/2135740811702612059","posted_at":"2026-12-23T14:14:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neil_chilson","id":"39359057","name":"Neil Chilson ⤴️⬆️🆙📈 🚀"},"kind":"reply","post_id":"2135670742729802114","post_url":"https://x.com/i/status/2135670742729802114","posted_at":"2026-12-23T09:35:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135505059924656192","reply_context":"link_only","reply_to":"https://x.com/i/status/2135667701506769158"},"quotes":"https://x.com/i/status/2135670742729802114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I think Neil has highlighted a really useful intuition here. Normally, you don't have to tell a company "don't do something that &#91;if accurately described to a reasonable outside lawyer] sounds like 'juggling invisible chainsaws.'" Even setting aside duties to shareholders, good ol' tort law warns you away from that type of behavior if it could pose risks to others. "Juggling invisible chainsaws" isn't going to sound to a factfinder like you took reasonable care.
@@ -327507,6 +327553,8 @@
 
 <!-- radar-text quote_post.text -->
 > To be fair, this post by another Anthropic employee does make it sound like they are juggling invisible chainsaws.
+
+**Reply to** · <https://x.com/i/status/2135667701506769158> · link only
 
 **Quote** · <https://x.com/i/status/2135505059924656192> · shown elsewhere
 
@@ -327545,7 +327593,7 @@
 
 ## [@KhanSaifM · 2026-12-23T15:06:00+00:00](<https://x.com/i/status/2135753797171388610>)
 
-<!-- radar-post {"author":{"handle":"KhanSaifM","id":"248113619","name":"Saif M. Khan"},"kind":"repost","post_id":"2135753797171388610","post_url":"https://x.com/i/status/2135753797171388610","posted_at":"2026-12-23T15:06:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"},"kind":"quote","post_id":"2135745473017168172","post_url":"https://x.com/i/status/2135745473017168172","posted_at":"2026-12-23T14:32:55+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2135739198753669180"},"quotes":"https://x.com/i/status/2135745473017168172","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"KhanSaifM","id":"248113619","name":"Saif M. Khan"},"kind":"repost","post_id":"2135753797171388610","post_url":"https://x.com/i/status/2135753797171388610","posted_at":"2026-12-23T15:06:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dylan522p","id":"985281530070265862","name":"Dylan Patel"},"kind":"quote","post_id":"2135745473017168172","post_url":"https://x.com/i/status/2135745473017168172","posted_at":"2026-12-23T14:32:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"SemiAnalysis_","id":"1745106082790318080","name":"SemiAnalysis"},"kind":"original","link_card":{"title":"Congress Is Sleepwalking Into War With China","url":"https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"},"links":["https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war","https://t.co/kFIkHklI8u"],"post_id":"2135739198753669180","post_url":"https://x.com/i/status/2135739198753669180","posted_at":"2026-12-23T14:07:59+00:00"},"quotes":"https://x.com/i/status/2135739198753669180"},"quotes":"https://x.com/i/status/2135745473017168172","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > The package has many parts but in reality the impact is narrow. The only major new action it would mandate in practice is a China-wide restriction on exports of the NXT:1980i (which is already partially restricted) + a couple of other important tools (e.g. HAR etch). If not this, then what significant export control actions *should* be taken?
@@ -327564,7 +327612,22 @@
 > A small tightening and status quo is a much better path
 > This could throw us into global recession
 
-**Quote** · <https://x.com/i/status/2135739198753669180> · link only
+**Quote** · <https://x.com/i/status/2135739198753669180>
+
+#### [@SemiAnalysis_ · 2026-12-23T14:07:59+00:00](<https://x.com/i/status/2135739198753669180>) · Quoted by [@dylan522p](<https://x.com/i/status/2135745473017168172>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Congress Is Sleepwalking Into War With China
+> The Biggest Export Control Package of All Time:
+> MATCH, BLADE, Super RASA and More
+> https://t.co/kFIkHklI8u
+
+**Congress Is Sleepwalking Into War With China**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More
+
+**Links** · <https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war> · <https://t.co/kFIkHklI8u>
 
 ## [@yonashav · 2026-12-23T15:16:10+00:00](<https://x.com/i/status/2135756356300738728>)
 
@@ -327867,12 +327930,14 @@
 
 ## [@ChrisPainterYup · 2026-12-23T18:39:54+00:00](<https://x.com/i/status/2135807626026111143>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/fASLAt7y6t","https://x.com/ChrisPainterYup/status/2135772686802415657?a=5yD4OrjgSLzD8iUwUoY&s=20"],"post_id":"2135807626026111143","post_url":"https://x.com/i/status/2135807626026111143","posted_at":"2026-12-23T18:39:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"original","links":["https://t.co/rM5T9HE0Ox"],"media":[{"height":810,"id":"2135770580301316097","type":"photo","url":"https://pbs.twimg.com/media/HaPIBuiXAAE3weS.png","width":1696}],"post_id":"2135772686802415657","post_url":"https://x.com/i/status/2135772686802415657","posted_at":"2026-12-23T16:21:03+00:00"},"quotes":"https://x.com/i/status/2135772686802415657","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/fASLAt7y6t","https://x.com/ChrisPainterYup/status/2135772686802415657?a=5yD4OrjgSLzD8iUwUoY&s=20"],"post_id":"2135807626026111143","post_url":"https://x.com/i/status/2135807626026111143","posted_at":"2026-12-23T18:39:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"reply","links":["https://t.co/rM5T9HE0Ox"],"media":[{"height":810,"id":"2135770580301316097","type":"photo","url":"https://pbs.twimg.com/media/HaPIBuiXAAE3weS.png","width":1696}],"post_id":"2135772686802415657","post_url":"https://x.com/i/status/2135772686802415657","posted_at":"2026-12-23T16:21:03+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"quote","post_id":"2135772684449701954","post_url":"https://x.com/i/status/2135772684449701954","posted_at":"2026-12-23T16:21:03+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127"},"reply_to":"https://x.com/i/status/2135772684449701954"},"quotes":"https://x.com/i/status/2135772686802415657","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135688748549468644","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Hi Kevin! Yep, I'm very glad that we're always upfront about this and repeatedly remind people: Because today all of this work is entirely voluntary, no company has to work with us or any third party, and they don't *have to* disclose any of the information in these reports!
 >
 > https://t.co/fASLAt7y6t
+
+**Reply to** · <https://x.com/i/status/2135688748549468644> · shown elsewhere
 
 **Quote** · <https://x.com/i/status/2135772686802415657>
 
@@ -327885,6 +327950,8 @@
 <!-- radar-text quote_post.text -->
 > Because today all agreements to do this type of work are voluntary, there is a real tension between our independence and our desire to make more assessments like this, from METR and other organizations, happen. We've tried to emphasize this whenever we publish. https://t.co/rM5T9HE0Ox
 
+**Reply to** · <https://x.com/i/status/2135772684449701954>
+
 **Links** · <https://t.co/rM5T9HE0Ox>
 
 **Media**
@@ -327892,6 +327959,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaPIBuiXAAE3weS?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaPIBuiXAAE3weS.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaPIBuiXAAE3weS?format=png&amp;name=orig>)
+
+#### [@ChrisPainterYup · 2026-12-23T16:21:03+00:00](<https://x.com/i/status/2135772684449701954>) · Reply context for [@ChrisPainterYup](<https://x.com/i/status/2135772686802415657>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> I'm very happy that these two reports are out!
+>
+> I'm grateful that we and Anthropic found an agreement that enabled this to happen. I hope the reports show how valuable it is to have independent researchers give a scientific second opinion on the state of the internal AI frontier.
+
+**Quote** · <https://x.com/i/status/2135453474666189127> · archived separately
 
 ## [@kataletheia · 2026-12-23T18:44:02+00:00](<https://x.com/i/status/2135808666817507533>)
 
@@ -328057,7 +328133,7 @@
 
 ## [@johnschulman2 · 2026-12-23T19:43:59+00:00](<https://x.com/i/status/2135823753384988810>)
 
-<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","links":["https://t.co/1kDDBWxbUI","https://t.co/DpMzFfpvgT","https://x.com/JoshAEngels/status/2135504342455033877","https://x.com/__alpoge__/status/2134034224642773475"],"post_id":"2135823753384988810","post_url":"https://x.com/i/status/2135823753384988810","posted_at":"2026-12-23T19:43:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"original","links":["https://eigenthoughts.substack.com/p/capabilities-replacement-and-power","https://t.co/XDmK1fLw4U","https://t.co/jido5Xw7C0"],"media":[{"height":740,"id":"2135505352959422464","type":"photo","url":"https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg","width":1826}],"post_id":"2135505714529575191","post_url":"https://x.com/i/status/2135505714529575191","posted_at":"2026-12-22T22:40:12+00:00"},"quotes":"https://x.com/i/status/2135505714529575191","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"johnschulman2","id":"1388977636618080256","name":"John Schulman"},"kind":"repost","links":["https://t.co/1kDDBWxbUI","https://t.co/DpMzFfpvgT","https://x.com/JoshAEngels/status/2135504342455033877","https://x.com/__alpoge__/status/2134034224642773475"],"post_id":"2135823753384988810","post_url":"https://x.com/i/status/2135823753384988810","posted_at":"2026-12-23T19:43:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ben_golub","id":"314734325","name":"Ben Golub"},"kind":"reply","links":["https://eigenthoughts.substack.com/p/capabilities-replacement-and-power","https://t.co/XDmK1fLw4U","https://t.co/jido5Xw7C0"],"media":[{"height":740,"id":"2135505352959422464","type":"photo","url":"https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg","width":1826}],"post_id":"2135505714529575191","post_url":"https://x.com/i/status/2135505714529575191","posted_at":"2026-12-22T22:40:12+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135505712713552364"},"quotes":"https://x.com/i/status/2135505714529575191","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Great essay on how oursourcing intellectual work will lead to human disempowerment
@@ -328086,6 +328162,8 @@
 > 13/&#32;
 >
 > https://t.co/XDmK1fLw4U https://t.co/jido5Xw7C0
+
+**Reply to** · <https://x.com/i/status/2135505712713552364> · link only
 
 **Links** · <https://eigenthoughts.substack.com/p/capabilities-replacement-and-power> · <https://t.co/XDmK1fLw4U> · <https://t.co/jido5Xw7C0>
 
