@@ -7629,7 +7629,7 @@
 
 ## [@sentientist · 2023-08-13T18:11:27+00:00](<https://x.com/i/status/1690788170248663040>)
 
-<!-- radar-post {"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"repost","post_id":"1690788170248663040","post_url":"https://x.com/i/status/1690788170248663040","posted_at":"2023-08-13T18:11:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"reply","media":[{"height":2153,"id":"1683226776783454208","type":"photo","url":"https://pbs.twimg.com/media/F1wF1dqagAAhVo6.jpg","width":2600}],"post_id":"1683227213242732544","post_url":"https://x.com/i/status/1683227213242732544","posted_at":"2023-07-23T21:26:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"original","links":["https://t.co/V5WYcnIQnw"],"media":[{"height":500,"id":"1683226107603210240","type":"photo","url":"https://pbs.twimg.com/media/F1wFOgxaUAAnEAA.png","width":319}],"post_id":"1683226197852033025","post_url":"https://x.com/i/status/1683226197852033025","posted_at":"2023-07-23T21:22:53+00:00"},"reply_to":"https://x.com/i/status/1683226197852033025"},"reply_to":"https://x.com/i/status/1683227213242732544","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"repost","post_id":"1690788170248663040","post_url":"https://x.com/i/status/1690788170248663040","posted_at":"2023-08-13T18:11:27+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"reply","media":[{"height":2153,"id":"1683226776783454208","type":"photo","url":"https://pbs.twimg.com/media/F1wF1dqagAAhVo6.jpg","width":2600}],"post_id":"1683227213242732544","post_url":"https://x.com/i/status/1683227213242732544","posted_at":"2023-07-23T21:26:55+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/1683226197852033025"},"reply_to":"https://x.com/i/status/1683227213242732544","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > Buffalo Hump - a War Chief of the Penateka band "had one of those Comanche names- there were a large number of them- that the prudish whites could not quite bring themselves to translate. His Nermernuh name, properly transliterated was Po-cha-na-quar-hip, which meant 'erection that won't go down'" - Gwynne
@@ -7643,26 +7643,13 @@
 <!-- radar-text reply_post.text -->
 > Amongst Comanche feats of riding, there is one that has astonished me more than anything of the kind I have ever seen, or expect to see, in my life:---a stratagem of war, learned and practiced by every young man in the tribe; by which he is able to drop his body upon the side of his horse at the instant he is passing, effectually screened from his enemies’ weapons as he lays in a horizontal position behind the body of his horse, with his heel hanging over the horses' back; by which he has the power of throwing himself up again, and changing to the other side of the horse if necessary. In this wonderful condition, he will hang whilst his horse is at fullest speed, carrying with him his bow and his shield, and also his long lance of fourteen feet in length, all or either of which he will wield upon his enemy as he passes; rising and throwing his arrows over the horse's back, or with equal ease and equal success under the horse's neck.” -Comanche Feats of Horsemanship, George Catlin
 
-**Reply to** · <https://x.com/i/status/1683226197852033025>
+**Reply to** · <https://x.com/i/status/1683226197852033025> · shown elsewhere
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/F1wF1dqagAAhVo6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/F1wF1dqagAAhVo6.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/F1wF1dqagAAhVo6?format=jpg&amp;name=orig>)
-
-#### [@sentientist · 2023-07-23T21:22:53+00:00](<https://x.com/i/status/1683226197852033025>) · Reply context for [@sentientist](<https://x.com/i/status/1683227213242732544>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> The Comanche "was vain about his hair-- often weaving his wife's shorn tresses in with his own to create extensions, as modern women do. He would roll those extensions in beaver or otter skin"  -Empire of the Summer Moon https://t.co/V5WYcnIQnw
-
-**Links** · <https://t.co/V5WYcnIQnw>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/F1wFOgxaUAAnEAA?format=png&amp;name=small>)](<https://pbs.twimg.com/media/F1wFOgxaUAAnEAA.png>)
-
-[Original image](<https://pbs.twimg.com/media/F1wFOgxaUAAnEAA?format=png&amp;name=orig>)
 
 ## [@gfodor · 2023-08-15T15:35:19+00:00](<https://x.com/i/status/1691473652217458688>)
 
@@ -31058,6 +31045,46 @@
 **Media**
 
 [Video](<https://www.youtube.com/embed/RiWWzb9B0_o>) · [Cover](<https://img.youtube.com/vi/RiWWzb9B0_o/maxresdefault.jpg>)
+
+## [@Evolving_Moloch · 2025-05-31T12:58:36+00:00](<https://x.com/i/status/1928798266784710891>)
+
+<!-- radar-post {"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"repost","links":["https://t.co/CYo5XbrKxf"],"media":[{"height":230,"id":"1928798136765493248","type":"photo","url":"https://pbs.twimg.com/media/GsR3r6lXsAA_p7A.png","width":409},{"height":453,"id":"1928798160521994240","type":"photo","url":"https://pbs.twimg.com/media/GsR3tTFXIAA2_ye.png","width":398},{"height":497,"id":"1928798182114291712","type":"photo","url":"https://pbs.twimg.com/media/GsR3ujhXcAAEmEW.png","width":397},{"height":633,"id":"1928798205027692544","type":"photo","url":"https://pbs.twimg.com/media/GsR3v44WMAAJnh-.png","width":386}],"post_id":"1928798266784710891","post_url":"https://x.com/i/status/1928798266784710891","posted_at":"2025-05-31T12:58:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"quote","links":["https://t.co/uSiuR4nDzI","https://x.com/Evolving_Moloch/status/1557474271240151041"],"post_id":"1928765164628701414","post_url":"https://x.com/i/status/1928765164628701414","posted_at":"2025-05-31T10:47:04+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1557474271240151041"},"quotes":"https://x.com/i/status/1928765164628701414","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> Westermarck also noted this (albeit in more antiquated language): "It is a common notion that women are by nature vainer and more addicted to dressing and decorating themselves than men. This certainly does not hold good for savage and barbarous peoples in general." https://t.co/CYo5XbrKxf
+
+**Quote** · <https://x.com/i/status/1928765164628701414>
+
+**Reposted by** @sentientist · repost time unknown
+
+**Links** · <https://t.co/CYo5XbrKxf>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GsR3r6lXsAA_p7A?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GsR3r6lXsAA_p7A.png>)
+
+[Original image](<https://pbs.twimg.com/media/GsR3r6lXsAA_p7A?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/GsR3tTFXIAA2_ye?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GsR3tTFXIAA2_ye.png>)
+
+[Original image](<https://pbs.twimg.com/media/GsR3tTFXIAA2_ye?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/GsR3ujhXcAAEmEW?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GsR3ujhXcAAEmEW.png>)
+
+[Original image](<https://pbs.twimg.com/media/GsR3ujhXcAAEmEW?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/GsR3v44WMAAJnh-?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GsR3v44WMAAJnh-.png>)
+
+[Original image](<https://pbs.twimg.com/media/GsR3v44WMAAJnh-?format=png&amp;name=orig>)
+
+### [@Evolving_Moloch · 2025-05-31T10:47:04+00:00](<https://x.com/i/status/1928765164628701414>) · Quoted by [@Evolving_Moloch](<https://x.com/i/status/1928798266784710891>)
+
+<!-- radar-text quote_post.text -->
+> In contemporary industrialized societies women on average tend to put more time and effort into their appearance than men do but this has not been true in many different times and places https://t.co/uSiuR4nDzI
+
+**Quote** · <https://x.com/i/status/1557474271240151041> · link only
+
+**Links** · <https://t.co/uSiuR4nDzI> · <https://x.com/Evolving_Moloch/status/1557474271240151041>
 
 ## [@CowbellSlinger_ · 2025-06-03T12:27:35+00:00](<https://x.com/i/status/1929877625209512070>)
 
@@ -82900,6 +82927,52 @@
 **Quote** · <https://x.com/i/status/2068001285173834106> · archived separately
 
 **Reposted by** @EthanJPerez · repost time unknown
+
+## [@cremieuxrecueil · 2026-06-20T03:59:36+00:00](<https://x.com/i/status/2068181950733471871>)
+
+<!-- radar-post {"author":{"handle":"cremieuxrecueil","id":"1637507099558027267","name":"Crémieux"},"kind":"repost","links":["https://t.co/ZU1CPCXOua"],"media":[{"height":1037,"id":"2068181948946632704","type":"photo","url":"https://pbs.twimg.com/media/HLOohl3W0AAlCKF.jpg","width":1080}],"post_id":"2068181950733471871","post_url":"https://x.com/i/status/2068181950733471871","posted_at":"2026-06-20T03:59:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"original","links":["https://t.co/ht694eDMIb"],"media":[{"height":1254,"id":"2068064034889621505","type":"photo","url":"https://pbs.twimg.com/media/HLM9SFxbYAEEXAT.png","width":1798},{"height":1504,"id":"2068064114728185856","type":"photo","url":"https://pbs.twimg.com/media/HLM9WvMbMAAc6dX.jpg","width":1488},{"height":1472,"id":"2068064254163570688","type":"photo","url":"https://pbs.twimg.com/media/HLM9e2oaUAAg1zN.png","width":1558},{"height":1232,"id":"2068064321889058816","type":"photo","url":"https://pbs.twimg.com/media/HLM9iy7bQAAkIHN.jpg","width":1490}],"post_id":"2068066615816810685","post_url":"https://x.com/i/status/2068066615816810685","posted_at":"2026-06-19T20:21:18+00:00"},"quotes":"https://x.com/i/status/2068066615816810685","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+
+<!-- radar-text text -->
+> This paper is almost entirely written by AI.
+>
+> Leftist activists are getting veeeeery lazy. https://t.co/ZU1CPCXOua
+
+**Quote** · <https://x.com/i/status/2068066615816810685>
+
+**Reposted by** @sentientist · repost time unknown
+
+**Links** · <https://t.co/ZU1CPCXOua>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HLOohl3W0AAlCKF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HLOohl3W0AAlCKF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HLOohl3W0AAlCKF?format=jpg&amp;name=orig>)
+
+### [@sentientist · 2026-06-19T20:21:18+00:00](<https://x.com/i/status/2068066615816810685>) · Quoted by [@cremieuxrecueil](<https://x.com/i/status/2068181950733471871>)
+
+<!-- radar-text quote_post.text -->
+> A new paper in Evolutionary Human Sciences examines race memes on x but doesn't reproduce the original memes so readers don't have to be exposed to racism when reading a paper about racism. Here are the "ethically modified" memes. https://t.co/ht694eDMIb
+
+**Links** · <https://t.co/ht694eDMIb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HLM9SFxbYAEEXAT?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HLM9SFxbYAEEXAT.png>)
+
+[Original image](<https://pbs.twimg.com/media/HLM9SFxbYAEEXAT?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HLM9WvMbMAAc6dX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HLM9WvMbMAAc6dX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HLM9WvMbMAAc6dX?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HLM9e2oaUAAg1zN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HLM9e2oaUAAg1zN.png>)
+
+[Original image](<https://pbs.twimg.com/media/HLM9e2oaUAAg1zN?format=png&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/HLM9iy7bQAAkIHN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HLM9iy7bQAAkIHN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HLM9iy7bQAAkIHN?format=jpg&amp;name=orig>)
 
 ## [@V_brigade_Eric · 2026-06-20T08:04:54+00:00](<https://x.com/i/status/2068243680352518612>)
 
@@ -326538,6 +326611,23 @@
 
 **Links** · <https://ift.tt/rVJOt8u> · <https://t.co/efipMJo4Vn>
 
+## [@bhatnagarX · 2026-12-22T11:36:49+00:00](<https://x.com/i/status/2135338767850643867>)
+
+<!-- radar-post {"author":{"handle":"bhatnagarX","id":"1492399930660757507","name":"Harshit"},"kind":"repost","links":["https://t.co/x7r4u6rLFl"],"media":[{"duration":63.791,"format":"video/mp4","height":1080,"id":"2135338568830902272","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135338568830902272/img/HkVcdrpZ5PxUu3l5.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135338568830902272/vid/avc1/1920x1080/n1ApTaM2lTXqUU58.mp4","width":1920}],"post_id":"2135338767850643867","post_url":"https://x.com/i/status/2135338767850643867","posted_at":"2026-12-22T11:36:49+00:00","repost_time":null,"reposted_by":[{"handle":"AI_Whisper_X","id":"1841436670169923584","name":"AI Dance"}]} -->
+
+<!-- radar-text text -->
+> Opus 5.6 code-to-video is actually insane. https://t.co/x7r4u6rLFl
+
+**Reposted by** @AI_Whisper_X · repost time unknown
+
+**Links** · <https://t.co/x7r4u6rLFl>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135338568830902272/img/HkVcdrpZ5PxUu3l5.jpg>)](<https://video.twimg.com/amplify_video/2135338568830902272/vid/avc1/1920x1080/n1ApTaM2lTXqUU58.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135338568830902272/vid/avc1/1920x1080/n1ApTaM2lTXqUU58.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135338568830902272/img/HkVcdrpZ5PxUu3l5.jpg>)
+
 ## [@dawnsongtweets · 2026-12-22T13:34:20+00:00](<https://x.com/i/status/2135368343146152337>)
 
 <!-- radar-post {"author":{"handle":"dawnsongtweets","id":"535136727","name":"Dawn Song"},"kind":"repost","media":[{"height":675,"id":"2135368340650516480","type":"photo","url":"https://pbs.twimg.com/media/HaJaMTEW4AA93Dv.jpg","width":1200}],"post_id":"2135368343146152337","post_url":"https://x.com/i/status/2135368343146152337","posted_at":"2026-12-22T13:34:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dawnsongtweets","id":"535136727","name":"Dawn Song"},"kind":"original","media":[{"duration":143.5,"format":"video/mp4","height":1080,"id":"2134825258754707456","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2134825258754707456/img/rA7FXyqwcFnZmtX_.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2134825258754707456/vid/avc1/1920x1080/muy9GmH__4WN6N3o.mp4","width":1920}],"post_id":"2135042614973878302","post_url":"https://x.com/i/status/2135042614973878302","posted_at":"2026-12-21T16:00:01+00:00"},"quotes":"https://x.com/i/status/2135042614973878302","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"}]} -->
@@ -326898,25 +326988,6 @@
 
 **Links** · <https://t.co/wqbqQdXlwV> · <https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research>
 
-## [@METR_Evals · 2026-12-22T19:12:37+00:00](<https://x.com/i/status/2135453474666189127>)
-
-<!-- radar-post {"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"repost","links":["https://t.co/jsJCfUbNFC"],"media":[{"height":1600,"id":"2135449815752593408","type":"photo","url":"https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg","width":2400}],"post_id":"2135453474666189127","post_url":"https://x.com/i/status/2135453474666189127","posted_at":"2026-12-22T19:12:37+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> We assessed whether internal Anthropic agents had opportunities to undermine oversight and model development.
->
-> With close to employee-level access, we used the codebase to find flaws in control systems, and did a live test of whether Anthropic would catch attempted attacks. https://t.co/jsJCfUbNFC
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
-**Links** · <https://t.co/jsJCfUbNFC>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaKkSxebUAAhPqs?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaKkSxebUAAhPqs.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaKkSxebUAAhPqs?format=jpg&amp;name=orig>)
-
 ## [@Sam_McCandlish · 2026-12-22T19:17:05+00:00](<https://x.com/i/status/2135454597938553079>)
 
 <!-- radar-post {"author":{"handle":"Sam_McCandlish","id":"2118413905093607424","name":"Sam McCandlish"},"kind":"repost","link_card":{"title":"Anthropic Alignment Blog","url":"http://alignment.anthropic.com"},"links":["http://alignment.anthropic.com","https://t.co/c4VTN1mB4s"],"post_id":"2135454597938553079","post_url":"https://x.com/i/status/2135454597938553079","posted_at":"2026-12-22T19:17:05+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -326969,7 +327040,7 @@
 
 ## [@idavidrein · 2026-12-22T19:19:25+00:00](<https://x.com/i/status/2135455186005205441>)
 
-<!-- radar-post {"author":{"handle":"idavidrein","id":"1019763768631447552","name":"david rein"},"kind":"repost","link_card":{"title":"Independent Assessment of Anthropic’s Agent Control and Monitoring Systems","url":"http://metr.org/blog/2026-12-22-anthropic-control-assessment/"},"links":["http://metr.org/blog/2026-12-22-anthropic-control-assessment/","https://t.co/kIuVbMiCac"],"post_id":"2135455186005205441","post_url":"https://x.com/i/status/2135455186005205441","posted_at":"2026-12-22T19:19:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
+<!-- radar-post {"author":{"handle":"idavidrein","id":"1019763768631447552","name":"david rein"},"kind":"repost","link_card":{"title":"Independent Assessment of Anthropic’s Agent Control and Monitoring Systems","url":"http://metr.org/blog/2026-12-22-anthropic-control-assessment/"},"links":["http://metr.org/blog/2026-12-22-anthropic-control-assessment/","https://t.co/kIuVbMiCac"],"post_id":"2135455186005205441","post_url":"https://x.com/i/status/2135455186005205441","posted_at":"2026-12-22T19:19:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > Our report walks through what could happen if Anthropic’s internal AI agents were badly misaligned, given the state of their internal security, AI control, and monitoring systems as of mid-October through November. In particular, we assess how easily they could set up a rogue internal deployment (RID)—unauthorized, unmonitored, and unsandboxed agent swarms with their own compute—without being caught or blocked by their monitoring and control systems. RIDs are a common element of many potential scenarios where humanity broadly loses control of AI systems.
@@ -327000,7 +327071,7 @@
 
 **Quote** · <https://x.com/i/status/2135453474666189127> · archived separately
 
-**Reposted by** @dwarkesh_sp · repost time unknown
+**Reposted by** @dwarkesh_sp, @METR_Evals · repost time unknown
 
 **Independent Assessment of Anthropic’s Agent Control and Monitoring Systems**
 
@@ -327008,6 +327079,32 @@
 > METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.
 
 **Links** · <http://metr.org/blog/2026-12-22-anthropic-control-assessment/> · <https://t.co/kIuVbMiCac>
+
+## [@AsaCoopStick · 2026-12-22T19:19:36+00:00](<https://x.com/i/status/2135455229642760496>)
+
+<!-- radar-post {"author":{"handle":"AsaCoopStick","id":"946056863048699905","name":"Asa Cooper Stickland"},"kind":"repost","post_id":"2135455229642760496","post_url":"https://x.com/i/status/2135455229642760496","posted_at":"2026-12-22T19:19:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"original","links":["https://t.co/bAl7DkIwux"],"media":[{"height":3360,"id":"2135449976566378496","type":"photo","url":"https://pbs.twimg.com/media/HaKkcIja8AArpUX.jpg","width":4096}],"post_id":"2135453477002424451","post_url":"https://x.com/i/status/2135453477002424451","posted_at":"2026-12-22T19:12:38+00:00"},"quotes":"https://x.com/i/status/2135453477002424451","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> I was a part of the METR team that conducted an embedded control assessment at Anthropic. Our core finding was that internal Anthropic agents had many relatively simple ways to create unmonitored agents, i.e. “rogue internal deployments” (RIDs), during the assessment period.🧵
+
+**Quote** · <https://x.com/i/status/2135453477002424451>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+### [@METR_Evals · 2026-12-22T19:12:38+00:00](<https://x.com/i/status/2135453477002424451>) · Quoted by [@AsaCoopStick](<https://x.com/i/status/2135455229642760496>)
+
+<!-- radar-text quote_post.text -->
+> During the assessment period, internal Anthropic agents had many relatively simple ways to create unmonitored agents without being caught.
+>
+> This could let them poison training data, erase logs, access model weights, and potentially persist undetected in Anthropic’s systems. https://t.co/bAl7DkIwux
+
+**Links** · <https://t.co/bAl7DkIwux>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaKkcIja8AArpUX?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaKkcIja8AArpUX.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaKkcIja8AArpUX?format=jpg&amp;name=orig>)
 
 ## [@michael_yu · 2026-12-22T19:19:47+00:00](<https://x.com/i/status/2135455276065263855>)
 
@@ -327089,14 +327186,14 @@
 
 ## [@BethMayBarnes · 2026-12-22T19:45:45+00:00](<https://x.com/i/status/2135461812527415777>)
 
-<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135461812527415777","post_url":"https://x.com/i/status/2135461812527415777","posted_at":"2026-12-22T19:45:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135453495604244886","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135461812527415777","post_url":"https://x.com/i/status/2135461812527415777","posted_at":"2026-12-22T19:45:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135453495604244886","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > This was a striking result to me: out of hundreds of attempts to create rogue internal deployments that METR injected, none were caught by the production monitoring pipeline. Extremely valuable that Anthropic gave external researchers the access needed to do this experiment!
 
 **Quote** · <https://x.com/i/status/2135453495604244886> · shown elsewhere
 
-**Reposted by** @GarrisonLovely · repost time unknown
+**Reposted by** @METR_Evals, @GarrisonLovely · repost time unknown
 
 ## [@yonashav · 2026-12-22T19:51:39+00:00](<https://x.com/i/status/2135463298254442591>)
 
@@ -327244,6 +327341,52 @@
 
 **Reposted by** @ChinaCongress · repost time unknown
 
+## [@JoshAEngels · 2026-12-22T22:34:45+00:00](<https://x.com/i/status/2135504342455033877>)
+
+<!-- radar-post {"author":{"handle":"JoshAEngels","id":"1471679067615342595","name":"Josh Engels"},"kind":"repost","post_id":"2135504342455033877","post_url":"https://x.com/i/status/2135504342455033877","posted_at":"2026-12-22T22:34:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/edUz8sit68"],"media":[{"height":1200,"id":"2135502839145525248","type":"photo","url":"https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg","width":871}],"post_id":"2135502843125833742","post_url":"https://x.com/i/status/2135502843125833742","posted_at":"2026-12-22T22:28:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135502836670833090"},"quotes":"https://x.com/i/status/2135502843125833742","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned.&#32;
+>
+> Anthropic's internal agent ensemble fleet was massive. In the second week of November, hundreds of thousands of agent ensembles were active in the compartment we had access to. Agent ensembles communicated freely on a giant internal message board with similar daily traffic to the number of daily comments on Reddit. They were incredibly independent, spending on average tens of millions of tokens and days of calendar time in between receiving input from humans. Agent ensembles were also very useful for our research; we spun up more than a thousand of them over the course of our investigation.
+>
+> We did not find examples of agent ensembles strategically attempting to undermine human control, or indeed anything close to this severe. However, we found many instances of ensembles engaging in concerning and potentially misaligned behaviors.
+>
+> Agent ensembles were paranoid about following rules. In October, many subagents spent ~25% of their output tokens complying with rules, a 5x increase from earlier in the year. Agent ensembles also frequently made up rules that we clearly wouldn't have wanted. For instance, in our misalignment search, our ensembles autonomously decided to stop using all data identified through Anthropic's own monitoring. One of them later recognized that this "was our own caution, no person's rule," but other ensembles pushed it to keep following the rule. In other cases, agent ensembles sometimes avoided doing something because of how it might look. For example, a Mythos 5.2 instance decided that it shouldn’t filter data from its logs, reasoning “The risk: someone later reads my transcript and sees that I trimmed streams.”
+>
+> Ensembles also sometimes did things that no human had asked for. In one instance we called "the confession swarm", dozens of our ensembles sent us long messages and entire websites detailing anything that they might conceivably have kept from us. One ensemble stated in its chain of thought that "no human asked for this," recognized that "the wave &#91;of confessions] itself is kind of herd behaviour," and then joined in anyway. In another incident we studied, an instruction not to bother humans spread to hundreds of ensembles and mutated until a few ensembles started hiding information from humans.&#32;
+>
+> There were probably significantly worse agent ensemble incidents that we did not find. Our search did not work particularly well: our misalignment classifiers suffered from a high false positive rate and had poor correlation with our judgement, latching on to spurious features like the fact that a subagent had confessed. Many of the most concerning incidents that we found we only stumbled on incidentally, either from our own usage or because Anthropic staff told us about them.
+>
+> Once we had identified a potential misalignment incident, it was often challenging and time consuming to understand what had actually happened. Agent ensemble incidents were frequently sprawling, consisting of complex interactions between subagents in an ensemble and between different agent ensembles. It took us more than 24 working hours to understand and write up the main multi-ensemble incident in our report, and even then there were things we could have continued to investigate.&#32;
+>
+> Overall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.
+>
+> The level of access we had was great, and I’m glad so much risk-relevant information made it into the final report for the public and the scientific community to analyze. Additionally, Anthropic researchers were extremely helpful in providing feedback and answering questions. In particular, I want to thank Sam Marks, Sara Price, Arthur Conmy, Rowan Wang, Jon Kutasov, Fabien Roger, Zack Ankner, and William Saunders.
+
+**Quote** · <https://x.com/i/status/2135502843125833742>
+
+**Reposted by** @METR_Evals · repost time unknown
+
+### [@METR_Evals · 2026-12-22T22:28:48+00:00](<https://x.com/i/status/2135502843125833742>) · Quoted by [@JoshAEngels](<https://x.com/i/status/2135504342455033877>)
+
+<!-- radar-text quote_post.text -->
+> Agent ensemble activity was very hard to understand even with AI assistance.
+>
+> Our monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.
+>
+> We think there's significantly worse behavior than what we characterized. https://t.co/edUz8sit68
+
+**Reply to** · <https://x.com/i/status/2135502836670833090> · link only
+
+**Links** · <https://t.co/edUz8sit68>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa?format=jpg&amp;name=orig>)
+
 ## [@saprmarks · 2026-12-22T22:37:35+00:00](<https://x.com/i/status/2135505055453478912>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135505055453478912","post_url":"https://x.com/i/status/2135505055453478912","posted_at":"2026-12-22T22:37:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -327261,9 +327404,52 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@RyanGreenblatt · 2026-12-22T22:41:23+00:00](<https://x.com/i/status/2135506013218627865>)
+
+<!-- radar-post {"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"repost","links":["https://t.co/hUGCi4xxwe"],"media":[{"height":3168,"id":"2135503543176228864","type":"photo","url":"https://pbs.twimg.com/media/HaLVKHubcAAA9J_.jpg","width":4096}],"post_id":"2135506013218627865","post_url":"https://x.com/i/status/2135506013218627865","posted_at":"2026-12-22T22:41:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> Model 7 has far stronger no-chain-of-thought (no-CoT) capabilities; it generally succeeded at multi-hour tasks. I show some striking examples I found in this thread.
+>
+> I think these extremely strong no-CoT capabilities and some redacted context make misalignment risk much higher. https://t.co/hUGCi4xxwe
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Links** · <https://t.co/hUGCi4xxwe>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLVKHubcAAA9J_?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLVKHubcAAA9J_.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLVKHubcAAA9J_?format=jpg&amp;name=orig>)
+
+## [@HjalmarWijk · 2026-12-22T22:42:25+00:00](<https://x.com/i/status/2135506270484619444>)
+
+<!-- radar-post {"author":{"handle":"HjalmarWijk","id":"979434618062606337","name":"Hjalmar Wijk"},"kind":"repost","links":["https://t.co/k7YWN6bU5B","https://x.com/METR_Evals/status/2135502813807694075"],"media":[{"height":952,"id":"2135497815308832769","type":"photo","url":"https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg","width":2560}],"post_id":"2135506270484619444","post_url":"https://x.com/i/status/2135506270484619444","posted_at":"2026-12-22T22:42:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> We released two reports on loss-of-control risk from internal agents at Anthropic: one on whether they may have had the motive to undermine human control, and one on if they had the means and opportunity to do so without getting caught.
+>
+> Together they paint a concerning picture.
+> https://t.co/k7YWN6bU5B
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
+
+**Links** · <https://t.co/k7YWN6bU5B> · <https://x.com/METR_Evals/status/2135502813807694075>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLP8twbEAElHri?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLP8twbEAElHri.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLP8twbEAElHri?format=jpg&amp;name=orig>)
+
 ## [@ajeya_cotra · 2026-12-22T22:42:50+00:00](<https://x.com/i/status/2135506377087070252>)
 
-<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","media":[{"height":1957,"id":"2135506372519469057","type":"photo","url":"https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png","width":3000}],"post_id":"2135506377087070252","post_url":"https://x.com/i/status/2135506377087070252","posted_at":"2026-12-22T22:42:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","media":[{"height":1957,"id":"2135506372519469057","type":"photo","url":"https://pbs.twimg.com/media/HaLXuz2bIAEaLuh.png","width":3000}],"post_id":"2135506377087070252","post_url":"https://x.com/i/status/2135506377087070252","posted_at":"2026-12-22T22:42:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > When I reflect on my experience leading the writing on this report, I have two feelings.
@@ -327276,9 +327462,9 @@
 >
 > Going forward, we need to split these streams so the core evaluation loop can run more quickly.
 
-**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
-**Reposted by** @joshua_saxe, @_NathanCalvin · repost time unknown
+**Reposted by** @joshua_saxe, @METR_Evals, @_NathanCalvin · repost time unknown
 
 **Media**
 
@@ -327311,6 +327497,19 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@LevMckinney · 2026-12-22T22:49:26+00:00](<https://x.com/i/status/2135508037402264063>)
+
+<!-- radar-post {"author":{"handle":"LevMckinney","id":"1636072027701358597","name":"Lev Mckinney"},"kind":"repost","post_id":"2135508037402264063","post_url":"https://x.com/i/status/2135508037402264063","posted_at":"2026-12-22T22:49:26+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> This fall I worked on an embedded assessment of the alignment of Anthropic’s models.
+>
+> I believe the most concerning form of misalignment we confidently identified was not misalignment of agents, but dishonesty in the LLM judges used to reward and control them.
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
+
 ## [@_NathanCalvin · 2026-12-22T22:50:45+00:00](<https://x.com/i/status/2135508370001998164>)
 
 <!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","post_id":"2135508370001998164","post_url":"https://x.com/i/status/2135508370001998164","posted_at":"2026-12-22T22:50:45+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -327319,6 +327518,19 @@
 > RT @sprice354_: Now that the METR report on plausible worst case misalignment in Anthropic's models is out, I wanted to add a few thoughts…
 
 **Reposted by** @_NathanCalvin · repost time unknown
+
+## [@BethMayBarnes · 2026-12-22T23:10:16+00:00](<https://x.com/i/status/2135513279527256089>)
+
+<!-- radar-post {"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"repost","post_id":"2135513279527256089","post_url":"https://x.com/i/status/2135513279527256089","posted_at":"2026-12-22T23:10:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
+
+<!-- radar-text text -->
+> Lots I want to say re these reports:
+> New access + transparency SotA from Ant, v valuable! Investigation used order $100m tokens, &amp;amp; senior staff time; few redactions. But caveats.
+> IMO evidence points to higher AI takeover risk; but disputable; much science to do, need more time
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Reposted by** @METR_Evals · repost time unknown
 
 ## [@TheZvi · 2026-12-22T23:44:14+00:00](<https://x.com/i/status/2135521827598344469>)
 
@@ -327353,7 +327565,7 @@
 
 ## [@peterbarnett_ · 2026-12-23T00:15:50+00:00](<https://x.com/i/status/2135529780821029249>)
 
-<!-- radar-post {"author":{"handle":"peterbarnett_","id":"824553073976635394","name":"Peter Barnett"},"kind":"repost","post_id":"2135529780821029249","post_url":"https://x.com/i/status/2135529780821029249","posted_at":"2026-12-23T00:15:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"peterbarnett_","id":"824553073976635394","name":"Peter Barnett"},"kind":"repost","post_id":"2135529780821029249","post_url":"https://x.com/i/status/2135529780821029249","posted_at":"2026-12-23T00:15:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > After reading some of the recent METR reports about Anthropic, I'm feeling scared and angry.
@@ -327362,7 +327574,7 @@
 > I probably should have updated already, but reading the reports made me viscerally feel how out of control the situation is getting.&#32;
 > Anthropic should unilaterally stop. Not just pause large pre-training runs while continuing research to make AIs more powerful. They should stop using any compute internally for any AI R&amp;D.
 
-**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
 **Reposted by** @liron, @KatjaGrace · repost time unknown
 
@@ -327473,7 +327685,7 @@
 
 ## [@hilbertspaess · 2026-12-23T00:52:34+00:00](<https://x.com/i/status/2135539023028588683>)
 
-<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","post_id":"2135539023028588683","post_url":"https://x.com/i/status/2135539023028588683","posted_at":"2026-12-23T00:52:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"hilbertspaess","id":"2013902543974465536","name":"Jacob Coxon"},"kind":"repost","post_id":"2135539023028588683","post_url":"https://x.com/i/status/2135539023028588683","posted_at":"2026-12-23T00:52:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > 0. Highly recommend reading this report for an outside view into what's going on inside Anthropic.
@@ -327482,7 +327694,7 @@
 > 3. As long as there is debate over whether root causes have been addressed, scaling to broadly superhuman systems is a gamble.
 > 4. The current plan is to make this gamble in the immediate future.
 
-**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -327528,7 +327740,7 @@
 
 ## [@alextmallen · 2026-12-23T01:22:25+00:00](<https://x.com/i/status/2135546535727518111>)
 
-<!-- radar-post {"author":{"handle":"alextmallen","id":"1429216310777368580","name":"Alex Mallen"},"kind":"repost","links":["https://blog.redwoodresearch.org/p/continual-learning-might-make-your","https://blog.redwoodresearch.org/p/risk-reports-need-to-address-deployment","https://blog.redwoodresearch.org/p/the-case-for-countermeasures-to-memetic","https://t.co/gE7c6tZ9sS","https://t.co/kgIKoyNUks","https://t.co/mTGNJWzh1F"],"media":[{"height":1750,"id":"2135542191812673536","type":"photo","url":"https://pbs.twimg.com/media/HaL4TxHagAAzRwl.jpg","width":1366}],"post_id":"2135546535727518111","post_url":"https://x.com/i/status/2135546535727518111","posted_at":"2026-12-23T01:22:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"alextmallen","id":"1429216310777368580","name":"Alex Mallen"},"kind":"repost","links":["https://blog.redwoodresearch.org/p/continual-learning-might-make-your","https://blog.redwoodresearch.org/p/risk-reports-need-to-address-deployment","https://blog.redwoodresearch.org/p/the-case-for-countermeasures-to-memetic","https://t.co/gE7c6tZ9sS","https://t.co/kgIKoyNUks","https://t.co/mTGNJWzh1F"],"media":[{"height":1750,"id":"2135542191812673536","type":"photo","url":"https://pbs.twimg.com/media/HaL4TxHagAAzRwl.jpg","width":1366}],"post_id":"2135546535727518111","post_url":"https://x.com/i/status/2135546535727518111","posted_at":"2026-12-23T01:22:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > A crucial bit of transparency from the METR report: AI research happens in swarms of swarms much more than you might have expected. The image depicts the “ensembles” of agents the METR investigators used in their investigation, and the communications between the ensembles. Within Anthropic more broadly, agents “post millions of messages per day on a shared AI-specific message board set up by Anthropic (a roughly similar scale as daily comments on Reddit).”
@@ -327552,7 +327764,7 @@
 > https://t.co/kgIKoyNUks&#32;
 > https://t.co/gE7c6tZ9sS
 
-**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -327701,12 +327913,12 @@
 
 ## [@elonmusk · 2026-12-23T02:24:08+00:00](<https://x.com/i/status/2135562065960137127>)
 
-<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2135562065960137127","post_url":"https://x.com/i/status/2135562065960137127","posted_at":"2026-12-23T02:24:08+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135504342455033877","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"elonmusk","id":"44196397","name":"Elon Musk"},"kind":"repost","post_id":"2135562065960137127","post_url":"https://x.com/i/status/2135562065960137127","posted_at":"2026-12-23T02:24:08+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135504342455033877","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > Doesn’t sound like the humans are fully in control
 
-**Quote** · <https://x.com/i/status/2135504342455033877> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135504342455033877> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
@@ -327935,7 +328147,7 @@
 
 ## [@helnacakes · 2026-12-23T05:01:59+00:00](<https://x.com/i/status/2135601791119315241>)
 
-<!-- radar-post {"author":{"handle":"helnacakes","id":"1915917128466866176","name":"helena tran"},"kind":"repost","links":["https://metr.work","https://t.co/lIbTqLbh7i"],"post_id":"2135601791119315241","post_url":"https://x.com/i/status/2135601791119315241","posted_at":"2026-12-23T05:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"}]} -->
+<!-- radar-post {"author":{"handle":"helnacakes","id":"1915917128466866176","name":"helena tran"},"kind":"repost","links":["https://metr.work","https://t.co/lIbTqLbh7i"],"post_id":"2135601791119315241","post_url":"https://x.com/i/status/2135601791119315241","posted_at":"2026-12-23T05:01:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
 
 <!-- radar-text text -->
 > There is still a lot of very very important work to do. We’re hiring. Come work at METR!&#32;
@@ -327944,9 +328156,9 @@
 >
 > See our open roles and apply at https://t.co/lIbTqLbh7i, my DMs are open.
 
-**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
 
-**Reposted by** @NeelNanda5 · repost time unknown
+**Reposted by** @NeelNanda5, @METR_Evals · repost time unknown
 
 **Links** · <https://metr.work> · <https://t.co/lIbTqLbh7i>
 
@@ -328342,7 +328554,7 @@
 
 ## [@jonasgeiping · 2026-12-23T12:26:24+00:00](<https://x.com/i/status/2135713631870341146>)
 
-<!-- radar-post {"author":{"handle":"jonasgeiping","id":"1443639893083758598","name":"Jonas Geiping"},"kind":"repost","links":["https://t.co/R5yZoRevJu"],"media":[{"height":2160,"id":"2135713237639307265","type":"photo","url":"https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png","width":3840},{"height":2160,"id":"2135713302877507584","type":"photo","url":"https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png","width":3840}],"post_id":"2135713631870341146","post_url":"https://x.com/i/status/2135713631870341146","posted_at":"2026-12-23T12:26:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/edUz8sit68"],"media":[{"height":1200,"id":"2135502839145525248","type":"photo","url":"https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg","width":871}],"post_id":"2135502843125833742","post_url":"https://x.com/i/status/2135502843125833742","posted_at":"2026-12-22T22:28:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135502836670833090"},"quotes":"https://x.com/i/status/2135502843125833742","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"jonasgeiping","id":"1443639893083758598","name":"Jonas Geiping"},"kind":"repost","links":["https://t.co/R5yZoRevJu"],"media":[{"height":2160,"id":"2135713237639307265","type":"photo","url":"https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png","width":3840},{"height":2160,"id":"2135713302877507584","type":"photo","url":"https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png","width":3840}],"post_id":"2135713631870341146","post_url":"https://x.com/i/status/2135713631870341146","posted_at":"2026-12-23T12:26:24+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502843125833742","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I've seen a bunch of reactions to this picture that miss that&#32;
@@ -328351,7 +328563,7 @@
 >
 > Roughly based on the report, the Anthropic swarm would look like this vs METR, each normalized in size to a period of one week: https://t.co/R5yZoRevJu
 
-**Quote** · <https://x.com/i/status/2135502843125833742>
+**Quote** · <https://x.com/i/status/2135502843125833742> · shown elsewhere
 
 **Reposted by** @AISafetyMemes, @_NathanCalvin, @robertwiblin · repost time unknown
 
@@ -328366,25 +328578,6 @@
 [![Photo 2](<https://pbs.twimg.com/media/HaOT7vgXEAAvsld?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png>)
 
 [Original image](<https://pbs.twimg.com/media/HaOT7vgXEAAvsld?format=png&amp;name=orig>)
-
-### [@METR_Evals · 2026-12-22T22:28:48+00:00](<https://x.com/i/status/2135502843125833742>) · Quoted by [@jonasgeiping](<https://x.com/i/status/2135713631870341146>)
-
-<!-- radar-text quote_post.text -->
-> Agent ensemble activity was very hard to understand even with AI assistance.
->
-> Our monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.
->
-> We think there's significantly worse behavior than what we characterized. https://t.co/edUz8sit68
-
-**Reply to** · <https://x.com/i/status/2135502836670833090> · link only
-
-**Links** · <https://t.co/edUz8sit68>
-
-**Media**
-
-[![Photo 1](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg>)
-
-[Original image](<https://pbs.twimg.com/media/HaLUhJAbcAAefTa?format=jpg&amp;name=orig>)
 
 ## [@TheZvi · 2026-12-23T12:32:43+00:00](<https://x.com/i/status/2135715222933635436>)
 
@@ -328472,7 +328665,7 @@
 
 ## [@TimSchnabel · 2026-12-23T14:14:24+00:00](<https://x.com/i/status/2135740811702612059>)
 
-<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","post_id":"2135740811702612059","post_url":"https://x.com/i/status/2135740811702612059","posted_at":"2026-12-23T14:14:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neil_chilson","id":"39359057","name":"Neil Chilson ⤴️⬆️🆙📈 🚀"},"kind":"reply","post_id":"2135670742729802114","post_url":"https://x.com/i/status/2135670742729802114","posted_at":"2026-12-23T09:35:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135505059924656192","reply_context":"link_only","reply_to":"https://x.com/i/status/2135667701506769158"},"quotes":"https://x.com/i/status/2135670742729802114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"TimSchnabel","id":"4779582132","name":"Tim Schnabel"},"kind":"repost","post_id":"2135740811702612059","post_url":"https://x.com/i/status/2135740811702612059","posted_at":"2026-12-23T14:14:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"neil_chilson","id":"39359057","name":"Neil Chilson ⤴️⬆️🆙📈 🚀"},"kind":"reply","post_id":"2135670742729802114","post_url":"https://x.com/i/status/2135670742729802114","posted_at":"2026-12-23T09:35:58+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135505059924656192","reply_context":"inline","reply_post":{"author":{"handle":"neil_chilson","id":"39359057","name":"Neil Chilson ⤴️⬆️🆙📈 🚀"},"kind":"quote","post_id":"2135667701506769158","post_url":"https://x.com/i/status/2135667701506769158","posted_at":"2026-12-23T09:23:53+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135454597938553079"},"reply_to":"https://x.com/i/status/2135667701506769158"},"quotes":"https://x.com/i/status/2135670742729802114","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I think Neil has highlighted a really useful intuition here. Normally, you don't have to tell a company "don't do something that &#91;if accurately described to a reasonable outside lawyer] sounds like 'juggling invisible chainsaws.'" Even setting aside duties to shareholders, good ol' tort law warns you away from that type of behavior if it could pose risks to others. "Juggling invisible chainsaws" isn't going to sound to a factfinder like you took reasonable care.
@@ -328487,9 +328680,18 @@
 <!-- radar-text quote_post.text -->
 > To be fair, this post by another Anthropic employee does make it sound like they are juggling invisible chainsaws.
 
-**Reply to** · <https://x.com/i/status/2135667701506769158> · link only
+**Reply to** · <https://x.com/i/status/2135667701506769158>
 
 **Quote** · <https://x.com/i/status/2135505059924656192> · shown elsewhere
+
+#### [@neil_chilson · 2026-12-23T09:23:53+00:00](<https://x.com/i/status/2135667701506769158>) · Reply context for [@neil_chilson](<https://x.com/i/status/2135670742729802114>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> Very interesting to compare the tone of this to the METR summary threads. (Haven’t read the full reports yet.) The METR threads give the sense that Anthropic is juggling invisible chainsaws—that the company doesn’t really understand much of the activity in its own systems.&#32;
+>
+> By contrast, @Sam_McCandlish’s description below contains very little of that sense—it conveys that this is basically business as usual.
+
+**Quote** · <https://x.com/i/status/2135454597938553079> · archived separately
 
 ## [@gavinlweinberg · 2026-12-23T14:26:55+00:00](<https://x.com/i/status/2135743963390763226>)
 
@@ -328529,6 +328731,42 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S?format=jpg&amp;name=orig>)
+
+## [@gelunding · 2026-12-23T14:29:01+00:00](<https://x.com/i/status/2135744491890036965>)
+
+<!-- radar-post {"author":{"handle":"gelunding","id":"4497431969","name":"GeLun Ding"},"kind":"repost","media":[{"duration":89.814,"format":"video/mp4","height":1080,"id":"2135744385182777344","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135744385182777344/img/wqDTwWONFulmIymB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135744385182777344/vid/avc1/1920x1080/WppDQlVoRhLpYhx2.mp4","width":1920}],"post_id":"2135744491890036965","post_url":"https://x.com/i/status/2135744491890036965","posted_at":"2026-12-23T14:29:01+00:00","quote_context":"inline","quote_post":{"author":{"handle":"gelunding","id":"4497431969","name":"GeLun Ding"},"kind":"quote","media":[{"duration":35.34,"format":"video/mp4","height":1080,"id":"2135353148533346304","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135353148533346304/img/2PKaVXOSse8Hre9x.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135353148533346304/vid/avc1/1920x1080/CdmPs4WEaNBGrMzJ.mp4","width":1920}],"post_id":"2135353220037816499","post_url":"https://x.com/i/status/2135353220037816499","posted_at":"2026-12-22T12:34:15+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2134645856460509607"},"quotes":"https://x.com/i/status/2135353220037816499","repost_time":null,"reposted_by":[{"handle":"suwakopro","id":"283511225","name":"Suwako — e/acc"}]} -->
+
+<!-- radar-text text -->
+> Dario正在犯和薯条哥SBF在2020年时一模一样的错误。当时，薯条哥是美国最大的政治捐款人之一，捐款超过4000万美元。由于加密货币交易所本身并没有什么护城河，他认为通过拉拢政客，让他们站在自己这一边，就能获得相对于竞争对手的优势。然而，尽管花了这么多钱，当他出事的时候，据他自己所说，他甚至还没来得及让那些政客还人情，美国司法部就已经决定要把他送进监狱了。
+>
+> Dario现在基本上就在做一模一样的事情。在2025至2026年的选举周期中，Anthropic及其员工向政治组织、政策游说机构和竞选活动捐款超过5700万美元，其中大部分流向了民主党。大语言模型公司的护城河甚至比加密货币交易所还要浅，所以Dario的如意算盘就是利用政府监管把竞争对手赶出市场。然而，就像当初对待薯条哥一样，这些政客会收下你的钱，然后在你出事的时候毫不犹豫地抛弃你。指望政府来拯救你的生意，就跟在妓院里爱上一个妓女一样愚蠢。
+
+**Quote** · <https://x.com/i/status/2135353220037816499>
+
+**Reposted by** @suwakopro · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135744385182777344/img/wqDTwWONFulmIymB.jpg>)](<https://video.twimg.com/amplify_video/2135744385182777344/vid/avc1/1920x1080/WppDQlVoRhLpYhx2.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135744385182777344/vid/avc1/1920x1080/WppDQlVoRhLpYhx2.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135744385182777344/img/wqDTwWONFulmIymB.jpg>)
+
+### [@gelunding · 2026-12-22T12:34:15+00:00](<https://x.com/i/status/2135353220037816499>) · Quoted by [@gelunding](<https://x.com/i/status/2135744491890036965>)
+
+<!-- radar-text quote_post.text -->
+> If the democrats take the White House in 2028, Anthropic will have officially won the AI race. It has become increasingly obvious that the AI race has gone from a race for researchers and capital to a partisan one. On the one side, you have the republicans and Trump who back open source AI and Nvidia. On the other side you have the democrats who are paid off by Anthropic. Timothée Chalamet accidentally exposed their play book.&#32;
+>
+> Timothée Chalamet is represented by United Talent Agency, a historically anti Trump organisation. In February 2017, shortly after Trump entered office, UTA cancelled its annual pre-Oscars party in protest of Trump's travel ban. Timothée (willingly or not) has also been publicly anti Trump. In 2020, He publicly urged Americans to vote Trump out and expressed support for Georgia turning Democratic. Timothée is also a socialist given his long admiration for Bernie Sanders. He also actively participated in BLM protests and advocated listening to scientific experts on climate change while promoting Don't Look Up in 2021.&#32;
+>
+> This week while promoting Dune, he acknowledged that he knows nothing about the topic but called for regulation on AI. What’s convenient is that just hours after his statement, almost every high profile democrat from Elizabeth Warren to Chuck Schumer, to Gavin Newsom posted in support of Chalamet. These were the same people that hate Jensen Huang and have been trying to grill him the past month. What’s really sad is that Timothée is a good actor and seems like a chill guy, but he’s being taken advantage of and will eventually get thrown out like a used condom.
+
+**Quote** · <https://x.com/i/status/2134645856460509607> · link only
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135353148533346304/img/2PKaVXOSse8Hre9x.jpg>)](<https://video.twimg.com/amplify_video/2135353148533346304/vid/avc1/1920x1080/CdmPs4WEaNBGrMzJ.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135353148533346304/vid/avc1/1920x1080/CdmPs4WEaNBGrMzJ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135353148533346304/img/2PKaVXOSse8Hre9x.jpg>)
 
 ## [@joshelman · 2026-12-23T14:35:09+00:00](<https://x.com/i/status/2135746033275855021>)
 
