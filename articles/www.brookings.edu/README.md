@@ -7,3 +7,4 @@
 - [Home](Home--89d77122c55f3155.md)
 - [Preparing for the (non-existent?) future of work](Preparing-for-the-non-existent-future-of-work--bdd9e3aecf4a423c.md)
 - [The Beijing Brief podcast](The-Beijing-Brief-podcast--eb98d615fa980cb0.md)
+- [Unleashing possibilities, ignoring risks: Why we need tools to manage AI’s impact on jobs](Unleashing-possibilities-ignoring-risks-Why-we-need-tools-to-manage-AI-s-impact-on-jobs--1ac3125d251c8d36.md)

@@ -1,0 +1,4 @@
+# digitaleconomy.stanford.edu
+
+- [GDP-B: Measuring Well-Being - Stanford Digital Economy Lab](GDP-B-Measuring-Well-Being-Stanford-Digital-Economy-Lab--e0a44999f0910569.md)
+- [The Future of Authorship - Stanford Digital Economy Lab](The-Future-of-Authorship-Stanford-Digital-Economy-Lab--c47075b95712942d.md)

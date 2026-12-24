@@ -115,6 +115,7 @@
 - [The silent consensus](The-silent-consensus--184d931227f2504d.md)
 - [The silent consensus](The-silent-consensus--9adace783a79978c.md)
 - [The truth left out from Elon Musk’s recent court filing](The-truth-left-out-from-Elon-Musk-s-recent-court-filing--253bfa0276dc080d.md)
+- [Toward understanding and preventing misalignment generalization](Toward-understanding-and-preventing-misalignment-generalization--ccac2622760fd6c8.md)
 - [Towards safety cases for frontier AI training](Towards-safety-cases-for-frontier-AI-training--1887c440eebd6b1b.md)
 - [Unexpected goal drift during use of an internal model outside its approved safety case](Unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case--13bf1cf846f5b04c.md)
 - [Update-aware reasoning in an internal OpenAI model](Update-aware-reasoning-in-an-internal-OpenAI-model--8783c39412ff7d91.md)

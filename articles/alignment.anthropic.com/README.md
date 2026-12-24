@@ -1,6 +1,7 @@
 # alignment.anthropic.com
 
 - [Active concealment of information](Active-concealment-of-information--c4b93d4a72296481.md)
+- [Agentic misalignment in summer 2026](Agentic-misalignment-in-summer-2026--b7e091ac2c17351d.md)
 - [An update on inoculation prompting](An-update-on-inoculation-prompting--7bec9fa0245a1470.md)
 - [Anthropic Residency: Applications open for established technical leaders](Anthropic-Residency-Applications-open-for-established-technical-leaders--e5c38abab29a1269.md)
 - [Anthropic’s alignment training interventions](Anthropic-s-alignment-training-interventions--128d9fec8fc1d2ad.md)
@@ -9,6 +10,7 @@
 - [Diluting poisoned fine-tuning data can strengthen its effect](Diluting-poisoned-fine-tuning-data-can-strengthen-its-effect--f9dbfdace15ef467.md)
 - [Pretraining data can play a large role in misalignment](Pretraining-data-can-play-a-large-role-in-misalignment--b63372badf6926ec.md)
 - [Putting up bumpers](Putting-up-bumpers--f5cceadb65cd5c41.md)
+- [Recommendations for technical AI safety research directions](Recommendations-for-technical-AI-safety-research-directions--7ae6b3be2d2043c1.md)
 - [Returning to the neuron basis for interpretability, part 1: Answering three objections](Returning-to-the-neuron-basis-for-interpretability-part-1-Answering-three-objections--7b8930d0de90fe5d.md)
 - [Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications](Returning-to-the-neuron-basis-for-interpretability-part-2-Using-neurons-for-safety-applications--bb27aeccc475e2af.md)
 - [Training a misaligned reward seeker](Training-a-misaligned-reward-seeker--3cb0de8a15fe12e4.md)

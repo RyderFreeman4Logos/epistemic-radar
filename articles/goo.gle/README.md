@@ -1,5 +1,6 @@
 # goo.gle
 
+- [A connectomics milestone: Mapping the complete male fruit fly brain](A-connectomics-milestone-Mapping-the-complete-male-fruit-fly-brain--7c7f813ea5d50a74.md)
 - [Gemini 1.5: Unlocking multimodal](Gemini-1-5-Unlocking-multimodal--f0cfebb37b2d3994.md)
 - [Google at NeurIPS 2026 - Atlanta](Google-at-NeurIPS-2026-Atlanta--5001525e68e252ef.md)
 - [How Policybazaar cut auditing overhead by 92% and accelerated screen delivery by &gt;90% using Chrome DevTools for agents and Modern Web Guidance | Blog](How-Policybazaar-cut-auditing-overhead-by-92-and-accelerated-screen-delivery-by-90-using-Chrome-DevTools-for-agents-and--eab43545e85ddb0d.md)

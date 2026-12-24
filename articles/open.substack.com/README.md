@@ -2,6 +2,7 @@
 
 - [AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](AI-researchers-debate-what-we-should-do-next-Daniel-Kokotajlo-and-Ege-Erdil--dd48b9496b9921fa.md)
 - [Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s](Anthropic-s-New-AI-Research-Data-Looks-Remarkably-Similar-to-OpenAI-and-Google-s--e639e7ae2f1a6075.md)
+- [Beyond the Frontier of Automation](Beyond-the-Frontier-of-Automation--4a758a9ebbb9428c.md)
 - [Denkwiese | Samuel Nellessen | Substack](Denkwiese-Samuel-Nellessen-Substack--d4a6148c4cbf36be.md)
 - [How a protest succeeds before it wins](How-a-protest-succeeds-before-it-wins--57a16309540422f6.md)
 - [Humanity’s Flight 93 Moment](Humanity-s-Flight-93-Moment--f35b97e29decdb40.md)

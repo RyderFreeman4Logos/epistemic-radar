@@ -6,6 +6,6 @@
 
 > This is a public version of OpenAI’s quarterly report to the California Office of Emergency
 
-提及这篇文章的推文 · [2135104006049456246](https://x.com/i/status/2135104006049456246)
+提及这篇文章的推文 · [2108679728177557914](https://x.com/i/status/2108679728177557914) · [2135104006049456246](https://x.com/i/status/2135104006049456246)
 
 归档文件 SHA-256 `bef0c95fa559d56ab9eb86ff0697dc6f2a6d3e5cfba53d035ac94ddc6336df28`
