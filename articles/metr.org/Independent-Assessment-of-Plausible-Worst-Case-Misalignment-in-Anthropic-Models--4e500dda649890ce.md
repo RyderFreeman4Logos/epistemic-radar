@@ -1,0 +1,11 @@
+# Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
+
+<https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/>
+
+摘要 · 网站简介或正文摘录
+
+> METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.
+
+提及这篇文章的推文 · [2135508655961461063](https://x.com/i/status/2135508655961461063)
+
+归档文件 SHA-256 `839ea35731bc083b04e624d7dbab110f1013b826ba39bcb312951d1815d2481a`

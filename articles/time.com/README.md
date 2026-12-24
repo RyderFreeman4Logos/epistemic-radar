@@ -10,3 +10,4 @@
 - [The AI Tipping Point](The-AI-Tipping-Point--5e6186596386da1d.md)
 - [The Most Disruptive Company in the World](The-Most-Disruptive-Company-in-the-World--8ddf4e2cc9180d3a.md)
 - [The Open Letter on AI Doesn't Go Far Enough](The-Open-Letter-on-AI-Doesn-t-Go-Far-Enough--d0c81bbfe41efe44.md)
+- [The People Building a Way to Slow Down the AI Race](The-People-Building-a-Way-to-Slow-Down-the-AI-Race--8e6d6c1c7020dfd5.md)
