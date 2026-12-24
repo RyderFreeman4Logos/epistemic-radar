@@ -1,5 +1,6 @@
 # openai.com
 
+- [A Sonnet for Another Machine](A-Sonnet-for-Another-Machine--3ff2213f55d0af20.md)
 - [A thousand fewer paths to root](A-thousand-fewer-paths-to-root--86d5c720b5bd89c8.md)
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
 - [An OpenAI model has disproved a central conjecture in discrete geometry](An-OpenAI-model-has-disproved-a-central-conjecture-in-discrete-geometry--bf40d911137c5353.md)
@@ -106,6 +107,7 @@
 - [Strengthening NATO and allied cyber defenses with AI](Strengthening-NATO-and-allied-cyber-defenses-with-AI--d47347f1fb8e842f.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--9248d14be6575cd4.md)
 - [Superalignment Fast Grants](Superalignment-Fast-Grants--5997a86ca8939834.md)
+- [Ten advances in mathematics and theoretical computer science](Ten-advances-in-mathematics-and-theoretical-computer-science--9337088aa5bc28bb.md)
 - [The AI policy window is open. We need to act.](The-AI-policy-window-is-open-We-need-to-act--e551777637171c76.md)
 - [The Hugging Face incident and other third-party impact from misaligned models](The-Hugging-Face-incident-and-other-third-party-impact-from-misaligned-models--2b85bd6c79efe4f3.md)
 - [The Hugging Face incident and the road ahead](The-Hugging-Face-incident-and-the-road-ahead--d8e6fd2ea6146d97.md)

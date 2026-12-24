@@ -17,6 +17,7 @@
 - [Independent Assessment of AI R&amp;D Acceleration at Anthropic in October 2026](Independent-Assessment-of-AI-R-D-Acceleration-at-Anthropic-in-October-2026--4d8d334a13b7d791.md)
 - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](Independent-Assessment-of-Anthropic-s-Agent-Control-and-Monitoring-Systems--9fc1f62f45624af7.md)
 - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](Independent-Assessment-of-Anthropic-s-Agent-Control-and-Monitoring-Systems--461a02f173496a88.md)
+- [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](Independent-Assessment-of-Plausible-Worst-Case-Misalignment-in-Anthropic-Models--4e500dda649890ce.md)
 - [Interpreting a recent acceleration in pretraining loss](Interpreting-a-recent-acceleration-in-pretraining-loss--adeed8c7e5a9da3a.md)
 - [METR](METR--45370a5153534152.md)
 - [Measuring AI Abilities to Conceal and Detect Off Task Actions](Measuring-AI-Abilities-to-Conceal-and-Detect-Off-Task-Actions--08c52df01bb49d9f.md)
