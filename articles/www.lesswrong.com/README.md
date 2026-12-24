@@ -7,6 +7,7 @@
 - [212](212--6e95ef7d75b2c6fd.md)
 - [512](512--420452c0b3ea142c.md)
 - [570](570--cbc2b3a0c5c32c37.md)
+- [570](570--e96e0357bf4502f4.md)
 - [A Prodigy of Refutation — LessWrong](A-Prodigy-of-Refutation-LessWrong--0b58181de57f0c28.md)
 - [A lab employee's guide to raising concerns — LessWrong](A-lab-employee-s-guide-to-raising-concerns-LessWrong--20987d0f7237ceff.md)
 - [AGI Ruin: A List of Lethalities — LessWrong](AGI-Ruin-A-List-of-Lethalities-LessWrong--441bcd7633a67a01.md)

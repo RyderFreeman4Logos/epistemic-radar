@@ -46,6 +46,7 @@
 - [Comfy-Org/Comfy-Tatami · Hugging Face](Comfy-Org-Comfy-Tatami-Hugging-Face--35e12e72f8ab4105.md)
 - [DJLougen/Qwen3.5-9B-Math-GraphCalc · Hugging Face](DJLougen-Qwen3-5-9B-Math-GraphCalc-Hugging-Face--fcf8778545d29abc.md)
 - [DeepSeek-V4 - a deepseek-ai Collection](DeepSeek-V4-a-deepseek-ai-Collection--359f7f35758e1762.md)
+- [EvolventAI/PrimePCB · Datasets at Hugging Face](EvolventAI-PrimePCB-Datasets-at-Hugging-Face--533894302f4ac6b5.md)
 - [FIT17/Qwen4-35B-A3B-FTQ-GGUF · Hugging Face](FIT17-Qwen4-35B-A3B-FTQ-GGUF-Hugging-Face--2993263dc3513066.md)
 - [Forecasting weather with 🤗 Transformers](Forecasting-weather-with-Transformers--bd7b4cf80f55abe5.md)
 - [Frosty40/YUE2_chantless_1.3B · Hugging Face](Frosty40-YUE2-chantless-1-3B-Hugging-Face--53b70104eab0ceec.md)

@@ -110,6 +110,7 @@
 - [Wellbeing and AI use: a study of 2,000 Claude users](Wellbeing-and-AI-use-a-study-of-2-000-Claude-users--8010028bca7526e4.md)
 - [When AI builds itself](When-AI-builds-itself--9e5e9682128d06c8.md)
 - [Where things stand with the Department of War](Where-things-stand-with-the-Department-of-War--d3ae286e89daf459.md)
+- [Will Claude discover dark matter? No, but it can help (a lot)](Will-Claude-discover-dark-matter-No-but-it-can-help-a-lot--6502fab165bc9cf8.md)
 - [Writing effective tools for AI agents](Writing-effective-tools-for-AI-agents--b8397818825a87be.md)
 - [​](article--011a07e9560c7b41.md)
 - [​](article--0202d00ff5e3494e.md)

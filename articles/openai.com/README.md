@@ -6,6 +6,7 @@
 - [An update on OpenAI’s approach to safety cases](An-update-on-OpenAI-s-approach-to-safety-cases--bcb138e2775990be.md)
 - [An update on OpenAI’s approach to safety cases](An-update-on-OpenAI-s-approach-to-safety-cases--05a303217c9ef2e5.md)
 - [An updated Model Spec for more capable and beneficial AI](An-updated-Model-Spec-for-more-capable-and-beneficial-AI--9349f418e7bc7ab4.md)
+- [Animating worlds](Animating-worlds--8c6187c1440573c8.md)
 - [Bringing dots to more people in ChatGPT](Bringing-dots-to-more-people-in-ChatGPT--d89450edde032882.md)
 - [Careers](Careers--95ee5d06fcf17ba4.md)
 - [Careers](Careers--05afaa3d12c96263.md)
