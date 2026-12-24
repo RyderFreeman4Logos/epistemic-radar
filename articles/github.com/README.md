@@ -365,6 +365,7 @@
 - [Relative lock - consensus code by tevador · Pull Request #507 · seraphis-migration/monero](Relative-lock-consensus-code-by-tevador-Pull-Request-507-seraphis-migration-monero--4f89bcc188755da7.md)
 - [Relative locks with FCMP++ · Issue #161 · monero-project/research-lab](Relative-locks-with-FCMP-Issue-161-monero-project-research-lab--a346065daeb0f18e.md)
 - [Release Eravon 0.1.4 · kaptonia/eravon](Release-Eravon-0-1-4-kaptonia-eravon--fcc3ca5ec4172869.md)
+- [Release Eravon 0.1.5.1 Preview · kaptonia/eravon](Release-Eravon-0-1-5-1-Preview-kaptonia-eravon--91ae7c696b865803.md)
 - [Release GeoDataFusion 0.7.0 · datafusion-contrib/geodatafusion](Release-GeoDataFusion-0-7-0-datafusion-contrib-geodatafusion--6a942d7cd91a9741.md)
 - [Release NeuralSplice 1.0: Share a request across local inference engines · joshuaswarren/neuralsplice](Release-NeuralSplice-1-0-Share-a-request-across-local-inference-engines-joshuaswarren-neuralsplice--19802ac9f632badf.md)
 - [Release Strata 0.2.35 · Niko1221/Strata](Release-Strata-0-2-35-Niko1221-Strata--ddafcc8cd4e616c0.md)

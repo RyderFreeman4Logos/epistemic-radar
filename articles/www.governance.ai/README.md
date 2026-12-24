@@ -3,5 +3,6 @@
 - [DC Summer Fellowship 2027 | GovAI Blog](DC-Summer-Fellowship-2027-GovAI-Blog--e35bf5fe5ff04727.md)
 - [Daron Acemoglu on Power and Progress: Our 1000-Year Struggle Over Technology &amp; Prosperity | GovAI Blog](Daron-Acemoglu-on-Power-and-Progress-Our-1000-Year-Struggle-Over-Technology-Prosperity-GovAI-Blog--9b27b79614a95f64.md)
 - [Entrepreneur-in-Residence | GovAI Blog](Entrepreneur-in-Residence-GovAI-Blog--1c9fbf03a141e032.md)
+- [Open-Sourcing Highly Capable Foundation Models | GovAI](Open-Sourcing-Highly-Capable-Foundation-Models-GovAI--b3f82e85c867c5d4.md)
 - [UK Summer Fellowship 2027, Applied Track | GovAI Blog](UK-Summer-Fellowship-2027-Applied-Track-GovAI-Blog--cdc6e3a766c83333.md)
 - [UK Summer Fellowship 2027, Research Track | GovAI Blog](UK-Summer-Fellowship-2027-Research-Track-GovAI-Blog--f5f2a56895b9175c.md)

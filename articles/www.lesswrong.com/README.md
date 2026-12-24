@@ -133,6 +133,7 @@
 - [Thou Art Godshatter — LessWrong](Thou-Art-Godshatter-LessWrong--5413605b24dd9f03.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)
 - [Three Worlds Collide (0/8) — LessWrong](Three-Worlds-Collide-0-8-LessWrong--a0de565a5803c260.md)
+- [Towards Alignment Auditing as a Numbers-Go-Up Science — LessWrong](Towards-Alignment-Auditing-as-a-Numbers-Go-Up-Science-LessWrong--25f004d5fb36167d.md)
 - [Transhumanism as Simplified Humanism — LessWrong](Transhumanism-as-Simplified-Humanism-LessWrong--6b4628dc8aeea830.md)
 - [Unless its governance changes, Anthropic is untrustworthy — LessWrong](Unless-its-governance-changes-Anthropic-is-untrustworthy-LessWrong--f2510a4ae263d9d3.md)
 - [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)
