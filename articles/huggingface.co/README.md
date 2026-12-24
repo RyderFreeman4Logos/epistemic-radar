@@ -146,6 +146,7 @@
 - [chimingw/Qwen3.8-27B-Uncensored-OrcaRouter-GGUF · Hugging Face](chimingw-Qwen3-8-27B-Uncensored-OrcaRouter-GGUF-Hugging-Face--737a81ab3c8003c4.md)
 - [ciprianv/kimi-k3.1-pro-dspark-flare-gb10-tp16 · Hugging Face](ciprianv-kimi-k3-1-pro-dspark-flare-gb10-tp16-Hugging-Face--564d42e52c962170.md)
 - [ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS · Hugging Face](ciruai-Qwen4-35B-A3B-Ciru-MASTERCLASS-Hugging-Face--b7e47c7c3b7a49c8.md)
+- [config.json · Qwen/Qwen2.5-1.5B at main](config-json-Qwen-Qwen2-5-1-5B-at-main--658c19beca37738a.md)
 - [dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT1.4 · Hugging Face](dealignai-DeepSeek-V4-1-Flash-1214-UNCENSORED-JANGHT1-4-Hugging-Face--b1864bd0a711b01a.md)
 - [dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-JANGHT3.0 · Hugging Face](dealignai-DeepSeek-V4-1-Flash-1214-UNCENSORED-JANGHT3-0-Hugging-Face--28e6c4a5d684321c.md)
 - [dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF · Hugging Face](dealignai-Qwen4-35B-A3B-UNCENSORED-GGUF-Hugging-Face--7a781142a70d4600.md)

@@ -7,3 +7,4 @@
 - [Indus Script Read as Early Dravidian, with AI Assistance](Indus-Script-Read-as-Early-Dravidian-with-AI-Assistance--52c306e4d44586b3.md)
 - [The Intrinsic Geometry of Electromagnetism is the Poincaré Homology…](The-Intrinsic-Geometry-of-Electromagnetism-is-the-Poincaré-Homology--31bccea53e0d3cc9.md)
 - [The Motion of a Small Charged Black Hole in Electrovacuum: A…](The-Motion-of-a-Small-Charged-Black-Hole-in-Electrovacuum-A--5f36a719b7449f9f.md)
+- [hyperfactor-ipr: zero-ram bijective virtual addressing, iterative…](hyperfactor-ipr-zero-ram-bijective-virtual-addressing-iterative--024483776356329d.md)
