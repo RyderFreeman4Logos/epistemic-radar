@@ -9,4 +9,5 @@
 - [OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity](OpenAI-s-President-Gave-Millions-to-Trump-He-Says-It-s-for-Humanity--8b619ea8ebab8ea8.md)
 - [The AI ‘Slowdown’ Is an Antitrust Mess](The-AI-Slowdown-Is-an-Antitrust-Mess--d1808bd7b659c788.md)
 - [The White House Wants Anthropic to Block All Jailbreaks. That May Not Be Possible](The-White-House-Wants-Anthropic-to-Block-All-Jailbreaks-That-May-Not-Be-Possible--e0ef0992079449a7.md)
+- [Why Anthropic’s New AI Model Sometimes Tries to ‘Snitch’](Why-Anthropic-s-New-AI-Model-Sometimes-Tries-to-Snitch--e90eb9d84c1861f2.md)
 - [Worry About Misuse of AI, Not Superintelligence](Worry-About-Misuse-of-AI-Not-Superintelligence--742d623ff6766c90.md)

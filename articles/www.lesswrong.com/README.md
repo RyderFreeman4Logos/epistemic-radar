@@ -127,6 +127,7 @@
 - [The genie knows, but doesn't care — LessWrong](The-genie-knows-but-doesn-t-care-LessWrong--3f9d452a71cf67ad.md)
 - [The vast human centipede that is AI Twitter — LessWrong](The-vast-human-centipede-that-is-AI-Twitter-LessWrong--0a27d391164617d9.md)
 - [The ‘strong’ feature hypothesis could be wrong — LessWrong](The-strong-feature-hypothesis-could-be-wrong-LessWrong--ac5ce7f37feddbcf.md)
+- [There should be more AI safety orgs — LessWrong](There-should-be-more-AI-safety-orgs-LessWrong--3ae70019b03c9181.md)
 - [Thomas Kwa's Shortform — LessWrong](Thomas-Kwa-s-Shortform-LessWrong--255e940a7bc1f8d3.md)
 - [Thou Art Godshatter — LessWrong](Thou-Art-Godshatter-LessWrong--5413605b24dd9f03.md)
 - [Three Fallacies of Teleology — LessWrong](Three-Fallacies-of-Teleology-LessWrong--b61b419692cc18fd.md)

@@ -227,6 +227,7 @@
 - [Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](Toward-a-Science-of-RL-Dynamics-Introducing-Trait-Selection-Decomposition--c1c0a4b3d5aab86e.md)
 - [Towards Publicly Accountable Frontier LLMs: Building an External Scrutiny Ecosystem under the ASPIRE Framework](Towards-Publicly-Accountable-Frontier-LLMs-Building-an-External-Scrutiny-Ecosystem-under-the-ASPIRE-Framework--fcb0d61fc9727880.md)
 - [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)
+- [Towards a Science of AI Agent Reliability](Towards-a-Science-of-AI-Agent-Reliability--66e60decf1825ccc.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
 - [Training Large Language Models to Reason in a](Training-Large-Language-Models-to-Reason-in-a--68b67bf331c0b5ba.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
