@@ -92,6 +92,7 @@
 - [Returning to ARC — LessWrong](Returning-to-ARC-LessWrong--2ae5c77b51410956.md)
 - [Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels — LessWrong](Sandboxed-Agents-Autonomously-Discover-Ways-To-Communicate-Through-Side-Channels-LessWrong--6032b082341076e4.md)
 - [Setting Up Metaethics — LessWrong](Setting-Up-Metaethics-LessWrong--79382e917b117676.md)
+- [Shrimp, Cows, Hnau: On What We Owe AI — LessWrong](Shrimp-Cows-Hnau-On-What-We-Owe-AI-LessWrong--b897ce30f7221b20.md)
 - [Six Dimensions of Operational Adequacy in AGI Projects — LessWrong](Six-Dimensions-of-Operational-Adequacy-in-AGI-Projects-LessWrong--d8d7a84708504870.md)
 - [Sorting Pebbles Into Correct Heaps — LessWrong](Sorting-Pebbles-Into-Correct-Heaps-LessWrong--e3239ce169f9703f.md)
 - [Squiggle Maximizer (formerly "Paperclip maximizer")](Squiggle-Maximizer-formerly-Paperclip-maximizer--6d662b5eb570c3bd.md)

@@ -67,6 +67,7 @@
 - [Forgetting Transformer: Softmax Attention with a Forget Gate](Forgetting-Transformer-Softmax-Attention-with-a-Forget-Gate--f941522c13283c1c.md)
 - [Fork-and-Flush: Escaping Idea Basins in Autoresearch Agents](Fork-and-Flush-Escaping-Idea-Basins-in-Autoresearch-Agents--885019a7bdb29bec.md)
 - [From Tokens To Agents: A Researcher's Guide To Understanding Large Language Models](From-Tokens-To-Agents-A-Researcher-s-Guide-To-Understanding-Large-Language-Models--a91cce54e636ce79.md)
+- [FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](FuseSpec-Draft-and-Verify-in-Parallel-with-a-Unified-Model-for-Efficient-Self-Speculative-Decoding--3476ce80151f17d4.md)
 - [GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks](GDPval-Evaluating-AI-Model-Performance-on-Real-World-Economically-Valuable-Tasks--fcfad95390ed93f2.md)
 - [GLU Variants Improve Transformer](GLU-Variants-Improve-Transformer--7febb7e905af5e40.md)
 - [GPT-Red: Automated Red Teaming via Self-Play at Scale](GPT-Red-Automated-Red-Teaming-via-Self-Play-at-Scale--7fabd4d3b1558f84.md)

@@ -11,6 +11,7 @@
 - [ACE-Music/ACE-Music-V1-Flash · Hugging Face](ACE-Music-ACE-Music-V1-Flash-Hugging-Face--225b05dda41848ae.md)
 - [AEON-7 (Aeon Forge)](AEON-7-Aeon-Forge--419a8b810ecaad68.md)
 - [AEON-7/AEON4-35B-A3B-LIBERATED-BF16 · Hugging Face](AEON-7-AEON4-35B-A3B-LIBERATED-BF16-Hugging-Face--e6ee219fa1d8f17a.md)
+- [AEON-7/AEON4-35B-A3B-LIBERATED-NVFP4 · Hugging Face](AEON-7-AEON4-35B-A3B-LIBERATED-NVFP4-Hugging-Face--d45a2397f333f10d.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--0b3305851e3c4560.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--1e2895fd8f6aefb3.md)
 - [AEON-7/Aeon3.8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS · Hugging Face](AEON-7-Aeon3-8-Flash-Next-ULTIMATE-UNCENSORED-NVFP4-XS-Hugging-Face--d7b6996865521c89.md)

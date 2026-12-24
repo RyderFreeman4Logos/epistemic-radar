@@ -1,5 +1,6 @@
 # www.theguardian.com
 
+- [AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely](AI-agents-are-pursuing-their-own-goals-By-the-time-we-pull-the-plug-it-may-be-too-late-Garrison-Lovely--7e7b2dbfac59c42a.md)
 - [AI will help make a Nobel prize-winning discovery within a year, says Anthropic co-founder](AI-will-help-make-a-Nobel-prize-winning-discovery-within-a-year-says-Anthropic-co-founder--45a708568d247bbd.md)
 - [Bitcoin dips to lowest level in two years after encryption warnings stoke fear](Bitcoin-dips-to-lowest-level-in-two-years-after-encryption-warnings-stoke-fear--8900c3b1bc01befb.md)
 - [Burnham must change AI strategy to protect British people and jobs, says Kendall](Burnham-must-change-AI-strategy-to-protect-British-people-and-jobs-says-Kendall--8c63b9b187823d68.md)

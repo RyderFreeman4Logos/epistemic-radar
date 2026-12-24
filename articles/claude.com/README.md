@@ -7,6 +7,7 @@
 - [Building agents: When to fold subagents into your main agent loop](Building-agents-When-to-fold-subagents-into-your-main-agent-loop--13225fd2d3574734.md)
 - [Building always-on agents: agentic AI architecture](Building-always-on-agents-agentic-AI-architecture--2fce942bef9f44eb.md)
 - [Changelog](Changelog--fdf3434783f4131d.md)
+- [Claude Code Review | AI code review tool for pull requests](Claude-Code-Review-AI-code-review-tool-for-pull-requests--978a72bbff389c1d.md)
 - [Claude by Anthropic | The AI for problem solvers](Claude-by-Anthropic-The-AI-for-problem-solvers--c8a57a9722dd23d1.md)
 - [Claude for K-12 Teachers](Claude-for-K-12-Teachers--1d484be224e29999.md)
 - [Don't let infrastructure slow down your agent build](Don-t-let-infrastructure-slow-down-your-agent-build--253cb125cc36537c.md)
