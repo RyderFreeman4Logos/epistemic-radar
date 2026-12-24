@@ -211,6 +211,7 @@
 - [Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](Toward-a-Science-of-RL-Dynamics-Introducing-Trait-Selection-Decomposition--c1c0a4b3d5aab86e.md)
 - [Towards Understanding Sycophancy in Language Models](Towards-Understanding-Sycophancy-in-Language-Models--7951bdb54fd936a6.md)
 - [Training Compute-Optimal Large Language Models](Training-Compute-Optimal-Large-Language-Models--46fd66187ec3e6ae.md)
+- [Training Large Language Models to Reason in a](Training-Large-Language-Models-to-Reason-in-a--68b67bf331c0b5ba.md)
 - [Training-Free Looped Transformers](Training-Free-Looped-Transformers--52f35d95d4af5a21.md)
 - [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](Transformers-are-SSMs-Generalized-Models-and-Efficient-Algorithms-Through-Structured-State-Space-Duality--0c47ea4675bf3dd1.md)
 - [Transformers without Normalization](Transformers-without-Normalization--8af305d28db451e2.md)
