@@ -1,5 +1,6 @@
 # www.gov.uk
 
+- [Introducing the AI Safety Institute](Introducing-the-AI-Safety-Institute--587a6715a0cb4099.md)
 - [Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI](Prime-Minister-Andy-Burnham-We-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-AI--228a085935eebacb.md)
 - [UK to host first global summit on Artificial Intelligence](UK-to-host-first-global-summit-on-Artificial-Intelligence--765d5e059f38ac8e.md)
 - [What to do if you think you are the victim of transnational repression](What-to-do-if-you-think-you-are-the-victim-of-transnational-repression--52b58b3614458768.md)

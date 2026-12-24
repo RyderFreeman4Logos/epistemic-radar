@@ -52,6 +52,7 @@
 - [DeepSeek-V4 - a deepseek-ai Collection](DeepSeek-V4-a-deepseek-ai-Collection--359f7f35758e1762.md)
 - [EvolventAI/PrimePCB · Datasets at Hugging Face](EvolventAI-PrimePCB-Datasets-at-Hugging-Face--533894302f4ac6b5.md)
 - [FIT17/Qwen4-35B-A3B-FTQ-GGUF · Hugging Face](FIT17-Qwen4-35B-A3B-FTQ-GGUF-Hugging-Face--2993263dc3513066.md)
+- [FermionResearch/Neutrino-2 · Hugging Face](FermionResearch-Neutrino-2-Hugging-Face--d40e14f8f813f467.md)
 - [Forecasting weather with 🤗 Transformers](Forecasting-weather-with-Transformers--bd7b4cf80f55abe5.md)
 - [Frosty40/YUE2_chantless_1.3B · Hugging Face](Frosty40-YUE2-chantless-1-3B-Hugging-Face--53b70104eab0ceec.md)
 - [GensPI/Vidu-S3 · Hugging Face](GensPI-Vidu-S3-Hugging-Face--125d883b78bc0c03.md)

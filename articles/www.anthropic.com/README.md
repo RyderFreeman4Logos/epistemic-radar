@@ -45,6 +45,7 @@
 - [Engineering](Engineering--d03e3ca2752c763a.md)
 - [Evidence from scaling agents at Anthropic](Evidence-from-scaling-agents-at-Anthropic--0bd92d5ec1998d78.md)
 - [Excerpts from an internal](Excerpts-from-an-internal--bfb3f6fa76d6f909.md)
+- [Expanding our model safety bug bounty program](Expanding-our-model-safety-bug-bounty-program--fc3b154f7a7aea5f.md)
 - [Expanding our safeguards on AI research](Expanding-our-safeguards-on-AI-research--d6aa18c5f02ff355.md)
 - [Formalizing Fermat's Last Theorem](Formalizing-Fermat-s-Last-Theorem--e94fc2f0f03f5691.md)
 - [Harness design for long-running apps](Harness-design-for-long-running-apps--9fa759b72385cdec.md)

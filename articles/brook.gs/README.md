@@ -4,3 +4,4 @@
 - [Preparing for the (non-existent?) future of work](Preparing-for-the-non-existent-future-of-work--a4160c00efc47c36.md)
 - [The IMF’s updated view on capital controls: Welcome fixes but major rethinking is still needed](The-IMF-s-updated-view-on-capital-controls-Welcome-fixes-but-major-rethinking-is-still-needed--62b107cbe31573ef.md)
 - [The IMF’s updated view on capital controls: Welcome fixes but major rethinking is still needed](The-IMF-s-updated-view-on-capital-controls-Welcome-fixes-but-major-rethinking-is-still-needed--a0dc0fec338ffa9f.md)
+- [The Turing Trap: A conversation with Erik Brynjolfsson on the promise and peril of human-like AI](The-Turing-Trap-A-conversation-with-Erik-Brynjolfsson-on-the-promise-and-peril-of-human-like-AI--1aa3913b73447122.md)
