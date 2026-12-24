@@ -248,6 +248,7 @@
 - [tencent/Qwen3.8-27B-DSpine-b16 · Hugging Face](tencent-Qwen3-8-27B-DSpine-b16-Hugging-Face--a64346d6b971f202.md)
 - [thinkingmachines/Inkling-2-Mini · Hugging Face](thinkingmachines-Inkling-2-Mini-Hugging-Face--1e52228e1c5c3f80.md)
 - [unifiedenergy11/CORTEX · Hugging Face](unifiedenergy11-CORTEX-Hugging-Face--afa2fe59d82777b8.md)
+- [unifiedenergy11/SymbioteAI · Hugging Face](unifiedenergy11-SymbioteAI-Hugging-Face--eb86b6ba2d04fea8.md)
 - [unsloth/DeepSeek-V4.1-Flash-1017-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1017-GGUF-Hugging-Face--bb3fcc714ed0a99c.md)
 - [unsloth/DeepSeek-V4.1-Flash-1214-GGUF · Hugging Face](unsloth-DeepSeek-V4-1-Flash-1214-GGUF-Hugging-Face--9514504dc2ba3d99.md)
 - [unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face](unsloth-Muse-Glimmer-1-5-30B-GGUF-Hugging-Face--e53ded78efc3e449.md)
