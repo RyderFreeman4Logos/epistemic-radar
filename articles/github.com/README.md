@@ -115,6 +115,7 @@
 - [GitHub - WeiminWu2000/Genome_JEPA: Genome-JEPA: Can JEPA improve DNA sequence design?](GitHub-WeiminWu2000-Genome-JEPA-Genome-JEPA-Can-JEPA-improve-DNA-sequence-design--ef5fcee09525782b.md)
 - [GitHub - WeiminWu2000/ProtMotion-JEPA](GitHub-WeiminWu2000-ProtMotion-JEPA--da309aa405c96404.md)
 - [GitHub - WeiminWu2000/RNA-JEPA: RNA-JEPA](GitHub-WeiminWu2000-RNA-JEPA-RNA-JEPA--bee740cd99a1b7b4.md)
+- [GitHub - WeiminWu2000/Tissue-JEPA](GitHub-WeiminWu2000-Tissue-JEPA--9415901e863f5477.md)
 - [GitHub - Weschera/Qwen4-35B-A3B-EXL3-2.56bpw-Mac: Run Qwen4-35B-A3B EXL3 2.56bpw (compact 23.1 GiB, K=4 mmap Engram, 13.2 GB GPU RAM) natively on Appl](GitHub-Weschera-Qwen4-35B-A3B-EXL3-2-56bpw-Mac-Run-Qwen4-35B-A3B-EXL3-2-56bpw-compact-23-1-GiB-K-4-mmap-Engram-13-2-GB-G--6d1b0c6fe7a1984b.md)
 - [GitHub - WestWaters/hermes-live-translator: Hermes Live Translator , real-time live translation and facetime calls with voice audio and vision/video m](GitHub-WestWaters-hermes-live-translator-Hermes-Live-Translator-real-time-live-translation-and-facetime-calls-with-voice--f44f8fc4e684cd88.md)
 - [GitHub - WuJunde/CoEvo-RSI](GitHub-WuJunde-CoEvo-RSI--c3a72bbcc3e87a5b.md)

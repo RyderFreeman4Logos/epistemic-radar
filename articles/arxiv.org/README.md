@@ -187,6 +187,7 @@
 - [Scheming AIs: Will AIs fake alignment during training in order to get power?](Scheming-AIs-Will-AIs-fake-alignment-during-training-in-order-to-get-power--ad8b09f4eba993b3.md)
 - [Self-Improvement Memory Enables Continual Recursive Self-Improvement](Self-Improvement-Memory-Enables-Continual-Recursive-Self-Improvement--ffc839036ed0fd1f.md)
 - [Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training](Self-Jailbreaking-Language-Models-Can-Reason-Themselves-Out-of-Safety-Alignment-After-Benign-Reasoning-Training--06dece32c3955934.md)
+- [Sensory Optimization: Neural Networks as a Model for Understanding and Creating Art](Sensory-Optimization-Neural-Networks-as-a-Model-for-Understanding-and-Creating-Art--eb4d777e25c53c39.md)
 - [Shaping &amp; Monitoring Models through their Internal Representations](Shaping-Monitoring-Models-through-their-Internal-Representations--874e84203769ef34.md)
 - [Simplified State Space Layers for Sequence Modeling](Simplified-State-Space-Layers-for-Sequence-Modeling--5eb8f64c9014d225.md)
 - [Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models](Skill-it-A-Data-Driven-Skills-Framework-for-Understanding-and-Training-Language-Models--c70c838497826344.md)

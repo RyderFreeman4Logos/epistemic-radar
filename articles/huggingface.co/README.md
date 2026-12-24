@@ -154,6 +154,7 @@
 - [docs/QA-about-License.md · MiniMaxAI/MiniMax-H3 at main](docs-QA-about-License-md-MiniMaxAI-MiniMax-H3-at-main--b8481637147190e2.md)
 - [docs/face-motion.md · Alissonerdx/Minimax-H3-ComfyUI at main](docs-face-motion-md-Alissonerdx-Minimax-H3-ComfyUI-at-main--b0d48fccb1919e7e.md)
 - [facebook/ActionMeshV2 · Hugging Face](facebook-ActionMeshV2-Hugging-Face--41379d09a029590c.md)
+- [facebook/wav2vec2-lv-60-espeak-cv-ft · Hugging Face](facebook-wav2vec2-lv-60-espeak-cv-ft-Hugging-Face--eceb50617ff8dc34.md)
 - [google/magenta-realtime-3 · Hugging Face](google-magenta-realtime-3-Hugging-Face--4a6a1d649104971a.md)
 - [google/mseb_svq · Datasets at Hugging Face](google-mseb-svq-Datasets-at-Hugging-Face--3b6ba930cadf0950.md)
 - [hexgrad/Kokoro-82M · Hugging Face](hexgrad-Kokoro-82M-Hugging-Face--464e108a8a04d874.md)
