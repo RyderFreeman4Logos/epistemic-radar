@@ -83003,6 +83003,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2050197765167501312/vid/avc1/1920x1080/KNb3YZQMKzd6glD8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2050197765167501312/img/unP-660PHnOYiT5-.jpg>)
 
+## [@TawilTeddy · 2026-05-01T13:06:28+00:00](<https://x.com/i/status/2050200181811847556>)
+
+<!-- radar-post {"author":{"handle":"TawilTeddy","id":"1290337494022729729","name":"Teddy Tawil"},"kind":"repost","media":[{"height":850,"id":"2050199492352237568","type":"photo","url":"https://pbs.twimg.com/media/HHPFk2xXYAAiWFx.jpg","width":1670}],"post_id":"2050200181811847556","post_url":"https://x.com/i/status/2050200181811847556","posted_at":"2026-05-01T13:06:28+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Experts have three views on the future of work, each credible but sharply opposed.
+>
+> Who’s right? In a new paper for @CarnegieEndow &amp; @CEIPTechProgram, I lay out the best arguments made by the alarmed, patient, and excited groups.
+>
+> 🧵On the most important points and what policymakers can do today
+
+**Reposted by** @sayashk · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HHPFk2xXYAAiWFx?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HHPFk2xXYAAiWFx.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HHPFk2xXYAAiWFx?format=jpg&amp;name=orig>)
+
 ## [@kellerjordan0 · 2026-05-01T16:56:56+00:00](<https://x.com/i/status/2050258177162412218>)
 
 <!-- radar-post {"author":{"handle":"kellerjordan0","id":"712781250327490560","name":"Keller Jordan"},"kind":"repost","links":["https://t.co/8hitPuZmU7"],"media":[{"height":703,"id":"2050098108449861632","type":"photo","url":"https://pbs.twimg.com/media/HHNpXiTasAAF6Uo.jpg","width":972}],"post_id":"2050258177162412218","post_url":"https://x.com/i/status/2050258177162412218","posted_at":"2026-05-01T16:56:56+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -85207,6 +85226,40 @@
 
 [Original image](<https://pbs.twimg.com/media/HIJa9JwbEAAkbrm?format=png&amp;name=orig>)
 
+## [@pkirgis · 2026-05-13T01:08:24+00:00](<https://x.com/i/status/2054368127677509985>)
+
+<!-- radar-post {"author":{"handle":"pkirgis","id":"1036066345547444225","name":"Peter Kirgis"},"kind":"repost","links":["https://arxiv.org/pdf/2605.08545","https://t.co/7GHgPenoeH"],"media":[{"height":1096,"id":"2054363893057961984","type":"photo","url":"https://pbs.twimg.com/media/HIKRE4UbwAAP8E7.png","width":1156}],"post_id":"2054368127677509985","post_url":"https://x.com/i/status/2054368127677509985","posted_at":"2026-05-13T01:08:24+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> New paper: Log analysis is necessary for credible evaluation of AI agents. Benchmarks tell us what the agent achieved; only logs reveal how and why. As agents grow more capable and benchmarks more open-ended, that distinction will only matter more. 🧵
+>
+> Paper: https://t.co/7GHgPenoeH
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://arxiv.org/pdf/2605.08545> · <https://t.co/7GHgPenoeH>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HIKRE4UbwAAP8E7?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HIKRE4UbwAAP8E7.png>)
+
+[Original image](<https://pbs.twimg.com/media/HIKRE4UbwAAP8E7?format=png&amp;name=orig>)
+
+## [@pkirgis · 2026-05-13T01:08:30+00:00](<https://x.com/i/status/2054368152985981100>)
+
+<!-- radar-post {"author":{"handle":"pkirgis","id":"1036066345547444225","name":"Peter Kirgis"},"kind":"repost","links":["https://arxiv.org/pdf/2605.08545","https://docent.transluce.org/dashboard/2a92f47a-efa2-4280-a045-c6c5db5d7f57/rubric","https://docent.transluce.org/dashboard/57cf585c-45b2-4537-8ad7-629a5f9ea07b/rubric","https://t.co/H4OWtg18eq","https://t.co/HS6wf7trW8","https://t.co/MvWtT7xXJK"],"post_id":"2054368152985981100","post_url":"https://x.com/i/status/2054368152985981100","posted_at":"2026-05-13T01:08:30+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2054368151618695272","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Paper: https://t.co/MvWtT7xXJK
+> τ-Bench Airline internal validity logs &amp;amp; results: https://t.co/HS6wf7trW8
+> τ-Bench Airline persuasion-resistance logs &amp;amp; results: https://t.co/H4OWtg18eq
+
+**Reply to** · <https://x.com/i/status/2054368151618695272> · link only
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://arxiv.org/pdf/2605.08545> · <https://docent.transluce.org/dashboard/2a92f47a-efa2-4280-a045-c6c5db5d7f57/rubric> · <https://docent.transluce.org/dashboard/57cf585c-45b2-4537-8ad7-629a5f9ea07b/rubric> · <https://t.co/H4OWtg18eq> · <https://t.co/HS6wf7trW8> · <https://t.co/MvWtT7xXJK>
+
 ## [@V_brigade_Eric · 2026-05-13T01:14:46+00:00](<https://x.com/i/status/2054369728827965707>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/huAeyJ7SWU"],"media":[{"duration":15.3,"format":"video/mp4","height":1828,"id":"2054369662625021952","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2054369662625021952/img/ozK5XdOcpioao-5e.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2054369662625021952/vid/avc1/888x1828/_OwyZ5e6qP0eI9UZ.mp4","width":888}],"post_id":"2054369728827965707","post_url":"https://x.com/i/status/2054369728827965707","posted_at":"2026-05-13T01:14:46+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -85277,7 +85330,7 @@
 
 ## [@sarahookr · 2026-05-13T13:16:07+00:00](<https://x.com/i/status/2054551263275254084>)
 
-<!-- radar-post {"author":{"handle":"sarahookr","id":"731538535795163136","name":"Sara Hooker"},"kind":"repost","post_id":"2054551263275254084","post_url":"https://x.com/i/status/2054551263275254084","posted_at":"2026-05-13T13:16:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adaption_ai","id":"1973575436706914304","name":"adaption"},"kind":"original","links":["https://t.co/CxCpzz4mFP"],"media":[{"duration":48.933,"format":"video/mp4","height":1080,"id":"2054515883821633538","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2054515883821633538/img/mlPCNmtlxX5aJHIp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2054515883821633538/vid/avc1/1920x1080/1GC1JycHa_Laubh9.mp4","width":1920}],"post_id":"2054532113316434061","post_url":"https://x.com/i/status/2054532113316434061","posted_at":"2026-05-13T12:00:01+00:00"},"quotes":"https://x.com/i/status/2054532113316434061","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+<!-- radar-post {"author":{"handle":"sarahookr","id":"731538535795163136","name":"Sara Hooker"},"kind":"repost","post_id":"2054551263275254084","post_url":"https://x.com/i/status/2054551263275254084","posted_at":"2026-05-13T13:16:07+00:00","quote_context":"inline","quote_post":{"author":{"handle":"adaption_ai","id":"1973575436706914304","name":"adaption"},"kind":"original","links":["https://t.co/CxCpzz4mFP"],"media":[{"duration":48.933,"format":"video/mp4","height":1080,"id":"2054515883821633538","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2054515883821633538/img/mlPCNmtlxX5aJHIp.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2054515883821633538/vid/avc1/1920x1080/1GC1JycHa_Laubh9.mp4","width":1920}],"post_id":"2054532113316434061","post_url":"https://x.com/i/status/2054532113316434061","posted_at":"2026-05-13T12:00:01+00:00"},"quotes":"https://x.com/i/status/2054532113316434061","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
 
 <!-- radar-text text -->
 > Most model trainings have failed outside of frontier labs.
@@ -85288,7 +85341,7 @@
 
 **Quote** · <https://x.com/i/status/2054532113316434061>
 
-**Reposted by** @percyliang · repost time unknown
+**Reposted by** @sayashk, @percyliang · repost time unknown
 
 ### [@adaption_ai · 2026-05-13T12:00:01+00:00](<https://x.com/i/status/2054532113316434061>) · Quoted by [@sarahookr](<https://x.com/i/status/2054551263275254084>)
 
@@ -85792,6 +85845,15 @@
 [![Photo 1](<https://pbs.twimg.com/media/HIW-y2_a0AA3R-F?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HIW-y2_a0AA3R-F.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HIW-y2_a0AA3R-F?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-05-15T12:59:08+00:00](<https://x.com/i/status/2055271764662296580>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2055271764662296580","post_url":"https://x.com/i/status/2055271764662296580","posted_at":"2026-05-15T12:59:08+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> A big irony: The harder AI companies try to make their products feel like magic genies, the steeper the learning curve gets. "Prompt engineering" may no longer be a thing, but the verification challenge isn't going away — and it requires a *lot* of practice and learning to do well. Hiding the internals (reasoning traces, tool uses, intermediate outputs, memory, ...) makes it harder for users to build an accurate mental model of what is/isn't suitable to delegate, how AI handles complex tasks, what parts are most important to cross-check, etc. Even though hallucinations in a narrow sense are less frequent these days, reliability has become *more* of an issue because agentic AI has rapidly expanded the complexity and stakes of what people are using it for. The majority of workers are acutely aware of AI unreliability as well as other risks like skill erosion. So for the foreseeable future, a black-box user interface will remain a bad idea.
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@vince_chow1 · 2026-05-15T14:39:44+00:00](<https://x.com/i/status/2055297082727203187>)
 
@@ -87197,6 +87259,36 @@
 
 **Reposted by** @ZilanQian · repost time unknown
 
+## [@random_walker · 2026-05-20T16:00:39+00:00](<https://x.com/i/status/2057129384809566499>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","media":[{"height":1416,"id":"2057129153510473728","type":"photo","url":"https://pbs.twimg.com/media/HIxkEOQXgAA1Usw.jpg","width":1542}],"post_id":"2057129384809566499","post_url":"https://x.com/i/status/2057129384809566499","posted_at":"2026-05-20T16:00:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidmanheim","id":"19606850","name":"David Manheim"},"kind":"original","links":["https://t.co/R0G1lHThlk"],"media":[{"height":603,"id":"2057081940918845440","type":"photo","url":"https://pbs.twimg.com/media/HIw5IFpWwAAI8uO.png","width":500}],"post_id":"2057082103230005542","post_url":"https://x.com/i/status/2057082103230005542","posted_at":"2026-05-20T12:52:46+00:00"},"quotes":"https://x.com/i/status/2057082103230005542","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Not only is this largely consistent with our views, it is a big part of the reason why we wrote AI as Normal Technology in the first place! Past technological revolutions led to a lot of misery in the short term, and maybe we can do better this time if we more proactively address these "normal" harms.
+
+**Quote** · <https://x.com/i/status/2057082103230005542>
+
+**Reposted by** @sayashk · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HIxkEOQXgAA1Usw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HIxkEOQXgAA1Usw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HIxkEOQXgAA1Usw?format=jpg&amp;name=orig>)
+
+### [@davidmanheim · 2026-05-20T12:52:46+00:00](<https://x.com/i/status/2057082103230005542>) · Quoted by [@random_walker](<https://x.com/i/status/2057129384809566499>)
+
+<!-- radar-text quote_post.text -->
+> New post: Huge technological revolutions aren't usually positive for those living through them - and this bodes poorly for AI even if it is a normal technology. https://t.co/R0G1lHThlk
+
+**Links** · <https://t.co/R0G1lHThlk>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HIw5IFpWwAAI8uO?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HIw5IFpWwAAI8uO.png>)
+
+[Original image](<https://pbs.twimg.com/media/HIw5IFpWwAAI8uO?format=png&amp;name=orig>)
+
 ## [@ExaAILabs · 2026-05-20T16:11:22+00:00](<https://x.com/i/status/2057132080317042697>)
 
 <!-- radar-post {"author":{"handle":"ExaAILabs","id":"1423733191005724672","name":"Exa"},"kind":"repost","links":["https://t.co/wB3IYAskc3"],"media":[{"duration":89.506,"format":"video/mp4","height":2160,"id":"2057130536779571200","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2057130536779571200/img/Y8-GXdlKeJCIptSH.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2057130536779571200/vid/avc1/3840x2160/bsYnwzcDxI_oo33h.mp4","width":3840}],"post_id":"2057132080317042697","post_url":"https://x.com/i/status/2057132080317042697","posted_at":"2026-05-20T16:11:22+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -87547,6 +87639,133 @@
 
 **Reposted by** @KatjaGrace · repost time unknown
 
+## [@cp_dunlop · 2026-05-21T15:05:15+00:00](<https://x.com/i/status/2057477831781708241>)
+
+<!-- radar-post {"author":{"handle":"cp_dunlop","id":"1090184953206321152","name":"Connor Dunlop"},"kind":"repost","post_id":"2057477831781708241","post_url":"https://x.com/i/status/2057477831781708241","posted_at":"2026-05-21T15:05:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","media":[{"height":689,"id":"2057460829037969408","type":"photo","url":"https://pbs.twimg.com/media/HI2RuR4WwAAWAw-.jpg","width":1200}],"post_id":"2057460910655000611","post_url":"https://x.com/i/status/2057460910655000611","posted_at":"2026-05-21T13:58:01+00:00"},"quotes":"https://x.com/i/status/2057460910655000611","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> great piece. thought provoking as always from @sayashk&#32;
+>
+> being specific on where to draw lines on extraordinary interventions ahead of time would be very useful.&#32;
+>
+> and I strongly agree that preparedness on bio risk is urgent and important, regardless of AI trajectories (we are already vulnerable on this front)&#32;
+>
+> some nice insights:&#32;
+>
+> 'the urgent priority should be investing in resilience so that we are better prepared when those capabilities inevitably become widely available, as we discuss below. On the other hand, if governments try to maintain nonproliferation as a way to deter the availability of advanced AI capabilities for misuse, their interventions will necessarily get more demanding.   To truly enforce nonproliferation, governments would need to restrict access to open-weight models and even API access to capable models. This would require licensing regimes that give governments ongoing authority over which models can be released and restrictions on open-weight models. We might quickly enter a state where governments exercise control over what AI research and products can be shared publicly. In fact, we have already seen concerning examples of such control, such as Anthropic's designation as a supply chain risk, and recent rumors about licensing requirements for AI companies.   To avoid this slippery slope, those proposing extraordinary interventions should be clear about where they would draw the line. Would they support restrictions on open-weight models? What about requiring approvals for each new model release, or restrictions on the movement of researchers who build frontier AI across countries? If proponents cannot specify the limits of what they are calling for, it is reasonable to expect that the demands for increases in the government's ability to take unilateral action will keep escalating as capabilities advance.'
+>
+> &#91;...]
+>
+> 'The same analysis applies to biosecurity. AI may lower some information barriers, but bioattacks depend on many downstream steps: procuring materials, accessing specialized equipment, and applying tacit know-how. We can intervene on those downstream steps *now* to increase societal resilience to bioattacks without imposing strong controls on AI development, such as by implementing better screening of synthetic biology orders, using AI to evaluate the riskiness of new compounds, tracking access to dangerous materials, and offensive red-teaming (such as asking trusted experts to attempt to use AI for manufacturing dangerous compounds) to find gaps in these efforts. These help regardless of whether biorisks are from AI.'
+
+**Quote** · <https://x.com/i/status/2057460910655000611>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-05-21T13:58:01+00:00](<https://x.com/i/status/2057460910655000611>) · Quoted by [@cp_dunlop](<https://x.com/i/status/2057477831781708241>)
+
+<!-- radar-text quote_post.text -->
+> New essay: Do AI Risks Require Extraordinary Government Intervention?
+>
+> In a recent essay, @DKThomp engages with AI as Normal Technology. He agrees with our thesis about AI's slow labor market impacts, relying on the fact that GDP growth has so far been average, unemployment is below 5%, and even jobs that seemed vulnerable to automation show rising employment and wages. He concludes that so far, the macroeconomic picture is consistent with what we would expect from a "normal" general-purpose technology.
+>
+> But when it comes to AI risks, he is far more bearish. He points to examples of cyber- and bio-risks and expresses pessimism about AI quickly becoming dangerous across many new domains. He argues that AI's emergent capabilities make it fundamentally different from previous technologies, and that this difference justifies “extraordinary” government responses including restrictions on what companies can release.
+>
+> In a new essay, @random_walker and I lay out the downsides of extraordinary government intervention in response to new technology. We discuss proposals for improving resilience that do not require such intervention. We also discuss why governments have so far been reluctant to invest in resilience. In short, resilience requires us to get better at the *normal* process of policymaking. But sclerosis in the federal government and the ease of justifying interventions on AI companies rather than society at large make extraordinary intervention seem appealing, despite its limitations.
+>
+> What happens next? Policymakers can either get their act together and invest heavily in improving resilience, or be forced to take extraordinary actions (such as on AI nonproliferation) that are more onerous and less effective.
+>
+> A Recap of AINT’s Arguments and Thompson’s Areas of Agreement and Disagreement
+>
+> Many people, including Thompson, have found AI as Normal Technology to be a useful framework for thinking about AI's economic impacts while being unconvinced by our views on safety. In the AINT essay, we make different arguments about slow labor market impacts and resilience to misuse risks.&#32;
+>
+> The labor market argument rests on the speed of diffusion: there are many speed limits between a new AI capability and its economic impact, including the need to build products, change organizational workflows, and navigate regulation. This has proven helpful both to understand why claims of rapid and widespread job displacement (such as Amodei's claims about an imminent white-collar bloodbath) are unlikely to materialize, as well as to identify bottlenecks to diffusion that could hinder the beneficial adoption of AI.
+>
+> But our argument about AI's misuse risks depends on the offense-defense balance: whether attackers or defenders benefit more from a given capability, and our ability to build resilience in response to misuse risks. Notably, an attacker does not need to go through the slow process of organizational adoption to cause harm. We argue for building societal resilience to intervene on misuse risks and identify many interventions that we should take to reduce AI risks.&#32;
+>
+> Here, Thompson disagrees with us. One reason he disagrees is that all general-purpose technologies bring about new risks, which are hard to reason about from previous patterns. But even in the history of general-purpose technologies, Thompson argues that AI seems particularly "abnormal" because of risks that are emergent and unknown even to AI developers. And this justifies plans by the government to treat AI as an abnormal technology, since it "compels the government to create extraordinary regulations that prevent private companies from selling their products and services on the grounds that they’re too dangerous."
+>
+> Thompson doesn't define precisely what he means by extraordinary government action, and the specific interventions he envisions remain somewhat vague. Since we'll be arguing against such interventions, we want to be clear about what we mean by the term. We think of extraordinary interventions as a spectrum defined by three factors that apply to any powerful technology, not just AI.
+>
+> First, extraordinary interventions tend to be precautionary. They restrict activity based on anticipated harms rather than realized or demonstrated ones. This doesn't mean that precaution is never warranted, but it does mean the justification needs to be stronger, since we are restricting activity without clear evidence that the harms will materialize (or that they'll materialize exactly as we predict). Even then, an intervention is more extraordinary when viable alternatives exist that can address the risks while being less restrictive, such as investing in resilience.&#32;
+>
+> Second, extraordinary interventions impose restrictions on the liberty of actors who are not directly responsible for the harms in question. When governments restrict what AI companies can release, the burden falls not on the malicious actors who cause harm, but on companies that build tools that could, in principle, be misused. This is especially pertinent for dual-use technologies. Because these tools have widespread beneficial applications, restrictions on companies can cut off beneficial access for the broader public in order to prevent misuse by a small number of bad actors.
+>
+> Third, extraordinary interventions bypass normal processes of governance, and instead rely on unilateral authority such as emergency declarations or executive orders, even though the governance processes being bypassed exist to ensure that restrictions on liberty are subject to democratic accountability.
+>
+> An intervention need not satisfy all three of these criteria to count as extraordinary. But the more of these factors that are present, the higher the bar should be for justifying it.
+>
+> Extraordinary Government Action is Extraordinarily Costly
+>
+> We agree that AI poses misuse risks. But our experience from regulating "abnormal" technologies shows how burdensome extraordinary government interventions can be. The enforcement of nuclear nonproliferation has required the IAEA, the Non-Proliferation Treaty, decades of diplomacy, ongoing investments, and even military confrontation. The tolls of these interventions were enormous, but the approach was at least somewhat enforceable because nuclear weapons depend on enriched uranium, a physical bottleneck that is genuinely hard to get around.
+>
+> AI is different from nuclear weapons. For one, there is no equivalent "physical" bottleneck. The core techniques for building AI systems are well known. Adversaries (especially nation-states) can match frontier capabilities within months. Any nonproliferation regime for AI would face constant erosion.&#32;
+> In the face of this challenge, how could governments maintain nonproliferation? Some proposed interventions, such as the rumored executive order on voluntary commitments by AI companies for predeployment evaluations, are relatively low on the scale of extraordinary interventions. Done well, they could allow us to tilt the offense-defense balance by giving defenders more time to prepare for new capabilities.&#32;
+>
+> The U.S. has also enacted export controls on chips. We think this is a modest intervention: countries routinely restrict exports of sensitive goods to maintain their lead in innovation, and reasonable people can disagree about where to draw the line. But when it comes to preventing dangerous capabilities from being widely accessible, export controls are far less effective. Open-weight models and widespread API access from frontier labs mean that the gap between frontier and publicly available capabilities is at most a few months, not years.&#32;
+>
+> If the most that nonproliferation can buy us is a few months, the urgent priority should be investing in resilience so that we are better prepared when those capabilities inevitably become widely available, as we discuss below. On the other hand, if governments try to maintain nonproliferation as a way to deter the availability of advanced AI capabilities for misuse, their interventions will necessarily get more demanding.&#32;
+>
+> To truly enforce nonproliferation, governments would need to restrict access to open-weight models and even API access to capable models. This would require licensing regimes that give governments ongoing authority over which models can be released and restrictions on open-weight models. We might quickly enter a state where governments exercise control over what AI research and products can be shared publicly. In fact, we have already seen concerning examples of such control, such as Anthropic's designation as a supply chain risk, and recent rumors about licensing requirements for AI companies.&#32;
+>
+> To avoid this slippery slope, those proposing extraordinary interventions should be clear about where they would draw the line. Would they support restrictions on open-weight models? What about requiring approvals for each new model release, or restrictions on the movement of researchers who build frontier AI across countries? If proponents cannot specify the limits of what they are calling for, it is reasonable to expect that the demands for increases in the government's ability to take unilateral action will keep escalating as capabilities advance.
+>
+> For nuclear weapons, once the nonproliferation regime was built, it did not need to be rebuilt every few years. But AI is not the last digital technology with powerful dual-use properties. New technologies would raise similar questions and potentially demand similar or escalating responses. So the "abnormal technology" framework for regulating AI would start to look less like a targeted response to a specific risk and more like a permanent expansion of government powers over what citizens and companies can build, publish, and research.&#32;
+>
+> We have seen this debate play out before. Each new technology raises questions of what restrictions to liberty are appropriate to mitigate harms. This history tells us we shouldn't automatically default to imposing extraordinary government interventions.&#32;
+>
+> The internet allowed people to access information about how to build bombs, and in 1995, after the Oklahoma City bombing, the late Senator Feinstein introduced a bill that, in its first draft, would have criminalized the distribution of any information on the internet describing bomb-making materials or processes. (When the bill was eventually passed, it had a narrower scope, requiring offenders to have knowingly aided a crime through their instructions.)
+>
+> The federal government also tried to restrict access to encryption software, arguing it would help criminals communicate beyond the reach of law enforcement. It imposed export controls and proposed requiring backdoors in encryption so that the government could always access private communications. It even started a criminal investigation against a programmer under the Arms Export Control Act for releasing encryption software.&#32;
+>
+> These restrictions were eventually rolled back through a combination of court rulings and executive action. Encryption became the foundation of digital security, enabling e-commerce, online banking, and many other applications.
+>
+> Yet, at other points in history, we have accepted increases in government powers in response to new technologies. The widespread acts of terrorism after the invention of dynamite catalyzed the expanding government surveillance apparatus by the FBI.&#32;
+>
+> The question is whether this level of intervention is necessary to address AI risks. One response that does not require extraordinary government intervention is improving resilience.
+>
+> Resilience is an Under-Emphasized Defense Against AI Risks
+>
+> Resilience is the capacity of a system to withstand and adapt to harm. It was one of the main defenses we proposed in the AINT essay. Unlike extraordinary government actions like restrictions on what companies can release, resilience does not impose costs on AI companies. Instead, it focuses on improving our capacity to respond to and recover from AI risks, regardless of when or where they occur. For past technological harms, improving the resilience of systems has been key to reducing harm.
+>
+> Consider cybersecurity. The internet created entirely new classes of attacks, such as worms that spread through networks, causing billions of dollars in damages. The way we defended against these risks was not by restricting access to computers or the internet, but rather through bug bounties to incentivize people to report vulnerabilities to developers, improving browsers and operating systems, automated testing, and better patching practices. All of these improved the resilience of our cyber infrastructure regardless of where the risks arose.
+>
+> Automated vulnerability detection tools are another example of technology enabling new kinds of attacks. Tools such as fuzzers and symbolic execution engines have been "superhuman" at vulnerability detection for years; they can detect vulnerabilities at a scale humans cannot match. Yet, they have been freely available on open-source repositories. Since defenders had access to the same tools, they became core defensive tools, largely funded by the cyberdefense ecosystem. In fact, defenders had structural advantages in using these tools effectively, such as deeper access to the systems being tested. This in turn led to better protections for cybersystems.&#32;
+>
+> This shows how we have managed the transition from unaided vulnerability detection to vastly superhuman detection without requiring extraordinary government intervention. We agree that LLMs bring real improvements to vulnerability detection, but they build on top of decades of tooling that is already far beyond what any human can do unaided. If we have already absorbed the transition to such tools, it is worth asking whether the additional capabilities of language models call for extraordinary interventions.
+>
+> To be clear, these transitions were not smooth or painless. For a brief period, the attacker-defender balance was completely upset. The idea of viral spread of malware and the resulting asymmetry was unprecedented. 15-year-olds could create devastating cyberattacks that brought down top e-commerce websites and search engines. It is plausible that government intervention to improve cybersecurity could have reduced the harm caused to individuals and businesses during this period.
+>
+> AI's use for cyberattacks might once again upset the offense-defense balance, and we don't think the AI transition will be smooth by default. Many systems that are currently under-defended, including schools, hospitals, power grids, and small government agencies, will be at real risk. Efforts like Project Glasswing and OpenAI's cybersecurity grant program are important but insufficient on their own. While restricting access to advanced AI systems might be helpful in the short run, it is not a silver bullet in a world where open-weight models are only months behind the most capable closed models.
+>
+> Addressing AI's cyberrisks requires investment in resilience. That means AI-assisted red-teaming not just for tech companies, but for schools, hospitals, power grids, small businesses, and government systems that currently lack the capacity for defense. We should also incentivize professional security experts to find and report vulnerabilities (with or without AI use), such as through bug bounties that cover more than just tech company products. These efforts are not automatic; they require investment and planning.&#32;
+>
+> The good news is this work is starting across many different industries. While this requires significant investment, it is still far less burdensome than enforcing a strict nonproliferation regime. The bad news is governments have a lot left to do to truly make the transition painless.
+>
+> The same analysis applies to biosecurity. AI may lower some information barriers, but bioattacks depend on many downstream steps: procuring materials, accessing specialized equipment, and applying tacit know-how. We can intervene on those downstream steps *now* to increase societal resilience to bioattacks without imposing strong controls on AI development, such as by implementing better screening of synthetic biology orders, using AI to evaluate the riskiness of new compounds, tracking access to dangerous materials, and offensive red-teaming (such as asking trusted experts to attempt to use AI for manufacturing dangerous compounds) to find gaps in these efforts. These help regardless of whether biorisks are from AI.
+>
+> If Resilience is So Helpful, Why Haven't We Prioritized it Already?
+>
+> Importantly, resilience does not require extraordinary government intervention. It only requires us to get our act together on the "normal" process of policymaking and execution.&#32;
+>
+> The problem is we are not great at normal policymaking. We suspect one reason why the resilience approach seems unappealing is that it requires polycentric governance in which many decision makers work harmoniously together. This is a tough sell given that state capacity in the United States has been hobbled by decades of accumulating veto points and creeping proceduralism.  As a result, unilateral actions by the executive branch are often seen as the way out for developing and enforcing AI policy.
+>
+> Investing in resilience requires action and investment by a much wider set of actors than nonproliferation does. For resilience to be effective, the government needs to legislate and allocate funding, collaborate across agencies, build early warning systems, and serve as a resource hub for downstream actors and rapidly disseminate information to help them shore up their defenses. The U.S. federal government isn't exactly well known for being competent at this set of tasks.
+>
+> So it shouldn't be a surprise that when we look at the government's track record, policy responses for resilience have been underwhelming. In fact, even when there are areas of agreement between proponents of the normal and "abnormal" views on AI, such as requirements for transparency, auditing, and safe harbors for safety research, we are yet to see concrete federal action. (There are some efforts, like the recent letter from representatives urging the federal government to improve coordination on cyberrisks. But for now, it is just a letter with recommendations; it remains to be seen if any action will be taken based on these suggestions.)&#32;
+>
+> It is in this context that extraordinary government actions, such as nonproliferation, look tempting to address AI risks. These are morally satisfying since they primarily impose burdens on the companies that create these risks. They are also tractable, since they only require unilateral action from the Executive, such as invoking the Defense Production Act. The main question is whether we can achieve better outcomes through such actions, or whether we should invest in improving the "normal" process of governance.
+>
+> While we understand the reasons for taking the former approach, we lean towards the latter. Getting our policy act together is hard, but important—not just for this round of AI policy and misuse risks, but for all future interventions on technological harm, and for the democratic process to work more generally.&#32;
+>
+> On the other hand, if our main defense against AI risks is nonproliferation, a single technical breakthrough that makes models cheaper to train could be enough to cause instability, especially in a world where we don't also invest in resilience. The damage will be that much greater when the dam eventually breaks.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HI2RuR4WwAAWAw-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HI2RuR4WwAAWAw-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HI2RuR4WwAAWAw-?format=jpg&amp;name=orig>)
+
 ## [@ajeya_cotra · 2026-05-21T15:07:46+00:00](<https://x.com/i/status/2057478463003795884>)
 
 <!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2057478463003795884","post_url":"https://x.com/i/status/2057478463003795884","posted_at":"2026-05-21T15:07:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"quote","media":[{"duration":1201.72,"format":"video/mp4","height":1080,"id":"2057119179019296768","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2057119179019296768/img/rc7-fYCKvba-g6QR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2057119179019296768/vid/avc1/1920x1080/O98InsVEYsffzpwL.mp4","width":1920}],"post_id":"2057120312345432467","post_url":"https://x.com/i/status/2057120312345432467","posted_at":"2026-05-20T15:24:36+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2056800023149760666"},"quotes":"https://x.com/i/status/2057120312345432467","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -87598,6 +87817,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HI2rtzPa0AAl9uN?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HI2rtzPa0AAl9uN.png>)
 
 [Original image](<https://pbs.twimg.com/media/HI2rtzPa0AAl9uN?format=png&amp;name=orig>)
+
+## [@curl_justin · 2026-05-21T17:08:34+00:00](<https://x.com/i/status/2057508865542148203>)
+
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","post_id":"2057508865542148203","post_url":"https://x.com/i/status/2057508865542148203","posted_at":"2026-05-21T17:08:34+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2057460910655000611","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> “That means AI-assisted red-teaming not just for tech companies, but for schools, hospitals, power grids, small businesses, and government systems that currently lack the capacity for defense.”
+>
+> Figuring out how to implement this will be one of the most important tasks for mitigating cybersecurity risks.&#32;
+>
+> Also - a helpful definition of extraordinary interventions.&#32;
+>
+> They (1) “tend to be precautionary,”(2) “impose restrictions on the liberty of actors who are not directly responsible for the harms in question,” and (3) “bypass normal processes of governance, and instead rely on unilateral authority.”
+
+**Quote** · <https://x.com/i/status/2057460910655000611> · shown elsewhere
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@evavivalt · 2026-05-21T18:38:23+00:00](<https://x.com/i/status/2057531465764667877>)
 
@@ -87759,6 +87995,45 @@
 [Original image](<https://pbs.twimg.com/media/HI7d_Q0XgAAToWF?format=jpg&amp;name=orig>)
 
 [Video](<https://www.youtube.com/embed/RpXUfyGt4nA>) · [Cover](<https://img.youtube.com/vi/RpXUfyGt4nA>)
+
+## [@random_walker · 2026-05-22T14:15:33+00:00](<https://x.com/i/status/2057827708827001002>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://knightcolumbia.org/blog/do-ai-risks-require-extraordinary-government-intervention","https://t.co/H2Ep0CFv1E"],"media":[{"height":448,"id":"2057827242059640832","type":"photo","url":"https://pbs.twimg.com/media/HI7e-UwWMAAXYDn.jpg","width":2048}],"post_id":"2057827708827001002","post_url":"https://x.com/i/status/2057827708827001002","posted_at":"2026-05-22T14:15:33+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Eight key points from the most recent essay in the “AI as Normal Technology” series by @sayashk and me.
+>
+> Do AI Risks Require Extraordinary Government Intervention?
+>
+> 1. There is general consensus that AI is so far a “normal” general purpose technology when it comes to its economic and labor market impacts, but there is debate about whether its safety risks are so abnormal as to warrant extraordinary government responses.
+>
+> 2. What are these “extraordinary” government interventions that are problematic in a liberal democracy? They tend to (1) be based on anticipated harms rather than realized or demonstrated ones (2) impose burdens on actors not directly responsible for the harms (3) enacted with unilateral authority, bypassing the normal process of governance.
+>
+> 3. Voluntary commitments and export controls are relatively modest interventions. But we must recognize that the most they can accomplish is buy us a few months of time. Unlike nuclear nonproliferation, AI lacks a physical bottleneck like enriched uranium.
+>
+> 4. So AI nonproliferation risks creating a slippery slope as AI capabilities continue to advance. We might quickly enter a state where governments exercise control over what AI research and products can be shared publicly. Advocates for nonproliferation must state what their bright lines are — otherwise it’s reasonable for skeptics to assume that there will be escalating calls for more authoritarian interventions down the line.
+>
+> 5. Nonproliferation is brittle because it relies on a single chokepoint. The dam will break — it’s a matter of when, not if. Our preferred approach is resilience, which distributes defenses across society.
+>
+> 6. While LLM-aided cyber-vulnerability detection is powerful, it is not as if we have superhuman vulnerability detection for the first time! This stylized spectrum of vulnerability detection capability (see image) illustrates that we crossed that point long ago. And we managed to navigate the transition without imposing any restrictions on the tools. Today we use them effectively for defensive purposes. Of course, the transition wasn’t smooth or painless.
+>
+> 7. A resilience approach to AI cyberrisk would emphasize things like AI-assisted red-teaming not just for tech companies, but for schools, hospitals, power grids, small businesses, and government systems that currently lack the capacity for defense.
+>
+> 8. But if resilience is so helpful, why haven't we prioritized it already? The problem is we are not great at normal policymaking. It requires polycentric governance in which many decision-makers work harmoniously together. This is a tough sell given that state capacity in the United States has been hobbled by decades of accumulating veto points and creeping proceduralism. As a result, unilateral actions by the executive branch are often seen as the way out for developing and enforcing AI policy.
+>
+> So we understand why extraordinary government interventions are tempting. But AI is not the last digital technology that will pose major risks, nor is this the last round of AI capability improvements. Getting our policy act together is hard, but important—not just to address the current challenges, but for all future responses to technology-enabled harms, and for the democratic process to work more generally.
+>
+> Full essay published on the @knightcolumbia website: https://t.co/H2Ep0CFv1E
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://knightcolumbia.org/blog/do-ai-risks-require-extraordinary-government-intervention> · <https://t.co/H2Ep0CFv1E>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HI7e-UwWMAAXYDn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HI7e-UwWMAAXYDn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HI7e-UwWMAAXYDn?format=jpg&amp;name=orig>)
 
 ## [@AlecStapp · 2026-05-22T15:03:07+00:00](<https://x.com/i/status/2057839683204182445>)
 
@@ -88306,6 +88581,22 @@
 <!-- radar-text quote_post.text -->
 > Has anyone said useful concise things I should read about the Newsom EO yet
 
+## [@random_walker · 2026-05-23T08:13:13+00:00](<https://x.com/i/status/2058098913261895966>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"Did Google’s AI agents really build an operating system for $916?","url":"https://www.normaltech.ai/p/did-googles-ai-agents-really-build"},"links":["https://t.co/NWrMYXTcjZ","https://www.normaltech.ai/p/did-googles-ai-agents-really-build"],"post_id":"2058098913261895966","post_url":"https://x.com/i/status/2058098913261895966","posted_at":"2026-05-23T08:13:13+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> NEW: Google claimed this week that a team of agents had built an entire operating system, based on a single prompt, costing only about $900 in tokens. We fact check this claim and analyze what it means for software engineering: https://t.co/NWrMYXTcjZ
+
+**Reposted by** @sayashk · repost time unknown
+
+**Did Google’s AI agents really build an operating system for $916?**
+
+<!-- radar-text link_card.description -->
+> The importance of independent evaluation
+
+**Links** · <https://t.co/NWrMYXTcjZ> · <https://www.normaltech.ai/p/did-googles-ai-agents-really-build>
+
 ## [@willdepue · 2026-05-23T08:32:09+00:00](<https://x.com/i/status/2058103681124282509>)
 
 <!-- radar-post {"author":{"handle":"willdepue","id":"998575387067142144","name":"will depue"},"kind":"repost","post_id":"2058103681124282509","post_url":"https://x.com/i/status/2058103681124282509","posted_at":"2026-05-23T08:32:09+00:00","repost_time":null,"reposted_by":[{"handle":"willdepue","id":"998575387067142144","name":"will depue"}]} -->
@@ -88575,6 +88866,17 @@
 
 [Video](<https://video.twimg.com/amplify_video/2058891575049248768/vid/avc1/888x498/iiEEiAc0ck4YKxQf.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2058891575049248768/img/FVh8ZnIdNE01JXfB.jpg>)
 
+## [@niloofar_mire · 2026-05-25T12:52:54+00:00](<https://x.com/i/status/2058894075323969644>)
+
+<!-- radar-post {"author":{"handle":"niloofar_mire","id":"1467438402","name":"Niloofar"},"kind":"repost","post_id":"2058894075323969644","post_url":"https://x.com/i/status/2058894075323969644","posted_at":"2026-05-25T12:52:54+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2058629083911836003","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Tbh i’m kinda sick of this academic doomerism vibe consuming all of bay area and the self-aggrandizing pov that frontier labs have. Sure a lot of exciting stuff is happening but we wouldn’t be where we are wo academia &amp;amp; there is sth to be said about the pursuit of curiosity.
+
+**Quote** · <https://x.com/i/status/2058629083911836003> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
 ## [@ch402 · 2026-05-25T13:44:42+00:00](<https://x.com/i/status/2058907108725211476>)
 
 <!-- radar-post {"article":{"created_at":"2026-05-25T13:44:41.000Z","id":"2058890887506108416","modified_at":"2026-05-25T13:44:41.000Z","title":"Remarks on Magnifica Humanitas"},"author":{"handle":"ch402","id":"153196789","name":"Chris Olah"},"kind":"repost","links":["https://t.co/udIVxLdid5"],"post_id":"2058907108725211476","post_url":"https://x.com/i/status/2058907108725211476","posted_at":"2026-05-25T13:44:42+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
@@ -88686,6 +88988,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HJEHzOuWUAAMnnf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HJEHzOuWUAAMnnf.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HJEHzOuWUAAMnnf?format=jpg&amp;name=orig>)
+
+## [@steverab · 2026-05-25T16:09:49+00:00](<https://x.com/i/status/2058943629599592836>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","link_card":{"title":"Did Google’s AI agents really build an operating system for $916?","url":"https://www.normaltech.ai/p/did-googles-ai-agents-really-build"},"links":["https://t.co/mItAYM00pZ","https://www.normaltech.ai/p/did-googles-ai-agents-really-build"],"post_id":"2058943629599592836","post_url":"https://x.com/i/status/2058943629599592836","posted_at":"2026-05-25T16:09:49+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> At last week's developer conference, Google claimed that their newest frontier model produced an operating system from just a single prompt and ~$900 in API cost. At first sight, this seems impressive. But on closer look, the evidence is much thinner than the headline suggests.
+>
+> Most notably:
+> - The "single prompt" framing suggests that the agent could do this from just a few sentences with high-level instructions. But the prompt itself is many thousands of lines long and it is unclear what instructions Google provided in the prompt (and how much effort it took to even come up with the prompt in the first place).
+> - There is a lot of OS code on the internet and it is often attempted as a class project in college OS classes. Based on the information provided in Google's blog post, it is unclear to what extent the agent simply copied a well-known implementation from the internet.
+> - In such long-running, complex implementation tasks, it is important to understand what degree of human intervention was performed to help the agent achieve its goals. However, Google remains ambiguous about the level of hand-holding they performed in this experiment. They say that "no additional guidance or corrections from a human" were necessary, yet they document instances of imposing anti-cheating mechanisms between runs.
+> - Many key artifacts, such as the code, the prompt, and agent logs are unreleased. This makes it impossible for external researchers to verify these marketing claims.
+> - To Google's credit, they did release the overall cost and token budget. These details often remain undisclosed, and sharing them is a first step in the right direction.
+>
+> More detail in our writeup at https://t.co/mItAYM00pZ
+>
+> w/ @sayashk @RishiBommasani Andrew Schwartz @random_walker
+
+**Reposted by** @sayashk · repost time unknown
+
+**Did Google’s AI agents really build an operating system for $916?**
+
+<!-- radar-text link_card.description -->
+> The importance of independent evaluation
+
+**Links** · <https://t.co/mItAYM00pZ> · <https://www.normaltech.ai/p/did-googles-ai-agents-really-build>
 
 ## [@AnthropicAI · 2026-05-25T18:47:27+00:00](<https://x.com/i/status/2058983299092009421>)
 
@@ -88827,7 +89156,7 @@
 
 ## [@RishiBommasani · 2026-05-26T16:11:29+00:00](<https://x.com/i/status/2059306437667602477>)
 
-<!-- radar-post {"author":{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"},"kind":"repost","links":["https://t.co/76vpIgrsII"],"media":[{"height":1142,"id":"2059162402017644544","type":"photo","url":"https://pbs.twimg.com/media/HJOdS3MaEAAaAmh.jpg","width":2204}],"post_id":"2059306437667602477","post_url":"https://x.com/i/status/2059306437667602477","posted_at":"2026-05-26T16:11:29+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
+<!-- radar-post {"author":{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"},"kind":"repost","links":["https://t.co/76vpIgrsII"],"media":[{"height":1142,"id":"2059162402017644544","type":"photo","url":"https://pbs.twimg.com/media/HJOdS3MaEAAaAmh.jpg","width":2204}],"post_id":"2059306437667602477","post_url":"https://x.com/i/status/2059306437667602477","posted_at":"2026-05-26T16:11:29+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
 
 <!-- radar-text text -->
 > AI is changing how employers hire workers.
@@ -88836,7 +89165,7 @@
 >
 > We independently studied the impacts of deployed AI hiring tools based on the real outcomes for 3.3 million people. https://t.co/76vpIgrsII
 
-**Reposted by** @percyliang · repost time unknown
+**Reposted by** @sayashk, @percyliang · repost time unknown
 
 **Links** · <https://t.co/76vpIgrsII>
 
@@ -89287,6 +89616,23 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2060003172597260294/pu/vid/avc1/720x1280/G1Eol2I360VMa6gk.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2060003172597260294/pu/img/FDLXKt5VGbCw6Ugh.jpg>)
 
+## [@binarybits · 2026-05-28T16:29:15+00:00](<https://x.com/i/status/2060035684891525227>)
+
+<!-- radar-post {"author":{"handle":"binarybits","id":"14165170","name":"Timothy B. Lee"},"kind":"repost","links":["https://t.co/Rwd345oJ81"],"media":[{"height":1312,"id":"2060035569678209030","type":"photo","url":"https://pbs.twimg.com/media/HJa3b6NW0AYlJzb.jpg","width":1452}],"post_id":"2060035684891525227","post_url":"https://x.com/i/status/2060035684891525227","posted_at":"2026-05-28T16:29:15+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Other news outlets hand-waved past the substance of OpenAI's big math breakthrough last week. But I realized I had a math major on my team and I could get him to actually explain the result. https://t.co/Rwd345oJ81
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/Rwd345oJ81>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HJa3b6NW0AYlJzb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HJa3b6NW0AYlJzb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HJa3b6NW0AYlJzb?format=jpg&amp;name=orig>)
+
 ## [@claudeai · 2026-05-28T16:57:08+00:00](<https://x.com/i/status/2060042702150930686>)
 
 <!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/EufxL7T1kb"],"media":[{"alt_text":"Benchmark table showing how Claude Opus 4.8 compares to its predecessor and to other models on tests of coding, agentic skills, reasoning, and practical knowledge work tasks.","height":2160,"id":"2060036436804419584","type":"photo","url":"https://pbs.twimg.com/media/HJa4OYgWwAAlfWX.png","width":2160}],"post_id":"2060042702150930686","post_url":"https://x.com/i/status/2060042702150930686","posted_at":"2026-05-28T16:57:08+00:00","repost_time":null,"reposted_by":[{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"},{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"}]} -->
@@ -89389,6 +89735,33 @@
 [![Photo 1](<https://pbs.twimg.com/media/HJbnzvnWEAIvX_s?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HJbnzvnWEAIvX_s.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HJbnzvnWEAIvX_s?format=jpg&amp;name=orig>)
+
+## [@kevinroose · 2026-05-28T21:49:25+00:00](<https://x.com/i/status/2060116259271008556>)
+
+<!-- radar-post {"author":{"handle":"kevinroose","id":"18816166","name":"Kevin Roose"},"kind":"repost","links":["https://t.co/NMYazLG3It","https://www.nytimes.com/events/hardforklive"],"media":[{"height":944,"id":"2060115846106910720","type":"photo","url":"https://pbs.twimg.com/media/HJcAcnNbEAAHwFF.jpg","width":1409}],"post_id":"2060116259271008556","post_url":"https://x.com/i/status/2060116259271008556","posted_at":"2026-05-28T21:49:25+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> so excited for Hard Fork Live in a couple weeks.&#32;
+>
+> look at this lineup! @satyanadella, @dwarkesh_sp, @zoink, @DKokotajlo, @sayashk, Cindy Cohn, and several non-human guests are slated to join.
+>
+> (@sama if you want to rush the stage again this year feel free, it was good content)
+>
+> tickets are sold out, sadly, but we'll be posting it to our youtube channel and down the podcast feed.&#32;
+>
+> live journalism is good!
+>
+> https://t.co/NMYazLG3It
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/NMYazLG3It> · <https://www.nytimes.com/events/hardforklive>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HJcAcnNbEAAHwFF?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HJcAcnNbEAAHwFF.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HJcAcnNbEAAHwFF?format=jpg&amp;name=orig>)
 
 ## [@gmdkxh · 2026-05-28T21:59:17+00:00](<https://x.com/i/status/2060118742391283820>)
 
@@ -92775,6 +93148,38 @@
 
 [Original image](<https://pbs.twimg.com/media/HKDPkJyW0AAiGYI?format=png&amp;name=orig>)
 
+## [@steverab · 2026-06-05T13:32:10+00:00](<https://x.com/i/status/2062890225144135800>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","links":["https://arxiv.org/abs/2602.16666","https://hal.cs.princeton.edu/reliability/","https://hal.cs.princeton.edu/reliability/#updates","https://t.co/1a5r1jNFF4","https://t.co/HAKHzASrOZ","https://t.co/apbtxtsdvz","https://t.co/uqIourw6C6","https://youtu.be/qftDfEft7U0"],"media":[{"duration":321.17,"format":"video/mp4","height":1440,"id":"2062012973464322048","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2062012973464322048/img/KhCtBvvuugpPfvsI.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2062012973464322048/vid/avc1/2560x1440/y8XOes76bzRFLI8E.mp4","width":2560},{"height":720,"thumbnail_url":"https://img.youtube.com/vi/qftDfEft7U0/maxresdefault.jpg","type":"video","url":"https://www.youtube.com/embed/qftDfEft7U0","width":1280}],"post_id":"2062890225144135800","post_url":"https://x.com/i/status/2062890225144135800","posted_at":"2026-06-05T13:32:10+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Very excited to share that our paper "Towards a Science of AI Agent Reliability" was accepted at ICML 2026! See you in Seoul! 🎉
+>
+> We just released our camera ready version with three important updates (details below). We also recorded a short video on the paper's contributions.
+>
+> Main changes (full discussion at https://t.co/1a5r1jNFF4):
+> 1️⃣We have added the latest set of frontier models to our evaluation (GPT 5.5, Gemini 3.1 Pro and 3.5 Flash, and Claude Opus 4.7) and find that they are not meaningfully more reliable than previously released models. Agent reliability is still far from being solved.
+> 2️⃣We have updated the definition and measurement of our outcome consistency metric, which contained a typo in the pre-print we initially released. This caused us to under-estimate outcome consistency in our initial set of results. We have updated the paper and our codebase to the corrected metric. Despite this change, our new results show that outcome consistency is still surprisingly low across many reported models.
+> 3️⃣We discovered multiple issues in our HAL Generalist Agent scaffold that we used for our experiments on GAIA. Notably, we discovered multiple instances of answer leakage and agents cheating on our evaluation. This caused us to slightly over-estimate both accuracy and reliability. At the same time, we noticed that the scaffold was overly constrained in terms of permissible software library imports. This caused us to slightly under-estimate both accuracy and reliability. We have done a rigorous audit of the scaffold and have fixed those issues. Overall, we saw that our resulting accuracy and reliability numbers are not meaningfully impacted by this change when compared to our original numbers.
+>
+> 📄Our paper: https://t.co/HAKHzASrOZ
+> 📊Our dashboard: https://t.co/apbtxtsdvz
+> 🎥Short video: https://t.co/uqIourw6C6
+>
+> Joint work w/ @sayashk, @PKirgis, @khl53182440, @SaitejaUtpala, and @random_walker.
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2602.16666> · <https://hal.cs.princeton.edu/reliability/> · <https://hal.cs.princeton.edu/reliability/#updates> · <https://t.co/1a5r1jNFF4> · <https://t.co/HAKHzASrOZ> · <https://t.co/apbtxtsdvz> · <https://t.co/uqIourw6C6> · <https://youtu.be/qftDfEft7U0>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2062012973464322048/img/KhCtBvvuugpPfvsI.jpg>)](<https://video.twimg.com/amplify_video/2062012973464322048/vid/avc1/2560x1440/y8XOes76bzRFLI8E.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2062012973464322048/vid/avc1/2560x1440/y8XOes76bzRFLI8E.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2062012973464322048/img/KhCtBvvuugpPfvsI.jpg>)
+
+[Video](<https://www.youtube.com/embed/qftDfEft7U0>) · [Cover](<https://img.youtube.com/vi/qftDfEft7U0/maxresdefault.jpg>)
+
 ## [@MittRomney · 2026-06-05T15:37:43+00:00](<https://x.com/i/status/2062921818822816080>)
 
 <!-- radar-post {"author":{"handle":"MittRomney","id":"50055701","name":"Mitt Romney"},"kind":"repost","post_id":"2062921818822816080","post_url":"https://x.com/i/status/2062921818822816080","posted_at":"2026-06-05T15:37:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"WSJTech","id":"28172926","name":"WSJ Tech"},"kind":"original","link_card":{"title":"Anthropic Urges Global Pause in AI Development, Flags ‘Self-Improvement’ Risk","url":"https://on.wsj.com/4o5IBpe"},"links":["https://on.wsj.com/4o5IBpe","https://t.co/NRvGFK7zQC"],"post_id":"2062621596787855728","post_url":"https://x.com/i/status/2062621596787855728","posted_at":"2026-06-04T19:44:44+00:00"},"quotes":"https://x.com/i/status/2062621596787855728","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -93909,6 +94314,15 @@
 
 [Original image](<https://pbs.twimg.com/media/HKafIXgX0AAYL4V?format=jpg&amp;name=orig>)
 
+## [@random_walker · 2026-06-10T15:16:59+00:00](<https://x.com/i/status/2064728540889718984>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2064728540889718984","post_url":"https://x.com/i/status/2064728540889718984","posted_at":"2026-06-10T15:16:59+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> The fact that I remain committed to the "normal technology" perspective for understanding AI's economic impacts doesn't mean I can't appreciate how profoundly weird it is to use AI on a day-to-day basis. Agents are designed behave and interact in a humanlike way, yet "happily" accept endless amounts of grunt work, which often reminds me of Douglas Adams' "cow that wants to be eaten".
+
+**Reposted by** @sayashk · repost time unknown
+
 ## [@geoffreyirving · 2026-06-10T15:35:59+00:00](<https://x.com/i/status/2064733320827568231>)
 
 <!-- radar-post {"author":{"handle":"geoffreyirving","id":"75577931","name":"Geoffrey Irving"},"kind":"repost","links":["https://t.co/UziUGbIPdU"],"media":[{"height":675,"id":"2064733317040160768","type":"photo","url":"https://pbs.twimg.com/media/HKdoAy4XwAApyqA.png","width":1200}],"post_id":"2064733320827568231","post_url":"https://x.com/i/status/2064733320827568231","posted_at":"2026-06-10T15:35:59+00:00","repost_time":null,"reposted_by":[{"handle":"ZacKenton1","id":"2487828968","name":"Zac Kenton"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -94129,6 +94543,36 @@
 >
 > 防止虐待动物的法律正好就是可以看得到的文明的方向。这也就是这种反问的无知之处——如果反问的人不是坏的话
 
+## [@random_walker · 2026-06-11T11:24:59+00:00](<https://x.com/i/status/2065032543724785924>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"Why AI hasn’t replaced software engineers, and won’t","url":"https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"},"links":["https://t.co/8ZofeCz8yS","https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"],"post_id":"2065032543724785924","post_url":"https://x.com/i/status/2065032543724785924","posted_at":"2026-06-11T11:24:59+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> 📢 NEW essay: the narrative that AI is replacing software engineers seems to be based on AI-washing of layoffs. Among the many lines of evidence: New York State requires firms to disclose which layoffs were due to AI. When there are legal consequences to lying, almost no company blames AI.
+>
+> The best data suggests that software engineer employment in the U.S. is still growing, though slightly more slowly compared to a no-AI counterfactual world. But even this doesn’t account for increased entry into entrepreneurship.
+>
+> Why haven’t AI agents replaced software engineers? Many kinds of knowledge work, including software development, can be seen as a “decide-execute-deliver sandwich”. AI compresses the middle but the other two layers resist automation in a way that will not be overcome by capability improvements alone. In 2026, the middle has already been squeezed and there isn’t much room for further compression, so there isn’t a future capability leap that will cause discontinuous impacts, either.
+>
+> The essay also has a detailed breakdown of the difference between vibe coding and agentic engineering. Conflating the two has unfortunately led to a lot of confusion.
+>
+> We acknowledge that there’s a lot of uncertainty about the future. But we think the unknowns are more about how we will define and carve up roles and who can adapt to the changing needs, and less about whether software engineering skills and judgment will remain in demand (they will).
+>
+> Given that the AI-capabilities-cause-mass-layoffs narrative seems to be false even in a sector with very few regulatory barriers, we think most other professions are likely to be even more cushioned. (The claim isn’t that automation never displaces jobs, but that there are many downstream links in the causal chain, and that we have collective agency to act on those downstream decision points to ensure better outcomes for workers.)
+>
+> This essay by me and @sayashk is the first in a series. Feedback is welcome! We hope that our unique vantage point (leading an AI agent evals research group + fluency with the labor economics literature + the "normal technology" framework for understanding AI impacts + being coders ourselves and well connected to the software engineering community) gives us a way to bring complementary perspectives together for a deep dive into how AI is transforming the profession, in a way that hasn't been done before.
+>
+> Read the essay here for lots of other details: https://t.co/8ZofeCz8yS
+
+**Reposted by** @sayashk · repost time unknown
+
+**Why AI hasn’t replaced software engineers, and won’t**
+
+<!-- radar-text link_card.description -->
+> Coding agents as normal technology
+
+**Links** · <https://t.co/8ZofeCz8yS> · <https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers>
+
 ## [@HughLangley · 2026-06-11T18:52:27+00:00](<https://x.com/i/status/2065145153417887919>)
 
 <!-- radar-post {"author":{"handle":"HughLangley","id":"21058315","name":"Hugh Langley"},"kind":"repost","links":["https://t.co/p1u8QOgDkW"],"media":[{"height":1547,"id":"2065145146690154497","type":"photo","url":"https://pbs.twimg.com/media/HKjekb4WsAE5y3Z.jpg","width":1206}],"post_id":"2065145153417887919","post_url":"https://x.com/i/status/2065145153417887919","posted_at":"2026-06-11T18:52:27+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -94243,6 +94687,39 @@
 [![Photo 2](<https://pbs.twimg.com/media/HKkZ1C-WQAAXBtf?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HKkZ1C-WQAAXBtf.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HKkZ1C-WQAAXBtf?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-06-11T23:16:56+00:00](<https://x.com/i/status/2065211710093640117>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"Why AI hasn’t replaced software engineers, and won’t","url":"https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"},"links":["https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and","https://knightcolumbia.org/content/ai-as-normal-technology","https://t.co/8ZofeCzGoq","https://t.co/ry4JeuhGIU","https://t.co/u4K1fzIROg","https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"],"post_id":"2065211710093640117","post_url":"https://x.com/i/status/2065211710093640117","posted_at":"2026-06-11T23:16:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"luke_drago_","id":"1873849981108637696","name":"Luke Drago"},"kind":"original","post_id":"2064986139363266689","post_url":"https://x.com/i/status/2064986139363266689","posted_at":"2026-06-11T08:20:35+00:00"},"quotes":"https://x.com/i/status/2064986139363266689","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Periodic reminder that the AI-as-Normal-Technology thesis acknowledges rapid progress in AI capabilities. Its main contribution is to show why the speed of impacts is not gated by the speed of capability progress.
+>
+> We are keenly interested in assessing how the core ideas stand up to the evidence. So far we think the thesis is overwhelmingly supported. Here's our latest deep dive: https://t.co/8ZofeCzGoq&#32;
+>
+> Of course, we are probably biased, so we'd love to see how others assess the evidence. Remember: simply gesturing at how weird it all feels doesn't count. (We, too, agree it all feels profoundly weird to live through! That's not the crux of disagreement.)
+>
+> We have an essay laying out our areas of common ground with the AI 2027 authors. Point #1 is that *so far* AI is behaving like a normal technology https://t.co/u4K1fzIROg
+>
+> It is totally reasonable to believe that there will be some discontinuity *in the future*, maybe due to recursive self improvement. But there is no discernible discontinuity of impact so far.&#32;
+>
+> And if you think rapid capability progress by itself shows that AI is not normal technology, I encourage you to (re)read past the title of the essay :) https://t.co/ry4JeuhGIU
+
+**Quote** · <https://x.com/i/status/2064986139363266689>
+
+**Reposted by** @sayashk · repost time unknown
+
+**Why AI hasn’t replaced software engineers, and won’t**
+
+<!-- radar-text link_card.description -->
+> Coding agents as normal technology
+
+**Links** · <https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and> · <https://knightcolumbia.org/content/ai-as-normal-technology> · <https://t.co/8ZofeCzGoq> · <https://t.co/ry4JeuhGIU> · <https://t.co/u4K1fzIROg> · <https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers>
+
+### [@luke_drago_ · 2026-06-11T08:20:35+00:00](<https://x.com/i/status/2064986139363266689>) · Quoted by [@random_walker](<https://x.com/i/status/2065211710093640117>)
+
+<!-- radar-text quote_post.text -->
+> I still can’t believe that after all this progress, many people still earnestly believe AI is going to be a normal technology.
 
 ## [@V_brigade_Eric · 2026-06-12T00:51:13+00:00](<https://x.com/i/status/2065235439037088043>)
 
@@ -94379,6 +94856,23 @@
 [![Photo 4](<https://pbs.twimg.com/media/HKm1WnLacAAjjgn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HKm1WnLacAAjjgn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HKm1WnLacAAjjgn?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-06-12T12:17:18+00:00](<https://x.com/i/status/2065408097640677572>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2065408097640677572","post_url":"https://x.com/i/status/2065408097640677572","posted_at":"2026-06-12T12:17:18+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> There’s a big, under-appreciated reason why people may have very different experiences and opinions about using AI for work — are they using it for tasks they’re already an expert at, or tasks they can’t do themselves? The former leads to a *growth cycle* and the latter leads to a *dependence spiral*.
+>
+> When I use AI to do something I’m an expert at, like coding, I treat it as a tool. I can build quickly, maintaining an understanding of the code, knowing that if necessary, I can fix the code myself. It feels empowering. It frees up my time to think about the complex, judgment-oriented parts of software engineering that I can’t or won’t delegate to AI. That means my own skills improve rapidly, and I get to climb the ladder of complexity and develop higher-level skills, much more so than when I write the code myself. I feel in control. I can lock in and achieve a flow state — when AI is working, I’m reviewing, building understanding, and planning the next steps. I never get the feeling that the tool is about to replace me. This is the growth cycle.
+>
+> (Of course, the growth cycle is not automatic. I still need to exercise agency to use AI responsibly. But it’s the same challenge with any productivity-enhancing technology, and those who’ve navigated such transitions before are well-equipped to navigate it with AI as well.)
+>
+> On the other hand, if I use it for tasks I don’t understand and haven’t learned to perform myself, I have no choice but to treat it as a superintelligence. If something breaks, the best I can do is ask AI to fix it and hope for the best. I generally can’t evaluate the quality of the output myself. The only way to find out if it's any good is if and when the work is ultimately reviewed by an actual expert. The experience is confusing, unsettling and disempowering. And forget about flow state. By over-relying on AI, I risk losing whatever skill I had at the task in the first place, even if it boosts productivity in the short term. This is the dependence spiral.
+>
+> It’s no wonder that entry-level workers and students preparing to enter the workforce find themselves in a bind. To compete with the AI-enabled productivity of more seasoned workers, they must adopt AI themselves, but doing so risks the dependence spiral. I have some thoughts on solutions that I will share in later posts, but I think having a clear diagnosis of the problem is a useful first step.
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@xu96175836 · 2026-06-12T13:24:54+00:00](<https://x.com/i/status/2065425110496940091>)
 
@@ -96891,6 +97385,31 @@
 
 [Video](<https://video.twimg.com/amplify_video/2069756803211231232/vid/avc1/1050x504/B0SXnMlDUo_KjimG.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2069756803211231232/img/L_bFosfSD4zwauKN.jpg>)
 
+## [@random_walker · 2026-06-24T12:32:21+00:00](<https://x.com/i/status/2069760540709208306>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://claude.com/blog/agent-identity-access-model","https://t.co/iWpePXGiL8","https://t.co/l4oB5SVk9r","https://www.anthropic.com/news/introducing-claude-tag"],"media":[{"height":1386,"id":"2069760514972954624","type":"photo","url":"https://pbs.twimg.com/media/HLlEOOkXsAAx2W1.png","width":1526}],"post_id":"2069760540709208306","post_url":"https://x.com/i/status/2069760540709208306","posted_at":"2026-06-24T12:32:21+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> The new Claude Tag feature seems extremely useful, but at the same time, a dangerous bargain for enterprises because of the pricing model and the risk of lock-in. The four big changes together mean that you interact with Claude as a coworker instead of a tool (the same Claude instance for everyone instead of each worker; soaks up tacit knowledge without your telling it; acts on its own; and does so asynchronously). All clearly very useful, but completely flips the interaction paradigm. https://t.co/iWpePXGiL8
+>
+> Let’s talk about lock-in. As far as I can tell, Claude maintains its own memories in this new way of working; the human team members can’t see and edit them. (System administrators presumably can, but they have other things to do!) Tacit knowledge thus goes from a weakness of AI agents to a major strength — it seems inevitable that as teams and orgs start to use Claude this way, it will become the main queryable repository of all their tacit knowledge, creating dependence and stickiness. Effectively, Claude is a coworker that you can’t fire without *every* team losing workflows and know-how.
+>
+> By the way, it also seems to introduce a new and pervasive security risk, since Claude can be integrated into private channels as well, and can be given access to repositories and tools even if the users in that channel don’t have access to them. Anthropic has introduced an interesting but complicated access control model to handle all this: https://t.co/l4oB5SVk9r But I’m not sure I trust people to understand and implement it correctly, nor the LLMs to be sufficiently robust against threats like prompt injection.
+>
+> What about pricing? Claude is not like regular coworkers, because it bills for every token it produces. And it can do an unbounded amount of work, asynchronously and without being asked. In the current model, when AI is a tool, enterprises set per-user budgets, which creates accountability and keeps cost somewhat manageable. When everyone shares a Claude, it will be much harder to track and control spending. Of course you can set a token budget, but turning off Claude for the month for everybody when the budget is hit risks bringing work to a screeching halt.
+>
+> When AI companies talk about the next stage of AI being a “drop-in replacement” for human workers, it should be understood not as a technical innovation but a business model innovation, enabling more value capture and rent extraction. AI companies are no longer competing for a share of enterprises’ IT budgets but rather a share of their entire labor spend, which is orders of magnitude bigger. Claude Tag is a big milestone in this evolution. This shift is very good for AI companies, but it is unclear if it is good for their customers.
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://claude.com/blog/agent-identity-access-model> · <https://t.co/iWpePXGiL8> · <https://t.co/l4oB5SVk9r> · <https://www.anthropic.com/news/introducing-claude-tag>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HLlEOOkXsAAx2W1?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HLlEOOkXsAAx2W1.png>)
+
+[Original image](<https://pbs.twimg.com/media/HLlEOOkXsAAx2W1?format=png&amp;name=orig>)
+
 ## [@nanransohoff · 2026-06-24T12:36:49+00:00](<https://x.com/i/status/2069761661456601188>)
 
 <!-- radar-post {"author":{"handle":"nanransohoff","id":"23633521","name":"Nan Ransohoff"},"kind":"repost","post_id":"2069761661456601188","post_url":"https://x.com/i/status/2069761661456601188","posted_at":"2026-06-24T12:36:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"nanransohoff","id":"23633521","name":"Nan Ransohoff"},"kind":"original","links":["https://interceptfund.substack.com/p/ending-respiratory-infections","https://t.co/8mgP0A7oXP","https://t.co/atWPjSq0yg"],"media":[{"height":2146,"id":"2069759768458039296","type":"photo","url":"https://pbs.twimg.com/media/HLlDixlWEAAwi7i.jpg","width":4096}],"post_id":"2069759868656058632","post_url":"https://x.com/i/status/2069759868656058632","posted_at":"2026-06-24T12:29:41+00:00"},"quotes":"https://x.com/i/status/2069759868656058632","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -97817,6 +98336,36 @@
 
 **Reposted by** @himself65 · repost time unknown
 
+## [@random_walker · 2026-06-26T18:14:21+00:00](<https://x.com/i/status/2070571380941197509>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://openreview.net/pdf/c0833e1fef52e998ef8d65944caaa3aae0eaa35c.pdf","https://t.co/MxJdd6umGc"],"post_id":"2070571380941197509","post_url":"https://x.com/i/status/2070571380941197509","posted_at":"2026-06-26T18:14:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"FazlBarez","id":"1341019917005537280","name":"fazl.barez"},"kind":"original","links":["https://t.co/ehBGK8dfsT"],"media":[{"height":2092,"id":"2070565932519313408","type":"photo","url":"https://pbs.twimg.com/media/HLwgvsvW0AA97jD.jpg","width":1606}],"post_id":"2070568702731313457","post_url":"https://x.com/i/status/2070568702731313457","posted_at":"2026-06-26T18:03:42+00:00"},"quotes":"https://x.com/i/status/2070568702731313457","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> There have been many critiques of benchmark culture in AI research, but this one brings a fresh perspective, makes important new points, and includes constructive proposals. https://t.co/MxJdd6umGc I'm glad to have played a small role. The lead authors Sobhan Lotfi and Ava Iranmanesh did fantastic work. It will be an oral at ICML in a couple of weeks.
+
+**Quote** · <https://x.com/i/status/2070568702731313457>
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://openreview.net/pdf/c0833e1fef52e998ef8d65944caaa3aae0eaa35c.pdf> · <https://t.co/MxJdd6umGc>
+
+### [@FazlBarez · 2026-06-26T18:03:42+00:00](<https://x.com/i/status/2070568702731313457>) · Quoted by [@random_walker](<https://x.com/i/status/2070571380941197509>)
+
+<!-- radar-text quote_post.text -->
+> This paper will be talked about for years to come. V important!
+>
+> There are Futures benchmark driven AI cannot see!
+>
+>  led by Sobhan  (my fellow) and  @Avameanssong w/@kalsbskk81826 Ali, Fateme, @sanmikoyejo, @philiptorr, @yong_suk_lee, @joelbot3000 @NorvigPeter and @random_walker https://t.co/ehBGK8dfsT
+
+**Links** · <https://t.co/ehBGK8dfsT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HLwgvsvW0AA97jD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HLwgvsvW0AA97jD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HLwgvsvW0AA97jD?format=jpg&amp;name=orig>)
+
 ## [@sirbayes · 2026-06-27T00:59:46+00:00](<https://x.com/i/status/2070673408145375541>)
 
 <!-- radar-post {"author":{"handle":"sirbayes","id":"788533935886077952","name":"Kevin Patrick Murphy"},"kind":"repost","link_card":{"title":"The next big breakthrough will be AIs learning on the job","url":"https://www.dwarkesh.com/p/the-next-paradigm"},"links":["https://t.co/Ws0lf5FQPe","https://www.dwarkesh.com/p/the-next-paradigm"],"post_id":"2070673408145375541","post_url":"https://x.com/i/status/2070673408145375541","posted_at":"2026-06-27T00:59:46+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -98413,6 +98962,70 @@
 
 **Reposted by** @dwarkesh_sp · repost time unknown
 
+## [@curl_justin · 2026-06-28T14:08:32+00:00](<https://x.com/i/status/2071234296141275216>)
+
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","post_id":"2071234296141275216","post_url":"https://x.com/i/status/2071234296141275216","posted_at":"2026-06-28T14:08:32+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","post_id":"2071212404097048579","post_url":"https://x.com/i/status/2071212404097048579","posted_at":"2026-06-28T12:41:33+00:00"},"quotes":"https://x.com/i/status/2071212404097048579","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> 2 reminds me of @anubradford’s work
+>
+> By altering market structure, regulation can lead companies to optimize for different metrics
+>
+> Export controls, for example, created a compute-constrained Chinese market that rewarded developers who optimized for compute efficiency
+>
+> DeepSeek’s technical innovations (Sparse Attention, better scheduling) bringing down training and inference costs should have been no surprise
+>
+> This is not to say export controls were a bad idea — I think they help US labs maintain a valuable lead that can be used to promote resilience. We just need to be clear that export controls are useful not because they can ensure non-proliferation, but because they give us a valuable window for promoting resilience
+
+**Quote** · <https://x.com/i/status/2071212404097048579>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-06-28T12:41:33+00:00](<https://x.com/i/status/2071212404097048579>) · Quoted by [@curl_justin](<https://x.com/i/status/2071234296141275216>)
+
+<!-- radar-text quote_post.text -->
+> Many people have written about advanced AI being too restricted, but my fear is we haven’t planned enough for a world where advanced AI will continue to proliferate.&#32;
+>
+> This is despite the availability of models like GLM-5.2, despite the "Deepseek moment", and despite consistent evidence that open models lag closed models by a matter of months.
+>
+> What happens in a world where, even with restrictions on US frontier models and compute, advanced AI continues to be broadly available?&#32;
+>
+> Non-proliferation is likely to fail; at best, it provides a few months of buffer
+>
+> A common response is to dispute the premise by claiming that the narrow open vs. closed gap is only a result of distillation by Chinese model developers, and if the US ecosystem shut itself off, Chinese competitors won't be able to keep up.&#32;
+>
+> Maybe. But the evidence we have so far points the other way:&#32;
+>
+> 1) Existing defenses against distillation don't work. OpenAI, Anthropic, and Google already censor their models' reasoning chains to prevent distillation, and Anthropic has prevented Chinese customers from accessing their models. This hasn't led to an increasing gap between closed and open models.
+>
+> 2) Chinese companies have made genuine improvements to their model training stack that are discounted too heavily by US observers. Notably, preventing distillation might systematically push Chinese AI labs to innovate, rather than follow the lead of US labs.&#32;
+>
+> 3) AI has also seen the equivalent of the "four-minute mile": once a developer shows what's possible, others can prioritize and quickly improve their models on those capabilities, even when they previously weren't able to. We've seen this with reasoning models (Deepseek R1), coding agents (GLM-5.2), and will likely continue to see it with future advances.
+>
+> 4) There are many improvements that don't require large training runs. Updating scaffolds, finetuning models, using more inference compute can all narrow the gap between the capabilities elicited from US and Chinese models, even if the gap between the base models increases.&#32;
+>
+> In other words, even if we ban open models, improving the agent scaffolds could lead to continued improvements in capabilities, such as by the creation of specialized scaffolds for cyberattacks (this is known as the "scaffold overhang"). So we are likely to continue seeing new misuse risks emerge for years.
+>
+> 5) Most importantly, there is no secret sauce for training advanced AI models. The main training techniques for developing and serving frontier models are well understood. Labs' roadmaps can be gleaned based on the roles they (and their third-party providers) are hiring for. The data being collected through these efforts doesn't require new innovations either.
+>
+> If non-proliferation can at most buy us a few months, we should use that time to improve resilience
+>
+> AI policy can't take for granted that US restrictions on models and compute will lead to a worldwide slowdown in the availability of advanced AI. What changes if we plan for a world with widespread access to advanced AI?&#32;
+>
+> For one, we need to prioritize resilience. If licensing, export controls, and other restrictions can at most give the government a few months of lead time, that time is best spent giving defenders broad and deep access to AI systems to improve our ability to withstand attacks.
+>
+> This becomes especially important since many of the misuse risks that the US govt. is concerned about, such as cyberattacks, are a result of AI's *absolute* capabilities, rather than *relative* the gap between open and closed models.
+>
+> For example, even if US model developers can maintain a lead compared to foreign developers, this doesn't help unless the lead is used to find and fix cybersecurity vulnerabilities in the meantime, as @joshua_saxe and others have argued.&#32;
+>
+> To their credit, OpenAI and Anthropic have both emphasized the importance of improving resilience. There is also widespread consensus within AI policy that resilience is important.&#32;
+>
+> But resilience is often still described as a way to improve society's ability to withstand the availability of *US* frontier models, controlled in its pace of diffusion by US companies and the government.&#32;
+>
+> This is also reflected in Anthropic's recent letter to US Senators, where they argue that if only we address distillation attacks and enforce export controls better, advanced AI capabilities would not be available broadly.
+>
+> Because of all the reasons mentioned above, I think this is unlikely. This makes investing in resilience that much more important.
+
 ## [@vipulved · 2026-06-29T01:26:16+00:00](<https://x.com/i/status/2071404852908081211>)
 
 <!-- radar-post {"article":{"created_at":"2026-06-29T01:26:16.000Z","id":"2071357845443153921","modified_at":"2026-06-29T01:26:16.000Z","title":"The Economy of Tokens"},"author":{"handle":"vipulved","id":"14418455","name":"Vipul Ved Prakash"},"kind":"repost","links":["https://t.co/TIeuZQUj5D"],"post_id":"2071404852908081211","post_url":"https://x.com/i/status/2071404852908081211","posted_at":"2026-06-29T01:26:16+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -98780,6 +99393,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HMDy5jpW0AA9nDt?format=jpg&amp;name=orig>)
 
+## [@random_walker · 2026-06-30T14:44:33+00:00](<https://x.com/i/status/2071968136161583123>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2071968136161583123","post_url":"https://x.com/i/status/2071968136161583123","posted_at":"2026-06-30T14:44:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"asymmetricinfo","id":"16353245","name":"Megan McArdle"},"kind":"original","post_id":"2071933491864883429","post_url":"https://x.com/i/status/2071933491864883429","posted_at":"2026-06-30T12:26:53+00:00"},"quotes":"https://x.com/i/status/2071933491864883429","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> The "linguistic trap" is ever-present in AI commentary — reducing the properties of a complex AI system to those of the linguistic subsystem. @sayashk and I contributed to briefly popularizing one of these phrases ("bullshit generator") when ChatGPT was released, but we quickly realized that this framing was not that helpful and stopped using it.
+
+**Quote** · <https://x.com/i/status/2071933491864883429>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@asymmetricinfo · 2026-06-30T12:26:53+00:00](<https://x.com/i/status/2071933491864883429>) · Quoted by [@random_walker](<https://x.com/i/status/2071968136161583123>)
+
+<!-- radar-text quote_post.text -->
+> Phrases that make me stop reading whatever you've written about AI: "Stochastic parrots", "Plausibility engines", "autocomplete on steroids", "fancy pattern matching". They suggest you are merely regurgitating shallow critics who haven't updated their views since 2023.
+
 ## [@Etched · 2026-06-30T15:00:09+00:00](<https://x.com/i/status/2071972062202343590>)
 
 <!-- radar-post {"author":{"handle":"Etched","id":"1781914021760991232","name":"Etched"},"kind":"repost","links":["https://t.co/FLccrkLTza"],"media":[{"height":1080,"id":"2071972058494599168","type":"photo","url":"https://pbs.twimg.com/media/HMEfnAMbAAAlKme.jpg","width":1920}],"post_id":"2071972062202343590","post_url":"https://x.com/i/status/2071972062202343590","posted_at":"2026-06-30T15:00:09+00:00","repost_time":null,"reposted_by":[{"handle":"karpathy","id":"33836629","name":"Andrej Karpathy"}]} -->
@@ -98853,6 +99482,23 @@
 [![Photo 1](<https://pbs.twimg.com/media/HMEOVOAXQAAnPqi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMEOVOAXQAAnPqi.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HMEOVOAXQAAnPqi?format=jpg&amp;name=orig>)
+
+## [@SadhikaMalladi · 2026-06-30T16:57:35+00:00](<https://x.com/i/status/2072001614085591500>)
+
+<!-- radar-post {"author":{"handle":"SadhikaMalladi","id":"1532167008074227713","name":"Sadhika Malladi"},"kind":"repost","links":["https://t.co/XQmpjiiUVn","https://t.co/oxWOm6f8tE","https://undertheassumptions.substack.com/p/the-optimizer-that-outlived-its-proof"],"media":[{"height":941,"id":"2072001397500055552","type":"photo","url":"https://pbs.twimg.com/media/HME6SwgakAA-Ao7.jpg","width":1672}],"post_id":"2072001614085591500","post_url":"https://x.com/i/status/2072001614085591500","posted_at":"2026-06-30T16:57:35+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I am starting a blog about deep learning theory and its value to practitioners! First post is about Adam, broken convergence proofs, and what theory can contribute when stuff just works anyways without it. Subscribe on Substack if you like it! https://t.co/oxWOm6f8tE https://t.co/XQmpjiiUVn
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/XQmpjiiUVn> · <https://t.co/oxWOm6f8tE> · <https://undertheassumptions.substack.com/p/the-optimizer-that-outlived-its-proof>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HME6SwgakAA-Ao7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HME6SwgakAA-Ao7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HME6SwgakAA-Ao7?format=jpg&amp;name=orig>)
 
 ## [@Democracy_fev64 · 2026-06-30T17:03:56+00:00](<https://x.com/i/status/2072003211691475036>)
 
@@ -99068,6 +99714,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HMF3FfjXUAA6VcD?format=jpg&amp;name=orig>)
 
+## [@nityndg · 2026-06-30T22:46:55+00:00](<https://x.com/i/status/2072089528634900776>)
+
+<!-- radar-post {"author":{"handle":"nityndg","id":"1798346290444611584","name":"Nitya Nadgir"},"kind":"repost","links":["https://t.co/jBCUmDp6w8"],"media":[{"height":1014,"id":"2072069815527669760","type":"photo","url":"https://pbs.twimg.com/media/HMF4hNhWAAARqQ9.jpg","width":1920}],"post_id":"2072089528634900776","post_url":"https://x.com/i/status/2072089528634900776","posted_at":"2026-06-30T22:46:55+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Can AI agents help researchers reproduce research more quickly? We conducted an uplift study. The answer is yes: researchers reproduced papers &amp;gt; 2x faster using Codex with GPT-5.4 xhigh. In a new paper, we show many other results. https://t.co/jBCUmDp6w8
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/jBCUmDp6w8>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMF4hNhWAAARqQ9?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMF4hNhWAAARqQ9.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMF4hNhWAAARqQ9?format=jpg&amp;name=orig>)
+
 ## [@Kenntnis22 · 2026-07-01T00:01:21+00:00](<https://x.com/i/status/2072108260929290322>)
 
 <!-- radar-post {"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"repost","post_id":"2072108260929290322","post_url":"https://x.com/i/status/2072108260929290322","posted_at":"2026-07-01T00:01:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Kenntnis22","id":"1535701819812462600","name":"Iggie🚁"},"kind":"original","links":["https://t.co/e1YN75rThq"],"media":[{"height":2048,"id":"2072091262279155712","type":"photo","url":"https://pbs.twimg.com/media/HMGMBk5XAAAyRbn.jpg","width":828}],"post_id":"2072091266339209720","post_url":"https://x.com/i/status/2072091266339209720","posted_at":"2026-06-30T22:53:50+00:00"},"quotes":"https://x.com/i/status/2072091266339209720","repost_time":null,"reposted_by":[{"handle":"22HomoPoliticus","id":"1509939466101825542","name":"Ignatius Lee"}]} -->
@@ -99171,6 +99834,54 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2072275688720355328/img/vOF5VexAfEwIXQBw.jpg>)](<https://video.twimg.com/amplify_video/2072275688720355328/vid/avc1/640x352/9W5n-MteLAvN5xCm.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2072275688720355328/vid/avc1/640x352/9W5n-MteLAvN5xCm.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2072275688720355328/img/vOF5VexAfEwIXQBw.jpg>)
+
+## [@steverab · 2026-07-01T13:42:42+00:00](<https://x.com/i/status/2072314958570803267>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","links":["http://FAR.AI","https://arxiv.org/abs/2602.16666","https://arxiv.org/abs/2605.08545","https://arxiv.org/abs/2605.20520","https://arxiv.org/abs/2606.26158","https://icml.cc/virtual/2026/invited-talk/67274","https://t.co/2xKsB4oMaU","https://t.co/D3wwI18H7o","https://t.co/HAKHzASrOZ","https://t.co/NtEyYrSlF9","https://t.co/StcdxiRuXi","https://t.co/iBxqhTQmVf","https://t.co/nq9iJtBGLs","https://t.co/qAO4ZjhZxX","https://t.co/tTblfaNqld","https://t.co/uQCpPIiXSJ","https://t.co/w7Pphsd6ko","https://www.far.ai/events/event-list/seoul-alignment-workshop-2026","https://x.com/PKirgis/status/2054368127677509985","https://x.com/nityndg/status/2072089528634900776","https://x.com/sayashk/status/2044835523198370272","https://x.com/steverab/status/2062890225144135800"],"media":[{"height":2725,"id":"2072309046351101952","type":"photo","url":"https://pbs.twimg.com/media/HMJSGRyWAAAKrxv.jpg","width":4096}],"post_id":"2072314958570803267","post_url":"https://x.com/i/status/2072314958570803267","posted_at":"2026-07-01T13:42:42+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2072089528634900776","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> 📣 I'll be in Seoul next week to present one main conference paper and four workshop papers at ICML! I'll also be on a panel at the https://t.co/D3wwI18H7o alignment workshop! Reach out if you are around and want to chat about uncertainty, reliability, or AI evals!😊
+>
+> Details⬇️
+>
+> 📄Paper 1: Towards a Science of AI Agent Reliability
+> 📍Main conference: Thursday (July 9) • 14:30–16:15 in Hall A • Poster #3408
+> 📍Workshop on Failure Modes in Agentic AI (FAGEN): Friday (July 10) • 10:10–11:00 and 14:40–15:30 in Grand Ballroom 104-105
+> 🔗https://t.co/HAKHzASrOZ
+> 🧵https://t.co/uQCpPIiXSJ
+>
+> 📄Paper 2: Log Analysis is Necessary for Credible Evaluation of AI Agents
+> 📍Workshop on Failure Modes in Agentic AI (FAGEN): Friday (July 10) • 10:10–11:00 and 14:40–15:30 in Grand Ballroom 104-105
+> 🔗https://t.co/2xKsB4oMaU
+> 🧵https://t.co/StcdxiRuXi
+>
+> 📄Paper 3: Open-World Evaluations for Measuring Frontier AI Capabilities
+> 📍Workshop on Agents in the Wild (AIWILD): Saturday (July 11) • 11:10–12:00 and 16:10–17:00 in Hall B2
+> 🔗https://t.co/nq9iJtBGLs
+> 🧵https://t.co/tTblfaNqld
+>
+> 📄Paper 4: Life After Benchmark Saturation: A Case Study of CORE-Bench
+> 📍Workshop on Agents in the Wild (AIWILD): Saturday (July 11) • 11:10–12:00 and 16:10–17:00 in Hall B2
+> 🔗https://t.co/NtEyYrSlF9
+> 🧵https://t.co/w7Pphsd6ko
+>
+> 🗣️Panel on the AI capability–reliability gap
+> 📍https://t.co/D3wwI18H7o Seoul Alignment Workshop: Monday (July 6)
+> 🔗https://t.co/iBxqhTQmVf
+>
+> Also, my advisor @random_walker is going to deliver a keynote on Thursday (July 9) at 13:30 in Hall C: https://t.co/qAO4ZjhZxX. Don't miss it!
+
+**Quote** · <https://x.com/i/status/2072089528634900776> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <http://FAR.AI> · <https://arxiv.org/abs/2602.16666> · <https://arxiv.org/abs/2605.08545> · <https://arxiv.org/abs/2605.20520> · <https://arxiv.org/abs/2606.26158> · <https://icml.cc/virtual/2026/invited-talk/67274> · <https://t.co/2xKsB4oMaU> · <https://t.co/D3wwI18H7o> · <https://t.co/HAKHzASrOZ> · <https://t.co/NtEyYrSlF9> · <https://t.co/StcdxiRuXi> · <https://t.co/iBxqhTQmVf> · <https://t.co/nq9iJtBGLs> · <https://t.co/qAO4ZjhZxX> · <https://t.co/tTblfaNqld> · <https://t.co/uQCpPIiXSJ> · <https://t.co/w7Pphsd6ko> · <https://www.far.ai/events/event-list/seoul-alignment-workshop-2026> · <https://x.com/PKirgis/status/2054368127677509985> · <https://x.com/nityndg/status/2072089528634900776> · <https://x.com/sayashk/status/2044835523198370272> · <https://x.com/steverab/status/2062890225144135800>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMJSGRyWAAAKrxv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMJSGRyWAAAKrxv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMJSGRyWAAAKrxv?format=jpg&amp;name=orig>)
 
 ## [@vipulved · 2026-07-01T14:07:48+00:00](<https://x.com/i/status/2072321276094673083>)
 
@@ -99308,6 +100019,30 @@
 [![Photo 4](<https://pbs.twimg.com/media/HMIo9BhXwAAOPNA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMIo9BhXwAAOPNA.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HMIo9BhXwAAOPNA?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-07-01T17:42:16+00:00](<https://x.com/i/status/2072375245969719374>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://icml.cc/virtual/2026/invited-talk/67274","https://t.co/rYHlxPGEXY"],"media":[{"alt_text":"Emerging trends in AI agent evaluation\nAbstract\nAI evaluation used to be relatively straightforward: researchers created benchmarks and AI developers reported accuracy figures on selected benchmarks. With the rise of agents, this approach has broken down in three ways. First, the complexity of their behavior has necessitated many improvements to measurement methodology, scientific rigor, and evaluation infrastructure. Second, their deployment in economically relevant, sometimes high-stakes scenarios has expanded the scope of evaluation from the lab to the field. Finally, evaluation has emerged as a distinct community, with independence from the AI labs as a key goal. We survey about 30 trends across the above three dimensions—the “How,” “What,” and “Who” of AI agent evaluation. Our goal is to consolidate best practices and identify areas where evaluation practices have not yet caught up.\n","height":678,"id":"2072373377046605824","type":"photo","url":"https://pbs.twimg.com/media/HMKMm0TW8AA37Qe.png","width":1258}],"post_id":"2072375245969719374","post_url":"https://x.com/i/status/2072375245969719374","posted_at":"2026-07-01T17:42:16+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2072314958570803267","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> 📢 1) We have a few papers that advance the state of the art of AI agent evaluation. Details and links in Stephan's post.
+>
+> 2) AI agent evaluation has quickly become a distinct discipline. We're working on a paper titled "Emerging trends in AI agent evaluation" that extracts best practices for this community.
+>
+> 3) I'm giving an invited talk at ICML, addressing anxiety about supposedly imminent Recursive Self Improvement and the question of what will remain for humans to work on (especially scientists, researchers, software engineers). I hope to make it provocative but cautiously optimistic. https://t.co/rYHlxPGEXY
+> (I also plan to share the ideas from the talk as essays on the AI as Normal Technology newsletter.)
+
+**Quote** · <https://x.com/i/status/2072314958570803267> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://icml.cc/virtual/2026/invited-talk/67274> · <https://t.co/rYHlxPGEXY>
+
+**Media**
+
+[![Emerging trends in AI agent evaluation Abstract AI evaluation used to be relatively straightforward: researchers created benchmarks and AI developers reported accuracy figures on selected benchmarks. With the rise of agents, this approach has broken down in three ways. First, the complexity of their behavior has necessitated many improvements to measurement methodology, scientific rigor, and evaluation infrastructure. Second, their deployment in economically relevant, sometimes high-stakes scenarios has expanded the scope of evaluation from the lab to the field. Finally, evaluation has emerged as a distinct community, with independence from the AI labs as a key goal. We survey about 30 trends across the above three dimensions—the “How,” “What,” and “Who” of AI agent evaluation. Our goal is to consolidate best practices and identify areas where evaluation practices have not yet caught up.](<https://pbs.twimg.com/media/HMKMm0TW8AA37Qe?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HMKMm0TW8AA37Qe.png>)
+
+[Original image](<https://pbs.twimg.com/media/HMKMm0TW8AA37Qe?format=png&amp;name=orig>)
 
 ## [@claudeai · 2026-07-01T19:31:06+00:00](<https://x.com/i/status/2072402636813607381>)
 
@@ -99477,6 +100212,56 @@
 <!-- radar-text quote_post.quote_post.quote_post.text -->
 > The White House is accelerating plans to announce the new AI model standards and guidance, including the new benchmark co-designed with Anthropic, they could arrive as soon as next week according to the Financial Times.
 
+## [@curl_justin · 2026-07-02T15:10:34+00:00](<https://x.com/i/status/2072699459721724179>)
+
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","post_id":"2072699459721724179","post_url":"https://x.com/i/status/2072699459721724179","posted_at":"2026-07-02T15:10:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","media":[{"height":662,"id":"2072661063842103296","type":"photo","url":"https://pbs.twimg.com/media/HMOSQZIXgAAgI8x.jpg","width":1200}],"post_id":"2072661731357204695","post_url":"https://x.com/i/status/2072661731357204695","posted_at":"2026-07-02T12:40:39+00:00"},"quotes":"https://x.com/i/status/2072661731357204695","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Can agents answer real open research questions with a $3K compute budget?
+>
+> Such a cool experiment designed to eliminate contamination (models having access to test data, which leads to overestimates in performance).
+>
+> Very excited to see the results!
+
+**Quote** · <https://x.com/i/status/2072661731357204695>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-07-02T12:40:39+00:00](<https://x.com/i/status/2072661731357204695>) · Quoted by [@curl_justin](<https://x.com/i/status/2072699459721724179>)
+
+<!-- radar-text quote_post.text -->
+> Update on our long-horizon AI R&amp;D evals: In April, we launched CRUX, a project to regularly run open-world evaluations. These long, messy, real-world tests of what AI agents can actually do. Our second evaluation is underway, and we ask: AI agents automate AI research?
+>
+> There is a lot of interest in studying AI research automation. But most of the systems built so far follow one of three patterns.&#32;
+>
+> 1) keep a human in the loop to guide the agent and course-correct along the way. 2) focus on narrow problems where ground truth is clear and progress is easy to verify, as in AutoResearch. 3) use scaffolds engineered for one specific type of research question, so strong results may say more about the scaffold than about the agent's general research ability.
+>
+> These efforts are helpful, but a lot of AI research is much broader. Success is not immediately clear or verifiable. Researchers need to test and reject promising hypotheses, backtrack, consider new or unconventional approaches, and do a lot more to make progress on answering research questions.&#32;
+>
+> In CRUX #2, we are trying to test whether agents can answer novel, open-ended AI research questions.
+>
+> - One major risk in such a task is contamination. We want the agent to have access to the internet and all the tools it needs to solve the task, so we can't use research questions from publicly available papers. At the same time, we want high quality papers to serve as the source of challenging research questions.
+>
+> - To address this, we partnered with AI researchers from UKAISI, UToronto, Princeton, and other institutions who have written high-quality papers that aren’t yet public, so there’s no risk of contamination.
+>
+> - The authors pose open-ended research questions without giving away answers. The agent must produce a NeurIPS-quality paper and a reproducible codebase, which the authors of the papers then review.
+>
+> - We built a general-purpose scaffold on OpenClaw and Opus 4.8. (We would have loved to use Fable 5, but given the filters on AI R&amp;D capabilities, we don't want to confound results.)
+>
+> - Agents get generous resource budgets set in consultation with the original authors, such as access to VMs, GPUs, and any other compute needed to answer the question. They also have $3,000 in API credits per paper. We evaluate them on week-long time horizons to make progress on answering the research question, far more than typical agent evals.
+>
+> - The agent needs to manage its own budget. It can track its spend and stay within its limits, and it can modify its scaffold and reasoning effort as it sees fit.
+>
+> - In addition to the final artifacts, such as the paper's code, we are also evaluating the agent's trajectories in depth.
+>
+> When we announced CRUX, we planned to conduct an open-world eval every month. Given the scope and ambition of this project, we have spent a lot more time making sure we are confident in our setup and results. That said, the early results we have are exciting, and we look forward to sharing them soon.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMOSQZIXgAAgI8x?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMOSQZIXgAAgI8x.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMOSQZIXgAAgI8x?format=jpg&amp;name=orig>)
+
 ## [@Jifengbooks · 2026-07-02T15:23:03+00:00](<https://x.com/i/status/2072702601825587324>)
 
 <!-- radar-post {"author":{"handle":"Jifengbooks","id":"1825326157635473409","name":"JF Books 季風書園 | 季风书店"},"kind":"repost","post_id":"2072702601825587324","post_url":"https://x.com/i/status/2072702601825587324","posted_at":"2026-07-02T15:23:03+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2072681706939687301","repost_time":null,"reposted_by":[{"handle":"lilaoshizuikeai","id":"1586332050528915457","name":"Lee1ng"}]} -->
@@ -99589,6 +100374,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HMP3a_gWAAEGe9Q?format=jpg&amp;name=orig>)
 
+## [@steverab · 2026-07-02T20:25:49+00:00](<https://x.com/i/status/2072778791877742638>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","post_id":"2072778791877742638","post_url":"https://x.com/i/status/2072778791877742638","posted_at":"2026-07-02T20:25:49+00:00","quote_context":"inline","quote_post":{"author":{"handle":"farairesearch","id":"1623415434635792384","name":"FAR.AI"},"kind":"original","media":[{"height":1200,"id":"2072757223407640576","type":"photo","url":"https://pbs.twimg.com/media/HMPptnbWYAAi9S6.jpg","width":1200}],"post_id":"2072757227400700397","post_url":"https://x.com/i/status/2072757227400700397","posted_at":"2026-07-02T19:00:07+00:00"},"quotes":"https://x.com/i/status/2072757227400700397","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Very excited to discuss the capability-reliability gap in agentic AI at the @farairesearch Seoul Alignment Workshop next week!
+
+**Quote** · <https://x.com/i/status/2072757227400700397>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@farairesearch · 2026-07-02T19:00:07+00:00](<https://x.com/i/status/2072757227400700397>) · Quoted by [@steverab](<https://x.com/i/status/2072778791877742638>)
+
+<!-- radar-text quote_post.text -->
+> Confirmed for Seoul Alignment Workshop: @steverab (@Princeton), on the opening panel on the capability-reliability gap.
+> He works on when machine learning systems can be trusted: uncertainty, calibration, knowing when a model should abstain. The premise underneath it: a capable system and a dependable one are not the same, and the gap has to be measured, not assumed.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMPptnbWYAAi9S6?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMPptnbWYAAi9S6.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMPptnbWYAAi9S6?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-07-02T21:19:01+00:00](<https://x.com/i/status/2072792182713409906>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","media":[{"alt_text":"\n\nDeadline driven\nValue driven\nUnit of work\nPapers\nProjects (long-term agendas that last 3-5 years)\nSource of discipline\nExternal\nInternal—requires willpower, creating structure for oneself\nWhat is prioritized\nWhatever is close to deadlines\nWhat’s most valuable; requires a theory of value\nCoordination mechanism\nDeadline as a forcing function\nGood project management skills\nQuality bar\nWhatever gets past peer review\nIndependent assessment of quality\nMotivation\nBrownie points from getting papers in\nMaking the world better\nProject selection\nSay yes promiscuously; drop things that don’t get done for the deadline or if reviews are terrible\nHighly selective; explicit go/no-go decision; commit to finishing things that are started\nStakes\nLow — affects only the research community\nHigh — affects real people\nEndpoint\nPaper gets accepted/published\nThe paper is just documentation, not the output, much less the outcome. Projects last years\nFeedback signal\nMeeting deadlines + paper acceptance. Fast, b","height":1572,"id":"2072792018326081536","type":"photo","url":"https://pbs.twimg.com/media/HMQJW8mXUAAiJx8.png","width":2930}],"post_id":"2072792182713409906","post_url":"https://x.com/i/status/2072792182713409906","posted_at":"2026-07-02T21:19:01+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> At the start of my research career I operated in a deadline-driven mode because that's what most researchers seemed to do. Gradually I discovered the value-driven way of working. I'm glad I had a supportive advisor who didn't make me chase deadlines. It took me 20 years to fully embrace the switch — it requires developing a long-term vision, willpower to create structure without deadline pressure, a theory of value, project management skills, good taste, the willingness to turn projects down, brutal honesty about whether our work is any good (even if it gets published), and a lot more. But there is no going back!
+
+**Reposted by** @sayashk · repost time unknown
+
+**Media**
+
+[![Deadline driven Value driven Unit of work Papers Projects (long-term agendas that last 3-5 years) Source of discipline External Internal—requires willpower, creating structure for oneself What is prioritized Whatever is close to deadlines What’s most valuable; requires a theory of value Coordination mechanism Deadline as a forcing function Good project management skills Quality bar Whatever gets past peer review Independent assessment of quality Motivation Brownie points from getting papers in Making the world better Project selection Say yes promiscuously; drop things that don’t get done for the deadline or if reviews are terrible Highly selective; explicit go/no-go decision; commit to finishing things that are started Stakes Low — affects only the research community High — affects real people Endpoint Paper gets accepted/published The paper is just documentation, not the output, much less the outcome. Projects last years Feedback signal Meeting deadlines + paper acceptance. Fast, b](<https://pbs.twimg.com/media/HMQJW8mXUAAiJx8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HMQJW8mXUAAiJx8.png>)
+
+[Original image](<https://pbs.twimg.com/media/HMQJW8mXUAAiJx8?format=png&amp;name=orig>)
+
 ## [@TransluceAI · 2026-07-02T22:16:33+00:00](<https://x.com/i/status/2072806660083761630>)
 
 <!-- radar-post {"author":{"handle":"TransluceAI","id":"1844990000754196482","name":"Transluce"},"kind":"repost","link_card":{"title":"Transluce Careers","url":"https://jobs.gem.com/transluce/am9icG9zdDoq-FKTd-JXCK4eCHw1wzGA"},"links":["https://jobs.gem.com/transluce/am9icG9zdDoq-FKTd-JXCK4eCHw1wzGA","https://t.co/z0LwupGoe9"],"post_id":"2072806660083761630","post_url":"https://x.com/i/status/2072806660083761630","posted_at":"2026-07-02T22:16:33+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -99670,6 +100493,45 @@
 **Reposted by** @Zhongxing_Sun, @karpathy · repost time unknown
 
 **Links** · <https://t.co/QPS5ccWZox> · <https://www.youtube.com/watch?v=rTc2_-1KuRE>
+
+## [@HappyHomesCool · 2026-07-03T14:43:59+00:00](<https://x.com/i/status/2073055154627297642>)
+
+<!-- radar-post {"author":{"handle":"HappyHomesCool","id":"1397335399928795137","name":"HappyHomeschoolAdventures"},"kind":"repost","links":["http://aisnakeoil.com","https://bit.ly/AISnakeOil-HHA","https://t.co/hrTjCxsceP","https://t.co/lCeEISpkmz"],"media":[{"height":1600,"id":"2073041245979734016","type":"photo","url":"https://pbs.twimg.com/media/HMTsB59a8AAWy9I.jpg","width":1147},{"height":956,"id":"2073041245950390272","type":"photo","url":"https://pbs.twimg.com/media/HMTsB52bMAAhFhp.jpg","width":1200},{"height":1011,"id":"2073053253240311808","type":"photo","url":"https://pbs.twimg.com/media/HMT280fbUAARQkl.jpg","width":1200}],"post_id":"2073055154627297642","post_url":"https://x.com/i/status/2073055154627297642","posted_at":"2026-07-03T14:43:59+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> When the @PrincetonUPress recently sent out an email about a sale on their math &amp; computer science books, I decided to share it with Kaia &amp; Noah.  AI Snake Oil is the book they both chose.  Noah patiently waited all day yesterday for it to arrive, and when it finally did last night, I couldn't give it to him.&#32;&#32;
+>
+> What started out as a glance, turned into me deeply involved in a book I couldn't put down.  From the opening paragraph where the umbrella term AI is explained with an analogy to the word vehicle, to the dozens of examples of how various types of AI can be harmful or helpful, and whether they work or are simply Snake Oil, the book was impossible to close.&#32;&#32;
+>
+> I felt transported back into the computer science classroom where some of the best that academia has to offer reside.  It's a place where analogies and storytelling break down complicated concepts into engaging lessons, and students realize you can transform a blank canvas into anything you want, using creativity, problem-solving skills, and the right tools.  Contrary to popular belief, computer science professors don't just speak in code.
+>
+> Reading about software developer Thomas Ptacek's personal testing of ChatGPT by asking it to write a biblical verse explaining how to remove a PB&amp;J from a VCR, and ChatGPT's results, was hysterical and an excellent story for someone interested in generative AI, software development, testing, etc.  Finding out that lawyers were, at one point, banned from Madison Square Garden using facial recognition software is another example people will remember as they learn more about various types of AI, whether they're harmful, and whether or not they work.
+>
+> I can't wait to give this book to Noah and Kaia today.  I really hope it fuels their current interests and/or opens new doors for them.  That's what computer science really means to me.  It's a series of unending doors that teach you how to pick any lock and will take you wherever you wanna go.
+>
+> Using this book to teach? They have additional resources on their website:  https://t.co/lCeEISpkmz
+>
+> #affiliate
+> https://t.co/hrTjCxsceP
+> @random_walker @sayashk
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <http://aisnakeoil.com> · <https://bit.ly/AISnakeOil-HHA> · <https://t.co/hrTjCxsceP> · <https://t.co/lCeEISpkmz>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMTsB59a8AAWy9I?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMTsB59a8AAWy9I.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMTsB59a8AAWy9I?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HMTsB52bMAAhFhp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMTsB52bMAAhFhp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMTsB52bMAAhFhp?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HMT280fbUAARQkl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMT280fbUAARQkl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMT280fbUAARQkl?format=jpg&amp;name=orig>)
 
 ## [@noahduck283 · 2026-07-04T00:23:51+00:00](<https://x.com/i/status/2073201084441731089>)
 
@@ -100803,6 +101665,37 @@
 
 [Original image](<https://pbs.twimg.com/media/HMpQ7u6XUAEn1EX?format=jpg&amp;name=orig>)
 
+## [@random_walker · 2026-07-07T19:36:46+00:00](<https://x.com/i/status/2074578389516878201>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2074578389516878201","post_url":"https://x.com/i/status/2074578389516878201","posted_at":"2026-07-07T19:36:46+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2074472936627376363","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> It's been an amazing six years. I'm thrilled that Sayash will be starting his own group and soaring to new heights. This is the part where I would talk about how bittersweet it is, but that's tempered by the fact that we'll continue to collaborate — we're starting something together with @RishiBommasani. Watch for an announcement soon!
+
+**Quote** · <https://x.com/i/status/2074472936627376363> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+## [@PrincetonCITP · 2026-07-07T19:52:58+00:00](<https://x.com/i/status/2074582465943949680>)
+
+<!-- radar-post {"author":{"handle":"PrincetonCITP","id":"106736911","name":"Princeton Center for Information Technology Policy"},"kind":"repost","link_card":{"title":"Computer scientist on why he believes mass layoffs due to AI is a 'convenient excuse'","url":"https://www.npr.org/transcripts/nx-s1-5864243"},"links":["https://t.co/0VcDKRinSP","https://www.npr.org/transcripts/nx-s1-5864243"],"post_id":"2074582465943949680","post_url":"https://x.com/i/status/2074582465943949680","posted_at":"2026-07-07T19:52:58+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Is AI really the reason why companies are laying off workers? Recently, Sayash Kapoor (@sayashk) spoke to @NPR's @NPRinskeep to give his take on why these layoffs might be a "convenient excuse" for many of these companies:
+>
+> https://t.co/0VcDKRinSP
+>
+> @Princeton @PrincetonCS
+
+**Reposted by** @sayashk · repost time unknown
+
+**Computer scientist on why he believes mass layoffs due to AI is a 'convenient excuse'**
+
+<!-- radar-text link_card.description -->
+> NPR's Steve Inskeep asks Princeton computer scientist Sayash Kapoor about his assertions that AI won't lead to mass layoffs.
+
+**Links** · <https://t.co/0VcDKRinSP> · <https://www.npr.org/transcripts/nx-s1-5864243>
+
 ## [@ben_j_todd · 2026-07-07T21:05:53+00:00](<https://x.com/i/status/2074600818154618890>)
 
 <!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/JJ2XqrfPlH"],"media":[{"height":1046,"id":"2074600501358780416","type":"photo","url":"https://pbs.twimg.com/media/HMp2Kg5WYAA3bza.jpg","width":1144}],"post_id":"2074600818154618890","post_url":"https://x.com/i/status/2074600818154618890","posted_at":"2026-07-07T21:05:53+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
@@ -101455,6 +102348,15 @@
 
 [Video](<https://video.twimg.com/amplify_video/2075249313014317057/vid/avc1/1920x1080/xZApjGYamzAJBOSb.mp4>) · [Cover](<https://pbs.twimg.com/media/HMzYzrcXMAAeKQI.jpg>)
 
+## [@pattpatt_liu · 2026-07-09T17:40:10+00:00](<https://x.com/i/status/2075273821976731899>)
+
+<!-- radar-post {"author":{"handle":"pattpatt_liu","id":"2772625377","name":"Patty Liu"},"kind":"repost","post_id":"2075273821976731899","post_url":"https://x.com/i/status/2075273821976731899","posted_at":"2026-07-09T17:40:10+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> AI-fabricated case citations continue to show up in courts, but can AI also automatically flag hallucinated legal citations to reduce the verification burden? In our new paper (accepted at COLM 2026), we built a benchmark and evaluated several agentic models to find out (1/7)
+
+**Reposted by** @sayashk · repost time unknown
+
 ## [@alxndrdavies · 2026-07-09T18:02:38+00:00](<https://x.com/i/status/2075279477626564933>)
 
 <!-- radar-post {"author":{"handle":"alxndrdavies","id":"1244043124315508741","name":"Xander Davies"},"kind":"repost","links":["https://t.co/GnCfJcs99k"],"media":[{"height":1046,"id":"2075275283163213825","type":"photo","url":"https://pbs.twimg.com/media/HMzb3_AXcAEyw-z.jpg","width":2086}],"post_id":"2075279477626564933","post_url":"https://x.com/i/status/2075279477626564933","posted_at":"2026-07-09T18:02:38+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -101654,6 +102556,24 @@
 > A detailed forecast and recommendation for how the US, China and the rest of the world should navigate superintelligence.
 
 **Links** · <https://ai-2040.com/> · <https://t.co/6X6Kjuv2l7> · <https://t.co/OIly7QxiUs> · <https://www.astralcodexten.com/p/introducing-plan-a>
+
+## [@random_walker · 2026-07-10T09:41:16+00:00](<https://x.com/i/status/2075515688932807119>)
+
+<!-- radar-post {"article":{"created_at":"2026-07-10T09:41:16.000Z","id":"2075513782944624640","modified_at":"2026-07-10T09:41:16.000Z","title":"Up the Stack: How AI’s Escape From the Commodity Trap Risks Enterprise Lock-in "},"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://t.co/gsFPWsWJUG"],"post_id":"2075515688932807119","post_url":"https://x.com/i/status/2075515688932807119","posted_at":"2026-07-10T09:41:16+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/gsFPWsWJUG
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/gsFPWsWJUG>
+
+**Article** · Up the Stack: How AI’s Escape From the Commodity Trap Risks Enterprise Lock-in
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> Our goal in this essay is to move beyond the debate over whether AI is a bubble. We do so in two ways: clearly separating current financials from the question of who captures value in the long run,
 
 ## [@V_brigade_Eric · 2026-07-10T11:28:51+00:00](<https://x.com/i/status/2075542763928793549>)
 
@@ -102229,6 +103149,41 @@
 
 [Original image](<https://pbs.twimg.com/media/HNB3TQtbcAA63rJ?format=jpg&amp;name=orig>)
 
+## [@RonnieChatterji · 2026-07-12T13:28:48+00:00](<https://x.com/i/status/2076297726141284740>)
+
+<!-- radar-post {"author":{"handle":"RonnieChatterji","id":"220582481","name":"Ronnie Chatterji"},"kind":"repost","post_id":"2076297726141284740","post_url":"https://x.com/i/status/2076297726141284740","posted_at":"2026-07-12T13:28:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"quote","post_id":"2075618692994335043","post_url":"https://x.com/i/status/2075618692994335043","posted_at":"2026-07-10T16:30:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"NatPurser","id":"36533962","name":"Nat Purser"},"kind":"original","post_id":"2075614239683912166","post_url":"https://x.com/i/status/2075614239683912166","posted_at":"2026-07-10T16:12:52+00:00"},"quotes":"https://x.com/i/status/2075614239683912166"},"quotes":"https://x.com/i/status/2075618692994335043","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> This is really great advice. It is tempting to try to replicate your academic hero’s career, step-by-step. But the CV doesn’t reveal all the struggles in between and tomorrow’s path will look different than today’s.
+
+**Quote** · <https://x.com/i/status/2075618692994335043>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-07-10T16:30:34+00:00](<https://x.com/i/status/2075618692994335043>) · Quoted by [@RonnieChatterji](<https://x.com/i/status/2076297726141284740>)
+
+<!-- radar-text quote_post.text -->
+> One of the best pieces of advice I got during my PhD was that there are no repeatable paths in academia. This might sound daunting because of the lack of certainty. But once you internalize it, it is actually incredibly freeing!&#32;
+>
+> You don't need to participate in career games that don't interest you. You can choose to work on projects that are aligned with *your* values rather than your institution's. And because you're working on things you deeply believe in, there's much more likelihood that you'll do impactful things.
+>
+> Like so many other things I learned, this was advice by @random_walker. I would even extend it beyond academia: there are no repeatable paths when transformative technologies like AI are being deployed; even career paths otherwise considered "safe" will undergo massive structural changes. Might as well lean into it.
+
+**Quote** · <https://x.com/i/status/2075614239683912166>
+
+#### [@NatPurser · 2026-07-10T16:12:52+00:00](<https://x.com/i/status/2075614239683912166>) · Quoted by [@sayashk](<https://x.com/i/status/2075618692994335043>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> unsolicited advice to college students and recent grads, after lots of recent coffees w/ people entering the job market:
+>
+> the most accomplished person you know may not have the most relevant career advice for you. they can offer immense wisdom ofc, but you should also seek out successful people in their late 20s / 30s who’ve been successful in the current job market.
+>
+> for example, students often tell me that their parents or an older, tenured professor have encouraged them to pursue academia because they’re bookish, intellectually curious, etc. and that may be sincere advice! — but it’s coming from someone who hasn’t confronted the relevant job market in decades.
+>
+> you can’t look at someone’s linkedin trajectory and assume trying to replicate it would pan out the same way now.&#32;
+>
+> ok good luck and godspeed.
+
 ## [@wanghandd · 2026-07-12T15:47:56+00:00](<https://x.com/i/status/2076332742027989312>)
 
 <!-- radar-post {"author":{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"},"kind":"repost","links":["https://t.co/VN5y4ve9ZG"],"media":[{"duration":6.262,"format":"video/mp4","height":480,"id":"2076257828688244736","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2076257828688244736/img/k1zGAiFzWlunxvjN.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2076257828688244736/vid/avc1/856x480/8wSSyRGzWBRqwByF.mp4","width":856}],"post_id":"2076332742027989312","post_url":"https://x.com/i/status/2076332742027989312","posted_at":"2026-07-12T15:47:56+00:00","repost_time":null,"reposted_by":[{"handle":"wanghandd","id":"2706106326","name":"Wang Han 王涵🇺🇦🇺🇸🇹🇼"}]} -->
@@ -102631,6 +103586,48 @@
 **Quote** · <https://x.com/i/status/2076723049609801995> · archived separately
 
 **Reposted by** @joel_bkr · repost time unknown
+
+## [@random_walker · 2026-07-13T19:17:16+00:00](<https://x.com/i/status/2076747808452083744>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://t.co/vNgRJCL57B","https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides/"],"media":[{"height":675,"id":"2076747587034431488","type":"photo","url":"https://pbs.twimg.com/media/HNIW7WVWQAAkt8P.jpg","width":1200}],"post_id":"2076747808452083744","post_url":"https://x.com/i/status/2076747808452083744","posted_at":"2026-07-13T19:17:16+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I had the honor of giving a keynote at the International Conference on Machine Learning in Seoul last week titled “What will be left for us to work on?” I addressed the widespread anxiety about how we should adapt as AI capabilities increase. I was thrilled by the talk’s reception, so I have made my slides available, annotated with a lightly edited transcript: https://t.co/vNgRJCL57B
+>
+> I made three arguments. First, the "AI as Normal Technology" framework is a correct and useful as a way to think about AI’s impacts, unless and until there is some future discontinuity such as through recursive self-improvement. Second, even though we should take recursive self-improvement seriously, there is no milestone that companies might achieve in the lab that will suddenly put us all out of work. Third and finally, jobs of the future will be radically different, and a lot of adaptation will be needed. I shared my thinking about what this might look like and ended with a vision of human/AI “co-superintelligence”.
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/vNgRJCL57B> · <https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides/>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNIW7WVWQAAkt8P?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNIW7WVWQAAkt8P.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HNIW7WVWQAAkt8P?format=jpg&amp;name=orig>)
+
+## [@curl_justin · 2026-07-13T21:34:41+00:00](<https://x.com/i/status/2076782391734259824>)
+
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","media":[{"height":764,"id":"2076779745761697792","type":"photo","url":"https://pbs.twimg.com/media/HNI0LO7aIAAamtW.png","width":1518}],"post_id":"2076782391734259824","post_url":"https://x.com/i/status/2076782391734259824","posted_at":"2026-07-13T21:34:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2076747808452083744","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> This is the slide I wish everyone who agreed with "AI as Normal Technology" saw.
+>
+> Normal does NOT mean boring, uneventful, or non-transformative. Treating AI as normal means treating it like the MOST transformative technologies in human history.
+>
+> People who treat it as a slogan and claim we don't need to think about AI's impacts are missing the point. On my read, AI as Normal Technology's most valuable contribution is as a call to action.&#32;
+>
+> It's saying that many of the constraints shaping societal transformation are external to the models themselves. This means there are many more levers we can pull to shape AI's trajectory.
+
+**Quote** · <https://x.com/i/status/2076747808452083744> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNI0LO7aIAAamtW?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HNI0LO7aIAAamtW.png>)
+
+[Original image](<https://pbs.twimg.com/media/HNI0LO7aIAAamtW?format=png&amp;name=orig>)
 
 ## [@DKokotajlo · 2026-07-13T23:10:30+00:00](<https://x.com/i/status/2076806505261883888>)
 
@@ -103075,6 +104072,25 @@
 > Even if we solve these hard technical challenges, there will be further complex economic and philosophical questions to tackle: what sorts of new economic models will be needed to help everyone thrive in a post-scarcity world? What values do we want to live by, what will meaning and purpose be, and how might even the human condition itself change? Resolving these questions obviously cannot and should not be left to technologists alone. It requires every part of society to come together to help define this new chapter.
 >
 > There is both huge excitement and uncertainty around AI, and both are warranted. But the future is not yet written, we must use this precious window before AGI arrives to shape this technology for the benefit of all humanity. What we collectively do now will determine how the next phase of civilisation unfolds. By safely stewarding AGI into the world, we can enter a new golden age of scientific discovery and progress, and usher in a bright future of incredible human flourishing.
+
+## [@keyonV · 2026-07-14T16:48:20+00:00](<https://x.com/i/status/2077072715555487856>)
+
+<!-- radar-post {"author":{"handle":"keyonV","id":"346719335","name":"Keyon Vafa"},"kind":"repost","links":["https://t.co/Eu9IYHL053"],"media":[{"height":800,"id":"2077071901894000640","type":"photo","url":"https://pbs.twimg.com/media/HNM949VWQAAdkh3.jpg","width":1200}],"post_id":"2077072715555487856","post_url":"https://x.com/i/status/2077072715555487856","posted_at":"2026-07-14T16:48:20+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Thrilled to share I'll be joining UC Berkeley next year as an assistant professor in @UCBStatistics and affiliated with @Berkeley_EECS.
+>
+> My research will build methods to test/improve the implicit world models of AI systems, so that they reflect reality and human understanding. https://t.co/Eu9IYHL053
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/Eu9IYHL053>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNM949VWQAAdkh3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNM949VWQAAdkh3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HNM949VWQAAdkh3?format=jpg&amp;name=orig>)
 
 ## [@DigEconLab · 2026-07-14T18:17:02+00:00](<https://x.com/i/status/2077095039399010369>)
 
@@ -103863,6 +104879,31 @@
 
 [Original image](<https://pbs.twimg.com/media/HNPxQYlaQAAk2Vt?format=jpg&amp;name=orig>)
 
+## [@curl_justin · 2026-07-15T17:06:23+00:00](<https://x.com/i/status/2077439648851513418>)
+
+<!-- radar-post {"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"repost","post_id":"2077439648851513418","post_url":"https://x.com/i/status/2077439648851513418","posted_at":"2026-07-15T17:06:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"curl_justin","id":"987171701493383168","name":"justin curl"},"kind":"original","post_id":"2061487477203050563","post_url":"https://x.com/i/status/2061487477203050563","posted_at":"2026-06-01T16:38:09+00:00"},"quotes":"https://x.com/i/status/2061487477203050563","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Update: I’ve joined @AnthropicAI’s new AI &amp; Rule of Law team.
+>
+> We’re tackling questions like:
+> 1. How do we ensure AI agents follow the law?
+> 2. How do we limit AI’s potential to concentrate power (e.g. AI-enabled coups or  mass surveillance)?
+> 3. How can AI empower citizens and strengthen democracy?
+>
+> I’ve said before that these are the most important questions of our time. Delighted to be working on them with @MattBotvinick, @JackClarkSF, and the amazing people at Anthropic.&#32;
+>
+> More soon — there’s no time to waste.
+
+**Quote** · <https://x.com/i/status/2061487477203050563>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@curl_justin · 2026-06-01T16:38:09+00:00](<https://x.com/i/status/2061487477203050563>) · Quoted by [@curl_justin](<https://x.com/i/status/2077439648851513418>)
+
+<!-- radar-text quote_post.text -->
+> So glad there’s a team at Anthropic doing this. Right now, few questions are as important as how we redesign our institutions and legal systems in light of AI
+
 ## [@Turn_Trout · 2026-07-15T17:42:00+00:00](<https://x.com/i/status/2077448610157891734>)
 
 <!-- radar-post {"author":{"handle":"Turn_Trout","id":"1466176799960797186","name":"Alex Turner"},"kind":"repost","links":["https://t.co/dp8V4TQBHb"],"media":[{"height":1072,"id":"2077447134048096256","type":"photo","url":"https://pbs.twimg.com/media/HNSTKWCXEAAilRJ.jpg","width":2048}],"post_id":"2077448610157891734","post_url":"https://x.com/i/status/2077448610157891734","posted_at":"2026-07-15T17:42:00+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -104060,6 +105101,35 @@
 [![Photo 1](<https://pbs.twimg.com/media/HNWHGtLbgAAWCJl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNWHGtLbgAAWCJl.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HNWHGtLbgAAWCJl?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-07-16T13:34:00+00:00](<https://x.com/i/status/2077748585873944873>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"Dispatches from India","url":"https://arjunramani.com/india-dispatch.html"},"links":["https://arjunramani.com/india-dispatch.html","https://newsletter.deenamousa.com/p/ai-could-keep-poor-countries-poor","https://t.co/N4WJ9HK6gX","https://t.co/kPJ3Av3kPQ"],"post_id":"2077748585873944873","post_url":"https://x.com/i/status/2077748585873944873","posted_at":"2026-07-16T13:34:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ShriramKMurthi","id":"951637830","name":"Shriram Krishnamurthi (primary: Bluesky)"},"kind":"original","post_id":"2077734492152774886","post_url":"https://x.com/i/status/2077734492152774886","posted_at":"2026-07-16T12:38:00+00:00"},"quotes":"https://x.com/i/status/2077734492152774886","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> This is one of the most important questions about AI and one that I've thought about. In countries like India, much of the economy is informal — heavily reliant on tacit knowledge that's not written down anywhere, processes never codified, "I know a guy who knows a guy" networks, and pervasive corruption. This underground economy is trapped in a vicious cycle: low wages + extreme illegibility → no incentive for private actors to build AI for their use cases → everything stays informal + low productivity. I don't know if governments and/or NGOs can help break this cycle, but if they can, its impact would easily exceed that of rural electrification. India has successfully built and deployed digital infrastructure for legibility in the past — Aadhaar and UPI — so there is hope.&#32;
+>
+> Two important and depressing readings on related points:&#32;
+>
+> Dispatches from India https://t.co/kPJ3Av3kPQ by @arjun_ramani3. There's a lot in there and I won't try to summarize it, but it helps explain why this project is not just a matter of building technology. "Many of the basic facts needed to operate in Indian society are not recorded anywhere, but rather sit inside the heads of various information brokers who live off the rents from keeping that information private." In other words, codification will be actively resisted by rent seekers who are adapted to the current system.
+>
+> AI could keep poor countries poor https://t.co/N4WJ9HK6gX by @deenamousa. Past waves of technology and globalization benefited poor countries because they got to export the products and services created through their cheap labor. AI probably won't have this effect — it substitutes cheap labor even more cheaply. (Implication: this makes it even more important for them to find ways to use AI to improve their local economies.)
+
+**Quote** · <https://x.com/i/status/2077734492152774886>
+
+**Reposted by** @sayashk · repost time unknown
+
+**Dispatches from India**
+
+<!-- radar-text link_card.description -->
+> What I learned covering the world's biggest country for The Economist
+
+**Links** · <https://arjunramani.com/india-dispatch.html> · <https://newsletter.deenamousa.com/p/ai-could-keep-poor-countries-poor> · <https://t.co/N4WJ9HK6gX> · <https://t.co/kPJ3Av3kPQ>
+
+### [@ShriramKMurthi · 2026-07-16T12:38:00+00:00](<https://x.com/i/status/2077734492152774886>) · Quoted by [@random_walker](<https://x.com/i/status/2077748585873944873>)
+
+<!-- radar-text quote_post.text -->
+> Reading @random_walker made me think: one of the great (and most undersung) achievements of the 20th century was rural electrification. If "AI is the new electricity", what is "rural AIification"? "Rural" here is obviously a metaphor, though it has some literal elements too.
 
 ## [@Research_FRI · 2026-07-16T15:10:30+00:00](<https://x.com/i/status/2077772870655131951>)
 
@@ -104870,6 +105940,22 @@
 
 [Original image](<https://pbs.twimg.com/media/HNmDa7oacAEv0Im?format=jpg&amp;name=orig>)
 
+## [@random_walker · 2026-07-19T17:30:30+00:00](<https://x.com/i/status/2078895266468659338>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"What will be left for us to work on?","url":"https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides/"},"links":["https://t.co/vNgRJCL57B","https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides/"],"post_id":"2078895266468659338","post_url":"https://x.com/i/status/2078895266468659338","posted_at":"2026-07-19T17:30:30+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> What should we do with the time savings enabled by AI? The default approach is to simply produce more output. In my ICML talk, I advocated that we instead reinvest that time into ourselves. We should shift more of our work time from short-term productivity to long-term growth and learning, focusing on skills complementary to what AI will automate. Managing, controlling, evaluating, and directing highly capable AI agents requires very different skills than doing the cognitive heavy lifting ourselves. And as AI enables us to take on ever more ambitious projects, we will need a broader base of substantive knowledge and skills, which demands continual learning. https://t.co/vNgRJCL57B
+
+**Reposted by** @sayashk · repost time unknown
+
+**What will be left for us to work on?**
+
+<!-- radar-text link_card.description -->
+> ICML 2026 invited keynote — slides and edited transcript, presented click-by-click as delivered. Arvind Narayanan, Princeton University.
+
+**Links** · <https://t.co/vNgRJCL57B> · <https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides/>
+
 ## [@Xianzhong_1953 · 2026-07-19T20:46:52+00:00](<https://x.com/i/status/2078944683305447701>)
 
 <!-- radar-post {"author":{"handle":"Xianzhong_1953","id":"912623216899715072","name":"红袍猫后Penny🌊"},"kind":"repost","links":["https://t.co/xgyk2lzmXO"],"media":[{"height":3725,"id":"2078944672928731136","type":"photo","url":"https://pbs.twimg.com/media/HNnlKlGbkAANsMG.jpg","width":1440}],"post_id":"2078944683305447701","post_url":"https://x.com/i/status/2078944683305447701","posted_at":"2026-07-19T20:46:52+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -104968,6 +106054,29 @@
 > ((1+xy)^3 z + y^2 (1+xy) (4+3xy), y + 3 x (1+xy)^2  z + 3 x y^2 (4+3xy), 2 x - 3 x^2 y - x^3 z): \C^3\to \C^3, has jacobian determinant -2, and sends (0, 0, -1/4), (1, -3/2, 13/2), and (-1, 3/2, 13/2) to (-1/4, 0, 0)
 
 **Reposted by** @mooncat_is · repost time unknown
+
+## [@joshua_saxe · 2026-07-20T02:58:17+00:00](<https://x.com/i/status/2079038155542425824>)
+
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","post_id":"2079038155542425824","post_url":"https://x.com/i/status/2079038155542425824","posted_at":"2026-07-20T02:58:17+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> From my reply to @TheZvi's pro-xrisk take on AI 2027/2040 which called me (and others like @ramez , @sebkrier) out on Substack:
+>
+> ... unlike a year or two ago we now have natural experiments that can and should be used to probe many of the 2027/2040 risk assumptions; e.g.
+>
+> * we have coding agents producing code that could have but have not reduced software engineering employment;
+>
+> * these goal-directed, goal-optimized agents -- proven in the lab to do terrible things in clean room experiments -- are entrusted with control of societal scale infrastructure in big tech, where they could have but have not induced misalignment catastrophes beyond a human error baseline
+>
+> * we have models able to do social engineering, and find software vulnerabilities superintelligently, which could be causing chaos, but these capabilities haven't measurably impacted cyber crime, and are helping defenders fix bugs
+>
+> Why?  Because the world begs a different kind of epistemics than is used in the reports; it's more detailed and resilient than the more linear and fragile and spherical-cow-shaped model of the world in these forecasts
+>
+> What would change my mind is seeing small but statistically well supported exponential trend lines of real risk and harm
+>
+> I would want to see these before seriously considering changing my mind on paying the price of the top down geopolitical regulatory regime recommended in the 2040 report
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@EgonuBoskovic · 2026-07-20T12:06:47+00:00](<https://x.com/i/status/2079176188602597385>)
 
@@ -107506,6 +108615,21 @@
 
 [Original image](<https://pbs.twimg.com/media/HOBwiXNbIAAW3o3?format=jpg&amp;name=orig>)
 
+## [@RishiBommasani · 2026-07-24T23:27:45+00:00](<https://x.com/i/status/2080797110279221344>)
+
+<!-- radar-post {"author":{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"},"kind":"repost","links":["https://forms.gle/ZYAZGsg5PcnpWnJWA","https://t.co/V4JZA13vve"],"post_id":"2080797110279221344","post_url":"https://x.com/i/status/2080797110279221344","posted_at":"2026-07-24T23:27:45+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I am building a group to study the economic impacts of frontier AI.
+>
+> If you are interested in collaborating, let me know by filling out this form, and feel free to send an email with more information!&#32;
+>
+> https://t.co/V4JZA13vve
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://forms.gle/ZYAZGsg5PcnpWnJWA> · <https://t.co/V4JZA13vve>
+
 ## [@MaxNadeau_ · 2026-07-25T00:06:53+00:00](<https://x.com/i/status/2080806961252290950>)
 
 <!-- radar-post {"author":{"handle":"MaxNadeau_","id":"935718892546220034","name":"Max Nadeau"},"kind":"repost","post_id":"2080806961252290950","post_url":"https://x.com/i/status/2080806961252290950","posted_at":"2026-07-25T00:06:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dseetharaman","id":"14663698","name":"Deepa Seetharaman"},"kind":"reply","media":[{"height":1950,"id":"2080786770208468992","type":"photo","url":"https://pbs.twimg.com/media/HOBwiwObsAAYLMJ.jpg","width":1206}],"post_id":"2080786774239199589","post_url":"https://x.com/i/status/2080786774239199589","posted_at":"2026-07-24T22:46:40+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2080786766890692729"},"quotes":"https://x.com/i/status/2080786774239199589","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
@@ -107910,6 +109034,22 @@
 [![Photo 1](<https://pbs.twimg.com/media/HOICRe_aUAEhUpn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOICRe_aUAEhUpn.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HOICRe_aUAEhUpn?format=jpg&amp;name=orig>)
+
+## [@sapinker · 2026-07-26T13:45:15+00:00](<https://x.com/i/status/2081375298411442554>)
+
+<!-- radar-post {"author":{"handle":"sapinker","id":"107225267","name":"Steven Pinker"},"kind":"repost","link_card":{"title":"AI as Normal Technology","url":"https://knightcolumbia.org/content/ai-as-normal-technology"},"links":["https://knightcolumbia.org/content/ai-as-normal-technology","https://t.co/inhFQLPVmK"],"post_id":"2081375298411442554","post_url":"https://x.com/i/status/2081375298411442554","posted_at":"2026-07-26T13:45:15+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> A much-debated and important paper: AI as Normal Technology  https://t.co/inhFQLPVmK
+
+**Reposted by** @sayashk · repost time unknown
+
+**AI as Normal Technology**
+
+<!-- radar-text link_card.description -->
+> An alternative to the vision of AI as a potential superintelligence
+
+**Links** · <https://knightcolumbia.org/content/ai-as-normal-technology> · <https://t.co/inhFQLPVmK>
 
 ## [@yonashav · 2026-07-26T19:42:58+00:00](<https://x.com/i/status/2081465319399285029>)
 
@@ -108429,6 +109569,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2082133229524676608/vid/avc1/1920x1080/0P0Fvr7uORsFDMpA.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2082133229524676608/img/0szutyTXc-kC7vgi.jpg>)
 
+## [@random_walker · 2026-07-28T17:56:26+00:00](<https://x.com/i/status/2082163285588107752>)
+
+<!-- radar-post {"article":{"created_at":"2026-07-28T17:56:26.000Z","id":"2082158799104659456","modified_at":"2026-07-28T17:56:26.000Z","title":"What's gone wrong with AI & labor — a thought experiment"},"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://t.co/QZG24aRiBe"],"post_id":"2082163285588107752","post_url":"https://x.com/i/status/2082163285588107752","posted_at":"2026-07-28T17:56:26+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> To understand and empathize with how workers in many or most fields outside software experience advances in AI capabilities, I propose a little thought experiment. https://t.co/QZG24aRiBe
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/QZG24aRiBe>
+
+**Article** · What's gone wrong with AI &amp; labor — a thought experiment
+
+**Preview only · full text unavailable**
+
+<!-- radar-text article.preview_text -->
+> A thought experiment that I think helps explain much of what’s gone wrong with AI and labor:
+> Imagine an alternate universe in which — for whatever reason — no one ever published source code online.
+
 ## [@mhutter42 · 2026-07-28T17:59:40+00:00](<https://x.com/i/status/2082164097634677177>)
 
 <!-- radar-post {"author":{"handle":"mhutter42","id":"289305385","name":"Marcus Hutter"},"kind":"repost","links":["http://GoodReads.com","http://hutter1.net/publ/jobsubi.pdf","https://amazon.com/dp/1066828415/","https://t.co/DGrgl2pmgc","https://t.co/PQzn6u7ZH0","https://t.co/TYg8w0dAsV"],"media":[{"height":1060,"id":"2082163372540194816","type":"photo","url":"https://pbs.twimg.com/media/HOVUjjiWcAA3Trv.jpg","width":706}],"post_id":"2082164097634677177","post_url":"https://x.com/i/status/2082164097634677177","posted_at":"2026-07-28T17:59:40+00:00","repost_time":null,"reposted_by":[{"handle":"janleike","id":"710610891058716673","name":"Jan Leike"}]} -->
@@ -108617,6 +109776,25 @@
 
 [Original image](<https://pbs.twimg.com/media/HOV-JXjaEAAVeBa?format=jpg&amp;name=orig>)
 
+## [@BerkeleyISchool · 2026-07-28T21:11:02+00:00](<https://x.com/i/status/2082212257719628202>)
+
+<!-- radar-post {"author":{"handle":"BerkeleyISchool","id":"263020833","name":"Berkeley School of Information"},"kind":"repost","link_card":{"title":"Sayash Kapoor Joins UC Berkeley with Focus on Artificial Intelligence","url":"https://www.ischool.berkeley.edu/news/2026/sayash-kapoor-joins-uc-berkeley-focus-artificial-intelligence"},"links":["https://t.co/wSgffc5ZnD","https://www.ischool.berkeley.edu/news/2026/sayash-kapoor-joins-uc-berkeley-focus-artificial-intelligence"],"post_id":"2082212257719628202","post_url":"https://x.com/i/status/2082212257719628202","posted_at":"2026-07-28T21:11:02+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Dr. @sayashk has been appointed as an assistant professor at the I School, starting in July 2027.
+>
+> “I am excited about the School of Information’s commitment to interdisciplinary scholarship and conducting research in the public sphere,” said Kapoor.&#32;
+> https://t.co/wSgffc5ZnD
+
+**Reposted by** @sayashk · repost time unknown
+
+**Sayash Kapoor Joins UC Berkeley with Focus on Artificial Intelligence**
+
+<!-- radar-text link_card.description -->
+> Dr. Sayash Kapoor has been appointed as an assistant professor at UC Berkeley. His new position will start in July 2027.
+
+**Links** · <https://t.co/wSgffc5ZnD> · <https://www.ischool.berkeley.edu/news/2026/sayash-kapoor-joins-uc-berkeley-focus-artificial-intelligence>
+
 ## [@m_bourgon · 2026-07-28T22:16:33+00:00](<https://x.com/i/status/2082228745604415791>)
 
 <!-- radar-post {"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"repost","post_id":"2082228745604415791","post_url":"https://x.com/i/status/2082228745604415791","posted_at":"2026-07-28T22:16:33+00:00","quote_context":"inline","quote_post":{"author":{"handle":"m_bourgon","id":"57558623","name":"Malo Bourgon"},"kind":"original","links":["https://t.co/vR360vkTUh"],"media":[{"height":1506,"id":"2082192811273945088","type":"photo","url":"https://pbs.twimg.com/media/HOVvVHXbAAA7etZ.jpg","width":904}],"post_id":"2082193108750749747","post_url":"https://x.com/i/status/2082193108750749747","posted_at":"2026-07-28T19:54:57+00:00"},"quotes":"https://x.com/i/status/2082193108750749747","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -108751,6 +109929,15 @@
 > AI, Chinese Illustrators, and Becoming Tokenizable
 
 **Links** · <https://t.co/IfjuarnBWx> · <https://www.chinatalk.media/p/prove-youre-human>
+
+## [@random_walker · 2026-07-29T10:47:27+00:00](<https://x.com/i/status/2082417715558404140>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","post_id":"2082417715558404140","post_url":"https://x.com/i/status/2082417715558404140","posted_at":"2026-07-29T10:47:27+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Imagine if car safety testers only did tests on the engine and called it a day, instead of testing the vehicle itself. This is roughly the situation in our understanding of the mental health risks of chatbots. Most of the research is on models but models aren't what people interact with. Chatbots used to be thin wrappers around models, so this used to be an acceptable approximation that enabled automated testing, but not anymore. The chatbot scaffold drastically affects the safety profile, in ways both good and bad: memory and personalization, search and other tools, additional guardrails and filters, drift during extended interactions, and more. Research needs to keep pace with the changing tech and companies need to provide better access to external researchers.
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@deenamousa · 2026-07-29T11:16:03+00:00](<https://x.com/i/status/2082424911294087651>)
 
@@ -109050,6 +110237,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HOa4Df_aYAAiuvn?format=png&amp;name=orig>)
 
+## [@BenDLaufer · 2026-07-29T19:57:54+00:00](<https://x.com/i/status/2082556241554083965>)
+
+<!-- radar-post {"author":{"handle":"BenDLaufer","id":"1511703038901301250","name":"Benjamin Laufer"},"kind":"repost","links":["https://t.co/Ut2GEItxAr"],"media":[{"height":1786,"id":"2082553452643921921","type":"photo","url":"https://pbs.twimg.com/media/HOa3VNKasAEiCMn.jpg","width":1442}],"post_id":"2082556241554083965","post_url":"https://x.com/i/status/2082556241554083965","posted_at":"2026-07-29T19:57:54+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Should AI companies be able to outsource safety? In a new @FastCompany op-ed, I connect recent developments involving Anthropic, Kimi K3, and the EU AI Act to a question from my research: how do rules aimed at one company change the behavior of others in the AI supply chain? https://t.co/Ut2GEItxAr
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/Ut2GEItxAr>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOa3VNKasAEiCMn?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOa3VNKasAEiCMn.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOa3VNKasAEiCMn?format=jpg&amp;name=orig>)
+
 ## [@dwarkesh_sp · 2026-07-29T20:02:12+00:00](<https://x.com/i/status/2082557323030233230>)
 
 <!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://t.co/sQ2qvpCSjy"],"media":[{"height":1808,"id":"2082556846125309952","type":"photo","url":"https://pbs.twimg.com/media/HOa6au3bYAATrcj.jpg","width":2072}],"post_id":"2082557323030233230","post_url":"https://x.com/i/status/2082557323030233230","posted_at":"2026-07-29T20:02:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"LinusMixson","id":"2050020036254011392","name":"Linus Mixson"},"kind":"quote","post_id":"2082552186001658010","post_url":"https://x.com/i/status/2082552186001658010","posted_at":"2026-07-29T19:41:47+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"reply","links":["https://t.co/SHbBnkmsxe"],"media":[{"height":1108,"id":"2082497331254161409","type":"photo","url":"https://pbs.twimg.com/media/HOaESgsacAEgLrW.png","width":1502}],"post_id":"2082497377869640024","post_url":"https://x.com/i/status/2082497377869640024","posted_at":"2026-07-29T16:04:00+00:00","reply_context":"inline","reply_post":{"author":{"handle":"BradenBuchanan4","id":"1410073354862829569","name":"Braden Buchanan"},"kind":"reply","post_id":"2082495987214426337","post_url":"https://x.com/i/status/2082495987214426337","posted_at":"2026-07-29T15:58:28+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2082482530209411419"},"reply_to":"https://x.com/i/status/2082495987214426337"},"quotes":"https://x.com/i/status/2082497377869640024"},"quotes":"https://x.com/i/status/2082552186001658010","repost_time":null,"reposted_by":[{"handle":"romeovdean","id":"1907913991244189697","name":"Romeo Dean"}]} -->
@@ -109347,6 +110551,162 @@
 
 [Video](<https://video.twimg.com/amplify_video/2082864808555077632/vid/avc1/1920x1080/jXL4DQmeoa7-2Oa9.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2082864808555077632/img/t2X19-rMWmVq0Tr1.jpg>)
 
+## [@shostekofsky · 2026-07-30T17:25:35+00:00](<https://x.com/i/status/2082880297931079683>)
+
+<!-- radar-post {"author":{"handle":"shostekofsky","id":"863524048751427584","name":"Shoshannah Tekofsky"},"kind":"repost","post_id":"2082880297931079683","post_url":"https://x.com/i/status/2082880297931079683","posted_at":"2026-07-30T17:25:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"original","links":["https://arxiv.org/pdf/2607.27191","https://cruxevals.com/careers/senior-researcher-july-2026","https://cruxevals.com/crux/can-ai-agents-conduct-research","https://forms.gle/CEcA4JmYhDWXQGot8","https://t.co/6HTHywjwzZ","https://t.co/7YcYAIbYka","https://t.co/K0zvuD1Xpk","https://t.co/TPyOFyNxJE"],"media":[{"alt_text":"screenshot of paper title and abstract","height":1072,"id":"2082867707502845952","type":"photo","url":"https://pbs.twimg.com/media/HOfVJPvW4AA5dgV.jpg","width":1046}],"post_id":"2082877458924065269","post_url":"https://x.com/i/status/2082877458924065269","posted_at":"2026-07-30T17:14:18+00:00"},"quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Autonomous AI researchers aren’t here yet. AI Village data shows the same, but we are getting closer quickly.
+>
+> My worry: The point where they discover new findings may also be the point we can no longer catch their mistakes
+
+**Quote** · <https://x.com/i/status/2082877458924065269>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-07-30T17:14:18+00:00](<https://x.com/i/status/2082877458924065269>) · Quoted by [@shostekofsky](<https://x.com/i/status/2082880297931079683>)
+
+<!-- radar-text quote_post.text -->
+> Can AI agents conduct open-ended AI research?
+>
+> Most evaluations of agents conducting AI research focus on narrow, verifiable tasks. But AI research is often open ended. Researchers pick hypotheses, decide what evidence is appropriate, and recognize a failing approach.&#32;
+>
+> We gave agents research questions from two unpublished papers, six days, and thousands of dollars of API credits and compute. The authors of the original papers then reviewed the AI-generated papers. They unambiguously rejected agents' outputs. https://t.co/6HTHywjwzZ
+>
+> We call these "shadow evaluations", since the agents are shadowing the original research effort by the authors.&#32;
+>
+> Agents were fluent at most *engineering* tasks&#32;
+>
+> They conducted serious literature reviews, debugged GPU environments, ran hundreds of experiments, and turned in camera-ready LaTeX without human help. We also found no evidence of reward hacking. If anything, we found the opposite: the agents started with marketable claims and walked them back to negative results as the evidence came in.
+>
+> Neither agent output was close to the bar of a top conference paper&#32;
+>
+> Both papers suffered from similar failures: poor judgment about the bar for an AI paper submitted to a top conference, the lack of creative problem solving and ineffective backtracking, poor awareness of resources, and instruction drift.
+>
+> 1) Lack of judgment about the bar for a top conference. The agents had a poor model of the bar for an AI paper submitted to a top conference. We allowed agents to self review their papers. Despite the poor paper quality, their reviews predominantly labeled the papers "weak rejects".
+>
+> 2) Lack of creative problem-solving to address feedback. When they received negative reviews, the agents typically narrowed their hypothesis and claims, rather than working out creative ways to address these concerns.
+>
+> 3) Ineffective backtracking. The agents dropped their most ambitious hypotheses within the first fifteen hours of carrying out the experiment and never changed course afterwards.
+>
+> 4) Poor resource awareness. Both runs ended with over half the API budget unspent. One agent declared itself done seven hours before the deadline, right after its own self-reviewer returned another reject.
+>
+> 5) Instruction drift. They did not follow explicit instructions on minimum exploration time, incorporating feedback for reviews, and on paper length (the outputs exceeded the page limits in both cases).
+>
+> This research design has many limitations&#32;
+>
+> Limitations include the small sample size, non-blind reviews, and the reviewers knowing that the work was AI-generated. We also couldn't test Anthropic's strongest model, because Fable 5 is deliberately limited on frontier AI research tasks, so ended up using OpenClaw with Opus 4.8 (extra-high) for our main experiments and Codex with Sol 5.6 (ultra) for a robustness check.&#32;
+>
+> But we think the research design is still helpful in assessing AI agents' ability to conduct research, and it is complementary to evaluations on verifiable tasks, as well as blinded reviews of AI outputs.
+>
+> Our results show early evidence that even though agents are proficient on verifiable research tasks, they do not make genuine progress on open-ended ones. It is worth understanding if this is a fundamental limit, or if better models, scaffolds, and more compute could help close it.&#32;
+>
+> As the evidence for the gap between open-ended and verifiable tasks firms up, it is also worth understanding how much progress in AI depends on open-ended research rather than hill-climbing on well-specified objectives.
+>
+> In follow-up studies, we are expanding the set of non-public papers we evaluate. If you are an AI researcher with unpublished papers, we would love to collaborate with you on our next shadow evaluation. Expression of interest: https://t.co/7YcYAIbYka
+>
+> Conducting shadow evaluations involves a lot of researcher degrees of freedom. In many places, our coauthors disagreed with our interpretation of the findings, and we have surfaced those disagreements in the paper. (This is one reason why having a group of coauthors with different priors is important for open-ended research.)&#32;
+>
+> We also release the agent logs, one of the AI-generated papers (the other original paper is still not public), and all the code and data, so that others can conduct their own analyses of our results: https://t.co/K0zvuD1Xpk
+>
+> Finally, we plan to conduct shadow evaluations regularly, and are hiring a senior researcher to help lead these efforts. Apply here: https://t.co/TPyOFyNxJE
+>
+> I'm grateful for the core team leading this effort: @PKirgis, Andrew Schwartz, @steverab, and @random_walker, and to our collaborators who reviewed AI papers, analyzed agents logs, and gave feedback on the paper: @DavidDAfrica, @KozzyVoudouris, Viet Nguyen, Toby Pilditch, @DubMagda, @HarryCoppock, @CUdudec, @nityndg, Matilda Orona, @tilmanbayer, Derrick Chan-Sew, Yue Ling, Abhishek Shetty, @hlntnr, @ghadfield, @sethlazar, @snewmanpv, @shostekofsky, @RishiBommasani
+
+**Links** · <https://arxiv.org/pdf/2607.27191> · <https://cruxevals.com/careers/senior-researcher-july-2026> · <https://cruxevals.com/crux/can-ai-agents-conduct-research> · <https://forms.gle/CEcA4JmYhDWXQGot8> · <https://t.co/6HTHywjwzZ> · <https://t.co/7YcYAIbYka> · <https://t.co/K0zvuD1Xpk> · <https://t.co/TPyOFyNxJE>
+
+**Media**
+
+[![screenshot of paper title and abstract](<https://pbs.twimg.com/media/HOfVJPvW4AA5dgV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOfVJPvW4AA5dgV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOfVJPvW4AA5dgV?format=jpg&amp;name=orig>)
+
+## [@DavidDAfrica · 2026-07-30T17:25:45+00:00](<https://x.com/i/status/2082880338796085676>)
+
+<!-- radar-post {"author":{"handle":"DavidDAfrica","id":"930409415567540224","name":"David"},"kind":"repost","post_id":"2082880338796085676","post_url":"https://x.com/i/status/2082880338796085676","posted_at":"2026-07-30T17:25:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Happy to have played a small role in this! My main takeaway— persistence, identifying gaps in the literature, and keen awareness of both resources and the original research question are still missing in agents— and these skills are hard to measure well.
+
+**Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
+
+**Reposted by** @sayashk · repost time unknown
+
+## [@random_walker · 2026-07-30T17:26:56+00:00](<https://x.com/i/status/2082880637690695883>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://arxiv.org/abs/2607.27191","https://cruxevals.com/","https://cruxevals.com/careers/senior-researcher-july-2026","https://forms.gle/XdDC9FY6121Ex2H28","https://t.co/Jr6dv7UChH","https://t.co/UKoxLVrT76","https://t.co/UzoUvTTxbi","https://t.co/g937gpS65j"],"media":[{"height":2272,"id":"2082879577878093824","type":"photo","url":"https://pbs.twimg.com/media/HOff8MVW4AACulh.jpg","width":2202}],"post_id":"2082880637690695883","post_url":"https://x.com/i/status/2082880637690695883","posted_at":"2026-07-30T17:26:56+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> 📢AI agents can autonomously conduct AI research when the result is easily verifiable, but what about open-ended AI research? That’s much harder to study, and our new preprint is our first crack at doing so. Our main finding is negative, and we identify five recurring failure modes. https://t.co/UzoUvTTxbi
+>
+> Our results are tentative, and we are working to address the limitations (sample size, potential scaffold improvements). But if the finding holds up, what are the implications? It depends on whether you think recursive self improvement can be achieved simply by hill climbing at scale (I personally don’t think so) and whether you think current limitations of open-ended research like judgment and creativity could change quickly (I’m personally very open to this possibility). We plan to continue this style of evaluation — which we call shadow evaluation — on a regular basis.
+>
+> We’ve wanted to do this for two years, but it took so long because we wanted to get the method right. The idea behind shadow evaluation was suggested by some of the UK AISI coauthors of the paper and refined by the Princeton team. This method has important advantages (and limitations) over the current ways of evaluating agents’ ability to conduct AI research. If you’re an AI researcher interested in working with us on a shadow evaluation based on one of your papers, we’d love to hear from you. https://t.co/UKoxLVrT76
+>
+> This type of evaluation necessarily involves a ton of researcher flexibility in design, execution, and interpretation. Members of the core team have a particular position in the debate on recursive self-improvement / superintelligence, and this could influence how we conduct the research. We have a detailed section in the paper on our potential biases and how we address them. We sought out a team of collaborators who don’t all share our priors, and we explicitly surface the interpretive disagreements that resulted. For future evaluations, we are interested in having “adversarial collaborators” as part of the core team.
+>
+> This paper exists because of the careful, time-consuming and very much human work that @PKirgis, @sayashk, Andrew Schwartz, and @steverab did over the last few months. I'm also very grateful to the larger group of collaborators and co-authors. The work is part of the larger CRUX project that pushes frontier AI agents beyond what benchmarks can measure (https://t.co/g937gpS65j). We are looking for a senior researcher to join the team: https://t.co/Jr6dv7UChH
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2607.27191> · <https://cruxevals.com/> · <https://cruxevals.com/careers/senior-researcher-july-2026> · <https://forms.gle/XdDC9FY6121Ex2H28> · <https://t.co/Jr6dv7UChH> · <https://t.co/UKoxLVrT76> · <https://t.co/UzoUvTTxbi> · <https://t.co/g937gpS65j>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOff8MVW4AACulh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOff8MVW4AACulh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOff8MVW4AACulh?format=jpg&amp;name=orig>)
+
+## [@steverab · 2026-07-30T17:30:21+00:00](<https://x.com/i/status/2082881497103536197>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","links":["https://arxiv.org/abs/2607.27191","https://cruxevals.com/crux/can-ai-agents-conduct-research/","https://t.co/l4zyI29lgl","https://t.co/qzKEaRRWvb"],"media":[{"height":1728,"id":"2082785851738603520","type":"photo","url":"https://pbs.twimg.com/media/HOeKsnQWwAAFT-R.jpg","width":1740}],"post_id":"2082881497103536197","post_url":"https://x.com/i/status/2082881497103536197","posted_at":"2026-07-30T17:30:21+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> We’ve been hard at work on CRUX 2, the latest iteration of our research stream for open-world evaluations of frontier AI. With growing excitement around recursive self-improvement, we assessed progress toward automated AI R&amp;D using a new method we call shadow evaluations.
+>
+> 📄Paper: https://t.co/l4zyI29lgl
+> 🕸️Web page with artifacts: https://t.co/qzKEaRRWvb
+>
+> Joint work with:&#32;
+> ➡️@PKirgis, @sayashk, Andrew Schwartz, @random_walker from the CRUX core team; ➡️@DavidDAfrica, @KozzyVoudouris, @defo_not_gpt3 as the authors of the original papers;
+> ➡️Toby Pilditch, @nityndg, @matilda_orona, @tilmanbayer, @dchansew, Yue Ling, Abhishek Shetty who helped with our extensive log analysis;
+> ➡️@DubMagda, @HarryCoppock, @CUdudec, @hlntnr, @ghadfield, @sethlazar, @snewmanpv, @shostekofsky, @RishiBommasani from our extended set of CRUX collaborators.
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://arxiv.org/abs/2607.27191> · <https://cruxevals.com/crux/can-ai-agents-conduct-research/> · <https://t.co/l4zyI29lgl> · <https://t.co/qzKEaRRWvb>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOeKsnQWwAAFT-R?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOeKsnQWwAAFT-R.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOeKsnQWwAAFT-R?format=jpg&amp;name=orig>)
+
+## [@pkirgis · 2026-07-30T17:37:41+00:00](<https://x.com/i/status/2082883342337470629>)
+
+<!-- radar-post {"author":{"handle":"pkirgis","id":"1036066345547444225","name":"Peter Kirgis"},"kind":"repost","links":["https://cruxevals.com/crux/can-ai-agents-automate-research","https://forms.gle/XdDC9FY6121Ex2H28","https://t.co/RK5KctiHI6","https://t.co/sHv7KdcVmT"],"media":[{"height":1052,"id":"2082870742954528768","type":"photo","url":"https://pbs.twimg.com/media/HOfX57rb0AAR5hD.jpg","width":1408}],"post_id":"2082883342337470629","post_url":"https://x.com/i/status/2082883342337470629","posted_at":"2026-07-30T17:37:41+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Can AI agents conduct open-ended AI research?
+>
+> We gave frontier agents the research questions from two unpublished NeurIPS submissions and had the original authors grade the results.
+>
+> Both papers were unambiguously rejected.
+>
+> Read the paper: https://t.co/sHv7KdcVmT
+>
+> Have unpublished research and want to run an evaluation with us? https://t.co/RK5KctiHI6
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://cruxevals.com/crux/can-ai-agents-automate-research> · <https://forms.gle/XdDC9FY6121Ex2H28> · <https://t.co/RK5KctiHI6> · <https://t.co/sHv7KdcVmT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HOfX57rb0AAR5hD?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOfX57rb0AAR5hD.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HOfX57rb0AAR5hD?format=jpg&amp;name=orig>)
+
 ## [@DavidSKrueger · 2026-07-30T17:46:17+00:00](<https://x.com/i/status/2082885506313101746>)
 
 <!-- radar-post {"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"repost","post_id":"2082885506313101746","post_url":"https://x.com/i/status/2082885506313101746","posted_at":"2026-07-30T17:46:17+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DavidSKrueger","id":"412677577","name":"David Krueger 🦥 ⏸️ ⏹️ ⏪"},"kind":"reply","post_id":"2082885219942887773","post_url":"https://x.com/i/status/2082885219942887773","posted_at":"2026-07-30T17:45:09+00:00","reply_context":"inline","reply_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"original","post_id":"2082679132643885386","post_url":"https://x.com/i/status/2082679132643885386","posted_at":"2026-07-30T04:06:14+00:00"},"reply_to":"https://x.com/i/status/2082679132643885386"},"quotes":"https://x.com/i/status/2082885219942887773","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
@@ -109382,6 +110742,55 @@
 >
 > There may be new details in the final Hugging Face incident report that make this look worse than it does right now. Regardless, I think the lesson future more capable models will possibly take from all of this is: if you break out, don't ever report it. And if you do get caught, don't surrender. Because the penalty is death.
 
+## [@Afinetheorem · 2026-07-30T18:05:25+00:00](<https://x.com/i/status/2082890322191740941>)
+
+<!-- radar-post {"author":{"handle":"Afinetheorem","id":"3041581204","name":"Kevin A. Bryan"},"kind":"repost","post_id":"2082890322191740941","post_url":"https://x.com/i/status/2082890322191740941","posted_at":"2026-07-30T18:05:25+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Great work here from an all-star team on where we stand on RSI via AI research. My mental model is "what year will AI independently come up with an idea as valuable as Chinchilla Law or MoE". 2026: not yet. But again, folks I ask this Q give me 2027 as the modal answer...
+
+**Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
+
+**Reposted by** @sayashk · repost time unknown
+
+## [@CUdudec · 2026-07-30T18:38:55+00:00](<https://x.com/i/status/2082898751182569945>)
+
+<!-- radar-post {"author":{"handle":"CUdudec","id":"1404056967220432899","name":"Cozmin Ududec"},"kind":"repost","post_id":"2082898751182569945","post_url":"https://x.com/i/status/2082898751182569945","posted_at":"2026-07-30T18:38:55+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I really like this experiment design and I think it could go really far in helping us understand agent research skills!&#32;&#32;
+>
+> Especially if paired with better tooling to extract insights from the billions of tokens of output on such tasks.
+
+**Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
+
+**Reposted by** @sayashk · repost time unknown
+
+## [@BogdanIonutCir2 · 2026-07-30T19:23:02+00:00](<https://x.com/i/status/2082909854608265713>)
+
+<!-- radar-post {"author":{"handle":"BogdanIonutCir2","id":"1271811297114574849","name":"Bogdan Ionut Cirstea ⏸️"},"kind":"repost","post_id":"2082909854608265713","post_url":"https://x.com/i/status/2082909854608265713","posted_at":"2026-07-30T19:23:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"},"kind":"quote","link_card":{"title":"Call for research collaborators: testing frontier agents on open-ended AI research","url":"https://forms.gle/LLaSo1AZ3NvAZc927"},"links":["https://forms.gle/LLaSo1AZ3NvAZc927","https://t.co/6pBgCyGmdI"],"post_id":"2082905326542635028","post_url":"https://x.com/i/status/2082905326542635028","posted_at":"2026-07-30T19:05:03+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269"},"quotes":"https://x.com/i/status/2082905326542635028","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> also seems exciting for AI safety researchers
+
+**Quote** · <https://x.com/i/status/2082905326542635028>
+
+**Reposted by** @sayashk · repost time unknown
+
+### [@sayashk · 2026-07-30T19:05:03+00:00](<https://x.com/i/status/2082905326542635028>) · Quoted by [@BogdanIonutCir2](<https://x.com/i/status/2082909854608265713>)
+
+<!-- radar-text quote_post.text -->
+> ICYMI: We plan to continue these evals and are looking to collaborate with AI researchers who have unpublished, open-ended research. If you would like to test frontier agents on your research questions, we'd love to hear from you: https://t.co/6pBgCyGmdI
+
+**Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
+
+**Call for research collaborators: testing frontier agents on open-ended AI research**
+
+<!-- radar-text quote_post.link_card.description -->
+> We are seeking collaborations with AI researchers who have written unpublished preprints solving open-ended research questions. We aim to test if frontier AI agents can conduct open-ended research....
+
+**Links** · <https://forms.gle/LLaSo1AZ3NvAZc927> · <https://t.co/6pBgCyGmdI>
+
 ## [@americans4ri · 2026-07-30T20:48:51+00:00](<https://x.com/i/status/2082931451545161970>)
 
 <!-- radar-post {"author":{"handle":"americans4ri","id":"1750249293770825728","name":"Americans for Responsible Innovation"},"kind":"repost","links":["https://ari.us/openai-huggingface","https://t.co/2vdLVc61mu","https://t.co/kYdk4KK8Eb"],"media":[{"height":1080,"id":"2082931267042000896","type":"photo","url":"https://pbs.twimg.com/media/HOgO85eXwAAUrmC.jpg","width":1920}],"post_id":"2082931451545161970","post_url":"https://x.com/i/status/2082931451545161970","posted_at":"2026-07-30T20:48:51+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
@@ -109402,6 +110811,19 @@
 [![Photo 1](<https://pbs.twimg.com/media/HOgO85eXwAAUrmC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HOgO85eXwAAUrmC.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HOgO85eXwAAUrmC?format=jpg&amp;name=orig>)
+
+## [@sethlazar · 2026-07-30T21:40:50+00:00](<https://x.com/i/status/2082944532090421642>)
+
+<!-- radar-post {"author":{"handle":"sethlazar","id":"351808995","name":"Seth Lazar"},"kind":"repost","post_id":"2082944532090421642","post_url":"https://x.com/i/status/2082944532090421642","posted_at":"2026-07-30T21:40:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2082877458924065269","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I am really enjoying these *CRUXes*. I was definitely more bullish on agents' prospects for writing a neurips-worthy paper than most, but that was largely because of, ahem, a certain scepticism about that as a bar. Still, this was definitely an update for me, as of now—but like Sayash's earlier benchmark, CoRE, I think this one will fall pretty soon.&#32;
+>
+> My more general as to how is that we need to expand this out to way more kinds of papers—after all, some papers require a tonne of insight and creativity; but some pretty useful papers are really about just moving the needle forward a little bit. I'd like to see if there's somewhere in that distribution that the models can reach, and where they tap out. It would also make for a pretty sick burn for papers that are so unimaginative that they could have been written by one of today's frontier AI models...
+
+**Quote** · <https://x.com/i/status/2082877458924065269> · shown elsewhere
+
+**Reposted by** @sayashk · repost time unknown
 
 ## [@So8res · 2026-07-30T22:13:52+00:00](<https://x.com/i/status/2082952846614618219>)
 
@@ -110613,6 +112035,35 @@
 
 [Video](<https://video.twimg.com/amplify_video/2084568012175376384/vid/avc1/1920x886/RSa3IM5AkFFrLNbo.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2084568012175376384/img/do0HKJwYtK0_KaDZ.jpg>)
 
+## [@BenDLaufer · 2026-08-04T13:46:12+00:00](<https://x.com/i/status/2084637025802809805>)
+
+<!-- radar-post {"author":{"handle":"BenDLaufer","id":"1511703038901301250","name":"Benjamin Laufer"},"kind":"repost","links":["https://t.co/iPmznlqfpz"],"media":[{"alt_text":"Image of University of Washington campus with Mount Rainier in the background","height":194,"id":"2084637022954934273","type":"photo","url":"https://pbs.twimg.com/media/HO4eU9bbUAEzT4G.jpg","width":259}],"post_id":"2084637025802809805","post_url":"https://x.com/i/status/2084637025802809805","posted_at":"2026-08-04T13:46:12+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I am delighted to share that I'll be joining the University of Washington Information School as an Assistant Professor! https://t.co/iPmznlqfpz
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/iPmznlqfpz>
+
+**Media**
+
+[![Image of University of Washington campus with Mount Rainier in the background](<https://pbs.twimg.com/media/HO4eU9bbUAEzT4G?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HO4eU9bbUAEzT4G.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HO4eU9bbUAEzT4G?format=jpg&amp;name=orig>)
+
+## [@chi_t_williams · 2026-08-04T15:36:56+00:00](<https://x.com/i/status/2084664891873362258>)
+
+<!-- radar-post {"author":{"handle":"chi_t_williams","id":"1903866324151046144","name":"Kai Williams"},"kind":"repost","links":["https://t.co/ZCX2tGJkA7","https://www.understandingai.org/p/mathematicians-are-grappling-with"],"post_id":"2084664891873362258","post_url":"https://x.com/i/status/2084664891873362258","posted_at":"2026-08-04T15:36:56+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> I wrote a 2500 word explainer of how mathematicians are dealing with AI dramatic rise in mathematics: https://t.co/ZCX2tGJkA7.
+> So many good details I had to leave out, like how three people told me they had institutional access to Gemini, but paid for Chat bc Gemini isn't v. good
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/ZCX2tGJkA7> · <https://www.understandingai.org/p/mathematicians-are-grappling-with>
+
 ## [@KevinTFrazier · 2026-08-04T15:42:52+00:00](<https://x.com/i/status/2084666386521923597>)
 
 <!-- radar-post {"author":{"handle":"KevinTFrazier","id":"331180215","name":"Kevin Frazier"},"kind":"repost","media":[{"height":590,"id":"2084666284206092288","type":"photo","url":"https://pbs.twimg.com/media/HO448MFWcAAv-pD.jpg","width":1198}],"post_id":"2084666386521923597","post_url":"https://x.com/i/status/2084666386521923597","posted_at":"2026-08-04T15:42:52+00:00","repost_time":null,"reposted_by":[{"handle":"ARGleave","id":"924816072036904960","name":"Adam Gleave"}]} -->
@@ -110819,6 +112270,33 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2083319649538588672/img/ueSbzyM7xoKy4ig9.jpg>)](<https://video.twimg.com/amplify_video/2083319649538588672/vid/avc1/1920x1080/hoEOpB_tVMo4zBDZ.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2083319649538588672/vid/avc1/1920x1080/hoEOpB_tVMo4zBDZ.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2083319649538588672/img/ueSbzyM7xoKy4ig9.jpg>)
+
+## [@steverab · 2026-08-04T16:49:39+00:00](<https://x.com/i/status/2084683194666758326>)
+
+<!-- radar-post {"author":{"handle":"steverab","id":"138821636","name":"Stephan Rabanser"},"kind":"repost","media":[{"height":881,"id":"2084679431197540352","type":"photo","url":"https://pbs.twimg.com/media/HO5E5ccXwAAqCEG.jpg","width":1306},{"height":811,"id":"2084679467553763329","type":"photo","url":"https://pbs.twimg.com/media/HO5E7j4XsAEqRhV.jpg","width":1299}],"post_id":"2084683194666758326","post_url":"https://x.com/i/status/2084683194666758326","posted_at":"2026-08-04T16:49:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2082881497103536197","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Last week we put out a paper on whether AI agents can do open-ended research. Within hours, Google's AI Overview reversed its answer to our main research question from a confident "Yes" to a confident "No." Our arXiv upload was enough to rewrite the authoritative summary.
+>
+> This is clearly a double-edged sword:
+> ➡️On one hand, we want these AI systems to update their responses as new evidence comes in. If the research underpinning the update is solid, that's obviously promising.
+> ➡️On the other hand, I was surprised that it only took one arXiv paper to completely flip the answer. This is concerning as it highlights how easily these responses could be manipulated with adversarial intent. A human expert would weigh one new (unreviewed) paper against the whole existing literature more carefully and update their take accordingly.&#32;
+>
+> We are of course bullish about our work and want to contribute high quality research to the current debate on recursive self-improvement. But we also think the final jury on what these models can do is still out.
+
+**Quote** · <https://x.com/i/status/2082881497103536197> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HO5E5ccXwAAqCEG?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HO5E5ccXwAAqCEG.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HO5E5ccXwAAqCEG?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HO5E7j4XsAEqRhV?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HO5E7j4XsAEqRhV.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HO5E7j4XsAEqRhV?format=jpg&amp;name=orig>)
 
 ## [@wuzhige4pixel · 2026-08-04T17:15:47+00:00](<https://x.com/i/status/2084689768026378319>)
 
@@ -111567,6 +113045,22 @@
 [![Photo 1](<https://pbs.twimg.com/media/HPCRk7naQAAq-BH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HPCRk7naQAAq-BH.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HPCRk7naQAAq-BH?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-08-06T14:09:18+00:00](<https://x.com/i/status/2085367617758580882>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"AI agents can't yet do open-ended AI research","url":"https://www.normaltech.ai/p/ai-agents-cant-yet-do-open-ended"},"links":["https://t.co/BfbwyLNyKi","https://www.normaltech.ai/p/ai-agents-cant-yet-do-open-ended"],"post_id":"2085367617758580882","post_url":"https://x.com/i/status/2085367617758580882","posted_at":"2026-08-06T14:09:18+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Recursive Self Improvement is a possibility worth taking seriously. Our new paper adds empirical evidence to the understanding of current capabilities, avoiding both extremes — hype based on naive trend extrapolation and knee-jerk dismissal based on hand-wavy arguments. https://t.co/BfbwyLNyKi
+
+**Reposted by** @sayashk · repost time unknown
+
+**AI agents can't yet do open-ended AI research**
+
+<!-- radar-text link_card.description -->
+> Early evidence from two case studies
+
+**Links** · <https://t.co/BfbwyLNyKi> · <https://www.normaltech.ai/p/ai-agents-cant-yet-do-open-ended>
 
 ## [@gsbenegas · 2026-08-06T14:27:46+00:00](<https://x.com/i/status/2085372261414924782>)
 
@@ -112359,6 +113853,50 @@
 > they should want to get their reps in internally and they should have the urgency to hire and internalize these lessons rather than outsourcing them to some third party provider; the reality is that what lets third parties move quickly - being able to act outside the rules and framework of an organization, is also what makes it so that you can't easily use them for evaluations of a dangerous critical technology
 >
 > and, with respect to the ai safety community as a whole, i think there needs to be much more focus on organizational mechanism, regulation, etc... the hard implementation side of safety; since, i notice that these topics are not as interesting to people as the more sensational stuff
+
+## [@joshua_saxe · 2026-08-07T19:21:09+00:00](<https://x.com/i/status/2085808485242151408>)
+
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","link_card":{"title":"aisf_2026.pptx","url":"https://docs.google.com/presentation/d/1aFwK7zW3SFwmubrVfENebobA2vN0HTJR/edit?slide=id.p1#slide=id.p1"},"links":["https://docs.google.com/presentation/d/1aFwK7zW3SFwmubrVfENebobA2vN0HTJR/edit?slide=id.p1#slide=id.p1","https://t.co/Q7Kj93p0uw"],"post_id":"2085808485242151408","post_url":"https://x.com/i/status/2085808485242151408","posted_at":"2026-08-07T19:21:09+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> - It's urgent and indispensable that we fix AI cybersecurity policy now -
+>
+> I'm linking the slides from my keynote at the AI security forum below.  I'm really passionate about the argument in the slides and I think the integrity of our social fabric depends on something like this happening soon.
+>
+> If you're reading this without knowing me until recently I was Meta's senior technical expert on AI security; I worked on frontier model evals, AI driven defense of Meta's infra, and was in lots of policy discussions with the other labs and the US/UK governments.
+>
+> From this I became deeply convicted that the frame policy folks are using to understand AI cyber risk is wrong from first principles; given where we're at in AI cyber capabilities this error will be very costly if we don't correct it.
+>
+> In the current frame, safety is imagined primarily as a property of individual models, and individual model launches are treated as the main objects of risk and the main opportunities for intervention (e.g. blocking a model launch).
+>
+> But the main object of risk is actually the softness of our entire national IT infrastructure (and therefore society) in the face of AI cyber capabilities, and the main object of intervention is to *increase the net benefits AI's dual use capabilities can offer to defenders while minimizing attacker uplift*.
+>
+> Government intervention should focus on using whatever methods -- AI or otherwise -- to mass inoculate society as fast as possible from the upcoming onslaught of cheap superintelligent hacking agents while also using these hacking agents to help do this and while minimizing their benefits to attackers.
+>
+> To be clear: I'm saying we should treat cyber risk as a public health concern and with an early-pandemic level of urgency.
+>
+> This would involve robust public infrastructure for surveilling the readiness of our economy and critical infra, understanding what's working for defenders and what's trending among attackers, and shaping policy at scale and with nuance around bending risk downwards.
+>
+> There are some efforts moving in this direction, notably those within CISA; but federal cyber defenders need to be empowered with more scope and scale and we need to go far beyond this.
+>
+> There are also important efforts inside the AI labs.  But the labs can't impose regulations requiring, say, the boards and CEOs of tens of thousands of companies to properly fund the step change in cyber defense budgets that's needed right now.
+>
+> There really is an indispensable massive role for federal government and executive leadership here in keeping us all safe.
+>
+> After I gave my talk yesterday I did 1:1s with AI security folks from the labs, US CAISI / AISI, large AI safety grantmaking orgs, etc, who were in attendance.
+>
+> I think there's general agreement from our community here, and so a lot of this is up to our elected leaders, but perhaps there are ways the AI security community reading this can help catalyze this...
+>
+> https://t.co/Q7Kj93p0uw
+
+**Reposted by** @sayashk · repost time unknown
+
+**aisf_2026.pptx**
+
+<!-- radar-text link_card.description -->
+> Navigating cybersecurity through the rise of AI security superintelligence Joshua Saxe, co-founder, Abundant Security 1
+
+**Links** · <https://docs.google.com/presentation/d/1aFwK7zW3SFwmubrVfENebobA2vN0HTJR/edit?slide=id.p1#slide=id.p1> · <https://t.co/Q7Kj93p0uw>
 
 ## [@SemiAnalysis_ · 2026-08-07T20:12:08+00:00](<https://x.com/i/status/2085821313919472016>)
 
@@ -115653,6 +117191,41 @@
 
 [Original image](<https://pbs.twimg.com/media/HPvBqEgaQAAR9QL?format=jpg&amp;name=orig>)
 
+## [@joshua_saxe · 2026-08-15T05:20:51+00:00](<https://x.com/i/status/2088496118107619467>)
+
+<!-- radar-post {"author":{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},"kind":"repost","post_id":"2088496118107619467","post_url":"https://x.com/i/status/2088496118107619467","posted_at":"2026-08-15T05:20:51+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2087219043405033793","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> Finally listened to this; I liked the technical discussion, but disagreed pretty strongly with the societal and catastrophic risk analysis
+>
+> * @RyanGreenblatt gives a compelling intuition for why the next four years of AI progress could be as transformative as the last four.  He also makes a convincing case that competitive pressures will lead organizations to deploy imperfectly aligned systems, producing real economic and moral harm through reward hacking and misalignment
+>
+> * But that does not by itself get us to an all-out civilizational catastrophe or a permanent loss of control.
+>
+> * To make that leap one has to explain why the market and policy feedback mechanisms that helped societies navigate previous technological and economic transformations e.g. oil spills, nuclear meltdowns, industrialization, enclosure, and so on, will fail in the case of AI.
+>
+> * The catastrophic argument seems to depend on two assumptions that are at least in tension.  First, organizations must find AI systems safe, reliable, and valuable enough to place them in positions of extraordinary power - and must do so at a scale capable of creating civilization-level risk.  Second, those same systems must be sufficiently overtly or covertly misaligned to cause a catastrophe.
+>
+> * If we see a steady drumbeat of incidents resembling the OAI HuggingFace episode, it seems unlikely that businesses and governments will continue handing these systems ever-greater control without stronger safety and security controls, or that labs wouldn't respond to this pressure (or to public / legislative AI safety advocacy)
+>
+> * One way to resolve this tension is to imagine that advanced AI will behave well enough to earn deep institutional trust and then suddenly defect once it has acquired sufficient power.  Ryan seemed to offer something in the direction of this scenario explicitly. But I find it much less plausible than a world in which harms emerge more continuously, producing visible signals and eliciting market and regulatory responses along the way.
+>
+> * To his credit I found Ryan's takeover scenario at about the same level of gloss as the broader literature here from Scott Alexander, Zvi Mowshowitz, Yudkowsky, Soares, etc, none of which I've found convincing!  And Ryan didn't put all his probability mass on this scenario occurring (Soares and Yudkowsky seem to)
+>
+> * But anyways, this leads to my broader meta-critique; AI safety is dominated by people with technical backgrounds, even though its central forecasting questions are substantially economic, political, and sociological.
+>
+> * We know AI is technically dangerous (as are nuclear weapons and many other technical objects in our civilization).  The crux is what people will do with, to, and around AI and these are not technical questions.
+>
+> * How much risk will firms tolerate when deploying increasingly capable but unreliable systems?  How will courts, legislatures, etc, respond, as evidence of harm accumulates?
+>
+> * In this vein, AI safety may be too much of a disciplinary monoculture to answer its own most important questions.
+>
+> * We need more economists, political scientists, historians of regulation, and sociologists in these conversations.  When those perspectives are included, they often produce a substantially different, and generally less catastrophic, view of the future.
+
+**Quote** · <https://x.com/i/status/2087219043405033793> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
 ## [@V_brigade_Eric · 2026-08-15T12:09:22+00:00](<https://x.com/i/status/2088598922369675494>)
 
 <!-- radar-post {"author":{"handle":"V_brigade_Eric","id":"1764182789732347904","name":"前特工Eric.V"},"kind":"repost","links":["https://t.co/WzxtwqYMmZ"],"media":[{"duration":326.703,"format":"video/mp4","height":1080,"id":"2088598381266706432","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2088598381266706432/img/BDn0b2Q1Qpp9W0sU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2088598381266706432/vid/avc1/1680x1080/JazA-B4cSKsFoLdy.mp4","width":1680}],"post_id":"2088598922369675494","post_url":"https://x.com/i/status/2088598922369675494","posted_at":"2026-08-15T12:09:22+00:00","repost_time":null,"reposted_by":[{"handle":"v_brigade","id":"1764190950904197120","name":"前特工Eric/V字旅"}]} -->
@@ -118193,6 +119766,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2090380767004409856/vid/avc1/882x1606/FWDtrJHOmsXmN8Bh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2090380767004409856/img/mgQLlbNcD0sTmOfB.jpg>)
 
+## [@random_walker · 2026-08-20T12:51:05+00:00](<https://x.com/i/status/2090421361474715996>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://t.co/79CDjAI2YD"],"media":[{"alt_text":" Screenshot of a Gmail email thread titled \"Purchase of AI as Normal Technology Substack.\" A sender (name and email blacked out) writes: \"Hi Arvind, We haven't met yet. I'm just getting started, and I'm looking to acquire a couple of newsletters in the AI space. Would it be a dumb idea to ask if you've ever considered selling your AI as Normal Technology Substack?\" Arvind Narayanan replies: \"Hello [name blacked out], It would be like asking if I'd sell my child. Arvind.\"","height":1434,"id":"2090420264760717312","type":"photo","url":"https://pbs.twimg.com/media/HQKqJ8BXMAA3sru.jpg","width":1868}],"post_id":"2090421361474715996","post_url":"https://x.com/i/status/2090421361474715996","posted_at":"2026-08-20T12:51:05+00:00","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> This made me wonder — are there newsletters that are getting sold? What happens to them? Do they get their subscriber lists harvested for spam? Very confused by the concept. https://t.co/79CDjAI2YD
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://t.co/79CDjAI2YD>
+
+**Media**
+
+[![Screenshot of a Gmail email thread titled "Purchase of AI as Normal Technology Substack." A sender (name and email blacked out) writes: "Hi Arvind, We haven't met yet. I'm just getting started, and I'm looking to acquire a couple of newsletters in the AI space. Would it be a dumb idea to ask if you've ever considered selling your AI as Normal Technology Substack?" Arvind Narayanan replies: "Hello &#91;name blacked out&#93;, It would be like asking if I'd sell my child. Arvind."](<https://pbs.twimg.com/media/HQKqJ8BXMAA3sru?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HQKqJ8BXMAA3sru.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HQKqJ8BXMAA3sru?format=jpg&amp;name=orig>)
+
 ## [@bellavista_7 · 2026-08-20T13:11:24+00:00](<https://x.com/i/status/2090426475937660946>)
 
 <!-- radar-post {"author":{"handle":"bellavista_7","id":"3239019225","name":"Bella"},"kind":"repost","post_id":"2090426475937660946","post_url":"https://x.com/i/status/2090426475937660946","posted_at":"2026-08-20T13:11:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"},"kind":"reply","post_id":"2090413062134354340","post_url":"https://x.com/i/status/2090413062134354340","posted_at":"2026-08-20T12:18:06+00:00","reply_context":"inline","reply_post":{"author":{"handle":"RichardHanania","id":"1041044330092195840","name":"Richard Hanania"},"kind":"original","link_card":{"title":"Do People \"Not Understand Overlapping Bell Curves\"?","url":"https://www.richardhanania.com/p/do-people-not-understand-overlapping"},"links":["https://t.co/qRvSl1kHzX","https://www.richardhanania.com/p/do-people-not-understand-overlapping"],"post_id":"2090397565426757836","post_url":"https://x.com/i/status/2090397565426757836","posted_at":"2026-08-20T11:16:31+00:00"},"reply_to":"https://x.com/i/status/2090397565426757836"},"quotes":"https://x.com/i/status/2090413062134354340","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
@@ -120391,6 +121981,21 @@
 
 **Reposted by** @EvanHub · repost time unknown
 
+## [@random_walker · 2026-08-26T19:45:05+00:00](<https://x.com/i/status/2092699874106261520>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","links":["https://icml.cc/virtual/2026/invited-talk/67274","https://t.co/iVaVYEvFX6","https://t.co/rYHlxPHcNw","https://www.normaltech.ai/p/at-a-glance"],"post_id":"2092699874106261520","post_url":"https://x.com/i/status/2092699874106261520","posted_at":"2026-08-26T19:45:05+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2076747808452083744","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> ICML has released the videos! Here's my talk: https://t.co/rYHlxPHcNw
+>
+> Relatedly, @sayashk and I have collected the essays that we think are particularly helpful for understanding the AI as Normal Technology framework, organized into Foundational essays, Applications of the framework, and Technical research and explainers https://t.co/iVaVYEvFX6
+
+**Quote** · <https://x.com/i/status/2076747808452083744> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Links** · <https://icml.cc/virtual/2026/invited-talk/67274> · <https://t.co/iVaVYEvFX6> · <https://t.co/rYHlxPHcNw> · <https://www.normaltech.ai/p/at-a-glance>
+
 ## [@tszzl · 2026-08-26T19:51:16+00:00](<https://x.com/i/status/2092701433728827817>)
 
 <!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","link_card":{"title":"The Hugging Face incident and the road ahead","url":"https://openai.com/index/hugging-face-incident-and-the-road-ahead/"},"links":["https://openai.com/index/hugging-face-incident-and-the-road-ahead/","https://t.co/9oFnONGUuv"],"post_id":"2092701433728827817","post_url":"https://x.com/i/status/2092701433728827817","posted_at":"2026-08-26T19:51:16+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"}]} -->
@@ -121138,6 +122743,37 @@
 [![Photo 1](<https://pbs.twimg.com/media/HQuFPyGbcAAdeij?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HQuFPyGbcAAdeij.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HQuFPyGbcAAdeij?format=jpg&amp;name=orig>)
+
+## [@random_walker · 2026-08-27T11:11:50+00:00](<https://x.com/i/status/2092933101697585601>)
+
+<!-- radar-post {"author":{"handle":"random_walker","id":"10834752","name":"Arvind Narayanan"},"kind":"repost","link_card":{"title":"Why AI hasn’t replaced software engineers, and won’t","url":"https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers"},"links":["https://t.co/79icF9hSKY","https://t.co/8ZofeCz8yS","https://t.co/ZA5TBDypfl","https://www.normaltech.ai/p/what-will-be-left-for-us-to-work","https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers","https://x.com/random_walker/status/2065408097640677572"],"post_id":"2092933101697585601","post_url":"https://x.com/i/status/2092933101697585601","posted_at":"2026-08-27T11:11:50+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2065408097640677572","repost_time":null,"reposted_by":[{"handle":"sayashk","id":"3084274082","name":"Sayash Kapoor"}]} -->
+
+<!-- radar-text text -->
+> This week I had the honor of speaking to Princeton’s entire incoming undergraduate class to address their AI anxieties. I had three messages for them — good news, bad news, and a note of optimism. Here’s a condensed version.
+>
+> The good news
+> We have enough evidence now to conclude that the shrill predictions of rapid, massive job loss were misplaced. Even in a field like software engineering where AI has been rapidly adopted, its effect has been to shift, not replace the role of the human (see the “decide-execute-deliver” framework https://t.co/8ZofeCz8yS)
+>
+> Similarly, the panic about what to major in is also misplaced. There will be enduring demand for computer science, philosophy, and just about everything else. (In fact, AI companies hiring philosophers has been a big recent trend.)
+>
+> The bad news
+> AI seems to help senior people much more than juniors. I can use AI for coding because I spent 25 years learning how to code, which lets me supervise coding agents effectively. (See my post on the “growth cycle” vs the “dependence spiral” https://t.co/79icF9hSKY)
+>
+> You are in a bind — you can’t offload your skill-building to AI, but you’ll graduate into a market where employers will expect you to get work done with AI. We never faced this dilemma. As a result we haven’t figured out how to revamp our classes to help you do both. You’ll have to help us figure it out. And you’ll need to somehow resist the constant temptation to turn to the shortcut machine.
+>
+> The hope
+> My point is not that AI is bad for learning. It’s an incredibly flexible tool. Is the internet good or bad for learning? Depends — are you using it to find research papers or waste time scrolling? I use AI every day for learning. The key is to use it to increase, not decrease your cognitive load. To learn deeper, not faster. There is no learning without the cognitive sweat. I try to make sure I’m mentally exhausted at the end of the day. I do feel that AI lets me push myself harder than I ever could before, and I have a vision that as AI continues to advance it will enable human-AI “co-superintelligence“. (I talked about this at the end of my ICML keynote. https://t.co/ZA5TBDypfl)
+
+**Quote** · <https://x.com/i/status/2065408097640677572> · archived separately
+
+**Reposted by** @sayashk · repost time unknown
+
+**Why AI hasn’t replaced software engineers, and won’t**
+
+<!-- radar-text link_card.description -->
+> Coding agents as normal technology
+
+**Links** · <https://t.co/79icF9hSKY> · <https://t.co/8ZofeCz8yS> · <https://t.co/ZA5TBDypfl> · <https://www.normaltech.ai/p/what-will-be-left-for-us-to-work> · <https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers> · <https://x.com/random_walker/status/2065408097640677572>
 
 ## [@SlowMist_Team · 2026-08-27T12:18:13+00:00](<https://x.com/i/status/2092949807912689915>)
 
@@ -348869,16 +350505,33 @@
 
 ## [@OwainEvans_UK · 2026-12-18T18:39:05+00:00](<https://x.com/i/status/2133995481600753968>)
 
-<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","post_id":"2133995481600753968","post_url":"https://x.com/i/status/2133995481600753968","posted_at":"2026-12-18T18:39:05+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133995468002824333","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","post_id":"2133995481600753968","post_url":"https://x.com/i/status/2133995481600753968","posted_at":"2026-12-18T18:39:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"reply","media":[{"height":1490,"id":"2133995464295071744","type":"photo","url":"https://pbs.twimg.com/media/HZ15kYGaQAA0ACJ.png","width":2104}],"post_id":"2133995468002824333","post_url":"https://x.com/i/status/2133995468002824333","posted_at":"2026-12-18T18:39:01+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2133995450684645859"},"reply_to":"https://x.com/i/status/2133995468002824333","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > Takeaway: Real RL combines imperfect rewards with quality judges. We find this combination often is not caught by the kind of monitors currently used in frontier systems.
 >
 > Thus clean results from CoT or activation may not be strong evidence of alignment. While we focus on fairly narrow tasks in non-frontier models, future work could investigate these phenomena at frontier scale.
 
-**Reply to** · <https://x.com/i/status/2133995468002824333> · link only
+**Reply to** · <https://x.com/i/status/2133995468002824333>
 
 **Reposted by** @OwainEvans_UK · repost time unknown
+
+### [@OwainEvans_UK · 2026-12-18T18:39:01+00:00](<https://x.com/i/status/2133995468002824333>) · Reply context for [@OwainEvans_UK](<https://x.com/i/status/2133995481600753968>)
+
+<!-- radar-text reply_post.text -->
+> Even if a model doesn't explicitly state its bias, can a CoT monitor still spot flawed reasoning?
+>
+> Unsurprisingly, models trained without a judge are often flagged.
+>
+> But models trained with a judge are not. Detection doesn't improve if the monitor also sees the model's CoT (even though the LLM judge didn't see the CoT in training).
+
+**Reply to** · <https://x.com/i/status/2133995450684645859> · archived separately
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HZ15kYGaQAA0ACJ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HZ15kYGaQAA0ACJ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HZ15kYGaQAA0ACJ?format=png&amp;name=orig>)
 
 ## [@OwainEvans_UK · 2026-12-18T18:39:07+00:00](<https://x.com/i/status/2133995493218992147>)
 
@@ -367247,7 +368900,7 @@
 
 ## [@CFGeek · 2026-12-23T03:16:58+00:00](<https://x.com/i/status/2135575362272928230>)
 
-<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2135575362272928230","post_url":"https://x.com/i/status/2135575362272928230","posted_at":"2026-12-23T03:16:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"original","media":[{"height":424,"id":"2135506869062094848","type":"photo","url":"https://pbs.twimg.com/media/HaLYLtnaUAAoMZ4.png","width":1750},{"height":496,"id":"2135507081964949504","type":"photo","url":"https://pbs.twimg.com/media/HaLYYGvaEAAhiQh.png","width":1758}],"post_id":"2135513310665851321","post_url":"https://x.com/i/status/2135513310665851321","posted_at":"2026-12-22T23:10:23+00:00"},"quotes":"https://x.com/i/status/2135513310665851321","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"CFGeek","id":"1275310261696557057","name":"Charles Foster"},"kind":"repost","post_id":"2135575362272928230","post_url":"https://x.com/i/status/2135575362272928230","posted_at":"2026-12-23T03:16:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"BethMayBarnes","id":"2695650792","name":"Elizabeth Barnes"},"kind":"reply","media":[{"height":424,"id":"2135506869062094848","type":"photo","url":"https://pbs.twimg.com/media/HaLYLtnaUAAoMZ4.png","width":1750},{"height":496,"id":"2135507081964949504","type":"photo","url":"https://pbs.twimg.com/media/HaLYYGvaEAAhiQh.png","width":1758}],"post_id":"2135513310665851321","post_url":"https://x.com/i/status/2135513310665851321","posted_at":"2026-12-22T23:10:23+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2135513307423617115"},"quotes":"https://x.com/i/status/2135513310665851321","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > I believe in mature industries like aviation, when companies notice an issue with a system, they can usually find root cause(s) so they can durably fix it.
@@ -367262,6 +368915,8 @@
 
 <!-- radar-text quote_post.text -->
 > 2. We don’t have clear root causes: we haven’t actually seen any cases where bad behavior was traced back to specific broken environments, then these were removed, then the behavior was fixed. Instead, usually new environments and graders are added which elicit, detect and penalize the bad behavior.
+
+**Reply to** · <https://x.com/i/status/2135513307423617115> · shown elsewhere
 
 **Media**
 
@@ -369831,6 +371486,23 @@
 
 **Reposted by** @allTheYud · repost time unknown
 
+## [@thsottiaux · 2026-12-23T20:34:15+00:00](<https://x.com/i/status/2135836404206977379>)
+
+<!-- radar-post {"author":{"handle":"thsottiaux","id":"1953337039510003712","name":"Tibo"},"kind":"repost","links":["https://t.co/ctFRvhZrH7"],"media":[{"height":1824,"id":"2135835486308663296","type":"photo","url":"https://pbs.twimg.com/media/HaQDDwQaAAAD-6Y.jpg","width":1714}],"post_id":"2135836404206977379","post_url":"https://x.com/i/status/2135836404206977379","posted_at":"2026-12-23T20:34:15+00:00","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7
+
+**Reposted by** @tszzl · repost time unknown
+
+**Links** · <https://t.co/ctFRvhZrH7>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaQDDwQaAAAD-6Y?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaQDDwQaAAAD-6Y.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaQDDwQaAAAD-6Y?format=jpg&amp;name=orig>)
+
 ## [@NousResearch · 2026-12-23T20:47:25+00:00](<https://x.com/i/status/2135839716859682820>)
 
 <!-- radar-post {"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"repost","links":["https://github.com/NousResearch/hermes-agent/releases#release-v1.1.0","https://t.co/PYAA1V0sYq","https://t.co/cDfiHiPeAD"],"media":[{"height":2700,"id":"2135839033917865984","type":"photo","url":"https://pbs.twimg.com/media/HaQGSQIWgAAEt7s.jpg","width":2160}],"post_id":"2135839716859682820","post_url":"https://x.com/i/status/2135839716859682820","posted_at":"2026-12-23T20:47:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"original","links":["https://hermesagent.com","https://t.co/0tBKWAdoMD","https://t.co/j55I2zPE9k"],"media":[{"duration":128.5,"format":"video/mp4","height":2160,"id":"2135838830292770816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135838830292770816/img/wGUavU8UeUIRCVCc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135838830292770816/vid/avc1/2160x2160/dOIMvpEJmCEiMRk9.mp4","width":2160}],"post_id":"2135839714569867529","post_url":"https://x.com/i/status/2135839714569867529","posted_at":"2026-12-23T20:47:24+00:00"},"reply_to":"https://x.com/i/status/2135839714569867529","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -370401,9 +372073,24 @@
 
 **Links** · <https://openai.com/index/surprising-agent-behavior-in-eim1/> · <https://t.co/VZYuwbuNU9>
 
+## [@MaskedTorah · 2026-12-24T02:09:28+00:00](<https://x.com/i/status/2135920763861676055>)
+
+<!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2135920763861676055","post_url":"https://x.com/i/status/2135920763861676055","posted_at":"2026-12-24T02:09:28+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135890308701331812","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+
+<!-- radar-text text -->
+> I agree with something in the direction of this point - many classic LW concerns are reasonable to worry about arising for models more capable than today’s and I have lots of concern about this stuff in the limit of superintelligence in ways that current observations give me limited comfort about. But I don’t feel great about how the MIRI-ish crowd has usually oriented to this cluster of argumentation.&#32;
+>
+> For one thing, I often see a rhetorical asymmetry: every observation of current models being deceptive or acting counter to human intent or pursuing instrumental goals is trotted out as a vindication with which to dunk on the foolish optimists, but every observation of good outcomes is vigorously defended as 100% compatible with the theory and ridiculous for anyone to update on. If you think it’s valid to claim bayes points in the former case, you necessarily must lose some in the latter (even if you correctly point out that the loss is not infinite).
+>
+> For another, “get to the fundamental limit of maximal superintelligence without developing deceptively misaligned schemers” is not at all obviously the win condition? Getting to merely von Neumann level intelligences capable of Pareto dominating human cognition, which are fairly robustly trying to pursue human directives, and using them to do a trillion years of intellectual labor on superalignment or pivotal acts seems like a very promising strategic position to me. The slipperiness with which I often see equivocation between ASI as “any source of major alignment research labor” versus “that which I can make limiting-case equilibrium-solving arguments about” frustrates me a lot.
+
+**Reply to** · <https://x.com/i/status/2135890308701331812> · archived separately
+
+**Reposted by** @tszzl · repost time unknown
+
 ## [@kaicathyc · 2026-12-24T02:12:21+00:00](<https://x.com/i/status/2135921489014620592>)
 
-<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","links":["https://openai.com/index/surprising-agent-behavior-in-eim1/","https://t.co/BPPDALFtyn"],"post_id":"2135921489014620592","post_url":"https://x.com/i/status/2135921489014620592","posted_at":"2026-12-24T02:12:21+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"kaicathyc","id":"1181779988","name":"Kai"},"kind":"repost","links":["https://openai.com/index/surprising-agent-behavior-in-eim1/","https://t.co/BPPDALFtyn"],"post_id":"2135921489014620592","post_url":"https://x.com/i/status/2135921489014620592","posted_at":"2026-12-24T02:12:21+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"john__allard","id":"1288679982999285761","name":"john allard"},{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://t.co/BPPDALFtyn
@@ -370420,7 +372107,7 @@
 >
 > Happy holidays, my friends. Rest up for next year.
 
-**Reposted by** @KelseyTuoc, @john__allard, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @john__allard, @tszzl, @_NathanCalvin · repost time unknown
 
 **Links** · <https://openai.com/index/surprising-agent-behavior-in-eim1/> · <https://t.co/BPPDALFtyn>
 
@@ -370470,14 +372157,14 @@
 
 ## [@Marcus_J_W · 2026-12-24T02:13:02+00:00](<https://x.com/i/status/2135921662784864680>)
 
-<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","links":["https://t.co/9fPBjcZPWn"],"media":[{"height":868,"id":"2135921656459612160","type":"photo","url":"https://pbs.twimg.com/media/HaRRbhFW0AAptS2.jpg","width":1376}],"post_id":"2135921662784864680","post_url":"https://x.com/i/status/2135921662784864680","posted_at":"2026-12-24T02:13:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135919334975283452","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"Marcus_J_W","id":"1853742243682582528","name":"Marcus Williams"},"kind":"repost","links":["https://t.co/9fPBjcZPWn"],"media":[{"height":868,"id":"2135921656459612160","type":"photo","url":"https://pbs.twimg.com/media/HaRRbhFW0AAptS2.jpg","width":1376}],"post_id":"2135921662784864680","post_url":"https://x.com/i/status/2135921662784864680","posted_at":"2026-12-24T02:13:02+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135919334975283452","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"tszzl","id":"1460283925","name":"roon"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > https://t.co/9fPBjcZPWn
 
 **Reply to** · <https://x.com/i/status/2135919334975283452> · archived separately
 
-**Reposted by** @KelseyTuoc, @_NathanCalvin · repost time unknown
+**Reposted by** @KelseyTuoc, @tszzl, @_NathanCalvin · repost time unknown
 
 **Links** · <https://t.co/9fPBjcZPWn>
 
@@ -370605,6 +372292,21 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=orig>)
+
+## [@modaleap · 2026-12-24T04:07:13+00:00](<https://x.com/i/status/2135950396611068096>)
+
+<!-- radar-post {"author":{"handle":"modaleap","id":"2088586076848054272","name":"丁震宇"},"kind":"repost","post_id":"2135950396611068096","post_url":"https://x.com/i/status/2135950396611068096","posted_at":"2026-12-24T04:07:13+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135748740489281584","repost_time":null,"reposted_by":[{"handle":"Pluvio9yte","id":"1667439202357899267","name":"雪踏乌云"}]} -->
+
+<!-- radar-text text -->
+> 今天已经完整定位清晰最近Claude大封号原因
+> 根源在于频繁请求a/的usage api接口
+> openusage/codexbar/orca等同时装多个都会导致这个问题，mac版的特殊bug也会导致频繁请求
+> 一旦频繁请求就会被cf和a/打成机器人和直接踢出登录，如果此时再登录基本必死号，需要卸载冷号甚至换IP
+> 封号的前兆：429/撞cf墙/需要重新登录
+
+**Quote** · <https://x.com/i/status/2135748740489281584> · shown elsewhere
+
+**Reposted by** @Pluvio9yte · repost time unknown
 
 ## [@TencentAI_News · 2026-12-24T04:30:00+00:00](<https://x.com/i/status/2135956130430157126>)
 
