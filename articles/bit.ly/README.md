@@ -2,6 +2,7 @@
 
 - ["未来中国论坛"发表十点共识 海外民运再起步](未来中国论坛-发表十点共识-海外民运再起步--be4bc3b429ec1e7b.md)
 - [Agent Harness Engineering: Build an agent by wrapping an LLM with a harness](Agent-Harness-Engineering-Build-an-agent-by-wrapping-an-LLM-with-a-harness--182370059cfc7f29.md)
+- [Anton Korinek](Anton-Korinek--d005f37ecfbda163.md)
 - [Ask Us Anything 2026](Ask-Us-Anything-2026--55ae229c6ff1770b.md)
 - [Battling a dictatorship, building a democracy](Battling-a-dictatorship-building-a-democracy--538fff1093c3516d.md)
 - [Beijing targeted friends of US-based reporter amid campaign against Radio Free Asia, documents reveal - ICIJ](Beijing-targeted-friends-of-US-based-reporter-amid-campaign-against-Radio-Free-Asia-documents-reveal-ICIJ--6e66e2f6c26fa6ba.md)

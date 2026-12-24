@@ -9,6 +9,7 @@
 - [Barriers to Next-Gen Geothermal](Barriers-to-Next-Gen-Geothermal--81f59256868dcdaf.md)
 - [Breaking the NEPA Litigation Doom Loop](Breaking-the-NEPA-Litigation-Doom-Loop--bead41226234a8cd.md)
 - [Former Economic and National Security Officials’ Endorsement of BAAJA](Former-Economic-and-National-Security-Officials-Endorsement-of-BAAJA--221734f73fc1f67b.md)
+- [How Should the US Prepare for Increasingly Automated AI R&amp;D?](How-Should-the-US-Prepare-for-Increasingly-Automated-AI-R-D--37673fe905cbba8a.md)
 - [How the Permitting Deal Works](How-the-Permitting-Deal-Works--e20c7aec20ccab55.md)
 - [How to Increase America’s AI Lead Over China](How-to-Increase-America-s-AI-Lead-Over-China--7706cb08514656f5.md)
 - [How to Secure the DNA Supply Chain](How-to-Secure-the-DNA-Supply-Chain--4b5e19ca395e5886.md)

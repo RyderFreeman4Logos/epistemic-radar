@@ -370,6 +370,7 @@
 - [Release TandemEngine 0.24.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-24-0-TandemLLM-TandemEngine--84d79ca5917422c6.md)
 - [Release TandemEngine 0.25.0 · TandemLLM/TandemEngine](Release-TandemEngine-0-25-0-TandemLLM-TandemEngine--0caf61549ffc491a.md)
 - [Release TensorFold 1.4.6 · ashhart/TensorFold](Release-TensorFold-1-4-6-ashhart-TensorFold--2773688a827a0c66.md)
+- [Release v0.1.5 · REXL3/REXL3](Release-v0-1-5-REXL3-REXL3--c9a4d8c56d3eab46.md)
 - [Releases · seraphis-migration/monero](Releases-seraphis-migration-monero--7c1b5b1fb0a30772.md)
 - [Replace the difficulty adjustment algorithm with ASERT or WTEMA · Issue #165 · monero-project/research-lab](Replace-the-difficulty-adjustment-algorithm-with-ASERT-or-WTEMA-Issue-165-monero-project-research-lab--4f564823bcfb8b83.md)
 - [Share or Perish (selfish mining mitigation) · Issue #146 · monero-project/research-lab](Share-or-Perish-selfish-mining-mitigation-Issue-146-monero-project-research-lab--d72a5d5dd9023567.md)

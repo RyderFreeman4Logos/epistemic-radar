@@ -104,6 +104,7 @@
 - [The "Length" of "Horizons" — LessWrong](The-Length-of-Horizons-LessWrong--1a9fb4ba3686ad30.md)
 - [The Bedrock of Fairness — LessWrong](The-Bedrock-of-Fairness-LessWrong--8f6a22dc9b22fb72.md)
 - [The Bedrock of Morality: Arbitrary? — LessWrong](The-Bedrock-of-Morality-Arbitrary-LessWrong--b1b0e2fb56089725.md)
+- [The Company Man — LessWrong](The-Company-Man-LessWrong--5e31260bb47e52fc.md)
 - [The Dark Art of Frame-Forcing — LessWrong](The-Dark-Art-of-Frame-Forcing-LessWrong--f9169e55e55f5baf.md)
 - [The Design Space of Minds-In-General — LessWrong](The-Design-Space-of-Minds-In-General-LessWrong--03f7ec4f831584fe.md)
 - [The Fun Theory Sequence — LessWrong](The-Fun-Theory-Sequence-LessWrong--9fda82184437ee5d.md)
