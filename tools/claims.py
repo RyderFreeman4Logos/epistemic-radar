@@ -18,7 +18,8 @@ ACTIONS = {"initial": "最早收录判断", "maintain": "维持", "revise": "修
 STATUS = {"published": "报告公开", "challenged": "证据受质疑", "withdrawn": "证据已撤回"}
 DIRECTION = {"supports": "支持", "weakens": "削弱", "mixed": "方向混合", "unknown": "方向未知"}
 GAPS = {"no_response": "未找到回应", "repost": "仅有转发", "team": "仅团队署名",
-        "missing_context": "上下文缺失", "incomplete": "归档不全"}
+        "missing_context": "上下文缺失", "incomplete": "归档不全",
+        "citation_corrected": "勘误后不再引用这份证据"}
 NOTES = {"reason": "理由", "confidence": "原始置信表述", "assumptions": "假设",
          "condition": "事前改判条件", "retrospective": "事后归纳", "acknowledgment": "明确承认",
          "interests": "公开利益关系", "cost": "披露的代价", "comparison": "对照出处"}
@@ -175,12 +176,18 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
                         entry["change"] = {"amount": row["value"] - old["value"],
                                            "unit": "pp" if row["unit"] == "%" else row["unit"]}
 
+    # Corrections may remove a citation. Keep the visible editions of direct hits
+    # before including dependencies, so a replacement report cannot widen the query.
+    if evidence:
+        linked = {available[k]["id"] for k in selected if available[k]["kind"] == "claim"}
+        selected.update(k for k, row in available.items() if row["id"] in linked)
+    direct = selected.copy()
     # Include the cited predecessors for inspection without expanding to unrelated claims.
     for key, row in reversed(available.items()):
         if key in selected:
             selected.update(row[f] for f in ("previous", "evidence") if f in row)
     items = [row for key, row in available.items()
-             if key in selected or row.get("ref") in selected and (not author or row["author"] == author)]
+             if key in selected or row.get("ref") in direct and (not author or row["author"] == author)]
     # A corrected edition remains inspectable but isn't a second independent response.
     updates = defaultdict(list)
     references = {(row["ref"], row["author"]) for row in items if "ref" in row}
@@ -190,15 +197,20 @@ def review(source, *, author=None, topic=None, evidence=None, as_of=None, clock=
             if row["id"] in latest:
                 latest[row["id"]]["superseded_by"] = row["key"]
             latest[row["id"]] = row
+    corrected = {(row["evidence"], row["author"], row["topic"]) for row in items
+                 if "evidence" in row and "superseded_by" in row}
     for row in latest.values():
         if "evidence" in row:
             updates[row["evidence"], row["author"], row["topic"]].append(row["key"])
     for row in items:
         if row["kind"] == "evidence" and (not evidence or row["id"] == evidence):
             for target in row["targets"]:
-                group = updates[row["key"], target["author"], target["topic"]]
+                binding = (row["key"], target["author"], target["topic"])
+                group = updates[binding]
                 response = dict(target, evidence=row["key"], claims=group)
-                if not group:
+                if not group and binding in corrected:
+                    response["unknown"] = "citation_corrected"
+                elif not group:
                     repost = (row["key"], target["author"]) in references
                     response["unknown"] = target.get("gap", "repost" if repost else "no_response")
                 responses.append(response)

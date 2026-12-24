@@ -91,6 +91,43 @@ class ClaimsTest(unittest.TestCase):
         self.assertEqual(items(now)["up@1"]["superseded_by"], "up@2")
         self.assertTrue(items(now)["up@2"]["late"])
 
+    def test_evidence_filter_keeps_correction_but_not_obsolete_response(self):
+        for replacement in (None, "new@1"):
+            with self.subTest(replacement=replacement):
+                rows = {r["id"]: r for r in sample()["records"] if r["version"] == 1}
+                original = rows["up"]
+                report = dict(rows["report"], targets=rows["report"]["targets"][:1])
+                new = dict(report, id="new", url="https://example.org/new")
+                unrelated = dict(original, id="aside", evidence="new@1", url="https://example.org/aside")
+                repost = dict(rows["mention"], ref="new@1")
+                corrected = dict(original, version=2, published="2026-01-04T12:00Z",
+                                 archived="2026-01-06T12:00Z", summary="更正依据。")
+                if replacement:
+                    corrected["evidence"] = replacement
+                else:
+                    del corrected["evidence"]
+                src = {"synthetic": True, "records": [
+                    rows["start"], report, new, original, unrelated, repost, corrected,
+                ]}
+                for clock, cutoff in [("public", "2026-01-03"), ("archive", "2026-01-05")]:
+                    old = claims.review(src, evidence="report", as_of=cutoff, clock=clock)
+                    self.assertEqual(old["responses"][0]["claims"], ["up@1"])
+                    self.assertNotIn("up@2", claims.markdown(old))
+                    self.assertNotIn("new@1", items(old))
+                view = claims.review(src, evidence="report")
+                self.assertEqual(view["responses"][0]["claims"], [])
+                self.assertEqual(view["responses"][0]["unknown"], "citation_corrected")
+                self.assertEqual(items(view)["up@1"]["superseded_by"], "up@2")
+                self.assertEqual(items(view)["up@2"]["summary"], "更正依据。")
+                self.assertEqual(len(view["responses"]), 1)
+                self.assertNotIn("aside@1", items(view))
+                self.assertNotIn("mention@1", items(view))
+                self.assertIn("勘误后不再引用", claims.markdown(view))
+                other = claims.review(src, evidence="new")
+                self.assertEqual(len(other["responses"]), 1)
+                self.assertEqual(set(other["responses"][0]["claims"]),
+                                 {"aside@1", "up@2"} if replacement else {"aside@1"})
+
     def test_retraction_is_explicit_no_numeric_inference(self):
         src = sample()
         row = next(row for row in src["records"] if row["id"] == "back")
