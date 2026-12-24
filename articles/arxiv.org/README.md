@@ -261,3 +261,4 @@
 - [arXiv:2605.20520v1 &#91;cs.AI&#93; 19 May 2026](arXiv-2605-20520v1-cs-AI-19-May-2026--b6342be9c9285c2c.md)
 - [gpt-oss-120b &amp; gpt-oss-20b Model Card](gpt-oss-120b-gpt-oss-20b-Model-Card--a10f26968a03428f.md)
 - [mHC: Manifold-Constrained Hyper-Connections](mHC-Manifold-Constrained-Hyper-Connections--9067e9760b6a9818.md)
+- [s1: Simple test-time scaling](s1-Simple-test-time-scaling--ee05a253393bcaaa.md)

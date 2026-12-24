@@ -6,3 +6,4 @@
 - [Improving Our LLM Pre-Training Efficiency](Improving-Our-LLM-Pre-Training-Efficiency--6a4eb995687e9725.md)
 - [Scaling Marin's Open LLM Pre-Training](Scaling-Marin-s-Open-LLM-Pre-Training--741b8861e59007af.md)
 - [There Is No Post-Training Data Commons](There-Is-No-Post-Training-Data-Commons--8c90cb22ab59898f.md)
+- [Upgrading the Engine in Flight: Improving Expert Parallelism during Marin 535B-A23B Pre-Training](Upgrading-the-Engine-in-Flight-Improving-Expert-Parallelism-during-Marin-535B-A23B-Pre-Training--1837bc5dda93b919.md)

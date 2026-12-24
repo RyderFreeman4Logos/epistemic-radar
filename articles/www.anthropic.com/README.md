@@ -36,6 +36,7 @@
 - [Detecting and preventing distillation attacks](Detecting-and-preventing-distillation-attacks--d3d38ded1c6032b4.md)
 - [Discovering cryptographic weaknesses with Claude](Discovering-cryptographic-weaknesses-with-Claude--dbe00c213e2d0ee6.md)
 - [Disrupting a deceptive recruitment operation](Disrupting-a-deceptive-recruitment-operation--8613b98d30c20058.md)
+- [Donating our open-source alignment tool](Donating-our-open-source-alignment-tool--04eef9e16814da8a.md)
 - [Effective context engineering for AI agents](Effective-context-engineering-for-AI-agents--126e07cf0d684e03.md)
 - [Effective context engineering for AI agents](Effective-context-engineering-for-AI-agents--6d7ad609a0608e58.md)
 - [Effective harnesses for long-running agents](Effective-harnesses-for-long-running-agents--7f7a70a676497580.md)

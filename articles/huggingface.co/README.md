@@ -50,6 +50,7 @@
 - [Comfy-Org/Comfy-Tatami · Hugging Face](Comfy-Org-Comfy-Tatami-Hugging-Face--35e12e72f8ab4105.md)
 - [DJLougen/Qwen3.5-9B-Math-GraphCalc · Hugging Face](DJLougen-Qwen3-5-9B-Math-GraphCalc-Hugging-Face--fcf8778545d29abc.md)
 - [DeepSeek-V4 - a deepseek-ai Collection](DeepSeek-V4-a-deepseek-ai-Collection--359f7f35758e1762.md)
+- [Eas00000n/RepressedMouse · Hugging Face](Eas00000n-RepressedMouse-Hugging-Face--6fee9f7a74c5e0a7.md)
 - [EvolventAI/PrimePCB · Datasets at Hugging Face](EvolventAI-PrimePCB-Datasets-at-Hugging-Face--533894302f4ac6b5.md)
 - [FIT17/Qwen4-35B-A3B-FTQ-GGUF · Hugging Face](FIT17-Qwen4-35B-A3B-FTQ-GGUF-Hugging-Face--2993263dc3513066.md)
 - [FermionResearch/Neutrino-2 · Hugging Face](FermionResearch-Neutrino-2-Hugging-Face--d40e14f8f813f467.md)

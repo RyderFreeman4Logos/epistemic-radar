@@ -135,6 +135,7 @@
 - [Unless its governance changes, Anthropic is untrustworthy — LessWrong](Unless-its-governance-changes-Anthropic-is-untrustworthy-LessWrong--f2510a4ae263d9d3.md)
 - [Unnatural Categories — LessWrong](Unnatural-Categories-LessWrong--8cffff1de5e2bf04.md)
 - [Value is Fragile — LessWrong](Value-is-Fragile-LessWrong--acb02402de7f2722.md)
+- [We Gave Five AIs a Robot, a Package and a Gun — LessWrong](We-Gave-Five-AIs-a-Robot-a-Package-and-a-Gun-LessWrong--af7ed80f98dea56f.md)
 - [What 2026 looks like — LessWrong](What-2026-looks-like-LessWrong--acacf04968fdabf9.md)
 - [What I Think, If Not Why — LessWrong](What-I-Think-If-Not-Why-LessWrong--ae9b7638a18c3d79.md)
 - [What Would You Do Without Morality? — LessWrong](What-Would-You-Do-Without-Morality-LessWrong--33dddfdc58d1972f.md)

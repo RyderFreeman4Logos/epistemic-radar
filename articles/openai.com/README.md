@@ -10,6 +10,7 @@
 - [Animating worlds](Animating-worlds--8c6187c1440573c8.md)
 - [Bringing dots to more people in ChatGPT](Bringing-dots-to-more-people-in-ChatGPT--d89450edde032882.md)
 - [Building an early warning system for LLM-aided biological threat creation](Building-an-early-warning-system-for-LLM-aided-biological-threat-creation--604cbd17de96d6f8.md)
+- [Building standards for the next phase of AI](Building-standards-for-the-next-phase-of-AI--31ed5afa3c229336.md)
 - [Careers](Careers--95ee5d06fcf17ba4.md)
 - [Careers](Careers--05afaa3d12c96263.md)
 - [ChatGPT plugins](ChatGPT-plugins--ee5a3b93c46b48f0.md)

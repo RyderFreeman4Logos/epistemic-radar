@@ -11,3 +11,4 @@
 - [Security is sleeping on emerging catastrophic risks](Security-is-sleeping-on-emerging-catastrophic-risks--1200a7f14ce60c2d.md)
 - [Solutions to the vulnpocalypse are here. They’re just not evenly distributed](Solutions-to-the-vulnpocalypse-are-here-They-re-just-not-evenly-distributed--f8448df3e9c76446.md)
 - [What I argued in my congressional briefing on AI cybersecurity policy priorities](What-I-argued-in-my-congressional-briefing-on-AI-cybersecurity-policy-priorities--caead68ee27f24a5.md)
+- [What we should do about emerging catastrophic AI cybersecurity risks](What-we-should-do-about-emerging-catastrophic-AI-cybersecurity-risks--7f5050aa2db6add8.md)

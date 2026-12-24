@@ -7,3 +7,4 @@
 - [The contradictions of Jensen Huang](The-contradictions-of-Jensen-Huang--027c7ecdffafaf84.md)
 - [The “guerilla warrior” who taught OpenAI to fight](The-guerilla-warrior-who-taught-OpenAI-to-fight--27feee0c45dc5fb1.md)
 - [To stop AI cheating, we need to fix shoddy training environments](To-stop-AI-cheating-we-need-to-fix-shoddy-training-environments--79743402a030d4d5.md)
+- [‘Unverifiable’ tasks won’t stop AI progress](Unverifiable-tasks-won-t-stop-AI-progress--63c37985d4c8bc9e.md)
