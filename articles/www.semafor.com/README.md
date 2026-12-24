@@ -10,6 +10,7 @@
 - [Exclusive: Some Nvidia directors continue push to bring Huang back](Exclusive-Some-Nvidia-directors-continue-push-to-bring-Huang-back--1a1450d841440790.md)
 - [Exclusive: The public wants a say in AI development](Exclusive-The-public-wants-a-say-in-AI-development--626abc75a76ab884.md)
 - [Exclusive: The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.](Exclusive-The-right-s-favorite-therapist-says-he-didn-t-use-AI-to-write-columns-Media-outlets-are-taking-his-word-for-it--d5e19d07a27cf386.md)
+- [Exclusive: Trump administration orders Kalshi to scrap AI price tracker over national security concerns](Exclusive-Trump-administration-orders-Kalshi-to-scrap-AI-price-tracker-over-national-security-concerns--6e19c7601c36b68c.md)
 - [Lawmakers pan Nvidia’s Huang after classified meeting](Lawmakers-pan-Nvidia-s-Huang-after-classified-meeting--46448983df056ffc.md)
 - [Leading progressive Democrat wants to make AI money toxic](Leading-progressive-Democrat-wants-to-make-AI-money-toxic--27d4d9c8e10617d5.md)
 - [Trump serious about Nvidia stake as White House monitors Huang](Trump-serious-about-Nvidia-stake-as-White-House-monitors-Huang--858d3efd9555460d.md)

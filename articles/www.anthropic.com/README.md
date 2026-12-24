@@ -58,6 +58,7 @@
 - [Inside Anthropic &#92; Episode 2](Inside-Anthropic-Episode-2--bb985c0db9262228.md)
 - [Inside Anthropic &#92; Episode 3](Inside-Anthropic-Episode-3--b9686ed72fdb4222.md)
 - [Inside Anthropic &#92; Our new podcast](Inside-Anthropic-Our-new-podcast--e266019935ff5987.md)
+- [Introducing Bloom: Automated behavioral evals](Introducing-Bloom-Automated-behavioral-evals--3fcefcb9d9b63491.md)
 - [Introducing Claude Conjectures](Introducing-Claude-Conjectures--699859a80f98f8df.md)
 - [Introducing Claude Fable 5.2 and Claude Mythos 5.2](Introducing-Claude-Fable-5-2-and-Claude-Mythos-5-2--a989f1582084d0cf.md)
 - [Introducing Claude Opus 4.5](Introducing-Claude-Opus-4-5--57f01cae307e1cb1.md)

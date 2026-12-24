@@ -2,6 +2,7 @@
 
 - [222 nm far-UVC light markedly reduces the level of infectious airborne virus in an occupied room - Scientific Reports](222-nm-far-UVC-light-markedly-reduces-the-level-of-infectious-airborne-virus-in-an-occupied-room-Scientific-Reports--3156632ea73ed418.md)
 - [Assembling unregulated DNA segments bypasses synthesis screening: regulate fragments as select agents - Nature Communications](Assembling-unregulated-DNA-segments-bypasses-synthesis-screening-regulate-fragments-as-select-agents-Nature-Communicatio--a7655ef32aa9b504.md)
+- [ChatGPT gives an extra productivity boost to weaker writers](ChatGPT-gives-an-extra-productivity-boost-to-weaker-writers--1a7f1dd3faaedaa1.md)
 - [Construction of complex and diverse DNA sequences using DNA three-way junctions - Nature](Construction-of-complex-and-diverse-DNA-sequences-using-DNA-three-way-junctions-Nature--9e9f0846f6fa5229.md)
 - [DeepMind AI weather forecaster beats world-class system](DeepMind-AI-weather-forecaster-beats-world-class-system--bbbfd861f4581fcd.md)
 - [Learning from prepandemic data to forecast viral escape - Nature](Learning-from-prepandemic-data-to-forecast-viral-escape-Nature--c2dfb89b7733b74e.md)

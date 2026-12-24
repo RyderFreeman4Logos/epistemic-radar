@@ -79,6 +79,7 @@
 - [OpenAI | Research &amp; Deployment](OpenAI-Research-Deployment--04d39e8bd5d50dd5.md)
 - [OpenWorks](OpenWorks--0abb9854521f4ccc.md)
 - [OpenWorks](OpenWorks--0f4cd9cda08fc0ba.md)
+- [Opening an OpenAI Office in Canada](Opening-an-OpenAI-Office-in-Canada--064eec8ff01cfc6b.md)
 - [Our agreement with the Department of War](Our-agreement-with-the-Department-of-War--8811c32ed894535e.md)
 - [Our decision on Cursor following its acquisition by SpaceX](Our-decision-on-Cursor-following-its-acquisition-by-SpaceX--dacd64b8ccca0019.md)
 - [Our first phase of embedded assessments](Our-first-phase-of-embedded-assessments--9d6a8a996943e3e0.md)
