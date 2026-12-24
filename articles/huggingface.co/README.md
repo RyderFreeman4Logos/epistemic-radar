@@ -278,5 +278,7 @@
 - [xai-org (xAI)](xai-org-xAI--7be92a3e8e65b174.md)
 - [zai-org/GLM-5.3-Flash · Hugging Face](zai-org-GLM-5-3-Flash-Hugging-Face--5302786105ea2e93.md)
 - [zai-org/GLM-5.4 · Hugging Face](zai-org-GLM-5-4-Hugging-Face--76db316bfc8eb9d9.md)
+- [zai-org/GLM-5.4 · Hugging Face](zai-org-GLM-5-4-Hugging-Face--82520fb07f90194b.md)
+- [zai-org/GLM-5.4-BF16 · Hugging Face](zai-org-GLM-5-4-BF16-Hugging-Face--36246a8c730bac55.md)
 - [zgcagi/Recurloop-1.3B · Hugging Face](zgcagi-Recurloop-1-3B-Hugging-Face--edf049dc84e2ba5a.md)
 - [zgcagi/ZGCM-Recurloop-Data · Datasets at Hugging Face](zgcagi-ZGCM-Recurloop-Data-Datasets-at-Hugging-Face--e534803c9ea19931.md)

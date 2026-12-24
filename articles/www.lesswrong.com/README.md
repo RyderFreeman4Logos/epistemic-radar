@@ -31,6 +31,7 @@
 - [Counterarguments to the basic AI x-risk case — LessWrong](Counterarguments-to-the-basic-AI-x-risk-case-LessWrong--ba7983ca5deaaefe.md)
 - [Created Already In Motion — LessWrong](Created-Already-In-Motion-LessWrong--a08f5a8a2013bbac.md)
 - [Current AIs seem pretty misaligned to me — LessWrong](Current-AIs-seem-pretty-misaligned-to-me-LessWrong--4a2f7ed63a26656b.md)
+- [Dec 20-23, 2026: Business as usual — LessWrong](Dec-20-23-2026-Business-as-usual-LessWrong--135137165953901d.md)
 - [Deep Deceptiveness — LessWrong](Deep-Deceptiveness-LessWrong--2c790484554984c2.md)
 - [Detached Lever Fallacy — LessWrong](Detached-Lever-Fallacy-LessWrong--58e24d5683ed9f9b.md)
 - [Does Your Morality Care What You Think? — LessWrong](Does-Your-Morality-Care-What-You-Think-LessWrong--fa59ad1cc90905e9.md)
