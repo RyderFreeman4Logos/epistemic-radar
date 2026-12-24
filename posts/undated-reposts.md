@@ -105202,6 +105202,33 @@
 
 [Video](<https://video.twimg.com/ext_tw_video/2077513583190269952/pu/vid/avc1/640x336/MqE2uv8TZ-t4KNjj.mp4>) · [Cover](<https://pbs.twimg.com/ext_tw_video_thumb/2077513583190269952/pu/img/Tv5sE5yRjvM0g0DX.jpg>)
 
+## [@workhelix · 2026-07-16T02:00:51+00:00](<https://x.com/i/status/2077574149921489040>)
+
+<!-- radar-post {"author":{"handle":"workhelix","id":"2065536220017672192","name":"Workhelix"},"kind":"repost","post_id":"2077574149921489040","post_url":"https://x.com/i/status/2077574149921489040","posted_at":"2026-07-16T02:00:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DigEconLab","id":"1263917894590742528","name":"Stanford Digital Economy Lab"},"kind":"original","links":["http://WeMustActNow.ai","https://t.co/6Ko3JTCODk","https://t.co/xrSFCTaAZk"],"media":[{"duration":78.453,"format":"video/mp4","height":1920,"id":"2076862704346857472","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2076862704346857472/img/E9zYlPUnwK3Nop0f.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2076862704346857472/vid/avc1/720x1280/47Sd-CoAHWFrYhY-.mp4","width":1080}],"post_id":"2076862931120373970","post_url":"https://x.com/i/status/2076862931120373970","posted_at":"2026-07-14T02:54:43+00:00"},"quotes":"https://x.com/i/status/2076862931120373970","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> 200+ economists. 16 Nobel laureates. When that many experts across the ideological spectrum agree on something, it's not noise, it's signal. Worth watching why @erikbryn thinks this matters.
+
+**Quote** · <https://x.com/i/status/2076862931120373970>
+
+**Reposted by** @erikbryn · repost time unknown
+
+### [@DigEconLab · 2026-07-14T02:54:43+00:00](<https://x.com/i/status/2076862931120373970>) · Quoted by [@workhelix](<https://x.com/i/status/2077574149921489040>)
+
+<!-- radar-text quote_post.text -->
+> The power of a statement isn't just in what it says, but who's saying it.
+>
+> Watch @erikbryn on why it matters that 200+ economists — including 16 Nobel laureates — signed "We Must Act Now."
+> https://t.co/6Ko3JTCODk https://t.co/xrSFCTaAZk
+
+**Links** · <http://WeMustActNow.ai> · <https://t.co/6Ko3JTCODk> · <https://t.co/xrSFCTaAZk>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2076862704346857472/img/E9zYlPUnwK3Nop0f.jpg>)](<https://video.twimg.com/amplify_video/2076862704346857472/vid/avc1/720x1280/47Sd-CoAHWFrYhY-.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2076862704346857472/vid/avc1/720x1280/47Sd-CoAHWFrYhY-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2076862704346857472/img/E9zYlPUnwK3Nop0f.jpg>)
+
 ## [@weiyux2021 · 2026-07-16T07:08:28+00:00](<https://x.com/i/status/2077651564391432375>)
 
 <!-- radar-post {"author":{"handle":"weiyux2021","id":"1993659774370758656","name":"动物园园长"},"kind":"repost","links":["https://t.co/s1PwnYoBtf"],"media":[{"height":1008,"id":"2077651552634826752","type":"photo","url":"https://pbs.twimg.com/media/HNVNFEnWcAAsWq6.jpg","width":1242}],"post_id":"2077651564391432375","post_url":"https://x.com/i/status/2077651564391432375","posted_at":"2026-07-16T07:08:28+00:00","repost_time":null,"reposted_by":[{"handle":"Reborn_in_Dawn","id":"968467721842147328","name":"梦境出逃"}]} -->
@@ -105520,6 +105547,21 @@
 <!-- radar-text quote_post.text -->
 > CHINA'S COMMERCE MINISTRY ANNOUNCES THAT THE U.S. HAS INFORMED THEM THAT THE NATIONAL EMERGENCY CONCERNING HONG KONG WILL NOT BE EXTENDED AND WILL BE TERMINATED.
 
+## [@DigEconLab · 2026-07-17T14:50:27+00:00](<https://x.com/i/status/2078130215323349222>)
+
+<!-- radar-post {"author":{"handle":"DigEconLab","id":"1263917894590742528","name":"Stanford Digital Economy Lab"},"kind":"repost","links":["https://open.spotify.com/episode/5IAn9IcHEa1zFaOLJ848Nb?si=tLzivzvUReqg4AMSAp7isA","https://podcasts.apple.com/us/podcast/the-a-i-trade-secrets-war-economists-say-we-must/id1528594034?i=1000777203435","https://t.co/a7XuD60wQl","https://t.co/bA4vlJVO8f"],"post_id":"2078130215323349222","post_url":"https://x.com/i/status/2078130215323349222","posted_at":"2026-07-17T14:50:27+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> This week's episode of Hard Fork unpacks "the loudest warning yet about AI and jobs" with Lab Director @erikbryn!
+>
+> Listen on Apple: https://t.co/a7XuD60wQl
+>
+> Listen on Spotify: https://t.co/bA4vlJVO8f
+
+**Reposted by** @erikbryn · repost time unknown
+
+**Links** · <https://open.spotify.com/episode/5IAn9IcHEa1zFaOLJ848Nb?si=tLzivzvUReqg4AMSAp7isA> · <https://podcasts.apple.com/us/podcast/the-a-i-trade-secrets-war-economists-say-we-must/id1528594034?i=1000777203435> · <https://t.co/a7XuD60wQl> · <https://t.co/bA4vlJVO8f>
+
 ## [@stanfordnlp · 2026-07-17T16:16:08+00:00](<https://x.com/i/status/2078151775669084373>)
 
 <!-- radar-post {"author":{"handle":"stanfordnlp","id":"118263124","name":"Stanford NLP Group"},"kind":"repost","links":["https://cs336.stanford.edu/","https://engineering.stanford.edu/news/tau-beta-pi-announces-2026-teaching-award-and-teaching-honor-roll","https://t.co/5VRnucflIQ","https://t.co/CyRRXQEq9w","https://t.co/E1pzUSC6Tr","https://t.co/H9GmweMswF","https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV"],"media":[{"height":447,"id":"2078151773311954945","type":"photo","url":"https://pbs.twimg.com/media/HNcUBv2bcAE7gdY.jpg","width":447}],"post_id":"2078151775669084373","post_url":"https://x.com/i/status/2078151775669084373","posted_at":"2026-07-17T16:16:08+00:00","repost_time":null,"reposted_by":[{"handle":"percyliang","id":"86481377","name":"Percy Liang"}]} -->
@@ -105544,6 +105586,28 @@
 [![Photo 1](<https://pbs.twimg.com/media/HNcUBv2bcAE7gdY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNcUBv2bcAE7gdY.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HNcUBv2bcAE7gdY?format=jpg&amp;name=orig>)
+
+## [@HooverInst · 2026-07-17T16:57:05+00:00](<https://x.com/i/status/2078162081459982491>)
+
+<!-- radar-post {"author":{"handle":"HooverInst","id":"86364947","name":"Hoover Institution"},"kind":"repost","link_card":{"title":"Breaking The “Front Door” Of The International STEM Talent Pipeline Will Erode America’s Competit...","url":"https://www.hoover.org/research/breaking-front-door-international-stem-talent-pipeline-will-erode-americas-competitive"},"links":["https://t.co/zo8NmEsI4x","https://www.hoover.org/research/breaking-front-door-international-stem-talent-pipeline-will-erode-americas-competitive"],"post_id":"2078162081459982491","post_url":"https://x.com/i/status/2078162081459982491","posted_at":"2026-07-17T16:57:05+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> US visas issued to international students fell by roughly a third in 2025. Today, DHS finalized changes to a rule known as "Duration of Status" — a move that will help lock that decline in place. The fallout for the STEM workforce, innovation, and economic growth could be severe.
+>
+> A sustained one-third decline in foreign STEM graduates entering the US labor force would shrink the high-skill STEM workforce by 6.2% overall and by 11.5% at the PhD level. Over a decade, that would cut annual US GDP by $240 billion to $481 billion, comparable to losing an entire state's economy.
+>
+> That's the estimate from @AmyMNice, in a guest research brief for Hoover's Immigration Initiative, drawing on research she co-authored with @m_clem and @JeremyLNeufeld.
+>
+> Read the full brief: https://t.co/zo8NmEsI4x
+
+**Reposted by** @erikbryn · repost time unknown
+
+**Breaking The “Front Door” Of The International STEM Talent Pipeline Will Erode America’s Competit...**
+
+<!-- radar-text link_card.description -->
+> Top international scientists, technologists, and engineers who first come to our country as university students have long benefitted the US workforce and economic growth. We estimate that a suite of...
+
+**Links** · <https://t.co/zo8NmEsI4x> · <https://www.hoover.org/research/breaking-front-door-international-stem-talent-pipeline-will-erode-americas-competitive>
 
 ## [@ah96785567 · 2026-07-17T23:39:00+00:00](<https://x.com/i/status/2078263226819563578>)
 
@@ -106331,6 +106395,23 @@
 
 [Video](<https://video.twimg.com/amplify_video/2079229923475263489/vid/avc1/3380x2160/6WZJ5tPLCt8J06BC.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2079229923475263489/img/yqsaIdiSekjHYQ8s.jpg>)
 
+## [@DigEconLab · 2026-07-20T16:35:15+00:00](<https://x.com/i/status/2079243753383137336>)
+
+<!-- radar-post {"author":{"handle":"DigEconLab","id":"1263917894590742528","name":"Stanford Digital Economy Lab"},"kind":"repost","link_card":{"title":"Tracking AI's Impact: Latest Insights from the AI Economic Indicators - Stanford Digital Economy Lab","url":"https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/"},"links":["https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/","https://t.co/EwkqwmXpHE"],"post_id":"2079243753383137336","post_url":"https://x.com/i/status/2079243753383137336","posted_at":"2026-07-20T16:35:15+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> WEBINAR THIS WED 7/22: Exploring the AI Economic Indicators and a Canaries update
+>
+> @erikbryn, @NelaRichardson of @ADP, and the Indicators team unpack the platform, including a big update to the Canaries results!
+>
+> Info and free registration here: https://t.co/EwkqwmXpHE
+
+**Reposted by** @erikbryn · repost time unknown
+
+**Tracking AI's Impact: Latest Insights from the AI Economic Indicators - Stanford Digital Economy Lab**
+
+**Links** · <https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/> · <https://t.co/EwkqwmXpHE>
+
 ## [@polynoamial · 2026-07-20T17:42:00+00:00](<https://x.com/i/status/2079260550895382965>)
 
 <!-- radar-post {"author":{"handle":"polynoamial","id":"825088493764407298","name":"Noam Brown"},"kind":"repost","link_card":{"title":"Safety and alignment in an era of long-horizon models","url":"https://openai.com/index/safety-alignment-long-horizon-models/"},"links":["https://openai.com/index/safety-alignment-long-horizon-models/","https://t.co/yePIzJGsAU"],"post_id":"2079260550895382965","post_url":"https://x.com/i/status/2079260550895382965","posted_at":"2026-07-20T17:42:00+00:00","repost_time":null,"reposted_by":[{"handle":"joel_bkr","id":"103418485","name":"Joel Becker"}]} -->
@@ -106797,6 +106878,24 @@
 
 [Original image](<https://pbs.twimg.com/media/HNt1VL-WgAAzcN1?format=jpg&amp;name=orig>)
 
+## [@workhelix · 2026-07-21T15:04:02+00:00](<https://x.com/i/status/2079583185600450709>)
+
+<!-- radar-post {"author":{"handle":"workhelix","id":"2065536220017672192","name":"Workhelix"},"kind":"repost","links":["https://t.co/4URTpl24wn"],"media":[{"height":628,"id":"2079583183083806722","type":"photo","url":"https://pbs.twimg.com/media/HNwp4wyWIAIPk83.jpg","width":1200}],"post_id":"2079583185600450709","post_url":"https://x.com/i/status/2079583185600450709","posted_at":"2026-07-21T15:04:02+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> Don't miss @erikbryn at @Ai4Conferences on Aug 6: "Know and Grow the ROI of AI." He'll cover finding high-value AI use cases, measuring ROI with real data, and scaling past scattered pilots.
+> Want real-time visibility into your own AI transformation? Find us at Booth 530. https://t.co/4URTpl24wn
+
+**Reposted by** @erikbryn · repost time unknown
+
+**Links** · <https://t.co/4URTpl24wn>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNwp4wyWIAIPk83?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HNwp4wyWIAIPk83.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HNwp4wyWIAIPk83?format=jpg&amp;name=orig>)
+
 ## [@HudsonInstitute · 2026-07-21T15:33:14+00:00](<https://x.com/i/status/2079590533245051193>)
 
 <!-- radar-post {"author":{"handle":"HudsonInstitute","id":"16742053","name":"Hudson Institute"},"kind":"repost","link_card":{"title":"China Insider | Chinese Interference in US Elections, US Sanctions on Hong Kong, Tenth Anniversary...","url":"https://t.co/b0vACDPTfn"},"links":["https://podcasts.apple.com/us/podcast/china-insider-chinese-interference-in-us-elections/id1657304008?i=1000777704657","https://t.co/4pW1Pfnwst","https://t.co/b0vACDPTfn"],"post_id":"2079590533245051193","post_url":"https://x.com/i/status/2079590533245051193","posted_at":"2026-07-21T15:33:14+00:00","repost_time":null,"reposted_by":[{"handle":"milesyu10","id":"1273795454237581313","name":"MilesYu 余茂春"}]} -->
@@ -106897,6 +106996,26 @@
 > Economist: "3% growth per year, tops. There'd be bottlenecks. Honestly, the people predicting explosive growth from AI should learn some economics."
 
 **Reposted by** @romeovdean, @lukeprog, @mooncat_is · repost time unknown
+
+## [@DigEconLab · 2026-07-21T17:19:30+00:00](<https://x.com/i/status/2079617274613559588>)
+
+<!-- radar-post {"author":{"handle":"DigEconLab","id":"1263917894590742528","name":"Stanford Digital Economy Lab"},"kind":"repost","link_card":{"title":"Stanford's AI Economist: The Next 10 Years Will Be the Best AND the Worst in History | Erik...","url":"https://podcasts.apple.com/us/podcast/stanfords-ai-economist-the-next-10-years-will-be-the/id1819090545?i=1000777720945"},"links":["https://podcasts.apple.com/us/podcast/stanfords-ai-economist-the-next-10-years-will-be-the/id1819090545?i=1000777720945","https://t.co/7wpNLVlTVQ"],"post_id":"2079617274613559588","post_url":"https://x.com/i/status/2079617274613559588","posted_at":"2026-07-21T17:19:30+00:00","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> Where does your career go in an AI world?
+>
+> Lab Director @ErikBryn joins today's episode of Silicon Valley Girl, with advice on how AI is reshaping jobs and what you can do about it.
+>
+> Listen on Apple: https://t.co/7wpNLVlTVQ
+
+**Reposted by** @erikbryn · repost time unknown
+
+**Stanford's AI Economist: The Next 10 Years Will Be the Best AND the Worst in History | Erik...**
+
+<!-- radar-text link_card.description -->
+> Podcast Episode · Silicon Valley Girl: AI, Tech and Career Growth · July 21 · 55m
+
+**Links** · <https://podcasts.apple.com/us/podcast/stanfords-ai-economist-the-next-10-years-will-be-the/id1819090545?i=1000777720945> · <https://t.co/7wpNLVlTVQ>
 
 ## [@DavidSKrueger · 2026-07-21T18:27:25+00:00](<https://x.com/i/status/2079634366335189074>)
 
@@ -107831,6 +107950,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HN1J1gSXcAA9xjy?format=jpg&amp;name=orig>)
 
+## [@erikbryn · 2026-07-22T15:32:20+00:00](<https://x.com/i/status/2079952692235944337>)
+
+<!-- radar-post {"author":{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"},"kind":"repost","post_id":"2079952692235944337","post_url":"https://x.com/i/status/2079952692235944337","posted_at":"2026-07-22T15:32:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"},"kind":"quote","post_id":"2079938351704986051","post_url":"https://x.com/i/status/2079938351704986051","posted_at":"2026-07-22T14:35:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DigEconLab","id":"1263917894590742528","name":"Stanford Digital Economy Lab"},"kind":"original","link_card":{"title":"Tracking AI's Impact: Latest Insights from the AI Economic Indicators - Stanford Digital Economy Lab","url":"https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/"},"links":["https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/","https://t.co/EwkqwmXpHE"],"post_id":"2079934207347052582","post_url":"https://x.com/i/status/2079934207347052582","posted_at":"2026-07-22T14:18:52+00:00"},"quotes":"https://x.com/i/status/2079934207347052582"},"quotes":"https://x.com/i/status/2079938351704986051","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> Starting in 30 minutes...
+
+**Quote** · <https://x.com/i/status/2079938351704986051>
+
+**Reposted by** @erikbryn · repost time unknown
+
+### [@erikbryn · 2026-07-22T14:35:21+00:00](<https://x.com/i/status/2079938351704986051>) · Quoted by [@erikbryn](<https://x.com/i/status/2079952692235944337>)
+
+<!-- radar-text quote_post.text -->
+> Please join us at 12noon ET when @NelaRichardson, @BharatKChandar, @RuyuChen, @connacher_ and I discuss the latest information about AI and the labor market from the @DigEconLab&#32;
+>
+> You can ask us questions during the webinar or post them in this thread.
+>
+> Details below.
+
+**Quote** · <https://x.com/i/status/2079934207347052582>
+
+#### [@DigEconLab · 2026-07-22T14:18:52+00:00](<https://x.com/i/status/2079934207347052582>) · Quoted by [@erikbryn](<https://x.com/i/status/2079938351704986051>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> The latest update to the AI Economic Indicators went live this morning with a big expansion to the Canaries Dashboard!
+>
+> Join our webinar with @erikbryn  and @NelaRichardson of @ADP at 9am PT / 12pm ET to learn what the data are saying: https://t.co/EwkqwmXpHE
+
+**Tracking AI's Impact: Latest Insights from the AI Economic Indicators - Stanford Digital Economy Lab**
+
+**Links** · <https://digitaleconomy.stanford.edu/event/tracking-ais-impact-a-briefing-on-the-ai-economic-indicators/> · <https://t.co/EwkqwmXpHE>
+
 ## [@claudeai · 2026-07-22T17:20:05+00:00](<https://x.com/i/status/2079979809606664564>)
 
 <!-- radar-post {"author":{"handle":"claudeai","id":"1943306828697550848","name":"Claude"},"kind":"repost","links":["https://t.co/21DKJTJmrz"],"media":[{"duration":27.458,"format":"video/mp4","height":2160,"id":"2079973875807301633","thumbnail_url":"https://pbs.twimg.com/media/HN2S7ktXkAEL7Bu.png","type":"video","url":"https://video.twimg.com/amplify_video/2079973875807301633/vid/avc1/1920x1080/2leywvdqoqWp2uKb.mp4","width":3840}],"post_id":"2079979809606664564","post_url":"https://x.com/i/status/2079979809606664564","posted_at":"2026-07-22T17:20:05+00:00","repost_time":null,"reposted_by":[{"handle":"AnthropicAI","id":"1353836358901501952","name":"Anthropic"}]} -->
@@ -108226,6 +108378,34 @@
 [![Photo 1](<https://pbs.twimg.com/media/HN6QU7haQAA7kg2?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HN6QU7haQAA7kg2.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HN6QU7haQAA7kg2?format=jpg&amp;name=orig>)
+
+## [@jasoncrawford · 2026-07-23T15:32:48+00:00](<https://x.com/i/status/2080315199920169405>)
+
+<!-- radar-post {"author":{"handle":"jasoncrawford","id":"3140391","name":"Jason Crawford"},"kind":"repost","post_id":"2080315199920169405","post_url":"https://x.com/i/status/2080315199920169405","posted_at":"2026-07-23T15:32:48+00:00","quote_context":"inline","quote_post":{"author":{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"},"kind":"original","post_id":"2080012807790272716","post_url":"https://x.com/i/status/2080012807790272716","posted_at":"2026-07-22T19:31:12+00:00"},"quotes":"https://x.com/i/status/2080012807790272716","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+
+<!-- radar-text text -->
+> Has anyone written about an NTSB for AI? Required disclosure of incidents, public incident database, anonymous reporting, that kind of thing
+>
+> Seems like one of the best examples of systematic root-cause analysis and continually driving down error rates, asymptoting to zero
+
+**Quote** · <https://x.com/i/status/2080012807790272716>
+
+**Reposted by** @erikbryn · repost time unknown
+
+### [@RyanGreenblatt · 2026-07-22T19:31:12+00:00](<https://x.com/i/status/2080012807790272716>) · Quoted by [@jasoncrawford](<https://x.com/i/status/2080315199920169405>)
+
+<!-- radar-text quote_post.text -->
+> If there's a public incident bad enough that it'd be pretty risky/hard for OpenAI *not* to disclose it, there were almost certainly more concerning incidents internally that we never heard about.
+>
+> Like, it'd be pretty surprising if the first time an AI hacks its way out of a sandbox and starts hacking other stuff, the thing it hacks is an external company rather than something inside OpenAI. First you get AIs hacking internal services (where disclosure isn't forced), and only later do you get something like this that's hard to keep quiet.
+>
+> So we probably could have seen this coming—if we'd known about the worst internal incidents. If there were a list of, say, the 10 worst incidents from a misalignment and severity perspective, you could look at how bad the worst one is and how fast severity falls off from there to get a real sense of how concerning things are.
+>
+> While OpenAI did disclose some earlier incidents, this was done in an ad hoc way such that we can't get a great sense of how bad things actually are. (And this was potentially too slow given how fast AI progress might go, though the delay is OK for now.) And of course, it's not clear that OpenAI is disclosing all risk-relevant details about this incident.
+>
+> We can't keep depending on ad hoc, voluntary disclosure as the stakes rise. And it seems pretty straightforward to do better: companies could maintain an updated list of the ~10 worst incidents over the past few months (with some delay—perhaps 1 or 2 weeks by default—before an incident has to be added and some allowed redactions).
+>
+> Better yet, a trusted third party could collect the worst incidents across all frontier companies, with a whistleblowing mechanism so employees can flag when the provided list/descriptions seriously misrepresent reality (and more generally avoid spin). A third party could also anonymize incidents—which also removes the incentive for companies to bury their heads in the sand.
 
 ## [@johnschulman2 · 2026-07-23T15:51:16+00:00](<https://x.com/i/status/2080319844952822154>)
 
@@ -118001,7 +118181,7 @@
 
 ## [@amasad · 2026-08-16T19:20:53+00:00](<https://x.com/i/status/2089069905375351169>)
 
-<!-- radar-post {"author":{"handle":"amasad","id":"166138615","name":"Amjad Masad"},"kind":"repost","links":["https://t.co/lP62kI5rpr"],"media":[{"height":755,"id":"2089069902372245504","type":"photo","url":"https://pbs.twimg.com/media/HP3eAgHbkAAXX8H.jpg","width":1179}],"post_id":"2089069905375351169","post_url":"https://x.com/i/status/2089069905375351169","posted_at":"2026-08-16T19:20:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Avanika15","id":"1044749092444753920","name":"Avanika Narayan"},"kind":"original","post_id":"2089028986932470156","post_url":"https://x.com/i/status/2089028986932470156","posted_at":"2026-08-16T16:38:17+00:00"},"quotes":"https://x.com/i/status/2089028986932470156","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
+<!-- radar-post {"author":{"handle":"amasad","id":"166138615","name":"Amjad Masad"},"kind":"repost","links":["https://t.co/lP62kI5rpr"],"media":[{"height":755,"id":"2089069902372245504","type":"photo","url":"https://pbs.twimg.com/media/HP3eAgHbkAAXX8H.jpg","width":1179}],"post_id":"2089069905375351169","post_url":"https://x.com/i/status/2089069905375351169","posted_at":"2026-08-16T19:20:53+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Avanika15","id":"1044749092444753920","name":"Avanika Narayan"},"kind":"quote","post_id":"2089028986932470156","post_url":"https://x.com/i/status/2089028986932470156","posted_at":"2026-08-16T16:38:17+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2088867492907327573"},"quotes":"https://x.com/i/status/2089028986932470156","repost_time":null,"reposted_by":[{"handle":"erikbryn","id":"92116069","name":"Erik Brynjolfsson"}]} -->
 
 <!-- radar-text text -->
 > 18x improvement in intelligence per joule in 16 months. https://t.co/lP62kI5rpr
@@ -118024,6 +118204,8 @@
 > hard agree with @amasad —@JonSaadFalcon and my research indicates that intelligence efficiency (intelligence per watt) is rapidly improving and we will definitely *not* need data center scale compute to run agi!
 >
 > links to research in comments below 👇
+
+**Quote** · <https://x.com/i/status/2088867492907327573> · link only
 
 ## [@curl_justin · 2026-08-16T20:24:20+00:00](<https://x.com/i/status/2089085876588704223>)
 
@@ -163743,7 +163925,7 @@
 
 ## [@OwainEvans_UK · 2026-10-09T17:07:34+00:00](<https://x.com/i/status/2108605301163499933>)
 
-<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","links":["https://arxiv.org/abs/2602.04899","https://t.co/86qZztsWZ9","https://t.co/pFnD3g1oMh","https://www.lesswrong.com/posts/NwfGDbRDLsaWpNazH/phantom-transfer-works-via-extremely-subtle-semantic-cues"],"media":[{"height":716,"id":"2108605272218628096","type":"photo","url":"https://pbs.twimg.com/media/HUNFUr4bcAAn-NN.jpg","width":1826}],"post_id":"2108605301163499933","post_url":"https://x.com/i/status/2108605301163499933","posted_at":"2026-10-09T17:07:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"quote","post_id":"2108602983415955713","post_url":"https://x.com/i/status/2108602983415955713","posted_at":"2026-10-09T16:58:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"original","post_id":"2108597188159042041","post_url":"https://x.com/i/status/2108597188159042041","posted_at":"2026-10-09T16:35:20+00:00"},"quotes":"https://x.com/i/status/2108597188159042041"},"reply_to":"https://x.com/i/status/2108602983415955713","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
+<!-- radar-post {"author":{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"},"kind":"repost","links":["https://arxiv.org/abs/2602.04899","https://t.co/86qZztsWZ9","https://t.co/pFnD3g1oMh","https://www.lesswrong.com/posts/NwfGDbRDLsaWpNazH/phantom-transfer-works-via-extremely-subtle-semantic-cues"],"media":[{"height":716,"id":"2108605272218628096","type":"photo","url":"https://pbs.twimg.com/media/HUNFUr4bcAAn-NN.jpg","width":1826}],"post_id":"2108605301163499933","post_url":"https://x.com/i/status/2108605301163499933","posted_at":"2026-10-09T17:07:34+00:00","reply_context":"inline","reply_post":{"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"quote","post_id":"2108602983415955713","post_url":"https://x.com/i/status/2108602983415955713","posted_at":"2026-10-09T16:58:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"quote","post_id":"2108597188159042041","post_url":"https://x.com/i/status/2108597188159042041","posted_at":"2026-10-09T16:35:20+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2108589431951413450"},"quotes":"https://x.com/i/status/2108597188159042041"},"reply_to":"https://x.com/i/status/2108602983415955713","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
 
 <!-- radar-text text -->
 > Yes, this is about transfer between models that derive from the same base model. AFAIK, this is part of frontier post-training. Labs create many copies of the same base model, RL them on specific skills (math, code, law, finance etc), and then use distillation or OPD to merge them into the base.&#32;
@@ -163775,6 +163957,8 @@
 
 <!-- radar-text reply_post.quote_post.text -->
 > seems very significant for predicting alignment propagation through model lineages
+
+**Quote** · <https://x.com/i/status/2108589431951413450> · archived separately
 
 ## [@ArtificialAnlys · 2026-10-09T17:47:07+00:00](<https://x.com/i/status/2108615253085041003>)
 
@@ -184854,6 +185038,17 @@
 
 **Links** · <https://t.co/x6F8Dg6SLR> · <https://wapo.st/4smNlsC>
 
+## [@justjoshinyou13 · 2026-10-26T14:52:35+00:00](<https://x.com/i/status/2114731926888075690>)
+
+<!-- radar-post {"author":{"handle":"justjoshinyou13","id":"83282953","name":"Josh You"},"kind":"repost","post_id":"2114731926888075690","post_url":"https://x.com/i/status/2114731926888075690","posted_at":"2026-10-26T14:52:35+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Brief list of things I learned from Anthropic S-1:
+> - Their gross margin was 85% in H1 2026, not just in Q3. They confirm "Substantially all of cost of revenue consists of compute and infrastructure costs associated with customer-serving workloads."
+> - Their headcount is 5300 now, much higher than recent reports
+
+**Reposted by** @Jsevillamol · repost time unknown
+
 ## [@BharatKChandar · 2026-10-26T15:08:01+00:00](<https://x.com/i/status/2114735807349268970>)
 
 <!-- radar-post {"author":{"handle":"BharatKChandar","id":"919964516913373184","name":"Bharat Chandar"},"kind":"repost","post_id":"2114735807349268970","post_url":"https://x.com/i/status/2114735807349268970","posted_at":"2026-10-26T15:08:01+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -185207,6 +185402,43 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2114760760073052160/img/1OSwrWJztQL5umXN.jpg>)](<https://video.twimg.com/amplify_video/2114760760073052160/vid/avc1/1080x1080/knE6B-obZ3Ws-iNi.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2114760760073052160/vid/avc1/1080x1080/knE6B-obZ3Ws-iNi.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2114760760073052160/img/1OSwrWJztQL5umXN.jpg>)
+
+## [@AVERIorg · 2026-10-26T17:26:48+00:00](<https://x.com/i/status/2114770733830217778>)
+
+<!-- radar-post {"author":{"handle":"AVERIorg","id":"1909780830597042176","name":"AVERI"},"kind":"repost","links":["https://t.co/KKy2wAgjaI","https://t.co/UWKSnUjOco","https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review","https://www.averi.org/ourwork/averi-pilot-report-internal-safety-evaluation-quality-at-amazon"],"post_id":"2114770733830217778","post_url":"https://x.com/i/status/2114770733830217778","posted_at":"2026-10-26T17:26:48+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> AI companies make safety calls based in large part on internal tests they develop themselves. It’s rare for there to be independent assessment of the quality of those tests.
+>
+> Earlier this year, @Amazon and @AVERIorg agreed to a pilot project in which AVERI assessed the quality of Amazon’s internal safety evaluations. Today we’re releasing the result of that independent review. As a result of this project, Amazon is changing how it tests future models.
+>
+> Our review of Amazon’s internal AI safety evaluations confirmed several strengths such as topical diversity, and we found the evaluations to be consistent with Amazon’s public statements on them. At the same time, we found areas for improvement:
+>
+> - On attack sophistication, some prompts represented relatively straightforward attack vectors that would test safety filters rather than deeper model reasoning.
+> - On evaluation signal quality, we identified a concern that superficial cues, rather than safety reasoning, may drive some model refusals, so passing these evaluations might not indicate robust safety behavior in novel situations.
+> - On linguistic and stylistic diversity, some multilingual prompts were included, but prompts across risk categories were predominantly in English, and some prompt structures were reused across scenarios.
+> - On evaluation freshness, a small number of prompts contained temporal references that could become outdated.
+>
+> In response, Amazon reports four changes for future internal evaluations:
+>
+> - Refreshing its test sets to remove redundant prompts and add more challenging adversarial scenarios;
+> - Introducing a tiered difficulty calibration framework;
+> - Expanding multilingual coverage across all risk categories; and
+> - Establishing a quarterly review schedule to identify staleness and incorporate emerging attack patterns.
+>
+> Why does this matter? A passing grade on an easy test doesn’t tell us much on its own. As the stakes of AI development and deployment grow, we think that this kind of independent evaluation of internal evaluations (“metaevaluation”) will grow in importance.
+>
+> We appreciate Amazon opening their internal evaluations up to outside review. We hope more companies take this step to help make their models safer.
+>
+> While no clear standards exist for metaevaluation yet, @AVERIorg is working to change that. We look forward to sharing more pilot results in the coming months and will continue our work developing standards with institutions like @aievalforum.&#32;
+>
+> Read AVERI’s full blog post here: https://t.co/KKy2wAgjaI
+>
+> Read Amazon’s blog post on the collaboration here: https://t.co/UWKSnUjOco
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/KKy2wAgjaI> · <https://t.co/UWKSnUjOco> · <https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review> · <https://www.averi.org/ourwork/averi-pilot-report-internal-safety-evaluation-quality-at-amazon>
 
 ## [@afrazhaowang · 2026-10-26T19:12:36+00:00](<https://x.com/i/status/2114797358714393072>)
 
@@ -185661,14 +185893,14 @@
 
 ## [@ChrisPainterYup · 2026-10-27T00:19:52+00:00](<https://x.com/i/status/2114874686945579100>)
 
-<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/jSSSklxsdD"],"media":[{"height":1362,"id":"2114873623563649024","type":"photo","url":"https://pbs.twimg.com/media/HVmKWwVawAAi18a.jpg","width":1396}],"post_id":"2114874686945579100","post_url":"https://x.com/i/status/2114874686945579100","posted_at":"2026-10-27T00:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"ChrisPainterYup","id":"930159122535866369","name":"Chris Painter"},"kind":"repost","links":["https://t.co/jSSSklxsdD"],"media":[{"height":1362,"id":"2114873623563649024","type":"photo","url":"https://pbs.twimg.com/media/HVmKWwVawAAi18a.jpg","width":1396}],"post_id":"2114874686945579100","post_url":"https://x.com/i/status/2114874686945579100","posted_at":"2026-10-27T00:19:52+00:00","repost_time":null,"reposted_by":[{"handle":"joshua_saxe","id":"1397281496","name":"Joshua Saxe"},{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > I’m building a team in DC. Everyone in Washington has a stake in ensuring that reliable info about alignment and RSI reaches the public.
 >
 > We need trustworthy communicators who can explain METR's loss-of-control risk assessments and goals to policymakers. https://t.co/jSSSklxsdD
 
-**Reposted by** @joshua_saxe, @METR_Evals, @lukeprog, @RishiBommasani · repost time unknown
+**Reposted by** @joshua_saxe, @METR_Evals, @lukeprog, @Jsevillamol, @RishiBommasani · repost time unknown
 
 **Links** · <https://t.co/jSSSklxsdD>
 
@@ -185688,6 +185920,27 @@
 **Reply to** · <https://x.com/i/status/2114861062138798091> · archived separately
 
 **Reposted by** @RishiBommasani · repost time unknown
+
+## [@AdriGarriga · 2026-10-27T00:56:29+00:00](<https://x.com/i/status/2114883902577983585>)
+
+<!-- radar-post {"author":{"handle":"AdriGarriga","id":"2364709375","name":"Adrià Garriga-Alonso"},"kind":"repost","post_id":"2114883902577983585","post_url":"https://x.com/i/status/2114883902577983585","posted_at":"2026-10-27T00:56:29+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> A Weakened Scientific Case for P≠NP
+>
+> In "The Scientific Case for P≠NP", Scott Aaronson makes the argument that P≠NP because, over and over, the asymptotic runtimes of unrelated algorithms seemingly *conspire* to keep NP-complete problems superpolynomial. It's as if an "invisible electric fence" prevents reductions from being fast enough or producing small enough problems to make the P and NP-complete regions touch.
+>
+> As one example of many, he mentions the Set Cover problem, where a greedy algorithm produces collections that are at most log(n)+1 times larger than the optimal solution. If they were just (1-ε)log n times larger, then it would be the case that P=NP.
+>
+> In the second half of the post, Scott argues that the same kind of conspiracy shows up when attempting to solve 3SAT in less than exponential time. Over and over, the runtimes of algorithms that can reduce 3SAT *coincidentally* turn out to run in exponential time.
+>
+> At the time that post firmly convinced me to believe P≠NP. But, if the Exponential Time Hypothesis is indeed refuted, this argument is put in serious doubt. The seeming mathematical conspiracy that in the second half argued for "3SAT is Ω(c^n)", turns out to be coincidences instead!! Why wouldn't the "invisible electric fence" that separates P from NP turn out to be a bunch of coincidences as well?
+>
+> Scott himself updated his subjective probability that P=NP from 3% to 5%, which is still low. I've asked him why in the comments to his blog (link in thread) because it's likely that I'm missing intuitions. But I'm pretty sure that the argumentum ad coincidentia parametrica in "The Scientific case for P≠NP" doesn't work anymore.
+>
+> For this reason that I find the ETH result very shocking. The Platonic realm really doesn't look like what we thought. I feel awe at the power of what is now clearly a mathematical superintelligence.
+
+**Reposted by** @Jsevillamol · repost time unknown
 
 ## [@kenklippenstein · 2026-10-27T01:26:34+00:00](<https://x.com/i/status/2114891472474443865>)
 
@@ -186685,6 +186938,36 @@
 
 **Reposted by** @eli_lifland, @DKokotajlo, @robertwiblin · repost time unknown
 
+## [@dwarkesh_sp · 2026-10-27T15:56:55+00:00](<https://x.com/i/status/2115110501378367826>)
+
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","post_id":"2115110501378367826","post_url":"https://x.com/i/status/2115110501378367826","posted_at":"2026-10-27T15:56:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"XploreAi","id":"995729710851280903","name":"Xplore AI"},"kind":"original","links":["https://t.co/bq4DkBjX6y"],"media":[{"duration":63.04,"format":"video/mp4","height":1080,"id":"2115104676379275264","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115104676379275264/img/pSfYCFuPupDqqedR.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115104676379275264/vid/avc1/1920x1080/BU3vLJMlXL4PmIwW.mp4","width":1920}],"post_id":"2115108667418964246","post_url":"https://x.com/i/status/2115108667418964246","posted_at":"2026-10-27T15:49:37+00:00"},"quotes":"https://x.com/i/status/2115108667418964246","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Miguel and Carlos are veteran engineers who are building environments to help AIs master real world engineering (aerospace, mechanical, electrical, etc).
+>
+> This kind of data will do for physical engineering what coding environments have done to software.
+>
+> Proud to be backing them.
+
+**Quote** · <https://x.com/i/status/2115108667418964246>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@XploreAi · 2026-10-27T15:49:37+00:00](<https://x.com/i/status/2115108667418964246>) · Quoted by [@dwarkesh_sp](<https://x.com/i/status/2115110501378367826>)
+
+<!-- radar-text quote_post.text -->
+> Introducing Real World Engineering Bench (RWE-Bench). AI isn’t great at designing rockets, engines, or chips yet. With better evals and RL environments, it will be.
+>
+> Software was just the beginning. The physical world is next. https://t.co/bq4DkBjX6y
+
+**Links** · <https://t.co/bq4DkBjX6y>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115104676379275264/img/pSfYCFuPupDqqedR.jpg>)](<https://video.twimg.com/amplify_video/2115104676379275264/vid/avc1/1920x1080/BU3vLJMlXL4PmIwW.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2115104676379275264/vid/avc1/1920x1080/BU3vLJMlXL4PmIwW.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115104676379275264/img/pSfYCFuPupDqqedR.jpg>)
+
 ## [@FanNie1208 · 2026-10-27T16:10:04+00:00](<https://x.com/i/status/2115113813620211818>)
 
 <!-- radar-post {"author":{"handle":"FanNie1208","id":"1765238885247066112","name":"Fan Nie"},"kind":"repost","links":["http://after42.org","https://t.co/iOrs6L7E9Y"],"media":[{"duration":183.2,"format":"video/mp4","height":1080,"id":"2115113545520283648","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115113545520283648/img/RcAYb8qVLXFSw0LB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115113545520283648/vid/avc1/1920x1080/eR-JBgWzWbFujIZ1.mp4","width":1920}],"post_id":"2115113813620211818","post_url":"https://x.com/i/status/2115113813620211818","posted_at":"2026-10-27T16:10:04+00:00","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
@@ -186711,6 +186994,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115113545520283648/img/RcAYb8qVLXFSw0LB.jpg>)](<https://video.twimg.com/amplify_video/2115113545520283648/vid/avc1/1920x1080/eR-JBgWzWbFujIZ1.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2115113545520283648/vid/avc1/1920x1080/eR-JBgWzWbFujIZ1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115113545520283648/img/RcAYb8qVLXFSw0LB.jpg>)
+
+## [@lightspeedvp · 2026-10-27T16:25:37+00:00](<https://x.com/i/status/2115117725794361850>)
+
+<!-- radar-post {"author":{"handle":"lightspeedvp","id":"59910220","name":"Lightspeed"},"kind":"repost","post_id":"2115117725794361850","post_url":"https://x.com/i/status/2115117725794361850","posted_at":"2026-10-27T16:25:37+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2115108667418964246","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Physical engineering has become a major frontier for verifiable reinforcement learning, yet it still lacks the same evals and verifiable rewards that domains like code and math share.
+>
+> @XploreAI’s Real World Engineering Bench offers the kind of training signal the models need to help close this gap with:
+>
+> → 20 tasks in mechanical, electrical and aerospace engineering.
+> → Every run graded automatically, using physics-based verifiers.
+> → Each task created by engineers with deep domain expertise.
+>
+> Xplore aims to build the physical problems models can’t solve yet. Congratulations on the launch @Carlos_Bort, Mike and team!
+>
+> CC: @JamesAlcorn94, @guruchahal
+
+**Quote** · <https://x.com/i/status/2115108667418964246> · shown elsewhere
+
+**Reposted by** @Jsevillamol · repost time unknown
 
 ## [@dwarkeshpodcast · 2026-10-27T16:30:00+00:00](<https://x.com/i/status/2115118829458125183>)
 
@@ -187259,6 +187563,49 @@
 
 **Links** · <https://openai.com/index/an-alien-mind/> · <https://t.co/FeIfWNe0UE>
 
+## [@KonstantinPilz · 2026-10-27T22:11:08+00:00](<https://x.com/i/status/2115204678283821245>)
+
+<!-- radar-post {"author":{"handle":"KonstantinPilz","id":"1437129140868685826","name":"Konstantin F. Pilz"},"kind":"repost","post_id":"2115204678283821245","post_url":"https://x.com/i/status/2115204678283821245","posted_at":"2026-10-27T22:11:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"original","media":[{"alt_text":"Stacked area chart: share of cumulative new AI compute (H100e) by country, 2023 Q3 to 2026 Q2. The US rises to about 72%, China about 10%, followed by the EU, Malaysia, Japan, India and others.","height":1500,"id":"2115186239494320128","type":"photo","url":"https://pbs.twimg.com/media/HVqmrZbacAAmO-W.png","width":1200}],"post_id":"2115186242459767006","post_url":"https://x.com/i/status/2115186242459767006","posted_at":"2026-10-27T20:57:53+00:00"},"quotes":"https://x.com/i/status/2115186242459767006","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> I've long wondered if one could use customs data to figure out where AI chips get sold to. Lucio and @brightertmrrw at Epoch finally did it! Very excited to have another source of evidence on global compute distribution.
+
+**Quote** · <https://x.com/i/status/2115186242459767006>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@EpochAIResearch · 2026-10-27T20:57:53+00:00](<https://x.com/i/status/2115186242459767006>) · Quoted by [@KonstantinPilz](<https://x.com/i/status/2115204678283821245>)
+
+<!-- radar-text quote_post.text -->
+> Since 2022, 72% of the world’s AI compute has ended up in the US and about 10% in China.
+>
+> And the US share keeps growing. It acquired around 60% of new compute each year from 2022 to 2024, then 72% in 2025, and 78% in the first half of 2026.
+>
+> This data comes from our interactive AI Chip Imports explorer, which estimates and visualizes national compute shares using customs records.
+>
+> It’s the latest piece in our project to map the AI chip supply chain, which also provides data on the components used to manufacture chips, sales volumes, the data centers that house chips, and the companies that own and use them.
+>
+> More on this new data and what we’ve learned below.
+
+**Media**
+
+[![Stacked area chart: share of cumulative new AI compute (H100e) by country, 2023 Q3 to 2026 Q2. The US rises to about 72%, China about 10%, followed by the EU, Malaysia, Japan, India and others.](<https://pbs.twimg.com/media/HVqmrZbacAAmO-W?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HVqmrZbacAAmO-W.png>)
+
+[Original image](<https://pbs.twimg.com/media/HVqmrZbacAAmO-W?format=png&amp;name=orig>)
+
+## [@ramonrodriganez · 2026-10-27T22:38:17+00:00](<https://x.com/i/status/2115211509987205167>)
+
+<!-- radar-post {"author":{"handle":"ramonrodriganez","id":"541678038","name":"Ramon Rodrigáñez"},"kind":"repost","post_id":"2115211509987205167","post_url":"https://x.com/i/status/2115211509987205167","posted_at":"2026-10-27T22:38:17+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2115108667418964246","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Equipo bestial con founder de Nova basado en Madrid.&#32;
+>
+> Muy 🔥🔥🔥 como se está poniendo la escena en Madrid AI
+
+**Quote** · <https://x.com/i/status/2115108667418964246> · shown elsewhere
+
+**Reposted by** @Jsevillamol · repost time unknown
+
 ## [@ONagel33303 · 2026-10-27T23:09:25+00:00](<https://x.com/i/status/2115219343894356006>)
 
 <!-- radar-post {"author":{"handle":"ONagel33303","id":"1942934223498973184","name":"Ori Nagel"},"kind":"repost","links":["https://t.co/OwDtXinAgF"],"media":[{"duration":44.837,"format":"video/mp4","height":720,"id":"2115217708564529153","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115217708564529153/img/F79M1uDsR0FVeSEC.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115217708564529153/vid/avc1/1280x720/SI8zx4Wiyn0MGBTl.mp4","width":1280}],"post_id":"2115219343894356006","post_url":"https://x.com/i/status/2115219343894356006","posted_at":"2026-10-27T23:09:25+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -187294,6 +187641,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115160572660535296/img/89An68dybuEjmMcW.jpg>)](<https://video.twimg.com/amplify_video/2115160572660535296/vid/avc1/720x656/6ph78PWReWwrhqLv.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2115160572660535296/vid/avc1/720x656/6ph78PWReWwrhqLv.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115160572660535296/img/89An68dybuEjmMcW.jpg>)
+
+## [@SamuelAlbanie · 2026-10-27T23:41:47+00:00](<https://x.com/i/status/2115227492839530738>)
+
+<!-- radar-post {"author":{"handle":"SamuelAlbanie","id":"250086323","name":"Samuel Albanie 🇬🇧"},"kind":"repost","links":["https://t.co/Xif1oPBWkT"],"media":[{"height":1394,"id":"2115226749017493504","type":"photo","url":"https://pbs.twimg.com/media/HVrLhXKXkAAVJXi.jpg","width":2198}],"post_id":"2115227492839530738","post_url":"https://x.com/i/status/2115227492839530738","posted_at":"2026-10-27T23:41:47+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> maybe the most important graph in the world https://t.co/Xif1oPBWkT
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/Xif1oPBWkT>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVrLhXKXkAAVJXi?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVrLhXKXkAAVJXi.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVrLhXKXkAAVJXi?format=jpg&amp;name=orig>)
 
 ## [@TheMidasProj · 2026-10-27T23:48:00+00:00](<https://x.com/i/status/2115229054164959728>)
 
@@ -187484,6 +187848,42 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVrRjg0XUAAEo0i?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVrRjg0XUAAEo0i.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVrRjg0XUAAEo0i?format=jpg&amp;name=orig>)
+
+## [@scaling01 · 2026-10-28T02:36:19+00:00](<https://x.com/i/status/2115271414739505639>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2115271414739505639","post_url":"https://x.com/i/status/2115271414739505639","posted_at":"2026-10-28T02:36:19+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ArtificialAnlys","id":"1743487864934162432","name":"Artificial Analysis"},"kind":"original","links":["http://artificialanalysis.ai/methodology/progress-index","http://artificialanalysis.ai/trends","https://t.co/F50x3Q2Bik","https://t.co/vvg5dU6Kg5"],"media":[{"height":479,"id":"2115265191621603328","type":"photo","url":"https://pbs.twimg.com/media/HVrufBBasAAtUc3.jpg","width":1199}],"post_id":"2115265195417403444","post_url":"https://x.com/i/status/2115265195417403444","posted_at":"2026-10-28T02:11:36+00:00"},"quotes":"https://x.com/i/status/2115265195417403444","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Total ECI victory.&#32;
+>
+> Anthropic adopted it. Google adopted it. Artificial Analysis adopted it.
+>
+> I'm happy to see my favorites winning.
+
+**Quote** · <https://x.com/i/status/2115265195417403444>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@ArtificialAnlys · 2026-10-28T02:11:36+00:00](<https://x.com/i/status/2115265195417403444>) · Quoted by [@scaling01](<https://x.com/i/status/2115271414739505639>)
+
+<!-- radar-text quote_post.text -->
+> Alongside v5, we're launching the Artificial Analysis Progress Index v1. It places language models released since November 2022 on one capability scale, across a wide span of benchmarks.
+>
+> Use the Progress Index to compare how underlying capability has changed over time, including between models released years apart. To compare models for current use cases and understand the present frontier, use the Intelligence Index, which remains our primary measure of current model intelligence.
+>
+> Thank you to @EpochAIResearch and @AnthropicAI - we built on learnings from the Epoch Capabilities Index in designing the Progress Index
+>
+> Explore the Progress Index: https://t.co/vvg5dU6Kg5
+>
+> Methodology: https://t.co/F50x3Q2Bik
+
+**Links** · <http://artificialanalysis.ai/methodology/progress-index> · <http://artificialanalysis.ai/trends> · <https://t.co/F50x3Q2Bik> · <https://t.co/vvg5dU6Kg5>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVrufBBasAAtUc3?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVrufBBasAAtUc3.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HVrufBBasAAtUc3?format=jpg&amp;name=orig>)
 
 ## [@SlowMist_Team · 2026-10-28T02:48:06+00:00](<https://x.com/i/status/2115274377289949292>)
 
@@ -188069,6 +188469,52 @@
 [![Photo 1](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVtXutJWsAEn0k5?format=jpg&amp;name=orig>)
+
+## [@scaling01 · 2026-10-28T10:14:51+00:00](<https://x.com/i/status/2115386805516218473>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","media":[{"height":265,"id":"2115385361647976448","type":"photo","url":"https://pbs.twimg.com/media/HVtbx1QWwAAttKM.png","width":677}],"post_id":"2115386805516218473","post_url":"https://x.com/i/status/2115386805516218473","posted_at":"2026-10-28T10:14:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"quote","media":[{"height":1481,"id":"1919381494692237312","type":"photo","url":"https://pbs.twimg.com/media/GqMDTNOW0AAhvaa.png","width":2378}],"post_id":"1919389344617414824","post_url":"https://x.com/i/status/1919389344617414824","posted_at":"2025-05-05T13:50:54+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1919217718420508782"},"quotes":"https://x.com/i/status/1919389344617414824","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> The ECI was introduced one year ago
+>
+> Before that I had my own Index which was based on Elo.
+> But when the ECI launched I recognized the supremacy of the IRT methodology and stopped working on my own Index
+>
+> Although I was thinking about adopting the methodology, I didn't do it because it wasn't novel enough
+
+**Quote** · <https://x.com/i/status/1919389344617414824>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVtbx1QWwAAttKM?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HVtbx1QWwAAttKM.png>)
+
+[Original image](<https://pbs.twimg.com/media/HVtbx1QWwAAttKM?format=png&amp;name=orig>)
+
+### [@scaling01 · 2025-05-05T13:50:54+00:00](<https://x.com/i/status/1919389344617414824>) · Quoted by [@scaling01](<https://x.com/i/status/2115386805516218473>)
+
+<!-- radar-text quote_post.text -->
+> I'm back and Gemini 2.5 Pro is still the king (no glaze)
+>
+> I did some more manual data cleaning and scrapped the shitty "average scaled score" and replaced it with Glicko-2 rating system with params:
+> INITIAL_RATING = 1500
+> INITIAL_RD     = 350
+> INITIAL_VOL    = 0.06
+> TAU (τ)        = 0.5
+>
+> Furthermore I increased the minimum number of appearances from 5 to 10 benchmarks to make it more stable.
+>
+> The labels show the lower 95% ratings (a conservative lower skill estimate) and in brackets the number of benchmarks the model appeared in.
+> Below this post I attached the full table with mu, sigma, lower 95% ratings and number of appearances.
+
+**Quote** · <https://x.com/i/status/1919217718420508782> · link only
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GqMDTNOW0AAhvaa?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GqMDTNOW0AAhvaa.png>)
+
+[Original image](<https://pbs.twimg.com/media/GqMDTNOW0AAhvaa?format=png&amp;name=orig>)
 
 ## [@divagr1925 · 2026-10-28T10:44:47+00:00](<https://x.com/i/status/2115394340357116169>)
 
@@ -191049,6 +191495,37 @@
 
 **Reposted by** @geleilaoshi · repost time unknown
 
+## [@brightertmrrw · 2026-10-29T16:49:13+00:00](<https://x.com/i/status/2115848441989615748>)
+
+<!-- radar-post {"author":{"handle":"brightertmrrw","id":"1461220767018803202","name":"Isabel Juniewicz"},"kind":"repost","link_card":{"title":"The Nvidia-sized hole in US GDP statistics","url":"https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics"},"links":["https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics","https://t.co/tvRcGjqBpR"],"post_id":"2115848441989615748","post_url":"https://x.com/i/status/2115848441989615748","posted_at":"2026-10-29T16:49:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JosephPolitano","id":"3309908860","name":"Joey Politano 🏳️‍🌈"},"kind":"original","links":["https://t.co/6fSCrlMafw"],"media":[{"height":1843,"id":"2115789605366562816","type":"photo","url":"https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ.png","width":2886}],"post_id":"2115797405325251040","post_url":"https://x.com/i/status/2115797405325251040","posted_at":"2026-10-29T13:26:25+00:00"},"quotes":"https://x.com/i/status/2115797405325251040","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> That's because Nvidia's design work is missing from US GDP statistics! It flips back to positive once you account for that. https://t.co/tvRcGjqBpR
+
+**Quote** · <https://x.com/i/status/2115797405325251040>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**The Nvidia-sized hole in US GDP statistics**
+
+<!-- radar-text link_card.description -->
+> US GDP growth has been underestimated by about 0.3 percentage points because statistics miss most of Nvidia's US-generated income, a gap that could widen to 2 points by 2028. Epoch AI traces the...
+
+**Links** · <https://epoch.ai/publications/the-nvidia-sized-hole-in-us-gdp-statistics> · <https://t.co/tvRcGjqBpR>
+
+### [@JosephPolitano · 2026-10-29T13:26:25+00:00](<https://x.com/i/status/2115797405325251040>) · Quoted by [@brightertmrrw](<https://x.com/i/status/2115848441989615748>)
+
+<!-- radar-text quote_post.text -->
+> So much of the value of AI infrastructure is embedded in imports rather than US production that the boom in AI investment has had much less impact on GDP than headline figures suggest, even flipping negative this quarter as import growth outstrips investment growth https://t.co/6fSCrlMafw
+
+**Links** · <https://t.co/6fSCrlMafw>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ.png>)
+
+[Original image](<https://pbs.twimg.com/media/HVzLb6dWgAAoyDQ?format=png&amp;name=orig>)
+
 ## [@w01fe · 2026-10-29T17:05:34+00:00](<https://x.com/i/status/2115852555762929732>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","link_card":{"title":"An updated Model Spec for more capable and beneficial AI","url":"https://openai.com/index/updated-model-spec"},"links":["https://openai.com/index/updated-model-spec","https://t.co/EdBbpGwyGS"],"post_id":"2115852555762929732","post_url":"https://x.com/i/status/2115852555762929732","posted_at":"2026-10-29T17:05:34+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -191239,6 +191716,29 @@
 
 **Reposted by** @RishiBommasani · repost time unknown
 
+## [@EpochAIResearch · 2026-10-29T19:56:45+00:00](<https://x.com/i/status/2115895634385649694>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","links":["https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling","https://epoch.ai/data/ai-chip-sales","https://t.co/rcxMLsJpcS","https://t.co/t5f7LRClAI"],"media":[{"alt_text":"Stacked bar graph showing quarterly AI chip computing capacity growth from 2024 Q1 to 2026 Q2 by designer, with a 2.5× per year trend line.","height":1500,"id":"2115895631197949952","type":"photo","url":"https://pbs.twimg.com/media/HV0r3bda0AAMkyi.png","width":1200}],"post_id":"2115895634385649694","post_url":"https://x.com/i/status/2115895634385649694","posted_at":"2026-10-29T19:56:45+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> The computing power of AI chips sold each quarter has grown 2.5× per year since the start of 2024. That’s down from roughly 6× in 2023, led by Nvidia’s then-new H100 GPU.
+>
+> Some evidence suggests growth slowed further. But quarterly sales are noisy, and our data ends just as Nvidia begins shipping its next-generation chips, a move that has historically spiked sales. This could be a lull between generations.
+>
+> See our website for more details on the analysis: https://t.co/rcxMLsJpcS
+>
+> This is from our AI chip sales dataset, which uses financial reports, company disclosures, and more to estimate compute, power usage, and spending for a wide variety of chips: https://t.co/t5f7LRClAI
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling> · <https://epoch.ai/data/ai-chip-sales> · <https://t.co/rcxMLsJpcS> · <https://t.co/t5f7LRClAI>
+
+**Media**
+
+[![Stacked bar graph showing quarterly AI chip computing capacity growth from 2024 Q1 to 2026 Q2 by designer, with a 2.5× per year trend line.](<https://pbs.twimg.com/media/HV0r3bda0AAMkyi?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV0r3bda0AAMkyi.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV0r3bda0AAMkyi?format=png&amp;name=orig>)
+
 ## [@ChrisRMcGuire · 2026-10-29T20:29:40+00:00](<https://x.com/i/status/2115903917376831566>)
 
 <!-- radar-post {"author":{"handle":"ChrisRMcGuire","id":"1960171581847547904","name":"Chris McGuire"},"kind":"repost","post_id":"2115903917376831566","post_url":"https://x.com/i/status/2115903917376831566","posted_at":"2026-10-29T20:29:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"original","media":[{"duration":414.6,"format":"video/mp4","height":720,"id":"2115890350485323776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2115890350485323776/img/99t3sJYL3bqhsxJD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2115890350485323776/vid/avc1/1280x720/faPGTL3rxSQNXk18.mp4","width":1280}],"post_id":"2115890928116437118","post_url":"https://x.com/i/status/2115890928116437118","posted_at":"2026-10-29T19:38:03+00:00"},"quotes":"https://x.com/i/status/2115890928116437118","repost_time":null,"reposted_by":[{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"}]} -->
@@ -191375,6 +191875,82 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2115925170409922561/img/Rn5kiiChKH5RvG8H.jpg>)](<https://video.twimg.com/amplify_video/2115925170409922561/vid/avc1/1290x720/eosBkluwtAHNFOds.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2115925170409922561/vid/avc1/1290x720/eosBkluwtAHNFOds.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2115925170409922561/img/Rn5kiiChKH5RvG8H.jpg>)
+
+## [@choblin29 · 2026-10-29T22:13:45+00:00](<https://x.com/i/status/2115930112994713807>)
+
+<!-- radar-post {"author":{"handle":"choblin29","id":"1927646451741372416","name":"Choblin"},"kind":"repost","links":["http://Z.ai","https://t.co/HLWjyfsvyK's"],"media":[{"height":673,"id":"2115925224705417216","type":"photo","url":"https://pbs.twimg.com/media/HV1Gx_3a4AA4uAW.png","width":909},{"height":214,"id":"2115925518520639488","type":"photo","url":"https://pbs.twimg.com/media/HV1HDGabYAAI_Xv.png","width":886},{"height":330,"id":"2115926332811227136","type":"photo","url":"https://pbs.twimg.com/media/HV1Hyf4bsAAappy.png","width":889}],"post_id":"2115930112994713807","post_url":"https://x.com/i/status/2115930112994713807","posted_at":"2026-10-29T22:13:45+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115921730682404869","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> HOLY MOLY: Epoch AI spent over $100,000 testing https://t.co/HLWjyfsvyK's open-weight GLM 5.3 against Firefox and another ~$100,000 against Google Chrome, framing the runs as a security exercise without triggering a single API refusal from any provider.&#32;
+>
+> The model failed to compromise Chrome with the same harness, while getting to the point where GLM 5.3 could exploit Firefox's "patch gap" to compromise ALL SIX releases from Sept. 17 to Oct. 26 in controlled tests.
+>
+> It reverse-engineered published security fixes that hadn't reached users yet, building webpages that could steal a local file simply by being visited. No clicks required.
+>
+> Once set up, each new Firefox exploit cost just ~$1,000 and could be developed autonomously in as little as 12 hours.
+
+**Quote** · <https://x.com/i/status/2115921730682404869> · archived separately
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <http://Z.ai> · <https://t.co/HLWjyfsvyK's>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV1Gx_3a4AA4uAW?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV1Gx_3a4AA4uAW.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV1Gx_3a4AA4uAW?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HV1HDGabYAAI_Xv?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV1HDGabYAAI_Xv.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV1HDGabYAAI_Xv?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HV1Hyf4bsAAappy?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV1Hyf4bsAAappy.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV1Hyf4bsAAappy?format=png&amp;name=orig>)
+
+## [@enthusednotebk · 2026-10-29T23:27:23+00:00](<https://x.com/i/status/2115948642687222248>)
+
+<!-- radar-post {"author":{"handle":"enthusednotebk","id":"1590444308292943872","name":"Jaeho"},"kind":"repost","post_id":"2115948642687222248","post_url":"https://x.com/i/status/2115948642687222248","posted_at":"2026-10-29T23:27:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115921730682404869","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Worked on an early prototype of this. We find that models can easily exploit browsers in the few hours where a security fix is published but not yet shipped to users, for only $1,000!
+
+**Quote** · <https://x.com/i/status/2115921730682404869> · archived separately
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+## [@scaling01 · 2026-10-29T23:38:39+00:00](<https://x.com/i/status/2115951479882424758>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","post_id":"2115951479882424758","post_url":"https://x.com/i/status/2115951479882424758","posted_at":"2026-10-29T23:38:39+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"reply","links":["https://t.co/yIOIqkNKI6"],"media":[{"duration":0,"format":"video/mp4","height":316,"id":"2052542018363002882","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HHwYF0MXEAIROP-.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HHwYF0MXEAIROP-.mp4","width":300}],"post_id":"2052542022183956551","post_url":"https://x.com/i/status/2052542022183956551","posted_at":"2026-05-08T00:12:07+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2052541660022907109"},"quotes":"https://x.com/i/status/2052542022183956551","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> I’ve joined @EpochAIResearch as a researcher
+>
+> I’m very thankful to all of you for following along on this journey and making this possible!
+>
+> post frequency and shitpost rate will likely decrease
+>
+> views are still my own
+
+**Quote** · <https://x.com/i/status/2052542022183956551>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@scaling01 · 2026-05-08T00:12:07+00:00](<https://x.com/i/status/2052542022183956551>) · Quoted by [@scaling01](<https://x.com/i/status/2115951479882424758>)
+
+<!-- radar-text quote_post.text -->
+> @YafahEdelman https://t.co/yIOIqkNKI6
+
+**Reply to** · <https://x.com/i/status/2052541660022907109> · link only
+
+**Links** · <https://t.co/yIOIqkNKI6>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/tweet_video_thumb/HHwYF0MXEAIROP-.jpg>)](<https://video.twimg.com/tweet_video/HHwYF0MXEAIROP-.mp4>)
+
+[Video](<https://video.twimg.com/tweet_video/HHwYF0MXEAIROP-.mp4>) · [Cover](<https://pbs.twimg.com/tweet_video_thumb/HHwYF0MXEAIROP-.jpg>)
 
 ## [@Kenntnis22 · 2026-10-29T23:45:00+00:00](<https://x.com/i/status/2115953075143725180>)
 
@@ -191903,6 +192479,26 @@
 
 **Links** · <https://note.com/eichan_sh/n/nef62285a3d5f?sub_rt=share_pw> · <https://t.co/ArDH2GDMG2>
 
+## [@EhudReiter · 2026-10-30T09:58:16+00:00](<https://x.com/i/status/2116107408443429246>)
+
+<!-- radar-post {"author":{"handle":"EhudReiter","id":"2484034296","name":"Ehud Reiter"},"kind":"repost","post_id":"2116107408443429246","post_url":"https://x.com/i/status/2116107408443429246","posted_at":"2026-10-30T09:58:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"EhudReiter","id":"2484034296","name":"Ehud Reiter"},"kind":"original","links":["https://t.co/VGXFPEZs1I","https://www.abdnjobs.co.uk/vacancy/professor-of-computing-science-621974.html"],"post_id":"2113247722765455700","post_url":"https://x.com/i/status/2113247722765455700","posted_at":"2026-10-22T12:34:54+00:00"},"quotes":"https://x.com/i/status/2113247722765455700","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Reminder that Aberdeen CS is looking for a new full Professor, preferably in NLP
+
+**Quote** · <https://x.com/i/status/2113247722765455700>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@EhudReiter · 2026-10-22T12:34:54+00:00](<https://x.com/i/status/2113247722765455700>) · Quoted by [@EhudReiter](<https://x.com/i/status/2116107408443429246>)
+
+<!-- radar-text quote_post.text -->
+> Aberdeen CS is hiring a new (full) Professor!  Basically a replacement for me, so especially interested in NLP people, but open to other CS fields as well.  Closing date is 19 Nov. Feel free to ping me if you have any questions
+>
+> https://t.co/VGXFPEZs1I
+
+**Links** · <https://t.co/VGXFPEZs1I> · <https://www.abdnjobs.co.uk/vacancy/professor-of-computing-science-621974.html>
+
 ## [@tuzi_mx · 2026-10-30T10:52:40+00:00](<https://x.com/i/status/2116121100237353361>)
 
 <!-- radar-post {"author":{"handle":"tuzi_mx","id":"1997919574772391936","name":"月兔_兔子"},"kind":"repost","links":["https://t.co/dcMMiVHnGE"],"media":[{"height":1347,"id":"2116120681272496128","type":"photo","url":"https://pbs.twimg.com/media/HV34jEUa0AAGVTS.jpg","width":1080}],"post_id":"2116121100237353361","post_url":"https://x.com/i/status/2116121100237353361","posted_at":"2026-10-30T10:52:40+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"},"kind":"quote","links":["https://t.co/QdnRmcQj7Q"],"media":[{"height":3691,"id":"2115066040715485184","type":"photo","url":"https://pbs.twimg.com/media/HVo5W6FWoAAeMwF.jpg","width":3627}],"post_id":"2115067307047174356","post_url":"https://x.com/i/status/2115067307047174356","posted_at":"2026-10-27T13:05:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"},"kind":"quote","links":["https://t.co/Z9FV5XJhmd"],"media":[{"height":459,"id":"2115023392831139840","type":"photo","url":"https://pbs.twimg.com/media/HVoSkeVXcAAP5ho.jpg","width":1226}],"post_id":"2115023965597179951","post_url":"https://x.com/i/status/2115023965597179951","posted_at":"2026-10-27T10:13:03+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"},"kind":"original","media":[{"height":1402,"id":"2093019437301415936","type":"photo","url":"https://pbs.twimg.com/media/HQvmFsRWwAADxsH.jpg","width":1122}],"post_id":"2093019856174284917","post_url":"https://x.com/i/status/2093019856174284917","posted_at":"2026-08-27T16:56:34+00:00"},"quotes":"https://x.com/i/status/2093019856174284917"},"quotes":"https://x.com/i/status/2115023965597179951"},"quotes":"https://x.com/i/status/2115067307047174356","repost_time":null,"reposted_by":[{"handle":"tuzi_ai","id":"1941171614072344576","name":"兔妹_兔子"}]} -->
@@ -192237,6 +192833,45 @@
 
 **Reposted by** @RichardMCNgo · repost time unknown
 
+## [@ramez · 2026-10-30T18:22:02+00:00](<https://x.com/i/status/2116234187648991708>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2116234187648991708","post_url":"https://x.com/i/status/2116234187648991708","posted_at":"2026-10-30T18:22:02+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},"kind":"quote","links":["https://t.co/t4NR6jg9W1"],"media":[{"height":612,"id":"2116176384045518848","type":"photo","url":"https://pbs.twimg.com/media/HV4rNZUakAARMrq.png","width":640}],"post_id":"2116176389695304159","post_url":"https://x.com/i/status/2116176389695304159","posted_at":"2026-10-30T14:32:22+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"original","links":["https://t.co/2AWj0IhGh2"],"media":[{"height":860,"id":"2116159770457419778","type":"photo","url":"https://pbs.twimg.com/media/HV4cGW4WMAIFIFY.jpg","width":1600}],"post_id":"2116161147304878412","post_url":"https://x.com/i/status/2116161147304878412","posted_at":"2026-10-30T13:31:48+00:00"},"quotes":"https://x.com/i/status/2116161147304878412"},"quotes":"https://x.com/i/status/2116176389695304159","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> For good or ill, this is the world we live in. Cyber security cannot be achieved via closed model guardrails. The only viable path is to use frontier models *more* aggressively to find &amp;amp; fix vulnerabilities. That means giving more people access, not fewer.
+
+**Quote** · <https://x.com/i/status/2116176389695304159>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@Jsevillamol · 2026-10-30T14:32:22+00:00](<https://x.com/i/status/2116176389695304159>) · Quoted by [@ramez](<https://x.com/i/status/2116234187648991708>)
+
+<!-- radar-text quote_post.text -->
+> The meme is true! https://t.co/t4NR6jg9W1
+
+**Quote** · <https://x.com/i/status/2116161147304878412>
+
+**Links** · <https://t.co/t4NR6jg9W1>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV4rNZUakAARMrq?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV4rNZUakAARMrq.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV4rNZUakAARMrq?format=png&amp;name=orig>)
+
+#### [@AIRiskExplorer · 2026-10-30T13:31:48+00:00](<https://x.com/i/status/2116161147304878412>) · Quoted by [@Jsevillamol](<https://x.com/i/status/2116176389695304159>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Open-weight models, led by DeepSeek, appeared in 21 reported operations in Q3 2026, more than in all previous quarters combined (14). In H2 2026, they appear in 46% of the operations where we know the model type. https://t.co/2AWj0IhGh2
+
+**Links** · <https://t.co/2AWj0IhGh2>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV4cGW4WMAIFIFY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV4cGW4WMAIFIFY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV4cGW4WMAIFIFY?format=jpg&amp;name=orig>)
+
 ## [@dwarkeshpodcast · 2026-10-30T18:23:32+00:00](<https://x.com/i/status/2116234563764539591>)
 
 <!-- radar-post {"author":{"handle":"dwarkeshpodcast","id":"1914489728940036096","name":"Dwarkesh Podcast"},"kind":"repost","media":[{"duration":313.834,"format":"video/mp4","height":1080,"id":"2116218835338428416","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116218835338428416/img/MCiTCeuwvKs-E8wl.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116218835338428416/vid/avc1/1080x1080/qP5LxF8DnHhPSPoe.mp4","width":1080}],"post_id":"2116234563764539591","post_url":"https://x.com/i/status/2116234563764539591","posted_at":"2026-10-30T18:23:32+00:00","repost_time":null,"reposted_by":[{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"}]} -->
@@ -192313,6 +192948,23 @@
 
 **Reposted by** @RichardMCNgo · repost time unknown
 
+## [@EpochAIResearch · 2026-10-30T19:41:03+00:00](<https://x.com/i/status/2116254070944170440>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","links":["https://t.co/jDdrktihTC"],"media":[{"alt_text":"A graph shows the rising acknowledgment of LLM and specialized AI tool use in biology preprints from 2021 to 2026, nearly equal in 2026.","height":1500,"id":"2116254067865669632","type":"photo","url":"https://pbs.twimg.com/media/HV5x3MGb0AAxrVO.png","width":1200}],"post_id":"2116254070944170440","post_url":"https://x.com/i/status/2116254070944170440","posted_at":"2026-10-30T19:41:03+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Acknowledgments of large language model (LLM) use in biology preprints have grown exponentially since 2023. In three years, the share of preprints acknowledging LLM use is nearly as high as acknowledgments of specialized AI tool use, at 17% vs. 19% in September. https://t.co/jDdrktihTC
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/jDdrktihTC>
+
+**Media**
+
+[![A graph shows the rising acknowledgment of LLM and specialized AI tool use in biology preprints from 2021 to 2026, nearly equal in 2026.](<https://pbs.twimg.com/media/HV5x3MGb0AAxrVO?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV5x3MGb0AAxrVO.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV5x3MGb0AAxrVO?format=png&amp;name=orig>)
+
 ## [@LottoLabs · 2026-10-30T20:20:28+00:00](<https://x.com/i/status/2116263992696111376>)
 
 <!-- radar-post {"author":{"handle":"LottoLabs","id":"1133860444437770240","name":"Lotto"},"kind":"repost","link_card":{"title":"LFM3-1.7B-TT-Mixed-BFP4-BFP8-P150 on Tenstorrent P150 32GB: speed test matrix","url":"https://www.localmaxxing.com/en/inference-benchmarks/cmvve25b60pwgs601c0ixry9g"},"links":["https://t.co/B51ZfqGgU2","https://www.localmaxxing.com/en/inference-benchmarks/cmvve25b60pwgs601c0ixry9g"],"post_id":"2116263992696111376","post_url":"https://x.com/i/status/2116263992696111376","posted_at":"2026-10-30T20:20:28+00:00","repost_time":null,"reposted_by":[{"handle":"tenstorrent","id":"828640486751600645","name":"Tenstorrent"}]} -->
@@ -192388,6 +193040,30 @@
 
 [Video](<https://video.twimg.com/amplify_video/2116274291150917634/vid/avc1/1280x720/Ql4gqK4UfrR_LLN8.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2116274291150917634/img/ZVn5hLOcILTrh4XB.jpg>)
 
+## [@MTSlive · 2026-10-30T21:15:37+00:00](<https://x.com/i/status/2116277869886493169>)
+
+<!-- radar-post {"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"repost","media":[{"duration":89.6,"format":"video/mp4","height":720,"id":"2116277791918637056","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116277791918637056/img/6VpErHoHvxim8ECG.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116277791918637056/vid/avc1/1280x720/NNyns8Au-kE7_RkN.mp4","width":1280}],"post_id":"2116277869886493169","post_url":"https://x.com/i/status/2116277869886493169","posted_at":"2026-10-30T21:15:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115921730682404869","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Epoch AI researcher @AlexBarry4 reveals how a $1,000 AI-generated attack could steal private files and crypto keys just by getting someone to visit a website in Firefox:
+>
+> "GLM 5.3, with a very minimal harness and about $1,000, you could get it to craft a website such that if you went to it with the current version of Firefox, it would be able to read files from your computer."
+>
+> "Files includes cookies, which can include authentication details that keep you logged into websites. Crypto keys. And API keys that could have lots of money behind them."
+>
+> "We were deliberately trying to recreate what a relatively unsophisticated actor could do. Not quite booting up an agent and saying, hey, can you hack this, but not tons more advanced than that."
+> @EpochAIResearch
+
+**Quote** · <https://x.com/i/status/2115921730682404869> · archived separately
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2116277791918637056/img/6VpErHoHvxim8ECG.jpg>)](<https://video.twimg.com/amplify_video/2116277791918637056/vid/avc1/1280x720/NNyns8Au-kE7_RkN.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2116277791918637056/vid/avc1/1280x720/NNyns8Au-kE7_RkN.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2116277791918637056/img/6VpErHoHvxim8ECG.jpg>)
+
 ## [@AndrewCurran_ · 2026-10-30T21:23:47+00:00](<https://x.com/i/status/2116279925313605646>)
 
 <!-- radar-post {"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"repost","links":["https://t.co/wMnwfJbb57"],"media":[{"height":990,"id":"2116279920729243648","type":"photo","url":"https://pbs.twimg.com/media/HV6JYBhbwAAkgzL.jpg","width":1080}],"post_id":"2116279925313605646","post_url":"https://x.com/i/status/2116279925313605646","posted_at":"2026-10-30T21:23:47+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
@@ -192404,6 +193080,32 @@
 [![Photo 1](<https://pbs.twimg.com/media/HV6JYBhbwAAkgzL?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV6JYBhbwAAkgzL.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HV6JYBhbwAAkgzL?format=jpg&amp;name=orig>)
+
+## [@MTSlive · 2026-10-30T21:35:25+00:00](<https://x.com/i/status/2116282854451855550>)
+
+<!-- radar-post {"author":{"handle":"MTSlive","id":"2029271146445848578","name":"MTS"},"kind":"repost","media":[{"duration":193.429,"format":"video/mp4","height":720,"id":"2116282749149663232","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2116282749149663232/img/86UWb9HChmYlUgTT.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2116282749149663232/vid/avc1/1280x720/dOsLGSsGnqH8JQEX.mp4","width":1280}],"post_id":"2116282854451855550","post_url":"https://x.com/i/status/2116282854451855550","posted_at":"2026-10-30T21:35:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2115921730682404869","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Epoch AI researcher @AlexBarry4 reveals how AI can turn a company's own security fixes into working exploits before users even get the update:
+>
+> "We got GLM 5.3 to go look for security fixes that Mozilla had already made to Firefox in their development repo, but that hadn’t made it to the stable release yet."
+>
+> "Mozilla and many other companies are using frontier LLMs to scan their code base and patch vulnerabilities."
+>
+> "That's valuable work. But if you don't also ensure those get pushed to users as quickly as possible, you’re saying, hey, for the next one week or four weeks, here’s a vulnerability in our software."
+>
+> "Models are getting increasingly good at decompiling binaries. It's not implausible that open weight models can take the old binary and the new binary, figure out which bit corresponds to a security patch, and reverse engineer an attack."
+> @EpochAIResearch
+
+**Quote** · <https://x.com/i/status/2115921730682404869> · archived separately
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2116282749149663232/img/86UWb9HChmYlUgTT.jpg>)](<https://video.twimg.com/amplify_video/2116282749149663232/vid/avc1/1280x720/dOsLGSsGnqH8JQEX.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2116282749149663232/vid/avc1/1280x720/dOsLGSsGnqH8JQEX.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2116282749149663232/img/86UWb9HChmYlUgTT.jpg>)
 
 ## [@EndeChenX · 2026-10-30T21:37:49+00:00](<https://x.com/i/status/2116283458406465854>)
 
@@ -193829,6 +194531,43 @@
 
 **Article links** · <https://arxiv.org/abs/1910.07467> · <https://arxiv.org/abs/1911.02150> · <https://arxiv.org/abs/2002.05202> · <https://arxiv.org/abs/2104.09864> · <https://arxiv.org/abs/2105.13290> · <https://arxiv.org/abs/2109.08668> · <https://arxiv.org/abs/2302.05442> · <https://arxiv.org/abs/2305.19466> · <https://arxiv.org/abs/2309.00071> · <https://arxiv.org/abs/2401.06066> · <https://arxiv.org/abs/2405.04434> · <https://arxiv.org/abs/2405.21060> · <https://arxiv.org/abs/2408.00118> · <https://arxiv.org/abs/2409.19606> · <https://arxiv.org/abs/2410.17897> · <https://arxiv.org/abs/2412.06464> · <https://arxiv.org/abs/2412.19437> · <https://arxiv.org/abs/2501.18795> · <https://arxiv.org/abs/2503.02130> · <https://arxiv.org/abs/2503.10622> · <https://arxiv.org/abs/2503.14456> · <https://arxiv.org/abs/2505.06708> · <https://arxiv.org/abs/2508.10925> · <https://arxiv.org/abs/2509.01322> · <https://arxiv.org/abs/2510.26692> · <https://arxiv.org/abs/2511.23404> · <https://arxiv.org/abs/2512.02556> · <https://arxiv.org/abs/2512.17351> · <https://arxiv.org/abs/2512.20856> · <https://arxiv.org/abs/2512.24880> · <https://arxiv.org/abs/2601.07372> · <https://arxiv.org/abs/2601.22966> · <https://arxiv.org/abs/2602.17004> · <https://arxiv.org/abs/2603.12201> · <https://arxiv.org/abs/2603.15031> · <https://arxiv.org/abs/2605.22791> · <https://arxiv.org/abs/2606.13392> · <https://arxiv.org/abs/2606.19348> · <https://arxiv.org/abs/2610.13630> · <https://forge.coreweave.com/wandb/nikita-v-pavlichenko-jetbrains/bux-timeline/overview> · <https://github.com/KellerJordan/modded-nanogpt/pull/186> · <https://github.com/KellerJordan/modded-nanogpt/pull/191> · <https://github.com/KellerJordan/modded-nanogpt/pull/264> · <https://github.com/KellerJordan/modded-nanogpt/pull/379> · <https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf> · <https://github.com/pilot7747/bux> · <https://github.com/pilot7747/bux/blob/main/docs/tutorials/timeline.md> · <https://github.com/pilot7747/bux/blob/main/examples/experiments/recipes/timeline_code.bux> · <https://github.com/pilot7747/bux/blob/main/scripts/timeline/fit.py> · <https://github.com/pilot7747/bux/tree/main/examples/experiments/timeline> · <https://huggingface.co/datasets/pavlichenko/bux-timeline> · <https://huggingface.co/spaces/pavlichenko/bux-timeline> · <https://kellerjordan.github.io/posts/muon/> · <https://spiky-homegrown-4cb.notion.site/Differential-Transformer-V2-2e7baa052def80ecaa93d4d67d125417> · <https://thinkingmachines.ai/news/introducing-inkling/#architecture>
 
+## [@scaling01 · 2026-10-31T20:29:44+00:00](<https://x.com/i/status/2116628710518616255>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/HaYMOQPQpG"],"media":[{"height":672,"id":"2116627637506363392","type":"photo","url":"https://pbs.twimg.com/media/HV_FnzdXUAAfjx7.jpg","width":1078}],"post_id":"2116628710518616255","post_url":"https://x.com/i/status/2116628710518616255","posted_at":"2026-10-31T20:29:44+00:00","quote_context":"inline","quote_post":{"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"original","links":["https://t.co/udfUb2MDwE"],"media":[{"height":550,"id":"2116609514849886208","type":"photo","url":"https://pbs.twimg.com/media/HV-1I7TW4AAU450.png","width":722}],"post_id":"2116611322377036192","post_url":"https://x.com/i/status/2116611322377036192","posted_at":"2026-10-31T19:20:38+00:00"},"quotes":"https://x.com/i/status/2116611322377036192","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> two of the ten largest AI data centers are in Malaysia&#32;
+>
+> both are operated by DayOne, whose largest customer is ByteDance https://t.co/HaYMOQPQpG
+
+**Quote** · <https://x.com/i/status/2116611322377036192>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/HaYMOQPQpG>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV_FnzdXUAAfjx7?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HV_FnzdXUAAfjx7.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HV_FnzdXUAAfjx7?format=jpg&amp;name=orig>)
+
+### [@scaling01 · 2026-10-31T19:20:38+00:00](<https://x.com/i/status/2116611322377036192>) · Quoted by [@scaling01](<https://x.com/i/status/2116628710518616255>)
+
+<!-- radar-text quote_post.text -->
+> In late 2027 Google will have the largest datacenter:
+> Goodnight - Claude, Texas
+>
+> either Google trains AGI there at the end of 2027 or Anthropic already took off and just buys the place https://t.co/udfUb2MDwE
+
+**Links** · <https://t.co/udfUb2MDwE>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HV-1I7TW4AAU450?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV-1I7TW4AAU450.png>)
+
+[Original image](<https://pbs.twimg.com/media/HV-1I7TW4AAU450?format=png&amp;name=orig>)
+
 ## [@lvwerra · 2026-10-31T20:51:57+00:00](<https://x.com/i/status/2116634303073321237>)
 
 <!-- radar-post {"author":{"handle":"lvwerra","id":"1105171148382326789","name":"Leandro von Werra"},"kind":"repost","links":["http://github.com/deepseek-ai/dsh-superagent-prototype","https://t.co/XR73mIvA0V"],"media":[{"height":2048,"id":"2116634297192820736","type":"photo","url":"https://pbs.twimg.com/media/HV_LrcuWMAAEFC8.jpg","width":1449}],"post_id":"2116634303073321237","post_url":"https://x.com/i/status/2116634303073321237","posted_at":"2026-10-31T20:51:57+00:00","repost_time":null,"reposted_by":[{"handle":"jun_song","id":"1831149867663798272","name":"Jun Song"}]} -->
@@ -194166,6 +194905,18 @@
 [![Photo 1](<https://pbs.twimg.com/media/HV_fUyqXUAAgY7M?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HV_fUyqXUAAgY7M.png>)
 
 [Original image](<https://pbs.twimg.com/media/HV_fUyqXUAAgY7M?format=png&amp;name=orig>)
+
+## [@YafahEdelman · 2026-11-01T02:34:38+00:00](<https://x.com/i/status/2116720540841034024>)
+
+<!-- radar-post {"author":{"handle":"YafahEdelman","id":"2382958098","name":"Yafah Edelman"},"kind":"repost","post_id":"2116720540841034024","post_url":"https://x.com/i/status/2116720540841034024","posted_at":"2026-11-01T02:34:38+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Conversation with someone from a chip startup on a recent flight:&#32;
+> Me: oh I'm at Epoch. We make basically every graph on the trajectory of AI, except one.
+>
+> Them: Oh! Yeah, I've heard of you. You make that graph with how long of a task AI can do over time!
+
+**Reposted by** @Jsevillamol · repost time unknown
 
 ## [@chaotictransfem · 2026-11-01T03:12:32+00:00](<https://x.com/i/status/2116730078990377296>)
 
@@ -195116,6 +195867,23 @@
 
 **Reposted by** @_lyraaaa_ · repost time unknown
 
+## [@SamuelAlbanie · 2026-11-01T22:51:31+00:00](<https://x.com/i/status/2117026780393664540>)
+
+<!-- radar-post {"author":{"handle":"SamuelAlbanie","id":"250086323","name":"Samuel Albanie 🇬🇧"},"kind":"repost","links":["https://t.co/MqOMmqlmLp"],"media":[{"height":1200,"id":"2117026736374243328","type":"photo","url":"https://pbs.twimg.com/media/HWEwmamXYAA3Gm5.jpg","width":1920}],"post_id":"2117026780393664540","post_url":"https://x.com/i/status/2117026780393664540","posted_at":"2026-11-01T22:51:31+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> is @EpochAIResearch figure output hitting a wall? https://t.co/MqOMmqlmLp
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/MqOMmqlmLp>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWEwmamXYAA3Gm5?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWEwmamXYAA3Gm5.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWEwmamXYAA3Gm5?format=jpg&amp;name=orig>)
+
 ## [@leomschwartz · 2026-11-01T23:13:24+00:00](<https://x.com/i/status/2117032289238405563>)
 
 <!-- radar-post {"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"repost","link_card":{"title":"Trump Administration Refuses to Release Information on AI Testing Framework","url":"https://www.theinformation.com/briefings/trump-administration-refuses-release-information-ai-testing-framework"},"links":["https://t.co/MnNnGpAFke","https://www.theinformation.com/briefings/trump-administration-refuses-release-information-ai-testing-framework"],"post_id":"2117032289238405563","post_url":"https://x.com/i/status/2117032289238405563","posted_at":"2026-11-01T23:13:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"leomschwartz","id":"25886242","name":"Leo Schwartz"},"kind":"original","links":["https://protectdemocracy.org/wp-content/uploads/2026/09/2026.09.15_PDP_v_ONCD_JSR.pdf","https://t.co/6mar87BUme","https://t.co/aM1rH6HptR"],"media":[{"height":906,"id":"2100638115018739712","type":"photo","url":"https://pbs.twimg.com/media/HSb3PGdWkAAXpd4.png","width":1264}],"post_id":"2100638413439267268","post_url":"https://x.com/i/status/2100638413439267268","posted_at":"2026-09-17T17:30:00+00:00"},"quotes":"https://x.com/i/status/2100638413439267268","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
@@ -195683,6 +196451,23 @@
 
 <!-- radar-text quote_post.text -->
 > Some days I'm excited about AI but other days it really feels like big tobacco executives building nuclear missiles
+
+## [@theojaffee · 2026-11-02T06:16:35+00:00](<https://x.com/i/status/2117138783368094017>)
+
+<!-- radar-post {"author":{"handle":"theojaffee","id":"1487193489725087746","name":"Theo Jaffee"},"kind":"repost","links":["https://t.co/TTfWgMXZTx"],"media":[{"height":1800,"id":"2117138702015352832","type":"photo","url":"https://pbs.twimg.com/media/HWGWbrHbUAAEr6q.jpg","width":2400}],"post_id":"2117138783368094017","post_url":"https://x.com/i/status/2117138783368094017","posted_at":"2026-11-02T06:16:35+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> Contrary to popular belief, AI safety super PACs have far outspent their opponents in the 2026 midterms https://t.co/TTfWgMXZTx
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/TTfWgMXZTx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWGWbrHbUAAEr6q?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWGWbrHbUAAEr6q.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWGWbrHbUAAEr6q?format=jpg&amp;name=orig>)
 
 ## [@AISafetyMemes · 2026-11-02T06:54:35+00:00](<https://x.com/i/status/2117148349359087686>)
 
@@ -196783,6 +197568,29 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117294272625991680/img/SHvl3qHggGNu8WVq.jpg>)](<https://video.twimg.com/amplify_video/2117294272625991680/vid/avc1/1080x1080/bUrfW5mPzqHNwTvB.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2117294272625991680/vid/avc1/1080x1080/bUrfW5mPzqHNwTvB.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117294272625991680/img/SHvl3qHggGNu8WVq.jpg>)
+
+## [@scaling01 · 2026-11-02T23:43:15+00:00](<https://x.com/i/status/2117402187416453421>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","links":["https://t.co/9ZFRwdCdbq"],"media":[{"height":825,"id":"2117402035389603841","type":"photo","url":"https://pbs.twimg.com/media/HWKF7sYWIAEfBTO.jpg","width":1350},{"height":825,"id":"2117402051105652736","type":"photo","url":"https://pbs.twimg.com/media/HWKF8m7WAAABbwB.jpg","width":1350}],"post_id":"2117402187416453421","post_url":"https://x.com/i/status/2117402187416453421","posted_at":"2026-11-02T23:43:15+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> DIRTY LOOPERS ARE ALREADY HERE
+>
+> Nvidia released Dory1-4B a few days ago a looped LLM with 36 layers. 8 input layers, a recurrent block of 20 layers (looped 1, 2 or 4 times), and 8 output layers. https://t.co/9ZFRwdCdbq
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/9ZFRwdCdbq>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWKF7sYWIAEfBTO?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWKF7sYWIAEfBTO.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWKF7sYWIAEfBTO?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HWKF8m7WAAABbwB?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWKF8m7WAAABbwB.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWKF8m7WAAABbwB?format=jpg&amp;name=orig>)
 
 ## [@manjiru_perori2 · 2026-11-02T23:55:47+00:00](<https://x.com/i/status/2117405341747151265>)
 
@@ -198230,6 +199038,44 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2117682159028748288/img/VIfPqHy-JfIlb7JB.jpg>)](<https://video.twimg.com/amplify_video/2117682159028748288/vid/avc1/1920x1080/vJCoa13leLc_Brbh.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2117682159028748288/vid/avc1/1920x1080/vJCoa13leLc_Brbh.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2117682159028748288/img/VIfPqHy-JfIlb7JB.jpg>)
+
+## [@ohlennart · 2026-11-03T18:31:06+00:00](<https://x.com/i/status/2117686018019295435>)
+
+<!-- radar-post {"author":{"handle":"ohlennart","id":"1151681226","name":"Lennart Heim"},"kind":"repost","links":["https://t.co/oltWQ1cHEa"],"media":[{"height":1646,"id":"2117685792030281729","type":"photo","url":"https://pbs.twimg.com/media/HWOIAgPbUAEhErA.jpg","width":1446}],"post_id":"2117686018019295435","post_url":"https://x.com/i/status/2117686018019295435","posted_at":"2026-11-03T18:31:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"finmoorhouse","id":"1936835407","name":"Fin Moorhouse"},"kind":"original","links":["https://t.co/KE6ef7LAFx"],"media":[{"height":1398,"id":"1880612135966773248","type":"photo","url":"https://pbs.twimg.com/media/GhlGxhSWkAAafae.png","width":1808},{"height":1776,"id":"1880612150302908416","type":"photo","url":"https://pbs.twimg.com/media/GhlGyWsWoAALytS.jpg","width":2528}],"post_id":"1880612217290375356","post_url":"https://x.com/i/status/1880612217290375356","posted_at":"2025-01-18T13:44:27+00:00"},"quotes":"https://x.com/i/status/1880612217290375356","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> OpenAI’s based it's AI training compute trend on ~15 data points and found a 3.4-month doubling time.
+>
+> A group of nerds later corrected it to ~6 months with around 100 data points. That group became Epoch AI. https://t.co/oltWQ1cHEa
+
+**Quote** · <https://x.com/i/status/1880612217290375356>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Links** · <https://t.co/oltWQ1cHEa>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWOIAgPbUAEhErA?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWOIAgPbUAEhErA.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWOIAgPbUAEhErA?format=jpg&amp;name=orig>)
+
+### [@finmoorhouse · 2025-01-18T13:44:27+00:00](<https://x.com/i/status/1880612217290375356>) · Quoted by [@ohlennart](<https://x.com/i/status/2117686018019295435>)
+
+<!-- radar-text quote_post.text -->
+> Gordon Moore based his prediction on 5 data points. https://t.co/KE6ef7LAFx
+
+**Links** · <https://t.co/KE6ef7LAFx>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GhlGxhSWkAAafae?format=png&amp;name=small>)](<https://pbs.twimg.com/media/GhlGxhSWkAAafae.png>)
+
+[Original image](<https://pbs.twimg.com/media/GhlGxhSWkAAafae?format=png&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/GhlGyWsWoAALytS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GhlGyWsWoAALytS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GhlGyWsWoAALytS?format=jpg&amp;name=orig>)
 
 ## [@fl_rn_st · 2026-11-03T18:36:17+00:00](<https://x.com/i/status/2117687323580051535>)
 
@@ -199893,6 +200739,17 @@
 
 **Links** · <https://politi.co/480MQez> · <https://t.co/vN7nBrtLor>
 
+## [@htihle · 2026-11-04T15:26:53+00:00](<https://x.com/i/status/2118002049308573932>)
+
+<!-- radar-post {"author":{"handle":"htihle","id":"229533071","name":"Håvard Ihle"},"kind":"repost","post_id":"2118002049308573932","post_url":"https://x.com/i/status/2118002049308573932","posted_at":"2026-11-04T15:26:53+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> I’ve joined the benchmarking team at @EpochAIResearch! Looking forward to working with the great people here to understand the future of AI better.
+>
+> I’ll continue to speak my mind about AI, x-risk and the very dangerous situation we are in. Views are my own.
+
+**Reposted by** @Jsevillamol · repost time unknown
+
 ## [@DavidDAfrica · 2026-11-04T15:51:38+00:00](<https://x.com/i/status/2118008275002429594>)
 
 <!-- radar-post {"author":{"handle":"DavidDAfrica","id":"930409415567540224","name":"David"},"kind":"repost","links":["https://t.co/xvWbKxF4Vh"],"media":[{"height":1232,"id":"2118008271101714432","type":"photo","url":"https://pbs.twimg.com/media/HWStTQZbYAAYVrz.png","width":2590}],"post_id":"2118008275002429594","post_url":"https://x.com/i/status/2118008275002429594","posted_at":"2026-11-04T15:51:38+00:00","repost_time":null,"reposted_by":[{"handle":"OwainEvans_UK","id":"1247872005912891392","name":"Owain Evans (In London)"}]} -->
@@ -200542,6 +201399,39 @@
 
 **Reposted by** @eli_lifland, @AISafetyMemes, @EvanHub · repost time unknown
 
+## [@scaling01 · 2026-11-04T22:24:26+00:00](<https://x.com/i/status/2118107126258442563>)
+
+<!-- radar-post {"author":{"handle":"scaling01","id":"1825243643529027584","name":"Lisan al Gaib"},"kind":"repost","media":[{"height":1344,"id":"2118101403918819328","type":"photo","url":"https://pbs.twimg.com/media/HWUCATLWYAAMqYb.jpg","width":1291},{"height":2406,"id":"2118101464174202880","type":"photo","url":"https://pbs.twimg.com/media/HWUCDzpWkAAu0kX.png","width":2400},{"height":1608,"id":"2118101519421607936","type":"photo","url":"https://pbs.twimg.com/media/HWUCHBdXEAA7ma1.jpg","width":1291}],"post_id":"2118107126258442563","post_url":"https://x.com/i/status/2118107126258442563","posted_at":"2026-11-04T22:24:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2118093692246671634","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> the new bayesian methodology is sweet
+>
+> before, confidence intervals came from bootstrapping. now the method gives you a probability distribution for each model's ECI
+>
+> so you naturally get credible intervals and can ask questions like: "how likely is it that model A is stronger than model B?"
+>
+> it also bakes in better noise assumptions:
+>  - noise shrinks near 0% and 100%, so error bands no longer include impossible scores smaller 0% or greater 100%
+>  - and each benchmark gets its own noise level
+
+**Quote** · <https://x.com/i/status/2118093692246671634> · shown elsewhere
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWUCATLWYAAMqYb?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWUCATLWYAAMqYb.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWUCATLWYAAMqYb?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HWUCDzpWkAAu0kX?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWUCDzpWkAAu0kX.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWUCDzpWkAAu0kX?format=png&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HWUCHBdXEAA7ma1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWUCHBdXEAA7ma1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWUCHBdXEAA7ma1?format=jpg&amp;name=orig>)
+
 ## [@Tim_Hua_ · 2026-11-04T22:48:41+00:00](<https://x.com/i/status/2118113229587308760>)
 
 <!-- radar-post {"author":{"handle":"Tim_Hua_","id":"2934295393","name":"Tim Hua 🪶"},"kind":"repost","post_id":"2118113229587308760","post_url":"https://x.com/i/status/2118113229587308760","posted_at":"2026-11-04T22:48:41+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118093146483810386","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -200818,6 +201708,17 @@
 **Quote** · <https://x.com/i/status/2117738240757371022> · archived separately
 
 **Reposted by** @_NathanCalvin, @peterwildeford · repost time unknown
+
+## [@SamuelAlbanie · 2026-11-04T23:36:45+00:00](<https://x.com/i/status/2118125328128524452>)
+
+<!-- radar-post {"author":{"handle":"SamuelAlbanie","id":"250086323","name":"Samuel Albanie 🇬🇧"},"kind":"repost","post_id":"2118125328128524452","post_url":"https://x.com/i/status/2118125328128524452","posted_at":"2026-11-04T23:36:45+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2118093692246671634","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> now with reduced uncertainty
+
+**Quote** · <https://x.com/i/status/2118093692246671634> · shown elsewhere
+
+**Reposted by** @Jsevillamol · repost time unknown
 
 ## [@ptrkbrn · 2026-11-04T23:44:03+00:00](<https://x.com/i/status/2118127165715656851>)
 
@@ -202733,6 +203634,27 @@
 >
 > #百度 #文心 #文心大模型 #文心55 #百度世界2026
 
+## [@AIRiskExplorer · 2026-11-05T16:07:41+00:00](<https://x.com/i/status/2118374703567888737>)
+
+<!-- radar-post {"author":{"handle":"AIRiskExplorer","id":"1966509443136290816","name":"AI Risk Explorer (AIRE)"},"kind":"repost","media":[{"height":672,"id":"2118373745911910400","type":"photo","url":"https://pbs.twimg.com/media/HWX5ssKX0AAf8M-.jpg","width":902}],"post_id":"2118374703567888737","post_url":"https://x.com/i/status/2118374703567888737","posted_at":"2026-11-05T16:07:41+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> A lone Taiwan-based operator ran 12 AI agents to find targets, write exploit scripts and exfiltrate data from organizations in 11 countries. At least 10 were breached, exposing patient-care data from Taipei’s fire department and 119 emergency dispatch records. Source: Acronis.
+>
+> How it compares with the rest of our Threat Watch:
+> - It's the 3rd most sophisticated of 26 cyber operations run by an individual, and in the top 6% of all 475 cyber operations.
+> - It's the first operation in our database where abliterated open-weight models (DeepSeek, GLM and Qwen) ran complete intrusions unattended. Commercial models, including Grok and China’s MiniMax, built much of the infrastructure but refused to attack.
+> - Nine AI tools named, more than double any other operation in our database, mixing coding assistants, agent frameworks and offensive security tools.
+> - Seven sectors hit, the broadest targeting by any individual in our database. Of the eight cyber operations in our database that hit six or more sectors, seven ran AI agents through multi-step intrusions: agentic campaigns make breadth cheap.
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HWX5ssKX0AAf8M-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HWX5ssKX0AAf8M-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HWX5ssKX0AAf8M-?format=jpg&amp;name=orig>)
+
 ## [@KelseyTuoc · 2026-11-05T16:09:38+00:00](<https://x.com/i/status/2118375193433518166>)
 
 <!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2118375193433518166","post_url":"https://x.com/i/status/2118375193433518166","posted_at":"2026-11-05T16:09:38+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118365268342652934","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -202829,6 +203751,23 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2118344501370527745/img/iwpwwzGv0w_5WX6n.jpg>)](<https://video.twimg.com/amplify_video/2118344501370527745/vid/avc1/1080x1080/cAiUmd9dsqKWRQ-s.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2118344501370527745/vid/avc1/1080x1080/cAiUmd9dsqKWRQ-s.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2118344501370527745/img/iwpwwzGv0w_5WX6n.jpg>)
+
+## [@EpochAIResearch · 2026-11-05T17:08:38+00:00](<https://x.com/i/status/2118390043249434915>)
+
+<!-- radar-post {"author":{"handle":"EpochAIResearch","id":"1529761561170124800","name":"Epoch AI"},"kind":"repost","media":[{"alt_text":"Bar chart: About a quarter of US workers used paid AI for work in the past week. Employed US adults: 26% used paid AI (from employer, self, or both), 15% used only free versions, 3% not sure who paid, 55% didn't use AI for work. Source: Epoch AI / Ipsos KnowledgePanel poll, Oct 9-11, 2026, n=1,291.","height":1283,"id":"2118390040401432576","type":"photo","url":"https://pbs.twimg.com/media/HWYIhJ3aUAAcoM8.png","width":1026}],"post_id":"2118390043249434915","post_url":"https://x.com/i/status/2118390043249434915","posted_at":"2026-11-05T17:08:38+00:00","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> About 1 in 4 US workers (26%) used a paid AI service for their job in the past week, according to our October poll. This includes AI paid for by their employer, by themselves, or by both.
+>
+> Another 15% used only free versions, and 55% didn’t use AI for work at all in the past week.
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+**Media**
+
+[![Bar chart: About a quarter of US workers used paid AI for work in the past week. Employed US adults: 26% used paid AI (from employer, self, or both), 15% used only free versions, 3% not sure who paid, 55% didn't use AI for work. Source: Epoch AI / Ipsos KnowledgePanel poll, Oct 9-11, 2026, n=1,291.](<https://pbs.twimg.com/media/HWYIhJ3aUAAcoM8?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HWYIhJ3aUAAcoM8.png>)
+
+[Original image](<https://pbs.twimg.com/media/HWYIhJ3aUAAcoM8?format=png&amp;name=orig>)
 
 ## [@bahradx · 2026-11-05T17:13:48+00:00](<https://x.com/i/status/2118391344490242548>)
 
@@ -203662,6 +204601,24 @@
 **Quote** · <https://x.com/i/status/2118412183860351084> · archived separately
 
 **Reposted by** @DKokotajlo · repost time unknown
+
+## [@justjoshinyou13 · 2026-11-05T22:46:12+00:00](<https://x.com/i/status/2118474994430746698>)
+
+<!-- radar-post {"author":{"handle":"justjoshinyou13","id":"83282953","name":"Josh You"},"kind":"repost","post_id":"2118474994430746698","post_url":"https://x.com/i/status/2118474994430746698","posted_at":"2026-11-05T22:46:12+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JerusalemDemsas","id":"350078359","name":"Jerusalem"},"kind":"quote","post_id":"2118421091525792198","post_url":"https://x.com/i/status/2118421091525792198","posted_at":"2026-11-05T19:12:01+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2118412194702598339"},"quotes":"https://x.com/i/status/2118421091525792198","repost_time":null,"reposted_by":[{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"}]} -->
+
+<!-- radar-text text -->
+> I'm sympathetic to how sensitive some of these details may be. But it's hard to regulate or even know how to react to RSI if we don't know more about the mechanics. Hopefully we can get better solutions to this very soon.
+
+**Quote** · <https://x.com/i/status/2118421091525792198>
+
+**Reposted by** @Jsevillamol · repost time unknown
+
+### [@JerusalemDemsas · 2026-11-05T19:12:01+00:00](<https://x.com/i/status/2118421091525792198>) · Quoted by [@justjoshinyou13](<https://x.com/i/status/2118474994430746698>)
+
+<!-- radar-text quote_post.text -->
+> Why is Anthropic, the "good guys of AI", redacting evidence 3rd party evaluators think is important for the public to have?
+
+**Quote** · <https://x.com/i/status/2118412194702598339> · shown elsewhere
 
 ## [@dwarkeshpodcast · 2026-11-05T23:00:00+00:00](<https://x.com/i/status/2118478466698158453>)
 
@@ -373299,6 +374256,27 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=orig>)
+
+## [@lemomo_ai · 2026-12-24T04:03:28+00:00](<https://x.com/i/status/2135949455438328283>)
+
+<!-- radar-post {"author":{"handle":"lemomo_ai","id":"1265935674684792835","name":"Lemomo"},"kind":"repost","media":[{"duration":88,"format":"video/mp4","height":1080,"id":"2135948494204706816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135948494204706816/img/qe8sRZlTcZQvU6gD.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135948494204706816/vid/avc1/1920x1080/3bQ7xuBdMLVIufSL.mp4","width":1920}],"post_id":"2135949455438328283","post_url":"https://x.com/i/status/2135949455438328283","posted_at":"2026-12-24T04:03:28+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
+
+<!-- radar-text text -->
+> 用Claude Opus5.6 制作的 《字》，一定要看完！
+>
+> 东方美学与汉子的完美融合，日月明，门马闯。两个部首撞出一个新字，新字里的一个又跑出去撞下一个。每个字用一种老手艺的材质，金箔、螺钿、青绿山水、斗拱、青铜、窑火、朱漆大门、天青瓷、水墨、皮影，最后汇成一片活字印刷术的海洋。没用生图和视频素材，光线追踪渲染器也是opus 5.6自己写的。
+>
+> 现在我们可以用AI更好的宣传中国传统文化和文字的魅力了。
+>
+> @ClaudeDevs #Opus56 #Claude
+
+**Reposted by** @dotey · repost time unknown
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135948494204706816/img/qe8sRZlTcZQvU6gD.jpg>)](<https://video.twimg.com/amplify_video/2135948494204706816/vid/avc1/1920x1080/3bQ7xuBdMLVIufSL.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135948494204706816/vid/avc1/1920x1080/3bQ7xuBdMLVIufSL.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135948494204706816/img/qe8sRZlTcZQvU6gD.jpg>)
 
 ## [@modaleap · 2026-12-24T04:07:13+00:00](<https://x.com/i/status/2135950396611068096>)
 
