@@ -313527,15 +313527,6 @@
 
 [Original image](<https://pbs.twimg.com/media/HZ1H2iZXcAAl7b6?format=jpg&amp;name=orig>)
 
-## [@NeelNanda5 · 2026-12-18T19:43:03+00:00](<https://x.com/i/status/2134011578966216936>)
-
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011578966216936","post_url":"https://x.com/i/status/2134011578966216936","posted_at":"2026-12-18T19:43:03+00:00","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},{"handle":"eli_lifland","id":"1231977067824074752","name":"Eli Lifland"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"danrobinson","id":"273288231","name":"Dan Robinson"},{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
-
-<!-- radar-text text -->
-> I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time
-
-**Reposted by** @KelseyTuoc, @eli_lifland, @matthewktromp, @AISafetyMemes, @ZilanQian, @EvanHub, @DKokotajlo, @robbensinger, @allTheYud, @_NathanCalvin, @danrobinson, @TheZvi, @robertwiblin, @EthanJPerez · repost time unknown
-
 ## [@NeelNanda5 · 2026-12-18T19:43:05+00:00](<https://x.com/i/status/2134011590790008958>)
 
 <!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134011590790008958","post_url":"https://x.com/i/status/2134011590790008958","posted_at":"2026-12-18T19:43:05+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011578966216936","repost_time":null,"reposted_by":[{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"}]} -->
@@ -313962,6 +313953,17 @@
 > Decoded by POLITICO spoke with Malo Bourgon, CEO of the Machine Intelligence Research Institute, about his push to convince Washington and the international community to pause frontier AI development.
 
 **Links** · <https://t.co/gWoParrtG5> · <https://www.politico.com/newsletters/decoded-by-politico/2026/12/18/the-og-ai-safety-group-siding-with-openai-01220243>
+
+## [@w01fe · 2026-12-18T21:04:29+00:00](<https://x.com/i/status/2134032073379942716>)
+
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2134032073379942716","post_url":"https://x.com/i/status/2134032073379942716","posted_at":"2026-12-18T21:04:29+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011602773201112","repost_time":null,"reposted_by":[{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"}]} -->
+
+<!-- radar-text text -->
+> “It’s like doing airplane safety but the plane is trying to trick you”
+
+**Quote** · <https://x.com/i/status/2134011602773201112> · archived separately
+
+**Reposted by** @NeelNanda5 · repost time unknown
 
 ## [@Friedrich4th · 2026-12-18T21:08:58+00:00](<https://x.com/i/status/2134033203216445813>)
 
@@ -314483,40 +314485,6 @@
 **Quote** · <https://x.com/i/status/2133995384284533234> · archived separately
 
 **Reposted by** @_NathanCalvin · repost time unknown
-
-## [@NeelNanda5 · 2026-12-19T00:33:47+00:00](<https://x.com/i/status/2134084744745017442>)
-
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134084744745017442","post_url":"https://x.com/i/status/2134084744745017442","posted_at":"2026-12-19T00:33:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134065646359154701","post_url":"https://x.com/i/status/2134065646359154701","posted_at":"2026-12-18T23:17:53+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"reply","post_id":"2134065257505014016","post_url":"https://x.com/i/status/2134065257505014016","posted_at":"2026-12-18T23:16:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jbro_1776","id":"4831681367","name":"JB 🇺🇸"},"kind":"reply","post_id":"2134026542175109567","post_url":"https://x.com/i/status/2134026542175109567","posted_at":"2026-12-18T20:42:30+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2134011578966216936"},"reply_to":"https://x.com/i/status/2134026542175109567"},"reply_to":"https://x.com/i/status/2134065257505014016"},"reply_to":"https://x.com/i/status/2134065646359154701","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> Nah, this is a common claim, but after spending a long time chatting with METR people I'm confident they are independent, and are totally fine annoying Anthropic if that's what it takes to accurately inform the public
->
-> I would not quit my job to go and join an Anthropic PR campaign, and if I discover that I am wrong I will quit
-
-**Reply to** · <https://x.com/i/status/2134065646359154701>
-
-**Reposted by** @_NathanCalvin · repost time unknown
-
-### [@jbro_1776 · 2026-12-18T23:17:53+00:00](<https://x.com/i/status/2134065646359154701>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134084744745017442>)
-
-<!-- radar-text reply_post.text -->
-> @NeelNanda5 So just the guys that are all linked to Anthropic? Weird.
-
-**Reply to** · <https://x.com/i/status/2134065257505014016>
-
-#### [@NeelNanda5 · 2026-12-18T23:16:21+00:00](<https://x.com/i/status/2134065257505014016>) · Reply context for [@jbro_1776](<https://x.com/i/status/2134065646359154701>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> @jbro_1776 I am not joining Anthropic. I'm joining METR, a non-profit, at a significant pay cut, because the work is important
-
-**Reply to** · <https://x.com/i/status/2134026542175109567>
-
-##### [@jbro_1776 · 2026-12-18T20:42:30+00:00](<https://x.com/i/status/2134026542175109567>) · Reply context for [@NeelNanda5](<https://x.com/i/status/2134065257505014016>)
-
-<!-- radar-text reply_post.reply_post.reply_post.text -->
-> @NeelNanda5 when do you start at anthropic?
-
-**Reply to** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 ## [@CHRDnet · 2026-12-19T00:42:58+00:00](<https://x.com/i/status/2134087055340699912>)
 
@@ -316986,19 +316954,6 @@
 **Quote** · <https://x.com/i/status/2134011578966216936> · archived separately
 
 **Reposted by** @allTheYud · repost time unknown
-
-## [@NeelNanda5 · 2026-12-19T15:59:41+00:00](<https://x.com/i/status/2134317755100803489>)
-
-<!-- radar-post {"author":{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"},"kind":"repost","post_id":"2134317755100803489","post_url":"https://x.com/i/status/2134317755100803489","posted_at":"2026-12-19T15:59:41+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2134234415148531892","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
-
-<!-- radar-text text -->
-> I don't think we're in an AI Chernobyl moment right now, I think that a future AI incident, eg Hugging Face but much worse, could be an AI Chernobyl in the sense that it catalyses enormous backlash and knee jerk regulation against the industry. And the current pace of the industry will not leave us enough time to get safety and security right and reliably prevent this
->
-> Even accelerationists should care about avoiding this. You don't achieve the greatest speed in the long-term by always pushing as hard as you possibly can and sacrificing safety wherever you can possibly get away with it
-
-**Quote** · <https://x.com/i/status/2134234415148531892> · shown elsewhere
-
-**Reposted by** @_NathanCalvin · repost time unknown
 
 ## [@WescheNex1q · 2026-12-19T16:08:26+00:00](<https://x.com/i/status/2134319958192521266>)
 
@@ -321111,6 +321066,27 @@
 
 <!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.reply_post.text -->
 > The Anthropic December Risk Update--finally read it. (Also I wrote a long, much better thread, then X hiccuped and lost it, so this is a partial recreation). Anyway, 81 pages and many bouts of nervous laughter and hyperventilation later, here are some things I didn’t see posted about — at least not widely.
+
+## [@goodside · 2026-12-20T22:02:09+00:00](<https://x.com/i/status/2134771360228667611>)
+
+<!-- radar-post {"author":{"handle":"goodside","id":"16535432","name":"Riley Goodside"},"kind":"repost","media":[{"height":1200,"id":"2134771313508048897","type":"photo","url":"https://pbs.twimg.com/media/HaA7MvpXYAEpbCz.jpg","width":931}],"post_id":"2134771360228667611","post_url":"https://x.com/i/status/2134771360228667611","posted_at":"2026-12-20T22:02:09+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2134011913143280099","repost_time":null,"reposted_by":[{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"}]} -->
+
+<!-- radar-text text -->
+> External audits of Hugging Face-style incidents are good, actually.
+>
+> Until METR/Redwood’s report, OpenAI didn’t disclose the ~1,200-agent “swarm,” its use of message boards, its efforts to evade monitors, or that OpenAI missed its planning for months.
+>
+> CoT monitoring will become less reliable as models grow able to reason without CoT (e.g. Anthropic’s Model 7). Mechanistic interpretability is our best bet for knowing what models are thinking going forward, and METR is lucky to have one of the world’s leading experts in it on their team.
+
+**Quote** · <https://x.com/i/status/2134011913143280099> · archived separately
+
+**Reposted by** @NeelNanda5 · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaA7MvpXYAEpbCz?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaA7MvpXYAEpbCz.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaA7MvpXYAEpbCz?format=jpg&amp;name=orig>)
 
 ## [@Actuallykeltan · 2026-12-20T22:14:21+00:00](<https://x.com/i/status/2134774434175348901>)
 
@@ -325866,6 +325842,23 @@
 **Quote** · <https://x.com/i/status/2134870554838733004> · archived separately
 
 **Reposted by** @dotey · repost time unknown
+
+## [@helnacakes · 2026-12-23T05:01:59+00:00](<https://x.com/i/status/2135601791119315241>)
+
+<!-- radar-post {"author":{"handle":"helnacakes","id":"1915917128466866176","name":"helena tran"},"kind":"repost","links":["https://metr.work","https://t.co/lIbTqLbh7i"],"post_id":"2135601791119315241","post_url":"https://x.com/i/status/2135601791119315241","posted_at":"2026-12-23T05:01:59+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"NeelNanda5","id":"1542528075128348674","name":"Neel Nanda"}]} -->
+
+<!-- radar-text text -->
+> There is still a lot of very very important work to do. We’re hiring. Come work at METR!&#32;
+>
+> We’re looking for the best in the world to grow our technical, policy, and operations staff.&#32;
+>
+> See our open roles and apply at https://t.co/lIbTqLbh7i, my DMs are open.
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
+
+**Reposted by** @NeelNanda5 · repost time unknown
+
+**Links** · <https://metr.work> · <https://t.co/lIbTqLbh7i>
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
