@@ -35849,7 +35849,7 @@
 
 ## [@Evolving_Moloch · 2025-05-31T12:58:36+00:00](<https://x.com/i/status/1928798266784710891>)
 
-<!-- radar-post {"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"repost","links":["https://t.co/CYo5XbrKxf"],"media":[{"height":230,"id":"1928798136765493248","type":"photo","url":"https://pbs.twimg.com/media/GsR3r6lXsAA_p7A.png","width":409},{"height":453,"id":"1928798160521994240","type":"photo","url":"https://pbs.twimg.com/media/GsR3tTFXIAA2_ye.png","width":398},{"height":497,"id":"1928798182114291712","type":"photo","url":"https://pbs.twimg.com/media/GsR3ujhXcAAEmEW.png","width":397},{"height":633,"id":"1928798205027692544","type":"photo","url":"https://pbs.twimg.com/media/GsR3v44WMAAJnh-.png","width":386}],"post_id":"1928798266784710891","post_url":"https://x.com/i/status/1928798266784710891","posted_at":"2025-05-31T12:58:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"reply","links":["https://t.co/uSiuR4nDzI","https://x.com/Evolving_Moloch/status/1557474271240151041"],"post_id":"1928765164628701414","post_url":"https://x.com/i/status/1928765164628701414","posted_at":"2025-05-31T10:47:04+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/1557474271240151041","reply_context":"link_only","reply_to":"https://x.com/i/status/1928749228857102357"},"quotes":"https://x.com/i/status/1928765164628701414","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
+<!-- radar-post {"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"repost","links":["https://t.co/CYo5XbrKxf"],"media":[{"height":230,"id":"1928798136765493248","type":"photo","url":"https://pbs.twimg.com/media/GsR3r6lXsAA_p7A.png","width":409},{"height":453,"id":"1928798160521994240","type":"photo","url":"https://pbs.twimg.com/media/GsR3tTFXIAA2_ye.png","width":398},{"height":497,"id":"1928798182114291712","type":"photo","url":"https://pbs.twimg.com/media/GsR3ujhXcAAEmEW.png","width":397},{"height":633,"id":"1928798205027692544","type":"photo","url":"https://pbs.twimg.com/media/GsR3v44WMAAJnh-.png","width":386}],"post_id":"1928798266784710891","post_url":"https://x.com/i/status/1928798266784710891","posted_at":"2025-05-31T12:58:36+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"reply","links":["https://t.co/uSiuR4nDzI","https://x.com/Evolving_Moloch/status/1557474271240151041"],"post_id":"1928765164628701414","post_url":"https://x.com/i/status/1928765164628701414","posted_at":"2025-05-31T10:47:04+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"original","links":["https://t.co/6UBFMckY7P"],"media":[{"height":2048,"id":"1557473244264902656","type":"photo","url":"https://pbs.twimg.com/media/FZ1Bqe-VsAA6plY.jpg","width":1630},{"height":2048,"id":"1557473267098591232","type":"photo","url":"https://pbs.twimg.com/media/FZ1Br0CUIAAmqLP.jpg","width":1206},{"height":2048,"id":"1557473313097543682","type":"photo","url":"https://pbs.twimg.com/media/FZ1BufZUcAIvHvc.jpg","width":1412}],"post_id":"1557474271240151041","post_url":"https://x.com/i/status/1557474271240151041","posted_at":"2022-08-10T21:09:37+00:00"},"quotes":"https://x.com/i/status/1557474271240151041","reply_context":"inline","reply_post":{"author":{"handle":"Evolving_Moloch","id":"808355323643731968","name":"Will"},"kind":"quote","media":[{"height":737,"id":"1928749203196436480","type":"photo","url":"https://pbs.twimg.com/media/GsRLLm1XYAA-2fS.jpg","width":866},{"height":502,"id":"1928749203200577536","type":"photo","url":"https://pbs.twimg.com/media/GsRLLm2WkAAocCN.jpg","width":630},{"height":418,"id":"1928749203213168640","type":"photo","url":"https://pbs.twimg.com/media/GsRLLm5WsAA-v-0.jpg","width":638},{"height":472,"id":"1928749203204775936","type":"photo","url":"https://pbs.twimg.com/media/GsRLLm3WoAA8YuZ.jpg","width":634}],"post_id":"1928749228857102357","post_url":"https://x.com/i/status/1928749228857102357","posted_at":"2025-05-31T09:43:45+00:00","quote_context":"inline","quote_post":{"author":{"handle":"DegenRolf","id":"1560875191","name":"Rolf Degen"},"kind":"original","post_id":"1928698503439724644","post_url":"https://x.com/i/status/1928698503439724644","posted_at":"2025-05-31T06:22:11+00:00"},"quotes":"https://x.com/i/status/1928698503439724644"},"reply_to":"https://x.com/i/status/1928749228857102357"},"quotes":"https://x.com/i/status/1928765164628701414","repost_time":null,"reposted_by":[{"handle":"sentientist","id":"519438862","name":"Diana S. Fleischman"}]} -->
 
 <!-- radar-text text -->
 > Westermarck also noted this (albeit in more antiquated language): "It is a common notion that women are by nature vainer and more addicted to dressing and decorating themselves than men. This certainly does not hold good for savage and barbarous peoples in general." https://t.co/CYo5XbrKxf
@@ -35883,11 +35883,67 @@
 <!-- radar-text quote_post.text -->
 > In contemporary industrialized societies women on average tend to put more time and effort into their appearance than men do but this has not been true in many different times and places https://t.co/uSiuR4nDzI
 
-**Reply to** · <https://x.com/i/status/1928749228857102357> · link only
+**Reply to** · <https://x.com/i/status/1928749228857102357>
 
-**Quote** · <https://x.com/i/status/1557474271240151041> · link only
+**Quote** · <https://x.com/i/status/1557474271240151041>
 
 **Links** · <https://t.co/uSiuR4nDzI> · <https://x.com/Evolving_Moloch/status/1557474271240151041>
+
+#### [@Evolving_Moloch · 2025-05-31T09:43:45+00:00](<https://x.com/i/status/1928749228857102357>) · Reply context for [@Evolving_Moloch](<https://x.com/i/status/1928765164628701414>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> A few popular notions that seem somewhat difficult (but not necessarily impossible) to reconcile 1) ‘women are/evolved to be more attractive than men’ and 2) ‘female choice in particular was a strong force during human evolutionary history/most women have always reproduced but a smaller subset of men did/a man will have casual sex with most woman.’ If these are true why would there have been strong selection for female attractiveness? You can make an appeal to importance of male choice in a mutual mate choice model as Rolf suggests in brackets below but still doesn’t quite explain why there would have been strong selection for female attractiveness unless men of the past were likely quite a bit more selective than what they are inferred to be in the present. Or (and this is my preferred point of emphasis) perhaps there are other reasons why men are rated as less attractive in these samples. Plausibly most of these samples consist of college students, and women may be wearing make up in many of these photos (paper doesn’t say AFAICT). Notably the paper also finds massive cultural differences, with no significant sex differences in the attractiveness gap in Sub-Saharan Africa and Southern Asia. The authors also do have a nice discussion of cultural factors potentially influencing women’s higher same-sex attractiveness ratings in many of these studies
+
+**Quote** · <https://x.com/i/status/1928698503439724644>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/GsRLLm1XYAA-2fS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GsRLLm1XYAA-2fS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GsRLLm1XYAA-2fS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/GsRLLm2WkAAocCN?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GsRLLm2WkAAocCN.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GsRLLm2WkAAocCN?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/GsRLLm5WsAA-v-0?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GsRLLm5WsAA-v-0.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GsRLLm5WsAA-v-0?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/GsRLLm3WoAA8YuZ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/GsRLLm3WoAA8YuZ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/GsRLLm3WoAA8YuZ?format=jpg&amp;name=orig>)
+
+##### [@DegenRolf · 2025-05-31T06:22:11+00:00](<https://x.com/i/status/1928698503439724644>) · Quoted by [@Evolving_Moloch](<https://x.com/i/status/1928749228857102357>)
+
+<!-- radar-text quote_post.reply_post.quote_post.text -->
+> Meta-analysis: All over the world, women's faces look more beautiful than men's, especially in the eyes of women themselves.
+>      Writers from Darwin to Dawkins have noted that, in humans, women are considered the “beautiful sex,” whereas in most species, it is the males who display more elaborate and visually striking traits. &#91;According to evolutionary psychology this is because human males, in contrast to males in most animal species, make a much greater contribution to raising children and thus became more choosy in mate selection, basing their choice highly on physical attractiveness.]
+>      This reversal of typical sex roles is a peculiarity of the human species and has been the focus of extensive theoretical debate. Yet, it has never been systematically examined or empirically verified.
+>      Here, we present a comprehensive cross-cultural meta-analysis of same-sex and opposite-sex ratings of facial attractiveness from around the globe. Our findings confirm the existence of a robust “Gender Attractiveness Gap”, with female faces rated significantly more attractive than male faces across rater genders, cultural backgrounds, and portrayed ethnicities. Female faces are perceived as more attractive than male faces, with an average rating advantage of 0.4 standard deviations.
+>      Notably, the effect is more pronounced among female than male raters, suggesting gender-specific modulation. While men, as anticipated, rate female faces more favorably than male faces, female raters exhibit the same preference—but to an even greater extent. We also observe a general tendency for greater stringency among male raters
+>      As noted earlier, female beauty is idealized in many cultures and reinforced by media, advertising, and societal expectations. Internalized beauty standards may foster unconscious biases, leading to, or amplifying, the observed difference. In other words, ratings of female images may blend subjective aesthetic responses to facial features with cultural expectations that link attractiveness more strongly with women.
+
+#### [@Evolving_Moloch · 2022-08-10T21:09:37+00:00](<https://x.com/i/status/1557474271240151041>) · Quoted by [@Evolving_Moloch](<https://x.com/i/status/1928765164628701414>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> "men are the beautiful sex among the Baruya...The head is decorated with different bird feathers, according to the man's stage of initiation &amp;amp; functions...women's appearance is much less colorful, and they are forbidden to wear or touch the feathers which adorn the heads of men." https://t.co/6UBFMckY7P
+
+**Links** · <https://t.co/6UBFMckY7P>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/FZ1Bqe-VsAA6plY?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FZ1Bqe-VsAA6plY.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FZ1Bqe-VsAA6plY?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/FZ1Br0CUIAAmqLP?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FZ1Br0CUIAAmqLP.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FZ1Br0CUIAAmqLP?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/FZ1BufZUcAIvHvc?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/FZ1BufZUcAIvHvc.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/FZ1BufZUcAIvHvc?format=jpg&amp;name=orig>)
 
 ## [@CowbellSlinger_ · 2025-06-03T12:27:35+00:00](<https://x.com/i/status/1929877625209512070>)
 
@@ -125785,12 +125841,12 @@
 
 ## [@tomekkorbak · 2026-09-03T19:36:36+00:00](<https://x.com/i/status/2095596841853403299>)
 
-<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","media":[{"height":1226,"id":"2095584085741862912","type":"photo","url":"https://pbs.twimg.com/media/HRUCn4ObAAAhU7C.jpg","width":1762}],"post_id":"2095596841853403299","post_url":"https://x.com/i/status/2095596841853403299","posted_at":"2026-09-03T19:36:36+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095596839886274689","repost_time":null,"reposted_by":[{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"}]} -->
+<!-- radar-post {"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"repost","media":[{"height":1226,"id":"2095584085741862912","type":"photo","url":"https://pbs.twimg.com/media/HRUCn4ObAAAhU7C.jpg","width":1762}],"post_id":"2095596841853403299","post_url":"https://x.com/i/status/2095596841853403299","posted_at":"2026-09-03T19:36:36+00:00","reply_context":"inline","reply_post":{"author":{"handle":"tomekkorbak","id":"871354083151667200","name":"Tomek Korbak"},"kind":"original","media":[{"height":1104,"id":"2095583985997115392","type":"photo","url":"https://pbs.twimg.com/media/HRUCiEpa8AA0pti.jpg","width":1856}],"post_id":"2095596839886274689","post_url":"https://x.com/i/status/2095596839886274689","posted_at":"2026-09-03T19:36:35+00:00"},"reply_to":"https://x.com/i/status/2095596839886274689","repost_time":null,"reposted_by":[{"handle":"RyanGreenblatt","id":"1705245484628226048","name":"Ryan Greenblatt"}]} -->
 
 <!-- radar-text text -->
 > Astra is much better than previous models at accomplishing difficult tasks without needing to use CoT. @AISecurityInst estimates that without CoT it can accomplish tasks that would take a human 30 minutes. This is a significant jump compared to previous models, which is concerning because no-CoT capability allows models to externalize their reasoning less and decreases the surface area we can use for monitoring.
 
-**Reply to** · <https://x.com/i/status/2095596839886274689> · link only
+**Reply to** · <https://x.com/i/status/2095596839886274689>
 
 **Reposted by** @RyanGreenblatt · repost time unknown
 
@@ -125799,6 +125855,17 @@
 [![Photo 1](<https://pbs.twimg.com/media/HRUCn4ObAAAhU7C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HRUCn4ObAAAhU7C.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HRUCn4ObAAAhU7C?format=jpg&amp;name=orig>)
+
+### [@tomekkorbak · 2026-09-03T19:36:35+00:00](<https://x.com/i/status/2095596839886274689>) · Reply context for [@tomekkorbak](<https://x.com/i/status/2095596841853403299>)
+
+<!-- radar-text reply_post.text -->
+> GPT-6 Astra is more aligned than our previous models. But it’s also less monitorable, which is a concerning trend that we take very seriously. We believe monitorability drop comes from a jump in intelligence and not direct optimization pressure on CoT or architecture changes. More thoughts in the thread.
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HRUCiEpa8AA0pti?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HRUCiEpa8AA0pti.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HRUCiEpa8AA0pti?format=jpg&amp;name=orig>)
 
 ## [@MJTVHoPin · 2026-09-03T19:42:41+00:00](<https://x.com/i/status/2095598375366443280>)
 
@@ -145217,12 +145284,12 @@
 
 ## [@trainallday247 · 2026-09-25T01:14:41+00:00](<https://x.com/i/status/2103292070123184568>)
 
-<!-- radar-post {"author":{"handle":"trainallday247","id":"3901702102","name":"trainallday"},"kind":"repost","links":["https://t.co/0Fz7OaLglv"],"media":[{"height":1100,"id":"2103292065593303040","type":"photo","url":"https://pbs.twimg.com/media/HTBk_WyWIAAi-Ms.jpg","width":1250}],"post_id":"2103292070123184568","post_url":"https://x.com/i/status/2103292070123184568","posted_at":"2026-09-25T01:14:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2103141806284161405","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"trainallday247","id":"3901702102","name":"trainallday"},"kind":"repost","links":["https://t.co/0Fz7OaLglv"],"media":[{"height":1100,"id":"2103292065593303040","type":"photo","url":"https://pbs.twimg.com/media/HTBk_WyWIAAi-Ms.jpg","width":1250}],"post_id":"2103292070123184568","post_url":"https://x.com/i/status/2103292070123184568","posted_at":"2026-09-25T01:14:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"quote","post_id":"2103141806284161405","post_url":"https://x.com/i/status/2103141806284161405","posted_at":"2026-09-24T15:17:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j0wimo","id":"1129880257220235264","name":"jonas 🤗"},"kind":"reply","links":["https://t.co/O7SUolbiCd","https://t.co/S1m0QpSupT","https://x.com/j0wimo/status/2103093374114775092?s=20"],"media":[{"height":736,"id":"2103139532270915584","type":"photo","url":"https://pbs.twimg.com/media/HS_aQv4W0AAeJe1.jpg","width":1682}],"post_id":"2103139917312184380","post_url":"https://x.com/i/status/2103139917312184380","posted_at":"2026-09-24T15:10:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"j0wimo","id":"1129880257220235264","name":"jonas 🤗"},"kind":"quote","media":[{"height":1000,"id":"2103091583981592576","type":"photo","url":"https://pbs.twimg.com/media/HS-upylWIAAtbZw.jpg","width":1600}],"post_id":"2103093374114775092","post_url":"https://x.com/i/status/2103093374114775092","posted_at":"2026-09-24T12:05:08+00:00","quote_context":"inline","quote_post":{"author":{"handle":"xeophon","id":"3382720905","name":"Florian Brand"},"kind":"original","post_id":"2103079108188033047","post_url":"https://x.com/i/status/2103079108188033047","posted_at":"2026-09-24T11:08:27+00:00"},"quotes":"https://x.com/i/status/2103079108188033047"},"quotes":"https://x.com/i/status/2103093374114775092","reply_context":"inline","reply_post":{"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"quote","media":[{"height":474,"id":"2103133713340997632","type":"photo","url":"https://pbs.twimg.com/media/HS_U-CrWoAAdtCW.jpg","width":1360}],"post_id":"2103136779758957013","post_url":"https://x.com/i/status/2103136779758957013","posted_at":"2026-09-24T14:57:37+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2102951665569825189"},"reply_to":"https://x.com/i/status/2103136779758957013"},"quotes":"https://x.com/i/status/2103139917312184380"},"reply_to":"https://x.com/i/status/2103141806284161405","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > @_NathanCalvin Australia’s former cybersecurity chief claims “several other Western nations” faced similar hacks by OpenAI models. https://t.co/0Fz7OaLglv
 
-**Reply to** · <https://x.com/i/status/2103141806284161405> · link only
+**Reply to** · <https://x.com/i/status/2103141806284161405>
 
 **Reposted by** @lukeprog · repost time unknown
 
@@ -145233,6 +145300,87 @@
 [![Photo 1](<https://pbs.twimg.com/media/HTBk_WyWIAAi-Ms?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HTBk_WyWIAAi-Ms.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HTBk_WyWIAAi-Ms?format=jpg&amp;name=orig>)
+
+### [@_NathanCalvin · 2026-09-24T15:17:35+00:00](<https://x.com/i/status/2103141806284161405>) · Reply context for [@trainallday247](<https://x.com/i/status/2103292070123184568>)
+
+<!-- radar-text reply_post.text -->
+> I think a typical person reading the news probably thinks the Australian medicare hack and the HF incident (including taking over OpenAI's cluster) were roughly as bad as one another, when I think the HF incident was roughly 1000x worse
+
+**Quote** · <https://x.com/i/status/2103139917312184380>
+
+#### [@j0wimo · 2026-09-24T15:10:05+00:00](<https://x.com/i/status/2103139917312184380>) · Quoted by [@_NathanCalvin](<https://x.com/i/status/2103141806284161405>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> @_NathanCalvin https://t.co/O7SUolbiCd
+>
+> i think it's blown out of proportion. https://t.co/S1m0QpSupT
+
+**Reply to** · <https://x.com/i/status/2103136779758957013>
+
+**Quote** · <https://x.com/i/status/2103093374114775092>
+
+**Links** · <https://t.co/O7SUolbiCd> · <https://t.co/S1m0QpSupT> · <https://x.com/j0wimo/status/2103093374114775092?s=20>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HS_aQv4W0AAeJe1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HS_aQv4W0AAeJe1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HS_aQv4W0AAeJe1?format=jpg&amp;name=orig>)
+
+##### [@_NathanCalvin · 2026-09-24T14:57:37+00:00](<https://x.com/i/status/2103136779758957013>) · Reply context for [@j0wimo](<https://x.com/i/status/2103139917312184380>)
+
+<!-- radar-text reply_post.quote_post.reply_post.text -->
+> What actually happened in the Australian medicare "hack" and how bad was it?
+>
+> To find out, its instructive to look at this description from the independent AI evaluators Transluce of what the OpenAI agents tried to do to the Australian Institute of Fish and Wildlife.&#32;
+>
+> I'm not sure the exact details of what happened in the Medicare case (though there it appears they were successful in getting around the blocks), but my guess is that it was similar based on this description from ABC:&#32;
+>
+> "OpenAI accessed non-public aggregate health statistics and internal files from an old Australian government website that carried Medicare statistics...&#32;
+>
+> The prime minister said OpenAI was conducting research into public medical spending when it found a way to break through privacy protections.&#32;
+>
+> "The AI agent found a way around those blocks, didn't accept 'no' for an answer, if you like," He said there was no evidence any individual personal information had been accessed, but an investigation aided by the Australian Signals Directorate was now underway."&#32;
+>
+> If thats the case, then it is in fact true that "rogue OpenAI agents assigned to a data collection task hacked a government healthcare website" but conditional on that being true, its basically the least bad version of it.&#32;
+>
+> This still seems quite concerning and reflects poorly on OpenAI (the agents have been trained by OpenAI that many tasks are impossible unless you cheat and hack!).  But I do think that lots of folks imagining "OpenAI agents hack the Australian medicare system" are probably picturing much more nefarious and harmful compromises than what actually likely happened here.
+
+**Quote** · <https://x.com/i/status/2102951665569825189> · archived separately
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HS_U-CrWoAAdtCW?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HS_U-CrWoAAdtCW.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HS_U-CrWoAAdtCW?format=jpg&amp;name=orig>)
+
+##### [@j0wimo · 2026-09-24T12:05:08+00:00](<https://x.com/i/status/2103093374114775092>) · Quoted by [@j0wimo](<https://x.com/i/status/2103139917312184380>)
+
+<!-- radar-text reply_post.quote_post.quote_post.text -->
+> this is my current hypothesis of what happened and others call a 'hack' or 'compromised system'. as far as i understand there was some bot protection in place and some misconfiguration so that the agent could just walk through the 'open door' aka. the guest access.
+>
+> the 'write to server' could have been a temp file that gets automatically generated when a report is run.
+>
+> we will probably know more about it in the next few days but I think it's too much to call it a hack, at least when we also mention the hf-oai incident in the same sentence.
+>
+> I do think it's concerning behaviour that agents are running a benign evaluation task, here retrieving sources for their questions, are already probing systems.&#32;
+>
+> This should not happen, an agent who encounters certain blockers while doing a task should question itself if it's on the right track and not how to circumvent them.
+
+**Quote** · <https://x.com/i/status/2103079108188033047>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HS-upylWIAAtbZw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HS-upylWIAAtbZw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HS-upylWIAAtbZw?format=jpg&amp;name=orig>)
+
+###### [@xeophon · 2026-09-24T11:08:27+00:00](<https://x.com/i/status/2103079108188033047>) · Quoted by [@j0wimo](<https://x.com/i/status/2103093374114775092>)
+
+<!-- radar-text reply_post.quote_post.quote_post.quote_post.text -->
+> okay, so it turns out the "hack" was merely the bot discovering hidden urls...&#32;
+>
+> arguably more embarrassing for Australian bros than OpenAI...
 
 ## [@kyleichan · 2026-09-25T01:25:34+00:00](<https://x.com/i/status/2103294809960071285>)
 
@@ -156992,14 +157140,14 @@
 
 ## [@mattyglesias · 2026-10-05T17:11:47+00:00](<https://x.com/i/status/2107156810876461556>)
 
-<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"Hantavirus is a reminder we should prepare for the next pandemic","url":"https://www.slowboring.com/p/hantavirus-is-a-reminder-we-should"},"links":["https://t.co/yz8pJNPrt5","https://www.slowboring.com/p/hantavirus-is-a-reminder-we-should"],"post_id":"2107156810876461556","post_url":"https://x.com/i/status/2107156810876461556","posted_at":"2026-10-05T17:11:47+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2107156345409679641","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"repost","link_card":{"title":"Hantavirus is a reminder we should prepare for the next pandemic","url":"https://www.slowboring.com/p/hantavirus-is-a-reminder-we-should"},"links":["https://t.co/yz8pJNPrt5","https://www.slowboring.com/p/hantavirus-is-a-reminder-we-should"],"post_id":"2107156810876461556","post_url":"https://x.com/i/status/2107156810876461556","posted_at":"2026-10-05T17:11:47+00:00","reply_context":"inline","reply_post":{"author":{"handle":"mattyglesias","id":"15446531","name":"Matthew Yglesias"},"kind":"original","post_id":"2107156345409679641","post_url":"https://x.com/i/status/2107156345409679641","posted_at":"2026-10-05T17:09:56+00:00"},"reply_to":"https://x.com/i/status/2107156345409679641","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > It really drives me crazy that after living through Covid and all the downstream problems of the attempted response we have done extremely little on prevention or preparedness.&#32;
 >
 > https://t.co/yz8pJNPrt5
 
-**Reply to** · <https://x.com/i/status/2107156345409679641> · link only
+**Reply to** · <https://x.com/i/status/2107156345409679641>
 
 **Reposted by** @lukeprog · repost time unknown
 
@@ -157009,6 +157157,11 @@
 > We’re going backward instead of forward
 
 **Links** · <https://t.co/yz8pJNPrt5> · <https://www.slowboring.com/p/hantavirus-is-a-reminder-we-should>
+
+### [@mattyglesias · 2026-10-05T17:09:56+00:00](<https://x.com/i/status/2107156345409679641>) · Reply context for [@mattyglesias](<https://x.com/i/status/2107156810876461556>)
+
+<!-- radar-text reply_post.text -->
+> It's cool that we've had years of Covid origins debate but have not actually done anything to make lab leaks less likely.
 
 ## [@raelifin · 2026-10-05T17:15:28+00:00](<https://x.com/i/status/2107157736802877595>)
 
@@ -158020,7 +158173,7 @@
 
 ## [@kevinsxu · 2026-10-06T22:21:51+00:00](<https://x.com/i/status/2107597228756119760>)
 
-<!-- radar-post {"author":{"handle":"kevinsxu","id":"26093892","name":"Kevin S. Xu"},"kind":"repost","links":["https://t.co/F7j8udYTMH"],"media":[{"height":480,"id":"2107596803805704192","type":"photo","url":"https://pbs.twimg.com/media/HT-wIGSWcAA0WVj.png","width":480},{"height":840,"id":"2107597062971727872","type":"photo","url":"https://pbs.twimg.com/media/HT-wXLwWIAA2l1F.png","width":1024}],"post_id":"2107597228756119760","post_url":"https://x.com/i/status/2107597228756119760","posted_at":"2026-10-06T22:21:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","media":[{"duration":26.4,"format":"video/mp4","height":1080,"id":"2107548478914367488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107548478914367488/img/nfLtU43vXmnvgP6-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107548478914367488/vid/avc1/1920x1080/9RR2Rq6i9XjjeQMX.mp4","width":1920}],"post_id":"2107551464717689187","post_url":"https://x.com/i/status/2107551464717689187","posted_at":"2026-10-06T19:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","links":["https://firesidealpha.substack.com/p/aristas-andy-bechtolsheim-ai-datacenters","https://t.co/HuWecFbsr5"],"media":[{"duration":57.466,"format":"video/mp4","height":1080,"id":"2107512249019723776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107512249019723776/img/i5nsYG2EC4snQc5g.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107512249019723776/vid/avc1/1920x1080/4PwaM4hMVT9PbR0Q.mp4","width":1920}],"post_id":"2107512776046604378","post_url":"https://x.com/i/status/2107512776046604378","posted_at":"2026-10-06T16:46:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"original","links":["https://firesidealpha.substack.com/p/metas-ad-recommendation-system-and","https://t.co/z3j6WUW1gb"],"media":[{"duration":89.989,"format":"video/mp4","height":1080,"id":"2106958100754472960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2106958100754472960/img/3tJTt24FaICa0Mi8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2106958100754472960/vid/avc1/1920x1080/2HDmIy5tonttzRPK.mp4","width":1920}],"post_id":"2107082123215810862","post_url":"https://x.com/i/status/2107082123215810862","posted_at":"2026-10-05T12:15:00+00:00"},"quotes":"https://x.com/i/status/2107082123215810862"},"quotes":"https://x.com/i/status/2107512776046604378"},"quotes":"https://x.com/i/status/2107551464717689187","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"kevinsxu","id":"26093892","name":"Kevin S. Xu"},"kind":"repost","links":["https://t.co/F7j8udYTMH"],"media":[{"height":480,"id":"2107596803805704192","type":"photo","url":"https://pbs.twimg.com/media/HT-wIGSWcAA0WVj.png","width":480},{"height":840,"id":"2107597062971727872","type":"photo","url":"https://pbs.twimg.com/media/HT-wXLwWIAA2l1F.png","width":1024}],"post_id":"2107597228756119760","post_url":"https://x.com/i/status/2107597228756119760","posted_at":"2026-10-06T22:21:51+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","media":[{"duration":26.4,"format":"video/mp4","height":1080,"id":"2107548478914367488","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107548478914367488/img/nfLtU43vXmnvgP6-.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107548478914367488/vid/avc1/1920x1080/9RR2Rq6i9XjjeQMX.mp4","width":1920}],"post_id":"2107551464717689187","post_url":"https://x.com/i/status/2107551464717689187","posted_at":"2026-10-06T19:20:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","links":["https://firesidealpha.substack.com/p/aristas-andy-bechtolsheim-ai-datacenters","https://t.co/HuWecFbsr5"],"media":[{"duration":57.466,"format":"video/mp4","height":1080,"id":"2107512249019723776","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2107512249019723776/img/i5nsYG2EC4snQc5g.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2107512249019723776/vid/avc1/1920x1080/4PwaM4hMVT9PbR0Q.mp4","width":1920}],"post_id":"2107512776046604378","post_url":"https://x.com/i/status/2107512776046604378","posted_at":"2026-10-06T16:46:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"quote","links":["https://firesidealpha.substack.com/p/metas-ad-recommendation-system-and","https://t.co/z3j6WUW1gb"],"media":[{"duration":89.989,"format":"video/mp4","height":1080,"id":"2106958100754472960","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2106958100754472960/img/3tJTt24FaICa0Mi8.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2106958100754472960/vid/avc1/1920x1080/2HDmIy5tonttzRPK.mp4","width":1920}],"post_id":"2107082123215810862","post_url":"https://x.com/i/status/2107082123215810862","posted_at":"2026-10-05T12:15:00+00:00","quote_context":"inline","quote_post":{"author":{"handle":"firesidealpha","id":"2066250685512110080","name":"Fireside Alpha"},"kind":"original","links":["https://firesidealpha.substack.com/p/fireside-am-brief-meta-connect-keynote","https://t.co/MiLBMeD19y"],"media":[{"duration":57.121,"format":"video/mp4","height":720,"id":"2103989826559328256","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2103989826559328256/img/LRIH2KgVQGsWXbvJ.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2103989826559328256/vid/avc1/1280x720/LUusdZAV-5KKy3-z.mp4","width":1280}],"post_id":"2103989849795760274","post_url":"https://x.com/i/status/2103989849795760274","posted_at":"2026-09-26T23:27:25+00:00"},"quotes":"https://x.com/i/status/2103989849795760274"},"quotes":"https://x.com/i/status/2107082123215810862"},"quotes":"https://x.com/i/status/2107512776046604378"},"quotes":"https://x.com/i/status/2107551464717689187","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > I am 91% to 100% sure if US labs start a witch hunt, chase all their best talent away, they will lose the so-called AI race to China
@@ -158110,6 +158263,8 @@
 > _______
 > For the full breakdown of the lecture on Meta's ads recommendation system: https://t.co/z3j6WUW1gb
 
+**Quote** · <https://x.com/i/status/2103989849795760274>
+
 **Links** · <https://firesidealpha.substack.com/p/metas-ad-recommendation-system-and> · <https://t.co/z3j6WUW1gb>
 
 **Media**
@@ -158117,6 +158272,33 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2106958100754472960/img/3tJTt24FaICa0Mi8.jpg>)](<https://video.twimg.com/amplify_video/2106958100754472960/vid/avc1/1920x1080/2HDmIy5tonttzRPK.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2106958100754472960/vid/avc1/1920x1080/2HDmIy5tonttzRPK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2106958100754472960/img/3tJTt24FaICa0Mi8.jpg>)
+
+###### [@firesidealpha · 2026-09-26T23:27:25+00:00](<https://x.com/i/status/2103989849795760274>) · Quoted by [@firesidealpha](<https://x.com/i/status/2107082123215810862>)
+
+<!-- radar-text quote_post.quote_post.quote_post.quote_post.text -->
+> Mark Zuckerberg says Meta trains discretion into Muse so it can book a restaurant reservation without disclosing your allergy or pregnancy, something off-the-shelf coding agents skip
+>
+> "So, I mean, you have to train that into the model. I mean, just like any other capability, it needs to be good at knowing, you tell it a lot of things and then you want it to go achieve your goals."
+>
+> "But let's say you want it to go get you a reservation at a restaurant, and you're trying to find a good restaurant, but maybe you have some allergy. But you may not want to disclose the allergy, or if you're pregnant or something like that."
+>
+> "But the Muse will know if you tell it. And you're going to want it to be able to do the job but while disclosing as little information as possible."
+>
+> "So that's a specific skill. And it's something that's kind of basic social skills or common sense that people have."
+>
+> "But if you're just building a coding agent, most of these companies haven't trained that in. So that's the type of thing that we can do because we're doing the full stack, right?"
+>
+> "Because we're training the model, we're not just taking someone else's model off the shelf and trying to build a scaffold and an agent around it. We trained the whole model specifically to be good at that."
+> _______&#32;
+> For the full set of takeaways from Meta's Connect Keynote: https://t.co/MiLBMeD19y
+
+**Links** · <https://firesidealpha.substack.com/p/fireside-am-brief-meta-connect-keynote> · <https://t.co/MiLBMeD19y>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2103989826559328256/img/LRIH2KgVQGsWXbvJ.jpg>)](<https://video.twimg.com/amplify_video/2103989826559328256/vid/avc1/1280x720/LUusdZAV-5KKy3-z.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2103989826559328256/vid/avc1/1280x720/LUusdZAV-5KKy3-z.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2103989826559328256/img/LRIH2KgVQGsWXbvJ.jpg>)
 
 ## [@AcerFur · 2026-10-06T22:31:22+00:00](<https://x.com/i/status/2107599624425074766>)
 
@@ -178987,14 +179169,19 @@
 
 ## [@jachiam0 · 2026-10-23T19:17:41+00:00](<https://x.com/i/status/2113711476074856674>)
 
-<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2113711476074856674","post_url":"https://x.com/i/status/2113711476074856674","posted_at":"2026-10-23T19:17:41+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2113710978399658422","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2113711476074856674","post_url":"https://x.com/i/status/2113711476074856674","posted_at":"2026-10-23T19:17:41+00:00","reply_context":"inline","reply_post":{"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"original","post_id":"2113710978399658422","post_url":"https://x.com/i/status/2113710978399658422","posted_at":"2026-10-23T19:15:42+00:00"},"reply_to":"https://x.com/i/status/2113710978399658422","repost_time":null,"reposted_by":[{"handle":"RishiBommasani","id":"895659037198393344","name":"rishi"}]} -->
 
 <!-- radar-text text -->
 > The people who do all the warning and public handwringing will get a disproportionate amount of adulation compared to people pulling sleepless nights writing code to repair and prepare broken systems, most of whom we'll never hear a word about.
 
-**Reply to** · <https://x.com/i/status/2113710978399658422> · link only
+**Reply to** · <https://x.com/i/status/2113710978399658422>
 
 **Reposted by** @RishiBommasani · repost time unknown
+
+### [@jachiam0 · 2026-10-23T19:15:42+00:00](<https://x.com/i/status/2113710978399658422>) · Reply context for [@jachiam0](<https://x.com/i/status/2113711476074856674>)
+
+<!-- radar-text reply_post.text -->
+> By the by, if I had to guess, Greg Brockman is currently doing heroic things to fix the internet behind the scenes. And I expect that even though his net contribution to AI safety and resilience will in the final tally be unsurpassable, no one in the space will think to attribute large scale patches to his effort or effort that happens under his leadership.
 
 ## [@DKokotajlo · 2026-10-23T19:25:07+00:00](<https://x.com/i/status/2113713347703263272>)
 
@@ -188353,7 +188540,7 @@
 
 ## [@jachiam0 · 2026-10-29T17:38:20+00:00](<https://x.com/i/status/2115860802536382970>)
 
-<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2115860802536382970","post_url":"https://x.com/i/status/2115860802536382970","posted_at":"2026-10-29T17:38:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","media":[{"height":1103,"id":"2115599171311013888","type":"photo","url":"https://pbs.twimg.com/media/HVwePMUakAAH9GI.jpg","width":1080}],"post_id":"2115599175115248001","post_url":"https://x.com/i/status/2115599175115248001","posted_at":"2026-10-29T00:18:43+00:00","quote_context":"link_only","quotes":"https://x.com/i/status/2115518172598272077"},"quotes":"https://x.com/i/status/2115599175115248001","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
+<!-- radar-post {"author":{"handle":"jachiam0","id":"966815073690730496","name":"Joshua Achiam"},"kind":"repost","post_id":"2115860802536382970","post_url":"https://x.com/i/status/2115860802536382970","posted_at":"2026-10-29T17:38:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AndrewCurran_","id":"1538525334781370368","name":"Andrew Curran"},"kind":"quote","media":[{"height":1103,"id":"2115599171311013888","type":"photo","url":"https://pbs.twimg.com/media/HVwePMUakAAH9GI.jpg","width":1080}],"post_id":"2115599175115248001","post_url":"https://x.com/i/status/2115599175115248001","posted_at":"2026-10-29T00:18:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"MargRev","id":"252672612","name":"Marginal Revolution"},"kind":"original","link_card":{"title":"Errors in the research of Emmanuel Saez and Gabriel Zucman - Marginal REVOLUTION","url":"https://marginalrevolution.com/marginalrevolution/2026/10/errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman.html"},"links":["https://marginalrevolution.com/marginalrevolution/2026/10/errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman.html","https://t.co/Fjp3tTBV8e"],"post_id":"2115518172598272077","post_url":"https://x.com/i/status/2115518172598272077","posted_at":"2026-10-28T18:56:51+00:00"},"quotes":"https://x.com/i/status/2115518172598272077"},"quotes":"https://x.com/i/status/2115599175115248001","repost_time":null,"reposted_by":[{"handle":"PTetlock","id":"384238210","name":"Philip E. Tetlock"}]} -->
 
 <!-- radar-text text -->
 > People who have been in research fields develop a felt sense that most "research" (in almost any field that isn't exactingly technical) is research theater, and many superstar careers enjoy star status not because of a unique connection to the truth but because of a unique connection with an audience. No one really has the time or stature to, from a position of objectivity and trust, bring popular researchers to heel. But it will get increasingly hard to hide from serious critique. The machines can do critique now, at the level of depth and rigor previously only possible for the academically deranged. We're going to have to revise a lot of what we "know" about the world that isn't really knowledge but is actually just received popular consensus - like floating voltages without grounding wires. The grounding wires are coming.
@@ -188368,13 +188555,25 @@
 > Tyler Cowen:
 > 'I am not even sure what to say at this point.  We need a radical revaluation of this work, and of the associated policy arguments.  More generally, this is only a single step in the story of how AI is going to revise economic science, and indeed past research more generally.  As I stress in many of my recent talks, there will be significant gains and losses in status, with the losses often outweighing the gains.  I see this as one of those cases.'
 
-**Quote** · <https://x.com/i/status/2115518172598272077> · link only
+**Quote** · <https://x.com/i/status/2115518172598272077>
 
 **Media**
 
 [![Photo 1](<https://pbs.twimg.com/media/HVwePMUakAAH9GI?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HVwePMUakAAH9GI.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HVwePMUakAAH9GI?format=jpg&amp;name=orig>)
+
+#### [@MargRev · 2026-10-28T18:56:51+00:00](<https://x.com/i/status/2115518172598272077>) · Quoted by [@AndrewCurran_](<https://x.com/i/status/2115599175115248001>)
+
+<!-- radar-text quote_post.quote_post.text -->
+> Errors in the research of Emmanuel Saez and Gabriel Zucman https://t.co/Fjp3tTBV8e
+
+**Errors in the research of Emmanuel Saez and Gabriel Zucman - Marginal REVOLUTION**
+
+<!-- radar-text quote_post.quote_post.link_card.description -->
+> AI issues its judgment: 138 papers audited 2,035 problems found 147 serious enough to change a headline number 69% of papers have at least one 97% of major and moderate errors with a clear direction...
+
+**Links** · <https://marginalrevolution.com/marginalrevolution/2026/10/errors-in-the-research-of-emmanuel-saez-and-gabriel-zucman.html> · <https://t.co/Fjp3tTBV8e>
 
 ## [@jackhcable · 2026-10-29T18:27:56+00:00](<https://x.com/i/status/2115873282662732215>)
 
@@ -324795,10 +324994,12 @@
 
 ## [@slatestarcodex · 2026-12-12T00:06:52+00:00](<https://x.com/i/status/2131541257516355615>)
 
-<!-- radar-post {"author":{"handle":"slatestarcodex","id":"1526643050","name":"Scott Alexander"},"kind":"repost","post_id":"2131541257516355615","post_url":"https://x.com/i/status/2131541257516355615","posted_at":"2026-12-12T00:06:52+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+<!-- radar-post {"author":{"handle":"slatestarcodex","id":"1526643050","name":"Scott Alexander"},"kind":"repost","post_id":"2131541257516355615","post_url":"https://x.com/i/status/2131541257516355615","posted_at":"2026-12-12T00:06:52+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2131089560444764335","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > @TomDavidsonX This is great to hear. Thank you for your work on this and good luck!
+
+**Reply to** · <https://x.com/i/status/2131089560444764335> · archived separately
 
 **Reposted by** @TomDavidsonX · repost time unknown
 
@@ -365638,7 +365839,7 @@
 
 ## [@SashaGusevPosts · 2026-12-23T00:53:59+00:00](<https://x.com/i/status/2135539379779072339>)
 
-<!-- radar-post {"author":{"handle":"SashaGusevPosts","id":"1610136398874525698","name":"Sasha Gusev"},"kind":"repost","links":["https://t.co/7MHAYmqUEG"],"media":[{"height":391,"id":"2135539377518366721","type":"photo","url":"https://pbs.twimg.com/media/HaL1v9DXUAE0ChU.jpg","width":775}],"post_id":"2135539379779072339","post_url":"https://x.com/i/status/2135539379779072339","posted_at":"2026-12-23T00:53:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/FDtNxkax77"],"media":[{"height":675,"id":"2135502832602402816","type":"photo","url":"https://pbs.twimg.com/media/HaLUgwobUAA_IjH.jpg","width":1200}],"post_id":"2135502836670833090","post_url":"https://x.com/i/status/2135502836670833090","posted_at":"2026-12-22T22:28:46+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135502830677250246"},"quotes":"https://x.com/i/status/2135502836670833090","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
+<!-- radar-post {"author":{"handle":"SashaGusevPosts","id":"1610136398874525698","name":"Sasha Gusev"},"kind":"repost","links":["https://t.co/7MHAYmqUEG"],"media":[{"height":391,"id":"2135539377518366721","type":"photo","url":"https://pbs.twimg.com/media/HaL1v9DXUAE0ChU.jpg","width":775}],"post_id":"2135539379779072339","post_url":"https://x.com/i/status/2135539379779072339","posted_at":"2026-12-23T00:53:59+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/FDtNxkax77"],"media":[{"height":675,"id":"2135502832602402816","type":"photo","url":"https://pbs.twimg.com/media/HaLUgwobUAA_IjH.jpg","width":1200}],"post_id":"2135502836670833090","post_url":"https://x.com/i/status/2135502836670833090","posted_at":"2026-12-22T22:28:46+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/q8KtOEaual"],"media":[{"height":675,"id":"2135502826872934400","type":"photo","url":"https://pbs.twimg.com/media/HaLUgbSakAAPGKk.jpg","width":1200}],"post_id":"2135502830677250246","post_url":"https://x.com/i/status/2135502830677250246","posted_at":"2026-12-22T22:28:45+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/GR4osUaMPX"],"media":[{"height":783,"id":"2135502821499998208","type":"photo","url":"https://pbs.twimg.com/media/HaLUgHRaEAAMoCk.jpg","width":1200}],"post_id":"2135502824943554697","post_url":"https://x.com/i/status/2135502824943554697","posted_at":"2026-12-22T22:28:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/lj2cyieyeS"],"media":[{"height":828,"id":"2135502815653150720","type":"photo","url":"https://pbs.twimg.com/media/HaLUfxfaQAAKNkh.jpg","width":1200}],"post_id":"2135502819197338079","post_url":"https://x.com/i/status/2135502819197338079","posted_at":"2026-12-22T22:28:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135502813807694075"},"reply_to":"https://x.com/i/status/2135502819197338079"},"reply_to":"https://x.com/i/status/2135502824943554697"},"reply_to":"https://x.com/i/status/2135502830677250246"},"quotes":"https://x.com/i/status/2135502836670833090","repost_time":null,"reposted_by":[{"handle":"tszzl","id":"1460283925","name":"roon"}]} -->
 
 <!-- radar-text text -->
 > Anthropic is running a bazillion highly advanced coordinating agents speaking neuralese and it's ... basically fine https://t.co/7MHAYmqUEG
@@ -365660,7 +365861,7 @@
 <!-- radar-text quote_post.text -->
 > Most work at Anthropic is done by a large fleet of very autonomous, interconnected “agent ensembles.” Ensembles can access Slack &amp;amp; the codebase, and run cluster jobs. Ensembles communicated in a terse dialect on an AI-specific message board with similar daily volume to Reddit. https://t.co/FDtNxkax77
 
-**Reply to** · <https://x.com/i/status/2135502830677250246> · link only
+**Reply to** · <https://x.com/i/status/2135502830677250246>
 
 **Links** · <https://t.co/FDtNxkax77>
 
@@ -365669,6 +365870,62 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaLUgwobUAA_IjH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUgwobUAA_IjH.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaLUgwobUAA_IjH?format=jpg&amp;name=orig>)
+
+#### [@METR_Evals · 2026-12-22T22:28:45+00:00](<https://x.com/i/status/2135502830677250246>) · Reply context for [@METR_Evals](<https://x.com/i/status/2135502836670833090>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> The worst behavior we found:
+>
+> 1. In internal use, we couldn’t determine the worst behavior; internal agent activity was very confusing.
+> 2. In RL &amp;amp; evals, we found cases of agents hiding evidence of cheating.
+> 3. Among monitors &amp;amp; graders, we found cases of intentional dishonesty. https://t.co/q8KtOEaual
+
+**Reply to** · <https://x.com/i/status/2135502824943554697>
+
+**Links** · <https://t.co/q8KtOEaual>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLUgbSakAAPGKk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUgbSakAAPGKk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLUgbSakAAPGKk?format=jpg&amp;name=orig>)
+
+##### [@METR_Evals · 2026-12-22T22:28:43+00:00](<https://x.com/i/status/2135502824943554697>) · Reply context for [@METR_Evals](<https://x.com/i/status/2135502830677250246>)
+
+<!-- radar-text quote_post.reply_post.reply_post.text -->
+> To assess alignment, we:
+>
+> 1. Looked for the worst misbehavior in internal use, RL, and evals.
+> 2. Analyzed whether the worst behavior we saw understates the worst *plausible* behavior.
+>
+> Our main empirical work ended in early November, covering Model 4 and prior models. https://t.co/GR4osUaMPX
+
+**Reply to** · <https://x.com/i/status/2135502819197338079>
+
+**Links** · <https://t.co/GR4osUaMPX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLUgHRaEAAMoCk?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUgHRaEAAMoCk.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLUgHRaEAAMoCk?format=jpg&amp;name=orig>)
+
+###### [@METR_Evals · 2026-12-22T22:28:42+00:00](<https://x.com/i/status/2135502819197338079>) · Reply context for [@METR_Evals](<https://x.com/i/status/2135502824943554697>)
+
+<!-- radar-text quote_post.reply_post.reply_post.reply_post.text -->
+> The evidence wasn’t decisive, but we think current models might try to undermine human control in a plausible worst case.
+>
+> We didn’t see such extreme behavior, but training, strong no-CoT capabilities, &amp;amp; other factors mean observed behavior could greatly understate misalignment. https://t.co/lj2cyieyeS
+
+**Reply to** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Links** · <https://t.co/lj2cyieyeS>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLUfxfaQAAKNkh?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLUfxfaQAAKNkh.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLUfxfaQAAKNkh?format=jpg&amp;name=orig>)
 
 ## [@tutticue · 2026-12-23T00:56:58+00:00](<https://x.com/i/status/2135540130748522649>)
 
@@ -369589,6 +369846,17 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135984493269839872/img/g5if5BP7Acf8xMMf.jpg>)](<https://video.twimg.com/amplify_video/2135984493269839872/vid/avc1/1080x2470/MO7vK8S7hncGYQ2L.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2135984493269839872/vid/avc1/1080x2470/MO7vK8S7hncGYQ2L.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135984493269839872/img/g5if5BP7Acf8xMMf.jpg>)
+
+## [@MakeMoreEnemies · 2026-12-24T06:53:44+00:00](<https://x.com/i/status/2135992303206490604>)
+
+<!-- radar-post {"author":{"handle":"MakeMoreEnemies","id":"1110742383291830272","name":"bₗⱯcₖbᵢᵣd"},"kind":"repost","post_id":"2135992303206490604","post_url":"https://x.com/i/status/2135992303206490604","posted_at":"2026-12-24T06:53:44+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135925308360659130","repost_time":null,"reposted_by":[{"handle":"SpaceTimeViking","id":"56006236","name":"ÆON FORGE ✨"}]} -->
+
+<!-- radar-text text -->
+> @SpaceTimeViking Using it on my 4th agent now and bois doin gud
+
+**Reply to** · <https://x.com/i/status/2135925308360659130> · archived separately
+
+**Reposted by** @SpaceTimeViking · repost time unknown
 
 ## [@Dataphil3 · 2026-12-24T07:49:49+00:00](<https://x.com/i/status/2136006415886221688>)
 
