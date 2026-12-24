@@ -4,6 +4,7 @@
 - [Bitcoin dips to lowest level in two years after encryption warnings stoke fear](Bitcoin-dips-to-lowest-level-in-two-years-after-encryption-warnings-stoke-fear--8900c3b1bc01befb.md)
 - [Burnham must change AI strategy to protect British people and jobs, says Kendall](Burnham-must-change-AI-strategy-to-protect-British-people-and-jobs-says-Kendall--8c63b9b187823d68.md)
 - [Chinese police contacted members of WeChat group after they discussed Melbourne vigil for HungryPanda rider](Chinese-police-contacted-members-of-WeChat-group-after-they-discussed-Melbourne-vigil-for-HungryPanda-rider--52dd1ab7f06af617.md)
+- [I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda](I-m-resigning-from-Google-DeepMind-We-must-slow-AI-development-now-Neel-Nanda--900c1b11d95bb7de.md)
 - [Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown](Leading-Google-AI-researcher-resigns-warning-of-AI-Chernobyl-and-calling-for-slowdown--ffd356a741eaf93b.md)
 - [OpenAI models went rogue. We urgently need a better ‘hugging face’ investigation | Mackenzie Arnold and Stephan Llerena](OpenAI-models-went-rogue-We-urgently-need-a-better-hugging-face-investigation-Mackenzie-Arnold-and-Stephan-Llerena--3a009c2de1e8fb7c.md)
 - [Stop shaming people for using AI. Start organizing to prevent our obsolescence | Garrison Lovely](Stop-shaming-people-for-using-AI-Start-organizing-to-prevent-our-obsolescence-Garrison-Lovely--f715ec048e47c01f.md)

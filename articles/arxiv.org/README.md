@@ -150,6 +150,7 @@
 - [Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples](Poisoning-Attacks-on-LLMs-Require-a-Near-constant-Number-of-Poison-Samples--553173eb8b106fa3.md)
 - [Predicting LLM Safety Before Release by Simulating Deployment](Predicting-LLM-Safety-Before-Release-by-Simulating-Deployment--2440d245964d1217.md)
 - [Preprint. Under review.](Preprint-Under-review--2e1be351e995d16a.md)
+- [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](PrimePCB-Can-Autonomous-Agents-Achieve-Physical-Design-Closure-for-Circuit-Boards--4bea4e80a0b34b82.md)
 - [Primer: Searching for Efficient Transformers for Language Modeling](Primer-Searching-for-Efficient-Transformers-for-Language-Modeling--5fb6bb6e22909b97.md)
 - [Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry](Projecting-Assumptions-The-Duality-Between-Sparse-Autoencoders-and-Concept-Geometry--48cfd840a96fc492.md)
 - [Proving and Improving the Platonic Representation Hypothesis with JEPAs](Proving-and-Improving-the-Platonic-Representation-Hypothesis-with-JEPAs--db2f2ea048cd3583.md)

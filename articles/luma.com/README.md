@@ -3,6 +3,7 @@
 - [AiOS Meetup - San Francisco Edition · Luma](AiOS-Meetup-San-Francisco-Edition-Luma--f377a74e0f6da357.md)
 - [Freeze the Frontier/Rally to Ban RSI · Luma](Freeze-the-Frontier-Rally-to-Ban-RSI-Luma--1ccdfc01db134af6.md)
 - [Freeze the Frontier/Rally to Ban RSI · Luma](Freeze-the-Frontier-Rally-to-Ban-RSI-Luma--140b4c245c6a50fb.md)
+- [How I'm currently thinking about interpretability and AGI Safety - Neel Nanda · Luma](How-I-m-currently-thinking-about-interpretability-and-AGI-Safety-Neel-Nanda-Luma--56ada1d1797f534c.md)
 - [Insuring Frontier AI: Congressional Staff Lunch Briefing · Luma](Insuring-Frontier-AI-Congressional-Staff-Lunch-Briefing-Luma--f4cf135c2b374779.md)
 - [Shanghai Local AI Meetup · Luma](Shanghai-Local-AI-Meetup-Luma--4dcd569f4c217ab0.md)
 - [Shanghai Local AI Meetup · Luma](Shanghai-Local-AI-Meetup-Luma--47bacc9daaac1b3d.md)

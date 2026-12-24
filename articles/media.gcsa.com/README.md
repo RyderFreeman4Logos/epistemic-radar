@@ -8,3 +8,4 @@
 - [GCSA Exclusive Insight: Unitree Robotics Zero-Day Vulnerability Fix and Impact Assessment](GCSA-Exclusive-Insight-Unitree-Robotics-Zero-Day-Vulnerability-Fix-and-Impact-Assessment--1d234687f838496e.md)
 - [GCSA Insights: Nine Cybersecurity Incidents Reveal Multiple Risks to Digital Assets, AI Systems, and Supply Chains](GCSA-Insights-Nine-Cybersecurity-Incidents-Reveal-Multiple-Risks-to-Digital-Assets-AI-Systems-and-Supply-Chains--2a6740eaa57af579.md)
 - [Given the historical risks posed by this critical vulnerability, can OKX provide an explanation to its global users? What percentage of your users are](Given-the-historical-risks-posed-by-this-critical-vulnerability-can-OKX-provide-an-explanation-to-its-global-users-What--f0561a41a1e8583b.md)
+- [面对超危漏洞历史风险, OKX(欧易)能否给全球用户一个交代？你们用户在中国占比多少？](面对超危漏洞历史风险-OKX-欧易-能否给全球用户一个交代-你们用户在中国占比多少--cd783a9d4bda3c37.md)

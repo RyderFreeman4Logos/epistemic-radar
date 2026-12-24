@@ -3,6 +3,7 @@
 - [A thousand fewer paths to root](A-thousand-fewer-paths-to-root--86d5c720b5bd89c8.md)
 - [An Alien Mind](An-Alien-Mind--1f0643794f0c78a6.md)
 - [An OpenAI model has disproved a central conjecture in discrete geometry](An-OpenAI-model-has-disproved-a-central-conjecture-in-discrete-geometry--bf40d911137c5353.md)
+- [An update on OpenAI’s approach to safety cases](An-update-on-OpenAI-s-approach-to-safety-cases--bcb138e2775990be.md)
 - [An updated Model Spec for more capable and beneficial AI](An-updated-Model-Spec-for-more-capable-and-beneficial-AI--9349f418e7bc7ab4.md)
 - [Bringing dots to more people in ChatGPT](Bringing-dots-to-more-people-in-ChatGPT--d89450edde032882.md)
 - [Careers](Careers--95ee5d06fcf17ba4.md)
