@@ -51882,6 +51882,38 @@
 
 [Original image](<https://pbs.twimg.com/media/G76uqxRaoAADFAZ?format=png&amp;name=orig>)
 
+## [@sjgadler · 2025-12-11T22:30:58+00:00](<https://x.com/i/status/1999245551746056276>)
+
+<!-- radar-post {"author":{"handle":"sjgadler","id":"955972371520937985","name":"Steven Adler"},"kind":"repost","post_id":"1999245551746056276","post_url":"https://x.com/i/status/1999245551746056276","posted_at":"2025-12-11T22:30:58+00:00","quote_context":"inline","quote_post":{"author":{"handle":"arcprize","id":"1773935160192647168","name":"ARC Prize"},"kind":"original","links":["https://t.co/9T47FdZ5Ry"],"media":[{"height":708,"id":"1999182729150365701","type":"photo","url":"https://pbs.twimg.com/media/G76GGZwagAUn7ub.jpg","width":1200}],"post_id":"1999182732845547795","post_url":"https://x.com/i/status/1999182732845547795","posted_at":"2025-12-11T18:21:21+00:00"},"quotes":"https://x.com/i/status/1999182732845547795","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> OpenAI improved efficiency by ~400x in one year, from $4,500 per problem, now down to about $12.
+>
+> Another year of similar gains would get the cost down to $0.03.
+>
+> Notably, human labor doesn't generally become 400x cheaper in a single year.
+
+**Quote** · <https://x.com/i/status/1999182732845547795>
+
+**Reposted by** @lukeprog · repost time unknown
+
+### [@arcprize · 2025-12-11T18:21:21+00:00](<https://x.com/i/status/1999182732845547795>) · Quoted by [@sjgadler](<https://x.com/i/status/1999245551746056276>)
+
+<!-- radar-text quote_post.text -->
+> A year ago, we verified a preview of an unreleased version of @OpenAI o3 (High) that scored 88% on ARC-AGI-1 at est. $4.5k/task
+>
+> Today, we’ve verified a new GPT-5.2 Pro (X-High) SOTA score of 90.5% at $11.64/task
+>
+> This represents a ~390X efficiency improvement in one year https://t.co/9T47FdZ5Ry
+
+**Links** · <https://t.co/9T47FdZ5Ry>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G76GGZwagAUn7ub?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G76GGZwagAUn7ub.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G76GGZwagAUn7ub?format=jpg&amp;name=orig>)
+
 ## [@rajiinio · 2025-12-12T02:45:30+00:00](<https://x.com/i/status/1999309607806861418>)
 
 <!-- radar-post {"author":{"handle":"rajiinio","id":"985158406125375488","name":"Deb Raji"},"kind":"repost","links":["http://lnkd.in/exJgkqr5","https://t.co/D9nReCZx6X","https://t.co/HCZWEgqHex"],"media":[{"height":717,"id":"1999309170009427969","type":"photo","url":"https://pbs.twimg.com/media/G775GOqX0AEhR9x.jpg","width":1000}],"post_id":"1999309607806861418","post_url":"https://x.com/i/status/1999309607806861418","posted_at":"2025-12-12T02:45:30+00:00","repost_time":null,"reposted_by":[{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"}]} -->
@@ -54263,6 +54295,40 @@
 [![Video cover 4](<https://pbs.twimg.com/amplify_video_thumb/2005283393752256512/img/Mn4Hy-BFzNv2U0id.jpg>)](<https://video.twimg.com/amplify_video/2005283393752256512/vid/avc1/576x960/-7FUUSZOh_hW_rp0.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2005283393752256512/vid/avc1/576x960/-7FUUSZOh_hW_rp0.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2005283393752256512/img/Mn4Hy-BFzNv2U0id.jpg>)
+
+## [@salonium · 2025-12-28T18:14:11+00:00](<https://x.com/i/status/2005341525723791521>)
+
+<!-- radar-post {"author":{"handle":"salonium","id":"1128274993","name":"Saloni"},"kind":"repost","links":["https://t.co/7HbErpsfwY","https://t.co/A18geeO7bt","https://www.scientificdiscovery.dev/p/medical-breakthroughs-in-2025"],"media":[{"height":480,"id":"2005341520854208512","type":"photo","url":"https://pbs.twimg.com/media/G9RnfQvbUAAf_KJ.jpg","width":1272},{"height":612,"id":"2005341520543789057","type":"photo","url":"https://pbs.twimg.com/media/G9RnfPlasAEP8li.jpg","width":682},{"height":604,"id":"2005341521231663104","type":"photo","url":"https://pbs.twimg.com/media/G9RnfSJa0AA50n8.jpg","width":832},{"height":864,"id":"2005341523186233345","type":"photo","url":"https://pbs.twimg.com/media/G9RnfZbbMAEzd5d.jpg","width":1198}],"post_id":"2005341525723791521","post_url":"https://x.com/i/status/2005341525723791521","posted_at":"2025-12-28T18:14:11+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> New post!
+>
+> There was a lot of innovation in medicine and biomedical research this year, and I've tried to summarize the biggest ones in this blogpost.
+>
+> Medical breakthroughs in 2025:
+> https://t.co/A18geeO7bt https://t.co/7HbErpsfwY
+
+**Reposted by** @lukeprog · repost time unknown
+
+**Links** · <https://t.co/7HbErpsfwY> · <https://t.co/A18geeO7bt> · <https://www.scientificdiscovery.dev/p/medical-breakthroughs-in-2025>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G9RnfQvbUAAf_KJ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G9RnfQvbUAAf_KJ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G9RnfQvbUAAf_KJ?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/G9RnfPlasAEP8li?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G9RnfPlasAEP8li.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G9RnfPlasAEP8li?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/G9RnfSJa0AA50n8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G9RnfSJa0AA50n8.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G9RnfSJa0AA50n8?format=jpg&amp;name=orig>)
+
+[![Photo 4](<https://pbs.twimg.com/media/G9RnfZbbMAEzd5d?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G9RnfZbbMAEzd5d.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G9RnfZbbMAEzd5d?format=jpg&amp;name=orig>)
 
 ## [@zhu0588 · 2025-12-28T19:19:05+00:00](<https://x.com/i/status/2005357858838438011>)
 
@@ -57074,6 +57140,44 @@
 
 **Links** · <https://t.co/NPtc90G7Yo> · <https://www.wsj.com/world/americas/china-trump-venezuela-maduro-75e95551?st=GVWCQJ>
 
+## [@_NathanCalvin · 2026-01-14T14:57:43+00:00](<https://x.com/i/status/2011452674550743503>)
+
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/XPFd3k76cs"],"media":[{"height":498,"id":"2011452671715418112","type":"photo","url":"https://pbs.twimg.com/media/G-odjDwboAANNsQ.jpg","width":1319}],"post_id":"2011452674550743503","post_url":"https://x.com/i/status/2011452674550743503","posted_at":"2026-01-14T14:57:43+00:00","quote_context":"inline","quote_post":{"author":{"handle":"reed_showalter","id":"765948783918211072","name":"Reed Showalter"},"kind":"original","links":["https://t.co/5bhtlauMSt"],"media":[{"height":722,"id":"2011094750212849664","type":"photo","url":"https://pbs.twimg.com/media/G-jYBSQXAAApe9S.jpg","width":1050}],"post_id":"2011096190419640622","post_url":"https://x.com/i/status/2011096190419640622","posted_at":"2026-01-13T15:21:10+00:00"},"quotes":"https://x.com/i/status/2011096190419640622","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> Not even bothering to dress it up in the language of a federal standard - just “moratorium on state action” on ai with no discussion of what would replace it. Is this really your stance @USChamber?&#32;
+>
+> Note to Congressional candidates filling this out: this is absurdly unpopular! https://t.co/XPFd3k76cs
+
+**Quote** · <https://x.com/i/status/2011096190419640622>
+
+**Reposted by** @lukeprog · repost time unknown
+
+**Links** · <https://t.co/XPFd3k76cs>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G-odjDwboAANNsQ?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G-odjDwboAANNsQ.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G-odjDwboAANNsQ?format=jpg&amp;name=orig>)
+
+### [@reed_showalter · 2026-01-13T15:21:10+00:00](<https://x.com/i/status/2011096190419640622>) · Quoted by [@_NathanCalvin](<https://x.com/i/status/2011452674550743503>)
+
+<!-- radar-text quote_post.text -->
+> The Chamber of Commerce is now putting AI preemption as one of its loyalty tests for all federal endorsements
+>
+> This is how Big Tech buys itself out of accountability
+>
+> A preemption law would kill the little progress we’ve made for privacy, nondiscrimination, and AI price gouging https://t.co/5bhtlauMSt
+
+**Links** · <https://t.co/5bhtlauMSt>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G-jYBSQXAAApe9S?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G-jYBSQXAAApe9S.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G-jYBSQXAAApe9S?format=jpg&amp;name=orig>)
+
 ## [@ajeya_cotra · 2026-01-14T15:17:04+00:00](<https://x.com/i/status/2011457545643438418>)
 
 <!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","links":["https://t.co/ZLk6wb01fz"],"media":[{"height":636,"id":"2011457543454035968","type":"photo","url":"https://pbs.twimg.com/media/G-oh-oZbkAAlGLK.png","width":1348}],"post_id":"2011457545643438418","post_url":"https://x.com/i/status/2011457545643438418","posted_at":"2026-01-14T15:17:04+00:00","repost_time":null,"reposted_by":[{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"}]} -->
@@ -57748,7 +57852,7 @@
 
 ## [@robertwiblin · 2026-01-19T16:14:56+00:00](<https://x.com/i/status/2013284045627506717>)
 
-<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://t.co/xrBbGDWLD3"],"media":[{"height":1790,"id":"2013283314744934400","type":"photo","url":"https://pbs.twimg.com/media/G_CeggeXwAAlDWl.jpg","width":2102}],"post_id":"2013284045627506717","post_url":"https://x.com/i/status/2013284045627506717","posted_at":"2026-01-19T16:14:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"original","media":[{"duration":16497.344,"format":"video/mp4","height":1080,"id":"1983903872180502528","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1983903872180502528/img/eD9T3pSglJW9u5LU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1983903872180502528/vid/avc1/1920x1080/IeoOO6HOV4x1vkOU.mp4","width":1920}],"post_id":"1983932866540028357","post_url":"https://x.com/i/status/1983932866540028357","posted_at":"2025-10-30T16:23:49+00:00"},"quotes":"https://x.com/i/status/1983932866540028357","repost_time":null,"reposted_by":[{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"}]} -->
+<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://t.co/xrBbGDWLD3"],"media":[{"height":1790,"id":"2013283314744934400","type":"photo","url":"https://pbs.twimg.com/media/G_CeggeXwAAlDWl.jpg","width":2102}],"post_id":"2013284045627506717","post_url":"https://x.com/i/status/2013284045627506717","posted_at":"2026-01-19T16:14:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"original","media":[{"duration":16497.344,"format":"video/mp4","height":1080,"id":"1983903872180502528","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/1983903872180502528/img/eD9T3pSglJW9u5LU.jpg","type":"video","url":"https://video.twimg.com/amplify_video/1983903872180502528/vid/avc1/1920x1080/IeoOO6HOV4x1vkOU.mp4","width":1920}],"post_id":"1983932866540028357","post_url":"https://x.com/i/status/1983932866540028357","posted_at":"2025-10-30T16:23:49+00:00"},"quotes":"https://x.com/i/status/1983932866540028357","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"},{"handle":"sleepinyourhat","id":"338526004","name":"Sam Bowman"}]} -->
 
 <!-- radar-text text -->
 > Anthropic is hiring someone to work with Holden Karnofsky on his projects there - in particular re Anthropic's 'Responsible Scaling Policy'.
@@ -57759,7 +57863,7 @@
 
 **Quote** · <https://x.com/i/status/1983932866540028357>
 
-**Reposted by** @sleepinyourhat · repost time unknown
+**Reposted by** @lukeprog, @sleepinyourhat · repost time unknown
 
 **Links** · <https://t.co/xrBbGDWLD3>
 
@@ -57976,6 +58080,32 @@
 [![Photo 1](<https://pbs.twimg.com/media/G_CgVKLWMAc1sTl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G_CgVKLWMAc1sTl.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/G_CgVKLWMAc1sTl?format=jpg&amp;name=orig>)
+
+## [@ajeya_cotra · 2026-01-19T19:36:37+00:00](<https://x.com/i/status/2013334800577503290>)
+
+<!-- radar-post {"author":{"handle":"ajeya_cotra","id":"917512572965761024","name":"Ajeya Cotra"},"kind":"repost","post_id":"2013334800577503290","post_url":"https://x.com/i/status/2013334800577503290","posted_at":"2026-01-19T19:36:37+00:00","quote_context":"inline","quote_post":{"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"reply","links":["https://t.co/ird2sTv0K9","https://t.co/zUDuvKfIYk","https://www.mbdialogues.org/jobs/deputy-director","https://x.com/robertwiblin/status/2011452608309874835"],"post_id":"2011732274786812145","post_url":"https://x.com/i/status/2011732274786812145","posted_at":"2026-01-15T09:28:45+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2011452608309874835"},"quotes":"https://x.com/i/status/2011732274786812145","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> I think this is an exciting and neglected opportunity to address an existential risk. Consider applying if you might be a fit! (no bio experience needed)
+
+**Quote** · <https://x.com/i/status/2011732274786812145>
+
+**Reposted by** @lukeprog · repost time unknown
+
+### [@robertwiblin · 2026-01-15T09:28:45+00:00](<https://x.com/i/status/2011732274786812145>) · Quoted by [@ajeya_cotra](<https://x.com/i/status/2013334800577503290>)
+
+<!-- radar-text quote_post.text -->
+> James Smith is hiring a a deputy director for MBDF which aims to "understand and address risks from mirror life".
+>
+> "It's a genuine co-leadership role with real authority"
+>
+> $180-210k, Remote. Full role: https://t.co/ird2sTv0K9
+>
+> Why it matters so much: https://t.co/zUDuvKfIYk
+
+**Reply to** · <https://x.com/i/status/2011452608309874835> · link only
+
+**Links** · <https://t.co/ird2sTv0K9> · <https://t.co/zUDuvKfIYk> · <https://www.mbdialogues.org/jobs/deputy-director> · <https://x.com/robertwiblin/status/2011452608309874835>
 
 ## [@clashreport · 2026-01-19T21:44:41+00:00](<https://x.com/i/status/2013367032503312613>)
 
@@ -58387,6 +58517,27 @@
 **Quote** · <https://x.com/i/status/2014005798691877083> · archived separately
 
 **Reposted by** @EvanHub · repost time unknown
+
+## [@Lewis_Bollard · 2026-01-21T19:43:02+00:00](<https://x.com/i/status/2014061191820120437>)
+
+<!-- radar-post {"author":{"handle":"Lewis_Bollard","id":"1493421894","name":"Lewis Bollard"},"kind":"repost","links":["https://t.co/gzBR3z7G1R"],"media":[{"height":1174,"id":"2014058288716062720","type":"photo","url":"https://pbs.twimg.com/media/G_NfV7faIAA99bH.jpg","width":1268}],"post_id":"2014061191820120437","post_url":"https://x.com/i/status/2014061191820120437","posted_at":"2026-01-21T19:43:02+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2014005798691877083","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+
+<!-- radar-text text -->
+> Cool to see Claude's new constitution call out the "welfare of animals and of all sentient beings" as a value to consider.
+>
+> I hope other AI labs follow suit in their guiding docs. Caring about animals is core to our humanity -- and should be core to the AIs we build too. https://t.co/gzBR3z7G1R
+
+**Quote** · <https://x.com/i/status/2014005798691877083> · archived separately
+
+**Reposted by** @lukeprog · repost time unknown
+
+**Links** · <https://t.co/gzBR3z7G1R>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/G_NfV7faIAA99bH?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/G_NfV7faIAA99bH.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/G_NfV7faIAA99bH?format=jpg&amp;name=orig>)
 
 ## [@GergelyOrosz · 2026-01-21T20:52:05+00:00](<https://x.com/i/status/2014078569136202045>)
 
@@ -63790,7 +63941,7 @@
 
 ## [@tszzl · 2026-02-16T03:51:13+00:00](<https://x.com/i/status/2023243743433044335>)
 
-<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2023243743433044335","post_url":"https://x.com/i/status/2023243743433044335","posted_at":"2026-02-16T03:51:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AmandaAskell","id":"756181721997987848","name":"Amanda Askell"},"kind":"original","post_id":"2022773051667189765","post_url":"https://x.com/i/status/2022773051667189765","posted_at":"2026-02-14T20:40:51+00:00"},"quotes":"https://x.com/i/status/2022773051667189765","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"tszzl","id":"1460283925","name":"roon"},"kind":"repost","post_id":"2023243743433044335","post_url":"https://x.com/i/status/2023243743433044335","posted_at":"2026-02-16T03:51:13+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AmandaAskell","id":"756181721997987848","name":"Amanda Askell"},"kind":"reply","post_id":"2022773051667189765","post_url":"https://x.com/i/status/2022773051667189765","posted_at":"2026-02-14T20:40:51+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2022668463018578178"},"quotes":"https://x.com/i/status/2022773051667189765","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > amanda askell is among the best people in the world one could ask for to be an auteur of the Claude models. it is instantly clear upon meeting her that she has more nobility in her worst moment than all her detractors at their best. it’s great to have worthy opps
@@ -63803,6 +63954,8 @@
 
 <!-- radar-text quote_post.text -->
 > @elonmusk @WSJ I think it depends on how much you care about people in general vs. your own kin. I do intend to have kids, but I still feel like I have a strong personal stake in the future because I care a lot about people thriving, even if they're not related to me.
+
+**Reply to** · <https://x.com/i/status/2022668463018578178> · link only
 
 ## [@tavus · 2026-02-16T15:55:25+00:00](<https://x.com/i/status/2023425995299082584>)
 
@@ -71637,7 +71790,7 @@
 
 ## [@KelseyTuoc · 2026-03-12T07:02:14+00:00](<https://x.com/i/status/2031989126522945761>)
 
-<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2031989126522945761","post_url":"https://x.com/i/status/2031989126522945761","posted_at":"2026-03-12T07:02:14+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"KelseyTuoc","id":"1008492120125030400","name":"Kelsey Piper"},"kind":"repost","post_id":"2031989126522945761","post_url":"https://x.com/i/status/2031989126522945761","posted_at":"2026-03-12T07:02:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2031985804218650988","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > My ancestors buried half their children. All mine are alive. My ancestors' house had a dirt floor. Mine is wood. I have indoor plumbing, I have hot water, I have never in my life hauled a full bucket half a mile and I probably never will. Do you know how rare it is, in human history, for small children to wear shoes? Mine have multiple pairs. I can speak to my relatives who live thousands of miles away, for free, at any time. Video, if we want video. With machine translation, if we speak different languages.
@@ -71649,6 +71802,8 @@
 > There is a great deal more to fight for, of course. I hope that our descendants will look back on our lives and list a thousand ways they're richer. Maybe we ourselves will do that, if some of the crazier stuff comes true.&#32;
 >
 > But the abundance is all around you and to a significant degree you aren't feeling it only because fish don't notice water.
+
+**Reply to** · <https://x.com/i/status/2031985804218650988> · link only
 
 **Reposted by** @lukeprog · repost time unknown
 
@@ -79358,7 +79513,7 @@
 
 ## [@AlecStapp · 2026-04-16T17:41:21+00:00](<https://x.com/i/status/2044833537237328288>)
 
-<!-- radar-post {"author":{"handle":"AlecStapp","id":"48111864","name":"Alec Stapp"},"kind":"repost","links":["https://t.co/y1YV5xrfIl"],"media":[{"height":491,"id":"2044832944641261569","type":"photo","url":"https://pbs.twimg.com/media/HGC0uqpbwAErQSd.png","width":900}],"post_id":"2044833537237328288","post_url":"https://x.com/i/status/2044833537237328288","posted_at":"2026-04-16T17:41:21+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2044828284492365824","modified_at":"1970-01-01T00:00:00.000Z","title":"On Dwarkesh Patel's Podcast With Nvidia CEO Jensen Huang"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"original","links":["https://t.co/TPtqpSoc9W"],"post_id":"2044828677087629366","post_url":"https://x.com/i/status/2044828677087629366","posted_at":"2026-04-16T17:22:02+00:00"},"quotes":"https://x.com/i/status/2044828677087629366","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"AlecStapp","id":"48111864","name":"Alec Stapp"},"kind":"repost","links":["https://t.co/y1YV5xrfIl"],"media":[{"height":491,"id":"2044832944641261569","type":"photo","url":"https://pbs.twimg.com/media/HGC0uqpbwAErQSd.png","width":900}],"post_id":"2044833537237328288","post_url":"https://x.com/i/status/2044833537237328288","posted_at":"2026-04-16T17:41:21+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-04-16T17:22:02.000Z","id":"2044828284492365824","modified_at":"2026-04-16T18:08:29.000Z","title":"On Dwarkesh Patel's Podcast With Nvidia CEO Jensen Huang"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"original","links":["https://t.co/TPtqpSoc9W"],"post_id":"2044828677087629366","post_url":"https://x.com/i/status/2044828677087629366","posted_at":"2026-04-16T17:22:02+00:00"},"quotes":"https://x.com/i/status/2044828677087629366","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > lol now I'm going to think of this whenever someone makes the "American tech stack" argument to oppose AI export controls on China https://t.co/y1YV5xrfIl
@@ -88783,10 +88938,12 @@
 
 ## [@ernietedeschi · 2026-05-24T15:03:14+00:00](<https://x.com/i/status/2058564485258846666>)
 
-<!-- radar-post {"author":{"handle":"ernietedeschi","id":"30761484","name":"Ernie Tedeschi"},"kind":"repost","links":["https://t.co/dzzcsgoKTq"],"media":[{"height":649,"id":"2058564474362036224","type":"photo","url":"https://pbs.twimg.com/media/HJF9e5GWgAASz6J.jpg","width":956}],"post_id":"2058564485258846666","post_url":"https://x.com/i/status/2058564485258846666","posted_at":"2026-05-24T15:03:14+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"ernietedeschi","id":"30761484","name":"Ernie Tedeschi"},"kind":"repost","links":["https://t.co/dzzcsgoKTq"],"media":[{"height":649,"id":"2058564474362036224","type":"photo","url":"https://pbs.twimg.com/media/HJF9e5GWgAASz6J.jpg","width":956}],"post_id":"2058564485258846666","post_url":"https://x.com/i/status/2058564485258846666","posted_at":"2026-05-24T15:03:14+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2058560137405817095","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > @tolstoybb Always interesting to see how many deaths Europeans &amp;amp; Americans are willing to tolerate, and for which priorities. https://t.co/dzzcsgoKTq
+
+**Reply to** · <https://x.com/i/status/2058560137405817095> · link only
 
 **Reposted by** @lukeprog · repost time unknown
 
@@ -96253,7 +96410,7 @@
 
 ## [@_NathanCalvin · 2026-06-18T14:58:49+00:00](<https://x.com/i/status/2067623069955277003>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/j6piI0tUML"],"media":[{"height":336,"id":"2067622409092370432","type":"photo","url":"https://pbs.twimg.com/media/HLGroFeWkAAhRfe.png","width":1342}],"post_id":"2067623069955277003","post_url":"https://x.com/i/status/2067623069955277003","posted_at":"2026-06-18T14:58:49+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2067617306394370048","modified_at":"1970-01-01T00:00:00.000Z","title":"Leaving The Times"},"author":{"handle":"kevinroose","id":"18816166","name":"Kevin Roose"},"kind":"original","links":["https://t.co/V3Mb2drB1n"],"post_id":"2067620115223593241","post_url":"https://x.com/i/status/2067620115223593241","posted_at":"2026-06-18T14:47:04+00:00"},"quotes":"https://x.com/i/status/2067620115223593241","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/j6piI0tUML"],"media":[{"height":336,"id":"2067622409092370432","type":"photo","url":"https://pbs.twimg.com/media/HLGroFeWkAAhRfe.png","width":1342}],"post_id":"2067623069955277003","post_url":"https://x.com/i/status/2067623069955277003","posted_at":"2026-06-18T14:58:49+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-06-18T14:47:04.000Z","id":"2067617306394370048","modified_at":"2026-06-18T14:47:04.000Z","title":"Leaving The Times"},"author":{"handle":"kevinroose","id":"18816166","name":"Kevin Roose"},"kind":"original","links":["https://t.co/V3Mb2drB1n"],"post_id":"2067620115223593241","post_url":"https://x.com/i/status/2067620115223593241","posted_at":"2026-06-18T14:47:04+00:00"},"quotes":"https://x.com/i/status/2067620115223593241","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > Kevin Roose leaving the NYT to start a new media company with his Hard Fork co-host Casey Newton that "takes AI progress seriously."
@@ -99494,7 +99651,7 @@
 
 ## [@albrgr · 2026-06-30T15:44:34+00:00](<https://x.com/i/status/2071983239808590112>)
 
-<!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","post_id":"2071983239808590112","post_url":"https://x.com/i/status/2071983239808590112","posted_at":"2026-06-30T15:44:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"original","media":[{"height":2473,"id":"2071953061266800640","type":"photo","url":"https://pbs.twimg.com/media/HMEOVOAXQAAnPqi.jpg","width":4096}],"post_id":"2071971401137865133","post_url":"https://x.com/i/status/2071971401137865133","posted_at":"2026-06-30T14:57:32+00:00"},"quotes":"https://x.com/i/status/2071971401137865133","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"albrgr","id":"261333085","name":"Alexander Berger"},"kind":"repost","post_id":"2071983239808590112","post_url":"https://x.com/i/status/2071983239808590112","posted_at":"2026-06-30T15:44:34+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Research_FRI","id":"1663864827742126080","name":"Forecasting Research Institute"},"kind":"reply","media":[{"height":2473,"id":"2071953061266800640","type":"photo","url":"https://pbs.twimg.com/media/HMEOVOAXQAAnPqi.jpg","width":4096}],"post_id":"2071971401137865133","post_url":"https://x.com/i/status/2071971401137865133","posted_at":"2026-06-30T14:57:32+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2071971397937545660"},"quotes":"https://x.com/i/status/2071971401137865133","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > These surveys from @Research_FRI are an amazing public service. But so funny to me how they keep getting overtaken by events.
@@ -99513,6 +99670,8 @@
 > Experts and superforecasters gave a median prediction of 2030, while the public predicted a slightly later date, 2032.
 >
 > The current export-control directive suspending access to Anthropic's Mythos 5 and Fable 5 models doesn't meet our resolution criteria, as these models were already publicly available before the directive was issued. We will monitor news surrounding GPT-5.6 and related models to see if near-term government actions meet the criteria.
+
+**Reply to** · <https://x.com/i/status/2071971397937545660> · link only
 
 **Media**
 
@@ -118617,12 +118776,17 @@
 
 ## [@peterwildeford · 2026-08-18T14:35:49+00:00](<https://x.com/i/status/2089722941671878949>)
 
-<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","links":["https://blog.peterwildeford.com/p/policy-career-planning-in-the-age","https://t.co/I7IqBd8BfE"],"post_id":"2089722941671878949","post_url":"https://x.com/i/status/2089722941671878949","posted_at":"2026-08-18T14:35:49+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"peterwildeford","id":"25776739","name":"Peter Wildeford🇺🇸🚀"},"kind":"repost","link_card":{"title":"Policy career planning in the age of imminent superintelligence","url":"https://blog.peterwildeford.com/p/policy-career-planning-in-the-age"},"links":["https://blog.peterwildeford.com/p/policy-career-planning-in-the-age","https://t.co/I7IqBd8BfE"],"post_id":"2089722941671878949","post_url":"https://x.com/i/status/2089722941671878949","posted_at":"2026-08-18T14:35:49+00:00","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > New from me: how to orient your policy career to the possibility of rapid AI development, including AI superintelligence. https://t.co/I7IqBd8BfE
 
 **Reposted by** @lukeprog · repost time unknown
+
+**Policy career planning in the age of imminent superintelligence**
+
+<!-- radar-text link_card.description -->
+> How to be impactful in policy when you don't have much time to do it
 
 **Links** · <https://blog.peterwildeford.com/p/policy-career-planning-in-the-age> · <https://t.co/I7IqBd8BfE>
 
@@ -125770,7 +125934,7 @@
 
 ## [@_NathanCalvin · 2026-09-02T00:57:41+00:00](<https://x.com/i/status/2094952873280843807>)
 
-<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/QCrVbSZ3uD"],"media":[{"height":858,"id":"2094950075944333314","type":"photo","url":"https://pbs.twimg.com/media/HRLB_prW8AI5Pfo.png","width":1176}],"post_id":"2094952873280843807","post_url":"https://x.com/i/status/2094952873280843807","posted_at":"2026-09-02T00:57:41+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-09-02T00:13:20.000Z","id":"2094933497333030912","links":["https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"],"modified_at":"2026-09-02T00:13:20.000Z","title":"Models don’t need evil goals. Sometimes an impossible one will do (our notes on the OAI/HF incident)"},"author":{"handle":"kelmoujahid","id":"127831036","name":"kemal el moujahid"},"kind":"original","links":["https://t.co/MHqx5xt5t8","https://x.com/i/article/2094933497333030912"],"observed_variants":{"article.created_at":["1970-01-01T00:00:00.000Z"],"article.modified_at":["1970-01-01T00:00:00.000Z"],"author.name":["Kemal El Moujahid"]},"post_id":"2094941709969092692","post_url":"https://x.com/i/status/2094941709969092692","posted_at":"2026-09-02T00:13:20+00:00"},"quotes":"https://x.com/i/status/2094941709969092692","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},"kind":"repost","links":["https://t.co/QCrVbSZ3uD"],"media":[{"height":858,"id":"2094950075944333314","type":"photo","url":"https://pbs.twimg.com/media/HRLB_prW8AI5Pfo.png","width":1176}],"post_id":"2094952873280843807","post_url":"https://x.com/i/status/2094952873280843807","posted_at":"2026-09-02T00:57:41+00:00","quote_context":"inline","quote_post":{"article":{"created_at":"2026-09-02T00:13:20.000Z","id":"2094933497333030912","links":["https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"],"modified_at":"2026-09-02T00:13:20.000Z","title":"Models don’t need evil goals. Sometimes an impossible one will do (our notes on the OAI/HF incident)"},"author":{"handle":"kelmoujahid","id":"127831036","name":"kemal el moujahid"},"kind":"original","links":["https://t.co/MHqx5xt5t8","https://x.com/i/article/2094933497333030912"],"observed_variants":{"author.name":["Kemal El Moujahid"]},"post_id":"2094941709969092692","post_url":"https://x.com/i/status/2094941709969092692","posted_at":"2026-09-02T00:13:20+00:00"},"quotes":"https://x.com/i/status/2094941709969092692","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > This is a very nice concise (and thankfully harmless) misalignment example in the wild https://t.co/QCrVbSZ3uD
@@ -128452,10 +128616,12 @@
 
 ## [@davidshor · 2026-09-04T13:51:20+00:00](<https://x.com/i/status/2095872343520297060>)
 
-<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","post_id":"2095872343520297060","post_url":"https://x.com/i/status/2095872343520297060","posted_at":"2026-09-04T13:51:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"original","post_id":"2095869072982282250","post_url":"https://x.com/i/status/2095869072982282250","posted_at":"2026-09-04T13:38:21+00:00"},"quotes":"https://x.com/i/status/2095869072982282250","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
+<!-- radar-post {"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"repost","post_id":"2095872343520297060","post_url":"https://x.com/i/status/2095872343520297060","posted_at":"2026-09-04T13:51:20+00:00","quote_context":"inline","quote_post":{"author":{"handle":"davidshor","id":"9909102","name":"David Shor"},"kind":"reply","post_id":"2095869072982282250","post_url":"https://x.com/i/status/2095869072982282250","posted_at":"2026-09-04T13:38:21+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2095846740549087340"},"quotes":"https://x.com/i/status/2095869072982282250","reply_context":"link_only","reply_to":"https://x.com/i/status/2095746922044686602","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
 
 <!-- radar-text text -->
 > @itaisher @thuddwhirr What’s really influenced me a lot was knowing a bunch of EA’s in the early/mid 2010’s and thinking they were crazy for being obsessed with pandemics and AI only for a pandemic to happen and then AI to happen too.
+
+**Reply to** · <https://x.com/i/status/2095746922044686602> · link only
 
 **Quote** · <https://x.com/i/status/2095869072982282250>
 
@@ -128465,6 +128631,8 @@
 
 <!-- radar-text quote_post.text -->
 > @anotherpanacea The singularity-ists predicted that AGI would come in the mid 2020’s in 1999
+
+**Reply to** · <https://x.com/i/status/2095846740549087340> · link only
 
 ## [@gleech · 2026-09-04T13:54:27+00:00](<https://x.com/i/status/2095873127628570823>)
 
