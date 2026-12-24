@@ -5,6 +5,7 @@
 - [ChatGPT gives an extra productivity boost to weaker writers](ChatGPT-gives-an-extra-productivity-boost-to-weaker-writers--1a7f1dd3faaedaa1.md)
 - [Construction of complex and diverse DNA sequences using DNA three-way junctions - Nature](Construction-of-complex-and-diverse-DNA-sequences-using-DNA-three-way-junctions-Nature--9e9f0846f6fa5229.md)
 - [DeepMind AI weather forecaster beats world-class system](DeepMind-AI-weather-forecaster-beats-world-class-system--bbbfd861f4581fcd.md)
+- [Language models transmit behavioural traits through hidden signals in data - Nature](Language-models-transmit-behavioural-traits-through-hidden-signals-in-data-Nature--41f8f312279b0df1.md)
 - [Learning from prepandemic data to forecast viral escape - Nature](Learning-from-prepandemic-data-to-forecast-viral-escape-Nature--c2dfb89b7733b74e.md)
 - [Memory and decision making interact to shape the value of unchosen options - Nature Communications](Memory-and-decision-making-interact-to-shape-the-value-of-unchosen-options-Nature-Communications--6334bf66e31a089a.md)
 - [Predicting the frequencies of drug side effects - Nature Communications](Predicting-the-frequencies-of-drug-side-effects-Nature-Communications--40c696e6e56daa2f.md)

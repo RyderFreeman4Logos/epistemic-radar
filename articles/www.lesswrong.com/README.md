@@ -87,6 +87,7 @@
 - [Not for the Sake of Happiness (Alone) — LessWrong](Not-for-the-Sake-of-Happiness-Alone-LessWrong--c05ad06eb2819936.md)
 - [Notes on fatalities from AI takeover — LessWrong](Notes-on-fatalities-from-AI-takeover-LessWrong--96ee6e420605160e.md)
 - [On Pretraining Data Filtering — LessWrong](On-Pretraining-Data-Filtering-LessWrong--4d4c903a120332e0.md)
+- [OpenAI's myopia just keeps causing alignment problems — LessWrong](OpenAI-s-myopia-just-keeps-causing-alignment-problems-LessWrong--64b24298c101e9c8.md)
 - [Phantom transfer works via extremely subtle semantic cues — LessWrong](Phantom-transfer-works-via-extremely-subtle-semantic-cues-LessWrong--1042f116b44dc3bf.md)
 - [Pretraining data, not verifiability, is why LLMs are especially good at math (and coding) — LessWrong](Pretraining-data-not-verifiability-is-why-LLMs-are-especially-good-at-math-and-coding-LessWrong--8de33954b3f3b4f6.md)
 - [Probability is Subjectively Objective — LessWrong](Probability-is-Subjectively-Objective-LessWrong--c68f5eb4a89c75a8.md)

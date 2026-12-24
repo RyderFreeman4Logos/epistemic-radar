@@ -85,6 +85,7 @@
 - [Our position on open-weights models](Our-position-on-open-weights-models--688b06fb84f51f17.md)
 - [Partnering with Accenture on embedded evaluation](Partnering-with-Accenture-on-embedded-evaluation--5ec4e61a2a5169eb.md)
 - [Patterns and problems in multiagent systems](Patterns-and-problems-in-multiagent-systems--f87e14ef06b6e708.md)
+- [Petri: An open-source AI auditing tool](Petri-An-open-source-AI-auditing-tool--62c583fb4c6af13a.md)
 - [Piloting a speed limit on AI self-improvement](Piloting-a-speed-limit-on-AI-self-improvement--dddb47cfb9befdde.md)
 - [Policy on the AI Exponential](Policy-on-the-AI-Exponential--34f8ef8be3ccfee9.md)
 - [Policy principles for embedding independent evaluators in frontier AI companies](Policy-principles-for-embedding-independent-evaluators-in-frontier-AI-companies--18c4d44b746c5f8c.md)

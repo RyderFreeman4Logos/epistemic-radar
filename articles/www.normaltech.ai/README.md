@@ -4,6 +4,7 @@
 - [AI agents can't yet do open-ended AI research](AI-agents-can-t-yet-do-open-ended-AI-research--e1dd159cc98a6a6b.md)
 - [AI as Normal Technology | Sayash Kapoor | Substack](AI-as-Normal-Technology-Sayash-Kapoor-Substack--1b47fc6a6309ac0e.md)
 - [AI safety is not a model property](AI-safety-is-not-a-model-property--0fa6a8a2f830c999.md)
+- [At a glance](At-a-glance--60d84850833546dd.md)
 - [Could AI slow science?](Could-AI-slow-science--98615f6e890444b6.md)
 - [Did Google’s AI agents really build an operating system for $916?](Did-Google-s-AI-agents-really-build-an-operating-system-for-916--77f56e26559f694a.md)
 - [Emerging trends in AI agent evaluation](Emerging-trends-in-AI-agent-evaluation--16e6b86c29a3ee26.md)
