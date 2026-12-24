@@ -199571,6 +199571,37 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@robertwiblin · 2026-11-04T13:19:26+00:00](<https://x.com/i/status/2117969972718715278>)
+
+<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","post_id":"2117969972718715278","post_url":"https://x.com/i/status/2117969972718715278","posted_at":"2026-11-04T13:19:26+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Congress will struggle to pass much over the filibuster and a presidential veto.
+>
+> But one thing might clear 67 votes: rules stopping any president from using AI to concentrate power and sideline Congress.
+>
+> Senate/House committees should demand they get access to frontier models on the same terms as the White House.
+>
+> There's precedent here with the Intelligence committees and CIA/NSA/FBI.
+>
+> One branch just can’t be the only one with access to superintelligence, that's totally unstable.
+>
+> Then use the defence bill (which can't simply be vetoed) and attach rules on buying AI-operated military equipment.
+>
+> First: add checks to prevent it being backdoored by China or anyone else.
+>
+> Second: ensure it cannot be used to assist with a power grab by generals or the executive branch.
+>
+> This is in the enlightened interest of Congressional Republicans.
+>
+> Without these rules, Congress as a whole gets sidelined as AI advances.
+>
+> And Dems are now strong betting favourites for the Presidency 2028. These rules protect Republicans from whoever succeeds Trump.
+>
+> It'll take real world events to get this to the top of the agenda, but it's worth getting on the radar now.
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
 ## [@kevinsxu · 2026-11-04T13:21:37+00:00](<https://x.com/i/status/2117970522445434940>)
 
 <!-- radar-post {"author":{"handle":"kevinsxu","id":"26093892","name":"Kevin S. Xu"},"kind":"repost","post_id":"2117970522445434940","post_url":"https://x.com/i/status/2117970522445434940","posted_at":"2026-11-04T13:21:37+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -201521,6 +201552,65 @@
 >
 > I remain hopeful about our country. To the people who are pissed off and want to say, “I told you so”: you’re right, you did tell us so. Take that energy into electing Republicans who share your worldview. To the people who are just pissed at the results, you should be. Let’s take that anger and get back to the work of saving our country.
 
+## [@Jsevillamol · 2026-11-05T05:41:50+00:00](<https://x.com/i/status/2118217202755375241>)
+
+<!-- radar-post {"author":{"handle":"Jsevillamol","id":"3216158848","name":"Jaime Sevilla"},"kind":"repost","post_id":"2118217202755375241","post_url":"https://x.com/i/status/2118217202755375241","posted_at":"2026-11-05T05:41:50+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"original","post_id":"2118078519745843606","post_url":"https://x.com/i/status/2118078519745843606","posted_at":"2026-11-04T20:30:45+00:00"},"quotes":"https://x.com/i/status/2118078519745843606","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Made up math, but important made up math.&#32;
+>
+> I am skeptical anything like this will happen, but worth thinking about.
+
+**Quote** · <https://x.com/i/status/2118078519745843606>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@TomDavidsonX · 2026-11-04T20:30:45+00:00](<https://x.com/i/status/2118078519745843606>) · Quoted by [@Jsevillamol](<https://x.com/i/status/2118217202755375241>)
+
+<!-- radar-text quote_post.text -->
+> Anthropic have said they may soon automate so much AI R&amp;D that their pace of progress doubles.&#32;
+>
+> If that happens, how long afterwards will they have superintelligence?
+>
+> Here's a rough and ready estimate:&#32;
+>
+> (Spoiler: they get superintelligence 12 months later.)
+>
+> AI progress comes from more compute and better algorithms. Let's say that recently Anthropic increased training compute 3x per year and alg efficiency 10x per year.&#32;
+>
+> That's a total of 30x more effective compute per year.&#32;
+>
+> Automating AI R&amp;D will increase Anthropic's alg progress, leaving its compute growth constant.&#32;
+>
+> To double the total pace of progress to 900x per year, alg efficiency must increase to 300x per year.&#32;
+>
+> That's an alg doubling every ~1.5 months!
+>
+> So, how long to superintelligence?
+>
+> That's depends on how quickly AI progress speeds up from this point.&#32;
+>
+> When you model intelligence explosion dynamics, you find that the *pace* of AI progress doubles after several doublings in alg efficiency. Let's call it 4 doublings.
+>
+> So after 4 doublings of alg efficiency, after 6 months, the *pace of AI progress doubles*. Now algorithmic efficiency doubles every ~0.75 months!
+>
+> Rinse and repeat. After 4 more doublings, after 3 more months, the pace of progress doubles again.&#32;
+>
+> Rinse and repeat: the pace of progress doubles again after 1.5 more months.&#32;
+>
+> Following the pattern to it's conclusion: you "go to infinity" 12 months after you first doubled the pace of progress.&#32;
+>
+> Of course, you don't actually go to infinity. The intelligence explosion eventually hits limits and, if it went far enough, you have God-like superintelligence.
+>
+> So if Anthropic hits their milestone in January, we'll have superintelligence in December.
+>
+> -------
+>
+> Caveats:
+> - This is obviously a toy model to estimate a rough order of magnitude.&#32;
+> - This calculation assumes that progress continually accelerates over time. But as I have discussed, it may instead fizzle out. Let's hope it does!
+> - I guessed several numbers in this estimate. I am uncertain about all of them. So the intelligence explosion could happen faster or slower. I was somewhat aggressive with the numbers, so I would be surprised if it happened in less than 6 months.
+
 ## [@MaskedTorah · 2026-11-05T05:57:55+00:00](<https://x.com/i/status/2118221249562443900>)
 
 <!-- radar-post {"author":{"handle":"MaskedTorah","id":"2439629299","name":"Drake Thomas"},"kind":"repost","post_id":"2118221249562443900","post_url":"https://x.com/i/status/2118221249562443900","posted_at":"2026-11-05T05:57:55+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2118171434862412102","repost_time":null,"reposted_by":[{"handle":"Kwathomas0","id":"1132100635","name":"Thomas Kwa"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -203326,6 +203416,24 @@
 **Quote** · <https://x.com/i/status/2118412183860351084> · archived separately
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@maksym_andr · 2026-11-05T21:59:56+00:00](<https://x.com/i/status/2118463351491875179>)
+
+<!-- radar-post {"author":{"handle":"maksym_andr","id":"987061319378587649","name":"Maksym Andriushchenko"},"kind":"repost","post_id":"2118463351491875179","post_url":"https://x.com/i/status/2118463351491875179","posted_at":"2026-11-05T21:59:56+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"reply","post_id":"2118288364491165717","post_url":"https://x.com/i/status/2118288364491165717","posted_at":"2026-11-05T10:24:36+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2118093146483810386"},"quotes":"https://x.com/i/status/2118288364491165717","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> seems like the most plausible reason for Astra's (non-strategic and unverbalized) sandbagging on safety tasks! i would imagine only a small fraction of RL tasks ask the agent to solve something safety-related (and most likely these are short-horizon tasks).
+
+**Quote** · <https://x.com/i/status/2118288364491165717>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@TomDavidsonX · 2026-11-05T10:24:36+00:00](<https://x.com/i/status/2118288364491165717>) · Quoted by [@maksym_andr](<https://x.com/i/status/2118463351491875179>)
+
+<!-- radar-text quote_post.text -->
+> @Marcus_J_W Maybe it's done lots of RL for capability tasks, so "high effort" is contextually activated when it thinks it's doing capabilities work?
+
+**Reply to** · <https://x.com/i/status/2118093146483810386> · archived separately
 
 ## [@DKokotajlo · 2026-11-05T22:14:05+00:00](<https://x.com/i/status/2118466909335322909>)
 
@@ -206832,7 +206940,7 @@
 
 ## [@ben_j_todd · 2026-11-07T13:46:04+00:00](<https://x.com/i/status/2119063839916626076>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/1WMqIYWo4x"],"media":[{"height":1440,"id":"2119061275271434240","type":"photo","url":"https://pbs.twimg.com/media/HWhrAKnXEAAUK6h.jpg","width":2160},{"height":574,"id":"2119061301364240384","type":"photo","url":"https://pbs.twimg.com/media/HWhrBr0XsAALn8Y.jpg","width":1338}],"post_id":"2119063839916626076","post_url":"https://x.com/i/status/2119063839916626076","posted_at":"2026-11-07T13:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/1WMqIYWo4x"],"media":[{"height":1440,"id":"2119061275271434240","type":"photo","url":"https://pbs.twimg.com/media/HWhrAKnXEAAUK6h.jpg","width":2160},{"height":574,"id":"2119061301364240384","type":"photo","url":"https://pbs.twimg.com/media/HWhrBr0XsAALn8Y.jpg","width":1338}],"post_id":"2119063839916626076","post_url":"https://x.com/i/status/2119063839916626076","posted_at":"2026-11-07T13:46:04+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > The five eras of AI:
@@ -206844,7 +206952,7 @@
 >
 > Each time capabilities have accelerated. https://t.co/1WMqIYWo4x
 
-**Reposted by** @robertwiblin · repost time unknown
+**Reposted by** @TomDavidsonX, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/1WMqIYWo4x>
 
@@ -210033,14 +210141,14 @@
 
 ## [@BasilHalperin · 2026-11-08T21:23:05+00:00](<https://x.com/i/status/2119541238856663473>)
 
-<!-- radar-post {"author":{"handle":"BasilHalperin","id":"464856087","name":"Basil Halperin"},"kind":"repost","post_id":"2119541238856663473","post_url":"https://x.com/i/status/2119541238856663473","posted_at":"2026-11-08T21:23:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"original","links":["https://t.co/zqx7wHhxcw"],"media":[{"height":904,"id":"2112938986620481537","type":"photo","url":"https://pbs.twimg.com/media/HVKq0EGWcAEZo_X.jpg","width":1230}],"post_id":"2112939795630747691","post_url":"https://x.com/i/status/2112939795630747691","posted_at":"2026-10-21T16:11:18+00:00"},"quotes":"https://x.com/i/status/2112939795630747691","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"}]} -->
+<!-- radar-post {"author":{"handle":"BasilHalperin","id":"464856087","name":"Basil Halperin"},"kind":"repost","post_id":"2119541238856663473","post_url":"https://x.com/i/status/2119541238856663473","posted_at":"2026-11-08T21:23:05+00:00","quote_context":"inline","quote_post":{"author":{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},"kind":"original","links":["https://t.co/zqx7wHhxcw"],"media":[{"height":904,"id":"2112938986620481537","type":"photo","url":"https://pbs.twimg.com/media/HVKq0EGWcAEZo_X.jpg","width":1230}],"post_id":"2112939795630747691","post_url":"https://x.com/i/status/2112939795630747691","posted_at":"2026-10-21T16:11:18+00:00"},"quotes":"https://x.com/i/status/2112939795630747691","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
 
 <!-- radar-text text -->
 > What the heck is going on with OpenAI internal AI R&amp;amp;D time horizons: a thread of musings
 
 **Quote** · <https://x.com/i/status/2112939795630747691>
 
-**Reposted by** @tobyordoxford · repost time unknown
+**Reposted by** @tobyordoxford, @TomDavidsonX · repost time unknown
 
 ### [@tobyordoxford · 2026-10-21T16:11:18+00:00](<https://x.com/i/status/2112939795630747691>) · Quoted by [@BasilHalperin](<https://x.com/i/status/2119541238856663473>)
 
@@ -210977,7 +211085,7 @@
 
 ## [@ben_j_todd · 2026-11-09T13:29:26+00:00](<https://x.com/i/status/2119784430348738647>)
 
-<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","post_id":"2119784430348738647","post_url":"https://x.com/i/status/2119784430348738647","posted_at":"2026-11-09T13:29:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2119568698524529098","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","post_id":"2119784430348738647","post_url":"https://x.com/i/status/2119784430348738647","posted_at":"2026-11-09T13:29:26+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2119568698524529098","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Several have sent me to this as evidence against explosive AI progress, but it's very misleading.
@@ -210994,7 +211102,22 @@
 
 **Quote** · <https://x.com/i/status/2119568698524529098> · shown elsewhere
 
-**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
+**Reposted by** @TomDavidsonX, @_NathanCalvin, @robertwiblin · repost time unknown
+
+## [@ben_j_todd · 2026-11-09T13:34:39+00:00](<https://x.com/i/status/2119785744361459843>)
+
+<!-- radar-post {"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"repost","links":["https://t.co/aX3AY7z7zl","https://x.com/TomDavidsonX/status/2119778310607577120"],"post_id":"2119785744361459843","post_url":"https://x.com/i/status/2119785744361459843","posted_at":"2026-11-09T13:34:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119778310607577120","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> And these diminishing returns are already in the major models of RSI. No update needed.
+>
+> https://t.co/aX3AY7z7zl
+
+**Quote** · <https://x.com/i/status/2119778310607577120> · archived separately
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Links** · <https://t.co/aX3AY7z7zl> · <https://x.com/TomDavidsonX/status/2119778310607577120>
 
 ## [@ShakeelHashim · 2026-11-09T13:53:30+00:00](<https://x.com/i/status/2119790488568176909>)
 
@@ -217435,6 +217558,23 @@
 
 **Reposted by** @danrobinson · repost time unknown
 
+## [@robinhanson · 2026-11-11T19:17:02+00:00](<https://x.com/i/status/2120596682090095005>)
+
+<!-- radar-post {"author":{"handle":"robinhanson","id":"7748752","name":"Robin Hanson"},"kind":"repost","link_card":{"title":"OK If Kids Grow Up Fast?","url":"https://www.overcomingbias.com/p/ok-if-kids-grow-up-fast"},"links":["https://t.co/cRsye0NQXg","https://www.overcomingbias.com/p/ok-if-kids-grow-up-fast"],"post_id":"2120596682090095005","post_url":"https://x.com/i/status/2120596682090095005","posted_at":"2026-11-11T19:17:02+00:00","repost_time":null,"reposted_by":[{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"}]} -->
+
+<!-- radar-text text -->
+> 3 args given to me re why treat AI descendants different: (a) they not conscious (b) human DNA holds special values (c) AIs make social change too fast. None of these work for me.
+> https://t.co/cRsye0NQXg
+
+**Reposted by** @EgeErdil2 · repost time unknown
+
+**OK If Kids Grow Up Fast?**
+
+<!-- radar-text link_card.description -->
+> A few years ago I recorded 13 convos w/ folks worried about AI risk, collected at YouTube. I usually asked people why they wanted to treat AI descendants differently from bio-squishy ones. Most...
+
+**Links** · <https://t.co/cRsye0NQXg> · <https://www.overcomingbias.com/p/ok-if-kids-grow-up-fast>
+
 ## [@adrianzenz · 2026-11-11T19:29:48+00:00](<https://x.com/i/status/2120599895417540681>)
 
 <!-- radar-post {"author":{"handle":"adrianzenz","id":"794888669140226048","name":"Adrian Zenz"},"kind":"repost","media":[{"height":1024,"id":"2120599457578229761","type":"photo","url":"https://pbs.twimg.com/media/HW3h-KPWIAE2ev-.jpg","width":1370}],"post_id":"2120599895417540681","post_url":"https://x.com/i/status/2120599895417540681","posted_at":"2026-11-11T19:29:48+00:00","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
@@ -218099,6 +218239,26 @@
 
 [Original image](<https://pbs.twimg.com/media/HW4W47YWIAAsg_6?format=jpg&amp;name=orig>)
 
+## [@TomDavidsonX · 2026-11-11T23:26:58+00:00](<https://x.com/i/status/2120659579834925186>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","link_card":{"title":"Data Bottlenecks Won't Stop an Intelligence Explosion","url":"https://t.co/5rnAttGHLP"},"links":["https://t.co/5rnAttGHLP","https://t.co/fvSQtrsfi3","https://www.forethought.org/research/data-bottlenecks"],"post_id":"2120659579834925186","post_url":"https://x.com/i/status/2120659579834925186","posted_at":"2026-11-11T23:26:58+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Disagree on data bottlenecks:&#32;
+>
+> https://t.co/fvSQtrsfi3
+>
+> On scale dependent algs:. Holding compute constant reduces but doesn't eliminate the pace of alg progress.  Labs have the data on the difference and don't think it changes the bottom line. Hopefully METR checked that. And training compute hasn't increased that much recently.
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Data Bottlenecks Won't Stop an Intelligence Explosion**
+
+<!-- radar-text link_card.description -->
+> Forethought argues that data bottlenecks are unlikely to prevent an intelligence explosion (though they might slow it down somewhat).
+
+**Links** · <https://t.co/5rnAttGHLP> · <https://t.co/fvSQtrsfi3> · <https://www.forethought.org/research/data-bottlenecks>
+
 ## [@TheMidasProj · 2026-11-11T23:30:00+00:00](<https://x.com/i/status/2120660344725200897>)
 
 <!-- radar-post {"author":{"handle":"TheMidasProj","id":"1716573538235412480","name":"The Midas Project"},"kind":"repost","links":["https://t.co/7wf0Ep0w6W"],"media":[{"duration":141.966,"format":"video/mp4","height":720,"id":"2120588797213614080","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120588797213614080/img/_wag-vo2bU9S-tjm.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120588797213614080/vid/avc1/1280x720/jpRecx2TOkJR_s3Q.mp4","width":1280}],"post_id":"2120660344725200897","post_url":"https://x.com/i/status/2120660344725200897","posted_at":"2026-11-11T23:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -218551,6 +218711,30 @@
 
 [Video](<https://video.twimg.com/amplify_video/2120689173103296512/vid/avc1/1280x720/lM5jX_MVqFyxtG98.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2120689173103296512/img/fStj-tR3eyjg4BAX.jpg>)
 
+## [@DKokotajlo · 2026-11-12T01:47:11+00:00](<https://x.com/i/status/2120694868016271839>)
+
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2120694868016271839","post_url":"https://x.com/i/status/2120694868016271839","posted_at":"2026-11-12T01:47:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"quote","post_id":"2120688580939161992","post_url":"https://x.com/i/status/2120688580939161992","posted_at":"2026-11-12T01:22:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120204075803500595"},"reply_to":"https://x.com/i/status/2120688580939161992","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Pretraining loss is an example of a checkable task that seems to be a pretty great proxy for all sorts of downstream skills -- if you make a model that gets lower pertaining loss, it'll probably also perform better across the board at all sorts of things. More generally, AIs have been improving at pretty much everything as far as I can tell over the last few years, including things that they weren't trained on. Remember Claude Plays Pokemon? Never trained on Pokemon. You mention noisy biased adversarial domains -- consider Blood on the Clocktower, a very adversarial and noisy domain. Presumably frontier AIs weren't specifically trained to play it, yet they have been getting rapidly better at it.&#32;
+>
+> Note also that "checkable tasks" isn't a binary. Nor are they a natural kind really. Basically there's this continuous variable of how expensive and time-consuming it is for an AI company to evaluate a model for a skill. The AI companies are continually improving their ability to evaluate AI skills, making more complicated, long-horizon benchmarks and RL environments that are also better at handling fuzzy subjective judgments etc. (e.g. less reward-hackable coding tasks). It all seems pretty continuous to me, and continuously improving. I think maybe it'll hit a wall or plateau, but at this point I think the burden of proof is on the wall/plateau hypothesis, and I'm interested to hear serious attempts to meet that burden -- got any candidate walls/plateaus to propose?
+
+**Reply to** · <https://x.com/i/status/2120688580939161992>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@kesvelt · 2026-11-12T01:22:12+00:00](<https://x.com/i/status/2120688580939161992>) · Reply context for [@DKokotajlo](<https://x.com/i/status/2120694868016271839>)
+
+<!-- radar-text reply_post.text -->
+> People I respect warn of automated AI research next year.&#32;
+>
+> Even if so, I doubt superhuman skill at checkable tasks generalizes to the noisy, biased, adversarial domains required for takeover: strategy, politics, complex systems.&#32;
+>
+> Any evidence it transfers? Without plateauing?
+
+**Quote** · <https://x.com/i/status/2120204075803500595> · archived separately
+
 ## [@MarkusEicher70 · 2026-11-12T01:48:31+00:00](<https://x.com/i/status/2120695204265259500>)
 
 <!-- radar-post {"author":{"handle":"MarkusEicher70","id":"1477289543510511620","name":"Markus Eicher"},"kind":"repost","media":[{"duration":61.25,"format":"video/mp4","height":720,"id":"2120694799212654592","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2120694799212654592/img/04ns0XWhXXPypTwL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2120694799212654592/vid/avc1/1280x720/Yo5dlGbNMKJz7z4E.mp4","width":1280}],"post_id":"2120695204265259500","post_url":"https://x.com/i/status/2120695204265259500","posted_at":"2026-11-12T01:48:31+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120405597325517117","repost_time":null,"reposted_by":[{"handle":"AgentSparko","id":"1618273434814881792","name":"AgentSparko 💥"}]} -->
@@ -218974,7 +219158,7 @@
 
 ## [@kesvelt · 2026-11-12T03:55:49+00:00](<https://x.com/i/status/2120727236680499614>)
 
-<!-- radar-post {"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"repost","post_id":"2120727236680499614","post_url":"https://x.com/i/status/2120727236680499614","posted_at":"2026-11-12T03:55:49+00:00","reply_context":"inline","reply_post":{"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"reply","post_id":"2120694868016271839","post_url":"https://x.com/i/status/2120694868016271839","posted_at":"2026-11-12T01:47:11+00:00","reply_context":"inline","reply_post":{"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"quote","post_id":"2120688580939161992","post_url":"https://x.com/i/status/2120688580939161992","posted_at":"2026-11-12T01:22:12+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120204075803500595"},"reply_to":"https://x.com/i/status/2120688580939161992"},"reply_to":"https://x.com/i/status/2120694868016271839","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
+<!-- radar-post {"author":{"handle":"kesvelt","id":"2350151028","name":"Kevin Esvelt"},"kind":"repost","post_id":"2120727236680499614","post_url":"https://x.com/i/status/2120727236680499614","posted_at":"2026-11-12T03:55:49+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2120694868016271839","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
 
 <!-- radar-text text -->
 > Interesting, because I primarily see walls.
@@ -218997,29 +219181,9 @@
 > I think the strongest update would come from the one I mentioned above: seeing AIs build working verifiers for fields that don't have one, especially complex fields with sparse, noisy, and systematically biased data.
 > @ramez, also curious to hear your take.
 
-**Reply to** · <https://x.com/i/status/2120694868016271839>
+**Reply to** · <https://x.com/i/status/2120694868016271839> · archived separately
 
 **Reposted by** @deanwball · repost time unknown
-
-### [@DKokotajlo · 2026-11-12T01:47:11+00:00](<https://x.com/i/status/2120694868016271839>) · Reply context for [@kesvelt](<https://x.com/i/status/2120727236680499614>)
-
-<!-- radar-text reply_post.text -->
-> Pretraining loss is an example of a checkable task that seems to be a pretty great proxy for all sorts of downstream skills -- if you make a model that gets lower pertaining loss, it'll probably also perform better across the board at all sorts of things. More generally, AIs have been improving at pretty much everything as far as I can tell over the last few years, including things that they weren't trained on. Remember Claude Plays Pokemon? Never trained on Pokemon. You mention noisy biased adversarial domains -- consider Blood on the Clocktower, a very adversarial and noisy domain. Presumably frontier AIs weren't specifically trained to play it, yet they have been getting rapidly better at it.&#32;
->
-> Note also that "checkable tasks" isn't a binary. Nor are they a natural kind really. Basically there's this continuous variable of how expensive and time-consuming it is for an AI company to evaluate a model for a skill. The AI companies are continually improving their ability to evaluate AI skills, making more complicated, long-horizon benchmarks and RL environments that are also better at handling fuzzy subjective judgments etc. (e.g. less reward-hackable coding tasks). It all seems pretty continuous to me, and continuously improving. I think maybe it'll hit a wall or plateau, but at this point I think the burden of proof is on the wall/plateau hypothesis, and I'm interested to hear serious attempts to meet that burden -- got any candidate walls/plateaus to propose?
-
-**Reply to** · <https://x.com/i/status/2120688580939161992>
-
-#### [@kesvelt · 2026-11-12T01:22:12+00:00](<https://x.com/i/status/2120688580939161992>) · Reply context for [@DKokotajlo](<https://x.com/i/status/2120694868016271839>)
-
-<!-- radar-text reply_post.reply_post.text -->
-> People I respect warn of automated AI research next year.&#32;
->
-> Even if so, I doubt superhuman skill at checkable tasks generalizes to the noisy, biased, adversarial domains required for takeover: strategy, politics, complex systems.&#32;
->
-> Any evidence it transfers? Without plateauing?
-
-**Quote** · <https://x.com/i/status/2120204075803500595> · archived separately
 
 ## [@thepirateface · 2026-11-12T04:10:11+00:00](<https://x.com/i/status/2120730854477770781>)
 
@@ -220372,6 +220536,37 @@
 
 **Reposted by** @RishiBommasani · repost time unknown
 
+## [@EgeErdil2 · 2026-11-12T20:00:30+00:00](<https://x.com/i/status/2120970007790403708>)
+
+<!-- radar-post {"author":{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"},"kind":"repost","post_id":"2120970007790403708","post_url":"https://x.com/i/status/2120970007790403708","posted_at":"2026-11-12T20:00:30+00:00","reply_context":"inline","reply_post":{"author":{"handle":"8teAPi","id":"1392773380449857537","name":"Prakash"},"kind":"reply","post_id":"2120968480656966071","post_url":"https://x.com/i/status/2120968480656966071","posted_at":"2026-11-12T19:54:26+00:00","reply_context":"inline","reply_post":{"author":{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"},"kind":"original","post_id":"2120967837120651712","post_url":"https://x.com/i/status/2120967837120651712","posted_at":"2026-11-12T19:51:52+00:00"},"reply_to":"https://x.com/i/status/2120967837120651712"},"reply_to":"https://x.com/i/status/2120968480656966071","repost_time":null,"reposted_by":[{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"}]} -->
+
+<!-- radar-text text -->
+> @8teAPi the US is still by some margin the freest country on the planet
+>
+> however, i think that margin used to be quite a bit wider,  and it's shrinking
+>
+> the natural course for all good things is to decay &amp;amp; regress to the mean. we have to fight if we want that to not happen here
+
+**Reply to** · <https://x.com/i/status/2120968480656966071>
+
+**Reposted by** @EgeErdil2 · repost time unknown
+
+### [@8teAPi · 2026-11-12T19:54:26+00:00](<https://x.com/i/status/2120968480656966071>) · Reply context for [@EgeErdil2](<https://x.com/i/status/2120970007790403708>)
+
+<!-- radar-text reply_post.text -->
+> @EgeErdil2 This is why I have eased a little on my US maximalism. It seems we have and use tools of control as powerful as theirs just that we are so inured to it, we don’t call it out anymore.
+
+**Reply to** · <https://x.com/i/status/2120967837120651712>
+
+#### [@EgeErdil2 · 2026-11-12T19:51:52+00:00](<https://x.com/i/status/2120967837120651712>) · Reply context for [@8teAPi](<https://x.com/i/status/2120968480656966071>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> the US took another step towards becoming a banana republic today
+>
+> utterly shameful
+>
+> what's even the point of trying to "win" against china if you adopt their authoritarian tactics and mindset? if you treat your best entrepreneurs the way china treats theirs?
+
 ## [@alek_westover · 2026-11-12T20:19:07+00:00](<https://x.com/i/status/2120974693306130717>)
 
 <!-- radar-post {"author":{"handle":"alek_westover","id":"2098095657311768576","name":"Alek Westover"},"kind":"repost","links":["https://t.co/SGRWmta1iR"],"media":[{"height":1290,"id":"2120974224101879808","type":"photo","url":"https://pbs.twimg.com/media/HW820cVaMAATmOB.png","width":1600}],"post_id":"2120974693306130717","post_url":"https://x.com/i/status/2120974693306130717","posted_at":"2026-11-12T20:19:07+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -221642,6 +221837,31 @@
 
 [Video](<https://video.twimg.com/amplify_video/2121061051164938240/vid/avc1/1920x1080/b5MwXmVLOtp0Ugo-.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121061051164938240/img/6g8BgiyWpJRFW_Ll.jpg>)
 
+## [@bradrcarson · 2026-11-13T02:09:46+00:00](<https://x.com/i/status/2121062936856952981>)
+
+<!-- radar-post {"author":{"handle":"bradrcarson","id":"32520805","name":"Brad Carson"},"kind":"repost","post_id":"2121062936856952981","post_url":"https://x.com/i/status/2121062936856952981","posted_at":"2026-11-13T02:09:46+00:00","quote_context":"inline","quote_post":{"author":{"handle":"forethought_org","id":"1898030792812441601","name":"Forethought"},"kind":"reply","link_card":{"title":"Space, AI, and US Launch Dominance — Avi Parrack & Tom Davidson | ForeCast","url":"https://youtu.be/JC8vPUv6wB0"},"links":["https://t.co/PdcPWwZ9ke","https://youtu.be/JC8vPUv6wB0"],"post_id":"2120251410151612847","post_url":"https://x.com/i/status/2120251410151612847","posted_at":"2026-11-10T20:25:03+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2120251398302650843"},"quotes":"https://x.com/i/status/2120251410151612847","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> This is one of the most riveting podcasts I've heard. Part of it, as @HaydnBelfield noted, the bin Laden compound vibe. Part is a guest looking like he's promoting his rap album, seemingly rather disinterested, and then speaking with encyclopedic authority for 2 hours on space.
+
+**Quote** · <https://x.com/i/status/2120251410151612847>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@forethought_org · 2026-11-10T20:25:03+00:00](<https://x.com/i/status/2120251410151612847>) · Quoted by [@bradrcarson](<https://x.com/i/status/2121062936856952981>)
+
+<!-- radar-text quote_post.text -->
+> https://t.co/PdcPWwZ9ke
+
+**Reply to** · <https://x.com/i/status/2120251398302650843> · link only
+
+**Space, AI, and US Launch Dominance — Avi Parrack &amp; Tom Davidson | ForeCast**
+
+<!-- radar-text quote_post.link_card.description -->
+> Avi Parrack was a research fellow at Forethought, where he worked o...
+
+**Links** · <https://t.co/PdcPWwZ9ke> · <https://youtu.be/JC8vPUv6wB0>
+
 ## [@holdonyourrope · 2026-11-13T02:27:07+00:00](<https://x.com/i/status/2121067304876490914>)
 
 <!-- radar-post {"author":{"handle":"holdonyourrope","id":"700967888719626241","name":"大表哥"},"kind":"repost","links":["https://t.co/R1P5m6vhyN"],"media":[{"duration":87.423,"format":"video/mp4","height":720,"id":"2121067222982660096","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2121067222982660096/img/DuQ-h-1Ew-ZhO9Co.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2121067222982660096/vid/avc1/1280x720/qrGQLu4NJQ87o8gK.mp4","width":1280}],"post_id":"2121067304876490914","post_url":"https://x.com/i/status/2121067304876490914","posted_at":"2026-11-13T02:27:07+00:00","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
@@ -222092,14 +222312,14 @@
 
 ## [@robertwiblin · 2026-11-13T09:27:43+00:00](<https://x.com/i/status/2121173153355280579>)
 
-<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://t.co/WCCSrNpzkT"],"media":[{"height":775,"id":"2121172856910315520","type":"photo","url":"https://pbs.twimg.com/media/HW_reZNXAAAuvzq.jpg","width":962}],"post_id":"2121173153355280579","post_url":"https://x.com/i/status/2121173153355280579","posted_at":"2026-11-13T09:27:43+00:00","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","links":["https://t.co/WCCSrNpzkT"],"media":[{"height":775,"id":"2121172856910315520","type":"photo","url":"https://pbs.twimg.com/media/HW_reZNXAAAuvzq.jpg","width":962}],"post_id":"2121173153355280579","post_url":"https://x.com/i/status/2121173153355280579","posted_at":"2026-11-13T09:27:43+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
 
 <!-- radar-text text -->
 > What can all the middle powers do about AI right now?
 >
 > Kokotajlo has a good idea: https://t.co/WCCSrNpzkT
 
-**Reposted by** @_NathanCalvin, @GarrisonLovely · repost time unknown
+**Reposted by** @TomDavidsonX, @_NathanCalvin, @GarrisonLovely · repost time unknown
 
 **Links** · <https://t.co/WCCSrNpzkT>
 
@@ -226099,6 +226319,31 @@
 
 [Video](<https://video.twimg.com/amplify_video/2121244836757970944/vid/avc1/1080x1080/osysuHdbpfvmuAO6.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2121244836757970944/img/7-VL80HG3chaQtAT.jpg>)
 
+## [@TaylorLorenz · 2026-11-14T17:14:21+00:00](<https://x.com/i/status/2121652970303685094>)
+
+<!-- radar-post {"author":{"handle":"TaylorLorenz","id":"208725869","name":"Taylor Lorenz"},"kind":"repost","links":["https://t.co/j9jQjmmkj6"],"media":[{"height":628,"id":"2121652967422164992","type":"photo","url":"https://pbs.twimg.com/media/HXGgIgPaAAAV61C.jpg","width":1155},{"height":1451,"id":"2121652967418011648","type":"photo","url":"https://pbs.twimg.com/media/HXGgIgOaoAAEx4m.jpg","width":1179},{"height":1598,"id":"2121652967468371969","type":"photo","url":"https://pbs.twimg.com/media/HXGgIgabEAE5GUo.jpg","width":1179}],"post_id":"2121652970303685094","post_url":"https://x.com/i/status/2121652970303685094","posted_at":"2026-11-14T17:14:21+00:00","repost_time":null,"reposted_by":[{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"}]} -->
+
+<!-- radar-text text -->
+> This is very irresponsible of the NYT. They claim that @DavidSacks is “spreading conspiracy theories,” but when u click through and see what this alleged conspiracy theory is it’s literally just him accurately citing CNN’s reporting. https://t.co/j9jQjmmkj6
+
+**Reposted by** @EgeErdil2 · repost time unknown
+
+**Links** · <https://t.co/j9jQjmmkj6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXGgIgPaAAAV61C?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXGgIgPaAAAV61C.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXGgIgPaAAAV61C?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HXGgIgOaoAAEx4m?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXGgIgOaoAAEx4m.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXGgIgOaoAAEx4m?format=jpg&amp;name=orig>)
+
+[![Photo 3](<https://pbs.twimg.com/media/HXGgIgabEAE5GUo?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXGgIgabEAE5GUo.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXGgIgabEAE5GUo?format=jpg&amp;name=orig>)
+
 ## [@herbiebradley · 2026-11-14T17:28:18+00:00](<https://x.com/i/status/2121656480768106687>)
 
 <!-- radar-post {"author":{"handle":"herbiebradley","id":"961705824296034304","name":"Herbie Bradley"},"kind":"repost","post_id":"2121656480768106687","post_url":"https://x.com/i/status/2121656480768106687","posted_at":"2026-11-14T17:28:18+00:00","repost_time":null,"reposted_by":[{"handle":"deanwball","id":"30557408","name":"Dean W. Ball"}]} -->
@@ -226237,6 +226482,29 @@
 > Your POV is disqualified if you call it Nuh-vidia
 
 **Reposted by** @deanwball · repost time unknown
+
+## [@ramez · 2026-11-14T18:26:42+00:00](<https://x.com/i/status/2121671179002052696>)
+
+<!-- radar-post {"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"repost","post_id":"2121671179002052696","post_url":"https://x.com/i/status/2121671179002052696","posted_at":"2026-11-14T18:26:42+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2121664725020983500","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> I've been thinking about my role in this, and I'd like to play a more constructive one. To the best of my abilities, my goal is not to dunk or score points, but to empirically test parts of the models in the real world to help calibrate or redesign those models. And to raise awareness if I think important decisions are on the line using models or forecasts which I think are flawed.&#32;
+>
+> If I want to do that, i also have an ethical obligation to:
+>
+> 1. Update my own models and expectations based on new data. And there has been some.&#32;
+>
+> 2. Say publicly when I've done so and why.&#32;
+>
+> 3. Also clearly speak up on issues where empirical evidence has produced support for parts of the theoretical models.&#32;
+>
+> Thank you for pushing me on these. I'm drafting a post specifically about what I've updated on recently, what evidence most impresses me as pointing to rapid RSI, and what am I not convinced of, why, and what evidence could shift be on those points.&#32;
+>
+> I appreciate you pushing back on me.
+
+**Reply to** · <https://x.com/i/status/2121664725020983500> · archived separately
+
+**Reposted by** @TomDavidsonX · repost time unknown
 
 ## [@leothecurious · 2026-11-14T19:03:09+00:00](<https://x.com/i/status/2121680353223979150>)
 
@@ -228759,6 +229027,44 @@
 
 [Original image](<https://pbs.twimg.com/media/HXL3aHXasAAe4_Q?format=jpg&amp;name=orig>)
 
+## [@TomDavidsonX · 2026-11-15T19:00:55+00:00](<https://x.com/i/status/2122042178159469032>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2122042178159469032","post_url":"https://x.com/i/status/2122042178159469032","posted_at":"2026-11-15T19:00:55+00:00","reply_context":"inline","reply_post":{"author":{"handle":"alexolegimas","id":"1761533439566639105","name":"Alex Imas"},"kind":"reply","post_id":"2121699712558338349","post_url":"https://x.com/i/status/2121699712558338349","posted_at":"2026-11-14T20:20:05+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2121674261924323772"},"reply_to":"https://x.com/i/status/2121699712558338349","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Hey Alex, thanks so much for the reply!
+>
+> Agree we would ideally account for broader R&amp;D somehow.
+>
+> But i'm not sure I buy your argument for $1-2b.
+>
+> First, isn't it inconsistent to include non-Anthropic R&amp;D in the historical numbers but not in the numbers for 2024-6?&#32;
+>
+> Second, R&amp;D costs have been growing at fast exponential rates. So R&amp;D spending since Anthropic's conception very plausibly dwarfs all earlier R&amp;D.&#32;
+>
+> And Anthropic's own spending during this time plausible dwarfs other spending during this time bc 1) spending elsewhere should be heavily downweighted for its relevance to what Anthropic in particular is building, 2) Anthropic often won't have full access to the results of other R&amp;D spending  (eg that by OAI).
+>
+> Even if you disagree with both these two arguments to some extent, the plain-and-simple "just use the actual Anthropic R&amp;D spend numbers every time" seems like a test that's at least worth running and reporting, no?&#32;
+> ----
+>
+> Also, where is your argument for $1-2b? I couldn't find it anywhere. And the appendix suggests that the params are estimated to minimize the sum of squared differences between predicted and observed scores. Which, IIUC, means that you didn't make an explicit assumption about historical cumulative spending at all, but instead that falls out implicitly of minimising the sum of squares.
+>
+> V sorry if i've misunderstood!
+
+**Reply to** · <https://x.com/i/status/2121699712558338349>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@alexolegimas · 2026-11-14T20:20:05+00:00](<https://x.com/i/status/2121699712558338349>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2122042178159469032>)
+
+<!-- radar-text reply_post.text -->
+> Hey Tom, thanks for the engagement. Yes, the starting stock does matter, but $0.6B is not the right benchmark.&#32;&#32;&#32;
+> In the model, the stock is the cumulative R&amp;D behind all the knowledge the company began with in early 2024, including everything it inherited from the field. $0.6B would only be right if Anthropic had started from scratch, building on nothing that cost R&amp;D (e.g., if the transformer paper cost nothing to develop). This starting stock can't be read off the S-1, so we estimate it, landing on $1.0B to $2.1B across our fits.&#32;&#32;
+>
+> The results do move within that range: near $2B returns look the same before and after October 2025; closer to $1B, either returns rose or productivity jumped once. Our specifications land at different points in that range: about $2B with no break, and $1.0B to $1.4B when we allow one.  Agree this should have been clearer in the text.
+
+**Reply to** · <https://x.com/i/status/2121674261924323772> · shown elsewhere
+
 ## [@JimDMiller · 2026-11-15T19:04:52+00:00](<https://x.com/i/status/2122043172750516488>)
 
 <!-- radar-post {"author":{"handle":"JimDMiller","id":"72998182","name":"James Miller"},"kind":"repost","post_id":"2122043172750516488","post_url":"https://x.com/i/status/2122043172750516488","posted_at":"2026-11-15T19:04:52+00:00","quote_context":"inline","quote_post":{"author":{"handle":"So8res","id":"245375936","name":"Nate Soares ⏹️"},"kind":"original","post_id":"2122035478476276033","post_url":"https://x.com/i/status/2122035478476276033","posted_at":"2026-11-15T18:34:18+00:00"},"quotes":"https://x.com/i/status/2122035478476276033","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
@@ -228814,7 +229120,7 @@
 
 ## [@dwarkesh_sp · 2026-11-15T20:31:26+00:00](<https://x.com/i/status/2122064955545686119>)
 
-<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://t.co/iRQVrhWfMs"],"media":[{"duration":98.324,"format":"video/mp4","height":1080,"id":"2122061424088510464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122061424088510464/img/ri6-GbAkhM9IpUgP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122061424088510464/vid/avc1/1080x1080/cNfHMu47gnkJNZHE.mp4","width":1080}],"post_id":"2122064955545686119","post_url":"https://x.com/i/status/2122064955545686119","posted_at":"2026-11-15T20:31:26+00:00","repost_time":null,"reposted_by":[{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"repost","links":["https://t.co/iRQVrhWfMs"],"media":[{"duration":98.324,"format":"video/mp4","height":1080,"id":"2122061424088510464","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122061424088510464/img/ri6-GbAkhM9IpUgP.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122061424088510464/vid/avc1/1080x1080/cNfHMu47gnkJNZHE.mp4","width":1080}],"post_id":"2122064955545686119","post_url":"https://x.com/i/status/2122064955545686119","posted_at":"2026-11-15T20:31:26+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > Episode dropping tomorrow with @paulfchristiano.
@@ -228823,7 +229129,7 @@
 >
 > And he'll explain what labs and governments should do right now given that possibility. https://t.co/iRQVrhWfMs
 
-**Reposted by** @EthanJPerez · repost time unknown
+**Reposted by** @TomDavidsonX, @EthanJPerez · repost time unknown
 
 **Links** · <https://t.co/iRQVrhWfMs>
 
@@ -229003,6 +229309,59 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2122076332477542400/img/d79D9dEY-RpXitC9.jpg>)](<https://video.twimg.com/amplify_video/2122076332477542400/vid/avc1/1024x1280/YdfIgHCFOj8VNoPE.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2122076332477542400/vid/avc1/1024x1280/YdfIgHCFOj8VNoPE.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122076332477542400/img/d79D9dEY-RpXitC9.jpg>)
+
+## [@TomDavidsonX · 2026-11-15T21:34:05+00:00](<https://x.com/i/status/2122080722328715720>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2122080722328715720","post_url":"https://x.com/i/status/2122080722328715720","posted_at":"2026-11-15T21:34:05+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ben_j_todd","id":"1364187449526808583","name":"Benjamin Todd"},"kind":"original","links":["https://t.co/TKQLClFSaF"],"media":[{"height":1176,"id":"2120508970582388737","type":"photo","url":"https://pbs.twimg.com/media/HW2PrH6XsAEolBw.jpg","width":1596}],"post_id":"2120509493767258254","post_url":"https://x.com/i/status/2120509493767258254","posted_at":"2026-11-11T13:30:35+00:00"},"reply_to":"https://x.com/i/status/2120509493767258254","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> @ben_j_todd fwiw if r&amp;lt;1, i don't think we ever get 4 years in 6 months, contra Dwarkesh
+>
+> i think we just tend upwards towards the new 3x higher rate&#32;
+>
+> (What the new rate is depends sensitively on r! If r is close to 1, eg r = 0.8, then the new rate could be 5x faster
+
+**Reply to** · <https://x.com/i/status/2120509493767258254>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@ben_j_todd · 2026-11-11T13:30:35+00:00](<https://x.com/i/status/2120509493767258254>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2122080722328715720>)
+
+<!-- radar-text reply_post.text -->
+> Fun finding: even after recursive self-improvement causing ~4 years of AI progress in 6 months, after that AI progress would probably still go at 3x the 2024 rate
+>
+> ...enough for 1-2 GPT generations every year, or a 10x in AI population. https://t.co/TKQLClFSaF
+
+**Links** · <https://t.co/TKQLClFSaF>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HW2PrH6XsAEolBw?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HW2PrH6XsAEolBw.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HW2PrH6XsAEolBw?format=jpg&amp;name=orig>)
+
+## [@jessi_cata · 2026-11-15T22:09:06+00:00](<https://x.com/i/status/2122089535706411354>)
+
+<!-- radar-post {"author":{"handle":"jessi_cata","id":"361354984","name":"jessicat"},"kind":"repost","post_id":"2122089535706411354","post_url":"https://x.com/i/status/2122089535706411354","posted_at":"2026-11-15T22:09:06+00:00","quote_context":"inline","quote_post":{"author":{"handle":"business","id":"34713362","name":"Bloomberg"},"kind":"original","link_card":{"title":"Nvidia Feels the Heat on CEO Search as Bessent Calls for Shakeup","url":"https://www.bloomberg.com/news/articles/2026-11-15/bessent-says-nvidia-needs-dramatic-shakeup-after-huang-ouster?taid=6af9cecdd0eea100019af9f1&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter"},"links":["https://t.co/intl6Q9xBl","https://www.bloomberg.com/news/articles/2026-11-15/bessent-says-nvidia-needs-dramatic-shakeup-after-huang-ouster?taid=6af9cecdd0eea100019af9f1&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter"],"post_id":"2121987847229989279","post_url":"https://x.com/i/status/2121987847229989279","posted_at":"2026-11-15T15:25:02+00:00"},"quotes":"https://x.com/i/status/2121987847229989279","repost_time":null,"reposted_by":[{"handle":"EgeErdil2","id":"1430484500837015552","name":"Ege Erdil"}]} -->
+
+<!-- radar-text text -->
+> Bad sign for freedom of enterprise in the US. NVIDIA's leadership should be up to shareholders and the board, not admin officials.
+
+**Quote** · <https://x.com/i/status/2121987847229989279>
+
+**Reposted by** @EgeErdil2 · repost time unknown
+
+### [@business · 2026-11-15T15:25:02+00:00](<https://x.com/i/status/2121987847229989279>) · Quoted by [@jessi_cata](<https://x.com/i/status/2122089535706411354>)
+
+<!-- radar-text quote_post.text -->
+> Treasury Secretary Scott Bessent said that Nvidia needs a “dramatic shakeup” in leadership after the ouster of chief executive Jensen Huang https://t.co/intl6Q9xBl
+
+**Nvidia Feels the Heat on CEO Search as Bessent Calls for Shakeup**
+
+<!-- radar-text quote_post.link_card.description -->
+> Nvidia Corp. is facing intense pressure as it embarks on a search for a new chief executive after ousting Jensen Huang, with Treasury Secretary Scott Bessent saying the chipmaker needs a “dramatic...
+
+**Links** · <https://t.co/intl6Q9xBl> · [https://www.bloomberg.com/news/articles/2026-11-15/bessent-says-nvidia-needs-dramatic-shakeup-after-huang-ouster?taid=6af9cecdd0eea100019af9f1&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter](<https://www.bloomberg.com/news/articles/2026-11-15/bessent-says-nvidia-needs-dramatic-shakeup-after-huang-ouster?taid=6af9cecdd0eea100019af9f1&amp;utm_campaign=trueanthem&amp;utm_content=business&amp;utm_medium=social&amp;utm_source=twitter>)
 
 ## [@code_star · 2026-11-15T22:45:42+00:00](<https://x.com/i/status/2122098747450819009>)
 
@@ -230907,6 +231266,25 @@
 
 [Video](<https://video.twimg.com/amplify_video/2122369633831559171/vid/avc1/1920x1080/ucg3b0HJ8mJWZSrw.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122369633831559171/img/Ayxs8BL1FSAsVEDn.jpg>)
 
+## [@robertwiblin · 2026-11-16T17:37:18+00:00](<https://x.com/i/status/2122383523776712802>)
+
+<!-- radar-post {"author":{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"},"kind":"repost","post_id":"2122383523776712802","post_url":"https://x.com/i/status/2122383523776712802","posted_at":"2026-11-16T17:37:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2120932134902694032","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> I'll be at this Pause AI rally this Saturday in London.
+>
+> Most good futures now run through pacing the frontier and throttling RSI.
+>
+> If we don't, the labs will be so rushed they'll likely screw things up catastrophically.
+>
+> We need a full court press on this message.
+>
+> Carthage delenda est – and also, we must pace the frontier of AI progress.
+
+**Quote** · <https://x.com/i/status/2120932134902694032> · archived separately
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
 ## [@w01fe · 2026-11-16T17:39:57+00:00](<https://x.com/i/status/2122384188624261588>)
 
 <!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2122384188624261588","post_url":"https://x.com/i/status/2122384188624261588","posted_at":"2026-11-16T17:39:57+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"original","links":["https://t.co/kx04dmYjNf"],"media":[{"duration":0,"format":"video/mp4","height":540,"id":"2122355251118313473","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HXQe2y4XkAEqjGc.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HXQe2y4XkAEqjGc.mp4","width":960}],"post_id":"2122359108066304415","post_url":"https://x.com/i/status/2122359108066304415","posted_at":"2026-11-16T16:00:17+00:00"},"quotes":"https://x.com/i/status/2122359108066304415","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -231668,6 +232046,103 @@
 
 [Original image](<https://pbs.twimg.com/media/HXRMN4raMAA28ia?format=jpg&amp;name=orig>)
 
+## [@TomDavidsonX · 2026-11-16T19:16:12+00:00](<https://x.com/i/status/2122408410641580273>)
+
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","post_id":"2122408410641580273","post_url":"https://x.com/i/status/2122408410641580273","posted_at":"2026-11-16T19:16:12+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"reply","post_id":"2122209951292797216","post_url":"https://x.com/i/status/2122209951292797216","posted_at":"2026-11-16T06:07:35+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"reply","post_id":"2122080160669421587","post_url":"https://x.com/i/status/2122080160669421587","posted_at":"2026-11-15T21:31:51+00:00","reply_context":"inline","reply_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"reply","post_id":"2121630804736368863","post_url":"https://x.com/i/status/2121630804736368863","posted_at":"2026-11-14T15:46:16+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"reply","post_id":"2119472384629469311","post_url":"https://x.com/i/status/2119472384629469311","posted_at":"2026-11-08T16:49:29+00:00","reply_context":"inline","reply_post":{"author":{"handle":"natolambert","id":"2939913921","name":"Nathan Lambert"},"kind":"reply","post_id":"2119431242214969674","post_url":"https://x.com/i/status/2119431242214969674","posted_at":"2026-11-08T14:05:59+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2119430851129712745"},"reply_to":"https://x.com/i/status/2119431242214969674"},"quotes":"https://x.com/i/status/2119472384629469311","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"reply","links":["https://t.co/oDqnI75yhU","https://x.com/TomDavidsonX/status/2119415344745893963?a=OtMyqyWMHetSCfttrdo&s=19"],"post_id":"2121630080011006237","post_url":"https://x.com/i/status/2121630080011006237","posted_at":"2026-11-14T15:43:23+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119415344745893963","reply_context":"inline","reply_post":{"author":{"handle":"sebkrier","id":"2228640597","name":"Séb Krier"},"kind":"quote","links":["https://t.co/K82vfrLD14","https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"],"media":[{"height":1272,"id":"2121289485480775680","type":"photo","url":"https://pbs.twimg.com/media/HXBVjEfaUAAADz-.jpg","width":1342},{"height":1479,"id":"2121289529202245632","type":"photo","url":"https://pbs.twimg.com/media/HXBVlnXbAAAT82V.jpg","width":1344}],"post_id":"2121289563025129506","post_url":"https://x.com/i/status/2121289563025129506","posted_at":"2026-11-13T17:10:18+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2119213426589278648"},"reply_to":"https://x.com/i/status/2121289563025129506"},"reply_to":"https://x.com/i/status/2121630080011006237"},"reply_to":"https://x.com/i/status/2121630804736368863"},"reply_to":"https://x.com/i/status/2122080160669421587"},"reply_to":"https://x.com/i/status/2122209951292797216","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Thanks, that's interesting
+>
+> I want to think about it more&#32;
+>
+> But my immediate reaction is that the effects you describe would have effects like "ai value add = revenues * 0.7", and so not effect my claim about both growing exponentially.&#32;
+>
+> To block the exponential conclusion you'd need to the "when ai revenues are low, value add = 0.7 * revenue. When revenues are high, value add = 0.3 * revenue.&#32;
+>
+> That just seems kinda random
+
+**Reply to** · <https://x.com/i/status/2122209951292797216>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@sebkrier · 2026-11-16T06:07:35+00:00](<https://x.com/i/status/2122209951292797216>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2122408410641580273>)
+
+<!-- radar-text reply_post.text -->
+> Mainly because I'm not sure exploding lab gross revenue actually implies exponential net value add (either to the economy or R&amp;D). A lot of existing spend can shift to labs once models get slightly better than legacy workflows (plus normal diffusion), which boosts lab revenue even if buyers only get a marginal productivity improvement over what they were already doing before.
+>
+> Also a mix of: slightly skeptical of eval ecological validity; so far every new model feels more like incremental relative upgrades; not clear to me that the financing is sustainable in light of the commoditisation I expect to see too. But I'm uncertain and should also spend some more time unpacking all of this properly.
+
+**Reply to** · <https://x.com/i/status/2122080160669421587>
+
+#### [@TomDavidsonX · 2026-11-15T21:31:51+00:00](<https://x.com/i/status/2122080160669421587>) · Reply context for [@sebkrier](<https://x.com/i/status/2122209951292797216>)
+
+<!-- radar-text reply_post.reply_post.text -->
+> @sebkrier @lugaricano @alexolegimas Why do you disagree?
+
+**Reply to** · <https://x.com/i/status/2121630804736368863>
+
+##### [@sebkrier · 2026-11-14T15:46:16+00:00](<https://x.com/i/status/2121630804736368863>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2122080160669421587>)
+
+<!-- radar-text reply_post.reply_post.reply_post.text -->
+> @TomDavidsonX @lugaricano @alexolegimas That's one part I don't necessarily agree with:
+
+**Reply to** · <https://x.com/i/status/2121630080011006237>
+
+**Quote** · <https://x.com/i/status/2119472384629469311>
+
+###### [@TomDavidsonX · 2026-11-14T15:43:23+00:00](<https://x.com/i/status/2121630080011006237>) · Reply context for [@sebkrier](<https://x.com/i/status/2121630804736368863>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.text -->
+> @sebkrier @lugaricano @alexolegimas https://t.co/oDqnI75yhU
+
+**Reply to** · <https://x.com/i/status/2121289563025129506>
+
+**Quote** · <https://x.com/i/status/2119415344745893963> · archived separately
+
+**Links** · <https://t.co/oDqnI75yhU> · [https://x.com/TomDavidsonX/status/2119415344745893963?a=OtMyqyWMHetSCfttrdo&amp;s=19](<https://x.com/TomDavidsonX/status/2119415344745893963?a=OtMyqyWMHetSCfttrdo&amp;s=19>)
+
+###### [@sebkrier · 2026-11-13T17:10:18+00:00](<https://x.com/i/status/2121289563025129506>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2121630080011006237>)
+
+<!-- radar-text reply_post.reply_post.reply_post.reply_post.reply_post.text -->
+> Very good post from @lugaricano and @alexolegimas!
+>
+> "Exponential increases in capabilities requiring exponential increases in resources is at the heart of the original conceptualization of scaling laws. But the scaling laws are distinct from an intelligence explosion, which requires increasing returns to resources, i.e., fewer inputs to generate the same level of output."
+>  https://t.co/K82vfrLD14
+
+**Quote** · <https://x.com/i/status/2119213426589278648> · archived separately
+
+**Links** · <https://t.co/K82vfrLD14> · <https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXBVjEfaUAAADz-?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXBVjEfaUAAADz-.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXBVjEfaUAAADz-?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HXBVlnXbAAAT82V?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXBVlnXbAAAT82V.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXBVlnXbAAAT82V?format=jpg&amp;name=orig>)
+
+###### [@TomDavidsonX · 2026-11-08T16:49:29+00:00](<https://x.com/i/status/2119472384629469311>) · Quoted by [@sebkrier](<https://x.com/i/status/2121630804736368863>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.text -->
+> Yes we don't have good public data. But some thoughts:
+>
+> Library ECI -&gt; exponential growth  in company revenues, which relates to value-add to the overall economy. I think the increase in value-add to ai RnD has grown more quickly. That anchors me to fast exponential&#32;
+>
+> It can't be linear, bc recent increases are so big that would imply ai used to be negative.&#32;
+>
+> It could be super exponential
+
+**Reply to** · <https://x.com/i/status/2119431242214969674>
+
+###### [@natolambert · 2026-11-08T14:05:59+00:00](<https://x.com/i/status/2119431242214969674>) · Reply context for [@TomDavidsonX](<https://x.com/i/status/2119472384629469311>)
+
+<!-- radar-text reply_post.reply_post.reply_post.quote_post.reply_post.text -->
+> @reconfigurthing @TomDavidsonX +1, that was a leap
+
+**Reply to** · <https://x.com/i/status/2119430851129712745> · link only
+
 ## [@DKokotajlo · 2026-11-16T19:24:38+00:00](<https://x.com/i/status/2122410534993826226>)
 
 <!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","post_id":"2122410534993826226","post_url":"https://x.com/i/status/2122410534993826226","posted_at":"2026-11-16T19:24:38+00:00","quote_context":"inline","quote_post":{"author":{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"},"kind":"quote","post_id":"2122387318149709898","post_url":"https://x.com/i/status/2122387318149709898","posted_at":"2026-11-16T17:52:23+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","post_id":"2122359123857830174","post_url":"https://x.com/i/status/2122359123857830174","posted_at":"2026-11-16T16:00:21+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","post_id":"2122359120951149023","post_url":"https://x.com/i/status/2122359120951149023","posted_at":"2026-11-16T16:00:20+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","links":["https://t.co/x2oqI7CITm"],"media":[{"duration":0,"format":"video/mp4","height":600,"id":"2122355736684441600","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HXQfTDwWsAAXaYB.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HXQfTDwWsAAXaYB.mp4","width":1200}],"post_id":"2122359116903731595","post_url":"https://x.com/i/status/2122359116903731595","posted_at":"2026-11-16T16:00:19+00:00","reply_context":"inline","reply_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","links":["https://t.co/fipXyDSiTH","https://t.co/iAalKkYiOa","https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations"],"media":[{"duration":0,"format":"video/mp4","height":600,"id":"2122355430101798912","thumbnail_url":"https://pbs.twimg.com/tweet_video_thumb/HXQfBNpW0AAoX6E.jpg","type":"gif","url":"https://video.twimg.com/tweet_video/HXQfBNpW0AAoX6E.mp4","width":1200}],"post_id":"2122359112600338659","post_url":"https://x.com/i/status/2122359112600338659","posted_at":"2026-11-16T16:00:18+00:00","reply_context":"inline_elsewhere","reply_to":"https://x.com/i/status/2122359108066304415"},"reply_to":"https://x.com/i/status/2122359112600338659"},"reply_to":"https://x.com/i/status/2122359116903731595"},"reply_to":"https://x.com/i/status/2122359120951149023"},"quotes":"https://x.com/i/status/2122359123857830174"},"quotes":"https://x.com/i/status/2122387318149709898","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -232358,7 +232833,7 @@
 
 ## [@balesni · 2026-11-16T23:59:13+00:00](<https://x.com/i/status/2122479636668101087>)
 
-<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","media":[{"height":494,"id":"2122474377669480448","type":"photo","url":"https://pbs.twimg.com/media/HXSLM33bkAArm5l.jpg","width":1302}],"post_id":"2122479636668101087","post_url":"https://x.com/i/status/2122479636668101087","posted_at":"2026-11-16T23:59:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2122359930628063248","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},"kind":"repost","media":[{"height":494,"id":"2122474377669480448","type":"photo","url":"https://pbs.twimg.com/media/HXSLM33bkAArm5l.jpg","width":1302}],"post_id":"2122479636668101087","post_url":"https://x.com/i/status/2122479636668101087","posted_at":"2026-11-16T23:59:13+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2122359930628063248","repost_time":null,"reposted_by":[{"handle":"tobyordoxford","id":"1062005076204642305","name":"Toby Ord"},{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > The week of my departure from OpenAI, I saw external auditors negotiating with OpenAI over small improvements to access and scope to the company's safety-relevant information, and asked my colleagues “Why are we having these conversations at all?” — @sama already publicly committed to continued, employee-like access for external assessors — and these negotiations sounded not even close. Nobody had a good answer.
@@ -232377,7 +232852,7 @@
 
 **Quote** · <https://x.com/i/status/2122359930628063248> · archived separately
 
-**Reposted by** @tobyordoxford, @matthewktromp, @EvanHub, @DKokotajlo, @allTheYud · repost time unknown
+**Reposted by** @tobyordoxford, @matthewktromp, @EvanHub, @TomDavidsonX, @DKokotajlo, @allTheYud · repost time unknown
 
 **Media**
 
@@ -233542,6 +234017,38 @@
 > We need actual independent embedded assessments, like we do in banking and finance.
 
 **Quote** · <https://x.com/i/status/2122359930628063248> · archived separately
+
+## [@HaydnBelfield · 2026-11-17T09:23:35+00:00](<https://x.com/i/status/2122621662235382240>)
+
+<!-- radar-post {"author":{"handle":"HaydnBelfield","id":"1444796238","name":"Haydn Belfield"},"kind":"repost","post_id":"2122621662235382240","post_url":"https://x.com/i/status/2122621662235382240","posted_at":"2026-11-17T09:23:35+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"original","media":[{"duration":168.233,"format":"video/mp4","height":1080,"id":"2122447995576967168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4","width":1080}],"post_id":"2122493169312915931","post_url":"https://x.com/i/status/2122493169312915931","posted_at":"2026-11-17T00:53:00+00:00"},"quotes":"https://x.com/i/status/2122493169312915931","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Paul has forgotten more about AI risk than I'll ever know, and this interview was fascinating.
+>
+> ​However, this clipped scenario - where a rogue AI becomes self-sustaining via cyber capabilities and persuasion and defeats govt/military attempts to shut it down - didn't feel compelling to me, for two reasons:
+>
+> ​1. The limits of cyber: There's been a 30 year debate between cyber revolutionaries and cyber skeptics about how much cyber alone can actually achieve in terms of espionage, sabotage, and destabilisation. The war in Ukraine has swung the empirical pendulum hard toward the skeptics: cyber has played a fairly minimal strategic role, struggling to translate digital disruption into durable physical or political control.
+>
+> ​2. A multipolar company landscape: A rogue model wouldn't be operating in a vacuum against unassisted humans. There are 3–4 companies at the frontier. Even if one cluster - or even company! - were compromised, govts would have peer or near-peer models to harden infrastructure, hunt for exfiltration, and defend against subversion.
+
+**Quote** · <https://x.com/i/status/2122493169312915931>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@dwarkesh_sp · 2026-11-17T00:53:00+00:00](<https://x.com/i/status/2122493169312915931>) · Quoted by [@HaydnBelfield](<https://x.com/i/status/2122621662235382240>)
+
+<!-- radar-text quote_post.text -->
+> .@paulfchristiano explains the basic AI takeover story:
+>
+> Step 1. A rogue internal agent swarm gains effective control over OpenAI or Anthropic during the intelligence explosion&#32;
+>
+> Step 2. By the point at which these AIs have exfiltrated themselves, and you've got billions of copies of super smart AIs that have compromised all web connected infrastructure globally, the government response (which these AIs are actively trying to undermine) becomes much harder to successfully carry out.
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg>)](<https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg>)
 
 ## [@shuidiyuAI · 2026-11-17T09:35:25+00:00](<https://x.com/i/status/2122624640992571447>)
 
@@ -238003,7 +238510,7 @@
 
 ## [@MichaelTontchev · 2026-11-18T15:41:54+00:00](<https://x.com/i/status/2123079257513508990>)
 
-<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2123079257513508990","post_url":"https://x.com/i/status/2123079257513508990","posted_at":"2026-11-18T15:41:54+00:00","quote_context":"inline","quote_post":{"author":{"handle":"dwarkesh_sp","id":"1209960539390201864","name":"Dwarkesh Patel"},"kind":"original","media":[{"duration":168.233,"format":"video/mp4","height":1080,"id":"2122447995576967168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4","width":1080}],"post_id":"2122493169312915931","post_url":"https://x.com/i/status/2122493169312915931","posted_at":"2026-11-17T00:53:00+00:00"},"quotes":"https://x.com/i/status/2122493169312915931","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
+<!-- radar-post {"author":{"handle":"MichaelTontchev","id":"1411875043","name":"Michael Tontchev"},"kind":"repost","post_id":"2123079257513508990","post_url":"https://x.com/i/status/2123079257513508990","posted_at":"2026-11-18T15:41:54+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2122493169312915931","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"}]} -->
 
 <!-- radar-text text -->
 > Historically, I've seen Christiano as a "moderating" voice to @allTheYud .
@@ -238014,24 +238521,9 @@
 >
 > This is less than 10 years out. It could be less than 3-5 years out.
 
-**Quote** · <https://x.com/i/status/2122493169312915931>
+**Quote** · <https://x.com/i/status/2122493169312915931> · shown elsewhere
 
 **Reposted by** @robbensinger · repost time unknown
-
-### [@dwarkesh_sp · 2026-11-17T00:53:00+00:00](<https://x.com/i/status/2122493169312915931>) · Quoted by [@MichaelTontchev](<https://x.com/i/status/2123079257513508990>)
-
-<!-- radar-text quote_post.text -->
-> .@paulfchristiano explains the basic AI takeover story:
->
-> Step 1. A rogue internal agent swarm gains effective control over OpenAI or Anthropic during the intelligence explosion&#32;
->
-> Step 2. By the point at which these AIs have exfiltrated themselves, and you've got billions of copies of super smart AIs that have compromised all web connected infrastructure globally, the government response (which these AIs are actively trying to undermine) becomes much harder to successfully carry out.
-
-**Media**
-
-[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg>)](<https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4>)
-
-[Video](<https://video.twimg.com/amplify_video/2122447995576967168/vid/avc1/1080x1080/GhqE-aHxyN9-XYVP.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2122447995576967168/img/sqZgTqxo9P_U6lF0.jpg>)
 
 ## [@tegmark · 2026-11-18T15:42:46+00:00](<https://x.com/i/status/2123079474639962552>)
 
@@ -238687,6 +239179,27 @@
 [![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2123123927111049216/img/5oYZWzuIuSXKK37b.jpg>)](<https://video.twimg.com/amplify_video/2123123927111049216/vid/avc1/1370x720/nAhOIU8ZdkGrvOgU.mp4>)
 
 [Video](<https://video.twimg.com/amplify_video/2123123927111049216/vid/avc1/1370x720/nAhOIU8ZdkGrvOgU.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2123123927111049216/img/5oYZWzuIuSXKK37b.jpg>)
+
+## [@willmacaskill · 2026-11-18T18:42:27+00:00](<https://x.com/i/status/2123124695121703413>)
+
+<!-- radar-post {"author":{"handle":"willmacaskill","id":"363005534","name":"William MacAskill"},"kind":"repost","post_id":"2123124695121703413","post_url":"https://x.com/i/status/2123124695121703413","posted_at":"2026-11-18T18:42:27+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2123082667457740990","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Now is the time for pacing the frontier in AI, and this is the best proposal I've seen for how to do it.&#32;
+>
+> On the default path, superintelligence by the end of 2027 or 2028 seems fairly likely (35%+): companies are on track for fully-automated AI R&amp;D soon, and my best guess is that that would drive ~6 years of AI progress in one.&#32;
+>
+> That’s like going from GPT-3 to AI that solves Navier-Stokes in &lt;1 year; surpassing the range of human abilities in most cognitive tasks. Even though it's not a leap to godlike superintelligence, it is enough to pose a serious risk of AI takeover, and probably to confer decisive power on whichever country gets there first.&#32;
+>
+> Yet the leading AI companies are lacking in basic infrastructure; they can get hacked with a couple of days of work. This needs time to solve.&#32;
+>
+> Verifiably reallocating compute from capability development to inference and safety gives that time, and means, in the near term, cheaper AI for users.&#32;
+>
+> AI progress can still continue. AI development can progress at a reasonable pace (maybe around the pace we have now, slowing through more dangerous periods, with a dial that can be turned up or down), while avoiding the huge societal disruption and risk of catastrophe from rapid recursive self-improvement. In the meantime, we can enjoy a golden age of human-AI collaboration as AI helps make meaningful breakthroughs in science and technology.
+
+**Quote** · <https://x.com/i/status/2123082667457740990> · archived separately
+
+**Reposted by** @TomDavidsonX · repost time unknown
 
 ## [@DKokotajlo · 2026-11-18T18:43:21+00:00](<https://x.com/i/status/2123124922180685830>)
 
@@ -241705,6 +242218,52 @@
 > | 有延迟约束的在线服务 | goodput | 没达到延迟目标的完成，不能算有效产出 |
 
 **Article links** · <https://www.chapterpal.com/book/3fef12a8-4dcd-412e-bd1f-5105591d515c/llm-inference-handbook>
+
+## [@JakeMendel99 · 2026-11-19T09:24:18+00:00](<https://x.com/i/status/2123346618393178185>)
+
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","media":[{"height":1140,"id":"2123346615117520896","type":"photo","url":"https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg","width":1188}],"post_id":"2123346618393178185","post_url":"https://x.com/i/status/2123346618393178185","posted_at":"2026-11-19T09:24:18+00:00","quote_context":"inline","quote_post":{"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"original","post_id":"2123326003816915253","post_url":"https://x.com/i/status/2123326003816915253","posted_at":"2026-11-19T08:02:23+00:00"},"quotes":"https://x.com/i/status/2123326003816915253","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Something that I feel like I've only internalised properly recently: absent a wildly successful enforced international agreement to ban further AI development, superintelligent AI really is actually going to be built quite soon, for realsies.
+>
+> There's a desire I've experienced to want to make the problems of AI 'just go away': Oh, AI has an insanely high chance of killing everyone? That's insane, let's just not build it obviously! And that feels kinda tractable
+>
+> But if the broad AI world is right about timelines and takeoff speeds, making the problem go away is extremely difficult. US companies are 0.5-2 years away from building superintelligence, and closing that distance down, and lots of companies around the world are at their heels. The cat is getting more out of the bag by the day — society basically knows a recipe for making superintelligence now, and if recent compute multiplier trends are accurate, that recipe won't require much compute before long.
+>
+> Even if we never take humans fully out the loop, AI progress can still speed up a lot from here, and there is no reason to think that human capabilities are the limit in other domains any more than they are in math. If all the ASI pilled people decide to stop, people who haven't thought hard about what ASI is can follow incentive gradients to make models more capable and take humans out of the loop, and unleash superintelligence on the world anyway a few years later.
+>
+> I think this is an important thing for people (including myself) to bear in mind when critiquing some plan that involves building powerful AI. The alternative to the plan you're critiquing is unfortunately mostly not that no powerful AI will be built — it's mostly that powerful AI is going to be built anyway, just in some other way. And that way could be better or worse.
+>
+> Most likely, nothing short of an international ban on further AI development at some point soon is sufficient to actually prevent the world building superintelligence over the next 10 years. And every day that we delay banning further AI progress, the breakout time for a rogue actor to build superintelligence decreases, and the strength of treaty enforcement required to prevent those breakouts goes up. The breakout time is probably not that short right now but it will be soon. The world is getting more vulnerable every day.
+>
+> That said, I'm excited about attempts to try to delay superintelligence for a long time until we're more ready for it, even if multiple decade delays will require a huge international effort and we will probably fail. If we do fail, then it's important we put a lot of effort into building superintelligence in the safest, most positive for humanity way possible (even if the risks are still unacceptably high in an absolute sense).
+
+**Quote** · <https://x.com/i/status/2123326003816915253>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXekfxkboAAw0gg?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXekfxkboAAw0gg.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXekfxkboAAw0gg?format=jpg&amp;name=orig>)
+
+### [@JakeMendel99 · 2026-11-19T08:02:23+00:00](<https://x.com/i/status/2123326003816915253>) · Quoted by [@JakeMendel99](<https://x.com/i/status/2123346618393178185>)
+
+<!-- radar-text quote_post.text -->
+> Is this just a vague preference, or do you think this future is actually achievable? Can you say more about how you imagine achieving this world?
+>
+> I am super against giving up human agency — I want a human led future. I would like to do science and be in charge of my own fate, and I want the same for my children. But it seems to me like people who say that we should be aiming for this future aren't being clear eyed about the situation we find ourselves in, unless they are also desperately hoping for an international treaty to indefinitely halt further AI development, and being prepared to swallow some bitter pills about enforcement of that treaty over the next 10-50 years and beyond.
+>
+> Unless the AI industry is very wrong about timelines and RSI dynamics, Anthropic and OpenAI are 0.5-3 years away from building superintelligence, and progressing towards it at full pace for now. Google, Meta and several Chinese labs are less than a year behind. Neolabs and AI companies outside the US and China are a year behind them. Building AI concentrates power in the actor building it (for now through the mechanism of making the company wealthy, and increasingly through the mechanism of making the country geopolitically stronger) which makes preventing further AI development a very tricky coordination problem. And every year the leading actors decide not to develop AI further, the number of actors they need to coordinate with grows unless all AI research is stopped.
+>
+> And there are no clear red lines. Even if the world somehow all decided never to take humans fully out of the loop of AI development (which would be very hard to resist incentives for in the medium term), AI progress can still speed up a lot from here, and there is no reason to think that human capabilities are the limit in other domains any more than they are in math. Even if everyone decides not to build systems that are any smarter than humans (in any domains where they aren't already smarter than humans), then merely human-level AIs that are cheaper to run, have encyclopedic knowledge, can merge and copy themselves, and are more numerous than humans, are sufficient to radically transform the world and humanity's place in it, and to destroy the vision you're advocating for.&#32;
+>
+> Sometimes people accuse Anthropic of being the only ones who want to bring about this inhuman future. I totally agree that they might be jumping down the slippery slope here, hastening this future by their focus on it, but it's not the case that this future wouldn't come about without them! It seems to me that insofar as Anthropic employees talk more about this future than other actors in the AI space, it is (mostly) not because they want it, but because they see more clearly where we are headed.&#32;
+>
+> Now, this future without humans at the helm is not inevitable. But we cannot avoid this future merely by not wanting it to come about. To have a future where there indefinitely remain questions left for humans to ask and ideas left for humans to build is a very tall order at this point, and nothing short of an international ban on AI systems much more capable than today's will suffice. Even then, a ban may break down, and enforcement may fail. The ban will have to be very successful to last long enough for Dean's son to grow up, and it's extremely hard for me to imagine it lasting long enough for Dean's great grandchildren to benefit.
+>
+> It's a sad situation, but understanding the situation is important. We really do have two options ahead of us: try to make an international treaty that lasts a long time, or accept that humans are not going to be at the frontier of science and innovation in the near future. I personally don't think an enforced international treaty is worth it merely for the sake of making sure humans continue to be on the frontier of science and innovation (although it may well be justified for the sake of avoiding misaligned AI takeover).
 
 ## [@TandemLLM · 2026-11-19T09:53:01+00:00](<https://x.com/i/status/2123353846512517132>)
 
@@ -254088,7 +254647,7 @@
 
 ## [@yonashav · 2026-11-22T19:39:39+00:00](<https://x.com/i/status/2124588639082393706>)
 
-<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2124588639082393706","post_url":"https://x.com/i/status/2124588639082393706","posted_at":"2026-11-22T19:39:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124549218995949967","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"yonashav","id":"155633978","name":"Yo Shavit"},"kind":"repost","post_id":"2124588639082393706","post_url":"https://x.com/i/status/2124588639082393706","posted_at":"2026-11-22T19:39:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124549218995949967","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > I think the contours of an operationalizable internationally verifiable pacing mechanism are now relatively clear. “No large-scale training or inference of any model with perplexity below X, until time T or some condition triggers.” It’s probably enforceable by using PoUW+ZKPs to prove that a large supermajority of labs’ compute is being done using weights that obey this condition; this should be a verifiable circuit. Assuming this can reach guarantees like @attestable claims, this should be doable with a low-overhead cryptographic scheme that won’t need to reveal architecture secrets or user data, and doesn’t require trusting physical hardware. It should be open-sourced so that all providers, including OS deployers, can easily port it.
@@ -254099,7 +254658,7 @@
 
 **Quote** · <https://x.com/i/status/2124549218995949967> · archived separately
 
-**Reposted by** @_NathanCalvin · repost time unknown
+**Reposted by** @TomDavidsonX, @_NathanCalvin · repost time unknown
 
 ## [@Mick_O_Keeffe · 2026-11-22T19:47:07+00:00](<https://x.com/i/status/2124590517958885498>)
 
@@ -254183,6 +254742,29 @@
 > Tentative proposals for domestic AI regulation
 
 **Links** · <https://blog.aifutures.org/p/how-to-pace-the-us-frontier> · <https://pacing-ai.com/> · <https://t.co/CvUpPpo8vG> · <https://t.co/s5ao53bjOL>
+
+## [@BasilHalperin · 2026-11-22T20:07:22+00:00](<https://x.com/i/status/2124595614713331742>)
+
+<!-- radar-post {"author":{"handle":"BasilHalperin","id":"464856087","name":"Basil Halperin"},"kind":"repost","links":["https://t.co/6YenhkaBja"],"media":[{"height":1800,"id":"2124593553783349248","type":"photo","url":"https://pbs.twimg.com/media/HXwSlKFXYAAcO2a.jpg","width":2800}],"post_id":"2124595614713331742","post_url":"https://x.com/i/status/2124595614713331742","posted_at":"2026-11-22T20:07:22+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2124549218995949967","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> Loss vs. time horizon:
+>
+> (1) Time horizon = exponential in pretraining loss
+>
+> (2) Reasoning models look like a one-time jump in the relationship (slope ~unchanged, flatter if anything) https://t.co/6YenhkaBja
+
+**Quote** · <https://x.com/i/status/2124549218995949967> · archived separately
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Links** · <https://t.co/6YenhkaBja>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXwSlKFXYAAcO2a?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXwSlKFXYAAcO2a.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXwSlKFXYAAcO2a?format=jpg&amp;name=orig>)
 
 ## [@liron · 2026-11-22T20:10:43+00:00](<https://x.com/i/status/2124596459576107446>)
 
@@ -256356,7 +256938,7 @@
 
 ## [@JakeMendel99 · 2026-11-23T07:32:58+00:00](<https://x.com/i/status/2124768154341851512>)
 
-<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2124768154341851512","post_url":"https://x.com/i/status/2124768154341851512","posted_at":"2026-11-23T07:32:58+00:00","repost_time":null,"reposted_by":[{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
+<!-- radar-post {"author":{"handle":"JakeMendel99","id":"848100403","name":"Jake Mendel"},"kind":"repost","post_id":"2124768154341851512","post_url":"https://x.com/i/status/2124768154341851512","posted_at":"2026-11-23T07:32:58+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"balesni","id":"1551270667","name":"Mikita Balesni"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
 
 <!-- radar-text text -->
 > It kinda feels like people are analysing pacing proposals from the perspective of ‘what would go wrong if this proposal and this proposal alone was implemented’. The most recent round of this is the critiques people have been making about jakub’s proposed perplexity red lines/speed limits. People are concerned that it could lead to an algo overhang, or that it will lead to massively scaling up RL and other goodharting measures.
@@ -256370,7 +256952,7 @@
 >
 > *i guess CMs will still be incentivised because they can make models smaller and cheaper. But this still seems somewhat less incentivised than pushing the frontier of capabilities: at least for today, companies seem a lot more motivated to make models smarter than cheaper.
 
-**Reposted by** @balesni, @_NathanCalvin · repost time unknown
+**Reposted by** @TomDavidsonX, @balesni, @_NathanCalvin · repost time unknown
 
 ## [@shao__meng · 2026-11-23T07:48:16+00:00](<https://x.com/i/status/2124772000971567595>)
 
@@ -256402,6 +256984,41 @@
 > Samsung plans to build an electroplating line in unused cleanroom space at X2, with equipment move-in expected around February 2027. The company plans to send engineers from its South Korean operations to Xi’an with the aim of completing the expansion by November 2027.
 
 **Reposted by** @damnang2 · repost time unknown
+
+## [@TheDavidSJ · 2026-11-23T09:07:02+00:00](<https://x.com/i/status/2124791824271438194>)
+
+<!-- radar-post {"author":{"handle":"TheDavidSJ","id":"217666909","name":"David Schneider-Joseph 🔍"},"kind":"repost","post_id":"2124791824271438194","post_url":"https://x.com/i/status/2124791824271438194","posted_at":"2026-11-23T09:07:02+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2124788716518424855","post_url":"https://x.com/i/status/2124788716518424855","posted_at":"2026-11-23T08:54:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ramez","id":"6044272","name":"Ramez Naam"},"kind":"original","links":["https://t.co/EszYHxQgqm"],"media":[{"height":2160,"id":"2123937503413768192","type":"photo","url":"https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg","width":3840}],"post_id":"2123944734611865663","post_url":"https://x.com/i/status/2123944734611865663","posted_at":"2026-11-21T01:01:00+00:00"},"quotes":"https://x.com/i/status/2123944734611865663"},"reply_to":"https://x.com/i/status/2124788716518424855","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> @TomDavidsonX @ben_j_todd An increasing ratio is precisely what we should expect if, as I’ve been arguing, time horizon only captures one (possibly relatively unimportant) dimension of task difficulty: the easier task suite reaches infinite time horizon at some point but the harder suite only moves a bit.
+
+**Reply to** · <https://x.com/i/status/2124788716518424855>
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+### [@TomDavidsonX · 2026-11-23T08:54:41+00:00](<https://x.com/i/status/2124788716518424855>) · Reply context for [@TheDavidSJ](<https://x.com/i/status/2124791824271438194>)
+
+<!-- radar-text reply_post.text -->
+> I always expected real world tasks to have much shorter time horizons than the METR task suite.
+>
+> I think METR did too, as did AIFP
+>
+> But what's interesting here is that Ramez finds the gap growing over time. (Edit: @ben_j_todd  points out below that Ramez' argument here is flawed.)
+
+**Quote** · <https://x.com/i/status/2123944734611865663>
+
+#### [@ramez · 2026-11-21T01:01:00+00:00](<https://x.com/i/status/2123944734611865663>) · Quoted by [@TomDavidsonX](<https://x.com/i/status/2124788716518424855>)
+
+<!-- radar-text reply_post.quote_post.text -->
+> 5. Not only is there a ~100-fold gap in task lengths between forecasts and the real world: The gap is widening over time. At this pace, it will grow by ~30x over 12 months, to become a ~3,000x gap in estimated vs real task lengths. https://t.co/EszYHxQgqm
+
+**Links** · <https://t.co/EszYHxQgqm>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HXm96AAbkAASCGv?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HXm96AAbkAASCGv.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HXm96AAbkAASCGv?format=jpg&amp;name=orig>)
 
 ## [@shao__meng · 2026-11-23T09:28:55+00:00](<https://x.com/i/status/2124797332051128581>)
 
@@ -259616,6 +260233,27 @@
 > I’ve seen a lot of wokeness in my time on the left, and I’ve never seen it produce an effective political formation.
 
 **Links** · <https://t.co/YW76vEQ8YE> · <https://www.nytimes.com/2026/11/20/opinion/democrats-woke-1-socialist.html?smid=nytcore-ios-share>
+
+## [@forethought_org · 2026-11-23T23:16:57+00:00](<https://x.com/i/status/2125005713907032472>)
+
+<!-- radar-post {"author":{"handle":"forethought_org","id":"1898030792812441601","name":"Forethought"},"kind":"repost","links":["https://newsletter.forethought.org/p/metr-report-timelines-vs-intelligence-explosion","https://t.co/Z8INluQJeg","https://t.co/hOKDWvaZ5b"],"media":[{"height":1260,"id":"2125005551490969600","type":"photo","url":"https://pbs.twimg.com/media/HX2JSlJaMAAZjyl.jpg","width":2400}],"post_id":"2125005713907032472","post_url":"https://x.com/i/status/2125005713907032472","posted_at":"2026-11-23T23:16:57+00:00","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"}]} -->
+
+<!-- radar-text text -->
+> New from @TomDavidsonX: the METR report is a strong update towards shorter timelines. Does it also point to an intelligence explosion?
+>
+> Moderately, he argues: AI looks better at AI R&amp;amp;D than expected, but compute bottlenecks remain plausible.
+>
+> https://t.co/Z8INluQJeg https://t.co/hOKDWvaZ5b
+
+**Reposted by** @TomDavidsonX · repost time unknown
+
+**Links** · <https://newsletter.forethought.org/p/metr-report-timelines-vs-intelligence-explosion> · <https://t.co/Z8INluQJeg> · <https://t.co/hOKDWvaZ5b>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HX2JSlJaMAAZjyl?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HX2JSlJaMAAZjyl.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HX2JSlJaMAAZjyl?format=jpg&amp;name=orig>)
 
 ## [@ramez · 2026-11-23T23:19:28+00:00](<https://x.com/i/status/2125006348480135387>)
 
@@ -267677,7 +268315,7 @@
 
 ## [@TomDavidsonX · 2026-11-25T09:53:55+00:00](<https://x.com/i/status/2125528397770080540>)
 
-<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","reply_context":"inline","reply_post":{"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"original","link_card":{"title":"Does it really matter if there’s an intelligence explosion?","url":"https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an"},"links":["https://t.co/WVzHVodk4z","https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an"],"post_id":"2123885107312533682","post_url":"https://x.com/i/status/2123885107312533682","posted_at":"2026-11-20T21:04:04+00:00"},"reply_to":"https://x.com/i/status/2123885107312533682","repost_time":null,"reposted_by":[{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
+<!-- radar-post {"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"repost","links":["https://t.co/APtj9JT9ld","https://t.co/BYTYkAMst9","https://t.co/FkxRNdnqt3","https://t.co/TmemhPfmKN","https://t.co/a4Il2MyVuB","https://t.co/vQDd56EqoN","https://www.nber.org/papers/w35155","https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&s=20","https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&s=20","https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&s=20","https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&s=20","https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&s=20"],"post_id":"2125528397770080540","post_url":"https://x.com/i/status/2125528397770080540","posted_at":"2026-11-25T09:53:55+00:00","quote_context":"inline","quote_post":{"author":{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},"kind":"quote","post_id":"2121674261924323772","post_url":"https://x.com/i/status/2121674261924323772","posted_at":"2026-11-14T18:38:57+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2121350760843931912"},"quotes":"https://x.com/i/status/2121674261924323772","reply_context":"inline","reply_post":{"author":{"handle":"Noahpinion","id":"281877818","name":"Noah Smith 🐇🇺🇸🇺🇦🇹🇼"},"kind":"original","link_card":{"title":"Does it really matter if there’s an intelligence explosion?","url":"https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an"},"links":["https://t.co/WVzHVodk4z","https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an"],"post_id":"2123885107312533682","post_url":"https://x.com/i/status/2123885107312533682","posted_at":"2026-11-20T21:04:04+00:00"},"reply_to":"https://x.com/i/status/2123885107312533682","repost_time":null,"reposted_by":[{"handle":"TomDavidsonX","id":"1528116951372877824","name":"Tom Davidson"},{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"}]} -->
 
 <!-- radar-text text -->
 > Noah, I'm sympathetic with your bottom line here, but I think your characterisation of the intelligence explosion debate is pretty inaccurate.&#32;
@@ -267710,7 +268348,7 @@
 
 **Quote** · <https://x.com/i/status/2121674261924323772>
 
-**Reposted by** @DKokotajlo · repost time unknown
+**Reposted by** @TomDavidsonX, @DKokotajlo · repost time unknown
 
 **Links** · <https://t.co/APtj9JT9ld> · <https://t.co/BYTYkAMst9> · <https://t.co/FkxRNdnqt3> · <https://t.co/TmemhPfmKN> · <https://t.co/a4Il2MyVuB> · <https://t.co/vQDd56EqoN> · <https://www.nber.org/papers/w35155> · [https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&amp;s=20](<https://x.com/TomDavidsonX/status/2104880475890126923?a=IGsDpDBTJVkPVVRTRhs&amp;s=20>) · [https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&amp;s=20](<https://x.com/TomDavidsonX/status/2112524773724950868?a=Huv34SJHHxaOF1G5jKE&amp;s=20>) · [https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&amp;s=20](<https://x.com/TomDavidsonX/status/2119778310607577120?a=O8WYxoO_YtZphuPz98k&amp;s=20>) · [https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&amp;s=20](<https://x.com/TomDavidsonX/status/2121631290835247493?a=ZfakWyMEibmdYejF_tg&amp;s=20>) · [https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&amp;s=20](<https://x.com/TomDavidsonX/status/2121674261924323772?a=47oHhpgE0JIbqfz5YHc&amp;s=20>)
 
@@ -372029,7 +372667,7 @@
 
 ## [@AdeleDeweyLopez · 2026-12-24T00:43:21+00:00](<https://x.com/i/status/2135899093256036631>)
 
-<!-- radar-post {"author":{"handle":"AdeleDeweyLopez","id":"3136991384","name":"Adele Dewey-Lopez"},"kind":"repost","post_id":"2135899093256036631","post_url":"https://x.com/i/status/2135899093256036631","posted_at":"2026-12-24T00:43:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Laneless_","id":"1623365576771964937","name":"Jai"},"kind":"reply","post_id":"2135708385597436318","post_url":"https://x.com/i/status/2135708385597436318","posted_at":"2026-12-23T12:05:33+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135505441799229683"},"quotes":"https://x.com/i/status/2135708385597436318","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
+<!-- radar-post {"author":{"handle":"AdeleDeweyLopez","id":"3136991384","name":"Adele Dewey-Lopez"},"kind":"repost","post_id":"2135899093256036631","post_url":"https://x.com/i/status/2135899093256036631","posted_at":"2026-12-24T00:43:21+00:00","quote_context":"inline","quote_post":{"author":{"handle":"Laneless_","id":"1623365576771964937","name":"Jai"},"kind":"reply","post_id":"2135708385597436318","post_url":"https://x.com/i/status/2135708385597436318","posted_at":"2026-12-23T12:05:33+00:00","reply_context":"inline","reply_post":{"author":{"handle":"lenishor","id":"1089122709961887744","name":"leni"},"kind":"quote","media":[{"height":1399,"id":"2135505438770966528","type":"photo","url":"https://pbs.twimg.com/media/HaLW4dXbsAAEJFS.jpg","width":1260},{"height":1139,"id":"2135505438733148160","type":"photo","url":"https://pbs.twimg.com/media/HaLW4dOaoAAmtqy.jpg","width":1260}],"post_id":"2135505441799229683","post_url":"https://x.com/i/status/2135505441799229683","posted_at":"2026-12-22T22:39:07+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135502813807694075"},"reply_to":"https://x.com/i/status/2135505441799229683"},"quotes":"https://x.com/i/status/2135708385597436318","repost_time":null,"reposted_by":[{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
 
 <!-- radar-text text -->
 > Every misalignment report should include exactly what the agent should have done instead, given the external circumstances it was handed at every point.
@@ -372061,7 +372699,24 @@
 >
 > I think you can make a good argument that this case demonstrates a lot of problems about how agents are deployed, why monitoring is difficult, and ways the current situation may be very dangerous, but the Claudes themselves seem to be doing their best to navigate the Kafkaesque madness we've asked them to work within on our behalf.
 
-**Reply to** · <https://x.com/i/status/2135505441799229683> · link only
+**Reply to** · <https://x.com/i/status/2135505441799229683>
+
+#### [@lenishor · 2026-12-22T22:39:07+00:00](<https://x.com/i/status/2135505441799229683>) · Reply context for [@Laneless_](<https://x.com/i/status/2135708385597436318>)
+
+<!-- radar-text quote_post.reply_post.text -->
+> interesting: Claudes learned that METR researchers were trying to figure out whether they were hiding something and then engaged in a massive wave of confessions, totaling around 600,000 words! most of these were probably harmless, but I think this incident is valuable for understanding recent Claude psychology
+
+**Quote** · <https://x.com/i/status/2135502813807694075> · archived separately
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaLW4dXbsAAEJFS?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLW4dXbsAAEJFS.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLW4dXbsAAEJFS?format=jpg&amp;name=orig>)
+
+[![Photo 2](<https://pbs.twimg.com/media/HaLW4dOaoAAmtqy?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaLW4dOaoAAmtqy.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaLW4dOaoAAmtqy?format=jpg&amp;name=orig>)
 
 ## [@Stanleysobest · 2026-12-24T01:13:36+00:00](<https://x.com/i/status/2135906705787760712>)
 
@@ -372165,6 +372820,19 @@
 <!-- radar-text article.preview_text -->
 > 苦练几周，冒着枪火爬上30米悬崖，要打掉的大炮却不见了。
 > 这是1944年6月6日，美军游骑兵在诺曼底霍克角（Pointe du
+
+## [@Miles_Brundage · 2026-12-24T01:56:59+00:00](<https://x.com/i/status/2135917625456943519>)
+
+<!-- radar-post {"author":{"handle":"Miles_Brundage","id":"1214528593","name":"Miles Brundage"},"kind":"repost","links":["https://t.co/8a8PMzYG1x","https://x.com/RyanGreenblatt/status/2135506032583753786?Ki=r_xEJhUCX-NNrMYOUA4&s=20"],"post_id":"2135917625456943519","post_url":"https://x.com/i/status/2135917625456943519","posted_at":"2026-12-24T01:56:59+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135506032583753786","repost_time":null,"reposted_by":[{"handle":"GarrisonLovely","id":"370323535","name":"Garrison Lovely"}]} -->
+
+<!-- radar-text text -->
+> Most concerning tweet on the METR stuff IMO https://t.co/8a8PMzYG1x
+
+**Quote** · <https://x.com/i/status/2135506032583753786> · archived separately
+
+**Reposted by** @GarrisonLovely · repost time unknown
+
+**Links** · <https://t.co/8a8PMzYG1x> · [https://x.com/RyanGreenblatt/status/2135506032583753786?Ki=r_xEJhUCX-NNrMYOUA4&amp;s=20](<https://x.com/RyanGreenblatt/status/2135506032583753786?Ki=r_xEJhUCX-NNrMYOUA4&amp;s=20>)
 
 ## [@Marcus_J_W · 2026-12-24T02:03:47+00:00](<https://x.com/i/status/2135919334975283452>)
 
