@@ -2,3 +2,4 @@
 
 - [Genome-JEPA: Can JEPA improve DNA sequence design?](Genome-JEPA-Can-JEPA-improve-DNA-sequence-design--b61a87db07b868d4.md)
 - [RNA-JEPA: Can JEPA improve RNA secondary structure prediction?](RNA-JEPA-Can-JEPA-improve-RNA-secondary-structure-prediction--35ad628458c39a88.md)
+- [VC-JEPA: Can JEPA improve cell-type clustering?](VC-JEPA-Can-JEPA-improve-cell-type-clustering--83939a6e7ce02988.md)

@@ -6,6 +6,7 @@
 - [Exclusive: Democrats weigh future of House China panel](Exclusive-Democrats-weigh-future-of-House-China-panel--eaa25704ddc9615a.md)
 - [Exclusive: How Nvidia’s Jensen Huang – and Trump – jumped the guardrails](Exclusive-How-Nvidia-s-Jensen-Huang-and-Trump-jumped-the-guardrails--4edadbc22e3b9d22.md)
 - [Exclusive: Nvidia director urged Huang to resign](Exclusive-Nvidia-director-urged-Huang-to-resign--b14211468ca6b613.md)
+- [Exclusive: Open-source AI backers are organizing for a Washington fight](Exclusive-Open-source-AI-backers-are-organizing-for-a-Washington-fight--12e8114589503195.md)
 - [Exclusive: Some Nvidia directors continue push to bring Huang back](Exclusive-Some-Nvidia-directors-continue-push-to-bring-Huang-back--1a1450d841440790.md)
 - [Exclusive: The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.](Exclusive-The-right-s-favorite-therapist-says-he-didn-t-use-AI-to-write-columns-Media-outlets-are-taking-his-word-for-it--d5e19d07a27cf386.md)
 - [Lawmakers pan Nvidia’s Huang after classified meeting](Lawmakers-pan-Nvidia-s-Huang-after-classified-meeting--46448983df056ffc.md)

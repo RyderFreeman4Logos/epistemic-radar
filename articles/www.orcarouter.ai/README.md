@@ -13,6 +13,7 @@
 - [Eval Studio: compare models and agents on real benchmarks](Eval-Studio-compare-models-and-agents-on-real-benchmarks--3aa8385897b781b2.md)
 - [Free AI API Credits &amp; Free AI Models — OrcaRouter Offers](Free-AI-API-Credits-Free-AI-Models-OrcaRouter-Offers--a8dd72afe4e7cfc8.md)
 - [GLM 5.4 API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-API-Pricing-Benchmarks-OrcaRouter--4545adbf2dfa14d5.md)
+- [GLM 5.4 Abliterated / Uncensored API — Pricing · OrcaRouter](GLM-5-4-Abliterated-Uncensored-API-Pricing-OrcaRouter--5bfc1e988000db70.md)
 - [GLM 5.4 Economy API — Pricing &amp; Benchmarks · OrcaRouter](GLM-5-4-Economy-API-Pricing-Benchmarks-OrcaRouter--740500dbd63557a7.md)
 - [GPT-6.3 Astra API — Pricing &amp; Benchmarks · OrcaRouter](GPT-6-3-Astra-API-Pricing-Benchmarks-OrcaRouter--f20f01c282ff0c65.md)
 - [Hy4 Flash Abliterated / Uncensored API pricing | OrcaRouter](Hy4-Flash-Abliterated-Uncensored-API-pricing-OrcaRouter--69bd3a6de58b701e.md)
