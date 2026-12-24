@@ -55,6 +55,7 @@
 - [I Never Understood Levers — LessWrong](I-Never-Understood-Levers-LessWrong--68c68d21346d25f3.md)
 - [If Mythos actually made Anthropic employees 4x more productive, I would radically shorten my timelines — LessWrong](If-Mythos-actually-made-Anthropic-employees-4x-more-productive-I-would-radically-shorten-my-timelines-LessWrong--d40fdfd671d68b88.md)
 - [Inner Goodness — LessWrong](Inner-Goodness-LessWrong--55c5ac707164793a.md)
+- [Inoculation Midtraining with Learned Neologisms — LessWrong](Inoculation-Midtraining-with-Learned-Neologisms-LessWrong--830c11f67715c553.md)
 - [Inseparably Right; or, Joy in the Merely Good — LessWrong](Inseparably-Right-or-Joy-in-the-Merely-Good-LessWrong--e48a43889dd13725.md)
 - [Interpersonal Morality — LessWrong](Interpersonal-Morality-LessWrong--b6dfc2164449a4ee.md)
 - [Invisible Frameworks — LessWrong](Invisible-Frameworks-LessWrong--36f3b086becad39a.md)

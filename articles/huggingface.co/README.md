@@ -117,6 +117,7 @@
 - [Security incident disclosure — July 2026](Security-incident-disclosure-July-2026--f443de946cf38955.md)
 - [SenseNova-Loop - a sensenova Collection](SenseNova-Loop-a-sensenova-Collection--ef1583cf4b6653ca.md)
 - [State of Open Source on Hugging Face: Fall 2026](State-of-Open-Source-on-Hugging-Face-Fall-2026--10d2162787d225eb.md)
+- [TIGER-Lab/AceCode-87K · Datasets at Hugging Face](TIGER-Lab-AceCode-87K-Datasets-at-Hugging-Face--161cd5b073a85bb0.md)
 - [TIGER-Lab/AceCodeRM-32B · Hugging Face](TIGER-Lab-AceCodeRM-32B-Hugging-Face--3236607b1064d1bc.md)
 - [TensorFold (TensorFold)](TensorFold-TensorFold--d7635835f886dba6.md)
 - [TensorFold/DeepSeek-V4.1-Flash-1214-TFQ-Micro-1.00bpw · Hugging Face](TensorFold-DeepSeek-V4-1-Flash-1214-TFQ-Micro-1-00bpw-Hugging-Face--fb9b8e5c164e479d.md)

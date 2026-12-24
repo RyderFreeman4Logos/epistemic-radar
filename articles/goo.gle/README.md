@@ -7,3 +7,4 @@
 - [How Policybazaar cut auditing overhead by 92% and accelerated screen delivery by &gt;90% using Chrome DevTools for agents and Modern Web Guidance | Blog](How-Policybazaar-cut-auditing-overhead-by-92-and-accelerated-screen-delivery-by-90-using-Chrome-DevTools-for-agents-and--eab43545e85ddb0d.md)
 - [New Gemini agent integrated in Google Workspace apps | Google Workspace Blog](New-Gemini-agent-integrated-in-Google-Workspace-apps-Google-Workspace-Blog--3581ddca099f42de.md)
 - [Transforming raw NMR spectra into precise molecular structures](Transforming-raw-NMR-spectra-into-precise-molecular-structures--635cbf5bf2b57399.md)
+- [Updating the Frontier Safety Framework](Updating-the-Frontier-Safety-Framework--9149e457f04054d0.md)
