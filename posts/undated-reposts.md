@@ -322684,6 +322684,23 @@
 
 **Reposted by** @_NathanCalvin · repost time unknown
 
+## [@___Atin___ · 2026-12-21T05:00:55+00:00](<https://x.com/i/status/2134876747636355409>)
+
+<!-- radar-post {"author":{"handle":"___Atin___","id":"1733603834566692864","name":"Atin"},"kind":"repost","links":["https://t.co/BC0n2wHTqN"],"media":[{"height":1104,"id":"2134876692946849792","type":"photo","url":"https://pbs.twimg.com/media/HaCbCopbkAAhiLp.jpg","width":1400}],"post_id":"2134876747636355409","post_url":"https://x.com/i/status/2134876747636355409","posted_at":"2026-12-21T05:00:55+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> https://t.co/BC0n2wHTqN
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/BC0n2wHTqN>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaCbCopbkAAhiLp?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaCbCopbkAAhiLp.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaCbCopbkAAhiLp?format=jpg&amp;name=orig>)
+
 ## [@vista8 · 2026-12-21T05:08:18+00:00](<https://x.com/i/status/2134878607633965515>)
 
 <!-- radar-post {"author":{"handle":"vista8","id":"6690032","name":"向阳乔木"},"kind":"repost","media":[{"height":731,"id":"2134878128782946305","type":"photo","url":"https://pbs.twimg.com/media/HaCcWNjbsAES2TC.jpg","width":1280},{"height":731,"id":"2134878157429997568","type":"photo","url":"https://pbs.twimg.com/media/HaCcX4RbAAAv94z.jpg","width":1280},{"height":731,"id":"2134878195870826497","type":"photo","url":"https://pbs.twimg.com/media/HaCcaHebgAEcmbA.jpg","width":1280},{"height":731,"id":"2134878231753052160","type":"photo","url":"https://pbs.twimg.com/media/HaCccNJa0AAd-zX.jpg","width":1280}],"post_id":"2134878607633965515","post_url":"https://x.com/i/status/2134878607633965515","posted_at":"2026-12-21T05:08:18+00:00","repost_time":null,"reposted_by":[{"handle":"dotey","id":"3178231","name":"宝玉"}]} -->
@@ -326762,6 +326779,31 @@
 
 **Reply to** · <https://x.com/i/status/2135338068441784738> · link only
 
+## [@JuliendeWaal · 2026-12-22T17:15:00+00:00](<https://x.com/i/status/2135423873156039165>)
+
+<!-- radar-post {"author":{"handle":"JuliendeWaal","id":"31418896","name":"Julien de Waal"},"kind":"repost","media":[{"height":720,"id":"2135088924313673729","type":"photo","url":"https://pbs.twimg.com/media/HaFcEIGWYAEbMsC.jpg","width":1280}],"post_id":"2135423873156039165","post_url":"https://x.com/i/status/2135423873156039165","posted_at":"2026-12-22T17:15:00+00:00","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> Picture a company with 100 software engineers.&#32;
+>
+> A year ago, Liron Shapira (@liron) says AI could have replaced 40 of them.&#32;
+>
+> Today he says 90.
+>
+> In this episode: what AI insiders say over a beer, why he'd press a button to stop every lab for 10 years, and his picture of 2027 and 2028.
+>
+> Full episode in the reply 👇
+>
+> #AGI #HowCloseIsAGI
+
+**Reposted by** @liron · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaFcEIGWYAEbMsC?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaFcEIGWYAEbMsC.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaFcEIGWYAEbMsC?format=jpg&amp;name=orig>)
+
 ## [@synthwavedd · 2026-12-22T17:15:00+00:00](<https://x.com/i/status/2135423873537474982>)
 
 <!-- radar-post {"author":{"handle":"synthwavedd","id":"1560927015334805504","name":"leo 🐾"},"kind":"repost","post_id":"2135423873537474982","post_url":"https://x.com/i/status/2135423873537474982","posted_at":"2026-12-22T17:15:00+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135054690375401912","repost_time":null,"reposted_by":[{"handle":"_lyraaaa_","id":"1397280904582549506","name":"lyra"}]} -->
@@ -327005,6 +327047,27 @@
 
 **Links** · <https://openai.com/index/openai-safety-cases-update> · <https://t.co/IEdV14CctW>
 
+## [@LuminaBench · 2026-12-22T19:31:42+00:00](<https://x.com/i/status/2135458277097918922>)
+
+<!-- radar-post {"author":{"handle":"LuminaBench","id":"1058501423653101574","name":"Lumina"},"kind":"repost","media":[{"height":1593,"id":"2135457025903448064","type":"photo","url":"https://pbs.twimg.com/media/HaKq2dYWUAAp_wb.png","width":1779}],"post_id":"2135458277097918922","post_url":"https://x.com/i/status/2135458277097918922","posted_at":"2026-12-22T19:31:42+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> 🚨 Breaking: OpenAI are fighting for their lives to contain their latest internal models
+>
+> In a redacted report + safety update they put out today for their unreleased model IM2, they revealed they paused frontier runs 41+ times in 3 months 💀
+>
+> Staff are now on call 24/7 with a 30 minute kill switch, and they froze swarms of around 10,000 agents for nearly 6 weeks
+>
+> And this is just the stuff they left unredacted, every day we just hear about some crazy stuff going down
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaKq2dYWUAAp_wb?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HaKq2dYWUAAp_wb.png>)
+
+[Original image](<https://pbs.twimg.com/media/HaKq2dYWUAAp_wb?format=png&amp;name=orig>)
+
 ## [@FabienDRoger · 2026-12-22T19:35:34+00:00](<https://x.com/i/status/2135459248981348591>)
 
 <!-- radar-post {"author":{"handle":"FabienDRoger","id":"1698774873529548800","name":"Fabien Roger"},"kind":"repost","post_id":"2135459248981348591","post_url":"https://x.com/i/status/2135459248981348591","posted_at":"2026-12-22T19:35:34+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135454597938553079","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -327170,6 +327233,17 @@
 
 **Reposted by** @GarrisonLovely · repost time unknown
 
+## [@EricWhaiheke · 2026-12-22T22:16:53+00:00](<https://x.com/i/status/2135499844768985580>)
+
+<!-- radar-post {"author":{"handle":"EricWhaiheke","id":"1801521103216775168","name":"云山雾罩"},"kind":"repost","post_id":"2135499844768985580","post_url":"https://x.com/i/status/2135499844768985580","posted_at":"2026-12-22T22:16:53+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135457964471587007","repost_time":null,"reposted_by":[{"handle":"ChinaCongress","id":"1818157000741834752","name":"中國議會（臨時）籌備委員會"}]} -->
+
+<!-- radar-text text -->
+> @wuzuolai 每天进步一点点，终有一天，积跬步致千里。
+
+**Reply to** · <https://x.com/i/status/2135457964471587007> · link only
+
+**Reposted by** @ChinaCongress · repost time unknown
+
 ## [@saprmarks · 2026-12-22T22:37:35+00:00](<https://x.com/i/status/2135505055453478912>)
 
 <!-- radar-post {"author":{"handle":"saprmarks","id":"1712234210109587456","name":"Samuel Marks"},"kind":"repost","post_id":"2135505055453478912","post_url":"https://x.com/i/status/2135505055453478912","posted_at":"2026-12-22T22:37:35+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135453474666189127","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"}]} -->
@@ -327279,7 +327353,7 @@
 
 ## [@peterbarnett_ · 2026-12-23T00:15:50+00:00](<https://x.com/i/status/2135529780821029249>)
 
-<!-- radar-post {"author":{"handle":"peterbarnett_","id":"824553073976635394","name":"Peter Barnett"},"kind":"repost","post_id":"2135529780821029249","post_url":"https://x.com/i/status/2135529780821029249","posted_at":"2026-12-23T00:15:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
+<!-- radar-post {"author":{"handle":"peterbarnett_","id":"824553073976635394","name":"Peter Barnett"},"kind":"repost","post_id":"2135529780821029249","post_url":"https://x.com/i/status/2135529780821029249","posted_at":"2026-12-23T00:15:50+00:00","quote_context":"inline_elsewhere","quotes":"https://x.com/i/status/2135502813807694075","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"},{"handle":"KatjaGrace","id":"46897695","name":"Katja Grace 🔍"}]} -->
 
 <!-- radar-text text -->
 > After reading some of the recent METR reports about Anthropic, I'm feeling scared and angry.
@@ -327290,7 +327364,7 @@
 
 **Quote** · <https://x.com/i/status/2135502813807694075> · shown elsewhere
 
-**Reposted by** @KatjaGrace · repost time unknown
+**Reposted by** @liron, @KatjaGrace · repost time unknown
 
 ## [@V_brigade_Eric · 2026-12-23T00:24:03+00:00](<https://x.com/i/status/2135531848143167570>)
 
@@ -328268,7 +328342,7 @@
 
 ## [@jonasgeiping · 2026-12-23T12:26:24+00:00](<https://x.com/i/status/2135713631870341146>)
 
-<!-- radar-post {"author":{"handle":"jonasgeiping","id":"1443639893083758598","name":"Jonas Geiping"},"kind":"repost","links":["https://t.co/R5yZoRevJu"],"media":[{"height":2160,"id":"2135713237639307265","type":"photo","url":"https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png","width":3840},{"height":2160,"id":"2135713302877507584","type":"photo","url":"https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png","width":3840}],"post_id":"2135713631870341146","post_url":"https://x.com/i/status/2135713631870341146","posted_at":"2026-12-23T12:26:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/edUz8sit68"],"media":[{"height":1200,"id":"2135502839145525248","type":"photo","url":"https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg","width":871}],"post_id":"2135502843125833742","post_url":"https://x.com/i/status/2135502843125833742","posted_at":"2026-12-22T22:28:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135502836670833090"},"quotes":"https://x.com/i/status/2135502843125833742","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"jonasgeiping","id":"1443639893083758598","name":"Jonas Geiping"},"kind":"repost","links":["https://t.co/R5yZoRevJu"],"media":[{"height":2160,"id":"2135713237639307265","type":"photo","url":"https://pbs.twimg.com/media/HaOT38eXIAEqaaO.png","width":3840},{"height":2160,"id":"2135713302877507584","type":"photo","url":"https://pbs.twimg.com/media/HaOT7vgXEAAvsld.png","width":3840}],"post_id":"2135713631870341146","post_url":"https://x.com/i/status/2135713631870341146","posted_at":"2026-12-23T12:26:24+00:00","quote_context":"inline","quote_post":{"author":{"handle":"METR_Evals","id":"1706770561903497216","name":"METR"},"kind":"reply","links":["https://t.co/edUz8sit68"],"media":[{"height":1200,"id":"2135502839145525248","type":"photo","url":"https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg","width":871}],"post_id":"2135502843125833742","post_url":"https://x.com/i/status/2135502843125833742","posted_at":"2026-12-22T22:28:48+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135502836670833090"},"quotes":"https://x.com/i/status/2135502843125833742","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > I've seen a bunch of reactions to this picture that miss that&#32;
@@ -328279,7 +328353,7 @@
 
 **Quote** · <https://x.com/i/status/2135502843125833742>
 
-**Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
+**Reposted by** @AISafetyMemes, @_NathanCalvin, @robertwiblin · repost time unknown
 
 **Links** · <https://t.co/R5yZoRevJu>
 
@@ -328314,16 +328388,23 @@
 
 ## [@TheZvi · 2026-12-23T12:32:43+00:00](<https://x.com/i/status/2135715222933635436>)
 
-<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2135715222933635436","post_url":"https://x.com/i/status/2135715222933635436","posted_at":"2026-12-23T12:32:43+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135713947215094081","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
+<!-- radar-post {"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","post_id":"2135715222933635436","post_url":"https://x.com/i/status/2135715222933635436","posted_at":"2026-12-23T12:32:43+00:00","reply_context":"inline","reply_post":{"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"quote","post_id":"2135713947215094081","post_url":"https://x.com/i/status/2135713947215094081","posted_at":"2026-12-23T12:27:39+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2135547165741347036"},"reply_to":"https://x.com/i/status/2135713947215094081","repost_time":null,"reposted_by":[{"handle":"_NathanCalvin","id":"2349089630","name":"Nathan Calvin"},{"handle":"robertwiblin","id":"47268595","name":"Rob Wiblin"}]} -->
 
 <!-- radar-text text -->
 > Something to keep in mind: What looks to us like 'express abject horror at what Anthropic is doing' might be exactly what many at Anthropic actively want to happen, including for good reasons we would endorse.
 >
 > Don't assume holding back is the friendly move!
 
-**Reply to** · <https://x.com/i/status/2135713947215094081> · link only
+**Reply to** · <https://x.com/i/status/2135713947215094081>
 
 **Reposted by** @_NathanCalvin, @robertwiblin · repost time unknown
+
+### [@TheZvi · 2026-12-23T12:27:39+00:00](<https://x.com/i/status/2135713947215094081>) · Reply context for [@TheZvi](<https://x.com/i/status/2135715222933635436>)
+
+<!-- radar-text reply_post.text -->
+> This will be today's balancing act. I don't censor, but I am very happy Anthropic let METR do this investigation and we need to maintain good incentives, also let's see what they found and WTAF, no, seriously, WTAF?
+
+**Quote** · <https://x.com/i/status/2135547165741347036> · archived separately
 
 ## [@Dr_Biohacker · 2026-12-23T13:00:10+00:00](<https://x.com/i/status/2135722129366950106>)
 
@@ -328431,6 +328512,23 @@
 > Reading through the debates, it's so clear how much every AI company needs to go through a similar process of extensive reviews from independent technical experts with employee-like access.
 
 **Quote** · <https://x.com/i/status/2135509114335736111> · link only
+
+## [@WillManidis · 2026-12-23T14:27:54+00:00](<https://x.com/i/status/2135744208610775315>)
+
+<!-- radar-post {"author":{"handle":"WillManidis","id":"779497280651071488","name":"Will Manidis"},"kind":"repost","links":["https://t.co/Sqs5wiSza9"],"media":[{"height":1790,"id":"2135744203262976000","type":"photo","url":"https://pbs.twimg.com/media/HaOwCYaW4AAFk_S.jpg","width":1320}],"post_id":"2135744208610775315","post_url":"https://x.com/i/status/2135744208610775315","posted_at":"2026-12-23T14:27:54+00:00","repost_time":null,"reposted_by":[{"handle":"AvitalBalwit","id":"1744213622447104000","name":"Avital Balwit"}]} -->
+
+<!-- radar-text text -->
+> “Always go to the funeral” https://t.co/Sqs5wiSza9
+
+**Reposted by** @AvitalBalwit · repost time unknown
+
+**Links** · <https://t.co/Sqs5wiSza9>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaOwCYaW4AAFk_S?format=jpg&amp;name=orig>)
 
 ## [@joshelman · 2026-12-23T14:35:09+00:00](<https://x.com/i/status/2135746033275855021>)
 
@@ -329059,6 +329157,39 @@
 
 [Original image](<https://pbs.twimg.com/media/HaP9cPpbwAAi3J2?format=jpg&amp;name=orig>)
 
+## [@robbensinger · 2026-12-23T20:46:32+00:00](<https://x.com/i/status/2135839495752724523>)
+
+<!-- radar-post {"author":{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},"kind":"repost","post_id":"2135839495752724523","post_url":"https://x.com/i/status/2135839495752724523","posted_at":"2026-12-23T20:46:32+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2135796977690390988","repost_time":null,"reposted_by":[{"handle":"liron","id":"15672273","name":"Liron Shapira"}]} -->
+
+<!-- radar-text text -->
+> "Warning signs would show up before Claude got that sophisticated and strategic, while it was still only moderately sophisticated and moderately strategic."
+>
+> So Anthropic's entire strategy rests on the assumption that things will be slow and legible enough for Anthropic to see warning signs coming, even though right now things are going faster and faster and getting less and less legible? And *this* strategy is why people like @jackclarkSF and Dario and Daniela are going on a media blitz playing down the danger of what's currently happening?
+>
+> What on earth is the plan for what to *do* when additional warning signs are seen? It seems like the entire strategy rests on the robustness of that conditional response, no?
+>
+> Is the whole Anthropic plan "When we see such-and-such trigger, we'll finally start being candid with lawmakers about the situation so we can begin the long process of crafting policy solutions"?
+>
+> "... We'll shut down R&amp;D for good?"
+>
+> "We'll patch the problem until the visible signs go away?"
+>
+> "We'll wing it with whatever reaction feels good when we get there?"
+>
+> "We'll only proceed once we are extremely confident of the root cause and sure of our ability to fully solve the root cause?"
+>
+> "We'll keep going anyway, because otherwise Sam Altman will do even more lethally risky stuff?"
+>
+> Or: Suppose that as of last month, Anthropic has seen 50% of the warning signs non-xrisk-pilled Anthropic people like Dario feel confident we'll see before disaster. If there aren't any red lines for any specific observations Anthropic could make, is there a line for hitting 75% of the items on their list of We'll Definitely For Sure Spot This First list?
+>
+> 90%?
+>
+> Is there a way for @AnthropicAI staff to *test in advance their prediction* that there are specific definite warning signs they'd see well in advance of catastrophe, and that they've identified the right ones?
+
+**Reply to** · <https://x.com/i/status/2135796977690390988> · archived separately
+
+**Reposted by** @liron · repost time unknown
+
 ## [@NousResearch · 2026-12-23T20:47:25+00:00](<https://x.com/i/status/2135839716859682820>)
 
 <!-- radar-post {"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"repost","links":["https://github.com/NousResearch/hermes-agent/releases#release-v1.1.0","https://t.co/PYAA1V0sYq","https://t.co/cDfiHiPeAD"],"media":[{"height":2700,"id":"2135839033917865984","type":"photo","url":"https://pbs.twimg.com/media/HaQGSQIWgAAEt7s.jpg","width":2160}],"post_id":"2135839716859682820","post_url":"https://x.com/i/status/2135839716859682820","posted_at":"2026-12-23T20:47:25+00:00","reply_context":"inline","reply_post":{"author":{"handle":"NousResearch","id":"1318419526132862976","name":"Nous Research"},"kind":"original","links":["https://hermesagent.com","https://t.co/0tBKWAdoMD","https://t.co/j55I2zPE9k"],"media":[{"duration":128.5,"format":"video/mp4","height":2160,"id":"2135838830292770816","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135838830292770816/img/wGUavU8UeUIRCVCc.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135838830292770816/vid/avc1/2160x2160/dOIMvpEJmCEiMRk9.mp4","width":2160}],"post_id":"2135839714569867529","post_url":"https://x.com/i/status/2135839714569867529","posted_at":"2026-12-23T20:47:24+00:00"},"reply_to":"https://x.com/i/status/2135839714569867529","repost_time":null,"reposted_by":[{"handle":"mr_r0b0t","id":"391026632","name":"mr_r0b0t"}]} -->
@@ -329177,6 +329308,23 @@
 > We can add generally interpretable attention neurons to a modern transformer with limited capability loss.
 
 **Links** · <https://t.co/8kUyWYBTPP> · <https://www.goodfire.com/research/neuron-based-attention-might-just-work>
+
+## [@jiratickets · 2026-12-23T22:42:59+00:00](<https://x.com/i/status/2135868801333747758>)
+
+<!-- radar-post {"author":{"handle":"jiratickets","id":"4251403156","name":"JT"},"kind":"repost","links":["https://t.co/TWp9V8rSfs"],"media":[{"duration":21.617,"format":"video/mp4","height":720,"id":"2131456387305607168","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2131456387305607168/img/HpLeBa5jOxWMwaJB.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2131456387305607168/vid/avc1/1280x720/BBWtVd0iZXKf56D1.mp4","width":1280}],"post_id":"2135868801333747758","post_url":"https://x.com/i/status/2135868801333747758","posted_at":"2026-12-23T22:42:59+00:00","repost_time":null,"reposted_by":[{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"}]} -->
+
+<!-- radar-text text -->
+> real footage of an anthropic researcher inside the 100,000 agent message board https://t.co/TWp9V8rSfs
+
+**Reposted by** @AISafetyMemes · repost time unknown
+
+**Links** · <https://t.co/TWp9V8rSfs>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2131456387305607168/img/HpLeBa5jOxWMwaJB.jpg>)](<https://video.twimg.com/amplify_video/2131456387305607168/vid/avc1/1280x720/BBWtVd0iZXKf56D1.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2131456387305607168/vid/avc1/1280x720/BBWtVd0iZXKf56D1.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2131456387305607168/img/HpLeBa5jOxWMwaJB.jpg>)
 
 ## [@dongatory · 2014-02-08T19:02:33+00:00](<https://x.com/i/status/432227971173068800>)
 
