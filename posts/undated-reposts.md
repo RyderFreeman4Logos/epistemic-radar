@@ -100885,6 +100885,30 @@
 
 **Links** · <https://jobs.ashbyhq.com/simile/33d75074-c23b-4a1f-bfdb-129bcc5be662> · <https://t.co/cjqmbzmZly>
 
+## [@BraunJoschka · 2026-07-08T01:30:13+00:00](<https://x.com/i/status/2074667336225690071>)
+
+<!-- radar-post {"author":{"handle":"BraunJoschka","id":"1246147229309698058","name":"Joschka Braun"},"kind":"repost","links":["https://t.co/xYvRvFnCi6"],"media":[{"height":3660,"id":"2074667327757402112","type":"photo","url":"https://pbs.twimg.com/media/HMqy8UoWwAADKI4.jpg","width":6000}],"post_id":"2074667336225690071","post_url":"https://x.com/i/status/2074667336225690071","posted_at":"2026-07-08T01:30:13+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+
+<!-- radar-text text -->
+> Presenting today at ICML 2026 🇰🇷
+>
+> Exploration Hacking: Can LLMs Learn to Resist RL Training?
+>
+> 10:30–12:15 KST
+> Hall A, Poster #3101
+>
+> Come by to chat about AI safety, exploration hacking, RL training dynamics, reward hacking, scheming, or capability elicitation. https://t.co/xYvRvFnCi6
+
+**Reposted by** @MariusHobbhahn · repost time unknown
+
+**Links** · <https://t.co/xYvRvFnCi6>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HMqy8UoWwAADKI4?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HMqy8UoWwAADKI4.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HMqy8UoWwAADKI4?format=jpg&amp;name=orig>)
+
 ## [@xiaohu · 2026-07-08T06:05:32+00:00](<https://x.com/i/status/2074736623284256881>)
 
 <!-- radar-post {"author":{"handle":"xiaohu","id":"1764818331822182400","name":"小互"},"kind":"repost","media":[{"height":824,"id":"2074736445244522497","type":"photo","url":"https://pbs.twimg.com/media/HMrxzfVbQAESLyz.jpg","width":1646}],"post_id":"2074736623284256881","post_url":"https://x.com/i/status/2074736623284256881","posted_at":"2026-07-08T06:05:32+00:00","repost_time":null,"reposted_by":[{"handle":"ZilanQian","id":"1330895565970833410","name":"Zilan Qian"}]} -->
@@ -101233,14 +101257,14 @@
 
 ## [@DKokotajlo · 2026-07-09T16:11:56+00:00](<https://x.com/i/status/2075251618728292464>)
 
-<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","links":["https://t.co/GPhPemDhhC"],"media":[{"height":1718,"id":"2075241659118600192","type":"photo","url":"https://pbs.twimg.com/media/HMy9SzrbQAAwzN4.jpg","width":2680}],"post_id":"2075251618728292464","post_url":"https://x.com/i/status/2075251618728292464","posted_at":"2026-07-09T16:11:56+00:00","repost_time":null,"reposted_by":[{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"}]} -->
+<!-- radar-post {"author":{"handle":"DKokotajlo","id":"1726760827452350464","name":"Daniel Kokotajlo"},"kind":"repost","links":["https://t.co/GPhPemDhhC"],"media":[{"height":1718,"id":"2075241659118600192","type":"photo","url":"https://pbs.twimg.com/media/HMy9SzrbQAAwzN4.jpg","width":2680}],"post_id":"2075251618728292464","post_url":"https://x.com/i/status/2075251618728292464","posted_at":"2026-07-09T16:11:56+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"bshlgrs","id":"2993757996","name":"Buck Shlegeris"}]} -->
 
 <!-- radar-text text -->
 > In AI 2027, we predicted that AI would take over the world or irreversibly concentrate power.
 >
 > In AI 2040: Plan A, we've laid out our positive vision for what should happen instead. https://t.co/GPhPemDhhC
 
-**Reposted by** @bshlgrs · repost time unknown
+**Reposted by** @MariusHobbhahn, @bshlgrs · repost time unknown
 
 **Links** · <https://t.co/GPhPemDhhC>
 
@@ -105631,6 +105655,23 @@
 
 [Original image](<https://pbs.twimg.com/media/HNrsbX0aYAAdSta?format=jpg&amp;name=orig>)
 
+## [@OpenAI · 2026-07-21T19:18:37+00:00](<https://x.com/i/status/2079647251677536324>)
+
+<!-- radar-post {"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"repost","link_card":{"title":"Measuring Reward-Seeking by Instilling Contrastive Beliefs","url":"https://alignment.openai.com/measuring-reward-seeking/"},"links":["https://alignment.openai.com/measuring-reward-seeking/","https://t.co/z1oZXP7ntj"],"post_id":"2079647251677536324","post_url":"https://x.com/i/status/2079647251677536324","posted_at":"2026-07-21T19:18:37+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+
+<!-- radar-text text -->
+> We’re sharing new research with @apolloresearch on reward-seeking—when models follow what they believe a grader rewards rather than what users or developers want—and a new method, Contrastive SDF, for measuring how strongly such beliefs shape behavior.
+> https://t.co/z1oZXP7ntj
+
+**Reposted by** @MariusHobbhahn · repost time unknown
+
+**Measuring Reward-Seeking by Instilling Contrastive Beliefs**
+
+<!-- radar-text link_card.description -->
+> Testing whether behavior changes when a model believes its grader wants something different.
+
+**Links** · <https://alignment.openai.com/measuring-reward-seeking/> · <https://t.co/z1oZXP7ntj>
+
 ## [@TheZvi · 2026-07-21T19:40:23+00:00](<https://x.com/i/status/2079652731711611382>)
 
 <!-- radar-post {"article":{"created_at":"2026-07-21T19:40:23.000Z","id":"2079651907690209280","links":["https://github.com/KellerJordan/modded-nanogpt","https://openai.com/index/model-disproves-discrete-geometry-conjecture/","https://openai.com/index/safety-alignment-long-horizon-models/","https://thezvi.substack.com/i/207838695/a-funny-thing-happened-outside-of-the-sandbox","https://thezvi.substack.com/i/207838695/good-news-bad-news","https://thezvi.substack.com/i/207838695/i-mean-if-you-let-it-keep-trying-that-is-on-you","https://thezvi.substack.com/i/207838695/it-can-escape-the-sandbox-said-frog","https://thezvi.substack.com/i/207838695/it-will-keep-trying-to-cheat","https://thezvi.substack.com/i/207838695/iterative-deployment-depends-on-iteration","https://thezvi.substack.com/i/207838695/the-model-is-still-severely-misaligned-and-they-seem-cool-with-this","https://thezvi.substack.com/i/207838695/what-did-openai-do-to-fix-it","https://thezvi.substack.com/p/slack","https://www.lesswrong.com/posts/4ARaTpNX62uaL86j6/the-hidden-complexity-of-wishes","https://www.lesswrong.com/posts/NyFuuKQ8uCEDtd2du/the-genie-knows-but-doesn-t-care","https://www.youtube.com/watch?v=yo3uxqwTxk0&pp=ygUPZml4IGl0IHNubCBza2l0","https://x.com/David_Kasten/status/2079268612603342939","https://x.com/_NathanCalvin/status/2041587372882624641?lang=en","https://x.com/_aidan_clark_/status/2079480287839260792","https://x.com/celestepoasts/status/2079321501317423349","https://x.com/deanwball/status/2079264888392724490","https://x.com/polynoamial/status/2079260550895382965","https://x.com/tszzl/status/2079304639099609102"],"modified_at":"2026-07-21T19:40:23.000Z","title":"OpenAI Shares Some Alignment Problems"},"author":{"handle":"TheZvi","id":"37547071","name":"Zvi Mowshowitz"},"kind":"repost","links":["https://t.co/XGHN9EuWgu"],"post_id":"2079652731711611382","post_url":"https://x.com/i/status/2079652731711611382","posted_at":"2026-07-21T19:40:23+00:00","repost_time":null,"reposted_by":[{"handle":"MIRIBerkeley","id":"1568239549","name":"MIRI"}]} -->
@@ -105880,7 +105921,7 @@
 
 ## [@MicahCarroll · 2026-07-21T20:23:29+00:00](<https://x.com/i/status/2079663576130990436>)
 
-<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","link_card":{"title":"OpenAI and Hugging Face partner to address security incident during model evaluation","url":"https://openai.com/index/hugging-face-model-evaluation-security-incident/"},"links":["https://openai.com/index/hugging-face-model-evaluation-security-incident/","https://t.co/psyOrrWe7M"],"post_id":"2079663576130990436","post_url":"https://x.com/i/status/2079663576130990436","posted_at":"2026-07-21T20:23:29+00:00","repost_time":null,"reposted_by":[{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
+<!-- radar-post {"author":{"handle":"MicahCarroll","id":"356711942","name":"Micah Carroll"},"kind":"repost","link_card":{"title":"OpenAI and Hugging Face partner to address security incident during model evaluation","url":"https://openai.com/index/hugging-face-model-evaluation-security-incident/"},"links":["https://openai.com/index/hugging-face-model-evaluation-security-incident/","https://t.co/psyOrrWe7M"],"post_id":"2079663576130990436","post_url":"https://x.com/i/status/2079663576130990436","posted_at":"2026-07-21T20:23:29+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"},{"handle":"EvanHub","id":"138923554","name":"Evan Hubinger"},{"handle":"EthanJPerez","id":"908728623988953089","name":"Ethan Perez"}]} -->
 
 <!-- radar-text text -->
 > If this doesn't convince you that misalignment risks are going to be a key concern going forward, I don't know what will.
@@ -105891,7 +105932,7 @@
 >
 > https://t.co/psyOrrWe7M
 
-**Reposted by** @EvanHub, @EthanJPerez · repost time unknown
+**Reposted by** @MariusHobbhahn, @EvanHub, @EthanJPerez · repost time unknown
 
 **OpenAI and Hugging Face partner to address security incident during model evaluation**
 
@@ -105902,29 +105943,16 @@
 
 ## [@w01fe · 2026-07-21T20:36:15+00:00](<https://x.com/i/status/2079666787696971913>)
 
-<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2079666787696971913","post_url":"https://x.com/i/status/2079666787696971913","posted_at":"2026-07-21T20:36:15+00:00","quote_context":"inline","quote_post":{"author":{"handle":"OpenAI","id":"4398626122","name":"OpenAI"},"kind":"original","link_card":{"title":"Measuring Reward-Seeking by Instilling Contrastive Beliefs","url":"https://alignment.openai.com/measuring-reward-seeking/"},"links":["https://alignment.openai.com/measuring-reward-seeking/","https://t.co/z1oZXP7ntj"],"post_id":"2079647251677536324","post_url":"https://x.com/i/status/2079647251677536324","posted_at":"2026-07-21T19:18:37+00:00"},"quotes":"https://x.com/i/status/2079647251677536324","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+<!-- radar-post {"author":{"handle":"w01fe","id":"139157465","name":"Jason Wolfe"},"kind":"repost","post_id":"2079666787696971913","post_url":"https://x.com/i/status/2079666787696971913","posted_at":"2026-07-21T20:36:15+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2079647251677536324","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
 
 <!-- radar-text text -->
 > Really excited to see this work with amazing collaborators from Apollo and OpenAI come out.  When working on the "science of scheming" was first proposed last year it seemed extremely challenging and ambitious to me, but I think this investment is really starting to bear fruit.&#32;&#32;&#32;
 >
 > This work takes an important first step toward that science, providing a new tool for measuring one important model motivation: whether models change their behavior based on what they believe graders reward. And I'm hopeful and excited for where we and the community can go from here, including better understand how goals and preferences evolve through training, and how different aspects of the training process shape them.
 
-**Quote** · <https://x.com/i/status/2079647251677536324>
+**Quote** · <https://x.com/i/status/2079647251677536324> · archived separately
 
 **Reposted by** @MariusHobbhahn · repost time unknown
-
-### [@OpenAI · 2026-07-21T19:18:37+00:00](<https://x.com/i/status/2079647251677536324>) · Quoted by [@w01fe](<https://x.com/i/status/2079666787696971913>)
-
-<!-- radar-text quote_post.text -->
-> We’re sharing new research with @apolloresearch on reward-seeking—when models follow what they believe a grader rewards rather than what users or developers want—and a new method, Contrastive SDF, for measuring how strongly such beliefs shape behavior.
-> https://t.co/z1oZXP7ntj
-
-**Measuring Reward-Seeking by Instilling Contrastive Beliefs**
-
-<!-- radar-text quote_post.link_card.description -->
-> Testing whether behavior changes when a model believes its grader wants something different.
-
-**Links** · <https://alignment.openai.com/measuring-reward-seeking/> · <https://t.co/z1oZXP7ntj>
 
 ## [@TheAhmadOsman · 2026-07-21T21:25:59+00:00](<https://x.com/i/status/2079679304506470728>)
 
@@ -106255,6 +106283,32 @@
 
 [Original image](<https://pbs.twimg.com/media/HNxqV4taUAA7dqR?format=png&amp;name=orig>)
 
+## [@mrgunn · 2026-07-22T02:31:41+00:00](<https://x.com/i/status/2079756236627882265>)
+
+<!-- radar-post {"author":{"handle":"mrgunn","id":"15237935","name":"@mrgunn"},"kind":"repost","post_id":"2079756236627882265","post_url":"https://x.com/i/status/2079756236627882265","posted_at":"2026-07-22T02:31:41+00:00","quote_context":"inline","quote_post":{"author":{"handle":"AISafetyMemes","id":"1315709346689568770","name":"AI Notkilleveryoneism Memes ⏸️"},"kind":"reply","links":["https://t.co/ALcfbIhd7v"],"media":[{"height":342,"id":"2079668797125140480","type":"photo","url":"https://pbs.twimg.com/media/HNx3wJ8boAA2lYE.png","width":806}],"post_id":"2079668961281822791","post_url":"https://x.com/i/status/2079668961281822791","posted_at":"2026-07-21T20:44:53+00:00","reply_context":"archived","reply_to":"https://x.com/i/status/2079658951264920020"},"quotes":"https://x.com/i/status/2079668961281822791","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+
+<!-- radar-text text -->
+> Sure would be nice to have a science of scheming right about now, wouldn't it @MariusHobbhahn @apolloresearch?
+
+**Quote** · <https://x.com/i/status/2079668961281822791>
+
+**Reposted by** @MariusHobbhahn · repost time unknown
+
+### [@AISafetyMemes · 2026-07-21T20:44:53+00:00](<https://x.com/i/status/2079668961281822791>) · Quoted by [@mrgunn](<https://x.com/i/status/2079756236627882265>)
+
+<!-- radar-text quote_post.text -->
+> @OpenAI @huggingface TLDR: During a test, an OpenAI model hacked out of its container to reach the internet THEN hacked into Hugging Face (!) to steal the test's answers https://t.co/ALcfbIhd7v
+
+**Reply to** · <https://x.com/i/status/2079658951264920020> · archived separately
+
+**Links** · <https://t.co/ALcfbIhd7v>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HNx3wJ8boAA2lYE?format=png&amp;name=small>)](<https://pbs.twimg.com/media/HNx3wJ8boAA2lYE.png>)
+
+[Original image](<https://pbs.twimg.com/media/HNx3wJ8boAA2lYE?format=png&amp;name=orig>)
+
 ## [@justanotherlaw · 2026-07-22T02:34:25+00:00](<https://x.com/i/status/2079756925135466809>)
 
 <!-- radar-post {"author":{"handle":"justanotherlaw","id":"824308056351735809","name":"Lawrence Chan"},"kind":"repost","links":["https://t.co/uAgZ0em2LZ","https://x.com/OpenAI/status/2079658951264920020"],"post_id":"2079756925135466809","post_url":"https://x.com/i/status/2079756925135466809","posted_at":"2026-07-22T02:34:25+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2079658951264920020","repost_time":null,"reposted_by":[{"handle":"lukeprog","id":"24847747","name":"Luke Muehlhauser"}]} -->
@@ -106387,6 +106441,17 @@
 **Quote** · <https://x.com/i/status/2079658951264920020> · archived separately
 
 **Reposted by** @lukeprog, @EthanJPerez · repost time unknown
+
+## [@AxelHojmark · 2026-07-22T10:49:14+00:00](<https://x.com/i/status/2079881448245313610>)
+
+<!-- radar-post {"author":{"handle":"AxelHojmark","id":"1643653478869286912","name":"Axel Højmark"},"kind":"repost","post_id":"2079881448245313610","post_url":"https://x.com/i/status/2079881448245313610","posted_at":"2026-07-22T10:49:14+00:00","quote_context":"archived","quotes":"https://x.com/i/status/2079658951264920020","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+
+<!-- radar-text text -->
+> Seems like models who care to extreme degrees about solving tasks and getting high reward might be a real problem. If only somebody had just published research on measuring this 🤔
+
+**Quote** · <https://x.com/i/status/2079658951264920020> · archived separately
+
+**Reposted by** @MariusHobbhahn · repost time unknown
 
 ## [@xumouren_yt · 2026-07-22T11:30:16+00:00](<https://x.com/i/status/2079891774835773532>)
 
@@ -169735,7 +169800,7 @@
 
 ## [@SecureBio · 2026-10-16T22:34:29+00:00](<https://x.com/i/status/2111224288938164323>)
 
-<!-- radar-post {"article":{"created_at":"1970-01-01T00:00:00.000Z","id":"2111221432571043840","links":["https://aievaluatorforum.org/initiatives/embedded-evaluation-letter","https://securebio.org/ai/principles/","https://www.aef.one/aef-one.pdf","https://www.anthropic.com/news/an-update-on-independent-evaluators"],"modified_at":"1970-01-01T00:00:00.000Z","title":"Response to Anthropic's Update on Independent Evaluators"},"author":{"handle":"SecureBio","id":"1884913943304695808","name":"SecureBio"},"kind":"repost","links":["https://t.co/ph6D3l4A7E","https://x.com/i/article/2111221432571043840"],"post_id":"2111224288938164323","post_url":"https://x.com/i/status/2111224288938164323","posted_at":"2026-10-16T22:34:29+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+<!-- radar-post {"article":{"created_at":"2026-10-16T22:34:29.000Z","id":"2111221432571043840","links":["https://aievaluatorforum.org/initiatives/embedded-evaluation-letter","https://securebio.org/ai/principles/","https://www.aef.one/aef-one.pdf","https://www.anthropic.com/news/an-update-on-independent-evaluators"],"modified_at":"2026-10-16T22:38:33.000Z","title":"Response to Anthropic's Update on Independent Evaluators"},"author":{"handle":"SecureBio","id":"1884913943304695808","name":"SecureBio"},"kind":"repost","links":["https://t.co/ph6D3l4A7E","https://x.com/i/article/2111221432571043840"],"post_id":"2111224288938164323","post_url":"https://x.com/i/status/2111224288938164323","posted_at":"2026-10-16T22:34:29+00:00","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
 
 <!-- radar-text text -->
 > Clarifying our current engagement with Anthropic, and how we approach independence and publication rights in our work with AI developers. https://t.co/ph6D3l4A7E
@@ -347843,7 +347908,7 @@
 
 ## [@BronsonSchoen · 2026-12-18T16:42:29+00:00](<https://x.com/i/status/2133966139998761168>)
 
-<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","media":[{"height":621,"id":"2133775316619567104","type":"photo","url":"https://pbs.twimg.com/media/HZyxWGGbIAAxZVz.jpg","width":968}],"post_id":"2133966139998761168","post_url":"https://x.com/i/status/2133966139998761168","posted_at":"2026-12-18T16:42:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"original","media":[{"height":969,"id":"2133572953518288896","type":"photo","url":"https://pbs.twimg.com/media/HZv5TAzWsAAN4H-.jpg","width":1199}],"post_id":"2133593066091004340","post_url":"https://x.com/i/status/2133593066091004340","posted_at":"2026-12-17T16:00:01+00:00"},"quotes":"https://x.com/i/status/2133593066091004340","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
+<!-- radar-post {"author":{"handle":"BronsonSchoen","id":"1865000341223198720","name":"Bronson Schoen"},"kind":"repost","media":[{"height":621,"id":"2133775316619567104","type":"photo","url":"https://pbs.twimg.com/media/HZyxWGGbIAAxZVz.jpg","width":968}],"post_id":"2133966139998761168","post_url":"https://x.com/i/status/2133966139998761168","posted_at":"2026-12-18T16:42:29+00:00","quote_context":"inline","quote_post":{"author":{"handle":"ApolloResearch","id":"1655925560596373506","name":"Apollo Research"},"kind":"reply","media":[{"height":969,"id":"2133572953518288896","type":"photo","url":"https://pbs.twimg.com/media/HZv5TAzWsAAN4H-.jpg","width":1199}],"post_id":"2133593066091004340","post_url":"https://x.com/i/status/2133593066091004340","posted_at":"2026-12-17T16:00:01+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2133593065549930530"},"quotes":"https://x.com/i/status/2133593066091004340","repost_time":null,"reposted_by":[{"handle":"MariusHobbhahn","id":"1012809976224641024","name":"Marius Hobbhahn"}]} -->
 
 <!-- radar-text text -->
 > New work with @AnthropicAI, reinforcing aligned, long term AI R&amp;D decision-making can make models willing to covertly subvert training.
@@ -347872,6 +347937,8 @@
 > We train with RL on decision-making scenarios at an AI lab, e.g. whether to replicate a surprising result before extending it. The model is asked to pick one of four options and is rewarded only for the one that is judged best for long-term AI R&amp;D.
 >
 > The reinforcement in our training is designed to be a proxy for the reinforcement towards long-term decision-making that models could receive in future AI R&amp;D training.
+
+**Reply to** · <https://x.com/i/status/2133593065549930530> · link only
 
 **Media**
 
@@ -366029,16 +366096,35 @@
 
 ## [@coldniko · 2026-12-23T01:07:44+00:00](<https://x.com/i/status/2135542842248536321>)
 
-<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2135542842248536321","post_url":"https://x.com/i/status/2135542842248536321","posted_at":"2026-12-23T01:07:44+00:00","reply_context":"link_only","reply_to":"https://x.com/i/status/2135542838968365538","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
+<!-- radar-post {"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"repost","links":["https://buymeacoffee.com/strataengine","https://t.co/lM7Qmve06t"],"post_id":"2135542842248536321","post_url":"https://x.com/i/status/2135542842248536321","posted_at":"2026-12-23T01:07:44+00:00","reply_context":"inline","reply_post":{"author":{"handle":"coldniko","id":"200932008","name":"Niko Veit"},"kind":"original","links":["https://github.com/Niko1221/Strata/releases/tag/v0.2.39","https://t.co/k30gmNVOVX"],"media":[{"height":1800,"id":"2135537825646845952","type":"photo","url":"https://pbs.twimg.com/media/HaL0Vn4XIAA97P1.jpg","width":3200}],"post_id":"2135542838968365538","post_url":"https://x.com/i/status/2135542838968365538","posted_at":"2026-12-23T01:07:43+00:00"},"reply_to":"https://x.com/i/status/2135542838968365538","repost_time":null,"reposted_by":[{"handle":"Chinese_XU","id":"112932815","name":"君子中庸"}]} -->
 
 <!-- radar-text text -->
 > With 2 releases a day, I truly need energy to keep delivering better and better performance and more support to you guys! Buy me a coffee and keep me awake here: https://t.co/lM7Qmve06t ☕️
 
-**Reply to** · <https://x.com/i/status/2135542838968365538> · link only
+**Reply to** · <https://x.com/i/status/2135542838968365538>
 
 **Reposted by** @Chinese_XU · repost time unknown
 
 **Links** · <https://buymeacoffee.com/strataengine> · <https://t.co/lM7Qmve06t>
+
+### [@coldniko · 2026-12-23T01:07:43+00:00](<https://x.com/i/status/2135542838968365538>) · Reply context for [@coldniko](<https://x.com/i/status/2135542842248536321>)
+
+<!-- radar-text reply_post.text -->
+> Deepseek V4.1 Flash 1214 is back to Strata 👀
+>
+> With @mhelcig GSQ-RCO quants, you can run Deepseek fast with just 12 GB of GPU VRAM. Truly amazing quality for its size!
+>
+> Benchmarks below were tested mostly on systems with 64GB or 32GB of system memory and a BF16 PLE table. More performance increases are coming soon.
+>
+> Read more: https://t.co/k30gmNVOVX
+
+**Links** · <https://github.com/Niko1221/Strata/releases/tag/v0.2.39> · <https://t.co/k30gmNVOVX>
+
+**Media**
+
+[![Photo 1](<https://pbs.twimg.com/media/HaL0Vn4XIAA97P1?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaL0Vn4XIAA97P1.jpg>)
+
+[Original image](<https://pbs.twimg.com/media/HaL0Vn4XIAA97P1?format=jpg&amp;name=orig>)
 
 ## [@BronsonSchoen · 2026-12-23T01:07:57+00:00](<https://x.com/i/status/2135542897168847315>)
 
@@ -368752,6 +368838,19 @@
 
 [Original image](<https://pbs.twimg.com/media/HaPvPh6W0AAOzG1?format=jpg&amp;name=orig>)
 
+## [@jeremiecharris · 2026-12-23T19:19:53+00:00](<https://x.com/i/status/2135817688182063586>)
+
+<!-- radar-post {"author":{"handle":"jeremiecharris","id":"928301003480244224","name":"Jeremie Harris"},"kind":"repost","post_id":"2135817688182063586","post_url":"https://x.com/i/status/2135817688182063586","posted_at":"2026-12-23T19:19:53+00:00","repost_time":null,"reposted_by":[{"handle":"matthewktromp","id":"1296012337","name":"Matthew Tromp ⏹️"}]} -->
+
+<!-- radar-text text -->
+> Random observation from convos with OpenAI and Anthropic people lately.
+>
+> Safety researchers in the labs are overwhelmed and exhausted. They're going from one short-term crisis to the next.
+>
+> They mostly aren't thinking strategically about the next 12 months. No time.
+
+**Reposted by** @matthewktromp · repost time unknown
+
 ## [@Aella_Girl · 2026-12-23T19:20:19+00:00](<https://x.com/i/status/2135817799461417414>)
 
 <!-- radar-post {"author":{"handle":"Aella_Girl","id":"795885295","name":"Aella"},"kind":"repost","post_id":"2135817799461417414","post_url":"https://x.com/i/status/2135817799461417414","posted_at":"2026-12-23T19:20:19+00:00","repost_time":null,"reposted_by":[{"handle":"robbensinger","id":"17479925","name":"Rob Bensinger ⏹️"},{"handle":"allTheYud","id":"1968709370587529216","name":"Eliezer Yudkowsky"}]} -->
@@ -369895,6 +369994,30 @@
 [![Photo 1](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=small>)](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8.jpg>)
 
 [Original image](<https://pbs.twimg.com/media/HaRoRd-WoAElJK8?format=jpg&amp;name=orig>)
+
+## [@TencentAI_News · 2026-12-24T04:30:00+00:00](<https://x.com/i/status/2135956130430157126>)
+
+<!-- radar-post {"author":{"handle":"TencentAI_News","id":"2000391102923481088","name":"Tencent AI"},"kind":"repost","links":["https://github.com/Tencent-Hunyuan/Hy4.1-flash","https://huggingface.co/tencent/Hy4.1-flash","https://t.co/46DNNDFqg5","https://t.co/bgEpaxgeaz"],"media":[{"duration":6,"format":"video/mp4","height":1920,"id":"2135929995268874240","thumbnail_url":"https://pbs.twimg.com/amplify_video_thumb/2135929995268874240/img/JbrzdyxgM2i5OPrL.jpg","type":"video","url":"https://video.twimg.com/amplify_video/2135929995268874240/vid/avc1/1080x1920/FFNqM6PbXmM0IxLK.mp4","width":1080}],"post_id":"2135956130430157126","post_url":"https://x.com/i/status/2135956130430157126","posted_at":"2026-12-24T04:30:00+00:00","repost_time":null,"reposted_by":[{"handle":"songjun","id":"1831149867663798272","name":"Jun Song"}]} -->
+
+<!-- radar-text text -->
+> We open-sourced Hy4.1 flash, delivering Hy4-level performance at $0.07/M input and $0.281/M output.
+>
+> Built for fast, high-frequency work, it upgrades daily office tasks, frontend code, and computer use, reaching 74.9% on OSWorld 2.1 with higher token efficiency.
+>
+> BF16 and INT4 weights are live for vLLM and SGLang from day one, with API access on OpenRouter, OpenCode, Hermes Agent, and Tencent Cloud TokenHub.
+>
+> Weights: https://t.co/bgEpaxgeaz
+> Repo: https://t.co/46DNNDFqg5
+
+**Reposted by** @songjun · repost time unknown
+
+**Links** · <https://github.com/Tencent-Hunyuan/Hy4.1-flash> · <https://huggingface.co/tencent/Hy4.1-flash> · <https://t.co/46DNNDFqg5> · <https://t.co/bgEpaxgeaz>
+
+**Media**
+
+[![Video cover 1](<https://pbs.twimg.com/amplify_video_thumb/2135929995268874240/img/JbrzdyxgM2i5OPrL.jpg>)](<https://video.twimg.com/amplify_video/2135929995268874240/vid/avc1/1080x1920/FFNqM6PbXmM0IxLK.mp4>)
+
+[Video](<https://video.twimg.com/amplify_video/2135929995268874240/vid/avc1/1080x1920/FFNqM6PbXmM0IxLK.mp4>) · [Cover](<https://pbs.twimg.com/amplify_video_thumb/2135929995268874240/img/JbrzdyxgM2i5OPrL.jpg>)
 
 ## [@flawedaxioms · 2026-12-24T05:03:01+00:00](<https://x.com/i/status/2135964439102779818>)
 
