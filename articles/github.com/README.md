@@ -272,6 +272,7 @@
 - [GitHub - relithlab/appkin: Appkin, a self-hosted Android app builder](GitHub-relithlab-appkin-Appkin-a-self-hosted-Android-app-builder--3d46697fcd3feac4.md)
 - [GitHub - remotion-dev/remotion: 🎥 Make videos programmatically with React](GitHub-remotion-dev-remotion-Make-videos-programmatically-with-React--c8e0d0b7ca0f7e40.md)
 - [GitHub - robbietilton/Editroom: Fast and powerful video editing for Mac](GitHub-robbietilton-Editroom-Fast-and-powerful-video-editing-for-Mac--63fed48f5206f0c0.md)
+- [GitHub - rokartur/rscode: Visual Studio Code, rebuilt in Rust](GitHub-rokartur-rscode-Visual-Studio-Code-rebuilt-in-Rust--ad6db75e951a31ba.md)
 - [GitHub - rookie-ricardo/cn-market-data: A-share / China ETF market data adapters](GitHub-rookie-ricardo-cn-market-data-A-share-China-ETF-market-data-adapters--3f9f07535f20c411.md)
 - [GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text wit](GitHub-saadkamal-opensky-The-best-open-source-alternative-to-OpenAI-Skydive-for-macOS-Windows-and-Linux-Control-your-des--2572ecdc58472abd.md)
 - [GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text wit](GitHub-saadkamal-opensky-The-best-open-source-alternative-to-OpenAI-Skydive-for-macOS-Windows-and-Linux-Control-your-des--d753bf71acade803.md)

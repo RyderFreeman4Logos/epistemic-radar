@@ -129,6 +129,7 @@
 - [What I Think, If Not Why — LessWrong](What-I-Think-If-Not-Why-LessWrong--ae9b7638a18c3d79.md)
 - [What Would You Do Without Morality? — LessWrong](What-Would-You-Do-Without-Morality-LessWrong--33dddfdc58d1972f.md)
 - [What failure looks like — LessWrong](What-failure-looks-like-LessWrong--bc8aa65883760748.md)
+- [When Models Identify as a Swarm — LessWrong](When-Models-Identify-as-a-Swarm-LessWrong--c2e5d6d1692fb912.md)
 - [Where Recursive Justification Hits Bottom — LessWrong](Where-Recursive-Justification-Hits-Bottom-LessWrong--d86126c4049ab7bf.md)
 - [Whither Moral Progress? — LessWrong](Whither-Moral-Progress-LessWrong--02bf6cb6b0bc4bd5.md)
 - [Why I like input controls for pacing AI development — LessWrong](Why-I-like-input-controls-for-pacing-AI-development-LessWrong--c74daad855126603.md)
